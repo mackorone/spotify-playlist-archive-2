@@ -8135,6 +8135,24 @@
     },
     {
       "album": {
+        "name": "Chill",
+        "url": "https://open.spotify.com/album/3ug9TOkTMKKy988Wwgv4wE"
+      },
+      "artists": [
+        {
+          "name": "Peritz",
+          "url": "https://open.spotify.com/artist/31NVoBcFNTbpsKAvh5jYDp"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147200,
+      "name": "Chill",
+      "url": "https://open.spotify.com/track/2TVKBdoa1Et8vKunX1tAzn"
+    },
+    {
+      "album": {
         "name": "Chill & Grind",
         "url": "https://open.spotify.com/album/6F9ZJH5RvxQklzvkewbTO4"
       },
@@ -52678,6 +52696,24 @@
       "duration_ms": 99555,
       "name": "Winding Down",
       "url": "https://open.spotify.com/track/23up0WOGztxs52xTrPVajM"
+    },
+    {
+      "album": {
+        "name": "Wine Sound",
+        "url": "https://open.spotify.com/album/0D2iL8L6DCSRmFdAAq4L8M"
+      },
+      "artists": [
+        {
+          "name": "WINE SOUND",
+          "url": "https://open.spotify.com/artist/1BA0Y1sowD4bze4nVOhlVk"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165579,
+      "name": "Wine Sound",
+      "url": "https://open.spotify.com/track/3yoAVng4IzQXjo8ZRuxm6t"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "description": "La  selecci\u00f3n  musical de la inconmensurable tristeza latina bajo la mirada de un simple editor de Spotify",
-  "num_followers": 39609,
+  "num_followers": 39611,
   "original_name": "Emo En Tu Idioma",
   "owner": {
     "name": "Spotify",
@@ -631,22 +631,6 @@
     {
       "added_at": "2026-11-27 06:00:18",
       "album": {
-        "name": "Est\u00e9tica Unisex",
-        "url": "https://open.spotify.com/album/17yFPNdiIHiEbyg8heJyOS"
-      },
-      "artists": [
-        {
-          "name": "cacomixtle",
-          "url": "https://open.spotify.com/artist/5BPV50KIHSSKCHuQwh30fP"
-        }
-      ],
-      "duration_ms": 113253,
-      "name": "Est\u00e9tica Unisex",
-      "url": "https://open.spotify.com/track/7cyaNzIBHiKiUj9qYYc7MV"
-    },
-    {
-      "added_at": "2026-11-27 06:00:18",
-      "album": {
         "name": "Hace Dos Veranos",
         "url": "https://open.spotify.com/album/1PRTHcesi1VKgVWtkjIS6j"
       },
@@ -659,6 +643,22 @@
       "duration_ms": 167703,
       "name": "U/T",
       "url": "https://open.spotify.com/track/1GUxYyg4Hg49icIJC9p0qA"
+    },
+    {
+      "added_at": "2026-11-27 06:00:18",
+      "album": {
+        "name": "Est\u00e9tica Unisex",
+        "url": "https://open.spotify.com/album/17yFPNdiIHiEbyg8heJyOS"
+      },
+      "artists": [
+        {
+          "name": "cacomixtle",
+          "url": "https://open.spotify.com/artist/5BPV50KIHSSKCHuQwh30fP"
+        }
+      ],
+      "duration_ms": 113253,
+      "name": "Est\u00e9tica Unisex",
+      "url": "https://open.spotify.com/track/7cyaNzIBHiKiUj9qYYc7MV"
     },
     {
       "added_at": "2026-11-27 06:00:18",
@@ -711,22 +711,6 @@
     {
       "added_at": "2026-11-27 06:00:18",
       "album": {
-        "name": "kickflip",
-        "url": "https://open.spotify.com/album/6H1xzfMVhMoST3Pfvqb01d"
-      },
-      "artists": [
-        {
-          "name": "Cuando el problema no existe",
-          "url": "https://open.spotify.com/artist/6jNLWMmQOaV3OeQbjPmWOn"
-        }
-      ],
-      "duration_ms": 258300,
-      "name": "kickflip",
-      "url": "https://open.spotify.com/track/3z35ncyRmvJA1jORp83naX"
-    },
-    {
-      "added_at": "2026-11-27 06:00:18",
-      "album": {
         "name": "Todo Ocaso Resplandece y Acaba",
         "url": "https://open.spotify.com/album/7Mpv4BsHC0sM20F4RXXMYJ"
       },
@@ -739,6 +723,22 @@
       "duration_ms": 300596,
       "name": "Destello",
       "url": "https://open.spotify.com/track/1M0QiIMZ7hR7Am3hK9Y5Vz"
+    },
+    {
+      "added_at": "2026-11-27 06:00:18",
+      "album": {
+        "name": "kickflip",
+        "url": "https://open.spotify.com/album/6H1xzfMVhMoST3Pfvqb01d"
+      },
+      "artists": [
+        {
+          "name": "Cuando el problema no existe",
+          "url": "https://open.spotify.com/artist/6jNLWMmQOaV3OeQbjPmWOn"
+        }
+      ],
+      "duration_ms": 258300,
+      "name": "kickflip",
+      "url": "https://open.spotify.com/track/3z35ncyRmvJA1jORp83naX"
     },
     {
       "added_at": "2026-11-27 06:00:18",

@@ -1,6 +1,6 @@
 {
   "description": "Long-shadow roots rock, folk, and Americana. Grit-worn, brooding, and  dark.",
-  "num_followers": 825023,
+  "num_followers": 825035,
   "original_name": "Southern Gothic",
   "owner": {
     "name": "Spotify",
@@ -111,18 +111,18 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "The Land Is Inhospitable and So Are We",
-        "url": "https://open.spotify.com/album/2Cn1d2KgbkAqbZCJ1RzdkA"
+        "name": "The Hunger Games: The Ballad of Songbirds & Snakes (Music From & Inspired By)",
+        "url": "https://open.spotify.com/album/2yHTMVFGHODKJOjVL1hLgk"
       },
       "artists": [
         {
-          "name": "Mitski",
-          "url": "https://open.spotify.com/artist/2uYWxilOVlUdk4oV9DvwqK"
+          "name": "Rachel Zegler",
+          "url": "https://open.spotify.com/artist/1q9hWC9JAJXjXwZN9aDKW3"
         }
       ],
-      "duration_ms": 209533,
-      "name": "I'm Your Man",
-      "url": "https://open.spotify.com/track/6YO2dalWyZSobXSY3UUPv9"
+      "duration_ms": 143988,
+      "name": "The Hanging Tree - from The Hunger Games: The Ballad of Songbirds & Snakes",
+      "url": "https://open.spotify.com/track/6X0F53XRWhmVKAaQsnuRDL"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -147,18 +147,18 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Tornillo",
-        "url": "https://open.spotify.com/album/7zQvPIbond03mxCRO4c8zs"
+        "name": "The Land Is Inhospitable and So Are We",
+        "url": "https://open.spotify.com/album/2Cn1d2KgbkAqbZCJ1RzdkA"
       },
       "artists": [
         {
-          "name": "Whiskey Myers",
-          "url": "https://open.spotify.com/artist/26opZSJcXshCmCwxgZQmBc"
+          "name": "Mitski",
+          "url": "https://open.spotify.com/artist/2uYWxilOVlUdk4oV9DvwqK"
         }
       ],
-      "duration_ms": 265506,
-      "name": "Heart of Stone",
-      "url": "https://open.spotify.com/track/7dHnVfXljNwvlLGlr6lMlc"
+      "duration_ms": 209533,
+      "name": "I'm Your Man",
+      "url": "https://open.spotify.com/track/6YO2dalWyZSobXSY3UUPv9"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -211,18 +211,18 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "The Hunger Games: The Ballad of Songbirds & Snakes (Music From & Inspired By)",
-        "url": "https://open.spotify.com/album/2yHTMVFGHODKJOjVL1hLgk"
+        "name": "Tornillo",
+        "url": "https://open.spotify.com/album/7zQvPIbond03mxCRO4c8zs"
       },
       "artists": [
         {
-          "name": "Rachel Zegler",
-          "url": "https://open.spotify.com/artist/1q9hWC9JAJXjXwZN9aDKW3"
+          "name": "Whiskey Myers",
+          "url": "https://open.spotify.com/artist/26opZSJcXshCmCwxgZQmBc"
         }
       ],
-      "duration_ms": 143988,
-      "name": "The Hanging Tree - from The Hunger Games: The Ballad of Songbirds & Snakes",
-      "url": "https://open.spotify.com/track/6X0F53XRWhmVKAaQsnuRDL"
+      "duration_ms": 265506,
+      "name": "Heart of Stone",
+      "url": "https://open.spotify.com/track/7dHnVfXljNwvlLGlr6lMlc"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -563,22 +563,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Open Up Your Mind",
-        "url": "https://open.spotify.com/album/7AjDfTvIIbRpaByE5zkFgG"
-      },
-      "artists": [
-        {
-          "name": "Avi Kaplan",
-          "url": "https://open.spotify.com/artist/179MtpbgyNgeNnwNVqnn4p"
-        }
-      ],
-      "duration_ms": 184178,
-      "name": "Open Up Your Mind",
-      "url": "https://open.spotify.com/track/1YRGRLjCWNlwnmU5spyolO"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "PHTHALO",
         "url": "https://open.spotify.com/album/24IlLpP9lmcbGWNVFcAUyg"
       },
@@ -595,6 +579,22 @@
       "duration_ms": 212500,
       "name": "The Glowing",
       "url": "https://open.spotify.com/track/1ZOSoprOOKyOvlSOw1sV5V"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Open Up Your Mind",
+        "url": "https://open.spotify.com/album/7AjDfTvIIbRpaByE5zkFgG"
+      },
+      "artists": [
+        {
+          "name": "Avi Kaplan",
+          "url": "https://open.spotify.com/artist/179MtpbgyNgeNnwNVqnn4p"
+        }
+      ],
+      "duration_ms": 184178,
+      "name": "Open Up Your Mind",
+      "url": "https://open.spotify.com/track/1YRGRLjCWNlwnmU5spyolO"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -695,22 +695,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "The Very Last Day",
-        "url": "https://open.spotify.com/album/71K6pqQC9BGomxvPDQVM3T"
-      },
-      "artists": [
-        {
-          "name": "Parker Millsap",
-          "url": "https://open.spotify.com/artist/0MASTEXfUt3bpiyGOoEaur"
-        }
-      ],
-      "duration_ms": 156106,
-      "name": "Hades Pleads",
-      "url": "https://open.spotify.com/track/2Yf3wwS48rkAoBRXNJ34kz"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "The Civil Wars",
         "url": "https://open.spotify.com/album/5r0Xd2wqRkTE0BqbeYlnFN"
       },
@@ -723,6 +707,22 @@
       "duration_ms": 149426,
       "name": "Devil's Backbone",
       "url": "https://open.spotify.com/track/4qoD4IJbbir3hsAu4IowiG"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "The Very Last Day",
+        "url": "https://open.spotify.com/album/71K6pqQC9BGomxvPDQVM3T"
+      },
+      "artists": [
+        {
+          "name": "Parker Millsap",
+          "url": "https://open.spotify.com/artist/0MASTEXfUt3bpiyGOoEaur"
+        }
+      ],
+      "duration_ms": 156106,
+      "name": "Hades Pleads",
+      "url": "https://open.spotify.com/track/2Yf3wwS48rkAoBRXNJ34kz"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1039,22 +1039,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Heavy Tobacco",
-        "url": "https://open.spotify.com/album/2KioF1Tv9MnBm2R7W5Pvaj"
-      },
-      "artists": [
-        {
-          "name": "Angela Autumn",
-          "url": "https://open.spotify.com/artist/2gyodrfLfK8xF0sSaxBZXQ"
-        }
-      ],
-      "duration_ms": 189609,
-      "name": "Heavy Tobacco",
-      "url": "https://open.spotify.com/track/5iMZMwl1m9H62jCNkNS5at"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "The Dark",
         "url": "https://open.spotify.com/album/5bYknjcVWXm5uGXvOeYJ2v"
       },
@@ -1067,6 +1051,22 @@
       "duration_ms": 180920,
       "name": "The Beast",
       "url": "https://open.spotify.com/track/3Ots0w8hKuBavNkhLjlJ79"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Heavy Tobacco",
+        "url": "https://open.spotify.com/album/2KioF1Tv9MnBm2R7W5Pvaj"
+      },
+      "artists": [
+        {
+          "name": "Angela Autumn",
+          "url": "https://open.spotify.com/artist/2gyodrfLfK8xF0sSaxBZXQ"
+        }
+      ],
+      "duration_ms": 189609,
+      "name": "Heavy Tobacco",
+      "url": "https://open.spotify.com/track/5iMZMwl1m9H62jCNkNS5at"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1247,18 +1247,18 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "I Hear Him Howling",
-        "url": "https://open.spotify.com/album/2ry8j1UboPzBLjaDKpgTMo"
+        "name": "Heaven Help Me",
+        "url": "https://open.spotify.com/album/3llXzAOhba5SpNnJnTLD9m"
       },
       "artists": [
         {
-          "name": "South for Winter",
-          "url": "https://open.spotify.com/artist/1CCtgClqhDqOl41ZP4dDM8"
+          "name": "The Bones of J.R. Jones",
+          "url": "https://open.spotify.com/artist/7sMcWECQxLm7EoKdRlSCAn"
         }
       ],
-      "duration_ms": 224520,
-      "name": "I Hear Him Howling",
-      "url": "https://open.spotify.com/track/4o5MExPgOJGdp4XLOD46Px"
+      "duration_ms": 184733,
+      "name": "Heaven Help Me",
+      "url": "https://open.spotify.com/track/1Sn2eyETeYKc1WMmDMijKh"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1279,22 +1279,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Heaven Help Me",
-        "url": "https://open.spotify.com/album/3llXzAOhba5SpNnJnTLD9m"
-      },
-      "artists": [
-        {
-          "name": "The Bones of J.R. Jones",
-          "url": "https://open.spotify.com/artist/7sMcWECQxLm7EoKdRlSCAn"
-        }
-      ],
-      "duration_ms": 184733,
-      "name": "Heaven Help Me",
-      "url": "https://open.spotify.com/track/1Sn2eyETeYKc1WMmDMijKh"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "Bastard Children",
         "url": "https://open.spotify.com/album/2c04IHW1EnOkIMkivr5NPG"
       },
@@ -1307,6 +1291,22 @@
       "duration_ms": 220626,
       "name": "Psalms",
       "url": "https://open.spotify.com/track/4Q4qJYgs4zZ1FFHX2nleB9"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "I Hear Him Howling",
+        "url": "https://open.spotify.com/album/2ry8j1UboPzBLjaDKpgTMo"
+      },
+      "artists": [
+        {
+          "name": "South for Winter",
+          "url": "https://open.spotify.com/artist/1CCtgClqhDqOl41ZP4dDM8"
+        }
+      ],
+      "duration_ms": 224520,
+      "name": "I Hear Him Howling",
+      "url": "https://open.spotify.com/track/4o5MExPgOJGdp4XLOD46Px"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1395,22 +1395,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Underneath the Blood Moon",
-        "url": "https://open.spotify.com/album/0wSfaQBd6ihGGQjGNCza3B"
-      },
-      "artists": [
-        {
-          "name": "South for Winter",
-          "url": "https://open.spotify.com/artist/1CCtgClqhDqOl41ZP4dDM8"
-        }
-      ],
-      "duration_ms": 270733,
-      "name": "Underneath the Blood Moon",
-      "url": "https://open.spotify.com/track/76JVAMWG968qRkbccq6ziq"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "Black Dog Sin",
         "url": "https://open.spotify.com/album/1nRFcm0e5wDmejKX2HgQhB"
       },
@@ -1423,6 +1407,22 @@
       "duration_ms": 202000,
       "name": "Black Dog Sin",
       "url": "https://open.spotify.com/track/7h0TNtloK2rFT1DwErSbYn"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Underneath the Blood Moon",
+        "url": "https://open.spotify.com/album/0wSfaQBd6ihGGQjGNCza3B"
+      },
+      "artists": [
+        {
+          "name": "South for Winter",
+          "url": "https://open.spotify.com/artist/1CCtgClqhDqOl41ZP4dDM8"
+        }
+      ],
+      "duration_ms": 270733,
+      "name": "Underneath the Blood Moon",
+      "url": "https://open.spotify.com/track/76JVAMWG968qRkbccq6ziq"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1527,6 +1527,22 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
+        "name": "...And There Are Devils",
+        "url": "https://open.spotify.com/album/3jBfO1ub4VfVSUIUjj5x8g"
+      },
+      "artists": [
+        {
+          "name": "Whiskey Folk Ramblers",
+          "url": "https://open.spotify.com/artist/1dKwL2D1YxwQqN0BsvMPGj"
+        }
+      ],
+      "duration_ms": 216160,
+      "name": "Gambling Preacher and His Daughter",
+      "url": "https://open.spotify.com/track/4SzeCnM4d39PAMxBDIViod"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
         "name": "Little Dove",
         "url": "https://open.spotify.com/album/19XBdwZcAWUlQo8AuOiXke"
       },
@@ -1547,22 +1563,6 @@
       "duration_ms": 228176,
       "name": "Little Dove",
       "url": "https://open.spotify.com/track/00QfFBVK4riZi2YdmPbrGL"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
-        "name": "...And There Are Devils",
-        "url": "https://open.spotify.com/album/3jBfO1ub4VfVSUIUjj5x8g"
-      },
-      "artists": [
-        {
-          "name": "Whiskey Folk Ramblers",
-          "url": "https://open.spotify.com/artist/1dKwL2D1YxwQqN0BsvMPGj"
-        }
-      ],
-      "duration_ms": 216160,
-      "name": "Gambling Preacher and His Daughter",
-      "url": "https://open.spotify.com/track/4SzeCnM4d39PAMxBDIViod"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1599,22 +1599,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Gravity Well",
-        "url": "https://open.spotify.com/album/4x3oQDSVcs6pZCooX5p9DB"
-      },
-      "artists": [
-        {
-          "name": "Rose's Pawn Shop",
-          "url": "https://open.spotify.com/artist/1LJtIL5oefyNjM2r2FomZ3"
-        }
-      ],
-      "duration_ms": 203546,
-      "name": "Country Blues",
-      "url": "https://open.spotify.com/track/4902sigaZA0IflQ6FdWmtk"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "Elizabeth",
         "url": "https://open.spotify.com/album/3SiCJvdGlxuWbmTsbOVqCU"
       },
@@ -1627,6 +1611,22 @@
       "duration_ms": 241225,
       "name": "Elizabeth",
       "url": "https://open.spotify.com/track/2j8wfpQL2zw7oTSVU9kQT9"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Gravity Well",
+        "url": "https://open.spotify.com/album/4x3oQDSVcs6pZCooX5p9DB"
+      },
+      "artists": [
+        {
+          "name": "Rose's Pawn Shop",
+          "url": "https://open.spotify.com/artist/1LJtIL5oefyNjM2r2FomZ3"
+        }
+      ],
+      "duration_ms": 203546,
+      "name": "Country Blues",
+      "url": "https://open.spotify.com/track/4902sigaZA0IflQ6FdWmtk"
     },
     {
       "added_at": "2026-11-13 00:01:01",

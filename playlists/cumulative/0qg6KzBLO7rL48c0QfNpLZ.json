@@ -304,7 +304,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 238474,
       "name": "A Thing of Beauty",
       "url": "https://open.spotify.com/track/5EwBHmXkNsrNmG2ehNn33i"
@@ -576,7 +576,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 247760,
       "name": "Afterword",
       "url": "https://open.spotify.com/track/2v2X9DUk3KrnIpMhstO1dO"
@@ -7474,7 +7474,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 226875,
       "name": "Crossing Over (The Rebirth)",
       "url": "https://open.spotify.com/track/4EETJOOcN0NEAipj785C48"
@@ -14104,7 +14104,7 @@
       ],
       "date_added": "2026-10-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-11",
+      "date_removed": null,
       "duration_ms": 215236,
       "name": "Go Ahead",
       "url": "https://open.spotify.com/track/68z4JqGiDSO3mqIM9dIAUc"
@@ -18290,7 +18290,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 226954,
       "name": "I'm Sorry",
       "url": "https://open.spotify.com/track/133vem3TC4oAfvTeZbuy4z"
@@ -23074,7 +23074,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 219375,
       "name": "Loving You (The Rebirth)",
       "url": "https://open.spotify.com/track/613hIMr4vy7MbQcA6lnLyA"
@@ -24280,7 +24280,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 215652,
       "name": "Miss You",
       "url": "https://open.spotify.com/track/4bWu5dGxpyq27J3cONmUeb"
@@ -27852,7 +27852,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 246120,
       "name": "Only This",
       "url": "https://open.spotify.com/track/0w5mhbDQh0MoIoLWrFHhk2"
@@ -28216,7 +28216,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 316347,
       "name": "Out of My Head",
       "url": "https://open.spotify.com/track/42xGQVfLeF5ItY5J5L1Nkj"
@@ -29039,6 +29039,24 @@
     },
     {
       "album": {
+        "name": "Pour Out My Love",
+        "url": "https://open.spotify.com/album/4xC0S7P7IztjedCPGz9zVV"
+      },
+      "artists": [
+        {
+          "name": "Zack Davis",
+          "url": "https://open.spotify.com/artist/0yKXlcVsmXaKLAe7T5NYGD"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204412,
+      "name": "Pour Out My Love",
+      "url": "https://open.spotify.com/track/25PP2LB8cs0AaMdK8Ymskt"
+    },
+    {
+      "album": {
         "name": "Po\u00e8mes et Chansons",
         "url": "https://open.spotify.com/album/04Um91mnapTiXzu76xLv9d"
       },
@@ -29116,7 +29134,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 248987,
       "name": "Pretend",
       "url": "https://open.spotify.com/track/6ds9Cq913QvQA5kXyyDwar"
@@ -29170,7 +29188,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 199384,
       "name": "Promise",
       "url": "https://open.spotify.com/track/1aqlkvA3jhQNeY4XtJlMgq"
@@ -32066,7 +32084,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 213720,
       "name": "Shake it",
       "url": "https://open.spotify.com/track/0xqfvgUwDoioDlPQ3qBrBY"
@@ -35202,7 +35220,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 243188,
       "name": "Sunrise (The Rebirth)",
       "url": "https://open.spotify.com/track/5H4Mtwt5tbW2uJnzKpWlFZ"
@@ -39962,7 +39980,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 229999,
       "name": "We Can Be (The Rebirth)",
       "url": "https://open.spotify.com/track/4TNeHD14lWr4N3vHvqU77k"

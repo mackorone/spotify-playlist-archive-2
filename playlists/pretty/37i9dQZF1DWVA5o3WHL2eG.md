@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 
 > Women at full volume! Cover: Suena
 
-[Spotify](https://open.spotify.com/user/spotify) - 51,810 likes - 50 songs - 2 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 51,802 likes - 50 songs - 2 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -32,8 +32,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 22 | [Diet](https://open.spotify.com/track/47GpoYIhwGSDnkR9SnXeB5) | [Joya Marleen](https://open.spotify.com/artist/4vaE77ooZ6reoKW8b7YTeb) | [Diet](https://open.spotify.com/album/1ao8Ql5hzq9gUB2U6BCn5g) | 3:05 |
 | 23 | [Adulta](https://open.spotify.com/track/7DocintZ5hbadFUprMSIE4) | [Suena](https://open.spotify.com/artist/3ZCy1ehzbzEAcpcHnHJYXd) | [INSTINCTA](https://open.spotify.com/album/3PLxcpG6HX1bPdqrJTUNfT) | 1:41 |
 | 24 | [bands breiter](https://open.spotify.com/track/3uCsn5n3t8ZEw0uBK3oS42) | [cherice](https://open.spotify.com/artist/3hdHRmL8PsniFkBS3WwuA7) | [bands breiter](https://open.spotify.com/album/5PgWcCrBneffntXJTwAvlW) | 2:12 |
-| 25 | [pink](https://open.spotify.com/track/2Vd5BdcrLQ9VGpoE5Ovmi7) | [verifiziert](https://open.spotify.com/artist/1SF4jakSq8kI38MYjFdaJG) | [pink](https://open.spotify.com/album/1OoPoq8o9oQMBeane1YIRp) | 2:29 |
-| 26 | [Rather Be Wrong](https://open.spotify.com/track/0D4X0kEAAutSOL7lnKT09r) | [Amaya Gloor](https://open.spotify.com/artist/7zq1dJ7R6GzLynDM6DPZ4x) | [Running Love](https://open.spotify.com/album/73CrWbbOIg8KTZ4qEcKzhc) | 2:53 |
+| 25 | [Rather Be Wrong](https://open.spotify.com/track/0D4X0kEAAutSOL7lnKT09r) | [Amaya Gloor](https://open.spotify.com/artist/7zq1dJ7R6GzLynDM6DPZ4x) | [Running Love](https://open.spotify.com/album/73CrWbbOIg8KTZ4qEcKzhc) | 2:53 |
+| 26 | [pink](https://open.spotify.com/track/2Vd5BdcrLQ9VGpoE5Ovmi7) | [verifiziert](https://open.spotify.com/artist/1SF4jakSq8kI38MYjFdaJG) | [pink](https://open.spotify.com/album/1OoPoq8o9oQMBeane1YIRp) | 2:29 |
 | 27 | [Take Me to Ecstasy](https://open.spotify.com/track/0ZRVGU4tml1miY4uwmDevN) | [Alyne](https://open.spotify.com/artist/3I6VTLm67GhUmOTrhM0DzY) | [Take Me to Ecstasy](https://open.spotify.com/album/7lSgVKdX8c07TZVTaffiNb) | 4:13 |
 | 28 | [ARROGANT](https://open.spotify.com/track/4mcm0nIqYOK3t714LBIzwT) | [CALLI](https://open.spotify.com/artist/1Z8ZD7IOnNaWxt7PMaLiJA) | [ARROGANT](https://open.spotify.com/album/1AYgJbFYuSfWSN3KpAjdjd) | 2:40 |
 | 29 | [kontrolle \(interlude\)](https://open.spotify.com/track/5xjTqKeAfaNIwKDtsInoYe) | [Charlize](https://open.spotify.com/artist/5RKUXG6hD3vVpakjwcK5IW) | [kontrolle \(interlude\)](https://open.spotify.com/album/6Y2G8pJCOhpxrI69stPWDA) | 3:30 |

@@ -4,7 +4,7 @@
 
 > Naye Indie gaano ka khazana, featuring Banjaare, Kayan, Abhijeet Srivastava and other exciting artists.
 
-1,678 songs - 3 day 20 hr 28 min
+1,679 songs - 3 day 20 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -643,6 +643,7 @@
 | [Jaane De](https://open.spotify.com/track/0QUo8XYVHtlRc2ampJMGFj) | [Neyhal](https://open.spotify.com/artist/58nYUsnl5ST7wD1VY49b31), [Bongoland](https://open.spotify.com/artist/55OsvMBIhcIvhk2WFUiQgZ), [Samad Khan](https://open.spotify.com/artist/1eRjjSUHqx9F7yJQeahZOW) | [Jaane De](https://open.spotify.com/album/4dXTmZORktHeXw7V3euM1e) | 3:17 | 2026-04-03 | 2026-06-20 |
 | [Jaane De](https://open.spotify.com/track/38Va89wuubFfoAiD241gt8) | [Raghav Kaushik](https://open.spotify.com/artist/2NSBUoP14iO3vxm14Slc5H) | [Jaane De](https://open.spotify.com/album/4BpXFS85OoEfYOMMFRyJ1b) | 4:10 | 2024-06-21 | 2024-08-03 |
 | [Jaane De](https://open.spotify.com/track/435ZpMDOMhgTovMiG7HW0y) | [Samahita Narang](https://open.spotify.com/artist/4EBQpbs8lhMmXp1ZLNAQl4), [Susmit Sen](https://open.spotify.com/artist/58LkfM2jJseHdp9Iz5hWxx) | [Jaane De](https://open.spotify.com/album/4wSMbb9803Lo5jNuhUjG9p) | 4:00 | 2024-05-31 | 2024-07-06 |
+| [Jaane Do](https://open.spotify.com/track/2HiXOHE3bXvon1olnpqiAz) | [Fiddlecraft](https://open.spotify.com/artist/0xhbB0DrR0MnaU1ynq4itU) | [Jaane Do](https://open.spotify.com/album/4z7AxUbqrElx1HsVTFGm6z) | 4:49 | 2026-11-27 |  |
 | [Jaane Do Mujhe](https://open.spotify.com/track/5ObqmgGmM3qcLr2Ke5FtT4) | [Ashu Shukla](https://open.spotify.com/artist/15iD55LPew2DyTQDqoV0F1) | [Jaane Do Mujhe](https://open.spotify.com/album/5hKv5HdcDLIvWnrAzLVelE) | 3:45 | 2025-07-18 | 2025-11-04 |
 | [Jaane Hi Do](https://open.spotify.com/track/1YrRmCUVEWBoPZs36lu9aY) | [Anubha Bajaj](https://open.spotify.com/artist/1jR0u53xF6iccwKAu9SD3H) | [Jaane Hi Do](https://open.spotify.com/album/306vnG2hFC4xQhmilaKKtZ) | 2:11 | 2023-10-06 | 2023-11-25 |
 | [Jaane Jaana](https://open.spotify.com/track/19r3RVBCyOUyNoTHZqbEHX) | [Abir](https://open.spotify.com/artist/0XHapa0VH6XHwA3wlqextO), [Shreya Jain](https://open.spotify.com/artist/4kf4NJ3U6oSZ423DycBpMD) | [Jaane Jaana](https://open.spotify.com/album/1SZ92QLakvszzoWAZ4H6Xh) | 2:48 | 2025-02-07 | 2025-06-14 |
@@ -1587,7 +1588,7 @@
 | [Tumse Mohobbat Kahin](https://open.spotify.com/track/1ecrEAs62B52EXI5MSfyx9) | [Hansika Pareek](https://open.spotify.com/artist/0RVfcqug2nB820dxIGycIW), [Shubham Agrawal](https://open.spotify.com/artist/0hXmRbCfPzmsKcTkYy0jev) | [Tumse Mohobbat Kahin](https://open.spotify.com/album/6uDM5gtP7UwCPuAMGc6PYy) | 3:25 | 2024-05-17 | 2024-06-29 |
 | [Tuta Ghar](https://open.spotify.com/track/18PhievyCcXWhRpSBIZEpc) | [Kumar Aryan](https://open.spotify.com/artist/5UyrJLIDHKLNu4mQdU5sgR) | [Tuta Ghar](https://open.spotify.com/album/4EjAqyJjOg6C0eH4GAXuUT) | 2:42 | 2023-05-05 | 2023-07-08 |
 | [Tuu](https://open.spotify.com/track/4xjl6sWP6L2CxuuJ2Ue3U0) | [Akanksha Bhandari](https://open.spotify.com/artist/2U5K35Kwj0LqkfG3ENnnSL) | [Tuu](https://open.spotify.com/album/4c71J6heXCYsJP6IVrzHFp) | 3:10 | 2024-05-17 | 2024-08-31 |
-| [u & me](https://open.spotify.com/track/4KomDcGtjlKIQUNcYJBkLJ) | [Dhruv Kapoor](https://open.spotify.com/artist/25RpK0wKK891C05JinG9ii) | [u & me](https://open.spotify.com/album/5M5SGTV3mIEeFl4gKz17FJ) | 2:46 | 2026-11-27 |  |
+| [u & me](https://open.spotify.com/track/4KomDcGtjlKIQUNcYJBkLJ) | [Dhruv Kapoor](https://open.spotify.com/artist/25RpK0wKK891C05JinG9ii) | [u & me](https://open.spotify.com/album/5M5SGTV3mIEeFl4gKz17FJ) | 2:46 | 2026-11-27 | 2026-11-29 |
 | [Ud Chala](https://open.spotify.com/track/73jcoLvB2tUA8R2fOB8skM) | [KhoslaRaghu](https://open.spotify.com/artist/20tfEk8GA9lO1i0cZsslKS) | [Ud Chala](https://open.spotify.com/album/01cnDRpYwguQFYD17oM37A) | 4:27 | 2023-04-14 | 2023-05-20 |
 | [Ud Ke Chali](https://open.spotify.com/track/0zVhqtuCf3QCozl1NewYyT) | [Komorebi](https://open.spotify.com/artist/33wbulGqQSccMOCox5UdIS) | [Ud Ke Chali](https://open.spotify.com/album/2hkVPBR8j7cZWNmCdWer5f) | 3:55 | 2023-10-13 | 2023-11-25 |
 | [Udaan](https://open.spotify.com/track/5yL8CBAxa5ijWGKndCTG9T) | [Antariksh](https://open.spotify.com/artist/4RzIOJu74yNYeSHL3ri60l) | [Udaan](https://open.spotify.com/album/2IKuIWZXFYHQKRLnrbjx7L) | 3:40 | 2025-12-05 | 2026-02-28 |

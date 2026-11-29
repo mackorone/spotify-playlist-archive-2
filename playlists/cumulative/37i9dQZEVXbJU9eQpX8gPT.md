@@ -4,7 +4,7 @@
 
 > Your daily update of the most played tracks right now \- Morocco.
 
-2,207 songs - 4 day 23 hr 18 min
+2,208 songs - 4 day 23 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -228,7 +228,7 @@
 | [B4T](https://open.spotify.com/track/6DkbZnZVckgOUWQzejDbeO) | [Anys](https://open.spotify.com/artist/1YjFEw5PirL57vHDoCMkhw), [OUENZA](https://open.spotify.com/artist/7x2hBF3bNPwW9PnKxg9Zf8) | [Cloud 26](https://open.spotify.com/album/1gGWJfhTrSCPgjrbWTvoDz) | 3:21 | 2021-03-27 | 2021-03-31 |
 | [BABA](https://open.spotify.com/track/5gAggiyTeA4rWlmt4jw7Pj) | [7liwa](https://open.spotify.com/artist/7fmcLXdUj5tVr806b7Uzt3) | [Champion](https://open.spotify.com/album/2mQJkHDgHmV19m9tbkULA5) | 4:02 | 2024-06-25 | 2024-06-27 |
 | [Babour](https://open.spotify.com/track/3NnehgHJ53JjEkDmy4DC65) | [Tawsen](https://open.spotify.com/artist/76wDwepIombkHCdm0kas1h) | [Al Najma](https://open.spotify.com/album/5D58RnSd0RaL896uknqjDd) | 2:41 | 2021-05-13 | 2021-09-22 |
-| [BABOUR LOU7](https://open.spotify.com/track/72h1HdEtR4XzLPvOigW8u8) | [Shaw](https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1), [Hassa1](https://open.spotify.com/artist/6g4L5CJkiMINgAzUQsb7fr), [NAYRA](https://open.spotify.com/artist/1hNiaDCXQvVRhVSJHsaDmZ) | [BLÉDARD \(Deluxe\)](https://open.spotify.com/album/1t0XKmyNXVbWkg0gNptaHd) | 3:39 | 2025-04-09 |  |
+| [BABOUR LOU7](https://open.spotify.com/track/72h1HdEtR4XzLPvOigW8u8) | [Shaw](https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1), [Hassa1](https://open.spotify.com/artist/6g4L5CJkiMINgAzUQsb7fr), [NAYRA](https://open.spotify.com/artist/1hNiaDCXQvVRhVSJHsaDmZ) | [BLÉDARD \(Deluxe\)](https://open.spotify.com/album/1t0XKmyNXVbWkg0gNptaHd) | 3:39 | 2025-04-09 | 2026-11-29 |
 | [Baby girl](https://open.spotify.com/track/5P0I7M4h0yzMaEfvrNz5Gy) | [Valerieblud](https://open.spotify.com/artist/2sAr8PmoTckWWSYzAEf5nX) | [WAKE UP, VALERIE](https://open.spotify.com/album/1FDf2AelZwZtuTq3QaLA8i) | 3:01 | 2025-12-16 | 2025-12-18 |
 | [BABY LOVA](https://open.spotify.com/track/2KKy15xRxoZXC3t7iGhlDe) | [Shaw](https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1) | [BLÉDARD \(Deluxe\)](https://open.spotify.com/album/1t0XKmyNXVbWkg0gNptaHd) | 2:18 | 2025-10-23 | 2026-11-15 |
 | [Baby You \- Outro](https://open.spotify.com/track/1QlFkFlQTEbFhRZfdphFgl) | [Furelise](https://open.spotify.com/artist/1qqig14uI7sLKGGzYnutyn) | [Polygamie](https://open.spotify.com/album/29naWP00flAdzNNi60yohv) | 3:44 | 2022-01-29 | 2022-01-31 |
@@ -708,7 +708,7 @@
 | [FOR LIFE](https://open.spotify.com/track/1sRrW5JHJMsDPyjix1I1YQ) | [Stormy](https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh), [M Huncho](https://open.spotify.com/artist/491U1PrV1EoQuhM0aUCn9r) | [DESPERADO](https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo) | 3:00 | 2026-05-23 | 2026-06-07 |
 | [For Us](https://open.spotify.com/track/4HAOgAnILvXCbSODMoRnmD) | [V](https://open.spotify.com/artist/3JsHnjpbhX4SnySpvpa9DK) | [Layover](https://open.spotify.com/album/7ixOAT89NSsgUITYc5ByB5) | 2:51 | 2023-09-09 | 2023-09-11 |
 | [For Youth](https://open.spotify.com/track/4JzCFEc3O2UEdjKzevvFH5) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [Proof](https://open.spotify.com/album/6al2VdKbb6FIz9d7lU7WRB) | 4:24 | 2022-06-11 | 2022-06-19 |
-| [FORAS](https://open.spotify.com/track/1349sJ9c4sT6KBgUqZiK6S) | [Manal](https://open.spotify.com/artist/7yK3vix9XmeNwPDmjGs78F) | [FORAS](https://open.spotify.com/album/0DvwAM1ehhlLSaANGCVCS5) | 2:52 | 2026-09-12 | 2026-10-12 |
+| [FORAS](https://open.spotify.com/track/1349sJ9c4sT6KBgUqZiK6S) | [Manal](https://open.spotify.com/artist/7yK3vix9XmeNwPDmjGs78F) | [FORAS](https://open.spotify.com/album/0DvwAM1ehhlLSaANGCVCS5) | 2:52 | 2026-09-12 |  |
 | [FOREVER](https://open.spotify.com/track/6C30qhTvYwramIzP9vQgtD) | [Stormy](https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh) | [OMEGA](https://open.spotify.com/album/2WOuni1EwCyGVYIeN0LXXt) | 2:31 | 2025-01-10 | 2025-02-17 |
 | [Forever And Ever](https://open.spotify.com/track/0DAEnPBk4LYHloZYO5AnML) | [Qaayel](https://open.spotify.com/artist/2T6efS085VLyjvrFPnkYDv) | [Lore](https://open.spotify.com/album/6RlqE0VxRuxdXaT8yQK20m) | 3:11 | 2021-04-18 | 2021-04-19 |
 | [FORSSA](https://open.spotify.com/track/4ERqimtfCADVUI256ishDr) | [Draganov](https://open.spotify.com/artist/2g8Pu5gVtDpkYGsP3RLepJ) | [FORSSA](https://open.spotify.com/album/3qTos6o4f2HQNRMaGR8a8x) | 3:17 | 2022-11-03 | 2023-06-04 |
@@ -2000,7 +2000,7 @@
 | [Tromsõ](https://open.spotify.com/track/1O8UJaISI6JML7g7WPTZNa) | [L'morphine](https://open.spotify.com/artist/4vyibjuGePnrB7BzbHkA6u), [Valerieblud](https://open.spotify.com/artist/2sAr8PmoTckWWSYzAEf5nX) | [MC3](https://open.spotify.com/album/4adJ7R9LtergjKVJJUYUmH) | 2:34 | 2025-09-13 | 2025-09-20 |
 | [Trump](https://open.spotify.com/track/2C7txY1gksw7OkWz8Ivn6M) | [7liwa](https://open.spotify.com/artist/7fmcLXdUj5tVr806b7Uzt3) | [Weld Fatima II](https://open.spotify.com/album/6La450FX0EOdrjQzlWuNrF) | 3:33 | 2021-06-24 | 2021-06-25 |
 | [Trump](https://open.spotify.com/track/36Bjp9ZefI3K5zeBKOENbn) | [7liwa](https://open.spotify.com/artist/7fmcLXdUj5tVr806b7Uzt3) | [Trump](https://open.spotify.com/album/2gZnadHn3UQiCxfckQkoOW) | 3:33 | 2021-06-23 | 2021-06-24 |
-| [Tsswirtek](https://open.spotify.com/track/4vmI7UiGUCtavyYHDno3QL) | [Draganov](https://open.spotify.com/artist/2g8Pu5gVtDpkYGsP3RLepJ) | [Tsswirtek](https://open.spotify.com/album/1RxCM1YSYCEgnbpwRI0BrO) | 2:27 | 2025-09-28 |  |
+| [Tsswirtek](https://open.spotify.com/track/4vmI7UiGUCtavyYHDno3QL) | [Draganov](https://open.spotify.com/artist/2g8Pu5gVtDpkYGsP3RLepJ) | [Tsswirtek](https://open.spotify.com/album/1RxCM1YSYCEgnbpwRI0BrO) | 2:27 | 2025-09-28 | 2026-11-29 |
 | [TSU](https://open.spotify.com/track/4s7QLoImIwmPi9L6dq1nVW) | [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4) | [Certified Lover Boy](https://open.spotify.com/album/3SpBlxme9WbeQdI9kx7KAV) | 5:08 | 2021-09-05 | 2021-09-09 |
 | [Tsunami](https://open.spotify.com/track/5nPUi1FjzXA2Ur35LIS0X3) | [Hamza](https://open.spotify.com/artist/5gs4Sm2WQUkcGeikMcVHbh) | [Sincèrement](https://open.spotify.com/album/3lyj8hU0YKXZIuYK6e0O5Y) | 3:37 | 2023-02-18 | 2023-02-20 |
 | [Tt Va Bien](https://open.spotify.com/track/4Tid3jOcqtTtvGe4IQO5Kv) | [Draganov](https://open.spotify.com/artist/2g8Pu5gVtDpkYGsP3RLepJ) | [Tt Va Bien](https://open.spotify.com/album/2DbK52rV0HWp7jVKJXDQ2s) | 2:38 | 2021-05-17 | 2022-01-30 |
@@ -2198,6 +2198,7 @@
 | [Υ\. 2 DIAMANTS](https://open.spotify.com/track/1swQocGVyXMAamWDjNzoLx) | [Damso](https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie) | [QALF infinity](https://open.spotify.com/album/2Cv2mrKMRyYuXJTlQmY4hj) | 3:17 | 2021-04-30 | 2021-05-07 |
 | [Φ\. THEVIE RADIO](https://open.spotify.com/track/4URf8X1z0ZGaPemh0dKx2M) | [Damso](https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie) | [QALF infinity](https://open.spotify.com/album/2Cv2mrKMRyYuXJTlQmY4hj) | 3:54 | 2021-04-30 | 2021-05-06 |
 | [أفشتني](https://open.spotify.com/track/0TLJPWdBF6S1dLrPixXWMV) | [Shinigami](https://open.spotify.com/artist/0ENNdQNQ6dlTit1exQNrL0), [Furelise](https://open.spotify.com/artist/1qqig14uI7sLKGGzYnutyn) | [أفشتني](https://open.spotify.com/album/4sVSTpSXH7u7MCsXEkTlHy) | 3:25 | 2025-06-08 | 2025-10-02 |
+| [الكاس اللول جاني مهول](https://open.spotify.com/track/0KP2EoPkKxWMACUl2yE7up) | [cheb hichem tgv](https://open.spotify.com/artist/51x7CCiIgcn2FriqN2KzYs) | [الكاس اللول جاني مهول](https://open.spotify.com/album/1glCArTQoWwpGn77drc52C) | 6:37 | 2026-11-28 |  |
 | [بالهدى](https://open.spotify.com/track/0aDZlrKCeRuZSSg6SXDXMF) | [Ta Ha](https://open.spotify.com/artist/63gB2Rrr0fOcwBa4zEspU4) | [بالهدى](https://open.spotify.com/album/5k3Z3I40E3EXZSoVJgRZpc) | 3:57 | 2023-02-23 | 2023-05-28 |
 | [بتمنى أنساك](https://open.spotify.com/track/0Rv0N34JIc3XGK5x2ohPOG) | [Sherine](https://open.spotify.com/artist/2Wk167T0fY1fABsHM5qFcI) | [بتمنى أنساك](https://open.spotify.com/album/2qjCon1r5mx9dxpMLwwDuG) | 2:59 | 2025-06-27 | 2025-07-03 |
 | [درجة درجة](https://open.spotify.com/track/1GrF2SzPPCOVyWHEhUrKUU) | [Lefaa](https://open.spotify.com/artist/0RmVpYw1xZbaawRQlwNGHW), [Amine Semma](https://open.spotify.com/artist/4DxhnaiklqCU8TSbG4UQrd) | [درجة درجة](https://open.spotify.com/album/3GJ9zOwjUAmZwOcazZLIYl) | 2:18 | 2022-03-15 | 2022-04-09 |

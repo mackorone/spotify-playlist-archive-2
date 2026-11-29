@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 288 likes - 5,596 songs - 13 day 1 hr 2 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 288 likes - 5,598 songs - 13 day 1 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5604,5 +5604,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5594 | [Rab Jaane](https://open.spotify.com/track/0SmcApIMWTjgoRBqW15VgC) | [Digital Pandit](https://open.spotify.com/artist/2bvkbJhJKy40qcIipIbPjT) | [Rab Jaane](https://open.spotify.com/album/0YVGgaTRONMmAbJyJErKZR) | 3:31 |
 | 5595 | [Like Before](https://open.spotify.com/track/4melEigmN3Xo9wEeKIdpkk) | [Sicadia](https://open.spotify.com/artist/5gvL3hu4dmzLxYv1MIcPrh) | [Wonder by the Wayside](https://open.spotify.com/album/4ki18fKpFpsyNCEUy9wjEZ) | 4:10 |
 | 5596 | [Lyla](https://open.spotify.com/track/6R1kX4N29DqQyCBP4UVfmx) | [The Mayfield Four](https://open.spotify.com/artist/05NCiWxfvfgFSzPxwGq0rp) | [Second Skin](https://open.spotify.com/album/1V45qWyrMRLOW500izE2KM) | 3:00 |
+| 5597 | [Mi Jesús](https://open.spotify.com/track/0Q2glkew4IMI508yNX6Hyk) | [A su voz creadora](https://open.spotify.com/artist/1hN5zcgDGT6IVPoskkglvl) | [Mi Jesús](https://open.spotify.com/album/3d7UGCXFXt0loCvDD7xJpQ) | 3:54 |
+| 5598 | [Wine Sound](https://open.spotify.com/track/3yoAVng4IzQXjo8ZRuxm6t) | [WINE SOUND](https://open.spotify.com/artist/1BA0Y1sowD4bze4nVOhlVk) | [Wine Sound](https://open.spotify.com/album/0D2iL8L6DCSRmFdAAq4L8M) | 2:45 |
 
-Snapshot ID: `AAALLBgB+eetP2paDLZkuQJ0P0rzkQ+m`
+Snapshot ID: `AAALLi52B9EX04TL8/7FqO8E3krsYPWG`

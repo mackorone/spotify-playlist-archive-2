@@ -4,7 +4,7 @@
 
 > Aktuell musik med etablerade och intressanta artister.
 
-666 songs - 1 day 15 hr 25 min
+667 songs - 1 day 15 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -85,7 +85,7 @@
 | [Brandalsund](https://open.spotify.com/track/4YSgUGFpznFJt9bfBmIn72) | [Adolphson & Falk](https://open.spotify.com/artist/2PGhx95sJF2XfZyOyrDFo0), [Peder af Ugglas](https://open.spotify.com/artist/0BShcQJsGOlh0CxBK24Q43) | [Brandalsund](https://open.spotify.com/album/6eGmbGKoEUJOCD40SbPQOI) | 4:26 | 2024-06-27 | 2024-08-16 |
 | [Breaking Up Is Hard To Do](https://open.spotify.com/track/7BMEbFtMbTuacawRXMQ0kC) | [Charlotte Perrelli](https://open.spotify.com/artist/39Waq6UmqYCBEuyv8M8kjl), [Andreas Weise](https://open.spotify.com/artist/0G74PWccc2UbEEHNKVVaKB) | [Breaking Up Is Hard To Do](https://open.spotify.com/album/6jhOWJ2x7JfrO8b9CQ20CU) | 4:25 | 2026-02-12 | 2026-02-20 |
 | [Bron](https://open.spotify.com/track/4KT53sRdagBGBXMFDiwb6K) | [Arvid Nero](https://open.spotify.com/artist/3f0ldp5c4bOfR1zVcaFYew) | [Bron](https://open.spotify.com/album/6Um07e76S7DUZQCCIiOQrq) | 3:58 | 2026-10-29 |  |
-| [By and By](https://open.spotify.com/track/5JZ07LF0eSj9rgmGNlrLjl) | [The Magnolia](https://open.spotify.com/artist/6tn9l68c9srJn5o3pXx2Fb) | [By and By](https://open.spotify.com/album/3BSJ4y4c2ktgyM9vqqMdDZ) | 3:28 | 2026-06-11 |  |
+| [By and By](https://open.spotify.com/track/5JZ07LF0eSj9rgmGNlrLjl) | [The Magnolia](https://open.spotify.com/artist/6tn9l68c9srJn5o3pXx2Fb) | [By and By](https://open.spotify.com/album/3BSJ4y4c2ktgyM9vqqMdDZ) | 3:28 | 2026-06-11 | 2026-11-29 |
 | [Bästa kebaben i hela stan](https://open.spotify.com/track/01yyVpq4GDYpkrZcTP66qG) | [Magnus Uggla](https://open.spotify.com/artist/30j6YCWLSp59jLF7yIYZWq) | [Bästa kebaben i hela stan](https://open.spotify.com/album/6lEITJg0VAAicMzH4SIdm2) | 3:35 | 2024-06-27 | 2024-08-23 |
 | [Bättre här](https://open.spotify.com/track/3zqfcyKhCA4STL9qI4NmAL) | [Linnea Henriksson](https://open.spotify.com/artist/3IsULVZIf4iGp9ExB7yJVq) | [Bättre här](https://open.spotify.com/album/1wXJmcfz165NY32SoEaSVn) | 3:08 | 2025-09-18 | 2026-05-31 |
 | [California Sober \(Feat\. Chris Stapleton\)](https://open.spotify.com/track/1SPI4AlK4121PEQPGSpdcY) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Chris Stapleton](https://open.spotify.com/artist/4YLtscXsxbVgi031ovDDdh) | [F\-1 Trillion](https://open.spotify.com/album/4BbsHmXEghoPPevQjPnHXx) | 3:24 | 2024-08-15 | 2025-04-04 |
@@ -648,6 +648,7 @@
 | [When Lights Go Down](https://open.spotify.com/track/4fIO2zmiM0AyzE1RfIl6UP) | [Sophie Zelmani](https://open.spotify.com/artist/59hh4MU8JBy0tvPlhz5fzk) | [30](https://open.spotify.com/album/6nwnSLk7ue6UM1UIc5KXAz) | 3:20 | 2025-11-27 | 2026-04-27 |
 | [When The Time Is Right](https://open.spotify.com/track/0hXJB5pUpO7BpYK6uQVaLr) | [Dirty Loops](https://open.spotify.com/artist/5Apl0wL4OwNUDYkx69rMDQ) | [When The Time Is Right](https://open.spotify.com/album/2Ly57SAO3RbzXWXaR3C1tY) | 4:45 | 2024-10-03 | 2025-01-12 |
 | [Whenever Until Forever](https://open.spotify.com/track/37EADDLCH83KNNW0ydwhNO) | [Andreas Aleman](https://open.spotify.com/artist/5ZHdPTW1cR0FD0HMBY0Zd3) | [Whenever Until Forever](https://open.spotify.com/album/5Usc0cjLbxZIYTHITrYzpH) | 3:44 | 2024-06-27 | 2024-08-30 |
+| [Where It Hurts](https://open.spotify.com/track/4iH7pAwprx7RPoIM2yEkQI) | [Jill Johnson](https://open.spotify.com/artist/2aaGbpl5Y2ykZsNFZM6ofw) | [Where It Hurts](https://open.spotify.com/album/7tIPlpdRMKyOXAvyCmlwoX) | 3:35 | 2026-11-26 |  |
 | [While you got me](https://open.spotify.com/track/5PdQumvviy93cyBdHBWDX6) | [Jill Johnson](https://open.spotify.com/artist/2aaGbpl5Y2ykZsNFZM6ofw) | [While you got me](https://open.spotify.com/album/0sbOXyjXYj46ROvkWKLHkQ) | 3:31 | 2025-05-01 | 2026-01-04 |
 | [Whirlwind](https://open.spotify.com/track/1avlmOsNBhIaHDxpEOPQYz) | [Lainey Wilson](https://open.spotify.com/artist/6tPHARSq45lQ8BSALCfkFC) | [Whirlwind](https://open.spotify.com/album/3YJeGDPwWmpqxm5xlIqjO8) | 4:00 | 2024-08-22 | 2025-04-11 |
 | [Whiskey Tears II](https://open.spotify.com/track/2mbUnUhOkGnFfSE6uW8kl2) | [Mike Äpt](https://open.spotify.com/artist/2OPYiATrhxvLoSXgo7XQka) | [Whiskey Tears II](https://open.spotify.com/album/7HUXMttweSAC9mzBUtDIu2) | 2:56 | 2025-01-09 | 2025-05-18 |

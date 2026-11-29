@@ -1,13 +1,33 @@
 {
   "description": "This is Bj\u00f6rk. The essential tracks, all in one playlist.",
-  "num_followers": 157799,
+  "num_followers": 157820,
   "original_name": "This Is Bj\u00f6rk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awd2gAAAAABOWjW0ztBNuNRY5e6sy/aZ",
+  "snapshot_id": "awjIAAAAAADmk0a+37nS/fO1oZZVgkra",
   "tracks": [
+    {
+      "added_at": null,
+      "album": {
+        "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
+        "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        },
+        {
+          "name": "The Hamrahl\u00ed\u00f0 Choir",
+          "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
+        }
+      ],
+      "duration_ms": 268977,
+      "name": "Unravel - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/4avWxQsb8ocQtdLdSNh9lR"
+    },
     {
       "added_at": null,
       "album": {
@@ -59,22 +79,6 @@
       "duration_ms": 154954,
       "name": "Berghain - Remix",
       "url": "https://open.spotify.com/track/7CI5IAi2z70tyJIVXxsHfw"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Homogenic",
-        "url": "https://open.spotify.com/album/0h19Ty9F2Ma8pKkRdx17UT"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 201800,
-      "name": "Unravel",
-      "url": "https://open.spotify.com/track/6JrmglKffvzzCZCtMEdUtk"
     },
     {
       "added_at": null,
@@ -751,6 +755,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "It's In Our Hands, Vol. 1",
+        "url": "https://open.spotify.com/album/7IvjcEpEvLFyKHdVitHznU"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 257519,
+      "name": "It's In Our Hands",
+      "url": "https://open.spotify.com/track/4ees9PXZMGc8kd7yICKHfG"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Utopia",
         "url": "https://open.spotify.com/album/0lCGnNzATPLJ0esTn8FrNs"
       },
@@ -767,22 +787,6 @@
       "duration_ms": 305703,
       "name": "Blissing Me",
       "url": "https://open.spotify.com/track/7FViqcH4AgoFG1JbzGk9HC"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "It's In Our Hands, Vol. 1",
-        "url": "https://open.spotify.com/album/7IvjcEpEvLFyKHdVitHznU"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 257519,
-      "name": "It's In Our Hands",
-      "url": "https://open.spotify.com/track/4ees9PXZMGc8kd7yICKHfG"
     },
     {
       "added_at": null,

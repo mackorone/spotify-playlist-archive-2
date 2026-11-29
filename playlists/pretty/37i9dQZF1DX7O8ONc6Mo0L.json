@@ -1,12 +1,12 @@
 {
   "description": "Relaxe com hinos ac\u00fasticos. Foto: Fernandinho",
-  "num_followers": 390210,
+  "num_followers": 390252,
   "original_name": "Gospel Ac\u00fastico",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFiEOxoIPHd4DZXs2CeBGZ9KDQn3",
+  "snapshot_id": "AAAAAJNu2MmDHQK1yYeUsHrnRERlEL3f",
   "tracks": [
     {
       "added_at": "2026-11-20 13:09:55",
@@ -351,18 +351,22 @@
     {
       "added_at": "2026-11-20 13:09:55",
       "album": {
-        "name": "Lukas Agustinho (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/5APvOGecNpXVX7A147Nj2b"
+        "name": "Ningu\u00e9m Explica Deus",
+        "url": "https://open.spotify.com/album/0rtnasiLRIz9jg94tmwTU3"
       },
       "artists": [
         {
-          "name": "Lukas Agustinho",
-          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
+          "name": "Clovis Pinho",
+          "url": "https://open.spotify.com/artist/703PFYg5UbYSaUKry9NWhF"
+        },
+        {
+          "name": "Ton Carfi",
+          "url": "https://open.spotify.com/artist/4IefiwlkKHUFoRdBsGj756"
         }
       ],
-      "duration_ms": 139880,
-      "name": "Ele \u00e9 Exaltado - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/5Z1bAuX0pHETilmLlmUoFa"
+      "duration_ms": 301623,
+      "name": "Ningu\u00e9m Explica Deus",
+      "url": "https://open.spotify.com/track/4tKdITTT7wvJNvl8c5Qoth"
     },
     {
       "added_at": "2026-11-20 13:09:55",
@@ -383,22 +387,18 @@
     {
       "added_at": "2026-11-20 13:09:55",
       "album": {
-        "name": "Ningu\u00e9m Explica Deus",
-        "url": "https://open.spotify.com/album/0rtnasiLRIz9jg94tmwTU3"
+        "name": "Lukas Agustinho (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/5APvOGecNpXVX7A147Nj2b"
       },
       "artists": [
         {
-          "name": "Clovis Pinho",
-          "url": "https://open.spotify.com/artist/703PFYg5UbYSaUKry9NWhF"
-        },
-        {
-          "name": "Ton Carfi",
-          "url": "https://open.spotify.com/artist/4IefiwlkKHUFoRdBsGj756"
+          "name": "Lukas Agustinho",
+          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
         }
       ],
-      "duration_ms": 301623,
-      "name": "Ningu\u00e9m Explica Deus",
-      "url": "https://open.spotify.com/track/4tKdITTT7wvJNvl8c5Qoth"
+      "duration_ms": 139880,
+      "name": "Ele \u00e9 Exaltado - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/5Z1bAuX0pHETilmLlmUoFa"
     },
     {
       "added_at": "2026-11-20 13:09:55",
@@ -439,22 +439,6 @@
     {
       "added_at": "2026-11-20 13:09:55",
       "album": {
-        "name": "Algo Novo (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/5mT4Ohgb4ZJe2AN22B62mG"
-      },
-      "artists": [
-        {
-          "name": "Lukas Agustinho",
-          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
-        }
-      ],
-      "duration_ms": 217826,
-      "name": "Algo Novo - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/7xIoYG2DgfZ92SkIzHZzXm"
-    },
-    {
-      "added_at": "2026-11-20 13:09:55",
-      "album": {
         "name": "Confiar em Deus - Spotify Singles",
         "url": "https://open.spotify.com/album/44LijlMAyaGINUQkTYg5xs"
       },
@@ -483,6 +467,22 @@
       "duration_ms": 304477,
       "name": "Pode Morar Aqui - Ac\u00fastico",
       "url": "https://open.spotify.com/track/2TwohRKItIZe5bnJkQXQyU"
+    },
+    {
+      "added_at": "2026-11-20 13:09:55",
+      "album": {
+        "name": "Algo Novo (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/5mT4Ohgb4ZJe2AN22B62mG"
+      },
+      "artists": [
+        {
+          "name": "Lukas Agustinho",
+          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
+        }
+      ],
+      "duration_ms": 217826,
+      "name": "Algo Novo - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/7xIoYG2DgfZ92SkIzHZzXm"
     },
     {
       "added_at": "2026-11-20 13:09:55",
@@ -823,22 +823,6 @@
     {
       "added_at": "2026-11-20 13:09:55",
       "album": {
-        "name": "Segure Minhas M\u00e3os (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/2Ks64dAaTIMAa0AaPoCXhY"
-      },
-      "artists": [
-        {
-          "name": "Jhonas Serra",
-          "url": "https://open.spotify.com/artist/0WsTM0BMHTqJM5M7EGX4EH"
-        }
-      ],
-      "duration_ms": 437014,
-      "name": "Segure Minhas M\u00e3os - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/0bVh7xl9MWYCmLI2GfmjCx"
-    },
-    {
-      "added_at": "2026-11-20 13:09:55",
-      "album": {
         "name": "Voz e Viol\u00e3o (Ac\u00fastico)",
         "url": "https://open.spotify.com/album/6glr1kILyy9z47Uz4BkVFz"
       },
@@ -851,6 +835,22 @@
       "duration_ms": 244917,
       "name": "Eu Prefiro Adorar - Ac\u00fastico",
       "url": "https://open.spotify.com/track/6XDaefR7b2nX6seYVYcnQ2"
+    },
+    {
+      "added_at": "2026-11-20 13:09:55",
+      "album": {
+        "name": "Segure Minhas M\u00e3os (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/2Ks64dAaTIMAa0AaPoCXhY"
+      },
+      "artists": [
+        {
+          "name": "Jhonas Serra",
+          "url": "https://open.spotify.com/artist/0WsTM0BMHTqJM5M7EGX4EH"
+        }
+      ],
+      "duration_ms": 437014,
+      "name": "Segure Minhas M\u00e3os - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/0bVh7xl9MWYCmLI2GfmjCx"
     },
     {
       "added_at": "2026-11-20 13:09:55",
@@ -1023,22 +1023,6 @@
     {
       "added_at": "2026-11-20 13:09:55",
       "album": {
-        "name": "N\u00e3o Mais Escravos (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/1LC96GSyEYHJaKg6314wB3"
-      },
-      "artists": [
-        {
-          "name": "Lukas Agustinho",
-          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
-        }
-      ],
-      "duration_ms": 246506,
-      "name": "N\u00e3o Mais Escravos - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/0NW8ucEVIPzLRp4zBhJyv4"
-    },
-    {
-      "added_at": "2026-11-20 13:09:55",
-      "album": {
         "name": "Ele \u00c9 Exaltado (Ac\u00fastico)",
         "url": "https://open.spotify.com/album/5IDjJqDcj4Xr5r56HXBYWI"
       },
@@ -1055,6 +1039,22 @@
       "duration_ms": 135000,
       "name": "Ele \u00c9 Exaltado - Ac\u00fastico",
       "url": "https://open.spotify.com/track/7dZ19T2Sn5ZRUKeIqRakF1"
+    },
+    {
+      "added_at": "2026-11-20 13:09:55",
+      "album": {
+        "name": "N\u00e3o Mais Escravos (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/1LC96GSyEYHJaKg6314wB3"
+      },
+      "artists": [
+        {
+          "name": "Lukas Agustinho",
+          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
+        }
+      ],
+      "duration_ms": 246506,
+      "name": "N\u00e3o Mais Escravos - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/0NW8ucEVIPzLRp4zBhJyv4"
     },
     {
       "added_at": "2026-11-20 13:09:55",
@@ -1123,22 +1123,6 @@
     {
       "added_at": "2026-11-20 13:09:55",
       "album": {
-        "name": "Em Teus Bra\u00e7os (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/6tnVUVvyThn4CyA8gO8Oik"
-      },
-      "artists": [
-        {
-          "name": "Lukas Agustinho",
-          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
-        }
-      ],
-      "duration_ms": 255600,
-      "name": "Em Teus Bra\u00e7os - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/3prDqIeQ71JN430YOl55eB"
-    },
-    {
-      "added_at": "2026-11-20 13:09:55",
-      "album": {
         "name": "Medley Ac\u00fastico: Pra Sempre Vou Te Amar Jesus / Dna de Maria (Ao Vivo)",
         "url": "https://open.spotify.com/album/6bpS7bdLRXW7NIVNQOLJCW"
       },
@@ -1159,6 +1143,22 @@
       "duration_ms": 261936,
       "name": "Medley Ac\u00fastico: Pra Sempre Vou Te Amar Jesus / Dna de Maria - Ao Vivo",
       "url": "https://open.spotify.com/track/3Plrwm0cuHif9e4FfA8Y3g"
+    },
+    {
+      "added_at": "2026-11-20 13:09:55",
+      "album": {
+        "name": "Em Teus Bra\u00e7os (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/6tnVUVvyThn4CyA8gO8Oik"
+      },
+      "artists": [
+        {
+          "name": "Lukas Agustinho",
+          "url": "https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O"
+        }
+      ],
+      "duration_ms": 255600,
+      "name": "Em Teus Bra\u00e7os - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/3prDqIeQ71JN430YOl55eB"
     },
     {
       "added_at": "2026-11-20 13:09:55",

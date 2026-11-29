@@ -4,7 +4,7 @@
 
 > Aquele som que é pura brisa\. 🍃 Foto: Drik Barbosa
 
-550 songs - 1 day 4 hr 30 min
+551 songs - 1 day 4 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -59,6 +59,7 @@
 | [Baile Charme \- Ao Vivo](https://open.spotify.com/track/55nT7v7CtFduUP7A1CEZvA) | [LUDMILLA](https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi) | [Numanice \#3 \(Ao Vivo\)](https://open.spotify.com/album/2uNEA9woVB0GKJuv4vA9Af) | 2:30 | 2024-02-23 | 2024-03-23 |
 | [Baixinha Marrenta](https://open.spotify.com/track/30mYXNYklxnOvARxXYUkgQ) | [Micael](https://open.spotify.com/artist/6GebSQv9yjXJND5hHIaQfY) | [Baixinha Marrenta](https://open.spotify.com/album/0l1tEXSTHyGjDKiLIrYKl1) | 3:04 | 2022-10-07 | 2022-10-29 |
 | [Baião de Dois](https://open.spotify.com/track/2NpwZ1TSdsvIskfA2NB3so) | [Orgânico](https://open.spotify.com/artist/5UOOgRWguRmVZo1voJuQpf), [Léo Casa 1](https://open.spotify.com/artist/5CLH6SMhWas8Ed7W9YZjJD), [SóCIRO](https://open.spotify.com/artist/3rS2eMg4fwgs0ViHxkxuUz), [VNegreen](https://open.spotify.com/artist/6wqRhQBrvbrjle8kCuEDRG), [TK](https://open.spotify.com/artist/3BZG7SUknCMhBAKY4Doe0j) | [Baião de Dois](https://open.spotify.com/album/7bTDuqJds2OPlvZW4KRjpM) | 3:39 | 2023-08-11 | 2023-09-02 |
+| [Banco De Trás](https://open.spotify.com/track/3nXy8hXNDKFPqcoWmb6odS) | [juje](https://open.spotify.com/artist/3NzADmDhxyvvpIH2D0vCJb), [Gomesz](https://open.spotify.com/artist/64F5dm6rUZ1e80A7y7PZvw) | [Banco De Trás](https://open.spotify.com/album/3jxAmtuA0KkQrJEl9WtqeB) | 2:43 | 2026-11-27 |  |
 | [BAND AID](https://open.spotify.com/track/559wvblkF220hUMBLzPPkm) | [Nairo](https://open.spotify.com/artist/1D8czLMHw5DiZCQGd6xHXa), [Matheus Fernandes](https://open.spotify.com/artist/37mqXU98U5GmH5ZDtlHM1c) | [BAND AID](https://open.spotify.com/album/3c5Ss0F9cGs948GxcUYbWe) | 2:37 | 2023-04-14 | 2023-06-24 |
 | [Bandida](https://open.spotify.com/track/3gs7uYFl24VspXdi39Yy6l) | [Melly](https://open.spotify.com/artist/7a7n9ka0Mnevq19mOU8tcW) | [Bandida](https://open.spotify.com/album/1J4tkcMXQloJN4oWGH96JY) | 3:27 | 2023-12-01 | 2024-01-20 |
 | [Banho de Sol](https://open.spotify.com/track/6yoAW4zcYOKiIoWpEqwtaE) | [Drik Barbosa](https://open.spotify.com/artist/1VJZvjGu80pBwk0qeJz8ZR), [outro lado](https://open.spotify.com/artist/3QmFq43WZx7c0kgBHLgVX6) | [Lótus](https://open.spotify.com/album/2MmihnLyHR6arfyTpB4KId) | 2:43 | 2026-09-18 |  |
@@ -77,7 +78,7 @@
 | [cABeçA De VEnTo](https://open.spotify.com/track/7xehHTNvc8fQEbNDfoE16P) | [Elana Dara](https://open.spotify.com/artist/4wh03gpwWgB5koOyZr8XxB) | [cABeçA De VEnTo](https://open.spotify.com/album/2giZ7WnTkyie1TJJOoTEPX) | 2:45 | 2023-03-10 | 2023-03-25 |
 | [Cachimbo da Paz 2](https://open.spotify.com/track/2ZeG4NqS9tRoUa6LGjAP2I) | [Gabriel O Pensador](https://open.spotify.com/artist/5BWqFYIPTnFx3OPWOoJvmD), [Lulu Santos](https://open.spotify.com/artist/0A1oy7PC7fdzURgaLaWkL1), [Xamã](https://open.spotify.com/artist/5YwzDz4RJfTiMHS4tdR5Lf) | [Antídoto Pra Todo Tipo de Veneno](https://open.spotify.com/album/5564Nl3uMeEUisl4Vz7JXK) | 4:42 | 2023-08-18 | 2023-09-30 |
 | [Caio em Ti](https://open.spotify.com/track/2Hw1eLrbRhLedmvmcxxsoV) | [Caio Prado](https://open.spotify.com/artist/5VR80ewg2Ki9zuaAkUkxxt), [Mousik](https://open.spotify.com/artist/0QTxqtxb1Ynangd0fpm3PM) | [Caio em Ti](https://open.spotify.com/album/1TcTGElHC9VMOq5yg5rpuF) | 2:35 | 2024-01-26 | 2024-02-24 |
-| [Cairo](https://open.spotify.com/track/6wpqAxnc59HZ4WbdPzLjam) | [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH), [Bernardo Massot](https://open.spotify.com/artist/64Rw1nS5vpvQHvuy9dKsRY) | [Cairo](https://open.spotify.com/album/38JxNquNHXzRAERGj6Ibti) | 3:25 | 2024-08-09 |  |
+| [Cairo](https://open.spotify.com/track/6wpqAxnc59HZ4WbdPzLjam) | [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH), [Bernardo Massot](https://open.spotify.com/artist/64Rw1nS5vpvQHvuy9dKsRY) | [Cairo](https://open.spotify.com/album/38JxNquNHXzRAERGj6Ibti) | 3:25 | 2024-08-09 | 2026-11-29 |
 | [Calma Zé \(versão do mato\)](https://open.spotify.com/track/25j65WWQsSUhgbXGJSbxAi) | [Hot](https://open.spotify.com/artist/6UiNFle7UUqz6t9x8A6i0A) | [Calma Zé \(versão do mato\)](https://open.spotify.com/album/0ZDn9Z3IhB77qcNmM7ZI06) | 4:13 | 2023-09-22 | 2023-10-28 |
 | [Calo na Garganta](https://open.spotify.com/track/74DqyBE9PKIcTEeFNBC3Jy) | [Flerte Flamingo](https://open.spotify.com/artist/7zdaWFrCzl1h0jmDGt9Qih) | [Calo na Garganta](https://open.spotify.com/album/0Me3dnywxrJaEYJupOKnZv) | 4:28 | 2022-10-14 | 2022-12-03 |
 | [calor do momento](https://open.spotify.com/track/66nRZPGdQWXZhTSfvpIFDS) | [Os Garotin](https://open.spotify.com/artist/6aMpeys8CsM9RuRR74RNMP), [Anchietx](https://open.spotify.com/artist/0Ld8rJ0rdAEAi2oe6seDEp), [Cupertino](https://open.spotify.com/artist/5olhfQdhVAQny8TB3eZrwD), [Leo Guima](https://open.spotify.com/artist/4i6YMhe65eKTuSFRKq0X1d) | [OS GAROTIN DE SÃO GONÇALO](https://open.spotify.com/album/07C0GZEXLAELHVNkBNeVXZ) | 3:19 | 2024-05-10 | 2025-07-26 |

@@ -1435,6 +1435,32 @@
     },
     {
       "album": {
+        "name": "SAMPE BAWAH",
+        "url": "https://open.spotify.com/album/6TtEkW8Xzw268TEccHU77m"
+      },
+      "artists": [
+        {
+          "name": "INDAHKUS",
+          "url": "https://open.spotify.com/artist/1O4yyjVsY0VUpGMZiK7zNB"
+        },
+        {
+          "name": "Ramengvrl",
+          "url": "https://open.spotify.com/artist/0AsbBukUWcA4lJT5ARtlgQ"
+        },
+        {
+          "name": "dia",
+          "url": "https://open.spotify.com/artist/6WgjNWwGACXaBy7NZripBu"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181428,
+      "name": "SAMPE BAWAH",
+      "url": "https://open.spotify.com/track/5km1LUVUHnGlPpGvpKNsjM"
+    },
+    {
+      "album": {
         "name": "Can't Speak English",
         "url": "https://open.spotify.com/album/6mi1RxPYbLPUw1gMWVsRQc"
       },
@@ -1746,7 +1772,7 @@
       ],
       "date_added": "2025-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 182727,
       "name": "WOMEN \u6211\u5011 (feat. Ramengvrl)",
       "url": "https://open.spotify.com/track/6dnmu3KE5rm82eOSejssef"

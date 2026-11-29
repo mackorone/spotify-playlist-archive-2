@@ -2779,6 +2779,24 @@
     },
     {
       "album": {
+        "name": "Iperborea Vol.1",
+        "url": "https://open.spotify.com/album/6bB7FULYQlQwci2DZDrxTX"
+      },
+      "artists": [
+        {
+          "name": "Obsoletha",
+          "url": "https://open.spotify.com/artist/6qDfjOqJJ4H8mMdGRDWwY7"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189102,
+      "name": "Anti-Crush",
+      "url": "https://open.spotify.com/track/2ETU6How5u68dwlF6sittW"
+    },
+    {
+      "album": {
         "name": "Sulphur Moon",
         "url": "https://open.spotify.com/album/2MGtiDm0n79VzZhCqXZ8wF"
       },
@@ -4700,7 +4718,7 @@
       ],
       "date_added": "2026-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 199625,
       "name": "Be cool",
       "url": "https://open.spotify.com/track/2QERQh2OPxMrZMgkqx3PU6"
@@ -8256,7 +8274,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 139993,
       "name": "Careless",
       "url": "https://open.spotify.com/track/5NpUGdIRNFRs0LCKEmzgNh"
@@ -10574,7 +10592,7 @@
       ],
       "date_added": "2026-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 197163,
       "name": "Crimson Pill",
       "url": "https://open.spotify.com/track/7mqWgxamDzNR9HSqJKA6aO"
@@ -10690,7 +10708,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 161680,
       "name": "CRUISE",
       "url": "https://open.spotify.com/track/7BUdOGrolOQZpGsZSuXmDD"
@@ -10860,10 +10878,32 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 300254,
       "name": "Cuori di ferro",
       "url": "https://open.spotify.com/track/0OsqfvobM2EgciwbIMVjP6"
+    },
+    {
+      "album": {
+        "name": "Cup Of Gold",
+        "url": "https://open.spotify.com/album/5VAf9i458xyDguAqmVsL9O"
+      },
+      "artists": [
+        {
+          "name": "Pixel Cheeks",
+          "url": "https://open.spotify.com/artist/38s6LB2uIGgEcLd0AqaYsD"
+        },
+        {
+          "name": "<3oy",
+          "url": "https://open.spotify.com/artist/64FfFRhRkZQMle75AmAzWp"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144374,
+      "name": "Cup Of Gold",
+      "url": "https://open.spotify.com/track/1R7PW705EhY3Xswrgg67wv"
     },
     {
       "album": {
@@ -11343,7 +11383,7 @@
         },
         {
           "name": "Caroline Carr",
-          "url": "https://open.spotify.com/artist/0zQML4Hss4AkxbmnZ1dcCV"
+          "url": "https://open.spotify.com/artist/1eK9noVuswXbsUGPOxJ6h1"
         }
       ],
       "date_added": "2026-11-27",
@@ -14160,7 +14200,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 178560,
       "name": "Dummy Yummy",
       "url": "https://open.spotify.com/track/5ACtJefbXW9dKgXfv6zDeP"
@@ -14582,7 +14622,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 232809,
       "name": "El Abismo - La Puerta Remix",
       "url": "https://open.spotify.com/track/2Oze4iTIxqdTGPfeFTWrtE"
@@ -22474,7 +22514,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 201290,
       "name": "HIGH BEAM",
       "url": "https://open.spotify.com/track/1wykpKyuNZHKNwzryF3dW5"
@@ -24170,7 +24210,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 166000,
       "name": "I Don't Know",
       "url": "https://open.spotify.com/track/500vjL5dNJ0sd5aqoYp1X0"
@@ -40404,7 +40444,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 188338,
       "name": "Perfect",
       "url": "https://open.spotify.com/track/2ayDYzqfwfULlig1Wo1Bxa"
@@ -44024,7 +44064,7 @@
       ],
       "date_added": "2026-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 175609,
       "name": "Running Circles",
       "url": "https://open.spotify.com/track/47yGQlBcSnEIzz5G3645K4"
@@ -48412,7 +48452,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 158906,
       "name": "Start",
       "url": "https://open.spotify.com/track/1SRdADFhmXCc0wbGPOLdIe"
@@ -51766,7 +51806,7 @@
       ],
       "date_added": "2026-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 262931,
       "name": "The Flame (Party on Earth Version)",
       "url": "https://open.spotify.com/track/4WcSAXV6m7OScYZcutCam7"
@@ -53568,7 +53608,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 200527,
       "name": "This Is All You Got",
       "url": "https://open.spotify.com/track/0cVu0II82uqSKHdA5pJjVB"
@@ -54376,7 +54416,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 205450,
       "name": "To Find You",
       "url": "https://open.spotify.com/track/0MBazGV7Kw3TH9rFQNYMNW"
@@ -56924,7 +56964,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 186093,
       "name": "Voy de Farol - Bossa Lounge Version",
       "url": "https://open.spotify.com/track/0HSIJD7TKJqWKem2FLbXBU"
@@ -57400,7 +57440,7 @@
       ],
       "date_added": "2026-09-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 185176,
       "name": "WARNING",
       "url": "https://open.spotify.com/track/1XAymPdjKe5BhcRblNExsX"
@@ -61874,6 +61914,24 @@
       "duration_ms": 392009,
       "name": "\u00c1gua Viva",
       "url": "https://open.spotify.com/track/2GGf3fne4G1MZB8WlZaRri"
+    },
+    {
+      "album": {
+        "name": "Ai wa Itakunai Hazu",
+        "url": "https://open.spotify.com/album/1W6P77eOAND6bBHz7ToNPO"
+      },
+      "artists": [
+        {
+          "name": "Krey Galin",
+          "url": "https://open.spotify.com/artist/6Dsc7EoynW9ocyHnPfAQ19"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247160,
+      "name": "\u00c7a Fait Mal",
+      "url": "https://open.spotify.com/track/00MkSF43WK3G0GF1b7TpGb"
     },
     {
       "album": {

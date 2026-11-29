@@ -1,6 +1,6 @@
 {
   "description": "You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now. \ud83e\udea9\ud83d\udd7a\ud83c\udffd",
-  "num_followers": 242202,
+  "num_followers": 242238,
   "original_name": "Christian Dance",
   "owner": {
     "name": "Spotify",
@@ -295,18 +295,26 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "GRACE!",
-        "url": "https://open.spotify.com/album/1sKNlt0ATgaUIlxfh9k5ND"
+        "name": "My Help Comes from the Lord",
+        "url": "https://open.spotify.com/album/6o8NMn2fp0LA4yIPKexsvP"
       },
       "artists": [
         {
-          "name": "ZOE Music",
-          "url": "https://open.spotify.com/artist/468p12FvjFTfWvyxLbIL3q"
+          "name": "Divine Vibes",
+          "url": "https://open.spotify.com/artist/1kFqhDKe9gxlRWrrgZxtt7"
+        },
+        {
+          "name": "Circanineti",
+          "url": "https://open.spotify.com/artist/32MTX0JRGzSVe8CM158bEn"
+        },
+        {
+          "name": "Charlotte Adelle",
+          "url": "https://open.spotify.com/artist/0vcKygkWT9xuezIG3mSUTy"
         }
       ],
-      "duration_ms": 208845,
-      "name": "GRACE!",
-      "url": "https://open.spotify.com/track/1f89q0MxUcKom3ACcbSfFR"
+      "duration_ms": 177701,
+      "name": "My Help Comes from the Lord",
+      "url": "https://open.spotify.com/track/7vsLRdQ5YCN2SJWSTWHfu6"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -331,26 +339,18 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "My Help Comes from the Lord",
-        "url": "https://open.spotify.com/album/6o8NMn2fp0LA4yIPKexsvP"
+        "name": "GRACE!",
+        "url": "https://open.spotify.com/album/1sKNlt0ATgaUIlxfh9k5ND"
       },
       "artists": [
         {
-          "name": "Divine Vibes",
-          "url": "https://open.spotify.com/artist/1kFqhDKe9gxlRWrrgZxtt7"
-        },
-        {
-          "name": "Circanineti",
-          "url": "https://open.spotify.com/artist/32MTX0JRGzSVe8CM158bEn"
-        },
-        {
-          "name": "Charlotte Adelle",
-          "url": "https://open.spotify.com/artist/0vcKygkWT9xuezIG3mSUTy"
+          "name": "ZOE Music",
+          "url": "https://open.spotify.com/artist/468p12FvjFTfWvyxLbIL3q"
         }
       ],
-      "duration_ms": 177701,
-      "name": "My Help Comes from the Lord",
-      "url": "https://open.spotify.com/track/7vsLRdQ5YCN2SJWSTWHfu6"
+      "duration_ms": 208845,
+      "name": "GRACE!",
+      "url": "https://open.spotify.com/track/1f89q0MxUcKom3ACcbSfFR"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -459,6 +459,26 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "Fresh Wind (Retain Remix)",
+        "url": "https://open.spotify.com/album/0rhdkcw1Q3ix7n5bxZPqpi"
+      },
+      "artists": [
+        {
+          "name": "Retain",
+          "url": "https://open.spotify.com/artist/5SwavZEv1VevR29sNLYTbF"
+        },
+        {
+          "name": "Sanne Hak",
+          "url": "https://open.spotify.com/artist/0w82Kfvi0syYUnxmLd2lrr"
+        }
+      ],
+      "duration_ms": 190159,
+      "name": "Fresh Wind - Retain Remix",
+      "url": "https://open.spotify.com/track/71QukHVaKdnRBC6isGYZuK"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "It's Your Light (Lukas Goss Remix)",
         "url": "https://open.spotify.com/album/74G5tivnFWErJYEWM8uogX"
       },
@@ -479,26 +499,6 @@
       "duration_ms": 211428,
       "name": "It's Your Light - Lukas Goss Remix",
       "url": "https://open.spotify.com/track/3cHB2seP6WB5DKHU0cQfsU"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Fresh Wind (Retain Remix)",
-        "url": "https://open.spotify.com/album/0rhdkcw1Q3ix7n5bxZPqpi"
-      },
-      "artists": [
-        {
-          "name": "Retain",
-          "url": "https://open.spotify.com/artist/5SwavZEv1VevR29sNLYTbF"
-        },
-        {
-          "name": "Sanne Hak",
-          "url": "https://open.spotify.com/artist/0w82Kfvi0syYUnxmLd2lrr"
-        }
-      ],
-      "duration_ms": 190159,
-      "name": "Fresh Wind - Retain Remix",
-      "url": "https://open.spotify.com/track/71QukHVaKdnRBC6isGYZuK"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -743,22 +743,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Reflections",
-        "url": "https://open.spotify.com/album/6Kts569p0GmhI3LHDxcW1T"
-      },
-      "artists": [
-        {
-          "name": "JIMMY ROCK",
-          "url": "https://open.spotify.com/artist/6YN7TGi4ZlsAy38fZVPvkN"
-        }
-      ],
-      "duration_ms": 192203,
-      "name": "Ooh Ahh (My Life Be Like)",
-      "url": "https://open.spotify.com/track/6bfjzHhSvfEfurwwRZ3Pv9"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Can't Stop Me Now (Gregatron Remix)",
         "url": "https://open.spotify.com/album/3K2wuCt4XibD9h49gkbKPn"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 142588,
       "name": "Can't Stop Me Now - Gregatron Remix",
       "url": "https://open.spotify.com/track/3UMrk48HddibQGSFS9Q6T8"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Reflections",
+        "url": "https://open.spotify.com/album/6Kts569p0GmhI3LHDxcW1T"
+      },
+      "artists": [
+        {
+          "name": "JIMMY ROCK",
+          "url": "https://open.spotify.com/artist/6YN7TGi4ZlsAy38fZVPvkN"
+        }
+      ],
+      "duration_ms": 192203,
+      "name": "Ooh Ahh (My Life Be Like)",
+      "url": "https://open.spotify.com/track/6bfjzHhSvfEfurwwRZ3Pv9"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -939,22 +939,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "blinded",
-        "url": "https://open.spotify.com/album/5sHnwk734jyj7kesTRzYuc"
-      },
-      "artists": [
-        {
-          "name": "JOSHUA LAZER",
-          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
-        }
-      ],
-      "duration_ms": 142835,
-      "name": "see the truth",
-      "url": "https://open.spotify.com/track/5y33JJj5b0kVKgV16wuxAp"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "GOD's GOT WIFI",
         "url": "https://open.spotify.com/album/2YxITqH5L9BukMHWYHipPs"
       },
@@ -967,6 +951,22 @@
       "duration_ms": 128360,
       "name": "camera roll.wav",
       "url": "https://open.spotify.com/track/1QT2OnickucvSGyQ6SlUas"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "blinded",
+        "url": "https://open.spotify.com/album/5sHnwk734jyj7kesTRzYuc"
+      },
+      "artists": [
+        {
+          "name": "JOSHUA LAZER",
+          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
+        }
+      ],
+      "duration_ms": 142835,
+      "name": "see the truth",
+      "url": "https://open.spotify.com/track/5y33JJj5b0kVKgV16wuxAp"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1031,22 +1031,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "the Rock",
-        "url": "https://open.spotify.com/album/4fkiB2QuoNDnbM2Heubc3D"
-      },
-      "artists": [
-        {
-          "name": "JOSHUA LAZER",
-          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
-        }
-      ],
-      "duration_ms": 133814,
-      "name": "the Rock",
-      "url": "https://open.spotify.com/track/27uYExfLTZn11OJFzwcAfD"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Like Me Better (LJ1 Remix)",
         "url": "https://open.spotify.com/album/2bGiuJ0zFQBaj7uh8MM1VA"
       },
@@ -1059,6 +1043,42 @@
       "duration_ms": 205161,
       "name": "Like Me Better - LJ1 Remix",
       "url": "https://open.spotify.com/track/05lsQcHOYFcGXI1Gttj3vu"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "go back",
+        "url": "https://open.spotify.com/album/7FLrjtMHZgWVS0gA1xGOEU"
+      },
+      "artists": [
+        {
+          "name": "JOSHUA LAZER",
+          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
+        }
+      ],
+      "duration_ms": 126780,
+      "name": "go back",
+      "url": "https://open.spotify.com/track/4fhVo2oTvsbOvUDKhsYx1O"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Panorama",
+        "url": "https://open.spotify.com/album/3im4azOVIjhYWRD3a8u8Ic"
+      },
+      "artists": [
+        {
+          "name": "KA2SH",
+          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
+        },
+        {
+          "name": "Coron3l",
+          "url": "https://open.spotify.com/artist/1Tw9uSXSbqS2LFaYEh6wXg"
+        }
+      ],
+      "duration_ms": 188793,
+      "name": "Panorama",
+      "url": "https://open.spotify.com/track/02cqJ7yEmzwJoEzlWwdEn4"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1087,26 +1107,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Panorama",
-        "url": "https://open.spotify.com/album/3im4azOVIjhYWRD3a8u8Ic"
-      },
-      "artists": [
-        {
-          "name": "KA2SH",
-          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
-        },
-        {
-          "name": "Coron3l",
-          "url": "https://open.spotify.com/artist/1Tw9uSXSbqS2LFaYEh6wXg"
-        }
-      ],
-      "duration_ms": 188793,
-      "name": "Panorama",
-      "url": "https://open.spotify.com/track/02cqJ7yEmzwJoEzlWwdEn4"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Clap Your Hands",
         "url": "https://open.spotify.com/album/3IT3LZi1fS0j7oZfLAb62x"
       },
@@ -1127,22 +1127,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "go back",
-        "url": "https://open.spotify.com/album/7FLrjtMHZgWVS0gA1xGOEU"
-      },
-      "artists": [
-        {
-          "name": "JOSHUA LAZER",
-          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
-        }
-      ],
-      "duration_ms": 126780,
-      "name": "go back",
-      "url": "https://open.spotify.com/track/4fhVo2oTvsbOvUDKhsYx1O"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "All Yours",
         "url": "https://open.spotify.com/album/2TWc9Cf3k6VV7s8wGOjXhk"
       },
@@ -1155,6 +1139,22 @@
       "duration_ms": 255848,
       "name": "The Jungle",
       "url": "https://open.spotify.com/track/62LLuyUL4OGGGxdq97ZZV1"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "the Rock",
+        "url": "https://open.spotify.com/album/4fkiB2QuoNDnbM2Heubc3D"
+      },
+      "artists": [
+        {
+          "name": "JOSHUA LAZER",
+          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
+        }
+      ],
+      "duration_ms": 133814,
+      "name": "the Rock",
+      "url": "https://open.spotify.com/track/27uYExfLTZn11OJFzwcAfD"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1215,6 +1215,26 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "Church",
+        "url": "https://open.spotify.com/album/7CgPSroUgTFitxh8ZD6JvC"
+      },
+      "artists": [
+        {
+          "name": "Jacobnew",
+          "url": "https://open.spotify.com/artist/4iYksQazRciVcfz7EKjkHI"
+        },
+        {
+          "name": "Dj Mello",
+          "url": "https://open.spotify.com/artist/0CwYZDyglnOXWCZ9xx2YC2"
+        }
+      ],
+      "duration_ms": 149032,
+      "name": "Church",
+      "url": "https://open.spotify.com/track/1Lel98HKzZrMucIV1EdyA5"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "CARES",
         "url": "https://open.spotify.com/album/1gvWAoSiQa3fOq4QVyNTL9"
       },
@@ -1243,26 +1263,6 @@
       "duration_ms": 197451,
       "name": "\u00bfQuien Podr\u00e1?",
       "url": "https://open.spotify.com/track/0DAXO4UyxyLVvzTMNTGQgK"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Church",
-        "url": "https://open.spotify.com/album/7CgPSroUgTFitxh8ZD6JvC"
-      },
-      "artists": [
-        {
-          "name": "Jacobnew",
-          "url": "https://open.spotify.com/artist/4iYksQazRciVcfz7EKjkHI"
-        },
-        {
-          "name": "Dj Mello",
-          "url": "https://open.spotify.com/artist/0CwYZDyglnOXWCZ9xx2YC2"
-        }
-      ],
-      "duration_ms": 149032,
-      "name": "Church",
-      "url": "https://open.spotify.com/track/1Lel98HKzZrMucIV1EdyA5"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1307,22 +1307,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "looking for You",
-        "url": "https://open.spotify.com/album/09JJYTEAPsuiG15YXBUXGL"
-      },
-      "artists": [
-        {
-          "name": "JOSHUA LAZER",
-          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
-        }
-      ],
-      "duration_ms": 153281,
-      "name": "looking for You",
-      "url": "https://open.spotify.com/track/2pwzpvKhbiz67yu6QZpVXJ"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Reason To Dance",
         "url": "https://open.spotify.com/album/4PNYpJEGOowrL5RdbWvbRt"
       },
@@ -1335,6 +1319,22 @@
       "duration_ms": 220296,
       "name": "Reason To Dance",
       "url": "https://open.spotify.com/track/5ZIsOPJmE5vWCcq2pjhwZi"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "looking for You",
+        "url": "https://open.spotify.com/album/09JJYTEAPsuiG15YXBUXGL"
+      },
+      "artists": [
+        {
+          "name": "JOSHUA LAZER",
+          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
+        }
+      ],
+      "duration_ms": 153281,
+      "name": "looking for You",
+      "url": "https://open.spotify.com/track/2pwzpvKhbiz67yu6QZpVXJ"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1355,6 +1355,22 @@
       "duration_ms": 208800,
       "name": "Who I Was",
       "url": "https://open.spotify.com/track/6u2GoNrEXLbirPpbAf9pJ2"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Looking For Happiness",
+        "url": "https://open.spotify.com/album/6iBRlkDgkwWeVykaZvYFwp"
+      },
+      "artists": [
+        {
+          "name": "DJ Marcos Andre",
+          "url": "https://open.spotify.com/artist/65e0Jrglrzx2wsS0HQ6b61"
+        }
+      ],
+      "duration_ms": 143997,
+      "name": "Looking For Happiness",
+      "url": "https://open.spotify.com/track/7fktLtouR8Cf3ubsT9qJ8O"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1383,22 +1399,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Set Me Free",
-        "url": "https://open.spotify.com/album/7IOvT8ETGfgnVZz8Nu2qDX"
-      },
-      "artists": [
-        {
-          "name": "Kislaw",
-          "url": "https://open.spotify.com/artist/3TyDnNCINpwLxJiRbT6uuh"
-        }
-      ],
-      "duration_ms": 182120,
-      "name": "Set Me Free",
-      "url": "https://open.spotify.com/track/4aYgVf36gWXIXuCMANtqVm"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Energy (EchoStorms Remix)",
         "url": "https://open.spotify.com/album/1kRddLhejNCrVFcpci3UsX"
       },
@@ -1415,6 +1415,22 @@
       "duration_ms": 173333,
       "name": "Energy - EchoStorms Remix",
       "url": "https://open.spotify.com/track/6GhjGsYPSglelleu3kIFmt"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Set Me Free",
+        "url": "https://open.spotify.com/album/7IOvT8ETGfgnVZz8Nu2qDX"
+      },
+      "artists": [
+        {
+          "name": "Kislaw",
+          "url": "https://open.spotify.com/artist/3TyDnNCINpwLxJiRbT6uuh"
+        }
+      ],
+      "duration_ms": 182120,
+      "name": "Set Me Free",
+      "url": "https://open.spotify.com/track/4aYgVf36gWXIXuCMANtqVm"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1439,18 +1455,26 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Looking For Happiness",
-        "url": "https://open.spotify.com/album/6iBRlkDgkwWeVykaZvYFwp"
+        "name": "You Love Me",
+        "url": "https://open.spotify.com/album/5myDYo0MteD4FLOcRwntHO"
       },
       "artists": [
         {
-          "name": "DJ Marcos Andre",
-          "url": "https://open.spotify.com/artist/65e0Jrglrzx2wsS0HQ6b61"
+          "name": "DJ Mois\u00e9s",
+          "url": "https://open.spotify.com/artist/34GTvNHuHtAOPbp2P6oy3X"
+        },
+        {
+          "name": "Freddy Fercho",
+          "url": "https://open.spotify.com/artist/3qm0iU0Xgu7bkudiRhyJJU"
+        },
+        {
+          "name": "Juan Carlos Ochoa",
+          "url": "https://open.spotify.com/artist/2xfw5IlFINms8YCJoj2EDi"
         }
       ],
-      "duration_ms": 143997,
-      "name": "Looking For Happiness",
-      "url": "https://open.spotify.com/track/7fktLtouR8Cf3ubsT9qJ8O"
+      "duration_ms": 193208,
+      "name": "You Love Me",
+      "url": "https://open.spotify.com/track/5CN6apmJuMUUKbdc4zKyRC"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1487,30 +1511,6 @@
       "duration_ms": 174240,
       "name": "Vulnerable",
       "url": "https://open.spotify.com/track/5VQuS2pZRBeF3oPFdHxeWx"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "You Love Me",
-        "url": "https://open.spotify.com/album/5myDYo0MteD4FLOcRwntHO"
-      },
-      "artists": [
-        {
-          "name": "DJ Mois\u00e9s",
-          "url": "https://open.spotify.com/artist/34GTvNHuHtAOPbp2P6oy3X"
-        },
-        {
-          "name": "Freddy Fercho",
-          "url": "https://open.spotify.com/artist/3qm0iU0Xgu7bkudiRhyJJU"
-        },
-        {
-          "name": "Juan Carlos Ochoa",
-          "url": "https://open.spotify.com/artist/2xfw5IlFINms8YCJoj2EDi"
-        }
-      ],
-      "duration_ms": 193208,
-      "name": "You Love Me",
-      "url": "https://open.spotify.com/track/5CN6apmJuMUUKbdc4zKyRC"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1671,6 +1671,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "HOLY",
+        "url": "https://open.spotify.com/album/4f4tqDPM23OYNrYO0sUBuR"
+      },
+      "artists": [
+        {
+          "name": "Ki Alexis",
+          "url": "https://open.spotify.com/artist/5qQlhqqrbs8kTsaq7yBOch"
+        }
+      ],
+      "duration_ms": 181671,
+      "name": "HOLY",
+      "url": "https://open.spotify.com/track/5h4hjkImb5c9ewpOiZIkU6"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Medicine",
         "url": "https://open.spotify.com/album/1N1WyvdhOBKsKgqwPGBMRk"
       },
@@ -1687,22 +1703,6 @@
       "duration_ms": 178764,
       "name": "Medicine",
       "url": "https://open.spotify.com/track/55kS26xTTdBhQyMVbIlOHW"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "HOLY",
-        "url": "https://open.spotify.com/album/4f4tqDPM23OYNrYO0sUBuR"
-      },
-      "artists": [
-        {
-          "name": "Ki Alexis",
-          "url": "https://open.spotify.com/artist/5qQlhqqrbs8kTsaq7yBOch"
-        }
-      ],
-      "duration_ms": 181671,
-      "name": "HOLY",
-      "url": "https://open.spotify.com/track/5h4hjkImb5c9ewpOiZIkU6"
     },
     {
       "added_at": "2026-11-27 05:01:54",

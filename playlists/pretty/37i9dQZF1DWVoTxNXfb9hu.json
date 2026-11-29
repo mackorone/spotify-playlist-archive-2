@@ -1,6 +1,6 @@
 {
   "description": "Colourful songs to kickstart your Holi party! Cover - Yeh Jawaani Hai Deewani",
-  "num_followers": 185775,
+  "num_followers": 185805,
   "original_name": "Holi Party",
   "owner": {
     "name": "Spotify",
@@ -1295,18 +1295,22 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
-        "name": "Bad Newz",
-        "url": "https://open.spotify.com/album/6bqZS60eLo3NhEQDtuUGaW"
+        "name": "Judwaa 2",
+        "url": "https://open.spotify.com/album/5s5nSyhQFpoXZeqqTXQ16J"
       },
       "artists": [
         {
-          "name": "Karan Aujla",
-          "url": "https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ"
+          "name": "Dev Negi",
+          "url": "https://open.spotify.com/artist/04FsFHujpuqonrPXZrEJlK"
+        },
+        {
+          "name": "Neha Kakkar",
+          "url": "https://open.spotify.com/artist/5f4QpKfy7ptCHwTqspnSJI"
         }
       ],
-      "duration_ms": 207157,
-      "name": "Tauba Tauba",
-      "url": "https://open.spotify.com/track/25Nxyrng0Z3jC5Q0hAibpw"
+      "duration_ms": 261004,
+      "name": "Chalti Hai Kya 9 Se 12",
+      "url": "https://open.spotify.com/track/06wmFmUzR15wlWpjTYwVTr"
     },
     {
       "added_at": "2026-03-19 09:40:44",
@@ -1331,22 +1335,18 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
-        "name": "Judwaa 2",
-        "url": "https://open.spotify.com/album/5s5nSyhQFpoXZeqqTXQ16J"
+        "name": "Bad Newz",
+        "url": "https://open.spotify.com/album/6bqZS60eLo3NhEQDtuUGaW"
       },
       "artists": [
         {
-          "name": "Dev Negi",
-          "url": "https://open.spotify.com/artist/04FsFHujpuqonrPXZrEJlK"
-        },
-        {
-          "name": "Neha Kakkar",
-          "url": "https://open.spotify.com/artist/5f4QpKfy7ptCHwTqspnSJI"
+          "name": "Karan Aujla",
+          "url": "https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ"
         }
       ],
-      "duration_ms": 261004,
-      "name": "Chalti Hai Kya 9 Se 12",
-      "url": "https://open.spotify.com/track/06wmFmUzR15wlWpjTYwVTr"
+      "duration_ms": 207157,
+      "name": "Tauba Tauba",
+      "url": "https://open.spotify.com/track/25Nxyrng0Z3jC5Q0hAibpw"
     },
     {
       "added_at": "2026-03-19 09:40:44",

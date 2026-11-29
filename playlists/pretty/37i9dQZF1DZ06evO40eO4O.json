@@ -1,12 +1,12 @@
 {
   "description": "This is Angela Torres. The essential tracks, all in one playlist.",
-  "num_followers": 10092,
+  "num_followers": 10105,
   "original_name": "This Is Angela Torres",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awd2gAAAAACVrX4A0ttzTh8TKY6rJ3F0",
+  "snapshot_id": "awjIAAAAAACtDju+CnT8dNCg77LSF0pr",
   "tracks": [
     {
       "added_at": null,
@@ -187,8 +187,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "mi nombre",
-        "url": "https://open.spotify.com/album/6H4WQWjOe65h2KpUwsp9XY"
+        "name": "torpe / 21 de agosto",
+        "url": "https://open.spotify.com/album/123uMR7FtCe5TyLAVOz6AS"
       },
       "artists": [
         {
@@ -196,9 +196,9 @@
           "url": "https://open.spotify.com/artist/6LZA6PhNCwUfHzqfpN1nYL"
         }
       ],
-      "duration_ms": 194896,
-      "name": "mi nombre",
-      "url": "https://open.spotify.com/track/0SOxTwy4KpvythrIe3xToH"
+      "duration_ms": 232163,
+      "name": "torpe",
+      "url": "https://open.spotify.com/track/3zyaRbV2qnkJG8oIBv3P3I"
     },
     {
       "added_at": null,
@@ -219,8 +219,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "torpe / 21 de agosto",
-        "url": "https://open.spotify.com/album/123uMR7FtCe5TyLAVOz6AS"
+        "name": "mi nombre",
+        "url": "https://open.spotify.com/album/6H4WQWjOe65h2KpUwsp9XY"
       },
       "artists": [
         {
@@ -228,9 +228,9 @@
           "url": "https://open.spotify.com/artist/6LZA6PhNCwUfHzqfpN1nYL"
         }
       ],
-      "duration_ms": 232163,
-      "name": "torpe",
-      "url": "https://open.spotify.com/track/3zyaRbV2qnkJG8oIBv3P3I"
+      "duration_ms": 194896,
+      "name": "mi nombre",
+      "url": "https://open.spotify.com/track/0SOxTwy4KpvythrIe3xToH"
     },
     {
       "added_at": null,
@@ -539,22 +539,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Fiebre",
-        "url": "https://open.spotify.com/album/5sMP31RiHju3dGZ5tPdPWj"
-      },
-      "artists": [
-        {
-          "name": "Angela Torres",
-          "url": "https://open.spotify.com/artist/6LZA6PhNCwUfHzqfpN1nYL"
-        }
-      ],
-      "duration_ms": 140816,
-      "name": "Fiebre",
-      "url": "https://open.spotify.com/track/3pNi7px9XVXGlwqr0fZHXo"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Nasty Girl (feat. Ingratax)",
         "url": "https://open.spotify.com/album/7nmAtVkZuv1Z9iwvCpwbXs"
       },
@@ -579,6 +563,22 @@
       "duration_ms": 245538,
       "name": "Nasty Girl (feat. Ingratax)",
       "url": "https://open.spotify.com/track/3G8XMxse6i7UANaT9GT0jg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Fiebre",
+        "url": "https://open.spotify.com/album/5sMP31RiHju3dGZ5tPdPWj"
+      },
+      "artists": [
+        {
+          "name": "Angela Torres",
+          "url": "https://open.spotify.com/artist/6LZA6PhNCwUfHzqfpN1nYL"
+        }
+      ],
+      "duration_ms": 140816,
+      "name": "Fiebre",
+      "url": "https://open.spotify.com/track/3pNi7px9XVXGlwqr0fZHXo"
     },
     {
       "added_at": null,
@@ -679,26 +679,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "PURA",
-        "url": "https://open.spotify.com/album/2PAJpftisSwkakrKmheRcl"
-      },
-      "artists": [
-        {
-          "name": "BB ASUL",
-          "url": "https://open.spotify.com/artist/27PauMy7dOiHb7sI8h6s4T"
-        },
-        {
-          "name": "Angela Torres",
-          "url": "https://open.spotify.com/artist/6LZA6PhNCwUfHzqfpN1nYL"
-        }
-      ],
-      "duration_ms": 221714,
-      "name": "Tu Mitad (feat. Angela Torres)",
-      "url": "https://open.spotify.com/track/6rkAc7HYaGhSAS8O5vCcKy"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Me Di Cuenta",
         "url": "https://open.spotify.com/album/6jFRVOjcQ9Ca7LwZbdpzyo"
       },
@@ -715,6 +695,26 @@
       "duration_ms": 171034,
       "name": "Me Di Cuenta",
       "url": "https://open.spotify.com/track/2f0Sy7EgELM5bP6GZhrMSq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "PURA",
+        "url": "https://open.spotify.com/album/2PAJpftisSwkakrKmheRcl"
+      },
+      "artists": [
+        {
+          "name": "BB ASUL",
+          "url": "https://open.spotify.com/artist/27PauMy7dOiHb7sI8h6s4T"
+        },
+        {
+          "name": "Angela Torres",
+          "url": "https://open.spotify.com/artist/6LZA6PhNCwUfHzqfpN1nYL"
+        }
+      ],
+      "duration_ms": 221714,
+      "name": "Tu Mitad (feat. Angela Torres)",
+      "url": "https://open.spotify.com/track/6rkAc7HYaGhSAS8O5vCcKy"
     },
     {
       "added_at": null,

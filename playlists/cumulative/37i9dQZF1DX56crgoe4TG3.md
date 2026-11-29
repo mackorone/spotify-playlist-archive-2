@@ -4,7 +4,7 @@
 
 > A mix of folk and bluegrass covers of pop, rock, hip\-hop, folk, and indie songs\. Cover: I'm With Her
 
-322 songs - 20 hr 59 min
+323 songs - 21 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -121,6 +121,7 @@
 | [Go Your Own Way](https://open.spotify.com/track/50M460tbcGAaJuX0HQJygx) | [SloCoast](https://open.spotify.com/artist/1pqfEZcU2ZglurzGnEkaNd) | [Go Your Own Way](https://open.spotify.com/album/3USoKckUZmdxDJsOoUZipo) | 4:07 | 2024-03-22 |  |
 | [Going To California](https://open.spotify.com/track/1GreApnsVuQ45DwAaTTDgH) | [Lucie Silvas](https://open.spotify.com/artist/57HiMjhnxdJflQodRyC5Ju), [Caroline Jones](https://open.spotify.com/artist/3xl6isKUFqJNui79kpdT0Y), [The Hodge Podge](https://open.spotify.com/artist/3JX7toZYBPbth2CCq78kBx), [SistaStrings](https://open.spotify.com/artist/4XCzC4PAZ8KyL7wzqU6z8g), [Sierra Hull](https://open.spotify.com/artist/0JGGxsAD1Eg4X9AcKNcxEB) | [Going To California](https://open.spotify.com/album/3UCiAPojwoDuxzbawjPyCQ) | 4:10 | 2024-10-04 |  |
 | [good 4 u \- Spotify Sessions](https://open.spotify.com/track/3ruHm5bxqfPnAO14kYGvFx) | [Molly Tuttle](https://open.spotify.com/artist/4LX0KCPnH7gvxEbVXqXmAE), [Molly Tuttle & Golden Highway](https://open.spotify.com/artist/1KVw3QwEmC8QMrpz0SV05n) | [good 4 u / Dooley's Farm \(Spotify Singles\)](https://open.spotify.com/album/65mrgLaC6S4drN9PoJRxKm) | 3:36 | 2023-02-03 |  |
+| [Goodbye Earl](https://open.spotify.com/track/0KJHgH9GOkmmlXYFixqZYn) | [Bronwyn](https://open.spotify.com/artist/24S2vTDYhK9PESL4DvCWtq) | [Goodbye Earl](https://open.spotify.com/album/5KVOynYJADHovu1PwDKIZu) | 5:05 | 2026-11-29 |  |
 | [Goodbye Yellow Brick Road](https://open.spotify.com/track/3V0vJXkBDGEZsG2mMzm32S) | [Fireside Collective](https://open.spotify.com/artist/5pTVgcphr57bYahGLO4bSC) | [Goodbye Yellow Brick Road](https://open.spotify.com/album/1XtucozRRB6IZq6m8vj8nm) | 4:29 | 2023-03-10 | 2025-01-11 |
 | [Graceland \(Live Session\)](https://open.spotify.com/track/2JHkGl5zdenvGo63yTDgH4) | [Ramsey Thornton](https://open.spotify.com/artist/16Yf6ZfrDTWu4jt7GQrjdL) | [Graceland \(Live Session\)](https://open.spotify.com/album/4LdhAmf3FFE23z5GfpyV7A) | 3:06 | 2023-09-22 |  |
 | [Guess I'm Doing Fine](https://open.spotify.com/track/1nYepgS69x8u58SHOpfkSq) | [Dom Flemons](https://open.spotify.com/artist/79ScU9PMzW9i0jw67b5kVb), [Sam Bush](https://open.spotify.com/artist/3Fud2i8WgXSZCVmi961lXm) | [Guess I'm Doing Fine](https://open.spotify.com/album/7CvyXC5glE5wSTiaTW7Q21) | 4:40 | 2023-02-24 |  |
@@ -182,7 +183,7 @@
 | [Loser](https://open.spotify.com/track/5okFkhRbWOSDWp3c15ouMB) | [The Cleverlys](https://open.spotify.com/artist/6FcC7osOicG2aEqb2VrbhS) | [Cash Crop](https://open.spotify.com/album/0QFHkBhfM6u3tGxdsVitev) | 4:19 | 2021-08-20 | 2024-11-13 |
 | [Losing My Religion](https://open.spotify.com/track/1E5Th7qqtzSdqapUW16nYD) | [Malingo](https://open.spotify.com/artist/3GPiR3rPEC514i5QxcfwFk) | [.](https://open.spotify.com/album/76MzjkhMULN2M1Ae1Dd9cP) | 4:58 | 2024-11-22 |  |
 | [Love Her Madly](https://open.spotify.com/track/0YUD5sVmPo7eQTxbNXwEg8) | [Pickin' On Series](https://open.spotify.com/artist/6AEIKVwB27miPI3uJxM4Dw), [Iron Horse](https://open.spotify.com/artist/1v3CnxHAtLMfZW8v5dGj7t) | [Pickin' On The Doors](https://open.spotify.com/album/4CGYV0NXAcsomCK4swjBuX) | 3:45 | 2024-07-13 | 2026-02-05 |
-| [Love Is Alive](https://open.spotify.com/track/0WaBhRYUqed3o4lbCGcUGX) | [Shar Carillo](https://open.spotify.com/artist/7wAk74eumCQ0AeYMt3AA2a), [Loke](https://open.spotify.com/artist/6WmiUXwxT0ICHHz3oPWJgw) | [Love Is Alive](https://open.spotify.com/album/09ETIPG6cNhUjqd9wWqUbg) | 4:03 | 2024-11-22 |  |
+| [Love Is Alive](https://open.spotify.com/track/0WaBhRYUqed3o4lbCGcUGX) | [Shar Carillo](https://open.spotify.com/artist/7wAk74eumCQ0AeYMt3AA2a), [Loke](https://open.spotify.com/artist/6WmiUXwxT0ICHHz3oPWJgw) | [Love Is Alive](https://open.spotify.com/album/09ETIPG6cNhUjqd9wWqUbg) | 4:03 | 2024-11-22 | 2026-11-29 |
 | [Love Is The Seventh Wave](https://open.spotify.com/track/40gDRdKSnvuYSESfYOTLyH) | [The Duhks](https://open.spotify.com/artist/3F1UUl8aL6qADrbAYw5VHY) | [The Duhks](https://open.spotify.com/album/67fL5oCCKrEMS7iMWh15m5) | 3:25 | 2021-08-20 | 2022-04-02 |
 | [Low](https://open.spotify.com/track/4OLKxDTU5803FNDuQijxX8) | [The Cleverlys](https://open.spotify.com/artist/6FcC7osOicG2aEqb2VrbhS) | [Cash Crop](https://open.spotify.com/album/094kzj8kwxRHZNSCfc0RLg) | 4:14 | 2022-05-27 | 2023-05-14 |
 | [Low](https://open.spotify.com/track/777LkVsyeIirHbJUjm2JHf) | [The Cleverlys](https://open.spotify.com/artist/6FcC7osOicG2aEqb2VrbhS) | [Cash Crop](https://open.spotify.com/album/0QFHkBhfM6u3tGxdsVitev) | 4:14 | 2021-08-20 | 2022-07-29 |

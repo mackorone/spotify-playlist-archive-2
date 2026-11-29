@@ -1,6 +1,6 @@
 {
   "description": "The Latin soundtrack of the 50s! Cover: Pedro Infante",
-  "num_followers": 51067,
+  "num_followers": 51072,
   "original_name": "Los 50s",
   "owner": {
     "name": "Spotify",
@@ -191,18 +191,18 @@
     {
       "added_at": "2026-10-02 20:38:47",
       "album": {
-        "name": "Dance Mania Vol.1",
-        "url": "https://open.spotify.com/album/1XjabdmwipT62cLSZV45SU"
+        "name": "Rom\u00e1ntico",
+        "url": "https://open.spotify.com/album/5vF1wkyOrXRdnu3o3QNjNk"
       },
       "artists": [
         {
-          "name": "Tito Puente",
-          "url": "https://open.spotify.com/artist/6SPpCqM8gOzrtICAxN5NuX"
+          "name": "Beny Mor\u00e9",
+          "url": "https://open.spotify.com/artist/1Sp47peMTI9na8FTY4yHJw"
         }
       ],
-      "duration_ms": 155693,
-      "name": "El Cayuco",
-      "url": "https://open.spotify.com/track/3j05qtcQlRIVF0a2DOoO68"
+      "duration_ms": 176733,
+      "name": "Como Fue",
+      "url": "https://open.spotify.com/track/6BDI8tJZLePuf70SzCiX42"
     },
     {
       "added_at": "2026-10-02 20:38:47",
@@ -239,18 +239,18 @@
     {
       "added_at": "2026-10-02 20:38:47",
       "album": {
-        "name": "Rom\u00e1ntico",
-        "url": "https://open.spotify.com/album/5vF1wkyOrXRdnu3o3QNjNk"
+        "name": "Dance Mania Vol.1",
+        "url": "https://open.spotify.com/album/1XjabdmwipT62cLSZV45SU"
       },
       "artists": [
         {
-          "name": "Beny Mor\u00e9",
-          "url": "https://open.spotify.com/artist/1Sp47peMTI9na8FTY4yHJw"
+          "name": "Tito Puente",
+          "url": "https://open.spotify.com/artist/6SPpCqM8gOzrtICAxN5NuX"
         }
       ],
-      "duration_ms": 176733,
-      "name": "Como Fue",
-      "url": "https://open.spotify.com/track/6BDI8tJZLePuf70SzCiX42"
+      "duration_ms": 155693,
+      "name": "El Cayuco",
+      "url": "https://open.spotify.com/track/3j05qtcQlRIVF0a2DOoO68"
     },
     {
       "added_at": "2026-10-02 20:38:47",
@@ -271,18 +271,22 @@
     {
       "added_at": "2026-10-02 20:38:47",
       "album": {
-        "name": "El Rey del Mambo",
-        "url": "https://open.spotify.com/album/3cyW7js4KZs8LZ9tMHESy7"
+        "name": "Benny Mor\u00e9 Con P\u00e9rez Prado",
+        "url": "https://open.spotify.com/album/6J7SeH8SbEgXbLxGsRedQt"
       },
       "artists": [
         {
-          "name": "P\u00e9rez Prado y Su Gran Orquesta",
-          "url": "https://open.spotify.com/artist/0LIjbauWCv9ccbewmWnV5x"
+          "name": "Beny Mor\u00e9",
+          "url": "https://open.spotify.com/artist/1Sp47peMTI9na8FTY4yHJw"
+        },
+        {
+          "name": "P\u00e9rez Prado",
+          "url": "https://open.spotify.com/artist/1ZKhPkCXXgtiGgALn4OYtT"
         }
       ],
-      "duration_ms": 188840,
-      "name": "Que Rico el Mambo",
-      "url": "https://open.spotify.com/track/4XgsTDM3I0T6D0hvWBVWOC"
+      "duration_ms": 194733,
+      "name": "La Mucura",
+      "url": "https://open.spotify.com/track/5VnjVNlLBuSaBtRlWM8nNw"
     },
     {
       "added_at": "2026-10-02 20:38:47",
@@ -303,6 +307,22 @@
     {
       "added_at": "2026-10-02 20:38:47",
       "album": {
+        "name": "El Rey del Mambo",
+        "url": "https://open.spotify.com/album/3cyW7js4KZs8LZ9tMHESy7"
+      },
+      "artists": [
+        {
+          "name": "P\u00e9rez Prado y Su Gran Orquesta",
+          "url": "https://open.spotify.com/artist/0LIjbauWCv9ccbewmWnV5x"
+        }
+      ],
+      "duration_ms": 188840,
+      "name": "Que Rico el Mambo",
+      "url": "https://open.spotify.com/track/4XgsTDM3I0T6D0hvWBVWOC"
+    },
+    {
+      "added_at": "2026-10-02 20:38:47",
+      "album": {
         "name": "Sus \u00c9xitos Fabulosos (Remastered)",
         "url": "https://open.spotify.com/album/33RJnq1ma4lVTBKPCK92vf"
       },
@@ -315,26 +335,6 @@
       "duration_ms": 167760,
       "name": "Cerezo Rosa - Remastered",
       "url": "https://open.spotify.com/track/1caIyurPdAPvl9kUyNfwir"
-    },
-    {
-      "added_at": "2026-10-02 20:38:47",
-      "album": {
-        "name": "Benny Mor\u00e9 Con P\u00e9rez Prado",
-        "url": "https://open.spotify.com/album/6J7SeH8SbEgXbLxGsRedQt"
-      },
-      "artists": [
-        {
-          "name": "Beny Mor\u00e9",
-          "url": "https://open.spotify.com/artist/1Sp47peMTI9na8FTY4yHJw"
-        },
-        {
-          "name": "P\u00e9rez Prado",
-          "url": "https://open.spotify.com/artist/1ZKhPkCXXgtiGgALn4OYtT"
-        }
-      ],
-      "duration_ms": 194733,
-      "name": "La Mucura",
-      "url": "https://open.spotify.com/track/5VnjVNlLBuSaBtRlWM8nNw"
     },
     {
       "added_at": "2026-10-02 20:38:47",
@@ -675,22 +675,6 @@
     {
       "added_at": "2026-10-02 20:38:47",
       "album": {
-        "name": "Exitos",
-        "url": "https://open.spotify.com/album/25ZE2WbBSvLAJTxRNZqKHY"
-      },
-      "artists": [
-        {
-          "name": "Luis Mariano",
-          "url": "https://open.spotify.com/artist/10bAcf3bvLnCoePvmT7fyG"
-        }
-      ],
-      "duration_ms": 211760,
-      "name": "Violetas Imperiales",
-      "url": "https://open.spotify.com/track/78AoGsUdZx3a4ymoSu465r"
-    },
-    {
-      "added_at": "2026-10-02 20:38:47",
-      "album": {
         "name": "Pl\u00e1cido Domingo - Be My Love",
         "url": "https://open.spotify.com/album/1QTrpC4Qsq9fxTWxC3B5sW"
       },
@@ -715,6 +699,22 @@
       "duration_ms": 217133,
       "name": "Siboney (Orch. Ebbinghouse)",
       "url": "https://open.spotify.com/track/3VSGjOjXHCIqQlSdIfuCh1"
+    },
+    {
+      "added_at": "2026-10-02 20:38:47",
+      "album": {
+        "name": "Exitos",
+        "url": "https://open.spotify.com/album/25ZE2WbBSvLAJTxRNZqKHY"
+      },
+      "artists": [
+        {
+          "name": "Luis Mariano",
+          "url": "https://open.spotify.com/artist/10bAcf3bvLnCoePvmT7fyG"
+        }
+      ],
+      "duration_ms": 211760,
+      "name": "Violetas Imperiales",
+      "url": "https://open.spotify.com/track/78AoGsUdZx3a4ymoSu465r"
     },
     {
       "added_at": "2026-10-02 20:38:47",

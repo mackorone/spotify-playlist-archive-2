@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3kGugw6rkGcCPd6CnybCWP.md) - [plain]
 
 > Celebrating individuality within independent music
 
-[The Mushy Pea](https://open.spotify.com/user/1139243362) - 1,158 likes - 96 songs - 5 hr 27 min
+[The Mushy Pea](https://open.spotify.com/user/1139243362) - 1,158 likes - 97 songs - 5 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -104,5 +104,6 @@ pretty - [cumulative](/playlists/cumulative/3kGugw6rkGcCPd6CnybCWP.md) - [plain]
 | 94 | [Numb](https://open.spotify.com/track/2V6ISIjnCBFDz05OjdbWPM) | [Ellijai](https://open.spotify.com/artist/5Co53lS8iBu9ZaH8S0yOoR) | [Numb](https://open.spotify.com/album/37v6MGEHYk5n37AJo0gJdJ) | 3:20 |
 | 95 | [Isnt It Beautiful](https://open.spotify.com/track/4YZMVe3BVBcZSwxJ2AMDen) | [Bruce Derby](https://open.spotify.com/artist/3L7v52f5rkuzgDWI2BIhJl) | [Isnt It Beautiful](https://open.spotify.com/album/3dnxEjKCOViLHS9qm9omx0) | 3:37 |
 | 96 | [Sacrifice](https://open.spotify.com/track/46UHppFKdvYRKKtn4ibXox) | [MAEVE](https://open.spotify.com/artist/3DNFhvW8CCWslJ8idXFwgn) | [Sacrifice](https://open.spotify.com/album/3a9z2mt1DIO1nGOneaIiSE) | 5:18 |
+| 97 | [El blues de la alfombra](https://open.spotify.com/track/1kCzTF1Jrs2obY25ni4khc) | [Heberto José Borjas](https://open.spotify.com/artist/23T2ntMA44RkXCo7Ez67cj) | [Las cuerdas de Poché](https://open.spotify.com/album/4zDdcvw8AEQ47IEqdEza8c) | 6:08 |
 
-Snapshot ID: `AAAQeIM6uLC8kx8eJCk34IF7+83t1Ybj`
+Snapshot ID: `AAAQeS1v4W6cBBHqEtVtZeka/oCE258P`

@@ -6950,6 +6950,24 @@
     {
       "album": {
         "name": "Lake Shore Drive",
+        "url": "https://open.spotify.com/album/3ACh4hKVHQaBdDuCJvtcGQ"
+      },
+      "artists": [
+        {
+          "name": "Aliotta Haynes Jeremiah",
+          "url": "https://open.spotify.com/artist/4VmWYQQ5M9N9AiAx14v2yg"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 272840,
+      "name": "Snow Queen",
+      "url": "https://open.spotify.com/track/2cEjOvwAvSCS02cL5jntQc"
+    },
+    {
+      "album": {
+        "name": "Lake Shore Drive",
         "url": "https://open.spotify.com/album/24NY6n4z0tDzpt8QCiWEGV"
       },
       "artists": [
@@ -6960,7 +6978,7 @@
       ],
       "date_added": "2023-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 272840,
       "name": "Snow Queen",
       "url": "https://open.spotify.com/track/4ixqlGDNCyg5HvWDtC0lBQ"

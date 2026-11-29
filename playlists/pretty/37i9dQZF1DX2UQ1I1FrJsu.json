@@ -1,12 +1,12 @@
 {
   "description": "smooth, crisp, not too tannic. ",
-  "num_followers": 158621,
+  "num_followers": 158670,
   "original_name": "Wine Bar",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEF/49Plm8AIqNOISlrYWSz95AFI",
+  "snapshot_id": "AAAAAEY2malfq3+fQUj5O70A+v702B0V",
   "tracks": [
     {
       "added_at": "2026-11-20 05:00:49",
@@ -1223,42 +1223,6 @@
     {
       "added_at": "2026-11-20 05:00:49",
       "album": {
-        "name": "Caravelle",
-        "url": "https://open.spotify.com/album/0SuFqlCe5i30Fr75ZlPQVT"
-      },
-      "artists": [
-        {
-          "name": "Polo & Pan",
-          "url": "https://open.spotify.com/artist/45yEuthJ9yq1rNXAOpBnqM"
-        }
-      ],
-      "duration_ms": 276293,
-      "name": "Canop\u00e9e",
-      "url": "https://open.spotify.com/track/260V7huyJrXnyYe0dFv2Fa"
-    },
-    {
-      "added_at": "2026-11-20 05:00:49",
-      "album": {
-        "name": "The Easy Underground",
-        "url": "https://open.spotify.com/album/1l1KieOZsv4ZGwzHmfZMFK"
-      },
-      "artists": [
-        {
-          "name": "Eric Hilton",
-          "url": "https://open.spotify.com/artist/4tgBpjW0GVvKqP7uY2OHYB"
-        },
-        {
-          "name": "Natalia Clavier",
-          "url": "https://open.spotify.com/artist/5eNBCrl6JL8r6QKkQu733b"
-        }
-      ],
-      "duration_ms": 187200,
-      "name": "Alma Boa",
-      "url": "https://open.spotify.com/track/1m4woF4WdwEB7R7o2R1Ycb"
-    },
-    {
-      "added_at": "2026-11-20 05:00:49",
-      "album": {
         "name": "Getz/Gilberto (Expanded Edition)",
         "url": "https://open.spotify.com/album/2W6Hvrtg2Zpc9dW4aBDbdP"
       },
@@ -1283,6 +1247,42 @@
       "duration_ms": 256560,
       "name": "Corcovado (Quiet Nights Of Quiet Stars)",
       "url": "https://open.spotify.com/track/0Wh99eifNTNqDFRtzWhCE2"
+    },
+    {
+      "added_at": "2026-11-20 05:00:49",
+      "album": {
+        "name": "The Easy Underground",
+        "url": "https://open.spotify.com/album/1l1KieOZsv4ZGwzHmfZMFK"
+      },
+      "artists": [
+        {
+          "name": "Eric Hilton",
+          "url": "https://open.spotify.com/artist/4tgBpjW0GVvKqP7uY2OHYB"
+        },
+        {
+          "name": "Natalia Clavier",
+          "url": "https://open.spotify.com/artist/5eNBCrl6JL8r6QKkQu733b"
+        }
+      ],
+      "duration_ms": 187200,
+      "name": "Alma Boa",
+      "url": "https://open.spotify.com/track/1m4woF4WdwEB7R7o2R1Ycb"
+    },
+    {
+      "added_at": "2026-11-20 05:00:49",
+      "album": {
+        "name": "Caravelle",
+        "url": "https://open.spotify.com/album/0SuFqlCe5i30Fr75ZlPQVT"
+      },
+      "artists": [
+        {
+          "name": "Polo & Pan",
+          "url": "https://open.spotify.com/artist/45yEuthJ9yq1rNXAOpBnqM"
+        }
+      ],
+      "duration_ms": 276293,
+      "name": "Canop\u00e9e",
+      "url": "https://open.spotify.com/track/260V7huyJrXnyYe0dFv2Fa"
     },
     {
       "added_at": "2026-11-20 05:00:49",
@@ -1423,18 +1423,18 @@
     {
       "added_at": "2026-11-20 05:00:49",
       "album": {
-        "name": "Fix Your Face",
-        "url": "https://open.spotify.com/album/181ArQxGlKkfBQhSqB01ee"
+        "name": "Rodeo",
+        "url": "https://open.spotify.com/album/52y3TL7eXNsdcdffjY6Uu3"
       },
       "artists": [
         {
-          "name": "Masego",
-          "url": "https://open.spotify.com/artist/3ycxRkcZ67ALN3GQJ57Vig"
+          "name": "Pale Jay",
+          "url": "https://open.spotify.com/artist/7H3z77VbkJcCcFilmKqKNM"
         }
       ],
-      "duration_ms": 174282,
-      "name": "Heaven",
-      "url": "https://open.spotify.com/track/2mkSfDrnrhcPHesoQzLTbM"
+      "duration_ms": 210591,
+      "name": "Rodeo",
+      "url": "https://open.spotify.com/track/4Y3Bv9FEcC472F2uh0Gskr"
     },
     {
       "added_at": "2026-11-20 05:00:49",
@@ -1451,6 +1451,22 @@
       "duration_ms": 160717,
       "name": "my way",
       "url": "https://open.spotify.com/track/5Vjs0P53pvEEgW2UZrPPB3"
+    },
+    {
+      "added_at": "2026-11-20 05:00:49",
+      "album": {
+        "name": "Fix Your Face",
+        "url": "https://open.spotify.com/album/181ArQxGlKkfBQhSqB01ee"
+      },
+      "artists": [
+        {
+          "name": "Masego",
+          "url": "https://open.spotify.com/artist/3ycxRkcZ67ALN3GQJ57Vig"
+        }
+      ],
+      "duration_ms": 174282,
+      "name": "Heaven",
+      "url": "https://open.spotify.com/track/2mkSfDrnrhcPHesoQzLTbM"
     },
     {
       "added_at": "2026-11-20 05:00:49",
@@ -1483,22 +1499,6 @@
       "duration_ms": 305829,
       "name": "Free",
       "url": "https://open.spotify.com/track/4iaaEAAyCWrQdYT5tRnyDb"
-    },
-    {
-      "added_at": "2026-11-20 05:00:49",
-      "album": {
-        "name": "Rodeo",
-        "url": "https://open.spotify.com/album/52y3TL7eXNsdcdffjY6Uu3"
-      },
-      "artists": [
-        {
-          "name": "Pale Jay",
-          "url": "https://open.spotify.com/artist/7H3z77VbkJcCcFilmKqKNM"
-        }
-      ],
-      "duration_ms": 210591,
-      "name": "Rodeo",
-      "url": "https://open.spotify.com/track/4Y3Bv9FEcC472F2uh0Gskr"
     },
     {
       "added_at": "2026-11-20 05:00:49",
@@ -1619,22 +1619,6 @@
     {
       "added_at": "2026-11-20 05:00:49",
       "album": {
-        "name": "SABLE, fABLE",
-        "url": "https://open.spotify.com/album/3L3UjpXtom6T0Plt1j6l1T"
-      },
-      "artists": [
-        {
-          "name": "Bon Iver",
-          "url": "https://open.spotify.com/artist/4LEiUm1SRbFMgfqnQTwUbQ"
-        }
-      ],
-      "duration_ms": 182607,
-      "name": "From",
-      "url": "https://open.spotify.com/track/5agmWuBAor2UQcNqByOvWC"
-    },
-    {
-      "added_at": "2026-11-20 05:00:49",
-      "album": {
         "name": "Africa",
         "url": "https://open.spotify.com/album/1oX2uFCr3pIDL5M2ByEmm3"
       },
@@ -1647,6 +1631,22 @@
       "duration_ms": 203716,
       "name": "Khala My Friend",
       "url": "https://open.spotify.com/track/5xevas4P14kVmD4St0X3yy"
+    },
+    {
+      "added_at": "2026-11-20 05:00:49",
+      "album": {
+        "name": "SABLE, fABLE",
+        "url": "https://open.spotify.com/album/3L3UjpXtom6T0Plt1j6l1T"
+      },
+      "artists": [
+        {
+          "name": "Bon Iver",
+          "url": "https://open.spotify.com/artist/4LEiUm1SRbFMgfqnQTwUbQ"
+        }
+      ],
+      "duration_ms": 182607,
+      "name": "From",
+      "url": "https://open.spotify.com/track/5agmWuBAor2UQcNqByOvWC"
     },
     {
       "added_at": "2026-11-20 05:00:49",
@@ -1667,6 +1667,22 @@
     {
       "added_at": "2026-11-20 05:00:49",
       "album": {
+        "name": "Queen Alone",
+        "url": "https://open.spotify.com/album/6k2kl7wWK57baFDPkpN9It"
+      },
+      "artists": [
+        {
+          "name": "Lady Wray",
+          "url": "https://open.spotify.com/artist/1plioVQ0mcgAO7uhvWkJJy"
+        }
+      ],
+      "duration_ms": 214573,
+      "name": "Guilty",
+      "url": "https://open.spotify.com/track/3MLwKelG4PQ7rXkd8Qjz4g"
+    },
+    {
+      "added_at": "2026-11-20 05:00:49",
+      "album": {
         "name": "Easy To Love",
         "url": "https://open.spotify.com/album/5dsGIAbn6byAl76d7O8F0S"
       },
@@ -1683,22 +1699,6 @@
       "duration_ms": 199477,
       "name": "Easy To Love",
       "url": "https://open.spotify.com/track/2qod3v3MbuBamYUZebS88U"
-    },
-    {
-      "added_at": "2026-11-20 05:00:49",
-      "album": {
-        "name": "Queen Alone",
-        "url": "https://open.spotify.com/album/6k2kl7wWK57baFDPkpN9It"
-      },
-      "artists": [
-        {
-          "name": "Lady Wray",
-          "url": "https://open.spotify.com/artist/1plioVQ0mcgAO7uhvWkJJy"
-        }
-      ],
-      "duration_ms": 214573,
-      "name": "Guilty",
-      "url": "https://open.spotify.com/track/3MLwKelG4PQ7rXkd8Qjz4g"
     },
     {
       "added_at": "2026-11-20 05:00:49",
@@ -1895,22 +1895,6 @@
     {
       "added_at": "2026-11-20 05:00:49",
       "album": {
-        "name": "dizzy",
-        "url": "https://open.spotify.com/album/0DKzY4dmVUMI5YzdXFfcfm"
-      },
-      "artists": [
-        {
-          "name": "strongboi",
-          "url": "https://open.spotify.com/artist/2ygluM9w0lmulZrMJ1pI0i"
-        }
-      ],
-      "duration_ms": 282490,
-      "name": "dizzy",
-      "url": "https://open.spotify.com/track/29obLp4cP6PZhjMFujRQsh"
-    },
-    {
-      "added_at": "2026-11-20 05:00:49",
-      "album": {
         "name": "Cola",
         "url": "https://open.spotify.com/album/292dfJsxChA6s32kXGrrd4"
       },
@@ -1923,6 +1907,22 @@
       "duration_ms": 229685,
       "name": "Cola",
       "url": "https://open.spotify.com/track/0i6c86ntKJoZpKk8aCHL3c"
+    },
+    {
+      "added_at": "2026-11-20 05:00:49",
+      "album": {
+        "name": "dizzy",
+        "url": "https://open.spotify.com/album/0DKzY4dmVUMI5YzdXFfcfm"
+      },
+      "artists": [
+        {
+          "name": "strongboi",
+          "url": "https://open.spotify.com/artist/2ygluM9w0lmulZrMJ1pI0i"
+        }
+      ],
+      "duration_ms": 282490,
+      "name": "dizzy",
+      "url": "https://open.spotify.com/track/29obLp4cP6PZhjMFujRQsh"
     },
     {
       "added_at": "2026-11-20 05:00:49",
@@ -2003,22 +2003,6 @@
     {
       "added_at": "2026-11-20 05:00:49",
       "album": {
-        "name": "Afro-Harping",
-        "url": "https://open.spotify.com/album/1XEPKavl3nlI2qVt8HuA5n"
-      },
-      "artists": [
-        {
-          "name": "Dorothy Ashby",
-          "url": "https://open.spotify.com/artist/0dAZ2slrElfR0Y5flcoSPt"
-        }
-      ],
-      "duration_ms": 157186,
-      "name": "Come Live With Me",
-      "url": "https://open.spotify.com/track/3YT2vdLbvfcjfCiNR4DsKT"
-    },
-    {
-      "added_at": "2026-11-20 05:00:49",
-      "album": {
         "name": "Rising Son",
         "url": "https://open.spotify.com/album/7GDnn7XSLCIjZkBkw0SMZd"
       },
@@ -2039,18 +2023,18 @@
     {
       "added_at": "2026-11-20 05:00:49",
       "album": {
-        "name": "Lotus 72 D",
-        "url": "https://open.spotify.com/album/5WSJRs0TjAxxljSfLQZ2ai"
+        "name": "Afro-Harping",
+        "url": "https://open.spotify.com/album/1XEPKavl3nlI2qVt8HuA5n"
       },
       "artists": [
         {
-          "name": "Z\u00e9 Roberto",
-          "url": "https://open.spotify.com/artist/18pOC3dikx4dLs5znHrZJZ"
+          "name": "Dorothy Ashby",
+          "url": "https://open.spotify.com/artist/0dAZ2slrElfR0Y5flcoSPt"
         }
       ],
-      "duration_ms": 180490,
-      "name": "Lotus 72 D - Fast Version",
-      "url": "https://open.spotify.com/track/7rtcBPsHDLeYW9cHDrO0NB"
+      "duration_ms": 157186,
+      "name": "Come Live With Me",
+      "url": "https://open.spotify.com/track/3YT2vdLbvfcjfCiNR4DsKT"
     },
     {
       "added_at": "2026-11-20 05:00:49",
@@ -2067,6 +2051,22 @@
       "duration_ms": 357960,
       "name": "Rose Rouge",
       "url": "https://open.spotify.com/track/36apwMphkcaS63LY3JJMPh"
+    },
+    {
+      "added_at": "2026-11-20 05:00:49",
+      "album": {
+        "name": "Lotus 72 D",
+        "url": "https://open.spotify.com/album/5WSJRs0TjAxxljSfLQZ2ai"
+      },
+      "artists": [
+        {
+          "name": "Z\u00e9 Roberto",
+          "url": "https://open.spotify.com/artist/18pOC3dikx4dLs5znHrZJZ"
+        }
+      ],
+      "duration_ms": 180490,
+      "name": "Lotus 72 D - Fast Version",
+      "url": "https://open.spotify.com/track/7rtcBPsHDLeYW9cHDrO0NB"
     },
     {
       "added_at": "2026-11-20 05:00:49",
@@ -2387,22 +2387,6 @@
     {
       "added_at": "2026-11-20 05:00:49",
       "album": {
-        "name": "Sof\u00eda y yo",
-        "url": "https://open.spotify.com/album/2JUbrn6IYLPoazlMSdBFGF"
-      },
-      "artists": [
-        {
-          "name": "PANTERA BLUE",
-          "url": "https://open.spotify.com/artist/6zAncQFGD8BV8q5PUOTjp8"
-        }
-      ],
-      "duration_ms": 131596,
-      "name": "Sof\u00eda y yo",
-      "url": "https://open.spotify.com/track/2U61szJbThDdjNh0VJjhXp"
-    },
-    {
-      "added_at": "2026-11-20 05:00:49",
-      "album": {
         "name": "Dance Dance Dance (\u8df3\u821e\u8df3\u821e\u8df3\u821e)",
         "url": "https://open.spotify.com/album/1bbJm1WV1sk3oD3XEt28So"
       },
@@ -2415,6 +2399,22 @@
       "duration_ms": 208393,
       "name": "Dance Dance Dance (\u8df3\u821e\u8df3\u821e\u8df3\u821e)",
       "url": "https://open.spotify.com/track/3Ct3ro3LnsTHjeRVPNSG5s"
+    },
+    {
+      "added_at": "2026-11-20 05:00:49",
+      "album": {
+        "name": "Sof\u00eda y yo",
+        "url": "https://open.spotify.com/album/2JUbrn6IYLPoazlMSdBFGF"
+      },
+      "artists": [
+        {
+          "name": "PANTERA BLUE",
+          "url": "https://open.spotify.com/artist/6zAncQFGD8BV8q5PUOTjp8"
+        }
+      ],
+      "duration_ms": 131596,
+      "name": "Sof\u00eda y yo",
+      "url": "https://open.spotify.com/track/2U61szJbThDdjNh0VJjhXp"
     },
     {
       "added_at": "2026-11-20 05:00:49",
@@ -2439,22 +2439,6 @@
     {
       "added_at": "2026-11-20 05:00:49",
       "album": {
-        "name": "Evening",
-        "url": "https://open.spotify.com/album/6VGzzotsO8fOEUFujMORad"
-      },
-      "artists": [
-        {
-          "name": "Grey Oakes",
-          "url": "https://open.spotify.com/artist/2su9PLwnsCwRW2tCYSVaNg"
-        }
-      ],
-      "duration_ms": 164738,
-      "name": "Evening",
-      "url": "https://open.spotify.com/track/5VZPJnHTXhk02E2wu5K4Ey"
-    },
-    {
-      "added_at": "2026-11-20 05:00:49",
-      "album": {
         "name": "Love Song (Helado Negro Remix)",
         "url": "https://open.spotify.com/album/2p5v0LukKFqgNeLsNPVqYF"
       },
@@ -2471,6 +2455,22 @@
       "duration_ms": 259226,
       "name": "Love Song - Helado Negro Remix",
       "url": "https://open.spotify.com/track/2PKJ88Ap4ebLFxJ4lwAGRF"
+    },
+    {
+      "added_at": "2026-11-20 05:00:49",
+      "album": {
+        "name": "Evening",
+        "url": "https://open.spotify.com/album/6VGzzotsO8fOEUFujMORad"
+      },
+      "artists": [
+        {
+          "name": "Grey Oakes",
+          "url": "https://open.spotify.com/artist/2su9PLwnsCwRW2tCYSVaNg"
+        }
+      ],
+      "duration_ms": 164738,
+      "name": "Evening",
+      "url": "https://open.spotify.com/track/5VZPJnHTXhk02E2wu5K4Ey"
     },
     {
       "added_at": "2026-11-20 05:00:49",

@@ -1,6 +1,6 @@
 {
   "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Kinga Wo\u0142oszyn",
-  "num_followers": 26843,
+  "num_followers": 26847,
   "original_name": "up next",
   "owner": {
     "name": "Spotify",
@@ -303,6 +303,22 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
+        "name": "Wykrzycz\u0119",
+        "url": "https://open.spotify.com/album/0ds7DrxR0VOswOsQ6v9o5N"
+      },
+      "artists": [
+        {
+          "name": "Mi\u0142osz Skierski",
+          "url": "https://open.spotify.com/artist/0aEvxy0vmxXQixOiE9qyhJ"
+        }
+      ],
+      "duration_ms": 150702,
+      "name": "Wykrzycz\u0119",
+      "url": "https://open.spotify.com/track/4JEp8d6WuX6J79ONaOinI3"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
         "name": "Homme Fatale",
         "url": "https://open.spotify.com/album/0mrFcfa9ulq0KWpfQYv9i3"
       },
@@ -331,22 +347,6 @@
       "duration_ms": 200454,
       "name": "SZTUCZNE USTA",
       "url": "https://open.spotify.com/track/3TaKlH1BbZ6swEF5GECVo9"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
-        "name": "Wykrzycz\u0119",
-        "url": "https://open.spotify.com/album/0ds7DrxR0VOswOsQ6v9o5N"
-      },
-      "artists": [
-        {
-          "name": "Mi\u0142osz Skierski",
-          "url": "https://open.spotify.com/artist/0aEvxy0vmxXQixOiE9qyhJ"
-        }
-      ],
-      "duration_ms": 150702,
-      "name": "Wykrzycz\u0119",
-      "url": "https://open.spotify.com/track/4JEp8d6WuX6J79ONaOinI3"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -415,54 +415,6 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
-        "name": "\u0106ma",
-        "url": "https://open.spotify.com/album/752dJX2tObnNhUP27eTsXT"
-      },
-      "artists": [
-        {
-          "name": "maks.tachasiuk",
-          "url": "https://open.spotify.com/artist/14RpuKZYyyikmsRU3zPoWz"
-        }
-      ],
-      "duration_ms": 210151,
-      "name": "\u0106ma",
-      "url": "https://open.spotify.com/track/6SUKuGQeaGwac3lCt1c86N"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
-        "name": "OPIUM / NIE POCIESZ\u0118 CI\u0118",
-        "url": "https://open.spotify.com/album/0fSHqwhYc6FhRn5SEUhpjB"
-      },
-      "artists": [
-        {
-          "name": "Julia Rocka",
-          "url": "https://open.spotify.com/artist/3KK1cO0sCWl01U14rS7wwN"
-        }
-      ],
-      "duration_ms": 152727,
-      "name": "OPIUM",
-      "url": "https://open.spotify.com/track/7CQhVGB9R9o8OHobV5tpSH"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
-        "name": "Ojciec",
-        "url": "https://open.spotify.com/album/6djqQIwf8OpYjzATZf7tCx"
-      },
-      "artists": [
-        {
-          "name": "Kamil Hussein",
-          "url": "https://open.spotify.com/artist/2MqM2nYRVxkDzcFsAxwD9A"
-        }
-      ],
-      "duration_ms": 246683,
-      "name": "Ojciec",
-      "url": "https://open.spotify.com/track/5w8OlXrEsSfusHUYWeWUmv"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
         "name": "Penelope",
         "url": "https://open.spotify.com/album/10X4hOBNy3A7Be9greQvQG"
       },
@@ -495,6 +447,54 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
+        "name": "Ojciec",
+        "url": "https://open.spotify.com/album/6djqQIwf8OpYjzATZf7tCx"
+      },
+      "artists": [
+        {
+          "name": "Kamil Hussein",
+          "url": "https://open.spotify.com/artist/2MqM2nYRVxkDzcFsAxwD9A"
+        }
+      ],
+      "duration_ms": 246683,
+      "name": "Ojciec",
+      "url": "https://open.spotify.com/track/5w8OlXrEsSfusHUYWeWUmv"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
+        "name": "\u0106ma",
+        "url": "https://open.spotify.com/album/752dJX2tObnNhUP27eTsXT"
+      },
+      "artists": [
+        {
+          "name": "maks.tachasiuk",
+          "url": "https://open.spotify.com/artist/14RpuKZYyyikmsRU3zPoWz"
+        }
+      ],
+      "duration_ms": 210151,
+      "name": "\u0106ma",
+      "url": "https://open.spotify.com/track/6SUKuGQeaGwac3lCt1c86N"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
+        "name": "OPIUM / NIE POCIESZ\u0118 CI\u0118",
+        "url": "https://open.spotify.com/album/0fSHqwhYc6FhRn5SEUhpjB"
+      },
+      "artists": [
+        {
+          "name": "Julia Rocka",
+          "url": "https://open.spotify.com/artist/3KK1cO0sCWl01U14rS7wwN"
+        }
+      ],
+      "duration_ms": 152727,
+      "name": "OPIUM",
+      "url": "https://open.spotify.com/track/7CQhVGB9R9o8OHobV5tpSH"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
         "name": "PRZEZ PRZYPADEK",
         "url": "https://open.spotify.com/album/0p6HbDKQrGV3MpypC2sm4a"
       },
@@ -523,6 +523,22 @@
       "duration_ms": 120685,
       "name": "luvvv<3",
       "url": "https://open.spotify.com/track/49duYLA0Ro10jlqgoPG7s3"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
+        "name": "\u015bni\u0142o mi si\u0119, \u017ce si\u0119 nie zakocha\u0142am",
+        "url": "https://open.spotify.com/album/2cR7zPwNhEopnGOvmsxQDn"
+      },
+      "artists": [
+        {
+          "name": "zofia justy\u0144ska",
+          "url": "https://open.spotify.com/artist/54S3G0C8oIzH1Va5WpIHS4"
+        }
+      ],
+      "duration_ms": 173382,
+      "name": "\u015bni\u0142o mi si\u0119, \u017ce si\u0119 nie zakocha\u0142am",
+      "url": "https://open.spotify.com/track/1XUeJd5kGm6k7qRix6mWqg"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -563,22 +579,6 @@
       "duration_ms": 193846,
       "name": "To zabola\u0142o",
       "url": "https://open.spotify.com/track/3rJJtexpt4wYgbBd92jpgE"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
-        "name": "\u015bni\u0142o mi si\u0119, \u017ce si\u0119 nie zakocha\u0142am",
-        "url": "https://open.spotify.com/album/2cR7zPwNhEopnGOvmsxQDn"
-      },
-      "artists": [
-        {
-          "name": "zofia justy\u0144ska",
-          "url": "https://open.spotify.com/artist/54S3G0C8oIzH1Va5WpIHS4"
-        }
-      ],
-      "duration_ms": 173382,
-      "name": "\u015bni\u0142o mi si\u0119, \u017ce si\u0119 nie zakocha\u0142am",
-      "url": "https://open.spotify.com/track/1XUeJd5kGm6k7qRix6mWqg"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -735,6 +735,22 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
+        "name": "WRACAM",
+        "url": "https://open.spotify.com/album/6TFgaFmp2zH7Fi63BwTJca"
+      },
+      "artists": [
+        {
+          "name": "Jeremi Sikorski",
+          "url": "https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw"
+        }
+      ],
+      "duration_ms": 222959,
+      "name": "Ona",
+      "url": "https://open.spotify.com/track/6RwyGj5J4WH4MQtZXOevbL"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
         "name": "sad, alone?",
         "url": "https://open.spotify.com/album/2xWTvIrhyf2SZg3hAIyh0q"
       },
@@ -755,22 +771,6 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
-        "name": "WRACAM",
-        "url": "https://open.spotify.com/album/6TFgaFmp2zH7Fi63BwTJca"
-      },
-      "artists": [
-        {
-          "name": "Jeremi Sikorski",
-          "url": "https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw"
-        }
-      ],
-      "duration_ms": 222959,
-      "name": "Ona",
-      "url": "https://open.spotify.com/track/6RwyGj5J4WH4MQtZXOevbL"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
         "name": "To nie koniec",
         "url": "https://open.spotify.com/album/6IZLvM2ka8uyD2IeZTmytD"
       },
@@ -787,22 +787,18 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
-        "name": "B\u0142ysk",
-        "url": "https://open.spotify.com/album/2mX1zqOMzPsCvaY0n6UoXo"
+        "name": "Nie umiem kocha\u0107",
+        "url": "https://open.spotify.com/album/5vYyH9BSkDwWETMMswSbnO"
       },
       "artists": [
         {
-          "name": "Kasia Krzy\u017caniak",
-          "url": "https://open.spotify.com/artist/2kLHwEGS9prOyM4qvqjolg"
-        },
-        {
-          "name": "Moo Latte",
-          "url": "https://open.spotify.com/artist/3gNjxcKLkMfZYKlLxn0O9F"
+          "name": "Wiktor Walig\u00f3ra",
+          "url": "https://open.spotify.com/artist/10PLt1zAFo8GDQlo0VD4iL"
         }
       ],
-      "duration_ms": 191718,
-      "name": "B\u0142ysk",
-      "url": "https://open.spotify.com/track/4PJCgoSFXXdEMgXVhoHcma"
+      "duration_ms": 190879,
+      "name": "Nie umiem kocha\u0107",
+      "url": "https://open.spotify.com/track/11bRjv4HeXGINazFrkOdh4"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -827,6 +823,26 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
+        "name": "B\u0142ysk",
+        "url": "https://open.spotify.com/album/2mX1zqOMzPsCvaY0n6UoXo"
+      },
+      "artists": [
+        {
+          "name": "Kasia Krzy\u017caniak",
+          "url": "https://open.spotify.com/artist/2kLHwEGS9prOyM4qvqjolg"
+        },
+        {
+          "name": "Moo Latte",
+          "url": "https://open.spotify.com/artist/3gNjxcKLkMfZYKlLxn0O9F"
+        }
+      ],
+      "duration_ms": 191718,
+      "name": "B\u0142ysk",
+      "url": "https://open.spotify.com/track/4PJCgoSFXXdEMgXVhoHcma"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
         "name": "W OGIE\u0143",
         "url": "https://open.spotify.com/album/5pJpOqNz1wzHbMeq7DggJd"
       },
@@ -843,22 +859,6 @@
       "duration_ms": 143157,
       "name": "W OGIE\u0143",
       "url": "https://open.spotify.com/track/7h5JNX0yR8wriqEGmmxJ3Z"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
-        "name": "Nie umiem kocha\u0107",
-        "url": "https://open.spotify.com/album/5vYyH9BSkDwWETMMswSbnO"
-      },
-      "artists": [
-        {
-          "name": "Wiktor Walig\u00f3ra",
-          "url": "https://open.spotify.com/artist/10PLt1zAFo8GDQlo0VD4iL"
-        }
-      ],
-      "duration_ms": 190879,
-      "name": "Nie umiem kocha\u0107",
-      "url": "https://open.spotify.com/track/11bRjv4HeXGINazFrkOdh4"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -903,22 +903,6 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
-        "name": "non stop",
-        "url": "https://open.spotify.com/album/50fb1YtGDYx9Ak0VG6Bm6R"
-      },
-      "artists": [
-        {
-          "name": "Dominika P\u0142onka",
-          "url": "https://open.spotify.com/artist/7CyMpvAC2CTnxaZVFh9aO8"
-        }
-      ],
-      "duration_ms": 178331,
-      "name": "non stop",
-      "url": "https://open.spotify.com/track/6tHKBq4Vb21lez5ielAVBo"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
         "name": "Kr\u0119ci si\u0119 ziemia",
         "url": "https://open.spotify.com/album/6GCVq8w7OneerzKxZnx69b"
       },
@@ -931,6 +915,22 @@
       "duration_ms": 152213,
       "name": "Kr\u0119ci si\u0119 ziemia",
       "url": "https://open.spotify.com/track/1PiLxgvgCjTIaXzXolXF3g"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
+        "name": "non stop",
+        "url": "https://open.spotify.com/album/50fb1YtGDYx9Ak0VG6Bm6R"
+      },
+      "artists": [
+        {
+          "name": "Dominika P\u0142onka",
+          "url": "https://open.spotify.com/artist/7CyMpvAC2CTnxaZVFh9aO8"
+        }
+      ],
+      "duration_ms": 178331,
+      "name": "non stop",
+      "url": "https://open.spotify.com/track/6tHKBq4Vb21lez5ielAVBo"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -1035,6 +1035,26 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
+        "name": "brzydkie rzeczy ona robi tak \u0142adnie",
+        "url": "https://open.spotify.com/album/71ESUuoaJavYY3I3xyy91A"
+      },
+      "artists": [
+        {
+          "name": "wi\u015bniosz",
+          "url": "https://open.spotify.com/artist/4UcIjZwZDS7epHIoNUtwzu"
+        },
+        {
+          "name": "Felivers",
+          "url": "https://open.spotify.com/artist/0jEJGHxA3gkLdjviT1H0wk"
+        }
+      ],
+      "duration_ms": 183972,
+      "name": "brzydkie rzeczy ona robi tak \u0142adnie",
+      "url": "https://open.spotify.com/track/7Evok5pbVd2Faym16Upb0V"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
         "name": "kim mam by\u0107?",
         "url": "https://open.spotify.com/album/5lrhYfmlcjk0eGOaw6ItOt"
       },
@@ -1055,22 +1075,18 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
-        "name": "brzydkie rzeczy ona robi tak \u0142adnie",
-        "url": "https://open.spotify.com/album/71ESUuoaJavYY3I3xyy91A"
+        "name": "Plamy",
+        "url": "https://open.spotify.com/album/13XuGo1xqZV4gfrD7rB72P"
       },
       "artists": [
         {
-          "name": "wi\u015bniosz",
-          "url": "https://open.spotify.com/artist/4UcIjZwZDS7epHIoNUtwzu"
-        },
-        {
-          "name": "Felivers",
-          "url": "https://open.spotify.com/artist/0jEJGHxA3gkLdjviT1H0wk"
+          "name": "Natalia Marczuk",
+          "url": "https://open.spotify.com/artist/5WQXxSI1Mw50K1bAo7rd62"
         }
       ],
-      "duration_ms": 183972,
-      "name": "brzydkie rzeczy ona robi tak \u0142adnie",
-      "url": "https://open.spotify.com/track/7Evok5pbVd2Faym16Upb0V"
+      "duration_ms": 211705,
+      "name": "\u017bebro",
+      "url": "https://open.spotify.com/track/5lkBxACWDaBkG91TtfGDUk"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -1095,26 +1111,6 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
-        "name": "Most - projekt Ogrody \u015ar\u00f3dmie\u015bcie (Profanumbeats remix)",
-        "url": "https://open.spotify.com/album/4lPVJXmnxw2amQKC3QFP3p"
-      },
-      "artists": [
-        {
-          "name": "Karolina Charko",
-          "url": "https://open.spotify.com/artist/41Vn3mPwudcXJZGgzmK53q"
-        },
-        {
-          "name": "Profanumbeats",
-          "url": "https://open.spotify.com/artist/4DuanqZYQj4sQbvuQBtiHp"
-        }
-      ],
-      "duration_ms": 258296,
-      "name": "Most - projekt Ogrody \u015ar\u00f3dmie\u015bcie (Profanumbeats remix)",
-      "url": "https://open.spotify.com/track/12UEAXlefpq8xaxOSROOZL"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
         "name": "Je\u015bli co\u015b ma by\u0107",
         "url": "https://open.spotify.com/album/0c39eUKo9o1CurcJM20rfz"
       },
@@ -1131,18 +1127,22 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
-        "name": "Plamy",
-        "url": "https://open.spotify.com/album/13XuGo1xqZV4gfrD7rB72P"
+        "name": "Most - projekt Ogrody \u015ar\u00f3dmie\u015bcie (Profanumbeats remix)",
+        "url": "https://open.spotify.com/album/4lPVJXmnxw2amQKC3QFP3p"
       },
       "artists": [
         {
-          "name": "Natalia Marczuk",
-          "url": "https://open.spotify.com/artist/5WQXxSI1Mw50K1bAo7rd62"
+          "name": "Karolina Charko",
+          "url": "https://open.spotify.com/artist/41Vn3mPwudcXJZGgzmK53q"
+        },
+        {
+          "name": "Profanumbeats",
+          "url": "https://open.spotify.com/artist/4DuanqZYQj4sQbvuQBtiHp"
         }
       ],
-      "duration_ms": 211705,
-      "name": "\u017bebro",
-      "url": "https://open.spotify.com/track/5lkBxACWDaBkG91TtfGDUk"
+      "duration_ms": 258296,
+      "name": "Most - projekt Ogrody \u015ar\u00f3dmie\u015bcie (Profanumbeats remix)",
+      "url": "https://open.spotify.com/track/12UEAXlefpq8xaxOSROOZL"
     }
   ],
   "unique_name": "up next",

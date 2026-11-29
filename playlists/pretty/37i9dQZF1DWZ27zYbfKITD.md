@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ27zYbfKITD.md) - [plain]
 
 > Focus and relax with the help of these chilled cinematic soundtracks.
 
-[Spotify](https://open.spotify.com/user/spotify) - 157,189 likes - 120 songs - 5 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 157,229 likes - 120 songs - 5 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ27zYbfKITD.md) - [plain]
 | 41 | [Everytime You Leave](https://open.spotify.com/track/4UGOaZPk8uBm74Pc7hueQi) | [Sonya Belousova](https://open.spotify.com/artist/0JnNzCUsHuDcUcBatOzuGP), [Giona Ostinelli](https://open.spotify.com/artist/2GGcFMw7PABKRpAS0lpYX6) | [The Witcher \(Music from the Netflix Original Series\)](https://open.spotify.com/album/5tdmyKWNxDlCvYCdJQKGoS) | 2:07 |
 | 42 | [Ragnar Dreams of Home](https://open.spotify.com/track/3nVc5ARjS5gpGOV34QkTlw) | [Trevor Morris](https://open.spotify.com/artist/5ikWl4mjoiFlLPvkFRZETq) | [The Vikings IV \(Music from the TV Series\)](https://open.spotify.com/album/5zJORKvOIkroj9fmKdUPZI) | 1:41 |
 | 43 | [The Cruel Angel's Thesis](https://open.spotify.com/track/1vX8NteQPlXPSK8KwY7LuN) | [Hidetoshi Sato](https://open.spotify.com/artist/29hNsdmNkoaiV2iomvJWxG), [NDR Radiophilharmonie](https://open.spotify.com/artist/6i9KFEJuHq78nMsQxeB1vR), [Michael England](https://open.spotify.com/artist/0hi3goRhw04R2VLGjvNrd6) | [The Cruel Angel's Thesis](https://open.spotify.com/album/5PyBod4QIT8dtV22c7TJ9u) | 3:18 |
-| 44 | [One Summer's Day \(From "Spirited Away", Arr\. for Guitar by Emmanuel Rossfelder\)](https://open.spotify.com/track/5mlpM8tlrtZban5bvka8fJ) | [Joe Hisaishi](https://open.spotify.com/artist/0M9vDEI37u4eB3UcbYfEAn), [Emmanuel Rossfelder](https://open.spotify.com/artist/0OcJ9WEVo5v0TK81Q3nnIh) | [Joe Hisaishi: One Summer's Day \(From "Spirited Away", Arr\. for Guitar by Emmanuel Rossfelder\)](https://open.spotify.com/album/4pJozv0pZFjnhAQMaiikm8) | 3:21 |
+| 44 | [One Summer's Day \(From "Spirited Away", Arr\. for Guitar by Emmanuel Rossfelder\)](https://open.spotify.com/track/5mlpM8tlrtZban5bvka8fJ) | [Joe Hisaishi](https://open.spotify.com/artist/7nzSoJISlVJsn7O0yTeMOB), [Emmanuel Rossfelder](https://open.spotify.com/artist/0OcJ9WEVo5v0TK81Q3nnIh) | [Joe Hisaishi: One Summer's Day \(From "Spirited Away", Arr\. for Guitar by Emmanuel Rossfelder\)](https://open.spotify.com/album/4pJozv0pZFjnhAQMaiikm8) | 3:21 |
 | 45 | [里の見学](https://open.spotify.com/track/3MxjsosG7fcCBtfItfNyJM) | [椎名豪](https://open.spotify.com/artist/5SwtzFnHzuWGai6tPOHBeH) | [「鬼滅の刃」刀鍛冶の里編 オリジナルサウンドトラック](https://open.spotify.com/album/3XWluQCHEe2W1M0NvbPQOq) | 1:05 |
 | 46 | [Comptine d'un autre été, l'après\-midi](https://open.spotify.com/track/14rZjW3RioG7WesZhYESso) | [Yann Tiersen](https://open.spotify.com/artist/00sazWvoTLOqg5MFwC68Um) | [Le Fabuleux destin d'Amélie Poulain \(Bande originale du film\)](https://open.spotify.com/album/6PRPYATK5VvjZ2p911y6U0) | 2:20 |
 | 47 | [Priscilla's Song \(The Wolven Storm\) \[Arr\. Morgan & Pochin for Guitar\] \- From "The Witcher 3"](https://open.spotify.com/track/6tAuf3TyjPpA22YMSd25Ew) | [Kaori Muraji](https://open.spotify.com/artist/1NBiTq7dgcI4yWrz5evt9P) | [Priscilla's Song \(The Wolven Storm\) \[Arr\. Morgan & Pochin for Guitar\] \[From "The Witcher 3"\]](https://open.spotify.com/album/60XEy7w8poIgd16hnp53uf) | 3:03 |

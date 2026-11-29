@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,545 songs - 12 day 22 hr 17 min
+5,547 songs - 12 day 22 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -3012,6 +3012,7 @@
 | [Mi Eterna Galaxia](https://open.spotify.com/track/57XX2Omp5JPHjoT5DVVNv2) | [RELUCIENTE](https://open.spotify.com/artist/6CHwkn2hl7YJibB5B52P99) | [Mi Eterna Galaxia](https://open.spotify.com/album/5O1kIl9g7CAq3EQhVjbhsR) | 4:12 | 2025-06-23 |  |
 | [Mi Fotti l'Anima](https://open.spotify.com/track/0DDTonQ2Vta5evZq8F60JN) | [ChiaroScuro](https://open.spotify.com/artist/5eseuLgyBu4fzbBag8nSOq) | [Mi Fotti l'Anima](https://open.spotify.com/album/4CBHa3GpO1HbyqwUg1m5xP) | 3:48 | 2025-05-27 |  |
 | [Mi Historia Entre Tus Dedos \- Remastered 2020](https://open.spotify.com/track/3UgduSS2bCMmatRox69u3g) | [Gianluca Grignani](https://open.spotify.com/artist/0H1InhXaXQPL1aj0mvHemU) | [Destino Paraiso \(25th Anniversary Edition / Remastered 2020\)](https://open.spotify.com/album/2gOsQbi07TN9EkLv0kybkt) | 5:08 | 2026-11-03 |  |
+| [Mi Jesús](https://open.spotify.com/track/0Q2glkew4IMI508yNX6Hyk) | [A su voz creadora](https://open.spotify.com/artist/1hN5zcgDGT6IVPoskkglvl) | [Mi Jesús](https://open.spotify.com/album/3d7UGCXFXt0loCvDD7xJpQ) | 3:54 | 2026-11-28 |  |
 | [Mi Mundo, Tú](https://open.spotify.com/track/3XOEuuWWbTSK6TqukbUSPX) | [Camilo Sesto](https://open.spotify.com/artist/2Cy7KBSkqu7otJfuMTWT7Y) | [Con Ganas](https://open.spotify.com/album/0Vo1hgvwpGaTKdpYtkSeRJ) | 3:28 | 2026-11-03 |  |
 | [Mi Pecho Arde de Pasión](https://open.spotify.com/track/5OYduidJ2MgBlU9lG4r1KI) | [RELUCIENTE](https://open.spotify.com/artist/6CHwkn2hl7YJibB5B52P99) | [Mi Pecho Arde de Pasión](https://open.spotify.com/album/74ZB0J2LqNlre8Luu59FKR) | 4:04 | 2026-11-03 |  |
 | [Mi Ranchito](https://open.spotify.com/track/0wbx33SdWGqHdO24CjHlWf) | [Vicente Fernández](https://open.spotify.com/artist/4PPoI9LuYeFX8V674Z1R6l) | [Joyas Rancheras Al Estilo](https://open.spotify.com/album/6ug5tZ8sA1MxL9SpNJpUOj) | 2:41 | 2026-11-03 |  |
@@ -5404,6 +5405,7 @@
 | [Wind Up](https://open.spotify.com/track/6pg3ZfPXvamZRGV69b5ADY) | [Pickap.art](https://open.spotify.com/artist/4TMb7hw4kEDZdxMK9IYLUc) | [Frantic!](https://open.spotify.com/album/04HZkLDGricV1azqsq5yfV) | 0:54 | 2025-12-04 |  |
 | [Windowlight](https://open.spotify.com/track/5t7LtK35ZNp8m5HLBzNaOP) | [Labean Dreams](https://open.spotify.com/artist/4WOzApZ1D3ngpRaH9Qz0h6) | [Soft Steps](https://open.spotify.com/album/3tdc0NtvsXTQcsB3qkWqq3) | 2:06 | 2025-07-03 |  |
 | [Winds of the BUCCANEERS](https://open.spotify.com/track/2EZqqM0JMBvvwM6n9xrIWI) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [PROVAI](https://open.spotify.com/album/5AOBcj2GRF9pJrZw44Vodc) | 3:24 | 2025-12-10 |  |
+| [Wine Sound](https://open.spotify.com/track/3yoAVng4IzQXjo8ZRuxm6t) | [WINE SOUND](https://open.spotify.com/artist/1BA0Y1sowD4bze4nVOhlVk) | [Wine Sound](https://open.spotify.com/album/0D2iL8L6DCSRmFdAAq4L8M) | 2:45 | 2026-11-28 |  |
 | [Wings of Destruction](https://open.spotify.com/track/34chjKp8mGGQqJXe2RcDQP) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Eighties style heavy metal](https://open.spotify.com/album/6j2jeJa6FmNMtXyWgjpfDN) | 3:42 | 2025-09-17 |  |
 | [Wings of Destruction \(another\)](https://open.spotify.com/track/2r8aCXpnp19vDRahZIHgwb) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Eighties style heavy metal](https://open.spotify.com/album/6j2jeJa6FmNMtXyWgjpfDN) | 3:54 | 2025-09-17 |  |
 | [Winner](https://open.spotify.com/track/6nn0g8EimXpbkx7NZnbdyJ) | [Ash](https://open.spotify.com/artist/1oNJRkVDb7UEvRpPp4rNff) | [Don](https://open.spotify.com/album/1gKZBn93pwBqBjvvCb4hXX) | 1:49 | 2025-10-11 |  |

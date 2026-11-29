@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Rock para cantar en todos lados! Plastilina Mosh en portada.",
-  "num_followers": 40388,
+  "num_followers": 40394,
   "original_name": "Pop Rock Latino",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACq6H/tii9JOM57lVNGRK6AjeZFG",
+  "snapshot_id": "AAAAAO7iiR8KKgZlPsG2W4+zmLc/7gqD",
   "tracks": [
     {
       "added_at": "2026-11-20 06:00:07",
@@ -399,18 +399,18 @@
     {
       "added_at": "2026-11-20 06:00:07",
       "album": {
-        "name": "Por Si No Te Vuelvo A Ver",
-        "url": "https://open.spotify.com/album/7HullqBwYSwjV2qZjb7DqP"
+        "name": "\u00bfQui\u00e9n Gan\u00f3?",
+        "url": "https://open.spotify.com/album/3c88JcbntIqCVkgxtguh8R"
       },
       "artists": [
         {
-          "name": "Morat",
-          "url": "https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD"
+          "name": "Los Vaguens",
+          "url": "https://open.spotify.com/artist/0cE1FRPmspxRadK6z3zQb2"
         }
       ],
-      "duration_ms": 185464,
-      "name": "Por Si No Te Vuelvo A Ver",
-      "url": "https://open.spotify.com/track/20enjIUEen7tNZXTRLDxXi"
+      "duration_ms": 195616,
+      "name": "\u00bfQui\u00e9n Gan\u00f3?",
+      "url": "https://open.spotify.com/track/0oVjMzqIPzgPkGnis5Aikt"
     },
     {
       "added_at": "2026-11-20 06:00:07",
@@ -431,18 +431,18 @@
     {
       "added_at": "2026-11-20 06:00:07",
       "album": {
-        "name": "\u00bfQui\u00e9n Gan\u00f3?",
-        "url": "https://open.spotify.com/album/3c88JcbntIqCVkgxtguh8R"
+        "name": "Por Si No Te Vuelvo A Ver",
+        "url": "https://open.spotify.com/album/7HullqBwYSwjV2qZjb7DqP"
       },
       "artists": [
         {
-          "name": "Los Vaguens",
-          "url": "https://open.spotify.com/artist/0cE1FRPmspxRadK6z3zQb2"
+          "name": "Morat",
+          "url": "https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD"
         }
       ],
-      "duration_ms": 195616,
-      "name": "\u00bfQui\u00e9n Gan\u00f3?",
-      "url": "https://open.spotify.com/track/0oVjMzqIPzgPkGnis5Aikt"
+      "duration_ms": 185464,
+      "name": "Por Si No Te Vuelvo A Ver",
+      "url": "https://open.spotify.com/track/20enjIUEen7tNZXTRLDxXi"
     },
     {
       "added_at": "2026-11-20 06:00:07",
@@ -775,6 +775,22 @@
     {
       "added_at": "2026-11-20 06:00:07",
       "album": {
+        "name": "Pel\u00edculas De Acci\u00f3n",
+        "url": "https://open.spotify.com/album/0jXVUEzaxq6gCoBaqZZpZk"
+      },
+      "artists": [
+        {
+          "name": "Conociendo Rusia",
+          "url": "https://open.spotify.com/artist/79R7PUc6T6j09G8mJzNml2"
+        }
+      ],
+      "duration_ms": 213306,
+      "name": "Pel\u00edculas De Acci\u00f3n",
+      "url": "https://open.spotify.com/track/5ReNrZRqNxwL7mQzPu1mKh"
+    },
+    {
+      "added_at": "2026-11-20 06:00:07",
+      "album": {
         "name": "Igual de gris",
         "url": "https://open.spotify.com/album/01ue76B6p752PENdJ6eurO"
       },
@@ -791,22 +807,6 @@
       "duration_ms": 196395,
       "name": "Igual de gris",
       "url": "https://open.spotify.com/track/4cScSwuQMKmvAsJmwQt4E0"
-    },
-    {
-      "added_at": "2026-11-20 06:00:07",
-      "album": {
-        "name": "Pel\u00edculas De Acci\u00f3n",
-        "url": "https://open.spotify.com/album/0jXVUEzaxq6gCoBaqZZpZk"
-      },
-      "artists": [
-        {
-          "name": "Conociendo Rusia",
-          "url": "https://open.spotify.com/artist/79R7PUc6T6j09G8mJzNml2"
-        }
-      ],
-      "duration_ms": 213306,
-      "name": "Pel\u00edculas De Acci\u00f3n",
-      "url": "https://open.spotify.com/track/5ReNrZRqNxwL7mQzPu1mKh"
     },
     {
       "added_at": "2026-11-20 06:00:07",
@@ -915,6 +915,22 @@
     {
       "added_at": "2026-11-20 06:00:07",
       "album": {
+        "name": "Sabor a Chocolate",
+        "url": "https://open.spotify.com/album/1DdGH31QzyzvClzx9U4Wtq"
+      },
+      "artists": [
+        {
+          "name": "Elefante",
+          "url": "https://open.spotify.com/artist/5oYHL2SijkMY52gKIhYJNb"
+        }
+      ],
+      "duration_ms": 231027,
+      "name": "Sabor a Chocolate",
+      "url": "https://open.spotify.com/track/1SMVUXsly4CTjjOen5uTpq"
+    },
+    {
+      "added_at": "2026-11-20 06:00:07",
+      "album": {
         "name": "Poder Quererme",
         "url": "https://open.spotify.com/album/4o47GmQFZxJK2fcaTMu9gF"
       },
@@ -947,22 +963,6 @@
       "duration_ms": 217135,
       "name": "Miel",
       "url": "https://open.spotify.com/track/6QUXKT69EsdxOKVzz3z8E9"
-    },
-    {
-      "added_at": "2026-11-20 06:00:07",
-      "album": {
-        "name": "Sabor a Chocolate",
-        "url": "https://open.spotify.com/album/1DdGH31QzyzvClzx9U4Wtq"
-      },
-      "artists": [
-        {
-          "name": "Elefante",
-          "url": "https://open.spotify.com/artist/5oYHL2SijkMY52gKIhYJNb"
-        }
-      ],
-      "duration_ms": 231027,
-      "name": "Sabor a Chocolate",
-      "url": "https://open.spotify.com/track/1SMVUXsly4CTjjOen5uTpq"
     },
     {
       "added_at": "2026-11-20 06:00:07",

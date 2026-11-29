@@ -6,7 +6,7 @@
     "name": "The Mushy Pea",
     "url": "https://open.spotify.com/user/1139243362"
   },
-  "snapshot_id": "AAAQeIM6uLC8kx8eJCk34IF7+83t1Ybj",
+  "snapshot_id": "AAAQeS1v4W6cBBHqEtVtZeka/oCE258P",
   "tracks": [
     {
       "added_at": "2026-08-11 08:38:53",
@@ -1559,6 +1559,22 @@
       "duration_ms": 318868,
       "name": "Sacrifice",
       "url": "https://open.spotify.com/track/46UHppFKdvYRKKtn4ibXox"
+    },
+    {
+      "added_at": "2026-11-28 12:36:58",
+      "album": {
+        "name": "Las cuerdas de Poch\u00e9",
+        "url": "https://open.spotify.com/album/4zDdcvw8AEQ47IEqdEza8c"
+      },
+      "artists": [
+        {
+          "name": "Heberto Jos\u00e9 Borjas",
+          "url": "https://open.spotify.com/artist/23T2ntMA44RkXCo7Ez67cj"
+        }
+      ],
+      "duration_ms": 368843,
+      "name": "El blues de la alfombra",
+      "url": "https://open.spotify.com/track/1kCzTF1Jrs2obY25ni4khc"
     }
   ],
   "unique_name": "INDI(E)VIDUAL",

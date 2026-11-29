@@ -2,7 +2,7 @@
 
 ### [Kittydog Radio](https://open.spotify.com/playlist/37i9dQZF1E4qAjSdPy5fYi)
 
-> With SPARKLEWOLF RADIO, UrvTek, STYXVII and more
+> With UrvTek, STYXVII, Learke and more
 
 405 songs - 18 hr 27 min
 

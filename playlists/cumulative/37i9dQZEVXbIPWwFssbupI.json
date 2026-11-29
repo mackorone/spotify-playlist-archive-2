@@ -16428,7 +16428,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 178000,
       "name": "D\u00e9gun",
       "url": "https://open.spotify.com/track/42KE76b1zWzeyFYYz6xKTF"
@@ -24309,6 +24309,24 @@
     },
     {
       "album": {
+        "name": "Apr\u00e8s Minuit",
+        "url": "https://open.spotify.com/album/1VgZg4mE4Uq1YqrIkQgQDv"
+      },
+      "artists": [
+        {
+          "name": "RnBoi",
+          "url": "https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178331,
+      "name": "J'assume",
+      "url": "https://open.spotify.com/track/35dxj0V4UJLHh5f062fCma"
+    },
+    {
+      "album": {
         "name": "J'assume",
         "url": "https://open.spotify.com/album/7q01MmYmGGFHADR5RYC54G"
       },
@@ -24320,7 +24338,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 178331,
       "name": "J'assume",
       "url": "https://open.spotify.com/track/5qRO8OcqfOc7mgTEDN12XQ"
@@ -29796,7 +29814,7 @@
       ],
       "date_added": "2026-02-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 157766,
       "name": "Lettre \u00e0 une femme",
       "url": "https://open.spotify.com/track/10rwyGbKAWZ8JZbL7uHl28"
@@ -37698,7 +37716,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 202860,
       "name": "OC\u00c9AN DE PROBL\u00c8MES",
       "url": "https://open.spotify.com/track/5dIeUtbhqDLrT61OmVis32"
@@ -41114,10 +41132,28 @@
       ],
       "date_added": "2026-04-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 160487,
       "name": "Pineapple",
       "url": "https://open.spotify.com/track/1jSRu1IRoB6DPKsWTVGzTB"
+    },
+    {
+      "album": {
+        "name": "Rue Andr\u00e9 Br\u00e9chet",
+        "url": "https://open.spotify.com/album/74kZNtneLHV8DTaKZjPxW5"
+      },
+      "artists": [
+        {
+          "name": "Leto",
+          "url": "https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160487,
+      "name": "Pineapple",
+      "url": "https://open.spotify.com/track/4nSweEUxbfUssea5Hj1yw4"
     },
     {
       "album": {
@@ -44748,6 +44784,24 @@
       "duration_ms": 176086,
       "name": "Roule un autre - A COLORS SHOW",
       "url": "https://open.spotify.com/track/7FKZix4pk2qf4SZVMOYich"
+    },
+    {
+      "album": {
+        "name": "Roulette Russe",
+        "url": "https://open.spotify.com/album/16YcNlsPPEW1GaGw6G8ou9"
+      },
+      "artists": [
+        {
+          "name": "Lagui",
+          "url": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151384,
+      "name": "Roulette Russe",
+      "url": "https://open.spotify.com/track/3RgVZ2FbE42vJvpXWsdHFl"
     },
     {
       "album": {
@@ -49188,7 +49242,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 199460,
       "name": "Stop The Wedding!",
       "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8"
@@ -53822,7 +53876,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-10",
+      "date_removed": null,
       "duration_ms": 161140,
       "name": "Uber",
       "url": "https://open.spotify.com/track/2PPFDGYR4t96gLVsd52NmL"

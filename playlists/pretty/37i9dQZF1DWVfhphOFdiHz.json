@@ -1,6 +1,6 @@
 {
   "description": "Bops on repeat from LGBTQIA+ artists only. Cover: EARTH TO EMILY",
-  "num_followers": 23990,
+  "num_followers": 23998,
   "original_name": "GLOW US & Canada",
   "owner": {
     "name": "Spotify",
@@ -367,6 +367,38 @@
     {
       "added_at": "2026-11-27 05:02:56",
       "album": {
+        "name": "PEYOTE",
+        "url": "https://open.spotify.com/album/5JMp3qoFDPu1rVxh3RRyjl"
+      },
+      "artists": [
+        {
+          "name": "Ambr\u00e9",
+          "url": "https://open.spotify.com/artist/6gj3sMEZYP6IESIptoXnrP"
+        }
+      ],
+      "duration_ms": 187438,
+      "name": "The Art Of Letting Go",
+      "url": "https://open.spotify.com/track/0WQvmpV4lsbGD8u7CqGt4F"
+    },
+    {
+      "added_at": "2026-11-27 05:02:56",
+      "album": {
+        "name": "tiptoeing",
+        "url": "https://open.spotify.com/album/4Mkhq0sACoEJoema2n6Zys"
+      },
+      "artists": [
+        {
+          "name": "senses",
+          "url": "https://open.spotify.com/artist/0lXMA1fi5NwMBAXdwTnnYB"
+        }
+      ],
+      "duration_ms": 154554,
+      "name": "tiptoeing",
+      "url": "https://open.spotify.com/track/6QpxpFbtZUWapawqVDufDX"
+    },
+    {
+      "added_at": "2026-11-27 05:02:56",
+      "album": {
         "name": "Noise Keeper",
         "url": "https://open.spotify.com/album/4KaPxnYMgh00lMOikzBcjW"
       },
@@ -399,38 +431,6 @@
       "duration_ms": 159493,
       "name": "Reach Out",
       "url": "https://open.spotify.com/track/7utED0KJFDNKvCdVZmHHKa"
-    },
-    {
-      "added_at": "2026-11-27 05:02:56",
-      "album": {
-        "name": "tiptoeing",
-        "url": "https://open.spotify.com/album/4Mkhq0sACoEJoema2n6Zys"
-      },
-      "artists": [
-        {
-          "name": "senses",
-          "url": "https://open.spotify.com/artist/0lXMA1fi5NwMBAXdwTnnYB"
-        }
-      ],
-      "duration_ms": 154554,
-      "name": "tiptoeing",
-      "url": "https://open.spotify.com/track/6QpxpFbtZUWapawqVDufDX"
-    },
-    {
-      "added_at": "2026-11-27 05:02:56",
-      "album": {
-        "name": "PEYOTE",
-        "url": "https://open.spotify.com/album/5JMp3qoFDPu1rVxh3RRyjl"
-      },
-      "artists": [
-        {
-          "name": "Ambr\u00e9",
-          "url": "https://open.spotify.com/artist/6gj3sMEZYP6IESIptoXnrP"
-        }
-      ],
-      "duration_ms": 187438,
-      "name": "The Art Of Letting Go",
-      "url": "https://open.spotify.com/track/0WQvmpV4lsbGD8u7CqGt4F"
     },
     {
       "added_at": "2026-11-27 05:02:56",
@@ -791,18 +791,22 @@
     {
       "added_at": "2026-11-27 05:02:56",
       "album": {
-        "name": "THIS TIME OF THE YEAR",
-        "url": "https://open.spotify.com/album/5qkkmIxIqKuU1RrF1s0dvY"
+        "name": "Dancing On The Wall (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/3EDzhFgFAjw9EucBMRkStE"
       },
       "artists": [
         {
-          "name": "Chelsea Cutler",
-          "url": "https://open.spotify.com/artist/5JMLG56F1X5mFmWNmS0iAp"
+          "name": "MUNA",
+          "url": "https://open.spotify.com/artist/6xdRb2GypJ7DqnWAI2mHGn"
+        },
+        {
+          "name": "Romy",
+          "url": "https://open.spotify.com/artist/3X2DdnmoANw8Rg8luHyZQb"
         }
       ],
-      "duration_ms": 216573,
-      "name": "THIS TIME OF THE YEAR",
-      "url": "https://open.spotify.com/track/4QfcVT6AtnYXiporucNGft"
+      "duration_ms": 182750,
+      "name": "Dancing On The Wall - Romy In A Lesbian Trance Remix",
+      "url": "https://open.spotify.com/track/70CUPWRUARHEC77vcP0jEj"
     },
     {
       "added_at": "2026-11-27 05:02:56",

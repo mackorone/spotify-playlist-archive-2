@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbK4BFAukDzj3.md) - [plain]
 
 > Your weekly update of the most played tracks right now \- Netherlands.
 
-[Spotify](https://open.spotify.com/user/spotify) - 51,473 likes - 50 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 51,478 likes - 50 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbK4BFAukDzj3.md) - [plain]
 | 49 | [Go Bad Girl](https://open.spotify.com/track/1dKY1wHQwfJvhjOXPlYxzD) | [Jonna Fraser](https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg), [Frenna](https://open.spotify.com/artist/6m1LYS5NQonxjOcQFPQOb5) | [Go Bad Girl](https://open.spotify.com/album/1NO4KM0OnLT1U6sju1V0DC) | 2:31 |
 | 50 | [Pepernoot](https://open.spotify.com/track/2IVtE6jHdCiF7Pg71IlHRO) | [Pietje Fernando](https://open.spotify.com/artist/4KkrryLOEp23xrIS0Bmp1C), [De Club van Sinterklaas](https://open.spotify.com/artist/4GaAzGCRu6rYPmVDn3iEJ1), [Frans Duijts](https://open.spotify.com/artist/3VVxpV5qfkhLkLZjXB274t) | [Pepernoot](https://open.spotify.com/album/2ietIhIB4ZiLDhyYNAtg0J) | 2:35 |
 
-Snapshot ID: `Mp0oCAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `Mp5reAAAAAAAAAAAAAAAAAAAAAAAAGVu`

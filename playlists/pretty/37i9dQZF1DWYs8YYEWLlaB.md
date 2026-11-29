@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYs8YYEWLlaB.md) - [plain]
 
 > viral, trend ve yükselenler\. Kapak: Yıldızlardan Düştük
 
-[Spotify](https://open.spotify.com/user/spotify) - 588,728 likes - 50 songs - 2 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 588,712 likes - 50 songs - 2 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYs8YYEWLlaB.md) - [plain]
 | 49 | [gece lambası](https://open.spotify.com/track/0uV7yyR4chmf0Fy8nMtt4X) | [Canozan](https://open.spotify.com/artist/4MUb8ilmrxyePXwSkG31lC), [M Lisa](https://open.spotify.com/artist/7CLojerj7StFcAX03tA8Pc) | [gece lambası](https://open.spotify.com/album/6rGtSUjuQzFROqxDtaFWjw) | 2:34 |
 | 50 | [Kıskanç](https://open.spotify.com/track/7d89xmlIognhoDrp3vTosD) | [Zeki Arkun](https://open.spotify.com/artist/0o370GMjPTWUz6gv8lasfs) | [Kıskanç](https://open.spotify.com/album/3AUZa51FrqJIOcUvM8lFom) | 2:35 |
 
-Snapshot ID: `AAAAAJCSsklHEsu8Sukzy4wuIN6CzOMf`
+Snapshot ID: `AAAAACUOjS1dnTUS3/nJsHNCRcEQJczU`

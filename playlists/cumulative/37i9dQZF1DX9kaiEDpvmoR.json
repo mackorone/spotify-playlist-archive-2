@@ -1466,7 +1466,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 208173,
       "name": "By and By",
       "url": "https://open.spotify.com/track/5JZ07LF0eSj9rgmGNlrLjl"
@@ -12082,6 +12082,24 @@
       "duration_ms": 224093,
       "name": "Whenever Until Forever",
       "url": "https://open.spotify.com/track/37EADDLCH83KNNW0ydwhNO"
+    },
+    {
+      "album": {
+        "name": "Where It Hurts",
+        "url": "https://open.spotify.com/album/7tIPlpdRMKyOXAvyCmlwoX"
+      },
+      "artists": [
+        {
+          "name": "Jill Johnson",
+          "url": "https://open.spotify.com/artist/2aaGbpl5Y2ykZsNFZM6ofw"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215973,
+      "name": "Where It Hurts",
+      "url": "https://open.spotify.com/track/4iH7pAwprx7RPoIM2yEkQI"
     },
     {
       "album": {

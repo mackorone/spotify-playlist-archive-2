@@ -7894,7 +7894,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 185760,
       "name": "Baby, It's Cold Outside",
       "url": "https://open.spotify.com/track/5DGlroBsX1xav9CXFOpWzo"
@@ -15486,7 +15486,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 224000,
       "name": "Corvus Corax - Der Schmetterling 24Bit",
       "url": "https://open.spotify.com/track/2N6r8565SYV3WKXpLw85lV"
@@ -15996,7 +15996,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 216219,
       "name": "Crickets",
       "url": "https://open.spotify.com/track/1IM9cDBMzYJmeVZYiHS9tH"
@@ -17572,7 +17572,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 205961,
       "name": "DEAD SILENT",
       "url": "https://open.spotify.com/track/1FdHuhg8xcm4sVHc6xl2hd"
@@ -28722,7 +28722,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 168789,
       "name": "Go Man Go",
       "url": "https://open.spotify.com/track/7JLLi5uTXX6fgqZOxwMWVq"
@@ -29454,7 +29454,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 190002,
       "name": "Goodbye To You - T&A Demo - Spring 1986",
       "url": "https://open.spotify.com/track/6ujyEZDYmAO2PgBBWcNVsx"
@@ -31658,7 +31658,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 403650,
       "name": "Helvegen II",
       "url": "https://open.spotify.com/track/77CxkNmZPE71BPeNtnhGhC"
@@ -33150,7 +33150,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 336106,
       "name": "However Much I Booze - Alternate Pete Vocal / Early Mix",
       "url": "https://open.spotify.com/track/1F000xvLFmgCctqx3CSBpL"
@@ -33332,7 +33332,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 219213,
       "name": "Hunted",
       "url": "https://open.spotify.com/track/1AjiKkNYPjifKD2OYGgbCp"
@@ -33610,7 +33610,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 302306,
       "name": "I Am Ice",
       "url": "https://open.spotify.com/track/6ZNscYeVhHgM3RHU4TjEMZ"
@@ -43424,7 +43424,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 175587,
       "name": "Live Is Life - Sirtaki Version Auf Griechisch-Wienerisch",
       "url": "https://open.spotify.com/track/4f0aYqzVVyfwe0z55okgJR"
@@ -43460,7 +43460,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 196466,
       "name": "Live Wire - Leath\u00fcr Records Version",
       "url": "https://open.spotify.com/track/75jFmJuKcIbB0pPPU0fYmD"
@@ -45846,7 +45846,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-24",
+      "date_removed": null,
       "duration_ms": 167253,
       "name": "Makin' Love - Outtake",
       "url": "https://open.spotify.com/track/3qSlX0NSLUOl85vAiGRu8S"
@@ -46445,6 +46445,28 @@
     },
     {
       "album": {
+        "name": "SAL DA CLAUS (THE CHRISTMAS ALBUM)",
+        "url": "https://open.spotify.com/album/2MY4BnaEjOIGQQDPAtyVmr"
+      },
+      "artists": [
+        {
+          "name": "Sal Da Vinci",
+          "url": "https://open.spotify.com/artist/7cdIY4mDfM1dbjgl7s2fGR"
+        },
+        {
+          "name": "Michael Bubl\u00e9",
+          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206691,
+      "name": "Maybe This Christmas (feat. Michael Bubl\u00e9)",
+      "url": "https://open.spotify.com/track/2bk1o6XgkrTAppDujTysDq"
+    },
+    {
+      "album": {
         "name": "Mayday",
         "url": "https://open.spotify.com/album/5vB2OnIv8zle6vhuS3O0a3"
       },
@@ -46580,7 +46602,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 69946,
       "name": "Mazurka No. 8 in A-Flat Major, Op. 7 No. 4",
       "url": "https://open.spotify.com/track/6VDthMQ8Cr4T6Ye3gVBZ7E"
@@ -47566,7 +47588,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 191835,
       "name": "Midnight Traffic",
       "url": "https://open.spotify.com/track/2PJW5n8EB96LVq4VoR9Z2z"
@@ -52032,7 +52054,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 168000,
       "name": "Nothing Left",
       "url": "https://open.spotify.com/track/5ds6KYdL1ThfEoxCt9ronO"
@@ -53426,6 +53448,28 @@
       "duration_ms": 310762,
       "name": "ONE MIC (2026)",
       "url": "https://open.spotify.com/track/72DjqkcBkGZPAI2TU7wXYB"
+    },
+    {
+      "album": {
+        "name": "In the Shadow of Your Shadow",
+        "url": "https://open.spotify.com/album/2jo7MOpWqcaorbFYvAhmZL"
+      },
+      "artists": [
+        {
+          "name": "Cult Of Luna",
+          "url": "https://open.spotify.com/artist/7E7fJJpdVgr1F3pfAfRtHe"
+        },
+        {
+          "name": "David Eugene Edwards",
+          "url": "https://open.spotify.com/artist/4T8Z2MuOWpnhGzTTSOz0Rj"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 708834,
+      "name": "One More Day",
+      "url": "https://open.spotify.com/track/4O7X92Sg2KJTaxWiLkPt8F"
     },
     {
       "album": {
@@ -57076,6 +57120,28 @@
       "duration_ms": 222589,
       "name": "Polarized",
       "url": "https://open.spotify.com/track/72UC2guQG3czHDFHaybvih"
+    },
+    {
+      "album": {
+        "name": "Fr\u00e9d\u00e9ric Chopin",
+        "url": "https://open.spotify.com/album/1vqVjkWr21E8jmEHlvSutm"
+      },
+      "artists": [
+        {
+          "name": "Fr\u00e9d\u00e9ric Chopin",
+          "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
+        },
+        {
+          "name": "Idil Biret",
+          "url": "https://open.spotify.com/artist/5SBOWUBQdfga0xprPVBxOr"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 438333,
+      "name": "Polonaise No. 6 in A-Flat Major, Op. 53 \"Heroic\"",
+      "url": "https://open.spotify.com/track/6KAgSSWtYQTQXAmkRCC2WC"
     },
     {
       "album": {
@@ -62464,7 +62530,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 287268,
       "name": "Sadness Will Reign",
       "url": "https://open.spotify.com/track/25zZRrNIIPeKPXXOd76HWu"
@@ -65078,7 +65144,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 263293,
       "name": "Sheep - Original Radio Edit",
       "url": "https://open.spotify.com/track/6eC8MIqBDErjqTYq0ZoX74"
@@ -71646,7 +71712,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 210373,
       "name": "Take Me - Extended Outtake",
       "url": "https://open.spotify.com/track/4JJDC41d84QByLRxNOLCFQ"
@@ -73358,7 +73424,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 221410,
       "name": "The Cost To Stay",
       "url": "https://open.spotify.com/track/709PquzjskkVjT2VIMlTfH"
@@ -74584,7 +74650,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 226133,
       "name": "The Killing Moon",
       "url": "https://open.spotify.com/track/3KufRwzBWm08EdVccZAah2"
@@ -82464,7 +82530,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 219338,
       "name": "violet",
       "url": "https://open.spotify.com/track/30f135D9BWkdoVNiFEB3Jd"
@@ -84939,6 +85005,24 @@
     },
     {
       "album": {
+        "name": "ALL IS BEAUTIFUL... BECAUSE WE'RE DOOMED: CIRCULARITY",
+        "url": "https://open.spotify.com/album/39S9wKzm5lrOxPHApfo41O"
+      },
+      "artists": [
+        {
+          "name": "We Came As Romans",
+          "url": "https://open.spotify.com/artist/6qO6LhD6FuXK5e2PtfAIMz"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206109,
+      "name": "WHEN EVERYTHING IS STILL",
+      "url": "https://open.spotify.com/track/6XmjZ5KaPyiTo3IWzGHKG9"
+    },
+    {
+      "album": {
         "name": "Dookie (30th Anniversary 4-Track Demos)",
         "url": "https://open.spotify.com/album/4AFF6Md43PaWKv5lSMAysd"
       },
@@ -86840,7 +86924,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 388444,
       "name": "Won't Get Fooled Again",
       "url": "https://open.spotify.com/track/1kMZWyzJNDQ8gjJ8C8OAyV"
@@ -89216,7 +89300,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 340648,
       "name": "\u6b69\u5e45",
       "url": "https://open.spotify.com/track/3oKvVl5AEH2GyHmwHSof8p"

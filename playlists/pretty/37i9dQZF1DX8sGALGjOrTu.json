@@ -1,6 +1,6 @@
 {
   "description": "Back to the golden age of the scene. Cover: Underoath",
-  "num_followers": 541444,
+  "num_followers": 541462,
   "original_name": "Chaos Anthems",
   "owner": {
     "name": "Spotify",
@@ -639,18 +639,18 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "The Art Of Drowning",
-        "url": "https://open.spotify.com/album/3x1951P584xqRUW7KdLs6A"
+        "name": "The Artist In The Ambulance",
+        "url": "https://open.spotify.com/album/7yu7B1B8O07jAFAZEFSRXA"
       },
       "artists": [
         {
-          "name": "AFI",
-          "url": "https://open.spotify.com/artist/19I4tYiChJoxEO5EuviXpz"
+          "name": "Thrice",
+          "url": "https://open.spotify.com/artist/3NChzMpu9exTlNPiqUQ2DE"
         }
       ],
-      "duration_ms": 207693,
-      "name": "The Days Of The Phoenix",
-      "url": "https://open.spotify.com/track/7oSQG8KgYbrcR2kgwUD9SU"
+      "duration_ms": 203240,
+      "name": "Stare At The Sun",
+      "url": "https://open.spotify.com/track/0FXSU5PXzvKl3CpA5h3Hqx"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -671,34 +671,18 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "The Artist In The Ambulance",
-        "url": "https://open.spotify.com/album/7yu7B1B8O07jAFAZEFSRXA"
+        "name": "The Art Of Drowning",
+        "url": "https://open.spotify.com/album/3x1951P584xqRUW7KdLs6A"
       },
       "artists": [
         {
-          "name": "Thrice",
-          "url": "https://open.spotify.com/artist/3NChzMpu9exTlNPiqUQ2DE"
+          "name": "AFI",
+          "url": "https://open.spotify.com/artist/19I4tYiChJoxEO5EuviXpz"
         }
       ],
-      "duration_ms": 203240,
-      "name": "Stare At The Sun",
-      "url": "https://open.spotify.com/track/0FXSU5PXzvKl3CpA5h3Hqx"
-    },
-    {
-      "added_at": "2025-11-24 12:49:27",
-      "album": {
-        "name": "The Emptiness",
-        "url": "https://open.spotify.com/album/4HOobzcnXNTNaKxP2MIBrg"
-      },
-      "artists": [
-        {
-          "name": "Alesana",
-          "url": "https://open.spotify.com/artist/1fnDlUNi67FQtHHqBl4Yfg"
-        }
-      ],
-      "duration_ms": 237840,
-      "name": "The Thespian",
-      "url": "https://open.spotify.com/track/2JPe6EP1iDsVwiPHwvhik0"
+      "duration_ms": 207693,
+      "name": "The Days Of The Phoenix",
+      "url": "https://open.spotify.com/track/7oSQG8KgYbrcR2kgwUD9SU"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -715,6 +699,22 @@
       "duration_ms": 249066,
       "name": "Accidents",
       "url": "https://open.spotify.com/track/1FuZJZqUWbwpqwbT8eESfR"
+    },
+    {
+      "added_at": "2025-11-24 12:49:27",
+      "album": {
+        "name": "The Emptiness",
+        "url": "https://open.spotify.com/album/4HOobzcnXNTNaKxP2MIBrg"
+      },
+      "artists": [
+        {
+          "name": "Alesana",
+          "url": "https://open.spotify.com/artist/1fnDlUNi67FQtHHqBl4Yfg"
+        }
+      ],
+      "duration_ms": 237840,
+      "name": "The Thespian",
+      "url": "https://open.spotify.com/track/2JPe6EP1iDsVwiPHwvhik0"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -1263,22 +1263,6 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "Try This With Your Eyes Closed",
-        "url": "https://open.spotify.com/album/0UqeJDOoeBuikFNW2NX6VD"
-      },
-      "artists": [
-        {
-          "name": "Alesana",
-          "url": "https://open.spotify.com/artist/1fnDlUNi67FQtHHqBl4Yfg"
-        }
-      ],
-      "duration_ms": 249613,
-      "name": "Apology",
-      "url": "https://open.spotify.com/track/6hNA4yDJr0hGn0TlnmRVUQ"
-    },
-    {
-      "added_at": "2025-11-24 12:49:27",
-      "album": {
         "name": "I'm Only A Man",
         "url": "https://open.spotify.com/album/15Ws2c78QkSmzZ9HNr5PCq"
       },
@@ -1295,18 +1279,18 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "The Curse",
-        "url": "https://open.spotify.com/album/0Re8J0tmk2LNlRl4GxUowc"
+        "name": "Try This With Your Eyes Closed",
+        "url": "https://open.spotify.com/album/0UqeJDOoeBuikFNW2NX6VD"
       },
       "artists": [
         {
-          "name": "Atreyu",
-          "url": "https://open.spotify.com/artist/3LkSiHbjqOHCKCqBfEZOTv"
+          "name": "Alesana",
+          "url": "https://open.spotify.com/artist/1fnDlUNi67FQtHHqBl4Yfg"
         }
       ],
-      "duration_ms": 241893,
-      "name": "The Crimson",
-      "url": "https://open.spotify.com/track/062gY8uXDt5kjtAOcSmL4z"
+      "duration_ms": 249613,
+      "name": "Apology",
+      "url": "https://open.spotify.com/track/6hNA4yDJr0hGn0TlnmRVUQ"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -1323,6 +1307,22 @@
       "duration_ms": 317746,
       "name": "Escape Artists Never Die",
       "url": "https://open.spotify.com/track/34RIandjffS6fEMitjZnvF"
+    },
+    {
+      "added_at": "2025-11-24 12:49:27",
+      "album": {
+        "name": "The Curse",
+        "url": "https://open.spotify.com/album/0Re8J0tmk2LNlRl4GxUowc"
+      },
+      "artists": [
+        {
+          "name": "Atreyu",
+          "url": "https://open.spotify.com/artist/3LkSiHbjqOHCKCqBfEZOTv"
+        }
+      ],
+      "duration_ms": 241893,
+      "name": "The Crimson",
+      "url": "https://open.spotify.com/track/062gY8uXDt5kjtAOcSmL4z"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -1359,22 +1359,6 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "Trainwreck",
-        "url": "https://open.spotify.com/album/1uFmJTSJEEm0mdjDERdg8P"
-      },
-      "artists": [
-        {
-          "name": "Boys Night Out",
-          "url": "https://open.spotify.com/artist/4wM8eTlGUeleEqowJc2iiZ"
-        }
-      ],
-      "duration_ms": 240186,
-      "name": "Medicating",
-      "url": "https://open.spotify.com/track/7FTORbr7wFdglftJdbz1dw"
-    },
-    {
-      "added_at": "2025-11-24 12:49:27",
-      "album": {
         "name": "From Them, Through Us, To You",
         "url": "https://open.spotify.com/album/1Uw8vdLEIUxvQLYTd0Dk1f"
       },
@@ -1387,6 +1371,22 @@
       "duration_ms": 216520,
       "name": "House of Cards",
       "url": "https://open.spotify.com/track/4orQFDcvhvyaPx8PPf35iI"
+    },
+    {
+      "added_at": "2025-11-24 12:49:27",
+      "album": {
+        "name": "Trainwreck",
+        "url": "https://open.spotify.com/album/1uFmJTSJEEm0mdjDERdg8P"
+      },
+      "artists": [
+        {
+          "name": "Boys Night Out",
+          "url": "https://open.spotify.com/artist/4wM8eTlGUeleEqowJc2iiZ"
+        }
+      ],
+      "duration_ms": 240186,
+      "name": "Medicating",
+      "url": "https://open.spotify.com/track/7FTORbr7wFdglftJdbz1dw"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -1583,22 +1583,6 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "Wires...And The Concept Of Breathing",
-        "url": "https://open.spotify.com/album/6W5ldjWLvCJKpCmR9l3MQd"
-      },
-      "artists": [
-        {
-          "name": "A Skylit Drive",
-          "url": "https://open.spotify.com/artist/2HSp2S2KwxKE7sASl6bMR9"
-        }
-      ],
-      "duration_ms": 198693,
-      "name": "I'm Not A Thief, I'm A Treasure Hunter",
-      "url": "https://open.spotify.com/track/146UE7we0gOcTQ118xmR0A"
-    },
-    {
-      "added_at": "2025-11-24 12:49:27",
-      "album": {
         "name": "The Best In Town",
         "url": "https://open.spotify.com/album/0PtAekoQJNGjtrTfZFc6pp"
       },
@@ -1611,6 +1595,22 @@
       "duration_ms": 214960,
       "name": "Save Our Selves (The Warning)",
       "url": "https://open.spotify.com/track/3jme2RKgrkBcIs0wbwbc7B"
+    },
+    {
+      "added_at": "2025-11-24 12:49:27",
+      "album": {
+        "name": "Wires...And The Concept Of Breathing",
+        "url": "https://open.spotify.com/album/6W5ldjWLvCJKpCmR9l3MQd"
+      },
+      "artists": [
+        {
+          "name": "A Skylit Drive",
+          "url": "https://open.spotify.com/artist/2HSp2S2KwxKE7sASl6bMR9"
+        }
+      ],
+      "duration_ms": 198693,
+      "name": "I'm Not A Thief, I'm A Treasure Hunter",
+      "url": "https://open.spotify.com/track/146UE7we0gOcTQ118xmR0A"
     }
   ],
   "unique_name": "Chaos Anthems",

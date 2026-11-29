@@ -1,6 +1,6 @@
 {
   "description": "Muito romance, groove suave e R&B feitos no Brasil. ",
-  "num_followers": 73737,
+  "num_followers": 73742,
   "original_name": "su\u00edte.",
   "owner": {
     "name": "Spotify",
@@ -567,6 +567,22 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
+        "name": "93",
+        "url": "https://open.spotify.com/album/2sbYShIsSsFnm62JKjTqUJ"
+      },
+      "artists": [
+        {
+          "name": "Kynnie",
+          "url": "https://open.spotify.com/artist/20JcWtWgwyxcfUg8SyKwjy"
+        }
+      ],
+      "duration_ms": 226073,
+      "name": "Me Curar",
+      "url": "https://open.spotify.com/track/0cS24SOojuYiP5OIP3ikxO"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
         "name": "MOMENTUM",
         "url": "https://open.spotify.com/album/4GhFPTHkOdxEcz8fSEsQsx"
       },
@@ -583,18 +599,18 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "93",
-        "url": "https://open.spotify.com/album/2sbYShIsSsFnm62JKjTqUJ"
+        "name": "Mexe Mexe Mainha",
+        "url": "https://open.spotify.com/album/5151241LlOGqP7U9ReOJWn"
       },
       "artists": [
         {
-          "name": "Kynnie",
-          "url": "https://open.spotify.com/artist/20JcWtWgwyxcfUg8SyKwjy"
+          "name": "Cinara",
+          "url": "https://open.spotify.com/artist/7Ms4FkcqjvxbIvRezfbvEj"
         }
       ],
-      "duration_ms": 226073,
-      "name": "Me Curar",
-      "url": "https://open.spotify.com/track/0cS24SOojuYiP5OIP3ikxO"
+      "duration_ms": 122416,
+      "name": "Mexe Mexe Mainha",
+      "url": "https://open.spotify.com/track/3YpIdOy6IiYiEUgBkJNMXg"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -615,22 +631,6 @@
       "duration_ms": 311811,
       "name": "Abre Alas",
       "url": "https://open.spotify.com/track/5fIxKygXuceGxfawPWrnni"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
-        "name": "Mexe Mexe Mainha",
-        "url": "https://open.spotify.com/album/5151241LlOGqP7U9ReOJWn"
-      },
-      "artists": [
-        {
-          "name": "Cinara",
-          "url": "https://open.spotify.com/artist/7Ms4FkcqjvxbIvRezfbvEj"
-        }
-      ],
-      "duration_ms": 122416,
-      "name": "Mexe Mexe Mainha",
-      "url": "https://open.spotify.com/track/3YpIdOy6IiYiEUgBkJNMXg"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -739,26 +739,6 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "(Des)conectar",
-        "url": "https://open.spotify.com/album/57phCII157BEvM0camoMvd"
-      },
-      "artists": [
-        {
-          "name": "LAN",
-          "url": "https://open.spotify.com/artist/0ASWGhrmkvvEO5dOj0Cj5o"
-        },
-        {
-          "name": "Beb\u00e9",
-          "url": "https://open.spotify.com/artist/3u7JauDo3fDN6HBNtRTAFu"
-        }
-      ],
-      "duration_ms": 200217,
-      "name": "(Des)conectar",
-      "url": "https://open.spotify.com/track/5TxpANIiDUqlJamIHZcO31"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
         "name": "LAR",
         "url": "https://open.spotify.com/album/17HW9qCYB9V3WBBDQgEgUQ"
       },
@@ -775,6 +755,26 @@
       "duration_ms": 172653,
       "name": "Tudo o Que Sou",
       "url": "https://open.spotify.com/track/0pc7uFEfMbjbU8KIQdTfU0"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
+        "name": "(Des)conectar",
+        "url": "https://open.spotify.com/album/57phCII157BEvM0camoMvd"
+      },
+      "artists": [
+        {
+          "name": "LAN",
+          "url": "https://open.spotify.com/artist/0ASWGhrmkvvEO5dOj0Cj5o"
+        },
+        {
+          "name": "Beb\u00e9",
+          "url": "https://open.spotify.com/artist/3u7JauDo3fDN6HBNtRTAFu"
+        }
+      ],
+      "duration_ms": 200217,
+      "name": "(Des)conectar",
+      "url": "https://open.spotify.com/track/5TxpANIiDUqlJamIHZcO31"
     },
     {
       "added_at": "2026-11-27 03:01:43",

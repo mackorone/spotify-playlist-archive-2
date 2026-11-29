@@ -4308,7 +4308,7 @@
       ],
       "date_added": "2025-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 219212,
       "name": "BABOUR LOU7",
       "url": "https://open.spotify.com/track/72h1HdEtR4XzLPvOigW8u8"
@@ -13852,7 +13852,7 @@
       ],
       "date_added": "2026-09-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-12",
+      "date_removed": null,
       "duration_ms": 172356,
       "name": "FORAS",
       "url": "https://open.spotify.com/track/1349sJ9c4sT6KBgUqZiK6S"
@@ -39568,7 +39568,7 @@
       ],
       "date_added": "2025-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 147761,
       "name": "Tsswirtek",
       "url": "https://open.spotify.com/track/4vmI7UiGUCtavyYHDno3QL"
@@ -43574,6 +43574,24 @@
       "duration_ms": 205352,
       "name": "\u0623\u0641\u0634\u062a\u0646\u064a",
       "url": "https://open.spotify.com/track/0TLJPWdBF6S1dLrPixXWMV"
+    },
+    {
+      "album": {
+        "name": "\u0627\u0644\u0643\u0627\u0633 \u0627\u0644\u0644\u0648\u0644 \u062c\u0627\u0646\u064a \u0645\u0647\u0648\u0644",
+        "url": "https://open.spotify.com/album/1glCArTQoWwpGn77drc52C"
+      },
+      "artists": [
+        {
+          "name": "cheb hichem tgv",
+          "url": "https://open.spotify.com/artist/51x7CCiIgcn2FriqN2KzYs"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 397218,
+      "name": "\u0627\u0644\u0643\u0627\u0633 \u0627\u0644\u0644\u0648\u0644 \u062c\u0627\u0646\u064a \u0645\u0647\u0648\u0644",
+      "url": "https://open.spotify.com/track/0KP2EoPkKxWMACUl2yE7up"
     },
     {
       "album": {

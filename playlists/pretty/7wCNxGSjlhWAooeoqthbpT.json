@@ -1,12 +1,12 @@
 {
   "description": "Vibe out with Epic Records cover: Molly Santana",
-  "num_followers": 7698,
+  "num_followers": 7693,
   "original_name": "EPIC VIBES",
   "owner": {
     "name": "Epic Records",
     "url": "https://open.spotify.com/user/epicrecords"
   },
-  "snapshot_id": "AAAKGoMwefHzxpmtQ+A3LFmV5ijKGU0x",
+  "snapshot_id": "AAAKHglVDgNTG1drZXbEsYpOF8o2N7TP",
   "tracks": [
     {
       "added_at": "2026-11-27 10:50:03",
@@ -923,6 +923,78 @@
       "duration_ms": 271750,
       "name": "Izinja 2.0",
       "url": "https://open.spotify.com/track/4a99Ybp0KRu3gQ9pd2tHEV"
+    },
+    {
+      "added_at": "2026-11-28 21:50:42",
+      "album": {
+        "name": "Thank You, Goodnight.",
+        "url": "https://open.spotify.com/album/65SR7RwcPaeWnpFXDfaJxw"
+      },
+      "artists": [
+        {
+          "name": "AG Club",
+          "url": "https://open.spotify.com/artist/22KyrgRdE2K6aB5wtZls3c"
+        },
+        {
+          "name": "Jody Fontaine",
+          "url": "https://open.spotify.com/artist/0Os9vXfT92P7eqdqDii0f0"
+        }
+      ],
+      "duration_ms": 182500,
+      "name": "Toy",
+      "url": "https://open.spotify.com/track/7iboYwZFdr22Li27LxjLUa"
+    },
+    {
+      "added_at": "2026-11-28 21:51:05",
+      "album": {
+        "name": "Epic Presents: Holiday Radio",
+        "url": "https://open.spotify.com/album/03OvaEcbxKneHjyFbYc54k"
+      },
+      "artists": [
+        {
+          "name": "Meghan Trainor",
+          "url": "https://open.spotify.com/artist/6JL8zeS1NmiOftqZTRgdTz"
+        }
+      ],
+      "duration_ms": 179685,
+      "name": "Frosty The Snowman",
+      "url": "https://open.spotify.com/track/0V7NWQrcCJ0L8xJe4eagj3"
+    },
+    {
+      "added_at": "2026-11-28 21:51:34",
+      "album": {
+        "name": "Buy What U Want",
+        "url": "https://open.spotify.com/album/0vUKTBr1GMhIk96Ndhml1h"
+      },
+      "artists": [
+        {
+          "name": "Black Fortune",
+          "url": "https://open.spotify.com/artist/5kEIoxHSPy9qHJqgR2Ng5Z"
+        },
+        {
+          "name": "BIA",
+          "url": "https://open.spotify.com/artist/6veh5zbFpm31XsPdjBgPER"
+        }
+      ],
+      "duration_ms": 227669,
+      "name": "Buy What U Want",
+      "url": "https://open.spotify.com/track/2DEIPMzcyKZ45YYYPZl4WC"
+    },
+    {
+      "added_at": "2026-11-28 21:52:02",
+      "album": {
+        "name": "COUNTRY TRAP (Deluxe)",
+        "url": "https://open.spotify.com/album/4D7i0c1SBoA57fyLmLhm8z"
+      },
+      "artists": [
+        {
+          "name": "Jamie Ray",
+          "url": "https://open.spotify.com/artist/08sIoHx2vZUsqaWtoVHHo2"
+        }
+      ],
+      "duration_ms": 147692,
+      "name": "OUT THE MUD",
+      "url": "https://open.spotify.com/track/7kqOokXEFJ6DpdQVo4GGGN"
     }
   ],
   "unique_name": "EPIC VIBES",

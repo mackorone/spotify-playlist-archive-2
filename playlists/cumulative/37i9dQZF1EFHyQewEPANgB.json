@@ -1161,6 +1161,24 @@
     },
     {
       "album": {
+        "name": "Learn to Love my BM",
+        "url": "https://open.spotify.com/album/6dvr6pQwmPBnQSn0e5of9w"
+      },
+      "artists": [
+        {
+          "name": "Earlly Mac",
+          "url": "https://open.spotify.com/artist/7MnzlETJZuQb3EcK8mugEQ"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173663,
+      "name": "Learn to Love my BM",
+      "url": "https://open.spotify.com/track/1yadM2nXg0uDQPDxLWWpUa"
+    },
+    {
+      "album": {
         "name": "W.H.E.W.",
         "url": "https://open.spotify.com/album/5HOZdRUmU9xas3SRjQx5wE"
       },
@@ -1172,7 +1190,7 @@
       ],
       "date_added": "2024-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 173740,
       "name": "Learn to Love My Bm",
       "url": "https://open.spotify.com/track/0qgWR7yasp2c5FGp40Xxhi"
@@ -1638,10 +1656,28 @@
       ],
       "date_added": "2024-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 134556,
       "name": "No Rest for The Wicked",
       "url": "https://open.spotify.com/track/50KKDKxn0eJ8gCBbPs92uh"
+    },
+    {
+      "album": {
+        "name": "No Rest for the Wicked",
+        "url": "https://open.spotify.com/album/6Hpk8pablduoHe8X6OQHoY"
+      },
+      "artists": [
+        {
+          "name": "Earlly Mac",
+          "url": "https://open.spotify.com/artist/7MnzlETJZuQb3EcK8mugEQ"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137975,
+      "name": "No Rest for the Wicked",
+      "url": "https://open.spotify.com/track/7MHgQaF1ElWjS1XOu7XiIZ"
     },
     {
       "album": {

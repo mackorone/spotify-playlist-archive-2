@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,024 likes - 254 songs - 15 hr 58 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,024 likes - 255 songs - 16 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -262,5 +262,6 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 252 | [Not Today](https://open.spotify.com/track/7FPxw1X44pMBZ6CA1EtQ7w) | [Thomas David Lula](https://open.spotify.com/artist/13muOgWtKxlJyjm4iGs36k) | [Not Today](https://open.spotify.com/album/10DZhw1fsw5opDCES8aj2i) | 5:11 |
 | 253 | [Out My Mind In '26](https://open.spotify.com/track/1kaHjw7aaWDBahHIokXFSn) | [The K.I.J Experience](https://open.spotify.com/artist/67HdfJ5atBe2crSt6ohfWB) | [Out My Mind In '26](https://open.spotify.com/album/5reN5MajXhXHax0gwUcP5s) | 2:26 |
 | 254 | [JUST A F\*CKING JERK](https://open.spotify.com/track/1bDEJ36UrsLxJN4QcEdoK3) | [Sun Riot](https://open.spotify.com/artist/794su3T7gFAJoGNXF3ZxS6) | [JUST A F\*CKING JERK](https://open.spotify.com/album/6XrcVv03gbVns5HrZgTLyE) | 3:17 |
+| 255 | [Say It While There's Still Time](https://open.spotify.com/track/2c9YtUyIVztNdfhzol5DZo) | [Pol Sim](https://open.spotify.com/artist/5F6lM7bDQB4HXOKJkXZZDa) | [Say It While There's Still Time](https://open.spotify.com/album/1z1de0ebHig0DMNlLHD70A) | 4:54 |
 
-Snapshot ID: `AAANK1BRCSt6kJeTYqcnFa1orb6q/BYQ`
+Snapshot ID: `AAANLOA7YvLnXBn9P3ghKLvgc1QfK8Lq`

@@ -3803,6 +3803,40 @@
     },
     {
       "album": {
+        "name": "Tutu (Deluxe Version)",
+        "url": "https://open.spotify.com/album/647lwGDHhDUZpq9yrTmsnw"
+      },
+      "artists": [
+        {
+          "name": "Kabza De Small",
+          "url": "https://open.spotify.com/artist/1bNjWBFWsAAzZSR59lRdpR"
+        },
+        {
+          "name": "T-Man SA",
+          "url": "https://open.spotify.com/artist/39YR6OMtIBgQxdZREgTii1"
+        },
+        {
+          "name": "Sly",
+          "url": "https://open.spotify.com/artist/3vg62RNNbcEtTGVRHzIBdi"
+        },
+        {
+          "name": "Young Stunna",
+          "url": "https://open.spotify.com/artist/6WQFTzqYHmh8Ph2X0L0QLQ"
+        },
+        {
+          "name": "Thatohatsi",
+          "url": "https://open.spotify.com/artist/1g6DVpTS6w8meqwY8QGy1L"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 532117,
+      "name": "Angeke (feat. Thatohatsi & Young Stunna)",
+      "url": "https://open.spotify.com/track/79YZEFNdPaeDW89ywWThKQ"
+    },
+    {
+      "album": {
         "name": "WASTELAND",
         "url": "https://open.spotify.com/album/0PHMNbcgHfzSUALlfk7wGg"
       },
@@ -16404,6 +16438,10 @@
           "url": "https://open.spotify.com/artist/1g6DVpTS6w8meqwY8QGy1L"
         },
         {
+          "name": "Mthunzi",
+          "url": "https://open.spotify.com/artist/2qixIA7qPFts4yN1Av017D"
+        },
+        {
           "name": "Stakev",
           "url": "https://open.spotify.com/artist/4jLJYvyzKcFdJORv6coLiw"
         },
@@ -16414,10 +16452,6 @@
         {
           "name": "Mbuzi",
           "url": "https://open.spotify.com/artist/4aQ6nptJSxRGD7fEeKEH6s"
-        },
-        {
-          "name": "Mthunzi",
-          "url": "https://open.spotify.com/artist/2qixIA7qPFts4yN1Av017D"
         }
       ],
       "date_added": "2026-11-27",
@@ -17390,7 +17424,7 @@
       ],
       "date_added": "2026-05-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 411428,
       "name": "Everybody Wanna Be In Love",
       "url": "https://open.spotify.com/track/6c4MbGlY1XHjnHuF2HeZUX"
@@ -24924,7 +24958,7 @@
       ],
       "date_added": "2026-08-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 259214,
       "name": "Ifa Lami (feat. Anzo & Tshego AMG)",
       "url": "https://open.spotify.com/track/6pg5DVfkeaRM2TS3pNKx2Z"
@@ -25300,7 +25334,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 296100,
       "name": "Imfene Yakho",
       "url": "https://open.spotify.com/track/6OZCjoMHM7V0xL0IJ87Fhl"
@@ -28432,7 +28466,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 441785,
       "name": "Izinto Zakho (feat. Da Muziqal Chef)",
       "url": "https://open.spotify.com/track/7qFQi2lXb3YeqLvuMVCwTi"
@@ -39564,7 +39598,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 273554,
       "name": "My wallpaper feat Ayarhkay",
       "url": "https://open.spotify.com/track/24Ts5b6SgQHwz6QYl0zT3F"
@@ -41582,7 +41616,7 @@
       ],
       "date_added": "2026-06-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 341694,
       "name": "Ngithathiwe",
       "url": "https://open.spotify.com/track/7nFewePsCT0FJpIfKkVZsP"
@@ -42272,7 +42306,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 407787,
       "name": "Nhlupheko (feat. Nontokozo Mkhize & Kelvin Momo)",
       "url": "https://open.spotify.com/track/1HNUWc9wIfrYlC1sZnVUDx"
@@ -44978,7 +45012,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 450283,
       "name": "Papta (feat. Latique)",
       "url": "https://open.spotify.com/track/0e5Qae1ixFhEReMdCo8fIy"
@@ -50769,6 +50803,32 @@
     },
     {
       "album": {
+        "name": "Big 30 Finale / Seanamarena",
+        "url": "https://open.spotify.com/album/57vF4OPryjx9dJHUWZhVTd"
+      },
+      "artists": [
+        {
+          "name": "Makhadzi Entertainment",
+          "url": "https://open.spotify.com/artist/24Hon9044L6JUKWcqQSjma"
+        },
+        {
+          "name": "Memie",
+          "url": "https://open.spotify.com/artist/0xobBIVoTC1mgQA54u17uX"
+        },
+        {
+          "name": "Prince Benza",
+          "url": "https://open.spotify.com/artist/5jCHpUIjSnOXUzVaxwBA2k"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 286944,
+      "name": "Seanamarena (feat. Prince Benza)",
+      "url": "https://open.spotify.com/track/3Cwd4tkBaTbpqzuFGL8A3B"
+    },
+    {
+      "album": {
         "name": "Search & Rescue",
         "url": "https://open.spotify.com/album/67WUCOjyl44d8fAFzHONjW"
       },
@@ -51080,7 +51140,7 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 278073,
       "name": "Sekuzolunga Mama",
       "url": "https://open.spotify.com/track/6W8CWNHx5yktT9EPIPBYFR"
@@ -61070,7 +61130,7 @@
       ],
       "date_added": "2026-02-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 320339,
       "name": "UKHETHE MINA",
       "url": "https://open.spotify.com/track/35nJgry48wr2AaxRfouhfD"
@@ -61826,7 +61886,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 357977,
       "name": "Ume Nami",
       "url": "https://open.spotify.com/track/40KUNXSphdG49rhVo3n8YW"
@@ -63391,7 +63451,7 @@
         },
         {
           "name": "KaMaphanga",
-          "url": "https://open.spotify.com/artist/7oVlOtZDfQOK6P7SwL8yFD"
+          "url": "https://open.spotify.com/artist/3TAuv0wVtWx12GLfYwKR3N"
         },
         {
           "name": "Yolokazi",
@@ -64564,7 +64624,7 @@
       ],
       "date_added": "2026-05-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 277629,
       "name": "Vuma",
       "url": "https://open.spotify.com/track/7csqXkDbGhTXVNqGFmbwUa"

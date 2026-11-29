@@ -6359,6 +6359,28 @@
     },
     {
       "album": {
+        "name": "KINDOKI",
+        "url": "https://open.spotify.com/album/6XFYhNt5ma9mTyWNWin8lD"
+      },
+      "artists": [
+        {
+          "name": "BabyDaiz",
+          "url": "https://open.spotify.com/artist/75ffkjzl2yQm2wRvP5QL4s"
+        },
+        {
+          "name": "Didi B",
+          "url": "https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206542,
+      "name": "Nigisa",
+      "url": "https://open.spotify.com/track/2Lh9bpz4Je8up9jwXiwKEs"
+    },
+    {
+      "album": {
         "name": "G\u00e9n\u00e9rations Street",
         "url": "https://open.spotify.com/album/7qqqHNJa7ILpXnMWjoeXvd"
       },
@@ -9416,7 +9438,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 261333,
       "name": "Top 2",
       "url": "https://open.spotify.com/track/6pXY8PeDIt9fd11QQr5wod"

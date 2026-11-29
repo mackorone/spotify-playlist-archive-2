@@ -1,6 +1,6 @@
 {
   "description": "Fall in love with the sensual sounds of Kizomba! Cover: Halison Paix\u00e3o",
-  "num_followers": 253458,
+  "num_followers": 253483,
   "original_name": "Dancing Kizomba",
   "owner": {
     "name": "Spotify",
@@ -63,22 +63,6 @@
     {
       "added_at": "2026-11-27 00:00:31",
       "album": {
-        "name": "Deixa o Clima Rolar",
-        "url": "https://open.spotify.com/album/1L2DbuWsTYqY1pBFWijfQZ"
-      },
-      "artists": [
-        {
-          "name": "Badoxa",
-          "url": "https://open.spotify.com/artist/5ZOMkfINXvTF4GqNwHPsfW"
-        }
-      ],
-      "duration_ms": 169407,
-      "name": "Deixa o Clima Rolar",
-      "url": "https://open.spotify.com/track/5Jpa5TYgS6Eqdp3395ZtjG"
-    },
-    {
-      "added_at": "2026-11-27 00:00:31",
-      "album": {
         "name": "Isso \u00c9 Que Importa",
         "url": "https://open.spotify.com/album/4f9S09mDYhq0FL0Up0R7Bo"
       },
@@ -91,6 +75,22 @@
       "duration_ms": 319999,
       "name": "Isso \u00c9 Que Importa",
       "url": "https://open.spotify.com/track/4nbTOJaGw1PxousBL60QQM"
+    },
+    {
+      "added_at": "2026-11-27 00:00:31",
+      "album": {
+        "name": "Deixa o Clima Rolar",
+        "url": "https://open.spotify.com/album/1L2DbuWsTYqY1pBFWijfQZ"
+      },
+      "artists": [
+        {
+          "name": "Badoxa",
+          "url": "https://open.spotify.com/artist/5ZOMkfINXvTF4GqNwHPsfW"
+        }
+      ],
+      "duration_ms": 169407,
+      "name": "Deixa o Clima Rolar",
+      "url": "https://open.spotify.com/track/5Jpa5TYgS6Eqdp3395ZtjG"
     },
     {
       "added_at": "2026-11-27 00:00:31",
@@ -535,18 +535,22 @@
     {
       "added_at": "2026-11-27 00:00:31",
       "album": {
-        "name": "Coxear",
-        "url": "https://open.spotify.com/album/2S4TSogAs71UCJ3cQh8zS1"
+        "name": "C\u00e1lculo",
+        "url": "https://open.spotify.com/album/2L69ONw8t62Rm5Xv67Qx8L"
       },
       "artists": [
         {
-          "name": "3 Finer",
-          "url": "https://open.spotify.com/artist/0gGg41vqYrv92MZmSt6pT5"
+          "name": "Soarito",
+          "url": "https://open.spotify.com/artist/4Gbn1gCF4FzZ08ST13lesv"
+        },
+        {
+          "name": "Teo No Beat",
+          "url": "https://open.spotify.com/artist/4HLRxCBJE5n6Mm0sTzUEv2"
         }
       ],
-      "duration_ms": 177333,
-      "name": "Coxear",
-      "url": "https://open.spotify.com/track/6cKDN7ojnBtVR7b56reJ7a"
+      "duration_ms": 183007,
+      "name": "C\u00e1lculo",
+      "url": "https://open.spotify.com/track/3yYvUpRIvzHjUAvLhiUfOo"
     },
     {
       "added_at": "2026-11-27 00:00:31",
@@ -571,38 +575,18 @@
     {
       "added_at": "2026-11-27 00:00:31",
       "album": {
-        "name": "C\u00e1lculo",
-        "url": "https://open.spotify.com/album/2L69ONw8t62Rm5Xv67Qx8L"
+        "name": "Coxear",
+        "url": "https://open.spotify.com/album/2S4TSogAs71UCJ3cQh8zS1"
       },
       "artists": [
         {
-          "name": "Soarito",
-          "url": "https://open.spotify.com/artist/4Gbn1gCF4FzZ08ST13lesv"
-        },
-        {
-          "name": "Teo No Beat",
-          "url": "https://open.spotify.com/artist/4HLRxCBJE5n6Mm0sTzUEv2"
+          "name": "3 Finer",
+          "url": "https://open.spotify.com/artist/0gGg41vqYrv92MZmSt6pT5"
         }
       ],
-      "duration_ms": 183007,
-      "name": "C\u00e1lculo",
-      "url": "https://open.spotify.com/track/3yYvUpRIvzHjUAvLhiUfOo"
-    },
-    {
-      "added_at": "2026-11-27 00:00:31",
-      "album": {
-        "name": "Vem Ser Feliz",
-        "url": "https://open.spotify.com/album/5I3p9Ahmt2eLYivBrjKVLK"
-      },
-      "artists": [
-        {
-          "name": "Lurhany",
-          "url": "https://open.spotify.com/artist/3ohRcZusOEIJxhbEiFkDIi"
-        }
-      ],
-      "duration_ms": 205493,
-      "name": "Vem Ser Feliz",
-      "url": "https://open.spotify.com/track/6i3jg8knbFP7BzxtO5FOsO"
+      "duration_ms": 177333,
+      "name": "Coxear",
+      "url": "https://open.spotify.com/track/6cKDN7ojnBtVR7b56reJ7a"
     },
     {
       "added_at": "2026-11-27 00:00:31",
@@ -619,6 +603,22 @@
       "duration_ms": 248000,
       "name": "Voc\u00ea Me Kuia",
       "url": "https://open.spotify.com/track/4gvDUHpTEiVHhDeeobenz4"
+    },
+    {
+      "added_at": "2026-11-27 00:00:31",
+      "album": {
+        "name": "Vem Ser Feliz",
+        "url": "https://open.spotify.com/album/5I3p9Ahmt2eLYivBrjKVLK"
+      },
+      "artists": [
+        {
+          "name": "Lurhany",
+          "url": "https://open.spotify.com/artist/3ohRcZusOEIJxhbEiFkDIi"
+        }
+      ],
+      "duration_ms": 205493,
+      "name": "Vem Ser Feliz",
+      "url": "https://open.spotify.com/track/6i3jg8knbFP7BzxtO5FOsO"
     },
     {
       "added_at": "2026-11-27 00:00:31",
@@ -863,22 +863,6 @@
     {
       "added_at": "2026-11-27 00:00:31",
       "album": {
-        "name": "Nha Tudo",
-        "url": "https://open.spotify.com/album/0WefWIdw92yOqUeobkfvUb"
-      },
-      "artists": [
-        {
-          "name": "Irina Barros",
-          "url": "https://open.spotify.com/artist/1oXW86kOCopYzoAWOOc6gj"
-        }
-      ],
-      "duration_ms": 152139,
-      "name": "Nha Tudo",
-      "url": "https://open.spotify.com/track/2A0Rr37GBzGDgNER7YPW7G"
-    },
-    {
-      "added_at": "2026-11-27 00:00:31",
-      "album": {
         "name": "Suficiente",
         "url": "https://open.spotify.com/album/1PrjC0qhFbOu2JDD4pDP8c"
       },
@@ -891,6 +875,22 @@
       "duration_ms": 173333,
       "name": "Suficiente",
       "url": "https://open.spotify.com/track/5x3IBDo1qvpD409E9mQ0IL"
+    },
+    {
+      "added_at": "2026-11-27 00:00:31",
+      "album": {
+        "name": "Nha Tudo",
+        "url": "https://open.spotify.com/album/0WefWIdw92yOqUeobkfvUb"
+      },
+      "artists": [
+        {
+          "name": "Irina Barros",
+          "url": "https://open.spotify.com/artist/1oXW86kOCopYzoAWOOc6gj"
+        }
+      ],
+      "duration_ms": 152139,
+      "name": "Nha Tudo",
+      "url": "https://open.spotify.com/track/2A0Rr37GBzGDgNER7YPW7G"
     },
     {
       "added_at": "2026-11-27 00:00:31",
@@ -947,6 +947,22 @@
     {
       "added_at": "2026-11-27 00:00:31",
       "album": {
+        "name": "Totoloto",
+        "url": "https://open.spotify.com/album/4WunUod6SvMME077UZtvFU"
+      },
+      "artists": [
+        {
+          "name": "Soraia Ramos",
+          "url": "https://open.spotify.com/artist/6Hdj9MS399KY29SP12gI0L"
+        }
+      ],
+      "duration_ms": 190515,
+      "name": "Totoloto",
+      "url": "https://open.spotify.com/track/5etF10zgERUooGQTRe6Hbl"
+    },
+    {
+      "added_at": "2026-11-27 00:00:31",
+      "album": {
         "name": "Danger",
         "url": "https://open.spotify.com/album/1SUlBk5BgGheoAkEQIsgWF"
       },
@@ -963,22 +979,6 @@
       "duration_ms": 208000,
       "name": "Danger",
       "url": "https://open.spotify.com/track/397C7dN58u7bEUBG7jD5JM"
-    },
-    {
-      "added_at": "2026-11-27 00:00:31",
-      "album": {
-        "name": "Totoloto",
-        "url": "https://open.spotify.com/album/4WunUod6SvMME077UZtvFU"
-      },
-      "artists": [
-        {
-          "name": "Soraia Ramos",
-          "url": "https://open.spotify.com/artist/6Hdj9MS399KY29SP12gI0L"
-        }
-      ],
-      "duration_ms": 190515,
-      "name": "Totoloto",
-      "url": "https://open.spotify.com/track/5etF10zgERUooGQTRe6Hbl"
     },
     {
       "added_at": "2026-11-27 00:00:31",
@@ -1043,6 +1043,22 @@
     {
       "added_at": "2026-11-27 00:00:31",
       "album": {
+        "name": "O Jeito Dela",
+        "url": "https://open.spotify.com/album/3soRnkMgKurzDLFH41Zb8g"
+      },
+      "artists": [
+        {
+          "name": "Gasso Franco",
+          "url": "https://open.spotify.com/artist/4vmi92Wdt4eTFUA6o4ST0i"
+        }
+      ],
+      "duration_ms": 216127,
+      "name": "O Jeito Dela - Radio Edit",
+      "url": "https://open.spotify.com/track/1IPfgonCiEuHRIsDddkBWq"
+    },
+    {
+      "added_at": "2026-11-27 00:00:31",
+      "album": {
         "name": "OQA?",
         "url": "https://open.spotify.com/album/3WwEvwimIwmoYdZqMcFPyT"
       },
@@ -1059,22 +1075,6 @@
       "duration_ms": 195714,
       "name": "OQA?",
       "url": "https://open.spotify.com/track/5DgTqQRjIQMsXlmRV3i967"
-    },
-    {
-      "added_at": "2026-11-27 00:00:31",
-      "album": {
-        "name": "O Jeito Dela",
-        "url": "https://open.spotify.com/album/3soRnkMgKurzDLFH41Zb8g"
-      },
-      "artists": [
-        {
-          "name": "Gasso Franco",
-          "url": "https://open.spotify.com/artist/4vmi92Wdt4eTFUA6o4ST0i"
-        }
-      ],
-      "duration_ms": 216127,
-      "name": "O Jeito Dela - Radio Edit",
-      "url": "https://open.spotify.com/track/1IPfgonCiEuHRIsDddkBWq"
     },
     {
       "added_at": "2026-11-27 00:00:31",
@@ -1127,22 +1127,22 @@
     {
       "added_at": "2026-11-27 00:00:31",
       "album": {
-        "name": "J\u00e1 Te Conhe\u00e7o (feat. Bruna Tatiana) [Remix]",
-        "url": "https://open.spotify.com/album/1655GCvhUr4AWd8ZXPj71n"
+        "name": "Fica longi bo",
+        "url": "https://open.spotify.com/album/4aWV8TxkTIf0FItHx20cOc"
       },
       "artists": [
         {
-          "name": "Rui Orlando",
-          "url": "https://open.spotify.com/artist/1g00QP1vSwdi3mnn0PmzPa"
+          "name": "Jennifer Dias",
+          "url": "https://open.spotify.com/artist/45qwEAGFSoIAhlRJqYZIml"
         },
         {
-          "name": "Bruna Tatiana",
-          "url": "https://open.spotify.com/artist/4mZaNN0by52KJgL6zARF3H"
+          "name": "Djodje",
+          "url": "https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo"
         }
       ],
-      "duration_ms": 237717,
-      "name": "J\u00e1 Te Conhe\u00e7o (feat. Bruna Tatiana) - Remix",
-      "url": "https://open.spotify.com/track/2soAp2kfNmLbb22JJIc96y"
+      "duration_ms": 198799,
+      "name": "Fica longi bo",
+      "url": "https://open.spotify.com/track/74CP5TIs7o1S14ArcC8Jdz"
     },
     {
       "added_at": "2026-11-27 00:00:31",
@@ -1171,6 +1171,26 @@
     {
       "added_at": "2026-11-27 00:00:31",
       "album": {
+        "name": "J\u00e1 Te Conhe\u00e7o (feat. Bruna Tatiana) [Remix]",
+        "url": "https://open.spotify.com/album/1655GCvhUr4AWd8ZXPj71n"
+      },
+      "artists": [
+        {
+          "name": "Rui Orlando",
+          "url": "https://open.spotify.com/artist/1g00QP1vSwdi3mnn0PmzPa"
+        },
+        {
+          "name": "Bruna Tatiana",
+          "url": "https://open.spotify.com/artist/4mZaNN0by52KJgL6zARF3H"
+        }
+      ],
+      "duration_ms": 237717,
+      "name": "J\u00e1 Te Conhe\u00e7o (feat. Bruna Tatiana) - Remix",
+      "url": "https://open.spotify.com/track/2soAp2kfNmLbb22JJIc96y"
+    },
+    {
+      "added_at": "2026-11-27 00:00:31",
+      "album": {
         "name": "Evo\u00e9",
         "url": "https://open.spotify.com/album/4Jt0ifiTsa9N3VMDsXvEns"
       },
@@ -1191,26 +1211,6 @@
     {
       "added_at": "2026-11-27 00:00:31",
       "album": {
-        "name": "Fica longi bo",
-        "url": "https://open.spotify.com/album/4aWV8TxkTIf0FItHx20cOc"
-      },
-      "artists": [
-        {
-          "name": "Jennifer Dias",
-          "url": "https://open.spotify.com/artist/45qwEAGFSoIAhlRJqYZIml"
-        },
-        {
-          "name": "Djodje",
-          "url": "https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo"
-        }
-      ],
-      "duration_ms": 198799,
-      "name": "Fica longi bo",
-      "url": "https://open.spotify.com/track/74CP5TIs7o1S14ArcC8Jdz"
-    },
-    {
-      "added_at": "2026-11-27 00:00:31",
-      "album": {
         "name": "Lua",
         "url": "https://open.spotify.com/album/6ytjJo8hEyctTUFRjlHQHH"
       },
@@ -1227,22 +1227,6 @@
     {
       "added_at": "2026-11-27 00:00:31",
       "album": {
-        "name": "Vem Relaxar",
-        "url": "https://open.spotify.com/album/4KqwpNCIeLXUIPqwa5QBVd"
-      },
-      "artists": [
-        {
-          "name": "Jay Oliver",
-          "url": "https://open.spotify.com/artist/19ynMaKoJYvOhZATkHYt3X"
-        }
-      ],
-      "duration_ms": 172962,
-      "name": "Vem Relaxar",
-      "url": "https://open.spotify.com/track/1e55OqUQMPI9kG2NhG5Dm5"
-    },
-    {
-      "added_at": "2026-11-27 00:00:31",
-      "album": {
         "name": "Eu Aceito",
         "url": "https://open.spotify.com/album/0ikkXnUTYB4sazp41V2RQe"
       },
@@ -1255,6 +1239,22 @@
       "duration_ms": 173051,
       "name": "Eu Aceito",
       "url": "https://open.spotify.com/track/5r6LFt6e22ozJx4dmmkV0B"
+    },
+    {
+      "added_at": "2026-11-27 00:00:31",
+      "album": {
+        "name": "Vem Relaxar",
+        "url": "https://open.spotify.com/album/4KqwpNCIeLXUIPqwa5QBVd"
+      },
+      "artists": [
+        {
+          "name": "Jay Oliver",
+          "url": "https://open.spotify.com/artist/19ynMaKoJYvOhZATkHYt3X"
+        }
+      ],
+      "duration_ms": 172962,
+      "name": "Vem Relaxar",
+      "url": "https://open.spotify.com/track/1e55OqUQMPI9kG2NhG5Dm5"
     },
     {
       "added_at": "2026-11-27 00:00:31",
@@ -1471,26 +1471,6 @@
     {
       "added_at": "2026-11-27 00:00:31",
       "album": {
-        "name": "Te Amar \u00c9 Bom",
-        "url": "https://open.spotify.com/album/3FUUwC9RIMC13RIijJtr6v"
-      },
-      "artists": [
-        {
-          "name": "Dream Boyz",
-          "url": "https://open.spotify.com/artist/2T1cjraXeFGf3neQE2MHmf"
-        },
-        {
-          "name": "Anair Joelma",
-          "url": "https://open.spotify.com/artist/3moUOjaG93OQ5mGl3JLJZL"
-        }
-      ],
-      "duration_ms": 201951,
-      "name": "Te Amar \u00c9 Bom",
-      "url": "https://open.spotify.com/track/1Ux9VxTb9105nbrXRFnH2X"
-    },
-    {
-      "added_at": "2026-11-27 00:00:31",
-      "album": {
         "name": "6",
         "url": "https://open.spotify.com/album/3JeqH1j7VffeMz6XmQ5YlN"
       },
@@ -1507,6 +1487,26 @@
       "duration_ms": 173877,
       "name": "Djan Reforma",
       "url": "https://open.spotify.com/track/5mYj4hLB81UL0iUehhWr5Z"
+    },
+    {
+      "added_at": "2026-11-27 00:00:31",
+      "album": {
+        "name": "Te Amar \u00c9 Bom",
+        "url": "https://open.spotify.com/album/3FUUwC9RIMC13RIijJtr6v"
+      },
+      "artists": [
+        {
+          "name": "Dream Boyz",
+          "url": "https://open.spotify.com/artist/2T1cjraXeFGf3neQE2MHmf"
+        },
+        {
+          "name": "Anair Joelma",
+          "url": "https://open.spotify.com/artist/3moUOjaG93OQ5mGl3JLJZL"
+        }
+      ],
+      "duration_ms": 201951,
+      "name": "Te Amar \u00c9 Bom",
+      "url": "https://open.spotify.com/track/1Ux9VxTb9105nbrXRFnH2X"
     },
     {
       "added_at": "2026-11-27 00:00:31",
@@ -1851,22 +1851,6 @@
     {
       "added_at": "2026-11-27 00:00:31",
       "album": {
-        "name": "Hey Odja",
-        "url": "https://open.spotify.com/album/7HKI7EfF4p7zD5sUyfi6SU"
-      },
-      "artists": [
-        {
-          "name": "Neyna",
-          "url": "https://open.spotify.com/artist/6lrpKiPnrnPLeKxKqIq7A7"
-        }
-      ],
-      "duration_ms": 167180,
-      "name": "Hey Odja",
-      "url": "https://open.spotify.com/track/1QhtXQu9c9HJsGUmuJf4yd"
-    },
-    {
-      "added_at": "2026-11-27 00:00:31",
-      "album": {
         "name": "Si Ki Min Kr\u00e8",
         "url": "https://open.spotify.com/album/0VW7FjphPCaebGCrlTlpzW"
       },
@@ -1883,6 +1867,22 @@
       "duration_ms": 159157,
       "name": "Si Ki Min Kr\u00e8",
       "url": "https://open.spotify.com/track/5XG59w0v2cDzu4Al2xcUMl"
+    },
+    {
+      "added_at": "2026-11-27 00:00:31",
+      "album": {
+        "name": "Hey Odja",
+        "url": "https://open.spotify.com/album/7HKI7EfF4p7zD5sUyfi6SU"
+      },
+      "artists": [
+        {
+          "name": "Neyna",
+          "url": "https://open.spotify.com/artist/6lrpKiPnrnPLeKxKqIq7A7"
+        }
+      ],
+      "duration_ms": 167180,
+      "name": "Hey Odja",
+      "url": "https://open.spotify.com/track/1QhtXQu9c9HJsGUmuJf4yd"
     },
     {
       "added_at": "2026-11-27 00:00:31",

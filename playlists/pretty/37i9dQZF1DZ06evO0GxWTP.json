@@ -1,12 +1,12 @@
 {
   "description": "This is Bankzitters. The essential tracks, all in one playlist.",
-  "num_followers": 26035,
+  "num_followers": 26037,
   "original_name": "This Is Bankzitters",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awd2gAAAAAAWmIOG7tsZK7k6lyPmhQ/U",
+  "snapshot_id": "awjIAAAAAACy/l/0hh0n/1GBJW17pxzK",
   "tracks": [
     {
       "added_at": null,
@@ -203,6 +203,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Iconisch",
+        "url": "https://open.spotify.com/album/1gfcL8Tie2oJUhC0Y0ELCW"
+      },
+      "artists": [
+        {
+          "name": "Bankzitters",
+          "url": "https://open.spotify.com/artist/1g9nyCbUH0kbNgXAsw7tUB"
+        }
+      ],
+      "duration_ms": 141141,
+      "name": "Iconisch",
+      "url": "https://open.spotify.com/track/3cRns9obH2lGJ4fpInVxut"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Je Blik Richting Mij",
         "url": "https://open.spotify.com/album/6LqbmPYQTNC7mEuQ9Kejtl"
       },
@@ -235,22 +251,6 @@
       "duration_ms": 154186,
       "name": "Waarom Moet Ze Nou Een DJ Zijn",
       "url": "https://open.spotify.com/track/5wicBOl9Ueuw1ziOEs4ZNH"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Iconisch",
-        "url": "https://open.spotify.com/album/1gfcL8Tie2oJUhC0Y0ELCW"
-      },
-      "artists": [
-        {
-          "name": "Bankzitters",
-          "url": "https://open.spotify.com/artist/1g9nyCbUH0kbNgXAsw7tUB"
-        }
-      ],
-      "duration_ms": 141141,
-      "name": "Iconisch",
-      "url": "https://open.spotify.com/track/3cRns9obH2lGJ4fpInVxut"
     },
     {
       "added_at": null,
@@ -367,22 +367,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Werelds",
-        "url": "https://open.spotify.com/album/3t4KOvneZlS2VqTvEhvNPJ"
-      },
-      "artists": [
-        {
-          "name": "Bankzitters",
-          "url": "https://open.spotify.com/artist/1g9nyCbUH0kbNgXAsw7tUB"
-        }
-      ],
-      "duration_ms": 146086,
-      "name": "Vrienden Voor Altijd",
-      "url": "https://open.spotify.com/track/5jqA8vqavOckSfnf7kANrN"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Baldadig",
         "url": "https://open.spotify.com/album/2VedHF82GU8j4TjX5u8GQW"
       },
@@ -395,6 +379,22 @@
       "duration_ms": 143542,
       "name": "Baldadig",
       "url": "https://open.spotify.com/track/4DcILDUsjnTbh5J0QPw4AW"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Werelds",
+        "url": "https://open.spotify.com/album/3t4KOvneZlS2VqTvEhvNPJ"
+      },
+      "artists": [
+        {
+          "name": "Bankzitters",
+          "url": "https://open.spotify.com/artist/1g9nyCbUH0kbNgXAsw7tUB"
+        }
+      ],
+      "duration_ms": 146086,
+      "name": "Vrienden Voor Altijd",
+      "url": "https://open.spotify.com/track/5jqA8vqavOckSfnf7kANrN"
     },
     {
       "added_at": null,

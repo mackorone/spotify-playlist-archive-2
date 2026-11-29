@@ -2246,7 +2246,7 @@
       ],
       "date_added": "2024-04-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 238466,
       "name": "To My Boyfriend",
       "url": "https://open.spotify.com/track/0qD5kstOSUeLUQgW3cuhcD"
@@ -3858,6 +3858,28 @@
       "duration_ms": 258973,
       "name": "\ud55c \ub0a8\uc790",
       "url": "https://open.spotify.com/track/0KjswKgBYLO65T674Hvldc"
+    },
+    {
+      "album": {
+        "name": "\ud574\ubc14\ub77c\uae30",
+        "url": "https://open.spotify.com/album/1RyjnbnhsB9t6TFIsbzpHB"
+      },
+      "artists": [
+        {
+          "name": "Gavy NJ",
+          "url": "https://open.spotify.com/artist/6Iyc2IvCGBNStXUmPa8hmu"
+        },
+        {
+          "name": "\uc368\ub2c8\uc0ac\uc774\ub4dc MJ",
+          "url": "https://open.spotify.com/artist/264KAFQw2xOn55h2gCGhGQ"
+        }
+      ],
+      "date_added": "2024-08-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221306,
+      "name": "\ud574\ubc14\ub77c\uae30 (FEAT. \uc368\ub2c8\uc0ac\uc774\ub4dc MJ)",
+      "url": "https://open.spotify.com/track/10FYYup7yrEiCRS205I3rj"
     },
     {
       "album": {

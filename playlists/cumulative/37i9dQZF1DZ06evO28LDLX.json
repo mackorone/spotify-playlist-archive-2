@@ -28,6 +28,28 @@
     {
       "album": {
         "name": "Stephen Hough's Piano Postcards",
+        "url": "https://open.spotify.com/album/2AwD9dxLg4Y3vUZYaJ5rAK"
+      },
+      "artists": [
+        {
+          "name": "Jean Sibelius",
+          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
+        },
+        {
+          "name": "Stephen Hough",
+          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 93000,
+      "name": "13 Pieces for Piano, Op. 76: No. 2, Etude in A Minor",
+      "url": "https://open.spotify.com/track/6gqUhKdS9mXpXZ0jYvAriS"
+    },
+    {
+      "album": {
+        "name": "Stephen Hough's Piano Postcards",
         "url": "https://open.spotify.com/album/1BplgX9borAlGOqATz8mUA"
       },
       "artists": [
@@ -46,6 +68,28 @@
       "duration_ms": 159333,
       "name": "13 Preludes, Op. 32: No. 12 in G-Sharp Minor. Allegro",
       "url": "https://open.spotify.com/track/0RigajCOtzHPuRGPtno63n"
+    },
+    {
+      "album": {
+        "name": "\"A Classical Evening\" - Music by Chopin & More",
+        "url": "https://open.spotify.com/album/7zbaOlgmFWGhDYby9QGRyP"
+      },
+      "artists": [
+        {
+          "name": "Johannes Brahms",
+          "url": "https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq"
+        },
+        {
+          "name": "Stephen Hough",
+          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195746,
+      "name": "4 Klavierst\u00fccke, Op. 119: No. 1, Intermezzo in B Minor",
+      "url": "https://open.spotify.com/track/0OtcM97gUaIOdcadJZXXTy"
     },
     {
       "album": {
@@ -86,7 +130,7 @@
       ],
       "date_added": "2026-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 195746,
       "name": "4 Klavierst\u00fccke, Op. 119: No. 1, Intermezzo in B Minor",
       "url": "https://open.spotify.com/track/5oeY83YbuftBZi3H6XbWdB"
@@ -108,10 +152,32 @@
       ],
       "date_added": "2026-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 255613,
       "name": "4 Klavierst\u00fccke, Op. 119: No. 2, Intermezzo in E Minor",
       "url": "https://open.spotify.com/track/2HfKZKv5dwF2Hrk0KaKFFb"
+    },
+    {
+      "album": {
+        "name": "\"A Classical Evening\" - Music by Chopin & More",
+        "url": "https://open.spotify.com/album/7zbaOlgmFWGhDYby9QGRyP"
+      },
+      "artists": [
+        {
+          "name": "Johannes Brahms",
+          "url": "https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq"
+        },
+        {
+          "name": "Stephen Hough",
+          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255613,
+      "name": "4 Klavierst\u00fccke, Op. 119: No. 2, Intermezzo in E Minor",
+      "url": "https://open.spotify.com/track/4uqVEDqmiTB9Uxy5O1vrjB"
     },
     {
       "album": {
@@ -196,7 +262,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 282706,
       "name": "4 Klavierst\u00fccke, Op. 119: No. 4, Rhapsody in E-Flat Major",
       "url": "https://open.spotify.com/track/4tsLvVUFvGWM21ThByuyWG"
@@ -328,7 +394,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 202746,
       "name": "6 Klavierst\u00fccke, Op. 118: No. 3, Ballade in G Minor",
       "url": "https://open.spotify.com/track/6BYXOqn0wbqiXvM2NX95Vm"
@@ -1812,7 +1878,7 @@
       ],
       "date_added": "2026-07-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 102826,
       "name": "No. 5, A Sunday Evening in Autumn",
       "url": "https://open.spotify.com/track/5eqFbgTlAMcxbFYfCt62sx"

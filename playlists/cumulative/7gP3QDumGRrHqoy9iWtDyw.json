@@ -1763,6 +1763,24 @@
     },
     {
       "album": {
+        "name": "F#ck it",
+        "url": "https://open.spotify.com/album/76G1hpJejGfRmTvSAJtaMb"
+      },
+      "artists": [
+        {
+          "name": "Malaa",
+          "url": "https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179527,
+      "name": "F#ck it",
+      "url": "https://open.spotify.com/track/5ke7cXQU3hHBAc24TOL2CI"
+    },
+    {
+      "album": {
         "name": "Face Off",
         "url": "https://open.spotify.com/album/4b0zRtK8MecEecbsxIQJMG"
       },

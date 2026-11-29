@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1KAa52.md) - [plain]
 
 > This is Justin Timberlake\. The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 674,360 likes - 50 songs - 3 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 674,525 likes - 50 songs - 3 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -57,6 +57,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1KAa52.md) - [plain]
 | 47 | [That Girl](https://open.spotify.com/track/4CfYxSs4Dr8KWORCmN3hom) | [Justin Timberlake](https://open.spotify.com/artist/31TPClRtHm23RisEBtV3X7) | [The 20/20 Experience \(Deluxe Version\)](https://open.spotify.com/album/0O82niJ0NpcptYRxogeEZu) | 4:47 |
 | 48 | [It Takes Two](https://open.spotify.com/track/72o9sWkvAIJAtOs1WoVhNN) | [Camila Cabello](https://open.spotify.com/artist/4nDoRrQiYLoBzwC5BhVJzF), [Anna Kendrick](https://open.spotify.com/artist/6xfqnpe2HnLVUaYXs2F8YS), [Justin Timberlake](https://open.spotify.com/artist/31TPClRtHm23RisEBtV3X7), [Eric Andre](https://open.spotify.com/artist/65b4bZsoMS43PhlilVEzke), [Daveed Diggs](https://open.spotify.com/artist/3twuAojvYNrlWZpMkxLm3P), [Kid Cudi](https://open.spotify.com/artist/0fA0VVWsXO9YnASrzqfmYu) | [TROLLS Band Together \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5izS9lEKFma3NVRl6uBbTs) | 3:39 |
 | 49 | [Drink You Away](https://open.spotify.com/track/4pEaGoTSSU7YKu4hqor9Na) | [Justin Timberlake](https://open.spotify.com/artist/31TPClRtHm23RisEBtV3X7) | [The 20/20 Experience \- 2 of 2 \(Deluxe\)](https://open.spotify.com/album/5lYzReGzcSNF0Gx47wm6qU) | 5:31 |
-| 50 | [House Music \(feat\. Justin Timberlake\)](https://open.spotify.com/track/1BkhqTNaOw7pnElGgzVrg0) | [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5), [Justin Timberlake](https://open.spotify.com/artist/31TPClRtHm23RisEBtV3X7) | [QRÖMELIFE](https://open.spotify.com/album/4EdNIdfSX1vvy8KqSf1aCk) | 2:45 |
+| 50 | [My Kinda Girl](https://open.spotify.com/track/0uxjxRAqlPEUwQh9db0pCP) | [Brian McKnight](https://open.spotify.com/artist/6k0IBR0lU42s2GYpNX7kA9), [Justin Timberlake](https://open.spotify.com/artist/31TPClRtHm23RisEBtV3X7) | [Superhero](https://open.spotify.com/album/2UQSMFU11WqCr7shuCRGZL) | 3:53 |
 
-Snapshot ID: `awd2gAAAAAAC+GW6MqbLJv1MdbSNwS+t`
+Snapshot ID: `awjIAAAAAABS+5gYgV8ZFZs4VmFRiLjo`

@@ -1,6 +1,6 @@
 {
   "description": "\u0917\u093e\u0901\u0935-\u0918\u0930 \u0915\u0940 \u0936\u093e\u0926\u093f\u092f\u094b\u0902 \u0915\u093e \u0905\u0938\u0932\u0940 \u0938\u0902\u0917\u0940\u0924 '\u092d\u094b\u091c\u092a\u0941\u0930\u0940 \u0935\u093f\u0935\u093e\u0939 \u0917\u0940\u0924'.",
-  "num_followers": 11538,
+  "num_followers": 11540,
   "original_name": "Bhojpuri Vivah Geet",
   "owner": {
     "name": "Spotify",
@@ -568,26 +568,6 @@
       },
       "artists": [
         {
-          "name": "Udit Narayan",
-          "url": "https://open.spotify.com/artist/70B80Lwx2sxti0M1Ng9e8K"
-        },
-        {
-          "name": "Indu Sonali",
-          "url": "https://open.spotify.com/artist/0PTzUYVfb8g1RhML4H0sho"
-        }
-      ],
-      "duration_ms": 293856,
-      "name": "Aaiye Swagat Barat Mein Sarkaar Raur (From \"Pyar Karela Himmat Chaahi\")",
-      "url": "https://open.spotify.com/track/2GeGEtoM8FlXTS5G1fuMU0"
-    },
-    {
-      "added_at": "2026-11-27 12:42:55",
-      "album": {
-        "name": "Bhojpuri Vivah Geet",
-        "url": "https://open.spotify.com/album/1Wi0n2gC2filR7gxvsRlBV"
-      },
-      "artists": [
-        {
           "name": "Deepa Narayan Jha",
           "url": "https://open.spotify.com/artist/6SzXWOTikoakLyVORKpugx"
         },
@@ -603,6 +583,26 @@
       "duration_ms": 278816,
       "name": "Banno Ke Hardi Lagaav Re (From \"Ho Gayini Diwana Tohra Pyar Mein\")",
       "url": "https://open.spotify.com/track/3VpNZCtxUFbIPkkAQ38oo0"
+    },
+    {
+      "added_at": "2026-11-27 12:42:55",
+      "album": {
+        "name": "Bhojpuri Vivah Geet",
+        "url": "https://open.spotify.com/album/1Wi0n2gC2filR7gxvsRlBV"
+      },
+      "artists": [
+        {
+          "name": "Udit Narayan",
+          "url": "https://open.spotify.com/artist/70B80Lwx2sxti0M1Ng9e8K"
+        },
+        {
+          "name": "Indu Sonali",
+          "url": "https://open.spotify.com/artist/0PTzUYVfb8g1RhML4H0sho"
+        }
+      ],
+      "duration_ms": 293856,
+      "name": "Aaiye Swagat Barat Mein Sarkaar Raur (From \"Pyar Karela Himmat Chaahi\")",
+      "url": "https://open.spotify.com/track/2GeGEtoM8FlXTS5G1fuMU0"
     },
     {
       "added_at": "2026-11-27 12:42:55",
@@ -827,22 +827,18 @@
     {
       "added_at": "2026-11-27 12:42:55",
       "album": {
-        "name": "Angna Ke Namwa Haswala Ho",
-        "url": "https://open.spotify.com/album/3GflOnKP9A3g4y0HRjU7jL"
+        "name": "Neg Laagi",
+        "url": "https://open.spotify.com/album/5kEqcYEF4jQn8NEfp9WBlW"
       },
       "artists": [
         {
-          "name": "KUMARI SONAL",
-          "url": "https://open.spotify.com/artist/06TPwrMe1ZOjyYBeuPD3o1"
-        },
-        {
-          "name": "Ananyya Singhh",
-          "url": "https://open.spotify.com/artist/6PZBSvecJzYBo85YKKo2nA"
+          "name": "Tanu Priyanka",
+          "url": "https://open.spotify.com/artist/0GxoerBDvrtqVlXZm8f0mu"
         }
       ],
-      "duration_ms": 192000,
-      "name": "Angna Ke Namwa Haswala Ho",
-      "url": "https://open.spotify.com/track/5J7zaSnySIRsjE1msEFuSw"
+      "duration_ms": 204160,
+      "name": "Neg Laagi",
+      "url": "https://open.spotify.com/track/09Qez4mAi2STLUujIMXG5A"
     },
     {
       "added_at": "2026-11-27 12:42:55",
@@ -863,18 +859,22 @@
     {
       "added_at": "2026-11-27 12:42:55",
       "album": {
-        "name": "Neg Laagi",
-        "url": "https://open.spotify.com/album/5kEqcYEF4jQn8NEfp9WBlW"
+        "name": "Angna Ke Namwa Haswala Ho",
+        "url": "https://open.spotify.com/album/3GflOnKP9A3g4y0HRjU7jL"
       },
       "artists": [
         {
-          "name": "Tanu Priyanka",
-          "url": "https://open.spotify.com/artist/0GxoerBDvrtqVlXZm8f0mu"
+          "name": "KUMARI SONAL",
+          "url": "https://open.spotify.com/artist/06TPwrMe1ZOjyYBeuPD3o1"
+        },
+        {
+          "name": "Ananyya Singhh",
+          "url": "https://open.spotify.com/artist/6PZBSvecJzYBo85YKKo2nA"
         }
       ],
-      "duration_ms": 204160,
-      "name": "Neg Laagi",
-      "url": "https://open.spotify.com/track/09Qez4mAi2STLUujIMXG5A"
+      "duration_ms": 192000,
+      "name": "Angna Ke Namwa Haswala Ho",
+      "url": "https://open.spotify.com/track/5J7zaSnySIRsjE1msEFuSw"
     },
     {
       "added_at": "2026-11-27 12:42:55",

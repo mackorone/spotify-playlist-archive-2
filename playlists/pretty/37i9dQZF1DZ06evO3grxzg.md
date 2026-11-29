@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3grxzg.md) - [plain]
 
 > This is Danna Paola\. The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 232,990 likes - 50 songs - 2 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 232,980 likes - 50 songs - 2 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3grxzg.md) - [plain]
 | 49 | [1TRAGO](https://open.spotify.com/track/0S7A2bKpipgJ7uVrIjOYBy) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [HOLA 2024](https://open.spotify.com/album/3D8npaARfn8ymXZMXTBFuy) | 3:21 |
 | 50 | [XT4S1S](https://open.spotify.com/track/0vkqzNEFLiOPmY1FKWBlST) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Química Del Perreo Vol\. 3](https://open.spotify.com/album/34O8ubVgnX0GWaSdpZ2wqy) | 3:39 |
 
-Snapshot ID: `awd2gAAAAAB4QzMZRulSEFA9ffaGCqiz`
+Snapshot ID: `awjIAAAAAAD5GVbjmHioQ3S+sqLrtNkr`

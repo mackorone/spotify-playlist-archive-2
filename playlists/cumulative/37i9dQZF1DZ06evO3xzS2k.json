@@ -412,7 +412,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 300660,
       "name": "Eaten by Worms",
       "url": "https://open.spotify.com/track/6cpbYfrmRRATj7MK89ZMox"
@@ -1244,6 +1244,24 @@
       "duration_ms": 280941,
       "name": "The Great Dismal - Live",
       "url": "https://open.spotify.com/track/1yXYTDOFhfTqhJNjy9c2oq"
+    },
+    {
+      "album": {
+        "name": "Tired of Tomorrow (Deluxe Version)",
+        "url": "https://open.spotify.com/album/2655MXRi7PSJTtYqdGKeuH"
+      },
+      "artists": [
+        {
+          "name": "Nothing",
+          "url": "https://open.spotify.com/artist/60mqEPQp1eNjuwt1Z4yL4J"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 343625,
+      "name": "The Heavenly Blue Flu - Bonus Track",
+      "url": "https://open.spotify.com/track/0h7cUpaJlbvcjix2TusKp0"
     },
     {
       "album": {

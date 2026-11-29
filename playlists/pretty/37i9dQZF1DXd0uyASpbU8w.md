@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 
 > New music from Kabza De Small, 6lack & Jhené Aiko, Mfana Touchline, Simmy, Mpho.Wav, BabyDaiz and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 200,344 likes - 85 songs - 6 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 200,446 likes - 85 songs - 6 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 | 29 | [uNono](https://open.spotify.com/track/0iYfd7wVRO0gUKd90uate0) | [Cairo CPT](https://open.spotify.com/artist/5ZU2z8HnE8qlUdBpUoCkMr), [Zuko SA](https://open.spotify.com/artist/0LHMSltleAi3zHyRU8gYSt), [Sino Msolo](https://open.spotify.com/artist/5zvuXUYTvZczhbPG9HZRYI) | [YRS LATER](https://open.spotify.com/album/3CC9fVSwTeKVIQaws2CfTe) | 5:08 |
 | 30 | [WOBBLE](https://open.spotify.com/track/0ygcN2RkGvN44rBm20mZh2) | [beatsbyhand](https://open.spotify.com/artist/133w581YYo0NNLrK5pHAuZ) | [WOBBLE](https://open.spotify.com/album/1JrtpkTH5l2jVLwic9hGdu) | 6:42 |
 | 31 | [basement](https://open.spotify.com/track/5AtyA8kPjKE3AGut0ETdGf) | [Coasters](https://open.spotify.com/artist/4VjyjBUcEwwx4xqtU359Ep) | [basement](https://open.spotify.com/album/2gi9DkcxLjGEqgBYVJUL0a) | 3:07 |
-| 32 | [Angbaleki](https://open.spotify.com/track/3pOeogszJABxaoIAndRks8) | [Vumaala](https://open.spotify.com/artist/3fTQKDAeWjKzKIBFq0SI13), [Baby S.O.N](https://open.spotify.com/artist/2Uh2YSht6hyKGPmIHn2Kt6) | [Angbaleki](https://open.spotify.com/album/5LVhpk5cfahWhEK1ygWrTE) | 3:30 |
+| 32 | [Angbaleki](https://open.spotify.com/track/3pOeogszJABxaoIAndRks8) | [Vumaala](https://open.spotify.com/artist/3fTQKDAeWjKzKIBFq0SI13), [Baby S.O.N](https://open.spotify.com/artist/2Uh2YSht6hyKGPmIHn2Kt6) | [Angbaleki](https://open.spotify.com/album/5LVhpk5cfahWhEK1ygWrTE) | 3:31 |
 | 33 | [Speak](https://open.spotify.com/track/4XC9UfqbR62OauedPdMiSH) | [Gyakie](https://open.spotify.com/artist/1zO1FWFxxNUCqUuGATxZQZ) | [Speak](https://open.spotify.com/album/3Vmrr3643mlR3hTBlJ9NtT) | 2:40 |
 | 34 | [Blow Me a Kiss](https://open.spotify.com/track/085AjS4jtETkwqQ6uvIIIk) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9) | [Oldest Young Man](https://open.spotify.com/album/5sOp0DwINRjdszWiEpM4sz) | 2:25 |
 | 35 | [Jakarumba](https://open.spotify.com/track/7mniCo7jhf7BH5ibzXQbMB) | [Red Button](https://open.spotify.com/artist/22UoxCMefU7h70Jj7SqAEh), [Cassper Nyovest](https://open.spotify.com/artist/18CJ8k3h2Rggioow01dlwP) | [Jakarumba](https://open.spotify.com/album/0nwgPHoE0MRRdbU1B9Ab71) | 3:48 |

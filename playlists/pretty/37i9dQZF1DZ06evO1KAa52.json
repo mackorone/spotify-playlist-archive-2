@@ -1,12 +1,12 @@
 {
   "description": "This is Justin Timberlake. The essential tracks, all in one playlist.",
-  "num_followers": 674360,
+  "num_followers": 674525,
   "original_name": "This Is Justin Timberlake",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awd2gAAAAAAC+GW6MqbLJv1MdbSNwS+t",
+  "snapshot_id": "awjIAAAAAABS+5gYgV8ZFZs4VmFRiLjo",
   "tracks": [
     {
       "added_at": null,
@@ -1091,22 +1091,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "QR\u00d6MELIFE",
-        "url": "https://open.spotify.com/album/4EdNIdfSX1vvy8KqSf1aCk"
+        "name": "Superhero",
+        "url": "https://open.spotify.com/album/2UQSMFU11WqCr7shuCRGZL"
       },
       "artists": [
         {
-          "name": "Quavo",
-          "url": "https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5"
+          "name": "Brian McKnight",
+          "url": "https://open.spotify.com/artist/6k0IBR0lU42s2GYpNX7kA9"
         },
         {
           "name": "Justin Timberlake",
           "url": "https://open.spotify.com/artist/31TPClRtHm23RisEBtV3X7"
         }
       ],
-      "duration_ms": 165567,
-      "name": "House Music (feat. Justin Timberlake)",
-      "url": "https://open.spotify.com/track/1BkhqTNaOw7pnElGgzVrg0"
+      "duration_ms": 233066,
+      "name": "My Kinda Girl",
+      "url": "https://open.spotify.com/track/0uxjxRAqlPEUwQh9db0pCP"
     }
   ],
   "unique_name": "This Is Justin Timberlake",

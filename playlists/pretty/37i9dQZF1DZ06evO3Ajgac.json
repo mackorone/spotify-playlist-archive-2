@@ -1,12 +1,12 @@
 {
   "description": "This is Elmo. The essential tracks, all in one playlist.",
-  "num_followers": 18483,
+  "num_followers": 18530,
   "original_name": "This Is Elmo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awd2gAAAAAALcgtks0joV15jVXwQhWsD",
+  "snapshot_id": "awjIAAAAAABtj5NRpUQgQFVkdcf02V5O",
   "tracks": [
     {
       "added_at": null,
@@ -327,26 +327,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Not-Too-Late Show with Elmo: Songs",
-        "url": "https://open.spotify.com/album/5kKr4R5Fzd0uT37NXkDAoB"
-      },
-      "artists": [
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 77909,
-      "name": "Night Night Song",
-      "url": "https://open.spotify.com/track/2ro3MLlkF7OJLShedmHD6v"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Sesame Street: Splish Splash - Bath Time Fun",
         "url": "https://open.spotify.com/album/6OmsdGwWWCNw19J8zPCnhw"
       },
@@ -363,6 +343,26 @@
       "duration_ms": 124293,
       "name": "Splish Splash",
       "url": "https://open.spotify.com/track/7n0ng09ZMIapADvgcLrLMP"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Not-Too-Late Show with Elmo: Songs",
+        "url": "https://open.spotify.com/album/5kKr4R5Fzd0uT37NXkDAoB"
+      },
+      "artists": [
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        }
+      ],
+      "duration_ms": 77909,
+      "name": "Night Night Song",
+      "url": "https://open.spotify.com/track/2ro3MLlkF7OJLShedmHD6v"
     },
     {
       "added_at": null,
@@ -403,26 +403,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sesame Street: The Best of Elmo",
-        "url": "https://open.spotify.com/album/6uiuWVIUe0WL3SE0AsxVkb"
-      },
-      "artists": [
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 125226,
-      "name": "Sesame Street Theme",
-      "url": "https://open.spotify.com/track/6NppfuelS9nfTVhWTea3qC"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Sesame Street: What's the Number?",
         "url": "https://open.spotify.com/album/4xKLMeMarLeJFNzdtM92km"
       },
@@ -447,6 +427,26 @@
       "duration_ms": 127651,
       "name": "If You're Happy and You Know It",
       "url": "https://open.spotify.com/track/7zTjB5Ir8H6oSxLkum5Hjl"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sesame Street: The Best of Elmo",
+        "url": "https://open.spotify.com/album/6uiuWVIUe0WL3SE0AsxVkb"
+      },
+      "artists": [
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        }
+      ],
+      "duration_ms": 125226,
+      "name": "Sesame Street Theme",
+      "url": "https://open.spotify.com/track/6NppfuelS9nfTVhWTea3qC"
     },
     {
       "added_at": null,
@@ -743,30 +743,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "S Is for Sing!",
-        "url": "https://open.spotify.com/album/5bPDOr55yh38yF93hvG0qx"
-      },
-      "artists": [
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "The Sesame Street Cast",
-          "url": "https://open.spotify.com/artist/5x7XfWbvbfarIFWWzMa4rM"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 151253,
-      "name": "Sing",
-      "url": "https://open.spotify.com/track/5cHHjFKe2uuAH4AONCdLZL"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Cookie Shark",
         "url": "https://open.spotify.com/album/6ABCXebowEL8SHkmuKAmen"
       },
@@ -791,6 +767,30 @@
       "duration_ms": 129608,
       "name": "Cookie Shark",
       "url": "https://open.spotify.com/track/29RvZxAYYmEaNmno0d4htu"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "S Is for Sing!",
+        "url": "https://open.spotify.com/album/5bPDOr55yh38yF93hvG0qx"
+      },
+      "artists": [
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "The Sesame Street Cast",
+          "url": "https://open.spotify.com/artist/5x7XfWbvbfarIFWWzMa4rM"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        }
+      ],
+      "duration_ms": 151253,
+      "name": "Sing",
+      "url": "https://open.spotify.com/track/5cHHjFKe2uuAH4AONCdLZL"
     },
     {
       "added_at": null,
@@ -879,34 +879,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Take Me Out to the Ball Game!",
-        "url": "https://open.spotify.com/album/3DkifXNkw86UmS614BGO1X"
-      },
-      "artists": [
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "Cookie Monster",
-          "url": "https://open.spotify.com/artist/0KUfoAHP20vQHuDhiEAa8r"
-        },
-        {
-          "name": "Abby Cadabby",
-          "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 93826,
-      "name": "Take Me Out to the Ball Game!",
-      "url": "https://open.spotify.com/track/65UdHWLSMLEzz1yJtXAswi"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Sesame Street: Platinum All-Time Favorites",
         "url": "https://open.spotify.com/album/6o4ggCb797BhBa54pSqJzI"
       },
@@ -951,6 +923,34 @@
       "duration_ms": 65511,
       "name": "Welcome to the Farm",
       "url": "https://open.spotify.com/track/40DjYpEBsTxW4rFjBkQd56"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Take Me Out to the Ball Game!",
+        "url": "https://open.spotify.com/album/3DkifXNkw86UmS614BGO1X"
+      },
+      "artists": [
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "Cookie Monster",
+          "url": "https://open.spotify.com/artist/0KUfoAHP20vQHuDhiEAa8r"
+        },
+        {
+          "name": "Abby Cadabby",
+          "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        }
+      ],
+      "duration_ms": 93826,
+      "name": "Take Me Out to the Ball Game!",
+      "url": "https://open.spotify.com/track/65UdHWLSMLEzz1yJtXAswi"
     },
     {
       "added_at": null,
@@ -1067,6 +1067,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Sesame Street: Elmo's Dance Party",
+        "url": "https://open.spotify.com/album/0U8c4uToAUcfvPVvnQQUH1"
+      },
+      "artists": [
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        }
+      ],
+      "duration_ms": 90373,
+      "name": "Happy Tappin' with Elmo",
+      "url": "https://open.spotify.com/track/15MSguIhOLq9qEphs2bIE1"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "ABC 123",
         "url": "https://open.spotify.com/album/0QXCIagcYSnzr59Gp0C4fr"
       },
@@ -1115,26 +1135,6 @@
       "duration_ms": 93755,
       "name": "The Letter of the Day \"B\"",
       "url": "https://open.spotify.com/track/6lxyDrQ5HDvEPieUNL9IO3"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Sesame Street: Elmo's Dance Party",
-        "url": "https://open.spotify.com/album/0U8c4uToAUcfvPVvnQQUH1"
-      },
-      "artists": [
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 90373,
-      "name": "Happy Tappin' with Elmo",
-      "url": "https://open.spotify.com/track/15MSguIhOLq9qEphs2bIE1"
     },
     {
       "added_at": null,
@@ -1195,34 +1195,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "ABC 123",
-        "url": "https://open.spotify.com/album/0QXCIagcYSnzr59Gp0C4fr"
-      },
-      "artists": [
-        {
-          "name": "Elmo",
-          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
-        },
-        {
-          "name": "Abby Cadabby",
-          "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
-        },
-        {
-          "name": "The Sesame Street Martians",
-          "url": "https://open.spotify.com/artist/5iOxhWgdZLwwRvWAwylWuE"
-        },
-        {
-          "name": "Sesame Street",
-          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
-        }
-      ],
-      "duration_ms": 93726,
-      "name": "The Number of the Day \"20\"",
-      "url": "https://open.spotify.com/track/1oQNN1E7qbjuWXcza2fUSN"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Blippi And Sesame Street Adventures",
         "url": "https://open.spotify.com/album/2XfdTa9USFOgbnANZzyUco"
       },
@@ -1251,6 +1223,34 @@
       "duration_ms": 124634,
       "name": "Let's Take Care Of Animals - Sesame Street Version",
       "url": "https://open.spotify.com/track/0S9xlPL4GkXtpcCylsXbCg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "ABC 123",
+        "url": "https://open.spotify.com/album/0QXCIagcYSnzr59Gp0C4fr"
+      },
+      "artists": [
+        {
+          "name": "Elmo",
+          "url": "https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R"
+        },
+        {
+          "name": "Abby Cadabby",
+          "url": "https://open.spotify.com/artist/6aFmZaY3ydeUcYFXIJqzAT"
+        },
+        {
+          "name": "The Sesame Street Martians",
+          "url": "https://open.spotify.com/artist/5iOxhWgdZLwwRvWAwylWuE"
+        },
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        }
+      ],
+      "duration_ms": 93726,
+      "name": "The Number of the Day \"20\"",
+      "url": "https://open.spotify.com/track/1oQNN1E7qbjuWXcza2fUSN"
     },
     {
       "added_at": null,

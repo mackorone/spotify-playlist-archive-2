@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAAMaKAwshpagdWJBxfn83EddL5tUfpR",
+  "snapshot_id": "AAAMarK+yDzj4ShYHh1xehN/G09f1rdf",
   "tracks": [
     {
       "added_at": "2022-08-16 09:32:19",
@@ -50407,6 +50407,38 @@
       "duration_ms": 247338,
       "name": "Fuego",
       "url": "https://open.spotify.com/track/7404eAtT2tWG1YXp20Lkuu"
+    },
+    {
+      "added_at": "2026-11-28 23:03:43",
+      "album": {
+        "name": "Wine Sound",
+        "url": "https://open.spotify.com/album/0D2iL8L6DCSRmFdAAq4L8M"
+      },
+      "artists": [
+        {
+          "name": "WINE SOUND",
+          "url": "https://open.spotify.com/artist/1BA0Y1sowD4bze4nVOhlVk"
+        }
+      ],
+      "duration_ms": 165579,
+      "name": "Wine Sound",
+      "url": "https://open.spotify.com/track/3yoAVng4IzQXjo8ZRuxm6t"
+    },
+    {
+      "added_at": "2026-11-28 23:15:13",
+      "album": {
+        "name": "Chill",
+        "url": "https://open.spotify.com/album/3ug9TOkTMKKy988Wwgv4wE"
+      },
+      "artists": [
+        {
+          "name": "Peritz",
+          "url": "https://open.spotify.com/artist/31NVoBcFNTbpsKAvh5jYDp"
+        }
+      ],
+      "duration_ms": 147200,
+      "name": "Chill",
+      "url": "https://open.spotify.com/track/2TVKBdoa1Et8vKunX1tAzn"
     }
   ],
   "unique_name": "forever young Playlist Spotify",

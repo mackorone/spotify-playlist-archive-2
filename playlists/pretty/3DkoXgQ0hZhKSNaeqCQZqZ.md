@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DkoXgQ0hZhKSNaeqCQZqZ.md) - [plain]
 
 > FurryRadio.com, furry music for furs, by furs.
 
-[Zunkz](https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya) - 1,279 likes - 441 songs - 22 hr 39 min
+[Zunkz](https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya) - 1,281 likes - 441 songs - 22 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -129,7 +129,7 @@ pretty - [cumulative](/playlists/cumulative/3DkoXgQ0hZhKSNaeqCQZqZ.md) - [plain]
 | 119 | [so easy](https://open.spotify.com/track/61uQSk7Sgr2J5vnO3U83Gj) | [Jaylaflame](https://open.spotify.com/artist/5UdUCGK24WtRFRcXyzxN6U) | [so easy](https://open.spotify.com/album/0Qn3SgnRl4lTD3HjnTSP0a) | 2:03 |
 | 120 | [LIMITLESS](https://open.spotify.com/track/7iDr0MSWRPd5CCvoLkpZdn) | [$leazy EZ](https://open.spotify.com/artist/1xZf497QbAPpJG32O4csnT) | [LIMITLESS](https://open.spotify.com/album/7dcAsHSzowpNp2oicBzeD6) | 3:03 |
 | 121 | [April's Fool](https://open.spotify.com/track/16MZjQqrS1Dvni4IxKrJh4) | [Far Below Perfect](https://open.spotify.com/artist/2AFyXKmMqK5wo0657AvyJw) | [Don't Waste Good Names on an EP](https://open.spotify.com/album/2ShEAf3Yx2jb6fSzjp5S6D) | 3:22 |
-| 122 | [EAT SHIT AND DIE](https://open.spotify.com/track/3HdBABZV9a6A5B2xgpEVKj) | [Kookie](https://open.spotify.com/artist/4lXLshdg09Wxh0oPdSNNwW) | [seriuos eepy](https://open.spotify.com/album/0KYLMTi4r39uNgMMC8NiaP) | 2:51 |
+| 122 | [EAT SHIT AND DIE](https://open.spotify.com/track/3HdBABZV9a6A5B2xgpEVKj) | [curbside daisy ❁](https://open.spotify.com/artist/11nbxqR254lFazQRVjNA0Z) | [seriuos eepy](https://open.spotify.com/album/0KYLMTi4r39uNgMMC8NiaP) | 2:51 |
 | 123 | [Too Late](https://open.spotify.com/track/3aZiG45CNmjjKrBisc8hEg) | [WORLDWIDEWOLF](https://open.spotify.com/artist/0PT2yAXwZHB4q6eMBGM4kV) | [When I'm With You / Too Late](https://open.spotify.com/album/6nBMymUlBdMQXGO36H6RcW) | 4:50 |
 | 124 | [isolation\_](https://open.spotify.com/track/4f9Q0bMKeTB0AEx3Yn49db) | [When Snakes Sing](https://open.spotify.com/artist/6fXDCCpVRFZuBVqyqNNhxJ) | [why are you here](https://open.spotify.com/album/53b8jXxxkUZcdGrZWIRwjI) | 2:48 |
 | 125 | [So Long](https://open.spotify.com/track/2MgaMXXCn8RxNDcQnaRO3h) | [YonKaGor](https://open.spotify.com/artist/2M1EOE4J6tnaLCfMhE3eFq) | [So Long](https://open.spotify.com/album/6UckHp9kYhvgynn2zSjXuz) | 4:15 |

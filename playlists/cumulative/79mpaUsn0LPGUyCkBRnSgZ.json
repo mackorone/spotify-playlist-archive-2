@@ -6099,6 +6099,24 @@
     },
     {
       "album": {
+        "name": "Wed 21",
+        "url": "https://open.spotify.com/album/59dIckHfS1m5AVBA3urboQ"
+      },
+      "artists": [
+        {
+          "name": "Juana Molina",
+          "url": "https://open.spotify.com/artist/76hliHkgP5eIbVqLT7NmQ3"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264746,
+      "name": "Eras",
+      "url": "https://open.spotify.com/track/3SnUSENp5ZT4qd2w1hYjVC"
+    },
+    {
+      "album": {
         "name": "Let Her Burn",
         "url": "https://open.spotify.com/album/7ejtUeGJ9QV8IQHEBRGRWr"
       },

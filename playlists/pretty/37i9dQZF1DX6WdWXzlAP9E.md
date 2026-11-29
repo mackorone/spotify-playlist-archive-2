@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6WdWXzlAP9E.md) - [plain]
 
 > Live recordings from the iconic 1969 Woodstock Music Festival
 
-[Spotify](https://open.spotify.com/user/spotify) - 233,884 likes - 50 songs - 4 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 233,899 likes - 50 songs - 4 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6WdWXzlAP9E.md) - [plain]
 | 34 | [Long Red \- Live at Woodstock, Bethel, NY \- August 1969](https://open.spotify.com/track/6OXCZPDdCCKN759Y2Aa26Y) | [Mountain](https://open.spotify.com/artist/7LCp4MN0SOIVWlssid9KyE) | [Live at Woodstock](https://open.spotify.com/album/3Sw7a2O0dqOw54mxSDkoKJ) | 5:45 |
 | 35 | [Joe Hill \- Live At The Woodstock Music & Art Fair / 1969](https://open.spotify.com/track/5gY8wQDDolFKj9mAgsetFJ) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [Live At Woodstock](https://open.spotify.com/album/5z56SO1GMxmXbNIRBbOBcj) | 3:02 |
 | 36 | [Purple Haze \- Live at The Woodstock Music & Art Fair, August 18, 1969](https://open.spotify.com/track/2lk8WgD5OirqjGNaY8M3hO) | [Jimi Hendrix](https://open.spotify.com/artist/776Uo845nYHJpNaStv1Ds4) | [Live at Woodstock](https://open.spotify.com/album/3ok1qnMfMHuJTjPo5G0sQc) | 4:23 |
-| 37 | [Tuning My Guitar \- Live at Woodstock](https://open.spotify.com/track/3LZx7JD73a9oao8hT7lt9g) | [Melanie](https://open.spotify.com/artist/6sOP8RUFR0q0nBOBOXGdBK) | [Live at Woodstock](https://open.spotify.com/album/2zlv17M05aUbvb0C802lIT) | 5:16 |
+| 37 | [Tuning My Guitar \- Live at Woodstock](https://open.spotify.com/track/3LZx7JD73a9oao8hT7lt9g) | [Melanie](https://open.spotify.com/artist/2MzOGzjq2RlKp6sFPW46UI) | [Live at Woodstock](https://open.spotify.com/album/2zlv17M05aUbvb0C802lIT) | 5:16 |
 | 38 | [Coming into Los Angeles \(Taking Woodstock \- Original Motion Picture Soundtrack\) \- Live](https://open.spotify.com/track/0mJgYBqXh1B1KetCUVe3QT) | [Arlo Guthrie](https://open.spotify.com/artist/0B6QEFtRnneEzb4iqjI0Nw) | [Taking Woodstock \[Original Motion Picture Soundtrack\]](https://open.spotify.com/album/6oN7rDjXg03uGblQzuk52p) | 2:12 |
 | 39 | [Soul Sacrifice \- Live at The Woodstock Music & Art Fair, August 16, 1969](https://open.spotify.com/track/0poZiKnAaPxiJUGqNLtaKV) | [Santana](https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P) | [Woodstock Saturday August 16, 1969 \(Live\)](https://open.spotify.com/album/0sD74v39fruVV6LM9cP6G4) | 6:37 |
 | 40 | [More and More \- Live at Woodstock](https://open.spotify.com/track/76ANjVKK4QGkDzEIrnzC7d) | [Blood, Sweat & Tears](https://open.spotify.com/artist/24GaH9tRBgZjlvOhpFuKi2) | [Live at Woodstock](https://open.spotify.com/album/39u1Cmgnxje992ji09FYun) | 3:04 |

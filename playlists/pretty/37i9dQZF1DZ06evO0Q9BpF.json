@@ -1,12 +1,12 @@
 {
   "description": "This is Generaci\u00f3n 12. The essential tracks, all in one playlist.",
-  "num_followers": 52057,
+  "num_followers": 52059,
   "original_name": "This Is Generaci\u00f3n 12",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awd2gAAAAADOqVVOpH3yE5KtLp5DTdFk",
+  "snapshot_id": "awjIAAAAAADh4ZMf1jtX+mnafZbNQLc+",
   "tracks": [
     {
       "added_at": null,
@@ -947,34 +947,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Obra de Tu Amor",
-        "url": "https://open.spotify.com/album/6XYbEcqn7QcbLlJbfwdbS2"
+        "name": "Somos Uno",
+        "url": "https://open.spotify.com/album/6OKeF4mXTQ5NWKYF5ORGLb"
       },
       "artists": [
         {
           "name": "Generaci\u00f3n 12",
           "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
-        },
-        {
-          "name": "Lead",
-          "url": "https://open.spotify.com/artist/5pyTY6jmdDNfKmmlo92Vfd"
-        },
-        {
-          "name": "Stefy Espinosa",
-          "url": "https://open.spotify.com/artist/7aKFNdsCUdhI3JKByk8Gm8"
-        },
-        {
-          "name": "Lorena Gamba Castellanos",
-          "url": "https://open.spotify.com/artist/2BbfuuUGnzw9r4BFTN7iT6"
-        },
-        {
-          "name": "Daniela Quintero",
-          "url": "https://open.spotify.com/artist/3Oiu7Wp2lqFqkoRkcZCcWi"
         }
       ],
-      "duration_ms": 351192,
-      "name": "Adonai - En Vivo",
-      "url": "https://open.spotify.com/track/0Dd7gc3pVumkdrC6oUA7WP"
+      "duration_ms": 411453,
+      "name": "Eres Santo",
+      "url": "https://open.spotify.com/track/5iAwfqjibYBtfWFI5K8lmW"
     },
     {
       "added_at": null,
@@ -1003,18 +987,34 @@
     {
       "added_at": null,
       "album": {
-        "name": "Somos Uno",
-        "url": "https://open.spotify.com/album/6OKeF4mXTQ5NWKYF5ORGLb"
+        "name": "Obra de Tu Amor",
+        "url": "https://open.spotify.com/album/6XYbEcqn7QcbLlJbfwdbS2"
       },
       "artists": [
         {
           "name": "Generaci\u00f3n 12",
           "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
+        },
+        {
+          "name": "Lead",
+          "url": "https://open.spotify.com/artist/5pyTY6jmdDNfKmmlo92Vfd"
+        },
+        {
+          "name": "Stefy Espinosa",
+          "url": "https://open.spotify.com/artist/7aKFNdsCUdhI3JKByk8Gm8"
+        },
+        {
+          "name": "Lorena Gamba Castellanos",
+          "url": "https://open.spotify.com/artist/2BbfuuUGnzw9r4BFTN7iT6"
+        },
+        {
+          "name": "Daniela Quintero",
+          "url": "https://open.spotify.com/artist/3Oiu7Wp2lqFqkoRkcZCcWi"
         }
       ],
-      "duration_ms": 411453,
-      "name": "Eres Santo",
-      "url": "https://open.spotify.com/track/5iAwfqjibYBtfWFI5K8lmW"
+      "duration_ms": 351192,
+      "name": "Adonai - En Vivo",
+      "url": "https://open.spotify.com/track/0Dd7gc3pVumkdrC6oUA7WP"
     },
     {
       "added_at": null,

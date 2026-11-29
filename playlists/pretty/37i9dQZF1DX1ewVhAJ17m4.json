@@ -1,6 +1,6 @@
 {
   "description": "All the best new songs from the pop punk scene. Cover: Like Roses",
-  "num_followers": 604659,
+  "num_followers": 604648,
   "original_name": "Pop Punk's Not Dead",
   "owner": {
     "name": "Spotify",
@@ -899,22 +899,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "Deadbeat",
-        "url": "https://open.spotify.com/album/0LxegpHfZguBMHYKM5oVFK"
-      },
-      "artists": [
-        {
-          "name": "Fluorescents",
-          "url": "https://open.spotify.com/artist/3k7eYa4LVI5wqhLj7PACE2"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "Deadbeat",
-      "url": "https://open.spotify.com/track/0HekjtwjtV06N95r56zLmA"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "So Happy",
         "url": "https://open.spotify.com/album/5hR4oE1YAVdj8QzfaLQpCp"
       },
@@ -927,6 +911,22 @@
       "duration_ms": 173783,
       "name": "So Happy",
       "url": "https://open.spotify.com/track/2wjhT6w7H9Myc7oT3A5Wnj"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "Deadbeat",
+        "url": "https://open.spotify.com/album/0LxegpHfZguBMHYKM5oVFK"
+      },
+      "artists": [
+        {
+          "name": "Fluorescents",
+          "url": "https://open.spotify.com/artist/3k7eYa4LVI5wqhLj7PACE2"
+        }
+      ],
+      "duration_ms": 190000,
+      "name": "Deadbeat",
+      "url": "https://open.spotify.com/track/0HekjtwjtV06N95r56zLmA"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -1035,22 +1035,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "Highs and Lows",
-        "url": "https://open.spotify.com/album/4QmqM5vTpq5TTljgWKd4Ld"
-      },
-      "artists": [
-        {
-          "name": "Citizen",
-          "url": "https://open.spotify.com/artist/0znuUIjvP0LXEslfaq0Nor"
-        }
-      ],
-      "duration_ms": 223416,
-      "name": "Highs and Lows",
-      "url": "https://open.spotify.com/track/69jRxSLeXXM0jDq5EFMc5O"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "That's So True",
         "url": "https://open.spotify.com/album/3FvX4IEMpHelqrHziNfqj4"
       },
@@ -1063,6 +1047,22 @@
       "duration_ms": 167142,
       "name": "That's So True",
       "url": "https://open.spotify.com/track/5YiqjmyBru1v8lj2Am5feH"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "Highs and Lows",
+        "url": "https://open.spotify.com/album/4QmqM5vTpq5TTljgWKd4Ld"
+      },
+      "artists": [
+        {
+          "name": "Citizen",
+          "url": "https://open.spotify.com/artist/0znuUIjvP0LXEslfaq0Nor"
+        }
+      ],
+      "duration_ms": 223416,
+      "name": "Highs and Lows",
+      "url": "https://open.spotify.com/track/69jRxSLeXXM0jDq5EFMc5O"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -1427,22 +1427,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "me against me",
-        "url": "https://open.spotify.com/album/0OCwUiSpRZNj9GQATlexSE"
-      },
-      "artists": [
-        {
-          "name": "senses",
-          "url": "https://open.spotify.com/artist/0lXMA1fi5NwMBAXdwTnnYB"
-        }
-      ],
-      "duration_ms": 223229,
-      "name": "me against me",
-      "url": "https://open.spotify.com/track/2lj5ljvoJTA7wZnEHL8gnI"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "A Place Like This",
         "url": "https://open.spotify.com/album/7hlgWv92V8NLFNoY2K2x1z"
       },
@@ -1455,6 +1439,22 @@
       "duration_ms": 159786,
       "name": "Cherry Chapstick",
       "url": "https://open.spotify.com/track/7k9z20CcZWLWMFJI72r3vm"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "me against me",
+        "url": "https://open.spotify.com/album/0OCwUiSpRZNj9GQATlexSE"
+      },
+      "artists": [
+        {
+          "name": "senses",
+          "url": "https://open.spotify.com/artist/0lXMA1fi5NwMBAXdwTnnYB"
+        }
+      ],
+      "duration_ms": 223229,
+      "name": "me against me",
+      "url": "https://open.spotify.com/track/2lj5ljvoJTA7wZnEHL8gnI"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -1767,22 +1767,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "Like Me Less",
-        "url": "https://open.spotify.com/album/3ivR8YYLpN1VGt03HT83gc"
-      },
-      "artists": [
-        {
-          "name": "Harrison Gordon",
-          "url": "https://open.spotify.com/artist/0DpBrLHJdZh2iAId301CwV"
-        }
-      ],
-      "duration_ms": 172351,
-      "name": "Like Me Less",
-      "url": "https://open.spotify.com/track/5j1H4DZ2ZhOszFka5pzkZl"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "Die A Million Times",
         "url": "https://open.spotify.com/album/0HEF2ivJVzvDrbJggVouGp"
       },
@@ -1795,6 +1779,22 @@
       "duration_ms": 206400,
       "name": "Die A Million Times",
       "url": "https://open.spotify.com/track/13vBvwz8OIu1gbgKWFCsir"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "Like Me Less",
+        "url": "https://open.spotify.com/album/3ivR8YYLpN1VGt03HT83gc"
+      },
+      "artists": [
+        {
+          "name": "Harrison Gordon",
+          "url": "https://open.spotify.com/artist/0DpBrLHJdZh2iAId301CwV"
+        }
+      ],
+      "duration_ms": 172351,
+      "name": "Like Me Less",
+      "url": "https://open.spotify.com/track/5j1H4DZ2ZhOszFka5pzkZl"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -2063,18 +2063,18 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "The Preacher",
-        "url": "https://open.spotify.com/album/2YyhwLGGvX6MS21ACX7jCL"
+        "name": "But What If I'm James Dean Instead?",
+        "url": "https://open.spotify.com/album/5S1NrsCzwtdBEEtiRy3iEt"
       },
       "artists": [
         {
-          "name": "Super Whatevr",
-          "url": "https://open.spotify.com/artist/2kbAovdYb7krLSGdOrBMRu"
+          "name": "Uninvited",
+          "url": "https://open.spotify.com/artist/5q0XJRqusj0KaNKwLVSVQn"
         }
       ],
-      "duration_ms": 175490,
-      "name": "The Preacher",
-      "url": "https://open.spotify.com/track/25Qkn1Kz6aEIdtSw09zVfp"
+      "duration_ms": 240919,
+      "name": "But What If I'm James Dean Instead?",
+      "url": "https://open.spotify.com/track/39BjQKxyQvl2mpffBlG9Ib"
     }
   ],
   "unique_name": "Pop Punk's Not Dead",

@@ -4,7 +4,7 @@
 
 > Deretan musisi dalam negeri yang patut diantisipasi di 2026\.  Cover: Betrand Putra Onsu
 
-346 songs - 22 hr 13 min
+349 songs - 22 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -174,6 +174,7 @@
 | [Leave](https://open.spotify.com/track/0EoKAD9I7OOOohRmmVvtIT) | [Jinan Laetitia](https://open.spotify.com/artist/0BCK8dKHWITYcDo06Fuxth) | [One](https://open.spotify.com/album/13P9zBl1EtCVYBrMbiPqXJ) | 3:07 | 2022-09-01 | 2023-04-14 |
 | [Lebih Dari Egoku](https://open.spotify.com/track/4vh193RZbEEBanSG0719Wh) | [Mawar de Jongh](https://open.spotify.com/artist/6RoZip1Hn7ahR6MjzBKKLK) | [Lebih Dari Egoku](https://open.spotify.com/album/3Q11b83KaQfF6KjjKMiRYu) | 4:09 | 2021-11-25 | 2022-03-25 |
 | [Lewat Semesta \- OST\. TABAYYUN](https://open.spotify.com/track/4p30SyLpRQVG3NnydGSDnu) | [Anggis Devaki](https://open.spotify.com/artist/7lXTU6VtJQWfiN2vuZyzqf) | [Lewat Semesta \(OST\. TABAYYUN\)](https://open.spotify.com/album/2zGRJnutXLCACHo3LAt5ob) | 4:07 | 2025-02-06 | 2025-04-16 |
+| [lo gue end](https://open.spotify.com/track/2iZdkqRVanSB7tNAMkc5dd) | [dia](https://open.spotify.com/artist/6WgjNWwGACXaBy7NZripBu) | [surat cinta dia](https://open.spotify.com/album/1sXFhIzZ7dAY4apOJucnOS) | 2:38 | 2026-11-29 |  |
 | [Lone Wolf](https://open.spotify.com/track/3X2ISSBvNgWoszBED6HctH) | [RINNI](https://open.spotify.com/artist/3rFmw91W5mxZHH6r40GGWh), [ENVY\*](https://open.spotify.com/artist/0wMJryVOHUmtw8y05i7puj) | [Lone Wolf](https://open.spotify.com/album/1ceC2Z4tJ4vHjhjYbfRPyV) | 3:04 | 2023-10-06 | 2023-12-01 |
 | [Losing Us.](https://open.spotify.com/track/1O2pZvuJQrSY9gBLIbZCYG) | [raissa anggiani](https://open.spotify.com/artist/11k3Y6uyixbyGfgPl8qZTZ) | [Losing Us.](https://open.spotify.com/album/16xmYlPdc3CAWwKDihpOzC) | 3:56 | 2022-03-24 | 2022-07-29 |
 | [Losing Us.](https://open.spotify.com/track/6embPWj9qvusLg9JpbAmCQ) | [raissa anggiani](https://open.spotify.com/artist/11k3Y6uyixbyGfgPl8qZTZ) | [Losing Us.](https://open.spotify.com/album/5rcVsRWjcqRgK91jsNCVWo) | 3:56 | 2022-07-28 | 2023-04-14 |
@@ -289,6 +290,7 @@
 | [sorry i phone you](https://open.spotify.com/track/5RE0AB2tC2XzzvV4UIgFR9) | [Jasmine Nadya](https://open.spotify.com/artist/3riJuqytC4fjg5RFkYGT4O) | [sorry i phone you](https://open.spotify.com/album/1Jobt4hAKFliWO22VB1SLI) | 3:40 | 2024-09-19 | 2025-04-16 |
 | [Strangers Again \(feat\. Pamungkas\)](https://open.spotify.com/track/1QYff3eiMnTtCyCmLIUrmp) | [Oslo Ibrahim](https://open.spotify.com/artist/58tCW7poCEjQCqJTaeVsSF), [Pamungkas](https://open.spotify.com/artist/7d86ERlvO5UG44j7Va0Y0C) | [Strangers Again](https://open.spotify.com/album/3q6c8XzlrtbsE3FFdatQtO) | 3:53 | 2021-11-25 | 2022-03-25 |
 | [Strategi](https://open.spotify.com/track/2vaYXTUux8AWI8miWBzNTa) | [Maisha Kanna](https://open.spotify.com/artist/4E46R3KgyeZmiJjeCaCQze) | [Katanya Bahagia Jatuh Cinta](https://open.spotify.com/album/1SpKCPTTtjTZDSRGW8tc7l) | 3:17 | 2026-04-06 |  |
+| [Strategi Memilikimu](https://open.spotify.com/track/1mwLvEiFXRKrxdFIDiuySS) | [Alisha Dira](https://open.spotify.com/artist/7HGA1yaatBdtc7N7S7gPFi) | [Strategi Memilikimu](https://open.spotify.com/album/6h0LAtMzO6fNCDQjgsQUtJ) | 3:34 | 2026-11-29 |  |
 | [Sudah Bisa Tertawa](https://open.spotify.com/track/5aBpXjj0F93nt1rzqxqST6) | [Alisha Dira](https://open.spotify.com/artist/7HGA1yaatBdtc7N7S7gPFi) | [Sudah Bisa Tertawa](https://open.spotify.com/album/7HSx5rMcd6OlGlccE7ow9h) | 3:15 | 2026-04-06 |  |
 | [Sudah Tahu Tuhan Kita Berbeda](https://open.spotify.com/track/17JYicZJSXhHJ3FCY9pv6L) | [eńau](https://open.spotify.com/artist/0agUNq8PH1QSgm88EuhM1u), [Momo](https://open.spotify.com/artist/7xqIvUdaaSypbtL6pFbW18) | [Sudah Tahu Tuhan Kita Berbeda](https://open.spotify.com/album/7EAshI20RwWEFLHhuxhKbb) | 3:52 | 2026-08-03 |  |
 | [Sunshine](https://open.spotify.com/track/3hg1tMeMdz9SUeAwf9dscu) | [The Panturas](https://open.spotify.com/artist/1eblwVFP5H4whVZrYmXQLl) | [Mabuk Laut](https://open.spotify.com/album/33y0fKhUcFcUeGv31HH4mg) | 4:14 | 2021-11-25 | 2022-03-25 |
@@ -333,6 +335,7 @@
 | [tiba\-tiba jumat lagi](https://open.spotify.com/track/5H1AMIgdjQCHMwLTZ72Z9U) | [Nadhif Basalamah](https://open.spotify.com/artist/6UgERnTHmjk3qXM9x5vzyO) | [tiba\-tiba jumat lagi](https://open.spotify.com/album/6xFYX7yfK1mzGs3akS2or7) | 4:09 | 2024-01-25 | 2024-03-29 |
 | [Timeless](https://open.spotify.com/track/01DZmwlwEM41LThtOOapZM) | [Jinan Laetitia](https://open.spotify.com/artist/0BCK8dKHWITYcDo06Fuxth), [Pamungkas](https://open.spotify.com/artist/7d86ERlvO5UG44j7Va0Y0C) | [The More](https://open.spotify.com/album/2LjnDM6eo9JKIJ7E9rn6Np) | 3:50 | 2022-03-24 | 2022-09-16 |
 | [Timeless](https://open.spotify.com/track/64mtE2D4LtP9AaKbF5CGJT) | [Jinan Laetitia](https://open.spotify.com/artist/0BCK8dKHWITYcDo06Fuxth), [Pamungkas](https://open.spotify.com/artist/7d86ERlvO5UG44j7Va0Y0C) | [One](https://open.spotify.com/album/13P9zBl1EtCVYBrMbiPqXJ) | 3:50 | 2022-09-01 | 2023-04-14 |
+| [Titik Jenuh.](https://open.spotify.com/track/7risleMrtU2m9flqf4rvRQ) | [eńau](https://open.spotify.com/artist/0agUNq8PH1QSgm88EuhM1u) | [Titik Jenuh.](https://open.spotify.com/album/0gTs1o86dtJI5C8812Pd2W) | 4:06 | 2026-11-29 |  |
 | [to be with me](https://open.spotify.com/track/5OB6BoRXGsHSLxS6SOWSB5) | [Nadhif Basalamah](https://open.spotify.com/artist/6UgERnTHmjk3qXM9x5vzyO) | [wonder in time](https://open.spotify.com/album/4rp85WPCI7BXYvDzEU5AgB) | 3:39 | 2023-04-13 | 2024-03-29 |
 | [Too Far](https://open.spotify.com/track/3Avz07Es71ic6sr98jpiBd) | [Dreane](https://open.spotify.com/artist/3jGBrkfigCO8a21DpyiOMa) | [Too Far](https://open.spotify.com/album/70RzucwTklEDyqhtBuongo) | 3:31 | 2024-03-29 | 2025-04-16 |
 | [Topeng](https://open.spotify.com/track/2iHfsyJp0tRdGH3xgSRtSz) | [Shakira Jasmine](https://open.spotify.com/artist/18nKUAfNnowoqfqDhwI3X3), [Ajil Ditto](https://open.spotify.com/artist/2vtCmMvb2FdI8GbBkgGDE1), [Ashira Zamita](https://open.spotify.com/artist/7u6zt5ZVx1yiUWbCzCyD2l), [Teuku Ryzki](https://open.spotify.com/artist/5sO5QK8taSVb6DPtAD0Xw0) | [Topeng](https://open.spotify.com/album/67m8hYyCtFwU9CaPVpyGAE) | 3:04 | 2022-06-30 | 2023-04-14 |

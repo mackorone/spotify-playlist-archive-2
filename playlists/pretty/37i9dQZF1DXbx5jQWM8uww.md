@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbx5jQWM8uww.md) - [plain]
 
 > Step into the ring with the Official Playlist for The Smashing Machine\. Listen to the music from the film, in theaters now.
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,946 likes - 30 songs - 2 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,948 likes - 30 songs - 2 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbx5jQWM8uww.md) - [plain]
 | 18 | [Tempted](https://open.spotify.com/track/5r2z0FHOoFI06GZEVGDjzM) | [Squeeze](https://open.spotify.com/artist/6Jrj26oAY96EEC2lqC6fua) | [East Side Story](https://open.spotify.com/album/4178w40uOpDld2RnR1ifCy) | 4:00 |
 | 19 | [Back At One](https://open.spotify.com/track/6mwA6YiKDjAUG8kWvRRUPh) | [Brian McKnight](https://open.spotify.com/artist/6k0IBR0lU42s2GYpNX7kA9) | [Back At One](https://open.spotify.com/album/0ZnKlkQrZb1xDbT8bmPSjo) | 4:23 |
 | 20 | [Home Town](https://open.spotify.com/track/7xZznhhxSqiogXbQdtguQk) | [WITCH](https://open.spotify.com/artist/0LMkPoi2xIgpOPUSJMftqM) | [Witch: We Intend to Cause Havoc!](https://open.spotify.com/album/28FR52kMwgdiIINFuzYP1q) | 4:21 |
-| 21 | [Beautiful People](https://open.spotify.com/track/4rMCvdNWp9IvvDJYyUfxyl) | [Melanie](https://open.spotify.com/artist/6sOP8RUFR0q0nBOBOXGdBK) | [Melanie](https://open.spotify.com/album/7FILgHPzzWR6L4GCnS4o7x) | 3:35 |
+| 21 | [Beautiful People](https://open.spotify.com/track/4rMCvdNWp9IvvDJYyUfxyl) | [Melanie](https://open.spotify.com/artist/2MzOGzjq2RlKp6sFPW46UI) | [Melanie](https://open.spotify.com/album/7FILgHPzzWR6L4GCnS4o7x) | 3:35 |
 | 22 | [My Way \- Live at the Honolulu International Center](https://open.spotify.com/track/2VGkf2IJXOSWouDhatlH3i) | [Elvis Presley](https://open.spotify.com/artist/43ZHCT0cAZBISjO8DG9PnE) | [Aloha from Hawaii Via Satellite \(Live\)](https://open.spotify.com/album/6AUihdKWdT5evm91G7wirB) | 4:01 |
 | 23 | [今夜月の見える丘に](https://open.spotify.com/track/5fnZAPIZZbyM0Az0VBYbB4) | [B'z](https://open.spotify.com/artist/7i9bNUSGORP5MIgrii3cJc) | [今夜月の見える丘に](https://open.spotify.com/album/6HUevxLPxXe8QOz5kIF0xw) | 4:08 |
 | 24 | [My Stove's on Fire](https://open.spotify.com/track/3RR8IE3bJwTFiyjbClSKXa) | [Robert Lester Folsom](https://open.spotify.com/artist/5uQyXHg4ph7gNlnZHxt9kX) | [Music and Dreams](https://open.spotify.com/album/15wdgqD7BCkQERSpJAPAfl) | 2:48 |

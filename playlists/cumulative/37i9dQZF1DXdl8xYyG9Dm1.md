@@ -4,7 +4,7 @@
 
 > The latest straight bars and Afro\-Trap\. Cover: Baby Daiz
 
-469 songs - 1 day 0 hr 0 min
+470 songs - 1 day 0 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -295,6 +295,7 @@
 | [News at 7](https://open.spotify.com/track/0BmV1Ke3e4dfuKNzNWrsXv) | [Joey B](https://open.spotify.com/artist/7ACLUXo71FsLZaKMOPDnEJ) | [News at 7](https://open.spotify.com/album/0QL33TwFCQGAF9prvHW3Wt) | 2:46 | 2026-05-22 |  |
 | [Next to Me](https://open.spotify.com/track/1dRcJH6gdBPnXKcvVU8SiB) | [Runda](https://open.spotify.com/artist/1ECPisHdyXxJzBSPaHCk0x), [Cheque](https://open.spotify.com/artist/4oQyXxDBq8FBhsjjS7MbcM), [PsychoYP](https://open.spotify.com/artist/4Hyl7QROvzELSzMO7OXdjr) | [Beautiful Lies](https://open.spotify.com/album/2mPFn6vASk3VVP1M3nTeCM) | 3:16 | 2023-10-13 | 2024-09-15 |
 | [Next Up](https://open.spotify.com/track/3a4MsohOkHxzYIaS27IhXm) | [Costa Titch](https://open.spotify.com/artist/5IaDEj02UeuU9YQSunGWgG), [Champuru Makhenzo](https://open.spotify.com/artist/5opgK8q2QxKDdubvoUO0Cw) | [Trapiano, Vol\. 1](https://open.spotify.com/album/6YJHWCrGnYCRO9p1pdBqNw) | 2:02 | 2022-04-21 | 2024-05-17 |
+| [Nigisa](https://open.spotify.com/track/2Lh9bpz4Je8up9jwXiwKEs) | [BabyDaiz](https://open.spotify.com/artist/75ffkjzl2yQm2wRvP5QL4s), [Didi B](https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4) | [KINDOKI](https://open.spotify.com/album/6XFYhNt5ma9mTyWNWin8lD) | 3:26 | 2026-11-27 |  |
 | [No Collab](https://open.spotify.com/track/63cRmhV8qvWbpwiEmEp19g) | [Harley](https://open.spotify.com/artist/1w8f71fNCVvZtiz4DLd7N5), [Générations](https://open.spotify.com/artist/4oaKWkUkOcOROIPCyBuAod) | [Générations Street](https://open.spotify.com/album/7qqqHNJa7ILpXnMWjoeXvd) | 2:09 | 2023-12-01 | 2024-01-03 |
 | [No Days Off](https://open.spotify.com/track/4Wp5CGnsDETGQBXLrNfEv4) | [Kweku Smoke](https://open.spotify.com/artist/7AP5AMBQvTzTBB7IUSVLzO) | [NO DAYS OFF](https://open.spotify.com/album/154PIhcQbWdy07In8gCm7w) | 2:20 | 2026-09-04 |  |
 | [No Joke](https://open.spotify.com/track/2HvW7GzIbiRQGAGytSBQz6) | [Victony](https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG) | [No Joke](https://open.spotify.com/album/6N9L2cPBhx54BGLIQBZzvj) | 2:42 | 2023-11-10 | 2025-05-27 |
@@ -436,7 +437,7 @@
 | [Time Of My life](https://open.spotify.com/track/0GVWa6o5Kfai286WCKB1d0) | [Phyno](https://open.spotify.com/artist/6acbdy69rtlv8m9EW31MYl), [ArrDee](https://open.spotify.com/artist/7m0BsF0t3K9WQFgKoPejfk) | [Time Of My Life](https://open.spotify.com/album/68LmZVzRuCex2vfwAYar5J) | 2:35 | 2024-09-27 | 2025-10-24 |
 | [Tontonte](https://open.spotify.com/track/2joZgmbvHfeypuPFBysocT) | [Ko\-Jo Cue](https://open.spotify.com/artist/0LWXvmwdwsL0uPokRmix6M), [AratheJay](https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN), [Ofori Amponsah](https://open.spotify.com/artist/5JZrKd8FCWdpkGwn6iEkXg) | [Tontonte](https://open.spotify.com/album/5njbyZ86SDLuOJoHJekpsV) | 4:20 | 2025-09-26 | 2026-11-15 |
 | [Too Late for Mama](https://open.spotify.com/track/1Xp4Cy2DSnghxhXDriDKrr) | [Stogie T](https://open.spotify.com/artist/7tB6fzororeAvyt9RzKePs), [BONJ](https://open.spotify.com/artist/06U2Jp2afTGxkxA9LMluDL) | [Shallow](https://open.spotify.com/album/0pChf8s46kdE5dS7eLv88S) | 3:32 | 2024-05-24 | 2024-09-07 |
-| [Top 2](https://open.spotify.com/track/6pXY8PeDIt9fd11QQr5wod) | [Ko\-Jo Cue](https://open.spotify.com/artist/0LWXvmwdwsL0uPokRmix6M), [Shaker](https://open.spotify.com/artist/5I1G1MSxXh3zrZsVZCPzZj) | [Top 2](https://open.spotify.com/album/1BPDF5PQgcQdSAupweNNUN) | 4:21 | 2026-11-13 |  |
+| [Top 2](https://open.spotify.com/track/6pXY8PeDIt9fd11QQr5wod) | [Ko\-Jo Cue](https://open.spotify.com/artist/0LWXvmwdwsL0uPokRmix6M), [Shaker](https://open.spotify.com/artist/5I1G1MSxXh3zrZsVZCPzZj) | [Top 2](https://open.spotify.com/album/1BPDF5PQgcQdSAupweNNUN) | 4:21 | 2026-11-13 | 2026-11-29 |
 | [Trap Waltz](https://open.spotify.com/track/5qqO0DePrhF3xttj0Nfm3v) | [LuNo Da ViNci](https://open.spotify.com/artist/2QL5zMgCw5o1bkMttMbdzx), [The Renaissance Man](https://open.spotify.com/artist/6nszgkJNXu8EhZdEzaYqWi), [Boeyylee](https://open.spotify.com/artist/4qMKT1IgMKpk9fnv6FYXLN), [WillX BOY](https://open.spotify.com/artist/24uRj76SdihKvLzrWvmE8e) | [Trap Waltz](https://open.spotify.com/album/45FiQ6iEu5XOS6Uf580Gyk) | 2:48 | 2025-08-01 | 2025-11-28 |
 | [TRAUMA](https://open.spotify.com/track/6JePde3UV8Bu4rcmw4Jnym) | [Sarkodie](https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8), [Xlimkid](https://open.spotify.com/artist/2R4dOeNFDtzHkuTXiydZ5c) | [The Championship](https://open.spotify.com/album/5n8qjShh7JbArXrVMfJ4Cp) | 2:48 | 2024-05-24 | 2026-05-09 |
 | [tufF lucK](https://open.spotify.com/track/05ckeXjGCNBEBcPxtefZjx) | [A\-Reece](https://open.spotify.com/artist/5TirRF3azWV5OpyufcDCFP), [Jay Jody](https://open.spotify.com/artist/1S50LM0LZMa0AhCmLvYJdR), [BLUE TAPE](https://open.spotify.com/artist/4y5YjEYnpEqsjHnPEN30UK) | [tufF lucK](https://open.spotify.com/album/4bOwdHNy1wXRKNdhMRpscl) | 3:40 | 2021-12-09 | 2022-09-17 |

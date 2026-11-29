@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,340 likes - 146 songs - 8 hr 47 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,340 likes - 149 songs - 8 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -154,5 +154,8 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 144 | [III\. no soy yo](https://open.spotify.com/track/5ouWhgyGIwFSFfpBPmHtmu) | [Alejandro Ce](https://open.spotify.com/artist/0tBlGwdY12ucQYS40xsRuw) | [III\. no soy yo](https://open.spotify.com/album/1KeO9RxE20hCIu15VAXlrL) | 3:31 |
 | 145 | [Sonho Lindo](https://open.spotify.com/track/5kQi7wsHNYnQNciTdiRzB8) | [Catarina Lima](https://open.spotify.com/artist/1plUTX12k80wjCxKW0chBc) | [Sonho Lindo](https://open.spotify.com/album/3gWapJG2ZnIejlEOTZeGUJ) | 3:26 |
 | 146 | [Amor de Temporada](https://open.spotify.com/track/0218Od2dRp3qtouZyJVvh7) | [Melany Cubero](https://open.spotify.com/artist/4OrIEJHh24oAbE1evJRR7c) | [Amor de Temporada](https://open.spotify.com/album/5SqqYQMKCGR9V8bniByeF1) | 2:49 |
+| 147 | [Teri Yaadein](https://open.spotify.com/track/3gisnmlTh7viV3QKlUHeR7) | [Pradhumn Rajput](https://open.spotify.com/artist/2INevekE5kePA1zEWUXuih), [Parvat](https://open.spotify.com/artist/19MVWOBt8IK6AEpsL1wryd) | [Teri Yaadein](https://open.spotify.com/album/6F7NeECqrD6xoSiEWgSObP) | 3:49 |
+| 148 | [Snap](https://open.spotify.com/track/5bpmmQWr0xW9XrAWIiXl2K) | [Glorification](https://open.spotify.com/artist/5VAtjGCSSccAG7AoeyxM5I) | [Snap](https://open.spotify.com/album/03VNzdrX0AUpaogdpHwm7F) | 3:23 |
+| 149 | [Problems In Paradise](https://open.spotify.com/track/5wMa92aXlA1QG6IL9cFNl6) | [Troy Page](https://open.spotify.com/artist/43sl6HtfaTIfUYNi7GDSSh), [The Yes Direction](https://open.spotify.com/artist/0LU7B6jE6AWc0nNdpYlQgq) | [Problems In Paradise](https://open.spotify.com/album/2KVHN3arJDJxQHyXdvplyv) | 3:43 |
 
-Snapshot ID: `AAAZ2rNpbu6dxSk+0f37L43WP990VcDV`
+Snapshot ID: `AAAZ3WQC4AwOf0VtkkwfBi/5ZN7lXaRZ`

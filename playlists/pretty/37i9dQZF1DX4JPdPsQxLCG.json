@@ -1,12 +1,12 @@
 {
   "description": "Epic tunes for the open road. ",
-  "num_followers": 108614,
+  "num_followers": 108626,
   "original_name": "Long Drives",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAM7bh/mwiEY3NM7DYEsq22UwfEmu",
+  "snapshot_id": "AAAAAI6MXbOfjdjI/7GBdTegNLnkmlc+",
   "tracks": [
     {
       "added_at": "2026-09-25 18:55:30",
@@ -573,22 +573,6 @@
       "url": "https://open.spotify.com/track/0tgBtQ0ISnMQOKorrN9HLX"
     },
     {
-      "added_at": "2026-10-08 20:05:19",
-      "album": {
-        "name": "Stuck on You",
-        "url": "https://open.spotify.com/album/3QjrVoDWDMx0pSV34mLM0o"
-      },
-      "artists": [
-        {
-          "name": "Alex Crichton",
-          "url": "https://open.spotify.com/artist/25JtC3l1STnE2GptoHKXdD"
-        }
-      ],
-      "duration_ms": 208226,
-      "name": "Stuck on You",
-      "url": "https://open.spotify.com/track/0dLrM9SueB4RmdxSWEc7fh"
-    },
-    {
       "added_at": "2026-09-25 18:55:30",
       "album": {
         "name": "IV",
@@ -607,6 +591,22 @@
       "duration_ms": 247054,
       "name": "In Your Eyes",
       "url": "https://open.spotify.com/track/4jmLj7bALZTQoe93dT623W"
+    },
+    {
+      "added_at": "2026-10-08 20:05:19",
+      "album": {
+        "name": "Stuck on You",
+        "url": "https://open.spotify.com/album/3QjrVoDWDMx0pSV34mLM0o"
+      },
+      "artists": [
+        {
+          "name": "Alex Crichton",
+          "url": "https://open.spotify.com/artist/25JtC3l1STnE2GptoHKXdD"
+        }
+      ],
+      "duration_ms": 208226,
+      "name": "Stuck on You",
+      "url": "https://open.spotify.com/track/0dLrM9SueB4RmdxSWEc7fh"
     },
     {
       "added_at": "2026-09-25 18:55:30",
@@ -785,22 +785,6 @@
       "url": "https://open.spotify.com/track/5woqXixPJYLecFUWDcqjn5"
     },
     {
-      "added_at": "2026-10-23 04:03:31",
-      "album": {
-        "name": "oh well!",
-        "url": "https://open.spotify.com/album/6MBa9ByIC9IxnR5kkG2m4C"
-      },
-      "artists": [
-        {
-          "name": "livingthing",
-          "url": "https://open.spotify.com/artist/4DSxrJMbWwzezTooMm0ZTt"
-        }
-      ],
-      "duration_ms": 189088,
-      "name": "oh well!",
-      "url": "https://open.spotify.com/track/1WEIB44lAiiGxpmfCPDu2t"
-    },
-    {
       "added_at": "2026-09-25 18:55:30",
       "album": {
         "name": "Imaginary Man",
@@ -815,6 +799,22 @@
       "duration_ms": 230786,
       "name": "Yellow Eyes",
       "url": "https://open.spotify.com/track/3HOXNIj8NjlgjQiBd3YVIi"
+    },
+    {
+      "added_at": "2026-10-23 04:03:31",
+      "album": {
+        "name": "oh well!",
+        "url": "https://open.spotify.com/album/6MBa9ByIC9IxnR5kkG2m4C"
+      },
+      "artists": [
+        {
+          "name": "livingthing",
+          "url": "https://open.spotify.com/artist/4DSxrJMbWwzezTooMm0ZTt"
+        }
+      ],
+      "duration_ms": 189088,
+      "name": "oh well!",
+      "url": "https://open.spotify.com/track/1WEIB44lAiiGxpmfCPDu2t"
     },
     {
       "added_at": "2026-09-25 18:55:30",

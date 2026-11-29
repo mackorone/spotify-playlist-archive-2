@@ -1429,6 +1429,28 @@
     },
     {
       "album": {
+        "name": "Deine Schuld",
+        "url": "https://open.spotify.com/album/6HdGRqIKZb8ewfktYPKpvC"
+      },
+      "artists": [
+        {
+          "name": "makko",
+          "url": "https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt"
+        },
+        {
+          "name": "Farin Urlaub",
+          "url": "https://open.spotify.com/artist/1MfMEINKi23iSLoLcLVGRy"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203921,
+      "name": "Deine Schuld",
+      "url": "https://open.spotify.com/track/1pTJbkfmL8TLVJoClM9vHB"
+    },
+    {
+      "album": {
         "name": "Delulu",
         "url": "https://open.spotify.com/album/22HSiBwgz8V6M323doPvwd"
       },
@@ -1458,7 +1480,7 @@
       ],
       "date_added": "2025-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 163149,
       "name": "Denkst du an mich",
       "url": "https://open.spotify.com/track/1og1WUJtEFCnC7FxxHe0C0"
@@ -2919,6 +2941,28 @@
     },
     {
       "album": {
+        "name": "GPS",
+        "url": "https://open.spotify.com/album/0B9SPMHI4EuenFj2U6ZDA9"
+      },
+      "artists": [
+        {
+          "name": "benno!",
+          "url": "https://open.spotify.com/artist/1EZIni3W4CmC2bTy75Q053"
+        },
+        {
+          "name": "badm\u00f3mzjay",
+          "url": "https://open.spotify.com/artist/7oWrEQO1d3klp0Qrfh7a5h"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167576,
+      "name": "GPS",
+      "url": "https://open.spotify.com/track/5eYChxZMYjv9DXkVCbIzo9"
+    },
+    {
+      "album": {
         "name": "Haare trocknen",
         "url": "https://open.spotify.com/album/7jWDv0Hnw555axkqu2LbyF"
       },
@@ -4310,7 +4354,7 @@
       ],
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 168000,
       "name": "LIDSCHATTEN",
       "url": "https://open.spotify.com/track/5JQBSO3RsHgGeViD9skxgu"
@@ -4955,6 +4999,24 @@
     },
     {
       "album": {
+        "name": "Mein Song",
+        "url": "https://open.spotify.com/album/7Ae3Yg5pLiQmrAMS9IQtvg"
+      },
+      "artists": [
+        {
+          "name": "Souly",
+          "url": "https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137624,
+      "name": "Mein Song",
+      "url": "https://open.spotify.com/track/5nVTpAh53tpyXrrkmBoj0g"
+    },
+    {
+      "album": {
         "name": "Mein Traum",
         "url": "https://open.spotify.com/album/5G9FpnTDMMf2q5wdPy7AMD"
       },
@@ -5426,6 +5488,28 @@
       "duration_ms": 147895,
       "name": "NICHT PERFEKT",
       "url": "https://open.spotify.com/track/6vDOXReG8oIfhsrdKT6eQN"
+    },
+    {
+      "album": {
+        "name": "FRIEDEN",
+        "url": "https://open.spotify.com/album/6K8nnPXddVSTdHMsktYopP"
+      },
+      "artists": [
+        {
+          "name": "Sido",
+          "url": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
+        },
+        {
+          "name": "SANTOS",
+          "url": "https://open.spotify.com/artist/4hK7sEnm0se5bqoI3Yb5o1"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185416,
+      "name": "NICHTS",
+      "url": "https://open.spotify.com/track/2LNlDZOgKiGSgevcCdO6sw"
     },
     {
       "album": {
@@ -7118,7 +7202,7 @@
       ],
       "date_added": "2024-06-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 236056,
       "name": "Sterne (feat. Bozza)",
       "url": "https://open.spotify.com/track/3WnBW96ByuZLYGUlAPtqUG"
@@ -8040,7 +8124,7 @@
       ],
       "date_added": "2024-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 150880,
       "name": "Wegen dir",
       "url": "https://open.spotify.com/track/7K7lwROeMUBD2qqYA9bNqu"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZdKbfDnTWVN.md) - [plain]
 
 > The best of bars, beats & rhymes from the 254\. Cover: <a href="https://open.spotify.com/artist/0zEKVcCCknQwijBu3JIfSy?si=c6c08a1679b04ab9"> Kapitani</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 26,299 likes - 65 songs - 3 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 26,320 likes - 65 songs - 3 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZdKbfDnTWVN.md) - [plain]
 | 2 | [Safe](https://open.spotify.com/track/2Mh3YI7pLx7nbUulUJtjQJ) | [Kapitani](https://open.spotify.com/artist/0zEKVcCCknQwijBu3JIfSy), [Countree Hype](https://open.spotify.com/artist/4trjztkEHNUqYhnW3XTG8C) | [Safe](https://open.spotify.com/album/2nMMGcvnENfcBVQuuHturl) | 2:40 |
 | 3 | [LAST DANCE](https://open.spotify.com/track/3D7wEIwqXryatRi2xeFM3j) | [Wakadinali](https://open.spotify.com/artist/10jefIr7Jj7c0dDJEqRcWK) | [LAST DANCE](https://open.spotify.com/album/6bewDYyU8AYegfvIARuaLr) | 3:20 |
 | 4 | [Welcome to Kanairo](https://open.spotify.com/track/5JZzQIx71SDZ4YtWXVCru5) | [BURUKLYN BOYZ](https://open.spotify.com/artist/4iXOuQsJ5qOOC7HgOIXLFU) | [Welcome to Kanairo](https://open.spotify.com/album/0Nf9aTwU6dpqhzVs0Sa3yp) | 3:56 |
-| 5 | [Freaky](https://open.spotify.com/track/3PmTfbV8LAXe4DmlzU9lj7) | [Lilmaina](https://open.spotify.com/artist/1GF4G0q7pW65JWvuKWKDzv) | [Genge Rockstar](https://open.spotify.com/album/1zcXtE03cnm9jyIyC2niF9) | 2:44 |
+| 5 | [Freaky](https://open.spotify.com/track/3PmTfbV8LAXe4DmlzU9lj7) | [Lilmaina](https://open.spotify.com/artist/1GF4G0q7pW65JWvuKWKDzv), [SKYE THE PRESENCE](https://open.spotify.com/artist/3sVsjOv9BG6GnjdZrxptU4) | [Genge Rockstar](https://open.spotify.com/album/1zcXtE03cnm9jyIyC2niF9) | 2:44 |
 | 6 | [Eye2Eye](https://open.spotify.com/track/6qSlZB8CIYXRUIS9m0pjPY) | [Calvo Mistari](https://open.spotify.com/artist/6w4t3pnu0u5aDfnkDzN4vA), [NaiBoi](https://open.spotify.com/artist/7qFynwPcwananLHwR8BYkc), [Zzero Sufuri](https://open.spotify.com/artist/46LcXz6xUVZWnQILSNgLT7) | [Eye2Eye](https://open.spotify.com/album/5Dp4tuRu8Ry1Pr2e9zLGpj) | 5:02 |
 | 7 | [Shing](https://open.spotify.com/track/2Da57Pxp1HKV4xybweTrL8) | [Kapitani](https://open.spotify.com/artist/0zEKVcCCknQwijBu3JIfSy), [Toxic Lyrikali](https://open.spotify.com/artist/53nMUZwbwGd2cdY8P8EsHD) | [Shing](https://open.spotify.com/album/0nPhdloFYXIqGUlNZWB67k) | 2:43 |
 | 8 | [Something for You](https://open.spotify.com/track/750ksVHK1pDdCZNLKhFiMO) | [Octopizzo](https://open.spotify.com/artist/7Ijwdl32LSddH695Qn3q5o) | [L.D.P.C](https://open.spotify.com/album/1CcfdpsDnIoDqT5ebH2HKQ) | 4:11 |

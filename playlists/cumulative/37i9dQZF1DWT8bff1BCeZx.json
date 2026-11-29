@@ -14666,7 +14666,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 155477,
       "name": "Need You",
       "url": "https://open.spotify.com/track/0e2dqpRD77jYuSi7lUqMdH"
@@ -20881,6 +20881,28 @@
     },
     {
       "album": {
+        "name": "Thank You (Psalm 7:17)",
+        "url": "https://open.spotify.com/album/2mecqM2S9BeBMbKdPLLSeP"
+      },
+      "artists": [
+        {
+          "name": "Moses Joshua",
+          "url": "https://open.spotify.com/artist/3yoj6wF76XFEYRLi3EDTA8"
+        },
+        {
+          "name": "Daniel Ojo",
+          "url": "https://open.spotify.com/artist/7C8rUwAKMYgQifAuQGNS7r"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244137,
+      "name": "Thank You (Psalm 7:17)",
+      "url": "https://open.spotify.com/track/7zCdoLDBEmdgkrYc4rAkHY"
+    },
+    {
+      "album": {
         "name": "Thank You for Answering Me (Live)",
         "url": "https://open.spotify.com/album/7hUyNuMIqJ3X7D8oOvjZl0"
       },
@@ -21862,6 +21884,24 @@
       "duration_ms": 141913,
       "name": "Trust in you",
       "url": "https://open.spotify.com/track/5YVZxtAYdDmNlAzhjIBG8i"
+    },
+    {
+      "album": {
+        "name": "Tso Wulu(Great Tree)",
+        "url": "https://open.spotify.com/album/6yUQM6CI1h5k5EsqIVXi9j"
+      },
+      "artists": [
+        {
+          "name": "Perez Musik",
+          "url": "https://open.spotify.com/artist/0aoCkJnz41cyF84JmMISzI"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264133,
+      "name": "Tso Wulu(Great Tree)",
+      "url": "https://open.spotify.com/track/21XV4JoPj0hTafp9Uk6QOI"
     },
     {
       "album": {
@@ -23572,7 +23612,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 230526,
       "name": "Wusa",
       "url": "https://open.spotify.com/track/5lOELIDU8F3rKQ0ZmoQ89i"

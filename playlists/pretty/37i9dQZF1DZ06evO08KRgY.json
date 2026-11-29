@@ -1,0 +1,834 @@
+{
+  "description": "This is Duran Duran. The essential tracks, all in one playlist.",
+  "num_followers": 205072,
+  "original_name": "This Is Duran Duran",
+  "owner": {
+    "name": "Spotify",
+    "url": "https://open.spotify.com/user/spotify"
+  },
+  "snapshot_id": "awjIAAAAAAA75t21jwh+vkCX70dfwWmV",
+  "tracks": [
+    {
+      "added_at": null,
+      "album": {
+        "name": "INVISIBLE",
+        "url": "https://open.spotify.com/album/5B9dysoa56xnvkfDpAsd43"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 191459,
+      "name": "INVISIBLE",
+      "url": "https://open.spotify.com/track/4dSSgn4MvJTGkvA9HYh6yO"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "PSYCHO KILLER (featuring Victoria De Angelis)",
+        "url": "https://open.spotify.com/album/3Thd54fS872SfhVe35JckI"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 265547,
+      "name": "PSYCHO KILLER (featuring Victoria De Angelis)",
+      "url": "https://open.spotify.com/track/0wtV4bNxm87xBX7hdcRkRl"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Duran Duran",
+        "url": "https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 340200,
+      "name": "Ordinary World",
+      "url": "https://open.spotify.com/track/0wokCRaKD0zPNhMRXAgVsr"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Rio (Collector's Edition)",
+        "url": "https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 220626,
+      "name": "Hungry Like the Wolf - 2009 Remaster",
+      "url": "https://open.spotify.com/track/39lSeqnyjZJejRuaREfyLL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Decade",
+        "url": "https://open.spotify.com/album/4P6rgSkSEXFGrpTk9NZUAj"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 217693,
+      "name": "A View to a Kill",
+      "url": "https://open.spotify.com/track/6I4snLrVOrJsLdd43isc27"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Duran Duran",
+        "url": "https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 256519,
+      "name": "Come Undone",
+      "url": "https://open.spotify.com/track/0yfNXxlyXdmP0ue1iJijx1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Rio (Collector's Edition)",
+        "url": "https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 333306,
+      "name": "Save a Prayer - 2009 Remaster",
+      "url": "https://open.spotify.com/track/1ff8lsrJ2kuZuofMw81EQo"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Duran Duran (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 212853,
+      "name": "Girls on Film - 2010 Remaster",
+      "url": "https://open.spotify.com/track/4EFkvOhgAmlHEfDfvfSoh5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Seven and the Ragged Tiger (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 267426,
+      "name": "The Reflex - Single Version; 2010 Remaster",
+      "url": "https://open.spotify.com/track/4sz1Ng2Cgidfqqiy0pNL6R"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Singles 1986-1995",
+        "url": "https://open.spotify.com/album/2Rc6GvuLjTZMQnuTfJtRyr"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 309160,
+      "name": "Ordinary World - Acoustic",
+      "url": "https://open.spotify.com/track/0iEIgJHGHLZjo32miuclJL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Rio (Collector's Edition)",
+        "url": "https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 337333,
+      "name": "Rio - 2009 Remaster",
+      "url": "https://open.spotify.com/track/43eBgYRTmu5BJnCJDBU5Hb"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Notorious (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 357320,
+      "name": "A Matter of Feeling - 2010 Remaster",
+      "url": "https://open.spotify.com/track/2YQz1xf7puVbGxhF46EE1O"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Seven and the Ragged Tiger (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 256279,
+      "name": "New Moon on Monday - 2010 Remaster",
+      "url": "https://open.spotify.com/track/74tXc7WOWxEDZahXcyPG9D"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Duran Duran (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 243266,
+      "name": "Planet Earth - 2010 Remaster",
+      "url": "https://open.spotify.com/track/4PlEBjN3ntjMWDF5gvGDSF"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Arena",
+        "url": "https://open.spotify.com/album/2KAC3bWcF023kRkPUD4X1D"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 258973,
+      "name": "The Wild Boys - Live at Oakland Coliseum, Oakland, CA, 14/04/1984; 2004 Remaster",
+      "url": "https://open.spotify.com/track/4YZPNMikflNQnTs67GfKKX"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Notorious (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 258546,
+      "name": "Notorious - 2010 Remaster",
+      "url": "https://open.spotify.com/track/4yopZ4FVYS0RWKkCagdIEm"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Rio (Collector's Edition)",
+        "url": "https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 321533,
+      "name": "The Chauffeur - 2009 Remaster",
+      "url": "https://open.spotify.com/track/4kZOi9K2i06Syi2DiSfEqT"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Thank You",
+        "url": "https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 232800,
+      "name": "Lay Lady Lay",
+      "url": "https://open.spotify.com/track/5tk8Vf4TunD7YpTeEEkXui"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Seven and the Ragged Tiger (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 259933,
+      "name": "Union of the Snake - 2010 Remaster",
+      "url": "https://open.spotify.com/track/3JpaL6FMH9kjVWMA1mTmRl"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Liberty",
+        "url": "https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 261066,
+      "name": "Serious",
+      "url": "https://open.spotify.com/track/6UkTcCaLN5BhP75ZgQh0Qs"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Big Thing (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 309560,
+      "name": "Too Late Marlene - 2010 Remaster",
+      "url": "https://open.spotify.com/track/1Hbte6Mj6ROBir1Dae8RKM"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Duran Duran (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 235866,
+      "name": "Careless Memories - 2010 Remaster",
+      "url": "https://open.spotify.com/track/2OpUc4YgzncQdvWJeqgdBJ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Seven and the Ragged Tiger (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 251893,
+      "name": "Is There Something I Should Know? - 2010 Remaster",
+      "url": "https://open.spotify.com/track/2rzPxJ8y7ekQwmAIVyStmf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Astronaut",
+        "url": "https://open.spotify.com/album/5O47KmqEB2QQHBpoNUstCD"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 205466,
+      "name": "(Reach Up For The) Sunrise",
+      "url": "https://open.spotify.com/track/2eia98Mfphqj2RqIJYaFUV"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Notorious (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 356920,
+      "name": "Skin Trade - 2010 Remaster",
+      "url": "https://open.spotify.com/track/0sEP94eLdxXmK0XyuGeB8f"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Big Thing (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 264480,
+      "name": "Do You Believe in Shame? - 2010 Remaster",
+      "url": "https://open.spotify.com/track/4umuMi2giGbdbVbsVZ5ADf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Rio (Collector's Edition)",
+        "url": "https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 290746,
+      "name": "My Own Way - 2009 Remaster",
+      "url": "https://open.spotify.com/track/3rbIgWZMXLqOdqpY7XuzVz"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Astronaut",
+        "url": "https://open.spotify.com/album/5O47KmqEB2QQHBpoNUstCD"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 244413,
+      "name": "What Happens Tomorrow",
+      "url": "https://open.spotify.com/track/3qsVI5WHJNRvdS7XBXUEQj"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Duran Duran (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 242506,
+      "name": "Anyone Out There - 2010 Remaster",
+      "url": "https://open.spotify.com/track/51WQtx6CKwDZOHvUnU7R17"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Decade",
+        "url": "https://open.spotify.com/album/4P6rgSkSEXFGrpTk9NZUAj"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 315160,
+      "name": "Rio",
+      "url": "https://open.spotify.com/track/2SEM1OHX0POc27jbphZEpW"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Rio (Collector's Edition)",
+        "url": "https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 240520,
+      "name": "Hold Back the Rain - 2009 Remaster",
+      "url": "https://open.spotify.com/track/25fQaP5GWQXhqHeLkcdPzO"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Duran Duran (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 343933,
+      "name": "Friends of Mine - 2010 Remaster",
+      "url": "https://open.spotify.com/track/0Mqmt2ZTBRwcwKHDqFR6lw"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Medazzaland",
+        "url": "https://open.spotify.com/album/45nhj07rdso2hymy6daiJW"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 260133,
+      "name": "Out Of My Mind",
+      "url": "https://open.spotify.com/track/3tqzVARAmDQHVFBWgAI4jN"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Duran Duran",
+        "url": "https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 298293,
+      "name": "Love Voodoo",
+      "url": "https://open.spotify.com/track/3RI7hSJl6R0AJ1F2iYZqyB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Big Thing (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 268293,
+      "name": "All She Wants Is - Single Mix; 2010 Remaster",
+      "url": "https://open.spotify.com/track/32IulEFzo5otPbDLWTCvYh"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Duran Duran (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 247133,
+      "name": "Sound of Thunder - 2010 Remaster",
+      "url": "https://open.spotify.com/track/4tSaraTrAALgDPzdapeOcK"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Seven and the Ragged Tiger (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 324426,
+      "name": "The Seventh Stranger - 2010 Remaster",
+      "url": "https://open.spotify.com/track/5GAs1mmMCZKrGXxLuxOVUL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Thank You",
+        "url": "https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 230933,
+      "name": "Perfect Day",
+      "url": "https://open.spotify.com/track/0sRzDwpSHxPDhpB9yKlTaq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Duran Duran",
+        "url": "https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 295960,
+      "name": "Too Much Information",
+      "url": "https://open.spotify.com/track/3DMO3orHyVwheG0Adbg8Ox"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Notorious (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 283000,
+      "name": "American Science - 2010 Remaster",
+      "url": "https://open.spotify.com/track/2FSDvemGQBdZEJFlG4iSUg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Big Thing (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 232853,
+      "name": "I Don't Want Your Love - Shep Pettibone Mix; 2010 Remaster",
+      "url": "https://open.spotify.com/track/14EAufx3zDJvNi4jyrLlCQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "FUTURE PAST",
+        "url": "https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        },
+        {
+          "name": "Tove Lo",
+          "url": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK"
+        }
+      ],
+      "duration_ms": 307280,
+      "name": "GIVE IT ALL UP (feat. Tove Lo)",
+      "url": "https://open.spotify.com/track/413QqGPLAKATGfeFCpk1h5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Free to Love",
+        "url": "https://open.spotify.com/album/1acqDrYCwHn33jS4mXl6he"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        },
+        {
+          "name": "Nile Rodgers",
+          "url": "https://open.spotify.com/artist/3yDIp0kaq9EFKe07X1X2rz"
+        }
+      ],
+      "duration_ms": 185720,
+      "name": "Free to Love",
+      "url": "https://open.spotify.com/track/5qxVZ6IWFklcGwwq31j4oW"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Liberty",
+        "url": "https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 262266,
+      "name": "Violence of Summer (Love's Taking Over)",
+      "url": "https://open.spotify.com/track/7dH1uyeLjl0OHWjaJ1GC5k"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Thank You",
+        "url": "https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        },
+        {
+          "name": "Grandmaster Melle Mel",
+          "url": "https://open.spotify.com/artist/0AWhixY9hX7LEPyPMjh4O0"
+        },
+        {
+          "name": "Grandmaster Flash",
+          "url": "https://open.spotify.com/artist/1JfnADNz5yYEq3hrzlZHLk"
+        },
+        {
+          "name": "The Furious Five",
+          "url": "https://open.spotify.com/artist/77iR4WkkEWMrhAw8lFFL2v"
+        }
+      ],
+      "duration_ms": 331426,
+      "name": "White Lines (Don't Do It) [feat. Melle Mel & Grandmaster Flash & The Furious Five]",
+      "url": "https://open.spotify.com/track/6v3VwiYjFuSYe1pwXGkrOV"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "FUTURE PAST",
+        "url": "https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 245292,
+      "name": "ALL OF YOU",
+      "url": "https://open.spotify.com/track/6S4HtlwwMGeBHpMJf7EqXL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Paper Gods",
+        "url": "https://open.spotify.com/album/2Pvbc55bvFduWqHUUWR0oP"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 295906,
+      "name": "What Are the Chances?",
+      "url": "https://open.spotify.com/track/5DhND1K80SygVUxb8Pu4Jy"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "DANSE MACABRE",
+        "url": "https://open.spotify.com/album/0KisxbRkcWcpSLtjioptif"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 186724,
+      "name": "BLACK MOONLIGHT",
+      "url": "https://open.spotify.com/track/4NaR2d7KJd0q9l73nf33yS"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "DANSE MACABRE: DE LUXE",
+        "url": "https://open.spotify.com/album/0rddUhlCa9avclUuCD3GPA"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 230611,
+      "name": "EVIL WOMAN",
+      "url": "https://open.spotify.com/track/0o4Ae6GviyhijtaJzRGCQa"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Medazzaland",
+        "url": "https://open.spotify.com/album/45nhj07rdso2hymy6daiJW"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 319040,
+      "name": "Electric Barbarella",
+      "url": "https://open.spotify.com/track/3dPI9OO8tlRanZEd9OUORv"
+    }
+  ],
+  "unique_name": "This Is Duran Duran",
+  "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO08KRgY"
+}

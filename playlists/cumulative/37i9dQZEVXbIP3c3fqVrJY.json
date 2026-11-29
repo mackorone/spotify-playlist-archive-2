@@ -1816,7 +1816,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 193288,
       "name": "AMAMRAD",
       "url": "https://open.spotify.com/track/23gaprHz5HF1T4ImWwTxpF"
@@ -4856,7 +4856,7 @@
       ],
       "date_added": "2026-05-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 97717,
       "name": "BIG STEPPER",
       "url": "https://open.spotify.com/track/5NNSrriL5NYp5VTyynViST"
@@ -13772,7 +13772,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 158000,
       "name": "french tip nails",
       "url": "https://open.spotify.com/track/0Y3KRjSVxpIDz77eRsWbGi"
@@ -23124,7 +23124,7 @@
       ],
       "date_added": "2021-11-28",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-29",
+      "date_removed": null,
       "duration_ms": 117146,
       "name": "Let It Snow! Let It Snow! Let It Snow!",
       "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg"
@@ -35409,6 +35409,28 @@
     },
     {
       "album": {
+        "name": "V\u0161echny moje v\u00e1lky (P\u00edsni\u010dky ze stejnojmenn\u00e9 audioknihy)",
+        "url": "https://open.spotify.com/album/6d9ASzpBeHzbNhAoOGjwNa"
+      },
+      "artists": [
+        {
+          "name": "V\u00e1clav Neck\u00e1\u0159",
+          "url": "https://open.spotify.com/artist/2pexGBYCYZadfQvlrmvjGt"
+        },
+        {
+          "name": "Jan Neck\u00e1\u0159",
+          "url": "https://open.spotify.com/artist/5z3F9hYU4AcEhQXIi8tWgb"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 301693,
+      "name": "P\u016flno\u010dn\u00ed",
+      "url": "https://open.spotify.com/track/5mhHZtEzIp4LQ1ilBNgvBV"
+    },
+    {
+      "album": {
         "name": "Q&A",
         "url": "https://open.spotify.com/album/7BI1OJNRm5wWwk5WRftZtt"
       },
@@ -45274,7 +45296,7 @@
       ],
       "date_added": "2021-11-30",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-28",
+      "date_removed": null,
       "duration_ms": 229638,
       "name": "Underneath the Tree",
       "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
@@ -47118,7 +47140,7 @@
       ],
       "date_added": "2022-11-27",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-29",
+      "date_removed": null,
       "duration_ms": 221054,
       "name": "V\u00e1no\u010dn\u00ed (feat. Teri Blitzen)",
       "url": "https://open.spotify.com/track/2eDK36OyLEXUYP0DxlTLIE"
@@ -47198,7 +47220,7 @@
       ],
       "date_added": "2024-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 193548,
       "name": "V\u00edtej mezi n\u00e1ma (feat. STEIN27)",
       "url": "https://open.spotify.com/track/4oLJGn19J4OWAPC7fV5b5E"

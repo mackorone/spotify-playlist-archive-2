@@ -1,12 +1,12 @@
 {
   "description": "This is ATARASHII GAKKO!. The essential tracks, all in one playlist.",
-  "num_followers": 55569,
+  "num_followers": 55565,
   "original_name": "This Is ATARASHII GAKKO!",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awd2gAAAAAB9Odap/x+mcNPm6H4opJB9",
+  "snapshot_id": "awjIAAAAAAAzt03iSA6BZSx8as707xh4",
   "tracks": [
     {
       "added_at": null,
@@ -408,9 +408,9 @@
           "url": "https://open.spotify.com/artist/4OfU76YhPU04wlmbVFFgTJ"
         }
       ],
-      "duration_ms": 197206,
-      "name": "Dance Dance",
-      "url": "https://open.spotify.com/track/5tF5MyCNL0wnSQHVpmS6mT"
+      "duration_ms": 186516,
+      "name": "Waiting for Good Time",
+      "url": "https://open.spotify.com/track/24mnst2XQsRErPjhYekShL"
     },
     {
       "added_at": null,
@@ -476,9 +476,9 @@
           "url": "https://open.spotify.com/artist/4OfU76YhPU04wlmbVFFgTJ"
         }
       ],
-      "duration_ms": 186516,
-      "name": "Waiting for Good Time",
-      "url": "https://open.spotify.com/track/24mnst2XQsRErPjhYekShL"
+      "duration_ms": 197206,
+      "name": "Dance Dance",
+      "url": "https://open.spotify.com/track/5tF5MyCNL0wnSQHVpmS6mT"
     },
     {
       "added_at": null,
@@ -519,22 +519,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "ICHIJIKIKOKU",
-        "url": "https://open.spotify.com/album/6Ah0YGqpd7Dg6zB35ojUQz"
-      },
-      "artists": [
-        {
-          "name": "ATARASHII GAKKO!",
-          "url": "https://open.spotify.com/artist/4OfU76YhPU04wlmbVFFgTJ"
-        }
-      ],
-      "duration_ms": 256306,
-      "name": "OTOME NO BIGAKU",
-      "url": "https://open.spotify.com/track/2EFaT09Ufx9xOKxt6nc5Q8"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "SNACKTIME",
         "url": "https://open.spotify.com/album/6Vci9acXtnQmjXi2miyovb"
       },
@@ -547,6 +531,22 @@
       "duration_ms": 165354,
       "name": "CANDY",
       "url": "https://open.spotify.com/track/61TJ4Gr1Erkmai1Y5R9XUN"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "ICHIJIKIKOKU",
+        "url": "https://open.spotify.com/album/6Ah0YGqpd7Dg6zB35ojUQz"
+      },
+      "artists": [
+        {
+          "name": "ATARASHII GAKKO!",
+          "url": "https://open.spotify.com/artist/4OfU76YhPU04wlmbVFFgTJ"
+        }
+      ],
+      "duration_ms": 179066,
+      "name": "JANAINDAYO",
+      "url": "https://open.spotify.com/track/2VkHraJTHR6Uk29LTJ2DoQ"
     },
     {
       "added_at": null,
@@ -583,22 +583,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "ICHIJIKIKOKU",
-        "url": "https://open.spotify.com/album/6Ah0YGqpd7Dg6zB35ojUQz"
-      },
-      "artists": [
-        {
-          "name": "ATARASHII GAKKO!",
-          "url": "https://open.spotify.com/artist/4OfU76YhPU04wlmbVFFgTJ"
-        }
-      ],
-      "duration_ms": 179066,
-      "name": "JANAINDAYO",
-      "url": "https://open.spotify.com/track/2VkHraJTHR6Uk29LTJ2DoQ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "wakage ga itaru",
         "url": "https://open.spotify.com/album/7wN4b7hcoWOabX4PKu73pi"
       },
@@ -619,6 +603,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "ICHIJIKIKOKU",
+        "url": "https://open.spotify.com/album/6Ah0YGqpd7Dg6zB35ojUQz"
+      },
+      "artists": [
+        {
+          "name": "ATARASHII GAKKO!",
+          "url": "https://open.spotify.com/artist/4OfU76YhPU04wlmbVFFgTJ"
+        }
+      ],
+      "duration_ms": 256306,
+      "name": "OTOME NO BIGAKU",
+      "url": "https://open.spotify.com/track/2EFaT09Ufx9xOKxt6nc5Q8"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Quesera sera",
         "url": "https://open.spotify.com/album/43su6eToqJrox4wuAoaJJd"
       },
@@ -631,6 +631,22 @@
       "duration_ms": 213066,
       "name": "Quesera sera",
       "url": "https://open.spotify.com/track/3pyU7up8u5Fnx9RF3BFhOa"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "SNACKTIME",
+        "url": "https://open.spotify.com/album/6Vci9acXtnQmjXi2miyovb"
+      },
+      "artists": [
+        {
+          "name": "ATARASHII GAKKO!",
+          "url": "https://open.spotify.com/artist/4OfU76YhPU04wlmbVFFgTJ"
+        }
+      ],
+      "duration_ms": 173466,
+      "name": "Fantastico",
+      "url": "https://open.spotify.com/track/2yjVMbXE0IICkdxSeBXvfR"
     },
     {
       "added_at": null,
@@ -651,22 +667,6 @@
       "duration_ms": 159306,
       "name": "Drama (feat. MILLI)",
       "url": "https://open.spotify.com/track/0sh3PY1clLciTdqxe5ZZge"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "SNACKTIME",
-        "url": "https://open.spotify.com/album/6Vci9acXtnQmjXi2miyovb"
-      },
-      "artists": [
-        {
-          "name": "ATARASHII GAKKO!",
-          "url": "https://open.spotify.com/artist/4OfU76YhPU04wlmbVFFgTJ"
-        }
-      ],
-      "duration_ms": 173466,
-      "name": "Fantastico",
-      "url": "https://open.spotify.com/track/2yjVMbXE0IICkdxSeBXvfR"
     },
     {
       "added_at": null,

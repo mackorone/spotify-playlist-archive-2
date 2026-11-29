@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFItw315L6Cwi.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/3S9miHGqiEuJftY8aaaBvm">Paul \(of Waterboutus\)</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 49 likes - 146 songs - 5 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 50 likes - 146 songs - 5 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,8 +30,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFItw315L6Cwi.md) - [plain]
 | 20 | [Sterne nehmen](https://open.spotify.com/track/7krJEPoDd5WlEHSE6LqQWe) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Bossbaby Tape](https://open.spotify.com/album/5GWhPUtYOpjZo28JNQaFzq) | 3:23 |
 | 21 | [Knacks](https://open.spotify.com/track/3ybjum625F3vjuMJZzfQ5T) | [Gzuz](https://open.spotify.com/artist/5eioJDe26lOqkAMbuhzZYs) | [SCHERBENHAUS](https://open.spotify.com/album/6NmkkyoVSFlXVCHEoT8I7M) | 2:06 |
 | 22 | [GANGSIGNS RMX](https://open.spotify.com/track/4cN8tKCE7AvzuTbTmioUim) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [Lelosa](https://open.spotify.com/artist/0RHTQm9f0cO7uay999YTiW), [Yc](https://open.spotify.com/artist/2F0M1eZ2BZFNFPCq3eKCtA), [Yungpalo](https://open.spotify.com/artist/3TOydtHug7dBEddnhGvsJt), [Amo49](https://open.spotify.com/artist/4jttO6E7njGWy1AbSm714O) | [GANGSIGNS RMX](https://open.spotify.com/album/0DAxE9iMBE8hFO4USX7iIA) | 4:02 |
-| 23 | [Party in Billstedt](https://open.spotify.com/track/09MUcej3BQqz4AetYwT3wb) | [Jonas Schulze](https://open.spotify.com/artist/0HoBhjecAH5LB4DrllX0eL), [Flora 040](https://open.spotify.com/artist/7LU7B0LkKHDNijKHC8aczO) | [Party in Billstedt](https://open.spotify.com/album/2MiojjDyzx8gOcJWQ24tqS) | 2:44 |
-| 24 | [KOMM NÄHER](https://open.spotify.com/track/6AyMpyLG4LUHniExd4hRZc) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF), [RAF Camora](https://open.spotify.com/artist/0Dvx6p8JDyzeOPGmaCIH1L) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:18 |
+| 23 | [KOMM NÄHER](https://open.spotify.com/track/6AyMpyLG4LUHniExd4hRZc) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF), [RAF Camora](https://open.spotify.com/artist/0Dvx6p8JDyzeOPGmaCIH1L) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:18 |
+| 24 | [Party in Billstedt](https://open.spotify.com/track/09MUcej3BQqz4AetYwT3wb) | [Jonas Schulze](https://open.spotify.com/artist/0HoBhjecAH5LB4DrllX0eL), [Flora 040](https://open.spotify.com/artist/7LU7B0LkKHDNijKHC8aczO) | [Party in Billstedt](https://open.spotify.com/album/2MiojjDyzx8gOcJWQ24tqS) | 2:44 |
 | 25 | [Null Acht Fünfzehn](https://open.spotify.com/track/172Qv2y597NyTWgpbk7puc) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Bossbaby Tape](https://open.spotify.com/album/5GWhPUtYOpjZo28JNQaFzq) | 2:18 |
 | 26 | [5 Sterne GTA](https://open.spotify.com/track/6ephRAh9PtkgBTvAmTznkS) | [Gzuz](https://open.spotify.com/artist/5eioJDe26lOqkAMbuhzZYs) | [SCHERBENHAUS](https://open.spotify.com/album/6NmkkyoVSFlXVCHEoT8I7M) | 2:35 |
 | 27 | [Balla Balla](https://open.spotify.com/track/72xyrg5BsT0FDHucoQV8Eh) | [Gzuz](https://open.spotify.com/artist/5eioJDe26lOqkAMbuhzZYs) | [Balla Balla](https://open.spotify.com/album/1LbEQDKdxgRZrlHpHqghiG) | 2:25 |
@@ -85,11 +85,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFItw315L6Cwi.md) - [plain]
 | 75 | [Glock 17](https://open.spotify.com/track/0GtFRCbcK2PBoOMnB6jZS5) | [Gzuz](https://open.spotify.com/artist/5eioJDe26lOqkAMbuhzZYs) | [SCHERBENHAUS](https://open.spotify.com/album/6NmkkyoVSFlXVCHEoT8I7M) | 1:53 |
 | 76 | [Candyshop](https://open.spotify.com/track/36a8dZZagp2tNmUSfeFdoc) | [Gzuz](https://open.spotify.com/artist/5eioJDe26lOqkAMbuhzZYs) | [SCHERBENHAUS](https://open.spotify.com/album/6NmkkyoVSFlXVCHEoT8I7M) | 2:50 |
 | 77 | [Bentley](https://open.spotify.com/track/6eIR9IjpFJfbEM68UZl7hV) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [traence](https://open.spotify.com/album/3Oxkc0e9D6eTJUL4e1yiEE) | 3:00 |
-| 78 | [SIR](https://open.spotify.com/track/5WeQpEPnN3OrwYbiThat0k) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [DONT TRY THIS AT HOME](https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE) | 1:59 |
-| 79 | [Halleluja](https://open.spotify.com/track/4Fkx5o8Im6eS4IQ2P4scPb) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 3:17 |
+| 78 | [Halleluja](https://open.spotify.com/track/4Fkx5o8Im6eS4IQ2P4scPb) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 3:17 |
+| 79 | [SIR](https://open.spotify.com/track/5WeQpEPnN3OrwYbiThat0k) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [DONT TRY THIS AT HOME](https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE) | 1:59 |
 | 80 | [PREMIUM CHAYA](https://open.spotify.com/track/3JmFFDkQ91JCesqIKzYkDl) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:29 |
-| 81 | [Kronleuchter](https://open.spotify.com/track/3S1nKUgekSLhaqYrmtb9vc) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [traence](https://open.spotify.com/album/3Oxkc0e9D6eTJUL4e1yiEE) | 2:43 |
-| 82 | [GIRLS NIGHT](https://open.spotify.com/track/3XGyzbloYVg9rWO2anCbeE) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:37 |
+| 81 | [GIRLS NIGHT](https://open.spotify.com/track/3XGyzbloYVg9rWO2anCbeE) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:37 |
+| 82 | [Kronleuchter](https://open.spotify.com/track/3S1nKUgekSLhaqYrmtb9vc) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [traence](https://open.spotify.com/album/3Oxkc0e9D6eTJUL4e1yiEE) | 2:43 |
 | 83 | [Too Many](https://open.spotify.com/track/7lU5Ai0Zqrq9Kone1nfKVq) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [LUIS](https://open.spotify.com/artist/1GdFniPzxbAmIGIn89RwoI) | [Say Less \(Bonus\)](https://open.spotify.com/album/14S5zqF3K8R0XX15aKEXoV) | 2:48 |
 | 84 | [Hoch](https://open.spotify.com/track/46J1w8OPUxruyaNPGNvt81) | [Gianni Suave](https://open.spotify.com/artist/1krJvMu9OkhIxX5cMoZGLb), [Ramzey](https://open.spotify.com/artist/4LiSTXiV4QgUW5ZmJMaAm5), [Tom Hengst](https://open.spotify.com/artist/1KGwASmnB2xhGcJGt9epDc) | [Ich falle in Frieden \(Deluxe\)](https://open.spotify.com/album/4FqZDl238SgxOnB2JD30RI) | 2:46 |
 | 85 | [Oxygen](https://open.spotify.com/track/1ldGKrswcYHf1dVrIQEhqF) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 1:40 |
@@ -104,8 +104,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFItw315L6Cwi.md) - [plain]
 | 94 | [STOP](https://open.spotify.com/track/10wN7VGTQH6EyFTtc6Jquk) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [DONT TRY THIS AT HOME](https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE) | 2:05 |
 | 95 | [ECONOMY](https://open.spotify.com/track/744E5g7AfGI5BUEqqPwFuF) | [makko](https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt) | [IM GLASHAUS MIT SCHEINEN WERFEN](https://open.spotify.com/album/3dRCzJDuGz31Br2sHSnHAb) | 2:02 |
 | 96 | [Song 2](https://open.spotify.com/track/6xEa5BXEjrJrJoztiYNnCs) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 2:20 |
-| 97 | [Motte](https://open.spotify.com/track/2GMODpP7Gm5vI1upzdRnCz) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 3:17 |
-| 98 | [fast schon frei](https://open.spotify.com/track/6MYE0gOvIj9PjJHdsCgRBw) | [Trettmann](https://open.spotify.com/artist/6QzzeKV0VcnT2vJMYDPuL4), [Lolito](https://open.spotify.com/artist/76LT1zhDz5oUDEwc8RQmBm) | [fast schon frei](https://open.spotify.com/album/4PXceGxLxyso7XLQw2oB3h) | 3:29 |
+| 97 | [fast schon frei](https://open.spotify.com/track/6MYE0gOvIj9PjJHdsCgRBw) | [Trettmann](https://open.spotify.com/artist/6QzzeKV0VcnT2vJMYDPuL4), [Lolito](https://open.spotify.com/artist/76LT1zhDz5oUDEwc8RQmBm) | [fast schon frei](https://open.spotify.com/album/4PXceGxLxyso7XLQw2oB3h) | 3:29 |
+| 98 | [Motte](https://open.spotify.com/track/2GMODpP7Gm5vI1upzdRnCz) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 3:17 |
 | 99 | [WHY](https://open.spotify.com/track/72tfgwu0AurwnMyhpxOK4c) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:20 |
 | 100 | [GRILL ROYAL](https://open.spotify.com/track/7jJR5j9jZd8ELDph3B26gT) | [t\-low](https://open.spotify.com/artist/3tQzzidoPfVifoURnDfgmD) | [EVERYTHINGS PURPLE 3](https://open.spotify.com/album/5rtzdLY5wUHxFoNscDt3Ih) | 2:15 |
 | 101 | [FRONTPAGE](https://open.spotify.com/track/7fb3D6aVEIU6P5L6J8oUxQ) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [idolinjo](https://open.spotify.com/artist/7slJ8mgbVwvyPEzQMJ5qYO) | [DONT TRY THIS AT HOME](https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE) | 2:55 |
@@ -155,4 +155,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFItw315L6Cwi.md) - [plain]
 | 145 | [prelude german dream](https://open.spotify.com/track/01evqoqXak7CRQfusYyKff) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 0:28 |
 | 146 | [prelude girls night](https://open.spotify.com/track/5ee8yJCvuureS0rSQDJywm) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 0:14 |
 
-Snapshot ID: `Aci1RAAAAACw7HYTpYojUC9ePjmPynSk`
+Snapshot ID: `Aci6qAAAAADl9UfJwI/GaIV6A/6qRAjd`

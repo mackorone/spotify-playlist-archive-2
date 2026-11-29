@@ -492,7 +492,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 245538,
       "name": "Desire",
       "url": "https://open.spotify.com/track/6dpgiVoEttQGpKd763nr4i"
@@ -1360,6 +1360,28 @@
       "duration_ms": 188640,
       "name": "Higher",
       "url": "https://open.spotify.com/track/2Oz76ydPg8xW4oD4owK1qZ"
+    },
+    {
+      "album": {
+        "name": "Higher & Higher",
+        "url": "https://open.spotify.com/album/5hBwkAQQMt4DoeMr3BNeLf"
+      },
+      "artists": [
+        {
+          "name": "Nicky Romero",
+          "url": "https://open.spotify.com/artist/5ChF3i92IPZHduM7jN3dpg"
+        },
+        {
+          "name": "VIVID",
+          "url": "https://open.spotify.com/artist/3VcAPpkjFtd3Sj5fmqPQd1"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227368,
+      "name": "Higher & Higher",
+      "url": "https://open.spotify.com/track/5sgSB03amfBbeCWgmvI5xS"
     },
     {
       "album": {
@@ -3376,7 +3398,7 @@
       ],
       "date_added": "2024-01-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 211771,
       "name": "Tomorrow Comes",
       "url": "https://open.spotify.com/track/3grXANppXUHlF4KCHxPcST"
@@ -3704,7 +3726,7 @@
       ],
       "date_added": "2021-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 158958,
       "name": "Why Do I Call",
       "url": "https://open.spotify.com/track/7sRjDSJ5Vp3xC669buQVGi"

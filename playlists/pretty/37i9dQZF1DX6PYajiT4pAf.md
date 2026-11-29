@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6PYajiT4pAf.md) - [plain]
 
 > Anuel AA, Feid con Snoop Dogg, Ultraligera, Juseph, Kanye West, Camin, Samuraï y más novedades de la semana.
 
-[Spotify](https://open.spotify.com/user/spotify) - 419,998 likes - 80 songs - 4 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 420,011 likes - 80 songs - 4 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

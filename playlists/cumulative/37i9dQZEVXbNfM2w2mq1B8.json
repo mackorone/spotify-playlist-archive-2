@@ -3478,7 +3478,7 @@
       ],
       "date_added": "2026-05-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 223448,
       "name": "Bad Boys",
       "url": "https://open.spotify.com/track/5dbIBryEKXQzizXzb3MXnV"
@@ -17408,7 +17408,7 @@
       ],
       "date_added": "2026-09-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 191666,
       "name": "Huligan",
       "url": "https://open.spotify.com/track/7DmFY1omu3EuBPYA31Rz3a"
@@ -20170,7 +20170,7 @@
       ],
       "date_added": "2026-04-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 199053,
       "name": "Kasay",
       "url": "https://open.spotify.com/track/4d8taEOlMp4ckG2OqxOjuW"
@@ -25962,7 +25962,7 @@
       ],
       "date_added": "2026-05-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 216873,
       "name": "Mutsuna",
       "url": "https://open.spotify.com/track/1AZk3XywowE0xQvHOVU6NB"
@@ -26698,7 +26698,7 @@
       ],
       "date_added": "2026-04-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 246099,
       "name": "Ne se iztrivash",
       "url": "https://open.spotify.com/track/0eFXnAmevM77kRInrvf3G1"
@@ -27678,6 +27678,28 @@
       "duration_ms": 211692,
       "name": "NQMA KO DA STANE",
       "url": "https://open.spotify.com/track/7IDxMPA2kEhDP2wFcKOqBL"
+    },
+    {
+      "album": {
+        "name": "NSR",
+        "url": "https://open.spotify.com/album/6tVL1ZvGAwvP5cg2ult2zy"
+      },
+      "artists": [
+        {
+          "name": "Rizziatta",
+          "url": "https://open.spotify.com/artist/4GnyxayfC823P4cQ87aiud"
+        },
+        {
+          "name": "V:RGO",
+          "url": "https://open.spotify.com/artist/556XyBuO17TCo0Bviw5nCW"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178252,
+      "name": "NSR",
+      "url": "https://open.spotify.com/track/79phT9V80aSDHFMjovmZvt"
     },
     {
       "album": {
@@ -44424,7 +44446,7 @@
       ],
       "date_added": "2026-05-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 240265,
       "name": "Znam diagnozata",
       "url": "https://open.spotify.com/track/4OvUp1FOv2QvUPu9Atm1ne"
@@ -47888,7 +47910,7 @@
       ],
       "date_added": "2026-05-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 177931,
       "name": "\u041a\u0435\u0448, \u043a\u0435\u0448",
       "url": "https://open.spotify.com/track/2vuYIgU0KkIEAPGCPBPdh8"
@@ -49500,6 +49522,28 @@
       "duration_ms": 196000,
       "name": "\u041d\u0430\u0448\u0430\u0442\u0430",
       "url": "https://open.spotify.com/track/1sxBCEsROBfhqXZC3f3yNt"
+    },
+    {
+      "album": {
+        "name": "AMEN",
+        "url": "https://open.spotify.com/album/5EHYgkvWi5bg8X78YMKtZj"
+      },
+      "artists": [
+        {
+          "name": "Icegergert",
+          "url": "https://open.spotify.com/artist/4z3TiM4dsnvWDRcnqf3l0r"
+        },
+        {
+          "name": "A-THIS 52",
+          "url": "https://open.spotify.com/artist/0UHqSfz7HUzhSAi1aq1euQ"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164571,
+      "name": "\u041d\u0435 \u0432\u0438\u043d\u043e\u0432\u0435\u043d",
+      "url": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG"
     },
     {
       "album": {
@@ -53274,7 +53318,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 171428,
       "name": "\u0429\u0435 \u043e\u0442\u043a\u0430\u0447\u0430",
       "url": "https://open.spotify.com/track/1EuOuNdDk5VZs9bh4Z49p7"

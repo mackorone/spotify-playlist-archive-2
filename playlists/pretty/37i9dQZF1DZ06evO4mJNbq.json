@@ -1,12 +1,12 @@
 {
   "description": "This is Zolita. The essential tracks, all in one playlist.",
-  "num_followers": 3318,
+  "num_followers": 3320,
   "original_name": "This Is Zolita",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awd2gAAAAABMo8IrdJGC0JPjFdi4+LGz",
+  "snapshot_id": "awjIAAAAAADp9WNV5FK3UDqzNL889Wfe",
   "tracks": [
     {
       "added_at": null,
@@ -347,22 +347,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Evil Angel",
-        "url": "https://open.spotify.com/album/6I71YS1YRE68mrNEM2Z7lO"
-      },
-      "artists": [
-        {
-          "name": "Zolita",
-          "url": "https://open.spotify.com/artist/7nnTzZ5tZrPx14iDnmjksU"
-        }
-      ],
-      "duration_ms": 169871,
-      "name": "Bedspell",
-      "url": "https://open.spotify.com/track/0486NoRItdcZ1k42ErhWHG"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "U Remind Me",
         "url": "https://open.spotify.com/album/32PpjwWVpWcy3n2syzkBnI"
       },
@@ -375,6 +359,22 @@
       "duration_ms": 177383,
       "name": "U Remind Me",
       "url": "https://open.spotify.com/track/5AC5BslKdVrjBRC6YwnCKX"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Evil Angel",
+        "url": "https://open.spotify.com/album/6I71YS1YRE68mrNEM2Z7lO"
+      },
+      "artists": [
+        {
+          "name": "Zolita",
+          "url": "https://open.spotify.com/artist/7nnTzZ5tZrPx14iDnmjksU"
+        }
+      ],
+      "duration_ms": 169871,
+      "name": "Bedspell",
+      "url": "https://open.spotify.com/track/0486NoRItdcZ1k42ErhWHG"
     },
     {
       "added_at": null,
@@ -587,22 +587,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Evil Angel",
-        "url": "https://open.spotify.com/album/6I71YS1YRE68mrNEM2Z7lO"
-      },
-      "artists": [
-        {
-          "name": "Zolita",
-          "url": "https://open.spotify.com/artist/7nnTzZ5tZrPx14iDnmjksU"
-        }
-      ],
-      "duration_ms": 150233,
-      "name": "Drag Me to Hell",
-      "url": "https://open.spotify.com/track/79HDP4qmwaVq0mdajHOwhk"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Grave",
         "url": "https://open.spotify.com/album/1qzE9q5WIok3jj1LOiMtuQ"
       },
@@ -615,6 +599,22 @@
       "duration_ms": 152226,
       "name": "Grave",
       "url": "https://open.spotify.com/track/5XZj0TXYvV7c34lP69peNI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Evil Angel",
+        "url": "https://open.spotify.com/album/6I71YS1YRE68mrNEM2Z7lO"
+      },
+      "artists": [
+        {
+          "name": "Zolita",
+          "url": "https://open.spotify.com/artist/7nnTzZ5tZrPx14iDnmjksU"
+        }
+      ],
+      "duration_ms": 150233,
+      "name": "Drag Me to Hell",
+      "url": "https://open.spotify.com/track/79HDP4qmwaVq0mdajHOwhk"
     },
     {
       "added_at": null,
@@ -651,22 +651,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Evil Angel",
-        "url": "https://open.spotify.com/album/6I71YS1YRE68mrNEM2Z7lO"
-      },
-      "artists": [
-        {
-          "name": "Zolita",
-          "url": "https://open.spotify.com/artist/7nnTzZ5tZrPx14iDnmjksU"
-        }
-      ],
-      "duration_ms": 215002,
-      "name": "Truth Tea",
-      "url": "https://open.spotify.com/track/5bognKHojz6lQ7EzangIpr"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Evil Angel (Deluxe Edition)",
         "url": "https://open.spotify.com/album/0n2eTEITSu0EwdkpjtNFBr"
       },
@@ -679,6 +663,22 @@
       "duration_ms": 178793,
       "name": "Mad",
       "url": "https://open.spotify.com/track/4mm4gtJhqVxJPxNGDhNmrp"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Evil Angel",
+        "url": "https://open.spotify.com/album/6I71YS1YRE68mrNEM2Z7lO"
+      },
+      "artists": [
+        {
+          "name": "Zolita",
+          "url": "https://open.spotify.com/artist/7nnTzZ5tZrPx14iDnmjksU"
+        }
+      ],
+      "duration_ms": 215002,
+      "name": "Truth Tea",
+      "url": "https://open.spotify.com/track/5bognKHojz6lQ7EzangIpr"
     },
     {
       "added_at": null,

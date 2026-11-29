@@ -2,7 +2,7 @@
 
 ### [Renee Cassar Radio](https://open.spotify.com/playlist/37i9dQZF1E4BblKgmiu0DK)
 
-> With STACY, Die Mannequin, Eileen Noise and more
+> With Kaelis Virel, Eileen Noise, STACY and more
 
 839 songs - 1 day 21 hr 37 min
 

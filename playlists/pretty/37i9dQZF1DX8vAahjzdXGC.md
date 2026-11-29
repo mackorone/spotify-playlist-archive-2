@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 
 > Rilisan baru pekan ini dari eńau,  The Lantis, HYUKOH, 落日飛車 Sunset Rollercoaster, dan masih banyak lagi dari dalam dan mancanegara.
 
-[Spotify](https://open.spotify.com/user/spotify) - 255,059 likes - 108 songs - 6 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 255,057 likes - 108 songs - 6 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

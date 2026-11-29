@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/7wCNxGSjlhWAooeoqthbpT.md) - [plain]
 
 > Vibe out with Epic Records cover: Molly Santana
 
-[Epic Records](https://open.spotify.com/user/epicrecords) - 7,698 likes - 49 songs - 2 hr 31 min
+[Epic Records](https://open.spotify.com/user/epicrecords) - 7,693 likes - 53 songs - 2 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -57,5 +57,9 @@ pretty - [cumulative](/playlists/cumulative/7wCNxGSjlhWAooeoqthbpT.md) - [plain]
 | 47 | [Arm Candy](https://open.spotify.com/track/608GtKp5XtFQOwmxv3pYHx) | [H3RIZON](https://open.spotify.com/artist/3ZaZApU5I9vSUHzOoUlp0D) | [Arm Candy](https://open.spotify.com/album/1Az6vDbU2UIdD7FGgIwIm0) | 2:37 |
 | 48 | [prove it](https://open.spotify.com/track/5wttBUDyaHAR5q9fYnN3YF) | [21 Savage](https://open.spotify.com/artist/1URnnhqYAYcrqrcwql10ft), [Summer Walker](https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS) | [american dream](https://open.spotify.com/album/2RRYaYHY7fIIdvFlvgb5vq) | 3:27 |
 | 49 | [Izinja 2.0](https://open.spotify.com/track/4a99Ybp0KRu3gQ9pd2tHEV) | [Maglera Doe Boy](https://open.spotify.com/artist/1UXX0jyiEJK15VdkmzYD9L), [25K](https://open.spotify.com/artist/2mIr9ReJuFyuWJvSQ2nWM9), [Sir Trill](https://open.spotify.com/artist/4QkKUb73NVonTlAZaShsuY) | [Izinja 2.0](https://open.spotify.com/album/3rb3Q7oDsohJe4dyomT5Ck) | 4:31 |
+| 50 | [Toy](https://open.spotify.com/track/7iboYwZFdr22Li27LxjLUa) | [AG Club](https://open.spotify.com/artist/22KyrgRdE2K6aB5wtZls3c), [Jody Fontaine](https://open.spotify.com/artist/0Os9vXfT92P7eqdqDii0f0) | [Thank You, Goodnight.](https://open.spotify.com/album/65SR7RwcPaeWnpFXDfaJxw) | 3:02 |
+| 51 | [Frosty The Snowman](https://open.spotify.com/track/0V7NWQrcCJ0L8xJe4eagj3) | [Meghan Trainor](https://open.spotify.com/artist/6JL8zeS1NmiOftqZTRgdTz) | [Epic Presents: Holiday Radio](https://open.spotify.com/album/03OvaEcbxKneHjyFbYc54k) | 2:59 |
+| 52 | [Buy What U Want](https://open.spotify.com/track/2DEIPMzcyKZ45YYYPZl4WC) | [Black Fortune](https://open.spotify.com/artist/5kEIoxHSPy9qHJqgR2Ng5Z), [BIA](https://open.spotify.com/artist/6veh5zbFpm31XsPdjBgPER) | [Buy What U Want](https://open.spotify.com/album/0vUKTBr1GMhIk96Ndhml1h) | 3:47 |
+| 53 | [OUT THE MUD](https://open.spotify.com/track/7kqOokXEFJ6DpdQVo4GGGN) | [Jamie Ray](https://open.spotify.com/artist/08sIoHx2vZUsqaWtoVHHo2) | [COUNTRY TRAP \(Deluxe\)](https://open.spotify.com/album/4D7i0c1SBoA57fyLmLhm8z) | 2:27 |
 
-Snapshot ID: `AAAKGoMwefHzxpmtQ+A3LFmV5ijKGU0x`
+Snapshot ID: `AAAKHglVDgNTG1drZXbEsYpOF8o2N7TP`

@@ -4,7 +4,7 @@
 
 > This is Kris Kristofferson\. The essential tracks, all in one playlist.
 
-91 songs - 5 hr 18 min
+92 songs - 5 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -98,6 +98,7 @@
 | [When I Loved Her](https://open.spotify.com/track/7BgZt5aRKMlKB3BnFdxvf7) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [The Silver Tongued Devil and I](https://open.spotify.com/album/4wj7dvOFqAEIiFS1WbpQdw) | 3:04 | 2025-08-19 | 2026-08-28 |
 | [Who's to Bless and Who's to Blame](https://open.spotify.com/track/3iHeBDBH9aObEBPZWL7HFN) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [The Austin Sessions](https://open.spotify.com/album/32A8UJ6MXprzzhpLA9J2hA) | 3:29 | 2025-06-05 |  |
 | [Why Me](https://open.spotify.com/track/25OnNQJNBJgGDxmi4AUN6F) | [Josh Turner](https://open.spotify.com/artist/7vCtweS8UVAXTyau2j0rDT), [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Country State Of Mind](https://open.spotify.com/album/7aM9Q3hl6uxC4xGuDdVyBY) | 3:00 | 2024-09-30 |  |
-| [Why Me](https://open.spotify.com/track/6uMKkOEkPJRumFvAzo5nr9) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Jesus Was a Capricorn](https://open.spotify.com/album/2Ki8vQ8HlryxQ9DhgXzaNs) | 3:26 | 2024-09-30 |  |
+| [Why Me](https://open.spotify.com/track/4X2ekXwI0hZjk22LAm5ePv) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Jesus Was a Capricorn](https://open.spotify.com/album/2hGiNG4Zr1JH5rGKdgc8hd) | 3:26 | 2026-11-29 |  |
+| [Why Me](https://open.spotify.com/track/6uMKkOEkPJRumFvAzo5nr9) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Jesus Was a Capricorn](https://open.spotify.com/album/2Ki8vQ8HlryxQ9DhgXzaNs) | 3:26 | 2024-09-30 | 2026-11-29 |
 
 \*This playlist was first scraped on 2024-09-30. Prior content cannot be recovered.

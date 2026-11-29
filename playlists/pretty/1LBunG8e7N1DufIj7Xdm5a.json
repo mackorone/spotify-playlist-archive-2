@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAALLBgB+eetP2paDLZkuQJ0P0rzkQ+m",
+  "snapshot_id": "AAALLi52B9EX04TL8/7FqO8E3krsYPWG",
   "tracks": [
     {
       "added_at": "2026-10-18 07:35:50",
@@ -91287,6 +91287,38 @@
       "duration_ms": 180893,
       "name": "Lyla",
       "url": "https://open.spotify.com/track/6R1kX4N29DqQyCBP4UVfmx"
+    },
+    {
+      "added_at": "2026-11-28 13:33:43",
+      "album": {
+        "name": "Mi Jes\u00fas",
+        "url": "https://open.spotify.com/album/3d7UGCXFXt0loCvDD7xJpQ"
+      },
+      "artists": [
+        {
+          "name": "A su voz creadora",
+          "url": "https://open.spotify.com/artist/1hN5zcgDGT6IVPoskkglvl"
+        }
+      ],
+      "duration_ms": 234374,
+      "name": "Mi Jes\u00fas",
+      "url": "https://open.spotify.com/track/0Q2glkew4IMI508yNX6Hyk"
+    },
+    {
+      "added_at": "2026-11-28 23:03:34",
+      "album": {
+        "name": "Wine Sound",
+        "url": "https://open.spotify.com/album/0D2iL8L6DCSRmFdAAq4L8M"
+      },
+      "artists": [
+        {
+          "name": "WINE SOUND",
+          "url": "https://open.spotify.com/artist/1BA0Y1sowD4bze4nVOhlVk"
+        }
+      ],
+      "duration_ms": 165579,
+      "name": "Wine Sound",
+      "url": "https://open.spotify.com/track/3yoAVng4IzQXjo8ZRuxm6t"
     }
   ],
   "unique_name": "playlist spotify free",

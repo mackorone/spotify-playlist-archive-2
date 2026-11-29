@@ -1,6 +1,6 @@
 {
   "description": "r\u00f8lp og s\u00e5nt",
-  "num_followers": 118436,
+  "num_followers": 118441,
   "original_name": "Livet p\u00e5 B\u00f8gda!",
   "owner": {
     "name": "Spotify",
@@ -507,6 +507,26 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
+        "name": "Cowboyhatten",
+        "url": "https://open.spotify.com/album/73IJih4EONlwyZpKRHqGuS"
+      },
+      "artists": [
+        {
+          "name": "ZadeKing",
+          "url": "https://open.spotify.com/artist/1HFOFTPBhTc2hxFWJw1yzw"
+        },
+        {
+          "name": "Carina Dahl",
+          "url": "https://open.spotify.com/artist/3nuhBdXXO0mnjugdrDxkmt"
+        }
+      ],
+      "duration_ms": 171667,
+      "name": "Cowboyhatten",
+      "url": "https://open.spotify.com/track/3t6vxZjhkjadUP9G1vfEl9"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
         "name": "Elektrisk",
         "url": "https://open.spotify.com/album/40IR6P8ox7OUd6MK1uciEE"
       },
@@ -527,26 +547,6 @@
       "duration_ms": 143541,
       "name": "Elektrisk",
       "url": "https://open.spotify.com/track/0mQOTQHZ64Xojgf7ypkrKh"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
-        "name": "Cowboyhatten",
-        "url": "https://open.spotify.com/album/73IJih4EONlwyZpKRHqGuS"
-      },
-      "artists": [
-        {
-          "name": "ZadeKing",
-          "url": "https://open.spotify.com/artist/1HFOFTPBhTc2hxFWJw1yzw"
-        },
-        {
-          "name": "Carina Dahl",
-          "url": "https://open.spotify.com/artist/3nuhBdXXO0mnjugdrDxkmt"
-        }
-      ],
-      "duration_ms": 171667,
-      "name": "Cowboyhatten",
-      "url": "https://open.spotify.com/track/3t6vxZjhkjadUP9G1vfEl9"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -611,6 +611,22 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
+        "name": "S\u00e5nn So Det Va F\u00f8r",
+        "url": "https://open.spotify.com/album/2rFaiP1auuPxt7AdDRwnDm"
+      },
+      "artists": [
+        {
+          "name": "Vassendgutane",
+          "url": "https://open.spotify.com/artist/5sSnMyOXFRHWNFcC2LgdT2"
+        }
+      ],
+      "duration_ms": 278457,
+      "name": "S\u00e5nn So Det Va F\u00f8r",
+      "url": "https://open.spotify.com/track/4s6yGnZ8L7PqTsKftYgADQ"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
         "name": "Naboen",
         "url": "https://open.spotify.com/album/0V83AYZQaHZLyc8Ej57Den"
       },
@@ -627,22 +643,6 @@
       "duration_ms": 142295,
       "name": "Naboen",
       "url": "https://open.spotify.com/track/43Fe7HmRD4htXBxcRfBMzS"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
-        "name": "S\u00e5nn So Det Va F\u00f8r",
-        "url": "https://open.spotify.com/album/2rFaiP1auuPxt7AdDRwnDm"
-      },
-      "artists": [
-        {
-          "name": "Vassendgutane",
-          "url": "https://open.spotify.com/artist/5sSnMyOXFRHWNFcC2LgdT2"
-        }
-      ],
-      "duration_ms": 278457,
-      "name": "S\u00e5nn So Det Va F\u00f8r",
-      "url": "https://open.spotify.com/track/4s6yGnZ8L7PqTsKftYgADQ"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -771,6 +771,22 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
+        "name": "La Dunken G\u00e5",
+        "url": "https://open.spotify.com/album/07FbVZ878A4lQ1Ofg5Z2bb"
+      },
+      "artists": [
+        {
+          "name": "BEIST",
+          "url": "https://open.spotify.com/artist/10OhWVHbW5GVS77R9qkWWC"
+        }
+      ],
+      "duration_ms": 160336,
+      "name": "La Dunken G\u00e5",
+      "url": "https://open.spotify.com/track/03kcRexSoDn2YIrA28doRk"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
         "name": "Drekke d\u00e6 fin",
         "url": "https://open.spotify.com/album/3CvhPwAh3IRBT5P4JfARYc"
       },
@@ -863,22 +879,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "La Dunken G\u00e5",
-        "url": "https://open.spotify.com/album/07FbVZ878A4lQ1Ofg5Z2bb"
-      },
-      "artists": [
-        {
-          "name": "BEIST",
-          "url": "https://open.spotify.com/artist/10OhWVHbW5GVS77R9qkWWC"
-        }
-      ],
-      "duration_ms": 160336,
-      "name": "La Dunken G\u00e5",
-      "url": "https://open.spotify.com/track/03kcRexSoDn2YIrA28doRk"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "F\u00f8r du g\u00e5r",
         "url": "https://open.spotify.com/album/3ESeJbRLVfkCkQRCHo2Za2"
       },
@@ -923,22 +923,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Gamlehjem",
-        "url": "https://open.spotify.com/album/7bwo9g7xMxlVYYxZIsNBCU"
-      },
-      "artists": [
-        {
-          "name": "Halva Priset",
-          "url": "https://open.spotify.com/artist/05XcYmdt6oIP0URKWYnyWk"
-        }
-      ],
-      "duration_ms": 181648,
-      "name": "Gamlehjem",
-      "url": "https://open.spotify.com/track/2GY30sRduLyBQQHkTDDpK9"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "Dans med meg",
         "url": "https://open.spotify.com/album/7muCKlH36eZGABYNxTy3vl"
       },
@@ -951,6 +935,22 @@
       "duration_ms": 140787,
       "name": "Dans med meg",
       "url": "https://open.spotify.com/track/2g7232WSHdTpsh3br3ueXt"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "Gamlehjem",
+        "url": "https://open.spotify.com/album/7bwo9g7xMxlVYYxZIsNBCU"
+      },
+      "artists": [
+        {
+          "name": "Halva Priset",
+          "url": "https://open.spotify.com/artist/05XcYmdt6oIP0URKWYnyWk"
+        }
+      ],
+      "duration_ms": 181648,
+      "name": "Gamlehjem",
+      "url": "https://open.spotify.com/track/2GY30sRduLyBQQHkTDDpK9"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1011,22 +1011,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Besseggen",
-        "url": "https://open.spotify.com/album/3hXvPMpfoGRSTb9DSoYQhw"
-      },
-      "artists": [
-        {
-          "name": "Halva Priset",
-          "url": "https://open.spotify.com/artist/05XcYmdt6oIP0URKWYnyWk"
-        }
-      ],
-      "duration_ms": 165612,
-      "name": "Besseggen",
-      "url": "https://open.spotify.com/track/3evPFHyagVIQqNDKi6jkp8"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "Varmt",
         "url": "https://open.spotify.com/album/48N7GYYLw9yU3PwdJeMVUW"
       },
@@ -1039,6 +1023,22 @@
       "duration_ms": 127950,
       "name": "Varmt",
       "url": "https://open.spotify.com/track/2inXtsjX3V451FOIYUL6UQ"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "Besseggen",
+        "url": "https://open.spotify.com/album/3hXvPMpfoGRSTb9DSoYQhw"
+      },
+      "artists": [
+        {
+          "name": "Halva Priset",
+          "url": "https://open.spotify.com/artist/05XcYmdt6oIP0URKWYnyWk"
+        }
+      ],
+      "duration_ms": 165612,
+      "name": "Besseggen",
+      "url": "https://open.spotify.com/track/3evPFHyagVIQqNDKi6jkp8"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1111,6 +1111,22 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
+        "name": "Pakk m\u00e6 opp",
+        "url": "https://open.spotify.com/album/2HhpzupuKkeUbaLo5XhqGr"
+      },
+      "artists": [
+        {
+          "name": "Ingrid V\u00e5rvik",
+          "url": "https://open.spotify.com/artist/0EZzUcdUUvHZbw77Cmy5uU"
+        }
+      ],
+      "duration_ms": 164285,
+      "name": "Pakk m\u00e6 opp",
+      "url": "https://open.spotify.com/track/1ePTWidqjlndes66DLurmn"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
         "name": "St\u00f8gg melodi",
         "url": "https://open.spotify.com/album/2B4VbCa7gsJS2bg2wUkYIC"
       },
@@ -1123,46 +1139,6 @@
       "duration_ms": 141750,
       "name": "St\u00f8gg melodi",
       "url": "https://open.spotify.com/track/1C7SZAlPxN0E3fh90JYqgS"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
-        "name": "Eg held handa di (med Kristian Kristensen) (feat. Kristian Kristensen)",
-        "url": "https://open.spotify.com/album/4UgORfoMflr43nCBL2cOTf"
-      },
-      "artists": [
-        {
-          "name": "Ingebj\u00f8rg Bratland",
-          "url": "https://open.spotify.com/artist/2tmt0z174LRgAeAi9MHA9C"
-        },
-        {
-          "name": "Kristian Kristensen",
-          "url": "https://open.spotify.com/artist/75ZTlOo6olxm9thcXVh6Ta"
-        }
-      ],
-      "duration_ms": 233520,
-      "name": "Eg held handa di (med Kristian Kristensen) (feat. Kristian Kristensen)",
-      "url": "https://open.spotify.com/track/2IpyJbkGIdIvy8dzj7JTyX"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
-        "name": "CAT 374",
-        "url": "https://open.spotify.com/album/1ATJPu9U3mxwZ180vKpdWs"
-      },
-      "artists": [
-        {
-          "name": "Crashville",
-          "url": "https://open.spotify.com/artist/3OzXAMfPfwenAot8z2NPpL"
-        },
-        {
-          "name": "JONE",
-          "url": "https://open.spotify.com/artist/6w3Rnp6LwJ0BdWgHBiMlqN"
-        }
-      ],
-      "duration_ms": 176117,
-      "name": "CAT 374",
-      "url": "https://open.spotify.com/track/1x1VCdqlxuR0SVWdYYXPlC"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1203,18 +1179,42 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Pakk m\u00e6 opp",
-        "url": "https://open.spotify.com/album/2HhpzupuKkeUbaLo5XhqGr"
+        "name": "Eg held handa di (med Kristian Kristensen) (feat. Kristian Kristensen)",
+        "url": "https://open.spotify.com/album/4UgORfoMflr43nCBL2cOTf"
       },
       "artists": [
         {
-          "name": "Ingrid V\u00e5rvik",
-          "url": "https://open.spotify.com/artist/0EZzUcdUUvHZbw77Cmy5uU"
+          "name": "Ingebj\u00f8rg Bratland",
+          "url": "https://open.spotify.com/artist/2tmt0z174LRgAeAi9MHA9C"
+        },
+        {
+          "name": "Kristian Kristensen",
+          "url": "https://open.spotify.com/artist/75ZTlOo6olxm9thcXVh6Ta"
         }
       ],
-      "duration_ms": 164285,
-      "name": "Pakk m\u00e6 opp",
-      "url": "https://open.spotify.com/track/1ePTWidqjlndes66DLurmn"
+      "duration_ms": 233520,
+      "name": "Eg held handa di (med Kristian Kristensen) (feat. Kristian Kristensen)",
+      "url": "https://open.spotify.com/track/2IpyJbkGIdIvy8dzj7JTyX"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "CAT 374",
+        "url": "https://open.spotify.com/album/1ATJPu9U3mxwZ180vKpdWs"
+      },
+      "artists": [
+        {
+          "name": "Crashville",
+          "url": "https://open.spotify.com/artist/3OzXAMfPfwenAot8z2NPpL"
+        },
+        {
+          "name": "JONE",
+          "url": "https://open.spotify.com/artist/6w3Rnp6LwJ0BdWgHBiMlqN"
+        }
+      ],
+      "duration_ms": 176117,
+      "name": "CAT 374",
+      "url": "https://open.spotify.com/track/1x1VCdqlxuR0SVWdYYXPlC"
     },
     {
       "added_at": "2026-11-26 23:01:38",

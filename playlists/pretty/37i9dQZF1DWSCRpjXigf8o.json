@@ -1,6 +1,6 @@
 {
   "description": "\u723d\u3084\u304b\u306a1\u65e5\u3092\u3001\u30b9\u30ed\u30fc\u301c\u30df\u30c3\u30c9\u30c6\u30f3\u30dd\u306a\u97f3\u697d\u3068\u5171\u306b\u5fc3\u5730\u3088\u304f\u30b9\u30bf\u30fc\u30c8\u3057\u307e\u305b\u3093\u304b\uff1f\uff1f",
-  "num_followers": 88590,
+  "num_followers": 88587,
   "original_name": "Mid Tempo Magic",
   "owner": {
     "name": "Spotify",
@@ -201,22 +201,6 @@
       "url": "https://open.spotify.com/track/5Rxt8qv4DGDbypKLHSDI5i"
     },
     {
-      "added_at": "2026-07-16 15:00:53",
-      "album": {
-        "name": "satellite",
-        "url": "https://open.spotify.com/album/3AWFn6RSIc9wS8CAcfgVIX"
-      },
-      "artists": [
-        {
-          "name": "grentperez",
-          "url": "https://open.spotify.com/artist/73BLwSX6gsNeVzS7DgI4xe"
-        }
-      ],
-      "duration_ms": 193838,
-      "name": "satellite",
-      "url": "https://open.spotify.com/track/3aGgVGFttTUFYEYwAXZae3"
-    },
-    {
       "added_at": "2026-02-19 15:16:11",
       "album": {
         "name": "special",
@@ -231,6 +215,22 @@
       "duration_ms": 138861,
       "name": "special",
       "url": "https://open.spotify.com/track/06pGjykKy9y55C5o9Unk0p"
+    },
+    {
+      "added_at": "2026-07-16 15:00:53",
+      "album": {
+        "name": "satellite",
+        "url": "https://open.spotify.com/album/3AWFn6RSIc9wS8CAcfgVIX"
+      },
+      "artists": [
+        {
+          "name": "grentperez",
+          "url": "https://open.spotify.com/artist/73BLwSX6gsNeVzS7DgI4xe"
+        }
+      ],
+      "duration_ms": 193838,
+      "name": "satellite",
+      "url": "https://open.spotify.com/track/3aGgVGFttTUFYEYwAXZae3"
     },
     {
       "added_at": "2026-02-19 15:16:11",
@@ -673,22 +673,6 @@
       "url": "https://open.spotify.com/track/1VlehMw5J8ySV6UkkuOiT2"
     },
     {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "I Want It Easy",
-        "url": "https://open.spotify.com/album/3fZyKX3UiJOy6QtIPw0bnG"
-      },
-      "artists": [
-        {
-          "name": "Lia Pappas-Kemps",
-          "url": "https://open.spotify.com/artist/7N15xabCPo5XjsUSTnGVes"
-        }
-      ],
-      "duration_ms": 241159,
-      "name": "I Want It Easy",
-      "url": "https://open.spotify.com/track/5YJc3C3VJx8MpfKDfl9CTv"
-    },
-    {
       "added_at": "2026-02-19 15:16:11",
       "album": {
         "name": "Bluebird",
@@ -703,22 +687,6 @@
       "duration_ms": 179871,
       "name": "Bluebird",
       "url": "https://open.spotify.com/track/7JC9LqrsGddVUm1s1kkVtM"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "Therapist's Daughter",
-        "url": "https://open.spotify.com/album/3bcNya70WdDCtpcBK2V0Fl"
-      },
-      "artists": [
-        {
-          "name": "Sarah Julia",
-          "url": "https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ"
-        }
-      ],
-      "duration_ms": 173593,
-      "name": "Therapist's Daughter",
-      "url": "https://open.spotify.com/track/4Wa4o786mF0RLlLoO2Sz4R"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -739,18 +707,34 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Half Time",
-        "url": "https://open.spotify.com/album/0MX9JO9giB5l6KpbJilx5o"
+        "name": "I Want It Easy",
+        "url": "https://open.spotify.com/album/3fZyKX3UiJOy6QtIPw0bnG"
       },
       "artists": [
         {
-          "name": "Armlock",
-          "url": "https://open.spotify.com/artist/7BoU3VkauvnYvttpymQ7pG"
+          "name": "Lia Pappas-Kemps",
+          "url": "https://open.spotify.com/artist/7N15xabCPo5XjsUSTnGVes"
         }
       ],
-      "duration_ms": 221109,
-      "name": "Half Time",
-      "url": "https://open.spotify.com/track/7vnDJaomEwLJljbe3e13Zq"
+      "duration_ms": 241159,
+      "name": "I Want It Easy",
+      "url": "https://open.spotify.com/track/5YJc3C3VJx8MpfKDfl9CTv"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Therapist's Daughter",
+        "url": "https://open.spotify.com/album/3bcNya70WdDCtpcBK2V0Fl"
+      },
+      "artists": [
+        {
+          "name": "Sarah Julia",
+          "url": "https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ"
+        }
+      ],
+      "duration_ms": 173593,
+      "name": "Therapist's Daughter",
+      "url": "https://open.spotify.com/track/4Wa4o786mF0RLlLoO2Sz4R"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -775,6 +759,22 @@
       "duration_ms": 305645,
       "name": "Our Hearts",
       "url": "https://open.spotify.com/track/7vadoBSiebODoRU8iUQgvi"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Half Time",
+        "url": "https://open.spotify.com/album/0MX9JO9giB5l6KpbJilx5o"
+      },
+      "artists": [
+        {
+          "name": "Armlock",
+          "url": "https://open.spotify.com/artist/7BoU3VkauvnYvttpymQ7pG"
+        }
+      ],
+      "duration_ms": 221109,
+      "name": "Half Time",
+      "url": "https://open.spotify.com/track/7vnDJaomEwLJljbe3e13Zq"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -811,22 +811,6 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Burgers42",
-        "url": "https://open.spotify.com/album/77XylCmFSpEZ7bI0Hm0fsi"
-      },
-      "artists": [
-        {
-          "name": "NEW LORE",
-          "url": "https://open.spotify.com/artist/6qJpZtfyp8a3D2bXq1eQ5E"
-        }
-      ],
-      "duration_ms": 222000,
-      "name": "Burgers42",
-      "url": "https://open.spotify.com/track/5Hy3KlVoV1CYZsLEb4C8Q1"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
         "name": "Halfway to Yours",
         "url": "https://open.spotify.com/album/0UIM7Iu3U54YuLLqUSC4Pe"
       },
@@ -843,6 +827,22 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
+        "name": "Burgers42",
+        "url": "https://open.spotify.com/album/77XylCmFSpEZ7bI0Hm0fsi"
+      },
+      "artists": [
+        {
+          "name": "NEW LORE",
+          "url": "https://open.spotify.com/artist/6qJpZtfyp8a3D2bXq1eQ5E"
+        }
+      ],
+      "duration_ms": 222000,
+      "name": "Burgers42",
+      "url": "https://open.spotify.com/track/5Hy3KlVoV1CYZsLEb4C8Q1"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
         "name": "Crawling",
         "url": "https://open.spotify.com/album/6heE5ZRt9Ur9EOb8TsGbWB"
       },
@@ -855,22 +855,6 @@
       "duration_ms": 128571,
       "name": "Crawling",
       "url": "https://open.spotify.com/track/5gVu2dpIYNh64WzlqthDyr"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "Hit and Run",
-        "url": "https://open.spotify.com/album/4XYA6GKi56VFiF2PQcB4Gk"
-      },
-      "artists": [
-        {
-          "name": "Chezka",
-          "url": "https://open.spotify.com/artist/09aWOipSJalkgLg7vOOUlY"
-        }
-      ],
-      "duration_ms": 213488,
-      "name": "Hit and Run",
-      "url": "https://open.spotify.com/track/4CSPyzqhaKX3CBkPlpsIYt"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -895,18 +879,18 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "In N Out",
-        "url": "https://open.spotify.com/album/08xTz3N0aYfduShwtz5Ec4"
+        "name": "Hit and Run",
+        "url": "https://open.spotify.com/album/4XYA6GKi56VFiF2PQcB4Gk"
       },
       "artists": [
         {
-          "name": "Zach Stephenson",
-          "url": "https://open.spotify.com/artist/1HIoL8j6NeBRIdZLO8alwN"
+          "name": "Chezka",
+          "url": "https://open.spotify.com/artist/09aWOipSJalkgLg7vOOUlY"
         }
       ],
-      "duration_ms": 212253,
-      "name": "In N Out",
-      "url": "https://open.spotify.com/track/1qaXXn8O6sGopWeVXRnRr6"
+      "duration_ms": 213488,
+      "name": "Hit and Run",
+      "url": "https://open.spotify.com/track/4CSPyzqhaKX3CBkPlpsIYt"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -923,6 +907,22 @@
       "duration_ms": 241331,
       "name": "Maybe I Still Love You",
       "url": "https://open.spotify.com/track/2Oof4NCIrXZmYBViU9XAfw"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "In N Out",
+        "url": "https://open.spotify.com/album/08xTz3N0aYfduShwtz5Ec4"
+      },
+      "artists": [
+        {
+          "name": "Zach Stephenson",
+          "url": "https://open.spotify.com/artist/1HIoL8j6NeBRIdZLO8alwN"
+        }
+      ],
+      "duration_ms": 212253,
+      "name": "In N Out",
+      "url": "https://open.spotify.com/track/1qaXXn8O6sGopWeVXRnRr6"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -1223,22 +1223,6 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Officially",
-        "url": "https://open.spotify.com/album/2JLycznyORfKJDAxKa5Zbv"
-      },
-      "artists": [
-        {
-          "name": "Way Dynamic",
-          "url": "https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk"
-        }
-      ],
-      "duration_ms": 205144,
-      "name": "Officially",
-      "url": "https://open.spotify.com/track/2f2OVYYAuKikmGFZrJNHdy"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
         "name": "Grace, Flair and Distance",
         "url": "https://open.spotify.com/album/3Q4kLbPexP7VnH4jymSPo6"
       },
@@ -1255,18 +1239,34 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Punish My Mind",
-        "url": "https://open.spotify.com/album/5pqm3QIOrvYJ4UwPtUEO8O"
+        "name": "Officially",
+        "url": "https://open.spotify.com/album/2JLycznyORfKJDAxKa5Zbv"
       },
       "artists": [
         {
-          "name": "@",
-          "url": "https://open.spotify.com/artist/5HMQ8Ndq4fhuLwhealQFO3"
+          "name": "Way Dynamic",
+          "url": "https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk"
         }
       ],
-      "duration_ms": 184853,
-      "name": "Punish My Mind",
-      "url": "https://open.spotify.com/track/3TzL94FxRyskQA1LENtYrj"
+      "duration_ms": 205144,
+      "name": "Officially",
+      "url": "https://open.spotify.com/track/2f2OVYYAuKikmGFZrJNHdy"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Void,",
+        "url": "https://open.spotify.com/album/4skNJkAvcZmDW0yZXKBDJ0"
+      },
+      "artists": [
+        {
+          "name": "Fuyumi Abe",
+          "url": "https://open.spotify.com/artist/3LMkQzoTUDoZaLhM58O2Ej"
+        }
+      ],
+      "duration_ms": 195774,
+      "name": "Void,",
+      "url": "https://open.spotify.com/track/0Wbjjfu5EifuNKDO0ClcP4"
     },
     {
       "added_at": "2026-05-14 15:00:30",
@@ -1287,18 +1287,18 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Void,",
-        "url": "https://open.spotify.com/album/4skNJkAvcZmDW0yZXKBDJ0"
+        "name": "Punish My Mind",
+        "url": "https://open.spotify.com/album/5pqm3QIOrvYJ4UwPtUEO8O"
       },
       "artists": [
         {
-          "name": "Fuyumi Abe",
-          "url": "https://open.spotify.com/artist/3LMkQzoTUDoZaLhM58O2Ej"
+          "name": "@",
+          "url": "https://open.spotify.com/artist/5HMQ8Ndq4fhuLwhealQFO3"
         }
       ],
-      "duration_ms": 195774,
-      "name": "Void,",
-      "url": "https://open.spotify.com/track/0Wbjjfu5EifuNKDO0ClcP4"
+      "duration_ms": 184853,
+      "name": "Punish My Mind",
+      "url": "https://open.spotify.com/track/3TzL94FxRyskQA1LENtYrj"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -1399,22 +1399,6 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "It's about us",
-        "url": "https://open.spotify.com/album/1J6AGLW8Lq80dgt0VVOrxr"
-      },
-      "artists": [
-        {
-          "name": "Amiide",
-          "url": "https://open.spotify.com/artist/7BKuLuQjskBFEVCk3JlDGR"
-        }
-      ],
-      "duration_ms": 218507,
-      "name": "It's about us",
-      "url": "https://open.spotify.com/track/6uR1l4gP8KtnXF8fI1FqqI"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
         "name": "B2B",
         "url": "https://open.spotify.com/album/2EwLT20LcBAALdkeciGW9P"
       },
@@ -1427,6 +1411,22 @@
       "duration_ms": 140347,
       "name": "B2B",
       "url": "https://open.spotify.com/track/2TalsuBazv4JesNUWj1QTh"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "It's about us",
+        "url": "https://open.spotify.com/album/1J6AGLW8Lq80dgt0VVOrxr"
+      },
+      "artists": [
+        {
+          "name": "Amiide",
+          "url": "https://open.spotify.com/artist/7BKuLuQjskBFEVCk3JlDGR"
+        }
+      ],
+      "duration_ms": 218507,
+      "name": "It's about us",
+      "url": "https://open.spotify.com/track/6uR1l4gP8KtnXF8fI1FqqI"
     },
     {
       "added_at": "2026-02-19 15:16:11",
@@ -1529,22 +1529,6 @@
       "url": "https://open.spotify.com/track/7H7RhLJhWx9vp5bnTyJQjF"
     },
     {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "Nothing Less",
-        "url": "https://open.spotify.com/album/0QU7RnyQ3IJX0ep4y2Vh4P"
-      },
-      "artists": [
-        {
-          "name": "#1 Dads",
-          "url": "https://open.spotify.com/artist/0RCHY4NGqCJ5GLWCYz2OiI"
-        }
-      ],
-      "duration_ms": 205668,
-      "name": "Nothing Less",
-      "url": "https://open.spotify.com/track/0fvmZ01vkAqUgz7aNmnNGt"
-    },
-    {
       "added_at": "2026-02-19 15:16:11",
       "album": {
         "name": "Silent Storm",
@@ -1563,6 +1547,22 @@
       "duration_ms": 206030,
       "name": "Bloom feat. KIKI",
       "url": "https://open.spotify.com/track/6BsLjqplB626oHZbQvSndr"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Nothing Less",
+        "url": "https://open.spotify.com/album/0QU7RnyQ3IJX0ep4y2Vh4P"
+      },
+      "artists": [
+        {
+          "name": "#1 Dads",
+          "url": "https://open.spotify.com/artist/0RCHY4NGqCJ5GLWCYz2OiI"
+        }
+      ],
+      "duration_ms": 205668,
+      "name": "Nothing Less",
+      "url": "https://open.spotify.com/track/0fvmZ01vkAqUgz7aNmnNGt"
     },
     {
       "added_at": "2026-02-19 15:16:11",
@@ -1641,20 +1641,20 @@
       "url": "https://open.spotify.com/track/28dKw9Km5DDq6hrErz17Yi"
     },
     {
-      "added_at": "2026-11-06 10:13:47",
+      "added_at": "2026-02-19 15:16:11",
       "album": {
-        "name": "hopefully",
-        "url": "https://open.spotify.com/album/4ljCvm44YtilFTqYqSYZmI"
+        "name": "Pools of Colour",
+        "url": "https://open.spotify.com/album/2q5a2Z5nnjRDwdvHIRfJcL"
       },
       "artists": [
         {
-          "name": "SAMOEDO",
-          "url": "https://open.spotify.com/artist/7g6Mug4G6xLqi1odQOWdMp"
+          "name": "junodream",
+          "url": "https://open.spotify.com/artist/4jPWi4cSe5zK2dUCLWiBaN"
         }
       ],
-      "duration_ms": 254458,
-      "name": "hopefully",
-      "url": "https://open.spotify.com/track/3zMIgAPuXw9Q0zjAonJeBV"
+      "duration_ms": 228398,
+      "name": "Pools of Colour",
+      "url": "https://open.spotify.com/track/4ivOVhC9eZzzK28qQMZdoC"
     }
   ],
   "unique_name": "Mid Tempo Magic",

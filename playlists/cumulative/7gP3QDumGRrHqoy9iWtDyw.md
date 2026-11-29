@@ -4,7 +4,7 @@
 
 > 
 
-319 songs - 19 hr 40 min
+320 songs - 19 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -93,6 +93,7 @@
 | [Electricity](https://open.spotify.com/track/0NNSpmyyr0I4lrMaXS8Tba) | [DubVision](https://open.spotify.com/artist/3XINWZaloea97SIRiyTJxX), [Otto Knows](https://open.spotify.com/artist/5fahUm8t5c0GIdeTq0ZaG8), [Alex Aris](https://open.spotify.com/artist/7J7YzKnvAyEmHCg7LGWW0G) | [Electricity](https://open.spotify.com/album/1ofN1B9x8lwUSbb2eS65fV) | 2:34 | 2023-10-12 |  |
 | [Electricity](https://open.spotify.com/track/5YcQBKIoOEZJ8TfBxoc0jL) | [Gabss](https://open.spotify.com/artist/7KMvse80vFnyE3fsoGWjaq) | [Electricity](https://open.spotify.com/album/1Fi1JSmldtkATmjjCYC3q1) | 3:28 | 2025-10-05 |  |
 | [F The Disco](https://open.spotify.com/track/7elX5HalbHX0ce1dql4ckd) | [Cavi](https://open.spotify.com/artist/0l3pVeXR1Tq4r2jL0PjdKK) | [Our Beats](https://open.spotify.com/album/7ea0ORUmANmJFYAjfiffjG) | 4:44 | 2023-06-01 |  |
+| [F\#ck it](https://open.spotify.com/track/5ke7cXQU3hHBAc24TOL2CI) | [Malaa](https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS) | [F\#ck it](https://open.spotify.com/album/76G1hpJejGfRmTvSAJtaMb) | 2:59 | 2026-11-28 |  |
 | [Face Off](https://open.spotify.com/track/3MMRDkrBFf5hRcFaXxRvIG) | [Malaa](https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS) | [Face Off](https://open.spotify.com/album/4b0zRtK8MecEecbsxIQJMG) | 2:54 | 2024-11-02 |  |
 | [Feel Good](https://open.spotify.com/track/6JY6jXuAuTEH8VMgmkW87Y) | [Malaa](https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS), [Zaark](https://open.spotify.com/artist/0i8KSp7ollqyAfIpNNpM6r) | [Feel Good](https://open.spotify.com/album/5XuKcuWfhlgvNSwylIQu0e) | 2:44 | 2026-02-11 | 2026-10-07 |
 | [Feel So Good](https://open.spotify.com/track/4wXt1AZgYt7k72oTHy0e0P) | [LEFTI](https://open.spotify.com/artist/7o5gxy3lEGcP62TNIppa7w) | [Feel So Good](https://open.spotify.com/album/5t0Q2AJoqfFuwuYhPDPny7) | 2:35 | 2023-12-04 | 2025-10-06 |

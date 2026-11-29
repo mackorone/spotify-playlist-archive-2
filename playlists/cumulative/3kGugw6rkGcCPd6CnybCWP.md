@@ -4,7 +4,7 @@
 
 > Celebrating individuality within independent music
 
-566 songs - 1 day 8 hr 47 min
+567 songs - 1 day 8 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -164,6 +164,7 @@
 | [Easy](https://open.spotify.com/track/4hifOPhb7I7Lqk1QxzTViF) | [Barranquismo](https://open.spotify.com/artist/3rcj4PO8vQ8pBdiqXuLvQF) | [Easy](https://open.spotify.com/album/2FlV7b52TOFYQvZQidpA5e) | 2:52 | 2025-10-30 | 2025-12-02 |
 | [Easy](https://open.spotify.com/track/6cPI75yJd5X6bi0vOdkfO5) | [ORA BLU](https://open.spotify.com/artist/6W85vCct2BUhK4mX1H1Flh) | [Easy](https://open.spotify.com/album/4OIswuazVrnbDh9Vm7Vg6B) | 4:35 | 2026-06-06 | 2026-08-18 |
 | [Echo](https://open.spotify.com/track/3uWbd2PbEScUsakim9ChzO) | [Salad Slush](https://open.spotify.com/artist/3RlKnZ8ITYDL1Yqq4lkx0Z) | [Echo](https://open.spotify.com/album/1bAebW2AS0ShcgUX7QKtQm) | 3:22 | 2026-04-29 | 2026-07-02 |
+| [El blues de la alfombra](https://open.spotify.com/track/1kCzTF1Jrs2obY25ni4khc) | [Heberto José Borjas](https://open.spotify.com/artist/23T2ntMA44RkXCo7Ez67cj) | [Las cuerdas de Poché](https://open.spotify.com/album/4zDdcvw8AEQ47IEqdEza8c) | 6:08 | 2026-11-28 |  |
 | [Elephant](https://open.spotify.com/track/1vD7qqQPcjIW8PDCUenNYM) | [Who's Molly?](https://open.spotify.com/artist/5cdF3kdHKfTkPS9t9778wp) | [Elephant](https://open.spotify.com/album/2rczZm3w9D610sdyrezjbj) | 3:19 | 2026-08-28 |  |
 | [Ellie](https://open.spotify.com/track/3IQl7oDpRaNEn9rnUeve54) | [Lauren Minear](https://open.spotify.com/artist/5nnohGTyoGL4ZCcudNki7A) | [Ellie](https://open.spotify.com/album/1AK5BxiKKIloJmMRFPFvOz) | 3:22 | 2026-07-25 | 2026-11-18 |
 | [Emily's Song](https://open.spotify.com/track/5x8AB0H9SrB2BDY05o8iqv) | [Ventrelles](https://open.spotify.com/artist/7JTOVfG953bnJ6u3l815qh) | [Emily's Song](https://open.spotify.com/album/0pbmJH13H4RYEca7gUZ9E8) | 3:27 | 2025-11-02 | 2026-01-17 |

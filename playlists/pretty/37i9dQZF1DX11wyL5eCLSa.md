@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11wyL5eCLSa.md) - [plain]
 
 > Sangre fresca en las escenas del indie y el rock\. Jumbo en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 179,927 likes - 100 songs - 5 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 179,934 likes - 100 songs - 5 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11wyL5eCLSa.md) - [plain]
 | 5 | [Si tenés tiempo, tengo voluntad](https://open.spotify.com/track/7nURmG27tbj7bosWmQuCLJ) | [Las Ligas Menores](https://open.spotify.com/artist/3MNvKeLzGSvOPtXJAjCOzf) | [Escenarios Posibles](https://open.spotify.com/album/6Q1x0kQaMT7hUwQNKBtWca) | 3:28 |
 | 6 | [Orquídea](https://open.spotify.com/track/7hVT4HuCXp9Oz2grBWJM44) | [El Ruido Inmersivo de los Sueños](https://open.spotify.com/artist/377Ar7C6GQX6YexaDLUMMV) | [Muerte Al Tallo De Una Flor](https://open.spotify.com/album/1EkXROll80PHxH4XR0hzlg) | 3:48 |
 | 7 | [El Endemoniao](https://open.spotify.com/track/1twdMR3zD8CKvaD5HK2KxO) | [Alcalá Norte](https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR) | [Dejémoslo Como Estaba](https://open.spotify.com/album/5DdqS1tEM2HzExhj0fXK1G) | 3:34 |
-| 8 | [Reflejo](https://open.spotify.com/track/4tr4KJ8DZtjG6fkyZerMYa) | [Megan](https://open.spotify.com/artist/4qzqUTwzXvc2HeJmEspy4r), [Zyanya](https://open.spotify.com/artist/2N81gN54OH5U5Y6AUZCOOD) | [Reflejo](https://open.spotify.com/album/4oM8IdzY4ckzFa2OAyySr2) | 3:03 |
+| 8 | [Reflejo](https://open.spotify.com/track/4tr4KJ8DZtjG6fkyZerMYa) | [Megan](https://open.spotify.com/artist/4qzqUTwzXvc2HeJmEspy4r), [Zyanya](https://open.spotify.com/artist/10Q8hJxeiEUVGm5MoFTqeB) | [Reflejo](https://open.spotify.com/album/4oM8IdzY4ckzFa2OAyySr2) | 3:03 |
 | 9 | [Propaganda](https://open.spotify.com/track/23Us40sOQX8aj5qRVpiryf) | [Sgt\. Papers](https://open.spotify.com/artist/76aFiLtqQ3kqvPxLe3D8ri) | [Propaganda](https://open.spotify.com/album/2xeW2ufdvlIYTOVmykLmMo) | 1:58 |
 | 10 | [Featuring Hot Mulligan](https://open.spotify.com/track/2JTeHbLo9m5qnR7ph9WfIa) | [Awexa](https://open.spotify.com/artist/1tv5NHtc4XP7MpNeupdfYa) | [Featuring Hot Mulligan](https://open.spotify.com/album/7c1zXEuBhqdmF1d6zbfRM7) | 2:49 |
 | 11 | [Al Cielo, Devil May Cry](https://open.spotify.com/track/1Bv1PPTy7DGRqw9JU17EiE) | [Carolina Durante](https://open.spotify.com/artist/2BVE7Pqd8kxv9xEsuvoJoE) | [Al Cielo, Devil May Cry](https://open.spotify.com/album/0GUrz1oEzqPc9lE8syo4Vn) | 3:53 |

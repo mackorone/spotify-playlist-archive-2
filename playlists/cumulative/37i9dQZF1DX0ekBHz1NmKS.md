@@ -4,7 +4,7 @@
 
 > En samling av de bästa svenska låtarna just nu.
 
-2,441 songs - 5 day 6 hr 29 min
+2,442 songs - 5 day 6 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1209,7 +1209,7 @@
 | [Kyss!](https://open.spotify.com/track/3ldYKctJWFisYe41pa6VWo) | [Daniela Rathana](https://open.spotify.com/artist/5U2TzkbKD84n8gHhZtL3Ui) | [Kyss!](https://open.spotify.com/album/3cFLqMC1sJAIdQibUcmfhe) | 3:24 | 2021-12-16 | 2022-03-11 |
 | [Känn ingen sorg för mig Göteborg](https://open.spotify.com/track/47Eym1DOh0jduwT4CWyaG9) | [emoemy](https://open.spotify.com/artist/6kOYIk57Dcel1IrTxYNP9i) | [Känn ingen sorg för mig Göteborg](https://open.spotify.com/album/5U9zrj9w3LZbKYHsBkUhEx) | 2:27 | 2025-01-23 | 2025-05-09 |
 | [känna det igen](https://open.spotify.com/track/2IzwU2LnVFlCGl7IHtYNJk) | [Hanna Ferm](https://open.spotify.com/artist/2xQUbkvQFCU8DpdBFbMfLq) | [känna det igen](https://open.spotify.com/album/5vzCIN20OYgpflQNSH9566) | 3:08 | 2025-05-29 | 2025-10-10 |
-| [Känna nåt](https://open.spotify.com/track/7s2lKvx3zLtS0Plkz3p2hD) | [JULIETT](https://open.spotify.com/artist/2bF6WnPOya736x0kgmfjrH) | [Känna nåt mer](https://open.spotify.com/album/6HQBJfcDiQal9JS1Pb74VA) | 2:28 | 2026-10-15 |  |
+| [Känna nåt](https://open.spotify.com/track/7s2lKvx3zLtS0Plkz3p2hD) | [JULIETT](https://open.spotify.com/artist/2bF6WnPOya736x0kgmfjrH) | [Känna nåt mer](https://open.spotify.com/album/6HQBJfcDiQal9JS1Pb74VA) | 2:28 | 2026-10-15 | 2026-11-29 |
 | [Känner ingenting](https://open.spotify.com/track/2373AatpPbJF5klnOAfI2X) | [Marika Larsson](https://open.spotify.com/artist/5WIrNia2mhdmq27YqJj1hB) | [Känner ingenting](https://open.spotify.com/album/7yxwheJBWmnfyzyqI0bLI4) | 2:57 | 2021-12-16 | 2022-03-03 |
 | [Känns som igår](https://open.spotify.com/track/1GWsPe0PZYRRlY8Awcejds) | [Jobe](https://open.spotify.com/artist/3LpFNC9X6KX4aUmGaWaeGP) | [Känns som igår](https://open.spotify.com/album/08c1O8RIYYnazaS59PwhPD) | 2:53 | 2024-03-28 | 2024-05-03 |
 | [Känslodiplomaten](https://open.spotify.com/track/1000gg1gsEwmCMXrVbJnFt) | [Galleriet](https://open.spotify.com/artist/32ThSpM7Ukigtw16EIYYT7) | [Känslodiplomaten](https://open.spotify.com/album/6nlRpNWQLHEt6FkiktioPr) | 3:32 | 2023-10-19 | 2023-11-27 |
@@ -1354,6 +1354,7 @@
 | [Mamma är lik sin mamma](https://open.spotify.com/track/4UBKHem0p2HpIAjCnELAjE) | [Cherrie](https://open.spotify.com/artist/59E9dYtwLTUAGuAppwFKAW) | [Mamma är lik sin mamma](https://open.spotify.com/album/4zcd1yACKoc6R3fAi8NhCn) | 3:36 | 2021-12-16 | 2022-03-11 |
 | [Mammas port](https://open.spotify.com/track/2KWcnMekI5CCnNYkX2cAxh) | [Movits!](https://open.spotify.com/artist/3Rjud126EhtcSDte9lORR7), [Linnea Henriksson](https://open.spotify.com/artist/3IsULVZIf4iGp9ExB7yJVq) | [Mammas port](https://open.spotify.com/album/3WDpJ9WWsC40VD2jFjs5QS) | 3:57 | 2024-02-22 | 2024-04-12 |
 | [Man](https://open.spotify.com/track/0SBv4vF1SfMJHnzSmaElVh) | [JIREEL](https://open.spotify.com/artist/2EWsHDexsSInArfFkhA2i6) | [Eyes Don't Lie](https://open.spotify.com/album/1xsEi04labtfeYTv7D6uAZ) | 2:28 | 2026-05-21 | 2026-09-11 |
+| [Man kan inte få allting man vill ha](https://open.spotify.com/track/68bQLsZ56HwfesmnQZRoWC) | [Emilia Pantic](https://open.spotify.com/artist/4VxhlCrL73BKHepsnxqLiG) | [Man kan inte få allting man vill ha](https://open.spotify.com/album/0Ymya47glW5mYSmfkxreqy) | 2:59 | 2026-11-26 |  |
 | [Mandela](https://open.spotify.com/track/7MiLOZAISUhpe8gQwcgiE2) | [Gee Dixon](https://open.spotify.com/artist/3oJjZweJo9yqNFnKBTlgm0), [Mapei](https://open.spotify.com/artist/6baWjwY7WiVPCZcW7pqqhz) | [Juju Pt.3 Postum](https://open.spotify.com/album/56TkWM7N012kerAgMwz2Ut) | 2:57 | 2022-06-23 | 2022-07-12 |
 | [Maniac](https://open.spotify.com/track/2rB2h2gK6jbnVHwRhxdUKi) | [Ellen Benediktson](https://open.spotify.com/artist/3IXfNkd6BwjYA48aNCPDI8) | [Maniac](https://open.spotify.com/album/64GQS6Mk0WTvW1L9y61vnI) | 2:43 | 2024-08-29 | 2024-09-06 |
 | [MANIC](https://open.spotify.com/track/68M0lk2tYUaQf1TVsEYSXS) | [COBRAH](https://open.spotify.com/artist/1AHswQqsDNmu1xaE8KpBne) | [MANIC](https://open.spotify.com/album/7aZzOXdbZOl9A8FL3z1c20) | 2:18 | 2023-08-10 | 2023-11-17 |

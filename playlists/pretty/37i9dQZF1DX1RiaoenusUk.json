@@ -1,6 +1,6 @@
 {
   "description": "M\u00fasica groovera, for the true Funk Soldiers!",
-  "num_followers": 35734,
+  "num_followers": 35739,
   "original_name": "Nota Funk",
   "owner": {
     "name": "Spotify",
@@ -439,22 +439,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "La Fundaci\u00f3n",
-        "url": "https://open.spotify.com/album/2D6zAs92V0BImoH66xkznU"
-      },
-      "artists": [
-        {
-          "name": "S\u00f3",
-          "url": "https://open.spotify.com/artist/3si8Eu6UFP2Gi0NNtUND38"
-        }
-      ],
-      "duration_ms": 269644,
-      "name": "La Moto del Benja",
-      "url": "https://open.spotify.com/track/1GxsPPqwGdhvLJhqI1Vr2P"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "Los piratas (Portal Sessions)",
         "url": "https://open.spotify.com/album/5DxUdYRUYcRW5ZH7qRjF0o"
       },
@@ -475,6 +459,22 @@
       "duration_ms": 199311,
       "name": "Los piratas (Portal Sessions)",
       "url": "https://open.spotify.com/track/4OATyXnNPGBcMn3OHzxqMu"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "La Fundaci\u00f3n",
+        "url": "https://open.spotify.com/album/2D6zAs92V0BImoH66xkznU"
+      },
+      "artists": [
+        {
+          "name": "S\u00f3",
+          "url": "https://open.spotify.com/artist/3si8Eu6UFP2Gi0NNtUND38"
+        }
+      ],
+      "duration_ms": 269644,
+      "name": "La Moto del Benja",
+      "url": "https://open.spotify.com/track/1GxsPPqwGdhvLJhqI1Vr2P"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -731,22 +731,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "El Jard\u00edn de los Siguientes",
-        "url": "https://open.spotify.com/album/2hCERihqGjGe0gz68WxI2D"
-      },
-      "artists": [
-        {
-          "name": "Mustafunk",
-          "url": "https://open.spotify.com/artist/5pQLa1PMOMiym6nfiUWqbu"
-        }
-      ],
-      "duration_ms": 235891,
-      "name": "Rodrigo a 2000",
-      "url": "https://open.spotify.com/track/5fuOd4j89PKi99U09WEDsY"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "Musica Pa'l Mundo",
         "url": "https://open.spotify.com/album/1fFE1eKtIxh4ILklmzLoiv"
       },
@@ -759,6 +743,22 @@
       "duration_ms": 293013,
       "name": "Liviano Como el Viento",
       "url": "https://open.spotify.com/track/3rtUCQlFu2MUoiqiLB4tGR"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "El Jard\u00edn de los Siguientes",
+        "url": "https://open.spotify.com/album/2hCERihqGjGe0gz68WxI2D"
+      },
+      "artists": [
+        {
+          "name": "Mustafunk",
+          "url": "https://open.spotify.com/artist/5pQLa1PMOMiym6nfiUWqbu"
+        }
+      ],
+      "duration_ms": 235891,
+      "name": "Rodrigo a 2000",
+      "url": "https://open.spotify.com/track/5fuOd4j89PKi99U09WEDsY"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -879,6 +879,22 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
+        "name": "One Night",
+        "url": "https://open.spotify.com/album/7pxArAvPLT49D1pujkSm9P"
+      },
+      "artists": [
+        {
+          "name": "N\u00fakuma",
+          "url": "https://open.spotify.com/artist/52HtCVkBSfLDGRHlugmOlg"
+        }
+      ],
+      "duration_ms": 274102,
+      "name": "One Night",
+      "url": "https://open.spotify.com/track/6bDvwo63vUW9qWUUgWGBby"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
         "name": "Los Funktasticos Genitales",
         "url": "https://open.spotify.com/album/2SsjQc8kaNFCK5awLHLS1b"
       },
@@ -907,22 +923,6 @@
       "duration_ms": 220752,
       "name": "Vos No",
       "url": "https://open.spotify.com/track/6VGl3go59jQhn1vSnOW7Ol"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
-        "name": "One Night",
-        "url": "https://open.spotify.com/album/7pxArAvPLT49D1pujkSm9P"
-      },
-      "artists": [
-        {
-          "name": "N\u00fakuma",
-          "url": "https://open.spotify.com/artist/52HtCVkBSfLDGRHlugmOlg"
-        }
-      ],
-      "duration_ms": 274102,
-      "name": "One Night",
-      "url": "https://open.spotify.com/track/6bDvwo63vUW9qWUUgWGBby"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -963,22 +963,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Los Funktasticos Genitales",
-        "url": "https://open.spotify.com/album/2SsjQc8kaNFCK5awLHLS1b"
-      },
-      "artists": [
-        {
-          "name": "Los Funktasticos Genitales",
-          "url": "https://open.spotify.com/artist/4R74HSH7siBB8VjKf1dJN2"
-        }
-      ],
-      "duration_ms": 236858,
-      "name": "Alergica",
-      "url": "https://open.spotify.com/track/29BXe34owrTnjMoF9EHfaG"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "Starlight",
         "url": "https://open.spotify.com/album/1Tx0nvD2lCBrjgWvBJ2IXB"
       },
@@ -991,6 +975,22 @@
       "duration_ms": 229113,
       "name": "Starlight",
       "url": "https://open.spotify.com/track/6QRzoZsudSIAA0vwZSrqe7"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "Los Funktasticos Genitales",
+        "url": "https://open.spotify.com/album/2SsjQc8kaNFCK5awLHLS1b"
+      },
+      "artists": [
+        {
+          "name": "Los Funktasticos Genitales",
+          "url": "https://open.spotify.com/artist/4R74HSH7siBB8VjKf1dJN2"
+        }
+      ],
+      "duration_ms": 236858,
+      "name": "Alergica",
+      "url": "https://open.spotify.com/track/29BXe34owrTnjMoF9EHfaG"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -1051,22 +1051,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Ya Lo Estoy Deseando",
-        "url": "https://open.spotify.com/album/2JfuVBf1o45hGZb70w4RoX"
-      },
-      "artists": [
-        {
-          "name": "Los Funktasticos Genitales",
-          "url": "https://open.spotify.com/artist/4R74HSH7siBB8VjKf1dJN2"
-        }
-      ],
-      "duration_ms": 202591,
-      "name": "C\u00f3mo",
-      "url": "https://open.spotify.com/track/1sjMSLp2rgGxokLnllBEje"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "Puerta Abierta",
         "url": "https://open.spotify.com/album/6yTFQELwwxZ4e6vz7tjckQ"
       },
@@ -1079,6 +1063,22 @@
       "duration_ms": 171788,
       "name": "Puerta Abierta",
       "url": "https://open.spotify.com/track/3SQdpakkopi3kFMOUdnZZC"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "Ya Lo Estoy Deseando",
+        "url": "https://open.spotify.com/album/2JfuVBf1o45hGZb70w4RoX"
+      },
+      "artists": [
+        {
+          "name": "Los Funktasticos Genitales",
+          "url": "https://open.spotify.com/artist/4R74HSH7siBB8VjKf1dJN2"
+        }
+      ],
+      "duration_ms": 202591,
+      "name": "C\u00f3mo",
+      "url": "https://open.spotify.com/track/1sjMSLp2rgGxokLnllBEje"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -1103,22 +1103,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "AH\u00cd VIENE LA MIEL",
-        "url": "https://open.spotify.com/album/5SREVdMCXgDFk0aDIW1Ld8"
-      },
-      "artists": [
-        {
-          "name": "S\u00f3",
-          "url": "https://open.spotify.com/artist/3si8Eu6UFP2Gi0NNtUND38"
-        }
-      ],
-      "duration_ms": 230370,
-      "name": "AH\u00cd VIENE LA MIEL",
-      "url": "https://open.spotify.com/track/3KDa3dYhVsQY7NRd0fOpKD"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "Espacios",
         "url": "https://open.spotify.com/album/5A4yvDpvsq7aWY7DwMCSC6"
       },
@@ -1135,6 +1119,22 @@
       "duration_ms": 178000,
       "name": "Debilidad",
       "url": "https://open.spotify.com/track/382BrveYviOFjqpqA5d1M2"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "AH\u00cd VIENE LA MIEL",
+        "url": "https://open.spotify.com/album/5SREVdMCXgDFk0aDIW1Ld8"
+      },
+      "artists": [
+        {
+          "name": "S\u00f3",
+          "url": "https://open.spotify.com/artist/3si8Eu6UFP2Gi0NNtUND38"
+        }
+      ],
+      "duration_ms": 230370,
+      "name": "AH\u00cd VIENE LA MIEL",
+      "url": "https://open.spotify.com/track/3KDa3dYhVsQY7NRd0fOpKD"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -1463,22 +1463,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Una Vez M\u00e1s",
-        "url": "https://open.spotify.com/album/10dL0cnrBd1Cp47hAH7e1G"
-      },
-      "artists": [
-        {
-          "name": "Sophie Sobral & Factor Paraca\u00eddas",
-          "url": "https://open.spotify.com/artist/34QT17jY811TDQqqkCdgLl"
-        }
-      ],
-      "duration_ms": 210580,
-      "name": "Una Vez M\u00e1s",
-      "url": "https://open.spotify.com/track/0R8tmsKik1nPo08jNaHZzl"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "F\u00e1bulas",
         "url": "https://open.spotify.com/album/5Pdxguuof4JROwJrq0zgRX"
       },
@@ -1495,18 +1479,18 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Selva",
-        "url": "https://open.spotify.com/album/03n9iLQLygvipVP1B6AsjC"
+        "name": "Una Vez M\u00e1s",
+        "url": "https://open.spotify.com/album/10dL0cnrBd1Cp47hAH7e1G"
       },
       "artists": [
         {
-          "name": "De La Rivera",
-          "url": "https://open.spotify.com/artist/4U48zETkokPB76fnXQiO2b"
+          "name": "Sophie Sobral & Factor Paraca\u00eddas",
+          "url": "https://open.spotify.com/artist/34QT17jY811TDQqqkCdgLl"
         }
       ],
-      "duration_ms": 210796,
-      "name": "Selva",
-      "url": "https://open.spotify.com/track/6io5gRjR6wkb6nlEmi7rIr"
+      "duration_ms": 210580,
+      "name": "Una Vez M\u00e1s",
+      "url": "https://open.spotify.com/track/0R8tmsKik1nPo08jNaHZzl"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -1535,6 +1519,22 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
+        "name": "Selva",
+        "url": "https://open.spotify.com/album/03n9iLQLygvipVP1B6AsjC"
+      },
+      "artists": [
+        {
+          "name": "De La Rivera",
+          "url": "https://open.spotify.com/artist/4U48zETkokPB76fnXQiO2b"
+        }
+      ],
+      "duration_ms": 210796,
+      "name": "Selva",
+      "url": "https://open.spotify.com/track/6io5gRjR6wkb6nlEmi7rIr"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
         "name": "Super 8",
         "url": "https://open.spotify.com/album/6BRH0cYxNgjKLy9kronvWw"
       },
@@ -1547,6 +1547,22 @@
       "duration_ms": 270706,
       "name": "Traffic (Groovin' de bondi)",
       "url": "https://open.spotify.com/track/3aMjSLWrgzlBsfHNXpNCSP"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "Therapy",
+        "url": "https://open.spotify.com/album/5vtaMgXdhnI7HaiVBYmoJn"
+      },
+      "artists": [
+        {
+          "name": "Croupier Funk",
+          "url": "https://open.spotify.com/artist/5eRF4FkmH7eLChZufSBf3p"
+        }
+      ],
+      "duration_ms": 230250,
+      "name": "Therapy",
+      "url": "https://open.spotify.com/track/3PqP0GbtQpZy9cHvNFrhl9"
     },
     {
       "added_at": "2026-10-23 03:00:47",
@@ -1583,22 +1599,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Therapy",
-        "url": "https://open.spotify.com/album/5vtaMgXdhnI7HaiVBYmoJn"
-      },
-      "artists": [
-        {
-          "name": "Croupier Funk",
-          "url": "https://open.spotify.com/artist/5eRF4FkmH7eLChZufSBf3p"
-        }
-      ],
-      "duration_ms": 230250,
-      "name": "Therapy",
-      "url": "https://open.spotify.com/track/3PqP0GbtQpZy9cHvNFrhl9"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "El Efecto Calma",
         "url": "https://open.spotify.com/album/5MZ84i6SVe1rGiEjdHVtVp"
       },
@@ -1631,22 +1631,6 @@
     {
       "added_at": "2026-10-23 03:00:47",
       "album": {
-        "name": "Crisis",
-        "url": "https://open.spotify.com/album/4vux7VUf8tpFUNa1dcHgRU"
-      },
-      "artists": [
-        {
-          "name": "Jvlian",
-          "url": "https://open.spotify.com/artist/1rdtWdewVAF99Rr8vqL6UT"
-        }
-      ],
-      "duration_ms": 161379,
-      "name": "Sujeto a Espacio",
-      "url": "https://open.spotify.com/track/1Q6cCRmlEmgqSEwdBsfbFb"
-    },
-    {
-      "added_at": "2026-10-23 03:00:47",
-      "album": {
         "name": "Foulmouth",
         "url": "https://open.spotify.com/album/7ywQCYXKnCG4zxufG5bpAP"
       },
@@ -1663,6 +1647,22 @@
       "duration_ms": 174273,
       "name": "Foulmouth",
       "url": "https://open.spotify.com/track/6NBHRERMIEJODoMX7AC8q5"
+    },
+    {
+      "added_at": "2026-10-23 03:00:47",
+      "album": {
+        "name": "Crisis",
+        "url": "https://open.spotify.com/album/4vux7VUf8tpFUNa1dcHgRU"
+      },
+      "artists": [
+        {
+          "name": "Jvlian",
+          "url": "https://open.spotify.com/artist/1rdtWdewVAF99Rr8vqL6UT"
+        }
+      ],
+      "duration_ms": 161379,
+      "name": "Sujeto a Espacio",
+      "url": "https://open.spotify.com/track/1Q6cCRmlEmgqSEwdBsfbFb"
     }
   ],
   "unique_name": "Nota Funk",

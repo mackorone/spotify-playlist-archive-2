@@ -55097,6 +55097,24 @@
     },
     {
       "album": {
+        "name": "Mi Jes\u00fas",
+        "url": "https://open.spotify.com/album/3d7UGCXFXt0loCvDD7xJpQ"
+      },
+      "artists": [
+        {
+          "name": "A su voz creadora",
+          "url": "https://open.spotify.com/artist/1hN5zcgDGT6IVPoskkglvl"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234374,
+      "name": "Mi Jes\u00fas",
+      "url": "https://open.spotify.com/track/0Q2glkew4IMI508yNX6Hyk"
+    },
+    {
+      "album": {
         "name": "Con Ganas",
         "url": "https://open.spotify.com/album/0Vo1hgvwpGaTKdpYtkSeRJ"
       },
@@ -98790,6 +98808,24 @@
       "duration_ms": 204319,
       "name": "Winds of the BUCCANEERS",
       "url": "https://open.spotify.com/track/2EZqqM0JMBvvwM6n9xrIWI"
+    },
+    {
+      "album": {
+        "name": "Wine Sound",
+        "url": "https://open.spotify.com/album/0D2iL8L6DCSRmFdAAq4L8M"
+      },
+      "artists": [
+        {
+          "name": "WINE SOUND",
+          "url": "https://open.spotify.com/artist/1BA0Y1sowD4bze4nVOhlVk"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165579,
+      "name": "Wine Sound",
+      "url": "https://open.spotify.com/track/3yoAVng4IzQXjo8ZRuxm6t"
     },
     {
       "album": {

@@ -4,7 +4,7 @@
 
 > All the best new songs from the pop punk scene\. Cover: Like Roses
 
-661 songs - 1 day 9 hr 22 min
+662 songs - 1 day 9 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -90,6 +90,7 @@
 | [Brighter Days \(Are Before Us\)](https://open.spotify.com/track/6X6CxZ2XbfayOg2ldlBEJV) | [Meet Me @ The Altar](https://open.spotify.com/artist/4bzfsZhaLW6VWHLh1sqcrK) | [Brighter Days \(Are Before Us\)](https://open.spotify.com/album/0RBkf8XXUW5Mihn42NiOUW) | 3:03 | 2021-12-20 | 2022-09-10 |
 | [Bummer](https://open.spotify.com/track/0loJzrN5qLXFW7m4X8u1tU) | [Ray Hawthorne](https://open.spotify.com/artist/0J5nCTJjXFkd88GfmZX1K2) | [Ray Hawthorne Can't Be Trusted](https://open.spotify.com/album/34FoGD5SVFX5W33yOxtBT8) | 2:58 | 2026-10-23 |  |
 | [Burn Me Out](https://open.spotify.com/track/3EwvHthDfMBoH1mvCDyvR2) | [Action/Adventure](https://open.spotify.com/artist/7uBCPmZFHJzrQDlxHNsFwF) | [Burn Me Out](https://open.spotify.com/album/7EZOcXMLWBZCdaoU24ug6K) | 3:11 | 2026-07-24 |  |
+| [But What If I'm James Dean Instead?](https://open.spotify.com/track/39BjQKxyQvl2mpffBlG9Ib) | [Uninvited](https://open.spotify.com/artist/5q0XJRqusj0KaNKwLVSVQn) | [But What If I'm James Dean Instead?](https://open.spotify.com/album/5S1NrsCzwtdBEEtiRy3iEt) | 4:00 | 2026-10-23 |  |
 | [Butterfly Effect](https://open.spotify.com/track/0LlYTDPa9zOcmbxbQadKG4) | [Honey Revenge](https://open.spotify.com/artist/1DHMgO3IIYSYPJ6CFyDYnK) | [Butterfly Effect](https://open.spotify.com/album/5jW6VyljLO6aTkOp9cAP4L) | 2:56 | 2026-06-05 |  |
 | [By My Side](https://open.spotify.com/track/37WXuf4FKCFgJ58YOHqTIu) | [Go For Gold](https://open.spotify.com/artist/0uTm0qJYe4kohhpRAFbILZ) | [By My Side](https://open.spotify.com/album/22jvQUpeTifAL3JSyptoeX) | 3:29 | 2026-07-24 |  |
 | [By The Way](https://open.spotify.com/track/0LmWejDkHg082j5TxAlE4P) | [Mayday Parade](https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy) | [By The Way](https://open.spotify.com/album/5hTxdXKV6GB95zZ5SiwzM8) | 2:52 | 2025-02-21 | 2026-02-21 |
@@ -584,7 +585,7 @@
 | [The End](https://open.spotify.com/track/0ZesMib2ggF1jXaMM7SNlW) | [Cartel](https://open.spotify.com/artist/6wQMF27xWhSyJFnO9L5mQk) | [The End](https://open.spotify.com/album/7Il4x3D2vjVHtNaZKJKgbN) | 3:50 | 2022-08-18 | 2022-10-07 |
 | [The King and Queen of Gasoline](https://open.spotify.com/track/1Ee8F0OqNRgdXoO9HoOrKI) | [Hot Milk](https://open.spotify.com/artist/1koutXdSFq2PHqtxSWj9tK) | [The King and Queen of Gasoline](https://open.spotify.com/album/1a3S2I3J4LcmAoj5ttDaoP) | 3:38 | 2022-08-18 | 2023-02-10 |
 | [The Opposite of Luck](https://open.spotify.com/track/56fk5nFh3D3XPX9QzQaPHh) | [Goalkeeper](https://open.spotify.com/artist/1foCMRbxVRo99EWPglSD3n) | [The Opposite of Luck](https://open.spotify.com/album/4G770FQ0qYG6aoBUcYF2dh) | 2:37 | 2026-10-23 |  |
-| [The Preacher](https://open.spotify.com/track/25Qkn1Kz6aEIdtSw09zVfp) | [Super Whatevr](https://open.spotify.com/artist/2kbAovdYb7krLSGdOrBMRu) | [The Preacher](https://open.spotify.com/album/2YyhwLGGvX6MS21ACX7jCL) | 2:55 | 2026-10-23 |  |
+| [The Preacher](https://open.spotify.com/track/25Qkn1Kz6aEIdtSw09zVfp) | [Super Whatevr](https://open.spotify.com/artist/2kbAovdYb7krLSGdOrBMRu) | [The Preacher](https://open.spotify.com/album/2YyhwLGGvX6MS21ACX7jCL) | 2:55 | 2026-10-23 | 2026-11-29 |
 | [The Rock Show](https://open.spotify.com/track/44ChFEM79BVYEXhDN2UQkH) | [Bowling For Soup](https://open.spotify.com/artist/5ND0mGcL9SKSjWIjPd0xIb) | [The Rock Show](https://open.spotify.com/album/5oej3v6X1KNDzd1b8P4zDZ) | 2:57 | 2025-02-21 | 2025-05-16 |
 | [The Storm](https://open.spotify.com/track/7dK3KXph8IKzuMo89sh6Kg) | [Hawthorne Heights](https://open.spotify.com/artist/126FigDBtqwS2YsOYMTPQe) | [The Storm](https://open.spotify.com/album/3JDUl3oKejH3cGOLBFlJgf) | 2:53 | 2023-09-15 | 2024-11-19 |
 | [The Weight](https://open.spotify.com/track/6CmXwYhKm1kO4W4yAbFlYm) | [Arm's Length](https://open.spotify.com/artist/1KXSj6uiC8Wtl2wCckVmAD) | [The Weight](https://open.spotify.com/album/46E3II1W1u8hhSLqIthYpK) | 3:46 | 2025-05-15 | 2025-06-17 |

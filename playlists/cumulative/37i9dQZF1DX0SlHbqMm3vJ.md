@@ -4,7 +4,7 @@
 
 > Sweet afro melodies\. Cover: Bayanni
 
-1,111 songs - 2 day 5 hr 39 min
+1,112 songs - 2 day 5 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -392,7 +392,7 @@
 | [Game Over](https://open.spotify.com/track/6i6wVdyqlRmFCTkNxSzxQz) | [M.anifest](https://open.spotify.com/artist/1DHw3LmhwuCZUaHtMhMpGX), [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [Madina to the Universe](https://open.spotify.com/album/4q2dTArxnUt4hiWxXK0xPW) | 3:18 | 2021-11-18 | 2022-03-23 |
 | [Game Over](https://open.spotify.com/track/7ERJJ8c4gxANECZgSBAdBm) | [Michaël Brun](https://open.spotify.com/artist/1HcAkAeL4xf02wzAnl7mIV), [Joeboy](https://open.spotify.com/artist/1XavfPKBpNjkOfxHINlMHF) | [Game Over](https://open.spotify.com/album/5O0jQrdJ5K8wo1feyiZy88) | 2:22 | 2023-08-03 | 2024-03-08 |
 | [Gas You Up](https://open.spotify.com/track/4hxMl0SQCnVrQ3ZVwSVyvv) | [svndaypack](https://open.spotify.com/artist/2MhOafEXdLSXZ9aV07o4lh), [Söulaar](https://open.spotify.com/artist/2K0zy7QsRrnSsBiTf5SHzz), [Noon Dave](https://open.spotify.com/artist/7JkLbDtlEwAhFPn3o2kXAm) | [Gas You Up](https://open.spotify.com/album/6YAgLEVJcZWlUdYWhprrFG) | 2:45 | 2025-08-22 | 2025-08-29 |
-| [GATCHU](https://open.spotify.com/track/6pumz8Hojxj4iODoR6edCk) | [Boybreed](https://open.spotify.com/artist/0c6BBWTsX4cGRLanSDldSc) | [GATCHU](https://open.spotify.com/album/4nEzlKDNwlRzOYEcYv9qox) | 2:28 | 2026-11-13 |  |
+| [GATCHU](https://open.spotify.com/track/6pumz8Hojxj4iODoR6edCk) | [Boybreed](https://open.spotify.com/artist/0c6BBWTsX4cGRLanSDldSc) | [GATCHU](https://open.spotify.com/album/4nEzlKDNwlRzOYEcYv9qox) | 2:28 | 2026-11-13 | 2026-11-29 |
 | [Gatekeepers \(feat\. Pa Salieu\)](https://open.spotify.com/track/0ZXbCEygGWkT2UGDqGgiV2) | [The Cavemen.](https://open.spotify.com/artist/1cnBVQulaNSvbind6A0dVD), [Pa Salieu](https://open.spotify.com/artist/290nCNEce1y6rfoJiO2rK7) | [Gatekeepers \(feat\. Pa Salieu\)](https://open.spotify.com/album/4y3fj7IPS9d5lWuKxDcI2f) | 2:50 | 2025-10-24 | 2025-11-07 |
 | [Gbera](https://open.spotify.com/track/38jJ418fF4oKxZ4vTvZdvU) | [Pryme](https://open.spotify.com/artist/2BfAlovyHR2zzxNVhFo1VK), [Bella Shmurda](https://open.spotify.com/artist/7kK5badbqOjd8WlT2XWMeM) | [Gbera](https://open.spotify.com/album/1hdcBkpvXUrsHaFFnbjEXh) | 2:46 | 2024-05-03 | 2024-06-01 |
 | [Gbese](https://open.spotify.com/track/41DLxR8Dt5Fh6LpqBjAnnJ) | [Majeeed](https://open.spotify.com/artist/3xBgAZIqiYzRh0Du0uXFAk), [Tiwa Savage](https://open.spotify.com/artist/1hNaHKp2Za5YdOAG0WnRbc) | [Gbese](https://open.spotify.com/album/0BKZkxzh5KPV9CKQiQ23mC) | 2:42 | 2023-02-23 | 2023-09-15 |
@@ -993,6 +993,7 @@
 | [Titanium \(feat\. Chris Brown\)](https://open.spotify.com/track/5xZ4y9EgfmpogFKf1607lP) | [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh), [Chris Brown](https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z) | [5ive](https://open.spotify.com/album/4jzhMxpTkAm2pxUuamulT8) | 2:33 | 2025-04-18 | 2026-05-22 |
 | [To Me](https://open.spotify.com/track/2ii0uPYAV5yptflE9dXel6) | [KAESTYLE](https://open.spotify.com/artist/0o4t6y0LBJWs76vvuuzg50), [M3lon](https://open.spotify.com/artist/1VLCUqqGqOM1tL59axRUNf) | [Stylish](https://open.spotify.com/album/3LJtOTCierH7NQUhOubKvk) | 2:27 | 2026-09-11 | 2026-09-29 |
 | [Today.](https://open.spotify.com/track/5KMXdKCnZvEKrNaeKW0yCq) | [KRL Soundz](https://open.spotify.com/artist/2hs1DM1Lbd7OA9VDQgeEbc), [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9), [Kadi](https://open.spotify.com/artist/33f44WrYCSgiPt0AvfsHrM) | [HBD](https://open.spotify.com/album/5268Ym7MPUPE1hDxuDtLbJ) | 3:22 | 2026-11-08 | 2026-11-13 |
+| [Together](https://open.spotify.com/track/6WvGvQv1wh2S1N4nABtsvL) | [Simi](https://open.spotify.com/artist/4Ns55iOSe1Im2WU2e1Eym0), [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr) | [Together](https://open.spotify.com/album/2NsF33IHCYlQ7vsLw6DTcT) | 3:00 | 2026-11-27 |  |
 | [Tolotolo](https://open.spotify.com/track/0r3Ih6qH8xMDzqJmErLSAN) | [Nyinée](https://open.spotify.com/artist/6Z2nDqpkGxvethBqjEPEbg) | [Tolotolo](https://open.spotify.com/album/5QaDucTY5mtu9ibsMQJAcY) | 2:00 | 2026-02-20 | 2026-02-27 |
 | [Tonight](https://open.spotify.com/track/5iyo28ttlgg0JvrXZaqSwM) | [VASA](https://open.spotify.com/artist/2TQT9f1Kn5DhKVULYFBq8Q) | [BOOK OF VASA](https://open.spotify.com/album/3Lz2VJu0knmkDS5QyfPJ6c) | 2:55 | 2024-06-28 | 2024-11-29 |
 | [Too Many](https://open.spotify.com/track/4K2gYCSzMVgGxr34K224V9) | [Bayanni](https://open.spotify.com/artist/6FbCERtE2CKqEWihHMYjcG) | [LOTHARIO](https://open.spotify.com/album/12uwo37wj6jfulOyeEBoC1) | 2:36 | 2026-11-27 |  |

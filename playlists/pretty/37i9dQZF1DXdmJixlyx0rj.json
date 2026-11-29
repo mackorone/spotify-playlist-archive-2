@@ -1,12 +1,12 @@
 {
   "description": "New & best K-Electronic music is here. (Cover: Effie, Eurohead)",
-  "num_followers": 38344,
+  "num_followers": 38348,
   "original_name": "Electronii[K]",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANB+hHjOo3bKnecrq8EbaZ35/Lh6",
+  "snapshot_id": "AAAAAMIL9O/sqZjV2aCQBGA1867ViTlh",
   "tracks": [
     {
       "added_at": "2026-11-19 04:23:21",
@@ -683,26 +683,6 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
-        "name": "Keep My Light On",
-        "url": "https://open.spotify.com/album/3HcZw9vfH6krvhgkhfkWSW"
-      },
-      "artists": [
-        {
-          "name": "DubVision",
-          "url": "https://open.spotify.com/artist/3XINWZaloea97SIRiyTJxX"
-        },
-        {
-          "name": "Raiden",
-          "url": "https://open.spotify.com/artist/4YXNoMVTHRt01jYaKXTumJ"
-        }
-      ],
-      "duration_ms": 165000,
-      "name": "Keep My Light On",
-      "url": "https://open.spotify.com/track/5zADzgQPu2VDODCcXANZou"
-    },
-    {
-      "added_at": "2026-11-19 04:23:21",
-      "album": {
         "name": "NO DRUGS",
         "url": "https://open.spotify.com/album/3UTPtWpVQ8d2IEBNOLQN0M"
       },
@@ -719,6 +699,26 @@
       "duration_ms": 146293,
       "name": "DRIFT",
       "url": "https://open.spotify.com/track/0e5xZ1b1Ol2sSSvDvihh9U"
+    },
+    {
+      "added_at": "2026-11-19 04:23:21",
+      "album": {
+        "name": "Keep My Light On",
+        "url": "https://open.spotify.com/album/3HcZw9vfH6krvhgkhfkWSW"
+      },
+      "artists": [
+        {
+          "name": "DubVision",
+          "url": "https://open.spotify.com/artist/3XINWZaloea97SIRiyTJxX"
+        },
+        {
+          "name": "Raiden",
+          "url": "https://open.spotify.com/artist/4YXNoMVTHRt01jYaKXTumJ"
+        }
+      ],
+      "duration_ms": 165000,
+      "name": "Keep My Light On",
+      "url": "https://open.spotify.com/track/5zADzgQPu2VDODCcXANZou"
     },
     {
       "added_at": "2026-11-19 04:23:21",
@@ -767,26 +767,6 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
-        "name": "TREASURE EP. Map To Answer",
-        "url": "https://open.spotify.com/album/72uRjP7I54EvufnugN1z8i"
-      },
-      "artists": [
-        {
-          "name": "ATEEZ",
-          "url": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
-        },
-        {
-          "name": "SEAN OH",
-          "url": "https://open.spotify.com/artist/7lCMxLzay3subrSfwEcZxc"
-        }
-      ],
-      "duration_ms": 198386,
-      "name": "WONDERLAND - SEAN OH's Skrt Mix",
-      "url": "https://open.spotify.com/track/74R92FEHV8CNMLJapNelbM"
-    },
-    {
-      "added_at": "2026-11-19 04:23:21",
-      "album": {
         "name": "Mirror ball (feat. Moon Sujin)",
         "url": "https://open.spotify.com/album/74CFvy0bKedlpwjOKzwilo"
       },
@@ -807,18 +787,22 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
-        "name": "caffeine withdrawal",
-        "url": "https://open.spotify.com/album/0nJlGYaDlHYfbdRx9NTFe0"
+        "name": "TREASURE EP. Map To Answer",
+        "url": "https://open.spotify.com/album/72uRjP7I54EvufnugN1z8i"
       },
       "artists": [
         {
-          "name": "boksed",
-          "url": "https://open.spotify.com/artist/0XKg116o1q0I9pMa3SqpZZ"
+          "name": "ATEEZ",
+          "url": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
+        },
+        {
+          "name": "SEAN OH",
+          "url": "https://open.spotify.com/artist/7lCMxLzay3subrSfwEcZxc"
         }
       ],
-      "duration_ms": 165169,
-      "name": "caffeine withdrawal",
-      "url": "https://open.spotify.com/track/3xSFpa7tcAXZv1oGPZ0ZsO"
+      "duration_ms": 198386,
+      "name": "WONDERLAND - SEAN OH's Skrt Mix",
+      "url": "https://open.spotify.com/track/74R92FEHV8CNMLJapNelbM"
     },
     {
       "added_at": "2026-11-19 04:23:21",
@@ -843,6 +827,22 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
+        "name": "caffeine withdrawal",
+        "url": "https://open.spotify.com/album/0nJlGYaDlHYfbdRx9NTFe0"
+      },
+      "artists": [
+        {
+          "name": "boksed",
+          "url": "https://open.spotify.com/artist/0XKg116o1q0I9pMa3SqpZZ"
+        }
+      ],
+      "duration_ms": 165169,
+      "name": "caffeine withdrawal",
+      "url": "https://open.spotify.com/track/3xSFpa7tcAXZv1oGPZ0ZsO"
+    },
+    {
+      "added_at": "2026-11-19 04:23:21",
+      "album": {
         "name": "Love Eternally (feat. JUNNY)",
         "url": "https://open.spotify.com/album/3GyXdxYwhVyzlMfUlDBczH"
       },
@@ -859,26 +859,6 @@
       "duration_ms": 237133,
       "name": "Love Eternally (feat. JUNNY)",
       "url": "https://open.spotify.com/track/20YNEkOUj8r3jHscotaGpe"
-    },
-    {
-      "added_at": "2026-11-19 04:23:21",
-      "album": {
-        "name": "TOMBOY (R3HAB Remix)",
-        "url": "https://open.spotify.com/album/16UgZxoo4YMJIJItRxi7qb"
-      },
-      "artists": [
-        {
-          "name": "i-dle",
-          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
-        },
-        {
-          "name": "R3HAB",
-          "url": "https://open.spotify.com/artist/6cEuCEZu7PAE9ZSzLLc2oQ"
-        }
-      ],
-      "duration_ms": 129677,
-      "name": "TOMBOY (R3HAB Remix)",
-      "url": "https://open.spotify.com/track/4y2SshixeFlqPprLmoZtJe"
     },
     {
       "added_at": "2026-11-19 04:23:21",
@@ -907,6 +887,26 @@
       "duration_ms": 186857,
       "name": "\ub118\ubc84 \uc6d0 // NUMMER ETT Part 2 - Effie & Eurohead Remix",
       "url": "https://open.spotify.com/track/217pG31hswPFS8zFo2KONE"
+    },
+    {
+      "added_at": "2026-11-19 04:23:21",
+      "album": {
+        "name": "TOMBOY (R3HAB Remix)",
+        "url": "https://open.spotify.com/album/16UgZxoo4YMJIJItRxi7qb"
+      },
+      "artists": [
+        {
+          "name": "i-dle",
+          "url": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+        },
+        {
+          "name": "R3HAB",
+          "url": "https://open.spotify.com/artist/6cEuCEZu7PAE9ZSzLLc2oQ"
+        }
+      ],
+      "duration_ms": 129677,
+      "name": "TOMBOY (R3HAB Remix)",
+      "url": "https://open.spotify.com/track/4y2SshixeFlqPprLmoZtJe"
     },
     {
       "added_at": "2026-11-19 04:23:21",
@@ -1067,6 +1067,26 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
+        "name": "iScreaM Vol.10 : Next Level Remixes",
+        "url": "https://open.spotify.com/album/36cJnr7GCuGbuw0YQpjmTY"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "IMLAY",
+          "url": "https://open.spotify.com/artist/4b7ZEkk5uXPlwX2IPuV7Q2"
+        }
+      ],
+      "duration_ms": 225789,
+      "name": "Next Level - IMLAY Remix",
+      "url": "https://open.spotify.com/track/1OscRS80PF5n0hDkI9S1F2"
+    },
+    {
+      "added_at": "2026-11-19 04:23:21",
+      "album": {
         "name": "EVERYBODY\u2019S GUILTY, BUT NO ONE\u2019S TO BLAME",
         "url": "https://open.spotify.com/album/1dvli73JK8urCWN7v3cPBa"
       },
@@ -1091,26 +1111,6 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
-        "name": "iScreaM Vol.10 : Next Level Remixes",
-        "url": "https://open.spotify.com/album/36cJnr7GCuGbuw0YQpjmTY"
-      },
-      "artists": [
-        {
-          "name": "aespa",
-          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
-        },
-        {
-          "name": "IMLAY",
-          "url": "https://open.spotify.com/artist/4b7ZEkk5uXPlwX2IPuV7Q2"
-        }
-      ],
-      "duration_ms": 225789,
-      "name": "Next Level - IMLAY Remix",
-      "url": "https://open.spotify.com/track/1OscRS80PF5n0hDkI9S1F2"
-    },
-    {
-      "added_at": "2026-11-19 04:23:21",
-      "album": {
         "name": "Re: searchlight",
         "url": "https://open.spotify.com/album/4OgPOKPx8KrrwDRrLImBgQ"
       },
@@ -1131,22 +1131,6 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
-        "name": "Dogma",
-        "url": "https://open.spotify.com/album/5aKkn0IowVod0wgFIOwCZC"
-      },
-      "artists": [
-        {
-          "name": "Kim Ximya",
-          "url": "https://open.spotify.com/artist/2tB3jPHyyfcxvvor2flc1Q"
-        }
-      ],
-      "duration_ms": 216400,
-      "name": "T-H-I-R-S-T-Y",
-      "url": "https://open.spotify.com/track/1WvaUzdhKHTH5UYmsQwP75"
-    },
-    {
-      "added_at": "2026-11-19 04:23:21",
-      "album": {
         "name": "everybody dies",
         "url": "https://open.spotify.com/album/3QyIQvec4deNjS7mRgrJcG"
       },
@@ -1163,22 +1147,18 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
-        "name": "Back for More (More Edition)",
-        "url": "https://open.spotify.com/album/3InBiuGXecuwXqG81YrB1E"
+        "name": "Dogma",
+        "url": "https://open.spotify.com/album/5aKkn0IowVod0wgFIOwCZC"
       },
       "artists": [
         {
-          "name": "TOMORROW X TOGETHER",
-          "url": "https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB"
-        },
-        {
-          "name": "Anitta",
-          "url": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
+          "name": "Kim Ximya",
+          "url": "https://open.spotify.com/artist/2tB3jPHyyfcxvvor2flc1Q"
         }
       ],
-      "duration_ms": 139419,
-      "name": "Back for More (with Anitta) - House Remix",
-      "url": "https://open.spotify.com/track/7KK7A6niqD66y0duJ6iupC"
+      "duration_ms": 216400,
+      "name": "T-H-I-R-S-T-Y",
+      "url": "https://open.spotify.com/track/1WvaUzdhKHTH5UYmsQwP75"
     },
     {
       "added_at": "2026-11-19 04:23:21",
@@ -1203,6 +1183,26 @@
       "duration_ms": 180000,
       "name": "Phone Down",
       "url": "https://open.spotify.com/track/1xUtJf93RvTpa5Wm1w10Ux"
+    },
+    {
+      "added_at": "2026-11-19 04:23:21",
+      "album": {
+        "name": "Back for More (More Edition)",
+        "url": "https://open.spotify.com/album/3InBiuGXecuwXqG81YrB1E"
+      },
+      "artists": [
+        {
+          "name": "TOMORROW X TOGETHER",
+          "url": "https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB"
+        },
+        {
+          "name": "Anitta",
+          "url": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
+        }
+      ],
+      "duration_ms": 139419,
+      "name": "Back for More (with Anitta) - House Remix",
+      "url": "https://open.spotify.com/track/7KK7A6niqD66y0duJ6iupC"
     },
     {
       "added_at": "2026-11-19 04:23:21",
@@ -1415,22 +1415,6 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
-        "name": "LOTTO - The 3rd Album Repackage",
-        "url": "https://open.spotify.com/album/4e75ohAqqgV3zgLn8qMxki"
-      },
-      "artists": [
-        {
-          "name": "EXO",
-          "url": "https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O"
-        }
-      ],
-      "duration_ms": 245189,
-      "name": "Monster - LDN Noise Creeper Bass Remix",
-      "url": "https://open.spotify.com/track/1U1wrOyV4SotwDmFxKXqpN"
-    },
-    {
-      "added_at": "2026-11-19 04:23:21",
-      "album": {
         "name": "silkysmooth 01",
         "url": "https://open.spotify.com/album/0ozNLYHixaeddRLPLL9o8S"
       },
@@ -1463,6 +1447,22 @@
       "duration_ms": 126000,
       "name": "Narak",
       "url": "https://open.spotify.com/track/4inxQrdnjvlyphqdkRNufm"
+    },
+    {
+      "added_at": "2026-11-19 04:23:21",
+      "album": {
+        "name": "LOTTO - The 3rd Album Repackage",
+        "url": "https://open.spotify.com/album/4e75ohAqqgV3zgLn8qMxki"
+      },
+      "artists": [
+        {
+          "name": "EXO",
+          "url": "https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O"
+        }
+      ],
+      "duration_ms": 245189,
+      "name": "Monster - LDN Noise Creeper Bass Remix",
+      "url": "https://open.spotify.com/track/1U1wrOyV4SotwDmFxKXqpN"
     },
     {
       "added_at": "2026-11-19 04:23:21",
@@ -1595,30 +1595,6 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
-        "name": "All The People",
-        "url": "https://open.spotify.com/album/5xzfbBtV2iiQBBCcZwCU6w"
-      },
-      "artists": [
-        {
-          "name": "rom&BAAWLA",
-          "url": "https://open.spotify.com/artist/7dZtqcWfXuGDTyi1WLModI"
-        },
-        {
-          "name": "rom",
-          "url": "https://open.spotify.com/artist/75ybiVnYYHgBNx08VrIyLM"
-        },
-        {
-          "name": "BAAWLA",
-          "url": "https://open.spotify.com/artist/0jaVYitpvZqkDSpDXScIu2"
-        }
-      ],
-      "duration_ms": 259411,
-      "name": "PEOPLE (Stomping)",
-      "url": "https://open.spotify.com/track/7HbGe9tgbqhe6ZqrnAUY1P"
-    },
-    {
-      "added_at": "2026-11-19 04:23:21",
-      "album": {
         "name": "MOONLIGHT (MOTi Remix)",
         "url": "https://open.spotify.com/album/4n9rf9FyzaBtH9PvOyPrN2"
       },
@@ -1651,6 +1627,30 @@
       "duration_ms": 240093,
       "name": "\ubc45\ubc84\uc2a4",
       "url": "https://open.spotify.com/track/1OpphgmekEGEKf8yH4wP5u"
+    },
+    {
+      "added_at": "2026-11-19 04:23:21",
+      "album": {
+        "name": "All The People",
+        "url": "https://open.spotify.com/album/5xzfbBtV2iiQBBCcZwCU6w"
+      },
+      "artists": [
+        {
+          "name": "rom&BAAWLA",
+          "url": "https://open.spotify.com/artist/7dZtqcWfXuGDTyi1WLModI"
+        },
+        {
+          "name": "rom",
+          "url": "https://open.spotify.com/artist/75ybiVnYYHgBNx08VrIyLM"
+        },
+        {
+          "name": "BAAWLA",
+          "url": "https://open.spotify.com/artist/0jaVYitpvZqkDSpDXScIu2"
+        }
+      ],
+      "duration_ms": 259411,
+      "name": "PEOPLE (Stomping)",
+      "url": "https://open.spotify.com/track/7HbGe9tgbqhe6ZqrnAUY1P"
     },
     {
       "added_at": "2026-11-19 04:23:21",
@@ -1699,6 +1699,26 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
+        "name": "There For You (Club Mix)",
+        "url": "https://open.spotify.com/album/7meNcaWJISNWfOJv4gLv3Q"
+      },
+      "artists": [
+        {
+          "name": "Raiden",
+          "url": "https://open.spotify.com/artist/4YXNoMVTHRt01jYaKXTumJ"
+        },
+        {
+          "name": "Rob Adans",
+          "url": "https://open.spotify.com/artist/17ofLR1AMLtSrxZO8Ew8Eu"
+        }
+      ],
+      "duration_ms": 190238,
+      "name": "There For You - Club Mix",
+      "url": "https://open.spotify.com/track/4gObgFsFGdKd1qgNEYfNLt"
+    },
+    {
+      "added_at": "2026-11-19 04:23:21",
+      "album": {
         "name": "Butterfly",
         "url": "https://open.spotify.com/album/31mGG6ijRDvh5CccbgO8wT"
       },
@@ -1731,26 +1751,6 @@
       "duration_ms": 174000,
       "name": "Unstable",
       "url": "https://open.spotify.com/track/3r9wYjqmVN43nsJ52DSEpp"
-    },
-    {
-      "added_at": "2026-11-19 04:23:21",
-      "album": {
-        "name": "There For You (Club Mix)",
-        "url": "https://open.spotify.com/album/7meNcaWJISNWfOJv4gLv3Q"
-      },
-      "artists": [
-        {
-          "name": "Raiden",
-          "url": "https://open.spotify.com/artist/4YXNoMVTHRt01jYaKXTumJ"
-        },
-        {
-          "name": "Rob Adans",
-          "url": "https://open.spotify.com/artist/17ofLR1AMLtSrxZO8Ew8Eu"
-        }
-      ],
-      "duration_ms": 190238,
-      "name": "There For You - Club Mix",
-      "url": "https://open.spotify.com/track/4gObgFsFGdKd1qgNEYfNLt"
     },
     {
       "added_at": "2026-11-19 04:23:21",
@@ -1855,18 +1855,22 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
-        "name": "Bobblehead",
-        "url": "https://open.spotify.com/album/1LRZh4lHqOMMy08pf30KKK"
+        "name": "iScreaM Vol.32 : Impossible Remix",
+        "url": "https://open.spotify.com/album/7gkCgpkWn1jOOG4ndcwUjq"
       },
       "artists": [
         {
-          "name": "Didi Han",
-          "url": "https://open.spotify.com/artist/2j74J6dIUd8X3x6UKH3pZF"
+          "name": "RIIZE",
+          "url": "https://open.spotify.com/artist/2jOm3cYujQx6o1dxuiuqaX"
+        },
+        {
+          "name": "Darius",
+          "url": "https://open.spotify.com/artist/5vfEaoOBcK0Lzr07WN8KaK"
         }
       ],
-      "duration_ms": 276000,
-      "name": "Bobblehead",
-      "url": "https://open.spotify.com/track/05kLvFXcTKqNgQY9wtwqPQ"
+      "duration_ms": 211818,
+      "name": "Impossible - Darius Remix",
+      "url": "https://open.spotify.com/track/4NgEf8xlckRMfbi2RlQiaG"
     },
     {
       "added_at": "2026-11-19 04:23:21",
@@ -1891,22 +1895,18 @@
     {
       "added_at": "2026-11-19 04:23:21",
       "album": {
-        "name": "iScreaM Vol.32 : Impossible Remix",
-        "url": "https://open.spotify.com/album/7gkCgpkWn1jOOG4ndcwUjq"
+        "name": "Bobblehead",
+        "url": "https://open.spotify.com/album/1LRZh4lHqOMMy08pf30KKK"
       },
       "artists": [
         {
-          "name": "RIIZE",
-          "url": "https://open.spotify.com/artist/2jOm3cYujQx6o1dxuiuqaX"
-        },
-        {
-          "name": "Darius",
-          "url": "https://open.spotify.com/artist/5vfEaoOBcK0Lzr07WN8KaK"
+          "name": "Didi Han",
+          "url": "https://open.spotify.com/artist/2j74J6dIUd8X3x6UKH3pZF"
         }
       ],
-      "duration_ms": 211818,
-      "name": "Impossible - Darius Remix",
-      "url": "https://open.spotify.com/track/4NgEf8xlckRMfbi2RlQiaG"
+      "duration_ms": 276000,
+      "name": "Bobblehead",
+      "url": "https://open.spotify.com/track/05kLvFXcTKqNgQY9wtwqPQ"
     }
   ],
   "unique_name": "Electronii[K]",

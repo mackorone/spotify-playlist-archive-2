@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 
 > albums i plan to listen to eventually
 
-[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 805 songs - 2 day 4 hr 8 min
+[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 806 songs - 2 day 4 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -813,5 +813,6 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 | 803 | [Million Miles](https://open.spotify.com/track/4xdI8pbmdmECyTS1WeUt1K) | [Mirah](https://open.spotify.com/artist/5AZHg5fZjuN4FzGUnaiQcj) | [You Think It's Like This But Really It's Like This](https://open.spotify.com/album/2TBjVIWGpjU5J0VkKNq0Ff) | 1:55 |
 | 804 | [Butterfly](https://open.spotify.com/track/5G8jcebFaWIz3C2X0yDIxm) | [RAP](https://open.spotify.com/artist/4ek7HBx3DHvgnYo8vRXQm1) | [Navigator](https://open.spotify.com/album/5oFyhjlf4B03PxxH7cohFC) | 4:33 |
 | 805 | [Endless Cycle Pt\. 1: Repetition Nil](https://open.spotify.com/track/6UrpvL50LAU68412UuHba3) | [Parts & Labor](https://open.spotify.com/artist/1GBLRB4wLAQH8hq8Eu28uR) | [Set of All Sets](https://open.spotify.com/album/0qFVJgi4gXlFjQJhCUrlfh) | 6:54 |
+| 806 | [Eras](https://open.spotify.com/track/3SnUSENp5ZT4qd2w1hYjVC) | [Juana Molina](https://open.spotify.com/artist/76hliHkgP5eIbVqLT7NmQ3) | [Wed 21](https://open.spotify.com/album/59dIckHfS1m5AVBA3urboQ) | 4:24 |
 
-Snapshot ID: `AAAJ/m4gelLEZ4USsC2b4IYwJDwtX02V`
+Snapshot ID: `AAAJ/6A2YJLXqXtM2/iIxgNf1xoKJfta`

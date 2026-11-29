@@ -1,6 +1,6 @@
 {
   "description": "The very best in Scandifolk - from Icelandic blues rock to Norwegicana.",
-  "num_followers": 226253,
+  "num_followers": 226278,
   "original_name": "Nordic Folk",
   "owner": {
     "name": "Spotify",
@@ -499,6 +499,30 @@
     {
       "added_at": "2026-11-26 23:00:38",
       "album": {
+        "name": "Black Magic",
+        "url": "https://open.spotify.com/album/6hi4PpWER2tBbTCzQJPkJM"
+      },
+      "artists": [
+        {
+          "name": "Good Wild Gods",
+          "url": "https://open.spotify.com/artist/6XY9ZdPBtDFSHv4bRUW1E3"
+        },
+        {
+          "name": "Old Sea Brigade",
+          "url": "https://open.spotify.com/artist/6vUNwmljZAcn7tNtUoxG45"
+        },
+        {
+          "name": "Luke Sital-Singh",
+          "url": "https://open.spotify.com/artist/3Lw97gGh8bp1MftsYmwJHG"
+        }
+      ],
+      "duration_ms": 210026,
+      "name": "Black Magic",
+      "url": "https://open.spotify.com/track/6X5YclGknPL4zxirSAcxWQ"
+    },
+    {
+      "added_at": "2026-11-26 23:00:38",
+      "album": {
         "name": "I Miss You",
         "url": "https://open.spotify.com/album/0lLQNchoJCqE6R1ThbopDO"
       },
@@ -783,6 +807,38 @@
     {
       "added_at": "2026-11-26 23:00:38",
       "album": {
+        "name": "Hjertestikk",
+        "url": "https://open.spotify.com/album/0YpXGg6VmCrgFtUnMEC9aK"
+      },
+      "artists": [
+        {
+          "name": "Vepsestikk",
+          "url": "https://open.spotify.com/artist/3VnYLHFpI5sSnYQq0blOVP"
+        }
+      ],
+      "duration_ms": 171766,
+      "name": "Denne vinteren",
+      "url": "https://open.spotify.com/track/2WogVQnBoHEVC8DyKHNku7"
+    },
+    {
+      "added_at": "2026-11-26 23:00:38",
+      "album": {
+        "name": "Colors",
+        "url": "https://open.spotify.com/album/5gYt9wiCn8FXxQhu58Rrbv"
+      },
+      "artists": [
+        {
+          "name": "The Tallest Man On Earth",
+          "url": "https://open.spotify.com/artist/2BpAc5eK7Rz5GAwSp9UYXa"
+        }
+      ],
+      "duration_ms": 315000,
+      "name": "Colors",
+      "url": "https://open.spotify.com/track/7eWLaTshSGOtQJ2KHoNEZZ"
+    },
+    {
+      "added_at": "2026-11-26 23:00:38",
+      "album": {
         "name": "GUTWORK",
         "url": "https://open.spotify.com/album/19jfPmJsR2KHzZF9Wq9k9F"
       },
@@ -799,22 +855,6 @@
     {
       "added_at": "2026-11-26 23:00:38",
       "album": {
-        "name": "In The Silver Wire Up The Hill",
-        "url": "https://open.spotify.com/album/6zv6dXI5a3UU1hbsHAIbhx"
-      },
-      "artists": [
-        {
-          "name": "The Tallest Man On Earth",
-          "url": "https://open.spotify.com/artist/2BpAc5eK7Rz5GAwSp9UYXa"
-        }
-      ],
-      "duration_ms": 222066,
-      "name": "In The Silver Wire Up The Hill",
-      "url": "https://open.spotify.com/track/0F6mh0uFBlp9ZooThw0x8L"
-    },
-    {
-      "added_at": "2026-11-26 23:00:38",
-      "album": {
         "name": "Feels like That",
         "url": "https://open.spotify.com/album/74iE9zshOGQsSLWsAtmPlq"
       },
@@ -827,22 +867,6 @@
       "duration_ms": 216955,
       "name": "Feels like That",
       "url": "https://open.spotify.com/track/6odNsNmG4RJbxIkNBe9otp"
-    },
-    {
-      "added_at": "2026-11-26 23:00:38",
-      "album": {
-        "name": "Hjertestikk",
-        "url": "https://open.spotify.com/album/0YpXGg6VmCrgFtUnMEC9aK"
-      },
-      "artists": [
-        {
-          "name": "Vepsestikk",
-          "url": "https://open.spotify.com/artist/3VnYLHFpI5sSnYQq0blOVP"
-        }
-      ],
-      "duration_ms": 171766,
-      "name": "Denne vinteren",
-      "url": "https://open.spotify.com/track/2WogVQnBoHEVC8DyKHNku7"
     },
     {
       "added_at": "2026-11-26 23:00:38",
@@ -879,8 +903,8 @@
     {
       "added_at": "2026-11-26 23:00:38",
       "album": {
-        "name": "Colors",
-        "url": "https://open.spotify.com/album/5gYt9wiCn8FXxQhu58Rrbv"
+        "name": "In The Silver Wire Up The Hill",
+        "url": "https://open.spotify.com/album/6zv6dXI5a3UU1hbsHAIbhx"
       },
       "artists": [
         {
@@ -888,9 +912,9 @@
           "url": "https://open.spotify.com/artist/2BpAc5eK7Rz5GAwSp9UYXa"
         }
       ],
-      "duration_ms": 315000,
-      "name": "Colors",
-      "url": "https://open.spotify.com/track/7eWLaTshSGOtQJ2KHoNEZZ"
+      "duration_ms": 222066,
+      "name": "In The Silver Wire Up The Hill",
+      "url": "https://open.spotify.com/track/0F6mh0uFBlp9ZooThw0x8L"
     },
     {
       "added_at": "2026-11-26 23:00:38",
@@ -947,18 +971,18 @@
     {
       "added_at": "2026-11-26 23:00:38",
       "album": {
-        "name": "v\u00e1r",
-        "url": "https://open.spotify.com/album/4Fy4CcZQ4WpfmRjfNmQMZF"
+        "name": "Flocken",
+        "url": "https://open.spotify.com/album/4MyMfVZHF2k9Uh9UBmNmuK"
       },
       "artists": [
         {
-          "name": "Fay Wildhagen",
-          "url": "https://open.spotify.com/artist/7lu3ibFfJWrm1X1eLLRz2P"
+          "name": "Sofia HK",
+          "url": "https://open.spotify.com/artist/4UH2w0k8p6S7FeWcYApB8Y"
         }
       ],
-      "duration_ms": 231586,
-      "name": "v\u00e1r",
-      "url": "https://open.spotify.com/track/34iSLP2Qs7dH4BZqP0Bj9U"
+      "duration_ms": 246573,
+      "name": "F\u00e5glarna",
+      "url": "https://open.spotify.com/track/718tXovEnKbCe9z4KymCMp"
     },
     {
       "added_at": "2026-11-26 23:00:38",
@@ -975,22 +999,6 @@
       "duration_ms": 234773,
       "name": "Deliver Me From Trying",
       "url": "https://open.spotify.com/track/7hYvMqoqHqoow0XRJ6RCNk"
-    },
-    {
-      "added_at": "2026-11-26 23:00:38",
-      "album": {
-        "name": "Wild Geese, Wild Love / Day 2000 Awake",
-        "url": "https://open.spotify.com/album/66GZtWDeK1hpl8runVWZQB"
-      },
-      "artists": [
-        {
-          "name": "Amanda Bergman",
-          "url": "https://open.spotify.com/artist/4FmkyL0ggkDBUUoPzBlo80"
-        }
-      ],
-      "duration_ms": 323386,
-      "name": "Wild Geese, Wild Love",
-      "url": "https://open.spotify.com/track/6AKLCejap9zRZ4QDKyrmSR"
     }
   ],
   "unique_name": "Nordic Folk",

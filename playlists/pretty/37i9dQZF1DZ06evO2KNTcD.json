@@ -1,12 +1,12 @@
 {
   "description": "This is Jae Stephens. The essential tracks, all in one playlist.",
-  "num_followers": 776,
+  "num_followers": 777,
   "original_name": "This Is Jae Stephens",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awd2gAAAAACXB/ArPWE0fr70U7roHAvI",
+  "snapshot_id": "awjIAAAAAAC0WLJy/96uxHHgCIEyuPeG",
   "tracks": [
     {
       "added_at": null,
@@ -203,22 +203,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "if You Feel",
-        "url": "https://open.spotify.com/album/3MbutmdmYVZkJet5KXtALG"
+        "name": "High My Name Is",
+        "url": "https://open.spotify.com/album/1b9Zonmd4gMhp2BILQ9DiV"
       },
       "artists": [
-        {
-          "name": "Xavier Om\u00e4r",
-          "url": "https://open.spotify.com/artist/3UjPnt2nRmw10N58bBeNOg"
-        },
         {
           "name": "Jae Stephens",
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 166266,
-      "name": "All Our Time (feat. Jae Stephens)",
-      "url": "https://open.spotify.com/track/1cYVwtYE0OD7gn8GnD4H6X"
+      "duration_ms": 175923,
+      "name": "High My Name Is",
+      "url": "https://open.spotify.com/track/7CtGIu3D2Xid9UgnHzE8pO"
     },
     {
       "added_at": null,
@@ -255,18 +251,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "High My Name Is",
-        "url": "https://open.spotify.com/album/1b9Zonmd4gMhp2BILQ9DiV"
+        "name": "if You Feel",
+        "url": "https://open.spotify.com/album/3MbutmdmYVZkJet5KXtALG"
       },
       "artists": [
+        {
+          "name": "Xavier Om\u00e4r",
+          "url": "https://open.spotify.com/artist/3UjPnt2nRmw10N58bBeNOg"
+        },
         {
           "name": "Jae Stephens",
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 175923,
-      "name": "High My Name Is",
-      "url": "https://open.spotify.com/track/7CtGIu3D2Xid9UgnHzE8pO"
+      "duration_ms": 166266,
+      "name": "All Our Time (feat. Jae Stephens)",
+      "url": "https://open.spotify.com/track/1cYVwtYE0OD7gn8GnD4H6X"
     },
     {
       "added_at": null,
@@ -296,9 +296,9 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 164213,
-      "name": "Attaboy!",
-      "url": "https://open.spotify.com/track/2od27hqOQR9ubwrlvtlNzT"
+      "duration_ms": 162880,
+      "name": "Gymnastics",
+      "url": "https://open.spotify.com/track/7INNlrhPUi7qXVS6IcjXKt"
     },
     {
       "added_at": null,
@@ -360,9 +360,9 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 162880,
-      "name": "Gymnastics",
-      "url": "https://open.spotify.com/track/7INNlrhPUi7qXVS6IcjXKt"
+      "duration_ms": 180986,
+      "name": "I Miss The City",
+      "url": "https://open.spotify.com/track/1DtFAi39Pgv6lorHIHRwXl"
     },
     {
       "added_at": null,
@@ -376,9 +376,9 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 189395,
-      "name": "WET",
-      "url": "https://open.spotify.com/track/1Wb8kMQTcZmoMo9faO7oyA"
+      "duration_ms": 178573,
+      "name": "Boyfriend Forever",
+      "url": "https://open.spotify.com/track/6o4tdluxrx4gDOyuweL866"
     },
     {
       "added_at": null,

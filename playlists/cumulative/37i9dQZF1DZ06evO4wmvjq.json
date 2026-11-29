@@ -812,7 +812,7 @@
       ],
       "date_added": "2022-06-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 293573,
       "name": "Barabas",
       "url": "https://open.spotify.com/track/1lc7hX8e7HtG3yMSTqukkc"
@@ -3150,7 +3150,7 @@
       ],
       "date_added": "2022-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 80146,
       "name": "Music for the Gift: Part 4",
       "url": "https://open.spotify.com/track/4eOHeZ791CWqwQOvPmtIoE"
@@ -3248,6 +3248,36 @@
       "duration_ms": 208573,
       "name": "Never Leave I",
       "url": "https://open.spotify.com/track/4ugg7r7tPt0TmuFSmYq7Yk"
+    },
+    {
+      "album": {
+        "name": "nimana",
+        "url": "https://open.spotify.com/album/2wVXwRkpHltQxpqi4O69TV"
+      },
+      "artists": [
+        {
+          "name": "Massimo Pupillo",
+          "url": "https://open.spotify.com/artist/0ts4LKLXcAwnSJXUaq7jJl"
+        },
+        {
+          "name": "Nicola Manzan",
+          "url": "https://open.spotify.com/artist/0bXoG3AlpED9dxM9AsfShG"
+        },
+        {
+          "name": "Marc Urselli",
+          "url": "https://open.spotify.com/artist/3cBpxBm8Imq1ZLgXapUYuN"
+        },
+        {
+          "name": "Terry Riley",
+          "url": "https://open.spotify.com/artist/7DnLQaXsqcYkgm0nyDrB3r"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 1897404,
+      "name": "Nimana Ekam",
+      "url": "https://open.spotify.com/track/71qJQFWrqDxbvH75aGUZRp"
     },
     {
       "album": {
@@ -3976,7 +4006,7 @@
       ],
       "date_added": "2024-08-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 263333,
       "name": "Return of the Dream Collector",
       "url": "https://open.spotify.com/track/6tmuAcOPeARh6Kmffi8FSf"
@@ -4332,7 +4362,7 @@
       ],
       "date_added": "2022-11-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-10",
+      "date_removed": null,
       "duration_ms": 613746,
       "name": "Sunrise Of The Planetary Dream Collector - 1985 Version",
       "url": "https://open.spotify.com/track/5RQlKEz672VrGewNyimvbs"
@@ -4662,7 +4692,7 @@
       ],
       "date_added": "2022-10-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 566400,
       "name": "The Harp of New Albion: VIII. The Magic Knot Waltz",
       "url": "https://open.spotify.com/track/07Ug3dg1bkX12uUrmioMKj"

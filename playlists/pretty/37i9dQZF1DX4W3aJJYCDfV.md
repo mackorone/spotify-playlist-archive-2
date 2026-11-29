@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 
 > Brand new music from Barry Can't Swim & Erick the Architect, Travis Scott, Bella Kay, D'Angelo and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,041,552 likes - 99 songs - 5 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,041,517 likes - 99 songs - 5 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -85,7 +85,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 75 | [Sun](https://open.spotify.com/track/7CY58OuR657O5OUvDYSX0B) | [Archie Holmes](https://open.spotify.com/artist/1FAe23gB6feByMu2oQUI4J) | [Sun](https://open.spotify.com/album/4q18lso1xAmg5gmKjGRwiM) | 4:00 |
 | 76 | [DEAD IN AMERICA](https://open.spotify.com/track/0o7tQe55Hz0BwcFF4M5QdN) | [NOAHFINNCE](https://open.spotify.com/artist/6y7T3BaNMGAYgRbATEq4cM) | [DEAD IN AMERICA](https://open.spotify.com/album/4sSgxC5soMgkze7onA4WIz) | 2:44 |
 | 77 | [Selva](https://open.spotify.com/track/7hn2E4693x2N6UIEEkaQxM) | [Conducta](https://open.spotify.com/artist/1lMcg4Y7nW5hHgIVsN9Shn), [AKA AFK](https://open.spotify.com/artist/1ZEPj2UWxPZEELctnTNRca) | [Selva](https://open.spotify.com/album/66tujgOQK5e9wfpEMOtzCj) | 2:54 |
-| 78 | [A Million Ways \(feat\. Nolais\)](https://open.spotify.com/track/4eXLirlZfVpWcXY75UvXAq) | [N8tive](https://open.spotify.com/artist/3TFkBnOgExKva6GvdF2ZL2), [Nolais](https://open.spotify.com/artist/1oUVVaNAeBZ6w6unHvNUCF) | [A Million Ways \(feat\. Nolais\)](https://open.spotify.com/album/1XaPUrsMD6AZj1vhgyrRoT) | 2:59 |
+| 78 | [a million ways \(feat\. Nolais\)](https://open.spotify.com/track/4eXLirlZfVpWcXY75UvXAq) | [N8tive](https://open.spotify.com/artist/3TFkBnOgExKva6GvdF2ZL2), [Nolais](https://open.spotify.com/artist/1oUVVaNAeBZ6w6unHvNUCF) | [a million ways \(feat\. Nolais\)](https://open.spotify.com/album/1XaPUrsMD6AZj1vhgyrRoT) | 2:59 |
 | 79 | [Mitsubishi](https://open.spotify.com/track/5XYQSJNuTtZYcndBeWWBcy) | [Friedberg](https://open.spotify.com/artist/0lqPfG8vAR30UX3cWDbCEn) | [Mitsubishi](https://open.spotify.com/album/2YfhqE39VRMHtgJStHe7BF) | 2:37 |
 | 80 | [People Of Music](https://open.spotify.com/track/4Wh8fM21K8uCrwIyPJoJ6T) | [Girls Don't Sync](https://open.spotify.com/artist/4SluGaQhJuMDsRRMf1PWKT) | [People Of Music](https://open.spotify.com/album/3cXbiLn79JEvTA59kEToUE) | 2:34 |
 | 81 | [Controller](https://open.spotify.com/track/7p21jeooUSXecIgpzGtrpj) | [Karma Kid](https://open.spotify.com/artist/2X2cDFal9ci8yS5FDHYZv2) | [Controller](https://open.spotify.com/album/7L4oKY3c1oIEszbVfDPLkX) | 3:02 |

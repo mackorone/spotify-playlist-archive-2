@@ -9,7 +9,7 @@
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [Back At One](https://open.spotify.com/track/6mwA6YiKDjAUG8kWvRRUPh) | [Brian McKnight](https://open.spotify.com/artist/6k0IBR0lU42s2GYpNX7kA9) | [Back At One](https://open.spotify.com/album/0ZnKlkQrZb1xDbT8bmPSjo) | 4:23 | 2025-10-03 |  |
-| [Beautiful People](https://open.spotify.com/track/4rMCvdNWp9IvvDJYyUfxyl) | [Melanie](https://open.spotify.com/artist/6sOP8RUFR0q0nBOBOXGdBK) | [Melanie](https://open.spotify.com/album/7FILgHPzzWR6L4GCnS4o7x) | 3:35 | 2025-10-03 |  |
+| [Beautiful People](https://open.spotify.com/track/4rMCvdNWp9IvvDJYyUfxyl) | [Melanie](https://open.spotify.com/artist/2MzOGzjq2RlKp6sFPW46UI) | [Melanie](https://open.spotify.com/album/7FILgHPzzWR6L4GCnS4o7x) | 3:35 | 2025-10-03 |  |
 | [Corridor of Dreams](https://open.spotify.com/track/6fsUCTTpTbfREHoAR89Zcl) | [The Cleaners From Venus](https://open.spotify.com/artist/7ppwXAQNWfPDGu22hCk5Yr) | [Midnight Cleaners](https://open.spotify.com/album/0pMgdGYL1d7YfLZ6Y2PYLG) | 5:10 | 2025-10-03 |  |
 | [Dawn](https://open.spotify.com/track/3bnG8Tl63Fg1bZ7JochUDQ) | [Nala Sinephro](https://open.spotify.com/artist/2h5syT5XdsQgKLq8Yn1klO) | [The Smashing Machine \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3LPmqGCKhFHS5Fw8WyaKY8) | 2:14 | 2025-10-03 |  |
 | [Dawn II](https://open.spotify.com/track/2spRx4wRN2ZM3CZdbgGGw4) | [Nala Sinephro](https://open.spotify.com/artist/2h5syT5XdsQgKLq8Yn1klO) | [The Smashing Machine \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3LPmqGCKhFHS5Fw8WyaKY8) | 1:07 | 2025-10-03 |  |

@@ -1,12 +1,12 @@
 {
   "description": "This is Amy Winehouse. The essential tracks, all in one playlist.",
-  "num_followers": 1211324,
+  "num_followers": 1211339,
   "original_name": "This Is Amy Winehouse",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awd2gAAAAABMXwnQlqBZ8lW/IrVj/YyI",
+  "snapshot_id": "awjIAAAAAAAxZhhcf4iXBGVgulagki68",
   "tracks": [
     {
       "added_at": null,
@@ -592,9 +592,9 @@
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
         }
       ],
-      "duration_ms": 254727,
-      "name": "Amy Amy Amy",
-      "url": "https://open.spotify.com/track/6lX3i8dl8gsWMfaUIgcOl6"
+      "duration_ms": 317013,
+      "name": "In My Bed",
+      "url": "https://open.spotify.com/track/2TfIuZiaQK2I6Dsn0GxxdN"
     },
     {
       "added_at": null,
@@ -660,9 +660,9 @@
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
         }
       ],
-      "duration_ms": 317013,
-      "name": "In My Bed",
-      "url": "https://open.spotify.com/track/2TfIuZiaQK2I6Dsn0GxxdN"
+      "duration_ms": 254727,
+      "name": "Amy Amy Amy",
+      "url": "https://open.spotify.com/track/6lX3i8dl8gsWMfaUIgcOl6"
     },
     {
       "added_at": null,
@@ -703,22 +703,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sirens of Song",
-        "url": "https://open.spotify.com/album/6V2rjEdJenqFpZDug9maSA"
+        "name": "Life Is Good",
+        "url": "https://open.spotify.com/album/4tpG2K3nqcrFNGBikX3dc0"
       },
       "artists": [
         {
-          "name": "Jools Holland",
-          "url": "https://open.spotify.com/artist/6eLbRJP12OhyvUv4ntto4e"
+          "name": "Nas",
+          "url": "https://open.spotify.com/artist/20qISvAhX20dpIbOOzGK3q"
         },
         {
           "name": "Amy Winehouse",
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
         }
       ],
-      "duration_ms": 165440,
-      "name": "Monkey Man",
-      "url": "https://open.spotify.com/track/5JSJQNIlsfrfuXhjKTAfDa"
+      "duration_ms": 356466,
+      "name": "Cherry Wine",
+      "url": "https://open.spotify.com/track/4K7jd5Wm09iF9xum3gfExb"
     },
     {
       "added_at": null,
@@ -739,22 +739,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Life Is Good",
-        "url": "https://open.spotify.com/album/4tpG2K3nqcrFNGBikX3dc0"
+        "name": "Sirens of Song",
+        "url": "https://open.spotify.com/album/6V2rjEdJenqFpZDug9maSA"
       },
       "artists": [
         {
-          "name": "Nas",
-          "url": "https://open.spotify.com/artist/20qISvAhX20dpIbOOzGK3q"
+          "name": "Jools Holland",
+          "url": "https://open.spotify.com/artist/6eLbRJP12OhyvUv4ntto4e"
         },
         {
           "name": "Amy Winehouse",
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
         }
       ],
-      "duration_ms": 356466,
-      "name": "Cherry Wine",
-      "url": "https://open.spotify.com/track/4K7jd5Wm09iF9xum3gfExb"
+      "duration_ms": 165440,
+      "name": "Monkey Man",
+      "url": "https://open.spotify.com/track/5JSJQNIlsfrfuXhjKTAfDa"
     },
     {
       "added_at": null,

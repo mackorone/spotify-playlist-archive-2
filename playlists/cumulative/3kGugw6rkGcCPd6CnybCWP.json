@@ -2853,6 +2853,24 @@
     },
     {
       "album": {
+        "name": "Las cuerdas de Poch\u00e9",
+        "url": "https://open.spotify.com/album/4zDdcvw8AEQ47IEqdEza8c"
+      },
+      "artists": [
+        {
+          "name": "Heberto Jos\u00e9 Borjas",
+          "url": "https://open.spotify.com/artist/23T2ntMA44RkXCo7Ez67cj"
+        }
+      ],
+      "date_added": "2026-11-28",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 368843,
+      "name": "El blues de la alfombra",
+      "url": "https://open.spotify.com/track/1kCzTF1Jrs2obY25ni4khc"
+    },
+    {
+      "album": {
         "name": "Elephant",
         "url": "https://open.spotify.com/album/2rczZm3w9D610sdyrezjbj"
       },

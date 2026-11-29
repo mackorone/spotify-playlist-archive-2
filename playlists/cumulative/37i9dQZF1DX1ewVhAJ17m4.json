@@ -1537,6 +1537,24 @@
     },
     {
       "album": {
+        "name": "But What If I'm James Dean Instead?",
+        "url": "https://open.spotify.com/album/5S1NrsCzwtdBEEtiRy3iEt"
+      },
+      "artists": [
+        {
+          "name": "Uninvited",
+          "url": "https://open.spotify.com/artist/5q0XJRqusj0KaNKwLVSVQn"
+        }
+      ],
+      "date_added": "2026-10-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240919,
+      "name": "But What If I'm James Dean Instead?",
+      "url": "https://open.spotify.com/track/39BjQKxyQvl2mpffBlG9Ib"
+    },
+    {
+      "album": {
         "name": "Butterfly Effect",
         "url": "https://open.spotify.com/album/5jW6VyljLO6aTkOp9cAP4L"
       },
@@ -10888,7 +10906,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 175490,
       "name": "The Preacher",
       "url": "https://open.spotify.com/track/25Qkn1Kz6aEIdtSw09zVfp"

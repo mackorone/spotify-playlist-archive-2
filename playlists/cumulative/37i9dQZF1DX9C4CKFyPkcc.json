@@ -633,6 +633,28 @@
     },
     {
       "album": {
+        "name": "Buon Natale",
+        "url": "https://open.spotify.com/album/5Uvk1vworTJDh3zGRjalHC"
+      },
+      "artists": [
+        {
+          "name": "Ri-An",
+          "url": "https://open.spotify.com/artist/0q8s2UD3GPKFfYuXWbvRVo"
+        },
+        {
+          "name": "Circa83",
+          "url": "https://open.spotify.com/artist/3ZvKUoOkDLGSaQxmeB1YLu"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163809,
+      "name": "Buon Natale",
+      "url": "https://open.spotify.com/track/3t90qgPFSqMWIRLtgVg2EE"
+    },
+    {
+      "album": {
         "name": "A Timeless Christmas",
         "url": "https://open.spotify.com/album/3F5Wb3mMFiioGLmZxyYxQ8"
       },
@@ -3324,7 +3346,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 238035,
       "name": "I'll Be Home for Christmas",
       "url": "https://open.spotify.com/track/4M5GbodfdvyNQVM07mxnzb"
@@ -7410,7 +7432,7 @@
       ],
       "date_added": "2025-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 186504,
       "name": "The Reason",
       "url": "https://open.spotify.com/track/2BUwLEvVRroAzf4YIZi7Uu"
@@ -7584,6 +7606,24 @@
       "duration_ms": 188517,
       "name": "This Christmas",
       "url": "https://open.spotify.com/track/7ymACyIlTg1ZTTRoZdnPAN"
+    },
+    {
+      "album": {
+        "name": "This Christmas Morning",
+        "url": "https://open.spotify.com/album/349UrjogHO1O4815x2Jnrv"
+      },
+      "artists": [
+        {
+          "name": "Olivia Lane",
+          "url": "https://open.spotify.com/artist/3Og5as5vV5n1iTR5iaNNZ6"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221317,
+      "name": "This Christmas Morning",
+      "url": "https://open.spotify.com/track/42ywj37chRkSe1EDOKrylx"
     },
     {
       "album": {

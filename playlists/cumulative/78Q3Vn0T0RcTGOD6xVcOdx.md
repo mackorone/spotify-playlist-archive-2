@@ -4,7 +4,7 @@
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-457 songs - 1 day 2 hr 29 min
+462 songs - 1 day 2 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@
 | [Bleed in blue](https://open.spotify.com/track/5PKgkkEaPzCPOpJBK4xOgR) | [Maikena](https://open.spotify.com/artist/3TUk7MTBTrppDVJuCg6YzY) | [Bleed in blue](https://open.spotify.com/album/6HdDahzDxvPSdxxMQqODew) | 4:15 | 2026-06-13 | 2026-10-08 |
 | [blue](https://open.spotify.com/track/3be9ACTxtcL6Zm4vJRUiPG) | [yung kai](https://open.spotify.com/artist/6zO1dZ40fTZ5hY9NnnRJSk) | [blue](https://open.spotify.com/album/5aelly3dAJd7yZlgUHpLBw) | 3:34 | 2025-01-24 | 2026-06-12 |
 | [Bomba](https://open.spotify.com/track/6wpWGtuNZBoEwSFcm4WDSG) | [Hades THC](https://open.spotify.com/artist/3mZWdB1lqbnwVVwMhn8X2r) | [Bomba](https://open.spotify.com/album/0tlnzKPEMBIepJxRspaZt5) | 2:16 | 2025-04-18 | 2026-04-06 |
+| [Bonjour](https://open.spotify.com/track/3FjHnJUYkCVLfIrnesxPh2) | [Djy Juicy](https://open.spotify.com/artist/5d9eAkjAA7LgnkGG4PCrnQ) | [Bonjour](https://open.spotify.com/album/5gR3vezFwL3VLMAGSeHf33) | 8:10 | 2026-11-28 |  |
 | [Boreal Wake](https://open.spotify.com/track/6HbyojRPm982zZS7PMl0N9) | [Orika](https://open.spotify.com/artist/7rnEq0GZPQ02CUMQMxJ1ID), [Desert Lines](https://open.spotify.com/artist/3lw7xL8DPKCNqu3Dnu0yQT), [Taruun](https://open.spotify.com/artist/0H757tDqb7XUrWP0ipzYvG) | [Biorhythm](https://open.spotify.com/album/1qPTiF9acp1cL5TGOmg2BW) | 5:07 | 2026-06-13 | 2026-10-08 |
 | [Botella de cristal](https://open.spotify.com/track/4TLNgiTsDM9QHnsFmSEDT0) | [Diversos Ds](https://open.spotify.com/artist/4JaKyrZuiYF8o7sc8FqX1J) | [Botella de cristal](https://open.spotify.com/album/47YPi3DxD0DVOSjjYMWALe) | 3:19 | 2025-07-01 | 2026-04-06 |
 | [Bottle](https://open.spotify.com/track/0ALEEEJpa5IrHiDHChwxzD) | [Will Bug](https://open.spotify.com/artist/787owa96ARxJr783hk9PxH) | [Bottle](https://open.spotify.com/album/7A9FCoPUovvrhJhIZk9SNh) | 2:47 | 2025-01-26 | 2026-06-12 |
@@ -196,6 +197,7 @@
 | [I Want It All](https://open.spotify.com/track/7Fz6tWUxIZBR9sh3DlvEcd) | [Blue Scarr](https://open.spotify.com/artist/1gTOD1oLGnXEK81NvlQWSi) | [I Want It All](https://open.spotify.com/album/5i92y6ZZ6zS9HlE4IaP5zc) | 2:48 | 2026-11-27 |  |
 | [I'll Follow](https://open.spotify.com/track/30EGgezbFTSZ2RBI2Zhcs5) | [BOLO BOIS](https://open.spotify.com/artist/5xQVUYIGVCMe8cBEqYWZWO) | [I'll Follow](https://open.spotify.com/album/0YGDdfOPnLNsK6te5whKYy) | 3:56 | 2026-11-26 |  |
 | [Ibele Gp](https://open.spotify.com/track/3ZxeKmMgCPglHis7XLbbV3) | [Forza 105](https://open.spotify.com/artist/2QmemftpXMO8jXYenNxWmI) | [Ibele Gp](https://open.spotify.com/album/7KXR6dxy4MA4q8uwJv9NJ1) | 4:40 | 2026-11-21 |  |
+| [In Him](https://open.spotify.com/track/71mRfDtCL7VrtVRp1FkUUm) | [Ninijegz](https://open.spotify.com/artist/6VhnhcBYkzX5pq1Iagtfok) | [In Him](https://open.spotify.com/album/54ZUw6JzR4PhoccaCW7rzB) | 3:02 | 2026-11-28 |  |
 | [Inconfundible](https://open.spotify.com/track/5cpxp9quQreC2AVjzzJulx) | [Lucas Mira](https://open.spotify.com/artist/6kJTpZfDoQfiBF1qim6Qy8) | [Inconfundible](https://open.spotify.com/album/2IC8E1ZL9E44HJsOPtklsF) | 3:37 | 2026-01-09 | 2026-04-06 |
 | [Inmune a Tu Veneno](https://open.spotify.com/track/6X2AeXnTQlRbo3Gqpb1j1P) | [LIUBO MIRA](https://open.spotify.com/artist/04YU4zYJaZXvCzAQNhrpsn) | [Corazón Programable](https://open.spotify.com/album/3CHzef5RiMMDRyTdyspNgZ) | 2:41 | 2026-06-17 | 2026-10-08 |
 | [Irie Kilele](https://open.spotify.com/track/0nn77exK1ErfF5sP2EyznA) | [Munna Sound System](https://open.spotify.com/artist/6KqgD2tDajHkchXY1kgMsv) | [Irie Kilele](https://open.spotify.com/album/5Q9tzgoXsn0qSjcJ9ccDQI) | 2:50 | 2025-04-07 | 2026-04-06 |
@@ -227,6 +229,7 @@
 | [Listen To The Music](https://open.spotify.com/track/3AL3IiWCwFgyBXOl7wI8eJ) | [Ultra Funkular Sound](https://open.spotify.com/artist/0JTRg5WSk5K5E2GBRZzRVN) | [Listen To The Music](https://open.spotify.com/album/5UsgZcXieIlFKrN9RBn7NI) | 2:14 | 2026-09-15 |  |
 | [Lo Imposible](https://open.spotify.com/track/2737YHqIcjnFxegOQSV8CF) | [David Balmes](https://open.spotify.com/artist/58QviqNC5ugAlAKbP1ilBE) | [Lo Imposible](https://open.spotify.com/album/5CkYQlHQBcvuoKLH6RDICU) | 3:15 | 2025-04-15 | 2026-04-06 |
 | [Loco](https://open.spotify.com/track/63EQbNhgaih4yg5412usWG) | [Neton Vega](https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa) | [Loco](https://open.spotify.com/album/1vNUD9sUBRHFFQiwYZm232) | 3:06 | 2025-01-24 | 2026-06-12 |
+| [Looking Glass](https://open.spotify.com/track/4hNY5a2IyPhGP3L1pmxzIz) | [Little Minutes](https://open.spotify.com/artist/6mUIMAzbR8LBxkFMVv5LRr) | [Looking Glass](https://open.spotify.com/album/1M7S5wDIpV74wryVCsXLa8) | 4:11 | 2026-11-28 |  |
 | [Los Días Que Pasan](https://open.spotify.com/track/7eTRf5Zv9DEKWIOwizRemP) | [Bautista Stocchi](https://open.spotify.com/artist/2AxLb5luLJ38OVyBrh24VN) | [Humo](https://open.spotify.com/album/6N89nT1jqqUcwXanNtolv6) | 3:42 | 2025-08-20 | 2026-04-06 |
 | [Love lasts less than a Netflix subscription \. \- Live](https://open.spotify.com/track/0KkVeWwEBwAhHNJ4FF10mH) | [Oscar Cirac Molina](https://open.spotify.com/artist/6yZRTIETqBAOYn0ApSNWjq) | [Live the Thunder](https://open.spotify.com/album/2hYvIuG6II3Lnfsq2Lw8Xd) | 3:46 | 2025-10-24 | 2026-04-06 |
 | [Love Somebody](https://open.spotify.com/track/7hR22TOX3RorxJPcsz5Wbo) | [Morgan Wallen](https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM) | [Love Somebody](https://open.spotify.com/album/0TxewlKVKdpP18dGg279ep) | 3:24 | 2025-01-24 | 2026-06-12 |
@@ -335,6 +338,7 @@
 | [Quiero y No Quiero](https://open.spotify.com/track/1JniqT1YS5hqhFOjxxI8eo) | [Sospechosa Lavanda](https://open.spotify.com/artist/30eVkHueRxh0f7cUxW4de2) | [Fuego de 2](https://open.spotify.com/album/4htsAdw4LQkHqLVD0bZ3Ob) | 3:21 | 2025-05-11 | 2026-04-06 |
 | [Qué Pasaría...](https://open.spotify.com/track/0l0vcZMU7AOeQmUIREoI2U) | [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq), [Bad Bunny](https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X) | [Cosa Nuestra](https://open.spotify.com/album/0aX0UXrHG2ceYIxTQcqJdA) | 3:11 | 2025-01-24 | 2026-06-12 |
 | [RAW](https://open.spotify.com/track/2nM9yMJ6gm7jRyfqMN7hkM) | [Kamy](https://open.spotify.com/artist/2i03xVEyzsYwm84ifehJUS) | [RAW](https://open.spotify.com/album/7A9G1kwjbcX9DN50MpDpW6) | 3:48 | 2025-02-01 | 2026-06-12 |
+| [Ready Pa Mi](https://open.spotify.com/track/0PvUdcCiEav7M7ZUByqTpO) | [Mao G](https://open.spotify.com/artist/2E8MOIUNo3M8GvoRQfSi0A), [BLCKMASTERZ](https://open.spotify.com/artist/7tMydiIZklJqoNHSXi8gQr), [Fastieonthebeat](https://open.spotify.com/artist/5YwiyrMBfJuuxY6ZDkaAMW) | [Ready Pa Mi](https://open.spotify.com/album/0R2DgxAihYgPiNH3uEgAb1) | 2:34 | 2026-11-28 |  |
 | [Real Man](https://open.spotify.com/track/0OpC8hRrbsh24taKOsQBEX) | [beabadoobee](https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB) | [This Is How Tomorrow Moves](https://open.spotify.com/album/5oT7xqbRbQCevZ0XC5aBFu) | 2:40 | 2025-01-24 | 2026-06-12 |
 | [Reemplazable](https://open.spotify.com/track/3bl3XzOALNcGOa4XgnyIXH) | [Smich](https://open.spotify.com/artist/1NJJAm9K4kishJ8O0YGjql) | [Reemplazable](https://open.spotify.com/album/7iPjwCB2lnbeYZLNP1dCsm) | 3:08 | 2025-08-05 | 2026-04-06 |
 | [Reggae for the World](https://open.spotify.com/track/1lXPq9ayDnRH0QPWS88PR3) | [IRIEVO](https://open.spotify.com/artist/3Vb7VRu0ORaZBDxWnN9lC6) | [Reggae for the World](https://open.spotify.com/album/1C7EsppvUR508Cm0p9YNoA) | 3:45 | 2026-11-22 |  |
@@ -383,6 +387,7 @@
 | [Stargazing](https://open.spotify.com/track/3Vr3zh0r7ALn8VLqCiRR10) | [Myles Smith](https://open.spotify.com/artist/3bO19AOone0ubCsfDXDtYt) | [Stargazing](https://open.spotify.com/album/3VNxRarx9HUI5w7DHv0TBj) | 2:52 | 2025-01-24 | 2026-06-12 |
 | [Sticky \(feat\. GloRilla, Sexyy Red & Lil Wayne\)](https://open.spotify.com/track/3tFed7YsjGnIfxeLEQwx3R) | [Tyler, The Creator](https://open.spotify.com/artist/4V8LLVI7PbaPR0K2TGSxFF), [GloRilla](https://open.spotify.com/artist/2qoQgPAilErOKCwE2Y8wOG), [Sexyy Red](https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A), [Lil Wayne](https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865) | [CHROMAKOPIA](https://open.spotify.com/album/0U28P0QVB1QRxpqp5IHOlH) | 4:15 | 2025-01-24 | 2026-06-12 |
 | [Stormy Guitar](https://open.spotify.com/track/3xr4ZbuzjKspB5nQMUfxfZ) | [RoberWiz](https://open.spotify.com/artist/4s7i7GgPIAl0IIlXzHJCrJ) | [Stormy Guitar](https://open.spotify.com/album/5JaQqsvEVV6cB4RC7oxD8p) | 4:41 | 2026-06-14 |  |
+| [Stuck On You](https://open.spotify.com/track/5oCRZyLHIvCyouOnIilI40) | [Erl Pe](https://open.spotify.com/artist/3UPytczFFtwbdVuKIEZ0oU) | [Stuck On You](https://open.spotify.com/album/21G8EM5NNiDiQ7sp2LG5E5) | 3:42 | 2026-11-28 |  |
 | [Sube la temperatura](https://open.spotify.com/track/12wnCAdzPyDdjmuqVfXukw) | [Yampier](https://open.spotify.com/artist/1BlANtf2RxAqprpaFecoB1) | [Sube la temperatura](https://open.spotify.com/album/1DHdDK9d3vOJD8bVkxONkh) | 3:05 | 2026-11-19 |  |
 | [Subterranean](https://open.spotify.com/track/0M1eAUtJdxrcnQ3YGWyMaD) | [Synthetic Garden](https://open.spotify.com/artist/3C7wDGvBEdPWOaq9TwoXYH) | [Subterranean](https://open.spotify.com/album/2xYZ5IxfFJC0XYeFnQWvj8) | 3:22 | 2026-06-13 | 2026-10-08 |
 | [Suspiria](https://open.spotify.com/track/7oLacx4RYXSWmG5zFSQr7S) | [Planeta Lasal](https://open.spotify.com/artist/2hYGQGf32WS9BITb6UPuFV), [Symphony of the Spirit](https://open.spotify.com/artist/2fnmOoVzlUnkdeeh25jlb5) | [Suspiria](https://open.spotify.com/album/2mNz0xTOmb0pN41LHheJQJ) | 2:41 | 2025-08-16 | 2026-04-06 |

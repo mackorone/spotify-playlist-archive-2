@@ -1,6 +1,6 @@
 {
   "description": "Uma pausa no dia para tomar um chocolate quente e aproveitar seu momento com Deus. ",
-  "num_followers": 167821,
+  "num_followers": 167828,
   "original_name": "Chocolate Crente",
   "owner": {
     "name": "Spotify",
@@ -739,26 +739,6 @@
     {
       "added_at": "2025-03-07 03:01:18",
       "album": {
-        "name": "Soul Hymns (Live Sessions)",
-        "url": "https://open.spotify.com/album/0Ey2hZpmOENZZFXtyXk9f1"
-      },
-      "artists": [
-        {
-          "name": "Mark Barlow",
-          "url": "https://open.spotify.com/artist/6hR5fuwetYvTHfea4EwHvl"
-        },
-        {
-          "name": "Isla Vista Worship",
-          "url": "https://open.spotify.com/artist/6SPi7yJRY3SAhwhUlFFsNB"
-        }
-      ],
-      "duration_ms": 321536,
-      "name": "Captured - Live Session",
-      "url": "https://open.spotify.com/track/3JK2OGtwRzxmKUf2fKPcVk"
-    },
-    {
-      "added_at": "2025-03-07 03:01:18",
-      "album": {
         "name": "Caminho Estreito",
         "url": "https://open.spotify.com/album/1M6L3XXaZQhnAR1gcuXlCL"
       },
@@ -775,6 +755,26 @@
       "duration_ms": 204294,
       "name": "Caminho Estreito",
       "url": "https://open.spotify.com/track/0OFBnd9FyQ45MEnfr71y8X"
+    },
+    {
+      "added_at": "2025-03-07 03:01:18",
+      "album": {
+        "name": "Soul Hymns (Live Sessions)",
+        "url": "https://open.spotify.com/album/0Ey2hZpmOENZZFXtyXk9f1"
+      },
+      "artists": [
+        {
+          "name": "Mark Barlow",
+          "url": "https://open.spotify.com/artist/6hR5fuwetYvTHfea4EwHvl"
+        },
+        {
+          "name": "Isla Vista Worship",
+          "url": "https://open.spotify.com/artist/6SPi7yJRY3SAhwhUlFFsNB"
+        }
+      ],
+      "duration_ms": 321536,
+      "name": "Captured - Live Session",
+      "url": "https://open.spotify.com/track/3JK2OGtwRzxmKUf2fKPcVk"
     },
     {
       "added_at": "2025-03-07 03:01:18",

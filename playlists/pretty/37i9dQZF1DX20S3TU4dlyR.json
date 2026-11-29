@@ -1,6 +1,6 @@
 {
   "description": "Este es el Reggae, al sur del continente americano. Foto: Dread Mar I.",
-  "num_followers": 77663,
+  "num_followers": 77672,
   "original_name": "Reggae al Sur",
   "owner": {
     "name": "Spotify",
@@ -835,22 +835,6 @@
     {
       "added_at": "2026-10-23 13:49:17",
       "album": {
-        "name": "Bahiano BH+",
-        "url": "https://open.spotify.com/album/395z1bmOgVL9hz71ajyXSj"
-      },
-      "artists": [
-        {
-          "name": "Bahiano",
-          "url": "https://open.spotify.com/artist/3FXD2eQcHOiacO9qXENLUN"
-        }
-      ],
-      "duration_ms": 260266,
-      "name": "No Mires Atras",
-      "url": "https://open.spotify.com/track/5p1tfHJsagO1inTgmiW7Sk"
-    },
-    {
-      "added_at": "2026-10-23 13:49:17",
-      "album": {
         "name": "Andei S\u00f3",
         "url": "https://open.spotify.com/album/6HJf6QbEk7IR6zpDRiHMMd"
       },
@@ -871,22 +855,18 @@
     {
       "added_at": "2026-10-23 13:49:17",
       "album": {
-        "name": "Mundo de Cristal",
-        "url": "https://open.spotify.com/album/1XpK1Zt3D6SLvFafcrlqGL"
+        "name": "Bahiano BH+",
+        "url": "https://open.spotify.com/album/395z1bmOgVL9hz71ajyXSj"
       },
       "artists": [
         {
-          "name": "Green Valley",
-          "url": "https://open.spotify.com/artist/1v7iZcyrm4fHfsEBiseomy"
-        },
-        {
-          "name": "Zona Ganjah",
-          "url": "https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2"
+          "name": "Bahiano",
+          "url": "https://open.spotify.com/artist/3FXD2eQcHOiacO9qXENLUN"
         }
       ],
-      "duration_ms": 210000,
-      "name": "Mundo de Cristal",
-      "url": "https://open.spotify.com/track/7MnI59X5e5oV3LqM0EjZ8d"
+      "duration_ms": 260266,
+      "name": "No Mires Atras",
+      "url": "https://open.spotify.com/track/5p1tfHJsagO1inTgmiW7Sk"
     },
     {
       "added_at": "2026-10-23 13:49:17",
@@ -903,6 +883,26 @@
       "duration_ms": 255744,
       "name": "Hasta Que Me Olvides",
       "url": "https://open.spotify.com/track/4VzXJFzevMYeWTqSfIefJF"
+    },
+    {
+      "added_at": "2026-10-23 13:49:17",
+      "album": {
+        "name": "Mundo de Cristal",
+        "url": "https://open.spotify.com/album/1XpK1Zt3D6SLvFafcrlqGL"
+      },
+      "artists": [
+        {
+          "name": "Green Valley",
+          "url": "https://open.spotify.com/artist/1v7iZcyrm4fHfsEBiseomy"
+        },
+        {
+          "name": "Zona Ganjah",
+          "url": "https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2"
+        }
+      ],
+      "duration_ms": 210000,
+      "name": "Mundo de Cristal",
+      "url": "https://open.spotify.com/track/7MnI59X5e5oV3LqM0EjZ8d"
     },
     {
       "added_at": "2026-10-23 13:49:17",
@@ -1035,26 +1035,22 @@
     {
       "added_at": "2026-10-23 13:49:17",
       "album": {
-        "name": "One Drop",
-        "url": "https://open.spotify.com/album/4guVvB3rBVdTjwb58DZfeh"
+        "name": "Cachacoleto",
+        "url": "https://open.spotify.com/album/0OloiZOXxNtn1m8Psr5cum"
       },
       "artists": [
         {
-          "name": "KLUB",
-          "url": "https://open.spotify.com/artist/11NwV46MotnomZqyYxE2uY"
+          "name": "Juan Pablo Vega",
+          "url": "https://open.spotify.com/artist/2PfyKA4qhjkxUVkerTCxz0"
         },
         {
-          "name": "Zona Ganjah",
-          "url": "https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2"
-        },
-        {
-          "name": "Hugo Lobo",
-          "url": "https://open.spotify.com/artist/50UQHipbWWMFQiT6DZYvHN"
+          "name": "Guillermo Bonetto",
+          "url": "https://open.spotify.com/artist/1rijasyRtILod4s1wmI78L"
         }
       ],
-      "duration_ms": 238062,
-      "name": "One Drop",
-      "url": "https://open.spotify.com/track/6ygWwUSHRVDbja6zpfMFNG"
+      "duration_ms": 189485,
+      "name": "Vamos Tu y Yo",
+      "url": "https://open.spotify.com/track/18hBIeESqJqIQ3M9FGOHBT"
     },
     {
       "added_at": "2026-10-23 13:49:17",
@@ -1083,22 +1079,26 @@
     {
       "added_at": "2026-10-23 13:49:17",
       "album": {
-        "name": "Cachacoleto",
-        "url": "https://open.spotify.com/album/0OloiZOXxNtn1m8Psr5cum"
+        "name": "One Drop",
+        "url": "https://open.spotify.com/album/4guVvB3rBVdTjwb58DZfeh"
       },
       "artists": [
         {
-          "name": "Juan Pablo Vega",
-          "url": "https://open.spotify.com/artist/2PfyKA4qhjkxUVkerTCxz0"
+          "name": "KLUB",
+          "url": "https://open.spotify.com/artist/11NwV46MotnomZqyYxE2uY"
         },
         {
-          "name": "Guillermo Bonetto",
-          "url": "https://open.spotify.com/artist/1rijasyRtILod4s1wmI78L"
+          "name": "Zona Ganjah",
+          "url": "https://open.spotify.com/artist/3yyWIPmsesks6c7uMnvNn2"
+        },
+        {
+          "name": "Hugo Lobo",
+          "url": "https://open.spotify.com/artist/50UQHipbWWMFQiT6DZYvHN"
         }
       ],
-      "duration_ms": 189485,
-      "name": "Vamos Tu y Yo",
-      "url": "https://open.spotify.com/track/18hBIeESqJqIQ3M9FGOHBT"
+      "duration_ms": 238062,
+      "name": "One Drop",
+      "url": "https://open.spotify.com/track/6ygWwUSHRVDbja6zpfMFNG"
     },
     {
       "added_at": "2026-10-23 13:49:17",
@@ -1183,26 +1183,6 @@
     {
       "added_at": "2026-10-23 13:49:17",
       "album": {
-        "name": "My Love",
-        "url": "https://open.spotify.com/album/2eYLzfawsxegd6ppMH2FVC"
-      },
-      "artists": [
-        {
-          "name": "Dancing Mood",
-          "url": "https://open.spotify.com/artist/70XauTb6oEJbXxFoH6wY9F"
-        },
-        {
-          "name": "Mimi Maura",
-          "url": "https://open.spotify.com/artist/4VKHNaUBImLsxPOCdG5Mwl"
-        }
-      ],
-      "duration_ms": 213624,
-      "name": "My Love",
-      "url": "https://open.spotify.com/track/2YKv6SXLar1fRtk9xYUd6b"
-    },
-    {
-      "added_at": "2026-10-23 13:49:17",
-      "album": {
         "name": "Soul Reggae",
         "url": "https://open.spotify.com/album/0ilGytXUMqHh6DPYQSmFqk"
       },
@@ -1227,6 +1207,26 @@
       "duration_ms": 218000,
       "name": "Trenchtown rock",
       "url": "https://open.spotify.com/track/4XYPh5gOB5cj02SE0NEig8"
+    },
+    {
+      "added_at": "2026-10-23 13:49:17",
+      "album": {
+        "name": "My Love",
+        "url": "https://open.spotify.com/album/2eYLzfawsxegd6ppMH2FVC"
+      },
+      "artists": [
+        {
+          "name": "Dancing Mood",
+          "url": "https://open.spotify.com/artist/70XauTb6oEJbXxFoH6wY9F"
+        },
+        {
+          "name": "Mimi Maura",
+          "url": "https://open.spotify.com/artist/4VKHNaUBImLsxPOCdG5Mwl"
+        }
+      ],
+      "duration_ms": 213624,
+      "name": "My Love",
+      "url": "https://open.spotify.com/track/2YKv6SXLar1fRtk9xYUd6b"
     },
     {
       "added_at": "2026-10-23 13:49:17",

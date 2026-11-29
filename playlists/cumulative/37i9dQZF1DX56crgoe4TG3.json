@@ -2167,6 +2167,24 @@
     },
     {
       "album": {
+        "name": "Goodbye Earl",
+        "url": "https://open.spotify.com/album/5KVOynYJADHovu1PwDKIZu"
+      },
+      "artists": [
+        {
+          "name": "Bronwyn",
+          "url": "https://open.spotify.com/artist/24S2vTDYhK9PESL4DvCWtq"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 305230,
+      "name": "Goodbye Earl",
+      "url": "https://open.spotify.com/track/0KJHgH9GOkmmlXYFixqZYn"
+    },
+    {
+      "album": {
         "name": "Goodbye Yellow Brick Road",
         "url": "https://open.spotify.com/album/1XtucozRRB6IZq6m8vj8nm"
       },
@@ -3332,7 +3350,7 @@
       ],
       "date_added": "2024-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 243789,
       "name": "Love Is Alive",
       "url": "https://open.spotify.com/track/0WaBhRYUqed3o4lbCGcUGX"

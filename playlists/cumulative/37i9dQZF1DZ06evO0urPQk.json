@@ -1752,10 +1752,28 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-29",
       "duration_ms": 250986,
       "name": "Starry Garden",
       "url": "https://open.spotify.com/track/0tUPZOOoGPwIF9hqk0lhAk"
+    },
+    {
+      "album": {
+        "name": "Starry Garden (From \uac8c\uc784 \"\uc544\uc8fc\ub974 \ud504\ub85c\ubc00\ub9ac\uc544\" \ud0c0\uc774\uc5c5)",
+        "url": "https://open.spotify.com/album/12SPeZIfkJudKJL3xBMpUp"
+      },
+      "artists": [
+        {
+          "name": "Nana Mizuki",
+          "url": "https://open.spotify.com/artist/0W2x7650Lt2CEIIcLHXmsE"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250986,
+      "name": "Starry Garden (From \uac8c\uc784 \"\uc544\uc8fc\ub974 \ud504\ub85c\ubc00\ub9ac\uc544\" \ud0c0\uc774\uc5c5)",
+      "url": "https://open.spotify.com/track/3EdJX0hb9eUWmyYc22z0r9"
     },
     {
       "album": {

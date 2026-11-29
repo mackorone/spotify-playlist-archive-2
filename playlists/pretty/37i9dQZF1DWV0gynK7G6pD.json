@@ -1,6 +1,6 @@
 {
   "description": "Updated every Friday with the very best classical new releases. Cover:  Mao Fujita\n\n",
-  "num_followers": 761053,
+  "num_followers": 761063,
   "original_name": "New Classical",
   "owner": {
     "name": "Spotify",
@@ -555,6 +555,30 @@
     {
       "added_at": "2026-11-27 04:00:37",
       "album": {
+        "name": "For Mattia (For Marimba & Alto Saxophone)",
+        "url": "https://open.spotify.com/album/79EW6sDExr3m8JNLSOKLsI"
+      },
+      "artists": [
+        {
+          "name": "Douwe Eisenga",
+          "url": "https://open.spotify.com/artist/27N81TYBTcFNF8UnH376My"
+        },
+        {
+          "name": "Sietske Trinks",
+          "url": "https://open.spotify.com/artist/4oGUF21KkCdRmOGshWXEcZ"
+        },
+        {
+          "name": "Johannes Terpstra",
+          "url": "https://open.spotify.com/artist/0LqiATQfnZCKH5k67HFByY"
+        }
+      ],
+      "duration_ms": 508969,
+      "name": "For Mattia (For Marimba & Alto Saxophone)",
+      "url": "https://open.spotify.com/track/0qW8zQSh2LgpSlxO6PJnmR"
+    },
+    {
+      "added_at": "2026-11-27 04:00:37",
+      "album": {
         "name": "Wesendonck Lieder, WWV 91: I. Der Engel (Arr. for Piano by Albert Mamriev)",
         "url": "https://open.spotify.com/album/5OUiHBHthuctE8jaCng5jU"
       },
@@ -703,6 +727,26 @@
       "duration_ms": 167971,
       "name": "Adagio for Cello and Strings",
       "url": "https://open.spotify.com/track/5a7akHBGOCguYM6GKQTH6O"
+    },
+    {
+      "added_at": "2026-11-27 04:00:37",
+      "album": {
+        "name": "20th Century Masterworks for Classical Saxophone the Classical Voice Vol. 1",
+        "url": "https://open.spotify.com/album/0m9nbHddGt3N31othoSefK"
+      },
+      "artists": [
+        {
+          "name": "Pierre Max Dubois",
+          "url": "https://open.spotify.com/artist/6Jyj1F9xSqxa3ZiPdMiFAV"
+        },
+        {
+          "name": "Giuseppe Lapiscopia",
+          "url": "https://open.spotify.com/artist/1nsyO9sfknhO2t81DPCglV"
+        }
+      ],
+      "duration_ms": 193179,
+      "name": "Pieces caract\u00e9ristiques en forme de Suite \u00e0 la Francaise - Live",
+      "url": "https://open.spotify.com/track/6gpjuzq4UN0Mvk3p6qEkKj"
     },
     {
       "added_at": "2026-11-27 04:00:37",

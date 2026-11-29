@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,741 songs - 4 day 5 hr 47 min
+1,744 songs - 4 day 5 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1165,6 +1165,7 @@
 | [Princess](https://open.spotify.com/track/2K7s6WVnborN8RINi9gAH4) | [LIZZIE JEAN](https://open.spotify.com/artist/1b6HJ3q8AGKxk3Ujvum9JA) | [Princess](https://open.spotify.com/album/2tYBRxofdsdxWkjwubPGdR) | 3:45 | 2026-08-13 | 2026-09-17 |
 | [Prise au piège](https://open.spotify.com/track/3llWxmfiYq8NmaKFIxEUZm) | [Kyara](https://open.spotify.com/artist/4WVmhdZJe3NHn0QDxkW3Ff) | [Prise au piège](https://open.spotify.com/album/48ZT7Nc6uJfzMiI65Oa8f0) | 3:55 | 2026-04-06 | 2026-05-03 |
 | [Probable Cause](https://open.spotify.com/track/0kkzzfDiZCqOvU3xbKObax) | [Motom Beats](https://open.spotify.com/artist/40x1m6mMmfEvUO4k1RwkaS), [Crisisbeatzz](https://open.spotify.com/artist/4477MF4pLmodsnC5bLBM4x) | [Fight My Demons](https://open.spotify.com/album/4IyPCqRvou8VDSMWIzRMSD) | 3:04 | 2025-09-11 | 2025-11-29 |
+| [Problems In Paradise](https://open.spotify.com/track/5wMa92aXlA1QG6IL9cFNl6) | [Troy Page](https://open.spotify.com/artist/43sl6HtfaTIfUYNi7GDSSh), [The Yes Direction](https://open.spotify.com/artist/0LU7B6jE6AWc0nNdpYlQgq) | [Problems In Paradise](https://open.spotify.com/album/2KVHN3arJDJxQHyXdvplyv) | 3:43 | 2026-11-28 |  |
 | [Psyop \- Piano Ballata](https://open.spotify.com/track/0CZfa975EMmjpUrX7H4kxo) | [Nilz Hübenbecker](https://open.spotify.com/artist/6LXyY9kw7dcaqV4WQq1qIQ), [Miroslaw Bojadzijew](https://open.spotify.com/artist/1XQQujTdjrWCCWpG8Iqu4Y) | [Psyop \(Piano Ballata\)](https://open.spotify.com/album/4CQZbuoogORxfvsixj6OEW) | 2:53 | 2026-04-02 | 2026-05-03 |
 | [Puppeteer](https://open.spotify.com/track/2ZaKSOIwTTlXvxMtfLl2Gz) | [Skye Darling](https://open.spotify.com/artist/4QiKBkvRxNWJoCdpclehUu) | [Puppeteer](https://open.spotify.com/album/2ysAwF2HXhzel9H04xODaf) | 3:45 | 2025-12-15 | 2026-01-15 |
 | [Put It All On The Line](https://open.spotify.com/track/3QQDAr8b6nfG0cj7yCwzKt) | [Devon East](https://open.spotify.com/artist/7HaAdWakWsKKI1YJgi3Ed2), [CTRL FREQS](https://open.spotify.com/artist/3BV3kbIBpKGLztbqNxuWSv) | [Losing The Signal](https://open.spotify.com/album/0W3MKHhbKWUVb1D28ScW7D) | 3:59 | 2026-07-15 | 2026-08-10 |
@@ -1317,6 +1318,7 @@
 | [Smile at Anger](https://open.spotify.com/track/6kaYH8n5R5FxtW4CkxdSia) | [Benny Bianco](https://open.spotify.com/artist/0hhm40NV7HM1x69XiMDrna) | [Another Day of Life](https://open.spotify.com/album/6s42xcYpbSLbwx4MOnlcDn) | 3:16 | 2026-01-06 | 2026-02-03 |
 | [Smoke and Mirrors](https://open.spotify.com/track/00Oc8jsw9mzcvR2HhG1Jtm) | [Dane Rivers](https://open.spotify.com/artist/6PaURsKDuXnJOuLBhIpnJh) | [Smoke and Mirrors](https://open.spotify.com/album/13dteLs18ErbtnAkXlkN8D) | 2:58 | 2026-03-03 | 2026-03-25 |
 | [Smoke in a Silver Line](https://open.spotify.com/track/5pJE5tr1BWeMHxlBoCSc73) | [Consorcio Humano](https://open.spotify.com/artist/6pzNibk8eE0etGvSTW8rjI) | [Smoke in a Silver Line](https://open.spotify.com/album/33XXPERdj3JIybLT91WdLg) | 3:10 | 2026-07-09 |  |
+| [Snap](https://open.spotify.com/track/5bpmmQWr0xW9XrAWIiXl2K) | [Glorification](https://open.spotify.com/artist/5VAtjGCSSccAG7AoeyxM5I) | [Snap](https://open.spotify.com/album/03VNzdrX0AUpaogdpHwm7F) | 3:23 | 2026-11-28 |  |
 | [Snap](https://open.spotify.com/track/5t2KnkJ348gY4DvYudL47k) | [Glorification](https://open.spotify.com/artist/5VAtjGCSSccAG7AoeyxM5I) | [Snap](https://open.spotify.com/album/4ErbPCHn0Fc7yGiNTnoFOr) | 3:23 | 2025-10-17 | 2025-12-21 |
 | [Snow](https://open.spotify.com/track/45sv67E4EKL5hcA2zrMujB) | [ZenBerry](https://open.spotify.com/artist/1Z42oEbFolbfSLs2sBHXzZ) | [Snow](https://open.spotify.com/album/2s9H1pccxcYjAY1e4lvPMq) | 3:32 | 2026-11-17 |  |
 | [SO HIGH OFF LIFE](https://open.spotify.com/track/0evTfarhFyfb3RvHIcc0ep) | [C\-Zero](https://open.spotify.com/artist/5I8EdBtHPl24xU2dysCj3o) | [SO HIGH OFF LIFE](https://open.spotify.com/album/7g3yswgJrMgVK3xbyQPywX) | 2:53 | 2026-05-10 | 2026-07-19 |
@@ -1429,6 +1431,7 @@
 | [Tengo](https://open.spotify.com/track/3kNqJjZyw1IC49IafzLZGm) | [Sebastián Emilio Alvarez Parafita](https://open.spotify.com/artist/2eNK11WGWZMF8rCVjxwh3j) | [Entre gargantas y oídos](https://open.spotify.com/album/3kh5AEj633mAw7PNRdkctx) | 2:50 | 2025-11-25 | 2026-01-05 |
 | [Tere Bin](https://open.spotify.com/track/4m0T7cvHDi9sF1yrsiuo6u) | [Samaksh](https://open.spotify.com/artist/1JvSsV27Zvlivwd0j6AtGn) | [Tere Bin](https://open.spotify.com/album/14rTgjC9cQYwLTZyy0EQDf) | 4:53 | 2026-10-20 |  |
 | [Tere Ishq Mai](https://open.spotify.com/track/6noYEFKEF9mYBVsBbMXhKU) | [DrXHassan](https://open.spotify.com/artist/7IYdWmzwMltrg8VhYrnvKJ) | [Tere Ishq Mai](https://open.spotify.com/album/08kUqXUD2VATh2vKUcn6JT) | 3:54 | 2026-01-26 | 2026-02-28 |
+| [Teri Yaadein](https://open.spotify.com/track/3gisnmlTh7viV3QKlUHeR7) | [Pradhumn Rajput](https://open.spotify.com/artist/2INevekE5kePA1zEWUXuih), [Parvat](https://open.spotify.com/artist/19MVWOBt8IK6AEpsL1wryd) | [Teri Yaadein](https://open.spotify.com/album/6F7NeECqrD6xoSiEWgSObP) | 3:49 | 2026-11-28 |  |
 | [Terimakasih Pernah Ada](https://open.spotify.com/track/3LYV4Zo4LUsJz2UfkizTop) | [Rifqi Dwi](https://open.spotify.com/artist/4U8bUXdUMl5t3hLY1DZzLh) | [Terimakasih Pernah Ada](https://open.spotify.com/album/3xVHnb3TaXC7TXkDH9OPRs) | 4:07 | 2026-04-21 | 2026-06-05 |
 | [Terra Madre](https://open.spotify.com/track/3nvF0V45jt13yvvxtVvM0F) | [I Musicanti di Gregorio Caimi](https://open.spotify.com/artist/4FdC3GeTxEwmOLyg9bgYnp), [Bob Salmieri](https://open.spotify.com/artist/13WVJToFNF7CLqefdFdoqa), [Marwan Samer](https://open.spotify.com/artist/3epY0zg2YiO3c3g2T7NtvO), [Milagro Acustico](https://open.spotify.com/artist/3DGNC89jMak25ZrNzdfnjs) | [Terra Madre](https://open.spotify.com/album/4zJMKgQPzhGSc8XWJQJTJj) | 4:26 | 2023-04-20 | 2025-11-29 |
 | [That Smile](https://open.spotify.com/track/1NObtMTvbDsSMCt8L59PL9) | [Lazy Shades](https://open.spotify.com/artist/608g4cifhC4HRIOb3GkKm6) | [That Smile](https://open.spotify.com/album/04hjWXlo3PK3FJwdlPjtfI) | 4:32 | 2026-01-27 | 2026-02-28 |

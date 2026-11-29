@@ -6,7 +6,7 @@
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAZ2rNpbu6dxSk+0f37L43WP990VcDV",
+  "snapshot_id": "AAAZ3WQC4AwOf0VtkkwfBi/5ZN7lXaRZ",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -2395,6 +2395,62 @@
       "duration_ms": 169150,
       "name": "Amor de Temporada",
       "url": "https://open.spotify.com/track/0218Od2dRp3qtouZyJVvh7"
+    },
+    {
+      "added_at": "2026-11-28 08:21:58",
+      "album": {
+        "name": "Teri Yaadein",
+        "url": "https://open.spotify.com/album/6F7NeECqrD6xoSiEWgSObP"
+      },
+      "artists": [
+        {
+          "name": "Pradhumn Rajput",
+          "url": "https://open.spotify.com/artist/2INevekE5kePA1zEWUXuih"
+        },
+        {
+          "name": "Parvat",
+          "url": "https://open.spotify.com/artist/19MVWOBt8IK6AEpsL1wryd"
+        }
+      ],
+      "duration_ms": 229090,
+      "name": "Teri Yaadein",
+      "url": "https://open.spotify.com/track/3gisnmlTh7viV3QKlUHeR7"
+    },
+    {
+      "added_at": "2026-11-28 08:22:01",
+      "album": {
+        "name": "Snap",
+        "url": "https://open.spotify.com/album/03VNzdrX0AUpaogdpHwm7F"
+      },
+      "artists": [
+        {
+          "name": "Glorification",
+          "url": "https://open.spotify.com/artist/5VAtjGCSSccAG7AoeyxM5I"
+        }
+      ],
+      "duration_ms": 203993,
+      "name": "Snap",
+      "url": "https://open.spotify.com/track/5bpmmQWr0xW9XrAWIiXl2K"
+    },
+    {
+      "added_at": "2026-11-28 08:22:01",
+      "album": {
+        "name": "Problems In Paradise",
+        "url": "https://open.spotify.com/album/2KVHN3arJDJxQHyXdvplyv"
+      },
+      "artists": [
+        {
+          "name": "Troy Page",
+          "url": "https://open.spotify.com/artist/43sl6HtfaTIfUYNi7GDSSh"
+        },
+        {
+          "name": "The Yes Direction",
+          "url": "https://open.spotify.com/artist/0LU7B6jE6AWc0nNdpYlQgq"
+        }
+      ],
+      "duration_ms": 223266,
+      "name": "Problems In Paradise",
+      "url": "https://open.spotify.com/track/5wMa92aXlA1QG6IL9cFNl6"
     }
   ],
   "unique_name": "New Indie Music",

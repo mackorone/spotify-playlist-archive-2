@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2xeZDW.md) - [plain]
 
 > This is Michael Giacchino\. The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 18,705 likes - 50 songs - 2 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 18,708 likes - 50 songs - 2 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -38,11 +38,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2xeZDW.md) - [plain]
 | 28 | [A New Deal](https://open.spotify.com/track/6ddWWAGUgZPBmi6Ezakha1) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Ratatouille \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7Dr08Oi3zxdCzmFulSXSs2) | 1:56 |
 | 29 | [Up With End Credits](https://open.spotify.com/track/5X0kkx0LFKtRyXYPSRjdc8) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Up \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5yN2LiMaA7nEXT35GW4hNu) | 7:38 |
 | 30 | [Enterprising Young Men](https://open.spotify.com/track/0NGVyXhUkqE3MRN6TmSzuG) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Star Trek \(Music From The Motion Picture\)](https://open.spotify.com/album/0LGD98m43zunznpBrOsjqe) | 2:39 |
-| 31 | [Funeral and Far Between](https://open.spotify.com/track/2jVjwsysanjVbkuqu0LN6w) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [The Batman \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/18nTX27XXEYARGmWMTgD19) | 1:45 |
+| 31 | [Can't Fight City Halloween](https://open.spotify.com/track/31n5hquEG1tkwzizOAlj0K) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [The Batman \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/18nTX27XXEYARGmWMTgD19) | 4:04 |
 | 32 | [Cast of Cooks](https://open.spotify.com/track/7EXDfmnGVSA6tmFHldB6hv) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Ratatouille \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7Dr08Oi3zxdCzmFulSXSs2) | 1:41 |
 | 33 | [London Calling](https://open.spotify.com/track/4JSmTtaYAmKcHhadidacFi) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Star Trek Into Darkness \(Music From The Motion Picture\)](https://open.spotify.com/album/0dst3z0HnOCF0pdU05AZ4b) | 2:10 |
 | 34 | [Star Trek](https://open.spotify.com/track/7yfZybf51ZCHG1waqcDsiu) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Star Trek \(Music From The Motion Picture\)](https://open.spotify.com/album/0LGD98m43zunznpBrOsjqe) | 1:01 |
-| 35 | [Can't Fight City Halloween](https://open.spotify.com/track/31n5hquEG1tkwzizOAlj0K) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [The Batman \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/18nTX27XXEYARGmWMTgD19) | 4:04 |
+| 35 | [Funeral and Far Between](https://open.spotify.com/track/2jVjwsysanjVbkuqu0LN6w) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [The Batman \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/18nTX27XXEYARGmWMTgD19) | 1:45 |
 | 36 | [The Glory Days](https://open.spotify.com/track/59Djq0zGIu8HDZ8QXs2oiz) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [The Incredibles \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5Gqln6CvkfVOlDq1ne1usV) | 3:32 |
 | 37 | [The Imperial Suite](https://open.spotify.com/track/2NZhNbfb1rD1aRj3hZaoqk) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Rogue One: A Star Wars Story \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6h5p1LLfhcyYHnSVdlghJT) | 2:29 |
 | 38 | [Moving On](https://open.spotify.com/track/0DNhUQCTDdAtuvxZXQ6krk) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Lost: The Final Season \(Original Television Soundtrack\)](https://open.spotify.com/album/4FseEgQujXndeaemvnuF7y) | 7:54 |
@@ -54,9 +54,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2xeZDW.md) - [plain]
 | 44 | [Peter Parker Picked a Perilously Precarious Profession \- from "Spider\-Man: No Way Home" Soundtrack](https://open.spotify.com/track/6hmyPabB1GtXrdM5ZM9gNJ) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Spider\-Man: No Way Home \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1vfxAPvnlWNr5lY9WojHQL) | 1:31 |
 | 45 | [Don't Be Voyeur with Me](https://open.spotify.com/track/3xQuz21Qwnxie8L28VNAtg) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [The Batman \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/18nTX27XXEYARGmWMTgD19) | 2:38 |
 | 46 | [It's Finn McMissile! \- From "Cars 2"/Score](https://open.spotify.com/track/2iiOa1urBDqoKwjCLkIiG5) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Cars 2 \(Original Soundtrack\)](https://open.spotify.com/album/3GJM6mv4riGX4gPM6goLk3) | 5:54 |
-| 47 | [Kate Makes A Splash](https://open.spotify.com/track/02virfGq4V7hyZOVGNCKzP) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Lost: Season 3 \(Original Television Soundtrack\)](https://open.spotify.com/album/4HnYTgnefUufJTvBfOr6fZ) | 0:30 |
-| 48 | [Nomanisone Island/National Movers](https://open.spotify.com/track/2R3R3dayan27EEINL55jNd) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Inside Out \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1sNK9vLvzIo626GznCEsBN) | 4:20 |
+| 47 | [Nomanisone Island/National Movers](https://open.spotify.com/track/2R3R3dayan27EEINL55jNd) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Inside Out \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1sNK9vLvzIo626GznCEsBN) | 4:20 |
+| 48 | [Kate Makes A Splash](https://open.spotify.com/track/02virfGq4V7hyZOVGNCKzP) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Lost: Season 3 \(Original Television Soundtrack\)](https://open.spotify.com/album/4HnYTgnefUufJTvBfOr6fZ) | 0:30 |
 | 49 | [Rebellions Are Built on Hope](https://open.spotify.com/track/2y0ujQbyIKpfmGnex4VJZU) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Rogue One: A Star Wars Story \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6h5p1LLfhcyYHnSVdlghJT) | 2:56 |
 | 50 | [The Turbomater \- From "Cars 2"/Score](https://open.spotify.com/track/6dtH3YqfLqPM3OIlYQ9CwE) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Cars 2 \(Original Soundtrack\)](https://open.spotify.com/album/3GJM6mv4riGX4gPM6goLk3) | 0:50 |
 
-Snapshot ID: `awd2gAAAAAAJN/K53Sp/2q9CF6EV9OKa`
+Snapshot ID: `awjIAAAAAACg8jFkHXIaw1wo5CE9Kypt`

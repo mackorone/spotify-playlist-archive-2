@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,896 songs - 6 day 23 hr 54 min
+2,898 songs - 6 day 23 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -431,6 +431,7 @@
 | [Chicago Slow Evening](https://open.spotify.com/track/59f99k0X8tvkoEtBP3KO9P) | [Carlito Home](https://open.spotify.com/artist/0txTwV2vs7SBaepqBjalf0), [Mister BoO](https://open.spotify.com/artist/6r70GFn8sPjePrZadKcPHu) | [Chicago Slow Evening](https://open.spotify.com/album/54u39w6v10Pf3CTXCHwLHX) | 3:14 | 2026-11-27 |  |
 | [Chicken Nuggets](https://open.spotify.com/track/4P68x6XRWEZQDKzhZN0bAm) | [King Hansom](https://open.spotify.com/artist/19nbXBEBmc6z0hUdb9AB7f) | [Blasphemy](https://open.spotify.com/album/3Z4k9LlWDBV8vpALmVoO38) | 2:50 | 2025-10-07 |  |
 | [Children \- Hitt 30\-10](https://open.spotify.com/track/3TFJu77tG1ODx2zlI5gQJz) | [CROSSFIT WORKOUT](https://open.spotify.com/artist/25dYdNv02BZie634eo6Ezm) | [Hiit 30/10](https://open.spotify.com/album/0nPCoEyWJs2ZHwUGaBcSan) | 1:20 | 2024-03-08 |  |
+| [Chill](https://open.spotify.com/track/2TVKBdoa1Et8vKunX1tAzn) | [Peritz](https://open.spotify.com/artist/31NVoBcFNTbpsKAvh5jYDp) | [Chill](https://open.spotify.com/album/3ug9TOkTMKKy988Wwgv4wE) | 2:27 | 2026-11-28 |  |
 | [Chill & Grind](https://open.spotify.com/track/16GXhEHAqhlz7B6Y8CVG3T) | [Funk Lazarus](https://open.spotify.com/artist/27Lj5gvLs9RK7jYpd3q5Cf), [Aural Nouveau](https://open.spotify.com/artist/0su1VTrnP1IEDCdcsn7C8i) | [Chill & Grind](https://open.spotify.com/album/6F9ZJH5RvxQklzvkewbTO4) | 2:53 | 2026-08-05 |  |
 | [Chillin' on the Beach](https://open.spotify.com/track/1DJf4RFu7mjBm8CwycLWxw) | [ZZZSomnus](https://open.spotify.com/artist/5KW9n7z2wnatM8CwCO7krD) | [Chillin' on the Beach](https://open.spotify.com/album/3X8MNNmIHD6VB9sD5ZyOcf) | 1:10 | 2026-09-13 |  |
 | [Chillin´ All Day Dub](https://open.spotify.com/track/0ooRkn4FbMSyO1gJuC3FVX) | [Eter Dub](https://open.spotify.com/artist/0jJUaAYWFTgU3u2rJ2hemD) | [Eternally Wise](https://open.spotify.com/album/55JXe3ycpfulvzRPxaWxM9) | 10:43 | 2024-05-01 |  |
@@ -2774,6 +2775,7 @@
 | [Wild Rose](https://open.spotify.com/track/1DSxPvR3hWSxPLvjESBJE6) | [Adam Briscoe](https://open.spotify.com/artist/3CcEHcp22NtPVNDeR80z2y) | [Wild Rose](https://open.spotify.com/album/7JEpKrtSqRtSXctVEyrThS) | 4:13 | 2026-04-22 |  |
 | [Wind of Memory](https://open.spotify.com/track/5zZIlhK0uriz3OCafDyTiO) | [CrisVola](https://open.spotify.com/artist/2UHuefqH026GvDNMJjmsTo) | [Wind of Memory](https://open.spotify.com/album/2mm8mdKvVf3wmqK3X8ZEKo) | 3:25 | 2023-08-16 |  |
 | [Winding Down](https://open.spotify.com/track/23up0WOGztxs52xTrPVajM) | [Robe Mode](https://open.spotify.com/artist/75v4Ig5LovCRPKJvQ2Gm7B) | [Winding Down](https://open.spotify.com/album/3xJftarohwHPE4GmgPyTyI) | 1:39 | 2025-11-14 |  |
+| [Wine Sound](https://open.spotify.com/track/3yoAVng4IzQXjo8ZRuxm6t) | [WINE SOUND](https://open.spotify.com/artist/1BA0Y1sowD4bze4nVOhlVk) | [Wine Sound](https://open.spotify.com/album/0D2iL8L6DCSRmFdAAq4L8M) | 2:45 | 2026-11-28 |  |
 | [Winter Landscape](https://open.spotify.com/track/6Olqq7ehZrE6UE9EH5cZTt) | [Helen Keeling\-Marston](https://open.spotify.com/artist/54Nc4fNhCbrKoouLdouBNP) | [Winter Landscape](https://open.spotify.com/album/4NOyEsXiVy3lgQXei07jdj) | 2:27 | 2026-11-20 |  |
 | [Winter Merry](https://open.spotify.com/track/3UuTeffQjzkVdx1o980TMt) | [柯淳恩](https://open.spotify.com/artist/7etKd05AwHXCtlW2Wq2r82) | [Winter Merry](https://open.spotify.com/album/16vHUPwb2WQnoTTEvBfqrf) | 3:24 | 2025-12-26 |  |
 | [Wisdom Dub](https://open.spotify.com/track/4eIUYoh5YIlFDu3Io02cdi) | [Foshan Roots](https://open.spotify.com/artist/0Erm3ZsKDZVUF4NdUMfYtj) | [The Wing Chun Album](https://open.spotify.com/album/4Ev2WLIu3iZJp3rWGYVh5m) | 3:11 | 2024-03-25 |  |

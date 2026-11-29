@@ -1,6 +1,6 @@
 {
   "description": "\u039a\u03b1\u03c4\u03b5\u03c5\u03b8\u03b5\u03af\u03b1\u03bd \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd \u03c0\u03af\u03c3\u03c4\u03b1, \u03c4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b1 \u03bb\u03b1\u03ca\u03ba\u03ac \u03c4\u03c1\u03b1\u03b3\u03bf\u03cd\u03b4\u03b9\u03b1 \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c3\u03c4\u03b9\u03b3\u03bc\u03ae. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bfr: Ioulia Kallimani \n",
-  "num_followers": 46177,
+  "num_followers": 46179,
   "original_name": "Laika tou Simera",
   "owner": {
     "name": "Spotify",
@@ -503,6 +503,22 @@
     {
       "added_at": "2026-11-26 22:00:37",
       "album": {
+        "name": "Kale... Poios Einai Autos?",
+        "url": "https://open.spotify.com/album/1p6wochIG0XNOunIdKHdh7"
+      },
+      "artists": [
+        {
+          "name": "Andromache",
+          "url": "https://open.spotify.com/artist/0dn2Cwr75Rl4bh7yTwTorv"
+        }
+      ],
+      "duration_ms": 146526,
+      "name": "Kale... Poios Einai Autos?",
+      "url": "https://open.spotify.com/track/3RS5AmoANjZz0PXsOUjovL"
+    },
+    {
+      "added_at": "2026-11-26 22:00:37",
+      "album": {
         "name": "Thimizeis Kati Apo Ellada",
         "url": "https://open.spotify.com/album/0XE3PFWYxFVowo50Sm5S03"
       },
@@ -519,22 +535,6 @@
       "duration_ms": 194099,
       "name": "Thimizeis Kati Apo Ellada",
       "url": "https://open.spotify.com/track/6A9SlQ6TcZC0YeQurcjFXg"
-    },
-    {
-      "added_at": "2026-11-26 22:00:37",
-      "album": {
-        "name": "Kale... Poios Einai Autos?",
-        "url": "https://open.spotify.com/album/1p6wochIG0XNOunIdKHdh7"
-      },
-      "artists": [
-        {
-          "name": "Andromache",
-          "url": "https://open.spotify.com/artist/0dn2Cwr75Rl4bh7yTwTorv"
-        }
-      ],
-      "duration_ms": 146526,
-      "name": "Kale... Poios Einai Autos?",
-      "url": "https://open.spotify.com/track/3RS5AmoANjZz0PXsOUjovL"
     },
     {
       "added_at": "2026-11-26 22:00:37",
@@ -835,6 +835,22 @@
     {
       "added_at": "2026-11-26 22:00:37",
       "album": {
+        "name": "De Ginetai",
+        "url": "https://open.spotify.com/album/1zovJXe2QfUD6DjE58zNDm"
+      },
+      "artists": [
+        {
+          "name": "Giannis Ploutarhos",
+          "url": "https://open.spotify.com/artist/152y903Cqyk9GVl6amOtuD"
+        }
+      ],
+      "duration_ms": 202615,
+      "name": "De Ginetai",
+      "url": "https://open.spotify.com/track/0qE3a0JDePYhl0ml3Dy1oe"
+    },
+    {
+      "added_at": "2026-11-26 22:00:37",
+      "album": {
         "name": "Kataramena Feggaria (Live)",
         "url": "https://open.spotify.com/album/7elp4RTpAQ2IcZbW85hIKH"
       },
@@ -863,22 +879,6 @@
       "duration_ms": 251308,
       "name": "Thalassografia",
       "url": "https://open.spotify.com/track/0PfaNcbiGZHzadkKGdetYg"
-    },
-    {
-      "added_at": "2026-11-26 22:00:37",
-      "album": {
-        "name": "De Ginetai",
-        "url": "https://open.spotify.com/album/1zovJXe2QfUD6DjE58zNDm"
-      },
-      "artists": [
-        {
-          "name": "Giannis Ploutarhos",
-          "url": "https://open.spotify.com/artist/152y903Cqyk9GVl6amOtuD"
-        }
-      ],
-      "duration_ms": 202615,
-      "name": "De Ginetai",
-      "url": "https://open.spotify.com/track/0qE3a0JDePYhl0ml3Dy1oe"
     }
   ],
   "unique_name": "Laika tou Simera",

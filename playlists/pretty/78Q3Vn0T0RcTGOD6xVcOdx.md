@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-[Nuvora](https://open.spotify.com/user/11141650175) - 556 likes - 142 songs - 7 hr 57 min
+[Nuvora](https://open.spotify.com/user/11141650175) - 556 likes - 147 songs - 8 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -150,5 +150,10 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 | 140 | [Fair Minded Panda](https://open.spotify.com/track/0j301Dv8m7Jt2Ly1HwqwCv) | [Oleh Khavylo](https://open.spotify.com/artist/6kzSisusNuHtubecWQzwwH) | [Fair Minded Panda](https://open.spotify.com/album/6z0fyT1coAmyEStPBJarC3) | 3:13 |
 | 141 | [Umthandazo](https://open.spotify.com/track/3AtEEKWmMF1cepLU4o4c86) | [Echo Deep](https://open.spotify.com/artist/3oQxXy7RkKmUAoo0sftSLU), [Cnethemba Gonelo](https://open.spotify.com/artist/7sLmMT6etbYy4ypf5pVxwg), [Scrooge KmoA](https://open.spotify.com/artist/0sdcx269gOfXjsb72XsV2B) | [Vusani](https://open.spotify.com/album/4GwudzrNwL045268K97Adb) | 7:23 |
 | 142 | [I Want It All](https://open.spotify.com/track/7Fz6tWUxIZBR9sh3DlvEcd) | [Blue Scarr](https://open.spotify.com/artist/1gTOD1oLGnXEK81NvlQWSi) | [I Want It All](https://open.spotify.com/album/5i92y6ZZ6zS9HlE4IaP5zc) | 2:48 |
+| 143 | [Ready Pa Mi](https://open.spotify.com/track/0PvUdcCiEav7M7ZUByqTpO) | [Mao G](https://open.spotify.com/artist/2E8MOIUNo3M8GvoRQfSi0A), [BLCKMASTERZ](https://open.spotify.com/artist/7tMydiIZklJqoNHSXi8gQr), [Fastieonthebeat](https://open.spotify.com/artist/5YwiyrMBfJuuxY6ZDkaAMW) | [Ready Pa Mi](https://open.spotify.com/album/0R2DgxAihYgPiNH3uEgAb1) | 2:34 |
+| 144 | [In Him](https://open.spotify.com/track/71mRfDtCL7VrtVRp1FkUUm) | [Ninijegz](https://open.spotify.com/artist/6VhnhcBYkzX5pq1Iagtfok) | [In Him](https://open.spotify.com/album/54ZUw6JzR4PhoccaCW7rzB) | 3:02 |
+| 145 | [Stuck On You](https://open.spotify.com/track/5oCRZyLHIvCyouOnIilI40) | [Erl Pe](https://open.spotify.com/artist/3UPytczFFtwbdVuKIEZ0oU) | [Stuck On You](https://open.spotify.com/album/21G8EM5NNiDiQ7sp2LG5E5) | 3:42 |
+| 146 | [Looking Glass](https://open.spotify.com/track/4hNY5a2IyPhGP3L1pmxzIz) | [Little Minutes](https://open.spotify.com/artist/6mUIMAzbR8LBxkFMVv5LRr) | [Looking Glass](https://open.spotify.com/album/1M7S5wDIpV74wryVCsXLa8) | 4:11 |
+| 147 | [Bonjour](https://open.spotify.com/track/3FjHnJUYkCVLfIrnesxPh2) | [Djy Juicy](https://open.spotify.com/artist/5d9eAkjAA7LgnkGG4PCrnQ) | [Bonjour](https://open.spotify.com/album/5gR3vezFwL3VLMAGSeHf33) | 8:10 |
 
-Snapshot ID: `AAAC8fzydE5MTnDik+eZ0Pcklz9l24GY`
+Snapshot ID: `AAAC9iSojTEkJ4LtA37edD5/O1f+R8IK`

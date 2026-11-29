@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awd2gAAAAADiYaK+9kmJe5HnTgW8hNuI",
+  "snapshot_id": "awjIAAAAAAD3pMR9yCTY5dTGwuyYMaHs",
   "tracks": [
     {
       "added_at": null,
@@ -363,8 +363,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Fade Your Heart",
-        "url": "https://open.spotify.com/album/4bn5znqqxxF8NQwaoef4gY"
+        "name": "Influence EP",
+        "url": "https://open.spotify.com/album/6znFcVbDZJpb6w4bSdRrXv"
       },
       "artists": [
         {
@@ -372,9 +372,9 @@
           "url": "https://open.spotify.com/artist/5XMyhVhi5ZN2pi0Qwi1zXS"
         }
       ],
-      "duration_ms": 214193,
-      "name": "Fade Your Heart",
-      "url": "https://open.spotify.com/track/6HQcCZwTjqVeFsDha9U6YN"
+      "duration_ms": 206613,
+      "name": "Bad Feeling",
+      "url": "https://open.spotify.com/track/5L3rFG7ttfr4OK87dbUfle"
     },
     {
       "added_at": null,
@@ -411,8 +411,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Influence EP",
-        "url": "https://open.spotify.com/album/6znFcVbDZJpb6w4bSdRrXv"
+        "name": "Fade Your Heart",
+        "url": "https://open.spotify.com/album/4bn5znqqxxF8NQwaoef4gY"
       },
       "artists": [
         {
@@ -420,9 +420,9 @@
           "url": "https://open.spotify.com/artist/5XMyhVhi5ZN2pi0Qwi1zXS"
         }
       ],
-      "duration_ms": 206613,
-      "name": "Bad Feeling",
-      "url": "https://open.spotify.com/track/5L3rFG7ttfr4OK87dbUfle"
+      "duration_ms": 214193,
+      "name": "Fade Your Heart",
+      "url": "https://open.spotify.com/track/6HQcCZwTjqVeFsDha9U6YN"
     },
     {
       "added_at": null,

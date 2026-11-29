@@ -1,6 +1,6 @@
 {
   "description": "pral\u00e9m de outfit. AURA. Foto: Bruno Kroz",
-  "num_followers": 151436,
+  "num_followers": 151429,
   "original_name": "O Drip",
   "owner": {
     "name": "Spotify",
@@ -507,42 +507,6 @@
     {
       "added_at": "2026-11-27 15:17:05",
       "album": {
-        "name": "KIT NOVO",
-        "url": "https://open.spotify.com/album/59D6Nai1sKVyUr9ZWjHeOq"
-      },
-      "artists": [
-        {
-          "name": "Galick",
-          "url": "https://open.spotify.com/artist/0NwxDrYgtiPOK5nmXmNp2H"
-        },
-        {
-          "name": "Nick Dilla",
-          "url": "https://open.spotify.com/artist/0hvbSOeyTC6RccJRlaiI8j"
-        }
-      ],
-      "duration_ms": 157655,
-      "name": "KIT NOVO",
-      "url": "https://open.spotify.com/track/2DPjad5luoIoVifhhtfvIc"
-    },
-    {
-      "added_at": "2026-11-27 15:17:05",
-      "album": {
-        "name": "Um Novo Dya",
-        "url": "https://open.spotify.com/album/0leNfO1lfD9XFIsKEZAKS2"
-      },
-      "artists": [
-        {
-          "name": "Phl Notunrboy",
-          "url": "https://open.spotify.com/artist/6OR5QDOXtB0dAKK3VEmXHr"
-        }
-      ],
-      "duration_ms": 128450,
-      "name": "Respire",
-      "url": "https://open.spotify.com/track/7t5Hs59TO36wls9JGwdei7"
-    },
-    {
-      "added_at": "2026-11-27 15:17:05",
-      "album": {
         "name": "QUEM \u00c9 BANDIDO N\u00c3O FALA!",
         "url": "https://open.spotify.com/album/2Qwhae5mBLsaPJ63W6Jbha"
       },
@@ -567,6 +531,22 @@
     {
       "added_at": "2026-11-27 15:17:05",
       "album": {
+        "name": "Um Novo Dya",
+        "url": "https://open.spotify.com/album/0leNfO1lfD9XFIsKEZAKS2"
+      },
+      "artists": [
+        {
+          "name": "Phl Notunrboy",
+          "url": "https://open.spotify.com/artist/6OR5QDOXtB0dAKK3VEmXHr"
+        }
+      ],
+      "duration_ms": 128450,
+      "name": "Respire",
+      "url": "https://open.spotify.com/track/7t5Hs59TO36wls9JGwdei7"
+    },
+    {
+      "added_at": "2026-11-27 15:17:05",
+      "album": {
         "name": "NUNK MAIS QUEBRADO",
         "url": "https://open.spotify.com/album/3vNbzCVb6bgBaOWZpFHZlv"
       },
@@ -579,6 +559,26 @@
       "duration_ms": 110344,
       "name": "OURO ROSE",
       "url": "https://open.spotify.com/track/3z93i2wdsFVjgmzqwwSNBc"
+    },
+    {
+      "added_at": "2026-11-27 15:17:05",
+      "album": {
+        "name": "KIT NOVO",
+        "url": "https://open.spotify.com/album/59D6Nai1sKVyUr9ZWjHeOq"
+      },
+      "artists": [
+        {
+          "name": "Galick",
+          "url": "https://open.spotify.com/artist/0NwxDrYgtiPOK5nmXmNp2H"
+        },
+        {
+          "name": "Nick Dilla",
+          "url": "https://open.spotify.com/artist/0hvbSOeyTC6RccJRlaiI8j"
+        }
+      ],
+      "duration_ms": 157655,
+      "name": "KIT NOVO",
+      "url": "https://open.spotify.com/track/2DPjad5luoIoVifhhtfvIc"
     },
     {
       "added_at": "2026-11-27 15:17:05",
@@ -755,6 +755,38 @@
     {
       "added_at": "2026-11-27 15:17:05",
       "album": {
+        "name": "Sexy",
+        "url": "https://open.spotify.com/album/6kINa9GXErL9yEvjDIMv6D"
+      },
+      "artists": [
+        {
+          "name": "LAI$ROSA",
+          "url": "https://open.spotify.com/artist/74sURGnGYZ0MsuL61biTCw"
+        },
+        {
+          "name": "Pluck D",
+          "url": "https://open.spotify.com/artist/514cPHde1lpv5Umk7f6rWq"
+        },
+        {
+          "name": "UM ENT",
+          "url": "https://open.spotify.com/artist/1ozY6QxjXGAwoU88CfyAWT"
+        },
+        {
+          "name": "NandaTsunami",
+          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
+        },
+        {
+          "name": "Lp067",
+          "url": "https://open.spotify.com/artist/20EHnmoCDJFL4mnot2ad3M"
+        }
+      ],
+      "duration_ms": 166354,
+      "name": "Sexy",
+      "url": "https://open.spotify.com/track/1W3CW7nSiKfTXRgF5CxSYF"
+    },
+    {
+      "added_at": "2026-11-27 15:17:05",
+      "album": {
         "name": "Mr. Lupa Freestyle",
         "url": "https://open.spotify.com/album/69GPAtxzk4v0YXLfB8urkM"
       },
@@ -791,38 +823,6 @@
       "duration_ms": 132771,
       "name": "N\u00e3o toca na lace",
       "url": "https://open.spotify.com/track/1wmrYnjGEuGIDBwDYJXbpO"
-    },
-    {
-      "added_at": "2026-11-27 15:17:05",
-      "album": {
-        "name": "Sexy",
-        "url": "https://open.spotify.com/album/6kINa9GXErL9yEvjDIMv6D"
-      },
-      "artists": [
-        {
-          "name": "LAI$ROSA",
-          "url": "https://open.spotify.com/artist/74sURGnGYZ0MsuL61biTCw"
-        },
-        {
-          "name": "Pluck D",
-          "url": "https://open.spotify.com/artist/514cPHde1lpv5Umk7f6rWq"
-        },
-        {
-          "name": "UM ENT",
-          "url": "https://open.spotify.com/artist/1ozY6QxjXGAwoU88CfyAWT"
-        },
-        {
-          "name": "NandaTsunami",
-          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
-        },
-        {
-          "name": "Lp067",
-          "url": "https://open.spotify.com/artist/20EHnmoCDJFL4mnot2ad3M"
-        }
-      ],
-      "duration_ms": 166354,
-      "name": "Sexy",
-      "url": "https://open.spotify.com/track/1W3CW7nSiKfTXRgF5CxSYF"
     },
     {
       "added_at": "2026-11-27 15:17:05",
@@ -915,6 +915,30 @@
     {
       "added_at": "2026-11-27 15:17:05",
       "album": {
+        "name": "N\u00e3o importa o carro",
+        "url": "https://open.spotify.com/album/1VhVMWlajqYNqwmZkV4Oln"
+      },
+      "artists": [
+        {
+          "name": "Soh Lopez",
+          "url": "https://open.spotify.com/artist/3VXguqIIKhWn5pX4i7X12t"
+        },
+        {
+          "name": "Borges",
+          "url": "https://open.spotify.com/artist/6jBww4kwlSrjaNYP7AQPtX"
+        },
+        {
+          "name": "VTnoBeat",
+          "url": "https://open.spotify.com/artist/6FruCl8GUxsP07s6LpsNKs"
+        }
+      ],
+      "duration_ms": 104025,
+      "name": "N\u00e3o importa o carro",
+      "url": "https://open.spotify.com/track/6xzlwM9Zc4aMqWOlcYeEbL"
+    },
+    {
+      "added_at": "2026-11-27 15:17:05",
+      "album": {
         "name": "GET RICH",
         "url": "https://open.spotify.com/album/6Ju8WvKcYuBLWrC3AGDlzm"
       },
@@ -939,30 +963,6 @@
       "duration_ms": 139281,
       "name": "GET RICH",
       "url": "https://open.spotify.com/track/02n0kRA0M2Gs83V9QtWw0v"
-    },
-    {
-      "added_at": "2026-11-27 15:17:05",
-      "album": {
-        "name": "N\u00e3o importa o carro",
-        "url": "https://open.spotify.com/album/1VhVMWlajqYNqwmZkV4Oln"
-      },
-      "artists": [
-        {
-          "name": "Soh Lopez",
-          "url": "https://open.spotify.com/artist/3VXguqIIKhWn5pX4i7X12t"
-        },
-        {
-          "name": "Borges",
-          "url": "https://open.spotify.com/artist/6jBww4kwlSrjaNYP7AQPtX"
-        },
-        {
-          "name": "VTnoBeat",
-          "url": "https://open.spotify.com/artist/6FruCl8GUxsP07s6LpsNKs"
-        }
-      ],
-      "duration_ms": 104025,
-      "name": "N\u00e3o importa o carro",
-      "url": "https://open.spotify.com/track/6xzlwM9Zc4aMqWOlcYeEbL"
     },
     {
       "added_at": "2026-11-27 15:17:05",
