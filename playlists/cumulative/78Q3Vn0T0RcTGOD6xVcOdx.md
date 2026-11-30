@@ -4,7 +4,7 @@
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-462 songs - 1 day 2 hr 51 min
+467 songs - 1 day 3 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [A Bar Song \(Tipsy\)](https://open.spotify.com/track/2FQrifJ1N335Ljm3TjTVVf) | [Shaboozey](https://open.spotify.com/artist/3y2cIKLjiOlp1Np37WiUdH) | [A Bar Song \(Tipsy\)](https://open.spotify.com/album/6egBeCLeGITzGSo5VyRjwZ) | 2:51 | 2025-01-24 | 2026-06-12 |
 | [A Flôr](https://open.spotify.com/track/3Lvfuyk01emLPPhZDX1wy6) | [Everaldo Elias](https://open.spotify.com/artist/0uQw5Dv2mu1mS3dt5D5Zm6) | [Ouça](https://open.spotify.com/album/4WG3astGOGKMJWYSc2v3gu) | 4:45 | 2026-09-15 |  |
 | [A Minha Natureza](https://open.spotify.com/track/266qMtgZ5vQAESnaGJDAGQ) | [StickClek](https://open.spotify.com/artist/0NmomGYNZEoWxCd89RjmZp) | [A Minha Natureza](https://open.spotify.com/album/5WYpjn1c84idZtmIZ3RA1a) | 3:21 | 2026-06-23 |  |
+| [Aaine Banaval Modak Chaan](https://open.spotify.com/track/6m78v0sm6vdQQQSvfXWQFw) | [Pruthvi Pawar](https://open.spotify.com/artist/6Deuk49bxiy4YzNucZoFus), [Gauri Dakhore](https://open.spotify.com/artist/5vHKp90TFymWQ8DGUFRKdD) | [Aaine Banaval Modak Chaan](https://open.spotify.com/album/6eAkW2TecCcuu8Q5lW2FdK) | 3:54 | 2026-11-29 |  |
 | [Abisal](https://open.spotify.com/track/43OsqrHR26eUixOEJZjgah) | [Midori Viper](https://open.spotify.com/artist/7iGw4ZPC4Q96gUdi8CXzx3) | [Abisal](https://open.spotify.com/album/756k2Erz2fROzqxFSEniT6) | 4:07 | 2025-03-18 | 2026-04-06 |
 | [Abusadora](https://open.spotify.com/track/45ldpj8lPTTGnPYXfecLkT) | [Afd](https://open.spotify.com/artist/790m3H8XONRYeX6S5iMDgu), [Holguin MC](https://open.spotify.com/artist/3sXx92rwnOvp3KZ1omO0L3) | [Conexión](https://open.spotify.com/album/37uaRiPHReev8QYujJmpmD) | 3:09 | 2025-03-21 | 2026-04-06 |
 | [Acid Bells](https://open.spotify.com/track/5eEg8n5UedCcmMmlf5pYtE) | [Maxito](https://open.spotify.com/artist/58rz1Rxm9nSYnFzXhp34GR) | [Acid Bells](https://open.spotify.com/album/436pPFF2r9lA3EY3xoX5mW) | 2:16 | 2025-03-18 | 2026-04-06 |
@@ -93,6 +94,7 @@
 | [Corteza tras Corteza](https://open.spotify.com/track/06q1mprC2ssZJX6ayqwNPz) | [Sospechosa Lavanda](https://open.spotify.com/artist/30eVkHueRxh0f7cUxW4de2) | [Fuego de 2](https://open.spotify.com/album/4htsAdw4LQkHqLVD0bZ3Ob) | 3:44 | 2025-03-16 | 2026-04-06 |
 | [Cosas](https://open.spotify.com/track/5QyjGQThSVj55EhkAkRfEP) | [Saga](https://open.spotify.com/artist/3BtN6ohTFdXA8yutrkE7J4) | [Cocotero](https://open.spotify.com/album/2X8u3MRvHp6WeWoLVuimiM) | 2:14 | 2025-03-04 | 2026-04-06 |
 | [Cracks in the Static](https://open.spotify.com/track/3O9Rl79qolgA2A5dbQ6l48) | [Mia Delis](https://open.spotify.com/artist/3MaYwWMQOpDTIDlWnG0x9N) | [Cracks in the Static](https://open.spotify.com/album/5V5L9JflD4mBEyeYGefE0X) | 3:24 | 2026-06-13 | 2026-10-08 |
+| [Crawling 2](https://open.spotify.com/track/6fkANsO1anBRJVaLClwXSj) | [D.B.D](https://open.spotify.com/artist/3B2KnMVzqhwEy7lxa5BxVD) | [Crawling 2](https://open.spotify.com/album/3mPxmJNZA74C5Ukkp1nGXW) | 3:20 | 2026-11-29 |  |
 | [Crazy Girl \. \- Live](https://open.spotify.com/track/4VVUZ84zBTR3Swy2mM4f8c) | [Oscar Cirac Molina](https://open.spotify.com/artist/6yZRTIETqBAOYn0ApSNWjq) | [Live the Thunder](https://open.spotify.com/album/2hYvIuG6II3Lnfsq2Lw8Xd) | 3:14 | 2025-10-24 | 2026-04-06 |
 | [Cryptic](https://open.spotify.com/track/4RuZ1AdAm9Tkzy5xrTduZe) | [Orika](https://open.spotify.com/artist/7rnEq0GZPQ02CUMQMxJ1ID), [Desert Lines](https://open.spotify.com/artist/3lw7xL8DPKCNqu3Dnu0yQT), [Taruun](https://open.spotify.com/artist/0H757tDqb7XUrWP0ipzYvG) | [Arcadia](https://open.spotify.com/album/5pZuyNR29gtQGcJ3Sy6g9a) | 4:59 | 2026-06-13 | 2026-10-08 |
 | [Cryptic \[K\]night](https://open.spotify.com/track/34wmOyxIRwkNIIhSn6RphX) | [Disco Dreams](https://open.spotify.com/artist/5KRlBkGzQFsekajKbhN7WX) | [Cryptic \[K\]night](https://open.spotify.com/album/1tFhDXRextorS1JVToC96q) | 4:02 | 2025-01-26 | 2026-06-12 |
@@ -123,6 +125,7 @@
 | [Drama Queen](https://open.spotify.com/track/613vtBkDfBbvwYixROuc5p) | [Issa Solchaga](https://open.spotify.com/artist/10E3nziZZuHlG97n7TJuy5) | [Drama Queen](https://open.spotify.com/album/2CaPenNzoZVRHvnloRFAaw) | 3:37 | 2025-08-17 | 2026-04-06 |
 | [Dreaming of Better Days](https://open.spotify.com/track/5xakJCIWkJMDDJL4kQgtBC) | [PM not AM](https://open.spotify.com/artist/59FYG63fAJ258g4kNk3Ast) | [Dreaming of Better Days](https://open.spotify.com/album/2NLhQ3pPgmNBzi44IrYkuI) | 2:42 | 2026-09-04 |  |
 | [Driftline](https://open.spotify.com/track/5T1qLuRmcKDXBQxpH5ZiES) | [After Kollaps](https://open.spotify.com/artist/0qmiwvyNCscuDEAfDg0TYX), [1ØØ1](https://open.spotify.com/artist/6l5R4W3bm41mElXy4M8piI), [Ocean Space](https://open.spotify.com/artist/2EKESElMU5AT8yPMR7XCEz) | [Nexora](https://open.spotify.com/album/2NvlcLSh5FSBE92Xq4aK9C) | 3:54 | 2026-06-13 | 2026-10-08 |
+| [DUALiTY](https://open.spotify.com/track/4rvjfqYRx3Y1K8V332oTfo) | [dawnofthestar](https://open.spotify.com/artist/3OZrv93kJX5vDYSZNTCqtr), [Missoury](https://open.spotify.com/artist/5HtuT6IuLKmqg6tA4U40Iu) | [DUALiTY](https://open.spotify.com/album/6BtMT6UulykBAyT47Xy52K) | 3:31 | 2026-11-29 |  |
 | [DUDUK](https://open.spotify.com/track/4IrOjsBWZmxMaoyk8Ye02U) | [7AS](https://open.spotify.com/artist/0vTGzVEJta2UrPnHCFm1n4) | [DUDUK](https://open.spotify.com/album/0XghgNfD6Vsjjom4IWoLid) | 3:54 | 2026-11-19 |  |
 | [Efímero](https://open.spotify.com/track/2sCmtQsdCzhIAy5CK3BGt9) | [Ibarra\_G²](https://open.spotify.com/artist/1FLNaErNKKXdknTGfrSn1R), [G\_jay](https://open.spotify.com/artist/3wlxvR47cjdXFWOrSwFwqW) | [Efímero](https://open.spotify.com/album/2fMdYDKUnSe19ViFjCv8rx) | 3:41 | 2025-04-20 | 2026-04-06 |
 | [El Amor Es Más Fuerte](https://open.spotify.com/track/3jGzM90Ne3BzArqMsTEVwS) | [Lemi Rock](https://open.spotify.com/artist/1s6KGiVrw1VEx1hg18ioG5) | [El Amor Es Más Fuerte](https://open.spotify.com/album/39ikUINlVEVM47e0UGcXlu) | 4:29 | 2025-04-01 | 2026-04-06 |
@@ -407,6 +410,7 @@
 | [The Way \(2017\)](https://open.spotify.com/track/6EmlNC4GsSm3asec6nJX6u) | [Pazzo](https://open.spotify.com/artist/1DDE68aTInM89DhuzkIWAR) | [The Way \(2017\)](https://open.spotify.com/album/1lbmc2m2WxtyZzp7YoyEmI) | 2:58 | 2025-01-25 | 2026-06-12 |
 | [The Weight](https://open.spotify.com/track/0CwuWOr6C9CnDT5PA0btDb) | [Delorean Time Warp](https://open.spotify.com/artist/1HXPiQIZzvALL8NEDmpOcn) | [The Weight](https://open.spotify.com/album/4CYNSB9C1me7dJWyJI6jHC) | 3:24 | 2026-11-24 |  |
 | [This Is The Fire](https://open.spotify.com/track/4KLLTA3jPpWJwOfIMoULTn) | [Adam Lytle](https://open.spotify.com/artist/6B2RySp4tzI15xq3au9Ie0) | [This Is the Fire](https://open.spotify.com/album/4sqFQ2SKwuLGAArvx3N0Qm) | 4:28 | 2025-01-26 | 2026-06-12 |
+| [This Time of Year](https://open.spotify.com/track/2J5OeGAorhaZdbMqjvcMOU) | [Umlaud](https://open.spotify.com/artist/7dCrmKatZLOV6NUYXZZGBQ) | [This Time of Year](https://open.spotify.com/album/5nwf1h8CJScnMrOFi6H6FW) | 4:42 | 2026-11-29 |  |
 | [This Year](https://open.spotify.com/track/2LMu07B1arHDz7BnE7KxPb) | [G henry](https://open.spotify.com/artist/5FSjZP6yEswWjw6HNqOxPy) | [This Year](https://open.spotify.com/album/6XAeNOtNzZjGfz73R6bAGR) | 2:48 | 2026-11-25 |  |
 | [Time Away](https://open.spotify.com/track/4xMXO0JY8qmv54Irn16VEF) | [Disco Dreams](https://open.spotify.com/artist/5KRlBkGzQFsekajKbhN7WX) | [Mystic Daze](https://open.spotify.com/album/2PdHmqqIYXFH8tOJdGSJLF) | 4:09 | 2025-02-01 | 2026-06-12 |
 | [TODAVIA CREO EN EL AMOR](https://open.spotify.com/track/2ieoYpTIQTG45FIANsmHu1) | [Norbiwyso](https://open.spotify.com/artist/3n92Nht0BNvgrdonVb1lF4) | [TODAVIA CREO EN EL AMOR](https://open.spotify.com/album/5fOn4GW1qIVB1OHxSDRhDs) | 4:44 | 2026-08-31 |  |
@@ -465,6 +469,7 @@
 | [Written In The Starlight](https://open.spotify.com/track/3Ep7iNTQbnnCmkytwzDl2h) | [ELYRIA](https://open.spotify.com/artist/2i2B40TahkDpJYM4J7PHHb) | [Written In The Starlight](https://open.spotify.com/album/25rivZ9oVq31HBRNNLzraS) | 4:38 | 2026-05-06 | 2026-06-12 |
 | [Ya me conocen todos los gatos](https://open.spotify.com/track/2fbe1PmUkOpT4LJPXsOduX) | [El Trastero](https://open.spotify.com/artist/3Uny2BsFQbuW1o5mZPQbCx) | [Un poquito de Rock](https://open.spotify.com/album/1zIinmF7ye2fCTGs3l33Fo) | 3:00 | 2025-03-18 | 2026-04-06 |
 | [Yo quiero ser rico](https://open.spotify.com/track/30PpjvLUzJHpovp9Na4Z5H) | [draco boss](https://open.spotify.com/artist/08GHLzYQVYYf0ayA4u3cGp) | [Yo quiero ser rico](https://open.spotify.com/album/3IG1jsGSSYanpypTwngNod) | 3:07 | 2026-11-19 |  |
+| [You!](https://open.spotify.com/track/4oML8lorhFW4cyuB0Pn5Fo) | [Fjellmann](https://open.spotify.com/artist/3Frdld5Xv6S0vIsZ5hCMiC) | [You!](https://open.spotify.com/album/6UBY7W6TyE7kiZX2skaLWQ) | 3:48 | 2026-11-29 |  |
 | [You're Better Than Yesterday](https://open.spotify.com/track/5q3P9CaSNIYaPJOGWGJjne) | [The Last Nation](https://open.spotify.com/artist/2VfivUm19U6rmx8GwzUFtD) | [You're Better Than Yesterday](https://open.spotify.com/album/04ETpY7jVyjCm2jQrPSOQ6) | 3:18 | 2025-01-28 | 2026-06-12 |
 | [Your Lies \. \- Live](https://open.spotify.com/track/222uqyOezu3Ymv36FmLQSA) | [Oscar Cirac Molina](https://open.spotify.com/artist/6yZRTIETqBAOYn0ApSNWjq) | [Live the Thunder](https://open.spotify.com/album/2hYvIuG6II3Lnfsq2Lw8Xd) | 5:07 | 2025-10-24 | 2026-04-06 |
 | [¿Qué Sientes al Dar?](https://open.spotify.com/track/2WG4nnvnlqGog03RmcTywy) | [Javier Marval Ross](https://open.spotify.com/artist/72FYWQsfatZShho1er5m3t) | [¿Qué Sientes al Dar?](https://open.spotify.com/album/5ngarvdoBmBsQEUIk0yYes) | 3:41 | 2026-03-24 | 2026-06-12 |

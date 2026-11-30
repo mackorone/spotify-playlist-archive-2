@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX34KNiFQJNVm.md) - [plain]
 
 > Os lançamentos dessa semana incluem Gloria Groove com Maui, Henry Freitas, Maria Cecília & Rodolfo, Atitude 67  e muito mais!
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,321,872 likes - 100 songs - 5 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,321,663 likes - 100 songs - 5 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

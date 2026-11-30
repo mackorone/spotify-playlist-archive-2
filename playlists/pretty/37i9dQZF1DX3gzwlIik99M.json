@@ -1,6 +1,6 @@
 {
   "description": "Metal hecho en Iberoam\u00e9rica. Bandas que ya conoces y que est\u00e1s a punto de conocer. Foto: Sepultura",
-  "num_followers": 199421,
+  "num_followers": 199400,
   "original_name": "Metal del Nuestro",
   "owner": {
     "name": "Spotify",
@@ -663,22 +663,6 @@
     {
       "added_at": "2025-09-18 22:01:59",
       "album": {
-        "name": "Earthliens",
-        "url": "https://open.spotify.com/album/5tyMcEgeoKK0USWlBAjg3l"
-      },
-      "artists": [
-        {
-          "name": "Perpetual Warfare",
-          "url": "https://open.spotify.com/artist/3nDZ96c0eP5xULoXG5VKwG"
-        }
-      ],
-      "duration_ms": 250362,
-      "name": "Las Venas Abiertas...",
-      "url": "https://open.spotify.com/track/26e1lqciRLcyXPzYvxOgfy"
-    },
-    {
-      "added_at": "2025-09-18 22:01:59",
-      "album": {
         "name": "Acero",
         "url": "https://open.spotify.com/album/4HwQsHeVEPhMYyH49mMy2q"
       },
@@ -695,18 +679,34 @@
     {
       "added_at": "2025-09-18 22:01:59",
       "album": {
-        "name": "Llora Chiapas",
-        "url": "https://open.spotify.com/album/36qF2Whdrufy2jQwiQ2GBL"
+        "name": "Earthliens",
+        "url": "https://open.spotify.com/album/5tyMcEgeoKK0USWlBAjg3l"
       },
       "artists": [
         {
-          "name": "Leprosy",
-          "url": "https://open.spotify.com/artist/01U6wng00lcRJt0j2W0O3x"
+          "name": "Perpetual Warfare",
+          "url": "https://open.spotify.com/artist/3nDZ96c0eP5xULoXG5VKwG"
         }
       ],
-      "duration_ms": 312447,
-      "name": "Residentes Olvidados",
-      "url": "https://open.spotify.com/track/6XkM2s8SyhPEL2BYpFRh5P"
+      "duration_ms": 250362,
+      "name": "Las Venas Abiertas...",
+      "url": "https://open.spotify.com/track/26e1lqciRLcyXPzYvxOgfy"
+    },
+    {
+      "added_at": "2025-09-18 22:01:59",
+      "album": {
+        "name": "Los Cantipuercos",
+        "url": "https://open.spotify.com/album/3kP7B2rRjs3m95HJHKlsjw"
+      },
+      "artists": [
+        {
+          "name": "Cuentos de los Hermanos Grind",
+          "url": "https://open.spotify.com/artist/05q0fmz5AnwuIilO7PxfbC"
+        }
+      ],
+      "duration_ms": 180693,
+      "name": "La Caperuputa y el Lobo Culi\u00f3n",
+      "url": "https://open.spotify.com/track/1zJZ9w43qRt85xZQNsgo9Y"
     },
     {
       "added_at": "2025-09-18 22:01:59",
@@ -743,18 +743,18 @@
     {
       "added_at": "2025-09-18 22:01:59",
       "album": {
-        "name": "Los Cantipuercos",
-        "url": "https://open.spotify.com/album/3kP7B2rRjs3m95HJHKlsjw"
+        "name": "Llora Chiapas",
+        "url": "https://open.spotify.com/album/36qF2Whdrufy2jQwiQ2GBL"
       },
       "artists": [
         {
-          "name": "Cuentos de los Hermanos Grind",
-          "url": "https://open.spotify.com/artist/05q0fmz5AnwuIilO7PxfbC"
+          "name": "Leprosy",
+          "url": "https://open.spotify.com/artist/01U6wng00lcRJt0j2W0O3x"
         }
       ],
-      "duration_ms": 180693,
-      "name": "La Caperuputa y el Lobo Culi\u00f3n",
-      "url": "https://open.spotify.com/track/1zJZ9w43qRt85xZQNsgo9Y"
+      "duration_ms": 312447,
+      "name": "Residentes Olvidados",
+      "url": "https://open.spotify.com/track/6XkM2s8SyhPEL2BYpFRh5P"
     },
     {
       "added_at": "2025-09-18 22:01:59",
@@ -807,18 +807,18 @@
     {
       "added_at": "2025-09-18 22:01:59",
       "album": {
-        "name": "Deceitful Idols",
-        "url": "https://open.spotify.com/album/4qBeMQFxxHVqL8MThlr0iw"
+        "name": "Horrendo",
+        "url": "https://open.spotify.com/album/2oi69bCo79bJtBJfiEFUOY"
       },
       "artists": [
         {
-          "name": "Anima Tempo",
-          "url": "https://open.spotify.com/artist/6lBAIZGZ3aHv3eS53wOPF5"
+          "name": "Larva",
+          "url": "https://open.spotify.com/artist/70fgQkaCL6ITJxg1E8Q9iP"
         }
       ],
-      "duration_ms": 331013,
-      "name": "Deceitful Idols",
-      "url": "https://open.spotify.com/track/3sday56iSsKePe8emJf9Gz"
+      "duration_ms": 252342,
+      "name": "Horrendo",
+      "url": "https://open.spotify.com/track/03jPeLdw2Ry6ZtRZCL3VVv"
     }
   ],
   "unique_name": "Metal del Nuestro",

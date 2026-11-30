@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awjIAAAAAABU1DpP0vjzoCYzGl/T2ptK",
+  "snapshot_id": "awoZgAAAAACyQnGvk56e5Qj04lPonriQ",
   "tracks": [
     {
       "added_at": null,
@@ -139,8 +139,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "All",
-        "url": "https://open.spotify.com/album/0nWME5ZFE3jGnJ1gylIOoR"
+        "name": "Cool to Be You",
+        "url": "https://open.spotify.com/album/0wKd9K5PicsSc6jrhWWGYi"
       },
       "artists": [
         {
@@ -148,9 +148,9 @@
           "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
         }
       ],
-      "duration_ms": 167144,
-      "name": "Coolidge",
-      "url": "https://open.spotify.com/track/1sYjTUX8Fc9bhPdH44gC3i"
+      "duration_ms": 149333,
+      "name": "Nothing with You",
+      "url": "https://open.spotify.com/track/2PTyGr6dAKTJTHhkXyUBTq"
     },
     {
       "added_at": null,
@@ -187,22 +187,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Cool to Be You",
-        "url": "https://open.spotify.com/album/0wKd9K5PicsSc6jrhWWGYi"
-      },
-      "artists": [
-        {
-          "name": "Descendents",
-          "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
-        }
-      ],
-      "duration_ms": 149333,
-      "name": "Nothing with You",
-      "url": "https://open.spotify.com/track/2PTyGr6dAKTJTHhkXyUBTq"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "All",
         "url": "https://open.spotify.com/album/0nWME5ZFE3jGnJ1gylIOoR"
       },
@@ -212,9 +196,25 @@
           "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
         }
       ],
-      "duration_ms": 194712,
-      "name": "Clean Sheets",
-      "url": "https://open.spotify.com/track/3nAbOriOfFwreUu1TtXtJ5"
+      "duration_ms": 167144,
+      "name": "Coolidge",
+      "url": "https://open.spotify.com/track/1sYjTUX8Fc9bhPdH44gC3i"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Cool to Be You",
+        "url": "https://open.spotify.com/album/0wKd9K5PicsSc6jrhWWGYi"
+      },
+      "artists": [
+        {
+          "name": "Descendents",
+          "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
+        }
+      ],
+      "duration_ms": 147533,
+      "name": "Talking",
+      "url": "https://open.spotify.com/track/2wy0NeYv2d0zNezdHesMEW"
     },
     {
       "added_at": null,
@@ -251,8 +251,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Cool to Be You",
-        "url": "https://open.spotify.com/album/0wKd9K5PicsSc6jrhWWGYi"
+        "name": "All",
+        "url": "https://open.spotify.com/album/0nWME5ZFE3jGnJ1gylIOoR"
       },
       "artists": [
         {
@@ -260,9 +260,9 @@
           "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
         }
       ],
-      "duration_ms": 147533,
-      "name": "Talking",
-      "url": "https://open.spotify.com/track/2wy0NeYv2d0zNezdHesMEW"
+      "duration_ms": 194712,
+      "name": "Clean Sheets",
+      "url": "https://open.spotify.com/track/3nAbOriOfFwreUu1TtXtJ5"
     },
     {
       "added_at": null,
@@ -308,9 +308,9 @@
           "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
         }
       ],
-      "duration_ms": 106200,
-      "name": "Sick-O-Me",
-      "url": "https://open.spotify.com/track/1fiN0tMqkUXr5rTmw109Qo"
+      "duration_ms": 149600,
+      "name": "When I Get Old",
+      "url": "https://open.spotify.com/track/40AFXpAe4CDeT8DQ8jSDag"
     },
     {
       "added_at": null,
@@ -372,9 +372,9 @@
           "url": "https://open.spotify.com/artist/1FGH4Bh7g9W6V4fUcKZWp5"
         }
       ],
-      "duration_ms": 149600,
-      "name": "When I Get Old",
-      "url": "https://open.spotify.com/track/40AFXpAe4CDeT8DQ8jSDag"
+      "duration_ms": 106200,
+      "name": "Sick-O-Me",
+      "url": "https://open.spotify.com/track/1fiN0tMqkUXr5rTmw109Qo"
     },
     {
       "added_at": null,

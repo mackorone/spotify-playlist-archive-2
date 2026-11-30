@@ -1,6 +1,6 @@
 {
   "description": "Beste Nederlandstalige songs uit de 70's! Cover: Rob de Nijs",
-  "num_followers": 38782,
+  "num_followers": 38789,
   "original_name": "70's Nederlandstalig",
   "owner": {
     "name": "Spotify",
@@ -235,18 +235,22 @@
     {
       "added_at": "2024-07-09 16:51:18",
       "album": {
-        "name": "Drs. P Compil\u00e9 Compl\u00e9",
-        "url": "https://open.spotify.com/album/6TinSF7eJQD6SpGwlmaEkn"
+        "name": "Huilen Is Voor Jou Te Laat / Adio Adio Adio",
+        "url": "https://open.spotify.com/album/46vwUGrncWOXNsG5XkcsKw"
       },
       "artists": [
         {
-          "name": "Drs. P",
-          "url": "https://open.spotify.com/artist/2OqiAHa5cLO0NlxuGiMgWe"
+          "name": "Corry en de Rekels",
+          "url": "https://open.spotify.com/artist/6edV7BdP4TyBahd2dNKjc8"
+        },
+        {
+          "name": "Corry Konings",
+          "url": "https://open.spotify.com/artist/3pqfZ3xfayx6qJWcsVcXnS"
         }
       ],
-      "duration_ms": 312080,
-      "name": "Dodenrit",
-      "url": "https://open.spotify.com/track/12h7TXKEL1HtjmiWatGFb5"
+      "duration_ms": 183656,
+      "name": "Huilen Is Voor Jou Te Laat",
+      "url": "https://open.spotify.com/track/0zrx7g0WrWjDzhwfI77gTr"
     },
     {
       "added_at": "2024-07-09 16:51:18",
@@ -267,22 +271,18 @@
     {
       "added_at": "2024-07-09 16:51:18",
       "album": {
-        "name": "Huilen Is Voor Jou Te Laat / Adio Adio Adio",
-        "url": "https://open.spotify.com/album/46vwUGrncWOXNsG5XkcsKw"
+        "name": "Drs. P Compil\u00e9 Compl\u00e9",
+        "url": "https://open.spotify.com/album/6TinSF7eJQD6SpGwlmaEkn"
       },
       "artists": [
         {
-          "name": "Corry en de Rekels",
-          "url": "https://open.spotify.com/artist/6edV7BdP4TyBahd2dNKjc8"
-        },
-        {
-          "name": "Corry Konings",
-          "url": "https://open.spotify.com/artist/3pqfZ3xfayx6qJWcsVcXnS"
+          "name": "Drs. P",
+          "url": "https://open.spotify.com/artist/2OqiAHa5cLO0NlxuGiMgWe"
         }
       ],
-      "duration_ms": 183656,
-      "name": "Huilen Is Voor Jou Te Laat",
-      "url": "https://open.spotify.com/track/0zrx7g0WrWjDzhwfI77gTr"
+      "duration_ms": 312080,
+      "name": "Dodenrit",
+      "url": "https://open.spotify.com/track/12h7TXKEL1HtjmiWatGFb5"
     },
     {
       "added_at": "2024-07-09 16:51:18",

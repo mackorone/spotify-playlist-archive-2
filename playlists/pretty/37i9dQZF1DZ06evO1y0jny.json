@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awjIAAAAAAAwNgqHVdN9toKPGxHLUtOT",
+  "snapshot_id": "awoZgAAAAABBz8EJXs/plRugZ3VoYBQn",
   "tracks": [
     {
       "added_at": null,
@@ -171,22 +171,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "I ke K\u014d a ke Au",
-        "url": "https://open.spotify.com/album/7kKOiejRepuDl8DWXxFqfx"
-      },
-      "artists": [
-        {
-          "name": "Keauhou",
-          "url": "https://open.spotify.com/artist/2GZLTtHWCgY8ITTKfNhoyq"
-        }
-      ],
-      "duration_ms": 183727,
-      "name": "Kewalo Uka",
-      "url": "https://open.spotify.com/track/5Y7mpD51hYpOhZfit1wuwz"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Ua K\u014d, Ua \u02bb\u0100ina",
         "url": "https://open.spotify.com/album/058d63dGkeAAWpEsHovZov"
       },
@@ -199,6 +183,22 @@
       "duration_ms": 212415,
       "name": "No \u02bb\u0100nela U\u02bbilani, He Inoa",
       "url": "https://open.spotify.com/track/4GpEb52SHnvTBEZNG07UbD"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "I ke K\u014d a ke Au",
+        "url": "https://open.spotify.com/album/7kKOiejRepuDl8DWXxFqfx"
+      },
+      "artists": [
+        {
+          "name": "Keauhou",
+          "url": "https://open.spotify.com/artist/2GZLTtHWCgY8ITTKfNhoyq"
+        }
+      ],
+      "duration_ms": 183727,
+      "name": "Kewalo Uka",
+      "url": "https://open.spotify.com/track/5Y7mpD51hYpOhZfit1wuwz"
     },
     {
       "added_at": null,
@@ -235,22 +235,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "I ke K\u014d a ke Au",
-        "url": "https://open.spotify.com/album/7kKOiejRepuDl8DWXxFqfx"
-      },
-      "artists": [
-        {
-          "name": "Keauhou",
-          "url": "https://open.spotify.com/artist/2GZLTtHWCgY8ITTKfNhoyq"
-        }
-      ],
-      "duration_ms": 168728,
-      "name": "Hoe, Hoe N\u0101 Wa\u02bba",
-      "url": "https://open.spotify.com/track/6f7SJ19dAiDoHjUGaP3gia"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "I Le\u02bba",
         "url": "https://open.spotify.com/album/71Kc8flnHzCQw1ci7WkiKb"
       },
@@ -263,6 +247,22 @@
       "duration_ms": 192795,
       "name": "Ku\u02bbu Ipo Onaona",
       "url": "https://open.spotify.com/track/1mkJROOWWEhGilNP9d4pVr"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "I ke K\u014d a ke Au",
+        "url": "https://open.spotify.com/album/7kKOiejRepuDl8DWXxFqfx"
+      },
+      "artists": [
+        {
+          "name": "Keauhou",
+          "url": "https://open.spotify.com/artist/2GZLTtHWCgY8ITTKfNhoyq"
+        }
+      ],
+      "duration_ms": 168728,
+      "name": "Hoe, Hoe N\u0101 Wa\u02bba",
+      "url": "https://open.spotify.com/track/6f7SJ19dAiDoHjUGaP3gia"
     },
     {
       "added_at": null,
@@ -379,22 +379,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "K\u016bha\u02bbo Maunakea",
-        "url": "https://open.spotify.com/album/59nqTMWkBplZCBqsXwBBcY"
-      },
-      "artists": [
-        {
-          "name": "Keauhou",
-          "url": "https://open.spotify.com/artist/2GZLTtHWCgY8ITTKfNhoyq"
-        }
-      ],
-      "duration_ms": 187066,
-      "name": "Na Puuwai Haokila",
-      "url": "https://open.spotify.com/track/5I0FPQKECMecGJTkney4jd"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Disney Hawaiian Album ~DA BEST!~",
         "url": "https://open.spotify.com/album/0A7jcBToDjWVYphBypyghi"
       },
@@ -407,6 +391,22 @@
       "duration_ms": 106106,
       "name": "It's a Small World - Hawaiian Version",
       "url": "https://open.spotify.com/track/7jmFUb4cFl2qzvfODI8Ne0"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "K\u016bha\u02bbo Maunakea",
+        "url": "https://open.spotify.com/album/59nqTMWkBplZCBqsXwBBcY"
+      },
+      "artists": [
+        {
+          "name": "Keauhou",
+          "url": "https://open.spotify.com/artist/2GZLTtHWCgY8ITTKfNhoyq"
+        }
+      ],
+      "duration_ms": 187066,
+      "name": "Na Puuwai Haokila",
+      "url": "https://open.spotify.com/track/5I0FPQKECMecGJTkney4jd"
     },
     {
       "added_at": null,

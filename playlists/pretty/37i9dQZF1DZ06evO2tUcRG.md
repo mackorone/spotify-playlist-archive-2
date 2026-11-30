@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2tUcRG.md) - [plain]
 
 > This is Gabriela Rocha\. The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 269,064 likes - 50 songs - 5 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 269,059 likes - 50 songs - 5 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,9 +54,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2tUcRG.md) - [plain]
 | 44 | [Águas Purificadoras](https://open.spotify.com/track/0Hbnt7UblfgFld6mBVjJaQ) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Águas Purificadoras](https://open.spotify.com/album/3EhzBCJlf11KRBzf8e3Epb) | 5:42 |
 | 45 | [Estrela da Manhã \- Ao Vivo](https://open.spotify.com/track/3ZEDuoBzCetytruxa5oaNJ) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [A Igreja \(Ao Vivo\)](https://open.spotify.com/album/3LCZFpQBcwQcfPkfU6Zhv6) | 3:28 |
 | 46 | [Hosana \- Ao Vivo](https://open.spotify.com/track/5sdBy8p5NlefbCiAn44F9E) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto), [Lukas Agustinho](https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O) | [Hosana \(Ao Vivo\)](https://open.spotify.com/album/6G29V5ldWXs8hYLuE7NlvN) | 5:26 |
-| 47 | [Uma Hora é Pouco \- Ao Vivo](https://open.spotify.com/track/1NSIDFlu2aGfRFpai8Mueq) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [A Presença \(Ao Vivo\)](https://open.spotify.com/album/1gJRrBTFtZn4gSbFzyOezh) | 10:21 |
-| 48 | [Essência da Adoração](https://open.spotify.com/track/4KoQN1sEF0q7AyomRFVjLP) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto), [David Quinlan](https://open.spotify.com/artist/71FkOGkNoEpRQAAmV9CP73) | [Essência da Adoração](https://open.spotify.com/album/1xI0My3Cq8ZQOjHY3YXwmD) | 7:53 |
+| 47 | [Essência da Adoração](https://open.spotify.com/track/4KoQN1sEF0q7AyomRFVjLP) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto), [David Quinlan](https://open.spotify.com/artist/71FkOGkNoEpRQAAmV9CP73) | [Essência da Adoração](https://open.spotify.com/album/1xI0My3Cq8ZQOjHY3YXwmD) | 7:53 |
+| 48 | [Uma Hora é Pouco \- Ao Vivo](https://open.spotify.com/track/1NSIDFlu2aGfRFpai8Mueq) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [A Presença \(Ao Vivo\)](https://open.spotify.com/album/1gJRrBTFtZn4gSbFzyOezh) | 10:21 |
 | 49 | [Tu És Real \(feat\. Fernandinho & Gabriela Rocha\)](https://open.spotify.com/track/4DGIx4poXzDrzh0U1qguyT) | [DJ PV](https://open.spotify.com/artist/6jdJKaM0mCqZzbUgeO5e0j), [Fernandinho](https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Som da Liberdade 2.0](https://open.spotify.com/album/2bRpKofUSDkDG6Dlwem8Nr) | 4:24 |
 | 50 | [Senhor Formoso És / Ele é Exaltado](https://open.spotify.com/track/6PGTtlFYNqK8nyYpuMj4wi) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Senhor Formoso És / Ele é Exaltado](https://open.spotify.com/album/17bkTKEjHWr60N9bMUrGo6) | 5:09 |
 
-Snapshot ID: `awjIAAAAAABT+ijWfB4aCTHIKKAPcCzb`
+Snapshot ID: `awoZgAAAAABUEPS1XmuFO60nPsx37H/8`

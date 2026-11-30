@@ -4,7 +4,7 @@
 
 > Wekelijkse update! Cover: Tiësto
 
-1,711 songs - 3 day 15 hr 10 min
+1,712 songs - 3 day 15 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -432,6 +432,7 @@
 | [Everybody Dance Now](https://open.spotify.com/track/1S9Ek40BO9LUaiMZfEtRlM) | [KX CHR](https://open.spotify.com/artist/6q4BufN5u0ChOMqqxzPgGU), [MANDY](https://open.spotify.com/artist/59VlEky6rgwrcluurlvspE) | [Everybody Dance Now](https://open.spotify.com/album/37pOeaFdIRTaAkL3fo5HR1) | 2:33 | 2025-10-23 | 2025-11-14 |
 | [Everybody's Free \(To Feel Good\)](https://open.spotify.com/track/3KIfCWvmnbdB4xPcj6WwrX) | [Mohtiv](https://open.spotify.com/artist/32CSGSXgKI6WgPHwzSRYbG) | [Everybody's Free \(To Feel Good\)](https://open.spotify.com/album/5NMfems14qDbGpkZ9RlWqT) | 2:24 | 2026-07-02 | 2026-08-21 |
 | [Everything](https://open.spotify.com/track/1BJyVpblYEmeYberEVmOWM) | [Luuk Van Dijk](https://open.spotify.com/artist/1KFfk3NtblIJtGEqyiR31t) | [Everything](https://open.spotify.com/album/56f1MFjf3qnA3OQSqS0017) | 4:45 | 2025-08-14 | 2025-09-05 |
+| [Everything Is Better With You \- Radio Edit](https://open.spotify.com/track/3KovJiXtwyvJSWlNDuZmzy) | [Carista](https://open.spotify.com/artist/7HbRQEEsvAKurr1v8YjwzZ) | [Everything Is Better With You](https://open.spotify.com/album/71KC75nNQIo00Tgh1kd7Zl) | 4:09 | 2026-11-26 |  |
 | [Everything's Fine \(PM\)](https://open.spotify.com/track/1kLGkdqxQLZoQD9MBxyiwY) | [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W), [Jennifer Lopez](https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR) | [Everything's Fine](https://open.spotify.com/album/2VpmMSVWQmFCqLRi0En2JR) | 2:45 | 2026-06-18 | 2026-08-15 |
 | [Everytime \- Benwal Remix](https://open.spotify.com/track/0yIPoVH7SD4tIMguxBVVAn) | [IDEMI](https://open.spotify.com/artist/09OK5GXLbMSjg8lOb4wRVT), [Lustral](https://open.spotify.com/artist/0dkFacPMrWkrQzjjhcMHb7), [Benwal](https://open.spotify.com/artist/38nG2aneQSUwlhbhXXZhxl) | [Everytime \(Benwal Remix\)](https://open.spotify.com/album/75I4t52u8ni3TYDh45ONtp) | 3:19 | 2026-01-22 | 2026-02-06 |
 | [Exodus](https://open.spotify.com/track/48vYDzdbZ0ozJntUAlrMX6) | [T78](https://open.spotify.com/artist/5FgLkieOqGXPn01dnbJp9Z), [Luca Antolini](https://open.spotify.com/artist/7IBc1c2m25gnXwqSiOy7ZO) | [Exodus](https://open.spotify.com/album/2NcsCRHB67yui2gLVXf2iA) | 5:04 | 2026-09-17 | 2026-10-09 |

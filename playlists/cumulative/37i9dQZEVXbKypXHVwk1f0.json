@@ -4893,6 +4893,28 @@
     },
     {
       "album": {
+        "name": "BLOWER - REMIX (Remix)",
+        "url": "https://open.spotify.com/album/7cFGOBOJYF8HPwaMMYeZSs"
+      },
+      "artists": [
+        {
+          "name": "BARBEL",
+          "url": "https://open.spotify.com/artist/6oYwraA8pyfDH4Otny6ooZ"
+        },
+        {
+          "name": "Yeyo PP",
+          "url": "https://open.spotify.com/artist/3g9I8Amh8iM3ch1SkhuBAW"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 276363,
+      "name": "BLOWER - REMIX - Remix",
+      "url": "https://open.spotify.com/track/3ji5FcBc7QIpJbNVWMql52"
+    },
+    {
+      "album": {
         "name": "CORSA",
         "url": "https://open.spotify.com/album/5JNyi6vWb9zTfxa9zDHrZr"
       },
@@ -6332,7 +6354,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 210281,
       "name": "carita linda ;)",
       "url": "https://open.spotify.com/track/64N5BvavEYBpPoUXglzTQL"
@@ -6964,7 +6986,7 @@
       ],
       "date_added": "2026-02-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 219989,
       "name": "CH\u00c9VERE (premium_remix)",
       "url": "https://open.spotify.com/track/3CBEVPwR3kUXDoTx1lqFUQ"
@@ -10088,7 +10110,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 168888,
       "name": "Dile",
       "url": "https://open.spotify.com/track/4WcOIflQdFMDAsjiq0r0Ji"
@@ -10504,7 +10526,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 208894,
       "name": "Donde Hubo Fuego Cenizas Quedan",
       "url": "https://open.spotify.com/track/6b8lQ9cGrc8bpGaRcvHrVO"
@@ -19800,7 +19822,7 @@
       ],
       "date_added": "2025-12-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 192111,
       "name": "LA VILLA",
       "url": "https://open.spotify.com/track/2ZyrAym0sRLwt4PhGotHuI"
@@ -26068,7 +26090,7 @@
       ],
       "date_added": "2026-03-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 181649,
       "name": "NORMAL",
       "url": "https://open.spotify.com/track/4B4Q7zfd0aHcuhQBfCRnH5"
@@ -26998,7 +27020,7 @@
       ],
       "date_added": "2025-04-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 240964,
       "name": "ori\u00f3N",
       "url": "https://open.spotify.com/track/4feh4Ak3ZJfC6ibxkNzlkE"
@@ -28848,7 +28870,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 187142,
       "name": "Perdio La Fe",
       "url": "https://open.spotify.com/track/5AXlq2dSwp0KEOg3oEQYiD"
@@ -34578,7 +34600,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 328941,
       "name": "Si Me Matan A Balazos",
       "url": "https://open.spotify.com/track/0ZFqgyfEmewzCT1Bjs9WUZ"

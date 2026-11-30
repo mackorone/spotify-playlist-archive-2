@@ -1398,7 +1398,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 220941,
       "name": "Amor a Primera Vista",
       "url": "https://open.spotify.com/track/5M6bJO7Cfl4lnPoAHG0EdD"
@@ -2852,7 +2852,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 200869,
       "name": "Bichote",
       "url": "https://open.spotify.com/track/6S1w1u1J8fldyPXuje4AGw"
@@ -3484,6 +3484,24 @@
       "duration_ms": 201280,
       "name": "CAIRO",
       "url": "https://open.spotify.com/track/6WbAhuwE6fCOriBu5786X1"
+    },
+    {
+      "album": {
+        "name": "Club De Oro",
+        "url": "https://open.spotify.com/album/0x56Jweg1a0cModILr2dh9"
+      },
+      "artists": [
+        {
+          "name": "Los Vaguens",
+          "url": "https://open.spotify.com/artist/0cE1FRPmspxRadK6z3zQb2"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180500,
+      "name": "California",
+      "url": "https://open.spotify.com/track/2a0l8BH7TWGzWI0o0HzMFG"
     },
     {
       "album": {
@@ -5834,7 +5852,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 168888,
       "name": "Dile",
       "url": "https://open.spotify.com/track/4WcOIflQdFMDAsjiq0r0Ji"
@@ -6238,7 +6256,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 181395,
       "name": "Drogas y Depresion",
       "url": "https://open.spotify.com/track/0wzp82UN0YQMpEvgAXIGvX"
@@ -6712,7 +6730,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 188093,
       "name": "El Fin del Mundo",
       "url": "https://open.spotify.com/track/6XXQA6e8qXPJ1sZtRxvbws"
@@ -6814,7 +6832,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 168000,
       "name": "El Nene 2",
       "url": "https://open.spotify.com/track/4LiHOjh4VqTiImpJXHGomi"
@@ -10054,7 +10072,7 @@
       ],
       "date_added": "2024-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 206066,
       "name": "Kh\u00e9?",
       "url": "https://open.spotify.com/track/1YYfyJ2yCvGFCxwjsIqEK9"
@@ -10258,7 +10276,7 @@
       ],
       "date_added": "2026-08-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 207533,
       "name": "L a k e n o s h i",
       "url": "https://open.spotify.com/track/6OoYmAP9oZtBiSomWpDTWP"
@@ -15744,7 +15762,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 149647,
       "name": "Odio Cuando Te Vas",
       "url": "https://open.spotify.com/track/47MXyoq9LJivP6rZ3grgDQ"
@@ -16960,7 +16978,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 162857,
       "name": "Peli De Terror",
       "url": "https://open.spotify.com/track/23XDZWXMOiRrm0qoKXCPbf"
@@ -24134,7 +24152,7 @@
       ],
       "date_added": "2025-01-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 235336,
       "name": "VeLD\u00c1",
       "url": "https://open.spotify.com/track/7d6yK8v8J484SWH5prIQiE"
@@ -25220,7 +25238,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 237073,
       "name": "Y Que?",
       "url": "https://open.spotify.com/track/4Uyjx4Vnjx6Mqd4QyZnX7T"
@@ -25596,7 +25614,7 @@
       ],
       "date_added": "2026-04-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 375381,
       "name": "YOGURCITO REMIX (feat. Kris R., ROA)",
       "url": "https://open.spotify.com/track/3jqk4fue7CILssCv8UpJe0"

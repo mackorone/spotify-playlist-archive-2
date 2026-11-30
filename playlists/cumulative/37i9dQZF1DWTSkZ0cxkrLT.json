@@ -263,6 +263,24 @@
     },
     {
       "album": {
+        "name": "amigas",
+        "url": "https://open.spotify.com/album/4zEnHXy8jciGLBavpnvleE"
+      },
+      "artists": [
+        {
+          "name": "Lola Sanchez",
+          "url": "https://open.spotify.com/artist/0KxltikyByuV300CJVM5xO"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 276801,
+      "name": "amigas",
+      "url": "https://open.spotify.com/track/7g7Ac0KHbnLTmVWg3tsorC"
+    },
+    {
+      "album": {
         "name": "Amores E Flores",
         "url": "https://open.spotify.com/album/1PlsJ3MpUgGs7AkuKymCtp"
       },
@@ -1288,7 +1306,7 @@
       ],
       "date_added": "2023-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 222406,
       "name": "El Amor en Mi Vida",
       "url": "https://open.spotify.com/track/2uBYq9tm9G5UapyQmbeU6K"

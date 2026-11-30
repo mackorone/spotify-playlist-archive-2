@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1qM6uIWT515JJgESWF8Qba.md) - [plain]
 
 > It&\#x27;s 5 o&\#x27;clock somewhere and best believe there&\#x27;s a local band there ready to rock when the sun goes down.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 631 likes - 62 songs - 4 hr 5 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 639 likes - 66 songs - 4 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -70,5 +70,9 @@ pretty - [cumulative](/playlists/cumulative/1qM6uIWT515JJgESWF8Qba.md) - [plain]
 | 60 | [City To Ourselves](https://open.spotify.com/track/6BkXcKxGTEV8InQPa56gvN) | [Hag Roast](https://open.spotify.com/artist/7FN51i8wVHCTx72xQEOzEQ) | [City To Ourselves](https://open.spotify.com/album/0yRXOtTOW4YHWwVIhYGOZ5) | 3:38 |
 | 61 | [Nostalgia](https://open.spotify.com/track/6jVrywFRidATOA5opVWDAg) | [Piglets DDeep Forest](https://open.spotify.com/artist/6yS1xH7mEPy1iKQliItoeY) | [DDeep in Soul](https://open.spotify.com/album/5sObpToTONHJqsGCV7KMe6) | 14:06 |
 | 62 | [Storm The Castle](https://open.spotify.com/track/5fgmSdZasnBozSkgcw5yQK) | [Dangerous Times for the Dead](https://open.spotify.com/artist/3oYyw3Wy4IuN27X2eIFVWD) | [Storm The Castle](https://open.spotify.com/album/4hB4aK6vwxjHlWP1umA8ON) | 3:42 |
+| 63 | [Make Way For The King](https://open.spotify.com/track/4Tc9hUFubPxWZg6ZVROomE) | [Malabari](https://open.spotify.com/artist/4CnyEflqNfnU0nGAt0PQ77) | [...And Into The Abyss](https://open.spotify.com/album/3ZohHVNaWlwn0FZfqB7LfP) | 3:58 |
+| 64 | [Karma](https://open.spotify.com/track/06YcxX0ZY8j2bItl4vH3nY) | [James Ec](https://open.spotify.com/artist/3WausLWOfDcxxAr2Bm7Ly9) | [HOLLYWOOD](https://open.spotify.com/album/2bDEgpO7QOfiiOaIefEgrV) | 2:52 |
+| 65 | [Never Lose Hope](https://open.spotify.com/track/5jcknYDx6OBKpvtzUiOm9V) | [X\-Rated 1994](https://open.spotify.com/artist/71QiZSo2Jl9MO98vg3JSO0) | [Never Lose Hope](https://open.spotify.com/album/6D41v42jSUkqUxrM9Ut6T1) | 4:14 |
+| 66 | [Wear You Thin](https://open.spotify.com/track/2oqhGBAFFXk9t5YHG1XIyU) | [Aidan Rixx](https://open.spotify.com/artist/2n86dLbP5XbIR3DAhbLrMj) | [Wear You Thin](https://open.spotify.com/album/6wVelqZsEjnsa27Jj1rxyF) | 5:13 |
 
-Snapshot ID: `AAACbtcuH3lGpFtYa+az4kmdU5J6YvHO`
+Snapshot ID: `AAACckG5y46UMoLvzzVJbx6oS1rAjPfE`

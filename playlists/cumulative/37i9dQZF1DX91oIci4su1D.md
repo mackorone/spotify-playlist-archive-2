@@ -4,7 +4,7 @@
 
 > DJ HEARTSTRING album is finally outtttt 💘
 
-1,404 songs - 3 day 11 hr 38 min
+1,405 songs - 3 day 11 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -51,6 +51,7 @@
 | [All in Good Time \- Club Radio Edit](https://open.spotify.com/track/0qRBsTdkWas8ILZVaNdGCN) | [Kyau & Albert](https://open.spotify.com/artist/0pyi4vNCq5T6GgV1rt7ncc) | [All in Good Time \(Mixes\)](https://open.spotify.com/album/7EC4C9B2M1KXarfsA05uOx) | 2:26 | 2025-04-25 | 2025-09-27 |
 | [All My Friends Are Hot](https://open.spotify.com/track/5wFAjL87NaTfP8ENFygsuO) | [David Forbes](https://open.spotify.com/artist/3kwdB3aUfg0uneHczX2vTG) | [All My Friends Are Hot](https://open.spotify.com/album/7N1JTF637mtXoRoEtSyE77) | 3:26 | 2025-05-09 | 2026-06-19 |
 | [All Night](https://open.spotify.com/track/0zlr4Q8qZZWfM8ezyrDAWe) | [Armin van Buuren](https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5), [John Christian](https://open.spotify.com/artist/4I4ZRmxuOEADKSea0rNq3h) | [All Night](https://open.spotify.com/album/642I33KMPYEosGoSDAtHD8) | 3:03 | 2025-01-31 | 2025-05-24 |
+| [ALL NIGHT LONG](https://open.spotify.com/track/2Pfi1uCvcG4wIk6Q8eHlF5) | [CVNTS](https://open.spotify.com/artist/6OOF9nSZbNw4etK0InqtEZ) | [ALL NIGHT LONG](https://open.spotify.com/album/4MneUTMF2mKDGQBszs642g) | 3:53 | 2026-11-27 |  |
 | [All or Nothing](https://open.spotify.com/track/5pUozP7ECHhMLAgRCR9z6y) | [JES](https://open.spotify.com/artist/6UAyCjS0OPMd1Ham8bvs9g) | [All or Nothing](https://open.spotify.com/album/0Z74bCmcj81sCytlEFDvp2) | 3:29 | 2022-08-19 | 2022-09-03 |
 | [All Over My Skin](https://open.spotify.com/track/5qVkxrb06HPP4t592deVJH) | [EMBERS](https://open.spotify.com/artist/1o4OrJNVM9ZSj0paJaEVxk), [Boy North](https://open.spotify.com/artist/5RWTv1TLAxHSP7N33pFJfN), [Ava La'Rae](https://open.spotify.com/artist/5qCHujnLBXrf4txu5pTWOm) | [All Over My Skin](https://open.spotify.com/album/1K4I9cTFAZfZw4Kc8hN9vM) | 2:56 | 2021-12-17 | 2022-02-26 |
 | [Allium](https://open.spotify.com/track/2YKFsGvXC5HvqKFfv8ECi3) | [Sendr](https://open.spotify.com/artist/5eCYgqBN3icgwzuHfx1Doe), [Kanallia](https://open.spotify.com/artist/2U9oSjcKWylpCn4Xl7QuBH) | [Allium / Can't Forget You](https://open.spotify.com/album/6cUXx4MiNDEKF57MsxDLms) | 2:59 | 2023-06-09 | 2024-04-20 |
@@ -1359,7 +1360,7 @@
 | [What You Do To Me](https://open.spotify.com/track/0ZsAAagVs6AShpZhRsu3yi) | [Phillip Castle](https://open.spotify.com/artist/74Ly4RWI1R9HIKN76crvxd), [RUNN](https://open.spotify.com/artist/3l0H4QNiYYNdIsnZ4JgJAg) | [What You Do To Me](https://open.spotify.com/album/6kiLshj5dVelMDXNoCL57k) | 3:26 | 2025-08-22 | 2025-10-06 |
 | [What's a Girl to Do in '25](https://open.spotify.com/track/3OgdqZIgGIqusstV9IqX6p) | [KI/KI](https://open.spotify.com/artist/0UMs6dTf23FC2fHc40fXNS) | [What's a Girl to Do in '25](https://open.spotify.com/album/2K9OkH3GAXoussmUIZHAfr) | 2:28 | 2026-06-11 |  |
 | [When Darkness Comes](https://open.spotify.com/track/7saRdP4N7PG6a38pI2Hpo9) | [John Askew](https://open.spotify.com/artist/5FU0TptmBpDFgDU14zm28J), [Shelby Merry](https://open.spotify.com/artist/4DJi6jgWrFlxw7HnRqznmd) | [When Darkness Comes](https://open.spotify.com/album/2Spkplbbo86ZRfx6WB5eL6) | 4:41 | 2022-03-18 | 2023-03-04 |
-| [When I Found You](https://open.spotify.com/track/7sKNFCASmjb4USs8M0BScb) | [Paul van Dyk](https://open.spotify.com/artist/7wU1naftD3lNq7rNsiDvOR), [Ciaran McAuley](https://open.spotify.com/artist/4tTgD3KLaNlHg2nxAgGaRi) | [When I Found You](https://open.spotify.com/album/3gftFtNaaZxWSrPzOBGKM9) | 4:27 | 2026-01-23 |  |
+| [When I Found You](https://open.spotify.com/track/7sKNFCASmjb4USs8M0BScb) | [Paul van Dyk](https://open.spotify.com/artist/7wU1naftD3lNq7rNsiDvOR), [Ciaran McAuley](https://open.spotify.com/artist/4tTgD3KLaNlHg2nxAgGaRi) | [When I Found You](https://open.spotify.com/album/3gftFtNaaZxWSrPzOBGKM9) | 4:27 | 2026-01-23 | 2026-11-30 |
 | [When Nobody Cares](https://open.spotify.com/track/7GO88UVwZKecAePIrP50KW) | [XiJaro & Pitch](https://open.spotify.com/artist/0CcmU1Eun8Nwb3VlOAeJUK), [Christina Novelli](https://open.spotify.com/artist/1dbzT291PCwwYJK0l3Tr1n) | [When Nobody Cares](https://open.spotify.com/album/2yaUK99KUedhcxrzwZns9C) | 3:24 | 2025-09-12 | 2026-09-04 |
 | [Where Do We Go From Here](https://open.spotify.com/track/4FVNksdCo5SwJdkfOoeX02) | [Gareth Emery](https://open.spotify.com/artist/0hprEC0nsWuQPSHag1O2Vi) | [Where Do We Go From Here](https://open.spotify.com/album/1rMOaa27I2q8yAYylegp07) | 4:47 | 2022-11-18 | 2023-06-10 |
 | [Where Is My Angel](https://open.spotify.com/track/48ChqGVn3yIpcYWxfzPHfD) | [TDJ](https://open.spotify.com/artist/540RtWfpQokIlaRgMDjU9v) | [Where Is My Angel](https://open.spotify.com/album/3BbOh6UaSYNbdSZbQdrCfd) | 4:25 | 2025-06-06 | 2026-03-21 |

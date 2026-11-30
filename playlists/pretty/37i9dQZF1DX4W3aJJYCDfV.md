@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 
 > Brand new music from Barry Can't Swim & Erick the Architect, Travis Scott, Bella Kay, D'Angelo and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,041,517 likes - 99 songs - 5 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,041,430 likes - 99 songs - 5 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

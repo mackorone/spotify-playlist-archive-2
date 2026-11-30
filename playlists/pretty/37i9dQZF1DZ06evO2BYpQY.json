@@ -1,12 +1,12 @@
 {
   "description": "This is Sin\u00e9ad O'Connor. The essential tracks, all in one playlist.",
-  "num_followers": 82148,
+  "num_followers": 82147,
   "original_name": "This Is Sin\u00e9ad O'Connor",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awjIAAAAAABeFHhH/xk2WwNnmZvN8C2G",
+  "snapshot_id": "awoZgAAAAAA9B94Rbxjb1sNMsZdTNR/7",
   "tracks": [
     {
       "added_at": null,
@@ -299,46 +299,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Wall - Live In Berlin",
-        "url": "https://open.spotify.com/album/5VH40XjW17Z2y8EuyOajYR"
-      },
-      "artists": [
-        {
-          "name": "Roger Waters",
-          "url": "https://open.spotify.com/artist/40DqL6Tv84cKT2pH2NMs9r"
-        },
-        {
-          "name": "Sin\u00e9ad O'Connor",
-          "url": "https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1"
-        },
-        {
-          "name": "The Band",
-          "url": "https://open.spotify.com/artist/4vpDg7Y7fU982Ds30zawDA"
-        }
-      ],
-      "duration_ms": 397000,
-      "name": "Mother - Live In Berlin",
-      "url": "https://open.spotify.com/track/1QW6ISVXmDO1sRWjx6xuMx"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Lion and the Cobra",
-        "url": "https://open.spotify.com/album/5dVe3a5ld9uJC4VlpAXoJ6"
-      },
-      "artists": [
-        {
-          "name": "Sin\u00e9ad O'Connor",
-          "url": "https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1"
-        }
-      ],
-      "duration_ms": 150146,
-      "name": "Jackie",
-      "url": "https://open.spotify.com/track/0dQBgFWsfpZabdgAYIwNsO"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Clear",
         "url": "https://open.spotify.com/album/43znyD1XdGyB02qwhUpfEV"
       },
@@ -363,6 +323,46 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Lion and the Cobra",
+        "url": "https://open.spotify.com/album/5dVe3a5ld9uJC4VlpAXoJ6"
+      },
+      "artists": [
+        {
+          "name": "Sin\u00e9ad O'Connor",
+          "url": "https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1"
+        }
+      ],
+      "duration_ms": 150146,
+      "name": "Jackie",
+      "url": "https://open.spotify.com/track/0dQBgFWsfpZabdgAYIwNsO"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Wall - Live In Berlin",
+        "url": "https://open.spotify.com/album/5VH40XjW17Z2y8EuyOajYR"
+      },
+      "artists": [
+        {
+          "name": "Roger Waters",
+          "url": "https://open.spotify.com/artist/40DqL6Tv84cKT2pH2NMs9r"
+        },
+        {
+          "name": "Sin\u00e9ad O'Connor",
+          "url": "https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1"
+        },
+        {
+          "name": "The Band",
+          "url": "https://open.spotify.com/artist/4vpDg7Y7fU982Ds30zawDA"
+        }
+      ],
+      "duration_ms": 397000,
+      "name": "Mother - Live In Berlin",
+      "url": "https://open.spotify.com/track/1QW6ISVXmDO1sRWjx6xuMx"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "I Do Not Want What I Haven't Got",
         "url": "https://open.spotify.com/album/0fV9DAddjwNZcmCP1Q8b01"
       },
@@ -375,6 +375,22 @@
       "duration_ms": 283546,
       "name": "Three Babies",
       "url": "https://open.spotify.com/track/0OYiCy0NLnRg8oQ8ppH9Jm"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "You Made Me The Thief Of Your Heart",
+        "url": "https://open.spotify.com/album/0rpPzcZHp4xYSEPKF3JnQ8"
+      },
+      "artists": [
+        {
+          "name": "Sin\u00e9ad O'Connor",
+          "url": "https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1"
+        }
+      ],
+      "duration_ms": 381373,
+      "name": "You Made Me The Thief Of Your Heart",
+      "url": "https://open.spotify.com/track/6mcbGTts83VjfhhY9zRku1"
     },
     {
       "added_at": null,
@@ -399,22 +415,6 @@
       "duration_ms": 257893,
       "name": "Tears From The Moon",
       "url": "https://open.spotify.com/track/4nBzwUdPBNuKiFfLTeG2sV"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "You Made Me The Thief Of Your Heart",
-        "url": "https://open.spotify.com/album/0rpPzcZHp4xYSEPKF3JnQ8"
-      },
-      "artists": [
-        {
-          "name": "Sin\u00e9ad O'Connor",
-          "url": "https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1"
-        }
-      ],
-      "duration_ms": 381373,
-      "name": "You Made Me The Thief Of Your Heart",
-      "url": "https://open.spotify.com/track/6mcbGTts83VjfhhY9zRku1"
     },
     {
       "added_at": null,
@@ -755,6 +755,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Outlander: Season 7 (Highlights from the Original Television Soundtrack)",
+        "url": "https://open.spotify.com/album/732Keyphs0peCIsZ1zVdFn"
+      },
+      "artists": [
+        {
+          "name": "Sin\u00e9ad O'Connor",
+          "url": "https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1"
+        }
+      ],
+      "duration_ms": 215587,
+      "name": "Outlander - The Skye Boat Song (Revolutionary Version)",
+      "url": "https://open.spotify.com/track/4SJAXVw4aJN4oXVc9ASZh0"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Am I Not Your Girl?",
         "url": "https://open.spotify.com/album/36G5Yxs26PEzUxSGUiAaIn"
       },
@@ -787,22 +803,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Outlander: Season 7 (Highlights from the Original Television Soundtrack)",
-        "url": "https://open.spotify.com/album/732Keyphs0peCIsZ1zVdFn"
-      },
-      "artists": [
-        {
-          "name": "Sin\u00e9ad O'Connor",
-          "url": "https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1"
-        }
-      ],
-      "duration_ms": 215587,
-      "name": "Outlander - The Skye Boat Song (Revolutionary Version)",
-      "url": "https://open.spotify.com/track/4SJAXVw4aJN4oXVc9ASZh0"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Faith and Courage",
         "url": "https://open.spotify.com/album/0ITyzBRmAMnwt8FwtkSu0d"
       },
@@ -815,22 +815,6 @@
       "duration_ms": 179266,
       "name": "Daddy I'm Fine",
       "url": "https://open.spotify.com/track/2pXbqQOVaI70hfUtflWf7c"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Am I Not Your Girl?",
-        "url": "https://open.spotify.com/album/36G5Yxs26PEzUxSGUiAaIn"
-      },
-      "artists": [
-        {
-          "name": "Sin\u00e9ad O'Connor",
-          "url": "https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1"
-        }
-      ],
-      "duration_ms": 267360,
-      "name": "Success Has Made a Failure of Our Home",
-      "url": "https://open.spotify.com/track/62iX2QkIqloxz2ottFUq9u"
     },
     {
       "added_at": null,
@@ -855,6 +839,22 @@
       "duration_ms": 267106,
       "name": "Heroine",
       "url": "https://open.spotify.com/track/4i0bvDu2J8KOOxTzPs5qpc"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Am I Not Your Girl?",
+        "url": "https://open.spotify.com/album/36G5Yxs26PEzUxSGUiAaIn"
+      },
+      "artists": [
+        {
+          "name": "Sin\u00e9ad O'Connor",
+          "url": "https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1"
+        }
+      ],
+      "duration_ms": 267360,
+      "name": "Success Has Made a Failure of Our Home",
+      "url": "https://open.spotify.com/track/62iX2QkIqloxz2ottFUq9u"
     },
     {
       "added_at": null,

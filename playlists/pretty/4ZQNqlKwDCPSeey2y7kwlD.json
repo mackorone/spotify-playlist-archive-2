@@ -1,12 +1,12 @@
 {
   "description": "Start your morning with a mix of new and classic hits to keep you singing all day long! New songs from Olivia Rodrigo, Ariana Grande, and Sofia Camara.",
-  "num_followers": 104757,
+  "num_followers": 104751,
   "original_name": "Good Morning Music",
   "owner": {
     "name": "uDiscover Canada",
     "url": "https://open.spotify.com/user/digsterca"
   },
-  "snapshot_id": "AAAft5hWRGfvdUAzVOrIf37yzetijCRd",
+  "snapshot_id": "AAAfuhVUtxfBhrHdwiJn8gAE3XqAPr+7",
   "tracks": [
     {
       "added_at": "2026-11-15 15:51:41",
@@ -1691,22 +1691,6 @@
     {
       "added_at": "2026-11-15 15:51:41",
       "album": {
-        "name": "Anything",
-        "url": "https://open.spotify.com/album/5vkDhjTPCkd4NIs6XVtjbZ"
-      },
-      "artists": [
-        {
-          "name": "Preston Pablo",
-          "url": "https://open.spotify.com/artist/5TvdGhdmRObqOkU6eGfXb5"
-        }
-      ],
-      "duration_ms": 140645,
-      "name": "Anything",
-      "url": "https://open.spotify.com/track/6yPJwUOy13ceAFTnsRwYCx"
-    },
-    {
-      "added_at": "2026-11-15 15:51:41",
-      "album": {
         "name": "you seem pretty sad for a girl so in love",
         "url": "https://open.spotify.com/album/3WZZF72ihlKPZBS4zSsNHl"
       },
@@ -1739,6 +1723,38 @@
       "duration_ms": 231173,
       "name": "Payphone",
       "url": "https://open.spotify.com/track/1XGmzt0PVuFgQYYnV2It7A"
+    },
+    {
+      "added_at": "2026-11-29 20:04:59",
+      "album": {
+        "name": "All At Once",
+        "url": "https://open.spotify.com/album/0zOt0bPpJ48NOZ7DmiOnUs"
+      },
+      "artists": [
+        {
+          "name": "Preston Pablo",
+          "url": "https://open.spotify.com/artist/5TvdGhdmRObqOkU6eGfXb5"
+        }
+      ],
+      "duration_ms": 134417,
+      "name": "Hate That I Miss You",
+      "url": "https://open.spotify.com/track/30swT4dPYS7vcsnwDmR9xH"
+    },
+    {
+      "added_at": "2026-11-29 20:08:56",
+      "album": {
+        "name": "The Reminder",
+        "url": "https://open.spotify.com/album/0gdO7WhaXPUpmWr81AOcMK"
+      },
+      "artists": [
+        {
+          "name": "Feist",
+          "url": "https://open.spotify.com/artist/6CWTBjOJK75cTE8Xv8u1kj"
+        }
+      ],
+      "duration_ms": 228346,
+      "name": "My Moon My Man",
+      "url": "https://open.spotify.com/track/1NMFwd3TGPWYrVmYaBasz6"
     }
   ],
   "unique_name": "Good Morning Music",

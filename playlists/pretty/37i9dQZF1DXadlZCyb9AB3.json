@@ -1,6 +1,6 @@
 {
   "description": "Defining songs of the riot grrrl era and the artists keeping its spirit alive\n",
-  "num_followers": 215707,
+  "num_followers": 215714,
   "original_name": "Riot Grrrl",
   "owner": {
     "name": "Spotify",
@@ -259,22 +259,6 @@
     {
       "added_at": "2024-10-07 20:36:39",
       "album": {
-        "name": "Eight Arms To Hold You",
-        "url": "https://open.spotify.com/album/5ZqOSlcQ0fA7MZOgvpOJT5"
-      },
-      "artists": [
-        {
-          "name": "Veruca Salt",
-          "url": "https://open.spotify.com/artist/2QwJQuBekTA4qF7N7uLHDP"
-        }
-      ],
-      "duration_ms": 198933,
-      "name": "Volcano Girls",
-      "url": "https://open.spotify.com/track/3cMliO9emUSa4d1Ap2MbfW"
-    },
-    {
-      "added_at": "2024-10-07 20:36:39",
-      "album": {
         "name": "The Teaches of Peaches",
         "url": "https://open.spotify.com/album/6gFOrIOM2TwzoRvobkpn1a"
       },
@@ -287,6 +271,22 @@
       "duration_ms": 250693,
       "name": "Fuck the Pain Away",
       "url": "https://open.spotify.com/track/0NWWDumjD2TCrR6iV6ZFgR"
+    },
+    {
+      "added_at": "2024-10-07 20:36:39",
+      "album": {
+        "name": "Eight Arms To Hold You",
+        "url": "https://open.spotify.com/album/5ZqOSlcQ0fA7MZOgvpOJT5"
+      },
+      "artists": [
+        {
+          "name": "Veruca Salt",
+          "url": "https://open.spotify.com/artist/2QwJQuBekTA4qF7N7uLHDP"
+        }
+      ],
+      "duration_ms": 198933,
+      "name": "Volcano Girls",
+      "url": "https://open.spotify.com/track/3cMliO9emUSa4d1Ap2MbfW"
     },
     {
       "added_at": "2024-10-07 20:36:39",
@@ -1059,18 +1059,18 @@
     {
       "added_at": "2024-10-07 20:36:39",
       "album": {
-        "name": "Racist, Sexist Boy (Live at LA Public Library)",
-        "url": "https://open.spotify.com/album/7MFXmsdx6um8n72tdReH3C"
+        "name": "Such Friends Are Dangerous",
+        "url": "https://open.spotify.com/album/64pXp0YdAZQdvhEcoBSd3B"
       },
       "artists": [
         {
-          "name": "The Linda Lindas",
-          "url": "https://open.spotify.com/artist/13dTrWNNrnZ3AkgNyQNKP5"
+          "name": "Excuse 17",
+          "url": "https://open.spotify.com/artist/0yiYHDCQjggaHJfpD9MZOR"
         }
       ],
-      "duration_ms": 125695,
-      "name": "Racist, Sexist Boy - Live at LA Public Library",
-      "url": "https://open.spotify.com/track/6GeiA9XxITMHM3jk1hkNjY"
+      "duration_ms": 188226,
+      "name": "Watchmaker",
+      "url": "https://open.spotify.com/track/5IatbAKD0k9sObgXS6RyQC"
     },
     {
       "added_at": "2024-10-07 20:36:39",
@@ -1091,18 +1091,18 @@
     {
       "added_at": "2024-10-07 20:36:39",
       "album": {
-        "name": "Such Friends Are Dangerous",
-        "url": "https://open.spotify.com/album/64pXp0YdAZQdvhEcoBSd3B"
+        "name": "Racist, Sexist Boy (Live at LA Public Library)",
+        "url": "https://open.spotify.com/album/7MFXmsdx6um8n72tdReH3C"
       },
       "artists": [
         {
-          "name": "Excuse 17",
-          "url": "https://open.spotify.com/artist/0yiYHDCQjggaHJfpD9MZOR"
+          "name": "The Linda Lindas",
+          "url": "https://open.spotify.com/artist/13dTrWNNrnZ3AkgNyQNKP5"
         }
       ],
-      "duration_ms": 188226,
-      "name": "Watchmaker",
-      "url": "https://open.spotify.com/track/5IatbAKD0k9sObgXS6RyQC"
+      "duration_ms": 125695,
+      "name": "Racist, Sexist Boy - Live at LA Public Library",
+      "url": "https://open.spotify.com/track/6GeiA9XxITMHM3jk1hkNjY"
     },
     {
       "added_at": "2024-10-07 20:36:39",

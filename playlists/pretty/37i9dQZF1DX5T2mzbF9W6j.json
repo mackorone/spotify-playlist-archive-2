@@ -1,6 +1,6 @@
 {
   "description": "Wyzwania, cele, zadania, spotkania, dedlajny\u2026 ale najpierw kawa.",
-  "num_followers": 113135,
+  "num_followers": 113125,
   "original_name": "... ale najpierw kawa",
   "owner": {
     "name": "Spotify",
@@ -487,22 +487,6 @@
     {
       "added_at": "2026-11-13 16:44:05",
       "album": {
-        "name": "Bez ko\u0144ca",
-        "url": "https://open.spotify.com/album/1j0BJwMQ93VjRqerPUfV5e"
-      },
-      "artists": [
-        {
-          "name": "Oskar Cyms",
-          "url": "https://open.spotify.com/artist/2fcIazWMq5XONzkuCwSSEr"
-        }
-      ],
-      "duration_ms": 155076,
-      "name": "Bez ko\u0144ca",
-      "url": "https://open.spotify.com/track/65EGTb29Squ7K3HHh3sKi8"
-    },
-    {
-      "added_at": "2026-11-13 16:44:05",
-      "album": {
         "name": "Czy b\u0119dziemy si\u0119 pami\u0119ta\u0107?",
         "url": "https://open.spotify.com/album/1kRRo9t5kgBQTvGnDqBVCR"
       },
@@ -515,6 +499,22 @@
       "duration_ms": 170402,
       "name": "Czy b\u0119dziemy si\u0119 pami\u0119ta\u0107?",
       "url": "https://open.spotify.com/track/4WYmfMKeHod1N8Ex321lER"
+    },
+    {
+      "added_at": "2026-11-13 16:44:05",
+      "album": {
+        "name": "Bez ko\u0144ca",
+        "url": "https://open.spotify.com/album/1j0BJwMQ93VjRqerPUfV5e"
+      },
+      "artists": [
+        {
+          "name": "Oskar Cyms",
+          "url": "https://open.spotify.com/artist/2fcIazWMq5XONzkuCwSSEr"
+        }
+      ],
+      "duration_ms": 155076,
+      "name": "Bez ko\u0144ca",
+      "url": "https://open.spotify.com/track/65EGTb29Squ7K3HHh3sKi8"
     },
     {
       "added_at": "2026-11-13 16:44:05",
@@ -643,22 +643,6 @@
     {
       "added_at": "2026-11-13 16:44:05",
       "album": {
-        "name": "Nie ma miejsca jak dom",
-        "url": "https://open.spotify.com/album/2cMSGsICanADztWRLYbEZw"
-      },
-      "artists": [
-        {
-          "name": "Mrozu",
-          "url": "https://open.spotify.com/artist/5QWz0kPELXKHSiINe7mFjX"
-        }
-      ],
-      "duration_ms": 198060,
-      "name": "Nie ma miejsca jak dom",
-      "url": "https://open.spotify.com/track/2W61aot3YavDVRABULNHAy"
-    },
-    {
-      "added_at": "2026-11-13 16:44:05",
-      "album": {
         "name": "B\u0119dzie pi\u0119knie",
         "url": "https://open.spotify.com/album/0aScZB7r4zTGdeGlUlmxXY"
       },
@@ -671,6 +655,22 @@
       "duration_ms": 147096,
       "name": "B\u0119dzie pi\u0119knie",
       "url": "https://open.spotify.com/track/1AQk1NyfDFar6N8h7sqGFo"
+    },
+    {
+      "added_at": "2026-11-13 16:44:05",
+      "album": {
+        "name": "Nie ma miejsca jak dom",
+        "url": "https://open.spotify.com/album/2cMSGsICanADztWRLYbEZw"
+      },
+      "artists": [
+        {
+          "name": "Mrozu",
+          "url": "https://open.spotify.com/artist/5QWz0kPELXKHSiINe7mFjX"
+        }
+      ],
+      "duration_ms": 198060,
+      "name": "Nie ma miejsca jak dom",
+      "url": "https://open.spotify.com/track/2W61aot3YavDVRABULNHAy"
     },
     {
       "added_at": "2026-11-13 16:44:05",
@@ -727,22 +727,6 @@
     {
       "added_at": "2026-11-13 16:44:05",
       "album": {
-        "name": "WSZYSTKO CZEGO CHCIA\u0141EM",
-        "url": "https://open.spotify.com/album/22Xh3awslZAcS8KNMasds7"
-      },
-      "artists": [
-        {
-          "name": "Mrozu",
-          "url": "https://open.spotify.com/artist/5QWz0kPELXKHSiINe7mFjX"
-        }
-      ],
-      "duration_ms": 211219,
-      "name": "Naturalny high",
-      "url": "https://open.spotify.com/track/22ddQQtpnQkQJewBDHt25S"
-    },
-    {
-      "added_at": "2026-11-13 16:44:05",
-      "album": {
         "name": "By\u0142y momenty",
         "url": "https://open.spotify.com/album/3y7OsAGPH3VMtbyPk8BnSp"
       },
@@ -755,6 +739,22 @@
       "duration_ms": 194331,
       "name": "By\u0142y momenty",
       "url": "https://open.spotify.com/track/2JZvc0rGooaJDY7aMXANxh"
+    },
+    {
+      "added_at": "2026-11-13 16:44:05",
+      "album": {
+        "name": "WSZYSTKO CZEGO CHCIA\u0141EM",
+        "url": "https://open.spotify.com/album/22Xh3awslZAcS8KNMasds7"
+      },
+      "artists": [
+        {
+          "name": "Mrozu",
+          "url": "https://open.spotify.com/artist/5QWz0kPELXKHSiINe7mFjX"
+        }
+      ],
+      "duration_ms": 211219,
+      "name": "Naturalny high",
+      "url": "https://open.spotify.com/track/22ddQQtpnQkQJewBDHt25S"
     },
     {
       "added_at": "2026-11-13 16:44:05",
@@ -827,6 +827,22 @@
     {
       "added_at": "2026-11-13 16:44:05",
       "album": {
+        "name": "Serce z wosku",
+        "url": "https://open.spotify.com/album/2Boo6XvXersbCc8Cgry0aX"
+      },
+      "artists": [
+        {
+          "name": "Sarsa",
+          "url": "https://open.spotify.com/artist/0lKCO7SCRiTCS4ZEU6l1zx"
+        }
+      ],
+      "duration_ms": 152337,
+      "name": "Serce z wosku",
+      "url": "https://open.spotify.com/track/6rgF0ql0Gg200aoW0vp5X6"
+    },
+    {
+      "added_at": "2026-11-13 16:44:05",
+      "album": {
         "name": "Chcia\u0142bym urodzi\u0107 si\u0119 \u017ceby lata\u0142em",
         "url": "https://open.spotify.com/album/1XvO6cGRXpNZWyk6bTHN0a"
       },
@@ -855,22 +871,6 @@
       "duration_ms": 212621,
       "name": "Mo\u017cna oddycha\u0107 pod wod\u0105",
       "url": "https://open.spotify.com/track/4sSZcoPhyj4nN7108NM7UN"
-    },
-    {
-      "added_at": "2026-11-13 16:44:05",
-      "album": {
-        "name": "Serce z wosku",
-        "url": "https://open.spotify.com/album/2Boo6XvXersbCc8Cgry0aX"
-      },
-      "artists": [
-        {
-          "name": "Sarsa",
-          "url": "https://open.spotify.com/artist/0lKCO7SCRiTCS4ZEU6l1zx"
-        }
-      ],
-      "duration_ms": 152337,
-      "name": "Serce z wosku",
-      "url": "https://open.spotify.com/track/6rgF0ql0Gg200aoW0vp5X6"
     },
     {
       "added_at": "2026-11-13 16:44:05",
@@ -947,22 +947,6 @@
     {
       "added_at": "2026-11-13 16:44:05",
       "album": {
-        "name": "Moment",
-        "url": "https://open.spotify.com/album/1SxgGDpTsjFDMHbmp23CNb"
-      },
-      "artists": [
-        {
-          "name": "Kinga Wo\u0142oszyn",
-          "url": "https://open.spotify.com/artist/1Yb0ZnfUIx73l3N47KWmed"
-        }
-      ],
-      "duration_ms": 194630,
-      "name": "Moment",
-      "url": "https://open.spotify.com/track/5Z1RT5LfXWW7xTiKmYmKkX"
-    },
-    {
-      "added_at": "2026-11-13 16:44:05",
-      "album": {
         "name": "Ca\u0142\u0105 noc",
         "url": "https://open.spotify.com/album/25zHLYu9pqBujSBajPWRgH"
       },
@@ -975,6 +959,22 @@
       "duration_ms": 172615,
       "name": "Ca\u0142\u0105 noc",
       "url": "https://open.spotify.com/track/3rdOArgTazJOV5JFNFZSTr"
+    },
+    {
+      "added_at": "2026-11-13 16:44:05",
+      "album": {
+        "name": "Moment",
+        "url": "https://open.spotify.com/album/1SxgGDpTsjFDMHbmp23CNb"
+      },
+      "artists": [
+        {
+          "name": "Kinga Wo\u0142oszyn",
+          "url": "https://open.spotify.com/artist/1Yb0ZnfUIx73l3N47KWmed"
+        }
+      ],
+      "duration_ms": 194630,
+      "name": "Moment",
+      "url": "https://open.spotify.com/track/5Z1RT5LfXWW7xTiKmYmKkX"
     },
     {
       "added_at": "2026-11-13 16:44:05",
@@ -1027,22 +1027,6 @@
     {
       "added_at": "2026-11-13 16:44:05",
       "album": {
-        "name": "Maj",
-        "url": "https://open.spotify.com/album/5t6RWqzhLlxAKSUNxnfDpi"
-      },
-      "artists": [
-        {
-          "name": "Micha\u0142 Szpak",
-          "url": "https://open.spotify.com/artist/4YT4KZPvKUyqgSgtXAJeS4"
-        }
-      ],
-      "duration_ms": 211000,
-      "name": "Maj",
-      "url": "https://open.spotify.com/track/49nxyMFjZAk59XqxFsToG1"
-    },
-    {
-      "added_at": "2026-11-13 16:44:05",
-      "album": {
         "name": "Niebo mam niebieskie",
         "url": "https://open.spotify.com/album/3aDE0o0FjlSLdMhNpfb5uk"
       },
@@ -1059,22 +1043,34 @@
     {
       "added_at": "2026-11-13 16:44:05",
       "album": {
-        "name": "SPOS\u00d3B",
-        "url": "https://open.spotify.com/album/2hO8mkfUQSuq0wHa4NfB0e"
+        "name": "Maj",
+        "url": "https://open.spotify.com/album/5t6RWqzhLlxAKSUNxnfDpi"
       },
       "artists": [
         {
-          "name": "Grubson",
-          "url": "https://open.spotify.com/artist/7ChbI909duz2evHDqsYsSa"
-        },
-        {
-          "name": "Kajetan Wolas",
-          "url": "https://open.spotify.com/artist/6tpxFh5TlBxnHzrAfFlCXj"
+          "name": "Micha\u0142 Szpak",
+          "url": "https://open.spotify.com/artist/4YT4KZPvKUyqgSgtXAJeS4"
         }
       ],
-      "duration_ms": 193988,
-      "name": "SPOS\u00d3B",
-      "url": "https://open.spotify.com/track/1PRfKvxWbyJiPYMVzddOV9"
+      "duration_ms": 211000,
+      "name": "Maj",
+      "url": "https://open.spotify.com/track/49nxyMFjZAk59XqxFsToG1"
+    },
+    {
+      "added_at": "2026-11-13 16:44:05",
+      "album": {
+        "name": "Niebieska",
+        "url": "https://open.spotify.com/album/0fllq1w7swGXYmTHIAczbk"
+      },
+      "artists": [
+        {
+          "name": "Bovska",
+          "url": "https://open.spotify.com/artist/4E8L0A5xtDhcMaeBO7p0eg"
+        }
+      ],
+      "duration_ms": 179653,
+      "name": "Niebieska",
+      "url": "https://open.spotify.com/track/2IEW11q0HyWTLmID7uuT5k"
     }
   ],
   "unique_name": "... ale najpierw kawa",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 362 likes - 2,958 songs - 7 day 3 hr 35 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 362 likes - 2,959 songs - 7 day 3 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -2966,5 +2966,6 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 2956 | [Fuego](https://open.spotify.com/track/7404eAtT2tWG1YXp20Lkuu) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Fuego](https://open.spotify.com/album/5kWoswFSKFQBOQ00dle8UD) | 4:07 |
 | 2957 | [Wine Sound](https://open.spotify.com/track/3yoAVng4IzQXjo8ZRuxm6t) | [WINE SOUND](https://open.spotify.com/artist/1BA0Y1sowD4bze4nVOhlVk) | [Wine Sound](https://open.spotify.com/album/0D2iL8L6DCSRmFdAAq4L8M) | 2:45 |
 | 2958 | [Chill](https://open.spotify.com/track/2TVKBdoa1Et8vKunX1tAzn) | [Peritz](https://open.spotify.com/artist/31NVoBcFNTbpsKAvh5jYDp) | [Chill](https://open.spotify.com/album/3ug9TOkTMKKy988Wwgv4wE) | 2:27 |
+| 2959 | [YOU CAN BE YOU](https://open.spotify.com/track/0LbRogv9KGfUHef2x9N3dX) | [Meester Do](https://open.spotify.com/artist/1FVbmIOPjODNt5IlM9r7vT) | [YOU CAN BE YOU](https://open.spotify.com/album/0My97ePR1QuMvrUGj7RLpT) | 1:56 |
 
-Snapshot ID: `AAAMarK+yDzj4ShYHh1xehN/G09f1rdf`
+Snapshot ID: `AAAMazHgvTUQc+n526N5fS+KojyKuyoB`

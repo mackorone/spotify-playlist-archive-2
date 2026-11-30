@@ -2,7 +2,7 @@
 
 ### [Lady Gaga Radio](https://open.spotify.com/playlist/37i9dQZF1E4Aop0u3mbfpJ)
 
-> With Rihanna, Kesha, Dua Lipa and more
+> With Britney Spears, Rihanna, Dua Lipa and more
 
 2,010 songs - 5 day 0 hr 26 min
 

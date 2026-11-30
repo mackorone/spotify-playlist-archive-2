@@ -4,7 +4,7 @@
 
 > Enjoy exclusive live performance videos from K\-Pop artists produced by Spotify! \(스포티파이가 프로듀싱한 케이팝 아티스트들의 특별한 라이브 퍼포먼스 비디오를 즐겨보세요!\)
 
-78 songs - 4 hr 24 min
+81 songs - 4 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -35,6 +35,7 @@
 | [Girls Girls Girls \- Spotify DIVE ACADEMY LIVE \- IVE](https://open.spotify.com/track/2tnWViGQOt0ihV62kdNaDx) | [IVE](https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ) | [Girls Girls Girls \- Spotify DIVE ACADEMY LIVE \- IVE](https://open.spotify.com/album/34g0AEXpzDZATP3vPXuKK2) | 2:56 | 2026-11-27 |  |
 | [Go Back \- Spotify House Seoul 2026](https://open.spotify.com/track/1PPi11OL2HDML6phAcILbZ) | [Dynamicduo](https://open.spotify.com/artist/4nvFFLtv7ZqoTr83387uK4) | [Go Back \- Spotify House Seoul 2026](https://open.spotify.com/album/4OqQ7D6mjRZa48aaRzy0Pr) | 2:38 | 2026-11-27 |  |
 | [ICONIC HEART \(Korean Version\) \- Live at Spotify CLOSER](https://open.spotify.com/track/7L5WjtXxymeHZ2i9vaozoY) | [Hearts2Hearts](https://open.spotify.com/artist/1ZLU77nRzQIaP23mVSYpCQ) | [ICONIC HEART \(Korean Version\) \- Live at Spotify CLOSER](https://open.spotify.com/album/571szO2V6u3lRe2vRElFVs) | 3:21 | 2026-11-27 |  |
+| [Janga \- Live at Spotify SPEAKEASY](https://open.spotify.com/track/71xkEiFhWOCxY04EBi9eZW) | [HYUKOH](https://open.spotify.com/artist/57okaLdCtv3nVBSn5otJkp) | [Janga \- Live at Spotify SPEAKEASY](https://open.spotify.com/album/3xFlKmGdI7l3Efwx0u6cZx) | 4:27 | 2026-11-30 |  |
 | [KoK\-Spotify House Seoul 2026](https://open.spotify.com/track/2UoaQGYfYfeNTkgb4SLzsP) | [HYUKOH](https://open.spotify.com/artist/57okaLdCtv3nVBSn5otJkp) | [KoK\-Spotify House Seoul 2026](https://open.spotify.com/album/1Yksvffti1abVGFNsH59td) | 8:48 | 2026-11-27 |  |
 | [KOLOK COLOK \- Spotify House Seoul 2026](https://open.spotify.com/track/1PGkr29ARJCIQaXyzwY2Yo) | [NOWIMYOUNG](https://open.spotify.com/artist/66LxteaHD7NvxCnkQoyw2G) | [KOLOK COLOK \- Spotify House Seoul 2026](https://open.spotify.com/album/0aRdFs6Ek8MiyPr0txFKiJ) | 1:50 | 2026-11-27 |  |
 | [LEGEND \- Spotify House Seoul 2026](https://open.spotify.com/track/6vwtsAbrQuylF7H1qwRh9O) | [JANNABI](https://open.spotify.com/artist/2SY6OktZyMLdOnscX3DCyS) | [LEGEND \- Spotify House Seoul 2026](https://open.spotify.com/album/64NM9tNz4uaiGdeIdBKoch) | 4:53 | 2026-11-27 |  |
@@ -81,10 +82,12 @@
 | [UP ALL NIGHT \- Live at Spotify CLOSER](https://open.spotify.com/track/4KaU41zBGNEkiig7b3Q6y6) | [ALLDAY PROJECT](https://open.spotify.com/artist/4gEMn0YPOdotLOygnk0Ng2) | [UP ALL NIGHT \- Live at Spotify CLOSER](https://open.spotify.com/album/2SWfHcEeHCb5NfnupHZuhI) | 2:54 | 2026-11-27 |  |
 | [Upside Down Kiss](https://open.spotify.com/track/32sf5Wf5C856fqrTntigSS) | [TOMORROW X TOGETHER](https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB) | [Upside Down Kiss](https://open.spotify.com/album/5bWPidA83oIMmECU5n8AAq) | 2:49 | 2025-11-19 |  |
 | [Upside Down Kiss](https://open.spotify.com/track/6iaupFZ3bRJFxfoyYGHIs1) | [TOMORROW X TOGETHER](https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB) | [Upside Down Kiss](https://open.spotify.com/album/3kxXhrAyzON1BSAh62dD4Q) | 2:49 | 2025-11-19 |  |
+| [Urn \- Live at Spotify SPEAKEASY](https://open.spotify.com/track/5WyQwx1r9Wf6wWwzbISMYy) | [HYUKOH](https://open.spotify.com/artist/57okaLdCtv3nVBSn5otJkp) | [Urn \- Live at Spotify SPEAKEASY](https://open.spotify.com/album/44Po2vNlc1z4yBzmcgI22A) | 4:21 | 2026-11-30 |  |
 | [Wahssap \- Spotify House Seoul 2026 \- Live](https://open.spotify.com/track/5yuogbzi3qraOM22Z4Oq4N) | [Kid Milli](https://open.spotify.com/artist/7IWshUcKfJyDWrbiF2XT8J), [MATTHEW](https://open.spotify.com/artist/45bThv556KUNX5tJBTIKOU), [OKASHII](https://open.spotify.com/artist/6Vs5u8gSzXsS1LPZhmXoiB), [Raf Sandou](https://open.spotify.com/artist/4FBKTurCVdtC6Fq8mSQgj8), [Jeffrey White](https://open.spotify.com/artist/2CzJxatdtHWmZzJf1iZZBi), [MASON HOME](https://open.spotify.com/artist/6fUWivVaWaEgN2G0m7c0Wa) | [Wahssap \- Spotify House Seoul 2026](https://open.spotify.com/album/79HnSCBhDiSenq911Hx3V7) | 3:39 | 2026-11-27 |  |
 | [Whenever \- Spotify House Seoul 2026](https://open.spotify.com/track/1x3vhdlmaTQ7djJ9vG3p7t) | [Raf Sandou](https://open.spotify.com/artist/4FBKTurCVdtC6Fq8mSQgj8) | [Whenever \- Spotify House Seoul 2026](https://open.spotify.com/album/4MSG4SGScAjrJizWzgIiA5) | 2:46 | 2026-11-27 |  |
 | [XOXZ \- Spotify DIVE ACADEMY LIVE \- IVE](https://open.spotify.com/track/0zgx4KgQeItaeTFB7X8dC1) | [IVE](https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ) | [XOXZ \- Spotify DIVE ACADEMY LIVE \- IVE](https://open.spotify.com/album/3q7NDH4w6ZIFgsThU1c6Tq) | 2:37 | 2026-11-27 |  |
 | [XOXZ \- Spotify DIVE ACADEMY LIVE \- IVE](https://open.spotify.com/track/21H6fJg6pjgsd4rrtvkWE7) | [IVE](https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ) | [XOXZ \- Spotify DIVE ACADEMY LIVE \- IVE](https://open.spotify.com/album/5Advo50ei9fjXvscFIEhLh) | 2:38 | 2026-11-27 |  |
 | [Yarrr \- Spotify House Seoul 2026](https://open.spotify.com/track/1yKBIZGBU4JNqXX3ONTeC0) | [HAON](https://open.spotify.com/artist/2krUNMgFZYm5s4Nn0g91W9) | [Yarrr \- Spotify House Seoul 2026](https://open.spotify.com/album/16m9MshFjqm6kDftE9cJsW) | 1:47 | 2026-11-27 |  |
+| [Young Man \- Live at Spotify SPEAKEASY](https://open.spotify.com/track/1fk6DOs1mI55mzL4T4h1KT) | [HYUKOH](https://open.spotify.com/artist/57okaLdCtv3nVBSn5otJkp) | [Young Man \- Live at Spotify SPEAKEASY](https://open.spotify.com/album/4dVAcRlF6JudrY5MQfAPjs) | 6:08 | 2026-11-30 |  |
 
 \*This playlist was first scraped on 2025-11-20. Prior content cannot be recovered.

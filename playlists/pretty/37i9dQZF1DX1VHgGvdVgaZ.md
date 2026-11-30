@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1VHgGvdVgaZ.md) - [plain]
 
 > Instrumental selections from the South Indian school of music.
 
-[Spotify](https://open.spotify.com/user/spotify) - 63,058 likes - 75 songs - 10 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 63,066 likes - 75 songs - 10 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,8 +20,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1VHgGvdVgaZ.md) - [plain]
 | 10 | [Ragam Tanam Pallavi](https://open.spotify.com/track/0k5Eg606HtFJU0pqQdgb53) | [U\. Srinivas](https://open.spotify.com/artist/4vC2GtOXDzAfthZ4gnFowC) | [Parjanya](https://open.spotify.com/album/7kBEWpnF9rrsmMGx2gibFM) | 20:22 |
 | 11 | [Behaag Thillana](https://open.spotify.com/track/2A3Ivplogx6qpjFdHmg6fR) | [Jayanthi Kumaresh](https://open.spotify.com/artist/3Zbm5f0WBZM9ChNuTBbLsT) | [Thillana Thillana](https://open.spotify.com/album/0dirlx0J8UVjf1xTuimgwf) | 5:24 |
 | 12 | [Mahishasura Mardini Stotra \- Revathi \- Adi \- Instrumental](https://open.spotify.com/track/3lo8sS09aevJ6cxugNd0mn) | [Kishore Kumar](https://open.spotify.com/artist/0GF4shudTAFv8ak9eWdd4Y), [Sai Madhukar](https://open.spotify.com/artist/0Zt595ddYyhnoQN42mt4OT) | [Mood Music \- Devotional Instrumentals of South India](https://open.spotify.com/album/6rm85IBtVgSFqmW4tWBPkl) | 12:51 |
-| 13 | [Enna Thavam Seithanai \- Instrumental](https://open.spotify.com/track/2Hn8wghPZIGwluTF0feE9o) | [Ramachandra Murthy](https://open.spotify.com/artist/5qUWPR9NIfKM0SuXWgB736) | [Soul of South India 2 \- Instrumentals of the Greatest Traditional Melodies](https://open.spotify.com/album/3bhZ3lkcwIyl51rnXq6oHy) | 4:17 |
-| 14 | [Kandhasashti Kavacham \- Instrumental](https://open.spotify.com/track/0jUkfCIk39nwMFD50wVxTi) | [Bhavyalakshmi](https://open.spotify.com/artist/3SzoxoEMDoQB82qDn7EHjq) | [Soul of South India 2 \- Instrumentals of the Greatest Traditional Melodies](https://open.spotify.com/album/3bhZ3lkcwIyl51rnXq6oHy) | 10:12 |
+| 13 | [Kandhasashti Kavacham \- Instrumental](https://open.spotify.com/track/0jUkfCIk39nwMFD50wVxTi) | [Bhavyalakshmi](https://open.spotify.com/artist/3SzoxoEMDoQB82qDn7EHjq) | [Soul of South India 2 \- Instrumentals of the Greatest Traditional Melodies](https://open.spotify.com/album/3bhZ3lkcwIyl51rnXq6oHy) | 10:12 |
+| 14 | [Enna Thavam Seithanai \- Instrumental](https://open.spotify.com/track/2Hn8wghPZIGwluTF0feE9o) | [Ramachandra Murthy](https://open.spotify.com/artist/5qUWPR9NIfKM0SuXWgB736) | [Soul of South India 2 \- Instrumentals of the Greatest Traditional Melodies](https://open.spotify.com/album/3bhZ3lkcwIyl51rnXq6oHy) | 4:17 |
 | 15 | [Seetha Kalyana Vaibhogame](https://open.spotify.com/track/2xiQm5txXBPVsQhB36xd62) | [Phani Narayana](https://open.spotify.com/artist/5xbjAQJmDH4MyNh68NJ4U0) | [Amazing Veena](https://open.spotify.com/album/3su37Cc76cLB5hIQgkDk1d) | 6:50 |
 | 16 | [Raga Karnaranjani](https://open.spotify.com/track/5Ca5l5vDzIOZdVwwWCxAds) | [Ganesh & Kumaresh](https://open.spotify.com/artist/79NaoYzRxuR0L3zzcGzHCa) | [Thillanas: A Confluence Of Rhythm & Melody](https://open.spotify.com/album/3si4Lr5oBcahJ3D7IPbO4N) | 4:58 |
 | 17 | [White](https://open.spotify.com/track/5SpQIOjCgqakMjIWprztHR) | [Apoorva Krishna](https://open.spotify.com/artist/3Eg09zCuagz6r7ZGQwj6Zv), [Aman Mahajan](https://open.spotify.com/artist/0oRU7hxSjztwxwvPzqL7B9), [Sunaad Anoor](https://open.spotify.com/artist/44VNDWBX8w7e9WKR767AeC) | [Only Love is Real](https://open.spotify.com/album/0etdWDLdBdvEIUnFl8baMC) | 7:28 |

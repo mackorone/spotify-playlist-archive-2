@@ -1,12 +1,12 @@
 {
   "description": "It&#x27;s 5 o&#x27;clock somewhere and best believe there&#x27;s a local band there ready to rock when the sun goes down.",
-  "num_followers": 631,
+  "num_followers": 639,
   "original_name": "Local Rock Bands",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAACbtcuH3lGpFtYa+az4kmdU5J6YvHO",
+  "snapshot_id": "AAACckG5y46UMoLvzzVJbx6oS1rAjPfE",
   "tracks": [
     {
       "added_at": "2025-09-16 13:19:37",
@@ -1007,6 +1007,70 @@
       "duration_ms": 222239,
       "name": "Storm The Castle",
       "url": "https://open.spotify.com/track/5fgmSdZasnBozSkgcw5yQK"
+    },
+    {
+      "added_at": "2026-11-29 21:17:00",
+      "album": {
+        "name": "...And Into The Abyss",
+        "url": "https://open.spotify.com/album/3ZohHVNaWlwn0FZfqB7LfP"
+      },
+      "artists": [
+        {
+          "name": "Malabari",
+          "url": "https://open.spotify.com/artist/4CnyEflqNfnU0nGAt0PQ77"
+        }
+      ],
+      "duration_ms": 238546,
+      "name": "Make Way For The King",
+      "url": "https://open.spotify.com/track/4Tc9hUFubPxWZg6ZVROomE"
+    },
+    {
+      "added_at": "2026-11-29 21:48:54",
+      "album": {
+        "name": "HOLLYWOOD",
+        "url": "https://open.spotify.com/album/2bDEgpO7QOfiiOaIefEgrV"
+      },
+      "artists": [
+        {
+          "name": "James Ec",
+          "url": "https://open.spotify.com/artist/3WausLWOfDcxxAr2Bm7Ly9"
+        }
+      ],
+      "duration_ms": 172826,
+      "name": "Karma",
+      "url": "https://open.spotify.com/track/06YcxX0ZY8j2bItl4vH3nY"
+    },
+    {
+      "added_at": "2026-11-29 22:00:14",
+      "album": {
+        "name": "Never Lose Hope",
+        "url": "https://open.spotify.com/album/6D41v42jSUkqUxrM9Ut6T1"
+      },
+      "artists": [
+        {
+          "name": "X-Rated 1994",
+          "url": "https://open.spotify.com/artist/71QiZSo2Jl9MO98vg3JSO0"
+        }
+      ],
+      "duration_ms": 254544,
+      "name": "Never Lose Hope",
+      "url": "https://open.spotify.com/track/5jcknYDx6OBKpvtzUiOm9V"
+    },
+    {
+      "added_at": "2026-11-29 22:13:27",
+      "album": {
+        "name": "Wear You Thin",
+        "url": "https://open.spotify.com/album/6wVelqZsEjnsa27Jj1rxyF"
+      },
+      "artists": [
+        {
+          "name": "Aidan Rixx",
+          "url": "https://open.spotify.com/artist/2n86dLbP5XbIR3DAhbLrMj"
+        }
+      ],
+      "duration_ms": 313437,
+      "name": "Wear You Thin",
+      "url": "https://open.spotify.com/track/2oqhGBAFFXk9t5YHG1XIyU"
     }
   ],
   "unique_name": "Local Rock Bands",

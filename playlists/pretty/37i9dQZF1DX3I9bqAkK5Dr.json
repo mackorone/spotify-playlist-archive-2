@@ -1,6 +1,6 @@
 {
   "description": "Check out the emerging independent tracks from these Telugu Artists!\nCover : Krishna Tejasvi",
-  "num_followers": 46583,
+  "num_followers": 46600,
   "original_name": "Telugu Indie",
   "owner": {
     "name": "Spotify",
@@ -141,6 +141,26 @@
       "url": "https://open.spotify.com/track/4XSa3aUffxbWSgYGTpFoi5"
     },
     {
+      "added_at": "2026-11-02 03:30:38",
+      "album": {
+        "name": "Empty Promises",
+        "url": "https://open.spotify.com/album/2eVRWG79Xu2vMGM3wdadL0"
+      },
+      "artists": [
+        {
+          "name": "Saloni",
+          "url": "https://open.spotify.com/artist/0FBuuG9cTMxcXgo4y7tudu"
+        },
+        {
+          "name": "Inertia",
+          "url": "https://open.spotify.com/artist/1doaBzj87cvua0NVJDGbYs"
+        }
+      ],
+      "duration_ms": 175939,
+      "name": "Empty Promises",
+      "url": "https://open.spotify.com/track/1s2RulbmJuWuaPPbxfgKh7"
+    },
+    {
       "added_at": "2026-07-31 05:55:02",
       "album": {
         "name": "GOLD",
@@ -163,26 +183,6 @@
       "duration_ms": 189500,
       "name": "Seethakaalam - Side A",
       "url": "https://open.spotify.com/track/3GnnFSpzQUcigkAjnyBtef"
-    },
-    {
-      "added_at": "2026-11-02 03:30:38",
-      "album": {
-        "name": "Empty Promises",
-        "url": "https://open.spotify.com/album/2eVRWG79Xu2vMGM3wdadL0"
-      },
-      "artists": [
-        {
-          "name": "Saloni",
-          "url": "https://open.spotify.com/artist/0FBuuG9cTMxcXgo4y7tudu"
-        },
-        {
-          "name": "Inertia",
-          "url": "https://open.spotify.com/artist/1doaBzj87cvua0NVJDGbYs"
-        }
-      ],
-      "duration_ms": 175939,
-      "name": "Empty Promises",
-      "url": "https://open.spotify.com/track/1s2RulbmJuWuaPPbxfgKh7"
     },
     {
       "added_at": "2026-06-14 04:40:13",
@@ -249,6 +249,22 @@
       "url": "https://open.spotify.com/track/3AizCMDZU3QZRSSCN9uANw"
     },
     {
+      "added_at": "2026-09-25 06:29:21",
+      "album": {
+        "name": "One Look",
+        "url": "https://open.spotify.com/album/7GiLfKOB2tUK9yM7ureibs"
+      },
+      "artists": [
+        {
+          "name": "Saloni",
+          "url": "https://open.spotify.com/artist/0FBuuG9cTMxcXgo4y7tudu"
+        }
+      ],
+      "duration_ms": 129909,
+      "name": "One Look",
+      "url": "https://open.spotify.com/track/2EMwDegLiuoZY59NDCE0ph"
+    },
+    {
       "added_at": "2026-10-22 06:29:35",
       "album": {
         "name": "telusa (acoustic version)",
@@ -267,22 +283,6 @@
       "duration_ms": 178666,
       "name": "telusa - acoustic version",
       "url": "https://open.spotify.com/track/2zw75iU7NoFwSbeGWUcMm5"
-    },
-    {
-      "added_at": "2026-09-25 06:29:21",
-      "album": {
-        "name": "One Look",
-        "url": "https://open.spotify.com/album/7GiLfKOB2tUK9yM7ureibs"
-      },
-      "artists": [
-        {
-          "name": "Saloni",
-          "url": "https://open.spotify.com/artist/0FBuuG9cTMxcXgo4y7tudu"
-        }
-      ],
-      "duration_ms": 129909,
-      "name": "One Look",
-      "url": "https://open.spotify.com/track/2EMwDegLiuoZY59NDCE0ph"
     },
     {
       "added_at": "2026-10-22 06:29:35",
@@ -429,26 +429,6 @@
       "url": "https://open.spotify.com/track/4aONUYz7sbEPQLUI0tkGlK"
     },
     {
-      "added_at": "2026-11-02 03:30:38",
-      "album": {
-        "name": "Siddham",
-        "url": "https://open.spotify.com/album/1fJy5rKijHcjCF5G8kAhE5"
-      },
-      "artists": [
-        {
-          "name": "Roots Zombie",
-          "url": "https://open.spotify.com/artist/5EuToKPPl4hmqXj04uFGci"
-        },
-        {
-          "name": "Lady Skavya",
-          "url": "https://open.spotify.com/artist/5QeNGb11QgU6msarwbkI2I"
-        }
-      ],
-      "duration_ms": 243866,
-      "name": "Siddham",
-      "url": "https://open.spotify.com/track/2y1UEVe4lwh8cViIUkc8BQ"
-    },
-    {
       "added_at": "2026-10-07 07:21:45",
       "album": {
         "name": "Aranya EP",
@@ -471,6 +451,26 @@
       "duration_ms": 195900,
       "name": "Vemana",
       "url": "https://open.spotify.com/track/1ZJOHPiAX14dyVWt42ez9y"
+    },
+    {
+      "added_at": "2026-11-02 03:30:38",
+      "album": {
+        "name": "Siddham",
+        "url": "https://open.spotify.com/album/1fJy5rKijHcjCF5G8kAhE5"
+      },
+      "artists": [
+        {
+          "name": "Roots Zombie",
+          "url": "https://open.spotify.com/artist/5EuToKPPl4hmqXj04uFGci"
+        },
+        {
+          "name": "Lady Skavya",
+          "url": "https://open.spotify.com/artist/5QeNGb11QgU6msarwbkI2I"
+        }
+      ],
+      "duration_ms": 243866,
+      "name": "Siddham",
+      "url": "https://open.spotify.com/track/2y1UEVe4lwh8cViIUkc8BQ"
     },
     {
       "added_at": "2026-05-22 00:30:05",
@@ -529,6 +529,30 @@
       "url": "https://open.spotify.com/track/5o4kha1RHAiifURjebyaW5"
     },
     {
+      "added_at": "2026-06-19 05:43:05",
+      "album": {
+        "name": "Sukumaarive",
+        "url": "https://open.spotify.com/album/1Mnn9g8XXxRvDcdyPMi4D2"
+      },
+      "artists": [
+        {
+          "name": "Anirudh Suswaram",
+          "url": "https://open.spotify.com/artist/4EkZTRchmIwvMOzBbpSwue"
+        },
+        {
+          "name": "VIKYK",
+          "url": "https://open.spotify.com/artist/7vJpZ5o50LXRpwIGKn9s2G"
+        },
+        {
+          "name": "Sravani Amarapu",
+          "url": "https://open.spotify.com/artist/3imN1dakgEq1dRoImW7cfm"
+        }
+      ],
+      "duration_ms": 216213,
+      "name": "Sukumaarive",
+      "url": "https://open.spotify.com/track/0HnQBVo7llaBl04ksWExcm"
+    },
+    {
       "added_at": "2026-05-04 06:27:21",
       "album": {
         "name": "Will You Be Mine (Telugu)",
@@ -555,30 +579,6 @@
       "duration_ms": 187496,
       "name": "Will You Be Mine (Telugu)",
       "url": "https://open.spotify.com/track/3rXe2JaKT1Lq0ROkH5Rjbk"
-    },
-    {
-      "added_at": "2026-06-19 05:43:05",
-      "album": {
-        "name": "Sukumaarive",
-        "url": "https://open.spotify.com/album/1Mnn9g8XXxRvDcdyPMi4D2"
-      },
-      "artists": [
-        {
-          "name": "Anirudh Suswaram",
-          "url": "https://open.spotify.com/artist/4EkZTRchmIwvMOzBbpSwue"
-        },
-        {
-          "name": "VIKYK",
-          "url": "https://open.spotify.com/artist/7vJpZ5o50LXRpwIGKn9s2G"
-        },
-        {
-          "name": "Sravani Amarapu",
-          "url": "https://open.spotify.com/artist/3imN1dakgEq1dRoImW7cfm"
-        }
-      ],
-      "duration_ms": 216213,
-      "name": "Sukumaarive",
-      "url": "https://open.spotify.com/track/0HnQBVo7llaBl04ksWExcm"
     },
     {
       "added_at": "2026-09-18 00:30:19",
@@ -693,6 +693,22 @@
       "url": "https://open.spotify.com/track/4zgLrMrPEMXaTokloGJwPA"
     },
     {
+      "added_at": "2026-07-01 06:10:30",
+      "album": {
+        "name": "Kaougili",
+        "url": "https://open.spotify.com/album/6Ahu2QbSarXOo8FZSZMeEU"
+      },
+      "artists": [
+        {
+          "name": "Abhinav Sankuri",
+          "url": "https://open.spotify.com/artist/6WbsvR4s5jRa1rDN3B3ZKH"
+        }
+      ],
+      "duration_ms": 167717,
+      "name": "Kaougili",
+      "url": "https://open.spotify.com/track/4cexwAX0irsP50Pzwqt84t"
+    },
+    {
       "added_at": "2026-08-06 09:27:09",
       "album": {
         "name": "Ammo",
@@ -711,22 +727,6 @@
       "duration_ms": 190851,
       "name": "Ammo",
       "url": "https://open.spotify.com/track/2qsXy3JujFJ597668kUuDS"
-    },
-    {
-      "added_at": "2026-07-01 06:10:30",
-      "album": {
-        "name": "Kaougili",
-        "url": "https://open.spotify.com/album/6Ahu2QbSarXOo8FZSZMeEU"
-      },
-      "artists": [
-        {
-          "name": "Abhinav Sankuri",
-          "url": "https://open.spotify.com/artist/6WbsvR4s5jRa1rDN3B3ZKH"
-        }
-      ],
-      "duration_ms": 167717,
-      "name": "Kaougili",
-      "url": "https://open.spotify.com/track/4cexwAX0irsP50Pzwqt84t"
     },
     {
       "added_at": "2026-06-10 06:10:52",
@@ -1169,6 +1169,22 @@
       "url": "https://open.spotify.com/track/216RkGaNDaUvS0tAPpfnjQ"
     },
     {
+      "added_at": "2026-04-24 09:54:03",
+      "album": {
+        "name": "Namaste Gang",
+        "url": "https://open.spotify.com/album/0Mm2t93rcRJBPT5KNDPrJi"
+      },
+      "artists": [
+        {
+          "name": "C Shor",
+          "url": "https://open.spotify.com/artist/1yUQaaxSIq7Pkms4iMvWmR"
+        }
+      ],
+      "duration_ms": 220065,
+      "name": "Namaste Gang",
+      "url": "https://open.spotify.com/track/2nYjW3Yizw18odVF2UzJHN"
+    },
+    {
       "added_at": "2026-07-01 06:10:30",
       "album": {
         "name": "Myna",
@@ -1183,6 +1199,22 @@
       "duration_ms": 176549,
       "name": "Myna",
       "url": "https://open.spotify.com/track/6d9eGt2BZIvoeDfjsZ7rFE"
+    },
+    {
+      "added_at": "2026-09-07 00:00:22",
+      "album": {
+        "name": "Trust The Process",
+        "url": "https://open.spotify.com/album/1OdBp20iJFBRnG5N8TuxcY"
+      },
+      "artists": [
+        {
+          "name": "Lady Skavya",
+          "url": "https://open.spotify.com/artist/5QeNGb11QgU6msarwbkI2I"
+        }
+      ],
+      "duration_ms": 201599,
+      "name": "Trust The Process",
+      "url": "https://open.spotify.com/track/10SUNdWmkEZOS7Vqpmk9bo"
     },
     {
       "added_at": "2026-07-01 06:10:30",
@@ -1223,38 +1255,6 @@
       "duration_ms": 226206,
       "name": "Hope",
       "url": "https://open.spotify.com/track/7v20oLynmiTajbdeOGOBQm"
-    },
-    {
-      "added_at": "2026-09-07 00:00:22",
-      "album": {
-        "name": "Trust The Process",
-        "url": "https://open.spotify.com/album/1OdBp20iJFBRnG5N8TuxcY"
-      },
-      "artists": [
-        {
-          "name": "Lady Skavya",
-          "url": "https://open.spotify.com/artist/5QeNGb11QgU6msarwbkI2I"
-        }
-      ],
-      "duration_ms": 201599,
-      "name": "Trust The Process",
-      "url": "https://open.spotify.com/track/10SUNdWmkEZOS7Vqpmk9bo"
-    },
-    {
-      "added_at": "2026-04-24 09:54:03",
-      "album": {
-        "name": "Namaste Gang",
-        "url": "https://open.spotify.com/album/0Mm2t93rcRJBPT5KNDPrJi"
-      },
-      "artists": [
-        {
-          "name": "C Shor",
-          "url": "https://open.spotify.com/artist/1yUQaaxSIq7Pkms4iMvWmR"
-        }
-      ],
-      "duration_ms": 220065,
-      "name": "Namaste Gang",
-      "url": "https://open.spotify.com/track/2nYjW3Yizw18odVF2UzJHN"
     },
     {
       "added_at": "2026-06-12 00:10:05",
@@ -1301,22 +1301,6 @@
       "url": "https://open.spotify.com/track/4mGAxCG7OE2i2jCVdEHRll"
     },
     {
-      "added_at": "2026-07-24 05:28:52",
-      "album": {
-        "name": "Magic",
-        "url": "https://open.spotify.com/album/25qBsDI0xxSzyGuoQKJmjG"
-      },
-      "artists": [
-        {
-          "name": "Sai Sandeep Pakki",
-          "url": "https://open.spotify.com/artist/6ZILD2P95MZFKC68437P0o"
-        }
-      ],
-      "duration_ms": 237714,
-      "name": "Magic",
-      "url": "https://open.spotify.com/track/4RPrGHAfx79zn877n2DHKw"
-    },
-    {
       "added_at": "2026-04-27 06:05:24",
       "album": {
         "name": "Deela Paddaane",
@@ -1353,28 +1337,20 @@
       "url": "https://open.spotify.com/track/4rSkY3z4pIN2VIJDgO1oS1"
     },
     {
-      "added_at": "2026-05-04 09:49:26",
+      "added_at": "2026-07-24 05:28:52",
       "album": {
-        "name": "Evare",
-        "url": "https://open.spotify.com/album/2nYjlrqfgV7HaadrJV676Y"
+        "name": "Magic",
+        "url": "https://open.spotify.com/album/25qBsDI0xxSzyGuoQKJmjG"
       },
       "artists": [
         {
-          "name": "SS Vardhan",
-          "url": "https://open.spotify.com/artist/0KoZrlePZVOyfMntY1RftL"
-        },
-        {
-          "name": "Pavan Kalyan",
-          "url": "https://open.spotify.com/artist/0gpmv3FkE6npT2OWGPrJvi"
-        },
-        {
-          "name": "Ananya Bhaskar",
-          "url": "https://open.spotify.com/artist/2ASPehpzXvICVG33VxStFr"
+          "name": "Sai Sandeep Pakki",
+          "url": "https://open.spotify.com/artist/6ZILD2P95MZFKC68437P0o"
         }
       ],
-      "duration_ms": 297308,
-      "name": "Evare",
-      "url": "https://open.spotify.com/track/0tqltBDUtMxr880sGdub7C"
+      "duration_ms": 237714,
+      "name": "Magic",
+      "url": "https://open.spotify.com/track/4RPrGHAfx79zn877n2DHKw"
     },
     {
       "added_at": "2026-06-08 06:50:41",
@@ -1399,6 +1375,30 @@
       "duration_ms": 186666,
       "name": "Mangalyam",
       "url": "https://open.spotify.com/track/3wIcDmdY6KP6J19yI0nJAm"
+    },
+    {
+      "added_at": "2026-05-04 09:49:26",
+      "album": {
+        "name": "Evare",
+        "url": "https://open.spotify.com/album/2nYjlrqfgV7HaadrJV676Y"
+      },
+      "artists": [
+        {
+          "name": "SS Vardhan",
+          "url": "https://open.spotify.com/artist/0KoZrlePZVOyfMntY1RftL"
+        },
+        {
+          "name": "Pavan Kalyan",
+          "url": "https://open.spotify.com/artist/0gpmv3FkE6npT2OWGPrJvi"
+        },
+        {
+          "name": "Ananya Bhaskar",
+          "url": "https://open.spotify.com/artist/2ASPehpzXvICVG33VxStFr"
+        }
+      ],
+      "duration_ms": 297308,
+      "name": "Evare",
+      "url": "https://open.spotify.com/track/0tqltBDUtMxr880sGdub7C"
     },
     {
       "added_at": "2026-07-01 06:10:30",
@@ -1517,6 +1517,26 @@
       "url": "https://open.spotify.com/track/6MR1Fyg8mxKeSTHwaYUiUr"
     },
     {
+      "added_at": "2026-11-20 08:35:05",
+      "album": {
+        "name": "Baby Boyz",
+        "url": "https://open.spotify.com/album/1u1dtBOWDrpm7kjkNmNELu"
+      },
+      "artists": [
+        {
+          "name": "Rytry",
+          "url": "https://open.spotify.com/artist/1niASI4cf9rPJz2yhySf71"
+        },
+        {
+          "name": "Sanju_d_liar",
+          "url": "https://open.spotify.com/artist/3Ec24FJU0a7hkwTMQ3QffL"
+        }
+      ],
+      "duration_ms": 113142,
+      "name": "Baby Boyz",
+      "url": "https://open.spotify.com/track/74Au90rCyvwCNbERdCxWIa"
+    },
+    {
       "added_at": "2026-05-01 00:31:27",
       "album": {
         "name": "Marichaaney",
@@ -1533,6 +1553,30 @@
       "url": "https://open.spotify.com/track/2aMgUQuRWPbJhpkhlZMeDG"
     },
     {
+      "added_at": "2026-08-12 05:36:58",
+      "album": {
+        "name": "Vedhana",
+        "url": "https://open.spotify.com/album/0EKUKVULMTFTOLcTot95gw"
+      },
+      "artists": [
+        {
+          "name": "Feroz Israel",
+          "url": "https://open.spotify.com/artist/5YBkkXErEv1axnFc6kxsPQ"
+        },
+        {
+          "name": "Nawab Gang",
+          "url": "https://open.spotify.com/artist/6b0vYJgno5fBgu3UJBPXst"
+        },
+        {
+          "name": "Ricky B",
+          "url": "https://open.spotify.com/artist/1Y7K9EkvGcVj1RCaE8Ioxc"
+        }
+      ],
+      "duration_ms": 177879,
+      "name": "Vedhana",
+      "url": "https://open.spotify.com/track/5PYbVLwMbaBl2xAGKZLOiz"
+    },
+    {
       "added_at": "2026-07-01 06:10:30",
       "album": {
         "name": "Nuvve",
@@ -1547,6 +1591,38 @@
       "duration_ms": 185000,
       "name": "Nuvve",
       "url": "https://open.spotify.com/track/7iursa6zsjh1QlsZLbzuos"
+    },
+    {
+      "added_at": "2026-08-31 04:52:34",
+      "album": {
+        "name": "Nee Kosam",
+        "url": "https://open.spotify.com/album/7HoajReNM4p2X9B8gXN2w7"
+      },
+      "artists": [
+        {
+          "name": "Arviz",
+          "url": "https://open.spotify.com/artist/3rKUf439xhL5OBzFjRgMNf"
+        }
+      ],
+      "duration_ms": 210878,
+      "name": "Nee Kosam",
+      "url": "https://open.spotify.com/track/4FcPdM3hcWyLKqq38BW61P"
+    },
+    {
+      "added_at": "2026-06-22 07:48:18",
+      "album": {
+        "name": "Kaalam",
+        "url": "https://open.spotify.com/album/5kD8qdqqd29afX96LPGHHu"
+      },
+      "artists": [
+        {
+          "name": "Likhith Dorbala",
+          "url": "https://open.spotify.com/artist/3PchR7lSIh9Po7xqsnFRPR"
+        }
+      ],
+      "duration_ms": 207860,
+      "name": "KAALAM",
+      "url": "https://open.spotify.com/track/4GJAQdLi59Bs6PnPavRDMJ"
     },
     {
       "added_at": "2026-07-10 11:11:11",
@@ -1573,60 +1649,64 @@
       "url": "https://open.spotify.com/track/4E27f7DTuAJQu8WuuaJvA3"
     },
     {
-      "added_at": "2026-06-22 07:48:18",
+      "added_at": "2026-11-27 10:19:45",
       "album": {
-        "name": "Kaalam",
-        "url": "https://open.spotify.com/album/5kD8qdqqd29afX96LPGHHu"
+        "name": "Hrudayam",
+        "url": "https://open.spotify.com/album/796qOMVXiPfvHv5E7ST7bL"
       },
       "artists": [
         {
-          "name": "Likhith Dorbala",
-          "url": "https://open.spotify.com/artist/3PchR7lSIh9Po7xqsnFRPR"
-        }
-      ],
-      "duration_ms": 207860,
-      "name": "KAALAM",
-      "url": "https://open.spotify.com/track/4GJAQdLi59Bs6PnPavRDMJ"
-    },
-    {
-      "added_at": "2026-08-31 04:52:34",
-      "album": {
-        "name": "Nee Kosam",
-        "url": "https://open.spotify.com/album/7HoajReNM4p2X9B8gXN2w7"
-      },
-      "artists": [
-        {
-          "name": "Arviz",
-          "url": "https://open.spotify.com/artist/3rKUf439xhL5OBzFjRgMNf"
-        }
-      ],
-      "duration_ms": 210878,
-      "name": "Nee Kosam",
-      "url": "https://open.spotify.com/track/4FcPdM3hcWyLKqq38BW61P"
-    },
-    {
-      "added_at": "2026-08-12 05:36:58",
-      "album": {
-        "name": "Vedhana",
-        "url": "https://open.spotify.com/album/0EKUKVULMTFTOLcTot95gw"
-      },
-      "artists": [
-        {
-          "name": "Feroz Israel",
-          "url": "https://open.spotify.com/artist/5YBkkXErEv1axnFc6kxsPQ"
+          "name": "Seerav Tammara",
+          "url": "https://open.spotify.com/artist/6u8DgIy4JSJm85szKvjeDx"
         },
         {
-          "name": "Nawab Gang",
-          "url": "https://open.spotify.com/artist/6b0vYJgno5fBgu3UJBPXst"
-        },
-        {
-          "name": "Ricky B",
-          "url": "https://open.spotify.com/artist/1Y7K9EkvGcVj1RCaE8Ioxc"
+          "name": "Aditya Sreeram",
+          "url": "https://open.spotify.com/artist/1Erxu142KcX6XXDnS1I8Qf"
         }
       ],
-      "duration_ms": 177879,
-      "name": "Vedhana",
-      "url": "https://open.spotify.com/track/5PYbVLwMbaBl2xAGKZLOiz"
+      "duration_ms": 247741,
+      "name": "Hrudayam",
+      "url": "https://open.spotify.com/track/6cu58psnzoXtgwQM7hDAuV"
+    },
+    {
+      "added_at": "2026-10-15 07:57:15",
+      "album": {
+        "name": "Em Bathukura",
+        "url": "https://open.spotify.com/album/0mr10RkZR9EXjWRCWsKbQc"
+      },
+      "artists": [
+        {
+          "name": "Vaishakh Jyothis",
+          "url": "https://open.spotify.com/artist/3jybpgiCCmad0SiDsen7ot"
+        },
+        {
+          "name": "Amando Stanley",
+          "url": "https://open.spotify.com/artist/1lC3ezzlVn9aRInWWVPKgv"
+        },
+        {
+          "name": "Sam Francisco",
+          "url": "https://open.spotify.com/artist/4pioi8ctlnLQCHe56JfJpc"
+        }
+      ],
+      "duration_ms": 208447,
+      "name": "Em Bathukura",
+      "url": "https://open.spotify.com/track/7rVODSbE38OYpJKbGXfZ02"
+    },
+    {
+      "added_at": "2026-10-15 07:57:15",
+      "album": {
+        "name": "FDFS",
+        "url": "https://open.spotify.com/album/1GpCQJAgUc3tzabF8q0IPX"
+      },
+      "artists": [
+        {
+          "name": "brownkiddreams",
+          "url": "https://open.spotify.com/artist/2RJmN0J5H4v0i9SQ0wDrPY"
+        }
+      ],
+      "duration_ms": 145507,
+      "name": "Fdfs",
+      "url": "https://open.spotify.com/track/3Gh6xq7IhK65SjzwMfBLpe"
     },
     {
       "added_at": "2026-07-17 05:26:21",
@@ -1681,70 +1761,10 @@
       "url": "https://open.spotify.com/track/5hjOo3JUkew4wosrTIkGa1"
     },
     {
-      "added_at": "2026-10-15 07:57:15",
+      "added_at": "2026-04-24 09:54:03",
       "album": {
-        "name": "FDFS",
-        "url": "https://open.spotify.com/album/1GpCQJAgUc3tzabF8q0IPX"
-      },
-      "artists": [
-        {
-          "name": "brownkiddreams",
-          "url": "https://open.spotify.com/artist/2RJmN0J5H4v0i9SQ0wDrPY"
-        }
-      ],
-      "duration_ms": 145507,
-      "name": "Fdfs",
-      "url": "https://open.spotify.com/track/3Gh6xq7IhK65SjzwMfBLpe"
-    },
-    {
-      "added_at": "2026-10-15 07:57:15",
-      "album": {
-        "name": "Em Bathukura",
-        "url": "https://open.spotify.com/album/0mr10RkZR9EXjWRCWsKbQc"
-      },
-      "artists": [
-        {
-          "name": "Vaishakh Jyothis",
-          "url": "https://open.spotify.com/artist/3jybpgiCCmad0SiDsen7ot"
-        },
-        {
-          "name": "Amando Stanley",
-          "url": "https://open.spotify.com/artist/1lC3ezzlVn9aRInWWVPKgv"
-        },
-        {
-          "name": "Sam Francisco",
-          "url": "https://open.spotify.com/artist/4pioi8ctlnLQCHe56JfJpc"
-        }
-      ],
-      "duration_ms": 208447,
-      "name": "Em Bathukura",
-      "url": "https://open.spotify.com/track/7rVODSbE38OYpJKbGXfZ02"
-    },
-    {
-      "added_at": "2026-11-20 08:35:05",
-      "album": {
-        "name": "Baby Boyz",
-        "url": "https://open.spotify.com/album/1u1dtBOWDrpm7kjkNmNELu"
-      },
-      "artists": [
-        {
-          "name": "Rytry",
-          "url": "https://open.spotify.com/artist/1niASI4cf9rPJz2yhySf71"
-        },
-        {
-          "name": "Sanju_d_liar",
-          "url": "https://open.spotify.com/artist/3Ec24FJU0a7hkwTMQ3QffL"
-        }
-      ],
-      "duration_ms": 113142,
-      "name": "Baby Boyz",
-      "url": "https://open.spotify.com/track/74Au90rCyvwCNbERdCxWIa"
-    },
-    {
-      "added_at": "2026-07-10 11:11:11",
-      "album": {
-        "name": "Alajadi",
-        "url": "https://open.spotify.com/album/7z82LwT14sWcbElgRwvfHi"
+        "name": "One shot",
+        "url": "https://open.spotify.com/album/3wkL33W4XonKpgZSIQh0Dz"
       },
       "artists": [
         {
@@ -1752,9 +1772,9 @@
           "url": "https://open.spotify.com/artist/1aCiGA5cTxbSNZ6AFj3yNh"
         }
       ],
-      "duration_ms": 159183,
-      "name": "Alajadi",
-      "url": "https://open.spotify.com/track/6ayDIICYVw1Mpl9wJiW8fe"
+      "duration_ms": 166336,
+      "name": "One shot",
+      "url": "https://open.spotify.com/track/18Wj3FgZJpemu5QR65FjeB"
     },
     {
       "added_at": "2026-08-07 05:26:26",
@@ -1773,22 +1793,6 @@
       "url": "https://open.spotify.com/track/4J6bdFMvKZZMWpq2JlMtzI"
     },
     {
-      "added_at": "2026-05-22 00:30:05",
-      "album": {
-        "name": "Step Vey",
-        "url": "https://open.spotify.com/album/7K6nDnG7QdiD928bpZ8ic4"
-      },
-      "artists": [
-        {
-          "name": "Yo STAR KRISH",
-          "url": "https://open.spotify.com/artist/1lO7kwj88vBhvLqktA06tn"
-        }
-      ],
-      "duration_ms": 163200,
-      "name": "Step Vey",
-      "url": "https://open.spotify.com/track/3xlfOfGSZBxmBfu5oe34RG"
-    },
-    {
       "added_at": "2026-09-25 06:29:21",
       "album": {
         "name": "Scroll Chey Bro",
@@ -1803,6 +1807,22 @@
       "duration_ms": 206086,
       "name": "Scroll Chey Bro",
       "url": "https://open.spotify.com/track/6nckWGR1ytNzQlCaOZ9BVW"
+    },
+    {
+      "added_at": "2026-05-22 00:30:05",
+      "album": {
+        "name": "Step Vey",
+        "url": "https://open.spotify.com/album/7K6nDnG7QdiD928bpZ8ic4"
+      },
+      "artists": [
+        {
+          "name": "Yo STAR KRISH",
+          "url": "https://open.spotify.com/artist/1lO7kwj88vBhvLqktA06tn"
+        }
+      ],
+      "duration_ms": 163200,
+      "name": "Step Vey",
+      "url": "https://open.spotify.com/track/3xlfOfGSZBxmBfu5oe34RG"
     },
     {
       "added_at": "2026-09-10 09:03:15",
@@ -1821,10 +1841,10 @@
       "url": "https://open.spotify.com/track/3Qc1fKGNonv6pkAMdCF16X"
     },
     {
-      "added_at": "2026-04-24 09:54:03",
+      "added_at": "2026-07-10 11:11:11",
       "album": {
-        "name": "One shot",
-        "url": "https://open.spotify.com/album/3wkL33W4XonKpgZSIQh0Dz"
+        "name": "Alajadi",
+        "url": "https://open.spotify.com/album/7z82LwT14sWcbElgRwvfHi"
       },
       "artists": [
         {
@@ -1832,9 +1852,9 @@
           "url": "https://open.spotify.com/artist/1aCiGA5cTxbSNZ6AFj3yNh"
         }
       ],
-      "duration_ms": 166336,
-      "name": "One shot",
-      "url": "https://open.spotify.com/track/18Wj3FgZJpemu5QR65FjeB"
+      "duration_ms": 159183,
+      "name": "Alajadi",
+      "url": "https://open.spotify.com/track/6ayDIICYVw1Mpl9wJiW8fe"
     },
     {
       "added_at": "2026-09-29 06:31:39",
@@ -1853,22 +1873,6 @@
       "url": "https://open.spotify.com/track/5EMknPYdCpUZ2tKT9wXHbX"
     },
     {
-      "added_at": "2026-07-01 06:10:30",
-      "album": {
-        "name": "Naa Valla Kaademo",
-        "url": "https://open.spotify.com/album/5MuwcL5oeTdcEoCYnyaTLW"
-      },
-      "artists": [
-        {
-          "name": "Yo STAR KRISH",
-          "url": "https://open.spotify.com/artist/1lO7kwj88vBhvLqktA06tn"
-        }
-      ],
-      "duration_ms": 165227,
-      "name": "Naa Valla Kaademo",
-      "url": "https://open.spotify.com/track/4xtn0WiAAMmuzvoKN52Uwd"
-    },
-    {
       "added_at": "2026-07-10 11:11:11",
       "album": {
         "name": "24 / 26 - Freeverse",
@@ -1885,6 +1889,22 @@
       "url": "https://open.spotify.com/track/7bgOjaDrhlMYTQCIMQ14Tg"
     },
     {
+      "added_at": "2026-07-01 06:10:30",
+      "album": {
+        "name": "Naa Valla Kaademo",
+        "url": "https://open.spotify.com/album/5MuwcL5oeTdcEoCYnyaTLW"
+      },
+      "artists": [
+        {
+          "name": "Yo STAR KRISH",
+          "url": "https://open.spotify.com/artist/1lO7kwj88vBhvLqktA06tn"
+        }
+      ],
+      "duration_ms": 165227,
+      "name": "Naa Valla Kaademo",
+      "url": "https://open.spotify.com/track/4xtn0WiAAMmuzvoKN52Uwd"
+    },
+    {
       "added_at": "2026-04-24 09:54:03",
       "album": {
         "name": "Better Than Yesterday",
@@ -1899,26 +1919,6 @@
       "duration_ms": 148500,
       "name": "Better Than Yesterday",
       "url": "https://open.spotify.com/track/1X0F2svtTzNJHzQcf0GS7t"
-    },
-    {
-      "added_at": "2026-11-27 10:19:45",
-      "album": {
-        "name": "Hrudayam",
-        "url": "https://open.spotify.com/album/796qOMVXiPfvHv5E7ST7bL"
-      },
-      "artists": [
-        {
-          "name": "Seerav Tammara",
-          "url": "https://open.spotify.com/artist/6u8DgIy4JSJm85szKvjeDx"
-        },
-        {
-          "name": "Aditya Sreeram",
-          "url": "https://open.spotify.com/artist/1Erxu142KcX6XXDnS1I8Qf"
-        }
-      ],
-      "duration_ms": 247741,
-      "name": "Hrudayam",
-      "url": "https://open.spotify.com/track/6cu58psnzoXtgwQM7hDAuV"
     },
     {
       "added_at": "2026-11-02 03:30:38",

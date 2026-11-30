@@ -1,6 +1,6 @@
 {
   "description": "The Soca hits we all love from back then til right now. Cover: V'ghn, for <a href=spotify:playlist:37i9dQZF1DX0rM1NjYKMJa> Carnival Sounds Live 2026.</a>",
-  "num_followers": 251822,
+  "num_followers": 251835,
   "original_name": "Massive Soca Hits",
   "owner": {
     "name": "Spotify",
@@ -415,6 +415,22 @@
     {
       "added_at": "2026-08-20 14:00:42",
       "album": {
+        "name": "Last Train",
+        "url": "https://open.spotify.com/album/0yFAOpoi7SAzwDmx3zAEX5"
+      },
+      "artists": [
+        {
+          "name": "Mical Teja",
+          "url": "https://open.spotify.com/artist/3hAEV7AsItFtYdftNNxSMu"
+        }
+      ],
+      "duration_ms": 217777,
+      "name": "Last Train",
+      "url": "https://open.spotify.com/track/0YWDVOZE0phKo6ZWYJG4kn"
+    },
+    {
+      "added_at": "2026-08-20 14:00:42",
+      "album": {
         "name": "Mood (feat. Kes)",
         "url": "https://open.spotify.com/album/0tnvhYRVA97Nt0Zu6cKnLf"
       },
@@ -431,22 +447,6 @@
       "duration_ms": 217009,
       "name": "Mood (feat. Kes)",
       "url": "https://open.spotify.com/track/4RfymDIA8oimN1Z4Oc0X1x"
-    },
-    {
-      "added_at": "2026-08-20 14:00:42",
-      "album": {
-        "name": "Last Train",
-        "url": "https://open.spotify.com/album/0yFAOpoi7SAzwDmx3zAEX5"
-      },
-      "artists": [
-        {
-          "name": "Mical Teja",
-          "url": "https://open.spotify.com/artist/3hAEV7AsItFtYdftNNxSMu"
-        }
-      ],
-      "duration_ms": 217777,
-      "name": "Last Train",
-      "url": "https://open.spotify.com/track/0YWDVOZE0phKo6ZWYJG4kn"
     },
     {
       "added_at": "2026-08-20 14:00:42",
@@ -507,26 +507,6 @@
     {
       "added_at": "2026-08-20 14:00:42",
       "album": {
-        "name": "In the Water",
-        "url": "https://open.spotify.com/album/4sgxQbY0FtG7Jy9bCmosmo"
-      },
-      "artists": [
-        {
-          "name": "Suhrawh",
-          "url": "https://open.spotify.com/artist/4ZEqhMBy6fKoOnzhlaMqSL"
-        },
-        {
-          "name": "Chow Minister",
-          "url": "https://open.spotify.com/artist/54d47JyqvGpK5nfJEnvwaM"
-        }
-      ],
-      "duration_ms": 159873,
-      "name": "In the Water",
-      "url": "https://open.spotify.com/track/13VEio7HfObBKUtYUDAp42"
-    },
-    {
-      "added_at": "2026-08-20 14:00:42",
-      "album": {
         "name": "One Piece",
         "url": "https://open.spotify.com/album/0pRL5W4uh3AtHj1s0VG3k4"
       },
@@ -543,6 +523,26 @@
       "duration_ms": 197777,
       "name": "One Piece",
       "url": "https://open.spotify.com/track/3jETcqXegPo67ru7i28Z9E"
+    },
+    {
+      "added_at": "2026-08-20 14:00:42",
+      "album": {
+        "name": "In the Water",
+        "url": "https://open.spotify.com/album/4sgxQbY0FtG7Jy9bCmosmo"
+      },
+      "artists": [
+        {
+          "name": "Suhrawh",
+          "url": "https://open.spotify.com/artist/4ZEqhMBy6fKoOnzhlaMqSL"
+        },
+        {
+          "name": "Chow Minister",
+          "url": "https://open.spotify.com/artist/54d47JyqvGpK5nfJEnvwaM"
+        }
+      ],
+      "duration_ms": 159873,
+      "name": "In the Water",
+      "url": "https://open.spotify.com/track/13VEio7HfObBKUtYUDAp42"
     },
     {
       "added_at": "2026-08-20 14:00:42",
@@ -1071,22 +1071,6 @@
     {
       "added_at": "2026-08-20 14:00:42",
       "album": {
-        "name": "Soca Gold 2007",
-        "url": "https://open.spotify.com/album/1Dhb5q5N4bb3Ev753FThcm"
-      },
-      "artists": [
-        {
-          "name": "Destra",
-          "url": "https://open.spotify.com/artist/0xMFjTpcN1zaf1ZU5NaNmk"
-        }
-      ],
-      "duration_ms": 212146,
-      "name": "I Dare You",
-      "url": "https://open.spotify.com/track/6JCm0aU8GlfiwyWzha3eHL"
-    },
-    {
-      "added_at": "2026-08-20 14:00:42",
-      "album": {
         "name": "One Degree Hotter",
         "url": "https://open.spotify.com/album/0XOSA0PmBmFqChJNipYAQG"
       },
@@ -1103,6 +1087,22 @@
       "duration_ms": 158413,
       "name": "Fling It Up",
       "url": "https://open.spotify.com/track/23NyOI3LyPTddD5kZRpO9b"
+    },
+    {
+      "added_at": "2026-08-20 14:00:42",
+      "album": {
+        "name": "Soca Gold 2007",
+        "url": "https://open.spotify.com/album/1Dhb5q5N4bb3Ev753FThcm"
+      },
+      "artists": [
+        {
+          "name": "Destra",
+          "url": "https://open.spotify.com/artist/0xMFjTpcN1zaf1ZU5NaNmk"
+        }
+      ],
+      "duration_ms": 212146,
+      "name": "I Dare You",
+      "url": "https://open.spotify.com/track/6JCm0aU8GlfiwyWzha3eHL"
     },
     {
       "added_at": "2026-08-20 14:00:42",
@@ -1567,22 +1567,6 @@
     {
       "added_at": "2026-08-20 14:00:42",
       "album": {
-        "name": "The Carnival Jumbies Experiment",
-        "url": "https://open.spotify.com/album/1NfQNys9lc4W2uARBNPPga"
-      },
-      "artists": [
-        {
-          "name": "Problem Child",
-          "url": "https://open.spotify.com/artist/1lE1SGLNabSpBbJB9A9qtU"
-        }
-      ],
-      "duration_ms": 158917,
-      "name": "Carnival Jumbie",
-      "url": "https://open.spotify.com/track/6zFjWcBpe9N4mzD6AWp2pQ"
-    },
-    {
-      "added_at": "2026-08-20 14:00:42",
-      "album": {
         "name": "Search Party",
         "url": "https://open.spotify.com/album/5u8anZBLJ122fh1jpVnt3g"
       },
@@ -1595,6 +1579,22 @@
       "duration_ms": 206609,
       "name": "Search Party",
       "url": "https://open.spotify.com/track/32vazc4u4mcNMIc9TBQguB"
+    },
+    {
+      "added_at": "2026-08-20 14:00:42",
+      "album": {
+        "name": "The Carnival Jumbies Experiment",
+        "url": "https://open.spotify.com/album/1NfQNys9lc4W2uARBNPPga"
+      },
+      "artists": [
+        {
+          "name": "Problem Child",
+          "url": "https://open.spotify.com/artist/1lE1SGLNabSpBbJB9A9qtU"
+        }
+      ],
+      "duration_ms": 158917,
+      "name": "Carnival Jumbie",
+      "url": "https://open.spotify.com/track/6zFjWcBpe9N4mzD6AWp2pQ"
     },
     {
       "added_at": "2026-08-20 14:00:42",
@@ -1751,6 +1751,22 @@
     {
       "added_at": "2026-08-20 14:00:42",
       "album": {
+        "name": "Soca Virgin",
+        "url": "https://open.spotify.com/album/6dVd6U3r4uwDSXBjUNyK05"
+      },
+      "artists": [
+        {
+          "name": "Konshens",
+          "url": "https://open.spotify.com/artist/3nwYsifpwrKmCIpw4i0HDW"
+        }
+      ],
+      "duration_ms": 185025,
+      "name": "Sexin",
+      "url": "https://open.spotify.com/track/15mEe2BeW0SOuAisCv4h5Q"
+    },
+    {
+      "added_at": "2026-08-20 14:00:42",
+      "album": {
         "name": "ESKIMO (Remix)",
         "url": "https://open.spotify.com/album/6nyKtPtSwlci3g0BeQDvqt"
       },
@@ -1767,22 +1783,6 @@
       "duration_ms": 181153,
       "name": "ESKIMO - Remix",
       "url": "https://open.spotify.com/track/5g3FsL8VeeCMt3rlFhEqw6"
-    },
-    {
-      "added_at": "2026-08-20 14:00:42",
-      "album": {
-        "name": "Soca Virgin",
-        "url": "https://open.spotify.com/album/6dVd6U3r4uwDSXBjUNyK05"
-      },
-      "artists": [
-        {
-          "name": "Konshens",
-          "url": "https://open.spotify.com/artist/3nwYsifpwrKmCIpw4i0HDW"
-        }
-      ],
-      "duration_ms": 185025,
-      "name": "Sexin",
-      "url": "https://open.spotify.com/track/15mEe2BeW0SOuAisCv4h5Q"
     }
   ],
   "unique_name": "Massive Soca Hits",

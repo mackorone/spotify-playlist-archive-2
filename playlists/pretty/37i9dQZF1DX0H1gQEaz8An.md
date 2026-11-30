@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0H1gQEaz8An.md) - [plain]
 
 > Lo que diga el corazón ❤️💔 Cover: Estilo Real
 
-[Spotify](https://open.spotify.com/user/spotify) - 109,326 likes - 82 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 109,353 likes - 82 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

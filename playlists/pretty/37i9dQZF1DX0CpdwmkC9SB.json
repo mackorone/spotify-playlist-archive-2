@@ -1,6 +1,6 @@
 {
   "description": "The biggest festival of the year is back. The official playlist for Glastonbury 2027.",
-  "num_followers": 247679,
+  "num_followers": 247723,
   "original_name": "Glastonbury 2027",
   "owner": {
     "name": "Spotify",
@@ -527,22 +527,6 @@
     {
       "added_at": "2026-11-18 12:07:40",
       "album": {
-        "name": "Cub",
-        "url": "https://open.spotify.com/album/1QNeya5YNW3oiuUi7B54y7"
-      },
-      "artists": [
-        {
-          "name": "Wunderhorse",
-          "url": "https://open.spotify.com/artist/41pd7r1XBRsvdxY3vHEgib"
-        }
-      ],
-      "duration_ms": 183466,
-      "name": "Leader of the Pack",
-      "url": "https://open.spotify.com/track/1YYK8zYkBKxVaANQ7CkgYu"
-    },
-    {
-      "added_at": "2026-11-18 12:07:40",
-      "album": {
         "name": "No Bad Memories",
         "url": "https://open.spotify.com/album/3De7Ues320SIjGCaz5b6fX"
       },
@@ -559,6 +543,22 @@
       "duration_ms": 169600,
       "name": "Can't Get Over Losing You (feat. Portraits Of Tracy)",
       "url": "https://open.spotify.com/track/32oEEIjEsjx4oB2bMnNYYs"
+    },
+    {
+      "added_at": "2026-11-18 12:07:40",
+      "album": {
+        "name": "Cub",
+        "url": "https://open.spotify.com/album/1QNeya5YNW3oiuUi7B54y7"
+      },
+      "artists": [
+        {
+          "name": "Wunderhorse",
+          "url": "https://open.spotify.com/artist/41pd7r1XBRsvdxY3vHEgib"
+        }
+      ],
+      "duration_ms": 183466,
+      "name": "Leader of the Pack",
+      "url": "https://open.spotify.com/track/1YYK8zYkBKxVaANQ7CkgYu"
     },
     {
       "added_at": "2026-11-18 12:07:40",
@@ -683,22 +683,6 @@
     {
       "added_at": "2026-11-18 12:07:40",
       "album": {
-        "name": "Ghosts (100 Days of Morning)",
-        "url": "https://open.spotify.com/album/3F9ZnOWuIZZpf3oV1SvRTy"
-      },
-      "artists": [
-        {
-          "name": "Jamie T",
-          "url": "https://open.spotify.com/artist/3Rsr4Z96O6U3lToOiV3zBh"
-        }
-      ],
-      "duration_ms": 230328,
-      "name": "Waist 36 Leg 32",
-      "url": "https://open.spotify.com/track/3IPLwU2d6nETANRwM5OoLb"
-    },
-    {
-      "added_at": "2026-11-18 12:07:40",
-      "album": {
         "name": "Screamadelica",
         "url": "https://open.spotify.com/album/5PORx6PL7CdOywSJuGVrnc"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 228266,
       "name": "Movin' on Up",
       "url": "https://open.spotify.com/track/67ncFJWaIbJdqZl1bpEppz"
+    },
+    {
+      "added_at": "2026-11-18 12:07:40",
+      "album": {
+        "name": "Ghosts (100 Days of Morning)",
+        "url": "https://open.spotify.com/album/3F9ZnOWuIZZpf3oV1SvRTy"
+      },
+      "artists": [
+        {
+          "name": "Jamie T",
+          "url": "https://open.spotify.com/artist/3Rsr4Z96O6U3lToOiV3zBh"
+        }
+      ],
+      "duration_ms": 230328,
+      "name": "Waist 36 Leg 32",
+      "url": "https://open.spotify.com/track/3IPLwU2d6nETANRwM5OoLb"
     },
     {
       "added_at": "2026-11-18 12:07:40",
@@ -891,22 +891,6 @@
     {
       "added_at": "2026-11-18 12:07:40",
       "album": {
-        "name": "For All We Know",
-        "url": "https://open.spotify.com/album/2BmceJHiy9RTyvaB1IU0P6"
-      },
-      "artists": [
-        {
-          "name": "Nao",
-          "url": "https://open.spotify.com/artist/7aFTOGFDEqDtJUCziLVsVC"
-        }
-      ],
-      "duration_ms": 240626,
-      "name": "Bad Blood",
-      "url": "https://open.spotify.com/track/4Iam3vZMJCMltFkK9mNruw"
-    },
-    {
-      "added_at": "2026-11-18 12:07:40",
-      "album": {
         "name": "Based on a True Story",
         "url": "https://open.spotify.com/album/2X3zMA6ukFES6FKCcKHwQP"
       },
@@ -919,6 +903,22 @@
       "duration_ms": 437200,
       "name": "Ernie",
       "url": "https://open.spotify.com/track/3vq4rG9kAtCk1QHfUM1fvR"
+    },
+    {
+      "added_at": "2026-11-18 12:07:40",
+      "album": {
+        "name": "For All We Know",
+        "url": "https://open.spotify.com/album/2BmceJHiy9RTyvaB1IU0P6"
+      },
+      "artists": [
+        {
+          "name": "Nao",
+          "url": "https://open.spotify.com/artist/7aFTOGFDEqDtJUCziLVsVC"
+        }
+      ],
+      "duration_ms": 240626,
+      "name": "Bad Blood",
+      "url": "https://open.spotify.com/track/4Iam3vZMJCMltFkK9mNruw"
     },
     {
       "added_at": "2026-11-18 12:07:40",

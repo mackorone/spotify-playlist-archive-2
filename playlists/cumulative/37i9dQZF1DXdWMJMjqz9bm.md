@@ -4,7 +4,7 @@
 
 > a little rap, a little pop, a little country..\. sometimes\. BLACKBEAR on the cover.
 
-895 songs - 1 day 16 hr 49 min
+896 songs - 1 day 16 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -242,7 +242,7 @@
 | [Every Season](https://open.spotify.com/track/0Z1RYues9se6bzT0Fnaptb) | [Ferris](https://open.spotify.com/artist/0kxKR9utzILx97Vjj6bA4r) | [Every Season](https://open.spotify.com/album/3SdqNIbAVIDXSyBd3Igkon) | 2:41 | 2023-02-03 | 2023-04-09 |
 | [Everything](https://open.spotify.com/track/5ARsU1fvymGbezhA8HNcQj) | [WizTheMc](https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5) | [Where Silence Feels Good](https://open.spotify.com/album/1zZtWZtxj8aOb8ZnpMesgL) | 3:20 | 2023-10-13 | 2024-04-19 |
 | [Everything](https://open.spotify.com/track/7htpUANwMWFNWxSLPLNYuF) | [WizTheMc](https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5) | [Everything](https://open.spotify.com/album/3u1SEl8ukaL4B5MZitSatD) | 3:20 | 2024-01-12 | 2024-06-01 |
-| [everything tatted](https://open.spotify.com/track/0qHEjwpsef1vuOUP5OoBvZ) | [mgk](https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX), [Wiz Khalifa](https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop) | [everything tatted](https://open.spotify.com/album/0qr3T3nplk2vw8hYxGPicO) | 3:25 | 2026-05-22 |  |
+| [everything tatted](https://open.spotify.com/track/0qHEjwpsef1vuOUP5OoBvZ) | [mgk](https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX), [Wiz Khalifa](https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop) | [everything tatted](https://open.spotify.com/album/0qr3T3nplk2vw8hYxGPicO) | 3:25 | 2026-05-22 | 2026-11-30 |
 | [EVERYTIME](https://open.spotify.com/track/6H1tgszM6u4Q62qpqZyhop) | [347aidan](https://open.spotify.com/artist/0bBz5bRBkExaej2HxtVfCw) | [EVERYTIME](https://open.spotify.com/album/0vRHjWxollDMNFKeJqHiAa) | 2:35 | 2024-11-15 | 2025-04-30 |
 | [EXISTED](https://open.spotify.com/track/2WFPlR4bqnE0q80A6XndyH) | [WesGhost](https://open.spotify.com/artist/6YmJPuYzqe1HsJArGYcHBJ) | [EXISTED](https://open.spotify.com/album/3p4WJXKa2sZyLzCvGYWkiY) | 3:35 | 2025-11-28 | 2026-05-23 |
 | [Eyes On You](https://open.spotify.com/track/6qItx3M2IZbXBKRnptbnHM) | [Nicky Youre](https://open.spotify.com/artist/7qmpXeNz2ojlMl2EEfkeLs) | [Eyes On You](https://open.spotify.com/album/2vwW8EzZGZaAFfZ2HYL1hE) | 2:57 | 2022-11-29 | 2023-07-29 |
@@ -731,6 +731,7 @@
 | [Spinnin](https://open.spotify.com/track/5OzgCc3gQsqchX95k1C1Qa) | [Connor Price](https://open.spotify.com/artist/5zixe6AbgXPqt4c1uSl94L), [Bens](https://open.spotify.com/artist/0tAl0sGxLq4qkokhuFMLC7) | [Spinnin](https://open.spotify.com/album/00MzZpBeVYJBvnt6dKrvS4) | 1:50 | 2022-10-27 | 2022-10-29 |
 | [Splash](https://open.spotify.com/track/56K7o58HvDoJW9ABFhJrmR) | [Allday](https://open.spotify.com/artist/2Ltr0s15RyvsjqWzSmiSRs) | [Excuse Me](https://open.spotify.com/album/5fkjcxPbrRsPGruhqix8pF) | 3:19 | 2022-10-07 | 2022-11-12 |
 | [Spooky SZN 3](https://open.spotify.com/track/5Lr1ffVzV34ash1NqbAPIR) | [Kid Travis](https://open.spotify.com/artist/6UWui6Csqc1ywqnDzjOWnk) | [Spooky SZN 3](https://open.spotify.com/album/2azBbeh6hFJvP0eLUGn7hz) | 3:01 | 2022-09-23 | 2022-11-30 |
+| [spotlight girl](https://open.spotify.com/track/53a1lABxZj29PRpy3msNS4) | [Lil Mabu](https://open.spotify.com/artist/6FAo7ORAHEzSSf5q10LLfN) | [spotlight girl](https://open.spotify.com/album/6rcQriAAtZhuLOYsXjLQ85) | 1:46 | 2026-11-30 |  |
 | [Star](https://open.spotify.com/track/46e8kngVlFjuDTCyyTbLfJ) | [Russ](https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS) | [If Not Now, When?](https://open.spotify.com/album/5K4Ygp0yLgeaYSKFizi15P) | 1:31 | 2022-05-06 | 2022-07-13 |
 | [starman](https://open.spotify.com/track/4t8xELB3RVb8n7dxaQ1H5I) | [mgk](https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX) | [lost americana](https://open.spotify.com/album/30aIA1FrouOX9kHxP4dEr6) | 3:37 | 2025-08-08 | 2026-05-23 |
 | [Stars In The Sky \- From Sonic The Hedgehog 2](https://open.spotify.com/track/0WFOl7P9gowO92fuI0eJIZ) | [Kid Cudi](https://open.spotify.com/artist/0fA0VVWsXO9YnASrzqfmYu) | [Stars In The Sky \(From Sonic The Hedgehog 2\)](https://open.spotify.com/album/77nZgGhFXUDxjZobYTej2e) | 3:05 | 2022-03-25 | 2022-04-23 |

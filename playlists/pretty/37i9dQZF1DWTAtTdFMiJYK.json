@@ -1,6 +1,6 @@
 {
   "description": "Most exciting artists from the Indian Indie scene. Cover: Niyam",
-  "num_followers": 208934,
+  "num_followers": 209032,
   "original_name": "RADAR India",
   "owner": {
     "name": "Spotify",
@@ -251,22 +251,6 @@
     {
       "added_at": "2026-11-27 11:30:29",
       "album": {
-        "name": "I-Popstar: Vol. 1 | Episodes 1\u20133",
-        "url": "https://open.spotify.com/album/3dlhatca0G1nYPziLwSl4b"
-      },
-      "artists": [
-        {
-          "name": "Maan Panu",
-          "url": "https://open.spotify.com/artist/3lRhKw5gfTNnpnPFFE7TfQ"
-        }
-      ],
-      "duration_ms": 159187,
-      "name": "I\u2019m Done. - I-Popstar: Vol. 1",
-      "url": "https://open.spotify.com/track/0YRpv07J0y7J73X87efpia"
-    },
-    {
-      "added_at": "2026-11-27 11:30:29",
-      "album": {
         "name": "Punchiri",
         "url": "https://open.spotify.com/album/3dqZQWkJ9uOvWIoz4TK2UY"
       },
@@ -287,6 +271,22 @@
       "duration_ms": 163759,
       "name": "Punchiri",
       "url": "https://open.spotify.com/track/1CJOj6Bs5OIasNTROmfWFJ"
+    },
+    {
+      "added_at": "2026-11-27 11:30:29",
+      "album": {
+        "name": "I-Popstar: Vol. 1 | Episodes 1\u20133",
+        "url": "https://open.spotify.com/album/3dlhatca0G1nYPziLwSl4b"
+      },
+      "artists": [
+        {
+          "name": "Maan Panu",
+          "url": "https://open.spotify.com/artist/3lRhKw5gfTNnpnPFFE7TfQ"
+        }
+      ],
+      "duration_ms": 159187,
+      "name": "I\u2019m Done. - I-Popstar: Vol. 1",
+      "url": "https://open.spotify.com/track/0YRpv07J0y7J73X87efpia"
     },
     {
       "added_at": "2026-11-27 11:30:29",
@@ -363,6 +363,22 @@
     {
       "added_at": "2026-11-27 11:30:29",
       "album": {
+        "name": "Gira Gira",
+        "url": "https://open.spotify.com/album/62iSk44yQVg8v2wpSiCIK4"
+      },
+      "artists": [
+        {
+          "name": "Vasuki Vaibhav",
+          "url": "https://open.spotify.com/artist/5vdQaS4RKtL7t7n6Php6A5"
+        }
+      ],
+      "duration_ms": 210545,
+      "name": "Gira Gira",
+      "url": "https://open.spotify.com/track/7vwrPdFX2FNF6imTRXO4Pw"
+    },
+    {
+      "added_at": "2026-11-27 11:30:29",
+      "album": {
         "name": "The Last Letter",
         "url": "https://open.spotify.com/album/713AvxcNnVOUQnp4LRcc5G"
       },
@@ -379,22 +395,6 @@
       "duration_ms": 169941,
       "name": "The Last Letter",
       "url": "https://open.spotify.com/track/0TsyaaM73GAKIxv38yzHV4"
-    },
-    {
-      "added_at": "2026-11-27 11:30:29",
-      "album": {
-        "name": "Gira Gira",
-        "url": "https://open.spotify.com/album/62iSk44yQVg8v2wpSiCIK4"
-      },
-      "artists": [
-        {
-          "name": "Vasuki Vaibhav",
-          "url": "https://open.spotify.com/artist/5vdQaS4RKtL7t7n6Php6A5"
-        }
-      ],
-      "duration_ms": 210545,
-      "name": "Gira Gira",
-      "url": "https://open.spotify.com/track/7vwrPdFX2FNF6imTRXO4Pw"
     },
     {
       "added_at": "2026-11-27 11:30:29",
@@ -859,30 +859,6 @@
     {
       "added_at": "2026-11-27 11:30:29",
       "album": {
-        "name": "Paatha Edathila",
-        "url": "https://open.spotify.com/album/03VPIqFCLf2B3mCafybAya"
-      },
-      "artists": [
-        {
-          "name": "808Krshna",
-          "url": "https://open.spotify.com/artist/4BmMGRjcKQTnEaM2nCIaBE"
-        },
-        {
-          "name": "Sublahshini",
-          "url": "https://open.spotify.com/artist/0nh5cRtt03SU6LhzhVC5fv"
-        },
-        {
-          "name": "Adesh Krishna",
-          "url": "https://open.spotify.com/artist/30LwulQlfH8xE5Bf9P7QaK"
-        }
-      ],
-      "duration_ms": 192984,
-      "name": "Paatha Edathila",
-      "url": "https://open.spotify.com/track/1CaDbj95jdxRh0Tl0CXPDQ"
-    },
-    {
-      "added_at": "2026-11-27 11:30:29",
-      "album": {
         "name": "Woh",
         "url": "https://open.spotify.com/album/1reZwldnOqKL9BWwwrSH2x"
       },
@@ -903,6 +879,30 @@
       "duration_ms": 194521,
       "name": "Woh",
       "url": "https://open.spotify.com/track/1bw0tYUf70kQaVeiPd2U7c"
+    },
+    {
+      "added_at": "2026-11-27 11:30:29",
+      "album": {
+        "name": "Paatha Edathila",
+        "url": "https://open.spotify.com/album/03VPIqFCLf2B3mCafybAya"
+      },
+      "artists": [
+        {
+          "name": "808Krshna",
+          "url": "https://open.spotify.com/artist/4BmMGRjcKQTnEaM2nCIaBE"
+        },
+        {
+          "name": "Sublahshini",
+          "url": "https://open.spotify.com/artist/0nh5cRtt03SU6LhzhVC5fv"
+        },
+        {
+          "name": "Adesh Krishna",
+          "url": "https://open.spotify.com/artist/30LwulQlfH8xE5Bf9P7QaK"
+        }
+      ],
+      "duration_ms": 192984,
+      "name": "Paatha Edathila",
+      "url": "https://open.spotify.com/track/1CaDbj95jdxRh0Tl0CXPDQ"
     },
     {
       "added_at": "2026-11-27 11:30:29",
@@ -1163,26 +1163,6 @@
     {
       "added_at": "2026-11-27 11:30:29",
       "album": {
-        "name": "Maahi Sun",
-        "url": "https://open.spotify.com/album/1HMs9GeSGw7b5X7QlPv4P0"
-      },
-      "artists": [
-        {
-          "name": "Mukku",
-          "url": "https://open.spotify.com/artist/6UONv04Z1hQqtQjskS0H0p"
-        },
-        {
-          "name": "Sumit Suryavanshi",
-          "url": "https://open.spotify.com/artist/5jjnd8Evj29U1muE6QtFwM"
-        }
-      ],
-      "duration_ms": 193235,
-      "name": "Maahi Sun",
-      "url": "https://open.spotify.com/track/51bYMhfwtD2oMdOIHXgkk9"
-    },
-    {
-      "added_at": "2026-11-27 11:30:29",
-      "album": {
         "name": "Jhumki",
         "url": "https://open.spotify.com/album/6uqr7Jx77Vttq72IxpOO3B"
       },
@@ -1199,6 +1179,26 @@
       "duration_ms": 168191,
       "name": "Jhumki",
       "url": "https://open.spotify.com/track/02TtzIxJej92ghL8hFJt6h"
+    },
+    {
+      "added_at": "2026-11-27 11:30:29",
+      "album": {
+        "name": "Maahi Sun",
+        "url": "https://open.spotify.com/album/1HMs9GeSGw7b5X7QlPv4P0"
+      },
+      "artists": [
+        {
+          "name": "Mukku",
+          "url": "https://open.spotify.com/artist/6UONv04Z1hQqtQjskS0H0p"
+        },
+        {
+          "name": "Sumit Suryavanshi",
+          "url": "https://open.spotify.com/artist/5jjnd8Evj29U1muE6QtFwM"
+        }
+      ],
+      "duration_ms": 193235,
+      "name": "Maahi Sun",
+      "url": "https://open.spotify.com/track/51bYMhfwtD2oMdOIHXgkk9"
     },
     {
       "added_at": "2026-11-27 11:30:29",
@@ -1447,22 +1447,18 @@
     {
       "added_at": "2026-11-27 11:30:29",
       "album": {
-        "name": "NYC",
-        "url": "https://open.spotify.com/album/1BZkx0gE9tmfxsv4XTbg93"
+        "name": "Tu hi hai",
+        "url": "https://open.spotify.com/album/4BhDcGwNs1g3zfcqoOEbIZ"
       },
       "artists": [
         {
-          "name": "Mary Ann Alexander",
-          "url": "https://open.spotify.com/artist/5Nd0pl530GmwyCK1lRGQqd"
-        },
-        {
-          "name": "Hunna G",
-          "url": "https://open.spotify.com/artist/3K1jwN2afVgJiqwgoT38GP"
+          "name": "Twinkle Aggrwal",
+          "url": "https://open.spotify.com/artist/6IFzEP3X3Iunldjoh3PnLG"
         }
       ],
-      "duration_ms": 125714,
-      "name": "NYC",
-      "url": "https://open.spotify.com/track/6CXXFkeXci75sGBieR2LKA"
+      "duration_ms": 187959,
+      "name": "Tu hi hai",
+      "url": "https://open.spotify.com/track/36DwegUM4ExV8aNhB6jW5e"
     },
     {
       "added_at": "2026-11-27 11:30:29",
@@ -1487,18 +1483,22 @@
     {
       "added_at": "2026-11-27 11:30:29",
       "album": {
-        "name": "Tu hi hai",
-        "url": "https://open.spotify.com/album/4BhDcGwNs1g3zfcqoOEbIZ"
+        "name": "NYC",
+        "url": "https://open.spotify.com/album/1BZkx0gE9tmfxsv4XTbg93"
       },
       "artists": [
         {
-          "name": "Twinkle Aggrwal",
-          "url": "https://open.spotify.com/artist/6IFzEP3X3Iunldjoh3PnLG"
+          "name": "Mary Ann Alexander",
+          "url": "https://open.spotify.com/artist/5Nd0pl530GmwyCK1lRGQqd"
+        },
+        {
+          "name": "Hunna G",
+          "url": "https://open.spotify.com/artist/3K1jwN2afVgJiqwgoT38GP"
         }
       ],
-      "duration_ms": 187959,
-      "name": "Tu hi hai",
-      "url": "https://open.spotify.com/track/36DwegUM4ExV8aNhB6jW5e"
+      "duration_ms": 125714,
+      "name": "NYC",
+      "url": "https://open.spotify.com/track/6CXXFkeXci75sGBieR2LKA"
     }
   ],
   "unique_name": "RADAR India",

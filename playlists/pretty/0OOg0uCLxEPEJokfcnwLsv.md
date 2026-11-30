@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,502 likes - 76 songs - 4 hr 29 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,510 likes - 77 songs - 4 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,5 +84,6 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 74 | [Homicide Stage](https://open.spotify.com/track/1fOUzA0EUe2bc7tlARVPds) | [Morning in May](https://open.spotify.com/artist/3UULburonGvlXaqlMuUrak), [The Red Jumpsuit Apparatus](https://open.spotify.com/artist/1SImpQO0GbjRgvlwCcCtFo), [Judge & Jury](https://open.spotify.com/artist/2p1FiOhFr2sED9OxKVNRbB) | [Homicide Stage](https://open.spotify.com/album/1iiBvybQUCeeA9gIcwwgkG) | 2:44 |
 | 75 | [I See Scared](https://open.spotify.com/track/4mx6MPSWrSJT6QD9IqS0BJ) | [Carl Schonbeck](https://open.spotify.com/artist/64G455sXZCInt8gPhAe7mF) | [I See Scared](https://open.spotify.com/album/6QIiAKhYUUATIqKNQt0zV3) | 3:53 |
 | 76 | [I See Scared](https://open.spotify.com/track/4mx6MPSWrSJT6QD9IqS0BJ) | [Carl Schonbeck](https://open.spotify.com/artist/64G455sXZCInt8gPhAe7mF) | [I See Scared](https://open.spotify.com/album/6QIiAKhYUUATIqKNQt0zV3) | 3:53 |
+| 77 | [Wear You Thin](https://open.spotify.com/track/2oqhGBAFFXk9t5YHG1XIyU) | [Aidan Rixx](https://open.spotify.com/artist/2n86dLbP5XbIR3DAhbLrMj) | [Wear You Thin](https://open.spotify.com/album/6wVelqZsEjnsa27Jj1rxyF) | 5:13 |
 
-Snapshot ID: `AAAHby7PEihvWFA5M05azyIcCxG4bD2g`
+Snapshot ID: `AAAHcBttOQrrQ/n65vsQIKD86lSEKOnF`

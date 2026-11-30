@@ -1,6 +1,6 @@
 {
   "description": "Resonancias luminiscentes para llenar de paz tu alma.",
-  "num_followers": 88994,
+  "num_followers": 89000,
   "original_name": "Sanaci\u00f3n Profunda",
   "owner": {
     "name": "Spotify",
@@ -203,6 +203,22 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
+        "name": "Mossfjord",
+        "url": "https://open.spotify.com/album/17uT4BOGbuqwLoxk2sa7wK"
+      },
+      "artists": [
+        {
+          "name": "Willow Woodgrove",
+          "url": "https://open.spotify.com/artist/5r4df4m56U0QWtdYNJiVCP"
+        }
+      ],
+      "duration_ms": 166585,
+      "name": "Mossfjord",
+      "url": "https://open.spotify.com/track/7kHB8ysT1yvcReTuXDwUB9"
+    },
+    {
+      "added_at": "2026-09-14 14:26:28",
+      "album": {
         "name": "Bare",
         "url": "https://open.spotify.com/album/2AIXNyefzl7rb661tgI5YE"
       },
@@ -215,22 +231,6 @@
       "duration_ms": 168958,
       "name": "Bare",
       "url": "https://open.spotify.com/track/2PWkjTnM1UiuLMBiBdwimc"
-    },
-    {
-      "added_at": "2026-09-14 14:26:28",
-      "album": {
-        "name": "Distant Dreams",
-        "url": "https://open.spotify.com/album/2z1UhXqkbpP1owcqp3zj5A"
-      },
-      "artists": [
-        {
-          "name": "myndstream",
-          "url": "https://open.spotify.com/artist/4XeAwrDuVTNPa9WzLAerm3"
-        }
-      ],
-      "duration_ms": 159648,
-      "name": "Distant Dreams",
-      "url": "https://open.spotify.com/track/5QdtZJlec7TLKELoxNXlQA"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -251,18 +251,18 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
-        "name": "Mossfjord",
-        "url": "https://open.spotify.com/album/17uT4BOGbuqwLoxk2sa7wK"
+        "name": "Distant Dreams",
+        "url": "https://open.spotify.com/album/2z1UhXqkbpP1owcqp3zj5A"
       },
       "artists": [
         {
-          "name": "Willow Woodgrove",
-          "url": "https://open.spotify.com/artist/5r4df4m56U0QWtdYNJiVCP"
+          "name": "myndstream",
+          "url": "https://open.spotify.com/artist/4XeAwrDuVTNPa9WzLAerm3"
         }
       ],
-      "duration_ms": 166585,
-      "name": "Mossfjord",
-      "url": "https://open.spotify.com/track/7kHB8ysT1yvcReTuXDwUB9"
+      "duration_ms": 159648,
+      "name": "Distant Dreams",
+      "url": "https://open.spotify.com/track/5QdtZJlec7TLKELoxNXlQA"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -279,22 +279,6 @@
       "duration_ms": 136000,
       "name": "Evening Veil",
       "url": "https://open.spotify.com/track/1p3IsftHRTcoaTjzUf2mQ5"
-    },
-    {
-      "added_at": "2026-09-14 14:26:28",
-      "album": {
-        "name": "Chakra relaxation",
-        "url": "https://open.spotify.com/album/2Wig58KgxUMq8cKVZQc6O7"
-      },
-      "artists": [
-        {
-          "name": "Ljusnan",
-          "url": "https://open.spotify.com/artist/6kprss883ebiMmbGqz4ZMe"
-        }
-      ],
-      "duration_ms": 175384,
-      "name": "Chakra relaxation",
-      "url": "https://open.spotify.com/track/2l4AGmbSVDXuqnkCSG95Dt"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -331,6 +315,38 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
+        "name": "Chakra relaxation",
+        "url": "https://open.spotify.com/album/2Wig58KgxUMq8cKVZQc6O7"
+      },
+      "artists": [
+        {
+          "name": "Ljusnan",
+          "url": "https://open.spotify.com/artist/6kprss883ebiMmbGqz4ZMe"
+        }
+      ],
+      "duration_ms": 175384,
+      "name": "Chakra relaxation",
+      "url": "https://open.spotify.com/track/2l4AGmbSVDXuqnkCSG95Dt"
+    },
+    {
+      "added_at": "2026-09-14 14:26:28",
+      "album": {
+        "name": "Subtle Elation",
+        "url": "https://open.spotify.com/album/1ZidxawJhWVanlxmPSX14D"
+      },
+      "artists": [
+        {
+          "name": "Now & Anatma",
+          "url": "https://open.spotify.com/artist/6RJUE6sgw2xb5nVYXhKxE9"
+        }
+      ],
+      "duration_ms": 177142,
+      "name": "Subtle Elation",
+      "url": "https://open.spotify.com/track/1AZts1XYKBl2czdqzk8bgk"
+    },
+    {
+      "added_at": "2026-09-14 14:26:28",
+      "album": {
         "name": "Embodiment",
         "url": "https://open.spotify.com/album/6EFYYY9KyfL1mT2B4FLUH9"
       },
@@ -343,38 +359,6 @@
       "duration_ms": 160714,
       "name": "Embodiment",
       "url": "https://open.spotify.com/track/0T3CD9tENqVWOHAIkgC1eC"
-    },
-    {
-      "added_at": "2026-09-14 14:26:28",
-      "album": {
-        "name": "Constellation",
-        "url": "https://open.spotify.com/album/60lIvdWv7SKv6G5IOXgq5D"
-      },
-      "artists": [
-        {
-          "name": "Renoir Rose",
-          "url": "https://open.spotify.com/artist/5CAi5m67hzXUmCv1XtHjZZ"
-        }
-      ],
-      "duration_ms": 154000,
-      "name": "Constellation",
-      "url": "https://open.spotify.com/track/4rfarsda54eUg7P7dmM3VO"
-    },
-    {
-      "added_at": "2026-09-14 14:26:28",
-      "album": {
-        "name": "Seamlessly",
-        "url": "https://open.spotify.com/album/38SICvl80iRsObCJF1oh9O"
-      },
-      "artists": [
-        {
-          "name": "Hwardo Ineso",
-          "url": "https://open.spotify.com/artist/462RWWtGvZzX3dhgZmoXgg"
-        }
-      ],
-      "duration_ms": 146519,
-      "name": "Seamlessly",
-      "url": "https://open.spotify.com/track/3oBpAGvPb8sZsGEPO6Qa7o"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -395,18 +379,34 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
-        "name": "Subtle Elation",
-        "url": "https://open.spotify.com/album/1ZidxawJhWVanlxmPSX14D"
+        "name": "Seamlessly",
+        "url": "https://open.spotify.com/album/38SICvl80iRsObCJF1oh9O"
       },
       "artists": [
         {
-          "name": "Now & Anatma",
-          "url": "https://open.spotify.com/artist/6RJUE6sgw2xb5nVYXhKxE9"
+          "name": "Hwardo Ineso",
+          "url": "https://open.spotify.com/artist/462RWWtGvZzX3dhgZmoXgg"
         }
       ],
-      "duration_ms": 177142,
-      "name": "Subtle Elation",
-      "url": "https://open.spotify.com/track/1AZts1XYKBl2czdqzk8bgk"
+      "duration_ms": 146519,
+      "name": "Seamlessly",
+      "url": "https://open.spotify.com/track/3oBpAGvPb8sZsGEPO6Qa7o"
+    },
+    {
+      "added_at": "2026-09-14 14:26:28",
+      "album": {
+        "name": "Constellation",
+        "url": "https://open.spotify.com/album/60lIvdWv7SKv6G5IOXgq5D"
+      },
+      "artists": [
+        {
+          "name": "Renoir Rose",
+          "url": "https://open.spotify.com/artist/5CAi5m67hzXUmCv1XtHjZZ"
+        }
+      ],
+      "duration_ms": 154000,
+      "name": "Constellation",
+      "url": "https://open.spotify.com/track/4rfarsda54eUg7P7dmM3VO"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -491,22 +491,6 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
-        "name": "Silent slumber",
-        "url": "https://open.spotify.com/album/7HGWndf2VOWichCVXIhvnk"
-      },
-      "artists": [
-        {
-          "name": "Blossom Inn",
-          "url": "https://open.spotify.com/artist/1oOLgA7Gl8VzwsIadutGo8"
-        }
-      ],
-      "duration_ms": 147677,
-      "name": "Silent slumber",
-      "url": "https://open.spotify.com/track/4g9v29eabQuJBbbCT5CWYI"
-    },
-    {
-      "added_at": "2026-09-14 14:26:28",
-      "album": {
         "name": "Infinite Light",
         "url": "https://open.spotify.com/album/1VoZK1H2xdp1t2b69VkCi7"
       },
@@ -523,18 +507,18 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
-        "name": "Interlock",
-        "url": "https://open.spotify.com/album/1GJYzCweNm3yFunjrzt29m"
+        "name": "Silent slumber",
+        "url": "https://open.spotify.com/album/7HGWndf2VOWichCVXIhvnk"
       },
       "artists": [
         {
-          "name": "Quiet Point",
-          "url": "https://open.spotify.com/artist/4IjFhiHshrelBCY2ACVwhR"
+          "name": "Blossom Inn",
+          "url": "https://open.spotify.com/artist/1oOLgA7Gl8VzwsIadutGo8"
         }
       ],
-      "duration_ms": 156000,
-      "name": "Interlock",
-      "url": "https://open.spotify.com/track/14ipJBIU7Fmkx5XJlb7iuo"
+      "duration_ms": 147677,
+      "name": "Silent slumber",
+      "url": "https://open.spotify.com/track/4g9v29eabQuJBbbCT5CWYI"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -555,18 +539,18 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
-        "name": "Constellation",
-        "url": "https://open.spotify.com/album/7LQAlFRkuKMVvZAtPRrgS3"
+        "name": "Interlock",
+        "url": "https://open.spotify.com/album/1GJYzCweNm3yFunjrzt29m"
       },
       "artists": [
         {
-          "name": "Shuta Yasukochi",
-          "url": "https://open.spotify.com/artist/68GryM5mhDPrhRzMohl3Ui"
+          "name": "Quiet Point",
+          "url": "https://open.spotify.com/artist/4IjFhiHshrelBCY2ACVwhR"
         }
       ],
-      "duration_ms": 234250,
-      "name": "Constellation",
-      "url": "https://open.spotify.com/track/7mNsW1pk3uRfVag5Ma6iuV"
+      "duration_ms": 156000,
+      "name": "Interlock",
+      "url": "https://open.spotify.com/track/14ipJBIU7Fmkx5XJlb7iuo"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -583,6 +567,22 @@
       "duration_ms": 170176,
       "name": "Elevation",
       "url": "https://open.spotify.com/track/07KybtBPaFyyZY9c5TiLpy"
+    },
+    {
+      "added_at": "2026-09-14 14:26:28",
+      "album": {
+        "name": "Constellation",
+        "url": "https://open.spotify.com/album/7LQAlFRkuKMVvZAtPRrgS3"
+      },
+      "artists": [
+        {
+          "name": "Shuta Yasukochi",
+          "url": "https://open.spotify.com/artist/68GryM5mhDPrhRzMohl3Ui"
+        }
+      ],
+      "duration_ms": 234250,
+      "name": "Constellation",
+      "url": "https://open.spotify.com/track/7mNsW1pk3uRfVag5Ma6iuV"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -667,22 +667,6 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
-        "name": "Unwind",
-        "url": "https://open.spotify.com/album/6cpSrWzOJ4os7xncWtp3oj"
-      },
-      "artists": [
-        {
-          "name": "Solros",
-          "url": "https://open.spotify.com/artist/1nYR0YG5gsvYQFqiFW76RA"
-        }
-      ],
-      "duration_ms": 126276,
-      "name": "Unwind",
-      "url": "https://open.spotify.com/track/5gLITXErIKVyey5JNinATB"
-    },
-    {
-      "added_at": "2026-09-14 14:26:28",
-      "album": {
         "name": "Simple wonders",
         "url": "https://open.spotify.com/album/7FMMeVOfu8AVtyjvzB3vC2"
       },
@@ -695,6 +679,22 @@
       "duration_ms": 186221,
       "name": "Simple wonders",
       "url": "https://open.spotify.com/track/3vBKVMeeWosEmAqqx0FWxd"
+    },
+    {
+      "added_at": "2026-09-14 14:26:28",
+      "album": {
+        "name": "Unwind",
+        "url": "https://open.spotify.com/album/6cpSrWzOJ4os7xncWtp3oj"
+      },
+      "artists": [
+        {
+          "name": "Solros",
+          "url": "https://open.spotify.com/artist/1nYR0YG5gsvYQFqiFW76RA"
+        }
+      ],
+      "duration_ms": 126276,
+      "name": "Unwind",
+      "url": "https://open.spotify.com/track/5gLITXErIKVyey5JNinATB"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -907,22 +907,6 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
-        "name": "Floating Through",
-        "url": "https://open.spotify.com/album/6wYl5KCYKtR2VNfqfIHW6Y"
-      },
-      "artists": [
-        {
-          "name": "Xoi Xoi",
-          "url": "https://open.spotify.com/artist/2sn3KUN2HhvxV2SLWMWxKl"
-        }
-      ],
-      "duration_ms": 127619,
-      "name": "Floating Through",
-      "url": "https://open.spotify.com/track/0BEuZ8qOhCaaB032iFLlAl"
-    },
-    {
-      "added_at": "2026-09-14 14:26:28",
-      "album": {
         "name": "Aube",
         "url": "https://open.spotify.com/album/0vRjV5no9GIdfHUKnMaNyy"
       },
@@ -935,6 +919,22 @@
       "duration_ms": 180000,
       "name": "Aube",
       "url": "https://open.spotify.com/track/0JJo7BXhf7g11EwOk6OSK7"
+    },
+    {
+      "added_at": "2026-09-14 14:26:28",
+      "album": {
+        "name": "Floating Through",
+        "url": "https://open.spotify.com/album/6wYl5KCYKtR2VNfqfIHW6Y"
+      },
+      "artists": [
+        {
+          "name": "Xoi Xoi",
+          "url": "https://open.spotify.com/artist/2sn3KUN2HhvxV2SLWMWxKl"
+        }
+      ],
+      "duration_ms": 127619,
+      "name": "Floating Through",
+      "url": "https://open.spotify.com/track/0BEuZ8qOhCaaB032iFLlAl"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -1083,6 +1083,22 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
+        "name": "Earth Chant",
+        "url": "https://open.spotify.com/album/6btQx5ijYLC9eEy5lyvORV"
+      },
+      "artists": [
+        {
+          "name": "Dave Orvian",
+          "url": "https://open.spotify.com/artist/3TGqcTNmaItoQVA20w2Rj5"
+        }
+      ],
+      "duration_ms": 129637,
+      "name": "Earth Chant",
+      "url": "https://open.spotify.com/track/1A87ykk04sq2aAJSLQ6I2U"
+    },
+    {
+      "added_at": "2026-09-14 14:26:28",
+      "album": {
         "name": "Mist Over Mountains",
         "url": "https://open.spotify.com/album/6q4ETkytWnXwoVMLTF4bdG"
       },
@@ -1127,22 +1143,6 @@
       "duration_ms": 163028,
       "name": "Livity",
       "url": "https://open.spotify.com/track/6K1Y957kZJmLYRvSBjmeuW"
-    },
-    {
-      "added_at": "2026-09-14 14:26:28",
-      "album": {
-        "name": "Earth Chant",
-        "url": "https://open.spotify.com/album/6btQx5ijYLC9eEy5lyvORV"
-      },
-      "artists": [
-        {
-          "name": "Dave Orvian",
-          "url": "https://open.spotify.com/artist/3TGqcTNmaItoQVA20w2Rj5"
-        }
-      ],
-      "duration_ms": 129637,
-      "name": "Earth Chant",
-      "url": "https://open.spotify.com/track/1A87ykk04sq2aAJSLQ6I2U"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -1211,6 +1211,22 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
+        "name": "Indigo Evening",
+        "url": "https://open.spotify.com/album/3WNzH65tlcPGZsrDK9XyZ5"
+      },
+      "artists": [
+        {
+          "name": "Avvaken",
+          "url": "https://open.spotify.com/artist/3V4slVRtEqnIeps8KRgnRG"
+        }
+      ],
+      "duration_ms": 184000,
+      "name": "Indigo Evening",
+      "url": "https://open.spotify.com/track/6gBPXoHpg9B8fxMJfg4K2S"
+    },
+    {
+      "added_at": "2026-09-14 14:26:28",
+      "album": {
         "name": "Evening Waves",
         "url": "https://open.spotify.com/album/2NqrAVFASSLXpLTuftQOBq"
       },
@@ -1239,22 +1255,6 @@
       "duration_ms": 140649,
       "name": "Spiritual Oasis",
       "url": "https://open.spotify.com/track/1RyDmEXJBK9YPWPABmMc3A"
-    },
-    {
-      "added_at": "2026-09-14 14:26:28",
-      "album": {
-        "name": "Indigo Evening",
-        "url": "https://open.spotify.com/album/3WNzH65tlcPGZsrDK9XyZ5"
-      },
-      "artists": [
-        {
-          "name": "Avvaken",
-          "url": "https://open.spotify.com/artist/3V4slVRtEqnIeps8KRgnRG"
-        }
-      ],
-      "duration_ms": 184000,
-      "name": "Indigo Evening",
-      "url": "https://open.spotify.com/track/6gBPXoHpg9B8fxMJfg4K2S"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -1467,22 +1467,6 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
-        "name": "A Special Place",
-        "url": "https://open.spotify.com/album/6xwjMXjy1IXjvD27ISAStB"
-      },
-      "artists": [
-        {
-          "name": "Celestial Aura",
-          "url": "https://open.spotify.com/artist/7LsUHcMzywHjrdzx759ZcV"
-        }
-      ],
-      "duration_ms": 146625,
-      "name": "A Special Place",
-      "url": "https://open.spotify.com/track/4EfWUdmaf5KMHHuXVchEU9"
-    },
-    {
-      "added_at": "2026-09-14 14:26:28",
-      "album": {
         "name": "Divination",
         "url": "https://open.spotify.com/album/2bJxa5X6vNtE3AZpRJDuEd"
       },
@@ -1511,6 +1495,22 @@
       "duration_ms": 148500,
       "name": "Interconnectedness",
       "url": "https://open.spotify.com/track/5d7M78Bl9ni80Ig44x38w5"
+    },
+    {
+      "added_at": "2026-09-14 14:26:28",
+      "album": {
+        "name": "A Special Place",
+        "url": "https://open.spotify.com/album/6xwjMXjy1IXjvD27ISAStB"
+      },
+      "artists": [
+        {
+          "name": "Celestial Aura",
+          "url": "https://open.spotify.com/artist/7LsUHcMzywHjrdzx759ZcV"
+        }
+      ],
+      "duration_ms": 146625,
+      "name": "A Special Place",
+      "url": "https://open.spotify.com/track/4EfWUdmaf5KMHHuXVchEU9"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -1547,22 +1547,6 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
-        "name": "Airy",
-        "url": "https://open.spotify.com/album/7oOm16JDjnyES3PD4tiEUa"
-      },
-      "artists": [
-        {
-          "name": "Marc Westfield",
-          "url": "https://open.spotify.com/artist/5GbWQkreLZ1Q0anHtK93UJ"
-        }
-      ],
-      "duration_ms": 169000,
-      "name": "Airy",
-      "url": "https://open.spotify.com/track/7kpBv3fPwlJ5OtslNj4vgV"
-    },
-    {
-      "added_at": "2026-09-14 14:26:28",
-      "album": {
         "name": "Mind Balance",
         "url": "https://open.spotify.com/album/3qZiW4HnOyk7hKLOSRaWdj"
       },
@@ -1575,6 +1559,22 @@
       "duration_ms": 178723,
       "name": "Mind Balance",
       "url": "https://open.spotify.com/track/58GOOCrLHfoFByHo69g43w"
+    },
+    {
+      "added_at": "2026-09-14 14:26:28",
+      "album": {
+        "name": "Airy",
+        "url": "https://open.spotify.com/album/7oOm16JDjnyES3PD4tiEUa"
+      },
+      "artists": [
+        {
+          "name": "Marc Westfield",
+          "url": "https://open.spotify.com/artist/5GbWQkreLZ1Q0anHtK93UJ"
+        }
+      ],
+      "duration_ms": 169000,
+      "name": "Airy",
+      "url": "https://open.spotify.com/track/7kpBv3fPwlJ5OtslNj4vgV"
     },
     {
       "added_at": "2026-09-14 14:26:28",
@@ -1803,22 +1803,6 @@
     {
       "added_at": "2026-09-14 14:26:28",
       "album": {
-        "name": "Sleeping Moons",
-        "url": "https://open.spotify.com/album/35fjYF6bpmPk6cuFkTzQiv"
-      },
-      "artists": [
-        {
-          "name": "Atmospheric Lights",
-          "url": "https://open.spotify.com/artist/65IYpN2ZX0vQzO3JRCpNHX"
-        }
-      ],
-      "duration_ms": 191484,
-      "name": "Sleeping Moons",
-      "url": "https://open.spotify.com/track/4xS39N1i2nOU0n57Tw5bcz"
-    },
-    {
-      "added_at": "2026-09-14 14:26:28",
-      "album": {
         "name": "Wu Wei",
         "url": "https://open.spotify.com/album/1YhweHJQeMMAza8FLEtZLW"
       },
@@ -1831,6 +1815,22 @@
       "duration_ms": 169382,
       "name": "Wu Wei",
       "url": "https://open.spotify.com/track/6EOpjNGn34eXLJASVcUksY"
+    },
+    {
+      "added_at": "2026-09-14 14:26:28",
+      "album": {
+        "name": "Sleeping Moons",
+        "url": "https://open.spotify.com/album/35fjYF6bpmPk6cuFkTzQiv"
+      },
+      "artists": [
+        {
+          "name": "Atmospheric Lights",
+          "url": "https://open.spotify.com/artist/65IYpN2ZX0vQzO3JRCpNHX"
+        }
+      ],
+      "duration_ms": 191484,
+      "name": "Sleeping Moons",
+      "url": "https://open.spotify.com/track/4xS39N1i2nOU0n57Tw5bcz"
     },
     {
       "added_at": "2026-09-14 14:26:28",

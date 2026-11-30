@@ -1,12 +1,12 @@
 {
   "description": "This is Aphex Twin. The essential tracks, all in one playlist.",
-  "num_followers": 85474,
+  "num_followers": 85479,
   "original_name": "This Is Aphex Twin",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awjIAAAAAADQr6j8ugck5vw6T7zia95H",
+  "snapshot_id": "awoZgAAAAAAp1xmCDc1vjDVybbSmfvSx",
   "tracks": [
     {
       "added_at": null,
@@ -516,9 +516,9 @@
           "url": "https://open.spotify.com/artist/6kBDZFXuLrZgHnvmPu9NsG"
         }
       ],
-      "duration_ms": 132160,
-      "name": "Strotha Tynhe",
-      "url": "https://open.spotify.com/track/5CXdhD8p5mlEAQ9UjlIQsY"
+      "duration_ms": 136677,
+      "name": "avril 14th doubletempo,half speed",
+      "url": "https://open.spotify.com/track/7tN2eRw0nTc6CljBAj9yZZ"
     },
     {
       "added_at": null,
@@ -580,9 +580,9 @@
           "url": "https://open.spotify.com/artist/6kBDZFXuLrZgHnvmPu9NsG"
         }
       ],
-      "duration_ms": 136677,
-      "name": "avril 14th doubletempo,half speed",
-      "url": "https://open.spotify.com/track/7tN2eRw0nTc6CljBAj9yZZ"
+      "duration_ms": 132160,
+      "name": "Strotha Tynhe",
+      "url": "https://open.spotify.com/track/5CXdhD8p5mlEAQ9UjlIQsY"
     },
     {
       "added_at": null,
@@ -795,8 +795,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Syro",
-        "url": "https://open.spotify.com/album/4mwrMLVKo940qLFXEIef4w"
+        "name": "Richard D. James Album",
+        "url": "https://open.spotify.com/album/77Lae5VorRCNpgZFMW8yRO"
       },
       "artists": [
         {
@@ -804,9 +804,9 @@
           "url": "https://open.spotify.com/artist/6kBDZFXuLrZgHnvmPu9NsG"
         }
       ],
-      "duration_ms": 631240,
-      "name": "XMAS_EVET10 [120][thanaton3 mix]",
-      "url": "https://open.spotify.com/track/3QwQ9oyEWD1Ufx7WfiJ4bn"
+      "duration_ms": 184906,
+      "name": "Yellow Calx",
+      "url": "https://open.spotify.com/track/4nouVnQrrO8Q1yje5Gz8Tq"
     }
   ],
   "unique_name": "This Is Aphex Twin",

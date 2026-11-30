@@ -1,6 +1,6 @@
 {
   "description": "Lo mejor de los '70. Foto: Ismael Rivera",
-  "num_followers": 251674,
+  "num_followers": 251748,
   "original_name": "Salsa: Los '70",
   "owner": {
     "name": "Spotify",
@@ -127,6 +127,22 @@
     {
       "added_at": "2024-09-24 20:30:16",
       "album": {
+        "name": "A Man And His Music",
+        "url": "https://open.spotify.com/album/5ooBxlDpe7vgUqHlVekC89"
+      },
+      "artists": [
+        {
+          "name": "Cheo Feliciano",
+          "url": "https://open.spotify.com/artist/1Ypa8o8muvDcgOt1YYtcOC"
+        }
+      ],
+      "duration_ms": 230573,
+      "name": "El Raton",
+      "url": "https://open.spotify.com/track/6Zsm8QFqZ4jQhrVnTkzTqA"
+    },
+    {
+      "added_at": "2024-09-24 20:30:16",
+      "album": {
         "name": "Vamonos Pal' Monte",
         "url": "https://open.spotify.com/album/5H4Hl0KVngkCy1h6Z7jrYM"
       },
@@ -163,22 +179,6 @@
     {
       "added_at": "2024-09-24 20:30:16",
       "album": {
-        "name": "De Ti Depende",
-        "url": "https://open.spotify.com/album/79ww1pmfO8Y9fvZeSlSHFy"
-      },
-      "artists": [
-        {
-          "name": "H\u00e9ctor Lavoe",
-          "url": "https://open.spotify.com/artist/7opp16lU7VM3l2WBdGMYHP"
-        }
-      ],
-      "duration_ms": 407373,
-      "name": "Periodico De Ayer",
-      "url": "https://open.spotify.com/track/3Hv1DCU3Z0mPJa7UjqD0IG"
-    },
-    {
-      "added_at": "2024-09-24 20:30:16",
-      "album": {
         "name": "Aqui Esta el Reencuentro",
         "url": "https://open.spotify.com/album/2Vpk4g41LQN5eD4A7G48ld"
       },
@@ -195,6 +195,22 @@
       "duration_ms": 290456,
       "name": "Vagabundo",
       "url": "https://open.spotify.com/track/3drdfMEzD3EoLCdvAB4bhr"
+    },
+    {
+      "added_at": "2024-09-24 20:30:16",
+      "album": {
+        "name": "De Ti Depende",
+        "url": "https://open.spotify.com/album/79ww1pmfO8Y9fvZeSlSHFy"
+      },
+      "artists": [
+        {
+          "name": "H\u00e9ctor Lavoe",
+          "url": "https://open.spotify.com/artist/7opp16lU7VM3l2WBdGMYHP"
+        }
+      ],
+      "duration_ms": 407373,
+      "name": "Periodico De Ayer",
+      "url": "https://open.spotify.com/track/3Hv1DCU3Z0mPJa7UjqD0IG"
     },
     {
       "added_at": "2024-09-24 20:30:16",
@@ -235,18 +251,54 @@
     {
       "added_at": "2024-09-24 20:30:16",
       "album": {
-        "name": "A Man And His Music",
-        "url": "https://open.spotify.com/album/5ooBxlDpe7vgUqHlVekC89"
+        "name": "Loco Por Ti",
+        "url": "https://open.spotify.com/album/4xDo2losNBAidTX68sPdeM"
       },
       "artists": [
         {
-          "name": "Cheo Feliciano",
-          "url": "https://open.spotify.com/artist/1Ypa8o8muvDcgOt1YYtcOC"
+          "name": "Lebr\u00f3n Brothers",
+          "url": "https://open.spotify.com/artist/3MeSOWo9ZSTe5Esf66uXam"
         }
       ],
-      "duration_ms": 230573,
-      "name": "El Raton",
-      "url": "https://open.spotify.com/track/6Zsm8QFqZ4jQhrVnTkzTqA"
+      "duration_ms": 295392,
+      "name": "Que Pena",
+      "url": "https://open.spotify.com/track/7H6TbcATjUfP6gkJ7vxfp5"
+    },
+    {
+      "added_at": "2024-09-24 20:30:16",
+      "album": {
+        "name": "Oportunidad",
+        "url": "https://open.spotify.com/album/2HeEHgCPC1b1mPUBfv37rK"
+      },
+      "artists": [
+        {
+          "name": "Larry Harlow",
+          "url": "https://open.spotify.com/artist/2PGJmP6AvSCQ7pKBOjrg8J"
+        },
+        {
+          "name": "Ismael Miranda",
+          "url": "https://open.spotify.com/artist/5S3BxZrK4hYN3fwsw8oumq"
+        }
+      ],
+      "duration_ms": 331817,
+      "name": "Senor Sereno",
+      "url": "https://open.spotify.com/track/4DP2GpPC1F8tFyGRMY4fbA"
+    },
+    {
+      "added_at": "2024-09-24 20:30:16",
+      "album": {
+        "name": "Que Gente Averigua",
+        "url": "https://open.spotify.com/album/7mpXUilEGA93vFJDrpQEaK"
+      },
+      "artists": [
+        {
+          "name": "Mon Rivera",
+          "url": "https://open.spotify.com/artist/0XnUt52wINQV3RGEWCeDFx"
+        }
+      ],
+      "duration_ms": 177680,
+      "name": "Lluvia Con Nieve",
+      "url": "https://open.spotify.com/track/1bTfh8IF7GIOuxtQcfXMF4"
     },
     {
       "added_at": "2024-09-24 20:30:16",
@@ -379,58 +431,6 @@
     {
       "added_at": "2024-09-24 20:30:16",
       "album": {
-        "name": "Loco Por Ti",
-        "url": "https://open.spotify.com/album/4xDo2losNBAidTX68sPdeM"
-      },
-      "artists": [
-        {
-          "name": "Lebr\u00f3n Brothers",
-          "url": "https://open.spotify.com/artist/3MeSOWo9ZSTe5Esf66uXam"
-        }
-      ],
-      "duration_ms": 295392,
-      "name": "Que Pena",
-      "url": "https://open.spotify.com/track/7H6TbcATjUfP6gkJ7vxfp5"
-    },
-    {
-      "added_at": "2024-09-24 20:30:16",
-      "album": {
-        "name": "Comedia",
-        "url": "https://open.spotify.com/album/3TZvhtRWCC83hHykgTmu6G"
-      },
-      "artists": [
-        {
-          "name": "H\u00e9ctor Lavoe",
-          "url": "https://open.spotify.com/artist/7opp16lU7VM3l2WBdGMYHP"
-        }
-      ],
-      "duration_ms": 211106,
-      "name": "Comedia",
-      "url": "https://open.spotify.com/track/2HEtouKKbiZSOnZJmYj1h0"
-    },
-    {
-      "added_at": "2024-09-24 20:30:16",
-      "album": {
-        "name": "Oportunidad",
-        "url": "https://open.spotify.com/album/2HeEHgCPC1b1mPUBfv37rK"
-      },
-      "artists": [
-        {
-          "name": "Larry Harlow",
-          "url": "https://open.spotify.com/artist/2PGJmP6AvSCQ7pKBOjrg8J"
-        },
-        {
-          "name": "Ismael Miranda",
-          "url": "https://open.spotify.com/artist/5S3BxZrK4hYN3fwsw8oumq"
-        }
-      ],
-      "duration_ms": 331817,
-      "name": "Senor Sereno",
-      "url": "https://open.spotify.com/track/4DP2GpPC1F8tFyGRMY4fbA"
-    },
-    {
-      "added_at": "2024-09-24 20:30:16",
-      "album": {
         "name": "Cosa Nuestra",
         "url": "https://open.spotify.com/album/7h9smttvUvPPLLQeRWOPbI"
       },
@@ -447,6 +447,22 @@
       "duration_ms": 212733,
       "name": "Che Che Cole",
       "url": "https://open.spotify.com/track/0FriNBfZnUzIAXRkYH1SHH"
+    },
+    {
+      "added_at": "2024-09-24 20:30:16",
+      "album": {
+        "name": "Comedia",
+        "url": "https://open.spotify.com/album/3TZvhtRWCC83hHykgTmu6G"
+      },
+      "artists": [
+        {
+          "name": "H\u00e9ctor Lavoe",
+          "url": "https://open.spotify.com/artist/7opp16lU7VM3l2WBdGMYHP"
+        }
+      ],
+      "duration_ms": 211106,
+      "name": "Comedia",
+      "url": "https://open.spotify.com/track/2HEtouKKbiZSOnZJmYj1h0"
     },
     {
       "added_at": "2024-09-24 20:30:16",
@@ -483,38 +499,18 @@
     {
       "added_at": "2024-09-24 20:30:16",
       "album": {
-        "name": "Anthology",
-        "url": "https://open.spotify.com/album/4886ILGnNYIFzsgxC6JFLJ"
+        "name": "El Sonero Mayor",
+        "url": "https://open.spotify.com/album/2lV3Tmgb4lIv6CbVJKJmjZ"
       },
       "artists": [
         {
-          "name": "H\u00e9ctor Lavoe",
-          "url": "https://open.spotify.com/artist/7opp16lU7VM3l2WBdGMYHP"
-        },
-        {
-          "name": "Willie Col\u00f3n",
-          "url": "https://open.spotify.com/artist/7x5Slu7yTE5icZjNsc3OzW"
+          "name": "Ismael Rivera",
+          "url": "https://open.spotify.com/artist/788HzQOFhN3mcDo0InBqbJ"
         }
       ],
-      "duration_ms": 370640,
-      "name": "Triste Y Vac\u00eda",
-      "url": "https://open.spotify.com/track/53GPxPUQjOBFIU4SEbQ1ze"
-    },
-    {
-      "added_at": "2024-09-24 20:30:16",
-      "album": {
-        "name": "Que Gente Averigua",
-        "url": "https://open.spotify.com/album/7mpXUilEGA93vFJDrpQEaK"
-      },
-      "artists": [
-        {
-          "name": "Mon Rivera",
-          "url": "https://open.spotify.com/artist/0XnUt52wINQV3RGEWCeDFx"
-        }
-      ],
-      "duration_ms": 177680,
-      "name": "Lluvia Con Nieve",
-      "url": "https://open.spotify.com/track/1bTfh8IF7GIOuxtQcfXMF4"
+      "duration_ms": 183626,
+      "name": "El Negro Bembon",
+      "url": "https://open.spotify.com/track/1xVSHCVq7yfjl3txyq9dsw"
     },
     {
       "added_at": "2024-09-24 20:30:16",
@@ -539,18 +535,22 @@
     {
       "added_at": "2024-09-24 20:30:16",
       "album": {
-        "name": "El Sonero Mayor",
-        "url": "https://open.spotify.com/album/2lV3Tmgb4lIv6CbVJKJmjZ"
+        "name": "Anthology",
+        "url": "https://open.spotify.com/album/4886ILGnNYIFzsgxC6JFLJ"
       },
       "artists": [
         {
-          "name": "Ismael Rivera",
-          "url": "https://open.spotify.com/artist/788HzQOFhN3mcDo0InBqbJ"
+          "name": "H\u00e9ctor Lavoe",
+          "url": "https://open.spotify.com/artist/7opp16lU7VM3l2WBdGMYHP"
+        },
+        {
+          "name": "Willie Col\u00f3n",
+          "url": "https://open.spotify.com/artist/7x5Slu7yTE5icZjNsc3OzW"
         }
       ],
-      "duration_ms": 183626,
-      "name": "El Negro Bembon",
-      "url": "https://open.spotify.com/track/1xVSHCVq7yfjl3txyq9dsw"
+      "duration_ms": 370640,
+      "name": "Triste Y Vac\u00eda",
+      "url": "https://open.spotify.com/track/53GPxPUQjOBFIU4SEbQ1ze"
     },
     {
       "added_at": "2024-09-24 20:30:16",
@@ -567,22 +567,6 @@
       "duration_ms": 307146,
       "name": "Richie's Jala Jala",
       "url": "https://open.spotify.com/track/4Mk7napJbsKzRAs38jy0oK"
-    },
-    {
-      "added_at": "2024-09-24 20:30:16",
-      "album": {
-        "name": "Comedia",
-        "url": "https://open.spotify.com/album/3TZvhtRWCC83hHykgTmu6G"
-      },
-      "artists": [
-        {
-          "name": "H\u00e9ctor Lavoe",
-          "url": "https://open.spotify.com/artist/7opp16lU7VM3l2WBdGMYHP"
-        }
-      ],
-      "duration_ms": 626826,
-      "name": "El Cantante",
-      "url": "https://open.spotify.com/track/1uRXl9FJPkommfTTqXkhRo"
     },
     {
       "added_at": "2024-09-24 20:30:16",
@@ -643,6 +627,22 @@
     {
       "added_at": "2024-09-24 20:30:16",
       "album": {
+        "name": "Comedia",
+        "url": "https://open.spotify.com/album/3TZvhtRWCC83hHykgTmu6G"
+      },
+      "artists": [
+        {
+          "name": "H\u00e9ctor Lavoe",
+          "url": "https://open.spotify.com/artist/7opp16lU7VM3l2WBdGMYHP"
+        }
+      ],
+      "duration_ms": 626826,
+      "name": "El Cantante",
+      "url": "https://open.spotify.com/track/1uRXl9FJPkommfTTqXkhRo"
+    },
+    {
+      "added_at": "2024-09-24 20:30:16",
+      "album": {
         "name": "With A Little Help From My Friend",
         "url": "https://open.spotify.com/album/0XmKZ22TgWZ2c1X7dxWPAw"
       },
@@ -655,22 +655,6 @@
       "duration_ms": 282213,
       "name": "Salome",
       "url": "https://open.spotify.com/track/2DHrS1przbyBmf6Pf22v8R"
-    },
-    {
-      "added_at": "2024-09-24 20:30:16",
-      "album": {
-        "name": "La Voz",
-        "url": "https://open.spotify.com/album/2Y2Kj57DPjmxAVgDRhLxrx"
-      },
-      "artists": [
-        {
-          "name": "H\u00e9ctor Lavoe",
-          "url": "https://open.spotify.com/artist/7opp16lU7VM3l2WBdGMYHP"
-        }
-      ],
-      "duration_ms": 328880,
-      "name": "Mi Gente",
-      "url": "https://open.spotify.com/track/5K9yjxT0XGQbmD5GzjmqYz"
     },
     {
       "added_at": "2024-09-24 20:30:16",
@@ -727,6 +711,22 @@
     {
       "added_at": "2024-09-24 20:30:16",
       "album": {
+        "name": "La Voz",
+        "url": "https://open.spotify.com/album/2Y2Kj57DPjmxAVgDRhLxrx"
+      },
+      "artists": [
+        {
+          "name": "H\u00e9ctor Lavoe",
+          "url": "https://open.spotify.com/artist/7opp16lU7VM3l2WBdGMYHP"
+        }
+      ],
+      "duration_ms": 328880,
+      "name": "Mi Gente",
+      "url": "https://open.spotify.com/track/5K9yjxT0XGQbmD5GzjmqYz"
+    },
+    {
+      "added_at": "2024-09-24 20:30:16",
+      "album": {
         "name": "Cuba",
         "url": "https://open.spotify.com/album/7C4Ju0QXdGSv9zquXxCktP"
       },
@@ -739,22 +739,6 @@
       "duration_ms": 161471,
       "name": "Yerberito Moderno",
       "url": "https://open.spotify.com/track/3IguFq76qBArN1TUBmA8dV"
-    },
-    {
-      "added_at": "2024-09-24 20:30:16",
-      "album": {
-        "name": "Hector Lavoe El Cantante -The Originals",
-        "url": "https://open.spotify.com/album/6RPoqtPA2JdEXv7vAeFtj4"
-      },
-      "artists": [
-        {
-          "name": "H\u00e9ctor Lavoe",
-          "url": "https://open.spotify.com/artist/7opp16lU7VM3l2WBdGMYHP"
-        }
-      ],
-      "duration_ms": 369373,
-      "name": "Aguanile",
-      "url": "https://open.spotify.com/track/3EVhVW2ixQuzt92qmFWGD6"
     },
     {
       "added_at": "2024-09-24 20:30:16",
@@ -807,6 +791,22 @@
       "duration_ms": 159133,
       "name": "El Watusi",
       "url": "https://open.spotify.com/track/3eBkq0Q62N2CXuJzoC0ZyE"
+    },
+    {
+      "added_at": "2024-09-24 20:30:16",
+      "album": {
+        "name": "Hector Lavoe El Cantante -The Originals",
+        "url": "https://open.spotify.com/album/6RPoqtPA2JdEXv7vAeFtj4"
+      },
+      "artists": [
+        {
+          "name": "H\u00e9ctor Lavoe",
+          "url": "https://open.spotify.com/artist/7opp16lU7VM3l2WBdGMYHP"
+        }
+      ],
+      "duration_ms": 369373,
+      "name": "Aguanile",
+      "url": "https://open.spotify.com/track/3EVhVW2ixQuzt92qmFWGD6"
     },
     {
       "added_at": "2024-09-24 20:30:16",

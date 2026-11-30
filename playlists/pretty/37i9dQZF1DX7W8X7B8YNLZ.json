@@ -1,6 +1,6 @@
 {
   "description": "Les plus grands tubes fran\u00e7ais des ann\u00e9es 70. Photo : Dalida",
-  "num_followers": 628907,
+  "num_followers": 628898,
   "original_name": "Tubes Fran\u00e7ais 70",
   "owner": {
     "name": "Spotify",
@@ -551,6 +551,22 @@
     {
       "added_at": "2025-12-28 17:29:00",
       "album": {
+        "name": "Le mal aim\u00e9 / Le t\u00e9l\u00e9phone pleure",
+        "url": "https://open.spotify.com/album/2nNfGK1Gcwie6YAiwZ1chD"
+      },
+      "artists": [
+        {
+          "name": "Claude Fran\u00e7ois",
+          "url": "https://open.spotify.com/artist/0P2p1bqVyP2EgqubwjTBUJ"
+        }
+      ],
+      "duration_ms": 159253,
+      "name": "Le mal aim\u00e9",
+      "url": "https://open.spotify.com/track/36JTsxq9ywTGHpBjg3Wf4J"
+    },
+    {
+      "added_at": "2025-12-28 17:29:00",
+      "album": {
         "name": "Best Of 2003",
         "url": "https://open.spotify.com/album/6uoHpvJlZvaREOR1Z3Lu8i"
       },
@@ -579,22 +595,6 @@
       "duration_ms": 211213,
       "name": "All\u00f4 maman bobo",
       "url": "https://open.spotify.com/track/6feRXBskplLVuNov74Rep3"
-    },
-    {
-      "added_at": "2025-12-28 17:29:00",
-      "album": {
-        "name": "Le mal aim\u00e9 / Le t\u00e9l\u00e9phone pleure",
-        "url": "https://open.spotify.com/album/2nNfGK1Gcwie6YAiwZ1chD"
-      },
-      "artists": [
-        {
-          "name": "Claude Fran\u00e7ois",
-          "url": "https://open.spotify.com/artist/0P2p1bqVyP2EgqubwjTBUJ"
-        }
-      ],
-      "duration_ms": 159253,
-      "name": "Le mal aim\u00e9",
-      "url": "https://open.spotify.com/track/36JTsxq9ywTGHpBjg3Wf4J"
     },
     {
       "added_at": "2025-12-28 17:29:00",
@@ -631,6 +631,26 @@
     {
       "added_at": "2025-12-28 17:29:00",
       "album": {
+        "name": "Le mal aim\u00e9 / Le t\u00e9l\u00e9phone pleure",
+        "url": "https://open.spotify.com/album/2nNfGK1Gcwie6YAiwZ1chD"
+      },
+      "artists": [
+        {
+          "name": "Claude Fran\u00e7ois",
+          "url": "https://open.spotify.com/artist/0P2p1bqVyP2EgqubwjTBUJ"
+        },
+        {
+          "name": "Fr\u00e9d\u00e9rique",
+          "url": "https://open.spotify.com/artist/38dqh4zX6r6OBMW0cjtjSI"
+        }
+      ],
+      "duration_ms": 245493,
+      "name": "Le t\u00e9l\u00e9phone pleure",
+      "url": "https://open.spotify.com/track/4cAeq0pjjvWxFfy7NL3XSD"
+    },
+    {
+      "added_at": "2025-12-28 17:29:00",
+      "album": {
         "name": "Les 50 Plus Belles Chansons De Barbara",
         "url": "https://open.spotify.com/album/23ZuuZarpj66WtoFqbmN12"
       },
@@ -659,26 +679,6 @@
       "duration_ms": 182973,
       "name": "J'ai dix ans",
       "url": "https://open.spotify.com/track/3pWBtajUyESxMhyxWD78zR"
-    },
-    {
-      "added_at": "2025-12-28 17:29:00",
-      "album": {
-        "name": "Le mal aim\u00e9 / Le t\u00e9l\u00e9phone pleure",
-        "url": "https://open.spotify.com/album/2nNfGK1Gcwie6YAiwZ1chD"
-      },
-      "artists": [
-        {
-          "name": "Claude Fran\u00e7ois",
-          "url": "https://open.spotify.com/artist/0P2p1bqVyP2EgqubwjTBUJ"
-        },
-        {
-          "name": "Fr\u00e9d\u00e9rique",
-          "url": "https://open.spotify.com/artist/38dqh4zX6r6OBMW0cjtjSI"
-        }
-      ],
-      "duration_ms": 245493,
-      "name": "Le t\u00e9l\u00e9phone pleure",
-      "url": "https://open.spotify.com/track/4cAeq0pjjvWxFfy7NL3XSD"
     },
     {
       "added_at": "2025-12-28 17:29:00",

@@ -4,7 +4,7 @@
 
 > Deutschrap für die emotions\. Cover: Mucco
 
-436 songs - 19 hr 43 min
+437 songs - 19 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -150,7 +150,7 @@
 | [Gezeichnet von dir](https://open.spotify.com/track/4lqnNr4rUIJeySO6G6RXlX) | [Kane](https://open.spotify.com/artist/7g8mQetiw4nzFyy0i9RTvf) | [Gezeichnet von dir](https://open.spotify.com/album/74f5BH05TncUY0a5t1jnN8) | 2:35 | 2026-01-23 | 2026-02-25 |
 | [Gift](https://open.spotify.com/track/0hE2ICHThRdaBUJPRmjtdH) | [Dardan](https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp) | [Gift](https://open.spotify.com/album/61jDWf2iogrNLVfIKVFbIP) | 2:47 | 2026-09-14 |  |
 | [Glatteis](https://open.spotify.com/track/1z9NVyu6rOFQR57vA94xbR) | [Nina Chuba](https://open.spotify.com/artist/2kS9NyuATpYwjeB93h24H5) | [Fieber / Glatteis](https://open.spotify.com/album/6eNrbdwrN1GE7VWeiDc11f) | 3:22 | 2024-06-28 | 2025-05-16 |
-| [glaub dir nicht](https://open.spotify.com/track/0Px456UcSYPzNpL2R0uzwN) | [BOJAN](https://open.spotify.com/artist/0oxWjDXa2iXcVB11n8RY3U), [Loredana](https://open.spotify.com/artist/2Im8m4STDBosjfmb5hmP80) | [glaub dir nicht](https://open.spotify.com/album/5Kvs1nas4NfDpR9YFCyL0c) | 2:15 | 2026-04-30 |  |
+| [glaub dir nicht](https://open.spotify.com/track/0Px456UcSYPzNpL2R0uzwN) | [BOJAN](https://open.spotify.com/artist/0oxWjDXa2iXcVB11n8RY3U), [Loredana](https://open.spotify.com/artist/2Im8m4STDBosjfmb5hmP80) | [glaub dir nicht](https://open.spotify.com/album/5Kvs1nas4NfDpR9YFCyL0c) | 2:15 | 2026-04-30 | 2026-11-30 |
 | [Glaubst du mir](https://open.spotify.com/track/1G30mRK6xVlgZacAMGIqJi) | [PA Sports](https://open.spotify.com/artist/2qMezKrAKRh2Z2uR3fCqHt), [Jaimy](https://open.spotify.com/artist/6AOupVx3jzIsZ0qgrb3iuj) | [Glaubst du mir](https://open.spotify.com/album/6NbNH9YduxChQGg2GsbnFr) | 2:56 | 2025-11-06 | 2026-02-06 |
 | [Glück](https://open.spotify.com/track/7j1OD1NADcP0m05LpZvBrl) | [Montez](https://open.spotify.com/artist/5ZY4M2aGiTaZQEP6HfqeJc), [Sido](https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq) | [Glück](https://open.spotify.com/album/4Mgv8693VB0RY2REV6jnOO) | 2:44 | 2026-04-30 | 2026-10-06 |
 | [glücklich ohne dich](https://open.spotify.com/track/64eMg1XPRTKjtoW6ohdN6S) | [Anna Grey](https://open.spotify.com/artist/5SFwozJTdBZNUFYYrAqH4q) | [glücklich ohne dich](https://open.spotify.com/album/7LvFdCU6m28MfVDgEwy5HQ) | 2:33 | 2025-04-10 | 2025-07-18 |
@@ -264,6 +264,7 @@
 | [Mein Type](https://open.spotify.com/track/6SOxRyOgCHD8K0tskkrs9M) | [Matterz](https://open.spotify.com/artist/1y4sg1ayAaE5pCGeOvqhLP) | [Mein Type](https://open.spotify.com/album/7gOI3Tzkyi6cytldUFot2J) | 2:34 | 2024-08-30 |  |
 | [Meine Augen](https://open.spotify.com/track/5MnpPgnUEiJMMa5WzbLOWe) | [Jazeek](https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J) | [Meine Augen](https://open.spotify.com/album/4aM7Vsa3PIsMm2qarPJ4Is) | 2:16 | 2024-06-28 | 2025-11-23 |
 | [Meine Welt](https://open.spotify.com/track/00m8Dz5zDd1joPYxkHGKEl) | [Eddin](https://open.spotify.com/artist/2Diqn1jFkehRd9MVDGKGdq) | [Meine Welt](https://open.spotify.com/album/3uCXw3zomzkSPHe9LX3HXB) | 2:29 | 2026-07-27 |  |
+| [MELODIE](https://open.spotify.com/track/7LK1wbwrB1nMR4BavYrBGQ) | [Symba](https://open.spotify.com/artist/1VmIfQToGVtxmv2w3QtyVY) | [MELODIE](https://open.spotify.com/album/7CC5pOmSKon1CiVqhrvpLQ) | 2:02 | 2026-11-26 |  |
 | [Memories](https://open.spotify.com/track/4PFe51A35tfRKVzAl5Jzig) | [Luciano](https://open.spotify.com/artist/3CJKkU0XuElRT1z8rEtIYg) | [Memories](https://open.spotify.com/album/63mqkFwL6GiyvqXAweVeHT) | 3:37 | 2025-10-02 | 2026-03-09 |
 | [MISS YOU](https://open.spotify.com/track/7cfSjuVys2WX0rKLZcEwYS) | [Disarstar](https://open.spotify.com/artist/7BSNHln0lSqyDHdQ3sv0Q5), [Evangelia](https://open.spotify.com/artist/3J7SI1JrZt43ZBlH24IqCK), [The Cratez](https://open.spotify.com/artist/3pVfscwg2QxhdHtk966inb) | [MISS YOU](https://open.spotify.com/album/2OBL2m5NlhWqIPWwDZfdlB) | 2:09 | 2024-06-28 | 2024-09-16 |
 | [MISSED CALLS](https://open.spotify.com/track/4RHDWNlp4yrk54rQATSiQK) | [Chapo102](https://open.spotify.com/artist/36caCzfSrrL7a8Mvd1SuRr), [102 Boyz](https://open.spotify.com/artist/78TTCmh2koperK5NBn7DgR) | [MISSED CALLS](https://open.spotify.com/album/1Y5ep8GDT8ky8wwu02coOH) | 2:12 | 2024-06-28 | 2024-12-03 |

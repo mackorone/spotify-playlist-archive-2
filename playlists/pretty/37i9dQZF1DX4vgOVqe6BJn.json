@@ -1,6 +1,6 @@
 {
   "description": "The official soundtrack for EA SPORTS FC 27.",
-  "num_followers": 437910,
+  "num_followers": 437924,
   "original_name": "EA SPORTS FC 27 Official Soundtrack",
   "owner": {
     "name": "Spotify",
@@ -401,22 +401,6 @@
       "url": "https://open.spotify.com/track/3IPLwU2d6nETANRwM5OoLb"
     },
     {
-      "added_at": "2026-10-07 04:00:11",
-      "album": {
-        "name": "Dead Company",
-        "url": "https://open.spotify.com/album/76Ef0MsA8Z7bhBlCQsowir"
-      },
-      "artists": [
-        {
-          "name": "Royal Blood",
-          "url": "https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15"
-        }
-      ],
-      "duration_ms": 199555,
-      "name": "Dead Company",
-      "url": "https://open.spotify.com/track/01oyX4Sq1w6ZpgeOUHdqsJ"
-    },
-    {
       "added_at": "2026-09-25 16:48:56",
       "album": {
         "name": "FREE SPIRITS",
@@ -431,6 +415,22 @@
       "duration_ms": 229578,
       "name": "Muero",
       "url": "https://open.spotify.com/track/4Y9IOTRm5rEgZ0jSP9KGmM"
+    },
+    {
+      "added_at": "2026-10-07 04:00:11",
+      "album": {
+        "name": "Dead Company",
+        "url": "https://open.spotify.com/album/76Ef0MsA8Z7bhBlCQsowir"
+      },
+      "artists": [
+        {
+          "name": "Royal Blood",
+          "url": "https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15"
+        }
+      ],
+      "duration_ms": 199555,
+      "name": "Dead Company",
+      "url": "https://open.spotify.com/track/01oyX4Sq1w6ZpgeOUHdqsJ"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -679,22 +679,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "no somos iguales",
-        "url": "https://open.spotify.com/album/6lbBaRx5ZVYaMW9zDJodhI"
-      },
-      "artists": [
-        {
-          "name": "FaceBrooklyn",
-          "url": "https://open.spotify.com/artist/0HGYhpDqId26b8YElUubo8"
-        }
-      ],
-      "duration_ms": 139373,
-      "name": "el combito",
-      "url": "https://open.spotify.com/track/20GZrtIucl7nskm1CNwK6X"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "DRAMA",
         "url": "https://open.spotify.com/album/39ZEVXaHtMaTuxWOUJXbiH"
       },
@@ -711,22 +695,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "El Hombre Planeta",
-        "url": "https://open.spotify.com/album/75WJJbM7cHUVEKBE9ofNx8"
-      },
-      "artists": [
-        {
-          "name": "Alcal\u00e1 Norte",
-          "url": "https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR"
-        }
-      ],
-      "duration_ms": 232255,
-      "name": "El Hombre Planeta",
-      "url": "https://open.spotify.com/track/6lAFH3RZ8ksjDrT2tITV4d"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Husband",
         "url": "https://open.spotify.com/album/2ynVj3JyhimFKz40GVQ3Xo"
       },
@@ -739,6 +707,22 @@
       "duration_ms": 236440,
       "name": "Husband",
       "url": "https://open.spotify.com/track/1cCSwhGE10BeDaze8r7HOD"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "no somos iguales",
+        "url": "https://open.spotify.com/album/6lbBaRx5ZVYaMW9zDJodhI"
+      },
+      "artists": [
+        {
+          "name": "FaceBrooklyn",
+          "url": "https://open.spotify.com/artist/0HGYhpDqId26b8YElUubo8"
+        }
+      ],
+      "duration_ms": 139373,
+      "name": "el combito",
+      "url": "https://open.spotify.com/track/20GZrtIucl7nskm1CNwK6X"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -763,6 +747,22 @@
       "duration_ms": 202773,
       "name": "What You Want - Fcukers Remix",
       "url": "https://open.spotify.com/track/0vDEDfoMO57db8lb60xE2s"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "El Hombre Planeta",
+        "url": "https://open.spotify.com/album/75WJJbM7cHUVEKBE9ofNx8"
+      },
+      "artists": [
+        {
+          "name": "Alcal\u00e1 Norte",
+          "url": "https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR"
+        }
+      ],
+      "duration_ms": 232255,
+      "name": "El Hombre Planeta",
+      "url": "https://open.spotify.com/track/6lAFH3RZ8ksjDrT2tITV4d"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1055,22 +1055,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "FIGURE IT OUT",
-        "url": "https://open.spotify.com/album/4jCKsyJs8tskfcov8TnhPC"
-      },
-      "artists": [
-        {
-          "name": "ZEP",
-          "url": "https://open.spotify.com/artist/72OZwUYL9lvmwBvvsstpIV"
-        }
-      ],
-      "duration_ms": 135000,
-      "name": "FIGURE IT OUT",
-      "url": "https://open.spotify.com/track/0ZNcMmQFfId5YbrwbGEcN1"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Torn",
         "url": "https://open.spotify.com/album/7Cdd128AeI1AD6oqE8uVVp"
       },
@@ -1087,18 +1071,18 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Optimism",
-        "url": "https://open.spotify.com/album/2XDnp6nVUaEXWrHbqwP54t"
+        "name": "FIGURE IT OUT",
+        "url": "https://open.spotify.com/album/4jCKsyJs8tskfcov8TnhPC"
       },
       "artists": [
         {
-          "name": "Digitalism",
-          "url": "https://open.spotify.com/artist/2fBURuq7FrlH6z5F92mpOl"
+          "name": "ZEP",
+          "url": "https://open.spotify.com/artist/72OZwUYL9lvmwBvvsstpIV"
         }
       ],
-      "duration_ms": 248709,
-      "name": "Achtung! Optimism",
-      "url": "https://open.spotify.com/track/5HSYmEWmFBByYKquigO6OF"
+      "duration_ms": 135000,
+      "name": "FIGURE IT OUT",
+      "url": "https://open.spotify.com/track/0ZNcMmQFfId5YbrwbGEcN1"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1115,6 +1099,22 @@
       "duration_ms": 180624,
       "name": "Adieu Cl\u00e9mence",
       "url": "https://open.spotify.com/track/1p2Majs5PEH4xKLn0T1HNC"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "Optimism",
+        "url": "https://open.spotify.com/album/2XDnp6nVUaEXWrHbqwP54t"
+      },
+      "artists": [
+        {
+          "name": "Digitalism",
+          "url": "https://open.spotify.com/artist/2fBURuq7FrlH6z5F92mpOl"
+        }
+      ],
+      "duration_ms": 248709,
+      "name": "Achtung! Optimism",
+      "url": "https://open.spotify.com/track/5HSYmEWmFBByYKquigO6OF"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1155,22 +1155,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Small Town Life",
-        "url": "https://open.spotify.com/album/09I0lCsItGZqM5pD6DsmQ3"
-      },
-      "artists": [
-        {
-          "name": "JAMIE WEBSTER",
-          "url": "https://open.spotify.com/artist/5ugVdZNXtMIj6ECTzGsyqS"
-        }
-      ],
-      "duration_ms": 227000,
-      "name": "Small Town Life",
-      "url": "https://open.spotify.com/track/0pMHeLbRHgky3mGNKqEXHu"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Moon And Back",
         "url": "https://open.spotify.com/album/0dOt8bZuT1r9sqOxBiEoyx"
       },
@@ -1187,6 +1171,22 @@
       "duration_ms": 204000,
       "name": "Moon And Back",
       "url": "https://open.spotify.com/track/1oWgxKqMRdTEMna4ny7Sls"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "Small Town Life",
+        "url": "https://open.spotify.com/album/09I0lCsItGZqM5pD6DsmQ3"
+      },
+      "artists": [
+        {
+          "name": "JAMIE WEBSTER",
+          "url": "https://open.spotify.com/artist/5ugVdZNXtMIj6ECTzGsyqS"
+        }
+      ],
+      "duration_ms": 227000,
+      "name": "Small Town Life",
+      "url": "https://open.spotify.com/track/0pMHeLbRHgky3mGNKqEXHu"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1843,6 +1843,26 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
+        "name": "The Runner",
+        "url": "https://open.spotify.com/album/2h7hFPWXL3oVSdo41PgTCh"
+      },
+      "artists": [
+        {
+          "name": "Carli",
+          "url": "https://open.spotify.com/artist/4TK1fbkiTG0inzHy7DlMgT"
+        },
+        {
+          "name": "Seinabo Sey",
+          "url": "https://open.spotify.com/artist/4X0v8sFoDZ6rIfkeOeVm2i"
+        }
+      ],
+      "duration_ms": 222960,
+      "name": "The Runner",
+      "url": "https://open.spotify.com/track/2Bn55HuKt3EhQ4AdBGKNAn"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
         "name": "APUESTA AL NEGRO",
         "url": "https://open.spotify.com/album/2Thjjg1KbIfaWJPyQpKnlu"
       },
@@ -1863,26 +1883,6 @@
       "duration_ms": 149677,
       "name": "POR ESTAS CALLES",
       "url": "https://open.spotify.com/track/41mPzEjgJiP3wifIO6H1tL"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
-        "name": "The Runner",
-        "url": "https://open.spotify.com/album/2h7hFPWXL3oVSdo41PgTCh"
-      },
-      "artists": [
-        {
-          "name": "Carli",
-          "url": "https://open.spotify.com/artist/4TK1fbkiTG0inzHy7DlMgT"
-        },
-        {
-          "name": "Seinabo Sey",
-          "url": "https://open.spotify.com/artist/4X0v8sFoDZ6rIfkeOeVm2i"
-        }
-      ],
-      "duration_ms": 222960,
-      "name": "The Runner",
-      "url": "https://open.spotify.com/track/2Bn55HuKt3EhQ4AdBGKNAn"
     },
     {
       "added_at": "2026-09-25 16:48:56",

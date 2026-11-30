@@ -1,6 +1,6 @@
 {
   "description": "Complex rhythms and mesmerizing loops. Cover: Elephant Gym",
-  "num_followers": 228744,
+  "num_followers": 228777,
   "original_name": "Math Rock",
   "owner": {
     "name": "Spotify",
@@ -639,6 +639,22 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
+        "name": "Nubes",
+        "url": "https://open.spotify.com/album/11GibMHqgwFOqFNY4i70sL"
+      },
+      "artists": [
+        {
+          "name": "Cataratas en Siberia",
+          "url": "https://open.spotify.com/artist/6BU30hGWYhYs61mYBgNdUf"
+        }
+      ],
+      "duration_ms": 224671,
+      "name": "Nubes",
+      "url": "https://open.spotify.com/track/4flzOCZlSWnFOxki9b9C92"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
         "name": "Centro De Dispersi\u00f3n",
         "url": "https://open.spotify.com/album/2cBhV03l2xuxYP072bNNde"
       },
@@ -671,22 +687,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "Full Circle",
-        "url": "https://open.spotify.com/album/32u0HuWsT4FI1HmhxslELT"
-      },
-      "artists": [
-        {
-          "name": "The Omnific",
-          "url": "https://open.spotify.com/artist/5yn8jrJH5Z5PaGFStNUvgR"
-        }
-      ],
-      "duration_ms": 293941,
-      "name": "Full Circle",
-      "url": "https://open.spotify.com/track/3r6RsFjfqMFCvm48dfXfQr"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Installation",
         "url": "https://open.spotify.com/album/5ZDDJpw5rFAtHNnmGMqiaO"
       },
@@ -699,6 +699,22 @@
       "duration_ms": 234813,
       "name": "Echolocation",
       "url": "https://open.spotify.com/track/51Vs7KeraqZwfR5OQLuaeI"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "Full Circle",
+        "url": "https://open.spotify.com/album/32u0HuWsT4FI1HmhxslELT"
+      },
+      "artists": [
+        {
+          "name": "The Omnific",
+          "url": "https://open.spotify.com/artist/5yn8jrJH5Z5PaGFStNUvgR"
+        }
+      ],
+      "duration_ms": 293941,
+      "name": "Full Circle",
+      "url": "https://open.spotify.com/track/3r6RsFjfqMFCvm48dfXfQr"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -731,22 +747,6 @@
       "duration_ms": 225514,
       "name": "Delaylay",
       "url": "https://open.spotify.com/track/1p274dHeFsOiiK4b2t7mKt"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
-        "name": "Nubes",
-        "url": "https://open.spotify.com/album/11GibMHqgwFOqFNY4i70sL"
-      },
-      "artists": [
-        {
-          "name": "Cataratas en Siberia",
-          "url": "https://open.spotify.com/artist/6BU30hGWYhYs61mYBgNdUf"
-        }
-      ],
-      "duration_ms": 224671,
-      "name": "Nubes",
-      "url": "https://open.spotify.com/track/4flzOCZlSWnFOxki9b9C92"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -1091,22 +1091,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "Yum !!",
-        "url": "https://open.spotify.com/album/2tvYqqcIyY6fz3knjQ2fJx"
-      },
-      "artists": [
-        {
-          "name": "standards",
-          "url": "https://open.spotify.com/artist/2CBsUDeW88bcOdccmTodCe"
-        }
-      ],
-      "duration_ms": 188129,
-      "name": "Papaya",
-      "url": "https://open.spotify.com/track/3Mh2EkQ3vPleWVTXLo1phm"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Patagonian Rats",
         "url": "https://open.spotify.com/album/1iJJ7eJ6xsEvmdCSHb8wp2"
       },
@@ -1119,6 +1103,22 @@
       "duration_ms": 246000,
       "name": "Aped",
       "url": "https://open.spotify.com/track/3wtC8F2j4hUMHFlMSS1RzR"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "Yum !!",
+        "url": "https://open.spotify.com/album/2tvYqqcIyY6fz3knjQ2fJx"
+      },
+      "artists": [
+        {
+          "name": "standards",
+          "url": "https://open.spotify.com/artist/2CBsUDeW88bcOdccmTodCe"
+        }
+      ],
+      "duration_ms": 188129,
+      "name": "Papaya",
+      "url": "https://open.spotify.com/track/3Mh2EkQ3vPleWVTXLo1phm"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -1159,22 +1159,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "Imago",
-        "url": "https://open.spotify.com/album/6wkTq5B02oGnBnx7X1bWBt"
-      },
-      "artists": [
-        {
-          "name": "tortugan\u00f3nima",
-          "url": "https://open.spotify.com/artist/0jsPe8wkYOMs1yd3zd2aRR"
-        }
-      ],
-      "duration_ms": 258137,
-      "name": "Espejos Dorados",
-      "url": "https://open.spotify.com/track/08dEcUg90k8QDBpwNxHwjQ"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Canis Allegro",
         "url": "https://open.spotify.com/album/71YTAB1yF7RROLkgKOLFy6"
       },
@@ -1187,6 +1171,22 @@
       "duration_ms": 302869,
       "name": "Jazztas",
       "url": "https://open.spotify.com/track/6Zgvox4B5noLH83xf0ZiUC"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "Imago",
+        "url": "https://open.spotify.com/album/6wkTq5B02oGnBnx7X1bWBt"
+      },
+      "artists": [
+        {
+          "name": "tortugan\u00f3nima",
+          "url": "https://open.spotify.com/artist/0jsPe8wkYOMs1yd3zd2aRR"
+        }
+      ],
+      "duration_ms": 258137,
+      "name": "Espejos Dorados",
+      "url": "https://open.spotify.com/track/08dEcUg90k8QDBpwNxHwjQ"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -1255,22 +1255,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "ARUKAS",
-        "url": "https://open.spotify.com/album/0uLI0jDIzYmq6j8nFp833P"
-      },
-      "artists": [
-        {
-          "name": "jizue",
-          "url": "https://open.spotify.com/artist/6RuS4udHwx3C9ysk4KXtNw"
-        }
-      ],
-      "duration_ms": 341613,
-      "name": "ARUKAS",
-      "url": "https://open.spotify.com/track/6uLC8OfM9t9CIut277h3Tv"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Ni Hablar",
         "url": "https://open.spotify.com/album/25VaZh2ORGoNWwdNSn5H1s"
       },
@@ -1283,6 +1267,22 @@
       "duration_ms": 221686,
       "name": "GRVD",
       "url": "https://open.spotify.com/track/7dKs6gN3niTRTFkoJWc3JJ"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "ARUKAS",
+        "url": "https://open.spotify.com/album/0uLI0jDIzYmq6j8nFp833P"
+      },
+      "artists": [
+        {
+          "name": "jizue",
+          "url": "https://open.spotify.com/artist/6RuS4udHwx3C9ysk4KXtNw"
+        }
+      ],
+      "duration_ms": 341613,
+      "name": "ARUKAS",
+      "url": "https://open.spotify.com/track/6uLC8OfM9t9CIut277h3Tv"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -1415,22 +1415,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "Droids",
-        "url": "https://open.spotify.com/album/2ZW4OKLdMjp53HgVckgOv0"
-      },
-      "artists": [
-        {
-          "name": "Alpha Male Tea Party",
-          "url": "https://open.spotify.com/artist/2JVPwr6UNZIdsdl8rjTD7S"
-        }
-      ],
-      "duration_ms": 220573,
-      "name": "You Eat Houmous, of Course You Listen to Genesis",
-      "url": "https://open.spotify.com/track/1o4JR1GCZv5neEl6Djs71B"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Sorrow EP",
         "url": "https://open.spotify.com/album/1O55VrSOG9wwOHgD4F7XRY"
       },
@@ -1443,6 +1427,22 @@
       "duration_ms": 138891,
       "name": "Mimi Ashi",
       "url": "https://open.spotify.com/track/1gFr9j7lS0HIgRiJUQWTMm"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "Droids",
+        "url": "https://open.spotify.com/album/2ZW4OKLdMjp53HgVckgOv0"
+      },
+      "artists": [
+        {
+          "name": "Alpha Male Tea Party",
+          "url": "https://open.spotify.com/artist/2JVPwr6UNZIdsdl8rjTD7S"
+        }
+      ],
+      "duration_ms": 220573,
+      "name": "You Eat Houmous, of Course You Listen to Genesis",
+      "url": "https://open.spotify.com/track/1o4JR1GCZv5neEl6Djs71B"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -1543,22 +1543,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "Celebrities",
-        "url": "https://open.spotify.com/album/5zhLoUfVcnW5Vl7iiZ5FDt"
-      },
-      "artists": [
-        {
-          "name": "Collections Of Colonies Of Bees",
-          "url": "https://open.spotify.com/artist/4mGXknIZtImmEXjSQfGGQp"
-        }
-      ],
-      "duration_ms": 247426,
-      "name": "You can go again",
-      "url": "https://open.spotify.com/track/2zPPDLU1JXimTWoBkt8izs"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Kiev",
         "url": "https://open.spotify.com/album/0ZXDdJxHjyC4XmF0inrFkt"
       },
@@ -1571,6 +1555,22 @@
       "duration_ms": 303516,
       "name": "Caballos (Horses)",
       "url": "https://open.spotify.com/track/7dzTIo5FpMtZ7vjBOSAi0l"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "Celebrities",
+        "url": "https://open.spotify.com/album/5zhLoUfVcnW5Vl7iiZ5FDt"
+      },
+      "artists": [
+        {
+          "name": "Collections Of Colonies Of Bees",
+          "url": "https://open.spotify.com/artist/4mGXknIZtImmEXjSQfGGQp"
+        }
+      ],
+      "duration_ms": 247426,
+      "name": "You can go again",
+      "url": "https://open.spotify.com/track/2zPPDLU1JXimTWoBkt8izs"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -1607,22 +1607,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "003: Haiyah!",
-        "url": "https://open.spotify.com/album/1FKjY7xOj7quTktAnX2hUE"
-      },
-      "artists": [
-        {
-          "name": "DJ Perro",
-          "url": "https://open.spotify.com/artist/4JBHP6FfjpOBZsb0aY6zxE"
-        }
-      ],
-      "duration_ms": 234451,
-      "name": "003: Haiyah!",
-      "url": "https://open.spotify.com/track/0c0bDlQjSzaEZEOb3TJdm3"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Magyarorsz\u00e1g vagy hal\u00e1l",
         "url": "https://open.spotify.com/album/5HdscyNkq8Wqeb4ksu775M"
       },
@@ -1635,6 +1619,22 @@
       "duration_ms": 337006,
       "name": "Queso",
       "url": "https://open.spotify.com/track/7v0tdOisj4IEYUjM8KBCBz"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "003: Haiyah!",
+        "url": "https://open.spotify.com/album/1FKjY7xOj7quTktAnX2hUE"
+      },
+      "artists": [
+        {
+          "name": "DJ Perro",
+          "url": "https://open.spotify.com/artist/4JBHP6FfjpOBZsb0aY6zxE"
+        }
+      ],
+      "duration_ms": 234451,
+      "name": "003: Haiyah!",
+      "url": "https://open.spotify.com/track/0c0bDlQjSzaEZEOb3TJdm3"
     },
     {
       "added_at": "2026-11-26 11:19:04",

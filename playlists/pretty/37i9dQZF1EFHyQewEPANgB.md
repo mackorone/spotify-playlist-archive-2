@@ -87,4 +87,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFHyQewEPANgB.md) - [plain]
 | 77 | [FIX](https://open.spotify.com/track/3eqimgbvktxMnoGyVw61zB) | [Earlly Mac](https://open.spotify.com/artist/7MnzlETJZuQb3EcK8mugEQ) | [HE CRAZY](https://open.spotify.com/album/4zubSm44MlcpBk0vbvV6dG) | 2:19 |
 | 78 | [PIMP](https://open.spotify.com/track/6CU674dU99aobDlo0BVTlO) | [Earlly Mac](https://open.spotify.com/artist/7MnzlETJZuQb3EcK8mugEQ) | [HE CRAZY](https://open.spotify.com/album/4zubSm44MlcpBk0vbvV6dG) | 3:24 |
 
-Snapshot ID: `Aci6qAAAAADphNIc0os7IOp0BlGR7qQU`
+Snapshot ID: `AcjASAAAAAAtJSwuYKyDmnFWi5pVtRVr`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-[Nuvora](https://open.spotify.com/user/11141650175) - 556 likes - 147 songs - 8 hr 19 min
+[Nuvora](https://open.spotify.com/user/11141650175) - 555 likes - 152 songs - 8 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -155,5 +155,10 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 | 145 | [Stuck On You](https://open.spotify.com/track/5oCRZyLHIvCyouOnIilI40) | [Erl Pe](https://open.spotify.com/artist/3UPytczFFtwbdVuKIEZ0oU) | [Stuck On You](https://open.spotify.com/album/21G8EM5NNiDiQ7sp2LG5E5) | 3:42 |
 | 146 | [Looking Glass](https://open.spotify.com/track/4hNY5a2IyPhGP3L1pmxzIz) | [Little Minutes](https://open.spotify.com/artist/6mUIMAzbR8LBxkFMVv5LRr) | [Looking Glass](https://open.spotify.com/album/1M7S5wDIpV74wryVCsXLa8) | 4:11 |
 | 147 | [Bonjour](https://open.spotify.com/track/3FjHnJUYkCVLfIrnesxPh2) | [Djy Juicy](https://open.spotify.com/artist/5d9eAkjAA7LgnkGG4PCrnQ) | [Bonjour](https://open.spotify.com/album/5gR3vezFwL3VLMAGSeHf33) | 8:10 |
+| 148 | [Crawling 2](https://open.spotify.com/track/6fkANsO1anBRJVaLClwXSj) | [D.B.D](https://open.spotify.com/artist/3B2KnMVzqhwEy7lxa5BxVD) | [Crawling 2](https://open.spotify.com/album/3mPxmJNZA74C5Ukkp1nGXW) | 3:20 |
+| 149 | [DUALiTY](https://open.spotify.com/track/4rvjfqYRx3Y1K8V332oTfo) | [dawnofthestar](https://open.spotify.com/artist/3OZrv93kJX5vDYSZNTCqtr), [Missoury](https://open.spotify.com/artist/5HtuT6IuLKmqg6tA4U40Iu) | [DUALiTY](https://open.spotify.com/album/6BtMT6UulykBAyT47Xy52K) | 3:31 |
+| 150 | [Aaine Banaval Modak Chaan](https://open.spotify.com/track/6m78v0sm6vdQQQSvfXWQFw) | [Pruthvi Pawar](https://open.spotify.com/artist/6Deuk49bxiy4YzNucZoFus), [Gauri Dakhore](https://open.spotify.com/artist/5vHKp90TFymWQ8DGUFRKdD) | [Aaine Banaval Modak Chaan](https://open.spotify.com/album/6eAkW2TecCcuu8Q5lW2FdK) | 3:54 |
+| 151 | [This Time of Year](https://open.spotify.com/track/2J5OeGAorhaZdbMqjvcMOU) | [Umlaud](https://open.spotify.com/artist/7dCrmKatZLOV6NUYXZZGBQ) | [This Time of Year](https://open.spotify.com/album/5nwf1h8CJScnMrOFi6H6FW) | 4:42 |
+| 152 | [You!](https://open.spotify.com/track/4oML8lorhFW4cyuB0Pn5Fo) | [Fjellmann](https://open.spotify.com/artist/3Frdld5Xv6S0vIsZ5hCMiC) | [You!](https://open.spotify.com/album/6UBY7W6TyE7kiZX2skaLWQ) | 3:48 |
 
-Snapshot ID: `AAAC9iSojTEkJ4LtA37edD5/O1f+R8IK`
+Snapshot ID: `AAAC+87xggoiMXbyW58bbffHyjXVfGjl`

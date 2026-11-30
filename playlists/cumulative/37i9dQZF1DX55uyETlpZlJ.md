@@ -4,7 +4,7 @@
 
 > Catch up with the Indie Songs from 'namma ooru'<br/>Cover : Tanmay Gururaj
 
-753 songs - 1 day 18 hr 33 min
+754 songs - 1 day 18 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -104,7 +104,7 @@
 | [BERETU](https://open.spotify.com/track/5eJOcYtmYvXDwRMv1bgIsV) | [Muriel D’Souza](https://open.spotify.com/artist/2FxRVzfznFNrELtuDAWt6X), [Advait Pattanaik](https://open.spotify.com/artist/2Qd2hmd9M4F0f4hJjhFlvb), [Kavya Bhagvat](https://open.spotify.com/artist/4S3qacWfkE2NOUAD8HOnCk) | [BERETU](https://open.spotify.com/album/7z1bG55Ptk3qQ5VQKwwNq0) | 3:26 | 2026-03-16 | 2026-10-08 |
 | [Bhagyada Lakshmi Baramma](https://open.spotify.com/track/4L4KOOtknWmZpvrBrJHj5Y) | [Yuga Singun](https://open.spotify.com/artist/6TfrYmPdpQnfmDlPaxRJQ7), [Sanjay Manickam](https://open.spotify.com/artist/3iDk43mQVlnnKhM97WofQk) | [Bhagyada Lakshmi Baramma](https://open.spotify.com/album/3gLcN66uUZ3HbzgIrCeibz) | 5:50 | 2026-05-19 |  |
 | [Bhari](https://open.spotify.com/track/3vJgjE41SUcC0FpeplSiz2) | [H18](https://open.spotify.com/artist/1Eh2sOlDATyNUt19twP1x3), [RAW GU](https://open.spotify.com/artist/09l0NvKltRTTAilTfTPSn6) | [Bhari](https://open.spotify.com/album/4tph5TBu193Y6Qm6fXcQUp) | 3:46 | 2025-07-04 | 2025-11-17 |
-| [Bhasavagide](https://open.spotify.com/track/75hEkJDOSNvGTPGLiB7Ti5) | [Narayan Sharma](https://open.spotify.com/artist/3bLpM0uZQGjGyxtXgJa8hP) | [Bhasavagide](https://open.spotify.com/album/5ygSD8XlsBdDIWF7A9J4GC) | 3:52 | 2026-04-28 |  |
+| [Bhasavagide](https://open.spotify.com/track/75hEkJDOSNvGTPGLiB7Ti5) | [Narayan Sharma](https://open.spotify.com/artist/3bLpM0uZQGjGyxtXgJa8hP) | [Bhasavagide](https://open.spotify.com/album/5ygSD8XlsBdDIWF7A9J4GC) | 3:52 | 2026-04-28 | 2026-11-30 |
 | [Bhavanegalu](https://open.spotify.com/track/4I2VkfH3rFx6amyICzBmP2) | [Keerthi](https://open.spotify.com/artist/512xjcN5DPYZ16JpJ1GcWt) | [Bhavanegalu](https://open.spotify.com/album/1qk0d5mYA3z9QIRzDvxlug) | 2:32 | 2025-01-20 | 2025-05-03 |
 | [Bhavanegalu](https://open.spotify.com/track/51ygWHeQ3xGDwKRgt7NeJF) | [Keerthi](https://open.spotify.com/artist/512xjcN5DPYZ16JpJ1GcWt) | [Bhavanegalu](https://open.spotify.com/album/0iQUBcMP8WMLXI4Qw2FGu9) | 2:32 | 2023-01-13 | 2023-06-08 |
 | [Bhayavagide](https://open.spotify.com/track/385UNBjrv1NoCxsqop82Uh) | [Arfaz Ullal](https://open.spotify.com/artist/0wuJzQOCtUNgXqrkkgsFoH), [Manu Rao](https://open.spotify.com/artist/69PFGJi8dalmkc2ITP6FQZ), [Paluz45](https://open.spotify.com/artist/0W1hviGDJk8gLz7ELtHL04), [Sinchana Gowda](https://open.spotify.com/artist/56eDGtcTKZwRvgptm5qGVp) | [Bhayavagide](https://open.spotify.com/album/6gBBoyq4Az8P1AR3MFRaeR) | 4:07 | 2024-03-14 | 2024-07-16 |
@@ -428,6 +428,7 @@
 | [Meravanige](https://open.spotify.com/track/7m870UBsNZsAdfy72ACwK4) | [Trap Raag](https://open.spotify.com/artist/2NfGt7ISmmQHNrQFtlbw09), [Karna](https://open.spotify.com/artist/5emr0hDfZPtMhi0u5wywDQ) | [Meravanige](https://open.spotify.com/album/71W4tZRy5inMM8R6wA9KET) | 3:01 | 2026-09-16 |  |
 | [Mi Amor](https://open.spotify.com/track/4257sWSwAnFjI725qd4YT4) | [Dr Nithin S](https://open.spotify.com/artist/3tB86JUJhVvi1W0jyoyPhD), [Nishan S](https://open.spotify.com/artist/4eYEOW7QsIxcfRoaNqwT5G), [Vaishnavi](https://open.spotify.com/artist/5cOsPxjOTOovRWboflO8CZ) | [Mi Amor](https://open.spotify.com/album/0GmaAGG2IIdoIhdH2rRTfX) | 3:02 | 2024-11-12 | 2025-04-18 |
 | [Middle Class](https://open.spotify.com/track/3og2Ymk1krtW30QTf8xTFV) | [MrinmayMS](https://open.spotify.com/artist/6v5DdTFX82mPM3PS0GDj0x) | [Middle Class](https://open.spotify.com/album/1lvqtLmDTND6dZ0PbUM5Uq) | 1:11 | 2026-03-13 | 2026-09-11 |
+| [Midnight](https://open.spotify.com/track/4qnhal96NyuhF540nRoOhs) | [Törk](https://open.spotify.com/artist/4xw2VN0nHpp7sjJ68ppKS7) | [Midnight](https://open.spotify.com/album/2t9EuoqlykE12KayMOa8hk) | 2:30 | 2026-11-29 |  |
 | [Modala Anuraagha](https://open.spotify.com/track/3DwxcZtB2OyvWa3GfWuktS) | [Praveen Srinivasmurthy](https://open.spotify.com/artist/0j797yShflaeSHwSXgvudO), [Kashi Mohan](https://open.spotify.com/artist/1augpbLYfLW0D2880tnicq), [Supriya Joshi](https://open.spotify.com/artist/5DoEZi8HmGHT8FcBP2zpsB) | [Modala Anuraagha](https://open.spotify.com/album/50vHFpFQpuXqgr1gS2Opbk) | 5:14 | 2024-02-14 | 2024-07-30 |
 | [Modala Kavana](https://open.spotify.com/track/6cYA08WH1TmTPqK7F9DBZE) | [Shaunbhogmusic](https://open.spotify.com/artist/2j1jUQaGT4CBcnrTjjHn5l), [Joel Sakkari](https://open.spotify.com/artist/5czzvCflTYTFwFiF5Lj6WO) | [Modala Kavana](https://open.spotify.com/album/6i9eG3Ac1vYBRMYXhdmELp) | 5:12 | 2026-07-17 |  |
 | [Moha](https://open.spotify.com/track/3LouCeQBvruw6t98z5NZF1) | [Thanusha K M](https://open.spotify.com/artist/4a0PohCJlPrpCCYcCIGNj8), [Keerthan Holla](https://open.spotify.com/artist/0JUE21KiqvbX8TMujY92Re) | [Moha](https://open.spotify.com/album/3305TUU9f36esWNU6ffNaA) | 4:01 | 2026-07-13 |  |

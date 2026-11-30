@@ -70,7 +70,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 326906,
       "name": "14\u6587\u5b57\u306e\u4f1d\u8a00",
       "url": "https://open.spotify.com/track/51KOh74s70nSlT3DWhiwpP"
@@ -689,6 +689,24 @@
     },
     {
       "album": {
+        "name": "Shingeki no Kiseki",
+        "url": "https://open.spotify.com/album/4YsgCmHIRwFV6n0gT6vhGh"
+      },
+      "artists": [
+        {
+          "name": "Linked Horizon",
+          "url": "https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 305386,
+      "name": "Soyoku no Hikari",
+      "url": "https://open.spotify.com/track/6pObRs2DrLcrFWClWNZE2E"
+    },
+    {
+      "album": {
         "name": "Rakuen e no Shingeki",
         "url": "https://open.spotify.com/album/6BbKferT8KWdpKvm8WxvGl"
       },
@@ -790,7 +808,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 305386,
       "name": "\u53cc\u7ffc\u306e\u30d2\u30ab\u30ea",
       "url": "https://open.spotify.com/track/5W8DK4ENZyKOQyeTAnO12O"
@@ -880,7 +898,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 319253,
       "name": "\u5f7c\u5973\u306f\u51b7\u305f\u3044\u68fa\u306e\u4e2d\u3067",
       "url": "https://open.spotify.com/track/3mo7ekUP32oYKKfE1pv7DS"
@@ -934,7 +952,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 328506,
       "name": "\u6700\u671f\u306e\u6226\u679c",
       "url": "https://open.spotify.com/track/7vhmR9p3ADtlHV4WyR8Ccp"

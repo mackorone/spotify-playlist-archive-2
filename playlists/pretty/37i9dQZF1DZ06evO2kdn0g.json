@@ -1,12 +1,12 @@
 {
   "description": "This is Avenoir. The essential tracks, all in one playlist.",
-  "num_followers": 6351,
+  "num_followers": 6357,
   "original_name": "This Is Avenoir",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awjIAAAAAAATX/qRjW5PofZisudq2mG+",
+  "snapshot_id": "awoZgAAAAAC79CoJ7C1znHCA3ePvOfHW",
   "tracks": [
     {
       "added_at": null,
@@ -255,6 +255,42 @@
     {
       "added_at": null,
       "album": {
+        "name": "Heaven",
+        "url": "https://open.spotify.com/album/3dDHsgsMUgGJrgfxPyjdcI"
+      },
+      "artists": [
+        {
+          "name": "Avenoir",
+          "url": "https://open.spotify.com/artist/3Z7onAknzpinUu3KtmgeZb"
+        },
+        {
+          "name": "Bryant Barnes",
+          "url": "https://open.spotify.com/artist/1URGXPcURc0aQzLeph65nK"
+        }
+      ],
+      "duration_ms": 182906,
+      "name": "Heaven",
+      "url": "https://open.spotify.com/track/1MjfmxFnt7CpIG4KnXS7jI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mirage",
+        "url": "https://open.spotify.com/album/1ScwWsJ8KmcKRrAWh9nCAS"
+      },
+      "artists": [
+        {
+          "name": "Avenoir",
+          "url": "https://open.spotify.com/artist/3Z7onAknzpinUu3KtmgeZb"
+        }
+      ],
+      "duration_ms": 145120,
+      "name": "Alone",
+      "url": "https://open.spotify.com/track/3kjLA2VXiLYzenxpjkzhEP"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "'02",
         "url": "https://open.spotify.com/album/4G1Bike7xA2biArlI5WNzO"
       },
@@ -283,8 +319,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mirage",
-        "url": "https://open.spotify.com/album/1ScwWsJ8KmcKRrAWh9nCAS"
+        "name": "Medea",
+        "url": "https://open.spotify.com/album/4EuJgqGe5oYxN36oSqZ3Jd"
       },
       "artists": [
         {
@@ -292,29 +328,9 @@
           "url": "https://open.spotify.com/artist/3Z7onAknzpinUu3KtmgeZb"
         }
       ],
-      "duration_ms": 145120,
-      "name": "Alone",
-      "url": "https://open.spotify.com/track/3kjLA2VXiLYzenxpjkzhEP"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Heaven",
-        "url": "https://open.spotify.com/album/3dDHsgsMUgGJrgfxPyjdcI"
-      },
-      "artists": [
-        {
-          "name": "Avenoir",
-          "url": "https://open.spotify.com/artist/3Z7onAknzpinUu3KtmgeZb"
-        },
-        {
-          "name": "Bryant Barnes",
-          "url": "https://open.spotify.com/artist/1URGXPcURc0aQzLeph65nK"
-        }
-      ],
-      "duration_ms": 182906,
-      "name": "Heaven",
-      "url": "https://open.spotify.com/track/1MjfmxFnt7CpIG4KnXS7jI"
+      "duration_ms": 156000,
+      "name": "Love",
+      "url": "https://open.spotify.com/track/5P5o5xO5oYkFnCYakUbJIe"
     },
     {
       "added_at": null,
@@ -331,22 +347,6 @@
       "duration_ms": 248760,
       "name": "WHO DO U LUV",
       "url": "https://open.spotify.com/track/7IXmojGjBth1Vga82YkLg8"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Medea",
-        "url": "https://open.spotify.com/album/4EuJgqGe5oYxN36oSqZ3Jd"
-      },
-      "artists": [
-        {
-          "name": "Avenoir",
-          "url": "https://open.spotify.com/artist/3Z7onAknzpinUu3KtmgeZb"
-        }
-      ],
-      "duration_ms": 156000,
-      "name": "Love",
-      "url": "https://open.spotify.com/track/5P5o5xO5oYkFnCYakUbJIe"
     },
     {
       "added_at": null,

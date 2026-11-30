@@ -1,6 +1,6 @@
 {
   "description": "Come alive with this progressive & melodic house selection.",
-  "num_followers": 265760,
+  "num_followers": 265779,
   "original_name": "Melodic & Euphoric",
   "owner": {
     "name": "Spotify",
@@ -247,6 +247,26 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
+        "name": "Caught Up In The Fire",
+        "url": "https://open.spotify.com/album/6stjuO04Rw5O2xqog9u8dA"
+      },
+      "artists": [
+        {
+          "name": "Ben B\u00f6hmer",
+          "url": "https://open.spotify.com/artist/5tDjiBYUsTqzd0RkTZxK7u"
+        },
+        {
+          "name": "JONAH",
+          "url": "https://open.spotify.com/artist/3Rmw0IldYoch0L6XmTjQO4"
+        }
+      ],
+      "duration_ms": 223538,
+      "name": "Caught Up In The Fire",
+      "url": "https://open.spotify.com/track/1cskXAWztObojI6r2j60Al"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
         "name": "Moon",
         "url": "https://open.spotify.com/album/1Gs4CfY1YfYLYolnyCd4lX"
       },
@@ -267,26 +287,6 @@
       "duration_ms": 202000,
       "name": "Moon",
       "url": "https://open.spotify.com/track/3WUpAOAJVMxwJgIywyDWog"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
-        "name": "Caught Up In The Fire",
-        "url": "https://open.spotify.com/album/6stjuO04Rw5O2xqog9u8dA"
-      },
-      "artists": [
-        {
-          "name": "Ben B\u00f6hmer",
-          "url": "https://open.spotify.com/artist/5tDjiBYUsTqzd0RkTZxK7u"
-        },
-        {
-          "name": "JONAH",
-          "url": "https://open.spotify.com/artist/3Rmw0IldYoch0L6XmTjQO4"
-        }
-      ],
-      "duration_ms": 223538,
-      "name": "Caught Up In The Fire",
-      "url": "https://open.spotify.com/track/1cskXAWztObojI6r2j60Al"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -515,22 +515,6 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
-        "name": "Like I Do",
-        "url": "https://open.spotify.com/album/6RuRTsKl4067TT0a1cBrEA"
-      },
-      "artists": [
-        {
-          "name": "Hyzteria",
-          "url": "https://open.spotify.com/artist/25hmNMFuDlPLe0TIcr8Djd"
-        }
-      ],
-      "duration_ms": 158185,
-      "name": "Like I Do",
-      "url": "https://open.spotify.com/track/2C3hYcZLLDBD3FykbvgZ6o"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
         "name": "Make Believe",
         "url": "https://open.spotify.com/album/5RxsBzZ4GDZ3khKSeKERdv"
       },
@@ -543,6 +527,22 @@
       "duration_ms": 305235,
       "name": "Make Believe",
       "url": "https://open.spotify.com/track/1nEDMIR5oi1bLxzRnZgkGo"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
+        "name": "Like I Do",
+        "url": "https://open.spotify.com/album/6RuRTsKl4067TT0a1cBrEA"
+      },
+      "artists": [
+        {
+          "name": "Hyzteria",
+          "url": "https://open.spotify.com/artist/25hmNMFuDlPLe0TIcr8Djd"
+        }
+      ],
+      "duration_ms": 158185,
+      "name": "Like I Do",
+      "url": "https://open.spotify.com/track/2C3hYcZLLDBD3FykbvgZ6o"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -667,6 +667,22 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
+        "name": "Strange",
+        "url": "https://open.spotify.com/album/65UJBXpyTmCV1DPVz5dfBY"
+      },
+      "artists": [
+        {
+          "name": "Eli & Fur",
+          "url": "https://open.spotify.com/artist/5CkVLGKUJkIc1pmSk10QP4"
+        }
+      ],
+      "duration_ms": 224731,
+      "name": "Strange",
+      "url": "https://open.spotify.com/track/4b0mIhIQikJFdfl3dvvWD6"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
         "name": "Save Me",
         "url": "https://open.spotify.com/album/4Bq9sY0d1IogWKXnR9JUte"
       },
@@ -683,22 +699,6 @@
       "duration_ms": 212985,
       "name": "Save Me",
       "url": "https://open.spotify.com/track/1GaDH1dJfouYubhkaS2gy5"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
-        "name": "Strange",
-        "url": "https://open.spotify.com/album/65UJBXpyTmCV1DPVz5dfBY"
-      },
-      "artists": [
-        {
-          "name": "Eli & Fur",
-          "url": "https://open.spotify.com/artist/5CkVLGKUJkIc1pmSk10QP4"
-        }
-      ],
-      "duration_ms": 224731,
-      "name": "Strange",
-      "url": "https://open.spotify.com/track/4b0mIhIQikJFdfl3dvvWD6"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -759,22 +759,6 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
-        "name": "Major Drop",
-        "url": "https://open.spotify.com/album/1d9yJiwV1gEhmmZJ7FqhVk"
-      },
-      "artists": [
-        {
-          "name": "Above & Beyond",
-          "url": "https://open.spotify.com/artist/10gzBoINW3cLJfZUka8Zoe"
-        }
-      ],
-      "duration_ms": 190154,
-      "name": "Major Drop",
-      "url": "https://open.spotify.com/track/3oQcLTeM9dG7Yg3PaVv8rG"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
         "name": "Ceremony (Feat. Tailor)",
         "url": "https://open.spotify.com/album/0Ds6w39pEOuMkCCFj4TyCF"
       },
@@ -791,6 +775,22 @@
       "duration_ms": 209153,
       "name": "Ceremony (Feat. Tailor)",
       "url": "https://open.spotify.com/track/0aYwSeY6AHMNyyh4AJyl8o"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
+        "name": "Major Drop",
+        "url": "https://open.spotify.com/album/1d9yJiwV1gEhmmZJ7FqhVk"
+      },
+      "artists": [
+        {
+          "name": "Above & Beyond",
+          "url": "https://open.spotify.com/artist/10gzBoINW3cLJfZUka8Zoe"
+        }
+      ],
+      "duration_ms": 190154,
+      "name": "Major Drop",
+      "url": "https://open.spotify.com/track/3oQcLTeM9dG7Yg3PaVv8rG"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -895,6 +895,26 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
+        "name": "Blinded By The Lights",
+        "url": "https://open.spotify.com/album/4MyxdMHn11T7yNrUVeEuJq"
+      },
+      "artists": [
+        {
+          "name": "Kryder",
+          "url": "https://open.spotify.com/artist/1xfLBmx0n8DQri9HxJsq9O"
+        },
+        {
+          "name": "Cammie Robinson",
+          "url": "https://open.spotify.com/artist/4CzzY9kG8C2BLOuTuy3oLe"
+        }
+      ],
+      "duration_ms": 166178,
+      "name": "Blinded By The Lights",
+      "url": "https://open.spotify.com/track/7hrGjo6HMiPQjD0Ruc5yrl"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
         "name": "Wander",
         "url": "https://open.spotify.com/album/5GSOhfjkMp4JDEGguyrthM"
       },
@@ -915,26 +935,6 @@
       "duration_ms": 210967,
       "name": "Wander",
       "url": "https://open.spotify.com/track/5TK3Kzz7u3KT6LzUC8QXzr"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
-        "name": "Blinded By The Lights",
-        "url": "https://open.spotify.com/album/4MyxdMHn11T7yNrUVeEuJq"
-      },
-      "artists": [
-        {
-          "name": "Kryder",
-          "url": "https://open.spotify.com/artist/1xfLBmx0n8DQri9HxJsq9O"
-        },
-        {
-          "name": "Cammie Robinson",
-          "url": "https://open.spotify.com/artist/4CzzY9kG8C2BLOuTuy3oLe"
-        }
-      ],
-      "duration_ms": 166178,
-      "name": "Blinded By The Lights",
-      "url": "https://open.spotify.com/track/7hrGjo6HMiPQjD0Ruc5yrl"
     },
     {
       "added_at": "2026-11-06 00:00:40",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 
 > New music from Zynakal, Faizal Tahir, Let Zapin, Noh Salleh,  Nadeera, Chase Atlantic, Slayyyter, and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,522 likes - 107 songs - 6 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 76,515 likes - 107 songs - 6 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

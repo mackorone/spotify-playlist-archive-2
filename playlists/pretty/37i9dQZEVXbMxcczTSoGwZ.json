@@ -1,15 +1,15 @@
 {
   "description": "Your daily update of the most played tracks right now - Finland.",
-  "num_followers": 187884,
+  "num_followers": 187908,
   "original_name": "Top 50 - Finland",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "Mp5reAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "Mp/EAAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Linnut muuttaa pois",
         "url": "https://open.spotify.com/album/2YXSvk3G4nTRFcW7fi3kFa"
@@ -25,7 +25,7 @@
       "url": "https://open.spotify.com/track/1UWw5e8oW35KxBjz5TAaSY"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Lucky Me / Hall Of Fame",
         "url": "https://open.spotify.com/album/6VAHIQshQXdP5badmy8PKj"
@@ -45,27 +45,7 @@
       "url": "https://open.spotify.com/track/08vkNt7YE2roKvCANAUqXO"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Romeo ja Julia",
-        "url": "https://open.spotify.com/album/1nchzHLxzLGgWH8WwqL8wQ"
-      },
-      "artists": [
-        {
-          "name": "helmi marleena",
-          "url": "https://open.spotify.com/artist/7J1WgHwoB353m2teuaxwgK"
-        },
-        {
-          "name": "Jaakko Kulta",
-          "url": "https://open.spotify.com/artist/3yKaJcys5vfZv2nE2IURyO"
-        }
-      ],
-      "duration_ms": 210667,
-      "name": "Romeo ja Julia",
-      "url": "https://open.spotify.com/track/4hxRQTWdKGQsQLEOZZBFrR"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Pime\u00e4 onni (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
         "url": "https://open.spotify.com/album/0aQcQHjFNIOxDpVCsrzwSU"
@@ -85,7 +65,7 @@
       "url": "https://open.spotify.com/track/2iTY7nlPGSCR438V8XRNCP"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Love, Haav",
         "url": "https://open.spotify.com/album/42reNGust8mUka40d3e4On"
@@ -101,7 +81,7 @@
       "url": "https://open.spotify.com/track/7k5JQqsjzw2kP23bHusMmL"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "url": "https://open.spotify.com/album/1V8Qu6CwkBfYucnCWxynq8"
@@ -133,7 +113,59 @@
       "url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Romeo ja Julia",
+        "url": "https://open.spotify.com/album/1nchzHLxzLGgWH8WwqL8wQ"
+      },
+      "artists": [
+        {
+          "name": "helmi marleena",
+          "url": "https://open.spotify.com/artist/7J1WgHwoB353m2teuaxwgK"
+        },
+        {
+          "name": "Jaakko Kulta",
+          "url": "https://open.spotify.com/artist/3yKaJcys5vfZv2nE2IURyO"
+        }
+      ],
+      "duration_ms": 210667,
+      "name": "Romeo ja Julia",
+      "url": "https://open.spotify.com/track/4hxRQTWdKGQsQLEOZZBFrR"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "LAST CHRISTMAS",
+        "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
+      },
+      "artists": [
+        {
+          "name": "Wham!",
+          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+        }
+      ],
+      "duration_ms": 262960,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Ei riidell\u00e4 en\u00e4\u00e4*",
+        "url": "https://open.spotify.com/album/1mqegH5yXJDGH6P6rwznOz"
+      },
+      "artists": [
+        {
+          "name": "Cledos",
+          "url": "https://open.spotify.com/artist/0xbbe6a1x6g5eGBQfzjWSe"
+        }
+      ],
+      "duration_ms": 161470,
+      "name": "Ei riidell\u00e4 en\u00e4\u00e4*",
+      "url": "https://open.spotify.com/track/5lL9LlRCtdGi2o5bFD121w"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Vain El\u00e4m\u00e4\u00e4 kausi 17",
         "url": "https://open.spotify.com/album/1u0p4T0YtBeJtj6O370tvV"
@@ -153,7 +185,23 @@
       "url": "https://open.spotify.com/track/5TNebTwd5QstJUWScrUpzf"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "V\u00e4\u00e4r\u00e4 nainen",
+        "url": "https://open.spotify.com/album/2Xkg1wjQyp1x92rb9wLz8T"
+      },
+      "artists": [
+        {
+          "name": "Ida",
+          "url": "https://open.spotify.com/artist/2Jfsm2UQsgIpyfnksNNIzj"
+        }
+      ],
+      "duration_ms": 195775,
+      "name": "V\u00e4\u00e4r\u00e4 nainen",
+      "url": "https://open.spotify.com/track/3FeIpGFzEsR2rmPR0ZjPrJ"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Lucky Me / Hall Of Fame",
         "url": "https://open.spotify.com/album/6VAHIQshQXdP5badmy8PKj"
@@ -173,107 +221,23 @@
       "url": "https://open.spotify.com/track/1QDiquRGnKLilWcZ7WcLwm"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
-        "name": "Ei riidell\u00e4 en\u00e4\u00e4*",
-        "url": "https://open.spotify.com/album/1mqegH5yXJDGH6P6rwznOz"
+        "name": "Merry Christmas",
+        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
       },
       "artists": [
         {
-          "name": "Cledos",
-          "url": "https://open.spotify.com/artist/0xbbe6a1x6g5eGBQfzjWSe"
+          "name": "Mariah Carey",
+          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
         }
       ],
-      "duration_ms": 161470,
-      "name": "Ei riidell\u00e4 en\u00e4\u00e4*",
-      "url": "https://open.spotify.com/track/5lL9LlRCtdGi2o5bFD121w"
+      "duration_ms": 241562,
+      "name": "All I Want for Christmas Is You",
+      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "ja nyt m\u00e4 kerron",
-        "url": "https://open.spotify.com/album/46lkq3OXx2m7Zg73moGm2p"
-      },
-      "artists": [
-        {
-          "name": "Mirella",
-          "url": "https://open.spotify.com/artist/5m8QXFAKCuty66pOzy9aPZ"
-        }
-      ],
-      "duration_ms": 209929,
-      "name": "Alas",
-      "url": "https://open.spotify.com/track/0mxyMwPoa8Y2LLGJidqKZ7"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "V\u00e4\u00e4r\u00e4 nainen",
-        "url": "https://open.spotify.com/album/2Xkg1wjQyp1x92rb9wLz8T"
-      },
-      "artists": [
-        {
-          "name": "Ida",
-          "url": "https://open.spotify.com/artist/2Jfsm2UQsgIpyfnksNNIzj"
-        }
-      ],
-      "duration_ms": 195775,
-      "name": "V\u00e4\u00e4r\u00e4 nainen",
-      "url": "https://open.spotify.com/track/3FeIpGFzEsR2rmPR0ZjPrJ"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "L\u00e4he vaa",
-        "url": "https://open.spotify.com/album/7wRYGp6Ue3mPBcgP6JUPp4"
-      },
-      "artists": [
-        {
-          "name": "Mikael Gabriel",
-          "url": "https://open.spotify.com/artist/79Pc4RR5E625J7dK543jDw"
-        }
-      ],
-      "duration_ms": 196941,
-      "name": "L\u00e4he vaa",
-      "url": "https://open.spotify.com/track/5i03WoOVAKnWiLFDDrd25I"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Viisi kes\u00e4\u00e4 (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
-        "url": "https://open.spotify.com/album/1ZSKvWfVo9TZaR8GJntfdA"
-      },
-      "artists": [
-        {
-          "name": "Ares",
-          "url": "https://open.spotify.com/artist/1iRlPYW9AnnyLTPfy53Mj9"
-        }
-      ],
-      "duration_ms": 155423,
-      "name": "Viisi kes\u00e4\u00e4 (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
-      "url": "https://open.spotify.com/track/6DeZhEcdBRus66YY5RO9ME"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Sun kaa chillattiin (feat. Elastinen)",
-        "url": "https://open.spotify.com/album/1qi3UVNHZOfulcYfuAhgUn"
-      },
-      "artists": [
-        {
-          "name": "Ege Zulu",
-          "url": "https://open.spotify.com/artist/0PyeoSEt7RQPbjuzy3JK9O"
-        },
-        {
-          "name": "Elastinen",
-          "url": "https://open.spotify.com/artist/7DdW8Ert3Z36hb1FkaZWiI"
-        }
-      ],
-      "duration_ms": 194550,
-      "name": "Sun kaa chillattiin (feat. Elastinen)",
-      "url": "https://open.spotify.com/track/0aMxWQB06ymuLfx7FpM66J"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Mansion Music",
         "url": "https://open.spotify.com/album/3OHRVdYcu2pavk5YNz73py"
@@ -293,43 +257,23 @@
       "url": "https://open.spotify.com/track/1XroWO4bK8wj5mYgvc9Dvo"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
-        "name": "Love, Haav",
-        "url": "https://open.spotify.com/album/42reNGust8mUka40d3e4On"
+        "name": "ja nyt m\u00e4 kerron",
+        "url": "https://open.spotify.com/album/46lkq3OXx2m7Zg73moGm2p"
       },
       "artists": [
         {
-          "name": "Lauri Haav",
-          "url": "https://open.spotify.com/artist/4cmLVUbkth6BauCptSGKsV"
+          "name": "Mirella",
+          "url": "https://open.spotify.com/artist/5m8QXFAKCuty66pOzy9aPZ"
         }
       ],
-      "duration_ms": 180918,
-      "name": "Love, Haav",
-      "url": "https://open.spotify.com/track/0zpKZln4ggP1LjtOF3461O"
+      "duration_ms": 209929,
+      "name": "Alas",
+      "url": "https://open.spotify.com/track/0mxyMwPoa8Y2LLGJidqKZ7"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Suomalaista k\u00e4sity\u00f6t\u00e4 (feat. costee)",
-        "url": "https://open.spotify.com/album/6fC4lXhQhc5YUtDuRKpAvy"
-      },
-      "artists": [
-        {
-          "name": "Tupe.",
-          "url": "https://open.spotify.com/artist/4yJlK8mRoESpFoPq3sOAi5"
-        },
-        {
-          "name": "costee",
-          "url": "https://open.spotify.com/artist/3I4GcOB25cSJHa9d7Bsgji"
-        }
-      ],
-      "duration_ms": 169519,
-      "name": "Suomalaista k\u00e4sity\u00f6t\u00e4 (feat. costee)",
-      "url": "https://open.spotify.com/track/4O5OVOlovqTX7oCjfAqufd"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "PALOKUNTA",
         "url": "https://open.spotify.com/album/4wOzqHtHcCoqSKMh3Bx4y8"
@@ -345,55 +289,7 @@
       "url": "https://open.spotify.com/track/0xdOpyvLhP9uTgHFosrSN7"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "ja nyt m\u00e4 kerron",
-        "url": "https://open.spotify.com/album/46lkq3OXx2m7Zg73moGm2p"
-      },
-      "artists": [
-        {
-          "name": "Mirella",
-          "url": "https://open.spotify.com/artist/5m8QXFAKCuty66pOzy9aPZ"
-        }
-      ],
-      "duration_ms": 120641,
-      "name": "Yh\u00e4 m\u00e4",
-      "url": "https://open.spotify.com/track/4bpDCtLjLfUKIoJl1XMBCz"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Aamuisin (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
-        "url": "https://open.spotify.com/album/5L2E7CtIIb8pkH0gnUmXwp"
-      },
-      "artists": [
-        {
-          "name": "Ares",
-          "url": "https://open.spotify.com/artist/1iRlPYW9AnnyLTPfy53Mj9"
-        }
-      ],
-      "duration_ms": 155319,
-      "name": "Aamuisin (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
-      "url": "https://open.spotify.com/track/7ddfdffGUGVSU0KkPNq4OW"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Kaiken Varalta",
-        "url": "https://open.spotify.com/album/0Z0tPqogcU0KRCFZJZH7XC"
-      },
-      "artists": [
-        {
-          "name": "Isac Elliot",
-          "url": "https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "Kaiken Varalta",
-      "url": "https://open.spotify.com/track/7dEpX4PWydhR3aCh0AqX1r"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Vain El\u00e4m\u00e4\u00e4 kausi 17",
         "url": "https://open.spotify.com/album/1u0p4T0YtBeJtj6O370tvV"
@@ -409,147 +305,39 @@
       "url": "https://open.spotify.com/track/5ShL29tiy156MZxtAB87ld"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
-        "name": "Mansion Music",
-        "url": "https://open.spotify.com/album/3OHRVdYcu2pavk5YNz73py"
+        "name": "Viisi kes\u00e4\u00e4 (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
+        "url": "https://open.spotify.com/album/1ZSKvWfVo9TZaR8GJntfdA"
       },
       "artists": [
-        {
-          "name": "Isac Elliot",
-          "url": "https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D"
-        }
-      ],
-      "duration_ms": 161632,
-      "name": "Ai Ett\u00e4",
-      "url": "https://open.spotify.com/track/1Vwf1BpWT7FPLMFfp1mvTH"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "LAST CHRISTMAS",
-        "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
-      },
-      "artists": [
-        {
-          "name": "Wham!",
-          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-        }
-      ],
-      "duration_ms": 262960,
-      "name": "Last Christmas",
-      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Love, Haav",
-        "url": "https://open.spotify.com/album/42reNGust8mUka40d3e4On"
-      },
-      "artists": [
-        {
-          "name": "Lauri Haav",
-          "url": "https://open.spotify.com/artist/4cmLVUbkth6BauCptSGKsV"
-        }
-      ],
-      "duration_ms": 187683,
-      "name": "\u00c4l\u00e4 pyyd\u00e4 mua j\u00e4\u00e4m\u00e4\u00e4n",
-      "url": "https://open.spotify.com/track/5nnaEXAvrKTh5gDNQI1gLz"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Eilinen",
-        "url": "https://open.spotify.com/album/6WkkWAkmMiUVyTnP5HlZw5"
-      },
-      "artists": [
-        {
-          "name": "Isac Elliot",
-          "url": "https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D"
-        },
         {
           "name": "Ares",
           "url": "https://open.spotify.com/artist/1iRlPYW9AnnyLTPfy53Mj9"
         }
       ],
-      "duration_ms": 180967,
-      "name": "Eilinen",
-      "url": "https://open.spotify.com/track/0aHcABXSM7RSlBCqo1xZ5m"
+      "duration_ms": 155423,
+      "name": "Viisi kes\u00e4\u00e4 (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
+      "url": "https://open.spotify.com/track/6DeZhEcdBRus66YY5RO9ME"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
-        "name": "Housewife",
-        "url": "https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl"
-      },
-      "artists": [
-        {
-          "name": "Tate McRae",
-          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
-        }
-      ],
-      "duration_ms": 208810,
-      "name": "Housewife",
-      "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Merry Christmas",
-        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
-      },
-      "artists": [
-        {
-          "name": "Mariah Carey",
-          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
-        }
-      ],
-      "duration_ms": 241562,
-      "name": "All I Want for Christmas Is You",
-      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Rakas & rangaistus (feat. Evelina)",
-        "url": "https://open.spotify.com/album/3NqPELFGYiqIvsNsjPCJGX"
-      },
-      "artists": [
-        {
-          "name": "Sara Siipola",
-          "url": "https://open.spotify.com/artist/0cv9YYFgE0vLVgTjMrOZup"
-        },
-        {
-          "name": "Evelina",
-          "url": "https://open.spotify.com/artist/3KgHd8tKiKYsazNkydQgYM"
-        }
-      ],
-      "duration_ms": 221317,
-      "name": "Rakas & rangaistus (feat. Evelina)",
-      "url": "https://open.spotify.com/track/7tGNnO9kOm4vzI0WGYFRSn"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Mansion Music",
-        "url": "https://open.spotify.com/album/3OHRVdYcu2pavk5YNz73py"
+        "name": "Kaiken Varalta",
+        "url": "https://open.spotify.com/album/0Z0tPqogcU0KRCFZJZH7XC"
       },
       "artists": [
         {
           "name": "Isac Elliot",
           "url": "https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D"
-        },
-        {
-          "name": "Mirella",
-          "url": "https://open.spotify.com/artist/5m8QXFAKCuty66pOzy9aPZ"
         }
       ],
-      "duration_ms": 205000,
-      "name": "Palamaan",
-      "url": "https://open.spotify.com/track/5oOeg8tJgIl4y2YFCj4tId"
+      "duration_ms": 160000,
+      "name": "Kaiken Varalta",
+      "url": "https://open.spotify.com/track/7dEpX4PWydhR3aCh0AqX1r"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Everyday Is Christmas (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
@@ -565,7 +353,55 @@
       "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Mansion Music",
+        "url": "https://open.spotify.com/album/3OHRVdYcu2pavk5YNz73py"
+      },
+      "artists": [
+        {
+          "name": "Isac Elliot",
+          "url": "https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D"
+        }
+      ],
+      "duration_ms": 161632,
+      "name": "Ai Ett\u00e4",
+      "url": "https://open.spotify.com/track/1Vwf1BpWT7FPLMFfp1mvTH"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Aamuisin (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
+        "url": "https://open.spotify.com/album/5L2E7CtIIb8pkH0gnUmXwp"
+      },
+      "artists": [
+        {
+          "name": "Ares",
+          "url": "https://open.spotify.com/artist/1iRlPYW9AnnyLTPfy53Mj9"
+        }
+      ],
+      "duration_ms": 155319,
+      "name": "Aamuisin (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
+      "url": "https://open.spotify.com/track/7ddfdffGUGVSU0KkPNq4OW"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "ja nyt m\u00e4 kerron",
+        "url": "https://open.spotify.com/album/46lkq3OXx2m7Zg73moGm2p"
+      },
+      "artists": [
+        {
+          "name": "Mirella",
+          "url": "https://open.spotify.com/artist/5m8QXFAKCuty66pOzy9aPZ"
+        }
+      ],
+      "duration_ms": 120641,
+      "name": "Yh\u00e4 m\u00e4",
+      "url": "https://open.spotify.com/track/4bpDCtLjLfUKIoJl1XMBCz"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Joulun kanssas jaan (feat. Cantores Minores)",
         "url": "https://open.spotify.com/album/4hUrMPSpOYKLtDqdi8zlOS"
@@ -585,23 +421,95 @@
       "url": "https://open.spotify.com/track/3RCxl6HWK4ADOzMbY8FZCw"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
-        "name": "Sinfoniaa",
-        "url": "https://open.spotify.com/album/4x5w1WOBRdtc2rPEbbZMu2"
+        "name": "Love, Haav",
+        "url": "https://open.spotify.com/album/42reNGust8mUka40d3e4On"
+      },
+      "artists": [
+        {
+          "name": "Lauri Haav",
+          "url": "https://open.spotify.com/artist/4cmLVUbkth6BauCptSGKsV"
+        }
+      ],
+      "duration_ms": 180918,
+      "name": "Love, Haav",
+      "url": "https://open.spotify.com/track/0zpKZln4ggP1LjtOF3461O"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Housewife",
+        "url": "https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl"
+      },
+      "artists": [
+        {
+          "name": "Tate McRae",
+          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+        }
+      ],
+      "duration_ms": 208810,
+      "name": "Housewife",
+      "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Love, Haav",
+        "url": "https://open.spotify.com/album/42reNGust8mUka40d3e4On"
+      },
+      "artists": [
+        {
+          "name": "Lauri Haav",
+          "url": "https://open.spotify.com/artist/4cmLVUbkth6BauCptSGKsV"
+        }
+      ],
+      "duration_ms": 187683,
+      "name": "\u00c4l\u00e4 pyyd\u00e4 mua j\u00e4\u00e4m\u00e4\u00e4n",
+      "url": "https://open.spotify.com/track/5nnaEXAvrKTh5gDNQI1gLz"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Eilinen",
+        "url": "https://open.spotify.com/album/6WkkWAkmMiUVyTnP5HlZw5"
       },
       "artists": [
         {
           "name": "Isac Elliot",
           "url": "https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D"
+        },
+        {
+          "name": "Ares",
+          "url": "https://open.spotify.com/artist/1iRlPYW9AnnyLTPfy53Mj9"
         }
       ],
-      "duration_ms": 187000,
-      "name": "Sinfoniaa",
-      "url": "https://open.spotify.com/track/4gXjGeJjVmDeBHkecLGxTr"
+      "duration_ms": 180967,
+      "name": "Eilinen",
+      "url": "https://open.spotify.com/track/0aHcABXSM7RSlBCqo1xZ5m"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Mansion Music",
+        "url": "https://open.spotify.com/album/3OHRVdYcu2pavk5YNz73py"
+      },
+      "artists": [
+        {
+          "name": "Isac Elliot",
+          "url": "https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D"
+        },
+        {
+          "name": "Mirella",
+          "url": "https://open.spotify.com/artist/5m8QXFAKCuty66pOzy9aPZ"
+        }
+      ],
+      "duration_ms": 205000,
+      "name": "Palamaan",
+      "url": "https://open.spotify.com/track/5oOeg8tJgIl4y2YFCj4tId"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "soittorasia",
         "url": "https://open.spotify.com/album/49lFM84P2mYvVgbDWvDdZu"
@@ -617,7 +525,23 @@
       "url": "https://open.spotify.com/track/5enVWJXH9X2Biou4niupoJ"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Sinfoniaa",
+        "url": "https://open.spotify.com/album/4x5w1WOBRdtc2rPEbbZMu2"
+      },
+      "artists": [
+        {
+          "name": "Isac Elliot",
+          "url": "https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D"
+        }
+      ],
+      "duration_ms": 187000,
+      "name": "Sinfoniaa",
+      "url": "https://open.spotify.com/track/4gXjGeJjVmDeBHkecLGxTr"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Vois kelle vaan tapahtuu",
         "url": "https://open.spotify.com/album/6c9vGT17RYPJkpB6bRMhY2"
@@ -633,7 +557,7 @@
       "url": "https://open.spotify.com/track/1yF0HQ69NGrhCXvK25aLDK"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Asento",
         "url": "https://open.spotify.com/album/71NH09eNnUzzFDFVDHiBwd"
@@ -649,23 +573,39 @@
       "url": "https://open.spotify.com/track/5ITKYk4TMZM6a93koasyw5"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
-        "name": "Suomi Finland perkele",
-        "url": "https://open.spotify.com/album/6Zu9ZkHNYynKSzQiOf0sPm"
+        "name": "Christmas",
+        "url": "https://open.spotify.com/album/3CKVXhODttZebJAzjUs2un"
       },
       "artists": [
         {
-          "name": "Arttu Wiskari",
-          "url": "https://open.spotify.com/artist/3XqH4FcUOrw2gw7L3BBaDn"
+          "name": "Michael Bubl\u00e9",
+          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
         }
       ],
-      "duration_ms": 205720,
-      "name": "Kahvihuoneen hiljainen hetki",
-      "url": "https://open.spotify.com/track/5igENogZqNUcswRMNZzOav"
+      "duration_ms": 206639,
+      "name": "It's Beginning to Look a Lot like Christmas",
+      "url": "https://open.spotify.com/track/0lLdorYw7lVrJydTINhWdI"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Wrapped In Red",
+        "url": "https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ"
+      },
+      "artists": [
+        {
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "duration_ms": 229638,
+      "name": "Underneath the Tree",
+      "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "ja nyt m\u00e4 kerron",
         "url": "https://open.spotify.com/album/46lkq3OXx2m7Zg73moGm2p"
@@ -681,7 +621,7 @@
       "url": "https://open.spotify.com/track/6XYB3HVpHrBRDw0rnwmbpP"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Uskomaton (feat. Sara Bee)",
         "url": "https://open.spotify.com/album/2vg9UFL6IHsCnkXJpjahrR"
@@ -701,7 +641,43 @@
       "url": "https://open.spotify.com/track/5x4GppUgT7BfL5KH2bgxLo"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
+        "url": "https://open.spotify.com/album/3wivyOdotHWZ9dcuXMjPKT"
+      },
+      "artists": [
+        {
+          "name": "Bobby Helms",
+          "url": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
+        }
+      ],
+      "duration_ms": 130973,
+      "name": "Jingle Bell Rock",
+      "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Suomalaista k\u00e4sity\u00f6t\u00e4 (feat. costee)",
+        "url": "https://open.spotify.com/album/6fC4lXhQhc5YUtDuRKpAvy"
+      },
+      "artists": [
+        {
+          "name": "Tupe.",
+          "url": "https://open.spotify.com/artist/4yJlK8mRoESpFoPq3sOAi5"
+        },
+        {
+          "name": "costee",
+          "url": "https://open.spotify.com/artist/3I4GcOB25cSJHa9d7Bsgji"
+        }
+      ],
+      "duration_ms": 169519,
+      "name": "Suomalaista k\u00e4sity\u00f6t\u00e4 (feat. costee)",
+      "url": "https://open.spotify.com/track/4O5OVOlovqTX7oCjfAqufd"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Herkkisten liiga",
         "url": "https://open.spotify.com/album/4RkusM584xfB3xMgyufXzt"
@@ -721,10 +697,10 @@
       "url": "https://open.spotify.com/track/5AcEKHR3zXgnYUvA6FMan9"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
-        "name": "Razorblade Romance",
-        "url": "https://open.spotify.com/album/36tz5XLSdscEvXvzWQwSXv"
+        "name": "Razorblade Romance (Deluxe Remastered Edition)",
+        "url": "https://open.spotify.com/album/7tRL0nif9woiO3r7iLl3iD"
       },
       "artists": [
         {
@@ -732,48 +708,12 @@
           "url": "https://open.spotify.com/artist/74aLweE8FHHf4yN5TWv1GM"
         }
       ],
-      "duration_ms": 216773,
-      "name": "Join Me - Razorblade Mix",
-      "url": "https://open.spotify.com/track/0d510tdfPL5wEdjUDe9CjH"
+      "duration_ms": 216744,
+      "name": "Join Me In Death",
+      "url": "https://open.spotify.com/track/089jl361OtZ6VpYvhgPiTS"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Burn This Shit Down (from GTAVI: The Album)",
-        "url": "https://open.spotify.com/album/0jgRjaxbK29djrWFc8qcTN"
-      },
-      "artists": [
-        {
-          "name": "Travis Scott",
-          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        }
-      ],
-      "duration_ms": 260000,
-      "name": "Burn This Shit Down (from GTAVI: The Album)",
-      "url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Love, Haav",
-        "url": "https://open.spotify.com/album/42reNGust8mUka40d3e4On"
-      },
-      "artists": [
-        {
-          "name": "Lauri Haav",
-          "url": "https://open.spotify.com/artist/4cmLVUbkth6BauCptSGKsV"
-        }
-      ],
-      "duration_ms": 206039,
-      "name": "Jouluks sun luo",
-      "url": "https://open.spotify.com/track/0b7AhVXBUFMi76rsIjlHym"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Mansion Music",
         "url": "https://open.spotify.com/album/3OHRVdYcu2pavk5YNz73py"
@@ -789,43 +729,23 @@
       "url": "https://open.spotify.com/track/39lVGCV5FERL8pkx2lxCUw"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
-        "name": "Vanhasta Uuteen",
-        "url": "https://open.spotify.com/album/276dY1fRnOuBfSGA5w7Mfb"
+        "name": "Santa Tell Me",
+        "url": "https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97"
       },
       "artists": [
         {
-          "name": "Isac Elliot",
-          "url": "https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D"
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         }
       ],
-      "duration_ms": 182348,
-      "name": "Ehk\u00e4 Se Siit\u00e4",
-      "url": "https://open.spotify.com/track/30McQzUzWjcZbqQbW3Smd3"
+      "duration_ms": 204093,
+      "name": "Santa Tell Me",
+      "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
-      "album": {
-        "name": "Kampanja",
-        "url": "https://open.spotify.com/album/4OqaZNdrul5eo3CKHRpKi2"
-      },
-      "artists": [
-        {
-          "name": "Axel Kala",
-          "url": "https://open.spotify.com/artist/4efs3AqHijagPC7sFYksBD"
-        },
-        {
-          "name": "Dw",
-          "url": "https://open.spotify.com/artist/15Z5mFdFBkUbtTZhI0DDVP"
-        }
-      ],
-      "duration_ms": 225612,
-      "name": "Kampanja",
-      "url": "https://open.spotify.com/track/6964mFfrgFllDZvTzDpOUD"
-    },
-    {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Vain El\u00e4m\u00e4\u00e4 kausi 17",
         "url": "https://open.spotify.com/album/1u0p4T0YtBeJtj6O370tvV"
@@ -841,7 +761,7 @@
       "url": "https://open.spotify.com/track/0p8RJtdOUtXdEPWn25COh7"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
         "name": "Vois kelle vaan tapahtuu",
         "url": "https://open.spotify.com/album/6c9vGT17RYPJkpB6bRMhY2"
@@ -857,36 +777,100 @@
       "url": "https://open.spotify.com/track/6C4PcSWun3Wp5WPSHfGNt6"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
-        "name": "Naapurinpoikii",
-        "url": "https://open.spotify.com/album/4TaSm7CcxSlCOeUj1I3QQU"
+        "name": "Love, Haav",
+        "url": "https://open.spotify.com/album/42reNGust8mUka40d3e4On"
       },
       "artists": [
         {
-          "name": "Senya",
-          "url": "https://open.spotify.com/artist/49OC47dLyKYSl2EPaZLUaO"
+          "name": "Lauri Haav",
+          "url": "https://open.spotify.com/artist/4cmLVUbkth6BauCptSGKsV"
         }
       ],
-      "duration_ms": 160424,
-      "name": "Naapurinpoikii",
-      "url": "https://open.spotify.com/track/0bhVYNBa8fkvunXTc9euDd"
+      "duration_ms": 206039,
+      "name": "Jouluks sun luo",
+      "url": "https://open.spotify.com/track/0b7AhVXBUFMi76rsIjlHym"
     },
     {
-      "added_at": "2026-11-28 14:33:43",
+      "added_at": "2026-11-29 14:47:07",
       "album": {
-        "name": "Spotlight",
-        "url": "https://open.spotify.com/album/6VwTeoRtfBmQttXOKaSEUq"
+        "name": "L\u00e4he vaa",
+        "url": "https://open.spotify.com/album/7wRYGp6Ue3mPBcgP6JUPp4"
       },
       "artists": [
         {
-          "name": "Lage",
-          "url": "https://open.spotify.com/artist/7zakYXqhliziu6I44dJa9c"
+          "name": "Mikael Gabriel",
+          "url": "https://open.spotify.com/artist/79Pc4RR5E625J7dK543jDw"
         }
       ],
-      "duration_ms": 158833,
-      "name": "Spotlight",
-      "url": "https://open.spotify.com/track/3ZJD0WtycqCumq58Lrpdiu"
+      "duration_ms": 196941,
+      "name": "L\u00e4he vaa",
+      "url": "https://open.spotify.com/track/5i03WoOVAKnWiLFDDrd25I"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Vanhasta Uuteen",
+        "url": "https://open.spotify.com/album/276dY1fRnOuBfSGA5w7Mfb"
+      },
+      "artists": [
+        {
+          "name": "Isac Elliot",
+          "url": "https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D"
+        }
+      ],
+      "duration_ms": 182348,
+      "name": "Ehk\u00e4 Se Siit\u00e4",
+      "url": "https://open.spotify.com/track/30McQzUzWjcZbqQbW3Smd3"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Kaikki joululaulut",
+        "url": "https://open.spotify.com/album/0kok7W3X1uBA15CtXAD1KU"
+      },
+      "artists": [
+        {
+          "name": "Suvi Ter\u00e4sniska",
+          "url": "https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS"
+        }
+      ],
+      "duration_ms": 277493,
+      "name": "Tulkoon joulu",
+      "url": "https://open.spotify.com/track/1TlGXGGjMlV1pQI59Qb6kM"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "starseed",
+        "url": "https://open.spotify.com/album/0VUd4XVqLzcLlp6rez60Eb"
+      },
+      "artists": [
+        {
+          "name": "louna0nline",
+          "url": "https://open.spotify.com/artist/363l8KbAMnNgWeNfH9m6Jy"
+        }
+      ],
+      "duration_ms": 147562,
+      "name": "m0ti0n",
+      "url": "https://open.spotify.com/track/7nGWL3vuWsBnGiRB7NybNZ"
+    },
+    {
+      "added_at": "2026-11-29 14:47:07",
+      "album": {
+        "name": "Feliz Navidad",
+        "url": "https://open.spotify.com/album/3No96PtEFyRfX1oELmZTPu"
+      },
+      "artists": [
+        {
+          "name": "Jos\u00e9 Feliciano",
+          "url": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF"
+        }
+      ],
+      "duration_ms": 181794,
+      "name": "Feliz Navidad",
+      "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972"
     }
   ],
   "unique_name": "Top 50 - Finland",

@@ -1,12 +1,12 @@
 {
   "description": "This is Bj\u00f6rk. The essential tracks, all in one playlist.",
-  "num_followers": 157820,
+  "num_followers": 157841,
   "original_name": "This Is Bj\u00f6rk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awjIAAAAAADmk0a+37nS/fO1oZZVgkra",
+  "snapshot_id": "awoZgAAAAAAFHegZVKtVSgwGrb9BRx4s",
   "tracks": [
     {
       "added_at": null,
@@ -655,18 +655,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pagan Poetry",
-        "url": "https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ"
+        "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
+        "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
       },
       "artists": [
         {
           "name": "Bj\u00f6rk",
           "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        },
+        {
+          "name": "The Hamrahl\u00ed\u00f0 Choir",
+          "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 146200,
-      "name": "Batabid",
-      "url": "https://open.spotify.com/track/4mMqCZWbXNqY3xkJfjta0g"
+      "duration_ms": 147169,
+      "name": "Sonnets Unrealities XI - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/0puyr1QOK8r4pwIKVnKLmM"
     },
     {
       "added_at": null,
@@ -687,6 +691,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Pagan Poetry",
+        "url": "https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 146200,
+      "name": "Batabid",
+      "url": "https://open.spotify.com/track/4mMqCZWbXNqY3xkJfjta0g"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Fossora",
         "url": "https://open.spotify.com/album/6ZY51GqMbhN0Xlc91bNGX9"
       },
@@ -703,6 +723,26 @@
       "duration_ms": 286903,
       "name": "Atopos",
       "url": "https://open.spotify.com/track/3EdZdybDWDlGC0KumeGrqc"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
+        "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        },
+        {
+          "name": "The Hamrahl\u00ed\u00f0 Choir",
+          "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
+        }
+      ],
+      "duration_ms": 286503,
+      "name": "Vertebr\u00e6 by Vertebr\u00e6 - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/3uYVJZvFfCRGxnYNFkfPN0"
     },
     {
       "added_at": null,
@@ -739,22 +779,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pagan Poetry",
-        "url": "https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 205506,
-      "name": "Domestica",
-      "url": "https://open.spotify.com/track/45r7XddgDSbaWuG7J1N9rf"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "It's In Our Hands, Vol. 1",
         "url": "https://open.spotify.com/album/7IvjcEpEvLFyKHdVitHznU"
       },
@@ -767,6 +791,22 @@
       "duration_ms": 257519,
       "name": "It's In Our Hands",
       "url": "https://open.spotify.com/track/4ees9PXZMGc8kd7yICKHfG"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Pagan Poetry",
+        "url": "https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 205506,
+      "name": "Domestica",
+      "url": "https://open.spotify.com/track/45r7XddgDSbaWuG7J1N9rf"
     },
     {
       "added_at": null,
@@ -819,42 +859,6 @@
       "duration_ms": 306400,
       "name": "Mutual Core",
       "url": "https://open.spotify.com/track/2A2I0ArIeOv3UfRmDu2UTV"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Fossora",
-        "url": "https://open.spotify.com/album/6ZY51GqMbhN0Xlc91bNGX9"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        },
-        {
-          "name": "Kasimyn",
-          "url": "https://open.spotify.com/artist/2q51gH6fgmHILYSIfsVkU5"
-        }
-      ],
-      "duration_ms": 259064,
-      "name": "Fossora",
-      "url": "https://open.spotify.com/track/0hz1UrqsuZMGVDv7zjXBaK"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Volta",
-        "url": "https://open.spotify.com/album/7GPUv9pYrpvNMtupwuNh9x"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 253453,
-      "name": "Declare Independence",
-      "url": "https://open.spotify.com/track/2ggYtCBapu8Oo6UyECsvsG"
     }
   ],
   "unique_name": "This Is Bj\u00f6rk",

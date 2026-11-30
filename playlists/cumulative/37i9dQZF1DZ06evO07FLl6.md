@@ -4,7 +4,7 @@
 
 > This is Miles Davis\. The essential tracks, all in one playlist.
 
-94 songs - 8 hr 2 min
+95 songs - 8 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -78,7 +78,8 @@
 | [On Green Dolphin Street \(feat\. John Coltrane, Cannonball Adderley & Bill Evans\)](https://open.spotify.com/track/0tUq1zaYNoV6ZiYRU2bjqf) | [Miles Davis](https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4), [John Coltrane](https://open.spotify.com/artist/2hGh5VOeeqimQFxqXvfCUf), [Cannonball Adderley](https://open.spotify.com/artist/5v74mT11KGJqadf9sLw4dA), [Bill Evans](https://open.spotify.com/artist/4jXfFzeP66Zy67HM2mvIIF) | [Kind Of Blue \(Legacy Edition\)](https://open.spotify.com/album/4sb0eMpDn3upAFfyi4q2rw) | 9:49 | 2026-08-19 |  |
 | [Out Of Nowhere](https://open.spotify.com/track/5cA3pwT15ubAZeJR0gRppU) | [Miles Davis](https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4) | [Embraceable](https://open.spotify.com/album/2j5GUDLnu0vbZCK1fgHo7c) | 4:03 | 2025-10-29 | 2026-09-10 |
 | [Rubberband of Life \(feat\. Ledisi\)](https://open.spotify.com/track/2cKH6blsLnE8oEEmAu34YB) | [Miles Davis](https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4), [Ledisi](https://open.spotify.com/artist/60ciIY5MouLc2Y9n34DJdA) | [Rubberband](https://open.spotify.com/album/0m3hXmvbvwjpIXai7HOWys) | 5:44 | 2026-08-26 | 2026-11-25 |
-| [Seven Steps to Heaven \(2023 Remaster\)](https://open.spotify.com/track/2PiU9VQ0VrJnv6EciQTC09) | [Miles Davis](https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4) | [Seven Steps To Heaven \(2023 Remaster\)](https://open.spotify.com/album/625H2ZomGelxwZcrpFqLA7) | 6:25 | 2026-08-13 |  |
+| [Sanctuary \- Live In Copenhagen, 1969](https://open.spotify.com/track/1yfoBfkEc521QCTfDo9LII) | [Miles Davis](https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4) | [Copenhagen Live 1969](https://open.spotify.com/album/5u2GQJjGMJJILgFQGUS87A) | 3:42 | 2026-11-30 |  |
+| [Seven Steps to Heaven \(2023 Remaster\)](https://open.spotify.com/track/2PiU9VQ0VrJnv6EciQTC09) | [Miles Davis](https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4) | [Seven Steps To Heaven \(2023 Remaster\)](https://open.spotify.com/album/625H2ZomGelxwZcrpFqLA7) | 6:25 | 2026-08-13 | 2026-11-30 |
 | [So What \(feat\. John Coltrane, Cannonball Adderley & Bill Evans\)](https://open.spotify.com/track/4vLYewWIvqHfKtJDk8c8tq) | [Miles Davis](https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4), [John Coltrane](https://open.spotify.com/artist/2hGh5VOeeqimQFxqXvfCUf), [Cannonball Adderley](https://open.spotify.com/artist/5v74mT11KGJqadf9sLw4dA), [Bill Evans](https://open.spotify.com/artist/4jXfFzeP66Zy67HM2mvIIF) | [Kind Of Blue \(Legacy Edition\)](https://open.spotify.com/album/4sb0eMpDn3upAFfyi4q2rw) | 9:22 | 2025-07-20 |  |
 | [Solar \- Remastered 2025](https://open.spotify.com/track/5t6nLSgJM6fxYHX8tqNCTz) | [Miles Davis](https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4) | [Walkin' \(Remastered 2025\)](https://open.spotify.com/album/646s3T4GmTP5rfamjWxHYo) | 4:45 | 2025-07-20 |  |
 | [Someday My Prince Will Come \(feat\. John Coltrane, Hank Mobley, Wynton Kelly, Paul Chambers & Jimmy Cobb\)](https://open.spotify.com/track/0PHqHvmg4TIaANfbsvDMTR) | [Miles Davis](https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4), [John Coltrane](https://open.spotify.com/artist/2hGh5VOeeqimQFxqXvfCUf), [Hank Mobley](https://open.spotify.com/artist/5cbutZUQE7SUCA6MsEMbBv), [Wynton Kelly](https://open.spotify.com/artist/5ncBRFyyylFng7kQJaRXN0), [Paul Chambers](https://open.spotify.com/artist/0M1UOBJZ9tcKJbrbnVlHZG), [Jimmy Cobb](https://open.spotify.com/artist/7KLg0R9RSUabK2CG2MTbBJ) | [Someday My Prince Will Come](https://open.spotify.com/album/68A4o4tkirJRFYbO9Ag0YZ) | 9:02 | 2025-07-20 |  |

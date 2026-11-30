@@ -1,12 +1,12 @@
 {
   "description": "This is The Cure. The essential tracks, all in one playlist.",
-  "num_followers": 625010,
+  "num_followers": 625058,
   "original_name": "This Is The Cure",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awjIAAAAAAB2dhCB1n7JO543fSDfJyiI",
+  "snapshot_id": "awoZgAAAAADi6eL1m3vkKh2VQ2vO4Gs5",
   "tracks": [
     {
       "added_at": null,
@@ -651,22 +651,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Hunger Games: Sunrise on the Reaping - The Album",
-        "url": "https://open.spotify.com/album/1XVsmx5SwHTXEowtD5T22L"
+        "name": "Pornography",
+        "url": "https://open.spotify.com/album/0qJ30kPyjNkKjtV5h0JpHm"
       },
       "artists": [
         {
           "name": "The Cure",
           "url": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s"
-        },
-        {
-          "name": "The Hunger Games",
-          "url": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
         }
       ],
-      "duration_ms": 403974,
-      "name": "Alone (Live in Berlin 2022)",
-      "url": "https://open.spotify.com/track/0gCTnhDM7BgFC49DL53mwS"
+      "duration_ms": 304640,
+      "name": "A Strange Day",
+      "url": "https://open.spotify.com/track/6Gy6FSCOVFKhB8XcfgaF3D"
     },
     {
       "added_at": null,
@@ -680,9 +676,9 @@
           "url": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s"
         }
       ],
-      "duration_ms": 283880,
-      "name": "Last Dance - Remastered",
-      "url": "https://open.spotify.com/track/5wogpGnbWL89uAlRviQWJL"
+      "duration_ms": 258346,
+      "name": "Closedown - Remastered 2010",
+      "url": "https://open.spotify.com/track/0WVwKob5LPld3ywrxcHJnE"
     },
     {
       "added_at": null,
@@ -703,18 +699,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pornography",
-        "url": "https://open.spotify.com/album/0qJ30kPyjNkKjtV5h0JpHm"
+        "name": "The Hunger Games: Sunrise on the Reaping - The Album",
+        "url": "https://open.spotify.com/album/1XVsmx5SwHTXEowtD5T22L"
       },
       "artists": [
         {
           "name": "The Cure",
           "url": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s"
+        },
+        {
+          "name": "The Hunger Games",
+          "url": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
         }
       ],
-      "duration_ms": 304640,
-      "name": "A Strange Day",
-      "url": "https://open.spotify.com/track/6Gy6FSCOVFKhB8XcfgaF3D"
+      "duration_ms": 403974,
+      "name": "Alone (Live in Berlin 2022)",
+      "url": "https://open.spotify.com/track/0gCTnhDM7BgFC49DL53mwS"
     },
     {
       "added_at": null,
@@ -744,9 +744,9 @@
           "url": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s"
         }
       ],
-      "duration_ms": 258346,
-      "name": "Closedown - Remastered 2010",
-      "url": "https://open.spotify.com/track/0WVwKob5LPld3ywrxcHJnE"
+      "duration_ms": 283880,
+      "name": "Last Dance - Remastered",
+      "url": "https://open.spotify.com/track/5wogpGnbWL89uAlRviQWJL"
     },
     {
       "added_at": null,

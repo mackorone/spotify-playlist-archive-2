@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX089MWxS7QW5.md) - [plain]
 
 > 한국 R&B\. The new & fresh K\-R&B is here\. \(Cover: DPR ARTIC\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,693 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,702 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX089MWxS7QW5.md) - [plain]
 | 2 | [gray.](https://open.spotify.com/track/7iK734P6I0CaoCCgsQ85XA) | [RYUL](https://open.spotify.com/artist/6NA2UPZOjtjgrd4aCEiscq) | [gray.](https://open.spotify.com/album/1Mu7tv5MRckeQFDuJmkqs3) | 2:33 |
 | 3 | [pinocchio </3](https://open.spotify.com/track/4iwx0ZQJGQLNoWb6leVUId) | [Aden](https://open.spotify.com/artist/4UDCQ7Ef3OTa8jd1SzXIsv), [ILHOON](https://open.spotify.com/artist/7McwKT2tZl8LMXUQRH3YDM) | [pinocchio </3](https://open.spotify.com/album/1U1h0uxh91FB2jnijKKJQc) | 3:10 |
 | 4 | [Goodbye \(Feat\. Chilloop, Giwon\)](https://open.spotify.com/track/5YCypmKsbiGOlQXESeJcbZ) | [BAN ESTIN](https://open.spotify.com/artist/3VphqJqtfCgQT3Sc5spgUR), [Chilloop](https://open.spotify.com/artist/7u0b8Vd18XwLszUhjYTI2M), [Giwon](https://open.spotify.com/artist/0p3SJn2qPmo3A4Yby7XIxV) | [Goodbye \(Feat\. Chilloop, Giwon\)](https://open.spotify.com/album/2dVeiC3XoopZA5kqp8AAyd) | 2:20 |
-| 5 | [Tell you](https://open.spotify.com/track/7nk3lcsPBYyMmCGNYuvxUW) | [Meenoi](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH) | [Tell you](https://open.spotify.com/album/1XIO6lP4hZsKAFTbgkS9TC) | 3:41 |
+| 5 | [Tell you](https://open.spotify.com/track/7nk3lcsPBYyMmCGNYuvxUW) | [Meenoi](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH) | [Tell you](https://open.spotify.com/album/1XIO6lP4hZsKAFTbgkS9TC) | 3:19 |
 | 6 | [TTM \(Talk To Me\)](https://open.spotify.com/track/1ThAHQYjggDUo3A5E6Hofb) | [KATIE](https://open.spotify.com/artist/2nDC4PH8XE1gHeeAxVLXRO) | [2.0+](https://open.spotify.com/album/6iZNFtJVknqqQ9HOOUQaSJ) | 2:26 |
 | 7 | [TRUE](https://open.spotify.com/track/4Z48oKDFQEkx6xL1vDoluJ) | [aiai](https://open.spotify.com/artist/5lrByYTqlHSUHEg6hsMakl), [homs](https://open.spotify.com/artist/4jb43XkP3Qog5XuO1LZMgF) | [QUIZ](https://open.spotify.com/album/7wfJxaKT84qysk2yQyNCXw) | 4:49 |
 | 8 | [Ddung Ddang Ddung Ddang!](https://open.spotify.com/track/2ZhC7eHygocSl9PMvlQvTP) | [YECHAN](https://open.spotify.com/artist/0ECjzwXONQbrKyswxTy3mr) | [Little Country Bookshop](https://open.spotify.com/album/5LLw13hEu9hdRlCBCeTJpr) | 4:06 |

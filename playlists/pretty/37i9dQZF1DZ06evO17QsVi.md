@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO17QsVi.md) - [plain]
 
 > This is 2Pac\. The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,241,706 likes - 50 songs - 3 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,241,760 likes - 50 songs - 3 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,10 +39,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO17QsVi.md) - [plain]
 | 29 | [My Block \- Nitty Remix](https://open.spotify.com/track/2qcllSUyD3gKbfh9NEjARW) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh) | [Better Dayz](https://open.spotify.com/album/5tue3HeaFm6XHyYXhI1kww) | 5:22 |
 | 30 | [Old School](https://open.spotify.com/track/4GGbJ60q5HIN8wKOp9Xabz) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh) | [Me Against The World](https://open.spotify.com/album/3OrucS4sHv6Bl9GS4rafEk) | 4:39 |
 | 31 | [Thug Luv \(feat\. 2pac\)](https://open.spotify.com/track/62SqHqTAndm0pqZ8oVvlkb) | [Bone Thugs\-N\-Harmony](https://open.spotify.com/artist/5spEJXLwD1sKUdC2bnOHPg), [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh) | [The Art of War: World War 2](https://open.spotify.com/album/4CDSLpg1NCcgePObnRGTEx) | 5:07 |
-| 32 | [Loyal To The Game](https://open.spotify.com/track/3iNzFuZPs4va5EUrpAFiYt) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh), [50 Cent](https://open.spotify.com/artist/3q7HBObVc0L8jNeTe5Gofh), [Lloyd Banks](https://open.spotify.com/artist/3vDUJHQtqT3jFRZ2ECXDTi), [Young Buck](https://open.spotify.com/artist/4pr7J7wzgObkE3DD3Izi7q) | [Loyal To The Game](https://open.spotify.com/album/33lk2GnP8cJzl7cd1OJrXn) | 3:23 |
+| 32 | [Still Ballin' \- Nitty Remix](https://open.spotify.com/track/5vU53TPzhzovjUL0oXoxZp) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh), [Trick Daddy](https://open.spotify.com/artist/12FHARd9fY0Tu0ila4Ua25) | [Runnin' \(Dying To Live\)](https://open.spotify.com/album/0BwYq5h0gwbULEfhE10iA7) | 2:49 |
 | 33 | [When We Ride On Our Enemies \- Briss Remix](https://open.spotify.com/track/5XI5tzAbzrhkGtLukDTDSG) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh) | [Better Dayz](https://open.spotify.com/album/5tue3HeaFm6XHyYXhI1kww) | 2:54 |
 | 34 | [Temptations](https://open.spotify.com/track/1PU3Hy2uNXmWGDe9gh4Ukb) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh) | [Me Against The World](https://open.spotify.com/album/3OrucS4sHv6Bl9GS4rafEk) | 5:00 |
-| 35 | [Still Ballin' \- Nitty Remix](https://open.spotify.com/track/5vU53TPzhzovjUL0oXoxZp) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh), [Trick Daddy](https://open.spotify.com/artist/12FHARd9fY0Tu0ila4Ua25) | [Runnin' \(Dying To Live\)](https://open.spotify.com/album/0BwYq5h0gwbULEfhE10iA7) | 2:49 |
+| 35 | [Loyal To The Game](https://open.spotify.com/track/3iNzFuZPs4va5EUrpAFiYt) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh), [50 Cent](https://open.spotify.com/artist/3q7HBObVc0L8jNeTe5Gofh), [Lloyd Banks](https://open.spotify.com/artist/3vDUJHQtqT3jFRZ2ECXDTi), [Young Buck](https://open.spotify.com/artist/4pr7J7wzgObkE3DD3Izi7q) | [Loyal To The Game](https://open.spotify.com/album/33lk2GnP8cJzl7cd1OJrXn) | 3:23 |
 | 36 | [When Thugz Cry](https://open.spotify.com/track/69roVs81cxmHJQ84vfqKKv) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh) | [Until The End Of Time](https://open.spotify.com/album/0uT4bCZS9o5C1ThDa2VxpV) | 4:22 |
 | 37 | [Starin' Through My Rear View](https://open.spotify.com/track/0hSpXZZzZakniKCgAFQjLi) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh) | [Gang Related \(The Soundtrack\)](https://open.spotify.com/album/5iqST54O6TuS2703794jwj) | 5:13 |
 | 38 | [It Ain't Easy](https://open.spotify.com/track/6pFfeJceBPGdzTOGgUcLWZ) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh) | [Me Against The World](https://open.spotify.com/album/3OrucS4sHv6Bl9GS4rafEk) | 4:53 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO17QsVi.md) - [plain]
 | 49 | [Living in Pain \(feat\. 2Pac, Mary J\. Blige & Nas\)](https://open.spotify.com/track/37ZBmAekfkMcg6TQSo1fkL) | [The Notorious B.I.G.](https://open.spotify.com/artist/5me0Irg2ANcsgc93uaYrpb), [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh), [Mary J\. Blige](https://open.spotify.com/artist/1XkoF8ryArs86LZvFOkbyr), [Nas](https://open.spotify.com/artist/20qISvAhX20dpIbOOzGK3q) | [Duets: The Final Chapter](https://open.spotify.com/album/2M6rjUsC2T3KJ8Ku2uTTQG) | 4:01 |
 | 50 | [Unconditional Love](https://open.spotify.com/track/2boK2MX9CknrZyAQ8vlKHl) | [2Pac](https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh) | [Greatest Hits](https://open.spotify.com/album/1WBZyULtlANBKed7Zf9cDP) | 3:58 |
 
-Snapshot ID: `awjIAAAAAABxykOPFnIHvJz2+N4yXOzQ`
+Snapshot ID: `awoZgAAAAAB29pSP9t5cyn20oy3qZZWd`

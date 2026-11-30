@@ -1091,6 +1091,24 @@
     },
     {
       "album": {
+        "name": "calm",
+        "url": "https://open.spotify.com/album/2EiysMwQFfFv0RLfDk6hze"
+      },
+      "artists": [
+        {
+          "name": "Vancouver Sleep Clinic",
+          "url": "https://open.spotify.com/artist/77BznF1Dr1k5KyEZ6Nn3jB"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 286264,
+      "name": "calm",
+      "url": "https://open.spotify.com/track/4lM4AKbFLBVvZ9ZNnBuOv8"
+    },
+    {
+      "album": {
         "name": "Candy Eyes",
         "url": "https://open.spotify.com/album/5fvuhLcnFzgiLKAvVUVazX"
       },
@@ -2602,7 +2620,7 @@
       ],
       "date_added": "2025-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 266640,
       "name": "Follow",
       "url": "https://open.spotify.com/track/47NgbR06AR35k3toFdfbdJ"
@@ -3385,6 +3403,28 @@
     },
     {
       "album": {
+        "name": "Forever Young",
+        "url": "https://open.spotify.com/album/3M5nckC9bQo1qV3C968bgL"
+      },
+      "artists": [
+        {
+          "name": "Ruel",
+          "url": "https://open.spotify.com/artist/5xkAtLTf309LAGZTbvULBn"
+        },
+        {
+          "name": "War Child Australia",
+          "url": "https://open.spotify.com/artist/6sUxWZARLpqGR29ZgdmYOr"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155304,
+      "name": "Helplessly Hoping",
+      "url": "https://open.spotify.com/track/67sHJMGdzCQWluBzPw4bOp"
+    },
+    {
+      "album": {
         "name": "Here for you",
         "url": "https://open.spotify.com/album/3TJB3OPxG8fA6pImMWmWHB"
       },
@@ -3880,6 +3920,24 @@
       "duration_ms": 251666,
       "name": "I Know You",
       "url": "https://open.spotify.com/track/71BWZa1liIRyUiuJ3MB66o"
+    },
+    {
+      "album": {
+        "name": "I See Sunsets",
+        "url": "https://open.spotify.com/album/5r4O5IT8tfsxGyF0xQeTTB"
+      },
+      "artists": [
+        {
+          "name": "Winterbourne",
+          "url": "https://open.spotify.com/artist/6ADN6CbxZ0IdI5Btdem7ty"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226000,
+      "name": "I See Sunsets",
+      "url": "https://open.spotify.com/track/698rMOjnqP57TclwLPQoyo"
     },
     {
       "album": {
@@ -5000,7 +5058,7 @@
       ],
       "date_added": "2025-02-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 169610,
       "name": "Lotta Love",
       "url": "https://open.spotify.com/track/2n9y3UtCDmRUD94jlPTJCz"
@@ -7980,7 +8038,7 @@
       ],
       "date_added": "2026-06-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 207702,
       "name": "the way you do",
       "url": "https://open.spotify.com/track/2Sgz95fxgQYxDAS2yKJLGL"
@@ -8298,7 +8356,7 @@
       ],
       "date_added": "2026-09-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 221441,
       "name": "tired eyes",
       "url": "https://open.spotify.com/track/01KdnakFsRqKyGAQBhH4kB"
@@ -8834,6 +8892,24 @@
       "duration_ms": 160667,
       "name": "Well",
       "url": "https://open.spotify.com/track/50bJQnG3wWB64iVe6F007S"
+    },
+    {
+      "album": {
+        "name": "What We Don't Speak",
+        "url": "https://open.spotify.com/album/1jX6CPee4zvnf8dt07o1BR"
+      },
+      "artists": [
+        {
+          "name": "Dustin Tebbutt",
+          "url": "https://open.spotify.com/artist/0z9hynUsIjf0ddI4uHqPWX"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 289042,
+      "name": "What We Don't Speak",
+      "url": "https://open.spotify.com/track/2iKdG7DroRpS6rHUFDGztR"
     },
     {
       "album": {

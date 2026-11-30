@@ -2,7 +2,7 @@
 
 ### [Klangphonics Radio](https://open.spotify.com/playlist/37i9dQZF1E4EMdfaADzDUr)
 
-> With Douran, winterburn, After Cooking and more
+> With winterburn, Douran, Mokado and more
 
 411 songs - 1 day 7 hr 35 min
 

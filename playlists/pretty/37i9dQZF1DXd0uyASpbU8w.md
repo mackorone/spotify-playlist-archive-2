@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 
 > New music from Kabza De Small, 6lack & Jhené Aiko, Mfana Touchline, Simmy, Mpho.Wav, BabyDaiz and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 200,446 likes - 85 songs - 6 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 200,567 likes - 85 songs - 6 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

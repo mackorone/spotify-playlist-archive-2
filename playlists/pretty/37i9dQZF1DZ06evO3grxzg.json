@@ -1,12 +1,12 @@
 {
   "description": "This is Danna Paola. The essential tracks, all in one playlist.",
-  "num_followers": 232980,
+  "num_followers": 232971,
   "original_name": "This Is Danna Paola",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awjIAAAAAAD5GVbjmHioQ3S+sqLrtNkr",
+  "snapshot_id": "awoZgAAAAAAodT1TONfShf5CUmaK07bU",
   "tracks": [
     {
       "added_at": null,
@@ -731,8 +731,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Yo Soy Tu Amigo Fiel",
-        "url": "https://open.spotify.com/album/0TykxykA5BGj2wfR9IleCv"
+        "name": "No Es Cierto",
+        "url": "https://open.spotify.com/album/6EQfZS6wgjOXRCWYn0oJmg"
       },
       "artists": [
         {
@@ -740,13 +740,13 @@
           "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
         },
         {
-          "name": "Aleks Syntek",
-          "url": "https://open.spotify.com/artist/0r8toju2ecKaVtItkzAnNi"
+          "name": "Noel Schajris",
+          "url": "https://open.spotify.com/artist/2uEjXyVi0SA1HPpj3zquXh"
         }
       ],
-      "duration_ms": 183320,
-      "name": "Yo Soy Tu Amigo Fiel",
-      "url": "https://open.spotify.com/track/5yya5hjetMAPzRtZH7hytU"
+      "duration_ms": 225653,
+      "name": "No Es Cierto",
+      "url": "https://open.spotify.com/track/5hl0gS2hIUvHpfPA6UJj9m"
     },
     {
       "added_at": null,
@@ -767,18 +767,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "A Un Beso",
-        "url": "https://open.spotify.com/album/3jYjUm6vUaNsvD3X8FOx03"
+        "name": "Yo Soy Tu Amigo Fiel",
+        "url": "https://open.spotify.com/album/0TykxykA5BGj2wfR9IleCv"
       },
       "artists": [
         {
           "name": "Danna Paola",
           "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        },
+        {
+          "name": "Aleks Syntek",
+          "url": "https://open.spotify.com/artist/0r8toju2ecKaVtItkzAnNi"
         }
       ],
-      "duration_ms": 217000,
-      "name": "A Un Beso",
-      "url": "https://open.spotify.com/track/78syLbUjCTVKBvvNSA8baO"
+      "duration_ms": 183320,
+      "name": "Yo Soy Tu Amigo Fiel",
+      "url": "https://open.spotify.com/track/5yya5hjetMAPzRtZH7hytU"
     },
     {
       "added_at": null,
@@ -843,22 +847,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "No Es Cierto",
-        "url": "https://open.spotify.com/album/6EQfZS6wgjOXRCWYn0oJmg"
+        "name": "A Un Beso",
+        "url": "https://open.spotify.com/album/3jYjUm6vUaNsvD3X8FOx03"
       },
       "artists": [
         {
           "name": "Danna Paola",
           "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
-        },
-        {
-          "name": "Noel Schajris",
-          "url": "https://open.spotify.com/artist/2uEjXyVi0SA1HPpj3zquXh"
         }
       ],
-      "duration_ms": 225653,
-      "name": "No Es Cierto",
-      "url": "https://open.spotify.com/track/5hl0gS2hIUvHpfPA6UJj9m"
+      "duration_ms": 217000,
+      "name": "A Un Beso",
+      "url": "https://open.spotify.com/track/78syLbUjCTVKBvvNSA8baO"
     },
     {
       "added_at": null,

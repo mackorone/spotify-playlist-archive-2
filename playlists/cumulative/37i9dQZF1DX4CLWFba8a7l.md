@@ -4,7 +4,7 @@
 
 > In this house we celebrate Australian music\. Cover: Miss Kaninna, Genesis Owusu, daine, BOY SODA, Tame Impala
 
-813 songs - 1 day 21 hr 35 min
+814 songs - 1 day 21 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -56,6 +56,7 @@
 | [Amsterdam](https://open.spotify.com/track/0rBUDQJtjbXt9DlB6vsfa2) | [total tommy](https://open.spotify.com/artist/2dbSR7CwWSGsMkuKVITKRc) | [Amsterdam](https://open.spotify.com/album/50DndhOZbqv4vg5i19FT8x) | 2:36 | 2024-11-28 | 2024-12-22 |
 | [Ancestors](https://open.spotify.com/track/4dxgtby0I8aUiN46PaxwIH) | [Boy & Bear](https://open.spotify.com/artist/2NqgE99Ll5vOTvmbN7O2R6) | [Tripping Over Time](https://open.spotify.com/album/0Qv7CQ2vU9vcUqqcODFs4i) | 2:56 | 2025-12-11 | 2026-05-13 |
 | [And We](https://open.spotify.com/track/2bKnka3kbhgqGb4pCHPmYl) | [Hooligan Hefs](https://open.spotify.com/artist/1VXE1xqGNlT9HG6TcjpQ9I) | [And We](https://open.spotify.com/album/1LsthOymdj0WByKPShsB3W) | 2:41 | 2024-05-31 | 2025-01-25 |
+| [Anemoia](https://open.spotify.com/track/4gpv83yAQbdgTEisrNeBkB) | [Northlane](https://open.spotify.com/artist/3qyg72RGnGdF521zMU02u9), [Dayseeker](https://open.spotify.com/artist/5FjQVp1Lb0kltmwIuu5kfj) | [Anemoia](https://open.spotify.com/album/7yMWsbfHNltTLoasYCbXBw) | 4:13 | 2026-11-26 |  |
 | [ANGEL](https://open.spotify.com/track/5Kk8AiJSxdhT5nflK8l4oE) | [Gordon's Grandson](https://open.spotify.com/artist/1Rz6zEO0rTdy208byosnx9) | [ANGEL](https://open.spotify.com/album/6OGMwoSKdKLbTfKfaAGkaV) | 2:40 | 2025-06-12 | 2025-09-05 |
 | [Another World](https://open.spotify.com/track/3TEzZdT1s8kipEpRqo98Y7) | [The Belair Lip Bombs](https://open.spotify.com/artist/6viWvP8YChO4DcOi1BpNvT) | [Again](https://open.spotify.com/album/5TUQWlLCMdK4qGBCtNt3iq) | 2:37 | 2025-10-30 | 2025-12-14 |
 | [Another You \(feat\. Sadie Jean\)](https://open.spotify.com/track/5hEzvY2BRF7JpS71d0vQMV) | [Ruel](https://open.spotify.com/artist/5xkAtLTf309LAGZTbvULBn), [Sadie Jean](https://open.spotify.com/artist/0sMAHzxguan2KpnKFZPW2d) | [Another You \(feat\. Sadie Jean\)](https://open.spotify.com/album/4MvrqtfKsfFf9NkvdyYZ4r) | 2:46 | 2026-10-15 | 2026-11-06 |
@@ -636,7 +637,7 @@
 | [SO COOL](https://open.spotify.com/track/7B8EdW5nswmkMLZmjhCHnn) | [Stand Atlantic](https://open.spotify.com/artist/1W2Fv4YUnjC8hx2qQd6fGh) | [GODBREATH](https://open.spotify.com/album/3g7lwQp0XcwYQve5ECItKt) | 2:22 | 2026-10-22 |  |
 | [So Excited](https://open.spotify.com/track/3H3Iz6PAfenrPKRq0tS4oN) | [Skegss](https://open.spotify.com/artist/3SGLeWc7J5Ve0CinAOrb3a) | [So Excited](https://open.spotify.com/album/2wFLtPEYR56o8ng2gvZIi8) | 4:00 | 2025-03-04 | 2025-05-16 |
 | [So What](https://open.spotify.com/track/26DbLYaLlZVliIiqYdk1yk) | [Polly](https://open.spotify.com/artist/35oynIp89cQF1qjOZTRWkq) | [So What](https://open.spotify.com/album/1L0CpVgqgpn47oTnOimLOB) | 3:40 | 2025-02-20 | 2025-03-05 |
-| [Some Kinda Heaven](https://open.spotify.com/track/6nlH3iGFED7iT2HYGVksCV) | [Memphis LK](https://open.spotify.com/artist/7z3XgqpRYdNJ7RvEUlYaUe) | [Some Kinda Heaven](https://open.spotify.com/album/3EeGkM5qgkBgkTTJvXy6VU) | 3:24 | 2026-03-12 |  |
+| [Some Kinda Heaven](https://open.spotify.com/track/6nlH3iGFED7iT2HYGVksCV) | [Memphis LK](https://open.spotify.com/artist/7z3XgqpRYdNJ7RvEUlYaUe) | [Some Kinda Heaven](https://open.spotify.com/album/3EeGkM5qgkBgkTTJvXy6VU) | 3:24 | 2026-03-12 | 2026-11-30 |
 | [Something in the Water \- Single Version](https://open.spotify.com/track/3AYcaeTecNpJGgcTZOzkXU) | [Tash Sultana](https://open.spotify.com/artist/6zVFRTB0Y1whWyH7ZNmywf) | [Something in the Water](https://open.spotify.com/album/7oPD1sFHv0dsyTHgK7A4FF) | 3:47 | 2026-09-17 | 2026-11-16 |
 | [Sorry](https://open.spotify.com/track/3gdzRoYEL3iBJUXRgcWEB3) | [Parcels](https://open.spotify.com/artist/3oKRxpszQKUjjaHz388fVA) | [Sorry](https://open.spotify.com/album/6baBfgccJbY8W2r5dwOWDZ) | 3:17 | 2025-09-11 | 2025-10-11 |
 | [SORRY](https://open.spotify.com/track/5icZ87FcdUCMYAp9VXWdd9) | [The Kid LAROI](https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J) | [THE FIRST TIME](https://open.spotify.com/album/63IolVUykZCHMlu2zu9jHS) | 3:12 | 2024-05-31 | 2025-04-25 |

@@ -1,6 +1,6 @@
 {
   "description": "Las\u0103-te inspirat pe ritmuri de hip-hop & R'n'B. Cover: Mgk666, CERCEL",
-  "num_followers": 23792,
+  "num_followers": 23797,
   "original_name": "Suflet + Sunet",
   "owner": {
     "name": "Spotify",
@@ -827,26 +827,6 @@
     {
       "added_at": "2026-11-26 22:00:41",
       "album": {
-        "name": "Interes",
-        "url": "https://open.spotify.com/album/6k8yGq5Ra4fyhQ4egdooMO"
-      },
-      "artists": [
-        {
-          "name": "GYXBaby",
-          "url": "https://open.spotify.com/artist/1XWVFUESxCqRo0TkyIamEv"
-        },
-        {
-          "name": "Sami G",
-          "url": "https://open.spotify.com/artist/7uERYbuFqxJTqQlQr52lZr"
-        }
-      ],
-      "duration_ms": 151011,
-      "name": "Interes",
-      "url": "https://open.spotify.com/track/3KZoTu5JGe5QtK97DrBLAi"
-    },
-    {
-      "added_at": "2026-11-26 22:00:41",
-      "album": {
         "name": "OCHI ALBA\u0218TRI",
         "url": "https://open.spotify.com/album/6ZhrWAL2jz0MqctVKSayK3"
       },
@@ -863,6 +843,26 @@
       "duration_ms": 232000,
       "name": "OCHI ALBA\u0218TRI",
       "url": "https://open.spotify.com/track/2TPCbtaXlKvgyBOedKQ3yX"
+    },
+    {
+      "added_at": "2026-11-26 22:00:41",
+      "album": {
+        "name": "Interes",
+        "url": "https://open.spotify.com/album/6k8yGq5Ra4fyhQ4egdooMO"
+      },
+      "artists": [
+        {
+          "name": "GYXBaby",
+          "url": "https://open.spotify.com/artist/1XWVFUESxCqRo0TkyIamEv"
+        },
+        {
+          "name": "Sami G",
+          "url": "https://open.spotify.com/artist/7uERYbuFqxJTqQlQr52lZr"
+        }
+      ],
+      "duration_ms": 151011,
+      "name": "Interes",
+      "url": "https://open.spotify.com/track/3KZoTu5JGe5QtK97DrBLAi"
     },
     {
       "added_at": "2026-11-26 22:00:41",

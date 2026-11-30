@@ -1,6 +1,6 @@
 {
   "description": "Tu lista favorita de Bachata \u2764\ufe0f Cover: Romeo Santos & Prince Royce",
-  "num_followers": 1784617,
+  "num_followers": 1784377,
   "original_name": "Bachata Lovers",
   "owner": {
     "name": "Spotify",
@@ -375,26 +375,6 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
-        "name": "No Vas a Encontrar",
-        "url": "https://open.spotify.com/album/7LEOqYU7W9dFTLwq7xoBd0"
-      },
-      "artists": [
-        {
-          "name": "Jalil Lopez",
-          "url": "https://open.spotify.com/artist/1lE4AVltTIHnpsWVdN58jN"
-        },
-        {
-          "name": "R.K.M.",
-          "url": "https://open.spotify.com/artist/1g9s0VQvScNH2eh7JCbzUu"
-        }
-      ],
-      "duration_ms": 192253,
-      "name": "No Vas a Encontrar",
-      "url": "https://open.spotify.com/track/1GGpgUDxD5bjEq0OSEDTvc"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
         "name": "Espacio en Tu Coraz\u00f3n (Remix)",
         "url": "https://open.spotify.com/album/0QbMnLTWFzzs9qiyUJ4Eco"
       },
@@ -411,6 +391,26 @@
       "duration_ms": 179271,
       "name": "Espacio en Tu Coraz\u00f3n - Remix",
       "url": "https://open.spotify.com/track/7umNc6U2AVcL0RwQIi7xZG"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
+        "name": "No Vas a Encontrar",
+        "url": "https://open.spotify.com/album/7LEOqYU7W9dFTLwq7xoBd0"
+      },
+      "artists": [
+        {
+          "name": "Jalil Lopez",
+          "url": "https://open.spotify.com/artist/1lE4AVltTIHnpsWVdN58jN"
+        },
+        {
+          "name": "R.K.M.",
+          "url": "https://open.spotify.com/artist/1g9s0VQvScNH2eh7JCbzUu"
+        }
+      ],
+      "duration_ms": 192253,
+      "name": "No Vas a Encontrar",
+      "url": "https://open.spotify.com/track/1GGpgUDxD5bjEq0OSEDTvc"
     },
     {
       "added_at": "2026-11-20 05:01:19",

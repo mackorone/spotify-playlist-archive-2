@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Sube el volumen y disfruta del pop m\u00e1s fresh! Olga Luc\u00eda Vives en portada \u2728",
-  "num_followers": 96844,
+  "num_followers": 96851,
   "original_name": "Oye Pop",
   "owner": {
     "name": "Spotify",
@@ -691,6 +691,22 @@
     {
       "added_at": "2026-11-27 18:50:39",
       "album": {
+        "name": "Palomitas en la muela",
+        "url": "https://open.spotify.com/album/7corFIHXwhyIBKHF8Co9RE"
+      },
+      "artists": [
+        {
+          "name": "ANASOF",
+          "url": "https://open.spotify.com/artist/3f8A9SF4KU1QISytS4jxDm"
+        }
+      ],
+      "duration_ms": 173547,
+      "name": "Palomitas en la muela",
+      "url": "https://open.spotify.com/track/7ItcYYRng70afXbYmypbPW"
+    },
+    {
+      "added_at": "2026-11-27 18:50:39",
+      "album": {
         "name": "La Limonada",
         "url": "https://open.spotify.com/album/0ymOLrgHZ46f2REItckz7E"
       },
@@ -707,22 +723,6 @@
       "duration_ms": 217408,
       "name": "La Limonada",
       "url": "https://open.spotify.com/track/6puekSoUFCRJO3KXRb2o9f"
-    },
-    {
-      "added_at": "2026-11-27 18:50:39",
-      "album": {
-        "name": "Palomitas en la muela",
-        "url": "https://open.spotify.com/album/7corFIHXwhyIBKHF8Co9RE"
-      },
-      "artists": [
-        {
-          "name": "ANASOF",
-          "url": "https://open.spotify.com/artist/3f8A9SF4KU1QISytS4jxDm"
-        }
-      ],
-      "duration_ms": 173547,
-      "name": "Palomitas en la muela",
-      "url": "https://open.spotify.com/track/7ItcYYRng70afXbYmypbPW"
     },
     {
       "added_at": "2026-11-27 18:50:39",
@@ -779,6 +779,22 @@
     {
       "added_at": "2026-11-27 18:50:39",
       "album": {
+        "name": "CHILDSTAR",
+        "url": "https://open.spotify.com/album/7HgMhV3EUrhCvEWgwNzdYH"
+      },
+      "artists": [
+        {
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
+        }
+      ],
+      "duration_ms": 161373,
+      "name": "PLATONIK",
+      "url": "https://open.spotify.com/track/1e2593sU7hA1ndV3noEf0o"
+    },
+    {
+      "added_at": "2026-11-27 18:50:39",
+      "album": {
         "name": "Criminal",
         "url": "https://open.spotify.com/album/0flBtapIUqgzI4huY8BE5J"
       },
@@ -795,22 +811,6 @@
       "duration_ms": 194511,
       "name": "Criminal",
       "url": "https://open.spotify.com/track/0fXICWku7upbu92G3KUURp"
-    },
-    {
-      "added_at": "2026-11-27 18:50:39",
-      "album": {
-        "name": "CHILDSTAR",
-        "url": "https://open.spotify.com/album/7HgMhV3EUrhCvEWgwNzdYH"
-      },
-      "artists": [
-        {
-          "name": "DANNA",
-          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
-        }
-      ],
-      "duration_ms": 161373,
-      "name": "PLATONIK",
-      "url": "https://open.spotify.com/track/1e2593sU7hA1ndV3noEf0o"
     },
     {
       "added_at": "2026-11-27 18:50:39",
@@ -1119,26 +1119,18 @@
     {
       "added_at": "2026-11-27 18:50:39",
       "album": {
-        "name": "Intensamente",
-        "url": "https://open.spotify.com/album/1AJwSW7Y6OpY1reCFqI6Dt"
+        "name": "HAGAMOS QUE PASE",
+        "url": "https://open.spotify.com/album/1sBviNCx9e0eiwqdlUShiB"
       },
       "artists": [
         {
-          "name": "Gloria Trevi",
-          "url": "https://open.spotify.com/artist/1Db5GsIoVWYktPoD2nnPZZ"
-        },
-        {
-          "name": "Angel",
-          "url": "https://open.spotify.com/artist/6yB30YN6Hjo4auuVUzXhVR"
-        },
-        {
-          "name": "Armando Gomez",
-          "url": "https://open.spotify.com/artist/2dplSKaTG3Rdk6M1rrVCuy"
+          "name": "Maxi Espindola",
+          "url": "https://open.spotify.com/artist/4Obfe35qOZ6JZmezYo8K0v"
         }
       ],
-      "duration_ms": 209733,
-      "name": "Intensamente",
-      "url": "https://open.spotify.com/track/5OaP93ux2WhLGR2ElP6ga8"
+      "duration_ms": 173112,
+      "name": "HAGAMOS QUE PASE",
+      "url": "https://open.spotify.com/track/34CbFmtuNcm7e3xZRUKLbw"
     },
     {
       "added_at": "2026-11-27 18:50:39",
@@ -1163,18 +1155,26 @@
     {
       "added_at": "2026-11-27 18:50:39",
       "album": {
-        "name": "HAGAMOS QUE PASE",
-        "url": "https://open.spotify.com/album/1sBviNCx9e0eiwqdlUShiB"
+        "name": "Intensamente",
+        "url": "https://open.spotify.com/album/1AJwSW7Y6OpY1reCFqI6Dt"
       },
       "artists": [
         {
-          "name": "Maxi Espindola",
-          "url": "https://open.spotify.com/artist/4Obfe35qOZ6JZmezYo8K0v"
+          "name": "Gloria Trevi",
+          "url": "https://open.spotify.com/artist/1Db5GsIoVWYktPoD2nnPZZ"
+        },
+        {
+          "name": "Angel",
+          "url": "https://open.spotify.com/artist/6yB30YN6Hjo4auuVUzXhVR"
+        },
+        {
+          "name": "Armando Gomez",
+          "url": "https://open.spotify.com/artist/2dplSKaTG3Rdk6M1rrVCuy"
         }
       ],
-      "duration_ms": 173112,
-      "name": "HAGAMOS QUE PASE",
-      "url": "https://open.spotify.com/track/34CbFmtuNcm7e3xZRUKLbw"
+      "duration_ms": 209733,
+      "name": "Intensamente",
+      "url": "https://open.spotify.com/track/5OaP93ux2WhLGR2ElP6ga8"
     },
     {
       "added_at": "2026-11-27 18:50:39",
@@ -1219,6 +1219,22 @@
     {
       "added_at": "2026-11-27 18:50:39",
       "album": {
+        "name": "Si No Te Hubieras Ido",
+        "url": "https://open.spotify.com/album/0KI5SDNsuS65xTN6sEqlkT"
+      },
+      "artists": [
+        {
+          "name": "Motel",
+          "url": "https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU"
+        }
+      ],
+      "duration_ms": 257842,
+      "name": "Si No Te Hubieras Ido",
+      "url": "https://open.spotify.com/track/7HpXxwDKjKAE05yilW2j4t"
+    },
+    {
+      "added_at": "2026-11-27 18:50:39",
+      "album": {
         "name": "Bella Nostalgia",
         "url": "https://open.spotify.com/album/4FsRaHd01kqakhGWZ0zygK"
       },
@@ -1259,22 +1275,6 @@
       "duration_ms": 176470,
       "name": "Ve y Diles V2 - Remix",
       "url": "https://open.spotify.com/track/3NO1321RAnd9GmZoJANxlI"
-    },
-    {
-      "added_at": "2026-11-27 18:50:39",
-      "album": {
-        "name": "Si No Te Hubieras Ido",
-        "url": "https://open.spotify.com/album/0KI5SDNsuS65xTN6sEqlkT"
-      },
-      "artists": [
-        {
-          "name": "Motel",
-          "url": "https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU"
-        }
-      ],
-      "duration_ms": 257842,
-      "name": "Si No Te Hubieras Ido",
-      "url": "https://open.spotify.com/track/7HpXxwDKjKAE05yilW2j4t"
     }
   ],
   "unique_name": "Oye Pop",

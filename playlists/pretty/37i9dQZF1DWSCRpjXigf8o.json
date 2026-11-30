@@ -1,6 +1,6 @@
 {
   "description": "\u723d\u3084\u304b\u306a1\u65e5\u3092\u3001\u30b9\u30ed\u30fc\u301c\u30df\u30c3\u30c9\u30c6\u30f3\u30dd\u306a\u97f3\u697d\u3068\u5171\u306b\u5fc3\u5730\u3088\u304f\u30b9\u30bf\u30fc\u30c8\u3057\u307e\u305b\u3093\u304b\uff1f\uff1f",
-  "num_followers": 88587,
+  "num_followers": 88581,
   "original_name": "Mid Tempo Magic",
   "owner": {
     "name": "Spotify",
@@ -657,22 +657,6 @@
       "url": "https://open.spotify.com/track/7jta9IhHuBzggV5khD9o4v"
     },
     {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "Fantasyland",
-        "url": "https://open.spotify.com/album/55uT1MQ9TlY5sgV4w835ye"
-      },
-      "artists": [
-        {
-          "name": "Moody Joody",
-          "url": "https://open.spotify.com/artist/0ndpuECxVStTsHhzq4Euxz"
-        }
-      ],
-      "duration_ms": 211870,
-      "name": "Fantasyland",
-      "url": "https://open.spotify.com/track/1VlehMw5J8ySV6UkkuOiT2"
-    },
-    {
       "added_at": "2026-02-19 15:16:11",
       "album": {
         "name": "Bluebird",
@@ -687,6 +671,22 @@
       "duration_ms": 179871,
       "name": "Bluebird",
       "url": "https://open.spotify.com/track/7JC9LqrsGddVUm1s1kkVtM"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Fantasyland",
+        "url": "https://open.spotify.com/album/55uT1MQ9TlY5sgV4w835ye"
+      },
+      "artists": [
+        {
+          "name": "Moody Joody",
+          "url": "https://open.spotify.com/artist/0ndpuECxVStTsHhzq4Euxz"
+        }
+      ],
+      "duration_ms": 211870,
+      "name": "Fantasyland",
+      "url": "https://open.spotify.com/track/1VlehMw5J8ySV6UkkuOiT2"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -843,22 +843,6 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Crawling",
-        "url": "https://open.spotify.com/album/6heE5ZRt9Ur9EOb8TsGbWB"
-      },
-      "artists": [
-        {
-          "name": "Haley Bridge",
-          "url": "https://open.spotify.com/artist/26Wvz5jI7hC4OZ59mRIqos"
-        }
-      ],
-      "duration_ms": 128571,
-      "name": "Crawling",
-      "url": "https://open.spotify.com/track/5gVu2dpIYNh64WzlqthDyr"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
         "name": "Take Heart",
         "url": "https://open.spotify.com/album/3lrUZeRSqIbRw79Ps8RWH2"
       },
@@ -891,6 +875,22 @@
       "duration_ms": 213488,
       "name": "Hit and Run",
       "url": "https://open.spotify.com/track/4CSPyzqhaKX3CBkPlpsIYt"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Crawling",
+        "url": "https://open.spotify.com/album/6heE5ZRt9Ur9EOb8TsGbWB"
+      },
+      "artists": [
+        {
+          "name": "Haley Bridge",
+          "url": "https://open.spotify.com/artist/26Wvz5jI7hC4OZ59mRIqos"
+        }
+      ],
+      "duration_ms": 128571,
+      "name": "Crawling",
+      "url": "https://open.spotify.com/track/5gVu2dpIYNh64WzlqthDyr"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -957,22 +957,6 @@
       "url": "https://open.spotify.com/track/6J0iDtlXabHqZizUKWUAX8"
     },
     {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "Jackie",
-        "url": "https://open.spotify.com/album/1SF3E1PRFrTKmcLnAnheaa"
-      },
-      "artists": [
-        {
-          "name": "Esme Emerson",
-          "url": "https://open.spotify.com/artist/6Jaz8RyF3F9ktK4aVFgbTL"
-        }
-      ],
-      "duration_ms": 193686,
-      "name": "Jackie",
-      "url": "https://open.spotify.com/track/24XXGis7TNNjgzKKuFhoPB"
-    },
-    {
       "added_at": "2026-02-19 15:16:11",
       "album": {
         "name": "dandelions",
@@ -987,6 +971,22 @@
       "duration_ms": 192142,
       "name": "dandelions",
       "url": "https://open.spotify.com/track/692Q0Ry0X0BV1C9XhORcVF"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Jackie",
+        "url": "https://open.spotify.com/album/1SF3E1PRFrTKmcLnAnheaa"
+      },
+      "artists": [
+        {
+          "name": "Esme Emerson",
+          "url": "https://open.spotify.com/artist/6Jaz8RyF3F9ktK4aVFgbTL"
+        }
+      ],
+      "duration_ms": 193686,
+      "name": "Jackie",
+      "url": "https://open.spotify.com/track/24XXGis7TNNjgzKKuFhoPB"
     },
     {
       "added_at": "2026-11-06 10:13:47",
@@ -1413,22 +1413,6 @@
       "url": "https://open.spotify.com/track/2TalsuBazv4JesNUWj1QTh"
     },
     {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "It's about us",
-        "url": "https://open.spotify.com/album/1J6AGLW8Lq80dgt0VVOrxr"
-      },
-      "artists": [
-        {
-          "name": "Amiide",
-          "url": "https://open.spotify.com/artist/7BKuLuQjskBFEVCk3JlDGR"
-        }
-      ],
-      "duration_ms": 218507,
-      "name": "It's about us",
-      "url": "https://open.spotify.com/track/6uR1l4gP8KtnXF8fI1FqqI"
-    },
-    {
       "added_at": "2026-02-19 15:16:11",
       "album": {
         "name": "Fall Into You",
@@ -1447,6 +1431,22 @@
       "duration_ms": 168658,
       "name": "Fall Into You",
       "url": "https://open.spotify.com/track/6IpniKTQXAEjc2erLByfo2"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "It's about us",
+        "url": "https://open.spotify.com/album/1J6AGLW8Lq80dgt0VVOrxr"
+      },
+      "artists": [
+        {
+          "name": "Amiide",
+          "url": "https://open.spotify.com/artist/7BKuLuQjskBFEVCk3JlDGR"
+        }
+      ],
+      "duration_ms": 218507,
+      "name": "It's about us",
+      "url": "https://open.spotify.com/track/6uR1l4gP8KtnXF8fI1FqqI"
     },
     {
       "added_at": "2026-02-19 15:16:11",
@@ -1549,22 +1549,6 @@
       "url": "https://open.spotify.com/track/6BsLjqplB626oHZbQvSndr"
     },
     {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
-        "name": "Nothing Less",
-        "url": "https://open.spotify.com/album/0QU7RnyQ3IJX0ep4y2Vh4P"
-      },
-      "artists": [
-        {
-          "name": "#1 Dads",
-          "url": "https://open.spotify.com/artist/0RCHY4NGqCJ5GLWCYz2OiI"
-        }
-      ],
-      "duration_ms": 205668,
-      "name": "Nothing Less",
-      "url": "https://open.spotify.com/track/0fvmZ01vkAqUgz7aNmnNGt"
-    },
-    {
       "added_at": "2026-02-19 15:16:11",
       "album": {
         "name": "Connection",
@@ -1591,22 +1575,6 @@
     {
       "added_at": "2026-11-06 10:13:47",
       "album": {
-        "name": "Yours Sincerely (Stella Edition)",
-        "url": "https://open.spotify.com/album/56RlLauyBMujxbPGZgDSED"
-      },
-      "artists": [
-        {
-          "name": "Haruomi Hosono",
-          "url": "https://open.spotify.com/artist/370nbSkMB9kDWyTypwWYak"
-        }
-      ],
-      "duration_ms": 211570,
-      "name": "Stella - Yours Sincerely Version",
-      "url": "https://open.spotify.com/track/4Iz4vk7dDul4beoixBqJLq"
-    },
-    {
-      "added_at": "2026-11-06 10:13:47",
-      "album": {
         "name": "\u307f\u3064\u3051\u3066",
         "url": "https://open.spotify.com/album/5kGAoOVloG8h5ehmahSmfY"
       },
@@ -1619,6 +1587,38 @@
       "duration_ms": 302926,
       "name": "\u307f\u3064\u3051\u3066",
       "url": "https://open.spotify.com/track/0EyZLrDtxRQ9ffAfxlvBVq"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Nothing Less",
+        "url": "https://open.spotify.com/album/0QU7RnyQ3IJX0ep4y2Vh4P"
+      },
+      "artists": [
+        {
+          "name": "#1 Dads",
+          "url": "https://open.spotify.com/artist/0RCHY4NGqCJ5GLWCYz2OiI"
+        }
+      ],
+      "duration_ms": 205668,
+      "name": "Nothing Less",
+      "url": "https://open.spotify.com/track/0fvmZ01vkAqUgz7aNmnNGt"
+    },
+    {
+      "added_at": "2026-11-06 10:13:47",
+      "album": {
+        "name": "Yours Sincerely (Stella Edition)",
+        "url": "https://open.spotify.com/album/56RlLauyBMujxbPGZgDSED"
+      },
+      "artists": [
+        {
+          "name": "Haruomi Hosono",
+          "url": "https://open.spotify.com/artist/370nbSkMB9kDWyTypwWYak"
+        }
+      ],
+      "duration_ms": 211570,
+      "name": "Stella - Yours Sincerely Version",
+      "url": "https://open.spotify.com/track/4Iz4vk7dDul4beoixBqJLq"
     },
     {
       "added_at": "2026-11-06 10:13:47",

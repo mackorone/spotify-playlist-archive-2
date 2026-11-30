@@ -4,7 +4,7 @@
 
 > African Praise music taking you all the way up!
 
-1,193 songs - 3 day 7 hr 49 min
+1,194 songs - 3 day 7 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -116,7 +116,7 @@
 | [Bamise](https://open.spotify.com/track/4LvbzMVOTEow143KSvQLTt) | [Oladimeji Image](https://open.spotify.com/artist/0mbQIKNk05FRI0W0LlZFkf), [Magdalene Whowha](https://open.spotify.com/artist/2t0gHmJnDX2gD9NbOm0YBb) | [Bamise](https://open.spotify.com/album/0xRvIhZzMYP7cDDeNcxRKX) | 7:12 | 2025-12-19 | 2026-02-06 |
 | [Banza \(Without Jesus\)](https://open.spotify.com/track/5GyFW4lcghMWglw92neqKO) | [Godfrey Gad](https://open.spotify.com/artist/4Q1PLV0sUS4xUzFwpFUvFh) | [Banza \(Without Jesus\)](https://open.spotify.com/album/3cEmJLaIcKREowNKLiUHzV) | 2:10 | 2026-02-27 | 2026-03-27 |
 | [Basket of Praise](https://open.spotify.com/track/7HV1lnTjxpdEvaPhfnieXe) | [Deborah Ajayi](https://open.spotify.com/artist/5BSaqURPjcHhZCV7wgOYSA) | [Basket of Praise](https://open.spotify.com/album/6GMqyTS1Xa2j7IgEbEXge6) | 25:31 | 2026-03-13 | 2026-05-22 |
-| [BASKET OF PRAISE 3.0](https://open.spotify.com/track/6qpKHL8qjscYrzfYoSJoG9) | [Deborah Ajayi](https://open.spotify.com/artist/5BSaqURPjcHhZCV7wgOYSA) | [BASKET OF PRAISE 3.0](https://open.spotify.com/album/1AxiH14ITXCa3JU25v8ZTT) | 26:55 | 2026-05-22 |  |
+| [BASKET OF PRAISE 3.0](https://open.spotify.com/track/6qpKHL8qjscYrzfYoSJoG9) | [Deborah Ajayi](https://open.spotify.com/artist/5BSaqURPjcHhZCV7wgOYSA) | [BASKET OF PRAISE 3.0](https://open.spotify.com/album/1AxiH14ITXCa3JU25v8ZTT) | 26:55 | 2026-05-22 | 2026-11-30 |
 | [Battalion](https://open.spotify.com/track/6YbrL95kfmfsIOt1f4s9UF) | [Wealth Doherty](https://open.spotify.com/artist/1qMxH21DDOjNN9lF3Xz5A6), [Drakare](https://open.spotify.com/artist/0BoOl61L5Z9Movl0eAI1Be) | [Battalion](https://open.spotify.com/album/2j4gzwXojMMhhKrTpMEk2S) | 3:04 | 2025-01-31 | 2025-02-28 |
 | [Be Magnified](https://open.spotify.com/track/7m6fLplCGhM9Fr70QK1SNS) | [Grace Harmony Music](https://open.spotify.com/artist/6PgIs6bIhbqNgSxRC8b3X0) | [Victory](https://open.spotify.com/album/43MDovT1Q1WWqDxnJD8Wwn) | 3:24 | 2025-08-01 | 2026-02-27 |
 | [Beautiful Thing](https://open.spotify.com/track/2cknVxUrW4KU6nvlqWcHaK) | [Wole Awolola](https://open.spotify.com/artist/12d2r8OZUkD46KXYvB1uez) | [Beautiful Thing](https://open.spotify.com/album/4PbdAXf6e5aecwIqEt21G1) | 5:20 | 2025-02-21 | 2025-04-04 |
@@ -256,6 +256,7 @@
 | [E SE](https://open.spotify.com/track/2nqcUCdnFy6V8a1kAWmYmt) | [OMASHINES](https://open.spotify.com/artist/2WPK5MznLVJDeI440TE3QM) | [E SE](https://open.spotify.com/album/5hU49FDIvITY7DEJv2Rn4g) | 3:54 | 2026-06-19 | 2026-08-28 |
 | [Ebelebe](https://open.spotify.com/track/2QuMz77tAyTxt4v8qm0sbl) | [Uniekgrace](https://open.spotify.com/artist/2F7jyBFPwP1J8guQnTRaP7), [Coopy Bly](https://open.spotify.com/artist/0t6esBNJscmL7K5PIDwA6Y) | [Ebelebe](https://open.spotify.com/album/1TETKjVUVuHyFnMPxyZy5S) | 3:25 | 2026-10-02 | 2026-11-14 |
 | [Ebenezer \- Live](https://open.spotify.com/track/0ssKyRqsf6GmSXtBHObYAP) | [David Dam](https://open.spotify.com/artist/1vNw15c6UztXmCZTCwTPdc) | [Kingdom Come \(Live\)](https://open.spotify.com/album/0nmXZ2QOghK12EEQv8NNnD) | 7:11 | 2023-08-18 | 2023-10-15 |
+| [Ebenezer \- Live](https://open.spotify.com/track/50dnCP1nXtv4zUGPdifoPJ) | [Esther Oji](https://open.spotify.com/artist/5Hd4U5JFovPR2yNcXa3Pm4) | [THE GLORY](https://open.spotify.com/album/1shGNLyo6g9fRal3HeJev1) | 6:51 | 2026-11-27 |  |
 | [Ebenezer II](https://open.spotify.com/track/6Bn0kysMFUy3tGhubATm2L) | [A Mose](https://open.spotify.com/artist/4ioJbpi0sNGUUq2b8tnH0X), [Reblah](https://open.spotify.com/artist/7EHtFdWeBK26GJ5lKt02SV), [WINNER WAYS.](https://open.spotify.com/artist/29L1pzmDzW3P2FmQBovIFK) | [Ebenezer II](https://open.spotify.com/album/4L8FTJoXvoTphjxlsPFd0d) | 2:36 | 2026-04-10 | 2026-05-22 |
 | [Egbon](https://open.spotify.com/track/6LeJ9QowoML8dKw2Fh2gm4) | [DJ Ernesty](https://open.spotify.com/artist/0MGWyvcy2uXq5lVdATxcuj), [Shenom Again](https://open.spotify.com/artist/0sdIfiCXsN6Z2vfn7gZV3q), [Temple](https://open.spotify.com/artist/6qicD8blmXzFzYEgGYfYfa) | [Egbon](https://open.spotify.com/album/0OElJWnLAlupvFzDrtK6MN) | 1:38 | 2024-11-01 | 2025-02-28 |
 | [Ekele \(Thank You\)](https://open.spotify.com/track/2yHAk6q2S0xol1xxYo2P72) | [Holy drill](https://open.spotify.com/artist/3SN6XTw03dI5Cn49oeqz6j), [Dells TMX](https://open.spotify.com/artist/5w4pU01c66v4DQc8mqGK0r), [April Onoh](https://open.spotify.com/artist/5PiRDDnrgH1ekAf6fgYeSb) | [Ekele \(Thank You\)](https://open.spotify.com/album/6Nu8MaPI5Iy01qGFXk8RiK) | 2:25 | 2026-01-23 | 2026-05-15 |

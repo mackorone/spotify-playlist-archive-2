@@ -12425,6 +12425,24 @@
     },
     {
       "album": {
+        "name": "Wear You Thin",
+        "url": "https://open.spotify.com/album/6wVelqZsEjnsa27Jj1rxyF"
+      },
+      "artists": [
+        {
+          "name": "Aidan Rixx",
+          "url": "https://open.spotify.com/artist/2n86dLbP5XbIR3DAhbLrMj"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 313437,
+      "name": "Wear You Thin",
+      "url": "https://open.spotify.com/track/2oqhGBAFFXk9t5YHG1XIyU"
+    },
+    {
+      "album": {
         "name": "Weary Bones",
         "url": "https://open.spotify.com/album/7z97YXmIhY0l5SOAhThMtv"
       },

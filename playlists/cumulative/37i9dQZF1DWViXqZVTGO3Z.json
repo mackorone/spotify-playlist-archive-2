@@ -2745,6 +2745,28 @@
     },
     {
       "album": {
+        "name": "Go On And Tell It",
+        "url": "https://open.spotify.com/album/7ea3BrMPFByWs5ZzKOpD7Z"
+      },
+      "artists": [
+        {
+          "name": "Southeast Worship",
+          "url": "https://open.spotify.com/artist/48Cxaiqses3N5qczr2RJ99"
+        },
+        {
+          "name": "Lizzy Abernethy",
+          "url": "https://open.spotify.com/artist/37mfYThmTClprx2faRLAgn"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292443,
+      "name": "Go On And Tell It",
+      "url": "https://open.spotify.com/track/1ysdeqjAM9Zhaq1yujX6jv"
+    },
+    {
+      "album": {
         "name": "Go Tell 'Em",
         "url": "https://open.spotify.com/album/1TIJr6PcQbLxWohrL2cbER"
       },
@@ -5464,7 +5486,7 @@
       ],
       "date_added": "2025-11-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 245333,
       "name": "Joy To The World (Joyful, Joyful) - Live",
       "url": "https://open.spotify.com/track/4qZjVjExSGSlOIeOZaj03i"
@@ -8153,6 +8175,24 @@
     },
     {
       "album": {
+        "name": "O Holy Night! - Main Mix (Visualizer)",
+        "url": "https://open.spotify.com/album/5VYoik02zSxZOyWyZ1lus4"
+      },
+      "artists": [
+        {
+          "name": "Bryan Andrew Wilson",
+          "url": "https://open.spotify.com/artist/1QgAQ6qXAMN1Gkxk0AEy7i"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 300884,
+      "name": "O Holy Night! - Main Mix - Visualizer",
+      "url": "https://open.spotify.com/track/2caAulTc17PXmMU3zYEgwS"
+    },
+    {
+      "album": {
         "name": "O Little Town Of Bethlehem",
         "url": "https://open.spotify.com/album/0cSQ0JTIPidDhcsIUgowRJ"
       },
@@ -8918,7 +8958,7 @@
       ],
       "date_added": "2024-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 197570,
       "name": "Silent Night",
       "url": "https://open.spotify.com/track/4vgPZaZf6mZib4FO0KBsqY"

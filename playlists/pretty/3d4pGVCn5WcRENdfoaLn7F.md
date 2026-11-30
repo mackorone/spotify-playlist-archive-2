@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 
 > These are some independent alternative rock bands you need to hear\. Updated weekly.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 948 likes - 60 songs - 3 hr 22 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 949 likes - 61 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -68,5 +68,6 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 | 58 | [Un Instant](https://open.spotify.com/track/4U4or2vzNiblQa6RX5pdn2) | [ToloV](https://open.spotify.com/artist/4t3awapuIDzb4fGOMWR35Q) | [Un Instant](https://open.spotify.com/album/61lbQnoTQLAPYH60zCC3Wv) | 2:58 |
 | 59 | [Medusa](https://open.spotify.com/track/0cTXQ1A2Xda6TIPGeUQlbM) | [The Last Pioneers](https://open.spotify.com/artist/47VNhQMeBaWxOZG6aJHYvM) | [Medusa](https://open.spotify.com/album/3ofnl4UCPVKIPznm20tb3N) | 3:59 |
 | 60 | [Just Another Sun Going Down](https://open.spotify.com/track/0opwEDW1ipm3aGgCawAyye) | [Unquiet Nights](https://open.spotify.com/artist/5t9geVnj0iCBhJfdT3R2ot) | [Seasons in Exile](https://open.spotify.com/album/2JpF6zKefRMIsMZIWEjk0c) | 3:42 |
+| 61 | [Lullaby](https://open.spotify.com/track/0FA9cvyi34mdfwsjEoWsUg) | [The Streetlights](https://open.spotify.com/artist/4wkbEfCePFwRy83imzOOuy) | [Lullaby](https://open.spotify.com/album/1kXCVoaXp2o3SLD5qbzk70) | 3:17 |
 
-Snapshot ID: `AAAELcJvARsVatQXpgDbNNBAqSoyajR5`
+Snapshot ID: `AAAELgQR9TCIhbP3hGSA91nBQvehiTwK`

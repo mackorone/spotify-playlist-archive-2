@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3wM7i8.md) - [plain]
 
 > This is Django Reinhardt\. The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 37,224 likes - 50 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 37,229 likes - 50 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,8 +14,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3wM7i8.md) - [plain]
 | 4 | [I'll See You in My Dreams](https://open.spotify.com/track/52yEkn1b6BiOZad3x7x6PP) | [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx) | [Djangologie Vol9 / 1939 \- 1940](https://open.spotify.com/album/1YEji9IzxLNdkjXiYANqun) | 2:33 |
 | 5 | [Django's Tiger](https://open.spotify.com/track/7D0Vzk7rZ6ncTFZj3AqT84) | [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx) | [Djangologie Vol15 / 1946 \- 1947](https://open.spotify.com/album/1sUg8G0j9lPHSQExj5Q797) | 2:38 |
 | 6 | [Beyond The Sea \(La Mer\)](https://open.spotify.com/track/1iqYqVkzPJAQ6Kgc0Kn2I5) | [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx) | [Djangology 49](https://open.spotify.com/album/7JHX9w5tOLvxZQDqXIaBlq) | 4:16 |
-| 7 | [Farewell Blues](https://open.spotify.com/track/18UTGJRLXYN0MwH1UeZUF0) | [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx), [Benny Carter](https://open.spotify.com/artist/5dlCVmfRbWVGOJYHzGyk32) | [Djangologie Vol7 / 1937 \- 1938](https://open.spotify.com/album/0IEVoMWaiOBOxgDpua2W5F) | 3:14 |
-| 8 | [Out of Nowhere](https://open.spotify.com/track/1En79guqjRnfnceqaqsY2c) | [Arkadia Jazz All\-Stars](https://open.spotify.com/artist/6zvf7WeBSm26ESYpE9amLc), [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx), [Coleman Hawkins](https://open.spotify.com/artist/0JM134st8VY7Ld9T2wQiH0) | [Arkadia Jazz: In the Beginning](https://open.spotify.com/album/51abtWR4ocrUuS3yXw8HPs) | 3:20 |
+| 7 | [Out of Nowhere](https://open.spotify.com/track/1En79guqjRnfnceqaqsY2c) | [Arkadia Jazz All\-Stars](https://open.spotify.com/artist/6zvf7WeBSm26ESYpE9amLc), [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx), [Coleman Hawkins](https://open.spotify.com/artist/0JM134st8VY7Ld9T2wQiH0) | [Arkadia Jazz: In the Beginning](https://open.spotify.com/album/51abtWR4ocrUuS3yXw8HPs) | 3:20 |
+| 8 | [Farewell Blues](https://open.spotify.com/track/18UTGJRLXYN0MwH1UeZUF0) | [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx), [Benny Carter](https://open.spotify.com/artist/5dlCVmfRbWVGOJYHzGyk32) | [Djangologie Vol7 / 1937 \- 1938](https://open.spotify.com/album/0IEVoMWaiOBOxgDpua2W5F) | 3:14 |
 | 9 | [All of Me](https://open.spotify.com/track/3ZJ0YC0bTd04N03gVsPDUb) | [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx) | [Django Reinhardt: Legendary Recordings](https://open.spotify.com/album/7HG9retTWM7vjPh9HQy179) | 2:47 |
 | 10 | [Honeysuckle Rose](https://open.spotify.com/track/10Hiskp06jZeXKjiYbkuj7) | [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx), [Benny Carter](https://open.spotify.com/artist/5dlCVmfRbWVGOJYHzGyk32), [Hawkins C\. All Star Jam Band](https://open.spotify.com/artist/5X1Mxd7SrBRbdsT9i1AxN4) | [Djangologie Vol.4 / 1937](https://open.spotify.com/album/46Ffy1LBhLRzUAz53jMIVI) | 2:46 |
 | 11 | [Georgia on My Mind](https://open.spotify.com/track/0mKssLelwP7ymDV7HQLYlm) | [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx) | [l'inoubliable](https://open.spotify.com/album/3yG7WbpgWrgPTg6zZV7amc) | 3:14 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3wM7i8.md) - [plain]
 | 49 | [Anniversary Song](https://open.spotify.com/track/62RDBsdCy8RgrIND5BAh1J) | [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx) | [Django Reinhardt: Legendary Recordings](https://open.spotify.com/album/7HG9retTWM7vjPh9HQy179) | 3:31 |
 | 50 | [Fiddle's Blues](https://open.spotify.com/track/6En4XJAnYIeMUWMRG3WhCD) | [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx) | [Djangologie Vol6 / 1937](https://open.spotify.com/album/2l8CUbWOm6tJHb7bzr5XPf) | 2:46 |
 
-Snapshot ID: `awjIAAAAAAAOyn3cI0tv27AmZb8kGBJ/`
+Snapshot ID: `awoZgAAAAACfNWSFTAptqb+oJaTdzsTF`

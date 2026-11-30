@@ -45781,6 +45781,24 @@
     },
     {
       "album": {
+        "name": "Out Loud",
+        "url": "https://open.spotify.com/album/5SwiiqwNlCYURPZY9pU7X0"
+      },
+      "artists": [
+        {
+          "name": "GSeb",
+          "url": "https://open.spotify.com/artist/2J8Pda5XIG7Z0xgWVNqRlx"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174396,
+      "name": "She Ain't Even Real",
+      "url": "https://open.spotify.com/track/3tjyTh42UG4z7T7zajwSra"
+    },
+    {
+      "album": {
         "name": "She Don't Care",
         "url": "https://open.spotify.com/album/1a3RxIT6KZJaId6B5jgQs0"
       },

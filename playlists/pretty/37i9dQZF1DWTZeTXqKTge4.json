@@ -1,6 +1,6 @@
 {
   "description": "Le rap qu\u00e9b\u00e9cois, servi tout frais tout chaud. Photo: Vago",
-  "num_followers": 89674,
+  "num_followers": 89672,
   "original_name": "Rap qu\u00e9b",
   "owner": {
     "name": "Spotify",
@@ -1135,6 +1135,26 @@
     {
       "added_at": "2026-11-27 05:02:45",
       "album": {
+        "name": "Flash",
+        "url": "https://open.spotify.com/album/3o54ejNNHmO9PpsduX1QdW"
+      },
+      "artists": [
+        {
+          "name": "Lost",
+          "url": "https://open.spotify.com/artist/5Pd7zqwUqC1INMJAT2Df7b"
+        },
+        {
+          "name": "Georgio",
+          "url": "https://open.spotify.com/artist/6Xc0KDqzw5u6EQLgdfeoKO"
+        }
+      ],
+      "duration_ms": 227035,
+      "name": "Flash",
+      "url": "https://open.spotify.com/track/3uARaNkhIsF8o85fRU9fHP"
+    },
+    {
+      "added_at": "2026-11-27 05:02:45",
+      "album": {
         "name": "MTL's Finest",
         "url": "https://open.spotify.com/album/2NknQDDlQ80LEljVeCmiHj"
       },
@@ -1159,38 +1179,22 @@
     {
       "added_at": "2026-11-27 05:02:45",
       "album": {
-        "name": "Flash",
-        "url": "https://open.spotify.com/album/3o54ejNNHmO9PpsduX1QdW"
+        "name": "514-50 Dans mon r\u00e9seau (\u00c9dition 20e anniversaire)",
+        "url": "https://open.spotify.com/album/4WfwdFaRrXE83b4biyPhlK"
       },
       "artists": [
         {
-          "name": "Lost",
-          "url": "https://open.spotify.com/artist/5Pd7zqwUqC1INMJAT2Df7b"
+          "name": "Sans Pression",
+          "url": "https://open.spotify.com/artist/4WRTfy1amcikjn8lvpd5pS"
         },
         {
-          "name": "Georgio",
-          "url": "https://open.spotify.com/artist/6Xc0KDqzw5u6EQLgdfeoKO"
+          "name": "Yvon Krev\u00e9",
+          "url": "https://open.spotify.com/artist/0xGKfXSf03NYjxQQruyYOZ"
         }
       ],
-      "duration_ms": 227035,
-      "name": "Flash",
-      "url": "https://open.spotify.com/track/3uARaNkhIsF8o85fRU9fHP"
-    },
-    {
-      "added_at": "2026-11-27 05:02:45",
-      "album": {
-        "name": "Wrong",
-        "url": "https://open.spotify.com/album/22CdeTyceXXAhCcbWCg7Bj"
-      },
-      "artists": [
-        {
-          "name": "DawaMafia",
-          "url": "https://open.spotify.com/artist/5yhoElw9gCKKsOAK1mmgHJ"
-        }
-      ],
-      "duration_ms": 183952,
-      "name": "Wrong",
-      "url": "https://open.spotify.com/track/3o9ivo0oqcgxN53kfOSSFq"
+      "duration_ms": 352600,
+      "name": "L'\u00e9tage souterrain",
+      "url": "https://open.spotify.com/track/5jEY7o6CLzkEqQAvIHaiRG"
     },
     {
       "added_at": "2026-11-27 05:02:45",
@@ -1211,22 +1215,18 @@
     {
       "added_at": "2026-11-27 05:02:45",
       "album": {
-        "name": "514-50 Dans mon r\u00e9seau (\u00c9dition 20e anniversaire)",
-        "url": "https://open.spotify.com/album/4WfwdFaRrXE83b4biyPhlK"
+        "name": "Wrong",
+        "url": "https://open.spotify.com/album/22CdeTyceXXAhCcbWCg7Bj"
       },
       "artists": [
         {
-          "name": "Sans Pression",
-          "url": "https://open.spotify.com/artist/4WRTfy1amcikjn8lvpd5pS"
-        },
-        {
-          "name": "Yvon Krev\u00e9",
-          "url": "https://open.spotify.com/artist/0xGKfXSf03NYjxQQruyYOZ"
+          "name": "DawaMafia",
+          "url": "https://open.spotify.com/artist/5yhoElw9gCKKsOAK1mmgHJ"
         }
       ],
-      "duration_ms": 352600,
-      "name": "L'\u00e9tage souterrain",
-      "url": "https://open.spotify.com/track/5jEY7o6CLzkEqQAvIHaiRG"
+      "duration_ms": 183952,
+      "name": "Wrong",
+      "url": "https://open.spotify.com/track/3o9ivo0oqcgxN53kfOSSFq"
     },
     {
       "added_at": "2026-11-27 05:02:45",

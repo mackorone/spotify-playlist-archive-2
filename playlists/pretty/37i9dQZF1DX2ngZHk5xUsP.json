@@ -1,6 +1,6 @@
 {
   "description": "Lagu-lagu pilihan yang cocok nemenin kamu menuju Bekasi",
-  "num_followers": 22054,
+  "num_followers": 22053,
   "original_name": "Bekasi Jauh, Semangat! ",
   "owner": {
     "name": "Spotify",
@@ -623,6 +623,22 @@
     {
       "added_at": "2025-09-26 09:30:14",
       "album": {
+        "name": "SPECTRUM",
+        "url": "https://open.spotify.com/album/40BU39M6MTjelshDop9fHm"
+      },
+      "artists": [
+        {
+          "name": "Heals",
+          "url": "https://open.spotify.com/artist/52VDpGdCBD0RnoXlpCYIgL"
+        }
+      ],
+      "duration_ms": 359000,
+      "name": "False Alarm",
+      "url": "https://open.spotify.com/track/3NFI8R8pUTja7orZLwqVbs"
+    },
+    {
+      "added_at": "2025-09-26 09:30:14",
+      "album": {
         "name": "ISYANA",
         "url": "https://open.spotify.com/album/5j8Y7IqRpYBl9PnA4Tl1qI"
       },
@@ -639,22 +655,6 @@
       "duration_ms": 411653,
       "name": "UNDER GOD'S PLAN",
       "url": "https://open.spotify.com/track/04gCHn28qdAxXudjuvLUMh"
-    },
-    {
-      "added_at": "2025-09-26 09:30:14",
-      "album": {
-        "name": "SPECTRUM",
-        "url": "https://open.spotify.com/album/40BU39M6MTjelshDop9fHm"
-      },
-      "artists": [
-        {
-          "name": "Heals",
-          "url": "https://open.spotify.com/artist/52VDpGdCBD0RnoXlpCYIgL"
-        }
-      ],
-      "duration_ms": 359000,
-      "name": "False Alarm",
-      "url": "https://open.spotify.com/track/3NFI8R8pUTja7orZLwqVbs"
     },
     {
       "added_at": "2025-09-26 09:30:14",

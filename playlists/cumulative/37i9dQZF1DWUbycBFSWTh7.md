@@ -4,7 +4,7 @@
 
 > get into the groove with a selection of new underground deep house
 
-730 songs - 2 day 20 hr 35 min
+731 songs - 2 day 20 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -179,6 +179,7 @@
 | [Everyday Everynight](https://open.spotify.com/track/7BGi1f00k4cX5yctq11kUc) | [N.W.N.](https://open.spotify.com/artist/4hCvTjC2dZRblihTohdKFp) | [Everyday Everynight](https://open.spotify.com/album/0SNIACTM4VNaKbcfBYEUlh) | 5:41 | 2024-12-11 | 2025-09-21 |
 | [Everything](https://open.spotify.com/track/6ZgHM8CJ1GQTi7by3G1hg3) | [MAXI MERAKI](https://open.spotify.com/artist/7xGBxYsje4pkBngv1dcLmm) | [Everything](https://open.spotify.com/album/1FVWcVkKpJJVmZOseVnpnO) | 8:31 | 2023-07-07 | 2024-03-22 |
 | [Everything \- Carl Price & Paul Hawkins Righteous Mix](https://open.spotify.com/track/07v3cP4SIEyJxLjrt1sfMO) | [Carl Price](https://open.spotify.com/artist/3QxkM0517OcqWykLkQaTw4), [Paul Hawkins](https://open.spotify.com/artist/2yWzNcBbN6nFlT0WleVvSc), [Soul Jawa](https://open.spotify.com/artist/562qGPvemanemzjSPo4ctX) | [Everything](https://open.spotify.com/album/6ViwunoQDj2x3EM0YTWWEN) | 6:35 | 2025-09-25 | 2026-09-08 |
+| [Everything Is Better With You \- Radio Edit](https://open.spotify.com/track/3KovJiXtwyvJSWlNDuZmzy) | [Carista](https://open.spotify.com/artist/7HbRQEEsvAKurr1v8YjwzZ) | [Everything Is Better With You](https://open.spotify.com/album/71KC75nNQIo00Tgh1kd7Zl) | 4:09 | 2026-11-26 |  |
 | [Expansion](https://open.spotify.com/track/0pEYVALYREqZ4TYuFHMEmI) | [Franck Roger](https://open.spotify.com/artist/3MufUuGHNXVyi1kuL4mCdL) | [Expansion](https://open.spotify.com/album/02GDAwhaWvZFtZKBnpgLF5) | 5:18 | 2026-02-20 |  |
 | [Explorer](https://open.spotify.com/track/26PfnHdW74oNuRUIh3m9np) | [Innershades](https://open.spotify.com/artist/7M7BThVOA3gJiqABKgLNqe) | [Explorer EP](https://open.spotify.com/album/2htgDWqgW1t6URJcPoMV6b) | 4:58 | 2024-08-30 | 2025-02-15 |
 | [Extassy](https://open.spotify.com/track/2uK3ghC7nVXanDzeTL22Zw) | [Sébastien Léger](https://open.spotify.com/artist/17j0kFtqn9Fss3D916jSlp) | [Extassy / In A Distorted Galaxy](https://open.spotify.com/album/7ik3JfNXlgGFLqeEtgzWS0) | 9:43 | 2022-10-21 | 2023-12-01 |

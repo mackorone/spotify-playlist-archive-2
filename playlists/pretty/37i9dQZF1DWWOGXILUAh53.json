@@ -1,12 +1,12 @@
 {
   "description": "The hottest new pop with all the drops. Cover: Dottir.x",
-  "num_followers": 465888,
+  "num_followers": 465944,
   "original_name": "New Dance Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIZTNsuU1MiLp6MrSg4YATYU7el7",
+  "snapshot_id": "AAAAAFf4pTtNfrDtiUcSJdBIs+lJQN2M",
   "tracks": [
     {
       "added_at": "2026-11-27 05:01:11",
@@ -39,6 +39,62 @@
       "duration_ms": 239568,
       "name": "All Again",
       "url": "https://open.spotify.com/track/4Fv459S7bhBGbDHJhICbUy"
+    },
+    {
+      "added_at": "2026-11-29 05:10:43",
+      "album": {
+        "name": "Set Me Free (Hangin\u2019 On)",
+        "url": "https://open.spotify.com/album/1twfdonAF1DI9JgJNBzkQH"
+      },
+      "artists": [
+        {
+          "name": "Ofenbach",
+          "url": "https://open.spotify.com/artist/4AKwRarlmsUlLjIwt38NLw"
+        },
+        {
+          "name": "Norma Jean Martine",
+          "url": "https://open.spotify.com/artist/2fsk4VlJdNF6G8cCMDrrzB"
+        }
+      ],
+      "duration_ms": 140314,
+      "name": "Set Me Free (Hangin\u2019 On)",
+      "url": "https://open.spotify.com/track/2WdHjnrOlz8abkjlSEjMgC"
+    },
+    {
+      "added_at": "2026-11-27 05:01:11",
+      "album": {
+        "name": "Lemonade",
+        "url": "https://open.spotify.com/album/3pvRxLHKdKSn6PQGtnGSct"
+      },
+      "artists": [
+        {
+          "name": "Cheat Codes",
+          "url": "https://open.spotify.com/artist/7DMveApC7UnC2NPfPvlHSU"
+        }
+      ],
+      "duration_ms": 127045,
+      "name": "Lemonade",
+      "url": "https://open.spotify.com/track/4aTYSEsUHnXGWh6Iy6Koew"
+    },
+    {
+      "added_at": "2026-11-27 05:01:11",
+      "album": {
+        "name": "I Need A Breather",
+        "url": "https://open.spotify.com/album/4qrXI89q42Ulk1bV6L17CN"
+      },
+      "artists": [
+        {
+          "name": "Hannah Laing",
+          "url": "https://open.spotify.com/artist/1QEd635szhierW6gzRiS1o"
+        },
+        {
+          "name": "rhys from the sticks",
+          "url": "https://open.spotify.com/artist/4tmqN5uP0Aj50ylHgfwvVa"
+        }
+      ],
+      "duration_ms": 180106,
+      "name": "I Need A Breather",
+      "url": "https://open.spotify.com/track/0hbrfNfj6RkVOktOzBGRwb"
     },
     {
       "added_at": "2026-11-27 05:01:11",
@@ -79,22 +135,6 @@
     {
       "added_at": "2026-11-27 05:01:11",
       "album": {
-        "name": "Lemonade",
-        "url": "https://open.spotify.com/album/3pvRxLHKdKSn6PQGtnGSct"
-      },
-      "artists": [
-        {
-          "name": "Cheat Codes",
-          "url": "https://open.spotify.com/artist/7DMveApC7UnC2NPfPvlHSU"
-        }
-      ],
-      "duration_ms": 127045,
-      "name": "Lemonade",
-      "url": "https://open.spotify.com/track/4aTYSEsUHnXGWh6Iy6Koew"
-    },
-    {
-      "added_at": "2026-11-27 05:01:11",
-      "album": {
         "name": "Feel The Power",
         "url": "https://open.spotify.com/album/4K7tlWAzJ5HlwwJ6ytoXkU"
       },
@@ -109,24 +149,44 @@
       "url": "https://open.spotify.com/track/15H4AkVcMFNG5CFTjxwIB2"
     },
     {
-      "added_at": "2026-11-27 05:01:11",
+      "added_at": "2026-11-29 05:10:43",
       "album": {
-        "name": "I Need A Breather",
-        "url": "https://open.spotify.com/album/4qrXI89q42Ulk1bV6L17CN"
+        "name": "Pete Tong + Friends: Ibiza Classics (5 Year Anniversary Edition)",
+        "url": "https://open.spotify.com/album/2HNZQdgMsCpZ7ImQUvipkV"
       },
       "artists": [
         {
-          "name": "Hannah Laing",
-          "url": "https://open.spotify.com/artist/1QEd635szhierW6gzRiS1o"
+          "name": "Pete Tong",
+          "url": "https://open.spotify.com/artist/6n1t55WMsSIUFHrAL4mUsB"
         },
         {
-          "name": "rhys from the sticks",
-          "url": "https://open.spotify.com/artist/4tmqN5uP0Aj50ylHgfwvVa"
+          "name": "MNEK",
+          "url": "https://open.spotify.com/artist/7uMh23xWiuR7zsNkuNcm2G"
+        },
+        {
+          "name": "Oden & Fatzo",
+          "url": "https://open.spotify.com/artist/2YEnrpAWWaNRFumgde1lLH"
         }
       ],
-      "duration_ms": 180106,
-      "name": "I Need A Breather",
-      "url": "https://open.spotify.com/track/0hbrfNfj6RkVOktOzBGRwb"
+      "duration_ms": 238143,
+      "name": "Starlight",
+      "url": "https://open.spotify.com/track/1vaFM4ZTQEpR1JKyeDXPG9"
+    },
+    {
+      "added_at": "2026-11-27 05:01:11",
+      "album": {
+        "name": "I'm Alright",
+        "url": "https://open.spotify.com/album/1FjBWZLs2aM1P5ljr1l0n1"
+      },
+      "artists": [
+        {
+          "name": "LUM!X",
+          "url": "https://open.spotify.com/artist/0TKFPt9w0AAEnhB9bd0pLy"
+        }
+      ],
+      "duration_ms": 163333,
+      "name": "I'm Alright",
+      "url": "https://open.spotify.com/track/4tBnMORoWilxIeKxA79ZXJ"
     },
     {
       "added_at": "2026-11-27 05:01:11",
@@ -147,22 +207,6 @@
       "duration_ms": 203693,
       "name": "5432! (feat. Erick the Architect)",
       "url": "https://open.spotify.com/track/6ognsNkoRGcvG1qD5wkzWx"
-    },
-    {
-      "added_at": "2026-11-27 05:01:11",
-      "album": {
-        "name": "I'm Alright",
-        "url": "https://open.spotify.com/album/1FjBWZLs2aM1P5ljr1l0n1"
-      },
-      "artists": [
-        {
-          "name": "LUM!X",
-          "url": "https://open.spotify.com/artist/0TKFPt9w0AAEnhB9bd0pLy"
-        }
-      ],
-      "duration_ms": 163333,
-      "name": "I'm Alright",
-      "url": "https://open.spotify.com/track/4tBnMORoWilxIeKxA79ZXJ"
     },
     {
       "added_at": "2026-11-27 05:01:11",
@@ -1805,26 +1849,6 @@
       "url": "https://open.spotify.com/track/4Y5Zx6Dht91ZUpCQ8NPePX"
     },
     {
-      "added_at": "2026-09-11 04:02:25",
-      "album": {
-        "name": "You And I, Me And You",
-        "url": "https://open.spotify.com/album/5cOvcRauWrEYwjrA8bg2WP"
-      },
-      "artists": [
-        {
-          "name": "David Guetta",
-          "url": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
-        },
-        {
-          "name": "Hypaton",
-          "url": "https://open.spotify.com/artist/5GYaRwCWwhU6SIQrQ5G3b7"
-        }
-      ],
-      "duration_ms": 183750,
-      "name": "You And I, Me And You",
-      "url": "https://open.spotify.com/track/6jEuSifwkZehn7IvadDeOQ"
-    },
-    {
       "added_at": "2026-09-04 04:02:33",
       "album": {
         "name": "Leaving (feat. Tristan Henry)",
@@ -1859,22 +1883,6 @@
       "duration_ms": 173680,
       "name": "Lucky - Spotify Singles",
       "url": "https://open.spotify.com/track/3mlGZG9LEBTBlTaR9EVS99"
-    },
-    {
-      "added_at": "2026-08-31 15:57:07",
-      "album": {
-        "name": "HandsOn",
-        "url": "https://open.spotify.com/album/1i5OxlGhCxT2e8TVjJPCUm"
-      },
-      "artists": [
-        {
-          "name": "Empress Of",
-          "url": "https://open.spotify.com/artist/5QuBVnBPEzwYvFrgBbwpmU"
-        }
-      ],
-      "duration_ms": 169093,
-      "name": "HandsOn",
-      "url": "https://open.spotify.com/track/4pxQFRHVlZtxrssIqNoXHJ"
     }
   ],
   "unique_name": "New Dance Pop",

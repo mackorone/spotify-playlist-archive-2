@@ -12496,7 +12496,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 208894,
       "name": "Donde Hubo Fuego Cenizas Quedan",
       "url": "https://open.spotify.com/track/6b8lQ9cGrc8bpGaRcvHrVO"
@@ -12786,7 +12786,7 @@
       ],
       "date_added": "2026-08-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 333000,
       "name": "Duele",
       "url": "https://open.spotify.com/track/4CGMZlGcSOqmLppzU4t7oK"
@@ -23430,7 +23430,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 165600,
       "name": "LE DIMOS BALA",
       "url": "https://open.spotify.com/track/30Q6Vdd650AFinJSUt5jl5"
@@ -29829,6 +29829,28 @@
     },
     {
       "album": {
+        "name": "No gustan",
+        "url": "https://open.spotify.com/album/15ZXsDbSBPLThmuGzvvb9W"
+      },
+      "artists": [
+        {
+          "name": "La Mas Doll",
+          "url": "https://open.spotify.com/artist/0PPgD3dY7wrxsMe021mByK"
+        },
+        {
+          "name": "Alofoke Music",
+          "url": "https://open.spotify.com/artist/0UvglCoh34HxaRZP1DWhjY"
+        }
+      ],
+      "date_added": "2026-11-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118983,
+      "name": "No gustan",
+      "url": "https://open.spotify.com/track/0faLTi20Y4JUIyFS1GyOs9"
+    },
+    {
+      "album": {
         "name": "No Hago Coro",
         "url": "https://open.spotify.com/album/1gv9SA6kIm1rAG2oa1fojy"
       },
@@ -33180,7 +33202,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 187142,
       "name": "Perdio La Fe",
       "url": "https://open.spotify.com/track/5AXlq2dSwp0KEOg3oEQYiD"
@@ -33680,7 +33702,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 101344,
       "name": "PIERDE",
       "url": "https://open.spotify.com/track/6ins62mbmfjuyx3GrWgBik"
@@ -39200,7 +39222,7 @@
       ],
       "date_added": "2025-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 130677,
       "name": "Se Dejo Del Novio",
       "url": "https://open.spotify.com/track/1Xr3x1zElsBYlFzTvS60c8"
@@ -40324,7 +40346,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 328941,
       "name": "Si Me Matan A Balazos",
       "url": "https://open.spotify.com/track/0ZFqgyfEmewzCT1Bjs9WUZ"
@@ -43522,7 +43544,7 @@
       ],
       "date_added": "2025-12-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 194441,
       "name": "Tesoro Perdido",
       "url": "https://open.spotify.com/track/2Mb1J5mrXMqeFLRLUv2ynN"
@@ -44984,7 +45006,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 202573,
       "name": "Tremendo Desastre",
       "url": "https://open.spotify.com/track/55iSVA6k6fDtFMK98XKy7w"
@@ -45028,7 +45050,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 293133,
       "name": "Triste Final",
       "url": "https://open.spotify.com/track/1p3WnOYCIqblIzs3aIAEur"
@@ -49510,7 +49532,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 245738,
       "name": "\u00bfQu\u00e9 Nos Pas\u00f3?",
       "url": "https://open.spotify.com/track/0aYryv6IEOsrPac3fckzsz"

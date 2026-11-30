@@ -3455,6 +3455,24 @@
     },
     {
       "album": {
+        "name": "Everything Is Better With You",
+        "url": "https://open.spotify.com/album/71KC75nNQIo00Tgh1kd7Zl"
+      },
+      "artists": [
+        {
+          "name": "Carista",
+          "url": "https://open.spotify.com/artist/7HbRQEEsvAKurr1v8YjwzZ"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249687,
+      "name": "Everything Is Better With You - Radio Edit",
+      "url": "https://open.spotify.com/track/3KovJiXtwyvJSWlNDuZmzy"
+    },
+    {
+      "album": {
         "name": "Expansion",
         "url": "https://open.spotify.com/album/02GDAwhaWvZFtZKBnpgLF5"
       },

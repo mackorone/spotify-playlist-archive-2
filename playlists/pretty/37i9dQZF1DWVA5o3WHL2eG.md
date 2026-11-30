@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 
 > Women at full volume! Cover: Suena
 
-[Spotify](https://open.spotify.com/user/spotify) - 51,802 likes - 50 songs - 2 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 51,797 likes - 50 songs - 2 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,9 +20,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 10 | [Kinder mit Kippen](https://open.spotify.com/track/5ZLf0LqfuH2CUe5smjNrB8) | [Paula Hartmann](https://open.spotify.com/artist/3Fl31gc0mEUC2H0JWL1vic) | [Kinder mit Kippen](https://open.spotify.com/album/1PmbZEOfB0DvAqUJWnLqsQ) | 3:33 |
 | 11 | [Lieben wir uns genug](https://open.spotify.com/track/565Xq4DJ5kXwzhL6dDov2J) | [LEA](https://open.spotify.com/artist/5Yo5iU2nf4H41waPl4ZnS1), [Zsá Zsá](https://open.spotify.com/artist/2tV5iP4TyDyLFU9WmfXMLZ) | [Lieben wir uns genug](https://open.spotify.com/album/3M1wsswjmMykyTiNrcjX0H) | 2:35 |
 | 12 | [wenn du jetzt gehst](https://open.spotify.com/track/0LoX8djmr02WGhMQcLTQM3) | [ELIF](https://open.spotify.com/artist/65AzRSW0jKSs0WtttEXrOw) | [wenn du jetzt gehst](https://open.spotify.com/album/1jpSsDMCinNgeNUW1FnQE6) | 3:28 |
-| 13 | [little black dress](https://open.spotify.com/track/05UGMVbH06OGSgq3tExW9C) | [Cloudy June](https://open.spotify.com/artist/5sBBS3CQNPDzmuTJjYwnpa) | [little black dress](https://open.spotify.com/album/0g7eewUCAkmkOeMjBCBmrN) | 2:33 |
+| 13 | [Big World](https://open.spotify.com/track/6CBvZGRx0BGjCyWY2hKlcO) | [Nora En Pure](https://open.spotify.com/artist/24DO0PijjITGIEWsO8XaPs) | [Big World](https://open.spotify.com/album/4vceLCk3xXL8DTpdWrE3ss) | 3:24 |
 | 14 | [Solísima \- Piano Version](https://open.spotify.com/track/3zUZUqYz08AYF4tsJPRBdE) | [Suena](https://open.spotify.com/artist/3ZCy1ehzbzEAcpcHnHJYXd) | [INSTINCTA](https://open.spotify.com/album/3PLxcpG6HX1bPdqrJTUNfT) | 3:41 |
-| 15 | [Big World](https://open.spotify.com/track/6CBvZGRx0BGjCyWY2hKlcO) | [Nora En Pure](https://open.spotify.com/artist/24DO0PijjITGIEWsO8XaPs) | [Big World](https://open.spotify.com/album/4vceLCk3xXL8DTpdWrE3ss) | 3:24 |
+| 15 | [little black dress](https://open.spotify.com/track/05UGMVbH06OGSgq3tExW9C) | [Cloudy June](https://open.spotify.com/artist/5sBBS3CQNPDzmuTJjYwnpa) | [little black dress](https://open.spotify.com/album/0g7eewUCAkmkOeMjBCBmrN) | 2:33 |
 | 16 | [Somebody Like You](https://open.spotify.com/track/3bs4l5CqCmFnSTZsicJHSX) | [Dreamboys The Band](https://open.spotify.com/artist/06EJZ7IlXEqlge7HYE5pIc) | [Somebody Like You](https://open.spotify.com/album/0krzNT0R7oicchWQZotbvq) | 2:32 |
 | 17 | [GLÜCKLICH](https://open.spotify.com/track/1btpQH1Drooqqmn2fZpvQ7) | [CARLI](https://open.spotify.com/artist/669JFUZgZaJ9uuBT7cGpU6) | [GLÜCKLICH](https://open.spotify.com/album/1nsEHWrwiV7CU59OYAKtyi) | 2:07 |
 | 18 | [Tiptoes](https://open.spotify.com/track/1qeLlMkDuVySs1febJY0fI) | [Eileen Alister](https://open.spotify.com/artist/2XPubfqZp6J4uEEJop2OL2) | [Tiptoes](https://open.spotify.com/album/2ODOdUYUH0eIXmW1mdzYf3) | 3:28 |
@@ -31,8 +31,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 21 | [Für mich da](https://open.spotify.com/track/62uqgOBogBNLWhffFgoALj) | [SOFFIE](https://open.spotify.com/artist/4zdZ6gGi9gBJZmCNun0Jhj) | [Kein Streit den man nicht lösen kann](https://open.spotify.com/album/61jMt8HC8MpJ2at4ebO1K8) | 2:59 |
 | 22 | [Diet](https://open.spotify.com/track/47GpoYIhwGSDnkR9SnXeB5) | [Joya Marleen](https://open.spotify.com/artist/4vaE77ooZ6reoKW8b7YTeb) | [Diet](https://open.spotify.com/album/1ao8Ql5hzq9gUB2U6BCn5g) | 3:05 |
 | 23 | [Adulta](https://open.spotify.com/track/7DocintZ5hbadFUprMSIE4) | [Suena](https://open.spotify.com/artist/3ZCy1ehzbzEAcpcHnHJYXd) | [INSTINCTA](https://open.spotify.com/album/3PLxcpG6HX1bPdqrJTUNfT) | 1:41 |
-| 24 | [bands breiter](https://open.spotify.com/track/3uCsn5n3t8ZEw0uBK3oS42) | [cherice](https://open.spotify.com/artist/3hdHRmL8PsniFkBS3WwuA7) | [bands breiter](https://open.spotify.com/album/5PgWcCrBneffntXJTwAvlW) | 2:12 |
-| 25 | [Rather Be Wrong](https://open.spotify.com/track/0D4X0kEAAutSOL7lnKT09r) | [Amaya Gloor](https://open.spotify.com/artist/7zq1dJ7R6GzLynDM6DPZ4x) | [Running Love](https://open.spotify.com/album/73CrWbbOIg8KTZ4qEcKzhc) | 2:53 |
+| 24 | [Rather Be Wrong](https://open.spotify.com/track/0D4X0kEAAutSOL7lnKT09r) | [Amaya Gloor](https://open.spotify.com/artist/7zq1dJ7R6GzLynDM6DPZ4x) | [Running Love](https://open.spotify.com/album/73CrWbbOIg8KTZ4qEcKzhc) | 2:53 |
+| 25 | [bands breiter](https://open.spotify.com/track/3uCsn5n3t8ZEw0uBK3oS42) | [cherice](https://open.spotify.com/artist/3hdHRmL8PsniFkBS3WwuA7) | [bands breiter](https://open.spotify.com/album/5PgWcCrBneffntXJTwAvlW) | 2:12 |
 | 26 | [pink](https://open.spotify.com/track/2Vd5BdcrLQ9VGpoE5Ovmi7) | [verifiziert](https://open.spotify.com/artist/1SF4jakSq8kI38MYjFdaJG) | [pink](https://open.spotify.com/album/1OoPoq8o9oQMBeane1YIRp) | 2:29 |
 | 27 | [Take Me to Ecstasy](https://open.spotify.com/track/0ZRVGU4tml1miY4uwmDevN) | [Alyne](https://open.spotify.com/artist/3I6VTLm67GhUmOTrhM0DzY) | [Take Me to Ecstasy](https://open.spotify.com/album/7lSgVKdX8c07TZVTaffiNb) | 4:13 |
 | 28 | [ARROGANT](https://open.spotify.com/track/4mcm0nIqYOK3t714LBIzwT) | [CALLI](https://open.spotify.com/artist/1Z8ZD7IOnNaWxt7PMaLiJA) | [ARROGANT](https://open.spotify.com/album/1AYgJbFYuSfWSN3KpAjdjd) | 2:40 |
@@ -41,8 +41,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 31 | [Berlin](https://open.spotify.com/track/62gOHDyfTIQUExwJeFDQJ4) | [Stella Bossi](https://open.spotify.com/artist/3mRoki0oqjOZy7pXCd2cSz) | [Berlin](https://open.spotify.com/album/1txqdO67idfV6AEW23kLRw) | 3:08 |
 | 32 | [Your Name Is A River](https://open.spotify.com/track/4xJ8cB7yjJaGCJQ76WYDAW) | [Yana](https://open.spotify.com/artist/3tJde1HLB27pgg4UCWN8cA), [Tara Nome Doyle](https://open.spotify.com/artist/4juPbQZA8Z5lkQYtd4pNmv) | [Your Name Is A River](https://open.spotify.com/album/4JH3GnleRqtYSH8jh6T3us) | 4:09 |
 | 33 | [schwarz/weiß](https://open.spotify.com/track/57yrZVbGTTiGRrdCGhXFUu) | [Paula Engels](https://open.spotify.com/artist/1tO0z6nFsDt5mHYNrSPC0b) | [schwarz/weiß](https://open.spotify.com/album/6dBtqyqYiwt4xY4HDplKOE) | 3:20 |
-| 34 | [Hört nicht auf](https://open.spotify.com/track/5zmITfhDUl9D1iFM4eeiQt) | [Antje Schomaker](https://open.spotify.com/artist/7Kif1sqh6J226OZFwUgt8n) | [Hört nicht auf](https://open.spotify.com/album/1fY0VJqHGqd7j4AY1Uyv4f) | 2:36 |
-| 35 | [Orange](https://open.spotify.com/track/6J67r21wyslcG1ejmc1yeU) | [Mel D](https://open.spotify.com/artist/5UXFqyAj973tF87Entr44J) | [Orange](https://open.spotify.com/album/3QQlMbTdcNjXPfqhvwlAIk) | 4:01 |
+| 34 | [Orange](https://open.spotify.com/track/6J67r21wyslcG1ejmc1yeU) | [Mel D](https://open.spotify.com/artist/5UXFqyAj973tF87Entr44J) | [Orange](https://open.spotify.com/album/3QQlMbTdcNjXPfqhvwlAIk) | 4:01 |
+| 35 | [Hört nicht auf](https://open.spotify.com/track/5zmITfhDUl9D1iFM4eeiQt) | [Antje Schomaker](https://open.spotify.com/artist/7Kif1sqh6J226OZFwUgt8n) | [Hört nicht auf](https://open.spotify.com/album/1fY0VJqHGqd7j4AY1Uyv4f) | 2:36 |
 | 36 | [Vanilla Sky](https://open.spotify.com/track/4rUNpCHYqOyZruCSHaOgvo) | [Beaks](https://open.spotify.com/artist/5kO3K7cwt3Jq24Pb0km9PC) | [Vanilla Sky](https://open.spotify.com/album/2iQBi7gu7MhYNBORrzK2Cy) | 4:09 |
 | 37 | [Hat sie damals auch Nein gesagt?](https://open.spotify.com/track/2FpB9oB6I5K7liDo3Ln3GI) | [LIYO](https://open.spotify.com/artist/4jBNboxETqKU5YBdRBfeQk) | [Hat sie damals auch Nein gesagt?](https://open.spotify.com/album/62YLtCcYqhAZXk5X6msLUa) | 2:53 |
 | 38 | [Frieden](https://open.spotify.com/track/2JGCidUP7ItZ5bbigZ4vCy) | [Thelma Malar](https://open.spotify.com/artist/7bJLeTkRR8doK2Y59z6A7H) | [Frieden](https://open.spotify.com/album/5tLBntYjVWu4tS1midufJm) | 2:17 |

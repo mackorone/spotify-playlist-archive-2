@@ -1,6 +1,6 @@
 {
   "description": "Its time to travel inwards & feel the bliss!",
-  "num_followers": 74954,
+  "num_followers": 74952,
   "original_name": "Dhyanam",
   "owner": {
     "name": "Spotify",
@@ -123,22 +123,6 @@
     {
       "added_at": "2021-04-22 05:37:53",
       "album": {
-        "name": "New Endings",
-        "url": "https://open.spotify.com/album/4Ik0uGl3JExFkEeN2ut64W"
-      },
-      "artists": [
-        {
-          "name": "Bon Vie",
-          "url": "https://open.spotify.com/artist/5HNWBc46bpwk0Aa5klthkQ"
-        }
-      ],
-      "duration_ms": 188592,
-      "name": "New Endings",
-      "url": "https://open.spotify.com/track/2IAZza3wdiTYT8QtO0hbLv"
-    },
-    {
-      "added_at": "2021-04-22 05:37:53",
-      "album": {
         "name": "Time Travel",
         "url": "https://open.spotify.com/album/52vkIdfOyHog6vAGTru68z"
       },
@@ -151,6 +135,22 @@
       "duration_ms": 184642,
       "name": "Time Travel",
       "url": "https://open.spotify.com/track/1aa3A3F6b5FZFtXAhtrybK"
+    },
+    {
+      "added_at": "2021-04-22 05:37:53",
+      "album": {
+        "name": "New Endings",
+        "url": "https://open.spotify.com/album/4Ik0uGl3JExFkEeN2ut64W"
+      },
+      "artists": [
+        {
+          "name": "Bon Vie",
+          "url": "https://open.spotify.com/artist/5HNWBc46bpwk0Aa5klthkQ"
+        }
+      ],
+      "duration_ms": 188592,
+      "name": "New Endings",
+      "url": "https://open.spotify.com/track/2IAZza3wdiTYT8QtO0hbLv"
     },
     {
       "added_at": "2024-06-11 05:53:48",
@@ -185,22 +185,6 @@
       "url": "https://open.spotify.com/track/1ycfHOXNHyzgC52Gf5Pkvn"
     },
     {
-      "added_at": "2021-04-22 05:37:53",
-      "album": {
-        "name": "Moments",
-        "url": "https://open.spotify.com/album/2MnGNTAK3FNzZJIZ9OPdHs"
-      },
-      "artists": [
-        {
-          "name": "IFEELU",
-          "url": "https://open.spotify.com/artist/59TdBGgpKBf2dRrmguF06s"
-        }
-      ],
-      "duration_ms": 204705,
-      "name": "Moments",
-      "url": "https://open.spotify.com/track/0UtZUu5j2Ye9QDxWyhReTx"
-    },
-    {
       "added_at": "2025-10-08 09:26:34",
       "album": {
         "name": "Woodland Dreams",
@@ -219,6 +203,22 @@
       "duration_ms": 189426,
       "name": "Invisible Spirits",
       "url": "https://open.spotify.com/track/2JgZDjFDYvWn2Oj2l0mJM2"
+    },
+    {
+      "added_at": "2021-04-22 05:37:53",
+      "album": {
+        "name": "Moments",
+        "url": "https://open.spotify.com/album/2MnGNTAK3FNzZJIZ9OPdHs"
+      },
+      "artists": [
+        {
+          "name": "IFEELU",
+          "url": "https://open.spotify.com/artist/59TdBGgpKBf2dRrmguF06s"
+        }
+      ],
+      "duration_ms": 204705,
+      "name": "Moments",
+      "url": "https://open.spotify.com/track/0UtZUu5j2Ye9QDxWyhReTx"
     },
     {
       "added_at": "2021-04-22 05:37:53",
@@ -319,22 +319,6 @@
     {
       "added_at": "2021-04-22 05:37:53",
       "album": {
-        "name": "Reasons For Being",
-        "url": "https://open.spotify.com/album/6X9Eg8aDPNEIEYFVdG6zNS"
-      },
-      "artists": [
-        {
-          "name": "Deep Watch",
-          "url": "https://open.spotify.com/artist/1X1f0eZsNTvUUZ48ZGmFtd"
-        }
-      ],
-      "duration_ms": 176390,
-      "name": "Reasons For Being",
-      "url": "https://open.spotify.com/track/5tY0sWgi6v0UEibwYjfWlL"
-    },
-    {
-      "added_at": "2021-04-22 05:37:53",
-      "album": {
         "name": "In the Far Away Distance",
         "url": "https://open.spotify.com/album/6hxNWvBvsKr4mV1YAjz9HS"
       },
@@ -347,6 +331,22 @@
       "duration_ms": 176878,
       "name": "In the Far Away Distance",
       "url": "https://open.spotify.com/track/1oHDNBIxtHai4IcMQ4mJuL"
+    },
+    {
+      "added_at": "2021-04-22 05:37:53",
+      "album": {
+        "name": "Reasons For Being",
+        "url": "https://open.spotify.com/album/6X9Eg8aDPNEIEYFVdG6zNS"
+      },
+      "artists": [
+        {
+          "name": "Deep Watch",
+          "url": "https://open.spotify.com/artist/1X1f0eZsNTvUUZ48ZGmFtd"
+        }
+      ],
+      "duration_ms": 176390,
+      "name": "Reasons For Being",
+      "url": "https://open.spotify.com/track/5tY0sWgi6v0UEibwYjfWlL"
     },
     {
       "added_at": "2021-04-22 05:37:53",
@@ -429,22 +429,6 @@
       "url": "https://open.spotify.com/track/7hXKIp3IX3nrvHkq34zbMG"
     },
     {
-      "added_at": "2025-10-08 09:26:34",
-      "album": {
-        "name": "OM Meditation Music Relax Your Mind Body",
-        "url": "https://open.spotify.com/album/79yj92Je5jJOVUXQhIpqtu"
-      },
-      "artists": [
-        {
-          "name": "Medi Tuner",
-          "url": "https://open.spotify.com/artist/2N7oZ9w6xVBUsouT8OP7Ey"
-        }
-      ],
-      "duration_ms": 352327,
-      "name": "OM Meditation Music Relax Your Mind Body",
-      "url": "https://open.spotify.com/track/4GyOg0iHTbEik4LCZu6RQz"
-    },
-    {
       "added_at": "2021-04-22 05:37:53",
       "album": {
         "name": "Bansuri - The Bamboo Flute of India",
@@ -459,6 +443,22 @@
       "duration_ms": 296306,
       "name": "Cosmos",
       "url": "https://open.spotify.com/track/2ZJhL2pkytU1udly94xV7j"
+    },
+    {
+      "added_at": "2025-10-08 09:26:34",
+      "album": {
+        "name": "OM Meditation Music Relax Your Mind Body",
+        "url": "https://open.spotify.com/album/79yj92Je5jJOVUXQhIpqtu"
+      },
+      "artists": [
+        {
+          "name": "Medi Tuner",
+          "url": "https://open.spotify.com/artist/2N7oZ9w6xVBUsouT8OP7Ey"
+        }
+      ],
+      "duration_ms": 352327,
+      "name": "OM Meditation Music Relax Your Mind Body",
+      "url": "https://open.spotify.com/track/4GyOg0iHTbEik4LCZu6RQz"
     },
     {
       "added_at": "2021-04-22 05:37:53",
@@ -543,22 +543,6 @@
     {
       "added_at": "2021-04-22 05:37:53",
       "album": {
-        "name": "Meditations for Transformation: Cycle of Life",
-        "url": "https://open.spotify.com/album/3W9Jqw4DcG9dfZm2Y53eU0"
-      },
-      "artists": [
-        {
-          "name": "Mirabai Ceiba",
-          "url": "https://open.spotify.com/artist/2qBg3GRK1U9XCkJ9JabBt3"
-        }
-      ],
-      "duration_ms": 366226,
-      "name": "Savasana",
-      "url": "https://open.spotify.com/track/3Vdmlvo70yXOD0z2DSkHGJ"
-    },
-    {
-      "added_at": "2021-04-22 05:37:53",
-      "album": {
         "name": "Long Long Sleep",
         "url": "https://open.spotify.com/album/7DfCMP9OU6vmNUIh08lIe6"
       },
@@ -571,6 +555,22 @@
       "duration_ms": 137854,
       "name": "Long Long Sleep",
       "url": "https://open.spotify.com/track/6SuaebhLmpcXZOLUfisKG0"
+    },
+    {
+      "added_at": "2021-04-22 05:37:53",
+      "album": {
+        "name": "Meditations for Transformation: Cycle of Life",
+        "url": "https://open.spotify.com/album/3W9Jqw4DcG9dfZm2Y53eU0"
+      },
+      "artists": [
+        {
+          "name": "Mirabai Ceiba",
+          "url": "https://open.spotify.com/artist/2qBg3GRK1U9XCkJ9JabBt3"
+        }
+      ],
+      "duration_ms": 366226,
+      "name": "Savasana",
+      "url": "https://open.spotify.com/track/3Vdmlvo70yXOD0z2DSkHGJ"
     },
     {
       "added_at": "2021-04-22 05:37:53",
@@ -703,22 +703,6 @@
     {
       "added_at": "2021-04-22 05:37:53",
       "album": {
-        "name": "Om Mantra",
-        "url": "https://open.spotify.com/album/2Rg8NshqLJejf4MgLJK5qZ"
-      },
-      "artists": [
-        {
-          "name": "Advaitas",
-          "url": "https://open.spotify.com/artist/0eGpzO3YMOyEZRsrwH3Np8"
-        }
-      ],
-      "duration_ms": 219627,
-      "name": "Om Mantra",
-      "url": "https://open.spotify.com/track/3lSRMSkO5kSKrtst3OJ29L"
-    },
-    {
-      "added_at": "2021-04-22 05:37:53",
-      "album": {
         "name": "Back In Time",
         "url": "https://open.spotify.com/album/5u4gyoF73RoRCxTT40vUVD"
       },
@@ -731,6 +715,22 @@
       "duration_ms": 169540,
       "name": "Back In Time",
       "url": "https://open.spotify.com/track/3DoRDvjKb1CMgF1oyko1GX"
+    },
+    {
+      "added_at": "2021-04-22 05:37:53",
+      "album": {
+        "name": "Om Mantra",
+        "url": "https://open.spotify.com/album/2Rg8NshqLJejf4MgLJK5qZ"
+      },
+      "artists": [
+        {
+          "name": "Advaitas",
+          "url": "https://open.spotify.com/artist/0eGpzO3YMOyEZRsrwH3Np8"
+        }
+      ],
+      "duration_ms": 219627,
+      "name": "Om Mantra",
+      "url": "https://open.spotify.com/track/3lSRMSkO5kSKrtst3OJ29L"
     },
     {
       "added_at": "2021-04-22 05:37:53",
@@ -831,22 +831,6 @@
     {
       "added_at": "2021-04-22 05:37:53",
       "album": {
-        "name": "Indian Healing Music, Vol. 2 (Indian Music for Yoga, Meditation and Chill out, Performed on Indian Flutes, Tabla, Sitar, Drums and Chants)",
-        "url": "https://open.spotify.com/album/2dvyxsxTM4z7HtvUAiR7FR"
-      },
-      "artists": [
-        {
-          "name": "TCO",
-          "url": "https://open.spotify.com/artist/43l4vCSiImV9sIB8mEoB5j"
-        }
-      ],
-      "duration_ms": 482250,
-      "name": "Indian Mindfulness Song - Mindfulness Tune Performed on Tabla, Sitar, Vocals and Shehnai",
-      "url": "https://open.spotify.com/track/3RT0HkF9CO1okW2zoS1Vbq"
-    },
-    {
-      "added_at": "2021-04-22 05:37:53",
-      "album": {
         "name": "Eternal Sunshine of",
         "url": "https://open.spotify.com/album/1lHy2i4BtaeDccL7h4yiHN"
       },
@@ -859,6 +843,22 @@
       "duration_ms": 200341,
       "name": "Primordeal Instincts",
       "url": "https://open.spotify.com/track/2HFa8YQM9xXsaqquv8efKI"
+    },
+    {
+      "added_at": "2021-04-22 05:37:53",
+      "album": {
+        "name": "Indian Healing Music, Vol. 2 (Indian Music for Yoga, Meditation and Chill out, Performed on Indian Flutes, Tabla, Sitar, Drums and Chants)",
+        "url": "https://open.spotify.com/album/2dvyxsxTM4z7HtvUAiR7FR"
+      },
+      "artists": [
+        {
+          "name": "TCO",
+          "url": "https://open.spotify.com/artist/43l4vCSiImV9sIB8mEoB5j"
+        }
+      ],
+      "duration_ms": 482250,
+      "name": "Indian Mindfulness Song - Mindfulness Tune Performed on Tabla, Sitar, Vocals and Shehnai",
+      "url": "https://open.spotify.com/track/3RT0HkF9CO1okW2zoS1Vbq"
     },
     {
       "added_at": "2021-04-22 05:37:53",
@@ -947,54 +947,6 @@
     {
       "added_at": "2021-04-22 05:37:53",
       "album": {
-        "name": "Wellness Meditation Relaxation: Musical Images, Vol. 100",
-        "url": "https://open.spotify.com/album/7B1hCc6C6Eyx9mEmBbpeEc"
-      },
-      "artists": [
-        {
-          "name": "Sambodhi Prem",
-          "url": "https://open.spotify.com/artist/2OHwMvww7MChSFAdaQOXUP"
-        }
-      ],
-      "duration_ms": 215472,
-      "name": "Hands of Love",
-      "url": "https://open.spotify.com/track/55451t84KLf0gqH8rXYyy6"
-    },
-    {
-      "added_at": "2021-04-22 05:37:53",
-      "album": {
-        "name": "7 Om Chanting Meditations",
-        "url": "https://open.spotify.com/album/4HOj7igZ84vM6pNfLgJNuX"
-      },
-      "artists": [
-        {
-          "name": "Air With Air Rising",
-          "url": "https://open.spotify.com/artist/5YZaXFoZZsyjaxoy029RYD"
-        }
-      ],
-      "duration_ms": 361000,
-      "name": "Muladhara (Root) [Chakra]",
-      "url": "https://open.spotify.com/track/0r2yr4DviP7pSCNlRDr0wU"
-    },
-    {
-      "added_at": "2021-04-22 05:37:53",
-      "album": {
-        "name": "Aion",
-        "url": "https://open.spotify.com/album/1kkglpZHhzTKTLiYx0AXol"
-      },
-      "artists": [
-        {
-          "name": "O.A.S.",
-          "url": "https://open.spotify.com/artist/1aoMIhif29oGaZGwQJ1oTt"
-        }
-      ],
-      "duration_ms": 205714,
-      "name": "Aion",
-      "url": "https://open.spotify.com/track/0ssdj7toIUWMGFmMVMW7Ge"
-    },
-    {
-      "added_at": "2021-04-22 05:37:53",
-      "album": {
         "name": "Relaxing SPA & YOGA Moments",
         "url": "https://open.spotify.com/album/24o2VCBFB9p4LpQ2ZG8jkC"
       },
@@ -1015,6 +967,54 @@
       "duration_ms": 105906,
       "name": "Spirits",
       "url": "https://open.spotify.com/track/7183jbbu97ZBhqkswLCIoi"
+    },
+    {
+      "added_at": "2021-04-22 05:37:53",
+      "album": {
+        "name": "Wellness Meditation Relaxation: Musical Images, Vol. 100",
+        "url": "https://open.spotify.com/album/7B1hCc6C6Eyx9mEmBbpeEc"
+      },
+      "artists": [
+        {
+          "name": "Sambodhi Prem",
+          "url": "https://open.spotify.com/artist/2OHwMvww7MChSFAdaQOXUP"
+        }
+      ],
+      "duration_ms": 215472,
+      "name": "Hands of Love",
+      "url": "https://open.spotify.com/track/55451t84KLf0gqH8rXYyy6"
+    },
+    {
+      "added_at": "2021-04-22 05:37:53",
+      "album": {
+        "name": "Aion",
+        "url": "https://open.spotify.com/album/1kkglpZHhzTKTLiYx0AXol"
+      },
+      "artists": [
+        {
+          "name": "O.A.S.",
+          "url": "https://open.spotify.com/artist/1aoMIhif29oGaZGwQJ1oTt"
+        }
+      ],
+      "duration_ms": 205714,
+      "name": "Aion",
+      "url": "https://open.spotify.com/track/0ssdj7toIUWMGFmMVMW7Ge"
+    },
+    {
+      "added_at": "2021-04-22 05:37:53",
+      "album": {
+        "name": "7 Om Chanting Meditations",
+        "url": "https://open.spotify.com/album/4HOj7igZ84vM6pNfLgJNuX"
+      },
+      "artists": [
+        {
+          "name": "Air With Air Rising",
+          "url": "https://open.spotify.com/artist/5YZaXFoZZsyjaxoy029RYD"
+        }
+      ],
+      "duration_ms": 361000,
+      "name": "Muladhara (Root) [Chakra]",
+      "url": "https://open.spotify.com/track/0r2yr4DviP7pSCNlRDr0wU"
     },
     {
       "added_at": "2021-04-22 05:37:53",
@@ -1051,22 +1051,6 @@
     {
       "added_at": "2021-04-22 05:37:53",
       "album": {
-        "name": "7 Om Chanting Meditations",
-        "url": "https://open.spotify.com/album/4HOj7igZ84vM6pNfLgJNuX"
-      },
-      "artists": [
-        {
-          "name": "Air With Air Rising",
-          "url": "https://open.spotify.com/artist/5YZaXFoZZsyjaxoy029RYD"
-        }
-      ],
-      "duration_ms": 340000,
-      "name": "Ajna (Third Eye/Pineal Gland) [Chakra]",
-      "url": "https://open.spotify.com/track/5mnLT8Ze4ugZxUSt4FkDeq"
-    },
-    {
-      "added_at": "2021-04-22 05:37:53",
-      "album": {
         "name": "Piano Soundscapes & Nature Sounds for Meditation, Relaxation, Massage & Sleep",
         "url": "https://open.spotify.com/album/4ZxoQmUBik7bA5zSA5Qruf"
       },
@@ -1095,6 +1079,22 @@
       "duration_ms": 156807,
       "name": "Our Beginning",
       "url": "https://open.spotify.com/track/48zUSuNPWf2yFkzGu0BTv8"
+    },
+    {
+      "added_at": "2021-04-22 05:37:53",
+      "album": {
+        "name": "7 Om Chanting Meditations",
+        "url": "https://open.spotify.com/album/4HOj7igZ84vM6pNfLgJNuX"
+      },
+      "artists": [
+        {
+          "name": "Air With Air Rising",
+          "url": "https://open.spotify.com/artist/5YZaXFoZZsyjaxoy029RYD"
+        }
+      ],
+      "duration_ms": 340000,
+      "name": "Ajna (Third Eye/Pineal Gland) [Chakra]",
+      "url": "https://open.spotify.com/track/5mnLT8Ze4ugZxUSt4FkDeq"
     },
     {
       "added_at": "2021-04-22 05:37:53",
@@ -1187,22 +1187,6 @@
     {
       "added_at": "2021-04-22 05:37:53",
       "album": {
-        "name": "Reiki Bansuri (Recommended Music for Reiki Treatments and Meditation, Healing Flutes for Massage and Calm Nature for Harmonious and Balanced Life)",
-        "url": "https://open.spotify.com/album/1xE7uD9HrzurXb3H8D7BQJ"
-      },
-      "artists": [
-        {
-          "name": "Elvana Ruviero",
-          "url": "https://open.spotify.com/artist/2zzyMOIGb5m5vyaYHhIhjl"
-        }
-      ],
-      "duration_ms": 245085,
-      "name": "Reiki Bansuri - Recommended Music",
-      "url": "https://open.spotify.com/track/0b7JB89DUAE4PLoqqQIHEZ"
-    },
-    {
-      "added_at": "2021-04-22 05:37:53",
-      "album": {
         "name": "Yoga Nidra - Sleep Yoga Relaxation Songs, Sacred Oriental Music for Yoga Classes",
         "url": "https://open.spotify.com/album/34ZdFwqQzgWYqGmZmc7XFF"
       },
@@ -1215,6 +1199,22 @@
       "duration_ms": 314305,
       "name": "Deep Awareness",
       "url": "https://open.spotify.com/track/2VdfLOw5SFQ1Py550Y2KJP"
+    },
+    {
+      "added_at": "2021-04-22 05:37:53",
+      "album": {
+        "name": "Reiki Bansuri (Recommended Music for Reiki Treatments and Meditation, Healing Flutes for Massage and Calm Nature for Harmonious and Balanced Life)",
+        "url": "https://open.spotify.com/album/1xE7uD9HrzurXb3H8D7BQJ"
+      },
+      "artists": [
+        {
+          "name": "Elvana Ruviero",
+          "url": "https://open.spotify.com/artist/2zzyMOIGb5m5vyaYHhIhjl"
+        }
+      ],
+      "duration_ms": 245085,
+      "name": "Reiki Bansuri - Recommended Music",
+      "url": "https://open.spotify.com/track/0b7JB89DUAE4PLoqqQIHEZ"
     },
     {
       "added_at": "2021-04-22 05:37:53",

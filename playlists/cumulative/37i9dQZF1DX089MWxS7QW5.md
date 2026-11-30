@@ -4,7 +4,7 @@
 
 > 한국 R&B\. The new & fresh K\-R&B is here\. \(Cover: DPR ARTIC\)
 
-691 songs - 1 day 12 hr 57 min
+691 songs - 1 day 12 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -583,7 +583,7 @@
 | [Tango](https://open.spotify.com/track/2jSlVIQBBQuc1FavxrGzZX) | [eldon](https://open.spotify.com/artist/04GW9HXt9A5aPSNIVBf6m4) | [Tango](https://open.spotify.com/album/4mDIJWv5zJqwQDO2Fstval) | 3:07 | 2026-05-07 | 2026-10-23 |
 | [Teach Me](https://open.spotify.com/track/42KQPEwQbifLtdMMa24DXH) | [Nieah](https://open.spotify.com/artist/3uo7KLyxuiANGmwDocxMnw) | [Teach Me](https://open.spotify.com/album/4iqOysHvvd0O6Vc0e3Epvd) | 2:53 | 2023-06-01 | 2023-10-28 |
 | [Tell Me What You Feel](https://open.spotify.com/track/1qTAsvpmYPWfM7nWHJtLDR) | [Sweet The Kid](https://open.spotify.com/artist/4qaGGZulMdVRK7uDgGAaNq) | [Tell Me What You Feel](https://open.spotify.com/album/3HGSpxZWkWakhOX80hvhgP) | 3:07 | 2026-04-30 | 2026-10-16 |
-| [Tell you](https://open.spotify.com/track/7nk3lcsPBYyMmCGNYuvxUW) | [Meenoi](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH) | [Tell you](https://open.spotify.com/album/1XIO6lP4hZsKAFTbgkS9TC) | 3:41 | 2026-11-19 |  |
+| [Tell you](https://open.spotify.com/track/7nk3lcsPBYyMmCGNYuvxUW) | [Meenoi](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH) | [Tell you](https://open.spotify.com/album/1XIO6lP4hZsKAFTbgkS9TC) | 3:19 | 2026-11-19 |  |
 | [Thank You](https://open.spotify.com/track/3EMiLWkjblEIuMu2pn5vHi) | [HyunJin](https://open.spotify.com/artist/3BahfzNxLclSnIM8F6i7rp) | [Thank You](https://open.spotify.com/album/2qUzMCOkMdkpx9Om8fC3VY) | 3:33 | 2024-12-18 | 2025-04-18 |
 | [The Gift](https://open.spotify.com/track/2PTnOo4kxWsyTlRc3hwiBo) | [SOLE](https://open.spotify.com/artist/6naXFodImN2DwRmKCQHAUt) | [The Gift](https://open.spotify.com/album/5Bkjj4PGtK7078kTvQhvXS) | 3:46 | 2022-05-28 | 2022-06-21 |
 | [The Night Of You & Me](https://open.spotify.com/track/3nPqJUSXNjvdsqaQuWsc6d) | [Rosoulful](https://open.spotify.com/artist/6FeHW0Ct6VvBPOoHrXjRcH) | [The Night Of You & Me](https://open.spotify.com/album/3wVzpdrpWDDac6g2Jgkenz) | 2:32 | 2024-08-12 | 2024-10-18 |

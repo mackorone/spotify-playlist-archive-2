@@ -1,6 +1,6 @@
 {
   "description": "The best new songs of the month, handpicked by Spotify editors. Cover: Victony",
-  "num_followers": 124903,
+  "num_followers": 124888,
   "original_name": "Editors' Picks: Best Songs of October",
   "owner": {
     "name": "Spotify",
@@ -883,6 +883,22 @@
     {
       "added_at": "2026-10-27 04:00:01",
       "album": {
+        "name": "Trace me on2 u",
+        "url": "https://open.spotify.com/album/0TKnisEIRC5QyEI2ySnlaj"
+      },
+      "artists": [
+        {
+          "name": "Touching Ice",
+          "url": "https://open.spotify.com/artist/0tlUMIekHSOfWiGg3PeeD4"
+        }
+      ],
+      "duration_ms": 181810,
+      "name": "Trace me on2 u",
+      "url": "https://open.spotify.com/track/1T649fr2klZ11hjPH5MZfC"
+    },
+    {
+      "added_at": "2026-10-27 04:00:01",
+      "album": {
         "name": "Pull of the Moon",
         "url": "https://open.spotify.com/album/7Hj6pSXdu05tnEttYuut2z"
       },
@@ -911,22 +927,6 @@
       "duration_ms": 180964,
       "name": "Trillions",
       "url": "https://open.spotify.com/track/4FZA8C75s6Zm1Tqj71ej3M"
-    },
-    {
-      "added_at": "2026-10-27 04:00:01",
-      "album": {
-        "name": "Trace me on2 u",
-        "url": "https://open.spotify.com/album/0TKnisEIRC5QyEI2ySnlaj"
-      },
-      "artists": [
-        {
-          "name": "Touching Ice",
-          "url": "https://open.spotify.com/artist/0tlUMIekHSOfWiGg3PeeD4"
-        }
-      ],
-      "duration_ms": 181810,
-      "name": "Trace me on2 u",
-      "url": "https://open.spotify.com/track/1T649fr2klZ11hjPH5MZfC"
     },
     {
       "added_at": "2026-10-27 04:00:01",

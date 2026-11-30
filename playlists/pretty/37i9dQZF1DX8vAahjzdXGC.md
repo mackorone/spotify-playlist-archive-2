@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 
 > Rilisan baru pekan ini dari eńau,  The Lantis, HYUKOH, 落日飛車 Sunset Rollercoaster, dan masih banyak lagi dari dalam dan mancanegara.
 
-[Spotify](https://open.spotify.com/user/spotify) - 255,057 likes - 108 songs - 6 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 255,059 likes - 108 songs - 6 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,7 +94,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 | 84 | [WHO WE ARE](https://open.spotify.com/track/2biS7KIFnBiM5Ev4gCknXJ) | [New Sound Generation](https://open.spotify.com/artist/6UJlomJYXsgtDqwqpfLHmD), [Fangtatis](https://open.spotify.com/artist/0nLDPz8ZYzbVSaR49Lo9LY), [Boogiemen](https://open.spotify.com/artist/6V4CFu9IcQNFlz6sZuIHr2), [Ibel](https://open.spotify.com/artist/26TieX750vBUbd3hnPjDha) | [WHO WE ARE](https://open.spotify.com/album/0hBClhm4lPih2K0fKclNQt) | 2:31 |
 | 85 | [LOOK!](https://open.spotify.com/track/2PS5BwIyV7eVJgrf601Qmh) | [dita](https://open.spotify.com/artist/5GuhO36ekIQ6CLM3x22IiO) | [LOOK!](https://open.spotify.com/album/6m2SaKtrSTJdYzqBd7t9gK) | 2:54 |
 | 86 | [LIKE ME](https://open.spotify.com/track/4G2IqOzOyqqDwMm0PaK9w9) | [ghxzy](https://open.spotify.com/artist/4KktjC2n1AqT6QK6kkbCd4) | [BOYZDONTCRY](https://open.spotify.com/album/1r9qcZVg1DRaSUoAjLko1b) | 2:10 |
-| 87 | [lost and found](https://open.spotify.com/track/7pzVVCSJxQ7U5wafFnGRqV) | [Lukas Will](https://open.spotify.com/artist/2CY8nVYLln1sjeOcpp4hC7), [na.b](https://open.spotify.com/artist/5oMckYCkXJPDu19lEmYKRd) | [lost and found](https://open.spotify.com/album/6EZpjHyoo21rkwpzf9pzWq) | 3:05 |
+| 87 | [lost and found](https://open.spotify.com/track/7pzVVCSJxQ7U5wafFnGRqV) | [Lukas Will](https://open.spotify.com/artist/2CY8nVYLln1sjeOcpp4hC7), [na.b](https://open.spotify.com/artist/4VrQNW4TqfHlOKmtBa26KB) | [lost and found](https://open.spotify.com/album/6EZpjHyoo21rkwpzf9pzWq) | 3:05 |
 | 88 | [Kadang Menyebalkan](https://open.spotify.com/track/2TAKGpmBUd3oeprBncljOX) | [Nakei](https://open.spotify.com/artist/6QR5ebgmPLS9iSfBn5Dpns) | [Kadang Menyebalkan](https://open.spotify.com/album/7tuGBMEoaiuHTzbhQzCwxk) | 3:13 |
 | 89 | [CANDU](https://open.spotify.com/track/558Rv0mD6bHMZxsC7sVIi9) | [Panjoy](https://open.spotify.com/artist/1HNXUS2C0MAv2mgjtkHuA9), [Surrs](https://open.spotify.com/artist/2IujSU3B8FnWm4PP00CSCb) | [CANDU](https://open.spotify.com/album/0xu2cuuaSE52js0bse5MK0) | 2:23 |
 | 90 | [BRB](https://open.spotify.com/track/33B3R9VCAa2ahJ166ZHaHv) | [I.K.R.A.M](https://open.spotify.com/artist/7ER4s60HVi5wyrwGJvp1MF), [Fathan Maulana](https://open.spotify.com/artist/2pHmELtftQpKpB1SMNpIM4) | [BRB](https://open.spotify.com/album/1n5SMbh1xwejx92AQ050IY) | 2:58 |

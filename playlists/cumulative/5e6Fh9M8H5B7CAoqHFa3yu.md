@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,898 songs - 6 day 23 hr 59 min
+2,899 songs - 7 day 0 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2821,6 +2821,7 @@
 | [You and You and I](https://open.spotify.com/track/6JuVpxC5A6TmtMbAmhsPsJ) | [Monday's Monsoon](https://open.spotify.com/artist/5yfO3Tj32k9rS8xSddMnAg) | [Sink/Swim/Fly](https://open.spotify.com/album/2B5t2T1uQoJ3eMv5XH4skF) | 4:20 | 2025-07-12 |  |
 | [You Are Not Alone \(International\)](https://open.spotify.com/track/1sj2aqNHUyrTjEb7Yx2Bib) | [Meredith O'Connor](https://open.spotify.com/artist/0uA6tV1ERg5cIWTEIp2gfF) | [You Are Not Alone \(International\)](https://open.spotify.com/album/6nISCsqelx1ucXFCVc5Wtm) | 3:54 | 2025-05-02 |  |
 | [You Call Me](https://open.spotify.com/track/03BNEWTnyl9okHOWxgLg2v) | [Kevin ISM](https://open.spotify.com/artist/0j9p7CyqOBHWKiIFFIqfO9), [Velvet Stardust](https://open.spotify.com/artist/2J9AoO5nCh1htfy8dv6Svz) | [You Call Me](https://open.spotify.com/album/1VXEenNuByH6jO9G09lXDX) | 2:21 | 2025-09-30 |  |
+| [YOU CAN BE YOU](https://open.spotify.com/track/0LbRogv9KGfUHef2x9N3dX) | [Meester Do](https://open.spotify.com/artist/1FVbmIOPjODNt5IlM9r7vT) | [YOU CAN BE YOU](https://open.spotify.com/album/0My97ePR1QuMvrUGj7RLpT) | 1:56 | 2026-11-29 |  |
 | [You Don't Say](https://open.spotify.com/track/34P3RVgt9fSk1Wry78boEL) | [Hero Pattern](https://open.spotify.com/artist/5V5zpvPCoO7CJ1SjI17Dav) | [The Deception EP](https://open.spotify.com/album/39gruS3bKlFiHEHu48HcYh) | 3:06 | 2024-03-04 |  |
 | [You Dub, I Fly](https://open.spotify.com/track/4hFpR4cuQduUDYXOvbdYKA) | [SistaSara](https://open.spotify.com/artist/5FlVmD8yus10fruwtb3jFg) | [You Step, I Dub](https://open.spotify.com/album/7fHfDYTeDZ6kL1nq57oOkM) | 4:06 | 2024-03-23 |  |
 | [You Fly, I Ascend](https://open.spotify.com/track/7qNJ7c0kgp8SVSonQjuszW) | [SistaSara](https://open.spotify.com/artist/5FlVmD8yus10fruwtb3jFg) | [You Step, I Dub](https://open.spotify.com/album/7fHfDYTeDZ6kL1nq57oOkM) | 3:49 | 2024-03-23 |  |

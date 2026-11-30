@@ -1,6 +1,6 @@
 {
   "description": "the best of the deep end. cover: Saint\u00e9",
-  "num_followers": 108994,
+  "num_followers": 108989,
   "original_name": "lofi rap",
   "owner": {
     "name": "Spotify",
@@ -707,6 +707,22 @@
     {
       "added_at": "2025-10-10 12:01:08",
       "album": {
+        "name": "StepBack2023",
+        "url": "https://open.spotify.com/album/1bmfo5V4UNd5Y8kmIUlQYS"
+      },
+      "artists": [
+        {
+          "name": "Reek0",
+          "url": "https://open.spotify.com/artist/28gviylYNuXOlKWXYQ87uD"
+        }
+      ],
+      "duration_ms": 120000,
+      "name": "StepBack2023",
+      "url": "https://open.spotify.com/track/2Jx64g45ERK7qGwTFx5NGg"
+    },
+    {
+      "added_at": "2025-10-10 12:01:08",
+      "album": {
         "name": "Lost in Lofi",
         "url": "https://open.spotify.com/album/4Uk8jalZGVJNVWX5eW7RXz"
       },
@@ -727,22 +743,6 @@
       "duration_ms": 183851,
       "name": "Hate That I Love You",
       "url": "https://open.spotify.com/track/4YVaQMAsbeKF5IJVgU2HKi"
-    },
-    {
-      "added_at": "2025-10-10 12:01:08",
-      "album": {
-        "name": "StepBack2023",
-        "url": "https://open.spotify.com/album/1bmfo5V4UNd5Y8kmIUlQYS"
-      },
-      "artists": [
-        {
-          "name": "Reek0",
-          "url": "https://open.spotify.com/artist/28gviylYNuXOlKWXYQ87uD"
-        }
-      ],
-      "duration_ms": 120000,
-      "name": "StepBack2023",
-      "url": "https://open.spotify.com/track/2Jx64g45ERK7qGwTFx5NGg"
     },
     {
       "added_at": "2025-10-10 12:01:08",
@@ -979,18 +979,18 @@
     {
       "added_at": "2025-10-10 12:01:08",
       "album": {
-        "name": "Glistenin'",
-        "url": "https://open.spotify.com/album/4Nhvj3dexYXs3jecSBlMRy"
+        "name": "DPMO",
+        "url": "https://open.spotify.com/album/0a6VY1IPF1Gv77FeCXp7XY"
       },
       "artists": [
         {
-          "name": "JAY MALAKHI",
-          "url": "https://open.spotify.com/artist/3P8v5QqGUYcqpL2IqJs6Rb"
+          "name": "Equation Billionz",
+          "url": "https://open.spotify.com/artist/2VIodUBANwxtofvbxmZ0PL"
         }
       ],
-      "duration_ms": 178516,
-      "name": "Glistenin'",
-      "url": "https://open.spotify.com/track/5wlDMTdMvXSOmfDz9Cqb0I"
+      "duration_ms": 147000,
+      "name": "DPMO",
+      "url": "https://open.spotify.com/track/2Se2z9lj8LLzTdNP6GnhJJ"
     },
     {
       "added_at": "2025-10-10 12:01:08",
@@ -1019,18 +1019,18 @@
     {
       "added_at": "2025-10-10 12:01:08",
       "album": {
-        "name": "DPMO",
-        "url": "https://open.spotify.com/album/0a6VY1IPF1Gv77FeCXp7XY"
+        "name": "Glistenin'",
+        "url": "https://open.spotify.com/album/4Nhvj3dexYXs3jecSBlMRy"
       },
       "artists": [
         {
-          "name": "Equation Billionz",
-          "url": "https://open.spotify.com/artist/2VIodUBANwxtofvbxmZ0PL"
+          "name": "JAY MALAKHI",
+          "url": "https://open.spotify.com/artist/3P8v5QqGUYcqpL2IqJs6Rb"
         }
       ],
-      "duration_ms": 147000,
-      "name": "DPMO",
-      "url": "https://open.spotify.com/track/2Se2z9lj8LLzTdNP6GnhJJ"
+      "duration_ms": 178516,
+      "name": "Glistenin'",
+      "url": "https://open.spotify.com/track/5wlDMTdMvXSOmfDz9Cqb0I"
     },
     {
       "added_at": "2025-10-10 12:01:08",

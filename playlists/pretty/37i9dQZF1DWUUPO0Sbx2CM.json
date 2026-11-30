@@ -1,6 +1,6 @@
 {
   "description": "You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now. \ud83e\udea9\ud83d\udd7a\ud83c\udffd",
-  "num_followers": 242238,
+  "num_followers": 242256,
   "original_name": "Christian Dance",
   "owner": {
     "name": "Spotify",
@@ -527,6 +527,26 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "Esto es Otra Cosa",
+        "url": "https://open.spotify.com/album/6lowaja53FwTaGjHnc3she"
+      },
+      "artists": [
+        {
+          "name": "Emanuel Lara",
+          "url": "https://open.spotify.com/artist/4h8AlGulCUpliPcRlj40Ap"
+        },
+        {
+          "name": "Musiko",
+          "url": "https://open.spotify.com/artist/4A03xFVufDpEqOY9fQlFue"
+        }
+      ],
+      "duration_ms": 231013,
+      "name": "Nueva Temporada",
+      "url": "https://open.spotify.com/track/0xCF4lhRRnqgrm9Ey1FCDx"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "oxygen (H3nry Thr!ll Version)",
         "url": "https://open.spotify.com/album/0rSbx6nUiWRtbmm0YR8oPa"
       },
@@ -547,26 +567,6 @@
       "duration_ms": 120000,
       "name": "oxygen - H3nry Thr!ll Version",
       "url": "https://open.spotify.com/track/0m66iu9iCSTEspCzVsbrLA"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Esto es Otra Cosa",
-        "url": "https://open.spotify.com/album/6lowaja53FwTaGjHnc3she"
-      },
-      "artists": [
-        {
-          "name": "Emanuel Lara",
-          "url": "https://open.spotify.com/artist/4h8AlGulCUpliPcRlj40Ap"
-        },
-        {
-          "name": "Musiko",
-          "url": "https://open.spotify.com/artist/4A03xFVufDpEqOY9fQlFue"
-        }
-      ],
-      "duration_ms": 231013,
-      "name": "Nueva Temporada",
-      "url": "https://open.spotify.com/track/0xCF4lhRRnqgrm9Ey1FCDx"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -655,30 +655,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "ANOTHER WAY (26th Junction Remix)",
-        "url": "https://open.spotify.com/album/3YN1YjzsFHqSHaaNnCy9rz"
-      },
-      "artists": [
-        {
-          "name": "BLVRS",
-          "url": "https://open.spotify.com/artist/3SeJEA9smshVPlk8jbWlPD"
-        },
-        {
-          "name": "Ka\u00e9gan",
-          "url": "https://open.spotify.com/artist/3ypFqbZ8uiCUUNPgyIldam"
-        },
-        {
-          "name": "26th Junction",
-          "url": "https://open.spotify.com/artist/5HpnylF7vghXmoSK1LmVc5"
-        }
-      ],
-      "duration_ms": 157888,
-      "name": "ANOTHER WAY - 26th Junction Remix",
-      "url": "https://open.spotify.com/track/02viqOQ3MaOKTyaHRcjHBA"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Move (Remixes)",
         "url": "https://open.spotify.com/album/3Bl4P0Vz2KijX8BrGzOFcF"
       },
@@ -699,6 +675,30 @@
       "duration_ms": 112500,
       "name": "Move - Gui Brazil & Bruninho Music Remix",
       "url": "https://open.spotify.com/track/5irlMDKsADoAWrZM29bXYx"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "ANOTHER WAY (26th Junction Remix)",
+        "url": "https://open.spotify.com/album/3YN1YjzsFHqSHaaNnCy9rz"
+      },
+      "artists": [
+        {
+          "name": "BLVRS",
+          "url": "https://open.spotify.com/artist/3SeJEA9smshVPlk8jbWlPD"
+        },
+        {
+          "name": "Ka\u00e9gan",
+          "url": "https://open.spotify.com/artist/3ypFqbZ8uiCUUNPgyIldam"
+        },
+        {
+          "name": "26th Junction",
+          "url": "https://open.spotify.com/artist/5HpnylF7vghXmoSK1LmVc5"
+        }
+      ],
+      "duration_ms": 157888,
+      "name": "ANOTHER WAY - 26th Junction Remix",
+      "url": "https://open.spotify.com/track/02viqOQ3MaOKTyaHRcjHBA"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -919,6 +919,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "GOD's GOT WIFI",
+        "url": "https://open.spotify.com/album/2YxITqH5L9BukMHWYHipPs"
+      },
+      "artists": [
+        {
+          "name": "Lj the Messenger",
+          "url": "https://open.spotify.com/artist/1wxZ1Mv6pAQbaqh30Nq6hB"
+        }
+      ],
+      "duration_ms": 128360,
+      "name": "camera roll.wav",
+      "url": "https://open.spotify.com/track/1QT2OnickucvSGyQ6SlUas"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Jumping Fences (GREGATRON Remix)",
         "url": "https://open.spotify.com/album/3xohme0JhBOoJ9Q4nVrQvC"
       },
@@ -939,38 +955,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "GOD's GOT WIFI",
-        "url": "https://open.spotify.com/album/2YxITqH5L9BukMHWYHipPs"
-      },
-      "artists": [
-        {
-          "name": "Lj the Messenger",
-          "url": "https://open.spotify.com/artist/1wxZ1Mv6pAQbaqh30Nq6hB"
-        }
-      ],
-      "duration_ms": 128360,
-      "name": "camera roll.wav",
-      "url": "https://open.spotify.com/track/1QT2OnickucvSGyQ6SlUas"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "blinded",
-        "url": "https://open.spotify.com/album/5sHnwk734jyj7kesTRzYuc"
-      },
-      "artists": [
-        {
-          "name": "JOSHUA LAZER",
-          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
-        }
-      ],
-      "duration_ms": 142835,
-      "name": "see the truth",
-      "url": "https://open.spotify.com/track/5y33JJj5b0kVKgV16wuxAp"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "everywhere",
         "url": "https://open.spotify.com/album/7195r5c0jwNNsbvEDuTXbn"
       },
@@ -987,6 +971,22 @@
       "duration_ms": 211653,
       "name": "everywhere",
       "url": "https://open.spotify.com/track/5jykaHK1zVpmiJV6UGGYMV"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "blinded",
+        "url": "https://open.spotify.com/album/5sHnwk734jyj7kesTRzYuc"
+      },
+      "artists": [
+        {
+          "name": "JOSHUA LAZER",
+          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
+        }
+      ],
+      "duration_ms": 142835,
+      "name": "see the truth",
+      "url": "https://open.spotify.com/track/5y33JJj5b0kVKgV16wuxAp"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1047,22 +1047,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "go back",
-        "url": "https://open.spotify.com/album/7FLrjtMHZgWVS0gA1xGOEU"
-      },
-      "artists": [
-        {
-          "name": "JOSHUA LAZER",
-          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
-        }
-      ],
-      "duration_ms": 126780,
-      "name": "go back",
-      "url": "https://open.spotify.com/track/4fhVo2oTvsbOvUDKhsYx1O"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Panorama",
         "url": "https://open.spotify.com/album/3im4azOVIjhYWRD3a8u8Ic"
       },
@@ -1079,6 +1063,22 @@
       "duration_ms": 188793,
       "name": "Panorama",
       "url": "https://open.spotify.com/track/02cqJ7yEmzwJoEzlWwdEn4"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "go back",
+        "url": "https://open.spotify.com/album/7FLrjtMHZgWVS0gA1xGOEU"
+      },
+      "artists": [
+        {
+          "name": "JOSHUA LAZER",
+          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
+        }
+      ],
+      "duration_ms": 126780,
+      "name": "go back",
+      "url": "https://open.spotify.com/track/4fhVo2oTvsbOvUDKhsYx1O"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1143,6 +1143,26 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "What Freedom Feels Like",
+        "url": "https://open.spotify.com/album/35sAGBJKAd11NRY4QqYUXF"
+      },
+      "artists": [
+        {
+          "name": "HAGEN",
+          "url": "https://open.spotify.com/artist/5sNiOisnOxzmvejSav3iwT"
+        },
+        {
+          "name": "CARISSA M.",
+          "url": "https://open.spotify.com/artist/3mTDpdfDaxZb4fCRKhFNp6"
+        }
+      ],
+      "duration_ms": 166911,
+      "name": "What Freedom Feels Like",
+      "url": "https://open.spotify.com/track/3A1UybUdTZOf0RSRqKBc8I"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "the Rock",
         "url": "https://open.spotify.com/album/4fkiB2QuoNDnbM2Heubc3D"
       },
@@ -1175,26 +1195,6 @@
       "duration_ms": 193000,
       "name": "Tell The World",
       "url": "https://open.spotify.com/track/5WDIeNqJWRNyzUCnLCsJ57"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "What Freedom Feels Like",
-        "url": "https://open.spotify.com/album/35sAGBJKAd11NRY4QqYUXF"
-      },
-      "artists": [
-        {
-          "name": "HAGEN",
-          "url": "https://open.spotify.com/artist/5sNiOisnOxzmvejSav3iwT"
-        },
-        {
-          "name": "CARISSA M.",
-          "url": "https://open.spotify.com/artist/3mTDpdfDaxZb4fCRKhFNp6"
-        }
-      ],
-      "duration_ms": 166911,
-      "name": "What Freedom Feels Like",
-      "url": "https://open.spotify.com/track/3A1UybUdTZOf0RSRqKBc8I"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1235,22 +1235,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "CARES",
-        "url": "https://open.spotify.com/album/1gvWAoSiQa3fOq4QVyNTL9"
-      },
-      "artists": [
-        {
-          "name": "JOSHUA LAZER",
-          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
-        }
-      ],
-      "duration_ms": 144134,
-      "name": "CARES",
-      "url": "https://open.spotify.com/track/5SNBEdLNDwDEBO2hnDJj3Y"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "\u00bfQuien Podr\u00e1?",
         "url": "https://open.spotify.com/album/5YSXjhH591I5WmZn9UdZmn"
       },
@@ -1263,6 +1247,22 @@
       "duration_ms": 197451,
       "name": "\u00bfQuien Podr\u00e1?",
       "url": "https://open.spotify.com/track/0DAXO4UyxyLVvzTMNTGQgK"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "CARES",
+        "url": "https://open.spotify.com/album/1gvWAoSiQa3fOq4QVyNTL9"
+      },
+      "artists": [
+        {
+          "name": "JOSHUA LAZER",
+          "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
+        }
+      ],
+      "duration_ms": 144134,
+      "name": "CARES",
+      "url": "https://open.spotify.com/track/5SNBEdLNDwDEBO2hnDJj3Y"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1323,6 +1323,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "Looking For Happiness",
+        "url": "https://open.spotify.com/album/6iBRlkDgkwWeVykaZvYFwp"
+      },
+      "artists": [
+        {
+          "name": "DJ Marcos Andre",
+          "url": "https://open.spotify.com/artist/65e0Jrglrzx2wsS0HQ6b61"
+        }
+      ],
+      "duration_ms": 143997,
+      "name": "Looking For Happiness",
+      "url": "https://open.spotify.com/track/7fktLtouR8Cf3ubsT9qJ8O"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "looking for You",
         "url": "https://open.spotify.com/album/09JJYTEAPsuiG15YXBUXGL"
       },
@@ -1359,46 +1375,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Looking For Happiness",
-        "url": "https://open.spotify.com/album/6iBRlkDgkwWeVykaZvYFwp"
-      },
-      "artists": [
-        {
-          "name": "DJ Marcos Andre",
-          "url": "https://open.spotify.com/artist/65e0Jrglrzx2wsS0HQ6b61"
-        }
-      ],
-      "duration_ms": 143997,
-      "name": "Looking For Happiness",
-      "url": "https://open.spotify.com/track/7fktLtouR8Cf3ubsT9qJ8O"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Lifting Me Up",
-        "url": "https://open.spotify.com/album/2nCMXBMDLq2fnfU023ebxM"
-      },
-      "artists": [
-        {
-          "name": "King Topher",
-          "url": "https://open.spotify.com/artist/2qPxiZiD34NtmokWN6RoP2"
-        },
-        {
-          "name": "Delayz",
-          "url": "https://open.spotify.com/artist/0gtmyc6bAV1XoQHwOHF7NX"
-        },
-        {
-          "name": "Dropbusterz",
-          "url": "https://open.spotify.com/artist/4rv8s8PHSHezu1eJnxLQbB"
-        }
-      ],
-      "duration_ms": 174193,
-      "name": "Lifting Me Up",
-      "url": "https://open.spotify.com/track/2fMmN8oXhD0IVRXPhOdId2"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Energy (EchoStorms Remix)",
         "url": "https://open.spotify.com/album/1kRddLhejNCrVFcpci3UsX"
       },
@@ -1431,6 +1407,30 @@
       "duration_ms": 182120,
       "name": "Set Me Free",
       "url": "https://open.spotify.com/track/4aYgVf36gWXIXuCMANtqVm"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Lifting Me Up",
+        "url": "https://open.spotify.com/album/2nCMXBMDLq2fnfU023ebxM"
+      },
+      "artists": [
+        {
+          "name": "King Topher",
+          "url": "https://open.spotify.com/artist/2qPxiZiD34NtmokWN6RoP2"
+        },
+        {
+          "name": "Delayz",
+          "url": "https://open.spotify.com/artist/0gtmyc6bAV1XoQHwOHF7NX"
+        },
+        {
+          "name": "Dropbusterz",
+          "url": "https://open.spotify.com/artist/4rv8s8PHSHezu1eJnxLQbB"
+        }
+      ],
+      "duration_ms": 174193,
+      "name": "Lifting Me Up",
+      "url": "https://open.spotify.com/track/2fMmN8oXhD0IVRXPhOdId2"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1479,26 +1479,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "S150",
-        "url": "https://open.spotify.com/album/5whPA51SEtnmoHEfCe82sb"
-      },
-      "artists": [
-        {
-          "name": "KA2SH",
-          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
-        },
-        {
-          "name": "Lairos",
-          "url": "https://open.spotify.com/artist/527mUtlGTEtRGRXXoF1EGF"
-        }
-      ],
-      "duration_ms": 194296,
-      "name": "Correr\u00e9 - Remix",
-      "url": "https://open.spotify.com/track/740Uk4GQZxX8sLPmSeuQ5H"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Vulnerable",
         "url": "https://open.spotify.com/album/2RReq92Q3hwhXgVDlqC2Hy"
       },
@@ -1539,6 +1519,26 @@
       "duration_ms": 416093,
       "name": "Church Doors (feat. J. Ivy, Sir The Baptist & Donald Lawrence) - Terry Hunter Extended Remix",
       "url": "https://open.spotify.com/track/0XsjihhJ7aVZ2QUF6srogi"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "S150",
+        "url": "https://open.spotify.com/album/5whPA51SEtnmoHEfCe82sb"
+      },
+      "artists": [
+        {
+          "name": "KA2SH",
+          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
+        },
+        {
+          "name": "Lairos",
+          "url": "https://open.spotify.com/artist/527mUtlGTEtRGRXXoF1EGF"
+        }
+      ],
+      "duration_ms": 194296,
+      "name": "Correr\u00e9 - Remix",
+      "url": "https://open.spotify.com/track/740Uk4GQZxX8sLPmSeuQ5H"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1791,26 +1791,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Stand In Peace",
-        "url": "https://open.spotify.com/album/6uSI7VYmhYJx9VZr9L8uX0"
-      },
-      "artists": [
-        {
-          "name": "Peter Mac",
-          "url": "https://open.spotify.com/artist/4Tet47xDCtFbmqBNR8MySc"
-        },
-        {
-          "name": "Lalo Leyy",
-          "url": "https://open.spotify.com/artist/2cGCehXhlgeYfZH9bj1wZJ"
-        }
-      ],
-      "duration_ms": 397076,
-      "name": "Stand In Peace - Original Mix",
-      "url": "https://open.spotify.com/track/4kDawQblKKlEQo0GL9ZQRz"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Praise",
         "url": "https://open.spotify.com/album/407AveS1NrLvzxwqB2UQPI"
       },
@@ -1831,6 +1811,26 @@
       "duration_ms": 171467,
       "name": "Praise",
       "url": "https://open.spotify.com/track/6RUgbYZv69Kd28d5UO76pK"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Stand In Peace",
+        "url": "https://open.spotify.com/album/6uSI7VYmhYJx9VZr9L8uX0"
+      },
+      "artists": [
+        {
+          "name": "Peter Mac",
+          "url": "https://open.spotify.com/artist/4Tet47xDCtFbmqBNR8MySc"
+        },
+        {
+          "name": "Lalo Leyy",
+          "url": "https://open.spotify.com/artist/2cGCehXhlgeYfZH9bj1wZJ"
+        }
+      ],
+      "duration_ms": 397076,
+      "name": "Stand In Peace - Original Mix",
+      "url": "https://open.spotify.com/track/4kDawQblKKlEQo0GL9ZQRz"
     },
     {
       "added_at": "2026-11-27 05:01:54",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2Vat2fAlBoK41CLxIW1DAB.md) - [plain]
 
 > 
 
-[Nitro Square](https://open.spotify.com/user/31axnmyfs3rzdpedj6kiuibxqy6a) - 1,580 likes - 1,222 songs - 3 day 4 hr 25 min
+[Nitro Square](https://open.spotify.com/user/31axnmyfs3rzdpedj6kiuibxqy6a) - 1,580 likes - 1,225 songs - 3 day 4 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -1230,5 +1230,8 @@ pretty - [cumulative](/playlists/cumulative/2Vat2fAlBoK41CLxIW1DAB.md) - [plain]
 | 1220 | [Пікселі](https://open.spotify.com/track/6A8MLzefn25kCLdmg1CCYS) | [Existential \[T\]Error](https://open.spotify.com/artist/1vh75V9b1AibNe4uh1tPcc) | [Пікселі](https://open.spotify.com/album/7ceP3tO65ZeQqtXBzqEfqQ) | 4:38 |
 | 1221 | [Boomer Kuwanger Mega Man X \- Vocal Version](https://open.spotify.com/track/1vv0RLtYrQozIMAZSkzAkd) | [Vocal Game Orchestra](https://open.spotify.com/artist/4LvoFWmhUT7CNWjppMoaUK) | [Boomer Kuwanger Mega Man X \(Vocal Version\)](https://open.spotify.com/album/6VCUGPV74XvE8V0EYVIg7y) | 3:51 |
 | 1222 | [Just A Daughter](https://open.spotify.com/track/6HNOGAFCD3icgEHsRsR6fH) | [Gamilla](https://open.spotify.com/artist/1mpl2GqJ1Qz1RpHkYY4PyO) | [Catholic School Girl](https://open.spotify.com/album/5T1A6Aonxe5kpDoyR12WkF) | 4:12 |
+| 1223 | [Father Time](https://open.spotify.com/track/6yG2tmhMQ1bUyPV55urRoq) | [Dangerous Times for the Dead](https://open.spotify.com/artist/3oYyw3Wy4IuN27X2eIFVWD) | [Father Time](https://open.spotify.com/album/1Pjg1qTNDTwtDUuSNNfraK) | 7:42 |
+| 1224 | [I'm On Fire](https://open.spotify.com/track/2YkStnBSMoFi5lNyub4xRd) | [W\. Charles Hall](https://open.spotify.com/artist/1YJgR9U2T5deghpvxv7VSj) | [Heartland](https://open.spotify.com/album/3qamfjUyjGNTFBDxI6g9uY) | 2:38 |
+| 1225 | [I Hate Your Family More Than Mine](https://open.spotify.com/track/5zPFClNMyTQhWJrgyKqAyf) | [S/ash66](https://open.spotify.com/artist/1xsscyfz0W3JGZSUmIqp68) | [Family Dinner Fight Club](https://open.spotify.com/album/1nH7TUJSGqyZGcIsH9L9JL) | 2:06 |
 
-Snapshot ID: `AAAE9HtMHp2igrJ5cJCyTnJ1k6G8WJjn`
+Snapshot ID: `AAAE9zQ83NmunFqLV/LT7CueFXGIRL6j`

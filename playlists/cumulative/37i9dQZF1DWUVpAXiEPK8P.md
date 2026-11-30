@@ -4,7 +4,7 @@
 
 > For whatever activity you do that may need a punch of intensity!
 
-355 songs - 18 hr 59 min
+356 songs - 19 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -149,6 +149,7 @@
 | [Honey](https://open.spotify.com/track/7uTUhuuY58iwjFBQij9FJM) | [Poundz](https://open.spotify.com/artist/2jItxZsB8PA3vday7b0RLT) | [Honey](https://open.spotify.com/album/2La7xB5VczuEt1cM8G0Dyc) | 2:48 | 2022-04-15 | 2022-04-21 |
 | [Hot \(Remix\) \[feat\. Gunna and Travis Scott\]](https://open.spotify.com/track/56AMYGJzxBO6p8v0wEe9de) | [Young Thug](https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn), [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY), [Gunna](https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ) | [Hot \(Remix\) \[feat\. Gunna and Travis Scott\]](https://open.spotify.com/album/7hXWMVDn9SVV7zNYiQGvWO) | 4:39 | 2021-12-20 | 2022-03-11 |
 | [Hot In Herre](https://open.spotify.com/track/3hpUL1gDZWiz8k4DtYhZsS) | [Nelly](https://open.spotify.com/artist/2gBjLmx6zQnFGQJCAQpRgw) | [Nellyville](https://open.spotify.com/album/7kUJA0mPf26wNsxXy9KgrE) | 3:48 | 2022-04-15 | 2022-04-16 |
+| [Hot N\*gga](https://open.spotify.com/track/19gEmPjfqSZT0ulDRfjl0m) | [Bobby Shmurda](https://open.spotify.com/artist/34Y0ldeyUv7jBvukWOGASO) | [Hot N\*gga](https://open.spotify.com/album/5ptl9Sheh9eWaogxFOZ3PV) | 3:14 | 2025-09-05 |  |
 | [Hot Steppa](https://open.spotify.com/track/5zK9b85t8myARV2eFzmxrS) | [Angelo Flow](https://open.spotify.com/artist/4vUxGKQImYCqZ2PSsASGlY), [J Spades](https://open.spotify.com/artist/0CUMYJraqFJ5RddqfuScWa), [Diztortion](https://open.spotify.com/artist/35vjmhmFFVoYLg4gPJBvEV) | [Hot Steppa](https://open.spotify.com/album/6020ysMVupBV4v0nzGYTNk) | 3:07 | 2023-03-02 | 2023-05-15 |
 | [HUMBLE.](https://open.spotify.com/track/7KXjTSCq5nL1LoYtL7XAwS) | [Kendrick Lamar](https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg) | [DAMN.](https://open.spotify.com/album/4eLPsYPBmXABThSJ821sqY) | 2:57 | 2022-06-24 |  |
 | [Hypnotize \- 2014 Remaster](https://open.spotify.com/track/7KwZNVEaqikRSBSpyhXK2j) | [The Notorious B.I.G.](https://open.spotify.com/artist/5me0Irg2ANcsgc93uaYrpb) | [Life After Death \(2014 Remastered Edition\)](https://open.spotify.com/album/7dRdaGSxgcBdJnrOviQRuB) | 3:49 | 2022-04-15 |  |
@@ -176,7 +177,7 @@
 | [Let Me](https://open.spotify.com/track/27PPzQyuNkGn8YRNtuPx0X) | [Victoria Monét](https://open.spotify.com/artist/63XBtGSEZINSyXylZxEUbv) | [Let Me](https://open.spotify.com/album/7H0zJ2YjvitbNFGqwmTbgu) | 4:51 | 2026-09-04 | 2026-09-15 |
 | [Let's Get It \(Remix\) \[feat\. 21 Savage\]](https://open.spotify.com/track/1NVp7VnSVUJalgIBCIkh0w) | [Hunxho](https://open.spotify.com/artist/508weSx4HBumrGggFmc7br), [21 Savage](https://open.spotify.com/artist/1URnnhqYAYcrqrcwql10ft) | [Let's Get It \(Remix\) \[feat\. 21 Savage\]](https://open.spotify.com/album/2ERLWOp7Bh4lAsoR7NytHu) | 2:36 | 2022-03-14 | 2022-09-23 |
 | [Let's Go](https://open.spotify.com/track/5GCU2LJWPzoP8Q6nexs61z) | [Key Glock](https://open.spotify.com/artist/0RESbWvOMyua0yuyVrztJ5) | [Glockoma 2 \(Deluxe\)](https://open.spotify.com/album/49vCWZ0yKkRvfetjsYVLnx) | 2:20 | 2024-02-27 | 2025-07-18 |
-| [Life Is Good \(feat\. Drake\)](https://open.spotify.com/track/5yY9lUy8nbvjM1Uyo1Uqoc) | [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i), [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4) | [Life Is Good \(feat\. Drake\)](https://open.spotify.com/album/5uCEoLCj3ZZZ1EtzQdQWVl) | 3:57 | 2021-12-20 |  |
+| [Life Is Good \(feat\. Drake\)](https://open.spotify.com/track/5yY9lUy8nbvjM1Uyo1Uqoc) | [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i), [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4) | [Life Is Good \(feat\. Drake\)](https://open.spotify.com/album/5uCEoLCj3ZZZ1EtzQdQWVl) | 3:57 | 2021-12-20 | 2026-11-30 |
 | [Like A Pro \(feat\. DaBaby\)](https://open.spotify.com/track/4gRkhkJHnmtR3eVEPQtpEw) | [Blac Youngsta](https://open.spotify.com/artist/41klVmDluQZmGGqoidNfbe), [DaBaby](https://open.spotify.com/artist/4r63FhuTkUYltbVAg5TQnk) | [Church on Sunday](https://open.spotify.com/album/3Pa7JytWVcEf3Unec8qku8) | 2:57 | 2022-04-15 | 2022-04-19 |
 | [Live This Wild](https://open.spotify.com/track/5fuz3apTO0JuTErm53CGXf) | [Lil Mosey](https://open.spotify.com/artist/5zctI4wO9XSKS8XwcnqEHk) | [Live This Wild](https://open.spotify.com/album/7D3IDnds4totDYBNl5h3XS) | 2:02 | 2022-04-15 | 2022-04-17 |
 | [Loading](https://open.spotify.com/track/4D0GT8zWuA7Z2em6dpajAn) | [Central Cee](https://open.spotify.com/artist/5H4yInM5zmHqpKIoMNAx4r) | [Loading](https://open.spotify.com/album/11W7cdDjujY2ktlOAGGq7Q) | 2:53 | 2022-04-15 | 2022-04-18 |

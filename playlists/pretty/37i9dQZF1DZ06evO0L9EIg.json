@@ -1,12 +1,12 @@
 {
   "description": "This is Volker Bertelmann. The essential tracks, all in one playlist.",
-  "num_followers": 873,
+  "num_followers": 874,
   "original_name": "This Is Volker Bertelmann",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awjIAAAAAAAVtdY59Vr4LIO1naHEdC+T",
+  "snapshot_id": "awoZgAAAAAA26E4Di3f3ekLApj2YrA4h",
   "tracks": [
     {
       "added_at": null,
@@ -279,8 +279,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Adrift (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/35GBJFBQHC4SEkI4Y4XUjd"
+        "name": "Pressure (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3OJkX1hyiTh2A8mB0b3Y9K"
       },
       "artists": [
         {
@@ -288,9 +288,9 @@
           "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
         }
       ],
-      "duration_ms": 325477,
-      "name": "Salvation (From \"Adrift\" Soundtrack)",
-      "url": "https://open.spotify.com/track/6t52BHKOeX3os9AxPqET1R"
+      "duration_ms": 155632,
+      "name": "Data",
+      "url": "https://open.spotify.com/track/35m6BvyDq5xz0WY42EbXdm"
     },
     {
       "added_at": null,
@@ -315,8 +315,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pressure (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3OJkX1hyiTh2A8mB0b3Y9K"
+        "name": "Adrift (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/35GBJFBQHC4SEkI4Y4XUjd"
       },
       "artists": [
         {
@@ -324,9 +324,9 @@
           "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
         }
       ],
-      "duration_ms": 155632,
-      "name": "Data",
-      "url": "https://open.spotify.com/track/35m6BvyDq5xz0WY42EbXdm"
+      "duration_ms": 325477,
+      "name": "Salvation (From \"Adrift\" Soundtrack)",
+      "url": "https://open.spotify.com/track/6t52BHKOeX3os9AxPqET1R"
     },
     {
       "added_at": null,
@@ -356,9 +356,9 @@
           "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
         }
       ],
-      "duration_ms": 59256,
-      "name": "The Abyss Calls Out",
-      "url": "https://open.spotify.com/track/5vqycYWZ2owUDqhzlOB1OW"
+      "duration_ms": 47935,
+      "name": "I Would Choose John",
+      "url": "https://open.spotify.com/track/0GTaPSdoGPwwaUXjyP2rqq"
     },
     {
       "added_at": null,
@@ -415,22 +415,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Uprising (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3IOtkRLNMQvNKURniV5yi6"
-      },
-      "artists": [
-        {
-          "name": "Volker Bertelmann",
-          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
-        }
-      ],
-      "duration_ms": 331000,
-      "name": "Petitions",
-      "url": "https://open.spotify.com/track/1Rb7Jntx4g7OWN8BiBJ4X8"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Conclave (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/450n3LTCuhmCsuUJiSo66N"
       },
@@ -440,9 +424,9 @@
           "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
         }
       ],
-      "duration_ms": 47935,
-      "name": "I Would Choose John",
-      "url": "https://open.spotify.com/track/0GTaPSdoGPwwaUXjyP2rqq"
+      "duration_ms": 59256,
+      "name": "The Abyss Calls Out",
+      "url": "https://open.spotify.com/track/5vqycYWZ2owUDqhzlOB1OW"
     },
     {
       "added_at": null,
@@ -463,6 +447,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Uprising (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3IOtkRLNMQvNKURniV5yi6"
+      },
+      "artists": [
+        {
+          "name": "Volker Bertelmann",
+          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
+        }
+      ],
+      "duration_ms": 331000,
+      "name": "Petitions",
+      "url": "https://open.spotify.com/track/1Rb7Jntx4g7OWN8BiBJ4X8"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "The Count of Monte Cristo (Original Series Soundtrack)",
         "url": "https://open.spotify.com/album/0eBMBul8WZt8laI51AYG6B"
       },
@@ -479,6 +479,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Conclave (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/450n3LTCuhmCsuUJiSo66N"
+      },
+      "artists": [
+        {
+          "name": "Volker Bertelmann",
+          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
+        }
+      ],
+      "duration_ms": 250852,
+      "name": "You Should Be Careful",
+      "url": "https://open.spotify.com/track/5X57Ocxj4uNoBPu0HrUnHL"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Clayface (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/3bz8ZlzTN77QCgjjDopO3M"
       },
@@ -491,22 +507,6 @@
       "duration_ms": 227613,
       "name": "End Credit (Clayface)",
       "url": "https://open.spotify.com/track/205V8sIGaHNeA19ZUpxedb"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Conclave (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/450n3LTCuhmCsuUJiSo66N"
-      },
-      "artists": [
-        {
-          "name": "Volker Bertelmann",
-          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
-        }
-      ],
-      "duration_ms": 106733,
-      "name": "Tears",
-      "url": "https://open.spotify.com/track/2Zr4ykVXM7YlepA323coQ6"
     },
     {
       "added_at": null,
@@ -543,6 +543,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Conclave (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/450n3LTCuhmCsuUJiSo66N"
+      },
+      "artists": [
+        {
+          "name": "Volker Bertelmann",
+          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
+        }
+      ],
+      "duration_ms": 106733,
+      "name": "Tears",
+      "url": "https://open.spotify.com/track/2Zr4ykVXM7YlepA323coQ6"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Verity (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/3h7o3OEjUgp7yBZ0xZEIu2"
       },
@@ -555,38 +571,6 @@
       "duration_ms": 112613,
       "name": "On The Lake",
       "url": "https://open.spotify.com/track/03zwNpDroo5EgUdr6nX3RL"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Conclave (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/450n3LTCuhmCsuUJiSo66N"
-      },
-      "artists": [
-        {
-          "name": "Volker Bertelmann",
-          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
-        }
-      ],
-      "duration_ms": 44444,
-      "name": "First Day",
-      "url": "https://open.spotify.com/track/7tP45Qi15FCSYsok4PDDkC"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Clayface (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3bz8ZlzTN77QCgjjDopO3M"
-      },
-      "artists": [
-        {
-          "name": "Volker Bertelmann",
-          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
-        }
-      ],
-      "duration_ms": 187506,
-      "name": "Mirror",
-      "url": "https://open.spotify.com/track/7xXrZH16UoKpdSxjNslUzw"
     },
     {
       "added_at": null,
@@ -607,38 +591,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Verity (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3h7o3OEjUgp7yBZ0xZEIu2"
-      },
-      "artists": [
-        {
-          "name": "Volker Bertelmann",
-          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
-        }
-      ],
-      "duration_ms": 75334,
-      "name": "So Be It",
-      "url": "https://open.spotify.com/track/3ZJ81lCOZqJ8XC41YbHuMt"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Conclave (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/450n3LTCuhmCsuUJiSo66N"
-      },
-      "artists": [
-        {
-          "name": "Volker Bertelmann",
-          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
-        }
-      ],
-      "duration_ms": 250852,
-      "name": "You Should Be Careful",
-      "url": "https://open.spotify.com/track/5X57Ocxj4uNoBPu0HrUnHL"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Pressure (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/3OJkX1hyiTh2A8mB0b3Y9K"
       },
@@ -655,8 +607,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "La Bataille de Gaulle - L'\u00c2ge de fer (Bande originale du film)",
-        "url": "https://open.spotify.com/album/5LC1praIA0pjCadXz4oi1g"
+        "name": "Conclave (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/450n3LTCuhmCsuUJiSo66N"
       },
       "artists": [
         {
@@ -664,9 +616,25 @@
           "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
         }
       ],
-      "duration_ms": 116053,
-      "name": "Un soldat",
-      "url": "https://open.spotify.com/track/44kibO5hKeYYbuCsGjRuIh"
+      "duration_ms": 44444,
+      "name": "First Day",
+      "url": "https://open.spotify.com/track/7tP45Qi15FCSYsok4PDDkC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Verity (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3h7o3OEjUgp7yBZ0xZEIu2"
+      },
+      "artists": [
+        {
+          "name": "Volker Bertelmann",
+          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
+        }
+      ],
+      "duration_ms": 75334,
+      "name": "So Be It",
+      "url": "https://open.spotify.com/track/3ZJ81lCOZqJ8XC41YbHuMt"
     },
     {
       "added_at": null,
@@ -680,29 +648,9 @@
           "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
         }
       ],
-      "duration_ms": 130039,
-      "name": "Just a Message",
-      "url": "https://open.spotify.com/track/6Aqre0DFOeILYYMDt2lQzo"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Die Falle (Soundtrack der Netflix Serie)",
-        "url": "https://open.spotify.com/album/5FhnZw1yLr4FEu6oyOgKkc"
-      },
-      "artists": [
-        {
-          "name": "Volker Bertelmann",
-          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
-        },
-        {
-          "name": "BEN WINKLER",
-          "url": "https://open.spotify.com/artist/0uZx4cQRvxeZU3fRMNhSrl"
-        }
-      ],
-      "duration_ms": 145618,
-      "name": "Elternhaus",
-      "url": "https://open.spotify.com/track/7AVimyLRmufqoTtjPQHbrZ"
+      "duration_ms": 187506,
+      "name": "Mirror",
+      "url": "https://open.spotify.com/track/7xXrZH16UoKpdSxjNslUzw"
     },
     {
       "added_at": null,
@@ -719,6 +667,22 @@
       "duration_ms": 61424,
       "name": "Back To Work",
       "url": "https://open.spotify.com/track/7pQuSk4KJwc8sw9XNc7hxC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "La Bataille de Gaulle - L'\u00c2ge de fer (Bande originale du film)",
+        "url": "https://open.spotify.com/album/5LC1praIA0pjCadXz4oi1g"
+      },
+      "artists": [
+        {
+          "name": "Volker Bertelmann",
+          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
+        }
+      ],
+      "duration_ms": 116053,
+      "name": "Un soldat",
+      "url": "https://open.spotify.com/track/44kibO5hKeYYbuCsGjRuIh"
     },
     {
       "added_at": null,
@@ -756,25 +720,9 @@
           "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
         }
       ],
-      "duration_ms": 167586,
-      "name": "Pretty No More",
-      "url": "https://open.spotify.com/track/3qOVDZdAQJqg86GaxExpsq"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "La Bataille de Gaulle - L'\u00c2ge de fer (Bande originale du film)",
-        "url": "https://open.spotify.com/album/5LC1praIA0pjCadXz4oi1g"
-      },
-      "artists": [
-        {
-          "name": "Volker Bertelmann",
-          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
-        }
-      ],
-      "duration_ms": 155124,
-      "name": "Taking Action & Striking Back",
-      "url": "https://open.spotify.com/track/3feV7EMmrZAUGNoOEEg4gC"
+      "duration_ms": 130039,
+      "name": "Just a Message",
+      "url": "https://open.spotify.com/track/6Aqre0DFOeILYYMDt2lQzo"
     },
     {
       "added_at": null,
@@ -795,6 +743,58 @@
     {
       "added_at": null,
       "album": {
+        "name": "Die Falle (Soundtrack der Netflix Serie)",
+        "url": "https://open.spotify.com/album/5FhnZw1yLr4FEu6oyOgKkc"
+      },
+      "artists": [
+        {
+          "name": "Volker Bertelmann",
+          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
+        },
+        {
+          "name": "BEN WINKLER",
+          "url": "https://open.spotify.com/artist/0uZx4cQRvxeZU3fRMNhSrl"
+        }
+      ],
+      "duration_ms": 145618,
+      "name": "Elternhaus",
+      "url": "https://open.spotify.com/track/7AVimyLRmufqoTtjPQHbrZ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "La Bataille de Gaulle - L'\u00c2ge de fer (Bande originale du film)",
+        "url": "https://open.spotify.com/album/5LC1praIA0pjCadXz4oi1g"
+      },
+      "artists": [
+        {
+          "name": "Volker Bertelmann",
+          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
+        }
+      ],
+      "duration_ms": 155124,
+      "name": "Taking Action & Striking Back",
+      "url": "https://open.spotify.com/track/3feV7EMmrZAUGNoOEEg4gC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Clayface (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3bz8ZlzTN77QCgjjDopO3M"
+      },
+      "artists": [
+        {
+          "name": "Volker Bertelmann",
+          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
+        }
+      ],
+      "duration_ms": 167586,
+      "name": "Pretty No More",
+      "url": "https://open.spotify.com/track/3qOVDZdAQJqg86GaxExpsq"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Dead of Winter (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/05N5gKavSFywtKg7vhYwfV"
       },
@@ -807,22 +807,6 @@
       "duration_ms": 152146,
       "name": "Shots in the Woods",
       "url": "https://open.spotify.com/track/08nJshNf9whdrbe6vPZviQ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Dune: Prophecy (Soundtrack from the HBO\u00ae Original Series)",
-        "url": "https://open.spotify.com/album/5ewoEIF9JE6aiEYT1bTwmL"
-      },
-      "artists": [
-        {
-          "name": "Volker Bertelmann",
-          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
-        }
-      ],
-      "duration_ms": 92027,
-      "name": "Main Title",
-      "url": "https://open.spotify.com/track/5aj6YRk2zx5kkw9CA8xkct"
     },
     {
       "added_at": null,
@@ -843,8 +827,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Verity (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3h7o3OEjUgp7yBZ0xZEIu2"
+        "name": "Dune: Prophecy (Soundtrack from the HBO\u00ae Original Series)",
+        "url": "https://open.spotify.com/album/5ewoEIF9JE6aiEYT1bTwmL"
       },
       "artists": [
         {
@@ -852,9 +836,29 @@
           "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
         }
       ],
-      "duration_ms": 172619,
-      "name": "Becoming A Writer",
-      "url": "https://open.spotify.com/track/2GzRdYqCp9veAePsCo2URG"
+      "duration_ms": 92027,
+      "name": "Main Title",
+      "url": "https://open.spotify.com/track/5aj6YRk2zx5kkw9CA8xkct"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Adrift (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/35GBJFBQHC4SEkI4Y4XUjd"
+      },
+      "artists": [
+        {
+          "name": "Emil\u00edana Torrini",
+          "url": "https://open.spotify.com/artist/08j69Ndyx1P7RLO3Janb5P"
+        },
+        {
+          "name": "Volker Bertelmann",
+          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
+        }
+      ],
+      "duration_ms": 222534,
+      "name": "I Hope That I Don't Fall in Love with You (From \"Adrift\" Soundtrack)",
+      "url": "https://open.spotify.com/track/5I1UFaot9CKa5BA26yGePX"
     }
   ],
   "unique_name": "This Is Volker Bertelmann",

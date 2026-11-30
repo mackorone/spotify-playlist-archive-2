@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXkVfVmXHa7l.md) - [plain]
 
 > Music from Attack on Titan!  ©諫山創・講談社／「進撃の巨人」The Final Season製作委員会
 
-[Spotify](https://open.spotify.com/user/spotify) - 618,070 likes - 60 songs - 4 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 618,089 likes - 60 songs - 4 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXkVfVmXHa7l.md) - [plain]
 | 33 | [SymphonicSuite\[AoT\]Part2\-5th:Apple Seed](https://open.spotify.com/track/4bojzZwl3Dtlh43pnX1atb) | [Sawano Hiroyuki](https://open.spotify.com/artist/0Riv2KnFcLZA3JSVryRg4y) | [「進撃の巨人」Season3 オリジナルサウンドトラック](https://open.spotify.com/album/68QDg9053hXAeE2GR6lBmD) | 2:46 |
 | 34 | [SymphonicSuite\[AoT\]Part2\-6th:ThanksAT](https://open.spotify.com/track/2MbFKDGzD9Pw6rYtYwXTqF) | [Sawano Hiroyuki](https://open.spotify.com/artist/0Riv2KnFcLZA3JSVryRg4y) | [「進撃の巨人」Season3 オリジナルサウンドトラック](https://open.spotify.com/album/68QDg9053hXAeE2GR6lBmD) | 3:59 |
 | 35 | [Barricades \- MOVIEver.](https://open.spotify.com/track/1JL6tPQTQn6JSfJUBSu4oO) | [Sawano Hiroyuki](https://open.spotify.com/artist/0Riv2KnFcLZA3JSVryRg4y) | [「進撃の巨人」Season3 オリジナルサウンドトラック](https://open.spotify.com/album/68QDg9053hXAeE2GR6lBmD) | 4:17 |
-| 36 | [great escape \- 2019 new mix](https://open.spotify.com/track/15GFMNEZW8ICE2EK8YlmtO) | [cinema staff](https://open.spotify.com/artist/5upXI71QNPjLwir1YZgKEx) | [great escape](https://open.spotify.com/album/3PMru3QwvMWPtbocpds3K1) | 3:21 |
+| 36 | [great escape \- 2019 new mix](https://open.spotify.com/track/15GFMNEZW8ICE2EK8YlmtO) | [cinema staff](https://open.spotify.com/artist/5upXI71QNPjLwir1YZgKEx) | [great escape \(2019 new mix\)](https://open.spotify.com/album/3PMru3QwvMWPtbocpds3K1) | 3:21 |
 | 37 | [Red Swan](https://open.spotify.com/track/0zvN9oq95bIEQjvfcdeZlX) | [YOSHIKI](https://open.spotify.com/artist/2EWIKpC6npt0GTe1Cq1KDm), [HYDE](https://open.spotify.com/artist/0ZXSQd2JNOfwJcLNbX0jpN) | [Red Swan](https://open.spotify.com/album/6I13Z2eInmybf3WZl4wduL) | 4:23 |
 | 38 | [暁の鎮魂歌](https://open.spotify.com/track/6CcVsaoKsG4WvkZWZBvyTn) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [楽園への進撃](https://open.spotify.com/album/1qVDe3gATmfpP94qykf09F) | 4:00 |
 | 39 | [ətˈæk 0N tάɪtn](https://open.spotify.com/track/6xRyarDnqu0VIpfFeyRy3x) | [Sawano Hiroyuki](https://open.spotify.com/artist/0Riv2KnFcLZA3JSVryRg4y) | [TVアニメ「進撃の巨人」オリジナルサウンドトラック](https://open.spotify.com/album/0FV8hJPG7iVI9N3M24AFxR) | 4:16 |

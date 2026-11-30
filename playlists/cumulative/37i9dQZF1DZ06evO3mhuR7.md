@@ -4,7 +4,7 @@
 
 > This is The Orb\. The essential tracks, all in one playlist.
 
-200 songs - 22 hr 45 min
+201 songs - 22 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -160,6 +160,7 @@
 | [Saragossa Wells](https://open.spotify.com/track/5fwL8bx0RRneEbkNuQmPrQ) | [Chocolate Hills](https://open.spotify.com/artist/0dDss5kJJRHOoLVjnJPXWF), [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Yarns from the Chocolate Triangle](https://open.spotify.com/album/5sUcXUKA5wS4YWL6IJ61Kv) | 4:38 | 2023-06-18 | 2026-06-13 |
 | [Say Cheese \- Siberian Tiger Cookie Mix](https://open.spotify.com/track/6aWUSS1czLVNMASHk84XNV) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Abolition of the Royal Familia](https://open.spotify.com/album/1euwyciwux1oVmj4r1Rf3X) | 5:27 | 2022-09-15 | 2022-10-11 |
 | [Secrets](https://open.spotify.com/track/26G57zuEtPi7YuUsW5fQwP) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Orblivion](https://open.spotify.com/album/7zt3eIX5HaSGMcpsClNKfn) | 5:32 | 2022-05-30 | 2024-11-10 |
+| [Seti \- Pt\. 2](https://open.spotify.com/track/772vBgryeQknjRX4pQsHcv) | [Sedibus](https://open.spotify.com/artist/1lUshJ8UbLawZ3bH85qgA4), [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Seti](https://open.spotify.com/album/1BVHQTOW8YAZItMWZaeR01) | 9:08 | 2026-11-30 |  |
 | [Sex \(Panoramic Sex Heal\)](https://open.spotify.com/track/09NyXR4PBVY1kyHjWLqMmI) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [COW / Chill Out, World!](https://open.spotify.com/album/0l5czlo6eYAxcpw95BtPVZ) | 1:39 | 2022-05-29 |  |
 | [Shape Shifters \(In Two Parts\) \- Coffee & Ghost Train Mix](https://open.spotify.com/track/44aGofylvEmsS6oFMDhG3d) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Abolition of the Royal Familia](https://open.spotify.com/album/1euwyciwux1oVmj4r1Rf3X) | 10:51 | 2022-05-30 | 2022-10-09 |
 | [Siren 33 \(Orphee Mirror\)](https://open.spotify.com/track/4KM94c8EBLbggsN37T7gfp) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [COW / Chill Out, World!](https://open.spotify.com/album/0l5czlo6eYAxcpw95BtPVZ) | 2:48 | 2022-05-29 |  |
@@ -175,7 +176,7 @@
 | [Sticky End](https://open.spotify.com/track/7GaAsiIHfeGWWOWTJIxOhc) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [U.F.Orb](https://open.spotify.com/album/2Kn0WVtKYv7bcE3EYk3wRA) | 0:50 | 2026-05-25 |  |
 | [Strong Man's Variations of a Camel Party](https://open.spotify.com/track/5Yxq6XoSEM0nPb1991W7Sn) | [OSS](https://open.spotify.com/artist/4rDMVGigxANzIctI89hCeH), [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Enter the Kettle](https://open.spotify.com/album/6ijPm9fn5hVPo5II2IZOod) | 6:58 | 2022-05-29 | 2022-12-18 |
 | [Super Nova At The End Of The Universe](https://open.spotify.com/track/1QOIvqLUacNvxOBAoA1cDJ) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Adventures Beyond The Ultraworld](https://open.spotify.com/album/0ee1sAau9a2DXQkAyezdwk) | 11:56 | 2022-05-29 |  |
-| [Switch on Leon](https://open.spotify.com/track/261j4FeaxPxoeuPLKG8GPt) | [Jean\-Michel Jarre](https://open.spotify.com/artist/5MhLmv7GgyjbxGqiIGasvT), [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Electronica 2: The Heart of Noise](https://open.spotify.com/album/3XWrRy8MDe0ebKa2cuGNMS) | 4:43 | 2026-11-14 |  |
+| [Switch on Leon](https://open.spotify.com/track/261j4FeaxPxoeuPLKG8GPt) | [Jean\-Michel Jarre](https://open.spotify.com/artist/5MhLmv7GgyjbxGqiIGasvT), [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Electronica 2: The Heart of Noise](https://open.spotify.com/album/3XWrRy8MDe0ebKa2cuGNMS) | 4:43 | 2026-11-14 | 2026-11-30 |
 | [Switch on Leon](https://open.spotify.com/track/5YYjzjQKL32k7pqJmaJRQn) | [Jean\-Michel Jarre](https://open.spotify.com/artist/5MhLmv7GgyjbxGqiIGasvT), [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Electronica 2: The Heart of Noise](https://open.spotify.com/album/2Q5Mrul369ojL9N8DWkWQZ) | 4:43 | 2022-05-29 | 2026-11-01 |
 | [The 10 Sultans Of Rudyard \(Moo Moo Mix\)](https://open.spotify.com/track/1LAQpdO8e6MvPpN6lCK0zK) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [COW / Chill Out, World!](https://open.spotify.com/album/0l5czlo6eYAxcpw95BtPVZ) | 3:58 | 2022-05-29 |  |
 | [The Barn](https://open.spotify.com/track/3szxu9hMNEzcEgfZBk7jal) | [Chocolate Hills](https://open.spotify.com/artist/0dDss5kJJRHOoLVjnJPXWF), [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Yarns from the Chocolate Triangle](https://open.spotify.com/album/5sUcXUKA5wS4YWL6IJ61Kv) | 7:04 | 2023-06-17 | 2024-01-29 |

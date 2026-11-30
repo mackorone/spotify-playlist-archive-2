@@ -1,6 +1,6 @@
 {
   "description": "Hits e novidades do pop experimental no mesmo palco! Foto: Jo\u00e3o Lucas",
-  "num_followers": 353166,
+  "num_followers": 353134,
   "original_name": "Palco POP",
   "owner": {
     "name": "Spotify",
@@ -247,6 +247,22 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
+        "name": "D\u00e9j\u00e0 - Vu",
+        "url": "https://open.spotify.com/album/02EKPF8ow8Qg06b9VE7cEH"
+      },
+      "artists": [
+        {
+          "name": "FERNANDA",
+          "url": "https://open.spotify.com/artist/3shbJXy1aYWsCXjL7xVxvc"
+        }
+      ],
+      "duration_ms": 164807,
+      "name": "D\u00e9j\u00e0 - Vu",
+      "url": "https://open.spotify.com/track/3TsBwOPk0At7EzlJ46PCxJ"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
         "name": "para sempre atormentadas y remixadas",
         "url": "https://open.spotify.com/album/1LpJb5KdbTDUQLkJp6YW20"
       },
@@ -299,22 +315,6 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "D\u00e9j\u00e0 - Vu",
-        "url": "https://open.spotify.com/album/02EKPF8ow8Qg06b9VE7cEH"
-      },
-      "artists": [
-        {
-          "name": "FERNANDA",
-          "url": "https://open.spotify.com/artist/3shbJXy1aYWsCXjL7xVxvc"
-        }
-      ],
-      "duration_ms": 164807,
-      "name": "D\u00e9j\u00e0 - Vu",
-      "url": "https://open.spotify.com/track/3TsBwOPk0At7EzlJ46PCxJ"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
         "name": "Errado pra mim",
         "url": "https://open.spotify.com/album/3rDY9tMxjbBtGKQCHfsLEe"
       },
@@ -363,26 +363,6 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Fuleragem",
-        "url": "https://open.spotify.com/album/6yM3HKN6TnSYbGqrJZaqWO"
-      },
-      "artists": [
-        {
-          "name": "J\u00e1der",
-          "url": "https://open.spotify.com/artist/4kZNQjkGZ4VVovVaFvE1xa"
-        },
-        {
-          "name": "LEOA",
-          "url": "https://open.spotify.com/artist/7CsVgmYd9DmB7PiCm93Ccb"
-        }
-      ],
-      "duration_ms": 162666,
-      "name": "Fuleragem",
-      "url": "https://open.spotify.com/track/2iSk3s78PDwMbtZ5aeOYy0"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
         "name": "Eleger",
         "url": "https://open.spotify.com/album/4aHFmIN483Bc3FpHjN1WB7"
       },
@@ -407,18 +387,22 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Vira a P\u00e1gina",
-        "url": "https://open.spotify.com/album/5BVdeS0Zq35TgOIo1uqQep"
+        "name": "Fuleragem",
+        "url": "https://open.spotify.com/album/6yM3HKN6TnSYbGqrJZaqWO"
       },
       "artists": [
         {
-          "name": "UM44K",
-          "url": "https://open.spotify.com/artist/3zhKxZr516VdNDa8v3oft2"
+          "name": "J\u00e1der",
+          "url": "https://open.spotify.com/artist/4kZNQjkGZ4VVovVaFvE1xa"
+        },
+        {
+          "name": "LEOA",
+          "url": "https://open.spotify.com/artist/7CsVgmYd9DmB7PiCm93Ccb"
         }
       ],
-      "duration_ms": 125783,
-      "name": "Vira a P\u00e1gina",
-      "url": "https://open.spotify.com/track/016uveG5FpmyoBzvnJzrzx"
+      "duration_ms": 162666,
+      "name": "Fuleragem",
+      "url": "https://open.spotify.com/track/2iSk3s78PDwMbtZ5aeOYy0"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -435,6 +419,22 @@
       "duration_ms": 183867,
       "name": "Eita",
       "url": "https://open.spotify.com/track/2jpk5ZjsJ2sF26TR4fv2CU"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
+        "name": "Vira a P\u00e1gina",
+        "url": "https://open.spotify.com/album/5BVdeS0Zq35TgOIo1uqQep"
+      },
+      "artists": [
+        {
+          "name": "UM44K",
+          "url": "https://open.spotify.com/artist/3zhKxZr516VdNDa8v3oft2"
+        }
+      ],
+      "duration_ms": 125783,
+      "name": "Vira a P\u00e1gina",
+      "url": "https://open.spotify.com/track/016uveG5FpmyoBzvnJzrzx"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -599,6 +599,22 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
+        "name": "Barrastar",
+        "url": "https://open.spotify.com/album/1OcaUgzPpjjRzxZ6VgUx5E"
+      },
+      "artists": [
+        {
+          "name": "Camaleoa",
+          "url": "https://open.spotify.com/artist/5LijwxkcAViVr8bMwdYHwk"
+        }
+      ],
+      "duration_ms": 158406,
+      "name": "Barrastar",
+      "url": "https://open.spotify.com/track/4Jx1jOwgcTtJkVj1bd1ZuQ"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
         "name": "L\u00f3tus",
         "url": "https://open.spotify.com/album/2MmihnLyHR6arfyTpB4KId"
       },
@@ -639,18 +655,18 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Barrastar",
-        "url": "https://open.spotify.com/album/1OcaUgzPpjjRzxZ6VgUx5E"
+        "name": "Deixa Eu Te Amar",
+        "url": "https://open.spotify.com/album/4LK8RiByhQv0Jh8XEGbTwI"
       },
       "artists": [
         {
-          "name": "Camaleoa",
-          "url": "https://open.spotify.com/artist/5LijwxkcAViVr8bMwdYHwk"
+          "name": "Sofia Oliveira",
+          "url": "https://open.spotify.com/artist/5B4uV21S8qu6VkJ5diJsLC"
         }
       ],
-      "duration_ms": 158406,
-      "name": "Barrastar",
-      "url": "https://open.spotify.com/track/4Jx1jOwgcTtJkVj1bd1ZuQ"
+      "duration_ms": 153765,
+      "name": "Deixa Eu Te Amar",
+      "url": "https://open.spotify.com/track/3OgUROJuhlVT1Sa8KQAcMd"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -667,22 +683,6 @@
       "duration_ms": 181666,
       "name": "Manh\u00e3 de Sol",
       "url": "https://open.spotify.com/track/6IK8FcpWZ1j6VJvAqnjH0g"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
-        "name": "Deixa Eu Te Amar",
-        "url": "https://open.spotify.com/album/4LK8RiByhQv0Jh8XEGbTwI"
-      },
-      "artists": [
-        {
-          "name": "Sofia Oliveira",
-          "url": "https://open.spotify.com/artist/5B4uV21S8qu6VkJ5diJsLC"
-        }
-      ],
-      "duration_ms": 153765,
-      "name": "Deixa Eu Te Amar",
-      "url": "https://open.spotify.com/track/3OgUROJuhlVT1Sa8KQAcMd"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -751,6 +751,22 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
+        "name": "Minha Solid\u00e3o",
+        "url": "https://open.spotify.com/album/1xlzjASuzIOSk3l2SVQdSu"
+      },
+      "artists": [
+        {
+          "name": "Luisa Meirelles",
+          "url": "https://open.spotify.com/artist/0lwH9AE7SHTN8JZf0lYZmU"
+        }
+      ],
+      "duration_ms": 184380,
+      "name": "Minha Solid\u00e3o",
+      "url": "https://open.spotify.com/track/2g6MDfkuJglDyRR2LREkfS"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
         "name": "Flerte",
         "url": "https://open.spotify.com/album/73oomwMP1uozxcNp9JE7v7"
       },
@@ -783,22 +799,6 @@
       "duration_ms": 158922,
       "name": "no seu tempo",
       "url": "https://open.spotify.com/track/6KwCZfifvEqY083x0zcQjk"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
-        "name": "Minha Solid\u00e3o",
-        "url": "https://open.spotify.com/album/1xlzjASuzIOSk3l2SVQdSu"
-      },
-      "artists": [
-        {
-          "name": "Luisa Meirelles",
-          "url": "https://open.spotify.com/artist/0lwH9AE7SHTN8JZf0lYZmU"
-        }
-      ],
-      "duration_ms": 184380,
-      "name": "Minha Solid\u00e3o",
-      "url": "https://open.spotify.com/track/2g6MDfkuJglDyRR2LREkfS"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -859,6 +859,22 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
+        "name": "QUASE",
+        "url": "https://open.spotify.com/album/5i3ZFneZMIxAtBSpcQFyFZ"
+      },
+      "artists": [
+        {
+          "name": "Gabi Vicari",
+          "url": "https://open.spotify.com/artist/5A0FNnwAduqJICXU1PGBg8"
+        }
+      ],
+      "duration_ms": 158023,
+      "name": "QUASE",
+      "url": "https://open.spotify.com/track/5df0v8MZSS3Tp5f1dgVSjo"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
         "name": "Desassossego",
         "url": "https://open.spotify.com/album/7n2v4Z2PxSF3CRKhkM4PPy"
       },
@@ -895,22 +911,6 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Tento",
-        "url": "https://open.spotify.com/album/6f5e19cpdZMwtaEB5KdwW3"
-      },
-      "artists": [
-        {
-          "name": "Magi",
-          "url": "https://open.spotify.com/artist/1wO4Q3O7ljz4tGRAVZVQXy"
-        }
-      ],
-      "duration_ms": 201230,
-      "name": "Tento",
-      "url": "https://open.spotify.com/track/6gD3Vj0wlOoX5Fdt07PR9g"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
         "name": "Tudo Pelo Show",
         "url": "https://open.spotify.com/album/0urOGdgpK9kCBGkfgqNm8J"
       },
@@ -927,18 +927,18 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "QUASE",
-        "url": "https://open.spotify.com/album/5i3ZFneZMIxAtBSpcQFyFZ"
+        "name": "Tento",
+        "url": "https://open.spotify.com/album/6f5e19cpdZMwtaEB5KdwW3"
       },
       "artists": [
         {
-          "name": "Gabi Vicari",
-          "url": "https://open.spotify.com/artist/5A0FNnwAduqJICXU1PGBg8"
+          "name": "Magi",
+          "url": "https://open.spotify.com/artist/1wO4Q3O7ljz4tGRAVZVQXy"
         }
       ],
-      "duration_ms": 158023,
-      "name": "QUASE",
-      "url": "https://open.spotify.com/track/5df0v8MZSS3Tp5f1dgVSjo"
+      "duration_ms": 201230,
+      "name": "Tento",
+      "url": "https://open.spotify.com/track/6gD3Vj0wlOoX5Fdt07PR9g"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -975,6 +975,26 @@
       "duration_ms": 152042,
       "name": "eu me entendo mal",
       "url": "https://open.spotify.com/track/0bUkkwW1as6wy2ca6qkgtD"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
+        "name": "Sussurro",
+        "url": "https://open.spotify.com/album/5CBNvCblR9nYl0m8J6qqzr"
+      },
+      "artists": [
+        {
+          "name": "YAZI",
+          "url": "https://open.spotify.com/artist/5PREKq9DL9Ka5yKjUVQCVP"
+        },
+        {
+          "name": "Bia Ferreira",
+          "url": "https://open.spotify.com/artist/0Aj4m8El9TdnqyVHhkuloa"
+        }
+      ],
+      "duration_ms": 202810,
+      "name": "Virou Costume",
+      "url": "https://open.spotify.com/track/1lunSjPdQokMjb4gOrTqaZ"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -1031,26 +1051,6 @@
       "duration_ms": 171194,
       "name": "No Mar",
       "url": "https://open.spotify.com/track/3Wc384GdmbSP2XQGRGrZHh"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
-        "name": "Sussurro",
-        "url": "https://open.spotify.com/album/5CBNvCblR9nYl0m8J6qqzr"
-      },
-      "artists": [
-        {
-          "name": "YAZI",
-          "url": "https://open.spotify.com/artist/5PREKq9DL9Ka5yKjUVQCVP"
-        },
-        {
-          "name": "Bia Ferreira",
-          "url": "https://open.spotify.com/artist/0Aj4m8El9TdnqyVHhkuloa"
-        }
-      ],
-      "duration_ms": 202810,
-      "name": "Virou Costume",
-      "url": "https://open.spotify.com/track/1lunSjPdQokMjb4gOrTqaZ"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -1223,6 +1223,22 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
+        "name": "Ecos do Desejo",
+        "url": "https://open.spotify.com/album/1D3f4CkQe0gklHKKxffj9C"
+      },
+      "artists": [
+        {
+          "name": "Mariana Coelho",
+          "url": "https://open.spotify.com/artist/39dsFcF29ENLVm7zRQuQAv"
+        }
+      ],
+      "duration_ms": 146538,
+      "name": "Noites de Neon",
+      "url": "https://open.spotify.com/track/427JHB9CmpmxSten7B2isW"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
         "name": "Me Leva",
         "url": "https://open.spotify.com/album/6fx3dzXM3pMifJMQcPeKau"
       },
@@ -1259,18 +1275,18 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Ecos do Desejo",
-        "url": "https://open.spotify.com/album/1D3f4CkQe0gklHKKxffj9C"
+        "name": "iaiaia",
+        "url": "https://open.spotify.com/album/0mqp4oeBOnEkMjud4WywFI"
       },
       "artists": [
         {
-          "name": "Mariana Coelho",
-          "url": "https://open.spotify.com/artist/39dsFcF29ENLVm7zRQuQAv"
+          "name": "PECI",
+          "url": "https://open.spotify.com/artist/7aeHLKCANCJ2ATbtFdElsV"
         }
       ],
-      "duration_ms": 146538,
-      "name": "Noites de Neon",
-      "url": "https://open.spotify.com/track/427JHB9CmpmxSten7B2isW"
+      "duration_ms": 133814,
+      "name": "iaiaia",
+      "url": "https://open.spotify.com/track/3HUkh5Wunkm8GPMRQ4zc88"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -1295,6 +1311,22 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
+        "name": "TRANSBORDAR",
+        "url": "https://open.spotify.com/album/0o0qtnarLhFVdyqibL3OYB"
+      },
+      "artists": [
+        {
+          "name": "Mafe Peccin",
+          "url": "https://open.spotify.com/artist/4s1uC5uMXKkZA3uoSwotx6"
+        }
+      ],
+      "duration_ms": 165768,
+      "name": "afinal o que \u00e9 um amor tranquilo?",
+      "url": "https://open.spotify.com/track/3iTYogUAhLKxmkU9xrFEAF"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
         "name": "CASA MOLHADA",
         "url": "https://open.spotify.com/album/2sifLgponrzxbbcxOekNfk"
       },
@@ -1311,22 +1343,6 @@
       "duration_ms": 145237,
       "name": "n\u00e3o vou parar",
       "url": "https://open.spotify.com/track/61NmBK1EVDR3uqdj6Y15Io"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
-        "name": "TRANSBORDAR",
-        "url": "https://open.spotify.com/album/0o0qtnarLhFVdyqibL3OYB"
-      },
-      "artists": [
-        {
-          "name": "Mafe Peccin",
-          "url": "https://open.spotify.com/artist/4s1uC5uMXKkZA3uoSwotx6"
-        }
-      ],
-      "duration_ms": 165768,
-      "name": "afinal o que \u00e9 um amor tranquilo?",
-      "url": "https://open.spotify.com/track/3iTYogUAhLKxmkU9xrFEAF"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -1383,22 +1399,6 @@
       "duration_ms": 180000,
       "name": "Pura Poesia",
       "url": "https://open.spotify.com/track/1ShgI2Qw5D1QeHGscqojEi"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
-        "name": "iaiaia",
-        "url": "https://open.spotify.com/album/0mqp4oeBOnEkMjud4WywFI"
-      },
-      "artists": [
-        {
-          "name": "PECI",
-          "url": "https://open.spotify.com/artist/7aeHLKCANCJ2ATbtFdElsV"
-        }
-      ],
-      "duration_ms": 133814,
-      "name": "iaiaia",
-      "url": "https://open.spotify.com/track/3HUkh5Wunkm8GPMRQ4zc88"
     },
     {
       "added_at": "2026-11-27 03:00:38",

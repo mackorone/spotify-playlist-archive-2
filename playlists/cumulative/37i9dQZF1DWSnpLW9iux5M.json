@@ -517,6 +517,28 @@
     },
     {
       "album": {
+        "name": "Christmas Time (feat. Brittney Wright-Hall)",
+        "url": "https://open.spotify.com/album/3Ma8i5R0uKoTZgMgDvSOWN"
+      },
+      "artists": [
+        {
+          "name": "Maryland Children Of Hope",
+          "url": "https://open.spotify.com/artist/4kfPXDnkrQk55Gnb2gEM8Z"
+        },
+        {
+          "name": "Brittney Wright-Hall",
+          "url": "https://open.spotify.com/artist/2wMVcjnPwD5Aw5lGkyC6ut"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236612,
+      "name": "Christmas Time (feat. Brittney Wright-Hall)",
+      "url": "https://open.spotify.com/track/640mz8IxGrpQ7mn5Ke3rnO"
+    },
+    {
+      "album": {
         "name": "Christmas Time Has Come",
         "url": "https://open.spotify.com/album/3VuMd0LgmyZAt5h5pQeF2V"
       },
@@ -666,7 +688,7 @@
       ],
       "date_added": "2022-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 198352,
       "name": "Dreams Come True",
       "url": "https://open.spotify.com/track/4qFMAM1cLrZ4eda48cBQbp"
@@ -812,7 +834,7 @@
       ],
       "date_added": "2024-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-11-30",
       "duration_ms": 137142,
       "name": "Feels Like Christmas",
       "url": "https://open.spotify.com/track/4s4GAKfmRRgnttXZFAAODm"
@@ -3190,6 +3212,32 @@
       "duration_ms": 150428,
       "name": "Oba Ti De (The King Has Come)",
       "url": "https://open.spotify.com/track/6xjVbr6rKmM1KIu0lvIDd9"
+    },
+    {
+      "album": {
+        "name": "Oh Abba",
+        "url": "https://open.spotify.com/album/3ctXiX29AClw3RORy1sNlv"
+      },
+      "artists": [
+        {
+          "name": "Pastor Charles A.R.",
+          "url": "https://open.spotify.com/artist/6k6t8U8gfxooRFD6Vu6V0j"
+        },
+        {
+          "name": "Omega Sparx",
+          "url": "https://open.spotify.com/artist/1Klr6MQLx3SDdpWcTGcJKd"
+        },
+        {
+          "name": "Co Campbell",
+          "url": "https://open.spotify.com/artist/7DrN33FjivpGOZN364ajdd"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142978,
+      "name": "Oh Abba",
+      "url": "https://open.spotify.com/track/1zWCKfnKahg7yTchnTdnjk"
     },
     {
       "album": {

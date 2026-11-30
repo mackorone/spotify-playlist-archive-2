@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 
 > Brand new music from Northlane, Travis Scott, Chase Atlantic, Bella Kay, Becca Hatch + more
 
-[Spotify](https://open.spotify.com/user/spotify) - 464,019 likes - 93 songs - 5 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 463,987 likes - 93 songs - 5 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -4,7 +4,7 @@
 
 > The best Indie sounds from South Africa and beyond\. Cover: Coasters
 
-1,400 songs - 3 day 8 hr 4 min
+1,401 songs - 3 day 8 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -734,7 +734,7 @@
 | [lowlife](https://open.spotify.com/track/3T4Li9ZHJHFFRwENTPiwfh) | [aboynamedblu](https://open.spotify.com/artist/4DCRHW4ITYEaA0qmW3PYJj) | [lowlife](https://open.spotify.com/album/5smoG58cCmW972wiwJMwwu) | 3:01 | 2023-03-23 | 2023-05-26 |
 | [Lucky](https://open.spotify.com/track/7C18nGbnjKfSYZfxNaNisK) | [Sean Koch](https://open.spotify.com/artist/4sOLJi96MhdlMv5Iz9YZT9) | [Subtle Affection](https://open.spotify.com/album/46QpadPmdS38FxqUm7vDDh) | 3:26 | 2022-09-09 | 2022-11-11 |
 | [Lucky Dimes](https://open.spotify.com/track/4s1rGbXjdZ6zF35189dxDE) | [The Temper Trap](https://open.spotify.com/artist/4W48hZAnAHVOC2c8WH8pcq) | [Lucky Dimes](https://open.spotify.com/album/561fqDum4osHqw1EAIOvYO) | 3:28 | 2025-08-14 | 2026-11-27 |
-| [Luckystar \(And Pap\)](https://open.spotify.com/track/2gZsTSuwbg6CdU0y4qZfod) | [Zwonaka](https://open.spotify.com/artist/5oD2IgsstX9I592DVC5gQi), [Shoka Sunflower](https://open.spotify.com/artist/0DcH0gejGYEsy8bcxdlWii) | [Suntanning \(For Blacks\)](https://open.spotify.com/album/4AXm1ZbCX2d8oVBSF9JMAy) | 2:54 | 2026-11-26 |  |
+| [Luckystar \(And Pap\)](https://open.spotify.com/track/2gZsTSuwbg6CdU0y4qZfod) | [Zwonaka](https://open.spotify.com/artist/5oD2IgsstX9I592DVC5gQi), [Shoka Sunflower](https://open.spotify.com/artist/0DcH0gejGYEsy8bcxdlWii) | [Suntanning \(For Blacks\)](https://open.spotify.com/album/4AXm1ZbCX2d8oVBSF9JMAy) | 2:54 | 2026-11-26 | 2026-11-30 |
 | [lucy\~](https://open.spotify.com/track/4TKn4vUnYvdWsxpcFysvcN) | [Corbon Amodio](https://open.spotify.com/artist/7tYRwBffjJ0FiLIkPTCGMQ) | [lucy\~](https://open.spotify.com/album/6mQTLSfYBuF2yDqhbUoPtq) | 1:58 | 2024-04-12 | 2024-07-05 |
 | [Madonna](https://open.spotify.com/track/08lxQMon7L91ykAMi87rgN) | [Kevin Abstract](https://open.spotify.com/artist/07EcmJpfAday8xGkslfanE) | [Blanket](https://open.spotify.com/album/7MbhBlacUYoWPZYUhsWLxK) | 3:03 | 2023-11-09 | 2023-12-22 |
 | [Madonna](https://open.spotify.com/track/152r40YkplZWECHc392lTa) | [Msaki](https://open.spotify.com/artist/5Oj5jQ98vsoHeIGqCS9Dfq), [Tubatsi Mpho Moloi](https://open.spotify.com/artist/1eraeBfwU1RwFj6LszJT65) | [Madonna](https://open.spotify.com/album/1RxQeHE8nnHn4pZJxUfwvv) | 3:07 | 2022-12-15 | 2024-04-04 |
@@ -977,6 +977,7 @@
 | [Riptide](https://open.spotify.com/track/7yq4Qj7cqayVTp3FF9CWbm) | [Vance Joy](https://open.spotify.com/artist/10exVja0key0uqUkk6LJRT) | [Dream Your Life Away](https://open.spotify.com/album/6rIbiUMmZJfqJRnXhVxFvg) | 3:24 | 2024-02-09 | 2024-07-05 |
 | [Ritual](https://open.spotify.com/track/2OLULt3graB0I4IzIZLAVs) | [Atelier](https://open.spotify.com/artist/5PAUagDN7Z44NX50NlxF1w) | [Lights Towards The Exit](https://open.spotify.com/album/6NDZ26Xz8vt5XH6NlTR03f) | 4:54 | 2024-06-27 | 2024-07-19 |
 | [Rivers Run Red](https://open.spotify.com/track/62UhV1TTMWqAKvoQHt8ClT) | [The New Eves](https://open.spotify.com/artist/1uxnfBJssIJmSQUiuOB77l) | [The New Eve / Rivers Run Red](https://open.spotify.com/album/7gUMLfkzb45lMwN1O5MVSl) | 3:19 | 2025-05-09 | 2025-05-23 |
+| [riverside](https://open.spotify.com/track/4pDl1UorIWRv69pN2JzhYF) | [JPson](https://open.spotify.com/artist/4s9YSRHrBFUpUZPWk2mwIG) | [riverside](https://open.spotify.com/album/0fG35BNgJMqCSGbduaR8mT) | 3:49 | 2026-11-26 |  |
 | [Rodeo](https://open.spotify.com/track/3AK1IvwhjvgOAWhl7wuhe6) | [Sophia Kennedy](https://open.spotify.com/artist/1bQat2UgYwJAsNOrZxcfa5) | [Rodeo](https://open.spotify.com/album/6RDWlOjG7KfF1vKnqXr77Z) | 3:48 | 2025-01-30 | 2025-04-19 |
 | [ROLE MODEL](https://open.spotify.com/track/4v9x3cl1AIAbCLYGO6EBuS) | [Internet Girl](https://open.spotify.com/artist/2eVTKG3Z5bbKk2OWMIe3iL), [Master Peace](https://open.spotify.com/artist/4GNHtO2iEJ09r4JNTlqnO9) | [ROLE MODEL](https://open.spotify.com/album/1snCvzLusXJUdauMrTnzVG) | 1:58 | 2024-05-09 | 2024-07-12 |
 | [Roll On By](https://open.spotify.com/track/1Yit8Z9cs5uPUKkChUhuY5) | [Justin Lee](https://open.spotify.com/artist/5lSVCLx0jJ09fPhHS2fRTQ) | [We Will Run](https://open.spotify.com/album/0aJGfIl4Patoo1cOn00Mwz) | 2:32 | 2025-06-19 | 2026-11-27 |

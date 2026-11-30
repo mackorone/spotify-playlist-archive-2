@@ -4,7 +4,7 @@
 
 > Dive into a diverse collection of recent releases from Christian and inspirational artists across all genres\. Cover: Strings & Heart
 
-1,715 songs - 4 day 11 hr 1 min
+1,716 songs - 4 day 11 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -155,7 +155,7 @@
 | [Bloom](https://open.spotify.com/track/0yD9Zf8fxjm4cyDvwEU1St) | [Hunter Plake](https://open.spotify.com/artist/7dToZgn1tZjiCKeT1y60zw) | [Bloom](https://open.spotify.com/album/0deCWR4kKiJxTxcWhq8Gr7) | 3:08 | 2026-04-04 | 2026-05-02 |
 | [Bloom](https://open.spotify.com/track/0Tge7UWTXFSd4ITIURqk0k) | [Marci Coleman](https://open.spotify.com/artist/1aaF5ghHXxc7ArAYYHEWAs) | [Bloom](https://open.spotify.com/album/0T7foqa4zcqlZkjuEBEiGu) | 3:21 | 2022-05-27 | 2022-10-30 |
 | [Bloom](https://open.spotify.com/track/1Il0XFrv9AL3u6cpgvRvSF) | [Mitch Wong](https://open.spotify.com/artist/0NmuD3IXcEGYAEX5hZxu39), [Lindy Cofer](https://open.spotify.com/artist/643zIYUXOTyNvxKia2i27I) | [Bloom](https://open.spotify.com/album/4OigF874NcgVswGDcQ85WG) | 3:06 | 2022-10-29 | 2024-06-08 |
-| [Bones](https://open.spotify.com/track/6boZh1b4sq2EiHzPQu7GX1) | [Colton Dixon](https://open.spotify.com/artist/52oVYHQ99ORZzeig2YGo4R) | [Bones](https://open.spotify.com/album/6HhhhyXS52iTYhUcHEp6Xe) | 3:11 | 2026-10-23 |  |
+| [Bones](https://open.spotify.com/track/6boZh1b4sq2EiHzPQu7GX1) | [Colton Dixon](https://open.spotify.com/artist/52oVYHQ99ORZzeig2YGo4R) | [Bones](https://open.spotify.com/album/6HhhhyXS52iTYhUcHEp6Xe) | 3:11 | 2026-10-23 | 2026-11-30 |
 | [Born to Love](https://open.spotify.com/track/6uaXa66iQYahdrRKN3txNP) | [Sara Groves](https://open.spotify.com/artist/25Kfw0CRHgjl9oCgMfEYz7) | [Born to Love](https://open.spotify.com/album/0LBm9x0GNGI68k11b8AIwY) | 3:49 | 2022-05-27 | 2022-10-30 |
 | [Borrow Mine](https://open.spotify.com/track/1FaY1KSNYlGUPOLKqN7RBM) | [Leanna Crawford](https://open.spotify.com/artist/3dm6lDgdQh05XDHGhb9XQf) | [Borrow Mine](https://open.spotify.com/album/0sq0I1vBQCU2Yv75XvXFfE) | 3:08 | 2025-09-14 | 2025-11-16 |
 | [Boundary Lines](https://open.spotify.com/track/27vnMIb0AssMDUiNWexbz9) | [Kate Gurren](https://open.spotify.com/artist/7laYNlKdWD1hLhA2oxPImL) | [Boundary Lines](https://open.spotify.com/album/0xCVuzODTPP23VgIYoCwI9) | 4:03 | 2026-03-21 | 2026-04-18 |
@@ -1368,6 +1368,7 @@
 | [Stuck](https://open.spotify.com/track/790cNSMMXs4QDbykxSBPE7) | [Bailey Thompson](https://open.spotify.com/artist/3oGTF6rnMkY55O4XMsIu8U) | [Stuck](https://open.spotify.com/album/5mZf3zvhas2lyVRwiSD0UG) | 3:15 | 2026-05-29 | 2026-07-04 |
 | [stuck in these clouds](https://open.spotify.com/track/4GbQJWf4dMDgAvTAPft96X) | [Jervis Campbell](https://open.spotify.com/artist/31Bh5G3Q9JzwqPpHDLIQtW) | [stuck in these clouds](https://open.spotify.com/album/3837grpUl9bPxIzU9IRixe) | 3:33 | 2025-04-18 | 2025-05-18 |
 | [Suddenly](https://open.spotify.com/track/5VlGAdOuyv2pMa8MwHGF1s) | [The Young Escape](https://open.spotify.com/artist/39ZuGmOP3orNn5Pf8S13VW) | [Suddenly](https://open.spotify.com/album/3iasNZkfCBDEFH2WlVQRRR) | 3:03 | 2025-06-06 | 2025-07-20 |
+| [Suddenly \(feat\. Brother Devan\)](https://open.spotify.com/track/09zsalPplDaqvL5LjqyGAn) | [Pastor Mike Jr.](https://open.spotify.com/artist/1aNtFg4D7HdF8jOppyKpUS), [Brother Devan](https://open.spotify.com/artist/4TIlPRWMtNB76LRimT5K9M) | [Suddenly Testimonies](https://open.spotify.com/album/0wwWBtq1dR2gkLUg9UvgKe) | 3:07 | 2026-11-20 |  |
 | [Suffering Saints](https://open.spotify.com/track/77MVmZZNT17WMS1vluQdYt) | [Austin Ludwig](https://open.spotify.com/artist/6DKCKaDzsoRmeqiQq5QHgL) | [Suffering Saints](https://open.spotify.com/album/1zqDPOJBDeCr3LQgRWl21Y) | 3:51 | 2026-05-29 | 2026-07-04 |
 | [sundays](https://open.spotify.com/track/7audgOVGbxdHuInGTq2FHP) | [Josiah Queen](https://open.spotify.com/artist/7yAymwuYh9RcpX84GSNIq2) | [sundays](https://open.spotify.com/album/3Y8zeULelcsv45zhoHRNLE) | 2:43 | 2026-08-21 | 2026-10-24 |
 | [Super Power II](https://open.spotify.com/track/06GKUmEBjcUAeM0FfbSphf) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [RUA YOUNG](https://open.spotify.com/artist/6i1jJEMjPbIki7mpvE0QQ1) | [Super Power II Pack](https://open.spotify.com/album/3Aw2bB8g0D80ysihK9G68K) | 2:28 | 2026-09-18 | 2026-11-07 |

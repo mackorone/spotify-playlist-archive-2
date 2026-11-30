@@ -1,12 +1,12 @@
 {
   "description": "This is Grupo Niche. The essential tracks, all in one playlist.",
-  "num_followers": 168068,
+  "num_followers": 168098,
   "original_name": "This Is Grupo Niche",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awjIAAAAAABYWbTBpj3TwWcCAr6oJknk",
+  "snapshot_id": "awoZgAAAAABd7cEiPodSbnmg/2cXLm6J",
   "tracks": [
     {
       "added_at": null,
@@ -443,22 +443,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sutil y Contundente",
-        "url": "https://open.spotify.com/album/3j3BnIkciRBXtoAvYll1Za"
-      },
-      "artists": [
-        {
-          "name": "Grupo Niche",
-          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
-        }
-      ],
-      "duration_ms": 335986,
-      "name": "Mi Hijo y Yo",
-      "url": "https://open.spotify.com/track/0rOkqMmPpkInktks5tdAmn"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "A Prueba De Fuego",
         "url": "https://open.spotify.com/album/6xuqBMxn6vZtsITA5555JU"
       },
@@ -471,6 +455,22 @@
       "duration_ms": 282066,
       "name": "A Prueba De Fuego",
       "url": "https://open.spotify.com/track/3WIHqoLLeQ0m7zeJshfSpg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sutil y Contundente",
+        "url": "https://open.spotify.com/album/3j3BnIkciRBXtoAvYll1Za"
+      },
+      "artists": [
+        {
+          "name": "Grupo Niche",
+          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
+        }
+      ],
+      "duration_ms": 335986,
+      "name": "Mi Hijo y Yo",
+      "url": "https://open.spotify.com/track/0rOkqMmPpkInktks5tdAmn"
     },
     {
       "added_at": null,
@@ -671,22 +671,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "La Danza de la Chancaca",
-        "url": "https://open.spotify.com/album/4LLCCwFbIYh4nZ5JOxRntj"
-      },
-      "artists": [
-        {
-          "name": "Grupo Niche",
-          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
-        }
-      ],
-      "duration_ms": 322783,
-      "name": "Lamento Guajiro",
-      "url": "https://open.spotify.com/track/4PYN8TAEWhvEyWacCZmnWz"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Triunfo",
         "url": "https://open.spotify.com/album/38hDfA4kZ15zRt4BQqQxfy"
       },
@@ -699,6 +683,22 @@
       "duration_ms": 331673,
       "name": "Listo Medell\u00edn",
       "url": "https://open.spotify.com/track/6IIdauPFRfFJVuDskGRbcF"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "La Danza de la Chancaca",
+        "url": "https://open.spotify.com/album/4LLCCwFbIYh4nZ5JOxRntj"
+      },
+      "artists": [
+        {
+          "name": "Grupo Niche",
+          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
+        }
+      ],
+      "duration_ms": 322783,
+      "name": "Lamento Guajiro",
+      "url": "https://open.spotify.com/track/4PYN8TAEWhvEyWacCZmnWz"
     },
     {
       "added_at": null,
@@ -735,22 +735,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "M\u00e1s Que Palabras",
-        "url": "https://open.spotify.com/album/0LUFuSfEP0eKUSu8mEj7Wf"
-      },
-      "artists": [
-        {
-          "name": "Grupo Niche",
-          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
-        }
-      ],
-      "duration_ms": 245293,
-      "name": "M\u00e1s Que Palabras",
-      "url": "https://open.spotify.com/track/0DaFowAqjlEbisMddK326N"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Tapando el Hueco",
         "url": "https://open.spotify.com/album/1KGNkjkmfqZinRinf5h7pM"
       },
@@ -763,6 +747,22 @@
       "duration_ms": 305506,
       "name": "Mi Valle del Cauca",
       "url": "https://open.spotify.com/track/0gwOJxIieMOPrdr3zeLZ5J"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "M\u00e1s Que Palabras",
+        "url": "https://open.spotify.com/album/0LUFuSfEP0eKUSu8mEj7Wf"
+      },
+      "artists": [
+        {
+          "name": "Grupo Niche",
+          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
+        }
+      ],
+      "duration_ms": 245293,
+      "name": "M\u00e1s Que Palabras",
+      "url": "https://open.spotify.com/track/0DaFowAqjlEbisMddK326N"
     },
     {
       "added_at": null,

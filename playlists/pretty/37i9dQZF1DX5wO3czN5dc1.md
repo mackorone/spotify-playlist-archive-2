@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5wO3czN5dc1.md) - [plain]
 
 > The heartbeat of Afro House from Africa and around the globe\. Cover: JAZZWRLD & Thukuthela
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,144 likes - 85 songs - 6 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,189 likes - 85 songs - 6 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

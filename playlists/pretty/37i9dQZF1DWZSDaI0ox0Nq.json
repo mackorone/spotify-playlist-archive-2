@@ -1,6 +1,6 @@
 {
   "description": "Mujeres que escriben la historia del Tango. Foto: Julieta Laso.",
-  "num_followers": 22871,
+  "num_followers": 22877,
   "original_name": "Mujeres del Tango",
   "owner": {
     "name": "Spotify",
@@ -111,22 +111,6 @@
     {
       "added_at": "2024-08-02 17:18:29",
       "album": {
-        "name": "Viajera",
-        "url": "https://open.spotify.com/album/1pMNh3OgDHDxu8HnHZhxS6"
-      },
-      "artists": [
-        {
-          "name": "Malena Muyala",
-          "url": "https://open.spotify.com/artist/2FzZqeOhCeu4Wd1wbPWVP1"
-        }
-      ],
-      "duration_ms": 323066,
-      "name": "Pasos",
-      "url": "https://open.spotify.com/track/3R8j435shaOqqAIihPo2Mb"
-    },
-    {
-      "added_at": "2024-08-02 17:18:29",
-      "album": {
         "name": "Nelly Omar - Desde el alma",
         "url": "https://open.spotify.com/album/0cXYEiQXAKBahVL4uUivpx"
       },
@@ -139,6 +123,22 @@
       "duration_ms": 156920,
       "name": "Desde el alma",
       "url": "https://open.spotify.com/track/2qy2u4LhIS8OSnnmJdvo1n"
+    },
+    {
+      "added_at": "2024-08-02 17:18:29",
+      "album": {
+        "name": "Viajera",
+        "url": "https://open.spotify.com/album/1pMNh3OgDHDxu8HnHZhxS6"
+      },
+      "artists": [
+        {
+          "name": "Malena Muyala",
+          "url": "https://open.spotify.com/artist/2FzZqeOhCeu4Wd1wbPWVP1"
+        }
+      ],
+      "duration_ms": 323066,
+      "name": "Pasos",
+      "url": "https://open.spotify.com/track/3R8j435shaOqqAIihPo2Mb"
     },
     {
       "added_at": "2024-08-02 17:18:29",
@@ -195,6 +195,22 @@
     {
       "added_at": "2024-08-02 17:18:29",
       "album": {
+        "name": "Nelly Omar - Desde el alma",
+        "url": "https://open.spotify.com/album/0cXYEiQXAKBahVL4uUivpx"
+      },
+      "artists": [
+        {
+          "name": "Nelly Omar",
+          "url": "https://open.spotify.com/artist/6IyGH3tMgXudiE41XE6Y8f"
+        }
+      ],
+      "duration_ms": 157546,
+      "name": "Parece mentira",
+      "url": "https://open.spotify.com/track/7MteYKBjWmnGAGuWlSsZ8i"
+    },
+    {
+      "added_at": "2024-08-02 17:18:29",
+      "album": {
         "name": "El Nuevo Rumbo",
         "url": "https://open.spotify.com/album/0PNFCx0M4ol1VFWMOUuErM"
       },
@@ -215,22 +231,6 @@
       "duration_ms": 337753,
       "name": "Balada para un Loco",
       "url": "https://open.spotify.com/track/7elVvHs5wE7rSvU3Slz6lo"
-    },
-    {
-      "added_at": "2024-08-02 17:18:29",
-      "album": {
-        "name": "Nelly Omar - Desde el alma",
-        "url": "https://open.spotify.com/album/0cXYEiQXAKBahVL4uUivpx"
-      },
-      "artists": [
-        {
-          "name": "Nelly Omar",
-          "url": "https://open.spotify.com/artist/6IyGH3tMgXudiE41XE6Y8f"
-        }
-      ],
-      "duration_ms": 157546,
-      "name": "Parece mentira",
-      "url": "https://open.spotify.com/track/7MteYKBjWmnGAGuWlSsZ8i"
     },
     {
       "added_at": "2024-08-02 17:18:29",
@@ -895,22 +895,6 @@
     {
       "added_at": "2024-08-02 17:18:29",
       "album": {
-        "name": "Tangos Famosos Cantados",
-        "url": "https://open.spotify.com/album/6e0npZfXXOvdAY8YulsfLo"
-      },
-      "artists": [
-        {
-          "name": "Susana Rinaldi",
-          "url": "https://open.spotify.com/artist/44gwyR0NL3dALyIGaL9NFE"
-        }
-      ],
-      "duration_ms": 198693,
-      "name": "Sur",
-      "url": "https://open.spotify.com/track/0I0bZlt1lW3HMCDiTBkbt3"
-    },
-    {
-      "added_at": "2024-08-02 17:18:29",
-      "album": {
         "name": "Esa Mujer: Buenos Aires",
         "url": "https://open.spotify.com/album/7LCIu4GIUhomUsjUvgiGUF"
       },
@@ -923,6 +907,22 @@
       "duration_ms": 155293,
       "name": "Madrugada y Soledad",
       "url": "https://open.spotify.com/track/4A8z6iDEj8fnk9hdzry5if"
+    },
+    {
+      "added_at": "2024-08-02 17:18:29",
+      "album": {
+        "name": "Tangos Famosos Cantados",
+        "url": "https://open.spotify.com/album/6e0npZfXXOvdAY8YulsfLo"
+      },
+      "artists": [
+        {
+          "name": "Susana Rinaldi",
+          "url": "https://open.spotify.com/artist/44gwyR0NL3dALyIGaL9NFE"
+        }
+      ],
+      "duration_ms": 198693,
+      "name": "Sur",
+      "url": "https://open.spotify.com/track/0I0bZlt1lW3HMCDiTBkbt3"
     },
     {
       "added_at": "2024-08-02 17:18:29",
@@ -975,6 +975,22 @@
     {
       "added_at": "2024-08-02 17:18:29",
       "album": {
+        "name": "Arde",
+        "url": "https://open.spotify.com/album/2FCbijPKGnP3RfksJIcFiD"
+      },
+      "artists": [
+        {
+          "name": "Marisa V\u00e1zquez",
+          "url": "https://open.spotify.com/artist/3r4t0BUOYq2f098liUbtKR"
+        }
+      ],
+      "duration_ms": 210896,
+      "name": "Almagro 6 Am",
+      "url": "https://open.spotify.com/track/5J7dmruJ0TkUACHo5u57Qh"
+    },
+    {
+      "added_at": "2024-08-02 17:18:29",
+      "album": {
         "name": "Despu\u00e9s",
         "url": "https://open.spotify.com/album/55Mgv7ouRbXJuZFXrO8csC"
       },
@@ -995,22 +1011,6 @@
       "duration_ms": 185693,
       "name": "Sue\u00f1o de Barrilete",
       "url": "https://open.spotify.com/track/2kJB9Hvpn3bqx2Mac8lMVP"
-    },
-    {
-      "added_at": "2024-08-02 17:18:29",
-      "album": {
-        "name": "Arde",
-        "url": "https://open.spotify.com/album/2FCbijPKGnP3RfksJIcFiD"
-      },
-      "artists": [
-        {
-          "name": "Marisa V\u00e1zquez",
-          "url": "https://open.spotify.com/artist/3r4t0BUOYq2f098liUbtKR"
-        }
-      ],
-      "duration_ms": 210896,
-      "name": "Almagro 6 Am",
-      "url": "https://open.spotify.com/track/5J7dmruJ0TkUACHo5u57Qh"
     }
   ],
   "unique_name": "Mujeres del Tango",

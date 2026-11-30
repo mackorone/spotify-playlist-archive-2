@@ -1,6 +1,6 @@
 {
   "description": "\ud83c\udfb6 every time I'm in the club, everybody see my neck shine\ud83c\udfb6  ",
-  "num_followers": 1424008,
+  "num_followers": 1423900,
   "original_name": "creme",
   "owner": {
     "name": "Spotify",
@@ -543,6 +543,30 @@
     {
       "added_at": "2026-11-27 03:01:48",
       "album": {
+        "name": "N\u00d3S ERA DURO 2",
+        "url": "https://open.spotify.com/album/3PMzK5t6EmgpKZQiJYhZKw"
+      },
+      "artists": [
+        {
+          "name": "Chefin",
+          "url": "https://open.spotify.com/artist/68PYmgkbRP1qZnEWOry7sB"
+        },
+        {
+          "name": "LB \u00danico",
+          "url": "https://open.spotify.com/artist/7w1eimo0NMZhuwNZTf4MHY"
+        },
+        {
+          "name": "Doid\u00e3o Beats",
+          "url": "https://open.spotify.com/artist/1SY2NQQLliQAXoi0YtGZQm"
+        }
+      ],
+      "duration_ms": 181714,
+      "name": "N\u00d3S ERA DURO 2",
+      "url": "https://open.spotify.com/track/19y65LZOi0L7ZtOxSCfaHc"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
         "name": "S\u00cdNCOPE",
         "url": "https://open.spotify.com/album/6Gq0emyZbUx9QGJgEokl0d"
       },
@@ -583,26 +607,18 @@
     {
       "added_at": "2026-11-27 03:01:48",
       "album": {
-        "name": "N\u00d3S ERA DURO 2",
-        "url": "https://open.spotify.com/album/3PMzK5t6EmgpKZQiJYhZKw"
+        "name": "Fuso (Live Video)",
+        "url": "https://open.spotify.com/album/2nz1nxfjdNj9glQo2x7Ee1"
       },
       "artists": [
         {
-          "name": "Chefin",
-          "url": "https://open.spotify.com/artist/68PYmgkbRP1qZnEWOry7sB"
-        },
-        {
-          "name": "LB \u00danico",
-          "url": "https://open.spotify.com/artist/7w1eimo0NMZhuwNZTf4MHY"
-        },
-        {
-          "name": "Doid\u00e3o Beats",
-          "url": "https://open.spotify.com/artist/1SY2NQQLliQAXoi0YtGZQm"
+          "name": "Duquesa",
+          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
         }
       ],
-      "duration_ms": 181714,
-      "name": "N\u00d3S ERA DURO 2",
-      "url": "https://open.spotify.com/track/19y65LZOi0L7ZtOxSCfaHc"
+      "duration_ms": 184340,
+      "name": "Fuso - Live Video",
+      "url": "https://open.spotify.com/track/1n82XCje65LKbtER78qF0Y"
     },
     {
       "added_at": "2026-11-27 03:01:48",
@@ -635,22 +651,6 @@
       "duration_ms": 333955,
       "name": "KD seu nome nas ruas",
       "url": "https://open.spotify.com/track/3YkoYWWuKU1EKTvwWKKe5g"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
-        "name": "Fuso (Live Video)",
-        "url": "https://open.spotify.com/album/2nz1nxfjdNj9glQo2x7Ee1"
-      },
-      "artists": [
-        {
-          "name": "Duquesa",
-          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
-        }
-      ],
-      "duration_ms": 184340,
-      "name": "Fuso - Live Video",
-      "url": "https://open.spotify.com/track/1n82XCje65LKbtER78qF0Y"
     },
     {
       "added_at": "2026-11-27 03:01:48",
@@ -1143,6 +1143,34 @@
     {
       "added_at": "2026-11-27 03:01:48",
       "album": {
+        "name": "Frequ\u00eancia Noturna",
+        "url": "https://open.spotify.com/album/1IwdedKR6KUaR2cpIAxoa8"
+      },
+      "artists": [
+        {
+          "name": "Mene",
+          "url": "https://open.spotify.com/artist/2l9yzruZbtkvgzkfnwWKaW"
+        },
+        {
+          "name": "Luccas Carlos",
+          "url": "https://open.spotify.com/artist/5WFFFHVqeVk5tLuYh2KjQy"
+        },
+        {
+          "name": "Yuri Redicopa",
+          "url": "https://open.spotify.com/artist/0pVJXCGsBydS7rq0R4w4hm"
+        },
+        {
+          "name": "Prod Gloto",
+          "url": "https://open.spotify.com/artist/2yL1Xd2kQUfjIROOF73YRP"
+        }
+      ],
+      "duration_ms": 221538,
+      "name": "FREQU\u00caNCIA",
+      "url": "https://open.spotify.com/track/3yEMsxcXJrKGJMcYxvKQUE"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
         "name": "Escolhas",
         "url": "https://open.spotify.com/album/1a6S7FW7Qh1xBYVsXEH34S"
       },
@@ -1171,6 +1199,66 @@
       "duration_ms": 181079,
       "name": "Escolhas",
       "url": "https://open.spotify.com/track/1Mr9eFlc36B0geFXvVvNEA"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
+        "name": "BAILA IGUAL VINI",
+        "url": "https://open.spotify.com/album/2dq5BaKXGJDum1p169N8vM"
+      },
+      "artists": [
+        {
+          "name": "Arthurzim",
+          "url": "https://open.spotify.com/artist/60chcKrdgEA7TZbi4fWVri"
+        },
+        {
+          "name": "3X",
+          "url": "https://open.spotify.com/artist/46VTErrP5GnZwq602AEVLp"
+        },
+        {
+          "name": "OLIE",
+          "url": "https://open.spotify.com/artist/3lhjMeQAJL0YU6Hc4MGPTl"
+        },
+        {
+          "name": "JHXW",
+          "url": "https://open.spotify.com/artist/6DsMACWhJ5AgWLkZA2f5BV"
+        }
+      ],
+      "duration_ms": 160718,
+      "name": "BAILA IGUAL VINI",
+      "url": "https://open.spotify.com/track/4GNQdhAwDz6Qv1Wa8Lx6zH"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
+        "name": "T\u00e1 bom",
+        "url": "https://open.spotify.com/album/2xwIxDkdcbGGPA0Nlngj2f"
+      },
+      "artists": [
+        {
+          "name": "Ruas Mc",
+          "url": "https://open.spotify.com/artist/2GPQXYOzl0FJqKbkBL7Se5"
+        },
+        {
+          "name": "Thalin",
+          "url": "https://open.spotify.com/artist/5dTZiJpPZA6dvt0KWhi5Yd"
+        },
+        {
+          "name": "SYMSESH",
+          "url": "https://open.spotify.com/artist/2HSd4mxyhiYrKnMkluyjV4"
+        },
+        {
+          "name": "Tapsounds",
+          "url": "https://open.spotify.com/artist/2IOI9UdynLXCcb4whAiJsO"
+        },
+        {
+          "name": "Damarcus",
+          "url": "https://open.spotify.com/artist/1wv6AJd7XarhSVOIxRhWnc"
+        }
+      ],
+      "duration_ms": 142006,
+      "name": "T\u00e1 bom",
+      "url": "https://open.spotify.com/track/4qH5FS3201ewQxHBlQCeOl"
     },
     {
       "added_at": "2026-11-27 03:01:48",
@@ -1207,30 +1295,26 @@
     {
       "added_at": "2026-11-27 03:01:48",
       "album": {
-        "name": "BAILA IGUAL VINI",
-        "url": "https://open.spotify.com/album/2dq5BaKXGJDum1p169N8vM"
+        "name": "TODAS AS VEZES",
+        "url": "https://open.spotify.com/album/1eZ8D2Mvu6w4yn0Pf8KqZo"
       },
       "artists": [
         {
-          "name": "Arthurzim",
-          "url": "https://open.spotify.com/artist/60chcKrdgEA7TZbi4fWVri"
+          "name": "TOKIODK",
+          "url": "https://open.spotify.com/artist/3l3kTDXnvYNA4u1kLLvLn2"
         },
         {
-          "name": "3X",
-          "url": "https://open.spotify.com/artist/46VTErrP5GnZwq602AEVLp"
+          "name": "MC Hariel",
+          "url": "https://open.spotify.com/artist/0pcoadNMmvrUyab1RxWBoV"
         },
         {
-          "name": "OLIE",
-          "url": "https://open.spotify.com/artist/3lhjMeQAJL0YU6Hc4MGPTl"
-        },
-        {
-          "name": "JHXW",
-          "url": "https://open.spotify.com/artist/6DsMACWhJ5AgWLkZA2f5BV"
+          "name": "Ecologyk",
+          "url": "https://open.spotify.com/artist/1mohmQWtxDNZcBGkfxG4eW"
         }
       ],
-      "duration_ms": 160718,
-      "name": "BAILA IGUAL VINI",
-      "url": "https://open.spotify.com/track/4GNQdhAwDz6Qv1Wa8Lx6zH"
+      "duration_ms": 170476,
+      "name": "TODAS AS VEZES",
+      "url": "https://open.spotify.com/track/5zIZ8Z1ENlQZFPxTvq7gQy"
     },
     {
       "added_at": "2026-11-27 03:01:48",
@@ -1263,30 +1347,6 @@
       "duration_ms": 221802,
       "name": "Tun Tun Tropa do 01",
       "url": "https://open.spotify.com/track/5UTGKrvyfS3Lzp6OcwjEDH"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
-        "name": "TODAS AS VEZES",
-        "url": "https://open.spotify.com/album/1eZ8D2Mvu6w4yn0Pf8KqZo"
-      },
-      "artists": [
-        {
-          "name": "TOKIODK",
-          "url": "https://open.spotify.com/artist/3l3kTDXnvYNA4u1kLLvLn2"
-        },
-        {
-          "name": "MC Hariel",
-          "url": "https://open.spotify.com/artist/0pcoadNMmvrUyab1RxWBoV"
-        },
-        {
-          "name": "Ecologyk",
-          "url": "https://open.spotify.com/artist/1mohmQWtxDNZcBGkfxG4eW"
-        }
-      ],
-      "duration_ms": 170476,
-      "name": "TODAS AS VEZES",
-      "url": "https://open.spotify.com/track/5zIZ8Z1ENlQZFPxTvq7gQy"
     },
     {
       "added_at": "2026-11-27 03:01:48",
@@ -1335,34 +1395,6 @@
     {
       "added_at": "2026-11-27 03:01:48",
       "album": {
-        "name": "Frequ\u00eancia Noturna",
-        "url": "https://open.spotify.com/album/1IwdedKR6KUaR2cpIAxoa8"
-      },
-      "artists": [
-        {
-          "name": "Mene",
-          "url": "https://open.spotify.com/artist/2l9yzruZbtkvgzkfnwWKaW"
-        },
-        {
-          "name": "Luccas Carlos",
-          "url": "https://open.spotify.com/artist/5WFFFHVqeVk5tLuYh2KjQy"
-        },
-        {
-          "name": "Yuri Redicopa",
-          "url": "https://open.spotify.com/artist/0pVJXCGsBydS7rq0R4w4hm"
-        },
-        {
-          "name": "Prod Gloto",
-          "url": "https://open.spotify.com/artist/2yL1Xd2kQUfjIROOF73YRP"
-        }
-      ],
-      "duration_ms": 221538,
-      "name": "FREQU\u00caNCIA",
-      "url": "https://open.spotify.com/track/3yEMsxcXJrKGJMcYxvKQUE"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
         "name": "Amor \u00c9 F*da 2",
         "url": "https://open.spotify.com/album/7bTDF7amcSP4ldR0ByQad0"
       },
@@ -1407,38 +1439,6 @@
       "duration_ms": 153386,
       "name": "Meiota",
       "url": "https://open.spotify.com/track/5hSYSWD2s2MNjCHJsLgCyf"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
-        "name": "T\u00e1 bom",
-        "url": "https://open.spotify.com/album/2xwIxDkdcbGGPA0Nlngj2f"
-      },
-      "artists": [
-        {
-          "name": "Ruas Mc",
-          "url": "https://open.spotify.com/artist/2GPQXYOzl0FJqKbkBL7Se5"
-        },
-        {
-          "name": "Thalin",
-          "url": "https://open.spotify.com/artist/5dTZiJpPZA6dvt0KWhi5Yd"
-        },
-        {
-          "name": "SYMSESH",
-          "url": "https://open.spotify.com/artist/2HSd4mxyhiYrKnMkluyjV4"
-        },
-        {
-          "name": "Tapsounds",
-          "url": "https://open.spotify.com/artist/2IOI9UdynLXCcb4whAiJsO"
-        },
-        {
-          "name": "Damarcus",
-          "url": "https://open.spotify.com/artist/1wv6AJd7XarhSVOIxRhWnc"
-        }
-      ],
-      "duration_ms": 142006,
-      "name": "T\u00e1 bom",
-      "url": "https://open.spotify.com/track/4qH5FS3201ewQxHBlQCeOl"
     },
     {
       "added_at": "2026-11-27 03:01:48",

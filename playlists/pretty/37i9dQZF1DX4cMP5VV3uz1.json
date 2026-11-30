@@ -1,6 +1,6 @@
 {
   "description": "Filthy bass bangers to soundtrack your sesh",
-  "num_followers": 167597,
+  "num_followers": 167600,
   "original_name": "Proper Naughty ",
   "owner": {
     "name": "Spotify",
@@ -407,6 +407,22 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
+        "name": "U & I",
+        "url": "https://open.spotify.com/album/7nyQq9UwNu6U3PXihBCI5t"
+      },
+      "artists": [
+        {
+          "name": "Culture Shock",
+          "url": "https://open.spotify.com/artist/6lp2VnIRXXpC9Wz7hSX6RE"
+        }
+      ],
+      "duration_ms": 176551,
+      "name": "U & I",
+      "url": "https://open.spotify.com/track/1AZi5pbLqIP0uHt1iiVLMH"
+    },
+    {
+      "added_at": "2026-11-06 00:00:52",
+      "album": {
         "name": "Lose It All",
         "url": "https://open.spotify.com/album/5i8IP4wrPsUYEI3bQISNMe"
       },
@@ -423,22 +439,6 @@
       "duration_ms": 204137,
       "name": "Lose It All",
       "url": "https://open.spotify.com/track/0Zq2IfabhVry15laf5Irtk"
-    },
-    {
-      "added_at": "2026-11-06 00:00:52",
-      "album": {
-        "name": "U & I",
-        "url": "https://open.spotify.com/album/7nyQq9UwNu6U3PXihBCI5t"
-      },
-      "artists": [
-        {
-          "name": "Culture Shock",
-          "url": "https://open.spotify.com/artist/6lp2VnIRXXpC9Wz7hSX6RE"
-        }
-      ],
-      "duration_ms": 176551,
-      "name": "U & I",
-      "url": "https://open.spotify.com/track/1AZi5pbLqIP0uHt1iiVLMH"
     },
     {
       "added_at": "2026-11-06 00:00:52",
@@ -507,18 +507,22 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
-        "name": "Wide Awake",
-        "url": "https://open.spotify.com/album/46av7arnZnq7G5JiBWmME4"
+        "name": "Flex It",
+        "url": "https://open.spotify.com/album/4WjCHpeBmDFJOYl3dVP81O"
       },
       "artists": [
         {
-          "name": "Kanine",
-          "url": "https://open.spotify.com/artist/1KiNUGL3r0GgyLwqYCY1yV"
+          "name": "MPH",
+          "url": "https://open.spotify.com/artist/62SCu33InHVq97VaWw3eof"
+        },
+        {
+          "name": "y3kfae",
+          "url": "https://open.spotify.com/artist/1JJj74IKp1MHqtxuVz3ZXP"
         }
       ],
-      "duration_ms": 226206,
-      "name": "Wide Awake",
-      "url": "https://open.spotify.com/track/00Kh829MiosKSvGHFQEbt8"
+      "duration_ms": 176000,
+      "name": "Flex It",
+      "url": "https://open.spotify.com/track/3xuUg8w6c9mXkaCrkhx9Vm"
     },
     {
       "added_at": "2026-11-06 00:00:52",
@@ -543,22 +547,18 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
-        "name": "Flex It",
-        "url": "https://open.spotify.com/album/4WjCHpeBmDFJOYl3dVP81O"
+        "name": "Wide Awake",
+        "url": "https://open.spotify.com/album/46av7arnZnq7G5JiBWmME4"
       },
       "artists": [
         {
-          "name": "MPH",
-          "url": "https://open.spotify.com/artist/62SCu33InHVq97VaWw3eof"
-        },
-        {
-          "name": "y3kfae",
-          "url": "https://open.spotify.com/artist/1JJj74IKp1MHqtxuVz3ZXP"
+          "name": "Kanine",
+          "url": "https://open.spotify.com/artist/1KiNUGL3r0GgyLwqYCY1yV"
         }
       ],
-      "duration_ms": 176000,
-      "name": "Flex It",
-      "url": "https://open.spotify.com/track/3xuUg8w6c9mXkaCrkhx9Vm"
+      "duration_ms": 226206,
+      "name": "Wide Awake",
+      "url": "https://open.spotify.com/track/00Kh829MiosKSvGHFQEbt8"
     },
     {
       "added_at": "2026-11-06 00:00:52",
@@ -659,26 +659,6 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
-        "name": "Through The Pain (feat. Pozer)",
-        "url": "https://open.spotify.com/album/10jaP6iO7YACKWJrrChMm2"
-      },
-      "artists": [
-        {
-          "name": "Chase & Status",
-          "url": "https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq"
-        },
-        {
-          "name": "Pozer",
-          "url": "https://open.spotify.com/artist/438fi8qqvXNEPoUrYLIO7J"
-        }
-      ],
-      "duration_ms": 180520,
-      "name": "Through The Pain (feat. Pozer)",
-      "url": "https://open.spotify.com/track/0AFTmRJtR1AorwJ6XlOn8I"
-    },
-    {
-      "added_at": "2026-11-06 00:00:52",
-      "album": {
         "name": "Tek Mi Number",
         "url": "https://open.spotify.com/album/2LfsSWYdFWA7bbd0Vz3ygO"
       },
@@ -699,6 +679,26 @@
       "duration_ms": 175280,
       "name": "Tek Mi Number",
       "url": "https://open.spotify.com/track/5eERrvow0IckXaOaaB5vgr"
+    },
+    {
+      "added_at": "2026-11-06 00:00:52",
+      "album": {
+        "name": "Through The Pain (feat. Pozer)",
+        "url": "https://open.spotify.com/album/10jaP6iO7YACKWJrrChMm2"
+      },
+      "artists": [
+        {
+          "name": "Chase & Status",
+          "url": "https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq"
+        },
+        {
+          "name": "Pozer",
+          "url": "https://open.spotify.com/artist/438fi8qqvXNEPoUrYLIO7J"
+        }
+      ],
+      "duration_ms": 180520,
+      "name": "Through The Pain (feat. Pozer)",
+      "url": "https://open.spotify.com/track/0AFTmRJtR1AorwJ6XlOn8I"
     },
     {
       "added_at": "2026-11-06 00:00:52",
@@ -1283,22 +1283,6 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
-        "name": "King of the Dancefloor",
-        "url": "https://open.spotify.com/album/0n1SKP7iUYc8oNjRPVlqQm"
-      },
-      "artists": [
-        {
-          "name": "MUZZ",
-          "url": "https://open.spotify.com/artist/4UNnRb4LN2hGtbtMfPzMhg"
-        }
-      ],
-      "duration_ms": 227657,
-      "name": "King of the Dancefloor",
-      "url": "https://open.spotify.com/track/7EQXA9lc7yRI3ZUQbPBYgT"
-    },
-    {
-      "added_at": "2026-11-06 00:00:52",
-      "album": {
         "name": "Let Me Go",
         "url": "https://open.spotify.com/album/4peMbNHbIi9hHAyzmnHvIj"
       },
@@ -1315,6 +1299,22 @@
       "duration_ms": 182500,
       "name": "Let Me Go",
       "url": "https://open.spotify.com/track/74Toln3Kr9EOFZ653bJxms"
+    },
+    {
+      "added_at": "2026-11-06 00:00:52",
+      "album": {
+        "name": "King of the Dancefloor",
+        "url": "https://open.spotify.com/album/0n1SKP7iUYc8oNjRPVlqQm"
+      },
+      "artists": [
+        {
+          "name": "MUZZ",
+          "url": "https://open.spotify.com/artist/4UNnRb4LN2hGtbtMfPzMhg"
+        }
+      ],
+      "duration_ms": 227657,
+      "name": "King of the Dancefloor",
+      "url": "https://open.spotify.com/track/7EQXA9lc7yRI3ZUQbPBYgT"
     },
     {
       "added_at": "2026-11-06 00:00:52",
@@ -1343,26 +1343,6 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
-        "name": "Who Do You Run To",
-        "url": "https://open.spotify.com/album/1CZTy3CowxpmOmMBqkDw4m"
-      },
-      "artists": [
-        {
-          "name": "Lee Mvtthews",
-          "url": "https://open.spotify.com/artist/2rf0ufpy1NIUGmEHqq27GC"
-        },
-        {
-          "name": "Cammie Robinson",
-          "url": "https://open.spotify.com/artist/4CzzY9kG8C2BLOuTuy3oLe"
-        }
-      ],
-      "duration_ms": 193103,
-      "name": "Who Do You Run To",
-      "url": "https://open.spotify.com/track/336qwnx84ZYM0hnxvSLb6K"
-    },
-    {
-      "added_at": "2026-11-06 00:00:52",
-      "album": {
         "name": "Sharp",
         "url": "https://open.spotify.com/album/6SYmJ4TpUfFUfDxAEwa4Q9"
       },
@@ -1379,6 +1359,26 @@
       "duration_ms": 280712,
       "name": "Sharp",
       "url": "https://open.spotify.com/track/6NUMcfP2CVfKLiKVo24d5p"
+    },
+    {
+      "added_at": "2026-11-06 00:00:52",
+      "album": {
+        "name": "Who Do You Run To",
+        "url": "https://open.spotify.com/album/1CZTy3CowxpmOmMBqkDw4m"
+      },
+      "artists": [
+        {
+          "name": "Lee Mvtthews",
+          "url": "https://open.spotify.com/artist/2rf0ufpy1NIUGmEHqq27GC"
+        },
+        {
+          "name": "Cammie Robinson",
+          "url": "https://open.spotify.com/artist/4CzzY9kG8C2BLOuTuy3oLe"
+        }
+      ],
+      "duration_ms": 193103,
+      "name": "Who Do You Run To",
+      "url": "https://open.spotify.com/track/336qwnx84ZYM0hnxvSLb6K"
     },
     {
       "added_at": "2026-11-06 00:00:52",
@@ -1475,18 +1475,22 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
-        "name": "Music Is The Answer",
-        "url": "https://open.spotify.com/album/2PVsdW9nZaPNzxswN4ESJO"
+        "name": "Nakal (ft. Eka)",
+        "url": "https://open.spotify.com/album/0go7h69yCkDkdQ2YMDIuQV"
       },
       "artists": [
         {
-          "name": "Voltage",
-          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
+          "name": "Halogenix",
+          "url": "https://open.spotify.com/artist/24eQxPRLv3UMwEIo6mawVW"
+        },
+        {
+          "name": "JD. REID",
+          "url": "https://open.spotify.com/artist/7qKjoXJornKJBClL7kucsZ"
         }
       ],
-      "duration_ms": 246825,
-      "name": "Music Is The Answer",
-      "url": "https://open.spotify.com/track/0EuxlShp4pAKc4mORZ55MK"
+      "duration_ms": 183506,
+      "name": "Nakal (ft. Eka)",
+      "url": "https://open.spotify.com/track/5dyOP4LozmybQl2hgGQMdx"
     },
     {
       "added_at": "2026-11-06 00:00:52",
@@ -1515,22 +1519,18 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
-        "name": "Nakal (ft. Eka)",
-        "url": "https://open.spotify.com/album/0go7h69yCkDkdQ2YMDIuQV"
+        "name": "Music Is The Answer",
+        "url": "https://open.spotify.com/album/2PVsdW9nZaPNzxswN4ESJO"
       },
       "artists": [
         {
-          "name": "Halogenix",
-          "url": "https://open.spotify.com/artist/24eQxPRLv3UMwEIo6mawVW"
-        },
-        {
-          "name": "JD. REID",
-          "url": "https://open.spotify.com/artist/7qKjoXJornKJBClL7kucsZ"
+          "name": "Voltage",
+          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
         }
       ],
-      "duration_ms": 183506,
-      "name": "Nakal (ft. Eka)",
-      "url": "https://open.spotify.com/track/5dyOP4LozmybQl2hgGQMdx"
+      "duration_ms": 246825,
+      "name": "Music Is The Answer",
+      "url": "https://open.spotify.com/track/0EuxlShp4pAKc4mORZ55MK"
     },
     {
       "added_at": "2026-11-06 00:00:52",
@@ -1599,22 +1599,18 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
-        "name": "Check 2",
-        "url": "https://open.spotify.com/album/4OC9mwcMzU06jQNYoqYJpc"
+        "name": "Haikyo",
+        "url": "https://open.spotify.com/album/5OyANYoISRsIV9AV7NfokZ"
       },
       "artists": [
         {
-          "name": "Lens",
-          "url": "https://open.spotify.com/artist/6XKxTAwaVZS4dhFj8IxFFz"
-        },
-        {
-          "name": "Paul Stephan",
-          "url": "https://open.spotify.com/artist/4mJjROPMjSeN3bcyUR2sXF"
+          "name": "Nectax",
+          "url": "https://open.spotify.com/artist/1UV1OG68pz1eNhIS2J0UOf"
         }
       ],
-      "duration_ms": 157288,
-      "name": "Check 2",
-      "url": "https://open.spotify.com/track/0sodHuvSUwDegzgyM9xy1c"
+      "duration_ms": 243000,
+      "name": "Haikyo",
+      "url": "https://open.spotify.com/track/6qSFTOezPOJPIAxupNqNqr"
     },
     {
       "added_at": "2026-11-06 00:00:52",
@@ -1639,18 +1635,22 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
-        "name": "Haikyo",
-        "url": "https://open.spotify.com/album/5OyANYoISRsIV9AV7NfokZ"
+        "name": "Check 2",
+        "url": "https://open.spotify.com/album/4OC9mwcMzU06jQNYoqYJpc"
       },
       "artists": [
         {
-          "name": "Nectax",
-          "url": "https://open.spotify.com/artist/1UV1OG68pz1eNhIS2J0UOf"
+          "name": "Lens",
+          "url": "https://open.spotify.com/artist/6XKxTAwaVZS4dhFj8IxFFz"
+        },
+        {
+          "name": "Paul Stephan",
+          "url": "https://open.spotify.com/artist/4mJjROPMjSeN3bcyUR2sXF"
         }
       ],
-      "duration_ms": 243000,
-      "name": "Haikyo",
-      "url": "https://open.spotify.com/track/6qSFTOezPOJPIAxupNqNqr"
+      "duration_ms": 157288,
+      "name": "Check 2",
+      "url": "https://open.spotify.com/track/0sodHuvSUwDegzgyM9xy1c"
     },
     {
       "added_at": "2026-11-06 00:00:52",
@@ -1819,22 +1819,6 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
-        "name": "Tha Beat",
-        "url": "https://open.spotify.com/album/2GAdVytpUlKBEP2wn3BfsC"
-      },
-      "artists": [
-        {
-          "name": "Gentlemens Club",
-          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
-        }
-      ],
-      "duration_ms": 198260,
-      "name": "Tha Beat",
-      "url": "https://open.spotify.com/track/7s4E0ngx0GKhgq938N0HEH"
-    },
-    {
-      "added_at": "2026-11-06 00:00:52",
-      "album": {
         "name": "South of the Thames",
         "url": "https://open.spotify.com/album/5jyqJlZAF9wnKkneyoizKc"
       },
@@ -1851,6 +1835,22 @@
       "duration_ms": 172082,
       "name": "South of the Thames",
       "url": "https://open.spotify.com/track/23AlkF4Vp1EMadT6JvBWU1"
+    },
+    {
+      "added_at": "2026-11-06 00:00:52",
+      "album": {
+        "name": "Tha Beat",
+        "url": "https://open.spotify.com/album/2GAdVytpUlKBEP2wn3BfsC"
+      },
+      "artists": [
+        {
+          "name": "Gentlemens Club",
+          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
+        }
+      ],
+      "duration_ms": 198260,
+      "name": "Tha Beat",
+      "url": "https://open.spotify.com/track/7s4E0ngx0GKhgq938N0HEH"
     },
     {
       "added_at": "2026-11-06 00:00:52",
@@ -1975,26 +1975,6 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
-        "name": "Outta Control",
-        "url": "https://open.spotify.com/album/60aXe6yVgonzkTm2c1xtp7"
-      },
-      "artists": [
-        {
-          "name": "Eskei83",
-          "url": "https://open.spotify.com/artist/2mwfx4gHhYVlrKjhEM5Q3R"
-        },
-        {
-          "name": "Gourski",
-          "url": "https://open.spotify.com/artist/3EM7Lbvh6bxGQoHPm3zySB"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "Outta Control",
-      "url": "https://open.spotify.com/track/3VtyRWncTIs26CsqCYicCg"
-    },
-    {
-      "added_at": "2026-11-06 00:00:52",
-      "album": {
         "name": "JD",
         "url": "https://open.spotify.com/album/5oPOkuY3oMRCsxWnFZjlk8"
       },
@@ -2039,6 +2019,26 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
+        "name": "Outta Control",
+        "url": "https://open.spotify.com/album/60aXe6yVgonzkTm2c1xtp7"
+      },
+      "artists": [
+        {
+          "name": "Eskei83",
+          "url": "https://open.spotify.com/artist/2mwfx4gHhYVlrKjhEM5Q3R"
+        },
+        {
+          "name": "Gourski",
+          "url": "https://open.spotify.com/artist/3EM7Lbvh6bxGQoHPm3zySB"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "Outta Control",
+      "url": "https://open.spotify.com/track/3VtyRWncTIs26CsqCYicCg"
+    },
+    {
+      "added_at": "2026-11-06 00:00:52",
+      "album": {
         "name": "Be Alright",
         "url": "https://open.spotify.com/album/4un4FAjfIhnCW1Xy83Qx9Y"
       },
@@ -2055,26 +2055,30 @@
     {
       "added_at": "2026-11-06 00:00:52",
       "album": {
-        "name": "Monster",
-        "url": "https://open.spotify.com/album/4BRNTcgZo6tys2xcN8r66H"
+        "name": "Next Day Cleaning",
+        "url": "https://open.spotify.com/album/1G2i1b1GgPMsoWXfMQDT9g"
       },
       "artists": [
         {
-          "name": "Lens",
-          "url": "https://open.spotify.com/artist/6XKxTAwaVZS4dhFj8IxFFz"
+          "name": "Sammy Virji",
+          "url": "https://open.spotify.com/artist/1GuqTQbuixFHD6eBkFwVcb"
         },
         {
-          "name": "Shapes",
-          "url": "https://open.spotify.com/artist/1bZ8OZoO6E3KRtXQrYVNaw"
+          "name": "Champion",
+          "url": "https://open.spotify.com/artist/3cHya45cxGzLYIPg2LRCCR"
         },
         {
-          "name": "Takura",
-          "url": "https://open.spotify.com/artist/4n81jTX3LJ7zxNr6Ss8PkQ"
+          "name": "IRAH",
+          "url": "https://open.spotify.com/artist/17fY0VRyqRgmqI3dHlE1UU"
+        },
+        {
+          "name": "BAKEY",
+          "url": "https://open.spotify.com/artist/49du30vgnQZT13tyjnrspT"
         }
       ],
-      "duration_ms": 179000,
-      "name": "Monster",
-      "url": "https://open.spotify.com/track/7yzWoFEY4JxXt9lbucfTCt"
+      "duration_ms": 194485,
+      "name": "Dis Badman - BAKEY Remix",
+      "url": "https://open.spotify.com/track/7dFdyPT5T9ynBe9raSMn2u"
     }
   ],
   "unique_name": "Proper Naughty ",

@@ -1,12 +1,12 @@
 {
   "description": "This is Duran Duran. The essential tracks, all in one playlist.",
-  "num_followers": 205072,
+  "num_followers": 205220,
   "original_name": "This Is Duran Duran",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awjIAAAAAAA75t21jwh+vkCX70dfwWmV",
+  "snapshot_id": "awoZgAAAAACJXGMOCiu9QaJp9rh9vtTv",
   "tracks": [
     {
       "added_at": null,
@@ -443,22 +443,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Astronaut",
-        "url": "https://open.spotify.com/album/5O47KmqEB2QQHBpoNUstCD"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        }
-      ],
-      "duration_ms": 244413,
-      "name": "What Happens Tomorrow",
-      "url": "https://open.spotify.com/track/3qsVI5WHJNRvdS7XBXUEQj"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Duran Duran (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB"
       },
@@ -471,6 +455,22 @@
       "duration_ms": 242506,
       "name": "Anyone Out There - 2010 Remaster",
       "url": "https://open.spotify.com/track/51WQtx6CKwDZOHvUnU7R17"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Astronaut",
+        "url": "https://open.spotify.com/album/5O47KmqEB2QQHBpoNUstCD"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 244413,
+      "name": "What Happens Tomorrow",
+      "url": "https://open.spotify.com/track/3qsVI5WHJNRvdS7XBXUEQj"
     },
     {
       "added_at": null,
@@ -619,22 +619,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Duran Duran",
-        "url": "https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        }
-      ],
-      "duration_ms": 295960,
-      "name": "Too Much Information",
-      "url": "https://open.spotify.com/track/3DMO3orHyVwheG0Adbg8Ox"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Notorious (Deluxe Edition)",
         "url": "https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC"
       },
@@ -651,6 +635,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Duran Duran",
+        "url": "https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 295960,
+      "name": "Too Much Information",
+      "url": "https://open.spotify.com/track/3DMO3orHyVwheG0Adbg8Ox"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Big Thing (Deluxe Edition)",
         "url": "https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM"
       },
@@ -663,26 +663,6 @@
       "duration_ms": 232853,
       "name": "I Don't Want Your Love - Shep Pettibone Mix; 2010 Remaster",
       "url": "https://open.spotify.com/track/14EAufx3zDJvNi4jyrLlCQ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "FUTURE PAST",
-        "url": "https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        },
-        {
-          "name": "Tove Lo",
-          "url": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK"
-        }
-      ],
-      "duration_ms": 307280,
-      "name": "GIVE IT ALL UP (feat. Tove Lo)",
-      "url": "https://open.spotify.com/track/413QqGPLAKATGfeFCpk1h5"
     },
     {
       "added_at": null,
@@ -707,6 +687,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "FUTURE PAST",
+        "url": "https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        },
+        {
+          "name": "Tove Lo",
+          "url": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK"
+        }
+      ],
+      "duration_ms": 307280,
+      "name": "GIVE IT ALL UP (feat. Tove Lo)",
+      "url": "https://open.spotify.com/track/413QqGPLAKATGfeFCpk1h5"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Liberty",
         "url": "https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7"
       },
@@ -719,6 +719,22 @@
       "duration_ms": 262266,
       "name": "Violence of Summer (Love's Taking Over)",
       "url": "https://open.spotify.com/track/7dH1uyeLjl0OHWjaJ1GC5k"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Paper Gods",
+        "url": "https://open.spotify.com/album/2Pvbc55bvFduWqHUUWR0oP"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 295906,
+      "name": "What Are the Chances?",
+      "url": "https://open.spotify.com/track/5DhND1K80SygVUxb8Pu4Jy"
     },
     {
       "added_at": null,
@@ -763,22 +779,6 @@
       "duration_ms": 245292,
       "name": "ALL OF YOU",
       "url": "https://open.spotify.com/track/6S4HtlwwMGeBHpMJf7EqXL"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Paper Gods",
-        "url": "https://open.spotify.com/album/2Pvbc55bvFduWqHUUWR0oP"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        }
-      ],
-      "duration_ms": 295906,
-      "name": "What Are the Chances?",
-      "url": "https://open.spotify.com/track/5DhND1K80SygVUxb8Pu4Jy"
     },
     {
       "added_at": null,

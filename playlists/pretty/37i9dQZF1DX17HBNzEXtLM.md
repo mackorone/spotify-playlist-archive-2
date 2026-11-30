@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX17HBNzEXtLM.md) - [plain]
 
 > A collection of music that inspired DIGGER, curated by Alejandro G\. Iñárritu\. Featuring songs from the film plus the original score.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,565 likes - 54 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,571 likes - 54 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX17HBNzEXtLM.md) - [plain]
 | 10 | [I Don't Want To Set The World On Fire](https://open.spotify.com/track/777zXDJpBufzttU4AJ2dGO) | [The Ink Spots](https://open.spotify.com/artist/5bOsFzuJ6QZMr86ezC4oXY) | [The Anthology](https://open.spotify.com/album/5kP2AlLe5EsHEx6y3HpJjN) | 3:01 |
 | 11 | [The Colony of Slippermen \(The Arrival / A Visit to the Doktor / Raven\) \- 2007 Stereo Mix](https://open.spotify.com/track/2NQzPzffp95p0Fov7DsKCT) | [Genesis](https://open.spotify.com/artist/3CkvROUTQ6nRi9yQOcsB50) | [The Lamb Lies Down on Broadway \(2007 Stereo Mix\)](https://open.spotify.com/album/49BxISwAbZZfmlhqD6Vh88) | 8:11 |
 | 12 | [Get Innocuous!](https://open.spotify.com/track/0Ct2XTT4UBt9Y196i0Ido2) | [LCD Soundsystem](https://open.spotify.com/artist/066X20Nz7iquqkkCW6Jxy6) | [Sound of Silver](https://open.spotify.com/album/1R8kkopLT4IAxzMMkjic6X) | 7:11 |
-| 13 | [Look What They've Done To My Song, Ma](https://open.spotify.com/track/4SD1AmG7x1ks4XYgH0cNRj) | [Melanie](https://open.spotify.com/artist/6sOP8RUFR0q0nBOBOXGdBK) | [Beautiful People: The Greatest Hits of Melanie](https://open.spotify.com/album/0d0QHnq1JlNiBTQhC1eKRS) | 4:02 |
+| 13 | [Look What They've Done To My Song, Ma](https://open.spotify.com/track/4SD1AmG7x1ks4XYgH0cNRj) | [Melanie](https://open.spotify.com/artist/2MzOGzjq2RlKp6sFPW46UI) | [Beautiful People: The Greatest Hits of Melanie](https://open.spotify.com/album/0d0QHnq1JlNiBTQhC1eKRS) | 4:02 |
 | 14 | [Mombasa Love Song](https://open.spotify.com/track/64rZw4isLhiH2zj2Rx20T0) | [Tak Shindo](https://open.spotify.com/artist/5UQlFN6A5bUNcuGnG4d9aR) | [Oriental Jazz Impressions](https://open.spotify.com/album/16EX7x5JFFB9tDGha8siTT) | 2:40 |
 | 15 | [Daphnis et Chloé, M\. 57, Pt\. 1: VI\. Nocturne\. Danse lente et mystérieuse des Nymphes](https://open.spotify.com/track/6ftHMov75R2m8he7MedSGa) | [Maurice Ravel](https://open.spotify.com/artist/17hR0sYHpx7VYTMRfFUOmY), [Berliner Philharmoniker](https://open.spotify.com/artist/6uRJnvQ3f8whVnmeoecv5Z), [Pierre Boulez](https://open.spotify.com/artist/2prZJWfQMnIgwUKxKcBxH7) | [Ravel: Daphnis et Chloë](https://open.spotify.com/album/0XZnh9WGpXa3sCMABv7xas) | 4:33 |
 | 16 | [The New East St\. Louis Toodle\-O](https://open.spotify.com/track/7G5aFbUwLSaZ4ondxlZMSL) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [Ellington, Duke: Echoes Of Harlem \(1936\-1938\)](https://open.spotify.com/album/51Ai6Mc7YGNUwqc4bEYdbK) | 3:02 |
