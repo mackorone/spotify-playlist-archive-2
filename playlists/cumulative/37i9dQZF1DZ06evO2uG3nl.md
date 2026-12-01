@@ -2,7 +2,7 @@
 
 ### [This Is Addison Rae](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2uG3nl)
 
-> This is Addison Rae\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 15 songs - 41 min 52 sec
 

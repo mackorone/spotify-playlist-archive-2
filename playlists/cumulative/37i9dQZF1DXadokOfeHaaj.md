@@ -4,7 +4,7 @@
 
 > The best new electronic indie music\. Cover: FKJ
 
-567 songs - 1 day 11 hr 32 min
+568 songs - 1 day 11 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -72,7 +72,8 @@
 | [Big Time Nothing](https://open.spotify.com/track/6xlagfcOInH0YuFDTtRvt1) | [St\. Vincent](https://open.spotify.com/artist/7bcbShaqKdcyjnmv4Ix8j6) | [Big Time Nothing](https://open.spotify.com/album/5Cn1ahgwgul033qDq87n1X) | 2:58 | 2024-05-24 | 2025-02-19 |
 | [Birds Fly In](https://open.spotify.com/track/7zd6tFDXAMgKngvTmI7gs2) | [Oscar Farrell](https://open.spotify.com/artist/1bbz0UKJHqHXnZEqZi5uMX) | [Birds Fly In](https://open.spotify.com/album/0oh9LWYtmn6aaTczUdjDKG) | 4:58 | 2026-05-15 | 2026-05-30 |
 | [Bittersweet](https://open.spotify.com/track/70u4z4wltq4ANdu7EszBXX) | [LP Giobbi](https://open.spotify.com/artist/3oKnyRhYWzNsTiss5n4Z1J), [Portugal\. The Man](https://open.spotify.com/artist/4kI8Ie27vjvonwaB2ePh8T) | [Bittersweet](https://open.spotify.com/album/7u6zwETx0Uc0EI5zXMXoQv) | 4:58 | 2024-07-03 | 2025-02-28 |
-| [Blue Shadows \(feat\. Karen O\)](https://open.spotify.com/track/5bN5To0VLbNBKQDzJ1Lk6c) | [The Avalanches](https://open.spotify.com/artist/3C8RpaI3Go0yFF9whvKoED), [Karen O](https://open.spotify.com/artist/6emHCSoB4tJxTVXakbrpPz) | [Blue Shadows \(feat\. Karen O\)](https://open.spotify.com/album/3bTntUIL9J3VLtgALQkzh7) | 2:40 | 2026-07-23 |  |
+| [Blue Shadows \(feat\. Karen O\)](https://open.spotify.com/track/5bN5To0VLbNBKQDzJ1Lk6c) | [The Avalanches](https://open.spotify.com/artist/3C8RpaI3Go0yFF9whvKoED), [Karen O](https://open.spotify.com/artist/6emHCSoB4tJxTVXakbrpPz) | [Blue Shadows \(feat\. Karen O\)](https://open.spotify.com/album/3bTntUIL9J3VLtgALQkzh7) | 2:40 | 2026-07-23 | 2026-12-01 |
+| [Blues](https://open.spotify.com/track/2k9EWfbnMIIpmryVcrgzJ4) | [Wallace](https://open.spotify.com/artist/2VosWday4AoFOXDJgYoDjm) | [Blues](https://open.spotify.com/album/76Uuu3Di9U1nG86ZaIaUYL) | 5:03 | 2026-11-04 |  |
 | [Bond Girl](https://open.spotify.com/track/0t4r8UtTpyhTHflgKoyRsZ) | [John Glacier](https://open.spotify.com/artist/0FNfiTQCR5o3ounOlWzm1d) | [Bond Girl](https://open.spotify.com/album/1gVfQOK0JCDALKvueOfMBn) | 2:31 | 2026-07-23 | 2026-10-24 |
 | [Boxing feat\. King Krule \- DJ Python Remix](https://open.spotify.com/track/6czf3lyVvUFkYYsFbJbafS) | [Mount Kimbie](https://open.spotify.com/artist/3NUtpWpGDoffm3RCGhSHtl), [King Krule](https://open.spotify.com/artist/4wyNyxs74Ux8UIDopNjIai), [DJ Python](https://open.spotify.com/artist/1LoZxxInSyuVFKSMAB4BPl) | [Boxing feat\. King Krule \(DJ Python Remix\)](https://open.spotify.com/album/4c3ieE9hkCpGLuUL59MrE1) | 7:38 | 2025-03-07 | 2025-05-09 |
 | [Boys In Blue](https://open.spotify.com/track/0R3sddzRt8fbbY9GKmv1lw) | [Nia Archives](https://open.spotify.com/artist/7BMR0fwtEvzGtK4rNGdoiQ) | [Boys In Blue](https://open.spotify.com/album/4Gc4rNpM6O60fm6seAbhqH) | 2:33 | 2026-04-30 | 2026-05-08 |

@@ -3908,7 +3908,7 @@
       ],
       "date_added": "2021-12-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 231225,
       "name": "Dusk Moon",
       "url": "https://open.spotify.com/track/4upyiEiuvlffFm1NlnzhiP"
@@ -13692,6 +13692,24 @@
       "duration_ms": 157791,
       "name": "Sun Drop",
       "url": "https://open.spotify.com/track/6rITQQhavaBXV2AwZPqMwa"
+    },
+    {
+      "album": {
+        "name": "Sun Goes Down",
+        "url": "https://open.spotify.com/album/6HkRcXWeGaXxPj157vKuAU"
+      },
+      "artists": [
+        {
+          "name": "uruwashi",
+          "url": "https://open.spotify.com/artist/71tBDDxmRVFTrqs1D5e8gS"
+        }
+      ],
+      "date_added": "2026-11-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225000,
+      "name": "Sun Goes Down",
+      "url": "https://open.spotify.com/track/30bwhbSr3LKkKgvuz5ZYiq"
     },
     {
       "album": {

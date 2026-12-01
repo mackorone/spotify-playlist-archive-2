@@ -5251,6 +5251,24 @@
     },
     {
       "album": {
+        "name": "The Elephant",
+        "url": "https://open.spotify.com/album/1fML3Ns0a3fXw8A4Y7CPiK"
+      },
+      "artists": [
+        {
+          "name": "Ledbyher",
+          "url": "https://open.spotify.com/artist/4UDkTxtdr3HpZrDRu9727s"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "BIG WISH",
+      "url": "https://open.spotify.com/track/5SxXq68lRL2RHMkJ9LN92v"
+    },
+    {
+      "album": {
         "name": "Whorecore",
         "url": "https://open.spotify.com/album/1OEDnlG9MPWboK6lk7lovy"
       },
@@ -14020,6 +14038,24 @@
       "duration_ms": 151362,
       "name": "Father of All...",
       "url": "https://open.spotify.com/track/17C1AVZVh5jhJU4eAcovpl"
+    },
+    {
+      "album": {
+        "name": "6 Dogs",
+        "url": "https://open.spotify.com/album/7MoQNK5aaepVd9ERN1bytY"
+      },
+      "artists": [
+        {
+          "name": "6 Dogs",
+          "url": "https://open.spotify.com/artist/3Ps6le7tj5BdNtdnfNgTU4"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171906,
+      "name": "Faygo Dreams",
+      "url": "https://open.spotify.com/track/2BoeDIEzoS9diuyaqqVaDh"
     },
     {
       "album": {
@@ -43052,6 +43088,28 @@
       "duration_ms": 266106,
       "name": "Two-Headed Boy",
       "url": "https://open.spotify.com/track/27AG99NmWMFLRoyZMMPNW2"
+    },
+    {
+      "album": {
+        "name": "Rolling Stone",
+        "url": "https://open.spotify.com/album/15JnezogBxXXyURiWqNFMA"
+      },
+      "artists": [
+        {
+          "name": "Luci Gang",
+          "url": "https://open.spotify.com/artist/6bdK4VbII2XlfccYCeK47S"
+        },
+        {
+          "name": "HYOI",
+          "url": "https://open.spotify.com/artist/4sbejcT4ZvYQmTVfMGbGYG"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155250,
+      "name": "TYPE SHI",
+      "url": "https://open.spotify.com/track/3pqAHyTDoKF5Q4voRgk75S"
     },
     {
       "album": {

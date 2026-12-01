@@ -2,7 +2,7 @@
 
 ### [This Is SUBSHIFT](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3LZ0T8)
 
-> This is SUBSHIFT\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 81 songs - 4 hr 2 min
 

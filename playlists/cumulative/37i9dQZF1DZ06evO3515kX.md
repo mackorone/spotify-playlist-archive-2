@@ -2,7 +2,7 @@
 
 ### [This Is The Runaways](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3515kX)
 
-> This is The Runaways\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 38 songs - 2 hr 15 min
 

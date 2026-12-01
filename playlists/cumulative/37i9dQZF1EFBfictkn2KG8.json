@@ -221,6 +221,24 @@
     },
     {
       "album": {
+        "name": "Dollars",
+        "url": "https://open.spotify.com/album/7FSPGd9yNJBdDhtDTQpAeZ"
+      },
+      "artists": [
+        {
+          "name": "Liam Bjorn",
+          "url": "https://open.spotify.com/artist/3rI6kuiLYeDecs1M30uA7V"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172265,
+      "name": "Dollars",
+      "url": "https://open.spotify.com/track/7rgF1ynit9J5VZQnvXJRXE"
+    },
+    {
+      "album": {
         "name": "D\u00e9j\u00e0 Vu",
         "url": "https://open.spotify.com/album/49suZMTVKKsLNX34EqQ7mc"
       },

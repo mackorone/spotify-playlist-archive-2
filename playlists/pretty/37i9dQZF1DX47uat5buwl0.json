@@ -1,12 +1,12 @@
 {
   "description": "Banger na banger. Cover: Turfy Gang",
-  "num_followers": 312918,
+  "num_followers": 312904,
   "original_name": "Studenten Hits 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANyX3nPCGNUwdmAQcvTG+FH4RZ6y",
+  "snapshot_id": "AAAAAF6lz9nEJvl+OnTE8UIj06tvy54S",
   "tracks": [
     {
       "added_at": "2026-11-23 11:00:27",
@@ -31,22 +31,18 @@
     {
       "added_at": "2026-11-23 11:00:27",
       "album": {
-        "name": "Tot Sluit",
-        "url": "https://open.spotify.com/album/3ofGWWX6sA0lzGhoIJa0Kg"
+        "name": "DE GIER",
+        "url": "https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw"
       },
       "artists": [
         {
-          "name": "Nachtdienst",
-          "url": "https://open.spotify.com/artist/3064mDVay7KaKF8TyuD8kw"
-        },
-        {
-          "name": "Amelie",
-          "url": "https://open.spotify.com/artist/34R5rx4TvQmpxz3fyRfiKu"
+          "name": "Kevin",
+          "url": "https://open.spotify.com/artist/0IxgA9wO4Op3CSnPlhfwV1"
         }
       ],
-      "duration_ms": 142153,
-      "name": "Tot Sluit",
-      "url": "https://open.spotify.com/track/5F20cnv9WGzTQeFVp4BGGU"
+      "duration_ms": 141074,
+      "name": "Wildeburg",
+      "url": "https://open.spotify.com/track/5XUX0a6gjFDIv0fqOloS8u"
     },
     {
       "added_at": "2026-11-23 11:00:27",
@@ -63,6 +59,26 @@
       "duration_ms": 136901,
       "name": "Ik Leef",
       "url": "https://open.spotify.com/track/3FuvDm88EDsavKk2iNdLE6"
+    },
+    {
+      "added_at": "2026-11-23 11:00:27",
+      "album": {
+        "name": "Tot Sluit",
+        "url": "https://open.spotify.com/album/3ofGWWX6sA0lzGhoIJa0Kg"
+      },
+      "artists": [
+        {
+          "name": "Nachtdienst",
+          "url": "https://open.spotify.com/artist/3064mDVay7KaKF8TyuD8kw"
+        },
+        {
+          "name": "Amelie",
+          "url": "https://open.spotify.com/artist/34R5rx4TvQmpxz3fyRfiKu"
+        }
+      ],
+      "duration_ms": 142153,
+      "name": "Tot Sluit",
+      "url": "https://open.spotify.com/track/5F20cnv9WGzTQeFVp4BGGU"
     },
     {
       "added_at": "2026-11-23 11:00:27",
@@ -119,22 +135,6 @@
       "duration_ms": 279635,
       "name": "I Follow Rivers - The Magician Remix",
       "url": "https://open.spotify.com/track/6UAgnw2w3AVwLg1p7sE7v4"
-    },
-    {
-      "added_at": "2026-11-23 11:00:27",
-      "album": {
-        "name": "DE GIER",
-        "url": "https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw"
-      },
-      "artists": [
-        {
-          "name": "Kevin",
-          "url": "https://open.spotify.com/artist/0IxgA9wO4Op3CSnPlhfwV1"
-        }
-      ],
-      "duration_ms": 141074,
-      "name": "Wildeburg",
-      "url": "https://open.spotify.com/track/5XUX0a6gjFDIv0fqOloS8u"
     },
     {
       "added_at": "2026-11-23 11:00:27",

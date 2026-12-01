@@ -32665,20 +32665,28 @@
     },
     {
       "album": {
-        "name": "So What ?",
+        "name": "So What?",
         "url": "https://open.spotify.com/album/3yvJhSR0xZ77cAR88QmfcH"
       },
       "artists": [
         {
           "name": "Sultaan",
           "url": "https://open.spotify.com/artist/7frYUe4C7A42uZqCzD34Y4"
+        },
+        {
+          "name": "Byg Byrd",
+          "url": "https://open.spotify.com/artist/1QO8PBgZ3Cv1xtKyw9ihjT"
+        },
+        {
+          "name": "Chubbs",
+          "url": "https://open.spotify.com/artist/6Uz31eS6LDYSHztJnJcFqE"
         }
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 158045,
-      "name": "So What ?",
+      "name": "So What?",
       "url": "https://open.spotify.com/track/4qeB1ctb4jOSO2u63Xd2Cx"
     },
     {

@@ -2,7 +2,7 @@
 
 ### [This Is Olivia Dean](https://open.spotify.com/playlist/37i9dQZF1DZ06evNZVQnU4)
 
-> This is Olivia Dean\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 49 songs - 2 hr 42 min
 

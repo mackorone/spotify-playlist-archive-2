@@ -2,7 +2,7 @@
 
 ### [This Is Clara Schumann](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1sW0tJ)
 
-> This is Clara Schumann\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 110 songs - 7 hr 57 min
 

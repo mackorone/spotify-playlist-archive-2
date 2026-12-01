@@ -2,7 +2,7 @@
 
 ### [This Is Aldous Harding](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1WiFig)
 
-> This is Aldous Harding\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 43 songs - 3 hr 0 min
 

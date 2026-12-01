@@ -1,6 +1,6 @@
 {
   "description": "Sophisticated palates only. Curated by: <a href=\"https://open.spotify.com/playlist/5FWhibjoWhSsyfQveXzmRv?si=0a61027ee6a34d36\">HBO's Rap Sh!t</a>",
-  "num_followers": 47347,
+  "num_followers": 47360,
   "original_name": "HBO Rap Sh!t's Taste",
   "owner": {
     "name": "Spotify",
@@ -143,6 +143,22 @@
     {
       "added_at": "2022-10-01 16:00:00",
       "album": {
+        "name": "Melt My Eyez See Your Future",
+        "url": "https://open.spotify.com/album/7KtyUeiJidoZO0ybxBXw0Q"
+      },
+      "artists": [
+        {
+          "name": "Denzel Curry",
+          "url": "https://open.spotify.com/artist/6fxyWrfmjcbj5d12gXeiNV"
+        }
+      ],
+      "duration_ms": 176000,
+      "name": "X-Wing",
+      "url": "https://open.spotify.com/track/41X9qar6SruZOPLIV7sgUw"
+    },
+    {
+      "added_at": "2022-10-01 16:00:00",
+      "album": {
         "name": "Code Red",
         "url": "https://open.spotify.com/album/4faPRidDvKRvHnWdvmvVHv"
       },
@@ -163,22 +179,6 @@
       "duration_ms": 177704,
       "name": "Said Sum (feat. City Girls & DaBaby) - Remix",
       "url": "https://open.spotify.com/track/13VXVxePp4NUiXwtmQ0viz"
-    },
-    {
-      "added_at": "2022-10-01 16:00:00",
-      "album": {
-        "name": "Melt My Eyez See Your Future",
-        "url": "https://open.spotify.com/album/7KtyUeiJidoZO0ybxBXw0Q"
-      },
-      "artists": [
-        {
-          "name": "Denzel Curry",
-          "url": "https://open.spotify.com/artist/6fxyWrfmjcbj5d12gXeiNV"
-        }
-      ],
-      "duration_ms": 176000,
-      "name": "X-Wing",
-      "url": "https://open.spotify.com/track/41X9qar6SruZOPLIV7sgUw"
     },
     {
       "added_at": "2022-10-01 16:00:00",
@@ -387,6 +387,22 @@
     {
       "added_at": "2022-10-01 16:00:00",
       "album": {
+        "name": "Who Don't Like Dollaz",
+        "url": "https://open.spotify.com/album/23uhkVlRY5xibU4tWEYaxQ"
+      },
+      "artists": [
+        {
+          "name": "Zoey Dollaz",
+          "url": "https://open.spotify.com/artist/39Uhf21aJFjMLus1j0YGT8"
+        }
+      ],
+      "duration_ms": 193358,
+      "name": "Blow a Check",
+      "url": "https://open.spotify.com/track/3IKaK0z2lNVzX6gBH2ReDw"
+    },
+    {
+      "added_at": "2022-10-01 16:00:00",
+      "album": {
         "name": "SMD",
         "url": "https://open.spotify.com/album/2v9QOVsyQI2815eaOk4em6"
       },
@@ -407,22 +423,6 @@
       "duration_ms": 182146,
       "name": "LIT BITCH",
       "url": "https://open.spotify.com/track/6rXEeSswc5z1lpRcHcV6zc"
-    },
-    {
-      "added_at": "2022-10-01 16:00:00",
-      "album": {
-        "name": "Who Don't Like Dollaz",
-        "url": "https://open.spotify.com/album/23uhkVlRY5xibU4tWEYaxQ"
-      },
-      "artists": [
-        {
-          "name": "Zoey Dollaz",
-          "url": "https://open.spotify.com/artist/39Uhf21aJFjMLus1j0YGT8"
-        }
-      ],
-      "duration_ms": 193358,
-      "name": "Blow a Check",
-      "url": "https://open.spotify.com/track/3IKaK0z2lNVzX6gBH2ReDw"
     },
     {
       "added_at": "2022-10-01 16:00:00",

@@ -2,7 +2,7 @@
 
 ### [This Is Boards of Canada](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1GMSJj)
 
-> This is Boards of Canada\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 122 songs - 7 hr 24 min
 

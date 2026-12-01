@@ -2,7 +2,7 @@
 
 ### [This Is Los Tucanes De Tijuana](https://open.spotify.com/playlist/37i9dQZF1DZ06evNZWaJws)
 
-> This is Los Tucanes De Tijuana\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 90 songs - 4 hr 42 min
 

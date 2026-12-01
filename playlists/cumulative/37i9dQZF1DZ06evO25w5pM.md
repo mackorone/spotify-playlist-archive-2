@@ -2,7 +2,7 @@
 
 ### [This Is Deuter](https://open.spotify.com/playlist/37i9dQZF1DZ06evO25w5pM)
 
-> This is Deuter\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 86 songs - 10 hr 59 min
 

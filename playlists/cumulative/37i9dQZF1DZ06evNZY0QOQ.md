@@ -2,7 +2,7 @@
 
 ### [This Is CKay](https://open.spotify.com/playlist/37i9dQZF1DZ06evNZY0QOQ)
 
-> This is CKay\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 70 songs - 3 hr 28 min
 

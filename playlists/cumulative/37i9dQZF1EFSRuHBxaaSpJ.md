@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/7yrbW1sT98VZ2r7qMHy94q">ZEG P</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-106 songs - 5 hr 30 min
+107 songs - 5 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -60,6 +60,7 @@
 | [Jesuispasséchezso : Episode 7 / R](https://open.spotify.com/track/1rWMvByN7HOWUmU9F3zkkE) | [Sofiane](https://open.spotify.com/artist/6qFt3TjvxMt77YGsktWG8Z) | [Jesuispasséchezso : Episode 7 / R](https://open.spotify.com/album/2G8NoosPxbWVoWWUZCC12w) | 5:54 | 2025-01-09 | 2025-04-12 |
 | [Juste une minute](https://open.spotify.com/track/2yiIfIO1JYMiXebaBEodWD) | [ZEG P](https://open.spotify.com/artist/1rpxM2mBJnWdfPeieLDYOc), [Alonzo](https://open.spotify.com/artist/2z2TRvloJt4EfUNQp9rHAi), [Josman](https://open.spotify.com/artist/6dbdXbyAWk2qx8Qttw0knR), [SCH](https://open.spotify.com/artist/2kXKa3aAFngGz2P4GjG5w2) | [Juste une minute](https://open.spotify.com/album/5qAeplYmzvfI5RQ1Jv0pNf) | 2:57 | 2024-12-11 |  |
 | [Khapta](https://open.spotify.com/track/6stxV2bl7xSiPUornxwyNR) | [Heuss L'enfoiré](https://open.spotify.com/artist/3YwqjMyrRfuixi2pbgTGCE), [Sofiane](https://open.spotify.com/artist/6qFt3TjvxMt77YGsktWG8Z) | [En esprit](https://open.spotify.com/album/4YUEcV66XwylhSNJI51ABq) | 2:42 | 2025-01-09 | 2025-04-12 |
+| [KING VON](https://open.spotify.com/track/1AV5J8VYp4UDkiwY0aqxoc) | [Ninho](https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH) | [M.I.L.S 4](https://open.spotify.com/album/11XkHp613L7iXDGbQV9lAJ) | 3:17 | 2026-11-30 |  |
 | [L'addition](https://open.spotify.com/track/1ghiKwcxcqwfSapcrHv5Bs) | [Heuss L'enfoiré](https://open.spotify.com/artist/3YwqjMyrRfuixi2pbgTGCE), [Vald](https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js) | [En esprit](https://open.spotify.com/album/4YUEcV66XwylhSNJI51ABq) | 3:51 | 2024-06-07 |  |
 | [L'EFFORT \- interlude](https://open.spotify.com/track/5jCrLazhdpVCeXPnd2XiDH) | [Monsieur Nov](https://open.spotify.com/artist/6dCubgboW2yqxg5cnveToX) | [Love Therapy](https://open.spotify.com/album/4prTPXxItELsSK93dOOjgZ) | 1:48 | 2024-06-07 |  |
 | [La kiffance](https://open.spotify.com/track/1bwhDrXcAtqePp8mNJ0pTe) | [Naps](https://open.spotify.com/artist/6W5uA6CNMf3hd2j4a2XWCx) | [Les mains faites pour l'or](https://open.spotify.com/album/3mLAiqAlaOd5KaVOLJLtYM) | 2:59 | 2024-06-07 |  |

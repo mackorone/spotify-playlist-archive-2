@@ -2,7 +2,7 @@
 
 ### [This Is Chalino Sanchez](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4qNX20)
 
-> This is Chalino Sanchez\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 86 songs - 4 hr 35 min
 

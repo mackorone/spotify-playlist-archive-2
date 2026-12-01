@@ -1,12 +1,12 @@
 {
-  "description": "This is MUNA. The essential tracks, all in one playlist.",
-  "num_followers": 18902,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 18908,
   "original_name": "This Is MUNA",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAAAiy/z1zWTBwCK4sLlTPTZM",
+  "snapshot_id": "awtrAAAAAACcd0T2H/k5YFCaWDnk6+kB",
   "tracks": [
     {
       "added_at": null,
@@ -527,18 +527,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Tegan and Sara Present the Con X: Covers",
-        "url": "https://open.spotify.com/album/3ADMYew7OUYnMPF1EHOIe9"
+        "name": "For Your Consideration",
+        "url": "https://open.spotify.com/album/4wTRDq3gIEGAj3LKpbQuUX"
       },
       "artists": [
+        {
+          "name": "Empress Of",
+          "url": "https://open.spotify.com/artist/5QuBVnBPEzwYvFrgBbwpmU"
+        },
         {
           "name": "MUNA",
           "url": "https://open.spotify.com/artist/6xdRb2GypJ7DqnWAI2mHGn"
         }
       ],
-      "duration_ms": 177320,
-      "name": "Relief Next to Me",
-      "url": "https://open.spotify.com/track/5sCJS9pnT3xPShr4TeMGFV"
+      "duration_ms": 189720,
+      "name": "What's Love",
+      "url": "https://open.spotify.com/track/4VSiqzvtOtatsHXPKN6IHw"
     },
     {
       "added_at": null,
@@ -559,22 +563,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "For Your Consideration",
-        "url": "https://open.spotify.com/album/4wTRDq3gIEGAj3LKpbQuUX"
+        "name": "Tegan and Sara Present the Con X: Covers",
+        "url": "https://open.spotify.com/album/3ADMYew7OUYnMPF1EHOIe9"
       },
       "artists": [
-        {
-          "name": "Empress Of",
-          "url": "https://open.spotify.com/artist/5QuBVnBPEzwYvFrgBbwpmU"
-        },
         {
           "name": "MUNA",
           "url": "https://open.spotify.com/artist/6xdRb2GypJ7DqnWAI2mHGn"
         }
       ],
-      "duration_ms": 189720,
-      "name": "What's Love",
-      "url": "https://open.spotify.com/track/4VSiqzvtOtatsHXPKN6IHw"
+      "duration_ms": 177320,
+      "name": "Relief Next to Me",
+      "url": "https://open.spotify.com/track/5sCJS9pnT3xPShr4TeMGFV"
     },
     {
       "added_at": null,
@@ -599,8 +599,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "GAY (MUNA Remix)",
-        "url": "https://open.spotify.com/album/2OOI5aONzBGkcGusEIQKE3"
+        "name": "CRAVE",
+        "url": "https://open.spotify.com/album/1NTxx4EcslkUHBrpvj27GW"
       },
       "artists": [
         {
@@ -614,7 +614,7 @@
       ],
       "duration_ms": 179466,
       "name": "GAY - MUNA Remix",
-      "url": "https://open.spotify.com/track/6LCLR74dsJsjSEWeajW5sO"
+      "url": "https://open.spotify.com/track/7HeVrWQJsirlXskgsjRP2s"
     },
     {
       "added_at": null,

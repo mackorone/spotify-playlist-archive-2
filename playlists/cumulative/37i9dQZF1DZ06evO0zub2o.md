@@ -2,7 +2,7 @@
 
 ### [This Is Pantera](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0zub2o)
 
-> This is Pantera\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 72 songs - 5 hr 28 min
 

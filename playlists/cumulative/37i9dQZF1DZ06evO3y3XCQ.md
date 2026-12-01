@@ -2,7 +2,7 @@
 
 ### [This Is Thursday](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3y3XCQ)
 
-> This is Thursday\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 68 songs - 4 hr 23 min
 

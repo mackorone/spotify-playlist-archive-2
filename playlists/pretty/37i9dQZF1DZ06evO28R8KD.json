@@ -1,12 +1,12 @@
 {
-  "description": "This is Emily A. Sprague. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "num_followers": 209,
   "original_name": "This Is Emily A. Sprague",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAABEVhBk8rA1PK/EcMKtLjbf",
+  "snapshot_id": "awtrAAAAAAAdzmSnMQJu7vfWj7HKHMLK",
   "tracks": [
     {
       "added_at": null,
@@ -324,9 +324,9 @@
           "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
         }
       ],
-      "duration_ms": 435000,
-      "name": "Each Story",
-      "url": "https://open.spotify.com/track/2lsGq0qsufQcmIM30Xfy2J"
+      "duration_ms": 390000,
+      "name": "Hokkaido",
+      "url": "https://open.spotify.com/track/3Ao36qzf7iisNWhJlnOK1z"
     },
     {
       "added_at": null,
@@ -372,9 +372,9 @@
           "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
         }
       ],
-      "duration_ms": 223663,
-      "name": "Rising",
-      "url": "https://open.spotify.com/track/4HYX9F5lh33yKbIc5Ie42G"
+      "duration_ms": 143881,
+      "name": "Harmony in Your Hands",
+      "url": "https://open.spotify.com/track/3nLubqcwcvP54KkjAven8Y"
     },
     {
       "added_at": null,
@@ -388,9 +388,9 @@
           "url": "https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9"
         }
       ],
-      "duration_ms": 390000,
-      "name": "Hokkaido",
-      "url": "https://open.spotify.com/track/3Ao36qzf7iisNWhJlnOK1z"
+      "duration_ms": 435000,
+      "name": "Each Story",
+      "url": "https://open.spotify.com/track/2lsGq0qsufQcmIM30Xfy2J"
     },
     {
       "added_at": null,

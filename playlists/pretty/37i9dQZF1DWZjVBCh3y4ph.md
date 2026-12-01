@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZjVBCh3y4ph.md) - [plain]
 
 > Les hits zouk & kompa du moment\. Photo : LÉA CHURROS x Mik L
 
-[Spotify](https://open.spotify.com/user/spotify) - 97,806 likes - 40 songs - 2 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 97,830 likes - 40 songs - 2 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZjVBCh3y4ph.md) - [plain]
 | 3 | [Ya Niveau](https://open.spotify.com/track/3fuOvo1vjbEaS0CqYsUbnp) | [DJ Kawest](https://open.spotify.com/artist/3kEcQwpYE06lQJAAA3fVAA), [Oswald](https://open.spotify.com/artist/7ezufohumWc050JeTn0kqZ) | [Ya Niveau](https://open.spotify.com/album/2nVTZCOe6fXurXhs9IPhTY) | 3:10 |
 | 4 | [ONE TRACK MIND \- PART II](https://open.spotify.com/track/6yMMKhmZVhko8t1Qb0aLp5) | [Naïka](https://open.spotify.com/artist/4tk2WUKBOS9nKZj7bPQIXT), [Kalash](https://open.spotify.com/artist/3J7r4VsNmuWixU0nXvyPd8) | [ONE TRACK MIND \(PART II\)](https://open.spotify.com/album/2hIZLwbRnxflIxCTEPzBUh) | 2:40 |
 | 5 | [MAMA](https://open.spotify.com/track/6G6sTbhiki0vle9pYyftPB) | [Senyss](https://open.spotify.com/artist/41yZRhcJMRMFWihPbLxGkM), [MARVIN](https://open.spotify.com/artist/2TltjHpjaHa8yep3KpIIWq) | [MAMA](https://open.spotify.com/album/7GDdmcdwLwbW8HkNO6zYdU) | 3:46 |
-| 6 | [Chacun sa route](https://open.spotify.com/track/4FQdXhuBReS3s5FYBz7Yp3) | [SenSey'](https://open.spotify.com/artist/23u2dvae3e0f3caJSqdlN5), [Yoan](https://open.spotify.com/artist/3zLakmncfxwiYZRHe0i5Ke) | [Chacun sa route](https://open.spotify.com/album/2Q2mGYDgudJP0ioLSaj4zS) | 3:19 |
+| 6 | [CHACUN SA ROUTE](https://open.spotify.com/track/4FQdXhuBReS3s5FYBz7Yp3) | [SenSey'](https://open.spotify.com/artist/23u2dvae3e0f3caJSqdlN5), [Yoan](https://open.spotify.com/artist/3zLakmncfxwiYZRHe0i5Ke) | [CHACUN SA ROUTE](https://open.spotify.com/album/2Q2mGYDgudJP0ioLSaj4zS) | 3:19 |
 | 7 | [Que toi](https://open.spotify.com/track/5ruldDB4wjclrPM4f6Dacs) | [Fanny J](https://open.spotify.com/artist/4UDmRorEV3n7LrvphaEKkw) | [Que toi](https://open.spotify.com/album/2Xu6ajvv1ORJw5C2RA4bHc) | 3:45 |
 | 8 | [Remords](https://open.spotify.com/track/0cTd6SCChFtwveoerTW4qR) | [Dee End](https://open.spotify.com/artist/1jzX6q77VAGgI7yGkT8p3f), [DJ Fopop](https://open.spotify.com/artist/6xb8UtFCeK7uIpeZ0Ld972) | [Remords](https://open.spotify.com/album/5Id4bDWsdu8cTRsklAG6ke) | 4:43 |
 | 9 | [CRAZY](https://open.spotify.com/track/695OVr6STIGnpm88aee78n) | [LÉA CHURROS](https://open.spotify.com/artist/1wroQVdy6a6jempVrScxJC), [T\-Matt](https://open.spotify.com/artist/4TBNXLrjYTkQKZ88FFU2cm) | [CRAZY](https://open.spotify.com/album/0jHl5LaDCzyIzAvMSragVw) | 2:45 |

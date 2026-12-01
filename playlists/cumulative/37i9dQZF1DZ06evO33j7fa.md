@@ -2,7 +2,7 @@
 
 ### [This Is Nick Drake](https://open.spotify.com/playlist/37i9dQZF1DZ06evO33j7fa)
 
-> This is Nick Drake\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 101 songs - 4 hr 49 min
 

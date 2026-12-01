@@ -2,7 +2,7 @@
 
 ### [This Is girl in red](https://open.spotify.com/playlist/37i9dQZF1DZ06evO21OmAs)
 
-> This is girl in red\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 48 songs - 2 hr 22 min
 

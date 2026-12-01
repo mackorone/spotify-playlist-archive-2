@@ -2,7 +2,7 @@
 
 ### [This Is Jimmy Cliff](https://open.spotify.com/playlist/37i9dQZF1DZ06evO207Hs4)
 
-> This is Jimmy Cliff\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 72 songs - 5 hr 42 min
 

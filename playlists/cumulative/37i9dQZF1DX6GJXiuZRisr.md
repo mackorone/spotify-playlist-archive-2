@@ -4,7 +4,7 @@
 
 > Progressive <a href="spotify:genre:edm\_dance">house</a> music for the late night highway.
 
-720 songs - 2 day 1 hr 8 min
+721 songs - 2 day 1 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -299,7 +299,7 @@
 | [I Remember \- John Summit Remix](https://open.spotify.com/track/7EroGeDg1uteOaQ45Ftfiz) | [deadmau5](https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx), [Kaskade](https://open.spotify.com/artist/6TQj5BFPooTa08A7pk8AQ1), [John Summit](https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205) | [I Remember \(John Summit Remix\)](https://open.spotify.com/album/5lCL6lNKV2GPQM5uIgDm03) | 4:00 | 2024-04-19 | 2024-09-21 |
 | [I Want You \- Edit](https://open.spotify.com/track/5VzsokRZMpEDLTaXBPfUdJ) | [Boris Brejcha](https://open.spotify.com/artist/6caPJFLv1wesmM7gwK1ACy), [Ginger](https://open.spotify.com/artist/5b0sKzG9NeO7OjbZJ61ZBN) | [I Want You](https://open.spotify.com/album/1QziaajVxVFMQKs0vyqH4Y) | 3:27 | 2022-08-12 | 2024-04-06 |
 | [I'm On Fire](https://open.spotify.com/track/1KIbfDi4qkolOx7Vwps33a) | [Cosmic Gate](https://open.spotify.com/artist/6ySxYu68zTsO5ghsThpGtS), [James French](https://open.spotify.com/artist/1cyoaS6fUKVqileyv1iues) | [I'm On Fire](https://open.spotify.com/album/4ELroC43JOrpddiZrIzAnF) | 3:52 | 2025-03-07 |  |
-| [I'm On My Way](https://open.spotify.com/track/41mux6XUTiOdDnlk0UFo9Y) | [anamē](https://open.spotify.com/artist/3sZvCZHU2V2idOYyUl3fBi), [Elmar](https://open.spotify.com/artist/7EHz93VYnMoRUKt46XUnom) | [I'm On My Way](https://open.spotify.com/album/1PmoRrq9lPAVg7uDGOWyX7) | 3:27 | 2026-09-11 |  |
+| [I'm On My Way](https://open.spotify.com/track/41mux6XUTiOdDnlk0UFo9Y) | [anamē](https://open.spotify.com/artist/3sZvCZHU2V2idOYyUl3fBi), [Elmar](https://open.spotify.com/artist/7EHz93VYnMoRUKt46XUnom) | [I'm On My Way](https://open.spotify.com/album/1PmoRrq9lPAVg7uDGOWyX7) | 3:27 | 2026-09-11 | 2026-12-01 |
 | [Icarus](https://open.spotify.com/track/43LMM5icNlDzywPGYT2VmQ) | [Estiva](https://open.spotify.com/artist/1ltDgA6tV4utKM6y1BOYIE) | [Icarus / Carousel](https://open.spotify.com/album/5mBaktPnkrAfdNw0YwfXVP) | 3:12 | 2021-05-07 | 2022-04-21 |
 | [Identify](https://open.spotify.com/track/4hgY7Pd5AVlo7VGmukVxer) | [Laura van Dam](https://open.spotify.com/artist/6gmecOfbzCBnKd3OGkCQuz), [Harry Diamond](https://open.spotify.com/artist/30XV4Gby1iaSfs16WZ5a4R), [K\-MRK](https://open.spotify.com/artist/6u1fcYiDrXOEEJpMwq7ZR4) | [Identify](https://open.spotify.com/album/1LFqceg7uGkSdgewgcIurV) | 3:25 | 2024-11-15 | 2025-05-18 |
 | [Illusion](https://open.spotify.com/track/1lWwuDHmwGQ8XcJciMpJ81) | [Bruno Motta](https://open.spotify.com/artist/6rRHgYbcaw2xKpo7LjyGiK) | [Illusion](https://open.spotify.com/album/2ltDN9rhWeMeN8lSz7H3mE) | 3:01 | 2021-05-07 | 2022-04-20 |
@@ -475,6 +475,7 @@
 | [Out Of The Dark](https://open.spotify.com/track/7hdSpU6G5jyA7lmBVqHMwr) | [DubVision](https://open.spotify.com/artist/3XINWZaloea97SIRiyTJxX), [Nu\-La](https://open.spotify.com/artist/4yzrGOiPCcssfpKBT0bnHR) | [Out Of The Dark](https://open.spotify.com/album/5MkfidCcFwwTDaZ0qVqsf8) | 3:19 | 2023-10-13 | 2023-11-14 |
 | [Over](https://open.spotify.com/track/1Ef6SrzW4vM7uJT11jAJvO) | [Maur](https://open.spotify.com/artist/2LhJEX3HxU9pJFLa8RkvUC), [Westend](https://open.spotify.com/artist/4epc3Bd0DOBA0kDywkRAsu), [Cami Bear](https://open.spotify.com/artist/3AupavhLGflK8iq0I9fhUG) | [Over](https://open.spotify.com/album/3Z7dA0IXA4xk4hIRtg9FuQ) | 3:10 | 2023-06-30 | 2025-01-18 |
 | [Over Again](https://open.spotify.com/track/00U3nGjoxrqX04GvjiypUz) | [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W), [Solardo](https://open.spotify.com/artist/0oO1IaDOBSeI96HbnCa5pZ) | [Over Again](https://open.spotify.com/album/3yvIAGFouolgRJTItuv3br) | 2:39 | 2023-05-05 | 2024-11-09 |
+| [Paradise](https://open.spotify.com/track/1r70tHFEc7QcOzScQSAUcV) | [Korolova](https://open.spotify.com/artist/0I6oCyQQ1Q50q97y9B9gAx), [Clér Letiv](https://open.spotify.com/artist/4aj7gkYulpQEUezufupMbc) | [Paradise](https://open.spotify.com/album/6hEJwapKpXxyaWT3shyD9I) | 3:46 | 2026-11-27 |  |
 | [Paradise \(feat\. Lucas Ariel\)](https://open.spotify.com/track/299lnrCInmGfXBeSu8A6lw) | [Luis Torres](https://open.spotify.com/artist/60esHjNSJRdCNHApNP4XzW), [Lucas Ariel](https://open.spotify.com/artist/6LKOLihOW5mY0KAzMbcu4T) | [Paradise \(feat\. Lucas Ariel\)](https://open.spotify.com/album/11AxCghy6UurshHIAKNaRe) | 3:52 | 2021-05-07 | 2022-11-13 |
 | [Peace of Flood](https://open.spotify.com/track/70LDxWCoJKuxpgtErYHDQb) | [Sebastian Ingrosso](https://open.spotify.com/artist/6hyMWrxGBsOx6sWcVj1DqP), [Martin Garrix](https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ), [Citadelle](https://open.spotify.com/artist/6Mek67pKmBw5N3FZnAc2J8) | [Peace of Flood](https://open.spotify.com/album/28YMaSE5kx5tM9HpdafuCh) | 4:53 | 2025-09-12 |  |
 | [Peace Of Mind](https://open.spotify.com/track/1hyfS51nwrYQOCSEVEIfOi) | [Drove](https://open.spotify.com/artist/6gqVaWZY9PVt1Lf42j4sZI) | [Peace Of Mind](https://open.spotify.com/album/7HuaK77m1azcfrtBCIpE97) | 2:46 | 2021-05-28 | 2022-07-29 |

@@ -2,7 +2,7 @@
 
 ### [This Is Rev\. Gary Davis](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4wpPxg)
 
-> This is Rev\. Gary Davis\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 374 songs - 1 day 0 hr 3 min
 
@@ -78,7 +78,7 @@
 | [Get Right Church](https://open.spotify.com/track/1jhyUeUcRMvprfydfuNsdX) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [Gospel, Blues And Street Songs](https://open.spotify.com/album/5HRbXDdVkIBNZkArEAN2XO) | 3:04 | 2022-06-16 | 2026-10-04 |
 | [Get Right Church](https://open.spotify.com/track/0b8ErkzbDe8R4ueOIAprJQ) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [American Street Songs](https://open.spotify.com/album/4RNBon2cf5qwJBIAQVTmRR) | 3:12 | 2024-05-24 | 2025-06-20 |
 | [Gimme That Old Time Religion](https://open.spotify.com/track/1RNnpPmtQUzwwttul27l0s) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [The Village Out West: The Lost Tapes of Alan Oakes](https://open.spotify.com/album/5v3PL4WZb94qqBzLmsyMcB) | 4:11 | 2023-12-20 | 2026-05-09 |
-| [Give Me a Heart to Love](https://open.spotify.com/track/5dGPjdbXzYKKm3nOWBqgOc) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [If I Had My Way: Early Home Recordings](https://open.spotify.com/album/59aeoDXr1SZjDRJNqOl3J7) | 2:24 | 2022-06-16 | 2026-11-30 |
+| [Give Me a Heart to Love](https://open.spotify.com/track/5dGPjdbXzYKKm3nOWBqgOc) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [If I Had My Way: Early Home Recordings](https://open.spotify.com/album/59aeoDXr1SZjDRJNqOl3J7) | 2:24 | 2022-06-16 |  |
 | [Go Ahead](https://open.spotify.com/track/4wJtYioapm5OAkWoYZF2UT) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [Rev\. Blind Gary Davis](https://open.spotify.com/album/4eXDWspSXpOveNTqI1sJNG) | 3:00 | 2024-05-16 | 2025-12-31 |
 | [God Be With You](https://open.spotify.com/track/2H7QwsOrqmJ889g2ckPnLB) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [At Home and Church, 1962 \- 1967](https://open.spotify.com/album/7soKwEe8T3oGaA0k59LzFU) | 1:19 | 2023-07-04 | 2024-08-14 |
 | [God's Gonna Separate](https://open.spotify.com/track/0ABg6LnEmuwyFdYBTRi6Zx) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [Demons & Angels: The Ultimate Collection, Pt\. 2](https://open.spotify.com/album/6HcG8ChpDekMWRldIsJQm3) | 2:49 | 2022-05-25 | 2024-10-29 |
@@ -98,7 +98,7 @@
 | [He Never Has Left Me Alone](https://open.spotify.com/track/2FsPOo6hnxpbWvBNmxVoD6) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [If I Had My Way: Early Home Recordings](https://open.spotify.com/album/59aeoDXr1SZjDRJNqOl3J7) | 2:55 | 2022-06-19 | 2026-08-01 |
 | [He Stole Away](https://open.spotify.com/track/7zWeRrkwPuqgV6l05WF50L) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [If I Had My Way: Early Home Recordings](https://open.spotify.com/album/59aeoDXr1SZjDRJNqOl3J7) | 2:40 | 2023-04-23 | 2026-09-20 |
 | [He's My King](https://open.spotify.com/track/2OdGfOtqV5F7tYuTrzjnex) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [Demons & Angels: The Ultimate Collection, Pt\. 1](https://open.spotify.com/album/6QJfikVh7nRPbmH8n3p7oJ) | 1:49 | 2026-06-11 | 2026-06-23 |
-| [He's My King](https://open.spotify.com/track/5lyiTTO43ZkCVNi7aUdT7i) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [Demons & Angels \- the Music of Rev\. Gary Davis](https://open.spotify.com/album/5uMHd9vl0MbLLW0dSeoiox) | 1:50 | 2022-10-06 |  |
+| [He's My King](https://open.spotify.com/track/5lyiTTO43ZkCVNi7aUdT7i) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [Demons & Angels \- the Music of Rev\. Gary Davis](https://open.spotify.com/album/5uMHd9vl0MbLLW0dSeoiox) | 1:50 | 2022-10-06 | 2026-12-01 |
 | [Hesitation Blues](https://open.spotify.com/track/4PLGk7lhBjGLNfpLTZzvGb) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [Classic Appalachian Blues from Smithsonian Folkways](https://open.spotify.com/album/7aPRsjom9R7bDvicJBJwNG) | 3:19 | 2022-05-25 | 2022-10-31 |
 | [Hesitation Blues](https://open.spotify.com/track/58ic3Ezzj1suFYlRhLO6Zq) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [Pure Religion and Bad Company](https://open.spotify.com/album/0JS2Vbmp36RbIDQ0KkFWxg) | 3:20 | 2022-10-30 |  |
 | [Hills and Valleys](https://open.spotify.com/track/3BcAQ2S4kCUKsxlYgLIsxL) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [The Sun of Our Life](https://open.spotify.com/album/7hkJw6i6XwChUUCWlJVYtR) | 4:47 | 2022-06-19 |  |

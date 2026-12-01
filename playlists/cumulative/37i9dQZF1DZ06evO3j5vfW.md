@@ -2,7 +2,7 @@
 
 ### [This Is Nicky Romero](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3j5vfW)
 
-> This is Nicky Romero\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 165 songs - 8 hr 52 min
 

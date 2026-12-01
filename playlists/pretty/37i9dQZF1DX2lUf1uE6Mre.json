@@ -1,6 +1,6 @@
 {
   "description": "Die Playlist zur Wasserpfeife. Cover: Shirin David, Summer Cem",
-  "num_followers": 905249,
+  "num_followers": 905211,
   "original_name": "Shisha Club",
   "owner": {
     "name": "Spotify",
@@ -571,26 +571,18 @@
     {
       "added_at": "2026-11-26 23:01:34",
       "album": {
-        "name": "Que pasa",
-        "url": "https://open.spotify.com/album/3AXzv1siNozGI4AOaKuv13"
+        "name": "Gold & Eis",
+        "url": "https://open.spotify.com/album/2YkTzSnKZ7Ri6OqUopVUxa"
       },
       "artists": [
         {
-          "name": "Aymo",
-          "url": "https://open.spotify.com/artist/4dFsxc7SFDOmkzNLKILGUq"
-        },
-        {
-          "name": "Aymen",
-          "url": "https://open.spotify.com/artist/28TqrmNSPiKo5w3WVb3A3N"
-        },
-        {
-          "name": "Amo",
-          "url": "https://open.spotify.com/artist/3F2BUPEkX9IDaRYAeJN0Gh"
+          "name": "Dorian",
+          "url": "https://open.spotify.com/artist/3Wxidvy1joh0HaRNyvpIdb"
         }
       ],
-      "duration_ms": 157377,
-      "name": "Que pasa",
-      "url": "https://open.spotify.com/track/4fH8BbJKlb5jnmmXDroWe1"
+      "duration_ms": 149400,
+      "name": "Gold & Eis",
+      "url": "https://open.spotify.com/track/6IBgJ6GAEYTGWo4rk2rg6N"
     },
     {
       "added_at": "2026-11-26 23:01:34",
@@ -611,18 +603,26 @@
     {
       "added_at": "2026-11-26 23:01:34",
       "album": {
-        "name": "Gold & Eis",
-        "url": "https://open.spotify.com/album/2YkTzSnKZ7Ri6OqUopVUxa"
+        "name": "Que pasa",
+        "url": "https://open.spotify.com/album/3AXzv1siNozGI4AOaKuv13"
       },
       "artists": [
         {
-          "name": "Dorian",
-          "url": "https://open.spotify.com/artist/3Wxidvy1joh0HaRNyvpIdb"
+          "name": "Aymo",
+          "url": "https://open.spotify.com/artist/4dFsxc7SFDOmkzNLKILGUq"
+        },
+        {
+          "name": "Aymen",
+          "url": "https://open.spotify.com/artist/28TqrmNSPiKo5w3WVb3A3N"
+        },
+        {
+          "name": "Amo",
+          "url": "https://open.spotify.com/artist/3F2BUPEkX9IDaRYAeJN0Gh"
         }
       ],
-      "duration_ms": 149400,
-      "name": "Gold & Eis",
-      "url": "https://open.spotify.com/track/6IBgJ6GAEYTGWo4rk2rg6N"
+      "duration_ms": 157377,
+      "name": "Que pasa",
+      "url": "https://open.spotify.com/track/4fH8BbJKlb5jnmmXDroWe1"
     },
     {
       "added_at": "2026-11-26 23:01:34",
@@ -663,30 +663,6 @@
     {
       "added_at": "2026-11-26 23:01:34",
       "album": {
-        "name": "Bleib stark",
-        "url": "https://open.spotify.com/album/2mBw0hNgfE4lvYgajed54n"
-      },
-      "artists": [
-        {
-          "name": "Aymo",
-          "url": "https://open.spotify.com/artist/4dFsxc7SFDOmkzNLKILGUq"
-        },
-        {
-          "name": "Aymen",
-          "url": "https://open.spotify.com/artist/28TqrmNSPiKo5w3WVb3A3N"
-        },
-        {
-          "name": "Amo",
-          "url": "https://open.spotify.com/artist/3F2BUPEkX9IDaRYAeJN0Gh"
-        }
-      ],
-      "duration_ms": 184200,
-      "name": "Bleib stark",
-      "url": "https://open.spotify.com/track/6JbVRviSipLkiY3khQjBWs"
-    },
-    {
-      "added_at": "2026-11-26 23:01:34",
-      "album": {
         "name": "FEELINGS",
         "url": "https://open.spotify.com/album/6hAzYzd0fzIkRX3uHW2q89"
       },
@@ -719,6 +695,30 @@
       "duration_ms": 171537,
       "name": "Glastisch",
       "url": "https://open.spotify.com/track/0h6Rex3lPLTAGotD2I6ZcS"
+    },
+    {
+      "added_at": "2026-11-26 23:01:34",
+      "album": {
+        "name": "Bleib stark",
+        "url": "https://open.spotify.com/album/2mBw0hNgfE4lvYgajed54n"
+      },
+      "artists": [
+        {
+          "name": "Aymo",
+          "url": "https://open.spotify.com/artist/4dFsxc7SFDOmkzNLKILGUq"
+        },
+        {
+          "name": "Aymen",
+          "url": "https://open.spotify.com/artist/28TqrmNSPiKo5w3WVb3A3N"
+        },
+        {
+          "name": "Amo",
+          "url": "https://open.spotify.com/artist/3F2BUPEkX9IDaRYAeJN0Gh"
+        }
+      ],
+      "duration_ms": 184200,
+      "name": "Bleib stark",
+      "url": "https://open.spotify.com/track/6JbVRviSipLkiY3khQjBWs"
     },
     {
       "added_at": "2026-11-26 23:01:34",
@@ -967,22 +967,6 @@
     {
       "added_at": "2026-11-26 23:01:34",
       "album": {
-        "name": "MON FR\u00c8RE",
-        "url": "https://open.spotify.com/album/2ChCYqCNePb3OtnYNJBIKF"
-      },
-      "artists": [
-        {
-          "name": "THIZZY52",
-          "url": "https://open.spotify.com/artist/1dVKBw8iMPpS1almxwIVI3"
-        }
-      ],
-      "duration_ms": 171866,
-      "name": "MON FR\u00c8RE",
-      "url": "https://open.spotify.com/track/6UjrBp0tyzBG2n0ZgQ72Jv"
-    },
-    {
-      "added_at": "2026-11-26 23:01:34",
-      "album": {
         "name": "Sommernacht",
         "url": "https://open.spotify.com/album/4Oxf9aFjAzv40XBaeUyaxw"
       },
@@ -999,6 +983,22 @@
       "duration_ms": 201843,
       "name": "Sommernacht",
       "url": "https://open.spotify.com/track/6dOicOZllKNIPfVrQMxITC"
+    },
+    {
+      "added_at": "2026-11-26 23:01:34",
+      "album": {
+        "name": "MON FR\u00c8RE",
+        "url": "https://open.spotify.com/album/2ChCYqCNePb3OtnYNJBIKF"
+      },
+      "artists": [
+        {
+          "name": "THIZZY52",
+          "url": "https://open.spotify.com/artist/1dVKBw8iMPpS1almxwIVI3"
+        }
+      ],
+      "duration_ms": 171866,
+      "name": "MON FR\u00c8RE",
+      "url": "https://open.spotify.com/track/6UjrBp0tyzBG2n0ZgQ72Jv"
     },
     {
       "added_at": "2026-11-26 23:01:34",
@@ -1335,22 +1335,6 @@
     {
       "added_at": "2026-11-26 23:01:34",
       "album": {
-        "name": "BRITNEY SPEARS",
-        "url": "https://open.spotify.com/album/6MPAjfI5jiGaxj4mXXDvP1"
-      },
-      "artists": [
-        {
-          "name": "reezy",
-          "url": "https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q"
-        }
-      ],
-      "duration_ms": 169384,
-      "name": "BRITNEY SPEARS",
-      "url": "https://open.spotify.com/track/2k7TcgDkB97syfrMfJZiFW"
-    },
-    {
-      "added_at": "2026-11-26 23:01:34",
-      "album": {
         "name": "EL FENOMENO",
         "url": "https://open.spotify.com/album/6dHMK4DSSmI349lUPXUKkp"
       },
@@ -1363,6 +1347,22 @@
       "duration_ms": 113000,
       "name": "EL FENOMENO",
       "url": "https://open.spotify.com/track/3GT4AolmOnwDbK3LL57ZXM"
+    },
+    {
+      "added_at": "2026-11-26 23:01:34",
+      "album": {
+        "name": "BRITNEY SPEARS",
+        "url": "https://open.spotify.com/album/6MPAjfI5jiGaxj4mXXDvP1"
+      },
+      "artists": [
+        {
+          "name": "reezy",
+          "url": "https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q"
+        }
+      ],
+      "duration_ms": 169384,
+      "name": "BRITNEY SPEARS",
+      "url": "https://open.spotify.com/track/2k7TcgDkB97syfrMfJZiFW"
     },
     {
       "added_at": "2026-11-26 23:01:34",
@@ -1531,6 +1531,22 @@
     {
       "added_at": "2026-11-26 23:01:34",
       "album": {
+        "name": "Flightmode",
+        "url": "https://open.spotify.com/album/5NRWsp4JhVijiEaT6c52j7"
+      },
+      "artists": [
+        {
+          "name": "Lyno Nine8",
+          "url": "https://open.spotify.com/artist/6tsVNQekIFCnHgY0xrcCuh"
+        }
+      ],
+      "duration_ms": 130909,
+      "name": "Deja Vu",
+      "url": "https://open.spotify.com/track/6GwOZTqKF9IphoTTvKIgpD"
+    },
+    {
+      "added_at": "2026-11-26 23:01:34",
+      "album": {
         "name": "ME GUSTA",
         "url": "https://open.spotify.com/album/6Ujq2Cz49wZYpgQ7CQy7cC"
       },
@@ -1547,22 +1563,6 @@
       "duration_ms": 158000,
       "name": "ME GUSTA",
       "url": "https://open.spotify.com/track/4zxKZC3ekRDXocz4ccdVj5"
-    },
-    {
-      "added_at": "2026-11-26 23:01:34",
-      "album": {
-        "name": "Flightmode",
-        "url": "https://open.spotify.com/album/5NRWsp4JhVijiEaT6c52j7"
-      },
-      "artists": [
-        {
-          "name": "Lyno Nine8",
-          "url": "https://open.spotify.com/artist/6tsVNQekIFCnHgY0xrcCuh"
-        }
-      ],
-      "duration_ms": 130909,
-      "name": "Deja Vu",
-      "url": "https://open.spotify.com/track/6GwOZTqKF9IphoTTvKIgpD"
     },
     {
       "added_at": "2026-11-26 23:01:34",
@@ -1751,22 +1751,6 @@
     {
       "added_at": "2026-11-26 23:01:34",
       "album": {
-        "name": "Red Bull Weiss",
-        "url": "https://open.spotify.com/album/7yAkRP95MnetxqZqDc6lme"
-      },
-      "artists": [
-        {
-          "name": "Amo",
-          "url": "https://open.spotify.com/artist/3F2BUPEkX9IDaRYAeJN0Gh"
-        }
-      ],
-      "duration_ms": 110363,
-      "name": "Red Bull Weiss",
-      "url": "https://open.spotify.com/track/7bxNBMYMOy0m2GRs4vfZIa"
-    },
-    {
-      "added_at": "2026-11-26 23:01:34",
-      "album": {
         "name": "FOREVER RR",
         "url": "https://open.spotify.com/album/6PggRtQxw5oJHGVWE7OhJI"
       },
@@ -1779,6 +1763,22 @@
       "duration_ms": 175343,
       "name": "VIVALDI",
       "url": "https://open.spotify.com/track/67DFA56fggkCOEQik4kaM6"
+    },
+    {
+      "added_at": "2026-11-26 23:01:34",
+      "album": {
+        "name": "Red Bull Weiss",
+        "url": "https://open.spotify.com/album/7yAkRP95MnetxqZqDc6lme"
+      },
+      "artists": [
+        {
+          "name": "Amo",
+          "url": "https://open.spotify.com/artist/3F2BUPEkX9IDaRYAeJN0Gh"
+        }
+      ],
+      "duration_ms": 110363,
+      "name": "Red Bull Weiss",
+      "url": "https://open.spotify.com/track/7bxNBMYMOy0m2GRs4vfZIa"
     },
     {
       "added_at": "2026-11-26 23:01:34",

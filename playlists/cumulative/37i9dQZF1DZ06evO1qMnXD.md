@@ -2,7 +2,7 @@
 
 ### [This Is Mitski](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1qMnXD)
 
-> This is Mitski\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 77 songs - 3 hr 43 min
 

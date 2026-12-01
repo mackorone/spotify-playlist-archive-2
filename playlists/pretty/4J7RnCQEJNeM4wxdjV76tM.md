@@ -2,7 +2,7 @@ pretty - [cumulative](/playlists/cumulative/4J7RnCQEJNeM4wxdjV76tM.md) - [plain]
 
 ### [$$](https://open.spotify.com/playlist/4J7RnCQEJNeM4wxdjV76tM)
 
-> old asl
+> i started tis in 7th grade
 
 [jas](https://open.spotify.com/user/nekyydjf01dl8w9of868u2du4) - 11 likes - 656 songs - 1 day 12 hr 14 min
 
@@ -665,4 +665,4 @@ pretty - [cumulative](/playlists/cumulative/4J7RnCQEJNeM4wxdjV76tM.md) - [plain]
 | 655 | [Killing Me](https://open.spotify.com/track/1kFUfu5GQWqYaFmhzALuVS) | [Lloyd](https://open.spotify.com/artist/1Xfmvd48oOhEWkscWyEbh9) | [Street Love](https://open.spotify.com/album/6Lq7nLkIq7C0zVJp0OGSGO) | 4:37 |
 | 656 | [The Town](https://open.spotify.com/track/7jGr8wzgwOVLuktY66qM5f) | [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ) | [Kiss Land](https://open.spotify.com/album/3hhDpPtCFuQbppwYgsVhMO) | 5:07 |
 
-Snapshot ID: `AAAEbdsdfFgrzuDbgT74LV8UJhytkjVw`
+Snapshot ID: `AAAEbreZOYxL9iogjKoCHWhUblcE8D3j`

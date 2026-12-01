@@ -2,7 +2,7 @@
 
 ### [This Is 3 Doors Down](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1EzhLi)
 
-> This is 3 Doors Down\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 54 songs - 3 hr 19 min
 

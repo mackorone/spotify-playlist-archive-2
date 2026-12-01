@@ -2,7 +2,7 @@
 
 ### [This Is Tigers Jaw](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0dqH2Z)
 
-> This is Tigers Jaw\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 104 songs - 5 hr 19 min
 

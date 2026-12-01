@@ -2,7 +2,7 @@
 
 ### [This Is X\-Ray Spex](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3iu1uE)
 
-> This is X\-Ray Spex\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 21 songs - 58 min 45 sec
 

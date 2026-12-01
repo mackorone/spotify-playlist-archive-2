@@ -2,7 +2,7 @@
 
 ### [This Is T.I BLAZE](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0VVAvE)
 
-> This is T.I BLAZE\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 68 songs - 3 hr 6 min
 

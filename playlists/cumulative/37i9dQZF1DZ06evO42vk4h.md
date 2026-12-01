@@ -2,7 +2,7 @@
 
 ### [This Is OSKIDO](https://open.spotify.com/playlist/37i9dQZF1DZ06evO42vk4h)
 
-> This is OSKIDO\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 109 songs - 9 hr 44 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Elori Saxl](https://open.spotify.com/playlist/37i9dQZF1DZ06evO44GTbm)
 
-> This is Elori Saxl\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 36 songs - 2 hr 32 min
 

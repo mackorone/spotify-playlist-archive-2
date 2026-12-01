@@ -1,12 +1,12 @@
 {
-  "description": "This is Alan Hawkshaw. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "num_followers": 1206,
   "original_name": "This Is Alan Hawkshaw",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAABm5L622JTY+ImHEmxf7ekd",
+  "snapshot_id": "awtrAAAAAACHVv5bx8e88no4QLnXxD3p",
   "tracks": [
     {
       "added_at": null,
@@ -119,22 +119,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Kpm 1000 Series: Friendly Faces",
-        "url": "https://open.spotify.com/album/224JifnNZ8kVboTgLkh1JW"
-      },
-      "artists": [
-        {
-          "name": "Alan Hawkshaw",
-          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
-        }
-      ],
-      "duration_ms": 130223,
-      "name": "Centrepoint",
-      "url": "https://open.spotify.com/track/4o44QfNndsZCCRkHNBlMmp"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Kpm 1000 Series: Happy Rainbows",
         "url": "https://open.spotify.com/album/5m8RDoxitluGPZH7Y3D0XH"
       },
@@ -147,6 +131,22 @@
       "duration_ms": 140440,
       "name": "Bluebird",
       "url": "https://open.spotify.com/track/6AMKMSkHyzBE7D1T7uX3rI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Kpm 1000 Series: Friendly Faces",
+        "url": "https://open.spotify.com/album/224JifnNZ8kVboTgLkh1JW"
+      },
+      "artists": [
+        {
+          "name": "Alan Hawkshaw",
+          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
+        }
+      ],
+      "duration_ms": 130223,
+      "name": "Centrepoint",
+      "url": "https://open.spotify.com/track/4o44QfNndsZCCRkHNBlMmp"
     },
     {
       "added_at": null,
@@ -291,22 +291,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Full Circle",
-        "url": "https://open.spotify.com/album/21WmhUFUBlQ9txD3irSlAJ"
+        "name": "The Sixties",
+        "url": "https://open.spotify.com/album/4yzoa9DAyLsMXnlfzHZMO7"
       },
       "artists": [
         {
           "name": "Alan Hawkshaw",
           "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
-        },
-        {
-          "name": "Brian Bennett",
-          "url": "https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp"
         }
       ],
-      "duration_ms": 232985,
-      "name": "Flying",
-      "url": "https://open.spotify.com/track/5palyI7Y9KI4gKVMsHfHYJ"
+      "duration_ms": 105600,
+      "name": "Raver",
+      "url": "https://open.spotify.com/track/3y3pr0BwXaFsXPlkB7k2pn"
     },
     {
       "added_at": null,
@@ -327,18 +323,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Sixties",
-        "url": "https://open.spotify.com/album/4yzoa9DAyLsMXnlfzHZMO7"
+        "name": "Full Circle",
+        "url": "https://open.spotify.com/album/21WmhUFUBlQ9txD3irSlAJ"
       },
       "artists": [
         {
           "name": "Alan Hawkshaw",
           "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
+        },
+        {
+          "name": "Brian Bennett",
+          "url": "https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp"
         }
       ],
-      "duration_ms": 105600,
-      "name": "Raver",
-      "url": "https://open.spotify.com/track/3y3pr0BwXaFsXPlkB7k2pn"
+      "duration_ms": 232985,
+      "name": "Flying",
+      "url": "https://open.spotify.com/track/5palyI7Y9KI4gKVMsHfHYJ"
     },
     {
       "added_at": null,
@@ -379,6 +379,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Kpm 1000 Series: The Road Forward",
+        "url": "https://open.spotify.com/album/6xdnLajMDIof5HwgTokRLp"
+      },
+      "artists": [
+        {
+          "name": "Alan Hawkshaw",
+          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
+        }
+      ],
+      "duration_ms": 153588,
+      "name": "Sky Train",
+      "url": "https://open.spotify.com/track/6YwVCVgTqnoCvcJyDGSxC8"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Kpm 1000 Series: Synthesis",
         "url": "https://open.spotify.com/album/6H9lWC3gxOefkRfDrxmlaB"
       },
@@ -399,34 +415,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Kpm 1000 Series: The Road Forward",
-        "url": "https://open.spotify.com/album/6xdnLajMDIof5HwgTokRLp"
+        "name": "Kpm 1000 Series: Hot Wax",
+        "url": "https://open.spotify.com/album/3PAWWGdigwDsVcfsMUu7mr"
       },
       "artists": [
+        {
+          "name": "Brian Bennett",
+          "url": "https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp"
+        },
         {
           "name": "Alan Hawkshaw",
           "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
         }
       ],
-      "duration_ms": 153588,
-      "name": "Sky Train",
-      "url": "https://open.spotify.com/track/6YwVCVgTqnoCvcJyDGSxC8"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Sixties",
-        "url": "https://open.spotify.com/album/4yzoa9DAyLsMXnlfzHZMO7"
-      },
-      "artists": [
-        {
-          "name": "Alan Hawkshaw",
-          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
-        }
-      ],
-      "duration_ms": 78800,
-      "name": "Convenience Shopping",
-      "url": "https://open.spotify.com/track/4cCSZomjXB8IWwwkMG6ujo"
+      "duration_ms": 266531,
+      "name": "Name of the Game",
+      "url": "https://open.spotify.com/track/7jsactTYPuOWrVfLRL40lt"
     },
     {
       "added_at": null,
@@ -447,22 +451,38 @@
     {
       "added_at": null,
       "album": {
-        "name": "Kpm 1000 Series: Hot Wax",
-        "url": "https://open.spotify.com/album/3PAWWGdigwDsVcfsMUu7mr"
+        "name": "The Sixties",
+        "url": "https://open.spotify.com/album/4yzoa9DAyLsMXnlfzHZMO7"
       },
       "artists": [
         {
-          "name": "Brian Bennett",
-          "url": "https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp"
+          "name": "Alan Hawkshaw",
+          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
+        }
+      ],
+      "duration_ms": 78800,
+      "name": "Convenience Shopping",
+      "url": "https://open.spotify.com/track/4cCSZomjXB8IWwwkMG6ujo"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Contemporary Contrasts",
+        "url": "https://open.spotify.com/album/0MKFedbFML6oMKAt1KOAxv"
+      },
+      "artists": [
+        {
+          "name": "Alan Parker",
+          "url": "https://open.spotify.com/artist/0ZpOIHGVsM7vMZqPt4i214"
         },
         {
           "name": "Alan Hawkshaw",
           "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
         }
       ],
-      "duration_ms": 266531,
-      "name": "Name of the Game",
-      "url": "https://open.spotify.com/track/7jsactTYPuOWrVfLRL40lt"
+      "duration_ms": 202773,
+      "name": "Blue Haze",
+      "url": "https://open.spotify.com/track/6zS7hMg2Ow7zLqfJqYw9Ta"
     },
     {
       "added_at": null,
@@ -535,38 +555,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "Contemporary Contrasts",
-        "url": "https://open.spotify.com/album/0MKFedbFML6oMKAt1KOAxv"
+        "name": "Vintage Remix Boutique - Skeewiff vs Kpm",
+        "url": "https://open.spotify.com/album/0omBhh34SdDB0XYUwWRG7S"
       },
       "artists": [
         {
-          "name": "Alan Parker",
-          "url": "https://open.spotify.com/artist/0ZpOIHGVsM7vMZqPt4i214"
+          "name": "Alan Hawkshaw",
+          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
         },
         {
-          "name": "Alan Hawkshaw",
-          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
-        }
-      ],
-      "duration_ms": 202773,
-      "name": "Blue Haze",
-      "url": "https://open.spotify.com/track/6zS7hMg2Ow7zLqfJqYw9Ta"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Bruton BRI6: Frontiers of Science",
-        "url": "https://open.spotify.com/album/69yhwzUOl8NMtkS4GatWat"
-      },
-      "artists": [
+          "name": "Alessandro Rizzo",
+          "url": "https://open.spotify.com/artist/6E3g7aS7Tngha3AtNeuc44"
+        },
         {
-          "name": "Alan Hawkshaw",
-          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
+          "name": "Elliot Ireland",
+          "url": "https://open.spotify.com/artist/3mDHOImVK3BjoclJQM8RXb"
         }
       ],
-      "duration_ms": 236826,
-      "name": "Saturn Rings",
-      "url": "https://open.spotify.com/track/77JPdHkaDLrXS1TrIieGnb"
+      "duration_ms": 181666,
+      "name": "The Hawk Shuffle",
+      "url": "https://open.spotify.com/track/67zZDu1rnFAQdp1zyryQWQ"
     },
     {
       "added_at": null,
@@ -591,26 +599,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Vintage Remix Boutique - Skeewiff vs Kpm",
-        "url": "https://open.spotify.com/album/0omBhh34SdDB0XYUwWRG7S"
+        "name": "Quirky Retro Tech",
+        "url": "https://open.spotify.com/album/0BdNBAoQRfEbniMb7LCRPI"
       },
       "artists": [
         {
           "name": "Alan Hawkshaw",
           "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
-        },
-        {
-          "name": "Alessandro Rizzo",
-          "url": "https://open.spotify.com/artist/6E3g7aS7Tngha3AtNeuc44"
-        },
-        {
-          "name": "Elliot Ireland",
-          "url": "https://open.spotify.com/artist/3mDHOImVK3BjoclJQM8RXb"
         }
       ],
-      "duration_ms": 181666,
-      "name": "The Hawk Shuffle",
-      "url": "https://open.spotify.com/track/67zZDu1rnFAQdp1zyryQWQ"
+      "duration_ms": 90390,
+      "name": "Laugh A Minute",
+      "url": "https://open.spotify.com/track/0wlecxD7hM8ziQlummYuzX"
     },
     {
       "added_at": null,
@@ -647,18 +647,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Quirky Retro Tech",
-        "url": "https://open.spotify.com/album/0BdNBAoQRfEbniMb7LCRPI"
+        "name": "Synthesizer and Percussion",
+        "url": "https://open.spotify.com/album/72CdZr0aEQ4sfkc4HPM310"
       },
       "artists": [
         {
           "name": "Alan Hawkshaw",
           "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
+        },
+        {
+          "name": "Brian Bennett",
+          "url": "https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp"
         }
       ],
-      "duration_ms": 90390,
-      "name": "Laugh A Minute",
-      "url": "https://open.spotify.com/track/0wlecxD7hM8ziQlummYuzX"
+      "duration_ms": 183923,
+      "name": "Oddball",
+      "url": "https://open.spotify.com/track/64cp2gJk8vTFmLKX5djyOg"
     },
     {
       "added_at": null,
@@ -683,8 +687,40 @@
     {
       "added_at": null,
       "album": {
-        "name": "Synthesizer and Percussion",
-        "url": "https://open.spotify.com/album/72CdZr0aEQ4sfkc4HPM310"
+        "name": "Bruton BRI6: Frontiers of Science",
+        "url": "https://open.spotify.com/album/69yhwzUOl8NMtkS4GatWat"
+      },
+      "artists": [
+        {
+          "name": "Alan Hawkshaw",
+          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
+        }
+      ],
+      "duration_ms": 236826,
+      "name": "Saturn Rings",
+      "url": "https://open.spotify.com/track/77JPdHkaDLrXS1TrIieGnb"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Seventies",
+        "url": "https://open.spotify.com/album/6e9IDKC8TqlxvTFGJwFgHm"
+      },
+      "artists": [
+        {
+          "name": "Alan Hawkshaw",
+          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
+        }
+      ],
+      "duration_ms": 83226,
+      "name": "Grange Hill",
+      "url": "https://open.spotify.com/track/2FKrc7YAbpLeWD2G08IRvC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Full Circle",
+        "url": "https://open.spotify.com/album/21WmhUFUBlQ9txD3irSlAJ"
       },
       "artists": [
         {
@@ -696,9 +732,9 @@
           "url": "https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp"
         }
       ],
-      "duration_ms": 183923,
-      "name": "Oddball",
-      "url": "https://open.spotify.com/track/64cp2gJk8vTFmLKX5djyOg"
+      "duration_ms": 264352,
+      "name": "Marrakech",
+      "url": "https://open.spotify.com/track/5g8V7qpugfxt7rKyL7oEwB"
     },
     {
       "added_at": null,
@@ -715,22 +751,6 @@
       "duration_ms": 170873,
       "name": "Fuel Injection",
       "url": "https://open.spotify.com/track/3mjnC1wLLjX8pzQbv1IQgM"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Kpm 1000 Series: The Road Forward",
-        "url": "https://open.spotify.com/album/6xdnLajMDIof5HwgTokRLp"
-      },
-      "artists": [
-        {
-          "name": "Alan Hawkshaw",
-          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
-        }
-      ],
-      "duration_ms": 169215,
-      "name": "Mystique Voyage",
-      "url": "https://open.spotify.com/track/4sgv8AIbpS2ABbxVtiOCCc"
     },
     {
       "added_at": null,
@@ -767,8 +787,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Seventies",
-        "url": "https://open.spotify.com/album/6e9IDKC8TqlxvTFGJwFgHm"
+        "name": "Kpm 1000 Series: The Road Forward",
+        "url": "https://open.spotify.com/album/6xdnLajMDIof5HwgTokRLp"
       },
       "artists": [
         {
@@ -776,9 +796,29 @@
           "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
         }
       ],
-      "duration_ms": 83226,
-      "name": "Grange Hill",
-      "url": "https://open.spotify.com/track/2FKrc7YAbpLeWD2G08IRvC"
+      "duration_ms": 169215,
+      "name": "Mystique Voyage",
+      "url": "https://open.spotify.com/track/4sgv8AIbpS2ABbxVtiOCCc"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Full Circle",
+        "url": "https://open.spotify.com/album/21WmhUFUBlQ9txD3irSlAJ"
+      },
+      "artists": [
+        {
+          "name": "Alan Hawkshaw",
+          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
+        },
+        {
+          "name": "Brian Bennett",
+          "url": "https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp"
+        }
+      ],
+      "duration_ms": 242125,
+      "name": "Serengeti",
+      "url": "https://open.spotify.com/track/06K7wmMQ4rBkOv3LRTuqiR"
     },
     {
       "added_at": null,
@@ -803,8 +843,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Full Circle",
-        "url": "https://open.spotify.com/album/21WmhUFUBlQ9txD3irSlAJ"
+        "name": "Kpm 1000 Series: Synthesis",
+        "url": "https://open.spotify.com/album/6H9lWC3gxOefkRfDrxmlaB"
       },
       "artists": [
         {
@@ -816,9 +856,9 @@
           "url": "https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp"
         }
       ],
-      "duration_ms": 264352,
-      "name": "Marrakech",
-      "url": "https://open.spotify.com/track/5g8V7qpugfxt7rKyL7oEwB"
+      "duration_ms": 137853,
+      "name": "Where the Action Is",
+      "url": "https://open.spotify.com/track/7h1wuuntA9VgK2lP7wI1UI"
     },
     {
       "added_at": null,
@@ -847,8 +887,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Kpm 1000 Series: Speed and Excitement",
-        "url": "https://open.spotify.com/album/5rQHMZRMkdwgPwiznrkFTP"
+        "name": "Bruton BRI6: Frontiers of Science",
+        "url": "https://open.spotify.com/album/69yhwzUOl8NMtkS4GatWat"
       },
       "artists": [
         {
@@ -856,45 +896,9 @@
           "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
         }
       ],
-      "duration_ms": 92400,
-      "name": "Powerboat",
-      "url": "https://open.spotify.com/track/4rrNpVsELkya1KoOWorhOd"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Kpm 1000 Series - Volume 1",
-        "url": "https://open.spotify.com/album/1svikpX3DorNerwbCIGi6H"
-      },
-      "artists": [
-        {
-          "name": "Alan Hawkshaw",
-          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
-        }
-      ],
-      "duration_ms": 116573,
-      "name": "Action Replay",
-      "url": "https://open.spotify.com/track/5So0Gqy5hxb82PuNzFBn6o"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Full Circle",
-        "url": "https://open.spotify.com/album/21WmhUFUBlQ9txD3irSlAJ"
-      },
-      "artists": [
-        {
-          "name": "Alan Hawkshaw",
-          "url": "https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T"
-        },
-        {
-          "name": "Brian Bennett",
-          "url": "https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp"
-        }
-      ],
-      "duration_ms": 242125,
-      "name": "Serengeti",
-      "url": "https://open.spotify.com/track/06K7wmMQ4rBkOv3LRTuqiR"
+      "duration_ms": 258292,
+      "name": "Eternity",
+      "url": "https://open.spotify.com/track/78xcyHVAJbwzksemi1Rjlb"
     }
   ],
   "unique_name": "This Is Alan Hawkshaw",

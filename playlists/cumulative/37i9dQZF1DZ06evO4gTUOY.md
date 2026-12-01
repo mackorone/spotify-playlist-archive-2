@@ -2,7 +2,7 @@
 
 ### [This Is Eminem](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4gTUOY)
 
-> This is Eminem\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 97 songs - 6 hr 54 min
 

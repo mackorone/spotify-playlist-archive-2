@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-[Nuvora](https://open.spotify.com/user/11141650175) - 555 likes - 152 songs - 8 hr 38 min
+[Nuvora](https://open.spotify.com/user/11141650175) - 555 likes - 153 songs - 8 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -160,5 +160,6 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 | 150 | [Aaine Banaval Modak Chaan](https://open.spotify.com/track/6m78v0sm6vdQQQSvfXWQFw) | [Pruthvi Pawar](https://open.spotify.com/artist/6Deuk49bxiy4YzNucZoFus), [Gauri Dakhore](https://open.spotify.com/artist/5vHKp90TFymWQ8DGUFRKdD) | [Aaine Banaval Modak Chaan](https://open.spotify.com/album/6eAkW2TecCcuu8Q5lW2FdK) | 3:54 |
 | 151 | [This Time of Year](https://open.spotify.com/track/2J5OeGAorhaZdbMqjvcMOU) | [Umlaud](https://open.spotify.com/artist/7dCrmKatZLOV6NUYXZZGBQ) | [This Time of Year](https://open.spotify.com/album/5nwf1h8CJScnMrOFi6H6FW) | 4:42 |
 | 152 | [You!](https://open.spotify.com/track/4oML8lorhFW4cyuB0Pn5Fo) | [Fjellmann](https://open.spotify.com/artist/3Frdld5Xv6S0vIsZ5hCMiC) | [You!](https://open.spotify.com/album/6UBY7W6TyE7kiZX2skaLWQ) | 3:48 |
+| 153 | [Watagwan](https://open.spotify.com/track/1HtnRgMK8sGBriANpmwjdU) | [caddytunes](https://open.spotify.com/artist/7oUJOALJZc4XY7xljtZ39F) | [Watagwan](https://open.spotify.com/album/2yDzzZXtPMS9ZckPrO4DpV) | 2:48 |
 
-Snapshot ID: `AAAC+87xggoiMXbyW58bbffHyjXVfGjl`
+Snapshot ID: `AAAC/IoE4RIVrgWzoNnt4IBHIXueNVu3`

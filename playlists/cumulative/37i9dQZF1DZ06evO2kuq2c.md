@@ -2,7 +2,7 @@
 
 ### [This Is Architects](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2kuq2c)
 
-> This is Architects\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 92 songs - 5 hr 45 min
 

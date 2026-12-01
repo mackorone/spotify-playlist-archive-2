@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 
 > Sempre aggiornata 😈 Con nuovi brani di MACE, Ele A, Latrelle,  PRACI, Yung Pips e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,419 likes - 108 songs - 4 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,420 likes - 108 songs - 4 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Marika ₪ \(con Artie 5ive\)](https://open.spotify.com/track/0ZPxhcWqqH8k9v1QJDoFbM) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [Artie 5ive](https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF) | [SANGHA](https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD) | 3:11 |
+| 1 | [Marika \(con Artie 5ive\)](https://open.spotify.com/track/0ZPxhcWqqH8k9v1QJDoFbM) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [Artie 5ive](https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF) | [SANGHA](https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD) | 3:11 |
 | 2 | [IHATEMYPHONE!](https://open.spotify.com/track/1Ur8fP2N2o0b07cNk0Enlq) | [Ele A](https://open.spotify.com/artist/2p8QkcgkfvIcUTpudqcqRM) | [26+4](https://open.spotify.com/album/3FwOIcNd3WrS0jef0pkreH) | 2:20 |
 | 3 | [Caduta Libera](https://open.spotify.com/track/2v8Q2zrHK2McN44vmwaKx7) | [Latrelle](https://open.spotify.com/artist/2mUoO8KgRQOOzR0VoUWoEV), [N'](https://open.spotify.com/artist/5r2RIg0giawu4KBxNK0KL8) | [Caduta Libera](https://open.spotify.com/album/5MP2VI0BGyFfQFPSB9NVxM) | 2:38 |
 | 4 | [Nati X Vincere](https://open.spotify.com/track/3Wv65I3XPb5B6MRvkwD6e0) | [PRACI](https://open.spotify.com/artist/4mW1PRTVIA38Yv9ZDezrj5) | [Nati X Vincere](https://open.spotify.com/album/1SyYnbr67hiPjYYMsaMSwV) | 2:50 |

@@ -2,7 +2,7 @@
 
 ### [This Is Wale](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3BNEB2)
 
-> This is Wale\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 72 songs - 4 hr 34 min
 

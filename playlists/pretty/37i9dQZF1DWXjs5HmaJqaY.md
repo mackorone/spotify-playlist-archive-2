@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXjs5HmaJqaY.md) - [plain]
 
 > <a href="spotify:artist:6caPJFLv1wesmM7gwK1ACy">Boris Brejcha</a>'s favorite tracks\. Updated regularly\. Curated by Boris Brejcha\. Discover more track IDs playlists <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 248,768 likes - 61 songs - 4 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 248,828 likes - 61 songs - 4 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Cello Tears](https://open.spotify.com/track/1QKZiCinTk7RyaE8DLjOIY) | [Boris Brejcha](https://open.spotify.com/artist/6caPJFLv1wesmM7gwK1ACy), [Sascha Kid](https://open.spotify.com/artist/5BZcoDT8Yhyy7O85spjdx5) | [Cello Tears](https://open.spotify.com/album/1rNOspncRdn1sW5XJUwGQ7) | 3:12 |
+| 1 | [Cello Tears](https://open.spotify.com/track/1QKZiCinTk7RyaE8DLjOIY) | [Sascha Kid](https://open.spotify.com/artist/5BZcoDT8Yhyy7O85spjdx5), [Boris Brejcha](https://open.spotify.com/artist/6caPJFLv1wesmM7gwK1ACy) | [Cello Tears](https://open.spotify.com/album/1rNOspncRdn1sW5XJUwGQ7) | 3:12 |
 | 2 | [We're A Mess](https://open.spotify.com/track/3oi6JFfnnq6U6yaIwdkRm4) | [Fab Massimo](https://open.spotify.com/artist/6EDKZ3fyIzcualNVjPayM4) | [We're A Mess](https://open.spotify.com/album/2SifBmZ80KijfTtv9FRKQJ) | 3:34 |
 | 3 | [Back To Life \(feat\. bonniemxsy\)](https://open.spotify.com/track/22VmvwPxoIJgHVqMCqGlQm) | [Schrotthagen](https://open.spotify.com/artist/5lo98rtXBC7oYpOEsyLc94), [bonniemxsy](https://open.spotify.com/artist/0YZ3J42F6O5VZ3ASNgovLL) | [Back To Life \(feat\. bonniemxsy\)](https://open.spotify.com/album/2KUr39kOedUqka6Mbdkk98) | 3:11 |
 | 4 | [Sweet Surrender](https://open.spotify.com/track/1VfAosmAK1aL4zc23iigBq) | [A.M.R \(DE\)](https://open.spotify.com/artist/3wTOYGr5OFMhLhbbZGYCBD), [mcfly](https://open.spotify.com/artist/00CJAni0JgRC6EhKTKUcCG) | [Sweet Surrender](https://open.spotify.com/album/2TMjHQFP6BnMQ5lNrYUMZ1) | 4:32 |

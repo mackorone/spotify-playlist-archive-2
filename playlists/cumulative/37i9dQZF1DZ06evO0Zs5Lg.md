@@ -2,7 +2,7 @@
 
 ### [This Is Prof](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Zs5Lg)
 
-> This is Prof\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 75 songs - 3 hr 58 min
 

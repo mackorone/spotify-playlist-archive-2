@@ -2273,6 +2273,32 @@
     },
     {
       "album": {
+        "name": "Cica Baba",
+        "url": "https://open.spotify.com/album/1fAPV9ryHfHIx6Mn5oZUYJ"
+      },
+      "artists": [
+        {
+          "name": "Herceg",
+          "url": "https://open.spotify.com/artist/029rFJVCRchYobJ2WlKWuE"
+        },
+        {
+          "name": "BELANO",
+          "url": "https://open.spotify.com/artist/3YuXDaxA5aNH0yA4SLeEPA"
+        },
+        {
+          "name": "Burai",
+          "url": "https://open.spotify.com/artist/35BhE5C6szF898n5WgUSgO"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172727,
+      "name": "Cica Baba",
+      "url": "https://open.spotify.com/track/1G2FmXMDrHDI6Rw7GkvRQt"
+    },
+    {
+      "album": {
         "name": "Cig\u00e1ny-\u00fcgy",
         "url": "https://open.spotify.com/album/4wsF3ZBcwC74KWDMiWFjui"
       },
@@ -2518,7 +2544,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 188571,
       "name": "cyan",
       "url": "https://open.spotify.com/track/1vnEkClq7tcVcihxpbDLCe"
@@ -4300,7 +4326,7 @@
       ],
       "date_added": "2026-08-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 188389,
       "name": "Gabi",
       "url": "https://open.spotify.com/track/5XTOQnTIpi49kuycmAuTut"
@@ -5401,6 +5427,28 @@
     },
     {
       "album": {
+        "name": "Hot TopiCC",
+        "url": "https://open.spotify.com/album/4VNEn3gZzMabqeO4ka4PiV"
+      },
+      "artists": [
+        {
+          "name": "KKevin",
+          "url": "https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5"
+        },
+        {
+          "name": "VINI",
+          "url": "https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186876,
+      "name": "Hot TopiCC",
+      "url": "https://open.spotify.com/track/2LA1yTfQ7uINr0H6NlLj21"
+    },
+    {
+      "album": {
         "name": "Houdini",
         "url": "https://open.spotify.com/album/6Xuu2z00jxRPZei4IJ9neK"
       },
@@ -5470,7 +5518,7 @@
       ],
       "date_added": "2025-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 195111,
       "name": "hungarian mambo",
       "url": "https://open.spotify.com/track/5sTAUXDj9tEQXMBqrA8HH9"
@@ -6422,7 +6470,7 @@
       ],
       "date_added": "2025-12-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 139551,
       "name": "KERTES H\u00c1Z",
       "url": "https://open.spotify.com/track/1YEzjWjdDNHFeycih2VNGm"
@@ -9391,6 +9439,24 @@
     },
     {
       "album": {
+        "name": "Padka",
+        "url": "https://open.spotify.com/album/7o0mFLb3L30GmkByJzIcNc"
+      },
+      "artists": [
+        {
+          "name": "T. Danny",
+          "url": "https://open.spotify.com/artist/3RDALl5RyRDHPryF1uyWwG"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262941,
+      "name": "Padka",
+      "url": "https://open.spotify.com/track/1Rz9TZqm5nPfSNDvjGKzhi"
+    },
+    {
+      "album": {
         "name": "Paint The Town Red",
         "url": "https://open.spotify.com/album/54dZypaXHAIDzBe9ujAZ63"
       },
@@ -10603,6 +10669,28 @@
     },
     {
       "album": {
+        "name": "rosalinda",
+        "url": "https://open.spotify.com/album/0flv4t88dzWunJLTHkYVze"
+      },
+      "artists": [
+        {
+          "name": "ByeAlex \u00e9s a Slepp",
+          "url": "https://open.spotify.com/artist/2dmFGufs1lJpgKnb5NyPNS"
+        },
+        {
+          "name": "Spacc",
+          "url": "https://open.spotify.com/artist/2WBiF2qLBQQGRYGvDtYSBM"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190645,
+      "name": "rosalinda",
+      "url": "https://open.spotify.com/track/6ekULaCgefmHPYd5CMV3BX"
+    },
+    {
+      "album": {
         "name": "ROSSZ L\u00c1NYOK",
         "url": "https://open.spotify.com/album/03XYQI1MasIAQYJrj5CpTu"
       },
@@ -11218,6 +11306,24 @@
       "duration_ms": 213600,
       "name": "SOFIA COPPOLA",
       "url": "https://open.spotify.com/track/1LuXPfE3lgAzS8w5IcHAbL"
+    },
+    {
+      "album": {
+        "name": "SOHA NE F\u00c9LJ",
+        "url": "https://open.spotify.com/album/0mJmJObPfIwLFII0ufOtHu"
+      },
+      "artists": [
+        {
+          "name": "Moriones",
+          "url": "https://open.spotify.com/artist/5Y82XghASZwxaZGe7tJVUJ"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212093,
+      "name": "SOHA NE F\u00c9LJ",
+      "url": "https://open.spotify.com/track/6KRBZkYk0Fs9z3laJTu7pu"
     },
     {
       "album": {
@@ -13606,7 +13712,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 128275,
       "name": "V\u00c9G\u00c1LLOM\u00c1S",
       "url": "https://open.spotify.com/track/1ZKFMC1mSbMK2ByPlrwsGV"

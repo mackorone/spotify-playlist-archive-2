@@ -2,7 +2,7 @@
 
 ### [This Is Django Reinhardt](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3wM7i8)
 
-> This is Django Reinhardt\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 112 songs - 5 hr 32 min
 

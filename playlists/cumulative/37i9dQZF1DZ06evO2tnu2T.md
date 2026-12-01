@@ -2,7 +2,7 @@
 
 ### [This Is Absolutely](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2tnu2T)
 
-> This is Absolutely\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 44 songs - 2 hr 22 min
 

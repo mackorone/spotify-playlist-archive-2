@@ -2,7 +2,7 @@
 
 ### [This Is Dropkick Murphys](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4s0KkM)
 
-> This is Dropkick Murphys\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 171 songs - 9 hr 18 min
 

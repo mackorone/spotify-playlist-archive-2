@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5wO3czN5dc1.md) - [plain]
 
 > The heartbeat of Afro House from Africa and around the globe\. Cover: JAZZWRLD & Thukuthela
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,189 likes - 85 songs - 6 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,238 likes - 85 songs - 6 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5wO3czN5dc1.md) - [plain]
 | 9 | [Mamela](https://open.spotify.com/track/0YNW9Xa5GBTLYWArKNbCNC) | [CIZA](https://open.spotify.com/artist/71hPkbyih5bdlHVPBgav33), [TWO SHADES \(AT\)](https://open.spotify.com/artist/0g2VRwayEtuxd0cT8I5RtM), [Idd Aziz](https://open.spotify.com/artist/0LC3HTEh3afI3UfpmSdShk) | [Mamela](https://open.spotify.com/album/1K6w6LpieKogeU1njbcMOg) | 4:36 |
 | 10 | [Mana Mana Ko](https://open.spotify.com/track/6fKVEsZgmTyQBgNOa7q7gn) | [MoBlack](https://open.spotify.com/artist/6Je4hal6B5wiRd46aeswrs), [Feki Station](https://open.spotify.com/artist/2LMUZc4VeAVjEG2BNMuL2L), [Mory Kanté](https://open.spotify.com/artist/0roLSs1WqlurDniSZ1pttN) | [Mana Mana Ko](https://open.spotify.com/album/7slF4J9DEqZjZWdutPEvee) | 3:02 |
 | 11 | [Ting'a Malo](https://open.spotify.com/track/48f8jK91IU82m6NWjb4RqS) | [Fancy Fingers](https://open.spotify.com/artist/6GKFK8rXiyBshmwi6CMm0y), [Vumala](https://open.spotify.com/artist/74cHSXcr5tyf46rVRp0tjo) | [MASK OFF](https://open.spotify.com/album/1kjD39PC4HmytkaGBx0NPU) | 4:16 |
-| 12 | [iBudget](https://open.spotify.com/track/401mlC7Kj6h27IkWCwNQgL) | [TBO](https://open.spotify.com/artist/64xQmd6s2PbIZkjqOXx0hp), [Dlala Thukzin](https://open.spotify.com/artist/5kmceQl1Y7lveTVbcy5ycD), [Msindisi](https://open.spotify.com/artist/1Cux9YxcNkPMPuwmB2EFPc) | [iBudget](https://open.spotify.com/album/3F2JXtiaLd8wRSEX3bvHfz) | 5:28 |
+| 12 | [iBudget \(feat\. Dlala Thukzin\)](https://open.spotify.com/track/401mlC7Kj6h27IkWCwNQgL) | [TBO](https://open.spotify.com/artist/64xQmd6s2PbIZkjqOXx0hp), [Msindisi](https://open.spotify.com/artist/1Cux9YxcNkPMPuwmB2EFPc), [Dlala Thukzin](https://open.spotify.com/artist/5kmceQl1Y7lveTVbcy5ycD) | [iBudget \(feat\. Dlala Thukzin\)](https://open.spotify.com/album/3F2JXtiaLd8wRSEX3bvHfz) | 5:28 |
 | 13 | [Big Banker](https://open.spotify.com/track/4FyZxz9kWPdxId2CSN4HUi) | [Heavy\-K](https://open.spotify.com/artist/0xAI0encQKIoTvNQXPh1ts), [Harmonize](https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL) | [Respect The Drumboss 2026](https://open.spotify.com/album/3RLNBSccp1To4BCSOsFpR4) | 4:28 |
 | 14 | [Umera](https://open.spotify.com/track/2rBRse333stY03AnJyOcR5) | [DJ Gibbzy](https://open.spotify.com/artist/4z7q6esJcWzVOjVZvP9ZtB), [Nes Mburu](https://open.spotify.com/artist/4eSWV55CmWTtNPVsNEp9dd) | [Auti](https://open.spotify.com/album/6OHf6fjaYPqLioGUd0YShE) | 6:11 |
 | 15 | [Ake Tsabe](https://open.spotify.com/track/0VsfEtKqtkLuT1csgVTomO) | [Thakzin](https://open.spotify.com/artist/5IqRgFYiImSVQrScLaFyEE), [Jinger Stone](https://open.spotify.com/artist/0zuvB6HALKZ3cUfyzfq6Y2) | [Common Ground](https://open.spotify.com/album/7itzZ1nCtkAh5tQ7HBhNBs) | 4:40 |

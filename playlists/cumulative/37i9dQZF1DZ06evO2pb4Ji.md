@@ -2,7 +2,7 @@
 
 ### [This Is League of Legends](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2pb4Ji)
 
-> This is League of Legends\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 141 songs - 7 hr 49 min
 

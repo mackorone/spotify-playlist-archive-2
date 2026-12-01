@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-03-11",
-  "description": "This is Chiquis. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "name": "This Is Chiquis",
   "tracks": [
     {
@@ -646,7 +646,7 @@
       ],
       "date_added": "2026-05-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-30",
+      "date_removed": null,
       "duration_ms": 183679,
       "name": "ESP\u00cdRITU",
       "url": "https://open.spotify.com/track/3CJE62BhA4pHqwwr9UIOX7"
@@ -944,7 +944,7 @@
       ],
       "date_added": "2024-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 173320,
       "name": "Hazme Un Paro",
       "url": "https://open.spotify.com/track/3YX4gmPBHsT2LytlWMHuAC"

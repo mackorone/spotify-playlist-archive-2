@@ -2,7 +2,7 @@
 
 ### [This Is Katia & Marielle Labèque](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4rT2XV)
 
-> This is Katia & Marielle Labèque\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 76 songs - 3 hr 56 min
 

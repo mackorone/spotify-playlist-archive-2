@@ -2,7 +2,7 @@
 
 ### [This Is FLO](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0cpICB)
 
-> This is FLO\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 48 songs - 2 hr 26 min
 

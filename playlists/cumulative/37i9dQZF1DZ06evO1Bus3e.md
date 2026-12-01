@@ -2,7 +2,7 @@
 
 ### [This Is Arsenal Efectivo](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Bus3e)
 
-> This is Arsenal Efectivo\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 46 songs - 2 hr 17 min
 

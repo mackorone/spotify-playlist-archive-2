@@ -583,6 +583,28 @@
     },
     {
       "album": {
+        "name": "CHATTY NIGHT",
+        "url": "https://open.spotify.com/album/1Szi4epVssiX9UBFF1Vmpa"
+      },
+      "artists": [
+        {
+          "name": "furmoph",
+          "url": "https://open.spotify.com/artist/0kkPF2CWdLGMuPKa1ssZhb"
+        },
+        {
+          "name": "Kagamine Len",
+          "url": "https://open.spotify.com/artist/2GXfF7OsKmE87OBfZ69cFY"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "CHATTY NIGHT (feat. \u93e1\u97f3\u30ec\u30f3&\u93e1\u97f3\u30ea\u30f3)",
+      "url": "https://open.spotify.com/track/54zV9vpHCFJVAAACgzuzhU"
+    },
+    {
+      "album": {
         "name": "Clap! Clap!",
         "url": "https://open.spotify.com/album/4QcvMHr9obDsEqMxuTE9iW"
       },
@@ -756,7 +778,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 233795,
       "name": "dusk (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/170DRyAO6vZPpRJ2kJOHHZ"
@@ -1340,7 +1362,7 @@
       ],
       "date_added": "2025-06-27",
       "date_added_asterisk": false,
-      "date_removed": "2025-10-01",
+      "date_removed": null,
       "duration_ms": 264704,
       "name": "Lapse (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/4f03V4w5mjF2DqQKMnewBA"
@@ -2610,7 +2632,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 253000,
       "name": "Tell me a secret (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/2olD16bUF4AGXPvbxmeMRB"
@@ -2936,6 +2958,28 @@
       "duration_ms": 136500,
       "name": "\u3042\u306e\u9803\u306e\u50d5 (feat. KAITO)",
       "url": "https://open.spotify.com/track/3sLciWztJqolcFYCjcfbmk"
+    },
+    {
+      "album": {
+        "name": "\u30bd\u30ea\u30c1\u30e5\u30fc\u30c9",
+        "url": "https://open.spotify.com/album/0p21pJuEqByZGddaRmbyia"
+      },
+      "artists": [
+        {
+          "name": "blues",
+          "url": "https://open.spotify.com/artist/54PdgvWwOz1CRcFN9uYwz6"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 286012,
+      "name": "\u3042\u308c\u308b\u3052\u3093 (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/5wRbtU1FUG2uLXL6mrLlFN"
     },
     {
       "album": {
@@ -4374,7 +4418,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 172891,
       "name": "\u30a2\u30f3\u30ac\u30fc\u30de\u30cd\u30b8\u30e1\u30f3\u30c8 (feat. \u5bae\u821e\u30e2\u30ab)",
       "url": "https://open.spotify.com/track/5ZdSDJ6pkMfaaG3TJ1WtaS"
@@ -5318,7 +5362,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 161624,
       "name": "\u30c6\u30c3\u30c8\u30e2\u30f3 (feat. \u521d\u97f3\u30df\u30af&\u91cd\u97f3\u30c6\u30c8)",
       "url": "https://open.spotify.com/track/1s3FJIMjO4FqZbKoyd2ZLw"
@@ -7014,7 +7058,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 262857,
       "name": "\u4f1a\u3044\u305f\u3044 - Years On (feat. GUMI)",
       "url": "https://open.spotify.com/track/6DYQQWeLtBfF5TV6V7NlJ9"
@@ -9621,6 +9665,28 @@
     },
     {
       "album": {
+        "name": "\u79c1\u306e\u30ad\u30b9\u306f\u30d8\u30eb\u30d5\u30a1\u30a4\u30a2",
+        "url": "https://open.spotify.com/album/5S3p5dUyid34VAiM7HK6x8"
+      },
+      "artists": [
+        {
+          "name": "SLAVE.V-V-R",
+          "url": "https://open.spotify.com/artist/1onKSSP12ag3LqViv4sBzR"
+        },
+        {
+          "name": "MEIKO",
+          "url": "https://open.spotify.com/artist/2IkmuwBBKvBWsJjzyUsvhp"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 290487,
+      "name": "\u79c1\u306e\u30ad\u30b9\u306f\u30d8\u30eb\u30d5\u30a1\u30a4\u30a2 (feat. MEIKO)",
+      "url": "https://open.spotify.com/track/1fVF0jrMfPuDAcdaPJAIV9"
+    },
+    {
+      "album": {
         "name": "\u3042\u3057\u305f\u306e\u3042\u305f\u3057",
         "url": "https://open.spotify.com/album/7jfONXjB80Udqibd0EqFO8"
       },
@@ -9746,6 +9812,28 @@
       "duration_ms": 219893,
       "name": "\u7a7a\u6d1e\u306e\u307e\u307e (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/5XnGiUsDKEnddWupFmlEb8"
+    },
+    {
+      "album": {
+        "name": "\u7a7a\u767d",
+        "url": "https://open.spotify.com/album/4nTyHnAR6jCk1rTPgfED9p"
+      },
+      "artists": [
+        {
+          "name": "\u30b7\u30ed\u30af\u30de\u6d88\u3057\u30b4\u30e0",
+          "url": "https://open.spotify.com/artist/7CWRzDWFh2yZajpEwvJxPk"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175714,
+      "name": "\u7a7a\u767d (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/7w1htTa7tuQBg8BL8Xi5S7"
     },
     {
       "album": {

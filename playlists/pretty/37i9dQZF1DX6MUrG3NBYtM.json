@@ -1,15 +1,31 @@
 {
-  "description": "De beste indie tracks van nu. Cover: De Staat",
-  "num_followers": 104627,
+  "description": "De beste indie tracks van nu. Cover: Kingfishr",
+  "num_followers": 104618,
   "original_name": "Indie XL",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABpIDtoQ6YAiVnXsL/SOpgRaGjCs",
+  "snapshot_id": "AAAAAJSqWPkKrGlvINFXB+oXvn+2Otky",
   "tracks": [
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
+      "album": {
+        "name": "The Sun Will Never Settle",
+        "url": "https://open.spotify.com/album/5ybKWN5Ak1M3x0AOirxdaH"
+      },
+      "artists": [
+        {
+          "name": "Kingfishr",
+          "url": "https://open.spotify.com/artist/6c2qQFq3xfxFJndX6wSe4f"
+        }
+      ],
+      "duration_ms": 148000,
+      "name": "The Sun Will Never Settle",
+      "url": "https://open.spotify.com/track/23SqhGYsqaZJNbDSc17wqA"
+    },
+    {
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "GLORY",
         "url": "https://open.spotify.com/album/5YkSbxTt5Gh2zIirDKlHgU"
@@ -25,7 +41,7 @@
       "url": "https://open.spotify.com/track/6DXC39Ake4iWZoLaUFYeCq"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Dopamine Chamber",
         "url": "https://open.spotify.com/album/0JICUfSKOdGqzE9FJSrNci"
@@ -45,55 +61,7 @@
       "url": "https://open.spotify.com/track/79qjt8xBRaIZfBzthXsI4D"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
-      "album": {
-        "name": "LY",
-        "url": "https://open.spotify.com/album/16nQg0IJ2lgJLXxg7bR77c"
-      },
-      "artists": [
-        {
-          "name": "Dressed Like Boys",
-          "url": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
-        }
-      ],
-      "duration_ms": 204249,
-      "name": "LY",
-      "url": "https://open.spotify.com/track/7c9MmK1KocaSXLhsXCDnCq"
-    },
-    {
-      "added_at": "2026-11-23 23:00:04",
-      "album": {
-        "name": "The Sun Will Never Settle",
-        "url": "https://open.spotify.com/album/5ybKWN5Ak1M3x0AOirxdaH"
-      },
-      "artists": [
-        {
-          "name": "Kingfishr",
-          "url": "https://open.spotify.com/artist/6c2qQFq3xfxFJndX6wSe4f"
-        }
-      ],
-      "duration_ms": 148000,
-      "name": "The Sun Will Never Settle",
-      "url": "https://open.spotify.com/track/23SqhGYsqaZJNbDSc17wqA"
-    },
-    {
-      "added_at": "2026-11-23 23:00:04",
-      "album": {
-        "name": "A Different Kind of Happiness",
-        "url": "https://open.spotify.com/album/4qhgSq49DI10h3ZAvhtPoP"
-      },
-      "artists": [
-        {
-          "name": "Nothing But Thieves",
-          "url": "https://open.spotify.com/artist/1kDGbuxWknIKx4FlgWxiSp"
-        }
-      ],
-      "duration_ms": 246899,
-      "name": "A Different Kind of Happiness",
-      "url": "https://open.spotify.com/track/1Hd2Cw8guWWMyVx8cGftYA"
-    },
-    {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Kijk Je Naar Mij?",
         "url": "https://open.spotify.com/album/0Dmabzo3P2nHBYb0fWpDZu"
@@ -109,23 +77,39 @@
       "url": "https://open.spotify.com/track/5TEoWc6anaHNgC8AJ4KSn2"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
-        "name": "Self Aware",
-        "url": "https://open.spotify.com/album/7Cdqksm4yTfiq0EfKPa86M"
+        "name": "LY",
+        "url": "https://open.spotify.com/album/16nQg0IJ2lgJLXxg7bR77c"
       },
       "artists": [
         {
-          "name": "Temper City",
-          "url": "https://open.spotify.com/artist/5mHUmlJWkcoOk1NbjfrXWz"
+          "name": "Dressed Like Boys",
+          "url": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
         }
       ],
-      "duration_ms": 180740,
-      "name": "Self Aware",
-      "url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT"
+      "duration_ms": 204249,
+      "name": "LY",
+      "url": "https://open.spotify.com/track/7c9MmK1KocaSXLhsXCDnCq"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
+      "album": {
+        "name": "A Different Kind of Happiness",
+        "url": "https://open.spotify.com/album/4qhgSq49DI10h3ZAvhtPoP"
+      },
+      "artists": [
+        {
+          "name": "Nothing But Thieves",
+          "url": "https://open.spotify.com/artist/1kDGbuxWknIKx4FlgWxiSp"
+        }
+      ],
+      "duration_ms": 246899,
+      "name": "A Different Kind of Happiness",
+      "url": "https://open.spotify.com/track/1Hd2Cw8guWWMyVx8cGftYA"
+    },
+    {
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "T'Materiaal",
         "url": "https://open.spotify.com/album/0ihPYf8yaLgFoVkbr6ITDV"
@@ -141,7 +125,7 @@
       "url": "https://open.spotify.com/track/6fz9rL2ofLahE4nf602QDM"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "url": "https://open.spotify.com/album/1V8Qu6CwkBfYucnCWxynq8"
@@ -173,7 +157,23 @@
       "url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
+      "album": {
+        "name": "Self Aware",
+        "url": "https://open.spotify.com/album/7Cdqksm4yTfiq0EfKPa86M"
+      },
+      "artists": [
+        {
+          "name": "Temper City",
+          "url": "https://open.spotify.com/artist/5mHUmlJWkcoOk1NbjfrXWz"
+        }
+      ],
+      "duration_ms": 180740,
+      "name": "Self Aware",
+      "url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT"
+    },
+    {
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "No Profit",
         "url": "https://open.spotify.com/album/4ctjWefHbDBYal1EqWEZ8R"
@@ -189,7 +189,7 @@
       "url": "https://open.spotify.com/track/2mCBVMTa6e7VcQzdvvJegO"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Beluga In The Seine",
         "url": "https://open.spotify.com/album/6oyynCuZeZvBhrZWyQ4dpO"
@@ -205,7 +205,23 @@
       "url": "https://open.spotify.com/track/37ccTgeR7XHUbEX8aKTSfU"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
+      "album": {
+        "name": "Fig Tree",
+        "url": "https://open.spotify.com/album/5QeWE7EQufnbmrf9d9dwRy"
+      },
+      "artists": [
+        {
+          "name": "Chloe Slater",
+          "url": "https://open.spotify.com/artist/43R8Umt7qVmJCcOZGWJy24"
+        }
+      ],
+      "duration_ms": 221394,
+      "name": "Fig Tree",
+      "url": "https://open.spotify.com/track/1brJfz0AAt0N9frwnN4z2y"
+    },
+    {
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Endless Summer",
         "url": "https://open.spotify.com/album/3w10UqDDH9d9Pl1uIQpsgS"
@@ -221,7 +237,7 @@
       "url": "https://open.spotify.com/track/1al9nKR0YXCPEX0JbTSIRA"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "About You",
         "url": "https://open.spotify.com/album/3UafDi7luptoJPUbDZwuzO"
@@ -237,7 +253,7 @@
       "url": "https://open.spotify.com/track/4wx9D3H2DQ8uk2q5IYE3yg"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "22 Durnham Dew",
         "url": "https://open.spotify.com/album/2vpI9Lkw6tfkjc5DDQ980n"
@@ -257,7 +273,7 @@
       "url": "https://open.spotify.com/track/7tRNSE3ymVdtpiw3j38j1v"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Ego Death At A Bachelorette Party",
         "url": "https://open.spotify.com/album/0U0Qv2jYtsgGxFDpQJKAxQ"
@@ -273,7 +289,7 @@
       "url": "https://open.spotify.com/track/4jFfmWmNwKAftTyuOPsnZF"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Swarm",
         "url": "https://open.spotify.com/album/6IAqIdJyvJFPiI7Fp2d5US"
@@ -289,7 +305,7 @@
       "url": "https://open.spotify.com/track/4UFPf8Q2Zpsk76b7BNwW4n"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Stray Dogs",
         "url": "https://open.spotify.com/album/4N31AIbwVZbbfDe48xbGnY"
@@ -305,7 +321,7 @@
       "url": "https://open.spotify.com/track/4RPgsLbTlrpoLwXqEpkhQD"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "HELEN KELLER",
         "url": "https://open.spotify.com/album/3PhznlJ1F4bGmsuSuUkBwB"
@@ -321,7 +337,7 @@
       "url": "https://open.spotify.com/track/2Ava4a7PWhrhAPFFnzN8Bb"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Marianne",
         "url": "https://open.spotify.com/album/3DWP3j1ZNxx2UsFGBsGFp9"
@@ -337,7 +353,7 @@
       "url": "https://open.spotify.com/track/69rHKcrQpYGfToPThOV1UB"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "REDSTAR WU & THE WORLDWIDE SCOURGE",
         "url": "https://open.spotify.com/album/0nhxoQOhijxQPzPBv6OK9V"
@@ -353,7 +369,7 @@
       "url": "https://open.spotify.com/track/4ep8mJAaommVNyQ7q0dDpa"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "One Day",
         "url": "https://open.spotify.com/album/5cIfc1CxekICf0SEW1lV9D"
@@ -369,7 +385,7 @@
       "url": "https://open.spotify.com/track/4EeXxhc9Wqc23rHgEcxKnP"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "And Then I Woke Up",
         "url": "https://open.spotify.com/album/3coDLWeDJYp3m5iyh6rEFK"
@@ -385,7 +401,7 @@
       "url": "https://open.spotify.com/track/2mrOZHjVK645tRXNUJxcTI"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Who's That",
         "url": "https://open.spotify.com/album/5aPI8eIDOS7z4FwcLd0fDH"
@@ -401,7 +417,7 @@
       "url": "https://open.spotify.com/track/2YPP52aPZiFUxTmbQTUiR6"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Nocturne",
         "url": "https://open.spotify.com/album/3BhBjyJdYkJXBiAJeBV8bC"
@@ -417,7 +433,7 @@
       "url": "https://open.spotify.com/track/3V7Hl03AvjE96bo66GRwK8"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Sex & Drugs",
         "url": "https://open.spotify.com/album/09X99K8sYoPQZ0n8nYhrUv"
@@ -433,7 +449,7 @@
       "url": "https://open.spotify.com/track/7CsXW2mwJHmItiGJuxwjwW"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Roses",
         "url": "https://open.spotify.com/album/658SJZUurCZ0tbKEyhNMYF"
@@ -449,7 +465,7 @@
       "url": "https://open.spotify.com/track/3cV0ssCRS5OUR6iRUHf56C"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Cowboy Sinatra_",
         "url": "https://open.spotify.com/album/43XI5ywnMJ77CCi5gjVdif"
@@ -465,7 +481,7 @@
       "url": "https://open.spotify.com/track/7vDhn70WbYtahStdOAyGAJ"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "The Mountain",
         "url": "https://open.spotify.com/album/1RvJmGd47lKS4XMXs9j8hD"
@@ -489,7 +505,7 @@
       "url": "https://open.spotify.com/track/4PjP7VfSAPxyt2TprUpALA"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "The Sky Knows I Exist",
         "url": "https://open.spotify.com/album/1ttJZ747kyYB8pUg7LTJiO"
@@ -505,7 +521,7 @@
       "url": "https://open.spotify.com/track/7yGX0WECXC40dI5V8Ysjik"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Midnight Sunlight",
         "url": "https://open.spotify.com/album/0zAwwhwwUwB5tL89qyTAz9"
@@ -525,7 +541,7 @@
       "url": "https://open.spotify.com/track/6zBwwfaDtbp2wlpQjHcD3R"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Primetime (Original Soundtrack)",
         "url": "https://open.spotify.com/album/7ovDEJjPRNRow5sf7NXkvX"
@@ -541,7 +557,7 @@
       "url": "https://open.spotify.com/track/1QA6xgUEZ1BqOj2xuroM3N"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "I\u2019m Sorry Maria",
         "url": "https://open.spotify.com/album/5Rs19PX4nhuHPuBSDquexn"
@@ -557,7 +573,7 @@
       "url": "https://open.spotify.com/track/4EjxI9RB9xRLkOxgBOD20x"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Skin",
         "url": "https://open.spotify.com/album/563CMIp8ZAf5khyI4Qc3ni"
@@ -573,7 +589,7 @@
       "url": "https://open.spotify.com/track/5DO3N2V9fGeP27QTmrRHXb"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "PUNK ROCKY",
         "url": "https://open.spotify.com/album/7pAZxgW1OxVv5aD5zY5pCH"
@@ -589,7 +605,7 @@
       "url": "https://open.spotify.com/track/5FSvy2wYKnurBi0Nq3wR9F"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Old Lovers (feat. The Lumineers)",
         "url": "https://open.spotify.com/album/2ZXrSjTOvBGvcW0m61XKHR"
@@ -609,7 +625,7 @@
       "url": "https://open.spotify.com/track/2jkKCfee2ib4zQO73tdrzG"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Pretty",
         "url": "https://open.spotify.com/album/4Cx63F8wnPWtYuWCckeXal"
@@ -625,7 +641,7 @@
       "url": "https://open.spotify.com/track/2pnAHWjCnYBSh3GXMBu2SF"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Stem the Flow",
         "url": "https://open.spotify.com/album/3veAU4R5iCyQrNKRHIvKrE"
@@ -641,7 +657,7 @@
       "url": "https://open.spotify.com/track/2NEJSUekQg1nVvTI0ctJeA"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Spring Forward",
         "url": "https://open.spotify.com/album/61NGKj9SdXHHxDWU8ZsnaS"
@@ -657,7 +673,7 @@
       "url": "https://open.spotify.com/track/1GZ5KqHOdkU0cZoz1JfQo8"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Slow Death Of A Good Girl",
         "url": "https://open.spotify.com/album/7cjBiziS9cTyXLM9VCKL2h"
@@ -673,27 +689,7 @@
       "url": "https://open.spotify.com/track/3VfiR8Ikkdx9H8CKaBkVwL"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
-      "album": {
-        "name": "Rubber Band Man (with Hozier)",
-        "url": "https://open.spotify.com/album/6yWyUmKuNAPw5M4Ee3PtUq"
-      },
-      "artists": [
-        {
-          "name": "Mumford & Sons",
-          "url": "https://open.spotify.com/artist/3gd8FJtBJtkRxdfbTu19U2"
-        },
-        {
-          "name": "Hozier",
-          "url": "https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS"
-        }
-      ],
-      "duration_ms": 220266,
-      "name": "Rubber Band Man (with Hozier)",
-      "url": "https://open.spotify.com/track/6rrqv0WwGTTlavCNqVGd6A"
-    },
-    {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Orgulho",
         "url": "https://open.spotify.com/album/0ihdWB6qIJ2IJdLvbh6c1Y"
@@ -709,7 +705,7 @@
       "url": "https://open.spotify.com/track/76VKddiLu5mIxtjsImvxVH"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "blind",
         "url": "https://open.spotify.com/album/77LigDv2MjixBi3sh4FNLc"
@@ -725,23 +721,7 @@
       "url": "https://open.spotify.com/track/2Juuq3nXnKIUziolpB5IaR"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
-      "album": {
-        "name": "The Sky Knows I Exist",
-        "url": "https://open.spotify.com/album/1ttJZ747kyYB8pUg7LTJiO"
-      },
-      "artists": [
-        {
-          "name": "Naaz",
-          "url": "https://open.spotify.com/artist/736HGQRGr9rjG4VmmSpkz8"
-        }
-      ],
-      "duration_ms": 203560,
-      "name": "Bought Me A Guitar",
-      "url": "https://open.spotify.com/track/3mwXFDexulamzIvUqnnDcy"
-    },
-    {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Yatta!",
         "url": "https://open.spotify.com/album/14miHHQBXPPlt61Ax0SK2W"
@@ -757,7 +737,7 @@
       "url": "https://open.spotify.com/track/6FR6o5mqPEVRffn9Jxsnqr"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Flowers In The Water",
         "url": "https://open.spotify.com/album/0aSClnSnwkJQUmJupW4fpe"
@@ -773,7 +753,7 @@
       "url": "https://open.spotify.com/track/50WogEBOCXkA5vEV1Es58S"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Youman",
         "url": "https://open.spotify.com/album/7LsbWgretTOhI2fTMemPfv"
@@ -789,7 +769,7 @@
       "url": "https://open.spotify.com/track/5ieeNpNUQXyVzoXTPoQNZu"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Hippie Sunshine",
         "url": "https://open.spotify.com/album/34MjkZbSCMIAmwLIGznuje"
@@ -805,23 +785,23 @@
       "url": "https://open.spotify.com/track/2qGa5KtRjW7EGaZK7m3xoP"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
-        "name": "The Drop",
-        "url": "https://open.spotify.com/album/2CL9GWepliO8kNZxKNUO9G"
+        "name": "The Sky Knows I Exist",
+        "url": "https://open.spotify.com/album/1ttJZ747kyYB8pUg7LTJiO"
       },
       "artists": [
         {
-          "name": "Queen's Pleasure",
-          "url": "https://open.spotify.com/artist/6S0O3eQiVrw78LG1z2EE4h"
+          "name": "Naaz",
+          "url": "https://open.spotify.com/artist/736HGQRGr9rjG4VmmSpkz8"
         }
       ],
-      "duration_ms": 192139,
-      "name": "The Drop",
-      "url": "https://open.spotify.com/track/7JgjGIHaXorXXkoTpcmwew"
+      "duration_ms": 203560,
+      "name": "Bought Me A Guitar",
+      "url": "https://open.spotify.com/track/3mwXFDexulamzIvUqnnDcy"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Find My!",
         "url": "https://open.spotify.com/album/0ED8kAtCHP2zNCx3LVore7"
@@ -841,7 +821,7 @@
       "url": "https://open.spotify.com/track/047e0SSWyaduEaaj7FypTC"
     },
     {
-      "added_at": "2026-11-23 23:00:04",
+      "added_at": "2026-11-30 11:00:15",
       "album": {
         "name": "Storm Warnings",
         "url": "https://open.spotify.com/album/2zR9Yz7UAkFyRdyvxebcf0"
@@ -855,6 +835,26 @@
       "duration_ms": 225635,
       "name": "Storm Warnings",
       "url": "https://open.spotify.com/track/1ChB4a5EAEBYR976Rvpdan"
+    },
+    {
+      "added_at": "2026-11-30 11:00:15",
+      "album": {
+        "name": "Rubber Band Man (with Hozier)",
+        "url": "https://open.spotify.com/album/6yWyUmKuNAPw5M4Ee3PtUq"
+      },
+      "artists": [
+        {
+          "name": "Mumford & Sons",
+          "url": "https://open.spotify.com/artist/3gd8FJtBJtkRxdfbTu19U2"
+        },
+        {
+          "name": "Hozier",
+          "url": "https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS"
+        }
+      ],
+      "duration_ms": 220266,
+      "name": "Rubber Band Man (with Hozier)",
+      "url": "https://open.spotify.com/track/6rrqv0WwGTTlavCNqVGd6A"
     }
   ],
   "unique_name": "Indie XL",

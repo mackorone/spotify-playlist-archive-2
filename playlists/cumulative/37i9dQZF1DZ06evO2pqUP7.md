@@ -2,7 +2,7 @@
 
 ### [This Is Lunay](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2pqUP7)
 
-> This is Lunay\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 77 songs - 4 hr 46 min
 

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc6PRIxq2w5v.md) - [plain]
 
 > Entre os versos e beats, a palavra do Senhor\. Foto: Nesk Only
 
-[Spotify](https://open.spotify.com/user/spotify) - 194,313 likes - 85 songs - 4 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 194,322 likes - 85 songs - 4 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -60,8 +60,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc6PRIxq2w5v.md) - [plain]
 | 50 | [Sangue](https://open.spotify.com/track/0iuI32iEQ10jIp5SOTxbqx) | [ZÉZIIN](https://open.spotify.com/artist/6SPgmTOo5um2UklzdWr2bJ), [TRDD Records](https://open.spotify.com/artist/4QLjATAO4xBWYJBSYxzwc9), [Love Funk](https://open.spotify.com/artist/64DTkZLH6KkkMwZEEZ5VWC) | [Sangue](https://open.spotify.com/album/68t3Pq78Lt2hAguwFSWUDj) | 2:53 |
 | 51 | [Sem a Sua Presença](https://open.spotify.com/track/1AuXtZCxRUodIF9nncisXe) | [shiso](https://open.spotify.com/artist/29owXbKlpmPAsVBAAEs3M8), [Clerick](https://open.spotify.com/artist/21egnApWSV5Hx25eUl6tQ5) | [Sem a Sua Presença](https://open.spotify.com/album/17w83D4o1yBNKJQhdkhdkX) | 3:05 |
 | 52 | [Profeta](https://open.spotify.com/track/5nYKIgbNukm47srcFcbceE) | [Levi](https://open.spotify.com/artist/0dazB8YxD1WqflS4ipqG8v), [TRDD Records](https://open.spotify.com/artist/4QLjATAO4xBWYJBSYxzwc9) | [Profeta](https://open.spotify.com/album/0SqrwFHqjYuYJy0EzSpiYY) | 2:11 |
-| 53 | [Com Jesus Eu Ganho](https://open.spotify.com/track/6VFicHR1DPAvOyVBOx29qX) | [SALMAZO](https://open.spotify.com/artist/21Owhj5Hh83pspM8KQAUtB) | [Com Jesus Eu Ganho](https://open.spotify.com/album/5To4bNdV0QW3H6uiXPHo8u) | 2:18 |
-| 54 | [Wave](https://open.spotify.com/track/2mfgu7vppecOmppqCVgML0) | [EMIDÊ](https://open.spotify.com/artist/0nLvcz7CwG1lYeFbXVHLKQ), [Levi](https://open.spotify.com/artist/0dazB8YxD1WqflS4ipqG8v), [TRDD Records](https://open.spotify.com/artist/4QLjATAO4xBWYJBSYxzwc9) | [Wave](https://open.spotify.com/album/5q4wiZahugsjPi6xAc2LMX) | 2:38 |
+| 53 | [Wave](https://open.spotify.com/track/2mfgu7vppecOmppqCVgML0) | [EMIDÊ](https://open.spotify.com/artist/0nLvcz7CwG1lYeFbXVHLKQ), [Levi](https://open.spotify.com/artist/0dazB8YxD1WqflS4ipqG8v), [TRDD Records](https://open.spotify.com/artist/4QLjATAO4xBWYJBSYxzwc9) | [Wave](https://open.spotify.com/album/5q4wiZahugsjPi6xAc2LMX) | 2:38 |
+| 54 | [Com Jesus Eu Ganho](https://open.spotify.com/track/6VFicHR1DPAvOyVBOx29qX) | [SALMAZO](https://open.spotify.com/artist/21Owhj5Hh83pspM8KQAUtB) | [Com Jesus Eu Ganho](https://open.spotify.com/album/5To4bNdV0QW3H6uiXPHo8u) | 2:18 |
 | 55 | [Me Deixou Forte](https://open.spotify.com/track/0LdLcXxSnWUJ1AQX1KPQ70) | [Felipin](https://open.spotify.com/artist/59OlFBt2uDnovmyVJGkiFP), [TRDD Records](https://open.spotify.com/artist/4QLjATAO4xBWYJBSYxzwc9), [Love Funk](https://open.spotify.com/artist/64DTkZLH6KkkMwZEEZ5VWC) | [Me Deixou Forte](https://open.spotify.com/album/3mBjCMB5t6X6FU6K1sm5Va) | 2:44 |
 | 56 | [Irrisório](https://open.spotify.com/track/1hCCO4RPynQYID6E5G37ix) | [shiso](https://open.spotify.com/artist/29owXbKlpmPAsVBAAEs3M8) | [Irrisório](https://open.spotify.com/album/0JlfzFcZY4Zia7Q8Pl1dHO) | 2:26 |
 | 57 | [Purificado](https://open.spotify.com/track/0Mh41QHiql9sTldoX8a4S5) | [Duardin](https://open.spotify.com/artist/47MHCD4zIJB5McYx01HD95), [TRDD Records](https://open.spotify.com/artist/4QLjATAO4xBWYJBSYxzwc9), [Love Funk](https://open.spotify.com/artist/64DTkZLH6KkkMwZEEZ5VWC) | [Purificado](https://open.spotify.com/album/1FUN8psp7l2kciJvxccBiV) | 2:25 |

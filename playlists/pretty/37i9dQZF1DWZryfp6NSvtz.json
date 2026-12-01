@@ -1,6 +1,6 @@
 {
   "description": "The best new rock & alternative tracks every week. Cover: Chiodos",
-  "num_followers": 959714,
+  "num_followers": 959703,
   "original_name": "All New Rock",
   "owner": {
     "name": "Spotify",
@@ -442,6 +442,10 @@
         {
           "name": "Lonely Spring",
           "url": "https://open.spotify.com/artist/3noGPmqOwQzkj3lMzblV3f"
+        },
+        {
+          "name": "Palebloom",
+          "url": "https://open.spotify.com/artist/5lix23W9XlUVAI0sLEaYbM"
         }
       ],
       "duration_ms": 151586,

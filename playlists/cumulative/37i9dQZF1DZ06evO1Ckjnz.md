@@ -2,7 +2,7 @@
 
 ### [This Is Rico Nasty](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Ckjnz)
 
-> This is Rico Nasty\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 99 songs - 4 hr 13 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Oliver Tree](https://open.spotify.com/playlist/37i9dQZF1DZ06evO44UDS4)
 
-> This is Oliver Tree\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 53 songs - 2 hr 24 min
 

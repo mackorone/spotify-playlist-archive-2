@@ -6,8 +6,108 @@
     "name": "KARENT official",
     "url": "https://open.spotify.com/user/9inet8qxlhk6sqmpad4tg3gjd"
   },
-  "snapshot_id": "AAAH4RrDDgpJHxyoxhyWt7NpBpwm5hrR",
+  "snapshot_id": "AAAH8m3eNjFXryPSYchJ6CkTDfANqtgj",
   "tracks": [
+    {
+      "added_at": "2026-12-01 07:42:06",
+      "album": {
+        "name": "\u79c1\u306e\u30ad\u30b9\u306f\u30d8\u30eb\u30d5\u30a1\u30a4\u30a2",
+        "url": "https://open.spotify.com/album/5S3p5dUyid34VAiM7HK6x8"
+      },
+      "artists": [
+        {
+          "name": "SLAVE.V-V-R",
+          "url": "https://open.spotify.com/artist/1onKSSP12ag3LqViv4sBzR"
+        },
+        {
+          "name": "MEIKO",
+          "url": "https://open.spotify.com/artist/2IkmuwBBKvBWsJjzyUsvhp"
+        }
+      ],
+      "duration_ms": 290487,
+      "name": "\u79c1\u306e\u30ad\u30b9\u306f\u30d8\u30eb\u30d5\u30a1\u30a4\u30a2 (feat. MEIKO)",
+      "url": "https://open.spotify.com/track/1fVF0jrMfPuDAcdaPJAIV9"
+    },
+    {
+      "added_at": "2026-12-01 07:42:18",
+      "album": {
+        "name": "\u30bd\u30ea\u30c1\u30e5\u30fc\u30c9",
+        "url": "https://open.spotify.com/album/0p21pJuEqByZGddaRmbyia"
+      },
+      "artists": [
+        {
+          "name": "blues",
+          "url": "https://open.spotify.com/artist/54PdgvWwOz1CRcFN9uYwz6"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "duration_ms": 286012,
+      "name": "\u3042\u308c\u308b\u3052\u3093 (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/5wRbtU1FUG2uLXL6mrLlFN"
+    },
+    {
+      "added_at": "2026-12-01 07:42:31",
+      "album": {
+        "name": "CHATTY NIGHT",
+        "url": "https://open.spotify.com/album/1Szi4epVssiX9UBFF1Vmpa"
+      },
+      "artists": [
+        {
+          "name": "furmoph",
+          "url": "https://open.spotify.com/artist/0kkPF2CWdLGMuPKa1ssZhb"
+        },
+        {
+          "name": "Kagamine Len",
+          "url": "https://open.spotify.com/artist/2GXfF7OsKmE87OBfZ69cFY"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "CHATTY NIGHT (feat. \u93e1\u97f3\u30ec\u30f3&\u93e1\u97f3\u30ea\u30f3)",
+      "url": "https://open.spotify.com/track/54zV9vpHCFJVAAACgzuzhU"
+    },
+    {
+      "added_at": "2026-12-01 07:42:43",
+      "album": {
+        "name": "Lapse",
+        "url": "https://open.spotify.com/album/4ZBvkbUpFaqR6u2bKmxFOB"
+      },
+      "artists": [
+        {
+          "name": "Clean Tears",
+          "url": "https://open.spotify.com/artist/7ib7T2bGDFIVqMQGw8rjt4"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "duration_ms": 264704,
+      "name": "Lapse (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/4f03V4w5mjF2DqQKMnewBA"
+    },
+    {
+      "added_at": "2026-12-01 07:42:57",
+      "album": {
+        "name": "\u7a7a\u767d",
+        "url": "https://open.spotify.com/album/4nTyHnAR6jCk1rTPgfED9p"
+      },
+      "artists": [
+        {
+          "name": "\u30b7\u30ed\u30af\u30de\u6d88\u3057\u30b4\u30e0",
+          "url": "https://open.spotify.com/artist/7CWRzDWFh2yZajpEwvJxPk"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "duration_ms": 175714,
+      "name": "\u7a7a\u767d (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/7w1htTa7tuQBg8BL8Xi5S7"
+    },
     {
       "added_at": "2026-11-24 07:42:17",
       "album": {
@@ -751,114 +851,6 @@
       "duration_ms": 209961,
       "name": "\u304d\u306e\u305b\u3044 (feat. \u521d\u97f3\u30df\u30af&\u93e1\u97f3\u30ea\u30f3&\u93e1\u97f3\u30ec\u30f3&\u5de1\u97f3\u30eb\u30ab&MEIKO&KAITO)",
       "url": "https://open.spotify.com/track/0Xgt11zL3hd9xMmRAupydM"
-    },
-    {
-      "added_at": "2026-09-08 07:58:18",
-      "album": {
-        "name": "\u539f\u59cb\u4e3b\u7fa9\u30c9\u30e9\u30b4\u30f31.0",
-        "url": "https://open.spotify.com/album/7oTTHBsej9l4AAuF9lM2qE"
-      },
-      "artists": [
-        {
-          "name": "Mealerrand",
-          "url": "https://open.spotify.com/artist/7cv6baxsgkVVv4jzCBeFkG"
-        },
-        {
-          "name": "\u30c7\u30d0\u30ab\u30a8\u30eb",
-          "url": "https://open.spotify.com/artist/2EZp0pwu0GyK6c5gp7S6Gw"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 253000,
-      "name": "Tell me a secret (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/2olD16bUF4AGXPvbxmeMRB"
-    },
-    {
-      "added_at": "2026-09-08 07:58:29",
-      "album": {
-        "name": "\u30a2\u30f3\u30ac\u30fc\u30de\u30cd\u30b8\u30e1\u30f3\u30c8",
-        "url": "https://open.spotify.com/album/5w7Xkmf7VQVZR0PkCcuD24"
-      },
-      "artists": [
-        {
-          "name": "Adeliae",
-          "url": "https://open.spotify.com/artist/1WMnnczuFZmRuvrprv9fjA"
-        },
-        {
-          "name": "Miyamai Moca",
-          "url": "https://open.spotify.com/artist/76yTxMPtgbePrcsZxTkY82"
-        }
-      ],
-      "duration_ms": 172891,
-      "name": "\u30a2\u30f3\u30ac\u30fc\u30de\u30cd\u30b8\u30e1\u30f3\u30c8 (feat. \u5bae\u821e\u30e2\u30ab)",
-      "url": "https://open.spotify.com/track/5ZdSDJ6pkMfaaG3TJ1WtaS"
-    },
-    {
-      "added_at": "2026-09-08 07:58:39",
-      "album": {
-        "name": "\u30c6\u30c3\u30c8\u30e2\u30f3",
-        "url": "https://open.spotify.com/album/1WY3NyKqB1jj1RZEMlJvXR"
-      },
-      "artists": [
-        {
-          "name": "WUNDER RiKU",
-          "url": "https://open.spotify.com/artist/0HG6vVTU6aGNO0F3Bug23k"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        },
-        {
-          "name": "\u91cd\u97f3\u30c6\u30c8",
-          "url": "https://open.spotify.com/artist/7Al85ZdCo2ZoQiBghDSj7o"
-        }
-      ],
-      "duration_ms": 161624,
-      "name": "\u30c6\u30c3\u30c8\u30e2\u30f3 (feat. \u521d\u97f3\u30df\u30af&\u91cd\u97f3\u30c6\u30c8)",
-      "url": "https://open.spotify.com/track/1s3FJIMjO4FqZbKoyd2ZLw"
-    },
-    {
-      "added_at": "2026-09-08 07:58:51",
-      "album": {
-        "name": "room",
-        "url": "https://open.spotify.com/album/0ma6drYbR0EJIn3l50bit2"
-      },
-      "artists": [
-        {
-          "name": "Clean Tears",
-          "url": "https://open.spotify.com/artist/7ib7T2bGDFIVqMQGw8rjt4"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 233795,
-      "name": "dusk (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/170DRyAO6vZPpRJ2kJOHHZ"
-    },
-    {
-      "added_at": "2026-09-08 07:59:02",
-      "album": {
-        "name": "\u4f1a\u3044\u305f\u3044 - Years On",
-        "url": "https://open.spotify.com/album/6YVP0Cj9L1ucs3UerxHZWj"
-      },
-      "artists": [
-        {
-          "name": "Dios/signalP",
-          "url": "https://open.spotify.com/artist/7Jo4alROJu9Smj8IZahiP1"
-        },
-        {
-          "name": "\u30e1\u30b0\u30c3\u30dd\u30a4\u30c9",
-          "url": "https://open.spotify.com/artist/36JmKF8ae9cmpYmbL5fZXD"
-        }
-      ],
-      "duration_ms": 262857,
-      "name": "\u4f1a\u3044\u305f\u3044 - Years On (feat. GUMI)",
-      "url": "https://open.spotify.com/track/6DYQQWeLtBfF5TV6V7NlJ9"
     }
   ],
   "unique_name": "KARENT\u30bb\u30ec\u30af\u30b7\u30e7\u30f3 Spending at Home",

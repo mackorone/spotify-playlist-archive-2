@@ -1,12 +1,12 @@
 {
-  "description": "This is Ella Mai. The essential tracks, all in one playlist.",
-  "num_followers": 161567,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 161582,
   "original_name": "This Is Ella Mai",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAAAL9gCElgoZ/HK+XODPvEi9",
+  "snapshot_id": "awtrAAAAAACcRld5rXTCIvBUdCab/y2f",
   "tracks": [
     {
       "added_at": null,
@@ -288,9 +288,9 @@
           "url": "https://open.spotify.com/artist/7HkdQ0gt53LP4zmHsL0nap"
         }
       ],
-      "duration_ms": 194669,
-      "name": "All I Know",
-      "url": "https://open.spotify.com/track/1XVeutN9LyRRzGAiklgN8E"
+      "duration_ms": 176545,
+      "name": "Favourite T-Shirt",
+      "url": "https://open.spotify.com/track/3j527NXpjd10gAnwigbdP5"
     },
     {
       "added_at": null,
@@ -340,9 +340,9 @@
           "url": "https://open.spotify.com/artist/7HkdQ0gt53LP4zmHsL0nap"
         }
       ],
-      "duration_ms": 176545,
-      "name": "Favourite T-Shirt",
-      "url": "https://open.spotify.com/track/3j527NXpjd10gAnwigbdP5"
+      "duration_ms": 194669,
+      "name": "All I Know",
+      "url": "https://open.spotify.com/track/1XVeutN9LyRRzGAiklgN8E"
     },
     {
       "added_at": null,

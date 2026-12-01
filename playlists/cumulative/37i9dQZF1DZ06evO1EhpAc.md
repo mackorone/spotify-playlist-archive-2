@@ -2,7 +2,7 @@
 
 ### [This Is Yaeji](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1EhpAc)
 
-> This is Yaeji\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 58 songs - 3 hr 22 min
 

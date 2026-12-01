@@ -1,6 +1,6 @@
 {
   "description": "afrobeats: best served chill",
-  "num_followers": 51237,
+  "num_followers": 51266,
   "original_name": "Afro Chill",
   "owner": {
     "name": "Spotify",
@@ -651,22 +651,6 @@
     {
       "added_at": "2026-11-23 14:05:36",
       "album": {
-        "name": "Money Lingo",
-        "url": "https://open.spotify.com/album/32FoDV663F5kdRb1ct0hKM"
-      },
-      "artists": [
-        {
-          "name": "Lojay",
-          "url": "https://open.spotify.com/artist/3ONGmday8YN8AkbsRk01iL"
-        }
-      ],
-      "duration_ms": 159757,
-      "name": "Money Lingo",
-      "url": "https://open.spotify.com/track/6D8hcXxA3Eyu3JWKXwjEbh"
-    },
-    {
-      "added_at": "2026-11-23 14:05:36",
-      "album": {
         "name": "Ferawa",
         "url": "https://open.spotify.com/album/1a53BwC3qZc8pVO2eb67tr"
       },
@@ -683,6 +667,22 @@
       "duration_ms": 149245,
       "name": "Ferawa",
       "url": "https://open.spotify.com/track/0N1DsTvTxWE6fjN1kjIOgh"
+    },
+    {
+      "added_at": "2026-11-23 14:05:36",
+      "album": {
+        "name": "Money Lingo",
+        "url": "https://open.spotify.com/album/32FoDV663F5kdRb1ct0hKM"
+      },
+      "artists": [
+        {
+          "name": "Lojay",
+          "url": "https://open.spotify.com/artist/3ONGmday8YN8AkbsRk01iL"
+        }
+      ],
+      "duration_ms": 159757,
+      "name": "Money Lingo",
+      "url": "https://open.spotify.com/track/6D8hcXxA3Eyu3JWKXwjEbh"
     },
     {
       "added_at": "2026-11-23 14:05:36",
@@ -739,22 +739,6 @@
     {
       "added_at": "2026-11-23 14:05:36",
       "album": {
-        "name": "YoYo",
-        "url": "https://open.spotify.com/album/50zFt2TgGXsfDnf6W0gYys"
-      },
-      "artists": [
-        {
-          "name": "Joshua Baraka",
-          "url": "https://open.spotify.com/artist/3sjmAVaeka80SCvK69bedW"
-        }
-      ],
-      "duration_ms": 200666,
-      "name": "YoYo",
-      "url": "https://open.spotify.com/track/1KIv5Z3YLlURsQ8e2OwXuo"
-    },
-    {
-      "added_at": "2026-11-23 14:05:36",
-      "album": {
         "name": "Lavida Boy",
         "url": "https://open.spotify.com/album/0dNVbO6bgRlqs1d6jDZ7wy"
       },
@@ -771,6 +755,22 @@
       "duration_ms": 155999,
       "name": "Santorini",
       "url": "https://open.spotify.com/track/4ppNFofJCDaq7rpRDmyAiW"
+    },
+    {
+      "added_at": "2026-11-23 14:05:36",
+      "album": {
+        "name": "YoYo",
+        "url": "https://open.spotify.com/album/50zFt2TgGXsfDnf6W0gYys"
+      },
+      "artists": [
+        {
+          "name": "Joshua Baraka",
+          "url": "https://open.spotify.com/artist/3sjmAVaeka80SCvK69bedW"
+        }
+      ],
+      "duration_ms": 200666,
+      "name": "YoYo",
+      "url": "https://open.spotify.com/track/1KIv5Z3YLlURsQ8e2OwXuo"
     },
     {
       "added_at": "2026-11-23 14:05:36",
@@ -807,26 +807,6 @@
     {
       "added_at": "2026-11-23 14:05:36",
       "album": {
-        "name": "Mama",
-        "url": "https://open.spotify.com/album/4EYZJrM7wpEM3ZjEfca86P"
-      },
-      "artists": [
-        {
-          "name": "Dxtiny",
-          "url": "https://open.spotify.com/artist/5bAj0wNTQ1Ig6lMzndMkdZ"
-        },
-        {
-          "name": "Kunmie",
-          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
-        }
-      ],
-      "duration_ms": 161454,
-      "name": "Mama",
-      "url": "https://open.spotify.com/track/1m3SvaljcLh6oqzVYwmcCC"
-    },
-    {
-      "added_at": "2026-11-23 14:05:36",
-      "album": {
         "name": "Fa ye Ope le",
         "url": "https://open.spotify.com/album/5wML2aVhLdxJB3hOsgzZ7a"
       },
@@ -847,18 +827,38 @@
     {
       "added_at": "2026-11-23 14:05:36",
       "album": {
-        "name": "SHON PE (Count Your Money)",
-        "url": "https://open.spotify.com/album/3Y3X4PiLTTskoA58xGoEzk"
+        "name": "Mama",
+        "url": "https://open.spotify.com/album/4EYZJrM7wpEM3ZjEfca86P"
       },
       "artists": [
         {
-          "name": "Tml Vibez",
-          "url": "https://open.spotify.com/artist/4x4ggvlhCaj5oNqKRRwOAL"
+          "name": "Dxtiny",
+          "url": "https://open.spotify.com/artist/5bAj0wNTQ1Ig6lMzndMkdZ"
+        },
+        {
+          "name": "Kunmie",
+          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
         }
       ],
-      "duration_ms": 158400,
-      "name": "SHON PE (Count Your Money)",
-      "url": "https://open.spotify.com/track/5OdN5ofCYSeGbqeYkXhqEN"
+      "duration_ms": 161454,
+      "name": "Mama",
+      "url": "https://open.spotify.com/track/1m3SvaljcLh6oqzVYwmcCC"
+    },
+    {
+      "added_at": "2026-11-23 14:05:36",
+      "album": {
+        "name": "Bully",
+        "url": "https://open.spotify.com/album/2Q4Qfg1RqBjjcTWFDSv0P7"
+      },
+      "artists": [
+        {
+          "name": "Monaky",
+          "url": "https://open.spotify.com/artist/3pUdWI84GUyM40TiEKXR6Q"
+        }
+      ],
+      "duration_ms": 146386,
+      "name": "Bully",
+      "url": "https://open.spotify.com/track/1MkuUagmzdRVZj6dPdoKJW"
     },
     {
       "added_at": "2026-11-23 14:05:36",
@@ -883,18 +883,18 @@
     {
       "added_at": "2026-11-23 14:05:36",
       "album": {
-        "name": "Bully",
-        "url": "https://open.spotify.com/album/2Q4Qfg1RqBjjcTWFDSv0P7"
+        "name": "SHON PE (Count Your Money)",
+        "url": "https://open.spotify.com/album/3Y3X4PiLTTskoA58xGoEzk"
       },
       "artists": [
         {
-          "name": "Monaky",
-          "url": "https://open.spotify.com/artist/3pUdWI84GUyM40TiEKXR6Q"
+          "name": "Tml Vibez",
+          "url": "https://open.spotify.com/artist/4x4ggvlhCaj5oNqKRRwOAL"
         }
       ],
-      "duration_ms": 146386,
-      "name": "Bully",
-      "url": "https://open.spotify.com/track/1MkuUagmzdRVZj6dPdoKJW"
+      "duration_ms": 158400,
+      "name": "SHON PE (Count Your Money)",
+      "url": "https://open.spotify.com/track/5OdN5ofCYSeGbqeYkXhqEN"
     },
     {
       "added_at": "2026-11-23 14:05:36",
@@ -1171,26 +1171,6 @@
     {
       "added_at": "2026-11-23 14:05:36",
       "album": {
-        "name": "Stylish",
-        "url": "https://open.spotify.com/album/3LJtOTCierH7NQUhOubKvk"
-      },
-      "artists": [
-        {
-          "name": "KAESTYLE",
-          "url": "https://open.spotify.com/artist/0o4t6y0LBJWs76vvuuzg50"
-        },
-        {
-          "name": "Ajebo Hustlers",
-          "url": "https://open.spotify.com/artist/7oVwzvvrXEC8LbXhaNjTi4"
-        }
-      ],
-      "duration_ms": 158750,
-      "name": "One Life",
-      "url": "https://open.spotify.com/track/09RRj9cKEMp3Os2ED0t3pZ"
-    },
-    {
-      "added_at": "2026-11-23 14:05:36",
-      "album": {
         "name": "DEARLY",
         "url": "https://open.spotify.com/album/3dfR0xyuDq6CSeUlw7XN0w"
       },
@@ -1207,6 +1187,26 @@
       "duration_ms": 181495,
       "name": "DEARLY",
       "url": "https://open.spotify.com/track/3QfF2sGXISaMK4ClAnVYYN"
+    },
+    {
+      "added_at": "2026-11-23 14:05:36",
+      "album": {
+        "name": "Stylish",
+        "url": "https://open.spotify.com/album/3LJtOTCierH7NQUhOubKvk"
+      },
+      "artists": [
+        {
+          "name": "KAESTYLE",
+          "url": "https://open.spotify.com/artist/0o4t6y0LBJWs76vvuuzg50"
+        },
+        {
+          "name": "Ajebo Hustlers",
+          "url": "https://open.spotify.com/artist/7oVwzvvrXEC8LbXhaNjTi4"
+        }
+      ],
+      "duration_ms": 158750,
+      "name": "One Life",
+      "url": "https://open.spotify.com/track/09RRj9cKEMp3Os2ED0t3pZ"
     },
     {
       "added_at": "2026-11-23 14:05:36",
@@ -1423,22 +1423,6 @@
     {
       "added_at": "2026-11-23 14:05:36",
       "album": {
-        "name": "Where Do We Go From Here",
-        "url": "https://open.spotify.com/album/0amZp5xPOzIaq0LqhhP5xD"
-      },
-      "artists": [
-        {
-          "name": "KiDi",
-          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
-        }
-      ],
-      "duration_ms": 157388,
-      "name": "Lord Knows",
-      "url": "https://open.spotify.com/track/50WatJSHFkVXWYt1yHyJVw"
-    },
-    {
-      "added_at": "2026-11-23 14:05:36",
-      "album": {
         "name": "FINE SHIT",
         "url": "https://open.spotify.com/album/1NAF5JmDyhAJ4MzeI50zgQ"
       },
@@ -1451,6 +1435,22 @@
       "duration_ms": 140979,
       "name": "FINE SHIT",
       "url": "https://open.spotify.com/track/1HljNtyI1FuDDaeVhiGR1z"
+    },
+    {
+      "added_at": "2026-11-23 14:05:36",
+      "album": {
+        "name": "Where Do We Go From Here",
+        "url": "https://open.spotify.com/album/0amZp5xPOzIaq0LqhhP5xD"
+      },
+      "artists": [
+        {
+          "name": "KiDi",
+          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
+        }
+      ],
+      "duration_ms": 157388,
+      "name": "Lord Knows",
+      "url": "https://open.spotify.com/track/50WatJSHFkVXWYt1yHyJVw"
     },
     {
       "added_at": "2026-11-23 14:05:36",

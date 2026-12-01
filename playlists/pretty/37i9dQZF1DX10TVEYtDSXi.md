@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX10TVEYtDSXi.md) - [plain]
 
 > Öll bestu lögin í augnablikinu!
 
-[Spotify](https://open.spotify.com/user/spotify) - 30,272 likes - 50 songs - 2 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 30,276 likes - 50 songs - 2 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX10TVEYtDSXi.md) - [plain]
 | 4 | [Hugsa skýrt](https://open.spotify.com/track/3Pe74NsPbSjp1Kv2he8ZHr) | [Maron Birnir](https://open.spotify.com/artist/5ZND8KTohJiibAgLwfkpXK), [Friðrik Dór](https://open.spotify.com/artist/0hHSuSCpKFLU5twpJNTO3t) | [Hugsa skýrt](https://open.spotify.com/album/7sG8kELrHVV8esBSVfnzgK) | 2:09 |
 | 5 | [Hærra](https://open.spotify.com/track/0bEF1BlC30Co2sNjkeucfT) | [Séra Bjössi](https://open.spotify.com/artist/2Gnn51iidR6UIRSFc8vkHF), [REA](https://open.spotify.com/artist/2A2rwKj9sRgbaB8r3cXcFx), [Háski](https://open.spotify.com/artist/4sFpLVLUs2JUcRucrWxnVE) | [Hærra](https://open.spotify.com/album/4JmkvpPkwtE07WREkhrz8J) | 2:55 |
 | 6 | [bararara](https://open.spotify.com/track/24wNSeNXxSruy3iDu9OSD5) | [ISSI](https://open.spotify.com/artist/2Irligkck4dss52iaG1cXL) | [bararara](https://open.spotify.com/album/3FH7CWfONspUH95avG1TNA) | 2:30 |
-| 7 | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & The Lizard Wizard\)](https://open.spotify.com/track/1bRWSJwUGWCsOih08iFFTV) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [King Gizzard & The Lizard Wizard](https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb) | [Grand Theft Auto VI: The Album](https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4) | 3:41 |
+| 7 | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & the Lizard Wizard\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1), [King Gizzard & The Lizard Wizard](https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn) | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & the Lizard Wizard\) \[From GTAVI: Original Score\]](https://open.spotify.com/album/1V8Qu6CwkBfYucnCWxynq8) | 3:44 |
 | 8 | [Ain't In LA](https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9) | [ADÉLA](https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP) | [PRIMA](https://open.spotify.com/album/2yDFVH9CeOHt0sc9eI0aBs) | 3:04 |
 | 9 | [Stoppa stutt](https://open.spotify.com/track/5xZR4S2NyQFhXJe9vmKBpH) | [BIGJOE](https://open.spotify.com/artist/2g1JZf6kemAdNJo7lWljy2), [Izleifur](https://open.spotify.com/artist/5fxRKBJNkss9n22ePnifL6) | [Stoppa stutt](https://open.spotify.com/album/77JskpXowBNYQetwTzntqS) | 2:36 |
 | 10 | [Fæddur til þess að vera þinn](https://open.spotify.com/track/4uUuzqYK8VMSHm8Ugf0BQx) | [Aron Can](https://open.spotify.com/artist/4jfe3cL8wzjPxD9CViP2dW) | [Fæddur til þess að vera þinn](https://open.spotify.com/album/38Tyw3AWAHGy2MCN4SKRTs) | 4:05 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX10TVEYtDSXi.md) - [plain]
 | 49 | [Bernskan](https://open.spotify.com/track/42l2RMDpR6dKE8SSUzxdiG) | [Ásgeir](https://open.spotify.com/artist/7xUZ4069zcyBM4Bn10NQ1c) | [Sátt](https://open.spotify.com/album/5MKoXI1asA8qMwmnPB4QHF) | 3:30 |
 | 50 | [back to friends](https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe) | [sombr](https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S) | [I Barely Know Her](https://open.spotify.com/album/7mvXPtV4jvA1hp5Wx2FAJA) | 3:19 |
 
-Snapshot ID: `AAAAAPkSkZF8efnHjptcsrxlyvUpF77I`
+Snapshot ID: `AAAAAH7xMfpogb6oxEzf7B3Gnj+c9d/e`

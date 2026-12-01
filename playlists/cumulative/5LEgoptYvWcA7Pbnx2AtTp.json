@@ -799,6 +799,24 @@
     },
     {
       "album": {
+        "name": "Songs From The Internet",
+        "url": "https://open.spotify.com/album/1ReabFSPvG8LqZkdNpimFX"
+      },
+      "artists": [
+        {
+          "name": "Carter Vail",
+          "url": "https://open.spotify.com/artist/4Bu9DnBZ12oX7MiiaJy9hK"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 35666,
+      "name": "Dirt Man",
+      "url": "https://open.spotify.com/track/0yM1sU6TAp8OEhwTC1ImNN"
+    },
+    {
+      "album": {
         "name": "I Can't Stand Still",
         "url": "https://open.spotify.com/album/2liPmoa0xyg9DcjKOryJ66"
       },
@@ -2128,6 +2146,24 @@
       "duration_ms": 61503,
       "name": "Mii Music but It Makes You Uncomfortable",
       "url": "https://open.spotify.com/track/3yJrTG4tycsQ2Uu8KPOFcd"
+    },
+    {
+      "album": {
+        "name": "The Construct",
+        "url": "https://open.spotify.com/album/0J0iFQu0BFcAnBICa2mg7D"
+      },
+      "artists": [
+        {
+          "name": "Victor Jones",
+          "url": "https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155368,
+      "name": "Mother Teresa",
+      "url": "https://open.spotify.com/track/7HOB0JHQrEaaindf6ZRZ7L"
     },
     {
       "album": {

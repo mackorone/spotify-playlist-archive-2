@@ -1202,12 +1202,12 @@
       },
       "artists": [
         {
-          "name": "Boris Brejcha",
-          "url": "https://open.spotify.com/artist/6caPJFLv1wesmM7gwK1ACy"
-        },
-        {
           "name": "Sascha Kid",
           "url": "https://open.spotify.com/artist/5BZcoDT8Yhyy7O85spjdx5"
+        },
+        {
+          "name": "Boris Brejcha",
+          "url": "https://open.spotify.com/artist/6caPJFLv1wesmM7gwK1ACy"
         }
       ],
       "date_added": "2026-11-06",

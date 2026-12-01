@@ -4,7 +4,7 @@
 
 > The best hardstyle remixes of songs you know!
 
-287 songs - 14 hr 4 min
+288 songs - 14 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@
 | [Dream On](https://open.spotify.com/track/167HFyYEzSOjZTjaPmlRRr) | [Gunz For Hire](https://open.spotify.com/artist/0WbAxASsYdodSlqwserDAW), [Max Alexander](https://open.spotify.com/artist/6OnsUDpZzOTWMOC1q1B0vH) | [Dream On](https://open.spotify.com/album/6OM4XfvWH66YrPIobPYlpH) | 3:52 | 2026-10-12 |  |
 | [Drift Away \(Numa Numa Yay\)](https://open.spotify.com/track/5FvdZ8gbPKr6qfen05303Q) | [Refuzion](https://open.spotify.com/artist/1BpCQRsYuiRg1TXKR2SQe1) | [Drift Away \(Numa Numa Yay\)](https://open.spotify.com/album/634u94Ov4HnrF8mXT88Mt2) | 2:52 | 2023-01-26 | 2023-09-16 |
 | [Ecuador \(Hardstyle Mix\)](https://open.spotify.com/track/4PnRDsx6405Mn5DeY25J5t) | [Ecstatic](https://open.spotify.com/artist/7tEAlsvmuaVnKQyswnonem) | [Ecuador \(Hardstyle Mix\)](https://open.spotify.com/album/4YpH7Q6JO3bCpWpsG6XlM7) | 2:10 | 2022-12-22 | 2023-03-04 |
-| [Epic Sax Song](https://open.spotify.com/track/1MBCOLWlw0wXeSlCgLQCK9) | [Adrenalize](https://open.spotify.com/artist/6GebWeCCtey5pbQepRYD6c) | [Epic Sax Song](https://open.spotify.com/album/6NaT8AHDRPSuHT3IZKJjL4) | 2:56 | 2023-02-09 |  |
+| [Epic Sax Song](https://open.spotify.com/track/1MBCOLWlw0wXeSlCgLQCK9) | [Adrenalize](https://open.spotify.com/artist/6GebWeCCtey5pbQepRYD6c) | [Epic Sax Song](https://open.spotify.com/album/6NaT8AHDRPSuHT3IZKJjL4) | 2:56 | 2023-02-09 | 2026-12-01 |
 | [Euphoria \- Hardstyle Edit](https://open.spotify.com/track/6LABLxSNomagmMcVNhrPgA) | [Julian Brandts](https://open.spotify.com/artist/7gs4gtPp3xC3flmP0pauVd) | [Euphoria \(Hardstyle Edit\)](https://open.spotify.com/album/32FQWGoFHpoAlwtvNF0J3Z) | 3:34 | 2023-09-15 |  |
 | [Europapa \(DJ Paul Elstak Remix\)](https://open.spotify.com/track/0dSXcpeqmi6Wdq6bZWcuGC) | [Joost](https://open.spotify.com/artist/6s5ubAp65wXoTZefE01RNR), [Paul Elstak](https://open.spotify.com/artist/123hDJRbi4KtCdBaaKNHW6) | [Europapa: Greatest Hits](https://open.spotify.com/album/7xyZRItvB1QLR3Sj83VDqx) | 3:01 | 2024-04-12 | 2025-03-21 |
 | [Everytime We Touch \- Sound Rush Remix](https://open.spotify.com/track/6HRQ2TCrIFhZpIdI9DyhEh) | [Cascada](https://open.spotify.com/artist/0N0d3kjwdY2h7UVuTdJGfp), [Sound Rush](https://open.spotify.com/artist/7IFPeV5Ew63S7Hid0AjNgK) | [Everytime We Touch \(Sound Rush Remix\)](https://open.spotify.com/album/48WmVfUVF8jCBCqFXB7Rkj) | 3:36 | 2022-12-05 |  |
@@ -237,6 +237,7 @@
 | [Silence](https://open.spotify.com/track/1AhwhslCkcTjQ6vGUQjvZ3) | [Sub Sonik](https://open.spotify.com/artist/4FApejrnKXgmvrVmBMRO2l), [Shadow Legacy](https://open.spotify.com/artist/43KI3dStl8f4EJyETnKfiX) | [Silence](https://open.spotify.com/album/0Fjmo2KyZJkhK0E9nSHDKf) | 2:20 | 2025-07-14 | 2025-10-29 |
 | [Silence \- Brennan Heart Remix](https://open.spotify.com/track/0cfxGRaCEFKwz66bURIYz5) | [Delerium](https://open.spotify.com/artist/0IUq1plF3ON4Fboj1bE6kN), [Sarah McLachlan](https://open.spotify.com/artist/4NgNsOXSwIzXlUIJcpnNUp), [Brennan Heart](https://open.spotify.com/artist/5QySqc6yAFDx9m7fedFZmC) | [Silence \(feat\. Sarah McLachlan\) \[Brennan Heart Remix\]](https://open.spotify.com/album/3hlMZy5Z5qZnMCzDkIc0Lr) | 4:23 | 2022-12-05 | 2025-09-23 |
 | [Since U Been Gone](https://open.spotify.com/track/1YmEhpTsO9EyTizN2lGvw1) | [Bassbrain](https://open.spotify.com/artist/2FpmZwomIGHEVAICcfIg5T), [Akyra](https://open.spotify.com/artist/1tHY1h4B9Fv25PrJPmfqlx) | [Since U Been Gone](https://open.spotify.com/album/3wyllUxPgkvK5dXCPEmcOh) | 3:58 | 2025-02-17 | 2025-06-03 |
+| [Smack My Bitch Up](https://open.spotify.com/track/7ef03wkpXGnJAhFOUSjQ0l) | [Deltex](https://open.spotify.com/artist/511VXyaPgLc6Px1cmYQydv), [Sogma](https://open.spotify.com/artist/1aQ5RklusunvA9N3kqbbJA) | [Smack My Bitch Up](https://open.spotify.com/album/0eC2rW9gjqfutNQBnJpL89) | 3:50 | 2026-11-30 |  |
 | [Smells Like Teen Spirit](https://open.spotify.com/track/02uaLJya6U259ljPjJDvS3) | [N\-Vitral](https://open.spotify.com/artist/5yirHkilaq4YSjO9BY6oy3), [Deadly Guns](https://open.spotify.com/artist/1RsU9zuGACUb1NGShiFpcP) | [Smells Like Teen Spirit](https://open.spotify.com/album/2KvMTlgk0LrWqgtqQAcMvS) | 3:31 | 2022-12-05 | 2025-10-09 |
 | [Smells Like Teen Spirit](https://open.spotify.com/track/5dIu4QcXgvZWttv3YPqXSd) | [Restricted](https://open.spotify.com/artist/7mx6iGwPF157vXwYcl1DQ3) | [Smells Like Teen Spirit](https://open.spotify.com/album/1SuYsP4BDxisXED6OcE9zG) | 4:09 | 2024-10-23 |  |
 | [Smooth Criminal](https://open.spotify.com/track/2HtC6KsunFKydl98AfxMze) | [The FifthGuys](https://open.spotify.com/artist/0Jk0TeNXrhhwOMmR2nNyZR) | [Smooth Criminal](https://open.spotify.com/album/4cL1zFrvk14x1t08QcVmTQ) | 2:14 | 2024-02-08 | 2026-09-07 |

@@ -2,7 +2,7 @@
 
 ### [This Is Khruangbin](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1lW5tI)
 
-> This is Khruangbin\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 68 songs - 4 hr 43 min
 

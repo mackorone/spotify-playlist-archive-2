@@ -2,7 +2,7 @@
 
 ### [This Is Buddy Guy](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1i8qVD)
 
-> This is Buddy Guy\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 145 songs - 10 hr 39 min
 

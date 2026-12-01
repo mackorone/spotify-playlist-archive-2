@@ -2,9 +2,9 @@
 
 ### [This Is Ebony](https://open.spotify.com/playlist/37i9dQZF1DZ06evO14TklP)
 
-> This is Ebony\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
-105 songs - 4 hr 51 min
+106 songs - 4 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -20,7 +20,8 @@
 | [After](https://open.spotify.com/track/40D3BjcNrKXsn1dUNBGGJC) | [Ebony](https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb), [Yunk Vino](https://open.spotify.com/artist/460m2YG30duLCuHwFdiLgX) | [Visão Periférica](https://open.spotify.com/album/5eNapidkVarWi1MlD8fMjx) | 2:12 | 2023-12-30 | 2025-11-26 |
 | [After](https://open.spotify.com/track/6WODGYSGiq0aUNqYlOYNhA) | [Ebony](https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb), [Yunk Vino](https://open.spotify.com/artist/460m2YG30duLCuHwFdiLgX) | [Visão Periférica](https://open.spotify.com/album/3P2UK2xxbzATRIgogpF3YF) | 2:12 | 2025-11-27 |  |
 | [BADU & 3000](https://open.spotify.com/track/2EunXugitKqwBZLyPyl1yQ) | [JOCA](https://open.spotify.com/artist/45SdbfTDVazlg3Ehph9UlT), [Ebony](https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb), [CARLO](https://open.spotify.com/artist/0J4DHkFbIhACgOkPFvWl9Y) | [CORTAVENTO](https://open.spotify.com/album/7nyXHb7J8I4piuHtHodwKF) | 3:01 | 2025-07-25 |  |
-| [BAILE NO RXOTA](https://open.spotify.com/track/3ll1oyrd95gYrzerOoBDod) | [Irmãs de Pau](https://open.spotify.com/artist/2M0BRHVrzJ5y20huTCzMJu), [Ebony](https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb), [LARINHX](https://open.spotify.com/artist/00kQ5yo7yxd5KC1ihuH77i) | [Gambiarra Chic, Pt\. 2](https://open.spotify.com/album/1cDks8kvbTPzmr8McMduVi) | 3:35 | 2025-05-22 |  |
+| [BAILE NO RXOTA](https://open.spotify.com/track/3NuVghpwLOz4gTJhygCi5X) | [Irmãs de Pau](https://open.spotify.com/artist/2M0BRHVrzJ5y20huTCzMJu), [Ebony](https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb), [LARINHX](https://open.spotify.com/artist/1i8Q753RxIT2SIhTJjeY0i) | [Gambiarra Chic, Pt.2](https://open.spotify.com/album/4xOPbFqD6MbJVd7cQhfzU9) | 3:35 | 2026-12-01 |  |
+| [BAILE NO RXOTA](https://open.spotify.com/track/3ll1oyrd95gYrzerOoBDod) | [Irmãs de Pau](https://open.spotify.com/artist/2M0BRHVrzJ5y20huTCzMJu), [Ebony](https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb), [LARINHX](https://open.spotify.com/artist/00kQ5yo7yxd5KC1ihuH77i) | [Gambiarra Chic, Pt\. 2](https://open.spotify.com/album/1cDks8kvbTPzmr8McMduVi) | 3:35 | 2025-05-22 | 2026-12-01 |
 | [Bourbon](https://open.spotify.com/track/3a9UuunxKhSCrwWI0kr7jm) | [Ebony](https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb), [AJ Wav](https://open.spotify.com/artist/7zVUKHKN1NSVZx7LMsG3B8) | [Condessa](https://open.spotify.com/album/56GC33MRAGNUmiZ2gDulgf) | 1:45 | 2023-12-30 | 2024-04-11 |
 | [Bourbon \- Ao Vivo no Estúdio MangoLab](https://open.spotify.com/track/4UMHhiFTQwywcStHOjKzVc) | [Ebony](https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb), [MangoLab](https://open.spotify.com/artist/5Dy75ZScAdoNKi4vC8oCym) | [Bourbon \(Ao Vivo no Estúdio MangoLab\)](https://open.spotify.com/album/5Z9yIfKWr5Z3gxSu1Akmw8) | 1:50 | 2024-04-11 | 2025-05-15 |
 | [BRASILEIRINHA](https://open.spotify.com/track/3toAO2cP04P6zKIQf4bx0r) | [Pep Starling](https://open.spotify.com/artist/2OKT3UlyCvDefb14iq4E71), [SPEEDTEST](https://open.spotify.com/artist/6ddDsGckb6YrBYs05ROyTu) | [BRASILEIRINHA](https://open.spotify.com/album/2Kh7WzFexVNaUSKRUXXBbB) | 1:49 | 2026-02-05 | 2026-02-06 |

@@ -2,7 +2,7 @@
 
 ### [This Is Shaboozey](https://open.spotify.com/playlist/37i9dQZF1DZ06evO23Vfpd)
 
-> This is Shaboozey\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 71 songs - 3 hr 35 min
 

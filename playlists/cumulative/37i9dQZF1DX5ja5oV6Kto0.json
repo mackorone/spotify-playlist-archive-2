@@ -8940,7 +8940,7 @@
       ],
       "date_added": "2026-02-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 165415,
       "name": "Greedy",
       "url": "https://open.spotify.com/track/5cAMVFzVl7GqwZSrZkShoE"
@@ -15460,6 +15460,36 @@
       "duration_ms": 156269,
       "name": "No Problems",
       "url": "https://open.spotify.com/track/5CEjDNYlE2T2iBrQRN3PAU"
+    },
+    {
+      "album": {
+        "name": "No Stylist",
+        "url": "https://open.spotify.com/album/7ErtK2uvBc6xxUFfq50ejO"
+      },
+      "artists": [
+        {
+          "name": "Egertton",
+          "url": "https://open.spotify.com/artist/4Hz1UttsadDCW4xA41XKoV"
+        },
+        {
+          "name": "YKB",
+          "url": "https://open.spotify.com/artist/2f8rjDwhSy9IDL6sB6BEEE"
+        },
+        {
+          "name": "Gimba",
+          "url": "https://open.spotify.com/artist/6ce9dKPssK7XOIyar9S4vK"
+        },
+        {
+          "name": "Twitchpapi",
+          "url": "https://open.spotify.com/artist/5kZxf4lsVpHE9AnLqUpmpZ"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173124,
+      "name": "No Stylist",
+      "url": "https://open.spotify.com/track/0MmquwEJ2BPZOCWfuV0IfT"
     },
     {
       "album": {

@@ -1,12 +1,12 @@
 {
-  "description": "This is Prof. The essential tracks, all in one playlist.",
-  "num_followers": 32480,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 32499,
   "original_name": "This Is Prof",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAAChMxPDdJyP17W/SNxi225M",
+  "snapshot_id": "awtrAAAAAADxq+IpvwJdhoN1ZXTf1Ll5",
   "tracks": [
     {
       "added_at": null,
@@ -231,22 +231,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pookie Baby",
-        "url": "https://open.spotify.com/album/4PsACI8jpFTGFgpbTUat5A"
-      },
-      "artists": [
-        {
-          "name": "Prof",
-          "url": "https://open.spotify.com/artist/1LyTmnoxLipUwTEHWSRziG"
-        }
-      ],
-      "duration_ms": 210186,
-      "name": "Light Work",
-      "url": "https://open.spotify.com/track/2LRLHZKFo7N7diPirNcVjh"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "King Gampo",
         "url": "https://open.spotify.com/album/2JQWfvAfH1f5ypTohkGfT2"
       },
@@ -259,6 +243,22 @@
       "duration_ms": 205426,
       "name": "The Season",
       "url": "https://open.spotify.com/track/5zvPlnOXaOoknahmh69RiI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Pookie Baby",
+        "url": "https://open.spotify.com/album/4PsACI8jpFTGFgpbTUat5A"
+      },
+      "artists": [
+        {
+          "name": "Prof",
+          "url": "https://open.spotify.com/artist/1LyTmnoxLipUwTEHWSRziG"
+        }
+      ],
+      "duration_ms": 210186,
+      "name": "Light Work",
+      "url": "https://open.spotify.com/track/2LRLHZKFo7N7diPirNcVjh"
     },
     {
       "added_at": null,
@@ -303,26 +303,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Horse",
-        "url": "https://open.spotify.com/album/5S5Yc3c77mjVpb87Ko8PAm"
-      },
-      "artists": [
-        {
-          "name": "Prof",
-          "url": "https://open.spotify.com/artist/1LyTmnoxLipUwTEHWSRziG"
-        },
-        {
-          "name": "Kevin Gates",
-          "url": "https://open.spotify.com/artist/1gPhS1zisyXr5dHTYZyiMe"
-        }
-      ],
-      "duration_ms": 215800,
-      "name": "Devils Gate (with Kevin Gates)",
-      "url": "https://open.spotify.com/track/334BlFXoVUhroNjxfzATJp"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "OH SHIT!!!",
         "url": "https://open.spotify.com/album/5BQFPnz90fOR5PcWOZIQ1G"
       },
@@ -339,6 +319,26 @@
       "duration_ms": 185907,
       "name": "OH SHIT!!!",
       "url": "https://open.spotify.com/track/3lVcorG2PGbrTJkwkapgkl"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Horse",
+        "url": "https://open.spotify.com/album/5S5Yc3c77mjVpb87Ko8PAm"
+      },
+      "artists": [
+        {
+          "name": "Prof",
+          "url": "https://open.spotify.com/artist/1LyTmnoxLipUwTEHWSRziG"
+        },
+        {
+          "name": "Kevin Gates",
+          "url": "https://open.spotify.com/artist/1gPhS1zisyXr5dHTYZyiMe"
+        }
+      ],
+      "duration_ms": 215800,
+      "name": "Devils Gate (with Kevin Gates)",
+      "url": "https://open.spotify.com/track/334BlFXoVUhroNjxfzATJp"
     },
     {
       "added_at": null,

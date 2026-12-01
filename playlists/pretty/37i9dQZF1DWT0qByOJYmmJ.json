@@ -1,6 +1,6 @@
 {
   "description": "Tristeza independiente para aquellos d\u00edas de baj\u00f3n. Pehuenche, Renee Mooi en portada. ",
-  "num_followers": 625686,
+  "num_followers": 625649,
   "original_name": "Qu\u00e9 Sad!",
   "owner": {
     "name": "Spotify",
@@ -939,18 +939,18 @@
     {
       "added_at": "2026-11-06 06:00:06",
       "album": {
-        "name": "La Despedida",
-        "url": "https://open.spotify.com/album/7kIG2qcC1fEiIi4bOjF3qE"
+        "name": "La Perra Soledad",
+        "url": "https://open.spotify.com/album/4KxzEIFakAHj2O5jClpLbX"
       },
       "artists": [
         {
-          "name": "Pehuenche",
-          "url": "https://open.spotify.com/artist/7oXCcD0gC5pmtZk0HIxOhk"
+          "name": "Arroba Nat",
+          "url": "https://open.spotify.com/artist/4Srl3qf5e1RfnXi5wBlIL4"
         }
       ],
-      "duration_ms": 226018,
-      "name": "La Despedida",
-      "url": "https://open.spotify.com/track/47yunkbH5ZSaT7zcRX2UZX"
+      "duration_ms": 188228,
+      "name": "La Perra Soledad",
+      "url": "https://open.spotify.com/track/1s7y3gBwzBpucREn0Pgwxr"
     },
     {
       "added_at": "2026-11-06 06:00:06",
@@ -971,22 +971,6 @@
     {
       "added_at": "2026-11-06 06:00:06",
       "album": {
-        "name": "La Perra Soledad",
-        "url": "https://open.spotify.com/album/4KxzEIFakAHj2O5jClpLbX"
-      },
-      "artists": [
-        {
-          "name": "Arroba Nat",
-          "url": "https://open.spotify.com/artist/4Srl3qf5e1RfnXi5wBlIL4"
-        }
-      ],
-      "duration_ms": 188228,
-      "name": "La Perra Soledad",
-      "url": "https://open.spotify.com/track/1s7y3gBwzBpucREn0Pgwxr"
-    },
-    {
-      "added_at": "2026-11-06 06:00:06",
-      "album": {
         "name": "La Vida Nos Hizo En Pares",
         "url": "https://open.spotify.com/album/5K2ZzoGMtuuml2Bg2ueaZQ"
       },
@@ -999,6 +983,22 @@
       "duration_ms": 177450,
       "name": "La Vida Nos Hizo En Pares",
       "url": "https://open.spotify.com/track/3gXaySyXvlEfzUNgiJJgE7"
+    },
+    {
+      "added_at": "2026-11-06 06:00:06",
+      "album": {
+        "name": "La Despedida",
+        "url": "https://open.spotify.com/album/7kIG2qcC1fEiIi4bOjF3qE"
+      },
+      "artists": [
+        {
+          "name": "Pehuenche",
+          "url": "https://open.spotify.com/artist/7oXCcD0gC5pmtZk0HIxOhk"
+        }
+      ],
+      "duration_ms": 226018,
+      "name": "La Despedida",
+      "url": "https://open.spotify.com/track/47yunkbH5ZSaT7zcRX2UZX"
     },
     {
       "added_at": "2026-11-06 06:00:06",
@@ -1076,9 +1076,9 @@
           "url": "https://open.spotify.com/artist/6OBGbSaBUvQtk9wpQfDbOE"
         }
       ],
-      "duration_ms": 179094,
-      "name": "V\u00e1monos a Marte",
-      "url": "https://open.spotify.com/track/2TzkIzgzIHhewMxyh1u4hh"
+      "duration_ms": 235470,
+      "name": "Colapso",
+      "url": "https://open.spotify.com/track/7dT9D6117e5DbhnKxDLNW9"
     },
     {
       "added_at": "2026-11-06 06:00:06",
@@ -1160,9 +1160,9 @@
           "url": "https://open.spotify.com/artist/6OBGbSaBUvQtk9wpQfDbOE"
         }
       ],
-      "duration_ms": 235470,
-      "name": "Colapso",
-      "url": "https://open.spotify.com/track/7dT9D6117e5DbhnKxDLNW9"
+      "duration_ms": 179094,
+      "name": "V\u00e1monos a Marte",
+      "url": "https://open.spotify.com/track/2TzkIzgzIHhewMxyh1u4hh"
     },
     {
       "added_at": "2026-11-06 06:00:06",

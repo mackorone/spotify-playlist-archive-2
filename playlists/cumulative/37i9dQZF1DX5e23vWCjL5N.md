@@ -4,7 +4,7 @@
 
 > Punchline, storytelling, rap italiano\. Ele A in cover.
 
-505 songs - 1 day 1 hr 35 min
+506 songs - 1 day 1 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -462,6 +462,7 @@
 | [Top \(feat\. MadMan\)](https://open.spotify.com/track/2aH4Ec7vu87IeXFrtjtR17) | [Gemitaiz](https://open.spotify.com/artist/4upwdFMlZBmQ68jP9jPzjK), [MadMan](https://open.spotify.com/artist/3MkkSf3u5KU52Mb2iMrqeX) | [Eclissi](https://open.spotify.com/album/0VliboIrLzdC2Qgjdm5V4S) | 3:11 | 2022-05-12 | 2023-12-01 |
 | [TOP BOY](https://open.spotify.com/track/7dONqMIllUjN1VztWTWvHf) | [Helmi](https://open.spotify.com/artist/2mvMdmcLoPwfaUHlgwRJlj) | [TOP BOY](https://open.spotify.com/album/0ZnweYsMDMzotgSbWozdu7) | 1:56 | 2026-04-09 | 2026-10-02 |
 | [TOPBOY \(feat\. Noyz Narcos\)](https://open.spotify.com/track/0FvfjiQZ5vEO4XLGX5Uubk) | [Lazza](https://open.spotify.com/artist/0jdNdfi4vAuVi7a6cPDFBM), [Noyz Narcos](https://open.spotify.com/artist/49UAapOfpOg1ZOU4xf2NgY) | [SIRIO](https://open.spotify.com/album/2v7KXdLrb81rGL9G7jwcjF) | 3:26 | 2022-04-15 | 2026-10-09 |
+| [TORO](https://open.spotify.com/track/5bv4v8jZJZQPKzvKUHbC8F) | [POLEMICA](https://open.spotify.com/artist/43hzLhwtbiqp35sdVTMpqE), [kasp](https://open.spotify.com/artist/048NuaV1oQuPYY6sgEcsDG) | [TORO](https://open.spotify.com/album/2dL85do0sv6TmF7p7rydcH) | 2:37 | 2026-12-01 |  |
 | [Totoro 2](https://open.spotify.com/track/2Br5XZZK8B5cYELcUV0ctM) | [Massimo Pericolo](https://open.spotify.com/artist/1El4YQA8oCXX7ynFSxRTFq) | [Le cose cambiano](https://open.spotify.com/album/50SWJ7Aq7XuSKl8SJYFnn9) | 3:08 | 2023-11-30 | 2024-03-29 |
 | [tra parentesi](https://open.spotify.com/track/1FVGtE2nAqIR22ial5EbHo) | [Westcross](https://open.spotify.com/artist/6CWIvN7FdCWsZZYcfmYPzk) | [tra parentesi](https://open.spotify.com/album/1szcGWQ3Mgv5VZwxmobw66) | 1:58 | 2025-11-28 | 2026-01-15 |
 | [TRAPHOUSE \(feat\. Massimo Pericolo\)](https://open.spotify.com/track/6WuGf5uKp3zOEv70OuErP7) | [Noyz Narcos](https://open.spotify.com/artist/49UAapOfpOg1ZOU4xf2NgY), [Massimo Pericolo](https://open.spotify.com/artist/1El4YQA8oCXX7ynFSxRTFq), [Sine](https://open.spotify.com/artist/4IEJn7FhTQoNgvSlBH8H6n) | [VIRUS](https://open.spotify.com/album/1sLrrbc4ZAivtSdEApAi3q) | 2:32 | 2023-04-27 | 2023-12-15 |

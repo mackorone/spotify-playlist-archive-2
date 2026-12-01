@@ -2,7 +2,7 @@
 
 ### [This Is Campo De Almas.](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1kiYWz)
 
-> This is Campo De Almas.\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 84 songs - 5 hr 24 min
 

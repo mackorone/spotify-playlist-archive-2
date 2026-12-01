@@ -1,6 +1,6 @@
 {
   "description": "The latest from Travis Scott, Anuel AA, Slayyyter, PAWSA and Helena Deland.",
-  "num_followers": 599977,
+  "num_followers": 599944,
   "original_name": "New Music Friday Canada",
   "owner": {
     "name": "Spotify",
@@ -220,7 +220,7 @@
           "url": "https://open.spotify.com/artist/5TvdGhdmRObqOkU6eGfXb5"
         }
       ],
-      "duration_ms": 134417,
+      "duration_ms": 134361,
       "name": "Hate That I Miss You",
       "url": "https://open.spotify.com/track/30swT4dPYS7vcsnwDmR9xH"
     },
@@ -907,17 +907,25 @@
     {
       "added_at": "2026-11-27 05:02:11",
       "album": {
-        "name": "So What ?",
+        "name": "So What?",
         "url": "https://open.spotify.com/album/3yvJhSR0xZ77cAR88QmfcH"
       },
       "artists": [
         {
           "name": "Sultaan",
           "url": "https://open.spotify.com/artist/7frYUe4C7A42uZqCzD34Y4"
+        },
+        {
+          "name": "Byg Byrd",
+          "url": "https://open.spotify.com/artist/1QO8PBgZ3Cv1xtKyw9ihjT"
+        },
+        {
+          "name": "Chubbs",
+          "url": "https://open.spotify.com/artist/6Uz31eS6LDYSHztJnJcFqE"
         }
       ],
       "duration_ms": 158045,
-      "name": "So What ?",
+      "name": "So What?",
       "url": "https://open.spotify.com/track/4qeB1ctb4jOSO2u63Xd2Cx"
     },
     {

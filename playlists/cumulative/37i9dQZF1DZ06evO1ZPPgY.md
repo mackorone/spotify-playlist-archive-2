@@ -2,7 +2,7 @@
 
 ### [This Is Barry White](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1ZPPgY)
 
-> This is Barry White\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 101 songs - 8 hr 35 min
 

@@ -1,12 +1,12 @@
 {
   "description": "Tune into the finest of Tamil Indie music!\nCover : Saurav Srisan & Tanisha Gnanavel",
-  "num_followers": 88515,
+  "num_followers": 88651,
   "original_name": "Tamil Indie",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAF2z7v6wTwFUk7BCu6SQxbU1NmPZ",
+  "snapshot_id": "AAAAAEZA/OBdJ3wGZZcdlnRYeJeqt7jL",
   "tracks": [
     {
       "added_at": "2026-09-24 14:35:09",
@@ -193,6 +193,26 @@
       "url": "https://open.spotify.com/track/5PL0PtPlaSjH6eQdA9WfFS"
     },
     {
+      "added_at": "2026-12-01 09:17:39",
+      "album": {
+        "name": "Dimikki",
+        "url": "https://open.spotify.com/album/0bNxUBAunfhIgoZldCDpDb"
+      },
+      "artists": [
+        {
+          "name": "Ashwin Vinayagamoorthy",
+          "url": "https://open.spotify.com/artist/7rT3iNEH8cFBmfMu7V4A7h"
+        },
+        {
+          "name": "Chinmayi",
+          "url": "https://open.spotify.com/artist/5UJ2sHO2ELrgW6aXeRLTQQ"
+        }
+      ],
+      "duration_ms": 216000,
+      "name": "Dimikki",
+      "url": "https://open.spotify.com/track/3G5ffXjvnTQV3VrI0jGXyu"
+    },
+    {
       "added_at": "2026-11-20 03:33:30",
       "album": {
         "name": "Mudhal Muraiyaai",
@@ -235,22 +255,6 @@
       "duration_ms": 236254,
       "name": "Maranthathey - From \"Nejama?\"",
       "url": "https://open.spotify.com/track/6dtNPmWMwWMKxQWtWE4QEx"
-    },
-    {
-      "added_at": "2026-03-25 09:30:08",
-      "album": {
-        "name": "Maname",
-        "url": "https://open.spotify.com/album/7ekJRzvF4WcSUNddETbXjm"
-      },
-      "artists": [
-        {
-          "name": "Sarah Black",
-          "url": "https://open.spotify.com/artist/42HHTJt9IDWgxElbHzZStO"
-        }
-      ],
-      "duration_ms": 146000,
-      "name": "Maname",
-      "url": "https://open.spotify.com/track/1dhe3PICallkMWr9098yzp"
     },
     {
       "added_at": "2026-09-21 14:27:29",
@@ -329,30 +333,6 @@
       "url": "https://open.spotify.com/track/2bZnygpzbwjFtDWHdQL8F9"
     },
     {
-      "added_at": "2026-05-28 03:57:20",
-      "album": {
-        "name": "Kaadhal Yaathiriye (From \"Think Indie\")",
-        "url": "https://open.spotify.com/album/5YawLSM6jt8nqy9YcEWCgM"
-      },
-      "artists": [
-        {
-          "name": "rudh",
-          "url": "https://open.spotify.com/artist/2Q3UCe0lQfw6yrq7EoOb4t"
-        },
-        {
-          "name": "Sanjeeta Bhattacharya",
-          "url": "https://open.spotify.com/artist/4Kz7utJFZMqzO9lS4mfgvc"
-        },
-        {
-          "name": "Thamizh Aadhavan",
-          "url": "https://open.spotify.com/artist/2naoxh21roEyvOd7NWwDUb"
-        }
-      ],
-      "duration_ms": 190105,
-      "name": "Kaadhal Yaathiriye - From \"Think Indie\"",
-      "url": "https://open.spotify.com/track/1GTWzhdIIIugDh4AClJ2ZF"
-    },
-    {
       "added_at": "2026-11-13 00:30:20",
       "album": {
         "name": "Kadhal (Like That)",
@@ -379,26 +359,6 @@
       "duration_ms": 200996,
       "name": "Kadhal (Like That)",
       "url": "https://open.spotify.com/track/70VStRuTfPm7WmtbunSj2L"
-    },
-    {
-      "added_at": "2026-06-14 06:04:55",
-      "album": {
-        "name": "Aravindh",
-        "url": "https://open.spotify.com/album/5MMZDHwfBtTiaNr3JD5lxQ"
-      },
-      "artists": [
-        {
-          "name": "Anirudh Ravichander",
-          "url": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
-        },
-        {
-          "name": "Super Subu",
-          "url": "https://open.spotify.com/artist/6sXT8Cggm4tmoxhVjaUVs0"
-        }
-      ],
-      "duration_ms": 249000,
-      "name": "Aravindh",
-      "url": "https://open.spotify.com/track/1G2h7mB8UJi8qG0TbVEjGP"
     },
     {
       "added_at": "2026-08-10 12:03:00",
@@ -587,26 +547,6 @@
       "duration_ms": 150000,
       "name": "Vazhimuzhudhum Varuvayaa??",
       "url": "https://open.spotify.com/track/3ZQGf9VkV4AiDIaLNBFHoi"
-    },
-    {
-      "added_at": "2026-05-06 10:50:13",
-      "album": {
-        "name": "POCHA (From \"Cheers Music\")",
-        "url": "https://open.spotify.com/album/2K4e3kPsAoW2BGhSyDyeEW"
-      },
-      "artists": [
-        {
-          "name": "Sublahshini",
-          "url": "https://open.spotify.com/artist/0nh5cRtt03SU6LhzhVC5fv"
-        },
-        {
-          "name": "Anand Kashinath",
-          "url": "https://open.spotify.com/artist/6MIdOllsuMuSj4s6b833Di"
-        }
-      ],
-      "duration_ms": 213000,
-      "name": "POCHA - From \"Cheers Music\"",
-      "url": "https://open.spotify.com/track/6T4r1F01eg0jmcal7ulg4j"
     },
     {
       "added_at": "2026-10-10 00:55:15",
@@ -865,22 +805,6 @@
       "url": "https://open.spotify.com/track/3oNz3t9DcGJON3LFV4AXqi"
     },
     {
-      "added_at": "2026-04-08 11:14:11",
-      "album": {
-        "name": "Raw Tapes 01 (Acoustic)",
-        "url": "https://open.spotify.com/album/4qQWsDwWHyfz46GkKWgah7"
-      },
-      "artists": [
-        {
-          "name": "Kaber Vasuki",
-          "url": "https://open.spotify.com/artist/7dDSQfbUWrNvRqpNP92slb"
-        }
-      ],
-      "duration_ms": 610797,
-      "name": "Frangipani - Acoustic",
-      "url": "https://open.spotify.com/track/38xB1JeSCiElBawdcatCrg"
-    },
-    {
       "added_at": "2026-06-25 06:29:15",
       "album": {
         "name": "Sainkalam",
@@ -977,26 +901,6 @@
       "url": "https://open.spotify.com/track/0r98oYeF5In7SCfgRR4B57"
     },
     {
-      "added_at": "2026-06-10 11:40:12",
-      "album": {
-        "name": "VALAYAL GOLUSU",
-        "url": "https://open.spotify.com/album/0bA1037iLb0YxXi4Ql1EwI"
-      },
-      "artists": [
-        {
-          "name": "Junior Nithya",
-          "url": "https://open.spotify.com/artist/40ZhJCJheQU4Vgv544SLV3"
-        },
-        {
-          "name": "John Robins",
-          "url": "https://open.spotify.com/artist/4vrGxEyhSmRkywIlWp8Xqc"
-        }
-      ],
-      "duration_ms": 252090,
-      "name": "VALAYAL GOLUSU",
-      "url": "https://open.spotify.com/track/6zbhIEf4Vi0j6enoeM47KZ"
-    },
-    {
       "added_at": "2026-06-08 12:02:22",
       "album": {
         "name": "Neeye Pirai (From \"Loopd\")",
@@ -1059,30 +963,6 @@
       "duration_ms": 218500,
       "name": "Jenny",
       "url": "https://open.spotify.com/track/6a6PTDbagCbU5Ta2UtgmTb"
-    },
-    {
-      "added_at": "2026-06-08 12:01:11",
-      "album": {
-        "name": "Oorvasi",
-        "url": "https://open.spotify.com/album/2owQPYGoJkmRgMDwsm8EKH"
-      },
-      "artists": [
-        {
-          "name": "Rukhsar Bandhukia",
-          "url": "https://open.spotify.com/artist/7fbLHUFs78wFd4KxpQB1vC"
-        },
-        {
-          "name": "OJ Da Tamil Rapper",
-          "url": "https://open.spotify.com/artist/0tphHIjvOj8Xkc8Q7WH27C"
-        },
-        {
-          "name": "Mann Taneja",
-          "url": "https://open.spotify.com/artist/4nrzV0KNK93wplq40UzfkW"
-        }
-      ],
-      "duration_ms": 237333,
-      "name": "Oorvasi",
-      "url": "https://open.spotify.com/track/0Rj7HxwijxQEydIca9Jdja"
     },
     {
       "added_at": "2026-04-30 05:49:33",
@@ -1179,26 +1059,6 @@
       "duration_ms": 176333,
       "name": "yeno",
       "url": "https://open.spotify.com/track/62Ga2w2umiuR97MUKVQKWm"
-    },
-    {
-      "added_at": "2026-04-08 05:18:09",
-      "album": {
-        "name": "Oh My Baby",
-        "url": "https://open.spotify.com/album/3G9ETvDZGYQvOEQwWFi8RV"
-      },
-      "artists": [
-        {
-          "name": "Sharon Shobana Vasudevan",
-          "url": "https://open.spotify.com/artist/34T3pEe3EpbGVta9jXsTxg"
-        },
-        {
-          "name": "Sridhar Sena",
-          "url": "https://open.spotify.com/artist/5YSYUHw3olaxG4SZhtCPET"
-        }
-      ],
-      "duration_ms": 276645,
-      "name": "Oh My Baby",
-      "url": "https://open.spotify.com/track/6ZEz7w3tmInPP7WlK9C1wB"
     }
   ],
   "unique_name": "Tamil Indie",

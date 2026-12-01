@@ -2,7 +2,7 @@
 
 ### [This Is Sam Fender](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3SDnFW)
 
-> This is Sam Fender\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 48 songs - 3 hr 2 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is The Slits](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3q9mvf)
 
-> This is The Slits\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 35 songs - 2 hr 2 min
 

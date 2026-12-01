@@ -2,7 +2,7 @@
 
 ### [This Is Danny Go!](https://open.spotify.com/playlist/37i9dQZF1DZ06evO27qjXa)
 
-> This is Danny Go!\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 61 songs - 4 hr 5 min
 

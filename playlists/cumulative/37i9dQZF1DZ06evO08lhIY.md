@@ -2,7 +2,7 @@
 
 ### [This Is Limoblaze](https://open.spotify.com/playlist/37i9dQZF1DZ06evO08lhIY)
 
-> This is Limoblaze\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 90 songs - 5 hr 0 min
 

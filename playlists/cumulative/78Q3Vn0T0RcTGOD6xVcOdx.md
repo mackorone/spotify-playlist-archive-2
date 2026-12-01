@@ -4,7 +4,7 @@
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-467 songs - 1 day 3 hr 10 min
+468 songs - 1 day 3 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -451,6 +451,7 @@
 | [Wake Up](https://open.spotify.com/track/3Fssjt2iU3o9es02hHG7zU) | [Tim West](https://open.spotify.com/artist/3sFIhAnBDrkqKhA3gpzaiN) | [Wake Up](https://open.spotify.com/album/4zB2XulbZ8AF79LrbbUQ03) | 3:25 | 2025-01-26 | 2026-06-12 |
 | [WAKE UP, WAKE UP THIS IS REAL](https://open.spotify.com/track/5wpNGT7mQ1mSSs2HJdfbg5) | [PM not AM](https://open.spotify.com/artist/59FYG63fAJ258g4kNk3Ast) | [WAKE UP, WAKE UP THIS IS REAL](https://open.spotify.com/album/7FxLh6BDWM8sunWkhjE9H4) | 3:44 | 2026-08-29 |  |
 | [Waste My Time](https://open.spotify.com/track/0sSSch8UYVzAcbtwOELzAl) | [YogieYo](https://open.spotify.com/artist/0TRG00teI853lKg1tolH8R) | [Waste My Time](https://open.spotify.com/album/04cB9DqVEsWRiFwZDKDxzn) | 1:42 | 2025-01-26 | 2026-06-12 |
+| [Watagwan](https://open.spotify.com/track/1HtnRgMK8sGBriANpmwjdU) | [caddytunes](https://open.spotify.com/artist/7oUJOALJZc4XY7xljtZ39F) | [Watagwan](https://open.spotify.com/album/2yDzzZXtPMS9ZckPrO4DpV) | 2:48 | 2026-11-30 |  |
 | [WATIMAGBO](https://open.spotify.com/track/5EuErnwjFlkcBwl4UhWQgz) | [Ade s kay](https://open.spotify.com/artist/6FfBy7k1UXoc9GRrbkLv94) | [WATIMAGBO](https://open.spotify.com/album/3g0wQ9hzpCU5rr81L8N0Nv) | 2:19 | 2026-11-17 |  |
 | [we can't be friends \(wait for your love\)](https://open.spotify.com/track/46kspZSY3aKmwQe7O77fCC) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [eternal sunshine](https://open.spotify.com/album/71PfP4E9roOXAudea1aPGw) | 3:48 | 2025-01-24 | 2026-06-12 |
 | [Wet Sequence](https://open.spotify.com/track/4ebispnT2FwPHpCZ4FYESU) | [MOHAA](https://open.spotify.com/artist/6PSioLt0RTf8cPQLVhCEoT), [Vapor Loop](https://open.spotify.com/artist/74r57qxsA5sbwOMYJgKLcO), [Nebruk](https://open.spotify.com/artist/097AaJD5m9i4cuDnfWw5BU) | [Mood Structure](https://open.spotify.com/album/20nYGgiH0kR7A6VJIL4tnh) | 5:23 | 2026-06-13 | 2026-10-08 |

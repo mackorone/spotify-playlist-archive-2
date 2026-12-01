@@ -894,16 +894,16 @@
       },
       "artists": [
         {
+          "name": "Shweta Mohan",
+          "url": "https://open.spotify.com/artist/1rdQOMFFtoskDXXUVjiGo9"
+        },
+        {
           "name": "Raju Singh",
           "url": "https://open.spotify.com/artist/7nok5RndHMd3FHe4ubHX80"
         },
         {
           "name": "Sameer Anjaan",
           "url": "https://open.spotify.com/artist/5sifufajls8Q6k04Y4F8mH"
-        },
-        {
-          "name": "Shweta Mohan",
-          "url": "https://open.spotify.com/artist/1rdQOMFFtoskDXXUVjiGo9"
         }
       ],
       "date_added": "2026-11-18",
@@ -3672,7 +3672,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 198118,
       "name": "Betuka (From \"Nakhrewaalii\")",
       "url": "https://open.spotify.com/track/3pC8CMsyGkr2MKLrvEjQZU"
@@ -6948,20 +6948,20 @@
       },
       "artists": [
         {
-          "name": "Anand-Milind",
-          "url": "https://open.spotify.com/artist/2owjgBZQ70LoCNHIgW3gSk"
-        },
-        {
-          "name": "Javed Akhtar",
-          "url": "https://open.spotify.com/artist/3UpmjPgIFSGqnxXuiwD014"
-        },
-        {
           "name": "Sonu Nigam",
           "url": "https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2"
         },
         {
           "name": "Kaushiki Chakraborty",
           "url": "https://open.spotify.com/artist/4qWXi8Qj92dQOEJihdVqjI"
+        },
+        {
+          "name": "Javed Akhtar",
+          "url": "https://open.spotify.com/artist/3UpmjPgIFSGqnxXuiwD014"
+        },
+        {
+          "name": "Anand-Milind",
+          "url": "https://open.spotify.com/artist/2owjgBZQ70LoCNHIgW3gSk"
         }
       ],
       "date_added": "2026-11-20",
@@ -16773,6 +16773,32 @@
     },
     {
       "album": {
+        "name": "Eetha (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/0mFq5bLDSIIvAs7h5V7TPa"
+      },
+      "artists": [
+        {
+          "name": "Ajay-Atul",
+          "url": "https://open.spotify.com/artist/5fvTHKKzW44A9867nPDocM"
+        },
+        {
+          "name": "Vishal Mishra",
+          "url": "https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507"
+        },
+        {
+          "name": "Amitabh Bhattacharya",
+          "url": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185125,
+      "name": "Maii Re - From \"Eetha\"",
+      "url": "https://open.spotify.com/track/1qQVRxo1NP2NhcK6DlTetb"
+    },
+    {
+      "album": {
         "name": "maikhana",
         "url": "https://open.spotify.com/album/7JkHK1NfMiEzjS8rNs0R6E"
       },
@@ -17399,6 +17425,32 @@
     },
     {
       "album": {
+        "name": "Panchayat Season 5 (Music from the Series)",
+        "url": "https://open.spotify.com/album/1Ozya0WsYOyElgFmBHbDf0"
+      },
+      "artists": [
+        {
+          "name": "Anurag Saikia",
+          "url": "https://open.spotify.com/artist/6hzngLO20cX5IGqT0hVv1G"
+        },
+        {
+          "name": "Omprakash Singh Yadav",
+          "url": "https://open.spotify.com/artist/6UpucLdoAngeklzIRzGQLs"
+        },
+        {
+          "name": "Dr. Sagar",
+          "url": "https://open.spotify.com/artist/1H6r9IIAHauRohuPcbf1Jd"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209642,
+      "name": "Manwa Na Maane (From \"Panchayat Season 5\")",
+      "url": "https://open.spotify.com/track/3IaOKy2ZVCd3YMTjfc4Fjs"
+    },
+    {
+      "album": {
         "name": "Marammat",
         "url": "https://open.spotify.com/album/4QIFTipmqIvkyihm5jrVKF"
       },
@@ -17926,7 +17978,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 179780,
       "name": "Mehfooz",
       "url": "https://open.spotify.com/track/2lrkZ9XMF1tholGhs3fOsp"
@@ -22625,6 +22677,36 @@
     },
     {
       "album": {
+        "name": "Panchayat Season 5 (Music from the Series)",
+        "url": "https://open.spotify.com/album/1Ozya0WsYOyElgFmBHbDf0"
+      },
+      "artists": [
+        {
+          "name": "Anurag Saikia",
+          "url": "https://open.spotify.com/artist/6hzngLO20cX5IGqT0hVv1G"
+        },
+        {
+          "name": "Udit Narayan",
+          "url": "https://open.spotify.com/artist/70B80Lwx2sxti0M1Ng9e8K"
+        },
+        {
+          "name": "Deepali Sathe",
+          "url": "https://open.spotify.com/artist/3cGXRvJBjBJ2Uz01Tzh8kI"
+        },
+        {
+          "name": "JUNO",
+          "url": "https://open.spotify.com/artist/0uwbmn6SWX4kujbrDTnjaj"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165200,
+      "name": "Rang Daali Re (From \"Panchayat Season 5\")",
+      "url": "https://open.spotify.com/track/7sGkehUX3gmNl8e1VzjW3h"
+    },
+    {
+      "album": {
         "name": "Rang Rasiya",
         "url": "https://open.spotify.com/album/4UXeidzvJGfHPFYD6fPDAM"
       },
@@ -25882,7 +25964,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 283759,
       "name": "Tab Se",
       "url": "https://open.spotify.com/track/3h7iEgYOJykyI8LxN4yJbc"
@@ -27350,8 +27432,8 @@
           "url": "https://open.spotify.com/artist/0kJO65h553i1iGsZutBuqz"
         },
         {
-          "name": "Acharya",
-          "url": "https://open.spotify.com/artist/43qmKkBCtidqWEoPgycfOu"
+          "name": "ACHARYA",
+          "url": "https://open.spotify.com/artist/4Dx7ozJLYPppMxZBdIAsHa"
         }
       ],
       "date_added": "2026-11-26",

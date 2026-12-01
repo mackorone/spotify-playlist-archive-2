@@ -2,7 +2,7 @@
 
 ### [This Is At the Drive\-In](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3k8WTC)
 
-> This is At the Drive\-In\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 68 songs - 4 hr 10 min
 

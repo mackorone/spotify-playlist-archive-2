@@ -2,7 +2,7 @@
 
 ### [This Is Pop Smoke](https://open.spotify.com/playlist/37i9dQZF1DZ06evO04kFZs)
 
-> This is Pop Smoke\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 115 songs - 5 hr 25 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Vicente Fernández](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2PVLJS)
 
-> This is Vicente Fernández\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 77 songs - 4 hr 3 min
 

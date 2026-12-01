@@ -1,6 +1,6 @@
 {
   "description": "Ghazals for the rapture and passion of intense love and longing. Cover - Jagjit Singh",
-  "num_followers": 146031,
+  "num_followers": 146068,
   "original_name": "Golden Ghazals",
   "owner": {
     "name": "Spotify",
@@ -371,30 +371,6 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Koi Yaad Koi Baat",
-        "url": "https://open.spotify.com/album/5mCkN9GNZCQ6X1iSpfDJO8"
-      },
-      "artists": [
-        {
-          "name": "Jazim Sharma",
-          "url": "https://open.spotify.com/artist/5tUNLzDOTfdJ3WNBhNAJMB"
-        },
-        {
-          "name": "Ajay Singha",
-          "url": "https://open.spotify.com/artist/6tDbydAljjt6gbWl7F9yFc"
-        },
-        {
-          "name": "Shellee",
-          "url": "https://open.spotify.com/artist/5DJ2ZMr3PC7eTtYAZLOP4n"
-        }
-      ],
-      "duration_ms": 284999,
-      "name": "Koi Yaad Koi Baat",
-      "url": "https://open.spotify.com/track/3M2rwp7OkZU9nhbnmhMy3V"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
         "name": "Ghar",
         "url": "https://open.spotify.com/album/3oh78sSYIUUeRvMMZAbgPe"
       },
@@ -439,6 +415,30 @@
       "duration_ms": 228240,
       "name": "Intezaar",
       "url": "https://open.spotify.com/track/565ILtHtx2CG2RTM2m5kvF"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Koi Yaad Koi Baat",
+        "url": "https://open.spotify.com/album/5mCkN9GNZCQ6X1iSpfDJO8"
+      },
+      "artists": [
+        {
+          "name": "Jazim Sharma",
+          "url": "https://open.spotify.com/artist/5tUNLzDOTfdJ3WNBhNAJMB"
+        },
+        {
+          "name": "Ajay Singha",
+          "url": "https://open.spotify.com/artist/6tDbydAljjt6gbWl7F9yFc"
+        },
+        {
+          "name": "Shellee",
+          "url": "https://open.spotify.com/artist/5DJ2ZMr3PC7eTtYAZLOP4n"
+        }
+      ],
+      "duration_ms": 284999,
+      "name": "Koi Yaad Koi Baat",
+      "url": "https://open.spotify.com/track/3M2rwp7OkZU9nhbnmhMy3V"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1399,38 +1399,6 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Dil Bebaak",
-        "url": "https://open.spotify.com/album/3Y1jMY8AXZyU7gv8VaRDGL"
-      },
-      "artists": [
-        {
-          "name": "Aarvan",
-          "url": "https://open.spotify.com/artist/6TAYIefXnilxpTxwdicmwS"
-        }
-      ],
-      "duration_ms": 399108,
-      "name": "Dil Bebaak",
-      "url": "https://open.spotify.com/track/1TjAaNVKteQSq3pXmrrg1S"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
-        "name": "Dil Pareshan Karta Hai",
-        "url": "https://open.spotify.com/album/0QShTKNJ3BzzNkny1w2qu3"
-      },
-      "artists": [
-        {
-          "name": "Sumeet Tappoo",
-          "url": "https://open.spotify.com/artist/6xOOEKbsrxfFVJ1hsso3Zf"
-        }
-      ],
-      "duration_ms": 276136,
-      "name": "Ikhtiyar",
-      "url": "https://open.spotify.com/track/5HxrUkU47ymZMMQBHVNZr4"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
         "name": "Dil Ko Kya Ho Gaya",
         "url": "https://open.spotify.com/album/1UGjatglbosswJpDv9DnLQ"
       },
@@ -1451,6 +1419,22 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
+        "name": "Dil Pareshan Karta Hai",
+        "url": "https://open.spotify.com/album/0QShTKNJ3BzzNkny1w2qu3"
+      },
+      "artists": [
+        {
+          "name": "Sumeet Tappoo",
+          "url": "https://open.spotify.com/artist/6xOOEKbsrxfFVJ1hsso3Zf"
+        }
+      ],
+      "duration_ms": 276136,
+      "name": "Ikhtiyar",
+      "url": "https://open.spotify.com/track/5HxrUkU47ymZMMQBHVNZr4"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
         "name": "Ghazals",
         "url": "https://open.spotify.com/album/7uqpHCXyHSUqiWEtWQ4t5x"
       },
@@ -1463,6 +1447,22 @@
       "duration_ms": 370426,
       "name": "Main Khayal Hoo",
       "url": "https://open.spotify.com/track/24Vy5CToYsC5yvxhk6vNnx"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Dil Bebaak",
+        "url": "https://open.spotify.com/album/3Y1jMY8AXZyU7gv8VaRDGL"
+      },
+      "artists": [
+        {
+          "name": "Aarvan",
+          "url": "https://open.spotify.com/artist/6TAYIefXnilxpTxwdicmwS"
+        }
+      ],
+      "duration_ms": 399108,
+      "name": "Dil Bebaak",
+      "url": "https://open.spotify.com/track/1TjAaNVKteQSq3pXmrrg1S"
     },
     {
       "added_at": "2026-11-16 04:19:03",

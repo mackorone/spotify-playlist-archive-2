@@ -2,7 +2,7 @@
 
 ### [This Is D'Angelo](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Ljg6k)
 
-> This is D'Angelo\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 64 songs - 5 hr 17 min
 

@@ -4,7 +4,7 @@
 
 > Get in the Christmas spirit while listening to some of your favorite Christian artists sing and celebrate the birth of Jesus\. Cover: Lauren Daigle
 
-565 songs - 1 day 12 hr 42 min
+566 songs - 1 day 12 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [Angels We Have Heard On High](https://open.spotify.com/track/2JbkIgX2Z4hVKYTYH1eq2w) | [7 Hills Worship](https://open.spotify.com/artist/0SLXOHoqcGPOsH9RZETtp1), [Kaelob Mecum](https://open.spotify.com/artist/0Mz8GEgLhb3heEDpRTtnr4) | [Angels We Have Heard On High](https://open.spotify.com/album/6VJ6sHlXtFu9QcXG7Xo2UD) | 3:25 | 2024-11-23 |  |
 | [Angels We Have Heard on High](https://open.spotify.com/track/1tMevGb3Z4DLprCH7qV2By) | [Central Live](https://open.spotify.com/artist/4wgCtJHJAspY8Pwr09Cgkn) | [Thrill of Hope](https://open.spotify.com/album/741AlY3qs4A7IKAWlHQUIq) | 3:44 | 2021-12-24 | 2022-07-25 |
 | [Angels We Have Heard on High](https://open.spotify.com/track/1ViTV7qA8Yxdnd3BWxoCGk) | [Jamie Kimmett](https://open.spotify.com/artist/6149cbbptDgml1rjD0qOUG) | [Angels We Have Heard on High](https://open.spotify.com/album/089uYze5fJAmXWCjpVDqOO) | 2:34 | 2021-12-11 | 2024-08-01 |
+| [Angels We Have Heard on High](https://open.spotify.com/track/6oWb2iNQuXLaTOk4SPXnuI) | [K\-Anthony](https://open.spotify.com/artist/3I9aGvBiB4q6eQh0ge4VKU) | [Angels We Have Heard on High](https://open.spotify.com/album/3Hn8vTuTTs2NWi4Y9G926W) | 2:43 | 2026-11-27 |  |
 | [Angels We Have Heard On High](https://open.spotify.com/track/0UinWNfK7eaaLrAQwkFGbT) | [Leon Timbo](https://open.spotify.com/artist/5sh0bpSEIvnWiJxZKFhJ8S), [Jesse Ray Miller](https://open.spotify.com/artist/1QNU5uAfpMnNSdFYsaiXfG) | [Angels We Have Heard On High](https://open.spotify.com/album/26vLrELVyFoClbMNH1QXbf) | 2:40 | 2021-12-24 | 2022-07-25 |
 | [Angels We Have Heard On High](https://open.spotify.com/track/4CN71XxNZgqPVu9uBOPBcf) | [Love & The Outcome](https://open.spotify.com/artist/1xU1V8I8pFrMOjtuSmjPBs) | [Angels We Have Heard On High](https://open.spotify.com/album/6sjvC4kFLtkWbsVFgcBJ1V) | 3:01 | 2026-10-16 |  |
 | [Angels We Have Heard on High](https://open.spotify.com/track/0GJN6RhWBKXlmfD8DrVw0M) | [Rock City Worship](https://open.spotify.com/artist/3yAv8udgy9z6yF6rREcgfB) | [He Is With Us](https://open.spotify.com/album/3f34eb73ZqW3SWk6Qmhg9O) | 2:55 | 2026-11-25 |  |
@@ -468,7 +469,7 @@
 | [Silent Night](https://open.spotify.com/track/1pL2y3rKA7iNQnaq8kbZle) | [Sarah Kroger](https://open.spotify.com/artist/22cW8LmhiJAWAaFd0cfEbH) | [Silent Night](https://open.spotify.com/album/4heqRBLM0AmNnbJfclf5nD) | 3:03 | 2023-11-03 | 2024-02-28 |
 | [Silent Night](https://open.spotify.com/track/1z8Jfid7k90zN3UUEnOvrC) | [Savannah Locke](https://open.spotify.com/artist/0GGJB62JqywhEnwBPGwOGb) | [Silent Night](https://open.spotify.com/album/5OS3woEzeXYIlP6fzjTo76) | 2:34 | 2025-11-22 | 2025-12-07 |
 | [Silent Night](https://open.spotify.com/track/5c36yPOfMB9Pq7kdkRxGkd) | [Simply Worship](https://open.spotify.com/artist/5UucvApgxhrt1ZXON01nkM), [Diana Trout](https://open.spotify.com/artist/0NHykv7QVZ6hTpKdPe3qrf), [Austin Ludwig](https://open.spotify.com/artist/6DKCKaDzsoRmeqiQq5QHgL), [melo](https://open.spotify.com/artist/62KIJc6PBdiVdq7wI7msko) | [Silent Night](https://open.spotify.com/album/6qIpmmge0GlUTpeIgHXPnL) | 4:28 | 2024-11-29 |  |
-| [Silent Night \(Heavenly Peace\)](https://open.spotify.com/track/70YEAMq9pi3B91b28dzcvt) | [Grayson Kessenich](https://open.spotify.com/artist/4MhfeSCdX4wB7EIzzeuW7d) | [Silent Night \(Heavenly Peace\)](https://open.spotify.com/album/3zUww2gulYQAziAdb7Yezv) | 4:21 | 2025-11-28 |  |
+| [Silent Night \(Heavenly Peace\)](https://open.spotify.com/track/70YEAMq9pi3B91b28dzcvt) | [Grayson Kessenich](https://open.spotify.com/artist/4MhfeSCdX4wB7EIzzeuW7d) | [Silent Night \(Heavenly Peace\)](https://open.spotify.com/album/3zUww2gulYQAziAdb7Yezv) | 4:21 | 2025-11-28 | 2026-12-01 |
 | [Silent Night / Jesus We Love You \(feat\. Brandon Lake, Phil Wickham, Kim Walker\-Smith & Mav City Gospel Choir\)](https://open.spotify.com/track/3V8I1b2cuZahTwpfjgpNlL) | [Maverick City Music](https://open.spotify.com/artist/58r1rB5t3VF5X6yXGPequV), [Brandon Lake](https://open.spotify.com/artist/1bdnGJxkbIIys5Jhk1T74v), [Phil Wickham](https://open.spotify.com/artist/5d1JhBfyb58upMXCZOdbQu), [Kim Walker\-Smith](https://open.spotify.com/artist/4leTWyczsXYGlzUh8sFGSz), [Mav City Gospel Choir](https://open.spotify.com/artist/4h77nHXzQBpUySMOwo5UgD) | [A Very Maverick Christmas](https://open.spotify.com/album/6Z3lZl48YoYESThd0iKkyQ) | 9:12 | 2021-12-11 |  |
 | [Silent Night, Lonely Night](https://open.spotify.com/track/0M9Ohy3DNyfNll9DefBMaQ) | [Sovereign Grace Music](https://open.spotify.com/artist/6MYKRhEIKscR8qdGlvpk9y) | [Silent Night, Lonely Night](https://open.spotify.com/album/0l8guZkeeqSux4URW4WlMH) | 4:24 | 2023-11-03 | 2024-08-01 |
 | [Simple Day](https://open.spotify.com/track/21dGCLNg8N6C89uoMvYubx) | [FOUNT](https://open.spotify.com/artist/1XB2yEIY0NycZEX3UCbyIR) | [Simple Day](https://open.spotify.com/album/1llhslC4zliXp4J5v3gtns) | 5:04 | 2021-12-11 |  |

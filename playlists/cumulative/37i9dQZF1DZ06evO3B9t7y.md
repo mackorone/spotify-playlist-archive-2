@@ -2,7 +2,7 @@
 
 ### [This Is Carín León](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3B9t7y)
 
-> This is Carín León\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 215 songs - 11 hr 20 min
 

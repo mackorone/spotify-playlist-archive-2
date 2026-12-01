@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 362 likes - 2,959 songs - 7 day 3 hr 37 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 364 likes - 2,961 songs - 7 day 3 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -2967,5 +2967,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 2957 | [Wine Sound](https://open.spotify.com/track/3yoAVng4IzQXjo8ZRuxm6t) | [WINE SOUND](https://open.spotify.com/artist/1BA0Y1sowD4bze4nVOhlVk) | [Wine Sound](https://open.spotify.com/album/0D2iL8L6DCSRmFdAAq4L8M) | 2:45 |
 | 2958 | [Chill](https://open.spotify.com/track/2TVKBdoa1Et8vKunX1tAzn) | [Peritz](https://open.spotify.com/artist/31NVoBcFNTbpsKAvh5jYDp) | [Chill](https://open.spotify.com/album/3ug9TOkTMKKy988Wwgv4wE) | 2:27 |
 | 2959 | [YOU CAN BE YOU](https://open.spotify.com/track/0LbRogv9KGfUHef2x9N3dX) | [Meester Do](https://open.spotify.com/artist/1FVbmIOPjODNt5IlM9r7vT) | [YOU CAN BE YOU](https://open.spotify.com/album/0My97ePR1QuMvrUGj7RLpT) | 1:56 |
+| 2960 | [Sandlot Crush](https://open.spotify.com/track/4bC9oz7q9WJ7bf8WZxxvJO) | [4est Fleur](https://open.spotify.com/artist/1e6iPCtpgbbp5rs49IsDOK) | [Sandlot Crush](https://open.spotify.com/album/0jbKkXE3em5BLNNwYt9pJm) | 3:14 |
+| 2961 | [Stay for a While](https://open.spotify.com/track/5G5n2OTRpZzOOG1gmdIRdQ) | [N3RO](https://open.spotify.com/artist/3VH4ac2WZh76HJm6nqIPIF) | [Stay for a While](https://open.spotify.com/album/4cF2R40r11Zp5suf7uArjY) | 3:54 |
 
-Snapshot ID: `AAAMazHgvTUQc+n526N5fS+KojyKuyoB`
+Snapshot ID: `AAAMbVp7+/CXhYM4JtFNd1B5D9czZWun`

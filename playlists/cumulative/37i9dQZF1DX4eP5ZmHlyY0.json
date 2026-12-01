@@ -3913,6 +3913,24 @@
     },
     {
       "album": {
+        "name": "Dance on Christmas",
+        "url": "https://open.spotify.com/album/3kuCdAVVbat7O8B3s9Lgdy"
+      },
+      "artists": [
+        {
+          "name": "BE:FIRST",
+          "url": "https://open.spotify.com/artist/4wCW8kZ8LL7QIdcE8EOKPP"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223745,
+      "name": "Dance on Christmas",
+      "url": "https://open.spotify.com/track/70kkcyjSpxTaS9pnOE5Jlk"
+    },
+    {
+      "album": {
         "name": "Headlines",
         "url": "https://open.spotify.com/album/4E0DnIB6iLAZ9ufGA24yz7"
       },
@@ -4328,7 +4346,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 162733,
       "name": "DEPARTURE",
       "url": "https://open.spotify.com/track/66VYszlFlHUvL2bO7k1E4b"
@@ -10433,6 +10451,28 @@
     },
     {
       "album": {
+        "name": "Lowkey",
+        "url": "https://open.spotify.com/album/14r2h9a9T8Fl2Uvnp6tgIm"
+      },
+      "artists": [
+        {
+          "name": "PLAVE",
+          "url": "https://open.spotify.com/artist/0k2zyzGq6HX383VlMBOvRG"
+        },
+        {
+          "name": "RIIZE",
+          "url": "https://open.spotify.com/artist/2jOm3cYujQx6o1dxuiuqaX"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188000,
+      "name": "Lowkey",
+      "url": "https://open.spotify.com/track/5P7LMsQ1c3zMO5GhPBKzJn"
+    },
+    {
+      "album": {
         "name": "Lucky",
         "url": "https://open.spotify.com/album/1iatPiu9HHlD4GYtyME56A"
       },
@@ -12988,7 +13028,7 @@
       ],
       "date_added": "2026-08-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 147000,
       "name": "Party Rock Rock (prod. Hitchhiker)",
       "url": "https://open.spotify.com/track/5wsPiyVi6oIHY0RAz8Ay0G"
@@ -15624,7 +15664,7 @@
       ],
       "date_added": "2026-08-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 192000,
       "name": "SODA SODA",
       "url": "https://open.spotify.com/track/57gjiXuk5Z992BWHrvncEa"
@@ -18488,6 +18528,24 @@
       "duration_ms": 193053,
       "name": "Wait On Me",
       "url": "https://open.spotify.com/track/2BoGqSfsf9z5T1exqHtW54"
+    },
+    {
+      "album": {
+        "name": "Waking Up The City - The 1st Mini Album",
+        "url": "https://open.spotify.com/album/5zDXmgF3I77cUl2FrrRS0R"
+      },
+      "artists": [
+        {
+          "name": "EXO-KASE",
+          "url": "https://open.spotify.com/artist/6qHJuy4kl2AUJ1eFDo6IlX"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173000,
+      "name": "Waking Up The City",
+      "url": "https://open.spotify.com/track/4CFF3cuy8DGlhAZjRgsb5C"
     },
     {
       "album": {

@@ -2,7 +2,7 @@
 
 ### [This Is Carrie Underwood](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2F0Lks)
 
-> This is Carrie Underwood\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 86 songs - 5 hr 10 min
 

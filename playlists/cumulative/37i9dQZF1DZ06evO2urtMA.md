@@ -2,7 +2,7 @@
 
 ### [This Is Narrow Head](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2urtMA)
 
-> This is Narrow Head\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 48 songs - 2 hr 51 min
 

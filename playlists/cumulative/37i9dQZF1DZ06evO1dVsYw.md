@@ -2,7 +2,7 @@
 
 ### [This Is Racionais MC's](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1dVsYw)
 
-> This is Racionais MC's\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 58 songs - 5 hr 9 min
 

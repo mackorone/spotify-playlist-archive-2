@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-03-20",
-  "description": "This is Greeicy. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "name": "This Is Greeicy",
   "tracks": [
     {
@@ -1204,7 +1204,7 @@
       ],
       "date_added": "2023-03-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-25",
+      "date_removed": null,
       "duration_ms": 184009,
       "name": "Lo Malo - Remix",
       "url": "https://open.spotify.com/track/7vHzOI0lrq6dXsHuQWpBpT"

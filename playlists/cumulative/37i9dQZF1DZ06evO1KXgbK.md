@@ -2,7 +2,7 @@
 
 ### [This Is Dolly Parton](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1KXgbK)
 
-> This is Dolly Parton\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 118 songs - 6 hr 39 min
 

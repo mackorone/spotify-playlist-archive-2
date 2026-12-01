@@ -2,7 +2,7 @@
 
 ### [This Is Sister Rosetta Tharpe](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1gxbKi)
 
-> This is Sister Rosetta Tharpe\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 181 songs - 8 hr 58 min
 

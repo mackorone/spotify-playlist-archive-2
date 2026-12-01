@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 
 > New music by Cazzu, Anuel AA, Feid & Snoop Dogg, Ed Maverick and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 646,879 likes - 44 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 646,913 likes - 44 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 | 15 | [Touch & Go \(from GTAVI: The Album\)](https://open.spotify.com/track/1yLETwdfTloiwt0bSMb00T) | [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Touch & Go \(from GTAVI: The Album\)](https://open.spotify.com/album/0KxQQvDctOIi1NbRPRPhe7) | 2:25 |
 | 16 | [Nada es para siempre](https://open.spotify.com/track/33CX8uIjgt88svbJjbPS8T) | [Macario Martínez](https://open.spotify.com/artist/228pVneav5qwbCGQrrqQo4) | [Nada es para siempre](https://open.spotify.com/album/3FLSIk9lLlNd8mtiDiGtEi) | 3:27 |
 | 17 | [EUROLOKITAS](https://open.spotify.com/track/1T2V2M2L3KFYgtfh8GFELx) | [Los Bohemios de Sinaloa](https://open.spotify.com/artist/3x1ZLPgWf6jDKeGUifNxE7), [El Rabbanito](https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z) | [EUROLOKITAS](https://open.spotify.com/album/4wi9wBEiQARddLu1wWsXXM) | 3:00 |
-| 18 | [OTRA CONSTELACIÓN](https://open.spotify.com/track/4x1BMGX95PwmTWiWbWvy0a) | [Seven Kayne](https://open.spotify.com/artist/4C29ETLBPmYKYwtJUepbJz) | [OTRA CONSTELACIÓN](https://open.spotify.com/album/70CWhxeyrWRsOLdwtKvX1r) | 3:07 |
+| 18 | [OTRA CONSTELACIÓN](https://open.spotify.com/track/4x1BMGX95PwmTWiWbWvy0a) | [Seven Kayne](https://open.spotify.com/artist/4C29ETLBPmYKYwtJUepbJz) | [OTRA CØNSTELACIÓN](https://open.spotify.com/album/70CWhxeyrWRsOLdwtKvX1r) | 3:07 |
 | 19 | [Último Aviso](https://open.spotify.com/track/5xUQENFhZuwT91F3NlH2bw) | [La Arrolladora Banda El Limón De Rene Camacho](https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz) | [Último Aviso](https://open.spotify.com/album/39VozA1q4zfVFoyCTLTEPn) | 2:29 |
 | 20 | [La Cura](https://open.spotify.com/track/5P0fL5yn6KE9hLJMVtGPuA) | [Jhay P](https://open.spotify.com/artist/4NGOJedxkGWwkbB5QiSJd1) | [La Cura](https://open.spotify.com/album/2aLqyWSqJt4A1XAfD64KSp) | 3:22 |
 | 21 | [LISTO](https://open.spotify.com/track/7aT1VymCwv7jktX0tNkZmZ) | [Neo Pistea](https://open.spotify.com/artist/01m2XZ7m7rAz6KY3scTdaV) | [LISTO](https://open.spotify.com/album/1zFwBaEQquvnvOwKQfGLM6) | 2:12 |

@@ -2,7 +2,7 @@
 
 ### [This Is Angie Stone](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1iVEUc)
 
-> This is Angie Stone\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 77 songs - 5 hr 16 min
 

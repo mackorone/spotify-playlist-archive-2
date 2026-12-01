@@ -8439,6 +8439,24 @@
     },
     {
       "album": {
+        "name": "Watagwan",
+        "url": "https://open.spotify.com/album/2yDzzZXtPMS9ZckPrO4DpV"
+      },
+      "artists": [
+        {
+          "name": "caddytunes",
+          "url": "https://open.spotify.com/artist/7oUJOALJZc4XY7xljtZ39F"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168014,
+      "name": "Watagwan",
+      "url": "https://open.spotify.com/track/1HtnRgMK8sGBriANpmwjdU"
+    },
+    {
+      "album": {
         "name": "WATIMAGBO",
         "url": "https://open.spotify.com/album/3g0wQ9hzpCU5rr81L8N0Nv"
       },

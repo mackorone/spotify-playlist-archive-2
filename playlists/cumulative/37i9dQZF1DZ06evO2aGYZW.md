@@ -2,7 +2,7 @@
 
 ### [This Is Macklemore](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2aGYZW)
 
-> This is Macklemore\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 50 songs - 3 hr 18 min
 

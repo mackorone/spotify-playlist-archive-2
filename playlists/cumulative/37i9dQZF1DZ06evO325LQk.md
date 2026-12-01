@@ -2,7 +2,7 @@
 
 ### [This Is SOPHIE](https://open.spotify.com/playlist/37i9dQZF1DZ06evO325LQk)
 
-> This is SOPHIE\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 62 songs - 3 hr 48 min
 

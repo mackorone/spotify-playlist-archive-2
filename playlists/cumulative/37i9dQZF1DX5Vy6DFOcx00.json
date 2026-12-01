@@ -2412,7 +2412,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 289293,
       "name": "Aquarius/Let The Sunshine In (The Flesh Failures) - From the Musical \"Hair\"",
       "url": "https://open.spotify.com/track/0HZlND4giwzgolBpaNIRGV"
@@ -3576,7 +3576,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 210626,
       "name": "Barely Holding On",
       "url": "https://open.spotify.com/track/2uSgEGeb0j2xQiqj7wA2xm"
@@ -7696,6 +7696,24 @@
       "duration_ms": 223448,
       "name": "Dai Dai",
       "url": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL"
+    },
+    {
+      "album": {
+        "name": "How to Count to Five",
+        "url": "https://open.spotify.com/album/336ZRfgCtvRuRPp0THNrYJ"
+      },
+      "artists": [
+        {
+          "name": "Holidays in United States",
+          "url": "https://open.spotify.com/artist/4Hx2EMq5CumzokenbyEcSM"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246895,
+      "name": "Dainty Flower Song",
+      "url": "https://open.spotify.com/track/3hMcwwnatAWMmDfcD3r1z2"
     },
     {
       "album": {
@@ -37596,6 +37614,24 @@
       "duration_ms": 285653,
       "name": "Wake Me up When September Ends",
       "url": "https://open.spotify.com/track/3479kk78dx3GFt048Udq54"
+    },
+    {
+      "album": {
+        "name": "Cheese People",
+        "url": "https://open.spotify.com/album/7F0TL15cOZd5qQcqNXC35u"
+      },
+      "artists": [
+        {
+          "name": "Cheese People",
+          "url": "https://open.spotify.com/artist/3NFAoFIxpzHRAUpgpX7rjO"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 80453,
+      "name": "Wake Up",
+      "url": "https://open.spotify.com/track/5lLuXWPq7zaPxmaS0yrphL"
     },
     {
       "album": {

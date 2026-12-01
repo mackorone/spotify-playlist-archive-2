@@ -2,9 +2,9 @@
 
 ### [Fresh Finds Thailand](https://open.spotify.com/playlist/37i9dQZF1DWSLboKmA6wlS)
 
-> เพลงใหม่ที่ดีที่สุดจากศิลปินรุ่นใหม่ คัดสรรโดยบรรณาธิการ Spotify\. ศิลปิน: PLENGXI\. Artwork: Isu Kim
+> เพลงใหม่ที่ดีที่สุดจากศิลปินรุ่นใหม่ คัดสรรโดยบรรณาธิการ Spotify\. ศิลปิน: Yellow Butter Cult\. Artwork: Isu Kim
 
-2,717 songs - 7 day 2 hr 27 min
+2,718 songs - 7 day 2 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -958,6 +958,7 @@
 | [ฉันคงเกลียดดาวที่เอาเธอไป](https://open.spotify.com/track/1VFEytfGYF19H6On6WIPew) | [Romancerr](https://open.spotify.com/artist/5koh7W7IuiYkpgUt3Zz19X) | [ฉันคงเกลียดดาวที่เอาเธอไป](https://open.spotify.com/album/3zoG07vJeEHMowMwUiK6eZ) | 4:45 | 2026-02-20 | 2026-05-07 |
 | [ฉันควรจะทิ้งไป\(หรือไม่ทิ้งไป\)](https://open.spotify.com/track/55XBcin1BhlqibVmY7Xo7o) | [Apollo Thirteen](https://open.spotify.com/artist/0B6mKOEMvQU8Kfyg03ZQSF) | [ฉันควรจะทิ้งไป\(หรือไม่ทิ้งไป\)](https://open.spotify.com/album/29TVpaNJzivn2Ub6nK1h5D) | 3:07 | 2023-10-13 | 2023-11-09 |
 | [ฉันจะ \(ฮา...โอ้...\)](https://open.spotify.com/track/6LnnrUkpelZO4eePqpVGzN) | [Crappy](https://open.spotify.com/artist/6uhzVcQZMw5TsXBlu3RVmk), [PAPER](https://open.spotify.com/artist/3wmnUWuSfhy8XjnMMlQ0yW) | [ฉันจะ \(ฮา...โอ้...\)](https://open.spotify.com/album/3x0XKXQ1FVZktsfXDygX4K) | 2:36 | 2023-08-04 | 2024-01-13 |
+| [ฉันจะมีชีวิต](https://open.spotify.com/track/5Ng1N7iO8fY8YaYaUhkXJB) | [Yellow Butter Cult](https://open.spotify.com/artist/2kRRO1bskAHboNesK6Yv1F) | [ฉันจะมีชีวิต](https://open.spotify.com/album/0keOminSkVC2zNebZ5cpuV) | 4:58 | 2026-12-01 |  |
 | [ฉันจะเอาคืนเธอจำไว้](https://open.spotify.com/track/25sCYwky6Om7PYLrldz6EA) | [Ae'S!a](https://open.spotify.com/artist/0vTCo9ZO5j3Zl0KmWrlnpi) | [ฉันจะเอาคืนเธอจำไว้](https://open.spotify.com/album/7vUOVfbnoTcH5GAlRcHP8O) | 4:34 | 2023-08-04 | 2023-09-09 |
 | [ฉันชอบชีวิตในเมื่อก่อน \(Old Day\)](https://open.spotify.com/track/1svKgWaOXfaPw69aF2vqRU) | [Atiwit Chari](https://open.spotify.com/artist/2LlWZlndcSgUkqKUl44vEt), [noodlys](https://open.spotify.com/artist/66gk6qfI0pumwzZYP8kKec) | [ฉันชอบชีวิตในเมื่อก่อน \(Old Day\)](https://open.spotify.com/album/62QSBDJPs3LUqVvUDxFFj1) | 3:36 | 2024-05-17 | 2024-06-01 |
 | [ฉันต้องคิดถึงเธอแบบไหน \(CLOUDY\)](https://open.spotify.com/track/2psyU5kROKdQz8G04RVoqF) | [DEBEST](https://open.spotify.com/artist/2cFXSl4GMmdasQSdoiSLYB) | [ฉันต้องคิดถึงเธอแบบไหน \(CLOUDY\)](https://open.spotify.com/album/0xWbiVAUNDBEkaZP23kOQV) | 4:01 | 2024-12-13 | 2024-12-27 |
@@ -2026,7 +2027,7 @@
 | [อาการดิ่ง \(Downward Spiral\)](https://open.spotify.com/track/7fu7EpNyEPgeuCqFBmyuCi) | [JKbua \(จระเข้บัว\)](https://open.spotify.com/artist/4vCnBJ72Q7vfpYH3UGrkkU) | [อาการดิ่ง \(Downward Spiral\)](https://open.spotify.com/album/4V5AWy3KVkgILq1PTYbKrs) | 4:06 | 2024-09-13 | 2024-09-21 |
 | [อาการหนัก](https://open.spotify.com/track/07jPHMj5auGOUC2xGfxo0f) | [Chita](https://open.spotify.com/artist/1QmLJUgUWf6nXfpizxW1xL) | [อาการหนัก](https://open.spotify.com/album/2JL3Y8a8Re4k9msdjkzC89) | 3:11 | 2024-07-05 | 2024-07-27 |
 | [อาจจะดีขึ้นเเล้ว](https://open.spotify.com/track/5xvESSXCdzX9a0AafaBVEU) | [Paks](https://open.spotify.com/artist/2YV9gw9wdpbCZpBUI7ukDz) | [อาจจะดีขึ้นเเล้ว](https://open.spotify.com/album/2wNZ6TvEQ9TwSnLYqf1WLQ) | 3:48 | 2023-08-11 | 2023-11-25 |
-| [อาจจะยัง](https://open.spotify.com/track/6lIj2QJCvTJtcAeLE3Tjox) | [Cat Water](https://open.spotify.com/artist/5k70uwDojoedk8YHpFjA4H) | [อาจจะยัง](https://open.spotify.com/album/4nveqvvpGA3On4UxnnoMLU) | 3:08 | 2026-11-11 |  |
+| [อาจจะยัง](https://open.spotify.com/track/6lIj2QJCvTJtcAeLE3Tjox) | [Cat Water](https://open.spotify.com/artist/5k70uwDojoedk8YHpFjA4H) | [อาจจะยัง](https://open.spotify.com/album/4nveqvvpGA3On4UxnnoMLU) | 3:08 | 2026-11-11 | 2026-12-01 |
 | [อาจจะยังน้า \( Nahh \)](https://open.spotify.com/track/4OZVYd9hLP6GXdWoLgG5mV) | [CUTTER](https://open.spotify.com/artist/6Hw7VqAbiMjCME3ZHxKtqx) | [อาจจะยังน้า \( Nahh \)](https://open.spotify.com/album/7cKTcrVlLQd54pME0l7dGE) | 2:27 | 2026-05-06 | 2026-07-16 |
 | [อาจจะยังน้า \(Maybe not now\)](https://open.spotify.com/track/6ePZx7jDM7IIMNxyuhJGCf) | [TEMI](https://open.spotify.com/artist/0VDH8FrhpCC1DwVqiGPTGn) | [อาจจะยังน้า \(Maybe not now\)](https://open.spotify.com/album/44rQxQcWLqJASf6Wc0z1qk) | 3:07 | 2025-09-12 | 2025-10-18 |
 | [อาจพบคนที่ดีกว่า](https://open.spotify.com/track/0lAwklCcyfV1L2ae5SXyWs) | [soulfear](https://open.spotify.com/artist/0Zb7SEEZlki0VYTlzUgMr4) | [อาจพบคนที่ดีกว่า](https://open.spotify.com/album/4Hj0nTxN1uKAskYP9comnQ) | 4:05 | 2023-09-15 | 2023-11-25 |

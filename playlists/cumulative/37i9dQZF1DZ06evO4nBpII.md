@@ -2,7 +2,7 @@
 
 ### [This Is Green Day](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4nBpII)
 
-> This is Green Day\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 126 songs - 6 hr 59 min
 

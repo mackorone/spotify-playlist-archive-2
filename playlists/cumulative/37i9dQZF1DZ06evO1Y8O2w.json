@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-26",
-  "description": "This is Phyllis Hyman. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "name": "This Is Phyllis Hyman",
   "tracks": [
     {
@@ -1227,6 +1227,24 @@
     },
     {
       "album": {
+        "name": "Love Me Like You Mean It",
+        "url": "https://open.spotify.com/album/1dWJ2PWClqL8AsLzwtKQdR"
+      },
+      "artists": [
+        {
+          "name": "Phyllis Hyman",
+          "url": "https://open.spotify.com/artist/3oqSDVaf6RoBGreqOlgUpv"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174096,
+      "name": "Love Me Like You Mean It",
+      "url": "https://open.spotify.com/track/4FJ26Y7inizS20Oxc4Sp0w"
+    },
+    {
+      "album": {
         "name": "Phyllis Hyman (Expanded Edition)",
         "url": "https://open.spotify.com/album/5CNAoF5myCR0foNabbyld2"
       },
@@ -1238,7 +1256,7 @@
       ],
       "date_added": "2022-05-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 450306,
       "name": "Loving You - Losing You",
       "url": "https://open.spotify.com/track/1hacpWgUcC3QghqblcVSDT"

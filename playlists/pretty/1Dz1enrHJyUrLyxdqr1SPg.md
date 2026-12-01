@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1Dz1enrHJyUrLyxdqr1SPg.md) - [plain]
 
 > NEW  POPULAR MUSIC BY  INDIE AND ESTABLISHED ARTISTS .\. Free submission  \- 1 week on the list  NO EXPLICITS \- NO RAP Active supporters who play and share the list will get more time  \-so please play and share \- Thank you &lt;3  https:&\#x2F;&\#x2F;www.instagram.com&\#x2F;enilsounds&\#x2F;
 
-[enilsounds](https://open.spotify.com/user/enilsounds) - 2,042 likes - 105 songs - 6 hr 0 min
+[enilsounds](https://open.spotify.com/user/enilsounds) - 2,043 likes - 106 songs - 6 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -113,5 +113,6 @@ pretty - [cumulative](/playlists/cumulative/1Dz1enrHJyUrLyxdqr1SPg.md) - [plain]
 | 103 | [Shore](https://open.spotify.com/track/7APVFRanbYN3p12ykiERSs) | [Purple Microdot](https://open.spotify.com/artist/7a8uvG9bm2pkf2BeVpJiB4), [Enlia](https://open.spotify.com/artist/4pGE3dPAL7rlSvoBgTw91S) | [Shore](https://open.spotify.com/album/4xqU6Iymdrx74JdjCoPfPg) | 3:02 |
 | 104 | [Rainbow](https://open.spotify.com/track/3GB94rRWmLt9bHNWgy7Z80) | [OS](https://open.spotify.com/artist/2reYn5CRdrqSoiIwODFqUg), [Silverbird](https://open.spotify.com/artist/035EbN0ZDZgyxcR2nzZUvW) | [Rainbow](https://open.spotify.com/album/3T9MyhIWzknmBECzO1DR4x) | 2:59 |
 | 105 | [When I'm with You](https://open.spotify.com/track/47CJxF0UrfLxJjTXf194MN) | [RCKYLNDN](https://open.spotify.com/artist/5WSiPMaJ4FK3v4v7mqXewG) | [When I'm with You](https://open.spotify.com/album/4r3NS62R3Ru8rPAwdstcny) | 4:14 |
+| 106 | [Veil Of The Eternal Night](https://open.spotify.com/track/5XYYmcUtTD2Ed0NY8c1E6N) | [Vesper Chants](https://open.spotify.com/artist/1kB2jqrc0g4Xl7FOjSUmXk) | [Veil Of The Eternal Night](https://open.spotify.com/album/15RQ6QwM8voyLiVoSUxlRT) | 3:40 |
 
-Snapshot ID: `AABkP/Ntgh8M+fFn/ZS+IpXMCccUN93C`
+Snapshot ID: `AABkQCTz4AvTIzyJbUQkdcJgpUesC/cO`

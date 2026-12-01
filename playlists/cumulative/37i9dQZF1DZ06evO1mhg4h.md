@@ -2,7 +2,7 @@
 
 ### [This Is kessoku band](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1mhg4h)
 
-> This is kessoku band\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 52 songs - 3 hr 27 min
 

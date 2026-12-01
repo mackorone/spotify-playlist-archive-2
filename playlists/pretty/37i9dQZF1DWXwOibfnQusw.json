@@ -1,6 +1,6 @@
 {
   "description": "Music Cristiana para toda la familia!",
-  "num_followers": 2424,
+  "num_followers": 2423,
   "original_name": "Ni\u00f1os Cristianos",
   "owner": {
     "name": "Spotify",
@@ -264,12 +264,12 @@
       },
       "artists": [
         {
-          "name": "Canticuentos",
-          "url": "https://open.spotify.com/artist/4R4q5rN3KAEFfLvpC94T2j"
-        },
-        {
           "name": "Juana",
           "url": "https://open.spotify.com/artist/5uK5UNdzOWT47tcq2VLsek"
+        },
+        {
+          "name": "Canticuentos",
+          "url": "https://open.spotify.com/artist/4R4q5rN3KAEFfLvpC94T2j"
         }
       ],
       "duration_ms": 217751,

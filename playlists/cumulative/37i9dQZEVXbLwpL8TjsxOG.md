@@ -4,7 +4,7 @@
 
 > Your daily update of the most played tracks right now \- Hong Kong.
 
-1,743 songs - 4 day 5 hr 4 min
+1,744 songs - 4 day 5 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1307,7 +1307,7 @@
 | [單程票](https://open.spotify.com/track/3woBOD3Ldh81fAwpsnD8yC) | [Patrick Brasca](https://open.spotify.com/artist/1xCrrnnj9xif5G0y3ie5dM) | [單程票](https://open.spotify.com/album/2SotDVVlfqOy4gdA0F7wSj) | 3:41 | 2026-02-12 | 2026-02-14 |
 | [囍帖街](https://open.spotify.com/track/3hU9nGBhYJQwvF8BJ4PUcE) | [Kay Tse](https://open.spotify.com/artist/6XtWdWAC7rNqXwbs8hGqP9) | [Binary](https://open.spotify.com/album/7q9eYKUnxlErGoPA2OKZyC) | 3:31 | 2025-11-22 | 2026-11-04 |
 | [四](https://open.spotify.com/track/0Mdym6sYES65bYALdGQJE4) | [陳卓賢 Ian](https://open.spotify.com/artist/1qW9Pi35NXnu7Q8KWyVYe6) | [四](https://open.spotify.com/album/1VVjgSImZqAgiEefynSjhc) | 4:00 | 2026-09-24 | 2026-11-21 |
-| [四](https://open.spotify.com/track/2yWKNeIjL75U9ZduOCCbE0) | [陳卓賢 Ian](https://open.spotify.com/artist/1qW9Pi35NXnu7Q8KWyVYe6) | [Halo](https://open.spotify.com/album/0ro6EgwMav6MStWI1oi1ZG) | 4:00 | 2026-11-25 | 2026-11-30 |
+| [四](https://open.spotify.com/track/2yWKNeIjL75U9ZduOCCbE0) | [陳卓賢 Ian](https://open.spotify.com/artist/1qW9Pi35NXnu7Q8KWyVYe6) | [Halo](https://open.spotify.com/album/0ro6EgwMav6MStWI1oi1ZG) | 4:00 | 2026-11-25 |  |
 | [四人遊](https://open.spotify.com/track/5gkZUgKtvnQtkdYEO9WKzD) | [Khalil Fong](https://open.spotify.com/artist/1YrtUPrWcPfgdl9BaD9nhd), [Fiona Sit](https://open.spotify.com/artist/0tqxh7MvZ301BVW4e0p3Sa) | [愛愛愛](https://open.spotify.com/album/75QhyYrpr4b3sJUvmYAU3v) | 3:48 | 2025-03-03 | 2025-03-05 |
 | [四月物語](https://open.spotify.com/track/3MqGva6ELfd235l8WtkTIa) | [Terence Lam](https://open.spotify.com/artist/3tvtGR8HzMHDbkLeZrFiBI) | [四月物語](https://open.spotify.com/album/3TFoUzcs5EGik3ZGxg5jOf) | 3:33 | 2025-04-16 | 2025-09-25 |
 | [四月物語](https://open.spotify.com/track/0PHFt12Hehu7smo0ywHRf5) | [Terence Lam](https://open.spotify.com/artist/3tvtGR8HzMHDbkLeZrFiBI) | [Evergreen](https://open.spotify.com/album/2a4nRNaoAietyKufWYowLm) | 3:33 | 2025-12-30 | 2026-05-10 |
@@ -1320,6 +1320,7 @@
 | [在空中的這一秒](https://open.spotify.com/track/5st8nBxaC9GX6Dl3VMXTbM) | [Terence Lam](https://open.spotify.com/artist/3tvtGR8HzMHDbkLeZrFiBI) | [SEVEN](https://open.spotify.com/album/3jNEnRhkbV5FvHeX6ENm8o) | 3:46 | 2021-12-04 | 2023-04-02 |
 | [在遠方的你](https://open.spotify.com/track/6FixMFoLCmV9JRfWnmBYyY) | [陳卓賢 Ian](https://open.spotify.com/artist/1qW9Pi35NXnu7Q8KWyVYe6) | [Halo](https://open.spotify.com/album/0ro6EgwMav6MStWI1oi1ZG) | 3:11 | 2026-11-24 |  |
 | [在遠方的你](https://open.spotify.com/track/7mH2Y48yRoEfErv8aYqBmz) | [陳卓賢 Ian](https://open.spotify.com/artist/1qW9Pi35NXnu7Q8KWyVYe6) | [在遠方的你](https://open.spotify.com/album/1dvB4QC4MPwJpQm724YDyO) | 3:12 | 2026-10-24 | 2026-11-24 |
+| [地下街](https://open.spotify.com/track/1nJ0e0lazq2aWJitbNeiXI) | [Endy Chow](https://open.spotify.com/artist/5r0xeBSRKRJ5Dm63XzTZhE) | [溫室汽球](https://open.spotify.com/album/5Fj0NX479iowOGEpjpvrqN) | 5:25 | 2026-11-30 |  |
 | [地球上的最後一朵花](https://open.spotify.com/track/2vJreatDgwtXWKpkqpPUZ3) | [陳卓賢 Ian](https://open.spotify.com/artist/1qW9Pi35NXnu7Q8KWyVYe6) | [地球上的最後一朵花](https://open.spotify.com/album/2zJ2Sf31ZtCsH2bqZbeAZp) | 3:46 | 2022-11-01 | 2023-11-04 |
 | [坐看雲起時](https://open.spotify.com/track/6K6L5LL0lvfGGEqJxDavTn) | [Jer 柳應廷](https://open.spotify.com/artist/6FH5vFm7hqDm3UzEAYuizY) | [坐看雲起時](https://open.spotify.com/album/6CmHdkmAUj3vvMpr4ap2rm) | 5:15 | 2022-11-26 | 2023-02-17 |
 | [報復式浪漫](https://open.spotify.com/track/6N47H7GFm8SBwdJMkS9sqj) | [Jay Fung](https://open.spotify.com/artist/4EXI1ieJe2VDbvNsKOaNQL) | [報復式浪漫](https://open.spotify.com/album/0eCNcbQPLF8HNXE2iOsOR1) | 3:24 | 2022-02-16 | 2022-05-28 |
@@ -1354,7 +1355,7 @@
 | [孤獨病](https://open.spotify.com/track/5Gi88IBuzFwSTAAcYcqpqL) | [Keung To](https://open.spotify.com/artist/0DwdA5ZgTJcIQ2uIhc110D) | [孤獨病](https://open.spotify.com/album/4ALkQyRhvV3yhXg9bfqCmY) | 4:13 | 2022-02-17 | 2023-03-20 |
 | [宋代SAD BOY](https://open.spotify.com/track/7uo5PgFlHaRpdigxdzP0i7) | [my little airport](https://open.spotify.com/artist/3yfDRplDZh03Y0fEeCd6B0) | [SABINA之淚](https://open.spotify.com/album/5Pw6K47tHMJzjlyMqqF0yf) | 2:53 | 2021-09-01 | 2021-09-02 |
 | [寂寞圓舞](https://open.spotify.com/track/7yi7r8GxBX82iwVet5VBG5) | [Keung To](https://open.spotify.com/artist/0DwdA5ZgTJcIQ2uIhc110D) | [COMPOSITION](https://open.spotify.com/album/1UQafU49bE94diYnAQZXfZ) | 3:43 | 2025-12-17 |  |
-| [富士山下](https://open.spotify.com/track/3cthRwQ2X0SNTaauD7tjn5) | [Eason Chan](https://open.spotify.com/artist/2QcZxAgcs2I1q7CtCkl6MI) | [What's Going On...?](https://open.spotify.com/album/1dtg7IOdq2Q6zA4nIJ5Qsk) | 4:19 | 2026-07-05 |  |
+| [富士山下](https://open.spotify.com/track/3cthRwQ2X0SNTaauD7tjn5) | [Eason Chan](https://open.spotify.com/artist/2QcZxAgcs2I1q7CtCkl6MI) | [What's Going On...?](https://open.spotify.com/album/1dtg7IOdq2Q6zA4nIJ5Qsk) | 4:19 | 2026-07-05 | 2026-12-01 |
 | [尋找隱世巨聲 \(feat\. Young Hysan\)](https://open.spotify.com/track/5EsbPLjrFIOHRndKFxbVnx) | [Jay Fung](https://open.spotify.com/artist/4EXI1ieJe2VDbvNsKOaNQL), [Young Hysan](https://open.spotify.com/artist/6nZKe3xkbU2IBrVuJGkzCr) | [尋找隱世巨聲 \(feat\. Young Hysan\)](https://open.spotify.com/album/0FH9XolUtz2VSuYCkuy3pc) | 3:28 | 2023-06-10 | 2023-06-13 |
 | [小心地滑](https://open.spotify.com/track/3U1sSlezn9BdzqsEx4VfHT) | [MC 張天賦](https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC) | [小心地滑](https://open.spotify.com/album/3wlXOb1nMLgJr1jz2bTjAm) | 3:59 | 2022-04-15 | 2023-01-22 |
 | [小心地滑](https://open.spotify.com/track/5awK4mHW8B2bCuX8G0Grvb) | [MC 張天賦](https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC) | [This is MC](https://open.spotify.com/album/34BPcfbDQkYaJLrCgrEwYx) | 3:59 | 2023-01-21 | 2023-06-27 |
@@ -1377,7 +1378,7 @@
 | [念](https://open.spotify.com/track/21Y7Om8LTUS5dNKqKYeywc) | [Panther Chan](https://open.spotify.com/artist/3jS58yKkLzOd8S8IHyCsEm) | [念](https://open.spotify.com/album/1QowbHwkez4o0CuheZSsan) | 4:48 | 2024-02-23 | 2024-04-19 |
 | [怎麼了](https://open.spotify.com/track/5cU1O9P0EDA0rPkPDykhIm) | [Eric Chou](https://open.spotify.com/artist/5fEQLwq1BWWQNR8GzhOIvi) | [終於了解自由 \(Deluxe\)](https://open.spotify.com/album/2lrmHLTedOpdP6TaZDZ77F) | 5:21 | 2023-02-28 | 2023-03-02 |
 | [思念即地獄](https://open.spotify.com/track/7EougyUYWZdE1zCzsCA1Sx) | [Jay Fung](https://open.spotify.com/artist/4EXI1ieJe2VDbvNsKOaNQL) | [思念即地獄](https://open.spotify.com/album/611grh8eoY6RDvhbhaVtj0) | 4:00 | 2021-05-21 | 2021-07-31 |
-| [思覺失調](https://open.spotify.com/track/3H9gYJcdtqeUiM8WX8YrZz) | [Wilfred Lau](https://open.spotify.com/artist/6Vfc2kpU520XHaSRDRdNCG) | [Stat UP](https://open.spotify.com/album/1fFP9aBmo9sSVQXQK5wTqd) | 3:25 | 2022-10-12 |  |
+| [思覺失調](https://open.spotify.com/track/3H9gYJcdtqeUiM8WX8YrZz) | [Wilfred Lau](https://open.spotify.com/artist/6Vfc2kpU520XHaSRDRdNCG) | [Stat UP](https://open.spotify.com/album/1fFP9aBmo9sSVQXQK5wTqd) | 3:25 | 2022-10-12 | 2026-12-01 |
 | [怪我只敢做好人](https://open.spotify.com/track/3xO69oVpP3pSIKG9CIMEm4) | [Terence Lam](https://open.spotify.com/artist/3tvtGR8HzMHDbkLeZrFiBI) | [怪我只敢做好人](https://open.spotify.com/album/6W16HM33LbSuXP9twr1Md0) | 3:58 | 2023-07-10 | 2023-09-06 |
 | [恭喜發財 \- 國](https://open.spotify.com/track/7KkWs6lt3RoWULV0BbMxpM) | [Andy Lau](https://open.spotify.com/artist/2n3uDrupL8UtFSeZhY38MS) | [繼續談情 新歌 & 精選](https://open.spotify.com/album/2NhXm946kI9gszGcFGSPxW) | 3:22 | 2026-02-18 | 2026-02-20 |
 | [恭喜發財利是來](https://open.spotify.com/track/0ePcNB0iceljEXFOJ3Hsvm) | [吳君如](https://open.spotify.com/artist/1ke6AhABWt342nBwFBUiIT) | [我有我的溫柔](https://open.spotify.com/album/2JWSC7VOPaFLwZamQ4Auia) | 3:25 | 2026-02-18 | 2026-02-20 |
@@ -1558,7 +1559,7 @@
 | [獅虎流](https://open.spotify.com/track/35KMN3DGnQaQlnfjCr5dcJ) | [Fatboy](https://open.spotify.com/artist/15gjdkbTAdGepZQ6URumfU), [Keung To](https://open.spotify.com/artist/0DwdA5ZgTJcIQ2uIhc110D) | [獅虎流](https://open.spotify.com/album/5UhpXTizGH3n0HEDMmwDJf) | 3:16 | 2025-12-27 | 2026-01-21 |
 | [玉蝴蝶](https://open.spotify.com/track/1DYMqEb36sEyO16itHpRmW) | [Nicholas Tse](https://open.spotify.com/artist/5icAICPWHiBMzTJl7nUPMP) | [玉蝴蝶](https://open.spotify.com/album/5ZMedXQKpMV8a0EZTKWP25) | 4:50 | 2025-04-25 | 2025-05-15 |
 | [玩偶奇遇記](https://open.spotify.com/track/1hf26XBrWNvfKiOeXU2Vtk) | [陳卓賢 Ian](https://open.spotify.com/artist/1qW9Pi35NXnu7Q8KWyVYe6) | [玩偶奇遇記](https://open.spotify.com/album/0h9vXUEeAfK52pujHyOaY2) | 4:03 | 2024-11-21 | 2025-06-22 |
-| [玻璃](https://open.spotify.com/track/4lZVYNSHy3bKN1pqTxw9Zl) | [Gareth.T](https://open.spotify.com/artist/6R57JlNKlnNrYaji0vw8xx) | [玻璃](https://open.spotify.com/album/1MCcGh977wVc1i7h4qXoPy) | 3:05 | 2026-05-20 | 2026-11-25 |
+| [玻璃](https://open.spotify.com/track/4lZVYNSHy3bKN1pqTxw9Zl) | [Gareth.T](https://open.spotify.com/artist/6R57JlNKlnNrYaji0vw8xx) | [玻璃](https://open.spotify.com/album/1MCcGh977wVc1i7h4qXoPy) | 3:05 | 2026-05-20 |  |
 | [玻璃 demo](https://open.spotify.com/track/52eTt2kVOpfLreQUgD7wgY) | [Gareth.T](https://open.spotify.com/artist/6R57JlNKlnNrYaji0vw8xx) | [玻璃 demo](https://open.spotify.com/album/08TX9rE1Ls69CfVzCwzBqI) | 3:05 | 2026-06-27 | 2026-06-29 |
 | [玻璃心](https://open.spotify.com/track/3HYsldPuR1FSOfxcKjwAvv) | [Namewee](https://open.spotify.com/artist/24jrxG0tKcwgAzsLuPzyMi), [Kimberley Chen](https://open.spotify.com/artist/1dVbVQZjRGDjQmHD8oiS8k) | [鬼才做音樂](https://open.spotify.com/album/5V1PJcyR7XiEHusoeCvpzS) | 3:58 | 2021-11-17 | 2021-12-04 |
 | [玻璃心](https://open.spotify.com/track/4SQxzEwMRZcLl4XSDoWCL5) | [Namewee](https://open.spotify.com/artist/24jrxG0tKcwgAzsLuPzyMi), [Kimberley Chen](https://open.spotify.com/artist/1dVbVQZjRGDjQmHD8oiS8k) | [玻璃心](https://open.spotify.com/album/2e5in6GxWwtHPwPi7lqf4N) | 3:58 | 2021-10-19 | 2021-11-17 |
@@ -1640,7 +1641,7 @@
 | [自毀的程序](https://open.spotify.com/track/5cGipBquhoVjNn5U6XX61k) | [Jer 柳應廷](https://open.spotify.com/artist/6FH5vFm7hqDm3UzEAYuizY) | [自毀的程序](https://open.spotify.com/album/3aCajItUBZrwQZtdNTady7) | 3:58 | 2022-07-12 | 2022-10-03 |
 | [自由的你](https://open.spotify.com/track/2a3CGolEag3y3weurGvkLV) | [G.E.M.](https://open.spotify.com/artist/7aRC4L63dBn3CiLDuWaLSI) | [自由的你](https://open.spotify.com/album/6a7wyq3SNMhGrtYfWdGU4M) | 4:56 | 2026-10-10 | 2026-10-12 |
 | [至少做一件離譜的事](https://open.spotify.com/track/2oOemghuOplk25PORF4s39) | [Kiri T](https://open.spotify.com/artist/1gpUtHqrKRAEy8w7ojs8l5) | [至少做一件離譜的事](https://open.spotify.com/album/4ExqABTnuhxEXKYr0MI8L6) | 3:52 | 2024-04-12 | 2025-11-20 |
-| [至少做一件離譜的事](https://open.spotify.com/track/3qFJpsQaOGkea5MLxbk9Jc) | [Kiri T](https://open.spotify.com/artist/1gpUtHqrKRAEy8w7ojs8l5) | [a kiridiculous distance](https://open.spotify.com/album/1ymz2jNDGgtvGQghYkFAV1) | 3:52 | 2025-11-19 |  |
+| [至少做一件離譜的事](https://open.spotify.com/track/3qFJpsQaOGkea5MLxbk9Jc) | [Kiri T](https://open.spotify.com/artist/1gpUtHqrKRAEy8w7ojs8l5) | [a kiridiculous distance](https://open.spotify.com/album/1ymz2jNDGgtvGQghYkFAV1) | 3:52 | 2025-11-19 | 2026-12-01 |
 | [至少相擁沒錯](https://open.spotify.com/track/1hUCAVgmwiU3op5Pw16SSf) | [MC 張天賦](https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC) | [至少相擁沒錯](https://open.spotify.com/album/6C2D6zIALC1KXOf6oGxeEE) | 3:35 | 2026-08-20 | 2026-11-29 |
 | [致我](https://open.spotify.com/track/0FgvyfBRIWBwYaoAKaotHO) | [Anson Lo 盧瀚霆](https://open.spotify.com/artist/2G4Ntbg3dYqkUAGrMUZ0U7) | [致我](https://open.spotify.com/album/5Mg69XJhcguD5u2nXCSv2z) | 3:52 | 2024-10-24 | 2025-10-05 |
 | [與我無關](https://open.spotify.com/track/0GoEr3439Go5CGHL6fw1US) | [MC 張天賦](https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC) | [與我無關](https://open.spotify.com/album/3t4fnPF3xdC4lHl3au9xf3) | 3:25 | 2023-09-05 | 2024-03-14 |

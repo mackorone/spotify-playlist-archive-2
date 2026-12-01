@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 
 > New Music from  Kold AF, NO11, Bayanni\. EF Moon, Sarkodie, Show Dem Camp, Gyakie, Amma  and more
 
-[Spotify](https://open.spotify.com/user/spotify) - 232,678 likes - 66 songs - 3 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 232,733 likes - 66 songs - 3 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 | 36 | [By You](https://open.spotify.com/track/505JShaabC2Vi5hwZrvhdj) | [Eli Jae](https://open.spotify.com/artist/6dBO8lveHpWKwMEMXnWIjQ) | [By You](https://open.spotify.com/album/62vhksQ7sbSvOI5KMbn8g8) | 2:49 |
 | 37 | [Kolobi](https://open.spotify.com/track/30dVg7AhYTPB3V3ScxwSOq) | [DJ Mono P](https://open.spotify.com/artist/3K7VaI4p38ezIE7rzaDsIu), [Soundboi Bme](https://open.spotify.com/artist/3hj1hpNEB7RTNnykSNh76P), [Decosuave](https://open.spotify.com/artist/6zmgbHTH4VAuNuAMTSEgBl) | [Kolobi](https://open.spotify.com/album/54HHy51mNQNQAeWbXht42D) | 3:40 |
 | 38 | [Ego](https://open.spotify.com/track/0aMzOcupCbG5hHqobsyRn9) | [David Acekeyz](https://open.spotify.com/artist/4QlxtMchAil1VX7K1aKJzs) | [The Journey](https://open.spotify.com/album/4pH8DNlfjOwjHWMu338C7z) | 3:09 |
-| 39 | [Blow Me a Kiss](https://open.spotify.com/track/085AjS4jtETkwqQ6uvIIIk) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9) | [Oldest Young Man](https://open.spotify.com/album/5sOp0DwINRjdszWiEpM4sz) | 2:25 |
+| 39 | [Kiss](https://open.spotify.com/track/085AjS4jtETkwqQ6uvIIIk) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9) | [Oldest Young Man](https://open.spotify.com/album/5sOp0DwINRjdszWiEpM4sz) | 2:25 |
 | 40 | [Prisoner of Love](https://open.spotify.com/track/6ODX8xfDD0cG3C16hTvrLh) | [Zubi](https://open.spotify.com/artist/1u58ZRn45A7jc3QmucALbY), [anatu](https://open.spotify.com/artist/2ZI8Omfu8U4dVTmmTQ3gCw), [Oiza x Meyi](https://open.spotify.com/artist/06HXi3s2lqAmgpEeOstUTQ) | [Ghost Of The Buj](https://open.spotify.com/album/2eaND3WSB0ILvE9HLWUsyf) | 2:54 |
 | 41 | [Drown](https://open.spotify.com/track/5E5bLHiNsdt4G8sGuY8r2k) | [Morravey](https://open.spotify.com/artist/7CIv1IE8oNZQwpeQGHDofV) | [Little Miss Sunshine](https://open.spotify.com/album/7EYTEeaHaO8361CgGRNK7f) | 2:34 |
 | 42 | [Break Your Back](https://open.spotify.com/track/45JcILKyCimofhafQO5MwD) | [Brenny Jones](https://open.spotify.com/artist/5R1KUBbeXv1WOwcqLKO8tt), [Spellz](https://open.spotify.com/artist/5fOppW3chS7Mz6MAoFaN7J) | [Break Your Back](https://open.spotify.com/album/3AnkpPtC6ers7tKuQqlr9Q) | 3:32 |

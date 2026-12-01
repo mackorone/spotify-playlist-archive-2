@@ -2,7 +2,7 @@
 
 ### [This Is Keauhou](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1y0jny)
 
-> This is Keauhou\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 59 songs - 2 hr 43 min
 

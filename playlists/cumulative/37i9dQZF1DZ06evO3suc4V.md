@@ -2,7 +2,7 @@
 
 ### [This Is Ravyn Lenae](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3suc4V)
 
-> This is Ravyn Lenae\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 76 songs - 4 hr 13 min
 

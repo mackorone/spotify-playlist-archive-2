@@ -1,12 +1,12 @@
 {
   "description": "Obama&#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list. (2026, 2024 &amp; 2023 + bonus tracks) Enjoy! ",
-  "num_followers": 142884,
+  "num_followers": 142879,
   "original_name": "Obama\u2019s Summer Playlist 2026",
   "owner": {
     "name": "SoundsDeli",
     "url": "https://open.spotify.com/user/soundsdeli"
   },
-  "snapshot_id": "AABA1w4aEmneyKoueMTrPFSRZ+LdAxBO",
+  "snapshot_id": "AABA2mzPg0v4H5eI9KldUCyWd2Y4iXSh",
   "tracks": [
     {
       "added_at": "2026-07-30 16:30:00",
@@ -165,6 +165,22 @@
       "url": "https://open.spotify.com/track/3W1612CBqwEhngTAFGrNGm"
     },
     {
+      "added_at": "2026-12-01 06:23:07",
+      "album": {
+        "name": "Eternal Love",
+        "url": "https://open.spotify.com/album/6Z0zbd6EcuBZTewMVJuUL8"
+      },
+      "artists": [
+        {
+          "name": "Kristo",
+          "url": "https://open.spotify.com/artist/1RrVpgU9PiDBWMySEXUTgN"
+        }
+      ],
+      "duration_ms": 260533,
+      "name": "The Moon",
+      "url": "https://open.spotify.com/track/7B3D7FKRX0feeMpr4Tz2lE"
+    },
+    {
       "added_at": "2026-11-30 01:10:23",
       "album": {
         "name": "flight mode",
@@ -229,6 +245,26 @@
       "url": "https://open.spotify.com/track/45XZQr4X4IXm0nolTdM8Ab"
     },
     {
+      "added_at": "2026-12-01 11:17:53",
+      "album": {
+        "name": "Not Falling Out (with Carly Pearce)",
+        "url": "https://open.spotify.com/album/7e8CCKsONdG5WD0zTmKFEn"
+      },
+      "artists": [
+        {
+          "name": "Max McNown",
+          "url": "https://open.spotify.com/artist/340PS4ZcZ4UCBgyrXzEjcp"
+        },
+        {
+          "name": "Carly Pearce",
+          "url": "https://open.spotify.com/artist/4sIl4BTo9l9KqEi0Y3RE72"
+        }
+      ],
+      "duration_ms": 211940,
+      "name": "Not Falling Out (with Carly Pearce)",
+      "url": "https://open.spotify.com/track/2JleoQmL4KwbnZJEQtb9hY"
+    },
+    {
       "added_at": "2026-11-27 06:03:07",
       "album": {
         "name": "Sturdy",
@@ -243,6 +279,22 @@
       "duration_ms": 144910,
       "name": "Sturdy",
       "url": "https://open.spotify.com/track/1HMRm5TwO7uVRkO00U8MPb"
+    },
+    {
+      "added_at": "2026-11-30 15:43:51",
+      "album": {
+        "name": "Christmas Time",
+        "url": "https://open.spotify.com/album/28DubSpZCcjrRZgeKzLfBs"
+      },
+      "artists": [
+        {
+          "name": "Billy Gilman",
+          "url": "https://open.spotify.com/artist/6OqQbeNe7Pi7Zi7SNTi9ko"
+        }
+      ],
+      "duration_ms": 174027,
+      "name": "Christmas Time",
+      "url": "https://open.spotify.com/track/3mCpxXEJdADPXD0MMkCcLi"
     },
     {
       "added_at": "2026-11-20 08:03:07",

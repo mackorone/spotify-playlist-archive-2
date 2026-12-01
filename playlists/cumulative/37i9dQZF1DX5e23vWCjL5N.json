@@ -9857,6 +9857,28 @@
     },
     {
       "album": {
+        "name": "TORO",
+        "url": "https://open.spotify.com/album/2dL85do0sv6TmF7p7rydcH"
+      },
+      "artists": [
+        {
+          "name": "POLEMICA",
+          "url": "https://open.spotify.com/artist/43hzLhwtbiqp35sdVTMpqE"
+        },
+        {
+          "name": "kasp",
+          "url": "https://open.spotify.com/artist/048NuaV1oQuPYY6sgEcsDG"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157529,
+      "name": "TORO",
+      "url": "https://open.spotify.com/track/5bv4v8jZJZQPKzvKUHbC8F"
+    },
+    {
+      "album": {
         "name": "Le cose cambiano",
         "url": "https://open.spotify.com/album/50SWJ7Aq7XuSKl8SJYFnn9"
       },

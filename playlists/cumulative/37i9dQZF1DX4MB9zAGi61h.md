@@ -2,7 +2,7 @@
 
 ### [Cozy Piano 🍂](https://open.spotify.com/playlist/37i9dQZF1DX4MB9zAGi61h)
 
-> Close Mic, Muted Strings, Cozy Vibes
+> Curl up this winter with cozy vibes.
 
 118 songs - 4 hr 56 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Brandi Carlile](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1poioV)
 
-> This is Brandi Carlile\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 131 songs - 8 hr 36 min
 

@@ -1163,6 +1163,32 @@
     },
     {
       "album": {
+        "name": "Mia Fora Ki Enan Kero",
+        "url": "https://open.spotify.com/album/5B51VHrTNULIvndAtbqtiN"
+      },
+      "artists": [
+        {
+          "name": "Stavento",
+          "url": "https://open.spotify.com/artist/43LNzVQi3AUDm6NGSlg4BK"
+        },
+        {
+          "name": "Kleopatra",
+          "url": "https://open.spotify.com/artist/0bazeG3hGiJYRcL1P7hj9L"
+        },
+        {
+          "name": "Nek",
+          "url": "https://open.spotify.com/artist/6n4eAUW2SJIq0Zkv21JFFW"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221240,
+      "name": "Ama S' Iha Koda Mou",
+      "url": "https://open.spotify.com/track/6D8kFpZNkYnRcSqEMmWLSN"
+    },
+    {
+      "album": {
         "name": "American Idiot",
         "url": "https://open.spotify.com/album/5dN7F9DV0Qg1XRdIgW8rke"
       },
@@ -1466,6 +1492,32 @@
       "duration_ms": 290616,
       "name": "Apocalypse",
       "url": "https://open.spotify.com/track/0yc6Gst2xkRu0eMLeRMGCX"
+    },
+    {
+      "album": {
+        "name": "Friday The 13th",
+        "url": "https://open.spotify.com/album/1hFAK2N8NrzGqBv73hcsDx"
+      },
+      "artists": [
+        {
+          "name": "Likeboss",
+          "url": "https://open.spotify.com/artist/5gw7flNXQt0oQ5taY1as73"
+        },
+        {
+          "name": "Kidd",
+          "url": "https://open.spotify.com/artist/1RqOmrtivmvKrfBO81j1ou"
+        },
+        {
+          "name": "Echo",
+          "url": "https://open.spotify.com/artist/0JfrxGQOdnHYZWBAtzPezD"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153600,
+      "name": "APOPSE",
+      "url": "https://open.spotify.com/track/7amgtXC4JGkiUPiaDKqtY6"
     },
     {
       "album": {
@@ -2947,6 +2999,28 @@
     },
     {
       "album": {
+        "name": "Burn This Shit Down (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/0jgRjaxbK29djrWFc8qcTN"
+      },
+      "artists": [
+        {
+          "name": "Travis Scott",
+          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260000,
+      "name": "Burn This Shit Down (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
+    },
+    {
+      "album": {
         "name": "No Strings Attached",
         "url": "https://open.spotify.com/album/5hMd4vAfSUT1cbYCnRUako"
       },
@@ -3756,7 +3830,7 @@
       ],
       "date_added": "2026-07-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 223448,
       "name": "Dai Dai",
       "url": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL"
@@ -3937,6 +4011,36 @@
     },
     {
       "album": {
+        "name": "Enoxoi Kai Athooi",
+        "url": "https://open.spotify.com/album/1HZgQqw1ldTIeCfPGqQMyG"
+      },
+      "artists": [
+        {
+          "name": "Logos Timis",
+          "url": "https://open.spotify.com/artist/1s3DdqnSPErYk7xQkRFZ0s"
+        },
+        {
+          "name": "Eleuthero Pneuma",
+          "url": "https://open.spotify.com/artist/1ES4Fgglz6Q2ySlPsCAcgZ"
+        },
+        {
+          "name": "Koraki",
+          "url": "https://open.spotify.com/artist/3KNpAQtSKrxaoafYl6RRuV"
+        },
+        {
+          "name": "Tokesick",
+          "url": "https://open.spotify.com/artist/733tGeoTlbTeRjKHm7HAvQ"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210526,
+      "name": "De Tha Figoume",
+      "url": "https://open.spotify.com/track/41MrXHzqxIurlZ4HVthHpN"
+    },
+    {
+      "album": {
         "name": "San Anemos",
         "url": "https://open.spotify.com/album/0dwway4NMfIJ5kj4QTB2ig"
       },
@@ -3966,7 +4070,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 225213,
       "name": "Deftera Klidia",
       "url": "https://open.spotify.com/track/0ohIBrrwk4skl2vcbbHnJw"
@@ -5360,7 +5464,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 250091,
       "name": "Exo Vrei Ton Eauto Mou",
       "url": "https://open.spotify.com/track/2JPqgZOTt2Aq0amCROXyGM"
@@ -7648,7 +7752,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 156106,
       "name": "IMPULSIVE",
       "url": "https://open.spotify.com/track/4TnnvhiNjsYdcHxODzNiKA"
@@ -8218,7 +8322,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 225000,
       "name": "Kalinihta",
       "url": "https://open.spotify.com/track/5OZUVTVsRKOxBCxeW9P2Dy"
@@ -8690,7 +8794,7 @@
       ],
       "date_added": "2026-06-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 174065,
       "name": "KLEIDIA",
       "url": "https://open.spotify.com/track/5XM5BN2S3HLTaK4wvC7RZe"
@@ -10636,6 +10740,24 @@
       "duration_ms": 174533,
       "name": "Moi",
       "url": "https://open.spotify.com/track/5AXNh6mEr2z8UFlqm8ftRH"
+    },
+    {
+      "album": {
+        "name": "Etsi Laika",
+        "url": "https://open.spotify.com/album/5IwALi1IoE8R7cs9B6PXIN"
+      },
+      "artists": [
+        {
+          "name": "Vasilis Karras",
+          "url": "https://open.spotify.com/artist/4P4cATtI7ozt4k4oKho4uz"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248720,
+      "name": "Moirase Ta (Athina-Thessaloniki)",
+      "url": "https://open.spotify.com/track/0nnk4g5AhobqzPqxyIcEfG"
     },
     {
       "album": {
@@ -13275,6 +13397,32 @@
     },
     {
       "album": {
+        "name": "Ergo 3",
+        "url": "https://open.spotify.com/album/25mlVZYFC2FTLJSjNoPLGt"
+      },
+      "artists": [
+        {
+          "name": "Bossikan",
+          "url": "https://open.spotify.com/artist/2Iy8kK89T3l62dJcAkflqM"
+        },
+        {
+          "name": "Kareem Kalokoh",
+          "url": "https://open.spotify.com/artist/6fIBCdiEDMUziaNwDi2Awb"
+        },
+        {
+          "name": "Tony Fragment",
+          "url": "https://open.spotify.com/artist/1wJgXiiCi9LunRlb0nrrxj"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "Pinw Les",
+      "url": "https://open.spotify.com/track/5GYsGcUJfDggt7YXSeJ6ji"
+    },
+    {
+      "album": {
         "name": "PIRATES",
         "url": "https://open.spotify.com/album/1sX7gogveZwnm2XNAap1Kb"
       },
@@ -15191,6 +15339,28 @@
     },
     {
       "album": {
+        "name": "Jojo's Tapes",
+        "url": "https://open.spotify.com/album/69Qw9Px7P0wKApdd8yrBo8"
+      },
+      "artists": [
+        {
+          "name": "JOJO",
+          "url": "https://open.spotify.com/artist/7y3Vc1nVxf9MK2BXv5G3ul"
+        },
+        {
+          "name": "Oge",
+          "url": "https://open.spotify.com/artist/5NFeyNwaFGFHFycOg6zvs9"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 111264,
+      "name": "Star Hellas",
+      "url": "https://open.spotify.com/track/0fADVkrBJZeUvHUodFoIV8"
+    },
+    {
+      "album": {
         "name": "Romance",
         "url": "https://open.spotify.com/album/287QQ922OsJYh8aFNGdJG5"
       },
@@ -15652,6 +15822,28 @@
       "duration_ms": 210000,
       "name": "Ta Minimata",
       "url": "https://open.spotify.com/track/5eAxDPBy4uH1eBxPnjdIum"
+    },
+    {
+      "album": {
+        "name": "Ta Paidia Tis Skonis",
+        "url": "https://open.spotify.com/album/1ckk4AfCu0eToYn4HW96pX"
+      },
+      "artists": [
+        {
+          "name": "Ethismos",
+          "url": "https://open.spotify.com/artist/3us9fVKGxelK4OfEMng997"
+        },
+        {
+          "name": "Melow",
+          "url": "https://open.spotify.com/artist/6AIQTOOpTjnDu66SLPNN61"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165017,
+      "name": "Ta Paidia Tis Skonis",
+      "url": "https://open.spotify.com/track/2TrY7JObDgtkXxsZbUuvHr"
     },
     {
       "album": {
@@ -17256,7 +17448,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 289386,
       "name": "Treno",
       "url": "https://open.spotify.com/track/4vDGDJmyvY16A26gGCVONY"
@@ -18860,7 +19052,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 200233,
       "name": "ZORO",
       "url": "https://open.spotify.com/track/3dXIOrX6ixec2EcZsGcsjw"

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-07-20",
-  "description": "This is Outsiders. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "name": "This Is Outsiders",
   "tracks": [
     {
@@ -116,7 +116,7 @@
       ],
       "date_added": "2026-07-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 165000,
       "name": "Bass In Mein Kopf",
       "url": "https://open.spotify.com/track/2uwIXJnVbxGlg4Jdc7c7KZ"
@@ -736,6 +736,52 @@
       "duration_ms": 239241,
       "name": "Huisje Op Wielen - Outsiders Remix",
       "url": "https://open.spotify.com/track/5zOMlRRV7nnjJEam8GdvIi"
+    },
+    {
+      "album": {
+        "name": "HUTS (feat. Esko, Mouad Locos, JoeyAK, Young Ellens and Chivv) [Remixpack]",
+        "url": "https://open.spotify.com/album/3YAWbZm6tbnyhGAn3dq4N3"
+      },
+      "artists": [
+        {
+          "name": "The Blockparty",
+          "url": "https://open.spotify.com/artist/1zmmIiBBODh2QxbdUqYbdU"
+        },
+        {
+          "name": "Chivv",
+          "url": "https://open.spotify.com/artist/2hBfmHHnM4dS4pJgEJENCg"
+        },
+        {
+          "name": "Esko",
+          "url": "https://open.spotify.com/artist/0rQ69yrbz7CeUmXUn1beIj"
+        },
+        {
+          "name": "JoeyAK",
+          "url": "https://open.spotify.com/artist/4iCzh7b2cLbHVsPOwhr8W0"
+        },
+        {
+          "name": "Mouad Locos",
+          "url": "https://open.spotify.com/artist/0FwFGRp5bp9KWyPiCI1CYX"
+        },
+        {
+          "name": "Outsiders",
+          "url": "https://open.spotify.com/artist/0aKXalHKVzkLJ6aeUY3HMf"
+        },
+        {
+          "name": "The Darkraver",
+          "url": "https://open.spotify.com/artist/60TVEmoDz6TGnmT1LL7hNw"
+        },
+        {
+          "name": "Young Ellens",
+          "url": "https://open.spotify.com/artist/0SuC1Z51R9kleDO1pj3Gub"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146083,
+      "name": "HUTS (feat. Esko, Mouad Locos, JoeyAK, Young Ellens, Chivv, Outsiders and The Darkraver) - Outsiders & The Darkraver Remix",
+      "url": "https://open.spotify.com/track/31IskTFrqKkwNsfABASj4Q"
     },
     {
       "album": {

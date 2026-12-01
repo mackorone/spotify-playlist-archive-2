@@ -2,7 +2,7 @@
 
 ### [This Is Durand Bernarr](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1g1g3K)
 
-> This is Durand Bernarr\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 72 songs - 4 hr 35 min
 

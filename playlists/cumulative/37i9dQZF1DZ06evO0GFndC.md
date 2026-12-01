@@ -2,7 +2,7 @@
 
 ### [This Is Grupo Los de la O](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0GFndC)
 
-> This is Grupo Los de la O\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 87 songs - 4 hr 23 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Héctor Lavoe](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4nm0YU)
 
-> This is Héctor Lavoe\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 102 songs - 9 hr 21 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Wizkid](https://open.spotify.com/playlist/37i9dQZF1DZ06evO21rV4I)
 
-> This is Wizkid\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 176 songs - 9 hr 59 min
 

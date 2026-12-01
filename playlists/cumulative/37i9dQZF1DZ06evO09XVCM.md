@@ -2,7 +2,7 @@
 
 ### [This Is Ziggy Marley](https://open.spotify.com/playlist/37i9dQZF1DZ06evO09XVCM)
 
-> This is Ziggy Marley\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 91 songs - 5 hr 59 min
 

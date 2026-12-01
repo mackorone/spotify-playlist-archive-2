@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX34s4fg4Zx3Z.md) - [plain]
 
 > Những 🎶  mới mẻ từ các nghệ sĩ có thể bạn chưa biết, được các biên tập Spotify chọn lựa bằng cả trái tim\. Ảnh bìa: Annie\. Thiết kế: Isu Kim
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,543 likes - 50 songs - 2 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,542 likes - 50 songs - 2 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX34s4fg4Zx3Z.md) - [plain]
 | 22 | [Chào Con](https://open.spotify.com/track/0Q2jCLSip91gFxe1VKmmja) | [Nguyễn Trần Khánh Vân](https://open.spotify.com/artist/4FfLz5DzXpj3yQteIv8WDW), [Nguyễn Long](https://open.spotify.com/artist/4OSEh1RjGziLq9HX1IBFCW) | [Chào Con](https://open.spotify.com/album/61UFlVL6K3ekkyaynu56Qt) | 3:02 |
 | 23 | [Lốp Mà](https://open.spotify.com/track/1eGhQrbbM4eXkA0IMdBk8X) | [Raay](https://open.spotify.com/artist/42d8hC1XmOLx2268uQr02d), [Htee](https://open.spotify.com/artist/1nh6wSOYCPEQEqRZQVVbHm) | [Lốp Mà](https://open.spotify.com/album/4SKBeSSGQiuuIZ5lD7msVr) | 3:01 |
 | 24 | [Đại Hồng Thủy](https://open.spotify.com/track/4P9Un06nIOlo6gttCmJQ5Z) | [BAYB LEE](https://open.spotify.com/artist/2uEEVA6IzGkNhAcNh2pqGW), [LaiAnhQuan](https://open.spotify.com/artist/0EN9Foj3MparzLNHmc8HaR), [Rine](https://open.spotify.com/artist/5JVCg8VwhF3UIkczfbYjwA) | [Đại Hồng Thủy](https://open.spotify.com/album/4Uq8d1sIeAsDEwY1e0TX1K) | 3:54 |
-| 25 | [House in the sand](https://open.spotify.com/track/1uCm0jZJ19kUCHrV4SPANw) | [Hlalah](https://open.spotify.com/artist/0AoPk3QSIB34yjobJq7eSH) | [House in the sand](https://open.spotify.com/album/3wXtBuRsrdptasGYXyhMdL) | 5:02 |
+| 25 | [House in the sand \- Acoustic Version](https://open.spotify.com/track/1uCm0jZJ19kUCHrV4SPANw) | [Hlalah](https://open.spotify.com/artist/0AoPk3QSIB34yjobJq7eSH) | [House in the sand \(Acoustic Version\)](https://open.spotify.com/album/3wXtBuRsrdptasGYXyhMdL) | 5:02 |
 | 26 | [TST](https://open.spotify.com/track/44UmmjgUuOCCob28T3lULT) | [Roots Platform](https://open.spotify.com/artist/2fxgTWGkxyJ7azJKZAGYsD), [Baby Mily](https://open.spotify.com/artist/2cAWdL2XyfH9XVsPNSG24a), [THÀNH](https://open.spotify.com/artist/3viIFdpQ2CFRJaCpU651Er) | [TST](https://open.spotify.com/album/6klEvwleoLKt5E2YnU8xnQ) | 2:20 |
 | 27 | [Bat Dong Quan Diem](https://open.spotify.com/track/4ZmuPBYDGQlV8rjUxk9BKc) | [kiddie nis](https://open.spotify.com/artist/6Bh0lkLJakJq69cHUGcHoM), [Darry’s](https://open.spotify.com/artist/661erxrqrWgt44jsIZjD8c) | [Bat Dong Quan Diem](https://open.spotify.com/album/3cg7qGmAYVoekPNh0Vzskv) | 3:48 |
 | 28 | [Vườn sao băng](https://open.spotify.com/track/23YyBGJIeFCLTtTR3tg0C3) | [Dez](https://open.spotify.com/artist/777AlnAsNFPO6PlN9aSvL4), [B\-xlik](https://open.spotify.com/artist/2sy7dsV8KESiUfSFhziOdm) | [EvA mini album](https://open.spotify.com/album/4Cu1Bgoy85g7wamxdVCOum) | 3:34 |

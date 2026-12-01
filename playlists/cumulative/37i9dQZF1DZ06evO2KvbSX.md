@@ -2,7 +2,7 @@
 
 ### [This Is Lewis Capaldi](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2KvbSX)
 
-> This is Lewis Capaldi\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 39 songs - 2 hr 18 min
 

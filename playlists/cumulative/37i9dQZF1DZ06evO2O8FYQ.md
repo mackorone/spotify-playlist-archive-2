@@ -2,7 +2,7 @@
 
 ### [This Is Dinosaur Pile\-Up](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2O8FYQ)
 
-> This is Dinosaur Pile\-Up\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 77 songs - 4 hr 15 min
 

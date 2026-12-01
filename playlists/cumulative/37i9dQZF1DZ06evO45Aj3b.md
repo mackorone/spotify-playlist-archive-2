@@ -2,7 +2,7 @@
 
 ### [This Is Dominic Fike](https://open.spotify.com/playlist/37i9dQZF1DZ06evO45Aj3b)
 
-> This is Dominic Fike\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 81 songs - 3 hr 21 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Ramengvrl](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0hsneg)
 
-> This is Ramengvrl\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 75 songs - 4 hr 6 min
 

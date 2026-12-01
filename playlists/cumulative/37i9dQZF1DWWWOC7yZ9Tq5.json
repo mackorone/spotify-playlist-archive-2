@@ -268,7 +268,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 134786,
       "name": "lit(var)",
       "url": "https://open.spotify.com/track/6bTCdqB1PN5J93hiiZvQzW"
@@ -470,6 +470,24 @@
       "duration_ms": 169493,
       "name": "Sis puella magica!",
       "url": "https://open.spotify.com/track/4S40MDl8IuzSHsmsctWaKI"
+    },
+    {
+      "album": {
+        "name": "\u300cCOWBOY BEBOP\u300d\u30aa\u30ea\u30b8\u30ca\u30eb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af",
+        "url": "https://open.spotify.com/album/6cYPbwsAFAcddFuGeXMR7l"
+      },
+      "artists": [
+        {
+          "name": "SEATBELTS",
+          "url": "https://open.spotify.com/artist/3U3zr5PCRa9ty74uN46iBa"
+        }
+      ],
+      "date_added": "2026-11-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209870,
+      "name": "Tank!",
+      "url": "https://open.spotify.com/track/2VqRxxZFbC0uZaTJcZY36c"
     },
     {
       "album": {

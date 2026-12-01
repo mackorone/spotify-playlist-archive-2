@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4pHb5aF7Ipw.md) - [plain]
 
 > Fresh Punjabi Hip\-Hop Tracks by Sultaan, Cheema Y, Iqbal and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 53,801 likes - 72 songs - 3 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 53,838 likes - 72 songs - 3 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [So What ?](https://open.spotify.com/track/4qeB1ctb4jOSO2u63Xd2Cx) | [Sultaan](https://open.spotify.com/artist/7frYUe4C7A42uZqCzD34Y4) | [So What ?](https://open.spotify.com/album/3yvJhSR0xZ77cAR88QmfcH) | 2:38 |
+| 1 | [So What?](https://open.spotify.com/track/4qeB1ctb4jOSO2u63Xd2Cx) | [Sultaan](https://open.spotify.com/artist/7frYUe4C7A42uZqCzD34Y4), [Byg Byrd](https://open.spotify.com/artist/1QO8PBgZ3Cv1xtKyw9ihjT), [Chubbs](https://open.spotify.com/artist/6Uz31eS6LDYSHztJnJcFqE) | [So What?](https://open.spotify.com/album/3yvJhSR0xZ77cAR88QmfcH) | 2:38 |
 | 2 | [COLD BLOOD](https://open.spotify.com/track/2qN9IklWUhabBQpnzqRhg5) | [Iqbal](https://open.spotify.com/artist/6RWbIF7ghLlX3R3J32QRTp), [Vansh DX](https://open.spotify.com/artist/2sO8oRYnSaKKBRjavZRpE3), [Indomi](https://open.spotify.com/artist/3ScjHmEn4buo8NtGy8J1O5), [Rouble Malhi](https://open.spotify.com/artist/6F5oEUYCdD1xWW9uAcqoj8) | [COLD BLOOD](https://open.spotify.com/album/4QdF0Uq2lt0it8Lc7KVJxY) | 2:13 |
 | 3 | [Elite](https://open.spotify.com/track/2vYYyXNFpOtOjdekmUf9dQ) | [Shooter Kahlon](https://open.spotify.com/artist/5oL0GAI8fKD0Wgbr4Em9AS), [Devilo](https://open.spotify.com/artist/5qrlwNqpcRzoI9Pjux1xHQ) | [Elite](https://open.spotify.com/album/3BQ1RqXpENeS5cWFlhnOZp) | 3:10 |
 | 4 | [Humble Gz](https://open.spotify.com/track/5AzFsMVvAU6J1cl21Y9U7R) | [Muhfaad](https://open.spotify.com/artist/5pqZ05b1zkz3er6iz4d4qr), [Roop Bhullar](https://open.spotify.com/artist/0sYnCQ9Eb3RbEHOqVQST8d), [Desi Trap Music](https://open.spotify.com/artist/7uZQ7O3hu5Z90Wg09ZB1ge) | [Humble Gz](https://open.spotify.com/album/36MU0D1mvdFhHg44VxULIC) | 2:35 |

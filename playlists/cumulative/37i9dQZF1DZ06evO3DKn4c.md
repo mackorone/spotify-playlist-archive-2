@@ -2,7 +2,7 @@
 
 ### [This Is Black Alien](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3DKn4c)
 
-> This is Black Alien\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 69 songs - 4 hr 13 min
 

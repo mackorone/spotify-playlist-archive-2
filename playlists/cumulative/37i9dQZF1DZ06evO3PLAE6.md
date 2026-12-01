@@ -2,7 +2,7 @@
 
 ### [This Is Kasey Chambers](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PLAE6)
 
-> This is Kasey Chambers\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 84 songs - 5 hr 2 min
 

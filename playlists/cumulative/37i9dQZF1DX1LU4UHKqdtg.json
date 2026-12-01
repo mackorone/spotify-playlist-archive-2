@@ -7620,7 +7620,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 148000,
       "name": "Dime Girl (Feat. NOWIMYOUNG)",
       "url": "https://open.spotify.com/track/71QaFkKKm3tbsWdwwuX9pI"
@@ -14805,6 +14805,24 @@
     },
     {
       "album": {
+        "name": "Rock & Roll Pretty",
+        "url": "https://open.spotify.com/album/5wy9SirQaTETBWFgfxegg7"
+      },
+      "artists": [
+        {
+          "name": "ME:I",
+          "url": "https://open.spotify.com/artist/0wsE3L0l083t6bxC8jJefC"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167000,
+      "name": "IRIS",
+      "url": "https://open.spotify.com/track/30mhOAmweHrN5TU8JHhoby"
+    },
+    {
+      "album": {
         "name": "AWE",
         "url": "https://open.spotify.com/album/1eS784kXLyL0YpDz5E7AuV"
       },
@@ -18724,7 +18742,7 @@
       ],
       "date_added": "2026-09-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 193638,
       "name": "MISMATCH",
       "url": "https://open.spotify.com/track/6Du72Nsm3osfaoKxp0QDQ2"
@@ -23540,7 +23558,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 170000,
       "name": "Rock & Roll Pretty",
       "url": "https://open.spotify.com/track/5KVlgwFqfWnyObKnVysuHG"
@@ -24226,6 +24244,24 @@
       "duration_ms": 179426,
       "name": "SAINT",
       "url": "https://open.spotify.com/track/4auMua2dpYAQge1UGMiBnP"
+    },
+    {
+      "album": {
+        "name": "J-POP REMAKE Vol.5",
+        "url": "https://open.spotify.com/album/03vLokpdA7bp6aREoH3YZh"
+      },
+      "artists": [
+        {
+          "name": "YENA",
+          "url": "https://open.spotify.com/artist/49muoiIu4uea4PO8vueUNN"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233565,
+      "name": "Sakuranbo",
+      "url": "https://open.spotify.com/track/3P0SMqfpyzi9Qbeyq7Dc5R"
     },
     {
       "album": {
@@ -30908,6 +30944,24 @@
       "duration_ms": 196347,
       "name": "UNO - YONAKA ver.",
       "url": "https://open.spotify.com/track/5PhyMZfcddYmadaJjTRPgh"
+    },
+    {
+      "album": {
+        "name": "Unspecial - The 4th Album",
+        "url": "https://open.spotify.com/album/74DzVwNZTd7U8g15V71tNQ"
+      },
+      "artists": [
+        {
+          "name": "TAEYEON",
+          "url": "https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198000,
+      "name": "Unspecial",
+      "url": "https://open.spotify.com/track/7dvxFnqujilfkzyHkfht5b"
     },
     {
       "album": {

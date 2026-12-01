@@ -4,7 +4,7 @@
 
 > The ultimate instrumental soundtrack for a long\-haul journey, to the bustling metropolis in Japan that never sleeps\. 日本のプロデューサーによるインスト楽曲を特集。
 
-851 songs - 1 day 14 hr 31 min
+852 songs - 1 day 14 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -210,7 +210,7 @@
 | [Drown](https://open.spotify.com/track/4DodEZ7QhNJugb1xGMHtQG) | [呼煙魔](https://open.spotify.com/artist/6DCqyAIjEYMWaUbJExBBA5) | [SMOG](https://open.spotify.com/album/1o4QzZefXX7EhHbv3o9VdB) | 2:03 | 2025-12-12 | 2026-01-24 |
 | [DT pt.3](https://open.spotify.com/track/5mdDR3IiaePEjw9NGXNlGf) | [Kan Sano](https://open.spotify.com/artist/5b3ZFm6P1lpZIASMDnBDs9) | [DT pt.3](https://open.spotify.com/album/03ho40YIpVOKM83Cxoc3sM) | 2:53 | 2022-03-31 | 2022-04-09 |
 | [Dusk](https://open.spotify.com/track/51silputvlp8O6npsXfy2l) | [Yami/Hikari](https://open.spotify.com/artist/3eogr78QBYi6n4Ak4IvULV) | [Dusk](https://open.spotify.com/album/0dQTHjNUYL2oA4OyU8FwC0) | 1:55 | 2021-12-23 | 2022-07-09 |
-| [Dusk Moon](https://open.spotify.com/track/4upyiEiuvlffFm1NlnzhiP) | [sakamoto junnosuke](https://open.spotify.com/artist/79CYOq7U0oNlU4H8kXUj5v) | [Dusk Moon](https://open.spotify.com/album/4zsH4GvEqvyi9tLHKJW2pR) | 3:51 | 2021-12-23 |  |
+| [Dusk Moon](https://open.spotify.com/track/4upyiEiuvlffFm1NlnzhiP) | [sakamoto junnosuke](https://open.spotify.com/artist/79CYOq7U0oNlU4H8kXUj5v) | [Dusk Moon](https://open.spotify.com/album/4zsH4GvEqvyi9tLHKJW2pR) | 3:51 | 2021-12-23 | 2026-12-01 |
 | [D’s Swing](https://open.spotify.com/track/6t19DdPFNoNbclHt3stXZ8) | [Shin\-Ski](https://open.spotify.com/artist/6Ei1ABb1YNXZviQKBE7RI7) | [D’s Swing](https://open.spotify.com/album/7E2Dz8BSnXj0gAq86v43xX) | 3:38 | 2022-02-15 | 2022-07-26 |
 | [E V O L](https://open.spotify.com/track/4kbSFoEckzthWx8rL4xqHM) | [gerardparman](https://open.spotify.com/artist/4B5nMelhpP2gTR4YwY4FSi) | [No Going To EVOL](https://open.spotify.com/album/1jIeRz6wRKlgTiEPFCyNgF) | 3:34 | 2022-01-06 | 2022-01-08 |
 | [earlier tea](https://open.spotify.com/track/3fhMezBACtE94vd1sy0J50) | [maeshima soshi](https://open.spotify.com/artist/4O49GHbECmNppFvzK0WZXf), [Jr.TEA](https://open.spotify.com/artist/6LzvdyO4rk5hMzyRhlrt4e) | [earlier tea](https://open.spotify.com/album/7wHvV6zvZQo1TlVcoGbAQx) | 2:52 | 2022-12-22 | 2023-04-21 |
@@ -717,6 +717,7 @@
 | [Summer Nights](https://open.spotify.com/track/3RjwaQ4EAO7NGk3azXH4aT) | [Akimitsu](https://open.spotify.com/artist/3Clf0gHl3UQ2r5rFlTrfku) | [Summer Nights](https://open.spotify.com/album/0nWPCL5l3mDoMdKCJwABaF) | 1:48 | 2022-03-24 | 2022-04-21 |
 | [sun](https://open.spotify.com/track/0Q7MYDTYYQPjjHT3HejBe9) | [Shimon Hoshino](https://open.spotify.com/artist/0glynIW7kVokBq524NHRQH) | [sun](https://open.spotify.com/album/2t22KCfl9jNCnJVu6e3LYg) | 2:00 | 2023-02-02 | 2023-04-15 |
 | [Sun Drop](https://open.spotify.com/track/6rITQQhavaBXV2AwZPqMwa) | [Yugo Ease](https://open.spotify.com/artist/3lm53S8BFfxuEVL7Nxn7FJ), [Ill Sugi](https://open.spotify.com/artist/2qGrUQLbdfzBFpSwz53Y0c) | [Dusk Till Dawn](https://open.spotify.com/album/6jAndBmWe4DdxiWLQAlURr) | 2:37 | 2022-03-24 | 2022-04-13 |
+| [Sun Goes Down](https://open.spotify.com/track/30bwhbSr3LKkKgvuz5ZYiq) | [uruwashi](https://open.spotify.com/artist/71tBDDxmRVFTrqs1D5e8gS) | [Sun Goes Down](https://open.spotify.com/album/6HkRcXWeGaXxPj157vKuAU) | 3:45 | 2026-11-15 |  |
 | [Sun Shower](https://open.spotify.com/track/51bpkKHVzbH70ATH18AZ5M) | [LONELY ONES](https://open.spotify.com/artist/1LKvEhiNWYuFkzrfBsX1i7) | [Sun Shower](https://open.spotify.com/album/5fT54xmeW7hkwF8qwUcfd9) | 2:40 | 2022-01-06 | 2022-07-25 |
 | [Sunday Burger](https://open.spotify.com/track/1wqj078Th6WnoIQrPjIZE0) | [DJ MOTORA](https://open.spotify.com/artist/5NkOVFLxuooWRa99WZuQu2) | [OLD WAYS WON'T OPEN NEW DOOR](https://open.spotify.com/album/3Sa35KpRmVffMhH4b73h0J) | 2:12 | 2022-01-13 | 2022-06-11 |
 | [Sunday Rain](https://open.spotify.com/track/6uGP5WmWAB3Yp8xkjHum76) | [ORANCHA](https://open.spotify.com/artist/2qF0nxmV3bJDUBGwnJ0xSp) | [Sunday Rain](https://open.spotify.com/album/3P6GzukowsZhxK0CrgnGXY) | 1:57 | 2025-05-02 | 2025-09-13 |

@@ -2,7 +2,7 @@
 
 ### [This Is Carl Carlton](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Hzpe0)
 
-> This is Carl Carlton\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 50 songs - 3 hr 8 min
 

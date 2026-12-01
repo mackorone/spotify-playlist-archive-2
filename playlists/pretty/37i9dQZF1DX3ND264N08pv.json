@@ -1,12 +1,12 @@
 {
   "description": "Hardcore, Frenchcore and uptempo to get you pumped",
-  "num_followers": 97934,
+  "num_followers": 97954,
   "original_name": "Hardcore Rage 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJsQMNtI2cOjKh51nOr8gELhwQbp",
+  "snapshot_id": "AAAAAHX8vCz36YclG83intN8L/3YeMlM",
   "tracks": [
     {
       "added_at": "2026-11-23 15:00:03",
@@ -123,22 +123,26 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "DOMINATION",
-        "url": "https://open.spotify.com/album/0T1h0qzzDKwViptWSvQalk"
+        "name": "WHAT THA HELLY (SOMEONE CALL THE AMBULANCE)",
+        "url": "https://open.spotify.com/album/5nKOeJM9R1jMkJHUAuyWgf"
       },
       "artists": [
         {
-          "name": "HOLY PRIEST",
-          "url": "https://open.spotify.com/artist/5UG2ipdnA4vk8Eevkf1s06"
+          "name": "Sickmode",
+          "url": "https://open.spotify.com/artist/5PbgCU02dfdBCAzpOaNmYW"
         },
         {
-          "name": "Rekkt",
-          "url": "https://open.spotify.com/artist/3IbjiicwEQaLiQGRG36EFj"
+          "name": "Krowdexx",
+          "url": "https://open.spotify.com/artist/7Ecbym3UD6q848BAse6Qeb"
+        },
+        {
+          "name": "Levenkhan",
+          "url": "https://open.spotify.com/artist/0ceEjm8IKMdK5BjMmnGMrd"
         }
       ],
-      "duration_ms": 168187,
-      "name": "DOMINATION",
-      "url": "https://open.spotify.com/track/78VeKgICcwKD49o0Hruf4X"
+      "duration_ms": 189352,
+      "name": "WHAT THA HELLY (SOMEONE CALL THE AMBULANCE)",
+      "url": "https://open.spotify.com/track/1QIBLPZqpqETKtuMLpHAN4"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -227,26 +231,22 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "WHAT THA HELLY (SOMEONE CALL THE AMBULANCE)",
-        "url": "https://open.spotify.com/album/5nKOeJM9R1jMkJHUAuyWgf"
+        "name": "DOMINATION",
+        "url": "https://open.spotify.com/album/0T1h0qzzDKwViptWSvQalk"
       },
       "artists": [
         {
-          "name": "Sickmode",
-          "url": "https://open.spotify.com/artist/5PbgCU02dfdBCAzpOaNmYW"
+          "name": "HOLY PRIEST",
+          "url": "https://open.spotify.com/artist/5UG2ipdnA4vk8Eevkf1s06"
         },
         {
-          "name": "Krowdexx",
-          "url": "https://open.spotify.com/artist/7Ecbym3UD6q848BAse6Qeb"
-        },
-        {
-          "name": "Levenkhan",
-          "url": "https://open.spotify.com/artist/0ceEjm8IKMdK5BjMmnGMrd"
+          "name": "Rekkt",
+          "url": "https://open.spotify.com/artist/3IbjiicwEQaLiQGRG36EFj"
         }
       ],
-      "duration_ms": 189352,
-      "name": "WHAT THA HELLY (SOMEONE CALL THE AMBULANCE)",
-      "url": "https://open.spotify.com/track/1QIBLPZqpqETKtuMLpHAN4"
+      "duration_ms": 168187,
+      "name": "DOMINATION",
+      "url": "https://open.spotify.com/track/78VeKgICcwKD49o0Hruf4X"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -423,26 +423,6 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "L.P.A.",
-        "url": "https://open.spotify.com/album/7apMNc1x0JwSdJyY6jTmeq"
-      },
-      "artists": [
-        {
-          "name": "Akimbo",
-          "url": "https://open.spotify.com/artist/3oBAqPTxVZexp9MrfwhD3e"
-        },
-        {
-          "name": "Missy",
-          "url": "https://open.spotify.com/artist/5SeJLGdhPUcgMJ6pOiPQT9"
-        }
-      ],
-      "duration_ms": 151058,
-      "name": "L.P.A.",
-      "url": "https://open.spotify.com/track/7MSOUwJDcG3IviJc9jqVNk"
-    },
-    {
-      "added_at": "2026-11-23 15:00:03",
-      "album": {
         "name": "Bass Go Boom",
         "url": "https://open.spotify.com/album/7h3i3y44K4yQDUgCxt9CKk"
       },
@@ -459,6 +439,26 @@
       "duration_ms": 160000,
       "name": "Bass Go Boom",
       "url": "https://open.spotify.com/track/7Iy0uVPtplh8WsntcIXP0J"
+    },
+    {
+      "added_at": "2026-11-23 15:00:03",
+      "album": {
+        "name": "L.P.A.",
+        "url": "https://open.spotify.com/album/7apMNc1x0JwSdJyY6jTmeq"
+      },
+      "artists": [
+        {
+          "name": "Akimbo",
+          "url": "https://open.spotify.com/artist/3oBAqPTxVZexp9MrfwhD3e"
+        },
+        {
+          "name": "Missy",
+          "url": "https://open.spotify.com/artist/5SeJLGdhPUcgMJ6pOiPQT9"
+        }
+      ],
+      "duration_ms": 151058,
+      "name": "L.P.A.",
+      "url": "https://open.spotify.com/track/7MSOUwJDcG3IviJc9jqVNk"
     },
     {
       "added_at": "2026-11-23 15:00:03",

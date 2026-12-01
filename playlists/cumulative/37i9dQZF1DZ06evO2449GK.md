@@ -2,7 +2,7 @@
 
 ### [This Is Alcolirykoz](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2449GK)
 
-> This is Alcolirykoz\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 101 songs - 6 hr 15 min
 

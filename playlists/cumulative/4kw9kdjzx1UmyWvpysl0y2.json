@@ -12489,6 +12489,24 @@
     },
     {
       "album": {
+        "name": "Innovator",
+        "url": "https://open.spotify.com/album/4d7M0GNu5tmtCc3MXSLvHa"
+      },
+      "artists": [
+        {
+          "name": "Dr. Apollo",
+          "url": "https://open.spotify.com/artist/4xHEkCHn10iWmknnkVUj62"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203448,
+      "name": "Innovator",
+      "url": "https://open.spotify.com/track/3nDY6Xo0iVA1mr5wgFTRsa"
+    },
+    {
+      "album": {
         "name": "Insanity",
         "url": "https://open.spotify.com/album/3K4Tpg7rhiJoLjjiHCjkii"
       },

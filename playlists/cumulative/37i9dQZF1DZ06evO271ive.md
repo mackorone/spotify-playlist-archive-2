@@ -2,7 +2,7 @@
 
 ### [This Is Sexyy Red](https://open.spotify.com/playlist/37i9dQZF1DZ06evO271ive)
 
-> This is Sexyy Red\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 151 songs - 6 hr 57 min
 

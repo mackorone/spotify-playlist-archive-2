@@ -2,7 +2,7 @@
 
 ### [This Is Every Time I Die](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0a2Bsk)
 
-> This is Every Time I Die\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 43 songs - 2 hr 8 min
 

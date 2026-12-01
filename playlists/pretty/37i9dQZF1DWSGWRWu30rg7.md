@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSGWRWu30rg7.md) - [plain]
 
 > Temukan talenta baru musik Indonesia pilihan editor yang patut kamu simak\. Cover: Nicole Rossi
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,274 likes - 100 songs - 5 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,272 likes - 100 songs - 5 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSGWRWu30rg7.md) - [plain]
 | 28 | [Ye Ye Ye](https://open.spotify.com/track/4kuijZ9ZMRguf68lnOmIOV) | [Portura](https://open.spotify.com/artist/6imn87DXA6kYdRAVPs1rUG) | [Ye Ye Ye](https://open.spotify.com/album/0gxZn0JGe20KCI6f2QJimX) | 3:16 |
 | 29 | [Cinta Tak Bisa Memaksa](https://open.spotify.com/track/1A9Lh9CEhpX6WRsi6w6EYi) | [Keiko Regine](https://open.spotify.com/artist/5aRhDG5HHCIXdtvVfxlFoU) | [Cinta Tak Bisa Memaksa](https://open.spotify.com/album/1wS0a988EaEAUUaDUX31oA) | 4:20 |
 | 30 | [Luka Terakhir](https://open.spotify.com/track/5Tkph9fYagFVVxH67Ubep8) | [Sheera](https://open.spotify.com/artist/2gOwuKX4QblHw4XVi7B0pz) | [Luka Terakhir](https://open.spotify.com/album/1zcKUd2rC2lhuSmv2hXp0c) | 3:39 |
-| 31 | [Hawa](https://open.spotify.com/track/0Q7p2SEgilFWbZvqbQf9ra) | [Havva](https://open.spotify.com/artist/7eawPAKLgohJE8qtLGP014) | [Hawa](https://open.spotify.com/album/3SLWNWor3ibLWQHy5BkRiE) | 3:41 |
+| 31 | [Hawa](https://open.spotify.com/track/0Q7p2SEgilFWbZvqbQf9ra) | [Havva](https://open.spotify.com/artist/7eawPAKLgohJE8qtLGP014) | [Hawa](https://open.spotify.com/album/3SLWNWor3ibLWQHy5BkRiE) | 3:38 |
 | 32 | [Another Cycle](https://open.spotify.com/track/1OmcKSacKzDLDCGqhgupJX) | [Falaci](https://open.spotify.com/artist/0zXWDSbeg9bSIgJObMx7Yq) | [Another Cycle](https://open.spotify.com/album/6wssdKHPuMZL2MaQ11tbYi) | 4:04 |
 | 33 | [Because She Paints Too](https://open.spotify.com/track/47zpgV1TFI0ecwQqynLsIj) | [Zoe Levana](https://open.spotify.com/artist/1aLaLpiiViPxD3Ztbar9WH) | [Because She Paints Too](https://open.spotify.com/album/7CXQr6drBSmQStg3Z5hsyD) | 3:36 |
 | 34 | [SAYANG \(I Can't Lie\)](https://open.spotify.com/track/76vXDOIkOXTOWHTxrDYexm) | [Maseta](https://open.spotify.com/artist/7BcNm58gfM6re7QMPFqlo6) | [SAYANG \(I Can't Lie\)](https://open.spotify.com/album/0ZAtfdWuB0K2FxDlesYRAW) | 4:04 |

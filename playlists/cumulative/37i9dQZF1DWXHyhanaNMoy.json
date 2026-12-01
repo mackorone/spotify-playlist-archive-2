@@ -11189,6 +11189,28 @@
     },
     {
       "album": {
+        "name": "Dis Or Dat",
+        "url": "https://open.spotify.com/album/5GAfTJ1cUKMKArSHU5BKAd"
+      },
+      "artists": [
+        {
+          "name": "A1 Hunna",
+          "url": "https://open.spotify.com/artist/6I8Dp0MnGILIEfBjrl9YvM"
+        },
+        {
+          "name": "The Govna",
+          "url": "https://open.spotify.com/artist/4lc7v5OM2aWasvds36xOwT"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122416,
+      "name": "Dis Or Dat",
+      "url": "https://open.spotify.com/track/25mHilhn6ndGAyD6brf5GY"
+    },
+    {
+      "album": {
         "name": "Destin\u00e9e",
         "url": "https://open.spotify.com/album/33V05j22TgtWOJ5OvREj1p"
       },

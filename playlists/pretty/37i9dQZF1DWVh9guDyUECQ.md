@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVh9guDyUECQ.md) - [plain]
 
 > Lo mejor del Trap, Rap, R&B, Afrobeats y Reggaeton Cristiano\. Foto: Jay Kalyl
 
-[Spotify](https://open.spotify.com/user/spotify) - 281,130 likes - 80 songs - 4 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 281,144 likes - 80 songs - 4 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -83,7 +83,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVh9guDyUECQ.md) - [plain]
 | 73 | [Habitación 08](https://open.spotify.com/track/7Cayuz8Feau3LWUoLjKPXL) | [Saúl Nicolas](https://open.spotify.com/artist/6tV8ho2OwEUUQjglrU0Jrt) | [Habitación 08](https://open.spotify.com/album/3p3DYpq70YK6FvH2VzhZU1) | 3:09 |
 | 74 | [En Via](https://open.spotify.com/track/1SUfm7idThDOWP7rMyh5yl) | [Dexter Music](https://open.spotify.com/artist/5pzzsAs3nFK4EX9lZB0MdG), [Carlito Codigo](https://open.spotify.com/artist/5UteEvNs5R2nAmmv55R9bR), [Adrian Avila](https://open.spotify.com/artist/6OCnaa0zhhWtdoc5Siegei), [Junior Gil](https://open.spotify.com/artist/2LBDh8GU37v9bQKYj9GbwC) | [En Via](https://open.spotify.com/album/2XKbjeHgM38YAvFvKDrhRu) | 3:38 |
 | 75 | [200K](https://open.spotify.com/track/1QH2XSsNiF0SSAWymgjD05) | [Creyente.7](https://open.spotify.com/artist/5MaYKizuZvefKKYa85knBs) | [CruzArte](https://open.spotify.com/album/3h8hRmZF5FciKWibpATZK7) | 4:00 |
-| 76 | [QUISIERA \- REMIX](https://open.spotify.com/track/5R9MStWRFk5BpCGn2J6JnS) | [El Philippe](https://open.spotify.com/artist/3COYG9FFfTZQEB5B58Ufi1), [Derick Music](https://open.spotify.com/artist/05NjguLXAk84uNrA0YlX8q), [Grupo Good Family](https://open.spotify.com/artist/6qlZBjVyhdRaegiaVtWeKt) | [QUISIERA \(REMIX\)](https://open.spotify.com/album/71gexEwlY4Anz00cMETWVO) | 3:04 |
+| 76 | [QUISIERA \- REMIX](https://open.spotify.com/track/5R9MStWRFk5BpCGn2J6JnS) | [El Philippe](https://open.spotify.com/artist/3COYG9FFfTZQEB5B58Ufi1), [Grupo Good Family](https://open.spotify.com/artist/6qlZBjVyhdRaegiaVtWeKt), [Derick Music](https://open.spotify.com/artist/05NjguLXAk84uNrA0YlX8q) | [QUISIERA \(REMIX\)](https://open.spotify.com/album/71gexEwlY4Anz00cMETWVO) | 3:04 |
 | 77 | [Laberinto](https://open.spotify.com/track/6yjoq8sPLQpr0rMMhpmk7j) | [Ross](https://open.spotify.com/artist/6M9ARUEWkb5cMG2KIXMHxG) | [HANAMI](https://open.spotify.com/album/7FTnxlGYwYe9b74YQXs2lW) | 3:54 |
 | 78 | [DIME QUÉ](https://open.spotify.com/track/5L2FqFhNzVYHqnKh4X7cHv) | [Onell Diaz](https://open.spotify.com/artist/0CY3fhkYxiPZh9XCwBeao2), [DIMEMOII](https://open.spotify.com/artist/2P1eTCVMJJEteC2oafsg86), [Debby Velazquez](https://open.spotify.com/artist/129U94mt8KufOY13SIs9OG) | [DIME QUÉ](https://open.spotify.com/album/5A10vmQ6xrq65UX5bBOxlG) | 4:00 |
 | 79 | [Crop Tee](https://open.spotify.com/track/308bZ1L9oG2gW5ue9UiaQY) | [Tati](https://open.spotify.com/artist/6PeWKrXDceXYWr8RySGo1v) | [Crop Tee](https://open.spotify.com/album/5O7j5owdqHtNkPcBrtsA0N) | 2:39 |

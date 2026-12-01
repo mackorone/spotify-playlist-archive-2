@@ -2,7 +2,7 @@
 
 ### [This Is Lonely The Brave](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4ACddn)
 
-> This is Lonely The Brave\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 86 songs - 5 hr 20 min
 

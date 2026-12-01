@@ -2,7 +2,7 @@
 
 ### [This Is Lupita Infante](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3P16lb)
 
-> This is Lupita Infante\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 81 songs - 4 hr 20 min
 

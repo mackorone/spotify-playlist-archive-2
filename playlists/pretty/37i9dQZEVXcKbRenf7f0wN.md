@@ -39,4 +39,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXcKbRenf7f0wN.md) - [plain]
 | 29 | [Señor Abogado](https://open.spotify.com/track/5DReNfIj6xwjAAJxv2qvVB) | [Lucho Barrios](https://open.spotify.com/artist/0THtXVjA70xW4Qk9o2YEYh) | [Antología 1960 \- 1990 \(Remastered\)](https://open.spotify.com/album/2xAG4UwtVF0U4rG6xLawfx) | 3:02 |
 | 30 | [Ríe](https://open.spotify.com/track/7mW7m1VYiCIfpye6qBg0Ih) | [Leo Rey](https://open.spotify.com/artist/2nhjfjsQ7lMfDT4wy99310) | [Ritmo](https://open.spotify.com/album/4NpOVFzRwJ3Pjaef8HZMau) | 3:49 |
 
-Snapshot ID: `awOsMAAAAADuNK503bvQpF/rMwSgaRo7`
+Snapshot ID: `awzmsAAAAACjjeLJXdEOMGkjU8nReI+I`

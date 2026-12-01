@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 
 > Discover new christian and gospel music\. Cover:Neon Adejo
 
-[Spotify](https://open.spotify.com/user/spotify) - 68,807 likes - 97 songs - 9 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 68,843 likes - 97 songs - 9 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

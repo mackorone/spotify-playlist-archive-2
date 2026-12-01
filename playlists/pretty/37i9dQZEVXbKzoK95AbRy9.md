@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKzoK95AbRy9.md) - [plain]
 
 > Your weekly update of the most played tracks right now \- Brazil.
 
-[Spotify](https://open.spotify.com/user/spotify) - 249,601 likes - 50 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 249,622 likes - 50 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKzoK95AbRy9.md) - [plain]
 | 40 | [Mulher Nunca Foi Pra Menino \- Ao Vivo](https://open.spotify.com/track/60fJy1RTf7LaxcKbiX2oeq) | [Danilo e Davi](https://open.spotify.com/artist/5DaqVKaxeqDbJuxaIP9m4u) | [Aliança \(Ao Vivo\)](https://open.spotify.com/album/79cirjR79NfQdnMSWWepxF) | 3:01 |
 | 41 | [Cuidar de Mim \- Ao Vivo](https://open.spotify.com/track/56frtLalKaEVLqIIfqrurh) | [Felipe e Rodrigo](https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F) | [No Sentimento em Brasília Vol\. 1 \(Ao Vivo\)](https://open.spotify.com/album/2MFNkulSNsrtxRWwBBvFdj) | 2:54 |
 | 42 | [Resenha dos Amigos 2.0 \( Especial \)](https://open.spotify.com/track/7wW8HwFnKatnDBIFmbOLc5) | [DG e Batidão Stronda](https://open.spotify.com/artist/7gIeuq2qBfYhO1budb6TSQ), [Iguzin](https://open.spotify.com/artist/7ub8q6QONytBzB5nEuq2te), [DLIMA7](https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr), [Bernardo Gomes](https://open.spotify.com/artist/1kq4buzqp7pWWozhbc1vOg), [Ana Liz](https://open.spotify.com/artist/3IGD9W9i4JwkWkGSRH6tND), [Sofia Reis](https://open.spotify.com/artist/1LkRepfjV4zoEgl8IopZtX), [Davi Motta](https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5), [Camila Miranda](https://open.spotify.com/artist/1n4E2Ua058VwEmX9oC4B7Y) | [Resenha dos Amigos 2.0 \( Especial \)](https://open.spotify.com/album/2C9dlY2KoeQhFNoaKCQoAi) | 4:15 |
-| 43 | [Apaga Apaga Apaga \- Ao Vivo](https://open.spotify.com/track/6KVrOL5u44mIBeVJc1Aspd) | [Danilo e Davi](https://open.spotify.com/artist/5DaqVKaxeqDbJuxaIP9m4u) | [Aliança \- Vol.1 \(Ao Vivo\)](https://open.spotify.com/album/5GAdbWrj64YwrmUh1HJtfE) | 3:03 |
+| 43 | [Apaga Apaga Apaga \- Ao Vivo](https://open.spotify.com/track/17tg01y3RhlfRKMnd333yL) | [Danilo e Davi](https://open.spotify.com/artist/5DaqVKaxeqDbJuxaIP9m4u) | [Toma Essa Verdade \(Ao Vivo\)](https://open.spotify.com/album/6vour1AXVo2RNRspJQjQoV) | 2:58 |
 | 44 | [Exigente](https://open.spotify.com/track/3y1DTmkETpAhDePWF7Uiis) | [Deu Bão](https://open.spotify.com/artist/0Mw7JpTAlJPiMHeUAYu8w8), [Luan Pereira](https://open.spotify.com/artist/5kVgcCdPbeUwxBqWxi2Ktl), [Bison e Comassetto](https://open.spotify.com/artist/0VgVhZxYnmTGqqj7WkAATA) | [Exigente](https://open.spotify.com/album/1uzvtWnZJsDV9gcUhQdRwx) | 2:38 |
 | 45 | [Tubarões \- Ao Vivo](https://open.spotify.com/track/3JojUdNlifAfB5J9dLvJ9H) | [Diego & Victor Hugo](https://open.spotify.com/artist/3k68C6mNMJL6OaAdWeW2ZF) | [Ao Vivo Em Uberlândia](https://open.spotify.com/album/6QRuaVhphYKYRiydSRzQhX) | 2:42 |
 | 46 | [Nem Balancei](https://open.spotify.com/track/05DdX8vwi9kiPbWr3fkeZp) | [João Gustavo e Murilo](https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl), [Panda](https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz) | [Ao Vivo em Goiânia \- Ep.2](https://open.spotify.com/album/5cW3Mva0Gob5jJEbG157FF) | 2:47 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKzoK95AbRy9.md) - [plain]
 | 49 | [Saudade Estranha \- Du Nada \- Ao Vivo](https://open.spotify.com/track/2YwupCiayMlumvtFwToiVG) | [Murilo Huff](https://open.spotify.com/artist/3hq7WoPJsrRP0KMSLhUgRz) | [Du Nada \(Ao Vivo\)](https://open.spotify.com/album/3DZcguKrqF2GKsDBBfYvhi) | 2:54 |
 | 50 | [Me Fala Qual Necessidade \- Ao Vivo](https://open.spotify.com/track/10a26720hpdHY8JVsHrrdQ) | [Henry Freitas](https://open.spotify.com/artist/6wduHvHCH5QZtWs6ULilDM) | [Paralelos \(Ao Vivo\)](https://open.spotify.com/album/2rRbdZp33TwMs4kyZ6nFkd) | 2:28 |
 
-Snapshot ID: `Mp/EAAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqGGAAAAAAAAAAAAAAAAAAAAAAAAAGVu`

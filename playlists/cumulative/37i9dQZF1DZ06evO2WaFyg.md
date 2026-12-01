@@ -2,7 +2,7 @@
 
 ### [This Is Young Thug](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2WaFyg)
 
-> This is Young Thug\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 144 songs - 8 hr 18 min
 

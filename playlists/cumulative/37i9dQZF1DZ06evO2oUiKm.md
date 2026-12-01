@@ -2,7 +2,7 @@
 
 ### [This Is Cynthia Erivo](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2oUiKm)
 
-> This is Cynthia Erivo\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 108 songs - 6 hr 48 min
 

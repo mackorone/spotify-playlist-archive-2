@@ -2,7 +2,7 @@
 
 ### [This Is Avenged Sevenfold](https://open.spotify.com/playlist/37i9dQZF1DZ06evO09Ahq0)
 
-> This is Avenged Sevenfold\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 80 songs - 7 hr 9 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Big Thief](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3rtJ8m)
 
-> This is Big Thief\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 45 songs - 2 hr 47 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Zach Bryan](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2llutr)
 
-> This is Zach Bryan\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 118 songs - 6 hr 48 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is TOOL](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1sZyol)
 
-> This is TOOL\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 38 songs - 4 hr 37 min
 

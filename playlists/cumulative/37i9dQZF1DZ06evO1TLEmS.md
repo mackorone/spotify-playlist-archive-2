@@ -2,7 +2,7 @@
 
 ### [This Is Madison Cunningham](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1TLEmS)
 
-> This is Madison Cunningham\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 127 songs - 8 hr 10 min
 

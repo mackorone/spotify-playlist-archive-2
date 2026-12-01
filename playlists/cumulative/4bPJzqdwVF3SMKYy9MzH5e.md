@@ -4,7 +4,7 @@
 
 > 
 
-2,476 songs - 5 day 13 hr 9 min
+2,479 songs - 5 day 13 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -283,6 +283,7 @@
 | [Big Brother](https://open.spotify.com/track/7ePwxuaV9RXdoZyq9qti9X) | [Subhumans](https://open.spotify.com/artist/1lJNwrcZP9AEjFL7s8YdbK) | [The Day the Country Died](https://open.spotify.com/album/0Ac1BnAP68QE6d7vQATap1) | 1:55 | 2021-08-05 |  |
 | [Big House](https://open.spotify.com/track/0xotalhUIMjIBPLI3NC3l8) | [Death Grips](https://open.spotify.com/artist/5RADpgYLOuS2ZxDq7ggYYH) | [Government Plates](https://open.spotify.com/album/3T01oOjbrox1jz0pR112oV) | 2:18 | 2024-03-08 |  |
 | [Big Time Sensuality](https://open.spotify.com/track/0X0LTI0MQG9S3FLSUvjrj5) | [Björk](https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA) | [Debut](https://open.spotify.com/album/3icT9XGrBfhlV8BKK4WEGX) | 3:56 | 2025-07-14 |  |
+| [BIG WISH](https://open.spotify.com/track/5SxXq68lRL2RHMkJ9LN92v) | [Ledbyher](https://open.spotify.com/artist/4UDkTxtdr3HpZrDRu9727s) | [The Elephant](https://open.spotify.com/album/1fML3Ns0a3fXw8A4Y7CPiK) | 2:40 | 2026-12-01 |  |
 | [Bind That Bitch](https://open.spotify.com/track/3ebpXLD39hCZUHM5g9XczH) | [LSDXOXO](https://open.spotify.com/artist/2M2blWl1LBN2UoxlJdaug2), [Cakes da Killa](https://open.spotify.com/artist/6MoQZOH2KnQrJhVtO9VoXC) | [Whorecore](https://open.spotify.com/album/1OEDnlG9MPWboK6lk7lovy) | 2:49 | 2026-09-16 |  |
 | [Bing Bong](https://open.spotify.com/track/6s9PpYbExKlHuJ8JMyep21) | [Yailin la Mas Viral](https://open.spotify.com/artist/4ncaw2cfA3Wlly1tBD2eWt), [Puyalo Pantera](https://open.spotify.com/artist/5O5qjKWtduHgXxeEYbbSxz) | [Bing Bong](https://open.spotify.com/album/7m6elVzm04Fd2FdKTVAolu) | 2:03 | 2024-12-25 |  |
 | [Bipolar Disorder](https://open.spotify.com/track/1IiX9OzSR8Px5FVTnOocnx) | [Ame Gedeon](https://open.spotify.com/artist/6i0jPA1cNtyLlSIJBvalDB) | [A.T.E.S.A.](https://open.spotify.com/album/2dMzUjogFd346gwr3KznlX) | 3:36 | 2022-11-04 |  |
@@ -745,6 +746,7 @@
 | [Fashion Killa](https://open.spotify.com/track/0O3TAouZE4vL9dM5SyxgvH) | [A$AP Rocky](https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca) | [LONG.LIVE.A$AP \(Deluxe Version\)](https://open.spotify.com/album/6rzMufuu8sLkIizM4q9c7J) | 3:56 | 2025-05-03 |  |
 | [Fast Life](https://open.spotify.com/track/5u1vw4nmCG8iuerg6ppBf0) | [GEE LEE](https://open.spotify.com/artist/77uLXqHKG5n6UYMUr0b0e5), [India Shan](https://open.spotify.com/artist/5U7ed4eqjReC376kSJKfs8) | [Fast Life](https://open.spotify.com/album/0yJzvNLSI3clU0lZGoqrVn) | 2:21 | 2024-11-05 |  |
 | [Father of All...](https://open.spotify.com/track/17C1AVZVh5jhJU4eAcovpl) | [Green Day](https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY) | [Father of All...](https://open.spotify.com/album/7ij8wQxCAexZiXZbMOHcxE) | 2:31 | 2021-08-05 |  |
+| [Faygo Dreams](https://open.spotify.com/track/2BoeDIEzoS9diuyaqqVaDh) | [6 Dogs](https://open.spotify.com/artist/3Ps6le7tj5BdNtdnfNgTU4) | [6 Dogs](https://open.spotify.com/album/7MoQNK5aaepVd9ERN1bytY) | 2:51 | 2026-11-30 |  |
 | [Fear of Dying](https://open.spotify.com/track/1iJDsSrrVM1GrToPOMnq0e) | [Poppy](https://open.spotify.com/artist/5mlbvTfWUOfDrUIK6dkNzv) | [Fear of Dying](https://open.spotify.com/album/37p6hHok2BlHQ3VjiRGrTt) | 2:43 | 2022-06-06 |  |
 | [Feel Good Inc.](https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT) | [Gorillaz](https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ), [De La Soul](https://open.spotify.com/artist/1Z8ODXyhEBi3WynYw0Rya6) | [Demon Days](https://open.spotify.com/album/0bUTHlWbkSQysoM3VsWldT) | 3:42 | 2021-08-05 |  |
 | [Feel It Still](https://open.spotify.com/track/6QgjcU0zLnzq5OrUoSZ3OK) | [Portugal\. The Man](https://open.spotify.com/artist/4kI8Ie27vjvonwaB2ePh8T) | [Woodstock](https://open.spotify.com/album/4VzzEviJGYUtAeSsJlI9QB) | 2:43 | 2021-08-05 |  |
@@ -2271,6 +2273,7 @@
 | [Two Glasses of Whisky](https://open.spotify.com/track/1xbqhGI3Xgntoy56FA91D4) | [Maeksll](https://open.spotify.com/artist/6ElI8iHCEayoMkB2AAdb8Z) | [When Sun Glows Through Rain](https://open.spotify.com/album/33RldTGyztYkSX1ps8rptJ) | 4:03 | 2026-08-23 |  |
 | [Two Time](https://open.spotify.com/track/7JTGwb6ug0z15F5roNLE0s) | [Jack Stauber's Micropop](https://open.spotify.com/artist/1yNIb413Bmfs2ZBVuPp9kC) | [Inchman / Two Time](https://open.spotify.com/album/4MRCHFNTaIipvwa7KGpaWF) | 2:19 | 2021-08-05 |  |
 | [Two\-Headed Boy](https://open.spotify.com/track/27AG99NmWMFLRoyZMMPNW2) | [Neutral Milk Hotel](https://open.spotify.com/artist/2ooIqOf4X2uz4mMptXCtie) | [In the Aeroplane Over the Sea](https://open.spotify.com/album/0vVekV45lOaVKs6RZQQNob) | 4:26 | 2021-08-05 |  |
+| [TYPE SHI](https://open.spotify.com/track/3pqAHyTDoKF5Q4voRgk75S) | [Luci Gang](https://open.spotify.com/artist/6bdK4VbII2XlfccYCeK47S), [HYOI](https://open.spotify.com/artist/4sbejcT4ZvYQmTVfMGbGYG) | [Rolling Stone](https://open.spotify.com/album/15JnezogBxXXyURiWqNFMA) | 2:35 | 2026-11-30 |  |
 | [Tá OK \(Remix\)](https://open.spotify.com/track/35FW5OEe4p38LdjK1KqT2X) | [DENNIS](https://open.spotify.com/artist/6xlRSRMLgZbsSNd0BMobwy), [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla), [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau), [MC Kevin o Chris](https://open.spotify.com/artist/2UMj7NCbuqy1yUZmiSYGjJ) | [Tá OK \(Remix\)](https://open.spotify.com/album/3n14ur3lb0lQ81joReKXVf) | 2:51 | 2025-01-29 |  |
 | [U Can't Touch This](https://open.spotify.com/track/1B75hgRqe7A4fwee3g3Wmu) | [MC Hammer](https://open.spotify.com/artist/2rblp9fJo16ZPTcKDtlmKW) | [Please Hammer Don't Hurt 'Em](https://open.spotify.com/album/4r1WecJyt5FOhglysp9zhN) | 4:17 | 2021-08-05 |  |
 | [u U U U u U did i mfken stutter?](https://open.spotify.com/track/368hMk29q0OhJuRjWL44Fm) | [swimcoach](https://open.spotify.com/artist/55kM6YHZNtzPFa6veTc2Zf) | [u U U U u U did i mfken stutter?](https://open.spotify.com/album/6qNoaIgbAqeI6ynSsJ3kej) | 1:53 | 2021-08-05 |  |

@@ -1,6 +1,6 @@
 {
   "description": "The best new music from the wide world of punk. Cover: Lambrini Girls",
-  "num_followers": 337029,
+  "num_followers": 337025,
   "original_name": "All New Punk",
   "owner": {
     "name": "Spotify",
@@ -186,6 +186,10 @@
         {
           "name": "Lonely Spring",
           "url": "https://open.spotify.com/artist/3noGPmqOwQzkj3lMzblV3f"
+        },
+        {
+          "name": "Palebloom",
+          "url": "https://open.spotify.com/artist/5lix23W9XlUVAI0sLEaYbM"
         }
       ],
       "duration_ms": 151586,

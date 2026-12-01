@@ -2,7 +2,7 @@
 
 ### [This Is Lola Young](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3BYnvm)
 
-> This is Lola Young\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 47 songs - 2 hr 43 min
 

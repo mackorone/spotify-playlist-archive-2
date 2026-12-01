@@ -3407,7 +3407,7 @@
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 134417,
+      "duration_ms": 134361,
       "name": "Hate That I Miss You",
       "url": "https://open.spotify.com/track/30swT4dPYS7vcsnwDmR9xH"
     },
@@ -5840,10 +5840,28 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 228346,
       "name": "My Moon My Man",
       "url": "https://open.spotify.com/track/1NMFwd3TGPWYrVmYaBasz6"
+    },
+    {
+      "album": {
+        "name": "My Moon My Man",
+        "url": "https://open.spotify.com/album/7ivm0F8QnIQM3YJY448JVe"
+      },
+      "artists": [
+        {
+          "name": "FINNEAS",
+          "url": "https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202217,
+      "name": "My Moon My Man",
+      "url": "https://open.spotify.com/track/2oYz2nOJtIjEO9BTExLBQW"
     },
     {
       "album": {
@@ -6250,7 +6268,7 @@
       ],
       "date_added": "2026-06-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 284866,
       "name": "On The Floor",
       "url": "https://open.spotify.com/track/3C0nOe05EIt1390bVABLyN"

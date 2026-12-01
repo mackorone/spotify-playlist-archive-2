@@ -1492,7 +1492,7 @@
       ],
       "date_added": "2026-06-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 249000,
       "name": "Aravindh",
       "url": "https://open.spotify.com/track/1G2h7mB8UJi8qG0TbVEjGP"
@@ -2929,6 +2929,28 @@
     },
     {
       "album": {
+        "name": "Dimikki",
+        "url": "https://open.spotify.com/album/0bNxUBAunfhIgoZldCDpDb"
+      },
+      "artists": [
+        {
+          "name": "Ashwin Vinayagamoorthy",
+          "url": "https://open.spotify.com/artist/7rT3iNEH8cFBmfMu7V4A7h"
+        },
+        {
+          "name": "Chinmayi",
+          "url": "https://open.spotify.com/artist/5UJ2sHO2ELrgW6aXeRLTQQ"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216000,
+      "name": "Dimikki",
+      "url": "https://open.spotify.com/track/3G5ffXjvnTQV3VrI0jGXyu"
+    },
+    {
+      "album": {
         "name": "Dolu Dolu",
         "url": "https://open.spotify.com/album/3vTEBAk2S0U5XNfoKyD4CP"
       },
@@ -3902,7 +3924,7 @@
       ],
       "date_added": "2026-04-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 610797,
       "name": "Frangipani - Acoustic",
       "url": "https://open.spotify.com/track/38xB1JeSCiElBawdcatCrg"
@@ -5630,7 +5652,7 @@
       ],
       "date_added": "2026-05-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 190105,
       "name": "Kaadhal Yaathiriye - From \"Think Indie\"",
       "url": "https://open.spotify.com/track/1GTWzhdIIIugDh4AClJ2ZF"
@@ -8488,7 +8510,7 @@
       ],
       "date_added": "2026-03-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 146000,
       "name": "Maname",
       "url": "https://open.spotify.com/track/1dhe3PICallkMWr9098yzp"
@@ -11466,7 +11488,7 @@
       ],
       "date_added": "2026-04-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 276645,
       "name": "Oh My Baby",
       "url": "https://open.spotify.com/track/6ZEz7w3tmInPP7WlK9C1wB"
@@ -11774,7 +11796,7 @@
       ],
       "date_added": "2026-06-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 237333,
       "name": "Oorvasi",
       "url": "https://open.spotify.com/track/0Rj7HxwijxQEydIca9Jdja"
@@ -12906,7 +12928,7 @@
       ],
       "date_added": "2026-05-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 213000,
       "name": "POCHA - From \"Cheers Music\"",
       "url": "https://open.spotify.com/track/6T4r1F01eg0jmcal7ulg4j"
@@ -17388,7 +17410,7 @@
       ],
       "date_added": "2026-06-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 252090,
       "name": "VALAYAL GOLUSU",
       "url": "https://open.spotify.com/track/6zbhIEf4Vi0j6enoeM47KZ"

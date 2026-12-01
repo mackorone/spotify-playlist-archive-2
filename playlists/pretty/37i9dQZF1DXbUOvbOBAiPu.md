@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 
 > New music from Issah, Bleu Soleil, RnBoi, Charlotte de Witte, Caballero  and more...
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,135 likes - 126 songs - 6 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,128 likes - 126 songs - 6 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -67,7 +67,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 | 57 | [Brûle \#01](https://open.spotify.com/track/6hGnvXyM84ngbnJUCQFvDJ) | [SKY](https://open.spotify.com/artist/5yviYTy79A8vuWF8iR6nPS) | [Brûle \#01](https://open.spotify.com/album/79Zx2MoguFBCTCe1IrWRkp) | 2:02 |
 | 58 | [NTM](https://open.spotify.com/track/5oxLK8tBYwvuQ97L4C04m9) | [Fallon](https://open.spotify.com/artist/4KnnkSpgIiaRMmXO8qq18I) | [NTM](https://open.spotify.com/album/79NXXuDa8wcWC6qN7GmDLB) | 2:39 |
 | 59 | [Bitch To Blame](https://open.spotify.com/track/5bOibSaOuFJJyNyEMjYzph) | [Lenny Lenny](https://open.spotify.com/artist/1Twh4cpjW9ER8cGcu1jilP) | [Bitch To Blame](https://open.spotify.com/album/0sznwRbddQBsVBGuMEtwi1) | 3:32 |
-| 60 | [Hell Yea](https://open.spotify.com/track/4WrAzuj4m5NvlqqRxPIDlm) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Parris Mitchell](https://open.spotify.com/artist/58cT4ua09AH5Le3Ch6Vy5p), [Waxmaster](https://open.spotify.com/artist/5Z53U9BFMK9ndmnMW4HHR7) | [Hell Yea](https://open.spotify.com/album/28eMh2dWGLcX1YikLZNQ9x) | 2:49 |
+| 60 | [Hell Yea \(feat\. Waxmaster\)](https://open.spotify.com/track/4WrAzuj4m5NvlqqRxPIDlm) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Parris Mitchell](https://open.spotify.com/artist/58cT4ua09AH5Le3Ch6Vy5p), [Waxmaster](https://open.spotify.com/artist/5Z53U9BFMK9ndmnMW4HHR7) | [Hell Yea \(feat\. Waxmaster\)](https://open.spotify.com/album/28eMh2dWGLcX1YikLZNQ9x) | 2:49 |
 | 61 | [Paris](https://open.spotify.com/track/1vjeF5Rq8fpzsIt9kzPYq0) | [Brysa](https://open.spotify.com/artist/20bXifvyaank813LMJGw5G) | [Paris](https://open.spotify.com/album/22VrS4zJvTY05YbF65EuvQ) | 2:13 |
 | 62 | [BORDERLINE CLUB](https://open.spotify.com/track/59cZEUlfDCz4Dn5yARrnFM) | [KALIKA](https://open.spotify.com/artist/0UgxFqJmwkpojz4mHBsRpD) | [BORDERLINE CLUB](https://open.spotify.com/album/1Acwebrao6NJJYSz5we61T) | 2:24 |
 | 63 | [Castles in the Sky](https://open.spotify.com/track/2IJ5ltneMsCYH2XYttY5mH) | [Sönnefelt](https://open.spotify.com/artist/38FDUny44xLWCsKHGWI9bo) | [Castles in the Sky](https://open.spotify.com/album/75D1kyCKEt1oKDZTM315qN) | 2:24 |

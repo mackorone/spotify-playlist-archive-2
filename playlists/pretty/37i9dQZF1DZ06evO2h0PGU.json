@@ -1,12 +1,12 @@
 {
-  "description": "This is Yeah Yeah Yeahs. The essential tracks, all in one playlist.",
-  "num_followers": 55932,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 55936,
   "original_name": "This Is Yeah Yeah Yeahs",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAACljb1XjITHwNzz2qYqfYPh",
+  "snapshot_id": "awtrAAAAAAAIjb/yY63pJVxzUQAJX+O6",
   "tracks": [
     {
       "added_at": null,
@@ -476,9 +476,9 @@
           "url": "https://open.spotify.com/artist/3TNt4aUIxgfy9aoaft5Jj2"
         }
       ],
-      "duration_ms": 249746,
-      "name": "Warrior - Live at the Royal Albert Hall",
-      "url": "https://open.spotify.com/track/4LKigBVrLTASCwEubGfw9Z"
+      "duration_ms": 124466,
+      "name": "Isis - Live at the Royal Albert Hall",
+      "url": "https://open.spotify.com/track/3L976b7PUGSs8ptYUmEaF3"
     },
     {
       "added_at": null,
@@ -515,8 +515,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mosquito (Deluxe)",
-        "url": "https://open.spotify.com/album/1LQZp37z82iTVxillq6K59"
+        "name": "Show Your Bones",
+        "url": "https://open.spotify.com/album/4vILeh9sgKiDXnyL2pHCiz"
       },
       "artists": [
         {
@@ -524,9 +524,9 @@
           "url": "https://open.spotify.com/artist/3TNt4aUIxgfy9aoaft5Jj2"
         }
       ],
-      "duration_ms": 246146,
-      "name": "Slave",
-      "url": "https://open.spotify.com/track/3KDNP1qeCGZRlExpJUPlzi"
+      "duration_ms": 171426,
+      "name": "Way Out",
+      "url": "https://open.spotify.com/track/6tmlwJjSw8QLZnBjwZ4Mej"
     },
     {
       "added_at": null,
@@ -540,15 +540,15 @@
           "url": "https://open.spotify.com/artist/3TNt4aUIxgfy9aoaft5Jj2"
         }
       ],
-      "duration_ms": 124466,
-      "name": "Isis - Live at the Royal Albert Hall",
-      "url": "https://open.spotify.com/track/3L976b7PUGSs8ptYUmEaF3"
+      "duration_ms": 249746,
+      "name": "Warrior - Live at the Royal Albert Hall",
+      "url": "https://open.spotify.com/track/4LKigBVrLTASCwEubGfw9Z"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Show Your Bones",
-        "url": "https://open.spotify.com/album/4vILeh9sgKiDXnyL2pHCiz"
+        "name": "Mosquito (Deluxe)",
+        "url": "https://open.spotify.com/album/1LQZp37z82iTVxillq6K59"
       },
       "artists": [
         {
@@ -556,9 +556,9 @@
           "url": "https://open.spotify.com/artist/3TNt4aUIxgfy9aoaft5Jj2"
         }
       ],
-      "duration_ms": 171426,
-      "name": "Way Out",
-      "url": "https://open.spotify.com/track/6tmlwJjSw8QLZnBjwZ4Mej"
+      "duration_ms": 246146,
+      "name": "Slave",
+      "url": "https://open.spotify.com/track/3KDNP1qeCGZRlExpJUPlzi"
     },
     {
       "added_at": null,

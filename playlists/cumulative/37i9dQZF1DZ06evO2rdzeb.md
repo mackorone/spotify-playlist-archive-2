@@ -2,7 +2,7 @@
 
 ### [This Is Adrianne Lenker](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2rdzeb)
 
-> This is Adrianne Lenker\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 95 songs - 5 hr 44 min
 

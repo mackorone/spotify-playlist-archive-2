@@ -2,7 +2,7 @@
 
 ### [This Is Alkaline Trio](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Df5sI)
 
-> This is Alkaline Trio\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 141 songs - 7 hr 37 min
 

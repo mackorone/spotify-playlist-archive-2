@@ -2,7 +2,7 @@
 
 ### [This Is NAV](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4p7boI)
 
-> This is NAV\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 97 songs - 4 hr 49 min
 

@@ -2,7 +2,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2KNTcD.md) - [plain]
 
 ### [This Is Jae Stephens](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2KNTcD)
 
-> This is Jae Stephens\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 [Spotify](https://open.spotify.com/user/spotify) - 779 likes - 34 songs - 1 hr 46 min
 
@@ -43,4 +43,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2KNTcD.md) - [plain]
 | 33 | [2019](https://open.spotify.com/track/16b6aJMurd3OxBo92UDtyw) | [Jae Stephens](https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT) | [f\*\*k it i'll do it myself](https://open.spotify.com/album/0NSSR4Q7Pe1gDaP8TYOEwG) | 3:24 |
 | 34 | [what are you doing tonight?](https://open.spotify.com/track/0QmSIJ8eUs7vry56VHiiTc) | [Jae Stephens](https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT) | [f\*\*k it i'll do it myself](https://open.spotify.com/album/0NSSR4Q7Pe1gDaP8TYOEwG) | 2:56 |
 
-Snapshot ID: `awoZgAAAAABwZC6i3mb3o+NYeX7LZstE`
+Snapshot ID: `awtrAAAAAACDXEdhke8IwP+8Kul7aCZ2`

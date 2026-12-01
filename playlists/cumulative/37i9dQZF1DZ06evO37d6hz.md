@@ -2,7 +2,7 @@
 
 ### [This Is Laurie Spiegel](https://open.spotify.com/playlist/37i9dQZF1DZ06evO37d6hz)
 
-> This is Laurie Spiegel\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 30 songs - 2 hr 36 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Fleetwood Mac](https://open.spotify.com/playlist/37i9dQZF1DZ06evO00KN2M)
 
-> This is Fleetwood Mac\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 57 songs - 3 hr 39 min
 

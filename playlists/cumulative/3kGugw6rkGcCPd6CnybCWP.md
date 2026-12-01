@@ -4,7 +4,7 @@
 
 > Celebrating individuality within independent music
 
-567 songs - 1 day 8 hr 53 min
+569 songs - 1 day 9 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -438,6 +438,7 @@
 | [Smells like teen spirit \- Rock Version](https://open.spotify.com/track/1ldzLB7XNziPQDUx9BE3H8) | [Courtney Nord](https://open.spotify.com/artist/6oVgQ31kF4K4MmvTW37OtX) | [Smells like teen spirit](https://open.spotify.com/album/6MXU2P8IunEnPkgr4k0dA4) | 5:39 | 2026-07-02 | 2026-08-18 |
 | [Smother](https://open.spotify.com/track/4M2MoGCdAiOUlwh8rZHvDR) | [Elemantra](https://open.spotify.com/artist/30cstQS8jxG42BPQ3beYin) | [Smother](https://open.spotify.com/album/18E6W0b5XeJ22DDRJr4Yxm) | 3:57 | 2026-02-08 | 2026-03-29 |
 | [Soapbox](https://open.spotify.com/track/5dF2so4iVS7MjyUaqoeSkD) | [Spensir](https://open.spotify.com/artist/67aFZmd5O1su4iCxh5z3UN) | [Soapbox](https://open.spotify.com/album/6AxHeLtZC6Vsc4sF0lfFBt) | 4:05 | 2026-02-25 | 2026-04-16 |
+| [Soar](https://open.spotify.com/track/52y5hX6zH80tPjW2OPTNID) | [Indi Faulkner](https://open.spotify.com/artist/7AETAXt2VZjJIf8axgm6GZ) | [Soar](https://open.spotify.com/album/6PBHBDjEWFFWVb9pnvjvFU) | 3:31 | 2026-11-30 |  |
 | [Softly](https://open.spotify.com/track/3AJZARxMi3iPi6vPQxPTKN) | [St\. Kio](https://open.spotify.com/artist/44tH5nFTBxBPR1Dxuu17a0) | [INFINITY MIRROR](https://open.spotify.com/album/0STCjSbjF9Zv2scLY7LS2B) | 3:41 | 2025-10-26 | 2025-12-12 |
 | [Someday](https://open.spotify.com/track/5W9OaBOexdwAaRcgRwnPIG) | [JaShaku](https://open.spotify.com/artist/0ZsfYSlTGxS0e97MtJZbge) | [Someday](https://open.spotify.com/album/4fGDXODSv9DtjUjnL4rsey) | 2:55 | 2026-02-22 | 2026-04-16 |
 | [Son](https://open.spotify.com/track/1sZL6rANV38pXvRQsKsCKZ) | [Pien](https://open.spotify.com/artist/0M3W0VPiLEjryaAfMEoP8z) | [Son](https://open.spotify.com/album/1zR2k48nl1O1EAsJnBZaif) | 2:53 | 2026-04-28 | 2026-07-02 |
@@ -501,6 +502,7 @@
 | [THE TURN](https://open.spotify.com/track/7l49pim813SFWXYjO8Pq5B) | [ANIQO](https://open.spotify.com/artist/3q7baflM8Rtj29ckEnKAgB) | [THE TURN](https://open.spotify.com/album/20aKwJywAs1bKyXX2Rh8GH) | 4:42 | 2026-07-25 | 2026-11-18 |
 | [The Vampire](https://open.spotify.com/track/5IgY9NY1WdWAvcwc5mD9d0) | [Ivan Page](https://open.spotify.com/artist/1sJKCsYrIeZROEAMXCpdYh) | [The Vampire](https://open.spotify.com/album/5HxF0UmQ9JXGGVTENcPSxN) | 2:47 | 2026-01-15 | 2026-02-20 |
 | [The Way It Makes Me Feel](https://open.spotify.com/track/3oBUdNLtPspoHjr4mMlQkk) | [Penelope](https://open.spotify.com/artist/10TjnjAFoOorE5NJoomfoN) | [The Way It Makes Me Feel](https://open.spotify.com/album/6LxSvGxZ6Csn5ijB3QtVcZ) | 3:33 | 2026-02-01 | 2026-03-10 |
+| [the way life sounded](https://open.spotify.com/track/4Vq8X0GDE0gDO6R4lpR5aI) | [alex bosworth](https://open.spotify.com/artist/4j3liqhuV6mb2SUq3wkIkp) | [the way life sounded](https://open.spotify.com/album/16OHsbmi9oqPMh3WMXsgn8) | 3:23 | 2026-11-30 |  |
 | [The Whistleblower](https://open.spotify.com/track/3tjz79WyUdxsnt3RvGsbdh) | [Philip Morgan Lewis](https://open.spotify.com/artist/6dttJ9KPpPk9qoo8mEWkR5) | [Under The East End Sky](https://open.spotify.com/album/7a3Bw6t0OBpaH6NNya0wnD) | 3:37 | 2025-10-29 | 2026-01-17 |
 | [These Days](https://open.spotify.com/track/2px3o5x9yKjcOH0jggvuTh) | [Talking Horses](https://open.spotify.com/artist/1IY7UHFAiPbjwHxM2lzB06) | [These Days](https://open.spotify.com/album/0YGva80Km2kPxFko2KglWD) | 4:25 | 2026-01-20 | 2026-03-10 |
 | [They Hate The Truth](https://open.spotify.com/track/1Wdd4MQsHfyBogg1svGMxx) | [Sasha Jay](https://open.spotify.com/artist/2xHt1AlMaSlmLTonFh0vM1) | [They Hate The Truth](https://open.spotify.com/album/2EOyP6CPUmleEFOpLgjBD1) | 1:58 | 2026-03-02 | 2026-04-16 |

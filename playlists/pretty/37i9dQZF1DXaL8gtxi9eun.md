@@ -2,19 +2,19 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaL8gtxi9eun.md) - [plain]
 
 ### [بوب جديد](https://open.spotify.com/playlist/37i9dQZF1DXaL8gtxi9eun)
 
-> كل ما هو جديد في عالم البوب المصري\. الغلاف: نبيل
+> كل ما هو جديد في عالم البوب المصري\. الغلاف: مها فتوني
 
-[Spotify](https://open.spotify.com/user/spotify) - 285,037 likes - 99 songs - 5 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 285,044 likes - 99 songs - 5 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Ensani](https://open.spotify.com/track/6D8YV0zoG5a8QLS7Lu42Uy) | [Nabil](https://open.spotify.com/artist/4Rl8onVZp4QFiYARW298WD) | [Ensani](https://open.spotify.com/album/2JbMH3DbUbgs9jO8oyJVRr) | 3:14 |
-| 2 | [Law Khayef](https://open.spotify.com/track/7gOtWJHThMDq7gLYTbMAOa) | [Haifa Wehbe](https://open.spotify.com/artist/05ai8foZsZwk0cni0IOuNj), [Al Nather](https://open.spotify.com/artist/5qvrUMJ8oO3BswrQO3w0hl) | [Law Khayef](https://open.spotify.com/album/5hMdszshrK5CGpYaDtMyhb) | 3:53 |
-| 3 | [Kebert w Khebt](https://open.spotify.com/track/6J5rNtLF9mi4FjLq6F8E9F) | [Samira Said](https://open.spotify.com/artist/5zHWEsVHtXWQRxPqwJdUYD) | [Maza w Law](https://open.spotify.com/album/43FBjXKWQRwTgXKOmHEQp9) | 3:45 |
-| 4 | [Ela Olele](https://open.spotify.com/track/1dbKnH4KAS7RTMUbaFkn8q) | [Mohamed Hamaki](https://open.spotify.com/artist/6bb9VI1PpPTEmdgcgjTppX) | [Ela Olele](https://open.spotify.com/album/2S1FPToDJoC0ewkTcxnflc) | 3:56 |
-| 5 | [Sebeeny](https://open.spotify.com/track/6sACI6FLN0fX29yTCfdtdZ) | [TUL8TE](https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf) | [Sebeeny](https://open.spotify.com/album/7tn2NCuvtigiytFDsmqoRh) | 4:25 |
-| 6 | [أحلام ما تحققتش](https://open.spotify.com/track/4eX6jhQeLhbUR2tVu5h7hy) | [Maha Ftouni](https://open.spotify.com/artist/2alZWWB8btL8F9NCeoR1Xn) | [أحلام ما تحققتش](https://open.spotify.com/album/5ulb57VEcynop87Fgp6l7z) | 3:45 |
-| 7 | [عوضني](https://open.spotify.com/track/7hNxZo11JAbBkPIAckHvi0) | [Houda](https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH) | [عوضني](https://open.spotify.com/album/6AYDZH56ciWzWINvjQ0NWL) | 3:24 |
+| 1 | [أحلام ما تحققتش](https://open.spotify.com/track/4eX6jhQeLhbUR2tVu5h7hy) | [Maha Ftouni](https://open.spotify.com/artist/2alZWWB8btL8F9NCeoR1Xn) | [أحلام ما تحققتش](https://open.spotify.com/album/5ulb57VEcynop87Fgp6l7z) | 3:45 |
+| 2 | [عوضني](https://open.spotify.com/track/7hNxZo11JAbBkPIAckHvi0) | [Houda](https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH) | [عوضني](https://open.spotify.com/album/6AYDZH56ciWzWINvjQ0NWL) | 3:24 |
+| 3 | [Ensani](https://open.spotify.com/track/6D8YV0zoG5a8QLS7Lu42Uy) | [Nabil](https://open.spotify.com/artist/4Rl8onVZp4QFiYARW298WD) | [Ensani](https://open.spotify.com/album/2JbMH3DbUbgs9jO8oyJVRr) | 3:14 |
+| 4 | [Law Khayef](https://open.spotify.com/track/7gOtWJHThMDq7gLYTbMAOa) | [Haifa Wehbe](https://open.spotify.com/artist/05ai8foZsZwk0cni0IOuNj), [Al Nather](https://open.spotify.com/artist/5qvrUMJ8oO3BswrQO3w0hl) | [Law Khayef](https://open.spotify.com/album/5hMdszshrK5CGpYaDtMyhb) | 3:53 |
+| 5 | [Kebert w Khebt](https://open.spotify.com/track/6J5rNtLF9mi4FjLq6F8E9F) | [Samira Said](https://open.spotify.com/artist/5zHWEsVHtXWQRxPqwJdUYD) | [Maza w Law](https://open.spotify.com/album/43FBjXKWQRwTgXKOmHEQp9) | 3:45 |
+| 6 | [Ela Olele](https://open.spotify.com/track/1dbKnH4KAS7RTMUbaFkn8q) | [Mohamed Hamaki](https://open.spotify.com/artist/6bb9VI1PpPTEmdgcgjTppX) | [Ela Olele](https://open.spotify.com/album/2S1FPToDJoC0ewkTcxnflc) | 3:56 |
+| 7 | [Sebeeny](https://open.spotify.com/track/6sACI6FLN0fX29yTCfdtdZ) | [TUL8TE](https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf) | [Sebeeny](https://open.spotify.com/album/7tn2NCuvtigiytFDsmqoRh) | 4:25 |
 | 8 | [Sarhana](https://open.spotify.com/track/3g3mXiaHPwUvmTQz7xnIZ3) | [Sandy](https://open.spotify.com/artist/2YvRrakSWfzyWwv8JCeeC5) | [Sarhana](https://open.spotify.com/album/74cgsNN9yOEwL5DZwTUm8h) | 3:20 |
 | 9 | [Wahashtny](https://open.spotify.com/track/4EprVgXSWSaJUVCeZ0IbgV) | [Donia Wael](https://open.spotify.com/artist/1gUWwjX6wyoX6fOJ4z5Ha1) | [Wahashtny](https://open.spotify.com/album/4QTbkCUc1PBFz4vWqOG1lc) | 3:14 |
 | 10 | [Bakallem Nafsi](https://open.spotify.com/track/4T72Cl494pSlvShMDlis8z) | [Hamza Namira](https://open.spotify.com/artist/2N72bJ8IYB4KZmKmxz5Xkk) | [Bakallem Nafsi](https://open.spotify.com/album/1yiGfrFYYLRrZhFETZUK74) | 2:29 |
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaL8gtxi9eun.md) - [plain]
 | 98 | [Aalo Anni Eih](https://open.spotify.com/track/5wWNCy79noqVF1Q7bYGme2) | [Mohamed Hamaki](https://open.spotify.com/artist/6bb9VI1PpPTEmdgcgjTppX) | [Aalo Anni Eih](https://open.spotify.com/album/1FgIBotuC2fN2XktxG2LW2) | 5:00 |
 | 99 | [Wasalt Ma3ak](https://open.spotify.com/track/1SRla7UVFXue89poJ52X4L) | [Ahmed Saad](https://open.spotify.com/artist/5D2ui1KD49TfyCDb35zf5V) | [THE SORROWS ALBUM](https://open.spotify.com/album/7gSawX3Lw4xbpFUj8ZRtiN) | 4:42 |
 
-Snapshot ID: `AAAAAEKwbu7C5cK+RZtcrsDV9x/cEjT4`
+Snapshot ID: `AAAAACCFTStA1t5EoWKVrGFPClD1fZBf`

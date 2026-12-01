@@ -2,9 +2,9 @@
 
 ### [K\-R&B Now](https://open.spotify.com/playlist/37i9dQZF1DX089MWxS7QW5)
 
-> 한국 R&B\. The new & fresh K\-R&B is here\. \(Cover: DPR ARTIC\)
+> 한국 R&B\. The new & fresh K\-R&B is here\. \(Cover: imzoo\)
 
-691 songs - 1 day 12 hr 56 min
+692 songs - 1 day 13 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -189,7 +189,7 @@
 | [Dust](https://open.spotify.com/track/0i2J3DyqIjGq5oPNROdgeO) | [Samuel Seo](https://open.spotify.com/artist/4ZPInhlYlpaCsk1vnHmKBP) | [Dust](https://open.spotify.com/album/1MJwR5F0fNTPSocVylBL7s) | 3:47 | 2022-05-28 | 2022-07-08 |
 | [dysmorphia \(Prod\. Jay Dope\)](https://open.spotify.com/track/7uCK6TUGn9MQRAo6CbLjWk) | [SOULBYSEL](https://open.spotify.com/artist/64XKgSVwpKMMZmAUftB1Hp), [MRSHLL](https://open.spotify.com/artist/0seQaFC4HsYcxj5o27Ls45) | [SOULBYSEL Compilation 03](https://open.spotify.com/album/290gHiDTfO5EEP1j4VX7za) | 2:53 | 2022-11-09 | 2023-03-28 |
 | [easy love](https://open.spotify.com/track/41DVmQcacIUuujHOUyZwRQ) | [drewboi](https://open.spotify.com/artist/4v3atOCQjqdxU6VkWfOf0U) | [easy love](https://open.spotify.com/album/21URFCnjceyLY17RkZhMZQ) | 3:03 | 2026-02-23 | 2026-06-25 |
-| [echo](https://open.spotify.com/track/3EY9EQ8Kmk5QLrviXMc77V) | [Wonstein](https://open.spotify.com/artist/5o615XColiSVMPDWlslKSk) | [echo / dark k\-pop](https://open.spotify.com/album/32PeIolYQtbCd5WGEc3fpx) | 2:34 | 2026-05-14 |  |
+| [echo](https://open.spotify.com/track/3EY9EQ8Kmk5QLrviXMc77V) | [Wonstein](https://open.spotify.com/artist/5o615XColiSVMPDWlslKSk) | [echo / dark k\-pop](https://open.spotify.com/album/32PeIolYQtbCd5WGEc3fpx) | 2:34 | 2026-05-14 | 2026-12-01 |
 | [Elevator](https://open.spotify.com/track/0mFkmiC5u1V4JBP6PsoVP0) | [BAEKHYUN](https://open.spotify.com/artist/4ufh0WuMZh6y4Dmdnklvdl) | [Essence of Reverie](https://open.spotify.com/album/5m3xaHvFvODdctmtdQ9qzB) | 3:06 | 2025-05-20 | 2025-09-19 |
 | [emoji](https://open.spotify.com/track/2jriOP3Vos1V2dsxNkdu18) | [TRADE L](https://open.spotify.com/artist/6b29EYSqnLhUyxC3yyNbyr), [Suen](https://open.spotify.com/artist/6eaZmfhIThboEez0pzz7Vi) | [emoji](https://open.spotify.com/album/4IOQ5elZOFlKwbvKCGtbbE) | 3:39 | 2026-03-20 | 2026-07-29 |
 | [Enough](https://open.spotify.com/track/5CKjMe7LRNGTUZRVxUUKwP) | [Truman](https://open.spotify.com/artist/0GyYmXB17PoGLSjXTSAnMe), [JASMINE](https://open.spotify.com/artist/3zoeO3T9qt9Vt3sHmaT1UQ) | [Enough](https://open.spotify.com/album/05oQFShTdNbreCMvRAbNQb) | 3:25 | 2025-04-09 | 2025-08-06 |
@@ -459,6 +459,7 @@
 | [ore ore](https://open.spotify.com/track/2hPvWV02856ZW1LSWbOycO) | [SOLE](https://open.spotify.com/artist/6naXFodImN2DwRmKCQHAUt) | [imagine club](https://open.spotify.com/album/1Fhu3FJHqttNA1d6e7VXxC) | 3:31 | 2022-09-17 | 2023-02-15 |
 | [OTT](https://open.spotify.com/track/24YMYC4soMfH1EmpArGkQv) | [E.ul](https://open.spotify.com/artist/4HTEynyeQ87mdnbBqOiYNA) | [Playlist Vol\. 2](https://open.spotify.com/album/3IQ5ZC5WllOj9TdDCF5PoH) | 2:57 | 2025-06-02 | 2025-10-23 |
 | [Our Way \(Feat\. Jeong Dayeong\)](https://open.spotify.com/track/4vUnEJStIJUKiSJ2XU8hkZ) | [015B](https://open.spotify.com/artist/4uU7KfTjcjyKUGWSaTzLu7), [Jeong Dayeong](https://open.spotify.com/artist/20mVTB1N9ZvNj8MtxLx7cx) | [New Edition 67](https://open.spotify.com/album/3McZamGgg3KYV2Q3GJgxCH) | 2:53 | 2025-02-05 | 2025-05-21 |
+| [Out of My Hands](https://open.spotify.com/track/1xS7OxbT07r2hx7yHSW8l3) | [imzoo](https://open.spotify.com/artist/6j2dniBiWyEM20bd5GEc0Y) | [TMVVV](https://open.spotify.com/album/0aHfmbEJkiGUPREkgWW06c) | 3:34 | 2026-12-01 |  |
 | [Out of My Intention](https://open.spotify.com/track/4pU3FwCWErzsqHs4LnzpHi) | [WEN](https://open.spotify.com/artist/0FXbobEfUaIn6Z95FSJBIE) | [Out of My Intention](https://open.spotify.com/album/3iTSukxhxuCtvyPkkBENLn) | 3:11 | 2022-07-27 | 2022-12-14 |
 | [Over](https://open.spotify.com/track/5NFKUNRPcWGaLfAPaofT5v) | [Sweet The Kid](https://open.spotify.com/artist/4qaGGZulMdVRK7uDgGAaNq) | [Over](https://open.spotify.com/album/7KIrdVNTVtm309OHv2n93Z) | 2:04 | 2026-02-05 | 2026-07-02 |
 | [Over \(feat\. Minna Seo\)](https://open.spotify.com/track/73yIDUabO9HGpA71KsMwIP) | [Woshi](https://open.spotify.com/artist/0yaXJ7iu4X7m7OS8qaOsHq), [Minna Seo](https://open.spotify.com/artist/783H2R3PrEaeM1WHym8B4R) | [Over \(feat\. Minna Seo\)](https://open.spotify.com/album/0Hh6ZWhJU9WzsN8PMEscEh) | 3:49 | 2023-12-18 | 2024-05-24 |

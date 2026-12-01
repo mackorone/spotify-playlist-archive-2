@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 
 > 洋楽を中心に今週の新曲をチェック。Travis Scott, Slayyyter, 21 Savage, The Rolling Stones and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 176,230 likes - 76 songs - 4 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 176,213 likes - 76 songs - 4 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 | 39 | [If You Wait](https://open.spotify.com/track/7h3EvRbj33NM41bSvQtm4B) | [George FitzGerald](https://open.spotify.com/artist/3KOHpygRuo1ruQAbEneR3t), [Lil Silva](https://open.spotify.com/artist/2Kv0ApBohrL213X9avMrEn) | [If You Wait](https://open.spotify.com/album/579DycpcdiWLPAPJp6HaTo) | 3:31 |
 | 40 | [Cool With It](https://open.spotify.com/track/08hUXtrnTTHi4FRAhEZ5nk) | [WIM](https://open.spotify.com/artist/5cHJ17GlywtrrS6ax9xqQz) | [Cool With It](https://open.spotify.com/album/0R1YgKlglom75RkilyXFRH) | 3:38 |
 | 41 | [ghost](https://open.spotify.com/track/3QOvFVGhU4vUuPrNvDPlTF) | [brb.](https://open.spotify.com/artist/2XBiI8PjCnjJ3XKWtiKcvc) | [half/lives](https://open.spotify.com/album/4JHoOwyyYoboCF531xY6nr) | 4:18 |
-| 42 | [Oishi](https://open.spotify.com/track/1ufvfRqIF7CobFYw7SlVvg) | [me\-mai](https://open.spotify.com/artist/3mUSzVCF0uh8YuVH16vNJS), [kiki vivi lily](https://open.spotify.com/artist/5D21ZneiMBeuS22kVg2sxE), [POPO J](https://open.spotify.com/artist/3asn0DBHRjY3cHdlbm5kuu) | [Oishi](https://open.spotify.com/album/1YQbaVh3b65ooUuPKsaQZi) | 2:37 |
+| 42 | [Oishi](https://open.spotify.com/track/1ufvfRqIF7CobFYw7SlVvg) | [me\-mai](https://open.spotify.com/artist/3mUSzVCF0uh8YuVH16vNJS), [POPO J](https://open.spotify.com/artist/3asn0DBHRjY3cHdlbm5kuu), [kiki vivi lily](https://open.spotify.com/artist/5D21ZneiMBeuS22kVg2sxE) | [Oishi](https://open.spotify.com/album/1YQbaVh3b65ooUuPKsaQZi) | 2:37 |
 | 43 | [モーメンタリ](https://open.spotify.com/track/0X62aq3y4GZiQ9Iff3ihz3) | [浦野](https://open.spotify.com/artist/00E3ZbYl652Mscaab8eqaD) | [ボーイ・アパートメント](https://open.spotify.com/album/5V6Vc9loIcAWw0PVGmpjg0) | 2:50 |
 | 44 | [Harbour](https://open.spotify.com/track/7yLbjJmGFZ9je1Lbz9ausL) | [Jon Bryant](https://open.spotify.com/artist/2gzH4rGNFJeNg13yv2uI4L) | [Harbour](https://open.spotify.com/album/3cLJ88RtJZybY3egooX9wq) | 2:58 |
 | 45 | [Montreal](https://open.spotify.com/track/0ShIrHd5ZRVo23m4IJgMdi) | [Thomas Powers](https://open.spotify.com/artist/3XF0Tsny3iTZCZUV2glXOy), [Rob Moose](https://open.spotify.com/artist/1NpeO0rYdDwUjtaXMDlb25), [Matt Maltese](https://open.spotify.com/artist/12j6dJrPXanCBwY599pZxf) | [Montreal](https://open.spotify.com/album/3CiM8mLoXyb4Hs3EMh0P6m) | 3:17 |

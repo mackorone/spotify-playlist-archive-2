@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVY4eLfA3XFQ.md) - [plain]
 
 > 50% techno, 50% house 💃🏽 Tech house operators, featuring Volkoder
 
-[Spotify](https://open.spotify.com/user/spotify) - 721,546 likes - 100 songs - 5 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 721,674 likes - 100 songs - 5 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVY4eLfA3XFQ.md) - [plain]
 | 3 | [Losing Focus](https://open.spotify.com/track/1S6zM3qxtd1OFNXwvWLFdq) | [Kyle Watson](https://open.spotify.com/artist/7LJSAfWhO7jhjnewy6pKyZ), [Walker & Royce](https://open.spotify.com/artist/1lAwVq9MxNJkB0dEY6xNoV) | [Ask Me Tomorrow](https://open.spotify.com/album/70MHD4LFrK6yOsniB1OSsz) | 2:54 |
 | 4 | [Talk](https://open.spotify.com/track/6e3oQD7XgqOCYxrp72RBO8) | [Toni B](https://open.spotify.com/artist/3qWTx02uCfYKSvb2JToFZt) | [Talk](https://open.spotify.com/album/51fsCKmqe9USFUyqgXyOO3) | 3:46 |
 | 5 | [F.D.A.U.](https://open.spotify.com/track/30raKEY04Zev0oWpix9GWc) | [NO STATIC](https://open.spotify.com/artist/0L0qL52Z7atqrLIw4nOR29) | [F.D.A.U.](https://open.spotify.com/album/3JDUF7NDfllEfn7GWJXdTF) | 3:08 |
-| 6 | [Hell Yea](https://open.spotify.com/track/4WrAzuj4m5NvlqqRxPIDlm) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Parris Mitchell](https://open.spotify.com/artist/58cT4ua09AH5Le3Ch6Vy5p), [Waxmaster](https://open.spotify.com/artist/5Z53U9BFMK9ndmnMW4HHR7) | [Hell Yea](https://open.spotify.com/album/28eMh2dWGLcX1YikLZNQ9x) | 2:49 |
+| 6 | [Hell Yea \(feat\. Waxmaster\)](https://open.spotify.com/track/4WrAzuj4m5NvlqqRxPIDlm) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Parris Mitchell](https://open.spotify.com/artist/58cT4ua09AH5Le3Ch6Vy5p), [Waxmaster](https://open.spotify.com/artist/5Z53U9BFMK9ndmnMW4HHR7) | [Hell Yea \(feat\. Waxmaster\)](https://open.spotify.com/album/28eMh2dWGLcX1YikLZNQ9x) | 2:49 |
 | 7 | [Rule Number 1](https://open.spotify.com/track/4i6bM25r13Dd24kBaijT3y) | [Wade](https://open.spotify.com/artist/09iEIVQVBtTVjiuEdqqkIR), [Patrick Topping](https://open.spotify.com/artist/7yRimuQSC5Ks3T2Ts0iyZa) | [Rule Number 1](https://open.spotify.com/album/26D8BP64QXkvXel5mZGeN6) | 3:27 |
 | 8 | [No Rush](https://open.spotify.com/track/51X2bZdwxtdf9drFp9xZZ8) | [WELKER](https://open.spotify.com/artist/2cKII1nypeEZZ1JsRSPs3t), [Voltech](https://open.spotify.com/artist/66DRc0RcwzeQcm1wKdDQ4o) | [No Rush](https://open.spotify.com/album/7f5YQZGN3AbMeiY79WQg1G) | 3:22 |
 | 9 | [Street Player \(ESSED Remix\)](https://open.spotify.com/track/6TtVu3UO75uS0V9r2D1wgq) | [Chicago](https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0), [ESSED](https://open.spotify.com/artist/2OIFoELOhUQ0FJF4H2Qrlo) | [Street Player \(ESSED Remix\)](https://open.spotify.com/album/37CzrYJyaaz8fX7na5kyVo) | 2:44 |

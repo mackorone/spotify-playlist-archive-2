@@ -2,7 +2,7 @@
 
 ### [This Is Neck Deep](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1FH8bu)
 
-> This is Neck Deep\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 55 songs - 2 hr 56 min
 

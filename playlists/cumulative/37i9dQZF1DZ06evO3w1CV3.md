@@ -2,7 +2,7 @@
 
 ### [This Is Joy Crookes](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3w1CV3)
 
-> This is Joy Crookes\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 59 songs - 3 hr 20 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Los Cadetes De Linares](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0I5DUY)
 
-> This is Los Cadetes De Linares\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 130 songs - 6 hr 19 min
 

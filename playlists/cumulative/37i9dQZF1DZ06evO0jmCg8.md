@@ -2,7 +2,7 @@
 
 ### [This Is Arch Enemy](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0jmCg8)
 
-> This is Arch Enemy\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 107 songs - 7 hr 12 min
 

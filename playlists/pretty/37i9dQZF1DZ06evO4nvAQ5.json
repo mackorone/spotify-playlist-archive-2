@@ -1,12 +1,12 @@
 {
-  "description": "This is J Boog. The essential tracks, all in one playlist.",
-  "num_followers": 16683,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 16684,
   "original_name": "This Is J Boog",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAABKa2p4Mc6RgBeJp4v6iHzX",
+  "snapshot_id": "awtrAAAAAAB+m63i4EiOnltrD+7zNr1x",
   "tracks": [
     {
       "added_at": null,
@@ -195,6 +195,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Backyard Boogie",
+        "url": "https://open.spotify.com/album/3asYxal37yC5t4M41SdCoZ"
+      },
+      "artists": [
+        {
+          "name": "J Boog",
+          "url": "https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4"
+        }
+      ],
+      "duration_ms": 202479,
+      "name": "Mystery",
+      "url": "https://open.spotify.com/track/3HSY4eryeaRI8LojkUKjqM"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "J Boog",
         "url": "https://open.spotify.com/album/2QGWiPQPsl8OXBurzqCJPI"
       },
@@ -211,22 +227,6 @@
       "duration_ms": 218146,
       "name": "Every Little Thing (feat. Fiji)",
       "url": "https://open.spotify.com/track/0ipn6Skphpuas3OXN8zpzk"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Backyard Boogie",
-        "url": "https://open.spotify.com/album/3asYxal37yC5t4M41SdCoZ"
-      },
-      "artists": [
-        {
-          "name": "J Boog",
-          "url": "https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4"
-        }
-      ],
-      "duration_ms": 202479,
-      "name": "Mystery",
-      "url": "https://open.spotify.com/track/3HSY4eryeaRI8LojkUKjqM"
     },
     {
       "added_at": null,
@@ -471,34 +471,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Options (Deluxe)",
-        "url": "https://open.spotify.com/album/0aixn2g2N7u3U2vburaP6G"
-      },
-      "artists": [
-        {
-          "name": "Inigo Pascual",
-          "url": "https://open.spotify.com/artist/0XOSmu9Qn1agQULUVe0dAK"
-        },
-        {
-          "name": "Moophs",
-          "url": "https://open.spotify.com/artist/3HaL9ONkedXrAybTHYA3w1"
-        },
-        {
-          "name": "Bimwala",
-          "url": "https://open.spotify.com/artist/6pXPBMM6APBn2Ffnh9M55C"
-        },
-        {
-          "name": "J Boog",
-          "url": "https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4"
-        }
-      ],
-      "duration_ms": 200523,
-      "name": "Catching Feelings (feat. J Boog) - Bimwala Remix",
-      "url": "https://open.spotify.com/track/6qHOK4qaE62rAjq6pjLsHJ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Sounds of Summer (with Slightly Stoopid & J Boog) [Remix]",
         "url": "https://open.spotify.com/album/0N5fhkX7dxDh0cYpPavO6y"
       },
@@ -527,6 +499,34 @@
       "duration_ms": 254906,
       "name": "Sounds of Summer (with Slightly Stoopid & J Boog) - Remix",
       "url": "https://open.spotify.com/track/01RCm15CxS9M38rDtlJA0E"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Options (Deluxe)",
+        "url": "https://open.spotify.com/album/0aixn2g2N7u3U2vburaP6G"
+      },
+      "artists": [
+        {
+          "name": "Inigo Pascual",
+          "url": "https://open.spotify.com/artist/0XOSmu9Qn1agQULUVe0dAK"
+        },
+        {
+          "name": "Moophs",
+          "url": "https://open.spotify.com/artist/3HaL9ONkedXrAybTHYA3w1"
+        },
+        {
+          "name": "Bimwala",
+          "url": "https://open.spotify.com/artist/6pXPBMM6APBn2Ffnh9M55C"
+        },
+        {
+          "name": "J Boog",
+          "url": "https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4"
+        }
+      ],
+      "duration_ms": 200523,
+      "name": "Catching Feelings (feat. J Boog) - Bimwala Remix",
+      "url": "https://open.spotify.com/track/6qHOK4qaE62rAjq6pjLsHJ"
     },
     {
       "added_at": null,
@@ -823,30 +823,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Never Give Up",
-        "url": "https://open.spotify.com/album/1xC4rDxccWwdxTTF3Q4uS9"
-      },
-      "artists": [
-        {
-          "name": "J Boog",
-          "url": "https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4"
-        },
-        {
-          "name": "The Green",
-          "url": "https://open.spotify.com/artist/5RkXaPxdZ8L7ERNgDZXlKh"
-        },
-        {
-          "name": "Collie Buddz",
-          "url": "https://open.spotify.com/artist/5Ayl2bJtN5mdCsxZoxs9n1"
-        }
-      ],
-      "duration_ms": 188783,
-      "name": "Never Give Up",
-      "url": "https://open.spotify.com/track/3CPOkmC658WbCY4HnPjxta"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Bounce",
         "url": "https://open.spotify.com/album/06IOHmRGlqKmHWXd3cKOKl"
       },
@@ -867,6 +843,30 @@
       "duration_ms": 210070,
       "name": "Bounce",
       "url": "https://open.spotify.com/track/6lwJuS0Jk7x0L5TEAjlNeH"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Never Give Up",
+        "url": "https://open.spotify.com/album/1xC4rDxccWwdxTTF3Q4uS9"
+      },
+      "artists": [
+        {
+          "name": "J Boog",
+          "url": "https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4"
+        },
+        {
+          "name": "The Green",
+          "url": "https://open.spotify.com/artist/5RkXaPxdZ8L7ERNgDZXlKh"
+        },
+        {
+          "name": "Collie Buddz",
+          "url": "https://open.spotify.com/artist/5Ayl2bJtN5mdCsxZoxs9n1"
+        }
+      ],
+      "duration_ms": 188783,
+      "name": "Never Give Up",
+      "url": "https://open.spotify.com/track/3CPOkmC658WbCY4HnPjxta"
     },
     {
       "added_at": null,

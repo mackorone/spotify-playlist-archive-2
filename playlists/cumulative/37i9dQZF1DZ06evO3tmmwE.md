@@ -2,7 +2,7 @@
 
 ### [This Is Bo Bundy](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3tmmwE)
 
-> This is Bo Bundy\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 68 songs - 3 hr 2 min
 

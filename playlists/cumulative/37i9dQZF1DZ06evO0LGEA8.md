@@ -2,7 +2,7 @@
 
 ### [This Is La Santa Grifa](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0LGEA8)
 
-> This is La Santa Grifa\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 94 songs - 6 hr 30 min
 

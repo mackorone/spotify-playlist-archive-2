@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 
 > Endelig fredag, og endelig ny musik bl.a\. med debutalbum fra GUZO og ny hip hop fra Wesmo, Belly og mange flere!!!
 
-[Spotify](https://open.spotify.com/user/spotify) - 130,908 likes - 93 songs - 4 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 130,894 likes - 93 songs - 4 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 | 41 | [TRUST NO GIRLS](https://open.spotify.com/track/6qSPTgVVAsYADcHOoLk1Br) | [blackbear](https://open.spotify.com/artist/2cFrymmkijnjDg9SS92EPM) | [analogue\_OFF](https://open.spotify.com/album/3sdEIHxdYesbRynooCf42u) | 2:39 |
 | 42 | [GRACIAS X TODO](https://open.spotify.com/track/4WmcJk3pLqQuwVcFePYZJA) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo), [Snoop Dogg](https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG) | [GRACIAS X TODO](https://open.spotify.com/album/05yVCXvCap5aglKYrDMHx7) | 3:02 |
 | 43 | [STRESS](https://open.spotify.com/track/6sBDnXwgsNGQjbZgyhkVdv) | [Blå](https://open.spotify.com/artist/5Q93vUcbe7DPepRPQkhsNZ) | [STRESS](https://open.spotify.com/album/1OcIQ4HEVXhJ8TwHxib6ts) | 2:36 |
-| 44 | [My Years Of Flowers](https://open.spotify.com/track/1adnKBJjgYeorzOoRx3NE9) | [Elvstrøm](https://open.spotify.com/artist/0cazjFGtMUBEqHLJJTvH5w) | [My Years of Flowers](https://open.spotify.com/album/1IdyYPcaNAM8ftCDeYcBG4) | 2:16 |
+| 44 | [My Year Of Flowers](https://open.spotify.com/track/1adnKBJjgYeorzOoRx3NE9) | [Elvstrøm](https://open.spotify.com/artist/0cazjFGtMUBEqHLJJTvH5w) | [My Year of Flowers](https://open.spotify.com/album/1IdyYPcaNAM8ftCDeYcBG4) | 2:16 |
 | 45 | [Bear](https://open.spotify.com/track/6gZArlaA95hppheFd1mPSD) | [Lumen](https://open.spotify.com/artist/3QmHHDL0YycTEBcET826ty) | [POLYPHONY](https://open.spotify.com/album/1bUIuyoMCPdQj9olgdukHW) | 3:42 |
 | 46 | [Clean](https://open.spotify.com/track/0uHRbqbPW19pBgqD9NF6qE) | [Girl Scout](https://open.spotify.com/artist/4CbghtwTo6bvxk5QacvRrE) | [Clean](https://open.spotify.com/album/1wDAIGeXoztRt3IjIlLr2z) | 3:19 |
 | 47 | [Glue And Utopia](https://open.spotify.com/track/3ZDA98hy18mHWyiygbFKKI) | [OhNothing](https://open.spotify.com/artist/0ltYSC3zN7cbdRsmzokeDL) | [Hey \(I’ve Got Something To Say\) + Glue And Utopia](https://open.spotify.com/album/68rLt5erOe8nu2Dw7uvpuJ) | 4:00 |

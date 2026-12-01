@@ -4893,7 +4893,7 @@
     },
     {
       "album": {
-        "name": "BLOWER - REMIX (Remix)",
+        "name": "BLOWER (Remix)",
         "url": "https://open.spotify.com/album/7cFGOBOJYF8HPwaMMYeZSs"
       },
       "artists": [
@@ -4910,7 +4910,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 276363,
-      "name": "BLOWER - REMIX - Remix",
+      "name": "BLOWER - Remix",
       "url": "https://open.spotify.com/track/3ji5FcBc7QIpJbNVWMql52"
     },
     {
@@ -10806,7 +10806,7 @@
       ],
       "date_added": "2025-01-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 237117,
       "name": "DtMF",
       "url": "https://open.spotify.com/track/3sK8wGT43QFpWrvNQsrQya"
@@ -11832,7 +11832,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 168000,
       "name": "El Nene 2",
       "url": "https://open.spotify.com/track/4LiHOjh4VqTiImpJXHGomi"
@@ -18700,7 +18700,7 @@
       ],
       "date_added": "2021-09-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 242573,
       "name": "LA CANCI\u00d3N",
       "url": "https://open.spotify.com/track/0fea68AdmYNygeTGI4RC18"
@@ -22610,7 +22610,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 248807,
       "name": "Marc Anthony",
       "url": "https://open.spotify.com/track/4MKYJVjJekjrQqiptLeD8F"
@@ -26090,7 +26090,7 @@
       ],
       "date_added": "2026-03-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-30",
+      "date_removed": null,
       "duration_ms": 181649,
       "name": "NORMAL",
       "url": "https://open.spotify.com/track/4B4Q7zfd0aHcuhQBfCRnH5"
@@ -40326,7 +40326,7 @@
       ],
       "date_added": "2025-07-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 172426,
       "name": "UWAIE",
       "url": "https://open.spotify.com/track/0fMjldiEpgjbWQ4bBQwVzH"
@@ -40450,7 +40450,7 @@
       ],
       "date_added": "2025-01-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 235336,
       "name": "VeLD\u00c1",
       "url": "https://open.spotify.com/track/7d6yK8v8J484SWH5prIQiE"
@@ -42146,7 +42146,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 237073,
       "name": "Y Que?",
       "url": "https://open.spotify.com/track/4Uyjx4Vnjx6Mqd4QyZnX7T"

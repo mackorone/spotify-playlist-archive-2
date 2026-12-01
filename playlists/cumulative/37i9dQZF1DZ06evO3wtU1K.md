@@ -2,7 +2,7 @@
 
 ### [This Is Tasha Cobbs Leonard](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3wtU1K)
 
-> This is Tasha Cobbs Leonard\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 136 songs - 12 hr 32 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Westlife](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3wM6bu)
 
-> This is Westlife\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 66 songs - 4 hr 14 min
 

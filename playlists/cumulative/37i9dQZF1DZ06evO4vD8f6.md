@@ -2,7 +2,7 @@
 
 ### [This Is Calvin Harris](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4vD8f6)
 
-> This is Calvin Harris\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 51 songs - 3 hr 3 min
 

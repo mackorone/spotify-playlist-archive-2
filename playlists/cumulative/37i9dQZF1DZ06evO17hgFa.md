@@ -2,7 +2,7 @@
 
 ### [This Is Billie Holiday](https://open.spotify.com/playlist/37i9dQZF1DZ06evO17hgFa)
 
-> This is Billie Holiday\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 70 songs - 4 hr 3 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Kris Bowers](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1rXL3w)
 
-> This is Kris Bowers\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 32 songs - 1 hr 3 min
 

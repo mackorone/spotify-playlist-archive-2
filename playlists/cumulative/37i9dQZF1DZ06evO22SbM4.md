@@ -2,7 +2,7 @@
 
 ### [This Is Bailey Zimmerman](https://open.spotify.com/playlist/37i9dQZF1DZ06evO22SbM4)
 
-> This is Bailey Zimmerman\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 51 songs - 2 hr 42 min
 

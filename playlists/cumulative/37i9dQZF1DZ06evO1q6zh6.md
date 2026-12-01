@@ -2,7 +2,7 @@
 
 ### [This Is Judas Priest](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1q6zh6)
 
-> This is Judas Priest\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 107 songs - 7 hr 52 min
 

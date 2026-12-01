@@ -2,7 +2,7 @@
 
 ### [This Is The Strokes](https://open.spotify.com/playlist/37i9dQZF1DZ06evO04caZO)
 
-> This is The Strokes\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 61 songs - 3 hr 55 min
 

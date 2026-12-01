@@ -2,7 +2,7 @@
 
 ### [This Is Los Cafres](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Fa8jC)
 
-> This is Los Cafres\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 100 songs - 7 hr 15 min
 

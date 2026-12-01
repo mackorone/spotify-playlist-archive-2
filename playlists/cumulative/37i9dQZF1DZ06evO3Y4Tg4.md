@@ -2,7 +2,7 @@
 
 ### [This Is Dave](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Y4Tg4)
 
-> This is Dave\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 87 songs - 5 hr 41 min
 

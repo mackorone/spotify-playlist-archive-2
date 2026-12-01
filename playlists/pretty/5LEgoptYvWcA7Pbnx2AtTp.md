@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5LEgoptYvWcA7Pbnx2AtTp.md) - [plain]
 
 > Questionable in both morals and taste.
 
-[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 10 likes - 199 songs - 11 hr 21 min
+[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 10 likes - 201 songs - 11 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -207,5 +207,7 @@ pretty - [cumulative](/playlists/cumulative/5LEgoptYvWcA7Pbnx2AtTp.md) - [plain]
 | 197 | [The Distance](https://open.spotify.com/track/0fsz7tJ7UKXT9hliLfO7aE) | [CAKE](https://open.spotify.com/artist/6A43Djmhbe9100UwnI7epV) | [Fashion Nugget](https://open.spotify.com/album/6kPOXxCYCdXBzEbb9dqE90) | 3:00 |
 | 198 | [Welcome To Voltus](https://open.spotify.com/track/0kTITl59lp4vgZONiQbscP) | [HENGE](https://open.spotify.com/artist/5R09pajxQjiwdUH6Fw4yM5) | [Journey to Voltus B](https://open.spotify.com/album/4EyOqCekFh9eo81mgeXMgH) | 5:34 |
 | 199 | [We Like To Party! \(The Vengabus\)](https://open.spotify.com/track/73ljrkSg4A0q3ByU0Cu7mw) | [Vengaboys](https://open.spotify.com/artist/0cwmNvclzPd8mQnoHuIksj) | [The Party Album!](https://open.spotify.com/album/2hy9sLDt7IVAvJRGVdzZnx) | 3:42 |
+| 200 | [Mother Teresa](https://open.spotify.com/track/7HOB0JHQrEaaindf6ZRZ7L) | [Victor Jones](https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD) | [The Construct](https://open.spotify.com/album/0J0iFQu0BFcAnBICa2mg7D) | 2:35 |
+| 201 | [Dirt Man](https://open.spotify.com/track/0yM1sU6TAp8OEhwTC1ImNN) | [Carter Vail](https://open.spotify.com/artist/4Bu9DnBZ12oX7MiiaJy9hK) | [Songs From The Internet](https://open.spotify.com/album/1ReabFSPvG8LqZkdNpimFX) | 0:35 |
 
-Snapshot ID: `AAABFFeqXb3UIor7Xi3AU0i2TmzNj8y4`
+Snapshot ID: `AAABGBvnbc8I6iKcz75DPI0RPvub0EEM`

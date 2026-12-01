@@ -2,7 +2,7 @@
 
 ### [This Is Janis Joplin](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Oo4IE)
 
-> This is Janis Joplin\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 78 songs - 5 hr 0 min
 

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4bPJzqdwVF3SMKYy9MzH5e.md) - [plain]
 
 > 
 
-[mg](https://open.spotify.com/user/yom8mary) - 1 like - 2,449 songs - 5 day 11 hr 28 min
+[mg](https://open.spotify.com/user/yom8mary) - 1 like - 2,452 songs - 5 day 11 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -2455,7 +2455,10 @@ pretty - [cumulative](/playlists/cumulative/4bPJzqdwVF3SMKYy9MzH5e.md) - [plain]
 | 2445 | [iPod Touch](https://open.spotify.com/track/1xqT27jSG1Y15vOXfsV0gv) | [Ninajirachi](https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR) | [I Love My Computer](https://open.spotify.com/album/77CZUF57sYqgtznUe3OikQ) | 3:16 |
 | 2446 | [WannaCry](https://open.spotify.com/track/7JW8FRWVCOQDs40IjEXdPi) | [Ninajirachi](https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR), [Porter Robinson](https://open.spotify.com/artist/3dz0NnIZhtKKeXZxLOxCam) | [WannaCry](https://open.spotify.com/album/7FLJw9LUKwmtGREi55tWfJ) | 3:39 |
 | 2447 | [Fuck My Computer \- Frost Children Remix](https://open.spotify.com/track/4msZzTP3dJlqmHRhUb4v3f) | [Ninajirachi](https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR), [Frost Children](https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag) | [Fuck My Computer \(Frost Children Remix\)](https://open.spotify.com/album/3mkVo55KYmJAxy21rPssZ4) | 3:17 |
-| 2448 | [OOOUUU](https://open.spotify.com/track/7JYsArznYOjX2jsrT3UEnL) | [Young M.A](https://open.spotify.com/artist/7LvoDJUNGnOrPdGRzVtOJ9) | [Herstory](https://open.spotify.com/album/23Fvpx2T1drg9lJ4WC0fXl) | 3:54 |
-| 2449 | [BIG](https://open.spotify.com/track/7cyeGclH71MayOuQ7qtLFl) | [Young M.A](https://open.spotify.com/artist/7LvoDJUNGnOrPdGRzVtOJ9) | [Herstory in the Making](https://open.spotify.com/album/1F1JJHhqMo5DETJkesqGpG) | 3:45 |
+| 2448 | [Faygo Dreams](https://open.spotify.com/track/2BoeDIEzoS9diuyaqqVaDh) | [6 Dogs](https://open.spotify.com/artist/3Ps6le7tj5BdNtdnfNgTU4) | [6 Dogs](https://open.spotify.com/album/7MoQNK5aaepVd9ERN1bytY) | 2:51 |
+| 2449 | [OOOUUU](https://open.spotify.com/track/7JYsArznYOjX2jsrT3UEnL) | [Young M.A](https://open.spotify.com/artist/7LvoDJUNGnOrPdGRzVtOJ9) | [Herstory](https://open.spotify.com/album/23Fvpx2T1drg9lJ4WC0fXl) | 3:54 |
+| 2450 | [BIG](https://open.spotify.com/track/7cyeGclH71MayOuQ7qtLFl) | [Young M.A](https://open.spotify.com/artist/7LvoDJUNGnOrPdGRzVtOJ9) | [Herstory in the Making](https://open.spotify.com/album/1F1JJHhqMo5DETJkesqGpG) | 3:45 |
+| 2451 | [TYPE SHI](https://open.spotify.com/track/3pqAHyTDoKF5Q4voRgk75S) | [Luci Gang](https://open.spotify.com/artist/6bdK4VbII2XlfccYCeK47S), [HYOI](https://open.spotify.com/artist/4sbejcT4ZvYQmTVfMGbGYG) | [Rolling Stone](https://open.spotify.com/album/15JnezogBxXXyURiWqNFMA) | 2:35 |
+| 2452 | [BIG WISH](https://open.spotify.com/track/5SxXq68lRL2RHMkJ9LN92v) | [Ledbyher](https://open.spotify.com/artist/4UDkTxtdr3HpZrDRu9727s) | [The Elephant](https://open.spotify.com/album/1fML3Ns0a3fXw8A4Y7CPiK) | 2:40 |
 
-Snapshot ID: `AAAFm4g+K/K/8U2nHMPrwlgEYJgUaiTr`
+Snapshot ID: `AAAFn/Md1eVnWR4lF9hoh5Fr6SVbwBF4`

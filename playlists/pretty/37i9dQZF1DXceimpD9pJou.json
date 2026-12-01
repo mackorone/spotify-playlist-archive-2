@@ -1,6 +1,6 @@
 {
   "description": "Las mejores nuevas canciones Cristianas. Foto: Marcos Brunet",
-  "num_followers": 172914,
+  "num_followers": 172945,
   "original_name": "Todas Novedades Cristianas",
   "owner": {
     "name": "Spotify",
@@ -312,12 +312,12 @@
           "url": "https://open.spotify.com/artist/3COYG9FFfTZQEB5B58Ufi1"
         },
         {
-          "name": "Derick Music",
-          "url": "https://open.spotify.com/artist/05NjguLXAk84uNrA0YlX8q"
-        },
-        {
           "name": "Grupo Good Family",
           "url": "https://open.spotify.com/artist/6qlZBjVyhdRaegiaVtWeKt"
+        },
+        {
+          "name": "Derick Music",
+          "url": "https://open.spotify.com/artist/05NjguLXAk84uNrA0YlX8q"
         }
       ],
       "duration_ms": 184355,
@@ -1802,10 +1802,6 @@
         {
           "name": "Grupo Reinado",
           "url": "https://open.spotify.com/artist/3UBqBFSvUZ5l362usGNk0Q"
-        },
-        {
-          "name": "Con Ritmo Music",
-          "url": "https://open.spotify.com/artist/4EVLaDN05KZf6TJXhHoWUi"
         }
       ],
       "duration_ms": 202496,

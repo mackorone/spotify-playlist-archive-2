@@ -2,7 +2,7 @@
 
 ### [This Is Los Alegres De Teran](https://open.spotify.com/playlist/37i9dQZF1DZ06evO29E6gJ)
 
-> This is Los Alegres De Teran\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 126 songs - 5 hr 52 min
 

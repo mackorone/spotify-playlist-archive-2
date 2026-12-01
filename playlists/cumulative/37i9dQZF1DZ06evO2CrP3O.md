@@ -2,7 +2,7 @@
 
 ### [This Is Blondie](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2CrP3O)
 
-> This is Blondie\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 79 songs - 4 hr 46 min
 

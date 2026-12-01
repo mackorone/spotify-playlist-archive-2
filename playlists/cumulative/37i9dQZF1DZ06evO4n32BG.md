@@ -2,7 +2,7 @@
 
 ### [This Is Hannah Montana](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4n32BG)
 
-> This is Hannah Montana\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 37 songs - 2 hr 1 min
 

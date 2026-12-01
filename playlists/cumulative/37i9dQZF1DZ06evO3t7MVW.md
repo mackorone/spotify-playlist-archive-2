@@ -2,7 +2,7 @@
 
 ### [This Is Stick Figure](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3t7MVW)
 
-> This is Stick Figure\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 75 songs - 5 hr 2 min
 

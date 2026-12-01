@@ -4,7 +4,7 @@
 
 > The best new tracks in metal, hard rock, and all things heavy\. Cover: PeelingFlesh
 
-13,019 songs - 35 day 22 hr 15 min
+13,020 songs - 35 day 22 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -671,6 +671,7 @@
 | [Antagonist](https://open.spotify.com/track/1pb9Dh7IBNCgWQEGqfu7wa) | [Brightshade](https://open.spotify.com/artist/3xD23IVaOt1eLjqnGxer3q) | [Antagonist](https://open.spotify.com/album/40GFB8BOYm2oaGJsPr68l4) | 3:10 | 2026-05-29 | 2026-06-19 |
 | [Antagonist](https://open.spotify.com/track/5ZZ9610zQACdtDz00dnzVK) | [Make Way for Man](https://open.spotify.com/artist/6SlO6pKq2xARAFpqwBLQMo), [Rob Davies](https://open.spotify.com/artist/3kqkG8Bw85302O8MTo6ffh) | [Antagonist](https://open.spotify.com/album/11rGNkvBAdAp2mBbURBmYL) | 3:15 | 2022-06-10 | 2022-06-17 |
 | [ANTAGONIST RETURNS](https://open.spotify.com/track/2tCwpWtQsAFGafn1tZCcfm) | [The Worst of Us](https://open.spotify.com/artist/42VxcSRld3QR7Rmv7m97RW), [ALEX](https://open.spotify.com/artist/65sChHf6etCvSFdXn8NPUO), [TOKYO ROSE](https://open.spotify.com/artist/3kwoPkICT4iPkNjr6mL13N), [THE AKUMA](https://open.spotify.com/artist/20kxwZ3KtZExRwq4s9IXZW) | [ANTAGONIST RETURNS](https://open.spotify.com/album/1Y1gza8GXGUTuwYgZK0EWb) | 3:37 | 2023-03-03 | 2023-03-11 |
+| [Antarabhūt Prakṛiti](https://open.spotify.com/track/6ZtDQpSlnhSYwM5hIa4FdX) | [Infant Annihilator](https://open.spotify.com/artist/6eSSPyqys0J4j0kdi3hFrR) | [The Tale of The SPICE Begins...](https://open.spotify.com/album/6NYiTLpNnP3QFIcguqOAt2) | 6:27 | 2026-12-01 |  |
 | [Anthem](https://open.spotify.com/track/2EhGlBRKtUPGMmYExttUvZ) | [Caliban](https://open.spotify.com/artist/1oeo6cC9Fqa2bxxv67qBQL) | [Back From Hell \(Deluxe Edition\)](https://open.spotify.com/album/7nwQfItjbpszGimiCfZPAs) | 4:17 | 2025-12-12 | 2026-01-17 |
 | [Anthem](https://open.spotify.com/track/3LTQnQaQMOpyWGQFQhGHtc) | [Eclipse](https://open.spotify.com/artist/23ajwxFk5RBpPERZrcjHUr) | [Megalomanium](https://open.spotify.com/album/2LRRHrlIYIom1F9lTgVEoo) | 3:25 | 2023-09-01 | 2023-09-09 |
 | [Anthem](https://open.spotify.com/track/2x9tCNHFCtsYIPFmFT7XqS) | [Sable Hills](https://open.spotify.com/artist/5mm28xbkq6ve1l63dXo7Cn) | [Anthem](https://open.spotify.com/album/2DtjxxVgPbOKz3t2cQ7HVQ) | 2:55 | 2024-06-21 | 2024-06-29 |

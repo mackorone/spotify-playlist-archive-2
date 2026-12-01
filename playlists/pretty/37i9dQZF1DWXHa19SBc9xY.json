@@ -1,6 +1,6 @@
 {
   "description": "M\u00fasica brasileira e as cores de um p\u00f4r do sol para completar o seu dia.",
-  "num_followers": 130653,
+  "num_followers": 130665,
   "original_name": "P\u00f4r do sol na areia",
   "owner": {
     "name": "Spotify",
@@ -1159,26 +1159,6 @@
     {
       "added_at": "2026-06-17 15:55:41",
       "album": {
-        "name": "Com Certeza",
-        "url": "https://open.spotify.com/album/7HVtEonGWnyiHww5TAfLB7"
-      },
-      "artists": [
-        {
-          "name": "Mariana Coelho",
-          "url": "https://open.spotify.com/artist/39dsFcF29ENLVm7zRQuQAv"
-        },
-        {
-          "name": "Zeider",
-          "url": "https://open.spotify.com/artist/6r9jXjPwsd3OP4aCSfYRhW"
-        }
-      ],
-      "duration_ms": 212750,
-      "name": "Com Certeza",
-      "url": "https://open.spotify.com/track/1HaLubyTPui15s30qxr6eI"
-    },
-    {
-      "added_at": "2026-06-17 15:55:41",
-      "album": {
         "name": "Te Quero Aqui",
         "url": "https://open.spotify.com/album/3erkKxOFo7ucsj00jXVPxb"
       },
@@ -1195,6 +1175,26 @@
       "duration_ms": 170587,
       "name": "Te Quero Aqui",
       "url": "https://open.spotify.com/track/2P0jzfZ5w8vkMP7OfWIlF3"
+    },
+    {
+      "added_at": "2026-06-17 15:55:41",
+      "album": {
+        "name": "Com Certeza",
+        "url": "https://open.spotify.com/album/7HVtEonGWnyiHww5TAfLB7"
+      },
+      "artists": [
+        {
+          "name": "Mariana Coelho",
+          "url": "https://open.spotify.com/artist/39dsFcF29ENLVm7zRQuQAv"
+        },
+        {
+          "name": "Zeider",
+          "url": "https://open.spotify.com/artist/6r9jXjPwsd3OP4aCSfYRhW"
+        }
+      ],
+      "duration_ms": 212750,
+      "name": "Com Certeza",
+      "url": "https://open.spotify.com/track/1HaLubyTPui15s30qxr6eI"
     },
     {
       "added_at": "2026-06-17 15:55:41",

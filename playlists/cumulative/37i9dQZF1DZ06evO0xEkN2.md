@@ -2,7 +2,7 @@
 
 ### [This Is Panteon Rococo](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xEkN2)
 
-> This is Panteon Rococo\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 89 songs - 5 hr 40 min
 

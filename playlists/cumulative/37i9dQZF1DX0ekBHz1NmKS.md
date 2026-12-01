@@ -4,7 +4,7 @@
 
 > En samling av de bästa svenska låtarna just nu.
 
-2,442 songs - 5 day 6 hr 32 min
+2,443 songs - 5 day 6 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -943,6 +943,7 @@
 | [Hooked On A Feeling \- Spotify Singles](https://open.spotify.com/track/7t8vTwXLc7EZqTo9t88LTH) | [The Hives](https://open.spotify.com/artist/4DToQR3aKrHQSSRzSz8Nzt) | [Hooked On A Feeling \- Spotify Singles](https://open.spotify.com/album/4jlPlNZFyZa1bCFRp2N7fn) | 2:14 | 2024-05-23 | 2024-06-21 |
 | [Hopeless Guy](https://open.spotify.com/track/310HpOa9DdOfpOTpD3idYL) | [JUNG](https://open.spotify.com/artist/1OHba9a2SK2KcJmJgkGQZO) | [Hopeless Guy](https://open.spotify.com/album/1cw7txjn6mYZeY0LqZN8M4) | 4:03 | 2024-02-22 | 2024-04-12 |
 | [Hopeless Nights](https://open.spotify.com/track/5TY0XNtRvhIC98vNIs3ceO) | [Hannes Aitman](https://open.spotify.com/artist/1c4LDWC8eotoBU95E0YJef) | [Hopeless Nights](https://open.spotify.com/album/6TLQv3LqpXWZfNQfNZPf9r) | 2:50 | 2024-03-14 | 2024-04-26 |
+| [Hoppas att du ser mig nu](https://open.spotify.com/track/38F0nWYt1iCHhMOdT3jN6s) | [Moa & Ines](https://open.spotify.com/artist/6qR4UCMpLUw5gmExu8SyBn) | [Hoppas att du ser mig nu](https://open.spotify.com/album/3AV8l9TqRbibv3D6sBecJt) | 3:23 | 2026-11-26 |  |
 | [Hoppas att jag gjorde allt jag kan](https://open.spotify.com/track/6msOfq0hbXa5pbqlVFhgj0) | [Thomas Stenström](https://open.spotify.com/artist/2DWNa2o3BbsIHeBq7Iu6E7) | [Superlativ 97](https://open.spotify.com/album/3bgfgOYm533nhDX9Dbp1Bu) | 3:54 | 2023-10-13 | 2024-01-26 |
 | [Hoppas du mår bra](https://open.spotify.com/track/7FUXC8AnXYjpQrBHX5wqlA) | [Klara Almström](https://open.spotify.com/artist/2xUZsZaMqJSqpxIoTJl9D3) | [Hoppas du mår bra](https://open.spotify.com/album/3gSVVZjJ5EwrkqReBk6ff4) | 3:16 | 2024-06-13 | 2024-08-16 |
 | [Hora Madonna](https://open.spotify.com/track/47L8MluywBkWDA0HdgoeYC) | [Agnes Matsdotter](https://open.spotify.com/artist/6C0HjwmlFfHqrpxeQctQWi) | [Hora Madonna](https://open.spotify.com/album/2qg2ETnqeEuJxBWltrHueo) | 2:57 | 2024-02-08 | 2024-03-16 |
@@ -1540,7 +1541,7 @@
 | [När vinden blåser kallt](https://open.spotify.com/track/6YWDey7OfpF1UE6FD9aywI) | [Albin Johnsén](https://open.spotify.com/artist/6IfZesOI3vKCZy8pjzVknj), [William Segerdahl](https://open.spotify.com/artist/7h3jPDAAlfXOhid0q360Hh) | [När vinden blåser kallt](https://open.spotify.com/album/7gyuvekH6RECOct1BH4PKM) | 2:37 | 2022-05-20 | 2023-01-25 |
 | [Nära](https://open.spotify.com/track/2TG32mRqjRyu3m6HV7mYwk) | [UPPENBARA](https://open.spotify.com/artist/43blp0I6QmWnZmDW7yW9E7) | [Nära](https://open.spotify.com/album/35Bhcus7vIYWZAgQWELT40) | 2:25 | 2024-01-25 | 2024-02-23 |
 | [Nära dig](https://open.spotify.com/track/7iqKOoVK1vSUMbQ6WFdTDK) | [Anna Ternheim](https://open.spotify.com/artist/6xSTQT32ZxLQPe37QIC308) | [Nära dig](https://open.spotify.com/album/1rCpE2GysqULXRbD2tdgYs) | 2:42 | 2024-08-22 | 2025-02-19 |
-| [nära nåt så bra](https://open.spotify.com/track/314slNVWu8k7xw773zLLIu) | [Hanna Ferm](https://open.spotify.com/artist/2xQUbkvQFCU8DpdBFbMfLq) | [ett minne i taget](https://open.spotify.com/album/5r46KvNGLqpJ2YNPuEvUW7) | 3:06 | 2026-05-21 |  |
+| [nära nåt så bra](https://open.spotify.com/track/314slNVWu8k7xw773zLLIu) | [Hanna Ferm](https://open.spotify.com/artist/2xQUbkvQFCU8DpdBFbMfLq) | [ett minne i taget](https://open.spotify.com/album/5r46KvNGLqpJ2YNPuEvUW7) | 3:06 | 2026-05-21 | 2026-12-01 |
 | [Närmare då](https://open.spotify.com/track/49Qy5M3x7tpPPeHKJ4O6TU) | [Theo](https://open.spotify.com/artist/5vBoU7A2kwbTXyUPZK5Gq1) | [Närmare då](https://open.spotify.com/album/2oiwnIWZCXGX7b3NwwJwJY) | 2:51 | 2025-01-09 | 2025-05-23 |
 | [Nästa dag](https://open.spotify.com/track/0q5EhvrAo9zP1Qs10p3Uzc) | [noll2](https://open.spotify.com/artist/6goq2OWu3ncHBnpFtCZGHR) | [Nästa dag](https://open.spotify.com/album/6GRIajFbYcCsDvrOhrGLqx) | 2:32 | 2026-11-05 | 2026-11-20 |
 | [Nästan där \(men aldrig fri\)](https://open.spotify.com/track/2E05ZVK7zLOvrc383jqBE0) | [Björn Holmgren](https://open.spotify.com/artist/4bVT7xfHUEirpqkTXE3Z7F) | [Nästan där \(men aldrig fri\)](https://open.spotify.com/album/5YauyqJ0gzOYmj8G8zsx90) | 2:56 | 2025-06-12 | 2025-08-16 |

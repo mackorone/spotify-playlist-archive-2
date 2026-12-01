@@ -2,7 +2,7 @@
 
 ### [This Is BLØF](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0nIneM)
 
-> This is BLØF\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 57 songs - 3 hr 57 min
 

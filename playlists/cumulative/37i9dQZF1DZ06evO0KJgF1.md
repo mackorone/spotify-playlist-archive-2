@@ -2,7 +2,7 @@
 
 ### [This Is Siouxsie and the Banshees](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0KJgF1)
 
-> This is Siouxsie and the Banshees\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 57 songs - 3 hr 52 min
 

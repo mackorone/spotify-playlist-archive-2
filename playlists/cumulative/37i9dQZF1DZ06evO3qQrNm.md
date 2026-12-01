@@ -2,7 +2,7 @@
 
 ### [This Is RÜFÜS DU SOL](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3qQrNm)
 
-> This is RÜFÜS DU SOL\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 44 songs - 3 hr 33 min
 

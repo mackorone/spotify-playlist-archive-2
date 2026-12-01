@@ -2,7 +2,7 @@
 
 ### [This Is Victor Thompson](https://open.spotify.com/playlist/37i9dQZF1DZ06evO33hbTZ)
 
-> This is Victor Thompson\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 61 songs - 8 hr 8 min
 

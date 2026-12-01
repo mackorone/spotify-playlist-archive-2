@@ -2,7 +2,7 @@
 
 ### [This Is Gigi Perez](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0I24hF)
 
-> This is Gigi Perez\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 35 songs - 2 hr 17 min
 

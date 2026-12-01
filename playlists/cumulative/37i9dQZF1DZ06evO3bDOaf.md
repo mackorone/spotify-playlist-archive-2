@@ -2,7 +2,7 @@
 
 ### [This Is Liam Payne](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3bDOaf)
 
-> This is Liam Payne\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 17 songs - 53 min 53 sec
 

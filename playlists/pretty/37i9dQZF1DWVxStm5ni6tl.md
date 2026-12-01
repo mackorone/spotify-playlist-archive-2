@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVxStm5ni6tl.md) - [plain]
 
 > The best new music by independent artists and labels in Canada\. Updates every week\. Cover: Etienne Dufresne, Artwork: Isu Kim
 
-[Spotify](https://open.spotify.com/user/spotify) - 28,660 likes - 50 songs - 2 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 28,665 likes - 49 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -51,12 +51,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVxStm5ni6tl.md) - [plain]
 | 41 | [Réunir](https://open.spotify.com/track/53ZWTMIpYchWU6WIw5qK6R) | [Berlam](https://open.spotify.com/artist/6VX0JdAybG05A8AtuPYLwN), [prodbymennace](https://open.spotify.com/artist/7t620iSwiICX2FuM6Ja7bW) | [ESSENCE MUSIQUE 1](https://open.spotify.com/album/3wo0SoFfpZCyHjFACCEjQe) | 2:33 |
 | 42 | [IFYGF](https://open.spotify.com/track/6jYJYzfwvI8DUeHD4wP35R) | [Gen Laforce](https://open.spotify.com/artist/41V8rH3K84PmlhLSAf8NsS) | [IFYGF](https://open.spotify.com/album/02PMAdeF21U9rdrt08wWJv) | 2:22 |
 | 43 | [QUI ÇA?](https://open.spotify.com/track/1hD3tOT1zqOMgDFXeZ8K6u) | [Fyore](https://open.spotify.com/artist/1ujcXZpfDvq6knAHC6ouDk) | [FYORE](https://open.spotify.com/album/1KrbSKLGBi8VIbj9p2JesC) | 2:27 |
-| 44 | [dress up](https://open.spotify.com/track/0c2yvtjL14s5d3Yeqpe6Jf) | [rl](https://open.spotify.com/artist/2lEalpmzOYUIL5eoGNASVw) | [dress up](https://open.spotify.com/album/5URq0P4FkYeJ8Rh5XxRaB0) | 3:07 |
-| 45 | [Guérir les murs](https://open.spotify.com/track/2Ze68jGXk2L4MwY3up97cJ) | [Myriam Arseneau](https://open.spotify.com/artist/61KonBmFMFeGsMkrCDbao9) | [Il est partout](https://open.spotify.com/album/16yCjHaaw8ozp1dK9hcILe) | 4:01 |
-| 46 | [Endorphine](https://open.spotify.com/track/2COHOZm8EWjpmagCeaWWh1) | [Chaude Chaleur](https://open.spotify.com/artist/1mDSretn552shMdrXmhiuk) | [Chaude Chaleur](https://open.spotify.com/album/31l2G3mXDWRl3YZJnZ1aYM) | 2:57 |
-| 47 | [Thank You!](https://open.spotify.com/track/6FjG6kIJgw4gxt9DhQCu8E) | [Joey Rose](https://open.spotify.com/artist/5q7RXRaFu3MrsFrYR5lci3), [Ghostboyrj](https://open.spotify.com/artist/2JOM9U6c8ef5pDlJwHAbjO) | [Life's What You Make It \(DELUXE\)](https://open.spotify.com/album/4LVLpijPzV78yeqcByuSBL) | 1:38 |
-| 48 | [Centre](https://open.spotify.com/track/1iJBBxIZuJyny8stqgtwEG) | [STACKS](https://open.spotify.com/artist/0C9iFe882ieknG0D0D8dSy) | [NOISE MACHINE](https://open.spotify.com/album/0KCjwe8YMP1p91LSSHmXNO) | 4:23 |
-| 49 | [Give You Flowers](https://open.spotify.com/track/0GzPrpPNALa2HdzbpzDriP) | [Jasmine Kiara](https://open.spotify.com/artist/2kGdlxpCZxXsqJ9d5BqD5f) | [Baby, Is That You?](https://open.spotify.com/album/5GwOVIIj9fcvDc1o4a0uNX) | 2:27 |
-| 50 | [Keep It Together](https://open.spotify.com/track/5ByocDaHLsuz8TPjCbPvDc) | [Brandi Vezina](https://open.spotify.com/artist/4y3FWeoOu53s9YtdagtFdy) | [Keep It Together](https://open.spotify.com/album/2gnQWtpFeJsCKgBhKFrymh) | 3:46 |
+| 44 | [Guérir les murs](https://open.spotify.com/track/2Ze68jGXk2L4MwY3up97cJ) | [Myriam Arseneau](https://open.spotify.com/artist/61KonBmFMFeGsMkrCDbao9) | [Il est partout](https://open.spotify.com/album/16yCjHaaw8ozp1dK9hcILe) | 4:01 |
+| 45 | [Endorphine](https://open.spotify.com/track/2COHOZm8EWjpmagCeaWWh1) | [Chaude Chaleur](https://open.spotify.com/artist/1mDSretn552shMdrXmhiuk) | [Chaude Chaleur](https://open.spotify.com/album/31l2G3mXDWRl3YZJnZ1aYM) | 2:57 |
+| 46 | [Thank You!](https://open.spotify.com/track/6FjG6kIJgw4gxt9DhQCu8E) | [Joey Rose](https://open.spotify.com/artist/5q7RXRaFu3MrsFrYR5lci3), [Ghostboyrj](https://open.spotify.com/artist/2JOM9U6c8ef5pDlJwHAbjO) | [Life's What You Make It \(DELUXE\)](https://open.spotify.com/album/4LVLpijPzV78yeqcByuSBL) | 1:38 |
+| 47 | [Centre](https://open.spotify.com/track/1iJBBxIZuJyny8stqgtwEG) | [STACKS](https://open.spotify.com/artist/0C9iFe882ieknG0D0D8dSy) | [NOISE MACHINE](https://open.spotify.com/album/0KCjwe8YMP1p91LSSHmXNO) | 4:23 |
+| 48 | [Give You Flowers](https://open.spotify.com/track/0GzPrpPNALa2HdzbpzDriP) | [Jasmine Kiara](https://open.spotify.com/artist/2kGdlxpCZxXsqJ9d5BqD5f) | [Baby, Is That You?](https://open.spotify.com/album/5GwOVIIj9fcvDc1o4a0uNX) | 2:27 |
+| 49 | [Keep It Together](https://open.spotify.com/track/5ByocDaHLsuz8TPjCbPvDc) | [Brandi Vezina](https://open.spotify.com/artist/4y3FWeoOu53s9YtdagtFdy) | [Keep It Together](https://open.spotify.com/album/2gnQWtpFeJsCKgBhKFrymh) | 3:46 |
 
-Snapshot ID: `AAAAANE5bT3pPju1FuwtQbFNuLzEzIF3`
+Snapshot ID: `AAAAAHC6KWUNWOlpibOF6wfeSp2KIFNw`

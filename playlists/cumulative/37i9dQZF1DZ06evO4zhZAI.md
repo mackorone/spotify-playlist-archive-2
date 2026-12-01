@@ -2,7 +2,7 @@
 
 ### [This Is Erykah Badu](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4zhZAI)
 
-> This is Erykah Badu\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 44 songs - 3 hr 17 min
 

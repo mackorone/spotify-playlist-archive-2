@@ -4,7 +4,7 @@
 
 > 🚀 when ur love language is bpm 🚀  Cover: southstar
 
-878 songs - 2 day 3 hr 38 min
+879 songs - 2 day 3 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -586,6 +586,7 @@
 | [Orion](https://open.spotify.com/track/4hzClQdHVNaaz789S9imLy) | [Linds](https://open.spotify.com/artist/6ZGqNbBtVrSU2EgalYQksc) | [Orion](https://open.spotify.com/album/3kr4XGZEseLsgOCpRMSTVV) | 3:33 | 2026-10-23 | 2026-11-20 |
 | [Otra Vez](https://open.spotify.com/track/3GukgsOMMB3nONUcsU7QTH) | [two girls one mom](https://open.spotify.com/artist/6hzwbfr7hfwueNxlT1oeX3) | [Otra Vez](https://open.spotify.com/album/1o8DkowykOzFbde8O31YyX) | 2:41 | 2026-08-20 | 2026-09-04 |
 | [OUT OF THE DARK](https://open.spotify.com/track/2cCq2Zk6TVaT3SvirtrqwX) | [Lee Ann Roberts](https://open.spotify.com/artist/0vemAVjLY9Dbz229ZqRlT1) | [TAKE CONTROL](https://open.spotify.com/album/4mMdwapPzFx6Za6CAyib3X) | 2:46 | 2026-07-27 | 2026-08-07 |
+| [OV3RDRIVE](https://open.spotify.com/track/2KUqEOifI26492P82vZkb3) | [ECZODIA](https://open.spotify.com/artist/3EYdIeVPZ8IXT0Uiq7h0R2) | [OV3RDRIVE](https://open.spotify.com/album/5ZiurMUuAb1lxufMIA6ANg) | 4:30 | 2026-11-30 |  |
 | [P.A.R.T.Y.](https://open.spotify.com/track/6cdwuEuy9h42etVznXLTtd) | [Ramon Tapia](https://open.spotify.com/artist/5BFl4h5TXYSSJsCteTX3s1) | [P.A.R.T.Y.](https://open.spotify.com/album/0qYPyKXjit9qxZfehmx4xf) | 7:13 | 2023-03-10 | 2023-03-25 |
 | [P.U.M.P](https://open.spotify.com/track/0hvvdKqFRnOah2xujgGjX5) | [Shugz](https://open.spotify.com/artist/4tMlRT8e6fHXzLSbbVpvcV) | [P.U.M.P](https://open.spotify.com/album/1jrN04B30JmwpqDk3eofbQ) | 3:13 | 2026-03-19 | 2026-03-27 |
 | [PACKS](https://open.spotify.com/track/3418oOr3jVq1miS6BUDFCd) | [240 KM/H](https://open.spotify.com/artist/6sP8BgPjledPTxx2YJkliQ), [Kø:lab](https://open.spotify.com/artist/14HsByUX40hG0DvFDVT8pa) | [FAST LANE EP](https://open.spotify.com/album/26NWSSJ7uFULMLj0YKAwdB) | 3:19 | 2026-01-22 | 2026-02-06 |
@@ -796,7 +797,7 @@
 | [TO THE CLUB](https://open.spotify.com/track/4mcbdZwwH9FJige0KyrEf0) | [Elon Bass](https://open.spotify.com/artist/1aBNQ54UH1JJ2A0JgkaJHr) | [TO THE CLUB](https://open.spotify.com/album/35JglLF6BtTRj0x0CeIPbH) | 3:33 | 2026-02-05 | 2026-02-25 |
 | [tonight belongs to you](https://open.spotify.com/track/2WG0gMuRku7LfFObheSXID) | [Bissett](https://open.spotify.com/artist/4Mgx5TSeuT3wJwZYu6T7t7) | [tonight belongs to you](https://open.spotify.com/album/5oEWotsYKfSnkN6Hp11yMS) | 2:27 | 2023-03-10 | 2024-03-08 |
 | [Toro \(I Hate Models Speed Up Revival Edit of Andre VII RMX\)](https://open.spotify.com/track/1HIalwjo1TQVaB63BXbkQu) | [El Columpio Asesino](https://open.spotify.com/artist/7oXqKY12gSK5Q37dWZYWT0), [I Hate Models](https://open.spotify.com/artist/0KqSULB80ft2H3aFg6kJmN), [Andre VII](https://open.spotify.com/artist/6ydoTVyJn4VEKeRUeTtjFq) | [Toro \(I Hate Models Speed Up Revival Edit of Andre VII RMX\)](https://open.spotify.com/album/3J2Hrh8Zz20bTRTgKSBz60) | 6:11 | 2023-03-22 | 2024-10-14 |
-| [Toter Schmetterling](https://open.spotify.com/track/4LsYdWDeumtYjMndQVcA94) | [Klangkuenstler](https://open.spotify.com/artist/6H77vD9YyhyxHBTkRpbMBk), [Sant](https://open.spotify.com/artist/0mgoNP0DrkKktInN298H4u) | [Toter Schmetterling](https://open.spotify.com/album/4DE6Bmt5GNbm4up60YkXe2) | 3:53 | 2024-10-17 |  |
+| [Toter Schmetterling](https://open.spotify.com/track/4LsYdWDeumtYjMndQVcA94) | [Klangkuenstler](https://open.spotify.com/artist/6H77vD9YyhyxHBTkRpbMBk), [Sant](https://open.spotify.com/artist/0mgoNP0DrkKktInN298H4u) | [Toter Schmetterling](https://open.spotify.com/album/4DE6Bmt5GNbm4up60YkXe2) | 3:53 | 2024-10-17 | 2026-12-01 |
 | [Toter Schmetterling \- Single Edit](https://open.spotify.com/track/6IDywtwTrAkEsmJkPSNs27) | [Klangkuenstler](https://open.spotify.com/artist/6H77vD9YyhyxHBTkRpbMBk), [Sant](https://open.spotify.com/artist/0mgoNP0DrkKktInN298H4u) | [Toter Schmetterling](https://open.spotify.com/album/4TIt20JTmC6Vr99zuoSQlf) | 2:44 | 2025-09-18 |  |
 | [Touch My Body](https://open.spotify.com/track/0iUwIi7QYV7ecwiwx5pCgd) | [Marlon Hoffstadt](https://open.spotify.com/artist/0HHa7ZJZxUQlg5l2mB0N0f), [BIIANCO](https://open.spotify.com/artist/4Axsf7QVnPabbam5y6NwLt), [DJ Daddy Trance](https://open.spotify.com/artist/4lBSzo2LS8asEzoePv6VLM) | [Touch My Body](https://open.spotify.com/album/2sFc58O2JuDvjGT11Gzgli) | 2:45 | 2024-08-29 | 2024-09-17 |
 | [Touch My Body](https://open.spotify.com/track/4phMw5RRSbWpVWCBvOwsoO) | [NOTMYTYPE](https://open.spotify.com/artist/7hjdOgAfEdNYBGViGyy28U), [IGDA](https://open.spotify.com/artist/0ak1kXL9XCay4yQq9ha2U8) | [Touch My Body](https://open.spotify.com/album/22tKTbDZGkrXRp4VDUZmDH) | 4:01 | 2024-06-13 | 2024-10-26 |

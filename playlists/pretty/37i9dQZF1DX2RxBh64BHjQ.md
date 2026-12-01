@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2RxBh64BHjQ.md) - [plain]
 
 > The official voice of the next generation\. Cover: <a href="spotify:artist:1zEHBw7xQf0drXZagRkciU">Molly Santana</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,688,192 likes - 106 songs - 4 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,687,848 likes - 106 songs - 4 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Høliday](https://open.spotify.com/track/3UO4wZcDFhl5d2f2Qy4QHl) | [Molly Santana](https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU) | [Black Punk](https://open.spotify.com/album/2MsrhQ8K9Qc2l8AeSnAOJT) | 2:21 |
+| 1 | [Høliday](https://open.spotify.com/track/3UO4wZcDFhl5d2f2Qy4QHl) | [Molly Santana](https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU), [Tezzus](https://open.spotify.com/artist/3YQEnGNd8ooVyyhjnuwQIm), [diamond\*](https://open.spotify.com/artist/2U3bFzN7xGOhqdATusepqC) | [Black Punk](https://open.spotify.com/album/2MsrhQ8K9Qc2l8AeSnAOJT) | 2:21 |
 | 2 | [Subliminals](https://open.spotify.com/track/2u3kLqyJuBpiKjeguKOskX) | [Pz'](https://open.spotify.com/artist/1lLUEzsrrtS8LRMtg5xTGT), [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [Subliminals](https://open.spotify.com/album/1DqLBriOvyyDpCSLE9jRWd) | 3:02 |
 | 3 | [GTA](https://open.spotify.com/track/2hKgDLF3MSsZQ081R0NObj) | [PayGotti](https://open.spotify.com/artist/0LGKNkqCNnflIi35z00rGu) | [Can Y'all Hear Me Now?](https://open.spotify.com/album/4baagbo1DFP6xwup5lX2QP) | 3:10 |
 | 4 | [Color Blind](https://open.spotify.com/track/2l0xrqyddj2Wh6oSKitN1v) | [Belly Gang Kushington](https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI) | [GOOD DOPE SELL ITSELF](https://open.spotify.com/album/1klnZYqw7rMDLendqpetLm) | 2:42 |

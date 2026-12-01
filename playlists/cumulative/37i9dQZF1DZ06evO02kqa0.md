@@ -2,7 +2,7 @@
 
 ### [This Is Maria Callas](https://open.spotify.com/playlist/37i9dQZF1DZ06evO02kqa0)
 
-> This is Maria Callas\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 116 songs - 7 hr 58 min
 

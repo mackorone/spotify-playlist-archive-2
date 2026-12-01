@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 
 > This week's top new releases, including Sido, Aya Nakamura, Pronto, RnBoi, Jain, felix jaehn & many more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,557 likes - 99 songs - 4 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,553 likes - 99 songs - 4 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -66,7 +66,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 | 56 | [OUT OF MY MIND](https://open.spotify.com/track/4MXFcXnEb4JzG6h4vpiUWB) | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x), [Ye](https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq) | [OUT OF MY MIND](https://open.spotify.com/album/2AGYicRLaEgTE3eoe8CztA) | 1:46 |
 | 57 | [MAHALE](https://open.spotify.com/track/1SZxBejHesHRKSQ25p8B4Q) | [KALIM](https://open.spotify.com/artist/2NJWI8byqTSqDaJRnqJY2z), [Nizi19](https://open.spotify.com/artist/2IVvZIe3P9BMuCI6h48Bjg), [CANEY030](https://open.spotify.com/artist/0ZqNAlpzFTJI4tyK4UwJE2) | [MAHALE](https://open.spotify.com/album/0U9THFx1ArONpgKXNhqg6r) | 2:12 |
 | 58 | [Brightside](https://open.spotify.com/track/6Pwueha74fbbGekPmSqb7i) | [Joya Marleen](https://open.spotify.com/artist/4vaE77ooZ6reoKW8b7YTeb) | [Brightside](https://open.spotify.com/album/1uuxD7dOb65LqpNuJFnIfK) | 3:34 |
-| 59 | [Hell Yea](https://open.spotify.com/track/4WrAzuj4m5NvlqqRxPIDlm) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Parris Mitchell](https://open.spotify.com/artist/58cT4ua09AH5Le3Ch6Vy5p), [Waxmaster](https://open.spotify.com/artist/5Z53U9BFMK9ndmnMW4HHR7) | [Hell Yea](https://open.spotify.com/album/28eMh2dWGLcX1YikLZNQ9x) | 2:49 |
+| 59 | [Hell Yea \(feat\. Waxmaster\)](https://open.spotify.com/track/4WrAzuj4m5NvlqqRxPIDlm) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Parris Mitchell](https://open.spotify.com/artist/58cT4ua09AH5Le3Ch6Vy5p), [Waxmaster](https://open.spotify.com/artist/5Z53U9BFMK9ndmnMW4HHR7) | [Hell Yea \(feat\. Waxmaster\)](https://open.spotify.com/album/28eMh2dWGLcX1YikLZNQ9x) | 2:49 |
 | 60 | [YUKON](https://open.spotify.com/track/15aZzz29xWvydeWD0gcWaZ) | [PaulK](https://open.spotify.com/artist/721tVsXwxU1C96H1BQM5P6), [reezy](https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q) | [BONN NUIT](https://open.spotify.com/album/01XhLe4adlbjOEwPWYuxDJ) | 2:33 |
 | 61 | [Paradiso](https://open.spotify.com/track/2TSOOjGbiABNOHmYps1Wlw) | [Frida Gold](https://open.spotify.com/artist/1Q229kIsASlkUb3VBeQmIL) | [Paradiso](https://open.spotify.com/album/0cnVbaPWskjj8fmPj9IIhk) | 2:59 |
 | 62 | [SWIMMING POOL](https://open.spotify.com/track/2AKFaVG7U3HKsbPhreDegC) | [Pajel](https://open.spotify.com/artist/1bpI6QDUqmfKmV0Tlhj0Jm), [BILLA JOE](https://open.spotify.com/artist/72y6W9pGy97xTM44dwy3F6) | [SWIMMING POOL](https://open.spotify.com/album/6ZwsXr9HMzLXdwU7yI20u8) | 2:33 |

@@ -2,7 +2,7 @@
 
 ### [This Is Grupo Marca Registrada](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0H1xtM)
 
-> This is Grupo Marca Registrada\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 154 songs - 7 hr 57 min
 

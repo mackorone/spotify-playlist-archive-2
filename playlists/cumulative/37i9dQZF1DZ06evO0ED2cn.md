@@ -2,7 +2,7 @@
 
 ### [This Is Ho \- Kago Tea Time](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ED2cn)
 
-> This is Ho \- Kago Tea Time\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 54 songs - 3 hr 35 min
 

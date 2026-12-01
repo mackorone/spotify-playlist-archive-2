@@ -2,7 +2,7 @@
 
 ### [This Is The Clash](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2fKbHG)
 
-> This is The Clash\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 86 songs - 4 hr 54 min
 

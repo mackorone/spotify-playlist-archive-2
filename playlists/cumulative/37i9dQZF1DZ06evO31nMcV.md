@@ -2,7 +2,7 @@
 
 ### [This Is Alexis Ffrench](https://open.spotify.com/playlist/37i9dQZF1DZ06evO31nMcV)
 
-> This is Alexis Ffrench\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 107 songs - 5 hr 14 min
 

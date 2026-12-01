@@ -2,7 +2,7 @@
 
 ### [This Is Lil Nas X](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4kEIFJ)
 
-> This is Lil Nas X\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 48 songs - 2 hr 15 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Lil Baby](https://open.spotify.com/playlist/37i9dQZF1DZ06evO359MM7)
 
-> This is Lil Baby\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 150 songs - 7 hr 24 min
 

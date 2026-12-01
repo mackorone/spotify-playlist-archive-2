@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8XStIuaEA9J.md) - [plain]
 
 > 今、日本のティーンエイジャーに聴かれている話題曲をひとつのプレイリストに。Cover: KAITO
 
-[Spotify](https://open.spotify.com/user/spotify) - 206,240 likes - 70 songs - 3 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 206,246 likes - 70 songs - 3 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8XStIuaEA9J.md) - [plain]
 | 17 | [Lonely Night](https://open.spotify.com/track/5IaDSdgvQp003f4RAzr6Da) | [Stray Kids](https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE) | [SUIATSU](https://open.spotify.com/album/67DGuV6YAyUMj9JEv2QMIA) | 3:12 |
 | 18 | [Aurora](https://open.spotify.com/track/5ht69Xbfj12h1n6Nd12qaW) | [STARGLOW](https://open.spotify.com/artist/1iw2iFU0Tpq7xvkX4VZyfZ) | [Aurora](https://open.spotify.com/album/77i2hnrLLEg4T5GOFCXakR) | 3:41 |
 | 19 | [運命さがし](https://open.spotify.com/track/76lukrvGiAM7GBcjE4Gx4h) | [Macaroni Empitsu](https://open.spotify.com/artist/1t17z3vfuc82cxSDMrvryJ) | [運命さがし EP](https://open.spotify.com/album/2zOyV8uuxPW31rdXWokKyM) | 3:25 |
-| 20 | [さながらロンリー](https://open.spotify.com/track/4fksLHcbww26MwMJ2FdLqr) | [Aimyon](https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6) | [さながらロンリー](https://open.spotify.com/album/250LpstRy6HPHxPaABRjUm) | 3:03 |
+| 20 | [さながらロンリー](https://open.spotify.com/track/4fksLHcbww26MwMJ2FdLqr) | [Aimyon](https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6) | [さながらロンリー](https://open.spotify.com/album/250LpstRy6HPHxPaABRjUm) | 3:08 |
 | 21 | [遥かな最低](https://open.spotify.com/track/2cbW3GjH7KJKyl1ChHLAvT) | [indigo la End](https://open.spotify.com/artist/26ZBeXl5Gqr3TAv2itmyCU) | [遥かな最低](https://open.spotify.com/album/4rXkwiT8XLuYY6rzt0HCHA) | 4:44 |
 | 22 | [らびゅー](https://open.spotify.com/track/3Qb2QAsOn0GQEa3PF1YKRh) | [Tele](https://open.spotify.com/artist/2DesRdo7rppo0VC8cR3vsf) | [らびゅー](https://open.spotify.com/album/0YenLqMcpXDvgHM7QhLwMe) | 4:45 |
 | 23 | [エクレアボーイ](https://open.spotify.com/track/6DBEAEnL4qp0qtDetTqmqA) | [7co](https://open.spotify.com/artist/6NufSYYINeynKg28cGEB2p) | [エクレアボーイ](https://open.spotify.com/album/19i6IGxOToyYdRQl9PkGlt) | 2:50 |

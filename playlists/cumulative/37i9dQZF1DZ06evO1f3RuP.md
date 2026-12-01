@@ -2,7 +2,7 @@
 
 ### [This Is BAYLI](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1f3RuP)
 
-> This is BAYLI\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 57 songs - 2 hr 29 min
 

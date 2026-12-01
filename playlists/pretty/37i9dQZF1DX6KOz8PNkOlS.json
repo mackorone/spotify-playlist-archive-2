@@ -1,6 +1,6 @@
 {
   "description": "Transform your workspace into a cozy retreat with gentle tunes and warm vibes",
-  "num_followers": 595790,
+  "num_followers": 595836,
   "original_name": "Soft Office",
   "owner": {
     "name": "Spotify",
@@ -195,18 +195,26 @@
     {
       "added_at": "2026-11-06 06:00:07",
       "album": {
-        "name": "Be Right Back",
-        "url": "https://open.spotify.com/album/7MbcxleVqx5qeZgXdw5FAi"
+        "name": "Slow Burn",
+        "url": "https://open.spotify.com/album/4OMrX6ldbZ3gvb0oXytTHb"
       },
       "artists": [
         {
-          "name": "Jorja Smith",
-          "url": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
+          "name": "Baby Rose",
+          "url": "https://open.spotify.com/artist/6Z4JcgqrqgysyHIPRtDIHo"
+        },
+        {
+          "name": "BADBADNOTGOOD",
+          "url": "https://open.spotify.com/artist/65dGLGjkw3UbddUg2GKQoZ"
+        },
+        {
+          "name": "Mereba",
+          "url": "https://open.spotify.com/artist/294lNTPZfdqyzt8qnxmFiL"
         }
       ],
-      "duration_ms": 204174,
-      "name": "Addicted",
-      "url": "https://open.spotify.com/track/778x5bolqJeICcrtSBNrko"
+      "duration_ms": 246836,
+      "name": "Caroline",
+      "url": "https://open.spotify.com/track/5SqHQPdRnsypIJEJNTspWE"
     },
     {
       "added_at": "2026-11-06 06:00:07",
@@ -231,26 +239,18 @@
     {
       "added_at": "2026-11-06 06:00:07",
       "album": {
-        "name": "Slow Burn",
-        "url": "https://open.spotify.com/album/4OMrX6ldbZ3gvb0oXytTHb"
+        "name": "Be Right Back",
+        "url": "https://open.spotify.com/album/7MbcxleVqx5qeZgXdw5FAi"
       },
       "artists": [
         {
-          "name": "Baby Rose",
-          "url": "https://open.spotify.com/artist/6Z4JcgqrqgysyHIPRtDIHo"
-        },
-        {
-          "name": "BADBADNOTGOOD",
-          "url": "https://open.spotify.com/artist/65dGLGjkw3UbddUg2GKQoZ"
-        },
-        {
-          "name": "Mereba",
-          "url": "https://open.spotify.com/artist/294lNTPZfdqyzt8qnxmFiL"
+          "name": "Jorja Smith",
+          "url": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
         }
       ],
-      "duration_ms": 246836,
-      "name": "Caroline",
-      "url": "https://open.spotify.com/track/5SqHQPdRnsypIJEJNTspWE"
+      "duration_ms": 204174,
+      "name": "Addicted",
+      "url": "https://open.spotify.com/track/778x5bolqJeICcrtSBNrko"
     },
     {
       "added_at": "2026-11-06 06:00:07",
@@ -867,22 +867,6 @@
     {
       "added_at": "2026-11-06 06:00:07",
       "album": {
-        "name": "XV A\u00d1OS DE REGGAE GORDO",
-        "url": "https://open.spotify.com/album/3at4JSF08mUQ9Pz8DznvWF"
-      },
-      "artists": [
-        {
-          "name": "Travelers All Stars",
-          "url": "https://open.spotify.com/artist/648TQGLrKzZRl8sxfcM6QH"
-        }
-      ],
-      "duration_ms": 170083,
-      "name": "Don\u00b4t Give Up",
-      "url": "https://open.spotify.com/track/3POhiweG6b0AEb07j2uiE2"
-    },
-    {
-      "added_at": "2026-11-06 06:00:07",
-      "album": {
         "name": "Notes from a Quiet Life",
         "url": "https://open.spotify.com/album/4HYukOf0RGN2YotkEsMCue"
       },
@@ -895,6 +879,22 @@
       "duration_ms": 176049,
       "name": "Wait on You",
       "url": "https://open.spotify.com/track/5LxSIqwKj8HAFsn2yZVm8O"
+    },
+    {
+      "added_at": "2026-11-06 06:00:07",
+      "album": {
+        "name": "XV A\u00d1OS DE REGGAE GORDO",
+        "url": "https://open.spotify.com/album/3at4JSF08mUQ9Pz8DznvWF"
+      },
+      "artists": [
+        {
+          "name": "Travelers All Stars",
+          "url": "https://open.spotify.com/artist/648TQGLrKzZRl8sxfcM6QH"
+        }
+      ],
+      "duration_ms": 170083,
+      "name": "Don\u00b4t Give Up",
+      "url": "https://open.spotify.com/track/3POhiweG6b0AEb07j2uiE2"
     },
     {
       "added_at": "2026-11-06 06:00:07",
@@ -1179,22 +1179,6 @@
     {
       "added_at": "2026-11-06 06:00:07",
       "album": {
-        "name": "Escrito en agua",
-        "url": "https://open.spotify.com/album/6TLRkXnt12XuN7eX3uXL36"
-      },
-      "artists": [
-        {
-          "name": "Diles que no me maten",
-          "url": "https://open.spotify.com/artist/22Gr8D6d3DlHfUYjbqtIev"
-        }
-      ],
-      "duration_ms": 149000,
-      "name": "Kil\u00f3metros dentro de un t\u00fanel",
-      "url": "https://open.spotify.com/track/6XAkbb88Yf7weHqu0ihB1P"
-    },
-    {
-      "added_at": "2026-11-06 06:00:07",
-      "album": {
         "name": "PHASOR",
         "url": "https://open.spotify.com/album/0iIfsqcMuRwzmseYvSZw9S"
       },
@@ -1207,6 +1191,22 @@
       "duration_ms": 224845,
       "name": "Colores Del Mar",
       "url": "https://open.spotify.com/track/0bYNCS0c6Uimpjcr2gswF0"
+    },
+    {
+      "added_at": "2026-11-06 06:00:07",
+      "album": {
+        "name": "Escrito en agua",
+        "url": "https://open.spotify.com/album/6TLRkXnt12XuN7eX3uXL36"
+      },
+      "artists": [
+        {
+          "name": "Diles que no me maten",
+          "url": "https://open.spotify.com/artist/22Gr8D6d3DlHfUYjbqtIev"
+        }
+      ],
+      "duration_ms": 149000,
+      "name": "Kil\u00f3metros dentro de un t\u00fanel",
+      "url": "https://open.spotify.com/track/6XAkbb88Yf7weHqu0ihB1P"
     },
     {
       "added_at": "2026-11-06 06:00:07",
@@ -1479,6 +1479,22 @@
     {
       "added_at": "2026-11-06 06:00:07",
       "album": {
+        "name": "Dallas",
+        "url": "https://open.spotify.com/album/2yd8sDDHD9Rzdefr3ZY8Nh"
+      },
+      "artists": [
+        {
+          "name": "L\u00e1zaro Crist\u00f3bal Comala",
+          "url": "https://open.spotify.com/artist/1EMhjuJCWlHrX2owpcwvTK"
+        }
+      ],
+      "duration_ms": 251583,
+      "name": "Dallas",
+      "url": "https://open.spotify.com/track/4DyV9fhLFynASWndwms2fz"
+    },
+    {
+      "added_at": "2026-11-06 06:00:07",
+      "album": {
         "name": "Matina",
         "url": "https://open.spotify.com/album/22Tb1zKcJiUELDEnSRA34A"
       },
@@ -1511,42 +1527,6 @@
     {
       "added_at": "2026-11-06 06:00:07",
       "album": {
-        "name": "Terra",
-        "url": "https://open.spotify.com/album/7g1USrooXeCD9I4DLHAZyW"
-      },
-      "artists": [
-        {
-          "name": "Nacho Maldonado",
-          "url": "https://open.spotify.com/artist/4K6VsMmNzvyjrkVFdncNRH"
-        },
-        {
-          "name": "Buhotronix",
-          "url": "https://open.spotify.com/artist/3yvoWOVO5YKnz6Id1Xyxe9"
-        }
-      ],
-      "duration_ms": 281000,
-      "name": "Coronado",
-      "url": "https://open.spotify.com/track/1KmB86Dw1mffqKuErR2pU9"
-    },
-    {
-      "added_at": "2026-11-06 06:00:07",
-      "album": {
-        "name": "Dallas",
-        "url": "https://open.spotify.com/album/2yd8sDDHD9Rzdefr3ZY8Nh"
-      },
-      "artists": [
-        {
-          "name": "L\u00e1zaro Crist\u00f3bal Comala",
-          "url": "https://open.spotify.com/artist/1EMhjuJCWlHrX2owpcwvTK"
-        }
-      ],
-      "duration_ms": 251583,
-      "name": "Dallas",
-      "url": "https://open.spotify.com/track/4DyV9fhLFynASWndwms2fz"
-    },
-    {
-      "added_at": "2026-11-06 06:00:07",
-      "album": {
         "name": "pop songs 2020",
         "url": "https://open.spotify.com/album/3aq7whJpYQjC5m2GGENivF"
       },
@@ -1567,6 +1547,26 @@
       "duration_ms": 207535,
       "name": "Black Light",
       "url": "https://open.spotify.com/track/0HIoqptSi0bei1EkpZ9FNT"
+    },
+    {
+      "added_at": "2026-11-06 06:00:07",
+      "album": {
+        "name": "Terra",
+        "url": "https://open.spotify.com/album/7g1USrooXeCD9I4DLHAZyW"
+      },
+      "artists": [
+        {
+          "name": "Nacho Maldonado",
+          "url": "https://open.spotify.com/artist/4K6VsMmNzvyjrkVFdncNRH"
+        },
+        {
+          "name": "Buhotronix",
+          "url": "https://open.spotify.com/artist/3yvoWOVO5YKnz6Id1Xyxe9"
+        }
+      ],
+      "duration_ms": 281000,
+      "name": "Coronado",
+      "url": "https://open.spotify.com/track/1KmB86Dw1mffqKuErR2pU9"
     },
     {
       "added_at": "2026-11-06 06:00:07",

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "This is Alessandro Cortini. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "name": "This Is Alessandro Cortini",
   "tracks": [
     {
@@ -1600,7 +1600,7 @@
       ],
       "date_added": "2023-02-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 216573,
       "name": "Inside Restricted Area 01",
       "url": "https://open.spotify.com/track/15tBrmd4jV9lRHCFtd4lDX"
@@ -3940,7 +3940,7 @@
       ],
       "date_added": "2022-06-05",
       "date_added_asterisk": false,
-      "date_removed": "2024-08-27",
+      "date_removed": null,
       "duration_ms": 73960,
       "name": "Winds in the Misty Ridge",
       "url": "https://open.spotify.com/track/3RmhZyWCQHnHBM2itlcMF4"

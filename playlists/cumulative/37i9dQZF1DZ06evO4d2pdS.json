@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-10-29",
-  "description": "This is Lakeyah. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "name": "This Is Lakeyah",
   "tracks": [
     {
@@ -228,7 +228,7 @@
       ],
       "date_added": "2022-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 111158,
       "name": "Basic",
       "url": "https://open.spotify.com/track/6Gl7QRLReR3soZaOSQuKpc"
@@ -1412,6 +1412,24 @@
       "duration_ms": 141512,
       "name": "Perfect",
       "url": "https://open.spotify.com/track/7nOkNaXqygqopH34aDBmUl"
+    },
+    {
+      "album": {
+        "name": "MORE MOTION",
+        "url": "https://open.spotify.com/album/7ayNgjApAzGWGceNTPUktR"
+      },
+      "artists": [
+        {
+          "name": "Lakeyah",
+          "url": "https://open.spotify.com/artist/77gMBvQ2frbQAPyCeoYGm7"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130430,
+      "name": "PLAN B (FREESTYLE)",
+      "url": "https://open.spotify.com/track/0nUUajmoNknjVWJoTLpWGe"
     },
     {
       "album": {

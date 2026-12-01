@@ -5303,7 +5303,7 @@
     },
     {
       "album": {
-        "name": "Gisteren Heeft zij mij Verlaten",
+        "name": "Gisteren Heeft Zij Mij Verlaten",
         "url": "https://open.spotify.com/album/3KW73pGx7n5poLKiNyytQ6"
       },
       "artists": [
@@ -6340,7 +6340,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 171778,
       "name": "Hoef Niet Te Weten",
       "url": "https://open.spotify.com/track/6SyHRSC7vcJBljdt7iUGMP"
@@ -6978,7 +6978,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 170943,
       "name": "Ik Heb Jou Niet Nodig",
       "url": "https://open.spotify.com/track/1rprZP3wW9p8G87SnX0Y5X"
@@ -7036,7 +7036,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 136255,
       "name": "Ik Hoor Niks Geks",
       "url": "https://open.spotify.com/track/5WBCWLvkVh8kWBLxUGQd67"
@@ -8268,6 +8268,24 @@
       "duration_ms": 178149,
       "name": "Ja Ik Wil",
       "url": "https://open.spotify.com/track/76yznMVcx5CevGyReKcfV5"
+    },
+    {
+      "album": {
+        "name": "Ja, Ja, JA!",
+        "url": "https://open.spotify.com/album/2SXqmET9EqTY2SRxxFkvXn"
+      },
+      "artists": [
+        {
+          "name": "Menzo Kortland",
+          "url": "https://open.spotify.com/artist/5JYcpYghE4LdLUgFxCLuS5"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151677,
+      "name": "Ja, Ja, JA!",
+      "url": "https://open.spotify.com/track/5GeLEHdoQ9IdhhwBM2U535"
     },
     {
       "album": {
@@ -10986,7 +11004,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 143202,
       "name": "Moe Van De Malibu",
       "url": "https://open.spotify.com/track/00evU5H08oLkwEWxUpu4jO"
@@ -11344,7 +11362,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 137478,
       "name": "Niet Nodig",
       "url": "https://open.spotify.com/track/0qkrcsLsXIczU8pGASpFuE"
@@ -14668,7 +14686,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 145837,
       "name": "Vloek van Barcelona",
       "url": "https://open.spotify.com/track/4uyFQbpIBFxWlRf3g5SDnd"

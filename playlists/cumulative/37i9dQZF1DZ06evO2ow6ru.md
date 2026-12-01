@@ -2,7 +2,7 @@
 
 ### [This Is All Time Low](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2ow6ru)
 
-> This is All Time Low\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 99 songs - 5 hr 17 min
 

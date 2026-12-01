@@ -2,31 +2,31 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXPoAK0p4FcE.md) - [plain]
 
 ### [อินดี้ศาสตร์ Indieology](https://open.spotify.com/playlist/37i9dQZF1DWXPoAK0p4FcE)
 
-> อินดี้ที่ปัง ต้องฟังอินดี้ศาสตร์! ศิลปิน: Blackbeans
+> อินดี้ที่ปัง ต้องฟังอินดี้ศาสตร์! ศิลปิน: loserpop
 
-[Spotify](https://open.spotify.com/user/spotify) - 142,636 likes - 50 songs - 3 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 142,634 likes - 50 songs - 3 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [กลัวว่าฉันจะไม่เสียใจ \(Fear\)](https://open.spotify.com/track/4ntIPuXf6DpvrZExXrn5QA) | [PURPEECH](https://open.spotify.com/artist/3xlC7Dw0uiwprXDHCU9SAu) | [กลัวว่าฉันจะไม่เสียใจ \(Fear\)](https://open.spotify.com/album/1Uwz9ZHd0kCz4cqxNCUs7K) | 4:47 |
 | 2 | [เดิมเดิม \(Once\)](https://open.spotify.com/track/4TqFl2pIoapHiNe6L7f998) | [LANDOKMAI](https://open.spotify.com/artist/4k22J4XE3nfRlv4IH7D5Vt) | [เดิมเดิม \(Once\)](https://open.spotify.com/album/5EcLwO8l0hJBaRHSGiCWHQ) | 3:59 |
-| 3 | [Stars](https://open.spotify.com/track/08614YUJvxwJ7ysSB26Uk4) | [Blackbeans](https://open.spotify.com/artist/3u45DFB1kjVXKwE14FKXCo) | [Stars](https://open.spotify.com/album/3ra4Ha17GKrY48DQokHNoz) | 4:05 |
-| 4 | [เธอล็อกมง](https://open.spotify.com/track/3DijwmPhyq5dx6QM4kYtTS) | [เรนิษรา](https://open.spotify.com/artist/2UmVsCJpQoAGPcaKbCyheW) | [เธอล็อกมง](https://open.spotify.com/album/4xVAbW898UZa1sdpEGQK3e) | 3:47 |
-| 5 | [พรภาวนา \(PRAY\)](https://open.spotify.com/track/4IrRw8f8Yv3unQD25sRTPR) | [Anatomy Rabbit](https://open.spotify.com/artist/73M9RjjrrKjXnf6Is6hNdg) | [พรภาวนา \(PRAY\)](https://open.spotify.com/album/4bzgqOjPI8y0326ZBrFLuY) | 3:30 |
-| 6 | [มนุษย์ต่างดาว \(WHO R U ? \)](https://open.spotify.com/track/2aOgahAZL1biEeqsSgIjJ2) | [QLER](https://open.spotify.com/artist/1P3bwZsaq5vobeBAmrsAFk) | [มนุษย์ต่างดาว \(WHO R U ? \)](https://open.spotify.com/album/0PdWNkrPQfsnCnidVY7YGf) | 4:28 |
-| 7 | [เหตุผลของเวลา \(We Met, We Parted\)](https://open.spotify.com/track/2ZdohVX9Cgsu1sgHrmgXKa) | [Whal & Dolph](https://open.spotify.com/artist/6f38IgFJNrepAhVQzVRSdh) | [BEACH BAR](https://open.spotify.com/album/2nJxaVqsaSXBjCN9pLJHVt) | 4:18 |
-| 8 | [ไม่มีวันไหนที่ไม่คิดถึง \(starlost.\)](https://open.spotify.com/track/2L54tWSpB5yeAYvienaKTT) | [PURPEECH](https://open.spotify.com/artist/3xlC7Dw0uiwprXDHCU9SAu) | [ไม่มีวันไหนที่ไม่คิดถึง \(starlost.\)](https://open.spotify.com/album/1JCH3jvq3lj4KeIpWwTj32) | 4:40 |
-| 9 | [เราอยากฟังเรื่องราวของเธอต่อ \(Ice Cream\)](https://open.spotify.com/track/6I5g4bWAeHWkXjANWpliCd) | [\_less](https://open.spotify.com/artist/16XaZ9bhtFCLUow2Z1Y7Of) | [\_สวมหน้ากากเข้าหากัน](https://open.spotify.com/album/5njshrmSpOPplfq5QMOM0Q) | 3:22 |
-| 10 | [พอแล้วหัวใจ \(Blue\)](https://open.spotify.com/track/4g5t8c9vJSDXJ9i4si5cfS) | [Uncle Ben](https://open.spotify.com/artist/7lhxw2OpjLMGTrlUobUN3F) | [พอแล้วหัวใจ \(Blue\)](https://open.spotify.com/album/4puC3AE6IdsEnAobhKL1rC) | 4:44 |
+| 3 | [Trip](https://open.spotify.com/track/21ZrZNVs5O7QmebYR0q7b8) | [loserpop](https://open.spotify.com/artist/4BI5Vr4SPJSKI0ofzhlsLV), [SCRUBB](https://open.spotify.com/artist/3zSMaWnvUzyNlOW0Tj2s4N) | [Trip](https://open.spotify.com/album/2KJMyweSpKCHty9diQEYIL) | 5:03 |
+| 4 | [Stars](https://open.spotify.com/track/08614YUJvxwJ7ysSB26Uk4) | [Blackbeans](https://open.spotify.com/artist/3u45DFB1kjVXKwE14FKXCo) | [Stars](https://open.spotify.com/album/3ra4Ha17GKrY48DQokHNoz) | 4:05 |
+| 5 | [รักหน่อย \(Started\)](https://open.spotify.com/track/2C8MUBnz1Yjdpa5mHXoZCu) | [PURPEECH](https://open.spotify.com/artist/3xlC7Dw0uiwprXDHCU9SAu) | [รักหน่อย \(Started\)](https://open.spotify.com/album/5muEx1to2rKKhKDg25h6S0) | 4:24 |
+| 6 | [พรภาวนา \(PRAY\)](https://open.spotify.com/track/4IrRw8f8Yv3unQD25sRTPR) | [Anatomy Rabbit](https://open.spotify.com/artist/73M9RjjrrKjXnf6Is6hNdg) | [พรภาวนา \(PRAY\)](https://open.spotify.com/album/4bzgqOjPI8y0326ZBrFLuY) | 3:30 |
+| 7 | [เหลือเพียงน้ำตา \(Still\)](https://open.spotify.com/track/3aC89xDVpVaWO1bsyB2ve9) | [LEMONY](https://open.spotify.com/artist/5cetvYPbzGsnkRZdL4hre2) | [เหลือเพียงน้ำตา \(Still\)](https://open.spotify.com/album/2Owk8P2a8sq6pHALgDP749) | 3:39 |
+| 8 | [มนุษย์ต่างดาว \(WHO R U ? \)](https://open.spotify.com/track/2aOgahAZL1biEeqsSgIjJ2) | [QLER](https://open.spotify.com/artist/1P3bwZsaq5vobeBAmrsAFk) | [มนุษย์ต่างดาว \(WHO R U ? \)](https://open.spotify.com/album/0PdWNkrPQfsnCnidVY7YGf) | 4:28 |
+| 9 | [ดวงดาวแห่งรัก](https://open.spotify.com/track/3DizXflSx3dC4fl8fyu3h8) | [Newery](https://open.spotify.com/artist/2ztuZ95DKP7O7DDAxCKYen) | [ดวงดาวแห่งรัก](https://open.spotify.com/album/70418WtsP84XCMocNb6c6R) | 4:33 |
+| 10 | [ไม่มีวันไหนที่ไม่คิดถึง \(starlost.\)](https://open.spotify.com/track/2L54tWSpB5yeAYvienaKTT) | [PURPEECH](https://open.spotify.com/artist/3xlC7Dw0uiwprXDHCU9SAu) | [ไม่มีวันไหนที่ไม่คิดถึง \(starlost.\)](https://open.spotify.com/album/1JCH3jvq3lj4KeIpWwTj32) | 4:40 |
 | 11 | [เหมือนเธอไม่เคยจาก \(missing\) \[feat\. Anatomy Rabbit\]](https://open.spotify.com/track/3DWsZ2HoLoqGTp7YrCYwoh) | [AYLA's](https://open.spotify.com/artist/2XiaPu2j4nBMhF8pIlt6Bk), [Anatomy Rabbit](https://open.spotify.com/artist/73M9RjjrrKjXnf6Is6hNdg) | [เหมือนเธอไม่เคยจาก \(missing\) \[feat\. Anatomy Rabbit\]](https://open.spotify.com/album/23fqjl4BuIVzTcLEQCdU45) | 4:05 |
-| 12 | [Sometimes](https://open.spotify.com/track/25ip7ASFEwNGVWW0UVOF4P) | [Blackbeans](https://open.spotify.com/artist/3u45DFB1kjVXKwE14FKXCo) | [Sometimes](https://open.spotify.com/album/1wyke9pTPOO4l2KN8KhhgK) | 4:02 |
-| 13 | [ผู้ไม่หวังดี](https://open.spotify.com/track/1LANjQgBx2gec5iC1Y0YrV) | [Moving and Cut](https://open.spotify.com/artist/4Ay4SXrEtSvyImMWgFeFZ3) | [ผู้ไม่หวังดี](https://open.spotify.com/album/6TAJHGXAwz7m3eK0991Af7) | 3:43 |
-| 14 | [speak no evil](https://open.spotify.com/track/1aqDEC2IbLAMdBMXUTNG8K) | [YEW](https://open.spotify.com/artist/2xsBUJ327d3iC1LvL5hYrQ) | [Second Nature](https://open.spotify.com/album/4Lmd2hsv8w6daSmOdnti8q) | 2:58 |
-| 15 | [ตั้งแต่วันนั้น \(Remained\)](https://open.spotify.com/track/6ZtGGldlHEWeRxB1MEt0RN) | [Monomania](https://open.spotify.com/artist/4EaLkY9y2jtjVIUjpGNK2z) | [ตั้งแต่วันนั้น \(Remained\)](https://open.spotify.com/album/7f3DLO02e6Pa5ueQsGl4vV) | 4:41 |
-| 16 | [โปรดออกไปจากฝัน \(sweet nightmare\)](https://open.spotify.com/track/5oWSGGdlWExRTL0PEMlJTU) | [The White Hair Cut](https://open.spotify.com/artist/2uL9cdYQwaJbvudGv4VxOc) | [Second Hand Store](https://open.spotify.com/album/4ehCfNCFuND4oRScDH4mH1) | 3:14 |
-| 17 | [รักอยู่ \(linger\)](https://open.spotify.com/track/5joUZVyzfFEnfDAOQCOt0X) | [LANDOKMAI](https://open.spotify.com/artist/4k22J4XE3nfRlv4IH7D5Vt) | [Yesterday's Town](https://open.spotify.com/album/2M1M2ILdah6R0VsHA65ePI) | 4:07 |
-| 18 | [เบลออย่างชัดเจน](https://open.spotify.com/track/1x6FUEXXdbGF8vnVlhFo85) | [CORNBOI](https://open.spotify.com/artist/1OgywX1Q6OWOoGNmChavLi) | [DRIVE\-IN THEATER, Pt\. 2](https://open.spotify.com/album/2CXH90ZkZYFPp1zlX6FTDk) | 4:50 |
-| 19 | [Angel](https://open.spotify.com/track/40xe67pm9qIBfpCmN54dm9) | [Stoondio](https://open.spotify.com/artist/1aVt6mMj51qleWROhksK8J) | [Angel](https://open.spotify.com/album/50ijriMtPab2A2JLFnDhEJ) | 2:49 |
+| 12 | [เหตุผลของเวลา \(We Met, We Parted\)](https://open.spotify.com/track/2ZdohVX9Cgsu1sgHrmgXKa) | [Whal & Dolph](https://open.spotify.com/artist/6f38IgFJNrepAhVQzVRSdh) | [BEACH BAR](https://open.spotify.com/album/2nJxaVqsaSXBjCN9pLJHVt) | 4:18 |
+| 13 | [เราอยากฟังเรื่องราวของเธอต่อ \(Ice Cream\)](https://open.spotify.com/track/6I5g4bWAeHWkXjANWpliCd) | [\_less](https://open.spotify.com/artist/16XaZ9bhtFCLUow2Z1Y7Of) | [\_สวมหน้ากากเข้าหากัน](https://open.spotify.com/album/5njshrmSpOPplfq5QMOM0Q) | 3:22 |
+| 14 | [พอแล้วหัวใจ \(Blue\)](https://open.spotify.com/track/4g5t8c9vJSDXJ9i4si5cfS) | [Uncle Ben](https://open.spotify.com/artist/7lhxw2OpjLMGTrlUobUN3F) | [พอแล้วหัวใจ \(Blue\)](https://open.spotify.com/album/4puC3AE6IdsEnAobhKL1rC) | 4:44 |
+| 15 | [Sometimes](https://open.spotify.com/track/25ip7ASFEwNGVWW0UVOF4P) | [Blackbeans](https://open.spotify.com/artist/3u45DFB1kjVXKwE14FKXCo) | [Sometimes](https://open.spotify.com/album/1wyke9pTPOO4l2KN8KhhgK) | 4:02 |
+| 16 | [ผู้ไม่หวังดี](https://open.spotify.com/track/1LANjQgBx2gec5iC1Y0YrV) | [Moving and Cut](https://open.spotify.com/artist/4Ay4SXrEtSvyImMWgFeFZ3) | [ผู้ไม่หวังดี](https://open.spotify.com/album/6TAJHGXAwz7m3eK0991Af7) | 3:43 |
+| 17 | [speak no evil](https://open.spotify.com/track/1aqDEC2IbLAMdBMXUTNG8K) | [YEW](https://open.spotify.com/artist/2xsBUJ327d3iC1LvL5hYrQ) | [Second Nature](https://open.spotify.com/album/4Lmd2hsv8w6daSmOdnti8q) | 2:58 |
+| 18 | [ตั้งแต่วันนั้น \(Remained\)](https://open.spotify.com/track/6ZtGGldlHEWeRxB1MEt0RN) | [Monomania](https://open.spotify.com/artist/4EaLkY9y2jtjVIUjpGNK2z) | [ตั้งแต่วันนั้น \(Remained\)](https://open.spotify.com/album/7f3DLO02e6Pa5ueQsGl4vV) | 4:41 |
+| 19 | [รักอยู่ \(linger\)](https://open.spotify.com/track/5joUZVyzfFEnfDAOQCOt0X) | [LANDOKMAI](https://open.spotify.com/artist/4k22J4XE3nfRlv4IH7D5Vt) | [Yesterday's Town](https://open.spotify.com/album/2M1M2ILdah6R0VsHA65ePI) | 4:07 |
 | 20 | [เมื่อถูกค้นพบ \(Finally She Found.\)](https://open.spotify.com/track/7q9cMJ0oDZFZSnqatZNabo) | [FREEHAND](https://open.spotify.com/artist/5zBAiLz5CVwrgeA7UGQZli) | [เมื่อถูกค้นพบ \(Finally She Found.\)](https://open.spotify.com/album/5u0Pz8t52IOj4J7R3wsKlm) | 3:59 |
 | 21 | [ไม่ต้องเดินลำพัง](https://open.spotify.com/track/0F9ObI9vjZ6ywBydkMb1LK) | [The White Hair Cut](https://open.spotify.com/artist/2uL9cdYQwaJbvudGv4VxOc) | [ไม่ต้องเดินลำพัง](https://open.spotify.com/album/0myDA3wNrNcUX12Q9AtMql) | 3:17 |
 | 22 | [ดั่งถูกกำหนดไว้ \( The Moment \)](https://open.spotify.com/track/3s5fZynFonUi3KtB1fQrRM) | [Safeplanet](https://open.spotify.com/artist/1DsSoeOUg0YS2hl2czNcbw) | [ดั่งถูกกำหนดไว้ \( The Moment \)](https://open.spotify.com/album/4WmPgsX2Ry61WTPfHR49Iw) | 3:34 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXPoAK0p4FcE.md) - [plain]
 | 49 | [ฉันจะไปหาเธอ \(Head in the Clouds\)](https://open.spotify.com/track/4QwGxSTyjtkZlzZmTqJH5U) | [Television off](https://open.spotify.com/artist/1KmzHN004Sm7O5pqRmh9hA) | [ฉันจะไปหาเธอ \(Head in the Clouds\)](https://open.spotify.com/album/0tMYTIQIbNZrdC5BMQ4fbJ) | 4:45 |
 | 50 | [44°](https://open.spotify.com/track/0mD5TlcL7lW0RTKQZ96xQt) | [loserpop](https://open.spotify.com/artist/4BI5Vr4SPJSKI0ofzhlsLV) | [44°](https://open.spotify.com/album/3eonmP625PaZ1uQUAycanz) | 4:38 |
 
-Snapshot ID: `AAAAAOpQ5IQsxQZUa4H0A3ImaUySZD0A`
+Snapshot ID: `AAAAAJmVDe2q/uxRMXLKZeShHz4tILcc`

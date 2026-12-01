@@ -2,7 +2,7 @@
 
 ### [This Is BigXthaPlug](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3NkkHT)
 
-> This is BigXthaPlug\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 93 songs - 3 hr 59 min
 

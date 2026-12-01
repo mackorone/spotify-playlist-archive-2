@@ -2,7 +2,7 @@
 
 ### [This Is Sinéad O'Connor](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2BYpQY)
 
-> This is Sinéad O'Connor\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 60 songs - 4 hr 39 min
 

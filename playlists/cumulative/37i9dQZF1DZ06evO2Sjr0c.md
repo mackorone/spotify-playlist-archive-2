@@ -2,7 +2,7 @@
 
 ### [This Is Grateful Dead](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Sjr0c)
 
-> This is Grateful Dead\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 66 songs - 5 hr 57 min
 

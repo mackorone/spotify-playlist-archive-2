@@ -2,7 +2,7 @@
 
 ### [This Is Engel Montaz](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xF9W9)
 
-> This is Engel Montaz\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 143 songs - 7 hr 27 min
 

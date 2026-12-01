@@ -2,7 +2,7 @@
 
 ### [This Is Zona Ganjah](https://open.spotify.com/playlist/37i9dQZF1DZ06evO24f0z5)
 
-> This is Zona Ganjah\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 188 songs - 11 hr 49 min
 

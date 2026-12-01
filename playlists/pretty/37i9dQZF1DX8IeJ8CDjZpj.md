@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8IeJ8CDjZpj.md) - [plain]
 
 > boot cut, extra heavy el almidón y el sombrero que no falte\. Secretto en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 91,080 likes - 125 songs - 6 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 91,068 likes - 125 songs - 6 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8IeJ8CDjZpj.md) - [plain]
 | 10 | [Sin Ti](https://open.spotify.com/track/4LPNlYouyfk0R2kvIiVWgB) | [LOS DOS DE TAMAULIPAS](https://open.spotify.com/artist/77Zc5MMUIMJriEDAcaDspi) | [Sin Ti](https://open.spotify.com/album/44u0YqrJSVXucB6qs5hdkP) | 1:57 |
 | 11 | [Se Te Mira Bien](https://open.spotify.com/track/4JvJnet2T3hJFJgLtZ9Xyt) | [Milla 22](https://open.spotify.com/artist/1KVybNvulpTPVOWINYyM0q) | [Homerun](https://open.spotify.com/album/265wcxlME4Bm3UHG9M4Bvy) | 4:09 |
 | 12 | [All Day USA \- From the Motion Picture "Campeón Gabacho"](https://open.spotify.com/track/3a968GQYndCv3sFJrs9LUn) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV), [Campeón Gabacho](https://open.spotify.com/artist/16rslKKMSg1vZmr42ojqaV) | [All Day USA \(From the Motion Picture "Campeón Gabacho"\)](https://open.spotify.com/album/5nKagETAF2EX6MkBPAl62d) | 3:29 |
-| 13 | [Celoso \- En Vivo](https://open.spotify.com/track/04rhf5UxDisGMKtvLLoF4F) | [VOLVER A LA CUMBIA](https://open.spotify.com/artist/01U4MuAcixFeDX4voCEiix) | [En Vivo Desde El Domo Care](https://open.spotify.com/album/7fnSL6RfrtHN1Zp9olhcOo) | 2:47 |
+| 13 | [Celoso \- En Vivo Desde El Domo Care](https://open.spotify.com/track/04rhf5UxDisGMKtvLLoF4F) | [VOLVER A LA CUMBIA](https://open.spotify.com/artist/01U4MuAcixFeDX4voCEiix) | [En Vivo Desde El Domo Care](https://open.spotify.com/album/7fnSL6RfrtHN1Zp9olhcOo) | 2:47 |
 | 14 | [Mal Necesario](https://open.spotify.com/track/2bZyFkIoXKb7OnfRQRX6x4) | [Carín León](https://open.spotify.com/artist/66ihevNkSYNzRAl44dx6jJ) | [Inédito](https://open.spotify.com/album/3HRaYFwtWL2bgtnYiTpUUW) | 2:52 |
 | 15 | [24/7](https://open.spotify.com/track/02hdaX3rWzdjZL6uqBZNhG) | [De Parranda](https://open.spotify.com/artist/0OTHm6AFLxgeTm0gHNOuWi) | [24/7](https://open.spotify.com/album/352LrVMlDficyblK9e7Olr) | 3:30 |
 | 16 | [Última Lágrima \- En Vivo](https://open.spotify.com/track/1QtWsD4ZlorrMO30JXNbx1) | [Keith Nieto](https://open.spotify.com/artist/2I7I7undHMppfowRViQQ1p) | [Última Lágrima \(En Vivo\)](https://open.spotify.com/album/0EOCaKGI9o9qbDyaZ3Phms) | 2:53 |

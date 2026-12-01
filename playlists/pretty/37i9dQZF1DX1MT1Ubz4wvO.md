@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1MT1Ubz4wvO.md) - [plain]
 
 > Todas las semanas los nuevos lanzamientos de rock en español 📸 Meme del Real
 
-[Spotify](https://open.spotify.com/user/spotify) - 462,808 likes - 50 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 462,767 likes - 50 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1MT1Ubz4wvO.md) - [plain]
 | 36 | [Temporal, todo](https://open.spotify.com/track/5l4XKPfUP2I2qrVwybOoDS) | [Caballo Prieto Azabache](https://open.spotify.com/artist/3lldEYxABJZKVPL9NRWcq3) | [Robar de recuerdo](https://open.spotify.com/album/2WFMyZXgRDWdEF9yBizRy4) | 3:19 |
 | 37 | [Mala Prensa \(Con M\-Clan\)](https://open.spotify.com/track/15wn8XLTP35SqoSRkGrxAa) | [Viva Suecia](https://open.spotify.com/artist/57s0ep3eNSg81D7ZxiuHbC), [M\-Clan](https://open.spotify.com/artist/4oVqMVHC03xnYJ7fyb1dh6) | [Mala Prensa \(Con M\-Clan\)](https://open.spotify.com/album/7kuKuCEXlXyh1dgpLBtvuv) | 3:15 |
 | 38 | [Quererte Es Involuntario](https://open.spotify.com/track/7BBatKAueCHF534WNUs51k) | [The Mills](https://open.spotify.com/artist/7fcGiQtR6dTLwpQzrWsiJn) | [Quererte Es Involuntario](https://open.spotify.com/album/2dwKNTMA27EJzdxPM38Fsh) | 3:13 |
-| 39 | [OBSESIÓN](https://open.spotify.com/track/3cA0UZuUYtQuRs9SSWd65R) | [Una Noche en Bogotá](https://open.spotify.com/artist/7oWMrZIuTLI7j0ea7Rx8S8), [Catalina](https://open.spotify.com/artist/5e89WNYIDZlwyI4opb2kCK) | [OBSESIÓN](https://open.spotify.com/album/4z86ZLyb6cPxIenegcXnjk) | 3:28 |
+| 39 | [OBSESIÓN](https://open.spotify.com/track/3cA0UZuUYtQuRs9SSWd65R) | [Una Noche en Bogotá](https://open.spotify.com/artist/7oWMrZIuTLI7j0ea7Rx8S8), [CATALINA](https://open.spotify.com/artist/5e89WNYIDZlwyI4opb2kCK) | [OBSESIÓN](https://open.spotify.com/album/4z86ZLyb6cPxIenegcXnjk) | 3:28 |
 | 40 | [Loco](https://open.spotify.com/track/3ozEDl1OWdHe08eGoHS8xB) | [Out Of Control Army](https://open.spotify.com/artist/71j95n0DvSMJIYUcTk3lQy), [Lila Downs](https://open.spotify.com/artist/3mXI2gpwWnNO9qbQG3n3EP) | [Loco](https://open.spotify.com/album/07ANRyfMiLzZEtvqhjxsPZ) | 4:24 |
 | 41 | [ENTVAQ](https://open.spotify.com/track/6vtYB98hLRqDqCQEqfUBa0) | [MIKI](https://open.spotify.com/artist/5ngVZyrFVySdOrvwhYmuss) | [ENTVAQ](https://open.spotify.com/album/1lLvepVqnkwygzroXGHbTv) | 2:43 |
 | 42 | [De Mi Para Mi](https://open.spotify.com/track/1Q2nWEe0jYOeqC5runWIL5) | [San Venus](https://open.spotify.com/artist/0I1DNEdOBX3s6eL8UlaskZ) | [AMAPOLA](https://open.spotify.com/album/3ucLkukA4FzCHbGqYjhclC) | 2:54 |

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2026-03-20",
-  "description": "This is Orla Gartland. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "name": "This Is Orla Gartland",
   "tracks": [
     {
@@ -522,7 +522,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-13",
+      "date_removed": null,
       "duration_ms": 201106,
       "name": "Overthinking (Demo)",
       "url": "https://open.spotify.com/track/3pIEqgK9hHXpj35bd9cH2J"

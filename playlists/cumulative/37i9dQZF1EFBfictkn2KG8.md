@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/1jfYpWb92femNCZefwYZhs">Janieck</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-62 songs - 2 hr 48 min
+63 songs - 2 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -18,6 +18,7 @@
 | [Break Through](https://open.spotify.com/track/4rFi6ScbWNQLNHcmfJeqzl) | [Preon](https://open.spotify.com/artist/53e6luchskqkXYn2ECFJJM), [David Bulla](https://open.spotify.com/artist/1m4dgoC8JY2DM5jNd11gK9), [Lars M](https://open.spotify.com/artist/0E1pXFeZDRIaKr1993EZEn) | [Break Through](https://open.spotify.com/album/2L27XU8NehlG8qDKphYdiE) | 3:11 | 2024-06-13 | 2026-09-11 |
 | [Connecting Like Stars](https://open.spotify.com/track/46j7uZr4aVa9GbsVAgGnql) | [Club Banditz](https://open.spotify.com/artist/37w7AKYFnSBXALpTG9WYgw), [Radboud](https://open.spotify.com/artist/45u76TkBT9bVGMISjzb3Ty) | [Connecting Like Stars](https://open.spotify.com/album/11KGsBvcc2dIuvF2cKic9o) | 5:11 | 2024-06-13 | 2026-09-11 |
 | [Do You Want Me To Go?](https://open.spotify.com/track/6vJ1DjEWXvZIGtXq6EeG3U) | [Janieck](https://open.spotify.com/artist/1bZDq4po4dMIpN74Zendm0), [Maude](https://open.spotify.com/artist/3V0aYZvJGDE2SZwNNv80Xa) | [Do You Want Me To Go?](https://open.spotify.com/album/2axMOrohY6LvYgXWINJwkv) | 2:20 | 2024-06-13 |  |
+| [Dollars](https://open.spotify.com/track/7rgF1ynit9J5VZQnvXJRXE) | [Liam Bjorn](https://open.spotify.com/artist/3rI6kuiLYeDecs1M30uA7V) | [Dollars](https://open.spotify.com/album/7FSPGd9yNJBdDhtDTQpAeZ) | 2:52 | 2026-11-30 |  |
 | [Déjà Vu](https://open.spotify.com/track/5f6nlDTGRzH9zR7vHIxlp7) | [Yves V](https://open.spotify.com/artist/47BEc2RoW53owMyxacXWdV), [INNA](https://open.spotify.com/artist/2w9zwq3AktTeYYMuhMjju8), [Janieck](https://open.spotify.com/artist/1bZDq4po4dMIpN74Zendm0) | [Déjà Vu](https://open.spotify.com/album/49suZMTVKKsLNX34EqQ7mc) | 2:31 | 2024-06-13 |  |
 | [Feel The Love \- Sam Feldt Edit](https://open.spotify.com/track/3kxwFmWdVNvaJKE0xNGHpQ) | [Janieck](https://open.spotify.com/artist/1bZDq4po4dMIpN74Zendm0), [Sam Feldt](https://open.spotify.com/artist/20gsENnposVs2I4rQ5kvrf) | [Feel The Love \(Sam Feldt Edit\)](https://open.spotify.com/album/6BO3DfKyMnvK3OzVZUDLYW) | 2:50 | 2024-06-13 | 2026-09-11 |
 | [Feelin' Good](https://open.spotify.com/track/5o7WjcS5V8RWbfpySZgsm6) | [JYRA](https://open.spotify.com/artist/6reBho1LPAsnLmFCfnDjmh) | [Feelin' Good](https://open.spotify.com/album/1f3OonEmdSZAbcLZ5LhKkt) | 3:27 | 2025-01-09 | 2025-04-12 |

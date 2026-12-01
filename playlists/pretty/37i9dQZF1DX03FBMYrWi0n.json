@@ -1,6 +1,6 @@
 {
   "description": "L\u2019alternatif qu\u00e9b\u00e9cois \u00e0 plein volume. Photo: DVTR",
-  "num_followers": 10485,
+  "num_followers": 10508,
   "original_name": "ALT_QC",
   "owner": {
     "name": "Spotify",
@@ -551,22 +551,6 @@
     {
       "added_at": "2026-11-27 05:02:47",
       "album": {
-        "name": "angels on my mind",
-        "url": "https://open.spotify.com/album/2BduGKHzV0iotjWKAraPE3"
-      },
-      "artists": [
-        {
-          "name": "l i l a",
-          "url": "https://open.spotify.com/artist/36DAMwnbeEoi00GrX1eesi"
-        }
-      ],
-      "duration_ms": 190486,
-      "name": "on your shoulders",
-      "url": "https://open.spotify.com/track/02Pqy45XxE5MK2vX5uUFGq"
-    },
-    {
-      "added_at": "2026-11-27 05:02:47",
-      "album": {
         "name": "Coming After Me",
         "url": "https://open.spotify.com/album/6Ry0vGwEoh4yK8axw0HeRn"
       },
@@ -579,6 +563,22 @@
       "duration_ms": 239448,
       "name": "Coming After Me",
       "url": "https://open.spotify.com/track/7viap7qTgzOQMiV7vmNMCL"
+    },
+    {
+      "added_at": "2026-11-27 05:02:47",
+      "album": {
+        "name": "angels on my mind",
+        "url": "https://open.spotify.com/album/2BduGKHzV0iotjWKAraPE3"
+      },
+      "artists": [
+        {
+          "name": "l i l a",
+          "url": "https://open.spotify.com/artist/36DAMwnbeEoi00GrX1eesi"
+        }
+      ],
+      "duration_ms": 190486,
+      "name": "on your shoulders",
+      "url": "https://open.spotify.com/track/02Pqy45XxE5MK2vX5uUFGq"
     },
     {
       "added_at": "2026-11-27 05:02:47",
@@ -999,18 +999,34 @@
     {
       "added_at": "2026-11-27 05:02:47",
       "album": {
-        "name": "half smile",
-        "url": "https://open.spotify.com/album/5G1gVUZZilR2abtg15VI6A"
+        "name": "Nir Wactenama",
+        "url": "https://open.spotify.com/album/3OdRlIQltc3XXbk4YhsKlB"
       },
       "artists": [
         {
-          "name": "Hockitay",
-          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
+          "name": "Laura Niquay",
+          "url": "https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z"
         }
       ],
-      "duration_ms": 228240,
-      "name": "half smile",
-      "url": "https://open.spotify.com/track/0TpdlGxaVraIe1dDXdFehk"
+      "duration_ms": 245813,
+      "name": "Mikwetc",
+      "url": "https://open.spotify.com/track/3daYKjZMOiV2ZYou1zHGXP"
+    },
+    {
+      "added_at": "2026-11-27 05:02:47",
+      "album": {
+        "name": "M\u00e9t\u00e9ore",
+        "url": "https://open.spotify.com/album/1ZsojG5afqwXS0Nj6ZazDC"
+      },
+      "artists": [
+        {
+          "name": "Lewis Dice",
+          "url": "https://open.spotify.com/artist/1iaZQt5adyiD1DrDwYjCea"
+        }
+      ],
+      "duration_ms": 137379,
+      "name": "M\u00e9t\u00e9ore",
+      "url": "https://open.spotify.com/track/6cQZr8TWFyf36sQE7yM4Ld"
     },
     {
       "added_at": "2026-11-27 05:02:47",
@@ -1031,18 +1047,18 @@
     {
       "added_at": "2026-11-27 05:02:47",
       "album": {
-        "name": "Nir Wactenama",
-        "url": "https://open.spotify.com/album/3OdRlIQltc3XXbk4YhsKlB"
+        "name": "half smile",
+        "url": "https://open.spotify.com/album/5G1gVUZZilR2abtg15VI6A"
       },
       "artists": [
         {
-          "name": "Laura Niquay",
-          "url": "https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z"
+          "name": "Hockitay",
+          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
         }
       ],
-      "duration_ms": 245813,
-      "name": "Mikwetc",
-      "url": "https://open.spotify.com/track/3daYKjZMOiV2ZYou1zHGXP"
+      "duration_ms": 228240,
+      "name": "half smile",
+      "url": "https://open.spotify.com/track/0TpdlGxaVraIe1dDXdFehk"
     },
     {
       "added_at": "2026-11-27 05:02:47",
@@ -1079,22 +1095,6 @@
       "duration_ms": 107540,
       "name": "29",
       "url": "https://open.spotify.com/track/0KWEkdgat6KgL7P64D1Z0Y"
-    },
-    {
-      "added_at": "2026-11-27 05:02:47",
-      "album": {
-        "name": "M\u00e9t\u00e9ore",
-        "url": "https://open.spotify.com/album/1ZsojG5afqwXS0Nj6ZazDC"
-      },
-      "artists": [
-        {
-          "name": "Lewis Dice",
-          "url": "https://open.spotify.com/artist/1iaZQt5adyiD1DrDwYjCea"
-        }
-      ],
-      "duration_ms": 137379,
-      "name": "M\u00e9t\u00e9ore",
-      "url": "https://open.spotify.com/track/6cQZr8TWFyf36sQE7yM4Ld"
     },
     {
       "added_at": "2026-11-27 05:02:47",
@@ -1147,6 +1147,42 @@
     {
       "added_at": "2026-11-27 05:02:47",
       "album": {
+        "name": "Dans la seconde",
+        "url": "https://open.spotify.com/album/7HnrrSMdDJHGb3rlvLEqNx"
+      },
+      "artists": [
+        {
+          "name": "Karkwa",
+          "url": "https://open.spotify.com/artist/6l8KabfQ4VAdFHzm3ZOOYZ"
+        }
+      ],
+      "duration_ms": 168853,
+      "name": "Parfaite \u00e0 l'\u00e9cran",
+      "url": "https://open.spotify.com/track/5pq3ofihmnROe8gCPrtCEA"
+    },
+    {
+      "added_at": "2026-11-27 05:02:47",
+      "album": {
+        "name": "Smash Combat",
+        "url": "https://open.spotify.com/album/3gRHlB9fJy1hnnMyXDBh5s"
+      },
+      "artists": [
+        {
+          "name": "Ping Pong Go",
+          "url": "https://open.spotify.com/artist/5C3BsAXPHbkUKm3wi8GUMG"
+        },
+        {
+          "name": "Dolphin Hyperspace",
+          "url": "https://open.spotify.com/artist/6tTZ6fX5qsm8Alc9GLwJ9q"
+        }
+      ],
+      "duration_ms": 213011,
+      "name": "Shrala",
+      "url": "https://open.spotify.com/track/1C97sB0JL8ANe6tczFSEvz"
+    },
+    {
+      "added_at": "2026-11-27 05:02:47",
+      "album": {
         "name": "// S1NN1NG //",
         "url": "https://open.spotify.com/album/471bjyIl2MncTwzZlVCIRa"
       },
@@ -1171,22 +1207,6 @@
     {
       "added_at": "2026-11-27 05:02:47",
       "album": {
-        "name": "Dans la seconde",
-        "url": "https://open.spotify.com/album/7HnrrSMdDJHGb3rlvLEqNx"
-      },
-      "artists": [
-        {
-          "name": "Karkwa",
-          "url": "https://open.spotify.com/artist/6l8KabfQ4VAdFHzm3ZOOYZ"
-        }
-      ],
-      "duration_ms": 168853,
-      "name": "Parfaite \u00e0 l'\u00e9cran",
-      "url": "https://open.spotify.com/track/5pq3ofihmnROe8gCPrtCEA"
-    },
-    {
-      "added_at": "2026-11-27 05:02:47",
-      "album": {
         "name": "virer doux",
         "url": "https://open.spotify.com/album/26b4AFbqEW5MNxICrUwwAl"
       },
@@ -1199,26 +1219,6 @@
       "duration_ms": 253741,
       "name": "virer doux",
       "url": "https://open.spotify.com/track/4QRNaONuHp9jlFWQIdR0XK"
-    },
-    {
-      "added_at": "2026-11-27 05:02:47",
-      "album": {
-        "name": "Smash Combat",
-        "url": "https://open.spotify.com/album/3gRHlB9fJy1hnnMyXDBh5s"
-      },
-      "artists": [
-        {
-          "name": "Ping Pong Go",
-          "url": "https://open.spotify.com/artist/5C3BsAXPHbkUKm3wi8GUMG"
-        },
-        {
-          "name": "Dolphin Hyperspace",
-          "url": "https://open.spotify.com/artist/6tTZ6fX5qsm8Alc9GLwJ9q"
-        }
-      ],
-      "duration_ms": 213011,
-      "name": "Shrala",
-      "url": "https://open.spotify.com/track/1C97sB0JL8ANe6tczFSEvz"
     },
     {
       "added_at": "2026-11-27 05:02:47",
@@ -1307,18 +1307,18 @@
     {
       "added_at": "2026-11-27 05:02:47",
       "album": {
-        "name": "WORST PARTY EVER",
-        "url": "https://open.spotify.com/album/53MZyV26JLbusVBWkzTkbJ"
+        "name": "Unessential Oils",
+        "url": "https://open.spotify.com/album/7wv2WyE90zTTbgEGKVWtaq"
       },
       "artists": [
         {
-          "name": "SUCKERPUNCH!",
-          "url": "https://open.spotify.com/artist/02tk2pnlF7dDfwMVhth4pp"
+          "name": "Unessential Oils",
+          "url": "https://open.spotify.com/artist/34dPqKupUgAXZRn6beb0Zu"
         }
       ],
-      "duration_ms": 152481,
-      "name": "RICH!",
-      "url": "https://open.spotify.com/track/034J9CitLjXmZZSqZhY1VK"
+      "duration_ms": 334333,
+      "name": "Overwhelmed and Unprepared",
+      "url": "https://open.spotify.com/track/11y1l29W0zhq2c5Fv58kGs"
     },
     {
       "added_at": "2026-11-27 05:02:47",
@@ -1335,6 +1335,22 @@
       "duration_ms": 213740,
       "name": "across the line",
       "url": "https://open.spotify.com/track/1HAcWxQUHS5iKhAjW41XH6"
+    },
+    {
+      "added_at": "2026-11-27 05:02:47",
+      "album": {
+        "name": "WORST PARTY EVER",
+        "url": "https://open.spotify.com/album/53MZyV26JLbusVBWkzTkbJ"
+      },
+      "artists": [
+        {
+          "name": "SUCKERPUNCH!",
+          "url": "https://open.spotify.com/artist/02tk2pnlF7dDfwMVhth4pp"
+        }
+      ],
+      "duration_ms": 152481,
+      "name": "RICH!",
+      "url": "https://open.spotify.com/track/034J9CitLjXmZZSqZhY1VK"
     },
     {
       "added_at": "2026-11-27 05:02:47",
@@ -1371,18 +1387,18 @@
     {
       "added_at": "2026-11-27 05:02:47",
       "album": {
-        "name": "Unessential Oils",
-        "url": "https://open.spotify.com/album/7wv2WyE90zTTbgEGKVWtaq"
+        "name": "octobre, encore",
+        "url": "https://open.spotify.com/album/5Hc0vmaR7nUTY1pmPfcLl6"
       },
       "artists": [
         {
-          "name": "Unessential Oils",
-          "url": "https://open.spotify.com/artist/34dPqKupUgAXZRn6beb0Zu"
+          "name": "gabno",
+          "url": "https://open.spotify.com/artist/7ARDCeWQmzV4krCOTXSNVp"
         }
       ],
-      "duration_ms": 334333,
-      "name": "Overwhelmed and Unprepared",
-      "url": "https://open.spotify.com/track/11y1l29W0zhq2c5Fv58kGs"
+      "duration_ms": 199278,
+      "name": "octobre, encore",
+      "url": "https://open.spotify.com/track/2cCeOGVRK2dnJ9G5TQvH7u"
     },
     {
       "added_at": "2026-11-27 05:02:47",
@@ -1403,18 +1419,18 @@
     {
       "added_at": "2026-11-27 05:02:47",
       "album": {
-        "name": "octobre, encore",
-        "url": "https://open.spotify.com/album/5Hc0vmaR7nUTY1pmPfcLl6"
+        "name": "AVALANCHE",
+        "url": "https://open.spotify.com/album/1i3FlcMGOBhQN9jkgUdJ1t"
       },
       "artists": [
         {
-          "name": "gabno",
-          "url": "https://open.spotify.com/artist/7ARDCeWQmzV4krCOTXSNVp"
+          "name": "Oli F\u00e9ra",
+          "url": "https://open.spotify.com/artist/7w7eRmvf0GmCUfjokS71qw"
         }
       ],
-      "duration_ms": 199278,
-      "name": "octobre, encore",
-      "url": "https://open.spotify.com/track/2cCeOGVRK2dnJ9G5TQvH7u"
+      "duration_ms": 229355,
+      "name": "AVALANCHE",
+      "url": "https://open.spotify.com/track/29XWfrcAx8kuaQ8EiTOkad"
     },
     {
       "added_at": "2026-11-27 05:02:47",
@@ -1451,22 +1467,6 @@
     {
       "added_at": "2026-11-27 05:02:47",
       "album": {
-        "name": "AVALANCHE",
-        "url": "https://open.spotify.com/album/1i3FlcMGOBhQN9jkgUdJ1t"
-      },
-      "artists": [
-        {
-          "name": "Oli F\u00e9ra",
-          "url": "https://open.spotify.com/artist/7w7eRmvf0GmCUfjokS71qw"
-        }
-      ],
-      "duration_ms": 229355,
-      "name": "AVALANCHE",
-      "url": "https://open.spotify.com/track/29XWfrcAx8kuaQ8EiTOkad"
-    },
-    {
-      "added_at": "2026-11-27 05:02:47",
-      "album": {
         "name": "Where You Haunt Me: Part 2",
         "url": "https://open.spotify.com/album/2LXonM7FX9YMTfSRASV2Rb"
       },
@@ -1499,22 +1499,6 @@
     {
       "added_at": "2026-11-27 05:02:47",
       "album": {
-        "name": "Petcimote Ote",
-        "url": "https://open.spotify.com/album/6bdKzMFTr3D3kynLZLOhxu"
-      },
-      "artists": [
-        {
-          "name": "Laura Niquay",
-          "url": "https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z"
-        }
-      ],
-      "duration_ms": 223453,
-      "name": "Petcimote Ote",
-      "url": "https://open.spotify.com/track/5mdKZOm9YtRGGMIsiRKmaJ"
-    },
-    {
-      "added_at": "2026-11-27 05:02:47",
-      "album": {
         "name": "SANS TOi",
         "url": "https://open.spotify.com/album/2jeZaqhXELmmWfFx0TFOfY"
       },
@@ -1527,6 +1511,22 @@
       "duration_ms": 203005,
       "name": "SANS TOi",
       "url": "https://open.spotify.com/track/7ibt9DCVtXqnygrvPPSIG7"
+    },
+    {
+      "added_at": "2026-11-27 05:02:47",
+      "album": {
+        "name": "Petcimote Ote",
+        "url": "https://open.spotify.com/album/6bdKzMFTr3D3kynLZLOhxu"
+      },
+      "artists": [
+        {
+          "name": "Laura Niquay",
+          "url": "https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z"
+        }
+      ],
+      "duration_ms": 223453,
+      "name": "Petcimote Ote",
+      "url": "https://open.spotify.com/track/5mdKZOm9YtRGGMIsiRKmaJ"
     },
     {
       "added_at": "2026-11-27 05:02:47",
@@ -1563,22 +1563,6 @@
     {
       "added_at": "2026-11-27 05:02:47",
       "album": {
-        "name": "Doldrums, Doldrums, Eviler Than the Devil",
-        "url": "https://open.spotify.com/album/2vacwkvhTf36j9UIbxkONL"
-      },
-      "artists": [
-        {
-          "name": "Yoo Doo Right",
-          "url": "https://open.spotify.com/artist/2pVonF82aN2ttqFHsynVeW"
-        }
-      ],
-      "duration_ms": 367386,
-      "name": "Doldrums, Doldrums, Eviler Than the Devil",
-      "url": "https://open.spotify.com/track/21B5u01vKRfYXg8jQqrO2g"
-    },
-    {
-      "added_at": "2026-11-27 05:02:47",
-      "album": {
         "name": "Junior",
         "url": "https://open.spotify.com/album/5kedqTpxG8Dd9FwFqZyuZr"
       },
@@ -1591,6 +1575,22 @@
       "duration_ms": 277539,
       "name": "Domino",
       "url": "https://open.spotify.com/track/5qtFKisp6GhBvSoHMH630f"
+    },
+    {
+      "added_at": "2026-11-27 05:02:47",
+      "album": {
+        "name": "Doldrums, Doldrums, Eviler Than the Devil",
+        "url": "https://open.spotify.com/album/2vacwkvhTf36j9UIbxkONL"
+      },
+      "artists": [
+        {
+          "name": "Yoo Doo Right",
+          "url": "https://open.spotify.com/artist/2pVonF82aN2ttqFHsynVeW"
+        }
+      ],
+      "duration_ms": 367386,
+      "name": "Doldrums, Doldrums, Eviler Than the Devil",
+      "url": "https://open.spotify.com/track/21B5u01vKRfYXg8jQqrO2g"
     },
     {
       "added_at": "2026-11-27 05:02:47",

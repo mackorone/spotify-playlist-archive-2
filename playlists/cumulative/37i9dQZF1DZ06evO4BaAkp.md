@@ -2,7 +2,7 @@
 
 ### [This Is Arctic Monkeys](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4BaAkp)
 
-> This is Arctic Monkeys\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 74 songs - 4 hr 23 min
 

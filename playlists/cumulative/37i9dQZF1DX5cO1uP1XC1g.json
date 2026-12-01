@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "The Hottest Arabic Music.\nCover: Elissa",
+  "description": "Your home for the hottest in Arabic pop\nCover: AL SHAMI",
   "name": "Yalla ",
   "tracks": [
     {
@@ -258,7 +258,7 @@
       ],
       "date_added": "2025-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 216153,
       "name": "Ahla Rasma",
       "url": "https://open.spotify.com/track/4TOTz0WysSu9eI40QT2vZp"
@@ -758,7 +758,7 @@
       ],
       "date_added": "2024-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 244632,
       "name": "Awl Mara",
       "url": "https://open.spotify.com/track/2EGX48NpiPOYswzI7srylN"
@@ -920,7 +920,7 @@
       ],
       "date_added": "2026-02-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 105245,
       "name": "Badna Nroue",
       "url": "https://open.spotify.com/track/4Y29obvHXHeQFJUjZOEHqG"
@@ -1022,7 +1022,7 @@
       ],
       "date_added": "2025-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 159310,
       "name": "Bali maak",
       "url": "https://open.spotify.com/track/1T1K8RD3cHOJF95MjJdW6E"
@@ -1790,7 +1790,7 @@
       ],
       "date_added": "2025-09-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 158571,
       "name": "DO YOU LOVE ME? / \u0633\u0646\u064a\u0648\u0631\u0629",
       "url": "https://open.spotify.com/track/4gR1Lpk0478t0M6wrft3y5"
@@ -1874,6 +1874,24 @@
       "duration_ms": 198826,
       "name": "Eish'ha B Afia",
       "url": "https://open.spotify.com/track/0VoGUSTCDyz5855v4S278P"
+    },
+    {
+      "album": {
+        "name": "EL BADLA WEL FOSTAN",
+        "url": "https://open.spotify.com/album/7COo2NVW0Vx9iJCofiFuDB"
+      },
+      "artists": [
+        {
+          "name": "abulhawa",
+          "url": "https://open.spotify.com/artist/6tRlI9czT4r9FOqR2KknHQ"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175735,
+      "name": "EL BADLA WEL FOSTAN",
+      "url": "https://open.spotify.com/track/33rX9JMPuR0drLx9LI3gOA"
     },
     {
       "album": {
@@ -2236,6 +2254,24 @@
       "duration_ms": 284000,
       "name": "Engag\u00e9",
       "url": "https://open.spotify.com/track/5ONxNp0ytrI7xzk4PZ2Vaz"
+    },
+    {
+      "album": {
+        "name": "Ensani",
+        "url": "https://open.spotify.com/album/2JbMH3DbUbgs9jO8oyJVRr"
+      },
+      "artists": [
+        {
+          "name": "Nabil",
+          "url": "https://open.spotify.com/artist/4Rl8onVZp4QFiYARW298WD"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194310,
+      "name": "Ensani",
+      "url": "https://open.spotify.com/track/6D8YV0zoG5a8QLS7Lu42Uy"
     },
     {
       "album": {
@@ -2654,7 +2690,7 @@
       ],
       "date_added": "2024-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 177119,
       "name": "Ganeni",
       "url": "https://open.spotify.com/track/2qXSWquHZScT6OMJARM6Ql"
@@ -2738,6 +2774,24 @@
       "duration_ms": 151487,
       "name": "Genkidama",
       "url": "https://open.spotify.com/track/0rf6OSXX9BXO3NhOh3usht"
+    },
+    {
+      "album": {
+        "name": "Habeitek",
+        "url": "https://open.spotify.com/album/7FFkwNEUU5r3NlNSXNCmjH"
+      },
+      "artists": [
+        {
+          "name": "Amr Diab",
+          "url": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236846,
+      "name": "Getlak",
+      "url": "https://open.spotify.com/track/2wBWtiIjpbKjIZGHHi00WY"
     },
     {
       "album": {
@@ -2880,7 +2934,7 @@
       ],
       "date_added": "2025-01-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 248520,
       "name": "Habebna",
       "url": "https://open.spotify.com/track/7dnOoqGBwHMHEzwgveB4sO"
@@ -3680,7 +3734,7 @@
       ],
       "date_added": "2025-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 216000,
       "name": "Kalam Forsan (feat. Mohamed Mounir)",
       "url": "https://open.spotify.com/track/5Jx6LbHo5VhJSsqRvQUIDH"
@@ -3702,7 +3756,7 @@
       ],
       "date_added": "2025-04-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 206872,
       "name": "KALAMANTINA / \u0643\u0644\u0645\u0646\u062a\u064a\u0646\u0627",
       "url": "https://open.spotify.com/track/3vZ3ngEbunTiK4fOVKyzYD"
@@ -3727,6 +3781,24 @@
     },
     {
       "album": {
+        "name": "Elissar",
+        "url": "https://open.spotify.com/album/57L8zq0yxYJYgocJX7Y3kh"
+      },
+      "artists": [
+        {
+          "name": "Elissa",
+          "url": "https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232483,
+      "name": "Kashf El Hisab",
+      "url": "https://open.spotify.com/track/3mMgqBa9UcgmPdT6r2rtXx"
+    },
+    {
+      "album": {
         "name": "Kazdoura",
         "url": "https://open.spotify.com/album/4Py37GaBzo4gpfIkOqDJQA"
       },
@@ -3742,7 +3814,7 @@
       ],
       "date_added": "2026-01-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 201702,
       "name": "Kazdoura",
       "url": "https://open.spotify.com/track/0Br77SqBisRvGY6yLXzpxz"
@@ -3786,6 +3858,24 @@
       "duration_ms": 260888,
       "name": "Kel Ahebek",
       "url": "https://open.spotify.com/track/7jPNZTGEiMfuzUVpTq4C5i"
+    },
+    {
+      "album": {
+        "name": "Ghammadt Einy",
+        "url": "https://open.spotify.com/album/1K7OvOjEAYfg0zoWXXImVO"
+      },
+      "artists": [
+        {
+          "name": "Ramy Sabry",
+          "url": "https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250320,
+      "name": "Kelma",
+      "url": "https://open.spotify.com/track/7pJ1Dgg2PS2LChBgGFJv7Z"
     },
     {
       "album": {
@@ -3988,7 +4078,7 @@
       ],
       "date_added": "2025-07-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 257479,
       "name": "Khatfoony",
       "url": "https://open.spotify.com/track/3ptVro4saZIK2M6J8fIoEg"
@@ -4829,6 +4919,24 @@
     },
     {
       "album": {
+        "name": "AFANDI / \u0627\u0641\u0646\u062f\u064a",
+        "url": "https://open.spotify.com/album/1cZ2pTAd5EIarfnB2JGaUE"
+      },
+      "artists": [
+        {
+          "name": "Saint Levant",
+          "url": "https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155000,
+      "name": "MASLA7JIYA / \u0645\u0635\u0644\u062d\u062c\u064a\u0629",
+      "url": "https://open.spotify.com/track/3Bd0B9sX86rph6EAqZreNw"
+    },
+    {
+      "album": {
         "name": "Matkhafesh Yamma",
         "url": "https://open.spotify.com/album/4r5fdLwRblr3wlbItBYJ75"
       },
@@ -5144,7 +5252,7 @@
       ],
       "date_added": "2025-09-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 209000,
       "name": "MOON",
       "url": "https://open.spotify.com/track/4FK1eYp1arE2jiuAgluOtt"
@@ -5772,7 +5880,7 @@
       ],
       "date_added": "2025-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 161666,
       "name": "Sahran lil",
       "url": "https://open.spotify.com/track/1wNH5iIDfcbXdG97m5Uf0H"
@@ -6036,7 +6144,7 @@
       ],
       "date_added": "2025-08-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 190250,
       "name": "Skaba",
       "url": "https://open.spotify.com/track/2qKD4crtO5JqTjSepwUtBU"
@@ -6765,6 +6873,24 @@
     },
     {
       "album": {
+        "name": "Merayt El Hob",
+        "url": "https://open.spotify.com/album/1yMgg1hKgdEGV7J1Hyt4RN"
+      },
+      "artists": [
+        {
+          "name": "Tamer Ashour",
+          "url": "https://open.spotify.com/artist/5rCq30EbJ3DfZPKybGZj8F"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202359,
+      "name": "Wlad ElHalal",
+      "url": "https://open.spotify.com/track/6du4t0ZuW4Jt4MIAITABWC"
+    },
+    {
+      "album": {
         "name": "Woseltelha",
         "url": "https://open.spotify.com/album/6RrDEMqADohA3DYvWkulNB"
       },
@@ -6838,7 +6964,7 @@
       ],
       "date_added": "2025-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 150570,
       "name": "Ya Albo",
       "url": "https://open.spotify.com/track/21gkUsT7168IAtmo9EB9fd"
@@ -7092,7 +7218,7 @@
       ],
       "date_added": "2024-09-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 212757,
       "name": "Ya Sidi Ensa",
       "url": "https://open.spotify.com/track/70bsA9PpuP5DTq1OcL01h6"
@@ -7722,7 +7848,7 @@
       ],
       "date_added": "2024-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 211714,
       "name": "\u0627\u0646\u0627 \u0645\u0646 \u063a\u064a\u0631\u0643",
       "url": "https://open.spotify.com/track/2nQeY3iJpE57Rnc7r8z2Qx"
@@ -9106,7 +9232,7 @@
       ],
       "date_added": "2024-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 281052,
       "name": "\u0647\u0648 \u0627\u0646\u062a \u0645\u064a\u0646",
       "url": "https://open.spotify.com/track/1qGEGcxFCJ0LhBCBSeZmqO"
@@ -9200,6 +9326,36 @@
       "duration_ms": 295648,
       "name": "\u064a\u0627 \u0627\u0628\u0646 \u0627\u0644\u0623\u0648\u0627\u062f\u0645",
       "url": "https://open.spotify.com/track/4tKBEzm5jPrV4b1GYZnN2P"
+    },
+    {
+      "album": {
+        "name": "\u064a\u0627 \u062d\u0628\u064a\u0628\u0646\u0627 | \u0631\u064a\u062f\u0628\u064f\u0644 \u0645\u0632\u064a\u0643\u0627 \u0635\u0627\u0644\u0648\u0646\u0627\u062a",
+        "url": "https://open.spotify.com/album/5okRSVUSQs0p0x2Gr2Xunk"
+      },
+      "artists": [
+        {
+          "name": "Red Bull Sika",
+          "url": "https://open.spotify.com/artist/2V1MWcYHvKbyzBxqy0rryW"
+        },
+        {
+          "name": "Hakim",
+          "url": "https://open.spotify.com/artist/1xCRJ0XrcQKEkjk50ILWbt"
+        },
+        {
+          "name": "Houda",
+          "url": "https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH"
+        },
+        {
+          "name": "Ahmed Tarek Yehia",
+          "url": "https://open.spotify.com/artist/2gJAYtCYYkaS4XorQve3Gk"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219544,
+      "name": "\u064a\u0627 \u062d\u0628\u064a\u0628\u0646\u0627 | \u0631\u064a\u062f\u0628\u064f\u0644 \u0645\u0632\u064a\u0643\u0627 \u0635\u0627\u0644\u0648\u0646\u0627\u062a",
+      "url": "https://open.spotify.com/track/5oPC64i6f85E7NkyImgKP9"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as. Eley Romero, Los Primos del Este en portada.",
-  "num_followers": 532911,
+  "num_followers": 532931,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
@@ -615,22 +615,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "The Gemeliza",
-        "url": "https://open.spotify.com/album/2UTATs0QPurLuoLmbqOFlM"
-      },
-      "artists": [
-        {
-          "name": "Los Gemelos De Sinaloa",
-          "url": "https://open.spotify.com/artist/1Zkxm1dM3HI3QkTmxUEVQA"
-        }
-      ],
-      "duration_ms": 145595,
-      "name": "Chamba Chamba",
-      "url": "https://open.spotify.com/track/1rZjkFYjU8FnPaki0aJ4vf"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "Dulce Amargo",
         "url": "https://open.spotify.com/album/0xw1ObVPQtZLK3NLNVDlGZ"
       },
@@ -643,6 +627,22 @@
       "duration_ms": 129802,
       "name": "TREMENDA",
       "url": "https://open.spotify.com/track/3yaA1F3bvFbZyx5db6fm5M"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "The Gemeliza",
+        "url": "https://open.spotify.com/album/2UTATs0QPurLuoLmbqOFlM"
+      },
+      "artists": [
+        {
+          "name": "Los Gemelos De Sinaloa",
+          "url": "https://open.spotify.com/artist/1Zkxm1dM3HI3QkTmxUEVQA"
+        }
+      ],
+      "duration_ms": 145595,
+      "name": "Chamba Chamba",
+      "url": "https://open.spotify.com/track/1rZjkFYjU8FnPaki0aJ4vf"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -783,6 +783,22 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
+        "name": "El error de mi vida",
+        "url": "https://open.spotify.com/album/5fm7P0aasIZKpexFPd7Uct"
+      },
+      "artists": [
+        {
+          "name": "Abraham Vazquez",
+          "url": "https://open.spotify.com/artist/063Vp9es6lLAbFUDtIAkFD"
+        }
+      ],
+      "duration_ms": 190714,
+      "name": "El error de mi vida",
+      "url": "https://open.spotify.com/track/01fgPfRLD5PzzLsMYPNmpq"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
         "name": "Como Te Extra\u00f1o Mi Amor",
         "url": "https://open.spotify.com/album/4UIkqjWTrgOx2XMupXypX3"
       },
@@ -827,22 +843,6 @@
       "duration_ms": 182917,
       "name": "Desv\u00e9late conmigo",
       "url": "https://open.spotify.com/track/0OjdgenD6rcxEt7quScAyc"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
-        "name": "El error de mi vida",
-        "url": "https://open.spotify.com/album/5fm7P0aasIZKpexFPd7Uct"
-      },
-      "artists": [
-        {
-          "name": "Abraham Vazquez",
-          "url": "https://open.spotify.com/artist/063Vp9es6lLAbFUDtIAkFD"
-        }
-      ],
-      "duration_ms": 190714,
-      "name": "El error de mi vida",
-      "url": "https://open.spotify.com/track/01fgPfRLD5PzzLsMYPNmpq"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1103,22 +1103,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "De M\u00e9xico Soy",
-        "url": "https://open.spotify.com/album/3TlUK5ukcTDdHXan3QEIQp"
-      },
-      "artists": [
-        {
-          "name": "Los Tucanes De Tijuana",
-          "url": "https://open.spotify.com/artist/014WIDx7H4BRCHB1faiisK"
-        }
-      ],
-      "duration_ms": 162112,
-      "name": "De M\u00e9xico Soy",
-      "url": "https://open.spotify.com/track/6DGPN25C9jioipnxlahZ3J"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "Voy Llegando A Tu Ciudad",
         "url": "https://open.spotify.com/album/3BzvXrVdM42LwrwuAJcJTW"
       },
@@ -1135,18 +1119,18 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Faltaba Fe",
-        "url": "https://open.spotify.com/album/7iaRcI3nN3VWZVtcn700h5"
+        "name": "De M\u00e9xico Soy",
+        "url": "https://open.spotify.com/album/3TlUK5ukcTDdHXan3QEIQp"
       },
       "artists": [
         {
-          "name": "Equipo HC",
-          "url": "https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ"
+          "name": "Los Tucanes De Tijuana",
+          "url": "https://open.spotify.com/artist/014WIDx7H4BRCHB1faiisK"
         }
       ],
-      "duration_ms": 169386,
-      "name": "Faltaba Fe",
-      "url": "https://open.spotify.com/track/2otuxWCtbaoZns3f00itTQ"
+      "duration_ms": 162112,
+      "name": "De M\u00e9xico Soy",
+      "url": "https://open.spotify.com/track/6DGPN25C9jioipnxlahZ3J"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1163,6 +1147,22 @@
       "duration_ms": 178131,
       "name": "Winnona - En Vivo",
       "url": "https://open.spotify.com/track/3ueVAvDGVTXD3AVoFa0cKM"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "Faltaba Fe",
+        "url": "https://open.spotify.com/album/7iaRcI3nN3VWZVtcn700h5"
+      },
+      "artists": [
+        {
+          "name": "Equipo HC",
+          "url": "https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ"
+        }
+      ],
+      "duration_ms": 169386,
+      "name": "Faltaba Fe",
+      "url": "https://open.spotify.com/track/2otuxWCtbaoZns3f00itTQ"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1467,18 +1467,18 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Vida De Vago / Amor Sin Medida / El Rancho Donde Nac\u00ed (En Vivo)",
-        "url": "https://open.spotify.com/album/1cpnxdLagawUFnz6C3HE2l"
+        "name": "Un Oso en el Bosque (En Vivo)",
+        "url": "https://open.spotify.com/album/4PgSo75CzLsgZ96XHvUNul"
       },
       "artists": [
         {
-          "name": "Geru y Su Legion 7",
-          "url": "https://open.spotify.com/artist/4BNrYSNWfcX7x10nmCpkch"
+          "name": "Hans el Oso",
+          "url": "https://open.spotify.com/artist/6h5PZ6aYahlswhw0w7QXea"
         }
       ],
-      "duration_ms": 420385,
-      "name": "Vida De Vago / Amor Sin Medida / El Rancho Donde Nac\u00ed - En Vivo",
-      "url": "https://open.spotify.com/track/2qnqXhsozhZVHj8FA7nNOy"
+      "duration_ms": 260706,
+      "name": "Clavado en un Bar - En Vivo",
+      "url": "https://open.spotify.com/track/7GjZqPa5HDaKnI6BLgzZ2V"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1499,18 +1499,18 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Un Oso en el Bosque (En Vivo)",
-        "url": "https://open.spotify.com/album/4PgSo75CzLsgZ96XHvUNul"
+        "name": "Vida De Vago / Amor Sin Medida / El Rancho Donde Nac\u00ed (En Vivo)",
+        "url": "https://open.spotify.com/album/1cpnxdLagawUFnz6C3HE2l"
       },
       "artists": [
         {
-          "name": "Hans el Oso",
-          "url": "https://open.spotify.com/artist/6h5PZ6aYahlswhw0w7QXea"
+          "name": "Geru y Su Legion 7",
+          "url": "https://open.spotify.com/artist/4BNrYSNWfcX7x10nmCpkch"
         }
       ],
-      "duration_ms": 260706,
-      "name": "Clavado en un Bar - En Vivo",
-      "url": "https://open.spotify.com/track/7GjZqPa5HDaKnI6BLgzZ2V"
+      "duration_ms": 420385,
+      "name": "Vida De Vago / Amor Sin Medida / El Rancho Donde Nac\u00ed - En Vivo",
+      "url": "https://open.spotify.com/track/2qnqXhsozhZVHj8FA7nNOy"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1675,6 +1675,22 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
+        "name": "Cu\u00eddame",
+        "url": "https://open.spotify.com/album/3hMYOqmzYqRCqZZIbBmI75"
+      },
+      "artists": [
+        {
+          "name": "La Edici\u00f3n de Culiac\u00e1n",
+          "url": "https://open.spotify.com/artist/14DIWXxTBoAzGJNsAFvNWU"
+        }
+      ],
+      "duration_ms": 148000,
+      "name": "Cu\u00eddame",
+      "url": "https://open.spotify.com/track/1l21C7jVUnOX4SlZ9xGoeV"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
         "name": "Con Aktitud Corazon Y Huevos",
         "url": "https://open.spotify.com/album/13mRHd5JtLn6Apw9sT1MCL"
       },
@@ -1691,22 +1707,6 @@
       "duration_ms": 195088,
       "name": "San Lucas",
       "url": "https://open.spotify.com/track/69VqFk2qKYiKneTt1dJQp4"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
-        "name": "Cu\u00eddame",
-        "url": "https://open.spotify.com/album/3hMYOqmzYqRCqZZIbBmI75"
-      },
-      "artists": [
-        {
-          "name": "La Edici\u00f3n de Culiac\u00e1n",
-          "url": "https://open.spotify.com/artist/14DIWXxTBoAzGJNsAFvNWU"
-        }
-      ],
-      "duration_ms": 148000,
-      "name": "Cu\u00eddame",
-      "url": "https://open.spotify.com/track/1l21C7jVUnOX4SlZ9xGoeV"
     },
     {
       "added_at": "2026-11-20 05:02:07",

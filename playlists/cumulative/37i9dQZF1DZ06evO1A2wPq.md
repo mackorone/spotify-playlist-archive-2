@@ -2,7 +2,7 @@
 
 ### [This Is kwn](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1A2wPq)
 
-> This is kwn\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 38 songs - 1 hr 52 min
 

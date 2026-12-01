@@ -2,7 +2,7 @@
 
 ### [This Is Riley Green](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1DTJEE)
 
-> This is Riley Green\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 88 songs - 5 hr 6 min
 

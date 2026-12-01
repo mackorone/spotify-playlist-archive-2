@@ -2,7 +2,7 @@
 
 ### [This Is P.O.D.](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ZwxcA)
 
-> This is P.O.D.\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 65 songs - 3 hr 54 min
 

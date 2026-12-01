@@ -2,7 +2,7 @@
 
 ### [This Is Kate Bush](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0DnkVH)
 
-> This is Kate Bush\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 64 songs - 4 hr 45 min
 

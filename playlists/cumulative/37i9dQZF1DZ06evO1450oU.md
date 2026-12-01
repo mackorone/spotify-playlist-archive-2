@@ -2,7 +2,7 @@
 
 ### [This Is Salt Creek](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1450oU)
 
-> This is Salt Creek\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 28 songs - 1 hr 43 min
 

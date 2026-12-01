@@ -2,7 +2,7 @@
 
 ### [This Is Luther Vandross](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Czz4Q)
 
-> This is Luther Vandross\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 72 songs - 6 hr 16 min
 

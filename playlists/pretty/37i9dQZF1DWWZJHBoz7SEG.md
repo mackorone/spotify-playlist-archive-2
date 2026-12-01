@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 
 > Evita el frío y quédate tapadito escuchando lo nuevo de Ed Maverick y compañía
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,260,210 likes - 86 songs - 4 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,260,072 likes - 86 songs - 4 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -87,7 +87,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 | 77 | [MAYBACH](https://open.spotify.com/track/5pzmtxje5l0sh5LO6qcuTp) | [Rafa López](https://open.spotify.com/artist/2p7TDgWQS2yxNNSbc62RpW), [Bruno Brunette](https://open.spotify.com/artist/4rBLu7EtzIkpCuVSqYXTtc), [Joaquín Coronel](https://open.spotify.com/artist/5NoHhsqkBw0TMQFfig7eLT) | [MAYBACH](https://open.spotify.com/album/59bXP1pHr0f5LbAn7gIQCU) | 2:13 |
 | 78 | [HORAS DE VUELO](https://open.spotify.com/track/33Umnl9N7DxbKJ8AnZMSGE) | [Bolela](https://open.spotify.com/artist/7K1DEVlWpm4Y5sKRNNoVIZ), [Llane](https://open.spotify.com/artist/7A02nc5WKMBLqSKXxGZ4o8) | [ATENTAMENTE, BOLE](https://open.spotify.com/album/7kqg7jGII0yw8y64RDR9ah) | 2:26 |
 | 79 | [Labios Rotos](https://open.spotify.com/track/7ugkGdlEq2vKQR3i0V0O6s) | [Sofia Thompson](https://open.spotify.com/artist/20OEbPt9V1o5T7jo1ZLGdK) | [Labios Rotos](https://open.spotify.com/album/0DpG2yuvKUJK3gZKNEquV9) | 3:28 |
-| 80 | [grupi](https://open.spotify.com/track/1l5B9P48Kgf02j3tbYm5K4) | [RIVVAA](https://open.spotify.com/artist/1EJ9teYCbzR1V2uGOaqzK5) | [LUCKY](https://open.spotify.com/album/4jIHUHyVAjvfWyGkA8cUti) | 2:34 |
+| 80 | [grupi](https://open.spotify.com/track/1l5B9P48Kgf02j3tbYm5K4) | [RIVVAA](https://open.spotify.com/artist/1EJ9teYCbzR1V2uGOaqzK5), [Lucca](https://open.spotify.com/artist/3Sw5QsqUV0ADRkBYpLcxAs) | [LUCKY](https://open.spotify.com/album/4jIHUHyVAjvfWyGkA8cUti) | 2:34 |
 | 81 | [ÑAKA ÑAKA](https://open.spotify.com/track/1HkAnKKeu7ZryITM9sBERm) | [El More](https://open.spotify.com/artist/6ZkosMYAiABvJfjHlM1gkS), [Dj Kiire](https://open.spotify.com/artist/1jwYIyylx1XF15nbiPtLdu) | [ÑAKA ÑAKA](https://open.spotify.com/album/1VYndt3zpRjukW5RUCdkbU) | 2:42 |
 | 82 | [Jugando al Play](https://open.spotify.com/track/0SoV7yyMBBo2fohtF9APFg) | [Erick MA](https://open.spotify.com/artist/6SNdn2jwMHmuGffKFjsRRP) | [Jugando al Play](https://open.spotify.com/album/1qtdoh3NyLi9ZVG4WoiXA8) | 2:23 |
 | 83 | [24](https://open.spotify.com/track/4us1GSYc5HGW7Rst8no55B) | [Julia Amoroso](https://open.spotify.com/artist/6chzluS9BC5JE8m6DWSUzF) | [24](https://open.spotify.com/album/3siPkfd7bu70ZmVjZCZ89V) | 2:38 |

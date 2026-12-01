@@ -2,7 +2,7 @@
 
 ### [This Is John Williams](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1RMsso)
 
-> This is John Williams\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 79 songs - 5 hr 1 min
 

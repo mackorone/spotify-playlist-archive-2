@@ -2,7 +2,7 @@
 
 ### [This Is Cleo Sol](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2835QK)
 
-> This is Cleo Sol\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 44 songs - 3 hr 0 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Roberta Flack](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0usDEK)
 
-> This is Roberta Flack\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 82 songs - 6 hr 27 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Bikini Kill](https://open.spotify.com/playlist/37i9dQZF1DZ06evO05sxW0)
 
-> This is Bikini Kill\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 36 songs - 1 hr 21 min
 

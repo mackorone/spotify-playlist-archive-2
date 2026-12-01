@@ -2,7 +2,7 @@
 
 ### [This Is Phoenix](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0RenIs)
 
-> This is Phoenix\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 88 songs - 5 hr 18 min
 

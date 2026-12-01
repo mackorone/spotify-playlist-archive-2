@@ -2,7 +2,7 @@
 
 ### [This Is Babyface](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Q10Zy)
 
-> This is Babyface\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 103 songs - 7 hr 16 min
 

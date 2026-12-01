@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0KpeLFwA3tO.md) - [plain]
 
 > The best new music from the wide world of punk\. Cover: Lambrini Girls
 
-[Spotify](https://open.spotify.com/user/spotify) - 337,029 likes - 100 songs - 5 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 337,025 likes - 100 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0KpeLFwA3tO.md) - [plain]
 | 8 | [Notice](https://open.spotify.com/track/1Ygz8qeGSxL3NOqmM7ynX0) | [Brooklyn Comic](https://open.spotify.com/artist/0dtYYVItJlk6W83Qgma7Wl) | [Notice](https://open.spotify.com/album/3VO3twmmfvflUYL32vsYuj) | 3:26 |
 | 9 | [такі як ми](https://open.spotify.com/track/2PtVHZywrXRVjSItWFX3oj) | [sportcafé](https://open.spotify.com/artist/0lRAWX3ZRmeqA99rqvuur5) | [такі як ми](https://open.spotify.com/album/0C2pgctn6jZyir5NoM5Mul) | 4:10 |
 | 10 | [Hot Pursuit](https://open.spotify.com/track/06bDzIFXjSenKWfvX3Jrg8) | [CATPISS](https://open.spotify.com/artist/5Ll0JgZLLDTgq7EXQfT46p) | [Hot Pursuit](https://open.spotify.com/album/2H8bGLz0qLPbVgV5sBkCXa) | 2:21 |
-| 11 | [Killin' Me \(With Lea Bell of Palebloom\)](https://open.spotify.com/track/55FcjVGRHIMMXMETOVXbtc) | [Lonely Spring](https://open.spotify.com/artist/3noGPmqOwQzkj3lMzblV3f) | [Killin' Me \(With Lea Bell of Palebloom\)](https://open.spotify.com/album/4Epi9DXMy12ZkEqggY67IJ) | 2:31 |
+| 11 | [Killin' Me \(With Lea Bell of Palebloom\)](https://open.spotify.com/track/55FcjVGRHIMMXMETOVXbtc) | [Lonely Spring](https://open.spotify.com/artist/3noGPmqOwQzkj3lMzblV3f), [Palebloom](https://open.spotify.com/artist/5lix23W9XlUVAI0sLEaYbM) | [Killin' Me \(With Lea Bell of Palebloom\)](https://open.spotify.com/album/4Epi9DXMy12ZkEqggY67IJ) | 2:31 |
 | 12 | [It'll Pass](https://open.spotify.com/track/1lD4xEoHZ8O4cHPYVoPlxY) | [Bureau De Change](https://open.spotify.com/artist/2au9yGLvpygHfnSIzgLNWK) | [It'll Pass](https://open.spotify.com/album/2qHiNxzgHmTfxjvBOaNSjx) | 2:35 |
 | 13 | [Fool](https://open.spotify.com/track/6otg3nHJ97hRBgdYKGnuxM) | [Mouth Culture](https://open.spotify.com/artist/4Fc4GqcYwYnTePiW3nggrd) | [Dying To Stay](https://open.spotify.com/album/5hJuzRvH2exRfDnA3a5Qds) | 3:52 |
 | 14 | [Comedown](https://open.spotify.com/track/5kICOjCbiEUP5AUYYaPZxw) | [CARSICK](https://open.spotify.com/artist/6FtPotTHovfdRI7wA6YPyH) | [Comedown](https://open.spotify.com/album/3mFSdVL16eNopPM3Wbaq4H) | 3:13 |

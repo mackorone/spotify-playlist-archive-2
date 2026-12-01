@@ -2,7 +2,7 @@
 
 ### [This Is Jorja Smith](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0TW7y8)
 
-> This is Jorja Smith\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 88 songs - 4 hr 51 min
 

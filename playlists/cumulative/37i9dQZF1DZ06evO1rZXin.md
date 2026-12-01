@@ -2,7 +2,7 @@
 
 ### [This Is Banda Vallarta Show](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1rZXin)
 
-> This is Banda Vallarta Show\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 139 songs - 6 hr 47 min
 

@@ -7905,6 +7905,24 @@
     },
     {
       "album": {
+        "name": "golden lands",
+        "url": "https://open.spotify.com/album/3VDy9MkqaJKJO2UTipw2iH"
+      },
+      "artists": [
+        {
+          "name": "Velvet Two Stripes",
+          "url": "https://open.spotify.com/artist/7pbcgkLjLsiXKYoKvdmW9g"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248935,
+      "name": "golden lands",
+      "url": "https://open.spotify.com/track/2Q4MSEjX5iMJDoE4aZnrxK"
+    },
+    {
+      "album": {
         "name": "Good",
         "url": "https://open.spotify.com/album/3aU5OUjdkdbL8q2aOSl20T"
       },
@@ -10870,6 +10888,10 @@
         {
           "name": "Lonely Spring",
           "url": "https://open.spotify.com/artist/3noGPmqOwQzkj3lMzblV3f"
+        },
+        {
+          "name": "Palebloom",
+          "url": "https://open.spotify.com/artist/5lix23W9XlUVAI0sLEaYbM"
         }
       ],
       "date_added": "2026-11-26",
@@ -14900,7 +14922,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 348439,
       "name": "PARTY'S OVER",
       "url": "https://open.spotify.com/track/5eJqtTJXQkOnJ6XR4FU60q"
@@ -18430,7 +18452,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 199479,
       "name": "Swallow The Bomb",
       "url": "https://open.spotify.com/track/6fi18o5Jp6dAIcXPlgzhWF"

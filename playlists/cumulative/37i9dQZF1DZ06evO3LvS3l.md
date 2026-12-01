@@ -2,7 +2,7 @@
 
 ### [This Is David Allan Coe](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3LvS3l)
 
-> This is David Allan Coe\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 65 songs - 3 hr 26 min
 

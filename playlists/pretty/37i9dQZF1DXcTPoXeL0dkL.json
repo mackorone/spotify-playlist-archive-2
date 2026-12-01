@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Los grandes nombres del Vallenato viven aqu\u00ed!",
-  "num_followers": 228892,
+  "num_followers": 228916,
   "original_name": "Vallenato Full Bacano",
   "owner": {
     "name": "Spotify",
@@ -555,6 +555,22 @@
     {
       "added_at": "2025-06-06 05:39:08",
       "album": {
+        "name": "Homenaje",
+        "url": "https://open.spotify.com/album/4iOAopfjsHSqsqpw5jbRVQ"
+      },
+      "artists": [
+        {
+          "name": "Estrellas Vallenatas",
+          "url": "https://open.spotify.com/artist/2nWxgBHLsfOh75ct5c13C7"
+        }
+      ],
+      "duration_ms": 214346,
+      "name": "Obsesi\u00f3n",
+      "url": "https://open.spotify.com/track/2bSnF32fwvIaj603AGo6wn"
+    },
+    {
+      "added_at": "2025-06-06 05:39:08",
+      "album": {
         "name": "Vallenatos Bonitos Bonitos",
         "url": "https://open.spotify.com/album/3zwrFhwgWu2efe7YcS68zn"
       },
@@ -587,6 +603,22 @@
     {
       "added_at": "2025-06-06 05:39:08",
       "album": {
+        "name": "S\u00f3lo Clasicos",
+        "url": "https://open.spotify.com/album/3S5zHT8Grf9yHPq2hvP6gm"
+      },
+      "artists": [
+        {
+          "name": "Binomio de Oro de Am\u00e9rica",
+          "url": "https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ"
+        }
+      ],
+      "duration_ms": 287093,
+      "name": "Dime C\u00f3mo Te Olvido",
+      "url": "https://open.spotify.com/track/3eY3uh3Rj7AkUM6A0qWnYt"
+    },
+    {
+      "added_at": "2025-06-06 05:39:08",
+      "album": {
         "name": "Lo Mejor 17 Grandes Exitos",
         "url": "https://open.spotify.com/album/0tFhJvEQCCOtv50wxeowPz"
       },
@@ -603,22 +635,6 @@
       "duration_ms": 300333,
       "name": "Sin Medir Distancias",
       "url": "https://open.spotify.com/track/01hWPDDBph6Lndib76j8mn"
-    },
-    {
-      "added_at": "2025-06-06 05:39:08",
-      "album": {
-        "name": "S\u00f3lo Clasicos",
-        "url": "https://open.spotify.com/album/3S5zHT8Grf9yHPq2hvP6gm"
-      },
-      "artists": [
-        {
-          "name": "Binomio de Oro de Am\u00e9rica",
-          "url": "https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ"
-        }
-      ],
-      "duration_ms": 287093,
-      "name": "Dime C\u00f3mo Te Olvido",
-      "url": "https://open.spotify.com/track/3eY3uh3Rj7AkUM6A0qWnYt"
     },
     {
       "added_at": "2025-06-06 05:39:08",
@@ -1023,22 +1039,6 @@
       "duration_ms": 300666,
       "name": "Directo al coraz\u00f3n",
       "url": "https://open.spotify.com/track/13RzmI1NWQyyOIGh02egTP"
-    },
-    {
-      "added_at": "2025-06-06 05:39:08",
-      "album": {
-        "name": "Homenaje",
-        "url": "https://open.spotify.com/album/4iOAopfjsHSqsqpw5jbRVQ"
-      },
-      "artists": [
-        {
-          "name": "Estrellas Vallenatas",
-          "url": "https://open.spotify.com/artist/2nWxgBHLsfOh75ct5c13C7"
-        }
-      ],
-      "duration_ms": 214346,
-      "name": "Obsesi\u00f3n",
-      "url": "https://open.spotify.com/track/2bSnF32fwvIaj603AGo6wn"
     },
     {
       "added_at": "2025-06-06 05:39:08",

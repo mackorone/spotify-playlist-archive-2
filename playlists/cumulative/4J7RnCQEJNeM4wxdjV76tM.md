@@ -2,7 +2,7 @@
 
 ### [$$](https://open.spotify.com/playlist/4J7RnCQEJNeM4wxdjV76tM)
 
-> old asl
+> i started tis in 7th grade
 
 669 songs - 1 day 12 hr 55 min
 

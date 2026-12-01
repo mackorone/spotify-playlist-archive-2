@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdKj73Pzxb5r.md) - [plain]
 
 > Rilisan mutakhir dari para musisi arus pinggir tanah air\. Cover: CHI
 
-[Spotify](https://open.spotify.com/user/spotify) - 35,705 likes - 100 songs - 6 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,718 likes - 100 songs - 6 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdKj73Pzxb5r.md) - [plain]
 | 19 | [SAYANG \(I Can't Lie\)](https://open.spotify.com/track/76vXDOIkOXTOWHTxrDYexm) | [Maseta](https://open.spotify.com/artist/7BcNm58gfM6re7QMPFqlo6) | [SAYANG \(I Can't Lie\)](https://open.spotify.com/album/0ZAtfdWuB0K2FxDlesYRAW) | 4:04 |
 | 20 | [Special Section](https://open.spotify.com/track/0jgfPId0BHxisoqvMcLxz6) | [Atlesta](https://open.spotify.com/artist/60bdlCy6b211wIIrNKUWjU), [barirul](https://open.spotify.com/artist/6FeOcgDYAhTks0YpxSTr3h) | [FASHION INTERNET](https://open.spotify.com/album/6Lzf4X9qYoeaZ1QOLJQ1Fy) | 3:34 |
 | 21 | [Terjaga Lagi](https://open.spotify.com/track/7bkJLI3IM5ZG0iDq9XOO4j) | [ZZUF](https://open.spotify.com/artist/3bAPJlYXp3xosM0se7sttr) | [Zzuf](https://open.spotify.com/album/7q975qcq1XsO3uwj0pxiFm) | 3:12 |
-| 22 | [Hawa](https://open.spotify.com/track/0Q7p2SEgilFWbZvqbQf9ra) | [Havva](https://open.spotify.com/artist/7eawPAKLgohJE8qtLGP014) | [Hawa](https://open.spotify.com/album/3SLWNWor3ibLWQHy5BkRiE) | 3:41 |
+| 22 | [Hawa](https://open.spotify.com/track/0Q7p2SEgilFWbZvqbQf9ra) | [Havva](https://open.spotify.com/artist/7eawPAKLgohJE8qtLGP014) | [Hawa](https://open.spotify.com/album/3SLWNWor3ibLWQHy5BkRiE) | 3:38 |
 | 23 | [Before You Go](https://open.spotify.com/track/2lJLsTZK6fe83NjJzT6cQS) | [The Candle Light Children](https://open.spotify.com/artist/59PyMbVTNW1JNa6aCHGFGW) | [Before You Go](https://open.spotify.com/album/1Hmkit4XQjy665ZmGmqdkJ) | 3:59 |
 | 24 | [Semesta](https://open.spotify.com/track/3UGFBisKkqo58s1DQfisQP) | [Mighfar Suganda](https://open.spotify.com/artist/6fnPHFhTbkcDHj9CjpGzlG) | [Semesta X Nirvana](https://open.spotify.com/album/7AF66oleVbwgqvtmZdhW67) | 2:16 |
 | 25 | [Tak Kutemukan Lagi Apa Yang Dapat Dicintai Dari Hidup Ini \- Super Sad Version](https://open.spotify.com/track/08EbgBWdf8BgVNEIBVqxqy) | [Sajama Cut](https://open.spotify.com/artist/33lCWREMjKEXJHUMbSkZle) | [Cowabunga Deluxe](https://open.spotify.com/album/7zbaCpKnFcDRxCvA6Srh7e) | 5:40 |

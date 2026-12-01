@@ -2,7 +2,7 @@
 
 ### [This Is Joy Oladokun](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4pbj8d)
 
-> This is Joy Oladokun\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 122 songs - 6 hr 52 min
 

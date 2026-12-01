@@ -1,13 +1,29 @@
 {
   "description": "The home of rage rap. Cover: Playboi Carti",
-  "num_followers": 164631,
+  "num_followers": 164709,
   "original_name": "RAGE",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAAXAZMR0mBYZyIhJ2CNNJFsjXlN",
+  "snapshot_id": "AAAAAK/E0mZZlxvKFNqd0G9a4C4nUoJY",
   "tracks": [
+    {
+      "added_at": "2026-11-30 20:36:27",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Playboi Carti",
+          "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+        }
+      ],
+      "duration_ms": 120865,
+      "name": "AHH YEA",
+      "url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
+    },
     {
       "added_at": "2026-11-27 05:01:40",
       "album": {
@@ -194,6 +210,10 @@
         {
           "name": "Molly Santana",
           "url": "https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU"
+        },
+        {
+          "name": "Che",
+          "url": "https://open.spotify.com/artist/5A7T1LAGJg5NXySBoIKUmF"
         }
       ],
       "duration_ms": 158154,

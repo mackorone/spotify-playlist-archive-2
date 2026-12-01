@@ -136,7 +136,7 @@
       ],
       "date_added": "2026-07-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 167578,
       "name": "7 din 7",
       "url": "https://open.spotify.com/track/0tFGvE5jMG4rl8e0gP71ti"
@@ -212,7 +212,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 192000,
       "name": "Acasa",
       "url": "https://open.spotify.com/track/3FAIKwNDwlC9l60MvfWAK0"
@@ -520,7 +520,7 @@
       ],
       "date_added": "2026-08-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 188307,
       "name": "Alo, Scuze!",
       "url": "https://open.spotify.com/track/3SJ4jIR6QGX8QSth1NDwuw"
@@ -1030,6 +1030,24 @@
       "duration_ms": 146000,
       "name": "AROGANT",
       "url": "https://open.spotify.com/track/630iI8q5HlUsMGaUS2qojM"
+    },
+    {
+      "album": {
+        "name": "Aroganta",
+        "url": "https://open.spotify.com/album/0exq6QvUfWk1gKdTGet7Kq"
+      },
+      "artists": [
+        {
+          "name": "Mariano",
+          "url": "https://open.spotify.com/artist/6lrgzrRBuMJQZeHMLTBpCg"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169795,
+      "name": "Aroganta",
+      "url": "https://open.spotify.com/track/5CP04HPY0NybXS5SZ3OLBm"
     },
     {
       "album": {
@@ -1927,6 +1945,28 @@
     },
     {
       "album": {
+        "name": "Burn This Shit Down (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/0jgRjaxbK29djrWFc8qcTN"
+      },
+      "artists": [
+        {
+          "name": "Travis Scott",
+          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260000,
+      "name": "Burn This Shit Down (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
+    },
+    {
+      "album": {
         "name": "Party Never Ends, Part 1 (Deluxe Edition)",
         "url": "https://open.spotify.com/album/45WWiybURSpC7tslSxGnrf"
       },
@@ -2236,7 +2276,7 @@
       ],
       "date_added": "2026-08-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 180000,
       "name": "CEARTA - RADIO SESSION",
       "url": "https://open.spotify.com/track/1R8FVJFRIsSPY60xOrSMol"
@@ -4546,6 +4586,28 @@
       "duration_ms": 224877,
       "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
       "url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO"
+    },
+    {
+      "album": {
+        "name": "Trap God 2",
+        "url": "https://open.spotify.com/album/327qRhLMXOOwsx3IXxZZxM"
+      },
+      "artists": [
+        {
+          "name": "Gucci Mane",
+          "url": "https://open.spotify.com/artist/13y7CgLHjMVRMDqxdx0Xdo"
+        },
+        {
+          "name": "Lloyd",
+          "url": "https://open.spotify.com/artist/1Xfmvd48oOhEWkscWyEbh9"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266160,
+      "name": "Fly Shit (feat. Lloyd)",
+      "url": "https://open.spotify.com/track/5K400XRgf6GWybf91VyTvL"
     },
     {
       "album": {
@@ -8242,7 +8304,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 259002,
       "name": "O lume nebuna, nebuna de tot",
       "url": "https://open.spotify.com/track/2BN8WJucOgd2xrc2lUuDzn"
@@ -8850,6 +8912,24 @@
       "duration_ms": 193481,
       "name": "Poti Sa-mi Iei Tot - Doamna si Vagabondu",
       "url": "https://open.spotify.com/track/0fq0NieyTdydUQJ0FWrtTy"
+    },
+    {
+      "album": {
+        "name": "A Iesit Soarele Din Nori",
+        "url": "https://open.spotify.com/album/0QHzykYLP3YGtTk6TKpilF"
+      },
+      "artists": [
+        {
+          "name": "Florin Salam",
+          "url": "https://open.spotify.com/artist/6Ujb9g9pljLl91qELsPZYo"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254667,
+      "name": "Poza Ta Nu Ma Saruta",
+      "url": "https://open.spotify.com/track/2bAhWfbMvRFT3c2UdOaySN"
     },
     {
       "album": {
@@ -10626,6 +10706,24 @@
       "duration_ms": 183374,
       "name": "Tattoo",
       "url": "https://open.spotify.com/track/1DmW5Ep6ywYwxc2HMT5BG6"
+    },
+    {
+      "album": {
+        "name": "Te Fac Sa Mori De Mine",
+        "url": "https://open.spotify.com/album/11aDd1Hfg5zTNOsEX6Vbdz"
+      },
+      "artists": [
+        {
+          "name": "Vali Vijelie & Laura Vass",
+          "url": "https://open.spotify.com/artist/1t7T4DYTxQgkK5xUzoWih4"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222347,
+      "name": "Te Fac Sa Mori De Mine",
+      "url": "https://open.spotify.com/track/6BgYIu4nTu8t17YdozyQWK"
     },
     {
       "album": {

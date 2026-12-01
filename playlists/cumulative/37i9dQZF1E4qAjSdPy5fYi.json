@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-12-14",
-  "description": "With UrvTek, STYXVII, Learke and more",
+  "description": "With STYXVII, UrvTek, sixwing and more",
   "name": "Kittydog Radio",
   "tracks": [
     {
@@ -634,7 +634,7 @@
       ],
       "date_added": "2024-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 132310,
       "name": "Anymore",
       "url": "https://open.spotify.com/track/6pfSkblIvBclJXPvFcwNaf"
@@ -722,7 +722,7 @@
       ],
       "date_added": "2026-10-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-10",
+      "date_removed": null,
       "duration_ms": 144000,
       "name": "ASS UP!",
       "url": "https://open.spotify.com/track/0hDQWnn8DjagrS2NatbURe"
@@ -1264,7 +1264,7 @@
       ],
       "date_added": "2026-03-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-24",
+      "date_removed": null,
       "duration_ms": 160959,
       "name": "BREAK YOUR BRAIN",
       "url": "https://open.spotify.com/track/3AKnWc4TGOYrYyu2slnMCT"
@@ -1496,7 +1496,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-27",
+      "date_removed": null,
       "duration_ms": 293522,
       "name": "CAROUSEL OF DREAD",
       "url": "https://open.spotify.com/track/3pfZ1lO05zZsmKjeT646K2"
@@ -1532,7 +1532,7 @@
       ],
       "date_added": "2025-02-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 121573,
       "name": "CATBOY JERMA",
       "url": "https://open.spotify.com/track/2yVtfEQ0EVMIA3qKDoDmW7"
@@ -1554,7 +1554,7 @@
       ],
       "date_added": "2025-07-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 172109,
       "name": "Catdelions IIS",
       "url": "https://open.spotify.com/track/6TROIvKbmnmfIZhuN2v3Vj"
@@ -1576,7 +1576,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-19",
+      "date_removed": null,
       "duration_ms": 175195,
       "name": "catgirl anthem",
       "url": "https://open.spotify.com/track/4AnrMX0CZot2CVBy6Gz8XX"
@@ -1594,7 +1594,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 220988,
       "name": "CELLULAR",
       "url": "https://open.spotify.com/track/3TYt6xQTU3hCazzI8pUoEM"
@@ -1786,7 +1786,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 110764,
       "name": "clicker training",
       "url": "https://open.spotify.com/track/1CfIqRIywjlFiUxLXKKT0X"
@@ -1808,6 +1808,24 @@
       "duration_ms": 110764,
       "name": "clicker training",
       "url": "https://open.spotify.com/track/69nahcGK3QnZN3n6CZ57JE"
+    },
+    {
+      "album": {
+        "name": "Put Some New Wings & Horns On Whoever",
+        "url": "https://open.spotify.com/album/2CU0O92pp169GZ1CoW2HRy"
+      },
+      "artists": [
+        {
+          "name": "4lung",
+          "url": "https://open.spotify.com/artist/0OJS9aMfVg5cd30ZXyHU9L"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205096,
+      "name": "cluster a-ok",
+      "url": "https://open.spotify.com/track/1w4NabHsb9YEDcG4c6ZzUD"
     },
     {
       "album": {
@@ -1974,7 +1992,7 @@
       ],
       "date_added": "2025-02-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 201456,
       "name": "DEATHRAVE",
       "url": "https://open.spotify.com/track/6AcE5etPybYmRF656WUsae"
@@ -2528,7 +2546,7 @@
       ],
       "date_added": "2025-05-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 87418,
       "name": "feel like a folder",
       "url": "https://open.spotify.com/track/15jlJhtJB2vrgy2zUOobN0"
@@ -3314,7 +3332,7 @@
       ],
       "date_added": "2025-02-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-14",
+      "date_removed": null,
       "duration_ms": 201951,
       "name": "I Need Coffee - Remix",
       "url": "https://open.spotify.com/track/10hQaGJs4fnENxawWcwkPL"
@@ -3524,7 +3542,7 @@
       ],
       "date_added": "2024-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 278700,
       "name": "i'm down",
       "url": "https://open.spotify.com/track/7uzi1qfd28lYxjJDxhiH5y"
@@ -3542,7 +3560,7 @@
       ],
       "date_added": "2025-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 171996,
       "name": "I'm Just Fucking With You (Yes, You Specifically!)",
       "url": "https://open.spotify.com/track/6E6iLBbiPppYmO8WRVCYIK"
@@ -3600,7 +3618,7 @@
       ],
       "date_added": "2024-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 133114,
       "name": "ICE CREAM PARTY",
       "url": "https://open.spotify.com/track/3SvmZCUGalhWSHFaNVOkhn"
@@ -3756,7 +3774,7 @@
       ],
       "date_added": "2024-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 120052,
       "name": "indecision - kittydog remix!!",
       "url": "https://open.spotify.com/track/0VZGHTNfeQ1bPYxcg7rH6Y"
@@ -4028,7 +4046,7 @@
       ],
       "date_added": "2025-08-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-30",
+      "date_removed": null,
       "duration_ms": 164746,
       "name": "KILL YOURSELF",
       "url": "https://open.spotify.com/track/13rSC7PiWGDR15lZxgrxtw"
@@ -4064,7 +4082,7 @@
       ],
       "date_added": "2026-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 162522,
       "name": "kinky murder machine",
       "url": "https://open.spotify.com/track/5f60P0qQuFW6UfNHDhhsEw"
@@ -4144,7 +4162,7 @@
       ],
       "date_added": "2026-06-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 138946,
       "name": "L37 17 0u7",
       "url": "https://open.spotify.com/track/59Bil4Qr68rk3Rz6HS5pLo"
@@ -4256,7 +4274,7 @@
       ],
       "date_added": "2025-05-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 166750,
       "name": "LFG",
       "url": "https://open.spotify.com/track/4v0LYAYKIfl66eNmKz6pXA"
@@ -4350,7 +4368,7 @@
       ],
       "date_added": "2026-09-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 193885,
       "name": "Like It Never Happened",
       "url": "https://open.spotify.com/track/7CuugUWtJwr1KroazE3l1n"
@@ -4434,7 +4452,7 @@
       ],
       "date_added": "2025-04-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 200665,
       "name": "LUV3 SICK!!",
       "url": "https://open.spotify.com/track/2MJasRtiBZPIlQ6qzmsRPN"
@@ -5006,7 +5024,7 @@
       ],
       "date_added": "2026-07-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 170806,
       "name": "Naked (Take It Off)",
       "url": "https://open.spotify.com/track/7JK1S7nir9iTilzLYnJMun"
@@ -5136,7 +5154,7 @@
       ],
       "date_added": "2024-12-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 111494,
       "name": "no inbetween",
       "url": "https://open.spotify.com/track/0oZ40mVIogyQEXwzPHwofi"
@@ -5654,7 +5672,7 @@
       ],
       "date_added": "2024-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 173337,
       "name": "Pity Party",
       "url": "https://open.spotify.com/track/1kcm01NZrEejx3PTaE7A0t"
@@ -5856,7 +5874,7 @@
       ],
       "date_added": "2024-12-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 85500,
       "name": "PUPPY TF",
       "url": "https://open.spotify.com/track/7Mf4WiQGRUBhWhDjiYjbLt"
@@ -6532,7 +6550,7 @@
       ],
       "date_added": "2025-05-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 248000,
       "name": "Stay true",
       "url": "https://open.spotify.com/track/2lS3JK9ZgW47cMsxYbGV0x"
@@ -6608,7 +6626,7 @@
       ],
       "date_added": "2024-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 131378,
       "name": "superposition",
       "url": "https://open.spotify.com/track/0foq1CuScisKw9QXmktboo"
@@ -6666,7 +6684,7 @@
       ],
       "date_added": "2026-08-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 146562,
       "name": "SWITCH",
       "url": "https://open.spotify.com/track/54gve2xZ1LCFuwKfZ2hiw5"
@@ -6884,6 +6902,24 @@
       "duration_ms": 139727,
       "name": "TH4T BOY",
       "url": "https://open.spotify.com/track/2ScBYzC5Rji8K2UYqy0XPA"
+    },
+    {
+      "album": {
+        "name": "TH4T BOY (Remixes)",
+        "url": "https://open.spotify.com/album/74vEpNjUzvV9ggNvNtlk1c"
+      },
+      "artists": [
+        {
+          "name": "D3s1ph3r",
+          "url": "https://open.spotify.com/artist/01jFnAwn0INqOjRi0DjRp7"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117500,
+      "name": "TH4T BOY - Nightcore",
+      "url": "https://open.spotify.com/track/77K4J6aVL15RuqXHzk10Nn"
     },
     {
       "album": {
@@ -7702,7 +7738,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-26",
+      "date_removed": null,
       "duration_ms": 130200,
       "name": "You're Mine",
       "url": "https://open.spotify.com/track/27F4yR8iuqp618jPDQCjnM"

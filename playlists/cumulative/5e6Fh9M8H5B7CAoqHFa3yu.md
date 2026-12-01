@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,899 songs - 7 day 0 hr 1 min
+2,901 songs - 7 day 0 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2122,6 +2122,7 @@
 | [Same Old Story](https://open.spotify.com/track/5dHYtA57E2ZBIOXvElxgCZ) | [Release the Captive](https://open.spotify.com/artist/1v6EAnmC8SD44ntg7OT7uj) | [Same Old Story](https://open.spotify.com/album/1G7aMcB7dRIE0gChH2zi63) | 4:38 | 2024-04-10 |  |
 | [Sampai Kau Kembali](https://open.spotify.com/track/0nAyih1mjCRH347QsMgiN7) | [Ian Nasution](https://open.spotify.com/artist/4SQO8nHhrCupEhr8fLfemf) | [Sampai Kau Kembali](https://open.spotify.com/album/3hhMLe5xs73PXXKmQAo2vU) | 3:08 | 2025-07-17 |  |
 | [SAN MARTINO TRAP](https://open.spotify.com/track/1exkDEv8DNoTrbdNvsg8ry) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [SAN MARTINO TRAP](https://open.spotify.com/album/1ak5hcXFSs4QX7lQPauozI) | 1:53 | 2025-11-25 |  |
+| [Sandlot Crush](https://open.spotify.com/track/4bC9oz7q9WJ7bf8WZxxvJO) | [4est Fleur](https://open.spotify.com/artist/1e6iPCtpgbbp5rs49IsDOK) | [Sandlot Crush](https://open.spotify.com/album/0jbKkXE3em5BLNNwYt9pJm) | 3:14 | 2026-11-30 |  |
 | [Sangue Fluttuante](https://open.spotify.com/track/77ATWA5poUKLZ7oed0irQo) | [Giuseppe Luca Rossitto](https://open.spotify.com/artist/5QnhAqWKyLyvz2mVeyp1So), [Paolo Russotto](https://open.spotify.com/artist/2qojmQGNwkXtfulktkX35X) | [Sangue Fluttuante](https://open.spotify.com/album/2EqZSvCTBXsAWu17a41hJH) | 3:49 | 2025-03-14 |  |
 | [SANPO](https://open.spotify.com/track/0iF1OTM8gKRmN2IiFzWV8F) | [RAS TAMANO](https://open.spotify.com/artist/4yOfZvC32oEIseTaawz38b), [DAHBORS](https://open.spotify.com/artist/20aCe88nAWk6yealnABwKr) | [SANPO](https://open.spotify.com/album/2VSLs9f2MV45VPmlipsCJK) | 5:23 | 2025-11-26 |  |
 | [Santa Maria strela do dia](https://open.spotify.com/track/0HR1y4lTgRX3UiM9Vrexoc) | [Alfonso X El Sabio](https://open.spotify.com/artist/0QU55IdOPz8w9ZKjvCKyxH), [Pablo Despeyroux](https://open.spotify.com/artist/5PIQKptSn7b9KGsMrK296N) | [Música Antigua Para Cítola Y Vihuela](https://open.spotify.com/album/03xRLo5mXY5KsALtg92jCh) | 1:20 | 2025-08-12 |  |
@@ -2317,6 +2318,7 @@
 | [Stay](https://open.spotify.com/track/0TdWVbcerMAcvljXrl9gpG) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [BE](https://open.spotify.com/album/6nYfHQnvkvOTNHnOhDT3sr) | 3:24 | 2026-03-15 |  |
 | [Stay 2 \(Closer\)](https://open.spotify.com/track/6gbnhvUml4osaxAfTwZ1ZQ) | [Lex Rush](https://open.spotify.com/artist/0XtrPIfMfSwzQsh1pEu345), [Becky Krill](https://open.spotify.com/artist/5nxZIgo7DavlytCT1lfCxU) | [Stay 2 \(Closer\)](https://open.spotify.com/album/1ifEU2M2ntGIsU433G7GyT) | 4:21 | 2026-05-19 |  |
 | [Stay Dub](https://open.spotify.com/track/1g8HIyOwavNqGKaprSeu2d) | [dub cmd](https://open.spotify.com/artist/0rmgh8IDlWiipBDcm51cPw), [Sister Maki](https://open.spotify.com/artist/0fTqAE38kumHlbefsPeUDi) | [Way to Zion, Pt\. 1](https://open.spotify.com/album/3sxmfGWpS2A1nQhnDFOjvy) | 5:02 | 2024-07-06 |  |
+| [Stay for a While](https://open.spotify.com/track/5G5n2OTRpZzOOG1gmdIRdQ) | [N3RO](https://open.spotify.com/artist/3VH4ac2WZh76HJm6nqIPIF) | [Stay for a While](https://open.spotify.com/album/4cF2R40r11Zp5suf7uArjY) | 3:54 | 2026-12-01 |  |
 | [Stay With Me](https://open.spotify.com/track/1Dvvldeo3z38BZmCzpFYl9) | [dub cmd](https://open.spotify.com/artist/0rmgh8IDlWiipBDcm51cPw), [Sister Maki](https://open.spotify.com/artist/0fTqAE38kumHlbefsPeUDi) | [Way to Zion, Pt\. 1](https://open.spotify.com/album/3sxmfGWpS2A1nQhnDFOjvy) | 4:03 | 2024-07-06 |  |
 | [Steamroller](https://open.spotify.com/track/5t4lCUVCHh65FOgYH1xxPN) | [feeble little horse](https://open.spotify.com/artist/2GJa7lPCjAB1rKXptXrfy8) | [Girl with Fish](https://open.spotify.com/album/4lVMhVIgEdxIoTu7gS7CoT) | 3:25 | 2024-03-04 |  |
 | [Stefany](https://open.spotify.com/track/6rvatEJiXYDd5MhxvDMj7H) | [Nine Angel](https://open.spotify.com/artist/1Lc1Ou5z78fgizSFbUlj8Y) | [Stefany](https://open.spotify.com/album/77EwDgrz2ahxRXjQD1yDGG) | 1:11 | 2026-04-23 | 2026-08-27 |

@@ -2,7 +2,7 @@
 
 ### [This Is Roy Ayers](https://open.spotify.com/playlist/37i9dQZF1DZ06evO43lj9b)
 
-> This is Roy Ayers\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 84 songs - 6 hr 39 min
 

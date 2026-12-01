@@ -2,7 +2,7 @@
 
 ### [This Is Anuhea](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1EskP2)
 
-> This is Anuhea\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 168 songs - 10 hr 15 min
 

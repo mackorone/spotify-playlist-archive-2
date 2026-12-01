@@ -2,7 +2,7 @@
 
 ### [This Is El Chapo De Sinaloa](https://open.spotify.com/playlist/37i9dQZF1DZ06evO31TGEC)
 
-> This is El Chapo De Sinaloa\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 110 songs - 5 hr 31 min
 

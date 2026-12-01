@@ -2,7 +2,7 @@
 
 ### [This Is Dario Marianelli](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0cnNhm)
 
-> This is Dario Marianelli\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 47 songs - 2 hr 12 min
 

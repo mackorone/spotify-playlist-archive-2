@@ -186,8 +186,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFO7Uzjunmbbs.md) - [plain]
 | 176 | [Trust You \- with Emily Weisband](https://open.spotify.com/track/5nApMDFzAX1yg8rKCmTjfq) | [Ross Copperman](https://open.spotify.com/artist/5nHR37FDSU4I0QQta0AZ1C), [Emily Weisband](https://open.spotify.com/artist/1am9EW2QubqpkCbg29vu5n) | [Trust You \(with Emily Weisband\)](https://open.spotify.com/album/2QLlIALXN4iTQP9ecqRhcy) | 2:42 |
 | 177 | [Scars to Prove It](https://open.spotify.com/track/5afIFNtGZ9fRl1ZnWblazo) | [Thomason](https://open.spotify.com/artist/73fNf3ENJ2EA0UbJhmSaDV) | [Livin' Left to Do](https://open.spotify.com/album/6yMiR9tsCtAhOlnZ3ELpNU) | 3:00 |
 | 178 | [Things I'm Over](https://open.spotify.com/track/08LSXLfxbNXFy93dv0JWPW) | [Emily Weisband](https://open.spotify.com/artist/1am9EW2QubqpkCbg29vu5n) | [Identity Crisis](https://open.spotify.com/album/3lbaOO0V8HmnSDcmd85QAw) | 3:43 |
-| 179 | [The Holly Jolly Truth](https://open.spotify.com/track/6paG6Wtzr2Ad6tswOPwKm9) | [Emily Weisband](https://open.spotify.com/artist/1am9EW2QubqpkCbg29vu5n) | [The Holly Jolly Truth](https://open.spotify.com/album/0NYzc9tVrg1CooKDSrO7JO) | 3:54 |
-| 180 | [TOUGH ACT TO FOLLOW](https://open.spotify.com/track/6UNYxJ3tYP0NOghZCAiKuB) | [Lily Rose](https://open.spotify.com/artist/3lkwNhvm2fbh4q8CIe47n3) | [TOUGH ACT TO FOLLOW](https://open.spotify.com/album/6sEddEBgaoufGwSBTRGD4i) | 3:16 |
+| 179 | [TOUGH ACT TO FOLLOW](https://open.spotify.com/track/6UNYxJ3tYP0NOghZCAiKuB) | [Lily Rose](https://open.spotify.com/artist/3lkwNhvm2fbh4q8CIe47n3) | [TOUGH ACT TO FOLLOW](https://open.spotify.com/album/6sEddEBgaoufGwSBTRGD4i) | 3:16 |
+| 180 | [The Holly Jolly Truth](https://open.spotify.com/track/6paG6Wtzr2Ad6tswOPwKm9) | [Emily Weisband](https://open.spotify.com/artist/1am9EW2QubqpkCbg29vu5n) | [The Holly Jolly Truth](https://open.spotify.com/album/0NYzc9tVrg1CooKDSrO7JO) | 3:54 |
 | 181 | [The Roads](https://open.spotify.com/track/36tm6Y91L7LviYdqtI3yiO) | [Haley Mae Campbell](https://open.spotify.com/artist/2NDqx1z4TTkFr0QOnk8nX3) | [Dear Life](https://open.spotify.com/album/7n8CgwFyFhkF0z71DXFjfO) | 3:11 |
 | 182 | [Make Me Miss You](https://open.spotify.com/track/79j5qPDgK7kPBgqIFedLQG) | [Emily Weisband](https://open.spotify.com/artist/1am9EW2QubqpkCbg29vu5n) | [Identity Crisis](https://open.spotify.com/album/3lbaOO0V8HmnSDcmd85QAw) | 3:23 |
 | 183 | [20 Dollars In My Pocket](https://open.spotify.com/track/5mIMR7bpCXOSNFQazLPDGL) | [The Lovelocks](https://open.spotify.com/artist/21m7MPdzeRDKWdUc8iN9lr) | [20 Dollars In My Pocket](https://open.spotify.com/album/0zrJ1jWlPHL27aqXA2xeAe) | 3:05 |
@@ -229,4 +229,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFO7Uzjunmbbs.md) - [plain]
 | 219 | [Stay](https://open.spotify.com/track/7AYev376NUrJ1JaxmfhKyM) | [Andenix](https://open.spotify.com/artist/1vxk9sFXF2O4fUymcUUllP), [Josh Knox](https://open.spotify.com/artist/7ynWG75kdenNhClpJwwx4M) | [Stay](https://open.spotify.com/album/2tXewxcwpzvvZw7prXByPS) | 4:07 |
 | 220 | [Heartache](https://open.spotify.com/track/1ANoywqSXzofnUGE2ZXENq) | [Lil JJ Reynolds](https://open.spotify.com/artist/6tOlcdCH7l4MwVW8EyHBDC) | [Heartache](https://open.spotify.com/album/0R8XSYdAgRsBc5saCdVQUl) | 3:12 |
 
-Snapshot ID: `AcjASAAAAAB/DLCM7WB7ZF7CpLKWjN0p`
+Snapshot ID: `AcjH0gAAAAArZetoF7e7inkbbLWY+loY`

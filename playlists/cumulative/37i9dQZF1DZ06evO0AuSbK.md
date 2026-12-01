@@ -2,7 +2,7 @@
 
 ### [This Is Limp Bizkit](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0AuSbK)
 
-> This is Limp Bizkit\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 64 songs - 4 hr 16 min
 

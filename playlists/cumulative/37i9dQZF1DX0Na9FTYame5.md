@@ -4,7 +4,7 @@
 
 > Deutschrap für die emotions\. Cover: Mucco
 
-437 songs - 19 hr 45 min
+438 songs - 19 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -272,10 +272,11 @@
 | [mit dir ist es anders](https://open.spotify.com/track/5pYwlWa3wwKlTEyt4jvWvS) | [Montez](https://open.spotify.com/artist/5ZY4M2aGiTaZQEP6HfqeJc) | [pass auf mein herz auf](https://open.spotify.com/album/1Cyp8PDZmddPo100wHR09j) | 2:36 | 2024-10-14 |  |
 | [Mittelfinger](https://open.spotify.com/track/3SuzunWJyo7gaedTPAp06r) | [Florentina](https://open.spotify.com/artist/7adCbfW9aRcBxWhuuSNXTo) | [Mittelfinger](https://open.spotify.com/album/7vR1STUfZ9Io0u1Ei67XDH) | 2:09 | 2024-06-28 | 2024-08-23 |
 | [Mitten im Leben](https://open.spotify.com/track/4lrMjKFODnG1w3RObnHEYc) | [Stacks102](https://open.spotify.com/artist/32AAxPlW6sOK0nopTJM7sv), [KATI K](https://open.spotify.com/artist/277dytbjtOXNnvRXf7Dyyv), [102 Boyz](https://open.spotify.com/artist/78TTCmh2koperK5NBn7DgR) | [Mitten im Leben](https://open.spotify.com/album/5Aux7ZXF6u4siHoFvy3k6q) | 2:03 | 2025-08-14 | 2025-09-12 |
-| [Mitten in der Nacht](https://open.spotify.com/track/4MxKZPqKG1YIKkloGt82Pv) | [Dardan](https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp), [Azet](https://open.spotify.com/artist/39KEQQAG9JhIt71g9NEVhh) | [Mitten in der Nacht](https://open.spotify.com/album/4EA2EVD7Qdd5ynXvY4viXs) | 2:46 | 2026-07-02 |  |
+| [Mitten in der Nacht](https://open.spotify.com/track/4MxKZPqKG1YIKkloGt82Pv) | [Dardan](https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp), [Azet](https://open.spotify.com/artist/39KEQQAG9JhIt71g9NEVhh) | [Mitten in der Nacht](https://open.spotify.com/album/4EA2EVD7Qdd5ynXvY4viXs) | 2:46 | 2026-07-02 | 2026-12-01 |
 | [Mondlicht](https://open.spotify.com/track/0pvXz9FgGWxFXagwtQIQOO) | [Nina Chuba](https://open.spotify.com/artist/2kS9NyuATpYwjeB93h24H5), [MAJAN](https://open.spotify.com/artist/60pVmLS5zlt31OWk340O3U) | [Glas](https://open.spotify.com/album/1oMWwWSqcGxpn2YhsYkNt6) | 3:39 | 2024-06-28 | 2024-09-02 |
 | [Monoton](https://open.spotify.com/track/6gZEyiqUvEpWpJYz7QjLjx) | [MAJAN](https://open.spotify.com/artist/60pVmLS5zlt31OWk340O3U), [Megaloh](https://open.spotify.com/artist/7M6ItqYUMPQRQQ5q54tl7G), [Schmyt](https://open.spotify.com/artist/2DysK49GjODUdRupTMZrfb) | [BOI](https://open.spotify.com/album/48xBOWLlBupgfhNKkErgDJ) | 3:48 | 2024-06-28 | 2025-08-20 |
 | [Monster](https://open.spotify.com/track/6Cg5DRA6kHhpEYaoNGHwP6) | [Kool Savas](https://open.spotify.com/artist/1SUu1Bi7ev9HbOzyVC77qD), [Enny\-Mae](https://open.spotify.com/artist/61PUjJm9JH5ck3LxD6RypE) | [Monster](https://open.spotify.com/album/1c1qW3rQsXJ8EpM11NMjsb) | 2:35 | 2025-08-28 | 2025-11-12 |
+| [Morgen](https://open.spotify.com/track/5AWpJyzbmfpMzJKIdTqiyk) | [KC Rebell](https://open.spotify.com/artist/5p7mWeX4RlvqBCxylfiXdE) | [Morgen](https://open.spotify.com/album/6QMDf5ey9ikjN7mabZb7ZY) | 2:06 | 2026-11-26 |  |
 | [Morpheus](https://open.spotify.com/track/33UJjKCtghGywf33vRZl1u) | [Bushido](https://open.spotify.com/artist/3c96G4d2lUOxhomM2mby5S) | [König für immer](https://open.spotify.com/album/4Ruh25eyPDaVdu7KyW67hZ) | 3:10 | 2024-06-28 | 2024-07-24 |
 | [Mrs\. Toxic](https://open.spotify.com/track/3uhwFTBCoTO7VyW0NH9u1i) | [MERO](https://open.spotify.com/artist/5wyWp867LWGjFmYZXVSFnZ) | [Mrs\. Toxic](https://open.spotify.com/album/5X9r4CedgRKY71uwTyU1rV) | 2:28 | 2025-10-09 | 2026-02-23 |
 | [MUTTER](https://open.spotify.com/track/6AX3qLyLXuzs0VTyaCb90l) | [CAPO](https://open.spotify.com/artist/5y9wg9qkGBl0n9v9RzaPKu), [Haftbefehl](https://open.spotify.com/artist/6ynopZPMBXcIGBI9M02Un5) | [MUTTER](https://open.spotify.com/album/2o2kbAz1RPL8hGkiKtHiXC) | 2:40 | 2026-02-12 | 2026-04-28 |

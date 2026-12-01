@@ -4557,6 +4557,24 @@
     },
     {
       "album": {
+        "name": "AFFEDER M\u0130Y\u0130M?",
+        "url": "https://open.spotify.com/album/4hfEui6BSkaGOzDWc167VT"
+      },
+      "artists": [
+        {
+          "name": "Siyam",
+          "url": "https://open.spotify.com/artist/20VUzeHAjxKUEJuXT6EiMo"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126315,
+      "name": "AFFEDER M\u0130Y\u0130M?",
+      "url": "https://open.spotify.com/track/0NK06c6peDKYtGHdksqCIa"
+    },
+    {
+      "album": {
         "name": "AFFEDERSEM HED\u0130YE",
         "url": "https://open.spotify.com/album/0ePtrf5tJMTDMYLvweD131"
       },
@@ -4608,24 +4626,6 @@
       "duration_ms": 120960,
       "name": "Affediyor",
       "url": "https://open.spotify.com/track/5hle6lxATopcRIFwYiJNZs"
-    },
-    {
-      "album": {
-        "name": "AFFERDER MIYIM",
-        "url": "https://open.spotify.com/album/4hfEui6BSkaGOzDWc167VT"
-      },
-      "artists": [
-        {
-          "name": "Siyam",
-          "url": "https://open.spotify.com/artist/20VUzeHAjxKUEJuXT6EiMo"
-        }
-      ],
-      "date_added": "2026-11-26",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 126315,
-      "name": "AFFERDER MIYIM",
-      "url": "https://open.spotify.com/track/0NK06c6peDKYtGHdksqCIa"
     },
     {
       "album": {
@@ -206838,8 +206838,8 @@
       },
       "artists": [
         {
-          "name": "karTON",
-          "url": "https://open.spotify.com/artist/2UldW6qHlKmr9a1WpySkzS"
+          "name": "KARTON",
+          "url": "https://open.spotify.com/artist/7ehIqnsAnRY2XGbuVLiYAU"
         }
       ],
       "date_added": "2026-11-26",

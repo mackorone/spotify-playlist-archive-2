@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "The new & hottest K-Pop is here! (Cover: TOMORROW X TOGETHER)",
+  "description": "The new & hottest K-Pop is here! (Cover: TAEYEON)",
   "name": "K-Pop ON! (\uc628)",
   "tracks": [
     {
@@ -11496,7 +11496,7 @@
       ],
       "date_added": "2026-10-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 195540,
       "name": "Obsessed with Youth",
       "url": "https://open.spotify.com/track/4H0NRY1CSAKgV7przexSxY"
@@ -16626,6 +16626,24 @@
       "duration_ms": 225000,
       "name": "Unknown Planet",
       "url": "https://open.spotify.com/track/02KRPJcx4TJFLCXt9qwEUE"
+    },
+    {
+      "album": {
+        "name": "Unspecial - The 4th Album",
+        "url": "https://open.spotify.com/album/74DzVwNZTd7U8g15V71tNQ"
+      },
+      "artists": [
+        {
+          "name": "TAEYEON",
+          "url": "https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198000,
+      "name": "Unspecial",
+      "url": "https://open.spotify.com/track/7dvxFnqujilfkzyHkfht5b"
     },
     {
       "album": {

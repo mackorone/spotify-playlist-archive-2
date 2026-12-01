@@ -2,7 +2,7 @@
 
 ### [This Is Sabrina Carpenter](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4bwDxS)
 
-> This is Sabrina Carpenter\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 101 songs - 5 hr 18 min
 

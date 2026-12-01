@@ -2,7 +2,7 @@
 
 ### [This Is De Saloon](https://open.spotify.com/playlist/37i9dQZF1DZ06evNZYwvYt)
 
-> This is De Saloon\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 152 songs - 10 hr 38 min
 

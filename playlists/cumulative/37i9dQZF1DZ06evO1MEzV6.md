@@ -2,7 +2,7 @@
 
 ### [This Is beabadoobee](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1MEzV6)
 
-> This is beabadoobee\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 88 songs - 4 hr 36 min
 

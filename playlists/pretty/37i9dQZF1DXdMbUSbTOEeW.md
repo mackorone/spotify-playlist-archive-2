@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdMbUSbTOEeW.md) - [plain]
 
 > India’s biggest dance anthems, filling every dance floor right now\. Cover: Dhurandhar
 
-[Spotify](https://open.spotify.com/user/spotify) - 83,981 likes - 50 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 83,988 likes - 50 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,8 +54,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdMbUSbTOEeW.md) - [plain]
 | 44 | [Kahin Aag Lage Lag Jaaye](https://open.spotify.com/track/5y0t6OQy8nVGoeIoNcQZ7g) | [Asha Bhosle](https://open.spotify.com/artist/5as8A4G47Ohu9NSWs3Je8U), [Richa Sharma](https://open.spotify.com/artist/3MsIM2s3Y08feKfi1bPufV), [Aditya Narayan](https://open.spotify.com/artist/4Z0t0LHjOjFRiv0mjBw206) | [Taal \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3bqIzWWbArrjJ963HKeZcd) | 7:15 |
 | 45 | [Delhi Se Manali \(Ladka Tera Diwana\)](https://open.spotify.com/track/7EL1imZ2943VqtWJ65TVtX) | [Badshah](https://open.spotify.com/artist/0y59o4v8uw5crbN9M3JiL1), [Sirazee](https://open.spotify.com/artist/7tjtXVrC3KOf38BflCLLLZ), [Manju Nautiyal](https://open.spotify.com/artist/7K9gjWmT6JFgUk0xtVxDcb) | [Delhi Se Manali \(Ladka Tera Diwana\)](https://open.spotify.com/album/5efhZgetV6jQh9HBJ2j7HA) | 2:23 |
 | 46 | [Bindaas](https://open.spotify.com/track/7d0vYPxf4Efutk9klKldh7) | [Shaan](https://open.spotify.com/artist/5cB4d4jPYjMT326sjihQ4m), [Sunidhi Chauhan](https://open.spotify.com/artist/3eDT9fwXKuHWFvgZaaYC5v) | [Krishna Cottage \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/58qi2KG8pX52pFelVKWhpY) | 6:00 |
-| 47 | [Patli Kamariya](https://open.spotify.com/track/4HxuBt9xEXOZ99k6bP35ZB) | [Tanishk Bagchi](https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt), [Sukh\-E Muzical Doctorz](https://open.spotify.com/artist/0yniDkE5y7ci4X9OtLBXaQ), [Parampara Tandon](https://open.spotify.com/artist/1E6arsXf5Fgsnv9YpSzjpE) | [Patli Kamariya](https://open.spotify.com/album/5YFbbtFHeUCnOqMfRyFe0y) | 3:26 |
-| 48 | [Mere Naseeb Mein](https://open.spotify.com/track/40fF8sFCRAu2l3fvqfpDJm) | [Lil Vibe](https://open.spotify.com/artist/0KSYyIm5tclU4jXoZ7A1Pu) | [Mere Naseeb Mein](https://open.spotify.com/album/0dncpSDACDdB9cF0PKHzZv) | 6:25 |
+| 47 | [Mere Naseeb Mein](https://open.spotify.com/track/40fF8sFCRAu2l3fvqfpDJm) | [Lil Vibe](https://open.spotify.com/artist/0KSYyIm5tclU4jXoZ7A1Pu) | [Mere Naseeb Mein](https://open.spotify.com/album/0dncpSDACDdB9cF0PKHzZv) | 6:25 |
+| 48 | [Patli Kamariya](https://open.spotify.com/track/4HxuBt9xEXOZ99k6bP35ZB) | [Tanishk Bagchi](https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt), [Sukh\-E Muzical Doctorz](https://open.spotify.com/artist/0yniDkE5y7ci4X9OtLBXaQ), [Parampara Tandon](https://open.spotify.com/artist/1E6arsXf5Fgsnv9YpSzjpE) | [Patli Kamariya](https://open.spotify.com/album/5YFbbtFHeUCnOqMfRyFe0y) | 3:26 |
 | 49 | [Red Flag](https://open.spotify.com/track/351dCswaJ118gyxKoIlmbV) | [KavyaKriti](https://open.spotify.com/artist/1DHwrcQWDQhgbRg4BE9rgr), [Agsy](https://open.spotify.com/artist/6vEZoTDeZRvmQc1XXJCQBp), [Suyash](https://open.spotify.com/artist/397qVkvMksq20YImjWX9BR) | [Red Flag](https://open.spotify.com/album/31IK2iRy13nI7JeepjD1X4) | 2:45 |
 | 50 | [Tateeree Phir Se](https://open.spotify.com/track/3NQtFVLu41wVlw2SBzphIf) | [Badshah](https://open.spotify.com/artist/0y59o4v8uw5crbN9M3JiL1), [Simran Jaglan](https://open.spotify.com/artist/54x8gJEux02W45CsSv87om), [Hiten](https://open.spotify.com/artist/597A6e3D22Vq4gxyh4mUjh) | [Tateeree Phir Se](https://open.spotify.com/album/0nWG1di1EonJfFZlM5v3Dq) | 2:31 |
 

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSvKsRPPnv5o.md) - [plain]
 
 > Holdin' it down for the westside\. Cover: Mark Lux
 
-[Spotify](https://open.spotify.com/user/spotify) - 750,551 likes - 104 songs - 4 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 750,433 likes - 104 songs - 4 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSvKsRPPnv5o.md) - [plain]
 | 20 | [EBK](https://open.spotify.com/track/61oBuRTPRmj9OBp8Q8seft) | [Lil Kayla](https://open.spotify.com/artist/0L5BtJ0tpOgMcQO94P26Tp) | [Congratulations](https://open.spotify.com/album/0uI4SU5ifQmBspg0QynagZ) | 2:34 |
 | 21 | [500 Horses](https://open.spotify.com/track/6hUZIxN8u8VhaEYeEcudXQ) | [Nipsey Hussle](https://open.spotify.com/artist/0EeQBlQJFiAfJeVN2vT9s0), [Bino Rideaux](https://open.spotify.com/artist/3pcerTbRFAPvWWtAfySFWB) | [PROLIFIC](https://open.spotify.com/album/6NlDs4YE9oo1Gd2R6dcTxJ) | 3:48 |
 | 22 | [On That Shit](https://open.spotify.com/track/0KjFUWbmdVayrBzr8FOE3f) | [Lefty Gunplay](https://open.spotify.com/artist/1jiZvw42D4oquLl24x2VWV) | [On That Shit](https://open.spotify.com/album/6mfltS9sZbDK4FS7ao8WWk) | 2:06 |
-| 23 | [Blacks on Blacks](https://open.spotify.com/track/1wuNh8HypRekoHG4RnzihP) | [Molly Santana](https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU) | [Black Punk](https://open.spotify.com/album/2MsrhQ8K9Qc2l8AeSnAOJT) | 2:16 |
+| 23 | [Blacks on Blacks](https://open.spotify.com/track/1wuNh8HypRekoHG4RnzihP) | [Molly Santana](https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU), [Sickboyrari](https://open.spotify.com/artist/395BAMokcNaqWcCl8uU1ky) | [Black Punk](https://open.spotify.com/album/2MsrhQ8K9Qc2l8AeSnAOJT) | 2:16 |
 | 24 | [Get Yours On](https://open.spotify.com/track/7b1YLD3IP6XKANMLhLSBd5) | [Snoop Dogg](https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG), [Kurupt](https://open.spotify.com/artist/6NyJIFHAePjHR1pFxwisqz), [G Perico](https://open.spotify.com/artist/4Q2hTDZYFCohf17D5GvkIb) | [The Hollow](https://open.spotify.com/album/37n8jtvYPjihd3vZJKEhuk) | 3:16 |
 | 25 | [Ruff & Tuff](https://open.spotify.com/track/1LzaIbkP84sBq82mb8IWcJ) | [The Drop \- Cast](https://open.spotify.com/artist/6F1LvXB89e750kJnqZdIr3), [Symba](https://open.spotify.com/artist/1VmIfQToGVtxmv2w3QtyVY), [Roger Troutman](https://open.spotify.com/artist/196ioJKSOxXwm5Tki2JYuA) | [Ruff & Tuff \(From "The Drop: A Snowfall Saga"\)](https://open.spotify.com/album/51CSspMLm6hE8upla7xfhd) | 1:00 |
 | 26 | [Bracken 4gain](https://open.spotify.com/track/1pylPe6cuITVH8Q0HGulQe) | [Wallie the Sensei](https://open.spotify.com/artist/6cUpFVxDYWed9WxtC4QgC5) | [Bracken 4gain](https://open.spotify.com/album/5U2kYQg60XZchSJc2hDIFK) | 2:17 |

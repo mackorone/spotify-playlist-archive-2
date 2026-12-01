@@ -2,7 +2,7 @@
 
 ### [This Is Jessie Murph](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1t3qNz)
 
-> This is Jessie Murph\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 63 songs - 3 hr 5 min
 

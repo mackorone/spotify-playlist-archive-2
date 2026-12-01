@@ -2,7 +2,7 @@
 
 ### [This Is Kenia Os](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1KBgha)
 
-> This is Kenia Os\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 100 songs - 4 hr 41 min
 

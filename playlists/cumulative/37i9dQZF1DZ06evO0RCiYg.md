@@ -2,7 +2,7 @@
 
 ### [This Is Black Eyed Peas](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0RCiYg)
 
-> This is Black Eyed Peas\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 94 songs - 6 hr 18 min
 

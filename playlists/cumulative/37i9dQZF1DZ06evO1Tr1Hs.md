@@ -2,7 +2,7 @@
 
 ### [This Is Ken Carson](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Tr1Hs)
 
-> This is Ken Carson\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 103 songs - 4 hr 26 min
 

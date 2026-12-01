@@ -2,7 +2,7 @@
 
 ### [This Is Quicksand](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0WtXCH)
 
-> This is Quicksand\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 65 songs - 3 hr 13 min
 

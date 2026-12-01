@@ -2,7 +2,7 @@
 
 ### [This Is SadBoi](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4kWHqs)
 
-> This is SadBoi\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 64 songs - 2 hr 36 min
 
@@ -37,7 +37,7 @@
 | [Give Me 10's](https://open.spotify.com/track/6LQztHqq9tpqEvJAcOh4Vy) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [Give Me 10's](https://open.spotify.com/album/7AjHCXA9aLlZSXrPNBnTji) | 1:56 | 2026-06-16 |  |
 | [GRACIAS \- Remix](https://open.spotify.com/track/3brSGOCq6CbPLP4b1LBC7H) | [Bayka](https://open.spotify.com/artist/7pRxYXACpWZf1i7Chd8Sk2), [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [GRACIAS \(Remix\)](https://open.spotify.com/album/2cA7MFLrQZ8cUB2iJ0wKUS) | 2:26 | 2026-06-16 |  |
 | [Gyal Clown](https://open.spotify.com/track/4KGBCy1x03LIG3YG07JhuP) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [Gyal Clown](https://open.spotify.com/album/1Got83XMepM9n4AS4AwT6h) | 2:16 | 2026-06-16 |  |
-| [his sweater](https://open.spotify.com/track/5wqDRHhLsthAPQXrwpzdEI) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [his sweater](https://open.spotify.com/album/3j9430eB54S43NfA9JgXvV) | 2:41 | 2026-06-16 | 2026-11-14 |
+| [his sweater](https://open.spotify.com/track/5wqDRHhLsthAPQXrwpzdEI) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [his sweater](https://open.spotify.com/album/3j9430eB54S43NfA9JgXvV) | 2:41 | 2026-06-16 |  |
 | [jane baby \(feat\. Cash Cobain\)](https://open.spotify.com/track/51ayPpFTx4d7P9Kn5kymXp) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd), [Cash Cobain](https://open.spotify.com/artist/2R0CFyeMDiRbfkhkIMbyl1) | [jane baby \(feat\. Cash Cobain\)](https://open.spotify.com/album/0Olav5Z1duvVGHvKTqBOmO) | 2:08 | 2026-06-16 |  |
 | [Johnny](https://open.spotify.com/track/1ls7ozfIGPp9Y8ItqzhO9U) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd), [MOLIY](https://open.spotify.com/artist/2hVWBpjLW4Q7fboYz2pVYK) | [Johnny](https://open.spotify.com/album/5prR8SvevjhGMlFlKliVlR) | 1:58 | 2026-06-16 |  |
 | [L's](https://open.spotify.com/track/0nftwM7FVkH2yFuWJMmh5P) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd), [Blanco](https://open.spotify.com/artist/5FxsPS1K61fHEVB3FNZw6Y) | [DRY CRY](https://open.spotify.com/album/5pwj3YHIe3Yr008miPS5O6) | 2:03 | 2026-06-16 |  |
@@ -55,7 +55,7 @@
 | [Ride or Die](https://open.spotify.com/track/4So79a72CTrd0RRK0DSJCV) | [Yogi](https://open.spotify.com/artist/0QiCCpzEYPFaWqkWtDQTmH), [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd), [NENE](https://open.spotify.com/artist/1uNnKxEFiPfhNAIPCvGRhG) | [Ride or Die](https://open.spotify.com/album/3o3lb4NBhaBrDLf0rLWCZR) | 1:52 | 2026-11-02 |  |
 | [rosa](https://open.spotify.com/track/1j8xdNqCaZ02QO14dS8Y1D) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd), [DJ SAZE](https://open.spotify.com/artist/2HrKTpCwAnIHz39mXoaNot) | [DRY CRY](https://open.spotify.com/album/5pwj3YHIe3Yr008miPS5O6) | 1:50 | 2026-06-16 |  |
 | [Scars](https://open.spotify.com/track/3HnXO5psqLAfH6wrwl248f) | [Blanco](https://open.spotify.com/artist/5FxsPS1K61fHEVB3FNZw6Y), [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [Gilberto's Son](https://open.spotify.com/album/1kGLrR4To17fbnAKxTLHVM) | 2:16 | 2026-06-16 |  |
-| [Sister Wives](https://open.spotify.com/track/2m1GCnwvUjyjIZp3WXjOoU) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [Sister Wives](https://open.spotify.com/album/4mLU0rGW0GooTEbWEaLNLt) | 3:18 | 2026-06-16 |  |
+| [Sister Wives](https://open.spotify.com/track/2m1GCnwvUjyjIZp3WXjOoU) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [Sister Wives](https://open.spotify.com/album/4mLU0rGW0GooTEbWEaLNLt) | 3:18 | 2026-06-16 | 2026-12-01 |
 | [Slide](https://open.spotify.com/track/7EbUV6hKg8hFpOQKFMzmJu) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [BARE CHAT](https://open.spotify.com/album/47uDkYlLrtQMT26ywUpaGQ) | 2:09 | 2026-06-16 |  |
 | [That's Your Problem \(STANK HOEZ\)](https://open.spotify.com/track/0U9COGfIWvcxBsv3Bvp7cl) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [That's Your Problem \(STANK HOEZ\)](https://open.spotify.com/album/53xu3I7eRbaheauEh74JHl) | 2:33 | 2026-06-16 |  |
 | [THERAPIST](https://open.spotify.com/track/6NNHjz7NGblXyvh3aQH5Ow) | [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [THERAPIST](https://open.spotify.com/album/6tVAcTDtnax17x6U6rpcQp) | 2:30 | 2026-06-16 |  |

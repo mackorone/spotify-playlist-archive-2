@@ -106,7 +106,7 @@
       ],
       "date_added": "2023-09-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 141205,
       "name": "432 Hz - Elegy of Echoes",
       "url": "https://open.spotify.com/track/6FCla4Um1nUCMIGPsvcsMW"
@@ -702,7 +702,7 @@
       ],
       "date_added": "2023-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 152000,
       "name": "432 Hz Ethereal Present",
       "url": "https://open.spotify.com/track/6GIbPQuuzAUEK0DYAFje6S"
@@ -846,7 +846,7 @@
       ],
       "date_added": "2023-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 144166,
       "name": "432 Hz Healing Journey",
       "url": "https://open.spotify.com/track/1s2CP3x6Hl6KRIaZ6dYWus"
@@ -868,6 +868,24 @@
       "duration_ms": 177600,
       "name": "432 Hz Healing Journey",
       "url": "https://open.spotify.com/track/2p03PIgBzS4Ygx4Hy8FSfA"
+    },
+    {
+      "album": {
+        "name": "432 Hz Illuminate",
+        "url": "https://open.spotify.com/album/0MmrrcYoia2A5XGkpph3gw"
+      },
+      "artists": [
+        {
+          "name": "allbelow",
+          "url": "https://open.spotify.com/artist/7KbyoaBgM7uMBITNzfHFi4"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174776,
+      "name": "432 Hz Illuminate",
+      "url": "https://open.spotify.com/track/6mtMncef2J7yjAXBWOOchM"
     },
     {
       "album": {
@@ -1062,7 +1080,7 @@
       ],
       "date_added": "2023-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 163200,
       "name": "432 Hz Momentum",
       "url": "https://open.spotify.com/track/0eV9SPMclucJXR6aG5DIwN"
@@ -1188,7 +1206,7 @@
       ],
       "date_added": "2023-09-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 169000,
       "name": "432 Hz Prakrti",
       "url": "https://open.spotify.com/track/6NohChadi9NLHGrmUmkIdP"
@@ -1357,6 +1375,24 @@
     },
     {
       "album": {
+        "name": "432 Hz Silent Glow",
+        "url": "https://open.spotify.com/album/5NzU08H8P3MDy1sPMZjJX9"
+      },
+      "artists": [
+        {
+          "name": "Whispering Zephyr",
+          "url": "https://open.spotify.com/artist/3MOYIimCFE7oV8SkK3mbux"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175876,
+      "name": "432 Hz Silent Glow",
+      "url": "https://open.spotify.com/track/1QRx7gaXBnLWwrk5bQA7Lf"
+    },
+    {
+      "album": {
         "name": "432 Hz Atmospheres for Relaxation",
         "url": "https://open.spotify.com/album/0AQZHqspI1y7i4sk06nHsG"
       },
@@ -1494,7 +1530,7 @@
       ],
       "date_added": "2023-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 168000,
       "name": "432 Hz Stargazing",
       "url": "https://open.spotify.com/track/34Sb9pSLN6Z2wG0DnMwNpZ"
@@ -1534,6 +1570,24 @@
       "duration_ms": 165000,
       "name": "432 Hz Tellus Heartbeat",
       "url": "https://open.spotify.com/track/3jZtP1Fbf4WO45BuCClXQJ"
+    },
+    {
+      "album": {
+        "name": "432 Hz The Great Aurora",
+        "url": "https://open.spotify.com/album/33mjtDGBRELQYGRTPghHDr"
+      },
+      "artists": [
+        {
+          "name": "Stillness Paradox",
+          "url": "https://open.spotify.com/artist/1xeztdajEVuwP5BXB4QFcf"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173617,
+      "name": "432 Hz The Great Aurora",
+      "url": "https://open.spotify.com/track/6dbpOf889h0nALARgF3ScH"
     },
     {
       "album": {
@@ -1660,6 +1714,24 @@
       "duration_ms": 202105,
       "name": "432 Hz Ultimate Reality",
       "url": "https://open.spotify.com/track/7xDsfqzeaXwAJM6ePGHXgk"
+    },
+    {
+      "album": {
+        "name": "432 Hz Unwinding",
+        "url": "https://open.spotify.com/album/6hOryKaKYQdyquu1RwORcb"
+      },
+      "artists": [
+        {
+          "name": "Flyndon",
+          "url": "https://open.spotify.com/artist/7E4blUHUdA8BXReNUeeIKl"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154877,
+      "name": "432 Hz Unwinding",
+      "url": "https://open.spotify.com/track/6VfzlQoGXuBk1HECmHexn1"
     },
     {
       "album": {
@@ -1807,6 +1879,24 @@
     },
     {
       "album": {
+        "name": "432Hz Beneath the Silence",
+        "url": "https://open.spotify.com/album/5QET2kbHkByXFosCAvW9NB"
+      },
+      "artists": [
+        {
+          "name": "Luna S.",
+          "url": "https://open.spotify.com/artist/3BJukNbWQs003mF3vawn5v"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160500,
+      "name": "432Hz Beneath the Silence",
+      "url": "https://open.spotify.com/track/3tYzSkxcAUbOgE3jWKuuci"
+    },
+    {
+      "album": {
         "name": "432hz Healing Breath",
         "url": "https://open.spotify.com/album/0hRwcHs2JKtcirMyoPGbz8"
       },
@@ -1941,6 +2031,24 @@
     },
     {
       "album": {
+        "name": "Across the Open Plain 432 Hz",
+        "url": "https://open.spotify.com/album/5yyecqvT0orVSeFXaT4De8"
+      },
+      "artists": [
+        {
+          "name": "tonin",
+          "url": "https://open.spotify.com/artist/6vh92pGd0glJjM8j9xgQZG"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173955,
+      "name": "Across the Open Plain 432 Hz",
+      "url": "https://open.spotify.com/track/4NaxZp1qr3sK2NuLod9CMg"
+    },
+    {
+      "album": {
         "name": "Aephoris 432Hz",
         "url": "https://open.spotify.com/album/3fNp2IIAHermvjl3Cw4lXH"
       },
@@ -1992,6 +2100,24 @@
       "duration_ms": 199500,
       "name": "Agneris 432Hz",
       "url": "https://open.spotify.com/track/0Xwh7qBtvmJB2yYM5npd5j"
+    },
+    {
+      "album": {
+        "name": "Air 432 Hz",
+        "url": "https://open.spotify.com/album/0Y4Cj5K08AZ8O56kgs8oSM"
+      },
+      "artists": [
+        {
+          "name": "Floating",
+          "url": "https://open.spotify.com/artist/3k5YPHQtmwwAFV47yGDf1C"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170423,
+      "name": "Air 432 Hz",
+      "url": "https://open.spotify.com/track/3CWDpuKoWzfIr9JxVcNIda"
     },
     {
       "album": {
@@ -2096,10 +2222,28 @@
       ],
       "date_added": "2023-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 160714,
       "name": "Ambiently",
       "url": "https://open.spotify.com/track/5IdKmLCmklVf1OJZj7GeTv"
+    },
+    {
+      "album": {
+        "name": "An Ocean Within 432 Hz",
+        "url": "https://open.spotify.com/album/1msDs0UwXFSvE3m39M45xY"
+      },
+      "artists": [
+        {
+          "name": "Traumfeld",
+          "url": "https://open.spotify.com/artist/6HoYqRob0Ondqltuc5DZRa"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141687,
+      "name": "An Ocean Within 432 Hz",
+      "url": "https://open.spotify.com/track/6Giso4QDe6lht2fJwfzUfK"
     },
     {
       "album": {
@@ -2283,6 +2427,24 @@
     },
     {
       "album": {
+        "name": "Attend 432 Hz",
+        "url": "https://open.spotify.com/album/1dC47uW1orqBhdpGZRoVUP"
+      },
+      "artists": [
+        {
+          "name": "iav\u00fa",
+          "url": "https://open.spotify.com/artist/4HLXt5FajZmG37fZb3E2my"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153492,
+      "name": "Attend 432 Hz",
+      "url": "https://open.spotify.com/track/3g3aHKAScLLOhZGGeR8M99"
+    },
+    {
+      "album": {
         "name": "Away",
         "url": "https://open.spotify.com/album/0WcwQPuI0EIQ9HefZZQ9Y0"
       },
@@ -2312,7 +2474,7 @@
       ],
       "date_added": "2024-05-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 175388,
       "name": "Balance 432 Hz",
       "url": "https://open.spotify.com/track/4YolvQsVsv9hZuWULfABUM"
@@ -2906,7 +3068,7 @@
       ],
       "date_added": "2024-04-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 183000,
       "name": "Cumulus 432 Hz",
       "url": "https://open.spotify.com/track/5X81KRK7AF8gMcGoHIpDqQ"
@@ -2960,7 +3122,7 @@
       ],
       "date_added": "2023-07-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 134874,
       "name": "Deep Waters 432Hz",
       "url": "https://open.spotify.com/track/2I88iPM3OQJfzp9t9Iqd6f"
@@ -3219,6 +3381,24 @@
     },
     {
       "album": {
+        "name": "Element 432 Hz",
+        "url": "https://open.spotify.com/album/44xBg35qJekghHz4ZWUovy"
+      },
+      "artists": [
+        {
+          "name": "Eieove",
+          "url": "https://open.spotify.com/artist/3EL9KNQdsTzSwJxQnsT2Dc"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158376,
+      "name": "Element 432 Hz",
+      "url": "https://open.spotify.com/track/6Zmw0nUGCDJuUeT3ewKPNj"
+    },
+    {
+      "album": {
         "name": "Ember Prayer (432 Hz)",
         "url": "https://open.spotify.com/album/6tiNghfcnBpQpyx36nEYcF"
       },
@@ -3356,7 +3536,7 @@
       ],
       "date_added": "2023-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 140001,
       "name": "Enhanced Clarity - 432 Hz",
       "url": "https://open.spotify.com/track/24WBcvE3qO3u1VHBTRLMSN"
@@ -3432,6 +3612,24 @@
       "duration_ms": 162500,
       "name": "Eternal Balance (432Hz)",
       "url": "https://open.spotify.com/track/6GkXi7p8HQsp1JsgzCa9Aq"
+    },
+    {
+      "album": {
+        "name": "Etherea 432 Hz",
+        "url": "https://open.spotify.com/album/72V2HnrwegFQ6aFQ5Z1zST"
+      },
+      "artists": [
+        {
+          "name": "lucen",
+          "url": "https://open.spotify.com/artist/6UlxeucXP4ODooKUwGZUNj"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175964,
+      "name": "Etherea 432 Hz",
+      "url": "https://open.spotify.com/track/3tWHJOkqpevLEg2zLAd4t3"
     },
     {
       "album": {
@@ -3666,6 +3864,24 @@
       "duration_ms": 138281,
       "name": "Gentle Flow 432 Hz",
       "url": "https://open.spotify.com/track/4YmiE3SX3IdjmrRnpvHdac"
+    },
+    {
+      "album": {
+        "name": "Gentle Radience 432 Hz",
+        "url": "https://open.spotify.com/album/3ZPY5EjddCz77CcUcMbR1V"
+      },
+      "artists": [
+        {
+          "name": "Solfara",
+          "url": "https://open.spotify.com/artist/4SBE0NGPhW8rH7OyzIO2n4"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151380,
+      "name": "Gentle Radience 432 Hz",
+      "url": "https://open.spotify.com/track/5u7Czg40e9lEeBzifkl13b"
     },
     {
       "album": {
@@ -4040,7 +4256,7 @@
       ],
       "date_added": "2024-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 156781,
       "name": "Imagination Is Reality 432 Hz",
       "url": "https://open.spotify.com/track/1tfQoIvWTEkF0rQMDZea6I"
@@ -4472,7 +4688,7 @@
       ],
       "date_added": "2023-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 168000,
       "name": "Luminous Stillness: Embracing 432 Hz Aura",
       "url": "https://open.spotify.com/track/3IIvIm0l2VuMtumCQpux3m"
@@ -4530,6 +4746,24 @@
       "duration_ms": 211034,
       "name": "Mind Mixture (432 Hz)",
       "url": "https://open.spotify.com/track/0zodc5cytBFVZW4rROPEPS"
+    },
+    {
+      "album": {
+        "name": "Mind Wash Solfeggio 432hz",
+        "url": "https://open.spotify.com/album/4VhS8Lx24wHOr4CwqNMI4g"
+      },
+      "artists": [
+        {
+          "name": "Dream State",
+          "url": "https://open.spotify.com/artist/1luJRbb6O7s7dczdofVIVs"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154285,
+      "name": "Mind Wash Solfeggio 432hz",
+      "url": "https://open.spotify.com/track/525DIUADOLX2u3LHbJrWNe"
     },
     {
       "album": {
@@ -4796,7 +5030,7 @@
       ],
       "date_added": "2023-02-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 144929,
       "name": "Nu Och D\u00e5",
       "url": "https://open.spotify.com/track/6NFfWWPPT29ZlkJrEwC2JN"
@@ -4976,7 +5210,7 @@
       ],
       "date_added": "2023-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 144969,
       "name": "Phantom Galaxy 432 Hz",
       "url": "https://open.spotify.com/track/7DC0I9O7wuuiI8SK4hK496"
@@ -5109,6 +5343,24 @@
     },
     {
       "album": {
+        "name": "Quiet Shore 432 Hz",
+        "url": "https://open.spotify.com/album/5DNSd7Pw7l0CKKU1iooz6N"
+      },
+      "artists": [
+        {
+          "name": "drisca",
+          "url": "https://open.spotify.com/artist/4iYxTLcvSquVfBynxz4MdR"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172342,
+      "name": "Quiet Shore 432 Hz",
+      "url": "https://open.spotify.com/track/5hZtXQZbum2pnF211gk1hx"
+    },
+    {
+      "album": {
         "name": "Rainbow's End 432 Hz",
         "url": "https://open.spotify.com/album/0gayVKlI0xqZ4InMCxsmfM"
       },
@@ -5174,7 +5426,7 @@
       ],
       "date_added": "2023-09-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 194730,
       "name": "Recovery",
       "url": "https://open.spotify.com/track/0HrPON30S1qfaEqwWEIq9a"
@@ -5322,6 +5574,24 @@
       "duration_ms": 206789,
       "name": "Rustic Memories 432 Hz",
       "url": "https://open.spotify.com/track/46nqsiDQJtf3RfZGNU2bFG"
+    },
+    {
+      "album": {
+        "name": "Sacred Interval 432 Hz",
+        "url": "https://open.spotify.com/album/18Vx733lxvCOu9hZE8t6md"
+      },
+      "artists": [
+        {
+          "name": "Daneu",
+          "url": "https://open.spotify.com/artist/3ooFy1Quzzq5g8FwC1Nx0K"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147118,
+      "name": "Sacred Interval 432 Hz",
+      "url": "https://open.spotify.com/track/3Ppco2kV3JyWh5eoTXRzMG"
     },
     {
       "album": {
@@ -5516,7 +5786,7 @@
       ],
       "date_added": "2025-10-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 138701,
       "name": "Serene Ascension (432 Hz)",
       "url": "https://open.spotify.com/track/1krwYvUMSkUuJJ99FQc2ZE"
@@ -5570,7 +5840,7 @@
       ],
       "date_added": "2023-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 161830,
       "name": "Shaashvat Saty (432 Hz)",
       "url": "https://open.spotify.com/track/1TZCdcZEadDD6cgho7NgwE"
@@ -5847,6 +6117,24 @@
     },
     {
       "album": {
+        "name": "Stillness 432 Hz",
+        "url": "https://open.spotify.com/album/2NzLLe8SfyKAAsOnaOU7RI"
+      },
+      "artists": [
+        {
+          "name": "The Serenova",
+          "url": "https://open.spotify.com/artist/3xQEBUBGyTefUxbTvjpGbG"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147692,
+      "name": "Stillness 432 Hz",
+      "url": "https://open.spotify.com/track/49LNhUC1YT6wXuHkjHuRAr"
+    },
+    {
+      "album": {
         "name": "Suave 432Hz",
         "url": "https://open.spotify.com/album/6wW4aQ3Ss00chsrjE6vwzf"
       },
@@ -5955,6 +6243,24 @@
     },
     {
       "album": {
+        "name": "The Still Center 432 Hz",
+        "url": "https://open.spotify.com/album/5K3Qgz2uWXZK6P8p61Kuqw"
+      },
+      "artists": [
+        {
+          "name": "Atmospheric Rivers",
+          "url": "https://open.spotify.com/artist/3szZThecJLcLc88TcXALuU"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146000,
+      "name": "The Still Center 432 Hz",
+      "url": "https://open.spotify.com/track/2edGbvOtVgAUTidcqoi83J"
+    },
+    {
+      "album": {
         "name": "The Vastness (432 Hz)",
         "url": "https://open.spotify.com/album/6pF0YiMyCGcVogqGKzmHER"
       },
@@ -5988,6 +6294,24 @@
       "duration_ms": 288000,
       "name": "The Water Within 432 Hz",
       "url": "https://open.spotify.com/track/3Hdrqxfv4EThgKzWpnEXHY"
+    },
+    {
+      "album": {
+        "name": "The Weight of Sleep 432 Hz",
+        "url": "https://open.spotify.com/album/6FSmXc5lxaZ2SfMCHLP8uU"
+      },
+      "artists": [
+        {
+          "name": "Bruma",
+          "url": "https://open.spotify.com/artist/1Lr3lxX5QJaepUpt6Flmhv"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171387,
+      "name": "The Weight of Sleep 432 Hz",
+      "url": "https://open.spotify.com/track/5NVpeHv5T0bMWwarfCMnIn"
     },
     {
       "album": {
@@ -6038,7 +6362,7 @@
       ],
       "date_added": "2023-02-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 214750,
       "name": "Transcend Ego 432 Hz",
       "url": "https://open.spotify.com/track/6OH0oW8GbQkmn5NthSMu3x"
@@ -6117,6 +6441,24 @@
     },
     {
       "album": {
+        "name": "Truthful Thinking Solfeggio 432hz",
+        "url": "https://open.spotify.com/album/7mvWI8HHlw8XewN0REfRrv"
+      },
+      "artists": [
+        {
+          "name": "Misted Minds",
+          "url": "https://open.spotify.com/artist/0OKqDI3WyLeYdZA5xd6hdU"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150000,
+      "name": "Truthful Thinking Solfeggio 432hz",
+      "url": "https://open.spotify.com/track/4TedN7QeZRCoTAKzNzQzR3"
+    },
+    {
+      "album": {
         "name": "Vibration Cleanse 432 Hz",
         "url": "https://open.spotify.com/album/5NKAUV5cyXXAs7oEjpfdsx"
       },
@@ -6168,6 +6510,24 @@
       "duration_ms": 191223,
       "name": "Well-Being Bowls 432 Hz",
       "url": "https://open.spotify.com/track/6iwmpA7Je9v3EZhmpIqHmg"
+    },
+    {
+      "album": {
+        "name": "What Remains Now 432 Hz",
+        "url": "https://open.spotify.com/album/5g0SoqUrcAn9Av0AxYuglD"
+      },
+      "artists": [
+        {
+          "name": "la chambre",
+          "url": "https://open.spotify.com/artist/6YNip2D8AQ4WjxwieATQq8"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172644,
+      "name": "What Remains Now 432 Hz",
+      "url": "https://open.spotify.com/track/7jQMxFYxNxFShb5mO9DfEA"
     },
     {
       "album": {

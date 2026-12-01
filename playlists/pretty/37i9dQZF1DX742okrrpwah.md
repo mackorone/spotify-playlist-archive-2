@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 
 > RnBoi, Marine, Ofenbach x Norma Jean Martin, Franglish et Louane au top des nouveautés de la semaine !
 
-[Spotify](https://open.spotify.com/user/spotify) - 418,927 likes - 89 songs - 4 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 418,893 likes - 89 songs - 4 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 | 29 | [OUT OF MY MIND](https://open.spotify.com/track/4MXFcXnEb4JzG6h4vpiUWB) | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x), [Ye](https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq) | [OUT OF MY MIND](https://open.spotify.com/album/2AGYicRLaEgTE3eoe8CztA) | 1:46 |
 | 30 | [L'inverse](https://open.spotify.com/track/2JwZXKjFrzpqmf1COwiP2s) | [Philippine Lavrey](https://open.spotify.com/artist/2o7TjwrbU1Q3BpUbUnQ9CY) | [L'inverse](https://open.spotify.com/album/4kTvCUtkGhMJ4R4q1VPEri) | 3:15 |
 | 31 | [NTM](https://open.spotify.com/track/5oxLK8tBYwvuQ97L4C04m9) | [Fallon](https://open.spotify.com/artist/4KnnkSpgIiaRMmXO8qq18I) | [NTM](https://open.spotify.com/album/79NXXuDa8wcWC6qN7GmDLB) | 2:39 |
-| 32 | [Hell Yea](https://open.spotify.com/track/4WrAzuj4m5NvlqqRxPIDlm) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Parris Mitchell](https://open.spotify.com/artist/58cT4ua09AH5Le3Ch6Vy5p), [Waxmaster](https://open.spotify.com/artist/5Z53U9BFMK9ndmnMW4HHR7) | [Hell Yea](https://open.spotify.com/album/28eMh2dWGLcX1YikLZNQ9x) | 2:49 |
+| 32 | [Hell Yea \(feat\. Waxmaster\)](https://open.spotify.com/track/4WrAzuj4m5NvlqqRxPIDlm) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Parris Mitchell](https://open.spotify.com/artist/58cT4ua09AH5Le3Ch6Vy5p), [Waxmaster](https://open.spotify.com/artist/5Z53U9BFMK9ndmnMW4HHR7) | [Hell Yea \(feat\. Waxmaster\)](https://open.spotify.com/album/28eMh2dWGLcX1YikLZNQ9x) | 2:49 |
 | 33 | [BORDERLINE CLUB](https://open.spotify.com/track/59cZEUlfDCz4Dn5yARrnFM) | [KALIKA](https://open.spotify.com/artist/0UgxFqJmwkpojz4mHBsRpD) | [BORDERLINE CLUB](https://open.spotify.com/album/1Acwebrao6NJJYSz5we61T) | 2:24 |
 | 34 | [warning label](https://open.spotify.com/track/05eDNzVwTqvy9sj0XqQvTb) | [Ella Boh](https://open.spotify.com/artist/3UWNE3idxa2v2TMzrBRX11) | [warning label](https://open.spotify.com/album/5f6TZToQ8D8wBQMxabppQ9) | 3:44 |
 | 35 | [FUMER TUE](https://open.spotify.com/track/4BWddw4HQgUDzS08FRyMMX) | [Timar](https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D) | [FUMER TUE](https://open.spotify.com/album/1lGMCtODaSv9dxwkmwCNYz) | 2:45 |

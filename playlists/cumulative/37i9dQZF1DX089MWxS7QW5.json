@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "\ud55c\uad6d R&B. The new & fresh K-R&B is here. (Cover: DPR ARTIC)",
+  "description": "\ud55c\uad6d R&B. The new & fresh K-R&B is here. (Cover: imzoo)",
   "name": "K-R&B Now",
   "tracks": [
     {
@@ -3598,7 +3598,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 154287,
       "name": "echo",
       "url": "https://open.spotify.com/track/3EY9EQ8Kmk5QLrviXMc77V"
@@ -8904,6 +8904,24 @@
       "duration_ms": 173317,
       "name": "Our Way (Feat. Jeong Dayeong)",
       "url": "https://open.spotify.com/track/4vUnEJStIJUKiSJ2XU8hkZ"
+    },
+    {
+      "album": {
+        "name": "TMVVV",
+        "url": "https://open.spotify.com/album/0aHfmbEJkiGUPREkgWW06c"
+      },
+      "artists": [
+        {
+          "name": "imzoo",
+          "url": "https://open.spotify.com/artist/6j2dniBiWyEM20bd5GEc0Y"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214000,
+      "name": "Out of My Hands",
+      "url": "https://open.spotify.com/track/1xS7OxbT07r2hx7yHSW8l3"
     },
     {
       "album": {

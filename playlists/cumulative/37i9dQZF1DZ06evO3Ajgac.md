@@ -2,7 +2,7 @@
 
 ### [This Is Elmo](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Ajgac)
 
-> This is Elmo\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 53 songs - 1 hr 43 min
 

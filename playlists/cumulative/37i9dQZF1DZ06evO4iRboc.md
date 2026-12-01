@@ -2,7 +2,7 @@
 
 ### [This Is Laufey](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4iRboc)
 
-> This is Laufey\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 59 songs - 3 hr 17 min
 

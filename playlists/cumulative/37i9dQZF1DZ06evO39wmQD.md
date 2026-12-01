@@ -2,7 +2,7 @@
 
 ### [This Is Auli'i Cravalho](https://open.spotify.com/playlist/37i9dQZF1DZ06evO39wmQD)
 
-> This is Auli'i Cravalho\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 48 songs - 2 hr 16 min
 

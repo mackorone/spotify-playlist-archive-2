@@ -2,7 +2,7 @@
 
 ### [This Is Kierra Sheard](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2EDOAw)
 
-> This is Kierra Sheard\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 111 songs - 8 hr 37 min
 

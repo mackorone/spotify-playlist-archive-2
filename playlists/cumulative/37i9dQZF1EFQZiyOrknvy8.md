@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/0TXhxoo7C4jisEGDp8fiUS">Kalli</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-196 songs - 9 hr 52 min
+201 songs - 10 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -22,6 +22,7 @@
 | [Auf halbem Weg](https://open.spotify.com/track/61lfeRJrq2bOyok9CBeQrA) | [Wincent Weiss](https://open.spotify.com/artist/12xme1fwd3iGEW7rF9b6tp) | [Irgendwie anders](https://open.spotify.com/album/5tNgkRtA8Bx1cAYLLmxomw) | 2:59 | 2024-01-29 |  |
 | [Back 2 Good](https://open.spotify.com/track/3y0t7V46qv0n5YSbWSmi02) | [SVRCINA](https://open.spotify.com/artist/3wRt3iJpZDOg73CTUkfv5C) | [Hearing Colour](https://open.spotify.com/album/4JRa8rklT1kE6cN1toiirY) | 3:06 | 2024-01-29 |  |
 | [Bad Karma](https://open.spotify.com/track/3RVirB4bHhZtl1QTAVWHSo) | [RIVRS](https://open.spotify.com/artist/34aOTkYOSP2yYdAanKdhbu) | [Bad Karma](https://open.spotify.com/album/7c6BhXUAOuIfbqGEwnJakE) | 3:25 | 2024-01-29 |  |
+| [BE SOMEBODY](https://open.spotify.com/track/5kvfxPFJzmL9WOYYUYh9KC) | [Nico Santos](https://open.spotify.com/artist/3A9B6c1CrSPauiOblw7pWz) | [POV \(Personal \- Optimist \- ...\)](https://open.spotify.com/album/2HGSaouTojQVwhkHGIRIHn) | 2:28 | 2026-11-30 |  |
 | [Beifahrersitz](https://open.spotify.com/track/4FyJCiEXLmRaxDjouG3sQp) | [LEA](https://open.spotify.com/artist/5Yo5iU2nf4H41waPl4ZnS1), [MAJAN](https://open.spotify.com/artist/60pVmLS5zlt31OWk340O3U) | [Treppenhaus \(Deluxe\)](https://open.spotify.com/album/0qpYcNFVzQGpatpsF0eGIg) | 3:20 | 2024-01-29 |  |
 | [Berlin City Girl](https://open.spotify.com/track/10dUqeFkUa9VXyHhTiT0F0) | [anaïs](https://open.spotify.com/artist/5uT4SmzhWTYv1iia2BFnVQ) | [Berlin City Girl](https://open.spotify.com/album/3Y4BbkvQuyM5hqb5eFN64v) | 2:11 | 2024-01-29 | 2024-02-05 |
 | [Berlin City Girl](https://open.spotify.com/track/214zEjNd21eUMoXxr3VqWj) | [anaïs](https://open.spotify.com/artist/5uT4SmzhWTYv1iia2BFnVQ) | [Wasting My Nights](https://open.spotify.com/album/1X9H1qiFnjyIK5OuFv0FJF) | 2:11 | 2024-02-04 |  |
@@ -46,6 +47,7 @@
 | [COLORS](https://open.spotify.com/track/6k0FNeHutAV9Q2v83QNj6g) | [Stefanie Heinzmann](https://open.spotify.com/artist/0bm9qSmVJmT9CEukIhhZY5) | [Labyrinth](https://open.spotify.com/album/2p74LszcEO3DrJl7WhTmUm) | 3:10 | 2024-01-29 |  |
 | [Come Back To Me](https://open.spotify.com/track/6ZYmNdZdNoOKuFt8jrzwuh) | [Nico Santos](https://open.spotify.com/artist/3A9B6c1CrSPauiOblw7pWz) | [Ride](https://open.spotify.com/album/7dPtQ96HtsmPSq8oWsmkJv) | 3:06 | 2024-01-29 |  |
 | [Company](https://open.spotify.com/track/2xytoZCAVsVvVKjfnZiaKS) | [RANE](https://open.spotify.com/artist/4XXpC48bL6E032lJw4aSFz) | [Company](https://open.spotify.com/album/5YqyGd8Ud4O3onn9k32OYI) | 2:16 | 2026-07-06 |  |
+| [dear child](https://open.spotify.com/track/02TeK3Gb8g5abMIeDvSmVr) | [Nico Santos](https://open.spotify.com/artist/3A9B6c1CrSPauiOblw7pWz) | [POV \(Personal \- Optimist \- ...\)](https://open.spotify.com/album/2HGSaouTojQVwhkHGIRIHn) | 2:46 | 2026-11-30 |  |
 | [dear L](https://open.spotify.com/track/0jjYq6uxZLCrQzo89Ym0Ea) | [Lena](https://open.spotify.com/artist/5slpk6nu2IwwKx0EHe3GcL) | [Only Love, L \(More Love Edition\)](https://open.spotify.com/album/0wNhZkLrI9nBQMyT9sjiBK) | 3:19 | 2024-01-29 |  |
 | [Dein Shirt](https://open.spotify.com/track/0JGWoliqXaxHzPdbYocc7V) | [Franzi Harmsen](https://open.spotify.com/artist/37ctEiNvHyyUL9KDjRUV0W) | [Dein Shirt](https://open.spotify.com/album/12LQ0U03tUdlIJtUzdcSsE) | 2:45 | 2024-01-29 |  |
 | [Deine Nummer](https://open.spotify.com/track/26TNQnJywu36ynLrOtkgFo) | [LEA](https://open.spotify.com/artist/5Yo5iU2nf4H41waPl4ZnS1) | [Treppenhaus](https://open.spotify.com/album/1L2yFZquYx9fjAPYWGWwZQ) | 3:12 | 2024-01-29 |  |
@@ -121,6 +123,7 @@
 | [Lass mich los](https://open.spotify.com/track/2fbIOC7TEm1tAJwMDAvFhA) | [Kontra K](https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK) | [Gute Nacht](https://open.spotify.com/album/6HXofmpALQ71a6Ri5WKegT) | 5:37 | 2024-01-29 |  |
 | [Last Night of Summer](https://open.spotify.com/track/0E1eQ3J38CBV47oXH5glqA) | [RANE](https://open.spotify.com/artist/4XXpC48bL6E032lJw4aSFz) | [Last Night of Summer](https://open.spotify.com/album/442FNRYuadNpLEV83zVtJ3) | 2:10 | 2025-08-14 |  |
 | [life was a beach](https://open.spotify.com/track/6NvcOlh7gtas2XCW2KACYo) | [Lena](https://open.spotify.com/artist/5slpk6nu2IwwKx0EHe3GcL) | [Only Love, L \(More Love Edition\)](https://open.spotify.com/album/0wNhZkLrI9nBQMyT9sjiBK) | 2:54 | 2024-01-29 |  |
+| [LIFETIME](https://open.spotify.com/track/2zRu3feZVxDcdtBdWjpEkB) | [Nico Santos](https://open.spotify.com/artist/3A9B6c1CrSPauiOblw7pWz) | [POV \(Personal \- Optimist \- ...\)](https://open.spotify.com/album/2HGSaouTojQVwhkHGIRIHn) | 3:02 | 2026-11-30 |  |
 | [Like A Fool](https://open.spotify.com/track/0iSVVvnXgiAcdS8tZPjZeR) | [Joana Kesenci](https://open.spotify.com/artist/4ZaUXNaebEQrSWFq4att4m) | [Like A Fool](https://open.spotify.com/album/4cIl8a2elDYzGIN8Xeje50) | 3:32 | 2024-01-29 |  |
 | [Like I Love You](https://open.spotify.com/track/7hr6WRm7HUlVdkfnhSTm0G) | [Nico Santos](https://open.spotify.com/artist/3A9B6c1CrSPauiOblw7pWz), [Topic](https://open.spotify.com/artist/0u6GtibW46tFX7koQ6uNJZ) | [Nico Santos](https://open.spotify.com/album/51LrCn7WwuMfGwQufI1Esl) | 3:23 | 2024-01-29 |  |
 | [Like Loving You](https://open.spotify.com/track/61olI0SR0iDnj9zLdQJXi4) | [Imanos](https://open.spotify.com/artist/26fsavNxrXVdRK7wL3jZKb), [c.wong](https://open.spotify.com/artist/3ktcNCcaSIg4TEU9anN428) | [Like Loving You](https://open.spotify.com/album/6S5JGXzO1NBeoRLFRAPrW6) | 3:01 | 2024-01-29 |  |
@@ -151,6 +154,7 @@
 | [optimist](https://open.spotify.com/track/50qIwYTcQBpe4ZMDMpiitK) | [Nico Santos](https://open.spotify.com/artist/3A9B6c1CrSPauiOblw7pWz) | [POV \(Personal \- Optimist \- ...\)](https://open.spotify.com/album/2HGSaouTojQVwhkHGIRIHn) | 2:56 | 2026-11-01 |  |
 | [optimist](https://open.spotify.com/track/5CKNSvLw4A72l8ZGWD31Jz) | [Nico Santos](https://open.spotify.com/artist/3A9B6c1CrSPauiOblw7pWz) | [optimist](https://open.spotify.com/album/36iy6HOYe9tweVVEHJo51b) | 2:56 | 2026-05-25 | 2026-11-02 |
 | [Our Parade](https://open.spotify.com/track/5CZjFSunID1EGKCDJkMKpj) | [Elaiza](https://open.spotify.com/artist/3p45HHDBKyxCDJeOnOWuSo) | [Restless \(Deluxe\)](https://open.spotify.com/album/1Nr0EKbE71nEAcbXN5jqi2) | 3:09 | 2025-01-09 | 2025-04-12 |
+| [pages](https://open.spotify.com/track/4c90wYczAsZBtPKXcQdRIw) | [Nico Santos](https://open.spotify.com/artist/3A9B6c1CrSPauiOblw7pWz) | [POV \(Personal \- Optimist \- ...\)](https://open.spotify.com/album/2HGSaouTojQVwhkHGIRIHn) | 2:45 | 2026-11-30 |  |
 | [Paper Thin](https://open.spotify.com/track/5nyF7tFUt6fKgetq8MDGia) | [dePresno](https://open.spotify.com/artist/3DzvldYcKG83XYhYC0wfLn) | [Technicolor](https://open.spotify.com/album/0i8MMjp4O2ycsJpSLlZSTb) | 3:38 | 2024-01-29 |  |
 | [Paradise](https://open.spotify.com/track/6VwzQHIGN0ftc9IL3YsnhA) | [RANE](https://open.spotify.com/artist/4XXpC48bL6E032lJw4aSFz) | [Paradise](https://open.spotify.com/album/5sOwGpONKjXJNRRAGmdg5j) | 2:20 | 2025-08-14 |  |
 | [PAY ME BACK!](https://open.spotify.com/track/0XO1KK7qiUGVK8t3FZdM4w) | [ILIRA](https://open.spotify.com/artist/6mzs66iVW15C5iLt0JLt41) | [PAY ME BACK!](https://open.spotify.com/album/0FdEEw1vJvO8hCUJUoYjRd) | 3:08 | 2024-01-29 |  |
@@ -203,6 +207,7 @@
 | [Wieder 2015](https://open.spotify.com/track/2nrjPUW9lqxEcCr2YKz9AY) | [Kontra K](https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK) | [Für den Himmel durch die Hölle \(Deluxe Edition\)](https://open.spotify.com/album/5HeOz6InVkwkXkacIGgHRa) | 3:05 | 2024-01-29 |  |
 | [Wiedersehen](https://open.spotify.com/track/5k7tMgpIMQxhao6NA5ZbLG) | [DJ Ötzi](https://open.spotify.com/artist/0DR4z5jMA1eqx0CmHBUpkr) | [Von Herzen](https://open.spotify.com/album/6uSbJQBdGJrN4hhup5kdeC) | 3:23 | 2024-01-29 |  |
 | [Would I Lie To You](https://open.spotify.com/track/11tOKHaQx8Lg1Ou4AcNoOa) | [Nico Santos](https://open.spotify.com/artist/3A9B6c1CrSPauiOblw7pWz) | [Ride](https://open.spotify.com/album/7dPtQ96HtsmPSq8oWsmkJv) | 3:24 | 2024-01-29 |  |
+| [yours, nico](https://open.spotify.com/track/4M3op7Iuqp0lafrGtwpJRK) | [Nico Santos](https://open.spotify.com/artist/3A9B6c1CrSPauiOblw7pWz) | [POV \(Personal \- Optimist \- ...\)](https://open.spotify.com/album/2HGSaouTojQVwhkHGIRIHn) | 4:11 | 2026-11-30 |  |
 | [Zombie](https://open.spotify.com/track/6ffRWu6TXzTXKOXTER6g9y) | [Liquit Walker](https://open.spotify.com/artist/0YNzU2wAec5bWsn3eQgB7q) | [Trümmerkönig](https://open.spotify.com/album/7g7FlU71zkw5T6MWQyh92g) | 2:52 | 2025-01-09 | 2025-04-12 |
 
 \*This playlist was first scraped on 2024-01-30. Prior content cannot be recovered.

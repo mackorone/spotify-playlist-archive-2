@@ -5047,6 +5047,24 @@
     },
     {
       "album": {
+        "name": "Dans In Het Donker",
+        "url": "https://open.spotify.com/album/0oQbCEl1yCeL6yeEcC5cLt"
+      },
+      "artists": [
+        {
+          "name": "VALERIE",
+          "url": "https://open.spotify.com/artist/5ezjMqj9XmWro3bbvSP4qe"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "Dans In Het Donker",
+      "url": "https://open.spotify.com/track/5xxHucMAaBDReKDTNIlTzt"
+    },
+    {
+      "album": {
         "name": "Dans Je Toch Met Mij",
         "url": "https://open.spotify.com/album/26b69aI5w4vQcWwpmIQOin"
       },
@@ -24380,6 +24398,24 @@
       "duration_ms": 282277,
       "name": "Twee Mensen",
       "url": "https://open.spotify.com/track/4NdmsDZaXcdafzpqanIreO"
+    },
+    {
+      "album": {
+        "name": "Twee Vreemden",
+        "url": "https://open.spotify.com/album/1Ql91DQe3nlKMf4gbGvwjA"
+      },
+      "artists": [
+        {
+          "name": "Liv Webbers",
+          "url": "https://open.spotify.com/artist/74he4SuOzyeqs99TYxvXcT"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197988,
+      "name": "Twee Vreemden",
+      "url": "https://open.spotify.com/track/4Q1h1IS66pGZoflJuAYSxr"
     },
     {
       "album": {

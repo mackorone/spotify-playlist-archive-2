@@ -2,7 +2,7 @@
 
 ### [This Is Itzhak Perlman](https://open.spotify.com/playlist/37i9dQZF1DZ06evO06bDXi)
 
-> This is Itzhak Perlman\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 112 songs - 9 hr 33 min
 

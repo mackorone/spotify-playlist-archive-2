@@ -2,7 +2,7 @@
 
 ### [This Is Kittie](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0mdCc3)
 
-> This is Kittie\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 73 songs - 4 hr 21 min
 

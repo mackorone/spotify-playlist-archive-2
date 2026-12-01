@@ -2,7 +2,7 @@
 
 ### [This Is Slim Dusty](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0orKRi)
 
-> This is Slim Dusty\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 80 songs - 4 hr 15 min
 

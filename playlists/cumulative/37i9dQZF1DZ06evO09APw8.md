@@ -2,7 +2,7 @@
 
 ### [This Is Leon Thomas](https://open.spotify.com/playlist/37i9dQZF1DZ06evO09APw8)
 
-> This is Leon Thomas\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 77 songs - 4 hr 22 min
 

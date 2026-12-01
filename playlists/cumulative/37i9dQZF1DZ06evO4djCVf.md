@@ -2,7 +2,7 @@
 
 ### [This Is Suzan & Freek](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4djCVf)
 
-> This is Suzan & Freek\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 55 songs - 2 hr 52 min
 

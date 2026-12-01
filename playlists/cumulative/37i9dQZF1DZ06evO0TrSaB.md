@@ -2,7 +2,7 @@
 
 ### [This Is Jai'Len Josey](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0TrSaB)
 
-> This is Jai'Len Josey\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 31 songs - 1 hr 48 min
 

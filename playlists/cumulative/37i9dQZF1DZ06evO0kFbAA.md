@@ -2,7 +2,7 @@
 
 ### [This Is Stan Getz](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0kFbAA)
 
-> This is Stan Getz\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 74 songs - 5 hr 37 min
 

@@ -1,12 +1,12 @@
 {
-  "description": "This is zebrahead. The essential tracks, all in one playlist.",
-  "num_followers": 19049,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 19051,
   "original_name": "This Is zebrahead",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAACbNBzU7lrO6Yj7fFcCzSTT",
+  "snapshot_id": "awtrAAAAAACRHOkSXvbwT92P6lrMhK79",
   "tracks": [
     {
       "added_at": null,
@@ -376,9 +376,9 @@
           "url": "https://open.spotify.com/artist/6SiyKSeJo6gcsS2NvuAbsl"
         }
       ],
-      "duration_ms": 154027,
-      "name": "Burn Burn Burn",
-      "url": "https://open.spotify.com/track/5qBZoGUM2fvyxJ3L4DCUbf"
+      "duration_ms": 190445,
+      "name": "Smoke Signals from My Couch",
+      "url": "https://open.spotify.com/track/6UJnGHx1JGBdlmAIxcQrfz"
     },
     {
       "added_at": null,
@@ -440,9 +440,9 @@
           "url": "https://open.spotify.com/artist/6SiyKSeJo6gcsS2NvuAbsl"
         }
       ],
-      "duration_ms": 190445,
-      "name": "Smoke Signals from My Couch",
-      "url": "https://open.spotify.com/track/6UJnGHx1JGBdlmAIxcQrfz"
+      "duration_ms": 154027,
+      "name": "Burn Burn Burn",
+      "url": "https://open.spotify.com/track/5qBZoGUM2fvyxJ3L4DCUbf"
     },
     {
       "added_at": null,
@@ -799,22 +799,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "WWE: Wreckless Intent",
-        "url": "https://open.spotify.com/album/1168n2EYwmtBVYj3w1lTdD"
+        "name": "Phoenix",
+        "url": "https://open.spotify.com/album/2HdAxjR3RwHCYRAbBtZYxP"
       },
       "artists": [
-        {
-          "name": "WWE",
-          "url": "https://open.spotify.com/artist/0spHbv2fw49lDMkbOAdaqX"
-        },
         {
           "name": "zebrahead",
           "url": "https://open.spotify.com/artist/6SiyKSeJo6gcsS2NvuAbsl"
         }
       ],
-      "duration_ms": 187360,
-      "name": "With Legs Like That (Maria)",
-      "url": "https://open.spotify.com/track/5dXoiHdup6fjz4T8lHRJXM"
+      "duration_ms": 217401,
+      "name": "Mike Dexter Is A God, Mike Dexter Is A Role Model, Mike Dexter Is An Asshole",
+      "url": "https://open.spotify.com/track/4ABfHHCjRtxr1VcR8Y7X9N"
     }
   ],
   "unique_name": "This Is zebrahead",

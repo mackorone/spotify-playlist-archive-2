@@ -8,7 +8,7 @@
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
-| [A Child Is Born](https://open.spotify.com/track/6jhdzfTDrFAHeK54v3T3JW) | [Hudson Harris & Haim](https://open.spotify.com/artist/29EE6iBb3i7sWjsz410xbV) | [A Child Is Born](https://open.spotify.com/album/5i3P1z4tgoe8qMFnsFG9Bb) | 2:34 | 2021-12-21 |  |
+| [A Child Is Born](https://open.spotify.com/track/6jhdzfTDrFAHeK54v3T3JW) | [Hudson Harris & Haim](https://open.spotify.com/artist/29EE6iBb3i7sWjsz410xbV) | [A Child Is Born](https://open.spotify.com/album/5i3P1z4tgoe8qMFnsFG9Bb) | 2:34 | 2021-12-21 | 2026-12-01 |
 | [A Child Is Born](https://open.spotify.com/track/3v9uFdFurvDdv62MJG5rmW) | [Sam Creese](https://open.spotify.com/artist/4clo4DnnChvymuKlxBeg7q) | [A Child Is Born](https://open.spotify.com/album/5gbGCosx3CzkowEv9Vgae2) | 2:53 | 2025-11-18 |  |
 | [A Christmas Feeling](https://open.spotify.com/track/02pcI6xxVuefKcYNA7prZh) | [Baker St.](https://open.spotify.com/artist/0k4UL5tOqUHXxJpxM4Wyae) | [A Christmas Feeling](https://open.spotify.com/album/65h1sbXFjZCaVuTQMfkZeF) | 3:13 | 2025-12-15 |  |
 | [A Christmas Love Song](https://open.spotify.com/track/3srmpEPRcrE5FAGJcsHk55) | [Francis Graden](https://open.spotify.com/artist/2oImW6t3VIxRmM8DdwEH4w) | [A Christmas Love Song](https://open.spotify.com/album/3KBCBLVGamNAwM1pPY65rJ) | 2:38 | 2023-11-10 |  |
@@ -33,7 +33,7 @@
 | [Bethlehem Morning](https://open.spotify.com/track/49eHz0cKfekGI2Vq9kp2Xo) | [Trio Musette](https://open.spotify.com/artist/2ePIFH8jgBe6Cqe2uc8s6A) | [Bethlehem Morning](https://open.spotify.com/album/1Dnaal1OkXWiVhR9Y121t9) | 2:29 | 2026-11-13 |  |
 | [Blue Christmas](https://open.spotify.com/track/5Xsw49uHfrolDpzV1S0R3n) | [Hudson Harris & Haim](https://open.spotify.com/artist/29EE6iBb3i7sWjsz410xbV) | [A Child Is Born](https://open.spotify.com/album/5i3P1z4tgoe8qMFnsFG9Bb) | 2:20 | 2021-12-21 | 2026-11-14 |
 | [Blue Christmas](https://open.spotify.com/track/2s0dvxtFe6SqyQgOTcWEKz) | [Night and Day Trio](https://open.spotify.com/artist/7JKk5tWoGuKwlbGFPGiV8h) | [Blue Christmas](https://open.spotify.com/album/4wkbTrGA0HxN93suh0uVOt) | 3:38 | 2026-11-13 |  |
-| [Blue Christmas](https://open.spotify.com/track/45ZPyryoPXNs1xyx1yRtI8) | [Rob Mansfield](https://open.spotify.com/artist/5JxY1lEih6zxF4XYsHhKW9) | [Blue Christmas](https://open.spotify.com/album/4b7XEP8PacUsbVyN8QvI3B) | 2:59 | 2025-10-03 |  |
+| [Blue Christmas](https://open.spotify.com/track/45ZPyryoPXNs1xyx1yRtI8) | [Rob Mansfield](https://open.spotify.com/artist/5JxY1lEih6zxF4XYsHhKW9) | [Blue Christmas](https://open.spotify.com/album/4b7XEP8PacUsbVyN8QvI3B) | 2:59 | 2025-10-03 | 2026-12-01 |
 | [Candles](https://open.spotify.com/track/4LBOStx3RgmDRT6qo0sAbe) | [Damian Syslo](https://open.spotify.com/artist/16zAiqqDsHkJ3UPqS9vQiu) | [Candles](https://open.spotify.com/album/6KbPiTD5ECm71o5y9cIbPv) | 3:44 | 2021-12-21 | 2022-11-15 |
 | [Candy Canes and Silver Lanes](https://open.spotify.com/track/2q9XGPnpBqtHd0JnKN3tH6) | [Brandon's Three](https://open.spotify.com/artist/2YPncTc0Vj6Ofh2DDooAbM) | [Candy Canes and Silver Lanes](https://open.spotify.com/album/7bBNCGA5mKWVHVBqoJPPXC) | 3:43 | 2023-11-10 |  |
 | [Christ Was Born On Christmas Day](https://open.spotify.com/track/5ePMtovej1qh349kh4mSuT) | [High North Trio](https://open.spotify.com/artist/4ecpTLtCqe62hwHasUcfUY) | [Christ Was Born On Christmas Day](https://open.spotify.com/album/4GcVNB4C7IHyxLO577RYdT) | 2:29 | 2026-11-20 |  |

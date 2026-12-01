@@ -3579,6 +3579,24 @@
     },
     {
       "album": {
+        "name": "Veil Of The Eternal Night",
+        "url": "https://open.spotify.com/album/15RQ6QwM8voyLiVoSUxlRT"
+      },
+      "artists": [
+        {
+          "name": "Vesper Chants",
+          "url": "https://open.spotify.com/artist/1kB2jqrc0g4Xl7FOjSUmXk"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220000,
+      "name": "Veil Of The Eternal Night",
+      "url": "https://open.spotify.com/track/5XYYmcUtTD2Ed0NY8c1E6N"
+    },
+    {
+      "album": {
         "name": "Viva La Vida",
         "url": "https://open.spotify.com/album/2bSnktFkFQqkll69XFdC7K"
       },

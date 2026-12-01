@@ -2,7 +2,7 @@
 
 ### [This Is Ella Langley](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3U8HPt)
 
-> This is Ella Langley\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 56 songs - 3 hr 9 min
 

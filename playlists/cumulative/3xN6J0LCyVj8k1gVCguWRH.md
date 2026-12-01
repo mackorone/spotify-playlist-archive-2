@@ -4,7 +4,7 @@
 
 > Obama&\#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list\. \(2026, 2024 &amp; 2023 + bonus tracks\) Enjoy!
 
-6,761 songs - 15 day 18 hr 20 min
+6,764 songs - 15 day 18 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1077,6 +1077,7 @@
 | [Choke Smoking](https://open.spotify.com/track/4NfdaJbX7xJm4YXMcrXbOQ) | [PHAZELARK](https://open.spotify.com/artist/2royFHWBqCbnKfC8RKsScd) | [Choke Smoking](https://open.spotify.com/album/1X6RclLVzOrRG3d6bftMtA) | 3:42 | 2023-09-22 | 2023-12-14 |
 | [Choosin' Texas](https://open.spotify.com/track/65DbTqJKhbwqYbZ1Okr0rc) | [Ella Langley](https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8) | [Choosin' Texas](https://open.spotify.com/album/4ggV0IaczfDFjVSwBM8yvi) | 3:52 | 2026-04-14 | 2026-07-31 |
 | [Christmas In July](https://open.spotify.com/track/2t5ibZi5DHaJBJvVOWstOX) | [Manic At Midnight](https://open.spotify.com/artist/7forVaOJcRtWIJL4rcmNqn) | [Christmas In July](https://open.spotify.com/album/2N7dKNsQwOb5Xz0Zv9z2a8) | 3:16 | 2024-02-11 | 2024-02-20 |
+| [Christmas Time](https://open.spotify.com/track/3mCpxXEJdADPXD0MMkCcLi) | [Billy Gilman](https://open.spotify.com/artist/6OqQbeNe7Pi7Zi7SNTi9ko) | [Christmas Time](https://open.spotify.com/album/28DubSpZCcjrRZgeKzLfBs) | 2:54 | 2026-11-30 |  |
 | [CHULA](https://open.spotify.com/track/2nqIy6gxH8kO92pe5dtN5r) | [Lio Avila](https://open.spotify.com/artist/18epaQFwoHjRcvwnk3kWXj) | [CHULA](https://open.spotify.com/album/5J3n9IIx8LYWjhY6W9UbTi) | 2:19 | 2026-08-16 | 2026-08-27 |
 | [Cicada](https://open.spotify.com/track/3bBmaQvVmFSpsZwuYjKiBq) | [Barton Stanley David](https://open.spotify.com/artist/0zhZht91OLGevVhrVNYCxf) | [Crest](https://open.spotify.com/album/55eHzru66y5np8Kbyn9sAI) | 3:12 | 2022-11-08 | 2022-11-27 |
 | [Cicatrices](https://open.spotify.com/track/7aGSwKwn4VjH2bj9VNLas5) | [Hans leonel](https://open.spotify.com/artist/4INPIPypAxbPDnJsTpIUxr), [Rnz](https://open.spotify.com/artist/5u3nh9gIG38ZPUExt2mfSW) | [Cicatrices](https://open.spotify.com/album/7xljCNwbrAxcQtiicvX97C) | 2:49 | 2024-07-02 | 2024-07-14 |
@@ -4136,6 +4137,7 @@
 | [Not A Worry](https://open.spotify.com/track/4bVw5NWMowQEF8mH2dgjc5) | [Stella Mabry](https://open.spotify.com/artist/2vHnGNtZtnkXmrTJ6RY0YH) | [Not A Worry](https://open.spotify.com/album/4L9bI5gpDmQ2jG7fXXczv4) | 2:54 | 2026-08-14 | 2026-09-17 |
 | [Not Alike](https://open.spotify.com/track/4ratpxh4hq9YhZ77WIahcH) | [Waynewood](https://open.spotify.com/artist/46Ae99tK8EgcCpVFSAdkxQ), [JavyDade](https://open.spotify.com/artist/5x2MghffUs9Ypcb9pOsrWH) | [Not Alike](https://open.spotify.com/album/6zOwbK9qlERe66hLSXrPpT) | 2:32 | 2026-05-07 | 2026-05-18 |
 | [Not Around](https://open.spotify.com/track/21Th55skaCFIPiJiLywd4J) | [Len](https://open.spotify.com/artist/2iYJH0zXVSgpM6Ln6zslxj) | [Not Around](https://open.spotify.com/album/1j5R5m74zEodaLo4R8OUh2) | 2:48 | 2021-10-22 | 2021-11-07 |
+| [Not Falling Out \(with Carly Pearce\)](https://open.spotify.com/track/2JleoQmL4KwbnZJEQtb9hY) | [Max McNown](https://open.spotify.com/artist/340PS4ZcZ4UCBgyrXzEjcp), [Carly Pearce](https://open.spotify.com/artist/4sIl4BTo9l9KqEi0Y3RE72) | [Not Falling Out \(with Carly Pearce\)](https://open.spotify.com/album/7e8CCKsONdG5WD0zTmKFEn) | 3:31 | 2026-12-01 |  |
 | [Not Finished Yet](https://open.spotify.com/track/5DxtWK5d9VQOuVz5nzWMY6) | [Philip Hamrick](https://open.spotify.com/artist/1Z3HWa1UfGZOdcRJZ4vfcM) | [Not Finished Yet](https://open.spotify.com/album/1r5p3MtU7XCyJ3UmuxaCVo) | 3:07 | 2022-03-23 | 2022-04-09 |
 | [Not Freaking Out](https://open.spotify.com/track/2TQcJFGy4WIqY4RbolDYUz) | [JDimock](https://open.spotify.com/artist/3VJPbbjAjBSJFYRUKLVzZD) | [Not Freaking Out](https://open.spotify.com/album/2mZV4b751X85YVTKNm40uU) | 2:40 | 2024-10-15 | 2024-10-27 |
 | [Not Friends](https://open.spotify.com/track/4UblUBXSKAdFF64fKE39ll) | [Dan Perry](https://open.spotify.com/artist/0A5cbSUboEJjfllblEdIH6) | [Not Friends](https://open.spotify.com/album/4cZ0OfgCfVj00eTE74W87V) | 3:17 | 2020-11-20 | 2020-12-05 |
@@ -5808,6 +5810,7 @@
 | [The Mighty Have Fallen](https://open.spotify.com/track/0XmMLSrXne8U8PoWLhIRpp) | [David Vaters](https://open.spotify.com/artist/42zvXH27ceRmSxYCik5rtO) | [The Mighty Have Fallen](https://open.spotify.com/album/6l8MrHv4hDckqx2bGuq0T3) | 3:42 | 2024-11-15 | 2024-11-27 |
 | [The Minimum](https://open.spotify.com/track/2RTVPS12vdUvnPREaYANV5) | [Neon Legion](https://open.spotify.com/artist/2nyYXAOSd7dGY5eqop0eeC) | [The Minimum](https://open.spotify.com/album/6XFMQy8W3vbrC9QMvLIiUp) | 3:52 | 2024-08-18 | 2024-08-30 |
 | [The Moment](https://open.spotify.com/track/5XopHzTSHrw5vEhT5lXya6) | [Renn Olympus](https://open.spotify.com/artist/2SnlcY1L7eF3OyGMzhicqG) | [The Moment](https://open.spotify.com/album/63o64kAroioltgr4xMQ8oJ) | 2:28 | 2023-03-24 | 2023-04-13 |
+| [The Moon](https://open.spotify.com/track/7B3D7FKRX0feeMpr4Tz2lE) | [Kristo](https://open.spotify.com/artist/1RrVpgU9PiDBWMySEXUTgN) | [Eternal Love](https://open.spotify.com/album/6Z0zbd6EcuBZTewMVJuUL8) | 4:20 | 2026-12-01 |  |
 | [The Movie](https://open.spotify.com/track/355or5j0gmz9qUHAIsBhd7) | [Doris Club](https://open.spotify.com/artist/3VkvqhOXRjE6ShEbzzN7R7) | [The Movie](https://open.spotify.com/album/5BSIGN42U5I0Oc7WufATK1) | 3:33 | 2023-08-18 | 2023-09-26 |
 | [The Muse](https://open.spotify.com/track/1A9s11MEjYS7TMyTIiW4yo) | [Terry Forsey](https://open.spotify.com/artist/4UQ2vr44f5fhvWyfSraoUJ) | [Making Memories](https://open.spotify.com/album/5TSOPsZ3ylEhap55pwnHJL) | 3:42 | 2026-10-08 | 2026-10-20 |
 | [The Night is Young \- Remix](https://open.spotify.com/track/2u2RyJu64geXfFL0YMXXPM) | [Daemon](https://open.spotify.com/artist/2qawvgUCgDfZA7CAlqY9yt), [Zech Biship](https://open.spotify.com/artist/0rPAd3q71tIiLr8iS2ZHIx) | [With the Gang b/w The Night is Young \(Remix\)](https://open.spotify.com/album/46rZzXplrgOyPR0c8KNMqX) | 2:55 | 2022-01-14 | 2022-01-30 |

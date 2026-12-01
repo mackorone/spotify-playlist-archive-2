@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/3CxdxZiKccbhm28UBGzhC7.md) - [plain]
 
 ### [white girl indie](https://open.spotify.com/playlist/3CxdxZiKccbhm28UBGzhC7)
 
-> 2023
+> 
 
-[Evan](https://open.spotify.com/user/sn313e4ludhgj8lelf5kmxk1l) - 0 likes - 141 songs - 8 hr 22 min
+[Evan](https://open.spotify.com/user/sn313e4ludhgj8lelf5kmxk1l) - 0 likes - 142 songs - 8 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -149,5 +149,6 @@ pretty - [cumulative](/playlists/cumulative/3CxdxZiKccbhm28UBGzhC7.md) - [plain]
 | 139 | [Happy For You](https://open.spotify.com/track/0ERpsAgUU0VLdTsQB8EtU5) | [Fontaines D.C.](https://open.spotify.com/artist/3SXwqSqAoBz9WCI9PDQzY6) | [Dopamine Chamber](https://open.spotify.com/album/0JICUfSKOdGqzE9FJSrNci) | 3:48 |
 | 140 | [Mimesis](https://open.spotify.com/track/0nLkVbVlIYIPsCTUYYiOuu) | [Fontaines D.C.](https://open.spotify.com/artist/3SXwqSqAoBz9WCI9PDQzY6) | [Dopamine Chamber](https://open.spotify.com/album/0JICUfSKOdGqzE9FJSrNci) | 3:51 |
 | 141 | [WALLFLOWER](https://open.spotify.com/track/20cre5t6pqsZPCF794uJpT) | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | [HOW TO QUIT SMOKING](https://open.spotify.com/album/4JxUxYheA8Xs2dvEZTWsyg) | 2:58 |
+| 142 | [Moaning Lisa Smile](https://open.spotify.com/track/7viqrQhPnl3YYgXwMoGtI3) | [Wolf Alice](https://open.spotify.com/artist/3btzEQD6sugImIHPMRgkwV) | [Creature Songs EP](https://open.spotify.com/album/7HVdYVFbPoR0ILDyKYXemR) | 2:40 |
 
-Snapshot ID: `AAAA/x6V/RDxFodRM31mQKVADo4CKNdD`
+Snapshot ID: `AAABAS15etTolnHOhEFm1DIm5wkNrY8x`

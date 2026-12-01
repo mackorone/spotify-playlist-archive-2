@@ -2,7 +2,7 @@
 
 ### [This Is Jordan Davis](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4d4SIi)
 
-> This is Jordan Davis\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 84 songs - 4 hr 20 min
 

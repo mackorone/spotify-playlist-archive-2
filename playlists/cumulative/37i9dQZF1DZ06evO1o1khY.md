@@ -2,7 +2,7 @@
 
 ### [This Is GloRilla](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1o1khY)
 
-> This is GloRilla\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 132 songs - 6 hr 24 min
 

@@ -186,7 +186,7 @@
       ],
       "date_added": "2023-01-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 515555,
       "name": "Adonis",
       "url": "https://open.spotify.com/track/53qNIDmee0TE6GaS9WkGiS"
@@ -230,7 +230,7 @@
       ],
       "date_added": "2023-01-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 284680,
       "name": "Aguas da Amazonia: Japur\u00e1 River",
       "url": "https://open.spotify.com/track/5mugT9d5ag9RIDfZjFdpPS"
@@ -974,7 +974,7 @@
       ],
       "date_added": "2023-01-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 247146,
       "name": "Cloudy Others",
       "url": "https://open.spotify.com/track/5qA6OI4Y8iLSF9e387r6Kb"
@@ -1036,6 +1036,46 @@
       "duration_ms": 307451,
       "name": "Conritmo",
       "url": "https://open.spotify.com/track/7m75ejp6P4NO3UG8VT89nQ"
+    },
+    {
+      "album": {
+        "name": "Crash the Box",
+        "url": "https://open.spotify.com/album/2U4Y60VkZxhdMtgPKPnpri"
+      },
+      "artists": [
+        {
+          "name": "Mang Dynasty",
+          "url": "https://open.spotify.com/artist/28qEJX9j1shhr866oVwei3"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 497118,
+      "name": "Crash the Box - Original Mix",
+      "url": "https://open.spotify.com/track/6NRsMhoWXE60489m37VFyY"
+    },
+    {
+      "album": {
+        "name": "Crossroad",
+        "url": "https://open.spotify.com/album/32wFd18MYfmanhlDFfwHiA"
+      },
+      "artists": [
+        {
+          "name": "Be Svendsen",
+          "url": "https://open.spotify.com/artist/4BaLB5aiExO29BEGVUisru"
+        },
+        {
+          "name": "Kamilla Kovacs",
+          "url": "https://open.spotify.com/artist/4k0LkFZ2MbY3Cs5PrjsFX8"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 287828,
+      "name": "Crossroad",
+      "url": "https://open.spotify.com/track/2A7aGRojwmRcaHkVb93gD8"
     },
     {
       "album": {
@@ -1688,7 +1728,7 @@
       ],
       "date_added": "2023-01-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 338794,
       "name": "Galatea's Guitar - Remastered",
       "url": "https://open.spotify.com/track/237YZd41xs9GglibyQxVrx"
@@ -1830,6 +1870,24 @@
       "duration_ms": 322114,
       "name": "Glass Jelly",
       "url": "https://open.spotify.com/track/4T7jc3T8gamfkxHFDFbrLU"
+    },
+    {
+      "album": {
+        "name": "Midnight Voyage",
+        "url": "https://open.spotify.com/album/5uaAVhppungH8fzCbBc6ji"
+      },
+      "artists": [
+        {
+          "name": "Tunnelvisions",
+          "url": "https://open.spotify.com/artist/0IhfJZiFjHqE9mJ9INjp7x"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 357500,
+      "name": "Gobi",
+      "url": "https://open.spotify.com/track/1DgTnSP026pNUjCDlhXfu5"
     },
     {
       "album": {
@@ -2028,6 +2086,24 @@
       "duration_ms": 283373,
       "name": "Heart Pieces - Nightmares On Wax Club Dub",
       "url": "https://open.spotify.com/track/0dEt696872g2SvvaIbtxSq"
+    },
+    {
+      "album": {
+        "name": "Heavy on the Bacon",
+        "url": "https://open.spotify.com/album/5QnWZbj9AK7BSQw9YYC5tf"
+      },
+      "artists": [
+        {
+          "name": "Fouk",
+          "url": "https://open.spotify.com/artist/7CSVLVGfYClzI2061XKrWe"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 476594,
+      "name": "Heavy on the Bacon",
+      "url": "https://open.spotify.com/track/3nhrHr84c6vD4aEwQvYmD9"
     },
     {
       "album": {
@@ -2486,7 +2562,7 @@
       ],
       "date_added": "2023-01-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 278073,
       "name": "Jumprope - SAFER Remix",
       "url": "https://open.spotify.com/track/44iTLYoLiuuyRuFfnyjrfA"
@@ -3519,6 +3595,24 @@
     },
     {
       "album": {
+        "name": "Transmutation",
+        "url": "https://open.spotify.com/album/1FwqyNqAoLPSRCbCnDPK8y"
+      },
+      "artists": [
+        {
+          "name": "World Wild Web",
+          "url": "https://open.spotify.com/artist/0hlEidiDff6JThh15etG0s"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219272,
+      "name": "PA 2",
+      "url": "https://open.spotify.com/track/5ZLJlZKaVq8JuH0RD9o9f1"
+    },
+    {
+      "album": {
         "name": "Culcha Vulcha",
         "url": "https://open.spotify.com/album/3rA4jjk6YcRwVUD66fXS1J"
       },
@@ -3748,6 +3842,24 @@
       "duration_ms": 144232,
       "name": "Rain God",
       "url": "https://open.spotify.com/track/2iWV074jB4FrpIOZ2LDQU1"
+    },
+    {
+      "album": {
+        "name": "Reclusive Rituals",
+        "url": "https://open.spotify.com/album/5IFKpWS7MfoAoQArkYvIHp"
+      },
+      "artists": [
+        {
+          "name": "Shay Hazan",
+          "url": "https://open.spotify.com/artist/6LEaEwcgHr0J86W1oUKfaM"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155383,
+      "name": "Remove the Talk",
+      "url": "https://open.spotify.com/track/0yCdTaqIReac8ZVXUzmxsu"
     },
     {
       "album": {
@@ -4197,6 +4309,24 @@
     },
     {
       "album": {
+        "name": "Solar Gazing",
+        "url": "https://open.spotify.com/album/16DnKmTAnIYHhqBJmg9F4t"
+      },
+      "artists": [
+        {
+          "name": "Richie Hell",
+          "url": "https://open.spotify.com/artist/6r8AfZY1E8xBDO0df332Bn"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 300512,
+      "name": "Solar Gazing",
+      "url": "https://open.spotify.com/track/5qPGzzwO0tGgSjQxH9gxhk"
+    },
+    {
+      "album": {
         "name": "Song For Udmurtia",
         "url": "https://open.spotify.com/album/3XzXDky7LM6pcIBKKrg0I7"
       },
@@ -4266,7 +4396,7 @@
       ],
       "date_added": "2023-01-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 242481,
       "name": "Speed Racer",
       "url": "https://open.spotify.com/track/5kZbymDUiBrZu6QLddJOhL"
@@ -4585,6 +4715,24 @@
     },
     {
       "album": {
+        "name": "Teras",
+        "url": "https://open.spotify.com/album/4dCgr1alw6YBtR9cHPbdzy"
+      },
+      "artists": [
+        {
+          "name": "Oceanvs Orientalis",
+          "url": "https://open.spotify.com/artist/3gNEIgLeknpwkNViU8WAhg"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254000,
+      "name": "Teras",
+      "url": "https://open.spotify.com/track/2xoWaUwSIO7L1mbQnTH5Kx"
+    },
+    {
+      "album": {
         "name": "Rossini - Ouvertures",
         "url": "https://open.spotify.com/album/7ffyF7j0RpYXyYEpPyCuTP"
       },
@@ -4622,7 +4770,7 @@
       ],
       "date_added": "2023-01-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 433500,
       "name": "The Dark Sea of Awareness",
       "url": "https://open.spotify.com/track/1J5QYbZLeLPjQUIa92yMdE"
@@ -4662,7 +4810,7 @@
       ],
       "date_added": "2023-01-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 378344,
       "name": "The Misorientation of Autarkic",
       "url": "https://open.spotify.com/track/4fOqMMohz5wvi019nuhlnh"
@@ -4983,6 +5131,24 @@
     },
     {
       "album": {
+        "name": "Vol. II: Baca Sewa",
+        "url": "https://open.spotify.com/album/71jgruajvyrAlWVHJMMJAv"
+      },
+      "artists": [
+        {
+          "name": "Cochemea",
+          "url": "https://open.spotify.com/artist/5Kv477c3fjT3ifEOm1Kh0A"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229466,
+      "name": "Tukaria",
+      "url": "https://open.spotify.com/track/4VHMkfs7bl7YTn8PqLn3eD"
+    },
+    {
+      "album": {
         "name": "Kingdoms In Colour",
         "url": "https://open.spotify.com/album/70FGsJuLXPQHYdKmEZZFq9"
       },
@@ -5234,7 +5400,7 @@
       ],
       "date_added": "2023-01-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 318600,
       "name": "White Silicon",
       "url": "https://open.spotify.com/track/40Lbk5bSbVhBZzkNNBDmfZ"

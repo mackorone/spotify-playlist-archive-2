@@ -2,7 +2,7 @@
 
 ### [This Is Chris Tomlin](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3MV2cU)
 
-> This is Chris Tomlin\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 104 songs - 7 hr 45 min
 

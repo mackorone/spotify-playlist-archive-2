@@ -2,7 +2,7 @@
 
 ### [This Is Tyga](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3oLcOc)
 
-> This is Tyga\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 129 songs - 6 hr 36 min
 

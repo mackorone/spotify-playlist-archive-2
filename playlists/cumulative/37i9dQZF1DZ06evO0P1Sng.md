@@ -2,7 +2,7 @@
 
 ### [This Is Azzy](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0P1Sng)
 
-> This is Azzy\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 124 songs - 8 hr 32 min
 

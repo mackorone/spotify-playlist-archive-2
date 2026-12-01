@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2026-03-04",
-  "description": "This is claire rousay. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "name": "This Is claire rousay",
   "tracks": [
     {
@@ -1298,7 +1298,7 @@
       ],
       "date_added": "2026-03-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 398333,
       "name": "limelight, illegally",
       "url": "https://open.spotify.com/track/3RCPWiYeYt9M5BNe2vfh0t"
@@ -1466,7 +1466,7 @@
       ],
       "date_added": "2026-03-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 225765,
       "name": "nothing to dread",
       "url": "https://open.spotify.com/track/75LCHnJsoQmdO2FjDzLzZG"
@@ -2110,7 +2110,7 @@
       ],
       "date_added": "2026-03-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 144000,
       "name": "vi",
       "url": "https://open.spotify.com/track/2qpPcILan5cv1ql3739g3c"
@@ -2204,7 +2204,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 194000,
       "name": "x",
       "url": "https://open.spotify.com/track/0Ua9LPrNVtitDgMQY9gLap"

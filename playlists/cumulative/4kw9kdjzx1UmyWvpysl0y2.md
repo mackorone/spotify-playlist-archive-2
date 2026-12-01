@@ -4,7 +4,7 @@
 
 > Brand new music from Monstercat, all in one place.
 
-1,347 songs - 3 day 2 hr 35 min
+1,348 songs - 3 day 2 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -608,6 +608,7 @@
 | [INEEDU](https://open.spotify.com/track/6oj95LjRQSKa5oY6aexgpa) | [Teddy Killerz](https://open.spotify.com/artist/4xaF2VIGwhWyEMbM6GuLdm) | [INEEDU / SOYUZ](https://open.spotify.com/album/3kfTKr2reUQfr7EEQOMzxg) | 3:33 | 2022-09-22 | 2022-11-25 |
 | [Infortunii](https://open.spotify.com/track/5WesZOkeAlWuxNRvS64SOr) | [Caster](https://open.spotify.com/artist/4z7OnrBHTHdfpjNKl7NGox) | [Infortunii](https://open.spotify.com/album/6IoL8qCD3mZodqlyEMYkqO) | 3:42 | 2023-10-10 | 2024-01-23 |
 | [INNER FYRE](https://open.spotify.com/track/2vjlkBX5B8Lv1wskNiFrcg) | [Godlands](https://open.spotify.com/artist/2BW6zD5lzOxdEFWrgsHMq8), [Plsma](https://open.spotify.com/artist/5d1nm4nMdbbwYMg3NHvJkc) | [Bleach](https://open.spotify.com/album/3VXSmuGlhlCYmhA9mouesP) | 2:34 | 2023-06-15 | 2023-09-26 |
+| [Innovator](https://open.spotify.com/track/3nDY6Xo0iVA1mr5wgFTRsa) | [Dr\. Apollo](https://open.spotify.com/artist/4xHEkCHn10iWmknnkVUj62) | [Innovator](https://open.spotify.com/album/4d7M0GNu5tmtCc3MXSLvHa) | 3:23 | 2026-11-30 |  |
 | [Insanity](https://open.spotify.com/track/3du1ULb91ZeCuAnEet30Z0) | [Virtual Riot](https://open.spotify.com/artist/4FXGRMSHh2JjHxVwS8dhH1), [Whales](https://open.spotify.com/artist/5zId1SmYy46E9v2KQsSTFR) | [Insanity](https://open.spotify.com/album/3K4Tpg7rhiJoLjjiHCjkii) | 3:42 | 2026-10-05 |  |
 | [Inside Out](https://open.spotify.com/track/1dPcEm6TROs3PEJxOUXnzX) | [Oliverse](https://open.spotify.com/artist/3fFMSweDNwFGyHcxjN7MWp), [P Money](https://open.spotify.com/artist/6WjX4pepHwXa85B9KMk0PY), [Shayan](https://open.spotify.com/artist/5pOyB5GTPmBekPeDXbAuac) | [Inside Out](https://open.spotify.com/album/4ndVC5wCSQ92I67YLGU5CC) | 2:23 | 2026-10-23 |  |
 | [Integration Sequence](https://open.spotify.com/track/0daZirXuEz8FVBlZFu9MsE) | [Slippy](https://open.spotify.com/artist/3gxGPuGK6DOpv7XVp8V6jG) | [Existentia](https://open.spotify.com/album/1xyTd01otJ97KwyMQlcCSP) | 3:58 | 2022-11-15 | 2022-11-22 |

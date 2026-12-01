@@ -2,7 +2,7 @@
 
 ### [This Is Patti Smith](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0eLc3c)
 
-> This is Patti Smith\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 100 songs - 8 hr 18 min
 

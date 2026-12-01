@@ -4,7 +4,7 @@
 
 > Brand new music from Barry Can't Swim & Erick the Architect, Travis Scott, Bella Kay, D'Angelo and more!
 
-24,636 songs - 55 day 15 hr 29 min
+24,637 songs - 55 day 15 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -11367,6 +11367,7 @@
 | [JIVE](https://open.spotify.com/track/4WJ7z7TqsN06ZXcgfVxCJG) | [Sorry](https://open.spotify.com/artist/5eUda4BaWhUQWWJiP1ml5v) | [JIVE](https://open.spotify.com/album/6L0MoQQNsJMpIxy2H0g98g) | 4:14 | 2025-06-19 | 2025-06-27 |
 | [Job's Not Done \(feat\. ERA\)](https://open.spotify.com/track/2h6zYUzAGc6LNE0jLkazkm) | [Kidwild](https://open.spotify.com/artist/5IR3SxDdtCCw6KD1aoF6w9), [ERA](https://open.spotify.com/artist/4Aefs4DWkn6zjggzBiK7Gj) | [Job's Not Done \(feat\. ERA\)](https://open.spotify.com/album/07DLX06IuDYwIdrbu0K1bq) | 2:27 | 2026-02-06 | 2026-02-13 |
 | [Jocelyn](https://open.spotify.com/track/4kTJ1qEFzbqt1sSigWVzWJ) | [The Beaches](https://open.spotify.com/artist/6ws5XBA70XgeBpnLZhQBoy) | [Jocelyn](https://open.spotify.com/album/2irLfxkqc0T040cfaQ5EkT) | 3:32 | 2024-09-19 | 2024-09-27 |
+| [joe n the juice](https://open.spotify.com/track/6efQxAthHUsiLaUvNUaqbe) | [kwes e](https://open.spotify.com/artist/6bfEL2kyoh9XtiYtpVNozy), [umru](https://open.spotify.com/artist/2Ub06wAIR1hERODcCkKhzx) | [joe n the juice](https://open.spotify.com/album/2xYdS1uez6sudimVpDN9Df) | 2:17 | 2026-11-27 |  |
 | [Joga Bonito](https://open.spotify.com/track/6BjCmSqjuQNWpw0hCrAkW7) | [17](https://open.spotify.com/artist/7dvmA3dQimaTBUlZGYK6PM), [SPKS](https://open.spotify.com/artist/2NdAEb8RQDFGVHhv7kqSCq) | [More To Life](https://open.spotify.com/album/3DGJEL6Ccw8dDBnoRm9VHB) | 2:41 | 2026-04-09 | 2026-04-17 |
 | [Joga Bonito](https://open.spotify.com/track/13bPROSNrEszkMcTtX2SHh) | [AJ Tracey](https://open.spotify.com/artist/4Xi6LSfFqv26XgP9NKN26U) | [Joga Bonito](https://open.spotify.com/album/3wUqdGZHeCToWX30bQMphr) | 2:04 | 2024-04-19 | 2024-04-26 |
 | [Jogodo](https://open.spotify.com/track/2njWzPDRRhsXOUhiA42e62) | [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp), [Asake](https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg) | [Jogodo](https://open.spotify.com/album/5X7g2w1hllfIhYhbyMSLpx) | 3:08 | 2026-01-16 | 2026-01-23 |

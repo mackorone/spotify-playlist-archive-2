@@ -2,7 +2,7 @@
 
 ### [This Is Edith Márquez](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4eQ4e5)
 
-> This is Edith Márquez\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 75 songs - 4 hr 32 min
 

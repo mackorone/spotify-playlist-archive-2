@@ -2,7 +2,7 @@
 
 ### [This Is Bruno Mars](https://open.spotify.com/playlist/37i9dQZF1DZ06evO03DwPK)
 
-> This is Bruno Mars\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 83 songs - 4 hr 56 min
 

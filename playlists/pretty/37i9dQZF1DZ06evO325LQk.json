@@ -1,12 +1,12 @@
 {
-  "description": "This is SOPHIE. The essential tracks, all in one playlist.",
-  "num_followers": 38565,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 38568,
   "original_name": "This Is SOPHIE",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAABAwoNIzpLptPCmpszU2qB/",
+  "snapshot_id": "awtrAAAAAACmux8xo2wzPIqEXXJ5WgbE",
   "tracks": [
     {
       "added_at": null,
@@ -692,13 +692,17 @@
           "url": "https://open.spotify.com/artist/5a2w2tgpLwv26BYJf2qYwu"
         },
         {
-          "name": "Evita Manji",
-          "url": "https://open.spotify.com/artist/3GJYQIEbjMlGeo4eXP8xqk"
+          "name": "BC Kingdom",
+          "url": "https://open.spotify.com/artist/7HVp0RVFZQBU8NJFZHe7vP"
+        },
+        {
+          "name": "LIZ",
+          "url": "https://open.spotify.com/artist/6t2Rja6dihuxH6Mrgyynp6"
         }
       ],
-      "duration_ms": 215021,
-      "name": "Berlin Nightmare (feat. Evita Manji)",
-      "url": "https://open.spotify.com/track/1paZEp8YMs5AIlrL2RsfEr"
+      "duration_ms": 259045,
+      "name": "Why Lies (feat. BC Kingdom and LIZ)",
+      "url": "https://open.spotify.com/track/3Jo0w1uct8LO8vY7z21hLi"
     },
     {
       "added_at": null,
@@ -752,17 +756,13 @@
           "url": "https://open.spotify.com/artist/5a2w2tgpLwv26BYJf2qYwu"
         },
         {
-          "name": "BC Kingdom",
-          "url": "https://open.spotify.com/artist/7HVp0RVFZQBU8NJFZHe7vP"
-        },
-        {
-          "name": "LIZ",
-          "url": "https://open.spotify.com/artist/6t2Rja6dihuxH6Mrgyynp6"
+          "name": "Evita Manji",
+          "url": "https://open.spotify.com/artist/3GJYQIEbjMlGeo4eXP8xqk"
         }
       ],
-      "duration_ms": 259045,
-      "name": "Why Lies (feat. BC Kingdom and LIZ)",
-      "url": "https://open.spotify.com/track/3Jo0w1uct8LO8vY7z21hLi"
+      "duration_ms": 215021,
+      "name": "Berlin Nightmare (feat. Evita Manji)",
+      "url": "https://open.spotify.com/track/1paZEp8YMs5AIlrL2RsfEr"
     },
     {
       "added_at": null,

@@ -2,7 +2,7 @@
 
 ### [This Is DESTIN CONRAD](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2wv4tC)
 
-> This is DESTIN CONRAD\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 53 songs - 2 hr 27 min
 

@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Los \u00e9xitos de banda que necesitas! Pancho Barraza \ud83d\udcf8",
-  "num_followers": 1296693,
+  "num_followers": 1296685,
   "original_name": "Banda 2026",
   "owner": {
     "name": "Spotify",
@@ -447,22 +447,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "El Terco",
-        "url": "https://open.spotify.com/album/1NqMUNU9QxwLQNFKxeca1g"
-      },
-      "artists": [
-        {
-          "name": "Pancho Barraza",
-          "url": "https://open.spotify.com/artist/5dmU7FrmtbQaSzIvGsE4Jp"
-        }
-      ],
-      "duration_ms": 222000,
-      "name": "El Terco",
-      "url": "https://open.spotify.com/track/5lSFtOj0QXN9OFrOhssiAl"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "Una de 1500",
         "url": "https://open.spotify.com/album/0TihxKcv6t62OvU7lENT3D"
       },
@@ -475,6 +459,22 @@
       "duration_ms": 189701,
       "name": "Una de 1500",
       "url": "https://open.spotify.com/track/6Ilsczlw22dSA0EcdNqZro"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "El Terco",
+        "url": "https://open.spotify.com/album/1NqMUNU9QxwLQNFKxeca1g"
+      },
+      "artists": [
+        {
+          "name": "Pancho Barraza",
+          "url": "https://open.spotify.com/artist/5dmU7FrmtbQaSzIvGsE4Jp"
+        }
+      ],
+      "duration_ms": 222000,
+      "name": "El Terco",
+      "url": "https://open.spotify.com/track/5lSFtOj0QXN9OFrOhssiAl"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -659,38 +659,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Mi Morena",
-        "url": "https://open.spotify.com/album/7gAnJPwG7mHk6OFpO4Ppfc"
-      },
-      "artists": [
-        {
-          "name": "R\u00e9gulo Caro",
-          "url": "https://open.spotify.com/artist/0YRwUbRxrawmnBdixwJi5W"
-        }
-      ],
-      "duration_ms": 184285,
-      "name": "Mi Morena",
-      "url": "https://open.spotify.com/track/2iw2ZHKD2QRerzWvn3D2jm"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
-        "name": "Si Las Miradas Mataran",
-        "url": "https://open.spotify.com/album/2YSx52WRNoGQRyfbdG69IQ"
-      },
-      "artists": [
-        {
-          "name": "La Arrolladora Banda El Lim\u00f3n De Rene Camacho",
-          "url": "https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz"
-        }
-      ],
-      "duration_ms": 169500,
-      "name": "Si Las Miradas Mataran",
-      "url": "https://open.spotify.com/track/45VBtZ50ERPzMohDRPjoDm"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "Mesa Llena",
         "url": "https://open.spotify.com/album/68C0a3uLXHTiCnMjULxlBV"
       },
@@ -711,6 +679,38 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
+        "name": "Si Las Miradas Mataran",
+        "url": "https://open.spotify.com/album/2YSx52WRNoGQRyfbdG69IQ"
+      },
+      "artists": [
+        {
+          "name": "La Arrolladora Banda El Lim\u00f3n De Rene Camacho",
+          "url": "https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz"
+        }
+      ],
+      "duration_ms": 169500,
+      "name": "Si Las Miradas Mataran",
+      "url": "https://open.spotify.com/track/45VBtZ50ERPzMohDRPjoDm"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "Mi Morena",
+        "url": "https://open.spotify.com/album/7gAnJPwG7mHk6OFpO4Ppfc"
+      },
+      "artists": [
+        {
+          "name": "R\u00e9gulo Caro",
+          "url": "https://open.spotify.com/artist/0YRwUbRxrawmnBdixwJi5W"
+        }
+      ],
+      "duration_ms": 184285,
+      "name": "Mi Morena",
+      "url": "https://open.spotify.com/track/2iw2ZHKD2QRerzWvn3D2jm"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
         "name": "Homenaje Con Los Que Siempre Quise",
         "url": "https://open.spotify.com/album/53MSzsOd4gMw9VEeLiejOs"
       },
@@ -727,18 +727,22 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Por Salud Mental (Deluxe)",
-        "url": "https://open.spotify.com/album/2fwxl4SdfkEKQ2vqog4CLM"
+        "name": "Volumen 42",
+        "url": "https://open.spotify.com/album/3ANpi9g8pHYq3TuvD93uGW"
       },
       "artists": [
         {
           "name": "Banda Los Sebastianes De Sa\u00fal Plata",
           "url": "https://open.spotify.com/artist/2XTrqe2RU5niqO0RNA6Zct"
+        },
+        {
+          "name": "Emmanuel Cortes",
+          "url": "https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox"
         }
       ],
-      "duration_ms": 156973,
-      "name": "Por Qu\u00e9 Me Cre\u00edste",
-      "url": "https://open.spotify.com/track/0NDGniyOhZzTzGTvLFf6WU"
+      "duration_ms": 161938,
+      "name": "Volumen 42",
+      "url": "https://open.spotify.com/track/1KMHVSUyJofqIbt2HWT6qE"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -815,22 +819,34 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Volumen 42",
-        "url": "https://open.spotify.com/album/3ANpi9g8pHYq3TuvD93uGW"
+        "name": "Por Salud Mental (Deluxe)",
+        "url": "https://open.spotify.com/album/2fwxl4SdfkEKQ2vqog4CLM"
       },
       "artists": [
         {
           "name": "Banda Los Sebastianes De Sa\u00fal Plata",
           "url": "https://open.spotify.com/artist/2XTrqe2RU5niqO0RNA6Zct"
-        },
-        {
-          "name": "Emmanuel Cortes",
-          "url": "https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox"
         }
       ],
-      "duration_ms": 161938,
-      "name": "Volumen 42",
-      "url": "https://open.spotify.com/track/1KMHVSUyJofqIbt2HWT6qE"
+      "duration_ms": 156973,
+      "name": "Por Qu\u00e9 Me Cre\u00edste",
+      "url": "https://open.spotify.com/track/0NDGniyOhZzTzGTvLFf6WU"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "Eres Pasado",
+        "url": "https://open.spotify.com/album/4ITOsDeTwaLv6PNPKInVfZ"
+      },
+      "artists": [
+        {
+          "name": "Banda Carnaval",
+          "url": "https://open.spotify.com/artist/6LOvxDn71T0wWhCDNcXcUj"
+        }
+      ],
+      "duration_ms": 165160,
+      "name": "Eres Pasado",
+      "url": "https://open.spotify.com/track/7Hz6BDxLKCxmwJfTkGEpKf"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -851,22 +867,6 @@
       "duration_ms": 171436,
       "name": "Pa' Los Presentes",
       "url": "https://open.spotify.com/track/28AlUBbp2WeSP1uwp2F2tV"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
-        "name": "Eres Pasado",
-        "url": "https://open.spotify.com/album/4ITOsDeTwaLv6PNPKInVfZ"
-      },
-      "artists": [
-        {
-          "name": "Banda Carnaval",
-          "url": "https://open.spotify.com/artist/6LOvxDn71T0wWhCDNcXcUj"
-        }
-      ],
-      "duration_ms": 165160,
-      "name": "Eres Pasado",
-      "url": "https://open.spotify.com/track/7Hz6BDxLKCxmwJfTkGEpKf"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1007,22 +1007,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "\u00bfY Qu\u00e9 Creen?",
-        "url": "https://open.spotify.com/album/77EGKu0NGf5aZOeWZoNLou"
-      },
-      "artists": [
-        {
-          "name": "El Bebeto",
-          "url": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W"
-        }
-      ],
-      "duration_ms": 179705,
-      "name": "\u00bfY Qu\u00e9 Creen?",
-      "url": "https://open.spotify.com/track/4Rh03mcGdtsRZxizPAYUGE"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "Del Cielo Nada Cae",
         "url": "https://open.spotify.com/album/5Anng3X7vWCQ98sY8aMQvf"
       },
@@ -1039,18 +1023,18 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Me Voy",
-        "url": "https://open.spotify.com/album/6xeDrNGwSZzs0A2b6phaDf"
+        "name": "\u00bfY Qu\u00e9 Creen?",
+        "url": "https://open.spotify.com/album/77EGKu0NGf5aZOeWZoNLou"
       },
       "artists": [
         {
-          "name": "Max Peraza",
-          "url": "https://open.spotify.com/artist/40XLXsvXDPJuQ6adeK9zh7"
+          "name": "El Bebeto",
+          "url": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W"
         }
       ],
-      "duration_ms": 215714,
-      "name": "Me Voy",
-      "url": "https://open.spotify.com/track/0BEuxUQzzgusv2G7R9PCfG"
+      "duration_ms": 179705,
+      "name": "\u00bfY Qu\u00e9 Creen?",
+      "url": "https://open.spotify.com/track/4Rh03mcGdtsRZxizPAYUGE"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1067,6 +1051,22 @@
       "duration_ms": 154411,
       "name": "Besame",
       "url": "https://open.spotify.com/track/3VlRPRxPMJTL7wCHYB3j0X"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "Me Voy",
+        "url": "https://open.spotify.com/album/6xeDrNGwSZzs0A2b6phaDf"
+      },
+      "artists": [
+        {
+          "name": "Max Peraza",
+          "url": "https://open.spotify.com/artist/40XLXsvXDPJuQ6adeK9zh7"
+        }
+      ],
+      "duration_ms": 215714,
+      "name": "Me Voy",
+      "url": "https://open.spotify.com/track/0BEuxUQzzgusv2G7R9PCfG"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1135,22 +1135,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Al Diablo Mi Orgullo",
-        "url": "https://open.spotify.com/album/4aIB5TQdP45dtNFjhw1leO"
-      },
-      "artists": [
-        {
-          "name": "Banda Machos",
-          "url": "https://open.spotify.com/artist/7MyUjj79oHy7I8RocrtzZ2"
-        }
-      ],
-      "duration_ms": 176604,
-      "name": "Al Diablo Mi Orgullo",
-      "url": "https://open.spotify.com/track/7o5HPiI0uUeEoKBbqZAyn9"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "Interesante",
         "url": "https://open.spotify.com/album/5kpg5t6aUyT5DrT4oqTI7O"
       },
@@ -1163,6 +1147,22 @@
       "duration_ms": 172105,
       "name": "Interesante",
       "url": "https://open.spotify.com/track/4Fzdlc2IlggfWae2ghJkqi"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "Al Diablo Mi Orgullo",
+        "url": "https://open.spotify.com/album/4aIB5TQdP45dtNFjhw1leO"
+      },
+      "artists": [
+        {
+          "name": "Banda Machos",
+          "url": "https://open.spotify.com/artist/7MyUjj79oHy7I8RocrtzZ2"
+        }
+      ],
+      "duration_ms": 176604,
+      "name": "Al Diablo Mi Orgullo",
+      "url": "https://open.spotify.com/track/7o5HPiI0uUeEoKBbqZAyn9"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1187,18 +1187,22 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Coraz\u00f3n De Piedra",
-        "url": "https://open.spotify.com/album/5ZjZuZ3vysQ0Poax9NZzeC"
+        "name": "\u00a1Que Viva Antonio Aguilar!",
+        "url": "https://open.spotify.com/album/7e7KjU1w5VaKKnRoiNUYlV"
       },
       "artists": [
         {
-          "name": "Banda Tierra Sagrada",
-          "url": "https://open.spotify.com/artist/0v7JYEoQOQbzNNESKwxmzT"
+          "name": "Antonio Aguilar",
+          "url": "https://open.spotify.com/artist/0PN0fbe41KbuzlRYnoajNm"
+        },
+        {
+          "name": "Luis R Conriquez",
+          "url": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8"
         }
       ],
-      "duration_ms": 222910,
-      "name": "Coraz\u00f3n De Piedra",
-      "url": "https://open.spotify.com/track/1LQvFiQcst4HSUeeaqgVxW"
+      "duration_ms": 176481,
+      "name": "Que Se Te Quite Ese Orgullo (4 Meses)",
+      "url": "https://open.spotify.com/track/5kpSQO55qQkAcq244ciORm"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1219,22 +1223,18 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "\u00a1Que Viva Antonio Aguilar!",
-        "url": "https://open.spotify.com/album/7e7KjU1w5VaKKnRoiNUYlV"
+        "name": "Coraz\u00f3n De Piedra",
+        "url": "https://open.spotify.com/album/5ZjZuZ3vysQ0Poax9NZzeC"
       },
       "artists": [
         {
-          "name": "Antonio Aguilar",
-          "url": "https://open.spotify.com/artist/0PN0fbe41KbuzlRYnoajNm"
-        },
-        {
-          "name": "Luis R Conriquez",
-          "url": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8"
+          "name": "Banda Tierra Sagrada",
+          "url": "https://open.spotify.com/artist/0v7JYEoQOQbzNNESKwxmzT"
         }
       ],
-      "duration_ms": 176481,
-      "name": "Que Se Te Quite Ese Orgullo (4 Meses)",
-      "url": "https://open.spotify.com/track/5kpSQO55qQkAcq244ciORm"
+      "duration_ms": 222910,
+      "name": "Coraz\u00f3n De Piedra",
+      "url": "https://open.spotify.com/track/1LQvFiQcst4HSUeeaqgVxW"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1523,6 +1523,22 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
+        "name": "Cari\u00f1ito (Live)",
+        "url": "https://open.spotify.com/album/46b7zuMfKU4LyLxfGK7pxw"
+      },
+      "artists": [
+        {
+          "name": "Banda Tierra Mojada",
+          "url": "https://open.spotify.com/artist/7qiTcZri2NHe9Et3zAPAci"
+        }
+      ],
+      "duration_ms": 230933,
+      "name": "Cari\u00f1ito - Live",
+      "url": "https://open.spotify.com/track/0zKCcroG4DN8Qq1R082En7"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
         "name": "\u00bfC\u00f3mo Se Te Ocurre?",
         "url": "https://open.spotify.com/album/2DesGVtJPsyBhk2fhk8Ich"
       },
@@ -1539,22 +1555,6 @@
       "duration_ms": 219922,
       "name": "\u00bfC\u00f3mo Se Te Ocurre?",
       "url": "https://open.spotify.com/track/0DFEiu7V6q0Z4mYAOtkN8v"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
-        "name": "Cari\u00f1ito (Live)",
-        "url": "https://open.spotify.com/album/46b7zuMfKU4LyLxfGK7pxw"
-      },
-      "artists": [
-        {
-          "name": "Banda Tierra Mojada",
-          "url": "https://open.spotify.com/artist/7qiTcZri2NHe9Et3zAPAci"
-        }
-      ],
-      "duration_ms": 230933,
-      "name": "Cari\u00f1ito - Live",
-      "url": "https://open.spotify.com/track/0zKCcroG4DN8Qq1R082En7"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1611,22 +1611,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "ME DERRITO (Banda)",
-        "url": "https://open.spotify.com/album/7AEiXR1mHD5u2NPXlYeG2w"
-      },
-      "artists": [
-        {
-          "name": "El Chapo De Sinaloa",
-          "url": "https://open.spotify.com/artist/59Ih0XIAzMXq7Yf9ny3u5t"
-        }
-      ],
-      "duration_ms": 179000,
-      "name": "ME DERRITO - Banda",
-      "url": "https://open.spotify.com/track/2F5gUfjibEnuztDSFoRYgR"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "Contigo Aprend\u00ed a Amar",
         "url": "https://open.spotify.com/album/1JIZYSrr38pQrEDKmpoBkX"
       },
@@ -1639,6 +1623,22 @@
       "duration_ms": 267401,
       "name": "Contigo Aprend\u00ed a Amar",
       "url": "https://open.spotify.com/track/3tfbkz9kRr6rAeRPcNMniB"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "ME DERRITO (Banda)",
+        "url": "https://open.spotify.com/album/7AEiXR1mHD5u2NPXlYeG2w"
+      },
+      "artists": [
+        {
+          "name": "El Chapo De Sinaloa",
+          "url": "https://open.spotify.com/artist/59Ih0XIAzMXq7Yf9ny3u5t"
+        }
+      ],
+      "duration_ms": 179000,
+      "name": "ME DERRITO - Banda",
+      "url": "https://open.spotify.com/track/2F5gUfjibEnuztDSFoRYgR"
     },
     {
       "added_at": "2026-11-27 14:18:30",

@@ -1,12 +1,12 @@
 {
-  "description": "This is A Boogie Wit da Hoodie. The essential tracks, all in one playlist.",
-  "num_followers": 204974,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 205001,
   "original_name": "This Is A Boogie Wit da Hoodie",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAACwqiIJrQkUPH/RHGkwlqaZ",
+  "snapshot_id": "awtrAAAAAADu0PeomepZL6eH3MSLCaDk",
   "tracks": [
     {
       "added_at": null,
@@ -759,26 +759,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "24 Hours (feat. Lil Durk)",
-        "url": "https://open.spotify.com/album/3nyQMczxyW20jgN3f8Qe9N"
-      },
-      "artists": [
-        {
-          "name": "A Boogie Wit da Hoodie",
-          "url": "https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I"
-        },
-        {
-          "name": "Lil Durk",
-          "url": "https://open.spotify.com/artist/3hcs9uc56yIGFCSy9leWe7"
-        }
-      ],
-      "duration_ms": 205702,
-      "name": "24 Hours (feat. Lil Durk)",
-      "url": "https://open.spotify.com/track/0YH1xT3Z7wR6dZyaCwSziK"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Over It",
         "url": "https://open.spotify.com/album/1qgJNWnPIeK9rx7hF8JCPK"
       },
@@ -795,6 +775,26 @@
       "duration_ms": 143493,
       "name": "Stretch You Out (feat. A Boogie wit da Hoodie)",
       "url": "https://open.spotify.com/track/4Qxn47gWPSucovKrMyRf1z"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "24 Hours (feat. Lil Durk)",
+        "url": "https://open.spotify.com/album/3nyQMczxyW20jgN3f8Qe9N"
+      },
+      "artists": [
+        {
+          "name": "A Boogie Wit da Hoodie",
+          "url": "https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I"
+        },
+        {
+          "name": "Lil Durk",
+          "url": "https://open.spotify.com/artist/3hcs9uc56yIGFCSy9leWe7"
+        }
+      ],
+      "duration_ms": 205702,
+      "name": "24 Hours (feat. Lil Durk)",
+      "url": "https://open.spotify.com/track/0YH1xT3Z7wR6dZyaCwSziK"
     },
     {
       "added_at": null,

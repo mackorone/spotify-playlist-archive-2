@@ -4,7 +4,7 @@
 
 > Temukan talenta baru musik Indonesia pilihan editor yang patut kamu simak\. Cover: Nicole Rossi
 
-5,621 songs - 14 day 7 hr 59 min
+5,621 songs - 14 day 7 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1870,7 +1870,7 @@
 | [Haunting Dreams](https://open.spotify.com/track/7DvKxy1fpz5d8riF1o6F5d) | [Fleeting Echo](https://open.spotify.com/artist/7bVJizir9RN4yN2pTmEasC) | [Haunting Dreams](https://open.spotify.com/album/0bSDwZtxhoyXCDCEu9sxAM) | 3:15 | 2024-08-01 | 2024-09-07 |
 | [Have Fun](https://open.spotify.com/track/4XvdxmUySf6dRrFiIfojoi) | [Steady Beat](https://open.spotify.com/artist/6KXI6iyIP9NQj1GDL5tU1d), [The Talking](https://open.spotify.com/artist/5qgU0ShizbWqZJaei0vPCf), [Jabar Lenon](https://open.spotify.com/artist/2aYtAcSKJXFNxKypuLGc0R) | [Have Fun](https://open.spotify.com/album/4RN2j4866CxDjvHawOgpCx) | 5:39 | 2024-04-18 | 2024-06-01 |
 | [Have I Ever Told You? \(Remember to Love\)](https://open.spotify.com/track/33deVQUImxcAnCRpkD2236) | [Kakek & Nenek](https://open.spotify.com/artist/4qEdTwWrqVn6JlblqJInZs) | [Have I Ever Told You? \(Remember to Love\)](https://open.spotify.com/album/0726srcQGdk491jTssy4bO) | 5:49 | 2022-01-13 | 2022-01-28 |
-| [Hawa](https://open.spotify.com/track/0Q7p2SEgilFWbZvqbQf9ra) | [Havva](https://open.spotify.com/artist/7eawPAKLgohJE8qtLGP014) | [Hawa](https://open.spotify.com/album/3SLWNWor3ibLWQHy5BkRiE) | 3:41 | 2026-09-11 |  |
+| [Hawa](https://open.spotify.com/track/0Q7p2SEgilFWbZvqbQf9ra) | [Havva](https://open.spotify.com/artist/7eawPAKLgohJE8qtLGP014) | [Hawa](https://open.spotify.com/album/3SLWNWor3ibLWQHy5BkRiE) | 3:38 | 2026-09-11 |  |
 | [Hayalan dan Luka](https://open.spotify.com/track/7qRow3J9NYkRtVUFWQkc18) | [Pemuda Sinarmas](https://open.spotify.com/artist/3d3Wi3q4wpoIZdGDsjIlaQ), [Toxic Motel](https://open.spotify.com/artist/6KuPsxep7LgSjzjtAmuDcv) | [Hayalan dan Luka](https://open.spotify.com/album/5GcO1Dd0RcQPTTMrK7HzDn) | 5:23 | 2023-06-08 | 2023-06-23 |
 | [Haze in the Moonlight Dale](https://open.spotify.com/track/2h9GKfLAMPW7mlvGhPoEFm) | [Talking All Night](https://open.spotify.com/artist/3U9855KmF63ko5WPEr7ZYx) | [Haze in the Moonlight Dale](https://open.spotify.com/album/5C8FXFRmGzHNRpkR0r6Ntz) | 4:01 | 2023-01-12 | 2023-01-27 |
 | [Head's Tale](https://open.spotify.com/track/5FExmy6qtl1prWWAzi1rOY) | [Jay Vicols](https://open.spotify.com/artist/6wh1TVGsP4NH4K6RPfksuf) | [Head's Tale](https://open.spotify.com/album/3Eu0969yYBzp4CuHgP0paF) | 3:08 | 2024-11-07 | 2024-12-06 |

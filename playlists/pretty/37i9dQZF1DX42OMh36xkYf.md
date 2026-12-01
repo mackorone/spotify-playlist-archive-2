@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX42OMh36xkYf.md) - [plain]
 
 > Resonancias extraordinarias de luminiscencia inclasificable\. Con Lady Arias en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 171,597 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 171,579 likes - 50 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX42OMh36xkYf.md) - [plain]
 | 18 | [DUMBAI](https://open.spotify.com/track/2Fi6RtngvStwsjskvwabVT) | [CA7RIEL & Paco Amoroso](https://open.spotify.com/artist/6I8TDGeUmmLom8auKPzMdX) | [BAÑO MARÍA](https://open.spotify.com/album/1XX2taUAddEZQX4QinYxX2) | 2:28 |
 | 19 | [Antes De Ti](https://open.spotify.com/track/6zpMOUVDo9fpT37BLywSPl) | [Silvana Estrada](https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7), [pablopablo](https://open.spotify.com/artist/4jbtfb5mOGveUu9bTYIvEZ) | [Antes De Ti](https://open.spotify.com/album/4oenvaL2jFacESPIFH4rBF) | 2:56 |
 | 20 | [Lienzo](https://open.spotify.com/track/4cpIWTI6SRW6Cr4iNuBEXp) | [Nezzah](https://open.spotify.com/artist/0i0nfbZjEBMFdTyzV4gZz6), [Sr Pablo](https://open.spotify.com/artist/1xS8E28QGLkEoXlJdY94hq) | [Lienzo](https://open.spotify.com/album/6RBOr1XQnOEc2iC8zRVXoM) | 3:22 |
-| 21 | [tripiKo](https://open.spotify.com/track/1WXHOxhg5HDWOD0oRevFIX) | [Piel Camaleón](https://open.spotify.com/artist/1cfJThcgMhg9IU5kYVhUbq), [Catalina](https://open.spotify.com/artist/5e89WNYIDZlwyI4opb2kCK) | [tripiKo](https://open.spotify.com/album/5xXLTgk6rH9gP6Z5lR7rv4) | 2:50 |
+| 21 | [tripiKo](https://open.spotify.com/track/1WXHOxhg5HDWOD0oRevFIX) | [Piel Camaleón](https://open.spotify.com/artist/1cfJThcgMhg9IU5kYVhUbq), [CATALINA](https://open.spotify.com/artist/5e89WNYIDZlwyI4opb2kCK) | [tripiKo](https://open.spotify.com/album/5xXLTgk6rH9gP6Z5lR7rv4) | 2:50 |
 | 22 | [Desconectado](https://open.spotify.com/track/42WCujGerdQ4TuVfFjZFou) | [Jaze](https://open.spotify.com/artist/5HUVDs80ZZCRRB9grwWzZc) | [Desconectado](https://open.spotify.com/album/4rDEoVpf2mTtkPOwbmAATn) | 3:27 |
 | 23 | [Me Va Bien](https://open.spotify.com/track/5vJQKfcrpXKAguhchrajhs) | [Junior Zamora](https://open.spotify.com/artist/1xbYDYZZRWQ0mG218SGVDQ) | [Me Va Bien](https://open.spotify.com/album/2Hcb9q30O3Kaj7uTvyWg85) | 2:17 |
 | 24 | [Llama Si Me Necesitas](https://open.spotify.com/track/4K9JvQPd9PV2fpXan3BmeY) | [BROKIX](https://open.spotify.com/artist/5yo2KNGw3Z6a9n0Xiswb50), [Blnko](https://open.spotify.com/artist/1nHfLPLJrZ7mF3vyerDg4d) | [Llama Si Me Necesitas](https://open.spotify.com/album/1ASzJvDBPK2j6b9AAJHsMI) | 2:39 |
@@ -52,7 +52,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX42OMh36xkYf.md) - [plain]
 | 42 | [yourmovie](https://open.spotify.com/track/58i2W3ysfBLyeBqOWdlqI1) | [Piel Camaleón](https://open.spotify.com/artist/1cfJThcgMhg9IU5kYVhUbq), [Lunalé](https://open.spotify.com/artist/19JUD3vdAL8B0G7hpxQHuu) | [audio cámara flash](https://open.spotify.com/album/4aCgaAk5Etw04smccyarhM) | 2:25 |
 | 43 | [Flores](https://open.spotify.com/track/5GkmV40Jtjqp6osV1fhTG6) | [CERO39](https://open.spotify.com/artist/1B6UFfDLZPbLl1rpOmHmi0), [Pahua](https://open.spotify.com/artist/4sZh7ibWAOiuDkEStJxHch) | [Espejos](https://open.spotify.com/album/3jJTV6AZxXMmoiH4VcVYmy) | 2:09 |
 | 44 | [Mil Noches](https://open.spotify.com/track/5uVq7FwYvcXrE0nWfRYqxn) | [Los Aptos](https://open.spotify.com/artist/4tenlYn9MG8Fda3OyDtPRO) | [Mil Noches](https://open.spotify.com/album/1UAZW8Tx2rBGn5AZwl0pjF) | 2:44 |
-| 45 | [Te extraño](https://open.spotify.com/track/5CeaWEKhYh4V6fOsi13X6d) | [Catalina](https://open.spotify.com/artist/5e89WNYIDZlwyI4opb2kCK) | [mala marea](https://open.spotify.com/album/6322XHElbmPhXRCtTJvFof) | 2:54 |
+| 45 | [Te extraño](https://open.spotify.com/track/5CeaWEKhYh4V6fOsi13X6d) | [CATALINA](https://open.spotify.com/artist/5e89WNYIDZlwyI4opb2kCK) | [mala marea](https://open.spotify.com/album/6322XHElbmPhXRCtTJvFof) | 2:54 |
 | 46 | [Casi un Hechizo](https://open.spotify.com/track/3dS9O9MJZHLtErp33ZvuOg) | [Diamante Eléctrico](https://open.spotify.com/artist/4VAZ6unMJx5upeWn0aFYuo) | [Casi un Hechizo](https://open.spotify.com/album/3gYes9MKUzeGQ72KtgHPwj) | 4:34 |
 | 47 | [Al Verte](https://open.spotify.com/track/0dQev8dfqNpLsxmoNTLaB0) | [Vera Delacruz](https://open.spotify.com/artist/1A8TnoKY8MmXA4pKYNm4Bt) | [Al Verte](https://open.spotify.com/album/12A3IQb8NDENJHxP1i1qSJ) | 2:33 |
 | 48 | [In\-N\-Out \(Downtown\)](https://open.spotify.com/track/2NpkgzXemh3JXfH8bswgT8) | [BALTHVS](https://open.spotify.com/artist/2CtiNJi0zB35RHYXViVjKG) | [Manifest](https://open.spotify.com/album/5MOTbRL1bEJWdBJQOpEiTl) | 5:34 |

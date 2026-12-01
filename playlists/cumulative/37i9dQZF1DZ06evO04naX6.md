@@ -2,7 +2,7 @@
 
 ### [This Is Yandel](https://open.spotify.com/playlist/37i9dQZF1DZ06evO04naX6)
 
-> This is Yandel\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 158 songs - 8 hr 56 min
 

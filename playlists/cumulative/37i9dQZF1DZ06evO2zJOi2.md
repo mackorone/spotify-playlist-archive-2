@@ -2,7 +2,7 @@
 
 ### [This Is Morgan Wallen](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2zJOi2)
 
-> This is Morgan Wallen\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 125 songs - 6 hr 53 min
 

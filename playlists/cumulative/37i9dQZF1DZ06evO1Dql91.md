@@ -2,7 +2,7 @@
 
 ### [This Is Infinity Song](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Dql91)
 
-> This is Infinity Song\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 65 songs - 3 hr 55 min
 

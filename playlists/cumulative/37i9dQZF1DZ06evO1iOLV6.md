@@ -2,7 +2,7 @@
 
 ### [This Is Patoranking](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1iOLV6)
 
-> This is Patoranking\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 153 songs - 8 hr 52 min
 

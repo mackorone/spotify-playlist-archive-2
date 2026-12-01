@@ -196,7 +196,7 @@
       ],
       "date_added": "2026-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 170506,
       "name": "7ebra",
       "url": "https://open.spotify.com/track/1k9f1Pe3ZLI0Y0NSnOZkZU"
@@ -3546,7 +3546,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 178708,
       "name": "Cowboy Sinatra_",
       "url": "https://open.spotify.com/track/7vDhn70WbYtahStdOAyGAJ"
@@ -4120,7 +4120,7 @@
       ],
       "date_added": "2026-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 217206,
       "name": "Devout",
       "url": "https://open.spotify.com/track/1sTAj78W8yYgeklQ1HdyYs"
@@ -4380,6 +4380,24 @@
       "duration_ms": 217400,
       "name": "Don't Forget You Love Me",
       "url": "https://open.spotify.com/track/3PCpcXOeOFSkJORnFuBF4B"
+    },
+    {
+      "album": {
+        "name": "Don't Talk to Me Until I've Had My Abortion",
+        "url": "https://open.spotify.com/album/2BmM2GY6hJvuwiccD83vGz"
+      },
+      "artists": [
+        {
+          "name": "Lambrini Girls",
+          "url": "https://open.spotify.com/artist/6VR4TJ20WGiho2xZWMuuWb"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210493,
+      "name": "Don't Talk to Me Until I've Had My Abortion",
+      "url": "https://open.spotify.com/track/3f1wjvvxHs7tlbyKZsz8De"
     },
     {
       "album": {
@@ -4999,6 +5017,24 @@
     },
     {
       "album": {
+        "name": "Every Little Star",
+        "url": "https://open.spotify.com/album/60jfnpNJFrHhU4vQAy7wiX"
+      },
+      "artists": [
+        {
+          "name": "Tusky",
+          "url": "https://open.spotify.com/artist/6XbZ8G0cFqSgUL4FmtiSPr"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215672,
+      "name": "Every Little Star",
+      "url": "https://open.spotify.com/track/79hOJtGl5hvMUmYaijkcgX"
+    },
+    {
+      "album": {
         "name": "Peeling an Orange in Just One Go",
         "url": "https://open.spotify.com/album/43S9dWjXEMKqyFbKu7Khyu"
       },
@@ -5212,6 +5248,24 @@
       "duration_ms": 203574,
       "name": "Falling Star",
       "url": "https://open.spotify.com/track/3zmsrZsBKhQsCLEHcuiMWc"
+    },
+    {
+      "album": {
+        "name": "FANGIRL",
+        "url": "https://open.spotify.com/album/5ELiPf4pOYHcfHMVIUYziL"
+      },
+      "artists": [
+        {
+          "name": "PUNCHBAG",
+          "url": "https://open.spotify.com/artist/4cIkY1R6unpsnIdkLfOTFf"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205365,
+      "name": "FANGIRL",
+      "url": "https://open.spotify.com/track/62qaIXXQpfWwFmWPgxucEU"
     },
     {
       "album": {
@@ -6280,6 +6334,24 @@
       "duration_ms": 168064,
       "name": "GLORY",
       "url": "https://open.spotify.com/track/6DXC39Ake4iWZoLaUFYeCq"
+    },
+    {
+      "album": {
+        "name": "THE FADING",
+        "url": "https://open.spotify.com/album/7zV7b8U1vBzJuVw6J69w4Q"
+      },
+      "artists": [
+        {
+          "name": "Wendy Moore",
+          "url": "https://open.spotify.com/artist/3hVaUYcJaBFuGQim6qmC6l"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182166,
+      "name": "GLUE",
+      "url": "https://open.spotify.com/track/2pYoL3Tl9kiehRCbCul7bA"
     },
     {
       "album": {
@@ -8444,7 +8516,7 @@
       ],
       "date_added": "2026-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 150213,
       "name": "Indoctrinate Me",
       "url": "https://open.spotify.com/track/12HecHt9HGPDhfy0KUaKfu"
@@ -8794,6 +8866,24 @@
       "duration_ms": 225017,
       "name": "Javelin",
       "url": "https://open.spotify.com/track/0CyWgKe5ZQ1BVN5Lyp2Z3C"
+    },
+    {
+      "album": {
+        "name": "Jeffrey's Son",
+        "url": "https://open.spotify.com/album/7mrAbnESZTPGefHcHbLETf"
+      },
+      "artists": [
+        {
+          "name": "Louis Ottley",
+          "url": "https://open.spotify.com/artist/6lq9zv8FElQShSuFYolkp5"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197375,
+      "name": "Jeffrey's Son",
+      "url": "https://open.spotify.com/track/0uWDR6hzMrPWhgBiT6J9Zs"
     },
     {
       "album": {
@@ -9216,7 +9306,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 273033,
       "name": "Kolder!",
       "url": "https://open.spotify.com/track/0jDP72r6dAlfIyzj30yXFP"
@@ -11148,7 +11238,7 @@
       ],
       "date_added": "2026-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 247694,
       "name": "My Whole World",
       "url": "https://open.spotify.com/track/2tfc81XZfVReM0kYQqv7o3"
@@ -12351,6 +12441,24 @@
     },
     {
       "album": {
+        "name": "Open Eyes",
+        "url": "https://open.spotify.com/album/6UihWkeI8fCewIRI4mYNrr"
+      },
+      "artists": [
+        {
+          "name": "BARTEK",
+          "url": "https://open.spotify.com/artist/5S9u01JZUSkc6uB8EpUbMf"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 269399,
+      "name": "Open Eyes",
+      "url": "https://open.spotify.com/track/0xcOYuGfdY5bzCloCin1VW"
+    },
+    {
+      "album": {
         "name": "Open Wide",
         "url": "https://open.spotify.com/album/54oOwVLYNFlG1glBKiSrMk"
       },
@@ -12802,7 +12910,7 @@
       ],
       "date_added": "2026-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 241254,
       "name": "Pins",
       "url": "https://open.spotify.com/track/5NAA0Wl9d91UtSSuhdF6dK"
@@ -15119,6 +15227,24 @@
     },
     {
       "album": {
+        "name": "Speed",
+        "url": "https://open.spotify.com/album/0FG4UrtoC3t6B65U4cKPCw"
+      },
+      "artists": [
+        {
+          "name": "Badminton",
+          "url": "https://open.spotify.com/artist/3dGxfZgbXwg8qIRYs1IuNO"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235051,
+      "name": "Speed",
+      "url": "https://open.spotify.com/track/5ug2YK6pNHbl0Kavi3RDfN"
+    },
+    {
+      "album": {
         "name": "SPIDER",
         "url": "https://open.spotify.com/album/5hltpFfRqXB2KML5a3adGh"
       },
@@ -15850,7 +15976,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 199479,
       "name": "Swallow The Bomb",
       "url": "https://open.spotify.com/track/6fi18o5Jp6dAIcXPlgzhWF"
@@ -16070,6 +16196,24 @@
       "duration_ms": 212105,
       "name": "Take It As A Man",
       "url": "https://open.spotify.com/track/67lPtQBeAN3kVFnZLGByXQ"
+    },
+    {
+      "album": {
+        "name": "Take Me As I Am",
+        "url": "https://open.spotify.com/album/52tQxXTKV0TDNHlhZJAJk4"
+      },
+      "artists": [
+        {
+          "name": "Tooth",
+          "url": "https://open.spotify.com/artist/7ALR0GlSnIni4l9iZwJW7s"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214084,
+      "name": "Take Me As I Am",
+      "url": "https://open.spotify.com/track/5HSsSijaPBz6TlElQeZGF1"
     },
     {
       "album": {

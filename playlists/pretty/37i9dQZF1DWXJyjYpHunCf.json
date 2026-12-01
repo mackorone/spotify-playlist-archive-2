@@ -1,12 +1,12 @@
 {
   "description": "The best of folk-infused pop and singer-songwriter. Cover: Buffalo Traffic Jam",
-  "num_followers": 954503,
+  "num_followers": 954487,
   "original_name": "Folk Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFR1dAiXhNhqYFC8eLNZitszjJvb",
+  "snapshot_id": "AAAAAMUNB65ids0tFif5/MuulgkYI5XB",
   "tracks": [
     {
       "added_at": "2026-11-20 16:57:16",
@@ -43,6 +43,26 @@
     {
       "added_at": "2026-10-09 04:02:34",
       "album": {
+        "name": "Draw You Out",
+        "url": "https://open.spotify.com/album/6AAZV1VyL6Y6HC4hbPg3Cr"
+      },
+      "artists": [
+        {
+          "name": "Noah Kahan",
+          "url": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
+        },
+        {
+          "name": "The Hunger Games",
+          "url": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
+        }
+      ],
+      "duration_ms": 255984,
+      "name": "Draw You Out - From The Hunger Games: Sunrise on the Reaping - The Album",
+      "url": "https://open.spotify.com/track/5KTcGJKm4HgLhLt8Tc7EQ5"
+    },
+    {
+      "added_at": "2026-10-09 04:02:34",
+      "album": {
         "name": "Do Better",
         "url": "https://open.spotify.com/album/4BZGQnej0aqk97EEIwW7dM"
       },
@@ -71,6 +91,22 @@
       "duration_ms": 196321,
       "name": "Goth Rave",
       "url": "https://open.spotify.com/track/42NrToIoZCMQ7GjSsx3cKD"
+    },
+    {
+      "added_at": "2026-11-30 15:05:17",
+      "album": {
+        "name": "The Neighborhood",
+        "url": "https://open.spotify.com/album/2czw39c3tnWgHqTh5IXRiA"
+      },
+      "artists": [
+        {
+          "name": "Scott Helman",
+          "url": "https://open.spotify.com/artist/2LgklPXmvWVOQfzPVkuChg"
+        }
+      ],
+      "duration_ms": 235784,
+      "name": "The Neighborhood",
+      "url": "https://open.spotify.com/track/6Qp9lGCDdiASYObxtvyhC6"
     },
     {
       "added_at": "2026-11-20 16:57:16",
@@ -103,26 +139,6 @@
       "duration_ms": 204257,
       "name": "Rockstar",
       "url": "https://open.spotify.com/track/3KAupxPNje3nKAA5kSvovD"
-    },
-    {
-      "added_at": "2026-10-09 04:02:34",
-      "album": {
-        "name": "Draw You Out",
-        "url": "https://open.spotify.com/album/6AAZV1VyL6Y6HC4hbPg3Cr"
-      },
-      "artists": [
-        {
-          "name": "Noah Kahan",
-          "url": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
-        },
-        {
-          "name": "The Hunger Games",
-          "url": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
-        }
-      ],
-      "duration_ms": 255984,
-      "name": "Draw You Out - From The Hunger Games: Sunrise on the Reaping - The Album",
-      "url": "https://open.spotify.com/track/5KTcGJKm4HgLhLt8Tc7EQ5"
     },
     {
       "added_at": "2026-10-09 04:02:34",
@@ -1611,22 +1627,6 @@
       "duration_ms": 158802,
       "name": "Skeleton",
       "url": "https://open.spotify.com/track/2Yn9puKCi8DRD1oYi4kNn8"
-    },
-    {
-      "added_at": "2026-10-09 04:02:34",
-      "album": {
-        "name": "To Love A Thing That Fades",
-        "url": "https://open.spotify.com/album/1mBprt4SXV2ih1O6HVRbUK"
-      },
-      "artists": [
-        {
-          "name": "Vincent Lima",
-          "url": "https://open.spotify.com/artist/7AB7bdCR5saJ0b9C4RuceX"
-        }
-      ],
-      "duration_ms": 200708,
-      "name": "Worth the Walk",
-      "url": "https://open.spotify.com/track/0b6sdOUZ6DMiE8rhTpGuzK"
     },
     {
       "added_at": "2026-10-09 04:02:34",

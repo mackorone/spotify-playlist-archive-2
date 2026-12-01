@@ -2,7 +2,7 @@
 
 ### [This Is Black Coffee](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3R5f8c)
 
-> This is Black Coffee\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 110 songs - 13 hr 16 min
 

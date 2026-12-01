@@ -2,7 +2,7 @@
 
 ### [This Is The Cranberries](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4q7ks0)
 
-> This is The Cranberries\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 107 songs - 6 hr 38 min
 

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9cp1suxagma.md) - [plain]
 
 > Pop de los mejores artistas colombianos\. ¡Dale play! Foto: Shonny
 
-[Spotify](https://open.spotify.com/user/spotify) - 753,813 likes - 100 songs - 5 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 753,773 likes - 100 songs - 5 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9cp1suxagma.md) - [plain]
 | 6 | [No Veo la Hora](https://open.spotify.com/track/36Y7IuGJS6AKCYSKTornq4) | [Valentina Rico](https://open.spotify.com/artist/1VqjlTkCPuK6amNOlkM18d) | [No Veo la Hora](https://open.spotify.com/album/60WjhSulSkPsI9FmI7iMWK) | 3:23 |
 | 7 | [Una vida juntos](https://open.spotify.com/track/5t4jQPNGUqciQDDxXEnQKr) | [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau), [Grupo Frontera](https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW), [El Bogueto](https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP) | [Loco X Volver](https://open.spotify.com/album/2EInRP6cUHucyNktL1UPUy) | 3:14 |
 | 8 | [Tuyo y Nada Más](https://open.spotify.com/track/1sNQKWNNmxY0gaAuKK8RlM) | [Carlos Vives](https://open.spotify.com/artist/4vhNDa5ycK0ST968ek7kRr) | [Tuyo y Nada Más](https://open.spotify.com/album/6BFSBJifn0sDMyzHhSvaBV) | 2:32 |
-| 9 | [Bajo El Sol](https://open.spotify.com/track/2TxHbvo8mV7G1oT89myCck) | [Duina Del Mar](https://open.spotify.com/artist/3NLiMFbrwqCHXPz17pOBTU), [Bull Nene](https://open.spotify.com/artist/2J4DnMLXFJxxS7fjCxEApa) | [Trópico Exótico](https://open.spotify.com/album/6sQswNatGgSykoBUeUV1Nv) | 3:12 |
+| 9 | [Bajo El Sol](https://open.spotify.com/track/2TxHbvo8mV7G1oT89myCck) | [Duina Del Mar](https://open.spotify.com/artist/3NLiMFbrwqCHXPz17pOBTU), [Bullnene](https://open.spotify.com/artist/2J4DnMLXFJxxS7fjCxEApa) | [Trópico Exótico](https://open.spotify.com/album/6sQswNatGgSykoBUeUV1Nv) | 3:12 |
 | 10 | [Tengo Ganas 2.0](https://open.spotify.com/track/1M3VD516JAllFu09LLrbEn) | [Andrés Cepeda](https://open.spotify.com/artist/49Z1AvGeUaBSanPaOmplK6), [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau) | [Tengo Ganas 2.0](https://open.spotify.com/album/68Eo39p4QARbUXE7P7SYhk) | 2:39 |
 | 11 | [Celebrar](https://open.spotify.com/track/0L9wmmuP6536NqFqWyMKGu) | [Fonseca](https://open.spotify.com/artist/53KTldaJ8tHSkYU3nigfwP) | [Celebrar](https://open.spotify.com/album/6UqLI0gR4fjhHhvHrBYk2l) | 3:15 |
 | 12 | [Te Creí](https://open.spotify.com/track/1G2ZDpnDiNoS2hLunRxsvL) | [Greeicy](https://open.spotify.com/artist/5dbaLmK5SHLLg8Z4CcTJpX), [Cultura Profética](https://open.spotify.com/artist/65HuWBUC1d8ty1q6J42Nfi) | [Te Creí](https://open.spotify.com/album/03IYqrR1pFpSIRi323LrwW) | 4:02 |
@@ -88,7 +88,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9cp1suxagma.md) - [plain]
 | 78 | [CULE POCO \(sirena\_besarico\_costeña\)](https://open.spotify.com/track/3j0avHj4G5EPk6sCCj8NdQ) | [ARIA VEGA](https://open.spotify.com/artist/3e9aKKEgSOjIQS9gv2Nr1X) | [CULE POCO \(sirena\_besarico\_costeña\)](https://open.spotify.com/album/2AjV3IQ9rioKsjNPW2JiPC) | 2:20 |
 | 79 | [No Tengo Remedio](https://open.spotify.com/track/2R6VN8srZYSecU20Un9Nni) | [Ela Taubert](https://open.spotify.com/artist/5xS8cfsAaFyy188dNJGDbM) | [No Tengo Remedio](https://open.spotify.com/album/0DM3TZ2kLXKPCpfAgMk49F) | 3:09 |
 | 80 | [Solecito Vení](https://open.spotify.com/track/6Ue84aBdSKDtyA493wcVfD) | [Greeicy](https://open.spotify.com/artist/5dbaLmK5SHLLg8Z4CcTJpX), [Rawayana](https://open.spotify.com/artist/2AbQwU2cuEGfD465wCXlg2) | [CANDELA](https://open.spotify.com/album/0W4uzJosq3k7sQTilfzo3t) | 2:28 |
-| 81 | [Te extraño](https://open.spotify.com/track/5CeaWEKhYh4V6fOsi13X6d) | [Catalina](https://open.spotify.com/artist/5e89WNYIDZlwyI4opb2kCK) | [mala marea](https://open.spotify.com/album/6322XHElbmPhXRCtTJvFof) | 2:54 |
+| 81 | [Te extraño](https://open.spotify.com/track/5CeaWEKhYh4V6fOsi13X6d) | [CATALINA](https://open.spotify.com/artist/5e89WNYIDZlwyI4opb2kCK) | [mala marea](https://open.spotify.com/album/6322XHElbmPhXRCtTJvFof) | 2:54 |
 | 82 | [Serenata](https://open.spotify.com/track/0Ek2vjTPwy3fXKQnsXy8MH) | [Mike Bahía](https://open.spotify.com/artist/1phfTBIocBW3UwqcYjaEN6) | [Serenata](https://open.spotify.com/album/3DCcGs0cLdjIS43YAIYPix) | 3:26 |
 | 83 | [Pasa](https://open.spotify.com/track/7GiOdC9H2U4jxp4qcNp5nA) | [Fonseca](https://open.spotify.com/artist/53KTldaJ8tHSkYU3nigfwP), [Matisse](https://open.spotify.com/artist/77aLk6J8ofnVxa1eXK9jiU) | [VIAJANTE](https://open.spotify.com/album/0gzWP8t8G8V09DBDzrDL8h) | 3:13 |
 | 84 | [Buscando el Mar](https://open.spotify.com/track/3dPIfDTr5VbhGAJmL8KiJt) | [Carlos Vives](https://open.spotify.com/artist/4vhNDa5ycK0ST968ek7kRr), [Juan Luis Guerra 4.40](https://open.spotify.com/artist/3nlpTZci9O5W8RsNoNH559) | [Buscando el Mar](https://open.spotify.com/album/2cDEEAhmAGyUX4digtBLLE) | 3:53 |

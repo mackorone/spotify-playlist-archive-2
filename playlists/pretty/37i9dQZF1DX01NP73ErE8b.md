@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX01NP73ErE8b.md) - [plain]
 
 > le canzoni di cui siamo ossessionati 💛 Angelica Bove in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 644,768 likes - 85 songs - 4 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 644,769 likes - 85 songs - 4 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX01NP73ErE8b.md) - [plain]
 | 16 | [Cosa mi fai](https://open.spotify.com/track/5KrBQxU4c768qoQp8sUbmp) | [Will](https://open.spotify.com/artist/7qIrqNF6i1kRLkGLgGXuZq) | [Cosa mi fai](https://open.spotify.com/album/6DqSrBR8XZkbKbJVzpTx5W) | 2:45 |
 | 17 | [Ti ricordi \(feat\. Ghali\)](https://open.spotify.com/track/3CK6Hf2IXtwKVbr7ZdnLjF) | [Sfera Ebbasta](https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz), [Ghali](https://open.spotify.com/artist/3egWSWp7Y4FyCKIyvXbw7L) | [PUROSANGUE](https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw) | 2:59 |
 | 18 | [Giornate perse](https://open.spotify.com/track/76qMY6xy2mqMAAk0ycce3N) | [Marco Mengoni](https://open.spotify.com/artist/3xGlLcG9CUrs5MvFkSLOS5) | [Giornate perse](https://open.spotify.com/album/3IwLrqrvy5IB8wDMmcJAqH) | 3:39 |
-| 19 | [Marika ₪ \(con Artie 5ive\)](https://open.spotify.com/track/0ZPxhcWqqH8k9v1QJDoFbM) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [Artie 5ive](https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF) | [SANGHA](https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD) | 3:11 |
+| 19 | [Marika \(con Artie 5ive\)](https://open.spotify.com/track/0ZPxhcWqqH8k9v1QJDoFbM) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [Artie 5ive](https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF) | [SANGHA](https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD) | 3:11 |
 | 20 | [Riguarda noi due](https://open.spotify.com/track/61tVNN5lRIPeG3JHykz11v) | [Elisa](https://open.spotify.com/artist/2ARH58Hit3yC6ziGdhma23) | [Kintsugi](https://open.spotify.com/album/61132QDUeWwZMUFcFqyMqc) | 3:52 |
 | 21 | [Da Dio](https://open.spotify.com/track/7pzx95tPu1njhmM6IoR6Al) | [Bresh](https://open.spotify.com/artist/7FeObngbQ0GY3SojNwKdKn) | [Da Dio](https://open.spotify.com/album/1XjzMjgg0ktZSGrUv3j1bs) | 2:53 |
 | 22 | [BOMBE](https://open.spotify.com/track/6pnVB2KOEjuJi7Umwef0tj) | [Sayf](https://open.spotify.com/artist/3HAwumPgGOSXlZSyGWuLhB) | [BOMBE](https://open.spotify.com/album/2IFxsGqWZlkOY53q11vDpt) | 2:40 |

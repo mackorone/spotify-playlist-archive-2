@@ -1,12 +1,12 @@
 {
-  "description": "This is Cassiane. The essential tracks, all in one playlist.",
-  "num_followers": 38435,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 38438,
   "original_name": "This Is Cassiane",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAACEmw1nub3TcWvPaf6A3QVx",
+  "snapshot_id": "awtrAAAAAACnRQUVT9wPclc8b/7wGzKn",
   "tracks": [
     {
       "added_at": null,
@@ -172,9 +172,9 @@
           "url": "https://open.spotify.com/artist/6MQhMvMTFK4nAQzoOKrwY3"
         }
       ],
-      "duration_ms": 264800,
-      "name": "Com Cristo \u00e9 Vencer",
-      "url": "https://open.spotify.com/track/4gm9T7Qpul7DteuK1sIpVz"
+      "duration_ms": 253794,
+      "name": "Oferta Agrad\u00e1vel a Ti",
+      "url": "https://open.spotify.com/track/1uj6MX46NiNKG9jJeBSpCa"
     },
     {
       "added_at": null,
@@ -240,9 +240,9 @@
           "url": "https://open.spotify.com/artist/6MQhMvMTFK4nAQzoOKrwY3"
         }
       ],
-      "duration_ms": 253794,
-      "name": "Oferta Agrad\u00e1vel a Ti",
-      "url": "https://open.spotify.com/track/1uj6MX46NiNKG9jJeBSpCa"
+      "duration_ms": 264800,
+      "name": "Com Cristo \u00e9 Vencer",
+      "url": "https://open.spotify.com/track/4gm9T7Qpul7DteuK1sIpVz"
     },
     {
       "added_at": null,
@@ -471,22 +471,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Recompensa",
-        "url": "https://open.spotify.com/album/2EgV9J6mwKm2zsSVvimYNP"
-      },
-      "artists": [
-        {
-          "name": "Cassiane",
-          "url": "https://open.spotify.com/artist/6MQhMvMTFK4nAQzoOKrwY3"
-        }
-      ],
-      "duration_ms": 305992,
-      "name": "Muita Un\u00e7\u00e3o",
-      "url": "https://open.spotify.com/track/6ugWrHr1hONNz5NAahRjxk"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Simples Assim (Ao Vivo)",
         "url": "https://open.spotify.com/album/1L7kgbWgsfOvuBLWvN78bW"
       },
@@ -503,6 +487,22 @@
       "duration_ms": 281272,
       "name": "N\u00e3o h\u00e1 Deus maior - Ao Vivo",
       "url": "https://open.spotify.com/track/0ZrJFHMUJzeL2NNHZxDMN8"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Recompensa",
+        "url": "https://open.spotify.com/album/2EgV9J6mwKm2zsSVvimYNP"
+      },
+      "artists": [
+        {
+          "name": "Cassiane",
+          "url": "https://open.spotify.com/artist/6MQhMvMTFK4nAQzoOKrwY3"
+        }
+      ],
+      "duration_ms": 305992,
+      "name": "Muita Un\u00e7\u00e3o",
+      "url": "https://open.spotify.com/track/6ugWrHr1hONNz5NAahRjxk"
     },
     {
       "added_at": null,

@@ -1,12 +1,12 @@
 {
   "description": "Indie, Pop und Rap mit deutschen Texten. Cover: Jonny Mahoro, fiora",
-  "num_followers": 459341,
+  "num_followers": 459315,
   "original_name": "Wilde Herzen",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADiR292kbRNL5x0UBm/XAq7kG1U7",
+  "snapshot_id": "AAAAANl38kebrwzyGMRiyIzfLJCNDca7",
   "tracks": [
     {
       "added_at": "2026-11-27 15:15:28",
@@ -31,22 +31,6 @@
     {
       "added_at": "2026-11-27 15:15:28",
       "album": {
-        "name": "Zu viel zu wenig",
-        "url": "https://open.spotify.com/album/4y9RlF78mlYa10fK31NtkZ"
-      },
-      "artists": [
-        {
-          "name": "Magda",
-          "url": "https://open.spotify.com/artist/5yjjgmQfOQTB2s8XQxQwup"
-        }
-      ],
-      "duration_ms": 136400,
-      "name": "Zu viel zu wenig",
-      "url": "https://open.spotify.com/track/3yxUEMvOwCWq6rRJMHJrOX"
-    },
-    {
-      "added_at": "2026-11-27 15:15:28",
-      "album": {
         "name": "so k\u00fchl",
         "url": "https://open.spotify.com/album/4gqe8YWvQViubLoaJTkWem"
       },
@@ -59,42 +43,6 @@
       "duration_ms": 171500,
       "name": "so k\u00fchl",
       "url": "https://open.spotify.com/track/18chZ85CvMAQP1cXTrNjvO"
-    },
-    {
-      "added_at": "2026-11-27 15:15:28",
-      "album": {
-        "name": "U8",
-        "url": "https://open.spotify.com/album/0I1mf2Q5tgRkdTRTJlxJ8e"
-      },
-      "artists": [
-        {
-          "name": "Am\u00e9lia",
-          "url": "https://open.spotify.com/artist/54FK3m7jbipAgbP1gx8fUa"
-        }
-      ],
-      "duration_ms": 158235,
-      "name": "U8",
-      "url": "https://open.spotify.com/track/07g4OlJkpGtMjiHN0HIMBu"
-    },
-    {
-      "added_at": "2026-11-27 15:15:28",
-      "album": {
-        "name": "Wo f\u00fchrt das hin?",
-        "url": "https://open.spotify.com/album/7uHjfZeEMba0eTlBpoREFN"
-      },
-      "artists": [
-        {
-          "name": "Lena&Linus",
-          "url": "https://open.spotify.com/artist/3DX6TJtDUfOov1NKF18IXh"
-        },
-        {
-          "name": "Otto Luft",
-          "url": "https://open.spotify.com/artist/3lJ8XUr1Urs6jApIR4Hk6H"
-        }
-      ],
-      "duration_ms": 212368,
-      "name": "90s Sitcom",
-      "url": "https://open.spotify.com/track/4gtdRvqmExWupTILOVjn7b"
     },
     {
       "added_at": "2026-11-27 15:15:28",
@@ -131,18 +79,50 @@
     {
       "added_at": "2026-11-27 15:15:28",
       "album": {
-        "name": "Beatles",
-        "url": "https://open.spotify.com/album/5VT7TsipkcZGQCrTKCkADp"
+        "name": "Zu viel zu wenig",
+        "url": "https://open.spotify.com/album/4y9RlF78mlYa10fK31NtkZ"
       },
       "artists": [
         {
-          "name": "Haus F",
-          "url": "https://open.spotify.com/artist/29oAnuHTt0nstMUpXooF6R"
+          "name": "Magda",
+          "url": "https://open.spotify.com/artist/5yjjgmQfOQTB2s8XQxQwup"
         }
       ],
-      "duration_ms": 124186,
-      "name": "Beatles",
-      "url": "https://open.spotify.com/track/3Bo5ERlQkuYMLy2KBc4B29"
+      "duration_ms": 136400,
+      "name": "Zu viel zu wenig",
+      "url": "https://open.spotify.com/track/3yxUEMvOwCWq6rRJMHJrOX"
+    },
+    {
+      "added_at": "2026-11-27 15:15:28",
+      "album": {
+        "name": "Ich will tanzen",
+        "url": "https://open.spotify.com/album/0yffmykrqAI3KdgKmseOv7"
+      },
+      "artists": [
+        {
+          "name": "NIEMALS",
+          "url": "https://open.spotify.com/artist/1yY1FbNGJVyaTQQ62PYv9y"
+        }
+      ],
+      "duration_ms": 178476,
+      "name": "Ich will tanzen",
+      "url": "https://open.spotify.com/track/0VccaSP4bHIpwZGysYG7Kn"
+    },
+    {
+      "added_at": "2026-11-27 15:15:28",
+      "album": {
+        "name": "arm um mich",
+        "url": "https://open.spotify.com/album/7GnsoCfRL0XLIe1HcdzpQr"
+      },
+      "artists": [
+        {
+          "name": "CEDDO",
+          "url": "https://open.spotify.com/artist/42trS2y9sQiZ14tTr2ghvG"
+        }
+      ],
+      "duration_ms": 150153,
+      "name": "arm um mich",
+      "url": "https://open.spotify.com/track/5jRvFqocteQ2pgwdbST4AN"
     },
     {
       "added_at": "2026-11-27 15:15:28",
@@ -159,6 +139,58 @@
       "duration_ms": 152790,
       "name": "2023",
       "url": "https://open.spotify.com/track/40seOuFWxOi7KrOUEsSWcQ"
+    },
+    {
+      "added_at": "2026-11-27 15:15:28",
+      "album": {
+        "name": "Beatles",
+        "url": "https://open.spotify.com/album/5VT7TsipkcZGQCrTKCkADp"
+      },
+      "artists": [
+        {
+          "name": "Haus F",
+          "url": "https://open.spotify.com/artist/29oAnuHTt0nstMUpXooF6R"
+        }
+      ],
+      "duration_ms": 124186,
+      "name": "Beatles",
+      "url": "https://open.spotify.com/track/3Bo5ERlQkuYMLy2KBc4B29"
+    },
+    {
+      "added_at": "2026-11-27 15:15:28",
+      "album": {
+        "name": "U8",
+        "url": "https://open.spotify.com/album/0I1mf2Q5tgRkdTRTJlxJ8e"
+      },
+      "artists": [
+        {
+          "name": "Am\u00e9lia",
+          "url": "https://open.spotify.com/artist/54FK3m7jbipAgbP1gx8fUa"
+        }
+      ],
+      "duration_ms": 158235,
+      "name": "U8",
+      "url": "https://open.spotify.com/track/07g4OlJkpGtMjiHN0HIMBu"
+    },
+    {
+      "added_at": "2026-11-27 15:15:28",
+      "album": {
+        "name": "Wo f\u00fchrt das hin?",
+        "url": "https://open.spotify.com/album/7uHjfZeEMba0eTlBpoREFN"
+      },
+      "artists": [
+        {
+          "name": "Lena&Linus",
+          "url": "https://open.spotify.com/artist/3DX6TJtDUfOov1NKF18IXh"
+        },
+        {
+          "name": "Otto Luft",
+          "url": "https://open.spotify.com/artist/3lJ8XUr1Urs6jApIR4Hk6H"
+        }
+      ],
+      "duration_ms": 212368,
+      "name": "90s Sitcom",
+      "url": "https://open.spotify.com/track/4gtdRvqmExWupTILOVjn7b"
     },
     {
       "added_at": "2026-11-27 15:15:28",
@@ -211,22 +243,6 @@
     {
       "added_at": "2026-11-27 15:15:28",
       "album": {
-        "name": "Ich will tanzen",
-        "url": "https://open.spotify.com/album/0yffmykrqAI3KdgKmseOv7"
-      },
-      "artists": [
-        {
-          "name": "NIEMALS",
-          "url": "https://open.spotify.com/artist/1yY1FbNGJVyaTQQ62PYv9y"
-        }
-      ],
-      "duration_ms": 178476,
-      "name": "Ich will tanzen",
-      "url": "https://open.spotify.com/track/0VccaSP4bHIpwZGysYG7Kn"
-    },
-    {
-      "added_at": "2026-11-27 15:15:28",
-      "album": {
         "name": "2005",
         "url": "https://open.spotify.com/album/2A3NnyRADVFi7ZyeS23aCy"
       },
@@ -239,22 +255,6 @@
       "duration_ms": 171605,
       "name": "2005",
       "url": "https://open.spotify.com/track/1Qb13MKmHX1eCAUhstvgec"
-    },
-    {
-      "added_at": "2026-11-27 15:15:28",
-      "album": {
-        "name": "arm um mich",
-        "url": "https://open.spotify.com/album/7GnsoCfRL0XLIe1HcdzpQr"
-      },
-      "artists": [
-        {
-          "name": "CEDDO",
-          "url": "https://open.spotify.com/artist/42trS2y9sQiZ14tTr2ghvG"
-        }
-      ],
-      "duration_ms": 150153,
-      "name": "arm um mich",
-      "url": "https://open.spotify.com/track/5jRvFqocteQ2pgwdbST4AN"
     },
     {
       "added_at": "2026-11-27 15:15:28",

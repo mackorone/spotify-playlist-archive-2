@@ -2,7 +2,7 @@
 
 ### [This Is Sebastian Esquivel](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0OzWtc)
 
-> This is Sebastian Esquivel\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 59 songs - 2 hr 59 min
 

@@ -1,6 +1,6 @@
 {
   "description": "Adormecer ao som relaxante da chuva.",
-  "num_followers": 240447,
+  "num_followers": 240553,
   "original_name": "Chuva para Dormir",
   "owner": {
     "name": "Spotify",
@@ -747,22 +747,6 @@
     {
       "added_at": "2026-04-01 20:48:39",
       "album": {
-        "name": "Rainy Garden",
-        "url": "https://open.spotify.com/album/6sFOtBr1FN4kwAwNdXN5Ie"
-      },
-      "artists": [
-        {
-          "name": "Bien Dorm",
-          "url": "https://open.spotify.com/artist/0g6EfUCgC19RgPQHGYlbhH"
-        }
-      ],
-      "duration_ms": 131898,
-      "name": "Rainy Garden Chairs",
-      "url": "https://open.spotify.com/track/33NVNnZ9l1n63gJdcZNjdM"
-    },
-    {
-      "added_at": "2026-04-01 20:48:39",
-      "album": {
         "name": "The Sky Makes",
         "url": "https://open.spotify.com/album/0LgA5aHfIe43tAmJ3Fl0Eh"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 153065,
       "name": "Must've Been Rain",
       "url": "https://open.spotify.com/track/41bTkvV9Qcc8RuDRqJKjxn"
+    },
+    {
+      "added_at": "2026-04-01 20:48:39",
+      "album": {
+        "name": "Rainy Garden",
+        "url": "https://open.spotify.com/album/6sFOtBr1FN4kwAwNdXN5Ie"
+      },
+      "artists": [
+        {
+          "name": "Bien Dorm",
+          "url": "https://open.spotify.com/artist/0g6EfUCgC19RgPQHGYlbhH"
+        }
+      ],
+      "duration_ms": 131898,
+      "name": "Rainy Garden Chairs",
+      "url": "https://open.spotify.com/track/33NVNnZ9l1n63gJdcZNjdM"
     },
     {
       "added_at": "2026-04-01 20:48:39",
@@ -939,22 +939,6 @@
     {
       "added_at": "2026-04-01 20:48:39",
       "album": {
-        "name": "Calm Rain",
-        "url": "https://open.spotify.com/album/7jRKQ6G04oCT4O1QA0A5X3"
-      },
-      "artists": [
-        {
-          "name": "Daily Calm",
-          "url": "https://open.spotify.com/artist/1RFbFQgjNdi8M4qM5gzgfj"
-        }
-      ],
-      "duration_ms": 158000,
-      "name": "Burst Of Rain",
-      "url": "https://open.spotify.com/track/63bE2JK2VIhqMI0KGIJBfg"
-    },
-    {
-      "added_at": "2026-04-01 20:48:39",
-      "album": {
         "name": "Part 1",
         "url": "https://open.spotify.com/album/3R5FIHnUQ8QJQtLdKrq4iV"
       },
@@ -967,6 +951,22 @@
       "duration_ms": 227468,
       "name": "Flooding Rain",
       "url": "https://open.spotify.com/track/42lrVq6KambSMyAFo1zmeo"
+    },
+    {
+      "added_at": "2026-04-01 20:48:39",
+      "album": {
+        "name": "Calm Rain",
+        "url": "https://open.spotify.com/album/7jRKQ6G04oCT4O1QA0A5X3"
+      },
+      "artists": [
+        {
+          "name": "Daily Calm",
+          "url": "https://open.spotify.com/artist/1RFbFQgjNdi8M4qM5gzgfj"
+        }
+      ],
+      "duration_ms": 158000,
+      "name": "Burst Of Rain",
+      "url": "https://open.spotify.com/track/63bE2JK2VIhqMI0KGIJBfg"
     },
     {
       "added_at": "2026-04-01 20:48:39",
@@ -1243,22 +1243,6 @@
     {
       "added_at": "2026-04-01 20:48:39",
       "album": {
-        "name": "Drizzling Days",
-        "url": "https://open.spotify.com/album/5d0ac3jdhP8PGJehBqpHbQ"
-      },
-      "artists": [
-        {
-          "name": "NatuREM",
-          "url": "https://open.spotify.com/artist/03eX3RX46RbMeY7FA8xF99"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "Seaside Harbor - Rain",
-      "url": "https://open.spotify.com/track/40Sbi8GwdiszUczHmym3fG"
-    },
-    {
-      "added_at": "2026-04-01 20:48:39",
-      "album": {
         "name": "Score Of The Poar",
         "url": "https://open.spotify.com/album/6pRNToDMypeLLooSSz7Vby"
       },
@@ -1275,18 +1259,18 @@
     {
       "added_at": "2026-04-01 20:48:39",
       "album": {
-        "name": "Rain On The Cobblestone",
-        "url": "https://open.spotify.com/album/4zi0Wh076joFe9HESotzxP"
+        "name": "Drizzling Days",
+        "url": "https://open.spotify.com/album/5d0ac3jdhP8PGJehBqpHbQ"
       },
       "artists": [
         {
-          "name": "Royal Rain",
-          "url": "https://open.spotify.com/artist/2C32BFATM0fyN4FFTl3fHe"
+          "name": "NatuREM",
+          "url": "https://open.spotify.com/artist/03eX3RX46RbMeY7FA8xF99"
         }
       ],
-      "duration_ms": 221978,
-      "name": "Rain On The Cobblestone",
-      "url": "https://open.spotify.com/track/5jCwTeQv8DXJzsMmzv0qYi"
+      "duration_ms": 160000,
+      "name": "Seaside Harbor - Rain",
+      "url": "https://open.spotify.com/track/40Sbi8GwdiszUczHmym3fG"
     },
     {
       "added_at": "2026-04-01 20:48:39",
@@ -1303,6 +1287,22 @@
       "duration_ms": 127402,
       "name": "Dock Rain \ub3c5 \ube44",
       "url": "https://open.spotify.com/track/5Xn5HO5wAQS1ya8fmJMkAQ"
+    },
+    {
+      "added_at": "2026-04-01 20:48:39",
+      "album": {
+        "name": "Rain On The Cobblestone",
+        "url": "https://open.spotify.com/album/4zi0Wh076joFe9HESotzxP"
+      },
+      "artists": [
+        {
+          "name": "Royal Rain",
+          "url": "https://open.spotify.com/artist/2C32BFATM0fyN4FFTl3fHe"
+        }
+      ],
+      "duration_ms": 221978,
+      "name": "Rain On The Cobblestone",
+      "url": "https://open.spotify.com/track/5jCwTeQv8DXJzsMmzv0qYi"
     },
     {
       "added_at": "2026-04-01 20:48:39",
@@ -1451,38 +1451,6 @@
     {
       "added_at": "2026-04-01 20:48:39",
       "album": {
-        "name": "Relaxation Storm",
-        "url": "https://open.spotify.com/album/6YGgvY6PR6WN4Go2sm5BfK"
-      },
-      "artists": [
-        {
-          "name": "Michael Pole",
-          "url": "https://open.spotify.com/artist/5QOg8xdFwY9ttJgSXlp8Jk"
-        }
-      ],
-      "duration_ms": 122601,
-      "name": "Breathe Out",
-      "url": "https://open.spotify.com/track/5PEATiUtV0CSiIczAYLSUx"
-    },
-    {
-      "added_at": "2026-04-01 20:48:39",
-      "album": {
-        "name": "Gocce",
-        "url": "https://open.spotify.com/album/7Meq6WVLcmNcK9r4Sn3WvQ"
-      },
-      "artists": [
-        {
-          "name": "Weatherality",
-          "url": "https://open.spotify.com/artist/0e068t7B3Ipmlq0TkNthxU"
-        }
-      ],
-      "duration_ms": 159010,
-      "name": "Piogga",
-      "url": "https://open.spotify.com/track/0ZRTBESw4BjX22iOcU3kRx"
-    },
-    {
-      "added_at": "2026-04-01 20:48:39",
-      "album": {
         "name": "Black Storm",
         "url": "https://open.spotify.com/album/1F9tRpXv45NOVwyvgSFF9R"
       },
@@ -1499,6 +1467,22 @@
     {
       "added_at": "2026-04-01 20:48:39",
       "album": {
+        "name": "Relaxation Storm",
+        "url": "https://open.spotify.com/album/6YGgvY6PR6WN4Go2sm5BfK"
+      },
+      "artists": [
+        {
+          "name": "Michael Pole",
+          "url": "https://open.spotify.com/artist/5QOg8xdFwY9ttJgSXlp8Jk"
+        }
+      ],
+      "duration_ms": 122601,
+      "name": "Breathe Out",
+      "url": "https://open.spotify.com/track/5PEATiUtV0CSiIczAYLSUx"
+    },
+    {
+      "added_at": "2026-04-01 20:48:39",
+      "album": {
         "name": "Downdraft",
         "url": "https://open.spotify.com/album/1vPNqcrlnVNnI9D589Xn5c"
       },
@@ -1511,6 +1495,22 @@
       "duration_ms": 159753,
       "name": "Calm Thunder",
       "url": "https://open.spotify.com/track/03gfve0EKLdBoQCGZDkbet"
+    },
+    {
+      "added_at": "2026-04-01 20:48:39",
+      "album": {
+        "name": "Gocce",
+        "url": "https://open.spotify.com/album/7Meq6WVLcmNcK9r4Sn3WvQ"
+      },
+      "artists": [
+        {
+          "name": "Weatherality",
+          "url": "https://open.spotify.com/artist/0e068t7B3Ipmlq0TkNthxU"
+        }
+      ],
+      "duration_ms": 159010,
+      "name": "Piogga",
+      "url": "https://open.spotify.com/track/0ZRTBESw4BjX22iOcU3kRx"
     },
     {
       "added_at": "2026-04-01 20:48:39",
@@ -1595,18 +1595,18 @@
     {
       "added_at": "2026-04-01 20:48:39",
       "album": {
-        "name": "Gentle Garden Rain",
-        "url": "https://open.spotify.com/album/34Z9XV0Lqkp4Ez8DGekhXc"
+        "name": "Sub Tropics",
+        "url": "https://open.spotify.com/album/5pbr4Ww9LoOQgfi3jnQkPL"
       },
       "artists": [
         {
-          "name": "Aqualand",
-          "url": "https://open.spotify.com/artist/5vMLhcMsB19f7u6bZ2f9GM"
+          "name": "Amba Naturale",
+          "url": "https://open.spotify.com/artist/4th8dE9LVvvevKJrrk2Ge2"
         }
       ],
-      "duration_ms": 193338,
-      "name": "Gentle Garden Rain",
-      "url": "https://open.spotify.com/track/43xyo8dOzS47tWP2omabv6"
+      "duration_ms": 142483,
+      "name": "Rain & Thunder",
+      "url": "https://open.spotify.com/track/7IqerL7wjXoii1b0xDWbUy"
     },
     {
       "added_at": "2026-04-01 20:48:39",
@@ -1627,18 +1627,18 @@
     {
       "added_at": "2026-04-01 20:48:39",
       "album": {
-        "name": "Sub Tropics",
-        "url": "https://open.spotify.com/album/5pbr4Ww9LoOQgfi3jnQkPL"
+        "name": "Gentle Garden Rain",
+        "url": "https://open.spotify.com/album/34Z9XV0Lqkp4Ez8DGekhXc"
       },
       "artists": [
         {
-          "name": "Amba Naturale",
-          "url": "https://open.spotify.com/artist/4th8dE9LVvvevKJrrk2Ge2"
+          "name": "Aqualand",
+          "url": "https://open.spotify.com/artist/5vMLhcMsB19f7u6bZ2f9GM"
         }
       ],
-      "duration_ms": 142483,
-      "name": "Rain & Thunder",
-      "url": "https://open.spotify.com/track/7IqerL7wjXoii1b0xDWbUy"
+      "duration_ms": 193338,
+      "name": "Gentle Garden Rain",
+      "url": "https://open.spotify.com/track/43xyo8dOzS47tWP2omabv6"
     },
     {
       "added_at": "2026-04-01 20:48:39",
@@ -1723,6 +1723,22 @@
     {
       "added_at": "2026-04-01 20:48:39",
       "album": {
+        "name": "Gentle Rainfall",
+        "url": "https://open.spotify.com/album/6SUjsYkcWYBOTylI6aSsCA"
+      },
+      "artists": [
+        {
+          "name": "Harmonious Nature",
+          "url": "https://open.spotify.com/artist/334v3jkZ2T1J40I0QGT3rZ"
+        }
+      ],
+      "duration_ms": 126703,
+      "name": "Gentle Rainfall",
+      "url": "https://open.spotify.com/track/0VXm3lekdKs2OriLvog6qz"
+    },
+    {
+      "added_at": "2026-04-01 20:48:39",
+      "album": {
         "name": "Through the Window",
         "url": "https://open.spotify.com/album/12CtAspNlYXG825pZxxuT9"
       },
@@ -1751,22 +1767,6 @@
       "duration_ms": 152000,
       "name": "Get Ur Rain On",
       "url": "https://open.spotify.com/track/1zKUJivfBXl4t8DeFC2058"
-    },
-    {
-      "added_at": "2026-04-01 20:48:39",
-      "album": {
-        "name": "Gentle Rainfall",
-        "url": "https://open.spotify.com/album/6SUjsYkcWYBOTylI6aSsCA"
-      },
-      "artists": [
-        {
-          "name": "Harmonious Nature",
-          "url": "https://open.spotify.com/artist/334v3jkZ2T1J40I0QGT3rZ"
-        }
-      ],
-      "duration_ms": 126703,
-      "name": "Gentle Rainfall",
-      "url": "https://open.spotify.com/track/0VXm3lekdKs2OriLvog6qz"
     },
     {
       "added_at": "2026-04-01 20:48:39",
@@ -2555,22 +2555,6 @@
     {
       "added_at": "2026-04-01 20:48:39",
       "album": {
-        "name": "Aguacero",
-        "url": "https://open.spotify.com/album/5rPxVBDjzqXfl3OEGCFH0r"
-      },
-      "artists": [
-        {
-          "name": "Las Vientas",
-          "url": "https://open.spotify.com/artist/3HzI9Zvsqx2AMuLlikzXTT"
-        }
-      ],
-      "duration_ms": 149666,
-      "name": "Lluvia, trueno, viento",
-      "url": "https://open.spotify.com/track/1ebeEq5lUHhIPwvFeNr6gi"
-    },
-    {
-      "added_at": "2026-04-01 20:48:39",
-      "album": {
         "name": "L\u00e9g\u00e8re pluie d'orage",
         "url": "https://open.spotify.com/album/2SGw4AZyKFo9jMVOXsSQqy"
       },
@@ -2583,6 +2567,22 @@
       "duration_ms": 129287,
       "name": "Orage et pluie",
       "url": "https://open.spotify.com/track/69VKaaJc2F7oRttcg6tTC7"
+    },
+    {
+      "added_at": "2026-04-01 20:48:39",
+      "album": {
+        "name": "Aguacero",
+        "url": "https://open.spotify.com/album/5rPxVBDjzqXfl3OEGCFH0r"
+      },
+      "artists": [
+        {
+          "name": "Las Vientas",
+          "url": "https://open.spotify.com/artist/3HzI9Zvsqx2AMuLlikzXTT"
+        }
+      ],
+      "duration_ms": 149666,
+      "name": "Lluvia, trueno, viento",
+      "url": "https://open.spotify.com/track/1ebeEq5lUHhIPwvFeNr6gi"
     },
     {
       "added_at": "2026-04-01 20:48:39",
@@ -2891,22 +2891,6 @@
     {
       "added_at": "2026-04-01 20:48:39",
       "album": {
-        "name": "First Edition",
-        "url": "https://open.spotify.com/album/1sDvTTk8d0Tl1tJWYhcpfR"
-      },
-      "artists": [
-        {
-          "name": "Exotic Thunder & Rain",
-          "url": "https://open.spotify.com/artist/6AEnJuV30ZBpEn1UqSLAHF"
-        }
-      ],
-      "duration_ms": 187000,
-      "name": "Roaring Thunder",
-      "url": "https://open.spotify.com/track/5yBX7tfwoQlRkio1DLVX1z"
-    },
-    {
-      "added_at": "2026-04-01 20:48:39",
-      "album": {
         "name": "Thunderstorms",
         "url": "https://open.spotify.com/album/5eGD83pjy0yp4ekJ6q5UNw"
       },
@@ -2919,6 +2903,22 @@
       "duration_ms": 138457,
       "name": "Skyfall And Thunder",
       "url": "https://open.spotify.com/track/78Oreervde9fgGSIbr6ZOq"
+    },
+    {
+      "added_at": "2026-04-01 20:48:39",
+      "album": {
+        "name": "First Edition",
+        "url": "https://open.spotify.com/album/1sDvTTk8d0Tl1tJWYhcpfR"
+      },
+      "artists": [
+        {
+          "name": "Exotic Thunder & Rain",
+          "url": "https://open.spotify.com/artist/6AEnJuV30ZBpEn1UqSLAHF"
+        }
+      ],
+      "duration_ms": 187000,
+      "name": "Roaring Thunder",
+      "url": "https://open.spotify.com/track/5yBX7tfwoQlRkio1DLVX1z"
     },
     {
       "added_at": "2026-04-01 20:48:39",

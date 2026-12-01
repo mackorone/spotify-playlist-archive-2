@@ -2,7 +2,7 @@
 
 ### [This Is Rochelle Jordan](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2cN38f)
 
-> This is Rochelle Jordan\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 52 songs - 3 hr 21 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Five Finger Death Punch](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3dwoSs)
 
-> This is Five Finger Death Punch\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 187 songs - 11 hr 40 min
 

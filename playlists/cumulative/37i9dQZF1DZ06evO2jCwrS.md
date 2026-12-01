@@ -2,7 +2,7 @@
 
 ### [This Is H.E.R.](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2jCwrS)
 
-> This is H.E.R.\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 51 songs - 3 hr 10 min
 

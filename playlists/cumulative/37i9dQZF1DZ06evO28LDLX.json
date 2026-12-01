@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2026-07-08",
-  "description": "This is Stephen Hough. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "name": "This Is Stephen Hough",
   "tracks": [
     {
@@ -438,7 +438,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 202746,
       "name": "6 Klavierst\u00fccke, Op. 118: No. 3, Ballade in G Minor",
       "url": "https://open.spotify.com/track/6BYXOqn0wbqiXvM2NX95Vm"
@@ -2574,7 +2574,7 @@
       ],
       "date_added": "2026-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 129386,
       "name": "Quilter: 3 Songs, Op. 3: No. 2, Now Sleeps the Crimson Petal (Arr. Hough for Piano)",
       "url": "https://open.spotify.com/track/1CvZunMt1k73dAtRltTo2S"

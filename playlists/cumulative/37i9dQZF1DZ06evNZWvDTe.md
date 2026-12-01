@@ -2,7 +2,7 @@
 
 ### [This Is Sarkodie](https://open.spotify.com/playlist/37i9dQZF1DZ06evNZWvDTe)
 
-> This is Sarkodie\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 259 songs - 15 hr 19 min
 

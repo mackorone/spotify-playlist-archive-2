@@ -2,7 +2,7 @@
 
 ### [This Is St\. Vincent](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4foYi4)
 
-> This is St\. Vincent\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 94 songs - 5 hr 13 min
 

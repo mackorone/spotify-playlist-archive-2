@@ -2,7 +2,7 @@
 
 ### [This Is The White Stripes](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2JuLM4)
 
-> This is The White Stripes\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 66 songs - 3 hr 24 min
 

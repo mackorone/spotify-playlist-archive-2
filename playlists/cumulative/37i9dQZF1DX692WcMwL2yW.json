@@ -113,6 +113,24 @@
     },
     {
       "album": {
+        "name": "a mind without exit",
+        "url": "https://open.spotify.com/album/1hiwB1bPiAtJeKP5zmWKHV"
+      },
+      "artists": [
+        {
+          "name": "vvrld",
+          "url": "https://open.spotify.com/artist/5jPixNS9GwHDZsSICckoWo"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170141,
+      "name": "a mind without exit",
+      "url": "https://open.spotify.com/track/20OseSB0dmUFg7subMoeU5"
+    },
+    {
+      "album": {
         "name": "The World at 4AM",
         "url": "https://open.spotify.com/album/2Y1YzABU3e0s8zKH5V4j01"
       },
@@ -470,7 +488,7 @@
       ],
       "date_added": "2025-09-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 99783,
       "name": "assembly hall",
       "url": "https://open.spotify.com/track/5a2rTRNzEoY4fsVf3p7rLq"
@@ -546,6 +564,24 @@
       "duration_ms": 131200,
       "name": "Awaiting",
       "url": "https://open.spotify.com/track/2YCQaUSpv9NC9dTMlyhr2b"
+    },
+    {
+      "album": {
+        "name": "Axiom Gaze",
+        "url": "https://open.spotify.com/album/03h4xV3hOJtbfJjWrkh6Im"
+      },
+      "artists": [
+        {
+          "name": "Hans Blu",
+          "url": "https://open.spotify.com/artist/3EREyIqFqpNOLCxa98i5k5"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156111,
+      "name": "Axiom Gaze",
+      "url": "https://open.spotify.com/track/3too3Iy82j4RzniHsYeEix"
     },
     {
       "album": {
@@ -1284,7 +1320,7 @@
       ],
       "date_added": "2025-01-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 157200,
       "name": "Close to Home",
       "url": "https://open.spotify.com/track/5wRhPAbEDFGsFeViuHyoe2"
@@ -1844,7 +1880,7 @@
       ],
       "date_added": "2023-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 152787,
       "name": "Do Without",
       "url": "https://open.spotify.com/track/7ClvOKw3NSzT4l6R9boROe"
@@ -2169,6 +2205,24 @@
     },
     {
       "album": {
+        "name": "Eastbound",
+        "url": "https://open.spotify.com/album/25iTt2E3AADFVq3F2YE2lg"
+      },
+      "artists": [
+        {
+          "name": "Marlon Elliot",
+          "url": "https://open.spotify.com/artist/1erKPBV1dZIwNXF3wvqQNs"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150545,
+      "name": "Eastbound",
+      "url": "https://open.spotify.com/track/1mpoXXXqybZKtRNtQgQSm7"
+    },
+    {
+      "album": {
         "name": "Eclipse",
         "url": "https://open.spotify.com/album/57uTaCFoN29u0Ji8Dha19O"
       },
@@ -2450,7 +2504,7 @@
       ],
       "date_added": "2025-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 118833,
       "name": "fading focus",
       "url": "https://open.spotify.com/track/2FJpjltxybMUrtVlrf8dcQ"
@@ -2940,7 +2994,7 @@
       ],
       "date_added": "2026-01-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 165552,
       "name": "fragmented vision",
       "url": "https://open.spotify.com/track/33fKhrix81xr540jmKDN9y"
@@ -3311,6 +3365,24 @@
     },
     {
       "album": {
+        "name": "haze",
+        "url": "https://open.spotify.com/album/49CRXWIlpC0GadbYNfKMHg"
+      },
+      "artists": [
+        {
+          "name": "Fraqu",
+          "url": "https://open.spotify.com/artist/6snLCgJWIQgUl9h9vNkdE2"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 85333,
+      "name": "haze",
+      "url": "https://open.spotify.com/track/0akGwltz8sJpUjOQ2dfjrF"
+    },
+    {
+      "album": {
         "name": "Hear Me",
         "url": "https://open.spotify.com/album/4w1IUNKohLCeMuBoS3Svw1"
       },
@@ -3394,7 +3466,7 @@
       ],
       "date_added": "2023-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 128218,
       "name": "Hideaway",
       "url": "https://open.spotify.com/track/1BtSADpQfAKO6EIvJCP2dU"
@@ -3434,6 +3506,28 @@
       "duration_ms": 132972,
       "name": "Highway Robbery",
       "url": "https://open.spotify.com/track/0RaZZbRV6NxoAqHCmX4sr7"
+    },
+    {
+      "album": {
+        "name": "hiraeth",
+        "url": "https://open.spotify.com/album/2yxBAAKwaItvKCV3eeQ8KF"
+      },
+      "artists": [
+        {
+          "name": "eidra",
+          "url": "https://open.spotify.com/artist/1Mrb5CCW52Mq4NRGb4zYXM"
+        },
+        {
+          "name": "Blocktane",
+          "url": "https://open.spotify.com/artist/2DL1LxN8dHBG1tI3Q3TlK7"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 97846,
+      "name": "hiraeth",
+      "url": "https://open.spotify.com/track/0IMt5PmJvU1Ol6jEknZ6LA"
     },
     {
       "album": {
@@ -3600,6 +3694,24 @@
       "duration_ms": 213983,
       "name": "I Can't Quit",
       "url": "https://open.spotify.com/track/7i1hH7B5B00wSvydWeahTN"
+    },
+    {
+      "album": {
+        "name": "i heard it all",
+        "url": "https://open.spotify.com/album/4oyT361lbOM1XXSM7mCPKI"
+      },
+      "artists": [
+        {
+          "name": "Night Terminal",
+          "url": "https://open.spotify.com/artist/6t6dZdaR5tVfyPKWnDrooT"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132000,
+      "name": "i heard it all",
+      "url": "https://open.spotify.com/track/5vU5wIBQBJPOTYSyjhS4QL"
     },
     {
       "album": {
@@ -4064,7 +4176,7 @@
       ],
       "date_added": "2026-01-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 108352,
       "name": "keeping quiet",
       "url": "https://open.spotify.com/track/5XrzUKdIIO3IkoFU3rC0or"
@@ -4180,6 +4292,24 @@
       "duration_ms": 195386,
       "name": "Last Ember",
       "url": "https://open.spotify.com/track/4ELU8m2fTXeIxH0nRjrqdV"
+    },
+    {
+      "album": {
+        "name": "Late Drive",
+        "url": "https://open.spotify.com/album/5mYl95K93L2qpy2RiTmFYV"
+      },
+      "artists": [
+        {
+          "name": "Kaske Lotti",
+          "url": "https://open.spotify.com/artist/0q5kJfQ4hgQqyFN3rHwBHe"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149142,
+      "name": "Late Drive",
+      "url": "https://open.spotify.com/track/0AJ9XwS9Pze4NygYPWNv43"
     },
     {
       "album": {
@@ -4691,6 +4821,24 @@
     },
     {
       "album": {
+        "name": "Madrid",
+        "url": "https://open.spotify.com/album/0SdLn4651QYXqkPkJVQBMY"
+      },
+      "artists": [
+        {
+          "name": "Edsberg",
+          "url": "https://open.spotify.com/artist/5MLCSy9nLjKSzcR8Bahzxf"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163018,
+      "name": "Madrid",
+      "url": "https://open.spotify.com/track/3Lw2BMIbungCmDxnqKnzB8"
+    },
+    {
+      "album": {
         "name": "Magic",
         "url": "https://open.spotify.com/album/2LQy68m6YTDS0sGlJeLbWr"
       },
@@ -4800,6 +4948,24 @@
       "duration_ms": 143562,
       "name": "Material Culture",
       "url": "https://open.spotify.com/track/4j5cGnoN4zuFzSJEul5NvW"
+    },
+    {
+      "album": {
+        "name": "maybe i'll see you again",
+        "url": "https://open.spotify.com/album/4JkWYydRCZuVWM9YHXY7ov"
+      },
+      "artists": [
+        {
+          "name": "Asteri\u00f8n",
+          "url": "https://open.spotify.com/artist/1MVcHYWfBQ8nEEAYWeYZEr"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 101172,
+      "name": "maybe i'll see you again",
+      "url": "https://open.spotify.com/track/5HhM4cz3L36a4QXX8ndeoM"
     },
     {
       "album": {
@@ -4962,6 +5128,24 @@
       "duration_ms": 106808,
       "name": "Million Theory",
       "url": "https://open.spotify.com/track/2LT5bLnR50ekqDNe1rFMLf"
+    },
+    {
+      "album": {
+        "name": "Miraggio",
+        "url": "https://open.spotify.com/album/6x1Vj8aCJRieXOtcfYqvX9"
+      },
+      "artists": [
+        {
+          "name": "Coahira",
+          "url": "https://open.spotify.com/artist/1QEfw9jXIznhQF5JoLa3jC"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188659,
+      "name": "Miraggio",
+      "url": "https://open.spotify.com/track/5AYXtOUPJHLbEBnyJdLyFj"
     },
     {
       "album": {
@@ -5142,6 +5326,24 @@
       "duration_ms": 192110,
       "name": "My Days",
       "url": "https://open.spotify.com/track/7KaZU6sgOOhnuFGBZx6gdb"
+    },
+    {
+      "album": {
+        "name": "My Mind",
+        "url": "https://open.spotify.com/album/2zFGWmxOKEkjBGrgmQy6xP"
+      },
+      "artists": [
+        {
+          "name": "Nova Glitch",
+          "url": "https://open.spotify.com/artist/5bbMdQv3pCzS20lYjRxpB1"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157090,
+      "name": "My Mind",
+      "url": "https://open.spotify.com/track/4QWFI6MSlRwo15Ccyt3Yqz"
     },
     {
       "album": {
@@ -5412,7 +5614,7 @@
       ],
       "date_added": "2024-08-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 132203,
       "name": "NVM",
       "url": "https://open.spotify.com/track/7b6fkO1E82zlDRAxi03Wt7"
@@ -6265,6 +6467,24 @@
     },
     {
       "album": {
+        "name": "Reflections",
+        "url": "https://open.spotify.com/album/34CmCoWFp1BROO4uCXQHSP"
+      },
+      "artists": [
+        {
+          "name": "Zaytune",
+          "url": "https://open.spotify.com/artist/70JZHPeMCxGcQKKg3qmu2c"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176146,
+      "name": "Reflections",
+      "url": "https://open.spotify.com/track/3ifvXXfLX6ahuVXgwdXRiG"
+    },
+    {
+      "album": {
         "name": "Regardless",
         "url": "https://open.spotify.com/album/5msAk3rbAcG0NjJf8LDoBQ"
       },
@@ -6634,6 +6854,28 @@
       "duration_ms": 139512,
       "name": "Second Serve",
       "url": "https://open.spotify.com/track/5qpHFAokVgtjtQ4CawpQPR"
+    },
+    {
+      "album": {
+        "name": "see you tomorrow",
+        "url": "https://open.spotify.com/album/3CglaD2UIdUh9bieElaxWo"
+      },
+      "artists": [
+        {
+          "name": "ateki",
+          "url": "https://open.spotify.com/artist/7isgwh6Axw4yGO0xXkK4BT"
+        },
+        {
+          "name": "marvli",
+          "url": "https://open.spotify.com/artist/4h8wRmWuSiF8zzeRRaMBUj"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 70994,
+      "name": "see you tomorrow",
+      "url": "https://open.spotify.com/track/1GewNL0jxKVHQFfb82NPSr"
     },
     {
       "album": {
@@ -8059,6 +8301,24 @@
     },
     {
       "album": {
+        "name": "to the sky",
+        "url": "https://open.spotify.com/album/6GJaorIIVXvzl69fSF8o9G"
+      },
+      "artists": [
+        {
+          "name": "Fraqu",
+          "url": "https://open.spotify.com/artist/6snLCgJWIQgUl9h9vNkdE2"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 88000,
+      "name": "to the sky",
+      "url": "https://open.spotify.com/track/48TbMnLgrmf7miLIMzb8wJ"
+    },
+    {
+      "album": {
         "name": "Floaters",
         "url": "https://open.spotify.com/album/0uEPaU0Svt417O1JlG4m99"
       },
@@ -8459,6 +8719,24 @@
     },
     {
       "album": {
+        "name": "Void Glitch",
+        "url": "https://open.spotify.com/album/4wunW7Omne8ZkGCXpv21Pl"
+      },
+      "artists": [
+        {
+          "name": "Hans Blu",
+          "url": "https://open.spotify.com/artist/3EREyIqFqpNOLCxa98i5k5"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147493,
+      "name": "Void Glitch",
+      "url": "https://open.spotify.com/track/1r6HUsMHD39lwv4VDRFJTX"
+    },
+    {
+      "album": {
         "name": "wait for her",
         "url": "https://open.spotify.com/album/7wOmrboYofo1QV4FkYq2qi"
       },
@@ -8488,7 +8766,7 @@
       ],
       "date_added": "2025-01-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 192964,
       "name": "Waiting",
       "url": "https://open.spotify.com/track/61PZO6qSaGjqfllC5gu4Hn"
@@ -8506,7 +8784,7 @@
       ],
       "date_added": "2025-09-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 146417,
       "name": "waiting still",
       "url": "https://open.spotify.com/track/32vjhjj5KWfVlHfCMg6yLs"
@@ -8720,6 +8998,24 @@
       "duration_ms": 174374,
       "name": "when in darkness",
       "url": "https://open.spotify.com/track/5CAqoK0YEhIBLJjzIt5XNP"
+    },
+    {
+      "album": {
+        "name": "when life disappears",
+        "url": "https://open.spotify.com/album/1hWkWNeVrR0HwHtGaexGT2"
+      },
+      "artists": [
+        {
+          "name": "s\u00f8nfy",
+          "url": "https://open.spotify.com/artist/6zeSY8J3qBv7QIXAzHkVOg"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 105000,
+      "name": "when life disappears",
+      "url": "https://open.spotify.com/track/7JYeQKbXHo9dTPQtHwXqwm"
     },
     {
       "album": {

@@ -2,7 +2,7 @@
 
 ### [This Is Millencolin](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4boG5Z)
 
-> This is Millencolin\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 77 songs - 3 hr 28 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Benson Boone](https://open.spotify.com/playlist/37i9dQZF1DZ06evO19EnPq)
 
-> This is Benson Boone\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 36 songs - 1 hr 52 min
 

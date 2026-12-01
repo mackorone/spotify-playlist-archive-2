@@ -1,6 +1,6 @@
 {
   "description": "A calm sea, a quiet beach, a peaceful moment... \nRelax, sleep, meditate, with soft sounds of the soothing surf.",
-  "num_followers": 122204,
+  "num_followers": 122240,
   "original_name": "Gentle Waves",
   "owner": {
     "name": "Spotify",
@@ -411,6 +411,22 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
+        "name": "La Palma Waves",
+        "url": "https://open.spotify.com/album/0PsIYe3RhMh93382cBJeWp"
+      },
+      "artists": [
+        {
+          "name": "X Somnum",
+          "url": "https://open.spotify.com/artist/6IhgFJsVFWJ5hdFFUxbMeK"
+        }
+      ],
+      "duration_ms": 188782,
+      "name": "La Palma Waves",
+      "url": "https://open.spotify.com/track/6wW4gCCbApItGoeRDq8gfe"
+    },
+    {
+      "added_at": "2026-04-02 18:24:59",
+      "album": {
         "name": "Bay Waves & Ao Nuan Shoreline",
         "url": "https://open.spotify.com/album/46n3gEduPZaYTlzYtp3thd"
       },
@@ -443,18 +459,18 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
-        "name": "La Palma Waves",
-        "url": "https://open.spotify.com/album/0PsIYe3RhMh93382cBJeWp"
+        "name": "Nature's Whisper",
+        "url": "https://open.spotify.com/album/11bXVKxd4mayU5FJN4iHgG"
       },
       "artists": [
         {
-          "name": "X Somnum",
-          "url": "https://open.spotify.com/artist/6IhgFJsVFWJ5hdFFUxbMeK"
+          "name": "Willow Drift",
+          "url": "https://open.spotify.com/artist/2HWEeg2dzDuXcK0tD8nBfI"
         }
       ],
-      "duration_ms": 188782,
-      "name": "La Palma Waves",
-      "url": "https://open.spotify.com/track/6wW4gCCbApItGoeRDq8gfe"
+      "duration_ms": 192000,
+      "name": "Coral Waters - Ocean",
+      "url": "https://open.spotify.com/track/0RjVm5A7ZeVXjQxPUugZH6"
     },
     {
       "added_at": "2026-04-02 18:24:59",
@@ -471,22 +487,6 @@
       "duration_ms": 129003,
       "name": "Siren's Lullaby of the Waves",
       "url": "https://open.spotify.com/track/01AnDwC3P2GgKcaFc0ELNW"
-    },
-    {
-      "added_at": "2026-04-02 18:24:59",
-      "album": {
-        "name": "Nature's Whisper",
-        "url": "https://open.spotify.com/album/11bXVKxd4mayU5FJN4iHgG"
-      },
-      "artists": [
-        {
-          "name": "Willow Drift",
-          "url": "https://open.spotify.com/artist/2HWEeg2dzDuXcK0tD8nBfI"
-        }
-      ],
-      "duration_ms": 192000,
-      "name": "Coral Waters - Ocean",
-      "url": "https://open.spotify.com/track/0RjVm5A7ZeVXjQxPUugZH6"
     },
     {
       "added_at": "2026-04-02 18:24:59",
@@ -731,22 +731,6 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
-        "name": "Salty Waves",
-        "url": "https://open.spotify.com/album/69F69VuU2LQCaTp3U0hyoV"
-      },
-      "artists": [
-        {
-          "name": "AQUELLE",
-          "url": "https://open.spotify.com/artist/6QpxjwGg7Ni071gSexGP0j"
-        }
-      ],
-      "duration_ms": 157367,
-      "name": "Salty Waves",
-      "url": "https://open.spotify.com/track/2aRy7pklD5hTboN2N8TbCm"
-    },
-    {
-      "added_at": "2026-04-02 18:24:59",
-      "album": {
         "name": "The Wave Sleep Machine",
         "url": "https://open.spotify.com/album/7iicR5jDirO7didbpr2O8O"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 160850,
       "name": "Soothing Waves",
       "url": "https://open.spotify.com/track/3afgb2bRHdcpGgssbzd2kv"
+    },
+    {
+      "added_at": "2026-04-02 18:24:59",
+      "album": {
+        "name": "Salty Waves",
+        "url": "https://open.spotify.com/album/69F69VuU2LQCaTp3U0hyoV"
+      },
+      "artists": [
+        {
+          "name": "AQUELLE",
+          "url": "https://open.spotify.com/artist/6QpxjwGg7Ni071gSexGP0j"
+        }
+      ],
+      "duration_ms": 157367,
+      "name": "Salty Waves",
+      "url": "https://open.spotify.com/track/2aRy7pklD5hTboN2N8TbCm"
     },
     {
       "added_at": "2026-04-02 18:24:59",
@@ -1099,22 +1099,6 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
-        "name": "Dockland Sunset Waves",
-        "url": "https://open.spotify.com/album/4L8vYWebv1XnR16mbA5Q2T"
-      },
-      "artists": [
-        {
-          "name": "Aurise",
-          "url": "https://open.spotify.com/artist/2hxzpIVNlctBSHKs4aUZkP"
-        }
-      ],
-      "duration_ms": 131480,
-      "name": "Dockland Sunset Waves",
-      "url": "https://open.spotify.com/track/1zOgdESmxPLNHqr5WNf04R"
-    },
-    {
-      "added_at": "2026-04-02 18:24:59",
-      "album": {
         "name": "Comforting Nature Surroundings",
         "url": "https://open.spotify.com/album/4hA6mOS4qU0wPQJTsQGM5O"
       },
@@ -1127,6 +1111,22 @@
       "duration_ms": 900000,
       "name": "Aussie Coastline Waves",
       "url": "https://open.spotify.com/track/4LUcbkGX2c1lqCt9UxTypD"
+    },
+    {
+      "added_at": "2026-04-02 18:24:59",
+      "album": {
+        "name": "Dockland Sunset Waves",
+        "url": "https://open.spotify.com/album/4L8vYWebv1XnR16mbA5Q2T"
+      },
+      "artists": [
+        {
+          "name": "Aurise",
+          "url": "https://open.spotify.com/artist/2hxzpIVNlctBSHKs4aUZkP"
+        }
+      ],
+      "duration_ms": 131480,
+      "name": "Dockland Sunset Waves",
+      "url": "https://open.spotify.com/track/1zOgdESmxPLNHqr5WNf04R"
     },
     {
       "added_at": "2026-04-02 18:24:59",
@@ -1163,6 +1163,22 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
+        "name": "Tropical Ocean Wave Dreams",
+        "url": "https://open.spotify.com/album/4aW0CgnkvlMpfukTxLDb3u"
+      },
+      "artists": [
+        {
+          "name": "Seas of Dreams",
+          "url": "https://open.spotify.com/artist/3LBTs7b0sQ2EOsCmD20Aat"
+        }
+      ],
+      "duration_ms": 183677,
+      "name": "Tropical Waves",
+      "url": "https://open.spotify.com/track/0WD5QogTrTyL2yib8iVCsQ"
+    },
+    {
+      "added_at": "2026-04-02 18:24:59",
+      "album": {
         "name": "Sound of the lake",
         "url": "https://open.spotify.com/album/16h5uf6Verc3wpOK1leYyw"
       },
@@ -1195,22 +1211,6 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
-        "name": "Tropical Ocean Wave Dreams",
-        "url": "https://open.spotify.com/album/4aW0CgnkvlMpfukTxLDb3u"
-      },
-      "artists": [
-        {
-          "name": "Seas of Dreams",
-          "url": "https://open.spotify.com/artist/3LBTs7b0sQ2EOsCmD20Aat"
-        }
-      ],
-      "duration_ms": 183677,
-      "name": "Tropical Waves",
-      "url": "https://open.spotify.com/track/0WD5QogTrTyL2yib8iVCsQ"
-    },
-    {
-      "added_at": "2026-04-02 18:24:59",
-      "album": {
         "name": "The Sound Of The Maldives",
         "url": "https://open.spotify.com/album/0XQVlEc0Ubaln9dh6EpfXB"
       },
@@ -1227,22 +1227,6 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
-        "name": "Dancing Waves",
-        "url": "https://open.spotify.com/album/0bkdQzer9UrT5r6qNccPX4"
-      },
-      "artists": [
-        {
-          "name": "The Sound Designers",
-          "url": "https://open.spotify.com/artist/5fW4vA2xSDXwdSopSVrerj"
-        }
-      ],
-      "duration_ms": 127517,
-      "name": "Siren Song",
-      "url": "https://open.spotify.com/track/0Nbv8OsfLzp8GAGGXMrSm0"
-    },
-    {
-      "added_at": "2026-04-02 18:24:59",
-      "album": {
         "name": "Wuthering Lochs",
         "url": "https://open.spotify.com/album/4vLzq2D9GTVMz6t1qUFSWZ"
       },
@@ -1255,6 +1239,22 @@
       "duration_ms": 243750,
       "name": "Wuthering Lochs",
       "url": "https://open.spotify.com/track/1v2amRtEhw1hnkrkv1HfrO"
+    },
+    {
+      "added_at": "2026-04-02 18:24:59",
+      "album": {
+        "name": "Dancing Waves",
+        "url": "https://open.spotify.com/album/0bkdQzer9UrT5r6qNccPX4"
+      },
+      "artists": [
+        {
+          "name": "The Sound Designers",
+          "url": "https://open.spotify.com/artist/5fW4vA2xSDXwdSopSVrerj"
+        }
+      ],
+      "duration_ms": 127517,
+      "name": "Siren Song",
+      "url": "https://open.spotify.com/track/0Nbv8OsfLzp8GAGGXMrSm0"
     },
     {
       "added_at": "2026-04-02 18:24:59",
@@ -1291,22 +1291,6 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
-        "name": "Calm Sounds of Nature",
-        "url": "https://open.spotify.com/album/62DcRTqJiZFfQuPv3ZvPTE"
-      },
-      "artists": [
-        {
-          "name": "Earthlite",
-          "url": "https://open.spotify.com/artist/6Pu5E98JgFYXOEa7qPFX1p"
-        }
-      ],
-      "duration_ms": 192000,
-      "name": "White Sand (Ocean)",
-      "url": "https://open.spotify.com/track/7Cc199uIoKo3YoCrV6dp3p"
-    },
-    {
-      "added_at": "2026-04-02 18:24:59",
-      "album": {
         "name": "Thai Beach Chill",
         "url": "https://open.spotify.com/album/7x8gFJ5nkJS1mf5chINJ7O"
       },
@@ -1319,6 +1303,22 @@
       "duration_ms": 179220,
       "name": "Thai Beach Chill - Waves",
       "url": "https://open.spotify.com/track/3GRvbmUuO1ePIlQcl9xYwH"
+    },
+    {
+      "added_at": "2026-04-02 18:24:59",
+      "album": {
+        "name": "Calm Sounds of Nature",
+        "url": "https://open.spotify.com/album/62DcRTqJiZFfQuPv3ZvPTE"
+      },
+      "artists": [
+        {
+          "name": "Earthlite",
+          "url": "https://open.spotify.com/artist/6Pu5E98JgFYXOEa7qPFX1p"
+        }
+      ],
+      "duration_ms": 192000,
+      "name": "White Sand (Ocean)",
+      "url": "https://open.spotify.com/track/7Cc199uIoKo3YoCrV6dp3p"
     },
     {
       "added_at": "2026-04-02 18:24:59",
@@ -1387,18 +1387,18 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
-        "name": "Calm Cape Cod Waves",
-        "url": "https://open.spotify.com/album/3iAgd8RnNx0dQP9wAJmAKA"
+        "name": "Shoreline Relaxation",
+        "url": "https://open.spotify.com/album/1ChJEhoIieZNQVTL4QDMWI"
       },
       "artists": [
         {
-          "name": "Shoreline Sounds",
-          "url": "https://open.spotify.com/artist/1AHEZC4lubUe98hmgYLxqw"
+          "name": "Coastal Sounds",
+          "url": "https://open.spotify.com/artist/249TyuYTmZtXB1yC90nGGx"
         }
       ],
-      "duration_ms": 129285,
-      "name": "Yarmouth Waves",
-      "url": "https://open.spotify.com/track/4wjwyLjHlji1vV5Pardr1I"
+      "duration_ms": 206830,
+      "name": "Shoreline Relaxation",
+      "url": "https://open.spotify.com/track/7BMTFhnhCu0pP0Z1ADGLTj"
     },
     {
       "added_at": "2026-04-02 18:24:59",
@@ -1415,6 +1415,22 @@
       "duration_ms": 134167,
       "name": "By The Shoreline",
       "url": "https://open.spotify.com/track/2VkKUptS25Jx7DNhE1RGMk"
+    },
+    {
+      "added_at": "2026-04-02 18:24:59",
+      "album": {
+        "name": "Calm Cape Cod Waves",
+        "url": "https://open.spotify.com/album/3iAgd8RnNx0dQP9wAJmAKA"
+      },
+      "artists": [
+        {
+          "name": "Shoreline Sounds",
+          "url": "https://open.spotify.com/artist/1AHEZC4lubUe98hmgYLxqw"
+        }
+      ],
+      "duration_ms": 129285,
+      "name": "Yarmouth Waves",
+      "url": "https://open.spotify.com/track/4wjwyLjHlji1vV5Pardr1I"
     },
     {
       "added_at": "2026-04-02 18:24:59",
@@ -1483,18 +1499,18 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
-        "name": "Shoreline Relaxation",
-        "url": "https://open.spotify.com/album/1ChJEhoIieZNQVTL4QDMWI"
+        "name": "Lake Recordings",
+        "url": "https://open.spotify.com/album/4aUwLPY82bIpgEiS74liYU"
       },
       "artists": [
         {
-          "name": "Coastal Sounds",
-          "url": "https://open.spotify.com/artist/249TyuYTmZtXB1yC90nGGx"
+          "name": "Dam Lactus",
+          "url": "https://open.spotify.com/artist/7aL47Er9qotBa0Px3VFPCU"
         }
       ],
-      "duration_ms": 206830,
-      "name": "Shoreline Relaxation",
-      "url": "https://open.spotify.com/track/7BMTFhnhCu0pP0Z1ADGLTj"
+      "duration_ms": 194000,
+      "name": "Akaw Waves",
+      "url": "https://open.spotify.com/track/1fjfHkyWBlTYAdQrqxJzon"
     },
     {
       "added_at": "2026-04-02 18:24:59",
@@ -1515,22 +1531,6 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
-        "name": "Lake Recordings",
-        "url": "https://open.spotify.com/album/4aUwLPY82bIpgEiS74liYU"
-      },
-      "artists": [
-        {
-          "name": "Dam Lactus",
-          "url": "https://open.spotify.com/artist/7aL47Er9qotBa0Px3VFPCU"
-        }
-      ],
-      "duration_ms": 194000,
-      "name": "Akaw Waves",
-      "url": "https://open.spotify.com/track/1fjfHkyWBlTYAdQrqxJzon"
-    },
-    {
-      "added_at": "2026-04-02 18:24:59",
-      "album": {
         "name": "Seaways",
         "url": "https://open.spotify.com/album/3EqfAkgG3ds9GqazWU9JvG"
       },
@@ -1543,22 +1543,6 @@
       "duration_ms": 170986,
       "name": "Low Tide Bliss",
       "url": "https://open.spotify.com/track/6fulxWG1wkZi0vN4FZE6r3"
-    },
-    {
-      "added_at": "2026-04-02 18:24:59",
-      "album": {
-        "name": "Rolling Waves",
-        "url": "https://open.spotify.com/album/35Iaiy3iZyG2GEM0XCxH4f"
-      },
-      "artists": [
-        {
-          "name": "Sound Geeks",
-          "url": "https://open.spotify.com/artist/4OVXlYamgikr5bet2Cnwcg"
-        }
-      ],
-      "duration_ms": 187622,
-      "name": "Rolling Waves 2",
-      "url": "https://open.spotify.com/track/5I9DutM1NPBbaz4km3D3ks"
     },
     {
       "added_at": "2026-04-02 18:24:59",
@@ -1591,6 +1575,22 @@
       "duration_ms": 181301,
       "name": "Bay Waves on Rocks and Sand",
       "url": "https://open.spotify.com/track/4VcdO0QFQlTdrOsw6bgRgS"
+    },
+    {
+      "added_at": "2026-04-02 18:24:59",
+      "album": {
+        "name": "Rolling Waves",
+        "url": "https://open.spotify.com/album/35Iaiy3iZyG2GEM0XCxH4f"
+      },
+      "artists": [
+        {
+          "name": "Sound Geeks",
+          "url": "https://open.spotify.com/artist/4OVXlYamgikr5bet2Cnwcg"
+        }
+      ],
+      "duration_ms": 187622,
+      "name": "Rolling Waves 2",
+      "url": "https://open.spotify.com/track/5I9DutM1NPBbaz4km3D3ks"
     },
     {
       "added_at": "2026-04-02 18:24:59",
@@ -1803,22 +1803,6 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
-        "name": "Natural Waves",
-        "url": "https://open.spotify.com/album/7i5eJTVsEEYbeo8ePJ4B3y"
-      },
-      "artists": [
-        {
-          "name": "Super Natural",
-          "url": "https://open.spotify.com/artist/01bfsddtGYcZOQLOB4ZVlU"
-        }
-      ],
-      "duration_ms": 145000,
-      "name": "At The Beach",
-      "url": "https://open.spotify.com/track/7tIOQYgxPAxvHOlofTIVSP"
-    },
-    {
-      "added_at": "2026-04-02 18:24:59",
-      "album": {
         "name": "Qu'il y Ait Des Vagues",
         "url": "https://open.spotify.com/album/0OttF9JysaBodtfNJ5fG9i"
       },
@@ -1831,6 +1815,22 @@
       "duration_ms": 136719,
       "name": "Vagues De La Jungle",
       "url": "https://open.spotify.com/track/0DSSSqwzXdMntOzeWBpGex"
+    },
+    {
+      "added_at": "2026-04-02 18:24:59",
+      "album": {
+        "name": "Natural Waves",
+        "url": "https://open.spotify.com/album/7i5eJTVsEEYbeo8ePJ4B3y"
+      },
+      "artists": [
+        {
+          "name": "Super Natural",
+          "url": "https://open.spotify.com/artist/01bfsddtGYcZOQLOB4ZVlU"
+        }
+      ],
+      "duration_ms": 145000,
+      "name": "At The Beach",
+      "url": "https://open.spotify.com/track/7tIOQYgxPAxvHOlofTIVSP"
     },
     {
       "added_at": "2026-04-02 18:24:59",
@@ -1883,22 +1883,6 @@
     {
       "added_at": "2026-04-02 18:24:59",
       "album": {
-        "name": "Poseidon\u2019s Call",
-        "url": "https://open.spotify.com/album/09TnxQyb1zOdbj3RQAdgNj"
-      },
-      "artists": [
-        {
-          "name": "NATURE INSIDE",
-          "url": "https://open.spotify.com/artist/1mXiirmsHDgQGzDIx3xaJO"
-        }
-      ],
-      "duration_ms": 189116,
-      "name": "Poseidon\u2019s Call",
-      "url": "https://open.spotify.com/track/3AOnJbjhlaDOCssENv8o1W"
-    },
-    {
-      "added_at": "2026-04-02 18:24:59",
-      "album": {
         "name": "Lullaby Waves",
         "url": "https://open.spotify.com/album/4heWfxzUYEryrwDSiTOFiv"
       },
@@ -1911,6 +1895,22 @@
       "duration_ms": 125573,
       "name": "Country Side Waves",
       "url": "https://open.spotify.com/track/3RCJ9ZPvM1sbZ1uSwlEgyH"
+    },
+    {
+      "added_at": "2026-04-02 18:24:59",
+      "album": {
+        "name": "Poseidon\u2019s Call",
+        "url": "https://open.spotify.com/album/09TnxQyb1zOdbj3RQAdgNj"
+      },
+      "artists": [
+        {
+          "name": "NATURE INSIDE",
+          "url": "https://open.spotify.com/artist/1mXiirmsHDgQGzDIx3xaJO"
+        }
+      ],
+      "duration_ms": 189116,
+      "name": "Poseidon\u2019s Call",
+      "url": "https://open.spotify.com/track/3AOnJbjhlaDOCssENv8o1W"
     },
     {
       "added_at": "2026-04-02 18:24:59",

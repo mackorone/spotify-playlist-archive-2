@@ -4207,6 +4207,28 @@
     },
     {
       "album": {
+        "name": "BARRA (TuRut Tu)",
+        "url": "https://open.spotify.com/album/2hjE2k9fmJMtZeUd5pPnR5"
+      },
+      "artists": [
+        {
+          "name": "Lella Fadda",
+          "url": "https://open.spotify.com/artist/2yV4zQzvNPMyHncf60u9sr"
+        },
+        {
+          "name": "Yovel",
+          "url": "https://open.spotify.com/artist/3T9jmRxEug5S7ufkL3xAaD"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153096,
+      "name": "BARRA (TuRut Tu)",
+      "url": "https://open.spotify.com/track/7AhNMVTi06ZYIelcA8P5fy"
+    },
+    {
+      "album": {
         "name": "Baseeb El Donia",
         "url": "https://open.spotify.com/album/3HDTqcv00LpIwQEys88c0Z"
       },

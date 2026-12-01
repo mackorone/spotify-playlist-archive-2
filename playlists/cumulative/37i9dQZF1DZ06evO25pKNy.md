@@ -2,7 +2,7 @@
 
 ### [This Is Los Hijos De Garcia](https://open.spotify.com/playlist/37i9dQZF1DZ06evO25pKNy)
 
-> This is Los Hijos De Garcia\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 81 songs - 3 hr 57 min
 

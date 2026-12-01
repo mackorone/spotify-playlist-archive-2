@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3kGugw6rkGcCPd6CnybCWP.md) - [plain]
 
 > Celebrating individuality within independent music
 
-[The Mushy Pea](https://open.spotify.com/user/1139243362) - 1,158 likes - 97 songs - 5 hr 33 min
+[The Mushy Pea](https://open.spotify.com/user/1139243362) - 1,157 likes - 99 songs - 5 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -105,5 +105,7 @@ pretty - [cumulative](/playlists/cumulative/3kGugw6rkGcCPd6CnybCWP.md) - [plain]
 | 95 | [Isnt It Beautiful](https://open.spotify.com/track/4YZMVe3BVBcZSwxJ2AMDen) | [Bruce Derby](https://open.spotify.com/artist/3L7v52f5rkuzgDWI2BIhJl) | [Isnt It Beautiful](https://open.spotify.com/album/3dnxEjKCOViLHS9qm9omx0) | 3:37 |
 | 96 | [Sacrifice](https://open.spotify.com/track/46UHppFKdvYRKKtn4ibXox) | [MAEVE](https://open.spotify.com/artist/3DNFhvW8CCWslJ8idXFwgn) | [Sacrifice](https://open.spotify.com/album/3a9z2mt1DIO1nGOneaIiSE) | 5:18 |
 | 97 | [El blues de la alfombra](https://open.spotify.com/track/1kCzTF1Jrs2obY25ni4khc) | [Heberto José Borjas](https://open.spotify.com/artist/23T2ntMA44RkXCo7Ez67cj) | [Las cuerdas de Poché](https://open.spotify.com/album/4zDdcvw8AEQ47IEqdEza8c) | 6:08 |
+| 98 | [the way life sounded](https://open.spotify.com/track/4Vq8X0GDE0gDO6R4lpR5aI) | [alex bosworth](https://open.spotify.com/artist/4j3liqhuV6mb2SUq3wkIkp) | [the way life sounded](https://open.spotify.com/album/16OHsbmi9oqPMh3WMXsgn8) | 3:23 |
+| 99 | [Soar](https://open.spotify.com/track/52y5hX6zH80tPjW2OPTNID) | [Indi Faulkner](https://open.spotify.com/artist/7AETAXt2VZjJIf8axgm6GZ) | [Soar](https://open.spotify.com/album/6PBHBDjEWFFWVb9pnvjvFU) | 3:31 |
 
-Snapshot ID: `AAAQeS1v4W6cBBHqEtVtZeka/oCE258P`
+Snapshot ID: `AAAQe0cKsIVQizewDB/dHAutTufkdQcQ`

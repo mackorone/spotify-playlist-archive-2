@@ -4,7 +4,7 @@
 
 > The new wave of alternative, genre\-bending and creative afro fusion music: Zaylevelten
 
-1,213 songs - 2 day 9 hr 52 min
+1,214 songs - 2 day 9 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -434,7 +434,7 @@
 | [Gorilla](https://open.spotify.com/track/4aVaZe9w1fWrGERmJKPzsk) | [BANTU](https://open.spotify.com/artist/2FIlpbCgw3KsywBZzuPU1H), [Jesse Jagz](https://open.spotify.com/artist/30N9JY1VoDikz8Czs2TKtT) | [Gorilla](https://open.spotify.com/album/4a0B0u4XNJ80uqh3k7lmKf) | 4:09 | 2026-05-15 | 2026-07-03 |
 | [Got It All](https://open.spotify.com/track/794KmE0jWI1xz863Wyt9Sk) | [Dessireé](https://open.spotify.com/artist/56oWbpiLZ9gyUqOStbymZV) | [Got It All](https://open.spotify.com/album/6DUi4rdQIPhnVsIuYDvLtv) | 2:59 | 2024-10-12 | 2025-06-28 |
 | [Graveyard Freestyle](https://open.spotify.com/track/3RjRA6hxS5aC4Vnra5dSVu) | [yurmomsboifrend](https://open.spotify.com/artist/3FquFbbyMyV9NW1PFKBtPn), [Cleffy](https://open.spotify.com/artist/0Dd84sfPxs6Aj0PjlCM1P7) | [Graveyard Freestyle](https://open.spotify.com/album/5K3b5HF1P2sAHS1Mx6oNFP) | 2:24 | 2023-11-17 | 2023-11-24 |
-| [Greedy](https://open.spotify.com/track/5cAMVFzVl7GqwZSrZkShoE) | [Nonso Amadi](https://open.spotify.com/artist/6pOz4M7D8ENqfLSFvciEuV) | [Greedy](https://open.spotify.com/album/5o0ihDGjIdUQIafvtiDek1) | 2:45 | 2026-02-20 |  |
+| [Greedy](https://open.spotify.com/track/5cAMVFzVl7GqwZSrZkShoE) | [Nonso Amadi](https://open.spotify.com/artist/6pOz4M7D8ENqfLSFvciEuV) | [Greedy](https://open.spotify.com/album/5o0ihDGjIdUQIafvtiDek1) | 2:45 | 2026-02-20 | 2026-12-01 |
 | [Green Light \(feat\. Brazy & Maleigh Zan\)](https://open.spotify.com/track/0qdXgKaog8kQxgF573XIcJ) | [Saràh Phenom](https://open.spotify.com/artist/7M5MhGj44O2JkQbMfNSc8G), [Maleigh Zan](https://open.spotify.com/artist/5RsL9iCp9pZFA6Kw7qqYAG), [brazy](https://open.spotify.com/artist/5qdXUxsjbP0UAig0CtqO5b) | [Green Light \(feat\. Brazy & Maleigh Zan\)](https://open.spotify.com/album/4K5dyyoPwTGgeMiTDIj3lO) | 2:34 | 2026-06-12 | 2026-07-31 |
 | [green mile](https://open.spotify.com/track/3tT9tgQ5VaobAVITOyOr8S) | [Baves O](https://open.spotify.com/artist/42tS8RFwfqTZFuyW0FrPIs) | [Are You With Me!](https://open.spotify.com/album/6efiIGTRyuGuHLliDvpX49) | 1:25 | 2026-06-12 | 2026-07-03 |
 | [Grindin'](https://open.spotify.com/track/3XrvEifl0hIzgBGUa5jBLS) | [Clipse](https://open.spotify.com/artist/2J257euzcjnDLipsyJH3F2) | [Lord Willin'](https://open.spotify.com/album/1Q83nQO2QG81TVa10hW7LX) | 4:24 | 2024-03-21 | 2024-03-25 |
@@ -751,6 +751,7 @@
 | [No Matter the Mood](https://open.spotify.com/track/5tDNRu9BCMdr2reYK0rglL) | [ORCH](https://open.spotify.com/artist/1AFgd7pALRI6JUb0CAlt4k) | [No Matter the Mood](https://open.spotify.com/album/2kKrgDp4FT0nvruS3hQ8Ne) | 2:00 | 2025-11-07 | 2025-12-25 |
 | [No Ordinary Love](https://open.spotify.com/track/1oaaSrDJimABpOdCEbw2DJ) | [Sade](https://open.spotify.com/artist/47zz7sob9NUcODy0BTDvKx) | [Love Deluxe](https://open.spotify.com/album/2PfGKHtqEX58bHtkQxJnWG) | 7:20 | 2024-03-21 | 2024-03-25 |
 | [No Problems](https://open.spotify.com/track/5CEjDNYlE2T2iBrQRN3PAU) | [Watermelon Boy](https://open.spotify.com/artist/12Undz1Xa4IdpGbHLz3THy), [BRYAN THE MENSAH](https://open.spotify.com/artist/2zsThoavhdt8NBt6OQLfw2) | [No Problems](https://open.spotify.com/album/00sJzGSZ3HFZ2OphYKcJ1M) | 2:36 | 2022-08-12 | 2022-08-19 |
+| [No Stylist](https://open.spotify.com/track/0MmquwEJ2BPZOCWfuV0IfT) | [Egertton](https://open.spotify.com/artist/4Hz1UttsadDCW4xA41XKoV), [YKB](https://open.spotify.com/artist/2f8rjDwhSy9IDL6sB6BEEE), [Gimba](https://open.spotify.com/artist/6ce9dKPssK7XOIyar9S4vK), [Twitchpapi](https://open.spotify.com/artist/5kZxf4lsVpHE9AnLqUpmpZ) | [No Stylist](https://open.spotify.com/album/7ErtK2uvBc6xxUFfq50ejO) | 2:53 | 2026-11-27 |  |
 | [No Wam](https://open.spotify.com/track/2k5PoyzxiOwyfvgDn8Jitp) | [UCHE](https://open.spotify.com/artist/2btRDq0MHpAfXJREWx4Xzs) | [No Wam](https://open.spotify.com/album/1r7kH9IJZp5u7r4LlWIjIo) | 3:07 | 2024-09-20 | 2025-01-17 |
 | [Nobody Like You](https://open.spotify.com/track/51HIK8KrvGlP0ibrOtjgbL) | [móst](https://open.spotify.com/artist/66S3gR4KK28YJ4X45xNdRp), [Shayo Davids](https://open.spotify.com/artist/5iq9xZgHRSltyOnP0ag1X9) | [Nobody Like You](https://open.spotify.com/album/7pMnBN0NUqsdOCl8bejYkV) | 2:14 | 2022-04-28 | 2022-07-23 |
 | [NOK'D](https://open.spotify.com/track/6FANB5EYbYDAHaRCFS0leM) | [Teezee](https://open.spotify.com/artist/6qgNjbWXJ9mbqKwznBLj5B), [DETO BLACK](https://open.spotify.com/artist/2Hgj50QKDLwDTRjb42hRIT) | [NOK'D](https://open.spotify.com/album/3jr1hQURRkuTqJPGzQi4VZ) | 1:43 | 2022-02-03 | 2022-04-29 |

@@ -4,19 +4,19 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXfgo3OOonqa.md) - [plain]
 
 > håll det 100.
 
-[Spotify](https://open.spotify.com/user/spotify) - 438,938 likes - 100 songs - 4 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 438,893 likes - 100 songs - 4 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [VI ELLER DOM](https://open.spotify.com/track/38ijhDKtZASYcIDXZ2en18) | [Blizzy](https://open.spotify.com/artist/4tSx9oXscGCVaVXEhH86qp) | [VI ELLER DOM](https://open.spotify.com/album/2PDkBDQ799jgiofIbQnynm) | 2:13 |
-| 2 | [2 LATE](https://open.spotify.com/track/31wgs2TkbJoJ4zbIk5dXD7) | [Lekaye](https://open.spotify.com/artist/1ex9QsvTSM6iNuLh1lkJUM), [Shiro](https://open.spotify.com/artist/2r9JAY6ISvp0VvZsT6cBJo) | [V](https://open.spotify.com/album/4JSunZf7nyJYDmQEumhSgH) | 2:10 |
-| 3 | [Industrin](https://open.spotify.com/track/0mqTeyEHQLBVL0z3P8UFaP) | [N1cho](https://open.spotify.com/artist/2oYxnEf9p7RUIeDVo3y13y), [Le Bandit](https://open.spotify.com/artist/2TZHEsA6cWPgEVUsrEt4IQ) | [2 Tracks](https://open.spotify.com/album/305IVpWnDK62FzFxiv8pct) | 2:25 |
-| 4 | [19](https://open.spotify.com/track/1fdfrnUKu6YrVk9NTQnXkx) | [25](https://open.spotify.com/artist/0LVDX2sdKpfXwVmy52HLAc) | [19](https://open.spotify.com/album/2mUG540ZbHkdRgbklLoYHM) | 2:32 |
-| 5 | [Sentimental](https://open.spotify.com/track/4ozL0w3lGQzUjTLjrZn5hO) | [Ninety](https://open.spotify.com/artist/2tl3YeeRX4B0j3RbGRVBcD) | [Sentimental](https://open.spotify.com/album/2YYB42FrQCldIqAeWAmm09) | 2:15 |
-| 6 | [Pretty Girls](https://open.spotify.com/track/574QVsUAURp18pDY6vWHsg) | [Jireel](https://open.spotify.com/artist/2EWsHDexsSInArfFkhA2i6) | [Pretty Girls](https://open.spotify.com/album/0LYJEgEheO8Q7HGZvE3Zw8) | 2:33 |
-| 7 | [KJU](https://open.spotify.com/track/12ij2t4HgHF1AR9YV6HjzN) | [T.G Boogie](https://open.spotify.com/artist/1PVxZM6C1jxLDUNJAEVX6d), [ZUUZ](https://open.spotify.com/artist/0sgVdVG2hRMx0wAkH023cx) | [KJU](https://open.spotify.com/album/6mCZlW4KGCgQ9w4lalsbYg) | 2:26 |
-| 8 | [Lockdown](https://open.spotify.com/track/2RMvZ1zsZ2IeGEooRm4IY2) | [N1cho](https://open.spotify.com/artist/2oYxnEf9p7RUIeDVo3y13y), [Le Bandit](https://open.spotify.com/artist/2TZHEsA6cWPgEVUsrEt4IQ) | [2 Tracks](https://open.spotify.com/album/305IVpWnDK62FzFxiv8pct) | 3:11 |
-| 9 | [Mia salvezza](https://open.spotify.com/track/1hzfBimLG6wYrZX8M6ugg8) | [Owen](https://open.spotify.com/artist/0Q5gLNKbp5mpfEvquAaHCl) | [Mia salvezza](https://open.spotify.com/album/7HWOF9ZYh8LWaeRhvJcNMB) | 3:07 |
+| 1 | [2 LATE](https://open.spotify.com/track/31wgs2TkbJoJ4zbIk5dXD7) | [Lekaye](https://open.spotify.com/artist/1ex9QsvTSM6iNuLh1lkJUM), [Shiro](https://open.spotify.com/artist/2r9JAY6ISvp0VvZsT6cBJo) | [V](https://open.spotify.com/album/4JSunZf7nyJYDmQEumhSgH) | 2:10 |
+| 2 | [VI ELLER DOM](https://open.spotify.com/track/38ijhDKtZASYcIDXZ2en18) | [Blizzy](https://open.spotify.com/artist/4tSx9oXscGCVaVXEhH86qp) | [VI ELLER DOM](https://open.spotify.com/album/2PDkBDQ799jgiofIbQnynm) | 2:13 |
+| 3 | [Sentimental](https://open.spotify.com/track/4ozL0w3lGQzUjTLjrZn5hO) | [Ninety](https://open.spotify.com/artist/2tl3YeeRX4B0j3RbGRVBcD) | [Sentimental](https://open.spotify.com/album/2YYB42FrQCldIqAeWAmm09) | 2:15 |
+| 4 | [KJU](https://open.spotify.com/track/12ij2t4HgHF1AR9YV6HjzN) | [T.G Boogie](https://open.spotify.com/artist/1PVxZM6C1jxLDUNJAEVX6d), [ZUUZ](https://open.spotify.com/artist/0sgVdVG2hRMx0wAkH023cx) | [KJU](https://open.spotify.com/album/6mCZlW4KGCgQ9w4lalsbYg) | 2:26 |
+| 5 | [19](https://open.spotify.com/track/1fdfrnUKu6YrVk9NTQnXkx) | [25](https://open.spotify.com/artist/0LVDX2sdKpfXwVmy52HLAc) | [19](https://open.spotify.com/album/2mUG540ZbHkdRgbklLoYHM) | 2:32 |
+| 6 | [Industrin](https://open.spotify.com/track/0mqTeyEHQLBVL0z3P8UFaP) | [N1cho](https://open.spotify.com/artist/2oYxnEf9p7RUIeDVo3y13y), [Le Bandit](https://open.spotify.com/artist/2TZHEsA6cWPgEVUsrEt4IQ), [Sweyway](https://open.spotify.com/artist/3veI5u4GYyO4Fdmykejp4a) | [2 Tracks](https://open.spotify.com/album/305IVpWnDK62FzFxiv8pct) | 2:25 |
+| 7 | [Mia salvezza](https://open.spotify.com/track/1hzfBimLG6wYrZX8M6ugg8) | [Owen](https://open.spotify.com/artist/0Q5gLNKbp5mpfEvquAaHCl) | [Mia salvezza](https://open.spotify.com/album/7HWOF9ZYh8LWaeRhvJcNMB) | 3:07 |
+| 8 | [Pretty Girls](https://open.spotify.com/track/574QVsUAURp18pDY6vWHsg) | [Jireel](https://open.spotify.com/artist/2EWsHDexsSInArfFkhA2i6) | [Pretty Girls](https://open.spotify.com/album/0LYJEgEheO8Q7HGZvE3Zw8) | 2:33 |
+| 9 | [Lockdown](https://open.spotify.com/track/2RMvZ1zsZ2IeGEooRm4IY2) | [N1cho](https://open.spotify.com/artist/2oYxnEf9p7RUIeDVo3y13y), [Le Bandit](https://open.spotify.com/artist/2TZHEsA6cWPgEVUsrEt4IQ) | [2 Tracks](https://open.spotify.com/album/305IVpWnDK62FzFxiv8pct) | 3:11 |
 | 10 | [REWIND](https://open.spotify.com/track/02vPAWRFArjvThqqh6fT2Z) | [DANO](https://open.spotify.com/artist/1qid2RAqbRe7NvZ8tCxbOS) | [REWIND](https://open.spotify.com/album/5SbKhDccX7N6nVWeaGzaDk) | 2:04 |
 | 11 | [Ma Luna](https://open.spotify.com/track/7oASECnDogzGWgVL3bRulT) | [LaStreet](https://open.spotify.com/artist/3mtBkhDY1zfMwTeUJxLRZj) | [Ma Luna](https://open.spotify.com/album/3dhO5T1fYHWoqP5Kv9EI7n) | 2:23 |
 | 12 | [TILLBAKA](https://open.spotify.com/track/6RKxx70AYa5uSEZOJ0ikLR) | [GG](https://open.spotify.com/artist/5NxuYq2W1QB6qpPxNYVumI) | [TILLBAKA](https://open.spotify.com/album/6IgRNtK31Wud88GcTFievx) | 2:43 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXfgo3OOonqa.md) - [plain]
 | 99 | [Blänker](https://open.spotify.com/track/5MCuFprUbIF7Q9LU5Dup9j) | [Y4ska](https://open.spotify.com/artist/6E4YKq2KF72sNDThe2TaE8), [Dizzy](https://open.spotify.com/artist/7lKk7yXNockkDjhb1GCeOy), [ROMANOS](https://open.spotify.com/artist/5GT8ltnqVPe7Zf8Ynrb5mV) | [Blänker](https://open.spotify.com/album/2pIkUe8zZyP2lWzjEM5HdR) | 1:41 |
 | 100 | [pompeii](https://open.spotify.com/track/5Zoojk4bL1IuEtIXMAPcQz) | [Shiro](https://open.spotify.com/artist/2r9JAY6ISvp0VvZsT6cBJo) | [pompeii](https://open.spotify.com/album/7EA5RpqKTYnM3LL1Hg4Khp) | 2:42 |
 
-Snapshot ID: `AAAAAGDb7uYNrTSS2kGrd8cF7BaiDZD8`
+Snapshot ID: `AAAAALH77TRy81YsScwLHbPUSTk3tP/S`

@@ -2,7 +2,7 @@
 
 ### [This Is New Found Glory](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2uxwRi)
 
-> This is New Found Glory\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 114 songs - 6 hr 15 min
 

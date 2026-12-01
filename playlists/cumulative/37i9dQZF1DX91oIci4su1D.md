@@ -4,7 +4,7 @@
 
 > DJ HEARTSTRING album is finally outtttt 💘
 
-1,405 songs - 3 day 11 hr 42 min
+1,406 songs - 3 day 11 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -353,7 +353,7 @@
 | [Echoes of Light](https://open.spotify.com/track/6E0Hs3MqwdTg3ffd61mNCg) | [Alessandra Roncone](https://open.spotify.com/artist/7tGyfFJ7b1VYAeQISUoz6p) | [Echoes of Light](https://open.spotify.com/album/2jsEJpyLXvBjcxroM6E18A) | 3:48 | 2026-03-20 | 2026-07-24 |
 | [Echoscape](https://open.spotify.com/track/3wZf8Lq01UPAMqaFlpBCHd) | [Stoneface & Terminal](https://open.spotify.com/artist/3Mqc1pY8uwTjUiW0womxWk) | [Echoscape](https://open.spotify.com/album/3EPlp71dkJS4jxatZeBdTJ) | 3:48 | 2025-05-16 | 2025-09-27 |
 | [Eclipse](https://open.spotify.com/track/41n2LjHSyjiBtc0wV6GPpn) | [Talla 2XLC](https://open.spotify.com/artist/4cc7cII4mEQqKtczWKQVjJ), [Alessandra Roncone](https://open.spotify.com/artist/7tGyfFJ7b1VYAeQISUoz6p), [Madwave](https://open.spotify.com/artist/4SVLgYHQlzn7USfkcWFmsh) | [Eclipse](https://open.spotify.com/album/5RimnDa07WmMJcI0WESfrh) | 4:12 | 2022-04-29 | 2022-05-08 |
-| [Eclipsed By You](https://open.spotify.com/track/2Kv90dB4Bc0nXScJcQVc2C) | [HALIENE](https://open.spotify.com/artist/1sKIizVYeHkGy7Tjmn9QRj), [Ilan Bluestone](https://open.spotify.com/artist/1yoZuH2j43vVSWsOwYuQyn) | [Eclipsed By You](https://open.spotify.com/album/6GXYZFNGrahhCloUbWFpC5) | 3:56 | 2026-04-03 |  |
+| [Eclipsed By You](https://open.spotify.com/track/2Kv90dB4Bc0nXScJcQVc2C) | [HALIENE](https://open.spotify.com/artist/1sKIizVYeHkGy7Tjmn9QRj), [Ilan Bluestone](https://open.spotify.com/artist/1yoZuH2j43vVSWsOwYuQyn) | [Eclipsed By You](https://open.spotify.com/album/6GXYZFNGrahhCloUbWFpC5) | 3:56 | 2026-04-03 | 2026-12-01 |
 | [Edge Of The World](https://open.spotify.com/track/2yQMDmUKg2A98fw0EatVsJ) | [Darren Porter](https://open.spotify.com/artist/04b2pmUXaBL8wHacSaOplA), [Arctic Barbers](https://open.spotify.com/artist/7bS0hsqGA7ZGCax69gFakI) | [Edge Of The World](https://open.spotify.com/album/3VNZz36Ylc9MFTxtkxbLxr) | 3:10 | 2025-08-01 | 2026-07-18 |
 | [Edge of Tomorrow](https://open.spotify.com/track/7q5rYWltVXyYloLt7K9Efs) | [Aly & Fila](https://open.spotify.com/artist/2hL1EouqXLtBEB6JKnPF0h), [Chapter 47](https://open.spotify.com/artist/1cHBpxIOcQfyOAX1MWI734), [Richard Bedford](https://open.spotify.com/artist/5JbD3IL6449LrMT8ct6KTB) | [Edge of Tomorrow](https://open.spotify.com/album/0IRsFZxn79L0oItnOXFI3c) | 4:01 | 2023-03-03 | 2023-10-14 |
 | [Eivissa](https://open.spotify.com/track/0wbxPb0IXdtIBFX34YOrq2) | [Ashley Wallbridge](https://open.spotify.com/artist/4hNpdlfPY7R51u4FEkBxJG) | [Eivissa](https://open.spotify.com/album/5XT9IMhOfuKrIGKdIJsVXS) | 3:18 | 2025-05-02 | 2026-06-26 |
@@ -1191,6 +1191,7 @@
 | [Take You There](https://open.spotify.com/track/7pQekf05XFyuZfpMSjKEBW) | [John Grand](https://open.spotify.com/artist/0aEdRQpkXFx1g2GwRfJgTy), [Phillip Castle](https://open.spotify.com/artist/74Ly4RWI1R9HIKN76crvxd) | [Take You There](https://open.spotify.com/album/2TJN8vUweqxZTgfnlzVexw) | 3:26 | 2024-08-30 | 2025-05-17 |
 | [Taking Over Me](https://open.spotify.com/track/3IVzxHtghdM6kjfmF3dKaz) | [Apollo Nash](https://open.spotify.com/artist/66Muil9ntdkdk3KzQbaG8T), [Karel & XoJani](https://open.spotify.com/artist/50BfKVazLcHIKR0qVSZtem) | [Taking Over Me](https://open.spotify.com/album/3pHIR8BzC8Gi8nZFj2NkVs) | 3:36 | 2025-02-28 | 2025-09-27 |
 | [Tank](https://open.spotify.com/track/7vSeQleyrbZXFUSilbGp4x) | [Simon Patterson](https://open.spotify.com/artist/3QxbGzjZc3kgHNJOBOZM2M) | [Tank](https://open.spotify.com/album/0tvQMIWpBuHe8dgOBqyy6u) | 2:51 | 2024-08-30 | 2025-07-26 |
+| [Taste My Love](https://open.spotify.com/track/5Qbf9CcRdYRgsTC8Tsx4QV) | [Longo](https://open.spotify.com/artist/6myydsPHqq4xmZD7DWzRjI), [Charles B](https://open.spotify.com/artist/1r2acF91AoYoHYrQYY9wCO) | [Taste My Love](https://open.spotify.com/album/5WDYn5FZBLPKRI3HwZIX19) | 3:32 | 2026-11-27 |  |
 | [Tearful](https://open.spotify.com/track/5V1ZD8U3z0CUW7SNL2X2RN) | [Mauro Picotto](https://open.spotify.com/artist/0MNSDAOCHF7f2ZfAYxZ9bp), [Steven Z](https://open.spotify.com/artist/7qF7lzQcvhefsHgVWL743Z) | [Tearful](https://open.spotify.com/album/33QDpoSzPShSxdaIMgqGC0) | 3:39 | 2021-12-17 | 2022-01-08 |
 | [Tears Don't Mean You're Losing \- Amos & Riot Night Remix](https://open.spotify.com/track/7s9Er0Ua8K4VVIr70Azjkz) | [Ciaran McAuley](https://open.spotify.com/artist/4tTgD3KLaNlHg2nxAgGaRi), [Amos & Riot Night](https://open.spotify.com/artist/5XcPME8EPyiHm10izmtLty) | [Tears Don't Mean You're Losing \(Amos & Riot Night Remix\)](https://open.spotify.com/album/4g3lMitEZPXCFQi1guC7XM) | 3:59 | 2023-06-30 | 2024-07-13 |
 | [Tell Me Why](https://open.spotify.com/track/3lLQHqHJtOXWeJfqguiOd1) | [Armin van Buuren](https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5), [Sarah Reeves](https://open.spotify.com/artist/2vGA5qCDLZGW6exRQgKfLL) | [Tell Me Why](https://open.spotify.com/album/381UGyzBYLzq3ri1ajxB2t) | 2:59 | 2021-12-17 | 2022-01-08 |

@@ -2,7 +2,7 @@
 
 ### [This Is Seyi Vibez](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2G20zT)
 
-> This is Seyi Vibez\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 95 songs - 4 hr 7 min
 

@@ -2,7 +2,7 @@
 
 ### [Kannada Indie](https://open.spotify.com/playlist/37i9dQZF1DX55uyETlpZlJ)
 
-> Catch up with the Indie Songs from 'namma ooru'<br/>Cover : Tanmay Gururaj
+> Catch up with the Indie Songs from 'namma ooru'<br/>Cover : Shreyas B Rao
 
 754 songs - 1 day 18 hr 36 min
 
@@ -428,7 +428,7 @@
 | [Meravanige](https://open.spotify.com/track/7m870UBsNZsAdfy72ACwK4) | [Trap Raag](https://open.spotify.com/artist/2NfGt7ISmmQHNrQFtlbw09), [Karna](https://open.spotify.com/artist/5emr0hDfZPtMhi0u5wywDQ) | [Meravanige](https://open.spotify.com/album/71W4tZRy5inMM8R6wA9KET) | 3:01 | 2026-09-16 |  |
 | [Mi Amor](https://open.spotify.com/track/4257sWSwAnFjI725qd4YT4) | [Dr Nithin S](https://open.spotify.com/artist/3tB86JUJhVvi1W0jyoyPhD), [Nishan S](https://open.spotify.com/artist/4eYEOW7QsIxcfRoaNqwT5G), [Vaishnavi](https://open.spotify.com/artist/5cOsPxjOTOovRWboflO8CZ) | [Mi Amor](https://open.spotify.com/album/0GmaAGG2IIdoIhdH2rRTfX) | 3:02 | 2024-11-12 | 2025-04-18 |
 | [Middle Class](https://open.spotify.com/track/3og2Ymk1krtW30QTf8xTFV) | [MrinmayMS](https://open.spotify.com/artist/6v5DdTFX82mPM3PS0GDj0x) | [Middle Class](https://open.spotify.com/album/1lvqtLmDTND6dZ0PbUM5Uq) | 1:11 | 2026-03-13 | 2026-09-11 |
-| [Midnight](https://open.spotify.com/track/4qnhal96NyuhF540nRoOhs) | [Törk](https://open.spotify.com/artist/4xw2VN0nHpp7sjJ68ppKS7) | [Midnight](https://open.spotify.com/album/2t9EuoqlykE12KayMOa8hk) | 2:30 | 2026-11-29 |  |
+| [Midnight](https://open.spotify.com/track/4qnhal96NyuhF540nRoOhs) | [Törk](https://open.spotify.com/artist/7xGyFtxJOldAjiu2bvDAsy) | [Midnight](https://open.spotify.com/album/2t9EuoqlykE12KayMOa8hk) | 2:30 | 2026-11-29 |  |
 | [Modala Anuraagha](https://open.spotify.com/track/3DwxcZtB2OyvWa3GfWuktS) | [Praveen Srinivasmurthy](https://open.spotify.com/artist/0j797yShflaeSHwSXgvudO), [Kashi Mohan](https://open.spotify.com/artist/1augpbLYfLW0D2880tnicq), [Supriya Joshi](https://open.spotify.com/artist/5DoEZi8HmGHT8FcBP2zpsB) | [Modala Anuraagha](https://open.spotify.com/album/50vHFpFQpuXqgr1gS2Opbk) | 5:14 | 2024-02-14 | 2024-07-30 |
 | [Modala Kavana](https://open.spotify.com/track/6cYA08WH1TmTPqK7F9DBZE) | [Shaunbhogmusic](https://open.spotify.com/artist/2j1jUQaGT4CBcnrTjjHn5l), [Joel Sakkari](https://open.spotify.com/artist/5czzvCflTYTFwFiF5Lj6WO) | [Modala Kavana](https://open.spotify.com/album/6i9eG3Ac1vYBRMYXhdmELp) | 5:12 | 2026-07-17 |  |
 | [Moha](https://open.spotify.com/track/3LouCeQBvruw6t98z5NZF1) | [Thanusha K M](https://open.spotify.com/artist/4a0PohCJlPrpCCYcCIGNj8), [Keerthan Holla](https://open.spotify.com/artist/0JUE21KiqvbX8TMujY92Re) | [Moha](https://open.spotify.com/album/3305TUU9f36esWNU6ffNaA) | 4:01 | 2026-07-13 |  |

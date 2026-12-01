@@ -2,7 +2,7 @@
 
 ### [This Is Sleep Token](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1m0d2h)
 
-> This is Sleep Token\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 47 songs - 3 hr 53 min
 

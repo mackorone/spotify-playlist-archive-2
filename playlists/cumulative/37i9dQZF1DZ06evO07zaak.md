@@ -2,7 +2,7 @@
 
 ### [This Is Pink Floyd](https://open.spotify.com/playlist/37i9dQZF1DZ06evO07zaak)
 
-> This is Pink Floyd\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 90 songs - 8 hr 22 min
 

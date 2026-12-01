@@ -2,7 +2,7 @@
 
 ### [This Is Jonas Blue](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0X3Z1S)
 
-> This is Jonas Blue\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 81 songs - 4 hr 17 min
 

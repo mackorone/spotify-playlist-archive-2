@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,340 likes - 149 songs - 8 hr 58 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,341 likes - 167 songs - 10 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -157,5 +157,23 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 147 | [Teri Yaadein](https://open.spotify.com/track/3gisnmlTh7viV3QKlUHeR7) | [Pradhumn Rajput](https://open.spotify.com/artist/2INevekE5kePA1zEWUXuih), [Parvat](https://open.spotify.com/artist/19MVWOBt8IK6AEpsL1wryd) | [Teri Yaadein](https://open.spotify.com/album/6F7NeECqrD6xoSiEWgSObP) | 3:49 |
 | 148 | [Snap](https://open.spotify.com/track/5bpmmQWr0xW9XrAWIiXl2K) | [Glorification](https://open.spotify.com/artist/5VAtjGCSSccAG7AoeyxM5I) | [Snap](https://open.spotify.com/album/03VNzdrX0AUpaogdpHwm7F) | 3:23 |
 | 149 | [Problems In Paradise](https://open.spotify.com/track/5wMa92aXlA1QG6IL9cFNl6) | [Troy Page](https://open.spotify.com/artist/43sl6HtfaTIfUYNi7GDSSh), [The Yes Direction](https://open.spotify.com/artist/0LU7B6jE6AWc0nNdpYlQgq) | [Problems In Paradise](https://open.spotify.com/album/2KVHN3arJDJxQHyXdvplyv) | 3:43 |
+| 150 | [To Love And Be Loved](https://open.spotify.com/track/5KJgyTaeYJ29Jj5To4gGLJ) | [Kirsten McCormick](https://open.spotify.com/artist/5aVcXf0H7xVRjipXnldgi8) | [Loving Well and Badly](https://open.spotify.com/album/4kT4HzepPBPjrbVm7vIFDU) | 4:53 |
+| 151 | [My Bread](https://open.spotify.com/track/5zaYsGPk9DJQR6OQfP0JDv) | [SAM E](https://open.spotify.com/artist/440a4GToHx3gm6yg5rsp3M) | [My Bread](https://open.spotify.com/album/09bzE1meLZyGH82YydVJcj) | 2:15 |
+| 152 | [Needed to Be Found](https://open.spotify.com/track/38z74K6PCrex5yIiQQWras) | [Ellis Crane](https://open.spotify.com/artist/71GAqVgUZ0wuIymN9cOpOh) | [Needed to Be Found](https://open.spotify.com/album/4bS2cabfCBZtDB0fCMzXzS) | 4:36 |
+| 153 | [Risk It All](https://open.spotify.com/track/3FNvCKBjEv78PQLhZVmgCg) | [Cormac O Caoimh](https://open.spotify.com/artist/5tTI635bEYNCY5PDx79cvt) | [Risk It All](https://open.spotify.com/album/42yRrzYabCoVZyye3mCbkT) | 2:41 |
+| 154 | [Barbatanas](https://open.spotify.com/track/3WX5pX4pEY62i3Xrfwjk8i) | [Henry Key](https://open.spotify.com/artist/0fFowNydSeaku95nJbHodn) | [Barbatanas](https://open.spotify.com/album/405hupy4ssBw4k9VQadlik) | 3:15 |
+| 155 | [Broken Words In Blue](https://open.spotify.com/track/0aqnzgronsTQ4nvWQRdqEl) | [Vicz GeoHam](https://open.spotify.com/artist/1t5itTb1ZUb5ToCBQR9V1R) | [Broken Words In Blue](https://open.spotify.com/album/7hBQXUvsrhP1fscVJ8lqL1) | 1:47 |
+| 156 | [Fatal Flaw](https://open.spotify.com/track/6Dle7fMQcBchB1EtzxHZbJ) | [Nailea](https://open.spotify.com/artist/23XddS4pJxrwQnGHk2tK5m) | [Fatal Flaw](https://open.spotify.com/album/6l6URpaeWb7H8lzKvS9wDZ) | 4:02 |
+| 157 | [Number Two](https://open.spotify.com/track/2KlqEdrRhpQenoVSB74EEt) | [Baggs](https://open.spotify.com/artist/44k6sRhRRAW6Uy85KCr9Ti), [Tent](https://open.spotify.com/artist/0Gv2DlvET0fQVJ8jqLx7RC) | [Number Two](https://open.spotify.com/album/3sRYNbDC6OIDD12dlkWMA8) | 3:36 |
+| 158 | [Jennifer](https://open.spotify.com/track/6U6Bxtg33FpakCNMoC7MSV) | [Bobo & Smith](https://open.spotify.com/artist/7L7uoyGB5TV8vnvchp5TKS), [Jonah Bobo](https://open.spotify.com/artist/2OoQ23fO9AaUIgWi2P9e1W), [Brendan Jacob Smith](https://open.spotify.com/artist/5Fj8hTbV2W9PszvMTqKRdM) | [Jennifer](https://open.spotify.com/album/5pYJ6ZgocHNvAgT5BzkySP) | 2:38 |
+| 159 | [Dos Relojes](https://open.spotify.com/track/5EVqoeubvzOtWHYqvi58Nl) | [Marian Astro](https://open.spotify.com/artist/6GLb9z44sUBSffU0ZeM5br) | [Dos Relojes](https://open.spotify.com/album/2xxmcqz21zT1lyKSwUAYcK) | 2:45 |
+| 160 | [Bad For Me](https://open.spotify.com/track/0OEBiQF35PLfqvdrgBGiuw) | [Lihi](https://open.spotify.com/artist/458P4i4An8vVcjoBXlVetH) | [Bad For Me](https://open.spotify.com/album/3kbDFoAiRBYHGL8sRFKVfA) | 3:16 |
+| 161 | [Le Moi d'autrefois](https://open.spotify.com/track/3wak3plhPyP7zoItmZBfAR) | [Machteld](https://open.spotify.com/artist/48eLdz267LScWSBrQNaphw) | [Le Moi d'autrefois](https://open.spotify.com/album/70r7k6C6dzMSalmFh86bt2) | 4:01 |
+| 162 | [Moondoggy](https://open.spotify.com/track/11FNz7dLkImkHO75Rx8pC4) | [A\-T](https://open.spotify.com/artist/0HilBQEBE33hcuDrGzBfXJ) | [Moondoggy](https://open.spotify.com/album/1aYw5fgSvdl2unBQ51FF48) | 4:22 |
+| 163 | [Belvedere Tales](https://open.spotify.com/track/25o2vIFCVR6E4bqo3xLM9z) | [Tellaro](https://open.spotify.com/artist/40eY19JGg5JAtZ0FwDNOx7) | [Belvedere Tales](https://open.spotify.com/album/5dFPbtDWNezYsrEyScC8Ee) | 2:34 |
+| 164 | [LJ](https://open.spotify.com/track/2RYcUPDDSyab4oWlETEjii) | [Elysium](https://open.spotify.com/artist/2NC1GXUAZDH9D8uu809kXg) | [LJ](https://open.spotify.com/album/3LLseXAiGBib3bloIaGaBD) | 3:27 |
+| 165 | [BLANC COMME NEIGE](https://open.spotify.com/track/1krEPlICTW7YGdMhR4M3TB) | [Comhachag](https://open.spotify.com/artist/0ztWOvqrKiHjMYPJb6H54Z) | [BLANC COMME NEIGE](https://open.spotify.com/album/3sBtIB0ASyAUhIMk9FgTz6) | 3:16 |
+| 166 | [Fino a qui](https://open.spotify.com/track/6K0cUibvmyB408caqqq30K) | [Tommaso Giusti](https://open.spotify.com/artist/45gWIaYD5ih9QCHoBxEy3a) | [Fino a qui](https://open.spotify.com/album/5Bec0BGCwWFzq5cp2nTVGA) | 3:52 |
+| 167 | [Chiki](https://open.spotify.com/track/4nKvyVGf3FY0HbjVCBhhsM) | [DOXAN](https://open.spotify.com/artist/5X246ObvluQlKKfjS2nZVJ) | [Chiki](https://open.spotify.com/album/5ajueYcuut5sq5npBLoODJ) | 7:04 |
 
-Snapshot ID: `AAAZ3WQC4AwOf0VtkkwfBi/5ZN7lXaRZ`
+Snapshot ID: `AAAZ70i7HjyZqo83tYSJl2J+qdl/i6/e`

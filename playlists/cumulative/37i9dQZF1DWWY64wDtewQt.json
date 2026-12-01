@@ -3115,6 +3115,32 @@
     },
     {
       "album": {
+        "name": "CHOD L",
+        "url": "https://open.spotify.com/album/3qd0WEGOlMDyIGNuqPGi9J"
+      },
+      "artists": [
+        {
+          "name": "WARMANE",
+          "url": "https://open.spotify.com/artist/68uZgSu8zZznxaBGHZUceD"
+        },
+        {
+          "name": "TRXSHBXY",
+          "url": "https://open.spotify.com/artist/1lpPb0grX95giST5LLNOuJ"
+        },
+        {
+          "name": "MATORO",
+          "url": "https://open.spotify.com/artist/1L1T6dVeD1s1OMwCLdxGuu"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140831,
+      "name": "CHOD L - Ultra Slowed",
+      "url": "https://open.spotify.com/track/44XA8Srr42nvceZUUE2KxE"
+    },
+    {
+      "album": {
         "name": "City",
         "url": "https://open.spotify.com/album/4VMkvhsq4zoNkYPcy3LMsr"
       },

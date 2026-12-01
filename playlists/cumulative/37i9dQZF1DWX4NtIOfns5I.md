@@ -4,7 +4,7 @@
 
 > we can finally listen to “river of dust” on repeat!!! and this phoebe cover…
 
-977 songs - 2 day 11 hr 12 min
+978 songs - 2 day 11 hr 15 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -701,6 +701,7 @@
 | [River Runs Dry](https://open.spotify.com/track/4CHHkSkDNst5mTNRfdUIyn) | [Daniel Nunnelee](https://open.spotify.com/artist/0rNsySWLw0GRzrj2Kh6jBs) | [River Runs Dry](https://open.spotify.com/album/3sSGBzuk9Eq3aA4hgvhyW3) | 4:23 | 2025-11-14 | 2026-03-14 |
 | [riverflies](https://open.spotify.com/track/1EIag2DCfCbeYV0V0yiB3i) | [deeper sleeper](https://open.spotify.com/artist/641zDmmghbd2tTMqrj3HBZ) | [want + riverflies](https://open.spotify.com/album/2QalSpFbqjs1wtmmNTmvYJ) | 2:42 | 2024-10-11 | 2025-05-10 |
 | [Rivers Run Red](https://open.spotify.com/track/1Wcny0prfuTcuJVj5etom7) | [The New Eves](https://open.spotify.com/artist/1uxnfBJssIJmSQUiuOB77l) | [Cow Song](https://open.spotify.com/album/42CkWCbOfwaVsTk5TrWsTv) | 3:19 | 2025-07-07 | 2026-01-17 |
+| [Rockstar](https://open.spotify.com/track/3KAupxPNje3nKAA5kSvovD) | [Hannah Hill](https://open.spotify.com/artist/2YXwzQWYyLiFYx6VA0e0WR) | [Rockstar](https://open.spotify.com/album/1MA32hbzAwq74luWckcPDs) | 3:24 | 2026-11-30 |  |
 | [Rocksteady/HeavyMetal \(feat\. Eden Joel\)](https://open.spotify.com/track/0FiuyFdD0Pi4fDEL94ugPD) | [Emma Ogier](https://open.spotify.com/artist/7lVBH2nQlHcpcU4RiY7izm), [Eden Joel](https://open.spotify.com/artist/4eQuxyBHoTcEqHlzQURrXz) | [Rocksteady/HeavyMetal \(feat\. Eden Joel\)](https://open.spotify.com/album/6dAOUSqJAiLaLGRtPGSeut) | 3:37 | 2026-07-10 |  |
 | [romance tape](https://open.spotify.com/track/0mDPqU51kG3c2dBoQ3ulvG) | [Kevin Atwater](https://open.spotify.com/artist/6ZBM319vNIirp7FOvvLVD6) | [Blush Red](https://open.spotify.com/album/7fMmi1DkgkI1fdOhRFxUpg) | 3:06 | 2026-07-10 |  |
 | [Rosyln](https://open.spotify.com/track/4k7x3QKrc3h3U0Viqk0uop) | [Bon Iver](https://open.spotify.com/artist/4LEiUm1SRbFMgfqnQTwUbQ), [St\. Vincent](https://open.spotify.com/artist/7bcbShaqKdcyjnmv4Ix8j6) | [The Twilight Saga: New Moon \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2PDlvc7K51qC4Bkali3q0R) | 4:49 | 2024-08-20 | 2025-03-13 |

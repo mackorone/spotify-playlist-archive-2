@@ -1,6 +1,6 @@
 {
   "description": "Welcome to the dark side of the club.",
-  "num_followers": 2703271,
+  "num_followers": 2703441,
   "original_name": "TECHNO BUNKER",
   "owner": {
     "name": "Spotify",
@@ -388,12 +388,12 @@
       },
       "artists": [
         {
-          "name": "Boris Brejcha",
-          "url": "https://open.spotify.com/artist/6caPJFLv1wesmM7gwK1ACy"
-        },
-        {
           "name": "Sascha Kid",
           "url": "https://open.spotify.com/artist/5BZcoDT8Yhyy7O85spjdx5"
+        },
+        {
+          "name": "Boris Brejcha",
+          "url": "https://open.spotify.com/artist/6caPJFLv1wesmM7gwK1ACy"
         }
       ],
       "duration_ms": 192000,

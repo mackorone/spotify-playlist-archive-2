@@ -2,7 +2,7 @@
 
 ### [This Is Lee Kernaghan](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4prP6L)
 
-> This is Lee Kernaghan\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 70 songs - 4 hr 5 min
 

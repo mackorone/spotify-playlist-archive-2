@@ -2,7 +2,7 @@
 
 ### [This Is Frank Sinatra](https://open.spotify.com/playlist/37i9dQZF1DZ06evO102dNu)
 
-> This is Frank Sinatra\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 82 songs - 4 hr 12 min
 

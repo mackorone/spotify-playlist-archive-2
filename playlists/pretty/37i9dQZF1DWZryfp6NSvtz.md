@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 
 > The best new rock & alternative tracks every week\. Cover: Chiodos
 
-[Spotify](https://open.spotify.com/user/spotify) - 959,714 likes - 288 songs - 16 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 959,703 likes - 288 songs - 16 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 | 24 | [Bop It](https://open.spotify.com/track/05pQk7akq0UW5jNtSTwp63) | [Hank](https://open.spotify.com/artist/0yRKzgUID7XrB6LoWCstJK) | [Hero Weak Thing](https://open.spotify.com/album/5fNDjJAw9MrZJ22LKUrhUl) | 3:35 |
 | 25 | [Angie](https://open.spotify.com/track/240zlJ2Gz8ysA4WZzXtmMZ) | [Great Gable](https://open.spotify.com/artist/1jZfA0AdL9iA5PPLwoVvy1) | [Angie](https://open.spotify.com/album/0j0AcgfNQM7ZxYGddqojqu) | 3:01 |
 | 26 | [up from the edge \- ACT III : The Falling Action](https://open.spotify.com/track/2QbfHj71oTubbHyXgffkcv) | [eleventwelfth](https://open.spotify.com/artist/2obLLc4blv37GYbFwqyE3t) | [ACT III \- arises / up from the edge](https://open.spotify.com/album/2FmYQEXWnslTSM6PAaqMfL) | 3:47 |
-| 27 | [Killin' Me \(With Lea Bell of Palebloom\)](https://open.spotify.com/track/55FcjVGRHIMMXMETOVXbtc) | [Lonely Spring](https://open.spotify.com/artist/3noGPmqOwQzkj3lMzblV3f) | [Killin' Me \(With Lea Bell of Palebloom\)](https://open.spotify.com/album/4Epi9DXMy12ZkEqggY67IJ) | 2:31 |
+| 27 | [Killin' Me \(With Lea Bell of Palebloom\)](https://open.spotify.com/track/55FcjVGRHIMMXMETOVXbtc) | [Lonely Spring](https://open.spotify.com/artist/3noGPmqOwQzkj3lMzblV3f), [Palebloom](https://open.spotify.com/artist/5lix23W9XlUVAI0sLEaYbM) | [Killin' Me \(With Lea Bell of Palebloom\)](https://open.spotify.com/album/4Epi9DXMy12ZkEqggY67IJ) | 2:31 |
 | 28 | [DEAD IN AMERICA](https://open.spotify.com/track/0o7tQe55Hz0BwcFF4M5QdN) | [NOAHFINNCE](https://open.spotify.com/artist/6y7T3BaNMGAYgRbATEq4cM) | [DEAD IN AMERICA](https://open.spotify.com/album/4sSgxC5soMgkze7onA4WIz) | 2:44 |
 | 29 | [DISAPPEAR](https://open.spotify.com/track/1A8XMNmMvLPWD6Th2ipmFM) | [Royal Tusk](https://open.spotify.com/artist/122qG4lB9vG6XCjrwJPnRJ) | [DISAPPEAR](https://open.spotify.com/album/6Gefl1maqvL4yZfPoCoJE6) | 3:40 |
 | 30 | [STEP PSYCHOSIS](https://open.spotify.com/track/6Er3ru3ganWBxk2BuUCkIP) | [GANS](https://open.spotify.com/artist/05PzzXnIetN4rWDlYv23SK) | [STEP PSYCHOSIS](https://open.spotify.com/album/6R4l1hy6MWaTUjdxzXbg4t) | 5:15 |

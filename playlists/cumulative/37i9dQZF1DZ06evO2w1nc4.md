@@ -2,7 +2,7 @@
 
 ### [This Is Pierce The Veil](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2w1nc4)
 
-> This is Pierce The Veil\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 37 songs - 2 hr 25 min
 

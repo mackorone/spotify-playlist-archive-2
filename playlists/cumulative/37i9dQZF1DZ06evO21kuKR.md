@@ -2,7 +2,7 @@
 
 ### [This Is Moneybagg Yo](https://open.spotify.com/playlist/37i9dQZF1DZ06evO21kuKR)
 
-> This is Moneybagg Yo\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 131 songs - 6 hr 12 min
 

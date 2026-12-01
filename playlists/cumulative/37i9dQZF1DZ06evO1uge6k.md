@@ -2,7 +2,7 @@
 
 ### [This Is ZZ Top](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1uge6k)
 
-> This is ZZ Top\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 145 songs - 8 hr 57 min
 

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3Kx5VpTudCX0aBWuTvT0C1.md) - [plain]
 
 > 🔀 Hit shuffle &amp; meet new artists &amp; pop rock song\. ✚ Each track also joins tailored playlists\.  By @faceless.diversum 📸 Insta\. Follow, save &amp; share ! Submit here :
 
-[DIVERSUM WORLD](https://open.spotify.com/user/1163990293) - 2,311 likes - 118 songs - 7 hr 6 min
+[DIVERSUM WORLD](https://open.spotify.com/user/1163990293) - 2,309 likes - 120 songs - 7 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -126,5 +126,7 @@ pretty - [cumulative](/playlists/cumulative/3Kx5VpTudCX0aBWuTvT0C1.md) - [plain]
 | 116 | [If I Leave](https://open.spotify.com/track/6AIay8XGCE1EQaAU34Yo0j) | [Nat Longordo](https://open.spotify.com/artist/6LsIJrk7MwFz6waLUTV8hg), [Nick Barone](https://open.spotify.com/artist/44ZrVV2xoUesi81G23Th9i) | [If I Leave](https://open.spotify.com/album/0Zc0PYs6sdtFUL5lSeQw6T) | 3:34 |
 | 117 | [Yo Quebré Tu Corazón](https://open.spotify.com/track/2V8QtChjDwcQHiqc9mWx3y) | [Nacho Sarmiento](https://open.spotify.com/artist/2r302cqUviplTGkXuBlLmr) | [Yo Quebré Tu Corazón](https://open.spotify.com/album/0swb7yBxDIRhe764xEsGS8) | 3:45 |
 | 118 | [Home](https://open.spotify.com/track/3XF2darIe2LTIXzlJ8mnzF) | [N2E\-NottwoEasy](https://open.spotify.com/artist/5xBhLcIgakIWCzVQ8LgNvz) | [Home](https://open.spotify.com/album/7lUrBl93vleB53jeKKyCNH) | 3:26 |
+| 119 | [Starlight](https://open.spotify.com/track/4AjnfGW2R0XBxBdApND6es) | [Jeffro Bean](https://open.spotify.com/artist/3m7gofjm9zfgc8U0dBa1Ok) | [Tales of Twilight](https://open.spotify.com/album/1vbtsXPrtdim5qxMWlk36H) | 3:28 |
+| 120 | [The Turning Point](https://open.spotify.com/track/5kFgMlMk1wvKenZf1nCDSP) | [VREL](https://open.spotify.com/artist/4VYMhPaNqKnplswQ5GI7ha) | [The Turning Point](https://open.spotify.com/album/5rqqkgOdog8f9wjqZ2htIh) | 3:34 |
 
-Snapshot ID: `AAAC6pxkA/hj8x3JEuJrkCCd++cgx2f/`
+Snapshot ID: `AAAC7Nn6EkqnWBJRsaGxl1q11V8zJlkZ`

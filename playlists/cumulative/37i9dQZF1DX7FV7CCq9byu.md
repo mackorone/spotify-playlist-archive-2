@@ -4,7 +4,7 @@
 
 > Det bästa från svensk & internationell pop.
 
-2,117 songs - 4 day 12 hr 42 min
+2,118 songs - 4 day 12 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -850,6 +850,7 @@
 | [Hush Baby, Hurry Slowly](https://open.spotify.com/track/20fkA1ahV9WxHTt03calHi) | [Sigrid](https://open.spotify.com/artist/4TrraAsitQKl821DQY42cZ) | [There’s Always More That I Could Say](https://open.spotify.com/album/3lWtOvOTvEWxEjkVCbWyir) | 2:44 | 2025-10-23 | 2026-01-15 |
 | [Hvis Jeg Er Uden Dig](https://open.spotify.com/track/6ZZtjJLHrlD9vildo1Qaei) | [Annika](https://open.spotify.com/artist/1GKN1Js8fa19K23eIhOMhg) | [Hvis Jeg Er Uden Dig](https://open.spotify.com/album/2egnW9hO7NHMLGRS1RuprV) | 3:07 | 2026-10-15 |  |
 | [HYPNOTIZE](https://open.spotify.com/track/3fEX9NgOeklq816Fw00uoo) | [XG](https://open.spotify.com/artist/0LOK81e9H5lr61HlGGHqwA) | [THE CORE \- 核](https://open.spotify.com/album/22KDw9pbkC6MYgJ8hIBSSw) | 2:50 | 2026-01-23 | 2026-03-06 |
+| [Hypocrite](https://open.spotify.com/track/1ONuYJSDYgRsmcYiXTSiRa) | [Mercer Henderson](https://open.spotify.com/artist/1CaCR4aY8KkwBTIVgAsl2L) | [Hypocrite](https://open.spotify.com/album/58lm0T7jaeUFT1hkqLzVzY) | 2:28 | 2026-11-30 |  |
 | [Hysteria](https://open.spotify.com/track/7cBm3l9gb7D18dqioJ0kEy) | [Bebe Rexha](https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb) | [Hysteria](https://open.spotify.com/album/5AKFAqGH2MSyWZX0Vj7ZN2) | 2:23 | 2026-04-02 | 2026-04-24 |
 | [Hälsa satan](https://open.spotify.com/track/5ZooL3IGyiI12IPHI4JQyS) | [Adrian Macéus](https://open.spotify.com/artist/1znCudkO8pApRUyRijRN2g) | [Ett hjärta utan adress](https://open.spotify.com/album/3IJ5PO3fEF6zNActgpsMYO) | 3:16 | 2026-05-21 | 2026-08-01 |
 | [Hämta mer](https://open.spotify.com/track/5LcaQhfIrbt38NAeile7VL) | [Veronica Maggio](https://open.spotify.com/artist/2OIWxN9xUhgUHkeUCWCaNs) | [Sciura](https://open.spotify.com/album/1hFIfwfxnj8psJygCamspI) | 4:41 | 2025-10-02 | 2026-01-15 |

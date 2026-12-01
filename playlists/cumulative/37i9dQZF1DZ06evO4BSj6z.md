@@ -2,7 +2,7 @@
 
 ### [This Is Sasha Keable](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4BSj6z)
 
-> This is Sasha Keable\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 58 songs - 3 hr 26 min
 

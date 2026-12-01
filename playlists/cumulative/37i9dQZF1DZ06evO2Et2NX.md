@@ -2,7 +2,7 @@
 
 ### [This Is Sleater\-Kinney](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Et2NX)
 
-> This is Sleater\-Kinney\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 70 songs - 3 hr 39 min
 

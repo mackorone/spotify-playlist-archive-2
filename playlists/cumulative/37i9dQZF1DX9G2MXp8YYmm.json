@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Popun sevilen isimleri. Kapak: Hande Mehan",
+  "description": "Popun sevilen isimleri. Kapak: \u00c7a\u011fan \u015eeng\u00fcl",
   "name": "Pop Radyo",
   "tracks": [
     {
@@ -234,7 +234,7 @@
       ],
       "date_added": "2025-07-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-01",
+      "date_removed": null,
       "duration_ms": 128804,
       "name": "Ac\u0131yor Kalbim",
       "url": "https://open.spotify.com/track/5at6EvpZwE8neKRrDrk7gI"
@@ -712,7 +712,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 160060,
       "name": "Anka",
       "url": "https://open.spotify.com/track/5JSFmdWsWPkkmzJmaoJKwn"
@@ -2131,6 +2131,24 @@
     },
     {
       "album": {
+        "name": "Ben Can\u0131m\u0131 Yolda Buldum",
+        "url": "https://open.spotify.com/album/3lgwqWHEonAlU36Dj3p5gV"
+      },
+      "artists": [
+        {
+          "name": "\u00c7a\u011fan \u015eeng\u00fcl",
+          "url": "https://open.spotify.com/artist/3W0gwNZqdtkleuMYlKElaw"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248385,
+      "name": "Ben Can\u0131m\u0131 Yolda Buldum",
+      "url": "https://open.spotify.com/track/2IdSPsEqEW3pLorQMf6Pku"
+    },
+    {
+      "album": {
         "name": "Ben Daha \u00d6lmedim",
         "url": "https://open.spotify.com/album/74DwS9FddXrWFxuWdMTWNr"
       },
@@ -2932,7 +2950,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 160389,
       "name": "Bir Dakika Dur",
       "url": "https://open.spotify.com/track/0IvwU5QR2fM3lXlVPuzM1r"
@@ -3396,6 +3414,28 @@
       "duration_ms": 141019,
       "name": "Bu A\u015fk",
       "url": "https://open.spotify.com/track/04IZuGEpJ6u1CZfwzGnGtj"
+    },
+    {
+      "album": {
+        "name": "Bu A\u015fk",
+        "url": "https://open.spotify.com/album/2A7WbHun5kFmeBcytyz8Kl"
+      },
+      "artists": [
+        {
+          "name": "Samet Karde\u015fler",
+          "url": "https://open.spotify.com/artist/4Jah47VbnOtQGLtmdrDRXp"
+        },
+        {
+          "name": "S\u0131la \u015eahin",
+          "url": "https://open.spotify.com/artist/7p71hjdN4GlGgIsmCQIvuC"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169375,
+      "name": "Bu A\u015fk",
+      "url": "https://open.spotify.com/track/6HZlnr3eRUrPY9nnMRhQ06"
     },
     {
       "album": {
@@ -5006,7 +5046,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 199000,
       "name": "Emrindeyim",
       "url": "https://open.spotify.com/track/1DnQAOS8H6PtnhpAFCFa1a"
@@ -5424,7 +5464,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 154268,
       "name": "gece lambas\u0131",
       "url": "https://open.spotify.com/track/0uV7yyR4chmf0Fy8nMtt4X"
@@ -6221,6 +6261,24 @@
     },
     {
       "album": {
+        "name": "Denk",
+        "url": "https://open.spotify.com/album/6HWBclQjH6HEUmhMY4ER99"
+      },
+      "artists": [
+        {
+          "name": "G\u00f6khan T\u00fcrkmen",
+          "url": "https://open.spotify.com/artist/4uGB0nZ5d1iCXS3sHR3pzm"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 286229,
+      "name": "G\u00fcvercin",
+      "url": "https://open.spotify.com/track/6ncqJhKxLoVCleQn7prtZV"
+    },
+    {
+      "album": {
         "name": "G\u00fczeliz",
         "url": "https://open.spotify.com/album/1MZkaDmNaKkDpJFPyAybo0"
       },
@@ -6638,7 +6696,7 @@
       ],
       "date_added": "2026-07-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-30",
+      "date_removed": null,
       "duration_ms": 189677,
       "name": "Haz\u0131r\u0131m \u0130nan Kaybolmaya",
       "url": "https://open.spotify.com/track/3j2xBX2pv5LTISBa5qwOxr"
@@ -7716,7 +7774,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 201672,
       "name": "Kal - Winter Sessions",
       "url": "https://open.spotify.com/track/5d6xRaNcZcdT98z9vLMumE"
@@ -8194,7 +8252,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 239557,
       "name": "Kendine A\u015f\u0131k",
       "url": "https://open.spotify.com/track/2sxwjBVAmFXvWNzjxgPcjh"
@@ -8699,6 +8757,24 @@
     },
     {
       "album": {
+        "name": "Kur\u015fun Yedim",
+        "url": "https://open.spotify.com/album/4AtH0ztCYWFLzlOXA7tSUt"
+      },
+      "artists": [
+        {
+          "name": "Serkan Kaya",
+          "url": "https://open.spotify.com/artist/56x1jJZ4DrXu3NXMfHpolC"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198000,
+      "name": "Kur\u015fun Yedim",
+      "url": "https://open.spotify.com/track/24MPAEstij7ubyWS9L2uGS"
+    },
+    {
+      "album": {
         "name": "KUSURA BAKMA",
         "url": "https://open.spotify.com/album/06jvhVjkzizEpZQ3goLOmf"
       },
@@ -9148,6 +9224,28 @@
       "duration_ms": 152678,
       "name": "Mahalleler",
       "url": "https://open.spotify.com/track/62sdF5BIMtzpc3DU4CgfU1"
+    },
+    {
+      "album": {
+        "name": "Makasl\u0131 Film (Elektra)",
+        "url": "https://open.spotify.com/album/1Lh2UBPdDQOKcR1fFCAlZu"
+      },
+      "artists": [
+        {
+          "name": "S\u0131la",
+          "url": "https://open.spotify.com/artist/5gFPi3KWXEwA9bLEO47Ow0"
+        },
+        {
+          "name": "Tolga \u015eanl\u0131",
+          "url": "https://open.spotify.com/artist/54Ro2Kliedr4NbvCs2pFrv"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215317,
+      "name": "Makasl\u0131 Film - Elektra",
+      "url": "https://open.spotify.com/track/7JE6hpWgC0pkjIEkBoeXya"
     },
     {
       "album": {
@@ -10418,7 +10516,7 @@
       ],
       "date_added": "2026-02-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-15",
+      "date_removed": null,
       "duration_ms": 183991,
       "name": "Oyuncak Gibi",
       "url": "https://open.spotify.com/track/3Gztrg1zwgCP68j7QC3n4l"
@@ -11016,7 +11114,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 165785,
       "name": "Sat\u0131r Sat\u0131r",
       "url": "https://open.spotify.com/track/4V3xmqWfBCb3aCGETTcM88"
@@ -11280,7 +11378,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 210691,
       "name": "Senden Ayr\u0131lsam m\u0131 ki",
       "url": "https://open.spotify.com/track/4BmPF4DemQfcNu2zojfrgM"
@@ -12352,7 +12450,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 183124,
       "name": "Tam \u0130sabet",
       "url": "https://open.spotify.com/track/31ANKd7kgf36vbgRdx7ApL"
@@ -12486,6 +12584,24 @@
       "duration_ms": 132293,
       "name": "Tekrar Tekrar",
       "url": "https://open.spotify.com/track/17gxWAcu0UiCPgmi4X0oXB"
+    },
+    {
+      "album": {
+        "name": "tenimde",
+        "url": "https://open.spotify.com/album/27JGA03aonoGSlRAJ33VEY"
+      },
+      "artists": [
+        {
+          "name": "aisu",
+          "url": "https://open.spotify.com/artist/6WCTGeTYQ71cApZr34u4er"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121958,
+      "name": "tenimde",
+      "url": "https://open.spotify.com/track/7zJFIGXKzpZPAYslzdMIIW"
     },
     {
       "album": {
@@ -13072,7 +13188,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 228500,
       "name": "Vay",
       "url": "https://open.spotify.com/track/6j9GkmIC8yTqovupNVYOKU"
@@ -13341,6 +13457,24 @@
     },
     {
       "album": {
+        "name": "Yalan",
+        "url": "https://open.spotify.com/album/1paxbSIH7F0Z2bfba77ojX"
+      },
+      "artists": [
+        {
+          "name": "Eypio",
+          "url": "https://open.spotify.com/artist/6h5P3J0j1x2lhiDk9w4deZ"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 127500,
+      "name": "Yalan",
+      "url": "https://open.spotify.com/track/1kFU0WmaR0R4db69nfb4SS"
+    },
+    {
+      "album": {
         "name": "YALANCI",
         "url": "https://open.spotify.com/album/1bi0gHZirfDDPMLgn3YFIw"
       },
@@ -13482,7 +13616,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 160045,
       "name": "Yanar - Dedub Sessions II",
       "url": "https://open.spotify.com/track/6TXH41wtFj3o1dMOp7lKHM"
@@ -13808,7 +13942,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 209800,
       "name": "YARALI KU\u015e",
       "url": "https://open.spotify.com/track/3eor3Y3jk6IPwEPJ07RzYn"
@@ -14464,7 +14598,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-12",
+      "date_removed": null,
       "duration_ms": 195570,
       "name": "Yok \u00d6yle Bir D\u00fcnya",
       "url": "https://open.spotify.com/track/6crqBm4GlneFo96LjG39A0"
@@ -14594,7 +14728,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 148566,
       "name": "YUH!",
       "url": "https://open.spotify.com/track/23TSaUq231lMuM65FqfNjB"
@@ -14724,7 +14858,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 235776,
       "name": "Y\u0131llar",
       "url": "https://open.spotify.com/track/2FOj3FBJPso65jXSZe0q9o"
@@ -15196,7 +15330,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-18",
+      "date_removed": null,
       "duration_ms": 169796,
       "name": "\u00c7\u0131kt\u0131 Yang\u0131nlar",
       "url": "https://open.spotify.com/track/4kjQ47cziTQ17YIA62KcgX"

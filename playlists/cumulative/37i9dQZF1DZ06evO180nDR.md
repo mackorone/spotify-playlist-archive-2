@@ -2,7 +2,7 @@
 
 ### [This Is Los Dareyes De La Sierra](https://open.spotify.com/playlist/37i9dQZF1DZ06evO180nDR)
 
-> This is Los Dareyes De La Sierra\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 175 songs - 9 hr 0 min
 

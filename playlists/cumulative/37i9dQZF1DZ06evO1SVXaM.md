@@ -2,7 +2,7 @@
 
 ### [This Is Michael Jackson](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1SVXaM)
 
-> This is Michael Jackson\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 81 songs - 6 hr 17 min
 

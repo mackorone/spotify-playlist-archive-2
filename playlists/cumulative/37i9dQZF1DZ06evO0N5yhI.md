@@ -2,7 +2,7 @@
 
 ### [This Is Phoebe Bridgers](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0N5yhI)
 
-> This is Phoebe Bridgers\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 88 songs - 5 hr 47 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Herbie Hancock](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1J94eA)
 
-> This is Herbie Hancock\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 73 songs - 8 hr 0 min
 

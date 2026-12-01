@@ -2,7 +2,7 @@
 
 ### [This Is EARTHGANG](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3p37CU)
 
-> This is EARTHGANG\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 76 songs - 4 hr 41 min
 

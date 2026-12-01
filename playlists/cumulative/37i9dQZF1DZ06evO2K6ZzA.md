@@ -2,7 +2,7 @@
 
 ### [This Is sombr](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2K6ZzA)
 
-> This is sombr\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 35 songs - 2 hr 5 min
 

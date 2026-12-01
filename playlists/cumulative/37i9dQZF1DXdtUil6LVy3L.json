@@ -142,7 +142,7 @@
       ],
       "date_added": "2024-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 105235,
       "name": "Angels from the Realms of Glory",
       "url": "https://open.spotify.com/track/4AHihkbxRhNCsOnJdy8NBC"
@@ -664,7 +664,7 @@
       ],
       "date_added": "2024-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 150550,
       "name": "Go Tell It On The Mountain",
       "url": "https://open.spotify.com/track/2IHJbBiT7v4oR4WXt63yVZ"
@@ -1640,6 +1640,24 @@
       "duration_ms": 165225,
       "name": "Once in Royal David's City",
       "url": "https://open.spotify.com/track/68ugUmH1wjIN0vCR98sC7G"
+    },
+    {
+      "album": {
+        "name": "Our Warm December",
+        "url": "https://open.spotify.com/album/6ifWd9n7nODOMiGQ1hWanF"
+      },
+      "artists": [
+        {
+          "name": "LaSalle Street Trio",
+          "url": "https://open.spotify.com/artist/0lEDIqg3LH3JQ9YoFMJAIn"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188165,
+      "name": "Our Warm December",
+      "url": "https://open.spotify.com/track/1U39k07lfZQ0QZGZ2klJWw"
     },
     {
       "album": {
@@ -2900,6 +2918,24 @@
       "duration_ms": 320071,
       "name": "You're All I Want For Christmas",
       "url": "https://open.spotify.com/track/3TKli016N6D1XnU0Jz8xVx"
+    },
+    {
+      "album": {
+        "name": "Yuletide",
+        "url": "https://open.spotify.com/album/6C1VbYmAvx84Vvs8gzvUSj"
+      },
+      "artists": [
+        {
+          "name": "Rudy Winston",
+          "url": "https://open.spotify.com/artist/0eg5Y6qtyXmuDqBqEHbJ6L"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212769,
+      "name": "Yuletide",
+      "url": "https://open.spotify.com/track/3YiqX79C4jWKkF3nmGodiu"
     }
   ],
   "url": "https://open.spotify.com/playlist/37i9dQZF1DXdtUil6LVy3L"

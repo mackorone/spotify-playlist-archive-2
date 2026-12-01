@@ -2,7 +2,7 @@
 
 ### [This Is Ariel Camacho y Los Plebes Del Rancho](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1AJHvq)
 
-> This is Ariel Camacho y Los Plebes Del Rancho\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 63 songs - 3 hr 46 min
 

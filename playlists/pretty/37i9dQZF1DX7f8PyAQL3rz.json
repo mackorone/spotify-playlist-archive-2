@@ -1,6 +1,6 @@
 {
   "description": "\ud83c\udfb6 every time I'm in the club, everybody see my neck shine\ud83c\udfb6  ",
-  "num_followers": 1423900,
+  "num_followers": 1423767,
   "original_name": "creme",
   "owner": {
     "name": "Spotify",
@@ -183,30 +183,6 @@
     {
       "added_at": "2026-11-27 03:01:48",
       "album": {
-        "name": "ESS\u00caNCIA DE RISCO",
-        "url": "https://open.spotify.com/album/1isEZTDWqASfLOXpzAWVlA"
-      },
-      "artists": [
-        {
-          "name": "Niink",
-          "url": "https://open.spotify.com/artist/6MQ7E3HXWR3Djm3miL79mn"
-        },
-        {
-          "name": "Veigh",
-          "url": "https://open.spotify.com/artist/4YqwRbMLqGHRHLS1w2ZKse"
-        },
-        {
-          "name": "Supernova Ent",
-          "url": "https://open.spotify.com/artist/3prRKGJz16RRMRSIM97nHw"
-        }
-      ],
-      "duration_ms": 149206,
-      "name": "JEITO MLK",
-      "url": "https://open.spotify.com/track/6dfYHwUrpp3T352E7v5uuB"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
         "name": "Para Todas do Job, Vol. 2",
         "url": "https://open.spotify.com/album/37s69bZo0PJKx5nIl1fa7i"
       },
@@ -239,6 +215,30 @@
       "duration_ms": 143283,
       "name": "Makoto",
       "url": "https://open.spotify.com/track/4puZqkTrVMOw0F1e6hEqAB"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
+        "name": "ESS\u00caNCIA DE RISCO",
+        "url": "https://open.spotify.com/album/1isEZTDWqASfLOXpzAWVlA"
+      },
+      "artists": [
+        {
+          "name": "Niink",
+          "url": "https://open.spotify.com/artist/6MQ7E3HXWR3Djm3miL79mn"
+        },
+        {
+          "name": "Veigh",
+          "url": "https://open.spotify.com/artist/4YqwRbMLqGHRHLS1w2ZKse"
+        },
+        {
+          "name": "Supernova Ent",
+          "url": "https://open.spotify.com/artist/3prRKGJz16RRMRSIM97nHw"
+        }
+      ],
+      "duration_ms": 149206,
+      "name": "JEITO MLK",
+      "url": "https://open.spotify.com/track/6dfYHwUrpp3T352E7v5uuB"
     },
     {
       "added_at": "2026-11-27 03:01:48",
@@ -511,6 +511,30 @@
     {
       "added_at": "2026-11-27 03:01:48",
       "album": {
+        "name": "N\u00d3S ERA DURO 2",
+        "url": "https://open.spotify.com/album/3PMzK5t6EmgpKZQiJYhZKw"
+      },
+      "artists": [
+        {
+          "name": "Chefin",
+          "url": "https://open.spotify.com/artist/68PYmgkbRP1qZnEWOry7sB"
+        },
+        {
+          "name": "LB \u00danico",
+          "url": "https://open.spotify.com/artist/7w1eimo0NMZhuwNZTf4MHY"
+        },
+        {
+          "name": "Doid\u00e3o Beats",
+          "url": "https://open.spotify.com/artist/1SY2NQQLliQAXoi0YtGZQm"
+        }
+      ],
+      "duration_ms": 181714,
+      "name": "N\u00d3S ERA DURO 2",
+      "url": "https://open.spotify.com/track/19y65LZOi0L7ZtOxSCfaHc"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
         "name": "Raul Tamb\u00e9m Ama",
         "url": "https://open.spotify.com/album/4QFUqGHkey3vRtHnTcWsKL"
       },
@@ -539,30 +563,6 @@
       "duration_ms": 207692,
       "name": "Brincar com meu cora\u00e7\u00e3o",
       "url": "https://open.spotify.com/track/3EDeKnxMfaGF2McLKIS8c5"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
-        "name": "N\u00d3S ERA DURO 2",
-        "url": "https://open.spotify.com/album/3PMzK5t6EmgpKZQiJYhZKw"
-      },
-      "artists": [
-        {
-          "name": "Chefin",
-          "url": "https://open.spotify.com/artist/68PYmgkbRP1qZnEWOry7sB"
-        },
-        {
-          "name": "LB \u00danico",
-          "url": "https://open.spotify.com/artist/7w1eimo0NMZhuwNZTf4MHY"
-        },
-        {
-          "name": "Doid\u00e3o Beats",
-          "url": "https://open.spotify.com/artist/1SY2NQQLliQAXoi0YtGZQm"
-        }
-      ],
-      "duration_ms": 181714,
-      "name": "N\u00d3S ERA DURO 2",
-      "url": "https://open.spotify.com/track/19y65LZOi0L7ZtOxSCfaHc"
     },
     {
       "added_at": "2026-11-27 03:01:48",
@@ -739,6 +739,22 @@
     {
       "added_at": "2026-11-27 03:01:48",
       "album": {
+        "name": "Foi S\u00f3 Um Sonho",
+        "url": "https://open.spotify.com/album/44bBmbb48oCOR9YNJEj6uB"
+      },
+      "artists": [
+        {
+          "name": "Lil Bru",
+          "url": "https://open.spotify.com/artist/7AOirdD5JR97NX9VqOYZsI"
+        }
+      ],
+      "duration_ms": 187317,
+      "name": "Foi S\u00f3 Um Sonho",
+      "url": "https://open.spotify.com/track/4x6tWFkc4nSShIfb4f2DdE"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
         "name": "Depois Desse Show",
         "url": "https://open.spotify.com/album/0TUgdpPbD2eWUpzM5MHUQ5"
       },
@@ -763,38 +779,6 @@
     {
       "added_at": "2026-11-27 03:01:48",
       "album": {
-        "name": "Foi S\u00f3 Um Sonho",
-        "url": "https://open.spotify.com/album/44bBmbb48oCOR9YNJEj6uB"
-      },
-      "artists": [
-        {
-          "name": "Lil Bru",
-          "url": "https://open.spotify.com/artist/7AOirdD5JR97NX9VqOYZsI"
-        }
-      ],
-      "duration_ms": 187317,
-      "name": "Foi S\u00f3 Um Sonho",
-      "url": "https://open.spotify.com/track/4x6tWFkc4nSShIfb4f2DdE"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
-        "name": "EU TE BUSCO \u00c0S 6",
-        "url": "https://open.spotify.com/album/5fnWHCNRiUMvTEIx8ByJYC"
-      },
-      "artists": [
-        {
-          "name": "tarisiix",
-          "url": "https://open.spotify.com/artist/4b5I4xEeXjnhiWqMFQU3Si"
-        }
-      ],
-      "duration_ms": 162461,
-      "name": "EU TE BUSCO \u00c0S 6",
-      "url": "https://open.spotify.com/track/0I9gm7sCtIJYdYBTY6e9ps"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
         "name": "Milimetricamente",
         "url": "https://open.spotify.com/album/2bLC72Tw2KnX4TtZzjGdjP"
       },
@@ -811,6 +795,22 @@
       "duration_ms": 122834,
       "name": "Milimetricamente",
       "url": "https://open.spotify.com/track/3ft54zejZ2blYytvFuXqbH"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
+        "name": "EU TE BUSCO \u00c0S 6",
+        "url": "https://open.spotify.com/album/5fnWHCNRiUMvTEIx8ByJYC"
+      },
+      "artists": [
+        {
+          "name": "tarisiix",
+          "url": "https://open.spotify.com/artist/4b5I4xEeXjnhiWqMFQU3Si"
+        }
+      ],
+      "duration_ms": 162461,
+      "name": "EU TE BUSCO \u00c0S 6",
+      "url": "https://open.spotify.com/track/0I9gm7sCtIJYdYBTY6e9ps"
     },
     {
       "added_at": "2026-11-27 03:01:48",
@@ -835,6 +835,26 @@
       "duration_ms": 142677,
       "name": "VAI TOMANDO",
       "url": "https://open.spotify.com/track/6Cissij4MMX6vApChJEZgp"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
+        "name": "Kyan Ao Vivo no SALA",
+        "url": "https://open.spotify.com/album/6yUcI0K6YY37m1Tgs6Nuq6"
+      },
+      "artists": [
+        {
+          "name": "Podpah Records",
+          "url": "https://open.spotify.com/artist/2T7D6AqqCy0OIZyx3m8829"
+        },
+        {
+          "name": "Kyan",
+          "url": "https://open.spotify.com/artist/05qCf6M7E7AxizHVmrcPqh"
+        }
+      ],
+      "duration_ms": 155500,
+      "name": "Neguin 171 - Ao Vivo no SALA",
+      "url": "https://open.spotify.com/track/1ViLU4wvRhfB497pHAqZxV"
     },
     {
       "added_at": "2026-11-27 03:01:48",
@@ -867,26 +887,6 @@
       "duration_ms": 121702,
       "name": "D2",
       "url": "https://open.spotify.com/track/7N3YzKwla4g2ayfBtf5k41"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
-        "name": "Kyan Ao Vivo no SALA",
-        "url": "https://open.spotify.com/album/6yUcI0K6YY37m1Tgs6Nuq6"
-      },
-      "artists": [
-        {
-          "name": "Podpah Records",
-          "url": "https://open.spotify.com/artist/2T7D6AqqCy0OIZyx3m8829"
-        },
-        {
-          "name": "Kyan",
-          "url": "https://open.spotify.com/artist/05qCf6M7E7AxizHVmrcPqh"
-        }
-      ],
-      "duration_ms": 155500,
-      "name": "Neguin 171 - Ao Vivo no SALA",
-      "url": "https://open.spotify.com/track/1ViLU4wvRhfB497pHAqZxV"
     },
     {
       "added_at": "2026-11-27 03:01:48",
@@ -1067,6 +1067,30 @@
     {
       "added_at": "2026-11-27 03:01:48",
       "album": {
+        "name": "Amor ou Solid\u00e3o?",
+        "url": "https://open.spotify.com/album/7lp3LXZKAhvSYBFs3KD0RY"
+      },
+      "artists": [
+        {
+          "name": "LUKA",
+          "url": "https://open.spotify.com/artist/1qYaM9h5VHYbHxIlr4UIa0"
+        },
+        {
+          "name": "Borges",
+          "url": "https://open.spotify.com/artist/6jBww4kwlSrjaNYP7AQPtX"
+        },
+        {
+          "name": "MC Kevin o Chris",
+          "url": "https://open.spotify.com/artist/2UMj7NCbuqy1yUZmiSYGjJ"
+        }
+      ],
+      "duration_ms": 145923,
+      "name": "Amor ou Solid\u00e3o?",
+      "url": "https://open.spotify.com/track/2FOLnTJ8VBkcCMCTrvR34i"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
         "name": "GLA",
         "url": "https://open.spotify.com/album/40DNO5slQbdqxp7ofe4JZL"
       },
@@ -1091,30 +1115,6 @@
       "duration_ms": 201904,
       "name": "GLA",
       "url": "https://open.spotify.com/track/5xtjMmsgTGARUHQw5EOdAC"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
-        "name": "Amor ou Solid\u00e3o?",
-        "url": "https://open.spotify.com/album/7lp3LXZKAhvSYBFs3KD0RY"
-      },
-      "artists": [
-        {
-          "name": "LUKA",
-          "url": "https://open.spotify.com/artist/1qYaM9h5VHYbHxIlr4UIa0"
-        },
-        {
-          "name": "Borges",
-          "url": "https://open.spotify.com/artist/6jBww4kwlSrjaNYP7AQPtX"
-        },
-        {
-          "name": "MC Kevin o Chris",
-          "url": "https://open.spotify.com/artist/2UMj7NCbuqy1yUZmiSYGjJ"
-        }
-      ],
-      "duration_ms": 145923,
-      "name": "Amor ou Solid\u00e3o?",
-      "url": "https://open.spotify.com/track/2FOLnTJ8VBkcCMCTrvR34i"
     },
     {
       "added_at": "2026-11-27 03:01:48",
@@ -1171,66 +1171,6 @@
     {
       "added_at": "2026-11-27 03:01:48",
       "album": {
-        "name": "Escolhas",
-        "url": "https://open.spotify.com/album/1a6S7FW7Qh1xBYVsXEH34S"
-      },
-      "artists": [
-        {
-          "name": "DRESSA",
-          "url": "https://open.spotify.com/artist/5BkfMMgLbEy1WzYk2gH8Al"
-        },
-        {
-          "name": "Mc Davi",
-          "url": "https://open.spotify.com/artist/1cYhx7ZOhYoVmnDPb9KMwo"
-        },
-        {
-          "name": "Trick",
-          "url": "https://open.spotify.com/artist/1WLVUunmc5UgrR7gGCdiKa"
-        },
-        {
-          "name": "Marquinho no Beat",
-          "url": "https://open.spotify.com/artist/4Z9aFsrQeXQbKIOryEkfqe"
-        },
-        {
-          "name": "Galdino",
-          "url": "https://open.spotify.com/artist/0WvTL8PecsD3VxRGuHdSxj"
-        }
-      ],
-      "duration_ms": 181079,
-      "name": "Escolhas",
-      "url": "https://open.spotify.com/track/1Mr9eFlc36B0geFXvVvNEA"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
-        "name": "BAILA IGUAL VINI",
-        "url": "https://open.spotify.com/album/2dq5BaKXGJDum1p169N8vM"
-      },
-      "artists": [
-        {
-          "name": "Arthurzim",
-          "url": "https://open.spotify.com/artist/60chcKrdgEA7TZbi4fWVri"
-        },
-        {
-          "name": "3X",
-          "url": "https://open.spotify.com/artist/46VTErrP5GnZwq602AEVLp"
-        },
-        {
-          "name": "OLIE",
-          "url": "https://open.spotify.com/artist/3lhjMeQAJL0YU6Hc4MGPTl"
-        },
-        {
-          "name": "JHXW",
-          "url": "https://open.spotify.com/artist/6DsMACWhJ5AgWLkZA2f5BV"
-        }
-      ],
-      "duration_ms": 160718,
-      "name": "BAILA IGUAL VINI",
-      "url": "https://open.spotify.com/track/4GNQdhAwDz6Qv1Wa8Lx6zH"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
         "name": "T\u00e1 bom",
         "url": "https://open.spotify.com/album/2xwIxDkdcbGGPA0Nlngj2f"
       },
@@ -1263,6 +1203,90 @@
     {
       "added_at": "2026-11-27 03:01:48",
       "album": {
+        "name": "Escolhas",
+        "url": "https://open.spotify.com/album/1a6S7FW7Qh1xBYVsXEH34S"
+      },
+      "artists": [
+        {
+          "name": "DRESSA",
+          "url": "https://open.spotify.com/artist/5BkfMMgLbEy1WzYk2gH8Al"
+        },
+        {
+          "name": "Mc Davi",
+          "url": "https://open.spotify.com/artist/1cYhx7ZOhYoVmnDPb9KMwo"
+        },
+        {
+          "name": "Trick",
+          "url": "https://open.spotify.com/artist/1WLVUunmc5UgrR7gGCdiKa"
+        },
+        {
+          "name": "Marquinho no Beat",
+          "url": "https://open.spotify.com/artist/4Z9aFsrQeXQbKIOryEkfqe"
+        },
+        {
+          "name": "Galdino",
+          "url": "https://open.spotify.com/artist/0WvTL8PecsD3VxRGuHdSxj"
+        }
+      ],
+      "duration_ms": 181079,
+      "name": "Escolhas",
+      "url": "https://open.spotify.com/track/1Mr9eFlc36B0geFXvVvNEA"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
+        "name": "TODAS AS VEZES",
+        "url": "https://open.spotify.com/album/1eZ8D2Mvu6w4yn0Pf8KqZo"
+      },
+      "artists": [
+        {
+          "name": "TOKIODK",
+          "url": "https://open.spotify.com/artist/3l3kTDXnvYNA4u1kLLvLn2"
+        },
+        {
+          "name": "MC Hariel",
+          "url": "https://open.spotify.com/artist/0pcoadNMmvrUyab1RxWBoV"
+        },
+        {
+          "name": "Ecologyk",
+          "url": "https://open.spotify.com/artist/1mohmQWtxDNZcBGkfxG4eW"
+        }
+      ],
+      "duration_ms": 170476,
+      "name": "TODAS AS VEZES",
+      "url": "https://open.spotify.com/track/5zIZ8Z1ENlQZFPxTvq7gQy"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
+        "name": "BAILA IGUAL VINI",
+        "url": "https://open.spotify.com/album/2dq5BaKXGJDum1p169N8vM"
+      },
+      "artists": [
+        {
+          "name": "Arthurzim",
+          "url": "https://open.spotify.com/artist/60chcKrdgEA7TZbi4fWVri"
+        },
+        {
+          "name": "3X",
+          "url": "https://open.spotify.com/artist/46VTErrP5GnZwq602AEVLp"
+        },
+        {
+          "name": "OLIE",
+          "url": "https://open.spotify.com/artist/3lhjMeQAJL0YU6Hc4MGPTl"
+        },
+        {
+          "name": "JHXW",
+          "url": "https://open.spotify.com/artist/6DsMACWhJ5AgWLkZA2f5BV"
+        }
+      ],
+      "duration_ms": 160718,
+      "name": "BAILA IGUAL VINI",
+      "url": "https://open.spotify.com/track/4GNQdhAwDz6Qv1Wa8Lx6zH"
+    },
+    {
+      "added_at": "2026-11-27 03:01:48",
+      "album": {
         "name": "67 Igual Mola",
         "url": "https://open.spotify.com/album/4d97zHbUcr24M1zHqYbcuG"
       },
@@ -1291,30 +1315,6 @@
       "duration_ms": 175237,
       "name": "67 Igual Mola",
       "url": "https://open.spotify.com/track/3hsiqSLwUG1LUrpW1L0J6a"
-    },
-    {
-      "added_at": "2026-11-27 03:01:48",
-      "album": {
-        "name": "TODAS AS VEZES",
-        "url": "https://open.spotify.com/album/1eZ8D2Mvu6w4yn0Pf8KqZo"
-      },
-      "artists": [
-        {
-          "name": "TOKIODK",
-          "url": "https://open.spotify.com/artist/3l3kTDXnvYNA4u1kLLvLn2"
-        },
-        {
-          "name": "MC Hariel",
-          "url": "https://open.spotify.com/artist/0pcoadNMmvrUyab1RxWBoV"
-        },
-        {
-          "name": "Ecologyk",
-          "url": "https://open.spotify.com/artist/1mohmQWtxDNZcBGkfxG4eW"
-        }
-      ],
-      "duration_ms": 170476,
-      "name": "TODAS AS VEZES",
-      "url": "https://open.spotify.com/track/5zIZ8Z1ENlQZFPxTvq7gQy"
     },
     {
       "added_at": "2026-11-27 03:01:48",

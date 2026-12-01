@@ -2,7 +2,7 @@
 
 ### [This Is The Marías](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1pweud)
 
-> This is The Marías\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 43 songs - 2 hr 22 min
 

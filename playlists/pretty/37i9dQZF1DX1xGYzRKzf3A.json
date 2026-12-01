@@ -1,6 +1,6 @@
 {
   "description": "Tierra linda que siempre sue\u00f1o, y que muy dentro llevo. Ciudad de Monterrey \u2665\ufe0f",
-  "num_followers": 181058,
+  "num_followers": 181109,
   "original_name": "Coraz\u00f3n Regio ",
   "owner": {
     "name": "Spotify",
@@ -59,6 +59,22 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
+        "name": "El Aferrado",
+        "url": "https://open.spotify.com/album/50JOxUvIxX7M3glXWM2Ubi"
+      },
+      "artists": [
+        {
+          "name": "Juli\u00f3n \u00c1lvarez y su Norte\u00f1o Banda",
+          "url": "https://open.spotify.com/artist/1bfl0AU8SqmLkElptOprhC"
+        }
+      ],
+      "duration_ms": 161906,
+      "name": "Pong\u00e1monos De Acuerdo",
+      "url": "https://open.spotify.com/track/1OZpgVRQKkxcoeEocqTMRZ"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
         "name": "Patadas de Ahogado",
         "url": "https://open.spotify.com/album/418IgoKv4nyde6c9YCDYDj"
       },
@@ -75,22 +91,6 @@
       "duration_ms": 224835,
       "name": "Patadas de Ahogado",
       "url": "https://open.spotify.com/track/4WefXOf8I4gMjdj2kBJgkl"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
-        "name": "El Aferrado",
-        "url": "https://open.spotify.com/album/50JOxUvIxX7M3glXWM2Ubi"
-      },
-      "artists": [
-        {
-          "name": "Juli\u00f3n \u00c1lvarez y su Norte\u00f1o Banda",
-          "url": "https://open.spotify.com/artist/1bfl0AU8SqmLkElptOprhC"
-        }
-      ],
-      "duration_ms": 161906,
-      "name": "Pong\u00e1monos De Acuerdo",
-      "url": "https://open.spotify.com/track/1OZpgVRQKkxcoeEocqTMRZ"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -295,22 +295,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Mucho Barato",
-        "url": "https://open.spotify.com/album/12Fkvf2oi1B6yjDwkMrUog"
-      },
-      "artists": [
-        {
-          "name": "Control Machete",
-          "url": "https://open.spotify.com/artist/628gUkswCfCS1hIOOHmIpK"
-        }
-      ],
-      "duration_ms": 215266,
-      "name": "Comprendes, Mendes?",
-      "url": "https://open.spotify.com/track/2YRDxUyqAXbukcjClvuYsd"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Pante\u00f3n Rococ\u00f3",
         "url": "https://open.spotify.com/album/1mTglsLyY3nJ3Qj7vPtbpg"
       },
@@ -323,6 +307,22 @@
       "duration_ms": 225173,
       "name": "Vendedora de Caricias",
       "url": "https://open.spotify.com/track/4jikVslCvDrDysc3p4tFHM"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Mucho Barato",
+        "url": "https://open.spotify.com/album/12Fkvf2oi1B6yjDwkMrUog"
+      },
+      "artists": [
+        {
+          "name": "Control Machete",
+          "url": "https://open.spotify.com/artist/628gUkswCfCS1hIOOHmIpK"
+        }
+      ],
+      "duration_ms": 215266,
+      "name": "Comprendes, Mendes?",
+      "url": "https://open.spotify.com/track/2YRDxUyqAXbukcjClvuYsd"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -375,22 +375,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Artilleria Pesada, Presenta:",
-        "url": "https://open.spotify.com/album/4EK8c4DmpA3uhyKt6P2B2v"
-      },
-      "artists": [
-        {
-          "name": "Control Machete",
-          "url": "https://open.spotify.com/artist/628gUkswCfCS1hIOOHmIpK"
-        }
-      ],
-      "duration_ms": 253880,
-      "name": "Si Se\u00f1or",
-      "url": "https://open.spotify.com/track/3MameTW9RiNTUpFEoadsA3"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Pelotero A La Bola",
         "url": "https://open.spotify.com/album/51HYdUR0UOPZuxVMDKELN6"
       },
@@ -407,6 +391,22 @@
       "duration_ms": 156710,
       "name": "Pelotero A La Bola",
       "url": "https://open.spotify.com/track/2HjRqfkjGe33JGlOdTtswE"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Artilleria Pesada, Presenta:",
+        "url": "https://open.spotify.com/album/4EK8c4DmpA3uhyKt6P2B2v"
+      },
+      "artists": [
+        {
+          "name": "Control Machete",
+          "url": "https://open.spotify.com/artist/628gUkswCfCS1hIOOHmIpK"
+        }
+      ],
+      "duration_ms": 253880,
+      "name": "Si Se\u00f1or",
+      "url": "https://open.spotify.com/track/3MameTW9RiNTUpFEoadsA3"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -491,22 +491,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "El Desorden",
-        "url": "https://open.spotify.com/album/07XhIDBf3asLUakoprXiek"
-      },
-      "artists": [
-        {
-          "name": "De Parranda",
-          "url": "https://open.spotify.com/artist/0OTHm6AFLxgeTm0gHNOuWi"
-        }
-      ],
-      "duration_ms": 234944,
-      "name": "El Desorden",
-      "url": "https://open.spotify.com/track/5wTJR7wThGAXecobfYhytr"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Sergio El Bailador",
         "url": "https://open.spotify.com/album/1sk1X49mukrl5sFPjCtk1y"
       },
@@ -519,6 +503,22 @@
       "duration_ms": 169600,
       "name": "Sergio el Bailador",
       "url": "https://open.spotify.com/track/3M7WBL64QOmuPiPjhySCJW"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "El Desorden",
+        "url": "https://open.spotify.com/album/07XhIDBf3asLUakoprXiek"
+      },
+      "artists": [
+        {
+          "name": "De Parranda",
+          "url": "https://open.spotify.com/artist/0OTHm6AFLxgeTm0gHNOuWi"
+        }
+      ],
+      "duration_ms": 234944,
+      "name": "El Desorden",
+      "url": "https://open.spotify.com/track/5wTJR7wThGAXecobfYhytr"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -723,18 +723,18 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Aquamosh",
-        "url": "https://open.spotify.com/album/6QxPNkckiFeiIB5ijjyWSk"
+        "name": "Por Amor A Ti",
+        "url": "https://open.spotify.com/album/1O8ZCkuCwPpvTAzhdNOUQy"
       },
       "artists": [
         {
-          "name": "Plastilina Mosh",
-          "url": "https://open.spotify.com/artist/4PtVXWSOmF4Tox1jj6ctSq"
+          "name": "Arnulfo Jr. \"Rey Y As\"",
+          "url": "https://open.spotify.com/artist/02nFFG9OM3C6J5jSSa5zdg"
         }
       ],
-      "duration_ms": 262613,
-      "name": "Mr. P-Mosh",
-      "url": "https://open.spotify.com/track/12Q3hN5YwbjZ0jkcHmuABo"
+      "duration_ms": 217813,
+      "name": "Soy De La Calle",
+      "url": "https://open.spotify.com/track/4ANwRC8rQJHkaciHKYfUzQ"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -755,18 +755,18 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Por Amor A Ti",
-        "url": "https://open.spotify.com/album/1O8ZCkuCwPpvTAzhdNOUQy"
+        "name": "Aquamosh",
+        "url": "https://open.spotify.com/album/6QxPNkckiFeiIB5ijjyWSk"
       },
       "artists": [
         {
-          "name": "Arnulfo Jr. \"Rey Y As\"",
-          "url": "https://open.spotify.com/artist/02nFFG9OM3C6J5jSSa5zdg"
+          "name": "Plastilina Mosh",
+          "url": "https://open.spotify.com/artist/4PtVXWSOmF4Tox1jj6ctSq"
         }
       ],
-      "duration_ms": 217813,
-      "name": "Soy De La Calle",
-      "url": "https://open.spotify.com/track/4ANwRC8rQJHkaciHKYfUzQ"
+      "duration_ms": 262613,
+      "name": "Mr. P-Mosh",
+      "url": "https://open.spotify.com/track/12Q3hN5YwbjZ0jkcHmuABo"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1079,22 +1079,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Artilleria Pesada, Presenta:",
-        "url": "https://open.spotify.com/album/4EK8c4DmpA3uhyKt6P2B2v"
-      },
-      "artists": [
-        {
-          "name": "Control Machete",
-          "url": "https://open.spotify.com/artist/628gUkswCfCS1hIOOHmIpK"
-        }
-      ],
-      "duration_ms": 381186,
-      "name": "Ileso",
-      "url": "https://open.spotify.com/track/15cuGrCRcbTwSA3yVTGLnq"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Algo en ti",
         "url": "https://open.spotify.com/album/3oZu2VPa8zKrrcWk6VXTqi"
       },
@@ -1107,6 +1091,22 @@
       "duration_ms": 248666,
       "name": "Hay Algo en ti",
       "url": "https://open.spotify.com/track/5xNqXLwdG5m5RrJfFkigVW"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Artilleria Pesada, Presenta:",
+        "url": "https://open.spotify.com/album/4EK8c4DmpA3uhyKt6P2B2v"
+      },
+      "artists": [
+        {
+          "name": "Control Machete",
+          "url": "https://open.spotify.com/artist/628gUkswCfCS1hIOOHmIpK"
+        }
+      ],
+      "duration_ms": 381186,
+      "name": "Ileso",
+      "url": "https://open.spotify.com/track/15cuGrCRcbTwSA3yVTGLnq"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1175,6 +1175,22 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
+        "name": "Nuestra Navidad",
+        "url": "https://open.spotify.com/album/2Qor7EZHAQTWGObOaSXaSm"
+      },
+      "artists": [
+        {
+          "name": "Los Mier",
+          "url": "https://open.spotify.com/artist/2B8mbONjmLnXk4wpqF5UPQ"
+        }
+      ],
+      "duration_ms": 230600,
+      "name": "Hoy Vi A Santa Claus Besar A Mama",
+      "url": "https://open.spotify.com/track/20xpEy5KeTKAvaDU3csbTD"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
         "name": "Falsa Traici\u00f3n",
         "url": "https://open.spotify.com/album/0hgNADfjKFvsM3SwgKRqnR"
       },
@@ -1219,22 +1235,6 @@
       "duration_ms": 240480,
       "name": "Qu\u00edtame Ese Hombre Del Coraz\u00f3n - Norte\u00f1a Version",
       "url": "https://open.spotify.com/track/1JffhRkcjxOEN2fDDVWCHA"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
-        "name": "Nuestra Navidad",
-        "url": "https://open.spotify.com/album/2Qor7EZHAQTWGObOaSXaSm"
-      },
-      "artists": [
-        {
-          "name": "Los Mier",
-          "url": "https://open.spotify.com/artist/2B8mbONjmLnXk4wpqF5UPQ"
-        }
-      ],
-      "duration_ms": 230600,
-      "name": "Hoy Vi A Santa Claus Besar A Mama",
-      "url": "https://open.spotify.com/track/20xpEy5KeTKAvaDU3csbTD"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1395,22 +1395,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Aqui Esta",
-        "url": "https://open.spotify.com/album/6jfyXseqlu9UypEkn7M4RM"
-      },
-      "artists": [
-        {
-          "name": "David Olivarez",
-          "url": "https://open.spotify.com/artist/41WfhF5UfpKXMpkkCXbeCm"
-        }
-      ],
-      "duration_ms": 253022,
-      "name": "So\u00f1ador",
-      "url": "https://open.spotify.com/track/5RzWVF7MJ0qQE0de4nMdjg"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "15 Boleros De Oro",
         "url": "https://open.spotify.com/album/3tTkjFxSMIyKTi3KgnqgpT"
       },
@@ -1423,6 +1407,22 @@
       "duration_ms": 177973,
       "name": "En Eso No Quedamos",
       "url": "https://open.spotify.com/track/1FUQ3tfR1LuZmptkavWTQa"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Aqui Esta",
+        "url": "https://open.spotify.com/album/6jfyXseqlu9UypEkn7M4RM"
+      },
+      "artists": [
+        {
+          "name": "David Olivarez",
+          "url": "https://open.spotify.com/artist/41WfhF5UfpKXMpkkCXbeCm"
+        }
+      ],
+      "duration_ms": 253022,
+      "name": "So\u00f1ador",
+      "url": "https://open.spotify.com/track/5RzWVF7MJ0qQE0de4nMdjg"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1475,22 +1475,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "A.B. Quintanilla III Presents Kumbia Kings Greatest Hits \"Album Versions\"",
-        "url": "https://open.spotify.com/album/1RGWEZOK9E2fH75E6D3cqZ"
-      },
-      "artists": [
-        {
-          "name": "A.B. Quintanilla III Y Los Kumbia Kings",
-          "url": "https://open.spotify.com/artist/6BMQo3hxi4qwLiZpHKK5iL"
-        }
-      ],
-      "duration_ms": 256306,
-      "name": "Boom Boom",
-      "url": "https://open.spotify.com/track/5Qwinf4K7rDH2WXESLNUxi"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "15 Boleros De Oro",
         "url": "https://open.spotify.com/album/3tTkjFxSMIyKTi3KgnqgpT"
       },
@@ -1519,6 +1503,22 @@
       "duration_ms": 218337,
       "name": "Cumbia de Nuevo Le\u00f3n",
       "url": "https://open.spotify.com/track/4ibivMUDrnGixov6ca0FML"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "A.B. Quintanilla III Presents Kumbia Kings Greatest Hits \"Album Versions\"",
+        "url": "https://open.spotify.com/album/1RGWEZOK9E2fH75E6D3cqZ"
+      },
+      "artists": [
+        {
+          "name": "A.B. Quintanilla III Y Los Kumbia Kings",
+          "url": "https://open.spotify.com/artist/6BMQo3hxi4qwLiZpHKK5iL"
+        }
+      ],
+      "duration_ms": 256306,
+      "name": "Boom Boom",
+      "url": "https://open.spotify.com/track/5Qwinf4K7rDH2WXESLNUxi"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1699,18 +1699,18 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Un Poco De Tiempo",
-        "url": "https://open.spotify.com/album/3FXtE0YmR088BH0XsjCDiH"
+        "name": "15 Grandes Exitos",
+        "url": "https://open.spotify.com/album/50uNNuDhDgqELZa3mPkR9y"
       },
       "artists": [
         {
-          "name": "El Pega Pega de Emilio Reyna",
-          "url": "https://open.spotify.com/artist/0x52e0YL0cI2UXC6w3C630"
+          "name": "Los Reyes Locos",
+          "url": "https://open.spotify.com/artist/2Z7Kkkd0KGcx6cblKWVdUG"
         }
       ],
-      "duration_ms": 174432,
-      "name": "Mi Chica Fea",
-      "url": "https://open.spotify.com/track/6CgrdLEEXwjHDaDIdHKfiQ"
+      "duration_ms": 168333,
+      "name": "Coqueteando",
+      "url": "https://open.spotify.com/track/4Yhw1FNM4yLjsm2BsjOhKc"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1731,18 +1731,18 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "15 Grandes Exitos",
-        "url": "https://open.spotify.com/album/50uNNuDhDgqELZa3mPkR9y"
+        "name": "Un Poco De Tiempo",
+        "url": "https://open.spotify.com/album/3FXtE0YmR088BH0XsjCDiH"
       },
       "artists": [
         {
-          "name": "Los Reyes Locos",
-          "url": "https://open.spotify.com/artist/2Z7Kkkd0KGcx6cblKWVdUG"
+          "name": "El Pega Pega de Emilio Reyna",
+          "url": "https://open.spotify.com/artist/0x52e0YL0cI2UXC6w3C630"
         }
       ],
-      "duration_ms": 168333,
-      "name": "Coqueteando",
-      "url": "https://open.spotify.com/track/4Yhw1FNM4yLjsm2BsjOhKc"
+      "duration_ms": 174432,
+      "name": "Mi Chica Fea",
+      "url": "https://open.spotify.com/track/6CgrdLEEXwjHDaDIdHKfiQ"
     },
     {
       "added_at": "2026-06-08 18:17:51",
@@ -1923,22 +1923,6 @@
     {
       "added_at": "2026-06-08 18:17:51",
       "album": {
-        "name": "Siempre",
-        "url": "https://open.spotify.com/album/6gz2pSp3FRPv6yWUnQ0VdC"
-      },
-      "artists": [
-        {
-          "name": "Los Humildes",
-          "url": "https://open.spotify.com/artist/6SvtFKeZVpC4VTq5HQf7zm"
-        }
-      ],
-      "duration_ms": 192809,
-      "name": "Amor Limosnero",
-      "url": "https://open.spotify.com/track/6kk5NriWRn5my0USWHifUS"
-    },
-    {
-      "added_at": "2026-06-08 18:17:51",
-      "album": {
         "name": "Southern Exposure",
         "url": "https://open.spotify.com/album/4IcHdJ6RUEIWvMjRZok2O8"
       },
@@ -1951,6 +1935,22 @@
       "duration_ms": 231584,
       "name": "Suficiente Amor",
       "url": "https://open.spotify.com/track/44qOkD4nnJ5gazQTBQOYID"
+    },
+    {
+      "added_at": "2026-06-08 18:17:51",
+      "album": {
+        "name": "Siempre",
+        "url": "https://open.spotify.com/album/6gz2pSp3FRPv6yWUnQ0VdC"
+      },
+      "artists": [
+        {
+          "name": "Los Humildes",
+          "url": "https://open.spotify.com/artist/6SvtFKeZVpC4VTq5HQf7zm"
+        }
+      ],
+      "duration_ms": 192809,
+      "name": "Amor Limosnero",
+      "url": "https://open.spotify.com/track/6kk5NriWRn5my0USWHifUS"
     },
     {
       "added_at": "2026-06-08 18:17:51",

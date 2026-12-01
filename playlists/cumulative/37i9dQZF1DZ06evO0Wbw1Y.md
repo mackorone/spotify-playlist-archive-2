@@ -2,7 +2,7 @@
 
 ### [This Is Ventino](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Wbw1Y)
 
-> This is Ventino\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 58 songs - 3 hr 0 min
 

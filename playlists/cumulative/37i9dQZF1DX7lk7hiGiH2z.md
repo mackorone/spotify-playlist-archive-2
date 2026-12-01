@@ -4,7 +4,7 @@
 
 > Zeit für Plätzchen backen, Schlittschuhlaufen und Schneemann bauen 🍪⛸️☃️
 
-511 songs - 23 hr 48 min
+512 songs - 23 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -93,6 +93,7 @@
 | [Der Sommer sagt: "Auf Wiederseh'n!"](https://open.spotify.com/track/5D5apAAFmvWxHKYzV9fYoi) | [Liederkoffer](https://open.spotify.com/artist/4fs4NI8WUOYhMjjNzDf3f7) | [Der Sommer sagt: "Auf Wiederseh'n!"](https://open.spotify.com/album/6ZJoNJBigls3iiEatIYZKd) | 2:47 | 2023-08-31 | 2026-10-06 |
 | [Der tollste Tag deines Lebens](https://open.spotify.com/track/0LucQd1DOdPIZ5U0PgK9A6) | [DIKKA](https://open.spotify.com/artist/79BUGg8I39oq0mSeIetvob), [Kontra K](https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK) | [Der tollste Tag deines Lebens](https://open.spotify.com/album/6CYKR3TwmkV5vHSGVOWpYl) | 2:55 | 2024-05-10 | 2026-05-26 |
 | [Der Vampir](https://open.spotify.com/track/4FlV1Nn9kpVEJ3qprLc6Gx) | [Eddi & Dän](https://open.spotify.com/artist/16bEAeEFFLi2M6zQuI439D) | [Eddi & Dän singen neue Kinderlieder a cappella, Vol\. 2](https://open.spotify.com/album/7oeEW2bXn0HN2AzoPEIGiv) | 2:36 | 2023-10-16 | 2026-11-03 |
+| [Der Weihnachtsbaum](https://open.spotify.com/track/5Fag7ck8PIj1fAF4jFzWkI) | [3Berlin](https://open.spotify.com/artist/7eUEQQxUaukrKyzVjeWk1V) | [Summ, Summ, Summ! \- Die beliebtesten Weihnachtslieder, Vol\. 2](https://open.spotify.com/album/52iNynDl0MewHssFZky8yX) | 3:30 | 2026-11-27 |  |
 | [Der Weihnachtsmann ist eine Frau](https://open.spotify.com/track/6k3o3aMgSHDpHm4lp28xCp) | [Andreas Dorau](https://open.spotify.com/artist/7sbhauFwWAowzbg8yrm6wK) | [Unter meinem Bett\. Das Weihnachtsalbum](https://open.spotify.com/album/3AQbRqNj7LdKICSmwIrDQu) | 3:04 | 2023-11-14 | 2026-01-06 |
 | [Dickie, der dicke Delfin](https://open.spotify.com/track/1bnwtnDox65Be81ol7TX1x) | [Simone Sommerland](https://open.spotify.com/artist/04yr1h3maDSKvM08pgOezF), [Karsten Glück](https://open.spotify.com/artist/5Asmk7uzCjVJN77MLDnvma), [Die Kita\-Frösche](https://open.spotify.com/artist/2yOGWPXuL8wG3F1q5FWmep) | [Die 30 besten Urlaubs\- und Sommerlieder](https://open.spotify.com/album/40g5LCz4YfxQof3b9JqCI6) | 2:10 | 2023-06-28 | 2026-09-11 |
 | [Die Biene Maja](https://open.spotify.com/track/3BezYuG6mCGg6YWPhVIWuT) | [Karel Gott](https://open.spotify.com/artist/4zaslnpNr10iUFJGx0XqpM) | [Seine Grössten Hits](https://open.spotify.com/album/1Ds9LClF88ingQVwj2DEA8) | 2:37 | 2025-02-27 | 2026-11-12 |
@@ -360,7 +361,7 @@
 | [Nikolaus, Nikolaus](https://open.spotify.com/track/5m2iD9ImK5TxjScasHLo9H) | [Volker Rosin](https://open.spotify.com/artist/4LDZtk1nfyhIx4bzDDHoBf) | [Weckt den Weihnachtsmann](https://open.spotify.com/album/5Q8D7jMstKaZrKh6xCc18H) | 2:24 | 2023-11-14 |  |
 | [No Problama](https://open.spotify.com/track/1baMW3mcV1KzQ89lZrNkaC) | [Der singende Bauernhof](https://open.spotify.com/artist/1phaLooaZs3k7XOl7mCKeo) | [Frühjahrsputz auf dem singenden Bauernhof](https://open.spotify.com/album/2AA9MIW7BgHuToNsFCrCmN) | 1:58 | 2025-03-06 | 2026-09-11 |
 | [O je, Tannenbaum!](https://open.spotify.com/track/3UpOay0ipJUvhzk8YFeHl1) | [Enno Bunger](https://open.spotify.com/artist/0aiAgFPJcZggIkSUGDFdkD), [Unter meinem Bett](https://open.spotify.com/artist/7y89sMv0ADqEMEOo2tOIM7) | [Unter meinem Bett\. Das Weihnachtsalbum](https://open.spotify.com/album/3AQbRqNj7LdKICSmwIrDQu) | 3:41 | 2023-11-14 |  |
-| [O Tannenbaum](https://open.spotify.com/track/2qgt9DvHOd9Yu4BgUdtZ63) | [3Berlin](https://open.spotify.com/artist/7eUEQQxUaukrKyzVjeWk1V) | [Summ, Summ, Summ! \- Die beliebtesten Weihnachtslieder](https://open.spotify.com/album/6eDDX5gAtuCrsBtRIHpR4q) | 2:30 | 2023-11-14 |  |
+| [O Tannenbaum](https://open.spotify.com/track/2qgt9DvHOd9Yu4BgUdtZ63) | [3Berlin](https://open.spotify.com/artist/7eUEQQxUaukrKyzVjeWk1V) | [Summ, Summ, Summ! \- Die beliebtesten Weihnachtslieder](https://open.spotify.com/album/6eDDX5gAtuCrsBtRIHpR4q) | 2:30 | 2023-11-14 | 2026-12-01 |
 | [O\-O\-Osterei!](https://open.spotify.com/track/5ybkWO6EyyxKJK7DTeEPbm) | [Lichterkinder](https://open.spotify.com/artist/5poyNTy0YyDwAMSYBJ7zgv) | [O\-O\-Osterei!](https://open.spotify.com/album/37nAC8HX9MYeqTO5Nap17A) | 1:45 | 2024-03-27 | 2026-04-08 |
 | [Ohne dich hätt' ich mich nicht getraut](https://open.spotify.com/track/5dlhNyHb5S9AuixZqnPaNY) | [Christopher Annen](https://open.spotify.com/artist/2WWeCEF0kF9vHGlLlsHaRE) | [Unter meinem Bett 5](https://open.spotify.com/album/5JYmSMR3duFBHnSIKumZtG) | 4:13 | 2023-08-04 | 2025-09-23 |
 | [Oogie Boogie's Song](https://open.spotify.com/track/1TctVlWvNpmKGHMuPqJ5G2) | [Ed Ivory](https://open.spotify.com/artist/2Iv9xUxQZyMxknah773Sdw), [Ken Page](https://open.spotify.com/artist/5AAomuiyEWayklKG3qLv6U) | [Nightmare Before Christmas Special Edition](https://open.spotify.com/album/32hXKuDkMnpQaOI67xQj86) | 3:17 | 2023-10-30 | 2026-11-03 |

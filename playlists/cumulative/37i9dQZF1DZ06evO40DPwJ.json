@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-29",
-  "description": "This is Taio Cruz. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "name": "This Is Taio Cruz",
   "tracks": [
     {
@@ -936,7 +936,7 @@
       ],
       "date_added": "2022-10-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-22",
+      "date_removed": null,
       "duration_ms": 195893,
       "name": "Play",
       "url": "https://open.spotify.com/track/1Zy86iStgYViyKefN5cdkx"
@@ -1184,7 +1184,7 @@
       ],
       "date_added": "2021-12-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 192680,
       "name": "Tattoo",
       "url": "https://open.spotify.com/track/6n1kUdwc699rJD3A7sBKqb"

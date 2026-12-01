@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSV5Sri2Qa60.md) - [plain]
 
 > Where your new favourite bands are discovered\. Cover: The Healing Power of Horses
 
-[Spotify](https://open.spotify.com/user/spotify) - 85,583 likes - 50 songs - 3 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 85,582 likes - 50 songs - 3 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSV5Sri2Qa60.md) - [plain]
 | 40 | [Run Kid](https://open.spotify.com/track/2MIOg8OV9I7qxpXrCOPtNu) | [Arkayla](https://open.spotify.com/artist/09w9cxzjdgXxzACb0N3C50) | [Run Kid](https://open.spotify.com/album/7FMwvpxiU0ITuiVQSFlyLa) | 2:55 |
 | 41 | [A Little Less](https://open.spotify.com/track/5He1bjR7YKGzKi48UXzYVG) | [Blush](https://open.spotify.com/artist/3KUgWcAo6tBZwJPGMpgn1F) | [A Little Less](https://open.spotify.com/album/4cfrD9ge78TghfKNP7CEAx) | 3:22 |
 | 42 | [WHAT IF PHONES BUT TOO MUCH](https://open.spotify.com/track/5L5fXbJCVK6Ibu25SIa6Ry) | [WIDGET](https://open.spotify.com/artist/6HTVZ0zfUDlSVz6TcRfH1U) | [CLASSY HITS VOL.2](https://open.spotify.com/album/7inZFNGutNVY6i5e49EuCa) | 2:23 |
-| 43 | [Clotheslines](https://open.spotify.com/track/6gFASiRhLKDvzPqW5T37Km) | [EVELYN GRAY](https://open.spotify.com/artist/3ROjDWkV3PwlHpHKrSv1T8) | [Clotheslines](https://open.spotify.com/album/2JRL1KbfgQJqTH4iDWJe1W) | 3:33 |
+| 43 | [Clotheslines](https://open.spotify.com/track/6gFASiRhLKDvzPqW5T37Km) | [Evelyn Gray](https://open.spotify.com/artist/3ROjDWkV3PwlHpHKrSv1T8) | [Clotheslines](https://open.spotify.com/album/2JRL1KbfgQJqTH4iDWJe1W) | 3:33 |
 | 44 | [Witching Hour](https://open.spotify.com/track/2wRv8M3xboX9UHlkyvpn8l) | [Witch Post](https://open.spotify.com/artist/4TBDzXf9NfvFpqLOAodNYQ) | [Butterfly](https://open.spotify.com/album/3BB0xOQPvpn5Amjh3TFBfI) | 3:47 |
 | 45 | [Greeting](https://open.spotify.com/track/4CqCQwlWYqysAsuLtSQ716) | [Green Gardens](https://open.spotify.com/artist/5EwUOG0SThYLLXclwy1PiO) | [Greeting / I Am Kind](https://open.spotify.com/album/0OkkMf17vufxSQgq5g3HWL) | 2:28 |
 | 46 | [Tiles & Moss](https://open.spotify.com/track/5MHKVTslowdhxzyOLOgA5X) | [Pebbledash](https://open.spotify.com/artist/5nXn4Aa9Cifzc2mdJqqrIL) | [Tiles & Moss](https://open.spotify.com/album/6k1wy9i4vriYhKfBHIuWlx) | 4:03 |

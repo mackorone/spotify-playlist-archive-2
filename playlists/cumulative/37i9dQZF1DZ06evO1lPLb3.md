@@ -2,7 +2,7 @@
 
 ### [This Is Peggy Gou](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1lPLb3)
 
-> This is Peggy Gou\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 54 songs - 4 hr 24 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Eugenio Esquivel](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3m4i7D)
 
-> This is Eugenio Esquivel\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 53 songs - 2 hr 42 min
 

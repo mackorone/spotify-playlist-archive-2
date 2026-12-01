@@ -2,7 +2,7 @@
 
 ### [This Is Tems](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Cf9ug)
 
-> This is Tems\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 56 songs - 3 hr 8 min
 

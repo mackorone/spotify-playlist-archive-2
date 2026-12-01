@@ -2,7 +2,7 @@
 
 ### [This Is Shakira](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0jO79m)
 
-> This is Shakira\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 77 songs - 4 hr 26 min
 

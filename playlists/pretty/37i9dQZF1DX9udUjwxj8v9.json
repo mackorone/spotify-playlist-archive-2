@@ -1,6 +1,6 @@
 {
   "description": "minha carne \u00e9 de carnaval, meu cora\u00e7\u00e3o \u00e9 igual",
-  "num_followers": 154579,
+  "num_followers": 154582,
   "original_name": "carnavalizar",
   "owner": {
     "name": "Spotify",
@@ -147,6 +147,22 @@
     {
       "added_at": "2025-07-11 03:00:07",
       "album": {
+        "name": "Saulo Ao Vivo",
+        "url": "https://open.spotify.com/album/3OWLJAZKsy6UA5moqT3NYk"
+      },
+      "artists": [
+        {
+          "name": "Saulo",
+          "url": "https://open.spotify.com/artist/0l82Lk1LX5X2qqYuPSXTuf"
+        }
+      ],
+      "duration_ms": 205160,
+      "name": "Raiz de Todo Bem - Ao Vivo",
+      "url": "https://open.spotify.com/track/3chGzdnaSzyd2W8Tlvboib"
+    },
+    {
+      "added_at": "2025-07-11 03:00:07",
+      "album": {
         "name": "O Canto da Cidade",
         "url": "https://open.spotify.com/album/6RVTNpx6xpxRIXEVSrI3hl"
       },
@@ -175,22 +191,6 @@
       "duration_ms": 371720,
       "name": "Vai Passar",
       "url": "https://open.spotify.com/track/6xTxXhEXQyJJGlQtGSNsIp"
-    },
-    {
-      "added_at": "2025-07-11 03:00:07",
-      "album": {
-        "name": "Saulo Ao Vivo",
-        "url": "https://open.spotify.com/album/3OWLJAZKsy6UA5moqT3NYk"
-      },
-      "artists": [
-        {
-          "name": "Saulo",
-          "url": "https://open.spotify.com/artist/0l82Lk1LX5X2qqYuPSXTuf"
-        }
-      ],
-      "duration_ms": 205160,
-      "name": "Raiz de Todo Bem - Ao Vivo",
-      "url": "https://open.spotify.com/track/3chGzdnaSzyd2W8Tlvboib"
     },
     {
       "added_at": "2025-07-11 03:00:07",
@@ -323,6 +323,22 @@
     {
       "added_at": "2025-07-11 03:00:07",
       "album": {
+        "name": "Gera\u00e7\u00e3o Pop",
+        "url": "https://open.spotify.com/album/1SBKxrKIIgGyYMl43ffjnU"
+      },
+      "artists": [
+        {
+          "name": "Pepeu Gomes",
+          "url": "https://open.spotify.com/artist/3XLeGN8GPEzQarxiDoQURu"
+        }
+      ],
+      "duration_ms": 244826,
+      "name": "Eu tamb\u00e9m quero beijar",
+      "url": "https://open.spotify.com/track/52GKEkUJJUAPcYE8S0rZJV"
+    },
+    {
+      "added_at": "2025-07-11 03:00:07",
+      "album": {
         "name": "Sambas De Enredo Das Escolas De Samba 2019",
         "url": "https://open.spotify.com/album/66TEWcDCI9C2gO3HG89OCr"
       },
@@ -339,22 +355,6 @@
       "duration_ms": 271453,
       "name": "Hist\u00f3ria Para Ninar Gente Grande",
       "url": "https://open.spotify.com/track/5ofP0ayCr1BAMVxvsmyx7x"
-    },
-    {
-      "added_at": "2025-07-11 03:00:07",
-      "album": {
-        "name": "Gera\u00e7\u00e3o Pop",
-        "url": "https://open.spotify.com/album/1SBKxrKIIgGyYMl43ffjnU"
-      },
-      "artists": [
-        {
-          "name": "Pepeu Gomes",
-          "url": "https://open.spotify.com/artist/3XLeGN8GPEzQarxiDoQURu"
-        }
-      ],
-      "duration_ms": 244826,
-      "name": "Eu tamb\u00e9m quero beijar",
-      "url": "https://open.spotify.com/track/52GKEkUJJUAPcYE8S0rZJV"
     },
     {
       "added_at": "2025-07-11 03:00:07",

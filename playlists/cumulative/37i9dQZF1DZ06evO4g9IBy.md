@@ -2,7 +2,7 @@
 
 ### [This Is Stevie Nicks](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4g9IBy)
 
-> This is Stevie Nicks\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 78 songs - 5 hr 45 min
 

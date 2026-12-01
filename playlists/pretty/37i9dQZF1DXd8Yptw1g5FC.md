@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 
 > Samet Kardeşler, Sıla Şahin ve haftanın en iyi çıkışları!
 
-[Spotify](https://open.spotify.com/user/spotify) - 331,675 likes - 150 songs - 7 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 331,650 likes - 150 songs - 7 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 | 34 | [Der Gibi \- Akustik](https://open.spotify.com/track/6KlUXA7lgu8Qd66Gw0bVaV) | [Cevher](https://open.spotify.com/artist/5jUaU1L6PePJadPjzKYFXf) | [Der Gibi \(Akustik\)](https://open.spotify.com/album/4g6NIa4KLBk8FDNG043k5O) | 3:16 |
 | 35 | [DOGRU](https://open.spotify.com/track/1eMHEDyroQ5sf4jNeluqVp) | [Critical](https://open.spotify.com/artist/6dOAGo4z0syiCjbnlh4VSO) | [CUBE](https://open.spotify.com/album/2S5nWwob7HqAxE9rXvqHll) | 2:15 |
 | 36 | [Hayat Devam Ediyor](https://open.spotify.com/track/5jR48mTHuldqHwqo7lrdN6) | [Mehmet Elmas](https://open.spotify.com/artist/10BA29Asr9YbvkcBFJixDb) | [Hayat Devam Ediyor](https://open.spotify.com/album/2Kt2BHDnvVc6SUV3eO4giW) | 2:50 |
-| 37 | [AFFERDER MIYIM](https://open.spotify.com/track/0NK06c6peDKYtGHdksqCIa) | [Siyam](https://open.spotify.com/artist/20VUzeHAjxKUEJuXT6EiMo) | [AFFERDER MIYIM](https://open.spotify.com/album/4hfEui6BSkaGOzDWc167VT) | 2:06 |
+| 37 | [AFFEDER MİYİM?](https://open.spotify.com/track/0NK06c6peDKYtGHdksqCIa) | [Siyam](https://open.spotify.com/artist/20VUzeHAjxKUEJuXT6EiMo) | [AFFEDER MİYİM?](https://open.spotify.com/album/4hfEui6BSkaGOzDWc167VT) | 2:06 |
 | 38 | [Ah Neyleyim Gönül Senin Elinden \- Live](https://open.spotify.com/track/43tiorTfFBCKIkhYhwcSrz) | [Aynur Haşhaş](https://open.spotify.com/artist/7pdGxjLz9fq7aHUbQmOYHM) | [Ah Neyleyim Gönül Senin Elinden \(Live\)](https://open.spotify.com/album/4SR5Sq233QdyxNWUk0YhPd) | 4:55 |
 | 39 | [Sanmam](https://open.spotify.com/track/3PjBlyfYacRAHfbpQDqDQ6) | [Sura İskenderli](https://open.spotify.com/artist/1B0fCkXH620aujSMm3wIKS) | [Sanmam](https://open.spotify.com/album/3YOqU79uXv8cJ3Wv7GQiFV) | 2:58 |
 | 40 | [İkimiz Bir Fidanız](https://open.spotify.com/track/2PFGQ7enpeoPezvblasvIC) | [Hakkı Bulut](https://open.spotify.com/artist/7uFzQqE63ZhYMgPAGxdNTM), [Ahmet Sert](https://open.spotify.com/artist/3zLRL9izlIL1LKoyxMUqhh), [Mahmut Görgen](https://open.spotify.com/artist/0Ngvs1dpFZHZplyCjuncen) | [İkimiz Bir Fidanız](https://open.spotify.com/album/2sEKFTSvGDM4kLWrGNK27C) | 3:15 |
@@ -156,7 +156,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 | 146 | [Yerime Koy](https://open.spotify.com/track/2c9VVsBgk9ImT1IyjmXuUL) | [ARDA](https://open.spotify.com/artist/5FswCmAhB7cgXZkC7kgXYt) | [Yerime Koy](https://open.spotify.com/album/6MSNRhywdLcPHP4hwVgMhs) | 2:21 |
 | 147 | [AMG](https://open.spotify.com/track/4jSHpTeOBgTrVbDhOhkDEF) | [POLY](https://open.spotify.com/artist/2LQe5XVALrEOLUpm77yckq) | [AMG](https://open.spotify.com/album/2HTzpDSlfVRfrUWavO20HT) | 1:54 |
 | 148 | [Yanılsama](https://open.spotify.com/track/2EVlqGvV9PVT4OYeE5gyY1) | [fulya atıl](https://open.spotify.com/artist/1qyZBp10unS9oiQhDAYBeE) | [Yanılsama](https://open.spotify.com/album/6FbcQI6fMSQ2qLlhy2HmBS) | 3:31 |
-| 149 | [Yükseklerde \- Dip Gürültü Vol.3](https://open.spotify.com/track/3yaIijTzrT7G63L7QerKec) | [karTON](https://open.spotify.com/artist/2UldW6qHlKmr9a1WpySkzS) | [Dip Gürültü, Vol\. 3 \(Bağımsız Yeraltı Toplama / Turkish Lofi Music Compilation\)](https://open.spotify.com/album/2hpCWxxGn7icCcUruj74H5) | 3:31 |
+| 149 | [Yükseklerde \- Dip Gürültü Vol.3](https://open.spotify.com/track/3yaIijTzrT7G63L7QerKec) | [KARTON](https://open.spotify.com/artist/7ehIqnsAnRY2XGbuVLiYAU) | [Dip Gürültü, Vol\. 3 \(Bağımsız Yeraltı Toplama / Turkish Lofi Music Compilation\)](https://open.spotify.com/album/2hpCWxxGn7icCcUruj74H5) | 3:31 |
 | 150 | [El Kızı](https://open.spotify.com/track/6TkhAiSB5XhjDGcHLRsx5k) | [Tuğçe Taşan](https://open.spotify.com/artist/434vNY0xnUhDqel7qaGzN0), [Tansel D.](https://open.spotify.com/artist/5CeSHxmQ0HLyVgxWzAFuSX) | [El Kızı](https://open.spotify.com/album/0XAYBJb7aZK5iVa7STcfKo) | 3:05 |
 
 Snapshot ID: `AAAAAO7x/FW2ffANZZxRSli/soVy8wZU`

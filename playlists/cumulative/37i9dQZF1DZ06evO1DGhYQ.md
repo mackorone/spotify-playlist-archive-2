@@ -2,7 +2,7 @@
 
 ### [This Is ALI](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1DGhYQ)
 
-> This is ALI\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 73 songs - 4 hr 45 min
 

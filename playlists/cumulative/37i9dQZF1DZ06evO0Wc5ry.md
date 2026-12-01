@@ -2,7 +2,7 @@
 
 ### [This Is Outkast](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Wc5ry)
 
-> This is Outkast\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 70 songs - 4 hr 59 min
 

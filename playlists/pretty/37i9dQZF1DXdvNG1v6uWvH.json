@@ -1,6 +1,6 @@
 {
   "description": "Loksins New Music Friday! N\u00fd t\u00f3nlist fr\u00e1 d\u00f3ttir.x, Bella Kay og m\u00f6rgum fleirum!",
-  "num_followers": 9747,
+  "num_followers": 9746,
   "original_name": "New Music Friday Iceland",
   "owner": {
     "name": "Spotify",
@@ -504,7 +504,7 @@
           "url": "https://open.spotify.com/artist/5TvdGhdmRObqOkU6eGfXb5"
         }
       ],
-      "duration_ms": 134417,
+      "duration_ms": 134361,
       "name": "Hate That I Miss You",
       "url": "https://open.spotify.com/track/30swT4dPYS7vcsnwDmR9xH"
     },
@@ -523,6 +523,26 @@
       "duration_ms": 190880,
       "name": "Wake Up At Mine",
       "url": "https://open.spotify.com/track/61VM8F4lieVtzSOtrt4aQh"
+    },
+    {
+      "added_at": "2026-11-27 00:00:26",
+      "album": {
+        "name": "I Need A Breather",
+        "url": "https://open.spotify.com/album/4qrXI89q42Ulk1bV6L17CN"
+      },
+      "artists": [
+        {
+          "name": "Hannah Laing",
+          "url": "https://open.spotify.com/artist/1QEd635szhierW6gzRiS1o"
+        },
+        {
+          "name": "rhys from the sticks",
+          "url": "https://open.spotify.com/artist/4tmqN5uP0Aj50ylHgfwvVa"
+        }
+      ],
+      "duration_ms": 180106,
+      "name": "I Need A Breather",
+      "url": "https://open.spotify.com/track/0hbrfNfj6RkVOktOzBGRwb"
     },
     {
       "added_at": "2026-11-27 00:00:26",
@@ -547,26 +567,6 @@
       "duration_ms": 210026,
       "name": "Black Magic",
       "url": "https://open.spotify.com/track/6X5YclGknPL4zxirSAcxWQ"
-    },
-    {
-      "added_at": "2026-11-27 00:00:26",
-      "album": {
-        "name": "I Need A Breather",
-        "url": "https://open.spotify.com/album/4qrXI89q42Ulk1bV6L17CN"
-      },
-      "artists": [
-        {
-          "name": "Hannah Laing",
-          "url": "https://open.spotify.com/artist/1QEd635szhierW6gzRiS1o"
-        },
-        {
-          "name": "rhys from the sticks",
-          "url": "https://open.spotify.com/artist/4tmqN5uP0Aj50ylHgfwvVa"
-        }
-      ],
-      "duration_ms": 180106,
-      "name": "I Need A Breather",
-      "url": "https://open.spotify.com/track/0hbrfNfj6RkVOktOzBGRwb"
     },
     {
       "added_at": "2026-11-27 00:00:26",
@@ -611,6 +611,22 @@
     {
       "added_at": "2026-11-27 00:00:26",
       "album": {
+        "name": "C'est comme \u00e7a la vie",
+        "url": "https://open.spotify.com/album/3SIVDlcLMZezfeODTj8tBO"
+      },
+      "artists": [
+        {
+          "name": "Jain",
+          "url": "https://open.spotify.com/artist/2HHmvvSQ44ePDH7IKVzgK0"
+        }
+      ],
+      "duration_ms": 176128,
+      "name": "C'est comme \u00e7a la vie",
+      "url": "https://open.spotify.com/track/10CfSvulac6UIrewTUlW0Y"
+    },
+    {
+      "added_at": "2026-11-27 00:00:26",
+      "album": {
         "name": "V",
         "url": "https://open.spotify.com/album/4JSunZf7nyJYDmQEumhSgH"
       },
@@ -627,22 +643,6 @@
       "duration_ms": 130169,
       "name": "2 LATE",
       "url": "https://open.spotify.com/track/31wgs2TkbJoJ4zbIk5dXD7"
-    },
-    {
-      "added_at": "2026-11-27 00:00:26",
-      "album": {
-        "name": "C'est comme \u00e7a la vie",
-        "url": "https://open.spotify.com/album/3SIVDlcLMZezfeODTj8tBO"
-      },
-      "artists": [
-        {
-          "name": "Jain",
-          "url": "https://open.spotify.com/artist/2HHmvvSQ44ePDH7IKVzgK0"
-        }
-      ],
-      "duration_ms": 176128,
-      "name": "C'est comme \u00e7a la vie",
-      "url": "https://open.spotify.com/track/10CfSvulac6UIrewTUlW0Y"
     },
     {
       "added_at": "2026-11-27 00:00:26",
@@ -735,22 +735,6 @@
     {
       "added_at": "2026-11-27 00:00:26",
       "album": {
-        "name": "T\u00fdr",
-        "url": "https://open.spotify.com/album/0dufuWZ6dkqtpj79Orl2Ie"
-      },
-      "artists": [
-        {
-          "name": "T\u00fdr",
-          "url": "https://open.spotify.com/artist/6TmGNPW2oDM5uaXBILozGa"
-        }
-      ],
-      "duration_ms": 361133,
-      "name": "Black Heather Rain",
-      "url": "https://open.spotify.com/track/5LZ2v2hu6jrHlR6mFiZpUu"
-    },
-    {
-      "added_at": "2026-11-27 00:00:26",
-      "album": {
         "name": "Nine to Six, Pt. 2 (Original Soundtrack)",
         "url": "https://open.spotify.com/album/66bGa9gTJc8PJDBRlRVZsb"
       },
@@ -779,6 +763,22 @@
       "duration_ms": 158959,
       "name": "Band",
       "url": "https://open.spotify.com/track/2Gz4c8wVrfpIq0eJHXz91p"
+    },
+    {
+      "added_at": "2026-11-27 00:00:26",
+      "album": {
+        "name": "T\u00fdr",
+        "url": "https://open.spotify.com/album/0dufuWZ6dkqtpj79Orl2Ie"
+      },
+      "artists": [
+        {
+          "name": "T\u00fdr",
+          "url": "https://open.spotify.com/artist/6TmGNPW2oDM5uaXBILozGa"
+        }
+      ],
+      "duration_ms": 361133,
+      "name": "Black Heather Rain",
+      "url": "https://open.spotify.com/track/5LZ2v2hu6jrHlR6mFiZpUu"
     },
     {
       "added_at": "2026-11-27 00:00:26",
@@ -895,22 +895,6 @@
     {
       "added_at": "2026-11-27 00:00:26",
       "album": {
-        "name": "Swoop",
-        "url": "https://open.spotify.com/album/6rI0ZaFUETb9ZZOpRmGIPV"
-      },
-      "artists": [
-        {
-          "name": "OLING",
-          "url": "https://open.spotify.com/artist/2saqEnwA5wcTmHPpvVM1cv"
-        }
-      ],
-      "duration_ms": 246102,
-      "name": "Swoop",
-      "url": "https://open.spotify.com/track/1yOWzKJ4qTG5KWVI1FxWkr"
-    },
-    {
-      "added_at": "2026-11-27 00:00:26",
-      "album": {
         "name": "Dare to talk",
         "url": "https://open.spotify.com/album/7oFKuh1onKn1DaHb99sC6B"
       },
@@ -923,6 +907,22 @@
       "duration_ms": 143800,
       "name": "Dare to talk",
       "url": "https://open.spotify.com/track/0vSovpy2oSbWg9z6hhj02h"
+    },
+    {
+      "added_at": "2026-11-27 00:00:26",
+      "album": {
+        "name": "Swoop",
+        "url": "https://open.spotify.com/album/6rI0ZaFUETb9ZZOpRmGIPV"
+      },
+      "artists": [
+        {
+          "name": "OLING",
+          "url": "https://open.spotify.com/artist/2saqEnwA5wcTmHPpvVM1cv"
+        }
+      ],
+      "duration_ms": 246102,
+      "name": "Swoop",
+      "url": "https://open.spotify.com/track/1yOWzKJ4qTG5KWVI1FxWkr"
     },
     {
       "added_at": "2026-11-27 00:00:26",
@@ -1263,22 +1263,6 @@
     {
       "added_at": "2026-11-27 00:00:26",
       "album": {
-        "name": "Let me just walk by",
-        "url": "https://open.spotify.com/album/732Se97oLocy814cMJCkA5"
-      },
-      "artists": [
-        {
-          "name": "Ganga",
-          "url": "https://open.spotify.com/artist/0i6vkNic4Oz5lswGJIMsim"
-        }
-      ],
-      "duration_ms": 235704,
-      "name": "Let me just walk by",
-      "url": "https://open.spotify.com/track/6h6mYwwZxvs8ur6M2tIxed"
-    },
-    {
-      "added_at": "2026-11-27 00:00:26",
-      "album": {
         "name": "Hey (I\u2019ve Got Something To Say) + Glue And Utopia",
         "url": "https://open.spotify.com/album/68rLt5erOe8nu2Dw7uvpuJ"
       },
@@ -1291,6 +1275,22 @@
       "duration_ms": 240000,
       "name": "Glue And Utopia",
       "url": "https://open.spotify.com/track/3ZDA98hy18mHWyiygbFKKI"
+    },
+    {
+      "added_at": "2026-11-27 00:00:26",
+      "album": {
+        "name": "Let me just walk by",
+        "url": "https://open.spotify.com/album/732Se97oLocy814cMJCkA5"
+      },
+      "artists": [
+        {
+          "name": "Ganga",
+          "url": "https://open.spotify.com/artist/0i6vkNic4Oz5lswGJIMsim"
+        }
+      ],
+      "duration_ms": 235704,
+      "name": "Let me just walk by",
+      "url": "https://open.spotify.com/track/6h6mYwwZxvs8ur6M2tIxed"
     },
     {
       "added_at": "2026-11-27 00:00:26",
@@ -1343,7 +1343,7 @@
     {
       "added_at": "2026-11-27 00:00:26",
       "album": {
-        "name": "My Years of Flowers",
+        "name": "My Year of Flowers",
         "url": "https://open.spotify.com/album/1IdyYPcaNAM8ftCDeYcBG4"
       },
       "artists": [
@@ -1353,7 +1353,7 @@
         }
       ],
       "duration_ms": 136866,
-      "name": "My Years Of Flowers",
+      "name": "My Year Of Flowers",
       "url": "https://open.spotify.com/track/1adnKBJjgYeorzOoRx3NE9"
     },
     {

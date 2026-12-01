@@ -2,7 +2,7 @@
 
 ### [This Is Bankzitters](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0GxWTP)
 
-> This is Bankzitters\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 30 songs - 1 hr 12 min
 

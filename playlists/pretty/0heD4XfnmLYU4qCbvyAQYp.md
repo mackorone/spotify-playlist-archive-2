@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0heD4XfnmLYU4qCbvyAQYp.md) - [plain]
 
 > The best  indie rock tracks\. \| Indie, Rock, Clasic Rock, Surf Rock,  Alternative, Independent, etc\.  Submit on IG @reinhardzwisler Cover: Lord Huron
 
-[Reinhard Zwisler](https://open.spotify.com/user/21wd7qshyzbn3fhu246sdxwpi) - 4,763 likes - 117 songs - 7 hr 31 min
+[Reinhard Zwisler](https://open.spotify.com/user/21wd7qshyzbn3fhu246sdxwpi) - 4,763 likes - 116 songs - 7 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -119,11 +119,10 @@ pretty - [cumulative](/playlists/cumulative/0heD4XfnmLYU4qCbvyAQYp.md) - [plain]
 | 109 | [They Plunder \- Young Blood Brother's Shanty Version](https://open.spotify.com/track/3i2eSkqPA4xITfGtkfW8Df) | [Pair O'Dee's](https://open.spotify.com/artist/4R6q4HRD8s62hfWECwPKLG) | [They Plunder \(Young Blood Brother's Shanty Version\)](https://open.spotify.com/album/4VE53IFJocmwv5whQQFEZI) | 2:05 |
 | 110 | [TONIGHT](https://open.spotify.com/track/1Iz0IOnt6HYhmfiguTg2Bt) | [YESOD MALKUTH](https://open.spotify.com/artist/5L0hR8284jW5qANEy47NNE) | [TONIGHT](https://open.spotify.com/album/0NclpJClWLbcWCd9viMFdb) | 2:58 |
 | 111 | [The Sun](https://open.spotify.com/track/288nnGexDHibhdPeTw5hMj) | [SCHANZ](https://open.spotify.com/artist/65PEcXFkSyxz0r9p5c6xT8) | [AD/2](https://open.spotify.com/album/5YBWxvQe74eyaWCTJUf6wB) | 3:28 |
-| 112 | [I Love You](https://open.spotify.com/track/3Pen0VHkTufM1cxcL1O0Oz) | [Brett Higginson](https://open.spotify.com/artist/6zEdf74MBw01l1zKGQ9auN) | [I Be Free](https://open.spotify.com/album/7uQvrCQa1JbOv5xjXzhOTq) | 3:00 |
-| 113 | [A Perfect Day](https://open.spotify.com/track/5mrFLqxBLS7t8cMnuLMiVY) | [SCHANZ](https://open.spotify.com/artist/65PEcXFkSyxz0r9p5c6xT8) | [From the Attic](https://open.spotify.com/album/4ACY9Xt2bEMrjkQal9Z7HE) | 3:10 |
-| 114 | [Musicinin's](https://open.spotify.com/track/6LpU2xNvk9OzLHGB5FPiPC) | [MR Smith Group \(MSG\)](https://open.spotify.com/artist/6l9p3JaA6pQ8siip0fOxNM) | [Musicinin's](https://open.spotify.com/album/0NUtyCa4a3sqsMPHxFfqjS) | 5:57 |
-| 115 | [Agency](https://open.spotify.com/track/0O1Z2KjJBVE3Ztc1WvZCwx) | [Labasheeda](https://open.spotify.com/artist/1iZGSI3Zh4Hp9U7WlOtHEh) | [Agency](https://open.spotify.com/album/735AzC1ClABhGC7dFjUykk) | 3:28 |
-| 116 | [À termes précis](https://open.spotify.com/track/4kx1Rn0BL2EjrvDSk509fr) | [Roxan LR](https://open.spotify.com/artist/4J8rcj1qCpxVG1ZDkhhOmj) | [À termes précis](https://open.spotify.com/album/11J0YBoD5gVgq3rRExSiit) | 3:14 |
-| 117 | [Dove Il Mare](https://open.spotify.com/track/6kjahxKcPfk0QvT2ZQt1oz) | [Juliet's Bane](https://open.spotify.com/artist/43FGjbS68JUpmmocZSmwKh) | [Fuori Fuoco](https://open.spotify.com/album/69jSXT0g4p46Ga5FfT0n2A) | 3:28 |
+| 112 | [A Perfect Day](https://open.spotify.com/track/5mrFLqxBLS7t8cMnuLMiVY) | [SCHANZ](https://open.spotify.com/artist/65PEcXFkSyxz0r9p5c6xT8) | [From the Attic](https://open.spotify.com/album/4ACY9Xt2bEMrjkQal9Z7HE) | 3:10 |
+| 113 | [Musicinin's](https://open.spotify.com/track/6LpU2xNvk9OzLHGB5FPiPC) | [MR Smith Group \(MSG\)](https://open.spotify.com/artist/6l9p3JaA6pQ8siip0fOxNM) | [Musicinin's](https://open.spotify.com/album/0NUtyCa4a3sqsMPHxFfqjS) | 5:57 |
+| 114 | [Agency](https://open.spotify.com/track/0O1Z2KjJBVE3Ztc1WvZCwx) | [Labasheeda](https://open.spotify.com/artist/1iZGSI3Zh4Hp9U7WlOtHEh) | [Agency](https://open.spotify.com/album/735AzC1ClABhGC7dFjUykk) | 3:28 |
+| 115 | [À termes précis](https://open.spotify.com/track/4kx1Rn0BL2EjrvDSk509fr) | [Roxan LR](https://open.spotify.com/artist/4J8rcj1qCpxVG1ZDkhhOmj) | [À termes précis](https://open.spotify.com/album/11J0YBoD5gVgq3rRExSiit) | 3:14 |
+| 116 | [Dove Il Mare](https://open.spotify.com/track/6kjahxKcPfk0QvT2ZQt1oz) | [Juliet's Bane](https://open.spotify.com/artist/43FGjbS68JUpmmocZSmwKh) | [Fuori Fuoco](https://open.spotify.com/album/69jSXT0g4p46Ga5FfT0n2A) | 3:28 |
 
-Snapshot ID: `AAAPT9jxtrazBAazWkwMZvdTOTkdeGYZ`
+Snapshot ID: `AAAPUHxdq6VTpjSJ9soCnfOx0H2DA3TL`

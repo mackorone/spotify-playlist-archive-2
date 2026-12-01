@@ -2,7 +2,7 @@
 
 ### [This Is Andre Hazes](https://open.spotify.com/playlist/37i9dQZF1DZ06evNZYoM4E)
 
-> This is Andre Hazes\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 62 songs - 3 hr 44 min
 

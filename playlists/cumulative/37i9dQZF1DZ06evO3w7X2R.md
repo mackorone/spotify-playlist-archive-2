@@ -2,7 +2,7 @@
 
 ### [This Is rjtheweirdo](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3w7X2R)
 
-> This is rjtheweirdo\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 15 songs - 43 min 15 sec
 

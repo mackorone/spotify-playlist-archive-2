@@ -2,7 +2,7 @@
 
 ### [This Is AC/DC](https://open.spotify.com/playlist/37i9dQZF1DZ06evO49hLQA)
 
-> This is AC/DC\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 90 songs - 6 hr 16 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Jimmy Eat World](https://open.spotify.com/playlist/37i9dQZF1DZ06evO25r82I)
 
-> This is Jimmy Eat World\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 80 songs - 5 hr 8 min
 

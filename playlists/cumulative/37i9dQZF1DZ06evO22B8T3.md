@@ -2,7 +2,7 @@
 
 ### [This Is Paulo Londra](https://open.spotify.com/playlist/37i9dQZF1DZ06evO22B8T3)
 
-> This is Paulo Londra\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 80 songs - 4 hr 18 min
 

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Desperate Journalist, JUST LIZZY, Captain Margaret and more",
+  "description": "With Desperate Journalist, Captain Margaret, The Birch and more",
   "name": "DePitcha Radio",
   "tracks": [
     {
@@ -1266,7 +1266,7 @@
       ],
       "date_added": "2026-01-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-28",
+      "date_removed": null,
       "duration_ms": 262000,
       "name": "Ancestral Cry",
       "url": "https://open.spotify.com/track/5wOv3JGrgCa9aPFe8iIHlK"
@@ -1664,7 +1664,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 232744,
       "name": "Astray",
       "url": "https://open.spotify.com/track/626buYgXKNlVA0yBsI45j6"
@@ -2140,7 +2140,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 320306,
       "name": "Beating Still",
       "url": "https://open.spotify.com/track/2oHA87PZ4nRb60nynlfvYc"
@@ -3086,7 +3086,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 312000,
       "name": "Break Your Chains",
       "url": "https://open.spotify.com/track/7LiuFApJLyGTLif9GwYXmQ"
@@ -3834,7 +3834,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 308440,
       "name": "Capsule",
       "url": "https://open.spotify.com/track/11HZLz069zPopWFCU6Nhpa"
@@ -3928,7 +3928,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 322285,
       "name": "Catchphrase",
       "url": "https://open.spotify.com/track/6S8UZBUZc607oWvnVQEGmO"
@@ -4408,7 +4408,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 349239,
       "name": "Clean",
       "url": "https://open.spotify.com/track/4wxuDT9p1wPnlIYMGnwU8b"
@@ -7488,7 +7488,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 192386,
       "name": "Empire",
       "url": "https://open.spotify.com/track/0PztmPAClOJfyErXPsoa4l"
@@ -8250,7 +8250,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-26",
+      "date_removed": null,
       "duration_ms": 217928,
       "name": "Falling Down",
       "url": "https://open.spotify.com/track/0EuyJyhhqqUBVVN3QUCt0p"
@@ -8380,6 +8380,24 @@
       "duration_ms": 257012,
       "name": "Fan The Flame",
       "url": "https://open.spotify.com/track/1XF6r3UxOwlpQO62d4hBIB"
+    },
+    {
+      "album": {
+        "name": "FANGIRL",
+        "url": "https://open.spotify.com/album/5ELiPf4pOYHcfHMVIUYziL"
+      },
+      "artists": [
+        {
+          "name": "PUNCHBAG",
+          "url": "https://open.spotify.com/artist/4cIkY1R6unpsnIdkLfOTFf"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205365,
+      "name": "FANGIRL",
+      "url": "https://open.spotify.com/track/62qaIXXQpfWwFmWPgxucEU"
     },
     {
       "album": {
@@ -8924,7 +8942,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 253600,
       "name": "For You - feat. Andy Gray",
       "url": "https://open.spotify.com/track/6pmhvyLzAmwRvWMR5eduqy"
@@ -9200,7 +9218,7 @@
       ],
       "date_added": "2025-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 216032,
       "name": "Friday Escape",
       "url": "https://open.spotify.com/track/5OBnjLijavtXpnzEQKbYxL"
@@ -12556,7 +12574,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 144360,
       "name": "it was a mystery",
       "url": "https://open.spotify.com/track/0j1y6Q52hzBZKyo4Oxdzim"
@@ -13480,7 +13498,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 216973,
       "name": "Landfill",
       "url": "https://open.spotify.com/track/0t9JhAD6JPixxWKMVYdpYL"
@@ -13556,7 +13574,7 @@
       ],
       "date_added": "2026-07-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-09",
+      "date_removed": null,
       "duration_ms": 173792,
       "name": "LBS",
       "url": "https://open.spotify.com/track/4Ml081k9JSdOfSPfzcwyS1"
@@ -14198,7 +14216,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-02",
+      "date_removed": null,
       "duration_ms": 259840,
       "name": "Living The Dream",
       "url": "https://open.spotify.com/track/3P9g9xPpj9KCFzNEGmjuet"
@@ -14638,7 +14656,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-15",
+      "date_removed": null,
       "duration_ms": 345230,
       "name": "Luvurgurl",
       "url": "https://open.spotify.com/track/05EXjL88NiXSOedFEWhBka"
@@ -14982,7 +15000,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 181466,
       "name": "Melancholia",
       "url": "https://open.spotify.com/track/2h1Jaqnk7s3aObE42P8uOW"
@@ -15600,6 +15618,24 @@
       "duration_ms": 262153,
       "name": "Moon Girl",
       "url": "https://open.spotify.com/track/5cvo02Stn0qZSgIxl8pla2"
+    },
+    {
+      "album": {
+        "name": "Moonlight (Moonlight Sessions Version)",
+        "url": "https://open.spotify.com/album/6cZg0QveYBwAb5FGh0bm9G"
+      },
+      "artists": [
+        {
+          "name": "Throwing Muses",
+          "url": "https://open.spotify.com/artist/5xU5wRTlZHVRoo2OxPvqA4"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164311,
+      "name": "Moonlight - Moonlight Sessions Version",
+      "url": "https://open.spotify.com/track/0QXQN88irvUaUjHIvooRBT"
     },
     {
       "album": {
@@ -17091,6 +17127,24 @@
     },
     {
       "album": {
+        "name": "One Dimension Girl",
+        "url": "https://open.spotify.com/album/3QBFAxGU3xvyNWLXqxPTZv"
+      },
+      "artists": [
+        {
+          "name": "Retail Therapy",
+          "url": "https://open.spotify.com/artist/3JbG8NGNpePLkSd2jpo21H"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 265803,
+      "name": "One Dimension Girl",
+      "url": "https://open.spotify.com/track/6yeJQ0TOhmNequNtzVXrs4"
+    },
+    {
+      "album": {
         "name": "One More Kiss",
         "url": "https://open.spotify.com/album/1olY3HYdRyIpkBVcARn6O8"
       },
@@ -17268,6 +17322,24 @@
       "duration_ms": 187984,
       "name": "Our Time",
       "url": "https://open.spotify.com/track/0HUuA0SKzCoHvvc8YabRyi"
+    },
+    {
+      "album": {
+        "name": "Out of the Woods",
+        "url": "https://open.spotify.com/album/6FLKJglIv5KUmZ11F5zqRy"
+      },
+      "artists": [
+        {
+          "name": "Evan Bradley",
+          "url": "https://open.spotify.com/artist/0AMgw1J9rPPg9EgUQR7JzN"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259526,
+      "name": "Out of the Woods",
+      "url": "https://open.spotify.com/track/13BBnMppwhyYy05ltRZIqC"
     },
     {
       "album": {
@@ -17596,7 +17668,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 187226,
       "name": "Passage",
       "url": "https://open.spotify.com/track/4X23YkiidxsnxSsbBNf1Ix"
@@ -18850,7 +18922,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 321921,
       "name": "Rites Private",
       "url": "https://open.spotify.com/track/7BnQxmKerr56Q2qSmWVukz"
@@ -19802,7 +19874,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 236666,
       "name": "Sense of Purpose",
       "url": "https://open.spotify.com/track/5DeHhd62EYuKKKmkvqfR2z"
@@ -21300,7 +21372,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 152595,
       "name": "Sorry Eyed - Sped Up",
       "url": "https://open.spotify.com/track/1nnxN01yFnEvF64w2PJzbc"
@@ -23526,7 +23598,7 @@
       ],
       "date_added": "2026-10-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 263054,
       "name": "The hand of doom",
       "url": "https://open.spotify.com/track/06qPUHQmfEAdyx2TppCopr"
@@ -25164,7 +25236,7 @@
       ],
       "date_added": "2026-10-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-24",
+      "date_removed": null,
       "duration_ms": 262280,
       "name": "Towers",
       "url": "https://open.spotify.com/track/5ojTnhj24LeKKAEinAbOdS"
@@ -25918,7 +25990,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 185510,
       "name": "Vampire Desire",
       "url": "https://open.spotify.com/track/7G4G4Dmpok1ptnbXRGSMKq"
@@ -26648,7 +26720,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 172597,
       "name": "Warrior",
       "url": "https://open.spotify.com/track/7epTOf0CEuVtCmlLsnZOSa"
@@ -26826,6 +26898,24 @@
       "duration_ms": 163375,
       "name": "We Make out to She Past Away",
       "url": "https://open.spotify.com/track/5gANCo9U8l1871XqwU5OuC"
+    },
+    {
+      "album": {
+        "name": "We Must Go On",
+        "url": "https://open.spotify.com/album/4CzQCj0fJE46h0MBufzmOC"
+      },
+      "artists": [
+        {
+          "name": "NONEXISTER",
+          "url": "https://open.spotify.com/artist/7igMHzFx2d4my3mSIHYs6m"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262626,
+      "name": "We Must Go On",
+      "url": "https://open.spotify.com/track/4ZFvZ2Q9I6Ah7q2TqXpVkR"
     },
     {
       "album": {
@@ -27216,7 +27306,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 171000,
       "name": "When You're Down",
       "url": "https://open.spotify.com/track/35eCarWbCxKpJD3im0JO65"
@@ -27816,6 +27906,24 @@
       "duration_ms": 223908,
       "name": "Wrong People",
       "url": "https://open.spotify.com/track/2Lb6h6dpnd0StC9lUtLn4h"
+    },
+    {
+      "album": {
+        "name": "X",
+        "url": "https://open.spotify.com/album/19n84Km96LkCeAbhC6EjFN"
+      },
+      "artists": [
+        {
+          "name": "SCHANZ",
+          "url": "https://open.spotify.com/artist/65PEcXFkSyxz0r9p5c6xT8"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 269812,
+      "name": "X - Radio Edit",
+      "url": "https://open.spotify.com/track/58x72MFGBmjWIydYLWrDMm"
     },
     {
       "album": {

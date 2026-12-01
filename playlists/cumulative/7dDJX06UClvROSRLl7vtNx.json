@@ -3861,6 +3861,32 @@
     },
     {
       "album": {
+        "name": "By The Ocean",
+        "url": "https://open.spotify.com/album/6t12jQtqS9r8tQ9eoj7KKp"
+      },
+      "artists": [
+        {
+          "name": "One Trick Pony",
+          "url": "https://open.spotify.com/artist/4xxlgFFZpjIrQr9FiFttBG"
+        },
+        {
+          "name": "Toby Rose",
+          "url": "https://open.spotify.com/artist/0j6SFwrb6jmolrDLHRugcJ"
+        },
+        {
+          "name": "EFA",
+          "url": "https://open.spotify.com/artist/1Xg5tMFTyvI9QTMVltBcjy"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157110,
+      "name": "By The Ocean",
+      "url": "https://open.spotify.com/track/4ywnulDWcqV25EKAFBS9PT"
+    },
+    {
+      "album": {
         "name": "By Your Side",
         "url": "https://open.spotify.com/album/2ijJUXuArY9iRc9lLOIsqb"
       },
@@ -5042,7 +5068,7 @@
       ],
       "date_added": "2026-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 154510,
       "name": "Closer",
       "url": "https://open.spotify.com/track/6VTucYs7wsUsHZjDEROKoP"
@@ -6607,6 +6633,32 @@
     },
     {
       "album": {
+        "name": "Dive",
+        "url": "https://open.spotify.com/album/4AI6M6zFCZLBiGrNg9cuwc"
+      },
+      "artists": [
+        {
+          "name": "Cale",
+          "url": "https://open.spotify.com/artist/4pE5amRArtmThtna3eGERQ"
+        },
+        {
+          "name": "Ruhle",
+          "url": "https://open.spotify.com/artist/0l4PZWduQlHbHHm9eCOKrR"
+        },
+        {
+          "name": "Madom",
+          "url": "https://open.spotify.com/artist/0IenaxU3u6R2sQPWHStOrM"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138000,
+      "name": "Dive",
+      "url": "https://open.spotify.com/track/1L2sqxjw8YubfoF1Obg1Mo"
+    },
+    {
+      "album": {
         "name": "Dive In",
         "url": "https://open.spotify.com/album/7LxF9dtrXGIDAiKhqBC9Qs"
       },
@@ -7804,7 +7856,7 @@
       ],
       "date_added": "2026-08-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 163243,
       "name": "Embrace The Sun",
       "url": "https://open.spotify.com/track/4EFwKxf6rlftFAMjpsxfxZ"
@@ -8828,7 +8880,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 130000,
       "name": "Falling In Love",
       "url": "https://open.spotify.com/track/31CovvAWSS5Qg6H83Rkr5x"
@@ -12808,7 +12860,7 @@
       ],
       "date_added": "2024-01-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 135117,
       "name": "Horizon (So Blue)",
       "url": "https://open.spotify.com/track/4q4IwjuMCZ5g9e9LwH9P3J"
@@ -23860,7 +23912,7 @@
       ],
       "date_added": "2024-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 159203,
       "name": "Prayer In C",
       "url": "https://open.spotify.com/track/3y9GDhOJ8GUFIa3DOqLAPZ"

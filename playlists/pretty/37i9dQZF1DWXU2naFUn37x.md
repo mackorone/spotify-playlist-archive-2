@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXU2naFUn37x.md) - [plain]
 
 > Enny P in cover della playlist dello street rap italiano ⛓️
 
-[Spotify](https://open.spotify.com/user/spotify) - 917,639 likes - 50 songs - 2 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 917,579 likes - 50 songs - 2 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -57,6 +57,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXU2naFUn37x.md) - [plain]
 | 47 | [LA SCOPO CO O' SGUARDO](https://open.spotify.com/track/4jQRIx85zOOBY07JJg61To) | [Dagood YL](https://open.spotify.com/artist/4zHxCzvTEP15QarBTgB9hw) | [DEMONIO](https://open.spotify.com/album/2VPualNpVXNRL8DajVkbP8) | 2:13 |
 | 48 | [AVIATOR \(feat\. Pitta\)](https://open.spotify.com/track/7JRX06m6COvbmgpUZDu4PL) | [Incis ZONE](https://open.spotify.com/artist/2I7HXUVJWZJ8mHJq3pOZNt), [4TheNight](https://open.spotify.com/artist/523cP8Y8ivlsc3sLEgdNTH), [Pitta](https://open.spotify.com/artist/33KV7opyVMdhw1rHHckMDT) | [AVIATOR \(feat\. Pitta\)](https://open.spotify.com/album/4jlM8mTOx6eIEQf8qxxwJL) | 1:18 |
 | 49 | [TRE RAVER \(feat\. Pitta & Macello\)](https://open.spotify.com/track/6Dz2HTbnieFWlLcoBdvlwV) | [Dani Faiv](https://open.spotify.com/artist/0ffKEtMDnROKWyJtXUnLbJ), [Pitta](https://open.spotify.com/artist/33KV7opyVMdhw1rHHckMDT), [Macello](https://open.spotify.com/artist/3DzlFEEKyk4jj7FuYnJSZZ), [Maska](https://open.spotify.com/artist/6SiEcWAwt9JaK8RwV3AFk7) | [TRE RAVER \(feat\. Pitta & Macello\)](https://open.spotify.com/album/18oR96XWj2u7rEQUrrrwUM) | 3:06 |
-| 50 | [Badgyal \(feat\. Giovane Drago\)](https://open.spotify.com/track/3e5iSZTVWlmSba7qVscnMN) | [Fiore Akamono](https://open.spotify.com/artist/49ArqXIeUITOksVKcoKOCB), [Maska](https://open.spotify.com/artist/4s7lub6OTMblNwFn9wXClR), [Giovane Drago](https://open.spotify.com/artist/5LYEbvNUxagnuPZiYao6zg), [Scien](https://open.spotify.com/artist/6sJBjn9GZbhu93KnaVlwCR), [EyoJasper](https://open.spotify.com/artist/15Zh6kkBGw9ckIRquYpWLn) | [OASI, EDEN](https://open.spotify.com/album/3TPN16UVNiiDfsfZ0HuEh0) | 2:33 |
+| 50 | [Badgyal \(feat\. Giovane Drago\)](https://open.spotify.com/track/3e5iSZTVWlmSba7qVscnMN) | [Fiore Akamono](https://open.spotify.com/artist/49ArqXIeUITOksVKcoKOCB), [Maska](https://open.spotify.com/artist/6SiEcWAwt9JaK8RwV3AFk7), [Giovane Drago](https://open.spotify.com/artist/5LYEbvNUxagnuPZiYao6zg), [Scien](https://open.spotify.com/artist/6sJBjn9GZbhu93KnaVlwCR), [EyoJasper](https://open.spotify.com/artist/15Zh6kkBGw9ckIRquYpWLn) | [OASI, EDEN](https://open.spotify.com/album/3TPN16UVNiiDfsfZ0HuEh0) | 2:33 |
 
 Snapshot ID: `AAAAADxt6ZQrCcye3GVB6wt6blIEB6ut`

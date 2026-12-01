@@ -2,7 +2,7 @@
 
 ### [This Is Rex Orange County](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4nOT7i)
 
-> This is Rex Orange County\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 69 songs - 3 hr 54 min
 

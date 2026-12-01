@@ -2,7 +2,7 @@
 
 ### [This Is Muse](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0yp56w)
 
-> This is Muse\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 105 songs - 7 hr 27 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Angela Torres](https://open.spotify.com/playlist/37i9dQZF1DZ06evO40eO4O)
 
-> This is Angela Torres\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 42 songs - 2 hr 6 min
 

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbSA2u8djoN5.md) - [plain]
 
 > Lasă\-te inspirat pe ritmuri de hip\-hop & R'n'B\. Cover: Mgk666, CERCEL
 
-[Spotify](https://open.spotify.com/user/spotify) - 23,797 likes - 50 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 23,794 likes - 50 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbSA2u8djoN5.md) - [plain]
 | 5 | [AI CEVA](https://open.spotify.com/track/7v7RuxkQEihsogv5gnvB8l) | [Alduts Sherdley](https://open.spotify.com/artist/2qMXn4mBsY5Ilj8gLjRPGF), [Vlad Flueraru](https://open.spotify.com/artist/5cbUrKTtbvXas4lUvnqi4n) | [AI CEVA](https://open.spotify.com/album/7j9eCc7SdhHUOdabzW4xTB) | 2:56 |
 | 6 | [VINA MEA](https://open.spotify.com/track/26WoQ4ECBzuKAwQolpqZFa) | [Marrio Nadal](https://open.spotify.com/artist/27yMeJYLmDll0Cc3URZlyK), [Berechet](https://open.spotify.com/artist/50vNYJ9Cj5MfsFqGqI7JXQ) | [VINA MEA](https://open.spotify.com/album/023fRKEPBXVZsDPGRD0pqW) | 2:59 |
 | 7 | [PRINCESS](https://open.spotify.com/track/2ZNB1QNtHS0bUqqUfIiTqz) | [NOUA UNSPE](https://open.spotify.com/artist/1fYKCWegShlSGe4yATnpdp) | [PRINCESS](https://open.spotify.com/album/4b8B5zfTZ9mBIZoMchHa5G) | 2:19 |
-| 8 | [ATL](https://open.spotify.com/track/5spD1hXGWIZOfhFIq8NVDR) | [AlbertNbn](https://open.spotify.com/artist/33CSqdyro89aOFiZb5fU5U), [Beach](https://open.spotify.com/artist/7ueuz1DQIEB4AYBUP8iluK), [Please!](https://open.spotify.com/artist/4LXd9esx7ItoVvop9XnKVs) | [ATL](https://open.spotify.com/album/3uwB8sPKWeIk862dTxo6yx) | 2:53 |
+| 8 | [ATL](https://open.spotify.com/track/5spD1hXGWIZOfhFIq8NVDR) | [AlbertNbn](https://open.spotify.com/artist/33CSqdyro89aOFiZb5fU5U), [Beach, Please!](https://open.spotify.com/artist/0AljsDnrnSvZELOH1OE9CB) | [ATL](https://open.spotify.com/album/3uwB8sPKWeIk862dTxo6yx) | 2:53 |
 | 9 | [7 MINUTE](https://open.spotify.com/track/09IJioQezN5tLX3A8v1RDI) | [M.G.L.](https://open.spotify.com/artist/040gmk9Wd9sKXx199imiSM) | [7 MINUTE](https://open.spotify.com/album/1kdzVKKFWwZvVCoXvYkHp1) | 2:47 |
 | 10 | [Oglindă oglinjoară](https://open.spotify.com/track/38pN4Z80UagGOo2SrQhyrZ) | [Badd G](https://open.spotify.com/artist/6E6YfcufPi0NVJqJqV6zBl), [Arkanian](https://open.spotify.com/artist/1LdNutYy0xoGpKCDCj2k1p) | [Oglindă oglinjoară](https://open.spotify.com/album/1ZAHolbqWYrR3pBaZAYVF3) | 2:11 |
 | 11 | [Căsnicie pe hârtie](https://open.spotify.com/track/7huqqcGKGrLHar3ZgKWuU9) | [F.Charm](https://open.spotify.com/artist/0g9bClZlYEbEAIzdYw7Q3I) | [Căsnicie pe hârtie](https://open.spotify.com/album/6qGreEqr4inZUMyHM3081s) | 3:23 |
@@ -51,8 +51,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbSA2u8djoN5.md) - [plain]
 | 41 | [Operatiunea GhostGun](https://open.spotify.com/track/6ZvxHr1I4tofQp3WOh68j4) | [Mgk666](https://open.spotify.com/artist/6yTJ8tQyoUxgf6aqbpsXhQ) | [Toata lumea moare](https://open.spotify.com/album/3HSN1uMfMOg2j7fCmVVAh2) | 2:24 |
 | 42 | [THEY.](https://open.spotify.com/track/2eBwDlgcvJPupBLCZNNSbE) | [Yakki](https://open.spotify.com/artist/10Gn7d0q1THIu8PM5ywP20), [NOUA UNSPE](https://open.spotify.com/artist/1fYKCWegShlSGe4yATnpdp) | [THEY.](https://open.spotify.com/album/2npKi9k5cbyLHcxJD74Kd7) | 2:24 |
 | 43 | [OCHI ALBAȘTRI](https://open.spotify.com/track/2TPCbtaXlKvgyBOedKQ3yX) | [Petre Stefan](https://open.spotify.com/artist/0yjc2FN5zju7xyuJsTfGkh), [Bianca Ionescu](https://open.spotify.com/artist/6FjEnxqyibwj2OM2WQg8hU) | [OCHI ALBAȘTRI](https://open.spotify.com/album/6ZhrWAL2jz0MqctVKSayK3) | 3:52 |
-| 44 | [Interes](https://open.spotify.com/track/3KZoTu5JGe5QtK97DrBLAi) | [GYXBaby](https://open.spotify.com/artist/1XWVFUESxCqRo0TkyIamEv), [Sami G](https://open.spotify.com/artist/7uERYbuFqxJTqQlQr52lZr) | [Interes](https://open.spotify.com/album/6k8yGq5Ra4fyhQ4egdooMO) | 2:31 |
-| 45 | [inexplicabil](https://open.spotify.com/track/6XIkg4IIz3DP1Z7WCa63o5) | [Oscar](https://open.spotify.com/artist/6dKPNkSEQOrRRvZz63Y47F), [Stefan Costea](https://open.spotify.com/artist/3w8r8LEPG3zHNvRCj92b58), [Pitariu George](https://open.spotify.com/artist/2Bc4sRO6Nnwn2bc1lLpL5s) | [Ștefan IV](https://open.spotify.com/album/1j2XXVOk5fk60ZRm5QpqFp) | 3:14 |
+| 44 | [inexplicabil](https://open.spotify.com/track/6XIkg4IIz3DP1Z7WCa63o5) | [Oscar](https://open.spotify.com/artist/6dKPNkSEQOrRRvZz63Y47F), [Stefan Costea](https://open.spotify.com/artist/3w8r8LEPG3zHNvRCj92b58), [Pitariu George](https://open.spotify.com/artist/2Bc4sRO6Nnwn2bc1lLpL5s) | [Ștefan IV](https://open.spotify.com/album/1j2XXVOk5fk60ZRm5QpqFp) | 3:14 |
+| 45 | [Interes](https://open.spotify.com/track/3KZoTu5JGe5QtK97DrBLAi) | [GYXBaby](https://open.spotify.com/artist/1XWVFUESxCqRo0TkyIamEv), [Sami G](https://open.spotify.com/artist/7uERYbuFqxJTqQlQr52lZr) | [Interes](https://open.spotify.com/album/6k8yGq5Ra4fyhQ4egdooMO) | 2:31 |
 | 46 | [Auzeam, Gheorghe](https://open.spotify.com/track/1DxP6zSM7lgFhd1bllTk1x) | [Magnat](https://open.spotify.com/artist/3WdvjbFmE73xrtArJxfLKJ), [Feoctist](https://open.spotify.com/artist/4N03JKbnaPn7rsntNg24ql) | [Auzeam, Gheorghe](https://open.spotify.com/album/3xtGoVN6IHFt5JZQbReNsx) | 3:06 |
 | 47 | [Ofiter la pamant](https://open.spotify.com/track/1BbXHat6Zlcg4bpFL2qEBE) | [Mgk666](https://open.spotify.com/artist/6yTJ8tQyoUxgf6aqbpsXhQ) | [Ofiter la pamant](https://open.spotify.com/album/2N2IwwEhBAOvLnaf12XWTl) | 2:12 |
 | 48 | [TÂRZIU](https://open.spotify.com/track/2OGs4Cs3yxfp0rqBpdgiYE) | [RAVA](https://open.spotify.com/artist/6ocuMBOl5OFS3AViv3DnG6), [Antonia](https://open.spotify.com/artist/4TLzMoEaUDkcAfIlY3Xhxn) | [TÂRZIU](https://open.spotify.com/album/7f19U7dqscOlCWAr6BiA4A) | 4:18 |

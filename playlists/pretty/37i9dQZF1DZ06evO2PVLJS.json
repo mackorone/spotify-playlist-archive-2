@@ -1,12 +1,12 @@
 {
-  "description": "This is Vicente Fern\u00e1ndez. The essential tracks, all in one playlist.",
-  "num_followers": 1132047,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 1132073,
   "original_name": "This Is Vicente Fern\u00e1ndez",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAAD8h5g7XIJjVXm6iIVJ2OY9",
+  "snapshot_id": "awtrAAAAAADR1Cy948pcFwdlMES7V6Af",
   "tracks": [
     {
       "added_at": null,
@@ -511,8 +511,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "La Muerte De Un Gallero",
-        "url": "https://open.spotify.com/album/63Z87jsEERYnhzD0oqAf0w"
+        "name": "El Hijo Del Pueblo",
+        "url": "https://open.spotify.com/album/1TUMG8VFTVolUJLLdM2gQn"
       },
       "artists": [
         {
@@ -520,9 +520,9 @@
           "url": "https://open.spotify.com/artist/4PPoI9LuYeFX8V674Z1R6l"
         }
       ],
-      "duration_ms": 202053,
-      "name": "Cruz de Olvido",
-      "url": "https://open.spotify.com/track/2vJyNEy7aNXMZomvzn5bJo"
+      "duration_ms": 191533,
+      "name": "Le Pese a Quien Le Pese",
+      "url": "https://open.spotify.com/track/3mf2WfT8APUuwEGBh7w1ht"
     },
     {
       "added_at": null,
@@ -543,8 +543,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "El Hijo Del Pueblo",
-        "url": "https://open.spotify.com/album/1TUMG8VFTVolUJLLdM2gQn"
+        "name": "La Muerte De Un Gallero",
+        "url": "https://open.spotify.com/album/63Z87jsEERYnhzD0oqAf0w"
       },
       "artists": [
         {
@@ -552,9 +552,9 @@
           "url": "https://open.spotify.com/artist/4PPoI9LuYeFX8V674Z1R6l"
         }
       ],
-      "duration_ms": 191533,
-      "name": "Le Pese a Quien Le Pese",
-      "url": "https://open.spotify.com/track/3mf2WfT8APUuwEGBh7w1ht"
+      "duration_ms": 202053,
+      "name": "Cruz de Olvido",
+      "url": "https://open.spotify.com/track/2vJyNEy7aNXMZomvzn5bJo"
     },
     {
       "added_at": null,

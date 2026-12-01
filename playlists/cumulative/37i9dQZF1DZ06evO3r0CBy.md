@@ -2,7 +2,7 @@
 
 ### [This Is Rodríguez](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3r0CBy)
 
-> This is Rodríguez\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 37 songs - 2 hr 9 min
 

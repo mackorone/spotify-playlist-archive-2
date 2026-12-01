@@ -4838,7 +4838,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 182250,
       "name": "BLOW",
       "url": "https://open.spotify.com/track/2gjFAeFSzoNUvuRdm9padx"
@@ -5160,7 +5160,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 189978,
       "name": "Born For Greatness",
       "url": "https://open.spotify.com/track/292lDDcyrKxkcXBZ9o2fCM"
@@ -14709,6 +14709,28 @@
     },
     {
       "album": {
+        "name": "Fireman",
+        "url": "https://open.spotify.com/album/60P4iYTlyMW7LllEyi2wMv"
+      },
+      "artists": [
+        {
+          "name": "The Straikerz",
+          "url": "https://open.spotify.com/artist/23YqfnxHhNcTMAkU4hxl1l"
+        },
+        {
+          "name": "Villain",
+          "url": "https://open.spotify.com/artist/7iajTuviby3038TmfrpvZ3"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157878,
+      "name": "Fireman",
+      "url": "https://open.spotify.com/track/3Y1yHMydEEIHikGft5GHFS"
+    },
+    {
+      "album": {
         "name": "Fitness Move (Warrior Workout OST)",
         "url": "https://open.spotify.com/album/0wSt9ElPEr8rHVUP8nYAEp"
       },
@@ -17094,7 +17116,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 173160,
       "name": "HALO",
       "url": "https://open.spotify.com/track/6vKk3VOUg8GiTV8qaVz5BH"
@@ -19449,6 +19471,28 @@
     },
     {
       "album": {
+        "name": "I CHOOSE U",
+        "url": "https://open.spotify.com/album/0J9yG4J7B2U2Roga7jfFnO"
+      },
+      "artists": [
+        {
+          "name": "Dual Damage",
+          "url": "https://open.spotify.com/artist/05bETZtzSdUI5fconFIKRX"
+        },
+        {
+          "name": "TOZA",
+          "url": "https://open.spotify.com/artist/4EGv5uSV4xrFpAfrkvW71L"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147750,
+      "name": "I CHOOSE U",
+      "url": "https://open.spotify.com/track/4MWoxMOGVv7Ow69tsPxzrN"
+    },
+    {
+      "album": {
         "name": "I Don't Know This Tempo",
         "url": "https://open.spotify.com/album/0sWn4OdnhZntR3X5m9NP1h"
       },
@@ -19460,7 +19504,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 198750,
       "name": "I Don't Know This Tempo",
       "url": "https://open.spotify.com/track/6ZcLn0GsZS2DTmjd34pDcC"
@@ -22811,6 +22855,28 @@
     },
     {
       "album": {
+        "name": "La Isla Bonita",
+        "url": "https://open.spotify.com/album/4Aw5BeDa3jo2ZgzHRe1FJX"
+      },
+      "artists": [
+        {
+          "name": "Jordiz",
+          "url": "https://open.spotify.com/artist/5xUW4ugFxRJtCe7RLIdKvV"
+        },
+        {
+          "name": "Loona",
+          "url": "https://open.spotify.com/artist/7ugN9bU7x54gVI2295brJF"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148432,
+      "name": "La Isla Bonita",
+      "url": "https://open.spotify.com/track/6aOcODhTro13BTq478pFtg"
+    },
+    {
+      "album": {
         "name": "La Luna",
         "url": "https://open.spotify.com/album/4MglQ4DxEGfdIG2W3X37LS"
       },
@@ -24886,6 +24952,24 @@
     {
       "album": {
         "name": "Lost",
+        "url": "https://open.spotify.com/album/0OrKldkjBOT6peYLXOZ6LM"
+      },
+      "artists": [
+        {
+          "name": "Audiofreq",
+          "url": "https://open.spotify.com/artist/0hHKtZEXHNsXfgrNgU7Zkl"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193687,
+      "name": "Lost",
+      "url": "https://open.spotify.com/track/18UokPVrF6TYnXRXCmFC9N"
+    },
+    {
+      "album": {
+        "name": "Lost",
         "url": "https://open.spotify.com/album/3Ax0G7wwmN5qsiblbvMdhy"
       },
       "artists": [
@@ -26854,7 +26938,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 118500,
       "name": "Misery",
       "url": "https://open.spotify.com/track/1FJY4dOtu0iQzbgZVMMJ5u"
@@ -30116,7 +30200,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 179294,
       "name": "On My Mind",
       "url": "https://open.spotify.com/track/6wi4eTQfPx4XOdCNGPMnQL"
@@ -31062,7 +31146,7 @@
       ],
       "date_added": "2026-08-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 132964,
       "name": "Outro",
       "url": "https://open.spotify.com/track/3aLD3844R0K4Z9FafTFam0"
@@ -31544,6 +31628,28 @@
       "duration_ms": 199046,
       "name": "Part Of Me",
       "url": "https://open.spotify.com/track/2cnxIzFO208zxqxtHEneSI"
+    },
+    {
+      "album": {
+        "name": "Party Alarm",
+        "url": "https://open.spotify.com/album/62XhL1vzF8rKwJgpztEN6i"
+      },
+      "artists": [
+        {
+          "name": "Dimatik",
+          "url": "https://open.spotify.com/artist/2Zvo5BEkHyaHD1zk180kMz"
+        },
+        {
+          "name": "ANAVAX",
+          "url": "https://open.spotify.com/artist/7CHNuruBi16QE2v7mhCqTA"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213750,
+      "name": "Party Alarm",
+      "url": "https://open.spotify.com/track/4R7ZmcLYWJi2rmVakkV9K7"
     },
     {
       "album": {
@@ -34781,6 +34887,28 @@
     },
     {
       "album": {
+        "name": "Resurrexion",
+        "url": "https://open.spotify.com/album/4vElm3OCvX0zRj2HBtG52n"
+      },
+      "artists": [
+        {
+          "name": "Radical Redemption",
+          "url": "https://open.spotify.com/artist/3Ij56hbjOTHq8RgutQwfxC"
+        },
+        {
+          "name": "Nolz",
+          "url": "https://open.spotify.com/artist/6kudMw2A0xOBJHpW8VNaDA"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227612,
+      "name": "Resurrexion",
+      "url": "https://open.spotify.com/track/1LNnQd2LDZuVAuuRdn3rDK"
+    },
+    {
+      "album": {
         "name": "RETALIATION",
         "url": "https://open.spotify.com/album/2duNAKapYASnm8WeEMTcRG"
       },
@@ -37539,6 +37667,28 @@
     },
     {
       "album": {
+        "name": "Smack My Bitch Up",
+        "url": "https://open.spotify.com/album/0eC2rW9gjqfutNQBnJpL89"
+      },
+      "artists": [
+        {
+          "name": "Deltex",
+          "url": "https://open.spotify.com/artist/511VXyaPgLc6Px1cmYQydv"
+        },
+        {
+          "name": "Sogma",
+          "url": "https://open.spotify.com/artist/1aQ5RklusunvA9N3kqbbJA"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230438,
+      "name": "Smack My Bitch Up",
+      "url": "https://open.spotify.com/track/7ef03wkpXGnJAhFOUSjQ0l"
+    },
+    {
+      "album": {
         "name": "Snow Globe",
         "url": "https://open.spotify.com/album/7sqss1wsrKOjCeABJe7kjl"
       },
@@ -38911,6 +39061,32 @@
     },
     {
       "album": {
+        "name": "Still nr.1",
+        "url": "https://open.spotify.com/album/43tow9Ld1MJTlTFmN2RdCW"
+      },
+      "artists": [
+        {
+          "name": "Neophyte",
+          "url": "https://open.spotify.com/artist/2AfGElfjqXuSyUny7dsj9p"
+        },
+        {
+          "name": "Tha Playah",
+          "url": "https://open.spotify.com/artist/6MUXMQLSPFynFBwF2Qz2CU"
+        },
+        {
+          "name": "Brennan Heart",
+          "url": "https://open.spotify.com/artist/5QySqc6yAFDx9m7fedFZmC"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231723,
+      "name": "Still nr.1 - Brennan Heart Remix",
+      "url": "https://open.spotify.com/track/3Au1VxhJJFRw04YnCeQb4g"
+    },
+    {
+      "album": {
         "name": "Still Waiting",
         "url": "https://open.spotify.com/album/1uJjGjQoX3bHNVcIU1raQM"
       },
@@ -39686,6 +39862,28 @@
       "duration_ms": 180656,
       "name": "Sunset Memories",
       "url": "https://open.spotify.com/track/2NSjZC8dhuU5qhwnqlenxq"
+    },
+    {
+      "album": {
+        "name": "SUPER NAUGHTY",
+        "url": "https://open.spotify.com/album/3uRKTkGA2F97W5J8G2VJGw"
+      },
+      "artists": [
+        {
+          "name": "RAM\u00d8N",
+          "url": "https://open.spotify.com/artist/3wGq6ADKJWJOBfHw0kzytT"
+        },
+        {
+          "name": "Qriminal",
+          "url": "https://open.spotify.com/artist/2sTHvEmfr75UDmlFFsdRot"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151553,
+      "name": "SUPER NAUGHTY",
+      "url": "https://open.spotify.com/track/4NWcB5Cl7lqW8lAuWvKENw"
     },
     {
       "album": {
@@ -41872,7 +42070,7 @@
       ],
       "date_added": "2026-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 166500,
       "name": "The Light",
       "url": "https://open.spotify.com/track/1v8vPe7yVqz07QNo6fIF8M"
@@ -47888,7 +48086,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 183750,
       "name": "When The Book Is Closed",
       "url": "https://open.spotify.com/track/6DLuGdAK2KYihyLD7VFEWJ"

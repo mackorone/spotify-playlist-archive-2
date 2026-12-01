@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0dPrdS.md) - [plain]
 
 ### [This Is Spice Girls](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0dPrdS)
 
-> This is Spice Girls\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 302,808 likes - 44 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 302,806 likes - 44 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,11 +18,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0dPrdS.md) - [plain]
 | 8 | [Holler](https://open.spotify.com/track/1NwDWbpg9dPH12xBd2ibrv) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Forever](https://open.spotify.com/album/4jbWZmf7kRxCBD6tgVepYh) | 4:15 |
 | 9 | [Say You'll Be There \- Single Mix](https://open.spotify.com/track/1yTQ39my3MoNROlFw3RDNy) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice](https://open.spotify.com/album/3x2jF7blR6bFHtk4MccsyJ) | 3:55 |
 | 10 | [Spice Up Your Life](https://open.spotify.com/track/5qGwqO0lkbBXw4xNfzT7SF) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld](https://open.spotify.com/album/3sr6lAuO3nmB1u8ZuQgpiX) | 2:53 |
-| 11 | [Spice Up Your Life \- Morales Radio Mix](https://open.spotify.com/track/4UHpvjEGU7ynl7cN4EhoZx) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF), [David Morales](https://open.spotify.com/artist/6CwQfN34JdGHfo0A752Lts) | [Spiceworld \(25th Anniversary\)](https://open.spotify.com/album/3diiYWB32h7c7Eo2x8oxjK) | 2:50 |
+| 11 | [Say You'll Be There \- 7” Radio Mix](https://open.spotify.com/track/3uGTUf4AQvNkui75eLKide) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice \(25th Anniversary / Deluxe Edition\)](https://open.spotify.com/album/6VIvQiUIOBMxjme8LYiUlU) | 4:08 |
 | 12 | [Let Love Lead The Way](https://open.spotify.com/track/5EE1Uzg0JvtBhs6TRs33R0) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Forever](https://open.spotify.com/album/4jbWZmf7kRxCBD6tgVepYh) | 4:58 |
 | 13 | [Who Do You Think You Are](https://open.spotify.com/track/1jI1aLmm5HTwiMtvsbwDJw) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice](https://open.spotify.com/album/3x2jF7blR6bFHtk4MccsyJ) | 4:00 |
 | 14 | [Too Much](https://open.spotify.com/track/1RQnYh2xw2BPpnzQFbO5r5) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld](https://open.spotify.com/album/3sr6lAuO3nmB1u8ZuQgpiX) | 4:31 |
-| 15 | [Say You'll Be There \- 7” Radio Mix](https://open.spotify.com/track/3uGTUf4AQvNkui75eLKide) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice \(25th Anniversary / Deluxe Edition\)](https://open.spotify.com/album/6VIvQiUIOBMxjme8LYiUlU) | 4:08 |
+| 15 | [Spice Up Your Life \- Morales Radio Mix](https://open.spotify.com/track/4UHpvjEGU7ynl7cN4EhoZx) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF), [David Morales](https://open.spotify.com/artist/6CwQfN34JdGHfo0A752Lts) | [Spiceworld \(25th Anniversary\)](https://open.spotify.com/album/3diiYWB32h7c7Eo2x8oxjK) | 2:50 |
 | 16 | [Headlines \(Friendship Never Ends\)](https://open.spotify.com/track/4ll3zqElfObKDVSIitAIga) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Headlines \(Friendship Never Ends\)](https://open.spotify.com/album/57lvVchSIRneTpEjwdlKdi) | 3:29 |
 | 17 | [Mama](https://open.spotify.com/track/3dNv3OuX6ol9si6PZ9KSAh) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice](https://open.spotify.com/album/3x2jF7blR6bFHtk4MccsyJ) | 5:04 |
 | 18 | [Never Give Up On The Good Times](https://open.spotify.com/track/6RQnRYot6B3TPZsMbbSJ20) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld](https://open.spotify.com/album/3sr6lAuO3nmB1u8ZuQgpiX) | 4:30 |
@@ -34,13 +34,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0dPrdS.md) - [plain]
 | 24 | [Tell Me Why](https://open.spotify.com/track/0r5d5LmhLQwJVEw0kTEExp) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Forever](https://open.spotify.com/album/4jbWZmf7kRxCBD6tgVepYh) | 4:14 |
 | 25 | [Do You Think About Me \- Demo](https://open.spotify.com/track/0ULuRUYjZKYxnLpfjjrSKl) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Do You Think About Me \(Demo\)](https://open.spotify.com/album/0jzWqrPXAWAfTwNvKyfsGm) | 4:06 |
 | 26 | [Voodoo](https://open.spotify.com/track/6rYVBkMNqLBH5kw7AcBz77) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Greatest Hits](https://open.spotify.com/album/2XLpqfYjGTecYQJQU9wFxG) | 3:11 |
-| 27 | [Outer Space Girls](https://open.spotify.com/track/1XHosFpKcWkRtuxPQm0HnO) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld \(25th Anniversary\)](https://open.spotify.com/album/3diiYWB32h7c7Eo2x8oxjK) | 3:58 |
+| 27 | [Spice Girls Club Megamix](https://open.spotify.com/track/7r0b11XqTdRaBebhfzHCod) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF), [Guy Garrett](https://open.spotify.com/artist/0C9uLXnKf8cmfIl1shKYWK) | [Headlines \(Friendship Never Ends\)](https://open.spotify.com/album/2r1Nrcescxx8g29Zm4I6nQ) | 7:06 |
 | 28 | [Get Down With Me](https://open.spotify.com/track/7xzDDFO7L1o5ANyzOYbbWZ) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Forever](https://open.spotify.com/album/4jbWZmf7kRxCBD6tgVepYh) | 3:46 |
-| 29 | [Spice Girls Club Megamix](https://open.spotify.com/track/7r0b11XqTdRaBebhfzHCod) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF), [Guy Garrett](https://open.spotify.com/artist/0C9uLXnKf8cmfIl1shKYWK) | [Headlines \(Friendship Never Ends\)](https://open.spotify.com/album/2r1Nrcescxx8g29Zm4I6nQ) | 7:06 |
+| 29 | [Outer Space Girls](https://open.spotify.com/track/1XHosFpKcWkRtuxPQm0HnO) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld \(25th Anniversary\)](https://open.spotify.com/album/3diiYWB32h7c7Eo2x8oxjK) | 3:58 |
 | 30 | [Bumper To Bumper](https://open.spotify.com/track/4pMxscJWCWu5HjnomOGaa7) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Wannabe](https://open.spotify.com/album/18chSYUxefaj4wwJX6CK6x) | 3:42 |
 | 31 | [Take Me Home](https://open.spotify.com/track/7sD27Faicv7OAEwFDcw09V) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice \(25th Anniversary / Deluxe Edition\)](https://open.spotify.com/album/6VIvQiUIOBMxjme8LYiUlU) | 4:07 |
-| 32 | [Step To Me \- 7'' Mix](https://open.spotify.com/track/2HKwRUW59jYY7AAHOsIswy) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Step To Me \(7" Mix\)](https://open.spotify.com/album/3Z83WnXSVFZl0yLJZhQR5Z) | 4:05 |
-| 33 | [Baby Come Round](https://open.spotify.com/track/6OsISsKgpUCAmrxp71S7SD) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Mama / Who Do You Think You Are](https://open.spotify.com/album/0CsutAVtCmXujiHBIJXttN) | 3:24 |
+| 32 | [Baby Come Round](https://open.spotify.com/track/6OsISsKgpUCAmrxp71S7SD) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Mama / Who Do You Think You Are](https://open.spotify.com/album/0CsutAVtCmXujiHBIJXttN) | 3:24 |
+| 33 | [Step To Me \- 7'' Mix](https://open.spotify.com/track/2HKwRUW59jYY7AAHOsIswy) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Step To Me \(7" Mix\)](https://open.spotify.com/album/3Z83WnXSVFZl0yLJZhQR5Z) | 4:05 |
 | 34 | [Walk Of Life](https://open.spotify.com/track/4zlUwX3UTWZe6CthxuMpSM) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld \(25th Anniversary\)](https://open.spotify.com/album/3diiYWB32h7c7Eo2x8oxjK) | 4:16 |
 | 35 | [Feed Your Love \- Demo](https://open.spotify.com/track/7aKBMW87CsSfE5GJB8rOHF) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Wannabe 25](https://open.spotify.com/album/1tFyfGyTsrI95m2xBUjczL) | 5:13 |
 | 36 | [Ain't No Stopping Us Now](https://open.spotify.com/track/3dtI8i1u14msA8noqVucZ2) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF), [Luther Vandross](https://open.spotify.com/artist/19y5MFBH7gohEdGwKM7QsP) | [Stop](https://open.spotify.com/album/2SkOJGyLKB4B7u4LBQXnGl) | 4:56 |
@@ -53,4 +53,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0dPrdS.md) - [plain]
 | 43 | [Spice Chat 2 “Shall We Say ‘Goodbye’ Then?’](https://open.spotify.com/track/3BDGPPDaW1dwVjOoLO5uPl) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice \(25th Anniversary / Deluxe Edition\)](https://open.spotify.com/album/6VIvQiUIOBMxjme8LYiUlU) | 0:48 |
 | 44 | [Move Over / Generationext \- Live](https://open.spotify.com/track/6sbBHj5SxmQSgDd3c5yHF2) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Step To Me](https://open.spotify.com/album/2eNV48rbqQaJlWxGfVnabw) | 5:29 |
 
-Snapshot ID: `awoZgAAAAADNUSsdXWxgtqIAng75ptAH`
+Snapshot ID: `awtrAAAAAADTjPtLshkypu/lrNY/a9yR`

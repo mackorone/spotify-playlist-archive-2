@@ -2,7 +2,7 @@
 
 ### [This Is Craig David](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1zyhrO)
 
-> This is Craig David\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 74 songs - 4 hr 24 min
 

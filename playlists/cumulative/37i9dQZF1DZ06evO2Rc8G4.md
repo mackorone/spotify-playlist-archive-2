@@ -2,7 +2,7 @@
 
 ### [This Is Kylie Minogue](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Rc8G4)
 
-> This is Kylie Minogue\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 79 songs - 4 hr 39 min
 

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "Trending songs from Tollywood! \nCover: Binde Meeda Binde vetti!",
+  "description": "Trending songs from Tollywood! \nCover: Aaya Sher",
   "name": "Trending Now Telugu",
   "tracks": [
     {
@@ -2072,7 +2072,7 @@
       ],
       "date_added": "2025-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-06",
+      "date_removed": null,
       "duration_ms": 284466,
       "name": "Chiru Chiru",
       "url": "https://open.spotify.com/track/6O1VWYPfl85dDeKiaCJKza"
@@ -2142,7 +2142,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 308033,
       "name": "Chitti Chitti Cheema (From \"Aakasamlo Oka Tara\")",
       "url": "https://open.spotify.com/track/57XaBYJanycUKT6QzT54sW"
@@ -2542,7 +2542,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 182712,
       "name": "Daripontothundu - DJ Song",
       "url": "https://open.spotify.com/track/072JL4fDdbBB9Cw5gSGEsr"
@@ -3540,6 +3540,40 @@
       "duration_ms": 291000,
       "name": "Gongoora Thota",
       "url": "https://open.spotify.com/track/3TeGBS4boert6YCIkhUaDI"
+    },
+    {
+      "album": {
+        "name": "Annamayya",
+        "url": "https://open.spotify.com/album/6rMl6JDfVR3Nz2VCTeSoGg"
+      },
+      "artists": [
+        {
+          "name": "Annamayya Keerthana",
+          "url": "https://open.spotify.com/artist/4ik94hI7KwXxr7Tth6inQH"
+        },
+        {
+          "name": "S. P. Balasubrahmanyam",
+          "url": "https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8"
+        },
+        {
+          "name": "M. M. Keeravaani",
+          "url": "https://open.spotify.com/artist/12l1SqSNsg2mI2IcXpPWjR"
+        },
+        {
+          "name": "Anand Bhattacharya",
+          "url": "https://open.spotify.com/artist/5S1Oloqr6UmNf10taKpdcE"
+        },
+        {
+          "name": "Anuradha Paudwal",
+          "url": "https://open.spotify.com/artist/4hkB2bR5ek6lJChj6aunCn"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 478300,
+      "name": "Govindaa Sritha",
+      "url": "https://open.spotify.com/track/04nlhW5yUcW4dDvHhi0Hh4"
     },
     {
       "album": {
@@ -8726,7 +8760,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 227119,
       "name": "Radhe Radhe (From \"Aakasamlo Oka Tara\")",
       "url": "https://open.spotify.com/track/3BMKuUKJyZ4y6A6LIhsop0"

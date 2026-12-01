@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/2fEpJ8cYYNOZXDpwysSpHg">Natania</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-161 songs - 7 hr 33 min
+162 songs - 7 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@
 | [Mumbai Magic \(feat\. Natania, Subhi & Shalmali Kholgade\)](https://open.spotify.com/track/07jwBjAFkTaUz4FMwoQISV) | [DESI TRILL](https://open.spotify.com/artist/22FwGMhBDU8drx91GTxkxJ), [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX), [Shalmali Kholgade](https://open.spotify.com/artist/6uskWv5K2FA0YOAYr7JOUz), [Subhi](https://open.spotify.com/artist/2n4qix48iT07tbyBdxAjM2) | [Mumbai Magic \(feat\. Natania, Subhi & Shalmali Kholgade\)](https://open.spotify.com/album/7IbdA8FbaxVlJWdbttU4kE) | 2:34 | 2025-07-03 |  |
 | [Nautanki](https://open.spotify.com/track/7Fvcb6tJ3SDyi8KNCa9cRC) | [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX) | [Nautanki](https://open.spotify.com/album/2K5wWX8prJG98gdA5fgITA) | 2:41 | 2025-07-03 |  |
 | [next 2 me](https://open.spotify.com/track/3MsTJ3uwQAWBAHkh0qQ4Rq) | [Armaan Malik](https://open.spotify.com/artist/4IKVDbCSBTxBeAsMKjAuTs) | [next 2 me](https://open.spotify.com/album/2PKCGPLVxa4iIysVUHUCIn) | 2:32 | 2025-07-03 |  |
+| [No Hard Feelings](https://open.spotify.com/track/7uGnfGtXMZ1kFpeF0PFSiF) | [Cherry Bomb](https://open.spotify.com/artist/2MpXbvJeuKYA2qyxdB0eCM) | [The Pursuit of Pleasure](https://open.spotify.com/album/0tNBGI5xTcJ6FSC1h12uv3) | 3:09 | 2026-11-30 |  |
 | [No One Cries Forever](https://open.spotify.com/track/3GUIY6vXdNA0z2tkW8yCjh) | [NERIAH](https://open.spotify.com/artist/1dUrqVHcv2FCXxlIqzIbiG) | [No One Cries Forever](https://open.spotify.com/album/2v6r3pOiKcDQ36A29iKTkF) | 2:45 | 2025-07-03 |  |
 | [On My Way](https://open.spotify.com/track/2L7znrw7LWoDI4ESnxF2Yl) | [Parth Parekh](https://open.spotify.com/artist/33jblYy5ECptw7tLCvzjOb), [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX), [Mikey McCleary](https://open.spotify.com/artist/6p4FpOvJaSSljYGlkKsS40) | [Four More Shots Please! Season 3 \(Original Series Soundtrack\)](https://open.spotify.com/album/4VCr1CMHyeW8NQaB5njvAC) | 2:58 | 2025-07-03 |  |
 | [One Fine Day](https://open.spotify.com/track/0cAcuLGXhCIR5aCMlkmGJc) | [Maitreyi Ramakrishnan](https://open.spotify.com/artist/0syHMgSCCIb3v7ngXtXHg0), [Disney](https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO) | [Freakier Friday \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/21GEjVF1Rr389EmT0pEedm) | 2:58 | 2025-08-03 |  |

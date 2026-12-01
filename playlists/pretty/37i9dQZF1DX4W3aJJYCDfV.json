@@ -1,6 +1,6 @@
 {
   "description": "Brand new music from Barry Can't Swim & Erick the Architect, Travis Scott, Bella Kay, D'Angelo and more! ",
-  "num_followers": 1041430,
+  "num_followers": 1041346,
   "original_name": "New Music Friday UK & Ireland",
   "owner": {
     "name": "Spotify",
@@ -711,6 +711,26 @@
     {
       "added_at": "2026-11-27 00:00:41",
       "album": {
+        "name": "joe n the juice",
+        "url": "https://open.spotify.com/album/2xYdS1uez6sudimVpDN9Df"
+      },
+      "artists": [
+        {
+          "name": "kwes e",
+          "url": "https://open.spotify.com/artist/6bfEL2kyoh9XtiYtpVNozy"
+        },
+        {
+          "name": "umru",
+          "url": "https://open.spotify.com/artist/2Ub06wAIR1hERODcCkKhzx"
+        }
+      ],
+      "duration_ms": 137172,
+      "name": "joe n the juice",
+      "url": "https://open.spotify.com/track/6efQxAthHUsiLaUvNUaqbe"
+    },
+    {
+      "added_at": "2026-11-27 00:00:41",
+      "album": {
         "name": "More Than A Friend",
         "url": "https://open.spotify.com/album/15fhEY4D8hwwUYqzQoIIHS"
       },
@@ -1008,7 +1028,7 @@
           "url": "https://open.spotify.com/artist/5TvdGhdmRObqOkU6eGfXb5"
         }
       ],
-      "duration_ms": 134417,
+      "duration_ms": 134361,
       "name": "Hate That I Miss You",
       "url": "https://open.spotify.com/track/30swT4dPYS7vcsnwDmR9xH"
     },

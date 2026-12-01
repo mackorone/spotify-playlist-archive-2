@@ -2,7 +2,7 @@
 
 ### [This Is Esteban Gabriel](https://open.spotify.com/playlist/37i9dQZF1DZ06evO43KjLi)
 
-> This is Esteban Gabriel\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 54 songs - 2 hr 40 min
 

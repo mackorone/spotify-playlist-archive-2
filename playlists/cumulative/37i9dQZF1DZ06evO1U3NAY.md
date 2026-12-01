@@ -2,7 +2,7 @@
 
 ### [This Is Within Temptation](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1U3NAY)
 
-> This is Within Temptation\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 61 songs - 4 hr 31 min
 

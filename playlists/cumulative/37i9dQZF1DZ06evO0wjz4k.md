@@ -2,7 +2,7 @@
 
 ### [This Is Parker McCollum](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0wjz4k)
 
-> This is Parker McCollum\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 89 songs - 5 hr 40 min
 

@@ -20,7 +20,7 @@
       ],
       "date_added": "2022-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 286354,
       "name": "Aakasam",
       "url": "https://open.spotify.com/track/4wKiaLGUIAdgRBSv80aeBW"
@@ -535,6 +535,32 @@
     },
     {
       "album": {
+        "name": "ENE Repeat (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5gDMFyZnMf05rTcqxIqg7T"
+      },
+      "artists": [
+        {
+          "name": "Vivek Sagar",
+          "url": "https://open.spotify.com/artist/7Fa8B0rJSmeeGjYCJJXrb3"
+        },
+        {
+          "name": "Shreya Ghoshal",
+          "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+        },
+        {
+          "name": "Chandra Bose",
+          "url": "https://open.spotify.com/artist/3gZ3IpjebAehFzIYhFIJDK"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258000,
+      "name": "Bathukamma",
+      "url": "https://open.spotify.com/track/7bzlggj9qpi0cgsxoueVmg"
+    },
+    {
+      "album": {
         "name": "Life Is Beautiful",
         "url": "https://open.spotify.com/album/1Hd2y0smTAvVSTvJeXj5lW"
       },
@@ -546,7 +572,7 @@
       ],
       "date_added": "2022-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 283207,
       "name": "Beautiful Girl",
       "url": "https://open.spotify.com/track/3P8sXN7vsucV5k80lReeeq"
@@ -824,6 +850,36 @@
       "duration_ms": 341600,
       "name": "Deva Raaja (From \"Baby\")",
       "url": "https://open.spotify.com/track/6KUAJvrLISj8EytPvGu7Yu"
+    },
+    {
+      "album": {
+        "name": "Diviki Diviki (From \"January 12 Vidudala\")",
+        "url": "https://open.spotify.com/album/6NwL1pag9FAvi08OgCmkxB"
+      },
+      "artists": [
+        {
+          "name": "G. V. Prakash",
+          "url": "https://open.spotify.com/artist/5VVN3xZw1i2qihfITZlvCZ"
+        },
+        {
+          "name": "Madhu Priya",
+          "url": "https://open.spotify.com/artist/1TpuHZaoRQMiKcMRN5DjDY"
+        },
+        {
+          "name": "Haripriya",
+          "url": "https://open.spotify.com/artist/1CUAEnzS0hidDnH66AUS3h"
+        },
+        {
+          "name": "Anantha Sriram",
+          "url": "https://open.spotify.com/artist/5wE0KHIPasAq9oKW3PkDpq"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149594,
+      "name": "Diviki Diviki - From \"January 12 Vidudala\"",
+      "url": "https://open.spotify.com/track/2ohKKZDfmYHuXHuWldELty"
     },
     {
       "album": {

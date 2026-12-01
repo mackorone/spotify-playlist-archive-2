@@ -2,7 +2,7 @@
 
 ### [This Is Tassia Reis](https://open.spotify.com/playlist/37i9dQZF1DZ06evO07FLl7)
 
-> This is Tassia Reis\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 176 songs - 10 hr 49 min
 

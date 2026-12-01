@@ -2,7 +2,7 @@
 
 ### [This Is Jake Shimabukuro](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3DfRqE)
 
-> This is Jake Shimabukuro\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 137 songs - 8 hr 55 min
 

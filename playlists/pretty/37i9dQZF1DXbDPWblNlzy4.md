@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbDPWblNlzy4.md) - [plain]
 
 > Los éxitos más POPulares en español los encuentras aquí\. Foto: Lasso
 
-[Spotify](https://open.spotify.com/user/spotify) - 597,964 likes - 52 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 597,922 likes - 52 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbDPWblNlzy4.md) - [plain]
 | 8 | [Algo Cambiará](https://open.spotify.com/track/2f60WcMHtB91W44LXFGc2y) | [Chell](https://open.spotify.com/artist/26z5jcyErxp9lUdkw28pId) | [Escenarios Ficticios](https://open.spotify.com/album/6zwgX9tlUcGRBIfDB5I6fq) | 3:08 |
 | 9 | [Mujer me estas matando](https://open.spotify.com/track/3yRZpzvjJjj4b9lXqiSf7G) | [Manuel Lizarazo](https://open.spotify.com/artist/3GAdaUGcZiphtBqlLxXHZC) | [Mujer me estas matando](https://open.spotify.com/album/3CyVwbAOlkLESikxgGQqVH) | 2:43 |
 | 10 | [problemas:des\-ahógate](https://open.spotify.com/track/7vxFh2b7O52HuYX7e28Rm7) | [Susana Cala](https://open.spotify.com/artist/68LgpWsaAwjflP3CLXC0LB) | [\[demos\] vol\. 2](https://open.spotify.com/album/5nauI28CDEY8PO5yDCb30b) | 3:13 |
-| 11 | [Te extraño](https://open.spotify.com/track/5CeaWEKhYh4V6fOsi13X6d) | [Catalina](https://open.spotify.com/artist/5e89WNYIDZlwyI4opb2kCK) | [mala marea](https://open.spotify.com/album/6322XHElbmPhXRCtTJvFof) | 2:54 |
+| 11 | [Te extraño](https://open.spotify.com/track/5CeaWEKhYh4V6fOsi13X6d) | [CATALINA](https://open.spotify.com/artist/5e89WNYIDZlwyI4opb2kCK) | [mala marea](https://open.spotify.com/album/6322XHElbmPhXRCtTJvFof) | 2:54 |
 | 12 | [superpoder](https://open.spotify.com/track/10SXiR9AtTFANGX45NJeSL) | [Lasso](https://open.spotify.com/artist/3SCOuAxngTC1yGjKMcIPEd) | [superpoder](https://open.spotify.com/album/6s3I8KSBKb6xUoD1iXPUVT) | 3:10 |
 | 13 | [Normal](https://open.spotify.com/track/6OtV718PF8srqETTUOKJMI) | [Maca & Gero](https://open.spotify.com/artist/6u8guISpLd1Al1exxE6BtV), [Manuel Lizarazo](https://open.spotify.com/artist/3GAdaUGcZiphtBqlLxXHZC) | [Normal](https://open.spotify.com/album/7qWGL1APRHrhvPW7aA2y2h) | 3:00 |
 | 14 | [No Tengo Remedio](https://open.spotify.com/track/2R6VN8srZYSecU20Un9Nni) | [Ela Taubert](https://open.spotify.com/artist/5xS8cfsAaFyy188dNJGDbM) | [No Tengo Remedio](https://open.spotify.com/album/0DM3TZ2kLXKPCpfAgMk49F) | 3:09 |

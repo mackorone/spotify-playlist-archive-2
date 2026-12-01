@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcdjiQ3xtMUy.md) - [plain]
 
 > Τα καλύτερα της ελληνικής ποπ σκηνής αυτή τη στιγμή\. Εξώφυλλο: LILA
 
-[Spotify](https://open.spotify.com/user/spotify) - 53,593 likes - 49 songs - 2 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 53,588 likes - 49 songs - 2 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcdjiQ3xtMUy.md) - [plain]
 | 48 | [Esena I Tipota](https://open.spotify.com/track/60jhmQaIFfvKwQnT4joR1F) | [Stelios Rokkos](https://open.spotify.com/artist/01GDS9NmGwhzHm2VjbZFcG) | [Esena I Tipota](https://open.spotify.com/album/5d6wtAgMc62oVAXtYCq14i) | 3:57 |
 | 49 | [Supernova](https://open.spotify.com/track/5Ckz17CNg3qUMWEXy3QWdC) | [Mariz](https://open.spotify.com/artist/34YHmuvHC9zd9gkZ9FhJoB), [Evan Spikes](https://open.spotify.com/artist/6p5qNRLXkVrmKVRPMaL6qP) | [Supernova](https://open.spotify.com/album/4QH1PhEJcIs8nWD3hJLZxn) | 2:25 |
 
-Snapshot ID: `AAAAAHNk9uiMWni8sS1Jt+B6MzV2+YRr`
+Snapshot ID: `AAAAAAZ9Ahz5jbI69IQfSxJWrNGzslW2`

@@ -5685,7 +5685,7 @@
         },
         {
           "name": "Maska",
-          "url": "https://open.spotify.com/artist/4s7lub6OTMblNwFn9wXClR"
+          "url": "https://open.spotify.com/artist/6SiEcWAwt9JaK8RwV3AFk7"
         },
         {
           "name": "Giovane Drago",
@@ -52232,6 +52232,28 @@
       "duration_ms": 108000,
       "name": "Tornano Sempre",
       "url": "https://open.spotify.com/track/1VQC3feSg3z11Is8fY1CGL"
+    },
+    {
+      "album": {
+        "name": "TORO",
+        "url": "https://open.spotify.com/album/2dL85do0sv6TmF7p7rydcH"
+      },
+      "artists": [
+        {
+          "name": "POLEMICA",
+          "url": "https://open.spotify.com/artist/43hzLhwtbiqp35sdVTMpqE"
+        },
+        {
+          "name": "kasp",
+          "url": "https://open.spotify.com/artist/048NuaV1oQuPYY6sgEcsDG"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157529,
+      "name": "TORO",
+      "url": "https://open.spotify.com/track/5bv4v8jZJZQPKzvKUHbC8F"
     },
     {
       "album": {

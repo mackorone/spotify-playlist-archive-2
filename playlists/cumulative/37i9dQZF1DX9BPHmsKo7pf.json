@@ -250,7 +250,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 184927,
       "name": "Ain't In LA",
       "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9"
@@ -1747,6 +1747,24 @@
     },
     {
       "album": {
+        "name": "Colt de rai",
+        "url": "https://open.spotify.com/album/12E5hRYvMur7QCt0zkn0HF"
+      },
+      "artists": [
+        {
+          "name": "Alex Botea",
+          "url": "https://open.spotify.com/artist/0P8GOB6ZytMhZX8fd1OUsz"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258857,
+      "name": "Colt de rai",
+      "url": "https://open.spotify.com/track/2noAaFEMSINNOsPnMqTZC0"
+    },
+    {
+      "album": {
         "name": "COMBINA\u021aII",
         "url": "https://open.spotify.com/album/1FB9b9BY9FVO8hgFP1Y2G2"
       },
@@ -1998,7 +2016,7 @@
       ],
       "date_added": "2026-06-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 165000,
       "name": "CUM ESTI TU",
       "url": "https://open.spotify.com/track/4P3HhqX7YTeenh0BywMsPR"
@@ -3526,7 +3544,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 208810,
       "name": "Housewife",
       "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
@@ -4205,6 +4223,36 @@
     },
     {
       "album": {
+        "name": "CONTRADICTORIU",
+        "url": "https://open.spotify.com/album/0eqfpyGsWaHa0sD796rtec"
+      },
+      "artists": [
+        {
+          "name": "Amuly",
+          "url": "https://open.spotify.com/artist/03eZ4y8baXNaR68hpkkDoq"
+        },
+        {
+          "name": "MVRCU",
+          "url": "https://open.spotify.com/artist/0aI2gFgs0bRuoNfhs1uxS1"
+        },
+        {
+          "name": "Ian",
+          "url": "https://open.spotify.com/artist/0GoJXmDr5UBG8ValCZe4om"
+        },
+        {
+          "name": "Azteca",
+          "url": "https://open.spotify.com/artist/5ysOQVQHHU9GJZBKmZMRHv"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193333,
+      "name": "LUCA BRASI",
+      "url": "https://open.spotify.com/track/1VVgS64Q7EepH4yRVsDc1q"
+    },
+    {
+      "album": {
         "name": "Lumea toat\u0103",
         "url": "https://open.spotify.com/album/0evtaj3GaU12XA1t9j4tCT"
       },
@@ -4534,6 +4582,24 @@
       "duration_ms": 208695,
       "name": "MDS",
       "url": "https://open.spotify.com/track/7d90mcFcXgy1L4BJqiAoLX"
+    },
+    {
+      "album": {
+        "name": "Meduza",
+        "url": "https://open.spotify.com/album/0wYL4LMc6jUh6duy4a1fy9"
+      },
+      "artists": [
+        {
+          "name": "Aerozen",
+          "url": "https://open.spotify.com/artist/5RqcTk3xp9dW1BLsdQ0NE9"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196271,
+      "name": "Meduza",
+      "url": "https://open.spotify.com/track/7EUrEnWcsPqIniqFFL32Te"
     },
     {
       "album": {

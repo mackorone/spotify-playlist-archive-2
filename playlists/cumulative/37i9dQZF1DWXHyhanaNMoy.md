@@ -4,7 +4,7 @@
 
 > Motion & good vibes! Cover: Issah
 
-1,933 songs - 3 day 13 hr 11 min
+1,934 songs - 3 day 13 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -504,6 +504,7 @@
 | [DINGDONG](https://open.spotify.com/track/3YrJC0tty5lQ8CRlojaOQJ) | [Rockywhereyoubeen](https://open.spotify.com/artist/5pieMKHiTXhVZEmlMT0ij7), [Adje](https://open.spotify.com/artist/5erZiBCKPxe9FaTiXHO00m), [Bartofso](https://open.spotify.com/artist/5EBNHekbDwV3Q9POxvSMBI) | [DINGDONG](https://open.spotify.com/album/4hMKGx2GmVJv5XIGoH1OUM) | 1:47 | 2025-04-17 | 2025-06-20 |
 | [Dingen Die Ik Doe](https://open.spotify.com/track/4l4GsNFlVt6J3Wr4LJqmlg) | [Siggy & D1ns](https://open.spotify.com/artist/7Hr9muVs27WNIcEqGVQGcm) | [Vlieg Hoog](https://open.spotify.com/album/3CsqojxAZHZpVQW7TFYoGQ) | 2:27 | 2023-09-14 | 2023-12-08 |
 | [Dingen Lopen](https://open.spotify.com/track/7JZlqpjLtu1xSNQ25W8XuL) | [Qlas](https://open.spotify.com/artist/4bB3nz947QqaXQ5DZFcZgS), [Dior](https://open.spotify.com/artist/5aR7M98Z0H5SzbGOIfkIQt), [Leblanco](https://open.spotify.com/artist/3xPDzlchimtvIGqPc1lZl2) | [Dingen Lopen](https://open.spotify.com/album/6vr70WxnNqxoAdpKplE52V) | 2:24 | 2024-07-26 | 2024-10-04 |
+| [Dis Or Dat](https://open.spotify.com/track/25mHilhn6ndGAyD6brf5GY) | [A1 Hunna](https://open.spotify.com/artist/6I8Dp0MnGILIEfBjrl9YvM), [The Govna](https://open.spotify.com/artist/4lc7v5OM2aWasvds36xOwT) | [Dis Or Dat](https://open.spotify.com/album/5GAfTJ1cUKMKArSHU5BKAd) | 2:02 | 2026-11-30 |  |
 | [Dis\-moi \(feat\. Shenseea\)](https://open.spotify.com/track/2Xv8PNeeu80fyj4kBVGPvp) | [Aya Nakamura](https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg), [Shenseea](https://open.spotify.com/artist/1OFOShsIbhy1l5x73yuVyB) | [Destinée](https://open.spotify.com/album/33V05j22TgtWOJ5OvREj1p) | 2:26 | 2025-11-20 | 2026-03-17 |
 | [Distance](https://open.spotify.com/track/7A2xfq8yrRCsE6fmnpR4aZ) | [Dior](https://open.spotify.com/artist/5aR7M98Z0H5SzbGOIfkIQt), [Jayh](https://open.spotify.com/artist/1eLxAzPSnsl03ajNNihddF) | [Distance](https://open.spotify.com/album/6W7SJyTPVIKDxgdzePbgqX) | 3:22 | 2025-01-29 | 2025-04-25 |
 | [DITA](https://open.spotify.com/track/74zIftyUMD0GRoZhlxrJiv) | [Ta Joela](https://open.spotify.com/artist/6sCttVBqXoWYIXC1w6IsU1) | [DITA](https://open.spotify.com/album/1KeIWgdiWC9CMbGGvp9Ugy) | 2:17 | 2022-09-01 | 2022-09-16 |

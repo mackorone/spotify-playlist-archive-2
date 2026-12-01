@@ -2,7 +2,7 @@
 
 ### [This Is Little Jesus](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3b6YN5)
 
-> This is Little Jesus\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 66 songs - 4 hr 27 min
 

@@ -4,7 +4,7 @@
 
 > Sechs Saiten für ein Halleluja\. Cover: IMPVLSE
 
-1,182 songs - 2 day 19 hr 32 min
+1,183 songs - 2 day 19 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -426,6 +426,7 @@
 | [God’s Eye](https://open.spotify.com/track/3G600027WLRbsunHeYJ5G2) | [Thirty Seconds To Mars](https://open.spotify.com/artist/0RqtSIYZmd4fiBKVFqyIqD) | [God's Eye](https://open.spotify.com/album/5iPaMXX4jgANF9uiEERtxi) | 2:10 | 2026-01-22 | 2026-04-14 |
 | [GOING PLACES](https://open.spotify.com/track/6Cg9KS7mamFAA0UYrlnLYI) | [SICK PUPPIES](https://open.spotify.com/artist/7qAcXJgt1PWnxwUgxMdyuk) | [GOING PLACES](https://open.spotify.com/album/6TyCueMW56lTdTihls5zVY) | 2:56 | 2024-09-12 | 2024-09-20 |
 | [Going Under](https://open.spotify.com/track/595wNiuyUoaBsGY4lIm7WI) | [The Haunt](https://open.spotify.com/artist/45d8YG3R2DApOMnIZuyK8p) | [Going Under](https://open.spotify.com/album/39sTquleWB80szwh7NY5MI) | 2:19 | 2024-11-28 | 2024-12-06 |
+| [golden lands](https://open.spotify.com/track/2Q4MSEjX5iMJDoE4aZnrxK) | [Velvet Two Stripes](https://open.spotify.com/artist/7pbcgkLjLsiXKYoKvdmW9g) | [golden lands](https://open.spotify.com/album/3VDy9MkqaJKJO2UTipw2iH) | 4:08 | 2026-11-26 |  |
 | [Good](https://open.spotify.com/track/51wai5Fn2EuJ71GzbsSoXt) | [Chaosbay](https://open.spotify.com/artist/7GNTvmIi6DDF2XDJKYKoUk), [Enemy Inside](https://open.spotify.com/artist/4DX0ctdZRMWec9KCiigIXy) | [Good](https://open.spotify.com/album/3aU5OUjdkdbL8q2aOSl20T) | 4:13 | 2026-11-19 | 2026-11-27 |
 | [Good Enough \(feat\. Caskets\)](https://open.spotify.com/track/634fbt01oPnkmCBMPNJUWA) | [Rising Insane](https://open.spotify.com/artist/7InRNmmQuAi5KGBFtfOkrf), [Caskets](https://open.spotify.com/artist/2XIbOWDT5vZPW7jNyzdfcK) | [Good Enough \(feat\. Caskets\)](https://open.spotify.com/album/2Knj2sM9MP94zUuYcHqmwH) | 2:45 | 2026-02-19 | 2026-04-12 |
 | [Good in Goodbye](https://open.spotify.com/track/1yLDLtrWbAIAlKJLyvSSjh) | [Kissin' Dynamite](https://open.spotify.com/artist/2wSP2cFfkqg4LKu1pmkTWx) | [Good in Goodbye](https://open.spotify.com/album/21EuQGaS1ynG0Yz2QJupNC) | 3:52 | 2026-09-03 | 2026-09-11 |
@@ -581,7 +582,7 @@
 | [Kill Me Fast](https://open.spotify.com/track/7C7riddHoIPSCW8rhwFSYc) | [Three Days Grace](https://open.spotify.com/artist/2xiIXseIJcq3nG7C8fHeBj) | [Kill Me Fast](https://open.spotify.com/album/4E6FXPPGQhdtBEHRyky87y) | 3:17 | 2025-07-24 | 2026-04-03 |
 | [Kill Switch](https://open.spotify.com/track/1dxvz6corm5zygXZE5jeuP) | [Seven Blood](https://open.spotify.com/artist/0WYN4z4Co3AceuxwU6mFLr) | [Kill Switch](https://open.spotify.com/album/5qpw6WpKFyr26MUWVPHoEY) | 3:52 | 2026-10-23 | 2026-10-30 |
 | [Kill The Party](https://open.spotify.com/track/4hXUHilc7gDUs8T2I9HVED) | [ITCHY](https://open.spotify.com/artist/42pWilgI9MEZARoTtGHNR4) | [Kill The Party](https://open.spotify.com/album/0uHzpl1UaMpzTKMGlZwL8k) | 3:37 | 2026-09-24 | 2026-10-02 |
-| [Killin' Me \(With Lea Bell of Palebloom\)](https://open.spotify.com/track/55FcjVGRHIMMXMETOVXbtc) | [Lonely Spring](https://open.spotify.com/artist/3noGPmqOwQzkj3lMzblV3f) | [Killin' Me \(With Lea Bell of Palebloom\)](https://open.spotify.com/album/4Epi9DXMy12ZkEqggY67IJ) | 2:31 | 2026-11-26 |  |
+| [Killin' Me \(With Lea Bell of Palebloom\)](https://open.spotify.com/track/55FcjVGRHIMMXMETOVXbtc) | [Lonely Spring](https://open.spotify.com/artist/3noGPmqOwQzkj3lMzblV3f), [Palebloom](https://open.spotify.com/artist/5lix23W9XlUVAI0sLEaYbM) | [Killin' Me \(With Lea Bell of Palebloom\)](https://open.spotify.com/album/4Epi9DXMy12ZkEqggY67IJ) | 2:31 | 2026-11-26 |  |
 | [KILLING ME](https://open.spotify.com/track/0pUhjwRcebbqwe8RmICp6d) | [TSS](https://open.spotify.com/artist/0hTsRy6iJPc0fgkxhEHzmT) | [KILLING ME](https://open.spotify.com/album/0NGSjSPlCLyv2y2ALMDwX9) | 3:43 | 2024-10-03 | 2025-05-23 |
 | [Killing Need](https://open.spotify.com/track/4QtwnzmARYygmKiHYWFnYa) | [SKIRT.](https://open.spotify.com/artist/1ncSEf033cpKhDR6NI0lke) | [Killing Need](https://open.spotify.com/album/01me36obUEMES65zcISeLN) | 1:32 | 2026-07-02 | 2026-07-10 |
 | [Kilonova](https://open.spotify.com/track/6AQk9MuNAClIEeXiBxYKUs) | [Zeal & Ardor](https://open.spotify.com/artist/6yCjbLFZ9qAnWfsy9ujm5Y) | [GREIF](https://open.spotify.com/album/1chw1DFmefTueG1VbNVoGN) | 4:07 | 2024-08-22 | 2024-09-27 |
@@ -796,7 +797,7 @@
 | [Paranoia](https://open.spotify.com/track/5qL9ry43j5LQDpnkEa8rV6) | [Escape the Fate](https://open.spotify.com/artist/5ojhEavq6altxW8fWIlLum) | [Paranoia](https://open.spotify.com/album/1QYU4ioKR2IAHS3ilb5RVr) | 4:06 | 2026-08-27 | 2026-09-25 |
 | [Parasites](https://open.spotify.com/track/1Vd4mXEiqnPuT64nGqfCgy) | [Shields](https://open.spotify.com/artist/7axtOAPWPWUITkUpTHL34I) | [Parasites](https://open.spotify.com/album/2OkrURjRPLak3YZT6EgLyn) | 3:51 | 2025-11-20 | 2025-11-28 |
 | [Partisan](https://open.spotify.com/track/2E3tLNPJRD6weoob4n9qpi) | [Phantom Bay](https://open.spotify.com/artist/5WyFLIEQF4woWGUmgfyg7v) | [Rite of Passage](https://open.spotify.com/album/5q2JX9rGpFhShtwDtjrtKY) | 1:41 | 2026-05-21 | 2026-05-29 |
-| [PARTY'S OVER](https://open.spotify.com/track/5eJqtTJXQkOnJ6XR4FU60q) | [Sueco](https://open.spotify.com/artist/4iDroUFo89Y7YBsdDTBmTD) | [PARTY'S OVER](https://open.spotify.com/album/3r2knZRYbnfSq8Lepyv7Bx) | 5:48 | 2026-10-08 | 2026-11-29 |
+| [PARTY'S OVER](https://open.spotify.com/track/5eJqtTJXQkOnJ6XR4FU60q) | [Sueco](https://open.spotify.com/artist/4iDroUFo89Y7YBsdDTBmTD) | [PARTY'S OVER](https://open.spotify.com/album/3r2knZRYbnfSq8Lepyv7Bx) | 5:48 | 2026-10-08 |  |
 | [Perfect Soul](https://open.spotify.com/track/7FjRNlmPtWb1ra46t14rUN) | [Spiritbox](https://open.spotify.com/artist/4MzJMcHQBl9SIYSjwWn8QW) | [Perfect Soul](https://open.spotify.com/album/6trbYqn0Og2FEmucGshPg5) | 3:59 | 2024-11-21 | 2025-11-08 |
 | [Perfect Tragedy](https://open.spotify.com/track/7DXjsb4WncbcyAOwxJj52Y) | [LEAVE.](https://open.spotify.com/artist/2rkUSY6802n0uDKGe9z4kI) | [The Cost Of Compromise](https://open.spotify.com/album/4vK1RSLYXmd39BNL9eTOv6) | 3:33 | 2025-04-03 | 2025-04-11 |
 | [Perfection](https://open.spotify.com/track/1WbMj3nxjiPgx2UFsijV5r) | [The Red Jumpsuit Apparatus](https://open.spotify.com/artist/1SImpQO0GbjRgvlwCcCtFo) | [X’s For Eyes](https://open.spotify.com/album/2W4xgzMCme2M6yGeLFTCTi) | 3:18 | 2025-10-02 | 2025-10-24 |
@@ -987,7 +988,7 @@
 | [SUPERMODEL](https://open.spotify.com/track/63WuQOXohQIxOxIFA2K7bR) | [Måneskin](https://open.spotify.com/artist/0lAWpj5szCSwM4rUMHYmrr) | [SUPERMODEL](https://open.spotify.com/album/5jhbLeXH1a3SRSOg84GSUn) | 2:28 | 2024-06-27 | 2024-07-05 |
 | [Supernatural 2.0](https://open.spotify.com/track/635S2joARkhSeH8JP4aVHm) | [Velvet Two Stripes](https://open.spotify.com/artist/7pbcgkLjLsiXKYoKvdmW9g) | [Embers](https://open.spotify.com/album/2OqOFjZQhUSHxUpzv8LBxW) | 4:01 | 2026-02-05 | 2026-02-13 |
 | [Supernova](https://open.spotify.com/track/2gMRPkCqwH7ckgzFfjAF3d) | [Future Palace](https://open.spotify.com/artist/4QnuZOyl4C9d1keyOZXJ21) | [Supernova](https://open.spotify.com/album/6JI4VtCLlJMIu3SPyxsJsc) | 4:06 | 2026-03-26 | 2026-04-03 |
-| [Swallow The Bomb](https://open.spotify.com/track/6fi18o5Jp6dAIcXPlgzhWF) | [Royal Blood](https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15) | [Swallow The Bomb](https://open.spotify.com/album/15sTjwRdBcNiRwHT2fjso4) | 3:19 | 2026-09-17 |  |
+| [Swallow The Bomb](https://open.spotify.com/track/6fi18o5Jp6dAIcXPlgzhWF) | [Royal Blood](https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15) | [Swallow The Bomb](https://open.spotify.com/album/15sTjwRdBcNiRwHT2fjso4) | 3:19 | 2026-09-17 | 2026-12-01 |
 | [Swallow This](https://open.spotify.com/track/2E7DeUw137nP81KgHWns9D) | [Hot Milk](https://open.spotify.com/artist/1koutXdSFq2PHqtxSWj9tK) | [Swallow This](https://open.spotify.com/album/5Qs7xaSy2n64WKlwe8bA3H) | 3:42 | 2025-05-08 | 2025-05-16 |
 | [Swallowed By The World](https://open.spotify.com/track/3B62Vcfx2MeaI7hWrtdPs9) | [Cenobia](https://open.spotify.com/artist/6RncuM8SQrNoFWTzKeloDG) | [Swallowed By The World](https://open.spotify.com/album/5vXwPWEwrvT03XDyM7VX8U) | 6:15 | 2026-08-20 | 2026-09-11 |
 | [Sweet](https://open.spotify.com/track/1VmHuODc8cHzAo55fTRvkj) | [SKIRT.](https://open.spotify.com/artist/1ncSEf033cpKhDR6NI0lke) | [Sweet](https://open.spotify.com/album/2Ng8R8nGsEKQokT5BqLaoU) | 1:33 | 2025-07-24 | 2025-08-01 |

@@ -2,7 +2,7 @@
 
 ### [This Is Daniel Caesar](https://open.spotify.com/playlist/37i9dQZF1DZ06evO18rRzG)
 
-> This is Daniel Caesar\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 44 songs - 2 hr 44 min
 

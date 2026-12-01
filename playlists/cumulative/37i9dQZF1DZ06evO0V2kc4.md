@@ -2,7 +2,7 @@
 
 ### [This Is Joan Baez](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0V2kc4)
 
-> This is Joan Baez\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 131 songs - 7 hr 54 min
 
@@ -31,7 +31,7 @@
 | [Daddy, You Been On My Mind](https://open.spotify.com/track/1M20O2xfTLnrLtURrbZsAM) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [Farewell, Angelina](https://open.spotify.com/album/0KWZmGhxNlNMOQgi4LPWun) | 2:19 | 2022-09-25 |  |
 | [De Colores](https://open.spotify.com/track/78I82909V5pLKRmRfKiGAG) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [Gracias A La Vida \(Here's To Life\)](https://open.spotify.com/album/6h8pQTs3EOI20ITEA1xZy7) | 2:29 | 2022-09-22 |  |
 | [Deportee \(Plane Wreck At Los Gatos\)](https://open.spotify.com/track/4yl1akXxt0OKNgv7DB8sd5) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm), [Emmylou Harris](https://open.spotify.com/artist/5s6TJEuHTr9GR894wc6VfP), [Jackson Browne](https://open.spotify.com/artist/5lkiCO9UQ8B23dZ1o0UV4m) | [Joan Baez 75th Birthday Celebration](https://open.spotify.com/album/5kvie06FINHgDDv7wfZ3hl) | 4:54 | 2024-07-01 | 2024-07-02 |
-| [Deportee \(Plane Wreck At Los Gatos\) \[Feat\. Joan Baez & Memphis Mariachi\]](https://open.spotify.com/track/6acffSR0bRaxpktd9Q4q1r) | [Margo Price](https://open.spotify.com/artist/09yvLritEUxHrzx5TlFvbl), [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm), [Memphis Mariachi](https://open.spotify.com/artist/47oovDNJkP7a3m3dCLRM4E) | [Days Of Unrest](https://open.spotify.com/album/48Pi5bbsz8A0ND4rAEfrX1) | 4:03 | 2026-10-02 |  |
+| [Deportee \(Plane Wreck At Los Gatos\) \[Feat\. Joan Baez & Memphis Mariachi\]](https://open.spotify.com/track/6acffSR0bRaxpktd9Q4q1r) | [Margo Price](https://open.spotify.com/artist/09yvLritEUxHrzx5TlFvbl), [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm), [Memphis Mariachi](https://open.spotify.com/artist/47oovDNJkP7a3m3dCLRM4E) | [Days Of Unrest](https://open.spotify.com/album/48Pi5bbsz8A0ND4rAEfrX1) | 4:03 | 2026-10-02 | 2026-12-01 |
 | [Deportee \(Plane Wreck At Los Gatos\) \[Feat\. Joan Baez & Memphis Mariachi\]](https://open.spotify.com/track/6sHiv0apw8SIdIK4pXy2Dw) | [Margo Price](https://open.spotify.com/artist/09yvLritEUxHrzx5TlFvbl), [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm), [Memphis Mariachi](https://open.spotify.com/artist/47oovDNJkP7a3m3dCLRM4E) | [Deportee / Oval Room](https://open.spotify.com/album/3GV4eATqhPkMEEj7bqHQM2) | 4:03 | 2026-07-06 | 2026-10-02 |
 | [Diamonds & Rust](https://open.spotify.com/track/3mq4d0XatVGY7vOMIhUBEz) | [Judy Collins](https://open.spotify.com/artist/5yzE49FicYiSxN61oaxkNn), [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [Paradise](https://open.spotify.com/album/2fm8pHor9hd3t6szmNZv1x) | 3:35 | 2022-09-24 |  |
 | [Diamonds And Rust](https://open.spotify.com/track/4O0sGJdqpHMaWz7KoVd7tb) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [Diamonds & Rust](https://open.spotify.com/album/3O9LYeSXXEypjdptHMghUg) | 4:46 | 2022-09-22 |  |
@@ -84,7 +84,7 @@
 | [Last Night I Had The Strangest Dream \- Live](https://open.spotify.com/track/5aLno9zzsZyQI0bEIYOwk1) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [The Best Of Joan Baez](https://open.spotify.com/album/5WIWeBvI15frohPWZog6RY) | 2:29 | 2022-09-22 |  |
 | [Let It Be](https://open.spotify.com/track/4nzuujPepvK9gaUyxulAPT) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [Greatest Hits And Others](https://open.spotify.com/album/1ycddMO4m3ij8zGNIYVITj) | 3:36 | 2022-09-22 |  |
 | [Let Your Love Flow](https://open.spotify.com/track/4JJl5T6nQlSiN7rbYPQIJ0) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [Honest Lullaby](https://open.spotify.com/album/3o4lNwGYID49P7xTQoBcYd) | 2:55 | 2022-09-22 | 2024-10-27 |
-| [Llego Con Tres Heridas](https://open.spotify.com/track/1QxEVZb7xDlAOmc0hPs2L7) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [Gracias A La Vida \(Here's To Life\)](https://open.spotify.com/album/6h8pQTs3EOI20ITEA1xZy7) | 2:14 | 2022-09-22 | 2026-11-30 |
+| [Llego Con Tres Heridas](https://open.spotify.com/track/1QxEVZb7xDlAOmc0hPs2L7) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [Gracias A La Vida \(Here's To Life\)](https://open.spotify.com/album/6h8pQTs3EOI20ITEA1xZy7) | 2:14 | 2022-09-22 |  |
 | [Love Is Just A Four\-Letter Word](https://open.spotify.com/track/5NNSLOPIXs1rQE6hDNFS5e) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [Any Day Now](https://open.spotify.com/album/4CRzOSYsOxwYVPIwMro4Fl) | 4:27 | 2022-09-22 |  |
 | [Love Minus Zero / No Limit](https://open.spotify.com/track/4zU2gsfo50BU2MWpMUJtpO) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [Any Day Now](https://open.spotify.com/album/4CRzOSYsOxwYVPIwMro4Fl) | 2:44 | 2024-01-23 | 2024-07-24 |
 | [Love Minus Zero/No Limit](https://open.spotify.com/track/0qH1dPZj1eSnU6nCUZF9VD) | [Joan Baez](https://open.spotify.com/artist/1EevBGfUh3RSQSGpluxgBm) | [Baez Sings Dylan](https://open.spotify.com/album/5WfJY3Ke6v1ybgSoAnEdIG) | 2:44 | 2022-09-22 | 2026-04-17 |

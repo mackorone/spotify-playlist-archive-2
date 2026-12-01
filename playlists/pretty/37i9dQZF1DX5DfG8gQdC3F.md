@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 
 > The latest from Travis Scott, Anuel AA, Slayyyter, PAWSA and Helena Deland.
 
-[Spotify](https://open.spotify.com/user/spotify) - 599,977 likes - 100 songs - 5 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 599,944 likes - 100 songs - 5 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 | 46 | [Lone Star](https://open.spotify.com/track/7FA1uVp6yj6QD4BPl7Tgmo) | [Charlie Gillespie](https://open.spotify.com/artist/2HJ4hedICRfMlEQCCNPdyz) | [Lone Star](https://open.spotify.com/album/2gi6RWk4vPwfogVUghQq9J) | 1:51 |
 | 47 | [Fine](https://open.spotify.com/track/3lGk4fwPVIJFBMqUOlN3sR) | [Mahéja](https://open.spotify.com/artist/3OktdsskNPl1C0BhqZABKM) | [Fine](https://open.spotify.com/album/0X6qQZaco9RVm007pl9XqC) | 2:39 |
 | 48 | [Good Ol' Boys](https://open.spotify.com/track/03nViDKX4l6UtQU6zA9zys) | [Bradley Hale](https://open.spotify.com/artist/1TPjClIZ0S2xtgSNfqV6gF), [Sully Burrows](https://open.spotify.com/artist/5lCc0O15jryv68uC4A8McT) | [Good Ol' Boys](https://open.spotify.com/album/0SdpW5gfPjt7lnRYIa4yU3) | 3:25 |
-| 49 | [So What ?](https://open.spotify.com/track/4qeB1ctb4jOSO2u63Xd2Cx) | [Sultaan](https://open.spotify.com/artist/7frYUe4C7A42uZqCzD34Y4) | [So What ?](https://open.spotify.com/album/3yvJhSR0xZ77cAR88QmfcH) | 2:38 |
+| 49 | [So What?](https://open.spotify.com/track/4qeB1ctb4jOSO2u63Xd2Cx) | [Sultaan](https://open.spotify.com/artist/7frYUe4C7A42uZqCzD34Y4), [Byg Byrd](https://open.spotify.com/artist/1QO8PBgZ3Cv1xtKyw9ihjT), [Chubbs](https://open.spotify.com/artist/6Uz31eS6LDYSHztJnJcFqE) | [So What?](https://open.spotify.com/album/3yvJhSR0xZ77cAR88QmfcH) | 2:38 |
 | 50 | [LA CITÉ](https://open.spotify.com/track/7vaz6kFzEqdFX7FFfWZdCM) | [Genezio](https://open.spotify.com/artist/0PcU18DNfkn3pmbjy5yMFz), [Mous\-K](https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO) | [11/12/26](https://open.spotify.com/album/66AEzWSfm5jC6KmAPE8Acu) | 2:43 |
 | 51 | [Down](https://open.spotify.com/track/71oRh3oRZrFl8n8vTMGW8o) | [Quake Matthews](https://open.spotify.com/artist/2I2GpkVOATiTrXSXCafxvO) | [Down](https://open.spotify.com/album/0LRjrnO1DUKrP5I29wi1Sz) | 2:31 |
 | 52 | [Maestro](https://open.spotify.com/track/2kjF4yjx8nhxlokjA5nUq4) | [Evil Ebenezer](https://open.spotify.com/artist/1E1u1P7Fse6SKnETGdo6XK) | [Maestro](https://open.spotify.com/album/3PB4Q08ikVxv6rLakXErXQ) | 2:03 |

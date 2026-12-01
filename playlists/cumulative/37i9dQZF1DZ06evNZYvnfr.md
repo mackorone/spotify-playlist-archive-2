@@ -2,7 +2,7 @@
 
 ### [This Is Micah Tyler](https://open.spotify.com/playlist/37i9dQZF1DZ06evNZYvnfr)
 
-> This is Micah Tyler\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 42 songs - 2 hr 26 min
 

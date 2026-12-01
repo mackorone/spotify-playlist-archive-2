@@ -2,7 +2,7 @@
 
 ### [This Is Hundred Reasons](https://open.spotify.com/playlist/37i9dQZF1DZ06evO37BQGs)
 
-> This is Hundred Reasons\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 89 songs - 5 hr 11 min
 

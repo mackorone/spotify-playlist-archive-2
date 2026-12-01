@@ -1,12 +1,12 @@
 {
   "description": "forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify",
-  "num_followers": 362,
+  "num_followers": 364,
   "original_name": "forever young Playlist Spotify",
   "owner": {
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAAMazHgvTUQc+n526N5fS+KojyKuyoB",
+  "snapshot_id": "AAAMbVp7+/CXhYM4JtFNd1B5D9czZWun",
   "tracks": [
     {
       "added_at": "2022-08-16 09:32:19",
@@ -50455,6 +50455,38 @@
       "duration_ms": 116400,
       "name": "YOU CAN BE YOU",
       "url": "https://open.spotify.com/track/0LbRogv9KGfUHef2x9N3dX"
+    },
+    {
+      "added_at": "2026-11-30 23:07:48",
+      "album": {
+        "name": "Sandlot Crush",
+        "url": "https://open.spotify.com/album/0jbKkXE3em5BLNNwYt9pJm"
+      },
+      "artists": [
+        {
+          "name": "4est Fleur",
+          "url": "https://open.spotify.com/artist/1e6iPCtpgbbp5rs49IsDOK"
+        }
+      ],
+      "duration_ms": 194977,
+      "name": "Sandlot Crush",
+      "url": "https://open.spotify.com/track/4bC9oz7q9WJ7bf8WZxxvJO"
+    },
+    {
+      "added_at": "2026-12-01 00:00:46",
+      "album": {
+        "name": "Stay for a While",
+        "url": "https://open.spotify.com/album/4cF2R40r11Zp5suf7uArjY"
+      },
+      "artists": [
+        {
+          "name": "N3RO",
+          "url": "https://open.spotify.com/artist/3VH4ac2WZh76HJm6nqIPIF"
+        }
+      ],
+      "duration_ms": 234373,
+      "name": "Stay for a While",
+      "url": "https://open.spotify.com/track/5G5n2OTRpZzOOG1gmdIRdQ"
     }
   ],
   "unique_name": "forever young Playlist Spotify",

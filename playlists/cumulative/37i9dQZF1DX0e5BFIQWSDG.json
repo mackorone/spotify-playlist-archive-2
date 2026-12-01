@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u039f\u03b9 \u03bc\u03b5\u03b3\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b5\u03c2 \u03b5\u03c0\u03b9\u03c4\u03c5\u03c7\u03af\u03b5\u03c2 \u03c4\u03bf\u03c5 \u03c3\u03ae\u03bc\u03b5\u03c1\u03b1 \u03ba\u03b1\u03b9 \u03c4\u03bf\u03c5 \u03b1\u03cd\u03c1\u03b9\u03bf, \u03b5\u03c0\u03b9\u03bb\u03b5\u03b3\u03bc\u03ad\u03bd\u03b5\u03c2 \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd \u03bf\u03bc\u03ac\u03b4\u03b1 \u03bc\u03b1\u03c2. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: LEX",
+  "description": "\u039f\u03b9 \u03bc\u03b5\u03b3\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b5\u03c2 \u03b5\u03c0\u03b9\u03c4\u03c5\u03c7\u03af\u03b5\u03c2 \u03c4\u03bf\u03c5 \u03c3\u03ae\u03bc\u03b5\u03c1\u03b1 \u03ba\u03b1\u03b9 \u03c4\u03bf\u03c5 \u03b1\u03cd\u03c1\u03b9\u03bf, \u03b5\u03c0\u03b9\u03bb\u03b5\u03b3\u03bc\u03ad\u03bd\u03b5\u03c2 \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd \u03bf\u03bc\u03ac\u03b4\u03b1 \u03bc\u03b1\u03c2. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Bres",
   "name": "Hot Hits Greece",
   "tracks": [
     {
@@ -130,7 +130,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 196010,
       "name": "2310",
       "url": "https://open.spotify.com/track/35wM6XldbiFkUEFkHh9S7U"
@@ -3377,6 +3377,32 @@
     },
     {
       "album": {
+        "name": "Plata o Nada",
+        "url": "https://open.spotify.com/album/2WHOsHKpKToDRXuapNKCDA"
+      },
+      "artists": [
+        {
+          "name": "Bres",
+          "url": "https://open.spotify.com/artist/3KqadO00DMt4lSqyEE5CTr"
+        },
+        {
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        },
+        {
+          "name": "Ivan Greko",
+          "url": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196666,
+      "name": "Connect",
+      "url": "https://open.spotify.com/track/2jF7qWsCNW3sbUdYaCEJIo"
+    },
+    {
+      "album": {
         "name": "CPR",
         "url": "https://open.spotify.com/album/4fZZTVcjxiFfBxz3uXPRUL"
       },
@@ -4766,6 +4792,28 @@
       "duration_ms": 154480,
       "name": "ETSI DE GINETE",
       "url": "https://open.spotify.com/track/5sQVqxvMimtLqi6p1d9tby"
+    },
+    {
+      "album": {
+        "name": "Plata o Nada",
+        "url": "https://open.spotify.com/album/2WHOsHKpKToDRXuapNKCDA"
+      },
+      "artists": [
+        {
+          "name": "Bres",
+          "url": "https://open.spotify.com/artist/3KqadO00DMt4lSqyEE5CTr"
+        },
+        {
+          "name": "PAR1S",
+          "url": "https://open.spotify.com/artist/6rZK15LxP7rOo0npKh0biK"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172788,
+      "name": "Eukairia",
+      "url": "https://open.spotify.com/track/3eELXKJm5KUpNF7w7aaaDi"
     },
     {
       "album": {
@@ -6548,7 +6596,7 @@
       ],
       "date_added": "2026-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 208810,
       "name": "Housewife",
       "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
@@ -7512,7 +7560,7 @@
       ],
       "date_added": "2026-06-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 174065,
       "name": "KLEIDIA",
       "url": "https://open.spotify.com/track/5XM5BN2S3HLTaK4wvC7RZe"
@@ -7564,6 +7612,28 @@
       "duration_ms": 146278,
       "name": "KOINO MYSTIKO",
       "url": "https://open.spotify.com/track/4fejBXInswcgNhzuZTFokR"
+    },
+    {
+      "album": {
+        "name": "Kompina",
+        "url": "https://open.spotify.com/album/59CGSgYi8PXq3ucGykt6OQ"
+      },
+      "artists": [
+        {
+          "name": "Arab",
+          "url": "https://open.spotify.com/artist/3h3WR8UDyRk15U74xAXE7a"
+        },
+        {
+          "name": "Lami",
+          "url": "https://open.spotify.com/artist/5V9DCSxcVep57RMyCfL2TP"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108571,
+      "name": "Kompina",
+      "url": "https://open.spotify.com/track/5YFh02RQeeOpVARIlA5Vid"
     },
     {
       "album": {
@@ -9930,7 +10000,7 @@
       ],
       "date_added": "2026-06-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 244000,
       "name": "omw",
       "url": "https://open.spotify.com/track/4uLodgH5AnP3mgXMyZHPDO"
@@ -11306,6 +11376,54 @@
       "duration_ms": 180000,
       "name": "POTE",
       "url": "https://open.spotify.com/track/0hEtvbRFwcHe8xPEPPtdih"
+    },
+    {
+      "album": {
+        "name": "Pouthena De Xrosto",
+        "url": "https://open.spotify.com/album/3Fb717MEvcoPY7oIAyfgIl"
+      },
+      "artists": [
+        {
+          "name": "Fy",
+          "url": "https://open.spotify.com/artist/0WxSlQlue0fq99fXfGBmxA"
+        },
+        {
+          "name": "Ivan Greko",
+          "url": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166380,
+      "name": "Pouthena De Xrosto",
+      "url": "https://open.spotify.com/track/5fhBLZEFDlZyg27Rs3eCop"
+    },
+    {
+      "album": {
+        "name": "POW",
+        "url": "https://open.spotify.com/album/2I3ahKDjCmequSXy2iYdAf"
+      },
+      "artists": [
+        {
+          "name": "Valeron",
+          "url": "https://open.spotify.com/artist/1Y2TujuCl2jLHQGlbevTip"
+        },
+        {
+          "name": "Lil Koni",
+          "url": "https://open.spotify.com/artist/4md2OwykkDpAVx2keVXBBV"
+        },
+        {
+          "name": "RACK",
+          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168387,
+      "name": "POW",
+      "url": "https://open.spotify.com/track/5HTHD02gf2PUGv9p5oG0Do"
     },
     {
       "album": {
@@ -13538,7 +13656,7 @@
       ],
       "date_added": "2026-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 239016,
       "name": "Tha To Ksanakana",
       "url": "https://open.spotify.com/track/5Q2NvgoOY0cJFhbLW8VZQF"
@@ -13989,6 +14107,32 @@
     },
     {
       "album": {
+        "name": "TO XEIS ME TA LOGIA",
+        "url": "https://open.spotify.com/album/4W0b4tMdqEXDLIoCruyvxD"
+      },
+      "artists": [
+        {
+          "name": "Kidd",
+          "url": "https://open.spotify.com/artist/1RqOmrtivmvKrfBO81j1ou"
+        },
+        {
+          "name": "Evangelia",
+          "url": "https://open.spotify.com/artist/3J7SI1JrZt43ZBlH24IqCK"
+        },
+        {
+          "name": "BLVD",
+          "url": "https://open.spotify.com/artist/3XVSWUdVDon1RGgHdPuqzR"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156000,
+      "name": "TO XEIS ME TA LOGIA",
+      "url": "https://open.spotify.com/track/0cfPGas7ZMCwPv4syhadMj"
+    },
+    {
+      "album": {
         "name": "CAPO DEI CAPI",
         "url": "https://open.spotify.com/album/2Oz75fOLIhUkl7xySEZk9t"
       },
@@ -14346,7 +14490,7 @@
       ],
       "date_added": "2026-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 117735,
       "name": "VGAINO RIXNO",
       "url": "https://open.spotify.com/track/703yjsRft9WQxljrzopeuz"

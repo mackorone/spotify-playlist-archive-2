@@ -2,7 +2,7 @@
 
 ### [This Is Arvo Pärt \(2\)](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1CT4e4)
 
-> This is Arvo Pärt\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 124 songs - 10 hr 29 min
 

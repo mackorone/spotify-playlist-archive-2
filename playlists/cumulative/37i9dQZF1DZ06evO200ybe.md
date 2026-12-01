@@ -2,7 +2,7 @@
 
 ### [This Is Chet Baker](https://open.spotify.com/playlist/37i9dQZF1DZ06evO200ybe)
 
-> This is Chet Baker\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 81 songs - 5 hr 51 min
 

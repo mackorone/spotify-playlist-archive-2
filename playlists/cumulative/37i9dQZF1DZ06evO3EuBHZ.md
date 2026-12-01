@@ -2,7 +2,7 @@
 
 ### [This Is Big Mama Thornton](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3EuBHZ)
 
-> This is Big Mama Thornton\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 209 songs - 11 hr 45 min
 

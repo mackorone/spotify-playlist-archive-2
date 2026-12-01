@@ -1,6 +1,6 @@
 {
   "description": "Las\u0103-te inspirat pe ritmuri de hip-hop & R'n'B. Cover: Mgk666, CERCEL",
-  "num_followers": 23797,
+  "num_followers": 23794,
   "original_name": "Suflet + Sunet",
   "owner": {
     "name": "Spotify",
@@ -152,12 +152,8 @@
           "url": "https://open.spotify.com/artist/33CSqdyro89aOFiZb5fU5U"
         },
         {
-          "name": "Beach",
-          "url": "https://open.spotify.com/artist/7ueuz1DQIEB4AYBUP8iluK"
-        },
-        {
-          "name": "Please!",
-          "url": "https://open.spotify.com/artist/4LXd9esx7ItoVvop9XnKVs"
+          "name": "Beach, Please!",
+          "url": "https://open.spotify.com/artist/0AljsDnrnSvZELOH1OE9CB"
         }
       ],
       "duration_ms": 173671,
@@ -847,26 +843,6 @@
     {
       "added_at": "2026-11-26 22:00:41",
       "album": {
-        "name": "Interes",
-        "url": "https://open.spotify.com/album/6k8yGq5Ra4fyhQ4egdooMO"
-      },
-      "artists": [
-        {
-          "name": "GYXBaby",
-          "url": "https://open.spotify.com/artist/1XWVFUESxCqRo0TkyIamEv"
-        },
-        {
-          "name": "Sami G",
-          "url": "https://open.spotify.com/artist/7uERYbuFqxJTqQlQr52lZr"
-        }
-      ],
-      "duration_ms": 151011,
-      "name": "Interes",
-      "url": "https://open.spotify.com/track/3KZoTu5JGe5QtK97DrBLAi"
-    },
-    {
-      "added_at": "2026-11-26 22:00:41",
-      "album": {
         "name": "\u0218tefan IV",
         "url": "https://open.spotify.com/album/1j2XXVOk5fk60ZRm5QpqFp"
       },
@@ -887,6 +863,26 @@
       "duration_ms": 194936,
       "name": "inexplicabil",
       "url": "https://open.spotify.com/track/6XIkg4IIz3DP1Z7WCa63o5"
+    },
+    {
+      "added_at": "2026-11-26 22:00:41",
+      "album": {
+        "name": "Interes",
+        "url": "https://open.spotify.com/album/6k8yGq5Ra4fyhQ4egdooMO"
+      },
+      "artists": [
+        {
+          "name": "GYXBaby",
+          "url": "https://open.spotify.com/artist/1XWVFUESxCqRo0TkyIamEv"
+        },
+        {
+          "name": "Sami G",
+          "url": "https://open.spotify.com/artist/7uERYbuFqxJTqQlQr52lZr"
+        }
+      ],
+      "duration_ms": 151011,
+      "name": "Interes",
+      "url": "https://open.spotify.com/track/3KZoTu5JGe5QtK97DrBLAi"
     },
     {
       "added_at": "2026-11-26 22:00:41",

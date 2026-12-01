@@ -2,7 +2,7 @@
 
 ### [This Is Mac Miller](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2NufN6)
 
-> This is Mac Miller\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 128 songs - 7 hr 48 min
 

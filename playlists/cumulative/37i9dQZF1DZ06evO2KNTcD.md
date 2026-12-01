@@ -2,7 +2,7 @@
 
 ### [This Is Jae Stephens](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2KNTcD)
 
-> This is Jae Stephens\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 48 songs - 2 hr 28 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Descendents](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0VULZP)
 
-> This is Descendents\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 107 songs - 3 hr 46 min
 

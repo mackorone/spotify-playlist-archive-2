@@ -3187,6 +3187,28 @@
     },
     {
       "album": {
+        "name": "Variations On Jingle Bells",
+        "url": "https://open.spotify.com/album/4ZvqmV9gJTy1ayQyxmjzJa"
+      },
+      "artists": [
+        {
+          "name": "Patrick Hamilton",
+          "url": "https://open.spotify.com/artist/5gxCZXXCHpwrqcCJxq0VhJ"
+        },
+        {
+          "name": "James Lord Pierpont",
+          "url": "https://open.spotify.com/artist/4dQg1sHFFZrwuVN87UxJgb"
+        }
+      ],
+      "date_added": "2025-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155800,
+      "name": "Variations On Jingle Bells",
+      "url": "https://open.spotify.com/track/11QWqj7jWWbpCQZVQyG4A4"
+    },
+    {
+      "album": {
         "name": "Christmas At King's",
         "url": "https://open.spotify.com/album/4hjLcbcLZVJN7twx4sMaYe"
       },
@@ -3208,30 +3230,8 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 150159,
-      "name": "Traditional: What Child Is This",
+      "name": "What Child Is This",
       "url": "https://open.spotify.com/track/1zryOtzpix1qwxRgraBHUB"
-    },
-    {
-      "album": {
-        "name": "Variations On Jingle Bells",
-        "url": "https://open.spotify.com/album/4ZvqmV9gJTy1ayQyxmjzJa"
-      },
-      "artists": [
-        {
-          "name": "Patrick Hamilton",
-          "url": "https://open.spotify.com/artist/5gxCZXXCHpwrqcCJxq0VhJ"
-        },
-        {
-          "name": "James Lord Pierpont",
-          "url": "https://open.spotify.com/artist/4dQg1sHFFZrwuVN87UxJgb"
-        }
-      ],
-      "date_added": "2025-12-05",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 155800,
-      "name": "Variations On Jingle Bells",
-      "url": "https://open.spotify.com/track/11QWqj7jWWbpCQZVQyG4A4"
     },
     {
       "album": {

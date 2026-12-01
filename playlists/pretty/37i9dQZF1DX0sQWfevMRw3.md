@@ -4,20 +4,20 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0sQWfevMRw3.md) - [plain]
 
 > 🇳🇴🤝🇸🇪
 
-[Spotify](https://open.spotify.com/user/spotify) - 491,358 likes - 143 songs - 5 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 491,325 likes - 143 songs - 5 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [DUM](https://open.spotify.com/track/2HsX6IHOdYPju2SoLyBBgr) | [OKVH](https://open.spotify.com/artist/2KlhZOYTfG8pidklQFSSRQ) | [DUM](https://open.spotify.com/album/0IORVrRukWNxg9ZF0LqtUW) | 1:45 |
 | 2 | [Superman \(feat\. Pontus\)](https://open.spotify.com/track/47XWjDpf3JyAs6GIks6qIB) | [Anis Don Demina](https://open.spotify.com/artist/3WnmyxLdTHKN83h75tcb8P) | [Superman \(feat\. Pontus\)](https://open.spotify.com/album/2g4pbtA9omzcd8zxvWF2O4) | 2:47 |
-| 3 | [Ego](https://open.spotify.com/track/14cUJSFOYxnCVWG9HTnsoD) | [Emil Assergård](https://open.spotify.com/artist/3fpHdW8mp95bOCzRLcauZm) | [Skön](https://open.spotify.com/album/1T4ojvcpKVBjhnmFCMMf8F) | 2:32 |
-| 4 | [DU E SJUK](https://open.spotify.com/track/6DlQYJH6k9eqZ2VFjXLt09) | [DIREKTÖREN](https://open.spotify.com/artist/1pATe4JpMAfVn2UKNNTwHY) | [DU E SJUK](https://open.spotify.com/album/3otI6SipASUz0WKuLC7LN3) | 2:24 |
-| 5 | [NAKEN](https://open.spotify.com/track/7rphlZ7YjWBNiicEPIZac1) | [BAKI$](https://open.spotify.com/artist/5Cbn1PScGFcG2PlibZY65u) | [NAKEN](https://open.spotify.com/album/6cy1aT3fWOjKPNvKW0mMnf) | 1:56 |
-| 6 | [Viva La Vida](https://open.spotify.com/track/1B6r04aGGvqiNJuGMHnHnt) | [Studavigå](https://open.spotify.com/artist/4dReOlQZoHTfnk2608Gwf6), [Arild Aas](https://open.spotify.com/artist/0H9XxJcRLKTYCfPTNKmttd) | [Viva La Vida](https://open.spotify.com/album/43c9dgBGUON7zyzLfOFll9) | 2:30 |
-| 7 | [Höjer Våra Glas](https://open.spotify.com/track/0pA3CEVNAowtMSIkzkDFAn) | [Hasselyra](https://open.spotify.com/artist/13D0gA0YkSBYe5Fksj5H4B) | [Höjer Våra Glas](https://open.spotify.com/album/76v9qXmEgMLvoy4Zlqq5iI) | 2:00 |
-| 8 | [Money](https://open.spotify.com/track/06NVaj4r1mnTwjrl5J1gNq) | [Leoney](https://open.spotify.com/artist/3ol0uH1CnoPNB0FSHEUogd) | [Money](https://open.spotify.com/album/6eFnwLKu9kBfFiEcfVvh5h) | 2:28 |
-| 9 | [Senaste tiden](https://open.spotify.com/track/3dkqtXw0nBbGHg11slbUmf) | [aNtik](https://open.spotify.com/artist/1Af5IgNiNuENt7pcNLmaUP) | [Senaste tiden](https://open.spotify.com/album/3cNi2xZWwYhMbyVridmBmg) | 3:27 |
-| 10 | [TOMTEN KOMMER \(GENOM SKORSTENEN\)](https://open.spotify.com/track/4bZW8OSUQmxygjRGPEMp34) | [Mange Olsson](https://open.spotify.com/artist/40vl1jO3M2576V7tP8h4SR), [Rivstart](https://open.spotify.com/artist/0NNJLiIAqTaLE1MMMgrBNj) | [TOMTEN KOMMER \(GENOM SKORSTENEN\)](https://open.spotify.com/album/6r5a4GB7yQq6fF0NXmYURv) | 2:02 |
+| 3 | [TOMTEN KOMMER \(GENOM SKORSTENEN\)](https://open.spotify.com/track/4bZW8OSUQmxygjRGPEMp34) | [Mange Olsson](https://open.spotify.com/artist/40vl1jO3M2576V7tP8h4SR), [Rivstart](https://open.spotify.com/artist/0NNJLiIAqTaLE1MMMgrBNj) | [TOMTEN KOMMER \(GENOM SKORSTENEN\)](https://open.spotify.com/album/6r5a4GB7yQq6fF0NXmYURv) | 2:02 |
+| 4 | [Ego](https://open.spotify.com/track/14cUJSFOYxnCVWG9HTnsoD) | [Emil Assergård](https://open.spotify.com/artist/3fpHdW8mp95bOCzRLcauZm) | [Skön](https://open.spotify.com/album/1T4ojvcpKVBjhnmFCMMf8F) | 2:32 |
+| 5 | [DU E SJUK](https://open.spotify.com/track/6DlQYJH6k9eqZ2VFjXLt09) | [DIREKTÖREN](https://open.spotify.com/artist/1pATe4JpMAfVn2UKNNTwHY) | [DU E SJUK](https://open.spotify.com/album/3otI6SipASUz0WKuLC7LN3) | 2:24 |
+| 6 | [NAKEN](https://open.spotify.com/track/7rphlZ7YjWBNiicEPIZac1) | [BAKI$](https://open.spotify.com/artist/5Cbn1PScGFcG2PlibZY65u) | [NAKEN](https://open.spotify.com/album/6cy1aT3fWOjKPNvKW0mMnf) | 1:56 |
+| 7 | [Viva La Vida](https://open.spotify.com/track/1B6r04aGGvqiNJuGMHnHnt) | [Studavigå](https://open.spotify.com/artist/4dReOlQZoHTfnk2608Gwf6), [Arild Aas](https://open.spotify.com/artist/0H9XxJcRLKTYCfPTNKmttd) | [Viva La Vida](https://open.spotify.com/album/43c9dgBGUON7zyzLfOFll9) | 2:30 |
+| 8 | [Höjer Våra Glas](https://open.spotify.com/track/0pA3CEVNAowtMSIkzkDFAn) | [Hasselyra](https://open.spotify.com/artist/13D0gA0YkSBYe5Fksj5H4B) | [Höjer Våra Glas](https://open.spotify.com/album/76v9qXmEgMLvoy4Zlqq5iI) | 2:00 |
+| 9 | [Money](https://open.spotify.com/track/06NVaj4r1mnTwjrl5J1gNq) | [Leoney](https://open.spotify.com/artist/3ol0uH1CnoPNB0FSHEUogd) | [Money](https://open.spotify.com/album/6eFnwLKu9kBfFiEcfVvh5h) | 2:28 |
+| 10 | [Senaste tiden](https://open.spotify.com/track/3dkqtXw0nBbGHg11slbUmf) | [aNtik](https://open.spotify.com/artist/1Af5IgNiNuENt7pcNLmaUP) | [Senaste tiden](https://open.spotify.com/album/3cNi2xZWwYhMbyVridmBmg) | 3:27 |
 | 11 | [SVÄNG PÅ RATTARNA](https://open.spotify.com/track/6WGJe7T3blzadlzjTLhZsr) | [Albatraoz](https://open.spotify.com/artist/5wOlRsRt9ggoBDjjmhaF7x), [Sofie Svensson & Dom Där](https://open.spotify.com/artist/7LBwVPl8kIn3I949KmBVim) | [SVÄNG PÅ RATTARNA](https://open.spotify.com/album/6ybyP8hOCIx6QJLj3EzIpA) | 2:10 |
 | 12 | [STÖRD](https://open.spotify.com/track/1FJTj1IQfejgdNJB44l0oJ) | [KYPARN](https://open.spotify.com/artist/2p9OeruY0AAgWRu84YZMPw), [DIREKTÖREN](https://open.spotify.com/artist/1pATe4JpMAfVn2UKNNTwHY), [OKVH](https://open.spotify.com/artist/2KlhZOYTfG8pidklQFSSRQ) | [STÖRD](https://open.spotify.com/album/4yVljNTuC3juvmr1D4tq8u) | 2:41 |
 | 13 | [MONSTER](https://open.spotify.com/track/0woarGqyt4zgxhkyMtAy5E) | [Hasselyra](https://open.spotify.com/artist/13D0gA0YkSBYe5Fksj5H4B) | [MONSTER](https://open.spotify.com/album/0bUf4k4PSfZNqztyaKJvt9) | 2:08 |
@@ -152,4 +152,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0sQWfevMRw3.md) - [plain]
 | 142 | [La meg leve](https://open.spotify.com/track/14JwY1qZ2Y7AP9OsYb18DO) | [Søte & Rare](https://open.spotify.com/artist/2gmup32OWc65WVKSoP4rD8) | [La meg leve](https://open.spotify.com/album/6oTl6TkEuWOesP1lM8NDqj) | 2:05 |
 | 143 | [Sluta.](https://open.spotify.com/track/7dFdNSV05JBZu71mEDAdnx) | [Ringnes\-Ronny](https://open.spotify.com/artist/4TNb6OInXahdseLnzAY1eL) | [Sluta.](https://open.spotify.com/album/4oT81ZodJJHe60BECu9o0P) | 2:30 |
 
-Snapshot ID: `AAAAANybYZuyVNbImkgnH430n9c54T7Q`
+Snapshot ID: `AAAAAENsahJDMrLXES5NjHvOr9m/P8jn`

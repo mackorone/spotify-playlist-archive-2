@@ -2,7 +2,7 @@
 
 ### [This Is Young Scooter](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2sbvTa)
 
-> This is Young Scooter\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 78 songs - 4 hr 34 min
 

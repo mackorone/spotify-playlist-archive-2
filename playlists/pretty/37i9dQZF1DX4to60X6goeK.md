@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4to60X6goeK.md) - [plain]
 
 > Go hard or go home\. Cover: SOTA
 
-[Spotify](https://open.spotify.com/user/spotify) - 77,423 likes - 55 songs - 3 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 77,422 likes - 55 songs - 3 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,8 +46,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4to60X6goeK.md) - [plain]
 | 36 | [Beamin’ \- K Motionz & skantia Remix](https://open.spotify.com/track/56qOWeHCiS8EbdYc39sjEr) | [K Motionz](https://open.spotify.com/artist/6QYdXToMo4XHnG1AnEVZYJ), [skantia](https://open.spotify.com/artist/0FZS1HlJfonbMpQGzTrh0M), [Songer](https://open.spotify.com/artist/1iW3b73XWPQSknLyH5kDrd) | [Beamin’ \(K Motionz & skantia Remix\)](https://open.spotify.com/album/4gmV6lUCXyhnOcUglQ0qPQ) | 4:03 |
 | 37 | [Satellite \- SOTA Remix](https://open.spotify.com/track/1whhLeg6WV3LiQne0adJW4) | [Dimension](https://open.spotify.com/artist/1QMgre3BHX161ZHtWMUu6S), [Alison Wonderland](https://open.spotify.com/artist/11gWrKZMBsGQWmobv3oNfW), [SOTA](https://open.spotify.com/artist/78UYwUXnotbqcp2NTxjujP) | [Satellite \(SOTA Remix\)](https://open.spotify.com/album/3PHykqDZ7hobh7byOyh0HZ) | 2:57 |
 | 38 | [Onslaught](https://open.spotify.com/track/5MOhLJs3asuZxAVPijNlNX) | [Macky Gee](https://open.spotify.com/artist/5EDztvTkyoKtK0ZdEdhOFx) | [Onslaught / Shufflin’](https://open.spotify.com/album/71CAXBcHF7s11mKzSw9368) | 4:27 |
-| 39 | [On The Gas](https://open.spotify.com/track/2WEgrGbwVSxwph9tYKoVUr) | [MANIA](https://open.spotify.com/artist/5YBOXdKLNBdfGKGnQEYn3c) | [On The Gas](https://open.spotify.com/album/6BclAY5tQsJealVwApgrUO) | 2:58 |
-| 40 | [Lose Your Shit](https://open.spotify.com/track/2EnqAS6Z6fwzbwrJbKp6sm) | [A.M.C](https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ), [Phantom](https://open.spotify.com/artist/1LBNgntO0FfoRb4441kK6a) | [Lose Your Shit](https://open.spotify.com/album/5NpLx3dzzvrLblSu2N8ztd) | 3:10 |
+| 39 | [Lose Your Shit](https://open.spotify.com/track/2EnqAS6Z6fwzbwrJbKp6sm) | [A.M.C](https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ), [Phantom](https://open.spotify.com/artist/1LBNgntO0FfoRb4441kK6a) | [Lose Your Shit](https://open.spotify.com/album/5NpLx3dzzvrLblSu2N8ztd) | 3:10 |
+| 40 | [On The Gas](https://open.spotify.com/track/2WEgrGbwVSxwph9tYKoVUr) | [MANIA](https://open.spotify.com/artist/5YBOXdKLNBdfGKGnQEYn3c) | [On The Gas](https://open.spotify.com/album/6BclAY5tQsJealVwApgrUO) | 2:58 |
 | 41 | [LOUDER](https://open.spotify.com/track/6yWCx32ltE7Kcoq6k4hJqX) | [Mozey](https://open.spotify.com/artist/1h8wkWuZQKyDiwbLogtoL0), [Circadian](https://open.spotify.com/artist/1YrGu3E2y8jG5JJFlDEWFE) | [LOUDER](https://open.spotify.com/album/4BlHJap7UWIyvT0ZdsrwoD) | 3:42 |
 | 42 | [Do You](https://open.spotify.com/track/3yoykYiHLZk6fc0jN6rz9q) | [Upgrade \(UK\)](https://open.spotify.com/artist/1j95lMtVC9QwnVbifoVy60), [Basstripper](https://open.spotify.com/artist/1tSiIyp5dxfbEaS0nZGMEl) | [Do You](https://open.spotify.com/album/1IC8acDFeKsGmfhwiFsk64) | 3:42 |
 | 43 | [Medication](https://open.spotify.com/track/2xryqZ3f5NMyWVheVwBUj3) | [Rendah](https://open.spotify.com/artist/2DD20dIAwiGrP8DFKoFGdX), [B Live](https://open.spotify.com/artist/5Dyi0c3gAWXi520W10rX1U) | [Medication](https://open.spotify.com/album/0yqXYikDslo1kMqOHcQJ9h) | 2:56 |

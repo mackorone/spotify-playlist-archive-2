@@ -2,7 +2,7 @@
 
 ### [This Is HUMBE](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0DwpxK)
 
-> This is HUMBE\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 105 songs - 6 hr 37 min
 

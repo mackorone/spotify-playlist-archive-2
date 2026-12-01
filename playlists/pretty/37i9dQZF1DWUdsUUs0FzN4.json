@@ -1,6 +1,6 @@
 {
   "description": "bailando en el antro con Fito Silva hasta el amanecer ",
-  "num_followers": 24859,
+  "num_followers": 24862,
   "original_name": "luz negra",
   "owner": {
     "name": "Spotify",
@@ -66,6 +66,10 @@
         {
           "name": "RIVVAA",
           "url": "https://open.spotify.com/artist/1EJ9teYCbzR1V2uGOaqzK5"
+        },
+        {
+          "name": "Lucca",
+          "url": "https://open.spotify.com/artist/3Sw5QsqUV0ADRkBYpLcxAs"
         }
       ],
       "duration_ms": 106755,
@@ -543,22 +547,18 @@
     {
       "added_at": "2026-11-27 06:00:39",
       "album": {
-        "name": "PO2054AZ (Vol.I)",
-        "url": "https://open.spotify.com/album/2FQ1wvw5azk1cHo1YDzNXT"
+        "name": "ITALO MIXTAPE",
+        "url": "https://open.spotify.com/album/6LEuKXo8oyW8NIJ6kjgkkG"
       },
       "artists": [
         {
-          "name": "Sen Senra",
-          "url": "https://open.spotify.com/artist/5lWasZeo8uWQk6GD8czJLq"
-        },
-        {
-          "name": "Sky Rompiendo",
-          "url": "https://open.spotify.com/artist/51XrH5fQP2oIQynuKxSWcW"
+          "name": "F\u00e9lix Vestre",
+          "url": "https://open.spotify.com/artist/5G6MDceucqUd5LBH2wOlpb"
         }
       ],
-      "duration_ms": 165350,
-      "name": "Uno De Eses Gatos",
-      "url": "https://open.spotify.com/track/7yG955s3KEoDrJkx5qa3WY"
+      "duration_ms": 171172,
+      "name": "PERDI\u00c9NDOME EN EL MOOD",
+      "url": "https://open.spotify.com/track/0ItH0fsYJ9YLLf59nFLjtv"
     },
     {
       "added_at": "2026-11-27 06:00:39",
@@ -583,18 +583,22 @@
     {
       "added_at": "2026-11-27 06:00:39",
       "album": {
-        "name": "ITALO MIXTAPE",
-        "url": "https://open.spotify.com/album/6LEuKXo8oyW8NIJ6kjgkkG"
+        "name": "PO2054AZ (Vol.I)",
+        "url": "https://open.spotify.com/album/2FQ1wvw5azk1cHo1YDzNXT"
       },
       "artists": [
         {
-          "name": "F\u00e9lix Vestre",
-          "url": "https://open.spotify.com/artist/5G6MDceucqUd5LBH2wOlpb"
+          "name": "Sen Senra",
+          "url": "https://open.spotify.com/artist/5lWasZeo8uWQk6GD8czJLq"
+        },
+        {
+          "name": "Sky Rompiendo",
+          "url": "https://open.spotify.com/artist/51XrH5fQP2oIQynuKxSWcW"
         }
       ],
-      "duration_ms": 171172,
-      "name": "PERDI\u00c9NDOME EN EL MOOD",
-      "url": "https://open.spotify.com/track/0ItH0fsYJ9YLLf59nFLjtv"
+      "duration_ms": 165350,
+      "name": "Uno De Eses Gatos",
+      "url": "https://open.spotify.com/track/7yG955s3KEoDrJkx5qa3WY"
     },
     {
       "added_at": "2026-11-27 06:00:39",
@@ -787,22 +791,6 @@
     {
       "added_at": "2026-11-27 06:00:39",
       "album": {
-        "name": "deliveryfood1000",
-        "url": "https://open.spotify.com/album/56CwYTlSuxirw66u6QlTGD"
-      },
-      "artists": [
-        {
-          "name": "Mi Compa el Chino",
-          "url": "https://open.spotify.com/artist/2DdimmphdLA00UsduU3SX4"
-        }
-      ],
-      "duration_ms": 134193,
-      "name": "deliveryfood1000",
-      "url": "https://open.spotify.com/track/7CO9KDkC67xseaQVHX0bhj"
-    },
-    {
-      "added_at": "2026-11-27 06:00:39",
-      "album": {
         "name": "ma\u00f1ana, temprano",
         "url": "https://open.spotify.com/album/6Y2sfEJBZbqrHTKtRB0Bmi"
       },
@@ -819,6 +807,22 @@
       "duration_ms": 211225,
       "name": "No veo bien",
       "url": "https://open.spotify.com/track/4ikQtfAnZn5SP3w2FjxQ4k"
+    },
+    {
+      "added_at": "2026-11-27 06:00:39",
+      "album": {
+        "name": "deliveryfood1000",
+        "url": "https://open.spotify.com/album/56CwYTlSuxirw66u6QlTGD"
+      },
+      "artists": [
+        {
+          "name": "Mi Compa el Chino",
+          "url": "https://open.spotify.com/artist/2DdimmphdLA00UsduU3SX4"
+        }
+      ],
+      "duration_ms": 134193,
+      "name": "deliveryfood1000",
+      "url": "https://open.spotify.com/track/7CO9KDkC67xseaQVHX0bhj"
     },
     {
       "added_at": "2026-11-27 06:00:39",
@@ -843,22 +847,6 @@
     {
       "added_at": "2026-11-27 06:00:39",
       "album": {
-        "name": "a la mala",
-        "url": "https://open.spotify.com/album/4PnJTmGrmFhaYg63JOzv9F"
-      },
-      "artists": [
-        {
-          "name": "Bb trickz",
-          "url": "https://open.spotify.com/artist/5QS9NAK4AgJPTcRe472pZA"
-        }
-      ],
-      "duration_ms": 91288,
-      "name": "a la mala",
-      "url": "https://open.spotify.com/track/2flvnswo47TtOS8hwm9juy"
-    },
-    {
-      "added_at": "2026-11-27 06:00:39",
-      "album": {
         "name": "ITALO MIXTAPE VOL. 3",
         "url": "https://open.spotify.com/album/2LHWy7BA83xWm1kePTdiMK"
       },
@@ -879,22 +867,18 @@
     {
       "added_at": "2026-11-27 06:00:39",
       "album": {
-        "name": "Mi Droga",
-        "url": "https://open.spotify.com/album/5RE7nniZDKaiF1WYMcaeiv"
+        "name": "a la mala",
+        "url": "https://open.spotify.com/album/4PnJTmGrmFhaYg63JOzv9F"
       },
       "artists": [
         {
-          "name": "Alem\u00e1n",
-          "url": "https://open.spotify.com/artist/4QFG9KrGWEbr6hNA58CAqE"
-        },
-        {
-          "name": "Natt Calma",
-          "url": "https://open.spotify.com/artist/5Y33YrC415THaEjOYhzDUH"
+          "name": "Bb trickz",
+          "url": "https://open.spotify.com/artist/5QS9NAK4AgJPTcRe472pZA"
         }
       ],
-      "duration_ms": 195389,
-      "name": "Magia",
-      "url": "https://open.spotify.com/track/6bbTjLQR2TmEApXj8QYhl8"
+      "duration_ms": 91288,
+      "name": "a la mala",
+      "url": "https://open.spotify.com/track/2flvnswo47TtOS8hwm9juy"
     },
     {
       "added_at": "2026-11-27 06:00:39",
@@ -915,6 +899,26 @@
       "duration_ms": 293166,
       "name": "CORA DE HIELO (feat. Natt Calma) \u2013 Spotify Sessions",
       "url": "https://open.spotify.com/track/75AL7s9h64TNHPNhfficbw"
+    },
+    {
+      "added_at": "2026-11-27 06:00:39",
+      "album": {
+        "name": "Mi Droga",
+        "url": "https://open.spotify.com/album/5RE7nniZDKaiF1WYMcaeiv"
+      },
+      "artists": [
+        {
+          "name": "Alem\u00e1n",
+          "url": "https://open.spotify.com/artist/4QFG9KrGWEbr6hNA58CAqE"
+        },
+        {
+          "name": "Natt Calma",
+          "url": "https://open.spotify.com/artist/5Y33YrC415THaEjOYhzDUH"
+        }
+      ],
+      "duration_ms": 195389,
+      "name": "Magia",
+      "url": "https://open.spotify.com/track/6bbTjLQR2TmEApXj8QYhl8"
     },
     {
       "added_at": "2026-11-27 06:00:39",
@@ -1075,22 +1079,6 @@
     {
       "added_at": "2026-11-27 06:00:39",
       "album": {
-        "name": "Confesiones de las que me voy a arrepentir",
-        "url": "https://open.spotify.com/album/5OFNXI0QU9h4LTj9FIlTqE"
-      },
-      "artists": [
-        {
-          "name": "EMJAY",
-          "url": "https://open.spotify.com/artist/5TtCVmeuicGu9EIwiFQcyn"
-        }
-      ],
-      "duration_ms": 160496,
-      "name": "bellaka",
-      "url": "https://open.spotify.com/track/3SXcjqgF74D9saMLxD9GGC"
-    },
-    {
-      "added_at": "2026-11-27 06:00:39",
-      "album": {
         "name": "Ya entregamos el depa",
         "url": "https://open.spotify.com/album/7nkd5A2CFzvl3nEyCkrExA"
       },
@@ -1107,6 +1095,22 @@
       "duration_ms": 204000,
       "name": "Ya entregamos el depa",
       "url": "https://open.spotify.com/track/2g9qtIpesI41FsO2uqKdt8"
+    },
+    {
+      "added_at": "2026-11-27 06:00:39",
+      "album": {
+        "name": "Confesiones de las que me voy a arrepentir",
+        "url": "https://open.spotify.com/album/5OFNXI0QU9h4LTj9FIlTqE"
+      },
+      "artists": [
+        {
+          "name": "EMJAY",
+          "url": "https://open.spotify.com/artist/5TtCVmeuicGu9EIwiFQcyn"
+        }
+      ],
+      "duration_ms": 160496,
+      "name": "bellaka",
+      "url": "https://open.spotify.com/track/3SXcjqgF74D9saMLxD9GGC"
     },
     {
       "added_at": "2026-11-27 06:00:39",
@@ -1131,22 +1135,6 @@
       "duration_ms": 156444,
       "name": "Millonari",
       "url": "https://open.spotify.com/track/4bUZERmbU1gjvQlGv5JKSb"
-    },
-    {
-      "added_at": "2026-11-27 06:00:39",
-      "album": {
-        "name": "Monster Truck (GALLERY SESSION)",
-        "url": "https://open.spotify.com/album/0QOZyvLxMIbInPd6fN5ytL"
-      },
-      "artists": [
-        {
-          "name": "Barry B",
-          "url": "https://open.spotify.com/artist/1jRwxa8eTgXDOhOlbRFFFy"
-        }
-      ],
-      "duration_ms": 232847,
-      "name": "Monster Truck - GALLERY SESSION",
-      "url": "https://open.spotify.com/track/4hAjY8ZxO6fxJOIgWD7POn"
     },
     {
       "added_at": "2026-11-27 06:00:39",
@@ -1187,22 +1175,18 @@
     {
       "added_at": "2026-11-27 06:00:39",
       "album": {
-        "name": "Rx",
-        "url": "https://open.spotify.com/album/2Hu1S0oEELiNmkHOTJZIxA"
+        "name": "Monster Truck (GALLERY SESSION)",
+        "url": "https://open.spotify.com/album/0QOZyvLxMIbInPd6fN5ytL"
       },
       "artists": [
         {
-          "name": "Rub\u00ed",
-          "url": "https://open.spotify.com/artist/0DA4L4QIuO2hKNrMURuEHJ"
-        },
-        {
-          "name": "Slayter",
-          "url": "https://open.spotify.com/artist/44cW3xznP61BXbu0e7fgxn"
+          "name": "Barry B",
+          "url": "https://open.spotify.com/artist/1jRwxa8eTgXDOhOlbRFFFy"
         }
       ],
-      "duration_ms": 196875,
-      "name": "Rx",
-      "url": "https://open.spotify.com/track/5H6aG4YDBk5KtXvqYxqeNF"
+      "duration_ms": 232847,
+      "name": "Monster Truck - GALLERY SESSION",
+      "url": "https://open.spotify.com/track/4hAjY8ZxO6fxJOIgWD7POn"
     },
     {
       "added_at": "2026-11-27 06:00:39",
@@ -1219,6 +1203,26 @@
       "duration_ms": 203520,
       "name": "ESTAS MELOD\u00cdAS",
       "url": "https://open.spotify.com/track/3PA4Pcq5zFNowx7KLPPE0I"
+    },
+    {
+      "added_at": "2026-11-27 06:00:39",
+      "album": {
+        "name": "Rx",
+        "url": "https://open.spotify.com/album/2Hu1S0oEELiNmkHOTJZIxA"
+      },
+      "artists": [
+        {
+          "name": "Rub\u00ed",
+          "url": "https://open.spotify.com/artist/0DA4L4QIuO2hKNrMURuEHJ"
+        },
+        {
+          "name": "Slayter",
+          "url": "https://open.spotify.com/artist/44cW3xznP61BXbu0e7fgxn"
+        }
+      ],
+      "duration_ms": 196875,
+      "name": "Rx",
+      "url": "https://open.spotify.com/track/5H6aG4YDBk5KtXvqYxqeNF"
     },
     {
       "added_at": "2026-11-27 06:00:39",
@@ -1287,22 +1291,6 @@
     {
       "added_at": "2026-11-27 06:00:39",
       "album": {
-        "name": "LOBO",
-        "url": "https://open.spotify.com/album/6X2cduTYmnwObk9vQYUsbb"
-      },
-      "artists": [
-        {
-          "name": "EMJAY",
-          "url": "https://open.spotify.com/artist/5TtCVmeuicGu9EIwiFQcyn"
-        }
-      ],
-      "duration_ms": 147386,
-      "name": "LOBO",
-      "url": "https://open.spotify.com/track/5G2slHqvNBwVi5uefAo0lT"
-    },
-    {
-      "added_at": "2026-11-27 06:00:39",
-      "album": {
         "name": "no somos iguales",
         "url": "https://open.spotify.com/album/6lbBaRx5ZVYaMW9zDJodhI"
       },
@@ -1315,6 +1303,22 @@
       "duration_ms": 171533,
       "name": "incompatibles",
       "url": "https://open.spotify.com/track/4UuPW5pNUwY46OhmaxwrvN"
+    },
+    {
+      "added_at": "2026-11-27 06:00:39",
+      "album": {
+        "name": "LOBO",
+        "url": "https://open.spotify.com/album/6X2cduTYmnwObk9vQYUsbb"
+      },
+      "artists": [
+        {
+          "name": "EMJAY",
+          "url": "https://open.spotify.com/artist/5TtCVmeuicGu9EIwiFQcyn"
+        }
+      ],
+      "duration_ms": 147386,
+      "name": "LOBO",
+      "url": "https://open.spotify.com/track/5G2slHqvNBwVi5uefAo0lT"
     },
     {
       "added_at": "2026-11-27 06:00:39",

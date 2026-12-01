@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSYPG5hvDijP.md) - [plain]
 
 > Naya Hindi Hip\-Hop! Cover: Nazz
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,764 likes - 75 songs - 3 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,780 likes - 75 songs - 3 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSYPG5hvDijP.md) - [plain]
 | 9 | [Dadagiri](https://open.spotify.com/track/1QKQZpIoq3E6lkClgiiWOW) | [Fat Krrent](https://open.spotify.com/artist/4E98XpRcPeJB8ICcqoyj3N), [forgotmykeys](https://open.spotify.com/artist/4ZGuccG5a9kNOTIvm7Uibv) | [Dadagiri](https://open.spotify.com/album/0oJg6XR6xSCSXQKm2TzCz0) | 2:16 |
 | 10 | [CON HAI TU?](https://open.spotify.com/track/21UbZfNRUFirxuoZsCYyjn) | [Yashraj](https://open.spotify.com/artist/0TwG8C39WJIfFlcPrhxHST), [Dropped Out](https://open.spotify.com/artist/7zN7ZzgJdUZdEcbecViK4N), [Pratika Gopinath](https://open.spotify.com/artist/5Nplh3QJ20U7FzWB490wyo) | [MAYANAGRI](https://open.spotify.com/album/02ZVe2vzEs9VLJhf6evtZ9) | 2:47 |
 | 11 | [Currency](https://open.spotify.com/track/3XFw9tKG9CtQToVIfn9xF7) | [Sammohit](https://open.spotify.com/artist/0cWoBv3cKhNM18FbRFy2x2), [Siyaahi](https://open.spotify.com/artist/3psXqmICFFh7nmcmaj5KPb) | [God's Child](https://open.spotify.com/album/4jT5qbEGqw4cDUxOwUDFSG) | 2:10 |
-| 12 | [Teri Yaad](https://open.spotify.com/track/4yew8afuXniyw8fSzBoLG7) | [Siyaahi](https://open.spotify.com/artist/3psXqmICFFh7nmcmaj5KPb), [Adnan Sami](https://open.spotify.com/artist/0kJO65h553i1iGsZutBuqz), [Acharya](https://open.spotify.com/artist/43qmKkBCtidqWEoPgycfOu) | [Teri Yaad](https://open.spotify.com/album/4qPh8lVZT7QPHnEbBAhUKP) | 2:55 |
+| 12 | [Teri Yaad](https://open.spotify.com/track/4yew8afuXniyw8fSzBoLG7) | [Siyaahi](https://open.spotify.com/artist/3psXqmICFFh7nmcmaj5KPb), [Adnan Sami](https://open.spotify.com/artist/0kJO65h553i1iGsZutBuqz), [ACHARYA](https://open.spotify.com/artist/4Dx7ozJLYPppMxZBdIAsHa) | [Teri Yaad](https://open.spotify.com/album/4qPh8lVZT7QPHnEbBAhUKP) | 2:55 |
 | 13 | [Wait For A While](https://open.spotify.com/track/1WZvUr0gMK2n8tsimZBSxX) | [Seedhe Maut](https://open.spotify.com/artist/2oBG74gAocPMFv6Ij9ykdo), [KR$NA](https://open.spotify.com/artist/5C1S9XwxMuuCciutwMhp5t) | [Don't Try This At Home](https://open.spotify.com/album/6gw6WWZBRNIwdhIX7xqKpW) | 3:00 |
 | 14 | [Chamkeeli Skirt](https://open.spotify.com/track/4eMuoPLwAd2HZdLuiXk5sQ) | [gabichi](https://open.spotify.com/artist/5BcxfhO9XPCdwSGxX5z0tI), [Aadvik Abrol](https://open.spotify.com/artist/2ENQuFbMO0keGx1Jnmwqp9), [SEVASHI](https://open.spotify.com/artist/7ItK9k5cuGAMWSa7WWZCbu), [Adil](https://open.spotify.com/artist/3iTfVWPV4ur3XkrBwz41VZ) | [Chamkeeli Skirt](https://open.spotify.com/album/7oYKSKZKyDlA5FatxzCAqN) | 2:27 |
 | 15 | [Still Bombay](https://open.spotify.com/track/2wJTazPTXpwveveLGTrmaf) | [Saemy](https://open.spotify.com/artist/4u5irqeYAcUg0pKBES0RQs) | [Still Bombay](https://open.spotify.com/album/2aw74ZqtMfRGjGD9hlqvM5) | 2:22 |

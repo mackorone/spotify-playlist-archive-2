@@ -2,7 +2,7 @@
 
 ### [This Is Avenoir](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2kdn0g)
 
-> This is Avenoir\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 54 songs - 2 hr 29 min
 

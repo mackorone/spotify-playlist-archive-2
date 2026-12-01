@@ -4,25 +4,25 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSFDWzEZlALC.md) - [plain]
 
 > Indie, Pop und Rap mit deutschen Texten\. Cover: Jonny Mahoro, fiora
 
-[Spotify](https://open.spotify.com/user/spotify) - 459,341 likes - 75 songs - 3 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 459,315 likes - 75 songs - 3 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Bringst du mir das bei](https://open.spotify.com/track/7l3t41HQhAGVZ28ccONm5t) | [fiora](https://open.spotify.com/artist/757EH7oogI3l10jrOicVzE), [Jonny Mahoro](https://open.spotify.com/artist/6yo5P4iDSOU6JnCRGJfU98) | [Bringst du mir das bei](https://open.spotify.com/album/5JPZIOiVCwX0zrfAqUEm7O) | 2:22 |
-| 2 | [Zu viel zu wenig](https://open.spotify.com/track/3yxUEMvOwCWq6rRJMHJrOX) | [Magda](https://open.spotify.com/artist/5yjjgmQfOQTB2s8XQxQwup) | [Zu viel zu wenig](https://open.spotify.com/album/4y9RlF78mlYa10fK31NtkZ) | 2:16 |
-| 3 | [so kühl](https://open.spotify.com/track/18chZ85CvMAQP1cXTrNjvO) | [BIBIZA](https://open.spotify.com/artist/4cohcn6lAkdQIAt3q5C4e2) | [so kühl](https://open.spotify.com/album/4gqe8YWvQViubLoaJTkWem) | 2:51 |
-| 4 | [U8](https://open.spotify.com/track/07g4OlJkpGtMjiHN0HIMBu) | [Amélia](https://open.spotify.com/artist/54FK3m7jbipAgbP1gx8fUa) | [U8](https://open.spotify.com/album/0I1mf2Q5tgRkdTRTJlxJ8e) | 2:38 |
-| 5 | [90s Sitcom](https://open.spotify.com/track/4gtdRvqmExWupTILOVjn7b) | [Lena&Linus](https://open.spotify.com/artist/3DX6TJtDUfOov1NKF18IXh), [Otto Luft](https://open.spotify.com/artist/3lJ8XUr1Urs6jApIR4Hk6H) | [Wo führt das hin?](https://open.spotify.com/album/7uHjfZeEMba0eTlBpoREFN) | 3:32 |
-| 6 | [ich hab genauso angst wie du](https://open.spotify.com/track/0OvDEcF9I7mpInyMrKvvrR) | [verifiziert](https://open.spotify.com/artist/1SF4jakSq8kI38MYjFdaJG) | [ich hab genauso angst wie du](https://open.spotify.com/album/0gdwNHikW88NQCgi2fcm24) | 2:46 |
-| 7 | [mond](https://open.spotify.com/track/73mfIhH95P7LLSY3JMUWJ9) | [selene](https://open.spotify.com/artist/3Mg9i6HVFg0ETCcGMqNhU9) | [mond](https://open.spotify.com/album/0yUrR7acm4eMibHtDNfFfK) | 2:35 |
-| 8 | [Beatles](https://open.spotify.com/track/3Bo5ERlQkuYMLy2KBc4B29) | [Haus F](https://open.spotify.com/artist/29oAnuHTt0nstMUpXooF6R) | [Beatles](https://open.spotify.com/album/5VT7TsipkcZGQCrTKCkADp) | 2:04 |
-| 9 | [2023](https://open.spotify.com/track/40seOuFWxOi7KrOUEsSWcQ) | [laela](https://open.spotify.com/artist/6P2ykpNVv4VtvFijpIAEwF) | [2023](https://open.spotify.com/album/6ewShATEBspS2fLz26mhK7) | 2:32 |
-| 10 | [ich kenn mich](https://open.spotify.com/track/7xUB3SnGN1tVw14pXkkPIl) | [elia](https://open.spotify.com/artist/1UjKYskUYIgAunG722zG3I) | [ich kenn mich](https://open.spotify.com/album/6uoMhnf5DWX6cyVXxhpC0P) | 3:08 |
-| 11 | [Bad Düren](https://open.spotify.com/track/1FCoGPb0tQyCxV5cSlYQLI) | [Zartmann](https://open.spotify.com/artist/0pVHBkObr9UNIWpms1e4I0) | [Bad Düren](https://open.spotify.com/album/7Aq2rOEqlvC9ihTG19IzwD) | 1:47 |
-| 12 | [keine freunde](https://open.spotify.com/track/2ANRzIoEoHfEGdovYeWzJn) | [Mika Noé](https://open.spotify.com/artist/19uFRUcB0YIBJHTdHiqlo9) | [Panorama](https://open.spotify.com/album/3HyCyLodVfdUsL9dQyi4ru) | 2:01 |
-| 13 | [Ich will tanzen](https://open.spotify.com/track/0VccaSP4bHIpwZGysYG7Kn) | [NIEMALS](https://open.spotify.com/artist/1yY1FbNGJVyaTQQ62PYv9y) | [Ich will tanzen](https://open.spotify.com/album/0yffmykrqAI3KdgKmseOv7) | 2:58 |
-| 14 | [2005](https://open.spotify.com/track/1Qb13MKmHX1eCAUhstvgec) | [Juli Gilde](https://open.spotify.com/artist/4s1eFPN3Rvn8F56Rzs8UWS) | [2005](https://open.spotify.com/album/2A3NnyRADVFi7ZyeS23aCy) | 2:51 |
-| 15 | [arm um mich](https://open.spotify.com/track/5jRvFqocteQ2pgwdbST4AN) | [CEDDO](https://open.spotify.com/artist/42trS2y9sQiZ14tTr2ghvG) | [arm um mich](https://open.spotify.com/album/7GnsoCfRL0XLIe1HcdzpQr) | 2:30 |
+| 2 | [so kühl](https://open.spotify.com/track/18chZ85CvMAQP1cXTrNjvO) | [BIBIZA](https://open.spotify.com/artist/4cohcn6lAkdQIAt3q5C4e2) | [so kühl](https://open.spotify.com/album/4gqe8YWvQViubLoaJTkWem) | 2:51 |
+| 3 | [ich hab genauso angst wie du](https://open.spotify.com/track/0OvDEcF9I7mpInyMrKvvrR) | [verifiziert](https://open.spotify.com/artist/1SF4jakSq8kI38MYjFdaJG) | [ich hab genauso angst wie du](https://open.spotify.com/album/0gdwNHikW88NQCgi2fcm24) | 2:46 |
+| 4 | [mond](https://open.spotify.com/track/73mfIhH95P7LLSY3JMUWJ9) | [selene](https://open.spotify.com/artist/3Mg9i6HVFg0ETCcGMqNhU9) | [mond](https://open.spotify.com/album/0yUrR7acm4eMibHtDNfFfK) | 2:35 |
+| 5 | [Zu viel zu wenig](https://open.spotify.com/track/3yxUEMvOwCWq6rRJMHJrOX) | [Magda](https://open.spotify.com/artist/5yjjgmQfOQTB2s8XQxQwup) | [Zu viel zu wenig](https://open.spotify.com/album/4y9RlF78mlYa10fK31NtkZ) | 2:16 |
+| 6 | [Ich will tanzen](https://open.spotify.com/track/0VccaSP4bHIpwZGysYG7Kn) | [NIEMALS](https://open.spotify.com/artist/1yY1FbNGJVyaTQQ62PYv9y) | [Ich will tanzen](https://open.spotify.com/album/0yffmykrqAI3KdgKmseOv7) | 2:58 |
+| 7 | [arm um mich](https://open.spotify.com/track/5jRvFqocteQ2pgwdbST4AN) | [CEDDO](https://open.spotify.com/artist/42trS2y9sQiZ14tTr2ghvG) | [arm um mich](https://open.spotify.com/album/7GnsoCfRL0XLIe1HcdzpQr) | 2:30 |
+| 8 | [2023](https://open.spotify.com/track/40seOuFWxOi7KrOUEsSWcQ) | [laela](https://open.spotify.com/artist/6P2ykpNVv4VtvFijpIAEwF) | [2023](https://open.spotify.com/album/6ewShATEBspS2fLz26mhK7) | 2:32 |
+| 9 | [Beatles](https://open.spotify.com/track/3Bo5ERlQkuYMLy2KBc4B29) | [Haus F](https://open.spotify.com/artist/29oAnuHTt0nstMUpXooF6R) | [Beatles](https://open.spotify.com/album/5VT7TsipkcZGQCrTKCkADp) | 2:04 |
+| 10 | [U8](https://open.spotify.com/track/07g4OlJkpGtMjiHN0HIMBu) | [Amélia](https://open.spotify.com/artist/54FK3m7jbipAgbP1gx8fUa) | [U8](https://open.spotify.com/album/0I1mf2Q5tgRkdTRTJlxJ8e) | 2:38 |
+| 11 | [90s Sitcom](https://open.spotify.com/track/4gtdRvqmExWupTILOVjn7b) | [Lena&Linus](https://open.spotify.com/artist/3DX6TJtDUfOov1NKF18IXh), [Otto Luft](https://open.spotify.com/artist/3lJ8XUr1Urs6jApIR4Hk6H) | [Wo führt das hin?](https://open.spotify.com/album/7uHjfZeEMba0eTlBpoREFN) | 3:32 |
+| 12 | [ich kenn mich](https://open.spotify.com/track/7xUB3SnGN1tVw14pXkkPIl) | [elia](https://open.spotify.com/artist/1UjKYskUYIgAunG722zG3I) | [ich kenn mich](https://open.spotify.com/album/6uoMhnf5DWX6cyVXxhpC0P) | 3:08 |
+| 13 | [Bad Düren](https://open.spotify.com/track/1FCoGPb0tQyCxV5cSlYQLI) | [Zartmann](https://open.spotify.com/artist/0pVHBkObr9UNIWpms1e4I0) | [Bad Düren](https://open.spotify.com/album/7Aq2rOEqlvC9ihTG19IzwD) | 1:47 |
+| 14 | [keine freunde](https://open.spotify.com/track/2ANRzIoEoHfEGdovYeWzJn) | [Mika Noé](https://open.spotify.com/artist/19uFRUcB0YIBJHTdHiqlo9) | [Panorama](https://open.spotify.com/album/3HyCyLodVfdUsL9dQyi4ru) | 2:01 |
+| 15 | [2005](https://open.spotify.com/track/1Qb13MKmHX1eCAUhstvgec) | [Juli Gilde](https://open.spotify.com/artist/4s1eFPN3Rvn8F56Rzs8UWS) | [2005](https://open.spotify.com/album/2A3NnyRADVFi7ZyeS23aCy) | 2:51 |
 | 16 | [wiegehtsderliebe \- demo](https://open.spotify.com/track/5eYB8kEhZCAcidwU1aOrHD) | [MC WINDHUND](https://open.spotify.com/artist/57MYoG73ZnyZPIpZbTXFUb) | [wiegehtsderliebe \(demo\)](https://open.spotify.com/album/3byiFhUEfJelsbYayl7EJl) | 2:09 |
 | 17 | [Lawinen](https://open.spotify.com/track/6qk2G8FueSqKE4KWE3lnja) | [Jambus](https://open.spotify.com/artist/2QZXIiO5fcbdhq7JSaL8ma) | [Lawinen](https://open.spotify.com/album/4AvrV7yF78ejHsjKnLdLow) | 2:41 |
 | 18 | [Blumen geschenkt](https://open.spotify.com/track/4bhiE9z1G6w4NDfHOACB1u) | [Berq](https://open.spotify.com/artist/0eVixEZVW2PB1UogwTWXc1), [LudoWic](https://open.spotify.com/artist/4iH5e8eV3hGNCzhFwr1cND) | [Blumen geschenkt](https://open.spotify.com/album/7m551qrKMvSQY8RB8Ujpfj) | 4:56 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSFDWzEZlALC.md) - [plain]
 | 74 | [Klettern am Abgrund](https://open.spotify.com/track/550CKj6b9LGPFBuDcypEJa) | [Jakob Ude](https://open.spotify.com/artist/0gDG1LlsqO4O5w1ilk2iAH) | [Klettern am Abgrund](https://open.spotify.com/album/1Q0VhsyHxQb9Lu9CDFpvaH) | 2:06 |
 | 75 | [Hey Gott](https://open.spotify.com/track/3lUbjwTTaHkb7KfP0K8qkY) | [Yu](https://open.spotify.com/artist/3fePw6n7ygV222wnREArp6) | [Please Hold The Line II](https://open.spotify.com/album/4Z5oHM6S51waGwhIuZPte0) | 2:45 |
 
-Snapshot ID: `AAAAADiR292kbRNL5x0UBm/XAq7kG1U7`
+Snapshot ID: `AAAAANl38kebrwzyGMRiyIzfLJCNDca7`

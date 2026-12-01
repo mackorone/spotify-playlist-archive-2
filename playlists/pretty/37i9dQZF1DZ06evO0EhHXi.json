@@ -1,12 +1,12 @@
 {
-  "description": "This is Ramones. The essential tracks, all in one playlist.",
-  "num_followers": 255536,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 255547,
   "original_name": "This Is Ramones",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAAB/PVuHwpyFjQI+3ixv6cAL",
+  "snapshot_id": "awtrAAAAAAAC1W7pT60WwsXg1CnifP56",
   "tracks": [
     {
       "added_at": null,
@@ -667,8 +667,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Leave Home (40th Anniversary Deluxe Edition)",
-        "url": "https://open.spotify.com/album/0iDP2ZcQErXlNrBYFjaaId"
+        "name": "Pleasant Dreams (Expanded 2005 Remaster)",
+        "url": "https://open.spotify.com/album/4Z0YHXghWhViyBCpEulR2Z"
       },
       "artists": [
         {
@@ -676,9 +676,9 @@
           "url": "https://open.spotify.com/artist/1co4F2pPNH8JjTutZkmgSm"
         }
       ],
-      "duration_ms": 163933,
-      "name": "Pinhead - 2017 Remaster",
-      "url": "https://open.spotify.com/track/3UieIbEtb7evYcdNgKczEa"
+      "duration_ms": 213933,
+      "name": "7-11 - 2002 Remaster",
+      "url": "https://open.spotify.com/track/63yGvNrSXh1xUAuCOY2yxp"
     },
     {
       "added_at": null,
@@ -699,8 +699,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pleasant Dreams (Expanded 2005 Remaster)",
-        "url": "https://open.spotify.com/album/4Z0YHXghWhViyBCpEulR2Z"
+        "name": "Leave Home (40th Anniversary Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0iDP2ZcQErXlNrBYFjaaId"
       },
       "artists": [
         {
@@ -708,9 +708,9 @@
           "url": "https://open.spotify.com/artist/1co4F2pPNH8JjTutZkmgSm"
         }
       ],
-      "duration_ms": 213933,
-      "name": "7-11 - 2002 Remaster",
-      "url": "https://open.spotify.com/track/63yGvNrSXh1xUAuCOY2yxp"
+      "duration_ms": 163933,
+      "name": "Pinhead - 2017 Remaster",
+      "url": "https://open.spotify.com/track/3UieIbEtb7evYcdNgKczEa"
     },
     {
       "added_at": null,

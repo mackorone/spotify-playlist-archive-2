@@ -2,7 +2,7 @@
 
 ### [This Is Lang Lang](https://open.spotify.com/playlist/37i9dQZF1DZ06evO17wFoY)
 
-> This is Lang Lang\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 83 songs - 5 hr 0 min
 

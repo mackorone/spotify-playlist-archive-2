@@ -2,7 +2,7 @@
 
 ### [This Is Skindred](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1VpujL)
 
-> This is Skindred\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 82 songs - 4 hr 52 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Kinderen voor Kinderen](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4horfy)
 
-> This is Kinderen voor Kinderen\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 84 songs - 4 hr 3 min
 

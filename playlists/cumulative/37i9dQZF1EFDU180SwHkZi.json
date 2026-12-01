@@ -2025,6 +2025,24 @@
     },
     {
       "album": {
+        "name": "The Pursuit of Pleasure",
+        "url": "https://open.spotify.com/album/0tNBGI5xTcJ6FSC1h12uv3"
+      },
+      "artists": [
+        {
+          "name": "Cherry Bomb",
+          "url": "https://open.spotify.com/artist/2MpXbvJeuKYA2qyxdB0eCM"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189552,
+      "name": "No Hard Feelings",
+      "url": "https://open.spotify.com/track/7uGnfGtXMZ1kFpeF0PFSiF"
+    },
+    {
+      "album": {
         "name": "No One Cries Forever",
         "url": "https://open.spotify.com/album/2v6r3pOiKcDQ36A29iKTkF"
       },

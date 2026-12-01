@@ -6911,28 +6911,6 @@
     },
     {
       "album": {
-        "name": "M'EN ALLER",
-        "url": "https://open.spotify.com/album/07reUYR3WMCGijOdCnKyDI"
-      },
-      "artists": [
-        {
-          "name": "clubb29",
-          "url": "https://open.spotify.com/artist/0K7keeoOzJy1x8eQPVdgNg"
-        },
-        {
-          "name": "Karmen",
-          "url": "https://open.spotify.com/artist/1EIQvc0qBhTAnZAcf5REtq"
-        }
-      ],
-      "date_added": "2026-11-26",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 140000,
-      "name": "M'EN ALLER",
-      "url": "https://open.spotify.com/track/1kkgnrj98tdNIXDAKDc2tO"
-    },
-    {
-      "album": {
         "name": "LES DENTS DU BONHEUR",
         "url": "https://open.spotify.com/album/4jvY8C0lsRWtbxtOEOtU00"
       },
@@ -6952,6 +6930,28 @@
       "duration_ms": 159680,
       "name": "M'EN ALLER",
       "url": "https://open.spotify.com/track/6dVo2Af8Qb8GiT8Akxjuxt"
+    },
+    {
+      "album": {
+        "name": "M'EN ALLER (feat. Karmen)",
+        "url": "https://open.spotify.com/album/07reUYR3WMCGijOdCnKyDI"
+      },
+      "artists": [
+        {
+          "name": "clubb29",
+          "url": "https://open.spotify.com/artist/0K7keeoOzJy1x8eQPVdgNg"
+        },
+        {
+          "name": "Karmen",
+          "url": "https://open.spotify.com/artist/1EIQvc0qBhTAnZAcf5REtq"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140000,
+      "name": "M'EN ALLER (feat. Karmen)",
+      "url": "https://open.spotify.com/track/1kkgnrj98tdNIXDAKDc2tO"
     },
     {
       "album": {

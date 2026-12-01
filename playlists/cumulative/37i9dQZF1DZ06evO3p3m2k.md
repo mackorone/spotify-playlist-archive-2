@@ -2,7 +2,7 @@
 
 ### [This Is Juliana](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3p3m2k)
 
-> This is Juliana\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 55 songs - 3 hr 1 min
 

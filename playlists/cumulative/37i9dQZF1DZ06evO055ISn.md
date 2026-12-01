@@ -2,7 +2,7 @@
 
 ### [This Is Alex Warren](https://open.spotify.com/playlist/37i9dQZF1DZ06evO055ISn)
 
-> This is Alex Warren\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 38 songs - 1 hr 54 min
 

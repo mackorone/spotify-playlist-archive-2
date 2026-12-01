@@ -2,7 +2,7 @@
 
 ### [This Is Sophie Ellis\-Bextor](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1fIzg7)
 
-> This is Sophie Ellis\-Bextor\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 82 songs - 5 hr 3 min
 

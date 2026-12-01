@@ -2,7 +2,7 @@
 
 ### [This Is Bad Religion](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1t2kBq)
 
-> This is Bad Religion\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 82 songs - 3 hr 24 min
 

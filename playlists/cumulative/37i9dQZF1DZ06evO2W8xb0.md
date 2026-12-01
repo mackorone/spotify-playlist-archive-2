@@ -2,7 +2,7 @@
 
 ### [This Is Chief Commander Ebenezer Obey](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2W8xb0)
 
-> This is Chief Commander Ebenezer Obey\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 132 songs - 21 hr 40 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Ayra Starr](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2komXu)
 
-> This is Ayra Starr\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 86 songs - 4 hr 20 min
 

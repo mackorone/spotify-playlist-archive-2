@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWrJKwf0q9nn.md) - [plain]
 
 > Wekelijkse update! Cover: Tiësto
 
-[Spotify](https://open.spotify.com/user/spotify) - 156,405 likes - 100 songs - 5 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 156,403 likes - 100 songs - 5 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWrJKwf0q9nn.md) - [plain]
 | 10 | [Rock The Funky Beat](https://open.spotify.com/track/2sl56uQbAUhUaRUL61AWUx) | [Don Diablo](https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1), [Wax Motif](https://open.spotify.com/artist/7zm3aSdmGiOkTt0aZFSO8R), [Natural Born Chillers](https://open.spotify.com/artist/62fZQK2QNIA5eaNOD5Bh9x) | [Rock The Funky Beat](https://open.spotify.com/album/6NHC2KWyUvCkqmpFESYYNU) | 3:43 |
 | 11 | [Side Effect](https://open.spotify.com/track/5rEdF2xJLl40ncFFg6bo96) | [HUTS](https://open.spotify.com/artist/6d4AePmkVnbu2qIbT6vsem), [Amanda Collis](https://open.spotify.com/artist/2RXmfgMl9V8akCT4wzTyE9) | [Side Effect](https://open.spotify.com/album/3JywdiWMGjug4ai6OOsm8v) | 1:54 |
 | 12 | [Fallin](https://open.spotify.com/track/4cr3TaowPIBqVNVhaAdYMJ) | [LAMMER](https://open.spotify.com/artist/5XCMynHbftLKbZ0Mp6iHdc), [mikii](https://open.spotify.com/artist/057EozaDJTxhkT1TOYrOww) | [Fallin](https://open.spotify.com/album/4LyTn4DTbCYHgWP3Q3yM3o) | 4:45 |
-| 13 | [Hell Yea](https://open.spotify.com/track/4WrAzuj4m5NvlqqRxPIDlm) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Parris Mitchell](https://open.spotify.com/artist/58cT4ua09AH5Le3Ch6Vy5p), [Waxmaster](https://open.spotify.com/artist/5Z53U9BFMK9ndmnMW4HHR7) | [Hell Yea](https://open.spotify.com/album/28eMh2dWGLcX1YikLZNQ9x) | 2:49 |
+| 13 | [Hell Yea \(feat\. Waxmaster\)](https://open.spotify.com/track/4WrAzuj4m5NvlqqRxPIDlm) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Parris Mitchell](https://open.spotify.com/artist/58cT4ua09AH5Le3Ch6Vy5p), [Waxmaster](https://open.spotify.com/artist/5Z53U9BFMK9ndmnMW4HHR7) | [Hell Yea \(feat\. Waxmaster\)](https://open.spotify.com/album/28eMh2dWGLcX1YikLZNQ9x) | 2:49 |
 | 14 | [Dansen Klootzak](https://open.spotify.com/track/4rpGtk9wFUJpHH7CY9Y0Ub) | [Freddy Moreira](https://open.spotify.com/artist/2CU1lH3DaaajH9Cm2S2tPk), [Keizer](https://open.spotify.com/artist/2CiOpBO55td0YHJVZYT2KW), [Nino](https://open.spotify.com/artist/33qeczxHwDRybWmW1vI2Nu) | [Dansen Klootzak](https://open.spotify.com/album/7ouBLRnb1RuW13AuDTpkDj) | 1:52 |
 | 15 | [Fire](https://open.spotify.com/track/3gXPPeGYuBhNHCrOXBwsrQ) | [A7S](https://open.spotify.com/artist/5Wg2b4Mp42gicxEeDNawf7), [Loreen](https://open.spotify.com/artist/49aaHxvAJ0tCh0F15OnwIl) | [Fire](https://open.spotify.com/album/19bfTUc47e6s9zFw5vNHsd) | 3:43 |
 | 16 | [Air](https://open.spotify.com/track/45wRYyShG89pkPJVZHIIfH) | [Surf Mesa](https://open.spotify.com/artist/1lmU3giNF3CSbkVSQmLpHQ), [The Temper Trap](https://open.spotify.com/artist/4W48hZAnAHVOC2c8WH8pcq) | [Air](https://open.spotify.com/album/4AdVyv3ZW0hVJU6G7MYJCT) | 4:04 |

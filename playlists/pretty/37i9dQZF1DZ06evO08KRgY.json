@@ -1,12 +1,12 @@
 {
-  "description": "This is Duran Duran. The essential tracks, all in one playlist.",
-  "num_followers": 205220,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 205278,
   "original_name": "This Is Duran Duran",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAACJXGMOCiu9QaJp9rh9vtTv",
+  "snapshot_id": "awtrAAAAAAAygpl8mpoAl7WDFU8kp1Au",
   "tracks": [
     {
       "added_at": null,
@@ -667,26 +667,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Free to Love",
-        "url": "https://open.spotify.com/album/1acqDrYCwHn33jS4mXl6he"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        },
-        {
-          "name": "Nile Rodgers",
-          "url": "https://open.spotify.com/artist/3yDIp0kaq9EFKe07X1X2rz"
-        }
-      ],
-      "duration_ms": 185720,
-      "name": "Free to Love",
-      "url": "https://open.spotify.com/track/5qxVZ6IWFklcGwwq31j4oW"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "FUTURE PAST",
         "url": "https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A"
       },
@@ -703,6 +683,26 @@
       "duration_ms": 307280,
       "name": "GIVE IT ALL UP (feat. Tove Lo)",
       "url": "https://open.spotify.com/track/413QqGPLAKATGfeFCpk1h5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Free to Love",
+        "url": "https://open.spotify.com/album/1acqDrYCwHn33jS4mXl6he"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        },
+        {
+          "name": "Nile Rodgers",
+          "url": "https://open.spotify.com/artist/3yDIp0kaq9EFKe07X1X2rz"
+        }
+      ],
+      "duration_ms": 185720,
+      "name": "Free to Love",
+      "url": "https://open.spotify.com/track/5qxVZ6IWFklcGwwq31j4oW"
     },
     {
       "added_at": null,
@@ -739,6 +739,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "FUTURE PAST",
+        "url": "https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 245292,
+      "name": "ALL OF YOU",
+      "url": "https://open.spotify.com/track/6S4HtlwwMGeBHpMJf7EqXL"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Thank You",
         "url": "https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54"
       },
@@ -763,22 +779,6 @@
       "duration_ms": 331426,
       "name": "White Lines (Don't Do It) [feat. Melle Mel & Grandmaster Flash & The Furious Five]",
       "url": "https://open.spotify.com/track/6v3VwiYjFuSYe1pwXGkrOV"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "FUTURE PAST",
-        "url": "https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        }
-      ],
-      "duration_ms": 245292,
-      "name": "ALL OF YOU",
-      "url": "https://open.spotify.com/track/6S4HtlwwMGeBHpMJf7EqXL"
     },
     {
       "added_at": null,

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1nydLfizjzY84t5hAoc5ct.md) - [plain]
 
 > OffAxisTours.com \| Indie \| Folk \| Electro \| Rock \| Pop \| Metal \| Punk etc  NO autotune, AI or instrumental
 
-[newfoundsound](https://open.spotify.com/user/newfoundsound) - 1,435 likes - 84 songs - 4 hr 57 min
+[newfoundsound](https://open.spotify.com/user/newfoundsound) - 1,435 likes - 81 songs - 4 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -87,10 +87,7 @@ pretty - [cumulative](/playlists/cumulative/1nydLfizjzY84t5hAoc5ct.md) - [plain]
 | 77 | [Skinny Boyfriend](https://open.spotify.com/track/4HsS1ZDH6mXj2DeSqbqZq0) | [Ellijai](https://open.spotify.com/artist/5Co53lS8iBu9ZaH8S0yOoR) | [Skinny Boyfriend](https://open.spotify.com/album/3m79X8mHBs1zTxN7SuHx8J) | 3:29 |
 | 78 | [Numb](https://open.spotify.com/track/2V6ISIjnCBFDz05OjdbWPM) | [Ellijai](https://open.spotify.com/artist/5Co53lS8iBu9ZaH8S0yOoR) | [Numb](https://open.spotify.com/album/37v6MGEHYk5n37AJo0gJdJ) | 3:20 |
 | 79 | [Crimson Theory](https://open.spotify.com/track/1tqe8F4fSbr2wKkgXccOUw) | [Ellijai](https://open.spotify.com/artist/5Co53lS8iBu9ZaH8S0yOoR) | [Crimson Theory](https://open.spotify.com/album/3oQhZkRbKHruc99DFUKjHy) | 3:39 |
-| 80 | [homeward drift](https://open.spotify.com/track/10I2pTnXUUP9HGrInhjbtN) | [entropy drift](https://open.spotify.com/artist/6aOqcPWHgBePflsWTaEyul) | [almost real](https://open.spotify.com/album/32dHZIfct4fuV8t2twrukZ) | 3:45 |
-| 81 | [Don't Play with My Heart](https://open.spotify.com/track/2WHtQzGlDYcIUAmDoMmamb) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [Don't Play with My Heart](https://open.spotify.com/album/2XYrJgWvvPBbULIyMLtYgY) | 4:49 |
-| 82 | [Mad Puppies](https://open.spotify.com/track/0ZKbwE3wI344TK6ZYOKEvT) | [Bit Commander](https://open.spotify.com/artist/53aISfz35xV7ZbrD9vQBPF) | [Feral Child](https://open.spotify.com/album/1BNemdbTYPHl5gPVQJMwWq) | 2:08 |
-| 83 | [Cold Sweat](https://open.spotify.com/track/0gB8yiZUmrUp2IJMXVd0d9) | [TriniPrince](https://open.spotify.com/artist/6WPYob9LKVO2vFN2ZCZkZl) | [Cold Sweat](https://open.spotify.com/album/04zeM11rApIpGWbR39YGqk) | 4:18 |
-| 84 | [Magma](https://open.spotify.com/track/6OrWCZ2t5CnbdWYqy7lH9I) | [lazaros arsenidis](https://open.spotify.com/artist/3EkLMBmVdswinLx4F1nUaC) | [Magma](https://open.spotify.com/album/6p6NhaS0WwGQOiN6tJZpPp) | 3:50 |
+| 80 | [Nothing Better To Do](https://open.spotify.com/track/66urjX0fRApm7uAbnyx1ct) | [Willie Campbell](https://open.spotify.com/artist/1f9HLcCq2yssKl9qIhpXAU), [Josie Duncan](https://open.spotify.com/artist/37YlEmaL9YkB5UiIvH1MPv) | [Nothing Better To Do](https://open.spotify.com/album/4d5D2WMoGX7jIqUlH1Ov0g) | 3:06 |
+| 81 | [Nothing Better To Do](https://open.spotify.com/track/66urjX0fRApm7uAbnyx1ct) | [Willie Campbell](https://open.spotify.com/artist/1f9HLcCq2yssKl9qIhpXAU), [Josie Duncan](https://open.spotify.com/artist/37YlEmaL9YkB5UiIvH1MPv) | [Nothing Better To Do](https://open.spotify.com/album/4d5D2WMoGX7jIqUlH1Ov0g) | 3:06 |
 
-Snapshot ID: `AACICdAd4T5IVszhPLAzC13su3v2RPow`
+Snapshot ID: `AACIEF78xs0b4BkWobCau0tTX19mt48S`

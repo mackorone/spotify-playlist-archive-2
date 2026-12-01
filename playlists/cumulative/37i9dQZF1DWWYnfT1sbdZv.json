@@ -2333,6 +2333,40 @@
     },
     {
       "album": {
+        "name": "THE IDOLM@STER CINDERELLA MASTER 3chord SERIES GAME VERSION SONG COLLECTION",
+        "url": "https://open.spotify.com/album/4U9LWJHJdm1jrSImzpMPvD"
+      },
+      "artists": [
+        {
+          "name": "\u661f\u8f1d\u5b50 (CV: \u677e\u7530\u98af\u6c34)",
+          "url": "https://open.spotify.com/artist/6WWxRPmLbyqwTWtyJ2Yxaj"
+        },
+        {
+          "name": "\u767d\u96ea\u5343\u591c (CV: \u95a2\u53e3\u7406\u54b2)",
+          "url": "https://open.spotify.com/artist/3TBc2E8Ubze63PsaSnu4si"
+        },
+        {
+          "name": "\u795e\u5d0e\u862d\u5b50 (CV: \u5185\u7530\u771f\u793c)",
+          "url": "https://open.spotify.com/artist/4Mcip2EMO9TOJDAuW7WbjU"
+        },
+        {
+          "name": "\u4e94\u5341\u5d50\u97ff\u5b50 (CV: \u7a2e\ufa11\u6566\u7f8e)",
+          "url": "https://open.spotify.com/artist/6by4XicTQPr9kHakcZuLLY"
+        },
+        {
+          "name": "\u591a\u7530\u674e\u8863\u83dc (CV: \u9752\u6728\u7460\u7483\u5b50)",
+          "url": "https://open.spotify.com/artist/3C2o7JTalFKOqCXesixYte"
+        }
+      ],
+      "date_added": "2026-09-29",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124805,
+      "name": "Unlock Starbeat - GAME VERSION",
+      "url": "https://open.spotify.com/track/1ctu1uqTYpzGCQFIcFclT9"
+    },
+    {
+      "album": {
         "name": "THE IDOLM@STER CINDERELLA GIRLS OTHER SERIES GAME VERSION SONG COLLECTION",
         "url": "https://open.spotify.com/album/7Eowz6pXSClgF00iSAZ0dR"
       },
@@ -4670,7 +4704,7 @@
       ],
       "date_added": "2025-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 127542,
       "name": "\u541b\u306e\u30b9\u30c6\u30fc\u30b8\u8863\u88c5\u3001\u672c\u5f53\u306f\u2026 - GAME VERSION",
       "url": "https://open.spotify.com/track/0ZpzYslmZgcTFNGhBLWgEx"

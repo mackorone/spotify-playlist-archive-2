@@ -4,7 +4,7 @@
 
 > Sine :شجّع المنتَج المحلي\. الغلاف
 
-1,867 songs - 4 day 7 hr 8 min
+1,868 songs - 4 day 7 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -229,6 +229,7 @@
 | [Banady 3alek](https://open.spotify.com/track/61sfLiMRUTWLCpsKfbf0Jy) | [Ahmed Saad](https://open.spotify.com/artist/5D2ui1KD49TfyCDb35zf5V) | [Banady 3alek](https://open.spotify.com/album/5fwF3SwuQicnvFxYGBPbNt) | 4:09 | 2022-03-03 | 2022-06-29 |
 | [Barko](https://open.spotify.com/track/5QVzCdsWs7lRU6LtXCen0U) | [Mai Farouk](https://open.spotify.com/artist/6WDborvz84s4INwkuajFxP) | [Barko](https://open.spotify.com/album/4LKKSzbJSTAymsEHb6DPeq) | 3:24 | 2025-01-07 | 2025-02-07 |
 | [Barooh Wayak](https://open.spotify.com/track/3essU7mkWp7RFwX0jmAYYF) | [Nouran AbuTaleb](https://open.spotify.com/artist/0b8NJrWFSqne10bMREfuQh), [Issa & Assouad](https://open.spotify.com/artist/5P4gYpIeDqVMdkWnIHScSM) | [Barooh Wayak](https://open.spotify.com/album/07270RsvuIgx7qbfbDhDbH) | 2:58 | 2025-04-24 | 2025-06-20 |
+| [BARRA \(TuRut Tu\)](https://open.spotify.com/track/7AhNMVTi06ZYIelcA8P5fy) | [Lella Fadda](https://open.spotify.com/artist/2yV4zQzvNPMyHncf60u9sr), [Yovel](https://open.spotify.com/artist/3T9jmRxEug5S7ufkL3xAaD) | [BARRA \(TuRut Tu\)](https://open.spotify.com/album/2hjE2k9fmJMtZeUd5pPnR5) | 2:33 | 2026-12-01 |  |
 | [Baseeb El Donia](https://open.spotify.com/track/441kvK0iZMdhGy2peaAaqC) | [Banah](https://open.spotify.com/artist/4zOyNEn2WrQKUEL92y7Rxf) | [Baseeb El Donia](https://open.spotify.com/album/3HDTqcv00LpIwQEys88c0Z) | 3:21 | 2022-06-02 | 2022-08-24 |
 | [Baseeta](https://open.spotify.com/track/0SL61SAE5LKt2ktmG3tdWA) | [Samo Zaen](https://open.spotify.com/artist/4s7xsFTPsZZcIzKv0Ryg22) | [Baseeta](https://open.spotify.com/album/0BNmZqLzCnwrmi44w72Hqd) | 3:08 | 2022-02-24 | 2022-06-07 |
 | [Baseta](https://open.spotify.com/track/480PjO2GhgZURZGDbiV8Nl) | [عطار](https://open.spotify.com/artist/0qYgCdqD3rVSoguhaDGGWZ) | [Baseta](https://open.spotify.com/album/0T9jKAUDuWfcttmux6fnA0) | 2:49 | 2024-09-12 | 2024-11-15 |

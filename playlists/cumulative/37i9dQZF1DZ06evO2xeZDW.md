@@ -2,7 +2,7 @@
 
 ### [This Is Michael Giacchino](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2xeZDW)
 
-> This is Michael Giacchino\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 77 songs - 3 hr 26 min
 

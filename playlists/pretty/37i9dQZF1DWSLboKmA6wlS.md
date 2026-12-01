@@ -2,22 +2,22 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSLboKmA6wlS.md) - [plain]
 
 ### [Fresh Finds Thailand](https://open.spotify.com/playlist/37i9dQZF1DWSLboKmA6wlS)
 
-> เพลงใหม่ที่ดีที่สุดจากศิลปินรุ่นใหม่ คัดสรรโดยบรรณาธิการ Spotify\. ศิลปิน: PLENGXI\. Artwork: Isu Kim
+> เพลงใหม่ที่ดีที่สุดจากศิลปินรุ่นใหม่ คัดสรรโดยบรรณาธิการ Spotify\. ศิลปิน: Yellow Butter Cult\. Artwork: Isu Kim
 
-[Spotify](https://open.spotify.com/user/spotify) - 13,026 likes - 60 songs - 3 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 13,028 likes - 60 songs - 3 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [อยู่ \(You\)](https://open.spotify.com/track/2xNo0HM106iKHzHjB7Wo34) | [samatang](https://open.spotify.com/artist/0rJVmBlmnkR9iX0zAivR3l) | [อยู่ \(You\)](https://open.spotify.com/album/7zn6H58ytNU9IFByNPyIFG) | 3:22 |
-| 2 | [ภูเขาน้ำแข็ง \(MELT\)](https://open.spotify.com/track/4OAYtd14gbJ1QtB4KNaRy1) | [PLENGXI](https://open.spotify.com/artist/76ynkjrfJiKKgCn07brRqP) | [ภูเขาน้ำแข็ง \(MELT\)](https://open.spotify.com/album/7rrq1MuGQnZHRpGzWPa7cy) | 3:22 |
-| 3 | [คิดจะไปก็ไป \(It was never me\)](https://open.spotify.com/track/4grltHUxN9I9Av69H9tfJi) | [WINNING](https://open.spotify.com/artist/0O8xugIMlXx64eukbqYVgc) | [คิดจะไปก็ไป \(It was never me\)](https://open.spotify.com/album/2pi4uVwZB3FEgXuIfxLdKQ) | 3:03 |
-| 4 | [ท้อ...ก็แค่ชื่อผลไม้ \(THO\)](https://open.spotify.com/track/28X2VYUW7c3JX6WUHR6l4I) | [PALANG](https://open.spotify.com/artist/7nQkwA5IEo4KBWtE8xDfco) | [ท้อ...ก็แค่ชื่อผลไม้ \(THO\)](https://open.spotify.com/album/0Ut1D8WxXGWvutiCxqjYzu) | 3:18 |
-| 5 | [เมื่อไหร่เธอจะรักฉัน](https://open.spotify.com/track/6YFYPlzPcMZ2Cq8EXqYnMw) | [JiiN](https://open.spotify.com/artist/6K6sA56LBP4ykzx0iUUW9S) | [เมื่อไหร่เธอจะรักฉัน](https://open.spotify.com/album/1oaktTtzyj7ZvKd3Pg3QP7) | 5:22 |
-| 6 | [ถ้าฉันลืมง่ายเหมือนเธอ \(Unremembered\)](https://open.spotify.com/track/19Bz4gc725jhcAAP37W9Cw) | [Pang Aimpavee](https://open.spotify.com/artist/7FJwwIfLOAubzcHBReSN1b) | [ถ้าฉันลืมง่ายเหมือนเธอ \(Unremembered\)](https://open.spotify.com/album/4QE34razHYzWhv2plLMYgZ) | 3:24 |
-| 7 | [ต\(ร\)อก \(Thoughts\)](https://open.spotify.com/track/3f45B2hJeyV2obNUMk3HNx) | [murrph.](https://open.spotify.com/artist/6xBGYET3V8U4pUSYncnqRR) | [ต\(ร\)อก \(Thoughts\)](https://open.spotify.com/album/1cUTXH02Bp7T83McmRtNRV) | 4:01 |
-| 8 | [สุดท้ายจะได้ไม่ลืมกัน](https://open.spotify.com/track/6qlMSXwrOVKviupyLkPUFw) | [KEMP](https://open.spotify.com/artist/6U0y0afO91l6CNVLq8CbbT) | [สุดท้ายจะได้ไม่ลืมกัน](https://open.spotify.com/album/4c4fFfcy5o4p1QUayhttQn) | 4:51 |
-| 9 | [อาจจะยัง](https://open.spotify.com/track/6lIj2QJCvTJtcAeLE3Tjox) | [Cat Water](https://open.spotify.com/artist/5k70uwDojoedk8YHpFjA4H) | [อาจจะยัง](https://open.spotify.com/album/4nveqvvpGA3On4UxnnoMLU) | 3:08 |
-| 10 | [อีกนานเท่าไหร่ \(Loop\)](https://open.spotify.com/track/6VDqtZaOcEd5J2vuSArUNl) | [LuLL](https://open.spotify.com/artist/1Pd7AfDjkMvZ7StXeBO7aZ) | [อีกนานเท่าไหร่ \(Loop\)](https://open.spotify.com/album/11MCUpONRddPRRzU0RmDxe) | 3:39 |
+| 1 | [ภูเขาน้ำแข็ง \(MELT\)](https://open.spotify.com/track/4OAYtd14gbJ1QtB4KNaRy1) | [PLENGXI](https://open.spotify.com/artist/76ynkjrfJiKKgCn07brRqP) | [ภูเขาน้ำแข็ง \(MELT\)](https://open.spotify.com/album/7rrq1MuGQnZHRpGzWPa7cy) | 3:22 |
+| 2 | [อีกนานเท่าไหร่ \(Loop\)](https://open.spotify.com/track/6VDqtZaOcEd5J2vuSArUNl) | [LuLL](https://open.spotify.com/artist/1Pd7AfDjkMvZ7StXeBO7aZ) | [อีกนานเท่าไหร่ \(Loop\)](https://open.spotify.com/album/11MCUpONRddPRRzU0RmDxe) | 3:39 |
+| 3 | [ฉันจะมีชีวิต](https://open.spotify.com/track/5Ng1N7iO8fY8YaYaUhkXJB) | [Yellow Butter Cult](https://open.spotify.com/artist/2kRRO1bskAHboNesK6Yv1F) | [ฉันจะมีชีวิต](https://open.spotify.com/album/0keOminSkVC2zNebZ5cpuV) | 4:58 |
+| 4 | [คิดจะไปก็ไป \(It was never me\)](https://open.spotify.com/track/4grltHUxN9I9Av69H9tfJi) | [WINNING](https://open.spotify.com/artist/0O8xugIMlXx64eukbqYVgc) | [คิดจะไปก็ไป \(It was never me\)](https://open.spotify.com/album/2pi4uVwZB3FEgXuIfxLdKQ) | 3:03 |
+| 5 | [ถ้าฉันลืมง่ายเหมือนเธอ \(Unremembered\)](https://open.spotify.com/track/19Bz4gc725jhcAAP37W9Cw) | [Pang Aimpavee](https://open.spotify.com/artist/7FJwwIfLOAubzcHBReSN1b) | [ถ้าฉันลืมง่ายเหมือนเธอ \(Unremembered\)](https://open.spotify.com/album/4QE34razHYzWhv2plLMYgZ) | 3:24 |
+| 6 | [อยู่ \(You\)](https://open.spotify.com/track/2xNo0HM106iKHzHjB7Wo34) | [samatang](https://open.spotify.com/artist/0rJVmBlmnkR9iX0zAivR3l) | [อยู่ \(You\)](https://open.spotify.com/album/7zn6H58ytNU9IFByNPyIFG) | 3:22 |
+| 7 | [ท้อ...ก็แค่ชื่อผลไม้ \(THO\)](https://open.spotify.com/track/28X2VYUW7c3JX6WUHR6l4I) | [PALANG](https://open.spotify.com/artist/7nQkwA5IEo4KBWtE8xDfco) | [ท้อ...ก็แค่ชื่อผลไม้ \(THO\)](https://open.spotify.com/album/0Ut1D8WxXGWvutiCxqjYzu) | 3:18 |
+| 8 | [เมื่อไหร่เธอจะรักฉัน](https://open.spotify.com/track/6YFYPlzPcMZ2Cq8EXqYnMw) | [JiiN](https://open.spotify.com/artist/6K6sA56LBP4ykzx0iUUW9S) | [เมื่อไหร่เธอจะรักฉัน](https://open.spotify.com/album/1oaktTtzyj7ZvKd3Pg3QP7) | 5:22 |
+| 9 | [ต\(ร\)อก \(Thoughts\)](https://open.spotify.com/track/3f45B2hJeyV2obNUMk3HNx) | [murrph.](https://open.spotify.com/artist/6xBGYET3V8U4pUSYncnqRR) | [ต\(ร\)อก \(Thoughts\)](https://open.spotify.com/album/1cUTXH02Bp7T83McmRtNRV) | 4:01 |
+| 10 | [สุดท้ายจะได้ไม่ลืมกัน](https://open.spotify.com/track/6qlMSXwrOVKviupyLkPUFw) | [KEMP](https://open.spotify.com/artist/6U0y0afO91l6CNVLq8CbbT) | [สุดท้ายจะได้ไม่ลืมกัน](https://open.spotify.com/album/4c4fFfcy5o4p1QUayhttQn) | 4:51 |
 | 11 | [มือใหม่ \- New Hand](https://open.spotify.com/track/2If31cQywUdso1WRa5WhNo) | [Syd Vethaka](https://open.spotify.com/artist/0Y5OXHET23enEorILcUvqk) | [มือใหม่ \(New Hand\)](https://open.spotify.com/album/1oMQInbdB1cJwK63Std1HN) | 3:25 |
 | 12 | [พูดออกมาสิ .communicate](https://open.spotify.com/track/6iBJfqPi8ba5HUNYfEKtfy) | [jesda](https://open.spotify.com/artist/05cVUky7fgl6A3HP26u41n) | [พูดออกมาสิ .communicate](https://open.spotify.com/album/37uoKcBPkbLLSAVuM3Cm6s) | 2:58 |
 | 13 | [ธรรมดา](https://open.spotify.com/track/0uFBRQD7PuMugyOsdGGYA0) | [วัลนิกา](https://open.spotify.com/artist/1k3dqzm26vifHIlDzWM6hA) | [ธรรมดา](https://open.spotify.com/album/5vnCP7kLxywHXN2onLxau7) | 3:43 |
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSLboKmA6wlS.md) - [plain]
 | 59 | [ก็แค่น้อยใจ](https://open.spotify.com/track/1k6Szm0eZc8A0HCCL3v8Bd) | [PAIRY](https://open.spotify.com/artist/6G6MRBKezYH9TPzzth53Ep) | [ก็แค่น้อยใจ](https://open.spotify.com/album/4tq9zyAVTK6q0IqJUYVLgw) | 2:28 |
 | 60 | [เป็นเพราะ \(Sorrow\)](https://open.spotify.com/track/6CVFCsrnNIuoEz8bMMSY1r) | [Rocket Mellow](https://open.spotify.com/artist/0rsv4gxu6NqS7CmzbyvbiW) | [เป็นเพราะ \(Sorrow\)](https://open.spotify.com/album/2eE83NCQ1MhWdTipnoLtjD) | 4:36 |
 
-Snapshot ID: `AAAAAH57DtzHsb1AqNr673NcNwTDTIHc`
+Snapshot ID: `AAAAAKPErqT5obCKuZtBvYleTIrYjB4H`

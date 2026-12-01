@@ -1,12 +1,12 @@
 {
-  "description": "This is Los Jaivas. The essential tracks, all in one playlist.",
-  "num_followers": 37251,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 37250,
   "original_name": "This Is Los Jaivas",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAACa5C2pmSAKok5nq9cjw4Iu",
+  "snapshot_id": "awtrAAAAAACyc7kNTlomiKY7UB9aPMyA",
   "tracks": [
     {
       "added_at": null,
@@ -467,22 +467,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Obras de Violeta Parra",
-        "url": "https://open.spotify.com/album/1TBM4bR0WDcR1kBdU4gC4D"
-      },
-      "artists": [
-        {
-          "name": "Los Jaivas",
-          "url": "https://open.spotify.com/artist/750f5Yoi20mYBe2EoVqWiT"
-        }
-      ],
-      "duration_ms": 314000,
-      "name": "Run Run Se Fue Pa'l Norte",
-      "url": "https://open.spotify.com/track/6m49CvvCsitRLdWrOCH7hx"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "En el Bar-Restaurant \"Lo Que Nunca Se Supo\"",
         "url": "https://open.spotify.com/album/3adOUZHS6IpCpKI8Vl3UFW"
       },
@@ -495,6 +479,22 @@
       "duration_ms": 205493,
       "name": "La Vida M\u00e1gica \u00a1Ay Si! - En Vivo, Concierto en Londres 1979",
       "url": "https://open.spotify.com/track/1YKKYk43KirL3nuiYm20wC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Obras de Violeta Parra",
+        "url": "https://open.spotify.com/album/1TBM4bR0WDcR1kBdU4gC4D"
+      },
+      "artists": [
+        {
+          "name": "Los Jaivas",
+          "url": "https://open.spotify.com/artist/750f5Yoi20mYBe2EoVqWiT"
+        }
+      ],
+      "duration_ms": 314000,
+      "name": "Run Run Se Fue Pa'l Norte",
+      "url": "https://open.spotify.com/track/6m49CvvCsitRLdWrOCH7hx"
     },
     {
       "added_at": null,
@@ -535,22 +535,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Obras de Violeta Parra",
-        "url": "https://open.spotify.com/album/1TBM4bR0WDcR1kBdU4gC4D"
-      },
-      "artists": [
-        {
-          "name": "Los Jaivas",
-          "url": "https://open.spotify.com/artist/750f5Yoi20mYBe2EoVqWiT"
-        }
-      ],
-      "duration_ms": 667266,
-      "name": "Arauco Tiene una Pena",
-      "url": "https://open.spotify.com/track/0vKUJJBOWh8hhwJA2xOU2j"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Los Jaivas",
         "url": "https://open.spotify.com/album/5P0ZhGdvzJK31MvCWMGajo"
       },
@@ -567,8 +551,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "La Ventana (Remasterizado 2020)",
-        "url": "https://open.spotify.com/album/6TKiJjr8lQOcO6FpRGkg6N"
+        "name": "Obras de Violeta Parra",
+        "url": "https://open.spotify.com/album/1TBM4bR0WDcR1kBdU4gC4D"
       },
       "artists": [
         {
@@ -576,9 +560,9 @@
           "url": "https://open.spotify.com/artist/750f5Yoi20mYBe2EoVqWiT"
         }
       ],
-      "duration_ms": 283189,
-      "name": "La Quebr\u00e1 del Aj\u00ed - 2020 Remasterizado",
-      "url": "https://open.spotify.com/track/4DcL14AtBwYVpCKq5Lvz2a"
+      "duration_ms": 667266,
+      "name": "Arauco Tiene una Pena",
+      "url": "https://open.spotify.com/track/0vKUJJBOWh8hhwJA2xOU2j"
     },
     {
       "added_at": null,
@@ -595,6 +579,22 @@
       "duration_ms": 202000,
       "name": "Que o la Tumba Ser\u00e1s",
       "url": "https://open.spotify.com/track/75jBptGrKXfCoaZlE6wg2R"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "La Ventana (Remasterizado 2020)",
+        "url": "https://open.spotify.com/album/6TKiJjr8lQOcO6FpRGkg6N"
+      },
+      "artists": [
+        {
+          "name": "Los Jaivas",
+          "url": "https://open.spotify.com/artist/750f5Yoi20mYBe2EoVqWiT"
+        }
+      ],
+      "duration_ms": 283189,
+      "name": "La Quebr\u00e1 del Aj\u00ed - 2020 Remasterizado",
+      "url": "https://open.spotify.com/track/4DcL14AtBwYVpCKq5Lvz2a"
     },
     {
       "added_at": null,

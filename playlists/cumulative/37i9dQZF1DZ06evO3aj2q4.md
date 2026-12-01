@@ -2,7 +2,7 @@
 
 ### [This Is Evanescence](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3aj2q4)
 
-> This is Evanescence\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 66 songs - 4 hr 16 min
 

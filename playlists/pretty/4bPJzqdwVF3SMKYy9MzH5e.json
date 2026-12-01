@@ -6,7 +6,7 @@
     "name": "mg",
     "url": "https://open.spotify.com/user/yom8mary"
   },
-  "snapshot_id": "AAAFm4g+K/K/8U2nHMPrwlgEYJgUaiTr",
+  "snapshot_id": "AAAFn/Md1eVnWR4lF9hoh5Fr6SVbwBF4",
   "tracks": [
     {
       "added_at": "2021-08-05 02:05:05",
@@ -41685,6 +41685,22 @@
       "url": "https://open.spotify.com/track/4msZzTP3dJlqmHRhUb4v3f"
     },
     {
+      "added_at": "2026-11-30 18:40:16",
+      "album": {
+        "name": "6 Dogs",
+        "url": "https://open.spotify.com/album/7MoQNK5aaepVd9ERN1bytY"
+      },
+      "artists": [
+        {
+          "name": "6 Dogs",
+          "url": "https://open.spotify.com/artist/3Ps6le7tj5BdNtdnfNgTU4"
+        }
+      ],
+      "duration_ms": 171906,
+      "name": "Faygo Dreams",
+      "url": "https://open.spotify.com/track/2BoeDIEzoS9diuyaqqVaDh"
+    },
+    {
       "added_at": "2026-11-27 17:25:59",
       "album": {
         "name": "Herstory",
@@ -41715,6 +41731,42 @@
       "duration_ms": 225919,
       "name": "BIG",
       "url": "https://open.spotify.com/track/7cyeGclH71MayOuQ7qtLFl"
+    },
+    {
+      "added_at": "2026-11-30 23:50:13",
+      "album": {
+        "name": "Rolling Stone",
+        "url": "https://open.spotify.com/album/15JnezogBxXXyURiWqNFMA"
+      },
+      "artists": [
+        {
+          "name": "Luci Gang",
+          "url": "https://open.spotify.com/artist/6bdK4VbII2XlfccYCeK47S"
+        },
+        {
+          "name": "HYOI",
+          "url": "https://open.spotify.com/artist/4sbejcT4ZvYQmTVfMGbGYG"
+        }
+      ],
+      "duration_ms": 155250,
+      "name": "TYPE SHI",
+      "url": "https://open.spotify.com/track/3pqAHyTDoKF5Q4voRgk75S"
+    },
+    {
+      "added_at": "2026-12-01 00:05:59",
+      "album": {
+        "name": "The Elephant",
+        "url": "https://open.spotify.com/album/1fML3Ns0a3fXw8A4Y7CPiK"
+      },
+      "artists": [
+        {
+          "name": "Ledbyher",
+          "url": "https://open.spotify.com/artist/4UDkTxtdr3HpZrDRu9727s"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "BIG WISH",
+      "url": "https://open.spotify.com/track/5SxXq68lRL2RHMkJ9LN92v"
     }
   ],
   "unique_name": "\ud835\ude5b\ud835\ude68\ud835\ude5d \ud835\ude63\ud835\ude59 \ud835\ude58\ud835\ude5d\ud835\ude65 \ud835\ude5f\ud835\ude62\ud835\ude68 ",

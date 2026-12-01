@@ -2,7 +2,7 @@
 
 ### [This Is Halestorm](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3M0Wek)
 
-> This is Halestorm\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 75 songs - 4 hr 46 min
 

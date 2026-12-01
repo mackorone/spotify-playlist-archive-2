@@ -2,7 +2,7 @@
 
 ### [This Is Jonas Brothers](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4iMvyE)
 
-> This is Jonas Brothers\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 58 songs - 2 hr 54 min
 

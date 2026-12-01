@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 
 > Nuovi brani di MACE,  Elisa, Anitta, Ele A, Mida, PAWSA, Santamarea e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 372,408 likes - 95 songs - 4 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 372,364 likes - 95 songs - 4 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Marika ₪ \(con Artie 5ive\)](https://open.spotify.com/track/0ZPxhcWqqH8k9v1QJDoFbM) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [Artie 5ive](https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF) | [SANGHA](https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD) | 3:11 |
+| 1 | [Marika \(con Artie 5ive\)](https://open.spotify.com/track/0ZPxhcWqqH8k9v1QJDoFbM) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [Artie 5ive](https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF) | [SANGHA](https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD) | 3:11 |
 | 2 | [Riguarda noi due](https://open.spotify.com/track/61tVNN5lRIPeG3JHykz11v) | [Elisa](https://open.spotify.com/artist/2ARH58Hit3yC6ziGdhma23) | [Kintsugi](https://open.spotify.com/album/61132QDUeWwZMUFcFqyMqc) | 3:52 |
 | 3 | [Touch & Go \(from GTAVI: The Album\)](https://open.spotify.com/track/1yLETwdfTloiwt0bSMb00T) | [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Touch & Go \(from GTAVI: The Album\)](https://open.spotify.com/album/0KxQQvDctOIi1NbRPRPhe7) | 2:25 |
 | 4 | [IHATEMYPHONE!](https://open.spotify.com/track/1Ur8fP2N2o0b07cNk0Enlq) | [Ele A](https://open.spotify.com/artist/2p8QkcgkfvIcUTpudqcqRM) | [26+4](https://open.spotify.com/album/3FwOIcNd3WrS0jef0pkreH) | 2:20 |

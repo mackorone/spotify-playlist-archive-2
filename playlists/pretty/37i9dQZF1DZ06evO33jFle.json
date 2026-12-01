@@ -1,12 +1,12 @@
 {
-  "description": "This is Jenni Rivera. The essential tracks, all in one playlist.",
-  "num_followers": 564526,
+  "description": "The essential tracks, all in one playlist.",
+  "num_followers": 564770,
   "original_name": "This Is Jenni Rivera",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awoZgAAAAAD/ZtGsuJ4LQqFpPzUPIxkg",
+  "snapshot_id": "awtrAAAAAADkxNnljm24ceqY6NCCziv/",
   "tracks": [
     {
       "added_at": null,
@@ -779,22 +779,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "La Misma Gran Se\u00f1ora",
-        "url": "https://open.spotify.com/album/4JckvbYfeoqro9OfNM87y5"
-      },
-      "artists": [
-        {
-          "name": "Jenni Rivera",
-          "url": "https://open.spotify.com/artist/5c4wQaXkNDqSOTjqX4ExAu"
-        }
-      ],
-      "duration_ms": 181813,
-      "name": "La Misma Gran Se\u00f1ora",
-      "url": "https://open.spotify.com/track/6GdKaRR9Rumxm8GTH3bg3N"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Homenaje a las Grandes",
         "url": "https://open.spotify.com/album/6XObfnPoT85f85nZMeOBLJ"
       },
@@ -807,6 +791,22 @@
       "duration_ms": 205100,
       "name": "A Escondidas",
       "url": "https://open.spotify.com/track/0njJNTZXtOq2sl7purYD6e"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "La Misma Gran Se\u00f1ora",
+        "url": "https://open.spotify.com/album/4JckvbYfeoqro9OfNM87y5"
+      },
+      "artists": [
+        {
+          "name": "Jenni Rivera",
+          "url": "https://open.spotify.com/artist/5c4wQaXkNDqSOTjqX4ExAu"
+        }
+      ],
+      "duration_ms": 181813,
+      "name": "La Misma Gran Se\u00f1ora",
+      "url": "https://open.spotify.com/track/6GdKaRR9Rumxm8GTH3bg3N"
     },
     {
       "added_at": null,

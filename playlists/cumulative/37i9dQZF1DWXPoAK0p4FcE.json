@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u0e2d\u0e34\u0e19\u0e14\u0e35\u0e49\u0e17\u0e35\u0e48\u0e1b\u0e31\u0e07 \u0e15\u0e49\u0e2d\u0e07\u0e1f\u0e31\u0e07\u0e2d\u0e34\u0e19\u0e14\u0e35\u0e49\u0e28\u0e32\u0e2a\u0e15\u0e23\u0e4c! \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: Blackbeans",
+  "description": "\u0e2d\u0e34\u0e19\u0e14\u0e35\u0e49\u0e17\u0e35\u0e48\u0e1b\u0e31\u0e07 \u0e15\u0e49\u0e2d\u0e07\u0e1f\u0e31\u0e07\u0e2d\u0e34\u0e19\u0e14\u0e35\u0e49\u0e28\u0e32\u0e2a\u0e15\u0e23\u0e4c! \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: loserpop",
   "name": "\u0e2d\u0e34\u0e19\u0e14\u0e35\u0e49\u0e28\u0e32\u0e2a\u0e15\u0e23\u0e4c Indieology",
   "tracks": [
     {
@@ -88,7 +88,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 169500,
       "name": "Angel",
       "url": "https://open.spotify.com/track/40xe67pm9qIBfpCmN54dm9"
@@ -552,6 +552,28 @@
       "duration_ms": 263636,
       "name": "Thank You",
       "url": "https://open.spotify.com/track/5CymAewij8lB7VgdhovfZ0"
+    },
+    {
+      "album": {
+        "name": "Trip",
+        "url": "https://open.spotify.com/album/2KJMyweSpKCHty9diQEYIL"
+      },
+      "artists": [
+        {
+          "name": "loserpop",
+          "url": "https://open.spotify.com/artist/4BI5Vr4SPJSKI0ofzhlsLV"
+        },
+        {
+          "name": "SCRUBB",
+          "url": "https://open.spotify.com/artist/3zSMaWnvUzyNlOW0Tj2s4N"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 303636,
+      "name": "Trip",
+      "url": "https://open.spotify.com/track/21ZrZNVs5O7QmebYR0q7b8"
     },
     {
       "album": {
@@ -1306,6 +1328,24 @@
       "duration_ms": 253000,
       "name": "\u0e14\u0e27\u0e07\u0e14\u0e32\u0e27",
       "url": "https://open.spotify.com/track/057fM9Lihc7TEQB26j5OGM"
+    },
+    {
+      "album": {
+        "name": "\u0e14\u0e27\u0e07\u0e14\u0e32\u0e27\u0e41\u0e2b\u0e48\u0e07\u0e23\u0e31\u0e01",
+        "url": "https://open.spotify.com/album/70418WtsP84XCMocNb6c6R"
+      },
+      "artists": [
+        {
+          "name": "Newery",
+          "url": "https://open.spotify.com/artist/2ztuZ95DKP7O7DDAxCKYen"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273000,
+      "name": "\u0e14\u0e27\u0e07\u0e14\u0e32\u0e27\u0e41\u0e2b\u0e48\u0e07\u0e23\u0e31\u0e01",
+      "url": "https://open.spotify.com/track/3DizXflSx3dC4fl8fyu3h8"
     },
     {
       "album": {
@@ -2343,6 +2383,24 @@
     },
     {
       "album": {
+        "name": "\u0e23\u0e31\u0e01\u0e2b\u0e19\u0e48\u0e2d\u0e22 (Started)",
+        "url": "https://open.spotify.com/album/5muEx1to2rKKhKDg25h6S0"
+      },
+      "artists": [
+        {
+          "name": "PURPEECH",
+          "url": "https://open.spotify.com/artist/3xlC7Dw0uiwprXDHCU9SAu"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264000,
+      "name": "\u0e23\u0e31\u0e01\u0e2b\u0e19\u0e48\u0e2d\u0e22 (Started)",
+      "url": "https://open.spotify.com/track/2C8MUBnz1Yjdpa5mHXoZCu"
+    },
+    {
+      "album": {
         "name": "Yesterday's Town",
         "url": "https://open.spotify.com/album/2M1M2ILdah6R0VsHA65ePI"
       },
@@ -3032,7 +3090,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 227195,
       "name": "\u0e40\u0e18\u0e2d\u0e25\u0e47\u0e2d\u0e01\u0e21\u0e07",
       "url": "https://open.spotify.com/track/3DijwmPhyq5dx6QM4kYtTS"
@@ -3068,7 +3126,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 290480,
       "name": "\u0e40\u0e1a\u0e25\u0e2d\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e0a\u0e31\u0e14\u0e40\u0e08\u0e19",
       "url": "https://open.spotify.com/track/1x6FUEXXdbGF8vnVlhFo85"
@@ -3371,6 +3429,24 @@
     },
     {
       "album": {
+        "name": "\u0e40\u0e2b\u0e25\u0e37\u0e2d\u0e40\u0e1e\u0e35\u0e22\u0e07\u0e19\u0e49\u0e33\u0e15\u0e32 (Still)",
+        "url": "https://open.spotify.com/album/2Owk8P2a8sq6pHALgDP749"
+      },
+      "artists": [
+        {
+          "name": "LEMONY",
+          "url": "https://open.spotify.com/artist/5cetvYPbzGsnkRZdL4hre2"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219903,
+      "name": "\u0e40\u0e2b\u0e25\u0e37\u0e2d\u0e40\u0e1e\u0e35\u0e22\u0e07\u0e19\u0e49\u0e33\u0e15\u0e32 (Still)",
+      "url": "https://open.spotify.com/track/3aC89xDVpVaWO1bsyB2ve9"
+    },
+    {
+      "album": {
         "name": "\u0e40\u0e2b\u0e47\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e40\u0e18\u0e2d\u0e41\u0e25\u0e49\u0e27\u0e2d\u0e22\u0e32\u0e01\u0e41\u0e15\u0e48\u0e07\u0e07\u0e32\u0e19",
         "url": "https://open.spotify.com/album/79fOgqBPYeDSoawbxZ4Ss4"
       },
@@ -3580,7 +3656,7 @@
       ],
       "date_added": "2025-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 194000,
       "name": "\u0e42\u0e1b\u0e23\u0e14\u0e2d\u0e2d\u0e01\u0e44\u0e1b\u0e08\u0e32\u0e01\u0e1d\u0e31\u0e19 (sweet nightmare)",
       "url": "https://open.spotify.com/track/5oWSGGdlWExRTL0PEMlJTU"

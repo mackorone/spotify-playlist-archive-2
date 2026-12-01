@@ -1,12 +1,12 @@
 {
   "description": "Tu lista favorita de Bachata \u2764\ufe0f Cover: Romeo Santos & Prince Royce",
-  "num_followers": 1784377,
+  "num_followers": 1784175,
   "original_name": "Bachata Lovers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAL0gM74r5yKk2Ia0H52yNqlsZVk2",
+  "snapshot_id": "AAAAADEUJr1Zi3zXHJj+J+kAMW8YfOFh",
   "tracks": [
     {
       "added_at": "2026-11-20 05:01:19",
@@ -471,6 +471,22 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
+        "name": "Don Juan",
+        "url": "https://open.spotify.com/album/3Fk8yQvPlCHgwR2pNhEIRA"
+      },
+      "artists": [
+        {
+          "name": "Maluma",
+          "url": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
+        }
+      ],
+      "duration_ms": 185734,
+      "name": "Procura",
+      "url": "https://open.spotify.com/track/2RXrX4BuyEPmmRCNzIJsYQ"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
         "name": "Ya No Queda Nada",
         "url": "https://open.spotify.com/album/7dTbYW1mLWMgnBM7QBdizE"
       },
@@ -487,22 +503,6 @@
       "duration_ms": 194430,
       "name": "Ya No Queda Nada",
       "url": "https://open.spotify.com/track/3GuJ8gUo2a81wxCVHyUL0w"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
-        "name": "Don Juan",
-        "url": "https://open.spotify.com/album/3Fk8yQvPlCHgwR2pNhEIRA"
-      },
-      "artists": [
-        {
-          "name": "Maluma",
-          "url": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
-        }
-      ],
-      "duration_ms": 185734,
-      "name": "Procura",
-      "url": "https://open.spotify.com/track/2RXrX4BuyEPmmRCNzIJsYQ"
     },
     {
       "added_at": "2026-11-20 05:01:19",
@@ -763,6 +763,22 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
+        "name": "Midnight Confessions",
+        "url": "https://open.spotify.com/album/6BEAJJ5WC70dfDIoqBHurP"
+      },
+      "artists": [
+        {
+          "name": "Wilven Bello",
+          "url": "https://open.spotify.com/artist/6cJpv2M7hjes1BxCIfqq8B"
+        }
+      ],
+      "duration_ms": 234431,
+      "name": "El Amante",
+      "url": "https://open.spotify.com/track/75o9TCfKzMTpNJ5QrHvrdj"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
         "name": "El Coraz\u00f3n No Perdona",
         "url": "https://open.spotify.com/album/55Iw0VQa08ashyxD8U8VOY"
       },
@@ -783,22 +799,6 @@
       "duration_ms": 196554,
       "name": "El Coraz\u00f3n No Perdona",
       "url": "https://open.spotify.com/track/3xeKYApzfxkhvoBJmCZGwa"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
-        "name": "Midnight Confessions",
-        "url": "https://open.spotify.com/album/6BEAJJ5WC70dfDIoqBHurP"
-      },
-      "artists": [
-        {
-          "name": "Wilven Bello",
-          "url": "https://open.spotify.com/artist/6cJpv2M7hjes1BxCIfqq8B"
-        }
-      ],
-      "duration_ms": 234431,
-      "name": "El Amante",
-      "url": "https://open.spotify.com/track/75o9TCfKzMTpNJ5QrHvrdj"
     },
     {
       "added_at": "2026-11-20 05:01:19",
@@ -871,6 +871,26 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
+        "name": "Mismo Error",
+        "url": "https://open.spotify.com/album/0PwT45LwSSgOk93unwJGxz"
+      },
+      "artists": [
+        {
+          "name": "Mr. Don",
+          "url": "https://open.spotify.com/artist/12YP3RGVLp3c36Zi6lFRtR"
+        },
+        {
+          "name": "DerekVinci",
+          "url": "https://open.spotify.com/artist/7du7SizqDeaP96ds19p1yu"
+        }
+      ],
+      "duration_ms": 199247,
+      "name": "Mismo Error",
+      "url": "https://open.spotify.com/track/0R2wIS2XiKpiSz9RubneBP"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
         "name": "La Rueda",
         "url": "https://open.spotify.com/album/4wOmtNiEwFgpJkMqpPvw2k"
       },
@@ -883,22 +903,6 @@
       "duration_ms": 235500,
       "name": "La Rueda",
       "url": "https://open.spotify.com/track/1IhFRotuBhS4jJGxfk10LR"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
-        "name": "Solo",
-        "url": "https://open.spotify.com/album/0v93cVeuek2BnhTDbLRcGa"
-      },
-      "artists": [
-        {
-          "name": "mhtresuno",
-          "url": "https://open.spotify.com/artist/1S1AhqtlhBuOTsEaM1kAOQ"
-        }
-      ],
-      "duration_ms": 190240,
-      "name": "Solo",
-      "url": "https://open.spotify.com/track/7drxsX64tVAdhqkfa3B0D1"
     }
   ],
   "unique_name": "Bachata Lovers",

@@ -1,12 +1,12 @@
 {
   "description": "Daj si\u0119 otuli\u0107 ciep\u0142ym brzmieniom \u2744\ufe0f\u2615",
-  "num_followers": 346813,
+  "num_followers": 346874,
   "original_name": "Zimowy chill",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAN5q5z0UYxeXAvkRz3HOfKi9S38j",
+  "snapshot_id": "AAAAAKlh8HDOUvazsVYLGArsOevqqJTQ",
   "tracks": [
     {
       "added_at": "2026-11-21 23:00:04",
@@ -855,6 +855,22 @@
     {
       "added_at": "2026-11-21 23:00:04",
       "album": {
+        "name": "Nast\u0119pny prosz\u0119",
+        "url": "https://open.spotify.com/album/54YQmIx2vjYKMMTi0e0SNn"
+      },
+      "artists": [
+        {
+          "name": "Sylwia Grzeszczak",
+          "url": "https://open.spotify.com/artist/2TRVhYMkHV4jwB92R3McaS"
+        }
+      ],
+      "duration_ms": 164915,
+      "name": "Nast\u0119pny prosz\u0119",
+      "url": "https://open.spotify.com/track/6Tps1gh9OaN7XerstTIEAi"
+    },
+    {
+      "added_at": "2026-11-21 23:00:04",
+      "album": {
         "name": "daj mi znak",
         "url": "https://open.spotify.com/album/5crKBVQ9Tp0yMZJrgDCNG7"
       },
@@ -883,22 +899,6 @@
       "duration_ms": 262896,
       "name": "FF",
       "url": "https://open.spotify.com/track/5WJSOTl4LAuEipWkTMPSYo"
-    },
-    {
-      "added_at": "2026-11-21 23:00:04",
-      "album": {
-        "name": "Nast\u0119pny prosz\u0119",
-        "url": "https://open.spotify.com/album/54YQmIx2vjYKMMTi0e0SNn"
-      },
-      "artists": [
-        {
-          "name": "Sylwia Grzeszczak",
-          "url": "https://open.spotify.com/artist/2TRVhYMkHV4jwB92R3McaS"
-        }
-      ],
-      "duration_ms": 164915,
-      "name": "Nast\u0119pny prosz\u0119",
-      "url": "https://open.spotify.com/track/6Tps1gh9OaN7XerstTIEAi"
     },
     {
       "added_at": "2026-11-21 23:00:04",

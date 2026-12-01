@@ -1,12 +1,12 @@
 {
-  "description": "2023",
+  "description": "",
   "num_followers": 0,
   "original_name": "white girl indie",
   "owner": {
     "name": "Evan",
     "url": "https://open.spotify.com/user/sn313e4ludhgj8lelf5kmxk1l"
   },
-  "snapshot_id": "AAAA/x6V/RDxFodRM31mQKVADo4CKNdD",
+  "snapshot_id": "AAABAS15etTolnHOhEFm1DIm5wkNrY8x",
   "tracks": [
     {
       "added_at": "2021-12-01 17:59:34",
@@ -2283,6 +2283,22 @@
       "duration_ms": 178334,
       "name": "WALLFLOWER",
       "url": "https://open.spotify.com/track/20cre5t6pqsZPCF794uJpT"
+    },
+    {
+      "added_at": "2026-11-30 16:50:24",
+      "album": {
+        "name": "Creature Songs EP",
+        "url": "https://open.spotify.com/album/7HVdYVFbPoR0ILDyKYXemR"
+      },
+      "artists": [
+        {
+          "name": "Wolf Alice",
+          "url": "https://open.spotify.com/artist/3btzEQD6sugImIHPMRgkwV"
+        }
+      ],
+      "duration_ms": 160747,
+      "name": "Moaning Lisa Smile",
+      "url": "https://open.spotify.com/track/7viqrQhPnl3YYgXwMoGtI3"
     }
   ],
   "unique_name": "white girl indie",

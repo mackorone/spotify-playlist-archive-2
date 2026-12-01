@@ -2,7 +2,7 @@
 
 ### [This Is Willie Nelson](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3v06CA)
 
-> This is Willie Nelson\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 139 songs - 7 hr 52 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Harold Melvin & The Blue Notes](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2mDwdN)
 
-> This is Harold Melvin & The Blue Notes\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 115 songs - 8 hr 38 min
 

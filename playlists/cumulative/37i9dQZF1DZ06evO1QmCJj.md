@@ -2,7 +2,7 @@
 
 ### [This Is Lola Indigo](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1QmCJj)
 
-> This is Lola Indigo\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 118 songs - 6 hr 0 min
 

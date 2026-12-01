@@ -1,13 +1,29 @@
 {
   "description": "Playlist",
-  "num_followers": 18161,
+  "num_followers": 18159,
   "original_name": "Nice Guys | 24/7 Radio",
   "owner": {
     "name": "Nice Guys",
     "url": "https://open.spotify.com/user/vns8t2j9vmjlada5b8ximt9jc"
   },
-  "snapshot_id": "AAAMo5I7IsGhHBQSZY3Da0bZnLShX0OO",
+  "snapshot_id": "AAAMpkw3N5dvJ9m4oxxjOwC2wG94vji2",
   "tracks": [
+    {
+      "added_at": "2026-12-01 08:42:44",
+      "album": {
+        "name": "Soliloquy",
+        "url": "https://open.spotify.com/album/0UO3MF90mlDKvNfwVXODub"
+      },
+      "artists": [
+        {
+          "name": "Marcoca",
+          "url": "https://open.spotify.com/artist/4gGuwY7KzJNNyA0JMlMvt4"
+        }
+      ],
+      "duration_ms": 290425,
+      "name": "Hold Me. Keep Me. Maybe",
+      "url": "https://open.spotify.com/track/4QGZUXY3ZyHxOAfeHswxqd"
+    },
     {
       "added_at": "2026-11-18 13:57:04",
       "album": {
@@ -27,30 +43,6 @@
       "duration_ms": 192000,
       "name": "SPOTLIGHT",
       "url": "https://open.spotify.com/track/2Tij80IPqw8XyrRf1XKdw5"
-    },
-    {
-      "added_at": "2026-11-18 13:57:18",
-      "album": {
-        "name": "Honey",
-        "url": "https://open.spotify.com/album/58IsSDShuLgWD1fKwN6fBy"
-      },
-      "artists": [
-        {
-          "name": "Orange Ave.",
-          "url": "https://open.spotify.com/artist/5YZMQEjXLXrcwEk6izwbRC"
-        },
-        {
-          "name": "RAWLS",
-          "url": "https://open.spotify.com/artist/4snmVzzhbxuiYUHmWoafdJ"
-        },
-        {
-          "name": "Matthew Mozingo",
-          "url": "https://open.spotify.com/artist/7xlnEmLNtGEHUiwGH9n0aw"
-        }
-      ],
-      "duration_ms": 167477,
-      "name": "Honey",
-      "url": "https://open.spotify.com/track/0NCQaHBshN7apWZbG65ctB"
     },
     {
       "added_at": "2026-11-26 12:29:14",
@@ -131,6 +123,30 @@
       "duration_ms": 258483,
       "name": "Someone's Alibi",
       "url": "https://open.spotify.com/track/2dpLg4IEt83P49573MuvkO"
+    },
+    {
+      "added_at": "2026-11-18 13:57:18",
+      "album": {
+        "name": "Honey",
+        "url": "https://open.spotify.com/album/58IsSDShuLgWD1fKwN6fBy"
+      },
+      "artists": [
+        {
+          "name": "Orange Ave.",
+          "url": "https://open.spotify.com/artist/5YZMQEjXLXrcwEk6izwbRC"
+        },
+        {
+          "name": "RAWLS",
+          "url": "https://open.spotify.com/artist/4snmVzzhbxuiYUHmWoafdJ"
+        },
+        {
+          "name": "Matthew Mozingo",
+          "url": "https://open.spotify.com/artist/7xlnEmLNtGEHUiwGH9n0aw"
+        }
+      ],
+      "duration_ms": 167477,
+      "name": "Honey",
+      "url": "https://open.spotify.com/track/0NCQaHBshN7apWZbG65ctB"
     },
     {
       "added_at": "2026-09-25 08:26:38",

@@ -2,7 +2,7 @@
 
 ### [This Is Sly & The Family Stone](https://open.spotify.com/playlist/37i9dQZF1DZ06evO39ni9i)
 
-> This is Sly & The Family Stone\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 72 songs - 4 hr 22 min
 

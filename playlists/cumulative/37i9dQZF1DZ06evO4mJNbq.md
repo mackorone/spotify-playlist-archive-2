@@ -2,7 +2,7 @@
 
 ### [This Is Zolita](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4mJNbq)
 
-> This is Zolita\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 51 songs - 2 hr 31 min
 

@@ -2,7 +2,7 @@
 
 ### [This Is Pedro Suárez\-Vértiz](https://open.spotify.com/playlist/37i9dQZF1DZ06evO25rPSy)
 
-> This is Pedro Suárez\-Vértiz\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 72 songs - 4 hr 56 min
 

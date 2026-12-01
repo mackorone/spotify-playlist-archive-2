@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-07-04",
-  "description": "This is Natania. The essential tracks, all in one playlist.",
+  "description": "The essential tracks, all in one playlist.",
   "name": "This Is Natania",
   "tracks": [
     {
@@ -192,7 +192,7 @@
       ],
       "date_added": "2025-07-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 165738,
       "name": "Fitness",
       "url": "https://open.spotify.com/track/7Hz9M33j7cRKqTtr0PRn0w"

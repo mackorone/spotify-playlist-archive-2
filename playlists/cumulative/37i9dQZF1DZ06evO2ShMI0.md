@@ -2,7 +2,7 @@
 
 ### [This Is Los Enanitos Verdes](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2ShMI0)
 
-> This is Los Enanitos Verdes\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 80 songs - 5 hr 14 min
 

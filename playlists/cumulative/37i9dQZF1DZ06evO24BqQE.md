@@ -2,7 +2,7 @@
 
 ### [This Is BNXN](https://open.spotify.com/playlist/37i9dQZF1DZ06evO24BqQE)
 
-> This is BNXN\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 70 songs - 3 hr 29 min
 

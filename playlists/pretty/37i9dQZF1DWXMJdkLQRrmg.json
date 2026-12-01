@@ -1,6 +1,6 @@
 {
   "description": "Rock unplugged. ",
-  "num_followers": 371706,
+  "num_followers": 371725,
   "original_name": "Stripped Down",
   "owner": {
     "name": "Spotify",
@@ -659,6 +659,26 @@
     {
       "added_at": "2024-07-05 19:40:49",
       "album": {
+        "name": "Spotify Singles",
+        "url": "https://open.spotify.com/album/6XI7j88Hmfye0TXQgp0DcU"
+      },
+      "artists": [
+        {
+          "name": "Dennis Lloyd",
+          "url": "https://open.spotify.com/artist/3EOEK57CV77D4ovYVcmiyt"
+        },
+        {
+          "name": "Tom Morello",
+          "url": "https://open.spotify.com/artist/74NBPbyyftqJ4SpDZ4c1Ed"
+        }
+      ],
+      "duration_ms": 259188,
+      "name": "Like A Stone (feat. Tom Morello) - Recorded at Electric Lady Studios NYC",
+      "url": "https://open.spotify.com/track/6bbEWtu7bQtl5a5cZStE0z"
+    },
+    {
+      "added_at": "2024-07-05 19:40:49",
+      "album": {
         "name": "Nothing Matters (Acoustic)",
         "url": "https://open.spotify.com/album/6AhAFk2kmCi42LgIND7KHW"
       },
@@ -687,26 +707,6 @@
       "duration_ms": 174124,
       "name": "Can You Hear Me - Acoustic",
       "url": "https://open.spotify.com/track/1G05yZ8DZmh8V0pm58XsqZ"
-    },
-    {
-      "added_at": "2024-07-05 19:40:49",
-      "album": {
-        "name": "Spotify Singles",
-        "url": "https://open.spotify.com/album/6XI7j88Hmfye0TXQgp0DcU"
-      },
-      "artists": [
-        {
-          "name": "Dennis Lloyd",
-          "url": "https://open.spotify.com/artist/3EOEK57CV77D4ovYVcmiyt"
-        },
-        {
-          "name": "Tom Morello",
-          "url": "https://open.spotify.com/artist/74NBPbyyftqJ4SpDZ4c1Ed"
-        }
-      ],
-      "duration_ms": 259188,
-      "name": "Like A Stone (feat. Tom Morello) - Recorded at Electric Lady Studios NYC",
-      "url": "https://open.spotify.com/track/6bbEWtu7bQtl5a5cZStE0z"
     },
     {
       "added_at": "2024-07-05 19:40:49",
@@ -827,26 +827,18 @@
     {
       "added_at": "2024-07-05 19:40:49",
       "album": {
-        "name": "You Oughta Know (feat. Duomo & Kroma Strings)",
-        "url": "https://open.spotify.com/album/4TUEOyHzjvIWimTmQWiG6V"
+        "name": "Come As You Are: A 20th Anniversary Tribute To Nirvana's 'Nevermind'",
+        "url": "https://open.spotify.com/album/6wH7HefOOBklVc52eseJXo"
       },
       "artists": [
         {
-          "name": "Alanis Morissette",
-          "url": "https://open.spotify.com/artist/6ogn9necmbUdCppmNnGOdi"
-        },
-        {
-          "name": "Duomo",
-          "url": "https://open.spotify.com/artist/5dhbc8LcvYmiI2CQhByaBR"
-        },
-        {
-          "name": "Kroma Strings",
-          "url": "https://open.spotify.com/artist/46YYq1tBAbtXp6jB3B3ig3"
+          "name": "Civil Twilight",
+          "url": "https://open.spotify.com/artist/6i4aN0I3l7uldsLTjbZOF8"
         }
       ],
-      "duration_ms": 247899,
-      "name": "You Oughta Know (feat. Duomo & Kroma Strings)",
-      "url": "https://open.spotify.com/track/6NdaAfnKGJ5Z7KFrhHrYr2"
+      "duration_ms": 258706,
+      "name": "Come As You Are",
+      "url": "https://open.spotify.com/track/5CBTQ8PLW3A5puBplpqHyX"
     },
     {
       "added_at": "2024-07-05 19:40:49",
@@ -867,18 +859,26 @@
     {
       "added_at": "2024-07-05 19:40:49",
       "album": {
-        "name": "Come As You Are: A 20th Anniversary Tribute To Nirvana's 'Nevermind'",
-        "url": "https://open.spotify.com/album/6wH7HefOOBklVc52eseJXo"
+        "name": "You Oughta Know (feat. Duomo & Kroma Strings)",
+        "url": "https://open.spotify.com/album/4TUEOyHzjvIWimTmQWiG6V"
       },
       "artists": [
         {
-          "name": "Civil Twilight",
-          "url": "https://open.spotify.com/artist/6i4aN0I3l7uldsLTjbZOF8"
+          "name": "Alanis Morissette",
+          "url": "https://open.spotify.com/artist/6ogn9necmbUdCppmNnGOdi"
+        },
+        {
+          "name": "Duomo",
+          "url": "https://open.spotify.com/artist/5dhbc8LcvYmiI2CQhByaBR"
+        },
+        {
+          "name": "Kroma Strings",
+          "url": "https://open.spotify.com/artist/46YYq1tBAbtXp6jB3B3ig3"
         }
       ],
-      "duration_ms": 258706,
-      "name": "Come As You Are",
-      "url": "https://open.spotify.com/track/5CBTQ8PLW3A5puBplpqHyX"
+      "duration_ms": 247899,
+      "name": "You Oughta Know (feat. Duomo & Kroma Strings)",
+      "url": "https://open.spotify.com/track/6NdaAfnKGJ5Z7KFrhHrYr2"
     },
     {
       "added_at": "2024-07-05 19:40:49",

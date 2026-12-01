@@ -2,7 +2,7 @@
 
 ### [This Is Los Primos del Este](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pk81i)
 
-> This is Los Primos del Este\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 111 songs - 5 hr 24 min
 

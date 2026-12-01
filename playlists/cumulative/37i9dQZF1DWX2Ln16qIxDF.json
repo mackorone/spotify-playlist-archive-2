@@ -7167,6 +7167,24 @@
     },
     {
       "album": {
+        "name": "Si Caminas Solo..",
+        "url": "https://open.spotify.com/album/6TYwNPMbibPwCT13NGWtD8"
+      },
+      "artists": [
+        {
+          "name": "LIT killah",
+          "url": "https://open.spotify.com/artist/1vqR17Iv8VFdzure1TAXEq"
+        }
+      ],
+      "date_added": "2026-11-30",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159272,
+      "name": "DIME",
+      "url": "https://open.spotify.com/track/0yVaIsAhzv11h9TrQhA3xJ"
+    },
+    {
+      "album": {
         "name": "La Champions Liga",
         "url": "https://open.spotify.com/album/62CXOSLSYEgIUONJ8Mu9gm"
       },
@@ -24850,7 +24868,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 123000,
       "name": "Te Gustan Villeros",
       "url": "https://open.spotify.com/track/1iaG7y15lWAQJ7m5h0Bl7s"

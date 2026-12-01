@@ -2,7 +2,7 @@
 
 ### [This Is Yoss Bones](https://open.spotify.com/playlist/37i9dQZF1DZ06evO0sej1C)
 
-> This is Yoss Bones\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 130 songs - 7 hr 33 min
 

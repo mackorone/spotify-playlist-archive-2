@@ -4,7 +4,7 @@
 
 > Frisse Nederlandse pop\. Cover: Mart Hoogkamer & Jennifer
 
-1,551 songs - 3 day 2 hr 9 min
+1,553 songs - 3 day 2 hr 15 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -275,6 +275,7 @@
 | [Dankzij jou](https://open.spotify.com/track/5AHmMKPAxxK4OYEm1tcqwN) | [Dyde](https://open.spotify.com/artist/4KDbJoYj56Kf3KSpZYWEUu) | [Dankzij jou](https://open.spotify.com/album/1LmlSb0tOnjjLl5O249XMi) | 3:16 | 2025-12-18 | 2026-02-13 |
 | [Dans Alleen](https://open.spotify.com/track/4CKTU5XTIZkte54otjUUHl) | [Femme](https://open.spotify.com/artist/4xHoGYm3KcnoF0xBnUdk3z), [JAPS](https://open.spotify.com/artist/35yw9wvihj0hYFXfhRPZqc) | [Dans Alleen](https://open.spotify.com/album/5ItDnWqkTGUzyyGHFvpsnm) | 2:34 | 2024-02-22 | 2024-05-10 |
 | [Dans Alleen](https://open.spotify.com/track/0KRhxFEfJP8R4Q8dmVsjaV) | [Tomson](https://open.spotify.com/artist/4OcAOYzLAiGREe0stWTGXp) | [Dans Alleen](https://open.spotify.com/album/7avUGmXbUaHSps49aQ0Zyo) | 3:31 | 2023-04-13 | 2023-06-16 |
+| [Dans In Het Donker](https://open.spotify.com/track/5xxHucMAaBDReKDTNIlTzt) | [VALERIE](https://open.spotify.com/artist/5ezjMqj9XmWro3bbvSP4qe) | [Dans In Het Donker](https://open.spotify.com/album/0oQbCEl1yCeL6yeEcC5cLt) | 2:40 | 2026-11-30 |  |
 | [Dans Je Toch Met Mij](https://open.spotify.com/track/7bxx1OY6p8RqPkpDLa7FEc) | [Mathilde Bloom](https://open.spotify.com/artist/3BueSYVwTJWgJMCRwpT3xM) | [Dans Je Toch Met Mij](https://open.spotify.com/album/26b69aI5w4vQcWwpmIQOin) | 2:56 | 2026-06-18 | 2026-08-28 |
 | [Dans Op Het Mes](https://open.spotify.com/track/2Mog5P8QZ9tnFq5uDm3T8w) | [jet van der steen](https://open.spotify.com/artist/60bPC311AlvVdIzqQZyeHo) | [Dans Op Het Mes](https://open.spotify.com/album/4HlJBGJa7nEs3GOhsD4B9w) | 2:57 | 2023-11-02 | 2024-03-08 |
 | [Dansen In Het Donker](https://open.spotify.com/track/0m0Q9ty4ISWgeYDuWqk3Ne) | [Juwls](https://open.spotify.com/artist/67cmXGFZvxiqudiEBJnr75) | [Dansen In Het Donker](https://open.spotify.com/album/6qXcyBnTbcX78WcGny0ZUI) | 2:51 | 2023-08-17 | 2023-11-10 |
@@ -1301,6 +1302,7 @@
 | [Tussendoor](https://open.spotify.com/track/5ejOlSH4f8M5Tqrisvjpsz) | [Acda en de Munnik](https://open.spotify.com/artist/040Fqhc0l7a4MPeDx6cneh) | [Tussendoor](https://open.spotify.com/album/1uiD722Lty54S0hMv6DAXS) | 3:05 | 2023-09-21 | 2024-02-09 |
 | [Twee April](https://open.spotify.com/track/10rCGIyamWa3yexM04sbn4) | [jet van der steen](https://open.spotify.com/artist/60bPC311AlvVdIzqQZyeHo) | [Twee April](https://open.spotify.com/album/5cb4HDdBuwwVSE4Mkj6Ceh) | 2:25 | 2024-09-05 | 2024-11-29 |
 | [Twee Mensen](https://open.spotify.com/track/4NdmsDZaXcdafzpqanIreO) | [Gotu Jim](https://open.spotify.com/artist/5rpTehBPpr3mo7L0ZDZhrQ), [Jacob Dubbel](https://open.spotify.com/artist/4Lp0MmnChBCtuK7HIYO3Jn), [Grote Komeet](https://open.spotify.com/artist/7LYfZxjkhw2zHu56dEhzG6) | [Twee Mensen](https://open.spotify.com/album/2Zm0J1I4wFU87tALfr7HYr) | 4:42 | 2026-06-25 | 2026-08-21 |
+| [Twee Vreemden](https://open.spotify.com/track/4Q1h1IS66pGZoflJuAYSxr) | [Liv Webbers](https://open.spotify.com/artist/74he4SuOzyeqs99TYxvXcT) | [Twee Vreemden](https://open.spotify.com/album/1Ql91DQe3nlKMf4gbGvwjA) | 3:17 | 2026-11-30 |  |
 | [Tweede plaats](https://open.spotify.com/track/6iqeSHQx1ncY31OwZ5ahIE) | [Tessa June](https://open.spotify.com/artist/67UrL3cZJQ2WhwqdikarKk) | [Tweede plaats](https://open.spotify.com/album/22Duxq6izqd9qB91UnXubl) | 2:49 | 2024-09-12 | 2024-11-29 |
 | [Tweedehands](https://open.spotify.com/track/6WIDTTNVtn6u93JT6hYBUK) | [Joost](https://open.spotify.com/artist/6s5ubAp65wXoTZefE01RNR) | [Tweedehands](https://open.spotify.com/album/6kB1Fzxta2yUSkouT9nBwG) | 2:19 | 2025-10-09 | 2025-10-17 |
 | [Tweeling](https://open.spotify.com/track/0K6NoPuA8DDFTduY5301rV) | [Stenfert](https://open.spotify.com/artist/7nfwBKWMnPY7FJZQwh1wq8) | [Tweeling](https://open.spotify.com/album/2SoOLLKqw2N5JUXn0UGsaX) | 2:30 | 2024-03-14 | 2024-06-14 |

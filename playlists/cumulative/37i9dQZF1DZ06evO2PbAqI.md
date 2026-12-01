@@ -2,7 +2,7 @@
 
 ### [This Is Lacuna Coil](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2PbAqI)
 
-> This is Lacuna Coil\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 65 songs - 4 hr 21 min
 

@@ -4,7 +4,7 @@
 
 > aLex vs aLex its barking season <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack ft Heathers & Sammie Pearson here\~</a>
 
-4,097 songs - 9 day 8 hr 55 min
+4,099 songs - 9 day 9 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -355,6 +355,7 @@
 | [be the girl!](https://open.spotify.com/track/1jHNzk2mWZ8VnGcVewl4Nn) | [hemlocke springs](https://open.spotify.com/artist/52PdgUJOjvS6Mpmjy1SAlx) | [the apple tree under the sea](https://open.spotify.com/album/3td33YbrUND8jvdarSmgmR) | 5:33 | 2026-05-29 | 2026-06-30 |
 | [be with me](https://open.spotify.com/track/1MFMvLrLiTtql0UaU2hQpH) | [boy pablo](https://open.spotify.com/artist/7wbkl3zgDZEoZer357mVIw) | [leave me alone!](https://open.spotify.com/album/2g78iGCld3pA6KRbz6wWIV) | 4:06 | 2020-09-25 | 2020-12-04 |
 | [Be With U \(feat\. DETO BLACK\)](https://open.spotify.com/track/3AzfXSz7wBlTCHovkU8uCk) | [Coco & Clair Clair](https://open.spotify.com/artist/5FkMS3KgG0cjiRm250NFTJ), [DETO BLACK](https://open.spotify.com/artist/2Hgj50QKDLwDTRjb42hRIT) | [Sexy](https://open.spotify.com/album/3KMEvR3Z94dD31r3CEyoiq) | 3:09 | 2022-11-04 | 2022-12-24 |
+| [Be Your USA](https://open.spotify.com/track/2v3wrFuzJTGl9e4seco6n4) | [Finn Keane](https://open.spotify.com/artist/2IRRnJ7AkcLnqMX8jvQqrW), [Iiris](https://open.spotify.com/artist/3Y10Y3MuSy0W1ACvSQwTJv) | [Be Your USA](https://open.spotify.com/album/6iSlPHQkWNc6HSyNXUKoJw) | 2:53 | 2026-12-01 |  |
 | [Beach Boy](https://open.spotify.com/track/7AEWEYnWHPqXTExnIfxzsT) | [BENEE](https://open.spotify.com/artist/0Cp8WN4V8Tu4QJQwCN5Md4) | [Beach Boy](https://open.spotify.com/album/4u5BWJputhCmihtUEWQ3ll) | 3:12 | 2022-02-11 | 2022-03-18 |
 | [Beach Chair](https://open.spotify.com/track/6iyNRQsrrbqQ9IEJsq5t0U) | [Medium Build](https://open.spotify.com/artist/3C6wmSgnZuqxVQyBWujBsn) | [Country](https://open.spotify.com/album/6DUyohk95eun9LArJtHyF7) | 3:55 | 2024-04-05 | 2024-10-26 |
 | [Beaches](https://open.spotify.com/track/0lko8s8up1bZSqctfuoPKj) | [beabadoobee](https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB) | [Beaches](https://open.spotify.com/album/6ivfrPVGf3VU5uQ5SAHY66) | 3:50 | 2024-08-07 | 2025-01-18 |
@@ -1846,6 +1847,7 @@
 | [Images of Love](https://open.spotify.com/track/3hwcyPxCMgnYwhgAPJye4r) | [Hether](https://open.spotify.com/artist/5O35zGUolf87RATk2NgSD3) | [Images of Love](https://open.spotify.com/album/6IMqlvUqKnLU9DT9yTAwHf) | 3:53 | 2025-10-10 | 2026-04-18 |
 | [Imagine U](https://open.spotify.com/track/6rsuqpfWuNMpaektrYV906) | [Omar Apollo](https://open.spotify.com/artist/5FxD8fkQZ6KcsSYupDVoSO) | [Imagine U](https://open.spotify.com/album/2LKCG9YgHEhDeYUP7F6aYo) | 3:09 | 2020-04-09 | 2020-07-29 |
 | [Imitation \(how to become you\)](https://open.spotify.com/track/5c9mIk9tWe0QVM3HtoXlvk) | [doggone](https://open.spotify.com/artist/2VNWt6p905PprUPc78Mfzt) | [Imitation \(how to become you\)](https://open.spotify.com/album/76Gp2fuUkbbWT2UWTnyaYz) | 4:16 | 2026-02-26 | 2026-11-14 |
+| [Immortal \- Silver Session](https://open.spotify.com/track/3NIEw6VtFTXktrUGcPrxEM) | [Thy Slaughter](https://open.spotify.com/artist/4tXmMY3u0qbzec7aocHPPt), [A\. G\. Cook](https://open.spotify.com/artist/335TWGWGFan4vaacJzSiU8), [Finn Keane](https://open.spotify.com/artist/2IRRnJ7AkcLnqMX8jvQqrW) | [Silver Sessions](https://open.spotify.com/album/1Vfr8Ouy65zKGf6jNchxR4) | 3:06 | 2026-12-01 |  |
 | [Impaler](https://open.spotify.com/track/12FjzonRpdzyEKV4r2ZZOO) | [Rosacea boy](https://open.spotify.com/artist/61YfdcpPNccLF3vgbHKKj1) | [Impaler](https://open.spotify.com/album/0C5OtavRdxSTs0eReaFzgW) | 3:25 | 2026-02-10 | 2026-06-26 |
 | [imperfect for you \- acoustic](https://open.spotify.com/track/0blfewz7XXrjsZd5WnHwgE) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [eternal sunshine \(slightly deluxe\)](https://open.spotify.com/album/5Csjy4XeA7KnizkhIvI7y2) | 3:03 | 2024-03-13 | 2024-07-27 |
 | [Impress You](https://open.spotify.com/track/1ErdywFnm0dfwqzVwvtZ9O) | [Stevan](https://open.spotify.com/artist/24RDdXWdq95PlTMTpFTvC6) | [Impress You](https://open.spotify.com/album/7LoFWSATc3Vpu8Uv49D4oP) | 3:13 | 2020-09-10 | 2020-11-11 |

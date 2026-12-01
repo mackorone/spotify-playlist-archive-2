@@ -2,7 +2,7 @@
 
 ### [This Is ATARASHII GAKKO!](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2OZck1)
 
-> This is ATARASHII GAKKO!\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 84 songs - 4 hr 41 min
 

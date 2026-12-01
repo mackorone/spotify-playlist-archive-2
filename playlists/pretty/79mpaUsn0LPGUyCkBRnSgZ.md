@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 
 > albums i plan to listen to eventually
 
-[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 806 songs - 2 day 4 hr 19 min
+[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 807 songs - 2 day 4 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -814,5 +814,6 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 | 804 | [Endless Cycle Pt\. 1: Repetition Nil](https://open.spotify.com/track/6UrpvL50LAU68412UuHba3) | [Parts & Labor](https://open.spotify.com/artist/1GBLRB4wLAQH8hq8Eu28uR) | [Set of All Sets](https://open.spotify.com/album/0qFVJgi4gXlFjQJhCUrlfh) | 6:54 |
 | 805 | [Eras](https://open.spotify.com/track/3SnUSENp5ZT4qd2w1hYjVC) | [Juana Molina](https://open.spotify.com/artist/76hliHkgP5eIbVqLT7NmQ3) | [Wed 21](https://open.spotify.com/album/59dIckHfS1m5AVBA3urboQ) | 4:24 |
 | 806 | [Quay Cur](https://open.spotify.com/track/0nM1iKuNsAdT9DRDqDXcpA) | [The Fiery Furnaces](https://open.spotify.com/artist/03G0pJHLHj7FRuCV5OYzpv) | [Blueberry Boat](https://open.spotify.com/album/2WENPrYb3m58O5tTmy53lY) | 10:25 |
+| 807 | [Headlock](https://open.spotify.com/track/2XN2OhHUKRCRxWV5Y46S7O) | [Imogen Heap](https://open.spotify.com/artist/6Xb4ezwoAQC4516kI89nWz) | [Speak for Yourself](https://open.spotify.com/album/4PW6LxD3niinad33mgPJPX) | 3:35 |
 
-Snapshot ID: `AAAKAqdtGMxSJOzSPsUFkPGMh8NNTiKw`
+Snapshot ID: `AAAKA1sNtXCjroLdvhYJDcf8ziVHpDbK`

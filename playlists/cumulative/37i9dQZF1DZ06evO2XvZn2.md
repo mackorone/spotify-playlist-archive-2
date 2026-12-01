@@ -2,7 +2,7 @@
 
 ### [This Is Evaluna Montaner](https://open.spotify.com/playlist/37i9dQZF1DZ06evO2XvZn2)
 
-> This is Evaluna Montaner\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 49 songs - 2 hr 48 min
 

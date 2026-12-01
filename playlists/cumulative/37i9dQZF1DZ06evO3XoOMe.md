@@ -2,7 +2,7 @@
 
 ### [This Is Chxrry](https://open.spotify.com/playlist/37i9dQZF1DZ06evO3XoOMe)
 
-> This is Chxrry\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 31 songs - 1 hr 28 min
 

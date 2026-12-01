@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 
 > Äntligen fredag och ny musik från Lekaye & Shiro, Travis Scott och Svart Ridå med flera\. Happy New Music Friday!
 
-[Spotify](https://open.spotify.com/user/spotify) - 237,233 likes - 75 songs - 3 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 237,209 likes - 75 songs - 3 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 | 15 | [Lavender Buds](https://open.spotify.com/track/3755f0ihUO09qh3dg7AH5A) | [El Michels Affair](https://open.spotify.com/artist/0cLrgpG3pW4MX4nD8h6qCc) | [Lavender Buds b/w Nettle Leaves](https://open.spotify.com/album/5iTPrPucPUw4QwEM8rCV5M) | 3:28 |
 | 16 | [Dom på våning 7](https://open.spotify.com/track/3QF89yFYuDdCnaPEQLN4bh) | [Henric Edström](https://open.spotify.com/artist/0yn7SRwZcgP2uYeRTAbfhA) | [Dom på våning 7](https://open.spotify.com/album/3vM3RfvOv9t6PvRe39UW8B) | 2:53 |
 | 17 | [Whiskey](https://open.spotify.com/track/02738G92Zhe8W7iCVxyVgY) | [Darkoo](https://open.spotify.com/artist/4QSTyDpxsKmv3UfavVUImR), [FOLA](https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z) | [Whiskey](https://open.spotify.com/album/2BnIG9ZtR8aB4kbPZAITOk) | 2:53 |
-| 18 | [Industrin](https://open.spotify.com/track/0mqTeyEHQLBVL0z3P8UFaP) | [N1cho](https://open.spotify.com/artist/2oYxnEf9p7RUIeDVo3y13y), [Le Bandit](https://open.spotify.com/artist/2TZHEsA6cWPgEVUsrEt4IQ) | [2 Tracks](https://open.spotify.com/album/305IVpWnDK62FzFxiv8pct) | 2:25 |
+| 18 | [Industrin](https://open.spotify.com/track/0mqTeyEHQLBVL0z3P8UFaP) | [N1cho](https://open.spotify.com/artist/2oYxnEf9p7RUIeDVo3y13y), [Le Bandit](https://open.spotify.com/artist/2TZHEsA6cWPgEVUsrEt4IQ), [Sweyway](https://open.spotify.com/artist/3veI5u4GYyO4Fdmykejp4a) | [2 Tracks](https://open.spotify.com/album/305IVpWnDK62FzFxiv8pct) | 2:25 |
 | 19 | [Don't Play Around \(from GTAVI: The Album\)](https://open.spotify.com/track/1H8KYXECpmJPpt01Nb97h9) | [CHRIS STASSY](https://open.spotify.com/artist/3BxjasMelf9pKaE4f7Y0So), [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Don't Play Around \(from GTAVI: The Album\)](https://open.spotify.com/album/2AGSNLBGHNjweIr8J1dxVO) | 5:23 |
 | 20 | [WORLDWIDE](https://open.spotify.com/track/1KM2SquQT02mMqDKNwVieX) | [PAWSA](https://open.spotify.com/artist/4E0HD2PMY8kQJIjlShrLUS) | [WORLDWIDE](https://open.spotify.com/album/5ITTQkaQnJi4RmukFOtAup) | 3:57 |
 | 21 | [Dead Man](https://open.spotify.com/track/7LP9538tGYfNZZdw13ejqu) | [The Court](https://open.spotify.com/artist/4YeLPeJgbLboih3WGXZeWJ) | [Dead Man](https://open.spotify.com/album/2CWInYBhjuPpBYeMYe0DjS) | 3:19 |

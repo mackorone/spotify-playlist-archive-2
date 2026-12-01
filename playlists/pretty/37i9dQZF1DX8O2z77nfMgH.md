@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 
 > Lo nuevo de toda Iberoamérica\. Foto: Feid y Snoop Dogg.
 
-[Spotify](https://open.spotify.com/user/spotify) - 825,267 likes - 52 songs - 2 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 825,146 likes - 52 songs - 2 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 30 | [ORO PRETTU](https://open.spotify.com/track/2FWVVZhn2uAnz1K7aStKD9) | [Fumaratto](https://open.spotify.com/artist/3iuDJzaIhy7gDPgmUW2ujw), [Noro$t](https://open.spotify.com/artist/2GR0zwyO8NyrSyGmueuG35) | [ORO PRETTU](https://open.spotify.com/album/6eSMVgFPYB8gHDxrp0mbLR) | 3:04 |
 | 31 | [Te Sigo Esperando](https://open.spotify.com/track/6AQYyjSJOYrzzSTmjQGqn5) | [Victor Cardenas](https://open.spotify.com/artist/00CMSJdbf36zOzKB3z8JrR) | [Te Sigo Esperando](https://open.spotify.com/album/0XbsiCEAZE1fcTk65leBYl) | 3:53 |
 | 32 | [FEEL YOUR LUV](https://open.spotify.com/track/1ALb9HvHJqv7L18tDMBEo8) | [Martinwhite](https://open.spotify.com/artist/1PANUPmT5KUDGs3Xgkhw3T), [Loyaltty](https://open.spotify.com/artist/5DDpDYLDv4xasIBS6kp2wf), [Santiago Berrio](https://open.spotify.com/artist/3poRvxocbLlXT9rER89tAs) | [CHEETAHWAI](https://open.spotify.com/album/6lWGL7ERXTnnyGOuU2vt9q) | 2:43 |
-| 33 | [grupi](https://open.spotify.com/track/1l5B9P48Kgf02j3tbYm5K4) | [RIVVAA](https://open.spotify.com/artist/1EJ9teYCbzR1V2uGOaqzK5) | [LUCKY](https://open.spotify.com/album/4jIHUHyVAjvfWyGkA8cUti) | 2:34 |
+| 33 | [grupi](https://open.spotify.com/track/1l5B9P48Kgf02j3tbYm5K4) | [RIVVAA](https://open.spotify.com/artist/1EJ9teYCbzR1V2uGOaqzK5), [Lucca](https://open.spotify.com/artist/3Sw5QsqUV0ADRkBYpLcxAs) | [LUCKY](https://open.spotify.com/album/4jIHUHyVAjvfWyGkA8cUti) | 2:34 |
 | 34 | [L U N A](https://open.spotify.com/track/2hp9W5D53SSpJDQ9r0jVQ4) | [Benja Valencia](https://open.spotify.com/artist/2N4rDzKt2aZK1ksES0YKBP), [Lucho SSJ](https://open.spotify.com/artist/1OBizG9nrnHJkrL9NjnWYN), [Distobal](https://open.spotify.com/artist/2fbx2ZUJ47fJKCT3RKDEWD) | [L U N A](https://open.spotify.com/album/0zwYOFmuMBnxr5OEgt6jIU) | 3:36 |
 | 35 | [MIÉNTEME](https://open.spotify.com/track/4zGOHj1f8RubVyFvETrQkZ) | [Malcriada](https://open.spotify.com/artist/2ZUqAIo5iiRcSaq7TQBW5C) | [MIÉNTEME](https://open.spotify.com/album/4cQCYkik52MQeneXgxwBgY) | 2:32 |
 | 36 | [YUGULAR](https://open.spotify.com/track/7gXhtx6aO5yO4XjsAeOFlF) | [Ultraligera](https://open.spotify.com/artist/5Vv5llyiK1nlME2UNDzPBB) | [LAPSUS](https://open.spotify.com/album/0CuX5fFA0Pebt18mfRmQFy) | 4:03 |
@@ -52,7 +52,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 42 | [El Alivio](https://open.spotify.com/track/3li3p6yhvCNeyU22wx1q6H) | [Carlos Ares](https://open.spotify.com/artist/3eReTIjhrje1sk2hFQgwhI) | [El Alivio](https://open.spotify.com/album/1rmWVGcFDEhMFZG6IzF50v) | 4:22 |
 | 43 | [Tal Vez](https://open.spotify.com/track/2EgdZ3DJSkmonucYTgxKJO) | [Samuraï](https://open.spotify.com/artist/0BovidHLtM9n55WXWkApK9) | [Tal Vez](https://open.spotify.com/album/6igCmPaAfJwJcoj2znkOcp) | 3:58 |
 | 44 | [Nada es para siempre](https://open.spotify.com/track/33CX8uIjgt88svbJjbPS8T) | [Macario Martínez](https://open.spotify.com/artist/228pVneav5qwbCGQrrqQo4) | [Nada es para siempre](https://open.spotify.com/album/3FLSIk9lLlNd8mtiDiGtEi) | 3:27 |
-| 45 | [Bajo El Sol](https://open.spotify.com/track/2TxHbvo8mV7G1oT89myCck) | [Duina Del Mar](https://open.spotify.com/artist/3NLiMFbrwqCHXPz17pOBTU), [Bull Nene](https://open.spotify.com/artist/2J4DnMLXFJxxS7fjCxEApa) | [Trópico Exótico](https://open.spotify.com/album/6sQswNatGgSykoBUeUV1Nv) | 3:12 |
+| 45 | [Bajo El Sol](https://open.spotify.com/track/2TxHbvo8mV7G1oT89myCck) | [Duina Del Mar](https://open.spotify.com/artist/3NLiMFbrwqCHXPz17pOBTU), [Bullnene](https://open.spotify.com/artist/2J4DnMLXFJxxS7fjCxEApa) | [Trópico Exótico](https://open.spotify.com/album/6sQswNatGgSykoBUeUV1Nv) | 3:12 |
 | 46 | [MAÑANA](https://open.spotify.com/track/7DGD8nqCwNLBt9NJOToLWM) | [trouve feraud](https://open.spotify.com/artist/5wYoljDrAYqKBnbncgw27o) | [MAÑANA](https://open.spotify.com/album/72UiM5udgRySqCwNcRNaII) | 2:37 |
 | 47 | [problemas:des\-ahógate](https://open.spotify.com/track/7vxFh2b7O52HuYX7e28Rm7) | [Susana Cala](https://open.spotify.com/artist/68LgpWsaAwjflP3CLXC0LB) | [\[demos\] vol\. 2](https://open.spotify.com/album/5nauI28CDEY8PO5yDCb30b) | 3:13 |
 | 48 | [Te Felicito](https://open.spotify.com/track/6NfTlU9l7XA0Ak7QG20t3X) | [Lauta](https://open.spotify.com/artist/5ELYwDwhy00ecTXhfsKWci), [Nico Valdi](https://open.spotify.com/artist/0uxYECT7XqHNccQAg5Uhe4), [Phontana](https://open.spotify.com/artist/41BZwHjzWGfT4wsOP3yZOz) | [Te Felicito](https://open.spotify.com/album/5Jzv2xYXy31MuZHb9ILB1l) | 2:27 |

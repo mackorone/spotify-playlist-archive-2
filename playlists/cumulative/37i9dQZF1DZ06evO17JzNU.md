@@ -2,7 +2,7 @@
 
 ### [This Is Los Gemelos De Sinaloa](https://open.spotify.com/playlist/37i9dQZF1DZ06evO17JzNU)
 
-> This is Los Gemelos De Sinaloa\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 117 songs - 5 hr 49 min
 

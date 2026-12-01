@@ -2,7 +2,7 @@
 
 ### [This Is P\-Lo](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1DSYP3)
 
-> This is P\-Lo\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 143 songs - 6 hr 41 min
 

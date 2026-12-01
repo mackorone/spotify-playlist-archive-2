@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb6ejV2Sv22Q.md) - [plain]
 
 > aquí está la nueva ola 🌊  Valgur en cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 137,003 likes - 50 songs - 2 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 136,995 likes - 50 songs - 2 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb6ejV2Sv22Q.md) - [plain]
 | 5 | [mors egoni](https://open.spotify.com/track/1jobMeZkfq114vfva6pX5n) | [iza tkm](https://open.spotify.com/artist/0m7MzTCPnBRGBUngaA7Jj3) | [mors egoni](https://open.spotify.com/album/2EFjjAP6Jw9GtNCcWdQrOq) | 3:15 |
 | 6 | [fo' sho](https://open.spotify.com/track/6KwXvOw9l8jNrTAUaUoWOO) | [Chusi](https://open.spotify.com/artist/3mVKicofLUV7c9hlDXpY0b), [YUNVA](https://open.spotify.com/artist/2WgZmDYxZkGsFwRkhCg4OP) | [san lorenzo 200](https://open.spotify.com/album/5awSsRwYbv1kUNczPCotJv) | 2:09 |
 | 7 | [dimequemequieres](https://open.spotify.com/track/2L0UKitZehWpMz63p0C5lx) | [KUINA](https://open.spotify.com/artist/2fjInVWSawW5FUnXd3QLqb), [Mi Compa el Chino](https://open.spotify.com/artist/2DdimmphdLA00UsduU3SX4), [El Verumcito](https://open.spotify.com/artist/0Xe3f3OUBfpL0WbRwAJXwY) | [dimequemequieres](https://open.spotify.com/album/2nSf743KHORjxPDNQDnIya) | 2:36 |
-| 8 | [miyagi](https://open.spotify.com/track/3oQi9VhRzicBR4RmoiOoQO) | [RIVVAA](https://open.spotify.com/artist/1EJ9teYCbzR1V2uGOaqzK5) | [LUCKY](https://open.spotify.com/album/4jIHUHyVAjvfWyGkA8cUti) | 2:37 |
+| 8 | [miyagi](https://open.spotify.com/track/3oQi9VhRzicBR4RmoiOoQO) | [RIVVAA](https://open.spotify.com/artist/1EJ9teYCbzR1V2uGOaqzK5), [Lucca](https://open.spotify.com/artist/3Sw5QsqUV0ADRkBYpLcxAs) | [LUCKY](https://open.spotify.com/album/4jIHUHyVAjvfWyGkA8cUti) | 2:37 |
 | 9 | [CUT THE CAMERAS!](https://open.spotify.com/track/07PN0vBZIiJjKwaL4xQ8pZ) | [Mila La Morena](https://open.spotify.com/artist/3Z9effQtaUBYCz0P0Sup6P) | [DEATH OF CITY WIRES](https://open.spotify.com/album/7pFx4SewMtipxWYnMbzkvr) | 2:59 |
 | 10 | [NaDA dE ti \( •̯́ ₃ •̯̀\)](https://open.spotify.com/track/5pQT1ygYGvKDj85QtdAdb8) | [matt](https://open.spotify.com/artist/6p5YTwc0ujpm6YXoy9Wgxy), [EVOP](https://open.spotify.com/artist/1MvgC3ru3bfh7g5xb2o4RE) | [NaDA dE ti \( •̯́ ₃ •̯̀\)](https://open.spotify.com/album/542QLQwvhMAZGNJtAtex2c) | 2:39 |
 | 11 | [Gr+fiti](https://open.spotify.com/track/1KB3IGyStSLjqnfsXPZ8ST) | [luvKMI](https://open.spotify.com/artist/0sGcc9qLxvEQtkw0BO4PNO) | [NYk0TINE](https://open.spotify.com/album/2vMTQVTHZMf2gxQ2n2l1B6) | 2:24 |

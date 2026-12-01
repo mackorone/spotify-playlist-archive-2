@@ -1164,7 +1164,7 @@
       ],
       "date_added": "2026-10-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-01",
       "duration_ms": 253552,
       "name": "Dalmatian",
       "url": "https://open.spotify.com/track/3QOi7KqTVoJqt6AikA4MH0"
@@ -3302,6 +3302,24 @@
       "duration_ms": 209051,
       "name": "Lose My Mind (feat. Doja Cat) [From F1\u00ae The Movie]",
       "url": "https://open.spotify.com/track/02BcXEH1zJYbXSabPtNlKf"
+    },
+    {
+      "album": {
+        "name": "LOVE & LIKE",
+        "url": "https://open.spotify.com/album/0R7Oz36rfDjxF7hzRrt4A6"
+      },
+      "artists": [
+        {
+          "name": "neguse.",
+          "url": "https://open.spotify.com/artist/7jiFTNRWSw8zYgUj9wNJld"
+        }
+      ],
+      "date_added": "2026-10-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212000,
+      "name": "LOVE & LIKE",
+      "url": "https://open.spotify.com/track/1nkfCEYkL2DQ02V3ffrwgL"
     },
     {
       "album": {
@@ -6427,7 +6445,7 @@
       "date_added": "2026-10-14",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 183850,
+      "duration_ms": 188820,
       "name": "\u3055\u306a\u304c\u3089\u30ed\u30f3\u30ea\u30fc",
       "url": "https://open.spotify.com/track/4fksLHcbww26MwMJ2FdLqr"
     },

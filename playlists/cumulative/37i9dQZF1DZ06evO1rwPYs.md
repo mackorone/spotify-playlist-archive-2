@@ -2,7 +2,7 @@
 
 ### [This Is Celia Cruz](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1rwPYs)
 
-> This is Celia Cruz\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 171 songs - 11 hr 10 min
 

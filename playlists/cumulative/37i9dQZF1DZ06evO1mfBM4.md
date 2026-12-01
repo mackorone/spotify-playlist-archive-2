@@ -2,7 +2,7 @@
 
 ### [This Is Luis Miguel](https://open.spotify.com/playlist/37i9dQZF1DZ06evO1mfBM4)
 
-> This is Luis Miguel\. The essential tracks, all in one playlist.
+> The essential tracks, all in one playlist.
 
 67 songs - 4 hr 0 min
 
