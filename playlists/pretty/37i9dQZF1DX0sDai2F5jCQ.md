@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0sDai2F5jCQ.md) - [plain]
 
 > Your shortcut to the best new Hip Hop\. Cover: Travis Scott
 
-[Spotify](https://open.spotify.com/user/spotify) - 498,333 likes - 80 songs - 3 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 498,319 likes - 80 songs - 3 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0sDai2F5jCQ.md) - [plain]
 | 79 | [FREE AT LAST](https://open.spotify.com/track/0mQN6moZZUUZz0N3MheGtu) | [Chandler Jewels](https://open.spotify.com/artist/3Jd7z115OQPFsb8W96yPjv) | [FREE AT LAST](https://open.spotify.com/album/0nokDqIaXChWyg7naH2C1b) | 3:29 |
 | 80 | [STOLEN WAGES](https://open.spotify.com/track/2aiHW27abPahmF26aVA395) | [Miss Kaninna](https://open.spotify.com/artist/1ODboExevbfXfgKz7NPKxz) | [BLACKPRINT](https://open.spotify.com/album/2uzgh5Mg9CYfRHIlQvwyw4) | 3:00 |
 
-Snapshot ID: `AAAAAFN8S2nmOGlpB4VWCtKRqK2r+xyE`
+Snapshot ID: `AAAAAPgWYRPgPVpoT47ZNmHEidjoPV4T`

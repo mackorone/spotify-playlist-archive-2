@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAAAUx2R08B1V4b/j0DN5ZRPp",
+  "snapshot_id": "awy8gAAAAAAo/nowwdkjRTTtyAiC58dE",
   "tracks": [
     {
       "added_at": null,
@@ -539,22 +539,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Splat!",
-        "url": "https://open.spotify.com/album/6mnQMrgn3NW8PX4DQjW7Cp"
-      },
-      "artists": [
-        {
-          "name": "Deep Purple",
-          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
-        }
-      ],
-      "duration_ms": 215232,
-      "name": "Guinnesis - Live at Montreux Jazz Festival 2026",
-      "url": "https://open.spotify.com/track/15ObPideH9gbaXb3zYe6ZV"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The House Of Blue Light",
         "url": "https://open.spotify.com/album/3jb80uITBoKioTLmu8cqaC"
       },
@@ -571,6 +555,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Splat!",
+        "url": "https://open.spotify.com/album/6mnQMrgn3NW8PX4DQjW7Cp"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "duration_ms": 215232,
+      "name": "Guinnesis - Live at Montreux Jazz Festival 2026",
+      "url": "https://open.spotify.com/track/15ObPideH9gbaXb3zYe6ZV"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "SPLAT!",
         "url": "https://open.spotify.com/album/4vRdiUShnNZj9eBQ65sDny"
       },
@@ -580,9 +580,9 @@
           "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
         }
       ],
-      "duration_ms": 212933,
-      "name": "Sacred Land",
-      "url": "https://open.spotify.com/track/0zqwVmMHGh5Imgw2eoALli"
+      "duration_ms": 196497,
+      "name": "Diablo",
+      "url": "https://open.spotify.com/track/4Ror9FLIzN2CAA55gGaPiW"
     },
     {
       "added_at": null,
@@ -644,9 +644,9 @@
           "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
         }
       ],
-      "duration_ms": 196497,
-      "name": "Diablo",
-      "url": "https://open.spotify.com/track/4Ror9FLIzN2CAA55gGaPiW"
+      "duration_ms": 212933,
+      "name": "Sacred Land",
+      "url": "https://open.spotify.com/track/0zqwVmMHGh5Imgw2eoALli"
     },
     {
       "added_at": null,

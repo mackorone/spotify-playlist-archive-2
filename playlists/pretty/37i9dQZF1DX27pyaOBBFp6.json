@@ -1,12 +1,12 @@
 {
   "description": "Beste Nederlandstalige songs uit de 60's! Cover: Boudewijn de Groot",
-  "num_followers": 26887,
+  "num_followers": 26895,
   "original_name": "60's Nederlandstalig",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGjh1OZ5KiFCGRngZtPPsMMEmwbu",
+  "snapshot_id": "AAAAALcTHnZxq3ZfuvKqHpz6wNsSvYeM",
   "tracks": [
     {
       "added_at": "2024-07-19 06:41:15",
@@ -227,22 +227,6 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Favorieten van Toen",
-        "url": "https://open.spotify.com/album/3cFCIbnr6p0ITYXEmsA2Y1"
-      },
-      "artists": [
-        {
-          "name": "Peter Koelewijn en Zijn Rockets",
-          "url": "https://open.spotify.com/artist/4inB4rmxwWnwbszg23w4yj"
-        }
-      ],
-      "duration_ms": 159533,
-      "name": "Kom van dat dak af",
-      "url": "https://open.spotify.com/track/4I07xdkqgw91HqlP4t5h9B"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
         "name": "Die Goeie Ouwe Tijd Top 100",
         "url": "https://open.spotify.com/album/39BzI7vL8N9czgVxsstZO3"
       },
@@ -255,6 +239,22 @@
       "duration_ms": 201240,
       "name": "Kom Uit De Bedstee M'n Liefste",
       "url": "https://open.spotify.com/track/4DRM9sJB3gThCiic3nH01l"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
+        "name": "Favorieten van Toen",
+        "url": "https://open.spotify.com/album/3cFCIbnr6p0ITYXEmsA2Y1"
+      },
+      "artists": [
+        {
+          "name": "Peter Koelewijn en Zijn Rockets",
+          "url": "https://open.spotify.com/artist/4inB4rmxwWnwbszg23w4yj"
+        }
+      ],
+      "duration_ms": 159533,
+      "name": "Kom van dat dak af",
+      "url": "https://open.spotify.com/track/4I07xdkqgw91HqlP4t5h9B"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -323,26 +323,18 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Het Mooiste Van Wim Sonneveld",
-        "url": "https://open.spotify.com/album/3WGx6ms5LvfGuJ52eDT3tB"
+        "name": "Warm Is De Liefde - 50 Gouden Herinneringen",
+        "url": "https://open.spotify.com/album/4UiNhbNhYlkznyjr85N7im"
       },
       "artists": [
         {
-          "name": "Wim Sonneveld",
-          "url": "https://open.spotify.com/artist/6PeXy9NJcXE6CUH12YsboM"
-        },
-        {
-          "name": "Leen Jongewaard",
-          "url": "https://open.spotify.com/artist/4vXx2olYpSrm2B1jLm4p10"
-        },
-        {
-          "name": "Hetty Blok",
-          "url": "https://open.spotify.com/artist/0VwzejS59E7wzdAEomSwoU"
+          "name": "Anneke Gronloh",
+          "url": "https://open.spotify.com/artist/29Chv9G8hshAc8E2fL9R9Y"
         }
       ],
-      "duration_ms": 129026,
-      "name": "De Kat Van Ome Willem",
-      "url": "https://open.spotify.com/track/4BZCJXgKSg7UudaRiWfmt7"
+      "duration_ms": 171040,
+      "name": "Brandend Zand",
+      "url": "https://open.spotify.com/track/1MPsWWqqxot17KwgtMm6Xr"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -363,18 +355,26 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Warm Is De Liefde - 50 Gouden Herinneringen",
-        "url": "https://open.spotify.com/album/4UiNhbNhYlkznyjr85N7im"
+        "name": "Het Mooiste Van Wim Sonneveld",
+        "url": "https://open.spotify.com/album/3WGx6ms5LvfGuJ52eDT3tB"
       },
       "artists": [
         {
-          "name": "Anneke Gronloh",
-          "url": "https://open.spotify.com/artist/29Chv9G8hshAc8E2fL9R9Y"
+          "name": "Wim Sonneveld",
+          "url": "https://open.spotify.com/artist/6PeXy9NJcXE6CUH12YsboM"
+        },
+        {
+          "name": "Leen Jongewaard",
+          "url": "https://open.spotify.com/artist/4vXx2olYpSrm2B1jLm4p10"
+        },
+        {
+          "name": "Hetty Blok",
+          "url": "https://open.spotify.com/artist/0VwzejS59E7wzdAEomSwoU"
         }
       ],
-      "duration_ms": 171040,
-      "name": "Brandend Zand",
-      "url": "https://open.spotify.com/track/1MPsWWqqxot17KwgtMm6Xr"
+      "duration_ms": 129026,
+      "name": "De Kat Van Ome Willem",
+      "url": "https://open.spotify.com/track/4BZCJXgKSg7UudaRiWfmt7"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -439,22 +439,6 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Lowland Trio",
-        "url": "https://open.spotify.com/album/5cuRfpQZqI2F6cahasPgwE"
-      },
-      "artists": [
-        {
-          "name": "Lowland Trio",
-          "url": "https://open.spotify.com/artist/0UWgpDfVMPO1mVVcYdIy48"
-        }
-      ],
-      "duration_ms": 203226,
-      "name": "Ik Kan Geen Kikker Van De Kant Afduwen",
-      "url": "https://open.spotify.com/track/3UzgV7RakYC3cwMa1zcCeJ"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
         "name": "Warm Is De Liefde - 50 Gouden Herinneringen",
         "url": "https://open.spotify.com/album/4UiNhbNhYlkznyjr85N7im"
       },
@@ -467,6 +451,22 @@
       "duration_ms": 148173,
       "name": "Soerabaja",
       "url": "https://open.spotify.com/track/6WgIBSj3JIImcRurWWt63T"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
+        "name": "Lowland Trio",
+        "url": "https://open.spotify.com/album/5cuRfpQZqI2F6cahasPgwE"
+      },
+      "artists": [
+        {
+          "name": "Lowland Trio",
+          "url": "https://open.spotify.com/artist/0UWgpDfVMPO1mVVcYdIy48"
+        }
+      ],
+      "duration_ms": 203226,
+      "name": "Ik Kan Geen Kikker Van De Kant Afduwen",
+      "url": "https://open.spotify.com/track/3UzgV7RakYC3cwMa1zcCeJ"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -567,22 +567,6 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Die Goeie Ouwe Tijd Top 100",
-        "url": "https://open.spotify.com/album/39BzI7vL8N9czgVxsstZO3"
-      },
-      "artists": [
-        {
-          "name": "Jasperina de Jong",
-          "url": "https://open.spotify.com/artist/3ll4qAeqLNOB6U3FSPwyJX"
-        }
-      ],
-      "duration_ms": 210013,
-      "name": "De Wandelclub",
-      "url": "https://open.spotify.com/track/2Uyu9r8dY1MIhG76fubp0H"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
         "name": "De Regenboog Serie: Tony Bass",
         "url": "https://open.spotify.com/album/4ZQFsnQhasQM8KjsDa6Uel"
       },
@@ -595,6 +579,22 @@
       "duration_ms": 193068,
       "name": "Ik Ben Met Jou Niet Getrouwd",
       "url": "https://open.spotify.com/track/1y44si4CkVBN0CZONzCLIO"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
+        "name": "Die Goeie Ouwe Tijd Top 100",
+        "url": "https://open.spotify.com/album/39BzI7vL8N9czgVxsstZO3"
+      },
+      "artists": [
+        {
+          "name": "Jasperina de Jong",
+          "url": "https://open.spotify.com/artist/3ll4qAeqLNOB6U3FSPwyJX"
+        }
+      ],
+      "duration_ms": 210013,
+      "name": "De Wandelclub",
+      "url": "https://open.spotify.com/track/2Uyu9r8dY1MIhG76fubp0H"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -1083,22 +1083,6 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Die Goeie Ouwe Tijd Top 100",
-        "url": "https://open.spotify.com/album/39BzI7vL8N9czgVxsstZO3"
-      },
-      "artists": [
-        {
-          "name": "Trea Dobbs",
-          "url": "https://open.spotify.com/artist/4F3c2IiCJy6mhP4EHQVDEe"
-        }
-      ],
-      "duration_ms": 152626,
-      "name": "Ik Vraag Het Aan De Sterren",
-      "url": "https://open.spotify.com/track/6lyKdpQyifZpfBC7TDwgrb"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
         "name": "Hollands Glorie",
         "url": "https://open.spotify.com/album/7Hwcw0ieQVVRrJ8pYFtZjd"
       },
@@ -1111,6 +1095,22 @@
       "duration_ms": 191866,
       "name": "Mama Vertel Me",
       "url": "https://open.spotify.com/track/2tSzuIy0Yhn3jcbdOdmGbm"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
+        "name": "Die Goeie Ouwe Tijd Top 100",
+        "url": "https://open.spotify.com/album/39BzI7vL8N9czgVxsstZO3"
+      },
+      "artists": [
+        {
+          "name": "Trea Dobbs",
+          "url": "https://open.spotify.com/artist/4F3c2IiCJy6mhP4EHQVDEe"
+        }
+      ],
+      "duration_ms": 152626,
+      "name": "Ik Vraag Het Aan De Sterren",
+      "url": "https://open.spotify.com/track/6lyKdpQyifZpfBC7TDwgrb"
     },
     {
       "added_at": "2024-07-19 06:41:15",

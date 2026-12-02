@@ -6995,6 +6995,32 @@
     },
     {
       "album": {
+        "name": "lucky2",
+        "url": "https://open.spotify.com/album/4TRz8ccRvu3wXia4wwgDUX"
+      },
+      "artists": [
+        {
+          "name": "Fcukers",
+          "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO"
+        },
+        {
+          "name": "Cassius",
+          "url": "https://open.spotify.com/artist/4sf3QZW8a3xZ14IGsOAzoy"
+        },
+        {
+          "name": "Uffie",
+          "url": "https://open.spotify.com/artist/2s6lxOYvvCvzpHtd3VyuMj"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185586,
+      "name": "lucky2",
+      "url": "https://open.spotify.com/track/2zljh354j3qDj79AUyLa1t"
+    },
+    {
+      "album": {
         "name": "luv stuck",
         "url": "https://open.spotify.com/album/3X9OuVXE4JevSJTGAG1sg5"
       },

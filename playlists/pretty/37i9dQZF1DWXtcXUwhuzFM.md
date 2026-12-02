@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 
 > Uutta musaa tarjoilevat helmi marleena & Jaakko Kulta, Mikael Gabriel, Efka Crush..\. ja moni muu  🎶
 
-[Spotify](https://open.spotify.com/user/spotify) - 109,340 likes - 75 songs - 4 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 109,323 likes - 75 songs - 4 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 | 74 | [I Need A Breather](https://open.spotify.com/track/0hbrfNfj6RkVOktOzBGRwb) | [Hannah Laing](https://open.spotify.com/artist/1QEd635szhierW6gzRiS1o), [rhys from the sticks](https://open.spotify.com/artist/4tmqN5uP0Aj50ylHgfwvVa) | [I Need A Breather](https://open.spotify.com/album/4qrXI89q42Ulk1bV6L17CN) | 3:00 |
 | 75 | [anna mun haihtua](https://open.spotify.com/track/47XnlJRe1IxyuZFE5YzN0Q) | [niiles](https://open.spotify.com/artist/7K95f5w10whY0tAjKZjuiz) | [kadotus](https://open.spotify.com/album/0rPmHKeJvl4UkaPKjryzBs) | 3:29 |
 
-Snapshot ID: `AAAAAF5yu8XXCCvPXLB4E2Y7GxX7Fuew`
+Snapshot ID: `AAAAAAfiqiPBVHpaAcDWErmIx21cPUFV`

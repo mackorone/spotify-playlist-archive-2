@@ -1,12 +1,12 @@
 {
   "description": "Le meilleur du rock fran\u00e7ais moderne. Photo : Last Train",
-  "num_followers": 220871,
+  "num_followers": 220869,
   "original_name": "G\u00e9n\u00e9ration Rock Fran\u00e7ais",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABd74/6auqQR2DIYV3VBVUGzzleo",
+  "snapshot_id": "AAAAAJz7o4BjjIRWF83fYf1JxVFbnk0r",
   "tracks": [
     {
       "added_at": "2025-11-13 09:07:41",
@@ -331,22 +331,6 @@
     {
       "added_at": "2025-11-13 09:07:41",
       "album": {
-        "name": "Never Trust A Guy Who After Having Been A Punk Is Now Playing Electro",
-        "url": "https://open.spotify.com/album/3sJnvkL4jX1c9y3m9jtQXH"
-      },
-      "artists": [
-        {
-          "name": "Les Wampas",
-          "url": "https://open.spotify.com/artist/2nsGWZA0LtO7istBNsyNTE"
-        }
-      ],
-      "duration_ms": 167306,
-      "name": "Manu Chao - Single Version",
-      "url": "https://open.spotify.com/track/3iP2zPzKv47zEB6FsQ5gKW"
-    },
-    {
-      "added_at": "2025-11-13 09:07:41",
-      "album": {
         "name": "Wow",
         "url": "https://open.spotify.com/album/1Ihd1Ym29lWWA0XYAXpJMt"
       },
@@ -359,6 +343,22 @@
       "duration_ms": 227973,
       "name": "Travel The World",
       "url": "https://open.spotify.com/track/4lGOkkE9PbBpz2lhBmm5Rn"
+    },
+    {
+      "added_at": "2025-11-13 09:07:41",
+      "album": {
+        "name": "Never Trust A Guy Who After Having Been A Punk Is Now Playing Electro",
+        "url": "https://open.spotify.com/album/3sJnvkL4jX1c9y3m9jtQXH"
+      },
+      "artists": [
+        {
+          "name": "Les Wampas",
+          "url": "https://open.spotify.com/artist/2nsGWZA0LtO7istBNsyNTE"
+        }
+      ],
+      "duration_ms": 167306,
+      "name": "Manu Chao - Single Version",
+      "url": "https://open.spotify.com/track/3iP2zPzKv47zEB6FsQ5gKW"
     },
     {
       "added_at": "2025-11-13 09:07:41",
@@ -719,22 +719,6 @@
     {
       "added_at": "2025-11-13 09:07:41",
       "album": {
-        "name": "Elliott",
-        "url": "https://open.spotify.com/album/3LTATpdZP4sE3UocHfEHit"
-      },
-      "artists": [
-        {
-          "name": "Blankass",
-          "url": "https://open.spotify.com/artist/1FSEVDIvXWHWPmPeCuka03"
-        }
-      ],
-      "duration_ms": 226586,
-      "name": "Qui que tu sois",
-      "url": "https://open.spotify.com/track/6oS7ATqkkkuPH96EaUht4t"
-    },
-    {
-      "added_at": "2025-11-13 09:07:41",
-      "album": {
         "name": "Trafalgar",
         "url": "https://open.spotify.com/album/2WjJE58CMkwX9OCdNW9S6T"
       },
@@ -747,6 +731,22 @@
       "duration_ms": 155706,
       "name": "Le bonheur",
       "url": "https://open.spotify.com/track/1WsPkcmKon4hQypbdtYiTo"
+    },
+    {
+      "added_at": "2025-11-13 09:07:41",
+      "album": {
+        "name": "Elliott",
+        "url": "https://open.spotify.com/album/3LTATpdZP4sE3UocHfEHit"
+      },
+      "artists": [
+        {
+          "name": "Blankass",
+          "url": "https://open.spotify.com/artist/1FSEVDIvXWHWPmPeCuka03"
+        }
+      ],
+      "duration_ms": 226586,
+      "name": "Qui que tu sois",
+      "url": "https://open.spotify.com/track/6oS7ATqkkkuPH96EaUht4t"
     },
     {
       "added_at": "2025-11-13 09:07:41",

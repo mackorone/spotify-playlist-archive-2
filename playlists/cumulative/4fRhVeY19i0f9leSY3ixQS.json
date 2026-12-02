@@ -614,7 +614,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 210000,
       "name": "A Ghost Fading",
       "url": "https://open.spotify.com/track/6E6EBU1k2PDylmZiHYpaUM"
@@ -6757,6 +6757,42 @@
     },
     {
       "album": {
+        "name": "Bubbly Creek",
+        "url": "https://open.spotify.com/album/7bNx9V1O8dQmmflcwciJOF"
+      },
+      "artists": [
+        {
+          "name": "File Under Humanoid",
+          "url": "https://open.spotify.com/artist/4THYnYjrIh3ssVteBV9Vmx"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151111,
+      "name": "Bubbly Creek",
+      "url": "https://open.spotify.com/track/7MmAOukz5kaCtC79wUjG96"
+    },
+    {
+      "album": {
+        "name": "Buenos Aires (Spanish Version)",
+        "url": "https://open.spotify.com/album/0mKTsTg2Y5zGprvtNCb4YL"
+      },
+      "artists": [
+        {
+          "name": "Exu Nathan",
+          "url": "https://open.spotify.com/artist/083URtRMX2rhyEphLsQP6h"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131510,
+      "name": "Buenos Aires - Spanish Version",
+      "url": "https://open.spotify.com/track/6MbYCTYokPCZ5Qv628L0yG"
+    },
+    {
+      "album": {
         "name": "Psychic Surfing",
         "url": "https://open.spotify.com/album/0CgCUmORGOjJddPC1LMu1F"
       },
@@ -8404,6 +8440,24 @@
       "duration_ms": 234000,
       "name": "Choose to believe",
       "url": "https://open.spotify.com/track/05IgEHqvWYnz2kMgUfiZkp"
+    },
+    {
+      "album": {
+        "name": "Christmas Ex",
+        "url": "https://open.spotify.com/album/69x8XiL7bHJX8GDzQMHJ8n"
+      },
+      "artists": [
+        {
+          "name": "20YearsLate.",
+          "url": "https://open.spotify.com/artist/1puoMFkdeLvQeukIKsV4GC"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184545,
+      "name": "Christmas Ex",
+      "url": "https://open.spotify.com/track/0WTbxinTd5kImthtKcQi8S"
     },
     {
       "album": {
@@ -20417,6 +20471,24 @@
     },
     {
       "album": {
+        "name": "Hex on Me",
+        "url": "https://open.spotify.com/album/0SyVPSXIh1qVzBIUHjrSkk"
+      },
+      "artists": [
+        {
+          "name": "HATCHETS",
+          "url": "https://open.spotify.com/artist/7Lclj4E2fqPX1h1LH7Au4Y"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222169,
+      "name": "Hex on Me",
+      "url": "https://open.spotify.com/track/24wrLIpPiq6Hh3iotpq651"
+    },
+    {
+      "album": {
         "name": "Dark Dimension",
         "url": "https://open.spotify.com/album/6mSHo3g1Trzkmhfe6166GF"
       },
@@ -23558,7 +23630,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 249761,
       "name": "INTIMACYA L8R",
       "url": "https://open.spotify.com/track/3vyLPUBDCSQW1piMnzq8Rl"
@@ -24416,6 +24488,24 @@
       "duration_ms": 242119,
       "name": "Jolly Ass",
       "url": "https://open.spotify.com/track/6VXEPcZEp3FbpZeYzcjtjD"
+    },
+    {
+      "album": {
+        "name": "JOYFACE",
+        "url": "https://open.spotify.com/album/6a25RuKTVjAJPwcfJDZwJ4"
+      },
+      "artists": [
+        {
+          "name": "King Elizabeth",
+          "url": "https://open.spotify.com/artist/3zpfUrZl7WwenmwYLGAAVY"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190254,
+      "name": "JOYFACE",
+      "url": "https://open.spotify.com/track/3BkloBWibkhJqHagMTaKdk"
     },
     {
       "album": {
@@ -27286,7 +27376,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 213000,
       "name": "LOVE",
       "url": "https://open.spotify.com/track/4ncQGZ7nWkZDBaOCgbD3wi"
@@ -39589,6 +39679,24 @@
     },
     {
       "album": {
+        "name": "Epilogue",
+        "url": "https://open.spotify.com/album/1NO4isze45FRa4fif04I3m"
+      },
+      "artists": [
+        {
+          "name": "Shepherd Bridge",
+          "url": "https://open.spotify.com/artist/7IWPSLFSNkPvI3upDX39f1"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230794,
+      "name": "Shipwrecked",
+      "url": "https://open.spotify.com/track/3fgBaGxRCRZBGGcEx1a1PT"
+    },
+    {
+      "album": {
         "name": "The Shit Split",
         "url": "https://open.spotify.com/album/71DZycL3EgRqrdUFu6Eetf"
       },
@@ -44404,6 +44512,24 @@
       "duration_ms": 191922,
       "name": "TEN POUNDS",
       "url": "https://open.spotify.com/track/7MVPQrImEZ54oyutg4mZUm"
+    },
+    {
+      "album": {
+        "name": "Ten Seconds till Yesturday",
+        "url": "https://open.spotify.com/album/5gv1TliUeo2jXqcduwmtvu"
+      },
+      "artists": [
+        {
+          "name": "MANTHILL",
+          "url": "https://open.spotify.com/artist/4WB7q3RkAsBuqhOJmtWuRN"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 280690,
+      "name": "Ten Seconds till Yesturday",
+      "url": "https://open.spotify.com/track/2NMJ0Xi5QBim5Cy6Juok00"
     },
     {
       "album": {
@@ -51572,7 +51698,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 209832,
       "name": "With All of Us",
       "url": "https://open.spotify.com/track/0VI8zM8jJChx9Iv8fZ9ScQ"

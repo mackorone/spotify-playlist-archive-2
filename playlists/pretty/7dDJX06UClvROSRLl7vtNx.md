@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/7dDJX06UClvROSRLl7vtNx.md) - [plain]
 
 > Summer 2026 Beach Lounge Music, Ibiza, sunset vibes, Background Music, Pool Lounge, Hotel Lounge, Tropical chill house,Beach Party\. For submissions: j\-dosch@freenet.de
 
-[j\-dosch](https://open.spotify.com/user/j-dosch) - 139,778 likes - 243 songs - 10 hr 29 min
+[j\-dosch](https://open.spotify.com/user/j-dosch) - 139,779 likes - 243 songs - 10 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -247,9 +247,9 @@ pretty - [cumulative](/playlists/cumulative/7dDJX06UClvROSRLl7vtNx.md) - [plain]
 | 237 | [Me And My Broken Heart](https://open.spotify.com/track/6Y74QYE7MX3aV1KEiVAqJs) | [Plivi](https://open.spotify.com/artist/33HO8ijj4DeZbwKn0fWChb), [Millows](https://open.spotify.com/artist/5GQeYhFPfFWauYWJXMJ1BG), [Moody Violet](https://open.spotify.com/artist/1KrQKZXgiWQtPmM9wcwp0A), [Kin Alura](https://open.spotify.com/artist/5UbieAXGfZvPmsbbvdb3Xc) | [Me And My Broken Heart](https://open.spotify.com/album/6ZEqDMsnc3NWlQ3sQvOusz) | 2:38 |
 | 238 | [Put It On Me](https://open.spotify.com/track/0pVUmZGwePqv5u2VrzngzF) | [Lavender Shore](https://open.spotify.com/artist/2s8rz2Ode8wGoAWIUBdoSB) | [Put It On Me](https://open.spotify.com/album/35m6Fv1Xt7mwraEHGxtAsU) | 3:05 |
 | 239 | [Long Night](https://open.spotify.com/track/4dXWQ5ND3H6EKhdaB5vHmY) | [Sainte Barbe](https://open.spotify.com/artist/4zuQKega38PckB0BN20OGJ), [Jan Aygün](https://open.spotify.com/artist/2wM1D4UgaScEg2LkYHm1Oe) | [Wherever I Roam](https://open.spotify.com/album/38DIyr3PYlMEHoqMdOtavi) | 2:24 |
-| 240 | [Endless Beach](https://open.spotify.com/track/0zU11XHZAcNsVNYthX9eZO) | [Fex](https://open.spotify.com/artist/5R6neU5Q3eyHGXwDT6ZlMM), [Spijk](https://open.spotify.com/artist/3KXJ7gaMIWeUQb3gY24idX), [outset island](https://open.spotify.com/artist/1Yq11FlV5GeYdKzHutWv3X) | [Endless Beach](https://open.spotify.com/album/0KOyPPY7SJTmU4p7J9FEAK) | 2:37 |
-| 241 | [Don't Forget \(About Me\)](https://open.spotify.com/track/7mIwqQouqiZVRYa0b13RLK) | [Lost Frequencies](https://open.spotify.com/artist/7f5Zgnp2spUuuzKplmRkt7) | [Don't Forget \(About Me\)](https://open.spotify.com/album/30bKA6XdH6Fa5ghF1O29uc) | 2:51 |
+| 240 | [Don't Forget \(About Me\)](https://open.spotify.com/track/7mIwqQouqiZVRYa0b13RLK) | [Lost Frequencies](https://open.spotify.com/artist/7f5Zgnp2spUuuzKplmRkt7) | [Don't Forget \(About Me\)](https://open.spotify.com/album/30bKA6XdH6Fa5ghF1O29uc) | 2:51 |
+| 241 | [Endless Beach](https://open.spotify.com/track/0zU11XHZAcNsVNYthX9eZO) | [Fex](https://open.spotify.com/artist/5R6neU5Q3eyHGXwDT6ZlMM), [Spijk](https://open.spotify.com/artist/3KXJ7gaMIWeUQb3gY24idX), [outset island](https://open.spotify.com/artist/1Yq11FlV5GeYdKzHutWv3X) | [Endless Beach](https://open.spotify.com/album/0KOyPPY7SJTmU4p7J9FEAK) | 2:37 |
 | 242 | [Home](https://open.spotify.com/track/5HWCxkwA5qLLrBscW5HhFD) | [Le Jardin Secret](https://open.spotify.com/artist/0Hzo0ny2O7V0MK5HbttDi5) | [Home](https://open.spotify.com/album/76mbt0RzaX7fKqXIBP0KvW) | 3:01 |
 | 243 | [Vertigo](https://open.spotify.com/track/7Beh2TUnja03EuKnHatkJ8) | [Nova Sol](https://open.spotify.com/artist/7BJp4lQ3gUtMLkUFgcmLLs) | [Vertigo](https://open.spotify.com/album/2bFQ86DKDZk7Qvp3w4v32P) | 2:07 |
 
-Snapshot ID: `AABXj3XZYEofqwKDVUPS+uaRYatnsTaa`
+Snapshot ID: `AABXkEHEEPmjJGFf93jSW6oikx4R/0L+`

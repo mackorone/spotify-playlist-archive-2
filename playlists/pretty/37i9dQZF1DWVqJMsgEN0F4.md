@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVqJMsgEN0F4.md) - [plain]
 
 > Dexter and The Moonrocks along with the hottest alternative songs right now.
 
-[Spotify](https://open.spotify.com/user/spotify) - 634,754 likes - 80 songs - 4 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 634,782 likes - 80 songs - 4 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVqJMsgEN0F4.md) - [plain]
 | 79 | [Warrior Spirit](https://open.spotify.com/track/3A3Ui2eTZK6ZuBM9XxPTXC) | [The Interrupters](https://open.spotify.com/artist/25Maank76ry2Tmbi2Ql1SF) | [Warrior Spirit](https://open.spotify.com/album/03WNC53owOWP5dGbWHgtJH) | 3:00 |
 | 80 | [Write Me A Letter](https://open.spotify.com/track/2NQKHBLNYbTKyd3jHzAdoo) | [beabadoobee](https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB) | [Pylon](https://open.spotify.com/album/310lmJwtNvQv6SERdmD34Z) | 3:14 |
 
-Snapshot ID: `AAAAAImyK4Akh8J3jdhCJKLU1bcKRyrs`
+Snapshot ID: `AAAAALQAvkGXN2QqrcWG+HroU/41h3xc`

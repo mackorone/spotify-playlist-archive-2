@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "\u65e5\u672c\u306e\u5973\u6027\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u306e\u6b4c\u3092\u7279\u96c6\u3002A Collection of Songs by Japanese Women Vocalists.  cover: \u4e43\u7d2b",
+  "description": "\u65e5\u672c\u306e\u5973\u6027\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u306e\u6b4c\u3092\u7279\u96c6\u3002A Collection of Songs by Japanese Women Vocalists.  cover: \u30b9\u30fc\u30d1\u30fc\u767b\u5c71\u90e8",
   "name": "Women's Voice",
   "tracks": [
     {
@@ -9540,7 +9540,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 146037,
       "name": "DND",
       "url": "https://open.spotify.com/track/38Ly5TWg9E7B7inRwrcAbs"
@@ -9740,7 +9740,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 172000,
       "name": "Donewithyou",
       "url": "https://open.spotify.com/track/1RqZeIBM1U5t5sxVH4zm2o"
@@ -34946,7 +34946,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 242757,
       "name": "Storm",
       "url": "https://open.spotify.com/track/39b1lskwYk9W0POCnYQufy"
@@ -38100,6 +38100,28 @@
       "duration_ms": 191180,
       "name": "Tokyo Calling",
       "url": "https://open.spotify.com/track/2WNjQidYVQO0oFFlTuF8fo"
+    },
+    {
+      "album": {
+        "name": "Tokyo hi-lite",
+        "url": "https://open.spotify.com/album/4k4aVIQgWJF7GM5HHCYuzB"
+      },
+      "artists": [
+        {
+          "name": "Foi",
+          "url": "https://open.spotify.com/artist/395MrZuV4ZaUrn1QUPu8FB"
+        },
+        {
+          "name": "A.G.O",
+          "url": "https://open.spotify.com/artist/5SeNiJVjU56de5iLf0XbwK"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215738,
+      "name": "Tokyo hi-lite",
+      "url": "https://open.spotify.com/track/7y8mWe7dtkpoGSxxpXN3n4"
     },
     {
       "album": {
@@ -44570,6 +44592,24 @@
       "duration_ms": 302626,
       "name": "\u304a\u304b\u3042\u3055\u3093\u306e\u5504",
       "url": "https://open.spotify.com/track/3tWhk96vVTNk2LtY4NW7Gz"
+    },
+    {
+      "album": {
+        "name": "\u304a\u304b\u3048\u308a",
+        "url": "https://open.spotify.com/album/6arLY2Jrh33TN8pgiXuywb"
+      },
+      "artists": [
+        {
+          "name": "Furui Riho",
+          "url": "https://open.spotify.com/artist/6OgsusVzVrkzCvbXpv6GWh"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241013,
+      "name": "\u304a\u304b\u3048\u308a",
+      "url": "https://open.spotify.com/track/0GuBOCqUMUj3McwN3buStC"
     },
     {
       "album": {
@@ -56250,7 +56290,7 @@
       ],
       "date_added": "2026-07-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 210842,
       "name": "\u30e9\u30c3\u30ad\u30fc",
       "url": "https://open.spotify.com/track/2nqgcGVlHKjCgVf7s2AD1d"
@@ -56944,7 +56984,7 @@
       ],
       "date_added": "2026-06-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 198000,
       "name": "\u30ed\u30b9\u30c8\u30e9\u30a4\u30f3",
       "url": "https://open.spotify.com/track/3qpUfBCfMzPvkAEiamCP2W"
@@ -57856,6 +57896,24 @@
       "duration_ms": 252653,
       "name": "\u4eca\u3060\u304b\u3089",
       "url": "https://open.spotify.com/track/0HelTLdRDpIAXpR5oBfkmb"
+    },
+    {
+      "album": {
+        "name": "Hey",
+        "url": "https://open.spotify.com/album/6OI9upSXMBk0pHg3jAzIEt"
+      },
+      "artists": [
+        {
+          "name": "Iga Nana",
+          "url": "https://open.spotify.com/artist/5QcVz3aLRolOwZCVc3IpCu"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188936,
+      "name": "\u4eca\u3060\u3051",
+      "url": "https://open.spotify.com/track/6AC8rsMeA0vDEJon4einCs"
     },
     {
       "album": {
@@ -60260,7 +60318,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 194864,
       "name": "\u547c\u3073\u3059\u3066",
       "url": "https://open.spotify.com/track/0NsG8pKxHHaVPnvHf1Rqtf"
@@ -65578,6 +65636,24 @@
       "duration_ms": 290106,
       "name": "\u6625\u8352\u3089\u3057",
       "url": "https://open.spotify.com/track/0P3S2XjVi8AzTGCcshYKhT"
+    },
+    {
+      "album": {
+        "name": "\u6642\u304c\u6b62\u307e\u3063\u305f\u65e5",
+        "url": "https://open.spotify.com/album/1rcXwMSIv9TBarherm5vMX"
+      },
+      "artists": [
+        {
+          "name": "Lilas",
+          "url": "https://open.spotify.com/artist/1qM11R4ylJyQiPJ0DffE9z"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247499,
+      "name": "\u6642\u304c\u6b62\u307e\u3063\u305f\u65e5",
+      "url": "https://open.spotify.com/track/4oOkLIEPoBYlCWk9P1T4uI"
     },
     {
       "album": {
@@ -71547,6 +71623,32 @@
     },
     {
       "album": {
+        "name": "pajama songs",
+        "url": "https://open.spotify.com/album/2EZhbDIDvLpZBoWGXZwvhv"
+      },
+      "artists": [
+        {
+          "name": "Sakura Fujiwara",
+          "url": "https://open.spotify.com/artist/5tvnQkP9zNAqYW2YKYk1Et"
+        },
+        {
+          "name": "\u6e21\u8fba\u7fd4\u592a",
+          "url": "https://open.spotify.com/artist/6v8wDyIrJSvfY7lFIX4Byr"
+        },
+        {
+          "name": "Yuga",
+          "url": "https://open.spotify.com/artist/2QPqMxppznwSxghh3R8WrT"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253698,
+      "name": "\u898b\u4e0a\u3052\u3066\u3054\u3089\u3093\u591c\u306e\u661f\u3092 (feat. \u512a\u6cb3)",
+      "url": "https://open.spotify.com/track/0gyJXgTxcVV7iYuHrjj3uU"
+    },
+    {
+      "album": {
         "name": "\u7981\u3058\u624b",
         "url": "https://open.spotify.com/album/0zOYbmHO5dAdRM6c7KyK00"
       },
@@ -72060,6 +72162,24 @@
       "duration_ms": 177640,
       "name": "\u8e0a\u308b\u8e0a\u308b\u591c",
       "url": "https://open.spotify.com/track/4zGteIpeyU3LFtvUuQAY7Q"
+    },
+    {
+      "album": {
+        "name": "\u8e0f\u8de1",
+        "url": "https://open.spotify.com/album/27KkbZ0YIJ3SMQq0BFF6fe"
+      },
+      "artists": [
+        {
+          "name": "\u30b9\u30fc\u30d1\u30fc\u767b\u5c71\u90e8",
+          "url": "https://open.spotify.com/artist/5evTVfgO40erEFI5qBxtQ9"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201733,
+      "name": "\u8e0f\u8de1",
+      "url": "https://open.spotify.com/track/1bpvQfLRDVMFGjvLrP2IMQ"
     },
     {
       "album": {
@@ -72642,7 +72762,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 281047,
       "name": "\u9178\u3044\u3082\u3001\u7518\u3044\u3082",
       "url": "https://open.spotify.com/track/5WmdviTp3fncfurzSGDcf5"

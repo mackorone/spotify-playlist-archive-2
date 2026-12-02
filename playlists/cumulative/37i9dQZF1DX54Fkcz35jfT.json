@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-07-23",
-  "description": "\u56fd\u5185\u5916\u306e\u69d8\u3005\u306a\u30b7\u30fc\u30f3\u3068\u5171\u9cf4\u3059\u308b\u65e5\u672c\u306e\u30e9\u30a6\u30c9\u30fb\u30ed\u30c3\u30af\u3092\u7279\u96c6\u3002/  Discover the intensity and emotion resonating through Japan\u2019s hard rock. Cover: FZMZ",
+  "description": "\u56fd\u5185\u5916\u306e\u69d8\u3005\u306a\u30b7\u30fc\u30f3\u3068\u5171\u9cf4\u3059\u308b\u65e5\u672c\u306e\u30e9\u30a6\u30c9\u30fb\u30ed\u30c3\u30af\u3092\u7279\u96c6\u3002/  Discover the intensity and emotion resonating through Japan\u2019s hard rock. Cover: \u82b1\u51b7\u3048\u3002",
   "name": "Loud Rock Japan",
   "tracks": [
     {
@@ -1391,6 +1391,24 @@
     },
     {
       "album": {
+        "name": "Through the Night",
+        "url": "https://open.spotify.com/album/6K83H6rrdrJQ8rl4v1wZW2"
+      },
+      "artists": [
+        {
+          "name": "HAGANE",
+          "url": "https://open.spotify.com/artist/0aid1vDJX1Ao4fgm3lUREs"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 392866,
+      "name": "Crystal of Tears",
+      "url": "https://open.spotify.com/track/1dD1Gwp2xNIagHPQgIbQDs"
+    },
+    {
+      "album": {
         "name": "CULT SPEAKERS",
         "url": "https://open.spotify.com/album/1iCqSSwihsJjHUMoT067Da"
       },
@@ -2258,7 +2276,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-04",
+      "date_removed": null,
       "duration_ms": 233122,
       "name": "Firestarter",
       "url": "https://open.spotify.com/track/5JpHfVIJG0XEJjUhnKeyhb"
@@ -2276,7 +2294,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 234766,
       "name": "Firestarter",
       "url": "https://open.spotify.com/track/3PkVsdTPpvE1E9YpyNKybm"
@@ -3486,7 +3504,7 @@
       ],
       "date_added": "2026-08-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 228919,
       "name": "Japanese Young Punk",
       "url": "https://open.spotify.com/track/4qNthuQbiGFzOp9WRDQcZt"
@@ -5282,7 +5300,7 @@
       ],
       "date_added": "2024-01-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 192500,
       "name": "O\uff65TA\uff65KU\u30e9\u30d6\u30ea\u30fc\u4f1d\u8aac",
       "url": "https://open.spotify.com/track/1i8HL5vylExlgvbUbVLLdC"
@@ -7462,7 +7480,7 @@
       ],
       "date_added": "2023-07-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-18",
+      "date_removed": null,
       "duration_ms": 285700,
       "name": "THE LAST ROCKSTARS - PARIS MIX",
       "url": "https://open.spotify.com/track/3V3BVSPAsXD3keTsZTXF4k"
@@ -7910,7 +7928,7 @@
       ],
       "date_added": "2025-03-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 258100,
       "name": "Vertigo",
       "url": "https://open.spotify.com/track/5WqrUkIkSR3MWcJq18bJ6Y"
@@ -9165,6 +9183,24 @@
     },
     {
       "album": {
+        "name": "\u4e00\u9583",
+        "url": "https://open.spotify.com/album/449jOzZmpIkpgitTEt26TA"
+      },
+      "artists": [
+        {
+          "name": "MAN WITH A MISSION",
+          "url": "https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244040,
+      "name": "\u4e00\u9583",
+      "url": "https://open.spotify.com/track/7anr9lo16ufKzekQpsuN7V"
+    },
+    {
+      "album": {
         "name": "\u4eee\u9762\u821e\u8e0f",
         "url": "https://open.spotify.com/album/4oUtcD69j94SCf98v529vR"
       },
@@ -9555,6 +9591,24 @@
     },
     {
       "album": {
+        "name": "UMAMI",
+        "url": "https://open.spotify.com/album/0H4qxXfwnk41nQpliFvDBj"
+      },
+      "artists": [
+        {
+          "name": "\u82b1\u51b7\u3048\u3002",
+          "url": "https://open.spotify.com/artist/4N2I7VsF86h59tbsvVoB1h"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209293,
+      "name": "\u62b9\u8336\u65e5\u548c",
+      "url": "https://open.spotify.com/track/7nyKpepeAzo9zqUjQs65Ha"
+    },
+    {
+      "album": {
         "name": "\u6681\u30a2\u30a4\u30c7\u30f3\u30c6\u30a3\u30c6\u30a3",
         "url": "https://open.spotify.com/album/3KB7bquyMHBddtSfqC5gou"
       },
@@ -9876,7 +9930,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 202800,
       "name": "\u8ca0\u3051\u72ac\u304b\u3089\u30b9\u30bf\u30fc",
       "url": "https://open.spotify.com/track/40AyoJntGdArFrZ6ClQQV8"

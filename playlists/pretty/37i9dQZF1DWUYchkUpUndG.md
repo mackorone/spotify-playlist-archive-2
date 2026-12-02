@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 
 > Discover new christian and gospel music\. Cover:Neon Adejo
 
-[Spotify](https://open.spotify.com/user/spotify) - 68,843 likes - 97 songs - 9 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 68,885 likes - 97 songs - 9 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -106,4 +106,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 | 96 | [You](https://open.spotify.com/track/7lBhvIEarAPyJQJ8FvQUba) | [Acer Chap](https://open.spotify.com/artist/5YNkYzr55ZiVnViUEWE4uR) | [Milestones \- Rising Above](https://open.spotify.com/album/5lkrTaVGQ346Xi6RKG6gWU) | 3:13 |
 | 97 | [It Is True \(You Are Good\)](https://open.spotify.com/track/1csmgZPzEexHzQoaVnZg7z) | [Ethan Otedola](https://open.spotify.com/artist/68wbSl6oNKgoiTZm7vN0UK) | [It Is True \(You Are Good\)](https://open.spotify.com/album/4bTZOnMTIYZ1SrSK4b3KRU) | 11:19 |
 
-Snapshot ID: `AAAAAOGmmnGN3KXYcmTT/kHnJCcVjFLB`
+Snapshot ID: `AAAAAK2EYXiguAlvZR3GSS3nXNfH9Cqh`

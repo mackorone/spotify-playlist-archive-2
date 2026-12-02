@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-04-19",
-  "description": "Ready for some sweet harmony or explosive combination of your favourite couple or troublemakers. (Cover: Izykite)",
+  "description": "Ready for some sweet harmony or explosive combination of your favourite couple or troublemakers. (Cover: LEECHANGSUB)",
   "name": "K-Pop Duets (\ub7ec\ube14\ub9ac \ub4c0\uc5e3)",
   "tracks": [
     {
@@ -1424,6 +1424,28 @@
       "duration_ms": 293160,
       "name": "Even for a moment",
       "url": "https://open.spotify.com/track/1nS7nL6Kyh8p0DOglJTdfD"
+    },
+    {
+      "album": {
+        "name": "Even If I Wake Up Alone",
+        "url": "https://open.spotify.com/album/38snE9FbJpN7hb6DnH3ePr"
+      },
+      "artists": [
+        {
+          "name": "LEECHANGSUB",
+          "url": "https://open.spotify.com/artist/1rp5HzWaNwgauM5W5YmZ3U"
+        },
+        {
+          "name": "Solar",
+          "url": "https://open.spotify.com/artist/5cYcI546S8Lf97m4mNdYLD"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260000,
+      "name": "Even If I Wake Up Alone",
+      "url": "https://open.spotify.com/track/44AoYJjuhXMyw9l87c9P7M"
     },
     {
       "album": {
@@ -3294,7 +3316,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 173418,
       "name": "Milk Cocoa",
       "url": "https://open.spotify.com/track/4EeeqhHAd1q692ZyJd4CCS"

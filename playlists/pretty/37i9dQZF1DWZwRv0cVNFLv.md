@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZwRv0cVNFLv.md) - [plain]
 
 > Sounds of the city to help you drift off.
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,289 likes - 138 songs - 6 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,286 likes - 138 songs - 6 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZwRv0cVNFLv.md) - [plain]
 | 18 | [Downtown Downpour](https://open.spotify.com/track/3Zgn6XmGBpUEH6XPB1y2TV) | [Night FX](https://open.spotify.com/artist/1dZ9mvDheQ7JxOi6iyia0T) | [City Traffic In Rain](https://open.spotify.com/album/4MAXiCUje28VZnSxH2Du9K) | 2:50 |
 | 19 | [Downpour In Rome](https://open.spotify.com/track/7hRj21ne1a6mKQ5Sshp99u) | [Sound Artique](https://open.spotify.com/artist/1wbmmKbMGdsLhNQ05aJFRF) | [Downpour In Rome](https://open.spotify.com/album/0HP3HQ3M0MZZ1kird4pJ6P) | 2:19 |
 | 20 | [Rain Pouring In The City](https://open.spotify.com/track/3XHbeOtycDSejQORyYIoAv) | [Elements of Nature](https://open.spotify.com/artist/3r1H7zt8YmcO8Vj20uEMy5) | [Rain Pouring In The City](https://open.spotify.com/album/2f0mg3uG2ltyjgplyPFr4Z) | 2:56 |
-| 21 | [Windy State Rain](https://open.spotify.com/track/4lyBgF8EiRwYk9uDIubPDj) | [Elvine](https://open.spotify.com/artist/3udPu5UsIIGPmxUVqhjj2n) | [Heavy Clouds Above Chicago](https://open.spotify.com/album/1Thj8M5pb4p1EvDfEDha6H) | 2:21 |
+| 21 | [Windy State Rain](https://open.spotify.com/track/4lyBgF8EiRwYk9uDIubPDj) | [esperos](https://open.spotify.com/artist/3nQdnUJzgAr6z8bsk87q0L) | [Heavy Clouds Above Chicago](https://open.spotify.com/album/1Thj8M5pb4p1EvDfEDha6H) | 2:21 |
 | 22 | [Patio De Comidas](https://open.spotify.com/track/1lyxuKF7x6VNlcPIYPqegt) | [Comer Para Vivir](https://open.spotify.com/artist/4ZSY2phizCjuJH6jwz2wJ7) | [Zona De Comidas \#2](https://open.spotify.com/album/525NMehgx6e3UCNTuBOKAI) | 4:06 |
 | 23 | [Calm Rain In Amsterdam](https://open.spotify.com/track/0mMU6uYrfUTg56cmiHEEX5) | [X.L.T](https://open.spotify.com/artist/5XmANDHn1nUVL3rVyohz9t) | [Calm Rain In Amsterdam](https://open.spotify.com/album/5DhKyOGI7pqsnzfcoIGzyF) | 2:50 |
 | 24 | [San Diego Midnight](https://open.spotify.com/track/5Q87QXu9YuIk385PWnKqbW) | [Night Time Outside](https://open.spotify.com/artist/7lzAX6NnJRXwEqdaxPqzOe) | [San Diego](https://open.spotify.com/album/4Z84n5Mec3GOLchDhYGX2i) | 2:40 |
@@ -147,4 +147,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZwRv0cVNFLv.md) - [plain]
 | 137 | [The Traffic Outside My Window](https://open.spotify.com/track/13NOI7OLx28MRJzV1qfTAc) | [ASMR HD](https://open.spotify.com/artist/7nR813jWFgkPsXs1GjrzZk) | [Asmr \- Sleep City Ambience \- 1 Hour Instant Sleep Aid](https://open.spotify.com/album/4LN15tnPV8FEIf9nMQIvtr) | 2:10 |
 | 138 | [Night Noise](https://open.spotify.com/track/4mBGQVyCLMEhN8ty5KZrJG) | [Global Ambience](https://open.spotify.com/artist/1goj961rAV1i8TIFFVKUJ8) | [Sonidos De Riviera Maya](https://open.spotify.com/album/4L4NhyU5kOqqxWo9Q31nbg) | 2:30 |
 
-Snapshot ID: `AAAAALr0q3gdIAo0o1EPKHVniAlpwkri`
+Snapshot ID: `AAAAABRS4MU1VX1ams2+YQEonY7O+rDP`

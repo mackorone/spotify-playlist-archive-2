@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUI9wBgUr4BH.md) - [plain]
 
 > Les hits de demain sont déjà ici\. Photo :  Dua Lipa
 
-[Spotify](https://open.spotify.com/user/spotify) - 616,721 likes - 40 songs - 2 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 616,689 likes - 40 songs - 2 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUI9wBgUr4BH.md) - [plain]
 | 39 | [Pumped Up Kicks](https://open.spotify.com/track/35tbU5JgunboLHBaUJnqqZ) | [Bormin’](https://open.spotify.com/artist/2DCCeNy7EIhIt2TceZELw5) | [Pumped Up Kicks](https://open.spotify.com/album/38Ew64EUTNSxobuP09ucyZ) | 2:20 |
 | 40 | [Deliciosa](https://open.spotify.com/track/17QCWlVhlMWt5VVwale5nS) | [Josas](https://open.spotify.com/artist/13IyCFiPKhpVejuTyNulgU) | [Deliciosa](https://open.spotify.com/album/2yQEjpmi32nlH7DLUl62cd) | 2:45 |
 
-Snapshot ID: `AAAAAMP+usWtkDilji107KO9gYwAcM3M`
+Snapshot ID: `AAAAAJhMulQq3kR6QnW23LA8HhCvnDxe`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcLP9S6ATGK.md) - [plain]
 
 > Menemani akhir pekanmu dengan lagu\-lagu terbaru\. Cover: The Lantis
 
-[Spotify](https://open.spotify.com/user/spotify) - 167,788 likes - 101 songs - 6 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 167,773 likes - 101 songs - 6 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcLP9S6ATGK.md) - [plain]
 | 100 | [Persetan Dunia](https://open.spotify.com/track/0Xf3fUeaePv6ZpZqBPAKJu) | [Adikara](https://open.spotify.com/artist/4g69iZz2nk9El5Zf3ttiBN), [Ave](https://open.spotify.com/artist/0kZdHdMdgWhx5B0rhtm11A) | [Persetan Dunia](https://open.spotify.com/album/2FzeYcyLoWVKS2H4Nn1QCa) | 2:13 |
 | 101 | [Strategi Memilikimu](https://open.spotify.com/track/1mwLvEiFXRKrxdFIDiuySS) | [Alisha Dira](https://open.spotify.com/artist/7HGA1yaatBdtc7N7S7gPFi) | [Strategi Memilikimu](https://open.spotify.com/album/6h0LAtMzO6fNCDQjgsQUtJ) | 3:34 |
 
-Snapshot ID: `AAAAAF58rjGkPHeMKPcYF61NBVfy41Y+`
+Snapshot ID: `AAAAAF70nyutsc8vlaZqJoqWfsFItTpp`

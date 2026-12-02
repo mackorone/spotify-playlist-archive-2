@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX50KNyX4Fc9O.md) - [plain]
 
 > Keep your finger on the pulse of pop\. Cover: Becca Hatch
 
-[Spotify](https://open.spotify.com/user/spotify) - 129,811 likes - 100 songs - 5 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 129,795 likes - 100 songs - 5 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX50KNyX4Fc9O.md) - [plain]
 | 99 | [FREAK IN ME](https://open.spotify.com/track/6gVoKqqZXp7D5ZijHGLUFz) | [PRINS](https://open.spotify.com/artist/1aA95KMV62fwsApbrObQwq) | [MESSY, YOUNG & ABLE](https://open.spotify.com/album/0yLWdVzkPfbtEIkcZ4jpvI) | 2:57 |
 | 100 | [Marmalade Magic](https://open.spotify.com/track/51g043YIIZMoEHj1CooYw8) | [COTERIE](https://open.spotify.com/artist/0152lAerTxFtfqXBnJi8TY) | [Marmalade Magic](https://open.spotify.com/album/5WHRtU3Q1337Tmh5qIzFai) | 3:28 |
 
-Snapshot ID: `AAAAADOfId+uNbDn8AJOARB+WpbtZKD5`
+Snapshot ID: `AAAAADsl3+L0tHayVk8ixInVxakxb+rV`

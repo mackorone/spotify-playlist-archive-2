@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Desperate Journalist, Captain Margaret, The Birch and more",
+  "description": "With Desperate Journalist, Captain Margaret, JUST LIZZY and more",
   "name": "DePitcha Radio",
   "tracks": [
     {
@@ -1418,7 +1418,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 278108,
       "name": "Another Life",
       "url": "https://open.spotify.com/track/1XkFICmCusitYkiiAFREeG"
@@ -1664,7 +1664,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 232744,
       "name": "Astray",
       "url": "https://open.spotify.com/track/626buYgXKNlVA0yBsI45j6"
@@ -3928,7 +3928,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 322285,
       "name": "Catchphrase",
       "url": "https://open.spotify.com/track/6S8UZBUZc607oWvnVQEGmO"
@@ -4264,7 +4264,7 @@
       ],
       "date_added": "2026-10-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-15",
+      "date_removed": null,
       "duration_ms": 244598,
       "name": "Cinematic World",
       "url": "https://open.spotify.com/track/6PISRCG0sR1qSKDCj3SgPV"
@@ -4408,7 +4408,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 349239,
       "name": "Clean",
       "url": "https://open.spotify.com/track/4wxuDT9p1wPnlIYMGnwU8b"
@@ -7470,7 +7470,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 228600,
       "name": "Embroidery",
       "url": "https://open.spotify.com/track/45k3H2DuvtlnP8ghPOB1wu"
@@ -8394,7 +8394,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 205365,
       "name": "FANGIRL",
       "url": "https://open.spotify.com/track/62qaIXXQpfWwFmWPgxucEU"
@@ -8542,6 +8542,24 @@
       "duration_ms": 220375,
       "name": "Feel Alive",
       "url": "https://open.spotify.com/track/7B2Q27D4nSvwZexBbyrVP5"
+    },
+    {
+      "album": {
+        "name": "Feel It Again",
+        "url": "https://open.spotify.com/album/1iQolSO9I8lcQmCpX1E0cf"
+      },
+      "artists": [
+        {
+          "name": "Steve Next Door",
+          "url": "https://open.spotify.com/artist/0CGblvKsQTpcvvnw2I1JCx"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175473,
+      "name": "Feel It Again",
+      "url": "https://open.spotify.com/track/0gXGRLpE8vqfsmARnCI4Uf"
     },
     {
       "album": {
@@ -13498,7 +13516,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 216973,
       "name": "Landfill",
       "url": "https://open.spotify.com/track/0t9JhAD6JPixxWKMVYdpYL"
@@ -14216,7 +14234,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 259840,
       "name": "Living The Dream",
       "url": "https://open.spotify.com/track/3P9g9xPpj9KCFzNEGmjuet"
@@ -14414,7 +14432,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 187071,
       "name": "Love & Hate",
       "url": "https://open.spotify.com/track/1BWO0H2dWosBTTCmKEQW23"
@@ -14656,7 +14674,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 345230,
       "name": "Luvurgurl",
       "url": "https://open.spotify.com/track/05EXjL88NiXSOedFEWhBka"
@@ -15098,7 +15116,7 @@
       ],
       "date_added": "2026-02-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 340409,
       "name": "Mental Health (MIK\u2019s Miasma)",
       "url": "https://open.spotify.com/track/1gNXkCxKqF3ZFveWOVpSX4"
@@ -17138,7 +17156,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 265803,
       "name": "One Dimension Girl",
       "url": "https://open.spotify.com/track/6yeJQ0TOhmNequNtzVXrs4"
@@ -17336,7 +17354,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 259526,
       "name": "Out of the Woods",
       "url": "https://open.spotify.com/track/13BBnMppwhyYy05ltRZIqC"
@@ -17668,7 +17686,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 187226,
       "name": "Passage",
       "url": "https://open.spotify.com/track/4X23YkiidxsnxSsbBNf1Ix"
@@ -18164,7 +18182,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 230375,
       "name": "Primary",
       "url": "https://open.spotify.com/track/3VMsVctpacmnH24pFMhmIa"
@@ -18774,7 +18792,7 @@
       ],
       "date_added": "2026-06-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-24",
+      "date_removed": null,
       "duration_ms": 308189,
       "name": "Requiem for My Memories",
       "url": "https://open.spotify.com/track/3yFsLOkdfCpXRzMWH2NLsZ"
@@ -19874,7 +19892,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 236666,
       "name": "Sense of Purpose",
       "url": "https://open.spotify.com/track/5DeHhd62EYuKKKmkvqfR2z"
@@ -23760,7 +23778,7 @@
       ],
       "date_added": "2026-10-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 205040,
       "name": "The Letter",
       "url": "https://open.spotify.com/track/1dcRx4S6Hpd9JM6PNT4mbU"
@@ -25236,7 +25254,7 @@
       ],
       "date_added": "2026-10-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 262280,
       "name": "Towers",
       "url": "https://open.spotify.com/track/5ojTnhj24LeKKAEinAbOdS"
@@ -25990,7 +26008,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 185510,
       "name": "Vampire Desire",
       "url": "https://open.spotify.com/track/7G4G4Dmpok1ptnbXRGSMKq"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXca8AyWK6Y7g.md) - [plain]
 
 > just trying our best 📸 Julia Campbell
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,513,114 likes - 100 songs - 5 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,512,842 likes - 100 songs - 5 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXca8AyWK6Y7g.md) - [plain]
 | 99 | [Maggie](https://open.spotify.com/track/4a2r6VPZAbFcSX1qf0Aw74) | [Cassandra Coleman](https://open.spotify.com/artist/1O6GvgnaHzgcFlCX6RlhYV) | [Maggie](https://open.spotify.com/album/4OmNQi3AudOnWKdhTQpkD7) | 3:32 |
 | 100 | [Noah](https://open.spotify.com/track/1Ez185Inp2jiQWtcvtAQXl) | [Emei](https://open.spotify.com/artist/7E2aQQjErJocovYFjYLzWU) | [Night at the Opera](https://open.spotify.com/album/30XL7bANBr0cBA9nVCq8CN) | 2:39 |
 
-Snapshot ID: `AAAAAMgHQ0kfD+xvdoeORRd1S44QgZgK`
+Snapshot ID: `AAAAAM7WdyGDSYIt+0mTt3IOnS7JP1Ev`

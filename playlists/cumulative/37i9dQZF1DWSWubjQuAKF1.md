@@ -4,7 +4,7 @@
 
 > świeże brzmienia na horyzoncie ✨ Cover: Kinga Wołoszyn
 
-1,057 songs - 2 day 3 hr 37 min
+1,058 songs - 2 day 3 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -524,11 +524,12 @@
 | [monika](https://open.spotify.com/track/4WxETZqfG7iGCIxI21G9pE) | [Piotr Odoszewski](https://open.spotify.com/artist/46nannj2VJWVBAgoh7EvSk) | [monika](https://open.spotify.com/album/41ksbu4TQ61rGzDsGp3vuh) | 2:51 | 2024-06-28 | 2024-08-02 |
 | [More than friends](https://open.spotify.com/track/1vZYCrvrO1hoxAbVN70hnw) | [Felivers](https://open.spotify.com/artist/0jEJGHxA3gkLdjviT1H0wk), [zdunekk](https://open.spotify.com/artist/4HslOaTdnHIBXMAVlZQIOU) | [4 lata 4 stany \(Deluxe\)](https://open.spotify.com/album/33X4ETnGaaQvImfNAhsQ2x) | 3:02 | 2024-06-28 | 2024-08-23 |
 | [morze dalej zimne](https://open.spotify.com/track/13dtlYx0QRQn91gcoRn76Q) | [pszona](https://open.spotify.com/artist/4aDCdXr7zIjjO8zk9URwMq) | [morze dalej zimne](https://open.spotify.com/album/6E9cmfQBcmqN7MGTV1TiT9) | 2:56 | 2025-11-04 | 2026-03-06 |
-| [Most \- projekt Ogrody Śródmieście \(Profanumbeats remix\)](https://open.spotify.com/track/12UEAXlefpq8xaxOSROOZL) | [Karolina Charko](https://open.spotify.com/artist/41Vn3mPwudcXJZGgzmK53q), [Profanumbeats](https://open.spotify.com/artist/4DuanqZYQj4sQbvuQBtiHp) | [Most \- projekt Ogrody Śródmieście \(Profanumbeats remix\)](https://open.spotify.com/album/4lPVJXmnxw2amQKC3QFP3p) | 4:18 | 2026-10-22 |  |
+| [Most \- projekt Ogrody Śródmieście \(Profanumbeats remix\)](https://open.spotify.com/track/12UEAXlefpq8xaxOSROOZL) | [Karolina Charko](https://open.spotify.com/artist/41Vn3mPwudcXJZGgzmK53q), [Profanumbeats](https://open.spotify.com/artist/4DuanqZYQj4sQbvuQBtiHp) | [Most \- projekt Ogrody Śródmieście \(Profanumbeats remix\)](https://open.spotify.com/album/4lPVJXmnxw2amQKC3QFP3p) | 4:18 | 2026-10-22 | 2026-12-02 |
 | [Moulin Rouge](https://open.spotify.com/track/2gyPFCycuWJz2VBEhWsiy2) | [Hania](https://open.spotify.com/artist/4orDCRH2msx7nvHsbWP2aa) | [Moulin Rouge](https://open.spotify.com/album/519i4BHq8cnRC8Xq78k6zT) | 2:58 | 2026-11-19 |  |
 | [Movie Scene](https://open.spotify.com/track/08rIyrMwsKpn2h59mpD6cF) | [grentperez](https://open.spotify.com/artist/73BLwSX6gsNeVzS7DgI4xe) | [Movie Scene](https://open.spotify.com/album/2Fgr8yKGVEDXaqRzByaV3J) | 3:00 | 2025-02-20 | 2025-04-18 |
 | [Może wolniej](https://open.spotify.com/track/6PM2WnI82OpoQAN3eWqTMi) | [Dominik Dudek](https://open.spotify.com/artist/2WfziyvfQ6eZG7iL9h7SVx) | [Może wolniej](https://open.spotify.com/album/51gwYmWzH81RaKsDL5KXfa) | 2:25 | 2026-01-30 | 2026-05-01 |
 | [możemorze](https://open.spotify.com/track/0IE7cjqYVMWRliklJuU0nn) | [pszona](https://open.spotify.com/artist/4aDCdXr7zIjjO8zk9URwMq), [BSK](https://open.spotify.com/artist/5yx3ksMAPQgeaCbT7pgko2), [prześwit](https://open.spotify.com/artist/48pF8m5m2dDUQHlP1WiU7f) | [możemorze](https://open.spotify.com/album/0pny6F5xvOvZy3AI6hMdj3) | 2:39 | 2026-09-24 |  |
+| [Możemy to przespać](https://open.spotify.com/track/4K2cge69YD9mkpqqqn0Z5W) | [Martyna Baranowska](https://open.spotify.com/artist/5qMLMV4Czbb9puv6O8Rd9b) | [Możemy to przespać](https://open.spotify.com/album/1PgDkYUVvg8nMZMhPxRMo2) | 2:32 | 2026-11-26 |  |
 | [my](https://open.spotify.com/track/19dHt2hh8aaWNCDC3ReLZY) | [Zalia](https://open.spotify.com/artist/3VKQYnCpM6ofG8QUmlnW6d) | [my](https://open.spotify.com/album/19GsnIluYB9d42QHswzfej) | 3:36 | 2024-07-11 | 2024-11-08 |
 | [Myślę o Tobie przed snem](https://open.spotify.com/track/3rOeJECNSOOU8LZCXhyu0X) | [Julia Rocka](https://open.spotify.com/artist/3KK1cO0sCWl01U14rS7wwN) | [Myślę o Tobie przed snem](https://open.spotify.com/album/6Hkegvu8DbNmV8KfVkZsbd) | 2:52 | 2024-10-18 | 2025-01-24 |
 | [Mów do Mnie](https://open.spotify.com/track/2SSzVxGRaNdP86juW7aEJ3) | [OG KAMKA](https://open.spotify.com/artist/4PWPZvjcjwtAh07gTsNPTb), [Viki Gabor](https://open.spotify.com/artist/3yCRvilOBzRkyxOsOi4tsR) | [Mów do Mnie](https://open.spotify.com/album/6OayOjwX7kDU1ZhDAEJEIJ) | 2:38 | 2025-12-18 | 2026-02-06 |

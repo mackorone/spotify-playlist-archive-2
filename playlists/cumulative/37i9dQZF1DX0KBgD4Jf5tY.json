@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-09",
-  "description": "Solo musica indipendente \ud83c\uddee\ud83c\uddf9, aggiornata il mercoled\u00ec. <a href=\"spotify:artist:17QBHdgLxgft4GXWLznQv4\">Zoe</a> in cover. ",
+  "description": "Solo musica indipendente \ud83c\uddee\ud83c\uddf9, aggiornata il mercoled\u00ec. I <a href=\"spotify:artist:7cVx4fhcL6xSWjE0LkROU6\">bravissimi ragazzi</a> in cover. ",
   "name": "Fresh Finds Italia",
   "tracks": [
     {
@@ -208,7 +208,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 149500,
       "name": "+ vivo + ti odio",
       "url": "https://open.spotify.com/track/0FJpFqzgnFsqkwlY3QnCaI"
@@ -1570,7 +1570,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 194986,
       "name": "Abitudini",
       "url": "https://open.spotify.com/track/7asR4ToYYfndk0b8csnNh4"
@@ -2138,6 +2138,24 @@
       "duration_ms": 277180,
       "name": "Al suo riposo",
       "url": "https://open.spotify.com/track/47AEJ7ZhJvcJYbcKIgLIPb"
+    },
+    {
+      "album": {
+        "name": "Ruvido, toccare",
+        "url": "https://open.spotify.com/album/3LZTmdrAxHQsvpB40ptL7p"
+      },
+      "artists": [
+        {
+          "name": "Gaia Morelli",
+          "url": "https://open.spotify.com/artist/3tgCaL6JQGlCnLmNyjs84B"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251280,
+      "name": "Albero da frutto",
+      "url": "https://open.spotify.com/track/03SQ7Uzy73Z09TR6HfF2nP"
     },
     {
       "album": {
@@ -3556,7 +3574,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 163828,
       "name": "ARIA",
       "url": "https://open.spotify.com/track/2VbXos2OGdq0tfCpT3ORKi"
@@ -6014,7 +6032,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 199191,
       "name": "calciomercato",
       "url": "https://open.spotify.com/track/2aFCsLWWoHcqpQZWZwG90A"
@@ -7484,6 +7502,24 @@
       "duration_ms": 206666,
       "name": "Che male c'\u00e8?",
       "url": "https://open.spotify.com/track/7dV5IhoorEN6HzOqIkPyjt"
+    },
+    {
+      "album": {
+        "name": "bravissimi ragazzi, vol. 1",
+        "url": "https://open.spotify.com/album/5xIBQ9h9tM5jXAyaNRV5du"
+      },
+      "artists": [
+        {
+          "name": "bravissimi ragazzi",
+          "url": "https://open.spotify.com/artist/7cVx4fhcL6xSWjE0LkROU6"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224515,
+      "name": "che mi fai???",
+      "url": "https://open.spotify.com/track/2ZZGSGca6mNOBamDmXD8CR"
     },
     {
       "album": {
@@ -16286,6 +16322,28 @@
       "duration_ms": 305000,
       "name": "Hard Tarantella",
       "url": "https://open.spotify.com/track/0XStJCyj4Q8eNtuyFcoifu"
+    },
+    {
+      "album": {
+        "name": "HARDSTYLER",
+        "url": "https://open.spotify.com/album/38j3mjeQhXUvUaQriayBKi"
+      },
+      "artists": [
+        {
+          "name": "1nine08",
+          "url": "https://open.spotify.com/artist/6i84sqAjyq8cxizf6MaI4H"
+        },
+        {
+          "name": "niccolo",
+          "url": "https://open.spotify.com/artist/5oBWqmkCMgX1KKJlEzL6Xd"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141250,
+      "name": "HARDSTYLER",
+      "url": "https://open.spotify.com/track/4ke0KFhfyCyVTnp4QaE1rx"
     },
     {
       "album": {
@@ -29271,6 +29329,24 @@
     },
     {
       "album": {
+        "name": "Papa fascista",
+        "url": "https://open.spotify.com/album/59eNnQ3vSITJy4u8RbzURi"
+      },
+      "artists": [
+        {
+          "name": "CIGNO",
+          "url": "https://open.spotify.com/artist/70Fvv8XwCCBE4PM0JaTsKI"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167235,
+      "name": "Papa fascista",
+      "url": "https://open.spotify.com/track/56v55a6u528VeuedL6ksEJ"
+    },
+    {
+      "album": {
         "name": "Needed You",
         "url": "https://open.spotify.com/album/3SiXcsoFUHGmbOtnP39RxF"
       },
@@ -29716,6 +29792,24 @@
       "duration_ms": 148000,
       "name": "PASTIGLIE BLU",
       "url": "https://open.spotify.com/track/3S3QnIeVFa2HXKcoK4mw3U"
+    },
+    {
+      "album": {
+        "name": "coming of age",
+        "url": "https://open.spotify.com/album/3jRmvBYzoASoB1r80uxXus"
+      },
+      "artists": [
+        {
+          "name": "Sara Baroni",
+          "url": "https://open.spotify.com/artist/4pjOlW7P9PpmsMyJvksXBq"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171726,
+      "name": "pastries",
+      "url": "https://open.spotify.com/track/0M0HKuy0M53iAuiI5eja6B"
     },
     {
       "album": {
@@ -30244,7 +30338,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 153200,
       "name": "pessimi amici (bruttastoria)",
       "url": "https://open.spotify.com/track/0062wLdfuIs2SYdb6bvlD6"
@@ -33578,6 +33672,24 @@
       "duration_ms": 197282,
       "name": "Rotterdam",
       "url": "https://open.spotify.com/track/0zyw45b8liedkjfjOUbPnQ"
+    },
+    {
+      "album": {
+        "name": "magicappello",
+        "url": "https://open.spotify.com/album/4ozJUoKQx3BfDGuFz91hTK"
+      },
+      "artists": [
+        {
+          "name": "PETRA",
+          "url": "https://open.spotify.com/artist/3vouXKg5qDbuhmktukBZLQ"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183272,
+      "name": "rovinosa",
+      "url": "https://open.spotify.com/track/0wO7vy6GPhCSmGENmYaPy7"
     },
     {
       "album": {
@@ -37762,7 +37874,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 132000,
       "name": "stare fermi mette ansia",
       "url": "https://open.spotify.com/track/2F4RMFMEVkEkoBkjY2o4bD"
@@ -41635,6 +41747,32 @@
     },
     {
       "album": {
+        "name": "UNA MACCHINA",
+        "url": "https://open.spotify.com/album/0aiz2hFZZYrppOuzKgQUcA"
+      },
+      "artists": [
+        {
+          "name": "\u00e9cole",
+          "url": "https://open.spotify.com/artist/398nsxSkvbelv4Owh9b4XI"
+        },
+        {
+          "name": "Deja",
+          "url": "https://open.spotify.com/artist/5ep0PsVlBz2dJ2ViJZqcXx"
+        },
+        {
+          "name": "Close Listen",
+          "url": "https://open.spotify.com/artist/1nYewcxiLilP3ju14xOaov"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183374,
+      "name": "UNA MACCHINA",
+      "url": "https://open.spotify.com/track/0W0njT2UDDqWViwAqMQBL3"
+    },
+    {
+      "album": {
         "name": "UNA RAPINA",
         "url": "https://open.spotify.com/album/0iTPVBzJFhkURyaWonVLEg"
       },
@@ -43330,7 +43468,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 256306,
       "name": "What Went Wrong",
       "url": "https://open.spotify.com/track/7fmuHqq4rYIl0fr1X7DtWQ"

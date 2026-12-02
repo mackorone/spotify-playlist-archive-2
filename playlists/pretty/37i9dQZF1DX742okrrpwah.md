@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 
 > RnBoi, Marine, Ofenbach x Norma Jean Martin, Franglish et Louane au top des nouveautés de la semaine !
 
-[Spotify](https://open.spotify.com/user/spotify) - 418,893 likes - 89 songs - 4 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 418,833 likes - 89 songs - 4 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -98,4 +98,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 | 88 | [Kounti Cheba](https://open.spotify.com/track/1EdCSgjHQMhVhh25hOkSpQ) | [Acid Arab](https://open.spotify.com/artist/3ShO8tPKqXUUpOA0urOWW7), [Sofiane Saidi](https://open.spotify.com/artist/6VnkIRZde53ai5TtkMulr4) | [Kounti Cheba](https://open.spotify.com/album/6SdhigT1ohDmNivkwZc3hp) | 3:31 |
 | 89 | [Mistakes](https://open.spotify.com/track/4f4jkb9MYqeuwWvazzyOdd) | [Blynk](https://open.spotify.com/artist/5QudGDXQi1yGCjENRjMNeQ) | [Mistakes](https://open.spotify.com/album/0Z08bUOG6QXnGWnamsjtTA) | 2:35 |
 
-Snapshot ID: `AAAAAGUD5+RWvPIISWxkqvWICpI8zKZt`
+Snapshot ID: `AAAAAF0iv6ciZ5+m1XEEqstHeTdkIsmu`

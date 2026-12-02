@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1X23oiQRTB5.md) - [plain]
 
 > Cherry Pie au top de la première playlist de rap français.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,423,369 likes - 40 songs - 1 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,422,950 likes - 40 songs - 1 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1X23oiQRTB5.md) - [plain]
 | 39 | [GDG](https://open.spotify.com/track/02QtmORyVRyo2uB34OjZYN) | [Booba](https://open.spotify.com/artist/58wXmynHaAWI5hwlPZP3qL) | [BLANCO NEMESIS](https://open.spotify.com/album/2r2FNHpDrYUD8A7j5yZvyo) | 2:27 |
 | 40 | [Précipices](https://open.spotify.com/track/1jRBZIoOhzuFUZOHzsCaHk) | [SCH](https://open.spotify.com/artist/2kXKa3aAFngGz2P4GjG5w2) | [Précipices & Professionnels](https://open.spotify.com/album/3JVJPxQ3ayZi4zvXfXMBHE) | 1:41 |
 
-Snapshot ID: `AAAAAJspOviWWcILfe4xrGNpocsPtt69`
+Snapshot ID: `AAAAAA4uDYplFCXU25dJUjKeL09tXsRW`

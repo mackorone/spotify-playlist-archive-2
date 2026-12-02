@@ -4,7 +4,7 @@
 
 > Play these festive songs upon a winter's night, and have yourself a folksy little Christmas now\. Cover: She & Him
 
-298 songs - 17 hr 21 min
+299 songs - 17 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -204,6 +204,7 @@
 | [Pretty Paper](https://open.spotify.com/track/4gm5KpR05qlC0iN0xfNnba) | [The Lumineers](https://open.spotify.com/artist/16oZKvXb6WkQlVAjwo2Wbg) | [Pretty Paper](https://open.spotify.com/album/175Q2OnzK8z1vb4X8ryB7e) | 2:50 | 2021-12-24 | 2024-04-19 |
 | [Purple Snowflakes](https://open.spotify.com/track/0xTkzzs6CAcDPpJ8C2Lijn) | [Jessie Baylin](https://open.spotify.com/artist/1hzFN1aqlgBtzx2WnSK6tT) | [Purple Snowflakes](https://open.spotify.com/album/1dFxiR0rMxrO5eHmZnfuXN) | 2:59 | 2021-12-24 |  |
 | [Rexroth's Daughter](https://open.spotify.com/track/0Yj8SWQh7DAKlzLmvFjkyD) | [Winterbloom](https://open.spotify.com/artist/7px8GPCFd83A8CWTstThGQ) | [Winterbloom: Traditions Rearranged](https://open.spotify.com/album/5aAsQgYXJADCo6JUcw9iww) | 4:18 | 2021-12-24 | 2023-12-16 |
+| [River](https://open.spotify.com/track/6FRp7oWjxIVbFSAjYQjgKv) | [Brandi Carlile](https://open.spotify.com/artist/2sG4zTOLvjKG1PSoOyf5Ej) | [River](https://open.spotify.com/album/5lP3w4pppBEKlKhTKbahvz) | 4:03 | 2026-12-02 |  |
 | [River](https://open.spotify.com/track/3OWDjREsOTGLOYHB2JZkYG) | [Hurray For The Riff Raff](https://open.spotify.com/artist/2xLEV2jDreAOcpJXFNoXyt) | [My Dearest Darkest Neighbor](https://open.spotify.com/album/6TqZFQjNfsOFRJoic0KrI9) | 4:48 | 2022-11-15 | 2023-12-16 |
 | [River](https://open.spotify.com/track/0DAmSYQW9kq9gQNDI002KP) | [Joni Mitchell](https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve) | [Blue](https://open.spotify.com/album/1vz94WpXDVYIEGja8cjFNa) | 4:05 | 2021-12-24 | 2023-12-16 |
 | [River](https://open.spotify.com/track/4XPC5QEa8US2fNStQ5LIYk) | [Joni Mitchell](https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve), [Canadian Chamber Choir](https://open.spotify.com/artist/1WusniewK32JmIEMtBWnXx), [Karla Ferguson](https://open.spotify.com/artist/3jSRAP373uRmafudqVrj3x) | [Seasons of Life and Landscape](https://open.spotify.com/album/2h13BU85H4mJzbihJpuGXD) | 4:13 | 2023-12-15 |  |

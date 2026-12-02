@@ -1485,6 +1485,24 @@
     },
     {
       "album": {
+        "name": "Empathy / Soul Seek",
+        "url": "https://open.spotify.com/album/5rzGhqtP1WYyMny8OuoGhR"
+      },
+      "artists": [
+        {
+          "name": "Emi Galvan",
+          "url": "https://open.spotify.com/artist/5A4rzeZ3KXx7VYvcna6awj"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 239040,
+      "name": "Empathy",
+      "url": "https://open.spotify.com/track/6uBwQKd6iVChoQxsqXvPsk"
+    },
+    {
+      "album": {
         "name": "Endlessly",
         "url": "https://open.spotify.com/album/7pm6OVEHugLTU7FMb17yIp"
       },
@@ -5448,6 +5466,24 @@
       "duration_ms": 234169,
       "name": "Something Real",
       "url": "https://open.spotify.com/track/2678BoumxAEUu69yEcu4bR"
+    },
+    {
+      "album": {
+        "name": "Empathy / Soul Seek",
+        "url": "https://open.spotify.com/album/5rzGhqtP1WYyMny8OuoGhR"
+      },
+      "artists": [
+        {
+          "name": "Emi Galvan",
+          "url": "https://open.spotify.com/artist/5A4rzeZ3KXx7VYvcna6awj"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242903,
+      "name": "Soul Seek",
+      "url": "https://open.spotify.com/track/4DuBluNs4Chcht9fuARW3O"
     },
     {
       "album": {

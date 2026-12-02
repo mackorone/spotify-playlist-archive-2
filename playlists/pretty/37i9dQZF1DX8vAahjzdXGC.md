@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 
 > Rilisan baru pekan ini dari eńau,  The Lantis, HYUKOH, 落日飛車 Sunset Rollercoaster, dan masih banyak lagi dari dalam dan mancanegara.
 
-[Spotify](https://open.spotify.com/user/spotify) - 255,041 likes - 108 songs - 6 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 255,007 likes - 108 songs - 6 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 | 18 | [Siapa Aku Sebenarnya?](https://open.spotify.com/track/7BFfiTpxxbtNiGjoqCyuuf) | [Celyna Grace](https://open.spotify.com/artist/7ofzlcvCaN0u5naaoIiPKi) | [Siapa Aku Sebenarnya?](https://open.spotify.com/album/0j4RMnYFaNNHrAnWg5Q4Zq) | 4:14 |
 | 19 | [Dekap Abadi](https://open.spotify.com/track/4tywosye4uEKwGGurqIelY) | [Virzha](https://open.spotify.com/artist/5iHfwaDNZ11Y0yAyQVYDmy) | [Dekap Abadi](https://open.spotify.com/album/3tcdIhF9ur67sjbQKn8rMx) | 3:35 |
 | 20 | [Konco Saklawase](https://open.spotify.com/track/0Xr8ThR6eJbIPaJUnot5Pe) | [Ndarboy Genk](https://open.spotify.com/artist/7FHGSpmUoIkL2hG6T0qvrJ) | [Konco Saklawase](https://open.spotify.com/album/0erGMiQd7MjmWobOk4Vj17) | 5:20 |
-| 21 | [KOPDES](https://open.spotify.com/track/0BPUWH111fESmUAqtGXd5U) | [Juan Reza](https://open.spotify.com/artist/1BHC0jEJgDvNXlLhojMUbf), [Silet Open Up](https://open.spotify.com/artist/5naPJsWUJ6y22yKXA6dX36), [Roy Ricardo](https://open.spotify.com/artist/5FNjcLo3JUBlYPrOH2bOIr) | [KOPDES](https://open.spotify.com/album/7th9VYwBBMnarku0vkEMck) | 4:01 |
+| 21 | [KOPDES](https://open.spotify.com/track/0BPUWH111fESmUAqtGXd5U) | [Juan Reza](https://open.spotify.com/artist/1BHC0jEJgDvNXlLhojMUbf), [Silet Open Up](https://open.spotify.com/artist/5naPJsWUJ6y22yKXA6dX36), [Roy Ricardo](https://open.spotify.com/artist/5FNjcLo3JUBlYPrOH2bOIr) | [KOPDES](https://open.spotify.com/album/7th9VYwBBMnarku0vkEMck) | 3:30 |
 | 22 | [Beranjak](https://open.spotify.com/track/3VDyZtx4ixbiM6UFsshwCb) | [Awdella](https://open.spotify.com/artist/2A7XpBQ8X227lVi5BphdPw) | [Beranjak](https://open.spotify.com/album/2OcyX9fqBm9UqozlqgDR7J) | 3:38 |
 | 23 | [Senja di Bulan November](https://open.spotify.com/track/07PwN5lwPIuCHWgSEDSAII) | [David Bayu](https://open.spotify.com/artist/3jeN1xOULuoVF6284LDaQO) | [Senja di Bulan November](https://open.spotify.com/album/3SocbC4F05Q9mtLdVMiOCm) | 4:40 |
 | 24 | [Matahari](https://open.spotify.com/track/5VkmRPjeOcsfMXsK4Y3gxX) | [Endah N Rhesa](https://open.spotify.com/artist/0GH4vb2jkC3AVxMChCp1W7) | [Menyambut Matahari](https://open.spotify.com/album/3Hmg95xN5CiaVpw1ahtmyw) | 3:25 |
@@ -117,4 +117,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 | 107 | [Ayah](https://open.spotify.com/track/1PWxYFLoRym2VMPGn4bXpm) | [Hezky Jo](https://open.spotify.com/artist/1FO1Zgj1ozLtN503tCsRtJ) | [Ayah](https://open.spotify.com/album/3yeNDTjzmmaFnEPh7FemIq) | 3:46 |
 | 108 | [Boru Panggoaran](https://open.spotify.com/track/2Y5kwqRDSj9I9vsiNixdXu) | [Judika](https://open.spotify.com/artist/5fS7aONqrIhiw6YzgKVOsd), [Cleo Mora](https://open.spotify.com/artist/4Va5likm2bKzzqRhCcqyFG) | [Boru Panggoaran](https://open.spotify.com/album/1ZYlFViacYh55IIxTTSbNr) | 4:53 |
 
-Snapshot ID: `AAAAAMwRVhWP8/gTJ4144QqqqwP/d+RN`
+Snapshot ID: `AAAAAKucu4RMNJNRoJKVbd2M6TbbPwtV`

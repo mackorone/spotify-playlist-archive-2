@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0jAiO33gxlI.md) - [plain]
 
 > Os lançamentos e melhores sons do rap nacional\. Foto: Coruja
 
-[Spotify](https://open.spotify.com/user/spotify) - 226,106 likes - 75 songs - 3 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 226,092 likes - 75 songs - 3 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0jAiO33gxlI.md) - [plain]
 | 74 | [PÁSSARO DE FOGO](https://open.spotify.com/track/0FhZog1xeezGrOOR1PbgfN) | [Coruja](https://open.spotify.com/artist/6mw0OyFqwxCOmz1v3W3htO), [Tropkillaz](https://open.spotify.com/artist/5bzWtCkjIAMgN93gLt56SO) | [PÁSSARO DE FOGO](https://open.spotify.com/album/4EtS83ycRsmuOLGK46mtUn) | 2:42 |
 | 75 | [DEZEMBRO SEM NATAL](https://open.spotify.com/track/1p0O6L3CgM8HJnK3xvpxJx) | [Niink](https://open.spotify.com/artist/6MQ7E3HXWR3Djm3miL79mn), [Dj KLJay](https://open.spotify.com/artist/2MpPNxxzzAF1gWSyEotsNV), [Supernova Ent](https://open.spotify.com/artist/3prRKGJz16RRMRSIM97nHw) | [ESSÊNCIA DE RISCO](https://open.spotify.com/album/1isEZTDWqASfLOXpzAWVlA) | 3:07 |
 
-Snapshot ID: `AAAAALm9B8b0Aj1TguwYP1ciuRq6UH4z`
+Snapshot ID: `AAAAAMjraXQ9/BVwWvg5JnosKBUP0DNF`

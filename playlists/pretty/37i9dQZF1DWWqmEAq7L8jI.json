@@ -1,12 +1,12 @@
 {
   "description": "Dale play y que la m\u00fasica te acompa\u00f1e  \ud83d\udcf8 Morat",
-  "num_followers": 349184,
+  "num_followers": 349186,
   "original_name": "Radio Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAD7BgfSKi638V/kc//xB2yl+eWLS",
+  "snapshot_id": "AAAAAM78qhz+veA0hzVdMkUD30dC7/O0",
   "tracks": [
     {
       "added_at": "2026-11-27 03:00:52",
@@ -563,22 +563,6 @@
     {
       "added_at": "2026-11-27 03:00:52",
       "album": {
-        "name": "23",
-        "url": "https://open.spotify.com/album/7c4Q9TaHo8VHacdzpGw2JI"
-      },
-      "artists": [
-        {
-          "name": "Morat",
-          "url": "https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD"
-        }
-      ],
-      "duration_ms": 187605,
-      "name": "23",
-      "url": "https://open.spotify.com/track/03I0v50PLHMxgP5CjzCwt3"
-    },
-    {
-      "added_at": "2026-11-27 03:00:52",
-      "album": {
         "name": "Fiesta Nacional (Mtv Unplugged)",
         "url": "https://open.spotify.com/album/72XWQY6SO3b4M01tHYsIM7"
       },
@@ -595,6 +579,22 @@
       "duration_ms": 249306,
       "name": "Loco (Tu Forma de Ser) [Ft. Rub\u00e9n Albarr\u00e1n] - MTV Unplugged",
       "url": "https://open.spotify.com/track/0639sfoRA7sW4fGS1EzcQu"
+    },
+    {
+      "added_at": "2026-11-27 03:00:52",
+      "album": {
+        "name": "23",
+        "url": "https://open.spotify.com/album/7c4Q9TaHo8VHacdzpGw2JI"
+      },
+      "artists": [
+        {
+          "name": "Morat",
+          "url": "https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD"
+        }
+      ],
+      "duration_ms": 187605,
+      "name": "23",
+      "url": "https://open.spotify.com/track/03I0v50PLHMxgP5CjzCwt3"
     },
     {
       "added_at": "2026-11-27 03:00:52",
@@ -1055,22 +1055,6 @@
     {
       "added_at": "2026-11-27 03:00:52",
       "album": {
-        "name": "\u00bfD\u00f3nde Bailar\u00e1n Las Ni\u00f1as?",
-        "url": "https://open.spotify.com/album/6BvR8xqcnvm7Gpmmnr7JKa"
-      },
-      "artists": [
-        {
-          "name": "Ximena Sari\u00f1ana",
-          "url": "https://open.spotify.com/artist/7plUpXSFcSJUZSiZAoXqr1"
-        }
-      ],
-      "duration_ms": 214527,
-      "name": "Cobarde",
-      "url": "https://open.spotify.com/track/4rbFRFbocQDMubY2l2qM1K"
-    },
-    {
-      "added_at": "2026-11-27 03:00:52",
-      "album": {
         "name": "50 Horas",
         "url": "https://open.spotify.com/album/1VAw66UdPTMhoKLRTk7OrA"
       },
@@ -1087,6 +1071,22 @@
       "duration_ms": 164758,
       "name": "50 Horas",
       "url": "https://open.spotify.com/track/6F4aIikY2WK9tHZtJCubp9"
+    },
+    {
+      "added_at": "2026-11-27 03:00:52",
+      "album": {
+        "name": "\u00bfD\u00f3nde Bailar\u00e1n Las Ni\u00f1as?",
+        "url": "https://open.spotify.com/album/6BvR8xqcnvm7Gpmmnr7JKa"
+      },
+      "artists": [
+        {
+          "name": "Ximena Sari\u00f1ana",
+          "url": "https://open.spotify.com/artist/7plUpXSFcSJUZSiZAoXqr1"
+        }
+      ],
+      "duration_ms": 214527,
+      "name": "Cobarde",
+      "url": "https://open.spotify.com/track/4rbFRFbocQDMubY2l2qM1K"
     },
     {
       "added_at": "2026-11-27 03:00:52",
@@ -1255,6 +1255,22 @@
     {
       "added_at": "2026-11-27 03:00:52",
       "album": {
+        "name": "OTRA NOCHE M\u00c1S",
+        "url": "https://open.spotify.com/album/0fp4aihuep4yUtd1CqVGO3"
+      },
+      "artists": [
+        {
+          "name": "TOBIKA",
+          "url": "https://open.spotify.com/artist/2aJA34lnMLsr3deynZN9I5"
+        }
+      ],
+      "duration_ms": 153600,
+      "name": "OTRA NOCHE M\u00c1S",
+      "url": "https://open.spotify.com/track/28lGd1vKd5v8UPEvccdbsT"
+    },
+    {
+      "added_at": "2026-11-27 03:00:52",
+      "album": {
         "name": "Golpes en el Coraz\u00f3n",
         "url": "https://open.spotify.com/album/1v2sXZ3GCmKSwGOM24VSiZ"
       },
@@ -1271,22 +1287,6 @@
       "duration_ms": 211268,
       "name": "Golpes en el Coraz\u00f3n",
       "url": "https://open.spotify.com/track/5fXk93H1gUgNtZrDGiNLR4"
-    },
-    {
-      "added_at": "2026-11-27 03:00:52",
-      "album": {
-        "name": "OTRA NOCHE M\u00c1S",
-        "url": "https://open.spotify.com/album/0fp4aihuep4yUtd1CqVGO3"
-      },
-      "artists": [
-        {
-          "name": "TOBIKA",
-          "url": "https://open.spotify.com/artist/2aJA34lnMLsr3deynZN9I5"
-        }
-      ],
-      "duration_ms": 153600,
-      "name": "OTRA NOCHE M\u00c1S",
-      "url": "https://open.spotify.com/track/28lGd1vKd5v8UPEvccdbsT"
     },
     {
       "added_at": "2026-11-27 03:00:52",
@@ -1583,6 +1583,22 @@
     {
       "added_at": "2026-11-27 03:00:52",
       "album": {
+        "name": "Prometieron volar",
+        "url": "https://open.spotify.com/album/2lBkfSRpIuPR09IaLGiqn4"
+      },
+      "artists": [
+        {
+          "name": "Benjam\u00edn Amadeo",
+          "url": "https://open.spotify.com/artist/6GYXfifD78PYARjZzxQzrG"
+        }
+      ],
+      "duration_ms": 194560,
+      "name": "Tu y yo",
+      "url": "https://open.spotify.com/track/3TPJ3wIbNBNoYb9cisIAXY"
+    },
+    {
+      "added_at": "2026-11-27 03:00:52",
+      "album": {
         "name": "Yo No Te Pido la Luna",
         "url": "https://open.spotify.com/album/64RDIlFxajlL9xg1XuXCTW"
       },
@@ -1615,22 +1631,6 @@
       "duration_ms": 190580,
       "name": "Toda la Vida",
       "url": "https://open.spotify.com/track/2KSUy9yJZbXXfvIIIqQ6we"
-    },
-    {
-      "added_at": "2026-11-27 03:00:52",
-      "album": {
-        "name": "Prometieron volar",
-        "url": "https://open.spotify.com/album/2lBkfSRpIuPR09IaLGiqn4"
-      },
-      "artists": [
-        {
-          "name": "Benjam\u00edn Amadeo",
-          "url": "https://open.spotify.com/artist/6GYXfifD78PYARjZzxQzrG"
-        }
-      ],
-      "duration_ms": 194560,
-      "name": "Tu y yo",
-      "url": "https://open.spotify.com/track/3TPJ3wIbNBNoYb9cisIAXY"
     },
     {
       "added_at": "2026-11-27 03:00:52",
@@ -1739,6 +1739,22 @@
     {
       "added_at": "2026-11-27 03:00:52",
       "album": {
+        "name": "ALTER EGO",
+        "url": "https://open.spotify.com/album/6usRXLPp6yfNrzYrnLxXQ8"
+      },
+      "artists": [
+        {
+          "name": "Silvestre y La Naranja",
+          "url": "https://open.spotify.com/artist/1hE5imhaIrCEKoHLHW9aCO"
+        }
+      ],
+      "duration_ms": 220964,
+      "name": "PUERTA DEL SOL",
+      "url": "https://open.spotify.com/track/6ERdA2L6d0aKnd0Pd7Tqox"
+    },
+    {
+      "added_at": "2026-11-27 03:00:52",
+      "album": {
         "name": "La despedida",
         "url": "https://open.spotify.com/album/2a3Fn5kNzTeir9wOQPzrc5"
       },
@@ -1755,22 +1771,6 @@
       "duration_ms": 214928,
       "name": "La despedida",
       "url": "https://open.spotify.com/track/6MkJVM8XCjoBBJzmnDZY8y"
-    },
-    {
-      "added_at": "2026-11-27 03:00:52",
-      "album": {
-        "name": "ALTER EGO",
-        "url": "https://open.spotify.com/album/6usRXLPp6yfNrzYrnLxXQ8"
-      },
-      "artists": [
-        {
-          "name": "Silvestre y La Naranja",
-          "url": "https://open.spotify.com/artist/1hE5imhaIrCEKoHLHW9aCO"
-        }
-      ],
-      "duration_ms": 220964,
-      "name": "PUERTA DEL SOL",
-      "url": "https://open.spotify.com/track/6ERdA2L6d0aKnd0Pd7Tqox"
     },
     {
       "added_at": "2026-11-27 03:00:52",

@@ -146,8 +146,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFEazNmNVcS0A.md) - [plain]
 | 136 | [it could be better](https://open.spotify.com/track/0ydM72oBVGpCiaGyrx8Sxh) | [Lewis Watson](https://open.spotify.com/artist/40ELTAg7Kg6vbWnlyx2n9R) | [the morning \(all of the songs\)](https://open.spotify.com/album/4cKBAg2zgjrVF2XefrW4WC) | 4:26 |
 | 137 | [runnersz](https://open.spotify.com/track/33ZGlpwOQ5Wc2u6n8Lq3iZ) | [Joy Orbison](https://open.spotify.com/artist/0aIpJqqTLf683ojWREc5lg) | [still slipping vol\. 1](https://open.spotify.com/album/5atrOg1aO4d5KEcYo4UBIA) | 2:20 |
 | 138 | [Final Breath](https://open.spotify.com/track/22HxXTUuXM2jHtHMcu4V7o) | [Meghan Trainor](https://open.spotify.com/artist/6JL8zeS1NmiOftqZTRgdTz) | [Takin' It Back](https://open.spotify.com/album/4LVa9bljQRvLYpWr8qyaXs) | 2:25 |
-| 139 | [Grateful](https://open.spotify.com/track/1QFLNvJEwuPfvuZxG6cZfm) | [Plan B](https://open.spotify.com/artist/7qlh1IM1XMeQXA9ukp59au) | [Heaven Before All Hell Breaks Loose](https://open.spotify.com/album/2qdRHBPTAehjTckw9H3x0F) | 3:37 |
-| 140 | [The Charms](https://open.spotify.com/track/5PwssuejDp3Ax3KZnwDevL) | [Inhaler](https://open.spotify.com/artist/6lyMYewq2SuTFIXgiv7OxH) | [Open Wide](https://open.spotify.com/album/0BOPVh2yWYPZLXbHRQtib1) | 3:45 |
+| 139 | [The Charms](https://open.spotify.com/track/5PwssuejDp3Ax3KZnwDevL) | [Inhaler](https://open.spotify.com/artist/6lyMYewq2SuTFIXgiv7OxH) | [Open Wide](https://open.spotify.com/album/0BOPVh2yWYPZLXbHRQtib1) | 3:45 |
+| 140 | [Grateful](https://open.spotify.com/track/1QFLNvJEwuPfvuZxG6cZfm) | [Plan B](https://open.spotify.com/artist/7qlh1IM1XMeQXA9ukp59au) | [Heaven Before All Hell Breaks Loose](https://open.spotify.com/album/2qdRHBPTAehjTckw9H3x0F) | 3:37 |
 | 141 | [Closer](https://open.spotify.com/track/1MsLlqPet2u3kfJhtTq5Up) | [Rae Morris](https://open.spotify.com/artist/67xyhWIvYQK5qr6b0gElst) | [Unguarded](https://open.spotify.com/album/0MGNAatiEm1f9dTvLvNY6R) | 3:49 |
 | 142 | [Shoot Me Down](https://open.spotify.com/track/2umo57mtmQOEoCza8OncR0) | [Foxes](https://open.spotify.com/artist/7qRll6DYV06u2VuRPAVqug) | [All I Need \(Deluxe Version\)](https://open.spotify.com/album/6fpZzsdzd04nqiDPWnF2iw) | 3:38 |
 | 143 | [Again](https://open.spotify.com/track/6YrH2Gv2iksIYbAhLcr0NB) | [Inhaler](https://open.spotify.com/artist/6lyMYewq2SuTFIXgiv7OxH) | [Open Wide](https://open.spotify.com/album/0BOPVh2yWYPZLXbHRQtib1) | 3:36 |
@@ -180,4 +180,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFEazNmNVcS0A.md) - [plain]
 | 170 | [Hold On](https://open.spotify.com/track/1Jfl0IXNH6aJgNWSpBNqN2) | [Kid Harpoon](https://open.spotify.com/artist/0raU17YI2OXuenDM7N7gfh) | [Once](https://open.spotify.com/album/2EsDLIabBTzC4IdNU07KAa) | 3:15 |
 | 171 | [Numb](https://open.spotify.com/track/4mlcYfLYLVVIqp9pKL0pcS) | [Kimberly Anne](https://open.spotify.com/artist/7uX9gyS2bhEYXaOjqKnAWq) | [From the Trauma Care Unit](https://open.spotify.com/album/4aDPxEMbiEuwxmzR2s1FKv) | 3:23 |
 
-Snapshot ID: `AcjH+gAAAADIsrSd5uyL2Rle24ZCU2D6`
+Snapshot ID: `AcjO7gAAAACgYMIOb8TlvkuEjTZXPJEV`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1WbjnZYjrqJtumqrSBwlMb.md) - [plain]
 
 > Objectively good music
 
-[BennyE456](https://open.spotify.com/user/bennyellison4) - 15 likes - 1,352 songs - 3 day 11 hr 27 min
+[BennyE456](https://open.spotify.com/user/bennyellison4) - 15 likes - 1,353 songs - 3 day 11 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -1360,5 +1360,6 @@ pretty - [cumulative](/playlists/cumulative/1WbjnZYjrqJtumqrSBwlMb.md) - [plain]
 | 1350 | [The Colosseum \(feat\. Mustafa\)](https://open.spotify.com/track/24FP7CozXv36q27fzHKTYS) | [Rex Orange County](https://open.spotify.com/artist/7pbDxGE6nQSZVfiFdq9lOL), [Mustafa](https://open.spotify.com/artist/1zkKkDDra0jlsiJYz57P3P) | [Dream Fatigue](https://open.spotify.com/album/3eHX7aYtV7VxxSZmWBEKPA) | 2:58 |
 | 1351 | [Dream Fatigue](https://open.spotify.com/track/6NBiQUXz3IRwuNy9X61AuF) | [Rex Orange County](https://open.spotify.com/artist/7pbDxGE6nQSZVfiFdq9lOL) | [Dream Fatigue](https://open.spotify.com/album/3eHX7aYtV7VxxSZmWBEKPA) | 3:09 |
 | 1352 | [Electric Feel](https://open.spotify.com/track/3FtYbEfBqAlGO46NUDQSAt) | [MGMT](https://open.spotify.com/artist/0SwO7SWeDHJijQ3XNS7xEE) | [Oracular Spectacular](https://open.spotify.com/album/6mm1Skz3JE6AXneya9Nyiv) | 3:49 |
+| 1353 | [OUT OF MY MIND](https://open.spotify.com/track/4MXFcXnEb4JzG6h4vpiUWB) | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x), [Ye](https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq) | [OUT OF MY MIND](https://open.spotify.com/album/2AGYicRLaEgTE3eoe8CztA) | 1:46 |
 
-Snapshot ID: `AAAKPZpCdWCjm4BdiG7AIDw4+h23Gr65`
+Snapshot ID: `AAAKP/ZKe0PrvFu3yrHJNn/sMixXQKXz`

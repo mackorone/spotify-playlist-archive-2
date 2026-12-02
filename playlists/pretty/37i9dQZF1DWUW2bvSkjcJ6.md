@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 
 > Neue Musik von Sido, badmómzjay, makko, Jennifer Lopez, Kontra K & vielen mehr!
 
-[Spotify](https://open.spotify.com/user/spotify) - 940,328 likes - 86 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 940,227 likes - 86 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -95,4 +95,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 | 85 | [Sad Anymore](https://open.spotify.com/track/5bxBqb4udXcO8fce391eoJ) | [Muryel](https://open.spotify.com/artist/4Ha661RJU3Gd2Rsd6mVmYn) | [Sad Anymore](https://open.spotify.com/album/22HFerA4nYBg4R5zqSegQi) | 3:03 |
 | 86 | [The Prophet](https://open.spotify.com/track/1ThGsAO9QRLSPUrL5ZP5kS) | [Armin van Buuren](https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5) | [The Prophet](https://open.spotify.com/album/2cx2B73YcX5yQ2cjlG6bSM) | 3:27 |
 
-Snapshot ID: `AAAAAEhr1LwcS5dHbUgpB6nka/hw5UUE`
+Snapshot ID: `AAAAAB4b914tGUOlf3foaTDoJCJqdqz0`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 
 > Endelig fredag, og endelig ny musik bl.a\. med debutalbum fra GUZO og ny hip hop fra Wesmo, Belly og mange flere!!!
 
-[Spotify](https://open.spotify.com/user/spotify) - 130,894 likes - 93 songs - 4 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 130,885 likes - 93 songs - 4 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -102,4 +102,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 | 92 | [INY MINY](https://open.spotify.com/track/1xXIinroqwX3g5u6zJtJkg) | [AM STAR](https://open.spotify.com/artist/51XFNpHouCVcu0XOXFARs4) | [INY MINY](https://open.spotify.com/album/4TX5cIm5sfuo5GTiyh1eql) | 3:02 |
 | 93 | [Red Wine](https://open.spotify.com/track/154fvzRLj3qesMqt20mm8k) | [Sally Week](https://open.spotify.com/artist/453S4398k8gbkMaaTiqBN6) | [Red Wine](https://open.spotify.com/album/0GacvWsO3OutZO0sXs4CsO) | 3:14 |
 
-Snapshot ID: `AAAAAOVhUKxKQkR3mPlZtVmjr0CCPmlo`
+Snapshot ID: `AAAAAOWmOhe2txe19wG0MkYIK2icAtl2`

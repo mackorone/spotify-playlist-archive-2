@@ -4,7 +4,7 @@
 
 > The best NCS songs that are copyright free and safe music for gaming, live streaming, studying\. Official playlist from NoCopyrightSounds\. Cover: Don Diablo
 
-2,491 songs - 5 day 11 hr 58 min
+2,492 songs - 5 day 12 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -958,6 +958,7 @@
 | [Heaven & Hell](https://open.spotify.com/track/12mUiAGnkttkpoqRrZvjtF) | [Lost Sky](https://open.spotify.com/artist/157L8iTHgbdrKVxdQEXluh), [Chris Linton](https://open.spotify.com/artist/5Wpn7BDRJ8oq7CcF1EufWI) | [Heaven & Hell](https://open.spotify.com/album/5xKDyLDeZi8g3aGYcrfiTr) | 4:08 | 2026-09-04 |  |
 | [Heaven Knows](https://open.spotify.com/track/4vmOIctOvLOEH4744M9rCu) | [Vizzen](https://open.spotify.com/artist/0EKwbldduMcVWub0o2V5e5), [Protolizard](https://open.spotify.com/artist/7nlh1D3MwQ7LOIcCD6jFya) | [Heaven Knows](https://open.spotify.com/album/5yGK4IS1eeotZoaFnG2mFX) | 2:57 | 2023-02-28 | 2023-08-10 |
 | [Heaven Knows](https://open.spotify.com/track/6fBQdJMVDUz8h5piNMANyR) | [Vizzen](https://open.spotify.com/artist/0EKwbldduMcVWub0o2V5e5), [Protolizard](https://open.spotify.com/artist/7nlh1D3MwQ7LOIcCD6jFya) | [Heaven Knows](https://open.spotify.com/album/7vWYstd0NFHNY1xfY8jjgF) | 2:57 | 2026-11-22 |  |
+| [Heaven's Gate](https://open.spotify.com/track/1WnEWEIxd3IeifRRzU7vv1) | [Whos Fault](https://open.spotify.com/artist/4Biuvz61tKXgbVNUH4uTDS) | [Heaven's Gate](https://open.spotify.com/album/206fWdtWIIUV3JgdW0oYFW) | 5:02 | 2026-12-02 |  |
 | [Heavenly](https://open.spotify.com/track/2iZ5A2VbDZrG0v6PbX1fge) | [Cream Blade](https://open.spotify.com/artist/5Px3CFPaLOQwOILnyQ5HwS), [romi](https://open.spotify.com/artist/03fWMFv4epXaib7b7PDP78) | [Heavenly](https://open.spotify.com/album/1xpjDJ5O5f6CwedPdhLYea) | 4:26 | 2026-11-22 |  |
 | [Heavens](https://open.spotify.com/track/5c2cQpd0gNAELo2rNzVITl) | [Kozah](https://open.spotify.com/artist/0g6PJw04eyN85JxQAGGdF4) | [Heavens](https://open.spotify.com/album/4RKsyx6GT1i9qoJngtEw7i) | 3:20 | 2026-11-22 |  |
 | [Heavens Gate](https://open.spotify.com/track/3DjqBxATb9PxHFEL9BdopC) | [Anikdote](https://open.spotify.com/artist/41LqrhKD3Hs6MOOFPhb59G), [Absent](https://open.spotify.com/artist/07XaX6Avlobw33v76hUWRq), [CRAVE](https://open.spotify.com/artist/464itU0zCBaWNGoPMzkM1Z) | [Heavens Gate](https://open.spotify.com/album/2zrZg2iwivVb1oj13pL4mO) | 4:02 | 2026-11-22 |  |

@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/2fEpJ8cYYNOZXDpwysSpHg">Natania</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-162 songs - 7 hr 36 min
+163 songs - 7 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [CHESS \(DAHYUN\)](https://open.spotify.com/track/0dvrmOYJJHSCG9MKyclogF) | [TWICE](https://open.spotify.com/artist/7n2Ycct7Beij7Dj7meI4X0), [DAHYUN](https://open.spotify.com/artist/5mq0LKFisC0tRxuvBVAY5P) | [TEN: The Story Goes On](https://open.spotify.com/album/40sp9TMuaBxgumWUY2XgZO) | 2:29 | 2025-11-13 |  |
 | [CLEO](https://open.spotify.com/track/6K7f7IQm4shmQVtvizFTFw) | [Halle Abadi](https://open.spotify.com/artist/7mA4vx3PZgpnmvmvYblrTW) | [CLEO](https://open.spotify.com/album/2gRjWGznX1WuVOynDvsrXS) | 2:38 | 2025-07-03 |  |
 | [Comfortable](https://open.spotify.com/track/2wpbd3TMjF3zuJhSwln1iX) | [Halle Abadi](https://open.spotify.com/artist/7mA4vx3PZgpnmvmvYblrTW) | [Comfortable](https://open.spotify.com/album/4IyNzsMpD1ztwKGEgQjsxC) | 2:26 | 2025-07-03 |  |
+| [Confidence](https://open.spotify.com/track/4QDB3SOGXUlLQrIhBHGSOw) | [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX) | [Confidence](https://open.spotify.com/album/7edpuZuWYWgdotNqkesWMV) | 2:27 | 2026-12-01 |  |
 | [Control](https://open.spotify.com/track/5NH6GqeHO5Zi4bJpPfnwPs) | [Armaan Malik](https://open.spotify.com/artist/4IKVDbCSBTxBeAsMKjAuTs) | [Control](https://open.spotify.com/album/6QRfFKXgzfBmVcdrUq6L9u) | 2:33 | 2025-07-03 |  |
 | [Cope](https://open.spotify.com/track/2MyUXJbj196Hv3zdWUivXp) | [Not Famous](https://open.spotify.com/artist/2iKfppgaY3Er8HpZWh4rBt) | [Cope](https://open.spotify.com/album/3TYKjOUpuQo1iV4NShBPPN) | 2:46 | 2025-07-03 |  |
 | [CROWN](https://open.spotify.com/track/1JArK6kqe9N0xmBR1mktkT) | [King](https://open.spotify.com/artist/5NHm4TU5Twz7owibYxJfFU), [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX) | [NEW LIFE](https://open.spotify.com/album/1ERhZcW27LyJkW1w0hy8Tt) | 3:17 | 2025-07-03 |  |

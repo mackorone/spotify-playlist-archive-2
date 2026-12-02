@@ -1,12 +1,12 @@
 {
   "description": "Expand your mind with these psychedelic rock treasures. Cover: The Doors",
-  "num_followers": 1268673,
+  "num_followers": 1268705,
   "original_name": "Psychedelic Rock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPmW4GJ81mhgyScMeIDwX3+zoolN",
+  "snapshot_id": "AAAAAH0ioF49QKToWRIevjL4neUkDpV/",
   "tracks": [
     {
       "added_at": "2024-07-12 17:17:21",
@@ -447,22 +447,6 @@
     {
       "added_at": "2024-07-12 17:17:21",
       "album": {
-        "name": "Experience Hendrix: The Best Of Jimi Hendrix",
-        "url": "https://open.spotify.com/album/2vfiwvlxOBNBohRXfvlMtY"
-      },
-      "artists": [
-        {
-          "name": "Jimi Hendrix",
-          "url": "https://open.spotify.com/artist/776Uo845nYHJpNaStv1Ds4"
-        }
-      ],
-      "duration_ms": 312426,
-      "name": "Voodoo Child (Slight Return)",
-      "url": "https://open.spotify.com/track/6d3I7THB2bONUkxOo1DvmZ"
-    },
-    {
-      "added_at": "2024-07-12 17:17:21",
-      "album": {
         "name": "Cheap Thrills",
         "url": "https://open.spotify.com/album/2rogKfOpmCFuqNhtGKf2dX"
       },
@@ -479,6 +463,22 @@
       "duration_ms": 295059,
       "name": "I Need a Man to Love",
       "url": "https://open.spotify.com/track/5Z27tZEeC8WBiQvoDpx1Sw"
+    },
+    {
+      "added_at": "2024-07-12 17:17:21",
+      "album": {
+        "name": "Experience Hendrix: The Best Of Jimi Hendrix",
+        "url": "https://open.spotify.com/album/2vfiwvlxOBNBohRXfvlMtY"
+      },
+      "artists": [
+        {
+          "name": "Jimi Hendrix",
+          "url": "https://open.spotify.com/artist/776Uo845nYHJpNaStv1Ds4"
+        }
+      ],
+      "duration_ms": 312426,
+      "name": "Voodoo Child (Slight Return)",
+      "url": "https://open.spotify.com/track/6d3I7THB2bONUkxOo1DvmZ"
     },
     {
       "added_at": "2024-07-12 17:17:21",
@@ -1115,6 +1115,22 @@
     {
       "added_at": "2024-07-12 17:17:21",
       "album": {
+        "name": "Gold",
+        "url": "https://open.spotify.com/album/5dkntf76VkS2C85Xzjud9E"
+      },
+      "artists": [
+        {
+          "name": "Cream",
+          "url": "https://open.spotify.com/artist/74oJ4qxwOZvX6oSsu1DGnw"
+        }
+      ],
+      "duration_ms": 250413,
+      "name": "Sunshine Of Your Love",
+      "url": "https://open.spotify.com/track/4gxtH5mCSqVPTsqGcWKVOC"
+    },
+    {
+      "added_at": "2024-07-12 17:17:21",
+      "album": {
         "name": "The First Edition",
         "url": "https://open.spotify.com/album/6LZ7MMxdYNUA56kBnqQ6h6"
       },
@@ -1131,22 +1147,6 @@
       "duration_ms": 201213,
       "name": "Just Dropped In (To See What Condition My Condition Was In)",
       "url": "https://open.spotify.com/track/4Wrc3Jz4POj0ibPj5iuq0r"
-    },
-    {
-      "added_at": "2024-07-12 17:17:21",
-      "album": {
-        "name": "Gold",
-        "url": "https://open.spotify.com/album/5dkntf76VkS2C85Xzjud9E"
-      },
-      "artists": [
-        {
-          "name": "Cream",
-          "url": "https://open.spotify.com/artist/74oJ4qxwOZvX6oSsu1DGnw"
-        }
-      ],
-      "duration_ms": 250413,
-      "name": "Sunshine Of Your Love",
-      "url": "https://open.spotify.com/track/4gxtH5mCSqVPTsqGcWKVOC"
     },
     {
       "added_at": "2024-07-12 17:17:21",

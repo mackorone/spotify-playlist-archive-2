@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 205,278 likes - 50 songs - 3 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 205,333 likes - 50 songs - 3 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -42,16 +42,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 32 | [Friends of Mine \- 2010 Remaster](https://open.spotify.com/track/0Mqmt2ZTBRwcwKHDqFR6lw) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 5:43 |
 | 33 | [Out Of My Mind](https://open.spotify.com/track/3tqzVARAmDQHVFBWgAI4jN) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Medazzaland](https://open.spotify.com/album/45nhj07rdso2hymy6daiJW) | 4:20 |
 | 34 | [Love Voodoo](https://open.spotify.com/track/3RI7hSJl6R0AJ1F2iYZqyB) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran](https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T) | 4:58 |
-| 35 | [All She Wants Is \- Single Mix; 2010 Remaster](https://open.spotify.com/track/32IulEFzo5otPbDLWTCvYh) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:28 |
+| 35 | [The Seventh Stranger \- 2010 Remaster](https://open.spotify.com/track/5GAs1mmMCZKrGXxLuxOVUL) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 5:24 |
 | 36 | [Sound of Thunder \- 2010 Remaster](https://open.spotify.com/track/4tSaraTrAALgDPzdapeOcK) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 4:07 |
-| 37 | [The Seventh Stranger \- 2010 Remaster](https://open.spotify.com/track/5GAs1mmMCZKrGXxLuxOVUL) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 5:24 |
+| 37 | [All She Wants Is \- Single Mix; 2010 Remaster](https://open.spotify.com/track/32IulEFzo5otPbDLWTCvYh) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:28 |
 | 38 | [Perfect Day](https://open.spotify.com/track/0sRzDwpSHxPDhpB9yKlTaq) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 3:50 |
-| 39 | [American Science \- 2010 Remaster](https://open.spotify.com/track/2FSDvemGQBdZEJFlG4iSUg) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Notorious \(Deluxe Edition\)](https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC) | 4:43 |
-| 40 | [Too Much Information](https://open.spotify.com/track/3DMO3orHyVwheG0Adbg8Ox) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran](https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T) | 4:55 |
+| 39 | [Too Much Information](https://open.spotify.com/track/3DMO3orHyVwheG0Adbg8Ox) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran](https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T) | 4:55 |
+| 40 | [American Science \- 2010 Remaster](https://open.spotify.com/track/2FSDvemGQBdZEJFlG4iSUg) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Notorious \(Deluxe Edition\)](https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC) | 4:43 |
 | 41 | [I Don't Want Your Love \- Shep Pettibone Mix; 2010 Remaster](https://open.spotify.com/track/14EAufx3zDJvNi4jyrLlCQ) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 3:52 |
 | 42 | [GIVE IT ALL UP \(feat\. Tove Lo\)](https://open.spotify.com/track/413QqGPLAKATGfeFCpk1h5) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Tove Lo](https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK) | [FUTURE PAST](https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A) | 5:07 |
-| 43 | [Free to Love](https://open.spotify.com/track/5qxVZ6IWFklcGwwq31j4oW) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Nile Rodgers](https://open.spotify.com/artist/3yDIp0kaq9EFKe07X1X2rz) | [Free to Love](https://open.spotify.com/album/1acqDrYCwHn33jS4mXl6he) | 3:05 |
-| 44 | [Violence of Summer \(Love's Taking Over\)](https://open.spotify.com/track/7dH1uyeLjl0OHWjaJ1GC5k) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Liberty](https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7) | 4:22 |
+| 43 | [Violence of Summer \(Love's Taking Over\)](https://open.spotify.com/track/7dH1uyeLjl0OHWjaJ1GC5k) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Liberty](https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7) | 4:22 |
+| 44 | [Free to Love](https://open.spotify.com/track/5qxVZ6IWFklcGwwq31j4oW) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Nile Rodgers](https://open.spotify.com/artist/3yDIp0kaq9EFKe07X1X2rz) | [Free to Love](https://open.spotify.com/album/1acqDrYCwHn33jS4mXl6he) | 3:05 |
 | 45 | [What Are the Chances?](https://open.spotify.com/track/5DhND1K80SygVUxb8Pu4Jy) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Paper Gods](https://open.spotify.com/album/2Pvbc55bvFduWqHUUWR0oP) | 4:55 |
 | 46 | [ALL OF YOU](https://open.spotify.com/track/6S4HtlwwMGeBHpMJf7EqXL) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [FUTURE PAST](https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A) | 4:05 |
 | 47 | [White Lines \(Don't Do It\) \[feat\. Melle Mel & Grandmaster Flash & The Furious Five\]](https://open.spotify.com/track/6v3VwiYjFuSYe1pwXGkrOV) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Grandmaster Melle Mel](https://open.spotify.com/artist/0AWhixY9hX7LEPyPMjh4O0), [Grandmaster Flash](https://open.spotify.com/artist/1JfnADNz5yYEq3hrzlZHLk), [The Furious Five](https://open.spotify.com/artist/77iR4WkkEWMrhAw8lFFL2v) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 5:31 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 49 | [EVIL WOMAN](https://open.spotify.com/track/0o4Ae6GviyhijtaJzRGCQa) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [DANSE MACABRE: DE LUXE](https://open.spotify.com/album/0rddUhlCa9avclUuCD3GPA) | 3:50 |
 | 50 | [Electric Barbarella](https://open.spotify.com/track/3dPI9OO8tlRanZEd9OUORv) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Medazzaland](https://open.spotify.com/album/45nhj07rdso2hymy6daiJW) | 5:19 |
 
-Snapshot ID: `awtrAAAAAAAygpl8mpoAl7WDFU8kp1Au`
+Snapshot ID: `awy8gAAAAADX4yWKGEMlEcTRZ/xU+xgD`

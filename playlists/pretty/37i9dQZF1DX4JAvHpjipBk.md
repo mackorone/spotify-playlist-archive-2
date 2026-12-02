@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4JAvHpjipBk.md) - [plain]
 
 > New music from Anuel AA, Travis Scott, Bella Kay, D'Angelo, PAWSA and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,660,620 likes - 100 songs - 5 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,660,142 likes - 100 songs - 5 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4JAvHpjipBk.md) - [plain]
 | 99 | [Oceans](https://open.spotify.com/track/4cHA76B7x39snpRM2mULTp) | [AJ McLean](https://open.spotify.com/artist/5RFf1gyPc9lMOtCq2k6tLl) | [Sex Love And Music](https://open.spotify.com/album/77EgcX72HhPHaY0MT8o0Yf) | 3:20 |
 | 100 | [Where is she? / Farewell](https://open.spotify.com/track/2SJ3eyOB3ngNHUcXAIAyKl) | [Samant](https://open.spotify.com/artist/3uRWOTy9otoxixGe3yG8Bh), [Lou Val](https://open.spotify.com/artist/6u3PN3PCsWLGsw1OffKQ2F) | [Where is she? / Farewell](https://open.spotify.com/album/0kvdiwLzNjDbr996p2MsIH) | 4:21 |
 
-Snapshot ID: `AAAAAPevajInbcosUMk/LVwzr884jenM`
+Snapshot ID: `AAAAADJe5fGAgIcnmLtfnzuPjVdMrqzk`

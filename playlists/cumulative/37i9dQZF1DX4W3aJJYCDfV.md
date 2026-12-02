@@ -4,7 +4,7 @@
 
 > Brand new music from Barry Can't Swim & Erick the Architect, Travis Scott, Bella Kay, D'Angelo and more!
 
-24,637 songs - 55 day 15 hr 32 min
+24,637 songs - 55 day 15 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -11367,7 +11367,7 @@
 | [JIVE](https://open.spotify.com/track/4WJ7z7TqsN06ZXcgfVxCJG) | [Sorry](https://open.spotify.com/artist/5eUda4BaWhUQWWJiP1ml5v) | [JIVE](https://open.spotify.com/album/6L0MoQQNsJMpIxy2H0g98g) | 4:14 | 2025-06-19 | 2025-06-27 |
 | [Job's Not Done \(feat\. ERA\)](https://open.spotify.com/track/2h6zYUzAGc6LNE0jLkazkm) | [Kidwild](https://open.spotify.com/artist/5IR3SxDdtCCw6KD1aoF6w9), [ERA](https://open.spotify.com/artist/4Aefs4DWkn6zjggzBiK7Gj) | [Job's Not Done \(feat\. ERA\)](https://open.spotify.com/album/07DLX06IuDYwIdrbu0K1bq) | 2:27 | 2026-02-06 | 2026-02-13 |
 | [Jocelyn](https://open.spotify.com/track/4kTJ1qEFzbqt1sSigWVzWJ) | [The Beaches](https://open.spotify.com/artist/6ws5XBA70XgeBpnLZhQBoy) | [Jocelyn](https://open.spotify.com/album/2irLfxkqc0T040cfaQ5EkT) | 3:32 | 2024-09-19 | 2024-09-27 |
-| [joe n the juice](https://open.spotify.com/track/6efQxAthHUsiLaUvNUaqbe) | [kwes e](https://open.spotify.com/artist/6bfEL2kyoh9XtiYtpVNozy), [umru](https://open.spotify.com/artist/2Ub06wAIR1hERODcCkKhzx) | [joe n the juice](https://open.spotify.com/album/2xYdS1uez6sudimVpDN9Df) | 2:17 | 2026-11-27 |  |
+| [joe n the juice](https://open.spotify.com/track/6efQxAthHUsiLaUvNUaqbe) | [kwes e](https://open.spotify.com/artist/6bfEL2kyoh9XtiYtpVNozy), [umru](https://open.spotify.com/artist/2Ub06wAIR1hERODcCkKhzx) | [joe n the juice](https://open.spotify.com/album/2xYdS1uez6sudimVpDN9Df) | 2:14 | 2026-11-27 |  |
 | [Joga Bonito](https://open.spotify.com/track/6BjCmSqjuQNWpw0hCrAkW7) | [17](https://open.spotify.com/artist/7dvmA3dQimaTBUlZGYK6PM), [SPKS](https://open.spotify.com/artist/2NdAEb8RQDFGVHhv7kqSCq) | [More To Life](https://open.spotify.com/album/3DGJEL6Ccw8dDBnoRm9VHB) | 2:41 | 2026-04-09 | 2026-04-17 |
 | [Joga Bonito](https://open.spotify.com/track/13bPROSNrEszkMcTtX2SHh) | [AJ Tracey](https://open.spotify.com/artist/4Xi6LSfFqv26XgP9NKN26U) | [Joga Bonito](https://open.spotify.com/album/3wUqdGZHeCToWX30bQMphr) | 2:04 | 2024-04-19 | 2024-04-26 |
 | [Jogodo](https://open.spotify.com/track/2njWzPDRRhsXOUhiA42e62) | [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp), [Asake](https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg) | [Jogodo](https://open.spotify.com/album/5X7g2w1hllfIhYhbyMSLpx) | 3:08 | 2026-01-16 | 2026-01-23 |
@@ -16625,7 +16625,7 @@
 | [Plastic Camelia](https://open.spotify.com/track/0ep3CnoP0dSWyFPUhQJU0D) | [Olof Dreijer](https://open.spotify.com/artist/1Wxx3yxd6gZsNiAF1OwLk0) | [Plastic Camelia / Laurel](https://open.spotify.com/album/12PCtvnkWhvr5RRPXrFxyP) | 4:25 | 2026-04-09 | 2026-04-17 |
 | [Plastic Cigarette](https://open.spotify.com/track/2jCJjRc9mz6VYBMhLy3H9i) | [Zach Bryan](https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2) | [With Heaven On Top](https://open.spotify.com/album/4NvMwUFmY1dcDEgD8KoQjG) | 3:05 | 2026-01-09 | 2026-01-16 |
 | [Plastic Envelope](https://open.spotify.com/track/7oud5ro5Y5yKS38JwYdYoy) | [The Drums](https://open.spotify.com/artist/0p5axeJsbtTCXBrRVoKjwu) | [Plastic Envelope / Protect Him Always](https://open.spotify.com/album/7rmLFKfDkqSUmBOAfJUWTa) | 3:17 | 2023-05-11 | 2023-05-19 |
-| [Plastic Poppies](https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [Plastic Poppies](https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG) | 3:03 | 2026-11-27 |  |
+| [Plastic Poppies](https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [Plastic Poppies](https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG) | 3:01 | 2026-11-27 |  |
 | [Plastic Song](https://open.spotify.com/track/56UaET76SZiFmTcUH2G1qH) | [Alfie Hudson\-Taylor](https://open.spotify.com/artist/11y2Eq03sDToL2xxZmZodV) | [Being In Love / Plastic Song](https://open.spotify.com/album/5GtvuXNROuUJVL3BDKiurM) | 4:49 | 2024-04-11 | 2024-04-19 |
 | [Plasticine](https://open.spotify.com/track/18L1aGbJenvVoDsXyv85NO) | [James Marriott](https://open.spotify.com/artist/14apS9tKI3K30GK92BNQUL) | [Don't Tell The Dog](https://open.spotify.com/album/2da40GDH3ygPRRoJc8n7WG) | 3:02 | 2025-06-12 | 2025-06-20 |
 | [PLATINUM](https://open.spotify.com/track/54yKZ2DQV7laSMTaWKDJBu) | [Tyga](https://open.spotify.com/artist/5LHRHt1k9lMyONurDHEdrp), [YG](https://open.spotify.com/artist/0A0FS04o6zMoto8OKPsDwY) | [PLATINUM](https://open.spotify.com/album/6QQYtQ7qZ6TXU2iskQXh9A) | 2:38 | 2023-06-16 | 2023-06-23 |

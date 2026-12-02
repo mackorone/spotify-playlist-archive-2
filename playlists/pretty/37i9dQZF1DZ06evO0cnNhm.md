@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0cnNhm.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,137 likes - 28 songs - 1 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,141 likes - 28 songs - 1 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,4 +37,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0cnNhm.md) - [plain]
 | 27 | [Last Words](https://open.spotify.com/track/4St6fcntR7xnt010lLUnnA) | [Dario Marianelli](https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg) | [Everest \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/0QjHgymCkjqHShm0iSyrEP) | 2:58 |
 | 28 | [Setting Off From Kathmandu](https://open.spotify.com/track/7xlkdd1ZV7q8eEhc46dE2X) | [Dario Marianelli](https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg) | [Everest \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/0QjHgymCkjqHShm0iSyrEP) | 1:16 |
 
-Snapshot ID: `awtrAAAAAAAFJyQge0mIyWM95SmGObQa`
+Snapshot ID: `awy8gAAAAAD1XH483kuNKL3rLdvFo7O6`

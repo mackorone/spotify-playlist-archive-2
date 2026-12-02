@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYnsOmlEBKuk.md) - [plain]
 
 > Ruido blanco para ayudar a los bebés a dormir.
 
-[Spotify](https://open.spotify.com/user/spotify) - 208,706 likes - 161 songs - 8 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 208,859 likes - 161 songs - 8 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -47,8 +47,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYnsOmlEBKuk.md) - [plain]
 | 37 | [Moon \(Noise\)](https://open.spotify.com/track/16xCeTbNu2DRvdvWyDPwC9) | [Misty Soundscapes](https://open.spotify.com/artist/1o7SZv1Du3ftihuWevNq2N) | [Moon \(Noise\)](https://open.spotify.com/album/6TUDw2xWqVzXNhhfxhNeNO) | 2:55 |
 | 38 | [Pure White Noise](https://open.spotify.com/track/7Fl8xrLFDKNI5QjUWFFFnH) | [Serenumity](https://open.spotify.com/artist/32En5pXu5d8BKmo8Xge8mf) | [Sleep Line Noise](https://open.spotify.com/album/4vfS8yVVlZMkVXIiONIQWd) | 2:08 |
 | 39 | [White Cloud Noise](https://open.spotify.com/track/4sSUWGb5TSL0RWgtcGv7eq) | [Fizzonaut](https://open.spotify.com/artist/0NBa3X8xLJZR9XD1BK7zI9) | [White Cloud Noise](https://open.spotify.com/album/6rKbwqFP19UCdwcCJ0yAUO) | 2:36 |
-| 40 | [Dreamtide Sound](https://open.spotify.com/track/5jKnckdhOSIuO3OkuaeQLA) | [Sinefold](https://open.spotify.com/artist/54rRMIEgFSPh98AQcC6iDP) | [White Noise Veil](https://open.spotify.com/album/51byy40EH3iBASJxFnjNdZ) | 3:21 |
-| 41 | [White Noise Fluff Stuff](https://open.spotify.com/track/51Ok453OoSjLn3vCu9DLPY) | [Aquagirl](https://open.spotify.com/artist/3JzRLQr4GliLDbPaRZ4XPJ) | [White Noise Fluff Stuff](https://open.spotify.com/album/1ubTkeSZncZYpXmsRQSDpP) | 2:56 |
+| 40 | [White Noise Fluff Stuff](https://open.spotify.com/track/51Ok453OoSjLn3vCu9DLPY) | [Aquagirl](https://open.spotify.com/artist/3JzRLQr4GliLDbPaRZ4XPJ) | [White Noise Fluff Stuff](https://open.spotify.com/album/1ubTkeSZncZYpXmsRQSDpP) | 2:56 |
+| 41 | [Dreamtide Sound](https://open.spotify.com/track/5jKnckdhOSIuO3OkuaeQLA) | [Sinefold](https://open.spotify.com/artist/54rRMIEgFSPh98AQcC6iDP) | [White Noise Veil](https://open.spotify.com/album/51byy40EH3iBASJxFnjNdZ) | 3:21 |
 | 42 | [White Noise Study Serenade](https://open.spotify.com/track/5ChpICHrVHhsFY3yOSypMD) | [Haworth in White](https://open.spotify.com/artist/6Z8jsYd7S1YwIhn72j9xqK) | [White Noise Study Serenade](https://open.spotify.com/album/3EO1kgzaATKX9TBDFBOGuc) | 4:50 |
 | 43 | [Dreams & Calmness](https://open.spotify.com/track/295uck3ky42Qj4rxbISGG5) | [X.L.T](https://open.spotify.com/artist/5XmANDHn1nUVL3rVyohz9t) | [Dreams & Calmness](https://open.spotify.com/album/2HOETaIk01hB0glxrTVk39) | 2:39 |
 | 44 | [White Cloud Dreamscape](https://open.spotify.com/track/0NNcVrT5UMYukfgMhP41UU) | [Sleeping Parachuter](https://open.spotify.com/artist/00NdWBjv7CpdfDBXUfg5qq) | [White Cloud Dreamscape](https://open.spotify.com/album/16jIj4vPU3lKtKHzL5Gi9F) | 3:04 |
@@ -62,9 +62,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYnsOmlEBKuk.md) - [plain]
 | 52 | [White Noise in the Cabin](https://open.spotify.com/track/2JVO6M02HMNuW4lbWE8ocT) | [Dream Fuzz](https://open.spotify.com/artist/5g15r7gI0JATorLiQduRkF) | [White Noise for Resting](https://open.spotify.com/album/536RaT7Jmh5B49XMpLZSAe) | 4:25 |
 | 53 | [White Noise Horizon](https://open.spotify.com/track/7eHSX1N2sj6DCdHI4Fd2OK) | [Arven](https://open.spotify.com/artist/5hqFUHrihp00SRWVqz07tI) | [White Noise Horizon](https://open.spotify.com/album/28oJNXLRTsHRt8tQzugXJs) | 2:44 |
 | 54 | [Priceless White Noise](https://open.spotify.com/track/198ccToP7ZpJUUUjOURLS1) | [ZNoize](https://open.spotify.com/artist/2WHtWqbEUv3kRTBhTdeLIG) | [Priceless White Noise](https://open.spotify.com/album/2UNqPOWgKSLRvSxeBiotwb) | 3:48 |
-| 55 | [Wrapped in Soothing White Noise](https://open.spotify.com/track/7ciuALfxne17Z0YjGPwaBN) | [The Clear Mind](https://open.spotify.com/artist/17poofi2R6BSgWBubaEbGs) | [White Noise Cave](https://open.spotify.com/album/248nKykgiNq8NA0bxsgKAM) | 4:47 |
+| 55 | [Dreams & Noise](https://open.spotify.com/track/3BccWFMUmCnKeuOj9LWwga) | [Lowbit Reverie](https://open.spotify.com/artist/5DIWyEN6XZHzs9LVEVsAxv) | [Paradox White Noise](https://open.spotify.com/album/4wBMBSLUJv6IHWVKKEXHAR) | 3:22 |
 | 56 | [Toneform \- Seamless](https://open.spotify.com/track/2D5N4NRN0hSegM5QtrqUtO) | [Sky Travis](https://open.spotify.com/artist/5IkHDfUNRiqyATjgbDHuGy) | [Harmonious Dream](https://open.spotify.com/album/1lvotRhDy1F4qVrssvhn3C) | 2:43 |
-| 57 | [Dreams & Noise](https://open.spotify.com/track/3BccWFMUmCnKeuOj9LWwga) | [Lowbit Reverie](https://open.spotify.com/artist/5DIWyEN6XZHzs9LVEVsAxv) | [Paradox White Noise](https://open.spotify.com/album/4wBMBSLUJv6IHWVKKEXHAR) | 3:22 |
+| 57 | [Wrapped in Soothing White Noise](https://open.spotify.com/track/7ciuALfxne17Z0YjGPwaBN) | [The Clear Mind](https://open.spotify.com/artist/17poofi2R6BSgWBubaEbGs) | [White Noise Cave](https://open.spotify.com/album/248nKykgiNq8NA0bxsgKAM) | 4:47 |
 | 58 | [White Noise Sleeping Pill](https://open.spotify.com/track/37EoUoGfIfSEprR0UboDNp) | [Atmosphere of Calm](https://open.spotify.com/artist/42KcSR239KEB90nE0wzA09) | [White Noise Sleeping Pill](https://open.spotify.com/album/0H8mV5NFiwHiNP9hAizSLZ) | 4:14 |
 | 59 | [NoiZzz on My Mind](https://open.spotify.com/track/75fyPQxfL7MDpX5BFr9vQ7) | [Xella Machina](https://open.spotify.com/artist/66uHiAJ1D3MCLQmX9xYJqI) | [Slumberous White Noise](https://open.spotify.com/album/2Nq6sOud7volwuU5hORbv4) | 4:37 |
 | 60 | [Quiet White Noise Morning](https://open.spotify.com/track/7CFmfaN5uMEtTRcelBbB0b) | [wellnoise](https://open.spotify.com/artist/1aGR04vEOI0YooPS02lR6I) | [Quiet White Noise Morning](https://open.spotify.com/album/19vHWDrb4u1ov80PM4e7cT) | 3:40 |
@@ -98,8 +98,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYnsOmlEBKuk.md) - [plain]
 | 88 | [Window Seat Sleep](https://open.spotify.com/track/7LP4Wszs1E6P7J3Y2qXANq) | [Deepnoum](https://open.spotify.com/artist/6BF4rM6yrQ3SkKP8rcEdBi) | [Deep Brown Noise](https://open.spotify.com/album/7lh4bkGQuYliAX27V3xKZa) | 3:44 |
 | 89 | [White Noise Meditation Oasis](https://open.spotify.com/track/3cNlR1vO4bXOT1bVV0HBgX) | [Sound Carrie](https://open.spotify.com/artist/6VSLsTLt5SnJSaiKVwHSKn) | [White Noise Sleep Sanctuary](https://open.spotify.com/album/7i5Cjjqcvs8boLevSB3nP2) | 2:32 |
 | 90 | [White Slumbers](https://open.spotify.com/track/4GfGryjmMMoxxp0qMqkPbm) | [In The Noise](https://open.spotify.com/artist/3FGtKDRRneWEDpWEUSwnKY) | [White Slumbers](https://open.spotify.com/album/4UL3VPQEekkiY3p2OUANsk) | 2:59 |
-| 91 | [Ivory Whispers](https://open.spotify.com/track/08wETzn6J6OVWkugoAbW3M) | [Brightlo](https://open.spotify.com/artist/7LrJzvIirmst73Ic48s97g) | [Ivory Whispers](https://open.spotify.com/album/0bS3t5S05IXrlIumgadQsP) | 4:53 |
-| 92 | [Clear Air White Noise](https://open.spotify.com/track/7MfhmjpKujF5BDjz8TEzhj) | [Picturesque Sound](https://open.spotify.com/artist/4kmwcaEZw9Xs2GMUGKaR3D) | [Clear Air White Noise](https://open.spotify.com/album/5bp4JgMQTQaTjVtgvsbcvE) | 2:24 |
+| 91 | [Clear Air White Noise](https://open.spotify.com/track/7MfhmjpKujF5BDjz8TEzhj) | [Picturesque Sound](https://open.spotify.com/artist/4kmwcaEZw9Xs2GMUGKaR3D) | [Clear Air White Noise](https://open.spotify.com/album/5bp4JgMQTQaTjVtgvsbcvE) | 2:24 |
+| 92 | [Ivory Whispers](https://open.spotify.com/track/08wETzn6J6OVWkugoAbW3M) | [Brightlo](https://open.spotify.com/artist/7LrJzvIirmst73Ic48s97g) | [Ivory Whispers](https://open.spotify.com/album/0bS3t5S05IXrlIumgadQsP) | 4:53 |
 | 93 | [Magic White Noise](https://open.spotify.com/track/3JKAQZC8Y1zvajqnEZ6o1F) | [Shaman](https://open.spotify.com/artist/35P36DZtjEMEP2KOO9759M) | [Magic White Noise](https://open.spotify.com/album/7MQw3TAWk1APj0JZFlRz6k) | 3:00 |
 | 94 | [Sleep Cabin Noise](https://open.spotify.com/track/0I10SiGzRCQokFy9DUJAxf) | [Sound Carrie](https://open.spotify.com/artist/6VSLsTLt5SnJSaiKVwHSKn) | [Sleep Cabin Noise](https://open.spotify.com/album/0kSj3zyXSBqTMvNdpSzTbp) | 2:18 |
 | 95 | [Fountains From Wonderland](https://open.spotify.com/track/73wCXKPj8RcLRaCo82tJgm) | [Skiez](https://open.spotify.com/artist/76TpbhaDR5e489v77KxN3H) | [Fountains From Wonderland](https://open.spotify.com/album/4j3s6FImdTmh7gcDKnmBO2) | 2:04 |
@@ -120,13 +120,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYnsOmlEBKuk.md) - [plain]
 | 110 | [I Can Focus On Noise](https://open.spotify.com/track/3ugZnVvlP1kjNvluSLlGLy) | [Eliminar](https://open.spotify.com/artist/5s1Y0J4ZWpBzj3OO0NKpuy) | [I Can Focus On Noise](https://open.spotify.com/album/2qYTV8zfUmW2t7XIl3eoh3) | 2:00 |
 | 111 | [White Noise and the Storm](https://open.spotify.com/track/3f5EOPD45n6H91NdZxu5TI) | [Sleep Hunters](https://open.spotify.com/artist/0qzu1LQb3R26XHQQWUDoNr) | [The White Noise of the Ocean](https://open.spotify.com/album/7kpoTZnyOtYjqNwD9p1n9f) | 2:32 |
 | 112 | [White Noise and the Snow](https://open.spotify.com/track/1jhbb8XmxDL5SsngpUx2fq) | [Citys Of Collides](https://open.spotify.com/artist/12h32e6YMBk03yUo8tySbQ) | [The White Noise of the Sky](https://open.spotify.com/album/3i814d5JVh4964jVr47iph) | 2:01 |
-| 113 | [White Noise Efficiency](https://open.spotify.com/track/21UYZ6GZPySdfPvwyoWKVe) | [Hayden Ball](https://open.spotify.com/artist/3QxIQABLndsIIpNMwllbGs) | [White Noise is Endless](https://open.spotify.com/album/7eYeL7JtTShNcpidY4RIjX) | 2:53 |
-| 114 | [The best Sleep Noise](https://open.spotify.com/track/6cNCm1mNVc81UwLQc3Ze03) | [Wavelab](https://open.spotify.com/artist/7AbQo3tDp5SYr5ctDcNC21) | [The best Sleep Noise](https://open.spotify.com/album/2YX5LALBMTwcmbT0U0tU4I) | 4:34 |
+| 113 | [The best Sleep Noise](https://open.spotify.com/track/6cNCm1mNVc81UwLQc3Ze03) | [Wavelab](https://open.spotify.com/artist/7AbQo3tDp5SYr5ctDcNC21) | [The best Sleep Noise](https://open.spotify.com/album/2YX5LALBMTwcmbT0U0tU4I) | 4:34 |
+| 114 | [White Noise Efficiency](https://open.spotify.com/track/21UYZ6GZPySdfPvwyoWKVe) | [Hayden Ball](https://open.spotify.com/artist/3QxIQABLndsIIpNMwllbGs) | [White Noise is Endless](https://open.spotify.com/album/7eYeL7JtTShNcpidY4RIjX) | 2:53 |
 | 115 | [White Noise warms the Night](https://open.spotify.com/track/3RtmvRvYqnpTNcMb3c1rMH) | [Xiskko](https://open.spotify.com/artist/4UMyTN1UI04MCa5s5HO2sg) | [White Noise warms the Night](https://open.spotify.com/album/1ECUAqLyinBsBbqi3yD6aK) | 5:42 |
 | 116 | [The White Noise of the Ocean](https://open.spotify.com/track/4XwFWbdWQC6fXe50YIzpQh) | [Sleep Hunters](https://open.spotify.com/artist/0qzu1LQb3R26XHQQWUDoNr) | [The White Noise of the Ocean](https://open.spotify.com/album/7kpoTZnyOtYjqNwD9p1n9f) | 2:36 |
-| 117 | [Quiet White Noise Mind](https://open.spotify.com/track/12yrUrUGUVuEAE84E1V31h) | [Scientists of Noise](https://open.spotify.com/artist/14XJ27kUY0HXLJFApJBHRA) | [Quiet White Noise Mind](https://open.spotify.com/album/4C9i6KIT1xlUi5S0mrp4KL) | 4:59 |
+| 117 | [Zen Frost](https://open.spotify.com/track/6p4TMFmHGXHE6SR00pUcuh) | [Sleep Alphabet](https://open.spotify.com/artist/07zWNtOjC3QzF79jiFKYjm) | [Zen Frost](https://open.spotify.com/album/2dbljcLpnFQQruVfb7Pz1J) | 5:06 |
 | 118 | [Sonido Sonora](https://open.spotify.com/track/2XW35SHWNOv15kYLwbeCcn) | [Ardeon](https://open.spotify.com/artist/7IG0fEAR9mz2PBckWjAfS8) | [Ondas de Sonido Blancas](https://open.spotify.com/album/763mIagaLoDTcpWcVwmgSR) | 2:54 |
-| 119 | [Zen Frost](https://open.spotify.com/track/6p4TMFmHGXHE6SR00pUcuh) | [Sleep Alphabet](https://open.spotify.com/artist/07zWNtOjC3QzF79jiFKYjm) | [Zen Frost](https://open.spotify.com/album/2dbljcLpnFQQruVfb7Pz1J) | 5:06 |
+| 119 | [Quiet White Noise Mind](https://open.spotify.com/track/12yrUrUGUVuEAE84E1V31h) | [Scientists of Noise](https://open.spotify.com/artist/14XJ27kUY0HXLJFApJBHRA) | [Quiet White Noise Mind](https://open.spotify.com/album/4C9i6KIT1xlUi5S0mrp4KL) | 4:59 |
 | 120 | [White Noise Dust](https://open.spotify.com/track/39Q9SqdhfTTrQU0Fyhb3kG) | [Star Chip](https://open.spotify.com/artist/0SNUW83ddh5jMBM6ghqbQg) | [White Noise Dust](https://open.spotify.com/album/1baLEL4BiGjCyl70O7uCdv) | 4:58 |
 | 121 | [White Noise for Babies](https://open.spotify.com/track/6XnY3gVL4HXpzJV8vEKCvp) | [Noise Chillantro](https://open.spotify.com/artist/5on19ok7di3nj6e4OEh5PU) | [White Noise Waves](https://open.spotify.com/album/6FOS1WjieC6CQ6nJwL6jln) | 2:56 |
 | 122 | [Blank Canvas \- White Noise](https://open.spotify.com/track/5mTijH5hUc90DxnmaccSKQ) | [Lavender Balm](https://open.spotify.com/artist/4N8OrA1MLAkEU05eVyYyFa) | [Blank Canvas](https://open.spotify.com/album/3HscTMRRJj7zkb4MYQ7tNa) | 2:27 |
@@ -170,4 +170,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYnsOmlEBKuk.md) - [plain]
 | 160 | [Dream On](https://open.spotify.com/track/5G4Mq7nCzVySjx3lCijQVQ) | [noiZzz in the dark](https://open.spotify.com/artist/6vB7nFsvEuozFD6z9WLaO3) | [Brown Noise = Baby Sleep](https://open.spotify.com/album/4rZbMOTW58WcrC9DgpNdvM) | 3:39 |
 | 161 | [Vliegtuiglawaai](https://open.spotify.com/track/5YuFQoMrfSG3o4Hn2Gn2m1) | [Volgorde](https://open.spotify.com/artist/4An4kwjdOiPnaT77Z2v8YA) | [Vliegtuiglawaai](https://open.spotify.com/album/3BOt4O4LVbT9NNTXH98iIL) | 2:47 |
 
-Snapshot ID: `AAAAAAMGMahFhbIrd+HPj85pVbAw6+FF`
+Snapshot ID: `AAAAAAwBSAJl2jvGyDFZTVm+DuGspSEL`

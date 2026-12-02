@@ -3409,6 +3409,28 @@
     },
     {
       "album": {
+        "name": "Ay Mami",
+        "url": "https://open.spotify.com/album/2eRjwK0sQ5N8kCeMEiVOkb"
+      },
+      "artists": [
+        {
+          "name": "Jey One",
+          "url": "https://open.spotify.com/artist/0B4uq7LA4vdVwFPDoOcVtw"
+        },
+        {
+          "name": "Los Simpaticos T\u00edpicos",
+          "url": "https://open.spotify.com/artist/2BV8xKioA3TC0oFelRgadp"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 299076,
+      "name": "Ay Mami",
+      "url": "https://open.spotify.com/track/0dTEqnyUMdExMdbVP4LpaP"
+    },
+    {
+      "album": {
         "name": "AY SI SI SI",
         "url": "https://open.spotify.com/album/1yiSoFpqO7FW8nw6cgMjzK"
       },
@@ -3926,7 +3948,7 @@
       ],
       "date_added": "2025-01-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 367725,
       "name": "BAILE INoLVIDABLE",
       "url": "https://open.spotify.com/track/2lTm559tuIvatlT1u0JYG2"
@@ -10372,7 +10394,7 @@
       ],
       "date_added": "2024-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 122500,
       "name": "De Regalo",
       "url": "https://open.spotify.com/track/1ILjmBTvFF3ExlByvAycOZ"
@@ -10420,7 +10442,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 96377,
       "name": "De Vainilla",
       "url": "https://open.spotify.com/track/1f0VQuvcwSdGaS7TsoYZll"
@@ -12786,7 +12808,7 @@
       ],
       "date_added": "2026-08-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 333000,
       "name": "Duele",
       "url": "https://open.spotify.com/track/4CGMZlGcSOqmLppzU4t7oK"
@@ -18124,7 +18146,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-21",
+      "date_removed": null,
       "duration_ms": 156330,
       "name": "Hagalo",
       "url": "https://open.spotify.com/track/2uSSMgA8oCq7LkvvJWczSV"
@@ -20828,7 +20850,7 @@
       ],
       "date_added": "2025-09-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 134400,
       "name": "KTEDE",
       "url": "https://open.spotify.com/track/6FSeXu3pKURyJZldwEr0aI"
@@ -32553,6 +32575,32 @@
     },
     {
       "album": {
+        "name": "Party En Mi Casa",
+        "url": "https://open.spotify.com/album/570d3UsyReCKGm4L7IOWXo"
+      },
+      "artists": [
+        {
+          "name": "Kreizy k",
+          "url": "https://open.spotify.com/artist/3Z8i7zAQr7lPwH7pUQnlXJ"
+        },
+        {
+          "name": "Alofoke Music",
+          "url": "https://open.spotify.com/artist/0UvglCoh34HxaRZP1DWhjY"
+        },
+        {
+          "name": "Yoan Retro",
+          "url": "https://open.spotify.com/artist/2cMBe6WzKwPphDZ0QNK8Zi"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 92307,
+      "name": "Party En Mi Casa",
+      "url": "https://open.spotify.com/track/1QaXUbtSo9mpfP1Vm1HPlC"
+    },
+    {
+      "album": {
         "name": "Desire",
         "url": "https://open.spotify.com/album/14Hne9pWpQnWu7SxVcapIT"
       },
@@ -32626,7 +32674,7 @@
       ],
       "date_added": "2025-08-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 165600,
       "name": "Pasao De Famarcia",
       "url": "https://open.spotify.com/track/2wRSyhkTCLDXXAalScPkwH"
@@ -33702,7 +33750,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 101344,
       "name": "PIERDE",
       "url": "https://open.spotify.com/track/6ins62mbmfjuyx3GrWgBik"
@@ -35808,7 +35856,7 @@
       ],
       "date_added": "2026-09-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 229464,
       "name": "Que Fue Lo Que Me Hiciste",
       "url": "https://open.spotify.com/track/6tfgDJh1Ia5RrpE24nwlR8"
@@ -39222,7 +39270,7 @@
       ],
       "date_added": "2025-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 130677,
       "name": "Se Dejo Del Novio",
       "url": "https://open.spotify.com/track/1Xr3x1zElsBYlFzTvS60c8"
@@ -39915,7 +39963,7 @@
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 290285,
+      "duration_ms": 299428,
       "name": "Sexo Nama",
       "url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in"
     },
@@ -43544,7 +43592,7 @@
       ],
       "date_added": "2025-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 194441,
       "name": "Tesoro Perdido",
       "url": "https://open.spotify.com/track/2Mb1J5mrXMqeFLRLUv2ynN"
@@ -45050,7 +45098,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 293133,
       "name": "Triste Final",
       "url": "https://open.spotify.com/track/1p3WnOYCIqblIzs3aIAEur"
@@ -48014,7 +48062,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 204000,
       "name": "We Outside",
       "url": "https://open.spotify.com/track/3lXWDbYZLoPhL2J3jobpn5"
@@ -49532,7 +49580,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 245738,
       "name": "\u00bfQu\u00e9 Nos Pas\u00f3?",
       "url": "https://open.spotify.com/track/0aYryv6IEOsrPac3fckzsz"

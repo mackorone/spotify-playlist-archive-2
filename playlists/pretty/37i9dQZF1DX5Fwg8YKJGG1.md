@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5Fwg8YKJGG1.md) - [plain]
 
 > Christmas favourites played on music box and glockenspiel.
 
-[Spotify](https://open.spotify.com/user/spotify) - 19,873 likes - 47 songs - 1 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 19,891 likes - 47 songs - 1 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,4 +56,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5Fwg8YKJGG1.md) - [plain]
 | 46 | [Christmas Without You](https://open.spotify.com/track/2VTLco8szRFo2yolyk6Gy6) | [Pauline Poncelet](https://open.spotify.com/artist/73ujyZVgl0cLkBj6CPI8JM) | [Christmas Without You](https://open.spotify.com/album/2CT9S9oGnq4GJ2e4yadCOl) | 3:01 |
 | 47 | [Feliz Navidad](https://open.spotify.com/track/6MJpv7POTvRHO1KYlgfSK7) | [Juan Mergilla](https://open.spotify.com/artist/2ZOuDHSAh86zcZITUBggDR) | [Feliz Navidad](https://open.spotify.com/album/7l2ZT8qvOA78NLxorH5cBc) | 2:06 |
 
-Snapshot ID: `AAAAABW/kK4hoI/5wwh+3hzLrMYYMYUX`
+Snapshot ID: `AAAAAGbmsQY9sZDwRMobF8sj0tvNjf/f`

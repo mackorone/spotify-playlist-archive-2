@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSFDWzEZlALC.md) - [plain]
 
 > Indie, Pop und Rap mit deutschen Texten\. Cover: Jonny Mahoro, fiora
 
-[Spotify](https://open.spotify.com/user/spotify) - 459,315 likes - 75 songs - 3 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 459,253 likes - 75 songs - 3 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSFDWzEZlALC.md) - [plain]
 | 6 | [Ich will tanzen](https://open.spotify.com/track/0VccaSP4bHIpwZGysYG7Kn) | [NIEMALS](https://open.spotify.com/artist/1yY1FbNGJVyaTQQ62PYv9y) | [Ich will tanzen](https://open.spotify.com/album/0yffmykrqAI3KdgKmseOv7) | 2:58 |
 | 7 | [arm um mich](https://open.spotify.com/track/5jRvFqocteQ2pgwdbST4AN) | [CEDDO](https://open.spotify.com/artist/42trS2y9sQiZ14tTr2ghvG) | [arm um mich](https://open.spotify.com/album/7GnsoCfRL0XLIe1HcdzpQr) | 2:30 |
 | 8 | [2023](https://open.spotify.com/track/40seOuFWxOi7KrOUEsSWcQ) | [laela](https://open.spotify.com/artist/6P2ykpNVv4VtvFijpIAEwF) | [2023](https://open.spotify.com/album/6ewShATEBspS2fLz26mhK7) | 2:32 |
-| 9 | [Beatles](https://open.spotify.com/track/3Bo5ERlQkuYMLy2KBc4B29) | [Haus F](https://open.spotify.com/artist/29oAnuHTt0nstMUpXooF6R) | [Beatles](https://open.spotify.com/album/5VT7TsipkcZGQCrTKCkADp) | 2:04 |
+| 9 | [beatles](https://open.spotify.com/track/3Bo5ERlQkuYMLy2KBc4B29) | [Haus F](https://open.spotify.com/artist/29oAnuHTt0nstMUpXooF6R) | [beatles](https://open.spotify.com/album/5VT7TsipkcZGQCrTKCkADp) | 2:04 |
 | 10 | [U8](https://open.spotify.com/track/07g4OlJkpGtMjiHN0HIMBu) | [Amélia](https://open.spotify.com/artist/54FK3m7jbipAgbP1gx8fUa) | [U8](https://open.spotify.com/album/0I1mf2Q5tgRkdTRTJlxJ8e) | 2:38 |
 | 11 | [90s Sitcom](https://open.spotify.com/track/4gtdRvqmExWupTILOVjn7b) | [Lena&Linus](https://open.spotify.com/artist/3DX6TJtDUfOov1NKF18IXh), [Otto Luft](https://open.spotify.com/artist/3lJ8XUr1Urs6jApIR4Hk6H) | [Wo führt das hin?](https://open.spotify.com/album/7uHjfZeEMba0eTlBpoREFN) | 3:32 |
 | 12 | [ich kenn mich](https://open.spotify.com/track/7xUB3SnGN1tVw14pXkkPIl) | [elia](https://open.spotify.com/artist/1UjKYskUYIgAunG722zG3I) | [ich kenn mich](https://open.spotify.com/album/6uoMhnf5DWX6cyVXxhpC0P) | 3:08 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSFDWzEZlALC.md) - [plain]
 | 74 | [Klettern am Abgrund](https://open.spotify.com/track/550CKj6b9LGPFBuDcypEJa) | [Jakob Ude](https://open.spotify.com/artist/0gDG1LlsqO4O5w1ilk2iAH) | [Klettern am Abgrund](https://open.spotify.com/album/1Q0VhsyHxQb9Lu9CDFpvaH) | 2:06 |
 | 75 | [Hey Gott](https://open.spotify.com/track/3lUbjwTTaHkb7KfP0K8qkY) | [Yu](https://open.spotify.com/artist/3fePw6n7ygV222wnREArp6) | [Please Hold The Line II](https://open.spotify.com/album/4Z5oHM6S51waGwhIuZPte0) | 2:45 |
 
-Snapshot ID: `AAAAANl38kebrwzyGMRiyIzfLJCNDca7`
+Snapshot ID: `AAAAAHXHEYnFrputYlfUm+dhj7Mz2SK0`

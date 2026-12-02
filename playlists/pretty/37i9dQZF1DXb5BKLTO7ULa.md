@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 
 > Nieuw: Donnie & Marco Schuitmaker, Travis Scott, Kris Kross Amsterdam, Idaly, Bella Kay, Kaya Imani en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 303,001 likes - 68 songs - 3 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 302,954 likes - 68 songs - 3 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,4 +77,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 | 67 | [GLUE](https://open.spotify.com/track/2pYoL3Tl9kiehRCbCul7bA) | [Wendy Moore](https://open.spotify.com/artist/3hVaUYcJaBFuGQim6qmC6l) | [THE FADING](https://open.spotify.com/album/7zV7b8U1vBzJuVw6J69w4Q) | 3:02 |
 | 68 | [Right There](https://open.spotify.com/track/1VDR3NqX2crByKUZ3paIRf) | [Romy Dya](https://open.spotify.com/artist/5gWzmnHTLNXz5CjOc0wAuK), [James Francis](https://open.spotify.com/artist/0JiTjLmtWcCosekkIJS5VA) | [Hear My Nudes](https://open.spotify.com/album/2V7NCT0NFBQiGx0FMVXexH) | 3:36 |
 
-Snapshot ID: `AAAAAFm1fLMYFoE0iFHfOaxCnYrgosxM`
+Snapshot ID: `AAAAAHfIRECLD30+C5SOuJaoOzL6OLp8`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6PYajiT4pAf.md) - [plain]
 
 > Anuel AA, Feid con Snoop Dogg, Ultraligera, Juseph, Kanye West, Camin, Samuraï y más novedades de la semana.
 
-[Spotify](https://open.spotify.com/user/spotify) - 419,999 likes - 80 songs - 4 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 419,972 likes - 80 songs - 4 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6PYajiT4pAf.md) - [plain]
 | 79 | [MAÑANA](https://open.spotify.com/track/7DGD8nqCwNLBt9NJOToLWM) | [trouve feraud](https://open.spotify.com/artist/5wYoljDrAYqKBnbncgw27o) | [MAÑANA](https://open.spotify.com/album/72UiM5udgRySqCwNcRNaII) | 2:37 |
 | 80 | [FELINA](https://open.spotify.com/track/48itHkT4xi6UKuz0b9BxML) | [Lara Taylor](https://open.spotify.com/artist/138Upp7TCwBT2txbgqJfZl) | [AXIS](https://open.spotify.com/album/0mlCqnDT3cfzkuHgxxEKjt) | 3:02 |
 
-Snapshot ID: `AAAAAJjD7Ntf9+wzdfEMhg9nr74CYkFf`
+Snapshot ID: `AAAAAL1NJFEcauXXjyLN35VA0i0KcDzs`

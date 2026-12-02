@@ -1,12 +1,12 @@
 {
   "description": "The essential beautiful noise: sweet and sour fuzz to warm your heart. Slowdive on cover",
-  "num_followers": 708405,
+  "num_followers": 708567,
   "original_name": "Shoegaze Classics",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADFumFmeZapO/cUTWbJykWd78t1l",
+  "snapshot_id": "AAAAAL/pJGyTwq0i6nUZ+/hsyI2Hr7Gy",
   "tracks": [
     {
       "added_at": "2023-12-08 16:49:10",
@@ -545,6 +545,22 @@
       "url": "https://open.spotify.com/track/11MgD2LnjAig9KtK0ePJtj"
     },
     {
+      "added_at": "2021-06-03 02:39:04",
+      "album": {
+        "name": "Find Yourself Along The Way",
+        "url": "https://open.spotify.com/album/4VHuHYgCnMW1lsLQQZd0Gl"
+      },
+      "artists": [
+        {
+          "name": "The Meeting Places",
+          "url": "https://open.spotify.com/artist/1hckZSGJsMebst22D7laUL"
+        }
+      ],
+      "duration_ms": 242066,
+      "name": "Now I Know You Could Never Be The One",
+      "url": "https://open.spotify.com/track/5ilQ6xjKxxGDTrQQNDp6Tw"
+    },
+    {
       "added_at": "2023-01-11 15:25:58",
       "album": {
         "name": "Forgotten 90's Alternative",
@@ -609,22 +625,6 @@
       "url": "https://open.spotify.com/track/06G8mgjP4x4q4ctddKbSNe"
     },
     {
-      "added_at": "2021-06-03 02:39:04",
-      "album": {
-        "name": "Find Yourself Along The Way",
-        "url": "https://open.spotify.com/album/4VHuHYgCnMW1lsLQQZd0Gl"
-      },
-      "artists": [
-        {
-          "name": "The Meeting Places",
-          "url": "https://open.spotify.com/artist/1hckZSGJsMebst22D7laUL"
-        }
-      ],
-      "duration_ms": 242066,
-      "name": "Now I Know You Could Never Be The One",
-      "url": "https://open.spotify.com/track/5ilQ6xjKxxGDTrQQNDp6Tw"
-    },
-    {
       "added_at": "2023-10-19 18:31:49",
       "album": {
         "name": "return",
@@ -659,6 +659,22 @@
     {
       "added_at": "2021-06-03 02:39:04",
       "album": {
+        "name": "Psychocandy (Expanded Version)",
+        "url": "https://open.spotify.com/album/2t1hVEwp82QebO7lq21Vto"
+      },
+      "artists": [
+        {
+          "name": "The Jesus and Mary Chain",
+          "url": "https://open.spotify.com/artist/4rjlerN21ygkIhmUv55irs"
+        }
+      ],
+      "duration_ms": 102333,
+      "name": "Taste of Cindy",
+      "url": "https://open.spotify.com/track/0skJx6IOESP4iDf33bBBq9"
+    },
+    {
+      "added_at": "2021-06-03 02:39:04",
+      "album": {
         "name": "Nowhere (Expanded)",
         "url": "https://open.spotify.com/album/4fW7CblaSvdhPWmcCFgZbQ"
       },
@@ -687,22 +703,6 @@
       "duration_ms": 257519,
       "name": "Only Shallow",
       "url": "https://open.spotify.com/track/52UcjsM15hjCQAUbTW2hy1"
-    },
-    {
-      "added_at": "2021-06-03 02:39:04",
-      "album": {
-        "name": "Psychocandy (Expanded Version)",
-        "url": "https://open.spotify.com/album/2t1hVEwp82QebO7lq21Vto"
-      },
-      "artists": [
-        {
-          "name": "The Jesus and Mary Chain",
-          "url": "https://open.spotify.com/artist/4rjlerN21ygkIhmUv55irs"
-        }
-      ],
-      "duration_ms": 102333,
-      "name": "Taste of Cindy",
-      "url": "https://open.spotify.com/track/0skJx6IOESP4iDf33bBBq9"
     },
     {
       "added_at": "2021-06-03 02:39:04",
@@ -1153,22 +1153,6 @@
       "url": "https://open.spotify.com/track/3CIkfgQ4r6MPCDmWOl2AEo"
     },
     {
-      "added_at": "2023-07-17 18:59:20",
-      "album": {
-        "name": "Still In A Dream: A Story Of Shoegaze 1988-1995",
-        "url": "https://open.spotify.com/album/6Ttk5uAzFj13ribmHHcBao"
-      },
-      "artists": [
-        {
-          "name": "The Ecstasy Of Saint Theresa",
-          "url": "https://open.spotify.com/artist/37WxvPv7fSfSDpy1H0D4AO"
-        }
-      ],
-      "duration_ms": 221853,
-      "name": "Square Wave",
-      "url": "https://open.spotify.com/track/2clQfhmmnq7jUBWjloMGsW"
-    },
-    {
       "added_at": "2021-06-03 02:39:04",
       "album": {
         "name": "Splashdown: The Complete Creation Recordings 1990-1992",
@@ -1183,6 +1167,22 @@
       "duration_ms": 191146,
       "name": "Splashdown",
       "url": "https://open.spotify.com/track/2BikDWeXjSKJIZsaphX9JX"
+    },
+    {
+      "added_at": "2023-07-17 18:59:20",
+      "album": {
+        "name": "Still In A Dream: A Story Of Shoegaze 1988-1995",
+        "url": "https://open.spotify.com/album/6Ttk5uAzFj13ribmHHcBao"
+      },
+      "artists": [
+        {
+          "name": "The Ecstasy Of Saint Theresa",
+          "url": "https://open.spotify.com/artist/37WxvPv7fSfSDpy1H0D4AO"
+        }
+      ],
+      "duration_ms": 221853,
+      "name": "Square Wave",
+      "url": "https://open.spotify.com/track/2clQfhmmnq7jUBWjloMGsW"
     },
     {
       "added_at": "2021-06-03 02:39:04",

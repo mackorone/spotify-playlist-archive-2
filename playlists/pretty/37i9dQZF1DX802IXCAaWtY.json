@@ -1,12 +1,12 @@
 {
   "description": "Who doesn't love the 90s?",
-  "num_followers": 1546940,
+  "num_followers": 1547098,
   "original_name": "90s Dance Party",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMFceCAIrHUjXpyEgMzs5g8B4uwh",
+  "snapshot_id": "AAAAAMtdWZyxXL+BFEpoB5pa+rpF5wm0",
   "tracks": [
     {
       "added_at": "2024-07-15 19:54:53",
@@ -627,22 +627,6 @@
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
-        "name": "All In The Mind",
-        "url": "https://open.spotify.com/album/3t0ikM09Ql8IhLSLmk7OwU"
-      },
-      "artists": [
-        {
-          "name": "The Bucketheads",
-          "url": "https://open.spotify.com/artist/1yjuFciXmV3NaPCzwwHclC"
-        }
-      ],
-      "duration_ms": 203826,
-      "name": "The Bomb! (These Sound Fall into My Mind) - Radio Edit",
-      "url": "https://open.spotify.com/track/4OIMUs3KgUh77mjzJ8I5f9"
-    },
-    {
-      "added_at": "2024-07-15 19:54:53",
-      "album": {
         "name": "Best Of La Bouche feat. Melanie Thornton (feat. Melanie Thornton)",
         "url": "https://open.spotify.com/album/18INLUvzq7lcQUrdaqtgIN"
       },
@@ -655,6 +639,22 @@
       "duration_ms": 204586,
       "name": "Sweet Dreams",
       "url": "https://open.spotify.com/track/1M3Im6Xjl0QUKbP9VAXxVf"
+    },
+    {
+      "added_at": "2024-07-15 19:54:53",
+      "album": {
+        "name": "All In The Mind",
+        "url": "https://open.spotify.com/album/3t0ikM09Ql8IhLSLmk7OwU"
+      },
+      "artists": [
+        {
+          "name": "The Bucketheads",
+          "url": "https://open.spotify.com/artist/1yjuFciXmV3NaPCzwwHclC"
+        }
+      ],
+      "duration_ms": 203826,
+      "name": "The Bomb! (These Sound Fall into My Mind) - Radio Edit",
+      "url": "https://open.spotify.com/track/4OIMUs3KgUh77mjzJ8I5f9"
     },
     {
       "added_at": "2024-07-15 19:54:53",
@@ -1151,22 +1151,6 @@
     {
       "added_at": "2024-07-15 19:54:53",
       "album": {
-        "name": "Angels Crying",
-        "url": "https://open.spotify.com/album/5pI9fafbCcJjFexTIVYMeM"
-      },
-      "artists": [
-        {
-          "name": "E-Type",
-          "url": "https://open.spotify.com/artist/53I4RAzuXWvaO1vzrCBJbD"
-        }
-      ],
-      "duration_ms": 230773,
-      "name": "Angels Crying",
-      "url": "https://open.spotify.com/track/3Rdz3JsgglGWk4GW0J9tlz"
-    },
-    {
-      "added_at": "2024-07-15 19:54:53",
-      "album": {
         "name": "LP",
         "url": "https://open.spotify.com/album/7DItYlCOQS3UKW6scIHoDA"
       },
@@ -1179,6 +1163,22 @@
       "duration_ms": 208040,
       "name": "In My Mind",
       "url": "https://open.spotify.com/track/7FhMo3HBdR6CC5PMBVQoN3"
+    },
+    {
+      "added_at": "2024-07-15 19:54:53",
+      "album": {
+        "name": "Angels Crying",
+        "url": "https://open.spotify.com/album/5pI9fafbCcJjFexTIVYMeM"
+      },
+      "artists": [
+        {
+          "name": "E-Type",
+          "url": "https://open.spotify.com/artist/53I4RAzuXWvaO1vzrCBJbD"
+        }
+      ],
+      "duration_ms": 230773,
+      "name": "Angels Crying",
+      "url": "https://open.spotify.com/track/3Rdz3JsgglGWk4GW0J9tlz"
     }
   ],
   "unique_name": "90s Dance Party",

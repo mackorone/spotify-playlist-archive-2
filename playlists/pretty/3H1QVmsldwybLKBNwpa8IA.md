@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3H1QVmsldwybLKBNwpa8IA.md) - [plain]
 
 > All I Want For Christmas Is...this playlist! Listen to your fav holiday classics here.
 
-[Filtr Canada	](https://open.spotify.com/user/filtr.ca) - 35,238 likes - 176 songs - 9 hr 27 min
+[Filtr Canada	](https://open.spotify.com/user/filtr.ca) - 35,313 likes - 178 songs - 9 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -184,5 +184,7 @@ pretty - [cumulative](/playlists/cumulative/3H1QVmsldwybLKBNwpa8IA.md) - [plain]
 | 174 | [The Prayer](https://open.spotify.com/track/6zlY4xmlgqvn4LxjzoS2mz) | [Céline Dion](https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK), [Andrea Bocelli](https://open.spotify.com/artist/3EA9hVIzKfFiQI0Kikz2wo) | [These are Special Times](https://open.spotify.com/album/5k27z7TrQn2O0mKMoiwHzN) | 4:28 |
 | 175 | [Rockin' Around The Christmas Tree](https://open.spotify.com/track/5Bma1Rcuq1eiWMYAhimZCz) | [Sacha](https://open.spotify.com/artist/2uEreYoQc89UcxvADYQY2u) | [Rockin' Around The Christmas Tree](https://open.spotify.com/album/2a2w9hcUVaqEvsCg7xJ68i) | 1:54 |
 | 176 | [Père Noël](https://open.spotify.com/track/3j6UnT7UPZPWfPiGeR0Jh3) | [Platinum Blonde](https://open.spotify.com/artist/5oxTKyMgf6POnzlqM1mduA) | [Father Christmas / Père Noël](https://open.spotify.com/album/4tWk6d2AhKexFb7GxNKXL5) | 3:50 |
+| 177 | [Christmas Kisses](https://open.spotify.com/track/65C5qFME49TCZPN3HFo0O3) | [Meghan Patrick](https://open.spotify.com/artist/5bQxLohAAiOat0EMYuHjzJ), [Mitchell Tenpenny](https://open.spotify.com/artist/1p6CdzJRoicjRcSdWoB9Qc) | [Best Part of Christmas](https://open.spotify.com/album/2zrrVLiRfaN0JolzhjF9qh) | 3:17 |
+| 178 | [With or Without Snow](https://open.spotify.com/track/5VWS9ZodFhonOzebqUsmlR) | [Caity Gyorgy](https://open.spotify.com/artist/7MCpoKftSxsTCS8UBu1GFa), [Mark Limacher](https://open.spotify.com/artist/2FyolspKay4voViiywFNFs) | [With or Without Snow](https://open.spotify.com/album/3RdAu5tVKAVZjPylF6CRUv) | 2:58 |
 
-Snapshot ID: `AAAFds7qkPbv2sivYweXc/lNR6qx7FrU`
+Snapshot ID: `AAAFfkxImixjz89ME/NGkmKN/HmI9VIP`

@@ -4069,6 +4069,28 @@
     },
     {
       "album": {
+        "name": "Mania (Alice Merton Remix)",
+        "url": "https://open.spotify.com/album/1NSwRbUInUbBVzGIsOShe5"
+      },
+      "artists": [
+        {
+          "name": "Ely Oaks",
+          "url": "https://open.spotify.com/artist/2MdFJmUQf3ckA99IhFF9my"
+        },
+        {
+          "name": "LAVINIA",
+          "url": "https://open.spotify.com/artist/3VASiWHuSkZzujob6UXob6"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 116129,
+      "name": "Mania - Alice Merton Remix",
+      "url": "https://open.spotify.com/track/4naUDV97XDe3gnHbKLlwPZ"
+    },
+    {
+      "album": {
         "name": "Sugar Water (Deluxe)",
         "url": "https://open.spotify.com/album/3YVFjLQyt1RBXxl3pifOVw"
       },

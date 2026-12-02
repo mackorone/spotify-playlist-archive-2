@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4zhZAI.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 153,735 likes - 44 songs - 3 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 153,749 likes - 44 songs - 3 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,11 +37,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4zhZAI.md) - [plain]
 | 27 | [Tyrone \- Live](https://open.spotify.com/track/1MCem6JigI6jgQPMgriKbU) | [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX) | [Live](https://open.spotify.com/album/7Cg83CbNY30zxin7u5zwSX) | 3:41 |
 | 28 | [Breezy](https://open.spotify.com/track/0Qbn1nkJqAPSy0KXO5cGDO) | [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX), [The Alchemist](https://open.spotify.com/artist/0eVyjRhzZKke2KFYTcDkeu) | [Before The World Blows](https://open.spotify.com/album/6eKe5wqXAHA1LLnIwGuaSI) | 3:22 |
 | 29 | [Back In The Day](https://open.spotify.com/track/5v1SuYGd6VFMGu8nVHzajO) | [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX) | [Worldwide Underground](https://open.spotify.com/album/1xeCT1UZTYtQoOPHemjqyY) | 4:46 |
-| 30 | [Fall In Love \(Your Funeral\)](https://open.spotify.com/track/58yWJFglBzvZ7Zao70lGtJ) | [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX) | [New Amerykah Part Two: Return Of The Ankh](https://open.spotify.com/album/1MOub955Uer957RVqqkF2a) | 6:06 |
-| 31 | [Love Of My Life \(An Ode To Hip Hop\) \- Longer Album Version](https://open.spotify.com/track/0ieS2bue78yadTdPiyzsaO) | [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX), [Common](https://open.spotify.com/artist/2GHclqNVjqGuiE5mA7BEoc) | [Go! Common Classics](https://open.spotify.com/album/2IGKisSgNle7264UoY57vO) | 5:37 |
+| 30 | [Love Of My Life \(An Ode To Hip Hop\) \- Longer Album Version](https://open.spotify.com/track/0ieS2bue78yadTdPiyzsaO) | [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX), [Common](https://open.spotify.com/artist/2GHclqNVjqGuiE5mA7BEoc) | [Go! Common Classics](https://open.spotify.com/album/2IGKisSgNle7264UoY57vO) | 5:37 |
+| 31 | [Fall In Love \(Your Funeral\)](https://open.spotify.com/track/58yWJFglBzvZ7Zao70lGtJ) | [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX) | [New Amerykah Part Two: Return Of The Ankh](https://open.spotify.com/album/1MOub955Uer957RVqqkF2a) | 6:06 |
 | 32 | [Echos](https://open.spotify.com/track/3dcWjxOpSeOkaXt8bECN8i) | [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX), [The Alchemist](https://open.spotify.com/artist/0eVyjRhzZKke2KFYTcDkeu) | [Before The World Blows](https://open.spotify.com/album/6eKe5wqXAHA1LLnIwGuaSI) | 7:22 |
-| 33 | [Treehome95 \(feat\. Coco O\. & Erykah Badu\)](https://open.spotify.com/track/2vLwhcsvRd1f2ETft1kWDN) | [Tyler, The Creator](https://open.spotify.com/artist/4V8LLVI7PbaPR0K2TGSxFF), [Coco O.](https://open.spotify.com/artist/4cc6PmIfhsUCGJUU9QsxEy), [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX) | [Wolf](https://open.spotify.com/album/40QTqOBBxCEIQlLNdSjFQB) | 3:00 |
-| 34 | [No More Trouble](https://open.spotify.com/track/6zi8kGpTadjpsLCO4jvMsH) | [Bob Marley](https://open.spotify.com/artist/6BH2lormtpjy3X9DyrGHVj), [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX) | [Chant Down Babylon](https://open.spotify.com/album/4hV6TxaUkzEi4wUN6Fd0s7) | 4:51 |
+| 33 | [No More Trouble](https://open.spotify.com/track/6zi8kGpTadjpsLCO4jvMsH) | [Bob Marley](https://open.spotify.com/artist/6BH2lormtpjy3X9DyrGHVj), [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX) | [Chant Down Babylon](https://open.spotify.com/album/4hV6TxaUkzEi4wUN6Fd0s7) | 4:51 |
+| 34 | [Treehome95 \(feat\. Coco O\. & Erykah Badu\)](https://open.spotify.com/track/2vLwhcsvRd1f2ETft1kWDN) | [Tyler, The Creator](https://open.spotify.com/artist/4V8LLVI7PbaPR0K2TGSxFF), [Coco O.](https://open.spotify.com/artist/4cc6PmIfhsUCGJUU9QsxEy), [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX) | [Wolf](https://open.spotify.com/album/40QTqOBBxCEIQlLNdSjFQB) | 3:00 |
 | 35 | [On Me](https://open.spotify.com/track/5jSMRqsK70fjBAqZMJ6uCI) | [Lekan](https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv), [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX) | [So You Know](https://open.spotify.com/album/2jELYQXQdqowizHRPUUwAQ) | 3:43 |
 | 36 | [The Healer](https://open.spotify.com/track/7otmKWoMlpWkrMnnIQHXEg) | [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX) | [New Amerykah Part One \(4th World War\)](https://open.spotify.com/album/2cimRuhfNJk2k8dmnwnh2d) | 3:59 |
 | 37 | [Woo](https://open.spotify.com/track/7fRPY74Uk27yrTj1oYUFAj) | [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX) | [Worldwide Underground](https://open.spotify.com/album/1oJIFrDoyKF1aV8sq0rBAQ) | 3:14 |
@@ -53,4 +53,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4zhZAI.md) - [plain]
 | 43 | [Next To You](https://open.spotify.com/track/12wvLk3fOmOonVmH0TtQ8L) | [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX), [The Alchemist](https://open.spotify.com/artist/0eVyjRhzZKke2KFYTcDkeu) | [Next To You](https://open.spotify.com/album/3w2VgrN4DUnNijMa24X06D) | 4:05 |
 | 44 | [Honey](https://open.spotify.com/track/2z4ypE6YI1mybsczNx4eRU) | [Erykah Badu](https://open.spotify.com/artist/7IfculRW2WXyzNQ8djX8WX) | [New Amerykah Part One \(4th World War\)](https://open.spotify.com/album/2cimRuhfNJk2k8dmnwnh2d) | 5:20 |
 
-Snapshot ID: `awtrAAAAAAAagsoI47TiClN+XZF83bOg`
+Snapshot ID: `awy8gAAAAACHgxARXNXqOJR7/OIKCWJE`

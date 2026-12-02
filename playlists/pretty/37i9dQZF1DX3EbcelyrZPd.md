@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3EbcelyrZPd.md) - [plain]
 
 > Get your fill of vibes straight out of Tanzania\. Cover: Nandy
 
-[Spotify](https://open.spotify.com/user/spotify) - 140,855 likes - 60 songs - 3 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 140,930 likes - 60 songs - 3 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3EbcelyrZPd.md) - [plain]
 | 59 | [Wivu](https://open.spotify.com/track/14p6haa3m3b9WxUhDF93iy) | [Vanillah](https://open.spotify.com/artist/2KFj5D3aDGmnAyHrvLegtI), [Otile Brown](https://open.spotify.com/artist/25txWhgJAzekbAaHuDzmwj) | [Listen to Me Again](https://open.spotify.com/album/4xQ3Molayp9PvepgQsZqe4) | 3:32 |
 | 60 | [Nitakesha \(feat\. Dogo Paten\)](https://open.spotify.com/track/2C8obvSqFeBOtO9Q7OI0FG) | [Mocco Genius](https://open.spotify.com/artist/0qR7Js4rYymyutq0Sh8Fz9), [Dogo Paten](https://open.spotify.com/artist/0IVlD4qNndd1mcbVLILBQ9) | [Nitakesha \(feat\. Dogo Paten\)](https://open.spotify.com/album/0qjaqLhn7nZGb1SMxmROJz) | 2:19 |
 
-Snapshot ID: `AAAAAKRglKyn+x4/2ododxySF2ETDIwb`
+Snapshot ID: `AAAAAKDn5WpzFWWhHno1yLkLiG+gtzcP`

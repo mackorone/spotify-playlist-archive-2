@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYV2Gh2QglGo.md) - [plain]
 
 > The home of Canadian country music\. Cover: Bradley Hale, Sully Burrows
 
-[Spotify](https://open.spotify.com/user/spotify) - 84,598 likes - 200 songs - 10 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 84,597 likes - 200 songs - 10 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYV2Gh2QglGo.md) - [plain]
 | 199 | [Coffee and Sleeping Pills](https://open.spotify.com/track/6hGICwvDQylZO2cTr04Kzu) | [Cameron Nickerson](https://open.spotify.com/artist/6GrNz0Cuzpd36vJflYPfIr) | [Coffee and Sleeping Pills](https://open.spotify.com/album/04updCr8hscofd5QXfUtNc) | 2:33 |
 | 200 | [King Size Trouble](https://open.spotify.com/track/4C1sJovydhaZOGpqs2gcHm) | [Dawson Gray](https://open.spotify.com/artist/5ZvAlu11UW8s9EpUDlE5DA) | [King Size Trouble](https://open.spotify.com/album/1gvgDEXRuM8VztzLVgZ0pr) | 2:33 |
 
-Snapshot ID: `AAAAAHcyorPHdKJpzEM/tQ74DrwgaFef`
+Snapshot ID: `AAAAAIpDqiM+1z8XwzZHaw/3dcjLYwaC`

@@ -1,12 +1,12 @@
 {
   "description": "You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now. \ud83e\udea9\ud83d\udd7a\ud83c\udffd",
-  "num_followers": 242292,
+  "num_followers": 242310,
   "original_name": "Christian Dance",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKc8qe7uDxxpK0PKU9dWACHA9N7P",
+  "snapshot_id": "AAAAAM9Gs/9ZyDLwz/KQ81uRbF7d1Mbi",
   "tracks": [
     {
       "added_at": "2026-11-27 05:01:54",
@@ -975,8 +975,8 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "blinded",
-        "url": "https://open.spotify.com/album/5sHnwk734jyj7kesTRzYuc"
+        "name": "go back",
+        "url": "https://open.spotify.com/album/7FLrjtMHZgWVS0gA1xGOEU"
       },
       "artists": [
         {
@@ -984,9 +984,9 @@
           "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
         }
       ],
-      "duration_ms": 142835,
-      "name": "see the truth",
-      "url": "https://open.spotify.com/track/5y33JJj5b0kVKgV16wuxAp"
+      "duration_ms": 126780,
+      "name": "go back",
+      "url": "https://open.spotify.com/track/4fhVo2oTvsbOvUDKhsYx1O"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1047,28 +1047,32 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Panorama",
-        "url": "https://open.spotify.com/album/3im4azOVIjhYWRD3a8u8Ic"
+        "name": "For the Beauty of the Earth",
+        "url": "https://open.spotify.com/album/2mdPjnmOTECU1KlRLk3Rsz"
       },
       "artists": [
         {
-          "name": "KA2SH",
-          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
+          "name": "Alabaster Co.",
+          "url": "https://open.spotify.com/artist/4g0d1qT8tKu3VcjBHr3FQ2"
         },
         {
-          "name": "Coron3l",
-          "url": "https://open.spotify.com/artist/1Tw9uSXSbqS2LFaYEh6wXg"
+          "name": "Sam Ock",
+          "url": "https://open.spotify.com/artist/0823FxAYBXOeMTOWPeH9HH"
+        },
+        {
+          "name": "Sarah Nathali\u00e9",
+          "url": "https://open.spotify.com/artist/1O8Ex2yuddkMknV0uM2oni"
         }
       ],
-      "duration_ms": 188793,
-      "name": "Panorama",
-      "url": "https://open.spotify.com/track/02cqJ7yEmzwJoEzlWwdEn4"
+      "duration_ms": 332991,
+      "name": "For the Beauty of the Earth",
+      "url": "https://open.spotify.com/track/0qi5pBHXka7TjyURP6gQMf"
     },
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "go back",
-        "url": "https://open.spotify.com/album/7FLrjtMHZgWVS0gA1xGOEU"
+        "name": "the Rock",
+        "url": "https://open.spotify.com/album/4fkiB2QuoNDnbM2Heubc3D"
       },
       "artists": [
         {
@@ -1076,9 +1080,9 @@
           "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
         }
       ],
-      "duration_ms": 126780,
-      "name": "go back",
-      "url": "https://open.spotify.com/track/4fhVo2oTvsbOvUDKhsYx1O"
+      "duration_ms": 133814,
+      "name": "the Rock",
+      "url": "https://open.spotify.com/track/27uYExfLTZn11OJFzwcAfD"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1103,26 +1107,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "For the Beauty of the Earth",
-        "url": "https://open.spotify.com/album/2mdPjnmOTECU1KlRLk3Rsz"
+        "name": "Panorama",
+        "url": "https://open.spotify.com/album/3im4azOVIjhYWRD3a8u8Ic"
       },
       "artists": [
         {
-          "name": "Alabaster Co.",
-          "url": "https://open.spotify.com/artist/4g0d1qT8tKu3VcjBHr3FQ2"
+          "name": "KA2SH",
+          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
         },
         {
-          "name": "Sam Ock",
-          "url": "https://open.spotify.com/artist/0823FxAYBXOeMTOWPeH9HH"
-        },
-        {
-          "name": "Sarah Nathali\u00e9",
-          "url": "https://open.spotify.com/artist/1O8Ex2yuddkMknV0uM2oni"
+          "name": "Coron3l",
+          "url": "https://open.spotify.com/artist/1Tw9uSXSbqS2LFaYEh6wXg"
         }
       ],
-      "duration_ms": 332991,
-      "name": "For the Beauty of the Earth",
-      "url": "https://open.spotify.com/track/0qi5pBHXka7TjyURP6gQMf"
+      "duration_ms": 188793,
+      "name": "Panorama",
+      "url": "https://open.spotify.com/track/02cqJ7yEmzwJoEzlWwdEn4"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1163,8 +1163,8 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "the Rock",
-        "url": "https://open.spotify.com/album/4fkiB2QuoNDnbM2Heubc3D"
+        "name": "blinded",
+        "url": "https://open.spotify.com/album/5sHnwk734jyj7kesTRzYuc"
       },
       "artists": [
         {
@@ -1172,9 +1172,9 @@
           "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
         }
       ],
-      "duration_ms": 133814,
-      "name": "the Rock",
-      "url": "https://open.spotify.com/track/27uYExfLTZn11OJFzwcAfD"
+      "duration_ms": 142835,
+      "name": "see the truth",
+      "url": "https://open.spotify.com/track/5y33JJj5b0kVKgV16wuxAp"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1355,26 +1355,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Who I was",
-        "url": "https://open.spotify.com/album/39X8Ifsedd7xzP8UMXDkWt"
-      },
-      "artists": [
-        {
-          "name": "Sintapia",
-          "url": "https://open.spotify.com/artist/5SWXhtigdFs6Q9Wqri5ROo"
-        },
-        {
-          "name": "ZooFunktion",
-          "url": "https://open.spotify.com/artist/0VthkLm2bGcqRnd0SrKxd6"
-        }
-      ],
-      "duration_ms": 208800,
-      "name": "Who I Was",
-      "url": "https://open.spotify.com/track/6u2GoNrEXLbirPpbAf9pJ2"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Energy (EchoStorms Remix)",
         "url": "https://open.spotify.com/album/1kRddLhejNCrVFcpci3UsX"
       },
@@ -1391,6 +1371,26 @@
       "duration_ms": 173333,
       "name": "Energy - EchoStorms Remix",
       "url": "https://open.spotify.com/track/6GhjGsYPSglelleu3kIFmt"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Who I was",
+        "url": "https://open.spotify.com/album/39X8Ifsedd7xzP8UMXDkWt"
+      },
+      "artists": [
+        {
+          "name": "Sintapia",
+          "url": "https://open.spotify.com/artist/5SWXhtigdFs6Q9Wqri5ROo"
+        },
+        {
+          "name": "ZooFunktion",
+          "url": "https://open.spotify.com/artist/0VthkLm2bGcqRnd0SrKxd6"
+        }
+      ],
+      "duration_ms": 208800,
+      "name": "Who I Was",
+      "url": "https://open.spotify.com/track/6u2GoNrEXLbirPpbAf9pJ2"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1635,6 +1635,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "FOREVER",
+        "url": "https://open.spotify.com/album/4S80CkwQ8lpwX69leEAHat"
+      },
+      "artists": [
+        {
+          "name": "Nathan G",
+          "url": "https://open.spotify.com/artist/5sY89xuf8fkENxCnGT3d6P"
+        }
+      ],
+      "duration_ms": 187086,
+      "name": "FOREVER",
+      "url": "https://open.spotify.com/track/4513QEtGKMQ2OYnJEa1jlG"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Better Off (Ok Evan Remix)",
         "url": "https://open.spotify.com/album/0b9m6JPv4MEJGMoeis9TDA"
       },
@@ -1651,22 +1667,6 @@
       "duration_ms": 174720,
       "name": "Better Off (Ok Evan Remix)",
       "url": "https://open.spotify.com/track/1ybhxQzinBAIKAVKMeLDUG"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "FOREVER",
-        "url": "https://open.spotify.com/album/4S80CkwQ8lpwX69leEAHat"
-      },
-      "artists": [
-        {
-          "name": "Nathan G",
-          "url": "https://open.spotify.com/artist/5sY89xuf8fkENxCnGT3d6P"
-        }
-      ],
-      "duration_ms": 187086,
-      "name": "FOREVER",
-      "url": "https://open.spotify.com/track/4513QEtGKMQ2OYnJEa1jlG"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1739,6 +1739,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "You Ain't",
+        "url": "https://open.spotify.com/album/50RKfLjSqUmZ05XBRL7qvX"
+      },
+      "artists": [
+        {
+          "name": "Adia",
+          "url": "https://open.spotify.com/artist/1FzKCmWxE6QIfp23ikbuIt"
+        }
+      ],
+      "duration_ms": 201680,
+      "name": "You Ain't",
+      "url": "https://open.spotify.com/track/3btsLaYo86o2IrzaMmm5B3"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Praise His Holy Name (House Remix)",
         "url": "https://open.spotify.com/album/0dDoWCItCHVkXts89g2QOf"
       },
@@ -1759,22 +1775,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "You Ain't",
-        "url": "https://open.spotify.com/album/50RKfLjSqUmZ05XBRL7qvX"
-      },
-      "artists": [
-        {
-          "name": "Adia",
-          "url": "https://open.spotify.com/artist/1FzKCmWxE6QIfp23ikbuIt"
-        }
-      ],
-      "duration_ms": 201680,
-      "name": "You Ain't",
-      "url": "https://open.spotify.com/track/3btsLaYo86o2IrzaMmm5B3"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "How He Works",
         "url": "https://open.spotify.com/album/7yYKuNcA2a2NR87RaO8Yyp"
       },
@@ -1787,6 +1787,26 @@
       "duration_ms": 197000,
       "name": "How He Works",
       "url": "https://open.spotify.com/track/5JkuXQbw1gFrICo0lRBz2o"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Stand In Peace",
+        "url": "https://open.spotify.com/album/6uSI7VYmhYJx9VZr9L8uX0"
+      },
+      "artists": [
+        {
+          "name": "Peter Mac",
+          "url": "https://open.spotify.com/artist/4Tet47xDCtFbmqBNR8MySc"
+        },
+        {
+          "name": "Lalo Leyy",
+          "url": "https://open.spotify.com/artist/2cGCehXhlgeYfZH9bj1wZJ"
+        }
+      ],
+      "duration_ms": 397076,
+      "name": "Stand In Peace - Original Mix",
+      "url": "https://open.spotify.com/track/4kDawQblKKlEQo0GL9ZQRz"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1815,22 +1835,18 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Stand In Peace",
-        "url": "https://open.spotify.com/album/6uSI7VYmhYJx9VZr9L8uX0"
+        "name": "Miracles (Church Mix)",
+        "url": "https://open.spotify.com/album/6jwPGICefQUEFkJ9FdbrWT"
       },
       "artists": [
         {
-          "name": "Peter Mac",
-          "url": "https://open.spotify.com/artist/4Tet47xDCtFbmqBNR8MySc"
-        },
-        {
-          "name": "Lalo Leyy",
-          "url": "https://open.spotify.com/artist/2cGCehXhlgeYfZH9bj1wZJ"
+          "name": "CeCe Rogers",
+          "url": "https://open.spotify.com/artist/2hNpOiBBvdArEJy7ACY4O1"
         }
       ],
-      "duration_ms": 397076,
-      "name": "Stand In Peace - Original Mix",
-      "url": "https://open.spotify.com/track/4kDawQblKKlEQo0GL9ZQRz"
+      "duration_ms": 334439,
+      "name": "Miracles - Church Mix",
+      "url": "https://open.spotify.com/track/5XROQQHpGmUBhTlvBxoWdE"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1855,22 +1871,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Miracles (Church Mix)",
-        "url": "https://open.spotify.com/album/6jwPGICefQUEFkJ9FdbrWT"
-      },
-      "artists": [
-        {
-          "name": "CeCe Rogers",
-          "url": "https://open.spotify.com/artist/2hNpOiBBvdArEJy7ACY4O1"
-        }
-      ],
-      "duration_ms": 334439,
-      "name": "Miracles - Church Mix",
-      "url": "https://open.spotify.com/track/5XROQQHpGmUBhTlvBxoWdE"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "SO GOOD !!!",
         "url": "https://open.spotify.com/album/38Wte6dKVNhHlyFzV6C9Ds"
       },
@@ -1883,6 +1883,22 @@
       "duration_ms": 120700,
       "name": "SO GOOD !!!",
       "url": "https://open.spotify.com/track/0RXUiNQgDTs6KnXCxb7H27"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Out of the Darkness",
+        "url": "https://open.spotify.com/album/5cRBn6W2LfmGFjVQIVzuQ1"
+      },
+      "artists": [
+        {
+          "name": "The Two Fake Blondes",
+          "url": "https://open.spotify.com/artist/4Cie0MuOPLFZCYJFgf8aYi"
+        }
+      ],
+      "duration_ms": 217440,
+      "name": "Out of the Darkness",
+      "url": "https://open.spotify.com/track/6na0OmLZnWgYe0WoOIxK7B"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1903,22 +1919,6 @@
       "duration_ms": 434086,
       "name": "Praise Him",
       "url": "https://open.spotify.com/track/3WA5oS4gru99UDZbYcMJI4"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Out of the Darkness",
-        "url": "https://open.spotify.com/album/5cRBn6W2LfmGFjVQIVzuQ1"
-      },
-      "artists": [
-        {
-          "name": "The Two Fake Blondes",
-          "url": "https://open.spotify.com/artist/4Cie0MuOPLFZCYJFgf8aYi"
-        }
-      ],
-      "duration_ms": 217440,
-      "name": "Out of the Darkness",
-      "url": "https://open.spotify.com/track/6na0OmLZnWgYe0WoOIxK7B"
     },
     {
       "added_at": "2026-11-27 05:01:54",

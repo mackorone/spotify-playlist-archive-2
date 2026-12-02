@@ -4,7 +4,7 @@
 
 > De la musique québécoise pour tous les goûts\.  Photo: Étienne Dufresne
 
-665 songs - 1 day 13 hr 10 min
+666 songs - 1 day 13 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -72,6 +72,7 @@
 | [Can't Find Your Way Out](https://open.spotify.com/track/2fTtf4EOutQ7p5Lddqfr9a) | [The Franklin Electric](https://open.spotify.com/artist/6LLYwvo2N1nDcUvyw9XPGN) | [Can't Find Your Way Out](https://open.spotify.com/album/3njlbNmeff54LEQe5IcEtf) | 4:05 | 2025-12-05 | 2026-02-07 |
 | [Canari](https://open.spotify.com/track/7kKov71AzQjYiDRbTYpiFw) | [Alexandre Poulin](https://open.spotify.com/artist/5ILOB9Q4xiPUxzo2tYwxQy) | [Canari](https://open.spotify.com/album/6wfp6blDhzkdOgUdoCLMdZ) | 3:30 | 2026-11-20 |  |
 | [Cap\-Pelé](https://open.spotify.com/track/0Sc9eYJ2OpwTMrXPPQxdnS) | [Juste Robert](https://open.spotify.com/artist/4lll5qbnN7kMIi5jOZUpVi), [Ariane Roy](https://open.spotify.com/artist/1MDlZmN8IgqV4AYZChlWPM) | [Dimanche 14 H 14](https://open.spotify.com/album/6VMMdQOXk4BcaYum7M4gmP) | 4:25 | 2025-10-17 | 2026-02-28 |
+| [Carolane](https://open.spotify.com/track/6CuhMhEsK1Z4ZwfyROjtpk) | [2Frères](https://open.spotify.com/artist/7hHwwhjG9V3HkHZoPsJB5Q), [Amay Laoni](https://open.spotify.com/artist/2d4upAuUXXLneWMHHloXSp) | [Origine](https://open.spotify.com/album/535GSp5DHaSo7EWWoj05j2) | 2:32 | 2026-11-27 |  |
 | [Caroline](https://open.spotify.com/track/4j12U6gGJEFTubkBPGU95l) | [Mat Vezio](https://open.spotify.com/artist/20zIZk4XpHgNPwW0Dx1O8X) | [Caroline](https://open.spotify.com/album/1OV6TDTQOfIqR0rfFx9s4p) | 2:42 | 2025-02-07 | 2025-03-15 |
 | [Cavale](https://open.spotify.com/track/4uuJfZByuwD0ePKqQVozQY) | [Cœur De Pirate](https://open.spotify.com/artist/2eRNMtoi82UZUuaL6naDjA) | [Cavale](https://open.spotify.com/album/7zzOJDLD3vAL3tP8pQaJu3) | 3:43 | 2025-04-11 | 2025-06-28 |
 | [Ce qui se passe](https://open.spotify.com/track/24D8vMbIc8lS9sTth7uGxh) | [Jeremy Lachance](https://open.spotify.com/artist/5Xl6EtM9an6yOUSkRaJlfX) | [Béton Bisous](https://open.spotify.com/album/6AvUY0MZywQogC0bPmcQ9O) | 2:32 | 2025-09-26 | 2025-10-18 |
@@ -396,7 +397,7 @@
 | [Mon amour](https://open.spotify.com/track/11r38rBuSbkj0M51YLDBh8) | [Clara Roy\-Jensen](https://open.spotify.com/artist/1JZu5DVhnKHHPWa9q4IJbZ) | [Mon amour](https://open.spotify.com/album/7CIx0b1ScA7XrRLTmbwJLk) | 4:29 | 2026-01-16 | 2026-03-21 |
 | [Monnaie](https://open.spotify.com/track/5SQMb560m9tf4ocbCQlZU7) | [Aswell](https://open.spotify.com/artist/7ircrxU9ilF88T3dfIP6yc) | [Monnaie](https://open.spotify.com/album/7sLIbhxsS3mFjE3nnqQYhZ) | 2:25 | 2025-09-12 | 2025-10-18 |
 | [monsieur Quan](https://open.spotify.com/track/5JvgShGpd6azGj7JO9XpxY) | [Alphonse Bisaillon](https://open.spotify.com/artist/2D6FbkaHZ4AYvKzp2E2Plt) | [monsieur Quan](https://open.spotify.com/album/0qiMtfdSUDzTDOkwgn6ZSM) | 5:17 | 2026-01-23 | 2026-03-07 |
-| [Mood Ring](https://open.spotify.com/track/7rDj3Mst01U7U6GmfHImZT) | [Sophia Bel](https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6) | [Mood Ring](https://open.spotify.com/album/32egrBNmQPGPRSYWdkn9Xf) | 3:22 | 2026-08-21 |  |
+| [Mood Ring](https://open.spotify.com/track/7rDj3Mst01U7U6GmfHImZT) | [Sophia Bel](https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6) | [Mood Ring](https://open.spotify.com/album/32egrBNmQPGPRSYWdkn9Xf) | 3:22 | 2026-08-21 | 2026-12-02 |
 | [Mosaic in the Sun](https://open.spotify.com/track/2iitUrUOfO8Mj5fdLUNGj1) | [Edwin Raphael](https://open.spotify.com/artist/44DUgsrbRUlhwfLyj4ySUB) | [I Know A Garden](https://open.spotify.com/album/5m48ZpXDMCaEYBIUlkEkmb) | 3:10 | 2026-07-17 |  |
 | [Moucherons](https://open.spotify.com/track/7MKcEo1tspRup4Ci2uDK2k) | [Grégoire Lemån](https://open.spotify.com/artist/3XvUHowr5b2j7xekM989Qi) | [Moucherons](https://open.spotify.com/album/0k5sogOb9BX47fxCTsMhpF) | 4:03 | 2025-10-17 | 2026-02-14 |
 | [Mourir ensemble](https://open.spotify.com/track/5cnFw5edGRri2cmWysHkuG) | [Mantisse](https://open.spotify.com/artist/20iPdUZMRpNULtRfv9mJP7) | [Mourir ensemble](https://open.spotify.com/album/0nH1KOHq6HogQGhIlNn3Lz) | 1:38 | 2026-02-20 | 2026-05-16 |

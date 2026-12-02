@@ -399,6 +399,24 @@
     },
     {
       "album": {
+        "name": "Everybody Needs a Hero",
+        "url": "https://open.spotify.com/album/00JkCQwC0mjcE55t4R4nqe"
+      },
+      "artists": [
+        {
+          "name": "Orla Gartland",
+          "url": "https://open.spotify.com/artist/3ajf12ub55b51qcS94d9Co"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188546,
+      "name": "Mine",
+      "url": "https://open.spotify.com/track/7Mrm4nzcPAiYMQK3iewCRY"
+    },
+    {
+      "album": {
         "name": "Woman on the Internet",
         "url": "https://open.spotify.com/album/3TEaY5Lqzymo0AVv2HkQep"
       },
@@ -522,7 +540,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 201106,
       "name": "Overthinking (Demo)",
       "url": "https://open.spotify.com/track/3pIEqgK9hHXpj35bd9cH2J"
@@ -602,7 +620,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 211693,
       "name": "Simple",
       "url": "https://open.spotify.com/track/6sLxgkI2xALwGPUqQNzHLY"

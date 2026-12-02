@@ -8791,6 +8791,24 @@
     },
     {
       "album": {
+        "name": "TOWNIE",
+        "url": "https://open.spotify.com/album/7vrslBwcs241XFdGgVPMOU"
+      },
+      "artists": [
+        {
+          "name": "Jim Swim",
+          "url": "https://open.spotify.com/artist/63ptpREyqBJ4c61pJq5lR4"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208101,
+      "name": "Baby, It's Just Me",
+      "url": "https://open.spotify.com/track/34Cm6xDKYQwE1tfz5ZMDNv"
+    },
+    {
+      "album": {
         "name": "East Side Story Volume 5",
         "url": "https://open.spotify.com/album/3uu9QZuucFOoU9ttMO4Kxl"
       },
@@ -10722,7 +10740,7 @@
       ],
       "date_added": "2026-10-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 214000,
       "name": "Be Your Fool",
       "url": "https://open.spotify.com/track/6QnPV5Y8GB0gHliq2ODK47"
@@ -25776,7 +25794,7 @@
       ],
       "date_added": "2026-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 230656,
       "name": "Dancing on the Ceiling",
       "url": "https://open.spotify.com/track/0XvXyY614G3RCk9hMtfjvb"
@@ -34518,7 +34536,7 @@
       ],
       "date_added": "2026-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 213996,
       "name": "Every Car Looks The Same In The Dark",
       "url": "https://open.spotify.com/track/2eackIyPLIdzyVhgEkpKEp"
@@ -52560,7 +52578,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 213660,
       "name": "I Lost You (Crushing The Night)",
       "url": "https://open.spotify.com/track/72tK4RVx8NFTKFqPvvtxa3"
@@ -72376,7 +72394,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 225500,
       "name": "Missus",
       "url": "https://open.spotify.com/track/2acDGIAF8GaK1vccSIgUhY"
@@ -77852,7 +77870,7 @@
       ],
       "date_added": "2026-10-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 269813,
       "name": "No Way I'm Missing You",
       "url": "https://open.spotify.com/track/7yHY2ACQ8aNrndzY5VR0Qg"
@@ -93999,6 +94017,24 @@
     },
     {
       "album": {
+        "name": "Santa Looked a Lot Like Daddy",
+        "url": "https://open.spotify.com/album/06ES7PxGf1OK8etETGQhjK"
+      },
+      "artists": [
+        {
+          "name": "Western Gringa",
+          "url": "https://open.spotify.com/artist/3ebwWoDLfYysJkpp7EsWY1"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241578,
+      "name": "Santa Looked a Lot Like Daddy",
+      "url": "https://open.spotify.com/track/7fb7mIStCQeLAixvp3EgZz"
+    },
+    {
+      "album": {
         "name": "Santa Please",
         "url": "https://open.spotify.com/album/1JFW694C19vMiLB8FEeIVD"
       },
@@ -100494,7 +100530,7 @@
       ],
       "date_added": "2026-10-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 299829,
       "name": "Song About Nothing",
       "url": "https://open.spotify.com/track/7HE79GzbWC2NuJ7hNirjER"
@@ -114624,7 +114660,7 @@
       ],
       "date_added": "2026-10-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 217600,
       "name": "Trauma Bonding",
       "url": "https://open.spotify.com/track/4quB5aKr2OOcltyINwvVWO"

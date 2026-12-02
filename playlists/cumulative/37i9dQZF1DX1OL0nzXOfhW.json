@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "2026 RADAR\u767b\u5834\uff01\u6301\u7e8c\u767c\u6398\u9999\u6e2f\u672a\u4f86\u65b0\u8072\uff01Cover: PAULA \u5340\u5b50\u7433",
-  "name": "RADAR HK",
+  "description": "\u6301\u7e8c\u767c\u6398\u9999\u6e2f\u672a\u4f86\u65b0\u8072\uff01Cover: \u665a\u5b89\u8389\u8389",
+  "name": "Best of RADAR HK 2026",
   "tracks": [
     {
       "album": {
@@ -152,6 +152,24 @@
       "duration_ms": 96681,
       "name": "21",
       "url": "https://open.spotify.com/track/74qTkUdWvA41zDIETDRlzb"
+    },
+    {
+      "album": {
+        "name": "28:18",
+        "url": "https://open.spotify.com/album/0RpuICAMtT458t87tnLLU2"
+      },
+      "artists": [
+        {
+          "name": "Jaime Cheung",
+          "url": "https://open.spotify.com/artist/0HlQqnAtrcPAXQcfdKqz5h"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175153,
+      "name": "28:18",
+      "url": "https://open.spotify.com/track/7zcbhy6Pe1DNHzl4DWANHN"
     },
     {
       "album": {
@@ -4024,7 +4042,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 251274,
       "name": "\u53d6\u6d88\u8ffd\u8e64",
       "url": "https://open.spotify.com/track/7zRtyJIbpVGtIviihExl42"
@@ -4040,9 +4058,27 @@
           "url": "https://open.spotify.com/artist/0fC5VBIUXbh9Fltzxn12Mp"
         }
       ],
-      "date_added": "2026-07-17",
+      "date_added": "2026-12-02",
       "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 251818,
+      "name": "\u53d6\u6d88\u8ffd\u8e64",
+      "url": "https://open.spotify.com/track/3QM5SvKe6EA7iOcJSuHapF"
+    },
+    {
+      "album": {
+        "name": "Re:Uni",
+        "url": "https://open.spotify.com/album/19tCSebufXa3TQpYgGmjVC"
+      },
+      "artists": [
+        {
+          "name": "REGENT \u6797\u6690\u7ae3",
+          "url": "https://open.spotify.com/artist/0fC5VBIUXbh9Fltzxn12Mp"
+        }
+      ],
+      "date_added": "2026-07-17",
+      "date_added_asterisk": false,
+      "date_removed": "2026-12-02",
       "duration_ms": 187103,
       "name": "\u53e2\u6797\u6cd5\u5247",
       "url": "https://open.spotify.com/track/3J9e7T94daKJoFGHfMooPl"
@@ -4103,6 +4139,24 @@
     },
     {
       "album": {
+        "name": "\u5440!!!",
+        "url": "https://open.spotify.com/album/68sFnA5GgcmgwuubMXEx51"
+      },
+      "artists": [
+        {
+          "name": "The Hertz",
+          "url": "https://open.spotify.com/artist/7fzX9P6uA9rnaPvp4QRD1b"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266273,
+      "name": "\u5440!!!",
+      "url": "https://open.spotify.com/track/08XseDjxQZNDHrdMLdYyZo"
+    },
+    {
+      "album": {
         "name": "\u544a\u5225\u5f0f",
         "url": "https://open.spotify.com/album/7hXJYLRXpllxx8DxVLn8v7"
       },
@@ -4139,6 +4193,24 @@
     },
     {
       "album": {
+        "name": "Re:Uni",
+        "url": "https://open.spotify.com/album/19tCSebufXa3TQpYgGmjVC"
+      },
+      "artists": [
+        {
+          "name": "REGENT \u6797\u6690\u7ae3",
+          "url": "https://open.spotify.com/artist/0fC5VBIUXbh9Fltzxn12Mp"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223269,
+      "name": "\u548c\u6240\u6709\u932f\u7684\u4eba\u8ac7\u6200\u611b",
+      "url": "https://open.spotify.com/track/0G8R4XLOkIRX38ZwinTawc"
+    },
+    {
+      "album": {
         "name": "\u548c\u6240\u6709\u932f\u7684\u4eba\u8ac7\u6200\u611b",
         "url": "https://open.spotify.com/album/5SfVRd3MsWJBQjrIyW0MEQ"
       },
@@ -4150,7 +4222,7 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 223269,
       "name": "\u548c\u6240\u6709\u932f\u7684\u4eba\u8ac7\u6200\u611b",
       "url": "https://open.spotify.com/track/3WsQJc0GNpktaMQfw21LGL"
@@ -4186,10 +4258,28 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 199910,
       "name": "\u54ce\u55b2",
       "url": "https://open.spotify.com/track/3Q2gEuem3WsrO0SUqZF7C9"
+    },
+    {
+      "album": {
+        "name": "Re:Uni",
+        "url": "https://open.spotify.com/album/19tCSebufXa3TQpYgGmjVC"
+      },
+      "artists": [
+        {
+          "name": "REGENT \u6797\u6690\u7ae3",
+          "url": "https://open.spotify.com/artist/0fC5VBIUXbh9Fltzxn12Mp"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200136,
+      "name": "\u54ce\u55b2",
+      "url": "https://open.spotify.com/track/3fkAlUZPHlub6vQvCrtnZ4"
     },
     {
       "album": {
@@ -4323,6 +4413,24 @@
     },
     {
       "album": {
+        "name": "\u5927\u4e82\u9b25\u751f\u5b58\u5b88\u5247",
+        "url": "https://open.spotify.com/album/7oARYVLZ10iYf6pYSMwGW0"
+      },
+      "artists": [
+        {
+          "name": "Hedgehog",
+          "url": "https://open.spotify.com/artist/1rDjU7YKKDhieHkjaJNbEO"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151799,
+      "name": "\u5927\u4e82\u9b25\u751f\u5b58\u5b88\u5247",
+      "url": "https://open.spotify.com/track/108vPqGjLYFtxqPHQL2Ydx"
+    },
+    {
+      "album": {
         "name": "\u5927\u6709",
         "url": "https://open.spotify.com/album/1bEOMxmg5JyqWgjMIsbj8T"
       },
@@ -4386,6 +4494,24 @@
       "duration_ms": 222314,
       "name": "\u5931\u7d04\u5df4\u9ece",
       "url": "https://open.spotify.com/track/4BEltAGEqpAGiZHakYyRE9"
+    },
+    {
+      "album": {
+        "name": "\u597d\u937e\u610f\uff01",
+        "url": "https://open.spotify.com/album/7LsMpEveA8Ak8TazJdUmIs"
+      },
+      "artists": [
+        {
+          "name": "CONSTANCE",
+          "url": "https://open.spotify.com/artist/3d1QXYgWNVRHT5V5j5NozP"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190428,
+      "name": "\u597d\u937e\u610f\uff01",
+      "url": "https://open.spotify.com/track/7EiOKCZaPnIyQuvD7T84T1"
     },
     {
       "album": {
@@ -4476,7 +4602,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 203710,
       "name": "\u5c0f\u72fc",
       "url": "https://open.spotify.com/track/6hoSVAwiu0l8p8Bo90Lz9P"
@@ -4613,6 +4739,28 @@
     },
     {
       "album": {
+        "name": "Re:Uni",
+        "url": "https://open.spotify.com/album/19tCSebufXa3TQpYgGmjVC"
+      },
+      "artists": [
+        {
+          "name": "REGENT \u6797\u6690\u7ae3",
+          "url": "https://open.spotify.com/artist/0fC5VBIUXbh9Fltzxn12Mp"
+        },
+        {
+          "name": "Kare \u5b6b\u8a60\u5d50",
+          "url": "https://open.spotify.com/artist/2QYnvqXBcJnwnbAN15GqU1"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162730,
+      "name": "\u60c5\u5c0b\u78e8\u9278\u53c9\u71d2\u5305",
+      "url": "https://open.spotify.com/track/3x1SOvM4f1Gv6kreaDqnoY"
+    },
+    {
+      "album": {
         "name": "\u60c5\u5c0b\u78e8\u9278\u53c9\u71d2\u5305",
         "url": "https://open.spotify.com/album/0niCTLZwjopC0w5FSdYvlW"
       },
@@ -4628,7 +4776,7 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 162190,
       "name": "\u60c5\u5c0b\u78e8\u9278\u53c9\u71d2\u5305 (feat. Kare \u5b6b\u8a60\u5d50)",
       "url": "https://open.spotify.com/track/1xnuYK5NDtGWzI4U0W7klC"
@@ -5100,7 +5248,7 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 216316,
       "name": "\u665a\u5b89\u8389\u8389",
       "url": "https://open.spotify.com/track/0p5J6e2EQqmQC1nG2mlOlV"
@@ -5916,10 +6064,28 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 200800,
       "name": "\u7d66\u6708\u4eae\u7684\u60c5\u66f8",
       "url": "https://open.spotify.com/track/2ZqCwuKgjbUAhpnpLjjX04"
+    },
+    {
+      "album": {
+        "name": "Re:Uni",
+        "url": "https://open.spotify.com/album/19tCSebufXa3TQpYgGmjVC"
+      },
+      "artists": [
+        {
+          "name": "REGENT \u6797\u6690\u7ae3",
+          "url": "https://open.spotify.com/artist/0fC5VBIUXbh9Fltzxn12Mp"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200869,
+      "name": "\u7d66\u6708\u4eae\u7684\u60c5\u66f8",
+      "url": "https://open.spotify.com/track/6wTOlYTgSphqo5qBBCrtWa"
     },
     {
       "album": {
@@ -6202,7 +6368,7 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 183000,
       "name": "\u8b1b\u7d66\u6211\u807d\u807d",
       "url": "https://open.spotify.com/track/1KGb3xBc6LHfUeFzXLG4jw"

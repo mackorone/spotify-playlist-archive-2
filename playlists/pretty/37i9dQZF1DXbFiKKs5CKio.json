@@ -1,12 +1,12 @@
 {
   "description": "Muito romance, groove suave e R&B feitos no Brasil. ",
-  "num_followers": 73758,
+  "num_followers": 73762,
   "original_name": "su\u00edte.",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHShwlz1vhgnUdhedrwVzjiYdXp2",
+  "snapshot_id": "AAAAAHgkscMoDjWb54y39hn0XhoYZfdk",
   "tracks": [
     {
       "added_at": "2026-11-27 03:01:43",
@@ -31,26 +31,6 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "Rei das Ruas",
-        "url": "https://open.spotify.com/album/54XF5DS1sE5qVguIX4cBhi"
-      },
-      "artists": [
-        {
-          "name": "Celo Dut",
-          "url": "https://open.spotify.com/artist/7zjwtX10Vhi4R52RoloHtV"
-        },
-        {
-          "name": "Liniker",
-          "url": "https://open.spotify.com/artist/2O6q06oNcmOIPg1qidSU3C"
-        }
-      ],
-      "duration_ms": 255685,
-      "name": "It's Fine (Luz)",
-      "url": "https://open.spotify.com/track/3G7A6TA86EkdNMo0LsGRHQ"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
         "name": "rara e Brasileira",
         "url": "https://open.spotify.com/album/5ABMtrkmhOF0GiZjKaJIcr"
       },
@@ -67,6 +47,26 @@
       "duration_ms": 223676,
       "name": "sinais",
       "url": "https://open.spotify.com/track/75YxsDYdCVXE8bYQtGFtJd"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
+        "name": "Rei das Ruas",
+        "url": "https://open.spotify.com/album/54XF5DS1sE5qVguIX4cBhi"
+      },
+      "artists": [
+        {
+          "name": "Celo Dut",
+          "url": "https://open.spotify.com/artist/7zjwtX10Vhi4R52RoloHtV"
+        },
+        {
+          "name": "Liniker",
+          "url": "https://open.spotify.com/artist/2O6q06oNcmOIPg1qidSU3C"
+        }
+      ],
+      "duration_ms": 255685,
+      "name": "It's Fine (Luz)",
+      "url": "https://open.spotify.com/track/3G7A6TA86EkdNMo0LsGRHQ"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -431,6 +431,22 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
+        "name": "Mexe Mexe Mainha",
+        "url": "https://open.spotify.com/album/5151241LlOGqP7U9ReOJWn"
+      },
+      "artists": [
+        {
+          "name": "Cinara",
+          "url": "https://open.spotify.com/artist/7Ms4FkcqjvxbIvRezfbvEj"
+        }
+      ],
+      "duration_ms": 122416,
+      "name": "Mexe Mexe Mainha",
+      "url": "https://open.spotify.com/track/3YpIdOy6IiYiEUgBkJNMXg"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
         "name": "TRAN\u00c7A",
         "url": "https://open.spotify.com/album/33o0Id7mFVN77Vn4tKx8EQ"
       },
@@ -467,22 +483,6 @@
       "duration_ms": 139200,
       "name": "me chama de sua",
       "url": "https://open.spotify.com/track/50QrmagG9X8vRa6MSZqFGB"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
-        "name": "Mexe Mexe Mainha",
-        "url": "https://open.spotify.com/album/5151241LlOGqP7U9ReOJWn"
-      },
-      "artists": [
-        {
-          "name": "Cinara",
-          "url": "https://open.spotify.com/artist/7Ms4FkcqjvxbIvRezfbvEj"
-        }
-      ],
-      "duration_ms": 122416,
-      "name": "Mexe Mexe Mainha",
-      "url": "https://open.spotify.com/track/3YpIdOy6IiYiEUgBkJNMXg"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -707,22 +707,6 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "Esse \u00c9 Meu Mundo Deluxe (DELUXE)",
-        "url": "https://open.spotify.com/album/5WcwM4mohIDlkFdcRwsHfJ"
-      },
-      "artists": [
-        {
-          "name": "Paige",
-          "url": "https://open.spotify.com/artist/1XqfMFbATKSRu5nDy2AZO9"
-        }
-      ],
-      "duration_ms": 183750,
-      "name": "Azul",
-      "url": "https://open.spotify.com/track/1nsjzuCsNlpx2fk0rkcr87"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
         "name": "Mais Prazer",
         "url": "https://open.spotify.com/album/7s7ygL3e8FaDH7A1z4vB90"
       },
@@ -739,22 +723,18 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "LAR",
-        "url": "https://open.spotify.com/album/17HW9qCYB9V3WBBDQgEgUQ"
+        "name": "Esse \u00c9 Meu Mundo Deluxe (DELUXE)",
+        "url": "https://open.spotify.com/album/5WcwM4mohIDlkFdcRwsHfJ"
       },
       "artists": [
         {
-          "name": "Jonathan Ferr",
-          "url": "https://open.spotify.com/artist/50c0dnVoxvTMbfY0KSocJG"
-        },
-        {
-          "name": "Luccas Carlos",
-          "url": "https://open.spotify.com/artist/5WFFFHVqeVk5tLuYh2KjQy"
+          "name": "Paige",
+          "url": "https://open.spotify.com/artist/1XqfMFbATKSRu5nDy2AZO9"
         }
       ],
-      "duration_ms": 172653,
-      "name": "Tudo o Que Sou",
-      "url": "https://open.spotify.com/track/0pc7uFEfMbjbU8KIQdTfU0"
+      "duration_ms": 183750,
+      "name": "Azul",
+      "url": "https://open.spotify.com/track/1nsjzuCsNlpx2fk0rkcr87"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -775,6 +755,26 @@
       "duration_ms": 200217,
       "name": "(Des)conectar",
       "url": "https://open.spotify.com/track/5TxpANIiDUqlJamIHZcO31"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
+        "name": "LAR",
+        "url": "https://open.spotify.com/album/17HW9qCYB9V3WBBDQgEgUQ"
+      },
+      "artists": [
+        {
+          "name": "Jonathan Ferr",
+          "url": "https://open.spotify.com/artist/50c0dnVoxvTMbfY0KSocJG"
+        },
+        {
+          "name": "Luccas Carlos",
+          "url": "https://open.spotify.com/artist/5WFFFHVqeVk5tLuYh2KjQy"
+        }
+      ],
+      "duration_ms": 172653,
+      "name": "Tudo o Que Sou",
+      "url": "https://open.spotify.com/track/0pc7uFEfMbjbU8KIQdTfU0"
     },
     {
       "added_at": "2026-11-27 03:01:43",

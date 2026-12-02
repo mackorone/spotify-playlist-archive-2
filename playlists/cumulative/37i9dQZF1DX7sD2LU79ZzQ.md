@@ -4,7 +4,7 @@
 
 > Lagu\-lagu terkini yang sedang beranjak menjadi hit\. Cover: Rendy Pandugo
 
-1,919 songs - 5 day 1 hr 15 min
+1,919 songs - 5 day 1 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -874,7 +874,7 @@
 | [kl bkn aq](https://open.spotify.com/track/4DGT3qY4iXviC26sRVqTm1) | [Basboi](https://open.spotify.com/artist/0mmlthXmJKSeIhvmXso3z9) | [kl bkn aq](https://open.spotify.com/album/1mnOFlK3qZo44M0qkptpKV) | 1:38 | 2026-05-07 | 2026-06-12 |
 | [Kok Masih Rindu?](https://open.spotify.com/track/3fVpFgP2I6kXEgdfIDpRKe) | [Akbar Chalay](https://open.spotify.com/artist/0dIJRlr9m4hUwdBYmKUTjW), [Mingse](https://open.spotify.com/artist/7n6UYi8ahl0SOStLqjWf6I) | [Kok Masih Rindu?](https://open.spotify.com/album/6ZmGnBimcLIsdQLXl2wMb4) | 2:42 | 2026-09-18 |  |
 | [Konservatif](https://open.spotify.com/track/7y4nlvA0so3G8pq5ME8AoT) | [Pee Wee Gaskins](https://open.spotify.com/artist/62USA8ccl2yj1sSVyqL2LR) | [Konservatif](https://open.spotify.com/album/4zks3TAqnxExgzlyqtwvFF) | 4:04 | 2025-09-25 | 2025-11-07 |
-| [KOPDES](https://open.spotify.com/track/0BPUWH111fESmUAqtGXd5U) | [Juan Reza](https://open.spotify.com/artist/1BHC0jEJgDvNXlLhojMUbf), [Silet Open Up](https://open.spotify.com/artist/5naPJsWUJ6y22yKXA6dX36), [Roy Ricardo](https://open.spotify.com/artist/5FNjcLo3JUBlYPrOH2bOIr) | [KOPDES](https://open.spotify.com/album/7th9VYwBBMnarku0vkEMck) | 4:01 | 2026-11-26 |  |
+| [KOPDES](https://open.spotify.com/track/0BPUWH111fESmUAqtGXd5U) | [Juan Reza](https://open.spotify.com/artist/1BHC0jEJgDvNXlLhojMUbf), [Silet Open Up](https://open.spotify.com/artist/5naPJsWUJ6y22yKXA6dX36), [Roy Ricardo](https://open.spotify.com/artist/5FNjcLo3JUBlYPrOH2bOIr) | [KOPDES](https://open.spotify.com/album/7th9VYwBBMnarku0vkEMck) | 3:30 | 2026-11-26 |  |
 | [Kosong](https://open.spotify.com/track/50DFbZIl4DauAbdzlylPyT) | [The Fly](https://open.spotify.com/artist/033CdeW2csj8cY3XYDunkH) | [Kosong](https://open.spotify.com/album/39sbnukftpqA82wboCllXX) | 4:12 | 2025-12-11 | 2026-01-23 |
 | [kota ini tak sama tanpamu \(with Aziz Harun & Aisha Retno\)](https://open.spotify.com/track/75DnXTAoFiorMrqkPVbjSH) | [Nadhif Basalamah](https://open.spotify.com/artist/6UgERnTHmjk3qXM9x5vzyO), [Aziz Harun](https://open.spotify.com/artist/1dmuM6bG5J8sDFyp26x9Nf), [Aisha Retno](https://open.spotify.com/artist/1eizIry8svwmH0cSjLUEYy) | [kota ini tak sama tanpamu \(with Aziz Harun & Aisha Retno\)](https://open.spotify.com/album/5kr4902NFLTORUzlXyJoGR) | 4:29 | 2025-12-11 | 2026-05-22 |
 | [kota ini tak sama tanpamu \- Orchestra Version](https://open.spotify.com/track/1KuosMMOJ6Ow6snWbMdgl5) | [Nadhif Basalamah](https://open.spotify.com/artist/6UgERnTHmjk3qXM9x5vzyO), [Andi Rianto](https://open.spotify.com/artist/4yRVdMqPrguKBFwZYpmke0) | [BSS & KITST \(Orchestra Version\)](https://open.spotify.com/album/7E9H5BTdl6B6OEmWeblwpc) | 4:37 | 2026-03-26 | 2026-07-17 |

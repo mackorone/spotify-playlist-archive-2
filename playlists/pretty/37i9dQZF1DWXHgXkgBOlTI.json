@@ -1,13 +1,29 @@
 {
-  "description": "\u30b8\u30e3\u30ba\u3092\u57fa\u8abf\u306b\u30ed\u30c3\u30af\u3084\u30e9\u30c6\u30f3\u97f3\u697d\u3001\u96fb\u5b50\u97f3\u697d\u3001\u6642\u306b\u306f\u30af\u30e9\u30b7\u30c3\u30af\u306a\u3069\u3092\u878d\u5408\u3055\u305b\u305f\u300c\u30b8\u30e3\u30ba\u30d5\u30e5\u30fc\u30b8\u30e7\u30f3\u300d\u3092\u727d\u5f15\u3059\u308b\u65e5\u672c\u306e\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u3092\u7279\u96c6\u3002cover: SALVALAI",
-  "num_followers": 33744,
+  "description": "\u30b8\u30e3\u30ba\u3092\u57fa\u8abf\u306b\u30ed\u30c3\u30af\u3084\u30e9\u30c6\u30f3\u97f3\u697d\u3001\u96fb\u5b50\u97f3\u697d\u3001\u6642\u306b\u306f\u30af\u30e9\u30b7\u30c3\u30af\u306a\u3069\u3092\u878d\u5408\u3055\u305b\u305f\u300c\u30b8\u30e3\u30ba\u30d5\u30e5\u30fc\u30b8\u30e7\u30f3\u300d\u3092\u727d\u5f15\u3059\u308b\u65e5\u672c\u306e\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u3092\u7279\u96c6\u3002cover: CASIOPEA",
+  "num_followers": 33745,
   "original_name": "Jazz Fusion Japan",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIYOItG8cqL024/x2rJKqGUSL4k6",
+  "snapshot_id": "AAAAANOXBqj+23OAhFANUN8aTOA3B1P9",
   "tracks": [
+    {
+      "added_at": "2026-12-01 15:00:18",
+      "album": {
+        "name": "SUNSHINE & MOONLIGHT",
+        "url": "https://open.spotify.com/album/4vmFAjhpYDr3hBK09Ks2aU"
+      },
+      "artists": [
+        {
+          "name": "CASIOPEA",
+          "url": "https://open.spotify.com/artist/0lRXEutklZUeNdWIJA1NI0"
+        }
+      ],
+      "duration_ms": 382013,
+      "name": "FANTASTIC MOMENT",
+      "url": "https://open.spotify.com/track/0GwHn3fayIlFBIE21xKxV2"
+    },
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
@@ -23,22 +39,6 @@
       "duration_ms": 260333,
       "name": "\u30c8\u30fc\u30ad\u30e7\u30fc\u30ec\u30ae\u30fc",
       "url": "https://open.spotify.com/track/5floNyItopWZyB4IzKrJtW"
-    },
-    {
-      "added_at": "2026-09-15 15:00:16",
-      "album": {
-        "name": "Coconut Groovin'",
-        "url": "https://open.spotify.com/album/6s16mndixMYspUkuW8Eg0F"
-      },
-      "artists": [
-        {
-          "name": "\u4e0b\u4e2d\u6d0b\u4ecb",
-          "url": "https://open.spotify.com/artist/0Vfl5XA4anRj4oCOaNSQLB"
-        }
-      ],
-      "duration_ms": 311875,
-      "name": "Coconut Groovin'",
-      "url": "https://open.spotify.com/track/6rUWK9aZcRp3JP9KZINZZU"
     },
     {
       "added_at": "2026-09-15 15:00:16",
@@ -79,6 +79,22 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
+        "name": "Coconut Groovin'",
+        "url": "https://open.spotify.com/album/6s16mndixMYspUkuW8Eg0F"
+      },
+      "artists": [
+        {
+          "name": "\u4e0b\u4e2d\u6d0b\u4ecb",
+          "url": "https://open.spotify.com/artist/0Vfl5XA4anRj4oCOaNSQLB"
+        }
+      ],
+      "duration_ms": 311875,
+      "name": "Coconut Groovin'",
+      "url": "https://open.spotify.com/track/6rUWK9aZcRp3JP9KZINZZU"
+    },
+    {
+      "added_at": "2026-09-15 15:00:16",
+      "album": {
         "name": "Oneself Likeness",
         "url": "https://open.spotify.com/album/5gN1A4s7Rb7CSnLzMQ77dG"
       },
@@ -107,22 +123,6 @@
       "duration_ms": 252666,
       "name": "OH! TENGO SUERTE",
       "url": "https://open.spotify.com/track/7E4qUlNYocWix5FKBdw5CN"
-    },
-    {
-      "added_at": "2026-09-15 15:00:16",
-      "album": {
-        "name": "MINT JAMS(Live)",
-        "url": "https://open.spotify.com/album/2yvR4wVM1XLEKVad6F3ja9"
-      },
-      "artists": [
-        {
-          "name": "CASIOPEA",
-          "url": "https://open.spotify.com/artist/0lRXEutklZUeNdWIJA1NI0"
-        }
-      ],
-      "duration_ms": 298920,
-      "name": "\u671d\u713c\u3051 - Live at Chuo Kaikan Hall, Tokyo, Feb. 1982",
-      "url": "https://open.spotify.com/track/3kn85OLlFlbQDCiKmj17MO"
     },
     {
       "added_at": "2026-10-13 15:00:06",
@@ -159,38 +159,6 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "Supersonic (from \"Butterfly\" 2026 Take)",
-        "url": "https://open.spotify.com/album/7E7FU0KadMPcmKZWEMxxQP"
-      },
-      "artists": [
-        {
-          "name": "fox capture plan",
-          "url": "https://open.spotify.com/artist/7sEmXHrnEnX7PScoJAvSvo"
-        }
-      ],
-      "duration_ms": 232666,
-      "name": "Supersonic - from \"Butterfly\" 2026 Take",
-      "url": "https://open.spotify.com/track/3D1rtLG5MdPuWQLkzfpK2j"
-    },
-    {
-      "added_at": "2026-10-06 15:00:44",
-      "album": {
-        "name": "SHORTCAKE",
-        "url": "https://open.spotify.com/album/3TvgIMqT8brUQFplcZKlbA"
-      },
-      "artists": [
-        {
-          "name": "DIRTY FOUR EYES",
-          "url": "https://open.spotify.com/artist/13rCJqAuHs8yonheBGm449"
-        }
-      ],
-      "duration_ms": 318961,
-      "name": "SHORTCAKE",
-      "url": "https://open.spotify.com/track/2XhGBA8IarDdjzK1UxNQMs"
-    },
-    {
-      "added_at": "2026-09-15 15:00:16",
-      "album": {
         "name": "BLUE GIANT (\u30aa\u30ea\u30b8\u30ca\u30eb\u30fb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af)",
         "url": "https://open.spotify.com/album/4GhDb60eJfeVCHJQdHWooc"
       },
@@ -211,6 +179,38 @@
       "duration_ms": 345533,
       "name": "N.E.W.",
       "url": "https://open.spotify.com/track/0uniIrDLtvdypzbMtmLmVV"
+    },
+    {
+      "added_at": "2026-10-06 15:00:44",
+      "album": {
+        "name": "SHORTCAKE",
+        "url": "https://open.spotify.com/album/3TvgIMqT8brUQFplcZKlbA"
+      },
+      "artists": [
+        {
+          "name": "DIRTY FOUR EYES",
+          "url": "https://open.spotify.com/artist/13rCJqAuHs8yonheBGm449"
+        }
+      ],
+      "duration_ms": 318961,
+      "name": "SHORTCAKE",
+      "url": "https://open.spotify.com/track/2XhGBA8IarDdjzK1UxNQMs"
+    },
+    {
+      "added_at": "2026-09-15 15:00:16",
+      "album": {
+        "name": "MINT JAMS(Live)",
+        "url": "https://open.spotify.com/album/2yvR4wVM1XLEKVad6F3ja9"
+      },
+      "artists": [
+        {
+          "name": "CASIOPEA",
+          "url": "https://open.spotify.com/artist/0lRXEutklZUeNdWIJA1NI0"
+        }
+      ],
+      "duration_ms": 298920,
+      "name": "\u671d\u713c\u3051 - Live at Chuo Kaikan Hall, Tokyo, Feb. 1982",
+      "url": "https://open.spotify.com/track/3kn85OLlFlbQDCiKmj17MO"
     },
     {
       "added_at": "2026-09-15 15:00:16",
@@ -267,22 +267,6 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "C",
-        "url": "https://open.spotify.com/album/4rQJ0xVXD7OKZmV5hXL4tW"
-      },
-      "artists": [
-        {
-          "name": "a picture of her",
-          "url": "https://open.spotify.com/artist/6vUn7EgNei8hY7jZSV0lsT"
-        }
-      ],
-      "duration_ms": 327160,
-      "name": "The bell tolls",
-      "url": "https://open.spotify.com/track/0cwy8I1xQFXDZ0bMR5BHLp"
-    },
-    {
-      "added_at": "2026-09-15 15:00:16",
-      "album": {
         "name": "regalecus glesne (feat.\u5143\u6674 & \u67f4\u7530\u4eae)",
         "url": "https://open.spotify.com/album/0jbynTtZoFFmrUyL9OD6SZ"
       },
@@ -323,38 +307,6 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "SLAK",
-        "url": "https://open.spotify.com/album/77SwPn3bUUba2blV2wxT5c"
-      },
-      "artists": [
-        {
-          "name": "SLAK",
-          "url": "https://open.spotify.com/artist/0axatT20L7PAw25ZyCnbJ0"
-        }
-      ],
-      "duration_ms": 332542,
-      "name": "Sleeping Giant",
-      "url": "https://open.spotify.com/track/7EuPou4Xsee5MjH8HScM3r"
-    },
-    {
-      "added_at": "2026-09-15 15:00:16",
-      "album": {
-        "name": "Rawment",
-        "url": "https://open.spotify.com/album/29cM0Z0AM9lp3DRCerozSt"
-      },
-      "artists": [
-        {
-          "name": "Gecko&Tokage Parade",
-          "url": "https://open.spotify.com/artist/1fTpExgFwmHdgnUPZXohFF"
-        }
-      ],
-      "duration_ms": 190783,
-      "name": "Raw",
-      "url": "https://open.spotify.com/track/0M6DNTW1xQoPMoF6VyodiT"
-    },
-    {
-      "added_at": "2026-09-15 15:00:16",
-      "album": {
         "name": "WAVE",
         "url": "https://open.spotify.com/album/3oJNisRS39JpmBEmmL3X2B"
       },
@@ -367,6 +319,22 @@
       "duration_ms": 202733,
       "name": "Good song",
       "url": "https://open.spotify.com/track/1pdMs8HUL8udZMqbUaBtd6"
+    },
+    {
+      "added_at": "2026-09-15 15:00:16",
+      "album": {
+        "name": "SLAK",
+        "url": "https://open.spotify.com/album/77SwPn3bUUba2blV2wxT5c"
+      },
+      "artists": [
+        {
+          "name": "SLAK",
+          "url": "https://open.spotify.com/artist/0axatT20L7PAw25ZyCnbJ0"
+        }
+      ],
+      "duration_ms": 332542,
+      "name": "Sleeping Giant",
+      "url": "https://open.spotify.com/track/7EuPou4Xsee5MjH8HScM3r"
     },
     {
       "added_at": "2026-09-15 15:00:16",
@@ -419,22 +387,6 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "Soft Departure",
-        "url": "https://open.spotify.com/album/1isWDAJWi8FOFzXBU3jPBD"
-      },
-      "artists": [
-        {
-          "name": "SLAK",
-          "url": "https://open.spotify.com/artist/0axatT20L7PAw25ZyCnbJ0"
-        }
-      ],
-      "duration_ms": 372513,
-      "name": "Soft Departure",
-      "url": "https://open.spotify.com/track/3VIqNUACL8f1IGCSX8fgp0"
-    },
-    {
-      "added_at": "2026-09-15 15:00:16",
-      "album": {
         "name": "TRUE BLUE",
         "url": "https://open.spotify.com/album/0mvSa2TjHsZKhP3whGKmdP"
       },
@@ -463,6 +415,22 @@
       "duration_ms": 185000,
       "name": "\u67af\u8449 \uff5eAutumn Leaves\uff5e (jazz standard)",
       "url": "https://open.spotify.com/track/6qeCyQdxowFD746sApGBYx"
+    },
+    {
+      "added_at": "2026-09-15 15:00:16",
+      "album": {
+        "name": "Soft Departure",
+        "url": "https://open.spotify.com/album/1isWDAJWi8FOFzXBU3jPBD"
+      },
+      "artists": [
+        {
+          "name": "SLAK",
+          "url": "https://open.spotify.com/artist/0axatT20L7PAw25ZyCnbJ0"
+        }
+      ],
+      "duration_ms": 372513,
+      "name": "Soft Departure",
+      "url": "https://open.spotify.com/track/3VIqNUACL8f1IGCSX8fgp0"
     },
     {
       "added_at": "2026-09-15 15:00:16",
@@ -651,18 +619,18 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "\u30d5\u30eb\u30fb\u30b9\u30ed\u30c3\u30c8\u30eb",
-        "url": "https://open.spotify.com/album/2F1lao3ZpMCXsnBqtuTc7f"
+        "name": "Supersonic (from \"Butterfly\" 2026 Take)",
+        "url": "https://open.spotify.com/album/7E7FU0KadMPcmKZWEMxxQP"
       },
       "artists": [
         {
-          "name": "Megapteras",
-          "url": "https://open.spotify.com/artist/1QvXTydThOanpD5ERmVM0r"
+          "name": "fox capture plan",
+          "url": "https://open.spotify.com/artist/7sEmXHrnEnX7PScoJAvSvo"
         }
       ],
-      "duration_ms": 236266,
-      "name": "\u30d5\u30eb\u30fb\u30b9\u30ed\u30c3\u30c8\u30eb",
-      "url": "https://open.spotify.com/track/32Ke9fTiDF4EH7QAhWVa9L"
+      "duration_ms": 232666,
+      "name": "Supersonic - from \"Butterfly\" 2026 Take",
+      "url": "https://open.spotify.com/track/3D1rtLG5MdPuWQLkzfpK2j"
     },
     {
       "added_at": "2026-09-15 15:00:16",
@@ -783,6 +751,22 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
+        "name": "ZIPANG \u5f10nd",
+        "url": "https://open.spotify.com/album/39c02j5uv4sOAD1sx1yV8q"
+      },
+      "artists": [
+        {
+          "name": "SANOVA",
+          "url": "https://open.spotify.com/artist/15fZ3hlvf6rcqHls6hZAbt"
+        }
+      ],
+      "duration_ms": 265000,
+      "name": "\u4eac\u90fd",
+      "url": "https://open.spotify.com/track/6xePBiTAAtrAtH2a37fwGS"
+    },
+    {
+      "added_at": "2026-09-15 15:00:16",
+      "album": {
         "name": "Cross View (from \"UNTITLED\" 2026 Take)",
         "url": "https://open.spotify.com/album/5IMFC9Jhz7q5hzq5wpct0U"
       },
@@ -799,18 +783,18 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "ZIPANG \u5f10nd",
-        "url": "https://open.spotify.com/album/39c02j5uv4sOAD1sx1yV8q"
+        "name": "seed",
+        "url": "https://open.spotify.com/album/22fSotV1aM3FopU7cUnnmg"
       },
       "artists": [
         {
-          "name": "SANOVA",
-          "url": "https://open.spotify.com/artist/15fZ3hlvf6rcqHls6hZAbt"
+          "name": "The Hey Song",
+          "url": "https://open.spotify.com/artist/1amNM2sij1uuKOTunyYuze"
         }
       ],
-      "duration_ms": 265000,
-      "name": "\u4eac\u90fd",
-      "url": "https://open.spotify.com/track/6xePBiTAAtrAtH2a37fwGS"
+      "duration_ms": 207000,
+      "name": "\u30cf\u30eb\u30ab\u30bc",
+      "url": "https://open.spotify.com/track/7tlp9XRwOIjpYNUa82GAyz"
     },
     {
       "added_at": "2026-09-15 15:00:16",
@@ -831,18 +815,34 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "seed",
-        "url": "https://open.spotify.com/album/22fSotV1aM3FopU7cUnnmg"
+        "name": "NEW DAY",
+        "url": "https://open.spotify.com/album/5wo4OdsI8cutqgOV1ieXbB"
       },
       "artists": [
         {
-          "name": "The Hey Song",
-          "url": "https://open.spotify.com/artist/1amNM2sij1uuKOTunyYuze"
+          "name": "MIDORINOMARU",
+          "url": "https://open.spotify.com/artist/4ZBnxeDmHTLJZPQWmbINhu"
         }
       ],
-      "duration_ms": 207000,
-      "name": "\u30cf\u30eb\u30ab\u30bc",
-      "url": "https://open.spotify.com/track/7tlp9XRwOIjpYNUa82GAyz"
+      "duration_ms": 290000,
+      "name": "birth",
+      "url": "https://open.spotify.com/track/2VXijxrpCGnWb7pM3LkYZY"
+    },
+    {
+      "added_at": "2026-09-15 15:00:16",
+      "album": {
+        "name": "Tangerine Peel Jam",
+        "url": "https://open.spotify.com/album/6bcPexgm2Lg4ANfbkIq5bv"
+      },
+      "artists": [
+        {
+          "name": "Ear Candy Jazz Factory",
+          "url": "https://open.spotify.com/artist/6fJoQGB0VmdUHup8pB7ple"
+        }
+      ],
+      "duration_ms": 275000,
+      "name": "Tailwind",
+      "url": "https://open.spotify.com/track/3LRBVr8xp1ouOhbJ18n4NY"
     }
   ],
   "unique_name": "Jazz Fusion Japan",

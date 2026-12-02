@@ -1,12 +1,12 @@
 {
   "description": "Raise a voice and testify the goodness of God.  Cover: Malcolm Rue",
-  "num_followers": 64261,
+  "num_followers": 64286,
   "original_name": "Testify",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOzgo5dk72iZpH2uV2q6sh7LTDiZ",
+  "snapshot_id": "AAAAAFqX0EMBNoTHa1TWjt64YFkgeT6G",
   "tracks": [
     {
       "added_at": "2024-12-06 00:01:00",
@@ -549,6 +549,22 @@
       "url": "https://open.spotify.com/track/4moUecMb5PN5kDTQANggc3"
     },
     {
+      "added_at": "2024-04-05 00:01:00",
+      "album": {
+        "name": "Out Of My Belly",
+        "url": "https://open.spotify.com/album/5Ro7tNG0TSpe3E1ynWvKRx"
+      },
+      "artists": [
+        {
+          "name": "Prospa Ochimana",
+          "url": "https://open.spotify.com/artist/4tFkCYyWjDUXCHKqBpqw4g"
+        }
+      ],
+      "duration_ms": 380040,
+      "name": "Out Of My Belly",
+      "url": "https://open.spotify.com/track/19OhFys7Cga8g5sHHSY7hE"
+    },
+    {
       "added_at": "2023-12-15 00:01:00",
       "album": {
         "name": "No Longer Bound (I'm Free)",
@@ -571,22 +587,6 @@
       "duration_ms": 175188,
       "name": "No Longer Bound (I'm Free)",
       "url": "https://open.spotify.com/track/2GGvmXF70zQ13NS86nOw7k"
-    },
-    {
-      "added_at": "2024-04-05 00:01:00",
-      "album": {
-        "name": "Out Of My Belly",
-        "url": "https://open.spotify.com/album/5Ro7tNG0TSpe3E1ynWvKRx"
-      },
-      "artists": [
-        {
-          "name": "Prospa Ochimana",
-          "url": "https://open.spotify.com/artist/4tFkCYyWjDUXCHKqBpqw4g"
-        }
-      ],
-      "duration_ms": 380040,
-      "name": "Out Of My Belly",
-      "url": "https://open.spotify.com/track/19OhFys7Cga8g5sHHSY7hE"
     },
     {
       "added_at": "2026-08-14 00:01:27",
@@ -885,6 +885,22 @@
       "url": "https://open.spotify.com/track/2iym3PPUfaR5285b8iLfbq"
     },
     {
+      "added_at": "2026-11-27 08:36:27",
+      "album": {
+        "name": "A Place We Call Home",
+        "url": "https://open.spotify.com/album/60DfAfmOv2nJCwkU5N6Czx"
+      },
+      "artists": [
+        {
+          "name": "Thanda Choir",
+          "url": "https://open.spotify.com/artist/0A2XryBGpXQ6fYWTRTzl9a"
+        }
+      ],
+      "duration_ms": 288357,
+      "name": "Bayede",
+      "url": "https://open.spotify.com/track/5JamrVIOGP4xBg00zMpEAc"
+    },
+    {
       "added_at": "2023-12-15 00:01:00",
       "album": {
         "name": "Dependable God (Medley)",
@@ -937,22 +953,6 @@
       "url": "https://open.spotify.com/track/0JdqdYIpLzDycj6k6SyGqj"
     },
     {
-      "added_at": "2023-12-15 00:01:00",
-      "album": {
-        "name": "The Gospel of the Kingdom",
-        "url": "https://open.spotify.com/album/25YIWvGm47WqKctz8k76r5"
-      },
-      "artists": [
-        {
-          "name": "Dunsin Oyekan",
-          "url": "https://open.spotify.com/artist/49BZ6sJNhvubVBsomYuLFM"
-        }
-      ],
-      "duration_ms": 657059,
-      "name": "Fragrance to Fire",
-      "url": "https://open.spotify.com/track/7eGDM90StP3QFkcwJPaLRg"
-    },
-    {
       "added_at": "2023-12-29 00:01:00",
       "album": {
         "name": "The Maverick Way Complete",
@@ -977,20 +977,20 @@
       "url": "https://open.spotify.com/track/6QBOGJN18Sait5GtGJrW6k"
     },
     {
-      "added_at": "2023-12-29 00:01:00",
+      "added_at": "2023-12-15 00:01:00",
       "album": {
-        "name": "A Worshipper's Heart (Live)",
-        "url": "https://open.spotify.com/album/1jjOEtC7Kr6GjyWiyipYCB"
+        "name": "The Gospel of the Kingdom",
+        "url": "https://open.spotify.com/album/25YIWvGm47WqKctz8k76r5"
       },
       "artists": [
         {
-          "name": "Todd Dulaney",
-          "url": "https://open.spotify.com/artist/41OAtBkqAXVdMlteKlhrZz"
+          "name": "Dunsin Oyekan",
+          "url": "https://open.spotify.com/artist/49BZ6sJNhvubVBsomYuLFM"
         }
       ],
-      "duration_ms": 344733,
-      "name": "Victory Belongs To Jesus - Live",
-      "url": "https://open.spotify.com/track/0Bgd1ABS94lhwYDCEQHpsP"
+      "duration_ms": 657059,
+      "name": "Fragrance to Fire",
+      "url": "https://open.spotify.com/track/7eGDM90StP3QFkcwJPaLRg"
     }
   ],
   "unique_name": "Testify",

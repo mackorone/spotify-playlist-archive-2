@@ -1,12 +1,12 @@
 {
   "description": "mindful genieten \ud83c\udf31. Cover: Sarah Julia",
-  "num_followers": 97886,
+  "num_followers": 97879,
   "original_name": "Touching Grass",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANjd3x4WXrusmwknH4YnxUQq2tcT",
+  "snapshot_id": "AAAAANCtix9mcuPV0w6UdciPlNd9W7P8",
   "tracks": [
     {
       "added_at": "2026-11-30 14:00:42",
@@ -351,22 +351,6 @@
     {
       "added_at": "2026-11-30 14:00:42",
       "album": {
-        "name": "Tigers Blood",
-        "url": "https://open.spotify.com/album/5O9TGAJ6Opoya7KCBKKQUA"
-      },
-      "artists": [
-        {
-          "name": "Waxahatchee",
-          "url": "https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF"
-        }
-      ],
-      "duration_ms": 229795,
-      "name": "Much Ado About Nothing",
-      "url": "https://open.spotify.com/track/0nuneId81O8XGxUjSCL316"
-    },
-    {
-      "added_at": "2026-11-30 14:00:42",
-      "album": {
         "name": "Earthstar Mountain",
         "url": "https://open.spotify.com/album/29NwfbBz9hexhTMa6rfBTF"
       },
@@ -379,6 +363,22 @@
       "duration_ms": 239895,
       "name": "Mountain",
       "url": "https://open.spotify.com/track/04TCm13pPRL7HqKdWc8Pf6"
+    },
+    {
+      "added_at": "2026-11-30 14:00:42",
+      "album": {
+        "name": "Tigers Blood",
+        "url": "https://open.spotify.com/album/5O9TGAJ6Opoya7KCBKKQUA"
+      },
+      "artists": [
+        {
+          "name": "Waxahatchee",
+          "url": "https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF"
+        }
+      ],
+      "duration_ms": 229795,
+      "name": "Much Ado About Nothing",
+      "url": "https://open.spotify.com/track/0nuneId81O8XGxUjSCL316"
     },
     {
       "added_at": "2026-11-30 14:00:42",
@@ -515,6 +515,22 @@
     {
       "added_at": "2026-11-30 14:00:42",
       "album": {
+        "name": "Whole Life",
+        "url": "https://open.spotify.com/album/474Lymr5Z6E2vlCAcazKLv"
+      },
+      "artists": [
+        {
+          "name": "Helena Deland",
+          "url": "https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0"
+        }
+      ],
+      "duration_ms": 138446,
+      "name": "Whole Life",
+      "url": "https://open.spotify.com/track/42h8a36oajv2baQaBkEbtM"
+    },
+    {
+      "added_at": "2026-11-30 14:00:42",
+      "album": {
         "name": "Bigger Picture",
         "url": "https://open.spotify.com/album/7q4bQccI2jQ32LwE2ydM57"
       },
@@ -563,22 +579,6 @@
     {
       "added_at": "2026-11-30 14:00:42",
       "album": {
-        "name": "Whole Life",
-        "url": "https://open.spotify.com/album/474Lymr5Z6E2vlCAcazKLv"
-      },
-      "artists": [
-        {
-          "name": "Helena Deland",
-          "url": "https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0"
-        }
-      ],
-      "duration_ms": 138446,
-      "name": "Whole Life",
-      "url": "https://open.spotify.com/track/42h8a36oajv2baQaBkEbtM"
-    },
-    {
-      "added_at": "2026-11-30 14:00:42",
-      "album": {
         "name": "Blizzard",
         "url": "https://open.spotify.com/album/3Brw2Xdmo6VRPWwOBNye0i"
       },
@@ -595,22 +595,6 @@
     {
       "added_at": "2026-11-30 14:00:42",
       "album": {
-        "name": "Ride Lonesome",
-        "url": "https://open.spotify.com/album/47450DcHOgvjj4D21gBHGC"
-      },
-      "artists": [
-        {
-          "name": "Beck",
-          "url": "https://open.spotify.com/artist/3vbKDsSS70ZX9D2OcvbZmS"
-        }
-      ],
-      "duration_ms": 272878,
-      "name": "Ride Lonesome",
-      "url": "https://open.spotify.com/track/4ZNjYG7CW4ogsOtIB36h1j"
-    },
-    {
-      "added_at": "2026-11-30 14:00:42",
-      "album": {
         "name": "Oblivion",
         "url": "https://open.spotify.com/album/3QCJELG1LLOrUDzGnskiIa"
       },
@@ -623,6 +607,22 @@
       "duration_ms": 163292,
       "name": "Mind Reader",
       "url": "https://open.spotify.com/track/0k8QlJE37M1euY9L3rsZNE"
+    },
+    {
+      "added_at": "2026-11-30 14:00:42",
+      "album": {
+        "name": "Ride Lonesome",
+        "url": "https://open.spotify.com/album/47450DcHOgvjj4D21gBHGC"
+      },
+      "artists": [
+        {
+          "name": "Beck",
+          "url": "https://open.spotify.com/artist/3vbKDsSS70ZX9D2OcvbZmS"
+        }
+      ],
+      "duration_ms": 272878,
+      "name": "Ride Lonesome",
+      "url": "https://open.spotify.com/track/4ZNjYG7CW4ogsOtIB36h1j"
     },
     {
       "added_at": "2026-11-30 14:00:42",
@@ -883,22 +883,6 @@
     {
       "added_at": "2026-11-30 14:00:42",
       "album": {
-        "name": "You and I",
-        "url": "https://open.spotify.com/album/5ILxuigcogkefZqzMuHU2t"
-      },
-      "artists": [
-        {
-          "name": "Lily Meola",
-          "url": "https://open.spotify.com/artist/5WC6EbIrTO76x30w5LtzS6"
-        }
-      ],
-      "duration_ms": 169278,
-      "name": "You and I",
-      "url": "https://open.spotify.com/track/3veAtMxHWM7SbZOXfJ142t"
-    },
-    {
-      "added_at": "2026-11-30 14:00:42",
-      "album": {
         "name": "In Between Station",
         "url": "https://open.spotify.com/album/6lo8n8CWv3HfCpJkjy1GWq"
       },
@@ -911,6 +895,22 @@
       "duration_ms": 206083,
       "name": "In Between Station",
       "url": "https://open.spotify.com/track/5jY7TEqaFOOBvbEyFAECzQ"
+    },
+    {
+      "added_at": "2026-11-30 14:00:42",
+      "album": {
+        "name": "You and I",
+        "url": "https://open.spotify.com/album/5ILxuigcogkefZqzMuHU2t"
+      },
+      "artists": [
+        {
+          "name": "Lily Meola",
+          "url": "https://open.spotify.com/artist/5WC6EbIrTO76x30w5LtzS6"
+        }
+      ],
+      "duration_ms": 169278,
+      "name": "You and I",
+      "url": "https://open.spotify.com/track/3veAtMxHWM7SbZOXfJ142t"
     },
     {
       "added_at": "2026-11-30 14:00:42",
@@ -1027,6 +1027,22 @@
     {
       "added_at": "2026-11-30 14:00:42",
       "album": {
+        "name": "Peach Sky",
+        "url": "https://open.spotify.com/album/2LfKD41S5iuCa6iiT7XM5x"
+      },
+      "artists": [
+        {
+          "name": "Theo Bleak",
+          "url": "https://open.spotify.com/artist/1P7Y9mc5VzxlEeo15JpNAk"
+        }
+      ],
+      "duration_ms": 181806,
+      "name": "Peach Sky",
+      "url": "https://open.spotify.com/track/5wT6tIjnF3wM8fBHfUr4V7"
+    },
+    {
+      "added_at": "2026-11-30 14:00:42",
+      "album": {
         "name": "The Lighthouse",
         "url": "https://open.spotify.com/album/6yZlmaOAjcmKiGRkxaogrO"
       },
@@ -1043,18 +1059,18 @@
     {
       "added_at": "2026-11-30 14:00:42",
       "album": {
-        "name": "Peach Sky",
-        "url": "https://open.spotify.com/album/2LfKD41S5iuCa6iiT7XM5x"
+        "name": "Darling",
+        "url": "https://open.spotify.com/album/0UK2D5JonE1BKF04uxYH4k"
       },
       "artists": [
         {
-          "name": "Theo Bleak",
-          "url": "https://open.spotify.com/artist/1P7Y9mc5VzxlEeo15JpNAk"
+          "name": "Alice Phoebe Lou",
+          "url": "https://open.spotify.com/artist/03uMw43UVu9MsQCcHVSGjX"
         }
       ],
-      "duration_ms": 181806,
-      "name": "Peach Sky",
-      "url": "https://open.spotify.com/track/5wT6tIjnF3wM8fBHfUr4V7"
+      "duration_ms": 210650,
+      "name": "Darling",
+      "url": "https://open.spotify.com/track/1OQWeYu8b2QZoS2kGUTkCM"
     },
     {
       "added_at": "2026-11-30 14:00:42",
@@ -1075,22 +1091,6 @@
       "duration_ms": 191440,
       "name": "Overboda",
       "url": "https://open.spotify.com/track/3epOEYmGLCbfdniI7xTYvC"
-    },
-    {
-      "added_at": "2026-11-30 14:00:42",
-      "album": {
-        "name": "Darling",
-        "url": "https://open.spotify.com/album/0UK2D5JonE1BKF04uxYH4k"
-      },
-      "artists": [
-        {
-          "name": "Alice Phoebe Lou",
-          "url": "https://open.spotify.com/artist/03uMw43UVu9MsQCcHVSGjX"
-        }
-      ],
-      "duration_ms": 210650,
-      "name": "Darling",
-      "url": "https://open.spotify.com/track/1OQWeYu8b2QZoS2kGUTkCM"
     },
     {
       "added_at": "2026-11-30 14:00:42",
@@ -1147,22 +1147,6 @@
     {
       "added_at": "2026-11-30 14:00:42",
       "album": {
-        "name": "In My House / Like A Thorn",
-        "url": "https://open.spotify.com/album/4zubTJub6ZIAwNGVsLjl6Z"
-      },
-      "artists": [
-        {
-          "name": "Theo Bleak",
-          "url": "https://open.spotify.com/artist/1P7Y9mc5VzxlEeo15JpNAk"
-        }
-      ],
-      "duration_ms": 183088,
-      "name": "In My House",
-      "url": "https://open.spotify.com/track/3eS6WoprTnjBqSxQooJys3"
-    },
-    {
-      "added_at": "2026-11-30 14:00:42",
-      "album": {
         "name": "The Surface",
         "url": "https://open.spotify.com/album/08x9Txl6jTNKIgfL64iwaG"
       },
@@ -1175,6 +1159,22 @@
       "duration_ms": 235000,
       "name": "The Surface",
       "url": "https://open.spotify.com/track/4329XA7OGxcJXruj4nirnn"
+    },
+    {
+      "added_at": "2026-11-30 14:00:42",
+      "album": {
+        "name": "In My House / Like A Thorn",
+        "url": "https://open.spotify.com/album/4zubTJub6ZIAwNGVsLjl6Z"
+      },
+      "artists": [
+        {
+          "name": "Theo Bleak",
+          "url": "https://open.spotify.com/artist/1P7Y9mc5VzxlEeo15JpNAk"
+        }
+      ],
+      "duration_ms": 183088,
+      "name": "In My House",
+      "url": "https://open.spotify.com/track/3eS6WoprTnjBqSxQooJys3"
     },
     {
       "added_at": "2026-11-30 14:00:42",
@@ -1243,22 +1243,6 @@
     {
       "added_at": "2026-11-30 14:00:42",
       "album": {
-        "name": "For Tomorrow's Sake",
-        "url": "https://open.spotify.com/album/4lfYG6Fr9gMrNRZ1wOUmLi"
-      },
-      "artists": [
-        {
-          "name": "Tim Knol",
-          "url": "https://open.spotify.com/artist/5iwR7L3O96vO8rVXXuLf5K"
-        }
-      ],
-      "duration_ms": 204253,
-      "name": "For Tomorrow's Sake",
-      "url": "https://open.spotify.com/track/6noc42qHS5k4qFjYjHAfCz"
-    },
-    {
-      "added_at": "2026-11-30 14:00:42",
-      "album": {
         "name": "No Springtime (ft. Joy Oladokun & Julie Williams)",
         "url": "https://open.spotify.com/album/66qSzjkzyYbD2cXKauAOVJ"
       },
@@ -1279,6 +1263,22 @@
       "duration_ms": 200373,
       "name": "No Springtime (ft. Joy Oladokun & Julie Williams)",
       "url": "https://open.spotify.com/track/4roCXZFxzB1WrKofdjedQg"
+    },
+    {
+      "added_at": "2026-11-30 14:00:42",
+      "album": {
+        "name": "For Tomorrow's Sake",
+        "url": "https://open.spotify.com/album/4lfYG6Fr9gMrNRZ1wOUmLi"
+      },
+      "artists": [
+        {
+          "name": "Tim Knol",
+          "url": "https://open.spotify.com/artist/5iwR7L3O96vO8rVXXuLf5K"
+        }
+      ],
+      "duration_ms": 204253,
+      "name": "For Tomorrow's Sake",
+      "url": "https://open.spotify.com/track/6noc42qHS5k4qFjYjHAfCz"
     },
     {
       "added_at": "2026-11-30 14:00:42",
@@ -1471,22 +1471,6 @@
     {
       "added_at": "2026-11-30 14:00:42",
       "album": {
-        "name": "It's Gotta Be Me",
-        "url": "https://open.spotify.com/album/2HHEKBteGRBSv5VZXvKZma"
-      },
-      "artists": [
-        {
-          "name": "BLUAI",
-          "url": "https://open.spotify.com/artist/5CJhBRBaE9MaWfPwcg2WbF"
-        }
-      ],
-      "duration_ms": 225283,
-      "name": "It's Gotta Be Me",
-      "url": "https://open.spotify.com/track/0Wd8KUSoSCJ7P0qaJ8Ze6H"
-    },
-    {
-      "added_at": "2026-11-30 14:00:42",
-      "album": {
         "name": "Science",
         "url": "https://open.spotify.com/album/2peHkYObRN3O5UZpr6IuTP"
       },
@@ -1503,6 +1487,22 @@
       "duration_ms": 235647,
       "name": "Science",
       "url": "https://open.spotify.com/track/63AnNQ9gQNOKbj6DN3sF4G"
+    },
+    {
+      "added_at": "2026-11-30 14:00:42",
+      "album": {
+        "name": "It's Gotta Be Me",
+        "url": "https://open.spotify.com/album/2HHEKBteGRBSv5VZXvKZma"
+      },
+      "artists": [
+        {
+          "name": "BLUAI",
+          "url": "https://open.spotify.com/artist/5CJhBRBaE9MaWfPwcg2WbF"
+        }
+      ],
+      "duration_ms": 225283,
+      "name": "It's Gotta Be Me",
+      "url": "https://open.spotify.com/track/0Wd8KUSoSCJ7P0qaJ8Ze6H"
     },
     {
       "added_at": "2026-11-30 14:00:42",
@@ -1571,22 +1571,6 @@
     {
       "added_at": "2026-11-30 14:00:42",
       "album": {
-        "name": "At The Race Tracks",
-        "url": "https://open.spotify.com/album/1oFCggoJerlIOx9Lr4XsXB"
-      },
-      "artists": [
-        {
-          "name": "AWKWARD i",
-          "url": "https://open.spotify.com/artist/7A8U1UZFpc03H6UrSaX9wh"
-        }
-      ],
-      "duration_ms": 205159,
-      "name": "At The Race Tracks",
-      "url": "https://open.spotify.com/track/5mBs521Kdcigt75B5Z3sKS"
-    },
-    {
-      "added_at": "2026-11-30 14:00:42",
-      "album": {
         "name": "Groundwork Rising",
         "url": "https://open.spotify.com/album/3RiEl4kIcuEczIaYol36wh"
       },
@@ -1599,6 +1583,22 @@
       "duration_ms": 252080,
       "name": "Owls",
       "url": "https://open.spotify.com/track/2qsGpZXGFovXJid7OukhdB"
+    },
+    {
+      "added_at": "2026-11-30 14:00:42",
+      "album": {
+        "name": "At The Race Tracks",
+        "url": "https://open.spotify.com/album/1oFCggoJerlIOx9Lr4XsXB"
+      },
+      "artists": [
+        {
+          "name": "AWKWARD i",
+          "url": "https://open.spotify.com/artist/7A8U1UZFpc03H6UrSaX9wh"
+        }
+      ],
+      "duration_ms": 205159,
+      "name": "At The Race Tracks",
+      "url": "https://open.spotify.com/track/5mBs521Kdcigt75B5Z3sKS"
     },
     {
       "added_at": "2026-11-30 14:00:42",

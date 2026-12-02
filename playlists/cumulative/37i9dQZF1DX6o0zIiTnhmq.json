@@ -435,6 +435,28 @@
     },
     {
       "album": {
+        "name": "Ganesh Mantra 417 Hz",
+        "url": "https://open.spotify.com/album/2R5aOKdBqE3v69wKuEVuiA"
+      },
+      "artists": [
+        {
+          "name": "Spiritual Sisters",
+          "url": "https://open.spotify.com/artist/4ry9AOlwbM8e5zElKSvit7"
+        },
+        {
+          "name": "Gauri Yadwadkar",
+          "url": "https://open.spotify.com/artist/7KsCXwkMPYda7CQRRuTIYF"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 269400,
+      "name": "Ganesh Mantra 417 Hz",
+      "url": "https://open.spotify.com/track/2GdgJaAIyMtMNuHSzMoyTl"
+    },
+    {
+      "album": {
         "name": "Phaldata Ganesh",
         "url": "https://open.spotify.com/album/4gfFKxRzFVNbZBabQWVxOd"
       },
@@ -2154,7 +2176,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 342360,
       "name": "Om Chakra Mantra To Find Your True Purpose",
       "url": "https://open.spotify.com/track/7JOIEkKNLcydn9p2BjlFZ6"

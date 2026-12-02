@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX20N6YlBoCpF.md) - [plain]
 
 > Al die nuutste Afrikaanse musiek met Tamlyn Wessels, Zoé,  Demi Lee Moore, Ruhan Du Toit, Snotkop, Justin Vega en meer!
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,114 likes - 90 songs - 4 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,127 likes - 90 songs - 4 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX20N6YlBoCpF.md) - [plain]
 | 89 | [Al Wat Ek Wil Hê](https://open.spotify.com/track/7a6SwIG3fQusFlCI4ig6VC) | [Leah](https://open.spotify.com/artist/46aCUT92RT7Q9QwhZuaNXh) | [Al Wat Ek Wil Hê](https://open.spotify.com/album/3mhTfrH8gZWE2zfrAj4PBS) | 2:44 |
 | 90 | [Koelboks Koning \(feat\. Ricus Nel\)](https://open.spotify.com/track/19ZL0JZXhb9Yqb6YKEotxw) | [Snotkop](https://open.spotify.com/artist/0F0l2JFPA3u6cBpaqKCm6J), [Ricus Nel](https://open.spotify.com/artist/7Mhp3513Ydxqu2u1JMiQFg) | [Koelboks Koning \(feat\. Ricus Nel\)](https://open.spotify.com/album/6QFtTfhhZP1y0MSnn8v3LL) | 2:36 |
 
-Snapshot ID: `AAAAACCzXPkFl9msOdvQbYNSO23yIFxx`
+Snapshot ID: `AAAAADBq4u6mKBFk8bhGUefp5AxfrE/r`

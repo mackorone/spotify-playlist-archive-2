@@ -4,7 +4,7 @@
 
 > Die heißesten neuen Dance Tracks in einer Playlist\. Cover: LUM!X
 
-7,288 songs - 14 day 15 hr 46 min
+7,289 songs - 14 day 15 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -199,6 +199,7 @@
 | [Ain't No Mountain High Enough](https://open.spotify.com/track/3GKeei5tJli4GZDupADAMs) | [Cascada](https://open.spotify.com/artist/0N0d3kjwdY2h7UVuTdJGfp) | [Ain't No Mountain High Enough](https://open.spotify.com/album/0NHvFPFrysp8xMykmJKV19) | 3:08 | 2024-03-14 | 2024-03-22 |
 | [Ain't No Mountain High Enough \- Jax Jones Remix](https://open.spotify.com/track/0PBtJBbPvkMqPDql30Ig7i) | [Cascada](https://open.spotify.com/artist/0N0d3kjwdY2h7UVuTdJGfp), [Jax Jones](https://open.spotify.com/artist/4Q6nIcaBED8qUel8bBx6Cr) | [Ain't No Mountain High Enough \(Jax Jones Remix\)](https://open.spotify.com/album/5VhmPTh8i3AVMWlGS9qxUX) | 2:20 | 2024-05-31 | 2024-06-14 |
 | [Ain't Nobody \(Loves Me Better\) \- Felix Jaehn Happy Rave Mix](https://open.spotify.com/track/3y1vxxxJXie3N34xT1UtGe) | [Felix Jaehn](https://open.spotify.com/artist/4bL2B6hmLlMWnUEZnorEtG), [Jasmine Thompson](https://open.spotify.com/artist/2TL8gYTNgD6nXkyuUdDrMg) | [Happy Rave EP](https://open.spotify.com/album/5VWqkA3b2MaeWnOXH2Ejht) | 3:21 | 2023-08-31 | 2023-09-08 |
+| [AIN’T COMING BACK](https://open.spotify.com/track/0yJrcp2XRWy8jGrDr0xIw9) | [CH4YN](https://open.spotify.com/artist/3G42n5HyIQhYUmKX67yOaU) | [AIN’T COMING BACK](https://open.spotify.com/album/3tSJDuyGecxIBkFhNOgRow) | 2:39 | 2026-11-30 |  |
 | [Ain’t Losing You](https://open.spotify.com/track/2hiV9keVppYQyf1ZfGozK6) | [Elderbrook](https://open.spotify.com/artist/2vf4pRsEY6LpL5tKmqWb64), [nimino](https://open.spotify.com/artist/5x0R3zoC09GMiRJomoexLV) | [Another Touch](https://open.spotify.com/album/2Wfg7CEgt00tX1SSwauvYR) | 3:13 | 2024-10-24 | 2024-11-08 |
 | [Air](https://open.spotify.com/track/1hGFbfiUfo4xVIR0R706rR) | [DJ HEARTSTRING](https://open.spotify.com/artist/5tcwaJBUyEdxQxvieuQxU7), [SWIM](https://open.spotify.com/artist/1OxXLWb0AXEgOfTUzlDg3V) | [FOREVER](https://open.spotify.com/album/45eDwIUGCbJKLNGwXj00Jh) | 3:42 | 2025-08-21 | 2025-09-13 |
 | [Air](https://open.spotify.com/track/45wRYyShG89pkPJVZHIIfH) | [Surf Mesa](https://open.spotify.com/artist/1lmU3giNF3CSbkVSQmLpHQ), [The Temper Trap](https://open.spotify.com/artist/4W48hZAnAHVOC2c8WH8pcq) | [Air](https://open.spotify.com/album/4AdVyv3ZW0hVJU6G7MYJCT) | 4:04 | 2026-11-26 |  |

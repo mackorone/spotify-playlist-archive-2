@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5WTH49Vcnqp.md) - [plain]
 
 > Music that's hard to define, but easy to love\. Cover: Mother Soki
 
-[Spotify](https://open.spotify.com/user/spotify) - 594,742 likes - 75 songs - 4 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 594,691 likes - 75 songs - 4 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5WTH49Vcnqp.md) - [plain]
 | 74 | [Monroe](https://open.spotify.com/track/4mHEAiQ3TqXizTGJEMZrEo) | [Angus & Julia Stone](https://open.spotify.com/artist/4tvKz56Tr39bkhcQUTO0Xr) | [Monroe](https://open.spotify.com/album/2RHzAwuXOlgiqedUFioxHQ) | 3:40 |
 | 75 | [Kid](https://open.spotify.com/track/3yXMMzqvq3aTiczg8lpkfS) | [DIIV](https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd) | [Kid](https://open.spotify.com/album/2HPku9riwrjNlCcJQignjp) | 3:40 |
 
-Snapshot ID: `AAAAAPTzbT0NOB6X0YuIh3BlRxgulhTD`
+Snapshot ID: `AAAAAMyQ1ImPwsUgD9kERS5IFyJBZQyO`

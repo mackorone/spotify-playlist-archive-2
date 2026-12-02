@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGr5NjCv+soR2UqmPD/O2NTlfZby",
+  "snapshot_id": "AAAAAM5ZZGrTxqlpFTgXfjKzpOLniNt+",
   "tracks": [
     {
       "added_at": "2026-11-27 10:39:45",
@@ -39,6 +39,26 @@
       "duration_ms": 232445,
       "name": "Riguarda noi due",
       "url": "https://open.spotify.com/track/61tVNN5lRIPeG3JHykz11v"
+    },
+    {
+      "added_at": "2026-11-27 10:39:45",
+      "album": {
+        "name": "Malas Ideas (feat. De La Rose)",
+        "url": "https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v"
+      },
+      "artists": [
+        {
+          "name": "Ozuna",
+          "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+        },
+        {
+          "name": "De La Rose",
+          "url": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
+        }
+      ],
+      "duration_ms": 217374,
+      "name": "Malas Ideas (feat. De La Rose)",
+      "url": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv"
     },
     {
       "added_at": "2026-11-27 10:39:45",

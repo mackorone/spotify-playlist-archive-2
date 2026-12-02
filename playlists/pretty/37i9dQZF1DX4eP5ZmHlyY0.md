@@ -2,19 +2,19 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4eP5ZmHlyY0.md) - [plain]
 
 ### [Boy in the Moon](https://open.spotify.com/playlist/37i9dQZF1DX4eP5ZmHlyY0)
 
-> Boys groups/solo artists shining beyond borders\.  グローバルに活躍するボーイズグループ/ソロアーティストを一つのプレイリストに。Cover: ENHYPEN
+> Boys groups/solo artists shining beyond borders\.  グローバルに活躍するボーイズグループ/ソロアーティストを一つのプレイリストに。Cover: EXO\-KASE
 
-[Spotify](https://open.spotify.com/user/spotify) - 83,526 likes - 80 songs - 3 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 83,580 likes - 80 songs - 3 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [I Want You](https://open.spotify.com/track/2C9poZVeujCvZsZ7RmI0gZ) | [ENHYPEN](https://open.spotify.com/artist/5t5FqBwTcgKTaWmfEbwQY9) | [THE SIN : PARALLEL WORLD](https://open.spotify.com/album/2Gv2qKwrKxUZ025POfeOmT) | 3:30 |
-| 2 | [GiiiRIP](https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq) | [BIGBANG](https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX) | [GiiiRIP](https://open.spotify.com/album/4569jF2yYaWMvXuj3dDvFD) | 2:44 |
+| 1 | [Waking Up The City](https://open.spotify.com/track/4CFF3cuy8DGlhAZjRgsb5C) | [EXO\-KASE](https://open.spotify.com/artist/6qHJuy4kl2AUJ1eFDo6IlX) | [Waking Up The City \- The 1st Mini Album](https://open.spotify.com/album/5zDXmgF3I77cUl2FrrRS0R) | 2:53 |
+| 2 | [I Want You](https://open.spotify.com/track/2C9poZVeujCvZsZ7RmI0gZ) | [ENHYPEN](https://open.spotify.com/artist/5t5FqBwTcgKTaWmfEbwQY9) | [THE SIN : PARALLEL WORLD](https://open.spotify.com/album/2Gv2qKwrKxUZ025POfeOmT) | 3:30 |
 | 3 | [Lowkey](https://open.spotify.com/track/5P7LMsQ1c3zMO5GhPBKzJn) | [PLAVE](https://open.spotify.com/artist/0k2zyzGq6HX383VlMBOvRG), [RIIZE](https://open.spotify.com/artist/2jOm3cYujQx6o1dxuiuqaX) | [Lowkey](https://open.spotify.com/album/14r2h9a9T8Fl2Uvnp6tgIm) | 3:08 |
-| 4 | [SUIATSU](https://open.spotify.com/track/4c4nLX4HDPiEuLJV52AsyI) | [Stray Kids](https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE) | [SUIATSU](https://open.spotify.com/album/6Sbe6k0GV26EDheUyoVGZ3) | 2:49 |
-| 5 | [Angel Bite](https://open.spotify.com/track/62pmQMfcm1leFyeKRfSaDq) | [TOMORROW X TOGETHER](https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB) | [PERFECT STORM](https://open.spotify.com/album/0GiFQ9l5vsV257q8URl6XJ) | 2:33 |
-| 6 | [MATCHA](https://open.spotify.com/track/7gESiMMOwo8uFkc1mb0ZPZ) | [JO1](https://open.spotify.com/artist/2koP6FEfIEVk4l2Fe6jFhu) | [AAO](https://open.spotify.com/album/0sZcpa3BHSXlFor4YfAACL) | 2:30 |
-| 7 | [Waking Up The City](https://open.spotify.com/track/4CFF3cuy8DGlhAZjRgsb5C) | [EXO\-KASE](https://open.spotify.com/artist/6qHJuy4kl2AUJ1eFDo6IlX) | [Waking Up The City \- The 1st Mini Album](https://open.spotify.com/album/5zDXmgF3I77cUl2FrrRS0R) | 2:53 |
+| 4 | [GiiiRIP](https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq) | [BIGBANG](https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX) | [GiiiRIP](https://open.spotify.com/album/4569jF2yYaWMvXuj3dDvFD) | 2:44 |
+| 5 | [SUIATSU](https://open.spotify.com/track/4c4nLX4HDPiEuLJV52AsyI) | [Stray Kids](https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE) | [SUIATSU](https://open.spotify.com/album/6Sbe6k0GV26EDheUyoVGZ3) | 2:49 |
+| 6 | [Angel Bite](https://open.spotify.com/track/62pmQMfcm1leFyeKRfSaDq) | [TOMORROW X TOGETHER](https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB) | [PERFECT STORM](https://open.spotify.com/album/0GiFQ9l5vsV257q8URl6XJ) | 2:33 |
+| 7 | [MATCHA](https://open.spotify.com/track/7gESiMMOwo8uFkc1mb0ZPZ) | [JO1](https://open.spotify.com/artist/2koP6FEfIEVk4l2Fe6jFhu) | [AAO](https://open.spotify.com/album/0sZcpa3BHSXlFor4YfAACL) | 2:30 |
 | 8 | [UP](https://open.spotify.com/track/4DftOge3WDwVfuNUJmG8Qa) | [ATEEZ](https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L) | [GOLDEN HOUR : Part.6](https://open.spotify.com/album/7jLYgdukFKw7suEf3CSDik) | 3:26 |
 | 9 | [Bananas](https://open.spotify.com/track/3pSMRG8QhKamtZjdHYe84G) | [LNGSHOT](https://open.spotify.com/artist/2F4oTJOWkcD1JaTeKEa9h6) | [S.W.I.S.H.](https://open.spotify.com/album/5eKFOQWdmVyj2z4KsKKGnK) | 2:45 |
 | 10 | [Dance on Christmas](https://open.spotify.com/track/70kkcyjSpxTaS9pnOE5Jlk) | [BE:FIRST](https://open.spotify.com/artist/4wCW8kZ8LL7QIdcE8EOKPP) | [Dance on Christmas](https://open.spotify.com/album/3kuCdAVVbat7O8B3s9Lgdy) | 3:43 |
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4eP5ZmHlyY0.md) - [plain]
 | 79 | [Atmos](https://open.spotify.com/track/1bjz9qoRONw86dmlcPZD9f) | [SHINee](https://open.spotify.com/artist/2hRQKC0gqlZGPrmUKbcchR) | [Atmos \- The 6th Mini Album](https://open.spotify.com/album/2EKRc8vhOZC3ExSdP9WDQi) | 3:13 |
 | 80 | [SWIM](https://open.spotify.com/track/4g5eopb54XIaV2ciooY3St) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [ARIRANG](https://open.spotify.com/album/53OELuhrBiml1ns99FIfEN) | 2:39 |
 
-Snapshot ID: `AAAAAOttlBOAbyHOoEzud3dBxFBy69iv`
+Snapshot ID: `AAAAAD7KF4WWV0fBrqVsnx7FJsoKNMJk`

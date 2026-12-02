@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2T25mA6YJhO.md) - [plain]
 
 > Súbete a la nueva ola del rock español\. Foto: Sanguijuelas del Guadiana.
 
-[Spotify](https://open.spotify.com/user/spotify) - 36,900 likes - 100 songs - 5 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 36,905 likes - 100 songs - 5 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2T25mA6YJhO.md) - [plain]
 | 99 | [Mil pequeños cortes](https://open.spotify.com/track/6iYN2H0tO9W3tcoHExxYXh) | [Cora Yako](https://open.spotify.com/artist/09un4iSHi0vAwjGBwvWiDm) | [Mil pequeños cortes](https://open.spotify.com/album/4YkAVofjMDZ448u3fo6BGN) | 3:06 |
 | 100 | [Donde nadie quiere ser el bueno](https://open.spotify.com/track/5kJGrL3Ev3cmoY4jAdmsec) | [Anabel Lee](https://open.spotify.com/artist/5RUY9JzWtxRY6oRqH3xTIW) | [Todas las vidas](https://open.spotify.com/album/1vL5xKK8jrC5yhmu5ug7ek) | 2:43 |
 
-Snapshot ID: `AAAAADCxsM4PyHyqrgdixNWbbQFnjvgp`
+Snapshot ID: `AAAAAPQdlvRjuOVT9LXsf/ARxQGYFxck`

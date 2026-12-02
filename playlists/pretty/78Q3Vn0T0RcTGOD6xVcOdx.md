@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-[Nuvora](https://open.spotify.com/user/11141650175) - 555 likes - 153 songs - 8 hr 41 min
+[Nuvora](https://open.spotify.com/user/11141650175) - 555 likes - 157 songs - 8 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -161,5 +161,9 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 | 151 | [This Time of Year](https://open.spotify.com/track/2J5OeGAorhaZdbMqjvcMOU) | [Umlaud](https://open.spotify.com/artist/7dCrmKatZLOV6NUYXZZGBQ) | [This Time of Year](https://open.spotify.com/album/5nwf1h8CJScnMrOFi6H6FW) | 4:42 |
 | 152 | [You!](https://open.spotify.com/track/4oML8lorhFW4cyuB0Pn5Fo) | [Fjellmann](https://open.spotify.com/artist/3Frdld5Xv6S0vIsZ5hCMiC) | [You!](https://open.spotify.com/album/6UBY7W6TyE7kiZX2skaLWQ) | 3:48 |
 | 153 | [Watagwan](https://open.spotify.com/track/1HtnRgMK8sGBriANpmwjdU) | [caddytunes](https://open.spotify.com/artist/7oUJOALJZc4XY7xljtZ39F) | [Watagwan](https://open.spotify.com/album/2yDzzZXtPMS9ZckPrO4DpV) | 2:48 |
+| 154 | [Logoligi \(Sped up Version\) \- TikTok edit](https://open.spotify.com/track/3wWSLLXSHk2u2HxnNYUMvi) | [Kollours](https://open.spotify.com/artist/07zheaFM7CR1CrELVb2JXu) | [Logoligi](https://open.spotify.com/album/6wVz76FtzHHM29sdgYQ1vQ) | 2:26 |
+| 155 | [DANGATA](https://open.spotify.com/track/4WQB95AKx7xcjCkB0BPV1j) | [PI Almighty](https://open.spotify.com/artist/0gqZoG2KEo7cCtEQzlseMs) | [\#Z2ROW](https://open.spotify.com/album/0d4gMNkyEfZOgd99jLfOnL) | 2:24 |
+| 156 | [Mimi Na Yesu](https://open.spotify.com/track/0Ww7EKEPRlin8x1bP6ABmA) | [Blessed Paul](https://open.spotify.com/artist/5ozKR62HLzf2ytTNhYqhG8) | [Kali](https://open.spotify.com/album/5mLz7Ep711UKExhQPUiJuf) | 4:10 |
+| 157 | [Do U?](https://open.spotify.com/track/6fmbiafun3V0Wrm8vbecUg) | [Niad](https://open.spotify.com/artist/5v6YLlJcZQIg8E5FINaK0b) | [Do U?](https://open.spotify.com/album/0ijAixfu4OlepRV81ZNXPO) | 3:03 |
 
-Snapshot ID: `AAAC/IoE4RIVrgWzoNnt4IBHIXueNVu3`
+Snapshot ID: `AAADAKm5+spB7KL/X6lb2qniiLquRy7P`

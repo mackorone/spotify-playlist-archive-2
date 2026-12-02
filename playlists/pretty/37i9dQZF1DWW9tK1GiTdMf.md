@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW9tK1GiTdMf.md) - [plain]
 
 > musica per un autunno non proprio felice \(sairo e iperiixo in cover\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,174 likes - 110 songs - 5 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,161 likes - 110 songs - 5 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -119,4 +119,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW9tK1GiTdMf.md) - [plain]
 | 109 | [incandescente](https://open.spotify.com/track/68zUvet48ksuYWhAXGEg0A) | [Chakra](https://open.spotify.com/artist/78tkEnghpGYk8stmKlkxbv) | [incandescente](https://open.spotify.com/album/0GZMU5LlRwJp0XvkG2NuN8) | 2:29 |
 | 110 | [x te che mi conosci così bene](https://open.spotify.com/track/2r8Aj7dh7AJ9FLN2fXsiFZ) | [Giuse The Lizia](https://open.spotify.com/artist/5RUZs42sw44u16SpQQvubK) | [INTERNET](https://open.spotify.com/album/5KsrpADyPgZQA4f67KmuGz) | 3:07 |
 
-Snapshot ID: `AAAAABM06wsxiCC1gMufliIcjcK+M5Bo`
+Snapshot ID: `AAAAAMitzdFoX8upFL7czbvIq2nMMe4p`

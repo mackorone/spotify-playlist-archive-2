@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6ZWbm0tcNxeVmHdssy03yN.md) - [plain]
 
 > The best independent music in a post\-genre world
 
-[Ditto Music](https://open.spotify.com/user/dittomusic) - 52,586 likes - 84 songs - 4 hr 11 min
+[Ditto Music](https://open.spotify.com/user/dittomusic) - 52,581 likes - 84 songs - 4 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ pretty - [cumulative](/playlists/cumulative/6ZWbm0tcNxeVmHdssy03yN.md) - [plain]
 | 31 | [METEOR](https://open.spotify.com/track/1mFM9znFyJdeW8Xgmmw5dd) | [Shadow](https://open.spotify.com/artist/0X8YsieGthCs1x2oIoDf0X) | [STILL HIGH](https://open.spotify.com/album/2NFLl742cEvaRLve6IaUz1) | 2:25 |
 | 32 | [Chillin' With Tigers](https://open.spotify.com/track/3jF3cgoxgmmPtEIrm1NhCs) | [Rizzle Kicks](https://open.spotify.com/artist/2ajhZ7EA6Dec0kaWiKCApF) | [Chillin' With Tigers](https://open.spotify.com/album/2dswrn7bbF3CrEVDnL1ydu) | 3:14 |
 | 33 | [Blessings](https://open.spotify.com/track/2NRjdvKXbhBUNfhypaZca0) | [Yung Fume](https://open.spotify.com/artist/1h5mZb0u9bcFGeViohj87o) | [Blessings](https://open.spotify.com/album/5qZxI1WLOOD03F4Cv93WfS) | 2:43 |
-| 34 | [if we must die](https://open.spotify.com/track/0nWm0Xt1q8EsLRdDDGFcXx) | [Armand Hammer](https://open.spotify.com/artist/3SCI7sXHUZIeDKMWC5NT9C), [billy woods](https://open.spotify.com/artist/39vtb2iiz3079nqfL5nfFc), [E L U C I D](https://open.spotify.com/artist/6F5n3bvrBgoyicdFT6L8IB), [Sebb Bash](https://open.spotify.com/artist/3NAVgoymGp2cN3rlqi7Hu5) | [Snakes & Ladders](https://open.spotify.com/album/7mM5Tj5zFnL8ZSHbADTyjJ) | 3:18 |
+| 34 | [if we must die](https://open.spotify.com/track/0nWm0Xt1q8EsLRdDDGFcXx) | [Armand Hammer](https://open.spotify.com/artist/3SCI7sXHUZIeDKMWC5NT9C), [billy woods](https://open.spotify.com/artist/39vtb2iiz3079nqfL5nfFc), [E L U C I D](https://open.spotify.com/artist/6F5n3bvrBgoyicdFT6L8IB), [Sebb Bash](https://open.spotify.com/artist/3NAVgoymGp2cN3rlqi7Hu5) | [Snakes & Ladders](https://open.spotify.com/album/7mM5Tj5zFnL8ZSHbADTyjJ) | 3:13 |
 | 35 | [KISS MYSELF](https://open.spotify.com/track/63jo1I252RJkdAFgBgiVS6) | [EARTH TO EMILY](https://open.spotify.com/artist/29becY8WA0wuCwIpFMIyk2) | [KISS MYSELF](https://open.spotify.com/album/08AxGPB9VYi3BYY1pXKW0Q) | 2:05 |
 | 36 | [colour burns](https://open.spotify.com/track/6FCZGJDRaEYAPYRCho9LYW) | [Heath Lancaster](https://open.spotify.com/artist/68TOnnspagXYYpJH35qMeU) | [colour burns](https://open.spotify.com/album/5qEu81t88PNB9f5bI0C7J2) | 3:00 |
 | 37 | [Teenager](https://open.spotify.com/track/0hdQFptBZgf43fM0iJnO2G) | [Kaz Moon](https://open.spotify.com/artist/70TpT5Yq8mRwav91mSTKQV) | [Teenager](https://open.spotify.com/album/4iVPiUHjhQKzBzZ4tSFfKn) | 2:32 |

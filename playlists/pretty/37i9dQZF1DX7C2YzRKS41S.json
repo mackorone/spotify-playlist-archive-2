@@ -1,12 +1,12 @@
 {
   "description": "Um pouco de folk, jazz e MPB para acordar com o p\u00e9 na estrada.",
-  "num_followers": 151928,
+  "num_followers": 151937,
   "original_name": "Amanhecer na Estrada",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIgZ3C0NkdkT7nxRAI0AS2w6jHmQ",
+  "snapshot_id": "AAAAADMIdKT2vVuf6qPn/z9trtfhdfJN",
   "tracks": [
     {
       "added_at": "2025-10-25 00:54:25",
@@ -195,22 +195,6 @@
     {
       "added_at": "2025-10-25 00:54:25",
       "album": {
-        "name": "Navegue No Seu Pr\u00f3prio Rio",
-        "url": "https://open.spotify.com/album/5igA3zBsqyH0qwQHr5KNhf"
-      },
-      "artists": [
-        {
-          "name": "All\u00ea Barbosa",
-          "url": "https://open.spotify.com/artist/2FRgntiTtDuOhfwh7Rw1wq"
-        }
-      ],
-      "duration_ms": 168545,
-      "name": "Navegue No Seu Pr\u00f3prio Rio",
-      "url": "https://open.spotify.com/track/5uS0ZbPUzCy9B16pWUF5T3"
-    },
-    {
-      "added_at": "2025-10-25 00:54:25",
-      "album": {
         "name": "Suricateando",
         "url": "https://open.spotify.com/album/7oVcPsDEOAMcuAferDjzTx"
       },
@@ -223,6 +207,22 @@
       "duration_ms": 162089,
       "name": "Cigana",
       "url": "https://open.spotify.com/track/30LW6tUCnkLZXuJHNB3bLJ"
+    },
+    {
+      "added_at": "2025-10-25 00:54:25",
+      "album": {
+        "name": "Navegue No Seu Pr\u00f3prio Rio",
+        "url": "https://open.spotify.com/album/5igA3zBsqyH0qwQHr5KNhf"
+      },
+      "artists": [
+        {
+          "name": "All\u00ea Barbosa",
+          "url": "https://open.spotify.com/artist/2FRgntiTtDuOhfwh7Rw1wq"
+        }
+      ],
+      "duration_ms": 168545,
+      "name": "Navegue No Seu Pr\u00f3prio Rio",
+      "url": "https://open.spotify.com/track/5uS0ZbPUzCy9B16pWUF5T3"
     },
     {
       "added_at": "2025-10-25 00:54:25",
@@ -383,6 +383,26 @@
     {
       "added_at": "2025-10-25 00:54:25",
       "album": {
+        "name": "Um Ver\u00e3o Qualquer",
+        "url": "https://open.spotify.com/album/48K0xdUQuGVzVj3FbNVOQX"
+      },
+      "artists": [
+        {
+          "name": "Versos Que Compomos Na Estrada",
+          "url": "https://open.spotify.com/artist/4rwTeE0LZKlPm6d8N4w5ME"
+        },
+        {
+          "name": "Eu Me Chamo Ant\u00f4nio",
+          "url": "https://open.spotify.com/artist/5VPWkoRQuCpvtvH1cB0MUh"
+        }
+      ],
+      "duration_ms": 162214,
+      "name": "Minha Voz",
+      "url": "https://open.spotify.com/track/1IStorlI3jeYGN5agXweMa"
+    },
+    {
+      "added_at": "2025-10-25 00:54:25",
+      "album": {
         "name": "Be Here Now",
         "url": "https://open.spotify.com/album/5NiF9DMkOpOmhUDyI0XYSu"
       },
@@ -395,26 +415,6 @@
       "duration_ms": 219133,
       "name": "Be Here Now",
       "url": "https://open.spotify.com/track/04NQ1q92DRbxWq6lhpVVDQ"
-    },
-    {
-      "added_at": "2025-10-25 00:54:25",
-      "album": {
-        "name": "La\u00e7os",
-        "url": "https://open.spotify.com/album/51sijugqSA8tgMswbFjupX"
-      },
-      "artists": [
-        {
-          "name": "Nando Reis",
-          "url": "https://open.spotify.com/artist/7n1XMwvxPf10t4OX6h6Ufy"
-        },
-        {
-          "name": "Ana Vilela",
-          "url": "https://open.spotify.com/artist/66mL7YE8rG9eCu4QgM64m4"
-        }
-      ],
-      "duration_ms": 240585,
-      "name": "La\u00e7os",
-      "url": "https://open.spotify.com/track/1WrHBBRPokbuJSon8AGlA9"
     },
     {
       "added_at": "2025-10-25 00:54:25",
@@ -455,22 +455,22 @@
     {
       "added_at": "2025-10-25 00:54:25",
       "album": {
-        "name": "Um Ver\u00e3o Qualquer",
-        "url": "https://open.spotify.com/album/48K0xdUQuGVzVj3FbNVOQX"
+        "name": "La\u00e7os",
+        "url": "https://open.spotify.com/album/51sijugqSA8tgMswbFjupX"
       },
       "artists": [
         {
-          "name": "Versos Que Compomos Na Estrada",
-          "url": "https://open.spotify.com/artist/4rwTeE0LZKlPm6d8N4w5ME"
+          "name": "Nando Reis",
+          "url": "https://open.spotify.com/artist/7n1XMwvxPf10t4OX6h6Ufy"
         },
         {
-          "name": "Eu Me Chamo Ant\u00f4nio",
-          "url": "https://open.spotify.com/artist/5VPWkoRQuCpvtvH1cB0MUh"
+          "name": "Ana Vilela",
+          "url": "https://open.spotify.com/artist/66mL7YE8rG9eCu4QgM64m4"
         }
       ],
-      "duration_ms": 162214,
-      "name": "Minha Voz",
-      "url": "https://open.spotify.com/track/1IStorlI3jeYGN5agXweMa"
+      "duration_ms": 240585,
+      "name": "La\u00e7os",
+      "url": "https://open.spotify.com/track/1WrHBBRPokbuJSon8AGlA9"
     },
     {
       "added_at": "2025-10-25 00:54:25",
@@ -671,18 +671,18 @@
     {
       "added_at": "2025-10-25 00:54:25",
       "album": {
-        "name": "Todo Azul",
-        "url": "https://open.spotify.com/album/0PhIT1yRUYgCFLXAwEka7S"
+        "name": "Gaveta",
+        "url": "https://open.spotify.com/album/3DDhp8UHXbfqCdlhhaX2KP"
       },
       "artists": [
         {
-          "name": "Capim Lim\u00e3o",
-          "url": "https://open.spotify.com/artist/162x0BO4JNjBHr5qJXaD5P"
+          "name": "Phill Veras",
+          "url": "https://open.spotify.com/artist/3BwypqKeCj1DVIoEFwoz3S"
         }
       ],
-      "duration_ms": 152952,
-      "name": "Todo Azul",
-      "url": "https://open.spotify.com/track/1b4pZ2Z718s9rO7uEqoVHB"
+      "duration_ms": 218613,
+      "name": "A Estrada",
+      "url": "https://open.spotify.com/track/1HjKLr16ZhZ79Lh5GnDPZE"
     },
     {
       "added_at": "2025-10-25 00:54:25",
@@ -703,18 +703,18 @@
     {
       "added_at": "2025-10-25 00:54:25",
       "album": {
-        "name": "Gaveta",
-        "url": "https://open.spotify.com/album/3DDhp8UHXbfqCdlhhaX2KP"
+        "name": "Todo Azul",
+        "url": "https://open.spotify.com/album/0PhIT1yRUYgCFLXAwEka7S"
       },
       "artists": [
         {
-          "name": "Phill Veras",
-          "url": "https://open.spotify.com/artist/3BwypqKeCj1DVIoEFwoz3S"
+          "name": "Capim Lim\u00e3o",
+          "url": "https://open.spotify.com/artist/162x0BO4JNjBHr5qJXaD5P"
         }
       ],
-      "duration_ms": 218613,
-      "name": "A Estrada",
-      "url": "https://open.spotify.com/track/1HjKLr16ZhZ79Lh5GnDPZE"
+      "duration_ms": 152952,
+      "name": "Todo Azul",
+      "url": "https://open.spotify.com/track/1b4pZ2Z718s9rO7uEqoVHB"
     },
     {
       "added_at": "2025-10-25 00:54:25",
@@ -771,22 +771,6 @@
     {
       "added_at": "2025-10-25 00:54:25",
       "album": {
-        "name": "Planeta Para",
-        "url": "https://open.spotify.com/album/4uQpEFiQ2zARFPHxcm7oqE"
-      },
-      "artists": [
-        {
-          "name": "Capim Lim\u00e3o",
-          "url": "https://open.spotify.com/artist/162x0BO4JNjBHr5qJXaD5P"
-        }
-      ],
-      "duration_ms": 141452,
-      "name": "Planeta Para",
-      "url": "https://open.spotify.com/track/7hqcNMskTQqv2Q9Uj43vpB"
-    },
-    {
-      "added_at": "2025-10-25 00:54:25",
-      "album": {
         "name": "Sol-Te",
         "url": "https://open.spotify.com/album/3wk0JZQ0eTP1rpiAlMpuV6"
       },
@@ -799,6 +783,22 @@
       "duration_ms": 217767,
       "name": "Um Tanto",
       "url": "https://open.spotify.com/track/1BQhXbN8AzvHQrS7SvH58x"
+    },
+    {
+      "added_at": "2025-10-25 00:54:25",
+      "album": {
+        "name": "Planeta Para",
+        "url": "https://open.spotify.com/album/4uQpEFiQ2zARFPHxcm7oqE"
+      },
+      "artists": [
+        {
+          "name": "Capim Lim\u00e3o",
+          "url": "https://open.spotify.com/artist/162x0BO4JNjBHr5qJXaD5P"
+        }
+      ],
+      "duration_ms": 141452,
+      "name": "Planeta Para",
+      "url": "https://open.spotify.com/track/7hqcNMskTQqv2Q9Uj43vpB"
     },
     {
       "added_at": "2025-10-25 00:54:25",
@@ -823,22 +823,6 @@
     {
       "added_at": "2025-10-25 00:54:25",
       "album": {
-        "name": "Mesma Sensa\u00e7\u00e3o",
-        "url": "https://open.spotify.com/album/1ese8tfg7dYxhWnWhAp500"
-      },
-      "artists": [
-        {
-          "name": "GEORGIA",
-          "url": "https://open.spotify.com/artist/4GmmLOQ77hMmworAzCj2xJ"
-        }
-      ],
-      "duration_ms": 194547,
-      "name": "Mesma Sensa\u00e7\u00e3o",
-      "url": "https://open.spotify.com/track/7agqUicjzuTmStccvAwG1f"
-    },
-    {
-      "added_at": "2025-10-25 00:54:25",
-      "album": {
         "name": "deixa que eu j\u00e1 vou",
         "url": "https://open.spotify.com/album/744yL93oUhidi5dTt32T7z"
       },
@@ -855,6 +839,22 @@
     {
       "added_at": "2025-10-25 00:54:25",
       "album": {
+        "name": "Mesma Sensa\u00e7\u00e3o",
+        "url": "https://open.spotify.com/album/1ese8tfg7dYxhWnWhAp500"
+      },
+      "artists": [
+        {
+          "name": "GEORGIA",
+          "url": "https://open.spotify.com/artist/4GmmLOQ77hMmworAzCj2xJ"
+        }
+      ],
+      "duration_ms": 194547,
+      "name": "Mesma Sensa\u00e7\u00e3o",
+      "url": "https://open.spotify.com/track/7agqUicjzuTmStccvAwG1f"
+    },
+    {
+      "added_at": "2025-10-25 00:54:25",
+      "album": {
         "name": "Todas as coisas do cora\u00e7\u00e3o",
         "url": "https://open.spotify.com/album/2q73QEdkpX3QOVeG3vLj8W"
       },
@@ -867,22 +867,6 @@
       "duration_ms": 241623,
       "name": "n\u00e3o h\u00e1 voz que alcance",
       "url": "https://open.spotify.com/track/1KFe4uS0OzHyMfSacZUgEI"
-    },
-    {
-      "added_at": "2025-10-25 00:54:25",
-      "album": {
-        "name": "His Three Daughters (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5kvN1zypOQo0IsMxBAEEfO"
-      },
-      "artists": [
-        {
-          "name": "Rodrigo Amarante",
-          "url": "https://open.spotify.com/artist/0UOrkpzPED604dKzxgfJqg"
-        }
-      ],
-      "duration_ms": 210614,
-      "name": "In Time",
-      "url": "https://open.spotify.com/track/5EAtZRQPWrt2OtkJjMdLH2"
     },
     {
       "added_at": "2025-10-25 00:54:25",
@@ -911,18 +895,18 @@
     {
       "added_at": "2025-10-25 00:54:25",
       "album": {
-        "name": "A Coisa Mais Bonita",
-        "url": "https://open.spotify.com/album/4myBNDGlwkJv92GYgN3SZ3"
+        "name": "His Three Daughters (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5kvN1zypOQo0IsMxBAEEfO"
       },
       "artists": [
         {
-          "name": "Manda",
-          "url": "https://open.spotify.com/artist/1ZeF4gSmzi8ZdlXJUu4LG5"
+          "name": "Rodrigo Amarante",
+          "url": "https://open.spotify.com/artist/0UOrkpzPED604dKzxgfJqg"
         }
       ],
-      "duration_ms": 169383,
-      "name": "A Coisa Mais Bonita",
-      "url": "https://open.spotify.com/track/3iLP4mpaKMEbDyZPMTku6V"
+      "duration_ms": 210614,
+      "name": "In Time",
+      "url": "https://open.spotify.com/track/5EAtZRQPWrt2OtkJjMdLH2"
     },
     {
       "added_at": "2025-10-25 00:54:25",
@@ -943,18 +927,18 @@
     {
       "added_at": "2025-10-25 00:54:25",
       "album": {
-        "name": "Can\u00e7\u00f5es do Velho Mundo",
-        "url": "https://open.spotify.com/album/7p7mpxc8y8SWZFDuXhoENq"
+        "name": "A Coisa Mais Bonita",
+        "url": "https://open.spotify.com/album/4myBNDGlwkJv92GYgN3SZ3"
       },
       "artists": [
         {
-          "name": "Teago Oliveira",
-          "url": "https://open.spotify.com/artist/02MYQC9MXXfOcrIwvc4dIS"
+          "name": "Manda",
+          "url": "https://open.spotify.com/artist/1ZeF4gSmzi8ZdlXJUu4LG5"
         }
       ],
-      "duration_ms": 216658,
-      "name": "Eu Nasci Pra Voc\u00ea",
-      "url": "https://open.spotify.com/track/06vVPyS7i9LBu6eoBgCBqf"
+      "duration_ms": 169383,
+      "name": "A Coisa Mais Bonita",
+      "url": "https://open.spotify.com/track/3iLP4mpaKMEbDyZPMTku6V"
     },
     {
       "added_at": "2025-10-25 00:54:25",
@@ -971,6 +955,22 @@
       "duration_ms": 151428,
       "name": "Poeta Eu, Poema Ela",
       "url": "https://open.spotify.com/track/6p9C1JwOdFsdb1sAv76wQ5"
+    },
+    {
+      "added_at": "2025-10-25 00:54:25",
+      "album": {
+        "name": "Can\u00e7\u00f5es do Velho Mundo",
+        "url": "https://open.spotify.com/album/7p7mpxc8y8SWZFDuXhoENq"
+      },
+      "artists": [
+        {
+          "name": "Teago Oliveira",
+          "url": "https://open.spotify.com/artist/02MYQC9MXXfOcrIwvc4dIS"
+        }
+      ],
+      "duration_ms": 216658,
+      "name": "Eu Nasci Pra Voc\u00ea",
+      "url": "https://open.spotify.com/track/06vVPyS7i9LBu6eoBgCBqf"
     },
     {
       "added_at": "2025-10-25 00:54:25",
@@ -1011,22 +1011,6 @@
     {
       "added_at": "2025-10-25 00:54:25",
       "album": {
-        "name": "Nuvem Passageira",
-        "url": "https://open.spotify.com/album/0LP4xZ87Qp6tFxmn3N1xXV"
-      },
-      "artists": [
-        {
-          "name": "Wem",
-          "url": "https://open.spotify.com/artist/03U2zyL8CArxG4xX5mS2Fd"
-        }
-      ],
-      "duration_ms": 191485,
-      "name": "Nuvem Passageira",
-      "url": "https://open.spotify.com/track/3pWXxtwyV4RHkNxD8fGvj4"
-    },
-    {
-      "added_at": "2025-10-25 00:54:25",
-      "album": {
         "name": "I'll see you later",
         "url": "https://open.spotify.com/album/0bKXyHQsadqalpwxarGB5I"
       },
@@ -1043,6 +1027,22 @@
       "duration_ms": 225185,
       "name": "I'll see you later",
       "url": "https://open.spotify.com/track/1leqFlJyuvHWSqlmk6DTjW"
+    },
+    {
+      "added_at": "2025-10-25 00:54:25",
+      "album": {
+        "name": "Nuvem Passageira",
+        "url": "https://open.spotify.com/album/0LP4xZ87Qp6tFxmn3N1xXV"
+      },
+      "artists": [
+        {
+          "name": "Wem",
+          "url": "https://open.spotify.com/artist/03U2zyL8CArxG4xX5mS2Fd"
+        }
+      ],
+      "duration_ms": 191485,
+      "name": "Nuvem Passageira",
+      "url": "https://open.spotify.com/track/3pWXxtwyV4RHkNxD8fGvj4"
     }
   ],
   "unique_name": "Amanhecer na Estrada",

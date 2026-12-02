@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 
 > 兩人成組、三人成團，硬地主流都在台灣開花！風格豐富力量大！Cover: 落日飛車
 
-[Spotify](https://open.spotify.com/user/spotify) - 20,539 likes - 65 songs - 4 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 20,541 likes - 65 songs - 4 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 | 64 | [公路 Highway](https://open.spotify.com/track/0YJtFxp46guIz1Xsyi5VGQ) | [Elephant Gym](https://open.spotify.com/artist/2rqNUPgkBgbhcRabUQ5C9g) | [公路 Highway](https://open.spotify.com/album/1bMAMiSyDW96G6GZ1NSYtJ) | 3:23 |
 | 65 | [dream epiphany](https://open.spotify.com/track/2wIAdT56b9xV84DtPunyHC) | [野巢 Nosu](https://open.spotify.com/artist/30pJXiYdUEUSVVbizHKjTs) | [A Midsummer Night's Dream](https://open.spotify.com/album/11nDJsEuk7zScDtJIGUrzS) | 4:54 |
 
-Snapshot ID: `AAAAAPWmPIMEq+Y44HcTIzNkcUJQGJlS`
+Snapshot ID: `AAAAAFfRpsw8xVmSvfVf/GYEZW+WOjS+`

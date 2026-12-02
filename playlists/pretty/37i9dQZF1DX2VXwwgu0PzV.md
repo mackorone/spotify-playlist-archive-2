@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2VXwwgu0PzV.md) - [plain]
 
 > Music for when you've got your Jesus on and your swag up \. Cover: Oba Reengy x Oludemi
 
-[Spotify](https://open.spotify.com/user/spotify) - 89,638 likes - 100 songs - 5 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 89,642 likes - 100 songs - 5 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2VXwwgu0PzV.md) - [plain]
 | 99 | [Sing Of Your Love](https://open.spotify.com/track/5IsZLH2T3ESVG5jA8zT1yi) | [Tklex](https://open.spotify.com/artist/3nqqTSStDMepotlsMSnbvL) | [Sing Of Your Love](https://open.spotify.com/album/3pLXaG4geqUO0GFfesjqHN) | 2:12 |
 | 100 | [B.i.d \(Blessings in Disguise\)](https://open.spotify.com/track/5RCDjLQZJBAn4h1sqUpDcQ) | [Bodilezz](https://open.spotify.com/artist/6GpwVFciDuQrHF7lXOHdQb), [TGOD DaFlemSpitha](https://open.spotify.com/artist/6ZMT1yC4USp2cyOsnKt2mb) | [Oil & Fire](https://open.spotify.com/album/0oSjH7dyBAzU3ZONcrljCI) | 3:00 |
 
-Snapshot ID: `AAAAAAmNHauaFJnEYFOdBk0gRf2x9mia`
+Snapshot ID: `AAAAAJyqh+8ciBulZR8PJ1lCvga6IIXz`

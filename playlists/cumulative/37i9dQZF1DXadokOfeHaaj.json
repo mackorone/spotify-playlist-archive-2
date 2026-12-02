@@ -5008,7 +5008,7 @@
       ],
       "date_added": "2026-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 195480,
       "name": "Joy Without Sound",
       "url": "https://open.spotify.com/track/1iBXitX6n5iiKI9U6eETKF"
@@ -7656,6 +7656,28 @@
       "duration_ms": 401819,
       "name": "Push Your Luck",
       "url": "https://open.spotify.com/track/1pGQxA5WmastPlyeA8lehb"
+    },
+    {
+      "album": {
+        "name": "Put It On",
+        "url": "https://open.spotify.com/album/6GqrnbNzMfdC1xptE8Fm0F"
+      },
+      "artists": [
+        {
+          "name": "Just For Fun",
+          "url": "https://open.spotify.com/artist/5jCHlaCfuvJlyn5a4yap3t"
+        },
+        {
+          "name": "DJ BORING",
+          "url": "https://open.spotify.com/artist/3MkIU5jhXTMK9pYQTRVI6p"
+        }
+      ],
+      "date_added": "2026-11-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232616,
+      "name": "Put It On",
+      "url": "https://open.spotify.com/track/0m8snJeote0c7mfV150PK2"
     },
     {
       "album": {

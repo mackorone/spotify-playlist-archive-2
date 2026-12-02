@@ -1,12 +1,12 @@
 {
   "description": "De la musique qu\u00e9b\u00e9coise pour tous les go\u00fbts.  Photo: \u00c9tienne Dufresne",
-  "num_followers": 70803,
+  "num_followers": 70807,
   "original_name": "Qu\u00e9b\u00e9cois Contemporain",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJBU42VzX6hlaL+aNUAJ4tcHEupC",
+  "snapshot_id": "AAAAAIdGm/DJJLPi4GRVS1AxIOOPjVZP",
   "tracks": [
     {
       "added_at": "2026-11-27 05:02:44",
@@ -391,18 +391,18 @@
     {
       "added_at": "2026-11-27 05:02:44",
       "album": {
-        "name": "Journal d'un Loup-Garou",
-        "url": "https://open.spotify.com/album/4Pdbon5Z4a3VdJyMgiZyMM"
+        "name": "Alouette!",
+        "url": "https://open.spotify.com/album/3DH22OuM4KWNsKDevq3j3n"
       },
       "artists": [
         {
-          "name": "Lou-Adriane Cassidy",
-          "url": "https://open.spotify.com/artist/1M8BgMq8VcOlovA92xpxKt"
+          "name": "Les Louanges",
+          "url": "https://open.spotify.com/artist/57GQLJX1O8guO5PVj46e6l"
         }
       ],
-      "duration_ms": 309760,
-      "name": "Dis-moi dis-moi dis-moi",
-      "url": "https://open.spotify.com/track/6CUxtpfcHNJ3s06zxKeppu"
+      "duration_ms": 307389,
+      "name": "Ne me quitte pas des yeux",
+      "url": "https://open.spotify.com/track/2Ig2HQJp2wdbpQKPcOhL63"
     },
     {
       "added_at": "2026-11-27 05:02:44",
@@ -423,18 +423,18 @@
     {
       "added_at": "2026-11-27 05:02:44",
       "album": {
-        "name": "Alouette!",
-        "url": "https://open.spotify.com/album/3DH22OuM4KWNsKDevq3j3n"
+        "name": "Journal d'un Loup-Garou",
+        "url": "https://open.spotify.com/album/4Pdbon5Z4a3VdJyMgiZyMM"
       },
       "artists": [
         {
-          "name": "Les Louanges",
-          "url": "https://open.spotify.com/artist/57GQLJX1O8guO5PVj46e6l"
+          "name": "Lou-Adriane Cassidy",
+          "url": "https://open.spotify.com/artist/1M8BgMq8VcOlovA92xpxKt"
         }
       ],
-      "duration_ms": 307389,
-      "name": "Ne me quitte pas des yeux",
-      "url": "https://open.spotify.com/track/2Ig2HQJp2wdbpQKPcOhL63"
+      "duration_ms": 309760,
+      "name": "Dis-moi dis-moi dis-moi",
+      "url": "https://open.spotify.com/track/6CUxtpfcHNJ3s06zxKeppu"
     },
     {
       "added_at": "2026-11-27 05:02:44",
@@ -795,22 +795,6 @@
     {
       "added_at": "2026-11-27 05:02:44",
       "album": {
-        "name": "Ce soir",
-        "url": "https://open.spotify.com/album/1NV4AgVoAjgKfWpQwhYA7S"
-      },
-      "artists": [
-        {
-          "name": "Justin Roy",
-          "url": "https://open.spotify.com/artist/0fQlhpsdr8Qg3w1PDQ7xIc"
-        }
-      ],
-      "duration_ms": 113110,
-      "name": "Ce soir",
-      "url": "https://open.spotify.com/track/6ERxoACVyeHr3Y5yhSpcM3"
-    },
-    {
-      "added_at": "2026-11-27 05:02:44",
-      "album": {
         "name": "pauvre pomme",
         "url": "https://open.spotify.com/album/3ZTHNhGuk2adX1dIEQVxNv"
       },
@@ -823,6 +807,22 @@
       "duration_ms": 237253,
       "name": "pauvre pomme",
       "url": "https://open.spotify.com/track/4W5Ny48E1oUxnYDRqurBPX"
+    },
+    {
+      "added_at": "2026-11-27 05:02:44",
+      "album": {
+        "name": "Ce soir",
+        "url": "https://open.spotify.com/album/1NV4AgVoAjgKfWpQwhYA7S"
+      },
+      "artists": [
+        {
+          "name": "Justin Roy",
+          "url": "https://open.spotify.com/artist/0fQlhpsdr8Qg3w1PDQ7xIc"
+        }
+      ],
+      "duration_ms": 113110,
+      "name": "Ce soir",
+      "url": "https://open.spotify.com/track/6ERxoACVyeHr3Y5yhSpcM3"
     },
     {
       "added_at": "2026-11-27 05:02:44",
@@ -1067,18 +1067,22 @@
     {
       "added_at": "2026-11-27 05:02:44",
       "album": {
-        "name": "Stranger",
-        "url": "https://open.spotify.com/album/18QHIwoaV00kIcB3FEvr7U"
+        "name": "On n'a pas chang\u00e9",
+        "url": "https://open.spotify.com/album/0QKWsKwco2RCn7nnZ1yINo"
       },
       "artists": [
         {
-          "name": "Fine Food Market",
-          "url": "https://open.spotify.com/artist/5yLNDnaFmGzAQBjnWzdDET"
+          "name": "Noir Silence",
+          "url": "https://open.spotify.com/artist/4JNWNjB0AE0aLIuG5GNdiR"
+        },
+        {
+          "name": "David Pineau",
+          "url": "https://open.spotify.com/artist/3n53aGeDfq4Vc3q7OpstmY"
         }
       ],
-      "duration_ms": 235735,
-      "name": "Stranger",
-      "url": "https://open.spotify.com/track/1Vh31NsLrFSXN6QThbZ4T3"
+      "duration_ms": 176346,
+      "name": "On n'a pas chang\u00e9",
+      "url": "https://open.spotify.com/track/38USzMzQnz8nlM4VQq5Koh"
     },
     {
       "added_at": "2026-11-27 05:02:44",
@@ -1099,22 +1103,18 @@
     {
       "added_at": "2026-11-27 05:02:44",
       "album": {
-        "name": "On n'a pas chang\u00e9",
-        "url": "https://open.spotify.com/album/0QKWsKwco2RCn7nnZ1yINo"
+        "name": "Stranger",
+        "url": "https://open.spotify.com/album/18QHIwoaV00kIcB3FEvr7U"
       },
       "artists": [
         {
-          "name": "Noir Silence",
-          "url": "https://open.spotify.com/artist/4JNWNjB0AE0aLIuG5GNdiR"
-        },
-        {
-          "name": "David Pineau",
-          "url": "https://open.spotify.com/artist/3n53aGeDfq4Vc3q7OpstmY"
+          "name": "Fine Food Market",
+          "url": "https://open.spotify.com/artist/5yLNDnaFmGzAQBjnWzdDET"
         }
       ],
-      "duration_ms": 176346,
-      "name": "On n'a pas chang\u00e9",
-      "url": "https://open.spotify.com/track/38USzMzQnz8nlM4VQq5Koh"
+      "duration_ms": 235735,
+      "name": "Stranger",
+      "url": "https://open.spotify.com/track/1Vh31NsLrFSXN6QThbZ4T3"
     },
     {
       "added_at": "2026-11-27 05:02:44",
@@ -1191,6 +1191,26 @@
     {
       "added_at": "2026-11-27 05:02:44",
       "album": {
+        "name": "Origine",
+        "url": "https://open.spotify.com/album/535GSp5DHaSo7EWWoj05j2"
+      },
+      "artists": [
+        {
+          "name": "2Fr\u00e8res",
+          "url": "https://open.spotify.com/artist/7hHwwhjG9V3HkHZoPsJB5Q"
+        },
+        {
+          "name": "Amay Laoni",
+          "url": "https://open.spotify.com/artist/2d4upAuUXXLneWMHHloXSp"
+        }
+      ],
+      "duration_ms": 152266,
+      "name": "Carolane",
+      "url": "https://open.spotify.com/track/6CuhMhEsK1Z4ZwfyROjtpk"
+    },
+    {
+      "added_at": "2026-11-27 05:02:44",
+      "album": {
         "name": "ATMANS",
         "url": "https://open.spotify.com/album/7N0q4kL78W1sQImoLTDdgx"
       },
@@ -1227,22 +1247,6 @@
       "duration_ms": 138666,
       "name": "tout ce qui m'arrive",
       "url": "https://open.spotify.com/track/3j2RLn7aiBYVW6j5zXtG1l"
-    },
-    {
-      "added_at": "2026-11-27 05:02:44",
-      "album": {
-        "name": "Mood Ring",
-        "url": "https://open.spotify.com/album/32egrBNmQPGPRSYWdkn9Xf"
-      },
-      "artists": [
-        {
-          "name": "Sophia Bel",
-          "url": "https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6"
-        }
-      ],
-      "duration_ms": 202616,
-      "name": "Mood Ring",
-      "url": "https://open.spotify.com/track/7rDj3Mst01U7U6GmfHImZT"
     },
     {
       "added_at": "2026-11-27 05:02:44",

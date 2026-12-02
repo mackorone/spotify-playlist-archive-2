@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Ascult\u0103 la volum maxim vocile feminine din Rom\u00e2nia , un playlist co-curat \u00eempreun\u0103 cu Alexandra C\u0103pit\u0103nescu ",
+  "description": "Ascult\u0103 la volum maxim vocile feminine din Rom\u00e2nia \u0219i piesele alese de editorii no\u0219tri. Cover: Alexandra C\u0103pit\u0103nescu ",
   "name": "EQUAL Rom\u00e2nia",
   "tracks": [
     {
@@ -92,10 +92,28 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 160000,
       "name": "3:05",
       "url": "https://open.spotify.com/track/2gww9aQFi9f9dj1WUZKDsg"
+    },
+    {
+      "album": {
+        "name": "4 str\u0103zi",
+        "url": "https://open.spotify.com/album/4Q4oTLmmtqmsGlsI7WKZHY"
+      },
+      "artists": [
+        {
+          "name": "Erika Isac",
+          "url": "https://open.spotify.com/artist/5ZBJ4rLeQx0IEN3ut3O1fC"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183448,
+      "name": "4 str\u0103zi",
+      "url": "https://open.spotify.com/track/35S5ZoZVCOZpYrXHqtlZDI"
     },
     {
       "album": {
@@ -110,7 +128,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 162000,
       "name": "5 minute",
       "url": "https://open.spotify.com/track/0drBh8gHti7T4ykJVRpbAN"
@@ -482,7 +500,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 182535,
       "name": "Alexandra",
       "url": "https://open.spotify.com/track/1vAw6gF5luHa2mPNVwtzm4"
@@ -660,7 +678,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-11",
+      "date_removed": null,
       "duration_ms": 183374,
       "name": "Am un vis",
       "url": "https://open.spotify.com/track/55ilwbyd7t7T1w0HxRhNJQ"
@@ -1041,6 +1059,24 @@
     },
     {
       "album": {
+        "name": "ascuns\u0103",
+        "url": "https://open.spotify.com/album/1LZEympp5p0r6tDMnjfhwa"
+      },
+      "artists": [
+        {
+          "name": "Holy Molly",
+          "url": "https://open.spotify.com/artist/4ljZpmnnnA1ezEdylZuNLK"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196307,
+      "name": "ascuns\u0103",
+      "url": "https://open.spotify.com/track/3ake2lxMchjUK99nxXrIlB"
+    },
+    {
+      "album": {
         "name": "At\u00e2t de Noi",
         "url": "https://open.spotify.com/album/1vO7Uiwlx6kkeEvxm7tNhY"
       },
@@ -1415,6 +1451,24 @@
     },
     {
       "album": {
+        "name": "Blue Lambo",
+        "url": "https://open.spotify.com/album/5S90UmQzoTxb1WcvUI661U"
+      },
+      "artists": [
+        {
+          "name": "Andreea Bostanica",
+          "url": "https://open.spotify.com/artist/35or7yOg8P9nPNTWH4tXyQ"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135600,
+      "name": "Blue Lambo",
+      "url": "https://open.spotify.com/track/1JbPAzaEtu49oh7Z4qs5V8"
+    },
+    {
+      "album": {
         "name": "Body",
         "url": "https://open.spotify.com/album/0Md0oNbPPNyXod1kmofnv7"
       },
@@ -1672,7 +1726,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-11",
+      "date_removed": null,
       "duration_ms": 185925,
       "name": "Ca Orice Femeie",
       "url": "https://open.spotify.com/track/31weQKR9JQtlo60AMAXwsX"
@@ -1871,6 +1925,28 @@
     },
     {
       "album": {
+        "name": "CE SENS ARE?",
+        "url": "https://open.spotify.com/album/47AarBu5tcDPwtJZuu3NSA"
+      },
+      "artists": [
+        {
+          "name": "Larya",
+          "url": "https://open.spotify.com/artist/3rHoDvDUVaxpMBI9mnBC4P"
+        },
+        {
+          "name": "SEVEN",
+          "url": "https://open.spotify.com/artist/0gY0xqBydHZ18MMEE4FJ4J"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131088,
+      "name": "CE SENS ARE?",
+      "url": "https://open.spotify.com/track/2k4yJpUaMnoBnq3cTA7bve"
+    },
+    {
+      "album": {
         "name": "Ce vrei sa-mi spui?",
         "url": "https://open.spotify.com/album/6C0uU7Sa24TaHzLwoBXrba"
       },
@@ -1904,7 +1980,7 @@
       ],
       "date_added": "2026-08-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 149387,
       "name": "Ceai langa tine",
       "url": "https://open.spotify.com/track/4SWkUkMoq4sScbU9AOSFIT"
@@ -2306,6 +2382,28 @@
       "duration_ms": 176631,
       "name": "Cu surorile",
       "url": "https://open.spotify.com/track/0uxKcrlTqdFx6R5UCqlLaj"
+    },
+    {
+      "album": {
+        "name": "Cu tine vreau s\u0103 \u00eemb\u0103tr\u00e2nesc",
+        "url": "https://open.spotify.com/album/4KIOuy6AcgboifEFz2Prwr"
+      },
+      "artists": [
+        {
+          "name": "Yuka",
+          "url": "https://open.spotify.com/artist/7gbyIZTuQcuqIrDVAzBOb2"
+        },
+        {
+          "name": "Andrei Ursu",
+          "url": "https://open.spotify.com/artist/2ej9sGNpApicrgDhJkcPeW"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150000,
+      "name": "Cu tine vreau s\u0103 \u00eemb\u0103tr\u00e2nesc",
+      "url": "https://open.spotify.com/track/6uj6bapBb88YjrXvyNessN"
     },
     {
       "album": {
@@ -3211,6 +3309,24 @@
     },
     {
       "album": {
+        "name": "Ars Valendi",
+        "url": "https://open.spotify.com/album/1Gi5fklWUQziyqcCSHZP3O"
+      },
+      "artists": [
+        {
+          "name": "Francis On My Mind",
+          "url": "https://open.spotify.com/artist/6GdAYfQVlByh3CUmlMsswc"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180303,
+      "name": "Dishonest",
+      "url": "https://open.spotify.com/track/1yvWBkPTw6GoafyjSmQaNZ"
+    },
+    {
+      "album": {
         "name": "DnB Moldovenesc",
         "url": "https://open.spotify.com/album/4hV4WcDJ3R0sSwhd4s0yWl"
       },
@@ -3342,7 +3458,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 178282,
       "name": "Dor",
       "url": "https://open.spotify.com/track/6UEWifrVWfUF3txKBrHOLv"
@@ -3931,6 +4047,24 @@
     },
     {
       "album": {
+        "name": "Fata lui Tata",
+        "url": "https://open.spotify.com/album/1XO6b6SfXjbn6fEjDSZiZP"
+      },
+      "artists": [
+        {
+          "name": "evani",
+          "url": "https://open.spotify.com/artist/6CMPl89Pn4zkoVcNrDObS5"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162857,
+      "name": "Fata lui Tata",
+      "url": "https://open.spotify.com/track/5nwtlNfY4EC4jXqwvevTu3"
+    },
+    {
+      "album": {
         "name": "Fata rea",
         "url": "https://open.spotify.com/album/40qlfNQ7rIXCSFl9B1d31V"
       },
@@ -4032,7 +4166,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 180363,
       "name": "Femeia salbatica",
       "url": "https://open.spotify.com/track/1RKbpRYk4l06sKHNbZqrTw"
@@ -4122,7 +4256,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 177725,
       "name": "Flashbacks",
       "url": "https://open.spotify.com/track/1A8adXLl2ZqMrmbcxHJv3n"
@@ -4318,7 +4452,7 @@
       ],
       "date_added": "2025-09-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 187200,
       "name": "Fufa",
       "url": "https://open.spotify.com/track/7INQokppztN0gA6DcqSeJ7"
@@ -5155,6 +5289,24 @@
     },
     {
       "album": {
+        "name": "In privirea ta",
+        "url": "https://open.spotify.com/album/2HLsyCkymcwf1tm9FwPM7N"
+      },
+      "artists": [
+        {
+          "name": "Thianna",
+          "url": "https://open.spotify.com/artist/53N39IfWFDLGSiz7dv9pRT"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158222,
+      "name": "In privirea ta",
+      "url": "https://open.spotify.com/track/4SwMQxzxw537P8pxOLjDO9"
+    },
+    {
+      "album": {
         "name": "In Romania",
         "url": "https://open.spotify.com/album/44LByVLnWvFj7AUNRwU1cE"
       },
@@ -5264,7 +5416,7 @@
       ],
       "date_added": "2026-06-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 165473,
       "name": "Inima \u00een mine arde",
       "url": "https://open.spotify.com/track/4rbJUaWUktChog0pZwNNZ3"
@@ -5438,7 +5590,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 240893,
       "name": "Iubirea schimb\u0103 tot",
       "url": "https://open.spotify.com/track/5MiS9yBlwSEDsUbzKWkw9M"
@@ -5753,6 +5905,24 @@
     },
     {
       "album": {
+        "name": "Latra Inima",
+        "url": "https://open.spotify.com/album/1LycTnadFkJoFg3g35gXzL"
+      },
+      "artists": [
+        {
+          "name": "Kaiia",
+          "url": "https://open.spotify.com/artist/7LC0Rs8HFjg1lICMB3kTnH"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188210,
+      "name": "Latra Inima",
+      "url": "https://open.spotify.com/track/1fNCVifIsrlf7FoEBU1wQl"
+    },
+    {
+      "album": {
         "name": "Leag\u0103n\u0103",
         "url": "https://open.spotify.com/album/2TA14jtwdi4pN6mtmBSozu"
       },
@@ -5822,7 +5992,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 201666,
       "name": "Lele",
       "url": "https://open.spotify.com/track/36Tnko8uwdakKeSvPR87YF"
@@ -5844,6 +6014,24 @@
       "duration_ms": 232615,
       "name": "Let You Go",
       "url": "https://open.spotify.com/track/3vjczvdBmsG4bdpBpz4nqZ"
+    },
+    {
+      "album": {
+        "name": "Licoare",
+        "url": "https://open.spotify.com/album/0Su5zkbh9IXH9BSmQaVJh0"
+      },
+      "artists": [
+        {
+          "name": "Andia",
+          "url": "https://open.spotify.com/artist/6Jwwt3X2qSFanYwEHcvBkn"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197625,
+      "name": "Licoare",
+      "url": "https://open.spotify.com/track/0gbfOBbFNU5XBbWwTVvceb"
     },
     {
       "album": {
@@ -6137,6 +6325,24 @@
     },
     {
       "album": {
+        "name": "Luna",
+        "url": "https://open.spotify.com/album/3GkBFzgNkjFaVsJFz92WnJ"
+      },
+      "artists": [
+        {
+          "name": "Ronna Riva",
+          "url": "https://open.spotify.com/artist/76PdoNdwxIcxZOvqpYrrKq"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136800,
+      "name": "Luna",
+      "url": "https://open.spotify.com/track/1FbTM83ePgdaLFGnn05mrd"
+    },
+    {
+      "album": {
         "name": "Luna \u0219i Stelele",
         "url": "https://open.spotify.com/album/7INqZNhTaZEl8rcNWzXo2k"
       },
@@ -6424,7 +6630,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 170517,
       "name": "Manic",
       "url": "https://open.spotify.com/track/2AeNxclEw1gqrZJH7ED34W"
@@ -6536,7 +6742,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 152045,
       "name": "Matrioska ta",
       "url": "https://open.spotify.com/track/6Xxo0ppMfYH1he4gBFAvBy"
@@ -6616,6 +6822,28 @@
       "duration_ms": 171537,
       "name": "MILIONARA",
       "url": "https://open.spotify.com/track/3ShYgHS6W8wUmfNG9Iwbj7"
+    },
+    {
+      "album": {
+        "name": "Minimum",
+        "url": "https://open.spotify.com/album/4nW8bpBGR5NntaUCagnC1T"
+      },
+      "artists": [
+        {
+          "name": "Misha Miller",
+          "url": "https://open.spotify.com/artist/3RyCLaPoUBr14rFufZ7Gnp"
+        },
+        {
+          "name": "Cristian Porcari",
+          "url": "https://open.spotify.com/artist/2CYdLJs282GH7B65QAZEA7"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164653,
+      "name": "Minimum",
+      "url": "https://open.spotify.com/track/1t6lWYaehrIPq1iVz2q89A"
     },
     {
       "album": {
@@ -7012,7 +7240,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 152957,
       "name": "Nadia",
       "url": "https://open.spotify.com/track/4uM5UUwLnNGNK4vOcBjALz"
@@ -7141,6 +7369,28 @@
     },
     {
       "album": {
+        "name": "NELINI\u0218TEA",
+        "url": "https://open.spotify.com/album/5NKsGdrfirZIj7imWY0oYP"
+      },
+      "artists": [
+        {
+          "name": "Diana Iorgu",
+          "url": "https://open.spotify.com/artist/22wPo9Ty6L1mEcbBzSl1Vm"
+        },
+        {
+          "name": "Super ED",
+          "url": "https://open.spotify.com/artist/3VJVPEzq5oAZgzGdDbxSCt"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157714,
+      "name": "NELINI\u0218TEA",
+      "url": "https://open.spotify.com/track/6ewHpKxAZimQzjxSTRwqbV"
+    },
+    {
+      "album": {
         "name": "Nenorocit",
         "url": "https://open.spotify.com/album/5l6iTL0d57lLbhnu0BZFVG"
       },
@@ -7170,7 +7420,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 145877,
       "name": "New Woman",
       "url": "https://open.spotify.com/track/3tV2kA3fnXK49liNx0OrGb"
@@ -7573,6 +7823,24 @@
     },
     {
       "album": {
+        "name": "Nu m\u0103 las",
+        "url": "https://open.spotify.com/album/4RZ1hzaeg6YcuEvErCSHCN"
+      },
+      "artists": [
+        {
+          "name": "Lidia Buble",
+          "url": "https://open.spotify.com/artist/69JOH9w7UtJrKnbUpcW2gH"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165600,
+      "name": "Nu m\u0103 las",
+      "url": "https://open.spotify.com/track/4WsV2FUmAIvFc3n1rMjP0a"
+    },
+    {
+      "album": {
         "name": "P\u00e2n\u0103 la final \u0219i mai departe",
         "url": "https://open.spotify.com/album/0VTaNyrHW5Mw19x38zAQYQ"
       },
@@ -7924,7 +8192,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 172142,
       "name": "Oare m-ai iubi",
       "url": "https://open.spotify.com/track/5Iey9mQJs232fg3omEnaji"
@@ -8076,6 +8344,28 @@
       "duration_ms": 162065,
       "name": "OK",
       "url": "https://open.spotify.com/track/4o7Vzr1tJDqQSCr9iqW4KR"
+    },
+    {
+      "album": {
+        "name": "Omule, esti muritor",
+        "url": "https://open.spotify.com/album/7viSvjUTg4CCNdUlLBXAaE"
+      },
+      "artists": [
+        {
+          "name": "MIRA",
+          "url": "https://open.spotify.com/artist/2nMFC7hWK0haX8ilvRpb59"
+        },
+        {
+          "name": "Vescan",
+          "url": "https://open.spotify.com/artist/5V5qYIV17KGvP5vSMaoY4Y"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213975,
+      "name": "Omule, esti muritor",
+      "url": "https://open.spotify.com/track/469po3e4Zn7fQfDBCi6fnq"
     },
     {
       "album": {
@@ -8390,6 +8680,24 @@
       "duration_ms": 165333,
       "name": "Pic de dragoste",
       "url": "https://open.spotify.com/track/29OGyjHIQFU4wWmi9Aag12"
+    },
+    {
+      "album": {
+        "name": "Pic\u0103tura chinezeasc\u0103",
+        "url": "https://open.spotify.com/album/1eM9CGb5d8ymqhMtZ5Nyor"
+      },
+      "artists": [
+        {
+          "name": "Irina Rimes",
+          "url": "https://open.spotify.com/artist/1OQa8VMULlbmbFmDcdfBZj"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 291818,
+      "name": "Pic\u0103tura chinezeasc\u0103",
+      "url": "https://open.spotify.com/track/0fGFLZiZq254TEntlRzHLf"
     },
     {
       "album": {
@@ -8876,7 +9184,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 251762,
       "name": "P\u00e2n\u0103 C\u00e2nd Nu Te Iubeam",
       "url": "https://open.spotify.com/track/0IGB4Tqb9Kqut2mEVHEYvd"
@@ -9494,7 +9802,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 197996,
       "name": "Shiki Shiki Bam Bam",
       "url": "https://open.spotify.com/track/20pN11hNbVrTV7yIiQbAtF"
@@ -9548,7 +9856,7 @@
       ],
       "date_added": "2025-09-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 235191,
       "name": "Sincer",
       "url": "https://open.spotify.com/track/7MY9mrHBNXObVNd5N4uFAE"
@@ -10094,7 +10402,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-11",
+      "date_removed": null,
       "duration_ms": 176462,
       "name": "Talisman",
       "url": "https://open.spotify.com/track/5CGDUlffa87Q4WZsYVY7Bz"
@@ -10311,6 +10619,24 @@
     },
     {
       "album": {
+        "name": "The Way I Wanted",
+        "url": "https://open.spotify.com/album/73Jrsi51riqh9ODqzLv30J"
+      },
+      "artists": [
+        {
+          "name": "YGUANA",
+          "url": "https://open.spotify.com/artist/6LumHU8x4lK6LmGq7sanp7"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177692,
+      "name": "The Way I Wanted",
+      "url": "https://open.spotify.com/track/75paT8k5uubyInvTj8ozd4"
+    },
+    {
+      "album": {
         "name": "Think About Me",
         "url": "https://open.spotify.com/album/4UP49Ej1ATTxZ7DLilJAno"
       },
@@ -10496,7 +10822,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 132598,
       "name": "Treaba ta",
       "url": "https://open.spotify.com/track/423kazM8KihX6dK3efyQtH"
@@ -10872,7 +11198,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 249866,
       "name": "Va Fi O Zi",
       "url": "https://open.spotify.com/track/11FWSBH47B3nr5BoHERNL7"
@@ -10898,6 +11224,24 @@
       "duration_ms": 171721,
       "name": "VACAY",
       "url": "https://open.spotify.com/track/1CutUMtI4rkedIHL1An2ky"
+    },
+    {
+      "album": {
+        "name": "Vad cum o privesti",
+        "url": "https://open.spotify.com/album/6NYeqNLXUR0BN71gVaMzju"
+      },
+      "artists": [
+        {
+          "name": "Maia M\u0103l\u0103ncu\u0219",
+          "url": "https://open.spotify.com/artist/1eWX16Gl2i63vOyqfvUIFw"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205038,
+      "name": "Vad cum o privesti",
+      "url": "https://open.spotify.com/track/7oW0QemGxeZggSOk7FJ8tI"
     },
     {
       "album": {
@@ -11326,7 +11670,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 146320,
       "name": "V\u00e2nd O Inim\u0103",
       "url": "https://open.spotify.com/track/3ktBEzPk6zlzGan1izKsA5"
@@ -11678,6 +12022,24 @@
       "duration_ms": 185732,
       "name": "Z\u00e2mbe\u0219te",
       "url": "https://open.spotify.com/track/0vT1xGO41auK3VyI65IldA"
+    },
+    {
+      "album": {
+        "name": "\u00cembr\u0103\u021bi\u0219are",
+        "url": "https://open.spotify.com/album/6lcmHXTtSMP1iNy0zctyDW"
+      },
+      "artists": [
+        {
+          "name": "Feli",
+          "url": "https://open.spotify.com/artist/5ckrQzJjIPDPS6EM4V1nmX"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178043,
+      "name": "\u00cembr\u0103\u021bi\u0219are",
+      "url": "https://open.spotify.com/track/05iPcycSL3AsaLrYv0rQdM"
     },
     {
       "album": {

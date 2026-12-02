@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4DZAVUAwHMT.md) - [plain]
 
 > The UK's biggest rock playlist\. Cover: Kings of Leon
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,451,535 likes - 80 songs - 4 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,451,333 likes - 80 songs - 4 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4DZAVUAwHMT.md) - [plain]
 | 79 | [Let Me Die \(Curled In Your Arms\)](https://open.spotify.com/track/37NKZWPHvDqPTS85cl5t74) | [Tough Cookie](https://open.spotify.com/artist/7uLaDKp4v0Ne2AAJjJZ1ZQ) | [Let Me Die \(Curled In Your Arms\)](https://open.spotify.com/album/3ug7nkRQFoALUm5h8OcOn5) | 3:56 |
 | 80 | [Dare Me](https://open.spotify.com/track/7hXHa6zkI2g4UEe5LEN3fE) | [DIIV](https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd) | [ZIRP!](https://open.spotify.com/album/3HaXEC1Zfo0zM6OCqdpofT) | 4:03 |
 
-Snapshot ID: `AAAAAKmLhVUCtDXflr1qifBODhcKCM2y`
+Snapshot ID: `AAAAAEjy5bkwtJhxtDk2JGqDR2NdtsCz`

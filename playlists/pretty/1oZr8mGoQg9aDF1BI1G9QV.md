@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1oZr8mGoQg9aDF1BI1G9QV.md) - [plain]
 
 > Songs that are queer\. TO ME.
 
-[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 1 like - 34 songs - 1 hr 56 min
+[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 1 like - 35 songs - 2 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -42,5 +42,6 @@ pretty - [cumulative](/playlists/cumulative/1oZr8mGoQg9aDF1BI1G9QV.md) - [plain]
 | 32 | [Wearing Black](https://open.spotify.com/track/4uhwC8YZ0JIujAXQtML7Cm) | [Laura Jane Grace](https://open.spotify.com/artist/4yfPiAauSgUfyc4k4WtwM9) | [Adventure Club](https://open.spotify.com/album/03a7pTsqnal3eE7QuntVo9) | 3:00 |
 | 33 | [Butcheress](https://open.spotify.com/track/6NOM8JwiXQc0RuXCMOWuH5) | [Rabbitology](https://open.spotify.com/artist/5FHvHqIRjr9ePQ3B1kwoEO) | [Butcheress](https://open.spotify.com/album/5Ab3UY74alxyACczdMB5pc) | 4:10 |
 | 34 | [Puppet Loosely Strung](https://open.spotify.com/track/54zjAmM6zJoW8X0t8brP7u) | [The Correspondents](https://open.spotify.com/artist/3VvmUsYPzFheK2wJGKcXxp) | [Puppet Loosely Strung](https://open.spotify.com/album/7BxQVuQpjIgdJj8pkzq2ix) | 5:14 |
+| 35 | [Shoulder Song](https://open.spotify.com/track/0qp5lHiCnA5Ew2Dh1zfVjp) | [Victor Jones](https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD) | [The Construct](https://open.spotify.com/album/0J0iFQu0BFcAnBICa2mg7D) | 6:11 |
 
-Snapshot ID: `AAAAJoxmO6yT+ptx7KFOViL2VMDpO6bn`
+Snapshot ID: `AAAAJ1e8fAKBbUBlm730n+Gs6Xs1Q4xC`

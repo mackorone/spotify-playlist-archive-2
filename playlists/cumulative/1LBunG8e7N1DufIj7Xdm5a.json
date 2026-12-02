@@ -35983,6 +35983,24 @@
     },
     {
       "album": {
+        "name": "Ladies, Women and Girls",
+        "url": "https://open.spotify.com/album/29E1FezjXN4fitk4GE3eCq"
+      },
+      "artists": [
+        {
+          "name": "Bratmobile",
+          "url": "https://open.spotify.com/artist/3GTaO7e3uPaG0SJR7Hxy8L"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136880,
+      "name": "Gimme Brains",
+      "url": "https://open.spotify.com/track/0cakAafcP75ffXnF2PFsVa"
+    },
+    {
+      "album": {
         "name": "Gin tonic sulla neve",
         "url": "https://open.spotify.com/album/4YwMJVkYTmDr9EPjr3v6u3"
       },
@@ -72862,6 +72880,24 @@
       "duration_ms": 240979,
       "name": "run away",
       "url": "https://open.spotify.com/track/50JeCLOYeGSkZ1BfZVhDlW"
+    },
+    {
+      "album": {
+        "name": "Run For Your Life",
+        "url": "https://open.spotify.com/album/1cZrhJFjHlKEIfWbBQJ5oW"
+      },
+      "artists": [
+        {
+          "name": "Barrel Smoke",
+          "url": "https://open.spotify.com/artist/79SgkUb8r8C6sLwvSJs8xG"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228947,
+      "name": "Run For Your Life",
+      "url": "https://open.spotify.com/track/18EwDzxsmKfHA1xs4bZNWC"
     },
     {
       "album": {

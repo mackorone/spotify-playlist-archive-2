@@ -1,12 +1,12 @@
 {
   "description": "La banda sonora de tu orgullo. Foto: Hidrogenesse.",
-  "num_followers": 23001,
+  "num_followers": 22999,
   "original_name": "Glow Espa\u00f1a",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABE39KwuaYO861952ydNB9fm1muN",
+  "snapshot_id": "AAAAADnKr6JzRKTti8sNw+rFPrgXdOzK",
   "tracks": [
     {
       "added_at": "2026-11-10 09:36:55",
@@ -859,18 +859,26 @@
     {
       "added_at": "2026-11-10 09:36:55",
       "album": {
-        "name": "El presidente de la compa\u00f1\u00eda",
-        "url": "https://open.spotify.com/album/6mohE0cCMBlU25D7khdlML"
+        "name": "Ritmo de la noche",
+        "url": "https://open.spotify.com/album/5oqZ28bRnsIrp34g9VzL2B"
       },
       "artists": [
         {
-          "name": "Yoly Saa",
-          "url": "https://open.spotify.com/artist/599d8L6EF6XYR133olSRTW"
+          "name": "Sof\u00eda Cristo",
+          "url": "https://open.spotify.com/artist/1BVrVRzHPqy06rF8fA6MSU"
+        },
+        {
+          "name": "Roi Porto",
+          "url": "https://open.spotify.com/artist/7AVryYGZFMkBlsocjl6XzR"
+        },
+        {
+          "name": "Seiken",
+          "url": "https://open.spotify.com/artist/34f48dfVeUd5RbOnFVRKbd"
         }
       ],
-      "duration_ms": 164060,
-      "name": "El presidente de la compa\u00f1\u00eda",
-      "url": "https://open.spotify.com/track/6uzhRqGUJmpCD7h9DK1Xh8"
+      "duration_ms": 190086,
+      "name": "Ritmo de la noche",
+      "url": "https://open.spotify.com/track/5CnUSPfCLU0lpktXeSv6yo"
     }
   ],
   "unique_name": "Glow Espa\u00f1a",

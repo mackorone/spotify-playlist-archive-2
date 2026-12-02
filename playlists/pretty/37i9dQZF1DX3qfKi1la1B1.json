@@ -1,12 +1,12 @@
 {
   "description": "\u6df1\u591c\u306e\u8aad\u66f8\u3001\u304a\u9152\u3092\u98f2\u307f\u306a\u304c\u3089\u30cd\u30c3\u30c8\u30b5\u30fc\u30d5\u30a3\u30f3 ....\u305d\u3093\u306a\u30ea\u30e9\u30c3\u30af\u30b9\u30bf\u30a4\u30e0\u306e\u304a\u4f9b\u306b\u3002",
-  "num_followers": 126958,
+  "num_followers": 126961,
   "original_name": "Midnight Chill",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJGz3u3Y+gQnIaNVjivrq6kfasuy",
+  "snapshot_id": "AAAAAM2wGFp1Uoqf2z8VhiSTXM9SCCw7",
   "tracks": [
     {
       "added_at": "2026-11-06 09:54:19",
@@ -379,22 +379,6 @@
     {
       "added_at": "2026-06-12 13:48:34",
       "album": {
-        "name": "LEGEND",
-        "url": "https://open.spotify.com/album/0kRBs6M0VbrourQ6fYbCiJ"
-      },
-      "artists": [
-        {
-          "name": "John Legend",
-          "url": "https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t"
-        }
-      ],
-      "duration_ms": 168562,
-      "name": "Wonder Woman",
-      "url": "https://open.spotify.com/track/3BLWGYOcy1svvsBByeFxLh"
-    },
-    {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
         "name": "Cannot Be, Whatsoever",
         "url": "https://open.spotify.com/album/1KkBDNtkZDW8COUNKAWRPw"
       },
@@ -407,6 +391,22 @@
       "duration_ms": 202226,
       "name": "Birdcage",
       "url": "https://open.spotify.com/track/1ulB5740qjdSila4Vjnb7Z"
+    },
+    {
+      "added_at": "2026-06-12 13:48:34",
+      "album": {
+        "name": "LEGEND",
+        "url": "https://open.spotify.com/album/0kRBs6M0VbrourQ6fYbCiJ"
+      },
+      "artists": [
+        {
+          "name": "John Legend",
+          "url": "https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t"
+        }
+      ],
+      "duration_ms": 168562,
+      "name": "Wonder Woman",
+      "url": "https://open.spotify.com/track/3BLWGYOcy1svvsBByeFxLh"
     },
     {
       "added_at": "2026-07-09 15:00:36",
@@ -565,22 +565,6 @@
       "url": "https://open.spotify.com/track/1AS9YdkPrxVhSYd0RpommY"
     },
     {
-      "added_at": "2026-11-06 09:54:19",
-      "album": {
-        "name": "Galvarino",
-        "url": "https://open.spotify.com/album/4Yymz91W8frSAWj1eqOD0q"
-      },
-      "artists": [
-        {
-          "name": "Ciar\u00e1n",
-          "url": "https://open.spotify.com/artist/5HgoNOsxY7EPHk2MvsECfc"
-        }
-      ],
-      "duration_ms": 305448,
-      "name": "Galvarino",
-      "url": "https://open.spotify.com/track/4gjvW6WlvGgGGHE0PhfmJK"
-    },
-    {
       "added_at": "2026-06-12 13:48:34",
       "album": {
         "name": "Weird Goodbyes (feat. Bon Iver)",
@@ -599,6 +583,22 @@
       "duration_ms": 303173,
       "name": "Weird Goodbyes (feat. Bon Iver)",
       "url": "https://open.spotify.com/track/2NbS9E0ZZKAMJAppj8P53N"
+    },
+    {
+      "added_at": "2026-11-06 09:54:19",
+      "album": {
+        "name": "Galvarino",
+        "url": "https://open.spotify.com/album/4Yymz91W8frSAWj1eqOD0q"
+      },
+      "artists": [
+        {
+          "name": "Ciar\u00e1n",
+          "url": "https://open.spotify.com/artist/5HgoNOsxY7EPHk2MvsECfc"
+        }
+      ],
+      "duration_ms": 305448,
+      "name": "Galvarino",
+      "url": "https://open.spotify.com/track/4gjvW6WlvGgGGHE0PhfmJK"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -649,22 +649,6 @@
       "url": "https://open.spotify.com/track/2BN5ZMErVAhbEroB99b3no"
     },
     {
-      "added_at": "2026-07-31 05:16:07",
-      "album": {
-        "name": "K-Bar",
-        "url": "https://open.spotify.com/album/01k8CFJfaStbTxeNsVgN8C"
-      },
-      "artists": [
-        {
-          "name": "Ciar\u00e1n",
-          "url": "https://open.spotify.com/artist/5HgoNOsxY7EPHk2MvsECfc"
-        }
-      ],
-      "duration_ms": 213363,
-      "name": "K-Bar",
-      "url": "https://open.spotify.com/track/1RfA5fJ1ZTl7y13zB9nJeo"
-    },
-    {
       "added_at": "2026-06-12 13:48:34",
       "album": {
         "name": "Looking Back",
@@ -679,6 +663,22 @@
       "duration_ms": 235015,
       "name": "Looking Back",
       "url": "https://open.spotify.com/track/2mn34vDv40WpobWZzajy5q"
+    },
+    {
+      "added_at": "2026-07-31 05:16:07",
+      "album": {
+        "name": "K-Bar",
+        "url": "https://open.spotify.com/album/01k8CFJfaStbTxeNsVgN8C"
+      },
+      "artists": [
+        {
+          "name": "Ciar\u00e1n",
+          "url": "https://open.spotify.com/artist/5HgoNOsxY7EPHk2MvsECfc"
+        }
+      ],
+      "duration_ms": 213363,
+      "name": "K-Bar",
+      "url": "https://open.spotify.com/track/1RfA5fJ1ZTl7y13zB9nJeo"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -931,22 +931,6 @@
     {
       "added_at": "2026-06-12 13:48:34",
       "album": {
-        "name": "Green Light",
-        "url": "https://open.spotify.com/album/1C58yPdGxhkoCiXL0yuDXF"
-      },
-      "artists": [
-        {
-          "name": "Furui Riho",
-          "url": "https://open.spotify.com/artist/6OgsusVzVrkzCvbXpv6GWh"
-        }
-      ],
-      "duration_ms": 270484,
-      "name": "\u3067\u3053\u307c\u3053",
-      "url": "https://open.spotify.com/track/1Z9aXBfOBXrHOCRx5ZfdqH"
-    },
-    {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
         "name": "Chala (My Soul Is On A Loop)",
         "url": "https://open.spotify.com/album/5jKKCOqvjQl0bdJhN2gEh2"
       },
@@ -963,6 +947,22 @@
       "duration_ms": 162793,
       "name": "Chala (My Soul Is On A Loop)",
       "url": "https://open.spotify.com/track/2TidiXg42kktDIl8WhNPWk"
+    },
+    {
+      "added_at": "2026-06-12 13:48:34",
+      "album": {
+        "name": "Green Light",
+        "url": "https://open.spotify.com/album/1C58yPdGxhkoCiXL0yuDXF"
+      },
+      "artists": [
+        {
+          "name": "Furui Riho",
+          "url": "https://open.spotify.com/artist/6OgsusVzVrkzCvbXpv6GWh"
+        }
+      ],
+      "duration_ms": 270484,
+      "name": "\u3067\u3053\u307c\u3053",
+      "url": "https://open.spotify.com/track/1Z9aXBfOBXrHOCRx5ZfdqH"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -1023,6 +1023,22 @@
     {
       "added_at": "2026-06-12 13:48:34",
       "album": {
+        "name": "POP OUT!",
+        "url": "https://open.spotify.com/album/1VfpN0zgdLujwepllGpJVo"
+      },
+      "artists": [
+        {
+          "name": "First Love is Never Returned",
+          "url": "https://open.spotify.com/artist/5TSbFJ8iUw0NTXGU9cmasG"
+        }
+      ],
+      "duration_ms": 235142,
+      "name": "\u6ce1\u3068\u6587\u5b78",
+      "url": "https://open.spotify.com/track/5bnFfYJoLdQjS44T1UVOK6"
+    },
+    {
+      "added_at": "2026-06-12 13:48:34",
+      "album": {
         "name": "A Million More",
         "url": "https://open.spotify.com/album/00piYDmC0gNpC9g0zJcyeW"
       },
@@ -1039,18 +1055,18 @@
     {
       "added_at": "2026-06-12 13:48:34",
       "album": {
-        "name": "POP OUT!",
-        "url": "https://open.spotify.com/album/1VfpN0zgdLujwepllGpJVo"
+        "name": "June",
+        "url": "https://open.spotify.com/album/6z9vD1SjXdYOsteoGQhC6S"
       },
       "artists": [
         {
-          "name": "First Love is Never Returned",
-          "url": "https://open.spotify.com/artist/5TSbFJ8iUw0NTXGU9cmasG"
+          "name": "Yuga",
+          "url": "https://open.spotify.com/artist/2QPqMxppznwSxghh3R8WrT"
         }
       ],
-      "duration_ms": 235142,
-      "name": "\u6ce1\u3068\u6587\u5b78",
-      "url": "https://open.spotify.com/track/5bnFfYJoLdQjS44T1UVOK6"
+      "duration_ms": 218273,
+      "name": "June",
+      "url": "https://open.spotify.com/track/038GKUaUj8NzPOy29kwPCq"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -1071,22 +1087,6 @@
       "duration_ms": 224943,
       "name": "Boundary Rider",
       "url": "https://open.spotify.com/track/5w9XvpOBv2FviDF7lSV5Kb"
-    },
-    {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
-        "name": "June",
-        "url": "https://open.spotify.com/album/6z9vD1SjXdYOsteoGQhC6S"
-      },
-      "artists": [
-        {
-          "name": "Yuga",
-          "url": "https://open.spotify.com/artist/2QPqMxppznwSxghh3R8WrT"
-        }
-      ],
-      "duration_ms": 218273,
-      "name": "June",
-      "url": "https://open.spotify.com/track/038GKUaUj8NzPOy29kwPCq"
     },
     {
       "added_at": "2026-11-06 09:54:19",
@@ -1155,22 +1155,6 @@
     {
       "added_at": "2026-06-12 13:48:34",
       "album": {
-        "name": "Quicksand",
-        "url": "https://open.spotify.com/album/7dyuNqSWAptyjwzRVzCiOI"
-      },
-      "artists": [
-        {
-          "name": "Bialystocks",
-          "url": "https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe"
-        }
-      ],
-      "duration_ms": 225720,
-      "name": "\u306f\u3060\u304b\u306e\u3086\u3081",
-      "url": "https://open.spotify.com/track/2NTZPgc5SLsKQX8VzypAh6"
-    },
-    {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
         "name": "The Neighborhood",
         "url": "https://open.spotify.com/album/0G3mBgdPScjga7vIe6t5Nv"
       },
@@ -1183,6 +1167,22 @@
       "duration_ms": 100747,
       "name": "NEIGHBORHOOD",
       "url": "https://open.spotify.com/track/7pF5IwjIYwsxTmXnGq1Orn"
+    },
+    {
+      "added_at": "2026-06-12 13:48:34",
+      "album": {
+        "name": "Quicksand",
+        "url": "https://open.spotify.com/album/7dyuNqSWAptyjwzRVzCiOI"
+      },
+      "artists": [
+        {
+          "name": "Bialystocks",
+          "url": "https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe"
+        }
+      ],
+      "duration_ms": 225720,
+      "name": "\u306f\u3060\u304b\u306e\u3086\u3081",
+      "url": "https://open.spotify.com/track/2NTZPgc5SLsKQX8VzypAh6"
     },
     {
       "added_at": "2026-11-06 09:54:19",
@@ -1243,18 +1243,34 @@
     {
       "added_at": "2026-11-06 09:54:19",
       "album": {
-        "name": "Hidden in Pieces: Live",
-        "url": "https://open.spotify.com/album/33RxgeDivyHENGrw5RvHV3"
+        "name": "Speck of Dust",
+        "url": "https://open.spotify.com/album/2McWTAYPXg9FJkYJrIBO4h"
       },
       "artists": [
         {
-          "name": "Yeah Yeah Yeahs",
-          "url": "https://open.spotify.com/artist/3TNt4aUIxgfy9aoaft5Jj2"
+          "name": "Foon",
+          "url": "https://open.spotify.com/artist/5EIOF2u4SZ1l51AOpm2rhg"
         }
       ],
-      "duration_ms": 311453,
-      "name": "Blacktop - Sonic Ranch",
-      "url": "https://open.spotify.com/track/5OcB5NNHCcE51Zz1KGZc1b"
+      "duration_ms": 186000,
+      "name": "Speck of Dust",
+      "url": "https://open.spotify.com/track/0k4lLCCM9eIM6hAtCWL2kk"
+    },
+    {
+      "added_at": "2026-06-12 13:48:34",
+      "album": {
+        "name": "PHANTOM BRICKWORKS (LP II)",
+        "url": "https://open.spotify.com/album/1GJ2vLnz8Tz8bdyjORnUCt"
+      },
+      "artists": [
+        {
+          "name": "Bibio",
+          "url": "https://open.spotify.com/artist/0qzzGu8qpbXYpzgV52wOFT"
+        }
+      ],
+      "duration_ms": 325320,
+      "name": "DOROTHEA\u2019S BED",
+      "url": "https://open.spotify.com/track/54vTE49dv8MDAz0yE2e4Ja"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -1285,36 +1301,20 @@
       "url": "https://open.spotify.com/track/2gwPSato3oB35bIgtqmlz4"
     },
     {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
-        "name": "PHANTOM BRICKWORKS (LP II)",
-        "url": "https://open.spotify.com/album/1GJ2vLnz8Tz8bdyjORnUCt"
-      },
-      "artists": [
-        {
-          "name": "Bibio",
-          "url": "https://open.spotify.com/artist/0qzzGu8qpbXYpzgV52wOFT"
-        }
-      ],
-      "duration_ms": 325320,
-      "name": "DOROTHEA\u2019S BED",
-      "url": "https://open.spotify.com/track/54vTE49dv8MDAz0yE2e4Ja"
-    },
-    {
       "added_at": "2026-11-06 09:54:19",
       "album": {
-        "name": "Speck of Dust",
-        "url": "https://open.spotify.com/album/2McWTAYPXg9FJkYJrIBO4h"
+        "name": "Hidden in Pieces: Live",
+        "url": "https://open.spotify.com/album/33RxgeDivyHENGrw5RvHV3"
       },
       "artists": [
         {
-          "name": "Foon",
-          "url": "https://open.spotify.com/artist/5EIOF2u4SZ1l51AOpm2rhg"
+          "name": "Yeah Yeah Yeahs",
+          "url": "https://open.spotify.com/artist/3TNt4aUIxgfy9aoaft5Jj2"
         }
       ],
-      "duration_ms": 186000,
-      "name": "Speck of Dust",
-      "url": "https://open.spotify.com/track/0k4lLCCM9eIM6hAtCWL2kk"
+      "duration_ms": 311453,
+      "name": "Blacktop - Sonic Ranch",
+      "url": "https://open.spotify.com/track/5OcB5NNHCcE51Zz1KGZc1b"
     },
     {
       "added_at": "2026-06-12 13:48:34",

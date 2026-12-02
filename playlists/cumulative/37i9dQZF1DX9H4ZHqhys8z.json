@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "\u0393\u03b9\u03bf\u03c1\u03c4\u03ac\u03b6\u03bf\u03bd\u03c4\u03b1\u03c2 5 \u03a7\u03c1\u03cc\u03bd\u03b9\u03b1 EQUAL. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Katerina",
+  "description": "\u0391\u03bd\u03b1\u03ba\u03ac\u03bb\u03c5\u03c8\u03b5 \u03ba\u03bf\u03bc\u03bc\u03ac\u03c4\u03b9\u03b1 \u0395\u03bb\u03bb\u03b7\u03bd\u03af\u03b4\u03c9\u03bd \u03b5\u03c1\u03bc\u03b7\u03bd\u03b5\u03c5\u03c4\u03c1\u03b9\u03ce\u03bd \u03cc\u03c0\u03c9\u03c2 \u03c4\u03b1 \u03b5\u03c0\u03ad\u03bb\u03b5\u03be\u03b1\u03bd \u03bf\u03b9 editors \u03bc\u03b1\u03c2. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Katerina",
   "name": "EQUAL Greece",
   "tracks": [
     {
@@ -423,6 +423,28 @@
     },
     {
       "album": {
+        "name": "Adiorthotos",
+        "url": "https://open.spotify.com/album/3jQEtxcw4c5QmYI9kGbxyk"
+      },
+      "artists": [
+        {
+          "name": "Faye Theochari",
+          "url": "https://open.spotify.com/artist/79HZGZHerrrMToNhdAwLh9"
+        },
+        {
+          "name": "Foivos",
+          "url": "https://open.spotify.com/artist/3ppjSilJ2mCYvCq2iiU1Vn"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211025,
+      "name": "Adiorthotos",
+      "url": "https://open.spotify.com/track/7KOsX2H19jckLiiJSsQxoh"
+    },
+    {
+      "album": {
         "name": "ADYNAMIA",
         "url": "https://open.spotify.com/album/19RlrgfuCQrwTsZwSCVEBZ"
       },
@@ -504,6 +526,28 @@
       "duration_ms": 156000,
       "name": "Aerostato",
       "url": "https://open.spotify.com/track/07lEWtE1uxsemPgkBmQx6I"
+    },
+    {
+      "album": {
+        "name": "Afieromeno 2026",
+        "url": "https://open.spotify.com/album/55dd86cjXNvUIIGJihWGi6"
+      },
+      "artists": [
+        {
+          "name": "KIANNA",
+          "url": "https://open.spotify.com/artist/4fTmQzW49oi5GGJOpPjuNy"
+        },
+        {
+          "name": "WEF",
+          "url": "https://open.spotify.com/artist/1rgsAZViUkswdVw05YiCWJ"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199200,
+      "name": "Afieromeno 2026",
+      "url": "https://open.spotify.com/track/3bkoPLk28pivjBAfFjLR1M"
     },
     {
       "album": {
@@ -976,7 +1020,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 170956,
       "name": "Alfavitos",
       "url": "https://open.spotify.com/track/0zlFCeGm9KhoYA3wVblgYM"
@@ -2960,7 +3004,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 162020,
       "name": "Baby Dopamine",
       "url": "https://open.spotify.com/track/7CaUJD3n3BJxWkWmIbaJqV"
@@ -3122,7 +3166,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 165104,
       "name": "Belinda",
       "url": "https://open.spotify.com/track/1rs2lOYfBKNW5OCpeTIiVf"
@@ -3162,6 +3206,32 @@
       "duration_ms": 225484,
       "name": "Between Us (Nothing Ever Happened)",
       "url": "https://open.spotify.com/track/6IbguncLPTwhJZOsiQp77z"
+    },
+    {
+      "album": {
+        "name": "BEYONC\u00c9",
+        "url": "https://open.spotify.com/album/3JysBTsuV4EYp6pX6U4PT0"
+      },
+      "artists": [
+        {
+          "name": "LILA",
+          "url": "https://open.spotify.com/artist/69EosSfMcqIxCMw7VeVPVC"
+        },
+        {
+          "name": "Sin Laurent",
+          "url": "https://open.spotify.com/artist/6OBgaDVTONTa4rkGpE7sVE"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159849,
+      "name": "BEYONC\u00c9",
+      "url": "https://open.spotify.com/track/1Xg8TwV1fuooICDTuOA9fN"
     },
     {
       "album": {
@@ -3493,6 +3563,24 @@
     },
     {
       "album": {
+        "name": "Celebrity",
+        "url": "https://open.spotify.com/album/17cIigbMzSl4VyGvvjv8lK"
+      },
+      "artists": [
+        {
+          "name": "Josephine",
+          "url": "https://open.spotify.com/artist/1fAotS2jUxpI8bnIxd5cIR"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150500,
+      "name": "Celebrity",
+      "url": "https://open.spotify.com/track/3S4yeDedGm9HAUpVMYjLrF"
+    },
+    {
+      "album": {
         "name": "Chameni Omorfia",
         "url": "https://open.spotify.com/album/7oumOEBpuxt9aHxRfHkCcj"
       },
@@ -3784,7 +3872,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 179832,
       "name": "Dahtilidi",
       "url": "https://open.spotify.com/track/3quJQM5K6KANsLnr0X78qB"
@@ -4014,6 +4102,24 @@
       "duration_ms": 240976,
       "name": "De Se Pira",
       "url": "https://open.spotify.com/track/2bX2nk7nobHcReUsqiAJoq"
+    },
+    {
+      "album": {
+        "name": "De Sou To 'Ha",
+        "url": "https://open.spotify.com/album/7yjpki3Jf9FcDaxGWJ0d9k"
+      },
+      "artists": [
+        {
+          "name": "Nicole Saravakou",
+          "url": "https://open.spotify.com/artist/6YWoDV05GqDoeuaFUDzqzH"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195456,
+      "name": "De Sou To 'Ha",
+      "url": "https://open.spotify.com/track/1fzixBTQvDxEQNkQeUJtcU"
     },
     {
       "album": {
@@ -4314,7 +4420,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 215215,
       "name": "Den Palevetai",
       "url": "https://open.spotify.com/track/1cQY9sIjqhkjWZXw9rYhHA"
@@ -4406,7 +4512,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 178083,
       "name": "Derbenterisa",
       "url": "https://open.spotify.com/track/3Q5azGGp0IK5epMp2y0n2X"
@@ -5290,7 +5396,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 287327,
       "name": "Ego Ki Esy (Ta Logia Einai Peritta)",
       "url": "https://open.spotify.com/track/4qBGBgpTm322E6UgH8O7Fn"
@@ -6520,7 +6626,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 217040,
       "name": "Epitelous Megalosa",
       "url": "https://open.spotify.com/track/1sxdrqXCbuPfU1FpebtgmT"
@@ -7205,6 +7311,28 @@
     },
     {
       "album": {
+        "name": "Fire and Snow",
+        "url": "https://open.spotify.com/album/3McaC8V2UlWGKuSf4LGAGA"
+      },
+      "artists": [
+        {
+          "name": "Elena Tsagrinou",
+          "url": "https://open.spotify.com/artist/4TgsxeFPNtkZ5lneq9AceU"
+        },
+        {
+          "name": "Otilia",
+          "url": "https://open.spotify.com/artist/6RQDTlies3nrNDJwXvbBZT"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153157,
+      "name": "Fire and Snow",
+      "url": "https://open.spotify.com/track/1cigP0XcBlkYdP5gUHh4VQ"
+    },
+    {
+      "album": {
         "name": "Flert",
         "url": "https://open.spotify.com/album/0PuaHhrsJ0TkkWYad8MB8b"
       },
@@ -7682,6 +7810,24 @@
       "duration_ms": 192173,
       "name": "Fteme",
       "url": "https://open.spotify.com/track/52RxeXpSkx8Z3Wit9zM3BR"
+    },
+    {
+      "album": {
+        "name": "Fthinoporo",
+        "url": "https://open.spotify.com/album/6VEgDbN7Q3mRR88qfKhMMM"
+      },
+      "artists": [
+        {
+          "name": "Magda Varoucha",
+          "url": "https://open.spotify.com/artist/5Mw4GzF9beZH7rq1If4CxC"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183171,
+      "name": "Fthinoporo",
+      "url": "https://open.spotify.com/track/1KOQmnJuGcjU4BDsWRFmd5"
     },
     {
       "album": {
@@ -8651,6 +8797,24 @@
     },
     {
       "album": {
+        "name": "Gynaika Apo Sidero",
+        "url": "https://open.spotify.com/album/3DGTTOY7HrN7kUCrpMBPht"
+      },
+      "artists": [
+        {
+          "name": "Eleana Papaioannou",
+          "url": "https://open.spotify.com/artist/5TN0zTaAGlqLMH2LJw3gyt"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224451,
+      "name": "Gynaika Apo Sidero",
+      "url": "https://open.spotify.com/track/39JzqiVwO07QMjS6tkXK1H"
+    },
+    {
+      "album": {
         "name": "Gynaikes Eimaste",
         "url": "https://open.spotify.com/album/0b9E96EhO9shesn3QhyyNP"
       },
@@ -8794,7 +8958,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 212771,
       "name": "H Mixani",
       "url": "https://open.spotify.com/track/1dbdyTtxIMDWXSQNiTEdP7"
@@ -8980,7 +9144,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 110068,
       "name": "HEPPY BIRDAY",
       "url": "https://open.spotify.com/track/6vsnF8ZagTAaX3C7uCtMx6"
@@ -10246,7 +10410,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 176750,
       "name": "KALSON SKISMENA",
       "url": "https://open.spotify.com/track/5JF1lgvgGvO4XtOJrBEHOb"
@@ -10282,7 +10446,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 157733,
       "name": "KANE",
       "url": "https://open.spotify.com/track/2PANLwx17QYSbdxyY4Ysy2"
@@ -11342,6 +11506,24 @@
       "duration_ms": 164912,
       "name": "Kontra Paidi",
       "url": "https://open.spotify.com/track/25Y7pAip2rT44HKg37z7or"
+    },
+    {
+      "album": {
+        "name": "Erotas Einai",
+        "url": "https://open.spotify.com/album/1KU8Q3knfYk9Lni62LrjZ5"
+      },
+      "artists": [
+        {
+          "name": "Anastasia",
+          "url": "https://open.spotify.com/artist/2FTua3TeIGnmQQrN80DinP"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221444,
+      "name": "Kopse Me Sta Dio",
+      "url": "https://open.spotify.com/track/0KUyVQyobl1khfBp11qixe"
     },
     {
       "album": {
@@ -13595,6 +13777,32 @@
     },
     {
       "album": {
+        "name": "Mi Me Krineis",
+        "url": "https://open.spotify.com/album/7tkFr3BiFF9BCjHJUzIrU2"
+      },
+      "artists": [
+        {
+          "name": "Natassa Bofiliou",
+          "url": "https://open.spotify.com/artist/3ujPrFnLXVgRRelOhW1E2t"
+        },
+        {
+          "name": "Themis Karamouratidis",
+          "url": "https://open.spotify.com/artist/0EIcylomMbDZeLPBCy1z3b"
+        },
+        {
+          "name": "Gerasimos Evangelatos",
+          "url": "https://open.spotify.com/artist/3FOcz0CoQjXRhfnKLqrXQq"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191980,
+      "name": "Mi Me Krineis",
+      "url": "https://open.spotify.com/track/3TXFtFkqcJboh79MMDwgR7"
+    },
+    {
+      "album": {
         "name": "Mi Milas",
         "url": "https://open.spotify.com/album/4QRjhM7jDsfWukybZStXEX"
       },
@@ -13668,6 +13876,24 @@
       "duration_ms": 160000,
       "name": "Mi Mou Peis",
       "url": "https://open.spotify.com/track/0CqtgrFcL4U0IbLg24raCO"
+    },
+    {
+      "album": {
+        "name": "Mi Mou Tilefoneis",
+        "url": "https://open.spotify.com/album/5s0iGcVs2xV5eGJegMgI3b"
+      },
+      "artists": [
+        {
+          "name": "Eleonora Zouganeli",
+          "url": "https://open.spotify.com/artist/0vLoXqcGEpgOgmCYshRsKt"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205611,
+      "name": "Mi Mou Tilefoneis",
+      "url": "https://open.spotify.com/track/2Jby2lI73k629HYWxMmEYl"
     },
     {
       "album": {
@@ -13788,7 +14014,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 176623,
       "name": "Mia Gynaika",
       "url": "https://open.spotify.com/track/4OOQEi6f8q2AyUeCP9p69i"
@@ -14140,6 +14366,24 @@
       "duration_ms": 298133,
       "name": "Min Psahnis Tin Agapi",
       "url": "https://open.spotify.com/track/4baj58kPgeF2QFIx4xQgjW"
+    },
+    {
+      "album": {
+        "name": "Min To Pezeis Trelitsa",
+        "url": "https://open.spotify.com/album/2s2wIc0fTWa0kss29xDy8m"
+      },
+      "artists": [
+        {
+          "name": "Kelly Kelekidou",
+          "url": "https://open.spotify.com/artist/6Q82RybMiymldGwcP6Al2M"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150937,
+      "name": "Min To Pezeis Trelitsa",
+      "url": "https://open.spotify.com/track/68Mw0VY4cdJP0HaV2fsmkH"
     },
     {
       "album": {
@@ -15010,7 +15254,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 250334,
       "name": "Narkopedio",
       "url": "https://open.spotify.com/track/1EqJ8ge6dlxx7vtIUjg5Mu"
@@ -16730,7 +16974,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 233406,
       "name": "Oxi Giati",
       "url": "https://open.spotify.com/track/7uQ9eH88v18BAlugjw5TtK"
@@ -17261,6 +17505,24 @@
     },
     {
       "album": {
+        "name": "Parata Ton",
+        "url": "https://open.spotify.com/album/7xhU3GqY9wGk7fA1goUOwF"
+      },
+      "artists": [
+        {
+          "name": "Konnie Metaxa",
+          "url": "https://open.spotify.com/artist/0GfvPNhmQLzmbqHYZfoyos"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195365,
+      "name": "Parata Ton",
+      "url": "https://open.spotify.com/track/7yxwFfyn2LhPEYbkK0rbNK"
+    },
+    {
+      "album": {
         "name": "Parathyri",
         "url": "https://open.spotify.com/album/2HXhjjEj1lsAbbcJBC90yi"
       },
@@ -17458,6 +17720,32 @@
       "duration_ms": 201602,
       "name": "Pausipona",
       "url": "https://open.spotify.com/track/6yo6cqulqLF4BKo3Hewpd6"
+    },
+    {
+      "album": {
+        "name": "Pera Sto Gialo",
+        "url": "https://open.spotify.com/album/79dOpvrge6rWJrsYI3ft81"
+      },
+      "artists": [
+        {
+          "name": "Klavdia",
+          "url": "https://open.spotify.com/artist/4JRInaGyykK9dRIaymPxJq"
+        },
+        {
+          "name": "Yiannis Kotsiras",
+          "url": "https://open.spotify.com/artist/6waWR57xXsgtWztHX1v8TB"
+        },
+        {
+          "name": "ARCADE",
+          "url": "https://open.spotify.com/artist/565UjtVObRIa1hdNFUJajr"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216220,
+      "name": "Pera Sto Gialo",
+      "url": "https://open.spotify.com/track/6sWTu1azTT0iNdWqI0yuiB"
     },
     {
       "album": {
@@ -19100,6 +19388,24 @@
     {
       "album": {
         "name": "Red Flag",
+        "url": "https://open.spotify.com/album/2iylwfUKj1OcFnxZwIP8gR"
+      },
+      "artists": [
+        {
+          "name": "Idra Kayne",
+          "url": "https://open.spotify.com/artist/5QaPbSOKGPnmhD0a57sFgz"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186885,
+      "name": "Red Flag",
+      "url": "https://open.spotify.com/track/6t2bWbxrIUCBaOierQSigb"
+    },
+    {
+      "album": {
+        "name": "Red Flag",
         "url": "https://open.spotify.com/album/0hVdaHZHl9WoFnSGCDg2JQ"
       },
       "artists": [
@@ -20429,6 +20735,28 @@
     },
     {
       "album": {
+        "name": "So Sexy",
+        "url": "https://open.spotify.com/album/5mAXg6Zf1K4a6xH5JQFcRc"
+      },
+      "artists": [
+        {
+          "name": "Eleni Foureira",
+          "url": "https://open.spotify.com/artist/39E15l8zeCDYpSZwFNX4G2"
+        },
+        {
+          "name": "ARCADE",
+          "url": "https://open.spotify.com/artist/565UjtVObRIa1hdNFUJajr"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179047,
+      "name": "So Sexy",
+      "url": "https://open.spotify.com/track/7HdGDJZU94wGFFmTyr0YBu"
+    },
+    {
+      "album": {
         "name": "So Sure",
         "url": "https://open.spotify.com/album/1DM7EPy4TLWlMNsQA3qTdP"
       },
@@ -20945,6 +21273,28 @@
     },
     {
       "album": {
+        "name": "Sto Adeio Mou Paketo",
+        "url": "https://open.spotify.com/album/0xxwttEomg1jeGxlIgTEIN"
+      },
+      "artists": [
+        {
+          "name": "Violeta Ikari",
+          "url": "https://open.spotify.com/artist/0DO5J5jEP71YYDS3MLU0fm"
+        },
+        {
+          "name": "Manolis Androulidakis",
+          "url": "https://open.spotify.com/artist/58bn4ZhwCIo8fTvlOY7kVw"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238649,
+      "name": "Sto Adeio Mou Paketo",
+      "url": "https://open.spotify.com/track/35CaxdY9CtSXVRayvlfQud"
+    },
+    {
+      "album": {
         "name": "Sto Liknisma Sou",
         "url": "https://open.spotify.com/album/6AFTdy6dDBn0UBHqbzdePd"
       },
@@ -20960,7 +21310,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 232616,
       "name": "Sto Liknisma Sou",
       "url": "https://open.spotify.com/track/0QYH7HTck1ERncYeCdWB95"
@@ -23004,7 +23354,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 205200,
       "name": "Tipota Den Einai Kseno",
       "url": "https://open.spotify.com/track/37WmdFb0VUElr40ecjAOL9"
@@ -23147,6 +23497,28 @@
     },
     {
       "album": {
+        "name": "To Akordeon",
+        "url": "https://open.spotify.com/album/52GAbzvhP2ksXbXjXFMmzN"
+      },
+      "artists": [
+        {
+          "name": "Ioulia Karapataki",
+          "url": "https://open.spotify.com/artist/6I62lkqyy7npSxNWgjQtwG"
+        },
+        {
+          "name": "Konstantinos Michalakis",
+          "url": "https://open.spotify.com/artist/2YVT34JIVBWZdaiOJnlT7E"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215669,
+      "name": "To Akordeon",
+      "url": "https://open.spotify.com/track/3B0ho2uQ2xHsqAWcOzXUSD"
+    },
+    {
+      "album": {
         "name": "To Ax",
         "url": "https://open.spotify.com/album/2RyW2jCLHQKZlOIGjM080m"
       },
@@ -23256,7 +23628,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 172913,
       "name": "To Eidolo Sou",
       "url": "https://open.spotify.com/track/3yVT1Z7AlCxCpxnM9Q70zG"
@@ -23384,6 +23756,28 @@
       "duration_ms": 232493,
       "name": "To Giasemi",
       "url": "https://open.spotify.com/track/73YeT5ElQL8Az6vvkOH8R8"
+    },
+    {
+      "album": {
+        "name": "To Gramma",
+        "url": "https://open.spotify.com/album/1QmoAhTmd9dkMsKb6Yy3IT"
+      },
+      "artists": [
+        {
+          "name": "Ioulia Kallimani",
+          "url": "https://open.spotify.com/artist/6HsM9NbNIunWMEFLOk4d9p"
+        },
+        {
+          "name": "Michael Touratzidis",
+          "url": "https://open.spotify.com/artist/5dwadtCk3MY582FXpBAHwz"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168552,
+      "name": "To Gramma",
+      "url": "https://open.spotify.com/track/779ZHFhxbhqYEkLks35Rnq"
     },
     {
       "album": {
@@ -23544,7 +23938,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 196304,
       "name": "To Nazi Mou",
       "url": "https://open.spotify.com/track/37o6rCOujqTH7p2Gwo7Bk1"
@@ -23790,7 +24184,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 224277,
       "name": "To Thema Einai (Ti Tolmas Na Theleis)",
       "url": "https://open.spotify.com/track/31IRuT1IYYcjUzhSAVfVI7"
@@ -25872,6 +26266,24 @@
       "duration_ms": 195200,
       "name": "\u0392\u03ac\u03bb\u03b9\u03b1 \u039a\u03ac\u03bb\u03bd\u03c4\u03b1",
       "url": "https://open.spotify.com/track/0ayIxaIsoRcWyPKWq1tAnu"
+    },
+    {
+      "album": {
+        "name": "Bring Your Trauma",
+        "url": "https://open.spotify.com/album/70GGQuOHSDojCuNM4fdPQl"
+      },
+      "artists": [
+        {
+          "name": "Katerine Duska",
+          "url": "https://open.spotify.com/artist/40tNdcLMkz7RoHcykLSNwB"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149194,
+      "name": "\u0395motional Domination",
+      "url": "https://open.spotify.com/track/6Z0ir4lMEq5RPSIpWKHDQG"
     },
     {
       "album": {

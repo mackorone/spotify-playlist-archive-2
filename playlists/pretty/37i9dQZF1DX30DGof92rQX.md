@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30DGof92rQX.md) - [plain]
 
 > Latest Pakistani pop releases\. Like this? Listen to the Pop hits in <a href="https://open.spotify.com/playlist/37i9dQZF1DWZj47aylvVUN?si=3569b01a867d4b2b"> Pakistani Pop</a>\. Cover \- Umair Butt, Belaal, Sameen Khawaja
 
-[Spotify](https://open.spotify.com/user/spotify) - 22,828 likes - 123 songs - 6 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 22,836 likes - 123 songs - 6 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -132,4 +132,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30DGof92rQX.md) - [plain]
 | 122 | [Safar](https://open.spotify.com/track/0AZHKTHRkXb6vqlMLCRIPK) | [Ali & Shjr](https://open.spotify.com/artist/7GquqOIWZX7FNjsUYNjOKy), [Ali Raza](https://open.spotify.com/artist/2URzIJH7QfPgMAEPErd0cC), [Shajjar Hussain](https://open.spotify.com/artist/485dW6YyuxW3kpnWmuFnnv) | [Safar](https://open.spotify.com/album/38icgEx9IQbU28PkpQJ53b) | 3:16 |
 | 123 | [KI PUCHDAYO HAAL](https://open.spotify.com/track/51rqniG4m0cj89sXVGlhJg) | [Hadiqa Kiani](https://open.spotify.com/artist/24X1z32aFn59XU4P9Vh9gP), [Eva Kiani](https://open.spotify.com/artist/2lrNfXqnO9VqzjP877cr7y), [Irfan Kiani](https://open.spotify.com/artist/2teLdH2FDJgQB0jVogC46q) | [KI PUCHDAYO HAAL](https://open.spotify.com/album/4z5GsKGr2BUsQknPAap0Ig) | 5:53 |
 
-Snapshot ID: `AAAAAPGBJbaNsZWjL97WLxcGyBP4EBIE`
+Snapshot ID: `AAAAAIhHex+LdG+bXhIP1TFPgOcQdiTP`

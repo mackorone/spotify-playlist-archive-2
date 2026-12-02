@@ -2030,7 +2030,7 @@
       ],
       "date_added": "2022-09-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 274026,
       "name": "All for You",
       "url": "https://open.spotify.com/track/3JyEmaZmPsuIvFivnwN22k"
@@ -2580,7 +2580,7 @@
       ],
       "date_added": "2026-04-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 299389,
       "name": "Ama Baffalo Nama Elephant",
       "url": "https://open.spotify.com/track/0CyUpyCXdfg3j3aeNefnvE"
@@ -11124,7 +11124,7 @@
       ],
       "date_added": "2026-06-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 283582,
       "name": "Chocolate Gaga",
       "url": "https://open.spotify.com/track/0sz5lMk2ifLqcbqHTFVLeC"
@@ -11986,7 +11986,7 @@
       ],
       "date_added": "2026-07-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 252652,
       "name": "Commander",
       "url": "https://open.spotify.com/track/6PETjry7SA70CzGLjy9ePR"
@@ -13030,7 +13030,7 @@
       ],
       "date_added": "2024-05-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 372320,
       "name": "Dandelion",
       "url": "https://open.spotify.com/track/4gOXXoIOkur9FZsRpReV9x"
@@ -17424,7 +17424,7 @@
       ],
       "date_added": "2026-05-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 411428,
       "name": "Everybody Wanna Be In Love",
       "url": "https://open.spotify.com/track/6c4MbGlY1XHjnHuF2HeZUX"
@@ -30530,7 +30530,7 @@
       ],
       "date_added": "2026-10-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-14",
+      "date_removed": null,
       "duration_ms": 332447,
       "name": "Khanyisa",
       "url": "https://open.spotify.com/track/3GsPtcvp0lpkBwoiFVnoN5"
@@ -33956,7 +33956,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 475763,
       "name": "Lomhlaba (feat. Nobuhle)",
       "url": "https://open.spotify.com/track/7rQ07dU4g2HFcRlj5jX8xV"
@@ -35132,7 +35132,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 266666,
       "name": "Macheleni",
       "url": "https://open.spotify.com/track/1OxylTR62SMRiHI3zsWRD8"
@@ -48058,7 +48058,7 @@
       ],
       "date_added": "2025-10-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 219743,
       "name": "Raindance (feat. Tems)",
       "url": "https://open.spotify.com/track/3oTuTpF1F3A7rEC6RKsMRz"
@@ -50822,7 +50822,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 286944,
       "name": "Seanamarena (feat. Prince Benza)",
       "url": "https://open.spotify.com/track/3Cwd4tkBaTbpqzuFGL8A3B"
@@ -51140,7 +51140,7 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 278073,
       "name": "Sekuzolunga Mama",
       "url": "https://open.spotify.com/track/6W8CWNHx5yktT9EPIPBYFR"
@@ -56418,7 +56418,7 @@
       ],
       "date_added": "2021-06-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 195373,
       "name": "Sure Thing",
       "url": "https://open.spotify.com/track/0JXXNGljqupsJaZsgSbMZV"
@@ -57360,7 +57360,7 @@
       ],
       "date_added": "2026-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 220264,
       "name": "Thando lwathola kabi (feat. KaMaphanga & Yolokazi)",
       "url": "https://open.spotify.com/track/3YsFaC4312p9Zu3CoRg2Eo"
@@ -57684,6 +57684,32 @@
       "duration_ms": 164000,
       "name": "The Business",
       "url": "https://open.spotify.com/track/6f3Slt0GbA2bPZlz0aIFXN"
+    },
+    {
+      "album": {
+        "name": "The Chant (Deep Grove)",
+        "url": "https://open.spotify.com/album/5U2tAp7xuKiYudtNeEq9LV"
+      },
+      "artists": [
+        {
+          "name": "CalebX",
+          "url": "https://open.spotify.com/artist/4DWfKYzfyjWyiUiQKvUG7W"
+        },
+        {
+          "name": "Inter B & Draad",
+          "url": "https://open.spotify.com/artist/0Hf0OBTv0Ly6zhQDM0m7bn"
+        },
+        {
+          "name": "Jay Music",
+          "url": "https://open.spotify.com/artist/7AE6YSdoxlOzzW4kaYcNdi"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 385767,
+      "name": "The Chant (Deep Grove)",
+      "url": "https://open.spotify.com/track/5Gj90uUP0zovXPkW5Ziu8V"
     },
     {
       "album": {
@@ -64654,7 +64680,7 @@
       ],
       "date_added": "2026-05-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 277629,
       "name": "Vuma",
       "url": "https://open.spotify.com/track/7csqXkDbGhTXVNqGFmbwUa"

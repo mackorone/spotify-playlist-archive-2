@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0e5BFIQWSDG.md) - [plain]
 
 > Οι μεγαλύτερες επιτυχίες του σήμερα και του αύριο, επιλεγμένες από την ομάδα μας\. Εξώφυλλο: Bres
 
-[Spotify](https://open.spotify.com/user/spotify) - 286,463 likes - 50 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 286,397 likes - 50 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0e5BFIQWSDG.md) - [plain]
 | 49 | [LIGO AKOMA](https://open.spotify.com/track/5QXZy0LU1kNhi9TAus1nVP) | [Kidd](https://open.spotify.com/artist/1RqOmrtivmvKrfBO81j1ou), [Likeboss](https://open.spotify.com/artist/5gw7flNXQt0oQ5taY1as73), [Echo](https://open.spotify.com/artist/0JfrxGQOdnHYZWBAtzPezD) | [FOREVER RICH](https://open.spotify.com/album/56g5Gpf9lo2se0EKFKSOS6) | 2:19 |
 | 50 | [BTF](https://open.spotify.com/track/2rvf9qEEw2CCR5juZU1TGN) | [RICTA](https://open.spotify.com/artist/4YiKEuOS5GwMujJMkIPGFN) | [BTF](https://open.spotify.com/album/46MhiVqO9KAeaagW2qanjt) | 3:39 |
 
-Snapshot ID: `AAAAAO1OcyzA9Lmy7GUdziDA8B+ELrOC`
+Snapshot ID: `AAAAAKsw6VSFZ5JnZr0U7zKUpvo3rpF/`

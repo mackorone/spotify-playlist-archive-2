@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 
 > New music by Cazzu, Anuel AA, Feid & Snoop Dogg, Ed Maverick and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 646,913 likes - 44 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 646,922 likes - 44 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,4 +53,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 | 43 | [Best Thing About You](https://open.spotify.com/track/3W5BiJJrv3dSDInp29NYbg) | [Miluhska](https://open.spotify.com/artist/7N3So4jUBd3uUbbx40TjpY) | [Best Thing About You](https://open.spotify.com/album/5FH6cnwcActIdCYprc6s7B) | 3:09 |
 | 44 | [fa\_la\_la](https://open.spotify.com/track/17FPAotdBe8iRfVfsbRjCb) | [Sam Eli](https://open.spotify.com/artist/5aCYTJsL6VosOwnCkxYRaG) | [fa\_la\_la](https://open.spotify.com/album/4ofMG0uefXRaRXnp8vRghd) | 2:18 |
 
-Snapshot ID: `AAAAAMjFHomHjUcBEg0nU+NtbwfnKm3z`
+Snapshot ID: `AAAAAGpmKLeKu252MZfE3/85lbO+Twbu`

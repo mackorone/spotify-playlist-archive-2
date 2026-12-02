@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "Enjoy the wonderful holiday season with K-Pop! (Cover: KISS OF LIFE)",
+  "description": "Enjoy the wonderful holiday season with K-Pop! (Cover: AKMU)",
   "name": "Christmas K-Pop (\ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \ucf00\uc774\ud31d)",
   "tracks": [
     {
@@ -825,6 +825,44 @@
     },
     {
       "album": {
+        "name": "2026 Winter With US : Christmas Recipe",
+        "url": "https://open.spotify.com/album/5tGDHXhDK3S3BB7ziymowt"
+      },
+      "artists": [
+        {
+          "name": "PARK CHORONG",
+          "url": "https://open.spotify.com/artist/45UeGUPVdoWUzLHI94FB8H"
+        },
+        {
+          "name": "Yoon Bo Mi",
+          "url": "https://open.spotify.com/artist/5WPIiO8qOU3bd9Pcg7XbqM"
+        },
+        {
+          "name": "Kim NamJoo",
+          "url": "https://open.spotify.com/artist/1coxOrU1nr3pjo8KgThKFS"
+        },
+        {
+          "name": "OH HAYOUNG",
+          "url": "https://open.spotify.com/artist/3mTOjpZV1L0iW54wn90H8K"
+        },
+        {
+          "name": "Whee In",
+          "url": "https://open.spotify.com/artist/0BqRGrwqndrtNkojXiqIzL"
+        },
+        {
+          "name": "HUI",
+          "url": "https://open.spotify.com/artist/4R0tSGcVRQ8ZXPzttU8mHy"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182000,
+      "name": "Christmas Recipe",
+      "url": "https://open.spotify.com/track/4J2Dd8b6q48lxt31HjKefg"
+    },
+    {
+      "album": {
         "name": "christmas recipe",
         "url": "https://open.spotify.com/album/7IPcwUqtcrmpwVE7dKgdYF"
       },
@@ -1042,7 +1080,7 @@
       ],
       "date_added": "2022-12-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 237080,
       "name": "D-day",
       "url": "https://open.spotify.com/track/5u7y6dLbCVbCGZCwEz8RBE"
@@ -1060,7 +1098,7 @@
       ],
       "date_added": "2025-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 196565,
       "name": "Dancing on Christmas",
       "url": "https://open.spotify.com/track/1tHnzNY5NgKkTEcM3lYi3s"
@@ -1176,6 +1214,24 @@
       "duration_ms": 213314,
       "name": "Dynamite - Holiday Remix",
       "url": "https://open.spotify.com/track/6SM3TJaWkmT8Iq8l9J0BIS"
+    },
+    {
+      "album": {
+        "name": "Eve eve",
+        "url": "https://open.spotify.com/album/0JxPPMM1L3VgOvnnEsqwdh"
+      },
+      "artists": [
+        {
+          "name": "Hyelyn Joo",
+          "url": "https://open.spotify.com/artist/3XnKEXjrEOZnc2FlaFDK8E"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251812,
+      "name": "Eve eve",
+      "url": "https://open.spotify.com/track/49F86fQpXojKgB2TPJx5mh"
     },
     {
       "album": {
@@ -1432,7 +1488,7 @@
       ],
       "date_added": "2021-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 187653,
       "name": "First Snow",
       "url": "https://open.spotify.com/track/6pSkZpm2o1n7UEKivekdkn"
@@ -1450,7 +1506,7 @@
       ],
       "date_added": "2021-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 146962,
       "name": "FOCUS",
       "url": "https://open.spotify.com/track/0Nh6t7DEzAARTHHufhPc1Q"
@@ -1846,7 +1902,7 @@
       ],
       "date_added": "2024-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 201786,
       "name": "Hot December",
       "url": "https://open.spotify.com/track/1cUtKpkuZFgrjIYNrs98u9"
@@ -2981,6 +3037,24 @@
     },
     {
       "album": {
+        "name": "My Santa",
+        "url": "https://open.spotify.com/album/3xOVTer5c8EMVpCRVgfJn0"
+      },
+      "artists": [
+        {
+          "name": "HYOLYN",
+          "url": "https://open.spotify.com/artist/78sJswwVn4P8aEhkF4K6fQ"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133894,
+      "name": "My Santa",
+      "url": "https://open.spotify.com/track/2CNMr4IGoVGysKBw0b7DoT"
+    },
+    {
+      "album": {
         "name": "My Winter Trip",
         "url": "https://open.spotify.com/album/4VVH0BD7z9Cs4iORPbZ2Ci"
       },
@@ -3833,6 +3907,24 @@
     },
     {
       "album": {
+        "name": "Sweet Dreams",
+        "url": "https://open.spotify.com/album/6Fq5Q7rRDatKZDXxkKtk4h"
+      },
+      "artists": [
+        {
+          "name": "TOMORROW X TOGETHER",
+          "url": "https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185313,
+      "name": "Sweet Dreams",
+      "url": "https://open.spotify.com/track/70iaxGLJhXPLzV8U8Vpqt7"
+    },
+    {
+      "album": {
         "name": "The Carol 2.0 (ViVi, Choerry, Yves)",
         "url": "https://open.spotify.com/album/4a8IIN37HSD7SuDWuyNSs9"
       },
@@ -3978,6 +4070,24 @@
       "duration_ms": 232653,
       "name": "The First Snow \uccab\ub208",
       "url": "https://open.spotify.com/track/6kK5mwDeNf2VjcXVKri2qI"
+    },
+    {
+      "album": {
+        "name": "The Guest",
+        "url": "https://open.spotify.com/album/3gDByEehSHvWgCty03mraC"
+      },
+      "artists": [
+        {
+          "name": "AKMU",
+          "url": "https://open.spotify.com/artist/6OwKE9Ez6ALxpTaKcT5ayv"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215786,
+      "name": "The Guest",
+      "url": "https://open.spotify.com/track/3lwjZ4yjJ5sxN50J0LtQwi"
     },
     {
       "album": {

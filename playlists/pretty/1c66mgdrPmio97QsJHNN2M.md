@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,356 likes - 229 songs - 11 hr 58 min
+[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,374 likes - 238 songs - 12 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -237,5 +237,14 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 | 227 | [sad.boi](https://open.spotify.com/track/3DOA9uc8ohWwqceYJroCdV) | [Neon the Bishop](https://open.spotify.com/artist/2Sq4yDPC8Dbr2JzsPWOfBt) | [sad.boi](https://open.spotify.com/album/1eEnxsbjZ8G5yn2YSmsAU9) | 3:01 |
 | 228 | [Falling](https://open.spotify.com/track/4SplzBUGrX363pBtpsvbiM) | [Dave D.](https://open.spotify.com/artist/0Mc5CkhanpC4GIt4aR3gzK) | [Falling](https://open.spotify.com/album/5yF6zQfru9LUNCTZSApP80) | 2:53 |
 | 229 | [Numb](https://open.spotify.com/track/7HqIvd6PvGOw7pl5JQzu6w) | [Lone Tree](https://open.spotify.com/artist/0VAj0iiD96mFA60tqZrtUU) | [Numb](https://open.spotify.com/album/3EsDA8iLpBu1NIUAYCGTRR) | 4:26 |
+| 230 | [Emotional Tendencies](https://open.spotify.com/track/7dee3PAJUBOVrVxLO7OTuW) | [Mila Vandelle](https://open.spotify.com/artist/3eEHmR4WwQDfQwYUJVBQxa) | [Emotional Tendencies](https://open.spotify.com/album/1B3s8HMQvpaADhuEPgeXZM) | 2:32 |
+| 231 | [Believe In Us](https://open.spotify.com/track/6dDhfyZgPmRZqLzVqNZmgk) | [the CLOVER](https://open.spotify.com/artist/08wB65r863OdUQ7Ro7KZMS) | [Believe In Us](https://open.spotify.com/album/6sIHxRPmF5x6oSuC9zjhMo) | 3:26 |
+| 232 | [The Prize](https://open.spotify.com/track/0dQiBkxj3czvl8NJI7iR7k) | [1wayout](https://open.spotify.com/artist/1lNiUdVnSa160cOZ5JJ96b) | [The Prize](https://open.spotify.com/album/6JSDp7Zb8QIb07ynGvHtWq) | 3:21 |
+| 233 | [Quicksand](https://open.spotify.com/track/4gPpaiHOCMAq940Pn16wS6) | [día](https://open.spotify.com/artist/166s4imgDNYV7yK0JlDs43) | [Definition](https://open.spotify.com/album/7A53rMDlVv4U3yWmjf3SI7) | 2:16 |
+| 234 | [Tongue Tied](https://open.spotify.com/track/3dStvQn66TMv3XfBqhbDXC) | [día](https://open.spotify.com/artist/166s4imgDNYV7yK0JlDs43) | [Definition](https://open.spotify.com/album/7A53rMDlVv4U3yWmjf3SI7) | 2:38 |
+| 235 | [Braid My Hair](https://open.spotify.com/track/0oUyonTITFk5FMt8JNMbPV) | [N0blanket](https://open.spotify.com/artist/68S3MrSWyLSHzMwK9w6RhK) | [Braid My Hair](https://open.spotify.com/album/4tZer5eOBJChWWPokfoDvE) | 2:18 |
+| 236 | [Pulse, synth and wire](https://open.spotify.com/track/4kQkbbYnWNtpaQmu7ibQwu) | [Tëoma](https://open.spotify.com/artist/37BOAMzQpEl3XC1KECr6BG) | [Pulse, synth and wire](https://open.spotify.com/album/2ldI9oCerjDVWFkqEftFTh) | 4:37 |
+| 237 | [When I Was Young](https://open.spotify.com/track/4cQw918N8xt14K7tVvwTRG) | [Felizitas](https://open.spotify.com/artist/56Ke3eSEl0Cj0p4CjIzvUT) | [When I Was Young](https://open.spotify.com/album/2UWNr9Rus6e8QeiMYdXP2N) | 2:28 |
+| 238 | [burning bridges](https://open.spotify.com/track/041m2nbPlW3UCV9VeP7YO1) | [Haseem Estwick](https://open.spotify.com/artist/3l5Oo1sJ8Z8livvnoV37tY) | [burning bridges](https://open.spotify.com/album/1nniuGmLHlrPQET1549N2U) | 2:39 |
 
-Snapshot ID: `AAA+gV4R8a5F36u43sxEVzGv6rguPYfn`
+Snapshot ID: `AAA+ipKT7Fb+1lJxReKizIVwcUF1CI4y`

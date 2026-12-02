@@ -1,12 +1,12 @@
 {
   "description": "Eletr\u00f4nico energ\u00e9tico para acompanhar a sua malha\u00e7\u00e3o di\u00e1ria. ",
-  "num_followers": 363210,
+  "num_followers": 363368,
   "original_name": "Treino Eletr\u00f4nico",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAD4ZfsIXtsofEKbuCYypnnjRQV9g",
+  "snapshot_id": "AAAAAEbWcBJsT7H7v1ol8qCCUXwmAqCF",
   "tracks": [
     {
       "added_at": "2026-10-02 12:20:02",
@@ -479,6 +479,26 @@
     {
       "added_at": "2026-10-02 12:20:02",
       "album": {
+        "name": "You & Me (Vintage Culture Remix)",
+        "url": "https://open.spotify.com/album/1FOMConpwgbEszaYCh8O3y"
+      },
+      "artists": [
+        {
+          "name": "Max Styler",
+          "url": "https://open.spotify.com/artist/3NKKngINK1tP6BFy0WOyWk"
+        },
+        {
+          "name": "Vintage Culture",
+          "url": "https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts"
+        }
+      ],
+      "duration_ms": 234461,
+      "name": "You & Me - Vintage Culture Remix",
+      "url": "https://open.spotify.com/track/4zedwYjb2LIdPBmfOeyXW5"
+    },
+    {
+      "added_at": "2026-10-02 12:20:02",
+      "album": {
         "name": "Never Be Alone (feat. Aloe Blacc)",
         "url": "https://open.spotify.com/album/2bSuTiPTy8EhtwWbbmiPdK"
       },
@@ -503,26 +523,6 @@
     {
       "added_at": "2026-10-02 12:20:02",
       "album": {
-        "name": "You & Me (Vintage Culture Remix)",
-        "url": "https://open.spotify.com/album/1FOMConpwgbEszaYCh8O3y"
-      },
-      "artists": [
-        {
-          "name": "Max Styler",
-          "url": "https://open.spotify.com/artist/3NKKngINK1tP6BFy0WOyWk"
-        },
-        {
-          "name": "Vintage Culture",
-          "url": "https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts"
-        }
-      ],
-      "duration_ms": 234461,
-      "name": "You & Me - Vintage Culture Remix",
-      "url": "https://open.spotify.com/track/4zedwYjb2LIdPBmfOeyXW5"
-    },
-    {
-      "added_at": "2026-10-02 12:20:02",
-      "album": {
         "name": "The Wall",
         "url": "https://open.spotify.com/album/4w68G9ohlk8eiePpr3Dd4a"
       },
@@ -543,22 +543,6 @@
     {
       "added_at": "2026-10-02 12:20:02",
       "album": {
-        "name": "Do You EP",
-        "url": "https://open.spotify.com/album/5FuiFhKEYrgrOnMck9cXqb"
-      },
-      "artists": [
-        {
-          "name": "Vintage Culture",
-          "url": "https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts"
-        }
-      ],
-      "duration_ms": 221769,
-      "name": "Do You",
-      "url": "https://open.spotify.com/track/59Omhh3MqpuvUXvVoRdiBH"
-    },
-    {
-      "added_at": "2026-10-02 12:20:02",
-      "album": {
         "name": "Celebration",
         "url": "https://open.spotify.com/album/1H1Z2ip86YI8QPKflYv6Zn"
       },
@@ -571,6 +555,22 @@
       "duration_ms": 173842,
       "name": "Celebration",
       "url": "https://open.spotify.com/track/51cMCclxa0Yr6LpaJsfW5z"
+    },
+    {
+      "added_at": "2026-10-02 12:20:02",
+      "album": {
+        "name": "Do You EP",
+        "url": "https://open.spotify.com/album/5FuiFhKEYrgrOnMck9cXqb"
+      },
+      "artists": [
+        {
+          "name": "Vintage Culture",
+          "url": "https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts"
+        }
+      ],
+      "duration_ms": 221769,
+      "name": "Do You",
+      "url": "https://open.spotify.com/track/59Omhh3MqpuvUXvVoRdiBH"
     },
     {
       "added_at": "2026-10-02 12:20:02",
@@ -755,6 +755,26 @@
     {
       "added_at": "2026-10-02 12:20:02",
       "album": {
+        "name": "One Million",
+        "url": "https://open.spotify.com/album/3Ki6AS8reL3CslfOHyMMVA"
+      },
+      "artists": [
+        {
+          "name": "Tujamo",
+          "url": "https://open.spotify.com/artist/2vVNxGBvKRQMWwI5c8KmYh"
+        },
+        {
+          "name": "LOTTEN",
+          "url": "https://open.spotify.com/artist/64HKArcrzxLzoB2kY4dV0D"
+        }
+      ],
+      "duration_ms": 187741,
+      "name": "One Million",
+      "url": "https://open.spotify.com/track/4pBOB1MKyKvG8ntBCTx49A"
+    },
+    {
+      "added_at": "2026-10-02 12:20:02",
+      "album": {
         "name": "079",
         "url": "https://open.spotify.com/album/717BskCJ1pYenCuIzoEPW6"
       },
@@ -775,22 +795,22 @@
     {
       "added_at": "2026-10-02 12:20:02",
       "album": {
-        "name": "One Million",
-        "url": "https://open.spotify.com/album/3Ki6AS8reL3CslfOHyMMVA"
+        "name": "Doin Nottin",
+        "url": "https://open.spotify.com/album/0wQMycZ8ZsoRJDkKZdvpTQ"
       },
       "artists": [
         {
-          "name": "Tujamo",
-          "url": "https://open.spotify.com/artist/2vVNxGBvKRQMWwI5c8KmYh"
+          "name": "FatSync",
+          "url": "https://open.spotify.com/artist/6H11mqvcME7dP66oQ9Nf8U"
         },
         {
-          "name": "LOTTEN",
-          "url": "https://open.spotify.com/artist/64HKArcrzxLzoB2kY4dV0D"
+          "name": "GIU",
+          "url": "https://open.spotify.com/artist/5fI3Jx53nUWNtVWpZc4nze"
         }
       ],
-      "duration_ms": 187741,
-      "name": "One Million",
-      "url": "https://open.spotify.com/track/4pBOB1MKyKvG8ntBCTx49A"
+      "duration_ms": 146538,
+      "name": "Doin Nottin",
+      "url": "https://open.spotify.com/track/54J48WdbKeNTLBtBluuGcK"
     },
     {
       "added_at": "2026-10-02 12:20:02",
@@ -815,26 +835,6 @@
       "duration_ms": 144000,
       "name": "Turning Me Up (Hadal Ahbek)",
       "url": "https://open.spotify.com/track/4sofJiicQwKsRo3S1vpt39"
-    },
-    {
-      "added_at": "2026-10-02 12:20:02",
-      "album": {
-        "name": "Doin Nottin",
-        "url": "https://open.spotify.com/album/0wQMycZ8ZsoRJDkKZdvpTQ"
-      },
-      "artists": [
-        {
-          "name": "FatSync",
-          "url": "https://open.spotify.com/artist/6H11mqvcME7dP66oQ9Nf8U"
-        },
-        {
-          "name": "GIU",
-          "url": "https://open.spotify.com/artist/5fI3Jx53nUWNtVWpZc4nze"
-        }
-      ],
-      "duration_ms": 146538,
-      "name": "Doin Nottin",
-      "url": "https://open.spotify.com/track/54J48WdbKeNTLBtBluuGcK"
     },
     {
       "added_at": "2026-10-02 12:20:02",
@@ -1015,6 +1015,26 @@
     {
       "added_at": "2026-10-02 12:20:02",
       "album": {
+        "name": "Goodbye",
+        "url": "https://open.spotify.com/album/1rTilVEz1s6HA8Ik40QHqp"
+      },
+      "artists": [
+        {
+          "name": "Vicentini",
+          "url": "https://open.spotify.com/artist/6uWFAuJj9zE1sBash9M1Af"
+        },
+        {
+          "name": "Felterz",
+          "url": "https://open.spotify.com/artist/7koJQ45fvaUVgY8sdtp9JR"
+        }
+      ],
+      "duration_ms": 190645,
+      "name": "Goodbye",
+      "url": "https://open.spotify.com/track/6hWvR03xLjfRxLI7KGqN1l"
+    },
+    {
+      "added_at": "2026-10-02 12:20:02",
+      "album": {
         "name": "Kikada",
         "url": "https://open.spotify.com/album/05bGRP0xhmJMa0FIjgIPXK"
       },
@@ -1047,26 +1067,6 @@
       "duration_ms": 152238,
       "name": "Mr. Navigator",
       "url": "https://open.spotify.com/track/6MUZSRiBO5mpq5qQkFgAgz"
-    },
-    {
-      "added_at": "2026-10-02 12:20:02",
-      "album": {
-        "name": "Goodbye",
-        "url": "https://open.spotify.com/album/1rTilVEz1s6HA8Ik40QHqp"
-      },
-      "artists": [
-        {
-          "name": "Vicentini",
-          "url": "https://open.spotify.com/artist/6uWFAuJj9zE1sBash9M1Af"
-        },
-        {
-          "name": "Felterz",
-          "url": "https://open.spotify.com/artist/7koJQ45fvaUVgY8sdtp9JR"
-        }
-      ],
-      "duration_ms": 190645,
-      "name": "Goodbye",
-      "url": "https://open.spotify.com/track/6hWvR03xLjfRxLI7KGqN1l"
     }
   ],
   "unique_name": "Treino Eletr\u00f4nico",

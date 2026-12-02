@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTIykNHRogOx.md) - [plain]
 
 > Les  meilleures nouveautés de la chanson française avec TeddyBear.
 
-[Spotify](https://open.spotify.com/user/spotify) - 444,824 likes - 50 songs - 2 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 444,834 likes - 50 songs - 2 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTIykNHRogOx.md) - [plain]
 | 49 | [baisers puissants](https://open.spotify.com/track/0oiXMt5EJNWdw6CZjbIm3O) | [Alma Rechtman](https://open.spotify.com/artist/2OzA28ZGJJEA8lzMockPcN) | [la maison s'effondre](https://open.spotify.com/album/1WOYjbzToKQ2v1KgwHBeZP) | 3:09 |
 | 50 | [oreiller froid](https://open.spotify.com/track/0eloccyjeMx4sOfVcNGuS4) | [Jean Castel](https://open.spotify.com/artist/1mNalEbDGiL0rHTGwagfr1) | [oreiller froid](https://open.spotify.com/album/1dWWUkcGsFJJzkotmAEjLP) | 2:25 |
 
-Snapshot ID: `AAAAAGs51naJQRF1IS94z9tSJyPzs4W+`
+Snapshot ID: `AAAAACEXcLV5DeOIHCc2cezo+Iudu6j6`

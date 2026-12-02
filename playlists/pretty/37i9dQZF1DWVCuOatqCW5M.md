@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVCuOatqCW5M.md) - [plain]
 
 > Latest music from Dhvani Bhanushali, Banjaare, Faheem Abdullah and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 103,524 likes - 50 songs - 2 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 103,545 likes - 50 songs - 2 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVCuOatqCW5M.md) - [plain]
 | 49 | [Bairi Piya](https://open.spotify.com/track/7J3gWwFF84eXhB6Ek4ry4N) | [Shreya Ghoshal](https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy), [Anurag Mishra](https://open.spotify.com/artist/3r80FQRtPJ8V5GrdDzNTWE), [Alok Ranjan Srivastava](https://open.spotify.com/artist/5DexCXOx7knvTPNU8KBYep) | [Bairi Piya](https://open.spotify.com/album/2nv6BkUtcPqMBdWwloLBGO) | 3:56 |
 | 50 | [Aankhein](https://open.spotify.com/track/0Y0qi12uVrC1aTvZ0edihf) | [Navjot Ahuja](https://open.spotify.com/artist/7pVf872VEuJQBwiuRFSg4w) | [Aankhein](https://open.spotify.com/album/2fKe65b6B7Bb0sFRY0A39s) | 5:15 |
 
-Snapshot ID: `AAAAAC6YofO7Ne30pFOik4e4nWwy3OJj`
+Snapshot ID: `AAAAAI9yU9fmtrWXNewz+4BGfufSzSxr`

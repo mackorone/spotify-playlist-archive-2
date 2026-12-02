@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWJOmJ7nRx0C.md) - [plain]
 
 > Rock songs you need to know\. Turn it  ⬆️ Cover: Kings of Leon
 
-[Spotify](https://open.spotify.com/user/spotify) - 950,036 likes - 101 songs - 6 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 949,976 likes - 101 songs - 6 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWJOmJ7nRx0C.md) - [plain]
 | 100 | [Hound](https://open.spotify.com/track/5iBrFAs9no7GJJmKtIUrUr) | [Julien Baker](https://open.spotify.com/artist/12zbUHbPHL5DGuJtiUfsip) | [Hound](https://open.spotify.com/album/3IMaSJPDmxhDDNWPPSh0Il) | 4:41 |
 | 101 | [Dare Me](https://open.spotify.com/track/7hXHa6zkI2g4UEe5LEN3fE) | [DIIV](https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd) | [ZIRP!](https://open.spotify.com/album/3HaXEC1Zfo0zM6OCqdpofT) | 4:03 |
 
-Snapshot ID: `AAAAAHajTwb5+olVnFGkpLwcXzS7ucRS`
+Snapshot ID: `AAAAAA/E+uJ/+bL6eNqMzBb4RNKCTKCs`

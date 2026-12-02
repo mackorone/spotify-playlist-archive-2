@@ -4,7 +4,7 @@
 
 > Popun sevilen isimleri\. Kapak: Çağan Şengül
 
-826 songs - 1 day 18 hr 13 min
+827 songs - 1 day 18 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -316,6 +316,7 @@
 | [Girdap](https://open.spotify.com/track/21S4rAoDEikVpfrxewfVnq) | [Buray](https://open.spotify.com/artist/1qZ684TB9E1BjH58btdtYd) | [Girdap](https://open.spotify.com/album/6dVplTK1BBrgvLjmjfCpJT) | 2:37 | 2024-06-27 | 2024-11-12 |
 | [Git O Yüzden](https://open.spotify.com/track/4NyETcruJ0lHrP4XGifkXK) | [Burak Bulut](https://open.spotify.com/artist/2a2YSCx78HHWVOsCuMpeXz) | [Git O Yüzden](https://open.spotify.com/album/67hu8YF6ntye4WXWC6rQ1V) | 2:09 | 2026-09-29 |  |
 | [Gizli Yüz](https://open.spotify.com/track/0sWMfn0IFexDArzzgqiT6J) | [Tuğçe Şenoğul](https://open.spotify.com/artist/0BSQ8y2wIx6pK8bjisf30l) | [ATLAS](https://open.spotify.com/album/37RKttRaxVEJwpVfUeA1C8) | 2:53 | 2026-07-02 | 2026-07-10 |
+| [GİTSEM KALSAM](https://open.spotify.com/track/2rxRnaqmDt02cibuoNbuP4) | [Radikal](https://open.spotify.com/artist/16CDaDlBd2bji8I4Ck1iuV) | [GİTSEM KALSAM](https://open.spotify.com/album/47p0Xwc7Y4PveV9mquJKHv) | 3:04 | 2026-12-01 |  |
 | [Gökyüzü](https://open.spotify.com/track/4VzOeP2FFJHradQ2myK618) | [Nilüfer](https://open.spotify.com/artist/3iVIrcJmrV7GawrxVWsBUF) | [Gökyüzü](https://open.spotify.com/album/50zFMHvD08jJuvIoTh6UfE) | 3:16 | 2026-01-22 | 2026-02-08 |
 | [Gönlün Arkada Kaldı](https://open.spotify.com/track/6jhyTPqRdjOCKKWDQnIlA0) | [Velet](https://open.spotify.com/artist/7bchfd9ZihGesFniE7tM71), [ZEDİ](https://open.spotify.com/artist/3FzjRFPl2VuRcDP0lH6sR8) | [Gönlün Arkada Kaldı](https://open.spotify.com/album/4tennWdRd4Z34dvVfhYnSA) | 2:13 | 2025-11-27 | 2026-01-27 |
 | [Gönülçelen](https://open.spotify.com/track/5GULUNzxgcqWxmtNM2gXee) | [M Lisa](https://open.spotify.com/artist/7CLojerj7StFcAX03tA8Pc), [Teoman](https://open.spotify.com/artist/40KlwpvpKEQtZTJgbml8lT) | [Gönülçelen](https://open.spotify.com/album/3iixZa6YcKHwIj2RYPBJs7) | 2:51 | 2026-03-13 | 2026-05-02 |
@@ -765,7 +766,7 @@
 | [Yine Ölmem](https://open.spotify.com/track/0u14UiZ4t76LhOU1D16Xmc) | [Hande Ünsal](https://open.spotify.com/artist/6YapGsI8u59kfewJjjJ2LJ) | [Yine Ölmem](https://open.spotify.com/album/0kflPDxezDaMTQ18WonlXA) | 1:38 | 2024-12-19 | 2025-02-09 |
 | [Yo](https://open.spotify.com/track/5ikFGOKtCdl9YC2xJh9hho) | [Tarkan](https://open.spotify.com/artist/2yMN0IP20GOaN6q0p0zL5k) | [Kuantum 51](https://open.spotify.com/album/7jra0F6rSOJ36HIsTmwFfC) | 3:45 | 2024-06-27 | 2024-11-15 |
 | [Yok Başka Hayalim](https://open.spotify.com/track/6VDMOQPxx7JTv82AAZ83RZ) | [Tan Taşçı](https://open.spotify.com/artist/2rNgr1pkSDfxQTYhqCT45D) | [Yok Başka Hayalim](https://open.spotify.com/album/2pZkhpw70j61o5uAkDnaBn) | 5:11 | 2025-01-09 | 2026-04-10 |
-| [Yok Öyle Bir Dünya](https://open.spotify.com/track/6crqBm4GlneFo96LjG39A0) | [Derya Bedavacı](https://open.spotify.com/artist/6eBKQVpzyvlMoQaR7buvX8) | [Yok Öyle Bir Dünya](https://open.spotify.com/album/1H0zEr5hpQLheRJBsVjUq9) | 3:15 | 2026-05-01 |  |
+| [Yok Öyle Bir Dünya](https://open.spotify.com/track/6crqBm4GlneFo96LjG39A0) | [Derya Bedavacı](https://open.spotify.com/artist/6eBKQVpzyvlMoQaR7buvX8) | [Yok Öyle Bir Dünya](https://open.spotify.com/album/1H0zEr5hpQLheRJBsVjUq9) | 3:15 | 2026-05-01 | 2026-12-02 |
 | [Yokluğun Dokunmadı Bana](https://open.spotify.com/track/7g57EJTfSuKO6kfn4MJxCI) | [Sertab Erener](https://open.spotify.com/artist/4W31XN2JH8mC54NkHdh04s) | [Yokluğun Dokunmadı Bana](https://open.spotify.com/album/1ntIzqcXLSDu9ykdMFtAzY) | 4:21 | 2025-02-20 | 2025-04-06 |
 | [Yoksun](https://open.spotify.com/track/0Rb3Zf4wemUX45NNoo5H0L) | [Ebru Yaşar](https://open.spotify.com/artist/0Qbd0AGWuzggX61s306wZN), [Siyam](https://open.spotify.com/artist/20VUzeHAjxKUEJuXT6EiMo) | [Yoksun](https://open.spotify.com/album/5l3AhfIKrcdqJiYUMySwNb) | 2:16 | 2024-06-27 | 2024-09-13 |
 | [Yolda Bıraktın](https://open.spotify.com/track/4kJEvIxJy5I3E3dxjVsXwy) | [Mela Bedel](https://open.spotify.com/artist/55WpZ8ig2SFNvQpDHPUrgY) | [Yolda Bıraktın](https://open.spotify.com/album/4ITjljaGAy5MquOHlULvh0) | 3:08 | 2026-02-26 | 2026-11-11 |

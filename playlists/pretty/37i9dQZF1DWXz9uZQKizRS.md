@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXz9uZQKizRS.md) - [plain]
 
 > Najlepsza świeża polska alternatywa\. Cover: Igo, Kasia Lins
 
-[Spotify](https://open.spotify.com/user/spotify) - 131,585 likes - 100 songs - 5 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 131,583 likes - 100 songs - 5 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXz9uZQKizRS.md) - [plain]
 | 99 | [Razem](https://open.spotify.com/track/0Akx2PMrYYs8sThaHbs0jB) | [Leski](https://open.spotify.com/artist/5mo8dMBdWypyKgz3SQ0EEu) | [Razem](https://open.spotify.com/album/3eEZNVNzWVOIVaJzm9hV1A) | 4:05 |
 | 100 | [Błysk](https://open.spotify.com/track/4PJCgoSFXXdEMgXVhoHcma) | [Kasia Krzyżaniak](https://open.spotify.com/artist/2kLHwEGS9prOyM4qvqjolg), [Moo Latte](https://open.spotify.com/artist/3gNjxcKLkMfZYKlLxn0O9F) | [Błysk](https://open.spotify.com/album/2mX1zqOMzPsCvaY0n6UoXo) | 3:11 |
 
-Snapshot ID: `AAAAAExU3vb/UxS+S7Mu8n+V/02S3L6h`
+Snapshot ID: `AAAAALHmXfWjgBI2z8sdhoXCmPRKkDTF`

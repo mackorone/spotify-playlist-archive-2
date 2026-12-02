@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXQXM7agvwjO.md) - [plain]
 
 > Hottest indie sounds from Asia\. Cover: HYUKOH \(South Korea\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 150,249 likes - 105 songs - 6 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 150,253 likes - 105 songs - 6 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -114,4 +114,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXQXM7agvwjO.md) - [plain]
 | 104 | [Saviour Complex](https://open.spotify.com/track/6C0HqndvyBSowdnZ4m2w9Y) | [Mali](https://open.spotify.com/artist/4JSAaGJ5mNSfG0MBxDFQZN) | [Saviour Complex](https://open.spotify.com/album/4OWci34sg3gb0Fkgb0vSfn) | 3:33 |
 | 105 | [Tell Me How](https://open.spotify.com/track/6KiBFkD6ETaPcN3FzLa27n) | [The Candle Light Children](https://open.spotify.com/artist/59PyMbVTNW1JNa6aCHGFGW) | [No Vacancy](https://open.spotify.com/album/2xSKUVZo7AT9X7PfSLtHnV) | 3:13 |
 
-Snapshot ID: `AAAAAAApk7yf8JZUa8KLSe2EjJwPkYsj`
+Snapshot ID: `AAAAAKgWRL/aMyN9Mp3JPTllMWoSDv+g`

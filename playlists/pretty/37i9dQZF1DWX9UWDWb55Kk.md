@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX9UWDWb55Kk.md) - [plain]
 
 > Élite \- Season 8, is here! ✨
 
-[Spotify](https://open.spotify.com/user/spotify) - 318,508 likes - 473 songs - 1 day 5 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 318,468 likes - 473 songs - 1 day 5 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -413,7 +413,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX9UWDWb55Kk.md) - [plain]
 | 403 | [Names](https://open.spotify.com/track/4kOaNSEVp1DgpgopNDZZKB) | [Treasure Fingers](https://open.spotify.com/artist/1VSDqOs1FRDB05PwZpjHHU), [BOSCO](https://open.spotify.com/artist/1A4fV156Nn6rWIE8jk5ZpT) | [Names](https://open.spotify.com/album/6KbZu9infmo1rm8T6OZwvG) | 4:44 |
 | 404 | [Loner Boogie](https://open.spotify.com/track/1mgIlvtm1aQr6ei17gDALV) | [Boy Azooga](https://open.spotify.com/artist/4S2f4BosAW2oF9AfGEK8ZL) | [1, 2, Kung Fu!](https://open.spotify.com/album/1JIuboQphPsmFWxajY8dUY) | 2:05 |
 | 405 | [Fading Away](https://open.spotify.com/track/1fsarPmsdYzQuEtgeqLusc) | [Adam Naas](https://open.spotify.com/artist/6UB2gLFLsQHjdKJneXvvEu) | [Adam Naas](https://open.spotify.com/album/28PjCecLIVQ2l2fEMth4LB) | 4:07 |
-| 406 | [Tú por mí](https://open.spotify.com/track/2k9AGbzQIGqPz2PDBVuobA) | [Christina y Los Subterraneos](https://open.spotify.com/artist/37VCh7nhSDrULox2fOnBoU) | [Que Me Parta Un Rayo](https://open.spotify.com/album/6erY8dgTTxjdsX5yBnsYwU) | 3:34 |
+| 406 | [Tú por mí](https://open.spotify.com/track/2k9AGbzQIGqPz2PDBVuobA) | [Christina y Los Subterraneos](https://open.spotify.com/artist/37VCh7nhSDrULox2fOnBoU), [Christina Rosenvinge](https://open.spotify.com/artist/7MignPwWd7ZxlPi54KtLpp) | [Que Me Parta Un Rayo](https://open.spotify.com/album/6erY8dgTTxjdsX5yBnsYwU) | 3:34 |
 | 407 | [Needed](https://open.spotify.com/track/5MHHcFRlO9LUP153GFHOk6) | [Rhye](https://open.spotify.com/artist/2AcUPzkVWo81vumdzeLLRN) | [Spirit](https://open.spotify.com/album/4emDc6rcjqJGqCj8NqEIzG) | 5:18 |
 | 408 | [La Electricidad](https://open.spotify.com/track/0bfpXEdKjph2BbFdaG3PY3) | [McEnroe](https://open.spotify.com/artist/6t17pv2Q9w9ybTC0Ty5Sq2) | [Rugen las Flores](https://open.spotify.com/album/3QiJU2sZP7ygkzWE1vtKKZ) | 4:00 |
 | 409 | [For My Love](https://open.spotify.com/track/7HTetd7ENGEiFSmnAvIulS) | [Saint Saviour](https://open.spotify.com/artist/613dNRsij8cjgiIS6lqSIy) | [Tomorrow Again](https://open.spotify.com/album/5TVlqKjhOfn0mfjDLreXvG) | 3:50 |
@@ -482,4 +482,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX9UWDWb55Kk.md) - [plain]
 | 472 | [Witch Hunt](https://open.spotify.com/track/5nTCnGR4NtI3yyOp66NuOI) | [HXXS](https://open.spotify.com/artist/4zBSDjtYyrLC99ot3LV8hF) | [MKDRONE](https://open.spotify.com/album/2NtylLjjafbzfoAOPOMsO1) | 3:57 |
 | 473 | [Traaa](https://open.spotify.com/track/5m6FDR8GHXfBhWFay9KE5K) | [CRRDR](https://open.spotify.com/artist/5K3Cj0EgqQKp4apSdW2D6I) | [SUAVE](https://open.spotify.com/album/1opXwV1C5lL7PsH7AWXjVP) | 5:31 |
 
-Snapshot ID: `AAAAANNoTVIaJxjxD63w1QddzSr70PMR`
+Snapshot ID: `AAAAAJ79tgXCU0HUGye5PyysIq37lI68`

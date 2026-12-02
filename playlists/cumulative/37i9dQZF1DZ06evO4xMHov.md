@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-132 songs - 15 hr 24 min
+133 songs - 15 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -59,6 +59,7 @@
 | [Incomparável \- Ao Vivo](https://open.spotify.com/track/2pN3oRT2BJyghB5vsljMuZ) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Glória E Honra \(Ao Vivo\)](https://open.spotify.com/album/4TLWr1MWdEj98RHapVcnLm) | 5:31 | 2025-04-19 | 2026-11-07 |
 | [Jesus \- Acústico](https://open.spotify.com/track/1HBBcfWy1lRQiezmcMXhCm) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk), [Estefania Chaves](https://open.spotify.com/artist/1HafHsLjh2puiMZOsY9EPj) | [Em Casa \(Acústico\)](https://open.spotify.com/album/5Kvc037mncJXV6K8xk244Y) | 6:32 | 2025-11-20 | 2026-01-02 |
 | [Jesus \- Ao Vivo](https://open.spotify.com/track/1tLprGViXjMjX1mwvncJc7) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Jesus \(Ao Vivo\)](https://open.spotify.com/album/6mf39m0DBS39bfATCHwNM5) | 7:17 | 2023-07-10 | 2026-04-03 |
+| [Jesus \- Ao Vivo](https://open.spotify.com/track/2n17F4bPR6a9dYdDBDeXqr) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Jesus \(Ao Vivo\)](https://open.spotify.com/album/5kvWQeoWmyZ7OXHZtlF43c) | 7:17 | 2026-12-02 |  |
 | [JESUS É O CENTRO](https://open.spotify.com/track/1CO5LWz9F9GRlPAdV0hYu0) | [Julliany Souza](https://open.spotify.com/artist/0d71FlLkqZzdpEQifcngQq), [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [JESUS É O CENTRO](https://open.spotify.com/album/27HDtE551Yh6oOs9cdYieQ) | 10:14 | 2026-10-24 |  |
 | [Jireh](https://open.spotify.com/track/0kZhQrrPGE2UnjXebXZVFL) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk), [Bruno Graça](https://open.spotify.com/artist/4XNkLWO4TBqVlmJSDQMZyx), [Coral Black To Black](https://open.spotify.com/artist/70l6zlqQSQ7ldQ5eoyLuEC) | [Jireh](https://open.spotify.com/album/4FiL7tytS8757LLp4SRIqq) | 9:35 | 2023-07-10 | 2026-11-06 |
 | [Jireh](https://open.spotify.com/track/5CAsqZG4du8AGqXogkid3R) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk), [Bruno Graça](https://open.spotify.com/artist/4XNkLWO4TBqVlmJSDQMZyx), [Coral Black To Black](https://open.spotify.com/artist/70l6zlqQSQ7ldQ5eoyLuEC) | [Jireh](https://open.spotify.com/album/5lANilyr6X0xPXj46K27Ne) | 9:35 | 2026-11-06 |  |
@@ -67,7 +68,7 @@
 | [Maravilhado \- Ao Vivo](https://open.spotify.com/track/7ErB1HaW19ulPCNX3YoE4f) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Maravilhado \(Ao Vivo\)](https://open.spotify.com/album/70YbvyI6iBtFhEAsGtD2ZG) | 7:34 | 2026-11-07 |  |
 | [Maravilhado \- Ao Vivo](https://open.spotify.com/track/7nE1e60VdkncBBxQkqGxRY) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Maravilhado \(Ao Vivo\)](https://open.spotify.com/album/6GUZILTmS0r3OpUavt7qam) | 7:34 | 2023-07-10 | 2026-11-07 |
 | [Me Esvaziar \- Ao Vivo](https://open.spotify.com/track/3Q1gs1DPIasox473EGBjsT) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Acústico \(Ao Vivo\)](https://open.spotify.com/album/0pmYMCW5mtqbnpFkoACEmO) | 4:32 | 2026-10-31 | 2026-12-01 |
-| [Me Esvaziar \- Ao Vivo](https://open.spotify.com/track/2p31lPUPnC08mDEIB5Z0QX) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Nívea Soares 10 Anos \(Ao Vivo\)](https://open.spotify.com/album/7Dv3wSLoeMvQRq5WNfzT6y) | 6:57 | 2026-12-01 |  |
+| [Me Esvaziar \- Ao Vivo](https://open.spotify.com/track/2p31lPUPnC08mDEIB5Z0QX) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Nívea Soares 10 Anos \(Ao Vivo\)](https://open.spotify.com/album/7Dv3wSLoeMvQRq5WNfzT6y) | 6:57 | 2026-12-01 | 2026-12-02 |
 | [Me Esvaziar \- Ao Vivo](https://open.spotify.com/track/7HemTaab1JIVwxizP0tZSo) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Nívea Soares 10 Anos \(Ao Vivo\)](https://open.spotify.com/album/1pzFv6y05pHyhZQMfuQJTA) | 6:57 | 2023-07-10 | 2026-10-31 |
 | [Me Levantou](https://open.spotify.com/track/3DFCYOjz2ahzyPxkdzZX2w) | [David Quinlan](https://open.spotify.com/artist/71FkOGkNoEpRQAAmV9CP73), [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Um Lugar para 2](https://open.spotify.com/album/3DeMyJMsgElqGKsCFSPE90) | 5:34 | 2023-07-10 | 2024-07-21 |
 | [Medley Coração Igual ao Teu \- Ao Vivo](https://open.spotify.com/track/2PjEd6B3RbNNNAfmtVmbAr) | [Diante do Trono](https://open.spotify.com/artist/4AeWCU2yUgVFbqKmOezL75), [Ana Paula Valadão](https://open.spotify.com/artist/28rjo4eRvpmLW0EsCIy6FW), [André Valadão](https://open.spotify.com/artist/7FKlLr5X7LGFMIR7UfDfDq), [Helena Tannure](https://open.spotify.com/artist/39KjnIg0klnFqQwuYenYnn), [Mariana Valadão](https://open.spotify.com/artist/4ABs1DvG7IqLjBpYvOQedm), [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Memórias do Coração \- Vol\. 2 \(Ao Vivo\)](https://open.spotify.com/album/66g2KoRXmiPxTUBEcoUi5d) | 7:17 | 2026-11-04 |  |

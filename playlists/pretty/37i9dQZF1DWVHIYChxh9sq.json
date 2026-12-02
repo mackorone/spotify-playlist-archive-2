@@ -1,12 +1,12 @@
 {
   "description": "M\u00fasica en vivo de tus artistas favoritos de la M\u00fasica Mexicana. Portada: Gerardo Coronel ",
-  "num_followers": 84863,
+  "num_followers": 84866,
   "original_name": "M\u00fasica Mexicana En Vivo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAO+AN/2g+h7SzK3yX8DAu8w8dJot",
+  "snapshot_id": "AAAAAEzx1KUAoUgFnO4VKmJ6bzOC028Z",
   "tracks": [
     {
       "added_at": "2026-11-20 05:02:15",
@@ -1451,22 +1451,6 @@
     {
       "added_at": "2026-11-20 05:02:15",
       "album": {
-        "name": "Puras Pa Pistear Con La Clave De Oro",
-        "url": "https://open.spotify.com/album/59kZC16MCEVPCmF4SGBcgi"
-      },
-      "artists": [
-        {
-          "name": "Banda Clave de Oro de Christian Rojas",
-          "url": "https://open.spotify.com/artist/6bm1UoKkIt1nyd4oBr0I0J"
-        }
-      ],
-      "duration_ms": 202666,
-      "name": "El Cholo",
-      "url": "https://open.spotify.com/track/4htxL7Hm8JhzHf2ZFXijRR"
-    },
-    {
-      "added_at": "2026-11-20 05:02:15",
-      "album": {
         "name": "La Cruda Deluxe (En Vivo)",
         "url": "https://open.spotify.com/album/7FULQRQbO2j0c3uqpr4N5u"
       },
@@ -1495,6 +1479,22 @@
     {
       "added_at": "2026-11-20 05:02:15",
       "album": {
+        "name": "Puras Pa Pistear Con La Clave De Oro",
+        "url": "https://open.spotify.com/album/59kZC16MCEVPCmF4SGBcgi"
+      },
+      "artists": [
+        {
+          "name": "Banda Clave de Oro de Christian Rojas",
+          "url": "https://open.spotify.com/artist/6bm1UoKkIt1nyd4oBr0I0J"
+        }
+      ],
+      "duration_ms": 202666,
+      "name": "El Cholo",
+      "url": "https://open.spotify.com/track/4htxL7Hm8JhzHf2ZFXijRR"
+    },
+    {
+      "added_at": "2026-11-20 05:02:15",
+      "album": {
         "name": "Street Mob Live",
         "url": "https://open.spotify.com/album/7stG01sMWxZYo69cvGiOGl"
       },
@@ -1515,22 +1515,6 @@
     {
       "added_at": "2026-11-20 05:02:15",
       "album": {
-        "name": "Por Tus Amores Juanita (En Vivo)",
-        "url": "https://open.spotify.com/album/7BuceWvTrbVvf7o4B75d4c"
-      },
-      "artists": [
-        {
-          "name": "Keith Nieto",
-          "url": "https://open.spotify.com/artist/2I7I7undHMppfowRViQQ1p"
-        }
-      ],
-      "duration_ms": 206894,
-      "name": "Por Tus Amores Juanita - En Vivo",
-      "url": "https://open.spotify.com/track/6oo8Bwdi51XQFl7E7oK209"
-    },
-    {
-      "added_at": "2026-11-20 05:02:15",
-      "album": {
         "name": "Pisteando Con La Regida (Vol. 3)",
         "url": "https://open.spotify.com/album/43VJC0wCb2qkm1KrIdRYqc"
       },
@@ -1547,18 +1531,18 @@
     {
       "added_at": "2026-11-20 05:02:15",
       "album": {
-        "name": "En Vivo Desde El Rancho 2",
-        "url": "https://open.spotify.com/album/4aa77DHr5hsvxxX9jxUB35"
+        "name": "Por Tus Amores Juanita (En Vivo)",
+        "url": "https://open.spotify.com/album/7BuceWvTrbVvf7o4B75d4c"
       },
       "artists": [
         {
-          "name": "Remmy Valenzuela",
-          "url": "https://open.spotify.com/artist/4stSxe6AbpXw3x7nRDsYVX"
+          "name": "Keith Nieto",
+          "url": "https://open.spotify.com/artist/2I7I7undHMppfowRViQQ1p"
         }
       ],
-      "duration_ms": 237749,
-      "name": "Que Lloro - En Vivo",
-      "url": "https://open.spotify.com/track/3qvlIyDfh30tUYr7s76Umh"
+      "duration_ms": 206894,
+      "name": "Por Tus Amores Juanita - En Vivo",
+      "url": "https://open.spotify.com/track/6oo8Bwdi51XQFl7E7oK209"
     },
     {
       "added_at": "2026-11-20 05:02:15",
@@ -1575,6 +1559,22 @@
       "duration_ms": 206792,
       "name": "Te Metiste - Live",
       "url": "https://open.spotify.com/track/74GchIxY1V3NEKOSKt0mDy"
+    },
+    {
+      "added_at": "2026-11-20 05:02:15",
+      "album": {
+        "name": "En Vivo Desde El Rancho 2",
+        "url": "https://open.spotify.com/album/4aa77DHr5hsvxxX9jxUB35"
+      },
+      "artists": [
+        {
+          "name": "Remmy Valenzuela",
+          "url": "https://open.spotify.com/artist/4stSxe6AbpXw3x7nRDsYVX"
+        }
+      ],
+      "duration_ms": 237749,
+      "name": "Que Lloro - En Vivo",
+      "url": "https://open.spotify.com/track/3qvlIyDfh30tUYr7s76Umh"
     },
     {
       "added_at": "2026-11-20 05:02:15",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcF6B6QPhFDv.md) - [plain]
 
 > Rock never dies\. It's alive with Cage The Elephant.
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,131,871 likes - 85 songs - 4 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,131,301 likes - 85 songs - 4 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcF6B6QPhFDv.md) - [plain]
 | 84 | [The Scene is Changing](https://open.spotify.com/track/441mZf1RHA1jyL5K3EJTIs) | [Baby Wave](https://open.spotify.com/artist/2InWfiCopgR2razz9odY6K) | [The Scene is Changing](https://open.spotify.com/album/548xoj11XKs1Iuw6APnt36) | 3:46 |
 | 85 | [Sit With](https://open.spotify.com/track/7gAaTedliEH4NFFjvqpA5H) | [HEADSEND](https://open.spotify.com/artist/3Q9ixqkrzaQW2lFDSe8il1) | [A Delicate Balance](https://open.spotify.com/album/1GfBEGAufhyuYh0f79vuvP) | 4:38 |
 
-Snapshot ID: `AAAAAGuu+7Q5NlyCCmQhMIWrEhBGc8s5`
+Snapshot ID: `AAAAABeSQ2v7KNnMNlLY5W/F9qPNTbQy`

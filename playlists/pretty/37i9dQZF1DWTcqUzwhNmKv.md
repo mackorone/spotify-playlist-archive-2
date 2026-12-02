@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcqUzwhNmKv.md) - [plain]
 
 > Northlane are on top of today's best Metal playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,660,552 likes - 100 songs - 6 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,660,577 likes - 100 songs - 6 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcqUzwhNmKv.md) - [plain]
 | 99 | [Shackled to Our Vice](https://open.spotify.com/track/7gtXAA8FixXsXGzQc3DkD1) | [Disfear](https://open.spotify.com/artist/2rYMvTD6SxQHgOXhVUdTRc) | [Shackled to Our Vice](https://open.spotify.com/album/2LQ9EFAC0R1jV0I1BaiDjZ) | 3:56 |
 | 100 | [Absolute Onslaught](https://open.spotify.com/track/7JVhRqijN2r77tsNaHDMhL) | [Employed To Serve](https://open.spotify.com/artist/58d50jBQXhOetEGuSBgu64), [CABAL](https://open.spotify.com/artist/2bfK6ltXa60B2egnErJvlO) | [Absolute Onslaught](https://open.spotify.com/album/0K76v6EHAyK1fGjCIgQ7ld) | 4:18 |
 
-Snapshot ID: `AAAAAD422e4X25BADZDKUf5yOu689hvn`
+Snapshot ID: `AAAAAHt2L/YZsz7OkDLrpfm5Vtxo6O+Q`

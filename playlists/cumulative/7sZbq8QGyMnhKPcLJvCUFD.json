@@ -19953,6 +19953,24 @@
     },
     {
       "album": {
+        "name": "Heaven's Gate",
+        "url": "https://open.spotify.com/album/206fWdtWIIUV3JgdW0oYFW"
+      },
+      "artists": [
+        {
+          "name": "Whos Fault",
+          "url": "https://open.spotify.com/artist/4Biuvz61tKXgbVNUH4uTDS"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 302773,
+      "name": "Heaven's Gate",
+      "url": "https://open.spotify.com/track/1WnEWEIxd3IeifRRzU7vv1"
+    },
+    {
+      "album": {
         "name": "Heavenly",
         "url": "https://open.spotify.com/album/1xpjDJ5O5f6CwedPdhLYea"
       },

@@ -2,31 +2,31 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUTC08ZxLjSQ.md) - [plain]
 
 ### [Fresh Finds Arabia](https://open.spotify.com/playlist/37i9dQZF1DWUTC08ZxLjSQ)
 
-> The best new music by independent artists and labels from the MENA region\. Updates every Wednesday\. Cover: Milo\. Artwork: Isu Kim
+> The best new music by independent artists and labels from the MENA region\. Updates every Wednesday\. Cover: Kenzy\. Artwork: Isu Kim
 
-[Spotify](https://open.spotify.com/user/spotify) - 15,974 likes - 75 songs - 3 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 15,977 likes - 75 songs - 3 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [RADAR](https://open.spotify.com/track/06McU6WqFd04gcP7OT64e4) | [ميلو](https://open.spotify.com/artist/3mXE7BL3H3oCL16lpDtycN), [Andrew Amir](https://open.spotify.com/artist/7fTioWTi2v7zik4MMkHRsC) | [Underground](https://open.spotify.com/album/2uI4qM6Z4WXGK1b2VWVUsf) | 2:20 |
-| 2 | [RONALDO](https://open.spotify.com/track/31MCc2B0eHOCKLjjoiCVE6) | [Alshaikh](https://open.spotify.com/artist/7MgFtgGEvXlgQOVw07qHJ2) | [RONALDO](https://open.spotify.com/album/7KSLKF4rd4OQJZu4BxHr5r) | 2:48 |
-| 3 | [Fe Sanya](https://open.spotify.com/track/6aigpacaG47ZngBSVckCh8) | [Hasnaa](https://open.spotify.com/artist/6SKtCxfqVRlTtxKZOlh6H6), [el\-Maghrabi](https://open.spotify.com/artist/2cyinXFWqn5knXAPkwxznJ) | [Fe Sanya](https://open.spotify.com/album/5j42zMV14YHBsdj6XsqkVu) | 3:32 |
-| 4 | [الدنيا حلوة](https://open.spotify.com/track/3dL0SPbACIYAXkMpjuVGm6) | [Crashendo](https://open.spotify.com/artist/2zC5ghA71eHQekiHCaLolD) | [الدنيا حلوة](https://open.spotify.com/album/6rRZktFBhMdgRN6R5Xr8fs) | 3:33 |
-| 5 | [Mi amore](https://open.spotify.com/track/3W6UUGz9IOYmdgH2sDP7dW) | [KAPO](https://open.spotify.com/artist/4wBIRnApFLa3Bg0kCwSM1k) | [Chambre 7](https://open.spotify.com/album/0lYmNBWy9mfUf42Wlk7RYs) | 2:41 |
-| 6 | [3Lafekra](https://open.spotify.com/track/4RNzC5hvSCqt6Lva182bKj) | [Omaarr](https://open.spotify.com/artist/40f8gJJimKAaU6IJsU5N2M) | [3Lafekra](https://open.spotify.com/album/1oak3gCOnKERIyG2QN4ZFg) | 3:11 |
-| 7 | [Al Jannani \- الجنني](https://open.spotify.com/track/0CcFczsg4S3X8zliQ6wulw) | [Jafar amin](https://open.spotify.com/artist/5K2jz523RQaW8D6JpSqNLI) | [Al Jannani \- الجنني](https://open.spotify.com/album/6kSO4H7WtuGk5jmPFJ5DrK) | 2:37 |
-| 8 | [Love & Hayt](https://open.spotify.com/track/30RCUXZSDyLOqAeuAujSu5) | [Aziz Konkrite](https://open.spotify.com/artist/7s8PJjvTY4nc7BCgCpB4Ok) | [Siba Sawt\-System \#2](https://open.spotify.com/album/0o6l9J6NUWLeAjyLjvyaIr) | 7:21 |
-| 9 | [كل كلام الحب](https://open.spotify.com/track/4pp622Q93BjAtPPgF5PNXN) | [JUNIOR](https://open.spotify.com/artist/4gS38VxzflJMo9yt0wrlfv) | [كل كلام الحب](https://open.spotify.com/album/4sWLdKF5HuuYCKiMGTG4wH) | 3:24 |
-| 10 | [Mahontsh](https://open.spotify.com/track/5YwqzqGDFcP7gDCMDq4BVY) | [JAY](https://open.spotify.com/artist/0KhSPJdSH0IB1sLBp8Sdqs) | [Mahontsh](https://open.spotify.com/album/4VJpurmVFbMEZc9QEzGbuo) | 3:13 |
-| 11 | [Cheffar l'Brikat](https://open.spotify.com/track/5uQc0xMQT9ywAfPcwkVl8I) | [TELTACH](https://open.spotify.com/artist/1DWO7qYfYn1PDxoS96dnqj) | [Cheffar l'Brikat](https://open.spotify.com/album/4i48Wexb7zOK2cNPNjSY1b) | 3:38 |
-| 12 | [باشتاق](https://open.spotify.com/track/5u3vUsTapCf1dW0pTQxSWF) | [ASER B](https://open.spotify.com/artist/62bhH1mzK5U8z5TZoN8ZlP), [Júnior T](https://open.spotify.com/artist/1MYUszmFEtNVSEZ2UC92Sd) | [باشتاق](https://open.spotify.com/album/4Tl8Hs9DQJGgiAgIQpVLlG) | 3:00 |
-| 13 | [EL BADLA WEL FOSTAN](https://open.spotify.com/track/2xYITR2JakEl8VxnQQ0Th8) | [abulhawa](https://open.spotify.com/artist/6tRlI9czT4r9FOqR2KknHQ) | [EL BADLA WEL FOSTAN](https://open.spotify.com/album/56r3tZ6lin6O7ngwBcO4hO) | 2:55 |
-| 14 | [ACHNO LI DRK](https://open.spotify.com/track/6C8ialYQnNsrGAR7n2MRIf) | [IICYEE](https://open.spotify.com/artist/1IqwhszLHhFGS0yhhOiMLt), [Tal6y](https://open.spotify.com/artist/6gEitKikyabt7MFT0rCpFe) | [ACHNO LI DRK](https://open.spotify.com/album/67PM7r9xeoVfJooT3434qW) | 2:17 |
-| 15 | [Bizou](https://open.spotify.com/track/2QgwbAsme2H3LdMsFBpnYE) | [Maé](https://open.spotify.com/artist/5zKmjTnrm6HRVErp0BqGtp) | [Bizou](https://open.spotify.com/album/5j9HHGNguFZYb3Ptq3ZDNx) | 3:40 |
-| 16 | [wonder why](https://open.spotify.com/track/15WRWgiuNlB0cVJk3WST1c) | [Veintiuno](https://open.spotify.com/artist/6DWkZYGQNrv0tr1BCN0qzF), [Caspr](https://open.spotify.com/artist/2jZhkzr1I3z5DYQoULIVm7) | [Fúria](https://open.spotify.com/album/1zQnmEwJFvw6N4OdfDoRTf) | 2:09 |
-| 17 | [DAWAMA](https://open.spotify.com/track/5NZ8tIcWKIyrJvSJBOc485) | [Mazyn](https://open.spotify.com/artist/1MJhIfVlwyrtzcrC9x2IaA) | [HOWA](https://open.spotify.com/album/4NkoVXTwjGoMCdVfc54w6p) | 2:43 |
-| 18 | [Ala Babek](https://open.spotify.com/track/1Nsa6NekAdqfr3cQRUV3fx) | [Elias Setta](https://open.spotify.com/artist/1mp2J36BLQVfD9nEgGRWVC), [Lamya Almalki](https://open.spotify.com/artist/1IT19Z07orMjLioi2KKOHY) | [Ala Babek](https://open.spotify.com/album/5z8xJi1cBR3p4lyjo1yIno) | 4:35 |
-| 19 | [Wain Sareh](https://open.spotify.com/track/5AUuSnz0uHQCW4REisiMhJ) | [Kenzy](https://open.spotify.com/artist/4k4AUw8J0vdCD8k2qKq7rd) | [Wain Sareh](https://open.spotify.com/album/5gpiNHrwZdrxHpJftCIuAS) | 4:52 |
+| 1 | [Wain Sareh](https://open.spotify.com/track/5AUuSnz0uHQCW4REisiMhJ) | [Kenzy](https://open.spotify.com/artist/4k4AUw8J0vdCD8k2qKq7rd) | [Wain Sareh](https://open.spotify.com/album/5gpiNHrwZdrxHpJftCIuAS) | 4:52 |
+| 2 | [RADAR](https://open.spotify.com/track/06McU6WqFd04gcP7OT64e4) | [ميلو](https://open.spotify.com/artist/3mXE7BL3H3oCL16lpDtycN), [Andrew Amir](https://open.spotify.com/artist/7fTioWTi2v7zik4MMkHRsC) | [Underground](https://open.spotify.com/album/2uI4qM6Z4WXGK1b2VWVUsf) | 2:20 |
+| 3 | [RONALDO](https://open.spotify.com/track/31MCc2B0eHOCKLjjoiCVE6) | [Alshaikh](https://open.spotify.com/artist/7MgFtgGEvXlgQOVw07qHJ2) | [RONALDO](https://open.spotify.com/album/7KSLKF4rd4OQJZu4BxHr5r) | 2:48 |
+| 4 | [Fe Sanya](https://open.spotify.com/track/6aigpacaG47ZngBSVckCh8) | [Hasnaa](https://open.spotify.com/artist/6SKtCxfqVRlTtxKZOlh6H6), [el\-Maghrabi](https://open.spotify.com/artist/2cyinXFWqn5knXAPkwxznJ) | [Fe Sanya](https://open.spotify.com/album/5j42zMV14YHBsdj6XsqkVu) | 3:32 |
+| 5 | [الدنيا حلوة](https://open.spotify.com/track/3dL0SPbACIYAXkMpjuVGm6) | [Crashendo](https://open.spotify.com/artist/2zC5ghA71eHQekiHCaLolD) | [الدنيا حلوة](https://open.spotify.com/album/6rRZktFBhMdgRN6R5Xr8fs) | 3:33 |
+| 6 | [Mi amore](https://open.spotify.com/track/3W6UUGz9IOYmdgH2sDP7dW) | [KAPO](https://open.spotify.com/artist/4wBIRnApFLa3Bg0kCwSM1k) | [Chambre 7](https://open.spotify.com/album/0lYmNBWy9mfUf42Wlk7RYs) | 2:41 |
+| 7 | [3Lafekra](https://open.spotify.com/track/4RNzC5hvSCqt6Lva182bKj) | [Omaarr](https://open.spotify.com/artist/40f8gJJimKAaU6IJsU5N2M) | [3Lafekra](https://open.spotify.com/album/1oak3gCOnKERIyG2QN4ZFg) | 3:11 |
+| 8 | [Al Jannani \- الجنني](https://open.spotify.com/track/0CcFczsg4S3X8zliQ6wulw) | [Jafar amin](https://open.spotify.com/artist/5K2jz523RQaW8D6JpSqNLI) | [Al Jannani \- الجنني](https://open.spotify.com/album/6kSO4H7WtuGk5jmPFJ5DrK) | 2:37 |
+| 9 | [Love & Hayt](https://open.spotify.com/track/30RCUXZSDyLOqAeuAujSu5) | [Aziz Konkrite](https://open.spotify.com/artist/7s8PJjvTY4nc7BCgCpB4Ok) | [Siba Sawt\-System \#2](https://open.spotify.com/album/0o6l9J6NUWLeAjyLjvyaIr) | 7:21 |
+| 10 | [كل كلام الحب](https://open.spotify.com/track/4pp622Q93BjAtPPgF5PNXN) | [JUNIOR](https://open.spotify.com/artist/4gS38VxzflJMo9yt0wrlfv) | [كل كلام الحب](https://open.spotify.com/album/4sWLdKF5HuuYCKiMGTG4wH) | 3:24 |
+| 11 | [Mahontsh](https://open.spotify.com/track/5YwqzqGDFcP7gDCMDq4BVY) | [JAY](https://open.spotify.com/artist/0KhSPJdSH0IB1sLBp8Sdqs) | [Mahontsh](https://open.spotify.com/album/4VJpurmVFbMEZc9QEzGbuo) | 3:13 |
+| 12 | [Cheffar l'Brikat](https://open.spotify.com/track/5uQc0xMQT9ywAfPcwkVl8I) | [TELTACH](https://open.spotify.com/artist/1DWO7qYfYn1PDxoS96dnqj) | [Cheffar l'Brikat](https://open.spotify.com/album/4i48Wexb7zOK2cNPNjSY1b) | 3:38 |
+| 13 | [باشتاق](https://open.spotify.com/track/5u3vUsTapCf1dW0pTQxSWF) | [ASER B](https://open.spotify.com/artist/62bhH1mzK5U8z5TZoN8ZlP), [Júnior T](https://open.spotify.com/artist/1MYUszmFEtNVSEZ2UC92Sd) | [باشتاق](https://open.spotify.com/album/4Tl8Hs9DQJGgiAgIQpVLlG) | 3:00 |
+| 14 | [EL BADLA WEL FOSTAN](https://open.spotify.com/track/2xYITR2JakEl8VxnQQ0Th8) | [abulhawa](https://open.spotify.com/artist/6tRlI9czT4r9FOqR2KknHQ) | [EL BADLA WEL FOSTAN](https://open.spotify.com/album/56r3tZ6lin6O7ngwBcO4hO) | 2:55 |
+| 15 | [ACHNO LI DRK](https://open.spotify.com/track/6C8ialYQnNsrGAR7n2MRIf) | [IICYEE](https://open.spotify.com/artist/1IqwhszLHhFGS0yhhOiMLt), [Tal6y](https://open.spotify.com/artist/6gEitKikyabt7MFT0rCpFe) | [ACHNO LI DRK](https://open.spotify.com/album/67PM7r9xeoVfJooT3434qW) | 2:17 |
+| 16 | [Bizou](https://open.spotify.com/track/2QgwbAsme2H3LdMsFBpnYE) | [Maé](https://open.spotify.com/artist/5zKmjTnrm6HRVErp0BqGtp) | [Bizou](https://open.spotify.com/album/5j9HHGNguFZYb3Ptq3ZDNx) | 3:40 |
+| 17 | [wonder why](https://open.spotify.com/track/15WRWgiuNlB0cVJk3WST1c) | [Veintiuno](https://open.spotify.com/artist/6DWkZYGQNrv0tr1BCN0qzF), [Caspr](https://open.spotify.com/artist/2jZhkzr1I3z5DYQoULIVm7) | [Fúria](https://open.spotify.com/album/1zQnmEwJFvw6N4OdfDoRTf) | 2:09 |
+| 18 | [DAWAMA](https://open.spotify.com/track/5NZ8tIcWKIyrJvSJBOc485) | [Mazyn](https://open.spotify.com/artist/1MJhIfVlwyrtzcrC9x2IaA) | [HOWA](https://open.spotify.com/album/4NkoVXTwjGoMCdVfc54w6p) | 2:43 |
+| 19 | [Ala Babek](https://open.spotify.com/track/1Nsa6NekAdqfr3cQRUV3fx) | [Elias Setta](https://open.spotify.com/artist/1mp2J36BLQVfD9nEgGRWVC), [Lamya Almalki](https://open.spotify.com/artist/1IT19Z07orMjLioi2KKOHY) | [Ala Babek](https://open.spotify.com/album/5z8xJi1cBR3p4lyjo1yIno) | 4:35 |
 | 20 | [Eclipse](https://open.spotify.com/track/6PLlafCH5IqQkJHX3pBllr) | [Ryukk](https://open.spotify.com/artist/6W3wT7AX1kxceaifuk54iP) | [Eclipse](https://open.spotify.com/album/26do3rDYRpKSptiGGBEKPy) | 3:45 |
 | 21 | [Fekra Gowa Dmaghy](https://open.spotify.com/track/4ijT8yTatmxES3yc4j2ZNI) | [Vest](https://open.spotify.com/artist/7a3ylB0pQzc4E853hNdCKX), [Hila](https://open.spotify.com/artist/3A3pot8KOSN2Yozwl0NLuU) | [KIWI](https://open.spotify.com/album/5NrB1piyq6CiK7XE8dgBgt) | 1:39 |
 | 22 | [As2ela](https://open.spotify.com/track/4e2TJUe9uUjBjc6fbnWHtH) | [Sine](https://open.spotify.com/artist/1MQryKKB1q19LauQsB4GzI) | [As2ela](https://open.spotify.com/album/3IY5PQ1fXwxQgB37D12wf5) | 3:41 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUTC08ZxLjSQ.md) - [plain]
 | 74 | [Mashy Fe Tare2](https://open.spotify.com/track/50Tkn3IN2WVVTCnj0Imcy9) | [Bloodymarry](https://open.spotify.com/artist/4uEN26MTdsYpNuYdTYDQ40), [ZozRealStar](https://open.spotify.com/artist/24qBUbjR4lhdpmEDjEEL9b) | [DAH A2AL 7AGA 3ANDI](https://open.spotify.com/album/2uv1BRBbqMOmsyFSEImkGb) | 3:25 |
 | 75 | [Why?](https://open.spotify.com/track/7qFf6SSOAMxcg504aH6B24) | [MARCELINA](https://open.spotify.com/artist/40uwOoRjkCTQY2hlBr0qQi) | [Stargirl](https://open.spotify.com/album/0qmt9MtZFWsxzxh53yxiH7) | 3:45 |
 
-Snapshot ID: `AAAAAFtqsSJYoW7XKGZv8SNDM/bCdaw4`
+Snapshot ID: `AAAAAAVvEE55t90HBwlf+YRfmNDDi6x8`

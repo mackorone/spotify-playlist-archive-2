@@ -2,7 +2,7 @@
 
 ### [Locked In](https://open.spotify.com/playlist/37i9dQZF1DWTl4y3vgJOXW)
 
-> Fourth quarter, two minutes left .\. get locked in\. Cover: Caleb Williams
+> Fourth quarter, two minutes left .\. get locked in\. Cover: LeBron James
 
 966 songs - 2 day 0 hr 48 min
 

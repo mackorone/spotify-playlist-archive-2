@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3oRZ26ZzwxF.md) - [plain]
 
 > Le meilleur du rap africain francophone\. Photo : døpelym
 
-[Spotify](https://open.spotify.com/user/spotify) - 81,216 likes - 50 songs - 2 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 81,289 likes - 50 songs - 2 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [FAUT PAS TE FÂCHER](https://open.spotify.com/track/0RYmCnxasWyViunIUrJcWJ) | [døpelym](https://open.spotify.com/artist/6CIALFc80ExDhcy2xI6eJs), [Lamoula$](https://open.spotify.com/artist/4cNtgPYsS8zJp72VrSky1L) | [FAUT PAS TE FÂCHER](https://open.spotify.com/album/1Vrv0K7OAMsz23qNpJjVc9) | 2:44 |
 | 2 | [DIEUDONNÉ](https://open.spotify.com/track/0Agnyy7L45RZjyKmCnuot9) | [LA B7](https://open.spotify.com/artist/2DDfQfbUPLpF75S7bIDuod) | [DIEUDONNÉ](https://open.spotify.com/album/03VMjNRqbq9SFEY2WG0aNV) | 2:29 |
-| 3 | [BAHI \(feat\. OG Mahilet\)](https://open.spotify.com/track/6AbNKW8w5Vu5QAxvWevJqz) | [Wantché](https://open.spotify.com/artist/12IHM2ppR26NmIUesKOGZQ), [OG Mahilet](https://open.spotify.com/artist/3WbcgjqtToJiTxZ3IlibGT) | [BAHI \(feat\. OG Mahilet\)](https://open.spotify.com/album/0XA9mBDULejjfUvQIcpOtf) | 2:44 |
+| 3 | [BAHI](https://open.spotify.com/track/6AbNKW8w5Vu5QAxvWevJqz) | [Wantché](https://open.spotify.com/artist/12IHM2ppR26NmIUesKOGZQ), [OG Mahilet](https://open.spotify.com/artist/3WbcgjqtToJiTxZ3IlibGT) | [BAHI](https://open.spotify.com/album/0XA9mBDULejjfUvQIcpOtf) | 2:44 |
 | 4 | [Nigisa](https://open.spotify.com/track/2Lh9bpz4Je8up9jwXiwKEs) | [BabyDaiz](https://open.spotify.com/artist/75ffkjzl2yQm2wRvP5QL4s), [Didi B](https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4) | [KINDOKI](https://open.spotify.com/album/6XFYhNt5ma9mTyWNWin8lD) | 3:26 |
 | 5 | [BIRDMAN & WEEZY](https://open.spotify.com/track/5quU5eEvZCoIMe52Yg47ZA) | [AsapJo](https://open.spotify.com/artist/5cdZ7LRfcRPpHrz0DWXZgv), [Himra](https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS) | [NOUCHI TRAP VOL 1](https://open.spotify.com/album/2P3c2J4NJzrksbKN2WIuRd) | 3:38 |
 | 6 | [Migbo \- Remix](https://open.spotify.com/track/2uKYG8QCwSWWFqJLUaRZ3K) | [Sethlo](https://open.spotify.com/artist/2PTCG1mxDKcnGzHIiCuVON), [L'Oiseau Rare](https://open.spotify.com/artist/4IAlTRWiKoAqAQLgyupL0U) | [Migbo \(Remix\)](https://open.spotify.com/album/4ELI9VcvrNzVd9aTV1HBxS) | 2:55 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3oRZ26ZzwxF.md) - [plain]
 | 49 | [Blue Sky](https://open.spotify.com/track/0C34YOH9c2jQp2EJXiIW4W) | [Dayo Lamar](https://open.spotify.com/artist/05bfMROifJpylezJUnm10j) | [Creme Star](https://open.spotify.com/album/2qYHjeL3xWVQvBAgx3M7Ho) | 2:10 |
 | 50 | [Happiness](https://open.spotify.com/track/6y3eM48BvzpMCk9DaiFarx) | [Miss kala kala](https://open.spotify.com/artist/73vwqIImTdACRMndLzff9a) | [Happiness](https://open.spotify.com/album/50L0Y1UjqLn7TtmjEGOUky) | 3:00 |
 
-Snapshot ID: `AAAAAMtUVATvXeFFYADvts9vJfCxFoq1`
+Snapshot ID: `AAAAAJ3m7RYYumwKCRwdfdygOp4/OiZf`

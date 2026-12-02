@@ -1033,6 +1033,24 @@
     },
     {
       "album": {
+        "name": "Himmel Dabei",
+        "url": "https://open.spotify.com/album/3Wc6YLmrhnwgs13wXgAoOR"
+      },
+      "artists": [
+        {
+          "name": "CLARASCHEIN",
+          "url": "https://open.spotify.com/artist/3G6VR0fzmyjvNSxZx6480w"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194716,
+      "name": "Himmel Dabei",
+      "url": "https://open.spotify.com/track/52kFV36gOf7BK8jxaVF7ay"
+    },
+    {
+      "album": {
         "name": "Hope",
         "url": "https://open.spotify.com/album/4rvubClwvLBYoVnJOzgmZi"
       },

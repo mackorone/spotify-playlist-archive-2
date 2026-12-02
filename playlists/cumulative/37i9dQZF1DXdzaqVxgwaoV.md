@@ -4,7 +4,7 @@
 
 > En modo: simulacro navideño 🎄 🎅🏼
 
-452 songs - 1 day 3 hr 1 min
+453 songs - 1 day 3 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -153,7 +153,7 @@
 | [El Pesebre \- Instrumental](https://open.spotify.com/track/5KNKiro57zPRBSqZQswpOi) | [Afrosound](https://open.spotify.com/artist/0i4Qda0k4nf7jnNHmSNpYv) | [En Navidad: Grandes Éxitos de Todos los Tiempos](https://open.spotify.com/album/5CARr705cUfbuyHUVvmu35) | 2:43 | 2024-10-17 | 2024-11-17 |
 | [El Pesebre \- Instrumental](https://open.spotify.com/track/5isIEDSILA8VAnl8c2Ey1C) | [Afrosound](https://open.spotify.com/artist/0i4Qda0k4nf7jnNHmSNpYv) | [Afrosound](https://open.spotify.com/album/5JbuV37huKu6rER4zsyniF) | 2:43 | 2026-05-29 | 2026-08-25 |
 | [El Pichón](https://open.spotify.com/track/1UcmXqYYHTe3qvYaisKwsc) | [Ryan Castro](https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz), [SOG](https://open.spotify.com/artist/18dspUI6gqabm5XCC2RcUD) | [El Pichón](https://open.spotify.com/album/0lI9BJdfQK8wq9AlQEuUZi) | 3:11 | 2023-12-15 |  |
-| [El Porteñito](https://open.spotify.com/track/1jJnywpOLOkrdQK3loWnxZ) | [Banda La Bocana](https://open.spotify.com/artist/2mNk9YrmPJ7DsCKqQsYEEF) | [Grandes Éxitos](https://open.spotify.com/album/1hrtxfYCglIx47SZN8CVI1) | 5:49 | 2023-12-20 |  |
+| [El Porteñito](https://open.spotify.com/track/1jJnywpOLOkrdQK3loWnxZ) | [Banda La Bocana](https://open.spotify.com/artist/2mNk9YrmPJ7DsCKqQsYEEF) | [Grandes Éxitos](https://open.spotify.com/album/1hrtxfYCglIx47SZN8CVI1) | 5:49 | 2023-12-20 | 2026-12-02 |
 | [El Porteñito](https://open.spotify.com/track/5qCP0n5scUSAROmmMbasun) | [Banda La Bocana](https://open.spotify.com/artist/2mNk9YrmPJ7DsCKqQsYEEF), [Álvaro Pizarro](https://open.spotify.com/artist/4eiC0sYaGHyVLkK7vvoOOc) | [Música Tropical de Colombia, Vol\. 5](https://open.spotify.com/album/1E4Flx3wbmAbfcYfixNLeM) | 5:52 | 2025-09-09 | 2025-10-04 |
 | [El Preso](https://open.spotify.com/track/5N8HRh3pKXakJrdxQKMi1j) | [Fruko Y Sus Tesos](https://open.spotify.com/artist/5aAlzehdUM14I4ppq24Xob) | [Narcos, Vol\. 2 \(More Music from the Netflix Original Series\)](https://open.spotify.com/album/0EJRlYjvVcym9K4wrww9vB) | 4:53 | 2023-02-03 | 2026-09-25 |
 | [El Preso](https://open.spotify.com/track/1Fp4njyRHJYyMTKP899c0q) | [Fruko Y Sus Tesos](https://open.spotify.com/artist/5aAlzehdUM14I4ppq24Xob), [Wilson "Saoko" Manyoma](https://open.spotify.com/artist/43zrpWYGTWyHmRAmhE07u0) | [Fruko el Grande](https://open.spotify.com/album/4VwcUaZ0yWCHp9hEDue09C) | 4:54 | 2023-11-09 | 2024-04-19 |
@@ -204,6 +204,7 @@
 | [Hace Un Mes](https://open.spotify.com/track/19KZJ2NUoJQnNuKFPlqTD2) | [Los Corraleros De Majagual](https://open.spotify.com/artist/4gUlOT8yUtjFDWKlkEpLI4), [Julio Erazo](https://open.spotify.com/artist/5MQLAzmqK0zHHmZ9yBwFZ6) | [Éxitos De Los Corraleros De Majagual, Vol\. 1](https://open.spotify.com/album/6RV9Anr0Ybyry8DPhQwyyA) | 3:09 | 2025-09-09 | 2025-10-04 |
 | [Hace un Mes](https://open.spotify.com/track/4eXKLkP8QUYn1Ph90npuhe) | [Los Corraleros De Majagual](https://open.spotify.com/artist/4gUlOT8yUtjFDWKlkEpLI4), [Julio Erazo](https://open.spotify.com/artist/5MQLAzmqK0zHHmZ9yBwFZ6) | [Éxitos los Corraleros de Majagual](https://open.spotify.com/album/6DTw8ppotAPp9Gcyj4DsXX) | 3:09 | 2024-09-01 | 2024-10-18 |
 | [Ilusiones](https://open.spotify.com/track/2jHaeV9nx3KARH8srHZFER) | [Diomedes Diaz](https://open.spotify.com/artist/66NweiA3nU84k1S3SZdTSG), [Franco Argüelles](https://open.spotify.com/artist/66pMOS7QsO8moXgL0Zza6q) | [Experiencias Vividas](https://open.spotify.com/album/7jN66YGPSXc7ibUmQHqsWq) | 4:32 | 2023-11-09 | 2024-04-19 |
+| [Juanita Bonita](https://open.spotify.com/track/2NfVzt5hIFhLhJvVxNzgRK) | [Billo's Caracas Boys](https://open.spotify.com/artist/38zyliF0xdJKS7k1BIEuL6) | [Clásicos de Oro de la Billo Caracas Boy's](https://open.spotify.com/album/5YgiH1ubwBvNWXM9xhSAsB) | 2:53 | 2026-11-20 |  |
 | [Junto A Tu Corazon](https://open.spotify.com/track/0weoBV2J1VVaNrjD8h4bLx) | [Miguel Moly](https://open.spotify.com/artist/597Qn1wBw1ZwHNIzeRxOm8) | [Y Como Se Mata El Gusano?](https://open.spotify.com/album/4XYaFGWLlnQoOsUanKU4NK) | 3:16 | 2023-02-03 | 2026-11-23 |
 | [La Banda Borracha](https://open.spotify.com/track/5re4akm7ImQOsyea86iSQ3) | [Alfredo Gutierrez](https://open.spotify.com/artist/7esYnrPzQX1JWWIyWxYu5A) | [Que Gran Relajo](https://open.spotify.com/album/2RVseF0K75urCaJDlE5QV1) | 3:23 | 2025-11-20 | 2026-11-20 |
 | [La Bella](https://open.spotify.com/track/3PxEzDstsoGbGx4sNXwjRR) | [Lisandro Meza](https://open.spotify.com/artist/2iewjNvcxTxH8Pyi7S0KF3) | [Soy Colombiano](https://open.spotify.com/album/0widRma6o6NPjpQDALT1fW) | 4:27 | 2023-12-05 | 2024-01-24 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5lRSrGdS0OSrkB7gt4jdb0.md) - [plain]
 
 > We all need an angry playlist
 
-[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 1 like - 67 songs - 3 hr 49 min
+[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 1 like - 68 songs - 3 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -75,5 +75,6 @@ pretty - [cumulative](/playlists/cumulative/5lRSrGdS0OSrkB7gt4jdb0.md) - [plain]
 | 65 | [Choke](https://open.spotify.com/track/37mfTcSlX60JtAvAETytGs) | [I DONT KNOW HOW BUT THEY FOUND ME](https://open.spotify.com/artist/0Raaw7kr1Vzat4ZvHzjsJR) | [Choke](https://open.spotify.com/album/2KwVOjuUAYp2qtdBcFDfCn) | 3:15 |
 | 66 | [I'm Pissed](https://open.spotify.com/track/1lLQ2ZP5gNu4Iq35CXLwAt) | [Thumpasaurus](https://open.spotify.com/artist/13peDbMKVZpn5nanRC96WJ) | [Thumpaverse](https://open.spotify.com/album/7ps0rVhNghO82IhDctJNCi) | 3:14 |
 | 67 | [Fuck Up Your Shit](https://open.spotify.com/track/0W80RUTEEz2g4tI0Gi80PW) | [Carter Vail](https://open.spotify.com/artist/4Bu9DnBZ12oX7MiiaJy9hK) | [Songs From The Internet](https://open.spotify.com/album/1ReabFSPvG8LqZkdNpimFX) | 0:44 |
+| 68 | [White Fang Safari](https://open.spotify.com/track/4adeVZNfp9gq4hBKIFzfpH) | [Victor Jones](https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD) | [Zookeeper](https://open.spotify.com/album/1Ph02KpjfaJpG1d1AISmhp) | 2:48 |
 
-Snapshot ID: `AAAAUgKvRWzhHxl7vwC2kx5UCUZjD38p`
+Snapshot ID: `AAAAU96s0QM9UAXDuRPecwUt4//IGmLd`

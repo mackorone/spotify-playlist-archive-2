@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Lvxss1qTW2.md) - [plain]
 
 > The future hits of today\. Up Next: EF Moon
 
-[Spotify](https://open.spotify.com/user/spotify) - 125,578 likes - 80 songs - 3 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 125,662 likes - 80 songs - 3 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Lvxss1qTW2.md) - [plain]
 | 79 | [Offline](https://open.spotify.com/track/52XWV7WV93wB9PHo7Vs2J2) | [Priesst](https://open.spotify.com/artist/4Z3LLYwCpB9OKKaSttnapP) | [Offline](https://open.spotify.com/album/4Gu7rukCVGg6wn8gwTRE7x) | 2:13 |
 | 80 | [inbox](https://open.spotify.com/track/2OgRUcO3lNnfFWHwDfCn9L) | [Minz](https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT), [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9) | [inbox](https://open.spotify.com/album/3RZLDACGif814xMj3EbnBB) | 2:42 |
 
-Snapshot ID: `AAAAAK/Nc+UQY2oWb6v+O9B1mWXnjmJC`
+Snapshot ID: `AAAAAFKeBRDyYsXpz5XU9ov99lFdwUKE`

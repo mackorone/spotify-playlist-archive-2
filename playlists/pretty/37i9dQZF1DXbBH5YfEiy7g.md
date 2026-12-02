@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBH5YfEiy7g.md) - [plain]
 
 > Praise and Worship your way with the best South African Gospel music\.  Cover: Benjamin Dube
 
-[Spotify](https://open.spotify.com/user/spotify) - 80,855 likes - 100 songs - 11 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 80,923 likes - 100 songs - 11 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBH5YfEiy7g.md) - [plain]
 | 99 | [Lalela i'ndaba \(Bafungile\)](https://open.spotify.com/track/3nKOfpAL7uEq3yHrpt6HoX) | [Umlazi Gospel Choir](https://open.spotify.com/artist/2ZMR6Ck9Z8CbHb64yuJXbi) | [Lalel'Indaba](https://open.spotify.com/album/5T6pTI7hGR9iA0bbW4C8LD) | 4:34 |
 | 100 | [Amandla \- Live](https://open.spotify.com/track/1aouk0cuImwh43TboSr12l) | [Brilliant Baloyi](https://open.spotify.com/artist/4WrGUdLd8aQOczzzPZdnuA), [Sesi Rhoda](https://open.spotify.com/artist/5QGDLCb92eloRXUmd9UIGq) | [Amandla \(Live\)](https://open.spotify.com/album/3OoMombUZCPzfif0JtaRPD) | 8:54 |
 
-Snapshot ID: `AAAAAO+hest4FHnaqEGh4UlB/xqyuVZ4`
+Snapshot ID: `AAAAAJnN2imRRZMkRNwOd4b/8ldgSHF9`

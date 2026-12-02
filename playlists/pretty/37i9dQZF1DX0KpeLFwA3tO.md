@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0KpeLFwA3tO.md) - [plain]
 
 > The best new music from the wide world of punk\. Cover: Lambrini Girls
 
-[Spotify](https://open.spotify.com/user/spotify) - 337,025 likes - 100 songs - 5 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 337,014 likes - 100 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0KpeLFwA3tO.md) - [plain]
 | 99 | [Virtual Lover](https://open.spotify.com/track/2PpCKWp67hO4NKvQr10Q8o) | [xiao xiao](https://open.spotify.com/artist/4oiBay4ATBcD4ujBsLobCK) | [Virtual Lover](https://open.spotify.com/album/14WobYbgG7aNhM09C7np58) | 3:29 |
 | 100 | [VOID](https://open.spotify.com/track/6QddY6kBcZW7Kg6a8Y5uAe) | [FANGZ](https://open.spotify.com/artist/6PuJrdkZtPSasOeTO3MJEy) | [VOID](https://open.spotify.com/album/7ivD2qJ3hAoL75JKPxhUfS) | 3:34 |
 
-Snapshot ID: `AAAAAAoJIZL8kTeM+PdME4IfskDDix6Q`
+Snapshot ID: `AAAAAEHyvU0qxANB1Qfnhl5UyRlfq27B`

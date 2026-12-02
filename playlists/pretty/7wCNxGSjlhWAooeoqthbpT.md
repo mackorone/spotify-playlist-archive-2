@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/7wCNxGSjlhWAooeoqthbpT.md) - [plain]
 
 > Vibe out with Epic Records cover: Molly Santana
 
-[Epic Records](https://open.spotify.com/user/epicrecords) - 7,679 likes - 54 songs - 2 hr 47 min
+[Epic Records](https://open.spotify.com/user/epicrecords) - 7,673 likes - 54 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

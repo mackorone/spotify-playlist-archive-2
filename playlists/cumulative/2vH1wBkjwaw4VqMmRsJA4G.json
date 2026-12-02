@@ -197,6 +197,24 @@
     },
     {
       "album": {
+        "name": "The Construct",
+        "url": "https://open.spotify.com/album/0J0iFQu0BFcAnBICa2mg7D"
+      },
+      "artists": [
+        {
+          "name": "Victor Jones",
+          "url": "https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 371666,
+      "name": "Shoulder Song",
+      "url": "https://open.spotify.com/track/0qp5lHiCnA5Ew2Dh1zfVjp"
+    },
+    {
+      "album": {
         "name": "DEMIDEVIL",
         "url": "https://open.spotify.com/album/438ToDoVaJH5aTIXXrlDyI"
       },

@@ -11407,6 +11407,28 @@
     },
     {
       "album": {
+        "name": "Thirike",
+        "url": "https://open.spotify.com/album/0hho8uX6hFFLpFrQSz5n5S"
+      },
+      "artists": [
+        {
+          "name": "Umer Nidhal",
+          "url": "https://open.spotify.com/artist/3rkiH4BiBMxgiOONaE4eSp"
+        },
+        {
+          "name": "Sachin Warrier",
+          "url": "https://open.spotify.com/artist/7wkeZcQtvDAeGvrTQO2hfK"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198298,
+      "name": "Thirike",
+      "url": "https://open.spotify.com/track/0SvbMPNPFiVUsthBcbIIPm"
+    },
+    {
+      "album": {
         "name": "SEASON OF SOLITUDE",
         "url": "https://open.spotify.com/album/5MnKW5MwBx9w7fCsUbTroA"
       },

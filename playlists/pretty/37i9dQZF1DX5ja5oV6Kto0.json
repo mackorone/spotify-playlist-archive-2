@@ -1,12 +1,12 @@
 {
   "description": "The new wave of alternative, genre-bending and creative afro fusion music: Zaylevelten",
-  "num_followers": 114934,
+  "num_followers": 114957,
   "original_name": "Alt\u00e9 Cruise",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPMJeDiC/yHURw53L4QKyXrTOyMy",
+  "snapshot_id": "AAAAANCwZk2laAeY/sVFrFYn+s+ptpbi",
   "tracks": [
     {
       "added_at": "2026-11-27 00:01:49",
@@ -595,42 +595,6 @@
     {
       "added_at": "2026-11-27 00:01:49",
       "album": {
-        "name": "JUSTINA (feat. Ruger)",
-        "url": "https://open.spotify.com/album/5DyGzlE7Y0xtmtFmo4y4Z8"
-      },
-      "artists": [
-        {
-          "name": "Blaqbonez",
-          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
-        },
-        {
-          "name": "Ruger",
-          "url": "https://open.spotify.com/artist/0a1SidMjD8D6EHvJph4n2H"
-        }
-      ],
-      "duration_ms": 128659,
-      "name": "JUSTINA (feat. Ruger)",
-      "url": "https://open.spotify.com/track/09kmmrYVi31ZrO01z15PVb"
-    },
-    {
-      "added_at": "2026-11-27 00:01:49",
-      "album": {
-        "name": "Swagstar",
-        "url": "https://open.spotify.com/album/02m9kBTURJaGfvmr1Z0rEV"
-      },
-      "artists": [
-        {
-          "name": "WAVE$TAR",
-          "url": "https://open.spotify.com/artist/35l6bXa97M4hhvQ3e058PZ"
-        }
-      ],
-      "duration_ms": 151004,
-      "name": "RIC FLAIR DRIP",
-      "url": "https://open.spotify.com/track/0fCGLUYkP2mVb873CkCfCl"
-    },
-    {
-      "added_at": "2026-11-27 00:01:49",
-      "album": {
         "name": "go too far",
         "url": "https://open.spotify.com/album/6Y8QBgXPiPq1LU0iIfeWco"
       },
@@ -651,6 +615,42 @@
       "duration_ms": 129374,
       "name": "go too far",
       "url": "https://open.spotify.com/track/12uP0gIJGu3zDvJGLmbB1s"
+    },
+    {
+      "added_at": "2026-11-27 00:01:49",
+      "album": {
+        "name": "Swagstar",
+        "url": "https://open.spotify.com/album/02m9kBTURJaGfvmr1Z0rEV"
+      },
+      "artists": [
+        {
+          "name": "WAVE$TAR",
+          "url": "https://open.spotify.com/artist/35l6bXa97M4hhvQ3e058PZ"
+        }
+      ],
+      "duration_ms": 151004,
+      "name": "RIC FLAIR DRIP",
+      "url": "https://open.spotify.com/track/0fCGLUYkP2mVb873CkCfCl"
+    },
+    {
+      "added_at": "2026-11-27 00:01:49",
+      "album": {
+        "name": "JUSTINA (feat. Ruger)",
+        "url": "https://open.spotify.com/album/5DyGzlE7Y0xtmtFmo4y4Z8"
+      },
+      "artists": [
+        {
+          "name": "Blaqbonez",
+          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
+        },
+        {
+          "name": "Ruger",
+          "url": "https://open.spotify.com/artist/0a1SidMjD8D6EHvJph4n2H"
+        }
+      ],
+      "duration_ms": 128659,
+      "name": "JUSTINA (feat. Ruger)",
+      "url": "https://open.spotify.com/track/09kmmrYVi31ZrO01z15PVb"
     },
     {
       "added_at": "2026-11-27 00:01:49",
@@ -1259,6 +1259,26 @@
     {
       "added_at": "2026-11-27 00:01:49",
       "album": {
+        "name": "#flowstate",
+        "url": "https://open.spotify.com/album/6MWeAxK9tsH3ozNCcy1lfH"
+      },
+      "artists": [
+        {
+          "name": "Zen Univrse",
+          "url": "https://open.spotify.com/artist/5CSSzEHLGMcRVwq340BpHl"
+        },
+        {
+          "name": "PsychoYP",
+          "url": "https://open.spotify.com/artist/4Hyl7QROvzELSzMO7OXdjr"
+        }
+      ],
+      "duration_ms": 112741,
+      "name": "#toomuchswag",
+      "url": "https://open.spotify.com/track/1STZzSByzeHohDFEQbe7Vn"
+    },
+    {
+      "added_at": "2026-11-27 00:01:49",
+      "album": {
         "name": "A Street Kid's Diary",
         "url": "https://open.spotify.com/album/03CVM99wc5g02qpBGKgfYM"
       },
@@ -1279,26 +1299,6 @@
       "duration_ms": 223020,
       "name": "OTS",
       "url": "https://open.spotify.com/track/4Wq6zxgdDDHqsVOYv9T0bz"
-    },
-    {
-      "added_at": "2026-11-27 00:01:49",
-      "album": {
-        "name": "#flowstate",
-        "url": "https://open.spotify.com/album/6MWeAxK9tsH3ozNCcy1lfH"
-      },
-      "artists": [
-        {
-          "name": "Zen Univrse",
-          "url": "https://open.spotify.com/artist/5CSSzEHLGMcRVwq340BpHl"
-        },
-        {
-          "name": "PsychoYP",
-          "url": "https://open.spotify.com/artist/4Hyl7QROvzELSzMO7OXdjr"
-        }
-      ],
-      "duration_ms": 112741,
-      "name": "#toomuchswag",
-      "url": "https://open.spotify.com/track/1STZzSByzeHohDFEQbe7Vn"
     },
     {
       "added_at": "2026-11-27 00:01:49",
@@ -1391,6 +1391,54 @@
     {
       "added_at": "2026-11-27 00:01:49",
       "album": {
+        "name": "No Stylist",
+        "url": "https://open.spotify.com/album/7ErtK2uvBc6xxUFfq50ejO"
+      },
+      "artists": [
+        {
+          "name": "Egertton",
+          "url": "https://open.spotify.com/artist/4Hz1UttsadDCW4xA41XKoV"
+        },
+        {
+          "name": "YKB",
+          "url": "https://open.spotify.com/artist/2f8rjDwhSy9IDL6sB6BEEE"
+        },
+        {
+          "name": "Gimba",
+          "url": "https://open.spotify.com/artist/6ce9dKPssK7XOIyar9S4vK"
+        },
+        {
+          "name": "Twitchpapi",
+          "url": "https://open.spotify.com/artist/5kZxf4lsVpHE9AnLqUpmpZ"
+        }
+      ],
+      "duration_ms": 173124,
+      "name": "No Stylist",
+      "url": "https://open.spotify.com/track/0MmquwEJ2BPZOCWfuV0IfT"
+    },
+    {
+      "added_at": "2026-11-27 00:01:49",
+      "album": {
+        "name": "Daddy, I'm Going Out",
+        "url": "https://open.spotify.com/album/26l5EcfY8MUwU0W86Eo3Qy"
+      },
+      "artists": [
+        {
+          "name": "DETO BLACK",
+          "url": "https://open.spotify.com/artist/2Hgj50QKDLwDTRjb42hRIT"
+        },
+        {
+          "name": "Bree Runway",
+          "url": "https://open.spotify.com/artist/58hqTaCiqGrMsNmmm3qL7w"
+        }
+      ],
+      "duration_ms": 152142,
+      "name": "Daddy, I'm Going Out",
+      "url": "https://open.spotify.com/track/3PkU0NhQmbeh1lIsDi8tyr"
+    },
+    {
+      "added_at": "2026-11-27 00:01:49",
+      "album": {
         "name": "Bilingual Baddie(BB)",
         "url": "https://open.spotify.com/album/5w9mCgHkFdDDrHVzTmuToU"
       },
@@ -1431,26 +1479,6 @@
     {
       "added_at": "2026-11-27 00:01:49",
       "album": {
-        "name": "Daddy, I'm Going Out",
-        "url": "https://open.spotify.com/album/26l5EcfY8MUwU0W86Eo3Qy"
-      },
-      "artists": [
-        {
-          "name": "DETO BLACK",
-          "url": "https://open.spotify.com/artist/2Hgj50QKDLwDTRjb42hRIT"
-        },
-        {
-          "name": "Bree Runway",
-          "url": "https://open.spotify.com/artist/58hqTaCiqGrMsNmmm3qL7w"
-        }
-      ],
-      "duration_ms": 152142,
-      "name": "Daddy, I'm Going Out",
-      "url": "https://open.spotify.com/track/3PkU0NhQmbeh1lIsDi8tyr"
-    },
-    {
-      "added_at": "2026-11-27 00:01:49",
-      "album": {
         "name": "ghanamu$tgo",
         "url": "https://open.spotify.com/album/0a085Ir8NI4ezgglf0Cs3L"
       },
@@ -1479,34 +1507,6 @@
       "duration_ms": 158537,
       "name": "ROCK & SLIDE",
       "url": "https://open.spotify.com/track/1MiinqNShZaTkB2QA1Budc"
-    },
-    {
-      "added_at": "2026-11-27 00:01:49",
-      "album": {
-        "name": "No Stylist",
-        "url": "https://open.spotify.com/album/7ErtK2uvBc6xxUFfq50ejO"
-      },
-      "artists": [
-        {
-          "name": "Egertton",
-          "url": "https://open.spotify.com/artist/4Hz1UttsadDCW4xA41XKoV"
-        },
-        {
-          "name": "YKB",
-          "url": "https://open.spotify.com/artist/2f8rjDwhSy9IDL6sB6BEEE"
-        },
-        {
-          "name": "Gimba",
-          "url": "https://open.spotify.com/artist/6ce9dKPssK7XOIyar9S4vK"
-        },
-        {
-          "name": "Twitchpapi",
-          "url": "https://open.spotify.com/artist/5kZxf4lsVpHE9AnLqUpmpZ"
-        }
-      ],
-      "duration_ms": 173124,
-      "name": "No Stylist",
-      "url": "https://open.spotify.com/track/0MmquwEJ2BPZOCWfuV0IfT"
     }
   ],
   "unique_name": "Alt\u00e9 Cruise",

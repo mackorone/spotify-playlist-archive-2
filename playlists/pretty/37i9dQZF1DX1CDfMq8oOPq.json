@@ -1,12 +1,12 @@
 {
   "description": " casaco de pele \u2705 cabelo sempre na estica \u2705 // Afrodite Bxd",
-  "num_followers": 104586,
+  "num_followers": 104571,
   "original_name": "Baby Hair",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGBx3DN+nT8dtDgmIetsSz6ZYLK8",
+  "snapshot_id": "AAAAACbP9wN2meXyOPknmj9YdPDTXceE",
   "tracks": [
     {
       "added_at": "2026-11-27 11:50:08",
@@ -767,30 +767,6 @@
     {
       "added_at": "2026-11-27 11:50:08",
       "album": {
-        "name": "O OURO",
-        "url": "https://open.spotify.com/album/6Z2zqrGvbVqHhQEKdUbUOs"
-      },
-      "artists": [
-        {
-          "name": "Mylena Drague",
-          "url": "https://open.spotify.com/artist/1ODMXHrfQ2k5trZl4HqM4d"
-        },
-        {
-          "name": "Luzk",
-          "url": "https://open.spotify.com/artist/330Q01SQBu9PZkCwmsELsy"
-        },
-        {
-          "name": "Damarcus",
-          "url": "https://open.spotify.com/artist/1wv6AJd7XarhSVOIxRhWnc"
-        }
-      ],
-      "duration_ms": 152470,
-      "name": "O OURO",
-      "url": "https://open.spotify.com/track/0XiCLdW2aLwm6LcyHvirWq"
-    },
-    {
-      "added_at": "2026-11-27 11:50:08",
-      "album": {
         "name": "Daria um Filme",
         "url": "https://open.spotify.com/album/53oomJcea1w6NxO9yb3Nul"
       },
@@ -811,6 +787,30 @@
       "duration_ms": 161151,
       "name": "Daria um Filme",
       "url": "https://open.spotify.com/track/60ebdd8aFtIgcbOM9gpHgA"
+    },
+    {
+      "added_at": "2026-11-27 11:50:08",
+      "album": {
+        "name": "O OURO",
+        "url": "https://open.spotify.com/album/6Z2zqrGvbVqHhQEKdUbUOs"
+      },
+      "artists": [
+        {
+          "name": "Mylena Drague",
+          "url": "https://open.spotify.com/artist/1ODMXHrfQ2k5trZl4HqM4d"
+        },
+        {
+          "name": "Luzk",
+          "url": "https://open.spotify.com/artist/330Q01SQBu9PZkCwmsELsy"
+        },
+        {
+          "name": "Damarcus",
+          "url": "https://open.spotify.com/artist/1wv6AJd7XarhSVOIxRhWnc"
+        }
+      ],
+      "duration_ms": 152470,
+      "name": "O OURO",
+      "url": "https://open.spotify.com/track/0XiCLdW2aLwm6LcyHvirWq"
     },
     {
       "added_at": "2026-11-27 11:50:08",

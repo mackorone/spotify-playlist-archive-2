@@ -1,12 +1,12 @@
 {
   "description": "New Music from Kollywood.\nCover : Scene",
-  "num_followers": 772290,
+  "num_followers": 772379,
   "original_name": "Latest Tamil",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGsbo3jwtScXgFJCUWLKp1+7jIkP",
+  "snapshot_id": "AAAAADRFqUhtK11qkL/lJ+413pOljFLR",
   "tracks": [
     {
       "added_at": "2026-11-26 08:12:15",
@@ -87,6 +87,30 @@
       "duration_ms": 230576,
       "name": "Aachi Aachi (From \"Inji Vellam\")",
       "url": "https://open.spotify.com/track/1ddq1BdHfzGjGRgMQcCz4n"
+    },
+    {
+      "added_at": "2026-12-02 04:39:06",
+      "album": {
+        "name": "Aasa Aththaan (From \"Pocket Novel\")",
+        "url": "https://open.spotify.com/album/1O9trZEYPyyD6WPYgxHeLi"
+      },
+      "artists": [
+        {
+          "name": "G. V. Prakash",
+          "url": "https://open.spotify.com/artist/5VVN3xZw1i2qihfITZlvCZ"
+        },
+        {
+          "name": "Shivani Panneerselvam",
+          "url": "https://open.spotify.com/artist/26EEAR1XpJq1py9GI2xwSI"
+        },
+        {
+          "name": "Yugabharathi",
+          "url": "https://open.spotify.com/artist/4kzSv6FtNOoY6s4VFD3L6e"
+        }
+      ],
+      "duration_ms": 292336,
+      "name": "Aasa Aththaan - From \"Pocket Novel\"",
+      "url": "https://open.spotify.com/track/1fXKzzywoaz7ZQblj23dKE"
     },
     {
       "added_at": "2026-11-26 08:12:15",
@@ -245,6 +269,54 @@
       "url": "https://open.spotify.com/track/2kVOn7aqMZmFOcVzb1CjBg"
     },
     {
+      "added_at": "2026-12-02 04:39:06",
+      "album": {
+        "name": "Ira Iragaaga (From \"Makkal Kaavalan\")",
+        "url": "https://open.spotify.com/album/0PsGQeK3JEE0nYtFTJgirf"
+      },
+      "artists": [
+        {
+          "name": "Nivas K Prasanna",
+          "url": "https://open.spotify.com/artist/3RN1T82XXhayseL1rCdJnp"
+        },
+        {
+          "name": "Jothi Kanna",
+          "url": "https://open.spotify.com/artist/1An7pBLjbIdLPtck0dxSbv"
+        }
+      ],
+      "duration_ms": 268500,
+      "name": "Ira Iragaaga - From \"Makkal Kaavalan\"",
+      "url": "https://open.spotify.com/track/1apFKzBSzXSsmKeiMHiJPs"
+    },
+    {
+      "added_at": "2026-12-02 04:39:06",
+      "album": {
+        "name": "Aathi Ennale Mudiyalaye (From \"Irandu Vaanam\")",
+        "url": "https://open.spotify.com/album/66TnIbLxEQQDNNQWW1YVfP"
+      },
+      "artists": [
+        {
+          "name": "Dhibu Ninan Thomas",
+          "url": "https://open.spotify.com/artist/1QHr8p3h0ayWLaaYK0X6bi"
+        },
+        {
+          "name": "Anthony Daasan",
+          "url": "https://open.spotify.com/artist/1lDx24tVvy8JVKOVjnlJfv"
+        },
+        {
+          "name": "Deepthi Suresh",
+          "url": "https://open.spotify.com/artist/4PY2xnTu90K0hvkgcljRJl"
+        },
+        {
+          "name": "Lavarathan",
+          "url": "https://open.spotify.com/artist/6UdNrTnxvaJd62irQTxKVG"
+        }
+      ],
+      "duration_ms": 244712,
+      "name": "Aathi Ennale Mudiyalaye (From \"Irandu Vaanam\")",
+      "url": "https://open.spotify.com/track/4dBk9y0IDsa230v9VO9mCH"
+    },
+    {
       "added_at": "2026-11-26 08:12:15",
       "album": {
         "name": "Roddy Theme (From \"Jailer 2\")",
@@ -259,6 +331,62 @@
       "duration_ms": 111130,
       "name": "Roddy Theme (From \"Jailer 2\")",
       "url": "https://open.spotify.com/track/1qVgZG8xB1nctGT3Hc6M3Y"
+    },
+    {
+      "added_at": "2026-12-02 04:39:06",
+      "album": {
+        "name": "Unnai Neeye (From\"Arivu\")",
+        "url": "https://open.spotify.com/album/7kQ6luPXfH6u7VysP2xrnV"
+      },
+      "artists": [
+        {
+          "name": "D. Imman",
+          "url": "https://open.spotify.com/artist/1QcBqYUeQ4Ux3itkdDaFi0"
+        },
+        {
+          "name": "Karthik Netha",
+          "url": "https://open.spotify.com/artist/3o7GGc9KjbLzTCwOq9WL55"
+        },
+        {
+          "name": "Vaaheesan Rasaiya",
+          "url": "https://open.spotify.com/artist/10SpEg9HhR7vQzNRUhHdye"
+        },
+        {
+          "name": "Mc Rude",
+          "url": "https://open.spotify.com/artist/6xS34wH493ApP7EgV76461"
+        }
+      ],
+      "duration_ms": 250500,
+      "name": "Unnai Neeye (From\"Arivu\")",
+      "url": "https://open.spotify.com/track/1SSJh4NzSvfz1XmNLEnV8d"
+    },
+    {
+      "added_at": "2026-12-02 04:39:06",
+      "album": {
+        "name": "Orjenmam (From \"Chitukurinji\")",
+        "url": "https://open.spotify.com/album/3dm02dSs2nD54v8rDN1pi2"
+      },
+      "artists": [
+        {
+          "name": "Maara",
+          "url": "https://open.spotify.com/artist/75e3dgVrtpm2BF1nj76egN"
+        },
+        {
+          "name": "Kapil Kapilan",
+          "url": "https://open.spotify.com/artist/0nMjhemqRwrboQGcs92fh2"
+        },
+        {
+          "name": "Shruti Iyer",
+          "url": "https://open.spotify.com/artist/0lUXre3CU0jwfeCJD9z2lk"
+        },
+        {
+          "name": "Ku Karthik",
+          "url": "https://open.spotify.com/artist/7L5BLP9ezpFtEOas3AR0Ny"
+        }
+      ],
+      "duration_ms": 207913,
+      "name": "Orjenmam (From \"Chitukurinji\")",
+      "url": "https://open.spotify.com/track/1LdePTtkUMfBpZc9IWUEy0"
     },
     {
       "added_at": "2026-11-26 08:12:15",
@@ -291,6 +419,74 @@
       "duration_ms": 223000,
       "name": "Cinderella Gana",
       "url": "https://open.spotify.com/track/25lOsDDFTAHi21OLRuwcR2"
+    },
+    {
+      "added_at": "2026-12-02 04:39:06",
+      "album": {
+        "name": "O Kanaa (From \"Pugaippadam\")",
+        "url": "https://open.spotify.com/album/45h69IkPcPRlicf5A5WZ0y"
+      },
+      "artists": [
+        {
+          "name": "Rishi K",
+          "url": "https://open.spotify.com/artist/43IKH64gsHdNOnpTcUbIQj"
+        }
+      ],
+      "duration_ms": 123447,
+      "name": "O Kanaa (From \"Pugaippadam\")",
+      "url": "https://open.spotify.com/track/3HMioVvzGgyBCKOEAZ3nGF"
+    },
+    {
+      "added_at": "2026-12-02 04:39:06",
+      "album": {
+        "name": "Arikomban",
+        "url": "https://open.spotify.com/album/2oj8hEIS7xGhZA67Kn0wzs"
+      },
+      "artists": [
+        {
+          "name": "Sagishna Xavier",
+          "url": "https://open.spotify.com/artist/6Jdi3gLwRWKNEyCQDUQnex"
+        },
+        {
+          "name": "Chinmayi",
+          "url": "https://open.spotify.com/artist/5UJ2sHO2ELrgW6aXeRLTQQ"
+        },
+        {
+          "name": "Kabilan",
+          "url": "https://open.spotify.com/artist/2MxriAGmcX5lgQt3SFyru6"
+        }
+      ],
+      "duration_ms": 202434,
+      "name": "Enname Enname",
+      "url": "https://open.spotify.com/track/79bnujwpW5pcpcoNAyFCkW"
+    },
+    {
+      "added_at": "2026-12-02 04:39:06",
+      "album": {
+        "name": "Gujili Masthu (From \"Raawadi\")",
+        "url": "https://open.spotify.com/album/1gTis5JK8DjsXteUvHvmvD"
+      },
+      "artists": [
+        {
+          "name": "Jen Martin",
+          "url": "https://open.spotify.com/artist/1jnYex347Mx1pD9r6JtNhO"
+        },
+        {
+          "name": "Anthony Daasan",
+          "url": "https://open.spotify.com/artist/1lDx24tVvy8JVKOVjnlJfv"
+        },
+        {
+          "name": "Semv.iii",
+          "url": "https://open.spotify.com/artist/2O4fDX3s0c3JQsnxabRK8o"
+        },
+        {
+          "name": "Ram-Say",
+          "url": "https://open.spotify.com/artist/7DCu30Ood9jlmWcKl9sRWf"
+        }
+      ],
+      "duration_ms": 159937,
+      "name": "Gujili Masthu (From \"Raawadi\")",
+      "url": "https://open.spotify.com/track/6ljEyagO6Z55kbaNRYmc2Y"
     },
     {
       "added_at": "2026-11-26 08:12:15",
@@ -369,6 +565,34 @@
       "url": "https://open.spotify.com/track/5JWHSTAUiaCSeWwWlaVnyg"
     },
     {
+      "added_at": "2026-12-02 04:39:06",
+      "album": {
+        "name": "Nee Kooda Irundhaal (From \"Pizza Boys\")",
+        "url": "https://open.spotify.com/album/4uu6oN8NIwLap1UhQvsfCY"
+      },
+      "artists": [
+        {
+          "name": "Naresh Iyer",
+          "url": "https://open.spotify.com/artist/7FaGCZiP3s6X7jQTB8EhfI"
+        },
+        {
+          "name": "Madhu V",
+          "url": "https://open.spotify.com/artist/0wuCTivTNdWvpY1qOmOSTN"
+        },
+        {
+          "name": "Shekar Keshav Sirrinn",
+          "url": "https://open.spotify.com/artist/1r0cI9Cp1aDCcqoxWZIIr9"
+        },
+        {
+          "name": "Kavirajan Kavingarve Madhan Kumar",
+          "url": "https://open.spotify.com/artist/5JIKdfl4l5V0wf1JIkaMKS"
+        }
+      ],
+      "duration_ms": 284833,
+      "name": "Nee Kooda Irundhaal (From \"Pizza Boys\")",
+      "url": "https://open.spotify.com/track/4xJ2vzEN8LlDa8u2X9vhFb"
+    },
+    {
       "added_at": "2026-11-26 08:12:15",
       "album": {
         "name": "Aeroplane (From \"Think Indie\")",
@@ -383,6 +607,34 @@
       "duration_ms": 168188,
       "name": "Aeroplane - From \"Think Indie\"",
       "url": "https://open.spotify.com/track/2iM6Pzrx6xBVZxz14zwXpZ"
+    },
+    {
+      "added_at": "2026-12-02 04:39:06",
+      "album": {
+        "name": "Navoria Promo Song (From \"Navoria\")",
+        "url": "https://open.spotify.com/album/3pSJspTRZzOkhnoupRVhu0"
+      },
+      "artists": [
+        {
+          "name": "D. Imman",
+          "url": "https://open.spotify.com/artist/1QcBqYUeQ4Ux3itkdDaFi0"
+        },
+        {
+          "name": "Priyanka Deshpande",
+          "url": "https://open.spotify.com/artist/16dSjMQsnHAktxk8Qb8qWY"
+        },
+        {
+          "name": "Purushothaman Palani",
+          "url": "https://open.spotify.com/artist/34OJMP4rZMgCy7jRlMQeEj"
+        },
+        {
+          "name": "Rokesh",
+          "url": "https://open.spotify.com/artist/00LxYZ7wjuOneFyYMFB8n0"
+        }
+      ],
+      "duration_ms": 248000,
+      "name": "Navoria Promo Song (From \"Navoria\")",
+      "url": "https://open.spotify.com/track/33aj1FCJGx1qugdxoycFul"
     },
     {
       "added_at": "2026-11-26 08:12:15",
@@ -591,6 +843,26 @@
       "duration_ms": 159105,
       "name": "Unakke Nizhalaanen",
       "url": "https://open.spotify.com/track/7i2s8f611ie3mCrqLjH1Ww"
+    },
+    {
+      "added_at": "2026-12-02 04:39:06",
+      "album": {
+        "name": "Poga Poga Pogadhey (From \"Signal At 11.30\")",
+        "url": "https://open.spotify.com/album/10lYpQMEyDnMG7hCRkmapA"
+      },
+      "artists": [
+        {
+          "name": "D. Imman",
+          "url": "https://open.spotify.com/artist/1QcBqYUeQ4Ux3itkdDaFi0"
+        },
+        {
+          "name": "Mohanrajan",
+          "url": "https://open.spotify.com/artist/5tSoZKJdiyAz4blPkLLF3X"
+        }
+      ],
+      "duration_ms": 272352,
+      "name": "Poga Poga Pogadhey (From \"Signal At 11.30\")",
+      "url": "https://open.spotify.com/track/7mMJwtoXjzjVQQD1KX95uQ"
     },
     {
       "added_at": "2026-11-26 08:12:15",
@@ -1551,34 +1823,6 @@
     {
       "added_at": "2026-11-26 08:12:15",
       "album": {
-        "name": "Meesaya Murukku 2",
-        "url": "https://open.spotify.com/album/0QxlZKsxZ6nY9ZXRCE0F1g"
-      },
-      "artists": [
-        {
-          "name": "Hiphop Tamizha",
-          "url": "https://open.spotify.com/artist/7zFBW2JxM4bgTTKxCRcS8Q"
-        },
-        {
-          "name": "Gana Vinoth",
-          "url": "https://open.spotify.com/artist/0MmchTAod9cNvsJgXVS6xz"
-        },
-        {
-          "name": "Gana Ulagam Dharani",
-          "url": "https://open.spotify.com/artist/45N8QChe58Gqzfrmv4mXe7"
-        },
-        {
-          "name": "K.R.Dharan",
-          "url": "https://open.spotify.com/artist/3waLs3SAMAcObbCUrAoGxQ"
-        }
-      ],
-      "duration_ms": 206032,
-      "name": "Pappali Pazhamey",
-      "url": "https://open.spotify.com/track/13udCdnQeSOlFprwhzk7Ok"
-    },
-    {
-      "added_at": "2026-11-26 08:12:15",
-      "album": {
         "name": "Jailer 2 (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/1uwOU5ZjczJJozQkhzrGJr"
       },
@@ -1671,22 +1915,6 @@
       "duration_ms": 195797,
       "name": "Thala Suthudhey (From \"Drones\")",
       "url": "https://open.spotify.com/track/1SkS7E4FOxLucwGYWqYhLe"
-    },
-    {
-      "added_at": "2026-11-26 08:12:15",
-      "album": {
-        "name": "Meesaya Murukku 2",
-        "url": "https://open.spotify.com/album/0QxlZKsxZ6nY9ZXRCE0F1g"
-      },
-      "artists": [
-        {
-          "name": "Hiphop Tamizha",
-          "url": "https://open.spotify.com/artist/7zFBW2JxM4bgTTKxCRcS8Q"
-        }
-      ],
-      "duration_ms": 137266,
-      "name": "Tiger Siva",
-      "url": "https://open.spotify.com/track/3WKWNvvusgyayvsptD708a"
     },
     {
       "added_at": "2026-11-26 08:12:15",
@@ -1835,58 +2063,6 @@
     {
       "added_at": "2026-11-26 08:12:15",
       "album": {
-        "name": "Meesaya Murukku 2",
-        "url": "https://open.spotify.com/album/0QxlZKsxZ6nY9ZXRCE0F1g"
-      },
-      "artists": [
-        {
-          "name": "Hiphop Tamizha",
-          "url": "https://open.spotify.com/artist/7zFBW2JxM4bgTTKxCRcS8Q"
-        },
-        {
-          "name": "Kaushik Krish",
-          "url": "https://open.spotify.com/artist/0qkE3ei6S9JhPheroVpzqn"
-        },
-        {
-          "name": "V.M. Mahalingam",
-          "url": "https://open.spotify.com/artist/6mHtkNCvRoFV9XMzvjSF1u"
-        },
-        {
-          "name": "VJ Siddhu",
-          "url": "https://open.spotify.com/artist/67niZxrSmjyFMwLFJWEtCj"
-        }
-      ],
-      "duration_ms": 154704,
-      "name": "Vibe Venuma",
-      "url": "https://open.spotify.com/track/3qoYI2NADoZpJUTuF926sh"
-    },
-    {
-      "added_at": "2026-11-26 08:12:15",
-      "album": {
-        "name": "Officer On Duty (From \"Vidiyum Kaathiru\")",
-        "url": "https://open.spotify.com/album/0LzFCdabWvuLEX6pvCXlGC"
-      },
-      "artists": [
-        {
-          "name": "C. Sathya",
-          "url": "https://open.spotify.com/artist/0poY7P0383HcWLOKv5EHed"
-        },
-        {
-          "name": "Valamkudimal Gnanamoorthy",
-          "url": "https://open.spotify.com/artist/2B5hHzAutwcOOV8uQinNp7"
-        },
-        {
-          "name": "Dharshini",
-          "url": "https://open.spotify.com/artist/2ydj6DD5LRYMWPc33oT6C7"
-        }
-      ],
-      "duration_ms": 157500,
-      "name": "Officer On Duty (From \"Vidiyum Kaathiru\")",
-      "url": "https://open.spotify.com/track/3aaaJ9gp4AmdqoAqprYRfr"
-    },
-    {
-      "added_at": "2026-11-26 08:12:15",
-      "album": {
         "name": "Namit Malhotra\u2019s Ramayana [TAMIL]",
         "url": "https://open.spotify.com/album/7CoIMQXFRFOr1PgKS9ecsM"
       },
@@ -1903,70 +2079,6 @@
       "duration_ms": 147246,
       "name": "Rama Theme",
       "url": "https://open.spotify.com/track/72I8d5x79WDD9eT4QkNXJ0"
-    },
-    {
-      "added_at": "2026-11-26 08:12:15",
-      "album": {
-        "name": "Kanagamani (From \"Dorothy\")",
-        "url": "https://open.spotify.com/album/6V4BXdHmNpH5NDMhlHH9vs"
-      },
-      "artists": [
-        {
-          "name": "Ilaiyaraaja",
-          "url": "https://open.spotify.com/artist/3m49WVMU4zCkaVEKb8kFW7"
-        }
-      ],
-      "duration_ms": 193877,
-      "name": "Kanagamani (From \"Dorothy\")",
-      "url": "https://open.spotify.com/track/7zQEwPu5L50YFbZDlof14S"
-    },
-    {
-      "added_at": "2026-11-26 08:12:15",
-      "album": {
-        "name": "Paavai",
-        "url": "https://open.spotify.com/album/5AMYiDhF0via7FiN6Ft07X"
-      },
-      "artists": [
-        {
-          "name": "Mithran",
-          "url": "https://open.spotify.com/artist/2IkfHRXExdUpuuT7sIiyxe"
-        },
-        {
-          "name": "Aghalya Mathi",
-          "url": "https://open.spotify.com/artist/564Fr8cecZ5rfg1FDwSdx0"
-        },
-        {
-          "name": "M. S. Anosh",
-          "url": "https://open.spotify.com/artist/5oHQFVQoMTn19TQyvTCyrw"
-        }
-      ],
-      "duration_ms": 209810,
-      "name": "Kaadhal Konda Megamaaga",
-      "url": "https://open.spotify.com/track/1ds1L6QSuzERSH9TbVHeJi"
-    },
-    {
-      "added_at": "2026-11-26 08:12:15",
-      "album": {
-        "name": "Meesaya Murukku 2",
-        "url": "https://open.spotify.com/album/0QxlZKsxZ6nY9ZXRCE0F1g"
-      },
-      "artists": [
-        {
-          "name": "Hiphop Tamizha",
-          "url": "https://open.spotify.com/artist/7zFBW2JxM4bgTTKxCRcS8Q"
-        },
-        {
-          "name": "Dishathana V",
-          "url": "https://open.spotify.com/artist/7oDeFRN7zJnhTTehTLcFGU"
-        },
-        {
-          "name": "Kaushik Krish",
-          "url": "https://open.spotify.com/artist/0qkE3ei6S9JhPheroVpzqn"
-        }
-      ],
-      "duration_ms": 153198,
-      "name": "Ini Ellamey",
-      "url": "https://open.spotify.com/track/4IupDtAjSZkwhgxGUczoGT"
     },
     {
       "added_at": "2026-11-26 08:12:15",
@@ -2011,26 +2123,6 @@
     {
       "added_at": "2026-11-26 08:12:15",
       "album": {
-        "name": "Meesaya Murukku 2",
-        "url": "https://open.spotify.com/album/0QxlZKsxZ6nY9ZXRCE0F1g"
-      },
-      "artists": [
-        {
-          "name": "Hiphop Tamizha",
-          "url": "https://open.spotify.com/artist/7zFBW2JxM4bgTTKxCRcS8Q"
-        },
-        {
-          "name": "Sai Prashob",
-          "url": "https://open.spotify.com/artist/4bDKaWnbN8ESEhZkFBd1wc"
-        }
-      ],
-      "duration_ms": 92466,
-      "name": "En Appa",
-      "url": "https://open.spotify.com/track/1WeGPEkaUITvIZ7Ffo22SU"
-    },
-    {
-      "added_at": "2026-11-26 08:12:15",
-      "album": {
         "name": "Baththa (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/0UpZ8XReIJZRj7gizBIe5C"
       },
@@ -2051,22 +2143,6 @@
       "duration_ms": 232758,
       "name": "Mozhiye",
       "url": "https://open.spotify.com/track/05t1jolYNzEN4br7QbgVOW"
-    },
-    {
-      "added_at": "2026-11-26 08:12:15",
-      "album": {
-        "name": "Meesaya Murukku 2",
-        "url": "https://open.spotify.com/album/0QxlZKsxZ6nY9ZXRCE0F1g"
-      },
-      "artists": [
-        {
-          "name": "Hiphop Tamizha",
-          "url": "https://open.spotify.com/artist/7zFBW2JxM4bgTTKxCRcS8Q"
-        }
-      ],
-      "duration_ms": 161086,
-      "name": "Adi Podi",
-      "url": "https://open.spotify.com/track/4RCvBvyN0b0uy8dnVqZJmV"
     },
     {
       "added_at": "2026-11-26 08:12:15",
@@ -2243,26 +2319,6 @@
     {
       "added_at": "2026-11-26 08:12:15",
       "album": {
-        "name": "Baththa (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0UpZ8XReIJZRj7gizBIe5C"
-      },
-      "artists": [
-        {
-          "name": "Sai Abhyankkar",
-          "url": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc"
-        },
-        {
-          "name": "Thamizh Aadhavan",
-          "url": "https://open.spotify.com/artist/2naoxh21roEyvOd7NWwDUb"
-        }
-      ],
-      "duration_ms": 107830,
-      "name": "Jiguchikkan",
-      "url": "https://open.spotify.com/track/7zTuAno0VwkqAuEJRQYjxO"
-    },
-    {
-      "added_at": "2026-11-26 08:12:15",
-      "album": {
         "name": "Jailer 2 (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/1uwOU5ZjczJJozQkhzrGJr"
       },
@@ -2327,30 +2383,6 @@
       "duration_ms": 94117,
       "name": "Hukum Reloaded",
       "url": "https://open.spotify.com/track/4yw695Bc9OBuAfYChwrTHD"
-    },
-    {
-      "added_at": "2026-11-26 08:12:15",
-      "album": {
-        "name": "Siya Entry (From \"O.M: Operation Mole\")",
-        "url": "https://open.spotify.com/album/6V1Luf4e5Cl0hye253RPCw"
-      },
-      "artists": [
-        {
-          "name": "Sai Abhyankkar",
-          "url": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc"
-        },
-        {
-          "name": "Daniel",
-          "url": "https://open.spotify.com/artist/3yQM2I6J2DdEpZIAmAMaxm"
-        },
-        {
-          "name": "Vettori",
-          "url": "https://open.spotify.com/artist/47ln1rgiR47a5HhldWGtiy"
-        }
-      ],
-      "duration_ms": 112750,
-      "name": "Siya Entry (From \"O.M: Operation Mole\")",
-      "url": "https://open.spotify.com/track/24GSFTUIQ71zxuspZXPff0"
     }
   ],
   "unique_name": "Latest Tamil",

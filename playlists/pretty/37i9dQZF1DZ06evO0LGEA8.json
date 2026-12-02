@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 334812,
+  "num_followers": 334886,
   "original_name": "This Is La Santa Grifa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAADdW4tCBEGgHGaS9UeYHCuL",
+  "snapshot_id": "awy8gAAAAACUz440AcBzI/V1tuTcTYh7",
   "tracks": [
     {
       "added_at": null,
@@ -387,22 +387,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "No Me Hablen de Penas",
-        "url": "https://open.spotify.com/album/7HoDdcb8bHonDW0v9yUtL5"
-      },
-      "artists": [
-        {
-          "name": "La Santa Grifa",
-          "url": "https://open.spotify.com/artist/1oH2B8tcHn4Gpl2bmmyd4A"
-        }
-      ],
-      "duration_ms": 115328,
-      "name": "No Me Hablen de Penas",
-      "url": "https://open.spotify.com/track/6bSeGQcsve915cgePuw2bZ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Santos Grifos, Vol. 1",
         "url": "https://open.spotify.com/album/1vJm0PP19mjHS2BQfzZP3H"
       },
@@ -415,6 +399,22 @@
       "duration_ms": 275500,
       "name": "Compatible Contigo",
       "url": "https://open.spotify.com/track/0PLZFSquuNT9mKd2wpOEzF"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "No Me Hablen de Penas",
+        "url": "https://open.spotify.com/album/7HoDdcb8bHonDW0v9yUtL5"
+      },
+      "artists": [
+        {
+          "name": "La Santa Grifa",
+          "url": "https://open.spotify.com/artist/1oH2B8tcHn4Gpl2bmmyd4A"
+        }
+      ],
+      "duration_ms": 115328,
+      "name": "No Me Hablen de Penas",
+      "url": "https://open.spotify.com/track/6bSeGQcsve915cgePuw2bZ"
     },
     {
       "added_at": null,

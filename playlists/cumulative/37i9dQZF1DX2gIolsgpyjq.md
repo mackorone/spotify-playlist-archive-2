@@ -2,9 +2,9 @@
 
 ### [Fresh Finds Nordics](https://open.spotify.com/playlist/37i9dQZF1DX2gIolsgpyjq)
 
-> The best new music by independent artists in the Nordics\. Cover: Casper The Ghost
+> The best new music by independent artists in the Nordics\. Cover: Astrid Matthesen
 
-1,765 songs - 3 day 20 hr 33 min
+1,770 songs - 3 day 20 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -174,6 +174,7 @@
 | [blablabla](https://open.spotify.com/track/2nnfdkd5xvz6jbtO5L55hS) | [Nora Hildei](https://open.spotify.com/artist/3AP9LSFdRn5Jf807i2o3Qh) | [blablabla](https://open.spotify.com/album/1FkjxMnK9pQkJIKp4us3tE) | 2:35 | 2025-01-02 | 2025-02-07 |
 | [BLACK <3](https://open.spotify.com/track/0KGorm5ZgIfyNriVnuQ5A6) | [FLAVA](https://open.spotify.com/artist/0iFemN19xhxGX63QjJfQEg) | [BLACK <3](https://open.spotify.com/album/1bdBtpvhoeAb07RxCoArz9) | 2:42 | 2024-08-22 | 2024-11-08 |
 | [Black Sand](https://open.spotify.com/track/1bezQ5DPYG5aZvXjXgE4yr) | [Adam Elma](https://open.spotify.com/artist/5SaMcWC2U0WWz7CQpTswHK) | [Black Sand](https://open.spotify.com/album/4aSGCLBiKLIey84CoV0BdF) | 4:00 | 2024-03-21 | 2024-04-26 |
+| [Bleach](https://open.spotify.com/track/1C5CwehUkfbg4z6RWrSrXk) | [CURBZ](https://open.spotify.com/artist/3vmtR7cG1BZHr0F73WsQHI) | [Bleach](https://open.spotify.com/album/2X64rBkSaYsWZXTsVLzvCF) | 3:20 | 2026-12-01 |  |
 | [Blood Moon](https://open.spotify.com/track/4cXAWD76lMGYjXxezJIKin) | [Ronia](https://open.spotify.com/artist/4L4QpdKFBYczH54017Zh3Z) | [Blood Moon](https://open.spotify.com/album/1T1wPY475CLErkq858TqWR) | 4:51 | 2025-09-11 | 2025-10-31 |
 | [Bloodorange](https://open.spotify.com/track/7eJUfzzgRBhHsXjV11bjXu) | [Laurits](https://open.spotify.com/artist/0cuBBYwUp6NvyjzJMTV3S2) | [Bloodorange / SK\-2](https://open.spotify.com/album/3B75PwyYZX5jmiT6RPt4Wr) | 2:09 | 2026-11-24 |  |
 | [Bloom](https://open.spotify.com/track/4MTWIFU8gPl2gGcximDHp0) | [Alexander Grandjean](https://open.spotify.com/artist/4ltZplYXzDwJi1uFva2PEp) | [Bloom](https://open.spotify.com/album/59C2lGdk4mSKHV3zlrLOk4) | 3:41 | 2024-04-18 | 2024-06-28 |
@@ -216,6 +217,7 @@
 | [Business](https://open.spotify.com/track/4o0DU1TUqx26lPbYGCohyI) | [Kinck](https://open.spotify.com/artist/3WIqCpjYUrR2Bt9rFYNaej) | [Business](https://open.spotify.com/album/0cz8izYJAuuiU8SxYIv5LM) | 2:10 | 2024-03-28 | 2024-04-26 |
 | [BusyBusyBusy](https://open.spotify.com/track/2QwF6aewyuhAQ1nlkyQeYW) | [¡BangBang Watergun!](https://open.spotify.com/artist/2grhe2zaWXIncv3px0CwrJ) | [Nostalgia / Again It's On](https://open.spotify.com/album/5Xtz2f7NvXEpRSlnw687mG) | 3:51 | 2025-02-20 | 2025-04-18 |
 | [But I Love It](https://open.spotify.com/track/3sZjpQC3vjGWP3VYicpq05) | [Mattias Kolstrup](https://open.spotify.com/artist/76eNWShp2OZBflNjOY2jEG), [Stella](https://open.spotify.com/artist/2Ic6MYMc3DrPW8z8DHFoWS) | [But I Love It](https://open.spotify.com/album/2SFRDRQiP31ZDzdqDBcXu5) | 2:50 | 2025-12-31 | 2026-03-20 |
+| [Butter](https://open.spotify.com/track/2564Jjwr5enTzR0ATNMpXH) | [Klara Goliger](https://open.spotify.com/artist/3VBedzHKT4uv7sPRGVgWIs) | [Butter](https://open.spotify.com/album/3QRLopw34wV03hYhzW4o4c) | 3:52 | 2026-12-01 |  |
 | [Butterfly Street](https://open.spotify.com/track/5G86JqNPfvJ3Fm2z2OltUZ) | [LILLI](https://open.spotify.com/artist/4QXIOyqIXDfC6gGWfFkous) | [Butterfly Street](https://open.spotify.com/album/16wE26QmYI0HVpOfqjxJR0) | 2:46 | 2024-08-16 | 2024-09-27 |
 | [Buy Your Love](https://open.spotify.com/track/6PNbYdQehQNvjNr9mjYg58) | [Pom Femme](https://open.spotify.com/artist/7Fq7iZTu4VF5SQwtdsGOd0) | [Buy Your Love](https://open.spotify.com/album/5oIqNJ75nd95Tu6XteFVJH) | 3:24 | 2025-02-13 | 2025-03-07 |
 | [By The Sea](https://open.spotify.com/track/0mDNYBgTfmmzYsGKIO9sIx) | [SI EVOL](https://open.spotify.com/artist/524Xl2s6Uw1LnRmdJwQ9S2) | [By The Sea](https://open.spotify.com/album/3gVowwfu0t4PgeI23c6pBg) | 3:15 | 2024-04-11 | 2024-06-07 |
@@ -881,6 +883,7 @@
 | [Let Love In](https://open.spotify.com/track/2l6KDYpelKHRRRJDI575rR) | [Jaleesa](https://open.spotify.com/artist/6vITjiBPBg3AzBES4OM7h4) | [Sodalite](https://open.spotify.com/album/3zI4SVPWaD16mLD9MTuS1S) | 4:08 | 2025-10-02 | 2025-12-04 |
 | [Let Me Know](https://open.spotify.com/track/7vFYy30fpndZSStay8ASzV) | [TALIE](https://open.spotify.com/artist/7wtHCbXjLpisiIVlBqLcpe) | [Let Me Know](https://open.spotify.com/album/3fLcmg5XnwvGJbJctm4ZKW) | 3:05 | 2025-05-22 | 2025-07-11 |
 | [LET ME LET GO](https://open.spotify.com/track/5cruzr53LKnRQHPzqPSSGd) | [8lanco](https://open.spotify.com/artist/63Qoo1vrRqWqEq4JC1dtZs) | [LET ME LET GO](https://open.spotify.com/album/0snTHloAIyrGul3LqsslOO) | 3:40 | 2025-10-30 | 2026-02-13 |
+| [Let Me Loose](https://open.spotify.com/track/1a9QAmGWqRbqbY0Km1SjoU) | [Ella Hoff](https://open.spotify.com/artist/7dBEqG8CE5CpOlxq6wLEB6) | [Let Me Loose](https://open.spotify.com/album/4Yf7Z2Q8HiQcZP1HT57CmQ) | 2:34 | 2026-12-01 |  |
 | [Let You Know](https://open.spotify.com/track/1NPVRidIlN0VTOSoML00kr) | [kapri](https://open.spotify.com/artist/46eP6tbzH9gLFfyAp5YNXk) | [Let You Know](https://open.spotify.com/album/3wamCMgA0dVQVvX69gJNjO) | 2:59 | 2024-03-28 | 2024-04-12 |
 | [Liar](https://open.spotify.com/track/5LHuO4k2M03wPyNVU1Bfek) | [Ninni Neiler](https://open.spotify.com/artist/2IDG3KTF194A1PX7UycdFF) | [Liar](https://open.spotify.com/album/0CgMWOyC0xsMB5hHdVrn7X) | 2:36 | 2024-09-19 | 2024-10-18 |
 | [life](https://open.spotify.com/track/5heedyAhL5XIDcHfyrpZYb) | [Carla Aakre](https://open.spotify.com/artist/73xyecF35DGHg7ic9BZF2u) | [life](https://open.spotify.com/album/4xjbxTt2FUeqsirmZFa6QE) | 3:15 | 2025-02-13 | 2025-03-14 |
@@ -981,6 +984,7 @@
 | [Medicine](https://open.spotify.com/track/6eHh1bzjr3d1ehQbdscPta) | [hanna ögonsten](https://open.spotify.com/artist/35TbZVCiGN4v3OasdUl0G4) | [Medicine](https://open.spotify.com/album/4twXTIntJbADqWYqNDi6QW) | 3:07 | 2024-02-08 | 2024-03-15 |
 | [Mega Drive](https://open.spotify.com/track/1ED3VzuGpuch83efnmQytv) | [AV AV AV](https://open.spotify.com/artist/0ElSSC4jDQ7mGvDZoAIafM) | [Mega Drive](https://open.spotify.com/album/1FbqOdPsjrpayMjEjlA3wL) | 3:54 | 2024-10-17 | 2024-12-05 |
 | [Melt](https://open.spotify.com/track/1diAoCB2sXmLmnPISTDi9b) | [Venus Anon](https://open.spotify.com/artist/7ku2IztgbUo8QcB87vKqRg) | [Melt](https://open.spotify.com/album/1pbL9FxmoojxtBHaFronQn) | 4:16 | 2024-11-11 | 2024-11-18 |
+| [Memo](https://open.spotify.com/track/2sfbUZrbgKtGG32q5cDSCt) | [Astrid Matthesen](https://open.spotify.com/artist/2DQ9yWHmT4sWYbMRtXae6C) | [Memo](https://open.spotify.com/album/5GR5rOaGVQdkWJ8ueFM6C7) | 4:11 | 2026-12-01 |  |
 | [Memoria](https://open.spotify.com/track/6pQB4WLYNsGTihGIYogeBP) | [Anna\-My](https://open.spotify.com/artist/2oFqfauPwcvRjCKfsltyh9) | [Memoria](https://open.spotify.com/album/4hnT8Iwo4oeEQA6RzGfEPC) | 4:22 | 2025-03-28 | 2025-06-13 |
 | [memories.](https://open.spotify.com/track/6FRKnDyHuZFXNtXODvqLpE) | [Elvira Alfaro](https://open.spotify.com/artist/2X935u573aID4nnG97RwE9) | [memories.](https://open.spotify.com/album/7H04PsdRYYsFVOpoM1rBNu) | 3:42 | 2025-10-30 | 2026-02-13 |
 | [Memory](https://open.spotify.com/track/4XFcSXp7zSppR9VXmjlwhO) | [Innocent](https://open.spotify.com/artist/597DNXGUXfrxjYbCzYkndW) | [Memory](https://open.spotify.com/album/3Vdt2qXTXG8S66bRe7oSx8) | 3:02 | 2025-02-20 | 2025-03-14 |
@@ -1107,6 +1111,7 @@
 | [Ocean](https://open.spotify.com/track/1pOHsal4ds1QA7cjbgEvtx) | [Sol Strøm](https://open.spotify.com/artist/2DxNhpiscgTuDHbc7r9X0R) | [Ocean](https://open.spotify.com/album/15z8Avsge4IvZvUVS1l3q8) | 3:41 | 2024-02-08 | 2024-02-16 |
 | [Ocean Of Alcohol](https://open.spotify.com/track/3KgIJjypNUhXHIY1rzMlgE) | [i know her](https://open.spotify.com/artist/2YSlO6e1pwlpXcApl2VmqQ) | [Ocean Of Alcohol](https://open.spotify.com/album/53RcQWkcKNiuOlF2pkxOUl) | 3:03 | 2025-06-12 | 2025-08-01 |
 | [Ocean Side](https://open.spotify.com/track/06MnpddQNujiYqUwPL74N5) | [Alisha](https://open.spotify.com/artist/7Fgc6kwnYjfarKqrJItcAB) | [Ocean Side](https://open.spotify.com/album/2b7ra2TsLSIomxP0IMrCgh) | 3:36 | 2026-02-12 | 2026-04-02 |
+| [Oceanite](https://open.spotify.com/track/2EYggvOrXeGnqOacONjHiX) | [Salty Licorice](https://open.spotify.com/artist/6ipya2KPF19iwpylWPCHZs) | [Oceanite](https://open.spotify.com/album/2PpHJfa9wEF7299b9dCq9t) | 2:34 | 2026-12-01 |  |
 | [October](https://open.spotify.com/track/5wdIuqlk4grAlRgAqzNrBQ) | [Cultre](https://open.spotify.com/artist/1Sybd8WJiURp2BiBqyNMeS), [takt](https://open.spotify.com/artist/2xPCt9a3CA3owc591jwF52) | [October](https://open.spotify.com/album/5xgdiwWU7kBAuAHMmg1TFz) | 2:40 | 2024-06-27 | 2024-08-23 |
 | [Off My Chest](https://open.spotify.com/track/22zpUv58DM0ZbWFSGiYX2b) | [JEONA](https://open.spotify.com/artist/5d9C0JNNcd3zaujraQUOJG) | [Off My Chest](https://open.spotify.com/album/2AxIZshVCDqJMyuiFbjoxD) | 2:48 | 2024-08-15 | 2024-09-27 |
 | [Off my mind](https://open.spotify.com/track/0QcNcFYr6DeJZrsqVQlzzP) | [Melina Do Rosario](https://open.spotify.com/artist/0cSEtYQdOXcBDyslRAAd9h) | [Off my mind](https://open.spotify.com/album/2xgTXQTGTD09UysmcsM7aU) | 3:01 | 2025-09-25 | 2025-11-14 |

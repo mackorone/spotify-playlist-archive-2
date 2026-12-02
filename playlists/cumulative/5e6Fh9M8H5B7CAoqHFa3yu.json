@@ -19291,6 +19291,28 @@
     },
     {
       "album": {
+        "name": "Heartless boy",
+        "url": "https://open.spotify.com/album/23ItqYbVurtetVJQ8BoDl8"
+      },
+      "artists": [
+        {
+          "name": "tearful",
+          "url": "https://open.spotify.com/artist/6dgOtybDlazA0WetD97OZi"
+        },
+        {
+          "name": "lucille",
+          "url": "https://open.spotify.com/artist/0g6CutYJWOLpnIfjju8n8o"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 76808,
+      "name": "Heartless boy",
+      "url": "https://open.spotify.com/track/7xXox9e0m5zXadAgUDDg1o"
+    },
+    {
+      "album": {
         "name": "Hearts in Ash Flames",
         "url": "https://open.spotify.com/album/4T1xDxA1nLT0ShI8u9EzKl"
       },
@@ -23530,6 +23552,24 @@
       "duration_ms": 242760,
       "name": "I\u2019m almost grown",
       "url": "https://open.spotify.com/track/7fI9PPsqylriKI8OaEl46H"
+    },
+    {
+      "album": {
+        "name": "Still Here",
+        "url": "https://open.spotify.com/album/7GnF8WgEvLz6zB8zX6FM0A"
+      },
+      "artists": [
+        {
+          "name": "Hafz.",
+          "url": "https://open.spotify.com/artist/2phHvkbTp0Gq4ert6PstjR"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213279,
+      "name": "I\u2019m Just Done",
+      "url": "https://open.spotify.com/track/0j52oTrDSCgTceK2eEIaV7"
     },
     {
       "album": {

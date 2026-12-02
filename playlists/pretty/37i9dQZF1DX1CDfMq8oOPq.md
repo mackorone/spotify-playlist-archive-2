@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1CDfMq8oOPq.md) - [plain]
 
 > casaco de pele ✅ cabelo sempre na estica ✅ // Afrodite Bxd
 
-[Spotify](https://open.spotify.com/user/spotify) - 104,586 likes - 50 songs - 2 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 104,571 likes - 50 songs - 2 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -41,8 +41,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1CDfMq8oOPq.md) - [plain]
 | 31 | [Milimetricamente](https://open.spotify.com/track/3ft54zejZ2blYytvFuXqbH) | [Luana Maia](https://open.spotify.com/artist/4Q5AZ3aMWXTKNb1JULAqr6), [DJ Caio Santos](https://open.spotify.com/artist/2mL8DEeGlhWuFI0BawEili) | [Milimetricamente](https://open.spotify.com/album/2bLC72Tw2KnX4TtZzjGdjP) | 2:02 |
 | 32 | [TUDUBOM REC\#2 \- Tem Que Acreditar](https://open.spotify.com/track/0nur8HMtjuHbVpF4PrgOrC) | [Tudubom](https://open.spotify.com/artist/0BFpUyhufpi7ztBUfa8bBV), [Mãolee](https://open.spotify.com/artist/72aE07MxpePfCELo4vGZcK), [Maru2D](https://open.spotify.com/artist/5tD6GvZxVpZxHRjSaQuj36) | [TUDUBOM REC\#2 \- Tem Que Acreditar](https://open.spotify.com/album/2LF1pHFl9JyCfWDxTN8JQ8) | 2:50 |
 | 33 | [O bonde tá no levan](https://open.spotify.com/track/2Y60PGvtTVa0SXUw5vrQpv) | [LAI$ROSA](https://open.spotify.com/artist/74sURGnGYZ0MsuL61biTCw), [MC KTRINE](https://open.spotify.com/artist/5OYUyB5akCjyfKq9TDn283), [Agostinhx](https://open.spotify.com/artist/42KlXyEj8tt6vVyxQjpLaL) | [O bonde tá no levan](https://open.spotify.com/album/5F2qrQxUooZmfbCKcBJTA7) | 2:25 |
-| 34 | [O OURO](https://open.spotify.com/track/0XiCLdW2aLwm6LcyHvirWq) | [Mylena Drague](https://open.spotify.com/artist/1ODMXHrfQ2k5trZl4HqM4d), [Luzk](https://open.spotify.com/artist/330Q01SQBu9PZkCwmsELsy), [Damarcus](https://open.spotify.com/artist/1wv6AJd7XarhSVOIxRhWnc) | [O OURO](https://open.spotify.com/album/6Z2zqrGvbVqHhQEKdUbUOs) | 2:32 |
-| 35 | [Daria um Filme](https://open.spotify.com/track/60ebdd8aFtIgcbOM9gpHgA) | [Ana Rima](https://open.spotify.com/artist/4o94LXBtkksntdZEJbQWJk), [Vitor Vril](https://open.spotify.com/artist/6zElQx7msv91CIWwIz1YH7), [DJMDBEATS](https://open.spotify.com/artist/50WKQCle6uAWBRfPmcW3Jn) | [Daria um Filme](https://open.spotify.com/album/53oomJcea1w6NxO9yb3Nul) | 2:41 |
+| 34 | [Daria um Filme](https://open.spotify.com/track/60ebdd8aFtIgcbOM9gpHgA) | [Ana Rima](https://open.spotify.com/artist/4o94LXBtkksntdZEJbQWJk), [Vitor Vril](https://open.spotify.com/artist/6zElQx7msv91CIWwIz1YH7), [DJMDBEATS](https://open.spotify.com/artist/50WKQCle6uAWBRfPmcW3Jn) | [Daria um Filme](https://open.spotify.com/album/53oomJcea1w6NxO9yb3Nul) | 2:41 |
+| 35 | [O OURO](https://open.spotify.com/track/0XiCLdW2aLwm6LcyHvirWq) | [Mylena Drague](https://open.spotify.com/artist/1ODMXHrfQ2k5trZl4HqM4d), [Luzk](https://open.spotify.com/artist/330Q01SQBu9PZkCwmsELsy), [Damarcus](https://open.spotify.com/artist/1wv6AJd7XarhSVOIxRhWnc) | [O OURO](https://open.spotify.com/album/6Z2zqrGvbVqHhQEKdUbUOs) | 2:32 |
 | 36 | [DISStrato](https://open.spotify.com/track/28iLSNeOLHxGdrTQ9GNeuG) | [Soh Lopez](https://open.spotify.com/artist/3VXguqIIKhWn5pX4i7X12t), [Modern](https://open.spotify.com/artist/383WIzhrVix9aQlLnLtSEk) | [DISStrato](https://open.spotify.com/album/3CFXQYLTMqCng1dfLH2L9c) | 2:31 |
 | 37 | [JOYSTICK](https://open.spotify.com/track/1vQrVAc9sHU6jlSqTB8CFV) | [Cashley](https://open.spotify.com/artist/2Qwqi6HFAxi1QZSS0fQrPC), [bwhatudoin](https://open.spotify.com/artist/4efJOhkoi4uqW0vULYPEUR), [Yoko](https://open.spotify.com/artist/0UenuJp55lQTf168bwDCcH) | [JOYSTICK](https://open.spotify.com/album/6Ew1gAQb5w56O5BiZWbWyQ) | 2:20 |
 | 38 | [Resenha do Rock 2](https://open.spotify.com/track/0mXsewR456SDjBdsYzxgos) | [Jenario Mc](https://open.spotify.com/artist/7w1dLBV1NMYCUd1DvugYOa), [Abaddie](https://open.spotify.com/artist/6SoMTtBXy46Mcv5o98xdv3), [Luiz Santanna](https://open.spotify.com/artist/5HDjYRgo2BxENjbWrzAlNS), [rarubeats](https://open.spotify.com/artist/2sElsodBJOKlCebqrG1T9B) | [Resenha do Rock 2](https://open.spotify.com/album/59RA7smiTApfS7ed6ja0Ia) | 2:17 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1CDfMq8oOPq.md) - [plain]
 | 49 | [Giragrana Girabala](https://open.spotify.com/track/0mWnU1xmvl0bChWsOEPiXz) | [Exódia Entertainment](https://open.spotify.com/artist/02rQVYHzAkTYPZv6koV920), [Lis Mc](https://open.spotify.com/artist/5OfwMhn4XgysSIxSxBvTDE), [Afrodite Bxd](https://open.spotify.com/artist/6yofdBnMvY2T1pjLwlN6i5), [Khamarinha](https://open.spotify.com/artist/1aWWrG0LM53V1ilVsiFAFI) | [Vai Tomando Mixtape Vol\. 2](https://open.spotify.com/album/5CVFSp03s0SahVsMJHnG22) | 2:19 |
 | 50 | [Amina](https://open.spotify.com/track/3g4j9Q0F4WX1Fdqo5nE2Tl) | [Tasha & Tracie](https://open.spotify.com/artist/5Gv1C1LY8pWiYcfcdjSNMT) | [Amina](https://open.spotify.com/album/4YaElPtMIzHGiDsnlqh29O) | 3:05 |
 
-Snapshot ID: `AAAAAGBx3DN+nT8dtDgmIetsSz6ZYLK8`
+Snapshot ID: `AAAAACbP9wN2meXyOPknmj9YdPDTXceE`

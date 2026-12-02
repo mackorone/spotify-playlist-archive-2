@@ -1,12 +1,12 @@
 {
   "description": "Distorted and rough around the edges.",
-  "num_followers": 554270,
+  "num_followers": 554344,
   "original_name": "Lo-Fi House",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAoI7IiH6ouciNG20UtIPEG2Oamv",
+  "snapshot_id": "AAAAAAefK3IQyWWtntwkq2xBvsAZN3lW",
   "tracks": [
     {
       "added_at": "2026-10-09 04:02:04",
@@ -103,26 +103,6 @@
     {
       "added_at": "2026-10-09 04:02:04",
       "album": {
-        "name": "Ojai",
-        "url": "https://open.spotify.com/album/4hDuXbI7PTaDuJgIwszRyp"
-      },
-      "artists": [
-        {
-          "name": "Catching Flies",
-          "url": "https://open.spotify.com/artist/4zAOqBfNLyWFvj1e3yvypJ"
-        },
-        {
-          "name": "The West Green Quartet",
-          "url": "https://open.spotify.com/artist/5ncYX4gn6gNhestFIf9vwI"
-        }
-      ],
-      "duration_ms": 209722,
-      "name": "Ojai",
-      "url": "https://open.spotify.com/track/25OzqeRhXTJahO5uiOfYtw"
-    },
-    {
-      "added_at": "2026-10-09 04:02:04",
-      "album": {
         "name": "wandering",
         "url": "https://open.spotify.com/album/1wcy3owX9Vu3C9G0J4Gstl"
       },
@@ -139,6 +119,26 @@
       "duration_ms": 196173,
       "name": "wandering",
       "url": "https://open.spotify.com/track/2WjG4e7q79njtAPGzW6tGb"
+    },
+    {
+      "added_at": "2026-10-09 04:02:04",
+      "album": {
+        "name": "Ojai",
+        "url": "https://open.spotify.com/album/4hDuXbI7PTaDuJgIwszRyp"
+      },
+      "artists": [
+        {
+          "name": "Catching Flies",
+          "url": "https://open.spotify.com/artist/4zAOqBfNLyWFvj1e3yvypJ"
+        },
+        {
+          "name": "The West Green Quartet",
+          "url": "https://open.spotify.com/artist/5ncYX4gn6gNhestFIf9vwI"
+        }
+      ],
+      "duration_ms": 209722,
+      "name": "Ojai",
+      "url": "https://open.spotify.com/track/25OzqeRhXTJahO5uiOfYtw"
     },
     {
       "added_at": "2026-10-09 04:02:04",
@@ -559,22 +559,6 @@
     {
       "added_at": "2026-10-09 04:02:04",
       "album": {
-        "name": "Lo-Fi_house.Zip",
-        "url": "https://open.spotify.com/album/3wHEG6d2ZaQwtYvAw00A7W"
-      },
-      "artists": [
-        {
-          "name": "kemt",
-          "url": "https://open.spotify.com/artist/2LCFqtl3a3rO8KEcIPAUrX"
-        }
-      ],
-      "duration_ms": 375000,
-      "name": "100 reasons",
-      "url": "https://open.spotify.com/track/51glOQHf2CWjiT63TMt98H"
-    },
-    {
-      "added_at": "2026-10-09 04:02:04",
-      "album": {
         "name": "U Will Change My Mind",
         "url": "https://open.spotify.com/album/1jv5dzYHOkS3QniizFCaeV"
       },
@@ -587,6 +571,22 @@
       "duration_ms": 234000,
       "name": "U Will Change My Mind",
       "url": "https://open.spotify.com/track/7nKci17fhYfBbkhQBZy4KE"
+    },
+    {
+      "added_at": "2026-10-09 04:02:04",
+      "album": {
+        "name": "Lo-Fi_house.Zip",
+        "url": "https://open.spotify.com/album/3wHEG6d2ZaQwtYvAw00A7W"
+      },
+      "artists": [
+        {
+          "name": "kemt",
+          "url": "https://open.spotify.com/artist/2LCFqtl3a3rO8KEcIPAUrX"
+        }
+      ],
+      "duration_ms": 375000,
+      "name": "100 reasons",
+      "url": "https://open.spotify.com/track/51glOQHf2CWjiT63TMt98H"
     },
     {
       "added_at": "2026-10-09 04:02:04",
@@ -607,22 +607,6 @@
     {
       "added_at": "2026-10-09 04:02:04",
       "album": {
-        "name": "Closer To The Essence",
-        "url": "https://open.spotify.com/album/0xwag0OCVGtybK0Y744oxX"
-      },
-      "artists": [
-        {
-          "name": "Sweatson Klank",
-          "url": "https://open.spotify.com/artist/6rvxjnXZ3KPlIPZ8IP7wIT"
-        }
-      ],
-      "duration_ms": 161152,
-      "name": "Closer To The Essence",
-      "url": "https://open.spotify.com/track/4s71CG9oYCvn9BUDL92X5J"
-    },
-    {
-      "added_at": "2026-10-09 04:02:04",
-      "album": {
         "name": "The Waves Of Life",
         "url": "https://open.spotify.com/album/3S86DXhvN2QprhAsZZ4mIZ"
       },
@@ -635,6 +619,22 @@
       "duration_ms": 288521,
       "name": "In The Mood",
       "url": "https://open.spotify.com/track/13q5TBS6GCctU1DydnQ6xQ"
+    },
+    {
+      "added_at": "2026-10-09 04:02:04",
+      "album": {
+        "name": "Closer To The Essence",
+        "url": "https://open.spotify.com/album/0xwag0OCVGtybK0Y744oxX"
+      },
+      "artists": [
+        {
+          "name": "Sweatson Klank",
+          "url": "https://open.spotify.com/artist/6rvxjnXZ3KPlIPZ8IP7wIT"
+        }
+      ],
+      "duration_ms": 161152,
+      "name": "Closer To The Essence",
+      "url": "https://open.spotify.com/track/4s71CG9oYCvn9BUDL92X5J"
     },
     {
       "added_at": "2026-10-09 04:02:04",
@@ -775,26 +775,6 @@
     {
       "added_at": "2026-10-09 04:02:04",
       "album": {
-        "name": "Flutes of Gold",
-        "url": "https://open.spotify.com/album/2z4JbfOQxmzY2SjcKA4ATD"
-      },
-      "artists": [
-        {
-          "name": "Felipe Gordon",
-          "url": "https://open.spotify.com/artist/7rQKvsWUOJgXmInx2JuaXj"
-        },
-        {
-          "name": "Toro Moratto",
-          "url": "https://open.spotify.com/artist/394p0JVHuJ3UxHpJbsTp0H"
-        }
-      ],
-      "duration_ms": 422278,
-      "name": "Flutes of Gold",
-      "url": "https://open.spotify.com/track/0JMbvSbbfNiK5NAk22i46M"
-    },
-    {
-      "added_at": "2026-10-09 04:02:04",
-      "album": {
         "name": "The Hills / True Fours",
         "url": "https://open.spotify.com/album/3onF7nhMqEh590IaLt6ZMp"
       },
@@ -811,18 +791,22 @@
     {
       "added_at": "2026-10-09 04:02:04",
       "album": {
-        "name": "Interlife",
-        "url": "https://open.spotify.com/album/6QIBDUk1b28H4aq45gaqT1"
+        "name": "Flutes of Gold",
+        "url": "https://open.spotify.com/album/2z4JbfOQxmzY2SjcKA4ATD"
       },
       "artists": [
         {
-          "name": "Aroma Pitch",
-          "url": "https://open.spotify.com/artist/4ZZJe4oBObVPp44pPiwhdC"
+          "name": "Felipe Gordon",
+          "url": "https://open.spotify.com/artist/7rQKvsWUOJgXmInx2JuaXj"
+        },
+        {
+          "name": "Toro Moratto",
+          "url": "https://open.spotify.com/artist/394p0JVHuJ3UxHpJbsTp0H"
         }
       ],
-      "duration_ms": 281531,
-      "name": "Lotus Bass",
-      "url": "https://open.spotify.com/track/6HZ2zvOAWZGhp9tT8CxPz4"
+      "duration_ms": 422278,
+      "name": "Flutes of Gold",
+      "url": "https://open.spotify.com/track/0JMbvSbbfNiK5NAk22i46M"
     },
     {
       "added_at": "2026-10-09 04:02:04",
@@ -863,22 +847,18 @@
     {
       "added_at": "2026-10-09 04:02:04",
       "album": {
-        "name": "Freedom EP",
-        "url": "https://open.spotify.com/album/7CiuYJVx1NrdZhzcWs9OeO"
+        "name": "Interlife",
+        "url": "https://open.spotify.com/album/6QIBDUk1b28H4aq45gaqT1"
       },
       "artists": [
         {
-          "name": "Felipe Gordon",
-          "url": "https://open.spotify.com/artist/7rQKvsWUOJgXmInx2JuaXj"
-        },
-        {
-          "name": "Bob The Egoist",
-          "url": "https://open.spotify.com/artist/7xnyalS4aryg4kytwi61iI"
+          "name": "Aroma Pitch",
+          "url": "https://open.spotify.com/artist/4ZZJe4oBObVPp44pPiwhdC"
         }
       ],
-      "duration_ms": 316836,
-      "name": "Expendable",
-      "url": "https://open.spotify.com/track/5V1kiRxJuk0zK4iuIg0H3e"
+      "duration_ms": 281531,
+      "name": "Lotus Bass",
+      "url": "https://open.spotify.com/track/6HZ2zvOAWZGhp9tT8CxPz4"
     },
     {
       "added_at": "2026-10-09 04:02:04",
@@ -899,18 +879,22 @@
     {
       "added_at": "2026-10-09 04:02:04",
       "album": {
-        "name": "Brasil",
-        "url": "https://open.spotify.com/album/6ZMy4Xs6u1k9x5Fm7oRcrI"
+        "name": "Freedom EP",
+        "url": "https://open.spotify.com/album/7CiuYJVx1NrdZhzcWs9OeO"
       },
       "artists": [
         {
-          "name": "blnkspc_",
-          "url": "https://open.spotify.com/artist/3hZaebXqrD5crmyMP2x1qa"
+          "name": "Felipe Gordon",
+          "url": "https://open.spotify.com/artist/7rQKvsWUOJgXmInx2JuaXj"
+        },
+        {
+          "name": "Bob The Egoist",
+          "url": "https://open.spotify.com/artist/7xnyalS4aryg4kytwi61iI"
         }
       ],
-      "duration_ms": 169000,
-      "name": "Brasil",
-      "url": "https://open.spotify.com/track/5A6P4j1vzChOHQj7rdZndJ"
+      "duration_ms": 316836,
+      "name": "Expendable",
+      "url": "https://open.spotify.com/track/5V1kiRxJuk0zK4iuIg0H3e"
     },
     {
       "added_at": "2026-10-09 04:02:04",
@@ -927,6 +911,22 @@
       "duration_ms": 117660,
       "name": "Polar Circle",
       "url": "https://open.spotify.com/track/477kMIDTYHO44W23L9GUhQ"
+    },
+    {
+      "added_at": "2026-10-09 04:02:04",
+      "album": {
+        "name": "Brasil",
+        "url": "https://open.spotify.com/album/6ZMy4Xs6u1k9x5Fm7oRcrI"
+      },
+      "artists": [
+        {
+          "name": "blnkspc_",
+          "url": "https://open.spotify.com/artist/3hZaebXqrD5crmyMP2x1qa"
+        }
+      ],
+      "duration_ms": 169000,
+      "name": "Brasil",
+      "url": "https://open.spotify.com/track/5A6P4j1vzChOHQj7rdZndJ"
     },
     {
       "added_at": "2026-10-09 04:02:04",
@@ -1031,18 +1031,26 @@
     {
       "added_at": "2026-10-09 04:02:04",
       "album": {
-        "name": "Lullaby",
-        "url": "https://open.spotify.com/album/7e0D7KQ2eReVxh23jN56an"
+        "name": "Pool House",
+        "url": "https://open.spotify.com/album/7E1hswPT23ea7OQRckSSxd"
       },
       "artists": [
         {
-          "name": "Luca Musto",
-          "url": "https://open.spotify.com/artist/2TPJeKBObMEOKpR33TYgvh"
+          "name": "Pool Boy",
+          "url": "https://open.spotify.com/artist/0JA5uqKcjlx67kfQ5atued"
+        },
+        {
+          "name": "Cyril Hahn",
+          "url": "https://open.spotify.com/artist/4EFMHRFpgrpfp0AVEBp4m2"
+        },
+        {
+          "name": "Pacific Coliseum",
+          "url": "https://open.spotify.com/artist/4sL9uMYCk8NDAhimqhVSlB"
         }
       ],
-      "duration_ms": 221900,
-      "name": "Lullaby",
-      "url": "https://open.spotify.com/track/4YiAmotbXcIwFkDNRd2tQw"
+      "duration_ms": 295753,
+      "name": "Pool House",
+      "url": "https://open.spotify.com/track/2ySiEAs8xbSw9arjRiteTB"
     }
   ],
   "unique_name": "Lo-Fi House",

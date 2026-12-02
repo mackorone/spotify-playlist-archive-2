@@ -1,12 +1,12 @@
 {
   "description": "Les nouveaut\u00e9s rap franco sans fronti\u00e8res. Photo: Alpha Wann",
-  "num_followers": 25528,
+  "num_followers": 25544,
   "original_name": "Rap francophone",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALqimTa0WXbf4jUlGACRlNnpQF6b",
+  "snapshot_id": "AAAAAK0bAc3r489sOxG+9iwfuj+JPyTU",
   "tracks": [
     {
       "added_at": "2026-11-27 05:02:54",
@@ -1175,22 +1175,6 @@
     {
       "added_at": "2026-11-27 05:02:54",
       "album": {
-        "name": "BBL",
-        "url": "https://open.spotify.com/album/5vETXvgVjoVMQPuduE0pqM"
-      },
-      "artists": [
-        {
-          "name": "OG Plugging",
-          "url": "https://open.spotify.com/artist/4nNMVdEVJRDHBVpKbvtsPx"
-        }
-      ],
-      "duration_ms": 135793,
-      "name": "BBL",
-      "url": "https://open.spotify.com/track/3zoUavHhrlojdvFOxZo1Ny"
-    },
-    {
-      "added_at": "2026-11-27 05:02:54",
-      "album": {
         "name": "Mati\u00e8re Noire",
         "url": "https://open.spotify.com/album/7zfXEgQCawBuwXsG5ycP4A"
       },
@@ -1203,6 +1187,22 @@
       "duration_ms": 210091,
       "name": "Maman ne dort pas",
       "url": "https://open.spotify.com/track/13s4WADIFnSBfLYJ8KW4hr"
+    },
+    {
+      "added_at": "2026-11-27 05:02:54",
+      "album": {
+        "name": "BBL",
+        "url": "https://open.spotify.com/album/5vETXvgVjoVMQPuduE0pqM"
+      },
+      "artists": [
+        {
+          "name": "OG Plugging",
+          "url": "https://open.spotify.com/artist/4nNMVdEVJRDHBVpKbvtsPx"
+        }
+      ],
+      "duration_ms": 135793,
+      "name": "BBL",
+      "url": "https://open.spotify.com/track/3zoUavHhrlojdvFOxZo1Ny"
     },
     {
       "added_at": "2026-11-27 05:02:54",
@@ -1695,18 +1695,18 @@
     {
       "added_at": "2026-11-27 05:02:54",
       "album": {
-        "name": "Noir pour demain",
-        "url": "https://open.spotify.com/album/1j1M39SOdvam6lIMqbmYIl"
+        "name": "Savage",
+        "url": "https://open.spotify.com/album/7F1ev5jdIskBh4UhwrQCua"
       },
       "artists": [
         {
-          "name": "Bekar",
-          "url": "https://open.spotify.com/artist/6wjkiUBMMYSIx5UBTp7eKC"
+          "name": "Tiakola",
+          "url": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
         }
       ],
-      "duration_ms": 216053,
-      "name": "Noir pour demain",
-      "url": "https://open.spotify.com/track/0qSFgDDJp1SjU2F5QM96wZ"
+      "duration_ms": 205000,
+      "name": "Savage",
+      "url": "https://open.spotify.com/track/70d4L0yzI02bOylHPHI77m"
     },
     {
       "added_at": "2026-11-27 05:02:54",
@@ -1727,18 +1727,34 @@
     {
       "added_at": "2026-11-27 05:02:54",
       "album": {
-        "name": "Savage",
-        "url": "https://open.spotify.com/album/7F1ev5jdIskBh4UhwrQCua"
+        "name": "Noir pour demain",
+        "url": "https://open.spotify.com/album/1j1M39SOdvam6lIMqbmYIl"
       },
       "artists": [
         {
-          "name": "Tiakola",
-          "url": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+          "name": "Bekar",
+          "url": "https://open.spotify.com/artist/6wjkiUBMMYSIx5UBTp7eKC"
         }
       ],
-      "duration_ms": 205000,
-      "name": "Savage",
-      "url": "https://open.spotify.com/track/70d4L0yzI02bOylHPHI77m"
+      "duration_ms": 216053,
+      "name": "Noir pour demain",
+      "url": "https://open.spotify.com/track/0qSFgDDJp1SjU2F5QM96wZ"
+    },
+    {
+      "added_at": "2026-11-27 05:02:54",
+      "album": {
+        "name": "Bara (Freestyle)",
+        "url": "https://open.spotify.com/album/1Bd9qZ7Geg4wXDD6W5URhT"
+      },
+      "artists": [
+        {
+          "name": "Guy2Bezbar",
+          "url": "https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh"
+        }
+      ],
+      "duration_ms": 143173,
+      "name": "Bara - Freestyle",
+      "url": "https://open.spotify.com/track/2AOXJs5CMW8ojiwhg3h3Xo"
     },
     {
       "added_at": "2026-11-27 05:02:54",
@@ -1763,34 +1779,22 @@
     {
       "added_at": "2026-11-27 05:02:54",
       "album": {
-        "name": "Bara (Freestyle)",
-        "url": "https://open.spotify.com/album/1Bd9qZ7Geg4wXDD6W5URhT"
+        "name": "L.T.P",
+        "url": "https://open.spotify.com/album/346djqe1ayiS4I67IvgwM5"
       },
       "artists": [
         {
-          "name": "Guy2Bezbar",
-          "url": "https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh"
-        }
-      ],
-      "duration_ms": 143173,
-      "name": "Bara - Freestyle",
-      "url": "https://open.spotify.com/track/2AOXJs5CMW8ojiwhg3h3Xo"
-    },
-    {
-      "added_at": "2026-11-27 05:02:54",
-      "album": {
-        "name": "BYAKUGAN",
-        "url": "https://open.spotify.com/album/6HQt23uDVxzyucxDtqRSKI"
-      },
-      "artists": [
+          "name": "Tvslym",
+          "url": "https://open.spotify.com/artist/7jPzAS2xqIxyKHhGHIfuyf"
+        },
         {
-          "name": "Kaaris",
-          "url": "https://open.spotify.com/artist/1ntQKIMIgESKpKoNXVBvQg"
+          "name": "Ninho",
+          "url": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
         }
       ],
-      "duration_ms": 248000,
-      "name": "Huracan",
-      "url": "https://open.spotify.com/track/6QRy8EXr1ZzPQNRXlAm4TH"
+      "duration_ms": 126829,
+      "name": "L.T.P",
+      "url": "https://open.spotify.com/track/65zLXqR3Odxg5P4BepHoKi"
     }
   ],
   "unique_name": "Rap francophone",

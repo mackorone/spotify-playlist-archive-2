@@ -2239,6 +2239,24 @@
     },
     {
       "album": {
+        "name": "Brilliant Sanity",
+        "url": "https://open.spotify.com/album/6ejYQw87MGGhuw3oJpX0ZO"
+      },
+      "artists": [
+        {
+          "name": "Teleman",
+          "url": "https://open.spotify.com/artist/3wrtQM9ICPPeHwoc1GWiyV"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183693,
+      "name": "Tangerine",
+      "url": "https://open.spotify.com/track/1Fqa1DbKbangJTaarhYCpm"
+    },
+    {
+      "album": {
         "name": "The Black Parade",
         "url": "https://open.spotify.com/album/0FZK97MXMm5mUQ8mtudjuK"
       },

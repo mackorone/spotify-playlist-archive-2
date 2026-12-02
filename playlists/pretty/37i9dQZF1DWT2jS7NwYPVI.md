@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2jS7NwYPVI.md) - [plain]
 
 > your cheat sheet for all that's on the rise in alt/rock\. Cover: Appleseed
 
-[Spotify](https://open.spotify.com/user/spotify) - 475,719 likes - 200 songs - 11 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 475,736 likes - 200 songs - 11 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2jS7NwYPVI.md) - [plain]
 | 199 | [Natural Disasters](https://open.spotify.com/track/0w2oeFlzYXNDlcHwxGT8iH) | [Palehound](https://open.spotify.com/artist/4AgusFXPk24LCGMMplX34M) | [Natural Disasters](https://open.spotify.com/album/3YFGx66CV14wmi6ZmVqo4y) | 3:32 |
 | 200 | [Whatever You Want](https://open.spotify.com/track/5tTbRCNaDmEmi1SjMEb42k) | [White China](https://open.spotify.com/artist/5BN7KGVNvNFLWYw8mKrrNo) | [Whatever You Want](https://open.spotify.com/album/2bQUBit5DReqFgaXk4gSd0) | 5:23 |
 
-Snapshot ID: `AAAAADWNUv+2h80ESMODriyIbODOtECH`
+Snapshot ID: `AAAAAIYpdDZYVNNE85YHRZQL0EU4Y6J1`

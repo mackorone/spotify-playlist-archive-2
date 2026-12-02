@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 
 > The latest from Travis Scott, Anuel AA, Slayyyter, PAWSA and Helena Deland.
 
-[Spotify](https://open.spotify.com/user/spotify) - 599,944 likes - 100 songs - 5 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 599,900 likes - 100 songs - 5 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 | 99 | [IYKYK](https://open.spotify.com/track/4skCYlhqDjVMJXp1ve9yJ8) | [Cotola](https://open.spotify.com/artist/1Mpkla8m8LaM1rCJjyxXjw), [Romeo Don't Die](https://open.spotify.com/artist/0sxNAxJY6sNNolQFwJKaBz) | [IYKYK](https://open.spotify.com/album/61qrPZloYuAPO1gZUdQ0eF) | 2:05 |
 | 100 | [SLIPPED PILLS](https://open.spotify.com/track/4TGm6CnNXXmgiaNOdmesQA) | [Caleb Awiti](https://open.spotify.com/artist/18QJYkUruunLIMqRIC1ljN) | [SLIPPED PILLS](https://open.spotify.com/album/2bZfycAawGHwZJjsrLDmsU) | 3:05 |
 
-Snapshot ID: `AAAAAMrwCX7Cqv0Jk93CMju+AdACcO8i`
+Snapshot ID: `AAAAAE2vffePu7m9MBRU/gOlX0hf3Hbc`

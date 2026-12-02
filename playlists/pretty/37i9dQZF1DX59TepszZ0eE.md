@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX59TepszZ0eE.md) - [plain]
 
 > Proudly South African Christian and Gospel music\. Cover: "<a href=https://open.spotify.com/artist/5kiRFLzxYedX55EwwIDuj3?si=jG5MXQYQSyW7WpBXiv\_qew>Omega Khunou</a>"
 
-[Spotify](https://open.spotify.com/user/spotify) - 127,970 likes - 105 songs - 12 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 127,991 likes - 105 songs - 12 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -114,4 +114,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX59TepszZ0eE.md) - [plain]
 | 104 | [Jesu Uyilanga](https://open.spotify.com/track/5Yg5FaEkRn0DgNsZeOB5rw) | [Ntokozo Ngongoma](https://open.spotify.com/artist/5IGR73moHopegctzMOpM10) | [Jesu Uyilanga](https://open.spotify.com/album/3DkB4waZNHovf6noK9fFdY) | 6:20 |
 | 105 | [Your True Friend \(Jesus\) \- Live](https://open.spotify.com/track/4du4cTGn30RQcy9sY1Lc9J) | [Busi Sibiya](https://open.spotify.com/artist/4Socq1uqmPOvJoneN5NiFe), [JUDAH NEW CREATION WORSHIP](https://open.spotify.com/artist/6lNCI2cLHPAbegQ785hXM3), [Nhlanhla Dube](https://open.spotify.com/artist/0VitabDkwg7dAXWkoZXbtW) | [Your True Friend \(Jesus\) \[Live\]](https://open.spotify.com/album/1pKK8Kl2Gz6TogHhtsFuKV) | 6:34 |
 
-Snapshot ID: `AAAAANK5Q3h/Ou/dSFshxqOEhbZWrl9h`
+Snapshot ID: `AAAAAIHn3hxCFE8SXqcDHaGMRivhxa57`

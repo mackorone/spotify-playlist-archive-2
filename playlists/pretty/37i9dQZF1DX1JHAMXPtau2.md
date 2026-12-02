@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1JHAMXPtau2.md) - [plain]
 
 > Soft and cozy piano versions of all your favourite Christmas songs.
 
-[Spotify](https://open.spotify.com/user/spotify) - 27,480 likes - 41 songs - 1 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 27,602 likes - 41 songs - 1 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -50,4 +50,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1JHAMXPtau2.md) - [plain]
 | 40 | [Light of the World](https://open.spotify.com/track/5HmHdOfFEGyrFihRHtx8jv) | [Faye Mosley](https://open.spotify.com/artist/50JVQBWkJTwvTOAvhgcBhv) | [Light of the World](https://open.spotify.com/album/2yNYgL3DzPYgnChLSAS5h7) | 1:45 |
 | 41 | [Away In A Manger](https://open.spotify.com/track/2H9gKMSeykvvg4G1kVtl7j) | [Jerome Louis](https://open.spotify.com/artist/0PZxdzq1JhF2EQDjtvO5uJ) | [The Sound Of Christmas](https://open.spotify.com/album/3RENSUP6qDzQUpORh0Zz8I) | 1:36 |
 
-Snapshot ID: `AAAAAHS0gw9sizhD2JO8w11KBRalRSct`
+Snapshot ID: `AAAAAA2WWoyAzSmm4NeSlOcX4am0Mfth`

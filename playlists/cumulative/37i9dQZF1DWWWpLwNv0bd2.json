@@ -412,7 +412,7 @@
       ],
       "date_added": "2026-06-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 161086,
       "name": "Adi Podi (From \"Meesaya Murukku 2\")",
       "url": "https://open.spotify.com/track/21sbfmwfNXEHraQkJqSuZn"
@@ -3118,6 +3118,28 @@
       "duration_ms": 204545,
       "name": "INDRA - From \"Once More\"",
       "url": "https://open.spotify.com/track/1C2WwxYjx6kEXzebEDHQFd"
+    },
+    {
+      "album": {
+        "name": "Ira Iragaaga (From \"Makkal Kaavalan\")",
+        "url": "https://open.spotify.com/album/0PsGQeK3JEE0nYtFTJgirf"
+      },
+      "artists": [
+        {
+          "name": "Nivas K Prasanna",
+          "url": "https://open.spotify.com/artist/3RN1T82XXhayseL1rCdJnp"
+        },
+        {
+          "name": "Jothi Kanna",
+          "url": "https://open.spotify.com/artist/1An7pBLjbIdLPtck0dxSbv"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 268500,
+      "name": "Ira Iragaaga - From \"Makkal Kaavalan\"",
+      "url": "https://open.spotify.com/track/1apFKzBSzXSsmKeiMHiJPs"
     },
     {
       "album": {

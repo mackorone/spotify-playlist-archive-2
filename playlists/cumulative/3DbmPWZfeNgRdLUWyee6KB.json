@@ -12231,6 +12231,28 @@
     },
     {
       "album": {
+        "name": "I Just Like You",
+        "url": "https://open.spotify.com/album/20asNxMSpx32t0YoSOAi5A"
+      },
+      "artists": [
+        {
+          "name": "Keith McLoughlin",
+          "url": "https://open.spotify.com/artist/2tjiG7yZ0iTo4F5wcT518A"
+        },
+        {
+          "name": "june",
+          "url": "https://open.spotify.com/artist/1ML0EH92ouiwnYU8rog4AR"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173472,
+      "name": "I Just Like You",
+      "url": "https://open.spotify.com/track/1i89tENowWJlEa4dc1dFhj"
+    },
+    {
+      "album": {
         "name": "I Killed Him",
         "url": "https://open.spotify.com/album/0bWpQiPjo7Hw3wxIIstmYD"
       },
@@ -22852,6 +22874,28 @@
       "duration_ms": 330000,
       "name": "Red Rain",
       "url": "https://open.spotify.com/track/67i89p0Q3Y7HX9BjmFOdeo"
+    },
+    {
+      "album": {
+        "name": "Red You Won",
+        "url": "https://open.spotify.com/album/1bcUPRa02FzUOyRQEY0vSg"
+      },
+      "artists": [
+        {
+          "name": "Matteo Madafferi",
+          "url": "https://open.spotify.com/artist/1fJOfwAeepTyvkLwDHYxWk"
+        },
+        {
+          "name": "The Ties",
+          "url": "https://open.spotify.com/artist/0FDzh7qELH2RqY2ljueSkY"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211948,
+      "name": "Red You Won",
+      "url": "https://open.spotify.com/track/4M7wHmIr1xdXFk31hCSA4h"
     },
     {
       "album": {

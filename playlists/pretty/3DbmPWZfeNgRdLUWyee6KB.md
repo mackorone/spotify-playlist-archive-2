@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,341 likes - 167 songs - 10 hr 3 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,341 likes - 169 songs - 10 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -175,5 +175,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 165 | [BLANC COMME NEIGE](https://open.spotify.com/track/1krEPlICTW7YGdMhR4M3TB) | [Comhachag](https://open.spotify.com/artist/0ztWOvqrKiHjMYPJb6H54Z) | [BLANC COMME NEIGE](https://open.spotify.com/album/3sBtIB0ASyAUhIMk9FgTz6) | 3:16 |
 | 166 | [Fino a qui](https://open.spotify.com/track/6K0cUibvmyB408caqqq30K) | [Tommaso Giusti](https://open.spotify.com/artist/45gWIaYD5ih9QCHoBxEy3a) | [Fino a qui](https://open.spotify.com/album/5Bec0BGCwWFzq5cp2nTVGA) | 3:52 |
 | 167 | [Chiki](https://open.spotify.com/track/4nKvyVGf3FY0HbjVCBhhsM) | [DOXAN](https://open.spotify.com/artist/5X246ObvluQlKKfjS2nZVJ) | [Chiki](https://open.spotify.com/album/5ajueYcuut5sq5npBLoODJ) | 7:04 |
+| 168 | [Red You Won](https://open.spotify.com/track/4M7wHmIr1xdXFk31hCSA4h) | [Matteo Madafferi](https://open.spotify.com/artist/1fJOfwAeepTyvkLwDHYxWk), [The Ties](https://open.spotify.com/artist/0FDzh7qELH2RqY2ljueSkY) | [Red You Won](https://open.spotify.com/album/1bcUPRa02FzUOyRQEY0vSg) | 3:31 |
+| 169 | [I Just Like You](https://open.spotify.com/track/1i89tENowWJlEa4dc1dFhj) | [Keith McLoughlin](https://open.spotify.com/artist/2tjiG7yZ0iTo4F5wcT518A), [june](https://open.spotify.com/artist/1ML0EH92ouiwnYU8rog4AR) | [I Just Like You](https://open.spotify.com/album/20asNxMSpx32t0YoSOAi5A) | 2:53 |
 
-Snapshot ID: `AAAZ70i7HjyZqo83tYSJl2J+qdl/i6/e`
+Snapshot ID: `AAAZ8VdxJulY453EWKR2drG+NKmiAhzz`

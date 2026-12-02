@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-02-10",
-  "description": "The best new music by independent artists in the Nordics. Cover: Casper The Ghost",
+  "description": "The best new music by independent artists in the Nordics. Cover: Astrid Matthesen",
   "name": "Fresh Finds Nordics",
   "tracks": [
     {
@@ -3129,6 +3129,24 @@
     },
     {
       "album": {
+        "name": "Bleach",
+        "url": "https://open.spotify.com/album/2X64rBkSaYsWZXTsVLzvCF"
+      },
+      "artists": [
+        {
+          "name": "CURBZ",
+          "url": "https://open.spotify.com/artist/3vmtR7cG1BZHr0F73WsQHI"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200500,
+      "name": "Bleach",
+      "url": "https://open.spotify.com/track/1C5CwehUkfbg4z6RWrSrXk"
+    },
+    {
+      "album": {
         "name": "Blood Moon",
         "url": "https://open.spotify.com/album/1T1wPY475CLErkq858TqWR"
       },
@@ -3902,6 +3920,24 @@
       "duration_ms": 170058,
       "name": "But I Love It",
       "url": "https://open.spotify.com/track/3sZjpQC3vjGWP3VYicpq05"
+    },
+    {
+      "album": {
+        "name": "Butter",
+        "url": "https://open.spotify.com/album/3QRLopw34wV03hYhzW4o4c"
+      },
+      "artists": [
+        {
+          "name": "Klara Goliger",
+          "url": "https://open.spotify.com/artist/3VBedzHKT4uv7sPRGVgWIs"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232435,
+      "name": "Butter",
+      "url": "https://open.spotify.com/track/2564Jjwr5enTzR0ATNMpXH"
     },
     {
       "album": {
@@ -16267,6 +16303,24 @@
     },
     {
       "album": {
+        "name": "Let Me Loose",
+        "url": "https://open.spotify.com/album/4Yf7Z2Q8HiQcZP1HT57CmQ"
+      },
+      "artists": [
+        {
+          "name": "Ella Hoff",
+          "url": "https://open.spotify.com/artist/7dBEqG8CE5CpOlxq6wLEB6"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154920,
+      "name": "Let Me Loose",
+      "url": "https://open.spotify.com/track/1a9QAmGWqRbqbY0Km1SjoU"
+    },
+    {
+      "album": {
         "name": "Let You Know",
         "url": "https://open.spotify.com/album/3wamCMgA0dVQVvX69gJNjO"
       },
@@ -18136,6 +18190,24 @@
       "duration_ms": 256125,
       "name": "Melt",
       "url": "https://open.spotify.com/track/1diAoCB2sXmLmnPISTDi9b"
+    },
+    {
+      "album": {
+        "name": "Memo",
+        "url": "https://open.spotify.com/album/5GR5rOaGVQdkWJ8ueFM6C7"
+      },
+      "artists": [
+        {
+          "name": "Astrid Matthesen",
+          "url": "https://open.spotify.com/artist/2DQ9yWHmT4sWYbMRtXae6C"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251903,
+      "name": "Memo",
+      "url": "https://open.spotify.com/track/2sfbUZrbgKtGG32q5cDSCt"
     },
     {
       "album": {
@@ -20496,6 +20568,24 @@
       "duration_ms": 216750,
       "name": "Ocean Side",
       "url": "https://open.spotify.com/track/06MnpddQNujiYqUwPL74N5"
+    },
+    {
+      "album": {
+        "name": "Oceanite",
+        "url": "https://open.spotify.com/album/2PpHJfa9wEF7299b9dCq9t"
+      },
+      "artists": [
+        {
+          "name": "Salty Licorice",
+          "url": "https://open.spotify.com/artist/6ipya2KPF19iwpylWPCHZs"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154960,
+      "name": "Oceanite",
+      "url": "https://open.spotify.com/track/2EYggvOrXeGnqOacONjHiX"
     },
     {
       "album": {

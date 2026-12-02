@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAACToeZa0LkB1Fn3vveWZZ52",
+  "snapshot_id": "awy8gAAAAABzWzdQMy/JBsDfb5ps8x85",
   "tracks": [
     {
       "added_at": null,
@@ -703,22 +703,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "15 Clasicas De Leyenda",
-        "url": "https://open.spotify.com/album/65l9AhFLTn1s85EGSvXKTn"
+        "name": "50 A\u00f1os de Exitos",
+        "url": "https://open.spotify.com/album/3CBgvvTeYBtuwfXtGN3Cot"
       },
       "artists": [
-        {
-          "name": "Cornelio Reyna",
-          "url": "https://open.spotify.com/artist/2hbA9AbMYcgXBGgBK6MCfx"
-        },
         {
           "name": "Los Relampagos Del Norte",
           "url": "https://open.spotify.com/artist/1t7EOTt2tHw9qgJOmhByDw"
         }
       ],
-      "duration_ms": 188040,
-      "name": "Me Cai De La Nube",
-      "url": "https://open.spotify.com/track/2g9MbLJw1JazaXk7iPrRFB"
+      "duration_ms": 140329,
+      "name": "Pobre de Ti",
+      "url": "https://open.spotify.com/track/7glaORssesYaKDg1m8ehjc"
     },
     {
       "added_at": null,
@@ -739,18 +735,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "50 A\u00f1os de Exitos",
-        "url": "https://open.spotify.com/album/3CBgvvTeYBtuwfXtGN3Cot"
+        "name": "15 Clasicas De Leyenda",
+        "url": "https://open.spotify.com/album/65l9AhFLTn1s85EGSvXKTn"
       },
       "artists": [
+        {
+          "name": "Cornelio Reyna",
+          "url": "https://open.spotify.com/artist/2hbA9AbMYcgXBGgBK6MCfx"
+        },
         {
           "name": "Los Relampagos Del Norte",
           "url": "https://open.spotify.com/artist/1t7EOTt2tHw9qgJOmhByDw"
         }
       ],
-      "duration_ms": 140329,
-      "name": "Pobre de Ti",
-      "url": "https://open.spotify.com/track/7glaORssesYaKDg1m8ehjc"
+      "duration_ms": 188040,
+      "name": "Me Cai De La Nube",
+      "url": "https://open.spotify.com/track/2g9MbLJw1JazaXk7iPrRFB"
     },
     {
       "added_at": null,

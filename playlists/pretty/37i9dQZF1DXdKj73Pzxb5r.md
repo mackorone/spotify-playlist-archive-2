@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdKj73Pzxb5r.md) - [plain]
 
 > Rilisan mutakhir dari para musisi arus pinggir tanah air\. Cover: CHI
 
-[Spotify](https://open.spotify.com/user/spotify) - 35,718 likes - 100 songs - 6 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,724 likes - 100 songs - 6 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdKj73Pzxb5r.md) - [plain]
 | 59 | [Surya Jelang Menepi](https://open.spotify.com/track/3eC6yE8jzNwMz82t4ACijy) | [Sore Ze Band](https://open.spotify.com/artist/1GPCdTigxTW4JyQukKSYSC), [Sore](https://open.spotify.com/artist/175PwHedjMlt2ujXwfX64A) | [Surya Jelang Menepi](https://open.spotify.com/album/6FS99pfFvh9DOunjHVPTQK) | 3:53 |
 | 60 | [Kalah Lagi](https://open.spotify.com/track/6nm07PYw2zzSUR6ESjHsHa) | [Biru Baru](https://open.spotify.com/artist/2zuPyFAXSFyGQJrNk2iy6V) | [BIRU](https://open.spotify.com/album/5r45RnqNnSDiv8nSgw6yDK) | 4:43 |
 | 61 | [Anti ∞ Hero](https://open.spotify.com/track/2GO1pRF96wqjB5TKXLQ0vY) | [Mighfar Suganda](https://open.spotify.com/artist/6fnPHFhTbkcDHj9CjpGzlG) | [Anti ∞ Hero](https://open.spotify.com/album/61uE81t3kSjEmDS2GPIkZ6) | 3:30 |
-| 62 | [Kebosanan Usia Dini](https://open.spotify.com/track/3BWtIkxLAflGxVjEdxP2uB) | [Turbokidz](https://open.spotify.com/artist/0X2LJsREqS5E4iFZTStLum), [ttturbo](https://open.spotify.com/artist/1bIDaru9s7vnfkubeG1VyG) | [Fase I : Disonansi](https://open.spotify.com/album/2m40Y6zQKB6o8CbyhoUtKX) | 2:45 |
+| 62 | [Kebosanan Usia Dini](https://open.spotify.com/track/3BWtIkxLAflGxVjEdxP2uB) | [ttturbo](https://open.spotify.com/artist/1bIDaru9s7vnfkubeG1VyG) | [Fase I : Disonansi](https://open.spotify.com/album/2m40Y6zQKB6o8CbyhoUtKX) | 2:45 |
 | 63 | [I'm Just A Girl](https://open.spotify.com/track/6UXfE2VCzrNI52B9fA2JiA) | [Thee Marloes](https://open.spotify.com/artist/0rTTgwJUHLQWqQV9sNvcbE) | [Di Hotel Malibu](https://open.spotify.com/album/6y0nT2F3SwFS2dRnvczAFP) | 2:49 |
 | 64 | [cool enough for you](https://open.spotify.com/track/595HL0O9cpL8vYwb9GpbAB) | [Skyline](https://open.spotify.com/artist/3jFq99M5yrKG1yihywpcnf) | [cool enough for you](https://open.spotify.com/album/7vA18NCulyMLrOtAZaA3AF) | 3:21 |
 | 65 | [Si Bungsu](https://open.spotify.com/track/1MomZLrxTcSX1mXUCwxZdy) | [Sambadha](https://open.spotify.com/artist/7xKSiJ3Qq4uul4QDeq5cu9) | [Si Bungsu](https://open.spotify.com/album/2p7F424qcATGk0mezA7qfF) | 3:01 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdKj73Pzxb5r.md) - [plain]
 | 99 | [Strangest Thing](https://open.spotify.com/track/2xJirPz5nrfgLM6NTenL0a) | [Elephant Kind](https://open.spotify.com/artist/4xerUCsurnILh4KpC5FVWX) | [Strangest Thing](https://open.spotify.com/album/4KhLjeU0e23xMbcHBmxb4H) | 3:52 |
 | 100 | [Monopolar](https://open.spotify.com/track/7FsylnthYpfFkOnFj8xBT5) | [Strange Fruit](https://open.spotify.com/artist/2rxlzU062cVwq4yA0LFQGy) | [Monopolar](https://open.spotify.com/album/2xIr4lTHFOX24DssyuvO0R) | 5:21 |
 
-Snapshot ID: `AAAAAErZ1P2eO6Jl8LCNwtwcoKtFOeT8`
+Snapshot ID: `AAAAAHh4wDY2D1GogAWBvfTEzwHMMrb+`

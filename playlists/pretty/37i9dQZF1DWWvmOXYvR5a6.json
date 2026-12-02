@@ -1,12 +1,12 @@
 {
   "description": "Trendy x Chill K-Hip Hop.  (Cover: Colde) (\ud2b8\ub80c\ub514 x \uce60! \uc138\ub828\ub418\uace0 \ub4e3\uae30 \ud3b8\ud55c \ud799\ud569\uc74c\uc545\ub4e4\uc744 \uc990\uaca8\ubcf4\uc138\uc694.) ",
-  "num_followers": 221189,
+  "num_followers": 221138,
   "original_name": "TrenChill K-Hip Hop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAL0sEaW64FDVkgllo5j3/UrpsVAz",
+  "snapshot_id": "AAAAAKB8J8lVzIbzDE6XNe51/avIClf3",
   "tracks": [
     {
       "added_at": "2026-11-26 13:06:56",
@@ -539,30 +539,6 @@
     {
       "added_at": "2026-11-26 13:06:56",
       "album": {
-        "name": "Jam & Butterfly",
-        "url": "https://open.spotify.com/album/5MYVpPtqQFHdYIJV0gnYbq"
-      },
-      "artists": [
-        {
-          "name": "DPR LIVE",
-          "url": "https://open.spotify.com/artist/0siBQaURCli5wn2lqv8WZg"
-        },
-        {
-          "name": "Crush",
-          "url": "https://open.spotify.com/artist/6aLdhHUqgdKE86xbtNmY8g"
-        },
-        {
-          "name": "eaJ",
-          "url": "https://open.spotify.com/artist/0kX41bvrBQtgqSEXbmTzMN"
-        }
-      ],
-      "duration_ms": 208040,
-      "name": "Jam & Butterfly",
-      "url": "https://open.spotify.com/track/5rZkRaL4AjykFgw49KULyo"
-    },
-    {
-      "added_at": "2026-11-26 13:06:56",
-      "album": {
         "name": "VIEWSIC",
         "url": "https://open.spotify.com/album/0sMxluwGB9hfWpotBwfuST"
       },
@@ -583,6 +559,30 @@
       "duration_ms": 164000,
       "name": "Hysteria (Feat. Sik-K)",
       "url": "https://open.spotify.com/track/4H20xWiwwvoEqwV1cBjtfg"
+    },
+    {
+      "added_at": "2026-11-26 13:06:56",
+      "album": {
+        "name": "Jam & Butterfly",
+        "url": "https://open.spotify.com/album/5MYVpPtqQFHdYIJV0gnYbq"
+      },
+      "artists": [
+        {
+          "name": "DPR LIVE",
+          "url": "https://open.spotify.com/artist/0siBQaURCli5wn2lqv8WZg"
+        },
+        {
+          "name": "Crush",
+          "url": "https://open.spotify.com/artist/6aLdhHUqgdKE86xbtNmY8g"
+        },
+        {
+          "name": "eaJ",
+          "url": "https://open.spotify.com/artist/0kX41bvrBQtgqSEXbmTzMN"
+        }
+      ],
+      "duration_ms": 208040,
+      "name": "Jam & Butterfly",
+      "url": "https://open.spotify.com/track/5rZkRaL4AjykFgw49KULyo"
     },
     {
       "added_at": "2026-11-26 13:06:56",
@@ -659,26 +659,6 @@
     {
       "added_at": "2026-11-26 13:06:56",
       "album": {
-        "name": "IITE COOL",
-        "url": "https://open.spotify.com/album/2OjMA1arGnBXDE20XbesVL"
-      },
-      "artists": [
-        {
-          "name": "DPR LIVE",
-          "url": "https://open.spotify.com/artist/0siBQaURCli5wn2lqv8WZg"
-        },
-        {
-          "name": "DPR IAN",
-          "url": "https://open.spotify.com/artist/2o8gT0fQmFxGNbowbdgeZe"
-        }
-      ],
-      "duration_ms": 201320,
-      "name": "Boom",
-      "url": "https://open.spotify.com/track/7xgHy510SVkSgV1ZpzElW1"
-    },
-    {
-      "added_at": "2026-11-26 13:06:56",
-      "album": {
         "name": "DAFT LOVE",
         "url": "https://open.spotify.com/album/4SCzzeU2S6AyWEixWrvBjX"
       },
@@ -703,22 +683,22 @@
     {
       "added_at": "2026-11-26 13:06:56",
       "album": {
-        "name": "Drunk",
-        "url": "https://open.spotify.com/album/02515ihgwi9Tew7FwsZ2au"
+        "name": "IITE COOL",
+        "url": "https://open.spotify.com/album/2OjMA1arGnBXDE20XbesVL"
       },
       "artists": [
         {
-          "name": "BE'O",
-          "url": "https://open.spotify.com/artist/5NUVwRESNqYBUTRbiATjy7"
+          "name": "DPR LIVE",
+          "url": "https://open.spotify.com/artist/0siBQaURCli5wn2lqv8WZg"
         },
         {
-          "name": "Coogie",
-          "url": "https://open.spotify.com/artist/0IznZPMUyaPGdqfP4oqBja"
+          "name": "DPR IAN",
+          "url": "https://open.spotify.com/artist/2o8gT0fQmFxGNbowbdgeZe"
         }
       ],
-      "duration_ms": 149000,
-      "name": "Drunk (Feat. Coogie)",
-      "url": "https://open.spotify.com/track/3E8Pb7hz2lImrs9YHf3E5t"
+      "duration_ms": 201320,
+      "name": "Boom",
+      "url": "https://open.spotify.com/track/7xgHy510SVkSgV1ZpzElW1"
     },
     {
       "added_at": "2026-11-26 13:06:56",
@@ -739,6 +719,26 @@
       "duration_ms": 186120,
       "name": "Watching TV",
       "url": "https://open.spotify.com/track/04eT5t3jBMa1NxTqgWoHtT"
+    },
+    {
+      "added_at": "2026-11-26 13:06:56",
+      "album": {
+        "name": "Drunk",
+        "url": "https://open.spotify.com/album/02515ihgwi9Tew7FwsZ2au"
+      },
+      "artists": [
+        {
+          "name": "BE'O",
+          "url": "https://open.spotify.com/artist/5NUVwRESNqYBUTRbiATjy7"
+        },
+        {
+          "name": "Coogie",
+          "url": "https://open.spotify.com/artist/0IznZPMUyaPGdqfP4oqBja"
+        }
+      ],
+      "duration_ms": 149000,
+      "name": "Drunk (Feat. Coogie)",
+      "url": "https://open.spotify.com/track/3E8Pb7hz2lImrs9YHf3E5t"
     },
     {
       "added_at": "2026-11-26 13:06:56",
@@ -931,18 +931,22 @@
     {
       "added_at": "2026-11-26 13:06:56",
       "album": {
-        "name": "Show Me The Money 9 Episode 3",
-        "url": "https://open.spotify.com/album/1FFLLpkDzRG59I1S6s7vGt"
+        "name": "GIRL",
+        "url": "https://open.spotify.com/album/7BvY4JIJfB7sSxps8WCetv"
       },
       "artists": [
         {
-          "name": "Wonstein",
-          "url": "https://open.spotify.com/artist/5o615XColiSVMPDWlslKSk"
+          "name": "Rad Museum",
+          "url": "https://open.spotify.com/artist/6UdKtISMXYKSR8jcgtFePo"
+        },
+        {
+          "name": "BE'O",
+          "url": "https://open.spotify.com/artist/5NUVwRESNqYBUTRbiATjy7"
         }
       ],
-      "duration_ms": 205999,
-      "name": "Infrared Camera",
-      "url": "https://open.spotify.com/track/0YRuXgAFpfsIx8GgsJBJu3"
+      "duration_ms": 227353,
+      "name": "CALL ME BACK",
+      "url": "https://open.spotify.com/track/2VRk8RyGvQWLX9yuFN6ivq"
     },
     {
       "added_at": "2026-11-26 13:06:56",
@@ -963,22 +967,18 @@
     {
       "added_at": "2026-11-26 13:06:56",
       "album": {
-        "name": "GIRL",
-        "url": "https://open.spotify.com/album/7BvY4JIJfB7sSxps8WCetv"
+        "name": "Show Me The Money 9 Episode 3",
+        "url": "https://open.spotify.com/album/1FFLLpkDzRG59I1S6s7vGt"
       },
       "artists": [
         {
-          "name": "Rad Museum",
-          "url": "https://open.spotify.com/artist/6UdKtISMXYKSR8jcgtFePo"
-        },
-        {
-          "name": "BE'O",
-          "url": "https://open.spotify.com/artist/5NUVwRESNqYBUTRbiATjy7"
+          "name": "Wonstein",
+          "url": "https://open.spotify.com/artist/5o615XColiSVMPDWlslKSk"
         }
       ],
-      "duration_ms": 227353,
-      "name": "CALL ME BACK",
-      "url": "https://open.spotify.com/track/2VRk8RyGvQWLX9yuFN6ivq"
+      "duration_ms": 205999,
+      "name": "Infrared Camera",
+      "url": "https://open.spotify.com/track/0YRuXgAFpfsIx8GgsJBJu3"
     },
     {
       "added_at": "2026-11-26 13:06:56",
@@ -1179,6 +1179,26 @@
     {
       "added_at": "2026-11-26 13:06:56",
       "album": {
+        "name": "6SEOUL",
+        "url": "https://open.spotify.com/album/0YV6qvJTTXx7AYD2RSyMfh"
+      },
+      "artists": [
+        {
+          "name": "Sik-K",
+          "url": "https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn"
+        },
+        {
+          "name": "DEAN",
+          "url": "https://open.spotify.com/artist/3eCd0TZrBPm2n9cDG6yWfF"
+        }
+      ],
+      "duration_ms": 183000,
+      "name": "STAY on FIRE (feat. DEAN)",
+      "url": "https://open.spotify.com/track/0VGeaj4sDq9UnwzSxiVgkZ"
+    },
+    {
+      "added_at": "2026-11-26 13:06:56",
+      "album": {
         "name": "FRIENDS",
         "url": "https://open.spotify.com/album/15qT5zhGXLx7Oz725k8aZV"
       },
@@ -1211,26 +1231,6 @@
       "duration_ms": 181629,
       "name": "MELODY",
       "url": "https://open.spotify.com/track/259wZqRoiqkrRMosDDnnOX"
-    },
-    {
-      "added_at": "2026-11-26 13:06:56",
-      "album": {
-        "name": "6SEOUL",
-        "url": "https://open.spotify.com/album/0YV6qvJTTXx7AYD2RSyMfh"
-      },
-      "artists": [
-        {
-          "name": "Sik-K",
-          "url": "https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn"
-        },
-        {
-          "name": "DEAN",
-          "url": "https://open.spotify.com/artist/3eCd0TZrBPm2n9cDG6yWfF"
-        }
-      ],
-      "duration_ms": 183000,
-      "name": "STAY on FIRE (feat. DEAN)",
-      "url": "https://open.spotify.com/track/0VGeaj4sDq9UnwzSxiVgkZ"
     },
     {
       "added_at": "2026-11-26 13:06:56",
@@ -1487,22 +1487,6 @@
     {
       "added_at": "2026-11-26 13:06:56",
       "album": {
-        "name": "NANGMAN",
-        "url": "https://open.spotify.com/album/2hBJR1SQ4cGDjGTCY6eV8m"
-      },
-      "artists": [
-        {
-          "name": "BIG Naughty",
-          "url": "https://open.spotify.com/artist/7cEaNXXTHx3LokbjUUyHal"
-        }
-      ],
-      "duration_ms": 216293,
-      "name": "Vancouver",
-      "url": "https://open.spotify.com/track/0gFCY62s8BCy6x0Q3gxczc"
-    },
-    {
-      "added_at": "2026-11-26 13:06:56",
-      "album": {
         "name": "chukchuk (demo)",
         "url": "https://open.spotify.com/album/0CKAGyVSfkjqQ7cHDIZpO1"
       },
@@ -1519,22 +1503,18 @@
     {
       "added_at": "2026-11-26 13:06:56",
       "album": {
-        "name": "6SEOUL",
-        "url": "https://open.spotify.com/album/0YV6qvJTTXx7AYD2RSyMfh"
+        "name": "NANGMAN",
+        "url": "https://open.spotify.com/album/2hBJR1SQ4cGDjGTCY6eV8m"
       },
       "artists": [
         {
-          "name": "Sik-K",
-          "url": "https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn"
-        },
-        {
-          "name": "Crush",
-          "url": "https://open.spotify.com/artist/6aLdhHUqgdKE86xbtNmY8g"
+          "name": "BIG Naughty",
+          "url": "https://open.spotify.com/artist/7cEaNXXTHx3LokbjUUyHal"
         }
       ],
-      "duration_ms": 186000,
-      "name": "PLAYER (feat. Crush)",
-      "url": "https://open.spotify.com/track/0aKxRmN8Dv6KAWuYwLbKim"
+      "duration_ms": 216293,
+      "name": "Vancouver",
+      "url": "https://open.spotify.com/track/0gFCY62s8BCy6x0Q3gxczc"
     },
     {
       "added_at": "2026-11-26 13:06:56",
@@ -1555,6 +1535,26 @@
       "duration_ms": 166666,
       "name": "Show Must Go On",
       "url": "https://open.spotify.com/track/0pBbICsYvshPFa69K8TpsC"
+    },
+    {
+      "added_at": "2026-11-26 13:06:56",
+      "album": {
+        "name": "6SEOUL",
+        "url": "https://open.spotify.com/album/0YV6qvJTTXx7AYD2RSyMfh"
+      },
+      "artists": [
+        {
+          "name": "Sik-K",
+          "url": "https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn"
+        },
+        {
+          "name": "Crush",
+          "url": "https://open.spotify.com/artist/6aLdhHUqgdKE86xbtNmY8g"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "PLAYER (feat. Crush)",
+      "url": "https://open.spotify.com/track/0aKxRmN8Dv6KAWuYwLbKim"
     },
     {
       "added_at": "2026-11-26 13:06:56",
@@ -1595,26 +1595,6 @@
     {
       "added_at": "2026-11-26 13:06:56",
       "album": {
-        "name": "Hit Me Up (feat. MINGI of ATEEZ)",
-        "url": "https://open.spotify.com/album/7cUKFAqF0tiOU9Tu0RD460"
-      },
-      "artists": [
-        {
-          "name": "MIRANI",
-          "url": "https://open.spotify.com/artist/6N7b9mUVwn885jI7RRg8no"
-        },
-        {
-          "name": "MINGI",
-          "url": "https://open.spotify.com/artist/3ZHodgUsqkIUsek6ke65bO"
-        }
-      ],
-      "duration_ms": 138293,
-      "name": "Hit Me Up (feat. MINGI of ATEEZ)",
-      "url": "https://open.spotify.com/track/5ODRxiap0pEztir1hOEklY"
-    },
-    {
-      "added_at": "2026-11-26 13:06:56",
-      "album": {
         "name": "Push (Feat. REI (IVE))",
         "url": "https://open.spotify.com/album/5XNTbNuayqWJ94jZDTGeav"
       },
@@ -1631,6 +1611,26 @@
       "duration_ms": 178000,
       "name": "Push (Feat. REI (IVE))",
       "url": "https://open.spotify.com/track/3Ubi9wmq741iwTtMjYM1kP"
+    },
+    {
+      "added_at": "2026-11-26 13:06:56",
+      "album": {
+        "name": "Hit Me Up (feat. MINGI of ATEEZ)",
+        "url": "https://open.spotify.com/album/7cUKFAqF0tiOU9Tu0RD460"
+      },
+      "artists": [
+        {
+          "name": "MIRANI",
+          "url": "https://open.spotify.com/artist/6N7b9mUVwn885jI7RRg8no"
+        },
+        {
+          "name": "MINGI",
+          "url": "https://open.spotify.com/artist/3ZHodgUsqkIUsek6ke65bO"
+        }
+      ],
+      "duration_ms": 138293,
+      "name": "Hit Me Up (feat. MINGI of ATEEZ)",
+      "url": "https://open.spotify.com/track/5ODRxiap0pEztir1hOEklY"
     },
     {
       "added_at": "2026-11-26 13:06:56",
@@ -1759,26 +1759,6 @@
     {
       "added_at": "2026-11-26 13:06:56",
       "album": {
-        "name": "Star*",
-        "url": "https://open.spotify.com/album/7hyBwIvph2D8QEKziDPErF"
-      },
-      "artists": [
-        {
-          "name": "Marv",
-          "url": "https://open.spotify.com/artist/1V2ep7618bYgCcTVyDKPcW"
-        },
-        {
-          "name": "BIG Naughty",
-          "url": "https://open.spotify.com/artist/7cEaNXXTHx3LokbjUUyHal"
-        }
-      ],
-      "duration_ms": 219000,
-      "name": "Star*",
-      "url": "https://open.spotify.com/track/7uAVtZiyafG8YsI5yTiQ6y"
-    },
-    {
-      "added_at": "2026-11-26 13:06:56",
-      "album": {
         "name": "LOVESICK",
         "url": "https://open.spotify.com/album/3CHydLWaSOXR2aM4q8Hqqr"
       },
@@ -1795,6 +1775,26 @@
       "duration_ms": 239983,
       "name": "TORO (feat. Crush)",
       "url": "https://open.spotify.com/track/0ljaG5dzwQG1E8j9sURWcB"
+    },
+    {
+      "added_at": "2026-11-26 13:06:56",
+      "album": {
+        "name": "Star*",
+        "url": "https://open.spotify.com/album/7hyBwIvph2D8QEKziDPErF"
+      },
+      "artists": [
+        {
+          "name": "Marv",
+          "url": "https://open.spotify.com/artist/1V2ep7618bYgCcTVyDKPcW"
+        },
+        {
+          "name": "BIG Naughty",
+          "url": "https://open.spotify.com/artist/7cEaNXXTHx3LokbjUUyHal"
+        }
+      ],
+      "duration_ms": 219000,
+      "name": "Star*",
+      "url": "https://open.spotify.com/track/7uAVtZiyafG8YsI5yTiQ6y"
     },
     {
       "added_at": "2026-11-26 13:06:56",

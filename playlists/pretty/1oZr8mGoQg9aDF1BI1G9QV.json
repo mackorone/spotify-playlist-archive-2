@@ -6,7 +6,7 @@
     "name": "Zero625",
     "url": "https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm"
   },
-  "snapshot_id": "AAAAJoxmO6yT+ptx7KFOViL2VMDpO6bn",
+  "snapshot_id": "AAAAJ1e8fAKBbUBlm730n+Gs6Xs1Q4xC",
   "tracks": [
     {
       "added_at": "2024-01-02 09:29:56",
@@ -559,6 +559,22 @@
       "duration_ms": 314813,
       "name": "Puppet Loosely Strung",
       "url": "https://open.spotify.com/track/54zjAmM6zJoW8X0t8brP7u"
+    },
+    {
+      "added_at": "2026-12-01 13:56:16",
+      "album": {
+        "name": "The Construct",
+        "url": "https://open.spotify.com/album/0J0iFQu0BFcAnBICa2mg7D"
+      },
+      "artists": [
+        {
+          "name": "Victor Jones",
+          "url": "https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD"
+        }
+      ],
+      "duration_ms": 371666,
+      "name": "Shoulder Song",
+      "url": "https://open.spotify.com/track/0qp5lHiCnA5Ew2Dh1zfVjp"
     }
   ],
   "unique_name": "Queerly Beloved",

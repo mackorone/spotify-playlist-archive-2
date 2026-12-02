@@ -6749,6 +6749,24 @@
     },
     {
       "album": {
+        "name": "wrapped",
+        "url": "https://open.spotify.com/album/5YRVpljGiwjcVGQCblftzO"
+      },
+      "artists": [
+        {
+          "name": "Ashley Cooke",
+          "url": "https://open.spotify.com/artist/2qwXeRk8VBAegbUnf3xdyi"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170800,
+      "name": "wrapped",
+      "url": "https://open.spotify.com/track/0J07dbTRq7s2h23Mbrh8Rn"
+    },
+    {
+      "album": {
         "name": "Wrapped",
         "url": "https://open.spotify.com/album/1GzJpu40IWrcHNMt6lgHIu"
       },

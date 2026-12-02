@@ -6,7 +6,7 @@
     "name": "Zero625",
     "url": "https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm"
   },
-  "snapshot_id": "AAAASodKOW27uILsT2d8YVKx/VlT5hSK",
+  "snapshot_id": "AAAATDomL5f7lZRp2NvOzkeLYzAZN8D3",
   "tracks": [
     {
       "added_at": "2023-03-21 04:49:43",
@@ -1175,6 +1175,38 @@
       "duration_ms": 227146,
       "name": "You Always Want to Bomb the Middle East",
       "url": "https://open.spotify.com/track/69bEOna47yZgFx2vO1E73N"
+    },
+    {
+      "added_at": "2026-12-02 02:14:27",
+      "album": {
+        "name": "Zookeeper",
+        "url": "https://open.spotify.com/album/1Ph02KpjfaJpG1d1AISmhp"
+      },
+      "artists": [
+        {
+          "name": "Victor Jones",
+          "url": "https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD"
+        }
+      ],
+      "duration_ms": 168561,
+      "name": "White Fang Safari",
+      "url": "https://open.spotify.com/track/4adeVZNfp9gq4hBKIFzfpH"
+    },
+    {
+      "added_at": "2026-12-02 02:49:43",
+      "album": {
+        "name": "Scooby",
+        "url": "https://open.spotify.com/album/3edm79zZr6X8YesYYew0F8"
+      },
+      "artists": [
+        {
+          "name": "corook",
+          "url": "https://open.spotify.com/artist/1rNVlQNJSIESCd5mixdqMt"
+        }
+      ],
+      "duration_ms": 221280,
+      "name": "Scooby",
+      "url": "https://open.spotify.com/track/7FgzUrj1BpgYc4cQrmxoBC"
     }
   ],
   "unique_name": "Politik",

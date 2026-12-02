@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 
 > Äntligen fredag och ny musik från Lekaye & Shiro, Travis Scott och Svart Ridå med flera\. Happy New Music Friday!
 
-[Spotify](https://open.spotify.com/user/spotify) - 237,209 likes - 75 songs - 3 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 237,186 likes - 75 songs - 3 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 | 74 | [Red Wine](https://open.spotify.com/track/154fvzRLj3qesMqt20mm8k) | [Sally Week](https://open.spotify.com/artist/453S4398k8gbkMaaTiqBN6) | [Red Wine](https://open.spotify.com/album/0GacvWsO3OutZO0sXs4CsO) | 3:14 |
 | 75 | [INY MINY](https://open.spotify.com/track/1xXIinroqwX3g5u6zJtJkg) | [AM STAR](https://open.spotify.com/artist/51XFNpHouCVcu0XOXFARs4) | [INY MINY](https://open.spotify.com/album/4TX5cIm5sfuo5GTiyh1eql) | 3:02 |
 
-Snapshot ID: `AAAAAG+78+pYAkjy1lDrezlSGHUUwuwP`
+Snapshot ID: `AAAAAHB116IogG1fjNRkssakgdJvhp88`

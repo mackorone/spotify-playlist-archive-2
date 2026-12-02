@@ -1,12 +1,12 @@
 {
   "description": "TURNSTILE SUMMER",
-  "num_followers": 49844,
+  "num_followers": 49839,
   "original_name": "Summer Rock ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKlQ8b/X/t7UvVqff0pYheRG9qcm",
+  "snapshot_id": "AAAAALA4h2Tk4+pe71t25l1/RLTpKYe2",
   "tracks": [
     {
       "added_at": "2025-06-06 15:36:16",
@@ -663,22 +663,6 @@
     {
       "added_at": "2025-06-06 15:36:16",
       "album": {
-        "name": "Come And See",
-        "url": "https://open.spotify.com/album/4DHXkFCDz154lGUlAWvLPE"
-      },
-      "artists": [
-        {
-          "name": "Gurriers",
-          "url": "https://open.spotify.com/artist/0bPAi2zCrxUrPBREWdetZ5"
-        }
-      ],
-      "duration_ms": 201053,
-      "name": "Nausea",
-      "url": "https://open.spotify.com/track/72GCQgLhbw93GxZNWv7Qx0"
-    },
-    {
-      "added_at": "2025-06-06 15:36:16",
-      "album": {
         "name": "my anti-aircraft friend",
         "url": "https://open.spotify.com/album/14SJbJMseOJ2W8HlWLwNgJ"
       },
@@ -691,6 +675,22 @@
       "duration_ms": 194240,
       "name": "catalogue",
       "url": "https://open.spotify.com/track/5VizV1ual1LIaf30Fx2yBD"
+    },
+    {
+      "added_at": "2025-06-06 15:36:16",
+      "album": {
+        "name": "Come And See",
+        "url": "https://open.spotify.com/album/4DHXkFCDz154lGUlAWvLPE"
+      },
+      "artists": [
+        {
+          "name": "Gurriers",
+          "url": "https://open.spotify.com/artist/0bPAi2zCrxUrPBREWdetZ5"
+        }
+      ],
+      "duration_ms": 201053,
+      "name": "Nausea",
+      "url": "https://open.spotify.com/track/72GCQgLhbw93GxZNWv7Qx0"
     },
     {
       "added_at": "2025-06-06 15:36:16",
@@ -743,6 +743,22 @@
     {
       "added_at": "2025-06-06 15:36:16",
       "album": {
+        "name": "angel in realtime.",
+        "url": "https://open.spotify.com/album/4xrHCOnujQW9DDLmntffLP"
+      },
+      "artists": [
+        {
+          "name": "Gang of Youths",
+          "url": "https://open.spotify.com/artist/142YBUGmLWCJigFLzgguf8"
+        }
+      ],
+      "duration_ms": 238653,
+      "name": "the angel of 8th ave.",
+      "url": "https://open.spotify.com/track/3ono1eRCqwTW9PJMx9u2Ru"
+    },
+    {
+      "added_at": "2025-06-06 15:36:16",
+      "album": {
         "name": "Spike Island",
         "url": "https://open.spotify.com/album/2g6yLR2pkP43lYZjz80oSy"
       },
@@ -771,22 +787,6 @@
       "duration_ms": 186277,
       "name": "SEEIN\u2019 STARS",
       "url": "https://open.spotify.com/track/0vbdCsYHg1by09QKOGO4PR"
-    },
-    {
-      "added_at": "2025-06-06 15:36:16",
-      "album": {
-        "name": "angel in realtime.",
-        "url": "https://open.spotify.com/album/4xrHCOnujQW9DDLmntffLP"
-      },
-      "artists": [
-        {
-          "name": "Gang of Youths",
-          "url": "https://open.spotify.com/artist/142YBUGmLWCJigFLzgguf8"
-        }
-      ],
-      "duration_ms": 238653,
-      "name": "the angel of 8th ave.",
-      "url": "https://open.spotify.com/track/3ono1eRCqwTW9PJMx9u2Ru"
     },
     {
       "added_at": "2025-06-06 15:36:16",
@@ -1129,22 +1129,6 @@
       "url": "https://open.spotify.com/track/7LUVmUWiSvtI2tJvYHFRAs"
     },
     {
-      "added_at": "2025-06-06 15:36:16",
-      "album": {
-        "name": "Would You?",
-        "url": "https://open.spotify.com/album/6X2rpNXyGFDcGKziNLWkRP"
-      },
-      "artists": [
-        {
-          "name": "ThxSoMch",
-          "url": "https://open.spotify.com/artist/4MvZhE1iuzttcoyepkpfdF"
-        }
-      ],
-      "duration_ms": 150891,
-      "name": "Would You?",
-      "url": "https://open.spotify.com/track/7GI0ukZzgs6bVCZg9OrBrj"
-    },
-    {
       "added_at": "2025-06-18 21:54:46",
       "album": {
         "name": "Alright Alright Alright",
@@ -1159,6 +1143,22 @@
       "duration_ms": 124733,
       "name": "Alright Alright Alright",
       "url": "https://open.spotify.com/track/6FoYuFpYLbu4kKIKOtARBm"
+    },
+    {
+      "added_at": "2025-06-06 15:36:16",
+      "album": {
+        "name": "Would You?",
+        "url": "https://open.spotify.com/album/6X2rpNXyGFDcGKziNLWkRP"
+      },
+      "artists": [
+        {
+          "name": "ThxSoMch",
+          "url": "https://open.spotify.com/artist/4MvZhE1iuzttcoyepkpfdF"
+        }
+      ],
+      "duration_ms": 150891,
+      "name": "Would You?",
+      "url": "https://open.spotify.com/track/7GI0ukZzgs6bVCZg9OrBrj"
     },
     {
       "added_at": "2025-06-06 15:36:16",

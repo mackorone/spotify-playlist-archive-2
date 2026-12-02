@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 
 > The BEST new music every Friday, by INDIE EDITORS Cover: Star's Revenge
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,286,770 likes - 204 songs - 11 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,286,703 likes - 204 songs - 11 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -213,4 +213,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 | 203 | [Alluvial Fan](https://open.spotify.com/track/6OsWefFmeLhvxdFzp9VY0U) | [Dummy](https://open.spotify.com/artist/51ymXnZGhf6Z4OcNXPviZC) | [do you love the color of the sky?](https://open.spotify.com/album/4oFyh9SJqMDWb4RRr4Ix9X) | 3:39 |
 | 204 | [Feathers](https://open.spotify.com/track/1pYNsHbQXDKzLKWjlFWkQ5) | [Deer park](https://open.spotify.com/artist/6Lq0JPdh83AUSeMfuMPCjy) | [Feathers](https://open.spotify.com/album/55AaFqqaBYuC8xE45BJbds) | 2:16 |
 
-Snapshot ID: `AAAAAPMR07X0SEnEfdG02MW6KtbpiQzC`
+Snapshot ID: `AAAAAIv2SZ89r9KYO+7KybOiEJXPNjBF`

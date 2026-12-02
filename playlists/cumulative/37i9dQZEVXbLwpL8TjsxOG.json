@@ -15912,7 +15912,7 @@
       ],
       "date_added": "2024-11-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-30",
+      "date_removed": null,
       "duration_ms": 151646,
       "name": "Running Wild",
       "url": "https://open.spotify.com/track/50zAEIE4B1QqhPjRMK2Xmh"
@@ -16866,10 +16866,28 @@
       ],
       "date_added": "2021-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 165900,
       "name": "Snowman",
       "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
+    },
+    {
+      "album": {
+        "name": "SNOWMAN",
+        "url": "https://open.spotify.com/album/5x2GkHJmEYFvYImZtKwCkU"
+      },
+      "artists": [
+        {
+          "name": "Terence Lam",
+          "url": "https://open.spotify.com/artist/3tvtGR8HzMHDbkLeZrFiBI"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181000,
+      "name": "SNOWMAN",
+      "url": "https://open.spotify.com/track/4mDRHGGRiaXvrSIQccX3D2"
     },
     {
       "album": {
@@ -22901,6 +22919,24 @@
     },
     {
       "album": {
+        "name": "\u4e5f\u8a31\u6490\u4e0d\u4e0b\u53bb",
+        "url": "https://open.spotify.com/album/2mQVGYtQXa8v8FejkekgMg"
+      },
+      "artists": [
+        {
+          "name": "Mike \u66fe\u6bd4\u7279",
+          "url": "https://open.spotify.com/artist/33oY0RTyXAMYBM6QSImuo7"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221781,
+      "name": "\u4e5f\u8a31\u6490\u4e0d\u4e0b\u53bb",
+      "url": "https://open.spotify.com/track/7pSGhR2e6CXADeh8G29aCV"
+    },
+    {
+      "album": {
         "name": "This is MC",
         "url": "https://open.spotify.com/album/34BPcfbDQkYaJLrCgrEwYx"
       },
@@ -24546,7 +24582,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 240000,
       "name": "\u56db",
       "url": "https://open.spotify.com/track/2yWKNeIjL75U9ZduOCCbE0"
@@ -24784,7 +24820,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 325560,
       "name": "\u5730\u4e0b\u8857",
       "url": "https://open.spotify.com/track/1nJ0e0lazq2aWJitbNeiXI"
@@ -26992,7 +27028,7 @@
       ],
       "date_added": "2026-07-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 194812,
       "name": "\u65cb\u8f49\u6728\u99ac",
       "url": "https://open.spotify.com/track/5YOyplpxGqOuxDr0BlQI0u"
@@ -27198,7 +27234,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 264906,
       "name": "\u6628\u9072\u4eba",
       "url": "https://open.spotify.com/track/79jyZjNhC6HZUxlfn5HAnO"
@@ -27663,6 +27699,24 @@
     },
     {
       "album": {
+        "name": "E=MCz",
+        "url": "https://open.spotify.com/album/619h3B55m4hP5upVIQfVjs"
+      },
+      "artists": [
+        {
+          "name": "MC \u5f35\u5929\u8ce6",
+          "url": "https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237345,
+      "name": "\u6709\u4e00\u4f4d\u61c2\u6211",
+      "url": "https://open.spotify.com/track/2phWHcXoNjCxtlSCAPJs7n"
+    },
+    {
+      "album": {
         "name": "\u6709\u4e9b\u8a71\u8981\u7528\u82f1\u6587\u8aaa",
         "url": "https://open.spotify.com/album/6yNOO8WVRxbhJgsmEJAVpo"
       },
@@ -27786,6 +27840,24 @@
       "duration_ms": 181619,
       "name": "\u672a\u6df1\u5165\u4f46\u4e86\u89e3",
       "url": "https://open.spotify.com/track/0r0VLsvWv7jo2HGfvlt5xh"
+    },
+    {
+      "album": {
+        "name": "E=MCz",
+        "url": "https://open.spotify.com/album/619h3B55m4hP5upVIQfVjs"
+      },
+      "artists": [
+        {
+          "name": "MC \u5f35\u5929\u8ce6",
+          "url": "https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181619,
+      "name": "\u672a\u6df1\u5165\u4f46\u4e86\u89e3",
+      "url": "https://open.spotify.com/track/2jwZSQNCPZtIsYEfi9oZaB"
     },
     {
       "album": {
@@ -28835,6 +28907,24 @@
     },
     {
       "album": {
+        "name": "E=MCz",
+        "url": "https://open.spotify.com/album/619h3B55m4hP5upVIQfVjs"
+      },
+      "artists": [
+        {
+          "name": "MC \u5f35\u5929\u8ce6",
+          "url": "https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226719,
+      "name": "\u7121\u540d\u6c0f",
+      "url": "https://open.spotify.com/track/22MqHAzAK1waKzmnALffzI"
+    },
+    {
+      "album": {
         "name": "\u7121\u540d\u6c0f",
         "url": "https://open.spotify.com/album/55u0vk1CtgiHvbMVoAKXso"
       },
@@ -29178,7 +29268,7 @@
       ],
       "date_added": "2026-05-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 185040,
       "name": "\u73bb\u7483",
       "url": "https://open.spotify.com/track/4lZVYNSHy3bKN1pqTxw9Zl"
@@ -29359,6 +29449,24 @@
     },
     {
       "album": {
+        "name": "E=MCz",
+        "url": "https://open.spotify.com/album/619h3B55m4hP5upVIQfVjs"
+      },
+      "artists": [
+        {
+          "name": "MC \u5f35\u5929\u8ce6",
+          "url": "https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256014,
+      "name": "\u7537\u4eba\u600e\u53ef\u4ee5",
+      "url": "https://open.spotify.com/track/1qVBB1HQZzcAg6MpN0m2oz"
+    },
+    {
+      "album": {
         "name": "\u7537\u4eba\u600e\u53ef\u4ee5",
         "url": "https://open.spotify.com/album/7L7mQJGSbFFu9HEwHiQ1os"
       },
@@ -29370,7 +29478,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 256014,
       "name": "\u7537\u4eba\u600e\u53ef\u4ee5",
       "url": "https://open.spotify.com/track/7M0ZCvE0HcikCJUy4cTsAF"
@@ -30730,6 +30838,24 @@
       "duration_ms": 232839,
       "name": "\u81f3\u5c11\u505a\u4e00\u4ef6\u96e2\u8b5c\u7684\u4e8b",
       "url": "https://open.spotify.com/track/3qFJpsQaOGkea5MLxbk9Jc"
+    },
+    {
+      "album": {
+        "name": "E=MCz",
+        "url": "https://open.spotify.com/album/619h3B55m4hP5upVIQfVjs"
+      },
+      "artists": [
+        {
+          "name": "MC \u5f35\u5929\u8ce6",
+          "url": "https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215154,
+      "name": "\u81f3\u5c11\u76f8\u64c1\u6c92\u932f",
+      "url": "https://open.spotify.com/track/0QHmpbOb7TXssD4No49CSP"
     },
     {
       "album": {
@@ -32690,7 +32816,7 @@
       ],
       "date_added": "2024-03-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 219385,
       "name": "\u9ed1\u73bb\u7483",
       "url": "https://open.spotify.com/track/65TyCkIJtF8hDF599vCXwe"

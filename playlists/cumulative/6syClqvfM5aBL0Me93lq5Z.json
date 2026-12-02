@@ -867,6 +867,24 @@
     },
     {
       "album": {
+        "name": "Scooby",
+        "url": "https://open.spotify.com/album/3edm79zZr6X8YesYYew0F8"
+      },
+      "artists": [
+        {
+          "name": "corook",
+          "url": "https://open.spotify.com/artist/1rNVlQNJSIESCd5mixdqMt"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221280,
+      "name": "Scooby",
+      "url": "https://open.spotify.com/track/7FgzUrj1BpgYc4cQrmxoBC"
+    },
+    {
+      "album": {
         "name": "Sixteen Tons",
         "url": "https://open.spotify.com/album/1TYeSHzqyRK8gfn8I0drTr"
       },
@@ -1138,6 +1156,24 @@
       "duration_ms": 291100,
       "name": "We Didn't Start the Fire",
       "url": "https://open.spotify.com/track/3Cx4yrFaX8CeHwBMReOWXI"
+    },
+    {
+      "album": {
+        "name": "Zookeeper",
+        "url": "https://open.spotify.com/album/1Ph02KpjfaJpG1d1AISmhp"
+      },
+      "artists": [
+        {
+          "name": "Victor Jones",
+          "url": "https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168561,
+      "name": "White Fang Safari",
+      "url": "https://open.spotify.com/track/4adeVZNfp9gq4hBKIFzfpH"
     },
     {
       "album": {

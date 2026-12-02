@@ -1,12 +1,12 @@
 {
   "description": "\u00a1M\u00fasica que representa a Cuba! Cover: Wampi",
-  "num_followers": 169351,
+  "num_followers": 169366,
   "original_name": "Hecho en Cuba",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAWgoCn9Nrd8qMbzCTzan/wd8/XJ",
+  "snapshot_id": "AAAAANNrduLBph+SvVV/fc8f3XIEtthH",
   "tracks": [
     {
       "added_at": "2026-10-01 23:46:58",
@@ -723,30 +723,18 @@
     {
       "added_at": "2026-10-01 23:46:58",
       "album": {
-        "name": "Uff",
-        "url": "https://open.spotify.com/album/45te0DqNJr2j75nyaXzFSZ"
+        "name": "Demasiado",
+        "url": "https://open.spotify.com/album/6uoYiEZJ2OfFan01ypD4Mj"
       },
       "artists": [
         {
-          "name": "Mauro y El Pitu",
-          "url": "https://open.spotify.com/artist/0CcwKWKXEhxuEBohlsBhz2"
-        },
-        {
-          "name": "Talent Fuego",
-          "url": "https://open.spotify.com/artist/5XYdPQdxwHSnn4hSZRGY9H"
-        },
-        {
-          "name": "Michel Boutic",
-          "url": "https://open.spotify.com/artist/1uac76BPb8mnvmQv6AtBZ9"
-        },
-        {
-          "name": "Dj Honda",
-          "url": "https://open.spotify.com/artist/5OLgZmlrgCBKtR47DXwnsk"
+          "name": "Gente De Zona",
+          "url": "https://open.spotify.com/artist/2cy1zPcrFcXAJTP0APWewL"
         }
       ],
-      "duration_ms": 197894,
-      "name": "Uff - Prod. by Dj Honda",
-      "url": "https://open.spotify.com/track/7tqyxyev63WRu0k3hxbc7p"
+      "duration_ms": 157974,
+      "name": "After Party",
+      "url": "https://open.spotify.com/track/1SUN7eeCyhKY08FxWBde8U"
     },
     {
       "added_at": "2026-10-01 23:46:58",
@@ -771,18 +759,30 @@
     {
       "added_at": "2026-10-01 23:46:58",
       "album": {
-        "name": "Demasiado",
-        "url": "https://open.spotify.com/album/6uoYiEZJ2OfFan01ypD4Mj"
+        "name": "Uff",
+        "url": "https://open.spotify.com/album/45te0DqNJr2j75nyaXzFSZ"
       },
       "artists": [
         {
-          "name": "Gente De Zona",
-          "url": "https://open.spotify.com/artist/2cy1zPcrFcXAJTP0APWewL"
+          "name": "Mauro y El Pitu",
+          "url": "https://open.spotify.com/artist/0CcwKWKXEhxuEBohlsBhz2"
+        },
+        {
+          "name": "Talent Fuego",
+          "url": "https://open.spotify.com/artist/5XYdPQdxwHSnn4hSZRGY9H"
+        },
+        {
+          "name": "Michel Boutic",
+          "url": "https://open.spotify.com/artist/1uac76BPb8mnvmQv6AtBZ9"
+        },
+        {
+          "name": "Dj Honda",
+          "url": "https://open.spotify.com/artist/5OLgZmlrgCBKtR47DXwnsk"
         }
       ],
-      "duration_ms": 157974,
-      "name": "After Party",
-      "url": "https://open.spotify.com/track/1SUN7eeCyhKY08FxWBde8U"
+      "duration_ms": 197894,
+      "name": "Uff - Prod. by Dj Honda",
+      "url": "https://open.spotify.com/track/7tqyxyev63WRu0k3hxbc7p"
     },
     {
       "added_at": "2026-10-01 23:46:58",

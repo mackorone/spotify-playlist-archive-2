@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVUxkQFrGCkK.md) - [plain]
 
 > IBZ szn\. Cover: Brunello
 
-[Spotify](https://open.spotify.com/user/spotify) - 421,899 likes - 100 songs - 6 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 421,916 likes - 100 songs - 6 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVUxkQFrGCkK.md) - [plain]
 | 99 | [Profill](https://open.spotify.com/track/7G7iejjUvVun2tPL5KdhBA) | [Bonafique](https://open.spotify.com/artist/4iYZQBR8znMgLUEM949803), [Yuvèe](https://open.spotify.com/artist/2uUpxGX8XaVGhqh398dP2f) | [Terapia EP](https://open.spotify.com/album/0JkXw9RsPPgDckgj2X2QzH) | 3:47 |
 | 100 | [U Ain't Lyin'](https://open.spotify.com/track/2Jiax1WNF2PvupJP0Rn6EL) | [Peace Control](https://open.spotify.com/artist/3rzbheJbLKamFWE8v9fPRh), [Nick Tew](https://open.spotify.com/artist/6kAltUK8dRKYEec1oMHSpG) | [All Stars 10](https://open.spotify.com/album/4BgswkEYUQ1Cn7WVXbDwYi) | 3:35 |
 
-Snapshot ID: `AAAAAIn88yq37SyJVdaY+uEAb6J/xowv`
+Snapshot ID: `AAAAAKfz7FUWdMmwPjjRNYxomRPMTR60`

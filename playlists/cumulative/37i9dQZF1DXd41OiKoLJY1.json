@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2022-01-09",
-  "description": "The best new music from independent artists. Curated with love by human Spotify editors. Cover: baby bawal, Lei Amiel. Artwork: Isu Kim.\n",
-  "name": "Fresh Finds Philippines",
+  "description": "Editors' Picks: Fresh Finds Philippines tracks that made a mark in 2026! Cover: sunset blvd",
+  "name": "Fresh Finds Philippines Best of 2026",
   "tracks": [
     {
       "album": {
@@ -1436,7 +1436,7 @@
       ],
       "date_added": "2026-01-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-20",
+      "date_removed": null,
       "duration_ms": 194665,
       "name": "5050",
       "url": "https://open.spotify.com/track/50iElIXT7KIJDDCE5SK0TJ"
@@ -3638,7 +3638,7 @@
       ],
       "date_added": "2026-02-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-07",
+      "date_removed": null,
       "duration_ms": 210857,
       "name": "Aling Nena",
       "url": "https://open.spotify.com/track/71FhQiBcPUBfSpyDrHSMwB"
@@ -9418,7 +9418,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 200248,
       "name": "BETTERGOOD",
       "url": "https://open.spotify.com/track/2LwBdJ0DP5tpKxReUsC0sk"
@@ -16060,7 +16060,7 @@
       ],
       "date_added": "2026-07-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-01",
+      "date_removed": null,
       "duration_ms": 219428,
       "name": "Delikado",
       "url": "https://open.spotify.com/track/7DLY0iWhYVKTuXewK8oNCY"
@@ -17042,7 +17042,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 238764,
       "name": "Die with You",
       "url": "https://open.spotify.com/track/4kVD5XwZ9TNP0igyepqPyH"
@@ -18020,6 +18020,28 @@
       "duration_ms": 195688,
       "name": "DOET",
       "url": "https://open.spotify.com/track/3BUgSPP81wY0nTM7SKwqsI"
+    },
+    {
+      "album": {
+        "name": "DOET",
+        "url": "https://open.spotify.com/album/5ZP5kuo4D1SvljdPLXjibc"
+      },
+      "artists": [
+        {
+          "name": "Xaint",
+          "url": "https://open.spotify.com/artist/76Fv5x1GEVrSXrsIHQxA4c"
+        },
+        {
+          "name": "Jeko Royo",
+          "url": "https://open.spotify.com/artist/5HX42nUgvxmShHsxivaApm"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195688,
+      "name": "DOET",
+      "url": "https://open.spotify.com/track/2wbWXY9ETJ05KVlY2hkrpr"
     },
     {
       "album": {
@@ -21444,7 +21466,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 170259,
       "name": "Filipina Baddie",
       "url": "https://open.spotify.com/track/1Lvc8sAZk57p6jpR9cqxPD"
@@ -21578,7 +21600,7 @@
       ],
       "date_added": "2025-07-24",
       "date_added_asterisk": false,
-      "date_removed": "2025-09-26",
+      "date_removed": null,
       "duration_ms": 111000,
       "name": "Fine Shyyt!",
       "url": "https://open.spotify.com/track/3DerhmrE6VxOsclZja0obf"
@@ -24470,7 +24492,7 @@
       ],
       "date_added": "2026-02-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-07",
+      "date_removed": null,
       "duration_ms": 205681,
       "name": "girl so cool",
       "url": "https://open.spotify.com/track/0tdTwjUpVFbnOAxw6saoiF"
@@ -25272,7 +25294,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 184866,
       "name": "Got Me Down Bad",
       "url": "https://open.spotify.com/track/3bbweTdiTx65Uu5k4kxFss"
@@ -26184,7 +26206,7 @@
       ],
       "date_added": "2026-08-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 224050,
       "name": "Hahanapin Ka",
       "url": "https://open.spotify.com/track/11nrDiYnBcWBNfz5r9ML4Z"
@@ -27770,7 +27792,7 @@
       ],
       "date_added": "2026-09-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 248175,
       "name": "Here's Where The Story Ends",
       "url": "https://open.spotify.com/track/3zrYGMvX5hQQiyboJpHQ4Q"
@@ -32032,7 +32054,7 @@
       ],
       "date_added": "2025-04-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-15",
+      "date_removed": null,
       "duration_ms": 223000,
       "name": "Ikaw Lamang",
       "url": "https://open.spotify.com/track/4dgtdxkDwu59CKRPBSgBZf"
@@ -32220,7 +32242,7 @@
       ],
       "date_added": "2026-01-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-07",
+      "date_removed": null,
       "duration_ms": 188741,
       "name": "Ikaw Talaga.",
       "url": "https://open.spotify.com/track/4QCWlicxD9Jacap6CTW2hs"
@@ -32346,7 +32368,7 @@
       ],
       "date_added": "2026-02-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-07",
+      "date_removed": null,
       "duration_ms": 224861,
       "name": "ilaw ng buwan",
       "url": "https://open.spotify.com/track/2DgdMoMM91q0sG41AajVPX"
@@ -32985,6 +33007,24 @@
     },
     {
       "album": {
+        "name": "Insomnia",
+        "url": "https://open.spotify.com/album/09Am141UQ60Ms7oZCB0Tg6"
+      },
+      "artists": [
+        {
+          "name": "Harana Sessions",
+          "url": "https://open.spotify.com/artist/2WxvqNkysK74Z4HCXsvtMb"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253695,
+      "name": "Insomnia",
+      "url": "https://open.spotify.com/track/7DMtcRv0b7Peo1y9BCralC"
+    },
+    {
+      "album": {
         "name": "Intentions",
         "url": "https://open.spotify.com/album/3h4H0wOSl0hJbwZ1TwyX05"
       },
@@ -33182,10 +33222,32 @@
       ],
       "date_added": "2026-05-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 210000,
       "name": "Ipaalam Sana",
       "url": "https://open.spotify.com/track/4si4Uq5SxUGidqCnndISe4"
+    },
+    {
+      "album": {
+        "name": "LOVER BOY: CHAPTER 1: Like me or not?",
+        "url": "https://open.spotify.com/album/65X5zPwqXvioOOw9XINMyz"
+      },
+      "artists": [
+        {
+          "name": "Yudino",
+          "url": "https://open.spotify.com/artist/48Nnq14bV6DdMvkYPuw7Z5"
+        },
+        {
+          "name": "Paradoxx",
+          "url": "https://open.spotify.com/artist/1sjdPMJUeMIt5Be11oEnDe"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210000,
+      "name": "Ipaalam Sana",
+      "url": "https://open.spotify.com/track/1SWo5v42Q7OAVtCvbthKB5"
     },
     {
       "album": {
@@ -33742,7 +33804,7 @@
       ],
       "date_added": "2026-01-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-13",
+      "date_removed": null,
       "duration_ms": 129795,
       "name": "Ja Morant!",
       "url": "https://open.spotify.com/track/4tg1j0zlgVEUcBkvrKVqwV"
@@ -35956,7 +36018,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 237296,
       "name": "Keep It On The Low",
       "url": "https://open.spotify.com/track/0qoSYIny8bQlG6HJgOckQ8"
@@ -36230,7 +36292,7 @@
       ],
       "date_added": "2026-03-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-07",
+      "date_removed": null,
       "duration_ms": 220921,
       "name": "KIMA",
       "url": "https://open.spotify.com/track/4EgOq3urtn5ymm9nkHLS1c"
@@ -38120,7 +38182,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 229017,
       "name": "Langit Sa Piling Mo",
       "url": "https://open.spotify.com/track/7rPnzNHB7Se2vFerMthkXy"
@@ -41698,7 +41760,7 @@
       ],
       "date_added": "2026-10-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 175333,
       "name": "Lubayan",
       "url": "https://open.spotify.com/track/3WVEy2IJKDvKVqZ604VwGE"
@@ -45408,7 +45470,7 @@
       ],
       "date_added": "2026-02-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-07",
+      "date_removed": null,
       "duration_ms": 239674,
       "name": "Misay",
       "url": "https://open.spotify.com/track/4MKX6j3m2v6mWuXoU35b7s"
@@ -47171,6 +47233,24 @@
     },
     {
       "album": {
+        "name": "Na Para Bang",
+        "url": "https://open.spotify.com/album/3PEV15iBgqpsdyUVT5pj4x"
+      },
+      "artists": [
+        {
+          "name": "Mariah Deborah",
+          "url": "https://open.spotify.com/artist/37Wy0h3oMjblxPn4bLXqyv"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228131,
+      "name": "Na Para Bang",
+      "url": "https://open.spotify.com/track/5U3UOiWDos9P2NWV7xTNwJ"
+    },
+    {
+      "album": {
         "name": "Naa Ra Ko Diri",
         "url": "https://open.spotify.com/album/54t31VlK8OjvNKiRX8DE8u"
       },
@@ -47204,6 +47284,24 @@
       "duration_ms": 339500,
       "name": "Naaalala Ko",
       "url": "https://open.spotify.com/track/3rEqIYlpJECcO0TCUuMuPE"
+    },
+    {
+      "album": {
+        "name": "Ang Kwento na Walang Nangyari",
+        "url": "https://open.spotify.com/album/0zHK9FfKpgwqU3dTeO2nQz"
+      },
+      "artists": [
+        {
+          "name": "I\u00daNO",
+          "url": "https://open.spotify.com/artist/6uEXkEzKa24LALqupzd8eI"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229065,
+      "name": "Nababaliw",
+      "url": "https://open.spotify.com/track/5emUSfez3VrhPAMfbjXRBz"
     },
     {
       "album": {
@@ -47348,7 +47446,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 212234,
       "name": "Nahihilo",
       "url": "https://open.spotify.com/track/7kQ9mfE8KDWL0di14D1FdF"
@@ -48434,7 +48532,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 208543,
       "name": "Ngayong Gabi",
       "url": "https://open.spotify.com/track/4pD54BTiP0IfyGdK3JNRg8"
@@ -53258,7 +53356,7 @@
       ],
       "date_added": "2026-08-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 264615,
       "name": "Palayo",
       "url": "https://open.spotify.com/track/45tfQlFlhKgLvWXNyqUMEt"
@@ -55630,7 +55728,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 195500,
       "name": "Patuloy Lang",
       "url": "https://open.spotify.com/track/09P9NFDf8KnoenZ1e7dgYX"
@@ -55724,7 +55822,7 @@
       ],
       "date_added": "2026-02-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-07",
+      "date_removed": null,
       "duration_ms": 247297,
       "name": "Paulit-ulit",
       "url": "https://open.spotify.com/track/7lg6aEg93D0YCTBccmaHWW"
@@ -58658,7 +58756,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 170322,
       "name": "REBOUND",
       "url": "https://open.spotify.com/track/3W5BFPJuwup3tO2836UQXQ"
@@ -59106,7 +59204,7 @@
       ],
       "date_added": "2026-07-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 263773,
       "name": "Retsina",
       "url": "https://open.spotify.com/track/2TqP5fkkTKhxAkCifNop0F"
@@ -64070,7 +64168,7 @@
       ],
       "date_added": "2026-08-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-26",
+      "date_removed": null,
       "duration_ms": 173281,
       "name": "Sige Lang!",
       "url": "https://open.spotify.com/track/12n9IalbtQrGTQHoPCTXu8"
@@ -66496,7 +66594,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 240746,
       "name": "stars",
       "url": "https://open.spotify.com/track/64IKco60dPTNZvd4dnwW1s"
@@ -70250,7 +70348,7 @@
       ],
       "date_added": "2026-01-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-20",
+      "date_removed": null,
       "duration_ms": 286105,
       "name": "Tayo Na Lang Dalawa",
       "url": "https://open.spotify.com/track/6FkYqaje1TYO1M0jGgmEon"
@@ -71397,6 +71495,24 @@
     },
     {
       "album": {
+        "name": "shooting star!",
+        "url": "https://open.spotify.com/album/2ljxmEYYorymId92PlIOPC"
+      },
+      "artists": [
+        {
+          "name": "rez!",
+          "url": "https://open.spotify.com/artist/4Q5IUFBl0zFc52A3FXitjf"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 96003,
+      "name": "thrift shop",
+      "url": "https://open.spotify.com/track/73W1EzL6aGMHV5Gta4bvcy"
+    },
+    {
+      "album": {
         "name": "through every mistake",
         "url": "https://open.spotify.com/album/5tGi5Q521fqNPz9BxRYIHz"
       },
@@ -71810,7 +71926,7 @@
       ],
       "date_added": "2026-07-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-18",
+      "date_removed": null,
       "duration_ms": 219094,
       "name": "Tinitingala",
       "url": "https://open.spotify.com/track/1RA17YewD7DgfgfYAbsHZW"
@@ -72402,7 +72518,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 219333,
       "name": "Totoo",
       "url": "https://open.spotify.com/track/02Y0vx7WDJ2mqHfKHQGyGA"
@@ -73858,7 +73974,7 @@
       ],
       "date_added": "2026-09-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 130075,
       "name": "ultramar(e)ne",
       "url": "https://open.spotify.com/track/07BN8Wm9l0iTu90j4u6Uge"
@@ -73995,6 +74111,24 @@
     },
     {
       "album": {
+        "name": "LOVER BOY: CHAPTER 1: Like me or not?",
+        "url": "https://open.spotify.com/album/65X5zPwqXvioOOw9XINMyz"
+      },
+      "artists": [
+        {
+          "name": "Yudino",
+          "url": "https://open.spotify.com/artist/48Nnq14bV6DdMvkYPuw7Z5"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225826,
+      "name": "Una",
+      "url": "https://open.spotify.com/track/1ZpxdgIsl8XLPCQDo1EYwp"
+    },
+    {
+      "album": {
         "name": "LOVER BOY - CHAPTER 1: Una",
         "url": "https://open.spotify.com/album/5b5AsvKjxbi2D1GvFQn4n5"
       },
@@ -74006,7 +74140,7 @@
       ],
       "date_added": "2026-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 225826,
       "name": "Una",
       "url": "https://open.spotify.com/track/3gArbMg65HZcLcIpK8Se90"
@@ -74208,7 +74342,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 164552,
       "name": "Unfaithful",
       "url": "https://open.spotify.com/track/2MUBtfrIQwN4Y8pBrcliw2"
@@ -75436,7 +75570,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 220941,
       "name": "Wag Mag-Alala",
       "url": "https://open.spotify.com/track/2FXQggZaghOwKFX800eJ55"
@@ -76806,7 +76940,7 @@
       ],
       "date_added": "2026-03-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-07",
+      "date_removed": null,
       "duration_ms": 192000,
       "name": "We Were There (kabataan ko'y sayo)",
       "url": "https://open.spotify.com/track/20lgvwb7zyJc3KmnXcVcXb"
@@ -79662,7 +79796,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 165288,
       "name": "you\u2019re LATE!",
       "url": "https://open.spotify.com/track/0Ki3r3CHLOzigXzc68izTG"

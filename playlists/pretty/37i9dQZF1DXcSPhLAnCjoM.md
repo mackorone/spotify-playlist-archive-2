@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcSPhLAnCjoM.md) - [plain]
 
 > "Sous influence" d'Eddy de Pretto est le Grand Hit de la semaine.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,013,148 likes - 40 songs - 1 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,013,046 likes - 40 songs - 1 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcSPhLAnCjoM.md) - [plain]
 | 39 | [Systaime](https://open.spotify.com/track/03P7mOAnyLr6T8uIGGU9Pr) | [Christophe Willem](https://open.spotify.com/artist/0wb3S587JG0riRtdPA6PQD) | [Systaime](https://open.spotify.com/album/3WPu1zUqJ9nWCsjeIqTe4t) | 2:34 |
 | 40 | [Les nouveaux soleils \- Single Version](https://open.spotify.com/track/1Rt2B1x76Vguf3gCxqnxdl) | [Indochine](https://open.spotify.com/artist/7knmbOGe07k85GmK50vACB) | [Les nouveaux soleils](https://open.spotify.com/album/4uCKWYMoIEfOGjTDxYOj8z) | 3:58 |
 
-Snapshot ID: `AAAAADsVuzRLQfWdk8pWT8ka0pxW8Td+`
+Snapshot ID: `AAAAAEH77j0F0d2UAVjLMNGJ5XjWl9Kc`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 
 > The best new rock & alternative tracks every week\. Cover: Chiodos
 
-[Spotify](https://open.spotify.com/user/spotify) - 959,703 likes - 288 songs - 16 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 959,684 likes - 288 songs - 16 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -297,4 +297,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 | 287 | [Whatever You Want](https://open.spotify.com/track/5tTbRCNaDmEmi1SjMEb42k) | [White China](https://open.spotify.com/artist/5BN7KGVNvNFLWYw8mKrrNo) | [Whatever You Want](https://open.spotify.com/album/2bQUBit5DReqFgaXk4gSd0) | 5:23 |
 | 288 | [john dearly](https://open.spotify.com/track/3v34PIRb54ovlyHu8y0qhA) | [smush](https://open.spotify.com/artist/0X7rdOQMhW5OjD3cdxdEoU) | [john dearly](https://open.spotify.com/album/5sfUXzimsgIO3srUNQzMe3) | 2:59 |
 
-Snapshot ID: `AAAAAO3BqapNt8PkAvYYmGFRsbYXoCIO`
+Snapshot ID: `AAAAADAQ23lmZmPZRodM8Hl5oiBozFR0`

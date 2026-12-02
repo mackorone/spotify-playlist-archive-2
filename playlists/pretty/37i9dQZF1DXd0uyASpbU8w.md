@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 
 > New music from Kabza De Small, 6lack & Jhené Aiko, Mfana Touchline, Simmy, Mpho.Wav, BabyDaiz and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 200,678 likes - 85 songs - 6 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 200,802 likes - 85 songs - 6 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 | 43 | [Gqom 079](https://open.spotify.com/track/4JLKbzSECM4OmdG5Cl6WRQ) | [Freddy K](https://open.spotify.com/artist/1okK7TdfTbLQbgSG1hejiY) | [Mask On](https://open.spotify.com/album/3o7mZTXr9ev5pyUQ0fW9lw) | 6:00 |
 | 44 | [Amasango \(feat\. LeeMcKrazy, Lowly & Dj Charlene\)](https://open.spotify.com/track/1lfS6MxxzI6z3zErz8km29) | [Ceehle](https://open.spotify.com/artist/1xPvIl3BD7HNtL3Q00FJLB), [Makwa](https://open.spotify.com/artist/6aXzYhXfiqzlcdyFBxfw59), [EeQue](https://open.spotify.com/artist/4VqCBSJ9fvJ1XDQUd7K2Ft), [LeeMcKrazy](https://open.spotify.com/artist/5vFGtc23dtvt3f7FSK7vtg), [Lowly](https://open.spotify.com/artist/49da8KsrsXtGkKVkCrB4YM), [Dj Charlene](https://open.spotify.com/artist/4evWAO1hlYSxB7YSH6haCK) | [UMPHAKO](https://open.spotify.com/album/6lggFtjCK98dlhPjyXxVu7) | 7:14 |
 | 45 | [Ameniwacha Mataa](https://open.spotify.com/track/2hdoNA5ZBY9oNoVUn7e29p) | [The Babaz](https://open.spotify.com/artist/6IEl7tasSo01hU9z5wFTpm) | [BABA SHOP](https://open.spotify.com/album/3ojxcMmxKG2lcEg63Ue7ig) | 4:14 |
-| 46 | [feel it!](https://open.spotify.com/track/1jY2Nvzawe3A8uZ0fWkVKZ) | [Kold AF](https://open.spotify.com/artist/30nT1GUVxPdjDFnXpP1wh8), [Moonchild Sanelly](https://open.spotify.com/artist/6aDX1jzNVAI9enlQzW0Pgw), [Sigag Lauren](https://open.spotify.com/artist/0CYHsfVyqOajHaAn2uqZzA), [Bigfootinyourface](https://open.spotify.com/artist/6CqWO0qkMaPrBorSxkAf0j) | [karnage!](https://open.spotify.com/album/3xEqcjCNM1XYOngoSH3oEg) | 5:20 |
+| 46 | [feel it!](https://open.spotify.com/track/1jY2Nvzawe3A8uZ0fWkVKZ) | [Kold AF](https://open.spotify.com/artist/30nT1GUVxPdjDFnXpP1wh8), [Moonchild Sanelly](https://open.spotify.com/artist/6aDX1jzNVAI9enlQzW0Pgw), [Sigag Lauren](https://open.spotify.com/artist/0CYHsfVyqOajHaAn2uqZzA), [Bigfootinyourface](https://open.spotify.com/artist/5Wg3j4bae153nI07R2tRSy) | [karnage!](https://open.spotify.com/album/3xEqcjCNM1XYOngoSH3oEg) | 5:20 |
 | 47 | [SLIPPED PILLS](https://open.spotify.com/track/4TGm6CnNXXmgiaNOdmesQA) | [Caleb Awiti](https://open.spotify.com/artist/18QJYkUruunLIMqRIC1ljN) | [SLIPPED PILLS](https://open.spotify.com/album/2bZfycAawGHwZJjsrLDmsU) | 3:05 |
 | 48 | [BASSIOLOGY](https://open.spotify.com/track/4OLcJ6sZ5GtLFEJmhjMpBS) | [UNLIMITED SOUL](https://open.spotify.com/artist/1YKPUOZchJZDIwoU7SZiZg), [Bacardi 505](https://open.spotify.com/artist/3o75HQdZAp6nXbPzVCt4Vv), [Givem Tyler Litch](https://open.spotify.com/artist/2G3igL8UdBrdTKqwWGs9W2) | [BASSIOLOGY](https://open.spotify.com/album/3lgecIR5gSeOyelb36n0k9) | 5:42 |
 | 49 | [Iskuta Sami](https://open.spotify.com/track/3kpjgi5ZUcxjhZm5icbXNx) | [Kotwane Hikwa](https://open.spotify.com/artist/74bRdAZloW7MMQjZYf7x2g), [Nitefreak](https://open.spotify.com/artist/6lbUCWVW3hgQgrJwB8wadJ) | [Iskuta Sami](https://open.spotify.com/album/0WRWqLDdw1BfwqU0Giodeb) | 6:28 |
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 | 84 | [Sleepwalker](https://open.spotify.com/track/4dCOS8EM5dq765mdhJZOQW) | [Dean De Jongh](https://open.spotify.com/artist/0T0ks0qVJnt89zwX0eRSNx), [Keely Crocker](https://open.spotify.com/artist/0V9FPH2iQTiiVSwul9gPRi) | [Sleepwalker](https://open.spotify.com/album/1xZnkx6QFQTEAtjlpEEpKU) | 3:04 |
 | 85 | [Coming in Hot](https://open.spotify.com/track/0qmFKzqDDtt6DgFupKbO9l) | [The Incidentals](https://open.spotify.com/artist/5eTPQQeM4ggfNxQ9m4dDfS) | [Bending the Horizon](https://open.spotify.com/album/4xM67pERjp99g5YDdlNWVL) | 3:50 |
 
-Snapshot ID: `AAAAANN3mW6PeYlEkvMlefhcZsZuqrfm`
+Snapshot ID: `AAAAAI4NpwEo62uH9y6IA98wb0uOM1a7`

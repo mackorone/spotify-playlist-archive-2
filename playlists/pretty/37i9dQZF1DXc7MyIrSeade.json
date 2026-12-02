@@ -1,50 +1,18 @@
 {
-  "description": "Cele mai bune piese pop ale anului 2025. Cover: Delia ",
-  "num_followers": 2241,
-  "original_name": "Best of Hiturile de azi 2025",
+  "description": "Cele mai bune piese pop ale anului 2026, alese de editorii no\u0219tri. Cover: INNA",
+  "num_followers": 2218,
+  "original_name": "Best of Hiturile de azi 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADi0lYO6qrRY8pWVJhmojgt4yT66",
+  "snapshot_id": "AAAAAK10l9aE+FQetJP7Ddf90v70fnk5",
   "tracks": [
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Scris \u00een stele",
-        "url": "https://open.spotify.com/album/2pvWo09OCqmqySpWSwb4vG"
-      },
-      "artists": [
-        {
-          "name": "Delia",
-          "url": "https://open.spotify.com/artist/6YomcUxZXNftP5OyuHoVmB"
-        }
-      ],
-      "duration_ms": 141600,
-      "name": "Scris \u00een stele",
-      "url": "https://open.spotify.com/track/56CKQUh86vfUceC4yiodIJ"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "S\u0103 nu ui\u021bi c\u00e2t te-am iubit",
-        "url": "https://open.spotify.com/album/2n4MW7lUkeIxZx5P4BmWQS"
-      },
-      "artists": [
-        {
-          "name": "Irina Rimes",
-          "url": "https://open.spotify.com/artist/1OQa8VMULlbmbFmDcdfBZj"
-        }
-      ],
-      "duration_ms": 196285,
-      "name": "S\u0103 nu ui\u021bi c\u00e2t te-am iubit",
-      "url": "https://open.spotify.com/track/5On1Z1lSOxRzTQ2N0aOTd6"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Cum m\u0103 ai tu",
-        "url": "https://open.spotify.com/album/6BgBMKGRjDPYaIHWz7lY9H"
+        "name": "Noaptea",
+        "url": "https://open.spotify.com/album/0UmWqIkPaJp3vmURbUY45n"
       },
       "artists": [
         {
@@ -52,107 +20,67 @@
           "url": "https://open.spotify.com/artist/4j4xD0oanPaJMB0BVqsRGE"
         }
       ],
-      "duration_ms": 180964,
-      "name": "Cum m\u0103 ai tu",
-      "url": "https://open.spotify.com/track/4zZtAZdEtFOr3tc6iRMteT"
+      "duration_ms": 166487,
+      "name": "Noaptea",
+      "url": "https://open.spotify.com/track/3oXWlk7N7M6pOq2BkMBUZc"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Cel mai fericit de pe p\u0103m\u00e2nt",
-        "url": "https://open.spotify.com/album/6qik3Q8d7HLitqAyhOSRkB"
+        "name": "Morenito",
+        "url": "https://open.spotify.com/album/4qMgq0Xnm9zk1uKr6YMyRF"
       },
       "artists": [
-        {
-          "name": "rares",
-          "url": "https://open.spotify.com/artist/6Lovpq3UamSOdAbcQAqbz9"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "Cel mai fericit de pe p\u01cem\u00e2nt",
-      "url": "https://open.spotify.com/track/3C1uMDWAccmX2Alh21Hb93"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "7 zile",
-        "url": "https://open.spotify.com/album/7IMnhD1xz0UtpQVYsnlgqE"
-      },
-      "artists": [
-        {
-          "name": "Florian Rus",
-          "url": "https://open.spotify.com/artist/0UPJKLFhLR0GuiBZBLNAsd"
-        },
         {
           "name": "INNA",
           "url": "https://open.spotify.com/artist/2w9zwq3AktTeYYMuhMjju8"
         }
       ],
-      "duration_ms": 158332,
-      "name": "7 zile",
-      "url": "https://open.spotify.com/track/74lOqQaeKR7OGLZ6xJZ711"
+      "duration_ms": 135694,
+      "name": "Morenito",
+      "url": "https://open.spotify.com/track/2UgaIRtWxiEmRcv6MXhFVb"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Ancora",
-        "url": "https://open.spotify.com/album/2oCSnyZ8hm5OUfFjdNLiaw"
+        "name": "Femeia",
+        "url": "https://open.spotify.com/album/2ZPcjHzJlwk5o5JIKeHx99"
       },
       "artists": [
         {
-          "name": "The Urs",
-          "url": "https://open.spotify.com/artist/6EVlSwtMryO0bo1q1eWzfY"
+          "name": "Delia",
+          "url": "https://open.spotify.com/artist/6YomcUxZXNftP5OyuHoVmB"
         }
       ],
-      "duration_ms": 205714,
-      "name": "Ancora",
-      "url": "https://open.spotify.com/track/7fqP0Xf1DfKoGK8egi6mTC"
+      "duration_ms": 166153,
+      "name": "Femeia",
+      "url": "https://open.spotify.com/track/7tXDy5OyjGvVxH5uPBuREq"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Fantasy",
-        "url": "https://open.spotify.com/album/4gYjYUEqs9Npy57LS2zhRA"
+        "name": "Genul \u0103la",
+        "url": "https://open.spotify.com/album/6aYU0Zg3RePmH06uk90xL5"
       },
       "artists": [
         {
-          "name": "Eva Timush",
-          "url": "https://open.spotify.com/artist/4DANv10r5yJS3hjpPJ6zTk"
+          "name": "Alina Eremia",
+          "url": "https://open.spotify.com/artist/6cpj6MeLF0pLx34Un9Bpj3"
         },
         {
-          "name": "Oscar",
-          "url": "https://open.spotify.com/artist/6dKPNkSEQOrRRvZz63Y47F"
+          "name": "Puya",
+          "url": "https://open.spotify.com/artist/0Dn3AfYwq9cWRhDqtfelNE"
         }
       ],
-      "duration_ms": 143505,
-      "name": "Fantasy",
-      "url": "https://open.spotify.com/track/26L8DBVuNze7p4Awek9je5"
+      "duration_ms": 154909,
+      "name": "Genul \u0103la",
+      "url": "https://open.spotify.com/track/1gwsXF1G0j7uOS53KtRQYu"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Cancel Culture",
-        "url": "https://open.spotify.com/album/35AgiQflCImmCiONnAetsh"
-      },
-      "artists": [
-        {
-          "name": "Erika Isac",
-          "url": "https://open.spotify.com/artist/5ZBJ4rLeQx0IEN3ut3O1fC"
-        },
-        {
-          "name": "M.G.L.",
-          "url": "https://open.spotify.com/artist/040gmk9Wd9sKXx199imiSM"
-        }
-      ],
-      "duration_ms": 135000,
-      "name": "Lumea toat\u0103",
-      "url": "https://open.spotify.com/track/58O3BIz0uZFNojhXOH7Llk"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Pata de culoare",
-        "url": "https://open.spotify.com/album/3MtvRmSYsYrLgk2CuXNdwz"
+        "name": "A\u0219 Fi Iubit-o",
+        "url": "https://open.spotify.com/album/04TmQ5AJT0o389O5mdixOj"
       },
       "artists": [
         {
@@ -160,163 +88,15 @@
           "url": "https://open.spotify.com/artist/6Jwwt3X2qSFanYwEHcvBkn"
         }
       ],
-      "duration_ms": 173385,
-      "name": "Pata de culoare",
-      "url": "https://open.spotify.com/track/60pDw54iDP9LG7Qm4aIE8l"
+      "duration_ms": 214230,
+      "name": "A\u0219 Fi Iubit-o",
+      "url": "https://open.spotify.com/track/0flHTpfogKtmsMmMFCTnso"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Fostu'",
-        "url": "https://open.spotify.com/album/6YUdqOg9mSnYUqbm3obCSF"
-      },
-      "artists": [
-        {
-          "name": "Feli",
-          "url": "https://open.spotify.com/artist/5ckrQzJjIPDPS6EM4V1nmX"
-        },
-        {
-          "name": "Grasu XXL",
-          "url": "https://open.spotify.com/artist/4BMSu3GY2lP8sH0nmrdgGG"
-        }
-      ],
-      "duration_ms": 175483,
-      "name": "Fostu'",
-      "url": "https://open.spotify.com/track/1Jgcn3kjdUVh4sTVdtIL3X"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Fatata",
-        "url": "https://open.spotify.com/album/3pBMLWsNfFApr2pvoCbQJS"
-      },
-      "artists": [
-        {
-          "name": "JO",
-          "url": "https://open.spotify.com/artist/3ArPP8R2oGr81W8i4XBPpP"
-        }
-      ],
-      "duration_ms": 189473,
-      "name": "Fatata",
-      "url": "https://open.spotify.com/track/7EHtqFzAw7QVk9SBwYbRah"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Era Era",
-        "url": "https://open.spotify.com/album/1buwRQ2gDx09g4xFW4ZxEq"
-      },
-      "artists": [
-        {
-          "name": "Raluka",
-          "url": "https://open.spotify.com/artist/4HLg5QDhyfOhneoTO9Id5U"
-        }
-      ],
-      "duration_ms": 150882,
-      "name": "Era Era",
-      "url": "https://open.spotify.com/track/6g6GWllSGfq78lyKJ1K4lO"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Aud",
-        "url": "https://open.spotify.com/album/6gI0wm5uLbXV2Hj6dHPx0Y"
-      },
-      "artists": [
-        {
-          "name": "Alina Eremia",
-          "url": "https://open.spotify.com/artist/6cpj6MeLF0pLx34Un9Bpj3"
-        },
-        {
-          "name": "Mihail",
-          "url": "https://open.spotify.com/artist/6l5kIaZ51iCClkxrgr904F"
-        }
-      ],
-      "duration_ms": 222352,
-      "name": "Aud",
-      "url": "https://open.spotify.com/track/71j6MDsl7DHrk64dnL5KKR"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Cu T\u0103lpile Goale",
-        "url": "https://open.spotify.com/album/0R7eK1bGzwk5UBJ7IKoZWE"
-      },
-      "artists": [
-        {
-          "name": "MIRA",
-          "url": "https://open.spotify.com/artist/2nMFC7hWK0haX8ilvRpb59"
-        }
-      ],
-      "duration_ms": 153513,
-      "name": "Cu T\u0103lpile Goale",
-      "url": "https://open.spotify.com/track/5eMX92EXE1FFV0JCixVkXD"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "A\u0219a Ceva",
-        "url": "https://open.spotify.com/album/1gVqVksFrxJe1wr8lnEMO7"
-      },
-      "artists": [
-        {
-          "name": "Alex Velea",
-          "url": "https://open.spotify.com/artist/1V4elwsLx3Lz43ma61eySA"
-        },
-        {
-          "name": "Connect-R",
-          "url": "https://open.spotify.com/artist/1omKDrKCcMD79tfK8Vb2Hr"
-        },
-        {
-          "name": "Smiley",
-          "url": "https://open.spotify.com/artist/3gvNMbcnvmnjGaG6hvJfSH"
-        }
-      ],
-      "duration_ms": 204705,
-      "name": "A\u0219a Ceva",
-      "url": "https://open.spotify.com/track/1Wk5ilzwTDcEG1lM2WmGl4"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "De la cer la p\u0103m\u00e2nt",
-        "url": "https://open.spotify.com/album/6lwycmufhXCRznVmYSyTsK"
-      },
-      "artists": [
-        {
-          "name": "Andrei Banuta",
-          "url": "https://open.spotify.com/artist/7rtpTWA4CYQOAvg9GD2Xr2"
-        },
-        {
-          "name": "Gya",
-          "url": "https://open.spotify.com/artist/17JCMZusNXS0iOLaForWrm"
-        }
-      ],
-      "duration_ms": 179520,
-      "name": "De la cer la p\u0103m\u00e2nt",
-      "url": "https://open.spotify.com/track/3H6Tg6xtH17pra1yLKTTAz"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Deja Vu (Facem Cum Vrei Tu)",
-        "url": "https://open.spotify.com/album/1ZFkRzfhA9ORsQAl60CVDB"
-      },
-      "artists": [
-        {
-          "name": "Misha Miller",
-          "url": "https://open.spotify.com/artist/3RyCLaPoUBr14rFufZ7Gnp"
-        }
-      ],
-      "duration_ms": 167204,
-      "name": "Deja Vu - Facem Cum Vrei Tu",
-      "url": "https://open.spotify.com/track/3jM74umuS30nF49vLRxiMV"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Hora fetelor",
-        "url": "https://open.spotify.com/album/580phVNDwAGjBZvhc19gwO"
+        "name": "Pic\u0103tura chinezeasc\u0103",
+        "url": "https://open.spotify.com/album/1eM9CGb5d8ymqhMtZ5Nyor"
       },
       "artists": [
         {
@@ -324,167 +104,67 @@
           "url": "https://open.spotify.com/artist/1OQa8VMULlbmbFmDcdfBZj"
         }
       ],
-      "duration_ms": 144115,
-      "name": "Hora fetelor",
-      "url": "https://open.spotify.com/track/4axfTALAQ2kM35X35fCnc7"
+      "duration_ms": 291818,
+      "name": "Pic\u0103tura chinezeasc\u0103",
+      "url": "https://open.spotify.com/track/0fGFLZiZq254TEntlRzHLf"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "PULS",
-        "url": "https://open.spotify.com/album/4ZtvwgLM4Xd3d8ve0qBrey"
+        "name": "4 str\u0103zi",
+        "url": "https://open.spotify.com/album/4Q4oTLmmtqmsGlsI7WKZHY"
       },
       "artists": [
         {
-          "name": "Holy Molly",
-          "url": "https://open.spotify.com/artist/4ljZpmnnnA1ezEdylZuNLK"
+          "name": "Erika Isac",
+          "url": "https://open.spotify.com/artist/5ZBJ4rLeQx0IEN3ut3O1fC"
+        }
+      ],
+      "duration_ms": 183448,
+      "name": "4 str\u0103zi",
+      "url": "https://open.spotify.com/track/35S5ZoZVCOZpYrXHqtlZDI"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Art\u0103, sunet, poezie",
+        "url": "https://open.spotify.com/album/5WiXpyblGndfroy4UAkqeT"
+      },
+      "artists": [
+        {
+          "name": "Vlad Musta",
+          "url": "https://open.spotify.com/artist/3YyoX9RoUB8PxkXC8H0wTR"
         },
         {
-          "name": "Deliric",
-          "url": "https://open.spotify.com/artist/357du2352LkLWerYcY49WY"
+          "name": "Irina Rimes",
+          "url": "https://open.spotify.com/artist/1OQa8VMULlbmbFmDcdfBZj"
         }
       ],
-      "duration_ms": 198461,
-      "name": "Camera mea",
-      "url": "https://open.spotify.com/track/2TPiTMKYrK1UOgHb4AhmX2"
+      "duration_ms": 216666,
+      "name": "De dor",
+      "url": "https://open.spotify.com/track/4EGRn08pP3tFFUV3NClsM7"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Lacrimi din soare",
-        "url": "https://open.spotify.com/album/7zCYAFXYL3TgZZDSOVrLKV"
+        "name": "Supernova",
+        "url": "https://open.spotify.com/album/5KWkzopYPMLL5mw3YZIO8m"
       },
       "artists": [
         {
-          "name": "Delia",
-          "url": "https://open.spotify.com/artist/6YomcUxZXNftP5OyuHoVmB"
-        },
-        {
-          "name": "NOUA UNSPE",
-          "url": "https://open.spotify.com/artist/1fYKCWegShlSGe4yATnpdp"
+          "name": "ZADI",
+          "url": "https://open.spotify.com/artist/1FgRT0ZNs5kubsp4XqjhPA"
         }
       ],
-      "duration_ms": 146400,
-      "name": "Lacrimi din soare",
-      "url": "https://open.spotify.com/track/3lO7CADYgSd4OvW3k3UH2M"
+      "duration_ms": 186420,
+      "name": "Supernova",
+      "url": "https://open.spotify.com/track/5k1RYTRsmi9EUdK6tYgPJB"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "\u00cemi place c\u00e2nd (From \"Situationship\")",
-        "url": "https://open.spotify.com/album/0GRF58upfhbiVSc3OnNOPT"
-      },
-      "artists": [
-        {
-          "name": "Lazy Ed",
-          "url": "https://open.spotify.com/artist/23l5vFzRRC5iUKVCH2eb4T"
-        },
-        {
-          "name": "Mario ",
-          "url": "https://open.spotify.com/artist/2vMjgLGSb1lKiHySf3l9lF"
-        }
-      ],
-      "duration_ms": 146938,
-      "name": "\u00cemi place c\u00e2nd - From \"Situationship\"",
-      "url": "https://open.spotify.com/track/7rW05NyJEhmDDSmSP0Lt0L"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Fragil",
-        "url": "https://open.spotify.com/album/6yhC3vwtBLrnrkMXlQpH0t"
-      },
-      "artists": [
-        {
-          "name": "Lidia Buble",
-          "url": "https://open.spotify.com/artist/69JOH9w7UtJrKnbUpcW2gH"
-        }
-      ],
-      "duration_ms": 160800,
-      "name": "Maria, Maria",
-      "url": "https://open.spotify.com/track/5DXNcxBmogiWjYQB3djVly"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Oameni Ca Noi",
-        "url": "https://open.spotify.com/album/7J9Ym8pSnCDgmi8gYpUMRS"
-      },
-      "artists": [
-        {
-          "name": "Puya",
-          "url": "https://open.spotify.com/artist/0Dn3AfYwq9cWRhDqtfelNE"
-        },
-        {
-          "name": "Nicole Cherry",
-          "url": "https://open.spotify.com/artist/6rgOaYJps51uMmUyzm5fi7"
-        }
-      ],
-      "duration_ms": 170204,
-      "name": "E Vina Mea",
-      "url": "https://open.spotify.com/track/1R1u6PkrP604ek6hylvDld"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Numai din iubirea ta",
-        "url": "https://open.spotify.com/album/48IaoHBsyHNTU2SVPyFRUk"
-      },
-      "artists": [
-        {
-          "name": "Andra",
-          "url": "https://open.spotify.com/artist/72FGvJgYbs0NBeJqECy6cF"
-        }
-      ],
-      "duration_ms": 159344,
-      "name": "Numai din iubirea ta",
-      "url": "https://open.spotify.com/track/3GehMSs3OFHFr00UBY7O5m"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "De ce te ui\u021bi a\u0219a?",
-        "url": "https://open.spotify.com/album/6Qn7iJTooKGtVMw1g4epFT"
-      },
-      "artists": [
-        {
-          "name": "Babasha",
-          "url": "https://open.spotify.com/artist/1Iq14y98EVmnXUah4ldJnl"
-        },
-        {
-          "name": "Antonia",
-          "url": "https://open.spotify.com/artist/4TLzMoEaUDkcAfIlY3Xhxn"
-        }
-      ],
-      "duration_ms": 143315,
-      "name": "De ce te ui\u021bi a\u0219a?",
-      "url": "https://open.spotify.com/track/79rksdIBECEMhSlpSB1NYE"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "De-ai fi \u00een locul meu",
-        "url": "https://open.spotify.com/album/1aLhlUceMXjCrePnXaMrCp"
-      },
-      "artists": [
-        {
-          "name": "Andrei Ursu",
-          "url": "https://open.spotify.com/artist/2ej9sGNpApicrgDhJkcPeW"
-        },
-        {
-          "name": "Andra",
-          "url": "https://open.spotify.com/artist/72FGvJgYbs0NBeJqECy6cF"
-        }
-      ],
-      "duration_ms": 193655,
-      "name": "De-ai fi \u00een locul meu",
-      "url": "https://open.spotify.com/track/0W7iBgUGjDNwBntExP0Gam"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Women Theory",
-        "url": "https://open.spotify.com/album/6gitkSTyoLIwdpDbirpB0S"
+        "name": "Think About Me",
+        "url": "https://open.spotify.com/album/4UP49Ej1ATTxZ7DLilJAno"
       },
       "artists": [
         {
@@ -492,347 +172,127 @@
           "url": "https://open.spotify.com/artist/6GdAYfQVlByh3CUmlMsswc"
         }
       ],
-      "duration_ms": 235000,
-      "name": "Women Theory",
-      "url": "https://open.spotify.com/track/4nwVWUZZlR93FBniXaKlu6"
+      "duration_ms": 166451,
+      "name": "Think About Me",
+      "url": "https://open.spotify.com/track/1BQskN4wN6MEL2qTAhPTkP"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Aer",
-        "url": "https://open.spotify.com/album/3uMCrLbQ09OfbwQReNItOU"
+        "name": "At\u00e2tea inimi",
+        "url": "https://open.spotify.com/album/2es8wgLPJuNGcUtaeHsbl5"
       },
       "artists": [
         {
-          "name": "Alexandra Stan",
-          "url": "https://open.spotify.com/artist/0BmLNz4nSLfoWYW1cYsElL"
-        },
-        {
-          "name": "Adi Istrate",
-          "url": "https://open.spotify.com/artist/6xFS0ejCf4Zjy7tD08PJ9m"
-        }
-      ],
-      "duration_ms": 178570,
-      "name": "Aer",
-      "url": "https://open.spotify.com/track/2A9p4yIFJ3jHmqNZ0GSPh6"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Don't Leave (Kylie)",
-        "url": "https://open.spotify.com/album/3fr8O4xvV0CCAipaAkF8ZS"
-      },
-      "artists": [
-        {
-          "name": "Akcent",
-          "url": "https://open.spotify.com/artist/57Pw3FSi1qi2fOY4wKOKjK"
-        },
-        {
-          "name": "SERA",
-          "url": "https://open.spotify.com/artist/3Anj5rCWtYTgRvV7pdq6GE"
-        },
-        {
-          "name": "Misha Miller",
-          "url": "https://open.spotify.com/artist/3RyCLaPoUBr14rFufZ7Gnp"
-        }
-      ],
-      "duration_ms": 188106,
-      "name": "Don't Leave - Kylie",
-      "url": "https://open.spotify.com/track/3TcF1tFvOdhTUMIaCRBFbN"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Greu s\u0103 fiu eu",
-        "url": "https://open.spotify.com/album/2FA3dmwgcMiCKYa9bMlzaB"
-      },
-      "artists": [
-        {
-          "name": "Theo Rose",
-          "url": "https://open.spotify.com/artist/264Be2Waq137vybMlFYCnu"
-        }
-      ],
-      "duration_ms": 177652,
-      "name": "Greu s\u0103 fiu eu",
-      "url": "https://open.spotify.com/track/6rfb7yQMf0VycQLoixk4vp"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Low",
-        "url": "https://open.spotify.com/album/2JnEdN34AGlX3oS0WQsWHt"
-      },
-      "artists": [
-        {
-          "name": "Mario ",
-          "url": "https://open.spotify.com/artist/2vMjgLGSb1lKiHySf3l9lF"
-        }
-      ],
-      "duration_ms": 170399,
-      "name": "Low",
-      "url": "https://open.spotify.com/track/7jwx4OlEEbTJa2pyuGb6Ge"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "R\u0103m\u00e2i cu bine",
-        "url": "https://open.spotify.com/album/6ok6jPFiV14qQtTZlOVCtQ"
-      },
-      "artists": [
-        {
-          "name": "The Motans",
-          "url": "https://open.spotify.com/artist/05qpk4JDcLSFNJSsPIZ8Ye"
-        }
-      ],
-      "duration_ms": 188000,
-      "name": "R\u0103m\u00e2i cu bine",
-      "url": "https://open.spotify.com/track/5YqOkAQnzo9ARRujZGFIIi"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Cine, cine",
-        "url": "https://open.spotify.com/album/5xTwLaYlDYZFxqWTFeOLV9"
-      },
-      "artists": [
-        {
-          "name": "Andrei Banuta",
-          "url": "https://open.spotify.com/artist/7rtpTWA4CYQOAvg9GD2Xr2"
-        },
-        {
-          "name": "Theo Rose",
-          "url": "https://open.spotify.com/artist/264Be2Waq137vybMlFYCnu"
-        }
-      ],
-      "duration_ms": 173525,
-      "name": "Cine, cine",
-      "url": "https://open.spotify.com/track/6paw0zreuIzEn8CmhPGwct"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Mixed Feelings",
-        "url": "https://open.spotify.com/album/6P21kzrMNOGSULxDw47nXD"
-      },
-      "artists": [
-        {
-          "name": "Minelli",
-          "url": "https://open.spotify.com/artist/5T0j6On1EthT2QVNXh8vqc"
-        },
-        {
-          "name": "Busta Rhymes",
-          "url": "https://open.spotify.com/artist/1YfEcTuGvBQ8xSD1f53UnK"
-        }
-      ],
-      "duration_ms": 141333,
-      "name": "Azucar",
-      "url": "https://open.spotify.com/track/7C8OBP3RyIy9458F2T0FFe"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Am ales",
-        "url": "https://open.spotify.com/album/4Zhwwgl06xlit08mHlQO9X"
-      },
-      "artists": [
-        {
-          "name": "Alina Eremia",
-          "url": "https://open.spotify.com/artist/6cpj6MeLF0pLx34Un9Bpj3"
-        },
-        {
-          "name": "Killa Fonic",
-          "url": "https://open.spotify.com/artist/20SBqzpuFoymhieHTNHUgl"
-        }
-      ],
-      "duration_ms": 196600,
-      "name": "Am ales",
-      "url": "https://open.spotify.com/track/4mEfnVaMq552vamveh5wxO"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Neinten\u021bionat",
-        "url": "https://open.spotify.com/album/4W4P0MLEzgp1aHyP8l2dRv"
-      },
-      "artists": [
-        {
-          "name": "Holy Molly",
-          "url": "https://open.spotify.com/artist/4ljZpmnnnA1ezEdylZuNLK"
-        },
-        {
-          "name": "The Motans",
-          "url": "https://open.spotify.com/artist/05qpk4JDcLSFNJSsPIZ8Ye"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "Neinten\u021bionat",
-      "url": "https://open.spotify.com/track/3K5VZfyDi1SvgTjhma4eq2"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Lume, Lume",
-        "url": "https://open.spotify.com/album/6wMoTxZxyBP5yy91h1Iykp"
-      },
-      "artists": [
-        {
-          "name": "IRAIDA",
-          "url": "https://open.spotify.com/artist/4vlWcKDxlW0shCIXLuBuov"
-        }
-      ],
-      "duration_ms": 170666,
-      "name": "Lume, Lume",
-      "url": "https://open.spotify.com/track/4cIvBXueYjHnD27zCLFKLh"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Soarele si Luna",
-        "url": "https://open.spotify.com/album/7nh2OzRcMPBQQGUAAe65qn"
-      },
-      "artists": [
-        {
-          "name": "Emilian",
-          "url": "https://open.spotify.com/artist/3jPbwZEofynIfjPNLrXTwd"
-        }
-      ],
-      "duration_ms": 163007,
-      "name": "Soarele si Luna",
-      "url": "https://open.spotify.com/track/4ns7SRnFhRdZIt2xzkXgRS"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Una cald\u0103, una rece",
-        "url": "https://open.spotify.com/album/3N2dLiuAGoRoo8ahkHCx7j"
-      },
-      "artists": [
-        {
-          "name": "Alexia",
-          "url": "https://open.spotify.com/artist/4aH4e1URpzxjf5BI01BxQz"
-        }
-      ],
-      "duration_ms": 177931,
-      "name": "Una cald\u0103, una rece",
-      "url": "https://open.spotify.com/track/1yoXMSRI3Jt6ubmwZeznqA"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "180 de grade",
-        "url": "https://open.spotify.com/album/78lqpXNnjcggwNdpkkivVp"
-      },
-      "artists": [
-        {
-          "name": "Juno",
-          "url": "https://open.spotify.com/artist/2oCQSda6vA1t27B5RWXYwb"
+          "name": "Florian Rus",
+          "url": "https://open.spotify.com/artist/0UPJKLFhLR0GuiBZBLNAsd"
         },
         {
           "name": "Holy Molly",
           "url": "https://open.spotify.com/artist/4ljZpmnnnA1ezEdylZuNLK"
-        }
-      ],
-      "duration_ms": 171684,
-      "name": "180 de grade",
-      "url": "https://open.spotify.com/track/6TfFaH4OgYvYyj39VVZTuq"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Bun\u0103 diminea\u021ba",
-        "url": "https://open.spotify.com/album/4va8t9H1ZuCHavT7KnQR1C"
-      },
-      "artists": [
-        {
-          "name": "Liviu Teodorescu",
-          "url": "https://open.spotify.com/artist/7Ml36YHsejaW7jVjJAhW4a"
-        },
-        {
-          "name": "MIRA",
-          "url": "https://open.spotify.com/artist/2nMFC7hWK0haX8ilvRpb59"
         }
       ],
       "duration_ms": 153333,
-      "name": "Bun\u0103 diminea\u021ba",
-      "url": "https://open.spotify.com/track/3aNOsGWuGG6rE82xK0pjpe"
+      "name": "At\u00e2tea inimi",
+      "url": "https://open.spotify.com/track/2AtgVN7VzPJs5rK4mzyttK"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Pe p\u0103m\u00e2nt",
-        "url": "https://open.spotify.com/album/1tFybnLIxi3vByK36lpLX9"
+        "name": "C\u00e2nd timpul face pa\u015fi",
+        "url": "https://open.spotify.com/album/5yjf1emO5kUpydCkhgvRFA"
       },
       "artists": [
         {
-          "name": "DJ Project",
-          "url": "https://open.spotify.com/artist/1oqThNqOfhev071PvmOwWQ"
+          "name": "EMAA",
+          "url": "https://open.spotify.com/artist/4j4xD0oanPaJMB0BVqsRGE"
         },
         {
-          "name": "Francis On My Mind",
-          "url": "https://open.spotify.com/artist/6GdAYfQVlByh3CUmlMsswc"
+          "name": "ADI Istrate",
+          "url": "https://open.spotify.com/artist/6xFS0ejCf4Zjy7tD08PJ9m"
         }
       ],
-      "duration_ms": 193548,
-      "name": "Pe p\u0103m\u00e2nt",
-      "url": "https://open.spotify.com/track/3AkZgnB0MbEU2AR2clX4Na"
+      "duration_ms": 178441,
+      "name": "C\u00e2nd timpul face pa\u015fi",
+      "url": "https://open.spotify.com/track/5wYWTdSEsAf4pVTAIJdJPt"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Ti-amintesc de Cineva",
-        "url": "https://open.spotify.com/album/68ZFu2NbB7aO1dQTdBSGmy"
+        "name": "Choke Me",
+        "url": "https://open.spotify.com/album/1yzM3NW5HL2wlQPW2yvoxW"
       },
       "artists": [
         {
-          "name": "Klaudia",
-          "url": "https://open.spotify.com/artist/5wcAymSIbNcOaEBgxDZnxq"
+          "name": "Alexandra C\u0103pit\u0103nescu",
+          "url": "https://open.spotify.com/artist/6C2GlsTc6EVC7uKar8F1G0"
+        }
+      ],
+      "duration_ms": 180725,
+      "name": "Choke Me",
+      "url": "https://open.spotify.com/track/0itI8ykSUDp4dfwiHY6fnw"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Prin ploi",
+        "url": "https://open.spotify.com/album/5eMRNfgyxYgi4e4RkaDTVS"
+      },
+      "artists": [
+        {
+          "name": "Florian Rus",
+          "url": "https://open.spotify.com/artist/0UPJKLFhLR0GuiBZBLNAsd"
+        }
+      ],
+      "duration_ms": 175764,
+      "name": "Prin ploi",
+      "url": "https://open.spotify.com/track/5WwRJeqMAxHjahReLGbVCj"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Absen\u021ba Ta",
+        "url": "https://open.spotify.com/album/7M2QpDX2yzGMDlQjUHUiU8"
+      },
+      "artists": [
+        {
+          "name": "Vescan",
+          "url": "https://open.spotify.com/artist/5V5qYIV17KGvP5vSMaoY4Y"
         },
         {
-          "name": "Puya",
-          "url": "https://open.spotify.com/artist/0Dn3AfYwq9cWRhDqtfelNE"
+          "name": "Bianca Mares",
+          "url": "https://open.spotify.com/artist/0vUaXnLhhvXvZGJRdp823M"
         }
       ],
-      "duration_ms": 190909,
-      "name": "Ti-amintesc de Cineva",
-      "url": "https://open.spotify.com/track/0lHWFezHugWATHEX0B5VRQ"
+      "duration_ms": 224347,
+      "name": "Absen\u021ba Ta",
+      "url": "https://open.spotify.com/track/5L2TRT6SJg42fHui8ode7a"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "LOIALITATE",
-        "url": "https://open.spotify.com/album/3SgXAsStmkXfSMsr9Sn00B"
+        "name": "Oare m-ai iubi",
+        "url": "https://open.spotify.com/album/4kScXIGavj94pfal8ZuN8e"
       },
       "artists": [
         {
-          "name": "Cezar Guna",
-          "url": "https://open.spotify.com/artist/4vMwiNf15n0KVymasufiqa"
-        }
-      ],
-      "duration_ms": 145000,
-      "name": "LOIALITATE",
-      "url": "https://open.spotify.com/track/5yiok0QSYdoP4L2Nn6ny1T"
-    },
-    {
-      "added_at": "2025-12-03 12:16:14",
-      "album": {
-        "name": "Beautiful",
-        "url": "https://open.spotify.com/album/0K4ZTHodKJ4oLr37KIrtvW"
-      },
-      "artists": [
+          "name": "Irina Rimes",
+          "url": "https://open.spotify.com/artist/1OQa8VMULlbmbFmDcdfBZj"
+        },
         {
-          "name": "Olivia Addams",
-          "url": "https://open.spotify.com/artist/56o9EclNeDcE7p8txENfLn"
+          "name": "The Motans",
+          "url": "https://open.spotify.com/artist/05qpk4JDcLSFNJSsPIZ8Ye"
         }
       ],
-      "duration_ms": 164500,
-      "name": "Beautiful",
-      "url": "https://open.spotify.com/track/3N6AhbiagcojnXm4GiugHk"
+      "duration_ms": 172142,
+      "name": "Oare m-ai iubi",
+      "url": "https://open.spotify.com/track/5Iey9mQJs232fg3omEnaji"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "C'est la vie!",
-        "url": "https://open.spotify.com/album/17P9Uo4IDJ2riNBDV6A48h"
+        "name": "In privirea ta",
+        "url": "https://open.spotify.com/album/2HLsyCkymcwf1tm9FwPM7N"
       },
       "artists": [
         {
@@ -840,83 +300,611 @@
           "url": "https://open.spotify.com/artist/53N39IfWFDLGSiz7dv9pRT"
         }
       ],
-      "duration_ms": 166704,
-      "name": "C'est la vie!",
-      "url": "https://open.spotify.com/track/1refMgTLrsKcnxRAcBaSQs"
+      "duration_ms": 158222,
+      "name": "In privirea ta",
+      "url": "https://open.spotify.com/track/4SwMQxzxw537P8pxOLjDO9"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Delulu",
-        "url": "https://open.spotify.com/album/0julxYQiH7oOGCDLykebkD"
+        "name": "Dante",
+        "url": "https://open.spotify.com/album/4ZE9cVo4rNKY9rbh6SD4kc"
       },
       "artists": [
         {
-          "name": "Yuka",
-          "url": "https://open.spotify.com/artist/7gbyIZTuQcuqIrDVAzBOb2"
+          "name": "Mark Stam",
+          "url": "https://open.spotify.com/artist/2TfjCSwYNNsUvw3uhjK9mh"
         }
       ],
-      "duration_ms": 153600,
-      "name": "Delulu",
-      "url": "https://open.spotify.com/track/6IEcmzrpizp9EEr7xuPsMD"
+      "duration_ms": 162696,
+      "name": "Dante",
+      "url": "https://open.spotify.com/track/4UX0N7H19R1f9MO22P6ijx"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Prin Bucuresti",
-        "url": "https://open.spotify.com/album/1ca2pxjyN7NH34esE1w4lC"
+        "name": "Infinit",
+        "url": "https://open.spotify.com/album/5tu4dgGBGhKCYE5lAx3dgS"
       },
       "artists": [
         {
-          "name": "Magda Ignat",
-          "url": "https://open.spotify.com/artist/29LRdyJfm8dM5mlSkV8vUh"
+          "name": "Nicole Cherry",
+          "url": "https://open.spotify.com/artist/6rgOaYJps51uMmUyzm5fi7"
         },
         {
-          "name": "Ioana Ignat",
-          "url": "https://open.spotify.com/artist/1WsXapPbIEOveVpEKjaGHu"
+          "name": "Grasu XXL",
+          "url": "https://open.spotify.com/artist/4BMSu3GY2lP8sH0nmrdgGG"
         }
       ],
-      "duration_ms": 179104,
-      "name": "Prin Bucuresti",
-      "url": "https://open.spotify.com/track/0E1Q4Se6b7Y1xehxBtBhVl"
+      "duration_ms": 174146,
+      "name": "Habar n-ai tu",
+      "url": "https://open.spotify.com/track/0W82RO7PtzOslkca44r2Be"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Lose My Mind",
-        "url": "https://open.spotify.com/album/7qJTvPgy2GXFN20yVHHYnH"
+        "name": "Bastionul Fericirii",
+        "url": "https://open.spotify.com/album/7p2FEhYZBk8MuxYM60sqPS"
       },
       "artists": [
         {
-          "name": "Eneli",
-          "url": "https://open.spotify.com/artist/77xr1BNiH6bg7sV7ufnFhe"
+          "name": "The Urs",
+          "url": "https://open.spotify.com/artist/6EVlSwtMryO0bo1q1eWzfY"
         }
       ],
-      "duration_ms": 165333,
-      "name": "Lose My Mind",
-      "url": "https://open.spotify.com/track/2yqRofXpLseanc6HhxJD10"
+      "duration_ms": 182168,
+      "name": "Bastionul Fericirii",
+      "url": "https://open.spotify.com/track/6jg9LBPwmtVNXLlqHozweF"
     },
     {
-      "added_at": "2025-12-03 12:16:14",
+      "added_at": "2026-12-02 12:17:16",
       "album": {
-        "name": "Locul t\u0103u",
-        "url": "https://open.spotify.com/album/1dTJ2Hd1fjWEioROhCJV0M"
+        "name": "Toreador",
+        "url": "https://open.spotify.com/album/5KWbS4tCJzQtk4Fg8yPVtC"
       },
       "artists": [
         {
-          "name": "Edward Sanda",
-          "url": "https://open.spotify.com/artist/2D8tuLHq2d4mctp2WTk62V"
+          "name": "Mario ",
+          "url": "https://open.spotify.com/artist/2vMjgLGSb1lKiHySf3l9lF"
         },
         {
-          "name": "Cleopatra Stratan",
-          "url": "https://open.spotify.com/artist/0Ejsh870ekvlkgnaQkadAG"
+          "name": "Connect-R",
+          "url": "https://open.spotify.com/artist/1omKDrKCcMD79tfK8Vb2Hr"
         }
       ],
-      "duration_ms": 169846,
-      "name": "Locul t\u0103u",
-      "url": "https://open.spotify.com/track/1S0ueboEfjDivQFB1uPveo"
+      "duration_ms": 194000,
+      "name": "Toreador",
+      "url": "https://open.spotify.com/track/0AAfrVdWsndvIBwimXaYz4"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Mor dup\u0103 tine",
+        "url": "https://open.spotify.com/album/5j7cc5gjif5RQ46G0Cfp3K"
+      },
+      "artists": [
+        {
+          "name": "Lazy Ed",
+          "url": "https://open.spotify.com/artist/23l5vFzRRC5iUKVCH2eb4T"
+        },
+        {
+          "name": "JO",
+          "url": "https://open.spotify.com/artist/3ArPP8R2oGr81W8i4XBPpP"
+        }
+      ],
+      "duration_ms": 137500,
+      "name": "Mor dup\u0103 tine",
+      "url": "https://open.spotify.com/track/3ia9wVJVCCxpixci3dXlxB"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Dou\u0103 Linii",
+        "url": "https://open.spotify.com/album/0yhkyN8ZYcRZyrR2PsY26V"
+      },
+      "artists": [
+        {
+          "name": "Alexia",
+          "url": "https://open.spotify.com/artist/4aH4e1URpzxjf5BI01BxQz"
+        }
+      ],
+      "duration_ms": 158310,
+      "name": "Dou\u0103 Linii",
+      "url": "https://open.spotify.com/track/1k9WpbxMT4pdPk2GVnzDgW"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Mai e",
+        "url": "https://open.spotify.com/album/4TozAUsq4oNpf57ZxnPNbb"
+      },
+      "artists": [
+        {
+          "name": "Carla's Dreams",
+          "url": "https://open.spotify.com/artist/1n5LD9Ar3D6RK2X2ewGvXb"
+        }
+      ],
+      "duration_ms": 189090,
+      "name": "Mai e",
+      "url": "https://open.spotify.com/track/0j7BB9BI5pRgn7xdqFwQCq"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Cu cine mai vorbe\u0219ti?",
+        "url": "https://open.spotify.com/album/16jRFADHfrisi2GnEpejQV"
+      },
+      "artists": [
+        {
+          "name": "Lazy Ed",
+          "url": "https://open.spotify.com/artist/23l5vFzRRC5iUKVCH2eb4T"
+        }
+      ],
+      "duration_ms": 176250,
+      "name": "Cu cine mai vorbe\u0219ti?",
+      "url": "https://open.spotify.com/track/4XUAZZct08SUyefWyN18g0"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "O floare",
+        "url": "https://open.spotify.com/album/1dVciAfoRRBPU9MyuHGUH2"
+      },
+      "artists": [
+        {
+          "name": "Liviu Teodorescu",
+          "url": "https://open.spotify.com/artist/7Ml36YHsejaW7jVjJAhW4a"
+        }
+      ],
+      "duration_ms": 163241,
+      "name": "O floare",
+      "url": "https://open.spotify.com/track/6J7EX3iRXWdEpObpE8UJmo"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Azi pot s\u0103 mor fericit",
+        "url": "https://open.spotify.com/album/3yVTcsEBRQjleDNTdBIjYV"
+      },
+      "artists": [
+        {
+          "name": "rares",
+          "url": "https://open.spotify.com/artist/6Lovpq3UamSOdAbcQAqbz9"
+        }
+      ],
+      "duration_ms": 228428,
+      "name": "Azi pot s\u0103 mor fericit",
+      "url": "https://open.spotify.com/track/31jwab0eL5MvfgbjtKZrOY"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Umbrela Mea",
+        "url": "https://open.spotify.com/album/6qpfuV1g61Qk6pbSzNvaR5"
+      },
+      "artists": [
+        {
+          "name": "Juno",
+          "url": "https://open.spotify.com/artist/2oCQSda6vA1t27B5RWXYwb"
+        },
+        {
+          "name": "AMI",
+          "url": "https://open.spotify.com/artist/6ZQhxROkDyYGsijIBDBrhF"
+        }
+      ],
+      "duration_ms": 161860,
+      "name": "Umbrela Mea",
+      "url": "https://open.spotify.com/track/1r5zizCK7qVsyhdHa8IVYf"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Nimeni",
+        "url": "https://open.spotify.com/album/41uRLG8YoDy5qdCHmstc5D"
+      },
+      "artists": [
+        {
+          "name": "Andrei Banuta",
+          "url": "https://open.spotify.com/artist/7rtpTWA4CYQOAvg9GD2Xr2"
+        },
+        {
+          "name": "Alessandra",
+          "url": "https://open.spotify.com/artist/70vx3HiFmZozTbVXsBoOiV"
+        }
+      ],
+      "duration_ms": 172903,
+      "name": "Nimeni",
+      "url": "https://open.spotify.com/track/1doBChDNuCHRRXKqaMuT9u"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Telefonul",
+        "url": "https://open.spotify.com/album/0pzhpHZsAqqDhz3QmebvVd"
+      },
+      "artists": [
+        {
+          "name": "Zodier",
+          "url": "https://open.spotify.com/artist/1ixFTynAqupcDQPF9P4KdC"
+        },
+        {
+          "name": "The Motans",
+          "url": "https://open.spotify.com/artist/05qpk4JDcLSFNJSsPIZ8Ye"
+        }
+      ],
+      "duration_ms": 210206,
+      "name": "Telefonul",
+      "url": "https://open.spotify.com/track/3TPh6VkcvL4ynsHayz8qaA"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "6 Sim\u021buri",
+        "url": "https://open.spotify.com/album/3HL1yyvPN6MBRsXzHFO6ne"
+      },
+      "artists": [
+        {
+          "name": "IRAIDA",
+          "url": "https://open.spotify.com/artist/4vlWcKDxlW0shCIXLuBuov"
+        }
+      ],
+      "duration_ms": 193089,
+      "name": "Ultimul Act De Iubire",
+      "url": "https://open.spotify.com/track/3hJxU7ZCeteaMah33BIYnz"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "7 din 7",
+        "url": "https://open.spotify.com/album/4q3iKz4tg5UUxlnpADDq5W"
+      },
+      "artists": [
+        {
+          "name": "VANILLA",
+          "url": "https://open.spotify.com/artist/1fofiypUoSWqYH2i4frmHn"
+        },
+        {
+          "name": "Alex Velea",
+          "url": "https://open.spotify.com/artist/1V4elwsLx3Lz43ma61eySA"
+        }
+      ],
+      "duration_ms": 167578,
+      "name": "7 din 7",
+      "url": "https://open.spotify.com/track/0tFGvE5jMG4rl8e0gP71ti"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "C\u00e2te pietre ai aruncat",
+        "url": "https://open.spotify.com/album/6G2axtVpnFP3v4OJNgzpLc"
+      },
+      "artists": [
+        {
+          "name": "Daria Lupi",
+          "url": "https://open.spotify.com/artist/3aKBCihX2b5tkHe2vzeJvw"
+        },
+        {
+          "name": "Tata Vlad",
+          "url": "https://open.spotify.com/artist/43gmvBpHS4rHUZ1PANytWQ"
+        }
+      ],
+      "duration_ms": 150000,
+      "name": "C\u00e2te pietre ai aruncat",
+      "url": "https://open.spotify.com/track/1K2wJdw9otKH4wwoFCO6DD"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Alexandra",
+        "url": "https://open.spotify.com/album/1iYZiOIlT8lwvmrfDdPVUq"
+      },
+      "artists": [
+        {
+          "name": "ADDA",
+          "url": "https://open.spotify.com/artist/1lYjAYTw1QBVxIwVrZ1eTy"
+        }
+      ],
+      "duration_ms": 182535,
+      "name": "Alexandra",
+      "url": "https://open.spotify.com/track/1vAw6gF5luHa2mPNVwtzm4"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "\u021aine-m\u0103 minte",
+        "url": "https://open.spotify.com/album/4bXrui7ml80zEK2LJ9oZrT"
+      },
+      "artists": [
+        {
+          "name": "The Motans",
+          "url": "https://open.spotify.com/artist/05qpk4JDcLSFNJSsPIZ8Ye"
+        }
+      ],
+      "duration_ms": 210338,
+      "name": "\u021aine-m\u0103 minte",
+      "url": "https://open.spotify.com/track/7H0Wnvl098xdUJVoSTTS20"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Rai pe P\u0103m\u00e2nt",
+        "url": "https://open.spotify.com/album/0Lu94fr5u1EVUMkHFfgmB4"
+      },
+      "artists": [
+        {
+          "name": "Theo Rose",
+          "url": "https://open.spotify.com/artist/264Be2Waq137vybMlFYCnu"
+        }
+      ],
+      "duration_ms": 215735,
+      "name": "Rai pe P\u0103m\u00e2nt",
+      "url": "https://open.spotify.com/track/5Qhn3eTnypeKtXehB8bY0I"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Queen In Puerto Rico",
+        "url": "https://open.spotify.com/album/3L51eH9QyAkoz9rymbx9EW"
+      },
+      "artists": [
+        {
+          "name": "Raluka",
+          "url": "https://open.spotify.com/artist/4HLg5QDhyfOhneoTO9Id5U"
+        }
+      ],
+      "duration_ms": 163226,
+      "name": "Queen In Puerto Rico",
+      "url": "https://open.spotify.com/track/1L0V8F1KdnRiI5iNsrXKyb"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Ochi de ciocolat\u0103",
+        "url": "https://open.spotify.com/album/1m8BT608VDRHGNZF09oDQ2"
+      },
+      "artists": [
+        {
+          "name": "ADI Istrate",
+          "url": "https://open.spotify.com/artist/6xFS0ejCf4Zjy7tD08PJ9m"
+        }
+      ],
+      "duration_ms": 149846,
+      "name": "Ochi de ciocolat\u0103",
+      "url": "https://open.spotify.com/track/3CPXru0o3fATdIU6tqTAa7"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Levitate",
+        "url": "https://open.spotify.com/album/2T5bNmcXWZIEmpHIlDa4Dt"
+      },
+      "artists": [
+        {
+          "name": "Gran Error",
+          "url": "https://open.spotify.com/artist/7ilnC3b4EuUuElf3cuStza"
+        },
+        {
+          "name": "Antonia",
+          "url": "https://open.spotify.com/artist/4TLzMoEaUDkcAfIlY3Xhxn"
+        }
+      ],
+      "duration_ms": 134400,
+      "name": "Levitate",
+      "url": "https://open.spotify.com/track/6o1pkkn8PelyQGFgiDU0OT"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Suf\u0103r \u00een t\u0103cere",
+        "url": "https://open.spotify.com/album/46Qw3bBG5xVH1qA0Wh3RKD"
+      },
+      "artists": [
+        {
+          "name": "JO",
+          "url": "https://open.spotify.com/artist/3ArPP8R2oGr81W8i4XBPpP"
+        },
+        {
+          "name": "EFRA",
+          "url": "https://open.spotify.com/artist/0XgqZLH6hcDOTlOt6v4v3w"
+        }
+      ],
+      "duration_ms": 169859,
+      "name": "Suf\u0103r \u00een t\u0103cere",
+      "url": "https://open.spotify.com/track/7gk7ms2yEA5aRFBjw8a2je"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Nu te mai sun",
+        "url": "https://open.spotify.com/album/0HRx3orLtS2xWxGIRp1oB6"
+      },
+      "artists": [
+        {
+          "name": "Andra",
+          "url": "https://open.spotify.com/artist/72FGvJgYbs0NBeJqECy6cF"
+        },
+        {
+          "name": "ADI Istrate",
+          "url": "https://open.spotify.com/artist/6xFS0ejCf4Zjy7tD08PJ9m"
+        }
+      ],
+      "duration_ms": 148888,
+      "name": "Nu te mai sun",
+      "url": "https://open.spotify.com/track/7KNzlejrzayOsTzGuSy8l0"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Numa' bun\u0103 de iubit",
+        "url": "https://open.spotify.com/album/2xrw0TUjVACkP9ekXjAGub"
+      },
+      "artists": [
+        {
+          "name": "Lidia Buble",
+          "url": "https://open.spotify.com/artist/69JOH9w7UtJrKnbUpcW2gH"
+        }
+      ],
+      "duration_ms": 200930,
+      "name": "Numa' bun\u0103 de iubit",
+      "url": "https://open.spotify.com/track/6vTisLvT3qEJGYL4aq1Mck"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "C\u00e2t s\u0103 te mai a\u0219tept",
+        "url": "https://open.spotify.com/album/5t9uk5kqnS9w10jwNyAa8q"
+      },
+      "artists": [
+        {
+          "name": "Alessandra",
+          "url": "https://open.spotify.com/artist/70vx3HiFmZozTbVXsBoOiV"
+        },
+        {
+          "name": "VANILLA",
+          "url": "https://open.spotify.com/artist/1fofiypUoSWqYH2i4frmHn"
+        }
+      ],
+      "duration_ms": 139591,
+      "name": "C\u00e2t s\u0103 te mai a\u0219tept",
+      "url": "https://open.spotify.com/track/3WgqRDAIxUK5k2IrSbWV6J"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Caramela",
+        "url": "https://open.spotify.com/album/34Rqf2STHPVOCs7HuKP30t"
+      },
+      "artists": [
+        {
+          "name": "MIRA",
+          "url": "https://open.spotify.com/artist/2nMFC7hWK0haX8ilvRpb59"
+        }
+      ],
+      "duration_ms": 128889,
+      "name": "Caramela",
+      "url": "https://open.spotify.com/track/2rmHmsSXi34pgVJ7YLNblm"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Baila Morena",
+        "url": "https://open.spotify.com/album/6wGgOqelmrwrNWiXVTARKs"
+      },
+      "artists": [
+        {
+          "name": "Alexandra Stan",
+          "url": "https://open.spotify.com/artist/0BmLNz4nSLfoWYW1cYsElL"
+        },
+        {
+          "name": "Jesko",
+          "url": "https://open.spotify.com/artist/4soYYfgAgLx5Yi1NO2ltub"
+        }
+      ],
+      "duration_ms": 138750,
+      "name": "Baila Morena",
+      "url": "https://open.spotify.com/track/7otU1dobl9qJp6R5xORoda"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Azucar",
+        "url": "https://open.spotify.com/album/4UJQHVfSL5BtCxxBKwwtwt"
+      },
+      "artists": [
+        {
+          "name": "Minelli",
+          "url": "https://open.spotify.com/artist/5T0j6On1EthT2QVNXh8vqc"
+        },
+        {
+          "name": "Jul",
+          "url": "https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy"
+        },
+        {
+          "name": "Busta Rhymes",
+          "url": "https://open.spotify.com/artist/1YfEcTuGvBQ8xSD1f53UnK"
+        }
+      ],
+      "duration_ms": 206000,
+      "name": "Azucar",
+      "url": "https://open.spotify.com/track/7ljcdTrorF6nd924acNxsR"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Ne cert\u0103m s\u0103 ne \u00eemp\u0103c\u0103m",
+        "url": "https://open.spotify.com/album/4QoZF7wvuvlBpNz9fZzUSF"
+      },
+      "artists": [
+        {
+          "name": "Alex Velea",
+          "url": "https://open.spotify.com/artist/1V4elwsLx3Lz43ma61eySA"
+        },
+        {
+          "name": "Antonia",
+          "url": "https://open.spotify.com/artist/4TLzMoEaUDkcAfIlY3Xhxn"
+        }
+      ],
+      "duration_ms": 158400,
+      "name": "Ne cert\u0103m s\u0103 ne \u00eemp\u0103c\u0103m",
+      "url": "https://open.spotify.com/track/3TI8tDdl9l3RgaMsqXHUlE"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Tot Ce Audio Vol. I",
+        "url": "https://open.spotify.com/album/2jPCGWErFfTaTH8YvYSCaw"
+      },
+      "artists": [
+        {
+          "name": "Guess Who",
+          "url": "https://open.spotify.com/artist/2CIhA8Jh3xrpFrHYMjYzBy"
+        },
+        {
+          "name": "Smiley",
+          "url": "https://open.spotify.com/artist/3gvNMbcnvmnjGaG6hvJfSH"
+        }
+      ],
+      "duration_ms": 175403,
+      "name": "Totul Pe Nimic",
+      "url": "https://open.spotify.com/track/0Sj7cCjuaE2RtR7ovfzIcG"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Jurnal",
+        "url": "https://open.spotify.com/album/3unPXEIMbJjpMx6Eb9rxJb"
+      },
+      "artists": [
+        {
+          "name": "Feli",
+          "url": "https://open.spotify.com/artist/5ckrQzJjIPDPS6EM4V1nmX"
+        }
+      ],
+      "duration_ms": 161740,
+      "name": "Cetera",
+      "url": "https://open.spotify.com/track/5MVwdhr04bLrZuBz9TCN1N"
+    },
+    {
+      "added_at": "2026-12-02 12:17:16",
+      "album": {
+        "name": "Tac",
+        "url": "https://open.spotify.com/album/46xuoT7rDK8Efs3PP4aFjc"
+      },
+      "artists": [
+        {
+          "name": "Eva Timush",
+          "url": "https://open.spotify.com/artist/4DANv10r5yJS3hjpPJ6zTk"
+        },
+        {
+          "name": "Alex Velea",
+          "url": "https://open.spotify.com/artist/1V4elwsLx3Lz43ma61eySA"
+        }
+      ],
+      "duration_ms": 131499,
+      "name": "O Pies\u0103 RnB",
+      "url": "https://open.spotify.com/track/0GsevzQupV8CaldIsaNmlY"
     }
   ],
-  "unique_name": "Best of Hiturile de azi 2025",
+  "unique_name": "Best of Hiturile de azi 2026",
   "url": "https://open.spotify.com/playlist/37i9dQZF1DXc7MyIrSeade"
 }

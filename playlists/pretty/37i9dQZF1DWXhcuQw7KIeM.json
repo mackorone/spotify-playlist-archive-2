@@ -1,12 +1,12 @@
 {
   "description": "From the very deep spirit of the almighty North. ",
-  "num_followers": 603585,
+  "num_followers": 603632,
   "original_name": "Northern Spirits",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABGzxYj5N4LDzrtVxY7S6ZwLZnof",
+  "snapshot_id": "AAAAAMZ04HipCk+rzRM/clJc8VPakSc9",
   "tracks": [
     {
       "added_at": "2026-10-19 15:51:47",
@@ -523,22 +523,6 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Cyning",
-        "url": "https://open.spotify.com/album/7rovqzFc7Vtb0XQBJiEgbo"
-      },
-      "artists": [
-        {
-          "name": "Geald\u00fdr",
-          "url": "https://open.spotify.com/artist/0T3UezATgzQo2sJkjzEsmM"
-        }
-      ],
-      "duration_ms": 121600,
-      "name": "Avalon",
-      "url": "https://open.spotify.com/track/3tjdZcAXVu6tqmKBtshy4G"
-    },
-    {
-      "added_at": "2026-10-19 15:51:47",
-      "album": {
         "name": "HEX",
         "url": "https://open.spotify.com/album/2T6UM5iM0cDeVnr7XVaam4"
       },
@@ -551,6 +535,22 @@
       "duration_ms": 293988,
       "name": "Belladonna",
       "url": "https://open.spotify.com/track/01CBGRKQ7BGothCG4buKEE"
+    },
+    {
+      "added_at": "2026-10-19 15:51:47",
+      "album": {
+        "name": "Cyning",
+        "url": "https://open.spotify.com/album/7rovqzFc7Vtb0XQBJiEgbo"
+      },
+      "artists": [
+        {
+          "name": "Geald\u00fdr",
+          "url": "https://open.spotify.com/artist/0T3UezATgzQo2sJkjzEsmM"
+        }
+      ],
+      "duration_ms": 121600,
+      "name": "Avalon",
+      "url": "https://open.spotify.com/track/3tjdZcAXVu6tqmKBtshy4G"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -839,18 +839,18 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Blot",
-        "url": "https://open.spotify.com/album/1ADhesMd0cTTjL8Vv44Idf"
+        "name": "Heimferd",
+        "url": "https://open.spotify.com/album/5dAyptaUEbbguT3AdoJ0nK"
       },
       "artists": [
         {
-          "name": "Faun",
-          "url": "https://open.spotify.com/artist/2wPOgnQ6eW3X73uIJZ4YFE"
+          "name": "Danheim",
+          "url": "https://open.spotify.com/artist/1J1DiyVfll4d0cos64VSZb"
         }
       ],
-      "duration_ms": 313146,
-      "name": "Blot",
-      "url": "https://open.spotify.com/track/0YYZwCwlj4LVEsQxPPJJmf"
+      "duration_ms": 251513,
+      "name": "Heimferd",
+      "url": "https://open.spotify.com/track/3oXOQV8tTV9kxhRu1iQQOQ"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -871,18 +871,18 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Heimferd",
-        "url": "https://open.spotify.com/album/5dAyptaUEbbguT3AdoJ0nK"
+        "name": "Blot",
+        "url": "https://open.spotify.com/album/1ADhesMd0cTTjL8Vv44Idf"
       },
       "artists": [
         {
-          "name": "Danheim",
-          "url": "https://open.spotify.com/artist/1J1DiyVfll4d0cos64VSZb"
+          "name": "Faun",
+          "url": "https://open.spotify.com/artist/2wPOgnQ6eW3X73uIJZ4YFE"
         }
       ],
-      "duration_ms": 251513,
-      "name": "Heimferd",
-      "url": "https://open.spotify.com/track/3oXOQV8tTV9kxhRu1iQQOQ"
+      "duration_ms": 313146,
+      "name": "Blot",
+      "url": "https://open.spotify.com/track/0YYZwCwlj4LVEsQxPPJJmf"
     },
     {
       "added_at": "2026-10-19 15:51:47",

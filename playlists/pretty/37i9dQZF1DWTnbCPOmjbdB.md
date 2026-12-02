@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTnbCPOmjbdB.md) - [plain]
 
 > Najlepsze polskie piosenki na czasie\. Cover: Livka
 
-[Spotify](https://open.spotify.com/user/spotify) - 269,530 likes - 70 songs - 3 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 269,512 likes - 70 songs - 3 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTnbCPOmjbdB.md) - [plain]
 | 69 | [Ona](https://open.spotify.com/track/6RwyGj5J4WH4MQtZXOevbL) | [Jeremi Sikorski](https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw) | [WRACAM](https://open.spotify.com/album/6TFgaFmp2zH7Fi63BwTJca) | 3:42 |
 | 70 | [ZRÓB TO DLA MNIE](https://open.spotify.com/track/4K88kcWQbXeUBrG7GRh5dc) | [Sara James](https://open.spotify.com/artist/6flsK6BZEkCqoz4t3M4oeV) | [ZRÓB TO DLA MNIE](https://open.spotify.com/album/73T0qeSoVVXxYdJBpCzGWE) | 3:05 |
 
-Snapshot ID: `AAAAAB+DmarXp92uKA8G/8UIRr64Q7WC`
+Snapshot ID: `AAAAALOtXfu1yly+TX+0lIhc3soPjOXI`

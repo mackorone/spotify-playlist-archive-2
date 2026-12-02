@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82GYcclJ3Ug.md) - [plain]
 
 > No rules\. No boundaries\. The best new alternative tracks\. Cover: Lambrini Girls
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,241,856 likes - 175 songs - 10 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,241,928 likes - 175 songs - 10 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -184,4 +184,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82GYcclJ3Ug.md) - [plain]
 | 174 | [Tulsa, OK](https://open.spotify.com/track/4lyK8sT0dLpxSBv14wtVet) | [Vince Staples](https://open.spotify.com/artist/68kEuyFKyqrdQQLLsmiatm) | [Tulsa, OK](https://open.spotify.com/album/6X5KWLkivJQ7F89na1AoQC) | 3:01 |
 | 175 | [Back To Basics](https://open.spotify.com/track/6OTQqhYW7LSbAV7NJwKAP3) | [Nieve Ella](https://open.spotify.com/artist/14zhvja4OxwrmivOB3LHOn) | [How Long Will It Take?](https://open.spotify.com/album/59SbHFKM5vJ07NLFurCsq5) | 4:19 |
 
-Snapshot ID: `AAAAAOlxjB69VOXOuuX6+IVUnWGcw6kR`
+Snapshot ID: `AAAAAN88UyAqAB6hQe73xO5O6/v1w3Cd`

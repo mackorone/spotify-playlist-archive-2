@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2vYju3i0lNX.md) - [plain]
 
 > Mellow jazz for focus or unwinding.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,076,089 likes - 205 songs - 11 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,076,163 likes - 205 songs - 11 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -214,4 +214,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2vYju3i0lNX.md) - [plain]
 | 204 | [Time Passes Quickly](https://open.spotify.com/track/2NsN8ak00vcXTEzymRT0RZ) | [Benjamin Davies](https://open.spotify.com/artist/1FQTVgIX9eb3eS8qK3vSiQ) | [Time Passes Quickly](https://open.spotify.com/album/3QC3utZMD4qR2aeSX6OOwX) | 3:31 |
 | 205 | [When We Used to Dance](https://open.spotify.com/track/5Id5aycj6xfkbsFnPPkGpM) | [Andy Goodman](https://open.spotify.com/artist/2zsZdG7rQdh5YDhxCSeVJi) | [When We Used to Dance](https://open.spotify.com/album/5n7kAGhnRuq6125wXayPR4) | 3:09 |
 
-Snapshot ID: `AAAAABBvZyYups5/g1ZFD7XKkK3dfviV`
+Snapshot ID: `AAAAACgQ1fwIJWeIeTEVrIodyYIyaitt`

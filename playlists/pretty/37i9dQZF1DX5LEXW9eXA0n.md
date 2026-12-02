@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5LEXW9eXA0n.md) - [plain]
 
 > New & hot K\-Pop ballads\. \(Cover: Shin Yong Jae \(신용재\)\) \(가장 핫한 최신 국내 발라드를 만나보세요!\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 414,415 likes - 100 songs - 6 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 414,399 likes - 100 songs - 6 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5LEXW9eXA0n.md) - [plain]
 | 99 | [Because It′s Raining](https://open.spotify.com/track/0t2GFirVkkczyT5nBmjoVQ) | [RYU MIN HEE](https://open.spotify.com/artist/0Le2D9d1fECvdS0fYWkyjg) | [Because It's Raining](https://open.spotify.com/album/2yFpR6EV5X4faofOSWhhot) | 4:19 |
 | 100 | [bluescreen](https://open.spotify.com/track/3ZXW65JwQ2hwQab4dOSP9b) | [JI SUYEON](https://open.spotify.com/artist/70iA690AZviTkQKgfjlSK6) | [bluescreen](https://open.spotify.com/album/6syQENwrbxw2L266pROpdn) | 3:25 |
 
-Snapshot ID: `AAAAALnwtXErRJ8CgER2B09trSmj1sq6`
+Snapshot ID: `AAAAADhJ2ib+LYs4nCbL6rVxFymUTUQq`

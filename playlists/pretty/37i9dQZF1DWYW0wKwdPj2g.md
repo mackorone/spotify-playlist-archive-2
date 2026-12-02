@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYW0wKwdPj2g.md) - [plain]
 
 > In the mood for live Christian and Gospel music? This is the one\. Cover: Kaestrings
 
-[Spotify](https://open.spotify.com/user/spotify) - 63,239 likes - 102 songs - 15 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 63,334 likes - 102 songs - 15 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -111,4 +111,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYW0wKwdPj2g.md) - [plain]
 | 101 | [A Ri O \(We See You\) \- live](https://open.spotify.com/track/0azh3R8YWCEXmWdTuYcM2u) | [Gbenga Akinfenwa](https://open.spotify.com/artist/7qDKEhuN11MijgScgAXx1W) | [A Ri O \(We See You\) \[live\]](https://open.spotify.com/album/1L5uag1JZbS2eNIZKAQoGp) | 5:13 |
 | 102 | [B'ola \(Live\)](https://open.spotify.com/track/6ooOrOuruo2lZdcOAl5tbe) | [Sunmisola Agbebi](https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU), [Sola Allyson](https://open.spotify.com/artist/3NRO4pLQaU0eXYX5SwYtAY) | [B'ola \(Live\)](https://open.spotify.com/album/6MOU4J2Bv7ABtMGrVkBd5E) | 10:50 |
 
-Snapshot ID: `AAAAANqjCjRYfMRC2gx+rRZ4qiw9IHmG`
+Snapshot ID: `AAAAALCnEgiFoLMRIVhllVhq7kJyCd7D`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXuD9SwnM4ac.md) - [plain]
 
 > All the new indie tracks worth knowing about\. Cover: Lime Cordiale
 
-[Spotify](https://open.spotify.com/user/spotify) - 77,285 likes - 100 songs - 5 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 77,283 likes - 100 songs - 5 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXuD9SwnM4ac.md) - [plain]
 | 99 | [Sing](https://open.spotify.com/track/4dTf6qu0IVqLROkGCoM2yt) | [Michael Kiwanuka](https://open.spotify.com/artist/0bzfPKdbXL5ezYW2z3UGQj) | [Sing](https://open.spotify.com/album/1sjXusqnhkYsWmpeKxCaDS) | 6:11 |
 | 100 | [\(Seasons Repeating\)](https://open.spotify.com/track/6T25laGz84yJRSkWQw2hpz) | [Liam Snowy Halliwell](https://open.spotify.com/artist/2NbyAAyubfpDrA3b27j8wM) | [Pure Joy](https://open.spotify.com/album/5XxGF3EpHwICAFHVXrJqz6) | 2:50 |
 
-Snapshot ID: `AAAAAJ0j6KmQe3PZK+4KsA7sS6Gcfe1o`
+Snapshot ID: `AAAAAA/wKggGuP4JO4A/fh95k/B1/MVc`

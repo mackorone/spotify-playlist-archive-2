@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9QYRS3EMTFh.md) - [plain]
 
 > Les hits dancehall, shatta, bouyon & dembow du moment\. Photo : Lu City
 
-[Spotify](https://open.spotify.com/user/spotify) - 258,630 likes - 50 songs - 2 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 258,607 likes - 50 songs - 2 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9QYRS3EMTFh.md) - [plain]
 | 49 | [Top Gyal](https://open.spotify.com/track/3CRKZMLSyDoahClvIWnsRE) | [Soun Bwoii](https://open.spotify.com/artist/6exM92rnMMyLjjc28iRfwM), [Mafio House](https://open.spotify.com/artist/0foFX6o95mgehKzL3n9VQw) | [Top Gyal](https://open.spotify.com/album/4bRYhOTS9OML8kddqaY3qu) | 2:00 |
 | 50 | [Deyah](https://open.spotify.com/track/70xQXhm7BKijW4MRvQtizM) | [Chip](https://open.spotify.com/artist/0tJCNteqwm7LmRZ6KWr8GT), [Mavado](https://open.spotify.com/artist/0eezS9KmhdjGN436RdTIXu), [Govana](https://open.spotify.com/artist/5Xi3NfsVBIEbaWVUfBTy39), [Friends Only](https://open.spotify.com/artist/0EF4AfflaI8N4XDajX10pA) | [Deyah](https://open.spotify.com/album/1Ri2N5eENG9BPGnqpWTckm) | 3:55 |
 
-Snapshot ID: `AAAAAEh+y4LxK4h8Z15rTBXU4jdZYL3Q`
+Snapshot ID: `AAAAALj3mczSxHM/JhlYtf5TXzGd/VA2`

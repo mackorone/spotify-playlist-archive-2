@@ -1,12 +1,12 @@
 {
   "description": "Aktuell musik med etablerade och intressanta artister. ",
-  "num_followers": 93712,
+  "num_followers": 93703,
   "original_name": "Aktuellt",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPAe/PzO1ExZeflwbl0XwrNkEL2Q",
+  "snapshot_id": "AAAAAOSTHsnr5ZBm2lPCd98z/qdwJeZk",
   "tracks": [
     {
       "added_at": "2026-11-26 23:01:20",
@@ -555,18 +555,18 @@
     {
       "added_at": "2026-11-26 23:01:20",
       "album": {
-        "name": "Ain't Built For Leaving",
-        "url": "https://open.spotify.com/album/0PKcL6pMkHUV8SxxcefHL9"
+        "name": "The Kiss",
+        "url": "https://open.spotify.com/album/7iRKKi7ffTXgwb94K3qBze"
       },
       "artists": [
         {
-          "name": "Chris Kl\u00e4fford",
-          "url": "https://open.spotify.com/artist/5dSnbLNmUdguVNTAV5Ctk1"
+          "name": "Niki & The Dove",
+          "url": "https://open.spotify.com/artist/4hiLNlqr4vQdiuo1aQKSXS"
         }
       ],
-      "duration_ms": 212442,
-      "name": "Ain't Built For Leaving",
-      "url": "https://open.spotify.com/track/0ENM2AleJ8dzdYrYar0jPA"
+      "duration_ms": 248443,
+      "name": "The Kiss",
+      "url": "https://open.spotify.com/track/4C9hsJRqrkTn1BO8rAZJv9"
     },
     {
       "added_at": "2026-11-26 23:01:20",
@@ -587,6 +587,22 @@
     {
       "added_at": "2026-11-26 23:01:20",
       "album": {
+        "name": "Ain't Built For Leaving",
+        "url": "https://open.spotify.com/album/0PKcL6pMkHUV8SxxcefHL9"
+      },
+      "artists": [
+        {
+          "name": "Chris Kl\u00e4fford",
+          "url": "https://open.spotify.com/artist/5dSnbLNmUdguVNTAV5Ctk1"
+        }
+      ],
+      "duration_ms": 212442,
+      "name": "Ain't Built For Leaving",
+      "url": "https://open.spotify.com/track/0ENM2AleJ8dzdYrYar0jPA"
+    },
+    {
+      "added_at": "2026-11-26 23:01:20",
+      "album": {
         "name": "Bar N\u00eemes - Primi",
         "url": "https://open.spotify.com/album/06AGXEqbJ1UENdFc72MHwt"
       },
@@ -599,22 +615,6 @@
       "duration_ms": 152564,
       "name": "En sida kvar",
       "url": "https://open.spotify.com/track/7owM8j72H8DL82iaeKWzfQ"
-    },
-    {
-      "added_at": "2026-11-26 23:01:20",
-      "album": {
-        "name": "Potatisl\u00e5ten",
-        "url": "https://open.spotify.com/album/3XQrZRQ3RbvkinNLcbpIZf"
-      },
-      "artists": [
-        {
-          "name": "Laleh",
-          "url": "https://open.spotify.com/artist/62QZPjYQMoo5g56FP9Webq"
-        }
-      ],
-      "duration_ms": 207880,
-      "name": "Potatisl\u00e5ten",
-      "url": "https://open.spotify.com/track/4qxLriw41OHdEa6HaDwFf9"
     },
     {
       "added_at": "2026-11-26 23:01:20",
@@ -635,18 +635,18 @@
     {
       "added_at": "2026-11-26 23:01:20",
       "album": {
-        "name": "The Kiss",
-        "url": "https://open.spotify.com/album/7iRKKi7ffTXgwb94K3qBze"
+        "name": "Potatisl\u00e5ten",
+        "url": "https://open.spotify.com/album/3XQrZRQ3RbvkinNLcbpIZf"
       },
       "artists": [
         {
-          "name": "Niki & The Dove",
-          "url": "https://open.spotify.com/artist/4hiLNlqr4vQdiuo1aQKSXS"
+          "name": "Laleh",
+          "url": "https://open.spotify.com/artist/62QZPjYQMoo5g56FP9Webq"
         }
       ],
-      "duration_ms": 248443,
-      "name": "The Kiss",
-      "url": "https://open.spotify.com/track/4C9hsJRqrkTn1BO8rAZJv9"
+      "duration_ms": 207880,
+      "name": "Potatisl\u00e5ten",
+      "url": "https://open.spotify.com/track/4qxLriw41OHdEa6HaDwFf9"
     },
     {
       "added_at": "2026-11-26 23:01:20",
@@ -703,22 +703,6 @@
     {
       "added_at": "2026-11-26 23:01:20",
       "album": {
-        "name": "Bakom oss bara dimma",
-        "url": "https://open.spotify.com/album/4lGirLEjaDsZzYjpIItB9Y"
-      },
-      "artists": [
-        {
-          "name": "H\u00e5kan Hellstr\u00f6m",
-          "url": "https://open.spotify.com/artist/3H7Ez7cwaYw4L3ELy4v3Lc"
-        }
-      ],
-      "duration_ms": 249812,
-      "name": "Bakom oss bara dimma (Filmversion fr\u00e5n J\u00e4vla karlar)",
-      "url": "https://open.spotify.com/track/2EfcQOJiJBtoN4zYghioen"
-    },
-    {
-      "added_at": "2026-11-26 23:01:20",
-      "album": {
         "name": "Farsans Lilla Anneli",
         "url": "https://open.spotify.com/album/5PLPDDZeVUpa2jSmcIE72B"
       },
@@ -731,6 +715,22 @@
       "duration_ms": 180213,
       "name": "Farsans Lilla Anneli",
       "url": "https://open.spotify.com/track/4MqDDf2TgZQcJBjFIq8Iqd"
+    },
+    {
+      "added_at": "2026-11-26 23:01:20",
+      "album": {
+        "name": "Bakom oss bara dimma",
+        "url": "https://open.spotify.com/album/4lGirLEjaDsZzYjpIItB9Y"
+      },
+      "artists": [
+        {
+          "name": "H\u00e5kan Hellstr\u00f6m",
+          "url": "https://open.spotify.com/artist/3H7Ez7cwaYw4L3ELy4v3Lc"
+        }
+      ],
+      "duration_ms": 249812,
+      "name": "Bakom oss bara dimma (Filmversion fr\u00e5n J\u00e4vla karlar)",
+      "url": "https://open.spotify.com/track/2EfcQOJiJBtoN4zYghioen"
     },
     {
       "added_at": "2026-11-26 23:01:20",
@@ -779,6 +779,22 @@
     {
       "added_at": "2026-11-26 23:01:20",
       "album": {
+        "name": "Blau Hajmel",
+        "url": "https://open.spotify.com/album/3DIvFNXorFGjJEJ4A0aTDL"
+      },
+      "artists": [
+        {
+          "name": "Moonica Mac",
+          "url": "https://open.spotify.com/artist/4EeCKtQAywZzC578wwGp1n"
+        }
+      ],
+      "duration_ms": 250725,
+      "name": "Blau hajmel",
+      "url": "https://open.spotify.com/track/2ReNW98lO8s37jZvETSlMA"
+    },
+    {
+      "added_at": "2026-11-26 23:01:20",
+      "album": {
         "name": "V\u00e4lkommen hem",
         "url": "https://open.spotify.com/album/5xa9ItPBGEmhciNBLU9Vyp"
       },
@@ -807,22 +823,6 @@
       "duration_ms": 183749,
       "name": "Kontrollen & f\u00f6rlusten av den",
       "url": "https://open.spotify.com/track/3N7nomr3lQ8x9GPMVYSbKf"
-    },
-    {
-      "added_at": "2026-11-26 23:01:20",
-      "album": {
-        "name": "Blau Hajmel",
-        "url": "https://open.spotify.com/album/3DIvFNXorFGjJEJ4A0aTDL"
-      },
-      "artists": [
-        {
-          "name": "Moonica Mac",
-          "url": "https://open.spotify.com/artist/4EeCKtQAywZzC578wwGp1n"
-        }
-      ],
-      "duration_ms": 250725,
-      "name": "Blau hajmel",
-      "url": "https://open.spotify.com/track/2ReNW98lO8s37jZvETSlMA"
     },
     {
       "added_at": "2026-11-26 23:01:20",
@@ -975,26 +975,6 @@
     {
       "added_at": "2026-11-26 23:01:20",
       "album": {
-        "name": "Har du ocks\u00e5 k\u00e4nt den",
-        "url": "https://open.spotify.com/album/7756xsFANOT1qnKlLIYojt"
-      },
-      "artists": [
-        {
-          "name": "Myra Granberg",
-          "url": "https://open.spotify.com/artist/6HYjkczJfUdGcwIGPOq5P2"
-        },
-        {
-          "name": "Timbuktu",
-          "url": "https://open.spotify.com/artist/4bOG1sx3QHFbOUVLNmMpPe"
-        }
-      ],
-      "duration_ms": 205248,
-      "name": "Har du ocks\u00e5 k\u00e4nt den",
-      "url": "https://open.spotify.com/track/2EOs4OdGE2bfr3PalXWh3m"
-    },
-    {
-      "added_at": "2026-11-26 23:01:20",
-      "album": {
         "name": "Home to Us",
         "url": "https://open.spotify.com/album/1FZqNQGtTdGPWyvkYCzgjP"
       },
@@ -1011,6 +991,26 @@
       "duration_ms": 191325,
       "name": "Home to Us",
       "url": "https://open.spotify.com/track/6dG0y3fCXIc5rl56dhQfuX"
+    },
+    {
+      "added_at": "2026-11-26 23:01:20",
+      "album": {
+        "name": "Har du ocks\u00e5 k\u00e4nt den",
+        "url": "https://open.spotify.com/album/7756xsFANOT1qnKlLIYojt"
+      },
+      "artists": [
+        {
+          "name": "Myra Granberg",
+          "url": "https://open.spotify.com/artist/6HYjkczJfUdGcwIGPOq5P2"
+        },
+        {
+          "name": "Timbuktu",
+          "url": "https://open.spotify.com/artist/4bOG1sx3QHFbOUVLNmMpPe"
+        }
+      ],
+      "duration_ms": 205248,
+      "name": "Har du ocks\u00e5 k\u00e4nt den",
+      "url": "https://open.spotify.com/track/2EOs4OdGE2bfr3PalXWh3m"
     },
     {
       "added_at": "2026-11-26 23:01:20",
@@ -1211,6 +1211,30 @@
     {
       "added_at": "2026-11-26 23:01:20",
       "album": {
+        "name": "Eld fire fogo",
+        "url": "https://open.spotify.com/album/3FvqIdXrAw1CSKnLqXwWDq"
+      },
+      "artists": [
+        {
+          "name": "H\u00e5kan Hellstr\u00f6m",
+          "url": "https://open.spotify.com/artist/3H7Ez7cwaYw4L3ELy4v3Lc"
+        },
+        {
+          "name": "Kapten R\u00f6d",
+          "url": "https://open.spotify.com/artist/4G2UDRhQLUDq0f93giGYwA"
+        },
+        {
+          "name": "Jaqee",
+          "url": "https://open.spotify.com/artist/31JCx1UPkfVSDBMVr1UQOR"
+        }
+      ],
+      "duration_ms": 208960,
+      "name": "Eld fire fogo",
+      "url": "https://open.spotify.com/track/6bUjuJns2EqRNhAr9HTa96"
+    },
+    {
+      "added_at": "2026-11-26 23:01:20",
+      "album": {
         "name": "More!",
         "url": "https://open.spotify.com/album/0AAhCDNL26bSYXcLnMjcaf"
       },
@@ -1239,30 +1263,6 @@
       "duration_ms": 206325,
       "name": "In your bed",
       "url": "https://open.spotify.com/track/0gRWM06ZFk93KLPctCOAu8"
-    },
-    {
-      "added_at": "2026-11-26 23:01:20",
-      "album": {
-        "name": "Eld fire fogo",
-        "url": "https://open.spotify.com/album/3FvqIdXrAw1CSKnLqXwWDq"
-      },
-      "artists": [
-        {
-          "name": "H\u00e5kan Hellstr\u00f6m",
-          "url": "https://open.spotify.com/artist/3H7Ez7cwaYw4L3ELy4v3Lc"
-        },
-        {
-          "name": "Kapten R\u00f6d",
-          "url": "https://open.spotify.com/artist/4G2UDRhQLUDq0f93giGYwA"
-        },
-        {
-          "name": "Jaqee",
-          "url": "https://open.spotify.com/artist/31JCx1UPkfVSDBMVr1UQOR"
-        }
-      ],
-      "duration_ms": 208960,
-      "name": "Eld fire fogo",
-      "url": "https://open.spotify.com/track/6bUjuJns2EqRNhAr9HTa96"
     },
     {
       "added_at": "2026-11-26 23:01:20",
@@ -1299,22 +1299,6 @@
     {
       "added_at": "2026-11-26 23:01:20",
       "album": {
-        "name": "Revalution Club",
-        "url": "https://open.spotify.com/album/6VrlawQweOnhs94WOGWl4D"
-      },
-      "artists": [
-        {
-          "name": "Eva Dahlgren",
-          "url": "https://open.spotify.com/artist/7IK2JpZglDYTrso4ILEKE0"
-        }
-      ],
-      "duration_ms": 269250,
-      "name": "Musiken som h\u00f6rs fr\u00e5n Rival",
-      "url": "https://open.spotify.com/track/0799iI2UqqtWpf2TUjR8aM"
-    },
-    {
-      "added_at": "2026-11-26 23:01:20",
-      "album": {
         "name": "Tiden",
         "url": "https://open.spotify.com/album/16q6FX0WuHi5RhtwGhf5Gc"
       },
@@ -1347,6 +1331,22 @@
     {
       "added_at": "2026-11-26 23:01:20",
       "album": {
+        "name": "Revalution Club",
+        "url": "https://open.spotify.com/album/6VrlawQweOnhs94WOGWl4D"
+      },
+      "artists": [
+        {
+          "name": "Eva Dahlgren",
+          "url": "https://open.spotify.com/artist/7IK2JpZglDYTrso4ILEKE0"
+        }
+      ],
+      "duration_ms": 269250,
+      "name": "Musiken som h\u00f6rs fr\u00e5n Rival",
+      "url": "https://open.spotify.com/track/0799iI2UqqtWpf2TUjR8aM"
+    },
+    {
+      "added_at": "2026-11-26 23:01:20",
+      "album": {
         "name": "Himmel helvete",
         "url": "https://open.spotify.com/album/0ddsTPi7LV7rfVC01CCZc5"
       },
@@ -1359,6 +1359,22 @@
       "duration_ms": 209146,
       "name": "Himmel helvete",
       "url": "https://open.spotify.com/track/2HaAG5udHa2CJdit4MDWU3"
+    },
+    {
+      "added_at": "2026-11-26 23:01:20",
+      "album": {
+        "name": "You Got The Look",
+        "url": "https://open.spotify.com/album/09yaAfP25nx0lDev4REZ5R"
+      },
+      "artists": [
+        {
+          "name": "A*Teens",
+          "url": "https://open.spotify.com/artist/5zMgvYBz4AW0gFyPtg7fR9"
+        }
+      ],
+      "duration_ms": 181693,
+      "name": "You Got The Look",
+      "url": "https://open.spotify.com/track/1upR4RGAXKQQMKxjzkZr6g"
     },
     {
       "added_at": "2026-11-26 23:01:20",
@@ -1387,22 +1403,6 @@
     {
       "added_at": "2026-11-26 23:01:20",
       "album": {
-        "name": "You Got The Look",
-        "url": "https://open.spotify.com/album/09yaAfP25nx0lDev4REZ5R"
-      },
-      "artists": [
-        {
-          "name": "A*Teens",
-          "url": "https://open.spotify.com/artist/5zMgvYBz4AW0gFyPtg7fR9"
-        }
-      ],
-      "duration_ms": 181693,
-      "name": "You Got The Look",
-      "url": "https://open.spotify.com/track/1upR4RGAXKQQMKxjzkZr6g"
-    },
-    {
-      "added_at": "2026-11-26 23:01:20",
-      "album": {
         "name": "D\u00e4r hela v\u00e4rlden v\u00e4ntar",
         "url": "https://open.spotify.com/album/4u1XhQVQ6dbY1Irc9jPdNC"
       },
@@ -1419,22 +1419,6 @@
     {
       "added_at": "2026-11-26 23:01:20",
       "album": {
-        "name": "Prinsessa",
-        "url": "https://open.spotify.com/album/4GumTSRgywolC98wanKLun"
-      },
-      "artists": [
-        {
-          "name": "Naomi Wiehe",
-          "url": "https://open.spotify.com/artist/1ynawIBfmB26A6kkqkBxQ2"
-        }
-      ],
-      "duration_ms": 241000,
-      "name": "Prinsessa",
-      "url": "https://open.spotify.com/track/41BCn8oMNZEDvuFqXFMMrY"
-    },
-    {
-      "added_at": "2026-11-26 23:01:20",
-      "album": {
         "name": "Where It Hurts",
         "url": "https://open.spotify.com/album/7tIPlpdRMKyOXAvyCmlwoX"
       },
@@ -1447,6 +1431,22 @@
       "duration_ms": 215973,
       "name": "Where It Hurts",
       "url": "https://open.spotify.com/track/4iH7pAwprx7RPoIM2yEkQI"
+    },
+    {
+      "added_at": "2026-11-26 23:01:20",
+      "album": {
+        "name": "Prinsessa",
+        "url": "https://open.spotify.com/album/4GumTSRgywolC98wanKLun"
+      },
+      "artists": [
+        {
+          "name": "Naomi Wiehe",
+          "url": "https://open.spotify.com/artist/1ynawIBfmB26A6kkqkBxQ2"
+        }
+      ],
+      "duration_ms": 241000,
+      "name": "Prinsessa",
+      "url": "https://open.spotify.com/track/41BCn8oMNZEDvuFqXFMMrY"
     },
     {
       "added_at": "2026-11-26 23:01:20",

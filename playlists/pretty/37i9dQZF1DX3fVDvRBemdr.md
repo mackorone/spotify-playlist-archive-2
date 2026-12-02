@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 
 > De nieuwste Hollands & Volkspop\. Cover: Joey Nicolay
 
-[Spotify](https://open.spotify.com/user/spotify) - 156,659 likes - 100 songs - 4 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 156,651 likes - 100 songs - 4 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 | 99 | [Ik Ga Niet Van Roosje Naar Roosje](https://open.spotify.com/track/5UysfpU2WgtpUyFjW11ooB) | [Jeroen Van Zelst](https://open.spotify.com/artist/0wBzidLaREzN3M2UrjwbnR) | [Ik Ga Niet Van Roosje Naar Roosje](https://open.spotify.com/album/2FzIvKYfWp6btKRE77aNuz) | 2:48 |
 | 100 | [De sleutel van mijn hart](https://open.spotify.com/track/04mQTtmpCHsj2obMNH2Znp) | [Jaman](https://open.spotify.com/artist/6VIHmm4hJ3OG1yy9fGbECD), [Elz Bakker](https://open.spotify.com/artist/2cGsxIdaInZnSeazYsVi0s) | [De sleutel van mijn hart](https://open.spotify.com/album/5k0DtLDxlKBOmTuI70eepR) | 3:13 |
 
-Snapshot ID: `AAAAAJYwNKTSGF9Mhku/0E8wbWYa9Fni`
+Snapshot ID: `AAAAACTYrg2z703dpQSbtpubHLfOySgQ`

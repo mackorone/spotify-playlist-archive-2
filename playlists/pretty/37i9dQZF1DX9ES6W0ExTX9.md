@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9ES6W0ExTX9.md) - [plain]
 
 > Can you survive? Listen to the music from and inspired by FNAF.
 
-[Spotify](https://open.spotify.com/user/spotify) - 463,296 likes - 43 songs - 2 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 463,331 likes - 43 songs - 2 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9ES6W0ExTX9.md) - [plain]
 | 24 | [Never Be Alone](https://open.spotify.com/track/2FfRcyV3BoxU5jZwyaQfNT) | [Shadrow](https://open.spotify.com/artist/2fZ2nHEB3va8LTHXX8oKgU) | [Never Be Alone](https://open.spotify.com/album/07HCUJzOLakHtftpKEKa5G) | 3:00 |
 | 25 | [Follow Me](https://open.spotify.com/track/5tvvVkt2MhUHfBXEwO1eH3) | [Tryhardninja](https://open.spotify.com/artist/0B7Y5KDNScTBzeN7DY74YG) | [Five Nights at Freddy's Songs](https://open.spotify.com/album/0A1G2GuC0F45Jb7tYn5w4e) | 3:24 |
 | 26 | [Labyrinth](https://open.spotify.com/track/5F4nIA3JX7ONBuTw2tZI1Y) | [CG5](https://open.spotify.com/artist/3YJDqtTSjydvUpTvU1fJ6O), [Caleb Hyles](https://open.spotify.com/artist/6jDwZUFYUH1dC4xWzOd8QU), [Dagames](https://open.spotify.com/artist/6O2VM2aM7KwyDIJ4VvAbYx), [Fandroid!](https://open.spotify.com/artist/1ugK8Asl9rFTv6ehF9puwv), [Chi\-Chi](https://open.spotify.com/artist/73z7IaMZWklUITS2qrtXzW), [Dawko](https://open.spotify.com/artist/4FnnJYQ1aBQ5sSm0CtKdbj) | [Labyrinth](https://open.spotify.com/album/4l4P6L7AMd6clhPj7qWAaE) | 4:40 |
-| 27 | [The Mangle](https://open.spotify.com/track/2OgwVOy19kJhbjXPK5yOsr) | [Groundbreaking](https://open.spotify.com/artist/4s0H5EBBiQRBiuGCgN6svC), [Nicole Gene](https://open.spotify.com/artist/7KMSiW9w1EMiKvJttYVF2F) | [Nightmares](https://open.spotify.com/album/7jdPFgXuKTjnI3zSzNS7Wg) | 4:30 |
+| 27 | [The Mangle](https://open.spotify.com/track/2OgwVOy19kJhbjXPK5yOsr) | [Groundbreaking](https://open.spotify.com/artist/4s0H5EBBiQRBiuGCgN6svC), [Nicole Gene](https://open.spotify.com/artist/03P6yOAVFWJMV5QDsjZGFm) | [Nightmares](https://open.spotify.com/album/7jdPFgXuKTjnI3zSzNS7Wg) | 4:30 |
 | 28 | [You Belong Here](https://open.spotify.com/track/3ZyaP0GyRehoDrhPkuh5Qw) | [JT Music](https://open.spotify.com/artist/5qvrAlKjc0Sqrqz6v2wBGk), [Andrea Storm Kaden](https://open.spotify.com/artist/2suYQj2pv0J5xZdNNqzDaU) | [All Five Nights](https://open.spotify.com/album/0VMe8U5hfSlZUP7Xw9Xwln) | 4:13 |
 | 29 | [Afton Family](https://open.spotify.com/track/65FsOUIs2n6oeo0DJ7R9PY) | [ApAngryPiggy](https://open.spotify.com/artist/3o0F4cP9HGYY6WEoDBAzk1) | [Afton Family](https://open.spotify.com/album/4PBYZ7H6q0EIfsHAYkWYgM) | 3:49 |
 | 30 | [Shadow Bonnie: Music Box](https://open.spotify.com/track/6j6UdEAxeBq6kp0CFrmyIq) | [DHeusta](https://open.spotify.com/artist/1dYLcY8kRTQ2l2Gsvq96MY) | [Shadow Bonnie: Music Box](https://open.spotify.com/album/7qtOOQ5HwJKuoKpZibpmts) | 2:24 |
@@ -52,4 +52,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9ES6W0ExTX9.md) - [plain]
 | 42 | [Never Coming Home](https://open.spotify.com/track/3eda5oVs9sQmajrLdHkzYz) | [Not a Robot](https://open.spotify.com/artist/29MVYfZicV6Hxa8SgzWuWB), [Christina Rotondo](https://open.spotify.com/artist/0JLPvCgJch8H8gdiez8HSY) | [Never Coming Home](https://open.spotify.com/album/4sKwsv7vJHcw5bMkfQ8IOd) | 3:17 |
 | 43 | [In Your Eyes Now](https://open.spotify.com/track/4QN92N8khw9VBK1G9iqA9r) | [NightCove\_thefox](https://open.spotify.com/artist/6yYJBwT8q1KYXucYLroowZ) | [In Your Eyes Now](https://open.spotify.com/album/5tXn2I6iQJjntrMIZKBGTa) | 3:28 |
 
-Snapshot ID: `AAAAAMxptFOI4Y8NXbJ7tq9VI2JWaEJG`
+Snapshot ID: `AAAAAEjzYVGnCUYBLODliYOh/e4LRcLP`

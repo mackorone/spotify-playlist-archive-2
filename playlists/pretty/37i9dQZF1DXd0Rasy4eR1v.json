@@ -1,12 +1,12 @@
 {
   "description": "Editor's picks of freshest Pakistani discoveries you need to listen to. Cover: Honey King",
-  "num_followers": 13711,
+  "num_followers": 13713,
   "original_name": "Fresh Finds Pakistan",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAB/4gZdHu28vOqhw8QppXa/E9Maf",
+  "snapshot_id": "AAAAAO2ObgGHqu6omnhV4XtPgmgSS5BY",
   "tracks": [
     {
       "added_at": "2026-11-09 10:27:06",
@@ -351,6 +351,22 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
+        "name": "Miles Apart",
+        "url": "https://open.spotify.com/album/7C1o29OrIK5T3FzDBDvxR5"
+      },
+      "artists": [
+        {
+          "name": "Abdullah Khan",
+          "url": "https://open.spotify.com/artist/2e8YlII8TbOMh0JJ6OstPr"
+        }
+      ],
+      "duration_ms": 182769,
+      "name": "Miles Apart",
+      "url": "https://open.spotify.com/track/3JnXUaPhV8ntlDBR6DlNom"
+    },
+    {
+      "added_at": "2026-11-09 10:27:06",
+      "album": {
         "name": "Kuch Batien",
         "url": "https://open.spotify.com/album/6QjAIYZtPsWeFZrFFu2bXx"
       },
@@ -383,22 +399,6 @@
       "duration_ms": 217613,
       "name": "Ranjha",
       "url": "https://open.spotify.com/track/6XVQ1H3qaBEQHX2BlXTC8h"
-    },
-    {
-      "added_at": "2026-11-09 10:27:06",
-      "album": {
-        "name": "Miles Apart",
-        "url": "https://open.spotify.com/album/7C1o29OrIK5T3FzDBDvxR5"
-      },
-      "artists": [
-        {
-          "name": "Abdullah Khan",
-          "url": "https://open.spotify.com/artist/2e8YlII8TbOMh0JJ6OstPr"
-        }
-      ],
-      "duration_ms": 182769,
-      "name": "Miles Apart",
-      "url": "https://open.spotify.com/track/3JnXUaPhV8ntlDBR6DlNom"
     },
     {
       "added_at": "2026-11-09 10:27:06",
@@ -463,22 +463,6 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
-        "name": "Aietraaf",
-        "url": "https://open.spotify.com/album/23MM4aonXOvETzXhDcAeK5"
-      },
-      "artists": [
-        {
-          "name": "Humail Rajpoot",
-          "url": "https://open.spotify.com/artist/6QwjrW6ixvGxwP61YNTDJl"
-        }
-      ],
-      "duration_ms": 244000,
-      "name": "Aietraaf",
-      "url": "https://open.spotify.com/track/2QyzriHe6eGyUxsyVh9hFp"
-    },
-    {
-      "added_at": "2026-11-09 10:27:06",
-      "album": {
         "name": "Behla Ke",
         "url": "https://open.spotify.com/album/3T6uTHQnIenAdXqx5Ey0c3"
       },
@@ -495,6 +479,22 @@
       "duration_ms": 235482,
       "name": "Behla Ke",
       "url": "https://open.spotify.com/track/5syxhqzndnW2NimHYQZZIz"
+    },
+    {
+      "added_at": "2026-11-09 10:27:06",
+      "album": {
+        "name": "Aietraaf",
+        "url": "https://open.spotify.com/album/23MM4aonXOvETzXhDcAeK5"
+      },
+      "artists": [
+        {
+          "name": "Humail Rajpoot",
+          "url": "https://open.spotify.com/artist/6QwjrW6ixvGxwP61YNTDJl"
+        }
+      ],
+      "duration_ms": 244000,
+      "name": "Aietraaf",
+      "url": "https://open.spotify.com/track/2QyzriHe6eGyUxsyVh9hFp"
     },
     {
       "added_at": "2026-11-09 10:27:06",
@@ -571,6 +571,22 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
+        "name": "Main Aur Tu",
+        "url": "https://open.spotify.com/album/6vM6BVvuuWMg8Vh70y6Xhu"
+      },
+      "artists": [
+        {
+          "name": "Zeeshan Haider",
+          "url": "https://open.spotify.com/artist/0c8E2S7cYBXqoo51XkVX3L"
+        }
+      ],
+      "duration_ms": 126923,
+      "name": "Main Aur Tu",
+      "url": "https://open.spotify.com/track/0s2tyXTT414Ysyw5YCVQ4Y"
+    },
+    {
+      "added_at": "2026-11-09 10:27:06",
+      "album": {
         "name": "Dil Mere",
         "url": "https://open.spotify.com/album/1Xg1NKQeFQwyCWAqqycWI8"
       },
@@ -587,22 +603,6 @@
       "duration_ms": 127294,
       "name": "Dil Mere",
       "url": "https://open.spotify.com/track/3Q9WAZLUYaQiL0UCRbCM5n"
-    },
-    {
-      "added_at": "2026-11-09 10:27:06",
-      "album": {
-        "name": "Main Aur Tu",
-        "url": "https://open.spotify.com/album/6vM6BVvuuWMg8Vh70y6Xhu"
-      },
-      "artists": [
-        {
-          "name": "Zeeshan Haider",
-          "url": "https://open.spotify.com/artist/0c8E2S7cYBXqoo51XkVX3L"
-        }
-      ],
-      "duration_ms": 126923,
-      "name": "Main Aur Tu",
-      "url": "https://open.spotify.com/track/0s2tyXTT414Ysyw5YCVQ4Y"
     },
     {
       "added_at": "2026-11-09 10:27:06",
@@ -753,6 +753,22 @@
       "url": "https://open.spotify.com/track/5FgNOGnn32QlbkFY6sm9zc"
     },
     {
+      "added_at": "2026-11-20 03:00:27",
+      "album": {
+        "name": "SAA",
+        "url": "https://open.spotify.com/album/45Y285WlaIja8eAVvcuIhB"
+      },
+      "artists": [
+        {
+          "name": "Shajjar Hussain",
+          "url": "https://open.spotify.com/artist/485dW6YyuxW3kpnWmuFnnv"
+        }
+      ],
+      "duration_ms": 175000,
+      "name": "SAA",
+      "url": "https://open.spotify.com/track/0iQkrHHwG7xk6edqgOsp4H"
+    },
+    {
       "added_at": "2026-11-09 10:27:06",
       "album": {
         "name": "September",
@@ -775,6 +791,22 @@
       "duration_ms": 233643,
       "name": "September",
       "url": "https://open.spotify.com/track/1m1oQaFMgeDK4ybPYCfwG3"
+    },
+    {
+      "added_at": "2026-11-09 10:27:06",
+      "album": {
+        "name": "Sunn",
+        "url": "https://open.spotify.com/album/13IdYh7Zd9EXHtkbAWooM3"
+      },
+      "artists": [
+        {
+          "name": "Fazeel Khan",
+          "url": "https://open.spotify.com/artist/3530GQmL0oxC219Lphkr1h"
+        }
+      ],
+      "duration_ms": 220981,
+      "name": "Sunn",
+      "url": "https://open.spotify.com/track/1pImaWRSlZcYEoP7F3DL3c"
     },
     {
       "added_at": "2026-11-09 10:27:06",
@@ -819,38 +851,6 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
-        "name": "Dil Maybe",
-        "url": "https://open.spotify.com/album/3a0nbnv2YEEIGMbXUmYWsZ"
-      },
-      "artists": [
-        {
-          "name": "Fazeel Khan",
-          "url": "https://open.spotify.com/artist/3530GQmL0oxC219Lphkr1h"
-        }
-      ],
-      "duration_ms": 184478,
-      "name": "Dil Maybe",
-      "url": "https://open.spotify.com/track/5jBbJugL4sFNbCDMih4bxp"
-    },
-    {
-      "added_at": "2026-11-20 03:00:27",
-      "album": {
-        "name": "SAA",
-        "url": "https://open.spotify.com/album/45Y285WlaIja8eAVvcuIhB"
-      },
-      "artists": [
-        {
-          "name": "Shajjar Hussain",
-          "url": "https://open.spotify.com/artist/485dW6YyuxW3kpnWmuFnnv"
-        }
-      ],
-      "duration_ms": 175000,
-      "name": "SAA",
-      "url": "https://open.spotify.com/track/0iQkrHHwG7xk6edqgOsp4H"
-    },
-    {
-      "added_at": "2026-11-09 10:27:06",
-      "album": {
         "name": "Into You",
         "url": "https://open.spotify.com/album/58SqA8dRpYZbYIer7sSPio"
       },
@@ -883,6 +883,22 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
+        "name": "Dil Maybe",
+        "url": "https://open.spotify.com/album/3a0nbnv2YEEIGMbXUmYWsZ"
+      },
+      "artists": [
+        {
+          "name": "Fazeel Khan",
+          "url": "https://open.spotify.com/artist/3530GQmL0oxC219Lphkr1h"
+        }
+      ],
+      "duration_ms": 184478,
+      "name": "Dil Maybe",
+      "url": "https://open.spotify.com/track/5jBbJugL4sFNbCDMih4bxp"
+    },
+    {
+      "added_at": "2026-11-09 10:27:06",
+      "album": {
         "name": "Pyaar Di Gal",
         "url": "https://open.spotify.com/album/72krKMt8bXGZzUVkwyPuf0"
       },
@@ -903,22 +919,6 @@
       "duration_ms": 196062,
       "name": "Pyaar DI Gal",
       "url": "https://open.spotify.com/track/2E9kl1vHjHrKWxl5l4LSoK"
-    },
-    {
-      "added_at": "2026-11-09 10:27:06",
-      "album": {
-        "name": "Sunn",
-        "url": "https://open.spotify.com/album/13IdYh7Zd9EXHtkbAWooM3"
-      },
-      "artists": [
-        {
-          "name": "Fazeel Khan",
-          "url": "https://open.spotify.com/artist/3530GQmL0oxC219Lphkr1h"
-        }
-      ],
-      "duration_ms": 220981,
-      "name": "Sunn",
-      "url": "https://open.spotify.com/track/1pImaWRSlZcYEoP7F3DL3c"
     },
     {
       "added_at": "2026-11-20 03:00:27",
@@ -959,26 +959,6 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
-        "name": "Zaalima",
-        "url": "https://open.spotify.com/album/6z24V8iU50LqZWmdhz1VQ4"
-      },
-      "artists": [
-        {
-          "name": "Ahmad Shahid",
-          "url": "https://open.spotify.com/artist/0kBRzwcYR9asMYPmLBaFea"
-        },
-        {
-          "name": "Seabay",
-          "url": "https://open.spotify.com/artist/1yJpfVUGvriQ6r2qEEzUnF"
-        }
-      ],
-      "duration_ms": 145075,
-      "name": "Zaalima",
-      "url": "https://open.spotify.com/track/2w0zeQYU0ieoi78DUOGZ0O"
-    },
-    {
-      "added_at": "2026-11-09 10:27:06",
-      "album": {
         "name": "Pari",
         "url": "https://open.spotify.com/album/5RaGG20u39czg8V3KKRlSe"
       },
@@ -999,22 +979,22 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
-        "name": "Phir Se Dobara",
-        "url": "https://open.spotify.com/album/4Wc1sTtjdxWVvzJZjGc1Uw"
+        "name": "Zaalima",
+        "url": "https://open.spotify.com/album/6z24V8iU50LqZWmdhz1VQ4"
       },
       "artists": [
         {
-          "name": "SAADUL",
-          "url": "https://open.spotify.com/artist/0112euvZtNY757q76mqD7y"
+          "name": "Ahmad Shahid",
+          "url": "https://open.spotify.com/artist/0kBRzwcYR9asMYPmLBaFea"
         },
         {
-          "name": "Zyad",
-          "url": "https://open.spotify.com/artist/3nYVFAVxMirsiWAdJ0RExI"
+          "name": "Seabay",
+          "url": "https://open.spotify.com/artist/1yJpfVUGvriQ6r2qEEzUnF"
         }
       ],
-      "duration_ms": 157946,
-      "name": "Phir Se Dobara",
-      "url": "https://open.spotify.com/track/2RPAeFX0C7c0UdYi4vUzLJ"
+      "duration_ms": 145075,
+      "name": "Zaalima",
+      "url": "https://open.spotify.com/track/2w0zeQYU0ieoi78DUOGZ0O"
     },
     {
       "added_at": "2026-11-09 10:27:06",
@@ -1031,6 +1011,26 @@
       "duration_ms": 193850,
       "name": "Aajana",
       "url": "https://open.spotify.com/track/50O8PlM9BMDzdST6xwRWEK"
+    },
+    {
+      "added_at": "2026-11-09 10:27:06",
+      "album": {
+        "name": "Phir Se Dobara",
+        "url": "https://open.spotify.com/album/4Wc1sTtjdxWVvzJZjGc1Uw"
+      },
+      "artists": [
+        {
+          "name": "SAADUL",
+          "url": "https://open.spotify.com/artist/0112euvZtNY757q76mqD7y"
+        },
+        {
+          "name": "Zyad",
+          "url": "https://open.spotify.com/artist/3nYVFAVxMirsiWAdJ0RExI"
+        }
+      ],
+      "duration_ms": 157946,
+      "name": "Phir Se Dobara",
+      "url": "https://open.spotify.com/track/2RPAeFX0C7c0UdYi4vUzLJ"
     },
     {
       "added_at": "2026-11-09 10:27:06",
@@ -1121,6 +1121,22 @@
       "url": "https://open.spotify.com/track/4RlhdWeWSbOlO7BKZv9VHe"
     },
     {
+      "added_at": "2026-11-20 03:00:27",
+      "album": {
+        "name": "Sajna O Meray",
+        "url": "https://open.spotify.com/album/4w6sD0a0pBBbV0kWHSCu9m"
+      },
+      "artists": [
+        {
+          "name": "The Haider",
+          "url": "https://open.spotify.com/artist/7hzc3d6oORpqvThybwC8Yr"
+        }
+      ],
+      "duration_ms": 142500,
+      "name": "Sajna O Meray",
+      "url": "https://open.spotify.com/track/2fHoT8dHmMZHTLafX1QtD6"
+    },
+    {
       "added_at": "2026-11-09 10:27:06",
       "album": {
         "name": "Mahiya (Reimagined)",
@@ -1143,42 +1159,6 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
-        "name": "Sahara",
-        "url": "https://open.spotify.com/album/1KBMVlMV9E9XGZXrgleinM"
-      },
-      "artists": [
-        {
-          "name": "Umair Khaki",
-          "url": "https://open.spotify.com/artist/2Lx8Aea8fHjQPHEuhzrDEv"
-        },
-        {
-          "name": "DJ Abdur",
-          "url": "https://open.spotify.com/artist/0JM3R8J6hjJmu8PavauSXZ"
-        }
-      ],
-      "duration_ms": 206459,
-      "name": "Sahara",
-      "url": "https://open.spotify.com/track/7vQLhMCSjjRWFtZxwDCVjN"
-    },
-    {
-      "added_at": "2026-11-20 03:00:27",
-      "album": {
-        "name": "Sajna O Meray",
-        "url": "https://open.spotify.com/album/4w6sD0a0pBBbV0kWHSCu9m"
-      },
-      "artists": [
-        {
-          "name": "The Haider",
-          "url": "https://open.spotify.com/artist/7hzc3d6oORpqvThybwC8Yr"
-        }
-      ],
-      "duration_ms": 142500,
-      "name": "Sajna O Meray",
-      "url": "https://open.spotify.com/track/2fHoT8dHmMZHTLafX1QtD6"
-    },
-    {
-      "added_at": "2026-11-09 10:27:06",
-      "album": {
         "name": "Din Tera",
         "url": "https://open.spotify.com/album/6mlEr22kro7UTTdxqLgoXk"
       },
@@ -1195,6 +1175,26 @@
       "duration_ms": 164000,
       "name": "Din Tera",
       "url": "https://open.spotify.com/track/23T5l0aEDU8aQgqEalGVpX"
+    },
+    {
+      "added_at": "2026-11-09 10:27:06",
+      "album": {
+        "name": "Sahara",
+        "url": "https://open.spotify.com/album/1KBMVlMV9E9XGZXrgleinM"
+      },
+      "artists": [
+        {
+          "name": "Umair Khaki",
+          "url": "https://open.spotify.com/artist/2Lx8Aea8fHjQPHEuhzrDEv"
+        },
+        {
+          "name": "DJ Abdur",
+          "url": "https://open.spotify.com/artist/0JM3R8J6hjJmu8PavauSXZ"
+        }
+      ],
+      "duration_ms": 206459,
+      "name": "Sahara",
+      "url": "https://open.spotify.com/track/7vQLhMCSjjRWFtZxwDCVjN"
     },
     {
       "added_at": "2026-11-09 10:27:06",
@@ -1235,22 +1235,6 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
-        "name": "Ranjhana",
-        "url": "https://open.spotify.com/album/7pVCA7RPZpgKOG4esNaI3M"
-      },
-      "artists": [
-        {
-          "name": "Musawir Khan",
-          "url": "https://open.spotify.com/artist/2NBIny5IPKXQYH3YQNtTVH"
-        }
-      ],
-      "duration_ms": 254500,
-      "name": "Ranjhana",
-      "url": "https://open.spotify.com/track/1xf42ZU4nNHRHEMmsXzqzL"
-    },
-    {
-      "added_at": "2026-11-09 10:27:06",
-      "album": {
         "name": "Tere Bina - Acoustic",
         "url": "https://open.spotify.com/album/3YfYXUMWbbtc0t8v5UmY2e"
       },
@@ -1263,6 +1247,22 @@
       "duration_ms": 166438,
       "name": "Tere Bina - Acoustic",
       "url": "https://open.spotify.com/track/2EmgfMe3nhTOvorV7lZpOt"
+    },
+    {
+      "added_at": "2026-11-09 10:27:06",
+      "album": {
+        "name": "Ranjhana",
+        "url": "https://open.spotify.com/album/7pVCA7RPZpgKOG4esNaI3M"
+      },
+      "artists": [
+        {
+          "name": "Musawir Khan",
+          "url": "https://open.spotify.com/artist/2NBIny5IPKXQYH3YQNtTVH"
+        }
+      ],
+      "duration_ms": 254500,
+      "name": "Ranjhana",
+      "url": "https://open.spotify.com/track/1xf42ZU4nNHRHEMmsXzqzL"
     },
     {
       "added_at": "2026-11-09 10:27:06",
@@ -1455,6 +1455,26 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
+        "name": "I Miss The Old You",
+        "url": "https://open.spotify.com/album/5i5AnPtDZASoXxLpRjPp36"
+      },
+      "artists": [
+        {
+          "name": "Zouqan",
+          "url": "https://open.spotify.com/artist/2IMwndXSonTHhlmMYpAlh6"
+        },
+        {
+          "name": "Seventean",
+          "url": "https://open.spotify.com/artist/1KbWZUNoYa35zBcd7LjbRd"
+        }
+      ],
+      "duration_ms": 224552,
+      "name": "I Miss The Old You",
+      "url": "https://open.spotify.com/track/2vJ3ginDic8D98UySfaB8e"
+    },
+    {
+      "added_at": "2026-11-09 10:27:06",
+      "album": {
         "name": "ranj",
         "url": "https://open.spotify.com/album/3cnEjmmBL2C0MsLa5hjFOf"
       },
@@ -1487,26 +1507,6 @@
       "duration_ms": 171335,
       "name": "Ao Na",
       "url": "https://open.spotify.com/track/6idyrdxAX6DM6tIAT6CPLq"
-    },
-    {
-      "added_at": "2026-11-09 10:27:06",
-      "album": {
-        "name": "I Miss The Old You",
-        "url": "https://open.spotify.com/album/5i5AnPtDZASoXxLpRjPp36"
-      },
-      "artists": [
-        {
-          "name": "Zouqan",
-          "url": "https://open.spotify.com/artist/2IMwndXSonTHhlmMYpAlh6"
-        },
-        {
-          "name": "Seventean",
-          "url": "https://open.spotify.com/artist/1KbWZUNoYa35zBcd7LjbRd"
-        }
-      ],
-      "duration_ms": 224552,
-      "name": "I Miss The Old You",
-      "url": "https://open.spotify.com/track/2vJ3ginDic8D98UySfaB8e"
     },
     {
       "added_at": "2026-11-09 10:27:06",
@@ -1547,22 +1547,6 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
-        "name": "Dekho",
-        "url": "https://open.spotify.com/album/3FxfIJjgTVuGHbXeWXNKaK"
-      },
-      "artists": [
-        {
-          "name": "Rao Hamza Hayat",
-          "url": "https://open.spotify.com/artist/0YQJy2b0LcnIvrlinmh5Fs"
-        }
-      ],
-      "duration_ms": 155229,
-      "name": "Dekho",
-      "url": "https://open.spotify.com/track/11cYeAvnZnm6gwXtr1BZbJ"
-    },
-    {
-      "added_at": "2026-11-09 10:27:06",
-      "album": {
         "name": "Enough Love",
         "url": "https://open.spotify.com/album/4Fjkhk5usbL6l7AMGb3WkX"
       },
@@ -1579,6 +1563,22 @@
       "duration_ms": 136525,
       "name": "Enough Love",
       "url": "https://open.spotify.com/track/57iu7I1EbzIwdAQkTlvFO1"
+    },
+    {
+      "added_at": "2026-11-09 10:27:06",
+      "album": {
+        "name": "Dekho",
+        "url": "https://open.spotify.com/album/3FxfIJjgTVuGHbXeWXNKaK"
+      },
+      "artists": [
+        {
+          "name": "Rao Hamza Hayat",
+          "url": "https://open.spotify.com/artist/0YQJy2b0LcnIvrlinmh5Fs"
+        }
+      ],
+      "duration_ms": 155229,
+      "name": "Dekho",
+      "url": "https://open.spotify.com/track/11cYeAvnZnm6gwXtr1BZbJ"
     },
     {
       "added_at": "2026-11-09 10:27:06",
@@ -1623,22 +1623,6 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
-        "name": "Dheemi Aanch",
-        "url": "https://open.spotify.com/album/4KXIyZgF8bEERcOhNgwqQA"
-      },
-      "artists": [
-        {
-          "name": "Saad Mazher",
-          "url": "https://open.spotify.com/artist/090ZjnRapPoPKa9gA2etv3"
-        }
-      ],
-      "duration_ms": 207446,
-      "name": "Dheemi Aanch",
-      "url": "https://open.spotify.com/track/5Ql35zf8NjYMwsrGWVAjfj"
-    },
-    {
-      "added_at": "2026-11-09 10:27:06",
-      "album": {
         "name": "stay away (unplugged)",
         "url": "https://open.spotify.com/album/5XnBHoMhwlY4UYbTgsX6tG"
       },
@@ -1651,6 +1635,22 @@
       "duration_ms": 190857,
       "name": "stay away (unplugged)",
       "url": "https://open.spotify.com/track/2ADrYZFAeTYxqqI0sYzKhB"
+    },
+    {
+      "added_at": "2026-11-09 10:27:06",
+      "album": {
+        "name": "Dheemi Aanch",
+        "url": "https://open.spotify.com/album/4KXIyZgF8bEERcOhNgwqQA"
+      },
+      "artists": [
+        {
+          "name": "Saad Mazher",
+          "url": "https://open.spotify.com/artist/090ZjnRapPoPKa9gA2etv3"
+        }
+      ],
+      "duration_ms": 207446,
+      "name": "Dheemi Aanch",
+      "url": "https://open.spotify.com/track/5Ql35zf8NjYMwsrGWVAjfj"
     },
     {
       "added_at": "2026-11-20 03:00:27",
@@ -1675,26 +1675,6 @@
     {
       "added_at": "2026-11-09 10:27:06",
       "album": {
-        "name": "Yaad",
-        "url": "https://open.spotify.com/album/6YPBmJB5OIpXS70rGkb3Em"
-      },
-      "artists": [
-        {
-          "name": "Saif Altaf",
-          "url": "https://open.spotify.com/artist/2dIHcU5M4hH1kv6xthhqnV"
-        },
-        {
-          "name": "Seventean",
-          "url": "https://open.spotify.com/artist/1KbWZUNoYa35zBcd7LjbRd"
-        }
-      ],
-      "duration_ms": 244904,
-      "name": "Yaad",
-      "url": "https://open.spotify.com/track/5kYKr0SBl3Spu87eaSNuKx"
-    },
-    {
-      "added_at": "2026-11-09 10:27:06",
-      "album": {
         "name": "Qurbat",
         "url": "https://open.spotify.com/album/39HewAiYxekhkTFR57PfL8"
       },
@@ -1711,6 +1691,26 @@
       "duration_ms": 252972,
       "name": "Qurbat",
       "url": "https://open.spotify.com/track/4kyNBd3xzj13woPJTqIGRN"
+    },
+    {
+      "added_at": "2026-11-09 10:27:06",
+      "album": {
+        "name": "Yaad",
+        "url": "https://open.spotify.com/album/6YPBmJB5OIpXS70rGkb3Em"
+      },
+      "artists": [
+        {
+          "name": "Saif Altaf",
+          "url": "https://open.spotify.com/artist/2dIHcU5M4hH1kv6xthhqnV"
+        },
+        {
+          "name": "Seventean",
+          "url": "https://open.spotify.com/artist/1KbWZUNoYa35zBcd7LjbRd"
+        }
+      ],
+      "duration_ms": 244904,
+      "name": "Yaad",
+      "url": "https://open.spotify.com/track/5kYKr0SBl3Spu87eaSNuKx"
     },
     {
       "added_at": "2026-11-13 02:00:33",
@@ -1815,22 +1815,6 @@
     {
       "added_at": "2026-11-13 02:00:33",
       "album": {
-        "name": "Hawayien",
-        "url": "https://open.spotify.com/album/3yAkZ1ePPa0asfHZHzPk7o"
-      },
-      "artists": [
-        {
-          "name": "Faraz Nayyer",
-          "url": "https://open.spotify.com/artist/3sM6BUkQaey5yYQHOtihhc"
-        }
-      ],
-      "duration_ms": 126750,
-      "name": "Hawayien",
-      "url": "https://open.spotify.com/track/6WaAN57RhalalulMYzC0QA"
-    },
-    {
-      "added_at": "2026-11-13 02:00:33",
-      "album": {
         "name": "Tuuu",
         "url": "https://open.spotify.com/album/0zTPLlrV6QrnZR9gSLF3QI"
       },
@@ -1843,6 +1827,22 @@
       "duration_ms": 196397,
       "name": "Tuuu",
       "url": "https://open.spotify.com/track/19WHtNUoVQuu4zOMBckVrz"
+    },
+    {
+      "added_at": "2026-11-13 02:00:33",
+      "album": {
+        "name": "Hawayien",
+        "url": "https://open.spotify.com/album/3yAkZ1ePPa0asfHZHzPk7o"
+      },
+      "artists": [
+        {
+          "name": "Faraz Nayyer",
+          "url": "https://open.spotify.com/artist/3sM6BUkQaey5yYQHOtihhc"
+        }
+      ],
+      "duration_ms": 126750,
+      "name": "Hawayien",
+      "url": "https://open.spotify.com/track/6WaAN57RhalalulMYzC0QA"
     },
     {
       "added_at": "2026-11-20 03:00:27",

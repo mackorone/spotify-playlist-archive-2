@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 
 > The newest r&b drops, every week\. Cover: 6LACK
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,121,980 likes - 250 songs - 13 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,121,976 likes - 250 songs - 13 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -259,4 +259,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 | 249 | [Eugene](https://open.spotify.com/track/7qmkXF08ElAFoN7Wrn3FW1) | [Nao](https://open.spotify.com/artist/7aFTOGFDEqDtJUCziLVsVC) | [Eugene / Save The World](https://open.spotify.com/album/6Dusr0zMg57KbTwHFapiQj) | 2:45 |
 | 250 | [Leave Me Alone](https://open.spotify.com/track/5UWypDFke2swJxdSJ6mdkq) | [Ari Lennox](https://open.spotify.com/artist/1vaQ6v3pOFxAIrFoPrAcom) | [Vacancy: Late Checkout](https://open.spotify.com/album/62NrsYBeDNa4r9FvGuwbVw) | 2:35 |
 
-Snapshot ID: `AAAAADVAxTQP7pEDvpFNPS75SUT/LUcU`
+Snapshot ID: `AAAAAKTbNcz3pugnDrDMnpfP0BODOAnn`

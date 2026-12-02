@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTiVLKoHQ1yC.md) - [plain]
 
 > Come alive with this progressive & melodic house selection.
 
-[Spotify](https://open.spotify.com/user/spotify) - 265,819 likes - 59 songs - 3 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 265,867 likes - 59 songs - 3 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -65,7 +65,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTiVLKoHQ1yC.md) - [plain]
 | 55 | [Stay With Me](https://open.spotify.com/track/6PlJmtSZG9AE1asoYt2BXu) | [Agents Of Time](https://open.spotify.com/artist/6Jbyd4qzEtbFtswZP1o6Ht), [Darla Jade](https://open.spotify.com/artist/615ZycClQL8KQ8qzZiuP8T) | [Stay With Me](https://open.spotify.com/album/0bsw6pMyquYTDMVO4BjV4e) | 3:21 |
 | 56 | [Forgive Them](https://open.spotify.com/track/243FH8uZwrSMpQqEuoPjJ2) | [Deeparture](https://open.spotify.com/artist/77jpUdhY3sur4mrNURonho), [Lazarusman](https://open.spotify.com/artist/4Sh3sUk5Pq69gqPHT89aCc) | [City Reverie](https://open.spotify.com/album/0yCosyR8w4qAwmCpbYMYh4) | 3:32 |
 | 57 | [I'm On My Way](https://open.spotify.com/track/41mux6XUTiOdDnlk0UFo9Y) | [anamē](https://open.spotify.com/artist/3sZvCZHU2V2idOYyUl3fBi), [Elmar](https://open.spotify.com/artist/7EHz93VYnMoRUKt46XUnom) | [I'm On My Way](https://open.spotify.com/album/1PmoRrq9lPAVg7uDGOWyX7) | 3:27 |
-| 58 | [Three](https://open.spotify.com/track/2b0xpf2dOP8qsRPAAEOHcw) | [Mahmut Orhan](https://open.spotify.com/artist/3t8WiyalpvnB9AObcMufiE), [Felix Raphael](https://open.spotify.com/artist/4nknUpUYu4baxWwkunq81Z) | [Three](https://open.spotify.com/album/3rRRiDr7Z47Lv2DTZRIuGV) | 2:59 |
-| 59 | [I Never Want This To End](https://open.spotify.com/track/6UM6c1Ehi4AWYwJbuynuTe) | [Amy Wiles](https://open.spotify.com/artist/4ztolv1NbTfNxSjS1EgtOX) | [I Never Want This To End EP](https://open.spotify.com/album/1MUzPLuWVEHUBQo9O7i6Nw) | 2:58 |
+| 58 | [I Never Want This To End](https://open.spotify.com/track/6UM6c1Ehi4AWYwJbuynuTe) | [Amy Wiles](https://open.spotify.com/artist/4ztolv1NbTfNxSjS1EgtOX) | [I Never Want This To End EP](https://open.spotify.com/album/1MUzPLuWVEHUBQo9O7i6Nw) | 2:58 |
+| 59 | [Three](https://open.spotify.com/track/2b0xpf2dOP8qsRPAAEOHcw) | [Mahmut Orhan](https://open.spotify.com/artist/3t8WiyalpvnB9AObcMufiE), [Felix Raphael](https://open.spotify.com/artist/4nknUpUYu4baxWwkunq81Z) | [Three](https://open.spotify.com/album/3rRRiDr7Z47Lv2DTZRIuGV) | 2:59 |
 
-Snapshot ID: `AAAAAF53LhGZ7KoezncN6tYYK4dnKw11`
+Snapshot ID: `AAAAAAiMfhZcAIseq0yMNML9owjZeLqv`

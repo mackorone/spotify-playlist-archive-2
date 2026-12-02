@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2zhLcnFr1qI.md) - [plain]
 
 > Baby, it's cold outside 🎁🌲 here's some festive EDM to keep warm!
 
-[Spotify](https://open.spotify.com/user/spotify) - 90,497 likes - 110 songs - 5 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 90,790 likes - 110 songs - 5 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2zhLcnFr1qI.md) - [plain]
 | 13 | [Santa is a DJ](https://open.spotify.com/track/5NqNZW52JViBdq6qySq2nq) | [chy deep](https://open.spotify.com/artist/3Rgn1N6FniSgfTz9sqnuXp) | [Santa is a DJ](https://open.spotify.com/album/3B7supMx2ocq11Mv7KVt9q) | 2:45 |
 | 14 | [Santa On The Guestlist](https://open.spotify.com/track/1XztD7tmn8KMoXb9AVBUV6) | [Gammer](https://open.spotify.com/artist/5nd7jnne7zbsV2J5jBKNOY), [GRAN CHICO MALOSITO](https://open.spotify.com/artist/2do72n0tRnnMLCSLtxNxz2) | [Santa On The Guestlist](https://open.spotify.com/album/1jNhgKQORrpjtSEx7Gbafi) | 2:23 |
 | 15 | [Adeste Fideles](https://open.spotify.com/track/3ufwBsrEH7Tg0ojkPTMKMc) | [Sonny Wern](https://open.spotify.com/artist/2m8ROV7jEwm66LBxUNhUMt), [SMVGGLERS](https://open.spotify.com/artist/05TBQxRfomIdi2xJWLgQoM), [Shibui](https://open.spotify.com/artist/3DgZk9TPxWee4QgbRpKGF4) | [Adeste Fideles](https://open.spotify.com/album/1InCbTTa3j95HwmGnIeTn4) | 2:01 |
-| 16 | [Merry Christmas Everyone](https://open.spotify.com/track/4L87Y4Eo5kyYZ3J2odyUEJ) | [VIZE](https://open.spotify.com/artist/09agIJMxCD2k87ys9Al0f0), [Leony](https://open.spotify.com/artist/2NpPlwwDVYR5dIj0F31EcC) | [Merry Christmas Everyone](https://open.spotify.com/album/2zevqdtw3BNaySrejjLyLE) | 2:37 |
+| 16 | [Merry Christmas Everyone](https://open.spotify.com/track/4L87Y4Eo5kyYZ3J2odyUEJ) | [Leony](https://open.spotify.com/artist/2NpPlwwDVYR5dIj0F31EcC), [VIZE](https://open.spotify.com/artist/09agIJMxCD2k87ys9Al0f0) | [Merry Christmas Everyone](https://open.spotify.com/album/2zevqdtw3BNaySrejjLyLE) | 2:37 |
 | 17 | [2000 Miles](https://open.spotify.com/track/4cWtN0lmAcSA8yBmvLAuzL) | [Anna Yvette](https://open.spotify.com/artist/2Ndq6RparrhEoceel7LC4Z) | [2000 Miles](https://open.spotify.com/album/30Z3lG7m6vW5RukgAEhb1B) | 4:24 |
 | 18 | [Joy to the World \- Celebration Mix Edit](https://open.spotify.com/track/1cvkEPAvNxXnDK8HF8PBOK) | [Mariah Carey](https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ) | [Joy To The World EP](https://open.spotify.com/album/0wVpSrJqvOt3fZfxsrnVQO) | 3:22 |
 | 19 | [Wonderful Dream \(Holidays Are Coming\)](https://open.spotify.com/track/3WsfhhR9TVsKSqMrZ3IvnQ) | [Blasterjaxx](https://open.spotify.com/artist/37awA8DFCAnCCL7aqYbDnD) | [Wonderful Dream \(Holidays Are Coming\)](https://open.spotify.com/album/0mnIK0Tf21KgSsqrEpYz1R) | 2:43 |
@@ -119,4 +119,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2zhLcnFr1qI.md) - [plain]
 | 109 | [Christmas Trees](https://open.spotify.com/track/5QfF5xitFXtiqLBS3vdRkx) | [Major Lazer](https://open.spotify.com/artist/738wLrAtLtCtFOLvQBXOXp), [Protoje](https://open.spotify.com/artist/7BGR8y1VZAWK2oR4zD9COr) | [A Very Decent Christmas 4](https://open.spotify.com/album/71MKwZhqUkB1LRIYjgKH4g) | 3:13 |
 | 110 | [Winter Wonderland ^Bsiide](https://open.spotify.com/track/3o61WoISh2MzY6FDB3G5ZE) | [LöKii](https://open.spotify.com/artist/2RDXcxQgmEyomb2g9SERuf) | [Winter Wonderland ^Bsiide](https://open.spotify.com/album/6pcKxl4tKNedCa0n5jmJ3a) | 2:58 |
 
-Snapshot ID: `AAAAANeSwhJTW/i9qbrF71QrVHveDwow`
+Snapshot ID: `AAAAAA9ikDJEY4nNJcloVbUk2TpEDglX`

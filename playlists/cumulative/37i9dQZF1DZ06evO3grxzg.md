@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-168 songs - 9 hr 1 min
+169 songs - 9 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -171,9 +171,10 @@
 | [XT4S1S](https://open.spotify.com/track/7dMTCS9BLzBqYTlAuHP8TM) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [XT4S1S](https://open.spotify.com/album/2SGONYwprYHZruYFhQYiFC) | 3:39 | 2023-03-19 | 2026-04-02 |
 | [XT4S1S](https://open.spotify.com/track/0vkqzNEFLiOPmY1FKWBlST) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Química Del Perreo Vol\. 3](https://open.spotify.com/album/34O8ubVgnX0GWaSdpZ2wqy) | 3:39 | 2026-11-27 |  |
 | [XT4S1S](https://open.spotify.com/track/3snQoH7rfd9ho1sejpFeJ1) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [CHILDSTAR](https://open.spotify.com/album/7HgMhV3EUrhCvEWgwNzdYH) | 3:39 | 2024-10-23 | 2026-02-25 |
-| [Yo Soy Tu Amigo Fiel](https://open.spotify.com/track/5yya5hjetMAPzRtZH7hytU) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB), [Aleks Syntek](https://open.spotify.com/artist/0r8toju2ecKaVtItkzAnNi) | [Yo Soy Tu Amigo Fiel](https://open.spotify.com/album/0TykxykA5BGj2wfR9IleCv) | 3:03 | 2026-11-20 |  |
+| [Yo Soy Tu Amigo Fiel](https://open.spotify.com/track/5yya5hjetMAPzRtZH7hytU) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB), [Aleks Syntek](https://open.spotify.com/artist/0r8toju2ecKaVtItkzAnNi) | [Yo Soy Tu Amigo Fiel](https://open.spotify.com/album/0TykxykA5BGj2wfR9IleCv) | 3:03 | 2026-11-20 | 2026-12-02 |
 | [Yo Soy Tu Amigo Fiel](https://open.spotify.com/track/7nWhw9snsn5PLstV1Wz7Qm) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB), [Aleks Syntek](https://open.spotify.com/artist/0r8toju2ecKaVtItkzAnNi) | [Yo Soy Tu Amigo Fiel](https://open.spotify.com/album/30qjYHHwMXn7fiUKJcEwYn) | 3:03 | 2026-04-02 | 2026-05-17 |
 | [¿Dónde Estabas Tú?](https://open.spotify.com/track/1PyINqIUN9HFVrmhBACtBz) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [¿Dónde Estabas Tú?](https://open.spotify.com/album/4Zh7uV38M1p6v2JdS8lUA2) | 4:04 | 2023-03-19 | 2026-04-09 |
+| [¿Dónde Estabas Tú?](https://open.spotify.com/track/6WiX2LOrtQIguRV4E65XxM) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Time to relax and coffee](https://open.spotify.com/album/1KTRu0TJU0AyRdINq9dTjV) | 4:04 | 2026-12-02 |  |
 | [¿Dónde Estabas Tú?](https://open.spotify.com/track/6v3FguYgfdASLOemDk8xaY) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Cena Musical Latina](https://open.spotify.com/album/1aLDb3B09PoafsgPxy6sNb) | 4:04 | 2026-05-28 | 2026-08-01 |
 | [¿Que Se Sentirá Tener Mamá?](https://open.spotify.com/track/4ecnJhOVl6PTm351CJmSrZ) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [AmyLla Niña De La Mochila Azul Vol.2](https://open.spotify.com/album/0NuxVwqO5z5khKtDgS2EdW) | 2:57 | 2026-05-15 |  |
 

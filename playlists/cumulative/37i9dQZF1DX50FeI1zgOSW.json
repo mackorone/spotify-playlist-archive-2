@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2023-05-19",
-  "description": "Featuring up-and-coming Tamil artists from the Indie scene\nCover : Sai Prashob",
-  "name": "RADAR Tamil",
+  "description": "The top rotated Tamil Indie songs of the year\nCover : Siri Xander",
+  "name": "Best of RADAR Tamil 2026",
   "tracks": [
     {
       "album": {
@@ -20,7 +20,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 206097,
       "name": "17 Vayasula",
       "url": "https://open.spotify.com/track/7HzjBwcNJqN4PRpjQsCQYb"
@@ -50,9 +50,9 @@
       ],
       "date_added": "2026-02-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-09",
+      "date_removed": null,
       "duration_ms": 204201,
-      "name": "20 to 80 (Swan IndieTunes)",
+      "name": "20 to 80 - Swan IndieTunes",
       "url": "https://open.spotify.com/track/4EWzs0QjsVai4DKGX6we4z"
     },
     {
@@ -160,7 +160,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 73043,
       "name": "Aaku Paaku (Love Version) - From \"Think Indie\"",
       "url": "https://open.spotify.com/track/4LRN40S7ut2cdSyVKByq6i"
@@ -182,7 +182,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 186000,
       "name": "Aaley Aaley",
       "url": "https://open.spotify.com/track/1mgNWa6XeVeaJkPz7xuBZP"
@@ -310,7 +310,7 @@
       ],
       "date_added": "2026-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 267500,
       "name": "Aathadi",
       "url": "https://open.spotify.com/track/3EzGEMuDVJF8pxbWnNJWNx"
@@ -370,7 +370,7 @@
       ],
       "date_added": "2026-06-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 223914,
       "name": "ACAPELLA SAMBAA",
       "url": "https://open.spotify.com/track/0mkw6W14pYkRTvnbQnr52z"
@@ -586,7 +586,7 @@
       ],
       "date_added": "2026-04-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-22",
+      "date_removed": null,
       "duration_ms": 254276,
       "name": "Adiye Azhage",
       "url": "https://open.spotify.com/track/3c9btVWeQwlR9tfRZPZDRH"
@@ -668,7 +668,7 @@
       ],
       "date_added": "2026-01-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-10",
+      "date_removed": null,
       "duration_ms": 182758,
       "name": "AI Sundari",
       "url": "https://open.spotify.com/track/2Eycs9II5o2z0fSlvS9rQd"
@@ -760,7 +760,7 @@
       ],
       "date_added": "2026-08-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 164727,
       "name": "Alamaga",
       "url": "https://open.spotify.com/track/0sY0NaygYG4ZIePsWLbW4G"
@@ -1208,7 +1208,7 @@
       ],
       "date_added": "2026-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 192512,
       "name": "Anu Anuvai",
       "url": "https://open.spotify.com/track/7rsNofmYWP8dRnHAulqs1c"
@@ -1274,7 +1274,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 249000,
       "name": "Artha Jamam",
       "url": "https://open.spotify.com/track/3YrQR9d2DVwtbedlIyZhH6"
@@ -1790,7 +1790,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 227980,
       "name": "Baby Keebi",
       "url": "https://open.spotify.com/track/5jsl8CDJidHMadEfOrALjB"
@@ -2250,7 +2250,7 @@
       ],
       "date_added": "2026-02-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-11",
+      "date_removed": null,
       "duration_ms": 234294,
       "name": "Broken Star (From \"Loopd\")",
       "url": "https://open.spotify.com/track/0hIgpTZOcfxex9i1xW7prm"
@@ -2777,6 +2777,32 @@
     },
     {
       "album": {
+        "name": "Decadence",
+        "url": "https://open.spotify.com/album/6uycoaHFBXYCwVDwEXT52l"
+      },
+      "artists": [
+        {
+          "name": "Rukhsar Bandhukia",
+          "url": "https://open.spotify.com/artist/7fbLHUFs78wFd4KxpQB1vC"
+        },
+        {
+          "name": "MC Sanna",
+          "url": "https://open.spotify.com/artist/79U8u5jWzt6NFUlwgMMGT0"
+        },
+        {
+          "name": "Mann Taneja",
+          "url": "https://open.spotify.com/artist/4nrzV0KNK93wplq40UzfkW"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190838,
+      "name": "Decadence",
+      "url": "https://open.spotify.com/track/5g2msNAqyDsCrbl4k8VFY4"
+    },
+    {
+      "album": {
         "name": "Destination Jaffna",
         "url": "https://open.spotify.com/album/1Y5iSPqCC9PtHBFK260axX"
       },
@@ -2804,6 +2830,24 @@
       "duration_ms": 275178,
       "name": "Destination Jaffna",
       "url": "https://open.spotify.com/track/61yCcXrcPPsoOrmCWahK9m"
+    },
+    {
+      "album": {
+        "name": "Devaloka Sundari",
+        "url": "https://open.spotify.com/album/2EEGCF3SlnE8Ce7ZrmW0YI"
+      },
+      "artists": [
+        {
+          "name": "Siri Xander",
+          "url": "https://open.spotify.com/artist/1YN9DIwQxOUnAzfgOWWiNR"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151578,
+      "name": "Devaloka Sundari",
+      "url": "https://open.spotify.com/track/3bvwQ8ProCCS0DdkzxoNLL"
     },
     {
       "album": {
@@ -3208,7 +3252,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 207906,
       "name": "Dubbuku Dubakuru",
       "url": "https://open.spotify.com/track/2vRnCXR37fbbUhrIfFOweD"
@@ -3230,7 +3274,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 144800,
       "name": "Dumpapa",
       "url": "https://open.spotify.com/track/29hRTF2McBiRPU5Vp1EpPU"
@@ -3358,7 +3402,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 178333,
       "name": "Ellam Pochu Da",
       "url": "https://open.spotify.com/track/65SwdszQPvOwTjEdvYsO7p"
@@ -3424,7 +3468,7 @@
       ],
       "date_added": "2026-08-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 245877,
       "name": "En Baby",
       "url": "https://open.spotify.com/track/5p2ltxED87SMocGRPfyga8"
@@ -3508,7 +3552,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 246857,
       "name": "En Kadhali",
       "url": "https://open.spotify.com/track/22G7gaLarS2lmRJzO7tHcT"
@@ -3530,7 +3574,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 159917,
       "name": "En Kangal",
       "url": "https://open.spotify.com/track/36GchciU08GChUGKHy5ZnU"
@@ -3702,7 +3746,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 231750,
       "name": "Enakena Ne",
       "url": "https://open.spotify.com/track/6bTrd4zfL4Z3TWvcBhc70Y"
@@ -3724,7 +3768,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 184112,
       "name": "Enakkena Oru Mazhaikkaalam",
       "url": "https://open.spotify.com/track/7etV4j8nbVmYOZiLYTkVwH"
@@ -4026,7 +4070,7 @@
       ],
       "date_added": "2026-04-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-22",
+      "date_removed": null,
       "duration_ms": 175384,
       "name": "Ey Pulla",
       "url": "https://open.spotify.com/track/1A81vwNeY6ghuNo6llNePU"
@@ -4074,7 +4118,7 @@
       ],
       "date_added": "2026-06-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 162666,
       "name": "First Vibe",
       "url": "https://open.spotify.com/track/1HcyB26LTKPBOU35vFuLm1"
@@ -4110,7 +4154,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 230181,
       "name": "FOREVER",
       "url": "https://open.spotify.com/track/44J7TPAEq8ArH4JpHh3CcA"
@@ -4258,7 +4302,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 153088,
       "name": "Gopalu Goindha",
       "url": "https://open.spotify.com/track/4x0N2YPWWSYaS1EGrM99TC"
@@ -4416,7 +4460,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-18",
+      "date_removed": null,
       "duration_ms": 225000,
       "name": "Hey Mudhal Siripey",
       "url": "https://open.spotify.com/track/1PnQX3EVZHLRaNJocpeUwY"
@@ -4504,7 +4548,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 177441,
       "name": "High Court",
       "url": "https://open.spotify.com/track/0RcQw5LcuGL85XDd4MZX46"
@@ -4622,7 +4666,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 230126,
       "name": "Husky Dusky",
       "url": "https://open.spotify.com/track/6a39b7ysisF42OBCnLwf3r"
@@ -5004,7 +5048,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 151680,
       "name": "Immy Gimmy",
       "url": "https://open.spotify.com/track/2Vvv7DwO5CQ4HMKeWF1FzG"
@@ -5106,7 +5150,7 @@
       ],
       "date_added": "2026-06-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-13",
+      "date_removed": null,
       "duration_ms": 169117,
       "name": "IOIO",
       "url": "https://open.spotify.com/track/0ye9i27scMk0GBlbGJEVjJ"
@@ -5622,6 +5666,24 @@
     {
       "album": {
         "name": "Kaadhal Oonjal",
+        "url": "https://open.spotify.com/album/4jHwJNMS8lBv8r8rNqu5V6"
+      },
+      "artists": [
+        {
+          "name": "Siri Xander",
+          "url": "https://open.spotify.com/artist/1YN9DIwQxOUnAzfgOWWiNR"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147428,
+      "name": "Kaadhal Oonjal",
+      "url": "https://open.spotify.com/track/4Wk6MA3JEB7ap30d0NLocf"
+    },
+    {
+      "album": {
+        "name": "Kaadhal Oonjal",
         "url": "https://open.spotify.com/album/1RyifnqlJGF7oXbVMt4Xqd"
       },
       "artists": [
@@ -5838,7 +5900,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 174767,
       "name": "Kaalu Kollusu",
       "url": "https://open.spotify.com/track/1XMzDY0xv0hqzinKTb7PoA"
@@ -5948,7 +6010,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 139111,
       "name": "Kaathirupen",
       "url": "https://open.spotify.com/track/2mmIDckW7Q0eSCdkgBZgvf"
@@ -6132,7 +6194,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 211017,
       "name": "Kadaloram",
       "url": "https://open.spotify.com/track/1mf8GPpdVh8477VbutgIOE"
@@ -6620,7 +6682,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 194295,
       "name": "Kadhali",
       "url": "https://open.spotify.com/track/3HKnrd56ymiij3smSjsRoF"
@@ -6870,7 +6932,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 277333,
       "name": "Kanave",
       "url": "https://open.spotify.com/track/0aOcwV1NQhx2AKWXpPaNGa"
@@ -7206,7 +7268,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 200943,
       "name": "Kannaale",
       "url": "https://open.spotify.com/track/4n9zZCRGvyOoosqQ44DdWw"
@@ -7352,7 +7414,7 @@
       ],
       "date_added": "2026-02-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-18",
+      "date_removed": null,
       "duration_ms": 193333,
       "name": "Kannala Thakatha",
       "url": "https://open.spotify.com/track/3cCGoJrXV5LAS2uuV8CvEh"
@@ -7476,7 +7538,7 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-25",
+      "date_removed": null,
       "duration_ms": 211898,
       "name": "Kannoram",
       "url": "https://open.spotify.com/track/3CeppWNvyYTfNkq1WpDMXO"
@@ -7962,7 +8024,7 @@
       ],
       "date_added": "2026-08-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 204000,
       "name": "Ketta Vibe",
       "url": "https://open.spotify.com/track/7wLdzJrBiHLTXzU9dqKlY4"
@@ -7992,7 +8054,7 @@
       ],
       "date_added": "2026-01-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-24",
+      "date_removed": null,
       "duration_ms": 205338,
       "name": "Kirukku",
       "url": "https://open.spotify.com/track/0iZUiq8mtUOhwASlfdnCxL"
@@ -8240,7 +8302,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 177662,
       "name": "Kutty Ulagam",
       "url": "https://open.spotify.com/track/5PuWh6Eh9csA6lewCQ9CoO"
@@ -8288,7 +8350,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 248000,
       "name": "Lakhs of Kisses",
       "url": "https://open.spotify.com/track/3xOva2NHv8cXA7zu6AaQdC"
@@ -8592,7 +8654,7 @@
       ],
       "date_added": "2025-11-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-09",
+      "date_removed": null,
       "duration_ms": 163636,
       "name": "Maara Makka - From \"Think Indie\"",
       "url": "https://open.spotify.com/track/13TxDpBIVafb5iAKXaO6IG"
@@ -8662,7 +8724,7 @@
       ],
       "date_added": "2026-02-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-20",
+      "date_removed": null,
       "duration_ms": 176341,
       "name": "Maayam Neeyadi",
       "url": "https://open.spotify.com/track/6dEDlp5g1WaebGKI3K3IGH"
@@ -8908,7 +8970,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 194285,
       "name": "Malare Unnai Kaana (A Cappella)",
       "url": "https://open.spotify.com/track/1memLus2OlpRwDDRbuZB8f"
@@ -8984,7 +9046,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 144633,
       "name": "Mama Balayya (ReinKarnation)",
       "url": "https://open.spotify.com/track/3qr1r1ftRJB254AbJuVFKS"
@@ -9028,7 +9090,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 191432,
       "name": "MANADHAI MAYAKKUM MALARE",
       "url": "https://open.spotify.com/track/7n4Jk0v9qdxkhCP6CWEOio"
@@ -9082,7 +9144,7 @@
       ],
       "date_added": "2026-03-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-10",
+      "date_removed": null,
       "duration_ms": 146000,
       "name": "Maname",
       "url": "https://open.spotify.com/track/1dhe3PICallkMWr9098yzp"
@@ -9394,7 +9456,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 184500,
       "name": "Marakka Thonudh\u00e9",
       "url": "https://open.spotify.com/track/43Wv0rkvjqxh6mOrbZyD4i"
@@ -9478,7 +9540,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 209580,
       "name": "MAYAKAMA",
       "url": "https://open.spotify.com/track/3HUBdnP13iIzMAT92kKmQ3"
@@ -9508,7 +9570,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 183000,
       "name": "Mayakaran (Tamil)",
       "url": "https://open.spotify.com/track/1yTDrGo2n2PizWQ3oHUZI5"
@@ -10140,7 +10202,7 @@
       ],
       "date_added": "2026-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 253272,
       "name": "Mudhal Kaadhal Mazhaiye",
       "url": "https://open.spotify.com/track/6YhxNJfx2PluibGhw8CND2"
@@ -10228,7 +10290,7 @@
       ],
       "date_added": "2026-02-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-27",
+      "date_removed": null,
       "duration_ms": 162461,
       "name": "Mudhal Murai",
       "url": "https://open.spotify.com/track/4OviPeDTY1Vpms9qSF0HK5"
@@ -10550,7 +10612,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 181997,
       "name": "Naan Paravaiyaa",
       "url": "https://open.spotify.com/track/1rsAhmpcarVGLfNJ6WtiE4"
@@ -10908,7 +10970,7 @@
       ],
       "date_added": "2026-05-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-13",
+      "date_removed": null,
       "duration_ms": 219434,
       "name": "Needhaana",
       "url": "https://open.spotify.com/track/3289Oo8ShsetMCZ7RK4gxG"
@@ -10996,7 +11058,7 @@
       ],
       "date_added": "2026-01-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-16",
+      "date_removed": null,
       "duration_ms": 179095,
       "name": "NEERODA",
       "url": "https://open.spotify.com/track/5g1bOJVsi8SbCy7aNMTlip"
@@ -11164,7 +11226,7 @@
       ],
       "date_added": "2026-01-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-10",
+      "date_removed": null,
       "duration_ms": 183833,
       "name": "Neeyedhan",
       "url": "https://open.spotify.com/track/7aRSrkljTz3xMzkrsBacYL"
@@ -11216,7 +11278,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 259320,
       "name": "Neeyum Naanum",
       "url": "https://open.spotify.com/track/5GfLlX8UhK0UKKiXZxvC6Z"
@@ -11304,7 +11366,7 @@
       ],
       "date_added": "2026-08-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 223608,
       "name": "Nenje Vaa",
       "url": "https://open.spotify.com/track/568DulJMpNIPaTJ52erPEZ"
@@ -11384,7 +11446,7 @@
       ],
       "date_added": "2026-08-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 202846,
       "name": "Neram Aachu",
       "url": "https://open.spotify.com/track/4lOgdJRrulT7XnRNapmXyX"
@@ -11410,7 +11472,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 201857,
       "name": "Neram Ilaa Radhai",
       "url": "https://open.spotify.com/track/23ncGHyB0DXrczXgsGZFho"
@@ -11494,7 +11556,7 @@
       ],
       "date_added": "2026-03-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-04",
+      "date_removed": null,
       "duration_ms": 169437,
       "name": "Nikkath\u00e9",
       "url": "https://open.spotify.com/track/4TLjttDPZsTzPe2KLtngtl"
@@ -11626,7 +11688,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 276650,
       "name": "Ninaivil Nee",
       "url": "https://open.spotify.com/track/72EWOqw8ktXdw72glUdNoO"
@@ -11696,7 +11758,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 154071,
       "name": "Ninja",
       "url": "https://open.spotify.com/track/6YQxeX90hgVCHSj0ON3px8"
@@ -11946,7 +12008,7 @@
       ],
       "date_added": "2025-11-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-09",
+      "date_removed": null,
       "duration_ms": 276645,
       "name": "Oh My Baby",
       "url": "https://open.spotify.com/track/6ZEz7w3tmInPP7WlK9C1wB"
@@ -11968,7 +12030,7 @@
       ],
       "date_added": "2026-04-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-19",
+      "date_removed": null,
       "duration_ms": 192396,
       "name": "Oh My Faahh!",
       "url": "https://open.spotify.com/track/5ulozItll1NPmEcxCfJQm6"
@@ -12088,7 +12150,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 208499,
       "name": "On Kanna Vachi",
       "url": "https://open.spotify.com/track/5gQ8TcvVGGMLrcUsJmN6v3"
@@ -12158,7 +12220,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 192724,
       "name": "Ondrai Serum",
       "url": "https://open.spotify.com/track/6OpkuROE3ZVzyOcRSzlDCS"
@@ -12210,7 +12272,7 @@
       ],
       "date_added": "2026-08-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 191538,
       "name": "Onna Moona",
       "url": "https://open.spotify.com/track/3sAbIVkaUbUekxl8oWkmUo"
@@ -12352,7 +12414,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 164000,
       "name": "ORRREY NOTE LA",
       "url": "https://open.spotify.com/track/5LwkYPopy5MkFJN7qUesI8"
@@ -12418,7 +12480,7 @@
       ],
       "date_added": "2025-11-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-09",
+      "date_removed": null,
       "duration_ms": 148871,
       "name": "Oru Paarva",
       "url": "https://open.spotify.com/track/4UarzRIkmA6JsE8PfTYxWI"
@@ -12646,7 +12708,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 216425,
       "name": "Ottaa Kili",
       "url": "https://open.spotify.com/track/4r7O9WhyMeDJ7RGEoCYpei"
@@ -12722,7 +12784,7 @@
       ],
       "date_added": "2026-06-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 193720,
       "name": "Paadha Poora Mullana",
       "url": "https://open.spotify.com/track/3Y9vPRgjzU583wVV90KS1R"
@@ -12788,7 +12850,7 @@
       ],
       "date_added": "2026-01-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-10",
+      "date_removed": null,
       "duration_ms": 192984,
       "name": "Paatha Edathila",
       "url": "https://open.spotify.com/track/1CaDbj95jdxRh0Tl0CXPDQ"
@@ -12932,7 +12994,7 @@
       ],
       "date_added": "2026-02-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-10",
+      "date_removed": null,
       "duration_ms": 176142,
       "name": "Papi",
       "url": "https://open.spotify.com/track/2gVjphCX0tnUTUkOkUbmOD"
@@ -13052,7 +13114,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 233878,
       "name": "Pat Pat",
       "url": "https://open.spotify.com/track/1Gbec1g7yZgEbn32eIFSCS"
@@ -13466,7 +13528,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 175609,
       "name": "Podhaadho?",
       "url": "https://open.spotify.com/track/38uon1nYNzQelci58PtnMp"
@@ -13698,7 +13760,7 @@
       ],
       "date_added": "2026-08-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 196000,
       "name": "Pona Pottum",
       "url": "https://open.spotify.com/track/4Aiha3P8OtqKaEvWzVg2eK"
@@ -13812,7 +13874,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 203893,
       "name": "Pookie Ponnamma",
       "url": "https://open.spotify.com/track/1P7OITHvKuprWBsbV2yDHM"
@@ -13838,7 +13900,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 194181,
       "name": "Poomadhi - From \u201cJamuna\u201d",
       "url": "https://open.spotify.com/track/0myoV8lmd4TLW2JngK5ios"
@@ -13856,7 +13918,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 152000,
       "name": "Poongkuzhali",
       "url": "https://open.spotify.com/track/6KZBXAezWI5Ck53bGUkJSC"
@@ -13992,7 +14054,7 @@
       ],
       "date_added": "2026-07-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 176153,
       "name": "Pudhu Pudhu Payaname",
       "url": "https://open.spotify.com/track/4UTWmbqELwp7zUugvpylA6"
@@ -14702,7 +14764,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-07",
+      "date_removed": null,
       "duration_ms": 160714,
       "name": "Sandaali",
       "url": "https://open.spotify.com/track/2RhsDyaoFoLOZ16NS0ItO5"
@@ -14750,7 +14812,7 @@
       ],
       "date_added": "2026-02-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-11",
+      "date_removed": null,
       "duration_ms": 177000,
       "name": "Sattaiyila Button Illa - From \"Think Indie\"",
       "url": "https://open.spotify.com/track/1TQN8q2X6dS3RXrnoxfFpA"
@@ -14808,7 +14870,7 @@
       ],
       "date_added": "2026-08-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 229169,
       "name": "Senbagapoo",
       "url": "https://open.spotify.com/track/0JTvJFBVPrSsqnKdyY1f8P"
@@ -14834,7 +14896,7 @@
       ],
       "date_added": "2026-03-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-17",
+      "date_removed": null,
       "duration_ms": 182880,
       "name": "Senthaamarai",
       "url": "https://open.spotify.com/track/7zsvcAEcBiGaFafBeMXC0e"
@@ -14874,7 +14936,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 226329,
       "name": "Seruppa Kaanom",
       "url": "https://open.spotify.com/track/5aIc4lWWlx3YcPy3dCz7FO"
@@ -15086,7 +15148,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 234433,
       "name": "Sillakku Sirukki",
       "url": "https://open.spotify.com/track/3yo6nlOUqnL1lL0VQdJzzL"
@@ -15126,7 +15188,7 @@
       ],
       "date_added": "2026-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 208500,
       "name": "Silukku Vedi",
       "url": "https://open.spotify.com/track/7n7Rv9JoxdUU1CgLXH5VBO"
@@ -15162,7 +15224,7 @@
       ],
       "date_added": "2025-10-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-25",
+      "date_removed": null,
       "duration_ms": 233037,
       "name": "Singa Paadhai",
       "url": "https://open.spotify.com/track/6MnIJvDd4IohMAc1HvyBay"
@@ -15250,7 +15312,7 @@
       ],
       "date_added": "2026-05-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 207807,
       "name": "Siru Nee",
       "url": "https://open.spotify.com/track/3wlxGGL8AjIY22ZJ1SgVgM"
@@ -15496,7 +15558,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 198461,
       "name": "Strawberry Maina",
       "url": "https://open.spotify.com/track/2IzGuW9X8AhakVXY3wk7NN"
@@ -15624,7 +15686,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 213512,
       "name": "Supersonic",
       "url": "https://open.spotify.com/track/3Xis9ydmqZbbsDDjSqYgd1"
@@ -15660,7 +15722,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 163636,
       "name": "Suzhal - From \"Think Indie\"",
       "url": "https://open.spotify.com/track/1t3LWkNGE74hItJrnyqmi8"
@@ -15722,7 +15784,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 234837,
       "name": "Takkunudhan",
       "url": "https://open.spotify.com/track/6NBTlwHpK1IBIYKgUAvfSB"
@@ -15888,7 +15950,7 @@
       ],
       "date_added": "2026-09-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 196626,
       "name": "Thadukkum",
       "url": "https://open.spotify.com/track/4tF023ow90DkHA7ycMVvrm"
@@ -15917,6 +15979,28 @@
     },
     {
       "album": {
+        "name": "Thaedi Thaedi",
+        "url": "https://open.spotify.com/album/6o0F3HI1rDOGyiSQEZrvdh"
+      },
+      "artists": [
+        {
+          "name": "Shankara",
+          "url": "https://open.spotify.com/artist/5XesAyDCfSO2lx0U3bDK2U"
+        },
+        {
+          "name": "Shreyaa Srinivasan",
+          "url": "https://open.spotify.com/artist/4CiHuJC6WQIngy0CBv9XEP"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260182,
+      "name": "Thaedi Thaedi",
+      "url": "https://open.spotify.com/track/7KcYWbcqbNLaWzLzjUXDJE"
+    },
+    {
+      "album": {
         "name": "Thaimayo",
         "url": "https://open.spotify.com/album/0WLB1iGxYMJsX6xtlmxz9b"
       },
@@ -15928,7 +16012,7 @@
       ],
       "date_added": "2026-05-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 243797,
       "name": "Thaimayo",
       "url": "https://open.spotify.com/track/2pl0P5Tnepb6NMCeyPx1xv"
@@ -16060,7 +16144,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 227500,
       "name": "Thallu Vandi Kadhai",
       "url": "https://open.spotify.com/track/50p9XLaJFBkS8W4526lB4l"
@@ -16126,7 +16210,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 183000,
       "name": "Thanga Pulla",
       "url": "https://open.spotify.com/track/1e8xYPPk90iMfk55UyeFwW"
@@ -16228,6 +16312,24 @@
       "duration_ms": 77862,
       "name": "Thannigazhai",
       "url": "https://open.spotify.com/track/04gxnLQykQm3FI0KdZTDMx"
+    },
+    {
+      "album": {
+        "name": "Thannigazhai",
+        "url": "https://open.spotify.com/album/1cc0ec80EuAZy1St1lXK1n"
+      },
+      "artists": [
+        {
+          "name": "Siri Xander",
+          "url": "https://open.spotify.com/artist/1YN9DIwQxOUnAzfgOWWiNR"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 77862,
+      "name": "Thannigazhai",
+      "url": "https://open.spotify.com/track/1VnMC8MMINbycyTvlZYyST"
     },
     {
       "album": {
@@ -16334,7 +16436,7 @@
       ],
       "date_added": "2026-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 189400,
       "name": "Thatti Utta",
       "url": "https://open.spotify.com/track/5n5rAjhMXmHDaHJc84zngQ"
@@ -16456,7 +16558,7 @@
       ],
       "date_added": "2026-07-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 265473,
       "name": "The Vex Song",
       "url": "https://open.spotify.com/track/2zqCudaM6gfePaJRR9Uz33"
@@ -17038,7 +17140,7 @@
       ],
       "date_added": "2026-06-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 175408,
       "name": "Titanic",
       "url": "https://open.spotify.com/track/13Tb1idYqzzb0P9Vv1PIFj"
@@ -17306,7 +17408,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 158873,
       "name": "Unaala Thaana",
       "url": "https://open.spotify.com/track/4z55zP4oypnxBMIerF7JAS"
@@ -17430,7 +17532,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 202702,
       "name": "Unnaale",
       "url": "https://open.spotify.com/track/3nBxIMK1Fhxc1sy2hQFBXG"
@@ -17448,7 +17550,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 143142,
       "name": "Unnaaleyy",
       "url": "https://open.spotify.com/track/0y8gXXNL3aB1w8d3RCKae9"
@@ -17942,7 +18044,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 357160,
       "name": "Vaa",
       "url": "https://open.spotify.com/track/6bdcbleLbKHPTYKQnbZ6OA"
@@ -18310,7 +18412,7 @@
       ],
       "date_added": "2026-06-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 203181,
       "name": "Vaazhkai",
       "url": "https://open.spotify.com/track/7ldYjcY8zGYKqi5IJ7i7Jp"
@@ -18552,7 +18654,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 153000,
       "name": "Varuvaaya",
       "url": "https://open.spotify.com/track/2EieJF5EFYGZRl6FUjZlQy"
@@ -18600,6 +18702,28 @@
       "duration_ms": 150000,
       "name": "Vazhimuzhudhum Varuvayaa ??",
       "url": "https://open.spotify.com/track/0ZSP3NjyPHIUCzZ3Am6Zsx"
+    },
+    {
+      "album": {
+        "name": "Vazhimuzhudhum Varuvayaa??",
+        "url": "https://open.spotify.com/album/6erPePAHfE3MikkhqshzGG"
+      },
+      "artists": [
+        {
+          "name": "Siri Xander",
+          "url": "https://open.spotify.com/artist/1YN9DIwQxOUnAzfgOWWiNR"
+        },
+        {
+          "name": "Arun Gautham",
+          "url": "https://open.spotify.com/artist/3OreWdk2YUILJKiomoy0l1"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150000,
+      "name": "Vazhimuzhudhum Varuvayaa??",
+      "url": "https://open.spotify.com/track/3ZQGf9VkV4AiDIaLNBFHoi"
     },
     {
       "album": {
@@ -18772,7 +18896,7 @@
       ],
       "date_added": "2026-03-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-16",
+      "date_removed": null,
       "duration_ms": 187333,
       "name": "VeMaaSooSo",
       "url": "https://open.spotify.com/track/2a8lNazO6H29GlIKHmikhw"
@@ -18890,7 +19014,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 208666,
       "name": "Venmathiye",
       "url": "https://open.spotify.com/track/5VjrTq3Q4fZ5MWXCVavRQ7"
@@ -19210,7 +19334,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 242896,
       "name": "Vizhigalil Aasa",
       "url": "https://open.spotify.com/track/4q0VwdxR6Kok5bq7aYiTui"
@@ -19462,7 +19586,7 @@
       ],
       "date_added": "2026-08-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 169426,
       "name": "Wifi Kaadhal",
       "url": "https://open.spotify.com/track/10XfKT7pdXygkAyQ2zYTWz"
@@ -19572,7 +19696,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 174000,
       "name": "Yaadhanaye",
       "url": "https://open.spotify.com/track/3vqxLHoCRB7ShB9zSWiM4N"
@@ -19630,7 +19754,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 196909,
       "name": "Yaaraahi",
       "url": "https://open.spotify.com/track/4sP1IZeMzJoCQFQGBRRiAO"

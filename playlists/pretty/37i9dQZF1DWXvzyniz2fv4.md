@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXvzyniz2fv4.md) - [plain]
 
 > Pôr do sol com pé na areia e aquela resenha com violão e muita rima.
 
-[Spotify](https://open.spotify.com/user/spotify) - 157,738 likes - 60 songs - 2 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 157,734 likes - 60 songs - 2 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,8 +44,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXvzyniz2fv4.md) - [plain]
 | 34 | [Partido Alto](https://open.spotify.com/track/70yP3HNhXDC3PpcCTfPBPK) | [Fabio Brazza](https://open.spotify.com/artist/0Ludmn78UAusTsNCXgICrN), [Vitão](https://open.spotify.com/artist/06lnOkY99sXVW44Y0M4BDP), [Paiva Prod](https://open.spotify.com/artist/1T0F05F7TEo6QYr4vtGJdb) | [Partido Alto](https://open.spotify.com/album/4tFgIJ3E2NcjlibDWdSqZn) | 3:26 |
 | 35 | [Original MTK \#2 \- Se Você Vier](https://open.spotify.com/track/6GOV45NixAW87unGHpS3mE) | [MTK](https://open.spotify.com/artist/6Wovvjcj6QZTEyKRkXdLL9), [Cammie](https://open.spotify.com/artist/2je97RYlhed6uedJgINvY5), [Anchietx](https://open.spotify.com/artist/0Ld8rJ0rdAEAi2oe6seDEp) | [Original MTK \#2 \- Se Você Vier](https://open.spotify.com/album/420rc6s3uRgnBnogGrjAfP) | 4:24 |
 | 36 | [Talismã](https://open.spotify.com/track/26DVRByfW09GuvoX7CO4Bu) | [Gorilla Concept Music](https://open.spotify.com/artist/3uItN5CehblL9at5ZvETez), [Felp 22](https://open.spotify.com/artist/56IPf5d631ccKOTmo8RFHK), [Chayco](https://open.spotify.com/artist/0titiXdcUTRXpX2CFeShdk) | [Talismã](https://open.spotify.com/album/6w8KrZmc4Lvo8CHOxcWsMX) | 2:35 |
-| 37 | [Mais Além](https://open.spotify.com/track/4usWhbl28jDY4RhZf3oJea) | [Lipe](https://open.spotify.com/artist/2rcNASpHwDrTguKeGRWUE3), [Crod](https://open.spotify.com/artist/1VI8uzUXTMpjdIvM6Rsh0j), [Lobo](https://open.spotify.com/artist/1jahAth5iScVQXLQsPjzlJ), [Ricca](https://open.spotify.com/artist/7mk7g6IiTDEVc9aSRe2Yxc) | [Mais Além](https://open.spotify.com/album/3oFspd25fezaVVMFUPwXmN) | 3:13 |
-| 38 | [OBRA PRIMA](https://open.spotify.com/track/0IEHquF8iEgFBtTntygFcv) | [MC Gustavinho](https://open.spotify.com/artist/77yd8ef29EG05232JEQzXu) | [OBRA PRIMA](https://open.spotify.com/album/059jQeL3t3lHZqzcTcs39N) | 2:49 |
+| 37 | [OBRA PRIMA](https://open.spotify.com/track/0IEHquF8iEgFBtTntygFcv) | [MC Gustavinho](https://open.spotify.com/artist/77yd8ef29EG05232JEQzXu) | [OBRA PRIMA](https://open.spotify.com/album/059jQeL3t3lHZqzcTcs39N) | 2:49 |
+| 38 | [Mais Além](https://open.spotify.com/track/4usWhbl28jDY4RhZf3oJea) | [Lipe](https://open.spotify.com/artist/2rcNASpHwDrTguKeGRWUE3), [Crod](https://open.spotify.com/artist/1VI8uzUXTMpjdIvM6Rsh0j), [Lobo](https://open.spotify.com/artist/1jahAth5iScVQXLQsPjzlJ), [Ricca](https://open.spotify.com/artist/7mk7g6IiTDEVc9aSRe2Yxc) | [Mais Além](https://open.spotify.com/album/3oFspd25fezaVVMFUPwXmN) | 3:13 |
 | 39 | [MARQUINHA](https://open.spotify.com/track/2kpH7eRW7kjkXIlJpde87R) | [DAY LIMNS](https://open.spotify.com/artist/1x1qM3ZqHhJOn11m42svnc) | [MARQUINHA](https://open.spotify.com/album/0jK64HhmQ9W4Z5q54zgCqz) | 2:26 |
 | 40 | [QUENTE](https://open.spotify.com/track/2el8CvqyDnolMrKdcEpFJR) | [Amanda Sarmento](https://open.spotify.com/artist/2QFGLsI0ugeKkmGSggCr73) | [QUENTE](https://open.spotify.com/album/4Mwlgd9ZeQF8WQwI4dGHoE) | 2:03 |
 | 41 | [Luz da Lua](https://open.spotify.com/track/6MjNdgoDAWesTjXUYg1ETC) | [Oriente](https://open.spotify.com/artist/0IVBT8qQNwvHLzOJL6kGpE), [Ferrugem](https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2) | [Oriente Acústico](https://open.spotify.com/album/3WJzYyIeffgxWIT0o0N7J1) | 3:35 |
@@ -67,6 +67,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXvzyniz2fv4.md) - [plain]
 | 57 | [Passa a Bola \- Ao Vivo em Noronha](https://open.spotify.com/track/41nNYqljJ4TY1ORtcMoNA1) | [Planta E Raiz](https://open.spotify.com/artist/5fKHm5RVUWIIirTGZlwGeO), [MC Hariel](https://open.spotify.com/artist/0pcoadNMmvrUyab1RxWBoV) | [Passa a Bola \(Ao Vivo em Noronha\)](https://open.spotify.com/album/4eCXQWkuhMpQJpF33batUs) | 3:08 |
 | 58 | [Certo pra Você](https://open.spotify.com/track/4lPvpx8AgI31GsZP9HjkGI) | [MTK](https://open.spotify.com/artist/6Wovvjcj6QZTEyKRkXdLL9) | [Certo pra Você](https://open.spotify.com/album/5P4NC7RHetv1NH9OrHcQDv) | 3:31 |
 | 59 | [Proposital \(Citação Aquele Abraço\)](https://open.spotify.com/track/3BEPihzXOmtSMWep6N2AgP) | [Vitão](https://open.spotify.com/artist/06lnOkY99sXVW44Y0M4BDP), [Ferrugem](https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2), [WC no Beat](https://open.spotify.com/artist/2QjS2N6sORI7H4qbf6xitS) | [Ato 3: TODAMANHÃ](https://open.spotify.com/album/6n1FhDXwV2kjcCfsOmw6uw) | 2:48 |
-| 60 | [Tanta História](https://open.spotify.com/track/1SQssy9EIJzkbp9nOtd89B) | [Neo Beats](https://open.spotify.com/artist/6PERJZF7wohA034PAxDK0b), [Dudu](https://open.spotify.com/artist/5Ynf8bbQV9ICbK3vZoPxGF) | [Tanta História](https://open.spotify.com/album/4aWI6XIjlv7Ccs3AnufvzR) | 3:15 |
+| 60 | [Jam \#02 \- Tudo do Melhor/Prosperidade](https://open.spotify.com/track/6yYC6VIY7dLyZKr6y5LWbr) | [NADAMAL](https://open.spotify.com/artist/3YVxmhkewoRHu8WFgWlCb7), [Anezzi](https://open.spotify.com/artist/1RaUlYy9nsEiDlucisa5Bk) | [Jam \#2](https://open.spotify.com/album/3UF3vK9EIhL59TfiHnYVeZ) | 3:34 |
 
-Snapshot ID: `AAAAAI55xg7B2v5F4Xpk1MbAutrK6NmK`
+Snapshot ID: `AAAAALIveICFpEce4pL5hXIquY8JtZsV`

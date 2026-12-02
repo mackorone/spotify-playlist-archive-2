@@ -1,12 +1,12 @@
 {
   "description": "chill christmas beats to keep you cozy and focused",
-  "num_followers": 23563,
+  "num_followers": 24200,
   "original_name": "lofi christmas study\ud83c\udf84\ud83d\udcda",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACs1FTkOchktCNFTa1o3i8xhjmj0",
+  "snapshot_id": "AAAAAMTw3ZK5DSHLmWdsaYxh8GIJHqV7",
   "tracks": [
     {
       "added_at": "2026-11-25 15:20:08",
@@ -171,22 +171,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "soft snow",
-        "url": "https://open.spotify.com/album/3Dt4o0dyF7qxIy1yA5sWl0"
-      },
-      "artists": [
-        {
-          "name": "baegel",
-          "url": "https://open.spotify.com/artist/5NaaHKhCjBsIbSRh96NuzA"
-        }
-      ],
-      "duration_ms": 170000,
-      "name": "soft snow",
-      "url": "https://open.spotify.com/track/1Ez7Jwh7fsdVDrXSoDfH5v"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "Snow EP",
         "url": "https://open.spotify.com/album/2t75lUu4hmW2gTk3GGSGEB"
       },
@@ -203,18 +187,18 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "O Christmas Tree",
-        "url": "https://open.spotify.com/album/4iC0Hgk8o4I5Y218lT40AS"
+        "name": "soft snow",
+        "url": "https://open.spotify.com/album/3Dt4o0dyF7qxIy1yA5sWl0"
       },
       "artists": [
         {
-          "name": "lunarisma",
-          "url": "https://open.spotify.com/artist/4xuOru0IJGd5Y0R4dPaUv9"
+          "name": "baegel",
+          "url": "https://open.spotify.com/artist/5NaaHKhCjBsIbSRh96NuzA"
         }
       ],
-      "duration_ms": 139672,
-      "name": "O Christmas Tree (Lofi Version)",
-      "url": "https://open.spotify.com/track/1zFy9hH95iBCSO7b4tMral"
+      "duration_ms": 170000,
+      "name": "soft snow",
+      "url": "https://open.spotify.com/track/1Ez7Jwh7fsdVDrXSoDfH5v"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -231,6 +215,22 @@
       "duration_ms": 129280,
       "name": "dear santa",
       "url": "https://open.spotify.com/track/2905ZizvPx4tLTXU32arLp"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
+        "name": "O Christmas Tree",
+        "url": "https://open.spotify.com/album/4iC0Hgk8o4I5Y218lT40AS"
+      },
+      "artists": [
+        {
+          "name": "lunarisma",
+          "url": "https://open.spotify.com/artist/4xuOru0IJGd5Y0R4dPaUv9"
+        }
+      ],
+      "duration_ms": 139672,
+      "name": "O Christmas Tree (Lofi Version)",
+      "url": "https://open.spotify.com/track/1zFy9hH95iBCSO7b4tMral"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -267,22 +267,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "December Dreams",
-        "url": "https://open.spotify.com/album/2DttvcgcNIEzrf9WMXHUbX"
-      },
-      "artists": [
-        {
-          "name": "My Lucid Dreams",
-          "url": "https://open.spotify.com/artist/6BDAZG6yXqOjqStTnJ9D4b"
-        }
-      ],
-      "duration_ms": 145500,
-      "name": "December Dreams",
-      "url": "https://open.spotify.com/track/4Bd76Hwfk2E5dUrBCqJL0Q"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "secret santa",
         "url": "https://open.spotify.com/album/3ZUyGn7c4xP1A9C5EKNEiV"
       },
@@ -311,6 +295,22 @@
       "duration_ms": 125869,
       "name": "Snow Fall",
       "url": "https://open.spotify.com/track/2QScw1XZ9UMw0HmmlyExBQ"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
+        "name": "December Dreams",
+        "url": "https://open.spotify.com/album/2DttvcgcNIEzrf9WMXHUbX"
+      },
+      "artists": [
+        {
+          "name": "My Lucid Dreams",
+          "url": "https://open.spotify.com/artist/6BDAZG6yXqOjqStTnJ9D4b"
+        }
+      ],
+      "duration_ms": 145500,
+      "name": "December Dreams",
+      "url": "https://open.spotify.com/track/4Bd76Hwfk2E5dUrBCqJL0Q"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -351,22 +351,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "Deck The Hall",
-        "url": "https://open.spotify.com/album/621zfWt6BTdSX2xljkoRPD"
-      },
-      "artists": [
-        {
-          "name": "Chris Anthony",
-          "url": "https://open.spotify.com/artist/426idHqgmcWv0y5wfMeYKK"
-        }
-      ],
-      "duration_ms": 134400,
-      "name": "Deck The Hall",
-      "url": "https://open.spotify.com/track/2NEHNIg6ye54F759KxOQtx"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "Ding Dong",
         "url": "https://open.spotify.com/album/07CMcqWZZJbiUNJ6HU6SXY"
       },
@@ -379,6 +363,22 @@
       "duration_ms": 126888,
       "name": "Ding Dong",
       "url": "https://open.spotify.com/track/18GnuKmxuA0baUvfyf1UrP"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
+        "name": "Deck The Hall",
+        "url": "https://open.spotify.com/album/621zfWt6BTdSX2xljkoRPD"
+      },
+      "artists": [
+        {
+          "name": "Chris Anthony",
+          "url": "https://open.spotify.com/artist/426idHqgmcWv0y5wfMeYKK"
+        }
+      ],
+      "duration_ms": 134400,
+      "name": "Deck The Hall",
+      "url": "https://open.spotify.com/track/2NEHNIg6ye54F759KxOQtx"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -399,22 +399,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "Christmas Song",
-        "url": "https://open.spotify.com/album/279cjEKpD9AgcjeZBZbczI"
-      },
-      "artists": [
-        {
-          "name": "Gidde",
-          "url": "https://open.spotify.com/artist/5DwyCd0VM31aNwkklawG0l"
-        }
-      ],
-      "duration_ms": 114318,
-      "name": "Christmas Song",
-      "url": "https://open.spotify.com/track/3c7C0ElkKwGjXbLrR2CT1m"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "rockin' around the christmas tree",
         "url": "https://open.spotify.com/album/22NWfF1izoNL5WEJuCIgdo"
       },
@@ -427,6 +411,22 @@
       "duration_ms": 126966,
       "name": "rockin' around the christmas tree",
       "url": "https://open.spotify.com/track/0CtRhDaDV78eFvClLfu582"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
+        "name": "Christmas Song",
+        "url": "https://open.spotify.com/album/279cjEKpD9AgcjeZBZbczI"
+      },
+      "artists": [
+        {
+          "name": "Gidde",
+          "url": "https://open.spotify.com/artist/5DwyCd0VM31aNwkklawG0l"
+        }
+      ],
+      "duration_ms": 114318,
+      "name": "Christmas Song",
+      "url": "https://open.spotify.com/track/3c7C0ElkKwGjXbLrR2CT1m"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -479,22 +479,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "Holly Jolly Wishes",
-        "url": "https://open.spotify.com/album/0sbsywGCJmZsgCeVkjxEq7"
-      },
-      "artists": [
-        {
-          "name": "Gidde",
-          "url": "https://open.spotify.com/artist/5DwyCd0VM31aNwkklawG0l"
-        }
-      ],
-      "duration_ms": 115691,
-      "name": "Holly Jolly Wishes",
-      "url": "https://open.spotify.com/track/6Ph4oxrtrV2am5Y9N88pmF"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "Have Yourself A Merry Little Christmas",
         "url": "https://open.spotify.com/album/0rkxBtWwoutWGPDItsVnia"
       },
@@ -507,6 +491,22 @@
       "duration_ms": 125000,
       "name": "Have Yourself A Merry Little Christmas",
       "url": "https://open.spotify.com/track/2e2k2BOVoEqvMRVj7B6tFE"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
+        "name": "Holly Jolly Wishes",
+        "url": "https://open.spotify.com/album/0sbsywGCJmZsgCeVkjxEq7"
+      },
+      "artists": [
+        {
+          "name": "Gidde",
+          "url": "https://open.spotify.com/artist/5DwyCd0VM31aNwkklawG0l"
+        }
+      ],
+      "duration_ms": 115691,
+      "name": "Holly Jolly Wishes",
+      "url": "https://open.spotify.com/track/6Ph4oxrtrV2am5Y9N88pmF"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -591,6 +591,22 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
+        "name": "My Only Wish (This Year)",
+        "url": "https://open.spotify.com/album/3bA2BJC4ZbXNGHXj0bapKz"
+      },
+      "artists": [
+        {
+          "name": "LelleXCX",
+          "url": "https://open.spotify.com/artist/0fjlNlZw225NEmBfLcYg6t"
+        }
+      ],
+      "duration_ms": 179275,
+      "name": "My Only Wish (This Year)",
+      "url": "https://open.spotify.com/track/37gBHhtzdh7PSvgyTCwLWs"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
         "name": "Last Train Home",
         "url": "https://open.spotify.com/album/1Qi82bk3Id0Je9aVf0BZnh"
       },
@@ -607,22 +623,6 @@
       "duration_ms": 118309,
       "name": "Last Train Home",
       "url": "https://open.spotify.com/track/3nf9nlsB1rQjsrH4NrU9ic"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
-        "name": "My Only Wish (This Year)",
-        "url": "https://open.spotify.com/album/3bA2BJC4ZbXNGHXj0bapKz"
-      },
-      "artists": [
-        {
-          "name": "LelleXCX",
-          "url": "https://open.spotify.com/artist/0fjlNlZw225NEmBfLcYg6t"
-        }
-      ],
-      "duration_ms": 179275,
-      "name": "My Only Wish (This Year)",
-      "url": "https://open.spotify.com/track/37gBHhtzdh7PSvgyTCwLWs"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -775,22 +775,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "Silver bells",
-        "url": "https://open.spotify.com/album/2idj3trslkIDlymbGM9Y6U"
-      },
-      "artists": [
-        {
-          "name": "Jupuno",
-          "url": "https://open.spotify.com/artist/2pDShM9W72ItBRO27oUEZ9"
-        }
-      ],
-      "duration_ms": 148624,
-      "name": "Silver bells",
-      "url": "https://open.spotify.com/track/5MHdKZlrWUciWwnzdUKQiF"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "Joyeux No\u00ebl Mes Amis",
         "url": "https://open.spotify.com/album/0pUlrSrq6gcPR6tCZGApMN"
       },
@@ -803,6 +787,22 @@
       "duration_ms": 158070,
       "name": "Joyeux No\u00ebl Mes Amis",
       "url": "https://open.spotify.com/track/496qR8QAdvGMokE5g06cu6"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
+        "name": "Silver bells",
+        "url": "https://open.spotify.com/album/2idj3trslkIDlymbGM9Y6U"
+      },
+      "artists": [
+        {
+          "name": "Jupuno",
+          "url": "https://open.spotify.com/artist/2pDShM9W72ItBRO27oUEZ9"
+        }
+      ],
+      "duration_ms": 148624,
+      "name": "Silver bells",
+      "url": "https://open.spotify.com/track/5MHdKZlrWUciWwnzdUKQiF"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -967,22 +967,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "Xmas In My Heart",
-        "url": "https://open.spotify.com/album/3JjTtv9g7oNQkiz3eXv6n6"
-      },
-      "artists": [
-        {
-          "name": "Dylan Sitts",
-          "url": "https://open.spotify.com/artist/6quCxsPM8fOxowmqOx5j93"
-        }
-      ],
-      "duration_ms": 132194,
-      "name": "It's Still Christmas",
-      "url": "https://open.spotify.com/track/6S2IIsjOIe45GgnsClwzgB"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "Santa Baby",
         "url": "https://open.spotify.com/album/5ZnyA6A9KQ6TQMPleWR4i6"
       },
@@ -995,6 +979,22 @@
       "duration_ms": 146224,
       "name": "Santa Baby",
       "url": "https://open.spotify.com/track/4uakClJG3d1mGaZSPHvR2e"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
+        "name": "Xmas In My Heart",
+        "url": "https://open.spotify.com/album/3JjTtv9g7oNQkiz3eXv6n6"
+      },
+      "artists": [
+        {
+          "name": "Dylan Sitts",
+          "url": "https://open.spotify.com/artist/6quCxsPM8fOxowmqOx5j93"
+        }
+      ],
+      "duration_ms": 132194,
+      "name": "It's Still Christmas",
+      "url": "https://open.spotify.com/track/6S2IIsjOIe45GgnsClwzgB"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -1111,22 +1111,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "Christmas with the Fam",
-        "url": "https://open.spotify.com/album/6JXqAeAzROt0JixEaCbQBx"
-      },
-      "artists": [
-        {
-          "name": "DonVayei",
-          "url": "https://open.spotify.com/artist/4penfn9o5SfVC27r1T9fQb"
-        }
-      ],
-      "duration_ms": 148941,
-      "name": "Christmas with the Fam",
-      "url": "https://open.spotify.com/track/6tbT1c1921mH2FgqKsRDup"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "Coming Home To You",
         "url": "https://open.spotify.com/album/6v7C90jdAwnKQzKbV5FoIP"
       },
@@ -1159,22 +1143,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "The Christmas Song (Chestnuts Roasting)",
-        "url": "https://open.spotify.com/album/6dDIDkSG88Z5Cw0rQk8QIm"
-      },
-      "artists": [
-        {
-          "name": "louke's beats",
-          "url": "https://open.spotify.com/artist/2dr9SIsVpmN3ijGzjsnT0E"
-        }
-      ],
-      "duration_ms": 143855,
-      "name": "The Christmas Song (Chestnuts Roasting)",
-      "url": "https://open.spotify.com/track/3QKWVH0KQvoPB5SqUolK8b"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "Santas Bag",
         "url": "https://open.spotify.com/album/5yxXrr5bYhGj2mQw7mmwdu"
       },
@@ -1195,6 +1163,38 @@
       "duration_ms": 123428,
       "name": "Santas Bag",
       "url": "https://open.spotify.com/track/4uSlst3cOZovr9zSMUpj3O"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
+        "name": "The Christmas Song (Chestnuts Roasting)",
+        "url": "https://open.spotify.com/album/6dDIDkSG88Z5Cw0rQk8QIm"
+      },
+      "artists": [
+        {
+          "name": "louke's beats",
+          "url": "https://open.spotify.com/artist/2dr9SIsVpmN3ijGzjsnT0E"
+        }
+      ],
+      "duration_ms": 143855,
+      "name": "The Christmas Song (Chestnuts Roasting)",
+      "url": "https://open.spotify.com/track/3QKWVH0KQvoPB5SqUolK8b"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
+        "name": "Driving Home For Christmas",
+        "url": "https://open.spotify.com/album/4gILcAQcb1HG8UNBizfq10"
+      },
+      "artists": [
+        {
+          "name": "haywrd",
+          "url": "https://open.spotify.com/artist/4jiNvORz8mylbBeFZqVGVT"
+        }
+      ],
+      "duration_ms": 182601,
+      "name": "Driving Home For Christmas",
+      "url": "https://open.spotify.com/track/2P1YLhhyZ4GJaQn7kKDPk1"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -1231,22 +1231,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "Driving Home For Christmas",
-        "url": "https://open.spotify.com/album/4gILcAQcb1HG8UNBizfq10"
-      },
-      "artists": [
-        {
-          "name": "haywrd",
-          "url": "https://open.spotify.com/artist/4jiNvORz8mylbBeFZqVGVT"
-        }
-      ],
-      "duration_ms": 182601,
-      "name": "Driving Home For Christmas",
-      "url": "https://open.spotify.com/track/2P1YLhhyZ4GJaQn7kKDPk1"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "Mistletoe Melodies",
         "url": "https://open.spotify.com/album/4RuJ1JdQDwM8hos5JqAwgs"
       },
@@ -1279,6 +1263,22 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
+        "name": "Christmas with the Fam",
+        "url": "https://open.spotify.com/album/6JXqAeAzROt0JixEaCbQBx"
+      },
+      "artists": [
+        {
+          "name": "DonVayei",
+          "url": "https://open.spotify.com/artist/4penfn9o5SfVC27r1T9fQb"
+        }
+      ],
+      "duration_ms": 148941,
+      "name": "Christmas with the Fam",
+      "url": "https://open.spotify.com/track/6tbT1c1921mH2FgqKsRDup"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
         "name": "Have Yourself a Merry Little Christmas",
         "url": "https://open.spotify.com/album/2ZapRS1wnlMvMDmOIRjWkr"
       },
@@ -1291,22 +1291,6 @@
       "duration_ms": 159833,
       "name": "Have Yourself a Merry Little Christmas",
       "url": "https://open.spotify.com/track/5kdsHsHLsanmsItkkpWFo2"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
-        "name": "Snowday",
-        "url": "https://open.spotify.com/album/39hzFWykaMtDNN5tnoUzWw"
-      },
-      "artists": [
-        {
-          "name": "Frook",
-          "url": "https://open.spotify.com/artist/2H7d3jFAzn7cP11A1c37en"
-        }
-      ],
-      "duration_ms": 125500,
-      "name": "Mittens",
-      "url": "https://open.spotify.com/track/167wzYrPHytGWBEWgkhIfu"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -1327,22 +1311,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "All I Want For Xmas",
-        "url": "https://open.spotify.com/album/3xfPG2t5bJciY2ypx2NbzE"
-      },
-      "artists": [
-        {
-          "name": "sellar",
-          "url": "https://open.spotify.com/artist/2eE2igevXc1oO8cBldYZDy"
-        }
-      ],
-      "duration_ms": 138042,
-      "name": "All I Want For Xmas",
-      "url": "https://open.spotify.com/track/3VZQzdqncXBLpMNDyLSI5o"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "Cookies for Santa",
         "url": "https://open.spotify.com/album/36WDS6B36bGKInhdD6z6d2"
       },
@@ -1355,6 +1323,22 @@
       "duration_ms": 121828,
       "name": "Cookies for Santa",
       "url": "https://open.spotify.com/track/4VtNNYImMN4qF4WR9mdLNC"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
+        "name": "All I Want For Xmas",
+        "url": "https://open.spotify.com/album/3xfPG2t5bJciY2ypx2NbzE"
+      },
+      "artists": [
+        {
+          "name": "sellar",
+          "url": "https://open.spotify.com/artist/2eE2igevXc1oO8cBldYZDy"
+        }
+      ],
+      "duration_ms": 138042,
+      "name": "All I Want For Xmas",
+      "url": "https://open.spotify.com/track/3VZQzdqncXBLpMNDyLSI5o"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -1423,22 +1407,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "The First Noel (Lofi Version)",
-        "url": "https://open.spotify.com/album/4VDcIWYBeiyr8yKB1MCNX2"
-      },
-      "artists": [
-        {
-          "name": "Matt Large",
-          "url": "https://open.spotify.com/artist/107WzwlsOTR6Nxnw2kPHd3"
-        }
-      ],
-      "duration_ms": 187723,
-      "name": "Angels We Have Heard on High (Lofi Version)",
-      "url": "https://open.spotify.com/track/1fIoIfXOHKdfiyJAnv54NM"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "christmas in prague",
         "url": "https://open.spotify.com/album/4ZczbP017oKAexAR4jMQaS"
       },
@@ -1455,22 +1423,6 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
-        "name": "Let it Snow",
-        "url": "https://open.spotify.com/album/57NjLRggkOYTDTz7HGW3I9"
-      },
-      "artists": [
-        {
-          "name": "knock on wood",
-          "url": "https://open.spotify.com/artist/6n3ZDOSMNusTBDKdj9s8Kv"
-        }
-      ],
-      "duration_ms": 134350,
-      "name": "Let it Snow",
-      "url": "https://open.spotify.com/track/7H9dIO8amBy9ZipeovDK5C"
-    },
-    {
-      "added_at": "2026-11-25 15:20:08",
-      "album": {
         "name": "JOY",
         "url": "https://open.spotify.com/album/33Me4g9n924cJ6ezfiOAXg"
       },
@@ -1483,6 +1435,22 @@
       "duration_ms": 189196,
       "name": "JOY",
       "url": "https://open.spotify.com/track/4PU3g1wGXO9hcLRGuSdP9C"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
+        "name": "Let it Snow",
+        "url": "https://open.spotify.com/album/57NjLRggkOYTDTz7HGW3I9"
+      },
+      "artists": [
+        {
+          "name": "knock on wood",
+          "url": "https://open.spotify.com/artist/6n3ZDOSMNusTBDKdj9s8Kv"
+        }
+      ],
+      "duration_ms": 134350,
+      "name": "Let it Snow",
+      "url": "https://open.spotify.com/track/7H9dIO8amBy9ZipeovDK5C"
     },
     {
       "added_at": "2026-11-25 15:20:08",
@@ -1535,6 +1503,22 @@
     {
       "added_at": "2026-11-25 15:20:08",
       "album": {
+        "name": "Snowday",
+        "url": "https://open.spotify.com/album/39hzFWykaMtDNN5tnoUzWw"
+      },
+      "artists": [
+        {
+          "name": "Frook",
+          "url": "https://open.spotify.com/artist/2H7d3jFAzn7cP11A1c37en"
+        }
+      ],
+      "duration_ms": 125500,
+      "name": "Mittens",
+      "url": "https://open.spotify.com/track/167wzYrPHytGWBEWgkhIfu"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
         "name": "The Night Before",
         "url": "https://open.spotify.com/album/1yITIVwWWZxjIXufJ6Vxkp"
       },
@@ -1547,6 +1531,22 @@
       "duration_ms": 111166,
       "name": "The Night Before",
       "url": "https://open.spotify.com/track/5ZIU60WNqPE6tJxhzJio4f"
+    },
+    {
+      "added_at": "2026-11-25 15:20:08",
+      "album": {
+        "name": "The First Noel (Lofi Version)",
+        "url": "https://open.spotify.com/album/4VDcIWYBeiyr8yKB1MCNX2"
+      },
+      "artists": [
+        {
+          "name": "Matt Large",
+          "url": "https://open.spotify.com/artist/107WzwlsOTR6Nxnw2kPHd3"
+        }
+      ],
+      "duration_ms": 187723,
+      "name": "Angels We Have Heard on High (Lofi Version)",
+      "url": "https://open.spotify.com/track/1fIoIfXOHKdfiyJAnv54NM"
     },
     {
       "added_at": "2026-11-25 15:20:08",

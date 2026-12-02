@@ -23479,6 +23479,24 @@
     },
     {
       "album": {
+        "name": "Shake! spit out",
+        "url": "https://open.spotify.com/album/53xQNRQt2L436iHyFVnpXX"
+      },
+      "artists": [
+        {
+          "name": "Tempalay",
+          "url": "https://open.spotify.com/artist/5IlQkA8Lq4X0dOWHBumeJP"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 263259,
+      "name": "Shake! spit out",
+      "url": "https://open.spotify.com/track/7JwSY9czYqzYpLiz3oQtep"
+    },
+    {
+      "album": {
         "name": "Shalala",
         "url": "https://open.spotify.com/album/0NqCHUbTXCtfVYitYgWhM5"
       },
@@ -26634,7 +26652,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 184746,
       "name": "TERASE",
       "url": "https://open.spotify.com/track/0jrzB8QjvZLiCiwNfQqorF"
@@ -28392,7 +28410,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 211880,
       "name": "Unbroken",
       "url": "https://open.spotify.com/track/3zyIPd2EGVwGVuKWWTOnZ2"
@@ -48152,6 +48170,24 @@
       "duration_ms": 189839,
       "name": "\u604b\u611b\u8133",
       "url": "https://open.spotify.com/track/6ov7dWfxJsadTqkGZbmKOI"
+    },
+    {
+      "album": {
+        "name": "\u606f",
+        "url": "https://open.spotify.com/album/56r5qTSpcEFBnLiehnlh08"
+      },
+      "artists": [
+        {
+          "name": "Nowlu",
+          "url": "https://open.spotify.com/artist/0TAhk9VlgZqLcM4wn5nUpO"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199500,
+      "name": "\u606f",
+      "url": "https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT"
     },
     {
       "album": {

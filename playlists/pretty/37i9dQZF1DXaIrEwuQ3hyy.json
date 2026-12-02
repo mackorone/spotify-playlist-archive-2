@@ -1,12 +1,12 @@
 {
   "description": "f\u00fcr ein bisschen ruhe im (schnee)sturm",
-  "num_followers": 1113142,
+  "num_followers": 1113455,
   "original_name": "Winter Chillout",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFllSuLM4orNXm0MUlSeGFbdazpV",
+  "snapshot_id": "AAAAAN93NPW6xH1u3nzKo+5JiiuetnD6",
   "tracks": [
     {
       "added_at": "2026-11-26 23:01:40",
@@ -375,6 +375,22 @@
     {
       "added_at": "2026-11-26 23:01:40",
       "album": {
+        "name": "Take Me There",
+        "url": "https://open.spotify.com/album/0hT1cJPUyBfkscqU1gMbpa"
+      },
+      "artists": [
+        {
+          "name": "DA TI",
+          "url": "https://open.spotify.com/artist/0E1Yd4BPHXB4DfTaYb9Y5i"
+        }
+      ],
+      "duration_ms": 202626,
+      "name": "Take Me There",
+      "url": "https://open.spotify.com/track/5Xlm6r0hBIxe0OvtfUG9UX"
+    },
+    {
+      "added_at": "2026-11-26 23:01:40",
+      "album": {
         "name": "Soleil Bleu",
         "url": "https://open.spotify.com/album/2WxTQ8aChxbPZB6RphhXtA"
       },
@@ -391,22 +407,6 @@
       "duration_ms": 246000,
       "name": "Soleil Bleu",
       "url": "https://open.spotify.com/track/7xWvRVssTTECvWCDNgCzSH"
-    },
-    {
-      "added_at": "2026-11-26 23:01:40",
-      "album": {
-        "name": "Take Me There",
-        "url": "https://open.spotify.com/album/0hT1cJPUyBfkscqU1gMbpa"
-      },
-      "artists": [
-        {
-          "name": "DA TI",
-          "url": "https://open.spotify.com/artist/0E1Yd4BPHXB4DfTaYb9Y5i"
-        }
-      ],
-      "duration_ms": 202626,
-      "name": "Take Me There",
-      "url": "https://open.spotify.com/track/5Xlm6r0hBIxe0OvtfUG9UX"
     },
     {
       "added_at": "2026-11-26 23:01:40",
@@ -799,22 +799,6 @@
     {
       "added_at": "2026-11-26 23:01:40",
       "album": {
-        "name": "doing my best",
-        "url": "https://open.spotify.com/album/1igte7adJCqP9ayDlbBCdC"
-      },
-      "artists": [
-        {
-          "name": "Hazlett",
-          "url": "https://open.spotify.com/artist/1zO3MgzmcwZLLNUQqeU2XH"
-        }
-      ],
-      "duration_ms": 182733,
-      "name": "doing my best",
-      "url": "https://open.spotify.com/track/2jEK6rkAJ82GjVSoIkxxyr"
-    },
-    {
-      "added_at": "2026-11-26 23:01:40",
-      "album": {
         "name": "Homecoming",
         "url": "https://open.spotify.com/album/6eS5eYT7btNKemESERBLNa"
       },
@@ -827,6 +811,22 @@
       "duration_ms": 191250,
       "name": "Call It Love",
       "url": "https://open.spotify.com/track/7y572RoCEda0D8Wm8JUEha"
+    },
+    {
+      "added_at": "2026-11-26 23:01:40",
+      "album": {
+        "name": "doing my best",
+        "url": "https://open.spotify.com/album/1igte7adJCqP9ayDlbBCdC"
+      },
+      "artists": [
+        {
+          "name": "Hazlett",
+          "url": "https://open.spotify.com/artist/1zO3MgzmcwZLLNUQqeU2XH"
+        }
+      ],
+      "duration_ms": 182733,
+      "name": "doing my best",
+      "url": "https://open.spotify.com/track/2jEK6rkAJ82GjVSoIkxxyr"
     },
     {
       "added_at": "2026-11-26 23:01:40",
@@ -1047,22 +1047,6 @@
     {
       "added_at": "2026-11-26 23:01:40",
       "album": {
-        "name": "Ride It Out",
-        "url": "https://open.spotify.com/album/6vMuk0DhZDM1wClWe6ZjIA"
-      },
-      "artists": [
-        {
-          "name": "LEISURE",
-          "url": "https://open.spotify.com/artist/7b04D0yLktCUpvxQBhmG7R"
-        }
-      ],
-      "duration_ms": 209000,
-      "name": "Ride It Out",
-      "url": "https://open.spotify.com/track/02ha48YfyAgAOrg50ZcDNh"
-    },
-    {
-      "added_at": "2026-11-26 23:01:40",
-      "album": {
         "name": "Pause",
         "url": "https://open.spotify.com/album/74mhbiFIWl58S3erMjR3GP"
       },
@@ -1075,6 +1059,22 @@
       "duration_ms": 143653,
       "name": "Pause",
       "url": "https://open.spotify.com/track/6IM2LNtEfICxZrLrL8QKQX"
+    },
+    {
+      "added_at": "2026-11-26 23:01:40",
+      "album": {
+        "name": "Ride It Out",
+        "url": "https://open.spotify.com/album/6vMuk0DhZDM1wClWe6ZjIA"
+      },
+      "artists": [
+        {
+          "name": "LEISURE",
+          "url": "https://open.spotify.com/artist/7b04D0yLktCUpvxQBhmG7R"
+        }
+      ],
+      "duration_ms": 209000,
+      "name": "Ride It Out",
+      "url": "https://open.spotify.com/track/02ha48YfyAgAOrg50ZcDNh"
     },
     {
       "added_at": "2026-11-26 23:01:40",
@@ -1095,8 +1095,8 @@
     {
       "added_at": "2026-11-26 23:01:40",
       "album": {
-        "name": "Summer Clothes",
-        "url": "https://open.spotify.com/album/2QfJtIK3efePBUUoYgrgm3"
+        "name": "Small Changes",
+        "url": "https://open.spotify.com/album/6dM03QWc4fgMFHqn2Qhrww"
       },
       "artists": [
         {
@@ -1104,9 +1104,9 @@
           "url": "https://open.spotify.com/artist/0bzfPKdbXL5ezYW2z3UGQj"
         }
       ],
-      "duration_ms": 265505,
-      "name": "Summer Clothes",
-      "url": "https://open.spotify.com/track/1bOnbXldcr1DnseZ7getJp"
+      "duration_ms": 271930,
+      "name": "One And Only",
+      "url": "https://open.spotify.com/track/6sHsuOis3nIgem4wYxQY90"
     },
     {
       "added_at": "2026-11-26 23:01:40",
@@ -1179,8 +1179,8 @@
     {
       "added_at": "2026-11-26 23:01:40",
       "album": {
-        "name": "Small Changes",
-        "url": "https://open.spotify.com/album/6dM03QWc4fgMFHqn2Qhrww"
+        "name": "Summer Clothes",
+        "url": "https://open.spotify.com/album/2QfJtIK3efePBUUoYgrgm3"
       },
       "artists": [
         {
@@ -1188,25 +1188,9 @@
           "url": "https://open.spotify.com/artist/0bzfPKdbXL5ezYW2z3UGQj"
         }
       ],
-      "duration_ms": 271930,
-      "name": "One And Only",
-      "url": "https://open.spotify.com/track/6sHsuOis3nIgem4wYxQY90"
-    },
-    {
-      "added_at": "2026-11-26 23:01:40",
-      "album": {
-        "name": "Eugene",
-        "url": "https://open.spotify.com/album/7FJKoKn7zy2OET6KtiJJp7"
-      },
-      "artists": [
-        {
-          "name": "Arlo Parks",
-          "url": "https://open.spotify.com/artist/4kIwETcbpuFgRukE8o7Opx"
-        }
-      ],
-      "duration_ms": 221804,
-      "name": "Eugene",
-      "url": "https://open.spotify.com/track/4S6PolgPZ5OLph314ww8Fg"
+      "duration_ms": 265505,
+      "name": "Summer Clothes",
+      "url": "https://open.spotify.com/track/1bOnbXldcr1DnseZ7getJp"
     },
     {
       "added_at": "2026-11-26 23:01:40",
@@ -1223,6 +1207,22 @@
       "duration_ms": 181130,
       "name": "Stolen Seasons",
       "url": "https://open.spotify.com/track/4I1MhYsQQ71wkE5DiCWw5T"
+    },
+    {
+      "added_at": "2026-11-26 23:01:40",
+      "album": {
+        "name": "Eugene",
+        "url": "https://open.spotify.com/album/7FJKoKn7zy2OET6KtiJJp7"
+      },
+      "artists": [
+        {
+          "name": "Arlo Parks",
+          "url": "https://open.spotify.com/artist/4kIwETcbpuFgRukE8o7Opx"
+        }
+      ],
+      "duration_ms": 221804,
+      "name": "Eugene",
+      "url": "https://open.spotify.com/track/4S6PolgPZ5OLph314ww8Fg"
     },
     {
       "added_at": "2026-11-26 23:01:40",
@@ -1275,6 +1275,22 @@
     {
       "added_at": "2026-11-26 23:01:40",
       "album": {
+        "name": "Another Day",
+        "url": "https://open.spotify.com/album/6R1HT6dVZC8FhJJzcVAecR"
+      },
+      "artists": [
+        {
+          "name": "Joy Oladokun",
+          "url": "https://open.spotify.com/artist/7rrTqtOUOwva4sgTx9C9F9"
+        }
+      ],
+      "duration_ms": 96273,
+      "name": "Another Day",
+      "url": "https://open.spotify.com/track/40vSSsueyIgxyVe8tXWFIU"
+    },
+    {
+      "added_at": "2026-11-26 23:01:40",
+      "album": {
         "name": "Lonely Island",
         "url": "https://open.spotify.com/album/0csQ5xD4LaQ7Zw2qOWis6L"
       },
@@ -1291,22 +1307,6 @@
       "duration_ms": 173415,
       "name": "Lonely Island",
       "url": "https://open.spotify.com/track/2yGiQ4RlVLczAorOE6vmTl"
-    },
-    {
-      "added_at": "2026-11-26 23:01:40",
-      "album": {
-        "name": "Another Day",
-        "url": "https://open.spotify.com/album/6R1HT6dVZC8FhJJzcVAecR"
-      },
-      "artists": [
-        {
-          "name": "Joy Oladokun",
-          "url": "https://open.spotify.com/artist/7rrTqtOUOwva4sgTx9C9F9"
-        }
-      ],
-      "duration_ms": 96273,
-      "name": "Another Day",
-      "url": "https://open.spotify.com/track/40vSSsueyIgxyVe8tXWFIU"
     },
     {
       "added_at": "2026-11-26 23:01:40",
@@ -1675,18 +1675,18 @@
     {
       "added_at": "2026-11-26 23:01:40",
       "album": {
-        "name": "Like a Song",
-        "url": "https://open.spotify.com/album/55ccEeNUbwGJ1qkJGezry0"
+        "name": "Julia",
+        "url": "https://open.spotify.com/album/71VHBPBBSf8P93F4uoo3si"
       },
       "artists": [
         {
-          "name": "OSKA",
-          "url": "https://open.spotify.com/artist/4aT85lix0NSNB6w9Ozzksq"
+          "name": "\u00c1sgeir",
+          "url": "https://open.spotify.com/artist/7xUZ4069zcyBM4Bn10NQ1c"
         }
       ],
-      "duration_ms": 207036,
-      "name": "Like a Song",
-      "url": "https://open.spotify.com/track/4ZCvntQK1mmnQIHUEj9OEl"
+      "duration_ms": 285240,
+      "name": "Julia",
+      "url": "https://open.spotify.com/track/3R6Tl3h7z21hPVz55ZEMeQ"
     }
   ],
   "unique_name": "Winter Chillout",

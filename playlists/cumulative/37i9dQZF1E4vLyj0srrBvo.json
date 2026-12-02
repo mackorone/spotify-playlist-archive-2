@@ -8066,6 +8066,24 @@
     {
       "album": {
         "name": "Le Tigre",
+        "url": "https://open.spotify.com/album/2xy6xJYFDXDaTJCBa5AfvU"
+      },
+      "artists": [
+        {
+          "name": "Le Tigre",
+          "url": "https://open.spotify.com/artist/2n6FviARgtjjimZXu18uRM"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184626,
+      "name": "Deceptacon",
+      "url": "https://open.spotify.com/track/10CSeJkdlHRoltdZDmpn3a"
+    },
+    {
+      "album": {
+        "name": "Le Tigre",
         "url": "https://open.spotify.com/album/5uybyur4cqQU2tbDDKRBBH"
       },
       "artists": [
@@ -15160,7 +15178,7 @@
       ],
       "date_added": "2022-03-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 277710,
       "name": "I'm God",
       "url": "https://open.spotify.com/track/0FVuyC9RP5MACjp4lgU3qZ"
@@ -18718,7 +18736,7 @@
       ],
       "date_added": "2023-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 199280,
       "name": "Lovers From The Past",
       "url": "https://open.spotify.com/track/69cGlmgNyMf2K6AvmLBuRD"
@@ -26576,7 +26594,7 @@
       ],
       "date_added": "2022-01-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 159315,
       "name": "Shinigami Eyes",
       "url": "https://open.spotify.com/track/0YQEWdfq3ajtNtK106Dr0k"
@@ -26836,7 +26854,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 200200,
       "name": "Sign From God",
       "url": "https://open.spotify.com/track/1xE8XCdFmG64QIqTplVLJm"
@@ -33868,7 +33886,7 @@
       ],
       "date_added": "2024-04-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 305760,
       "name": "World Princess Part II",
       "url": "https://open.spotify.com/track/7BSeKFoxuIBnkHEHsWscI9"

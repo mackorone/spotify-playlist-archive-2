@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYrg01Xmlew6.md) - [plain]
 
 > Solo rap da Napoli e dalla Campania\. Geolier in cover.
 
-[Spotify](https://open.spotify.com/user/spotify) - 227,676 likes - 75 songs - 3 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 227,671 likes - 75 songs - 3 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -65,7 +65,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYrg01Xmlew6.md) - [plain]
 | 55 | [FLOW LACOSTE](https://open.spotify.com/track/2KPjsuO3olYhmtXs9doqnK) | [Kalionte](https://open.spotify.com/artist/4EXgod8ey7HXn2o8zAOcAQ), [Tremezio](https://open.spotify.com/artist/02abHMifVy7w6c885Shskd) | [FLOW LACOSTE](https://open.spotify.com/album/3g90o8oZzDtb2xwr9N0jMZ) | 1:54 |
 | 56 | [BRUMOTTI](https://open.spotify.com/track/0A9r5sCaK9134x7wqeOrgX) | [Im Envy](https://open.spotify.com/artist/7ytMeRTs8xzSNOEOLnwEm7), [Heavy Drug](https://open.spotify.com/artist/7zcuu4KUSiqjHdk5naqAtp) | [MORE LIFE MIXTAPE](https://open.spotify.com/album/01jscX2lLDGiQQ3NFoSreh) | 2:25 |
 | 57 | [TERRORIST](https://open.spotify.com/track/5REi9GidMTcisKNmXHUyAd) | [El Chapo Junior](https://open.spotify.com/artist/1fWDYRSANxGCdDew83u6Wc), [EMDI](https://open.spotify.com/artist/1Qa7XkZpAw9Nk2nHiQLD6S) | [TERRORIST](https://open.spotify.com/album/0GtfXfhSj43kGiMrq0F16N) | 2:02 |
-| 58 | [EL PIBE DE ORO](https://open.spotify.com/track/2bkz0YDgPTNOto5OhskjbS) | [Geolier](https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s), [Poison Beatz](https://open.spotify.com/artist/2jnjbAYKylrmBMCFZE0OCK) | [EL PIBE DE ORO](https://open.spotify.com/album/78Ziu5LJzQEHNrjgW9t1D4) | 2:35 |
+| 58 | [EL PIBE DE ORO](https://open.spotify.com/track/2bkz0YDgPTNOto5OhskjbS) | [Geolier](https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s), [POISON](https://open.spotify.com/artist/2jnjbAYKylrmBMCFZE0OCK) | [EL PIBE DE ORO](https://open.spotify.com/album/78Ziu5LJzQEHNrjgW9t1D4) | 2:35 |
 | 59 | [FERRARI \(from "Uonderbois"\)](https://open.spotify.com/track/6RJW9DiBr1RDjgT4GdCSp7) | [Geolier](https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s), [Dat Boi Dee](https://open.spotify.com/artist/3wDn3kW2zDRLnaQAnX0S3x), [ROOM9](https://open.spotify.com/artist/3k3lLcA3Yy5tW7yhdFaDzU) | [DIO LO SA \- ATTO II](https://open.spotify.com/album/6zm0N3GCyTiHOD7V5i8TZQ) | 2:43 |
 | 60 | [Int 'o rione](https://open.spotify.com/track/0SbPMAgqOh6hi0xLa5gD8C) | [Cosang](https://open.spotify.com/artist/2WBEFXMgZrMWQzZvxXmpGu) | [Chi more pe'mme](https://open.spotify.com/album/5MBHrsqGDt3aEMPvTcuvHt) | 4:27 |
 | 61 | [Ksfa](https://open.spotify.com/track/53Ggzk6QHzzsIeJnoOsDNk) | [MV Killa](https://open.spotify.com/artist/0QqmgpgI0C1DyyDk49vnxY) | [Ksfa](https://open.spotify.com/album/2Qvg9yZAXZVUY90QR9gWQ4) | 2:40 |
@@ -74,7 +74,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYrg01Xmlew6.md) - [plain]
 | 64 | [BRATZ](https://open.spotify.com/track/5I3FJAEbsA6wHrCoNb5fhs) | [Lefar](https://open.spotify.com/artist/6SNUCXTHmzFQayw62hSCcV) | [BRATZ](https://open.spotify.com/album/2Uyn21YkIpQLeBAeWyZZfX) | 2:12 |
 | 65 | [TOTÓ E NINETTA](https://open.spotify.com/track/54mnZksfn6O5Cieq7F6dbR) | [Lefar](https://open.spotify.com/artist/6SNUCXTHmzFQayw62hSCcV), [Christian Liguori](https://open.spotify.com/artist/0ozb4x3nqp8fRb2WRgNKEn) | [TOTÓ E NINETTA](https://open.spotify.com/album/5qHjWT3a9n7xdxj7t0LBLR) | 2:26 |
 | 66 | [After](https://open.spotify.com/track/2AER0J35KMBE4ebo9lSPpu) | [Kalionte](https://open.spotify.com/artist/4EXgod8ey7HXn2o8zAOcAQ), [Kepa](https://open.spotify.com/artist/0STOPxbjhPEECpskdc6Qjg) | [After](https://open.spotify.com/album/1akNGoNhDBaev9Q9TL4xyM) | 1:54 |
-| 67 | [NU PARL, NU SENT, NU VEC](https://open.spotify.com/track/6FtNSMSavhz0jPx0CzwG3q) | [Geolier](https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s), [Poison Beatz](https://open.spotify.com/artist/2jnjbAYKylrmBMCFZE0OCK) | [DIO LO SA](https://open.spotify.com/album/1bdXMUERNI9dwREDryk6C7) | 2:14 |
+| 67 | [NU PARL, NU SENT, NU VEC](https://open.spotify.com/track/6FtNSMSavhz0jPx0CzwG3q) | [Geolier](https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s), [POISON](https://open.spotify.com/artist/2jnjbAYKylrmBMCFZE0OCK) | [DIO LO SA](https://open.spotify.com/album/1bdXMUERNI9dwREDryk6C7) | 2:14 |
 | 68 | [HASTA LA MUERTE](https://open.spotify.com/track/7rb3Fo6N2NhbsBlCtNjYUk) | [Capozanarky](https://open.spotify.com/artist/4L2hq3OboU70UVsqOrU6qt), [Paulbeatzz](https://open.spotify.com/artist/6fXM11nMcMwHW9ssWL4cK5) | [HASTA LA MUERTE](https://open.spotify.com/album/7BO0UzQeDgHK3g1rYcw4M5) | 2:34 |
 | 69 | [GHETTO STORY](https://open.spotify.com/track/1vbayyJl9wjEbA4Ck5biYI) | [Le\-one](https://open.spotify.com/artist/5Otk4eRecMMbC5YR4Iliou), [Junior K](https://open.spotify.com/artist/63pCdEiziMCDjGOdM1XCrJ) | [GHETTO STORY](https://open.spotify.com/album/5jrLRThUMyz6d3YJmgeoPp) | 3:00 |
 | 70 | [ME VULEV FA RUOSS](https://open.spotify.com/track/5ZBIeRCyYvb0nGEtsvuth8) | [Geolier](https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s) | [IL CORAGGIO DEI BAMBINI](https://open.spotify.com/album/5FAlSQMZ4j8pPa4sp0ZB4K) | 2:53 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYrg01Xmlew6.md) - [plain]
 | 74 | [COCO \(feat\. Frezza\)](https://open.spotify.com/track/0Ii2R9SawfnxkhNtUI5d7s) | [Dipinto](https://open.spotify.com/artist/26toJml6wSdf58ZgNG0ci9), [Frezza](https://open.spotify.com/artist/32G8poKFhw5C0um4jMXH9W) | [COCO \(feat\. Frezza\)](https://open.spotify.com/album/6cFTdq80CJtMxJSoXm760u) | 2:49 |
 | 75 | [Shawty \(feat\. ANNA\)](https://open.spotify.com/track/2FSyRgYesfoqC0xGVmHgeH) | [Yung Snapp](https://open.spotify.com/artist/4y5lvMadZv6NAv8RgcCRem), [ANNA](https://open.spotify.com/artist/7K80yOTC0Id95gRaOxDG5u) | [Shawty \(feat\. ANNA\)](https://open.spotify.com/album/0Lk62qOfyMoDWD4iIpNZjy) | 3:04 |
 
-Snapshot ID: `AAAAACA8BwHhrK7GHkHTk2fVnOjIRvGW`
+Snapshot ID: `AAAAABdIRCA8qzI0zPwXgfVt4a0Slx/4`

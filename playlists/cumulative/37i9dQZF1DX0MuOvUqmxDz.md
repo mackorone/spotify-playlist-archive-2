@@ -4,7 +4,7 @@
 
 > Celebrate the Holiday Season with your favorite country artists\. Cover: Dan + Shay
 
-366 songs - 19 hr 52 min
+367 songs - 19 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -368,6 +368,7 @@
 | [Wonderful Christmastime](https://open.spotify.com/track/5MGkEVBOb3kXpJWUdpcFgI) | [Aaron Watson](https://open.spotify.com/artist/5BKzvAPtNXnt0LwzGvKOH3) | [Wonderful Christmastime](https://open.spotify.com/album/7sKhjaPoLHAZUXfsmAGIdh) | 3:23 | 2021-12-16 | 2022-11-12 |
 | [Wonderful Christmastime](https://open.spotify.com/track/4hgiStykWNbJeVElAMW4EB) | [Lady A](https://open.spotify.com/artist/32WkQRZEVKSzVAAYqukAEA) | [On This Winter's Night \(Deluxe\)](https://open.spotify.com/album/6ww6efJkv3ytQfbEyMosPu) | 3:20 | 2021-12-16 |  |
 | [Wouldn’t Be Christmas](https://open.spotify.com/track/5GV4Vgimh8KiSf5UsW5W9o) | [Lady A](https://open.spotify.com/artist/32WkQRZEVKSzVAAYqukAEA) | [On This Winter's Night \(Volume 2\)](https://open.spotify.com/album/2b36acHD0MJvIT82Zoc6tV) | 3:26 | 2025-10-24 |  |
+| [wrapped](https://open.spotify.com/track/0J07dbTRq7s2h23Mbrh8Rn) | [Ashley Cooke](https://open.spotify.com/artist/2qwXeRk8VBAegbUnf3xdyi) | [wrapped](https://open.spotify.com/album/5YRVpljGiwjcVGQCblftzO) | 2:50 | 2026-12-01 |  |
 | [Wrapped](https://open.spotify.com/track/7mlkzuYpPC87TIpm3sLONF) | [Logan Mize](https://open.spotify.com/artist/7tje8UB3cuR1ZfeJx2U38T), [Jill Martin](https://open.spotify.com/artist/00TkpFjKsYMMdOUorf4L0E) | [Wrapped](https://open.spotify.com/album/1GzJpu40IWrcHNMt6lgHIu) | 3:08 | 2022-11-04 | 2023-12-09 |
 | [You Make It Feel Like Christmas \(feat\. Blake Shelton\)](https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ) | [Gwen Stefani](https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP), [Blake Shelton](https://open.spotify.com/artist/1UTPBmNbXNTittyMJrNkvw) | [You Make It Feel Like Christmas](https://open.spotify.com/album/58qdMDlJaZBYleY7Bf0gNc) | 2:36 | 2021-12-16 |  |
 | [You're a Mean One, Mr\. Grinch](https://open.spotify.com/track/14jBrACMWokYaK1qMyznP5) | [Canaan Cox](https://open.spotify.com/artist/6LcdklijxllKGfl4FWiv3D) | [You're a Mean One, Mr\. Grinch](https://open.spotify.com/album/24dsAqvKwTszZNu8SvDT3m) | 2:19 | 2022-10-21 | 2022-12-03 |

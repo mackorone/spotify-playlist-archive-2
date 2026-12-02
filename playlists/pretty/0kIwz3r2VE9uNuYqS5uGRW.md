@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 
 > 
 
-[CerVon Campbell](https://open.spotify.com/user/1275620579) - 523 likes - 310 songs - 16 hr 20 min
+[CerVon Campbell](https://open.spotify.com/user/1275620579) - 523 likes - 318 songs - 16 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -318,5 +318,13 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 | 308 | [Tu mirada](https://open.spotify.com/track/6nQiWo06oUAeFwWBvsYh4v) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Verso de amor](https://open.spotify.com/album/54Gb8eFYdCaoPW1trLPtqK) | 3:46 |
 | 309 | [Psyop \- Piano Ballata](https://open.spotify.com/track/0CZfa975EMmjpUrX7H4kxo) | [Berqfeld](https://open.spotify.com/artist/4RJcbX84C4EGrlQPn43YIr), [Miroslaw Bojadzijew](https://open.spotify.com/artist/1XQQujTdjrWCCWpG8Iqu4Y) | [Psyop \(Piano Ballata\)](https://open.spotify.com/album/4CQZbuoogORxfvsixj6OEW) | 2:53 |
 | 310 | [Roller Coaster](https://open.spotify.com/track/2u7Fqv2VrrLPd3qbQVvSWC) | [Tyler J\. Thierry](https://open.spotify.com/artist/05GcYwcTVPFZdSZwiYNlS4), [liam vee](https://open.spotify.com/artist/77zlFkyzNmuNZ5CXGfkVLw), [Serein Vail](https://open.spotify.com/artist/0UFwvMZiZYu8iv4dyyVOt8), [Reynakah](https://open.spotify.com/artist/5YnNwdL9oVehL2bWoBnDek), [New Soul Renaissance](https://open.spotify.com/artist/339M72HUxlsIPR0JfDBK0J) | [Roller Coaster](https://open.spotify.com/album/10k86T5QXMw3z8tSUsxstE) | 4:18 |
+| 311 | [Cat On A Sofa](https://open.spotify.com/track/4RAg254W5pNhp8I10LkDbc) | [Glorification](https://open.spotify.com/artist/5VAtjGCSSccAG7AoeyxM5I) | [One](https://open.spotify.com/album/6Nq8LT0hzTEbeMBOKKLA34) | 3:05 |
+| 312 | [Country Everything](https://open.spotify.com/track/6wItqymIFT0j0CBRS3KXQW) | [Sammy Vulcano](https://open.spotify.com/artist/1L3MIDDjLX2WaGGEv1bWCW) | [Country Everything](https://open.spotify.com/album/0rf5lWI0UWF87frZV9F81N) | 2:42 |
+| 313 | [Put On A Show!](https://open.spotify.com/track/2uC9o6BfapmtW05ixeNenP) | [SxarOffTheDot](https://open.spotify.com/artist/5kXoRdlX4GR1RmUz5mnRdy) | [Put On A Show!](https://open.spotify.com/album/2oMQyR6YsIrciNQ5dDlzTq) | 1:53 |
+| 314 | [Sexy \- Remix](https://open.spotify.com/track/3jeDbGhhGe8M3kluM7mDD9) | [kallsy](https://open.spotify.com/artist/6CyEzLNEAcqslC9vaz1iQQ), [Lil Dresh](https://open.spotify.com/artist/361HWDvqSzeFMqVgsL61kh), [ceURR](https://open.spotify.com/artist/6Y0WoIjWZioX80GDPiAirt), [ban](https://open.spotify.com/artist/5Dgf4DwTRg0f7ihaa0iBws), [Keymi k](https://open.spotify.com/artist/1qNUDtQKh41b70x5ly7EYp) | [Sexy \(Remix\)](https://open.spotify.com/album/6xXao3zx5dcvyQMZXGafLl) | 2:27 |
+| 315 | [Flüchtlinge \- Radio Edit](https://open.spotify.com/track/1ENK4X6NnxxdR0uIU0XwUI) | [The Parachute Testers](https://open.spotify.com/artist/1PAxZHUziAlRgffxOonf9E) | [Flüchtlinge \(Radio Edit\)](https://open.spotify.com/album/6XEsZm9oyuI3NN01NnFUVD) | 4:40 |
+| 316 | [Adicto](https://open.spotify.com/track/7bqaf2sFaWXhMaZUrxVdK3) | [Mala Fama G](https://open.spotify.com/artist/6CmxGetOUMaZvdL2QQeLRY), [Ares King](https://open.spotify.com/artist/3GkOybDIwGRVuBUT2P8SLf), [Mik](https://open.spotify.com/artist/4Resxza12ju31YHeXh6O45) | [Adicto](https://open.spotify.com/album/4kUjP7UDFlxi1LtbshdHUV) | 2:42 |
+| 317 | [Judas Lips](https://open.spotify.com/track/70O6QgZMjz5658ilPSYwnW) | [Graveyard Choir](https://open.spotify.com/artist/0RtF7RdYO3Jfhmw0JQSmX2) | [Judas Lips](https://open.spotify.com/album/5oC2TeGMtyH0mLXLeYngUQ) | 3:33 |
+| 318 | [The Golden West](https://open.spotify.com/track/3aRUelYfSHAu7ajSUMFcOV) | [August Gladstone](https://open.spotify.com/artist/5ZCN2uiVqxsgqOK8jdbq3E) | [The Golden West](https://open.spotify.com/album/2F5b0oX0H03x7aBqKRcVOd) | 6:01 |
 
-Snapshot ID: `AAAWPFN/GbdT17LYEiRyCRdz5tZfgp6U`
+Snapshot ID: `AAAWRAYe6qM7LJzzTuL8ttnjXliv/th4`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 
 > New music from Issah, Bleu Soleil, RnBoi, Charlotte de Witte, Caballero  and more...
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,128 likes - 126 songs - 6 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,123 likes - 126 songs - 6 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -135,4 +135,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 | 125 | [Kounti Cheba](https://open.spotify.com/track/1EdCSgjHQMhVhh25hOkSpQ) | [Acid Arab](https://open.spotify.com/artist/3ShO8tPKqXUUpOA0urOWW7), [Sofiane Saidi](https://open.spotify.com/artist/6VnkIRZde53ai5TtkMulr4) | [Kounti Cheba](https://open.spotify.com/album/6SdhigT1ohDmNivkwZc3hp) | 3:31 |
 | 126 | [Mistakes](https://open.spotify.com/track/4f4jkb9MYqeuwWvazzyOdd) | [Blynk](https://open.spotify.com/artist/5QudGDXQi1yGCjENRjMNeQ) | [Mistakes](https://open.spotify.com/album/0Z08bUOG6QXnGWnamsjtTA) | 2:35 |
 
-Snapshot ID: `AAAAAJUh7jisdZisYEKL9VmycFyyEOeR`
+Snapshot ID: `AAAAAC10Q4ymULzWc+HvJoX56d1+Mlrd`

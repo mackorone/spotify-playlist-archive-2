@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Con todo el sentimiento andino! Foto: William Luna",
-  "num_followers": 71294,
+  "num_followers": 71316,
   "original_name": "Huaynos Cl\u00e1sicos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABFDR2c2ZSaN8Sww0Mcij1TNX/zl",
+  "snapshot_id": "AAAAAGkJsMOJoc8wEiAm5cMMes95OWtL",
   "tracks": [
     {
       "added_at": "2024-06-24 17:38:16",
@@ -531,22 +531,6 @@
     {
       "added_at": "2024-06-24 17:38:16",
       "album": {
-        "name": "Yo Soy el Amor, Vol. 15",
-        "url": "https://open.spotify.com/album/6gCMVRPtf57mWK4belnSRo"
-      },
-      "artists": [
-        {
-          "name": "Ra\u00fal Arqu\u00ednigo",
-          "url": "https://open.spotify.com/artist/0Fai0nBdLeTWPHpSMeVzfO"
-        }
-      ],
-      "duration_ms": 340653,
-      "name": "Yo Soy el Amor",
-      "url": "https://open.spotify.com/track/71uueguZUf1L9CqA8zQM0B"
-    },
-    {
-      "added_at": "2024-06-24 17:38:16",
-      "album": {
         "name": "Selecci\u00f3n de Huaynos: Centro - Sur",
         "url": "https://open.spotify.com/album/1EnGdpyue1EVF0XlGdhmeO"
       },
@@ -559,6 +543,22 @@
       "duration_ms": 160173,
       "name": "Remembranzas",
       "url": "https://open.spotify.com/track/6h4mOqdnuu7mnAaHFlWrNR"
+    },
+    {
+      "added_at": "2024-06-24 17:38:16",
+      "album": {
+        "name": "Yo Soy el Amor, Vol. 15",
+        "url": "https://open.spotify.com/album/6gCMVRPtf57mWK4belnSRo"
+      },
+      "artists": [
+        {
+          "name": "Ra\u00fal Arqu\u00ednigo",
+          "url": "https://open.spotify.com/artist/0Fai0nBdLeTWPHpSMeVzfO"
+        }
+      ],
+      "duration_ms": 340653,
+      "name": "Yo Soy el Amor",
+      "url": "https://open.spotify.com/track/71uueguZUf1L9CqA8zQM0B"
     },
     {
       "added_at": "2024-06-24 17:38:16",
@@ -611,22 +611,6 @@
     {
       "added_at": "2024-06-24 17:38:16",
       "album": {
-        "name": "Folklore",
-        "url": "https://open.spotify.com/album/1muX3zfFprVt4WLCxrXF0h"
-      },
-      "artists": [
-        {
-          "name": "Tupay",
-          "url": "https://open.spotify.com/artist/0AMd5Lv1a9CTAdLfbIkf8F"
-        }
-      ],
-      "duration_ms": 228800,
-      "name": "Granadita",
-      "url": "https://open.spotify.com/track/7KU47DKSR3mZVPCHYoQnQw"
-    },
-    {
-      "added_at": "2024-06-24 17:38:16",
-      "album": {
         "name": "Los Grandes del Folklore Peruano",
         "url": "https://open.spotify.com/album/5ZG4tBKt2aJqOtaX2qbuUF"
       },
@@ -643,18 +627,34 @@
     {
       "added_at": "2024-06-24 17:38:16",
       "album": {
-        "name": "Angel Bedrillana (Mestizo)",
-        "url": "https://open.spotify.com/album/4BKlcQZgjkudPLXUayFHLG"
+        "name": "Folklore",
+        "url": "https://open.spotify.com/album/1muX3zfFprVt4WLCxrXF0h"
       },
       "artists": [
         {
-          "name": "\u00c1ngel Bedrillana",
-          "url": "https://open.spotify.com/artist/6gTTDix3FA5TyyW4iEx9aR"
+          "name": "Tupay",
+          "url": "https://open.spotify.com/artist/0AMd5Lv1a9CTAdLfbIkf8F"
         }
       ],
-      "duration_ms": 237506,
-      "name": "Bella Mestiza",
-      "url": "https://open.spotify.com/track/5NRAUbtk0aTVzhB2jxkN7h"
+      "duration_ms": 228800,
+      "name": "Granadita",
+      "url": "https://open.spotify.com/track/7KU47DKSR3mZVPCHYoQnQw"
+    },
+    {
+      "added_at": "2024-06-24 17:38:16",
+      "album": {
+        "name": "Para Ti",
+        "url": "https://open.spotify.com/album/4HU9eCiuTHoxRANEAlQ8xu"
+      },
+      "artists": [
+        {
+          "name": "Max Castro",
+          "url": "https://open.spotify.com/artist/0yBAksfvttaIwTvj812Ytr"
+        }
+      ],
+      "duration_ms": 361573,
+      "name": "Huaynos Norte\u00f1os (Todo Empez\u00f3 Como Jugando / Casualidad)",
+      "url": "https://open.spotify.com/track/3xmSFdTIOFgFrbIN2q4IiY"
     },
     {
       "added_at": "2024-06-24 17:38:16",
@@ -671,6 +671,22 @@
       "duration_ms": 264855,
       "name": "Expreso Puquio",
       "url": "https://open.spotify.com/track/7vEXd2YBNHeyeY9YOBB83K"
+    },
+    {
+      "added_at": "2024-06-24 17:38:16",
+      "album": {
+        "name": "Angel Bedrillana (Mestizo)",
+        "url": "https://open.spotify.com/album/4BKlcQZgjkudPLXUayFHLG"
+      },
+      "artists": [
+        {
+          "name": "\u00c1ngel Bedrillana",
+          "url": "https://open.spotify.com/artist/6gTTDix3FA5TyyW4iEx9aR"
+        }
+      ],
+      "duration_ms": 237506,
+      "name": "Bella Mestiza",
+      "url": "https://open.spotify.com/track/5NRAUbtk0aTVzhB2jxkN7h"
     },
     {
       "added_at": "2024-06-24 17:38:16",
@@ -735,22 +751,6 @@
     {
       "added_at": "2024-06-24 17:38:16",
       "album": {
-        "name": "Para Ti",
-        "url": "https://open.spotify.com/album/4HU9eCiuTHoxRANEAlQ8xu"
-      },
-      "artists": [
-        {
-          "name": "Max Castro",
-          "url": "https://open.spotify.com/artist/0yBAksfvttaIwTvj812Ytr"
-        }
-      ],
-      "duration_ms": 361573,
-      "name": "Huaynos Norte\u00f1os (Todo Empez\u00f3 Como Jugando / Casualidad)",
-      "url": "https://open.spotify.com/track/3xmSFdTIOFgFrbIN2q4IiY"
-    },
-    {
-      "added_at": "2024-06-24 17:38:16",
-      "album": {
         "name": "A..estilo propio y jaranero",
         "url": "https://open.spotify.com/album/3p3as9EChM0uXAteOZ2oZo"
       },
@@ -799,22 +799,6 @@
     {
       "added_at": "2024-06-24 17:38:16",
       "album": {
-        "name": "Un Sentimiento de Amor",
-        "url": "https://open.spotify.com/album/2TBbljVi1JnwCNuVMBHmiJ"
-      },
-      "artists": [
-        {
-          "name": "Ra\u00edces D'Jauja",
-          "url": "https://open.spotify.com/artist/2i5IMep3W8A3oFcCI3kp0D"
-        }
-      ],
-      "duration_ms": 277603,
-      "name": "Amor Ajeno",
-      "url": "https://open.spotify.com/track/3UlgjKoybmeyMmfIspHBe9"
-    },
-    {
-      "added_at": "2024-06-24 17:38:16",
-      "album": {
         "name": "Canto Natural del Ande",
         "url": "https://open.spotify.com/album/2DvR3oevJSf8Hc8xuSoYWL"
       },
@@ -827,6 +811,22 @@
       "duration_ms": 309973,
       "name": "Huaylla Ichu",
       "url": "https://open.spotify.com/track/1tW0fte6lqArX11vd3rQyW"
+    },
+    {
+      "added_at": "2024-06-24 17:38:16",
+      "album": {
+        "name": "Un Sentimiento de Amor",
+        "url": "https://open.spotify.com/album/2TBbljVi1JnwCNuVMBHmiJ"
+      },
+      "artists": [
+        {
+          "name": "Ra\u00edces D'Jauja",
+          "url": "https://open.spotify.com/artist/2i5IMep3W8A3oFcCI3kp0D"
+        }
+      ],
+      "duration_ms": 277603,
+      "name": "Amor Ajeno",
+      "url": "https://open.spotify.com/track/3UlgjKoybmeyMmfIspHBe9"
     },
     {
       "added_at": "2024-06-24 17:38:16",

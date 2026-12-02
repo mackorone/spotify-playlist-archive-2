@@ -4,7 +4,7 @@
 
 > Raise a voice and testify the goodness of God\.  Cover: Malcolm Rue
 
-625 songs - 2 day 1 hr 29 min
+626 songs - 2 day 1 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -58,6 +58,7 @@
 | [Baba](https://open.spotify.com/track/0YMnqOrQWPwXWMMY1L0WBL) | [Ryan Ofei](https://open.spotify.com/artist/1pQ5oAMGcFhkkuLqGJQUCd), [CalledOut Music](https://open.spotify.com/artist/3VY7IlU2547DIC1ca88lRH), [Annatoria](https://open.spotify.com/artist/6008gjU9UTUCfLZoSun5SH) | [Baba](https://open.spotify.com/album/6gVypj6pUdBwercL6Jxtlp) | 3:31 | 2024-04-12 | 2024-05-05 |
 | [Baba Oh](https://open.spotify.com/track/7kOezDLrt87YbPZfgv7qub) | [Jonathan Nelson](https://open.spotify.com/artist/4oI0W9neUi7nvxcQKDY5Xa), [Sonnie Badu](https://open.spotify.com/artist/52tpqX8Cxa7eiWUgHHSWBo) | [Fearless \(Deluxe Edition\)](https://open.spotify.com/album/2VZ2wxXREyzvLSGDdQtDsD) | 5:23 | 2023-04-07 | 2023-05-26 |
 | [Baba Siyabonga](https://open.spotify.com/track/3P5iI9ugl1d0P5muGcT3Q8) | [Umlazi Gospel Choir The Original](https://open.spotify.com/artist/0V7olBRdnevHisGlCmbz02) | [BABA SIYABONGA](https://open.spotify.com/album/6yH43drdOZTVRNgLvmWfyZ) | 7:02 | 2026-08-07 | 2026-08-21 |
+| [Bayede](https://open.spotify.com/track/5JamrVIOGP4xBg00zMpEAc) | [Thanda Choir](https://open.spotify.com/artist/0A2XryBGpXQ6fYWTRTzl9a) | [A Place We Call Home](https://open.spotify.com/album/60DfAfmOv2nJCwkU5N6Czx) | 4:48 | 2026-11-27 |  |
 | [Be Lifted](https://open.spotify.com/track/12omLhLOOs0t72m57I1a47) | [MOGmusic](https://open.spotify.com/artist/0s17P9R9hTZUlgxDnvLBFW) | [Be Lifted](https://open.spotify.com/album/3l8jlweNAVDvELMaia4zd9) | 8:25 | 2024-03-29 | 2024-04-05 |
 | [Benefit](https://open.spotify.com/track/36sznNt2BniOB8BWYpWYmP) | [Rotimikeys](https://open.spotify.com/artist/6kMfCacgijUReCAskGVQwR), [Gaise Baba](https://open.spotify.com/artist/5pFY8yo0PDefGs7laYnNwo) | [Benefit](https://open.spotify.com/album/67V2Bol3ar6ZqB5PXL7MQ8) | 6:59 | 2025-10-17 | 2026-03-13 |
 | [Beyond me \- Live at Yalic, Abuja](https://open.spotify.com/track/14ZcU8XXyH3tyzG5IKATnG) | [Yadah](https://open.spotify.com/artist/3NVaeJiV5H9k9Y67G0hI3q), [Mercy Chinwo](https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp), [Prospa Ochimana](https://open.spotify.com/artist/4tFkCYyWjDUXCHKqBpqw4g), [Chris Morgan](https://open.spotify.com/artist/40n0HESbOmwGQh401vtbWM) | [Beyond me \(Live at Yalic, Abuja\)](https://open.spotify.com/album/6MCsoe8mI0KatCIXP4GcL9) | 9:58 | 2024-03-29 | 2024-04-05 |
@@ -562,7 +563,7 @@
 | [UZWAZO ME](https://open.spotify.com/track/2QnLiyTitKVp7HUJTewKwz) | [Naomi Classik](https://open.spotify.com/artist/6UvgdnOto2BWiiK8ycagqW) | [UZWAZO ME](https://open.spotify.com/album/4mEDVhMAcz8SqSGi2YxOfJ) | 4:27 | 2026-02-27 | 2026-03-13 |
 | [Victory](https://open.spotify.com/track/6GL0fX7lcTWiWqdCocOLk7) | [Eben](https://open.spotify.com/artist/5vJ3Jo3CZKmiYSUDdm6lpm) | [Victory](https://open.spotify.com/album/5Ey8poQmq9WAuTlHBwHPZ6) | 3:50 | 2023-04-07 | 2025-05-31 |
 | [Victory](https://open.spotify.com/track/5pcpmt28hIjhHYA40yhCQP) | [MUNGU FENI](https://open.spotify.com/artist/28jInFXJyrUOt031oBINu9) | [Victory](https://open.spotify.com/album/30Qjic9AW3hM0B3ZIGaKV5) | 2:54 | 2026-10-09 |  |
-| [Victory Belongs To Jesus \- Live](https://open.spotify.com/track/0Bgd1ABS94lhwYDCEQHpsP) | [Todd Dulaney](https://open.spotify.com/artist/41OAtBkqAXVdMlteKlhrZz) | [A Worshipper's Heart \(Live\)](https://open.spotify.com/album/1jjOEtC7Kr6GjyWiyipYCB) | 5:44 | 2023-12-29 |  |
+| [Victory Belongs To Jesus \- Live](https://open.spotify.com/track/0Bgd1ABS94lhwYDCEQHpsP) | [Todd Dulaney](https://open.spotify.com/artist/41OAtBkqAXVdMlteKlhrZz) | [A Worshipper's Heart \(Live\)](https://open.spotify.com/album/1jjOEtC7Kr6GjyWiyipYCB) | 5:44 | 2023-12-29 | 2026-12-02 |
 | [Victory II](https://open.spotify.com/track/0wHtW8xL9e8ZcmYHZF2Z56) | [Trulyf](https://open.spotify.com/artist/5ZUa3dmEgvwGwb8h8bA3hl), [Chizie](https://open.spotify.com/artist/0lRLfkXoAdbBLSfokQH9xE) | [Victory II](https://open.spotify.com/album/1jNXrlwsFkS9n1nr4JU65u) | 2:45 | 2026-07-24 | 2026-08-07 |
 | [Victory Is Yours](https://open.spotify.com/track/4hBEOB5ZqedLKDUyB1IZsh) | [Steve Williz](https://open.spotify.com/artist/6btXkqPkFD0w39C299Gz2K) | [Victory Is Yours](https://open.spotify.com/album/54LEKSQBKV03yOyGBLzhG0) | 5:00 | 2026-03-27 | 2026-05-22 |
 | [Victory Song](https://open.spotify.com/track/40sjTKH9XM4BEToiQdbyIq) | [Sammie Ekpoh](https://open.spotify.com/artist/58Z6C1up0cgaEMwspOtqO0), [TBabz](https://open.spotify.com/artist/2EmUjaYdA6kGxwZXzAGq7V) | [Victory Song](https://open.spotify.com/album/74aVBnCplKOcQiXHPJ0jx4) | 2:56 | 2023-06-16 | 2023-06-23 |

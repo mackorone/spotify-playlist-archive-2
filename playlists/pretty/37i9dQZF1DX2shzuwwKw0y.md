@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2shzuwwKw0y.md) - [plain]
 
 > Del rancho a la ciudad, las historias que pocos se atreven a contar\. Cover: Bajo Perfil, Jorsshh
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,422,148 likes - 75 songs - 3 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,421,909 likes - 75 songs - 3 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2shzuwwKw0y.md) - [plain]
 | 74 | [Merino](https://open.spotify.com/track/3Vc3AYEnEtFFIq4V9hJ6sS) | [Alejandro Buelna](https://open.spotify.com/artist/5CLkLBa8amfsdvs6b1R7Cv) | [Merino](https://open.spotify.com/album/1o3si09fqzIbnhJv86igIs) | 3:20 |
 | 75 | [JEFFREY PALMS](https://open.spotify.com/track/1Y7dCW7WtcDm85xzRUm39G) | [Tombochio](https://open.spotify.com/artist/76yamFWr2gZGn03EaAbX2r) | [STAR \(Deluxe Version\)](https://open.spotify.com/album/3ulpgz1vE0A0Mw8wrUbdnn) | 3:15 |
 
-Snapshot ID: `AAAAANSuMsK/MQckH6/Fi+t1/G67psA0`
+Snapshot ID: `AAAAAHoPxcCYPdUpkCXMX7U0E88Kqc6g`

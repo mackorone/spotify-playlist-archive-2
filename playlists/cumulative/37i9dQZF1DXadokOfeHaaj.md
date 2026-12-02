@@ -4,7 +4,7 @@
 
 > The best new electronic indie music\. Cover: FKJ
 
-568 songs - 1 day 11 hr 37 min
+569 songs - 1 day 11 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -258,7 +258,7 @@
 | [Jomox](https://open.spotify.com/track/6Iwafu6i0DMmlozUQ8Sh5v) | [Mount Kimbie](https://open.spotify.com/artist/3NUtpWpGDoffm3RCGhSHtl) | [Jomox](https://open.spotify.com/album/0AiFx5KOe51ZbpG05xNk82) | 2:56 | 2026-08-20 |  |
 | [Journey \(feat\. Mysie\)](https://open.spotify.com/track/3aZ8RfhiOdUJEP6h2H17y6) | [Bondax](https://open.spotify.com/artist/4qobOrZpdUri80gScwsHfs), [Mysie](https://open.spotify.com/artist/3rf7cB2o79L2LEcl9HIjAf) | [Journey \(feat\. Mysie\)](https://open.spotify.com/album/7ctNCieIMcJdrHIgdLmJKW) | 5:00 | 2024-02-02 | 2024-10-25 |
 | [JOY \(Light In The Dark\)](https://open.spotify.com/track/6rZfjIl7gepUSwkmi22luo) | [Joy Anonymous](https://open.spotify.com/artist/3pK4EcflBpG1Kpmjk5LK2R) | [JOY \(Light In The Dark\)](https://open.spotify.com/album/4O6IC1c67UMYoDaZp0FMWS) | 4:56 | 2026-05-21 |  |
-| [Joy Without Sound](https://open.spotify.com/track/1iBXitX6n5iiKI9U6eETKF) | [TOKiMONSTA](https://open.spotify.com/artist/3VwKSHAfgzV1DOHV0aANCI) | [Joy Without Sound](https://open.spotify.com/album/6Em2Qts5UUnhfcXqFZKicy) | 3:15 | 2026-05-21 |  |
+| [Joy Without Sound](https://open.spotify.com/track/1iBXitX6n5iiKI9U6eETKF) | [TOKiMONSTA](https://open.spotify.com/artist/3VwKSHAfgzV1DOHV0aANCI) | [Joy Without Sound](https://open.spotify.com/album/6Em2Qts5UUnhfcXqFZKicy) | 3:15 | 2026-05-21 | 2026-12-02 |
 | [Jumpstart](https://open.spotify.com/track/6urZNn4FFWnMBLJUiZgsuE) | [Duke Boara](https://open.spotify.com/artist/6EL8x2zkCRGzb32jvrSI56) | [Jumpstart](https://open.spotify.com/album/0EmggiykaPJjUKY75ZC5Nr) | 3:21 | 2026-05-07 | 2026-05-12 |
 | [JUST FRIENDS](https://open.spotify.com/track/37QEOk1qyAZFVLL5YApiht) | [Weval](https://open.spotify.com/artist/12tZvy2xFpWSkuJ3FsfisZ) | [JUST FRIENDS](https://open.spotify.com/album/2KNsDuRNuH5DxQui3aqEyV) | 2:24 | 2025-05-29 | 2025-08-02 |
 | [Keep Me Satisfied](https://open.spotify.com/track/4OxDppy29ZuxXgQ1kMEjCr) | [Jungle](https://open.spotify.com/artist/59oA5WbbQvomJz2BuRG071) | [Keep Me Satisfied](https://open.spotify.com/album/6QDVSbU4yXnw4TEmTynaQM) | 2:25 | 2025-01-17 | 2026-05-08 |
@@ -391,6 +391,7 @@
 | [Push](https://open.spotify.com/track/3AR9Sugs4aT9ySDW0HxCE1) | [Tensnake](https://open.spotify.com/artist/75nC6MXUalYZSOd7OfNkwq), [Gerd Janson](https://open.spotify.com/artist/4jLpm91Tyk2TRgv43bMfZO) | [Push](https://open.spotify.com/album/2wH2XtlNwmJ7PXhkS95046) | 3:08 | 2025-11-07 | 2026-02-13 |
 | [Push Me](https://open.spotify.com/track/3DQHSzs0mtdCHXEPtH1KlQ) | [Bubble Love](https://open.spotify.com/artist/0Uu5MoqXbYYsMb6HLw0X62), [Ross from Friends](https://open.spotify.com/artist/1Ma3pJzPIrAyYPNRkp3SUF) | [Push Me](https://open.spotify.com/album/7CKm52JVypwpu4AZUNDcCL) | 4:39 | 2025-01-17 | 2025-02-14 |
 | [Push Your Luck](https://open.spotify.com/track/1pGQxA5WmastPlyeA8lehb) | [Riva Starr](https://open.spotify.com/artist/1TRFAJu3Cw64APToZaGk9D), [Close Counters](https://open.spotify.com/artist/1b94FVTCNMq9gU78ByW6iY), [Andre Espeut](https://open.spotify.com/artist/3KYR1NVEcMfJ657LhKRpJn) | [Push Your Luck](https://open.spotify.com/album/2rwVMye7syhegyryqsfmWA) | 6:41 | 2026-08-20 | 2026-11-05 |
+| [Put It On](https://open.spotify.com/track/0m8snJeote0c7mfV150PK2) | [Just For Fun](https://open.spotify.com/artist/5jCHlaCfuvJlyn5a4yap3t), [DJ BORING](https://open.spotify.com/artist/3MkIU5jhXTMK9pYQTRVI6p) | [Put It On](https://open.spotify.com/album/6GqrnbNzMfdC1xptE8Fm0F) | 3:52 | 2026-11-04 |  |
 | [Put Your Love On Me \(feat\. Henry Camamile\)](https://open.spotify.com/track/3vgDmz3zXSanBA52SeTmtD) | [Claptone](https://open.spotify.com/artist/4mncDFjVLUa3s025Tct3Ry), [Sea Girls](https://open.spotify.com/artist/45FqwUG4hTT6d39r2HUsUe), [Henry Camamile](https://open.spotify.com/artist/3F51YwK7ZvWbmxaBj8qAoB) | [Put Your Love On Me \(feat\. Henry Camamile\)](https://open.spotify.com/album/2nQZyTRC7ckSchCSdvL9Vg) | 3:19 | 2025-05-08 | 2025-07-07 |
 | [Questions](https://open.spotify.com/track/37dmaWoFI8PEM0T7O0BCiP) | [Slum Sociable](https://open.spotify.com/artist/0J626PVezyRujeAfXAssnH) | [Questions](https://open.spotify.com/album/2IKzJwdIzDW8TOiHVf6J2H) | 3:19 | 2021-10-28 | 2024-04-12 |
 | [qué les pasó a mis amigos?](https://open.spotify.com/track/5m1V6BHPqQr9yNNoMfkdot) | [Ela Minus](https://open.spotify.com/artist/4rdJkXHNrMgowlwUdQAg8T), [Nick León](https://open.spotify.com/artist/3qOGTt4eTeEkCn3efhAGu2) | [qué les pasó a mis amigos?](https://open.spotify.com/album/5SmSZtFGvZ4eHV75gahuLZ) | 6:18 | 2026-08-20 | 2026-10-16 |

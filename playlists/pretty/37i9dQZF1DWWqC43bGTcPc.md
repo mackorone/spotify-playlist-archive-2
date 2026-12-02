@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqC43bGTcPc.md) - [plain]
 
 > 最新最 HITO 的華語流行歌曲就在這立即收聽！Cover: 陳華
 
-[Spotify](https://open.spotify.com/user/spotify) - 513,696 likes - 50 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 513,704 likes - 50 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqC43bGTcPc.md) - [plain]
 | 49 | [寶貝愛人 \- 電影《消失的金鳳娜》主題曲](https://open.spotify.com/track/3GUXim7dzlK1mOKbMLY57m) | [A\-Lin](https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a) | [寶貝愛人 \(電影《消失的金鳳娜》主題曲\)](https://open.spotify.com/album/12RnqwIVDpjQTxN6PoYMGB) | 3:25 |
 | 50 | [懂的都懂](https://open.spotify.com/track/6MDgM4iLuZajkwEYwsnxrH) | [Dizzy Dizzo 蔡詩芸](https://open.spotify.com/artist/5rEuIFwgGGp7t4b3t8ShJw) | [懂的都懂](https://open.spotify.com/album/4UmlHS19LWaNyYkcco8aRT) | 2:34 |
 
-Snapshot ID: `AAAAAN3qCh8IYTJJlxe52tJ4XW7b3tWS`
+Snapshot ID: `AAAAALEMrQISuotnuDdahEHyRiS6Xn1c`

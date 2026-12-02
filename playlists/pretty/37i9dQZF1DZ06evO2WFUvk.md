@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2WFUvk.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,355 likes - 28 songs - 1 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,357 likes - 28 songs - 1 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,4 +37,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2WFUvk.md) - [plain]
 | 27 | [Till The Morning Comes](https://open.spotify.com/track/1BSipA4lrQIgMoHxKHngH3) | [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [Till The Morning Comes](https://open.spotify.com/album/0xd0xjiGdOcNtKs9cklvsJ) | 3:13 |
 | 28 | [Golden Hours](https://open.spotify.com/track/2eTqW4HE1zcVuOSk6QFPTH) | [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [Golden Hours](https://open.spotify.com/album/11cARF6VJFiRL3GNzCeCdb) | 3:14 |
 
-Snapshot ID: `awtrAAAAAAAZkZjyGykhnNl9EzGtXwre`
+Snapshot ID: `awy8gAAAAABZDi28Nx+GHI1Cuhjvdsmm`

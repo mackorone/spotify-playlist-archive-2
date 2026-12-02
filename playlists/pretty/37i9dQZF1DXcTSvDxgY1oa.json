@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAC8m58uaP3rQ3g0v58ihcOhLrOq2",
+  "snapshot_id": "AAAAAFQlOYIlWhHUZRgvLFJzsA8Jq9Mf",
   "tracks": [
     {
       "added_at": "2026-10-20 11:45:56",
@@ -327,6 +327,22 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
+        "name": "On This Lonely Day",
+        "url": "https://open.spotify.com/album/3isk75FHFtqwnh1Of3XIh5"
+      },
+      "artists": [
+        {
+          "name": "REZA",
+          "url": "https://open.spotify.com/artist/0wjlCODq8kQfXBfHMGw8nh"
+        }
+      ],
+      "duration_ms": 199364,
+      "name": "On This Lonely Day",
+      "url": "https://open.spotify.com/track/7eRs4FhnZzRx7rmSLRhUUZ"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
         "name": "Healing",
         "url": "https://open.spotify.com/album/2avYOcdmUpfxXIQcdcJUs4"
       },
@@ -343,22 +359,6 @@
       "duration_ms": 163960,
       "name": "Healing",
       "url": "https://open.spotify.com/track/4GVbsI3QSEfA3zFukkGJu8"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
-        "name": "On This Lonely Day",
-        "url": "https://open.spotify.com/album/3isk75FHFtqwnh1Of3XIh5"
-      },
-      "artists": [
-        {
-          "name": "REZA",
-          "url": "https://open.spotify.com/artist/0wjlCODq8kQfXBfHMGw8nh"
-        }
-      ],
-      "duration_ms": 199364,
-      "name": "On This Lonely Day",
-      "url": "https://open.spotify.com/track/7eRs4FhnZzRx7rmSLRhUUZ"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -395,22 +395,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "okaydokay_",
-        "url": "https://open.spotify.com/album/3rl7bg0nT0CR4JGufRgOqX"
-      },
-      "artists": [
-        {
-          "name": "Magazines",
-          "url": "https://open.spotify.com/artist/24YiCboyRa5iK3cHYgzjaz"
-        }
-      ],
-      "duration_ms": 160517,
-      "name": "okaydokay_",
-      "url": "https://open.spotify.com/track/5Xp3lIVEYqF1XhxVOMxrTU"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Snelle Planga",
         "url": "https://open.spotify.com/album/1DnQAKM1LkDyrWZAUGwLSQ"
       },
@@ -423,6 +407,22 @@
       "duration_ms": 307414,
       "name": "Snelle Planga",
       "url": "https://open.spotify.com/track/5lyCknaiX131J9SFbgLEGB"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "okaydokay_",
+        "url": "https://open.spotify.com/album/3rl7bg0nT0CR4JGufRgOqX"
+      },
+      "artists": [
+        {
+          "name": "Magazines",
+          "url": "https://open.spotify.com/artist/24YiCboyRa5iK3cHYgzjaz"
+        }
+      ],
+      "duration_ms": 160517,
+      "name": "okaydokay_",
+      "url": "https://open.spotify.com/track/5Xp3lIVEYqF1XhxVOMxrTU"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -659,22 +659,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Red Car",
-        "url": "https://open.spotify.com/album/0a2L8sKFL6M1bRMAFUVjRo"
-      },
-      "artists": [
-        {
-          "name": "The Hook",
-          "url": "https://open.spotify.com/artist/66y3ZygySfpK16S3oZvumu"
-        }
-      ],
-      "duration_ms": 149479,
-      "name": "Red Car",
-      "url": "https://open.spotify.com/track/7beZWdJVztwfhrhobHRuYF"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Half As Cool",
         "url": "https://open.spotify.com/album/1fxacv1634svqjhx940BGv"
       },
@@ -687,6 +671,22 @@
       "duration_ms": 163147,
       "name": "Half As Cool",
       "url": "https://open.spotify.com/track/7qX6xSLgM2MiuxZsBZ7q3M"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Red Car",
+        "url": "https://open.spotify.com/album/0a2L8sKFL6M1bRMAFUVjRo"
+      },
+      "artists": [
+        {
+          "name": "The Hook",
+          "url": "https://open.spotify.com/artist/66y3ZygySfpK16S3oZvumu"
+        }
+      ],
+      "duration_ms": 149479,
+      "name": "Red Car",
+      "url": "https://open.spotify.com/track/7beZWdJVztwfhrhobHRuYF"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -707,22 +707,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Loyalty",
-        "url": "https://open.spotify.com/album/7mdwr2Z15JcrnW29fdbqFM"
-      },
-      "artists": [
-        {
-          "name": "Amani",
-          "url": "https://open.spotify.com/artist/1vPf9jEoO5z0WeqfgVB8F3"
-        }
-      ],
-      "duration_ms": 140970,
-      "name": "Loyalty",
-      "url": "https://open.spotify.com/track/0G8yVV48qL5TDgfUE2zvFR"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Crane",
         "url": "https://open.spotify.com/album/4TC16w0nLS3pKMJLJ95oQ7"
       },
@@ -735,22 +719,6 @@
       "duration_ms": 164333,
       "name": "Crane",
       "url": "https://open.spotify.com/track/5eICNslaj4U86WXF1g0fHa"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
-        "name": "Hoofd In De Wolken",
-        "url": "https://open.spotify.com/album/3KXk59vPwSpuXEXd1kXMu0"
-      },
-      "artists": [
-        {
-          "name": "Mees",
-          "url": "https://open.spotify.com/artist/69JBEM02xkpzdC6nuafOiI"
-        }
-      ],
-      "duration_ms": 135374,
-      "name": "Hoofd In De Wolken",
-      "url": "https://open.spotify.com/track/2g8RVR3sdW8tLPI9xJpVdD"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -771,18 +739,34 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Comfort on its Knees",
-        "url": "https://open.spotify.com/album/09VUFdPP1EKvhNHVZ5oRvm"
+        "name": "Hoofd In De Wolken",
+        "url": "https://open.spotify.com/album/3KXk59vPwSpuXEXd1kXMu0"
       },
       "artists": [
         {
-          "name": "In Good Spirit",
-          "url": "https://open.spotify.com/artist/7u1aQcQm4rqUgaW4uax6jD"
+          "name": "Mees",
+          "url": "https://open.spotify.com/artist/69JBEM02xkpzdC6nuafOiI"
         }
       ],
-      "duration_ms": 288952,
-      "name": "Brother Please",
-      "url": "https://open.spotify.com/track/6hnYOM7IWCuKnbInSrY6jY"
+      "duration_ms": 135374,
+      "name": "Hoofd In De Wolken",
+      "url": "https://open.spotify.com/track/2g8RVR3sdW8tLPI9xJpVdD"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Loyalty",
+        "url": "https://open.spotify.com/album/7mdwr2Z15JcrnW29fdbqFM"
+      },
+      "artists": [
+        {
+          "name": "Amani",
+          "url": "https://open.spotify.com/artist/1vPf9jEoO5z0WeqfgVB8F3"
+        }
+      ],
+      "duration_ms": 140970,
+      "name": "Loyalty",
+      "url": "https://open.spotify.com/track/0G8yVV48qL5TDgfUE2zvFR"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -803,6 +787,22 @@
       "duration_ms": 131338,
       "name": "Kleine Liefde",
       "url": "https://open.spotify.com/track/3run92YHEJHsOa8EIttJru"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Comfort on its Knees",
+        "url": "https://open.spotify.com/album/09VUFdPP1EKvhNHVZ5oRvm"
+      },
+      "artists": [
+        {
+          "name": "In Good Spirit",
+          "url": "https://open.spotify.com/artist/7u1aQcQm4rqUgaW4uax6jD"
+        }
+      ],
+      "duration_ms": 288952,
+      "name": "Brother Please",
+      "url": "https://open.spotify.com/track/6hnYOM7IWCuKnbInSrY6jY"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -983,38 +983,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "BAD CHI",
-        "url": "https://open.spotify.com/album/2JbAEBojUAxaRpWdbZNytW"
-      },
-      "artists": [
-        {
-          "name": "Kidd Nebula",
-          "url": "https://open.spotify.com/artist/3ub4ZKV3rL12fXn8LzIhk4"
-        }
-      ],
-      "duration_ms": 223974,
-      "name": "BAD CHI - Single Version",
-      "url": "https://open.spotify.com/track/3c8n1eNgqVgzTdBFrhhPEK"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
-        "name": "ireallylikeboys",
-        "url": "https://open.spotify.com/album/6dqcJtGYhhaC2rlYO0SLLF"
-      },
-      "artists": [
-        {
-          "name": "KUZKO",
-          "url": "https://open.spotify.com/artist/1XwtSHxSZ06XfQ0qah9Rxo"
-        }
-      ],
-      "duration_ms": 149163,
-      "name": "ireallylikeboys",
-      "url": "https://open.spotify.com/track/7mijo4YVQfT89PCDH78h2U"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "On Today's Weather Forecast: EVERYTHING ALL AT ONCE",
         "url": "https://open.spotify.com/album/5UFCUYjHl1GLqnNiRNEGfc"
       },
@@ -1047,6 +1015,38 @@
       "duration_ms": 546499,
       "name": "Acid to Fascists",
       "url": "https://open.spotify.com/track/7J38jvMFpESlnq2sEmg9gH"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "ireallylikeboys",
+        "url": "https://open.spotify.com/album/6dqcJtGYhhaC2rlYO0SLLF"
+      },
+      "artists": [
+        {
+          "name": "KUZKO",
+          "url": "https://open.spotify.com/artist/1XwtSHxSZ06XfQ0qah9Rxo"
+        }
+      ],
+      "duration_ms": 149163,
+      "name": "ireallylikeboys",
+      "url": "https://open.spotify.com/track/7mijo4YVQfT89PCDH78h2U"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "BAD CHI",
+        "url": "https://open.spotify.com/album/2JbAEBojUAxaRpWdbZNytW"
+      },
+      "artists": [
+        {
+          "name": "Kidd Nebula",
+          "url": "https://open.spotify.com/artist/3ub4ZKV3rL12fXn8LzIhk4"
+        }
+      ],
+      "duration_ms": 223974,
+      "name": "BAD CHI - Single Version",
+      "url": "https://open.spotify.com/track/3c8n1eNgqVgzTdBFrhhPEK"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1099,22 +1099,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Emotionally Unavailable",
-        "url": "https://open.spotify.com/album/3Yv6jgUjCRCXZU6RPalhw4"
-      },
-      "artists": [
-        {
-          "name": "L\u00d6NA",
-          "url": "https://open.spotify.com/artist/2mqIDiIehLqZgGyv7JwQA9"
-        }
-      ],
-      "duration_ms": 140275,
-      "name": "Emotionally Unavailable",
-      "url": "https://open.spotify.com/track/2H4law33sBd1HQBNaGkccB"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "Consistent",
         "url": "https://open.spotify.com/album/3rky6jOE8ShaBsHz1ss3yh"
       },
@@ -1127,6 +1111,22 @@
       "duration_ms": 175483,
       "name": "Consistent",
       "url": "https://open.spotify.com/track/78osRJwEcLUAuauxZb9MBT"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Emotionally Unavailable",
+        "url": "https://open.spotify.com/album/3Yv6jgUjCRCXZU6RPalhw4"
+      },
+      "artists": [
+        {
+          "name": "L\u00d6NA",
+          "url": "https://open.spotify.com/artist/2mqIDiIehLqZgGyv7JwQA9"
+        }
+      ],
+      "duration_ms": 140275,
+      "name": "Emotionally Unavailable",
+      "url": "https://open.spotify.com/track/2H4law33sBd1HQBNaGkccB"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1243,22 +1243,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Love Thief",
-        "url": "https://open.spotify.com/album/3xMZ7wz3PhInVNCC1eMw0T"
-      },
-      "artists": [
-        {
-          "name": "Nyarko",
-          "url": "https://open.spotify.com/artist/72s7X3AeRHBhWdziRzAZFM"
-        }
-      ],
-      "duration_ms": 135884,
-      "name": "Love Thief",
-      "url": "https://open.spotify.com/track/76qQ0F6b54MnL4FszPMeXk"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "SKIN",
         "url": "https://open.spotify.com/album/4Xh0HmsYyQN41QfbfMqrnn"
       },
@@ -1271,6 +1255,22 @@
       "duration_ms": 149070,
       "name": "SKIN",
       "url": "https://open.spotify.com/track/3qsdHJxDcAmKP0WD7U6R0P"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Love Thief",
+        "url": "https://open.spotify.com/album/3xMZ7wz3PhInVNCC1eMw0T"
+      },
+      "artists": [
+        {
+          "name": "Nyarko",
+          "url": "https://open.spotify.com/artist/72s7X3AeRHBhWdziRzAZFM"
+        }
+      ],
+      "duration_ms": 135884,
+      "name": "Love Thief",
+      "url": "https://open.spotify.com/track/76qQ0F6b54MnL4FszPMeXk"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1291,22 +1291,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "Warm Light",
-        "url": "https://open.spotify.com/album/6muYDkSY3YNgBlq7UX4ovU"
-      },
-      "artists": [
-        {
-          "name": "Amelie Spinks",
-          "url": "https://open.spotify.com/artist/2msCn66H8nedyo0JqNg9aH"
-        }
-      ],
-      "duration_ms": 189000,
-      "name": "Waiting",
-      "url": "https://open.spotify.com/track/73OObOaztvXbVA4kgYukXK"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "WEET NIET WAT JE ZIET IN MIJ",
         "url": "https://open.spotify.com/album/6QCoW49AfDKtQsk3A3SjJJ"
       },
@@ -1319,6 +1303,22 @@
       "duration_ms": 169846,
       "name": "ME HART IS OP",
       "url": "https://open.spotify.com/track/2HsAFzJtwbG74Up1Empt0W"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "Warm Light",
+        "url": "https://open.spotify.com/album/6muYDkSY3YNgBlq7UX4ovU"
+      },
+      "artists": [
+        {
+          "name": "Amelie Spinks",
+          "url": "https://open.spotify.com/artist/2msCn66H8nedyo0JqNg9aH"
+        }
+      ],
+      "duration_ms": 189000,
+      "name": "Waiting",
+      "url": "https://open.spotify.com/track/73OObOaztvXbVA4kgYukXK"
     },
     {
       "added_at": "2026-10-20 11:45:56",
@@ -1339,22 +1339,6 @@
     {
       "added_at": "2026-10-20 11:45:56",
       "album": {
-        "name": "dislocated .",
-        "url": "https://open.spotify.com/album/1DMOdYyyqKmSOXgGCnzivT"
-      },
-      "artists": [
-        {
-          "name": "MOR\u00c8L",
-          "url": "https://open.spotify.com/artist/1zDUKnc1MRGN96zvLsHyqq"
-        }
-      ],
-      "duration_ms": 255120,
-      "name": "ozempic tears",
-      "url": "https://open.spotify.com/track/1M7ZH1ENMYja2I40xKDisY"
-    },
-    {
-      "added_at": "2026-10-20 11:45:56",
-      "album": {
         "name": "ep1",
         "url": "https://open.spotify.com/album/6iBPEwVuaVaFOHMbSSCjq0"
       },
@@ -1367,6 +1351,22 @@
       "duration_ms": 144000,
       "name": "fornow",
       "url": "https://open.spotify.com/track/480gKBqtmTwVhwexz1how7"
+    },
+    {
+      "added_at": "2026-10-20 11:45:56",
+      "album": {
+        "name": "dislocated .",
+        "url": "https://open.spotify.com/album/1DMOdYyyqKmSOXgGCnzivT"
+      },
+      "artists": [
+        {
+          "name": "MOR\u00c8L",
+          "url": "https://open.spotify.com/artist/1zDUKnc1MRGN96zvLsHyqq"
+        }
+      ],
+      "duration_ms": 255120,
+      "name": "ozempic tears",
+      "url": "https://open.spotify.com/track/1M7ZH1ENMYja2I40xKDisY"
     },
     {
       "added_at": "2026-10-20 11:45:56",

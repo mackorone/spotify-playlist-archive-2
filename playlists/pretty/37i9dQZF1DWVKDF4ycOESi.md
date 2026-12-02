@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 
 > Nuovi brani di MACE,  Elisa, Anitta, Ele A, Mida, PAWSA, Santamarea e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 372,364 likes - 95 songs - 4 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 372,290 likes - 95 songs - 4 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -104,4 +104,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 | 94 | [HARDSTYLER](https://open.spotify.com/track/4ke0KFhfyCyVTnp4QaE1rx) | [1nine08](https://open.spotify.com/artist/6i84sqAjyq8cxizf6MaI4H), [niccolo](https://open.spotify.com/artist/5oBWqmkCMgX1KKJlEzL6Xd) | [HARDSTYLER](https://open.spotify.com/album/38j3mjeQhXUvUaQriayBKi) | 2:21 |
 | 95 | [24 Anni d’attesa](https://open.spotify.com/track/745GWB4eKAsrRModADaKjh) | [ZA$X](https://open.spotify.com/artist/4jqW2npR0ihqJKErjLVIfB) | [\#PESO](https://open.spotify.com/album/6wRNH5NkmDA67PlE9aSYkj) | 2:19 |
 
-Snapshot ID: `AAAAAIdDjV1C74CPWMSKY/lfD/wx2H59`
+Snapshot ID: `AAAAABvhNH5ysN4gELShs4soXMAwVnHM`

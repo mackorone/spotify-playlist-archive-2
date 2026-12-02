@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 
 > The best new electronic music\. Cover: Charlotte de Witte
 
-[Spotify](https://open.spotify.com/user/spotify) - 761,537 likes - 89 songs - 6 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 761,697 likes - 89 songs - 6 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -98,4 +98,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 | 88 | [Kaju](https://open.spotify.com/track/5vWMUjrWNuSV9TcLIFllzi) | [Oliver River](https://open.spotify.com/artist/38xDMgRyJXkmnsp3Q4Q9wv) | [Kaju](https://open.spotify.com/album/1x37gcSymY1JPvhtVbryOG) | 2:39 |
 | 89 | [Unseen State](https://open.spotify.com/track/5HAloYvd3fCECippuQXS3D) | [Bruno Bona](https://open.spotify.com/artist/0BeKej0zI0RZQxLPoktkpU), [Nic Vesperi](https://open.spotify.com/artist/3znC6KgbVp8ooXQJwWgQFg) | [Unseen State EP](https://open.spotify.com/album/2sFZbEPXHNNT1VtWpIc8cY) | 3:19 |
 
-Snapshot ID: `AAAAAIm2wzrOTjCihzqXavn46HzizvRV`
+Snapshot ID: `AAAAAJW/F/1K1pdDSR6m8MAcVfcIBMBz`

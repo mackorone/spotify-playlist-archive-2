@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-149 songs - 9 hr 35 min
+150 songs - 9 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -90,10 +90,11 @@
 | [Life Is Beautiful \(feat\. 2baba\)](https://open.spotify.com/track/5pAU0AC3qNiORdnXO2kDOg) | [9ice](https://open.spotify.com/artist/0AJdNiFdUdmiU2TNg5fSzH), [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp) | [Versus](https://open.spotify.com/album/1QLLC5ZGukhxLehg8dFE62) | 5:07 | 2022-05-17 | 2023-09-26 |
 | [Love and Ashes](https://open.spotify.com/track/3ZURg62F2dIG5wTANPatMC) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp) | [In Love & Ashes](https://open.spotify.com/album/20KVvmHDZaEBsxMo3ccWYs) | 4:18 | 2021-12-28 | 2022-10-13 |
 | [Love Me, Love Me](https://open.spotify.com/track/2Lf9sq98qQsJA0Z6JiICOO) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp) | [Warriors](https://open.spotify.com/album/5NqcaCfak06QPIY7gXFnsK) | 3:16 | 2022-01-17 | 2022-05-23 |
-| [Loyal](https://open.spotify.com/track/1gDAw2wnETXKhy25KK0I0a) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp) | [Oldest Young Man](https://open.spotify.com/album/5sOp0DwINRjdszWiEpM4sz) | 2:44 | 2026-11-30 |  |
+| [Loyal](https://open.spotify.com/track/1gDAw2wnETXKhy25KK0I0a) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp) | [Oldest Young Man](https://open.spotify.com/album/5sOp0DwINRjdszWiEpM4sz) | 2:44 | 2026-11-30 | 2026-12-02 |
 | [Mad Over Hills](https://open.spotify.com/track/3Q60LbnG9q7GvSZoz267FN) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [Larry Gaaga](https://open.spotify.com/artist/62s0EsXQNJEwy8fKZ386VU), [The Kabal](https://open.spotify.com/artist/160mj3ZS17jtuuVDbbaXcZ), [Falz](https://open.spotify.com/artist/2s187JqHC9kipPLBLWXubl) | [Rebirth](https://open.spotify.com/album/0VJKNI1mB4EVKukTJS5J0d) | 2:34 | 2025-11-29 | 2025-12-14 |
 | [Mad Over Hills](https://open.spotify.com/track/4GmccSWLJaFOeoH8JATCHE) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [Larry Gaaga](https://open.spotify.com/artist/62s0EsXQNJEwy8fKZ386VU), [The Kabal](https://open.spotify.com/artist/160mj3ZS17jtuuVDbbaXcZ), [Falz](https://open.spotify.com/artist/2s187JqHC9kipPLBLWXubl) | [Mad Over Hills](https://open.spotify.com/album/7JRmK6GrPkncTiyNiA8TAH) | 2:34 | 2022-11-13 | 2026-02-27 |
-| [Mental](https://open.spotify.com/track/5sIWq3JhwTXFEmggYLnbHH) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [FAVE](https://open.spotify.com/artist/4wAqlYtTaaHELEgyCh9KjG) | [Mental](https://open.spotify.com/album/6YegIK1W0lqgbkOqHE9utS) | 2:46 | 2026-09-20 |  |
+| [Mental](https://open.spotify.com/track/18onxaogg7j2Zq2UnLLYnY) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [FAVE](https://open.spotify.com/artist/4wAqlYtTaaHELEgyCh9KjG) | [Oldest Young Man](https://open.spotify.com/album/5sOp0DwINRjdszWiEpM4sz) | 2:46 | 2026-12-02 |  |
+| [Mental](https://open.spotify.com/track/5sIWq3JhwTXFEmggYLnbHH) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [FAVE](https://open.spotify.com/artist/4wAqlYtTaaHELEgyCh9KjG) | [Mental](https://open.spotify.com/album/6YegIK1W0lqgbkOqHE9utS) | 2:46 | 2026-09-20 | 2026-12-02 |
 | [My Love](https://open.spotify.com/track/64VlTvAsakYvPBhaTAsN9V) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [VIP](https://open.spotify.com/artist/38wGnQ9uC7XyV0TFHaEiO4) | [Grass 2 Grace](https://open.spotify.com/album/37wGpWfZrk5wZax5cdJVSA) | 5:33 | 2022-01-22 | 2022-09-09 |
 | [Nfana Ibaga \(No Problem\) \- Remastered Version](https://open.spotify.com/track/7L3sQ9DSqZTmxkxZy7HMxe) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp) | [Face 2 Face 10.0](https://open.spotify.com/album/1PdMP3dtb5w0z4f2jVgXzF) | 4:25 | 2021-12-28 | 2022-10-20 |
 | [Nfana Ibaga \- No Problem](https://open.spotify.com/track/4K7YdhjGizm9Qp1aNLGnRj) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [BEENIE MAN,KUNLE,O.J.B.,BLACK FACE,DE NATIVES,FREESTYL,E.T.C.](https://open.spotify.com/artist/19cKseNCx5VEeRRLEYPybV) | [Face 2 Face](https://open.spotify.com/album/5K1zEMnLKKLcoFUbR4GEOw) | 4:26 | 2022-10-19 |  |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdfOcg1fm0VG.md) - [plain]
 
 > Double\-jump into these legendary video game soundtracks, featuring old favorites and new classics.
 
-[Spotify](https://open.spotify.com/user/spotify) - 748,217 likes - 153 songs - 9 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 748,203 likes - 153 songs - 9 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -66,7 +66,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdfOcg1fm0VG.md) - [plain]
 | 56 | [The Final Battle](https://open.spotify.com/track/1nspl7hBhdl6W6GQzbn3V1) | [Tsukasa Saitoh](https://open.spotify.com/artist/4iHfF8FJmOcgYAhnhqLqaD) | [Elden Ring \(Original Game Soundtrack\)](https://open.spotify.com/album/2gCFzRRO5acruR4y4QhIuI) | 4:58 |
 | 57 | [Mad Dog](https://open.spotify.com/track/1uBehRVViZXmLC64n6KP8k) | [SEGA SOUND TEAM](https://open.spotify.com/artist/4ShgdWtm52xvEr8uYmT0V6), [花田啓太朗](https://open.spotify.com/artist/3g6E2gCAVXJfGU5vG51WXO) | [龍が如く8外伝 Pirates in Hawaii \(Original Soundtrack\)](https://open.spotify.com/album/0kNNuuPwoT8RxIal5gogOe) | 3:20 |
 | 58 | [Assassin's Creed Valhalla Main Theme \(feat\. Einar Selvik\)](https://open.spotify.com/track/2hQIeYuMXRrvCASE6kB37E) | [Sarah Schachner](https://open.spotify.com/artist/692KvxElsJHIJQCS6Eoc32), [Jesper Kyd](https://open.spotify.com/artist/3m6alJyeKYSCZ8078ttfaH), [Einar Selvik](https://open.spotify.com/artist/4QwiYnKp4dh2PTv1Vgw3c5) | [Assassin's Creed Valhalla: The Ravens Saga \(Original Soundtrack\)](https://open.spotify.com/album/5gxCjYgosIC6xWfQd9Px7K) | 3:15 |
-| 59 | [Castlevania](https://open.spotify.com/track/664qR3uQQOlRVIr2bTzJQz) | [Michiru Yamane](https://open.spotify.com/artist/6yHzqH70UbRHmoTOcEBmRz), [Jun Irie](https://open.spotify.com/artist/5JqskDaiPYXK7suG5avAiC), [Play! Orchestra](https://open.spotify.com/artist/0GYcXLXJH56tMNErPW6Wfg) | [Castlevania](https://open.spotify.com/album/4RSVZeOGgBwv3z0l7lHpIT) | 6:50 |
+| 59 | [Castlevania](https://open.spotify.com/track/664qR3uQQOlRVIr2bTzJQz) | [Michiru Yamane](https://open.spotify.com/artist/6yHzqH70UbRHmoTOcEBmRz), [Jun Irie](https://open.spotify.com/artist/5JqskDaiPYXK7suG5avAiC), [Play Orchestra](https://open.spotify.com/artist/2krKj1DoopSA1Lv2TQGcJo) | [Castlevania](https://open.spotify.com/album/4RSVZeOGgBwv3z0l7lHpIT) | 6:50 |
 | 60 | [Hostage \- Connor](https://open.spotify.com/track/0OEZKBDeAOdqXFA4NPh1S4) | [Nima Fakhrara](https://open.spotify.com/artist/0xgLzYXTSX00BF1UpyXQpi) | [Detroit: Become Human Original Soundtrack](https://open.spotify.com/album/3DdgFZ4HatZt4mO1bJTKEy) | 2:52 |
 | 61 | [FFVII REMAKE: 闘う者達 \-なんでも屋の仕事\- \(Let the Battles Begin! \- A Merc's Job\)](https://open.spotify.com/track/43SHYfEdVPCIag9L3xtUVm) | [Nobuo Uematsu](https://open.spotify.com/artist/3V79CTgRnsDdJSTqKitROv) | [FINAL FANTASY VII REMAKE Original Soundtrack](https://open.spotify.com/album/2ufkFJsK2Hh2ZdmgrRmCv3) | 2:53 |
 | 62 | [Nate's Theme 2.0](https://open.spotify.com/track/2xJCwA0WygA4INcY2tMQ5g) | [Greg Edmonson](https://open.spotify.com/artist/2O0YGVBPONB6lPJYxb0q3w) | [Uncharted 2: Among Thieves \(Original Video Game Soundtrack\)](https://open.spotify.com/album/7AeuCduXts5efoVLam7dUk) | 1:45 |
@@ -162,4 +162,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdfOcg1fm0VG.md) - [plain]
 | 152 | [Title Theme](https://open.spotify.com/track/7xiqFMenX3KY3kINA88d8Q) | [Russell Shaw](https://open.spotify.com/artist/5wuYDMU4DPsiqWaB8QBZU5) | [Fable Legends:The Rosewood](https://open.spotify.com/album/1FdHeXxHiE06U5anAfv4H2) | 4:15 |
 | 153 | [Skalitz 1403](https://open.spotify.com/track/1GraDYg4bSZYIV7AOqc1ls) | [Jan Valta](https://open.spotify.com/artist/3refNRo1fb7DLZi9rGUEo9), [Adam Sporka](https://open.spotify.com/artist/1tfJNGH0H6MudsgqCS7DS4) | [Kingdom Come: Deliverance \(Original Soundtrack Essentials\)](https://open.spotify.com/album/0XvTyYwQQhNXYFPbsCzmrg) | 2:21 |
 
-Snapshot ID: `AAAAAJQPxszJnNxKc2vHBcdrnWUSUBsh`
+Snapshot ID: `AAAAADeA3owcLaY/qRQng6MNmNWnCNvJ`

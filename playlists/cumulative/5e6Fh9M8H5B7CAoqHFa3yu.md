@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,901 songs - 7 day 0 hr 8 min
+2,903 songs - 7 day 0 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1017,6 +1017,7 @@
 | [Heart on My Sleeve](https://open.spotify.com/track/3fn5LAazmVUK7VgS8HggZ7) | [Slimeytee23](https://open.spotify.com/artist/1hiy2ZLpsXqRLuF7s92RDU), [Oscar Ken](https://open.spotify.com/artist/18NBt7ThpqpvlMkCMIeCA1), [Real YUNG\-J](https://open.spotify.com/artist/0AKep9NdQTcR7rLgWxdQOE) | [Heart on My Sleeve](https://open.spotify.com/album/6asE4BvUslIfrrRdcWv51l) | 3:13 | 2026-11-26 |  |
 | [Heartbeats](https://open.spotify.com/track/4kyZ4mhcR5uxz0QucKg4a2) | [7 Seconds Later](https://open.spotify.com/artist/23sO4cYkyuwZmUuQC7o57N) | [Heartbeats](https://open.spotify.com/album/4lY8f8MKX4Yv6cQMppmJk5) | 3:52 | 2026-10-28 |  |
 | [Hearth](https://open.spotify.com/track/4w9EoIviZdmTYQi0qm5gyQ) | [Jonas Kildegaard](https://open.spotify.com/artist/3DGf0qSeKv7uGYQLFX6I9z) | [Hearth](https://open.spotify.com/album/3vhFMMYAhZLq39eRsrgDAw) | 2:12 | 2026-09-12 |  |
+| [Heartless boy](https://open.spotify.com/track/7xXox9e0m5zXadAgUDDg1o) | [tearful](https://open.spotify.com/artist/6dgOtybDlazA0WetD97OZi), [lucille](https://open.spotify.com/artist/0g6CutYJWOLpnIfjju8n8o) | [Heartless boy](https://open.spotify.com/album/23ItqYbVurtetVJQ8BoDl8) | 1:16 | 2026-12-02 |  |
 | [Hearts in Ash Flames](https://open.spotify.com/track/0IbDAlIBmWEHUWaqONezek) | [ASH QUEENS](https://open.spotify.com/artist/5gxrqah9KzW1xHCbfK9wCz) | [Hearts in Ash Flames](https://open.spotify.com/album/4T1xDxA1nLT0ShI8u9EzKl) | 3:19 | 2026-08-11 |  |
 | [Hearts of Stone](https://open.spotify.com/track/3BLWZXp6bu4FeJzCNnzHId) | [Fra](https://open.spotify.com/artist/7bbemKBpCgvwVPn8dF4kct) | [Hearts of Stone](https://open.spotify.com/album/6Fc2AFpa3KBMYoOe2BHaom) | 3:28 | 2025-08-11 |  |
 | [heartstealer](https://open.spotify.com/track/72PdX31kK98OHxJCiG35AI) | [Fifth Hour](https://open.spotify.com/artist/7rvBM6eUko39V8tWcecJJY) | [dead flowers & soft lies](https://open.spotify.com/album/6OMvGIK3Wx6VmgLqwuiqkj) | 3:03 | 2026-04-28 |  |
@@ -1242,6 +1243,7 @@
 | [Its Was 8.P.m](https://open.spotify.com/track/0mG7bs3ufyJ7byo6EDuxGb) | [Slimeytee23](https://open.spotify.com/artist/1hiy2ZLpsXqRLuF7s92RDU), [Oscar Ken](https://open.spotify.com/artist/18NBt7ThpqpvlMkCMIeCA1) | [A Minute of Your Time](https://open.spotify.com/album/5SuWHJeNlY71EnDtYuLL4E) | 2:21 | 2026-11-26 |  |
 | [IV Play](https://open.spotify.com/track/7eLGkNgrOVapd5H42aUIPV) | [Edren](https://open.spotify.com/artist/60dVRzJKHt26v1lJLTszSG) | [IV Play](https://open.spotify.com/album/4qX1SLKgQRlCiMGfR9HacR) | 2:20 | 2025-08-26 |  |
 | [I’m almost grown](https://open.spotify.com/track/7fI9PPsqylriKI8OaEl46H) | [DODIE ISMAIL](https://open.spotify.com/artist/5nXchA4MXmyF1KYDiaMW5r), [Cyara](https://open.spotify.com/artist/2mirTUwfECKglM4Yhj6JqB) | [I’m almost grown](https://open.spotify.com/album/4whrivITQjbXx32YIm4eP6) | 4:02 | 2026-07-09 |  |
+| [I’m Just Done](https://open.spotify.com/track/0j52oTrDSCgTceK2eEIaV7) | [Hafz.](https://open.spotify.com/artist/2phHvkbTp0Gq4ert6PstjR) | [Still Here](https://open.spotify.com/album/7GnF8WgEvLz6zB8zX6FM0A) | 3:33 | 2026-12-01 |  |
 | [Jah Creator](https://open.spotify.com/track/6bSWmNFUgse8QndnqFPbN1) | [Culture Horn](https://open.spotify.com/artist/2YIGsoR46Dn9gnVTnDTScd), [Sammy Gold](https://open.spotify.com/artist/7iLvlwOs7UWVWw1VNoFa7l) | [Jah Creator](https://open.spotify.com/album/2mxLjiDMmEl9QEUOzGa1UU) | 3:05 | 2024-03-23 |  |
 | [Jah Gdynia](https://open.spotify.com/track/0f9C0h1ZNpSOgiwkkU1fAA) | [Muflon Dub Soundsystem](https://open.spotify.com/artist/2Ezu1DrYA7N80DduUwUnE1) | [Moc](https://open.spotify.com/album/0ujTermjf1TD2P0Ea9GoEE) | 3:48 | 2024-05-04 |  |
 | [Jah Gdynia Dub](https://open.spotify.com/track/7q5ocMqtZYE5ApNglTmU61) | [Muflon Dub Soundsystem](https://open.spotify.com/artist/2Ezu1DrYA7N80DduUwUnE1) | [Moc](https://open.spotify.com/album/0ujTermjf1TD2P0Ea9GoEE) | 4:19 | 2024-05-04 |  |

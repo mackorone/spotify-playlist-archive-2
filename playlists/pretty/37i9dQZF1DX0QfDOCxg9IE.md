@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0QfDOCxg9IE.md) - [plain]
 
 > Άκου τα πιο χοτ trends στην Ελλάδα αυτή τη στιγμή!
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,481 likes - 60 songs - 3 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,470 likes - 60 songs - 3 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0QfDOCxg9IE.md) - [plain]
 | 59 | [GEITONIA KAI TILEFONO](https://open.spotify.com/track/3DqnrR1bD21LufNyXJLIsz) | [TOQUEL](https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG), [Bloody Hawk](https://open.spotify.com/artist/4NKSnDH3KS823DGnHDDDsy), [Beyond](https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP) | [10 \(PART 2\)](https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X) | 2:54 |
 | 60 | [To Kryfto](https://open.spotify.com/track/1NjwCOWUKtq2t3QtiNeW3S) | [Melisses](https://open.spotify.com/artist/2ra3quFhImLyv0c9XTnWFl) | [To Kryfto](https://open.spotify.com/album/5W04JRKStDefumJYJgaLyx) | 3:58 |
 
-Snapshot ID: `AAAAAFEo5/RN+WZF0gtquDSQxbWQBH59`
+Snapshot ID: `AAAAAHNv92JUi7/h2hEOTLutp2mO2iP0`

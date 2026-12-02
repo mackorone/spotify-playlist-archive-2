@@ -1,12 +1,12 @@
 {
   "description": "\u00a1A gastar la suela con lo mejor de la ranchera chilena! Foto: La Descendencia Chilena",
-  "num_followers": 86746,
+  "num_followers": 86776,
   "original_name": "Ranchera Chilena",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANJVcxekuH+7ciKdrxr5AnHYQA1+",
+  "snapshot_id": "AAAAAOlConxzy8VrFzSkPNIoXGdnFkLa",
   "tracks": [
     {
       "added_at": "2026-11-20 03:00:50",
@@ -691,26 +691,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "A Besitos",
-        "url": "https://open.spotify.com/album/7nrr35dod68fylZ4caxIz2"
-      },
-      "artists": [
-        {
-          "name": "Koke Nu\u00f1ez",
-          "url": "https://open.spotify.com/artist/1u4gsAu037b7wFfPCI0Att"
-        },
-        {
-          "name": "Entremares",
-          "url": "https://open.spotify.com/artist/7KPcBMsOzS2QvKzkjj1kxU"
-        }
-      ],
-      "duration_ms": 163139,
-      "name": "A Besitos",
-      "url": "https://open.spotify.com/track/35YoCiW3LhnzO0t5HBPGKe"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "El Intruso",
         "url": "https://open.spotify.com/album/2oFmdj1zogoYfH39ygi1lz"
       },
@@ -731,18 +711,22 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Tequila y Ron",
-        "url": "https://open.spotify.com/album/2C6JZAGFsgvtd0FDqHrZNX"
+        "name": "A Besitos",
+        "url": "https://open.spotify.com/album/7nrr35dod68fylZ4caxIz2"
       },
       "artists": [
         {
-          "name": "Maria Jose Quintanilla",
-          "url": "https://open.spotify.com/artist/13N9NShchIr3m8hgyVqrRg"
+          "name": "Koke Nu\u00f1ez",
+          "url": "https://open.spotify.com/artist/1u4gsAu037b7wFfPCI0Att"
+        },
+        {
+          "name": "Entremares",
+          "url": "https://open.spotify.com/artist/7KPcBMsOzS2QvKzkjj1kxU"
         }
       ],
-      "duration_ms": 160512,
-      "name": "Tequila y Ron",
-      "url": "https://open.spotify.com/track/6lcF2tjoK1kLwlxYdGRIkw"
+      "duration_ms": 163139,
+      "name": "A Besitos",
+      "url": "https://open.spotify.com/track/35YoCiW3LhnzO0t5HBPGKe"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -759,6 +743,22 @@
       "duration_ms": 178000,
       "name": "Bye Bye Bye",
       "url": "https://open.spotify.com/track/1OsDVNWHqW6cCCPPFAYMLD"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Tequila y Ron",
+        "url": "https://open.spotify.com/album/2C6JZAGFsgvtd0FDqHrZNX"
+      },
+      "artists": [
+        {
+          "name": "Maria Jose Quintanilla",
+          "url": "https://open.spotify.com/artist/13N9NShchIr3m8hgyVqrRg"
+        }
+      ],
+      "duration_ms": 160512,
+      "name": "Tequila y Ron",
+      "url": "https://open.spotify.com/track/6lcF2tjoK1kLwlxYdGRIkw"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -799,6 +799,22 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
+        "name": "Cuento de Hadas",
+        "url": "https://open.spotify.com/album/3j2guUqN0UrPppKJA0qid9"
+      },
+      "artists": [
+        {
+          "name": "Los Machos de la Cumbia",
+          "url": "https://open.spotify.com/artist/31zOLg3uYZLDbtpA1JoQmH"
+        }
+      ],
+      "duration_ms": 179865,
+      "name": "Cuento de Hadas",
+      "url": "https://open.spotify.com/track/2hvbGXOjn30Om5lgAx60Fy"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
         "name": "Por una Yegua No Se para la Trilla",
         "url": "https://open.spotify.com/album/1ImwrMRcka92sIKex1lbmm"
       },
@@ -815,22 +831,6 @@
       "duration_ms": 186513,
       "name": "Ni Que Fueras la Mas Buena",
       "url": "https://open.spotify.com/track/69CiCaacgCf6S6GBMIgpm0"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
-        "name": "Cuento de Hadas",
-        "url": "https://open.spotify.com/album/3j2guUqN0UrPppKJA0qid9"
-      },
-      "artists": [
-        {
-          "name": "Los Machos de la Cumbia",
-          "url": "https://open.spotify.com/artist/31zOLg3uYZLDbtpA1JoQmH"
-        }
-      ],
-      "duration_ms": 179865,
-      "name": "Cuento de Hadas",
-      "url": "https://open.spotify.com/track/2hvbGXOjn30Om5lgAx60Fy"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1307,18 +1307,18 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Me Voy a Lanzar",
-        "url": "https://open.spotify.com/album/6C290sB6hyH66rNUqu70jt"
+        "name": "Tornado Ranchero",
+        "url": "https://open.spotify.com/album/4FUL8GkSqNo8dt1v9em0ON"
       },
       "artists": [
         {
-          "name": "RIVALES DE CHILE",
-          "url": "https://open.spotify.com/artist/33AD9OZTMS2oNnsuDcVw9g"
+          "name": "Tornado Ranchero",
+          "url": "https://open.spotify.com/artist/4FDAXy690wtsQDhh6nlZWl"
         }
       ],
-      "duration_ms": 177363,
-      "name": "Me Voy a Lanzar",
-      "url": "https://open.spotify.com/track/6AS0noGYYnY35moMZw1SdH"
+      "duration_ms": 267859,
+      "name": "Como T\u00fa",
+      "url": "https://open.spotify.com/track/1TQKYm6U2FnKVCH9E6gJWu"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1343,18 +1343,18 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Tornado Ranchero",
-        "url": "https://open.spotify.com/album/4FUL8GkSqNo8dt1v9em0ON"
+        "name": "Me Voy a Lanzar",
+        "url": "https://open.spotify.com/album/6C290sB6hyH66rNUqu70jt"
       },
       "artists": [
         {
-          "name": "Tornado Ranchero",
-          "url": "https://open.spotify.com/artist/4FDAXy690wtsQDhh6nlZWl"
+          "name": "RIVALES DE CHILE",
+          "url": "https://open.spotify.com/artist/33AD9OZTMS2oNnsuDcVw9g"
         }
       ],
-      "duration_ms": 267859,
-      "name": "Como T\u00fa",
-      "url": "https://open.spotify.com/track/1TQKYm6U2FnKVCH9E6gJWu"
+      "duration_ms": 177363,
+      "name": "Me Voy a Lanzar",
+      "url": "https://open.spotify.com/track/6AS0noGYYnY35moMZw1SdH"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1491,22 +1491,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Me Voy a Emborrachar",
-        "url": "https://open.spotify.com/album/6TnjtS7lx7GB4Ku22NX8ZW"
-      },
-      "artists": [
-        {
-          "name": "Ram\u00f3n Rimac",
-          "url": "https://open.spotify.com/artist/6d6QJqFsGRZmm8boMVAALN"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "El \u00daltimo Trago",
-      "url": "https://open.spotify.com/track/3jQOI7vNZXMWy3ETXHVCGR"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Quisiera y No Quisiera",
         "url": "https://open.spotify.com/album/3nd1fYlZYfOeuliXL5Lwat"
       },
@@ -1519,6 +1503,22 @@
       "duration_ms": 154511,
       "name": "Quisiera y No Quisiera",
       "url": "https://open.spotify.com/track/4WADI81zhZC8YQGKLYeb76"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Me Voy a Emborrachar",
+        "url": "https://open.spotify.com/album/6TnjtS7lx7GB4Ku22NX8ZW"
+      },
+      "artists": [
+        {
+          "name": "Ram\u00f3n Rimac",
+          "url": "https://open.spotify.com/artist/6d6QJqFsGRZmm8boMVAALN"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "El \u00daltimo Trago",
+      "url": "https://open.spotify.com/track/3jQOI7vNZXMWy3ETXHVCGR"
     },
     {
       "added_at": "2026-11-20 03:00:50",
@@ -1575,22 +1575,6 @@
     {
       "added_at": "2026-11-20 03:00:50",
       "album": {
-        "name": "Entre el Amor y el Odio",
-        "url": "https://open.spotify.com/album/5gjgNFQSFUxRa0Bi5DuKCo"
-      },
-      "artists": [
-        {
-          "name": "Lupita Aguilar",
-          "url": "https://open.spotify.com/artist/3Hn4kMDi1EFK7690fnMMyb"
-        }
-      ],
-      "duration_ms": 194481,
-      "name": "Como T\u00fa Decidas",
-      "url": "https://open.spotify.com/track/52HGHPj6pZPmcHJTI8pgK7"
-    },
-    {
-      "added_at": "2026-11-20 03:00:50",
-      "album": {
         "name": "Tarjetita de Invitaci\u00f3n",
         "url": "https://open.spotify.com/album/3lXii5UGE1r740O1ipWbmU"
       },
@@ -1603,6 +1587,22 @@
       "duration_ms": 224328,
       "name": "Tarjetita de Invitacion",
       "url": "https://open.spotify.com/track/07sdL3bIRtYBlkPIvN1OYo"
+    },
+    {
+      "added_at": "2026-11-20 03:00:50",
+      "album": {
+        "name": "Entre el Amor y el Odio",
+        "url": "https://open.spotify.com/album/5gjgNFQSFUxRa0Bi5DuKCo"
+      },
+      "artists": [
+        {
+          "name": "Lupita Aguilar",
+          "url": "https://open.spotify.com/artist/3Hn4kMDi1EFK7690fnMMyb"
+        }
+      ],
+      "duration_ms": 194481,
+      "name": "Como T\u00fa Decidas",
+      "url": "https://open.spotify.com/track/52HGHPj6pZPmcHJTI8pgK7"
     },
     {
       "added_at": "2026-11-20 03:00:50",

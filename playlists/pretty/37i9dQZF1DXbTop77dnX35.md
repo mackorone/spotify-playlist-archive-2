@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 
 > New Music from  Kold AF, NO11, Bayanni\. EF Moon, Sarkodie, Show Dem Camp, Gyakie, Amma  and more
 
-[Spotify](https://open.spotify.com/user/spotify) - 232,733 likes - 66 songs - 3 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 232,787 likes - 66 songs - 3 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -75,4 +75,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 | 65 | [Benzima Wonder](https://open.spotify.com/track/0LxvqA6OiN5hIHd4w0Et1p) | [Ayo Benzi](https://open.spotify.com/artist/0EBmPAECUhjnhF9RZpHNlW) | [Benzima Wonder Vol 1.](https://open.spotify.com/album/6qf6zD4ufbJXPbvQM1NXUr) | 2:19 |
 | 66 | [Sup Wit U](https://open.spotify.com/track/5BIidxJ4et6LrD0dehbdeR) | [Victoria Kimani](https://open.spotify.com/artist/6HbeytIa6j2WCdPQzCrXpf) | [Smoking Gun](https://open.spotify.com/album/2ZuEpQEGT0uPlRdhz6czeS) | 1:54 |
 
-Snapshot ID: `AAAAADyLe4L0r/l+gFjJSK4NAyyqcoiz`
+Snapshot ID: `AAAAAIzq3A/Tuin9GLj2BdpZGBUvYOQx`

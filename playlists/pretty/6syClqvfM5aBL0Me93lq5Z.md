@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6syClqvfM5aBL0Me93lq5Z.md) - [plain]
 
 > Dead dove, don&\#x27;t eat
 
-[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 1 like - 69 songs - 4 hr 5 min
+[Zero625](https://open.spotify.com/user/31bhzcs5e4idzzfmzmq7j63ivsbm) - 1 like - 71 songs - 4 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,5 +77,7 @@ pretty - [cumulative](/playlists/cumulative/6syClqvfM5aBL0Me93lq5Z.md) - [plain]
 | 67 | [Vote 'Em Out](https://open.spotify.com/track/1YX1kcNiWLk1GVYEDWsaNg) | [Willie Nelson](https://open.spotify.com/artist/5W5bDNCqJ1jbCgTxDD0Cb3) | [Vote 'Em Out](https://open.spotify.com/album/6k7HZ97yPzcIXzrmLwhkMb) | 2:20 |
 | 68 | [I Don't Work Here](https://open.spotify.com/track/6WwYfGKafOJaYHPDUPPuDC) | [Cheekface](https://open.spotify.com/artist/32kCEAvtuFzIZA15zrhQDW) | [Podium](https://open.spotify.com/album/4rJLfcbd5rmXOr6muEBKtM) | 3:00 |
 | 69 | [You Always Want to Bomb the Middle East](https://open.spotify.com/track/69bEOna47yZgFx2vO1E73N) | [Cheekface](https://open.spotify.com/artist/32kCEAvtuFzIZA15zrhQDW) | [Too Much to Ask](https://open.spotify.com/album/233GvGeKMsNHQgGvclrhC6) | 3:47 |
+| 70 | [White Fang Safari](https://open.spotify.com/track/4adeVZNfp9gq4hBKIFzfpH) | [Victor Jones](https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD) | [Zookeeper](https://open.spotify.com/album/1Ph02KpjfaJpG1d1AISmhp) | 2:48 |
+| 71 | [Scooby](https://open.spotify.com/track/7FgzUrj1BpgYc4cQrmxoBC) | [corook](https://open.spotify.com/artist/1rNVlQNJSIESCd5mixdqMt) | [Scooby](https://open.spotify.com/album/3edm79zZr6X8YesYYew0F8) | 3:41 |
 
-Snapshot ID: `AAAASodKOW27uILsT2d8YVKx/VlT5hSK`
+Snapshot ID: `AAAATDomL5f7lZRp2NvOzkeLYzAZN8D3`

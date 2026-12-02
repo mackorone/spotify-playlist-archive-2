@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXceimpD9pJou.md) - [plain]
 
 > Las mejores nuevas canciones Cristianas\. Foto: Marcos Brunet
 
-[Spotify](https://open.spotify.com/user/spotify) - 172,945 likes - 100 songs - 7 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 172,977 likes - 100 songs - 7 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXceimpD9pJou.md) - [plain]
 | 99 | [A Donde Iré](https://open.spotify.com/track/2DlAgaxsOAqWcPqRSwi8nO) | [Yele](https://open.spotify.com/artist/6lIRkKmnZ25epKsY56ZkRm), [Wisin](https://open.spotify.com/artist/3E6xrwgnVfYCrCs0ePERDz) | [A Donde Iré](https://open.spotify.com/album/0lJZXLssRiItXj4rnhErwQ) | 3:45 |
 | 100 | [Yo Declaro a Cristo](https://open.spotify.com/track/7EDuhjHeNxuLcxKYkjMFd5) | [El Canto De Las Iglesias](https://open.spotify.com/artist/6FNynmOmiKJItzigCsepR8), [O Canto das Igrejas](https://open.spotify.com/artist/0wtv2hFP28opRib0L3wQjB), [Paulo Cesar Baruk](https://open.spotify.com/artist/0GQKmEguhkY8DCzH4NdJvD), [Marsena](https://open.spotify.com/artist/3MVA7SeqC0Qh8NsGoYXwd7) | [Yo Declaro a Cristo](https://open.spotify.com/album/2r8bQsIx4YR2hhDyI0OvYc) | 7:22 |
 
-Snapshot ID: `AAAAAAfBd/+MrrPdBZt0NK5a6P3XuRvV`
+Snapshot ID: `AAAAAG92tWfEca1jG16Ltq96IHa/atxq`

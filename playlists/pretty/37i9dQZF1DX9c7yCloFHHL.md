@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9c7yCloFHHL.md) - [plain]
 
 > The newest in Ambient music and the sounds it explores beyond\. <br/>On the cover: ANNA Z
 
-[Spotify](https://open.spotify.com/user/spotify) - 287,700 likes - 100 songs - 6 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 287,774 likes - 100 songs - 6 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9c7yCloFHHL.md) - [plain]
 | 99 | [Works No\. 8](https://open.spotify.com/track/7jmDuGPtLhWNVo8wgIsL1V) | [TUAWKI](https://open.spotify.com/artist/5qcbpph3M3q5LKCD7TH6RZ) | [Marimba Works: No\. 8](https://open.spotify.com/album/3HicfTX0hT5YnFDu1DaKDp) | 2:58 |
 | 100 | [Motion](https://open.spotify.com/track/1HKbqF2FvEDGmLCCsPDIOs) | [Lauge](https://open.spotify.com/artist/72Syhg4FIEracKDa3yumQY), [Clone Rainbow](https://open.spotify.com/artist/5ithAQ9y3Ahtr1VDUmdZxU) | [Motion](https://open.spotify.com/album/5ZVPLtlZ5hRUO4MhFArL7w) | 2:45 |
 
-Snapshot ID: `AAAAAPm1DTW8JzMgyHHiYQ3PBiVKiqoE`
+Snapshot ID: `AAAAAC529uqS4qoHFCHsNep3nAJPB/5s`

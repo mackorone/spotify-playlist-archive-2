@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 
 > New music from Zynakal, Faizal Tahir, Let Zapin, Noh Salleh,  Nadeera, Chase Atlantic, Slayyyter, and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,496 likes - 107 songs - 6 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 76,471 likes - 107 songs - 6 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -116,4 +116,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 | 106 | [If You Wait](https://open.spotify.com/track/7h3EvRbj33NM41bSvQtm4B) | [George FitzGerald](https://open.spotify.com/artist/3KOHpygRuo1ruQAbEneR3t), [Lil Silva](https://open.spotify.com/artist/2Kv0ApBohrL213X9avMrEn) | [If You Wait](https://open.spotify.com/album/579DycpcdiWLPAPJp6HaTo) | 3:31 |
 | 107 | [Limousine](https://open.spotify.com/track/1CCPS1q9oaRJyvscu7bGjJ) | [Jaguar Jonze](https://open.spotify.com/artist/0QClnkSUCnc9chv8MLyTaR) | [Limousine](https://open.spotify.com/album/3b7o227uFCzAqnOA7O2I8S) | 3:10 |
 
-Snapshot ID: `AAAAACGrTD0NBjQvUO3CiIoI0h8+DvPT`
+Snapshot ID: `AAAAAHCG/c79LDEsuxGCZIsmYhsnu1gE`

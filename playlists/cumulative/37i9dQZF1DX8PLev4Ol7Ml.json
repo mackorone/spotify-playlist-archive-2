@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2026-01-01",
-  "description": "\u65e5\u672c\u72ec\u81ea\u306e\u30dd\u30c3\u30d7\u30ab\u30eb\u30c1\u30e3\u30fc=\u30a2\u30a4\u30c9\u30eb\u3002\"\u697d\u66f2\u63a8\u3057\"\u3067\u304a\u5c4a\u3051\u3057\u307e\u3059\u3002Cover: \u4e43\u6728\u574246",
+  "description": "\u65e5\u672c\u72ec\u81ea\u306e\u30dd\u30c3\u30d7\u30ab\u30eb\u30c1\u30e3\u30fc=\u30a2\u30a4\u30c9\u30eb\u3002\"\u697d\u66f2\u63a8\u3057\"\u3067\u304a\u5c4a\u3051\u3057\u307e\u3059\u3002Cover: CUTIE STREET",
   "name": "\u30a2\u30a4\u30c9\u30eb\u30dd\u30c3\u30d7\uff01",
   "tracks": [
     {
@@ -2394,7 +2394,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 172100,
       "name": "Drip Drop",
       "url": "https://open.spotify.com/track/6stEg9AiJWVQtfhFneoxKq"
@@ -5273,6 +5273,24 @@
     },
     {
       "album": {
+        "name": "CUTIE LAND",
+        "url": "https://open.spotify.com/album/5mfB4KtMZuFAQ3eMojAuFw"
+      },
+      "artists": [
+        {
+          "name": "CUTIE STREET",
+          "url": "https://open.spotify.com/artist/3PLCOySHJ9zwED5yZvDtPZ"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178000,
+      "name": "PARTY TIME",
+      "url": "https://open.spotify.com/track/0sxvbW8iIaPoRp1GGJJo6D"
+    },
+    {
+      "album": {
         "name": "Period",
         "url": "https://open.spotify.com/album/00gDfah7aIReFZHX8ytiYa"
       },
@@ -7836,7 +7854,7 @@
       ],
       "date_added": "2026-07-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 219586,
       "name": "Welcome to \u3042\u3056\u3068\u3055\u30ef\u30fc\u30eb\u30c9",
       "url": "https://open.spotify.com/track/3bNhb2b79FYd9G2jHH4a4D"
@@ -8824,7 +8842,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 174621,
       "name": "\u304a\u3084\u3059\u307f\u30b5\u30a4\u30ec\u30f3\u30ca\u30a4\u30c8",
       "url": "https://open.spotify.com/track/5gMXlSpwBOrdys7dEDDFhX"
@@ -14927,6 +14945,24 @@
     },
     {
       "album": {
+        "name": "MEGA GOLDEN",
+        "url": "https://open.spotify.com/album/4T1ym91qszVDAO802AkAmG"
+      },
+      "artists": [
+        {
+          "name": "ONE N' ONLY",
+          "url": "https://open.spotify.com/artist/6Pob63g9NOdT7moTAUZ4GB"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248700,
+      "name": "\u30cd\u30d0\u30ae\u30d0\u9b42",
+      "url": "https://open.spotify.com/track/2fouye2C1XiKbUvbsQSc7v"
+    },
+    {
+      "album": {
         "name": "\u30ce\u30a4\u30ba\u3092\u9ed9\u3089\u305b\u308d",
         "url": "https://open.spotify.com/album/6qhBKAM3T4KmZZPcujSev8"
       },
@@ -17346,6 +17382,24 @@
       "duration_ms": 222359,
       "name": "\u4eba\u304c\u6b7b\u306c\u6620\u753b",
       "url": "https://open.spotify.com/track/6nA47EyFjvL4mPkUDTqNQL"
+    },
+    {
+      "album": {
+        "name": "\u4eba\u751f\u3000\u5473\u5909\u3084\uff01",
+        "url": "https://open.spotify.com/album/4usI0H7Mj8uyLlALEEoEoD"
+      },
+      "artists": [
+        {
+          "name": "NMB48",
+          "url": "https://open.spotify.com/artist/1DdzMfvcBzMgdX5iPu69wk"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 279080,
+      "name": "\u4eba\u751f\u3000\u5473\u5909\u3084\uff01",
+      "url": "https://open.spotify.com/track/32Z9wGPn5K21gwTjrthDlU"
     },
     {
       "album": {

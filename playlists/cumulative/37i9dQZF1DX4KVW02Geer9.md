@@ -2,9 +2,9 @@
 
 ### [X\-Over ジャズ!](https://open.spotify.com/playlist/37i9dQZF1DX4KVW02Geer9)
 
-> クロスオーバー・ジャズの先駆者、更に次世代のシーンの最先端に立つアーティストの曲を、まとめてお届けします。Cover: RHYMESTER, SOIL ＆“PIMP”SESSIONS
+> クロスオーバー・ジャズの先駆者、更に次世代のシーンの最先端に立つアーティストの曲を、まとめてお届けします。Cover: 藤原さくら
 
-656 songs - 1 day 22 hr 46 min
+657 songs - 1 day 22 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -660,6 +660,7 @@
 | [流星の茶話会](https://open.spotify.com/track/4swDVIH5fT96oMp9AGi2XX) | [市川空](https://open.spotify.com/artist/6r1gCeT5yIWmtnerBQpAmZ) | [流星の茶話会](https://open.spotify.com/album/2KKdWldMNePwOF9x0biuC0) | 3:39 | 2025-01-16 | 2025-02-07 |
 | [深海](https://open.spotify.com/track/7CGH4VjZ8YsAaXYTd0pGtZ) | [烏兎 \-uto\-](https://open.spotify.com/artist/1mRH8Ts0ab2eegJfZsqPwc) | [深海 \- Single](https://open.spotify.com/album/5thhZaiHOO6olQh9mOB3hN) | 6:30 | 2026-07-02 |  |
 | [空の音](https://open.spotify.com/track/3h33w1JJkPF3GykNEq0GXT) | [Eresia](https://open.spotify.com/artist/0rgDbqaA4a3L6fboqx0Js7) | [空の音](https://open.spotify.com/album/4jqL7HA9jUR8Wxb8PypMA4) | 3:39 | 2026-05-26 |  |
+| [見上げてごらん夜の星を \(feat\. 優河\)](https://open.spotify.com/track/0gyJXgTxcVV7iYuHrjj3uU) | [Sakura Fujiwara](https://open.spotify.com/artist/5tvnQkP9zNAqYW2YKYk1Et), [渡辺翔太](https://open.spotify.com/artist/6v8wDyIrJSvfY7lFIX4Byr), [Yuga](https://open.spotify.com/artist/2QPqMxppznwSxghh3R8WrT) | [pajama songs](https://open.spotify.com/album/2EZhbDIDvLpZBoWGXZwvhv) | 4:13 | 2026-12-01 |  |
 | [邂逅](https://open.spotify.com/track/0lJDV5BTXFvgDgnOguaPEA) | [LOTUS GUITAR](https://open.spotify.com/artist/0oe4CpEcla7VtzEtP0DYE6) | [邂逅](https://open.spotify.com/album/42pFLB9MwWbPRCbHdfXfGo) | 4:08 | 2025-03-06 | 2025-05-09 |
 | [雨にほどける](https://open.spotify.com/track/23W2GyzpuPaoMYqKq4CGYa) | [H ZETTRIO](https://open.spotify.com/artist/5Ga4ie7tlXW9Fc6ObLbSCY) | [雨にほどける](https://open.spotify.com/album/0kmFuNPkvdVH2d1kNQiw6K) | 2:27 | 2026-06-02 | 2026-06-19 |
 | [飛ばしたっしょ](https://open.spotify.com/track/0k1VXxgEeXsdQ9BeYimc29) | [H ZETTRIO](https://open.spotify.com/artist/5Ga4ie7tlXW9Fc6ObLbSCY) | [飛ばしたっしょ](https://open.spotify.com/album/4sQ5KG0INydjjFA04l6aJx) | 3:22 | 2024-06-27 | 2024-07-12 |

@@ -1,714 +1,38 @@
 {
-  "description": "\u0412\u0438\u0431\u0456\u0440 \u0440\u0435\u0434\u0430\u043a\u0446\u0456\u0457: \u0443\u043b\u044e\u0431\u043b\u0435\u043d\u0456 \u043f\u0456\u0441\u043d\u0456 \u0443\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u043e\u044e \u043c\u043e\u0432\u043e\u044e \u0432 2025 \u0440\u043e\u0446\u0456. \u041e\u0431\u043a\u043b\u0430\u0434\u0438\u043d\u043a\u0430: The Maneken",
-  "num_followers": 17127,
-  "original_name": "\u041d\u0430\u0439\u043a\u0440\u0430\u0449\u0456 \u043f\u0456\u0441\u043d\u0456 \u0441\u043e\u043b\u043e\u0432\u2019\u0457\u043d\u043e\u044e 2025",
+  "description": "\u043d\u0430\u0439\u0446\u0456\u043a\u0430\u0432\u0456\u0448\u0430 \u0456\u043d\u0434\u0456 \u043c\u0443\u0437\u0438\u043a\u0430 \u0443 2026 \u0440\u043e\u0446\u0456. \u041e\u0431\u043a\u043b\u0430\u0434\u0438\u043d\u043a\u0430: Anna Petrash & provulok",
+  "num_followers": 17200,
+  "original_name": "\u0443\u043a\u0440 \u0456\u043d\u0434\u0456 \u0441\u0446\u0435\u043d\u0430 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIBM++j1sdC9CteYYLIEM4bk6MoF",
+  "snapshot_id": "AAAAACHtafXq+n6+0OoAK0EzV6xUCxtp",
   "tracks": [
     {
-      "added_at": "2026-01-16 14:00:10",
+      "added_at": "2026-12-02 12:18:49",
       "album": {
-        "name": "Nova Era",
-        "url": "https://open.spotify.com/album/733WEbkU1APj1Y2KlR51W8"
+        "name": "\u0437 love \u043c\u0435\u043d\u0456",
+        "url": "https://open.spotify.com/album/6nTSvMwpva7qAdTQDlU8nh"
       },
       "artists": [
         {
-          "name": "The Maneken",
-          "url": "https://open.spotify.com/artist/21XreEXwXo1TNn2QMkwPzm"
-        }
-      ],
-      "duration_ms": 225569,
-      "name": "\u0421\u0432\u043e\u0454",
-      "url": "https://open.spotify.com/track/7jbnSj3f57c8nTATokkDXP"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "Nich",
-        "url": "https://open.spotify.com/album/5uZN4GeZekd1sUKcdHPh3r"
-      },
-      "artists": [
-        {
-          "name": "LATEXFAUNA",
-          "url": "https://open.spotify.com/artist/23z16jDNwdZLV9fvE7KliP"
-        }
-      ],
-      "duration_ms": 230660,
-      "name": "Nich",
-      "url": "https://open.spotify.com/track/1dfi1Jv98IN75RVmohHLil"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0410\u0420\u0425\u0415\u0422\u0418\u041f\u0418",
-        "url": "https://open.spotify.com/album/5Kru1f3VVwSz8LRI9ubVjj"
-      },
-      "artists": [
-        {
-          "name": "Jerry Heil",
-          "url": "https://open.spotify.com/artist/71DkA619tW0bpaMi4QBzmr"
+          "name": "Anna Petrash",
+          "url": "https://open.spotify.com/artist/2GNNAtmPFeCU9ZF2p4exR2"
         },
         {
-          "name": "YARMAK",
-          "url": "https://open.spotify.com/artist/0oHyOQzDKjW5JVf347hue4"
+          "name": "provulok",
+          "url": "https://open.spotify.com/artist/3i448OV2OVpKy6EQtenzzZ"
         }
       ],
-      "duration_ms": 196817,
-      "name": "\u0417 \u044f\u043a\u043e\u0433\u043e \u0442\u0438 \u043f\u043e\u0432\u0435\u0440\u0445\u0443 \u043d\u0435\u0431\u0430?",
-      "url": "https://open.spotify.com/track/7JZs5hNCz4be2sJxaLIy5l"
+      "duration_ms": 214842,
+      "name": "\u0437 love \u043c\u0435\u043d\u0456",
+      "url": "https://open.spotify.com/track/3JUsJw3Nk0vtvKmF1ihw0j"
     },
     {
-      "added_at": "2026-01-16 14:00:10",
+      "added_at": "2026-12-02 12:18:49",
       "album": {
-        "name": "\u0425\u0430\u0439 \u0441\u0432\u0456\u0442 \u043f\u0430\u043c'\u044f\u0442\u0430\u0454",
-        "url": "https://open.spotify.com/album/1qSWnFJi2lRfsaAYhKK4qh"
-      },
-      "artists": [
-        {
-          "name": "KLER",
-          "url": "https://open.spotify.com/artist/6rHWskJ6ifvI2GNvX1rjui"
-        }
-      ],
-      "duration_ms": 220476,
-      "name": "\u0425\u0430\u0439 \u0441\u0432\u0456\u0442 \u043f\u0430\u043c'\u044f\u0442\u0430\u0454",
-      "url": "https://open.spotify.com/track/2PFqarrECupnFNMgi6Poxx"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0412\u0456\u0448\u043b\u0456\u0441\u0442",
-        "url": "https://open.spotify.com/album/2LQxfeNVKqR6HQRRTDESzz"
-      },
-      "artists": [
-        {
-          "name": "\u041a\u0440\u0438\u0445\u0456\u0442\u043a\u0430",
-          "url": "https://open.spotify.com/artist/3GvCDEg7s8LxI3FNS1CWRK"
-        },
-        {
-          "name": "\u0420\u043e\u043c\u0430\u043d \u041d\u0430\u0431\u043e\u0436\u043d\u044f\u043a",
-          "url": "https://open.spotify.com/artist/2sHoBZ5pymMyTfXwwOy3u3"
-        }
-      ],
-      "duration_ms": 263516,
-      "name": "\u0412\u0456\u0448\u043b\u0456\u0441\u0442",
-      "url": "https://open.spotify.com/track/47hZVeRyKcxRmmXtTbTD7o"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041f\u0430\u0441\u043c\u0430",
-        "url": "https://open.spotify.com/album/4GJvlAR2FK8bE0s1olwkQo"
-      },
-      "artists": [
-        {
-          "name": "OTOY",
-          "url": "https://open.spotify.com/artist/2jA3HhqCRImTV9hQF1qz1C"
-        }
-      ],
-      "duration_ms": 175280,
-      "name": "\u041f\u0430\u0441\u043c\u0430",
-      "url": "https://open.spotify.com/track/36bnr2F3GpJwX5bUkW8Nb2"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0414\u043e\u0440\u043e\u0433\u0430",
-        "url": "https://open.spotify.com/album/0NpbpuiA3tJ0gXyYQcI1et"
-      },
-      "artists": [
-        {
-          "name": "Schmalgauzen",
-          "url": "https://open.spotify.com/artist/1qqW4QBTgFMH2Vpzwboo8z"
-        }
-      ],
-      "duration_ms": 215909,
-      "name": "\u0414\u043e\u0440\u043e\u0433\u0430",
-      "url": "https://open.spotify.com/track/6TfFF6lfIQlPBJOACwzSeX"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0414\u0456\u0432\u0447\u0438\u043d\u043e \u043c\u0438\u043b\u0430",
-        "url": "https://open.spotify.com/album/56tumGGNr0xMkgVj6vXbJq"
-      },
-      "artists": [
-        {
-          "name": "Khrystyna Soloviy",
-          "url": "https://open.spotify.com/artist/5lLVx3mMyUvZ9QKzM09CZa"
-        },
-        {
-          "name": "Volodymyr Dantes",
-          "url": "https://open.spotify.com/artist/0eFAXtLIVxGHPJgUS8gI2E"
-        }
-      ],
-      "duration_ms": 154459,
-      "name": "\u0414\u0456\u0432\u0447\u0438\u043d\u043e \u043c\u0438\u043b\u0430",
-      "url": "https://open.spotify.com/track/03sUnqvewEWPZThMPv2fpx"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041a\u041b\u0418\u0427\u0423",
-        "url": "https://open.spotify.com/album/0KrgSWn6t4DMm96YlP7Atv"
-      },
-      "artists": [
-        {
-          "name": "Jamala",
-          "url": "https://open.spotify.com/artist/4EXfia20rgVLyubQiYtOIC"
-        },
-        {
-          "name": "MONATIK",
-          "url": "https://open.spotify.com/artist/6wbEgVlGqWb4I9tbMluu5Q"
-        }
-      ],
-      "duration_ms": 190615,
-      "name": "\u041a\u041b\u0418\u0427\u0423",
-      "url": "https://open.spotify.com/track/3RGUgIjRIdT3bhxl7DFjqc"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041c\u0438\u043b\u0430 \u043c\u043e\u044f",
-        "url": "https://open.spotify.com/album/0n4s3uO21LE59oTzMCoQ3x"
-      },
-      "artists": [
-        {
-          "name": "TVORCHI",
-          "url": "https://open.spotify.com/artist/0jWniZlqlLCZY3xSPwPXz5"
-        }
-      ],
-      "duration_ms": 178857,
-      "name": "\u041c\u0438\u043b\u0430 \u043c\u043e\u044f",
-      "url": "https://open.spotify.com/track/4gmYoD8EB3ATqJJHuj354Q"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041d\u0430 \u0433\u043b\u0438\u0431\u0438\u043d\u0456",
-        "url": "https://open.spotify.com/album/0QxmTGDTrhlF7CfDbiT7da"
-      },
-      "artists": [
-        {
-          "name": "BAH.ROMA",
-          "url": "https://open.spotify.com/artist/1xhTkIWAZxPeZpJWbjClqL"
-        }
-      ],
-      "duration_ms": 300833,
-      "name": "\u041d\u0430 \u0433\u043b\u0438\u0431\u0438\u043d\u0456",
-      "url": "https://open.spotify.com/track/6ocGHyVybEbqo3zeJkn1H3"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0413\u043e\u0432\u043e\u0440\u0438\u043b\u0438",
-        "url": "https://open.spotify.com/album/56m2oahXxWbrwzsZWLSfWX"
-      },
-      "artists": [
-        {
-          "name": "KOLA",
-          "url": "https://open.spotify.com/artist/3DUi7MrtGNXwgYKAG3mBCh"
-        }
-      ],
-      "duration_ms": 149763,
-      "name": "\u0413\u043e\u0432\u043e\u0440\u0438\u043b\u0438",
-      "url": "https://open.spotify.com/track/36CrigOJBiD1PPsfWYMWxq"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0411\u0430\u043b\u043a\u043e\u043d\u0438",
-        "url": "https://open.spotify.com/album/1Zkwp9SEuVoAqZb62NITZe"
-      },
-      "artists": [
-        {
-          "name": "Tina Karol",
-          "url": "https://open.spotify.com/artist/0W3C8tSz8ERP2t37m6Ru6r"
-        }
-      ],
-      "duration_ms": 177600,
-      "name": "\u0411\u0430\u043b\u043a\u043e\u043d\u0438",
-      "url": "https://open.spotify.com/track/2lzFiA4s2GfjRFDomh8oYD"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "SweetLove",
-        "url": "https://open.spotify.com/album/2V8gIg0qSrvb463WQspghd"
-      },
-      "artists": [
-        {
-          "name": "MONATIK",
-          "url": "https://open.spotify.com/artist/6wbEgVlGqWb4I9tbMluu5Q"
-        }
-      ],
-      "duration_ms": 188474,
-      "name": "SweetLove",
-      "url": "https://open.spotify.com/track/1s59wWo8dBGIT3K4nGqYHS"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041a\u0432\u0456\u0442\u0430\u043c\u0438 \u043d\u0430 \u0433\u043b\u0438\u0431\u0438\u043d\u0456",
-        "url": "https://open.spotify.com/album/3T1r69op3L3kHWpqQEZZyN"
-      },
-      "artists": [
-        {
-          "name": "Kadnay",
-          "url": "https://open.spotify.com/artist/5uXIaMULUstVp4F5Jq1irJ"
-        }
-      ],
-      "duration_ms": 160253,
-      "name": "\u041c\u0430\u0425\u0430\u0442 \u041c\u0430\u0425\u0430\u0442",
-      "url": "https://open.spotify.com/track/7ripvzOElI5lNVwOTWX8ZR"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0410 \u0447\u0438 \u0431\u0443\u043b\u043e \u043b\u0456\u0442\u043e",
-        "url": "https://open.spotify.com/album/7h2cSRUhyvAtXLLzT2FVpo"
-      },
-      "artists": [
-        {
-          "name": "\u042e\u043b\u044f \u042e\u0440\u0456\u043d\u0430",
-          "url": "https://open.spotify.com/artist/0iwdyeaa6WACBoexz0p0XM"
-        }
-      ],
-      "duration_ms": 183115,
-      "name": "\u0410 \u0447\u0438 \u0431\u0443\u043b\u043e \u043b\u0456\u0442\u043e",
-      "url": "https://open.spotify.com/track/3SolEhaDZWKJhQ8lS7mZSv"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041d\u0435\u0437\u0440\u0456\u0432\u043d\u044f\u043d\u043d\u0438\u0439 \u0441\u0432\u0456\u0442 \u043a\u0440\u0430\u0441\u0438",
-        "url": "https://open.spotify.com/album/3RafYdBUXnhjSbDsmZpni7"
-      },
-      "artists": [
-        {
-          "name": "Ziferblat",
-          "url": "https://open.spotify.com/artist/1PYz5uoK1NSdWERupvt8BR"
-        }
-      ],
-      "duration_ms": 217941,
-      "name": "\u041d\u0435\u0437\u0440\u0456\u0432\u043d\u044f\u043d\u043d\u0438\u0439 \u0441\u0432\u0456\u0442 \u043a\u0440\u0430\u0441\u0438",
-      "url": "https://open.spotify.com/track/5InpdxVUMqJHW1uVKCJPIv"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041a\u0443\u043b\u044c\u0442\u0443\u0440\u043d\u0435 \u0434\u0438\u0441\u043a\u043e",
-        "url": "https://open.spotify.com/album/6LPyqyRY4IdJOMm3aVUo0l"
-      },
-      "artists": [
-        {
-          "name": "Sasha Norova",
-          "url": "https://open.spotify.com/artist/5r3KBbCjpkNxIQ37XnzThR"
-        },
-        {
-          "name": "Adam",
-          "url": "https://open.spotify.com/artist/19JYV5zLhGkyqClNjdSfdb"
-        }
-      ],
-      "duration_ms": 132626,
-      "name": "\u0410\u0443 \u0430\u0443",
-      "url": "https://open.spotify.com/track/6LNfmj0I41Q9b1ePvZldeX"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041c\u0456\u0436 \u0421\u0456\u0440\u0438\u043c\u0438 \u0414\u043d\u044f\u043c\u0438",
-        "url": "https://open.spotify.com/album/61LWCWd6PZVQdhqIfS7uAv"
-      },
-      "artists": [
-        {
-          "name": "\u041c\u0456\u044f \u0420\u0430\u043c\u0430\u0440\u0456",
-          "url": "https://open.spotify.com/artist/7tKfttZq7dMkO1UHqPfp4y"
-        }
-      ],
-      "duration_ms": 205500,
-      "name": "\u041c\u0456\u0436 \u0421\u0456\u0440\u0438\u043c\u0438 \u0414\u043d\u044f\u043c\u0438",
-      "url": "https://open.spotify.com/track/29sPfvUPLHZsHcOnCny9ay"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0410\u041b\u041b\u041e, \u041f\u0406\u0414\u0422\u0420\u0418\u041c\u041a\u0410!",
-        "url": "https://open.spotify.com/album/4v1c1k6Bwbi90X7E4Zqlzr"
-      },
-      "artists": [
-        {
-          "name": "KAZKA",
-          "url": "https://open.spotify.com/artist/6tnqzaOroG2OtBaSfVJbEw"
-        }
-      ],
-      "duration_ms": 134666,
-      "name": "\u0410\u041b\u041b\u041e, \u041f\u0406\u0414\u0422\u0420\u0418\u041c\u041a\u0410!",
-      "url": "https://open.spotify.com/track/0jxCLaLYe3DhFnunYmI000"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "AMARA",
-        "url": "https://open.spotify.com/album/4PG7HcZnnk0aIqkvQPLiZR"
-      },
-      "artists": [
-        {
-          "name": "Phil It",
-          "url": "https://open.spotify.com/artist/0mJGrzOVeAMwrtlQZaNyUe"
-        }
-      ],
-      "duration_ms": 154000,
-      "name": "\u041b\u0443\u043d\u0430\u0454",
-      "url": "https://open.spotify.com/track/1eD2eY8EOi8pOGm7toAfQF"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041d\u0435 \u0445\u043e\u0434\u0438",
-        "url": "https://open.spotify.com/album/3LYf26FM7A3VyzNHdWWpXv"
-      },
-      "artists": [
-        {
-          "name": "Alena Omargalieva",
-          "url": "https://open.spotify.com/artist/1gg8DiQzv8QV2Ej1lWGIQV"
-        },
-        {
-          "name": "MamaRika",
-          "url": "https://open.spotify.com/artist/6N2neiZftq16Phw99zxLDS"
-        }
-      ],
-      "duration_ms": 160972,
-      "name": "\u041d\u0435 \u0445\u043e\u0434\u0438",
-      "url": "https://open.spotify.com/track/0faPtEAgPqDfCtLDzwhujs"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041d\u0430\u043f\u0438\u043d\u0430\u0439 \u0432\u0456\u0442\u0440\u0438\u043b\u0430",
-        "url": "https://open.spotify.com/album/3TqrkVSKKeiHKEnRz60PH0"
-      },
-      "artists": [
-        {
-          "name": "Lely45",
-          "url": "https://open.spotify.com/artist/3S2ZPs0ccEwknZLPQDbGSw"
-        }
-      ],
-      "duration_ms": 159423,
-      "name": "\u041d\u0430\u043f\u0438\u043d\u0430\u0439 \u0432\u0456\u0442\u0440\u0438\u043b\u0430",
-      "url": "https://open.spotify.com/track/4sxB6gfbavGMopWKv6vjj5"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0412\u043e\u0432\u0447\u0438\u0446\u044f",
-        "url": "https://open.spotify.com/album/4gTqoBvJVA4Tkwf6NojZ2K"
-      },
-      "artists": [
-        {
-          "name": "\u041a\u0430\u0436\u0430\u043d\u043d\u0430",
-          "url": "https://open.spotify.com/artist/3OTyLjDNzzo72TGG8GwiDk"
-        }
-      ],
-      "duration_ms": 160243,
-      "name": "\u0412\u043e\u0432\u0447\u0438\u0446\u044f",
-      "url": "https://open.spotify.com/track/55FNRsV6oyt5jQVhKlWvsM"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0436\u0438\u0432\u0443-\u0432\u0456\u0434\u0441\u0442\u0443\u043a\u0443\u0454",
-        "url": "https://open.spotify.com/album/2kh3w0NEksJO1JDzXWhCZJ"
-      },
-      "artists": [
-        {
-          "name": "Nikow",
-          "url": "https://open.spotify.com/artist/1ewZuAmm3Em0KlM0pIBwVe"
-        }
-      ],
-      "duration_ms": 176923,
-      "name": "\u044f\u043a \u044f \u0446\u044c\u043e\u043c\u0443 \u043f\u043e\u0441\u043f\u0440\u0438\u044f\u0432",
-      "url": "https://open.spotify.com/track/067DA9nNLka2K0mC4C82LB"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0417\u0430\u043b\u0438\u0448\u0430\u044e \u0434\u0456\u043c",
-        "url": "https://open.spotify.com/album/6Z2Tg0FvBm6otlCfm7Wabf"
-      },
-      "artists": [
-        {
-          "name": "Druha Rika",
-          "url": "https://open.spotify.com/artist/4bIZE5XbGFjR4rT2VQPIHy"
-        }
-      ],
-      "duration_ms": 237562,
-      "name": "\u0417\u0430\u043b\u0438\u0448\u0430\u044e \u0434\u0456\u043c",
-      "url": "https://open.spotify.com/track/4oeOTrNZGtGUf8pYa20RZ7"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0422\u0415\u041f\u041b\u0418\u0425 \u0412\u0415\u0427\u041e\u0420\u0406\u0412",
-        "url": "https://open.spotify.com/album/4FPs63qoCpF6HQeZMTBxjk"
-      },
-      "artists": [
-        {
-          "name": "IVAN LIULENOV",
-          "url": "https://open.spotify.com/artist/4xhNOTAubxW5eBEXohgxIs"
-        }
-      ],
-      "duration_ms": 220147,
-      "name": "\u0422\u0415\u041f\u041b\u0418\u0425 \u0412\u0415\u0427\u041e\u0420\u0406\u0412",
-      "url": "https://open.spotify.com/track/1n3F7Yu1SKISxpYTfY2U98"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041d\u0435\u043b\u044e\u0431\u043e\u0432",
-        "url": "https://open.spotify.com/album/7CYPmTT27avT4QG3BhwX6f"
-      },
-      "artists": [
-        {
-          "name": "Liza Bibikova",
-          "url": "https://open.spotify.com/artist/5QCvdC4Oxl2Uzzcehr1Knz"
-        },
-        {
-          "name": "MOISHE",
-          "url": "https://open.spotify.com/artist/6pcvAwBZmKzwCFYeCSo3eh"
-        }
-      ],
-      "duration_ms": 161342,
-      "name": "\u041d\u0435\u043b\u044e\u0431\u043e\u0432",
-      "url": "https://open.spotify.com/track/7JDV04QvvqeufuidNtrPxW"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0423\u0441\u0456 \u043c\u0438 \u043f\u0440\u0430\u0433\u043d\u0435\u043c\u043e \u043b\u044e\u0431\u043e\u0432\u0456",
-        "url": "https://open.spotify.com/album/7uq7GMPRLgSIM7Hz5qndQe"
-      },
-      "artists": [
-        {
-          "name": "\u041a\u0440\u0438\u0445\u0456\u0442\u043a\u0430",
-          "url": "https://open.spotify.com/artist/3GvCDEg7s8LxI3FNS1CWRK"
-        },
-        {
-          "name": "ULIA LORD",
-          "url": "https://open.spotify.com/artist/5SSvKZ0783cGZgR0yYC6i9"
-        },
-        {
-          "name": "Qarpa",
-          "url": "https://open.spotify.com/artist/6E1zNg2zYhqKErKzkrb9em"
-        }
-      ],
-      "duration_ms": 228078,
-      "name": "\u0423\u0441\u0456 \u043c\u0438 \u043f\u0440\u0430\u0433\u043d\u0435\u043c\u043e \u043b\u044e\u0431\u043e\u0432\u0456",
-      "url": "https://open.spotify.com/track/7oiIq24JR3715PeHFndzxm"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041b\u0443\u0447\u0448\u0435 \u0447\u0438\u043c \u0442\u0432\u0456\u0439 \u0431\u0438\u0432\u0448\u0438\u0439",
-        "url": "https://open.spotify.com/album/5OlX8FwjOqvFjXCwFdrGfE"
-      },
-      "artists": [
-        {
-          "name": "BRYKULETS",
-          "url": "https://open.spotify.com/artist/7JThbRHgQpaRM87SKqPqoB"
-        }
-      ],
-      "duration_ms": 176000,
-      "name": "\u041f\u043e\u0441\u0438\u043b\u0430\u0442\u044c",
-      "url": "https://open.spotify.com/track/3l5pPibm3dy5lXnjHG8jbW"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0417\u0456\u0440\u043e\u0447\u043a\u0430 \u043f\u0430\u043b\u0430\u0439",
-        "url": "https://open.spotify.com/album/6TVAzQ4mOPtIaSAPpfEPcg"
-      },
-      "artists": [
-        {
-          "name": "\u0410\u043d\u043d\u0430 \u0422\u0440\u0456\u043d\u0447\u0435\u0440",
-          "url": "https://open.spotify.com/artist/71Lczal1i7u1Emcp0UfY9E"
-        }
-      ],
-      "duration_ms": 128640,
-      "name": "\u0417\u0456\u0440\u043e\u0447\u043a\u0430 \u043f\u0430\u043b\u0430\u0439",
-      "url": "https://open.spotify.com/track/2d88y0Ks4FyzLzsTiTzJ2c"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041a\u043e\u043b\u0438 \u0442\u0438 \u043f\u043b\u0430\u0447\u0435\u0448",
-        "url": "https://open.spotify.com/album/0HJ2q77XaxzQoIht3HE0Gf"
-      },
-      "artists": [
-        {
-          "name": "\u0416\u0435\u043d\u044f \u0413\u0430\u043b\u0438\u0447",
-          "url": "https://open.spotify.com/artist/2UF0JmW4D3B0bXeAZMidyD"
-        }
-      ],
-      "duration_ms": 230082,
-      "name": "\u041a\u043e\u043b\u0438 \u0442\u0438 \u043f\u043b\u0430\u0447\u0435\u0448",
-      "url": "https://open.spotify.com/track/0rV1Xyj5FyaGz3HyndDUJe"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "Romcom",
-        "url": "https://open.spotify.com/album/13ynoeCvmsVqsU5P8BLd9d"
-      },
-      "artists": [
-        {
-          "name": "CHEEV",
-          "url": "https://open.spotify.com/artist/0PWfuxCvPtyeCLLWjf4EzJ"
-        }
-      ],
-      "duration_ms": 193608,
-      "name": "\u0422\u0432\u0456\u0439 \u0430\u0440\u043e\u043c\u0430\u0442",
-      "url": "https://open.spotify.com/track/2XuMhr7BgehygNPq1ffQqF"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0422\u0432\u0456\u0439 \u0421\u043c\u0456\u0445",
-        "url": "https://open.spotify.com/album/3ENa9mw7tNiMX7f3Az0fZC"
-      },
-      "artists": [
-        {
-          "name": "NAZVA",
-          "url": "https://open.spotify.com/artist/6Z0JQx2gaHoT6fiBgTS9p3"
-        }
-      ],
-      "duration_ms": 202639,
-      "name": "\u0422\u0432\u0456\u0439 \u0421\u043c\u0456\u0445",
-      "url": "https://open.spotify.com/track/4pD8GIxWDAOeA819786Ny7"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041d\u0430 \u0432\u0438\u0445\u043e\u0432\u0430\u043d\u043d\u0456 \u0432 \u043b\u044e\u0431\u043e\u0432\u0456",
-        "url": "https://open.spotify.com/album/6rNsucV5FfYV5EV8kuGheD"
-      },
-      "artists": [
-        {
-          "name": "Olena Karas",
-          "url": "https://open.spotify.com/artist/2RgUI6cIgCmVSjPEriMWsh"
-        }
-      ],
-      "duration_ms": 156666,
-      "name": "\u041d\u0430 \u0432\u0438\u0445\u043e\u0432\u0430\u043d\u043d\u0456 \u0432 \u043b\u044e\u0431\u043e\u0432\u0456",
-      "url": "https://open.spotify.com/track/2EpaopmDJIeXKcnRCmIeD1"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0414\u0435 \u043d\u0456\u0447 \u0442\u043e\u0440\u043a\u0430\u0454\u0442\u044c\u0441\u044f \u0432\u043e\u0434\u0438",
-        "url": "https://open.spotify.com/album/4Uhb0GxE8VPmSy6s8wuIuq"
-      },
-      "artists": [
-        {
-          "name": "\u041b\u0456\u0432\u0456\u043d\u0441\u0442\u043e\u043d",
-          "url": "https://open.spotify.com/artist/6hdOzSe3EIQzPGqKtRX6q9"
-        }
-      ],
-      "duration_ms": 162500,
-      "name": "\u041c\u0430\u0434\u043e\u043d\u043d\u0430",
-      "url": "https://open.spotify.com/track/7fTicANsRrbxGdzyX2C6Yo"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u043d\u0430\u0432\u0456\u0449\u043e",
-        "url": "https://open.spotify.com/album/3Bwo9hTzKYSIXa7oxu5Opg"
-      },
-      "artists": [
-        {
-          "name": "IRYN",
-          "url": "https://open.spotify.com/artist/5oD5C0wSepvoGEDPtZHcKB"
-        }
-      ],
-      "duration_ms": 181948,
-      "name": "\u043d\u0430\u0432\u0456\u0449\u043e",
-      "url": "https://open.spotify.com/track/5yOSCOWw3G7GV2UymhyR2Y"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u043f\u0430\u0441\u0442\u0435\u043b\u044c\u043d\u0430 \u043f\u0430\u043b\u0456\u0442\u0440\u0430",
-        "url": "https://open.spotify.com/album/5g3O92hyU8BqBOJVAGBSrb"
-      },
-      "artists": [
-        {
-          "name": "\u0441\u0432\u0456\u0442\u0430\u043d\u043e\u043a \u0431\u043b\u0430\u043a\u0438\u0442\u043d\u0438\u0439",
-          "url": "https://open.spotify.com/artist/75pYLuwO3SMvlFkLQwOvJN"
-        },
-        {
-          "name": "Leleka i Paporot",
-          "url": "https://open.spotify.com/artist/452SnJVAxr0a1MLjRIpbaV"
-        }
-      ],
-      "duration_ms": 242727,
-      "name": "\u043f\u0440\u043e\u0433\u0443\u043b\u044f\u043d\u043a\u0430",
-      "url": "https://open.spotify.com/track/4EKHTXsKZhqXW33mA40YtD"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041c\u0435\u0440\u0435\u0436\u0438\u0432\u043e",
-        "url": "https://open.spotify.com/album/5H5y0Uy5YfNGrRdy46GGqg"
-      },
-      "artists": [
-        {
-          "name": "Shmiska",
-          "url": "https://open.spotify.com/artist/0896FugzPOpBDwYEfhMAVY"
-        }
-      ],
-      "duration_ms": 159692,
-      "name": "\u0411\u0430\u043b\u043a\u043e\u043d",
-      "url": "https://open.spotify.com/track/2VGIntGfM51fBFovxqtGI6"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u041b\u0456\u0440\u0438\u043a\u0430 \u043c\u043e\u0454\u0457 \u041b\u044e\u0431\u043e\u0432\u0456",
-        "url": "https://open.spotify.com/album/1JsdIKVDdVuertLwX14kTN"
-      },
-      "artists": [
-        {
-          "name": "\u0422\u0423\u0427\u0410",
-          "url": "https://open.spotify.com/artist/33dwxPM7czY6r7pQNq3nvQ"
-        }
-      ],
-      "duration_ms": 153777,
-      "name": "\u041a\u043e\u043c\u0435\u0442\u0430",
-      "url": "https://open.spotify.com/track/3dTVmr5o2AuPImh6TGHN0u"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u043e\u0431\u0435\u0440\u0435\u0436\u043d\u043e! \u0440\u043e\u0437\u0431\u0438\u0442\u0435!",
-        "url": "https://open.spotify.com/album/7zH9MCmyBWI9P03w3mn34i"
-      },
-      "artists": [
-        {
-          "name": "The Soul Delusion",
-          "url": "https://open.spotify.com/artist/4Zayd3BUGqyOQIhEZXbuUi"
-        }
-      ],
-      "duration_ms": 180750,
-      "name": "\u043e\u0431\u0435\u0440\u0435\u0436\u043d\u043e! \u0440\u043e\u0437\u0431\u0438\u0442\u0435!",
-      "url": "https://open.spotify.com/track/23os5lle4XZzaOQmMTKaPM"
-    },
-    {
-      "added_at": "2026-01-16 14:00:10",
-      "album": {
-        "name": "\u0414\u0438\u0432\u043d\u0438\u0439 \u0441\u043f\u043e\u043a\u0456\u0439",
-        "url": "https://open.spotify.com/album/5iDgRFXFgVftXqPB1P2ha4"
+        "name": "\u0428\u0443\u043c",
+        "url": "https://open.spotify.com/album/4oIy3k705p30Y3MH69VesH"
       },
       "artists": [
         {
@@ -716,147 +40,847 @@
           "url": "https://open.spotify.com/artist/1n74Dz6ZvKs2daUeFXGcqs"
         }
       ],
-      "duration_ms": 245217,
-      "name": "\u0414\u0438\u0432\u043d\u0438\u0439 \u0441\u043f\u043e\u043a\u0456\u0439",
-      "url": "https://open.spotify.com/track/29Pa0G0nrVe7ags8SGXz30"
+      "duration_ms": 181168,
+      "name": "\u0428\u0443\u043c",
+      "url": "https://open.spotify.com/track/2WG39mZr5DbeOEKT9OPatF"
     },
     {
-      "added_at": "2026-01-16 14:00:10",
+      "added_at": "2026-12-02 12:18:49",
       "album": {
-        "name": "\u0421\u0442\u0430\u0440\u0430\u043d\u043d\u044f \u043d\u0435 \u0432\u0442\u0440\u0430\u0442\u0438\u0442\u0438 \u0440\u043e\u0437\u0443\u043c",
-        "url": "https://open.spotify.com/album/2Ts1SsDnFVKhfEvG02z8n5"
+        "name": "\u0422\u0456\u043b\u044c\u043a\u0438 \u0422\u0438",
+        "url": "https://open.spotify.com/album/33qWxCQhN1VFCgRv1aWAxu"
       },
       "artists": [
         {
-          "name": "Blooms Corda",
-          "url": "https://open.spotify.com/artist/3mlUhGSEvqMhUNu7uWB9hA"
+          "name": "NOTA CL\u00dcB",
+          "url": "https://open.spotify.com/artist/3nQCmmDVa9mwuzsZZcj7Ez"
+        },
+        {
+          "name": "Seba Korecky",
+          "url": "https://open.spotify.com/artist/5LnreYK6KFwXOBG6QnBPeR"
         }
       ],
-      "duration_ms": 342407,
-      "name": "\u0421\u0442\u0430\u0440\u0430\u043d\u043d\u044f \u043d\u0435 \u0432\u0442\u0440\u0430\u0442\u0438\u0442\u0438 \u0440\u043e\u0437\u0443\u043c",
-      "url": "https://open.spotify.com/track/4ZHuoN8IuWGHgPonqehXLD"
+      "duration_ms": 144000,
+      "name": "\u0422\u0456\u043b\u044c\u043a\u0438 \u0422\u0438",
+      "url": "https://open.spotify.com/track/29ueRzbINIXfcXrkKkzd7b"
     },
     {
-      "added_at": "2026-01-16 14:00:10",
+      "added_at": "2026-12-02 12:18:49",
       "album": {
-        "name": "\u0434\u0435\u0441\u044c \u0442\u0430\u043a \u0434\u0432\u0456\u0447\u0456",
-        "url": "https://open.spotify.com/album/0UKUZpOXurfrbMsjzgbkh2"
+        "name": "\u0421\u0435\u043a\u0441 \u0437\u0430 \u043c\u0456\u0441\u0442\u043e\u043c",
+        "url": "https://open.spotify.com/album/1hbOTCcu0q6tvBUmw0xqjD"
       },
       "artists": [
         {
-          "name": "DENOMA",
-          "url": "https://open.spotify.com/artist/1CIgr3yWzcyRxtmhuzaqSd"
+          "name": "The Soul Delusion",
+          "url": "https://open.spotify.com/artist/4Zayd3BUGqyOQIhEZXbuUi"
+        }
+      ],
+      "duration_ms": 229100,
+      "name": "\u0421\u0435\u043a\u0441 \u0437\u0430 \u043c\u0456\u0441\u0442\u043e\u043c",
+      "url": "https://open.spotify.com/track/5zPHBlvSFtCylMC3nweTEc"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0421\u0435\u0440\u0434\u0435\u043d\u044c\u043a\u043e",
+        "url": "https://open.spotify.com/album/07H82rbedWIn74bQL5XOYZ"
+      },
+      "artists": [
+        {
+          "name": "Zlypni",
+          "url": "https://open.spotify.com/artist/44arGyM7t8f5j56J7xPc1f"
+        }
+      ],
+      "duration_ms": 363958,
+      "name": "\u0421\u0435\u0440\u0434\u0435\u043d\u044c\u043a\u043e",
+      "url": "https://open.spotify.com/track/5YZsEanNQlh9Kf1nhNsoo6"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "Viskra",
+        "url": "https://open.spotify.com/album/6tKb5eqYdO6scLOYgzEov5"
+      },
+      "artists": [
+        {
+          "name": "YUVI",
+          "url": "https://open.spotify.com/artist/6l6Oqj9SmzFR81eaVmyhB9"
+        }
+      ],
+      "duration_ms": 223843,
+      "name": "\u0437\u0432\u0456\u0440\u0430",
+      "url": "https://open.spotify.com/track/6FMmOofZMTzT9D1jbd7wkp"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0446\u0438\u043c \u043b\u0456\u0442\u043e\u043c",
+        "url": "https://open.spotify.com/album/0uDOxTCBCiI3VsiPaE4k32"
+      },
+      "artists": [
+        {
+          "name": "LOVERA BREAUX",
+          "url": "https://open.spotify.com/artist/71iXh9KV482p6lhyCZnaSa"
         },
+        {
+          "name": "vrochinskiy",
+          "url": "https://open.spotify.com/artist/2eydKE9mnrtJ9yevtXpSQL"
+        },
+        {
+          "name": "\u043d\u0430 \u0457\u0457 \u043e\u0441\u043d\u043e\u0432\u0456",
+          "url": "https://open.spotify.com/artist/41McSRHiLhBgkLHPJorSLy"
+        },
+        {
+          "name": "Lisnyi",
+          "url": "https://open.spotify.com/artist/3487VQZ2b9geIhZqOaT9SQ"
+        },
+        {
+          "name": "Lesik Omodada",
+          "url": "https://open.spotify.com/artist/2qVIjxlR8saj8fxHGgzvtC"
+        }
+      ],
+      "duration_ms": 161230,
+      "name": "\u043d\u0430\u0432\u043a\u043e\u043b\u043e \u043d\u0430\u0441",
+      "url": "https://open.spotify.com/track/13vEyHkvJydqiodokboN9T"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u041f\u0440\u0438\u043d\u0446\u0435\u0441\u0430 \u0432 \u043b\u0430\u0442\u0430\u0445",
+        "url": "https://open.spotify.com/album/6x6HJXLpG4iaujLxkXLK0R"
+      },
+      "artists": [
+        {
+          "name": "badactress",
+          "url": "https://open.spotify.com/artist/6tWEWLQxHcea8qSHfbyWUV"
+        }
+      ],
+      "duration_ms": 167824,
+      "name": "\u0424\u0435\u043b\u0456\u0447\u0456\u0442\u00e0",
+      "url": "https://open.spotify.com/track/2YOj4NArJ3Dx2vYt5QVVjF"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u041b\u0456\u0442\u043e",
+        "url": "https://open.spotify.com/album/2EIPFDrz7D0KbM1ylJnFC0"
+      },
+      "artists": [
+        {
+          "name": "Cape Cod",
+          "url": "https://open.spotify.com/artist/5uMOOCjDjMCAahAJazvPYB"
+        },
+        {
+          "name": "Jamala",
+          "url": "https://open.spotify.com/artist/4EXfia20rgVLyubQiYtOIC"
+        }
+      ],
+      "duration_ms": 199166,
+      "name": "\u041b\u0456\u0442\u043e",
+      "url": "https://open.spotify.com/track/2HRQnNp8gdUrHQg8LWU6Od"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0422\u0438 \u0432\u0438\u043d\u0435\u043d \u0441\u0430\u043c",
+        "url": "https://open.spotify.com/album/70xcGE515etdEXFKJT6Sps"
+      },
+      "artists": [
+        {
+          "name": "Shmiska",
+          "url": "https://open.spotify.com/artist/0896FugzPOpBDwYEfhMAVY"
+        },
+        {
+          "name": "\u0430\u043d\u0430\u0441\u0442\u0438\u043c\u043e\u0437\u0430",
+          "url": "https://open.spotify.com/artist/387gWxnXhGdDQFO7Ld3mLZ"
+        }
+      ],
+      "duration_ms": 202400,
+      "name": "\u0422\u0438 \u0432\u0438\u043d\u0435\u043d \u0441\u0430\u043c",
+      "url": "https://open.spotify.com/track/4EWPpDlKICw2jMyGBgYHZ9"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0430\u0433\u043d\u0435\u0446\u044c",
+        "url": "https://open.spotify.com/album/67Silnk7hHxcA7djJKZcZS"
+      },
+      "artists": [
+        {
+          "name": "renie cares",
+          "url": "https://open.spotify.com/artist/3NriITovw5vUZcywhWZ2FB"
+        },
+        {
+          "name": "5entave",
+          "url": "https://open.spotify.com/artist/4oSCjueuYqF3fsM7AorZFR"
+        },
+        {
+          "name": "\u043d\u0430 \u0457\u0457 \u043e\u0441\u043d\u043e\u0432\u0456",
+          "url": "https://open.spotify.com/artist/41McSRHiLhBgkLHPJorSLy"
+        },
+        {
+          "name": "toni saksofoni",
+          "url": "https://open.spotify.com/artist/7lG19qbjQnuxYgrwAmSZWs"
+        },
+        {
+          "name": "\u0421\u0422\u0420\u0423\u041a\u0422\u0423\u0420\u0410 \u0429\u0410\u0421\u0422\u042f",
+          "url": "https://open.spotify.com/artist/4AupETQEHkWQL9H3O6f9h8"
+        }
+      ],
+      "duration_ms": 149591,
+      "name": "\u0445\u043b\u043e\u043f\u0447\u0438\u043a",
+      "url": "https://open.spotify.com/track/2QK3mdreBpiFbJgpHTRTs4"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0413\u0435\u043d\u0456\u0439-\u0441\u0443\u043f\u0435\u0440\u0437\u0456\u0440\u043a\u0430",
+        "url": "https://open.spotify.com/album/0Vx9Ogw9i485UO8CuH1Jcj"
+      },
+      "artists": [
+        {
+          "name": "BADWOR7H",
+          "url": "https://open.spotify.com/artist/4ZKMKmBEUvsbivCpxQhRgD"
+        }
+      ],
+      "duration_ms": 183857,
+      "name": "\u0413\u0435\u043d\u0456\u0439-\u0441\u0443\u043f\u0435\u0440\u0437\u0456\u0440\u043a\u0430",
+      "url": "https://open.spotify.com/track/5zmNHIRolmYbebMrB6Ipi6"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0410\u043d\u043d\u0430",
+        "url": "https://open.spotify.com/album/67eFxr6DbTknRaLoxAGRFN"
+      },
+      "artists": [
+        {
+          "name": "The Unsleeping",
+          "url": "https://open.spotify.com/artist/4lkuCrbRHsGwfVR916oqsM"
+        }
+      ],
+      "duration_ms": 205090,
+      "name": "\u0410\u043d\u043d\u0430",
+      "url": "https://open.spotify.com/track/1FFDEIr3r9XBT1NDt18Cbb"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0442\u0430\u043a \u0442\u0440\u0435\u0431\u0430",
+        "url": "https://open.spotify.com/album/2WuUQ5xQgrbcwS2e6IfFOS"
+      },
+      "artists": [
+        {
+          "name": "RENAE",
+          "url": "https://open.spotify.com/artist/0Nwb3i580myQC1oxYSpv48"
+        }
+      ],
+      "duration_ms": 288000,
+      "name": "\u0442\u0430\u043a \u0442\u0440\u0435\u0431\u0430",
+      "url": "https://open.spotify.com/track/37rfhj0QPDlz2x4EHrF0Sc"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0441\u0435\u0440\u0435\u0434\u043d\u0456\u0439 \u043f\u0430\u043b\u0435\u0446\u044c",
+        "url": "https://open.spotify.com/album/4i0C7Q35Zac1thGO0YqGt4"
+      },
+      "artists": [
+        {
+          "name": "Lyuda Bielousova (LB)",
+          "url": "https://open.spotify.com/artist/4HSuGEq9BNiYCjJSo95zMI"
+        }
+      ],
+      "duration_ms": 204912,
+      "name": "\u0441\u0435\u0440\u0435\u0434\u043d\u0456\u0439 \u043f\u0430\u043b\u0435\u0446\u044c",
+      "url": "https://open.spotify.com/track/7mdwjVo3iXiFMgoWMl5LZx"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "427on",
+        "url": "https://open.spotify.com/album/3ogtjB9A2slX7OroP1mN2n"
+      },
+      "artists": [
         {
           "name": "Feviane",
           "url": "https://open.spotify.com/artist/5D09M3zWukfwLwEZRrOa14"
         }
       ],
-      "duration_ms": 197796,
-      "name": "\u0434\u0435\u0441\u044c \u0442\u0430\u043a \u0434\u0432\u0456\u0447\u0456",
-      "url": "https://open.spotify.com/track/0y92ecGtqkj26sUMQuKChn"
+      "duration_ms": 177000,
+      "name": "427on",
+      "url": "https://open.spotify.com/track/6MXuQAl82GbpgQNf5giOQA"
     },
     {
-      "added_at": "2026-01-16 14:00:10",
+      "added_at": "2026-12-02 12:18:49",
       "album": {
-        "name": "\u0417\u0432\u0438\u0447\u043a\u0430",
-        "url": "https://open.spotify.com/album/7t6y0BT23c7Homfzc6chsZ"
+        "name": "\u041f\u0442\u0430\u0448\u043a\u0430",
+        "url": "https://open.spotify.com/album/0Yw6L1HmVS0RqagqLokFM2"
       },
       "artists": [
         {
-          "name": "ba.latskii",
-          "url": "https://open.spotify.com/artist/7fT4gOIpKd0HOOGu8MSmWz"
+          "name": "\u0430\u043d\u0430\u0441\u0442\u0438\u043c\u043e\u0437\u0430",
+          "url": "https://open.spotify.com/artist/387gWxnXhGdDQFO7Ld3mLZ"
         }
       ],
-      "duration_ms": 225300,
-      "name": "\u041a\u0432\u0456\u0442\u043a\u0430",
-      "url": "https://open.spotify.com/track/28dEq891fRrWC6NuI009oB"
+      "duration_ms": 244348,
+      "name": "\u0427\u0438 \u044f \u043a\u043e\u0445\u0430\u044e?",
+      "url": "https://open.spotify.com/track/7im4q1h6ZnH20Sn6lMDG7K"
     },
     {
-      "added_at": "2026-01-16 14:00:10",
+      "added_at": "2026-12-02 12:18:49",
       "album": {
-        "name": "\u0444\u0430\u0445\u0456\u0432\u0447\u0438\u043d\u044f \u0437 \u043a\u043e\u0445\u0430\u043d\u043d\u044f",
-        "url": "https://open.spotify.com/album/27zd3qxg5kumpKRlX84lbY"
+        "name": "Ein Rave im Berliner H\u00fchnerstall",
+        "url": "https://open.spotify.com/album/6IU5nyeIKEKbmi6CoVOQXe"
       },
       "artists": [
         {
           "name": "sestro",
           "url": "https://open.spotify.com/artist/2oVPHq1jxeZbjlr3hXkp7q"
+        }
+      ],
+      "duration_ms": 211203,
+      "name": "ID",
+      "url": "https://open.spotify.com/track/6F54lKq5uSGbO9DJukLh7J"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0411\u0456\u043b\u044c \u043f\u0435\u0440\u0435\u0445\u0456\u0434\u043d\u043e\u0433\u043e \u0441\u0442\u0430\u043d\u0443",
+        "url": "https://open.spotify.com/album/6j7ouKMdmzo0TNiIMjiXaI"
+      },
+      "artists": [
+        {
+          "name": "Berliner D\u00f6ner",
+          "url": "https://open.spotify.com/artist/0xF8vLtcDaxlv4s14moz72"
+        }
+      ],
+      "duration_ms": 145269,
+      "name": "RATATAT",
+      "url": "https://open.spotify.com/track/6CCeZMn2PaNcpH4llUk4z7"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0411\u0443\u0442\u0438 \u043a\u0440\u0430\u043f\u043b\u0435\u044e",
+        "url": "https://open.spotify.com/album/45JFqsNyBh3QQTYuTxGQqo"
+      },
+      "artists": [
+        {
+          "name": "Epolets",
+          "url": "https://open.spotify.com/artist/09QRMWYyLUALbOUjP5rhUP"
         },
         {
-          "name": "Andrii Barmalii",
-          "url": "https://open.spotify.com/artist/77DEfUq0imYRVEBvjDH1vL"
+          "name": "\u0421\u043a\u0430\u0436\u0438 \u0449\u043e\u0441\u044c \u043f\u043e\u0433\u0430\u043d\u0435",
+          "url": "https://open.spotify.com/artist/4j6ZTpxuwyGi9ZBa6Ckxuy"
         }
       ],
-      "duration_ms": 174500,
-      "name": "\u0441\u0443\u043c",
-      "url": "https://open.spotify.com/track/2nrsGbLUeq5fHgq5YmygUh"
+      "duration_ms": 194117,
+      "name": "\u0411\u0443\u0442\u0438 \u043a\u0440\u0430\u043f\u043b\u0435\u044e",
+      "url": "https://open.spotify.com/track/6MfC3zYblhzsTlQC5TrSix"
     },
     {
-      "added_at": "2026-01-16 14:00:10",
+      "added_at": "2026-12-02 12:18:49",
       "album": {
-        "name": "PSEUDONYM",
-        "url": "https://open.spotify.com/album/7m9OSVhVvgsKz0Tk6dqEEZ"
+        "name": "\u0437\u043b\u0456\u0442\u0430\u0439 \u0443 \u043c\u0440\u0456\u044f\u0445",
+        "url": "https://open.spotify.com/album/5rIYMtE00DslVRCuLZszXM"
       },
       "artists": [
         {
-          "name": "temstime",
-          "url": "https://open.spotify.com/artist/2EKtYTgQP4Lu1PFE6yzEUi"
+          "name": "\u0441\u0432\u0456\u0442\u0430\u043d\u043e\u043a \u0431\u043b\u0430\u043a\u0438\u0442\u043d\u0438\u0439",
+          "url": "https://open.spotify.com/artist/75pYLuwO3SMvlFkLQwOvJN"
         }
       ],
-      "duration_ms": 162782,
-      "name": "\u0422\u0438 \u043b\u0438\u0445\u0430",
-      "url": "https://open.spotify.com/track/2nf6UI96SAnltWFZJzzDtz"
+      "duration_ms": 198261,
+      "name": "\u0443 \u043c\u0440\u0456\u044f\u0445",
+      "url": "https://open.spotify.com/track/1ZfBH0ucmMEXujydxob6Kj"
     },
     {
-      "added_at": "2026-01-16 14:00:10",
+      "added_at": "2026-12-02 12:18:49",
       "album": {
-        "name": "\u0424\u0430\u043d\u0442\u043e\u043c",
-        "url": "https://open.spotify.com/album/17oedTffeQjkCVmxnpu5A8"
+        "name": "I LOVE MY SEX",
+        "url": "https://open.spotify.com/album/7aGrdXfJNeqmiKhgge3FFP"
       },
       "artists": [
         {
-          "name": "\u0410\u0417\u0406\u0417\u0410",
-          "url": "https://open.spotify.com/artist/6enXW3gpJ7z65qvyaCVP0k"
+          "name": "\u0422\u0423\u0427\u0410",
+          "url": "https://open.spotify.com/artist/33dwxPM7czY6r7pQNq3nvQ"
         }
       ],
-      "duration_ms": 162438,
-      "name": "\u0424\u0430\u043d\u0442\u043e\u043c",
-      "url": "https://open.spotify.com/track/3sfut8XgOYhW5bdogPCF70"
+      "duration_ms": 170000,
+      "name": "I LOVE MY SEX",
+      "url": "https://open.spotify.com/track/0dgZX1ei3dTI2GnFYLQkzq"
     },
     {
-      "added_at": "2026-01-16 14:00:10",
+      "added_at": "2026-12-02 12:18:49",
       "album": {
-        "name": "\u0449\u043e \u0442\u0430\u043a\u0435 \u043a\u043e\u0445\u0430\u0442\u0438?",
-        "url": "https://open.spotify.com/album/0qVh1enad9Aw8bUjIjZ5HJ"
+        "name": "\u0417\u0410\u041d\u0410\u0414\u0422\u041e \u0413\u0410\u0420\u042f\u0427\u0410",
+        "url": "https://open.spotify.com/album/6CIvOVdKMOwe5QQ2IPx0Q2"
       },
       "artists": [
         {
-          "name": "NANA SOLIS",
-          "url": "https://open.spotify.com/artist/5nqfEPmgH1HtrcPJeIt51G"
+          "name": "\u041e\u041d\u0406\u0421\u0423\u041a\u0410 \u0422\u0410\u0419\u0413\u0415\u0420",
+          "url": "https://open.spotify.com/artist/77mZBnU5El6iexxLv2qhWM"
         }
       ],
-      "duration_ms": 149052,
-      "name": "\u0432\u0441\u0435 \u0432 \u043c\u0435\u043d\u0456",
-      "url": "https://open.spotify.com/track/7ijoVnKgAAZ0vGrWDkK3R7"
+      "duration_ms": 302781,
+      "name": "\u0417\u0410\u041d\u0410\u0414\u0422\u041e \u0413\u0410\u0420\u042f\u0427\u0410",
+      "url": "https://open.spotify.com/track/0AjPcZse7pTYwqC8nVUhIt"
     },
     {
-      "added_at": "2026-01-16 14:00:10",
+      "added_at": "2026-12-02 12:18:49",
       "album": {
-        "name": "\u041d\u0435 \u043c\u043e\u0432\u0447\u0438",
-        "url": "https://open.spotify.com/album/5rZrYffz9CnTJQp9VykiXq"
+        "name": "\u0414\u0456\u0432\u0447\u0438\u043d\u0430 \u0437 \u043f\u0456\u0432\u0434\u043d\u044f \u043e\u0431\u043b\u0430\u0441\u0442\u0456",
+        "url": "https://open.spotify.com/album/299doAVNFHHk6mGzENmivN"
       },
       "artists": [
         {
-          "name": "Valeriia Vovk",
-          "url": "https://open.spotify.com/artist/2JujXZh274ctLCsqh0E6l8"
+          "name": "\u041c\u043e\u043d\u0442\u0435\u0441\u043a'\u0454",
+          "url": "https://open.spotify.com/artist/2HJh8v2atfiAjRk76wSJNa"
         }
       ],
-      "duration_ms": 230863,
-      "name": "\u041d\u0435 \u043c\u043e\u0432\u0447\u0438",
-      "url": "https://open.spotify.com/track/5dte6absTpa8vfZapoSqyJ"
+      "duration_ms": 265266,
+      "name": "\u0414\u0456\u0432\u0447\u0438\u043d\u0430 \u0437 \u043f\u0456\u0432\u0434\u043d\u044f \u043e\u0431\u043b\u0430\u0441\u0442\u0456",
+      "url": "https://open.spotify.com/track/34Qg9IyVopthRu6FV0AGEr"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "I Was Afraid of Stone Rooms",
+        "url": "https://open.spotify.com/album/1BmVGUIQE2Vf3JDm3oLYuO"
+      },
+      "artists": [
+        {
+          "name": "Hyphen Dash",
+          "url": "https://open.spotify.com/artist/7yarlsp9DnjnP2qQ3JoCqs"
+        },
+        {
+          "name": "Borys Mohylevskyi",
+          "url": "https://open.spotify.com/artist/6ifXwxpDgOK2R5hL7em39z"
+        }
+      ],
+      "duration_ms": 481415,
+      "name": "IWASR X",
+      "url": "https://open.spotify.com/track/5IpHYhIj9JS0pT0Nfcgykn"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "VAMP (DELUXE)",
+        "url": "https://open.spotify.com/album/3Aet1J4XEo27Aa4pMVxeZi"
+      },
+      "artists": [
+        {
+          "name": "PALMYRA",
+          "url": "https://open.spotify.com/artist/1M4uTys4cgGmNVTGBqBzEj"
+        }
+      ],
+      "duration_ms": 162857,
+      "name": "\u041a\u0438\u0446\u044f",
+      "url": "https://open.spotify.com/track/323SlAUqQcNirA878UeJpP"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u041d\u0435 \u0441\u0442\u0440\u0430\u0448\u043d\u043e",
+        "url": "https://open.spotify.com/album/5tK96GkUkX5zgRu6wDbgGx"
+      },
+      "artists": [
+        {
+          "name": "Lipatova",
+          "url": "https://open.spotify.com/artist/39to4XWrZqgxJSP3ScNXdW"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "\u041d\u0435 \u0441\u0442\u0440\u0430\u0448\u043d\u043e",
+      "url": "https://open.spotify.com/track/4HKTIGlRYiCsIaWdNXrFog"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0422\u0438\u0433\u0440\u043e\u043b\u043e\u0432\u0438",
+        "url": "https://open.spotify.com/album/0YPhuzPuIdNC1k8xI4L1UD"
+      },
+      "artists": [
+        {
+          "name": "Aircraft",
+          "url": "https://open.spotify.com/artist/6lXlMyoAYN845deOonN7Q0"
+        }
+      ],
+      "duration_ms": 154858,
+      "name": "\u041d\u0430\u0432\u043a\u043e\u043b\u043e \u041d\u0456\u0447",
+      "url": "https://open.spotify.com/track/0TKcHjSo2ZhhqXPkoLv8Eo"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0412\u0443\u043b\u0438\u0446\u0456",
+        "url": "https://open.spotify.com/album/2mteJd53cKAOm2ZiKTxwIr"
+      },
+      "artists": [
+        {
+          "name": "D016",
+          "url": "https://open.spotify.com/artist/4MPDfqNMUkYAG0APA0R9gV"
+        }
+      ],
+      "duration_ms": 187312,
+      "name": "\u041f\u0442\u0430\u0448\u043a\u0430",
+      "url": "https://open.spotify.com/track/7m3YpXDVFI0Zo0yAOg09D8"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0414\u041e\u041d\u0422 \u0421\u0422\u0410\u041f!",
+        "url": "https://open.spotify.com/album/1sBewiBkNAhIcF23nhvv9X"
+      },
+      "artists": [
+        {
+          "name": "\u0442\u0443\u0434\u0438-\u0441\u044e\u0434\u0438 \u0456 \u0441\u043c\u0435\u0440\u0442\u044c",
+          "url": "https://open.spotify.com/artist/6PnFs3tKw82t1j8q5bxrzK"
+        }
+      ],
+      "duration_ms": 172472,
+      "name": "\u0414\u041e\u041d\u0422 \u0421\u0422\u0410\u041f!",
+      "url": "https://open.spotify.com/track/0PwhGcPv41ZMab4u5TS2RM"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "Somewhere Here",
+        "url": "https://open.spotify.com/album/6QzybzCRTzpO5oN9QzSkuS"
+      },
+      "artists": [
+        {
+          "name": "Lucas Bird",
+          "url": "https://open.spotify.com/artist/6keyi1tIl9CeJf5M3ZHXT8"
+        }
+      ],
+      "duration_ms": 219150,
+      "name": "Somewhere Here",
+      "url": "https://open.spotify.com/track/5AGTu4gWY7nZZE6N7uPMQM"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u041c\u043e\u044f \u0417\u0435\u043c\u043b\u044f",
+        "url": "https://open.spotify.com/album/2XKgNMaVK9tAYQ6sk8Mm3d"
+      },
+      "artists": [
+        {
+          "name": "\u0429\u0443\u043a\u0430\u0420\u0438\u0431\u0430",
+          "url": "https://open.spotify.com/artist/4jP7pgVdiQW9gC7JaIIuwo"
+        }
+      ],
+      "duration_ms": 180750,
+      "name": "\u041c\u043e\u044f \u0417\u0435\u043c\u043b\u044f",
+      "url": "https://open.spotify.com/track/4HEfxZ8YzMXpByjlcpuc04"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0427\u0430\u0439\u043a\u0430 \u043d\u0430 \u043a\u0440\u0438\u0436\u0438\u043d\u0456",
+        "url": "https://open.spotify.com/album/47CGLQjDoQQzecVUxpmMKP"
+      },
+      "artists": [
+        {
+          "name": "POPIL",
+          "url": "https://open.spotify.com/artist/24aU0N7zrhEXFJkl48F1he"
+        }
+      ],
+      "duration_ms": 166000,
+      "name": "\u0427\u0430\u0439\u043a\u0430 \u043d\u0430 \u043a\u0440\u0438\u0436\u0438\u043d\u0456",
+      "url": "https://open.spotify.com/track/1hBkzxoHLaYi3d6PIzM1bh"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u041c\u0456\u0440\u0430\u0436",
+        "url": "https://open.spotify.com/album/5U5ORwAUsmaRKWIy6d4lYK"
+      },
+      "artists": [
+        {
+          "name": "\u0441\u043b\u0456\u043f\u0442\u043e\u043a",
+          "url": "https://open.spotify.com/artist/56M3mfXvDAZ8eYzHfM6lu0"
+        }
+      ],
+      "duration_ms": 164062,
+      "name": "\u041c\u0456\u0440\u0430\u0436",
+      "url": "https://open.spotify.com/track/3OtqHik2po4oVofgZzAkLx"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u043a\u0438\u0457\u0432 (\u043d\u0435\u043f\u0440\u043e\u0441\u0442\u043e)",
+        "url": "https://open.spotify.com/album/2QMbgLedsG6jQ5kic7dHmc"
+      },
+      "artists": [
+        {
+          "name": "\u043f\u0440\u043e\u043f\u0430\u0449\u0430 \u0441\u0438\u043b\u0430",
+          "url": "https://open.spotify.com/artist/7qXRtbGyISPD8fUFhIqCyE"
+        }
+      ],
+      "duration_ms": 246857,
+      "name": "\u043a\u0438\u0457\u0432 (\u043d\u0435\u043f\u0440\u043e\u0441\u0442\u043e)",
+      "url": "https://open.spotify.com/track/32sADlt9Q9cgElxGpt8ybj"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0412 \u043a\u043e\u0440\u043e\u0431\u0446\u0456 \u0456\u0437 \u043e\u043b\u0456\u0432\u0446\u044f\u043c\u0438",
+        "url": "https://open.spotify.com/album/491tj1uhfRbEzjfk0yzEJ6"
+      },
+      "artists": [
+        {
+          "name": "\u0414\u0437\u0435\u043d\u043a\u0456\u043d\u0433",
+          "url": "https://open.spotify.com/artist/0bVxsT670pmxGrtOGyIBZA"
+        }
+      ],
+      "duration_ms": 157521,
+      "name": "\u0412 \u043a\u043e\u0440\u043e\u0431\u0446\u0456 \u0456\u0437 \u043e\u043b\u0456\u0432\u0446\u044f\u043c\u0438",
+      "url": "https://open.spotify.com/track/5HpySvN1L8dFuRuHeobLZF"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u041d\u0430\u0432\u0430\u0436\u0443\u0441\u044c",
+        "url": "https://open.spotify.com/album/2LMltjokSajrBCsd9eZ2nT"
+      },
+      "artists": [
+        {
+          "name": "\u0421\u043e\u043d\u044f\u0447\u043d\u0456 \u041a\u043e\u0442\u0438\u043a\u0438",
+          "url": "https://open.spotify.com/artist/156Vj7KMTQnYXSafZmTEXt"
+        }
+      ],
+      "duration_ms": 265617,
+      "name": "\u041d\u0430\u0432\u0430\u0436\u0443\u0441\u044c",
+      "url": "https://open.spotify.com/track/1j3MT5Zm8CDACi5o2LbyJm"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u041f\u0440\u043e\u043f\u0443\u0441\u043a\u0430\u044e \u0434\u0440\u0443\u0433\u0438\u0439 \u0443\u0434\u0430\u0440, \u0432\u0436\u0435 \u043f\u0430\u0434\u0430\u044e\u0447\u0438 \u0432 \u0433\u043b\u0443\u0445\u0438\u0439 \u043d\u043e\u043a\u0430\u0443\u0442",
+        "url": "https://open.spotify.com/album/13PFaTEtHNKkCctUAYsoOG"
+      },
+      "artists": [
+        {
+          "name": "\u041d\u0438\u0446\u043e \u041f\u043e\u0442\u0432\u043e\u0440\u043d\u043e",
+          "url": "https://open.spotify.com/artist/1AbmsaKuOkDN5bVSunBoIY"
+        },
+        {
+          "name": "\u0413\u0443\u0440\u0442 \u0414\u043d\u043e",
+          "url": "https://open.spotify.com/artist/4t9utcHzJznAOIInsK0SQg"
+        }
+      ],
+      "duration_ms": 300225,
+      "name": "\u0411\u0456\u043b\u044c",
+      "url": "https://open.spotify.com/track/5L5zeTziilEZjI6ji7nCCH"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u041c\u043e\u0440\u0435 \u0441\u043b\u0456\u0437",
+        "url": "https://open.spotify.com/album/5Ln1asw77dfQdNsKWsY4Di"
+      },
+      "artists": [
+        {
+          "name": "\u041e\u043a\u043e\u043b\u0438\u0446\u044f",
+          "url": "https://open.spotify.com/artist/5aT55rNZ3OB3zuQ8i2XKX0"
+        }
+      ],
+      "duration_ms": 172173,
+      "name": "\u0425\u0440\u0430\u043c",
+      "url": "https://open.spotify.com/track/3nDaJ0uZyBzjM1v05UHflj"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0422\u0435\u0431\u0435 \u0434\u043e\u0441\u0442\u0430\u0442\u043d\u044c\u043e",
+        "url": "https://open.spotify.com/album/5GlD8IOjAB3PfpWwbMMlaD"
+      },
+      "artists": [
+        {
+          "name": "heavy / bloom",
+          "url": "https://open.spotify.com/artist/5pY0asfe2WmG6WXyqpceI3"
+        },
+        {
+          "name": "Artur Frolov",
+          "url": "https://open.spotify.com/artist/3ytIrtCGLOdOTF174PBcHc"
+        },
+        {
+          "name": "Arsen Gorbach",
+          "url": "https://open.spotify.com/artist/3BLwCD5NMFc10H8QPnPTk8"
+        }
+      ],
+      "duration_ms": 322929,
+      "name": "\u0422\u0435\u0431\u0435 \u0434\u043e\u0441\u0442\u0430\u0442\u043d\u044c\u043e",
+      "url": "https://open.spotify.com/track/2Ynyq1Io9yQ3bPlUvVnRHc"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u042f \u0432\u0441\u0435 \u0432\u0456\u0434\u0434\u0430\u043c",
+        "url": "https://open.spotify.com/album/1CKzVwq7Lqbg5xuCZ71cVh"
+      },
+      "artists": [
+        {
+          "name": "\u0441\u0435\u0440\u0432\u0430\u043d\u0442",
+          "url": "https://open.spotify.com/artist/21THXOs8Q1gAAS95grxylx"
+        },
+        {
+          "name": "\u0422\u0432\u0456\u0439 \u0437\u0430\u0439\u0447\u0438\u043a \u043f\u0438\u0448\u0435",
+          "url": "https://open.spotify.com/artist/46dJPAcFc9mkxDUlXhSyYh"
+        }
+      ],
+      "duration_ms": 208767,
+      "name": "\u042f \u0432\u0441\u0435 \u0432\u0456\u0434\u0434\u0430\u043c",
+      "url": "https://open.spotify.com/track/2H0QuOtn3O4Kwz331vuH6a"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0421\u0435\u0440\u0446\u0435 \u0445\u043e\u0447\u0435 \u0440\u0430\u0434\u0438\u043a\u0430\u043b\u044c\u043d\u0438\u0445 \u0437\u043c\u0456\u043d",
+        "url": "https://open.spotify.com/album/0D73riWKJy6XctVReIkC4D"
+      },
+      "artists": [
+        {
+          "name": "\u042f \u0422\u043e\u043d\u044f",
+          "url": "https://open.spotify.com/artist/5XTKx5IOWJHQcAll31CY5a"
+        }
+      ],
+      "duration_ms": 215991,
+      "name": "\u0421\u0435\u0440\u0446\u0435 \u0445\u043e\u0447\u0435 \u0440\u0430\u0434\u0438\u043a\u0430\u043b\u044c\u043d\u0438\u0445 \u0437\u043c\u0456\u043d",
+      "url": "https://open.spotify.com/track/2Z0EXQaFZJHbdyPVSojihW"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0434\u0436\u0435\u0440\u0441\u0456 \u043a\u043b\u0430\u0431 \u0431\u0456\u0442",
+        "url": "https://open.spotify.com/album/7HMrqghVR7QW4nJcMIP57L"
+      },
+      "artists": [
+        {
+          "name": "sisterlybid",
+          "url": "https://open.spotify.com/artist/21i6jx2WiaohwOQQBDoRm5"
+        }
+      ],
+      "duration_ms": 208222,
+      "name": "\u0434\u0436\u0435\u0440\u0441\u0456 \u043a\u043b\u0430\u0431 \u0431\u0456\u0442",
+      "url": "https://open.spotify.com/track/47831Wq0XRtUOrhvEetJqH"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u041f\u041b\u0410\u041a\u0410\u0422\u0418",
+        "url": "https://open.spotify.com/album/5Gc9lgHdgTlnHD4qPbNKxE"
+      },
+      "artists": [
+        {
+          "name": "SEXTUR",
+          "url": "https://open.spotify.com/artist/0RD9SzfRYxzcvoxBcYJcNc"
+        }
+      ],
+      "duration_ms": 180276,
+      "name": "\u041f\u041b\u0410\u041a\u0410\u0422\u0418",
+      "url": "https://open.spotify.com/track/23Ui0tltKjGH3aqbHMPsEm"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "go-punk",
+        "url": "https://open.spotify.com/album/3qlYiAzMgnJAfHt6ZXFVIh"
+      },
+      "artists": [
+        {
+          "name": "sportcaf\u00e9",
+          "url": "https://open.spotify.com/artist/0lRAWX3ZRmeqA99rqvuur5"
+        }
+      ],
+      "duration_ms": 254677,
+      "name": "\u0456\u043d\u0434\u0438\u0432\u0456\u0434",
+      "url": "https://open.spotify.com/track/0xT5OEuHwuljsbrzMFzWEI"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "DANYLO",
+        "url": "https://open.spotify.com/album/4OdqHnzmlC9pSXk1X8HaNY"
+      },
+      "artists": [
+        {
+          "name": "Aniel Arin",
+          "url": "https://open.spotify.com/artist/1sxXtjHky3N157ZxZBug39"
+        }
+      ],
+      "duration_ms": 218000,
+      "name": "Lezo",
+      "url": "https://open.spotify.com/track/0Wr53h1SOppQRLubUjAncM"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u043c\u0435\u043b\u0430\u043d\u0445\u043e\u043b\u0456 \u044f",
+        "url": "https://open.spotify.com/album/09qj7xQWRArMzFAPkXqbMS"
+      },
+      "artists": [
+        {
+          "name": "pollys\u00e9na",
+          "url": "https://open.spotify.com/artist/701tkyvZL9Cf7BffrezT9F"
+        }
+      ],
+      "duration_ms": 141000,
+      "name": "\u0432\u0456\u0434\u043b\u0456\u043a",
+      "url": "https://open.spotify.com/track/6ssa8RJW8Ha3lo3w8eTopT"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "Appetizer",
+        "url": "https://open.spotify.com/album/1LsIRS4XYZJrt3dbfV2VkG"
+      },
+      "artists": [
+        {
+          "name": "Sonhe",
+          "url": "https://open.spotify.com/artist/0Zc4Oitt1HFLiF78sSw9H8"
+        }
+      ],
+      "duration_ms": 287478,
+      "name": "\u0414\u043e\u043b\u044c\u0447\u0435 \u0410\u043c\u0430\u043b\u044c\u0444\u0456",
+      "url": "https://open.spotify.com/track/1IfmEPam1BrrYZ8dqsiLT1"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u0421\u0430\u043c\u0430 \u0441\u043e\u0431\u0456",
+        "url": "https://open.spotify.com/album/5VuC2qYbT53Uv38zQQ6E3V"
+      },
+      "artists": [
+        {
+          "name": "\u041f\u043e\u0442\u043e\u0439\u0431\u0456\u0447",
+          "url": "https://open.spotify.com/artist/7MbKy01t0F1phFWyL6KVeP"
+        }
+      ],
+      "duration_ms": 262018,
+      "name": "\u0422\u0435\u0431\u0435 \u043d\u0435 \u0442\u043e\u0440\u043a\u0430\u0454\u0442\u044c\u0441\u044f",
+      "url": "https://open.spotify.com/track/4Gw29VFl5sZJyyxZUDvjor"
+    },
+    {
+      "added_at": "2026-12-02 12:18:49",
+      "album": {
+        "name": "\u043f\u0456\u0434 \u0434\u043e\u0449\u0435\u043c",
+        "url": "https://open.spotify.com/album/0PqHyqGIypROxBHwptNzWV"
+      },
+      "artists": [
+        {
+          "name": "SIAM\u00cdS",
+          "url": "https://open.spotify.com/artist/3ViTfdi8Vp3Xw6Xa4UcXrY"
+        }
+      ],
+      "duration_ms": 165837,
+      "name": "\u043f\u0456\u0434 \u0434\u043e\u0449\u0435\u043c",
+      "url": "https://open.spotify.com/track/4oXCEKcbi8YqqMXcdC3sjp"
     }
   ],
-  "unique_name": "\u041d\u0430\u0439\u043a\u0440\u0430\u0449\u0456 \u043f\u0456\u0441\u043d\u0456 \u0441\u043e\u043b\u043e\u0432\u2019\u0457\u043d\u043e\u044e 2025",
+  "unique_name": "\u0443\u043a\u0440 \u0456\u043d\u0434\u0456 \u0441\u0446\u0435\u043d\u0430 2026",
   "url": "https://open.spotify.com/playlist/37i9dQZF1DWXm4aFD88nJT"
 }

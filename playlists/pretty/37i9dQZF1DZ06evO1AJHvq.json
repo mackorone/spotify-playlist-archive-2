@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 450664,
+  "num_followers": 450686,
   "original_name": "This Is Ariel Camacho y Los Plebes Del Rancho",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAAAqhM5UyjfMuJFK9JKTeRR+",
+  "snapshot_id": "awy8gAAAAAD+rkx3/3mDihUsjzNWkiY8",
   "tracks": [
     {
       "added_at": null,
@@ -59,22 +59,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Recuerdos Para Pistear (En Vivo)",
-        "url": "https://open.spotify.com/album/3EqZCAqWhTaD0yZouLViMU"
-      },
-      "artists": [
-        {
-          "name": "Ariel Camacho y Los Plebes Del Rancho",
-          "url": "https://open.spotify.com/artist/2Lxa3SFNEW0alfRvtdXOul"
-        }
-      ],
-      "duration_ms": 202149,
-      "name": "Por Que Te Vas De Mi - En Vivo",
-      "url": "https://open.spotify.com/track/011uuDBXxVMdSzYv3jC5Ks"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Ariel Camacho Para Siempre",
         "url": "https://open.spotify.com/album/4M57SO3tOI7AhXqUc4ujde"
       },
@@ -91,6 +75,22 @@
       "duration_ms": 197232,
       "name": "El del Tatuaje",
       "url": "https://open.spotify.com/track/3yUXO6dRyY2hzmnqCRBgSY"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Recuerdos Para Pistear (En Vivo)",
+        "url": "https://open.spotify.com/album/3EqZCAqWhTaD0yZouLViMU"
+      },
+      "artists": [
+        {
+          "name": "Ariel Camacho y Los Plebes Del Rancho",
+          "url": "https://open.spotify.com/artist/2Lxa3SFNEW0alfRvtdXOul"
+        }
+      ],
+      "duration_ms": 202149,
+      "name": "Por Que Te Vas De Mi - En Vivo",
+      "url": "https://open.spotify.com/track/011uuDBXxVMdSzYv3jC5Ks"
     },
     {
       "added_at": null,
@@ -127,6 +127,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Ariel Camacho Para Siempre",
+        "url": "https://open.spotify.com/album/4M57SO3tOI7AhXqUc4ujde"
+      },
+      "artists": [
+        {
+          "name": "Ariel Camacho y Los Plebes Del Rancho",
+          "url": "https://open.spotify.com/artist/2Lxa3SFNEW0alfRvtdXOul"
+        },
+        {
+          "name": "R\u00e9gulo Caro",
+          "url": "https://open.spotify.com/artist/0YRwUbRxrawmnBdixwJi5W"
+        }
+      ],
+      "duration_ms": 300858,
+      "name": "La Fuga del Dorian",
+      "url": "https://open.spotify.com/track/0lBeJRlWlVeck7NdQZtRhS"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "La Fuga De Dorian",
         "url": "https://open.spotify.com/album/7HKbMRQREOR7seeJOujewG"
       },
@@ -151,26 +171,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ariel Camacho Para Siempre",
-        "url": "https://open.spotify.com/album/4M57SO3tOI7AhXqUc4ujde"
-      },
-      "artists": [
-        {
-          "name": "Ariel Camacho y Los Plebes Del Rancho",
-          "url": "https://open.spotify.com/artist/2Lxa3SFNEW0alfRvtdXOul"
-        },
-        {
-          "name": "R\u00e9gulo Caro",
-          "url": "https://open.spotify.com/artist/0YRwUbRxrawmnBdixwJi5W"
-        }
-      ],
-      "duration_ms": 300858,
-      "name": "La Fuga del Dorian",
-      "url": "https://open.spotify.com/track/0lBeJRlWlVeck7NdQZtRhS"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "El Karma (Deluxe Version)",
         "url": "https://open.spotify.com/album/2ReeGlHU8J7gkxsMGlpNhY"
       },
@@ -180,9 +180,9 @@
           "url": "https://open.spotify.com/artist/2Lxa3SFNEW0alfRvtdXOul"
         }
       ],
-      "duration_ms": 166868,
-      "name": "El Toro Encartado",
-      "url": "https://open.spotify.com/track/572KOXYeHP69vqpcgvOKGh"
+      "duration_ms": 215250,
+      "name": "El Se\u00f1or de los Cielos",
+      "url": "https://open.spotify.com/track/7GuMMcKE6CzkMx53uvE2bN"
     },
     {
       "added_at": null,
@@ -264,9 +264,9 @@
           "url": "https://open.spotify.com/artist/2Lxa3SFNEW0alfRvtdXOul"
         }
       ],
-      "duration_ms": 215250,
-      "name": "El Se\u00f1or de los Cielos",
-      "url": "https://open.spotify.com/track/7GuMMcKE6CzkMx53uvE2bN"
+      "duration_ms": 166868,
+      "name": "El Toro Encartado",
+      "url": "https://open.spotify.com/track/572KOXYeHP69vqpcgvOKGh"
     },
     {
       "added_at": null,

@@ -1,12 +1,12 @@
 {
   "description": "Tristeza independiente para aquellos d\u00edas de baj\u00f3n. Pehuenche, Renee Mooi en portada. ",
-  "num_followers": 625649,
+  "num_followers": 625584,
   "original_name": "Qu\u00e9 Sad!",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAF+A35uNBLhlH9SblsEXOaIbLJ+l",
+  "snapshot_id": "AAAAADUhILF7/nb9NBOGhw7X6zIqOFa7",
   "tracks": [
     {
       "added_at": "2026-11-06 06:00:06",
@@ -627,6 +627,22 @@
     {
       "added_at": "2026-11-06 06:00:06",
       "album": {
+        "name": "Cruel",
+        "url": "https://open.spotify.com/album/7As2uajQWSH8qFF2ap478f"
+      },
+      "artists": [
+        {
+          "name": "Ruzzi",
+          "url": "https://open.spotify.com/artist/1hjFlLW9xl3RCn7IWPSmxY"
+        }
+      ],
+      "duration_ms": 113731,
+      "name": "Cruel",
+      "url": "https://open.spotify.com/track/1i2m41I4XACAvzTKdWbGMe"
+    },
+    {
+      "added_at": "2026-11-06 06:00:06",
+      "album": {
         "name": "MIS L\u00c1GRIMAS",
         "url": "https://open.spotify.com/album/0h8ySx6u9eLkaW42GhVXvA"
       },
@@ -643,22 +659,6 @@
       "duration_ms": 266150,
       "name": "MIS L\u00c1GRIMAS",
       "url": "https://open.spotify.com/track/3nBTjrgTyKW7hQwBTfa63J"
-    },
-    {
-      "added_at": "2026-11-06 06:00:06",
-      "album": {
-        "name": "Cruel",
-        "url": "https://open.spotify.com/album/7As2uajQWSH8qFF2ap478f"
-      },
-      "artists": [
-        {
-          "name": "Ruzzi",
-          "url": "https://open.spotify.com/artist/1hjFlLW9xl3RCn7IWPSmxY"
-        }
-      ],
-      "duration_ms": 113731,
-      "name": "Cruel",
-      "url": "https://open.spotify.com/track/1i2m41I4XACAvzTKdWbGMe"
     },
     {
       "added_at": "2026-11-06 06:00:06",
@@ -855,18 +855,22 @@
     {
       "added_at": "2026-11-06 06:00:06",
       "album": {
-        "name": "Ni Modo",
-        "url": "https://open.spotify.com/album/5YZRghq9Z477w06ZTlxCeX"
+        "name": "Cupido (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/3tYs8S99Xsefox2C08Jb3d"
       },
       "artists": [
         {
-          "name": "Charlie Rodd",
-          "url": "https://open.spotify.com/artist/2vylKAxeoJ2dAwIi9ck762"
+          "name": "Anthr\u00e9s",
+          "url": "https://open.spotify.com/artist/69euPppXM1JP7UYXzKBvi4"
+        },
+        {
+          "name": "BRUSES",
+          "url": "https://open.spotify.com/artist/5bRLeMl4Tnozmg9wR1pY7y"
         }
       ],
-      "duration_ms": 185582,
-      "name": "Ni Modo",
-      "url": "https://open.spotify.com/track/3qyeBuydjVtFbuJA0EAjC4"
+      "duration_ms": 196890,
+      "name": "Cupido - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/2ffVeHS5MsCF1M7w95lyJk"
     },
     {
       "added_at": "2026-11-06 06:00:06",
@@ -887,22 +891,18 @@
     {
       "added_at": "2026-11-06 06:00:06",
       "album": {
-        "name": "Cupido (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/3tYs8S99Xsefox2C08Jb3d"
+        "name": "Ni Modo",
+        "url": "https://open.spotify.com/album/5YZRghq9Z477w06ZTlxCeX"
       },
       "artists": [
         {
-          "name": "Anthr\u00e9s",
-          "url": "https://open.spotify.com/artist/69euPppXM1JP7UYXzKBvi4"
-        },
-        {
-          "name": "BRUSES",
-          "url": "https://open.spotify.com/artist/5bRLeMl4Tnozmg9wR1pY7y"
+          "name": "Charlie Rodd",
+          "url": "https://open.spotify.com/artist/2vylKAxeoJ2dAwIi9ck762"
         }
       ],
-      "duration_ms": 196890,
-      "name": "Cupido - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/2ffVeHS5MsCF1M7w95lyJk"
+      "duration_ms": 185582,
+      "name": "Ni Modo",
+      "url": "https://open.spotify.com/track/3qyeBuydjVtFbuJA0EAjC4"
     },
     {
       "added_at": "2026-11-06 06:00:06",
@@ -1271,18 +1271,18 @@
     {
       "added_at": "2026-11-06 06:00:06",
       "album": {
-        "name": "Despu\u00e9s de la tormenta",
-        "url": "https://open.spotify.com/album/13wIM8QZSRvoVgrtjnigld"
+        "name": "Anhelos",
+        "url": "https://open.spotify.com/album/1XDxJgWumrFQr4xybNPlDn"
       },
       "artists": [
         {
-          "name": "Bryan Kaarl",
-          "url": "https://open.spotify.com/artist/4B4NUd2099fjeTPgH6X1Ui"
+          "name": "Dawn Avenue",
+          "url": "https://open.spotify.com/artist/3ZCvfZxGmkariKQgNYRD4P"
         }
       ],
-      "duration_ms": 166086,
-      "name": "Despu\u00e9s de la tormenta",
-      "url": "https://open.spotify.com/track/3kjbhHjaIN9DJbo5zxHZGP"
+      "duration_ms": 222474,
+      "name": "Anhelos",
+      "url": "https://open.spotify.com/track/1F51u77jFLv9pu8vzpsrxI"
     },
     {
       "added_at": "2026-11-06 06:00:06",
@@ -1339,6 +1339,22 @@
     {
       "added_at": "2026-11-06 06:00:06",
       "album": {
+        "name": "Despu\u00e9s de la tormenta",
+        "url": "https://open.spotify.com/album/13wIM8QZSRvoVgrtjnigld"
+      },
+      "artists": [
+        {
+          "name": "Bryan Kaarl",
+          "url": "https://open.spotify.com/artist/4B4NUd2099fjeTPgH6X1Ui"
+        }
+      ],
+      "duration_ms": 166086,
+      "name": "Despu\u00e9s de la tormenta",
+      "url": "https://open.spotify.com/track/3kjbhHjaIN9DJbo5zxHZGP"
+    },
+    {
+      "added_at": "2026-11-06 06:00:06",
+      "album": {
         "name": "Cigarrito y Caf\u00e9",
         "url": "https://open.spotify.com/album/40BCKQLAweweUfSrr4Pyhj"
       },
@@ -1355,22 +1371,6 @@
       "duration_ms": 171130,
       "name": "Cigarrito y Caf\u00e9",
       "url": "https://open.spotify.com/track/4zCcsSId3HZ6DvjFcxmg2l"
-    },
-    {
-      "added_at": "2026-11-06 06:00:06",
-      "album": {
-        "name": "Cada Vez M\u00e1s > :-(",
-        "url": "https://open.spotify.com/album/1xOsz3xD4Wszm6eysQcZkY"
-      },
-      "artists": [
-        {
-          "name": "Marcos Menchaca",
-          "url": "https://open.spotify.com/artist/1Pvcsw46EYSQKIa5TRrfGj"
-        }
-      ],
-      "duration_ms": 187666,
-      "name": "Vete a la Chingada",
-      "url": "https://open.spotify.com/track/4RYxRVqc2vaKvRjwAX4FQK"
     }
   ],
   "unique_name": "Qu\u00e9 Sad!",

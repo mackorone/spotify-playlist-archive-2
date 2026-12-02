@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 
 > All the New Joints featuring Travis Scott, Ye, Tee Grizzley and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 398,919 likes - 50 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 399,011 likes - 50 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 | 49 | [Still Tha Boy](https://open.spotify.com/track/0TmnS6DmBuLqSHIwjLQqsJ) | [Moneydw](https://open.spotify.com/artist/6wYiFTuHYTj3h3Vl8tZ2Vi) | [Still Tha Boy](https://open.spotify.com/album/3txEi1rtGeaJgckCUwUDzg) | 2:46 |
 | 50 | [CULINARY ARTS](https://open.spotify.com/track/5WPJG7K3QOfK3lkLuPG9fB) | [notcam](https://open.spotify.com/artist/2abD02FtMdcpzcRGOw8F5Z) | [CULINARY ARTS](https://open.spotify.com/album/5ZZOP4g5Zj8sktGVFpPFxp) | 1:41 |
 
-Snapshot ID: `AAAAAGl4zgZ0HKw8nVKpNZNfYoQDmKme`
+Snapshot ID: `AAAAAA8S4TF2QlRMSiJw0MX2C3MEJeSV`

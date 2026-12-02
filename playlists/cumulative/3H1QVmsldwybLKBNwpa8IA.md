@@ -4,7 +4,7 @@
 
 > All I Want For Christmas Is...this playlist! Listen to your fav holiday classics here.
 
-179 songs - 9 hr 37 min
+181 songs - 9 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -37,6 +37,7 @@
 | [Christmas In Hollis](https://open.spotify.com/track/5aX8rRlTgvSJiKdQnKSJQX) | [Run–D.M.C.](https://open.spotify.com/artist/3CQIn7N5CuRDP8wEI7FiDA) | [The Essential Run\-DMC](https://open.spotify.com/album/6Ev6hiPcjGeezgO0gBwkf2) | 2:58 | 2023-12-08 |  |
 | [Christmas in Your Eyes \(feat\. Everly Shaw\)](https://open.spotify.com/track/7mjrzLFZg2RKUuxOIq1O49) | [Tyler Shaw](https://open.spotify.com/artist/3jERgGiTwNAPxNmDasAb31), [Everly Shaw](https://open.spotify.com/artist/0wmPK8Bsy69g1tUk94RXBk) | [A Tyler Shaw Christmas](https://open.spotify.com/album/3ehYajj7zAyk3YdAWoL7CW) | 3:17 | 2023-12-08 |  |
 | [Christmas Is Finally Here](https://open.spotify.com/track/1Dyo8ss9BDUQ4uw0pSvu66) | [Milow](https://open.spotify.com/artist/6mo0UbyIvIePdXNyLwQlk5) | [Christmas Is Finally Here](https://open.spotify.com/album/35HPoye21K3LOobOCd0Sd8) | 2:41 | 2023-12-08 |  |
+| [Christmas Kisses](https://open.spotify.com/track/65C5qFME49TCZPN3HFo0O3) | [Meghan Patrick](https://open.spotify.com/artist/5bQxLohAAiOat0EMYuHjzJ), [Mitchell Tenpenny](https://open.spotify.com/artist/1p6CdzJRoicjRcSdWoB9Qc) | [Best Part of Christmas](https://open.spotify.com/album/2zrrVLiRfaN0JolzhjF9qh) | 3:17 | 2026-12-01 |  |
 | [Christmas My Dear](https://open.spotify.com/track/5pfMh3VMSbMIhNsyGarhyb) | [Maïa Davies](https://open.spotify.com/artist/0lh6MgBGOmOeCfNWQPnXsf) | [Christmas My Dear](https://open.spotify.com/album/5Da2eeGnnuT7KY58FUnEwT) | 3:35 | 2025-11-14 |  |
 | [Christmas Time](https://open.spotify.com/track/1bIFv1yGWPC4wH4qcSWdzO) | [Backstreet Boys](https://open.spotify.com/artist/5rSXSAkZ67PYJSvpUpkOr7) | [Holiday for Kids](https://open.spotify.com/album/68AQgbEtfO3MDrA3OBUrMN) | 4:15 | 2023-12-08 |  |
 | [Christmas Time](https://open.spotify.com/track/49k6iIn3ceIhyeFNSQChQh) | [Christina Aguilera](https://open.spotify.com/artist/1l7ZsJRRS8wlW3WfJfPfNS) | [My Kind Of Christmas](https://open.spotify.com/album/0EmIJRj74RImuDbGJh4iOu) | 4:01 | 2023-12-08 |  |
@@ -185,6 +186,7 @@
 | [Winter Wonderland](https://open.spotify.com/track/3svlCHYt8YCtAYXjKhrpUs) | [Aretha Franklin](https://open.spotify.com/artist/7nwUJBm0HE4ZxD3f5cy5ok) | [Runnin' Out of Fools \(Expanded Edition\)](https://open.spotify.com/album/4y31w9vk2A1Wn3GGZCpOpq) | 2:11 | 2023-12-08 |  |
 | [Winter Wonderland](https://open.spotify.com/track/4MQOInul4Fa1ymK6ocq0jM) | [Laufey](https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO) | [A Very Laufey Holiday](https://open.spotify.com/album/32gqZfrZ51UMunez3CZDJZ) | 2:12 | 2026-11-19 |  |
 | [Winter Wonderland](https://open.spotify.com/track/4ricyQVd20UQde1jpXCSuJ) | [Tony Bennett](https://open.spotify.com/artist/2lolQgalUvZDfp5vvVtTYV) | [Snowfall \- The Tony Bennett Christmas Album](https://open.spotify.com/album/2sw2JVdzZ4lcn2cxh3Nxdc) | 2:13 | 2023-12-08 |  |
+| [With or Without Snow](https://open.spotify.com/track/5VWS9ZodFhonOzebqUsmlR) | [Caity Gyorgy](https://open.spotify.com/artist/7MCpoKftSxsTCS8UBu1GFa), [Mark Limacher](https://open.spotify.com/artist/2FyolspKay4voViiywFNFs) | [With or Without Snow](https://open.spotify.com/album/3RdAu5tVKAVZjPylF6CRUv) | 2:58 | 2026-12-01 |  |
 | [Wrapped in Red](https://open.spotify.com/track/2nMZx7QHerfo4Wv37xNUEC) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ) | 3:36 | 2023-12-08 |  |
 | [You're a Mean One, Mr\. Grinch](https://open.spotify.com/track/5Uj5JEd84ArCBCL9GxgL5p) | [Walk off the Earth](https://open.spotify.com/artist/6jEiUoyyJNPHzSR0Nib6HX) | [You're a Mean One, Mr\. Grinch](https://open.spotify.com/album/1BaSpEnvcbDMPtKPOqOMhQ) | 2:00 | 2026-11-27 |  |
 

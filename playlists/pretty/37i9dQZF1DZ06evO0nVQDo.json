@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 50,
+  "num_followers": 51,
   "original_name": "This Is Celia Hollander",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAABYAbjBtpVE6KJ/f7Ug0v+V",
+  "snapshot_id": "awy8gAAAAABtACo0VuMaCHZJayii8E7E",
   "tracks": [
     {
       "added_at": null,
@@ -140,9 +140,9 @@
           "url": "https://open.spotify.com/artist/3Ut7xsKQ9d40ANjZ154tdv"
         }
       ],
-      "duration_ms": 308000,
-      "name": "Friendly Glow",
-      "url": "https://open.spotify.com/track/1m7rLMGoH3EIHQhzgAgRFb"
+      "duration_ms": 267522,
+      "name": "Simple Walk",
+      "url": "https://open.spotify.com/track/3BZ0sNMJa1LRNGz6tpkZGS"
     },
     {
       "added_at": null,
@@ -188,9 +188,9 @@
           "url": "https://open.spotify.com/artist/0LdvtStWB1M2XlcR9D6IhA"
         }
       ],
-      "duration_ms": 127012,
-      "name": "Water / Air",
-      "url": "https://open.spotify.com/track/7xIaXsMAB2KZ4GUlqsmr0W"
+      "duration_ms": 258000,
+      "name": "Air / Water",
+      "url": "https://open.spotify.com/track/0lYFtSLs42bCRf8tN7T7u8"
     },
     {
       "added_at": null,
@@ -208,9 +208,9 @@
           "url": "https://open.spotify.com/artist/3Ut7xsKQ9d40ANjZ154tdv"
         }
       ],
-      "duration_ms": 267522,
-      "name": "Simple Walk",
-      "url": "https://open.spotify.com/track/3BZ0sNMJa1LRNGz6tpkZGS"
+      "duration_ms": 308000,
+      "name": "Friendly Glow",
+      "url": "https://open.spotify.com/track/1m7rLMGoH3EIHQhzgAgRFb"
     },
     {
       "added_at": null,
@@ -256,9 +256,9 @@
           "url": "https://open.spotify.com/artist/0LdvtStWB1M2XlcR9D6IhA"
         }
       ],
-      "duration_ms": 258000,
-      "name": "Air / Water",
-      "url": "https://open.spotify.com/track/0lYFtSLs42bCRf8tN7T7u8"
+      "duration_ms": 127012,
+      "name": "Water / Air",
+      "url": "https://open.spotify.com/track/7xIaXsMAB2KZ4GUlqsmr0W"
     },
     {
       "added_at": null,
@@ -392,9 +392,9 @@
           "url": "https://open.spotify.com/artist/0LdvtStWB1M2XlcR9D6IhA"
         }
       ],
-      "duration_ms": 209700,
-      "name": "Water / Earth",
-      "url": "https://open.spotify.com/track/1pnZHkdiCLlsIQ7Tb9KuUr"
+      "duration_ms": 60534,
+      "name": "Earth / Water",
+      "url": "https://open.spotify.com/track/6vbANraif8b0DaaJI7ELuZ"
     },
     {
       "added_at": null,

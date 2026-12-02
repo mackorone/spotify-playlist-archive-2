@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXEZONYtiyqo.md) - [plain]
 
 > Cele mai noi hituri pop românești\. Cover: Misha Miller, Cristian Porcari
 
-[Spotify](https://open.spotify.com/user/spotify) - 66,506 likes - 49 songs - 2 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 66,510 likes - 49 songs - 2 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXEZONYtiyqo.md) - [plain]
 | 48 | [Dante](https://open.spotify.com/track/4UX0N7H19R1f9MO22P6ijx) | [Mark Stam](https://open.spotify.com/artist/2TfjCSwYNNsUvw3uhjK9mh) | [Dante](https://open.spotify.com/album/4ZE9cVo4rNKY9rbh6SD4kc) | 2:42 |
 | 49 | [Nadia](https://open.spotify.com/track/4uM5UUwLnNGNK4vOcBjALz) | [Erika Isac](https://open.spotify.com/artist/5ZBJ4rLeQx0IEN3ut3O1fC) | [Nadia](https://open.spotify.com/album/1mi8tmv3ktd0PcRppLGEh9) | 2:32 |
 
-Snapshot ID: `AAAAACC9UEGZMZA+p6XhocD1CA52u5m2`
+Snapshot ID: `AAAAAHYnCuI4ItejunPuyEvu5ufMVkPl`

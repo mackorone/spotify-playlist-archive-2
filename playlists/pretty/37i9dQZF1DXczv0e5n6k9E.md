@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 
 > Η ελληνική ραπ σκηνή στα καλύτερά της\. Εξώφυλλο: Bres
 
-[Spotify](https://open.spotify.com/user/spotify) - 73,790 likes - 60 songs - 2 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 73,768 likes - 60 songs - 2 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 | 59 | [ALL IN](https://open.spotify.com/track/3VAkuvgyHEpfh0EzIVnOll) | [Onad](https://open.spotify.com/artist/4RTFt1VFxH6TYHIpVDCmpV), [2shots](https://open.spotify.com/artist/0ZRgNmKNkngvESBVUqkICS), [Tr4cer](https://open.spotify.com/artist/1pujt2kEecz5ystwtZxJ0w) | [ALL IN](https://open.spotify.com/album/5KRp5wu3He5AOOOXyacS4m) | 3:20 |
 | 60 | [CHICAGO](https://open.spotify.com/track/0pmjIHnzC5cA4bxMxEAviW) | [YungKapa](https://open.spotify.com/artist/23iVXbj5uK4e3MtRQLNPdG), [Corteo](https://open.spotify.com/artist/7vHwSdqnwKnxJiMHFr0Edd) | [ME VS ALL](https://open.spotify.com/album/3OpiJ2ASmjeb9tlfFpYU6r) | 1:56 |
 
-Snapshot ID: `AAAAAGZnT8DKXp9ieSzhXO/EENny6T0Z`
+Snapshot ID: `AAAAADled5lNWDXJMWbO9/W+jWCY5vjN`

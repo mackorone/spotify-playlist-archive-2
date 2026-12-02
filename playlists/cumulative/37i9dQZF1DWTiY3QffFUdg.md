@@ -4,7 +4,7 @@
 
 > <a href="spotify:genre:techno">techno</a> starter pack
 
-365 songs - 18 hr 57 min
+366 songs - 19 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -154,6 +154,7 @@
 | [I Need A Doctor](https://open.spotify.com/track/3rGanGtuzfsLUuDo8Y73XA) | [Dynoro](https://open.spotify.com/artist/3v6Ji4uoWtKRkhuDUaxi9n), [MOHA](https://open.spotify.com/artist/3BIZZwkg3BMGyVkwROZ5qK), [NOYSE](https://open.spotify.com/artist/3e1EBvnyj3mke3HnMa5Uq2) | [I Need A Doctor](https://open.spotify.com/album/1JY8jVxE6d7vJTcdPDFU83) | 2:24 | 2025-02-28 | 2026-02-14 |
 | [I Need It More](https://open.spotify.com/track/3if5OebGvCHYFUrgWbcNq2) | [Hannah Laing](https://open.spotify.com/artist/1QEd635szhierW6gzRiS1o) | [I Need It More](https://open.spotify.com/album/1xy1SNciNQEj4B9Aqd299d) | 2:38 | 2024-06-07 | 2025-04-14 |
 | [I Wanna Dance](https://open.spotify.com/track/2UMDjpShbeQoON9Dn7ONMK) | [Hardwell](https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174), [Nicky Romero](https://open.spotify.com/artist/5ChF3i92IPZHduM7jN3dpg), [MERYLL](https://open.spotify.com/artist/4pqY01dGuzojomnVCXYbXC) | [I Wanna Dance](https://open.spotify.com/album/6CxgIkOgE7uIG4p70b8lyl) | 3:18 | 2023-10-20 | 2024-07-15 |
+| [I Wanna Go Bang](https://open.spotify.com/track/7cpQ1J9ODJBZPCJJttgCLR) | [NIKOLINA](https://open.spotify.com/artist/3d0OOhNi5k69JBZ5BVV8bc) | [I Wanna Go Bang](https://open.spotify.com/album/4MBSs3JI4WMhx4lqqOOGg5) | 4:31 | 2026-11-27 |  |
 | [I WANT YOUR LOVE](https://open.spotify.com/track/3YlabQB2EfIqvxZDovTlc5) | [Oliver Heldens](https://open.spotify.com/artist/5nki7yRhxgM509M5ADlN1p), [Diøn](https://open.spotify.com/artist/0ik3Ts4hzO7y7jpYU9K4Lr), [Funk Tribu](https://open.spotify.com/artist/1vK8NnrPlBlF34LaiFX1SK) | [I WANT YOUR LOVE](https://open.spotify.com/album/0LS8OojLep3r98rqrBwvaU) | 2:02 | 2024-11-08 | 2025-02-01 |
 | [I Was Made For Lovin' You](https://open.spotify.com/track/1OYKOmLoDZEm2FXQjb9rlB) | [Braaheim](https://open.spotify.com/artist/5yczwlOmRZG3wUEtvLiGBg), [ILYAA](https://open.spotify.com/artist/6hFz7qfv7dt2sgRuGBYnP1) | [I Was Made For Lovin' You](https://open.spotify.com/album/0GZsv8iYqVqDIDK4Zr8qyg) | 2:59 | 2025-01-10 | 2025-03-17 |
 | [I'm Sorry \- southstar Remix](https://open.spotify.com/track/1DCR3o15qC2degQEYG5K2R) | [southstar](https://open.spotify.com/artist/1GVuCyb4PlArufUZDUnRQi), [Janis Zielinski](https://open.spotify.com/artist/0qqVoFZdP1OB0N9FkGfJ4D), [sowhy3](https://open.spotify.com/artist/1U1FxSl6bYeFUeGcg8KOsE) | [Digital Chaos](https://open.spotify.com/album/7t8XvETweKzk5YjRfTQzYA) | 3:34 | 2024-07-12 | 2025-04-24 |
@@ -371,7 +372,7 @@
 | [Winter \(The Four Seasons\) \- Techno Mix](https://open.spotify.com/track/3UPltDNDxsC4rot0fJwBjv) | [LANNÉ](https://open.spotify.com/artist/0K3HwnyYaxoQO9hZCBLtOH), [Blaze U](https://open.spotify.com/artist/2qY02HUpBMVIy3oGX8URf1), [Charles B](https://open.spotify.com/artist/1r2acF91AoYoHYrQYY9wCO) | [Winter \(The Four Seasons\) \[Techno Mix\]](https://open.spotify.com/album/2yEIqIvFwLaz1WIthNjff3) | 1:55 | 2024-05-10 |  |
 | [Work That Body](https://open.spotify.com/track/20NQhs8KmLKBXmPJXB7jn9) | [HI\-LO](https://open.spotify.com/artist/0ETJQforv5OXgDgidQv9qd), [Temper](https://open.spotify.com/artist/0mvc9ZkNsOGa8coriUFV1h), [Oliver Heldens](https://open.spotify.com/artist/5nki7yRhxgM509M5ADlN1p) | [Work That Body](https://open.spotify.com/album/6olBCFfy8ATzQRpxQrPnfy) | 2:15 | 2025-05-16 | 2025-06-06 |
 | [XTC](https://open.spotify.com/track/6UQp47gAFE7KmAhh3eutMb) | [Hardwell](https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174) | [XTC](https://open.spotify.com/album/5hmgtCgjbaSRGHY9B2W1w2) | 2:56 | 2024-07-12 | 2024-12-02 |
-| [Young Birds](https://open.spotify.com/track/7JHh1O6wuoUTpdZmJaPrWU) | [Maddix](https://open.spotify.com/artist/0RMeG9M8QFzss9bAbq99KA), [The Rocketman](https://open.spotify.com/artist/6ArtT03Hv9H55Y3EVa7d2V), [Dr\. Phil Omanski](https://open.spotify.com/artist/7jW78RDarQBikuSXe9WkLD), [DJ Weirdo](https://open.spotify.com/artist/6Vt68J5KBWTgaKNqKKL3Fc) | [Global Awakening](https://open.spotify.com/album/6aHGQKNhpHKLXzr2BYzxA9) | 2:53 | 2024-12-13 |  |
+| [Young Birds](https://open.spotify.com/track/7JHh1O6wuoUTpdZmJaPrWU) | [Maddix](https://open.spotify.com/artist/0RMeG9M8QFzss9bAbq99KA), [The Rocketman](https://open.spotify.com/artist/6ArtT03Hv9H55Y3EVa7d2V), [Dr\. Phil Omanski](https://open.spotify.com/artist/7jW78RDarQBikuSXe9WkLD), [DJ Weirdo](https://open.spotify.com/artist/6Vt68J5KBWTgaKNqKKL3Fc) | [Global Awakening](https://open.spotify.com/album/6aHGQKNhpHKLXzr2BYzxA9) | 2:53 | 2024-12-13 | 2026-12-02 |
 | [Young Forever](https://open.spotify.com/track/2aAjWdZ7TsQYvyRUzAFXmB) | [Amelie Lens](https://open.spotify.com/artist/5Ho1vKl1Uz8bJlk4vbmvmf) | [Young Forever](https://open.spotify.com/album/4BOWZWwm6WVWmco0HKt80s) | 3:47 | 2025-10-17 |  |
 
 \*This playlist was first scraped on 2023-08-12. Prior content cannot be recovered.

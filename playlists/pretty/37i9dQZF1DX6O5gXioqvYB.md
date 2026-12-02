@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6O5gXioqvYB.md) - [plain]
 
 > tutte le migliori novità indie 🇮🇹 Ceneri in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 35,971 likes - 107 songs - 6 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,973 likes - 107 songs - 6 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -116,4 +116,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6O5gXioqvYB.md) - [plain]
 | 106 | [per amore](https://open.spotify.com/track/2KM2h2vUgO69rp87NaoL2G) | [maniviola](https://open.spotify.com/artist/1CCy3YNgISLMizVv56lW7i) | [per amore](https://open.spotify.com/album/7vxVTmcru7dN32lSnNj3mr) | 3:50 |
 | 107 | [FARO](https://open.spotify.com/track/3dPZ75QPh4HWxNeEbyPz8e) | [Sofia Ara](https://open.spotify.com/artist/3v9xDbDuSjqE4eEVjSNxAj) | [OLOturie..](https://open.spotify.com/album/72AvqqgGBBevB1cKtgIOJ0) | 2:08 |
 
-Snapshot ID: `AAAAAJODzFl2vy+i0V3y+ZZwKZZzlDYc`
+Snapshot ID: `AAAAAOZVn7/DUqU9QS4J810260AOg5Yz`

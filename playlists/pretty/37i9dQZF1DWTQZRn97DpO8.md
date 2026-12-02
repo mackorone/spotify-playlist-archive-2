@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTQZRn97DpO8.md) - [plain]
 
 > 🍯🍯🍯<br/>Photo : Gol.d x Lestin
 
-[Spotify](https://open.spotify.com/user/spotify) - 473,126 likes - 50 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 473,057 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTQZRn97DpO8.md) - [plain]
 | 49 | [Flemme](https://open.spotify.com/track/4WZK3AZ4k32AiQWPhvFfwS) | [Dacey](https://open.spotify.com/artist/03SPCkSg1W71wU60QnTPbO) | [Sad&Sexy](https://open.spotify.com/album/3PLhGxxtwUFo8uorlQDsMp) | 2:51 |
 | 50 | [Qui](https://open.spotify.com/track/4sqwuUeNZGR8NTIUf1I8AB) | [Nka](https://open.spotify.com/artist/1iuyyjgdZEj54Y1vd5SyKz) | [Qui](https://open.spotify.com/album/7lVv14cj4hKWN3KKerlL2L) | 4:07 |
 
-Snapshot ID: `AAAAABj/6Vd9syquLFzY6YkSKNaVnu7v`
+Snapshot ID: `AAAAADARMwEHrkstKG175kBW3MZeLj3D`

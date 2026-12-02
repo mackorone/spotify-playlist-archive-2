@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 
 > Endelig fredag og ny musikk fra bl.a\. Anna Lille, Marlen Tjøsvoll, Nico & Vinz, og mange flere 🔎
 
-[Spotify](https://open.spotify.com/user/spotify) - 204,815 likes - 81 songs - 4 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 204,792 likes - 81 songs - 4 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -90,4 +90,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 | 80 | [Red Wine](https://open.spotify.com/track/154fvzRLj3qesMqt20mm8k) | [Sally Week](https://open.spotify.com/artist/453S4398k8gbkMaaTiqBN6) | [Red Wine](https://open.spotify.com/album/0GacvWsO3OutZO0sXs4CsO) | 3:14 |
 | 81 | [INY MINY](https://open.spotify.com/track/1xXIinroqwX3g5u6zJtJkg) | [AM STAR](https://open.spotify.com/artist/51XFNpHouCVcu0XOXFARs4) | [INY MINY](https://open.spotify.com/album/4TX5cIm5sfuo5GTiyh1eql) | 3:02 |
 
-Snapshot ID: `AAAAAJy2E6JzXVrN1xISrL08sV8VAch0`
+Snapshot ID: `AAAAAHAmiEPNqt9qkR8e766uBat1Nmlj`

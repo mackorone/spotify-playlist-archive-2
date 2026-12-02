@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXetIPpoiRSb.md) - [plain]
 
 > pushing pop forwards <3!! <br/>cover: Charlotte Plank
 
-[Spotify](https://open.spotify.com/user/spotify) - 196,576 likes - 100 songs - 5 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 196,539 likes - 100 songs - 5 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -107,6 +107,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXetIPpoiRSb.md) - [plain]
 | 97 | [Deadtome](https://open.spotify.com/track/0LrXxKKEgB6zVA1MbwQBks) | [MGNA Crrrta](https://open.spotify.com/artist/1pNs3qwMBJ0q4lyASth9Ye) | [Deadtome](https://open.spotify.com/album/5W4ag5ykiLR2mVinVXg7D9) | 3:24 |
 | 98 | [Bad Girl](https://open.spotify.com/track/5YMdRD2koM5OnM3nbsRJ6K) | [Misdemeanor](https://open.spotify.com/artist/6ohc4257tcIwK3UDZEQZeu) | [Bad Girl](https://open.spotify.com/album/1WhkwyTu3REq1WmW4jQTsF) | 2:30 |
 | 99 | [Can't Get Over Losing You \(feat\. Portraits Of Tracy\)](https://open.spotify.com/track/2LfIvkV7kBvqo3tx1H9sqw) | [The Avalanches](https://open.spotify.com/artist/3C8RpaI3Go0yFF9whvKoED), [Portraits Of Tracy](https://open.spotify.com/artist/34QizBjxVeMcA5HlZpKxxE) | [Can't Get Over Losing You \(feat\. Portraits Of Tracy\)](https://open.spotify.com/album/077lZ5kUWMRaFAkXdvwWW0) | 2:49 |
-| 100 | [In my dreams](https://open.spotify.com/track/6fVD4eM0nTEXwt605JSYJG) | [3lijah](https://open.spotify.com/artist/0kDEuNVNp2RC9VUThcATI1) | [playing house](https://open.spotify.com/album/2PMmqpLF0x8YeYEY8wDCzC) | 2:48 |
+| 100 | [in my dr3ams](https://open.spotify.com/track/6fVD4eM0nTEXwt605JSYJG) | [3lijah](https://open.spotify.com/artist/0kDEuNVNp2RC9VUThcATI1) | [playing hous3](https://open.spotify.com/album/2PMmqpLF0x8YeYEY8wDCzC) | 2:48 |
 
-Snapshot ID: `AAAAAL5Vsxm2gVIfq/izbgCeSTAQ/DAs`
+Snapshot ID: `AAAAAIfA64duDQR/Gz1XwnNTJIhOjhlh`

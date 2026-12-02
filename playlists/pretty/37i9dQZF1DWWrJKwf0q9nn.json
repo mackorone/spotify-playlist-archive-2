@@ -1,12 +1,12 @@
 {
   "description": "Wekelijkse update! Cover: Ti\u00ebsto",
-  "num_followers": 156403,
+  "num_followers": 156419,
   "original_name": "New Dance 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFf03ZBtJTrDI34GG/uQRXMT83kh",
+  "snapshot_id": "AAAAAMV/3EovR2Rm7dD0rWH50hF0sGNu",
   "tracks": [
     {
       "added_at": "2026-11-26 23:01:52",
@@ -163,22 +163,6 @@
     {
       "added_at": "2026-11-26 23:01:52",
       "album": {
-        "name": "Get Loose",
-        "url": "https://open.spotify.com/album/1RHigG8o3lHaB7wnATKyJ3"
-      },
-      "artists": [
-        {
-          "name": "JAYC",
-          "url": "https://open.spotify.com/artist/6RaD7n2k5twat5wiryhGuJ"
-        }
-      ],
-      "duration_ms": 133002,
-      "name": "Get Loose",
-      "url": "https://open.spotify.com/track/3JNQmCVN97Lt7HZ6y759n0"
-    },
-    {
-      "added_at": "2026-11-26 23:01:52",
-      "album": {
         "name": "Rock The Funky Beat",
         "url": "https://open.spotify.com/album/6NHC2KWyUvCkqmpFESYYNU"
       },
@@ -199,6 +183,78 @@
       "duration_ms": 223615,
       "name": "Rock The Funky Beat",
       "url": "https://open.spotify.com/track/2sl56uQbAUhUaRUL61AWUx"
+    },
+    {
+      "added_at": "2026-11-26 23:01:52",
+      "album": {
+        "name": "Grime",
+        "url": "https://open.spotify.com/album/7cMxE5ozlgG0m0E2IQe6ZI"
+      },
+      "artists": [
+        {
+          "name": "Matt Sassari",
+          "url": "https://open.spotify.com/artist/21dVknSLCsK37cWozWDZZS"
+        },
+        {
+          "name": "Blake Light",
+          "url": "https://open.spotify.com/artist/3Eg3uKwUyxwvM57CW2skbr"
+        }
+      ],
+      "duration_ms": 145074,
+      "name": "Grime",
+      "url": "https://open.spotify.com/track/3pxB4IONUahnhgOF7wgctg"
+    },
+    {
+      "added_at": "2026-11-26 23:01:52",
+      "album": {
+        "name": "Set Me Free (Hangin\u2019 On)",
+        "url": "https://open.spotify.com/album/1twfdonAF1DI9JgJNBzkQH"
+      },
+      "artists": [
+        {
+          "name": "Ofenbach",
+          "url": "https://open.spotify.com/artist/4AKwRarlmsUlLjIwt38NLw"
+        },
+        {
+          "name": "Norma Jean Martine",
+          "url": "https://open.spotify.com/artist/2fsk4VlJdNF6G8cCMDrrzB"
+        }
+      ],
+      "duration_ms": 140314,
+      "name": "Set Me Free (Hangin\u2019 On)",
+      "url": "https://open.spotify.com/track/2WdHjnrOlz8abkjlSEjMgC"
+    },
+    {
+      "added_at": "2026-11-26 23:01:52",
+      "album": {
+        "name": "Ella Quiere Party",
+        "url": "https://open.spotify.com/album/74sUeWU1K0aOKFIFLIXJ6S"
+      },
+      "artists": [
+        {
+          "name": "VE/RA",
+          "url": "https://open.spotify.com/artist/5vzzAbMiHvpgS9TzUcM7aC"
+        }
+      ],
+      "duration_ms": 187600,
+      "name": "Ella Quiere Party",
+      "url": "https://open.spotify.com/track/67jmcgsJjj79EeusKGEjVx"
+    },
+    {
+      "added_at": "2026-11-26 23:01:52",
+      "album": {
+        "name": "Get Loose",
+        "url": "https://open.spotify.com/album/1RHigG8o3lHaB7wnATKyJ3"
+      },
+      "artists": [
+        {
+          "name": "JAYC",
+          "url": "https://open.spotify.com/artist/6RaD7n2k5twat5wiryhGuJ"
+        }
+      ],
+      "duration_ms": 133002,
+      "name": "Get Loose",
+      "url": "https://open.spotify.com/track/3JNQmCVN97Lt7HZ6y759n0"
     },
     {
       "added_at": "2026-11-26 23:01:52",
@@ -331,46 +387,6 @@
     {
       "added_at": "2026-11-26 23:01:52",
       "album": {
-        "name": "Grime",
-        "url": "https://open.spotify.com/album/7cMxE5ozlgG0m0E2IQe6ZI"
-      },
-      "artists": [
-        {
-          "name": "Matt Sassari",
-          "url": "https://open.spotify.com/artist/21dVknSLCsK37cWozWDZZS"
-        },
-        {
-          "name": "Blake Light",
-          "url": "https://open.spotify.com/artist/3Eg3uKwUyxwvM57CW2skbr"
-        }
-      ],
-      "duration_ms": 145074,
-      "name": "Grime",
-      "url": "https://open.spotify.com/track/3pxB4IONUahnhgOF7wgctg"
-    },
-    {
-      "added_at": "2026-11-26 23:01:52",
-      "album": {
-        "name": "Set Me Free (Hangin\u2019 On)",
-        "url": "https://open.spotify.com/album/1twfdonAF1DI9JgJNBzkQH"
-      },
-      "artists": [
-        {
-          "name": "Ofenbach",
-          "url": "https://open.spotify.com/artist/4AKwRarlmsUlLjIwt38NLw"
-        },
-        {
-          "name": "Norma Jean Martine",
-          "url": "https://open.spotify.com/artist/2fsk4VlJdNF6G8cCMDrrzB"
-        }
-      ],
-      "duration_ms": 140314,
-      "name": "Set Me Free (Hangin\u2019 On)",
-      "url": "https://open.spotify.com/track/2WdHjnrOlz8abkjlSEjMgC"
-    },
-    {
-      "added_at": "2026-11-26 23:01:52",
-      "album": {
         "name": "No Effort",
         "url": "https://open.spotify.com/album/4COLFA1pDrQJyBNpJWz5OT"
       },
@@ -383,22 +399,6 @@
       "duration_ms": 164584,
       "name": "No Effort",
       "url": "https://open.spotify.com/track/58HhPMGJJYH4N2UErDbYaR"
-    },
-    {
-      "added_at": "2026-11-26 23:01:52",
-      "album": {
-        "name": "Ella Quiere Party",
-        "url": "https://open.spotify.com/album/74sUeWU1K0aOKFIFLIXJ6S"
-      },
-      "artists": [
-        {
-          "name": "VE/RA",
-          "url": "https://open.spotify.com/artist/5vzzAbMiHvpgS9TzUcM7aC"
-        }
-      ],
-      "duration_ms": 187600,
-      "name": "Ella Quiere Party",
-      "url": "https://open.spotify.com/track/67jmcgsJjj79EeusKGEjVx"
     },
     {
       "added_at": "2026-11-26 23:01:52",

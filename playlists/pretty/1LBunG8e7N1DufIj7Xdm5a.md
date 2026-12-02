@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 288 likes - 5,596 songs - 13 day 1 hr 3 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 288 likes - 5,598 songs - 13 day 1 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5604,5 +5604,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5594 | [Lyla](https://open.spotify.com/track/6R1kX4N29DqQyCBP4UVfmx) | [The Mayfield Four](https://open.spotify.com/artist/05NCiWxfvfgFSzPxwGq0rp) | [Second Skin](https://open.spotify.com/album/1V45qWyrMRLOW500izE2KM) | 3:00 |
 | 5595 | [Mi Jesús](https://open.spotify.com/track/0Q2glkew4IMI508yNX6Hyk) | [A su voz creadora](https://open.spotify.com/artist/1hN5zcgDGT6IVPoskkglvl) | [Mi Jesús](https://open.spotify.com/album/3d7UGCXFXt0loCvDD7xJpQ) | 3:54 |
 | 5596 | [Wine Sound](https://open.spotify.com/track/3yoAVng4IzQXjo8ZRuxm6t) | [WINE SOUND](https://open.spotify.com/artist/1BA0Y1sowD4bze4nVOhlVk) | [Wine Sound](https://open.spotify.com/album/0D2iL8L6DCSRmFdAAq4L8M) | 2:45 |
+| 5597 | [Run For Your Life](https://open.spotify.com/track/18EwDzxsmKfHA1xs4bZNWC) | [Barrel Smoke](https://open.spotify.com/artist/79SgkUb8r8C6sLwvSJs8xG) | [Run For Your Life](https://open.spotify.com/album/1cZrhJFjHlKEIfWbBQJ5oW) | 3:48 |
+| 5598 | [Gimme Brains](https://open.spotify.com/track/0cakAafcP75ffXnF2PFsVa) | [Bratmobile](https://open.spotify.com/artist/3GTaO7e3uPaG0SJR7Hxy8L) | [Ladies, Women and Girls](https://open.spotify.com/album/29E1FezjXN4fitk4GE3eCq) | 2:16 |
 
-Snapshot ID: `AAALMLRkErj/Nifb1vv3Gi7y2m6V4jKA`
+Snapshot ID: `AAALMjWfsD450RAG+1yJuYaLlsC2rPa5`

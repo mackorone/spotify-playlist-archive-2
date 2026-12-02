@@ -1,10 +1,10 @@
 [pretty](/playlists/pretty/37i9dQZF1DX2P3E6UOxZyt.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DX2P3E6UOxZyt) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DX2P3E6UOxZyt)
 
-### [RADAR 新勢力](https://open.spotify.com/playlist/37i9dQZF1DX2P3E6UOxZyt)
+### [Best of RADAR 新勢力2026](https://open.spotify.com/playlist/37i9dQZF1DX2P3E6UOxZyt)
 
-> 大咖讓歌單很有料，小眾讓歌單有得聊。Cover: KAXA
+> 2026 突圍的新聲音。Cover: KAXA
 
-846 songs - 2 day 0 hr 28 min
+848 songs - 2 day 0 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -156,6 +156,7 @@
 | [Imma Get A New One](https://open.spotify.com/track/0WSTcd9inhbtHhV9vi1jDQ) | [Chih Siou](https://open.spotify.com/artist/6cMRDBCHMYjyCH2D0s6uzr) | [房間裡的大象](https://open.spotify.com/album/1hLOyMZ8n5dmBckqXkToIG) | 4:33 | 2022-04-14 | 2022-07-08 |
 | [Innocent](https://open.spotify.com/track/7jIH2PZdZwPN09sPZ8Zxj6) | [Jocelyn 9.4.0](https://open.spotify.com/artist/4xu7XEr8It4loGPeZnJcqZ) | [Innocent](https://open.spotify.com/album/0jZAVTNzifPAeyEIrnhGcj) | 3:28 | 2023-01-05 | 2023-03-03 |
 | [Interstate 5](https://open.spotify.com/track/0JmpWzfKEY3AszCbsoyx6x) | [Salty Ian](https://open.spotify.com/artist/606nTAxPsLROdPC6jQ2S4F), [KUNG 龔敬文](https://open.spotify.com/artist/568gCUXvFfGIyVUQ2SZa3R) | [Interstate 5](https://open.spotify.com/album/4ib0gW6YDznsEiQI537xgx) | 4:27 | 2022-04-07 | 2022-05-20 |
+| [Invincible \(Netflix影集《回魂計》插曲\)](https://open.spotify.com/track/3ESaFhPZh7MvuJTJmNmerc) | [KAXA](https://open.spotify.com/artist/5Hq9W4AHt4ykIEJp6ObqOG) | [Invincible \(Netflix影集《回魂計》插曲\)](https://open.spotify.com/album/7McbXC1sD4dgXKWDgtJczg) | 3:21 | 2026-12-02 |  |
 | [It's U](https://open.spotify.com/track/0uiBvRlYwkjyAfCEXkUw1C) | [Jinbo](https://open.spotify.com/artist/2QlEDg87oaNdcAA1O7dIIC) | [沒有靈魂的軀殼](https://open.spotify.com/album/6wJkHAUmRxmtVhLLCw2nT6) | 3:23 | 2022-12-22 | 2022-12-30 |
 | [It's U](https://open.spotify.com/track/3q9Zq1DP34zZWCDGBzc9WJ) | [Jinbo](https://open.spotify.com/artist/2QlEDg87oaNdcAA1O7dIIC) | [It's U](https://open.spotify.com/album/1LWDaEfJPiSZxNcakyNfGI) | 3:24 | 2022-09-22 | 2022-11-11 |
 | [it’s just life](https://open.spotify.com/track/4AYvEFaFesR6N6s8pxJERL) | [maeshima soshi](https://open.spotify.com/artist/4O49GHbECmNppFvzK0WZXf), [KIRE](https://open.spotify.com/artist/2KZp9cq9DQ9unz17ohWTlL) | [it’s just life](https://open.spotify.com/album/19cWRFMqEARxveqsWES28p) | 2:38 | 2022-09-29 | 2022-12-16 |
@@ -232,7 +233,7 @@
 | [Satellite \(feat\. 李佳歡\)](https://open.spotify.com/track/7onWLCs10ymbRjd5DWnNcq) | [Apio](https://open.spotify.com/artist/6uuzm4DlmoSw9XCePLWRIv), [李佳歡](https://open.spotify.com/artist/7sxOGIcUrfCGeTe79YYutH) | [Un271](https://open.spotify.com/album/0muV1QnzaWEH3JI3pDEPG6) | 3:52 | 2022-06-30 | 2023-01-13 |
 | [Say Something](https://open.spotify.com/track/1GwuQihIuhqGSYO4Y5FZJM) | [Everydaze](https://open.spotify.com/artist/3zl0vHEKbb53bbQg9ZaN3g) | [Say Something](https://open.spotify.com/album/3HbozZVrYjSl3NghdNPciZ) | 4:30 | 2023-04-13 | 2024-03-29 |
 | [scuba diving](https://open.spotify.com/track/1U0wlGCP2aB88ZFDjYu1CE) | [Quanzo](https://open.spotify.com/artist/2xZ5jDLM2DzHd0UoeIquZn) | [小大人2](https://open.spotify.com/album/0xPwaCcrzwOCtCQogeEocJ) | 2:04 | 2026-09-02 |  |
-| [scuba diving](https://open.spotify.com/track/4vHtTlW8yvweqJxTvJwtsf) | [Quanzo](https://open.spotify.com/artist/2xZ5jDLM2DzHd0UoeIquZn) | [scuba diving](https://open.spotify.com/album/45njOQWwSZh6mIPQ4nx5NT) | 2:04 | 2026-05-12 |  |
+| [scuba diving](https://open.spotify.com/track/4vHtTlW8yvweqJxTvJwtsf) | [Quanzo](https://open.spotify.com/artist/2xZ5jDLM2DzHd0UoeIquZn) | [scuba diving](https://open.spotify.com/album/45njOQWwSZh6mIPQ4nx5NT) | 2:04 | 2026-05-12 | 2026-12-02 |
 | [Seh Ah Seh](https://open.spotify.com/track/57sjJwJK8yltKdfR6HwlMu) | [壞特 ?te](https://open.spotify.com/artist/7DZtdN4x13Amjw87cjdffb) | [A Bedroom of One's Own](https://open.spotify.com/album/106w7wcRpHY8hqHhajG3nb) | 3:25 | 2024-02-29 | 2024-03-29 |
 | [Self Love](https://open.spotify.com/track/6txQK5I4ufgpnNbbqRSFvp) | [壞特 ?te](https://open.spotify.com/artist/7DZtdN4x13Amjw87cjdffb) | [Self Love](https://open.spotify.com/album/0M4mszH8MfUGHxi90o3ui4) | 3:30 | 2022-09-01 | 2022-11-11 |
 | [sharp knife](https://open.spotify.com/track/05G4r4bpW4tdZMPdhlujmZ) | [brb.](https://open.spotify.com/artist/2XBiI8PjCnjJ3XKWtiKcvc), [KIRE](https://open.spotify.com/artist/2KZp9cq9DQ9unz17ohWTlL) | [sharp knife](https://open.spotify.com/album/7LPMEgNE8JgxuESYT53wVI) | 2:50 | 2023-06-08 | 2024-01-05 |
@@ -838,6 +839,7 @@
 | [非派對 \(feat\. Soph T.\)](https://open.spotify.com/track/5wnOvmlhj6zAwrXx52QgUy) | [Tingzhi.Hz](https://open.spotify.com/artist/5bRgm42udQG0UHbfIA83bW), [Soph T.](https://open.spotify.com/artist/2lP0iXobpSDobEhi2eI4eP) | [非派對 \(feat\. Soph T.\)](https://open.spotify.com/album/43hEAcR4hl4Qc74qAOASLy) | 3:28 | 2022-04-28 | 2022-06-24 |
 | [顏值少年](https://open.spotify.com/track/4uk9mVlfQyy4Dt9EZlunXI) | [Asiaboy 禁藥王 ＆ Lizi 栗子](https://open.spotify.com/artist/460u7AKt1ZvsPMB0zoXuAQ) | [大逆不道](https://open.spotify.com/album/4pmimPqqUWaflYZ0MCzNYn) | 3:21 | 2023-08-10 | 2023-10-27 |
 | [顏牧](https://open.spotify.com/track/7lQvmIJQdWyqRNWluEP70q) | [Forty 顏世琳](https://open.spotify.com/artist/1OkGOCTTKlEi1RBg9lsb9V) | [顏牧](https://open.spotify.com/album/4NdTkm4FlcRjbaAlnknHDF) | 3:22 | 2026-04-17 |  |
+| [願我們能成長為自己想要成為的大人](https://open.spotify.com/track/4dC06cGKCoRQLkXANYRkAk) | [LAWA](https://open.spotify.com/artist/6YRem17JxNaJkYGXm13ElV) | [活著的副作用](https://open.spotify.com/album/2hi3wSxoWpEulgEXsWfJpT) | 3:35 | 2026-12-02 |  |
 | [風景](https://open.spotify.com/track/6uNyahQJZBOsDMVTmOCwzA) | [LIU KOI](https://open.spotify.com/artist/08oPfsqJWRQaDYTupwwXrE) | [風景](https://open.spotify.com/album/3eOYLOlDauF5BqrOj2ZLn2) | 3:31 | 2024-03-28 | 2025-01-17 |
 | [飛鳥 \- Live](https://open.spotify.com/track/5r9nAwvDhTuyboRkHCSVNP) | [Andr](https://open.spotify.com/artist/2hEgcLvKaP0WVJbmmNpkVt) | [飛鳥 \(Live\)](https://open.spotify.com/album/0bWiaz8dwYuv2mO6cnWHZg) | 4:27 | 2025-06-26 | 2026-01-15 |
 | [食言](https://open.spotify.com/track/4iAtPeHIBrTa79E2Qz3rbd) | [LIU KOI](https://open.spotify.com/artist/08oPfsqJWRQaDYTupwwXrE) | [逗留](https://open.spotify.com/album/5Kcer3lHGIcKDYYY9fHuua) | 2:51 | 2024-07-18 | 2024-10-11 |

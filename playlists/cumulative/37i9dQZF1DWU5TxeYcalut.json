@@ -1505,6 +1505,28 @@
     },
     {
       "album": {
+        "name": "What Kind of World Do We Want?",
+        "url": "https://open.spotify.com/album/695z38Fl2XjR5rxBCnicFV"
+      },
+      "artists": [
+        {
+          "name": "Amaro Freitas",
+          "url": "https://open.spotify.com/artist/3Y37ixG7KDgDqxSE6PL679"
+        },
+        {
+          "name": "Fulni-\u00f4",
+          "url": "https://open.spotify.com/artist/3AKtUP1HUWkQBoYAgY1KOC"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122566,
+      "name": "Feat'F\u00f2\u00f2nese",
+      "url": "https://open.spotify.com/track/6871AaWO3PoUk3bKEt32xH"
+    },
+    {
+      "album": {
         "name": "Sincronia",
         "url": "https://open.spotify.com/album/6CTxoODL8KCHRg4HLuLmo0"
       },
@@ -3660,7 +3682,7 @@
       ],
       "date_added": "2022-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 220560,
       "name": "Someone To Watch Over Me - Meet Tetel",
       "url": "https://open.spotify.com/track/5SnHGVR4rSZzUdPrV8Qxp2"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1mNn2QG698C.md) - [plain]
 
 > La playlist ufficiale del rap show di Netflix, la nuova stagione è in arrivo.
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,770 likes - 91 songs - 3 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,768 likes - 91 songs - 3 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1mNn2QG698C.md) - [plain]
 | 19 | [fuorilegge](https://open.spotify.com/track/2C46EwfXY2ijlt7BfBY5mi) | [Rose Villain](https://open.spotify.com/artist/2aya6KuqjXEhHBqYKsTPLs) | [fuorilegge](https://open.spotify.com/album/0AUY58T6LbtiJ0CuY4E7qu) | 3:41 |
 | 20 | [Sai che c'è](https://open.spotify.com/track/6KnI302Xi0hljhykTjd0DQ) | [Nap](https://open.spotify.com/artist/5EKlohYn204yWxXa3af021), [Nuova Scena](https://open.spotify.com/artist/6BvbuCQioYZUBH1z4vm37u) | [Nuova Scena 3 Mixtape \(From the Netflix Rap Show\)](https://open.spotify.com/album/7bbeEvlBXG1mi3OzkLNqiM) | 1:18 |
 | 21 | [Ouver2re \(Piano Solo\)](https://open.spotify.com/track/4uuov8P8Dbt3rJOGxIAWiW) | [Lazza](https://open.spotify.com/artist/0jdNdfi4vAuVi7a6cPDFBM) | [Re Mida \(Piano Solo\)](https://open.spotify.com/album/7hO0SatbllbcKx7aaOEnHd) | 1:53 |
-| 22 | [TU ED IO \(feat\. Rose Villain\)](https://open.spotify.com/track/3XOcMFFT6Oo2ZCXLJ9lqdT) | [Geolier](https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s), [Rose Villain](https://open.spotify.com/artist/2aya6KuqjXEhHBqYKsTPLs), [Poison Beatz](https://open.spotify.com/artist/2jnjbAYKylrmBMCFZE0OCK) | [DIO LO SA \- ATTO II](https://open.spotify.com/album/6zm0N3GCyTiHOD7V5i8TZQ) | 3:03 |
+| 22 | [TU ED IO \(feat\. Rose Villain\)](https://open.spotify.com/track/3XOcMFFT6Oo2ZCXLJ9lqdT) | [Geolier](https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s), [Rose Villain](https://open.spotify.com/artist/2aya6KuqjXEhHBqYKsTPLs), [POISON](https://open.spotify.com/artist/2jnjbAYKylrmBMCFZE0OCK) | [DIO LO SA \- ATTO II](https://open.spotify.com/album/6zm0N3GCyTiHOD7V5i8TZQ) | 3:03 |
 | 23 | [Catrame](https://open.spotify.com/track/0Wbanu7U5dT5Khos9OEhw5) | [Layelti](https://open.spotify.com/artist/5U0TmdJmw0kywSFBAyzZDv), [Nuova Scena](https://open.spotify.com/artist/6BvbuCQioYZUBH1z4vm37u) | [Nuova Scena 3 Mixtape \(From the Netflix Rap Show\)](https://open.spotify.com/album/7bbeEvlBXG1mi3OzkLNqiM) | 1:09 |
 | 24 | [Re Mida \(Piano Solo\)](https://open.spotify.com/track/5OjQ6ltr3jepBI1t9efVIM) | [Lazza](https://open.spotify.com/artist/0jdNdfi4vAuVi7a6cPDFBM) | [Re Mida \(Piano Solo\)](https://open.spotify.com/album/7hO0SatbllbcKx7aaOEnHd) | 2:41 |
 | 25 | [Fantasmi \(feat\. Geolier\)](https://open.spotify.com/track/0uXDSAM6q44glALKnQQyqW) | [Rose Villain](https://open.spotify.com/artist/2aya6KuqjXEhHBqYKsTPLs), [Geolier](https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s) | [Radio Gotham](https://open.spotify.com/album/6hGUJpYzwN9DPqVUC2onlU) | 2:13 |
@@ -100,4 +100,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1mNn2QG698C.md) - [plain]
 | 90 | [NETWORK \(From the Netflix Rap Show “Nuova Scena”\)](https://open.spotify.com/track/28polmoNjO1dvYiUfFxN43) | [Amon](https://open.spotify.com/artist/1jiVHVMFuHekLOGrAISQeb), [Nuova Scena](https://open.spotify.com/artist/6BvbuCQioYZUBH1z4vm37u) | [NETWORK \(From the Netflix Rap Show “Nuova Scena”\)](https://open.spotify.com/album/41H0aPdgys8OVwQK1Bg3gF) | 2:10 |
 | 91 | [Lo Spirito Della Dopa](https://open.spotify.com/track/0O7i5YWDGukEbmgKY6Ev9j) | [Neffa](https://open.spotify.com/artist/54dqxLAclwu0QSaTwCyCaF) | [Neffa E I Messaggeri Della Dopa](https://open.spotify.com/album/30VgvhYsrjnMiDmJ0ZLWRn) | 4:43 |
 
-Snapshot ID: `AAAAAJtdUNnnbmGzUQpI5EkRztqzEYoC`
+Snapshot ID: `AAAAAEy9/7Y3eCV49URP/iU3l7viSbI9`

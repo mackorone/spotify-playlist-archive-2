@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZjVBCh3y4ph.md) - [plain]
 
 > Les hits zouk & kompa du moment\. Photo : LÉA CHURROS x Mik L
 
-[Spotify](https://open.spotify.com/user/spotify) - 97,830 likes - 40 songs - 2 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 97,871 likes - 40 songs - 2 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZjVBCh3y4ph.md) - [plain]
 | 39 | [Zarlor](https://open.spotify.com/track/0Y1TIh7rd6tfE5SqqVdHvE) | [Isadora](https://open.spotify.com/artist/0EKRlxxIYK2m0CKdqt31gy) | [Zarlor](https://open.spotify.com/album/5vUdeuptW0Hur7bvrLRMbf) | 2:54 |
 | 40 | [Manipulateur](https://open.spotify.com/track/7ibcfZLvRzmJyBThUnDfSH) | [Kénédy](https://open.spotify.com/artist/4UQw6LI7i8sdQQMYhwQd71) | [Manipulateur](https://open.spotify.com/album/3MLjtVhU1P7aggjb7yIuga) | 3:11 |
 
-Snapshot ID: `AAAAAD4Zwp5IzV90fzhT7n2fRjfDPtH2`
+Snapshot ID: `AAAAAAAnF6Vh7dY5MH6OClAWdIYUuxc1`

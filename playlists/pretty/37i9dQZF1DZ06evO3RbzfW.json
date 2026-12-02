@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 1455687,
+  "num_followers": 1455810,
   "original_name": "This Is Rammstein",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAACfjH8nj44xC7qOcvuVaVOl",
+  "snapshot_id": "awy8gAAAAABt8ZyCLWtY6IO0BUwkQj34",
   "tracks": [
     {
       "added_at": null,
@@ -148,9 +148,9 @@
           "url": "https://open.spotify.com/artist/6wWVKhxIU2cEi0K81v7HvP"
         }
       ],
-      "duration_ms": 279893,
-      "name": "Mein Herz brennt",
-      "url": "https://open.spotify.com/track/5ArNGisLzrNOIVwWajRRdt"
+      "duration_ms": 188600,
+      "name": "Feuer frei!",
+      "url": "https://open.spotify.com/track/5aNH8inF5BsbThDeOLs7zs"
     },
     {
       "added_at": null,
@@ -212,9 +212,9 @@
           "url": "https://open.spotify.com/artist/6wWVKhxIU2cEi0K81v7HvP"
         }
       ],
-      "duration_ms": 188600,
-      "name": "Feuer frei!",
-      "url": "https://open.spotify.com/track/5aNH8inF5BsbThDeOLs7zs"
+      "duration_ms": 279893,
+      "name": "Mein Herz brennt",
+      "url": "https://open.spotify.com/track/5ArNGisLzrNOIVwWajRRdt"
     },
     {
       "added_at": null,
@@ -676,9 +676,9 @@
           "url": "https://open.spotify.com/artist/6wWVKhxIU2cEi0K81v7HvP"
         }
       ],
-      "duration_ms": 226000,
-      "name": "Benzin",
-      "url": "https://open.spotify.com/track/1XanLfYUUBB6bLbnSh1KyU"
+      "duration_ms": 245266,
+      "name": "Stirb nicht vor mir (Don't Die Before I Do)",
+      "url": "https://open.spotify.com/track/0xv6NzfBHZhbZ5MWLzdh3T"
     },
     {
       "added_at": null,
@@ -740,9 +740,9 @@
           "url": "https://open.spotify.com/artist/6wWVKhxIU2cEi0K81v7HvP"
         }
       ],
-      "duration_ms": 245266,
-      "name": "Stirb nicht vor mir (Don't Die Before I Do)",
-      "url": "https://open.spotify.com/track/0xv6NzfBHZhbZ5MWLzdh3T"
+      "duration_ms": 226000,
+      "name": "Benzin",
+      "url": "https://open.spotify.com/track/1XanLfYUUBB6bLbnSh1KyU"
     },
     {
       "added_at": null,

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3TZP21TXsN6.md) - [plain]
 
 > Oomto, LV, CT & GREUYY en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 158,118 likes - 71 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 158,103 likes - 71 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -80,4 +80,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3TZP21TXsN6.md) - [plain]
 | 70 | [Makkie](https://open.spotify.com/track/5Tj2SjmEqtqw2SzWlfDiWO) | [ENDS](https://open.spotify.com/artist/7HerIYLXNuerA6UGWPTzzu), [Willybeatsz](https://open.spotify.com/artist/7EMecPNLqqq9nM13aOd40p) | [Makkie](https://open.spotify.com/album/5pnWB7QChEF12oNF11TzDg) | 1:55 |
 | 71 | [Pure Shit](https://open.spotify.com/track/1Pmr5ftIDePBmxvmtiJC5a) | [Pakteeh](https://open.spotify.com/artist/5b1S7LiV3xLH5TZjHqXT5t), [Flyy](https://open.spotify.com/artist/6Vdq4vvHYOc4LQsTZy0YD7) | [Pure Shit](https://open.spotify.com/album/4LDUOer6oCwoqvDS0JrO2o) | 2:24 |
 
-Snapshot ID: `AAAAADnGTi6u2boYb0/Xcxd9KVynI1rX`
+Snapshot ID: `AAAAAP9Zs53IqCcfGCvjrw5xWYHQlSfS`

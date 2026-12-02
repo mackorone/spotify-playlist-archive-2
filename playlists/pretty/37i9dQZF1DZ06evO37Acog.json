@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 91375,
+  "num_followers": 91383,
   "original_name": "This Is Ramon Ayala Y Sus Bravos Del Norte",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAABGeBd8Uur57x5KRbcB3Vdq",
+  "snapshot_id": "awy8gAAAAAA9YqFVNFjHfgy/U+ea/V7D",
   "tracks": [
     {
       "added_at": null,
@@ -91,22 +91,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Recu\u00e9rdame Y Ven A M\u00ed",
-        "url": "https://open.spotify.com/album/1X2Hj21Lb5nOpaHlZpYLnU"
-      },
-      "artists": [
-        {
-          "name": "Ramon Ayala Y Sus Bravos Del Norte",
-          "url": "https://open.spotify.com/artist/5j9R5dTGerKvdXopZnfJh9"
-        }
-      ],
-      "duration_ms": 171413,
-      "name": "Mi Golondrina",
-      "url": "https://open.spotify.com/track/28cEjHqqh494m594SwLyvt"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "El N\u00famero 100",
         "url": "https://open.spotify.com/album/0QduY2R2maevRnHXuBFrBi"
       },
@@ -123,8 +107,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Norte\u00f1as De Coraz\u00f3n 20 Exitos",
-        "url": "https://open.spotify.com/album/4hV7x0wkkBb8KyPLy9ddh1"
+        "name": "Recu\u00e9rdame Y Ven A M\u00ed",
+        "url": "https://open.spotify.com/album/1X2Hj21Lb5nOpaHlZpYLnU"
       },
       "artists": [
         {
@@ -132,9 +116,9 @@
           "url": "https://open.spotify.com/artist/5j9R5dTGerKvdXopZnfJh9"
         }
       ],
-      "duration_ms": 188218,
-      "name": "Vestida De Color De Rosa",
-      "url": "https://open.spotify.com/track/1rHy0GbRj1KETUVVIY3Jjl"
+      "duration_ms": 171413,
+      "name": "Mi Golondrina",
+      "url": "https://open.spotify.com/track/28cEjHqqh494m594SwLyvt"
     },
     {
       "added_at": null,
@@ -155,6 +139,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Norte\u00f1as De Coraz\u00f3n 20 Exitos",
+        "url": "https://open.spotify.com/album/4hV7x0wkkBb8KyPLy9ddh1"
+      },
+      "artists": [
+        {
+          "name": "Ramon Ayala Y Sus Bravos Del Norte",
+          "url": "https://open.spotify.com/artist/5j9R5dTGerKvdXopZnfJh9"
+        }
+      ],
+      "duration_ms": 188218,
+      "name": "Vestida De Color De Rosa",
+      "url": "https://open.spotify.com/track/1rHy0GbRj1KETUVVIY3Jjl"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Seis Rosas Amarillas",
         "url": "https://open.spotify.com/album/2bCKxNRKxS9Twqqkto0Zpf"
       },
@@ -167,22 +167,6 @@
       "duration_ms": 141200,
       "name": "No Porque Seas T\u00fa",
       "url": "https://open.spotify.com/track/5pXmkweVbVGC5q7X6jxO0Z"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Hits 1972",
-        "url": "https://open.spotify.com/album/7JYjOSnsG8doJy8KF0u7zT"
-      },
-      "artists": [
-        {
-          "name": "Ramon Ayala Y Sus Bravos Del Norte",
-          "url": "https://open.spotify.com/artist/5j9R5dTGerKvdXopZnfJh9"
-        }
-      ],
-      "duration_ms": 197648,
-      "name": "Corrido De Chito Cano",
-      "url": "https://open.spotify.com/track/7IpB7WrNvlvAKghweng9VS"
     },
     {
       "added_at": null,
@@ -215,6 +199,22 @@
       "duration_ms": 206013,
       "name": "Recu\u00e9rdame Y Ven A M\u00ed",
       "url": "https://open.spotify.com/track/32mEAMzlZpdWqg5NyWdsmw"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Hits 1972",
+        "url": "https://open.spotify.com/album/7JYjOSnsG8doJy8KF0u7zT"
+      },
+      "artists": [
+        {
+          "name": "Ramon Ayala Y Sus Bravos Del Norte",
+          "url": "https://open.spotify.com/artist/5j9R5dTGerKvdXopZnfJh9"
+        }
+      ],
+      "duration_ms": 197648,
+      "name": "Corrido De Chito Cano",
+      "url": "https://open.spotify.com/track/7IpB7WrNvlvAKghweng9VS"
     },
     {
       "added_at": null,
@@ -491,22 +491,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Triste Recuerdo (Aferrado Por Ti)",
-        "url": "https://open.spotify.com/album/6BPIQtgq7bYpXflr0Sx8eS"
-      },
-      "artists": [
-        {
-          "name": "Ramon Ayala Y Sus Bravos Del Norte",
-          "url": "https://open.spotify.com/artist/5j9R5dTGerKvdXopZnfJh9"
-        }
-      ],
-      "duration_ms": 185266,
-      "name": "Triste Recuerdo",
-      "url": "https://open.spotify.com/track/6RFq3bDIY2HTvwSgsZC6tg"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Entre Besos Y Heridas",
         "url": "https://open.spotify.com/album/2j0kTA0dSdo9N7CoOskR8i"
       },
@@ -519,6 +503,22 @@
       "duration_ms": 164653,
       "name": "Infiel",
       "url": "https://open.spotify.com/track/1xWQhsJzXztApqA6zbUEQA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Triste Recuerdo (Aferrado Por Ti)",
+        "url": "https://open.spotify.com/album/6BPIQtgq7bYpXflr0Sx8eS"
+      },
+      "artists": [
+        {
+          "name": "Ramon Ayala Y Sus Bravos Del Norte",
+          "url": "https://open.spotify.com/artist/5j9R5dTGerKvdXopZnfJh9"
+        }
+      ],
+      "duration_ms": 185266,
+      "name": "Triste Recuerdo",
+      "url": "https://open.spotify.com/track/6RFq3bDIY2HTvwSgsZC6tg"
     },
     {
       "added_at": null,
@@ -555,22 +555,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "15 Norte\u00f1as De Exito Herencia Musical De",
-        "url": "https://open.spotify.com/album/1ts28Fgr2woLWxk1lh5PKQ"
-      },
-      "artists": [
-        {
-          "name": "Ramon Ayala Y Sus Bravos Del Norte",
-          "url": "https://open.spotify.com/artist/5j9R5dTGerKvdXopZnfJh9"
-        }
-      ],
-      "duration_ms": 145200,
-      "name": "Ni por Mil Pu\u00f1ados de Oro",
-      "url": "https://open.spotify.com/track/5vqvts8qIppDyCDfTW3jn7"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Entre Besos Y Heridas",
         "url": "https://open.spotify.com/album/2j0kTA0dSdo9N7CoOskR8i"
       },
@@ -583,6 +567,22 @@
       "duration_ms": 223853,
       "name": "La Rama Del Mezquite",
       "url": "https://open.spotify.com/track/4ZC9RYvr5Qb5C76VJXId63"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "15 Norte\u00f1as De Exito Herencia Musical De",
+        "url": "https://open.spotify.com/album/1ts28Fgr2woLWxk1lh5PKQ"
+      },
+      "artists": [
+        {
+          "name": "Ramon Ayala Y Sus Bravos Del Norte",
+          "url": "https://open.spotify.com/artist/5j9R5dTGerKvdXopZnfJh9"
+        }
+      ],
+      "duration_ms": 145200,
+      "name": "Ni por Mil Pu\u00f1ados de Oro",
+      "url": "https://open.spotify.com/track/5vqvts8qIppDyCDfTW3jn7"
     },
     {
       "added_at": null,
@@ -683,22 +683,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "2 Grandes Mano a Mano",
-        "url": "https://open.spotify.com/album/6JyOJ5Vc9qCxVRDIOyftm5"
-      },
-      "artists": [
-        {
-          "name": "Ramon Ayala Y Sus Bravos Del Norte",
-          "url": "https://open.spotify.com/artist/5j9R5dTGerKvdXopZnfJh9"
-        }
-      ],
-      "duration_ms": 168293,
-      "name": "Mujer Paseada",
-      "url": "https://open.spotify.com/track/04ty6HwbPa50ZxzxrMdQQx"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Calles De Piedra",
         "url": "https://open.spotify.com/album/7kOrdFKcrKHNAk5Di7pDlf"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 175906,
       "name": "Te Quedaste Sola",
       "url": "https://open.spotify.com/track/44Zfw3S5elENnz9NGDwQ1T"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "2 Grandes Mano a Mano",
+        "url": "https://open.spotify.com/album/6JyOJ5Vc9qCxVRDIOyftm5"
+      },
+      "artists": [
+        {
+          "name": "Ramon Ayala Y Sus Bravos Del Norte",
+          "url": "https://open.spotify.com/artist/5j9R5dTGerKvdXopZnfJh9"
+        }
+      ],
+      "duration_ms": 168293,
+      "name": "Mujer Paseada",
+      "url": "https://open.spotify.com/track/04ty6HwbPa50ZxzxrMdQQx"
     },
     {
       "added_at": null,

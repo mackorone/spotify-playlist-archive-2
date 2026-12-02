@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZZbpkxU5t9L.md) - [plain]
 
 > いま話題のバイラルヒット曲をまとめてチェック。Cover: 藤井 風
 
-[Spotify](https://open.spotify.com/user/spotify) - 230,645 likes - 50 songs - 2 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 230,628 likes - 50 songs - 2 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZZbpkxU5t9L.md) - [plain]
 | 49 | [クリスマス･イブ](https://open.spotify.com/track/04utPBobXAMjh3QF0MxyqA) | [CHEMISTRY](https://open.spotify.com/artist/257kEbQnBziYfmtmqiNuNE) | [Winter of Love](https://open.spotify.com/album/3JXwABiU7t2xpjd9ugIZRU) | 4:16 |
 | 50 | [SHUNSOKU](https://open.spotify.com/track/2uZwQMIG9CnNGBnivdmflV) | [KAITO](https://open.spotify.com/artist/6QwlalqPbQV16tz9YtOI9T) | [SHUNSOKU](https://open.spotify.com/album/2zyUQmQrkyCAYFd2Btj0kg) | 1:53 |
 
-Snapshot ID: `AAAAACowajKMFhSG88v1gcrwz5OFdVJc`
+Snapshot ID: `AAAAAD7HQ/Y8ULNU0LtBUuMiZ/sJGoXu`

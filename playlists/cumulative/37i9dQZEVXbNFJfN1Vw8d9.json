@@ -1936,7 +1936,7 @@
       ],
       "date_added": "2021-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 241562,
       "name": "All I Want for Christmas Is You",
       "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
@@ -6187,6 +6187,24 @@
     },
     {
       "album": {
+        "name": "carita linda ;)",
+        "url": "https://open.spotify.com/album/3al9PBD5XqE5XWYPfySKdx"
+      },
+      "artists": [
+        {
+          "name": "Alleh",
+          "url": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210281,
+      "name": "carita linda ;)",
+      "url": "https://open.spotify.com/track/64N5BvavEYBpPoUXglzTQL"
+    },
+    {
+      "album": {
         "name": "CARITA TRISTE",
         "url": "https://open.spotify.com/album/6TRRRmLdBwtELfN4EYeYSM"
       },
@@ -10200,7 +10218,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 168888,
       "name": "Dile",
       "url": "https://open.spotify.com/track/4WcOIflQdFMDAsjiq0r0Ji"
@@ -10296,7 +10314,7 @@
       ],
       "date_added": "2026-10-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 189026,
       "name": "Dime Baby",
       "url": "https://open.spotify.com/track/1i1VqbJKfTMZYyO4fcMBO1"
@@ -10712,7 +10730,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 208894,
       "name": "Donde Hubo Fuego Cenizas Quedan",
       "url": "https://open.spotify.com/track/6b8lQ9cGrc8bpGaRcvHrVO"
@@ -31104,7 +31122,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 196773,
       "name": "RESACA EMOCIONAL",
       "url": "https://open.spotify.com/track/1oSgmTpcuIrT3CwCRn5p8D"
@@ -32869,7 +32887,7 @@
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 290285,
+      "duration_ms": 299428,
       "name": "Sexo Nama",
       "url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in"
     },

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hcTuUCeYxa.md) - [plain]
 
 > Die besten Neuheiten von Alt\-Pop bis Indie\-Rock\. Cover: Friedberg
 
-[Spotify](https://open.spotify.com/user/spotify) - 178,050 likes - 90 songs - 4 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 178,041 likes - 90 songs - 4 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hcTuUCeYxa.md) - [plain]
 | 21 | [Circle](https://open.spotify.com/track/0QW8MvDVCfKFp90B0Qvj5b) | [Mia Joy](https://open.spotify.com/artist/5a3lFI5IJGQbpMTdjrehHl), [Midwife](https://open.spotify.com/artist/5vjIHa1u3TnOlDvVDR9qQa) | [Circle](https://open.spotify.com/album/00BIuSggqxF9KJO2z1jrbb) | 4:22 |
 | 22 | [Don't Talk to Me Until I've Had My Abortion](https://open.spotify.com/track/3f1wjvvxHs7tlbyKZsz8De) | [Lambrini Girls](https://open.spotify.com/artist/6VR4TJ20WGiho2xZWMuuWb) | [Don't Talk to Me Until I've Had My Abortion](https://open.spotify.com/album/2BmM2GY6hJvuwiccD83vGz) | 3:30 |
 | 23 | [Out of Place](https://open.spotify.com/track/5v9hxgUNnyxfZoplGounaI) | [Sorin](https://open.spotify.com/artist/1aS8vTdASHGGpBDxocq43D) | [Out of Place](https://open.spotify.com/album/2KWrIcW3MdvExSbBOxp4f4) | 3:25 |
-| 24 | [Plastic Poppies](https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [Plastic Poppies](https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG) | 3:03 |
+| 24 | [Plastic Poppies](https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [Plastic Poppies](https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG) | 3:01 |
 | 25 | [Just a Spark Away](https://open.spotify.com/track/15dKV97tfPah9U97C307uo) | [Warhaus](https://open.spotify.com/artist/5uy67fWgovgNdbkP1kAf7m) | [Just a Spark Away](https://open.spotify.com/album/2m6M5dDi2OUxYa1oFG3BDW) | 2:54 |
 | 26 | [Late Wish](https://open.spotify.com/track/6bl35lCr75lAkp7gY92EAL) | [Clap Your Hands Say Yeah](https://open.spotify.com/artist/1jSaZgaKHmgc7VTgML528r) | [Late Wish](https://open.spotify.com/album/5OAMfolrqLhHKC7QE4ykhS) | 5:45 |
 | 27 | [Anything](https://open.spotify.com/track/3htz0sRGLYHbbAS9QeEqpy) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [Anything](https://open.spotify.com/album/0ULXa77Rw81AiaU4xymLiW) | 3:35 |
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hcTuUCeYxa.md) - [plain]
 | 89 | [Die A Happy Man](https://open.spotify.com/track/1y1ntLYH3RdHFGeINGQQO5) | [L'aupaire](https://open.spotify.com/artist/6d9XIbBseVi999qdzDEtwE) | [Die A Happy Man](https://open.spotify.com/album/74diyd5KTeD70VivYH6MkL) | 2:57 |
 | 90 | [HI HOPES](https://open.spotify.com/track/6dNmUiCR4AJ1XYQJcgrcrT) | [hockeysuperstar](https://open.spotify.com/artist/0DXBvSrgNuojNmLWM0DuGu) | [HI HOPES](https://open.spotify.com/album/3zBF22zfcb4VPklGAd9WKu) | 3:22 |
 
-Snapshot ID: `AAAAAMmtOluYO0/C120wxFO+D2g4bo7t`
+Snapshot ID: `AAAAAOZPDivnkxFvJmzSJxrWy2bYQu+o`

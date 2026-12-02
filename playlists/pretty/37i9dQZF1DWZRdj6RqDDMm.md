@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZRdj6RqDDMm.md) - [plain]
 
 > Just wanna Praise the Lord and chill\. Here is a perfect one! Cover: Sal Ly
 
-[Spotify](https://open.spotify.com/user/spotify) - 62,646 likes - 100 songs - 7 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 62,685 likes - 100 songs - 7 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZRdj6RqDDMm.md) - [plain]
 | 99 | [Adurotini](https://open.spotify.com/track/0nzKJEdWrAZMv0xQ97eLDv) | [Tosin Bee](https://open.spotify.com/artist/1fjiVka7H0Dydce3sPArtt) | [Adurotini](https://open.spotify.com/album/5DSBMZ0LQIbEOld01mOW5D) | 5:04 |
 | 100 | [Soji](https://open.spotify.com/track/10scp515H3OQXr4aT3CoID) | [LAMB CULTURE.](https://open.spotify.com/artist/7ekDyLis0zh78DffR8wjW9), [Denzel Rocks](https://open.spotify.com/artist/3StGBNbrTOtEermVLbW5B7) | [Soji](https://open.spotify.com/album/109omRdXaeluK9amGMKsES) | 2:21 |
 
-Snapshot ID: `AAAAAGRYKsKjlmHR4LYfN877veqkKAPi`
+Snapshot ID: `AAAAAM4y4WaSD19LDH2GBt+WqzJiCqbq`

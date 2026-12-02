@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4pHb5aF7Ipw.md) - [plain]
 
 > Fresh Punjabi Hip\-Hop Tracks by Sultaan, Cheema Y, Iqbal and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 53,838 likes - 72 songs - 3 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 53,850 likes - 72 songs - 3 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -81,4 +81,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4pHb5aF7Ipw.md) - [plain]
 | 71 | [Left Or Right](https://open.spotify.com/track/11NZm0uUOZL6YshKDgB8u5) | [Lv94](https://open.spotify.com/artist/2WJBAL3GFX2OeSKd59xhur), [Inder D Last Level](https://open.spotify.com/artist/5mHnBqe0ORanNO0oeIWX2d) | [Left Or Right](https://open.spotify.com/album/5Ma57bQgk492WdW3u02NjV) | 2:53 |
 | 72 | [Peace & vibes](https://open.spotify.com/track/1GCAVuByOTA1fGymZ68UdF) | [HXRP SOHAL](https://open.spotify.com/artist/26Z6P4CBzZMkscUIcT446L), [Dabi](https://open.spotify.com/artist/5JuuoIjujH74UinzkwxcrR), [Kirat Kahlon](https://open.spotify.com/artist/0jhYBuGs0nA8M3X54RQ1tl) | [Peace & vibes](https://open.spotify.com/album/3JjyXoCKwgVzQGcQlxXcM5) | 2:45 |
 
-Snapshot ID: `AAAAAKSYaKa7Ag4lKCzV2ZvMF1RQRiMt`
+Snapshot ID: `AAAAAE5OZbqHB9kw8i2Id6va0uNcfTMY`

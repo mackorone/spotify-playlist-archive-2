@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 488717,
+  "num_followers": 488733,
   "original_name": "This Is KISS",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAACAIqJWQOFysmrIOL9cJZ13",
+  "snapshot_id": "awy8gAAAAAARrQ6zdzLO3aobPPSKKQEx",
   "tracks": [
     {
       "added_at": null,
@@ -123,6 +123,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Love Gun",
+        "url": "https://open.spotify.com/album/77opKywcxPnBu5aBMASS2b"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 198706,
+      "name": "Love Gun",
+      "url": "https://open.spotify.com/track/0SPBrxOUEMIKugXR4bFhxs"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "PITCOIN",
         "url": "https://open.spotify.com/album/4Lkkfpt8ZkDmw4viHHi0IM"
       },
@@ -139,22 +155,6 @@
       "duration_ms": 179028,
       "name": "Reach For The Stars",
       "url": "https://open.spotify.com/track/4KhenOsbUf96WVeAZE2jFO"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Love Gun",
-        "url": "https://open.spotify.com/album/77opKywcxPnBu5aBMASS2b"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 198706,
-      "name": "Love Gun",
-      "url": "https://open.spotify.com/track/0SPBrxOUEMIKugXR4bFhxs"
     },
     {
       "added_at": null,
@@ -383,6 +383,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Rock And Roll Over (2026 Remaster)",
+        "url": "https://open.spotify.com/album/48O0VOhpk7h4vH7Qg4OjJJ"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "duration_ms": 226000,
+      "name": "Calling Dr. Love - 2026 Remaster",
+      "url": "https://open.spotify.com/track/74LXyMqrt8w1PAcNoZkOcC"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Kiss (Remastered 1997)",
         "url": "https://open.spotify.com/album/0NjpmoajQlllfKH9FaNliD"
       },
@@ -411,22 +427,6 @@
       "duration_ms": 216866,
       "name": "Shandi",
       "url": "https://open.spotify.com/track/1aJtdcYdncvyNrVKCcj0eD"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Rock And Roll Over (2026 Remaster)",
-        "url": "https://open.spotify.com/album/48O0VOhpk7h4vH7Qg4OjJJ"
-      },
-      "artists": [
-        {
-          "name": "KISS",
-          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
-        }
-      ],
-      "duration_ms": 226000,
-      "name": "Calling Dr. Love - 2026 Remaster",
-      "url": "https://open.spotify.com/track/74LXyMqrt8w1PAcNoZkOcC"
     },
     {
       "added_at": null,

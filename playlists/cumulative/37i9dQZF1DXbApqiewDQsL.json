@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2022-05-23",
-  "description": "The best new music by independent artists and labels, featuring  Estilo Real",
-  "name": "Fresh Finds M\u00fasica Mexicana ",
+  "description": "The 75 best Latin songs from new, independent artists in 2026, as chosen by our editors. Cover: Ilusion Eterno",
+  "name": "Fresh Finds M\u00fasica Mexicana Best of  2026",
   "tracks": [
     {
       "album": {
@@ -194,7 +194,7 @@
       ],
       "date_added": "2026-07-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-03",
+      "date_removed": null,
       "duration_ms": 163880,
       "name": "24 Horas del Dia",
       "url": "https://open.spotify.com/track/3i6W2V35VyQKkdg6U4zaeg"
@@ -404,7 +404,7 @@
       ],
       "date_added": "2026-07-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-03",
+      "date_removed": null,
       "duration_ms": 166968,
       "name": "700 Millas",
       "url": "https://open.spotify.com/track/5pIv86WOkpQuMJCUblh9cZ"
@@ -752,7 +752,7 @@
       ],
       "date_added": "2026-07-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-10",
+      "date_removed": null,
       "duration_ms": 184500,
       "name": "ALCATRAZ",
       "url": "https://open.spotify.com/track/15MLh59f827a28oCfJILAS"
@@ -814,7 +814,7 @@
       ],
       "date_added": "2026-07-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-03",
+      "date_removed": null,
       "duration_ms": 215114,
       "name": "ALL THE THINGS SHE SAID",
       "url": "https://open.spotify.com/track/2hlaYHZUhF9yYqo1o71h4X"
@@ -1086,7 +1086,7 @@
       ],
       "date_added": "2026-07-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-03",
+      "date_removed": null,
       "duration_ms": 130416,
       "name": "ARRE PUE$",
       "url": "https://open.spotify.com/track/09xwLaPAHW1zPqPkNxUkOe"
@@ -1169,6 +1169,28 @@
     },
     {
       "album": {
+        "name": "SOMOS LOS BUENOS",
+        "url": "https://open.spotify.com/album/2D4V9x83GpthzXHMih3zxt"
+      },
+      "artists": [
+        {
+          "name": "Grupo En Califas",
+          "url": "https://open.spotify.com/artist/2XD1avUsri0Gkf2IMX65wg"
+        },
+        {
+          "name": "Nuevo Instinto",
+          "url": "https://open.spotify.com/artist/2wdVVyXvOHTQUVNGoa6svx"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177562,
+      "name": "AVECES",
+      "url": "https://open.spotify.com/track/2DQDDWMFCyburw9LTPAXNm"
+    },
+    {
+      "album": {
         "name": "Ay ay ay ay",
         "url": "https://open.spotify.com/album/5GHjQwbu3PxwXvL1y9nGIo"
       },
@@ -1220,7 +1242,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 143281,
       "name": "Babo",
       "url": "https://open.spotify.com/track/2yupFNl0YX1hjDyObIsU0V"
@@ -1274,7 +1296,7 @@
       ],
       "date_added": "2026-07-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-03",
+      "date_removed": null,
       "duration_ms": 164315,
       "name": "Baby You Already Know",
       "url": "https://open.spotify.com/track/2KqhiKIOo47WRZMBY30vLy"
@@ -1350,6 +1372,24 @@
       "duration_ms": 182016,
       "name": "Bandera Blanca",
       "url": "https://open.spotify.com/track/2s6FlM3MxL3N1eWMa1l72w"
+    },
+    {
+      "album": {
+        "name": "Ni Modo",
+        "url": "https://open.spotify.com/album/3N3jBHIIJQekJLIHmWT7Su"
+      },
+      "artists": [
+        {
+          "name": "Jenn Santos",
+          "url": "https://open.spotify.com/artist/4P6xTigVFsFAL41t2qLXJl"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182016,
+      "name": "Bandera Blanca",
+      "url": "https://open.spotify.com/track/6Z3SDYTxs2t1QaMs30sc4u"
     },
     {
       "album": {
@@ -2156,7 +2196,7 @@
       ],
       "date_added": "2026-05-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-06",
+      "date_removed": null,
       "duration_ms": 172977,
       "name": "Canto Y No Lloro",
       "url": "https://open.spotify.com/track/5miDxmeNkPk4Y6QrfVzVgs"
@@ -2406,7 +2446,7 @@
       ],
       "date_added": "2026-10-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 193002,
       "name": "CHVLN",
       "url": "https://open.spotify.com/track/27hnlzFJNtZhYULYTfRCHb"
@@ -3194,7 +3234,7 @@
       ],
       "date_added": "2026-08-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-31",
+      "date_removed": null,
       "duration_ms": 174484,
       "name": "DaVinci",
       "url": "https://open.spotify.com/track/20KQXLYF4MVENCUxHwjpdY"
@@ -3380,6 +3420,24 @@
     {
       "album": {
         "name": "De Una Vez",
+        "url": "https://open.spotify.com/album/16ODed9Nv33g6x39z8wL1L"
+      },
+      "artists": [
+        {
+          "name": "Vanita Leo",
+          "url": "https://open.spotify.com/artist/1ygRaSoCU4Ph22Y4b7UfB9"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152142,
+      "name": "De Una Vez",
+      "url": "https://open.spotify.com/track/4L5wdVtM6Mh3yVaBwEhFz9"
+    },
+    {
+      "album": {
+        "name": "De Una Vez",
         "url": "https://open.spotify.com/album/1CVF4Aae9E5gTY3yORnVs9"
       },
       "artists": [
@@ -3408,7 +3466,7 @@
       ],
       "date_added": "2026-08-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 224869,
       "name": "Deb\u00ed besarte",
       "url": "https://open.spotify.com/track/6RaMjuTijuazx36Wi1YCks"
@@ -3596,7 +3654,7 @@
       ],
       "date_added": "2026-07-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-03",
+      "date_removed": null,
       "duration_ms": 170000,
       "name": "Dilo Reina",
       "url": "https://open.spotify.com/track/5r73WOfVVs3H5oTcwxc2Zb"
@@ -3668,7 +3726,7 @@
       ],
       "date_added": "2026-06-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-06",
+      "date_removed": null,
       "duration_ms": 231818,
       "name": "Dior",
       "url": "https://open.spotify.com/track/7J1lMdQTGubGItxCkdyyMi"
@@ -3690,6 +3748,24 @@
       "duration_ms": 160983,
       "name": "Dior & Cherry",
       "url": "https://open.spotify.com/track/39Sl9fk0X0sIrG4kYIO1JX"
+    },
+    {
+      "album": {
+        "name": "Mi Casi Todo",
+        "url": "https://open.spotify.com/album/3RiDHLmz1pij7udfvyTiSc"
+      },
+      "artists": [
+        {
+          "name": "Ilusion Eterno",
+          "url": "https://open.spotify.com/artist/3GEugx6A35ghkZEGQhliaK"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155086,
+      "name": "Dios No Lo Quiso",
+      "url": "https://open.spotify.com/track/37st2fUiY3Uqj2Py0iWGIu"
     },
     {
       "album": {
@@ -5425,6 +5501,24 @@
     },
     {
       "album": {
+        "name": "Freakytona",
+        "url": "https://open.spotify.com/album/7cJUifi9JlU3ADtiRlr6Pe"
+      },
+      "artists": [
+        {
+          "name": "Los de la Homan",
+          "url": "https://open.spotify.com/artist/0sBUUqn0AaUqAs3Q7hVxCo"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209729,
+      "name": "Freakytona",
+      "url": "https://open.spotify.com/track/57Jh8ravaGDWYYdsTxJ8k7"
+    },
+    {
+      "album": {
         "name": "Frente a Frente",
         "url": "https://open.spotify.com/album/1Ezt6VedIGKLvWmPfkVi5t"
       },
@@ -6388,7 +6482,7 @@
       ],
       "date_added": "2026-05-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-06",
+      "date_removed": null,
       "duration_ms": 237005,
       "name": "La Culpable",
       "url": "https://open.spotify.com/track/3LcfsnsxE0AsUtry81FxsU"
@@ -6424,7 +6518,7 @@
       ],
       "date_added": "2026-08-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-31",
+      "date_removed": null,
       "duration_ms": 234134,
       "name": "La Gata Bajo La Lluvia",
       "url": "https://open.spotify.com/track/6xBR4IYdK9MzO5u1FjDyNN"
@@ -6750,7 +6844,7 @@
       ],
       "date_added": "2026-06-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-15",
+      "date_removed": null,
       "duration_ms": 216208,
       "name": "Las Letras",
       "url": "https://open.spotify.com/track/28GhdoJn2rgCikXkNTNKwN"
@@ -7454,7 +7548,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 163728,
       "name": "Me Cans\u00e9",
       "url": "https://open.spotify.com/track/4mGhy84yKIKCdeXkIkMVE3"
@@ -7882,7 +7976,7 @@
       ],
       "date_added": "2026-04-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-16",
+      "date_removed": null,
       "duration_ms": 169142,
       "name": "Mi Paquete",
       "url": "https://open.spotify.com/track/4xTXk9S20F0p2dc4ZPcstx"
@@ -8852,7 +8946,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 187702,
       "name": "No Puedo M\u00e1s",
       "url": "https://open.spotify.com/track/668c13TJaMLiel3D86TNLv"
@@ -9208,7 +9302,7 @@
       ],
       "date_added": "2026-07-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-03",
+      "date_removed": null,
       "duration_ms": 240000,
       "name": "Otra Noche",
       "url": "https://open.spotify.com/track/1RieFKHFB3rSsG2s0S4hEh"
@@ -9262,7 +9356,7 @@
       ],
       "date_added": "2026-07-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-03",
+      "date_removed": null,
       "duration_ms": 201666,
       "name": "OTRO UNIVERSO",
       "url": "https://open.spotify.com/track/6NSpoTmAsZIh7plcfsy5WT"
@@ -9784,6 +9878,24 @@
       "duration_ms": 214805,
       "name": "Pero Me Da\u00f1aste",
       "url": "https://open.spotify.com/track/1qKXwfvMYIxFFl8RPCjXoQ"
+    },
+    {
+      "album": {
+        "name": "Mi Casi Todo",
+        "url": "https://open.spotify.com/album/3RiDHLmz1pij7udfvyTiSc"
+      },
+      "artists": [
+        {
+          "name": "Ilusion Eterno",
+          "url": "https://open.spotify.com/artist/3GEugx6A35ghkZEGQhliaK"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214805,
+      "name": "Pero Me Da\u00f1aste",
+      "url": "https://open.spotify.com/track/5AGcn9sO0Ms9wowkh8aqBT"
     },
     {
       "album": {
@@ -10468,7 +10580,7 @@
       ],
       "date_added": "2026-04-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-06",
+      "date_removed": null,
       "duration_ms": 204696,
       "name": "P\u00e1senla Bien",
       "url": "https://open.spotify.com/track/5RkfM28bk7ATeaBTwOBsDZ"
@@ -10730,7 +10842,7 @@
       ],
       "date_added": "2026-06-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-06",
+      "date_removed": null,
       "duration_ms": 176000,
       "name": "QUEEN",
       "url": "https://open.spotify.com/track/4C8SG8dLvixhOCF4vLGv4M"
@@ -11214,9 +11326,9 @@
       ],
       "date_added": "2026-04-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-06",
+      "date_removed": null,
       "duration_ms": 196776,
-      "name": "Rolling Stone (Remix)",
+      "name": "Rolling Stone - Remix",
       "url": "https://open.spotify.com/track/3ktXJCF1uDMWV9AuCZxIli"
     },
     {
@@ -11965,6 +12077,24 @@
     },
     {
       "album": {
+        "name": "SOMOS LOS BUENOS",
+        "url": "https://open.spotify.com/album/2D4V9x83GpthzXHMih3zxt"
+      },
+      "artists": [
+        {
+          "name": "Grupo En Califas",
+          "url": "https://open.spotify.com/artist/2XD1avUsri0Gkf2IMX65wg"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144683,
+      "name": "SOMOS LOS BUENOS",
+      "url": "https://open.spotify.com/track/1fieclrDztMsOLi7DHc9UE"
+    },
+    {
+      "album": {
         "name": "Soy El Cabez\u00f3n",
         "url": "https://open.spotify.com/album/5nZPXz2RMGuzJ6kaAlFPLT"
       },
@@ -12208,6 +12338,24 @@
       "duration_ms": 195721,
       "name": "Tantas Veces",
       "url": "https://open.spotify.com/track/5VHuFhhmpXKZZ5zkRVEu3b"
+    },
+    {
+      "album": {
+        "name": "Xclusiva",
+        "url": "https://open.spotify.com/album/6NW4zfoKjaAFrvToVOo9zU"
+      },
+      "artists": [
+        {
+          "name": "MXKA",
+          "url": "https://open.spotify.com/artist/4nLdZ0ohtx0T20E82Gq6UO"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159535,
+      "name": "Tattoo",
+      "url": "https://open.spotify.com/track/0RjAMoZBsykefffWX8mIIP"
     },
     {
       "album": {
@@ -12628,7 +12776,7 @@
       ],
       "date_added": "2026-08-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-03",
+      "date_removed": null,
       "duration_ms": 149860,
       "name": "Todo A Su Tiempo",
       "url": "https://open.spotify.com/track/2UJkb8RvwvOdE2syi2TvJM"
@@ -12715,6 +12863,24 @@
     },
     {
       "album": {
+        "name": "APOLLO",
+        "url": "https://open.spotify.com/album/1z8FPJD4leNZJCC7d0UgkV"
+      },
+      "artists": [
+        {
+          "name": "Grupo Viada",
+          "url": "https://open.spotify.com/artist/3VQKj1DcT7bGsQGBZWBbE4"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217286,
+      "name": "Traigo Viada",
+      "url": "https://open.spotify.com/track/4MSd1otepSaJC2IZYWDmqR"
+    },
+    {
+      "album": {
         "name": "TRAJE DIOR",
         "url": "https://open.spotify.com/album/0AeunG5npw5Yj62RWOBON7"
       },
@@ -12730,7 +12896,7 @@
       ],
       "date_added": "2026-05-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-06",
+      "date_removed": null,
       "duration_ms": 116033,
       "name": "TRAJE DIOR",
       "url": "https://open.spotify.com/track/562ELgkIE21EumNa5u2PMK"

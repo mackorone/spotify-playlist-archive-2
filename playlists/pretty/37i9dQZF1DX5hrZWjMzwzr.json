@@ -1,12 +1,12 @@
 {
   "description": "Nagrody rozdane! Pos\u0142uchaj zwyci\u0119zc\u00f3w i  nominowanych utwor\u00f3w w kategorii singiel roku. ",
-  "num_followers": 11573,
+  "num_followers": 11572,
   "original_name": "Popkillery 2026: Singiel Roku",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMIFqiyMMJFKVt4DBMowJ/alfh11",
+  "snapshot_id": "AAAAAJrwHg98V5VYBC4G4ViC5wvJepzd",
   "tracks": [
     {
       "added_at": "2026-04-09 22:12:46",
@@ -803,30 +803,6 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
-        "name": "FREE WIFI",
-        "url": "https://open.spotify.com/album/2GKIvHvN2ZmWMNOouIhUQE"
-      },
-      "artists": [
-        {
-          "name": "god.wifi",
-          "url": "https://open.spotify.com/artist/6iz52ADwFl483ghAI7NuS1"
-        },
-        {
-          "name": "\u017babson",
-          "url": "https://open.spotify.com/artist/0QR764k0D36npmTMWx5bft"
-        },
-        {
-          "name": "Drabusheyka",
-          "url": "https://open.spotify.com/artist/0UiOIZotAQMcX2gNa6aflH"
-        }
-      ],
-      "duration_ms": 144324,
-      "name": "pingwin",
-      "url": "https://open.spotify.com/track/3p65URLNKVQ7esO9QJtSZj"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
         "name": "W KONTAKCIE",
         "url": "https://open.spotify.com/album/1yp7VA7hHf2sOIYeiIkjWI"
       },
@@ -851,6 +827,30 @@
       "duration_ms": 203749,
       "name": "W KONTAKCIE",
       "url": "https://open.spotify.com/track/4Twi1X2kxlwEYJKNFZVwRs"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
+        "name": "FREE WIFI",
+        "url": "https://open.spotify.com/album/2GKIvHvN2ZmWMNOouIhUQE"
+      },
+      "artists": [
+        {
+          "name": "god.wifi",
+          "url": "https://open.spotify.com/artist/6iz52ADwFl483ghAI7NuS1"
+        },
+        {
+          "name": "\u017babson",
+          "url": "https://open.spotify.com/artist/0QR764k0D36npmTMWx5bft"
+        },
+        {
+          "name": "Drabusheyka",
+          "url": "https://open.spotify.com/artist/0UiOIZotAQMcX2gNa6aflH"
+        }
+      ],
+      "duration_ms": 144324,
+      "name": "pingwin",
+      "url": "https://open.spotify.com/track/3p65URLNKVQ7esO9QJtSZj"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -963,6 +963,26 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
+        "name": "SOCCER KICK",
+        "url": "https://open.spotify.com/album/2uT4wnK0mgsOd15OEPWR2s"
+      },
+      "artists": [
+        {
+          "name": "S\u0142o\u0144",
+          "url": "https://open.spotify.com/artist/0wm6v5GU6VbR1wtsm0YiTV"
+        },
+        {
+          "name": "The Returners",
+          "url": "https://open.spotify.com/artist/4zO6WqG8mu49ek0ZDIptTk"
+        }
+      ],
+      "duration_ms": 184186,
+      "name": "SOCCER KICK",
+      "url": "https://open.spotify.com/track/0BfkntpqRHxU3fyue9m3rG"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
         "name": "Wo\u0142anie",
         "url": "https://open.spotify.com/album/6lDX7gUBeS1hU6yKpSNBP5"
       },
@@ -983,26 +1003,6 @@
       "duration_ms": 192814,
       "name": "Wo\u0142anie",
       "url": "https://open.spotify.com/track/2pYHClMIvzhDOyxGiON4q6"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
-        "name": "SOCCER KICK",
-        "url": "https://open.spotify.com/album/2uT4wnK0mgsOd15OEPWR2s"
-      },
-      "artists": [
-        {
-          "name": "S\u0142o\u0144",
-          "url": "https://open.spotify.com/artist/0wm6v5GU6VbR1wtsm0YiTV"
-        },
-        {
-          "name": "The Returners",
-          "url": "https://open.spotify.com/artist/4zO6WqG8mu49ek0ZDIptTk"
-        }
-      ],
-      "duration_ms": 184186,
-      "name": "SOCCER KICK",
-      "url": "https://open.spotify.com/track/0BfkntpqRHxU3fyue9m3rG"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -1351,22 +1351,6 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
-        "name": "Wszystkim Czym Chcesz",
-        "url": "https://open.spotify.com/album/1kbMxFfZKogWufKQMWhM6a"
-      },
-      "artists": [
-        {
-          "name": "wane",
-          "url": "https://open.spotify.com/artist/3KL9m4NwBRDjBEcybcgfyh"
-        }
-      ],
-      "duration_ms": 74629,
-      "name": "Wszystkim Czym Chcesz",
-      "url": "https://open.spotify.com/track/3piNWwmgQXO4YzamCZQcTh"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
         "name": "WDDC",
         "url": "https://open.spotify.com/album/1PNA8PRpyBJqyN5ERMTjOS"
       },
@@ -1391,6 +1375,22 @@
       "duration_ms": 209269,
       "name": "WDDC",
       "url": "https://open.spotify.com/track/3qPWus96wAMhMVoGsxnFVQ"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
+        "name": "Wszystkim Czym Chcesz",
+        "url": "https://open.spotify.com/album/1kbMxFfZKogWufKQMWhM6a"
+      },
+      "artists": [
+        {
+          "name": "wane",
+          "url": "https://open.spotify.com/artist/3KL9m4NwBRDjBEcybcgfyh"
+        }
+      ],
+      "duration_ms": 74629,
+      "name": "Wszystkim Czym Chcesz",
+      "url": "https://open.spotify.com/track/3piNWwmgQXO4YzamCZQcTh"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -1575,6 +1575,26 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
+        "name": "Ca\u0142y Blok",
+        "url": "https://open.spotify.com/album/70ZjNOhf40mWJZiODibJBe"
+      },
+      "artists": [
+        {
+          "name": "Sitek",
+          "url": "https://open.spotify.com/artist/5F4kzxLTvnEhhxRhvUHW6o"
+        },
+        {
+          "name": "Sir Mich",
+          "url": "https://open.spotify.com/artist/77QIEno3j2L5WkrHkh2OnP"
+        }
+      ],
+      "duration_ms": 170685,
+      "name": "Ca\u0142y Blok",
+      "url": "https://open.spotify.com/track/5IZA5pBAArGLdlKw9Ary8X"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
         "name": "PATOPARTY",
         "url": "https://open.spotify.com/album/1KWozUxqSFnTwUPAa8lzqA"
       },
@@ -1611,26 +1631,6 @@
       "duration_ms": 285714,
       "name": "PATOPARTY",
       "url": "https://open.spotify.com/track/702Qa7dwKfXvIOGremdjSc"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
-        "name": "Ca\u0142y Blok",
-        "url": "https://open.spotify.com/album/70ZjNOhf40mWJZiODibJBe"
-      },
-      "artists": [
-        {
-          "name": "Sitek",
-          "url": "https://open.spotify.com/artist/5F4kzxLTvnEhhxRhvUHW6o"
-        },
-        {
-          "name": "Sir Mich",
-          "url": "https://open.spotify.com/artist/77QIEno3j2L5WkrHkh2OnP"
-        }
-      ],
-      "duration_ms": 170685,
-      "name": "Ca\u0142y Blok",
-      "url": "https://open.spotify.com/track/5IZA5pBAArGLdlKw9Ary8X"
     },
     {
       "added_at": "2026-04-09 22:12:46",

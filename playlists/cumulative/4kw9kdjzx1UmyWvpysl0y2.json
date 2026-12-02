@@ -9559,6 +9559,24 @@
     },
     {
       "album": {
+        "name": "FRESH (BALLS)",
+        "url": "https://open.spotify.com/album/3LtC82tTIUy80HSgtzuW6C"
+      },
+      "artists": [
+        {
+          "name": "Tokyo Machine",
+          "url": "https://open.spotify.com/artist/3bwENxqj9nhaAI3fsAwmv9"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183281,
+      "name": "FRESH (BALLS)",
+      "url": "https://open.spotify.com/track/56kZWabmrZFJV0G4oWo4BE"
+    },
+    {
+      "album": {
         "name": "FULL ASSAULT / ALL THAT U WANT",
         "url": "https://open.spotify.com/album/377f6e2rHXRuE09ksYvWhS"
       },

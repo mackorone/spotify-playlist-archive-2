@@ -1,12 +1,12 @@
 {
   "description": "aqui tem feijoada hot dog com pur\u00ea sushi moqueca a\u00e7a\u00ed cm peixe frito mta coisa / Foto: L\u00e9o Foguete",
-  "num_followers": 766513,
+  "num_followers": 766530,
   "original_name": "Puro Suco do Brasil",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAG0GzPSZahfDhWuOnt9u2Sx34MeB",
+  "snapshot_id": "AAAAABxALH4KucZCfh0V10MgdzRWdZEN",
   "tracks": [
     {
       "added_at": "2026-11-30 18:44:27",
@@ -60,12 +60,12 @@
           "url": "https://open.spotify.com/artist/7me0S5Z40qVWj3gzyK8aC3"
         },
         {
-          "name": "Mc Lele JP",
-          "url": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
-        },
-        {
           "name": "MC Jvila",
           "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+        },
+        {
+          "name": "Mc Don Juan",
+          "url": "https://open.spotify.com/artist/7Lmrb6KcIzfkmgbtokjsAL"
         },
         {
           "name": "DLIMA7",
@@ -84,10 +84,6 @@
           "url": "https://open.spotify.com/artist/1cYhx7ZOhYoVmnDPb9KMwo"
         },
         {
-          "name": "Mc Don Juan",
-          "url": "https://open.spotify.com/artist/7Lmrb6KcIzfkmgbtokjsAL"
-        },
-        {
           "name": "Gaab",
           "url": "https://open.spotify.com/artist/2iK1rsbYstkSVn57M4s8ut"
         },
@@ -98,6 +94,10 @@
         {
           "name": "MC Mari",
           "url": "https://open.spotify.com/artist/2AdUWxNm17kkGZiPGuorth"
+        },
+        {
+          "name": "Mc Lele JP",
+          "url": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
         }
       ],
       "duration_ms": 489489,
@@ -295,22 +295,6 @@
     {
       "added_at": "2026-11-30 18:44:27",
       "album": {
-        "name": "5 Letras (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2n2rkUusoJrLQkawfBNs7G"
-      },
-      "artists": [
-        {
-          "name": "Kamisa 10",
-          "url": "https://open.spotify.com/artist/39VceBo0jXir85LCeAmAIs"
-        }
-      ],
-      "duration_ms": 149126,
-      "name": "5 Letras - Ao Vivo",
-      "url": "https://open.spotify.com/track/5dWKCieYjorGiDPrjIvTXv"
-    },
-    {
-      "added_at": "2026-11-30 18:44:27",
-      "album": {
         "name": "JETSKI",
         "url": "https://open.spotify.com/album/4pjiSoP1rvrhDRsD1Hey6o"
       },
@@ -351,6 +335,22 @@
       "duration_ms": 199387,
       "name": "Traidor",
       "url": "https://open.spotify.com/track/6gjqPHut0PC4OS2VJWgDtB"
+    },
+    {
+      "added_at": "2026-11-30 18:44:27",
+      "album": {
+        "name": "5 Letras (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2n2rkUusoJrLQkawfBNs7G"
+      },
+      "artists": [
+        {
+          "name": "Kamisa 10",
+          "url": "https://open.spotify.com/artist/39VceBo0jXir85LCeAmAIs"
+        }
+      ],
+      "duration_ms": 149126,
+      "name": "5 Letras - Ao Vivo",
+      "url": "https://open.spotify.com/track/5dWKCieYjorGiDPrjIvTXv"
     },
     {
       "added_at": "2026-11-30 18:44:27",
@@ -423,46 +423,6 @@
     {
       "added_at": "2026-11-30 18:44:27",
       "album": {
-        "name": "Turma no Quintal (Ao Vivo)",
-        "url": "https://open.spotify.com/album/1N4vxCa92pFS7jdcLBTOqu"
-      },
-      "artists": [
-        {
-          "name": "Turma do Pagode",
-          "url": "https://open.spotify.com/artist/5JG9GISYjRLQUJMH2C6iJ5"
-        },
-        {
-          "name": "Grupo Menos \u00c9 Mais",
-          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-        }
-      ],
-      "duration_ms": 216818,
-      "name": "Bebe e Vem Me Procurar / Quem Ama Sente Saudade (Ao Vivo)",
-      "url": "https://open.spotify.com/track/1N19UVD4GRBFT6UrDaX6rk"
-    },
-    {
-      "added_at": "2026-11-30 18:44:27",
-      "album": {
-        "name": "P do Pecado (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2JyYavPMFsaTRZFrc77bc3"
-      },
-      "artists": [
-        {
-          "name": "Grupo Menos \u00c9 Mais",
-          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-        },
-        {
-          "name": "Simone Mendes",
-          "url": "https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3"
-        }
-      ],
-      "duration_ms": 192367,
-      "name": "P do Pecado - Ao Vivo",
-      "url": "https://open.spotify.com/track/7EknynLJTt9YMm1HL37s5D"
-    },
-    {
-      "added_at": "2026-11-30 18:44:27",
-      "album": {
         "name": "Resenha dos Amigos 2.0 ( Especial )",
         "url": "https://open.spotify.com/album/2C9dlY2KoeQhFNoaKCQoAi"
       },
@@ -503,6 +463,46 @@
       "duration_ms": 255758,
       "name": "Resenha dos Amigos 2.0 ( Especial )",
       "url": "https://open.spotify.com/track/7wW8HwFnKatnDBIFmbOLc5"
+    },
+    {
+      "added_at": "2026-11-30 18:44:27",
+      "album": {
+        "name": "Turma no Quintal (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1N4vxCa92pFS7jdcLBTOqu"
+      },
+      "artists": [
+        {
+          "name": "Turma do Pagode",
+          "url": "https://open.spotify.com/artist/5JG9GISYjRLQUJMH2C6iJ5"
+        },
+        {
+          "name": "Grupo Menos \u00c9 Mais",
+          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+        }
+      ],
+      "duration_ms": 216818,
+      "name": "Bebe e Vem Me Procurar / Quem Ama Sente Saudade (Ao Vivo)",
+      "url": "https://open.spotify.com/track/1N19UVD4GRBFT6UrDaX6rk"
+    },
+    {
+      "added_at": "2026-11-30 18:44:27",
+      "album": {
+        "name": "P do Pecado (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2JyYavPMFsaTRZFrc77bc3"
+      },
+      "artists": [
+        {
+          "name": "Grupo Menos \u00c9 Mais",
+          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+        },
+        {
+          "name": "Simone Mendes",
+          "url": "https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3"
+        }
+      ],
+      "duration_ms": 192367,
+      "name": "P do Pecado - Ao Vivo",
+      "url": "https://open.spotify.com/track/7EknynLJTt9YMm1HL37s5D"
     },
     {
       "added_at": "2026-11-30 18:44:27",
@@ -567,22 +567,6 @@
     {
       "added_at": "2026-11-30 18:44:27",
       "album": {
-        "name": "MOLHO (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3UPm3oi5dO7mFqjpMCMk8Y"
-      },
-      "artists": [
-        {
-          "name": "Grupo Menos \u00c9 Mais",
-          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-        }
-      ],
-      "duration_ms": 147456,
-      "name": "Champanhe - Ao Vivo",
-      "url": "https://open.spotify.com/track/5v747rXdm2NzkchPoMjb2U"
-    },
-    {
-      "added_at": "2026-11-30 18:44:27",
-      "album": {
         "name": "SEQU\u00caNCIA FEITICEIRA",
         "url": "https://open.spotify.com/album/1PUmgnEGrn78cJ6g0O6jry"
       },
@@ -611,6 +595,22 @@
       "duration_ms": 129692,
       "name": "SEQU\u00caNCIA FEITICEIRA",
       "url": "https://open.spotify.com/track/4Lwm0XFseZ09OBdmUJlcYp"
+    },
+    {
+      "added_at": "2026-11-30 18:44:27",
+      "album": {
+        "name": "MOLHO (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3UPm3oi5dO7mFqjpMCMk8Y"
+      },
+      "artists": [
+        {
+          "name": "Grupo Menos \u00c9 Mais",
+          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+        }
+      ],
+      "duration_ms": 147456,
+      "name": "Champanhe - Ao Vivo",
+      "url": "https://open.spotify.com/track/5v747rXdm2NzkchPoMjb2U"
     },
     {
       "added_at": "2026-11-30 18:44:27",
@@ -683,22 +683,6 @@
     {
       "added_at": "2026-11-30 18:44:27",
       "album": {
-        "name": "Churrasquinho 3 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/4o4fRzbvBpmoiSpkr68mmC"
-      },
-      "artists": [
-        {
-          "name": "Grupo Menos \u00c9 Mais",
-          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-        }
-      ],
-      "duration_ms": 311077,
-      "name": "Jejum de Amor / Caixa Postal / Vida Vazia - Ao Vivo",
-      "url": "https://open.spotify.com/track/2je7f5dovpUabOqTSfyD5V"
-    },
-    {
-      "added_at": "2026-11-30 18:44:27",
-      "album": {
         "name": "Ensaios Da Anitta",
         "url": "https://open.spotify.com/album/6EkCnMeO4zOURLKlTKbl39"
       },
@@ -719,6 +703,22 @@
       "duration_ms": 129090,
       "name": "GOSTOSIN",
       "url": "https://open.spotify.com/track/2s4nhrlWTnmzSnGFH5pyAM"
+    },
+    {
+      "added_at": "2026-11-30 18:44:27",
+      "album": {
+        "name": "Churrasquinho 3 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4o4fRzbvBpmoiSpkr68mmC"
+      },
+      "artists": [
+        {
+          "name": "Grupo Menos \u00c9 Mais",
+          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+        }
+      ],
+      "duration_ms": 311077,
+      "name": "Jejum de Amor / Caixa Postal / Vida Vazia - Ao Vivo",
+      "url": "https://open.spotify.com/track/2je7f5dovpUabOqTSfyD5V"
     },
     {
       "added_at": "2026-11-30 18:44:27",
@@ -783,26 +783,6 @@
     {
       "added_at": "2026-11-30 18:44:27",
       "album": {
-        "name": "Pela \u00daltima Vez (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5QVFS3TZhg8te5X8Eq20zV"
-      },
-      "artists": [
-        {
-          "name": "Grupo Menos \u00c9 Mais",
-          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-        },
-        {
-          "name": "NATTAN",
-          "url": "https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT"
-        }
-      ],
-      "duration_ms": 162325,
-      "name": "Pela \u00daltima Vez - Ao Vivo",
-      "url": "https://open.spotify.com/track/4bxyHku6rNffRealVxu30p"
-    },
-    {
-      "added_at": "2026-11-30 18:44:27",
-      "album": {
         "name": "KINKY",
         "url": "https://open.spotify.com/album/2P3o7T3rBrFKd5i8wkIssO"
       },
@@ -819,6 +799,26 @@
       "duration_ms": 123750,
       "name": "KINKY",
       "url": "https://open.spotify.com/track/5nzJwpQA2DiUfvNeWLp91b"
+    },
+    {
+      "added_at": "2026-11-30 18:44:27",
+      "album": {
+        "name": "Pela \u00daltima Vez (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5QVFS3TZhg8te5X8Eq20zV"
+      },
+      "artists": [
+        {
+          "name": "Grupo Menos \u00c9 Mais",
+          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+        },
+        {
+          "name": "NATTAN",
+          "url": "https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT"
+        }
+      ],
+      "duration_ms": 162325,
+      "name": "Pela \u00daltima Vez - Ao Vivo",
+      "url": "https://open.spotify.com/track/4bxyHku6rNffRealVxu30p"
     },
     {
       "added_at": "2026-11-30 18:44:27",
@@ -923,22 +923,6 @@
     {
       "added_at": "2026-11-30 18:44:27",
       "album": {
-        "name": "L\u00e9o Santana 20 Anos - DNA De GG (Ao Vivo / Parte 1)",
-        "url": "https://open.spotify.com/album/3SqKJaLr8HxJfC3UdDR5ie"
-      },
-      "artists": [
-        {
-          "name": "L\u00e9o Santana",
-          "url": "https://open.spotify.com/artist/7KVJCU4z5L4EUHILL8aMxR"
-        }
-      ],
-      "duration_ms": 160223,
-      "name": "Marquinha De Fitinha - Ao Vivo",
-      "url": "https://open.spotify.com/track/0TBwd8gAbZV8uPo1Ub6Ymb"
-    },
-    {
-      "added_at": "2026-11-30 18:44:27",
-      "album": {
         "name": "Ilha do Arrocha (Ao Vivo)",
         "url": "https://open.spotify.com/album/4pwSZHx7ecBtj2vDuL9OuI"
       },
@@ -955,6 +939,22 @@
       "duration_ms": 142222,
       "name": "Quase Foi - Ao Vivo",
       "url": "https://open.spotify.com/track/5EibUIcUpw6CnkSk2sVFns"
+    },
+    {
+      "added_at": "2026-11-30 18:44:27",
+      "album": {
+        "name": "L\u00e9o Santana 20 Anos - DNA De GG (Ao Vivo / Parte 1)",
+        "url": "https://open.spotify.com/album/3SqKJaLr8HxJfC3UdDR5ie"
+      },
+      "artists": [
+        {
+          "name": "L\u00e9o Santana",
+          "url": "https://open.spotify.com/artist/7KVJCU4z5L4EUHILL8aMxR"
+        }
+      ],
+      "duration_ms": 160223,
+      "name": "Marquinha De Fitinha - Ao Vivo",
+      "url": "https://open.spotify.com/track/0TBwd8gAbZV8uPo1Ub6Ymb"
     },
     {
       "added_at": "2026-11-30 18:44:27",
@@ -1139,6 +1139,34 @@
     {
       "added_at": "2026-11-30 18:44:27",
       "album": {
+        "name": "Divina Sinuosa",
+        "url": "https://open.spotify.com/album/58xXV9FHQiAoPwSdi5Md1i"
+      },
+      "artists": [
+        {
+          "name": "Rachel Reis",
+          "url": "https://open.spotify.com/artist/12i4XNuGj3mOnIsmeyw1HR"
+        },
+        {
+          "name": "Edcity",
+          "url": "https://open.spotify.com/artist/5n3280xfr4H1RBVRfZTFHW"
+        },
+        {
+          "name": "Fantasm\u00e3o",
+          "url": "https://open.spotify.com/artist/4IoHxI0wlYmHKwo9fneWqM"
+        },
+        {
+          "name": "UANA",
+          "url": "https://open.spotify.com/artist/2fHwMQjss3D6RfkPN0ZkwO"
+        }
+      ],
+      "duration_ms": 214546,
+      "name": "O Groove e o Kh\u00e1os",
+      "url": "https://open.spotify.com/track/2WXD3hOolU9dFCZpTGzs8T"
+    },
+    {
+      "added_at": "2026-11-30 18:44:27",
+      "album": {
         "name": "Flash",
         "url": "https://open.spotify.com/album/0fd3XzQKsK27vubD1vPZ2p"
       },
@@ -1151,34 +1179,6 @@
       "duration_ms": 139807,
       "name": "Flash",
       "url": "https://open.spotify.com/track/4WJE5Tr1LhAMNe4legusbB"
-    },
-    {
-      "added_at": "2026-11-30 18:44:27",
-      "album": {
-        "name": "Divina Sinuosa",
-        "url": "https://open.spotify.com/album/58xXV9FHQiAoPwSdi5Md1i"
-      },
-      "artists": [
-        {
-          "name": "Rachel Reis",
-          "url": "https://open.spotify.com/artist/12i4XNuGj3mOnIsmeyw1HR"
-        },
-        {
-          "name": "Fantasm\u00e3o",
-          "url": "https://open.spotify.com/artist/4IoHxI0wlYmHKwo9fneWqM"
-        },
-        {
-          "name": "Edcity",
-          "url": "https://open.spotify.com/artist/5n3280xfr4H1RBVRfZTFHW"
-        },
-        {
-          "name": "UANA",
-          "url": "https://open.spotify.com/artist/2fHwMQjss3D6RfkPN0ZkwO"
-        }
-      ],
-      "duration_ms": 214546,
-      "name": "O Groove e o Kh\u00e1os",
-      "url": "https://open.spotify.com/track/2WXD3hOolU9dFCZpTGzs8T"
     },
     {
       "added_at": "2026-11-30 18:44:27",

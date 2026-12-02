@@ -1,12 +1,12 @@
 {
   "description": "You bring the ingredients, we bring the flavor. Enjoy la cena...",
-  "num_followers": 436561,
+  "num_followers": 436559,
   "original_name": "Latin Dinner",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAObIfnAJPP4T+dZMzO6LOEFHRDEJ",
+  "snapshot_id": "AAAAALD7I/LAxugQcMqqXmqYn3zgS09p",
   "tracks": [
     {
       "added_at": "2026-11-25 18:57:15",
@@ -271,22 +271,6 @@
     {
       "added_at": "2026-11-25 18:57:15",
       "album": {
-        "name": "Viva tu",
-        "url": "https://open.spotify.com/album/1mlsE7Il5lCZi83yzXj0pU"
-      },
-      "artists": [
-        {
-          "name": "Manu Chao",
-          "url": "https://open.spotify.com/artist/6wH6iStAh4KIaWfuhf0NYM"
-        }
-      ],
-      "duration_ms": 188778,
-      "name": "Viva tu",
-      "url": "https://open.spotify.com/track/5bTIYle84tcBo14n4fWSTb"
-    },
-    {
-      "added_at": "2026-11-25 18:57:15",
-      "album": {
         "name": "Pu\u00f1ito de Yocah\u00fa",
         "url": "https://open.spotify.com/album/6GCsW25suzocz7J6LamsKg"
       },
@@ -299,6 +283,22 @@
       "duration_ms": 176905,
       "name": "Bajo el Flamboy\u00e1n",
       "url": "https://open.spotify.com/track/3ZR2iOtNlfOBXFvp0hNsYi"
+    },
+    {
+      "added_at": "2026-11-25 18:57:15",
+      "album": {
+        "name": "Viva tu",
+        "url": "https://open.spotify.com/album/1mlsE7Il5lCZi83yzXj0pU"
+      },
+      "artists": [
+        {
+          "name": "Manu Chao",
+          "url": "https://open.spotify.com/artist/6wH6iStAh4KIaWfuhf0NYM"
+        }
+      ],
+      "duration_ms": 188778,
+      "name": "Viva tu",
+      "url": "https://open.spotify.com/track/5bTIYle84tcBo14n4fWSTb"
     },
     {
       "added_at": "2026-11-25 18:57:15",
@@ -339,6 +339,26 @@
     {
       "added_at": "2026-11-25 18:57:15",
       "album": {
+        "name": "Perseidas",
+        "url": "https://open.spotify.com/album/302NyzvjfPqnXV2iukilqP"
+      },
+      "artists": [
+        {
+          "name": "YoSoyMatt",
+          "url": "https://open.spotify.com/artist/0NYE6CFlP7ElQR6r395gbV"
+        },
+        {
+          "name": "Diana Meril",
+          "url": "https://open.spotify.com/artist/2VzNlNyc9lEAKr7wjKnTlo"
+        }
+      ],
+      "duration_ms": 210285,
+      "name": "Perseidas",
+      "url": "https://open.spotify.com/track/1vbqIhKTKwSM3QdKCTm2Dm"
+    },
+    {
+      "added_at": "2026-11-25 18:57:15",
+      "album": {
         "name": "Cu\u00e1nta Raz\u00f3n",
         "url": "https://open.spotify.com/album/5gM04XhsmPs0THHp4TuDab"
       },
@@ -367,26 +387,6 @@
       "duration_ms": 354715,
       "name": "Latin Note",
       "url": "https://open.spotify.com/track/7fUr8EpRc0AC4MCPMVPIgI"
-    },
-    {
-      "added_at": "2026-11-25 18:57:15",
-      "album": {
-        "name": "Perseidas",
-        "url": "https://open.spotify.com/album/302NyzvjfPqnXV2iukilqP"
-      },
-      "artists": [
-        {
-          "name": "YoSoyMatt",
-          "url": "https://open.spotify.com/artist/0NYE6CFlP7ElQR6r395gbV"
-        },
-        {
-          "name": "Diana Meril",
-          "url": "https://open.spotify.com/artist/2VzNlNyc9lEAKr7wjKnTlo"
-        }
-      ],
-      "duration_ms": 210285,
-      "name": "Perseidas",
-      "url": "https://open.spotify.com/track/1vbqIhKTKwSM3QdKCTm2Dm"
     },
     {
       "added_at": "2026-11-25 18:57:15",
@@ -1255,26 +1255,6 @@
     {
       "added_at": "2026-11-25 18:57:15",
       "album": {
-        "name": "Guapachosa",
-        "url": "https://open.spotify.com/album/4TptYiiaaLLx5ywoAnGrMj"
-      },
-      "artists": [
-        {
-          "name": "Chill&Go",
-          "url": "https://open.spotify.com/artist/6EE1OjZRlv4jJJ1bUUvp5h"
-        },
-        {
-          "name": "Eric Chac\u00f3n",
-          "url": "https://open.spotify.com/artist/6ZiQIMVzOvDwR4mKPLMNRR"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "Guapachosa",
-      "url": "https://open.spotify.com/track/3lk6w0aleZYJfJ0zHpBUto"
-    },
-    {
-      "added_at": "2026-11-25 18:57:15",
-      "album": {
         "name": "Guajira",
         "url": "https://open.spotify.com/album/4S06ERzg9mgSwWlfyZdO2V"
       },
@@ -1291,6 +1271,26 @@
       "duration_ms": 210461,
       "name": "Guajira",
       "url": "https://open.spotify.com/track/4HMLjIO0JWKskd4OcO66re"
+    },
+    {
+      "added_at": "2026-11-25 18:57:15",
+      "album": {
+        "name": "Guapachosa",
+        "url": "https://open.spotify.com/album/4TptYiiaaLLx5ywoAnGrMj"
+      },
+      "artists": [
+        {
+          "name": "Chill&Go",
+          "url": "https://open.spotify.com/artist/6EE1OjZRlv4jJJ1bUUvp5h"
+        },
+        {
+          "name": "Eric Chac\u00f3n",
+          "url": "https://open.spotify.com/artist/6ZiQIMVzOvDwR4mKPLMNRR"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "Guapachosa",
+      "url": "https://open.spotify.com/track/3lk6w0aleZYJfJ0zHpBUto"
     },
     {
       "added_at": "2026-11-25 18:57:15",
@@ -1415,6 +1415,26 @@
     {
       "added_at": "2026-11-25 18:57:15",
       "album": {
+        "name": "ESO ESTA HECHO",
+        "url": "https://open.spotify.com/album/3IrNXdTmGhfCNvGU38g5rO"
+      },
+      "artists": [
+        {
+          "name": "Dav Julca",
+          "url": "https://open.spotify.com/artist/5WVyfv3T27DrkqOclE85b2"
+        },
+        {
+          "name": "Mario Puglia",
+          "url": "https://open.spotify.com/artist/3TTSyoNDmtiQ8jSpELHinT"
+        }
+      ],
+      "duration_ms": 240000,
+      "name": "TANTO TANTO",
+      "url": "https://open.spotify.com/track/4lC7uYPTH7vJ1hFzKFpSYK"
+    },
+    {
+      "added_at": "2026-11-25 18:57:15",
+      "album": {
         "name": "El Caudal",
         "url": "https://open.spotify.com/album/57zjLKLycEw9ezNKgXBDtI"
       },
@@ -1447,26 +1467,6 @@
       "duration_ms": 270000,
       "name": "Desde Lejos",
       "url": "https://open.spotify.com/track/4HCnxcNcKPDa1Mxq4DmCMO"
-    },
-    {
-      "added_at": "2026-11-25 18:57:15",
-      "album": {
-        "name": "ESO ESTA HECHO",
-        "url": "https://open.spotify.com/album/3IrNXdTmGhfCNvGU38g5rO"
-      },
-      "artists": [
-        {
-          "name": "Dav Julca",
-          "url": "https://open.spotify.com/artist/5WVyfv3T27DrkqOclE85b2"
-        },
-        {
-          "name": "Mario Puglia",
-          "url": "https://open.spotify.com/artist/3TTSyoNDmtiQ8jSpELHinT"
-        }
-      ],
-      "duration_ms": 240000,
-      "name": "TANTO TANTO",
-      "url": "https://open.spotify.com/track/4lC7uYPTH7vJ1hFzKFpSYK"
     },
     {
       "added_at": "2026-11-25 18:57:15",
@@ -1751,22 +1751,6 @@
     {
       "added_at": "2026-11-25 18:57:15",
       "album": {
-        "name": "Mettavolution",
-        "url": "https://open.spotify.com/album/11PnTDfjNGEbfpGSfvGKwt"
-      },
-      "artists": [
-        {
-          "name": "Rodrigo y Gabriela",
-          "url": "https://open.spotify.com/artist/7vX3cMVyW8gtDA4y855ynF"
-        }
-      ],
-      "duration_ms": 238760,
-      "name": "Electric Soul",
-      "url": "https://open.spotify.com/track/2DlDgDM7wNOjfJhN90rWmv"
-    },
-    {
-      "added_at": "2026-11-25 18:57:15",
-      "album": {
         "name": "Grecia",
         "url": "https://open.spotify.com/album/0NDZTKw6MgExSektZolu8S"
       },
@@ -1787,6 +1771,22 @@
       "duration_ms": 200118,
       "name": "Grecia",
       "url": "https://open.spotify.com/track/6OTGRlCpPGMpPM96g62d2R"
+    },
+    {
+      "added_at": "2026-11-25 18:57:15",
+      "album": {
+        "name": "Mettavolution",
+        "url": "https://open.spotify.com/album/11PnTDfjNGEbfpGSfvGKwt"
+      },
+      "artists": [
+        {
+          "name": "Rodrigo y Gabriela",
+          "url": "https://open.spotify.com/artist/7vX3cMVyW8gtDA4y855ynF"
+        }
+      ],
+      "duration_ms": 238760,
+      "name": "Electric Soul",
+      "url": "https://open.spotify.com/track/2DlDgDM7wNOjfJhN90rWmv"
     },
     {
       "added_at": "2026-11-25 18:57:15",

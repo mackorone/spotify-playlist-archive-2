@@ -1,38 +1,18 @@
 {
-  "description": "Pagodeira apresenta... O Melhor do Pagode 2025.",
-  "num_followers": 209342,
-  "original_name": "O Melhor de Pagodeira 2025",
+  "description": "Pagodeira apresenta... O Melhor do Pagode 2026.",
+  "num_followers": 209402,
+  "original_name": "O Melhor de Pagodeira 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABZkwcBpjUle/asuQzFJOe+si2E3",
+  "snapshot_id": "AAAAACBT+hCYSV3Sjr2RMkd+wOpE9qol",
   "tracks": [
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "MOLHO (Ao Vivo)",
-        "url": "https://open.spotify.com/album/530bw7EzQLkhNq2zzD4ppi"
-      },
-      "artists": [
-        {
-          "name": "Grupo Menos \u00c9 Mais",
-          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-        },
-        {
-          "name": "Simone Mendes",
-          "url": "https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3"
-        }
-      ],
-      "duration_ms": 192367,
-      "name": "P do Pecado - Ao Vivo",
-      "url": "https://open.spotify.com/track/38Ps9Kui6qJjpVqdBOfN5M"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Ferrugem para sofrer",
-        "url": "https://open.spotify.com/album/6jEmC33SRYtKFvGXRz6Ikh"
+        "name": "Sentimento",
+        "url": "https://open.spotify.com/album/3q2x3jEOwVOL0BUU5F5k1E"
       },
       "artists": [
         {
@@ -40,15 +20,31 @@
           "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
         }
       ],
-      "duration_ms": 208933,
-      "name": "Apagar (Fundo Raso)",
-      "url": "https://open.spotify.com/track/7lZrRxcqaKvrtY76PLyPBD"
+      "duration_ms": 180832,
+      "name": "Arrependida\u00e7o (Onde Voc\u00ea Anda)",
+      "url": "https://open.spotify.com/track/4rvk9VCJDbB4oSQJATrces"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Mixturadin 3 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3EdYWax248PUzYVSdVCgZI"
+        "name": "Churrasquinho 4 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/11kkRfny794m7sefWVdz3S"
+      },
+      "artists": [
+        {
+          "name": "Grupo Menos \u00c9 Mais",
+          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+        }
+      ],
+      "duration_ms": 183594,
+      "name": "Brinda A\u00ea - Ao Vivo",
+      "url": "https://open.spotify.com/track/03Xt1TTim0FhR5fS48DLhE"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Turma Canta Zeca Pagodinho (Ao Vivo)",
+        "url": "https://open.spotify.com/album/56NbVLzSFF8k5AdwTAnlnF"
       },
       "artists": [
         {
@@ -56,59 +52,195 @@
           "url": "https://open.spotify.com/artist/5JG9GISYjRLQUJMH2C6iJ5"
         },
         {
-          "name": "Ferrugem",
-          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
-        },
-        {
-          "name": "Mumuzinho",
-          "url": "https://open.spotify.com/artist/34dfPo3Zi55yM6oV46q4y7"
+          "name": "Zeca Pagodinho",
+          "url": "https://open.spotify.com/artist/3qZ2n5keOAat1SoF6bHwmb"
         }
       ],
-      "duration_ms": 163300,
-      "name": "Duvido - Ao Vivo",
-      "url": "https://open.spotify.com/track/14KMQgJYGx0WMwmSLRnlHd"
+      "duration_ms": 205625,
+      "name": "Pedindo a Conta - Ao Vivo",
+      "url": "https://open.spotify.com/track/1b1KmtqgB4gPhrouObJh64"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Conectado (Ao Vivo)",
-        "url": "https://open.spotify.com/album/74rIkSTznr1xdBR95W1433"
+        "name": "Nos Bra\u00e7os do Povo, Vol 2 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2I280ygrO9gnZGWl2H3lDB"
+      },
+      "artists": [
+        {
+          "name": "Xande de Pilares",
+          "url": "https://open.spotify.com/artist/4IQKOXNGjuRRe0WgOm5YfB"
+        }
+      ],
+      "duration_ms": 209908,
+      "name": "Ainda Bem - Ao Vivo",
+      "url": "https://open.spotify.com/track/0GBsYdxpAPsOd6H8QzGCCU"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Do Nosso Mundo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/27mKVpG7Pj02BnsgvAfk96"
+      },
+      "artists": [
+        {
+          "name": "Grupo Chocolate",
+          "url": "https://open.spotify.com/artist/0yRgarxy0iN7x7U5VE6l7N"
+        },
+        {
+          "name": "Turma do Pagode",
+          "url": "https://open.spotify.com/artist/5JG9GISYjRLQUJMH2C6iJ5"
+        }
+      ],
+      "duration_ms": 159833,
+      "name": "Al\u00f4 Virg\u00ednia - Ao Vivo",
+      "url": "https://open.spotify.com/track/6PNOYvqRMqj4mYV1WIuatc"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Sentimento",
+        "url": "https://open.spotify.com/album/3q2x3jEOwVOL0BUU5F5k1E"
+      },
+      "artists": [
+        {
+          "name": "Ferrugem",
+          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
+        }
+      ],
+      "duration_ms": 211618,
+      "name": "Apagar (Fundo Raso)",
+      "url": "https://open.spotify.com/track/4TBIfr533GxVCrnuAMpYPX"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Simples Assim (Ao Vivo)",
+        "url": "https://open.spotify.com/album/43KRpMCofUa1ElrQcIXeyi"
       },
       "artists": [
         {
           "name": "Mumuzinho",
           "url": "https://open.spotify.com/artist/34dfPo3Zi55yM6oV46q4y7"
-        },
+        }
+      ],
+      "duration_ms": 144261,
+      "name": "Fechad\u00e3o Com O Amor - Ao Vivo",
+      "url": "https://open.spotify.com/track/7gS8f6n7CD7JPxdCzJ8IJe"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Bem Black, Vol. 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4WzFod8bW24yssK1z5Aadt"
+      },
+      "artists": [
         {
           "name": "Thiaguinho",
           "url": "https://open.spotify.com/artist/1vppDmG3i5sXf3DJzrK4T1"
         }
       ],
-      "duration_ms": 203877,
-      "name": "Sou C\u00e9u Ou Ch\u00e3o - Ao Vivo",
-      "url": "https://open.spotify.com/track/4nmqqawaYL9r1I2bzPtrsN"
+      "duration_ms": 193408,
+      "name": "Me Balan\u00e7ou - Ao Vivo",
+      "url": "https://open.spotify.com/track/1JiPOyylq1ELYj1rkDAmj8"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Pagode do Peric\u00e3o, Pt. 1 (Ao Vivo Em Bras\u00edlia)",
-        "url": "https://open.spotify.com/album/6jC7cboBgGm1iIQtXABACV"
+        "name": "MOLHO (Ao Vivo)",
+        "url": "https://open.spotify.com/album/71e8QlEpgZ3P8waZd8gV3o"
+      },
+      "artists": [
+        {
+          "name": "Grupo Menos \u00c9 Mais",
+          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+        },
+        {
+          "name": "Pablo",
+          "url": "https://open.spotify.com/artist/2uOlKKhuUUWlTITCYYUuIK"
+        }
+      ],
+      "duration_ms": 185040,
+      "name": "Saudade Inconveniente - Ao Vivo",
+      "url": "https://open.spotify.com/track/4cpCxymnRFo8fn9PF56zbK"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Mega-Sena (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3lVI7WcMkyclEbOHdcqjYn"
+      },
+      "artists": [
+        {
+          "name": "Vitinho",
+          "url": "https://open.spotify.com/artist/09djLPsTydbIFC9duW5mQp"
+        },
+        {
+          "name": "Suel",
+          "url": "https://open.spotify.com/artist/4hpKB93agzoncsTXEstSpK"
+        }
+      ],
+      "duration_ms": 193610,
+      "name": "Mega-Sena - Ao Vivo",
+      "url": "https://open.spotify.com/track/3MdW2jdTQHbvOokoez67In"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Os Pagodes Que a Gente Gosta, Vol. 3 (Pt. 1) [Ao Vivo]",
+        "url": "https://open.spotify.com/album/4oi2zmGerpieJeZQoBgNUc"
+      },
+      "artists": [
+        {
+          "name": "Renan Oliveira",
+          "url": "https://open.spotify.com/artist/19u9kLKs9e7GebW6GmhtVm"
+        }
+      ],
+      "duration_ms": 281130,
+      "name": "S\u00f3 por um Momento / Ela Une Todas as Coisas / Defeito Meu - Ao Vivo",
+      "url": "https://open.spotify.com/track/2zhb3NKc4bF1WNt7Q8A60b"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "As Vozes, Vol. 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/78rl4G2R7dNkLXRZvPkiZT"
       },
       "artists": [
         {
           "name": "P\u00e9ricles",
           "url": "https://open.spotify.com/artist/6gEzJZrbm0F4ihvE9iXR9z"
+        },
+        {
+          "name": "Ferrugem",
+          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
         }
       ],
-      "duration_ms": 207272,
-      "name": "J\u00e1 \u00c9 - Ao Vivo Em Bras\u00edlia",
-      "url": "https://open.spotify.com/track/7eMaIFYaKQ5IdlQwT0jjwU"
+      "duration_ms": 234353,
+      "name": "Falta de Amor - Ao Vivo",
+      "url": "https://open.spotify.com/track/6VeDGzjOdygH5VpNo07Dyr"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Tardezinha 10 Anos (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3UgYfwqy70pI8e01cJtNtp"
+        "name": "Sentimento",
+        "url": "https://open.spotify.com/album/3q2x3jEOwVOL0BUU5F5k1E"
+      },
+      "artists": [
+        {
+          "name": "Ferrugem",
+          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
+        }
+      ],
+      "duration_ms": 182423,
+      "name": "Casal do Mal",
+      "url": "https://open.spotify.com/track/3Aha2T87AR4cKf3YCXHmAK"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Bem Black - Vol. 2 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5EOuDWhgri4RZQ7X38SDZO"
       },
       "artists": [
         {
@@ -116,59 +248,119 @@
           "url": "https://open.spotify.com/artist/1vppDmG3i5sXf3DJzrK4T1"
         }
       ],
-      "duration_ms": 169871,
-      "name": "Caixa Postal - Ao Vivo",
-      "url": "https://open.spotify.com/track/72jA1tDosuqZClsbaw9hve"
+      "duration_ms": 195590,
+      "name": "Pensamentos Intrusivos - Ao Vivo",
+      "url": "https://open.spotify.com/track/7xWkL3GMsW7E2B3NhheQCl"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "S\u00f3 VVamo Sunset, Part. 1 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/73L5lCkfDpEaDgN84rJQLp"
+        "name": "Na Rota do Benza No Pel\u00f4, Vol.2 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0q1u5TO9l9z8T0T8ShhS7M"
       },
       "artists": [
         {
-          "name": "Marvvila",
-          "url": "https://open.spotify.com/artist/0pC5o5Jo4P8uNn2SSNmpXz"
+          "name": "Grupo Benzadeus",
+          "url": "https://open.spotify.com/artist/66aYJzbeqXd9LyYc1qppzy"
         },
         {
-          "name": "Grupo Menos \u00c9 Mais",
-          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+          "name": "Mari Fernandez",
+          "url": "https://open.spotify.com/artist/0BHm7qbh3ENxvXzkQAG7MP"
         }
       ],
-      "duration_ms": 147384,
-      "name": "Pode Ficar Com a Raz\u00e3o - Ao Vivo",
-      "url": "https://open.spotify.com/track/7wWubpTaYsLXLvpDkJ4PLd"
+      "duration_ms": 173160,
+      "name": "Erro Calculado - Ao Vivo",
+      "url": "https://open.spotify.com/track/2KNkb5ZFqpmt6AMkwdeLvk"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Mixturadin 3 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3EdYWax248PUzYVSdVCgZI"
+        "name": "Nos Bra\u00e7os do Povo, Vol 2 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2I280ygrO9gnZGWl2H3lDB"
       },
       "artists": [
         {
-          "name": "Turma do Pagode",
-          "url": "https://open.spotify.com/artist/5JG9GISYjRLQUJMH2C6iJ5"
+          "name": "Xande de Pilares",
+          "url": "https://open.spotify.com/artist/4IQKOXNGjuRRe0WgOm5YfB"
         },
         {
-          "name": "Belo",
-          "url": "https://open.spotify.com/artist/7hLjkyL9Pz9xtQNahzJZki"
-        },
+          "name": "Ferrugem",
+          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
+        }
+      ],
+      "duration_ms": 231018,
+      "name": "Degrad\u00ea - Ao Vivo",
+      "url": "https://open.spotify.com/track/4FgHFMadYmfduckXBrlOsm"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Sorriso Eu Gosto No Pagode - Lado B (Ao Vivo)",
+        "url": "https://open.spotify.com/album/54RttVJOjVBXLcfd45boul"
+      },
+      "artists": [
         {
           "name": "Sorriso Maroto",
           "url": "https://open.spotify.com/artist/1fUSLFr4WUBx7joEcGwpvG"
+        },
+        {
+          "name": "Ferrugem",
+          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
+        },
+        {
+          "name": "Grupo Benzadeus",
+          "url": "https://open.spotify.com/artist/66aYJzbeqXd9LyYc1qppzy"
         }
       ],
-      "duration_ms": 213453,
-      "name": "Quem Vai Ter Coragem - Ao Vivo",
-      "url": "https://open.spotify.com/track/4iYFuiLIosygfXELIVNKom"
+      "duration_ms": 187220,
+      "name": "Perdas e Danos - Ao Vivo",
+      "url": "https://open.spotify.com/track/6LsPNvdWBkqZaDqzwut74L"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Fica com Deus (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0I2TaOTi00hnXngSGoP4RA"
+        "name": "Fogo e Gasolina / Fala Baixinho",
+        "url": "https://open.spotify.com/album/6E52saw4YWMckePyBE7e6H"
+      },
+      "artists": [
+        {
+          "name": "Diggo",
+          "url": "https://open.spotify.com/artist/05OVRDpkoBtLlLOOsieTiu"
+        }
+      ],
+      "duration_ms": 163600,
+      "name": "Fogo e Gasolina / Fala Baixinho",
+      "url": "https://open.spotify.com/track/1wE8UKXro5pIbRXQm0AOkl"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Sorriso Eu Gosto No Pagode - Lado B (Ao Vivo)",
+        "url": "https://open.spotify.com/album/54RttVJOjVBXLcfd45boul"
+      },
+      "artists": [
+        {
+          "name": "Sorriso Maroto",
+          "url": "https://open.spotify.com/artist/1fUSLFr4WUBx7joEcGwpvG"
+        },
+        {
+          "name": "LUDMILLA",
+          "url": "https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi"
+        },
+        {
+          "name": "Kamisa 10",
+          "url": "https://open.spotify.com/artist/39VceBo0jXir85LCeAmAIs"
+        }
+      ],
+      "duration_ms": 204837,
+      "name": "N\u00e3o Mere\u00e7o Ser Amante - Ao Vivo",
+      "url": "https://open.spotify.com/track/4YT0wzTPnEieZZ10eILSq0"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Pagodyando nas Alturas (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1JmJFDq1xFO2607bVTT2uF"
       },
       "artists": [
         {
@@ -176,51 +368,55 @@
           "url": "https://open.spotify.com/artist/7nVA7u9N6fIcxxTXJDl4hq"
         },
         {
-          "name": "Sorriso Maroto",
-          "url": "https://open.spotify.com/artist/1fUSLFr4WUBx7joEcGwpvG"
+          "name": "Ferrugem",
+          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
         }
       ],
-      "duration_ms": 199871,
-      "name": "Fica com Deus - Ao Vivo",
-      "url": "https://open.spotify.com/track/5W7OZVxOtnQsPVLOEUvu1G"
+      "duration_ms": 181450,
+      "name": "N\u00e3o Volta Pra Mim - Ao Vivo",
+      "url": "https://open.spotify.com/track/03AFW2unDBhYoTEOuX7oeu"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Pixote nas Alturas",
-        "url": "https://open.spotify.com/album/2nrEnTyvU4N7yhTIsSxcCd"
+        "name": "Samba \u00c9 Prece: Renan Oliveira Canta Jorge Arag\u00e3o (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2G1i3G5m7BkPcXCBPAgCew"
       },
       "artists": [
         {
-          "name": "Pixote",
-          "url": "https://open.spotify.com/artist/0ciLF0bOuu2BhqzCEZgHoB"
+          "name": "Renan Oliveira",
+          "url": "https://open.spotify.com/artist/19u9kLKs9e7GebW6GmhtVm"
         }
       ],
-      "duration_ms": 189436,
-      "name": "Cora\u00e7\u00e3o e Cadeado",
-      "url": "https://open.spotify.com/track/1L5Uiwe36wa9Y2MjMCX3JR"
+      "duration_ms": 263281,
+      "name": "Novos Tempos / Encontro das \u00c1guas - Ao Vivo",
+      "url": "https://open.spotify.com/track/1vGAfMp4SDDUhWgIoL8sJw"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "MOLHO (Ao Vivo)",
-        "url": "https://open.spotify.com/album/530bw7EzQLkhNq2zzD4ppi"
+        "name": "Diggo Na Praia",
+        "url": "https://open.spotify.com/album/3bE0ZoMCx5iPk3QxqRPeEW"
       },
       "artists": [
         {
-          "name": "Grupo Menos \u00c9 Mais",
-          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+          "name": "Diggo",
+          "url": "https://open.spotify.com/artist/05OVRDpkoBtLlLOOsieTiu"
+        },
+        {
+          "name": "Dan Ferrera",
+          "url": "https://open.spotify.com/artist/61BPtX1EyPbqJuqLZlJthx"
         }
       ],
-      "duration_ms": 167528,
-      "name": "Aquele Lugar - Ao Vivo",
-      "url": "https://open.spotify.com/track/6IFF888dQ0P6ilbj4kL6G8"
+      "duration_ms": 150199,
+      "name": "Shot de 43",
+      "url": "https://open.spotify.com/track/2zCF1A5cuiGmp8irHVAOYw"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Viver S\u00f3 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/7AwzX2Z2FkGltFmEByrj8P"
+        "name": "Do Meu Jeito (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0CyqKFlqVRUrcsHmm0bQKM"
       },
       "artists": [
         {
@@ -234,109 +430,181 @@
       ],
       "duration_ms": 201418,
       "name": "Viver S\u00f3 - Ao Vivo",
-      "url": "https://open.spotify.com/track/5D6QOnczIgLTlUIaqDy9Sq"
+      "url": "https://open.spotify.com/track/21VD6IDPvS4pi6Jnr5L0ty"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Pagode do Peric\u00e3o, Pt. 1 (Ao Vivo Em S\u00e3o Paulo)",
-        "url": "https://open.spotify.com/album/6vRNRN9J1xEbHX5XJUM8xN"
+        "name": "Como Descobrir",
+        "url": "https://open.spotify.com/album/2ovQQ83IF43peVUyEeLjra"
       },
       "artists": [
         {
-          "name": "P\u00e9ricles",
-          "url": "https://open.spotify.com/artist/6gEzJZrbm0F4ihvE9iXR9z"
+          "name": "Pitiko",
+          "url": "https://open.spotify.com/artist/1sNDYyvEvLUHft9IZERyqn"
         },
         {
-          "name": "Seu Jorge",
-          "url": "https://open.spotify.com/artist/0i1s9WcIu0PrUvHzALgofo"
-        }
-      ],
-      "duration_ms": 236968,
-      "name": "Boca Louca - Ao Vivo Em S\u00e3o Paulo",
-      "url": "https://open.spotify.com/track/7EBFdBg38UyZnJVJDO05Wk"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "MOLHO (Ao Vivo)",
-        "url": "https://open.spotify.com/album/530bw7EzQLkhNq2zzD4ppi"
-      },
-      "artists": [
-        {
-          "name": "Grupo Menos \u00c9 Mais",
-          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+          "name": "OfcNgtl",
+          "url": "https://open.spotify.com/artist/6rsTqpNzgrRmUI9KMuWKKU"
         },
         {
-          "name": "NATTAN",
-          "url": "https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT"
+          "name": "Pedro Apoema",
+          "url": "https://open.spotify.com/artist/1eJwhQn6j41JvgXfWeh2g0"
         }
       ],
-      "duration_ms": 162325,
-      "name": "Pela \u00daltima Vez - Ao Vivo",
-      "url": "https://open.spotify.com/track/6B7ot6Wlqf7zt3FCkYl2FJ"
+      "duration_ms": 176000,
+      "name": "Como Descobrir",
+      "url": "https://open.spotify.com/track/1epYqXNX0CfLidTDuVFuk8"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Pagode do Diferent\u00e3o 2 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2A5gjIozPAntj0PypxxUD2"
+        "name": "CONTE\u00daDO SENS\u00cdVEL",
+        "url": "https://open.spotify.com/album/436SYZgdUkwR3fJoFqp4rt"
       },
       "artists": [
         {
           "name": "Dilsinho",
           "url": "https://open.spotify.com/artist/4NUePmzDvCYqilXBFa91Hg"
-        },
-        {
-          "name": "Sorriso Maroto",
-          "url": "https://open.spotify.com/artist/1fUSLFr4WUBx7joEcGwpvG"
         }
       ],
-      "duration_ms": 146302,
-      "name": "Pequenos Detalhes - Ao Vivo",
-      "url": "https://open.spotify.com/track/47jV631sYJ2vmTb37M1Jck"
+      "duration_ms": 163960,
+      "name": "O Que Eu Fa\u00e7o Agora?",
+      "url": "https://open.spotify.com/track/6VVhQWGTTjeAdcPAeP064q"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Sorriso Eu Gosto No Pagode Vol. 2 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/77QevCGF34qBZFHieBRyu5"
+        "name": "Experimenta ver",
+        "url": "https://open.spotify.com/album/4Kvwmeg2wtdSwBOINZeApF"
       },
       "artists": [
         {
-          "name": "Sorriso Maroto",
-          "url": "https://open.spotify.com/artist/1fUSLFr4WUBx7joEcGwpvG"
+          "name": "Libna Winnie",
+          "url": "https://open.spotify.com/artist/6J3zMMWxQLbS10TxRiiJAN"
+        },
+        {
+          "name": "Mumuzinho",
+          "url": "https://open.spotify.com/artist/34dfPo3Zi55yM6oV46q4y7"
         }
       ],
-      "duration_ms": 163963,
-      "name": "80 Anos - Ao Vivo",
-      "url": "https://open.spotify.com/track/456jHlePrLkYsOlzG0tnHr"
+      "duration_ms": 203228,
+      "name": "Experimenta ver",
+      "url": "https://open.spotify.com/track/4q9t6Vmyipzfbddbt6KsbN"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Conectado (Ao Vivo)",
-        "url": "https://open.spotify.com/album/7xdsreORoctNrTXOC1NjQ2"
+        "name": "MOLHO (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3UPm3oi5dO7mFqjpMCMk8Y"
+      },
+      "artists": [
+        {
+          "name": "Grupo Menos \u00c9 Mais",
+          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+        }
+      ],
+      "duration_ms": 147456,
+      "name": "Champanhe - Ao Vivo",
+      "url": "https://open.spotify.com/track/5v747rXdm2NzkchPoMjb2U"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Hipnotiza",
+        "url": "https://open.spotify.com/album/5STRX5pctUIuJJZ4eVFSNS"
+      },
+      "artists": [
+        {
+          "name": "Diggo",
+          "url": "https://open.spotify.com/artist/05OVRDpkoBtLlLOOsieTiu"
+        },
+        {
+          "name": "L\u00e9o Santana",
+          "url": "https://open.spotify.com/artist/7KVJCU4z5L4EUHILL8aMxR"
+        }
+      ],
+      "duration_ms": 124125,
+      "name": "Hipnotiza",
+      "url": "https://open.spotify.com/track/55PclCORPD6GpFEUva4MOX"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Cora\u00e7\u00e3o De Pedra",
+        "url": "https://open.spotify.com/album/3LsuvCMHdvrWYi12q8VnAF"
       },
       "artists": [
         {
           "name": "Mumuzinho",
           "url": "https://open.spotify.com/artist/34dfPo3Zi55yM6oV46q4y7"
+        }
+      ],
+      "duration_ms": 188108,
+      "name": "Cora\u00e7\u00e3o De Pedra",
+      "url": "https://open.spotify.com/track/0jDBL4EmgC7SF60GzT8wrz"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "CONTE\u00daDO SENS\u00cdVEL",
+        "url": "https://open.spotify.com/album/436SYZgdUkwR3fJoFqp4rt"
+      },
+      "artists": [
+        {
+          "name": "Dilsinho",
+          "url": "https://open.spotify.com/artist/4NUePmzDvCYqilXBFa91Hg"
+        }
+      ],
+      "duration_ms": 157641,
+      "name": "3 Em 3 Horas",
+      "url": "https://open.spotify.com/track/61XoZnuGXuaTiMHWoiZuHo"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Do Meu Jeito (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0CyqKFlqVRUrcsHmm0bQKM"
+      },
+      "artists": [
+        {
+          "name": "Thais Macedo",
+          "url": "https://open.spotify.com/artist/6UwezAoo5IVh7Ned3j5eVP"
+        },
+        {
+          "name": "Gamadinho",
+          "url": "https://open.spotify.com/artist/5midJ0agDR5PUU5QbBswDt"
+        }
+      ],
+      "duration_ms": 171472,
+      "name": "Interroga\u00e7\u00e3o - Ao Vivo",
+      "url": "https://open.spotify.com/track/0dHt6JmIhRErTtEBlBIAGW"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Impar\u00e1vel (Ao Vivo)",
+        "url": "https://open.spotify.com/album/795Et4Q0hCv8CcnObmlTR6"
+      },
+      "artists": [
+        {
+          "name": "Akatu",
+          "url": "https://open.spotify.com/artist/1AuDtbIuaPj9LHnOUMT3C8"
         },
         {
           "name": "P\u00e9ricles",
           "url": "https://open.spotify.com/artist/6gEzJZrbm0F4ihvE9iXR9z"
         }
       ],
-      "duration_ms": 170562,
-      "name": "Em Qualquer Cama - Ao Vivo",
-      "url": "https://open.spotify.com/track/5SN6A6hsIF0DDKcWIDHbPL"
+      "duration_ms": 194737,
+      "name": "Impar\u00e1vel - Ao Vivo",
+      "url": "https://open.spotify.com/track/7cMkTo3GnHUiH1AaPcx9NS"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Teu Jeitinho - Spotify Singles",
-        "url": "https://open.spotify.com/album/3xmYjG7NfO1DUS5bPXVgsH"
+        "name": "\u00c9 Demais",
+        "url": "https://open.spotify.com/album/3w0QlSP1zXOfnWItpSyTb6"
       },
       "artists": [
         {
@@ -344,15 +612,195 @@
           "url": "https://open.spotify.com/artist/19u9kLKs9e7GebW6GmhtVm"
         }
       ],
-      "duration_ms": 197650,
-      "name": "Teu Jeitinho - Spotify Singles",
-      "url": "https://open.spotify.com/track/5yg8FJ7qIHq2TfzLzmxfTs"
+      "duration_ms": 197653,
+      "name": "\u00c9 Demais",
+      "url": "https://open.spotify.com/track/1KpEmpouOXgxavYYmYtXaZ"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Encontrin 3 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2RIjCFQCL1Ty97rsqpUO76"
+        "name": "As Vozes, Vol. 2 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1df6zzHkldZJDLceaaBOiO"
+      },
+      "artists": [
+        {
+          "name": "P\u00e9ricles",
+          "url": "https://open.spotify.com/artist/6gEzJZrbm0F4ihvE9iXR9z"
+        },
+        {
+          "name": "Ferrugem",
+          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
+        }
+      ],
+      "duration_ms": 213642,
+      "name": "Eu Te Avisei - Ao Vivo",
+      "url": "https://open.spotify.com/track/3rPgtoLE8ICvHObGufZeAf"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Sorriso Eu Gosto no Pagode Vol. 4 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6sfAVgf8GREbNyy9U2Nq6S"
+      },
+      "artists": [
+        {
+          "name": "Sorriso Maroto",
+          "url": "https://open.spotify.com/artist/1fUSLFr4WUBx7joEcGwpvG"
+        },
+        {
+          "name": "Alexandre Pires",
+          "url": "https://open.spotify.com/artist/0Rrl4hJQjRAbGtiEwAqS5N"
+        }
+      ],
+      "duration_ms": 199666,
+      "name": "M\u00e1gica - Ao Vivo",
+      "url": "https://open.spotify.com/track/7407rQPG4LsLaKptqRVOgI"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Pixote nas Alturas",
+        "url": "https://open.spotify.com/album/2nrEnTyvU4N7yhTIsSxcCd"
+      },
+      "artists": [
+        {
+          "name": "Pixote",
+          "url": "https://open.spotify.com/artist/0ciLF0bOuu2BhqzCEZgHoB"
+        }
+      ],
+      "duration_ms": 193034,
+      "name": "Primeira Noite",
+      "url": "https://open.spotify.com/track/52hiDRn42Oe7bJBYxEMBdg"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Bem Black, Vol. 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4WzFod8bW24yssK1z5Aadt"
+      },
+      "artists": [
+        {
+          "name": "Thiaguinho",
+          "url": "https://open.spotify.com/artist/1vppDmG3i5sXf3DJzrK4T1"
+        }
+      ],
+      "duration_ms": 144212,
+      "name": "Ai, ai, ai amor - Ao Vivo",
+      "url": "https://open.spotify.com/track/6nyL6UuPLjx7DOsLxHcVBn"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Havaianas",
+        "url": "https://open.spotify.com/album/3DBwf2gEqn3kbiORqRnfel"
+      },
+      "artists": [
+        {
+          "name": "Som de Faculdade",
+          "url": "https://open.spotify.com/artist/4Ucv2hBE3WtFc1gScBt29n"
+        },
+        {
+          "name": "Ferrugem",
+          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
+        }
+      ],
+      "duration_ms": 169390,
+      "name": "Havaianas",
+      "url": "https://open.spotify.com/track/6UhyOKAi2V34FD87MKaJ5Y"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Do Meu Jeito (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0CyqKFlqVRUrcsHmm0bQKM"
+      },
+      "artists": [
+        {
+          "name": "Thais Macedo",
+          "url": "https://open.spotify.com/artist/6UwezAoo5IVh7Ned3j5eVP"
+        }
+      ],
+      "duration_ms": 302549,
+      "name": "Carta Branca / Tr\u00eas Palavras / Nem Pensar - Ao Vivo",
+      "url": "https://open.spotify.com/track/3ogXYZ71jgO9hxfhIkfkDp"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Vivo de Samba (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3bOb9AgC18XHB2kpoSMR6B"
+      },
+      "artists": [
+        {
+          "name": "BG",
+          "url": "https://open.spotify.com/artist/1z87T3GgfHTjKxQ6QYAtU9"
+        },
+        {
+          "name": "Ferrugem",
+          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
+        }
+      ],
+      "duration_ms": 161880,
+      "name": "N\u00e3o Terminou Direito - Ao Vivo",
+      "url": "https://open.spotify.com/track/3eqggEKbbnLsF3QqxXOLZL"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Turma Futebol Clube (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3ZmRTjqaGivNEQuJe4LUS9"
+      },
+      "artists": [
+        {
+          "name": "Turma do Pagode",
+          "url": "https://open.spotify.com/artist/5JG9GISYjRLQUJMH2C6iJ5"
+        },
+        {
+          "name": "Grupo Menos \u00c9 Mais",
+          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+        }
+      ],
+      "duration_ms": 159360,
+      "name": "Investigador (Sem Cora\u00e7\u00e3o) - Ao Vivo",
+      "url": "https://open.spotify.com/track/57ciQ1tPUO22KqFQPXMEBC"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Amantes (Ao Vivo)",
+        "url": "https://open.spotify.com/album/06piHT5uMWn7LT1CDWg0n4"
+      },
+      "artists": [
+        {
+          "name": "Thiago Soares",
+          "url": "https://open.spotify.com/artist/4zIE7LEe6kABBDLHLzAS4D"
+        }
+      ],
+      "duration_ms": 219466,
+      "name": "Amantes - Ao Vivo",
+      "url": "https://open.spotify.com/track/1YcaW1jBsTb6eUn9olYtOS"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Flor de Outono",
+        "url": "https://open.spotify.com/album/2WHm6mmrvcvDUiKO0rDxVa"
+      },
+      "artists": [
+        {
+          "name": "Mannda Lym",
+          "url": "https://open.spotify.com/artist/78WvOgIBo2emAnJLbv7nXO"
+        }
+      ],
+      "duration_ms": 204778,
+      "name": "Flor de Outono",
+      "url": "https://open.spotify.com/track/1NICkBhL65azIB5oUTJ9u4"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Seu Sil\u00eancio (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2732ObRVAfXUNtCVaJ6tHB"
       },
       "artists": [
         {
@@ -360,611 +808,123 @@
           "url": "https://open.spotify.com/artist/2uSwBbWqsXgoMYQjynmwQ7"
         },
         {
-          "name": "Tony Salles",
-          "url": "https://open.spotify.com/artist/65wb6r9GvL7JUySeWfDD9q"
+          "name": "Vitinho",
+          "url": "https://open.spotify.com/artist/09djLPsTydbIFC9duW5mQp"
         }
       ],
-      "duration_ms": 180693,
-      "name": "Pulseirinha Vip - Ao Vivo",
-      "url": "https://open.spotify.com/track/3sh9WH8gmlUimZdak31IVE"
+      "duration_ms": 178496,
+      "name": "Seu Sil\u00eancio - Ao Vivo",
+      "url": "https://open.spotify.com/track/4yPDBpquwcjgviJ2vLnirV"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Mixturadin 3 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3EdYWax248PUzYVSdVCgZI"
+        "name": "No Meio do Processo",
+        "url": "https://open.spotify.com/album/1lM2pKPO7cbgrFS5wRMbyj"
       },
       "artists": [
         {
-          "name": "Turma do Pagode",
-          "url": "https://open.spotify.com/artist/5JG9GISYjRLQUJMH2C6iJ5"
-        },
+          "name": "Pixote",
+          "url": "https://open.spotify.com/artist/0ciLF0bOuu2BhqzCEZgHoB"
+        }
+      ],
+      "duration_ms": 186695,
+      "name": "No Meio do Processo",
+      "url": "https://open.spotify.com/track/6pw2ei7ObjKYvV52Dgf48g"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Do Ch\u00e3o Ao C\u00e9u (Ao Vivo / Vol.01)",
+        "url": "https://open.spotify.com/album/2RxqW4jGru8j1UuYxqPp85"
+      },
+      "artists": [
+        {
+          "name": "Fabinho",
+          "url": "https://open.spotify.com/artist/7p47atayUept3xqqBbVXlN"
+        }
+      ],
+      "duration_ms": 170112,
+      "name": "Ainda Tem Amor - Ao Vivo",
+      "url": "https://open.spotify.com/track/4W58gvjnIRde6IsoKLZRTw"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "CONTE\u00daDO SENS\u00cdVEL",
+        "url": "https://open.spotify.com/album/436SYZgdUkwR3fJoFqp4rt"
+      },
+      "artists": [
         {
           "name": "Dilsinho",
           "url": "https://open.spotify.com/artist/4NUePmzDvCYqilXBFa91Hg"
+        }
+      ],
+      "duration_ms": 183327,
+      "name": "Ama Essa Mulher Direito",
+      "url": "https://open.spotify.com/track/5WCaRoBQ5IAQYu3FKA5eTq"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Secreto (Ao Vivo / Parte 1)",
+        "url": "https://open.spotify.com/album/5csnFPSiwZzwQP9JpVPwif"
+      },
+      "artists": [
+        {
+          "name": "Bruno Diegues",
+          "url": "https://open.spotify.com/artist/77BRZxLjoqGGTrra6Sx8uP"
+        },
+        {
+          "name": "Sorriso Maroto",
+          "url": "https://open.spotify.com/artist/1fUSLFr4WUBx7joEcGwpvG"
+        }
+      ],
+      "duration_ms": 165161,
+      "name": "Click - Ao Vivo",
+      "url": "https://open.spotify.com/track/3K6P6v7oqbjJCrZEoFd3is"
+    },
+    {
+      "added_at": "2026-12-02 12:17:56",
+      "album": {
+        "name": "Recente Demais (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6ubhnTDyttcykBUW89nOPD"
+      },
+      "artists": [
+        {
+          "name": "Marvvila",
+          "url": "https://open.spotify.com/artist/0pC5o5Jo4P8uNn2SSNmpXz"
         },
         {
           "name": "Kamisa 10",
           "url": "https://open.spotify.com/artist/39VceBo0jXir85LCeAmAIs"
         }
       ],
-      "duration_ms": 235312,
-      "name": "Suposto Namorado - Ao Vivo",
-      "url": "https://open.spotify.com/track/2U3oR7BF3c1qKdm2G4RY2Y"
+      "duration_ms": 174614,
+      "name": "Recente Demais - Ao Vivo",
+      "url": "https://open.spotify.com/track/77kob7tATBRaf2BLy6OxCk"
     },
     {
-      "added_at": "2025-12-03 12:15:49",
+      "added_at": "2026-12-02 12:17:56",
       "album": {
-        "name": "Minhas Andan\u00e7as",
-        "url": "https://open.spotify.com/album/3yPJ9jMG3NUaCYKPsfrGNL"
+        "name": "Ivete Clareou (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4z5f87eXmibtf2VKzGbQZW"
       },
       "artists": [
         {
-          "name": "Cleber Augusto",
-          "url": "https://open.spotify.com/artist/4zH4meR9JXGrpwJx0v8BVh"
+          "name": "Ivete Sangalo",
+          "url": "https://open.spotify.com/artist/7dzq55YG3wjViqexDwiycQ"
         },
         {
           "name": "P\u00e9ricles",
           "url": "https://open.spotify.com/artist/6gEzJZrbm0F4ihvE9iXR9z"
         }
       ],
-      "duration_ms": 217900,
-      "name": "Im\u00e3",
-      "url": "https://open.spotify.com/track/3kjg24Ovz5BfTbOvIHrFDL"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Ao Vivo em Bras\u00edlia, Vol. 1",
-        "url": "https://open.spotify.com/album/02U19KFr1JisFjQWYLhk7B"
-      },
-      "artists": [
-        {
-          "name": "Kamisa 10",
-          "url": "https://open.spotify.com/artist/39VceBo0jXir85LCeAmAIs"
-        },
-        {
-          "name": "Ferrugem",
-          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
-        }
-      ],
-      "duration_ms": 163637,
-      "name": "Na Mesma L\u00edngua - Ao Vivo",
-      "url": "https://open.spotify.com/track/7nMH8Vv9XSBO7WvDvFdK7r"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "A Noite Toda (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5RBwe7r1H6U90GwFUNAxzi"
-      },
-      "artists": [
-        {
-          "name": "Vitinho",
-          "url": "https://open.spotify.com/artist/09djLPsTydbIFC9duW5mQp"
-        },
-        {
-          "name": "Mc Don Juan",
-          "url": "https://open.spotify.com/artist/7Lmrb6KcIzfkmgbtokjsAL"
-        }
-      ],
-      "duration_ms": 194258,
-      "name": "A Noite Toda - Ao Vivo",
-      "url": "https://open.spotify.com/track/4mCvVX5Ar2myHEX1cgEtam"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Mania Especial: Milthinho, Vol. 2",
-        "url": "https://open.spotify.com/album/2rsRFJB28YPlvYm1LDZmtF"
-      },
-      "artists": [
-        {
-          "name": "Milthinho",
-          "url": "https://open.spotify.com/artist/44MnHK78EcZw23nzqY1vFp"
-        },
-        {
-          "name": "Mania do Brasil",
-          "url": "https://open.spotify.com/artist/7qX0K6BkuG9e9Hio2tWcE8"
-        }
-      ],
-      "duration_ms": 224722,
-      "name": "Maior Barato",
-      "url": "https://open.spotify.com/track/5xrOwoxaAKovm3FcbbMQ0s"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Pagonejo B\u00e3o - Vol. 02 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/7c9JFzc1kixcgEajic0Rsn"
-      },
-      "artists": [
-        {
-          "name": "Alexandre Pires",
-          "url": "https://open.spotify.com/artist/0Rrl4hJQjRAbGtiEwAqS5N"
-        },
-        {
-          "name": "Lauana Prado",
-          "url": "https://open.spotify.com/artist/6TYimByryGphZCtwYopH0y"
-        }
-      ],
-      "duration_ms": 189500,
-      "name": "De Ex Pra Ex - Ao Vivo",
-      "url": "https://open.spotify.com/track/4oc28L9dSyeJdXW4cgYYR2"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "T\u00e1 na Mente e no Cora\u00e7\u00e3o, Vol. 1 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/34Ilqrh75FZDk2T3p3bPvm"
-      },
-      "artists": [
-        {
-          "name": "T\u00e1 Na Mente",
-          "url": "https://open.spotify.com/artist/1x7Y5zQOvhROVPgy73689r"
-        },
-        {
-          "name": "Rony Lucio",
-          "url": "https://open.spotify.com/artist/1vTOFf3Fkf6ElO9P1oBuCm"
-        },
-        {
-          "name": "Marvvila",
-          "url": "https://open.spotify.com/artist/0pC5o5Jo4P8uNn2SSNmpXz"
-        }
-      ],
-      "duration_ms": 235929,
-      "name": "\u00c1udio Acelerado - Ao Vivo",
-      "url": "https://open.spotify.com/track/0FF7EHx7ECkRo3sUVYyrNV"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Pagode do Diferent\u00e3o 2 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2A5gjIozPAntj0PypxxUD2"
-      },
-      "artists": [
-        {
-          "name": "Dilsinho",
-          "url": "https://open.spotify.com/artist/4NUePmzDvCYqilXBFa91Hg"
-        }
-      ],
-      "duration_ms": 157397,
-      "name": "Tortura - Ao Vivo",
-      "url": "https://open.spotify.com/track/0CR7xCXgBdErtTS68LtW5e"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "N\u00e3o Te Mere\u00e7o",
-        "url": "https://open.spotify.com/album/1ULFpp9CJG4LBi5VlwbyzK"
-      },
-      "artists": [
-        {
-          "name": "Vitinho",
-          "url": "https://open.spotify.com/artist/09djLPsTydbIFC9duW5mQp"
-        }
-      ],
-      "duration_ms": 219357,
-      "name": "N\u00e3o Te Mere\u00e7o",
-      "url": "https://open.spotify.com/track/1jjpREr7VVD0z1EOyXQNaz"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Mais Uma Noite (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6QVC5XuYxelhZI97xYsyNq"
-      },
-      "artists": [
-        {
-          "name": "Bruno Diegues",
-          "url": "https://open.spotify.com/artist/77BRZxLjoqGGTrra6Sx8uP"
-        },
-        {
-          "name": "Thiaguinho",
-          "url": "https://open.spotify.com/artist/1vppDmG3i5sXf3DJzrK4T1"
-        }
-      ],
-      "duration_ms": 191957,
-      "name": "Curva - Ao Vivo",
-      "url": "https://open.spotify.com/track/3y8K3fMJr5SHlnaJKnH1UR"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Obrigado Deus (Ao Vivo)",
-        "url": "https://open.spotify.com/album/25sAX6GQ3Vcs0FL7997U5T"
-      },
-      "artists": [
-        {
-          "name": "Pagode Restaura",
-          "url": "https://open.spotify.com/artist/57XFcSi83RxJN7TiOiIs5C"
-        }
-      ],
-      "duration_ms": 202562,
-      "name": "Obrigado Deus",
-      "url": "https://open.spotify.com/track/0UXOixWIeq56y2ClXOP7bW"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Revela\u00e7\u00e3o 30 Anos: O Nosso Samba Virou Religi\u00e3o!, Vol. 1 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/39pTNskJhORlMMPDTZY0oH"
-      },
-      "artists": [
-        {
-          "name": "Grupo Revela\u00e7\u00e3o",
-          "url": "https://open.spotify.com/artist/7yQrcdkLdBAkV7yY9fF2Hw"
-        }
-      ],
-      "duration_ms": 172767,
-      "name": "A Fila Anda - Ao Vivo",
-      "url": "https://open.spotify.com/track/47EEgS4GK27ZTSA82EmIWI"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Banjo E Bon\u00e9 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/02yzZwEiWu5iGYoLDFyFVd"
-      },
-      "artists": [
-        {
-          "name": "Thiaguinho",
-          "url": "https://open.spotify.com/artist/1vppDmG3i5sXf3DJzrK4T1"
-        }
-      ],
-      "duration_ms": 229131,
-      "name": "Banjo E Bon\u00e9 - Ao Vivo",
-      "url": "https://open.spotify.com/track/3n9qVrN5kbErDCj51tJvEE"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "S\u00f3 VVamo Sunset (Ao Vivo)",
-        "url": "https://open.spotify.com/album/552JgFjFaUfcDdx8Kx4SdN"
-      },
-      "artists": [
-        {
-          "name": "Marvvila",
-          "url": "https://open.spotify.com/artist/0pC5o5Jo4P8uNn2SSNmpXz"
-        },
-        {
-          "name": "Ayla",
-          "url": "https://open.spotify.com/artist/4LAIEyVpU7BhGGdXIRvbLe"
-        },
-        {
-          "name": "Mannda Lym",
-          "url": "https://open.spotify.com/artist/78WvOgIBo2emAnJLbv7nXO"
-        }
-      ],
-      "duration_ms": 284379,
-      "name": "Nike e Shortinho / Desencana - Ao Vivo",
-      "url": "https://open.spotify.com/track/2l1fgtVMhwKdmkbhOc9ySl"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Pagode no Parque",
-        "url": "https://open.spotify.com/album/2IUjvCKoyjjQR3K94JE3MF"
-      },
-      "artists": [
-        {
-          "name": "Grupo Benzadeus",
-          "url": "https://open.spotify.com/artist/66aYJzbeqXd9LyYc1qppzy"
-        }
-      ],
-      "duration_ms": 167925,
-      "name": "Fiz Quase Tudo - Ao Vivo",
-      "url": "https://open.spotify.com/track/5b8XSUjHxvoJpZz0eZlHoa"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Minhas Andan\u00e7as",
-        "url": "https://open.spotify.com/album/3yPJ9jMG3NUaCYKPsfrGNL"
-      },
-      "artists": [
-        {
-          "name": "Cleber Augusto",
-          "url": "https://open.spotify.com/artist/4zH4meR9JXGrpwJx0v8BVh"
-        },
-        {
-          "name": "Ferrugem",
-          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
-        }
-      ],
-      "duration_ms": 273843,
-      "name": "Falso Her\u00f3i",
-      "url": "https://open.spotify.com/track/1bmvdEz3pszPxIuCfofLvL"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Amor ou Ressentimento",
-        "url": "https://open.spotify.com/album/2X2OyxL5P0wBToVT29irgF"
-      },
-      "artists": [
-        {
-          "name": "Mannda Lym",
-          "url": "https://open.spotify.com/artist/78WvOgIBo2emAnJLbv7nXO"
-        }
-      ],
-      "duration_ms": 151048,
-      "name": "Amor ou Ressentimento",
-      "url": "https://open.spotify.com/track/4FRk1wmtB9JfFey0xEpNM9"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Ao Vivo em Bras\u00edlia, Vol. 1",
-        "url": "https://open.spotify.com/album/02U19KFr1JisFjQWYLhk7B"
-      },
-      "artists": [
-        {
-          "name": "Kamisa 10",
-          "url": "https://open.spotify.com/artist/39VceBo0jXir85LCeAmAIs"
-        },
-        {
-          "name": "Grupo Menos \u00c9 Mais",
-          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-        }
-      ],
-      "duration_ms": 146186,
-      "name": "Voc\u00ea \u00e9 Meu M\u00f4 - Ao Vivo",
-      "url": "https://open.spotify.com/track/42zNChmGeInCxnuFS3HQps"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Pagodyando nas Alturas Vol. 01 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0c9LmbBceBgx8thG1QUZ1u"
-      },
-      "artists": [
-        {
-          "name": "Yan",
-          "url": "https://open.spotify.com/artist/7nVA7u9N6fIcxxTXJDl4hq"
-        }
-      ],
-      "duration_ms": 146144,
-      "name": "Foca na Gente - Ao Vivo",
-      "url": "https://open.spotify.com/track/6XmZJrCxwz2GDTRGe8kz0i"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Papel de Ot\u00e1rio",
-        "url": "https://open.spotify.com/album/49YIhCVfyKRjPYgFJTeoZI"
-      },
-      "artists": [
-        {
-          "name": "Grupo Benzadeus",
-          "url": "https://open.spotify.com/artist/66aYJzbeqXd9LyYc1qppzy"
-        },
-        {
-          "name": "Milthinho",
-          "url": "https://open.spotify.com/artist/44MnHK78EcZw23nzqY1vFp"
-        }
-      ],
-      "duration_ms": 150623,
-      "name": "Papel de Ot\u00e1rio",
-      "url": "https://open.spotify.com/track/10TooKY9p8e0Pget0v26lo"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Mais Uma Noite (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6QVC5XuYxelhZI97xYsyNq"
-      },
-      "artists": [
-        {
-          "name": "Bruno Diegues",
-          "url": "https://open.spotify.com/artist/77BRZxLjoqGGTrra6Sx8uP"
-        },
-        {
-          "name": "Grupo Menos \u00c9 Mais",
-          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-        }
-      ],
-      "duration_ms": 186026,
-      "name": "A Cara Do Problema - Ao Vivo",
-      "url": "https://open.spotify.com/track/1cdckc07NhPDAcDz1De5mJ"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Pagode no Parque",
-        "url": "https://open.spotify.com/album/2IUjvCKoyjjQR3K94JE3MF"
-      },
-      "artists": [
-        {
-          "name": "Grupo Benzadeus",
-          "url": "https://open.spotify.com/artist/66aYJzbeqXd9LyYc1qppzy"
-        }
-      ],
-      "duration_ms": 294728,
-      "name": "Um Amor Gigante / Faz Falta - Ao Vivo",
-      "url": "https://open.spotify.com/track/3iB3dA4XnehcvVZWlabjva"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Deu M\u00f3 Love (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0fmArF0w2Er2iyCB6WwgUw"
-      },
-      "artists": [
-        {
-          "name": "Grupo Doze por Oito",
-          "url": "https://open.spotify.com/artist/4OV4NRRx75QfGAA2AUvG0q"
-        },
-        {
-          "name": "Grupo Benzadeus",
-          "url": "https://open.spotify.com/artist/66aYJzbeqXd9LyYc1qppzy"
-        }
-      ],
-      "duration_ms": 159658,
-      "name": "Homem de Sorte - Ao Vivo",
-      "url": "https://open.spotify.com/track/2FjFRumfvPuebJr1HuTFUh"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "T\u00f4 Em Outro Momento (Ao vivo)",
-        "url": "https://open.spotify.com/album/20ub4kpA4BoWdB8hC40Bq5"
-      },
-      "artists": [
-        {
-          "name": "Grupo Clareou",
-          "url": "https://open.spotify.com/artist/0Jpjc7Fc84inIqLhOvBU1Q"
-        },
-        {
-          "name": "Mr. Dan",
-          "url": "https://open.spotify.com/artist/0tEbPIVxu2YOmZXOWAkJ52"
-        }
-      ],
-      "duration_ms": 211950,
-      "name": "T\u00f4 Em Outro Momento - Ao Vivo",
-      "url": "https://open.spotify.com/track/2tqA0XMa8Caiu3051oki76"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Sunset (Ao Vivo / Vol.2)",
-        "url": "https://open.spotify.com/album/0zAbaQQgbaGoAyUtT1rvvo"
-      },
-      "artists": [
-        {
-          "name": "Doce Encontro",
-          "url": "https://open.spotify.com/artist/1PJUNmhJf3lfQx2mxxQTg4"
-        }
-      ],
-      "duration_ms": 190208,
-      "name": "Roubada - Ao Vivo",
-      "url": "https://open.spotify.com/track/1UlAw2UD38ufgp9IHzbZ0q"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Tomando Coragem",
-        "url": "https://open.spotify.com/album/0VvLmV2wk6OPiP4nIFq8S9"
-      },
-      "artists": [
-        {
-          "name": "Renan Oliveira",
-          "url": "https://open.spotify.com/artist/19u9kLKs9e7GebW6GmhtVm"
-        }
-      ],
-      "duration_ms": 167096,
-      "name": "Tomando Coragem",
-      "url": "https://open.spotify.com/track/2bdFsHwkpmJTD588l2WiUL"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Mixturadin 3 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3EdYWax248PUzYVSdVCgZI"
-      },
-      "artists": [
-        {
-          "name": "Turma do Pagode",
-          "url": "https://open.spotify.com/artist/5JG9GISYjRLQUJMH2C6iJ5"
-        }
-      ],
-      "duration_ms": 177287,
-      "name": "Vergonha no Pagode - Ao Vivo",
-      "url": "https://open.spotify.com/track/2SItLs3xlJqj7qGsuRluzY"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Elixir",
-        "url": "https://open.spotify.com/album/5XAz2CGZR28YpdaJ9cvbpg"
-      },
-      "artists": [
-        {
-          "name": "Jorge Arag\u00e3o",
-          "url": "https://open.spotify.com/artist/2cAooeeHKk2UvzUgIxpS0y"
-        },
-        {
-          "name": "Thiaguinho",
-          "url": "https://open.spotify.com/artist/1vppDmG3i5sXf3DJzrK4T1"
-        }
-      ],
-      "duration_ms": 263838,
-      "name": "Elixir",
-      "url": "https://open.spotify.com/track/7uI3uYghcCTdPBYdr6qODT"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Pra Decidir (Os Caras Da Rua)",
-        "url": "https://open.spotify.com/album/1rfEA3P0h79oqpulZMK7KG"
-      },
-      "artists": [
-        {
-          "name": "FM O Dia",
-          "url": "https://open.spotify.com/artist/50WgAZQkWLb1jysnVRsZBJ"
-        },
-        {
-          "name": "Gamadinho",
-          "url": "https://open.spotify.com/artist/5midJ0agDR5PUU5QbBswDt"
-        },
-        {
-          "name": "Yan",
-          "url": "https://open.spotify.com/artist/7nVA7u9N6fIcxxTXJDl4hq"
-        },
-        {
-          "name": "Fabinho",
-          "url": "https://open.spotify.com/artist/7p47atayUept3xqqBbVXlN"
-        },
-        {
-          "name": "Caju Pra Baixo",
-          "url": "https://open.spotify.com/artist/4QXf68owEt4pbGAUeDaIfp"
-        },
-        {
-          "name": "Renan Oliveira",
-          "url": "https://open.spotify.com/artist/19u9kLKs9e7GebW6GmhtVm"
-        }
-      ],
-      "duration_ms": 172906,
-      "name": "Pra Decidir (Os Caras Da Rua)",
-      "url": "https://open.spotify.com/track/1puFSNhtsa9enn7SVe6oPU"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "Vagabundo de Sorte",
-        "url": "https://open.spotify.com/album/4vzFgH9GJ8lEbkHneEhIBu"
-      },
-      "artists": [
-        {
-          "name": "Gabrielzinho",
-          "url": "https://open.spotify.com/artist/0fqfWVF68BfV7RFPemHhDs"
-        },
-        {
-          "name": "Gamadinho",
-          "url": "https://open.spotify.com/artist/5midJ0agDR5PUU5QbBswDt"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "Vagabundo de Sorte",
-      "url": "https://open.spotify.com/track/2zoR8bSz5zEvJvfbNxqtTf"
-    },
-    {
-      "added_at": "2025-12-03 12:15:49",
-      "album": {
-        "name": "O Mundo Girou (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2KOVeWjd9LxDRLtroqf1Yp"
-      },
-      "artists": [
-        {
-          "name": "Robinho",
-          "url": "https://open.spotify.com/artist/0FKMbv813ULLLmjFPZ19wp"
-        }
-      ],
-      "duration_ms": 163733,
-      "name": "O Mundo Girou - Ao Vivo",
-      "url": "https://open.spotify.com/track/7iirmwNm5ZryOSXxw6Jj0r"
+      "duration_ms": 236361,
+      "name": "Por Inteiro - Ao Vivo",
+      "url": "https://open.spotify.com/track/1YxgQBYW4603XncYWcue0z"
     }
   ],
-  "unique_name": "O Melhor de Pagodeira 2025",
+  "unique_name": "O Melhor de Pagodeira 2026",
   "url": "https://open.spotify.com/playlist/37i9dQZF1DWXxlTjrCu8cE"
 }

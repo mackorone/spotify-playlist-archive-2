@@ -1237,6 +1237,32 @@
     },
     {
       "album": {
+        "name": "Decades",
+        "url": "https://open.spotify.com/album/2xaLroc02dCsHu9VHVFsSq"
+      },
+      "artists": [
+        {
+          "name": "Wilma Archer",
+          "url": "https://open.spotify.com/artist/0uo6UbyUYXbG4xBT7vBGSx"
+        },
+        {
+          "name": "Samuel T. Herring",
+          "url": "https://open.spotify.com/artist/6K4I1MPd7m8IztUdtrF4YU"
+        },
+        {
+          "name": "Laura Groves",
+          "url": "https://open.spotify.com/artist/680a4iDO5tGb0Mb3IIcrVz"
+        }
+      ],
+      "date_added": "2026-11-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 338306,
+      "name": "Decades",
+      "url": "https://open.spotify.com/track/5pkvcaSw5hDvccOLQKma4c"
+    },
+    {
+      "album": {
         "name": "Delete Ya",
         "url": "https://open.spotify.com/album/3UJpgWYwRE9ctZEBmHZeVK"
       },
@@ -1760,7 +1786,7 @@
       ],
       "date_added": "2021-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 198373,
       "name": "Fast Car",
       "url": "https://open.spotify.com/track/5j0CsCmOawMGWDHwZ148nI"

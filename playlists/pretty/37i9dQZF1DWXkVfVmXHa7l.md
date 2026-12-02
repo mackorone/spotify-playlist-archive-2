@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXkVfVmXHa7l.md) - [plain]
 
 > Music from Attack on Titan!  ©諫山創・講談社／「進撃の巨人」The Final Season製作委員会
 
-[Spotify](https://open.spotify.com/user/spotify) - 618,126 likes - 60 songs - 4 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 618,097 likes - 60 songs - 4 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXkVfVmXHa7l.md) - [plain]
 | 41 | [DOA](https://open.spotify.com/track/7Jvht2ZKSBpiKTYy7qj6qc) | [Sawano Hiroyuki](https://open.spotify.com/artist/0Riv2KnFcLZA3JSVryRg4y) | [TVアニメ「進撃の巨人」オリジナルサウンドトラック](https://open.spotify.com/album/0FV8hJPG7iVI9N3M24AFxR) | 3:26 |
 | 42 | [E・M・A](https://open.spotify.com/track/524mcPQCmbstTMxtErRH7I) | [Sawano Hiroyuki](https://open.spotify.com/artist/0Riv2KnFcLZA3JSVryRg4y) | [TVアニメ「進撃の巨人」オリジナルサウンドトラック](https://open.spotify.com/album/0FV8hJPG7iVI9N3M24AFxR) | 5:42 |
 | 43 | [Call your name](https://open.spotify.com/track/2CR7uFXc6cmk11oc0arZMM) | [Sawano Hiroyuki](https://open.spotify.com/artist/0Riv2KnFcLZA3JSVryRg4y) | [TVアニメ「進撃の巨人」オリジナルサウンドトラック](https://open.spotify.com/album/0FV8hJPG7iVI9N3M24AFxR) | 4:28 |
-| 44 | [美しき残酷な世界](https://open.spotify.com/track/1LmIptfyl5QZANQYxuwvhK) | [Yoko Hikasa](https://open.spotify.com/artist/432YeAgYRrioSdsY06F2CT) | [美しき残酷な世界【通常盤】\- EP](https://open.spotify.com/album/6dbozp9RiCuCGQGDDiGzU8) | 4:56 |
+| 44 | [美しき残酷な世界](https://open.spotify.com/track/1LmIptfyl5QZANQYxuwvhK) | [Yoko Hikasa](https://open.spotify.com/artist/432YeAgYRrioSdsY06F2CT) | [美しき残酷な世界](https://open.spotify.com/album/6dbozp9RiCuCGQGDDiGzU8) | 4:56 |
 | 45 | [立body機motion](https://open.spotify.com/track/6HG7w2A4u577FmztV7oIw5) | [Sawano Hiroyuki](https://open.spotify.com/artist/0Riv2KnFcLZA3JSVryRg4y) | [TVアニメ「進撃の巨人」オリジナルサウンドトラック](https://open.spotify.com/album/0FV8hJPG7iVI9N3M24AFxR) | 5:42 |
 | 46 | [自由の翼](https://open.spotify.com/track/0l6uRRIDPNw3OsmqCYkmvi) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [自由への進撃](https://open.spotify.com/album/31L6jyQkVDu1xdfXizvAc2) | 5:28 |
 | 47 | [Bauklötze](https://open.spotify.com/track/3M4ZPA9akOPJVnJnepcfb6) | [Sawano Hiroyuki](https://open.spotify.com/artist/0Riv2KnFcLZA3JSVryRg4y) | [TVアニメ「進撃の巨人」オリジナルサウンドトラック](https://open.spotify.com/album/0FV8hJPG7iVI9N3M24AFxR) | 3:56 |
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXkVfVmXHa7l.md) - [plain]
 | 59 | [自由の代償](https://open.spotify.com/track/2F44cjOVPs0Hod03KYF6KQ) | [Linked Horizon](https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO) | [進撃の軌跡](https://open.spotify.com/album/5FDJ6OYeCiAvGzNyVyPSMt) | 5:49 |
 | 60 | [theDOGS](https://open.spotify.com/track/7oexMVSCaD9l35CAliJT4w) | [Sawano Hiroyuki](https://open.spotify.com/artist/0Riv2KnFcLZA3JSVryRg4y) | [劇場版「進撃の巨人」後編～自由の翼～エンディングテーマ theDOGS produced by 澤野弘之](https://open.spotify.com/album/65i8TQtZ3KB2xpwe90FKRV) | 4:35 |
 
-Snapshot ID: `AAAAACvKzJQcQbF9sIMJ8+D2vhWwY1HL`
+Snapshot ID: `AAAAAICVZJBh8Qh1Zbc+vWsHmek4lEku`

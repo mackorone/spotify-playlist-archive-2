@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSvKsRPPnv5o.md) - [plain]
 
 > Holdin' it down for the westside\. Cover: Mark Lux
 
-[Spotify](https://open.spotify.com/user/spotify) - 750,433 likes - 104 songs - 4 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 750,313 likes - 104 songs - 4 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -113,4 +113,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSvKsRPPnv5o.md) - [plain]
 | 103 | [Straight Slidin](https://open.spotify.com/track/3VHfKwyuSd1SOqJmkFgZ1r) | [Dody6](https://open.spotify.com/artist/4VHa48wXlsDA2vWfgIi7cX), [Fenix Flexin](https://open.spotify.com/artist/63GIj2yhFvX1Bzphb9JgVb), [Dj Flippp](https://open.spotify.com/artist/4MyJFvr1LOniuQPUcqa0aw) | [Who is Dody6?](https://open.spotify.com/album/4CTE4Jnr9RY6y9qsdI6ZUz) | 2:06 |
 | 104 | [All That](https://open.spotify.com/track/4UTHol8qqLAJrdzNYgZwDA) | [Ab\-Soul](https://open.spotify.com/artist/0g9vAlRPK9Gt3FKCekk4TW), [JasonMartin](https://open.spotify.com/artist/0399oiMcmbOzzsYQDNYqxn), [Thirsty P](https://open.spotify.com/artist/4nOxgd1o86NLuiVwYQ9qMx) | [All That](https://open.spotify.com/album/0LPNDHInvkvdxtnUL0XMn2) | 3:01 |
 
-Snapshot ID: `AAAAAHGyuEAagFY0I8ISHvbl2erXWdCe`
+Snapshot ID: `AAAAALVTGjhPXQbpxF6pZ1ET6J4SOQCm`

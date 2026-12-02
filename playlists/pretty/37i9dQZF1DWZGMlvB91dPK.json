@@ -1,12 +1,12 @@
 {
   "description": "D\u00e9couvrez la programmation du BISE Festival 2026.",
-  "num_followers": 4155,
+  "num_followers": 4157,
   "original_name": "BISE Festival 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADBZ1N8Be/+uUfyQy6BqEi8xCIrZ",
+  "snapshot_id": "AAAAAE39W8dNR61dcIaqqzDyzbLWwVtY",
   "tracks": [
     {
       "added_at": "2025-11-20 17:00:08",
@@ -135,22 +135,6 @@
     {
       "added_at": "2025-11-20 17:00:08",
       "album": {
-        "name": "FOMO",
-        "url": "https://open.spotify.com/album/7ClcoIV2o4GIl0c416lj97"
-      },
-      "artists": [
-        {
-          "name": "Juste Shani",
-          "url": "https://open.spotify.com/artist/5eATUoLTafitqpoDRpRbwR"
-        }
-      ],
-      "duration_ms": 186857,
-      "name": "FOMO",
-      "url": "https://open.spotify.com/track/2RZD1FSRfzrXyBNTuzAznH"
-    },
-    {
-      "added_at": "2025-11-20 17:00:08",
-      "album": {
         "name": "25 EUROS",
         "url": "https://open.spotify.com/album/162WefLM0ISqUY9rB6HwcG"
       },
@@ -163,6 +147,22 @@
       "duration_ms": 124126,
       "name": "25 EUROS",
       "url": "https://open.spotify.com/track/7CuqqjkW4d0BDelI7bpofl"
+    },
+    {
+      "added_at": "2025-11-20 17:00:08",
+      "album": {
+        "name": "FOMO",
+        "url": "https://open.spotify.com/album/7ClcoIV2o4GIl0c416lj97"
+      },
+      "artists": [
+        {
+          "name": "Juste Shani",
+          "url": "https://open.spotify.com/artist/5eATUoLTafitqpoDRpRbwR"
+        }
+      ],
+      "duration_ms": 186857,
+      "name": "FOMO",
+      "url": "https://open.spotify.com/track/2RZD1FSRfzrXyBNTuzAznH"
     },
     {
       "added_at": "2025-11-20 17:00:08",
@@ -363,22 +363,6 @@
     {
       "added_at": "2025-11-20 17:00:08",
       "album": {
-        "name": "Flou",
-        "url": "https://open.spotify.com/album/7JavIhWOxHvoD6C1DDJ1Ro"
-      },
-      "artists": [
-        {
-          "name": "Elena Copsi",
-          "url": "https://open.spotify.com/artist/5YafOG1cCGaf4dpzCNVPXm"
-        }
-      ],
-      "duration_ms": 141998,
-      "name": "Flou",
-      "url": "https://open.spotify.com/track/30tWzwvW86eJJ6qZvApsFF"
-    },
-    {
-      "added_at": "2025-11-20 17:00:08",
-      "album": {
         "name": "ROOM",
         "url": "https://open.spotify.com/album/0FUP2OMRQaOkdKv5zCpFWC"
       },
@@ -391,6 +375,22 @@
       "duration_ms": 306128,
       "name": "GROUND",
       "url": "https://open.spotify.com/track/0zve65Kt1H8j1Uslli8Qxp"
+    },
+    {
+      "added_at": "2025-11-20 17:00:08",
+      "album": {
+        "name": "Flou",
+        "url": "https://open.spotify.com/album/7JavIhWOxHvoD6C1DDJ1Ro"
+      },
+      "artists": [
+        {
+          "name": "Elena Copsi",
+          "url": "https://open.spotify.com/artist/5YafOG1cCGaf4dpzCNVPXm"
+        }
+      ],
+      "duration_ms": 141998,
+      "name": "Flou",
+      "url": "https://open.spotify.com/track/30tWzwvW86eJJ6qZvApsFF"
     },
     {
       "added_at": "2025-11-20 17:00:08",
@@ -443,22 +443,6 @@
     {
       "added_at": "2025-11-20 17:00:08",
       "album": {
-        "name": "What Can I Test ?",
-        "url": "https://open.spotify.com/album/3TGvhuKoZCVJaNc1rkjI3D"
-      },
-      "artists": [
-        {
-          "name": "IPPON",
-          "url": "https://open.spotify.com/artist/5NxzmGijsQRL1Dq68AAbCB"
-        }
-      ],
-      "duration_ms": 224687,
-      "name": "Rocket",
-      "url": "https://open.spotify.com/track/1oYlRlMq5njbUH7Pmx06Sg"
-    },
-    {
-      "added_at": "2025-11-20 17:00:08",
-      "album": {
         "name": "ROOM",
         "url": "https://open.spotify.com/album/0FUP2OMRQaOkdKv5zCpFWC"
       },
@@ -471,6 +455,22 @@
       "duration_ms": 375893,
       "name": "SHAKE",
       "url": "https://open.spotify.com/track/61VTG6BfF8TI9g869Udwv8"
+    },
+    {
+      "added_at": "2025-11-20 17:00:08",
+      "album": {
+        "name": "What Can I Test ?",
+        "url": "https://open.spotify.com/album/3TGvhuKoZCVJaNc1rkjI3D"
+      },
+      "artists": [
+        {
+          "name": "IPPON",
+          "url": "https://open.spotify.com/artist/5NxzmGijsQRL1Dq68AAbCB"
+        }
+      ],
+      "duration_ms": 224687,
+      "name": "Rocket",
+      "url": "https://open.spotify.com/track/1oYlRlMq5njbUH7Pmx06Sg"
     },
     {
       "added_at": "2025-11-20 17:00:08",

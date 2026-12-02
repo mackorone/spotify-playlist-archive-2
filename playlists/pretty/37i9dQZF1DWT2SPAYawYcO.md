@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 
 > Brand new music from Northlane, Travis Scott, Chase Atlantic, Bella Kay, Becca Hatch + more
 
-[Spotify](https://open.spotify.com/user/spotify) - 463,969 likes - 93 songs - 5 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 463,940 likes - 93 songs - 5 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -102,4 +102,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 | 92 | [BRADY BUNCH \(feat\. Buddyy, Teejayx6, Scatz, Puablo15 & Mg Sleepy\)](https://open.spotify.com/track/0eDQR2YtHZY7We17FXt0YW) | [BabyTron](https://open.spotify.com/artist/0sKsReKseslDlhxmbN6wLk), [Ralfy the Plug](https://open.spotify.com/artist/1yI0tX9OnfOx9siPj8KNOO), [Certified Trapper](https://open.spotify.com/artist/7gABnNCiNJBaT8KkaHGK13), [BLP KOSHER](https://open.spotify.com/artist/6w60ExNMjs0gd4ioh7GMRI), [Buddyy](https://open.spotify.com/artist/0K8HkQGJc97iVMsaM6GIpI), [Teejayx6](https://open.spotify.com/artist/5jGqKmL1iBtlEb3LZovw8Y), [Scatz](https://open.spotify.com/artist/4nBb9lk9Psv6m7NtEJnf7b), [Puablo15](https://open.spotify.com/artist/6aYmW6H9JysEbwMavsgODM), [Mg Sleepy](https://open.spotify.com/artist/4Lf9xLId6Ho8TdXSmhllxW) | [BRADY BUNCH \(feat\. Buddyy, Teejayx6, Scatz, Puablo15 & Mg Sleepy\)](https://open.spotify.com/album/49yfSN10BOCwiy7wtjREpT) | 5:25 |
 | 93 | [Curvature](https://open.spotify.com/track/6NeXiHWEiP4tuxr91djA8T) | [Intermood](https://open.spotify.com/artist/3fVymmv8Ji98xsEJlBZxNG) | [Curvature](https://open.spotify.com/album/1C9QZNc7TFr0mXZJ9HjCFK) | 5:19 |
 
-Snapshot ID: `AAAAABZzPZCaIe/D7zyP6gm8i7Vr3Stc`
+Snapshot ID: `AAAAAIA6e/25eC4o8VcFc5f/Am+6Br2S`

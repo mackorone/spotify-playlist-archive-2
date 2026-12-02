@@ -6445,24 +6445,6 @@
     },
     {
       "album": {
-        "name": "\u30d0\u30f3\u30c9\u30ea\uff01 \u30ac\u30fc\u30eb\u30ba\u30d0\u30f3\u30c9\u30d1\u30fc\u30c6\u30a3\uff01 \u30ab\u30d0\u30fc\u30b3\u30ec\u30af\u30b7\u30e7\u30f3Vol.10",
-        "url": "https://open.spotify.com/album/5dTXdRw5PSYXPwlJYitry4"
-      },
-      "artists": [
-        {
-          "name": "Morfonica",
-          "url": "https://open.spotify.com/artist/12BquJvJVg8XFRB3M90MmJ"
-        }
-      ],
-      "date_added": "2025-12-04",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 250800,
-      "name": "again (Cover)",
-      "url": "https://open.spotify.com/track/2VpDDQnJx8LLc72IubjJYI"
-    },
-    {
-      "album": {
         "name": "Slime Season",
         "url": "https://open.spotify.com/album/3KSeRpEslZsZGRnJHe5nXt"
       },
@@ -6482,6 +6464,24 @@
       "duration_ms": 177120,
       "name": "Again (feat. Gucci Mane)",
       "url": "https://open.spotify.com/track/59arK2KUTpNWYavlhY8EpL"
+    },
+    {
+      "album": {
+        "name": "\u30d0\u30f3\u30c9\u30ea\uff01 \u30ac\u30fc\u30eb\u30ba\u30d0\u30f3\u30c9\u30d1\u30fc\u30c6\u30a3\uff01 \u30ab\u30d0\u30fc\u30b3\u30ec\u30af\u30b7\u30e7\u30f3Vol.10",
+        "url": "https://open.spotify.com/album/5dTXdRw5PSYXPwlJYitry4"
+      },
+      "artists": [
+        {
+          "name": "Morfonica",
+          "url": "https://open.spotify.com/artist/12BquJvJVg8XFRB3M90MmJ"
+        }
+      ],
+      "date_added": "2025-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250800,
+      "name": "again - Cover",
+      "url": "https://open.spotify.com/track/2VpDDQnJx8LLc72IubjJYI"
     },
     {
       "album": {
@@ -18336,6 +18336,24 @@
       "duration_ms": 257480,
       "name": "Blue Chrismas",
       "url": "https://open.spotify.com/track/23MlNUTpQ392yr2tGREOhl"
+    },
+    {
+      "album": {
+        "name": "Elvis' Christmas Album",
+        "url": "https://open.spotify.com/album/6zk4RKl6JFlgLCV4Z7DQ7N"
+      },
+      "artists": [
+        {
+          "name": "Elvis Presley",
+          "url": "https://open.spotify.com/artist/43ZHCT0cAZBISjO8DG9PnE"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130234,
+      "name": "Blue Christmas",
+      "url": "https://open.spotify.com/track/3QiAAp20rPC3dcAtKtMaqQ"
     },
     {
       "album": {
@@ -36766,6 +36784,24 @@
       "duration_ms": 136768,
       "name": "Dreams (Interlude)",
       "url": "https://open.spotify.com/track/2JqNypbkqPNtCLBeuUqmnm"
+    },
+    {
+      "album": {
+        "name": "Rumours (Super Deluxe)",
+        "url": "https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu"
+      },
+      "artists": [
+        {
+          "name": "Fleetwood Mac",
+          "url": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 257800,
+      "name": "Dreams - 2004 Remaster",
+      "url": "https://open.spotify.com/track/0ofHAoxe9vBkTCp2UQIavz"
     },
     {
       "album": {
@@ -73368,7 +73404,7 @@
       ],
       "date_added": "2024-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 320733,
       "name": "Kreep",
       "url": "https://open.spotify.com/track/3oQ5nOysLvK8LuCK4cDyJ2"
@@ -151866,7 +151902,7 @@
       ],
       "date_added": "2025-01-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 243560,
       "name": "Wounds",
       "url": "https://open.spotify.com/track/5ND2pMuoFVtT0Ocug5A4KT"
@@ -169964,7 +170000,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 188233,
-      "name": "\u96d1\u8e0f\u3001\u50d5\u3089\u306e\u8857 (Cover)",
+      "name": "\u96d1\u8e0f\u3001\u50d5\u3089\u306e\u8857 - Cover",
       "url": "https://open.spotify.com/track/0GyfVaFXVNAtn5ee9FTHeN"
     },
     {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKGrOUA30KN.md) - [plain]
 
 > Deutschpop, der jetzt passiert\. Cover: verifiziert
 
-[Spotify](https://open.spotify.com/user/spotify) - 640,605 likes - 90 songs - 4 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 640,520 likes - 90 songs - 4 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKGrOUA30KN.md) - [plain]
 | 89 | [Diva](https://open.spotify.com/track/3TAyWibO6topyFPOqlu1Ek) | [REEZA](https://open.spotify.com/artist/3Mfatql1PMmQrdB37eXO5e) | [Diva](https://open.spotify.com/album/1nylx5lLBsfahubuYdb9i3) | 2:06 |
 | 90 | [denkst du man liebt dich…](https://open.spotify.com/track/6jTmQNNyXOFeWGjuYuvjs9) | [VICKY](https://open.spotify.com/artist/7JJqR4GbZwWeUMkRGAk0Va) | [denkst du man liebt dich...](https://open.spotify.com/album/6NpGATeIdwLMHYxmZXWY7D) | 3:03 |
 
-Snapshot ID: `AAAAAHyeJXV+DW0Xw468BwZBVEj4RfW6`
+Snapshot ID: `AAAAACbNU6wxPDnzQMJNZTkKqWv/9+C3`

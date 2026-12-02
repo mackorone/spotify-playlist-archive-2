@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8jpyvTAre41.md) - [plain]
 
 > The best rock songs of the moment\. Cover: Lambrini Girls
 
-[Spotify](https://open.spotify.com/user/spotify) - 191,721 likes - 150 songs - 8 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 191,692 likes - 150 songs - 8 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8jpyvTAre41.md) - [plain]
 | 149 | [Cold Blue Dawn](https://open.spotify.com/track/08EqJFDJCaBkDIMLO6Mrw2) | [Kings of Leon](https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx) | [Cold Blue Dawn](https://open.spotify.com/album/0qySPcD4CsgE4ilIDAtKF1) | 4:35 |
 | 150 | [Heart of Darkness](https://open.spotify.com/track/24zbHhoxY7EKcijv98EWL7) | [Fat Dog](https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe) | [Heart of Darkness](https://open.spotify.com/album/3x9DfNi4Tmn81AI2Db7buQ) | 3:26 |
 
-Snapshot ID: `AAAAANJnDchX7B+yzdoxohGkgK3agBA/`
+Snapshot ID: `AAAAAMqK5tjRvZmfXYGdtrQat7y5dbKw`

@@ -2,9 +2,9 @@
 
 ### [K\-Pop Duets \(러블리 듀엣\)](https://open.spotify.com/playlist/37i9dQZF1DWZYjbSZYSpu6)
 
-> Ready for some sweet harmony or explosive combination of your favourite couple or troublemakers\. \(Cover: Izykite\)
+> Ready for some sweet harmony or explosive combination of your favourite couple or troublemakers\. \(Cover: LEECHANGSUB\)
 
-302 songs - 17 hr 37 min
+303 songs - 17 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -73,6 +73,7 @@
 | [emotions](https://open.spotify.com/track/73ZadJGppqmh1cfk0RsPqL) | [slchld](https://open.spotify.com/artist/33crDRqANd3NQHJagZkQ7O), [GILLA](https://open.spotify.com/artist/2qg65aLixfdExljOpqKJm3), [Ripley](https://open.spotify.com/artist/2jiWpC31g4n0579kCJeARn) | [when I leave](https://open.spotify.com/album/5v3uvNgATtnMzQNQO2DqZG) | 3:21 | 2022-03-24 | 2022-04-21 |
 | [Empty](https://open.spotify.com/track/2uRzqqTLON3QXNBTsGuiEi) | [Yong Jun Hyung](https://open.spotify.com/artist/4drjiBRSqZoTD67xgZCmNo), [SURAN](https://open.spotify.com/artist/1mORehSVEd7lcaT2d7Sl2K) | [Empty](https://open.spotify.com/album/2CQVRMXgWAxw8Ps64yGFQE) | 3:27 | 2022-03-24 | 2022-04-20 |
 | [Even for a moment](https://open.spotify.com/track/1nS7nL6Kyh8p0DOglJTdfD) | [Sung Si Kyung](https://open.spotify.com/artist/7jFUYMpMUBDL4JQtMZ5ilc), [Naul](https://open.spotify.com/artist/22oiFjlZPKJ1XphV2et1u1) | [Even for a moment](https://open.spotify.com/album/19rjRXOhUh0ZzOLIbWAyK2) | 4:53 | 2023-10-27 |  |
+| [Even If I Wake Up Alone](https://open.spotify.com/track/44AoYJjuhXMyw9l87c9P7M) | [LEECHANGSUB](https://open.spotify.com/artist/1rp5HzWaNwgauM5W5YmZ3U), [Solar](https://open.spotify.com/artist/5cYcI546S8Lf97m4mNdYLD) | [Even If I Wake Up Alone](https://open.spotify.com/album/38snE9FbJpN7hb6DnH3ePr) | 4:20 | 2026-12-02 |  |
 | [Fall Away](https://open.spotify.com/track/7ddmG3PNQF11IHpw26Medb) | [Kim Bum Soo](https://open.spotify.com/artist/20K5puLWHL28ckI4LjieDt), [AILEE](https://open.spotify.com/artist/3uGFTJ7JMllvhgGpumieHF) | [The Call Project No.2](https://open.spotify.com/album/5a5fTno7RIAKh2sIO8k7kA) | 4:13 | 2022-03-24 | 2022-07-25 |
 | [Feedback](https://open.spotify.com/track/61oYciDSVO6OvOqZf9TVPV) | [BoA](https://open.spotify.com/artist/4muJrGMndyYWqZtfk8OWy4), [Nucksal](https://open.spotify.com/artist/6v5cGuRCZKq08nLI4WXJuB) | [Feedback](https://open.spotify.com/album/2mZVQE5xkotAwHEqLySr0h) | 3:19 | 2022-03-24 | 2022-04-20 |
 | [Feel this breeze \(with JoeSwan\)](https://open.spotify.com/track/0gKLv0j8udm3xIRDNrkLF8) | [Sunmin](https://open.spotify.com/artist/3tSqvuC6jIIo8rmiurd6ny), [Cho Hyung Woo](https://open.spotify.com/artist/2mJ89mSNpPIw2zX7LS4VEU), [JoeSwan](https://open.spotify.com/artist/6QjcEmJSVAOSR8cqfSaZFt) | [Feel this breeze \(with JoeSwan\)](https://open.spotify.com/album/29BiVBoVV6U8PuoOzFVPHA) | 2:50 | 2022-03-24 | 2022-12-03 |
@@ -157,7 +158,7 @@
 | [Mayday \(Feat\. Joy\)](https://open.spotify.com/track/3k7ikTNf1Ms0ZfTsoe9Blk) | [Crush](https://open.spotify.com/artist/6aLdhHUqgdKE86xbtNmY8g), [JOY](https://open.spotify.com/artist/0sYpJ0nCC8AlDrZFeAA7ub) | [homemade 1](https://open.spotify.com/album/75yTA2QkJzFi33JRw1q7El) | 3:19 | 2022-04-21 | 2022-07-26 |
 | [Me without you \(feat\. Moon Byul of MAMAMOO\)](https://open.spotify.com/track/3FfvXpIMyw29AJ3ghGXEJ5) | [Xydo](https://open.spotify.com/artist/0vcbn6MqAvgM8Gh6wh8d6X), [Moon Byul](https://open.spotify.com/artist/1eTft3tXynrKdo6XD7QHLL) | [Me without you \(feat\. Moon Byul of MAMAMOO\)](https://open.spotify.com/album/4eld4LZK1hzHeJZuBw8n35) | 3:31 | 2022-03-24 | 2022-07-29 |
 | [Meet Me At Your Place \(Feat\. KANTO\)](https://open.spotify.com/track/0To6ccckBxRNuKkoG8xku1) | [1%](https://open.spotify.com/artist/4Eyqj9gm4OX7A6IltsD5W7), [Kanto](https://open.spotify.com/artist/1Pr77yszl1ikj6k9sy4Cju) | [Meet Me At Your Place](https://open.spotify.com/album/0yrtUoCc020xe7Zy3Mu7vd) | 3:00 | 2022-06-18 | 2022-07-05 |
-| [Milk Cocoa](https://open.spotify.com/track/4EeeqhHAd1q692ZyJd4CCS) | [Izykite](https://open.spotify.com/artist/5U1sDgoWfJGV8dwlvnuxvx), [jeebanoff](https://open.spotify.com/artist/6FK6uP46ntwU9gaQQxTlDV) | [Milk Cocoa](https://open.spotify.com/album/5XNp2xMEer6ulAh6pxU5R1) | 2:53 | 2026-11-12 |  |
+| [Milk Cocoa](https://open.spotify.com/track/4EeeqhHAd1q692ZyJd4CCS) | [Izykite](https://open.spotify.com/artist/5U1sDgoWfJGV8dwlvnuxvx), [jeebanoff](https://open.spotify.com/artist/6FK6uP46ntwU9gaQQxTlDV) | [Milk Cocoa](https://open.spotify.com/album/5XNp2xMEer6ulAh6pxU5R1) | 2:53 | 2026-11-12 | 2026-12-02 |
 | [Mirror Love \(Feat\. NIve\)](https://open.spotify.com/track/3i6tUg0L5wVklyUfZ1igji) | [Jang Soo Bin](https://open.spotify.com/artist/5f1qpcqhDl49v5gKln3zl2), [NIve](https://open.spotify.com/artist/1qOPo6b0U3t7BpyO8Ti1MF) | [Mirror Love \(Feat\. NIve\)](https://open.spotify.com/album/0LYqX9fGYTTCJvMg6ehcVq) | 3:59 | 2025-11-06 | 2025-12-22 |
 | [Mise en scène](https://open.spotify.com/track/0wIwrT28ZIAHdJsTgKhAt9) | [Epik High](https://open.spotify.com/artist/5snNHNlYT2UrtZo5HCJkiw), [DAVICHI](https://open.spotify.com/artist/4z6yrDz5GfKXkeQZjOaZdq) | [Mise en scène](https://open.spotify.com/album/2IcyuoBzNE2AaaRzbOORd4) | 2:58 | 2026-10-15 |  |
 | [Mugshot \(Feat\. UNE\)](https://open.spotify.com/track/2euKIWbG8ahCaXIcr8RKer) | [JUNNY](https://open.spotify.com/artist/0lgENJQUkqkDbpsTYEayOr), [UNE](https://open.spotify.com/artist/1gPI21PhFmfBqPP118h5rS) | [blanc](https://open.spotify.com/album/1fUwVSrt6qTwkpWBmb5HDL) | 3:01 | 2022-08-12 | 2022-11-02 |

@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,762 songs - 4 day 7 hr 2 min
+1,764 songs - 4 day 7 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -657,6 +657,7 @@
 | [I Hate Pumpkin Spice](https://open.spotify.com/track/1BwGrUBSF3ceevdwZL71Cn) | [Kama Linden](https://open.spotify.com/artist/7lqGgAk0aiS8xDeMbJBggS) | [I Hate Pumpkin Spice](https://open.spotify.com/album/5C5UNXG03v8K9LeD6gHhFr) | 4:00 | 2025-12-22 | 2026-01-24 |
 | [I Hope That You're Okay](https://open.spotify.com/track/4nhffh2CLn0tJ9pxwYGq4N) | [UMIDA](https://open.spotify.com/artist/5yVzuNgV0irDWOphxt0R0b) | [I Hope That You're Okay](https://open.spotify.com/album/3wGgAUJUw328hFAmQByGuf) | 3:36 | 2026-01-01 | 2026-02-03 |
 | [I Hope You Know](https://open.spotify.com/track/5Me4wfIqY2GUH9u8lzJbBS) | [FYONA](https://open.spotify.com/artist/4DVQgGkceK5qLMWB9ICJkR) | [I Hope You Know](https://open.spotify.com/album/0tv09GUZwNTIiTWh5TWi5a) | 2:42 | 2026-05-30 | 2026-07-03 |
+| [I Just Like You](https://open.spotify.com/track/1i89tENowWJlEa4dc1dFhj) | [Keith McLoughlin](https://open.spotify.com/artist/2tjiG7yZ0iTo4F5wcT518A), [june](https://open.spotify.com/artist/1ML0EH92ouiwnYU8rog4AR) | [I Just Like You](https://open.spotify.com/album/20asNxMSpx32t0YoSOAi5A) | 2:53 | 2026-12-02 |  |
 | [I Killed Him](https://open.spotify.com/track/6MmHrD7kOpM34mVm646fBe) | [Si Rusty](https://open.spotify.com/artist/1VbhbjoDwIar84obeTCV2M) | [I Killed Him](https://open.spotify.com/album/0bWpQiPjo7Hw3wxIIstmYD) | 4:04 | 2026-05-19 | 2026-07-03 |
 | [I Know](https://open.spotify.com/track/4D5qgeBraoJAW8AJ3x2JKo) | [RunAway](https://open.spotify.com/artist/5t9rt3N6KSShHHbvKewYSp) | [BEAUTIFUL THINGS](https://open.spotify.com/album/5lFveknfRhJv4euAt7VYo0) | 1:26 | 2026-03-22 | 2026-04-22 |
 | [I know he was](https://open.spotify.com/track/2AsWONFdZM5unwVKDCSO4U) | [Si Rusty](https://open.spotify.com/artist/1VbhbjoDwIar84obeTCV2M) | [I know he was](https://open.spotify.com/album/3c6DVRc21XqgHrhbiiDX7n) | 2:49 | 2026-04-07 | 2026-05-03 |
@@ -1219,6 +1220,7 @@
 | [Red](https://open.spotify.com/track/1nHbcuZgDFlzl3nSzyKDP8) | [Traibal](https://open.spotify.com/artist/4i0IuCytfQc31TpUfEkHDH) | [Red](https://open.spotify.com/album/29Pgnwt520inhPBgYzKOy4) | 2:35 | 2026-06-17 | 2026-07-19 |
 | [Red Golden Years](https://open.spotify.com/track/0lyYJ8i6a1ZqUpABoGNiel) | [Ale Riatti](https://open.spotify.com/artist/3CMakSpatfEpwfe5LlAsFD) | [The Giant](https://open.spotify.com/album/7lOE2qWALgcTOra7Dt48f4) | 3:40 | 2025-09-29 | 2025-11-29 |
 | [Red Rain](https://open.spotify.com/track/67i89p0Q3Y7HX9BjmFOdeo) | [DOXAN](https://open.spotify.com/artist/5X246ObvluQlKKfjS2nZVJ) | [Red Rain](https://open.spotify.com/album/3VGG30u0pIwat7mYrvvOlb) | 5:30 | 2026-10-21 |  |
+| [Red You Won](https://open.spotify.com/track/4M7wHmIr1xdXFk31hCSA4h) | [Matteo Madafferi](https://open.spotify.com/artist/1fJOfwAeepTyvkLwDHYxWk), [The Ties](https://open.spotify.com/artist/0FDzh7qELH2RqY2ljueSkY) | [Red You Won](https://open.spotify.com/album/1bcUPRa02FzUOyRQEY0vSg) | 3:31 | 2026-12-02 |  |
 | [Reflections](https://open.spotify.com/track/4dWzEmytzQ8wyZ4yq5zCcB) | [Amanda Jean](https://open.spotify.com/artist/6O3ew5mruts7AzkJPT39og) | [Reflections](https://open.spotify.com/album/3Czus5DPB4YVhJV6JFtOOC) | 3:26 | 2026-02-15 | 2026-03-15 |
 | [Regen](https://open.spotify.com/track/1SBrhQrbIOaINrCehji9DL) | [Emy´s Puppenlieder](https://open.spotify.com/artist/4Rw58yycqhNe93iyZGRfVs) | [Regen](https://open.spotify.com/album/6MilnacN6UYdly8hMdbfC5) | 2:47 | 2026-11-07 |  |
 | [Remember](https://open.spotify.com/track/0u424XgnRabyvutUeLRNkz) | [Marc Ocram](https://open.spotify.com/artist/6nIiuaM9vwePMOtklXfagK) | [Remember](https://open.spotify.com/album/6RqaoM6HWeQ3cNgPTX3HAE) | 6:08 | 2026-05-27 | 2026-07-03 |

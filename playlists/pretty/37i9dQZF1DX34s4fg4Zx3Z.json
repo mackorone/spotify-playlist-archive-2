@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJNcdy5wyygw7SleHPgw6qXvyu7p",
+  "snapshot_id": "AAAAAHrGrFZz3gUOMafhAc/lKDEXe+le",
   "tracks": [
     {
       "added_at": "2026-11-25 06:00:21",
@@ -503,26 +503,6 @@
       "duration_ms": 140000,
       "name": "TST",
       "url": "https://open.spotify.com/track/44UmmjgUuOCCob28T3lULT"
-    },
-    {
-      "added_at": "2026-11-25 06:00:21",
-      "album": {
-        "name": "Bat Dong Quan Diem",
-        "url": "https://open.spotify.com/album/3cg7qGmAYVoekPNh0Vzskv"
-      },
-      "artists": [
-        {
-          "name": "kiddie nis",
-          "url": "https://open.spotify.com/artist/6Bh0lkLJakJq69cHUGcHoM"
-        },
-        {
-          "name": "Darry\u2019s",
-          "url": "https://open.spotify.com/artist/661erxrqrWgt44jsIZjD8c"
-        }
-      ],
-      "duration_ms": 228822,
-      "name": "Bat Dong Quan Diem",
-      "url": "https://open.spotify.com/track/4ZmuPBYDGQlV8rjUxk9BKc"
     },
     {
       "added_at": "2026-11-25 06:00:21",

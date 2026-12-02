@@ -106999,6 +106999,36 @@
     },
     {
       "album": {
+        "name": "Pachelbel: Magnificat III",
+        "url": "https://open.spotify.com/album/7BBCzokVH6RsmcoOn0Qwaj"
+      },
+      "artists": [
+        {
+          "name": "Johann Pachelbel",
+          "url": "https://open.spotify.com/artist/62TD7509VQIxUe4WpwO0s3"
+        },
+        {
+          "name": "Himlische Cantorey",
+          "url": "https://open.spotify.com/artist/4HDFuftm38FiD1fkc1gbYx"
+        },
+        {
+          "name": "Hofkapelle Schloss Seehaus",
+          "url": "https://open.spotify.com/artist/3BRn5N8R2mV5hQCJnBczwj"
+        },
+        {
+          "name": "Jan Kobow",
+          "url": "https://open.spotify.com/artist/0Yn468tSIsDATfHXkFmUoC"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 245664,
+      "name": "Deus in adiutorium in D Major, PWV 1404: IV. Sicut erat in principio",
+      "url": "https://open.spotify.com/track/2C81xhcVCcMhY67MEYcCLg"
+    },
+    {
+      "album": {
         "name": "Schubert: Deutsche Messe, D. 872 - V. Zum Sanctus. Sehr langsam",
         "url": "https://open.spotify.com/album/7xq4Ye1jUba0ndP7aabFZx"
       },
@@ -354531,6 +354561,28 @@
     },
     {
       "album": {
+        "name": "Beethoven: Complete String Quartets",
+        "url": "https://open.spotify.com/album/2M2fwgs8QKhEon6mma3mTW"
+      },
+      "artists": [
+        {
+          "name": "Ludwig van Beethoven",
+          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
+        },
+        {
+          "name": "Kamus Quartet",
+          "url": "https://open.spotify.com/artist/7dP2RQQ3stP7aMb04iXJzR"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 370013,
+      "name": "String Quartet No. 14 in C-Sharp Minor, Op. 131: VII. Allegro",
+      "url": "https://open.spotify.com/track/5UtOLWvJr5dXWExMydgPEj"
+    },
+    {
+      "album": {
         "name": "Schubert: String Quartet No. 14 \"Death & the Maiden\"",
         "url": "https://open.spotify.com/album/7J9O2lakCAqZHjF4PuyXjJ"
       },
@@ -372850,6 +372902,32 @@
       "duration_ms": 399200,
       "name": "Symphony No. 2 in C Minor, GMW 30 \"Resurrection\": Ve. Langsam. Misterioso. \"Aufersteh\u2019n, ja aufersteh\u2019n\"",
       "url": "https://open.spotify.com/track/29FNBi1DkuR8svD513O5Ck"
+    },
+    {
+      "album": {
+        "name": "Louis Glass: Symphony No. 2 in C Minor, Op. 28 & Episodes from H.C. Andersen's Fairy-Tale \"The Elf Hill\", Op. 67",
+        "url": "https://open.spotify.com/album/1gKuiRnPcFYaffb9KEvGYZ"
+      },
+      "artists": [
+        {
+          "name": "Louis Glass",
+          "url": "https://open.spotify.com/artist/2auwaSid4ZHVqorBocPGyk"
+        },
+        {
+          "name": "Staatsorchester Rheinische Philharmonie",
+          "url": "https://open.spotify.com/artist/3LAco04qVwPlKbZb2Dd677"
+        },
+        {
+          "name": "Daniel Raiskin",
+          "url": "https://open.spotify.com/artist/1lSZs0Q7lOGujWeSizY37A"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 583474,
+      "name": "Symphony No. 2 in C Minor, Op. 28: II. Presto",
+      "url": "https://open.spotify.com/track/3XdcUTsH1upBc7Q2cMW99Y"
     },
     {
       "album": {

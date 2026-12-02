@@ -3645,6 +3645,24 @@
     },
     {
       "album": {
+        "name": "River",
+        "url": "https://open.spotify.com/album/5lP3w4pppBEKlKhTKbahvz"
+      },
+      "artists": [
+        {
+          "name": "Brandi Carlile",
+          "url": "https://open.spotify.com/artist/2sG4zTOLvjKG1PSoOyf5Ej"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243393,
+      "name": "River",
+      "url": "https://open.spotify.com/track/6FRp7oWjxIVbFSAjYQjgKv"
+    },
+    {
+      "album": {
         "name": "My Dearest Darkest Neighbor",
         "url": "https://open.spotify.com/album/6TqZFQjNfsOFRJoic0KrI9"
       },

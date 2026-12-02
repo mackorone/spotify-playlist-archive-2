@@ -1509,6 +1509,24 @@
     },
     {
       "album": {
+        "name": "classic",
+        "url": "https://open.spotify.com/album/2x2njmibFpMfCoXNaFRvIS"
+      },
+      "artists": [
+        {
+          "name": "Buz",
+          "url": "https://open.spotify.com/artist/5Z5UpcQFMr8Z61EJ7EuY1i"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170325,
+      "name": "classic",
+      "url": "https://open.spotify.com/track/6hoP1gQ6miFfzwIuyIuaJ4"
+    },
+    {
+      "album": {
         "name": "fragments",
         "url": "https://open.spotify.com/album/2xBMHbTiP1jQyxk8c7fBb9"
       },
@@ -7752,10 +7770,28 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 123380,
       "name": "SUPERPOWER",
       "url": "https://open.spotify.com/track/6TsfiMlk1p8WayAM7EoZnm"
+    },
+    {
+      "album": {
+        "name": "SUPERPOWER",
+        "url": "https://open.spotify.com/album/2ztMu3sWiZK4Cb6EagFhh9"
+      },
+      "artists": [
+        {
+          "name": "Kee Rooz",
+          "url": "https://open.spotify.com/artist/6aelVE9DrlIT69rDWD29lh"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123380,
+      "name": "SUPERPOWER",
+      "url": "https://open.spotify.com/track/6c0mZ8kY4REe4mpMxAyyq3"
     },
     {
       "album": {
@@ -8385,6 +8421,24 @@
     },
     {
       "album": {
+        "name": "Victory Royale",
+        "url": "https://open.spotify.com/album/6qFAPUkC1SFwfkO2oEjtz0"
+      },
+      "artists": [
+        {
+          "name": "will away",
+          "url": "https://open.spotify.com/artist/3Eb0QAEpwk7AcvcJH51E36"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 116571,
+      "name": "Victory Royale",
+      "url": "https://open.spotify.com/track/3b4DPCBfovUotRq4LgPCg4"
+    },
+    {
+      "album": {
         "name": "WANTED 2",
         "url": "https://open.spotify.com/album/6hutdlOal5B7LBCQRHYw5T"
       },
@@ -8694,7 +8748,7 @@
       ],
       "date_added": "2026-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 137142,
       "name": "What I gotta do",
       "url": "https://open.spotify.com/track/23fjHeaxdl74F3atEF0dKn"

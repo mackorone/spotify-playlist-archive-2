@@ -1,12 +1,12 @@
 {
   "description": "Tracks crediting NATURE support its conservation.",
-  "num_followers": 16412,
+  "num_followers": 16413,
   "original_name": "feat. NATURE",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIT5LZTgeXhXesq5yavXrk8g5G0T",
+  "snapshot_id": "AAAAAOmzWQnOLNHpzRb8TDT4wYvJ9r2o",
   "tracks": [
     {
       "added_at": "2026-09-21 12:48:30",
@@ -439,6 +439,26 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
+        "name": "Morning Prayer (feat. NATURE)",
+        "url": "https://open.spotify.com/album/4QnSttjqwSU7s9ivvebHEW"
+      },
+      "artists": [
+        {
+          "name": "Raveena",
+          "url": "https://open.spotify.com/artist/2kQnsbKnIiMahOetwlfcaS"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 120000,
+      "name": "Morning Prayer (feat. NATURE)",
+      "url": "https://open.spotify.com/track/6ugmJyfpjNXTKUP59KAz3c"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
         "name": "All I Need (Acoustic feat. NATURE)",
         "url": "https://open.spotify.com/album/1Fg85j9gRG2sgQo82iTPWG"
       },
@@ -459,22 +479,22 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Morning Prayer (feat. NATURE)",
-        "url": "https://open.spotify.com/album/4QnSttjqwSU7s9ivvebHEW"
+        "name": "Wake (in the Olympic Mountains and the Puget Sound) feat. NATURE",
+        "url": "https://open.spotify.com/album/1HH1wUn0e0U6ep8v2tK73E"
       },
       "artists": [
         {
-          "name": "Raveena",
-          "url": "https://open.spotify.com/artist/2kQnsbKnIiMahOetwlfcaS"
+          "name": "SYML",
+          "url": "https://open.spotify.com/artist/6AyATGg7mDgBlZ4N5uNog0"
         },
         {
           "name": "NATURE",
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         }
       ],
-      "duration_ms": 120000,
-      "name": "Morning Prayer (feat. NATURE)",
-      "url": "https://open.spotify.com/track/6ugmJyfpjNXTKUP59KAz3c"
+      "duration_ms": 245773,
+      "name": "Wake (in the Olympic Mountains and the Puget Sound) feat. NATURE",
+      "url": "https://open.spotify.com/track/69bsym4LO190k0aftOdLaU"
     },
     {
       "added_at": "2026-04-21 10:00:28",
@@ -499,26 +519,6 @@
       "duration_ms": 309813,
       "name": "Esp\u00e9rame (feat. NATURE)",
       "url": "https://open.spotify.com/track/4bQcKKJu1R8lfsvEIEj3em"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
-        "name": "Wake (in the Olympic Mountains and the Puget Sound) feat. NATURE",
-        "url": "https://open.spotify.com/album/1HH1wUn0e0U6ep8v2tK73E"
-      },
-      "artists": [
-        {
-          "name": "SYML",
-          "url": "https://open.spotify.com/artist/6AyATGg7mDgBlZ4N5uNog0"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 245773,
-      "name": "Wake (in the Olympic Mountains and the Puget Sound) feat. NATURE",
-      "url": "https://open.spotify.com/track/69bsym4LO190k0aftOdLaU"
     },
     {
       "added_at": "2026-04-21 10:00:28",
@@ -931,6 +931,30 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
+        "name": "You & I - Sounds Right (feat. NATURE)",
+        "url": "https://open.spotify.com/album/3GGmipFQbETmm6Frc9v76M"
+      },
+      "artists": [
+        {
+          "name": "ONR",
+          "url": "https://open.spotify.com/artist/1BGDL6ycDCoa3STlZtCnHi"
+        },
+        {
+          "name": "Biophonica",
+          "url": "https://open.spotify.com/artist/1jgAKg29HhmZMWRGfjELQC"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 228693,
+      "name": "You & I - Sounds Right (feat. NATURE)",
+      "url": "https://open.spotify.com/track/2beuW2zkLOUDUcdaoACTuA"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
         "name": "Dar (feat. NATURE)",
         "url": "https://open.spotify.com/album/3pKjNLOnBzVgxSDkgSIdRh"
       },
@@ -979,26 +1003,22 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "You & I - Sounds Right (feat. NATURE)",
-        "url": "https://open.spotify.com/album/3GGmipFQbETmm6Frc9v76M"
+        "name": "Kata Matin (feat. NATURE)",
+        "url": "https://open.spotify.com/album/6MDinpspaeLTAN3nVRIKkj"
       },
       "artists": [
         {
-          "name": "ONR",
-          "url": "https://open.spotify.com/artist/1BGDL6ycDCoa3STlZtCnHi"
-        },
-        {
-          "name": "Biophonica",
-          "url": "https://open.spotify.com/artist/1jgAKg29HhmZMWRGfjELQC"
+          "name": "Blinky Bill",
+          "url": "https://open.spotify.com/artist/3knnBcRO5nzDS1GOFhU1ba"
         },
         {
           "name": "NATURE",
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         }
       ],
-      "duration_ms": 228693,
-      "name": "You & I - Sounds Right (feat. NATURE)",
-      "url": "https://open.spotify.com/track/2beuW2zkLOUDUcdaoACTuA"
+      "duration_ms": 254867,
+      "name": "Kata Matin (feat. NATURE)",
+      "url": "https://open.spotify.com/track/0yq1LOKzXinaEaFWk4N9S0"
     },
     {
       "added_at": "2026-04-21 10:00:28",
@@ -1023,22 +1043,26 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Kata Matin (feat. NATURE)",
-        "url": "https://open.spotify.com/album/6MDinpspaeLTAN3nVRIKkj"
+        "name": "Wale Nze Mbong (feat. NATURE)",
+        "url": "https://open.spotify.com/album/3vBkdTiLc7K3ukaltgS4EQ"
       },
       "artists": [
         {
-          "name": "Blinky Bill",
-          "url": "https://open.spotify.com/artist/3knnBcRO5nzDS1GOFhU1ba"
+          "name": "Allen Anjeh",
+          "url": "https://open.spotify.com/artist/2y1qlKit6uPc59VY12JZ0F"
+        },
+        {
+          "name": "Louis VI",
+          "url": "https://open.spotify.com/artist/7tQDfSGEfN1CJcCmnnN4FV"
         },
         {
           "name": "NATURE",
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         }
       ],
-      "duration_ms": 254867,
-      "name": "Kata Matin (feat. NATURE)",
-      "url": "https://open.spotify.com/track/0yq1LOKzXinaEaFWk4N9S0"
+      "duration_ms": 220000,
+      "name": "Wale Nze Mbong (feat. NATURE)",
+      "url": "https://open.spotify.com/track/66Cbh5T7nJ6pP6urJNospJ"
     },
     {
       "added_at": "2026-06-08 00:27:39",
@@ -1067,26 +1091,6 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Lesser Spotted (feat. NATURE)",
-        "url": "https://open.spotify.com/album/3MN0OGSZUjsetEhOHlDdX8"
-      },
-      "artists": [
-        {
-          "name": "I. JORDAN",
-          "url": "https://open.spotify.com/artist/5RMLpCv3ic2KtGnqJ7eMG4"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 202122,
-      "name": "Lesser Spotted (feat. NATURE)",
-      "url": "https://open.spotify.com/track/0KP19nnFanB8K2h8bQp1Yv"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
         "name": "What In The World (feat. NATURE)",
         "url": "https://open.spotify.com/album/4TS8s49jue6a2xcmGk9ejN"
       },
@@ -1103,6 +1107,26 @@
       "duration_ms": 198911,
       "name": "What In The World (feat. NATURE)",
       "url": "https://open.spotify.com/track/6SQTv4pqlFzbofosQGAX69"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "Lesser Spotted (feat. NATURE)",
+        "url": "https://open.spotify.com/album/3MN0OGSZUjsetEhOHlDdX8"
+      },
+      "artists": [
+        {
+          "name": "I. JORDAN",
+          "url": "https://open.spotify.com/artist/5RMLpCv3ic2KtGnqJ7eMG4"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 202122,
+      "name": "Lesser Spotted (feat. NATURE)",
+      "url": "https://open.spotify.com/track/0KP19nnFanB8K2h8bQp1Yv"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1131,30 +1155,6 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Wale Nze Mbong (feat. NATURE)",
-        "url": "https://open.spotify.com/album/3vBkdTiLc7K3ukaltgS4EQ"
-      },
-      "artists": [
-        {
-          "name": "Allen Anjeh",
-          "url": "https://open.spotify.com/artist/2y1qlKit6uPc59VY12JZ0F"
-        },
-        {
-          "name": "Louis VI",
-          "url": "https://open.spotify.com/artist/7tQDfSGEfN1CJcCmnnN4FV"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 220000,
-      "name": "Wale Nze Mbong (feat. NATURE)",
-      "url": "https://open.spotify.com/track/66Cbh5T7nJ6pP6urJNospJ"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
         "name": "Air - Reimagined (feat. NATURE and Kat Pither)",
         "url": "https://open.spotify.com/album/5qYnWj7Q31jHiF0jAeLqa3"
       },
@@ -1175,6 +1175,30 @@
       "duration_ms": 419076,
       "name": "Air - Reimagined (feat. NATURE and Kat Pither)",
       "url": "https://open.spotify.com/track/25K6NrCTRpxgRYgKHHQ4n3"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "Tu Bi Xer Hat\u00ee (feat. NATURE)",
+        "url": "https://open.spotify.com/album/4ZwkLK9fernytb3aZvPoAl"
+      },
+      "artists": [
+        {
+          "name": "AySay",
+          "url": "https://open.spotify.com/artist/5Py5TK2D6YiXZeivaPkRhE"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        },
+        {
+          "name": "Biophonica",
+          "url": "https://open.spotify.com/artist/1jgAKg29HhmZMWRGfjELQC"
+        }
+      ],
+      "duration_ms": 170500,
+      "name": "Tu Bi Xer Hat\u00ee (feat. NATURE)",
+      "url": "https://open.spotify.com/track/4348UXOK0dbQb4oBQUM31f"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1203,26 +1227,46 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Tu Bi Xer Hat\u00ee (feat. NATURE)",
-        "url": "https://open.spotify.com/album/4ZwkLK9fernytb3aZvPoAl"
+        "name": "Koth Biro (feat. NATURE)",
+        "url": "https://open.spotify.com/album/4xaTZKFTLjP5GaGLX4ZEO3"
       },
       "artists": [
         {
-          "name": "AySay",
-          "url": "https://open.spotify.com/artist/5Py5TK2D6YiXZeivaPkRhE"
+          "name": "Phila Dlozi",
+          "url": "https://open.spotify.com/artist/6Gvhwr7PyROJRjb54EY71v"
         },
         {
           "name": "NATURE",
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         },
         {
-          "name": "Biophonica",
-          "url": "https://open.spotify.com/artist/1jgAKg29HhmZMWRGfjELQC"
+          "name": "Fancy Fingers",
+          "url": "https://open.spotify.com/artist/6GKFK8rXiyBshmwi6CMm0y"
         }
       ],
-      "duration_ms": 170500,
-      "name": "Tu Bi Xer Hat\u00ee (feat. NATURE)",
-      "url": "https://open.spotify.com/track/4348UXOK0dbQb4oBQUM31f"
+      "duration_ms": 374634,
+      "name": "Koth Biro (feat. NATURE)",
+      "url": "https://open.spotify.com/track/0Qhrpf41orOWGIS0Fzayqs"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "Shelter Me (feat. NATURE)",
+        "url": "https://open.spotify.com/album/1nI0Jl5fJmAT3Ouzdujft6"
+      },
+      "artists": [
+        {
+          "name": "Jenny Sturgeon",
+          "url": "https://open.spotify.com/artist/1bzktbHrIylEk8EpIbywZJ"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 254975,
+      "name": "Shelter Me (feat. NATURE)",
+      "url": "https://open.spotify.com/track/00TdCnlbgAGIJE3rWqP1hU"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1255,22 +1299,22 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "Shelter Me (feat. NATURE)",
-        "url": "https://open.spotify.com/album/1nI0Jl5fJmAT3Ouzdujft6"
+        "name": "DON'T ASK DON'T ANSWER (feat. NATURE)",
+        "url": "https://open.spotify.com/album/5IHpH7DE5YWsqhL93aBGv7"
       },
       "artists": [
         {
-          "name": "Jenny Sturgeon",
-          "url": "https://open.spotify.com/artist/1bzktbHrIylEk8EpIbywZJ"
+          "name": "Lady Donli",
+          "url": "https://open.spotify.com/artist/5joHzVrVQzu41KFBlZQDvG"
         },
         {
           "name": "NATURE",
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         }
       ],
-      "duration_ms": 254975,
-      "name": "Shelter Me (feat. NATURE)",
-      "url": "https://open.spotify.com/track/00TdCnlbgAGIJE3rWqP1hU"
+      "duration_ms": 157241,
+      "name": "DON'T ASK DON'T ANSWER (feat. NATURE)",
+      "url": "https://open.spotify.com/track/3OKpzbpU6pfvBq5SIVLbVb"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1295,6 +1339,26 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
+        "name": "Nightingale (feat. NATURE)",
+        "url": "https://open.spotify.com/album/2rQTUrvNkzyhnMtlTMMN02"
+      },
+      "artists": [
+        {
+          "name": "Wildforms",
+          "url": "https://open.spotify.com/artist/3JN5wydzHKvTzzn9R3Zy8a"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 163408,
+      "name": "Nightingale (feat. NATURE)",
+      "url": "https://open.spotify.com/track/3NawWmpRgds78Yo53QOw8G"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
         "name": "Dew (feat. NATURE)",
         "url": "https://open.spotify.com/album/7lXQ19myGmHdIPBVaoeDJo"
       },
@@ -1315,22 +1379,22 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "DON'T ASK DON'T ANSWER (feat. NATURE)",
-        "url": "https://open.spotify.com/album/5IHpH7DE5YWsqhL93aBGv7"
+        "name": "Orange Skies - Chapter 2 (feat. NATURE)",
+        "url": "https://open.spotify.com/album/4jgHswvb5geQh6pI6EBRur"
       },
       "artists": [
         {
-          "name": "Lady Donli",
-          "url": "https://open.spotify.com/artist/5joHzVrVQzu41KFBlZQDvG"
+          "name": "Rozzi",
+          "url": "https://open.spotify.com/artist/4c4aEmXU6Hx95REbIZ3S82"
         },
         {
           "name": "NATURE",
           "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
         }
       ],
-      "duration_ms": 157241,
-      "name": "DON'T ASK DON'T ANSWER (feat. NATURE)",
-      "url": "https://open.spotify.com/track/3OKpzbpU6pfvBq5SIVLbVb"
+      "duration_ms": 206877,
+      "name": "Orange Skies - Chapter 2 (feat. NATURE)",
+      "url": "https://open.spotify.com/track/4Y2ZhE91YTh1LCZfbW7LhW"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1355,70 +1419,6 @@
       "duration_ms": 291461,
       "name": "Metropolis (feat. NATURE)",
       "url": "https://open.spotify.com/track/2eisqIatF58br1F2BA6b3N"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
-        "name": "Nightingale (feat. NATURE)",
-        "url": "https://open.spotify.com/album/2rQTUrvNkzyhnMtlTMMN02"
-      },
-      "artists": [
-        {
-          "name": "Wildforms",
-          "url": "https://open.spotify.com/artist/3JN5wydzHKvTzzn9R3Zy8a"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 163408,
-      "name": "Nightingale (feat. NATURE)",
-      "url": "https://open.spotify.com/track/3NawWmpRgds78Yo53QOw8G"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
-        "name": "Koth Biro (feat. NATURE)",
-        "url": "https://open.spotify.com/album/4xaTZKFTLjP5GaGLX4ZEO3"
-      },
-      "artists": [
-        {
-          "name": "Phila Dlozi",
-          "url": "https://open.spotify.com/artist/6Gvhwr7PyROJRjb54EY71v"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        },
-        {
-          "name": "Fancy Fingers",
-          "url": "https://open.spotify.com/artist/6GKFK8rXiyBshmwi6CMm0y"
-        }
-      ],
-      "duration_ms": 374634,
-      "name": "Koth Biro (feat. NATURE)",
-      "url": "https://open.spotify.com/track/0Qhrpf41orOWGIS0Fzayqs"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
-        "name": "Orange Skies - Chapter 2 (feat. NATURE)",
-        "url": "https://open.spotify.com/album/4jgHswvb5geQh6pI6EBRur"
-      },
-      "artists": [
-        {
-          "name": "Rozzi",
-          "url": "https://open.spotify.com/artist/4c4aEmXU6Hx95REbIZ3S82"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 206877,
-      "name": "Orange Skies - Chapter 2 (feat. NATURE)",
-      "url": "https://open.spotify.com/track/4Y2ZhE91YTh1LCZfbW7LhW"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1499,26 +1499,6 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "I Don\u2019t Wanna Be Strong (feat. NATURE)",
-        "url": "https://open.spotify.com/album/3uYcFZ6EAYLY2lXJYhpmz4"
-      },
-      "artists": [
-        {
-          "name": "Magnus M\u00fcnster",
-          "url": "https://open.spotify.com/artist/1B5Ve8nZVrz3iRMwFnqEtn"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 197809,
-      "name": "I Don\u2019t Wanna Be Strong (feat. NATURE)",
-      "url": "https://open.spotify.com/track/7qWReEoqggN71VzO58JnV2"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
         "name": "Oregon Rain (feat. NATURE)",
         "url": "https://open.spotify.com/album/7jSTzL0Nco71gqnp2PLTXA"
       },
@@ -1547,26 +1527,6 @@
     {
       "added_at": "2026-02-05 08:45:41",
       "album": {
-        "name": "We Are More (feat. NATURE)",
-        "url": "https://open.spotify.com/album/3SgH8eZY5U8EvhtIQkjjct"
-      },
-      "artists": [
-        {
-          "name": "Pedrina",
-          "url": "https://open.spotify.com/artist/7BdQWt4FjHEvmTH6jmaJd1"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 181007,
-      "name": "We Are More (feat. NATURE)",
-      "url": "https://open.spotify.com/track/6f4L4gG1eI2jAQBhJ4SfY2"
-    },
-    {
-      "added_at": "2026-02-05 08:45:41",
-      "album": {
         "name": "Chronograph (feat. NATURE)",
         "url": "https://open.spotify.com/album/68hUXfnVgzdoxUU2YT6MMo"
       },
@@ -1583,6 +1543,46 @@
       "duration_ms": 373514,
       "name": "Chronograph (feat. NATURE)",
       "url": "https://open.spotify.com/track/6JQpt3ptJvRgvTLmzIPBSV"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "I Don\u2019t Wanna Be Strong (feat. NATURE)",
+        "url": "https://open.spotify.com/album/3uYcFZ6EAYLY2lXJYhpmz4"
+      },
+      "artists": [
+        {
+          "name": "Magnus M\u00fcnster",
+          "url": "https://open.spotify.com/artist/1B5Ve8nZVrz3iRMwFnqEtn"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 197809,
+      "name": "I Don\u2019t Wanna Be Strong (feat. NATURE)",
+      "url": "https://open.spotify.com/track/7qWReEoqggN71VzO58JnV2"
+    },
+    {
+      "added_at": "2026-02-05 08:45:41",
+      "album": {
+        "name": "We Are More (feat. NATURE)",
+        "url": "https://open.spotify.com/album/3SgH8eZY5U8EvhtIQkjjct"
+      },
+      "artists": [
+        {
+          "name": "Pedrina",
+          "url": "https://open.spotify.com/artist/7BdQWt4FjHEvmTH6jmaJd1"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 181007,
+      "name": "We Are More (feat. NATURE)",
+      "url": "https://open.spotify.com/track/6f4L4gG1eI2jAQBhJ4SfY2"
     },
     {
       "added_at": "2026-02-05 08:45:41",
@@ -1693,6 +1693,26 @@
       "url": "https://open.spotify.com/track/3t0YDfMkU0WVBC2EhHbVcs"
     },
     {
+      "added_at": "2026-06-08 00:27:39",
+      "album": {
+        "name": "GO SLOW (the shoreline version)",
+        "url": "https://open.spotify.com/album/5qjzRuDKgtHTvhvlcBG37Q"
+      },
+      "artists": [
+        {
+          "name": "Mr Bruce",
+          "url": "https://open.spotify.com/artist/2PzvM2s5ds69VVbNtJNo4E"
+        },
+        {
+          "name": "NATURE",
+          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
+        }
+      ],
+      "duration_ms": 246371,
+      "name": "GO SLOW - the shoreline version",
+      "url": "https://open.spotify.com/track/7BOuKswDcifPqQMMJpXfNi"
+    },
+    {
       "added_at": "2026-02-05 08:45:41",
       "album": {
         "name": "We Can't Walk Away (feat. NATURE)",
@@ -1715,26 +1735,6 @@
       "duration_ms": 241846,
       "name": "We Can't Walk Away (feat. NATURE)",
       "url": "https://open.spotify.com/track/7BNm9A4t8tSTrJve0iuiSB"
-    },
-    {
-      "added_at": "2026-06-08 00:27:39",
-      "album": {
-        "name": "GO SLOW (the shoreline version)",
-        "url": "https://open.spotify.com/album/5qjzRuDKgtHTvhvlcBG37Q"
-      },
-      "artists": [
-        {
-          "name": "Mr Bruce",
-          "url": "https://open.spotify.com/artist/2PzvM2s5ds69VVbNtJNo4E"
-        },
-        {
-          "name": "NATURE",
-          "url": "https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1"
-        }
-      ],
-      "duration_ms": 246371,
-      "name": "GO SLOW - the shoreline version",
-      "url": "https://open.spotify.com/track/7BOuKswDcifPqQMMJpXfNi"
     },
     {
       "added_at": "2026-04-21 10:00:28",

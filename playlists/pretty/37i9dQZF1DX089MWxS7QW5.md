@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX089MWxS7QW5.md) - [plain]
 
 > 한국 R&B\. The new & fresh K\-R&B is here\. \(Cover: imzoo\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,712 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,722 likes - 50 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX089MWxS7QW5.md) - [plain]
 | 49 | [REM sleep \(Feat\. g0nny\)](https://open.spotify.com/track/50NicUJDfUkXeHcdkAvS5m) | [Kuonechan](https://open.spotify.com/artist/6ClAFFqc8VEOKSGTrvy8V5), [g0nny](https://open.spotify.com/artist/5GtOjehIkcAjP9ykHB3MMR) | [REM sleep \(Feat\. g0nny\)](https://open.spotify.com/album/0t1Bn1aRwsyy8GogimxUyH) | 4:25 |
 | 50 | [Dizzy](https://open.spotify.com/track/2KVIe3JZWBKj8lUvicHERa) | [KYUL](https://open.spotify.com/artist/10LaysU4hUTEGtWwC0Zbrm) | [Dizzy](https://open.spotify.com/album/29tlrQQCnBGwX6YwUgR3xw) | 3:14 |
 
-Snapshot ID: `AAAAAG+14nYHjq6MywIh0v5uIbNQcX4M`
+Snapshot ID: `AAAAAAfN28Dar77lFYbk4YU70ye6lcg4`

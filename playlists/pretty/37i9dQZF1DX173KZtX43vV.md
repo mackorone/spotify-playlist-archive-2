@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX173KZtX43vV.md) - [plain]
 
 > The newest arrivals\. Cover: Chip
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,636 likes - 50 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,634 likes - 50 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX173KZtX43vV.md) - [plain]
 | 49 | [THOUGHT I KNEW YOU](https://open.spotify.com/track/3QSsUdzQ8atIYKXxtIoWbB) | [CROOKS INC.](https://open.spotify.com/artist/50HRK8mAnUhlSOOp7MgZxp) | [THOUGHT I KNEW YOU](https://open.spotify.com/album/5qLAQ3WZAYnABPfgIN6EZ9) | 5:09 |
 | 50 | [STACKA](https://open.spotify.com/track/3foEr91W6Rv4WXIhpiWWFC) | [KIRBS](https://open.spotify.com/artist/1ZzoRMK01oIoH21Rim84Rf) | [STACKA](https://open.spotify.com/album/14SrxACGDhWfhLB2WyDZfJ) | 2:02 |
 
-Snapshot ID: `AAAAAIvVkWRr8ZJ2wtBdwJSEbewsawQx`
+Snapshot ID: `AAAAALhQaD/JfpAH3kWx1pMllprU+hkh`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWlW7KLhEhCZ.md) - [plain]
 
 > Lançamentos e novos nomes do trap nacional\. Foto: Massaru
 
-[Spotify](https://open.spotify.com/user/spotify) - 166,186 likes - 75 songs - 3 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 166,171 likes - 75 songs - 3 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWlW7KLhEhCZ.md) - [plain]
 | 9 | [Sex Symbol](https://open.spotify.com/track/7yLDQAauPNruedFlbNeo99) | [LAI$ROSA](https://open.spotify.com/artist/74sURGnGYZ0MsuL61biTCw), [Duquesa](https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx), [otrashy](https://open.spotify.com/artist/7z0MVnhMYi2JMaFlmkIICD), [UM ENT](https://open.spotify.com/artist/1ozY6QxjXGAwoU88CfyAWT), [Jojo Baby](https://open.spotify.com/artist/6PZt0GDf28Kg2smT0qq1nM) | [Ainda Bem Que Eu Não Morri](https://open.spotify.com/album/1iFMtEsYWGh7zPqubXmcBW) | 2:40 |
 | 10 | [Motoqueiro Fantasma](https://open.spotify.com/track/4Pe1SrzHavgnvWIPP1dWbU) | [Gbzxda](https://open.spotify.com/artist/0FqJvK48dvsnQudqvrfix1), [Greezy](https://open.spotify.com/artist/3exY81LSlWqpL03GFPTEgB), [Drummond](https://open.spotify.com/artist/11SKuSqWt1KyNO22CSTsiq) | [Motoqueiro Fantasma](https://open.spotify.com/album/0QjynBc3G8KUHppE8oIgsC) | 2:01 |
 | 11 | [BODY SPLASH](https://open.spotify.com/track/7pQcNyRxw1VIbTGOoK3jOU) | [Moreir4](https://open.spotify.com/artist/67Ly0I5kLhLHjlT6L2dJTW), [Kweller](https://open.spotify.com/artist/4W4NkfM4A1sX2S2bfYlV07), [Realygust](https://open.spotify.com/artist/3bROhFFvPjVhM0unTjUK6q), [NAVII](https://open.spotify.com/artist/2HGEM94Dgn5GN35TFjjfgb) | [CHORA AGORA, RI DEPOIS](https://open.spotify.com/album/5QsgCy0UQ7dSx1ZfQl8nnr) | 2:28 |
-| 12 | [Bigode](https://open.spotify.com/track/06nxQTzWGwGLgpwVXbRvas) | [Young Nego K](https://open.spotify.com/artist/5T3F7IclObjDyHZ7ZG76bw), [Leviano](https://open.spotify.com/artist/0xEdwBYYjxw6wk179Tq2sJ), [Ferrari offG](https://open.spotify.com/artist/0VlljnadDEDOcDVGTFQE8T) | [Bigode](https://open.spotify.com/album/7MaPAzoX25CKTv0KyC9xK0) | 3:17 |
+| 12 | [Bigode](https://open.spotify.com/track/06nxQTzWGwGLgpwVXbRvas) | [Young Nego K](https://open.spotify.com/artist/5T3F7IclObjDyHZ7ZG76bw), [Leviano](https://open.spotify.com/artist/0xEdwBYYjxw6wk179Tq2sJ), [Ferrari offG](https://open.spotify.com/artist/0VlljnadDEDOcDVGTFQE8T), [DJ Kaio Mix](https://open.spotify.com/artist/74gBEMW9nABFurusi73PkB) | [Bigode](https://open.spotify.com/album/7MaPAzoX25CKTv0KyC9xK0) | 3:17 |
 | 13 | [GLOCK DE TAMBOR](https://open.spotify.com/track/6ptU17q9h6CtzggEwWBDz5) | [TDR](https://open.spotify.com/artist/0YRQuRQFvzYcxeLsxsecbU), [LIMÃO](https://open.spotify.com/artist/4uXop3eLCglwjtm6tlGPIB), [25monteiro](https://open.spotify.com/artist/5rSXqaAnXXpBhwCDeQ94eJ), [Suke](https://open.spotify.com/artist/1fVf1HVHHcMdf7mfB32tXg), [FELIX](https://open.spotify.com/artist/1teYp3F6QcqrqvI9PDiCTY), [Pedrix](https://open.spotify.com/artist/6Kvajdlb4SCfkEuajloA3q) | [GLOCK DE TAMBOR](https://open.spotify.com/album/2XwruWHNHNcAbQSZI9zuW1) | 2:36 |
 | 14 | [Original Gangsta](https://open.spotify.com/track/2F5tSXD99lfWNANU5ignbu) | [Matoco](https://open.spotify.com/artist/0P24tsiuTUInzOwbEM6LXG), [Predella](https://open.spotify.com/artist/3lMQtpA4i6FrIe6DmDfDVa), [Gordao O Don](https://open.spotify.com/artist/4ieJCeK04X2h09LAiC3ONt), [Filbeats](https://open.spotify.com/artist/0C1TQdWE8gSdIdZkyQhcdP) | [Original Gangsta](https://open.spotify.com/album/02wvQdjSpTed9N8mVqguEm) | 2:46 |
 | 15 | [Tarantino](https://open.spotify.com/track/3O2GNyTXeuHB3DchU288FR) | [West Reis](https://open.spotify.com/artist/5MZ71Xv0o1bOzgC0OYKkRp) | [Tarantino](https://open.spotify.com/album/14vRzOI8gBKPDAeHzrIhW3) | 2:18 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWlW7KLhEhCZ.md) - [plain]
 | 74 | [FARTURA](https://open.spotify.com/track/3DS8RM0uC1w5CP86vh32kM) | [Kain](https://open.spotify.com/artist/2FayqmwmL9Zxd4vErhPNgN), [paniagonobeat](https://open.spotify.com/artist/3Z3KpO4RqycQD8f4hfnT3g) | [FARTURA](https://open.spotify.com/album/3ystrcJcLcjFpdhE0yq5kJ) | 2:27 |
 | 75 | [Fatos Reais](https://open.spotify.com/track/1bRZKPWiVdjC4jNQzJzk0f) | [Boaventura](https://open.spotify.com/artist/0HNv7LfoPFCBtfdeiFIXPe), [Ayo Th](https://open.spotify.com/artist/5peXkFS2EUmRp7Llv7yDty) | [Fatos Reais](https://open.spotify.com/album/30lzqW1TGAtj0895NLmGb6) | 2:22 |
 
-Snapshot ID: `AAAAADpwmMrxLLCqX8VwbOy+w/h9wBlM`
+Snapshot ID: `AAAAAMknbUbIWngtJw5nYExMZ6oUynlG`

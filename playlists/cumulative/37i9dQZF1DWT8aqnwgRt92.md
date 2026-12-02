@@ -4,7 +4,7 @@
 
 > Hottest Anime hits & best new tracks for all Anime fans! 最新アニメシーンの話題曲をまとめてお届け！Illustration by <a href="https://www.instagram.com/nostalook7090/">NOSTALOOK</a>
 
-2,937 songs - 7 day 13 hr 1 min
+2,939 songs - 7 day 13 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1241,6 +1241,7 @@
 | [Sesame](https://open.spotify.com/track/1DuTUxS7cBQf2ypQipYhfM) | [Kroi](https://open.spotify.com/artist/4S8J8Nct8lHsbzAeNJXcJa) | [Sesame](https://open.spotify.com/album/0N9P2qMUSX7GxdNiPkIehH) | 3:32 | 2024-01-09 | 2024-04-05 |
 | [Setsunano Chikai](https://open.spotify.com/track/1YKBiydKeMfqHXwDECHLU6) | [Neko Hacker](https://open.spotify.com/artist/2aQ9IoRPwXEhhBVj4wbS46), [由崎司](https://open.spotify.com/artist/57nGnwFiNGNY5t77bVWWw2) | [Setsunano Chikai](https://open.spotify.com/album/5RxLQesE8xz3LsCwyrLIDn) | 3:40 | 2023-04-08 | 2023-07-12 |
 | [SHAKARIKI!!](https://open.spotify.com/track/6GBSD84J7Q0Bqmtzje4OU2) | [宮﨑 歩](https://open.spotify.com/artist/4Hjely5D21wDWfluTrZRhT), [Takayoshi Tanimoto](https://open.spotify.com/artist/5nCVXtvsB2KsngsMbk8Hat) | [SHAKARIKI!! / Limitless Dreams](https://open.spotify.com/album/2fPLZEM0Ejd3SdTLT237CQ) | 3:45 | 2026-11-24 |  |
+| [Shake! spit out](https://open.spotify.com/track/7JwSY9czYqzYpLiz3oQtep) | [Tempalay](https://open.spotify.com/artist/5IlQkA8Lq4X0dOWHBumeJP) | [Shake! spit out](https://open.spotify.com/album/53xQNRQt2L436iHyFVnpXX) | 4:23 | 2026-12-01 |  |
 | [Shalala](https://open.spotify.com/track/0ritXlDSI45OOpEyw8Naby) | [ピラフ星人](https://open.spotify.com/artist/7LCvObtg5MA10WBd4DiK1E) | [Shalala](https://open.spotify.com/album/0NqCHUbTXCtfVYitYgWhM5) | 2:52 | 2026-04-18 | 2026-07-08 |
 | [Shambles](https://open.spotify.com/track/590KvwnYag62VRzmXM7dOk) | [BAND\-MAID](https://open.spotify.com/artist/5Wh3G01Xfxn2zzEZNpuYHH) | [Shambles](https://open.spotify.com/album/4hhkj6li1ULllYOZJHFt7w) | 3:22 | 2023-08-06 | 2023-10-04 |
 | [Share](https://open.spotify.com/track/3PRRGO7BnuyiXu8e6EiTbR) | [YUKI](https://open.spotify.com/artist/380DW51qbu5pSP8crFRIII) | [Share](https://open.spotify.com/album/2UwvE18GEMsWdXyvs0HYfE) | 3:57 | 2025-12-16 | 2026-01-21 |
@@ -1407,7 +1408,7 @@
 | [TENSEI!!](https://open.spotify.com/track/5kPpp7GKxj8dr1Bj9r7gWd) | [shukatsuclub](https://open.spotify.com/artist/3R2FK3WS1nBCJuaerq98Ra) | [TENSEI!!](https://open.spotify.com/album/4HnchHw8vcOGSuSCPllY64) | 3:22 | 2026-04-07 | 2026-07-04 |
 | [TENTO](https://open.spotify.com/track/69Zbz5sTyrvn3v7vIyWYGW) | [sajou no hana](https://open.spotify.com/artist/014bW80BPmy5WVcFBoHwNq) | [OPENING THEME FROM TV SERIES ”IS IT WRONG TO TRY TO PICK UP GIRLS IN A DUNGEON? IV” TENTO](https://open.spotify.com/album/4aMD2s6KojE4jFNKEhfSID) | 3:40 | 2022-08-23 | 2022-10-19 |
 | [Tenuto](https://open.spotify.com/track/5GITkeU06Cn3mrFCz2eQ55) | [Re:vale](https://open.spotify.com/artist/6HZWwafY9e39VNy6gFFgrU) | [Tenuto](https://open.spotify.com/album/5zI76VBCBUciGGE2gErCYo) | 2:50 | 2025-04-15 | 2025-04-30 |
-| [TERASE](https://open.spotify.com/track/0jrzB8QjvZLiCiwNfQqorF) | [GROTESQQQUE](https://open.spotify.com/artist/1In8PNOPWYnzc6PCjisqCn), [一ノ瀬みか](https://open.spotify.com/artist/0MVOHHDO1LA2XtowO6pVMw) | [TERASE](https://open.spotify.com/album/2HzcoDWuxrM5LSqnBuAfKo) | 3:04 | 2026-10-13 |  |
+| [TERASE](https://open.spotify.com/track/0jrzB8QjvZLiCiwNfQqorF) | [GROTESQQQUE](https://open.spotify.com/artist/1In8PNOPWYnzc6PCjisqCn), [一ノ瀬みか](https://open.spotify.com/artist/0MVOHHDO1LA2XtowO6pVMw) | [TERASE](https://open.spotify.com/album/2HzcoDWuxrM5LSqnBuAfKo) | 3:04 | 2026-10-13 | 2026-12-02 |
 | [TEST ME](https://open.spotify.com/track/1chmVQLbEPT5890S0X55pe) | [CHANMINA](https://open.spotify.com/artist/2vjeuQwzSP5ErC1S41gONX) | [TEST ME](https://open.spotify.com/album/4zWZzoe6u8FdjSYowVPKeZ) | 2:51 | 2026-01-15 | 2026-04-22 |
 | [That's!Chojo](https://open.spotify.com/track/14hfMbjvmRgDLFylGdNcGp) | [M!LK](https://open.spotify.com/artist/4jhJ8cnJ9vYKyCh289nuwQ) | [That's!Chojo](https://open.spotify.com/album/4SNGfkQqV53jzZp55DxYDl) | 3:25 | 2026-11-03 |  |
 | [thaumazein \-theme from "Orb: On the Movements of the Earth"](https://open.spotify.com/track/4bAIeBjw6v2z3uxMS8dwuu) | [Kensuke Ushio](https://open.spotify.com/artist/4L0gz16xuM1as1OgYzh1SR) | [アニメ「チ。 ー地球の運動についてー」オリジナル・サウンドトラック](https://open.spotify.com/album/39wfmKWvJDJ71CUcSgeytz) | 3:16 | 2025-04-08 | 2025-04-23 |
@@ -1498,7 +1499,7 @@
 | [un\_mute](https://open.spotify.com/track/3u5awR3XHHpmdn0nQWf5ul) | [Maaya Sakamoto](https://open.spotify.com/artist/4zT3gUH3Xb50swQKT4E9vw) | [WOWOW Original Animation "The Fire Hunter" Ending Theme Song / TV Animation "REVENGER" Ending Theme Song Mada Tooku ni Iru / un\_mute](https://open.spotify.com/album/4N1Iw4L0uoPVrjNl3GfZPn) | 4:57 | 2023-01-24 | 2023-04-12 |
 | [un\_mute](https://open.spotify.com/track/5eaP3rpHtO5HdhFSivEmuF) | [Maaya Sakamoto](https://open.spotify.com/artist/4zT3gUH3Xb50swQKT4E9vw) | [WOWOWオリジナルアニメ「火狩りの王」エンディングテーマ / TVアニメ「REVENGER」エンディングテーマ まだ遠くにいる / un\_mute](https://open.spotify.com/album/6gGM1wmwOjwXZyOjkFu43t) | 4:57 | 2023-01-24 | 2023-01-26 |
 | [UNBREAKABLE](https://open.spotify.com/track/6ADm4DCsnNeNfd2rFQO2iW) | [THE JET BOY BANGERZ from EXILE TRIBE](https://open.spotify.com/artist/3fjFsQiDcaCYsbcnFz3Rhi) | [UNBREAKABLE](https://open.spotify.com/album/6CyJ71Q6qKEPmpaIOGEJVu) | 2:51 | 2024-10-22 | 2024-10-30 |
-| [Unbroken](https://open.spotify.com/track/3zyIPd2EGVwGVuKWWTOnZ2) | [MADKID](https://open.spotify.com/artist/1tofuk7dTZwb6ZKsr7XRKB) | [Unbroken / ボンバラマン](https://open.spotify.com/album/5RbEQ3GxD6XoupE15RJuzN) | 3:31 | 2026-10-13 |  |
+| [Unbroken](https://open.spotify.com/track/3zyIPd2EGVwGVuKWWTOnZ2) | [MADKID](https://open.spotify.com/artist/1tofuk7dTZwb6ZKsr7XRKB) | [Unbroken / ボンバラマン](https://open.spotify.com/album/5RbEQ3GxD6XoupE15RJuzN) | 3:31 | 2026-10-13 | 2026-12-02 |
 | [Unchain My Heart](https://open.spotify.com/track/5jTGd5IrklxcK5cLBe6b4R) | [助川真蔵](https://open.spotify.com/artist/3YOcoyf6YDFCmTc7T29rha) | [Unchain My Heart](https://open.spotify.com/album/6TP5UqhCipwsgHQCggzF1m) | 3:33 | 2026-02-24 | 2026-03-12 |
 | [UnchainxUnchain](https://open.spotify.com/track/35mObsHy7Yg46yxAKNcxFU) | [Amber's](https://open.spotify.com/artist/02uHSOwZg81iN67YEBbc0O) | [UnchainxUnchain](https://open.spotify.com/album/2rV5leOQvSClJkEIeeWMI7) | 4:02 | 2024-07-05 | 2024-10-04 |
 | [Unconventional Human](https://open.spotify.com/track/4cUylU8OCq19DcHQVJtE6c) | [Kaori Maeda](https://open.spotify.com/artist/5uZjp2LZ0JGqmLfAFDOrkd) | [Unconventional Human](https://open.spotify.com/album/5ybnMCIpBK60YBRlkVhPAp) | 3:41 | 2024-04-10 | 2024-04-19 |
@@ -2539,6 +2540,7 @@
 | [恋人以上、好き未満 \- TV Size](https://open.spotify.com/track/7yRUwPAlgUo6o4y8UaoxBB) | [=LOVE](https://open.spotify.com/artist/1j2WhcTW00Zd2SjFYsJVc6) | [恋人以上、好き未満 \(TV Size\)](https://open.spotify.com/album/0s31YyQe1uTbyBRCKplrDN) | 1:29 | 2025-01-07 | 2025-01-15 |
 | [恋愛ミリフィルム](https://open.spotify.com/track/19BFUoZ7NSxD1toOmGRh6L) | [halca](https://open.spotify.com/artist/2xOEM6pRUsLhlx2PzaQuK2) | [恋愛ミリフィルム](https://open.spotify.com/album/2KrmynsmgJbJLLOuAOn1fM) | 3:27 | 2023-07-11 | 2023-10-04 |
 | [恋愛脳](https://open.spotify.com/track/6ov7dWfxJsadTqkGZbmKOI) | [Nanawoakari](https://open.spotify.com/artist/06jSjpC81wzjoUoE61Fhdn) | [恋愛脳](https://open.spotify.com/album/7DcfUaVT0xSAmFByPZUNIm) | 3:09 | 2022-07-12 | 2022-10-19 |
+| [息](https://open.spotify.com/track/3AHQN2eBn1AxdSomzem9CT) | [Nowlu](https://open.spotify.com/artist/0TAhk9VlgZqLcM4wn5nUpO) | [息](https://open.spotify.com/album/56r5qTSpcEFBnLiehnlh08) | 3:19 | 2026-12-01 |  |
 | [悪魔の子 \- KOHTA YAMAMOTO Remix](https://open.spotify.com/track/3iGgTjzoA6tFUD1KPTbdJQ) | [Higuchi Ai](https://open.spotify.com/artist/4GxWcui9BlMJH9VOOK5wav), [KOHTA YAMAMOTO](https://open.spotify.com/artist/2hE2ofc7IKD1iQ39HYU5N4) | [Rearrangement Reaction](https://open.spotify.com/album/2vPvV6BqCafISrQFtYQ1gu) | 4:04 | 2022-06-28 | 2022-07-29 |
 | [悲しみさえ大人びて](https://open.spotify.com/track/3x2Gfxh6jk60ZBAr1hH6xr) | [amazarashi](https://open.spotify.com/artist/6T4K8YuFc0JPDrYgABbxao) | [悲しみさえ大人びて](https://open.spotify.com/album/2yQEuKkCsYFOlwCi4sAOsZ) | 4:25 | 2026-10-06 |  |
 | [情熱だけで生きてみろ](https://open.spotify.com/track/1nv63fvOdzi7QEC0LrhzRV) | [LizNoir](https://open.spotify.com/artist/31zCA3lKnObwtGBbDNnNAt) | [情熱だけで生きてみろ](https://open.spotify.com/album/1X53XESQsUjXgzkmGuJyyP) | 3:28 | 2025-01-14 | 2025-04-05 |

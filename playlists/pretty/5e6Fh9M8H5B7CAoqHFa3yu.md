@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 364 likes - 2,961 songs - 7 day 3 hr 44 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 364 likes - 2,963 songs - 7 day 3 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -2969,5 +2969,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 2959 | [YOU CAN BE YOU](https://open.spotify.com/track/0LbRogv9KGfUHef2x9N3dX) | [Meester Do](https://open.spotify.com/artist/1FVbmIOPjODNt5IlM9r7vT) | [YOU CAN BE YOU](https://open.spotify.com/album/0My97ePR1QuMvrUGj7RLpT) | 1:56 |
 | 2960 | [Sandlot Crush](https://open.spotify.com/track/4bC9oz7q9WJ7bf8WZxxvJO) | [4est Fleur](https://open.spotify.com/artist/1e6iPCtpgbbp5rs49IsDOK) | [Sandlot Crush](https://open.spotify.com/album/0jbKkXE3em5BLNNwYt9pJm) | 3:14 |
 | 2961 | [Stay for a While](https://open.spotify.com/track/5G5n2OTRpZzOOG1gmdIRdQ) | [N3RO](https://open.spotify.com/artist/3VH4ac2WZh76HJm6nqIPIF) | [Stay for a While](https://open.spotify.com/album/4cF2R40r11Zp5suf7uArjY) | 3:54 |
+| 2962 | [I’m Just Done](https://open.spotify.com/track/0j52oTrDSCgTceK2eEIaV7) | [Hafz.](https://open.spotify.com/artist/2phHvkbTp0Gq4ert6PstjR) | [Still Here](https://open.spotify.com/album/7GnF8WgEvLz6zB8zX6FM0A) | 3:33 |
+| 2963 | [Heartless boy](https://open.spotify.com/track/7xXox9e0m5zXadAgUDDg1o) | [tearful](https://open.spotify.com/artist/6dgOtybDlazA0WetD97OZi), [lucille](https://open.spotify.com/artist/0g6CutYJWOLpnIfjju8n8o) | [Heartless boy](https://open.spotify.com/album/23ItqYbVurtetVJQ8BoDl8) | 1:16 |
 
-Snapshot ID: `AAAMbVp7+/CXhYM4JtFNd1B5D9czZWun`
+Snapshot ID: `AAAMb2U4jIwcidxYX5xjG3ezrzd2tSWF`

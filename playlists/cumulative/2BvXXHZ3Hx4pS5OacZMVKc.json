@@ -2032,7 +2032,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 130000,
       "name": "Club Etiquette",
       "url": "https://open.spotify.com/track/5tUW84qgiA1zy3DGTNy6mL"
@@ -6056,7 +6056,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 283943,
       "name": "let it go",
       "url": "https://open.spotify.com/track/2hEGhvanCinqXiRwsEf11y"
@@ -8320,7 +8320,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 163018,
       "name": "Permanente",
       "url": "https://open.spotify.com/track/4kgPknXwGR4Q9MPXvCa9vZ"
@@ -8456,6 +8456,24 @@
       "duration_ms": 238111,
       "name": "Pixie Dust",
       "url": "https://open.spotify.com/track/5YSrjQy3rvbQ0ZfQz3wrRQ"
+    },
+    {
+      "album": {
+        "name": "Places Like That",
+        "url": "https://open.spotify.com/album/1CxvRAvajB4V5XAbJbyeUT"
+      },
+      "artists": [
+        {
+          "name": "Ascence",
+          "url": "https://open.spotify.com/artist/4nE5XDjvi5Gd4XbVnHGjnE"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179612,
+      "name": "Places Like That",
+      "url": "https://open.spotify.com/track/6rgObEJoMSHm2gUwSezfea"
     },
     {
       "album": {
@@ -11003,6 +11021,28 @@
     },
     {
       "album": {
+        "name": "Take You On",
+        "url": "https://open.spotify.com/album/1lFlhbxQGWFVXH8TH9Eydm"
+      },
+      "artists": [
+        {
+          "name": "James Mercy",
+          "url": "https://open.spotify.com/artist/6RJbFqgnnHvQcq8TGdCIn2"
+        },
+        {
+          "name": "PhiloSofie",
+          "url": "https://open.spotify.com/artist/5Mvx3dMV17trz9HTdF2AkQ"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179617,
+      "name": "Take You On",
+      "url": "https://open.spotify.com/track/710CKUf6T72RW4uFJfMRIQ"
+    },
+    {
+      "album": {
         "name": "Taking Control",
         "url": "https://open.spotify.com/album/7AnUMZAuOTuIIKYnkv5mhH"
       },
@@ -12193,6 +12233,32 @@
     },
     {
       "album": {
+        "name": "Walk On Water",
+        "url": "https://open.spotify.com/album/6g9GjsV0C6xszmocxt2Yb2"
+      },
+      "artists": [
+        {
+          "name": "NCT",
+          "url": "https://open.spotify.com/artist/5iWNGhdgW9MA0l5AqFLqh9"
+        },
+        {
+          "name": "Southby",
+          "url": "https://open.spotify.com/artist/30UL7vK03suadfI9eqNYLA"
+        },
+        {
+          "name": "Emily J",
+          "url": "https://open.spotify.com/artist/5ChprbFpHquoq5pkUUdY0v"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220689,
+      "name": "Walk On Water",
+      "url": "https://open.spotify.com/track/6UWHjVoKOBXbhROLqaR7aQ"
+    },
+    {
+      "album": {
         "name": "wanna do",
         "url": "https://open.spotify.com/album/30CQ6sTIIBor6L2o7BgZfE"
       },
@@ -12304,6 +12370,28 @@
       "duration_ms": 228571,
       "name": "Warriors",
       "url": "https://open.spotify.com/track/67CXgSwER3AaTU67HhxJCO"
+    },
+    {
+      "album": {
+        "name": "Warzone",
+        "url": "https://open.spotify.com/album/4N90VnAOHjdh8ThrBg5JP8"
+      },
+      "artists": [
+        {
+          "name": "Clarx",
+          "url": "https://open.spotify.com/artist/0FlpBojQwomu07ckcyz3wr"
+        },
+        {
+          "name": "Zaug",
+          "url": "https://open.spotify.com/artist/2EaTQL9xXLLtRR3ypvRqL1"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162916,
+      "name": "Warzone",
+      "url": "https://open.spotify.com/track/64qVXnxLCOTbQoRrDbfv3y"
     },
     {
       "album": {

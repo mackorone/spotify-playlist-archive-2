@@ -1,12 +1,12 @@
 {
   "description": "Zeit f\u00fcr Pl\u00e4tzchen backen, Schlittschuhlaufen und Schneemann bauen \ud83c\udf6a\u26f8\ufe0f\u2603\ufe0f",
-  "num_followers": 64145,
+  "num_followers": 64156,
   "original_name": "Familienzeit: Winter",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFbGhZwAjGBP4iBlQU8O939S6JRh",
+  "snapshot_id": "AAAAADaT4TGsmEET/hDfBNamA89Uyec/",
   "tracks": [
     {
       "added_at": "2026-11-27 16:58:59",
@@ -544,9 +544,9 @@
           "url": "https://open.spotify.com/artist/1Vvvx45Apu6dQqwuZQxtgW"
         }
       ],
-      "duration_ms": 132000,
-      "name": "Jingle Bell Rock",
-      "url": "https://open.spotify.com/track/0caSruLqxxGi59rkMPQAn6"
+      "duration_ms": 216333,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/38cSfKVAUI3Mn9fOIyZi9Y"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -639,22 +639,6 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Weihnachten unter Wasser XXL-Edition *** 2026",
-        "url": "https://open.spotify.com/album/174QM1gHhhWImDFduoN2FK"
-      },
-      "artists": [
-        {
-          "name": "SpongeBob Schwammkopf",
-          "url": "https://open.spotify.com/artist/4nzfncntC1DiwIFMARUT2w"
-        }
-      ],
-      "duration_ms": 167981,
-      "name": "Fast ist es Weihnachten (Merry Christmas)",
-      "url": "https://open.spotify.com/track/67HWH8CPX4Q1ocIiwXF0mj"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
         "name": "Giraffenaffen 4 - Winterzeit",
         "url": "https://open.spotify.com/album/4NA5h5vfjAStxzWPqORxsl"
       },
@@ -707,6 +691,22 @@
       "duration_ms": 205226,
       "name": "Leise rieselt der Schnee",
       "url": "https://open.spotify.com/track/5ElQqxkOJVS1sGSw7Xycsm"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Weihnachten unter Wasser XXL-Edition *** 2026",
+        "url": "https://open.spotify.com/album/174QM1gHhhWImDFduoN2FK"
+      },
+      "artists": [
+        {
+          "name": "SpongeBob Schwammkopf",
+          "url": "https://open.spotify.com/artist/4nzfncntC1DiwIFMARUT2w"
+        }
+      ],
+      "duration_ms": 167981,
+      "name": "Fast ist es Weihnachten (Merry Christmas)",
+      "url": "https://open.spotify.com/track/67HWH8CPX4Q1ocIiwXF0mj"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -855,22 +855,6 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Winterlieder: Bayerisch-Verschmitzte Kinderlieder f\u00fcr Winter und Weihnachten",
-        "url": "https://open.spotify.com/album/6YzQeq4xFBkK29bKA1RgQJ"
-      },
-      "artists": [
-        {
-          "name": "Sternschnuppe",
-          "url": "https://open.spotify.com/artist/08M6tIv9n50XyVLtABiZG5"
-        }
-      ],
-      "duration_ms": 273725,
-      "name": "Eisb\u00e4rn (Kinderlied zum Winter)",
-      "url": "https://open.spotify.com/track/4gyo2WVkVnMnncxuxfsGJi"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
         "name": "Wir sind die Wichtel",
         "url": "https://open.spotify.com/album/5EHR8zntKL9n3zLAoObvSq"
       },
@@ -883,6 +867,22 @@
       "duration_ms": 169627,
       "name": "Wir sind die Wichtel",
       "url": "https://open.spotify.com/track/5Z4oTHTkzt1hDD5DO0jzB0"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Winterlieder: Bayerisch-Verschmitzte Kinderlieder f\u00fcr Winter und Weihnachten",
+        "url": "https://open.spotify.com/album/6YzQeq4xFBkK29bKA1RgQJ"
+      },
+      "artists": [
+        {
+          "name": "Sternschnuppe",
+          "url": "https://open.spotify.com/artist/08M6tIv9n50XyVLtABiZG5"
+        }
+      ],
+      "duration_ms": 273725,
+      "name": "Eisb\u00e4rn (Kinderlied zum Winter)",
+      "url": "https://open.spotify.com/track/4gyo2WVkVnMnncxuxfsGJi"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -995,22 +995,6 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Winterzauberlieder",
-        "url": "https://open.spotify.com/album/5Xhwclz0kD81yrmXZxOpFw"
-      },
-      "artists": [
-        {
-          "name": "Pettersson und Findus",
-          "url": "https://open.spotify.com/artist/3YZqnPKdtP5qP4LSvrgx9i"
-        }
-      ],
-      "duration_ms": 209600,
-      "name": "Die Schlittenfahrt",
-      "url": "https://open.spotify.com/track/0Gy5ko2FkfuTlLHfXD6IhS"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
         "name": "Endlich Winter!",
         "url": "https://open.spotify.com/album/09wNwzLZ3ahuBq3x0XyQ6o"
       },
@@ -1023,6 +1007,22 @@
       "duration_ms": 168653,
       "name": "Heut Nacht hat's geschneit",
       "url": "https://open.spotify.com/track/0SpVxx8P0b28qNDuNFmg1g"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Winterzauberlieder",
+        "url": "https://open.spotify.com/album/5Xhwclz0kD81yrmXZxOpFw"
+      },
+      "artists": [
+        {
+          "name": "Pettersson und Findus",
+          "url": "https://open.spotify.com/artist/3YZqnPKdtP5qP4LSvrgx9i"
+        }
+      ],
+      "duration_ms": 209600,
+      "name": "Die Schlittenfahrt",
+      "url": "https://open.spotify.com/track/0Gy5ko2FkfuTlLHfXD6IhS"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -1127,22 +1127,6 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Das gr\u00fcne Album",
-        "url": "https://open.spotify.com/album/3WC4sMPs1yTwu6rukwUu4R"
-      },
-      "artists": [
-        {
-          "name": "Nilsen",
-          "url": "https://open.spotify.com/artist/13x0bektBEknCM276OqYMn"
-        }
-      ],
-      "duration_ms": 122120,
-      "name": "Winterzeit",
-      "url": "https://open.spotify.com/track/5hrDo5pej0NZIc6IZIWME5"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
         "name": "Dibedibedab!",
         "url": "https://open.spotify.com/album/3XGodaK7gDSCt7MoYKb20y"
       },
@@ -1159,6 +1143,22 @@
       "duration_ms": 92146,
       "name": "KiKANiNCHEN-Weihnachtslied",
       "url": "https://open.spotify.com/track/5CfOAeldmtNqbNTubbTr7c"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
+        "name": "Das gr\u00fcne Album",
+        "url": "https://open.spotify.com/album/3WC4sMPs1yTwu6rukwUu4R"
+      },
+      "artists": [
+        {
+          "name": "Nilsen",
+          "url": "https://open.spotify.com/artist/13x0bektBEknCM276OqYMn"
+        }
+      ],
+      "duration_ms": 122120,
+      "name": "Winterzeit",
+      "url": "https://open.spotify.com/track/5hrDo5pej0NZIc6IZIWME5"
     },
     {
       "added_at": "2026-11-27 16:58:59",

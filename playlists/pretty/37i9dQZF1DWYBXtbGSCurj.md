@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBXtbGSCurj.md) - [plain]
 
 > O Trap brasileiro puro ouro, pra você garimpar lançamentos\. Foto: Orochi
 
-[Spotify](https://open.spotify.com/user/spotify) - 607,578 likes - 74 songs - 3 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 607,519 likes - 74 songs - 3 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -83,4 +83,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBXtbGSCurj.md) - [plain]
 | 73 | [LILI](https://open.spotify.com/track/5idNjKKDqDgEEJflH3tND4) | [Gaah](https://open.spotify.com/artist/5UyZmlEwvavnaxEQgggaal), [Prod Gomes](https://open.spotify.com/artist/2OykwFvrdokATKdUQPGAFA), [iagguprod](https://open.spotify.com/artist/5cfItb47C9bpeRAiPB62qL) | [Todo Lucro é Pouco](https://open.spotify.com/album/4oH7VcNMKlmlKoVY4ARDb1) | 2:14 |
 | 74 | [Ramé](https://open.spotify.com/track/2KIveVSpXcrKwmTZ3NoAfA) | [Leal](https://open.spotify.com/artist/1BnymgkHol5jSOx3KBkBjs), [MX Records](https://open.spotify.com/artist/2SmF9aooF9FNl6F3xkEQsE), [Se7e Beats](https://open.spotify.com/artist/5FazMHHPkgx22z62GEdemR) | [VENI VIDI VICI](https://open.spotify.com/album/1QhE6KZaYxAk5Sk9q0BeT5) | 2:02 |
 
-Snapshot ID: `AAAAANtx+yOidcf/dlk35OivpBo3rr48`
+Snapshot ID: `AAAAALmHqsQjlsiOGyGnHr7kKMzIx0mB`

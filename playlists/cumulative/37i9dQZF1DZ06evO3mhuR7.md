@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-201 songs - 22 hr 54 min
+202 songs - 23 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -149,6 +149,7 @@
 | [prism](https://open.spotify.com/track/4hLvu9C8Dgilg8ROt2j80D) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [prism](https://open.spotify.com/album/3paJmYEdE6EDpMBdv8rTTw) | 9:43 | 2023-02-25 | 2023-05-05 |
 | [prism](https://open.spotify.com/track/5av28xzECxuWxqU1PoWy3z) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Prism \(Deluxe\)](https://open.spotify.com/album/4CK8suk0SpQLATGK5qLodk) | 9:43 | 2026-05-12 | 2026-05-17 |
 | [Promis](https://open.spotify.com/track/43V7oxArZZrZZWDABM3FpX) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Cydonia](https://open.spotify.com/album/104kapJ0A7RBMaNKzL4oD6) | 5:27 | 2022-07-28 | 2026-07-03 |
+| [Purgatory](https://open.spotify.com/track/6YkjFhxLMSnpt4H6G1i8bT) | [Sedibus](https://open.spotify.com/artist/1lUshJ8UbLawZ3bH85qgA4), [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Seti](https://open.spotify.com/album/1BVHQTOW8YAZItMWZaeR01) | 9:17 | 2026-12-02 |  |
 | [P\~1](https://open.spotify.com/track/1QzPlRpsTNvqThd5htSiA4) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Buddhist Hipsters](https://open.spotify.com/album/0qp9tOW3mXLTfVTLbziEif) | 6:06 | 2025-10-12 |  |
 | [Red Summer \(The Coup Is Over\) \- The Orb Koskiewicz Mix](https://open.spotify.com/track/3GLWWz08XIjJy2YKL0UqsX) | [sun electric](https://open.spotify.com/artist/0aJ1FZmpkkzD6RiZe33EFR), [Inga Humpe](https://open.spotify.com/artist/1LKxP07lONAgr8Yvr5YXSa), [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Will The World Remember? — Sun Electric On Zang Tuum Tumb](https://open.spotify.com/album/5pMhTBRzs8Trk1wNIwiSWD) | 7:24 | 2023-12-30 | 2024-03-22 |
 | [Ripples](https://open.spotify.com/track/65lvKJ480u9XNFACkKsPII) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Okie Dokie It´s The Orb On Kompakt](https://open.spotify.com/album/3m3V6T3l7IczkqgMKy5QVI) | 5:51 | 2022-06-12 |  |
@@ -161,7 +162,7 @@
 | [Say Cheese \- Siberian Tiger Cookie Mix](https://open.spotify.com/track/6aWUSS1czLVNMASHk84XNV) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Abolition of the Royal Familia](https://open.spotify.com/album/1euwyciwux1oVmj4r1Rf3X) | 5:27 | 2022-09-15 | 2022-10-11 |
 | [Secrets](https://open.spotify.com/track/26G57zuEtPi7YuUsW5fQwP) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Orblivion](https://open.spotify.com/album/7zt3eIX5HaSGMcpsClNKfn) | 5:32 | 2022-05-30 | 2024-11-10 |
 | [Seti \- Pt\. 2](https://open.spotify.com/track/772vBgryeQknjRX4pQsHcv) | [Sedibus](https://open.spotify.com/artist/1lUshJ8UbLawZ3bH85qgA4), [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Seti](https://open.spotify.com/album/1BVHQTOW8YAZItMWZaeR01) | 9:08 | 2026-11-30 |  |
-| [Sex \(Panoramic Sex Heal\)](https://open.spotify.com/track/09NyXR4PBVY1kyHjWLqMmI) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [COW / Chill Out, World!](https://open.spotify.com/album/0l5czlo6eYAxcpw95BtPVZ) | 1:39 | 2022-05-29 |  |
+| [Sex \(Panoramic Sex Heal\)](https://open.spotify.com/track/09NyXR4PBVY1kyHjWLqMmI) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [COW / Chill Out, World!](https://open.spotify.com/album/0l5czlo6eYAxcpw95BtPVZ) | 1:39 | 2022-05-29 | 2026-12-02 |
 | [Shape Shifters \(In Two Parts\) \- Coffee & Ghost Train Mix](https://open.spotify.com/track/44aGofylvEmsS6oFMDhG3d) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Abolition of the Royal Familia](https://open.spotify.com/album/1euwyciwux1oVmj4r1Rf3X) | 10:51 | 2022-05-30 | 2022-10-09 |
 | [Siren 33 \(Orphee Mirror\)](https://open.spotify.com/track/4KM94c8EBLbggsN37T7gfp) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [COW / Chill Out, World!](https://open.spotify.com/album/0l5czlo6eYAxcpw95BtPVZ) | 2:48 | 2022-05-29 |  |
 | [Slug Dub](https://open.spotify.com/track/1RlgZGAimtqGzNDLEZk6fG) | [The Orb](https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF) | [Orbvs Terrarvm](https://open.spotify.com/album/2cLITANiTl4sj0lTBR8Afg) | 15:49 | 2022-06-19 | 2022-09-22 |

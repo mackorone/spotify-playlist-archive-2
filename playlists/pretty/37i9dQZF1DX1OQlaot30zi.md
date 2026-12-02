@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 
 > Sempre aggiornata 😈 Con nuovi brani di MACE, Ele A, Latrelle,  PRACI, Yung Pips e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,420 likes - 108 songs - 4 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,416 likes - 108 songs - 4 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -117,4 +117,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 | 107 | [Rimorsi \(feat\. Ozone Dehumanizer\) \- remix](https://open.spotify.com/track/6uQn1s2piQ24J9eLzBHyuX) | [Emilio Paranoico](https://open.spotify.com/artist/2xdOdEbFRAeoFbKMSBu3sL), [Ozone Dehumanizer](https://open.spotify.com/artist/2T7ZaWYc2rjC2q3egoJmh0) | [Rimorsi \(feat\. Ozone Dehumanizer\) \[remix\]](https://open.spotify.com/album/1Rh5lex9UBSM7tc3xcB85x) | 2:56 |
 | 108 | [Nuovi eredi](https://open.spotify.com/track/6kqoiudNtoXK37rknlCXmE) | [Kres](https://open.spotify.com/artist/3Ek4gPnmrwsHtyQQWCdHsw) | [Nuovi eredi](https://open.spotify.com/album/6B8PMS4TCsUhJLLbyoyaAS) | 2:13 |
 
-Snapshot ID: `AAAAAJEDM52fiyubO8l9IAcGpmp5wDzz`
+Snapshot ID: `AAAAAGrKyz+H9Hc1P9uoCOdZOwluk3Bs`

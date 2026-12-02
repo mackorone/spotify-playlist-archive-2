@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2020-10-13",
-  "description": "All your girl crushes(\uac78\ud06c\ub7ec\uc26c) in one place. (Cover: CL)",
+  "description": "All your girl crushes(\uac78\ud06c\ub7ec\uc26c) in one place. (Cover: IVE)",
   "name": "Girl Krush",
   "tracks": [
     {
@@ -756,7 +756,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 135000,
       "name": "BABY ANGEL",
       "url": "https://open.spotify.com/track/7JXoLRWkHwObCvM7jpPcjL"
@@ -8620,6 +8620,32 @@
       "duration_ms": 186052,
       "name": "Remember",
       "url": "https://open.spotify.com/track/2eJAj4Jw8XfVz2Ywy7hyj3"
+    },
+    {
+      "album": {
+        "name": "Renegade",
+        "url": "https://open.spotify.com/album/2fWDtgrdBEKaMEOwU2LKd0"
+      },
+      "artists": [
+        {
+          "name": "THE SQUAD",
+          "url": "https://open.spotify.com/artist/34E7T9yA5afAcZUxEbv5wr"
+        },
+        {
+          "name": "IVE",
+          "url": "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+        },
+        {
+          "name": "PUBG",
+          "url": "https://open.spotify.com/artist/5vBr1F72rz450OU2iFazhM"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160855,
+      "name": "Renegade",
+      "url": "https://open.spotify.com/track/6CCjFtmUpXxnYuieTH811w"
     },
     {
       "album": {

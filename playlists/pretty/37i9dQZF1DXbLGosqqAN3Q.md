@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbLGosqqAN3Q.md) - [plain]
 
 > Music From "Genesis of Aquarion"!\(C\)2004 河森正治・サテライト/Project AQUARION
 
-[Spotify](https://open.spotify.com/user/spotify) - 15,512 likes - 46 songs - 2 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 15,517 likes - 46 songs - 2 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbLGosqqAN3Q.md) - [plain]
 | 9 | [創聖のアクエリオン \- From THE FIRST TAKE](https://open.spotify.com/track/5zPIBUSLef3uZkDLpNp78G) | [AKINO from bless4](https://open.spotify.com/artist/20RpnyBvpyBQVSABHEokTd) | [創聖のアクエリオン \- From THE FIRST TAKE](https://open.spotify.com/album/3Lh4QQRTOCaL6QRWDh5xRC) | 5:41 |
 | 10 | [創聖のアクエリオン　お兄さまと](https://open.spotify.com/track/3L03BbX18TMOXANsUlFDEH) | [AKINO](https://open.spotify.com/artist/4JPnS8d4UIBnRZf4FiOx6o) | [「創聖のアクエリオン」オリジナル・サウンドトラック](https://open.spotify.com/album/1Z47a2PIPGGzOUtzEccCuV) | 4:42 |
 | 11 | [アクエリウス](https://open.spotify.com/track/4snM4wtohdYF2GKgZxfgRc) | [Yoko Kanno](https://open.spotify.com/artist/0lbYsAt8JNKNjttbncKg8i) | [「創聖のアクエリオン」オリジナル・サウンドトラック](https://open.spotify.com/album/1Z47a2PIPGGzOUtzEccCuV) | 3:56 |
-| 12 | [high spirit](https://open.spotify.com/track/23DG3tHYEc6NBPQzVoEPvY) | [YOKO KANNO SEATBELTS](https://open.spotify.com/artist/0e1lnS4EKtBWYdiv1prf0u) | [「創聖のアクエリオン」オリジナル・サウンドトラック](https://open.spotify.com/album/1Z47a2PIPGGzOUtzEccCuV) | 3:06 |
+| 12 | [high spirit](https://open.spotify.com/track/23DG3tHYEc6NBPQzVoEPvY) | [SEATBELTS](https://open.spotify.com/artist/3U3zr5PCRa9ty74uN46iBa) | [「創聖のアクエリオン」オリジナル・サウンドトラック](https://open.spotify.com/album/1Z47a2PIPGGzOUtzEccCuV) | 3:06 |
 | 13 | [マッチョバトル](https://open.spotify.com/track/3oZqg3iSibs49HkyxLnuP3) | [保刈久明](https://open.spotify.com/artist/2XazeeCE2GUUuFa4EpAFKp) | [「創聖のアクエリオン」オリジナル・サウンドトラック](https://open.spotify.com/album/1Z47a2PIPGGzOUtzEccCuV) | 4:11 |
 | 14 | [カルタゴ　ノバ](https://open.spotify.com/track/5sRZHuxBC7y9iB5fMSSwYk) | [Artur Stefanowicz](https://open.spotify.com/artist/2g6LYu3kZr7SHttWo5dOL2) | [「創聖のアクエリオン」オリジナル・サウンドトラック](https://open.spotify.com/album/1Z47a2PIPGGzOUtzEccCuV) | 2:56 |
 | 15 | [マックスボンバーギャル](https://open.spotify.com/track/5kvZ5mOd2ly95Y8gjIFkw9) | [保刈久明](https://open.spotify.com/artist/2XazeeCE2GUUuFa4EpAFKp) | [「創聖のアクエリオン」オリジナル・サウンドトラック](https://open.spotify.com/album/1Z47a2PIPGGzOUtzEccCuV) | 1:25 |
@@ -55,4 +55,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbLGosqqAN3Q.md) - [plain]
 | 45 | [First love Final love](https://open.spotify.com/track/7k3ijRhL6TdiNvnf3mmWAB) | [Yoko Kanno](https://open.spotify.com/artist/0lbYsAt8JNKNjttbncKg8i) | [「創聖のアクエリオン」オリジナル・サウンドトラック 2](https://open.spotify.com/album/3d49t92IjYwhsbEkmf0JPW) | 4:13 |
 | 46 | [リーナのタンポポ](https://open.spotify.com/track/0vKhCi8BCHU0XJSx7s2j8q) | [Hiromi Sato](https://open.spotify.com/artist/7CXhT5Gvb8r8Kla2qXka6v) | [「創聖のアクエリオン」オリジナル・サウンドトラック 2](https://open.spotify.com/album/3d49t92IjYwhsbEkmf0JPW) | 3:21 |
 
-Snapshot ID: `AAAAAHF7E42R7rIzWXvWiDjUoyVO2/Gq`
+Snapshot ID: `AAAAAKi9ZCWepaafMt3DF5uV9zFsqQsa`

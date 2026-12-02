@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-123 songs - 6 hr 50 min
+124 songs - 6 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -73,7 +73,7 @@
 | [Light of Day](https://open.spotify.com/track/5n07f4xhDJbLPfeJUiJmsT) | [Joan Jett & the Blackhearts](https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K) | [Flashback](https://open.spotify.com/album/0VuwTQocDzfql2T14ARdHL) | 3:31 | 2026-04-18 |  |
 | [Little Liar](https://open.spotify.com/track/78IlMYdaAwoR4cTPqPgMax) | [Joan Jett & the Blackhearts](https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K) | [Up Your Alley](https://open.spotify.com/album/2pkv3nrNrwtUdT8VNWwt5U) | 3:59 | 2025-03-08 |  |
 | [Little Liar](https://open.spotify.com/track/7f6r1NPKQjCmWlEVCNKdSs) | [Joan Jett & the Blackhearts](https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K) | [Up Your Alley](https://open.spotify.com/album/21b03QbYud0qjLM5vd7VZa) | 3:59 | 2026-07-10 | 2026-07-27 |
-| [Long Time \- Acoustic](https://open.spotify.com/track/0JbcL4u8q5BScIsMsz9Bb5) | [Joan Jett & the Blackhearts](https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K) | [Changeup \(Acoustic\)](https://open.spotify.com/album/4WC5cA9ntbziydoSV7bMlT) | 2:51 | 2026-05-03 |  |
+| [Long Time \- Acoustic](https://open.spotify.com/track/0JbcL4u8q5BScIsMsz9Bb5) | [Joan Jett & the Blackhearts](https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K) | [Changeup \(Acoustic\)](https://open.spotify.com/album/4WC5cA9ntbziydoSV7bMlT) | 2:51 | 2026-05-03 | 2026-12-02 |
 | [Long Time \- Acoustic](https://open.spotify.com/track/1d7T0hOm2JwyaVziI6enG9) | [Joan Jett & the Blackhearts](https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K) | [Changeup](https://open.spotify.com/album/1DT4EIajvxjEkGdvZ707xS) | 2:51 | 2025-03-08 | 2026-03-07 |
 | [Louie Louie](https://open.spotify.com/track/7tRc5GK5zSf9Yc3ERS92YX) | [Joan Jett & the Blackhearts](https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K) | [I Love Rock 'N' Roll \(Expanded Edition\)](https://open.spotify.com/album/555qwe1qUgLdee80TZ2CQt) | 2:57 | 2026-04-19 | 2026-04-21 |
 | [Love Hurts](https://open.spotify.com/track/1TtEL6XQLDyDnG5QU9oqaD) | [Joan Jett & the Blackhearts](https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K) | [The Hit List](https://open.spotify.com/album/1RjBf95Z4ltd5TMMlZZeZV) | 3:47 | 2026-06-29 |  |
@@ -131,5 +131,6 @@
 | [You Drive Me Wild](https://open.spotify.com/track/6I5Taz8OHaWBy6KqoMYYEf) | [Joan Jett & the Blackhearts](https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K) | [Greatest Hits](https://open.spotify.com/album/5UwhZD3iKYWPKLvuedpVsl) | 3:52 | 2025-03-08 | 2026-04-22 |
 | [You Drive Me Wild](https://open.spotify.com/track/6l4NidL3xTcwYber8tbwjx) | [Joan Jett & the Blackhearts](https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K) | [Essentials](https://open.spotify.com/album/6OcJjMjfTSTQs7j5JpgNNf) | 3:52 | 2026-11-28 |  |
 | [You Want In, I Want Out](https://open.spotify.com/track/4nPfw7JheKRSPFhqRxPdrQ) | [Joan Jett & the Blackhearts](https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K) | [Up Your Alley](https://open.spotify.com/album/2pkv3nrNrwtUdT8VNWwt5U) | 4:15 | 2025-11-05 | 2026-04-24 |
+| [You're Too Possessive \- Shadow Album Version](https://open.spotify.com/track/08IQvjiqabLSgYgsyDGVLJ) | [Joan Jett & the Blackhearts](https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K) | [I Love Rock 'N Roll \(The Shadow Album\)](https://open.spotify.com/album/0fA7sVTuXoORUQXeAPPNA7) | 3:39 | 2026-12-02 |  |
 
 \*This playlist was first scraped on 2025-03-08. Prior content cannot be recovered.

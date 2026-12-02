@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 
 > Samet Kardeşler, Sıla Şahin ve haftanın en iyi çıkışları!
 
-[Spotify](https://open.spotify.com/user/spotify) - 331,650 likes - 150 songs - 7 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 331,585 likes - 150 songs - 7 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -153,10 +153,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 | 143 | [Parılda](https://open.spotify.com/track/0iuNJoLfZG3jyWYx7tkWFp) | [Shebolyn](https://open.spotify.com/artist/6wSqtKCBB7NMOdz9AbWo55) | [Parılda](https://open.spotify.com/album/09PJahTfjn7FsdeWvtftV2) | 3:30 |
 | 144 | [Patladım Artık](https://open.spotify.com/track/7kpO5rybNeyI0r1JiCJiDL) | [Ozaan](https://open.spotify.com/artist/5oqH88K5xBw3rhxVaNpQzP) | [Patladım Artık](https://open.spotify.com/album/7MKVAggr16o4gAqQaGma0r) | 3:06 |
 | 145 | [Sen \- Acoustic](https://open.spotify.com/track/5L6zRqs2vzfhdHqNFSApwu) | [Cankoray](https://open.spotify.com/artist/27pQOLRoswigSgBAXHOrnk) | [Sen \(Acoustic\)](https://open.spotify.com/album/7rn8ZDppjMangQ9CIEFDce) | 3:54 |
-| 146 | [Yerime Koy](https://open.spotify.com/track/2c9VVsBgk9ImT1IyjmXuUL) | [ARDA](https://open.spotify.com/artist/5FswCmAhB7cgXZkC7kgXYt) | [Yerime Koy](https://open.spotify.com/album/6MSNRhywdLcPHP4hwVgMhs) | 2:21 |
+| 146 | [Yerime Koy](https://open.spotify.com/track/2c9VVsBgk9ImT1IyjmXuUL) | [ARDA](https://open.spotify.com/artist/5FswCmAhB7cgXZkC7kgXYt) | [Yerime Koy](https://open.spotify.com/album/6MSNRhywdLcPHP4hwVgMhs) | 2:18 |
 | 147 | [AMG](https://open.spotify.com/track/4jSHpTeOBgTrVbDhOhkDEF) | [POLY](https://open.spotify.com/artist/2LQe5XVALrEOLUpm77yckq) | [AMG](https://open.spotify.com/album/2HTzpDSlfVRfrUWavO20HT) | 1:54 |
 | 148 | [Yanılsama](https://open.spotify.com/track/2EVlqGvV9PVT4OYeE5gyY1) | [fulya atıl](https://open.spotify.com/artist/1qyZBp10unS9oiQhDAYBeE) | [Yanılsama](https://open.spotify.com/album/6FbcQI6fMSQ2qLlhy2HmBS) | 3:31 |
 | 149 | [Yükseklerde \- Dip Gürültü Vol.3](https://open.spotify.com/track/3yaIijTzrT7G63L7QerKec) | [KARTON](https://open.spotify.com/artist/7ehIqnsAnRY2XGbuVLiYAU) | [Dip Gürültü, Vol\. 3 \(Bağımsız Yeraltı Toplama / Turkish Lofi Music Compilation\)](https://open.spotify.com/album/2hpCWxxGn7icCcUruj74H5) | 3:31 |
 | 150 | [El Kızı](https://open.spotify.com/track/6TkhAiSB5XhjDGcHLRsx5k) | [Tuğçe Taşan](https://open.spotify.com/artist/434vNY0xnUhDqel7qaGzN0), [Tansel D.](https://open.spotify.com/artist/5CeSHxmQ0HLyVgxWzAFuSX) | [El Kızı](https://open.spotify.com/album/0XAYBJb7aZK5iVa7STcfKo) | 3:05 |
 
-Snapshot ID: `AAAAAO7x/FW2ffANZZxRSli/soVy8wZU`
+Snapshot ID: `AAAAAA+R/qomPFFNJ92aZIr44tDUbVGZ`

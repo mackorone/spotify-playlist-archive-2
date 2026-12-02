@@ -1,12 +1,12 @@
 {
   "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Kinga Wo\u0142oszyn",
-  "num_followers": 26843,
+  "num_followers": 26836,
   "original_name": "up next",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEERMfe9pvyGcm9imG9Bim7X2SFc",
+  "snapshot_id": "AAAAAMkDTkwc7a4KIymOt1bGCbZSgvrl",
   "tracks": [
     {
       "added_at": "2026-11-26 23:02:09",
@@ -251,6 +251,22 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
+        "name": "Wykrzycz\u0119",
+        "url": "https://open.spotify.com/album/0ds7DrxR0VOswOsQ6v9o5N"
+      },
+      "artists": [
+        {
+          "name": "Mi\u0142osz Skierski",
+          "url": "https://open.spotify.com/artist/0aEvxy0vmxXQixOiE9qyhJ"
+        }
+      ],
+      "duration_ms": 150702,
+      "name": "Wykrzycz\u0119",
+      "url": "https://open.spotify.com/track/4JEp8d6WuX6J79ONaOinI3"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
         "name": "Fall In Love With Me",
         "url": "https://open.spotify.com/album/0ubfpcm64JcRxzcswazYdj"
       },
@@ -283,22 +299,6 @@
       "duration_ms": 166153,
       "name": "Oceany",
       "url": "https://open.spotify.com/track/4lzFGh4DOthegbONkaJ09l"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
-        "name": "Wykrzycz\u0119",
-        "url": "https://open.spotify.com/album/0ds7DrxR0VOswOsQ6v9o5N"
-      },
-      "artists": [
-        {
-          "name": "Mi\u0142osz Skierski",
-          "url": "https://open.spotify.com/artist/0aEvxy0vmxXQixOiE9qyhJ"
-        }
-      ],
-      "duration_ms": 150702,
-      "name": "Wykrzycz\u0119",
-      "url": "https://open.spotify.com/track/4JEp8d6WuX6J79ONaOinI3"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -351,22 +351,6 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
-        "name": "Homme Fatale",
-        "url": "https://open.spotify.com/album/0mrFcfa9ulq0KWpfQYv9i3"
-      },
-      "artists": [
-        {
-          "name": "AG",
-          "url": "https://open.spotify.com/artist/1UdoAayhUvqEp90sGJSb5I"
-        }
-      ],
-      "duration_ms": 210867,
-      "name": "BY\u0141BYM W STANIE ZABI\u0106",
-      "url": "https://open.spotify.com/track/6QlugLgOfTY2hX8nmXAGZo"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
         "name": "DESZCZOWE DNI",
         "url": "https://open.spotify.com/album/2pf5ReLVqOuttfhzAr4g4j"
       },
@@ -379,6 +363,22 @@
       "duration_ms": 170769,
       "name": "DESZCZOWE DNI",
       "url": "https://open.spotify.com/track/0orsG9bSOEiG0EDB6ujAEU"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
+        "name": "Homme Fatale",
+        "url": "https://open.spotify.com/album/0mrFcfa9ulq0KWpfQYv9i3"
+      },
+      "artists": [
+        {
+          "name": "AG",
+          "url": "https://open.spotify.com/artist/1UdoAayhUvqEp90sGJSb5I"
+        }
+      ],
+      "duration_ms": 210867,
+      "name": "BY\u0141BYM W STANIE ZABI\u0106",
+      "url": "https://open.spotify.com/track/6QlugLgOfTY2hX8nmXAGZo"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -639,22 +639,6 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
-        "name": "A2",
-        "url": "https://open.spotify.com/album/1j4NyStUaoif2pPqvC7NYB"
-      },
-      "artists": [
-        {
-          "name": "Carla Fernandes",
-          "url": "https://open.spotify.com/artist/2PowY1osU1K9Qa8d1fn0PF"
-        }
-      ],
-      "duration_ms": 195000,
-      "name": "A2",
-      "url": "https://open.spotify.com/track/2Rp3DxWW6buNBK55yJGlDa"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
         "name": "365 widok\u00f3w na przysz\u0142o\u015b\u0107",
         "url": "https://open.spotify.com/album/5Dxrh7sIALavUQhIyGHLjq"
       },
@@ -667,6 +651,22 @@
       "duration_ms": 215000,
       "name": "365 widok\u00f3w na przysz\u0142o\u015b\u0107",
       "url": "https://open.spotify.com/track/03ZOrxyNE9Bo9CVGCpNwDc"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
+        "name": "A2",
+        "url": "https://open.spotify.com/album/1j4NyStUaoif2pPqvC7NYB"
+      },
+      "artists": [
+        {
+          "name": "Carla Fernandes",
+          "url": "https://open.spotify.com/artist/2PowY1osU1K9Qa8d1fn0PF"
+        }
+      ],
+      "duration_ms": 195000,
+      "name": "A2",
+      "url": "https://open.spotify.com/track/2Rp3DxWW6buNBK55yJGlDa"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -703,22 +703,6 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
-        "name": "na ca\u0142y g\u0142os",
-        "url": "https://open.spotify.com/album/5imufcIm9serkUaGp48NIp"
-      },
-      "artists": [
-        {
-          "name": "Manya",
-          "url": "https://open.spotify.com/artist/0Ik3lsTqLJTDmAmKQ6mxPL"
-        }
-      ],
-      "duration_ms": 125916,
-      "name": "na ca\u0142y g\u0142os",
-      "url": "https://open.spotify.com/track/6Nt3wTIgZtzPrYUIxJ9tqp"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
         "name": "WRACAM",
         "url": "https://open.spotify.com/album/6TFgaFmp2zH7Fi63BwTJca"
       },
@@ -735,18 +719,38 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
-        "name": "Parasolka",
-        "url": "https://open.spotify.com/album/1V2yU8T8TMLdo11yrkws3C"
+        "name": "na ca\u0142y g\u0142os",
+        "url": "https://open.spotify.com/album/5imufcIm9serkUaGp48NIp"
+      },
+      "artists": [
+        {
+          "name": "Manya",
+          "url": "https://open.spotify.com/artist/0Ik3lsTqLJTDmAmKQ6mxPL"
+        }
+      ],
+      "duration_ms": 125916,
+      "name": "na ca\u0142y g\u0142os",
+      "url": "https://open.spotify.com/track/6Nt3wTIgZtzPrYUIxJ9tqp"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
+        "name": "To zabola\u0142o",
+        "url": "https://open.spotify.com/album/3QqOU9qWuNfSgj5D8LN3mf"
       },
       "artists": [
         {
           "name": "Nita",
           "url": "https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi"
+        },
+        {
+          "name": "Jeremi Sikorski",
+          "url": "https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw"
         }
       ],
-      "duration_ms": 185986,
-      "name": "Parasolka",
-      "url": "https://open.spotify.com/track/7ArKXOg6lAKARi5xC1QkEZ"
+      "duration_ms": 225052,
+      "name": "To zabola\u0142o",
+      "url": "https://open.spotify.com/track/3kXR6IRV64WAsQPRWZndc8"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -803,6 +807,38 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
+        "name": "Plamy",
+        "url": "https://open.spotify.com/album/13XuGo1xqZV4gfrD7rB72P"
+      },
+      "artists": [
+        {
+          "name": "Natalia Marczuk",
+          "url": "https://open.spotify.com/artist/5WQXxSI1Mw50K1bAo7rd62"
+        }
+      ],
+      "duration_ms": 211705,
+      "name": "\u017bebro",
+      "url": "https://open.spotify.com/track/5lkBxACWDaBkG91TtfGDUk"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
+        "name": "Parasolka",
+        "url": "https://open.spotify.com/album/1V2yU8T8TMLdo11yrkws3C"
+      },
+      "artists": [
+        {
+          "name": "Nita",
+          "url": "https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi"
+        }
+      ],
+      "duration_ms": 185986,
+      "name": "Parasolka",
+      "url": "https://open.spotify.com/track/7ArKXOg6lAKARi5xC1QkEZ"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
         "name": "B\u0142ysk",
         "url": "https://open.spotify.com/album/2mX1zqOMzPsCvaY0n6UoXo"
       },
@@ -819,26 +855,6 @@
       "duration_ms": 191718,
       "name": "B\u0142ysk",
       "url": "https://open.spotify.com/track/4PJCgoSFXXdEMgXVhoHcma"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
-        "name": "To zabola\u0142o",
-        "url": "https://open.spotify.com/album/3QqOU9qWuNfSgj5D8LN3mf"
-      },
-      "artists": [
-        {
-          "name": "Nita",
-          "url": "https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi"
-        },
-        {
-          "name": "Jeremi Sikorski",
-          "url": "https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw"
-        }
-      ],
-      "duration_ms": 225052,
-      "name": "To zabola\u0142o",
-      "url": "https://open.spotify.com/track/3kXR6IRV64WAsQPRWZndc8"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -887,34 +903,18 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
-        "name": "Plamy",
-        "url": "https://open.spotify.com/album/13XuGo1xqZV4gfrD7rB72P"
+        "name": "__21__",
+        "url": "https://open.spotify.com/album/1b4qo22PIVnuxnD3BwjLQh"
       },
       "artists": [
         {
-          "name": "Natalia Marczuk",
-          "url": "https://open.spotify.com/artist/5WQXxSI1Mw50K1bAo7rd62"
+          "name": "kubera",
+          "url": "https://open.spotify.com/artist/5VGm5Wvwd5NO7uoYvQcKGw"
         }
       ],
-      "duration_ms": 211705,
-      "name": "\u017bebro",
-      "url": "https://open.spotify.com/track/5lkBxACWDaBkG91TtfGDUk"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
-        "name": "pelagia",
-        "url": "https://open.spotify.com/album/3Nd6SupiS3D55rVmXhJ9tS"
-      },
-      "artists": [
-        {
-          "name": "shama",
-          "url": "https://open.spotify.com/artist/1HhRfvC2bS9XeeiR5I5UmI"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "pelagia",
-      "url": "https://open.spotify.com/track/704ZzYrKrgg4tFLfrib3HR"
+      "duration_ms": 143200,
+      "name": "__21__",
+      "url": "https://open.spotify.com/track/6vP6lWqFnY2Mp6GqQKrddI"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -931,6 +931,22 @@
       "duration_ms": 152213,
       "name": "Kr\u0119ci si\u0119 ziemia",
       "url": "https://open.spotify.com/track/1PiLxgvgCjTIaXzXolXF3g"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
+        "name": "pelagia",
+        "url": "https://open.spotify.com/album/3Nd6SupiS3D55rVmXhJ9tS"
+      },
+      "artists": [
+        {
+          "name": "shama",
+          "url": "https://open.spotify.com/artist/1HhRfvC2bS9XeeiR5I5UmI"
+        }
+      ],
+      "duration_ms": 190000,
+      "name": "pelagia",
+      "url": "https://open.spotify.com/track/704ZzYrKrgg4tFLfrib3HR"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -955,38 +971,6 @@
       "duration_ms": 176500,
       "name": "Presja",
       "url": "https://open.spotify.com/track/2pmb9sfLcHPC0Eouk5zb6y"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
-        "name": "__21__",
-        "url": "https://open.spotify.com/album/1b4qo22PIVnuxnD3BwjLQh"
-      },
-      "artists": [
-        {
-          "name": "kubera",
-          "url": "https://open.spotify.com/artist/5VGm5Wvwd5NO7uoYvQcKGw"
-        }
-      ],
-      "duration_ms": 143200,
-      "name": "__21__",
-      "url": "https://open.spotify.com/track/6vP6lWqFnY2Mp6GqQKrddI"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
-        "name": "non stop",
-        "url": "https://open.spotify.com/album/50fb1YtGDYx9Ak0VG6Bm6R"
-      },
-      "artists": [
-        {
-          "name": "Dominika P\u0142onka",
-          "url": "https://open.spotify.com/artist/7CyMpvAC2CTnxaZVFh9aO8"
-        }
-      ],
-      "duration_ms": 178331,
-      "name": "non stop",
-      "url": "https://open.spotify.com/track/6tHKBq4Vb21lez5ielAVBo"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -1023,6 +1007,22 @@
       "duration_ms": 183972,
       "name": "brzydkie rzeczy ona robi tak \u0142adnie",
       "url": "https://open.spotify.com/track/7Evok5pbVd2Faym16Upb0V"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
+        "name": "non stop",
+        "url": "https://open.spotify.com/album/50fb1YtGDYx9Ak0VG6Bm6R"
+      },
+      "artists": [
+        {
+          "name": "Dominika P\u0142onka",
+          "url": "https://open.spotify.com/artist/7CyMpvAC2CTnxaZVFh9aO8"
+        }
+      ],
+      "duration_ms": 178331,
+      "name": "non stop",
+      "url": "https://open.spotify.com/track/6tHKBq4Vb21lez5ielAVBo"
     },
     {
       "added_at": "2026-11-26 23:02:09",
@@ -1091,6 +1091,22 @@
     {
       "added_at": "2026-11-26 23:02:09",
       "album": {
+        "name": "Mo\u017cemy to przespa\u0107",
+        "url": "https://open.spotify.com/album/1PgDkYUVvg8nMZMhPxRMo2"
+      },
+      "artists": [
+        {
+          "name": "Martyna Baranowska",
+          "url": "https://open.spotify.com/artist/5qMLMV4Czbb9puv6O8Rd9b"
+        }
+      ],
+      "duration_ms": 152210,
+      "name": "Mo\u017cemy to przespa\u0107",
+      "url": "https://open.spotify.com/track/4K2cge69YD9mkpqqqn0Z5W"
+    },
+    {
+      "added_at": "2026-11-26 23:02:09",
+      "album": {
         "name": "Bez dw\u00f3ch zda\u0144",
         "url": "https://open.spotify.com/album/64xzI4eafR1fvsKpNCCtHS"
       },
@@ -1123,26 +1139,6 @@
       "duration_ms": 142538,
       "name": "Je\u015bli co\u015b ma by\u0107",
       "url": "https://open.spotify.com/track/4682JPUNG75eyc65Ophq5w"
-    },
-    {
-      "added_at": "2026-11-26 23:02:09",
-      "album": {
-        "name": "Most - projekt Ogrody \u015ar\u00f3dmie\u015bcie (Profanumbeats remix)",
-        "url": "https://open.spotify.com/album/4lPVJXmnxw2amQKC3QFP3p"
-      },
-      "artists": [
-        {
-          "name": "Karolina Charko",
-          "url": "https://open.spotify.com/artist/41Vn3mPwudcXJZGgzmK53q"
-        },
-        {
-          "name": "Profanumbeats",
-          "url": "https://open.spotify.com/artist/4DuanqZYQj4sQbvuQBtiHp"
-        }
-      ],
-      "duration_ms": 258296,
-      "name": "Most - projekt Ogrody \u015ar\u00f3dmie\u015bcie (Profanumbeats remix)",
-      "url": "https://open.spotify.com/track/12UEAXlefpq8xaxOSROOZL"
     }
   ],
   "unique_name": "up next",

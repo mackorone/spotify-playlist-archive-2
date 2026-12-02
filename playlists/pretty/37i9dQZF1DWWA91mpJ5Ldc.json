@@ -1,12 +1,12 @@
 {
   "description": "'t\u00e1 na rua? traz salsinha?' (eternamente)",
-  "num_followers": 137281,
+  "num_followers": 137289,
   "original_name": "Cozinhando a Ceia",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEWSiKBqtk15dXz/Qa45sYgJyYD0",
+  "snapshot_id": "AAAAADroObAPBiMFqVeVXs+dfLvBnRir",
   "tracks": [
     {
       "added_at": "2025-12-05 19:00:22",
@@ -287,6 +287,22 @@
     {
       "added_at": "2025-12-05 19:00:22",
       "album": {
+        "name": "Mais de N\u00f3s",
+        "url": "https://open.spotify.com/album/1G5UFcEDjBbmEUY14dtppC"
+      },
+      "artists": [
+        {
+          "name": "Ana Gabriela",
+          "url": "https://open.spotify.com/artist/6a9WLQ5NsIV7U2qB16uFWD"
+        }
+      ],
+      "duration_ms": 174361,
+      "name": "Mais de N\u00f3s",
+      "url": "https://open.spotify.com/track/7vUoWQjOB7Vw0r9aD55bRc"
+    },
+    {
+      "added_at": "2025-12-05 19:00:22",
+      "album": {
         "name": "Amei Te Ver",
         "url": "https://open.spotify.com/album/5JUSZHdRxEsBV5QX6qqz8c"
       },
@@ -303,22 +319,6 @@
       "duration_ms": 217735,
       "name": "Amei Te Ver",
       "url": "https://open.spotify.com/track/4xWcf3di6eJqTmmaYk5oNe"
-    },
-    {
-      "added_at": "2025-12-05 19:00:22",
-      "album": {
-        "name": "Mais de N\u00f3s",
-        "url": "https://open.spotify.com/album/1G5UFcEDjBbmEUY14dtppC"
-      },
-      "artists": [
-        {
-          "name": "Ana Gabriela",
-          "url": "https://open.spotify.com/artist/6a9WLQ5NsIV7U2qB16uFWD"
-        }
-      ],
-      "duration_ms": 174361,
-      "name": "Mais de N\u00f3s",
-      "url": "https://open.spotify.com/track/7vUoWQjOB7Vw0r9aD55bRc"
     },
     {
       "added_at": "2025-12-05 19:00:22",
@@ -423,6 +423,22 @@
     {
       "added_at": "2025-12-05 19:00:22",
       "album": {
+        "name": "Desastre Solar",
+        "url": "https://open.spotify.com/album/5syRznRAOGlHouvD2NXXWx"
+      },
+      "artists": [
+        {
+          "name": "Laura Lavieri",
+          "url": "https://open.spotify.com/artist/1TqENBMGiIRbO5A0Rhc0za"
+        }
+      ],
+      "duration_ms": 233666,
+      "name": "Deixa Acontecer",
+      "url": "https://open.spotify.com/track/5YQO0NElgX0Tck0xg0dmaI"
+    },
+    {
+      "added_at": "2025-12-05 19:00:22",
+      "album": {
         "name": "Canto Djavan",
         "url": "https://open.spotify.com/album/0SdO0NbcZHqevccyG15jtJ"
       },
@@ -439,22 +455,6 @@
       "duration_ms": 236727,
       "name": "Azul",
       "url": "https://open.spotify.com/track/4P2B8Yc9YcspHNgSDUuwBY"
-    },
-    {
-      "added_at": "2025-12-05 19:00:22",
-      "album": {
-        "name": "Desastre Solar",
-        "url": "https://open.spotify.com/album/5syRznRAOGlHouvD2NXXWx"
-      },
-      "artists": [
-        {
-          "name": "Laura Lavieri",
-          "url": "https://open.spotify.com/artist/1TqENBMGiIRbO5A0Rhc0za"
-        }
-      ],
-      "duration_ms": 233666,
-      "name": "Deixa Acontecer",
-      "url": "https://open.spotify.com/track/5YQO0NElgX0Tck0xg0dmaI"
     },
     {
       "added_at": "2025-12-05 19:00:22",
@@ -543,22 +543,6 @@
     {
       "added_at": "2025-12-05 19:00:22",
       "album": {
-        "name": "Carinhoso",
-        "url": "https://open.spotify.com/album/0rJHcHo2NIgsVWRs4PcBpE"
-      },
-      "artists": [
-        {
-          "name": "C\u00e9u",
-          "url": "https://open.spotify.com/artist/2eFVsaX3yHLPeWpiqvmeFn"
-        }
-      ],
-      "duration_ms": 265557,
-      "name": "Carinhoso",
-      "url": "https://open.spotify.com/track/6VjeeVYWXVUn3bA8sfxQAE"
-    },
-    {
-      "added_at": "2025-12-05 19:00:22",
-      "album": {
         "name": "A Pele do Futuro",
         "url": "https://open.spotify.com/album/1K9kdxE8GhOHuOnFYxoBco"
       },
@@ -571,6 +555,22 @@
       "duration_ms": 283137,
       "name": "Sublime",
       "url": "https://open.spotify.com/track/4eSjkLKo82UM5sQEwA72jw"
+    },
+    {
+      "added_at": "2025-12-05 19:00:22",
+      "album": {
+        "name": "Carinhoso",
+        "url": "https://open.spotify.com/album/0rJHcHo2NIgsVWRs4PcBpE"
+      },
+      "artists": [
+        {
+          "name": "C\u00e9u",
+          "url": "https://open.spotify.com/artist/2eFVsaX3yHLPeWpiqvmeFn"
+        }
+      ],
+      "duration_ms": 265557,
+      "name": "Carinhoso",
+      "url": "https://open.spotify.com/track/6VjeeVYWXVUn3bA8sfxQAE"
     },
     {
       "added_at": "2025-12-05 19:00:22",
@@ -1031,22 +1031,6 @@
     {
       "added_at": "2025-12-05 19:00:22",
       "album": {
-        "name": "Corpura",
-        "url": "https://open.spotify.com/album/1w20oOwAGU1lWSFuQlIXyp"
-      },
-      "artists": [
-        {
-          "name": "Al\u00e1fia",
-          "url": "https://open.spotify.com/artist/2ZzDm7UiS7g3e9HVjTMr29"
-        }
-      ],
-      "duration_ms": 296091,
-      "name": "Corpura",
-      "url": "https://open.spotify.com/track/0tG3WgBKVuxBxciHEniYVX"
-    },
-    {
-      "added_at": "2025-12-05 19:00:22",
-      "album": {
         "name": "Abrigo",
         "url": "https://open.spotify.com/album/23PdmCyFeFSdD6sEtCdaPs"
       },
@@ -1059,6 +1043,22 @@
       "duration_ms": 166692,
       "name": "Abrigo",
       "url": "https://open.spotify.com/track/6zKELA7gCngukYmDKQ6Lqb"
+    },
+    {
+      "added_at": "2025-12-05 19:00:22",
+      "album": {
+        "name": "Corpura",
+        "url": "https://open.spotify.com/album/1w20oOwAGU1lWSFuQlIXyp"
+      },
+      "artists": [
+        {
+          "name": "Al\u00e1fia",
+          "url": "https://open.spotify.com/artist/2ZzDm7UiS7g3e9HVjTMr29"
+        }
+      ],
+      "duration_ms": 296091,
+      "name": "Corpura",
+      "url": "https://open.spotify.com/track/0tG3WgBKVuxBxciHEniYVX"
     },
     {
       "added_at": "2025-12-05 19:00:22",

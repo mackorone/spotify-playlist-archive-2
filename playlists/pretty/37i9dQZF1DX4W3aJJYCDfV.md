@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 
 > Brand new music from Barry Can't Swim & Erick the Architect, Travis Scott, Bella Kay, D'Angelo and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,041,346 likes - 100 songs - 5 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,041,192 likes - 100 songs - 5 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 19 | [Kiss](https://open.spotify.com/track/5IXDw51dhPNfVxhmysyXXZ) | [James Marriott](https://open.spotify.com/artist/14apS9tKI3K30GK92BNQUL) | [Kiss](https://open.spotify.com/album/5BN5T28NkHLfphidpDAs1J) | 2:54 |
 | 20 | [Don't Play Around](https://open.spotify.com/track/1bbd9LM41gNxros8rrOJQz) | [CHRIS STASSY](https://open.spotify.com/artist/3BxjasMelf9pKaE4f7Y0So), [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4) | [Grand Theft Auto VI: The Album \(Deluxe Edition\)](https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs) | 5:23 |
 | 21 | [no destination](https://open.spotify.com/track/4ZCwMcqU1UDQyRE0r0aYAN) | [Kilu](https://open.spotify.com/artist/795iruo8TSJsZPVAps6Iow) | [no destination](https://open.spotify.com/album/7voxFcbC49JnvWWEQQZghj) | 3:46 |
-| 22 | [Plastic Poppies](https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [Plastic Poppies](https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG) | 3:03 |
+| 22 | [Plastic Poppies](https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [Plastic Poppies](https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG) | 3:01 |
 | 23 | [WHEREVER YOU ARE](https://open.spotify.com/track/2iOKMCvIUuekNonIJHDDKi) | [Chase Atlantic](https://open.spotify.com/artist/7cYEt1pqMgXJdq00hAwVpT) | [WHEREVER YOU ARE](https://open.spotify.com/album/7glG41WAWuzc6kdm8uBrDt) | 3:26 |
 | 24 | [Fine Line](https://open.spotify.com/track/76dbuW1OcyOQiuqAyMPBWh) | [Star's Revenge](https://open.spotify.com/artist/12lX7OtfVkJ0HiFdkOM7IX) | [Star's Revenge II](https://open.spotify.com/album/5bKzQ05WOEEpPKx7f58NMx) | 2:08 |
 | 25 | [Lonely Night](https://open.spotify.com/track/5IaDSdgvQp003f4RAzr6Da) | [Stray Kids](https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE) | [SUIATSU](https://open.spotify.com/album/67DGuV6YAyUMj9JEv2QMIA) | 3:12 |
@@ -48,7 +48,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 38 | [BEAT THE STREET](https://open.spotify.com/track/0oNFElL1WTNy1mDxYGrFBf) | [Riordan](https://open.spotify.com/artist/68rU1sdZ0HjxjEC5YnSmao), [Caleb Laurenson](https://open.spotify.com/artist/1KBwb4QGzLkhNtLjIkNRDR) | [BEAT THE STREET](https://open.spotify.com/album/4XCeyIJeIOU79LewjX6LKK) | 2:56 |
 | 39 | [Halo](https://open.spotify.com/track/41LIcFcJedcRGnbVHNVKpB) | [zuriel.](https://open.spotify.com/artist/1j9rm7utmRfNP4LKDoCKtW) | [Halo](https://open.spotify.com/album/3TW46n71BCO2jQr55c4Cxk) | 2:54 |
 | 40 | [Sucker for Me](https://open.spotify.com/track/18WlTXWnUFM1xMXxnGP6VG) | [Ray Laurél](https://open.spotify.com/artist/7gW3GsnBSoT6q9YQUstlzA) | [Neptune Rising](https://open.spotify.com/album/11fUo0t16K2uYaIGdM8m4l) | 2:43 |
-| 41 | [joe n the juice](https://open.spotify.com/track/6efQxAthHUsiLaUvNUaqbe) | [kwes e](https://open.spotify.com/artist/6bfEL2kyoh9XtiYtpVNozy), [umru](https://open.spotify.com/artist/2Ub06wAIR1hERODcCkKhzx) | [joe n the juice](https://open.spotify.com/album/2xYdS1uez6sudimVpDN9Df) | 2:17 |
+| 41 | [joe n the juice](https://open.spotify.com/track/6efQxAthHUsiLaUvNUaqbe) | [kwes e](https://open.spotify.com/artist/6bfEL2kyoh9XtiYtpVNozy), [umru](https://open.spotify.com/artist/2Ub06wAIR1hERODcCkKhzx) | [joe n the juice](https://open.spotify.com/album/2xYdS1uez6sudimVpDN9Df) | 2:14 |
 | 42 | [More Than A Friend](https://open.spotify.com/track/0ZWDl9EP8IgrzA22xdhgNn) | [Sidney Charles](https://open.spotify.com/artist/0J6ZEXmLQfZMeHBoa4JZTH), [Cam Stockman](https://open.spotify.com/artist/6ZznWCJd9W0TBbLtCK7oFg), [Eliza Rose](https://open.spotify.com/artist/4XC335ouK6pXyq4QiIb8bP) | [More Than A Friend](https://open.spotify.com/album/15fhEY4D8hwwUYqzQoIIHS) | 3:38 |
 | 43 | [Ordinary Voices](https://open.spotify.com/track/3JlwwfSO6HJRM0VWTIygFF) | [Zukovstheworld](https://open.spotify.com/artist/0ybwRrGnCsrDOglPdosrqV) | [The Perfect Place](https://open.spotify.com/album/0bTI3svv8RcMTzdjbGj1QL) | 2:30 |
 | 44 | [Looking For Love](https://open.spotify.com/track/76JF09CR7ICNaDaVyg5dXI) | [Gardna](https://open.spotify.com/artist/4thIP9ruwthrnBaBU9Wz8U), [Charli Brix](https://open.spotify.com/artist/27Sc6g0Utbc8hvWrzTFVc8), [Zar](https://open.spotify.com/artist/3JQUhdIaezcwwJ6SqRPNY2) | [Looking For Love](https://open.spotify.com/album/6BpOKTAslSgbwqZyIocK0I) | 3:46 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 99 | [Big salad](https://open.spotify.com/track/32MszJfTEGJs82NKTSpESS) | [ARXX](https://open.spotify.com/artist/1pQ8qfxpuRJKEUFPGrf6Uc) | [Big salad](https://open.spotify.com/album/1vsIzPsL27Cwd7q6Sjgy4W) | 3:05 |
 | 100 | [family function](https://open.spotify.com/track/2eaZGOOSupGSmYfLQhdQsa) | [@WAR](https://open.spotify.com/artist/31EqzztLNVAKfqgIQ3O5qU) | [family function](https://open.spotify.com/album/3wuf1Srs3cTH27r0VTOVM2) | 1:19 |
 
-Snapshot ID: `AAAAADTX+0B/VmNnj+NZ8pmetyfb8ShM`
+Snapshot ID: `AAAAADB7lTTNvA9SDsFBavkaW1bdQ1Br`

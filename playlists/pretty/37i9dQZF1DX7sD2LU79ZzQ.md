@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7sD2LU79ZzQ.md) - [plain]
 
 > Lagu\-lagu terkini yang sedang beranjak menjadi hit\. Cover: Rendy Pandugo
 
-[Spotify](https://open.spotify.com/user/spotify) - 153,650 likes - 101 songs - 6 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 153,666 likes - 101 songs - 6 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7sD2LU79ZzQ.md) - [plain]
 | 14 | [SAMPE BAWAH](https://open.spotify.com/track/5km1LUVUHnGlPpGvpKNsjM) | [INDAHKUS](https://open.spotify.com/artist/1O4yyjVsY0VUpGMZiK7zNB), [Ramengvrl](https://open.spotify.com/artist/0AsbBukUWcA4lJT5ARtlgQ), [dia](https://open.spotify.com/artist/6WgjNWwGACXaBy7NZripBu) | [SAMPE BAWAH](https://open.spotify.com/album/6TtEkW8Xzw268TEccHU77m) | 3:01 |
 | 15 | [Tulang dan Nadi](https://open.spotify.com/track/38hWMbRnP6ORTbEuAKk9TR) | [Tiara Andini](https://open.spotify.com/artist/0kPb52ySN2k9P6wEZPTUzm) | [Tulang dan Nadi](https://open.spotify.com/album/6Ljpg0MzZrUMQZMqHl0kom) | 4:28 |
 | 16 | [Selasa Lalu](https://open.spotify.com/track/4hQIppC4cK4yaVmyMjQD7t) | [raissa anggiani](https://open.spotify.com/artist/11k3Y6uyixbyGfgPl8qZTZ) | [Selasa Lalu](https://open.spotify.com/album/6siib8CYcSs2S3yKaDWiLL) | 3:18 |
-| 17 | [KOPDES](https://open.spotify.com/track/0BPUWH111fESmUAqtGXd5U) | [Juan Reza](https://open.spotify.com/artist/1BHC0jEJgDvNXlLhojMUbf), [Silet Open Up](https://open.spotify.com/artist/5naPJsWUJ6y22yKXA6dX36), [Roy Ricardo](https://open.spotify.com/artist/5FNjcLo3JUBlYPrOH2bOIr) | [KOPDES](https://open.spotify.com/album/7th9VYwBBMnarku0vkEMck) | 4:01 |
+| 17 | [KOPDES](https://open.spotify.com/track/0BPUWH111fESmUAqtGXd5U) | [Juan Reza](https://open.spotify.com/artist/1BHC0jEJgDvNXlLhojMUbf), [Silet Open Up](https://open.spotify.com/artist/5naPJsWUJ6y22yKXA6dX36), [Roy Ricardo](https://open.spotify.com/artist/5FNjcLo3JUBlYPrOH2bOIr) | [KOPDES](https://open.spotify.com/album/7th9VYwBBMnarku0vkEMck) | 3:30 |
 | 18 | [Beranjak](https://open.spotify.com/track/3VDyZtx4ixbiM6UFsshwCb) | [Awdella](https://open.spotify.com/artist/2A7XpBQ8X227lVi5BphdPw) | [Beranjak](https://open.spotify.com/album/2OcyX9fqBm9UqozlqgDR7J) | 3:38 |
 | 19 | [Ceritaku Ceritamu](https://open.spotify.com/track/1Il8WKr9h6azKAlVrFgeVz) | [Katyana](https://open.spotify.com/artist/3pfvO3S6cSlzcKBeigiWKz), [Nadhif Basalamah](https://open.spotify.com/artist/6UgERnTHmjk3qXM9x5vzyO) | [Ceritaku Ceritamu](https://open.spotify.com/album/0vVtkDFicJAy0owOfMpChO) | 3:33 |
 | 20 | [Siapa Aku Sebenarnya?](https://open.spotify.com/track/7BFfiTpxxbtNiGjoqCyuuf) | [Celyna Grace](https://open.spotify.com/artist/7ofzlcvCaN0u5naaoIiPKi) | [Siapa Aku Sebenarnya?](https://open.spotify.com/album/0j4RMnYFaNNHrAnWg5Q4Zq) | 4:14 |
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7sD2LU79ZzQ.md) - [plain]
 | 100 | [CingCong](https://open.spotify.com/track/24iV1DaDT2yGXzrMHZx8bz) | [Cécil Yang](https://open.spotify.com/artist/1BQ949dyo7EwfHh3tUpxIP) | [CingCong](https://open.spotify.com/album/4yfJRriD7CMxPLJEBPmRHj) | 3:16 |
 | 101 | [Somebody New](https://open.spotify.com/track/1SjddSnUL8WYpT6LcdQDGV) | [Amanda Caesa](https://open.spotify.com/artist/6Vcmx2wpCJzynUTes1ZGP1) | [Cute Talks](https://open.spotify.com/album/7qH5Vh3I86TKjttbUBW0Fg) | 2:53 |
 
-Snapshot ID: `AAAAABajppUUsTcLwansDbufJ5MzCI33`
+Snapshot ID: `AAAAAFDr0m0MG6K5xuR/C05WU+GWJALE`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7t977T5F4kQ.md) - [plain]
 
 > The hottest and recent Ghana party starters\. Cover:   Gyakie
 
-[Spotify](https://open.spotify.com/user/spotify) - 43,977 likes - 80 songs - 3 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 44,040 likes - 80 songs - 3 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7t977T5F4kQ.md) - [plain]
 | 79 | [Therapy](https://open.spotify.com/track/4jTRj7jqpWFIOCcBXWRIqD) | [Akuvi](https://open.spotify.com/artist/41VbuWKdlHSsk8By8pA68h) | [Therapy](https://open.spotify.com/album/5O6e7jDzxV5kvNwaHrKHpm) | 2:39 |
 | 80 | [I Stress II](https://open.spotify.com/track/6THiPzkRrFreY63C8xl7cU) | [OV](https://open.spotify.com/artist/6m4OztP0eEgXadXD9biIN0), [King Paluta](https://open.spotify.com/artist/7b6IvXftHBf6fYfFRsEhQT) | [I Stress II](https://open.spotify.com/album/2vGimwotRmaY6GgkT0vzXD) | 2:48 |
 
-Snapshot ID: `AAAAAJkf3lFOxmtg3It6kl9ZOPvfMqHJ`
+Snapshot ID: `AAAAAKM4uZ1Yv4JYq5mJjT3pM5BbX6YC`

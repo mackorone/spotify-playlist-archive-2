@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcvmeS1jhCQv.md) - [plain]
 
 > The best new Irish music in one place 📍 Cover: Radie Peat
 
-[Spotify](https://open.spotify.com/user/spotify) - 121,607 likes - 79 songs - 4 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 121,637 likes - 79 songs - 4 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -88,4 +88,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcvmeS1jhCQv.md) - [plain]
 | 78 | [Win, Win](https://open.spotify.com/track/41pM8eLGCo5028RVqQN4vu) | [Lenii](https://open.spotify.com/artist/63X5yxHWDkAl13ZIOWHV94) | [Win, Win](https://open.spotify.com/album/6d5Uml56D6vRIMxOQqgOWj) | 2:30 |
 | 79 | [Be the Hammer](https://open.spotify.com/track/3pnvSn25hB46D79QzjOcam) | [Meryl Streek](https://open.spotify.com/artist/5oQoqOBnUfgaBNlkoYwBmd) | [Stories They Don't Teach You At School](https://open.spotify.com/album/39fk5BkpkgovhoE6CiMCRY) | 3:18 |
 
-Snapshot ID: `AAAAAFQtVTRIZ+8tpY1UyNP8dmY+SWhF`
+Snapshot ID: `AAAAAEDB6OD1h8R+7wmyCoiET4KHQ5aS`

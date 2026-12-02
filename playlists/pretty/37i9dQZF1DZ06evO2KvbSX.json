@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 811604,
+  "num_followers": 811564,
   "original_name": "This Is Lewis Capaldi",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAAAKRjuGjg1D4et0fqL5XSSP",
+  "snapshot_id": "awy8gAAAAADIQP6QxUxQA7FYy7y5fkiL",
   "tracks": [
     {
       "added_at": null,
@@ -331,22 +331,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Broken By Desire To Be Heavenly Sent",
-        "url": "https://open.spotify.com/album/0ECSyPejfD7oL95dD3jgoi"
-      },
-      "artists": [
-        {
-          "name": "Lewis Capaldi",
-          "url": "https://open.spotify.com/artist/4GNC7GD6oZMSxPGyXy4MNB"
-        }
-      ],
-      "duration_ms": 201880,
-      "name": "Heavenly Kind Of State Of Mind",
-      "url": "https://open.spotify.com/track/7lvfJHcumTCV5Yjt4Tl1I1"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Someone You Loved (Future Humans Remix)",
         "url": "https://open.spotify.com/album/7m7vv9wlQ4i0LFuJiE2zsQ"
       },
@@ -363,6 +347,22 @@
       "duration_ms": 189052,
       "name": "Someone You Loved - Future Humans Remix",
       "url": "https://open.spotify.com/track/1e8PAfcKUYoKkxPhrHqw4x"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Broken By Desire To Be Heavenly Sent",
+        "url": "https://open.spotify.com/album/0ECSyPejfD7oL95dD3jgoi"
+      },
+      "artists": [
+        {
+          "name": "Lewis Capaldi",
+          "url": "https://open.spotify.com/artist/4GNC7GD6oZMSxPGyXy4MNB"
+        }
+      ],
+      "duration_ms": 201880,
+      "name": "Heavenly Kind Of State Of Mind",
+      "url": "https://open.spotify.com/track/7lvfJHcumTCV5Yjt4Tl1I1"
     },
     {
       "added_at": null,
@@ -399,22 +399,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Broken By Desire To Be Heavenly Sent",
-        "url": "https://open.spotify.com/album/0ECSyPejfD7oL95dD3jgoi"
-      },
-      "artists": [
-        {
-          "name": "Lewis Capaldi",
-          "url": "https://open.spotify.com/artist/4GNC7GD6oZMSxPGyXy4MNB"
-        }
-      ],
-      "duration_ms": 230533,
-      "name": "Haven't You Ever Been In Love Before?",
-      "url": "https://open.spotify.com/track/7136zBuda3024ZQUTBB1Vg"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Everytime (BBC Radio 1 Live Lounge)",
         "url": "https://open.spotify.com/album/5iOG1vxlhEaKZWWdOqGHo3"
       },
@@ -427,6 +411,22 @@
       "duration_ms": 181583,
       "name": "Everytime - BBC Radio 1 Live Lounge",
       "url": "https://open.spotify.com/track/4qIpDRBfedlGwDPu2LBMjw"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Broken By Desire To Be Heavenly Sent",
+        "url": "https://open.spotify.com/album/0ECSyPejfD7oL95dD3jgoi"
+      },
+      "artists": [
+        {
+          "name": "Lewis Capaldi",
+          "url": "https://open.spotify.com/artist/4GNC7GD6oZMSxPGyXy4MNB"
+        }
+      ],
+      "duration_ms": 230533,
+      "name": "Haven't You Ever Been In Love Before?",
+      "url": "https://open.spotify.com/track/7136zBuda3024ZQUTBB1Vg"
     },
     {
       "added_at": null,

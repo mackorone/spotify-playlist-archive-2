@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4TqmALHVh5A.md) - [plain]
 
 > La scène française branchée sur courant alternatif\. Photo: Arøne.
 
-[Spotify](https://open.spotify.com/user/spotify) - 119,898 likes - 50 songs - 2 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 119,887 likes - 50 songs - 2 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4TqmALHVh5A.md) - [plain]
 | 49 | [Les lettres de Krakovie](https://open.spotify.com/track/6gdOKT620eGuO92ruLZLW7) | [Arnold Turboust](https://open.spotify.com/artist/3z8iQqWLPw51mizHQ3Qu3U), [Flora Fishbach](https://open.spotify.com/artist/6smOYrOT8fGSn5lDC86Jjb) | [Les Lettres de Krakovie](https://open.spotify.com/album/548KluEN2P06SC5jpjp3zw) | 2:53 |
 | 50 | [Jack Frost](https://open.spotify.com/track/1Gdg3aBIsc0LYzg4XvPglC) | [ruoma](https://open.spotify.com/artist/6uU4whWSfT9rv1mXuTgJRN) | [Jack Frost](https://open.spotify.com/album/2LdOCywX2pm0ORufaDtA3j) | 3:01 |
 
-Snapshot ID: `AAAAAJhpPmpn4LGyXCFFPG5QJTZJT6Cn`
+Snapshot ID: `AAAAAM13G8x+GPUbQ0wWGb1GdNN0CyIJ`

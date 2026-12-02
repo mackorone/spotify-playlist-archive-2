@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2022-01-02",
-  "description": "Deretan musisi dalam negeri yang patut diantisipasi di 2026.  Cover: Betrand Putra Onsu",
-  "name": "RADAR Indonesia ",
+  "description": "Lagu-lagu terbaik dari para artist RADAR Indonesia 2026.  Cover: Betrand Putra Onsu",
+  "name": "Best of RADAR Indonesia 2026",
   "tracks": [
     {
       "album": {
@@ -576,6 +576,32 @@
       "duration_ms": 247466,
       "name": "Balada Semburan Naga",
       "url": "https://open.spotify.com/track/2RtoG9G8lFbdcMqXMLP05j"
+    },
+    {
+      "album": {
+        "name": "BAWA TEAM",
+        "url": "https://open.spotify.com/album/7wAZ53vX6io4watK5kewWp"
+      },
+      "artists": [
+        {
+          "name": "PORIS",
+          "url": "https://open.spotify.com/artist/6oW4eaSyUiBItGKBghBSTe"
+        },
+        {
+          "name": "Bhanz",
+          "url": "https://open.spotify.com/artist/4ZD0SSgtx6xpX7uYqsIE5Q"
+        },
+        {
+          "name": "Obyrins",
+          "url": "https://open.spotify.com/artist/7vhgzCwxeHScUnjGutCXXg"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171185,
+      "name": "BAWA TEAM",
+      "url": "https://open.spotify.com/track/30ESkb7C6XJ1aAVXdGmW8W"
     },
     {
       "album": {
@@ -5562,6 +5588,24 @@
       "duration_ms": 226220,
       "name": "Tak Satu Cerita",
       "url": "https://open.spotify.com/track/2Jp7oaFGIyaSV30pFoALV5"
+    },
+    {
+      "album": {
+        "name": "Tak Searah",
+        "url": "https://open.spotify.com/album/05bXBasbAt8H28Mw4WkuiH"
+      },
+      "artists": [
+        {
+          "name": "Betrand Putra Onsu",
+          "url": "https://open.spotify.com/artist/6Pu9A4Pe31OK06u1GL8q4c"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178394,
+      "name": "Tak Searah",
+      "url": "https://open.spotify.com/track/4YORBiimffFDtOa6PFQLkg"
     },
     {
       "album": {

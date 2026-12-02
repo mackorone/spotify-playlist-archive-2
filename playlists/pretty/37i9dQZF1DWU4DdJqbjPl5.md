@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU4DdJqbjPl5.md) - [plain]
 
 > Intersection of R&B and afrobeats\. Cover: Amma
 
-[Spotify](https://open.spotify.com/user/spotify) - 222,241 likes - 80 songs - 4 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 222,286 likes - 80 songs - 4 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU4DdJqbjPl5.md) - [plain]
 | 79 | [Simple Things](https://open.spotify.com/track/5ME3jQi30fwnouAbfw5Yiv) | [DJ Tunez](https://open.spotify.com/artist/64oW4P0vsDhlorOxZKQi6a), [Tay Iwar](https://open.spotify.com/artist/0iqznAW9pzZ7KOjx8aCMWo), [Mannywellz](https://open.spotify.com/artist/3fP3g1UvspOUHoeT4QUoLL), [Kemuel](https://open.spotify.com/artist/0ixmjHuzMTxPyps7w28tnH) | [In Tunez We Trust Vol\. 1](https://open.spotify.com/album/7juWJSfCEy4gJ5AfQF63RO) | 4:15 |
 | 80 | [IS IT LOVE](https://open.spotify.com/track/3LBZWdxMKp0dHCbaRJB82d) | [Tyla](https://open.spotify.com/artist/3SozjO3Lat463tQICI9LcE) | [IS IT LOVE](https://open.spotify.com/album/3Ly0mmjvfZ1I9ICjEWq7KH) | 3:07 |
 
-Snapshot ID: `AAAAANukSnq1dOIYjh8WdTaL0/fAmYPe`
+Snapshot ID: `AAAAANSTq4xHXCBnBOd9wEPMCj1RIPww`

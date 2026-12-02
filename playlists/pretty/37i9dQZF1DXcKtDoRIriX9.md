@@ -102,4 +102,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcKtDoRIriX9.md) - [plain]
 | 92 | [Girls In The Front](https://open.spotify.com/track/6NIOZ8P8swUthXkZTl0fmP) | [Oshana](https://open.spotify.com/artist/2PisRdzXzjlFqCzdRD7ega) | [Origins EP](https://open.spotify.com/album/42rm9dTjvnuKaeKkFpnYrl) | 8:00 |
 | 93 | [We...Lost...](https://open.spotify.com/track/07lt8NHZOC6sOkPdPJqO7M) | [Beatrice M.](https://open.spotify.com/artist/4VqxDVyNXrmZiNDwELNbgQ), [Theorist](https://open.spotify.com/artist/0aEOmJBly3AUOsilL9uHc8) | [We...Lost...](https://open.spotify.com/album/3kj140j3AbCKB2b6a7oXAB) | 3:43 |
 
-Snapshot ID: `AAAAAIJRLT9UG/FDCqqK4LWMyNJRItzL`
+Snapshot ID: `AAAAADRhxGXszRfgiSxROB+oceo/++c2`

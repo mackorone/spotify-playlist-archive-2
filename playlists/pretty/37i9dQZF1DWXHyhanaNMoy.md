@@ -4,15 +4,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXHyhanaNMoy.md) - [plain]
 
 > Motion & good vibes! Cover: Issah
 
-[Spotify](https://open.spotify.com/user/spotify) - 333,676 likes - 70 songs - 2 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 333,657 likes - 70 songs - 2 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [SEPHORA](https://open.spotify.com/track/06XvfZtvE0ZMjodXteivH5) | [Issah](https://open.spotify.com/artist/59ZjXKy0c97P7681qe7Tsq) | [SEPHORA](https://open.spotify.com/album/4aBOrCEczQjaWE2oiyGhT0) | 2:08 |
 | 2 | [Go Bad Girl](https://open.spotify.com/track/1dKY1wHQwfJvhjOXPlYxzD) | [Jonna Fraser](https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg), [Frenna](https://open.spotify.com/artist/6m1LYS5NQonxjOcQFPQOb5) | [Go Bad Girl](https://open.spotify.com/album/1NO4KM0OnLT1U6sju1V0DC) | 2:31 |
 | 3 | [SPRAKELOOS](https://open.spotify.com/track/4ShRjulcygQa2avu8r5E6f) | [Idaly](https://open.spotify.com/artist/1EYdbYpGAuJy6uZo4sVMoM), [KM](https://open.spotify.com/artist/0MSYpagcvnSP2o91Ji2OCw) | [SINGLE, niet alleen](https://open.spotify.com/album/4vgyDD3a79nSaIR3awndw7) | 2:39 |
-| 4 | [Bruk Out](https://open.spotify.com/track/2orzQOODmU0MrB3ABFT51g) | [Kybba](https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA), [Blaiz Fayah](https://open.spotify.com/artist/2WyypmYjOdaXg0bXDP67j7), [Kalibwoy](https://open.spotify.com/artist/3xhksfxjNLUAyxUdijvk4x) | [Bruk Out](https://open.spotify.com/album/10WwNtINKl6G0AgP5LdneO) | 2:20 |
-| 5 | [Hoe Ik Je Loev \(CRUSH\)](https://open.spotify.com/track/2qoa8BDGy8kiW2GsPiQcLU) | [Kris Kross Amsterdam](https://open.spotify.com/artist/4LcUpNlXFEleaLlelmkv2R), [Carel](https://open.spotify.com/artist/5qbldCiZAkn2KfwyUfithX), [Jonna Fraser](https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg) | [Hoe Ik Je Loev \(CRUSH\)](https://open.spotify.com/album/72OEaD0vFVuyOFrEk52kpN) | 2:04 |
+| 4 | [Hoe Ik Je Loev \(CRUSH\)](https://open.spotify.com/track/2qoa8BDGy8kiW2GsPiQcLU) | [Kris Kross Amsterdam](https://open.spotify.com/artist/4LcUpNlXFEleaLlelmkv2R), [Carel](https://open.spotify.com/artist/5qbldCiZAkn2KfwyUfithX), [Jonna Fraser](https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg) | [Hoe Ik Je Loev \(CRUSH\)](https://open.spotify.com/album/72OEaD0vFVuyOFrEk52kpN) | 2:04 |
+| 5 | [Bruk Out](https://open.spotify.com/track/2orzQOODmU0MrB3ABFT51g) | [Kybba](https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA), [Blaiz Fayah](https://open.spotify.com/artist/2WyypmYjOdaXg0bXDP67j7), [Kalibwoy](https://open.spotify.com/artist/3xhksfxjNLUAyxUdijvk4x) | [Bruk Out](https://open.spotify.com/album/10WwNtINKl6G0AgP5LdneO) | 2:20 |
 | 6 | [Dansen Klootzak](https://open.spotify.com/track/4rpGtk9wFUJpHH7CY9Y0Ub) | [Freddy Moreira](https://open.spotify.com/artist/2CU1lH3DaaajH9Cm2S2tPk), [Keizer](https://open.spotify.com/artist/2CiOpBO55td0YHJVZYT2KW), [Nino](https://open.spotify.com/artist/33qeczxHwDRybWmW1vI2Nu) | [Dansen Klootzak](https://open.spotify.com/album/7ouBLRnb1RuW13AuDTpkDj) | 1:52 |
 | 7 | [BADDIES IN HOLLANDA](https://open.spotify.com/track/183pr9DuHYgTwCI5OLCfk4) | [Issah](https://open.spotify.com/artist/59ZjXKy0c97P7681qe7Tsq), [Frenna](https://open.spotify.com/artist/6m1LYS5NQonxjOcQFPQOb5) | [BADDIES IN HOLLANDA](https://open.spotify.com/album/3awbkJq4On5PkBzhWDzlK5) | 2:05 |
 | 8 | [Ma préférée](https://open.spotify.com/track/3AwCviyAGjYBjeCYz5vWep) | [Jul](https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy), [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5) | [Ma préférée](https://open.spotify.com/album/3aWz9wbzzF4LTtPC1XkO9r) | 2:03 |
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXHyhanaNMoy.md) - [plain]
 | 69 | [Fashionweek](https://open.spotify.com/track/3AsS2rFZd9yvysDmPIXkDk) | [Lil Kleine](https://open.spotify.com/artist/3AlRiyjMywTVNzTcHbf9QT), [Jonna Fraser](https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg) | [F\*CK KLEINE](https://open.spotify.com/album/0uaSqnvZNTvMPspvhjk1E7) | 2:29 |
 | 70 | [Maak Me Niet Heet](https://open.spotify.com/track/0npU90BM992t07Oh3hfaYb) | [Broederliefde](https://open.spotify.com/artist/5GvMLzUp6tMBpaCbr903RN) | [De Ene Hand Wast De Ander \(Deluxe\)](https://open.spotify.com/album/4kiNumKo95FBrtwmIC6uF5) | 3:09 |
 
-Snapshot ID: `AAAAABBmuKj7dQwEJ+uyuDa/WNiP0lc9`
+Snapshot ID: `AAAAALuvLkzuUZ66Y3X8FjGKjTkJZVHV`

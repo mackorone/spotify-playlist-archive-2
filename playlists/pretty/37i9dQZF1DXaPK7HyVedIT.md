@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPK7HyVedIT.md) - [plain]
 
 > Eletrônico do momento para curtir onde estiver\. Foto: Gabe, FatSync
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,162,520 likes - 80 songs - 4 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,162,297 likes - 80 songs - 4 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPK7HyVedIT.md) - [plain]
 | 79 | [Bottles](https://open.spotify.com/track/5iX0VDC8l5Vl0Ae4XN6Tiz) | [Gabss](https://open.spotify.com/artist/7KMvse80vFnyE3fsoGWjaq), [Balanka](https://open.spotify.com/artist/4F47V8rO8pOERTLQNXCo3v) | [Bottles](https://open.spotify.com/album/3Qoou2U3OToa0k58xQqZUF) | 3:19 |
 | 80 | [Other Dimension](https://open.spotify.com/track/5IQCfDD1PwrArvdEFDLUZ2) | [Anyma](https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN), [Volkoder](https://open.spotify.com/artist/5SwGFGfUlV6Dan4ygjF5CU) | [Other Dimension](https://open.spotify.com/album/3jLVDlQGAhXz7OZSyS8C1W) | 3:24 |
 
-Snapshot ID: `AAAAAK/DVyVvqnLjWNOM7voycVspPDn1`
+Snapshot ID: `AAAAACq22pvlM0BkS0/tl7noErzt+5Yv`

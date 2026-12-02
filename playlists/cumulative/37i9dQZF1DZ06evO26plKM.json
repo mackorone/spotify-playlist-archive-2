@@ -794,7 +794,7 @@
       ],
       "date_added": "2026-08-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 206413,
       "name": "Rise",
       "url": "https://open.spotify.com/track/4mHLZO8iKoHQSkxRVavhC1"
@@ -1058,7 +1058,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 257096,
       "name": "The Auld Triangle",
       "url": "https://open.spotify.com/track/0msIH3VZXj6qAwrCliqqiN"

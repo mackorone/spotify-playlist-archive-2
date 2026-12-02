@@ -2818,7 +2818,7 @@
       ],
       "date_added": "2023-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 349024,
       "name": "El Porte\u00f1ito",
       "url": "https://open.spotify.com/track/1jJnywpOLOkrdQK3loWnxZ"
@@ -3790,6 +3790,24 @@
       "duration_ms": 272866,
       "name": "Ilusiones",
       "url": "https://open.spotify.com/track/2jHaeV9nx3KARH8srHZFER"
+    },
+    {
+      "album": {
+        "name": "Cl\u00e1sicos de Oro de la Billo Caracas Boy's",
+        "url": "https://open.spotify.com/album/5YgiH1ubwBvNWXM9xhSAsB"
+      },
+      "artists": [
+        {
+          "name": "Billo's Caracas Boys",
+          "url": "https://open.spotify.com/artist/38zyliF0xdJKS7k1BIEuL6"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173800,
+      "name": "Juanita Bonita",
+      "url": "https://open.spotify.com/track/2NfVzt5hIFhLhJvVxNzgRK"
     },
     {
       "album": {

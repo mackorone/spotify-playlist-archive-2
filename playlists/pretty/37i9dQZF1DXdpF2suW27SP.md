@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdpF2suW27SP.md) - [plain]
 
 > Slow J e Papillon entram na zona.
 
-[Spotify](https://open.spotify.com/user/spotify) - 192,772 likes - 75 songs - 4 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 192,764 likes - 75 songs - 4 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdpF2suW27SP.md) - [plain]
 | 74 | [A Sangue Frio](https://open.spotify.com/track/5lw0TJfpoSfAxaCyv9B5rV) | [Força Suprema](https://open.spotify.com/artist/5aHBo7aTtbveyygEOFqOX3), [Ace](https://open.spotify.com/artist/23yq6Jr4TRstJpoqQuTlYo), [Mundo Segundo](https://open.spotify.com/artist/5Qu01cJnOW2RdSKH2bcaIG) | [A Sangue Frio](https://open.spotify.com/album/59Kkx26A6q5PUSd49WoC83) | 2:40 |
 | 75 | [Real](https://open.spotify.com/track/3WKpREE7SdGvn6oT1W076C) | [CADU](https://open.spotify.com/artist/632Kw78b8XGotuWxpKV2A3) | [Real](https://open.spotify.com/album/3LcLs0Q8zzqDD1yJzeceET) | 2:34 |
 
-Snapshot ID: `AAAAAB0QnxaB/ujsyRkn8sPKWgQ7bDsD`
+Snapshot ID: `AAAAAN0AK0vidCLPFZawh/sDvSDtnGEB`

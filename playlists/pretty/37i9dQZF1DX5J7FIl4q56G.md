@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 
 > The best new tracks in metal, hard rock, and all things heavy\. Cover: PeelingFlesh
 
-[Spotify](https://open.spotify.com/user/spotify) - 812,662 likes - 179 songs - 11 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 812,691 likes - 179 songs - 11 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 | 30 | [Death's Favoured](https://open.spotify.com/track/7LFCZLwb46RJcDEv4QKPHK) | [Hundred Arrows](https://open.spotify.com/artist/38uqYLcmQ8vpaUKNlGo7aR), [DOOMTRIGGER](https://open.spotify.com/artist/1ltaAaqVlEceD803xT7F4i) | [Death's Favoured](https://open.spotify.com/album/0R7cPLmKPC7W3Y2gUzVD2f) | 2:53 |
 | 31 | [A Horrible Mind](https://open.spotify.com/track/2AWNECRpH4QAOYhx40kwcb) | [Terrortwinz](https://open.spotify.com/artist/2jo7ofTZ1pzZM3jjdNTaMB) | [A Horrible Mind](https://open.spotify.com/album/24ZLKXnNMzhGHZesmBwdwP) | 4:14 |
 | 32 | [Riding the Winds of Your Time](https://open.spotify.com/track/38uYu9T0UjGjEFF00Ey0fK) | [Fearless V](https://open.spotify.com/artist/0KBM7zbZpWuEOVhby5O0bw) | [Riding the Winds of Your Time](https://open.spotify.com/album/5MftCurq0G0qrKrNHEpNvH) | 4:08 |
-| 33 | [SPIRALLING THE DRAIN](https://open.spotify.com/track/3wr32iD9kew0A8g7lx61O8) | [ARCHIVES](https://open.spotify.com/artist/5JV6t6VzxFApi5yd8XAMFq), [INDEATH](https://open.spotify.com/artist/0RQ9D4OzdWzSbznNC9DUy6) | [SPIRALLING THE DRAIN](https://open.spotify.com/album/0ieuUhfFYkvJOXSKOtWem4) | 3:13 |
+| 33 | [SPIRALLING THE DRAIN](https://open.spotify.com/track/3wr32iD9kew0A8g7lx61O8) | [ARCHIVES](https://open.spotify.com/artist/5JV6t6VzxFApi5yd8XAMFq), [Sam Culvy](https://open.spotify.com/artist/6HnHYMZEZbqmMHqKUWJYrA) | [SPIRALLING THE DRAIN](https://open.spotify.com/album/0ieuUhfFYkvJOXSKOtWem4) | 3:13 |
 | 34 | [Empty On The Inside](https://open.spotify.com/track/4B1ge9rk3BAGJtG8MW1nzU) | [KNIGHTRESS](https://open.spotify.com/artist/1FMuHAEWwj4WzmiBtkvdgG) | [The Sentient Condition](https://open.spotify.com/album/6rEw7TZDrKtNp6m13Dk0yo) | 4:47 |
 | 35 | [The Terror](https://open.spotify.com/track/2AhaxVHsIEJXXrAtHpLsty) | [Trivium](https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP) | [Crown In The Grave](https://open.spotify.com/album/0jOdCEw4os9y6W5ciRsyhQ) | 4:42 |
 | 36 | [They Walk the Night](https://open.spotify.com/track/4uLWJY19BYEBGhJGmvUUVb) | [DOWN](https://open.spotify.com/artist/1m0B9ak05G0jqDY4ACLhQu) | [Volume V](https://open.spotify.com/album/3zORhuGv9MMKoUhNnJtnyk) | 7:06 |
@@ -188,4 +188,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 | 178 | [Music For Furbies](https://open.spotify.com/track/0Mjmb5LVgSDi69PRNclX3z) | [Gatta Morta](https://open.spotify.com/artist/2sgOs9kQ7DRwFWxqQ65rKz) | [Music For Furbies](https://open.spotify.com/album/5oNzR0yfEHByVmIXzmxM5e) | 2:37 |
 | 179 | [Ride the Lion](https://open.spotify.com/track/7vhhm3HcvenNctpvANSWq2) | [King Satan](https://open.spotify.com/artist/1V9mrCXH8tey5uHZlsAxKW) | [Black Magick Abraxas](https://open.spotify.com/album/5apUVbj9UjmwmxDscnXIIC) | 2:42 |
 
-Snapshot ID: `AAAAAIyOUYFUkjC39C0j125Opf2+ipLD`
+Snapshot ID: `AAAAAL9A4PO2+W3F7t1Em6bKk8jmrNDt`

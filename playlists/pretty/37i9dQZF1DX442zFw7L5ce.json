@@ -1,12 +1,12 @@
 {
   "description": "Get ready to these songs that'll make you feel like you're the QUEEEEN! \nCover : Sreeleela",
-  "num_followers": 65206,
+  "num_followers": 65226,
   "original_name": "#GRWM Telugu",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIZJxXWoZftn5Hu6IHUkqXrcvg6p",
+  "snapshot_id": "AAAAAKPvd0W0FZJ3wUVVZ7Hg6G9ARI3J",
   "tracks": [
     {
       "added_at": "2022-10-13 05:39:22",
@@ -23,6 +23,30 @@
       "duration_ms": 280000,
       "name": "Bapu Gari Bommo",
       "url": "https://open.spotify.com/track/1e3pqyiPgPzqnDm8m91x5F"
+    },
+    {
+      "added_at": "2026-01-16 04:59:17",
+      "album": {
+        "name": "Jathi Ratnalu",
+        "url": "https://open.spotify.com/album/6t8PSuibbgF5Esm4a78sZA"
+      },
+      "artists": [
+        {
+          "name": "Ram Miriyala",
+          "url": "https://open.spotify.com/artist/4A2XSc4OJjuPY4l6NjnrDj"
+        },
+        {
+          "name": "Radhan",
+          "url": "https://open.spotify.com/artist/5FOhBMFQo0pDhvISlFmxdi"
+        },
+        {
+          "name": "Ramajogayya Sastry",
+          "url": "https://open.spotify.com/artist/4GISoVSxo2LkF5EyorXs9W"
+        }
+      ],
+      "duration_ms": 186547,
+      "name": "Chitti",
+      "url": "https://open.spotify.com/track/5aaY1uspY7bZbdal535FZm"
     },
     {
       "added_at": "2026-04-27 07:01:19",
@@ -51,30 +75,6 @@
       "duration_ms": 215040,
       "name": "Thassadiya - From \"Maa Inti Bangaaram\"",
       "url": "https://open.spotify.com/track/544e9hW6ojayi4ir5DufOK"
-    },
-    {
-      "added_at": "2026-01-16 04:59:17",
-      "album": {
-        "name": "Jathi Ratnalu",
-        "url": "https://open.spotify.com/album/6t8PSuibbgF5Esm4a78sZA"
-      },
-      "artists": [
-        {
-          "name": "Ram Miriyala",
-          "url": "https://open.spotify.com/artist/4A2XSc4OJjuPY4l6NjnrDj"
-        },
-        {
-          "name": "Radhan",
-          "url": "https://open.spotify.com/artist/5FOhBMFQo0pDhvISlFmxdi"
-        },
-        {
-          "name": "Ramajogayya Sastry",
-          "url": "https://open.spotify.com/artist/4GISoVSxo2LkF5EyorXs9W"
-        }
-      ],
-      "duration_ms": 186547,
-      "name": "Chitti",
-      "url": "https://open.spotify.com/track/5aaY1uspY7bZbdal535FZm"
     },
     {
       "added_at": "2026-11-30 08:25:54",
@@ -217,26 +217,6 @@
       "url": "https://open.spotify.com/track/4kVsV4GhcNpHSDs6siioM0"
     },
     {
-      "added_at": "2025-02-10 12:33:38",
-      "album": {
-        "name": "Kalaavathi - Sarkaru Vaari Paata",
-        "url": "https://open.spotify.com/album/6gB9NnwgzJkjFCSokvVMLv"
-      },
-      "artists": [
-        {
-          "name": "Thaman S",
-          "url": "https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN"
-        },
-        {
-          "name": "Sid Sriram",
-          "url": "https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN"
-        }
-      ],
-      "duration_ms": 242322,
-      "name": "Kalaavathi",
-      "url": "https://open.spotify.com/track/0hNPo5brQ2MLlrdVKZfHK9"
-    },
-    {
       "added_at": "2026-08-12 09:24:21",
       "album": {
         "name": "Mahathma",
@@ -259,6 +239,26 @@
       "duration_ms": 216842,
       "name": "Neela Poori",
       "url": "https://open.spotify.com/track/48COQEa9dLJBadH5EO9VwB"
+    },
+    {
+      "added_at": "2025-02-10 12:33:38",
+      "album": {
+        "name": "Kalaavathi - Sarkaru Vaari Paata",
+        "url": "https://open.spotify.com/album/6gB9NnwgzJkjFCSokvVMLv"
+      },
+      "artists": [
+        {
+          "name": "Thaman S",
+          "url": "https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN"
+        },
+        {
+          "name": "Sid Sriram",
+          "url": "https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN"
+        }
+      ],
+      "duration_ms": 242322,
+      "name": "Kalaavathi",
+      "url": "https://open.spotify.com/track/0hNPo5brQ2MLlrdVKZfHK9"
     },
     {
       "added_at": "2022-10-13 05:39:22",
@@ -505,30 +505,6 @@
       "url": "https://open.spotify.com/track/5lsstDSoCsN8SRh5NxwGcK"
     },
     {
-      "added_at": "2026-10-08 12:37:55",
-      "album": {
-        "name": "Ammo Idi Evarraa [From \"Scene (Telugu)\"]",
-        "url": "https://open.spotify.com/album/7fZycbI0z0wqfxYSjcJl20"
-      },
-      "artists": [
-        {
-          "name": "Sushin Shyam",
-          "url": "https://open.spotify.com/artist/1qFp8zDvsXyCsC5dqz8X4S"
-        },
-        {
-          "name": "Vinayak",
-          "url": "https://open.spotify.com/artist/2pACPxyRzWlnT4AGAv5DfN"
-        },
-        {
-          "name": "Rakendu Mouli",
-          "url": "https://open.spotify.com/artist/2wBKMv1ci10ht9OqJzJBg8"
-        }
-      ],
-      "duration_ms": 187285,
-      "name": "Ammo Idi Evarraa (From \"Scene (Telugu)\")",
-      "url": "https://open.spotify.com/track/4xjA0TepCDYBWVFVw78LXe"
-    },
-    {
       "added_at": "2024-02-13 09:38:02",
       "album": {
         "name": "Nandanandanaa (From \"The Family Star\")",
@@ -551,6 +527,30 @@
       "duration_ms": 299109,
       "name": "Nandanandanaa (From \"The Family Star\")",
       "url": "https://open.spotify.com/track/0tyHtkMv3PMWIUbK0ZqOHi"
+    },
+    {
+      "added_at": "2026-10-08 12:37:55",
+      "album": {
+        "name": "Ammo Idi Evarraa [From \"Scene (Telugu)\"]",
+        "url": "https://open.spotify.com/album/7fZycbI0z0wqfxYSjcJl20"
+      },
+      "artists": [
+        {
+          "name": "Sushin Shyam",
+          "url": "https://open.spotify.com/artist/1qFp8zDvsXyCsC5dqz8X4S"
+        },
+        {
+          "name": "Vinayak",
+          "url": "https://open.spotify.com/artist/2pACPxyRzWlnT4AGAv5DfN"
+        },
+        {
+          "name": "Rakendu Mouli",
+          "url": "https://open.spotify.com/artist/2wBKMv1ci10ht9OqJzJBg8"
+        }
+      ],
+      "duration_ms": 187285,
+      "name": "Ammo Idi Evarraa (From \"Scene (Telugu)\")",
+      "url": "https://open.spotify.com/track/4xjA0TepCDYBWVFVw78LXe"
     },
     {
       "added_at": "2026-04-01 13:34:11",

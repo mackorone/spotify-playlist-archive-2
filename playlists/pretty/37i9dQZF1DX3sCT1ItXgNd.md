@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3sCT1ItXgNd.md) - [plain]
 
 > Lo mejor del pop en español\. Foto: María Becerra
 
-[Spotify](https://open.spotify.com/user/spotify) - 991,982 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 991,886 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3sCT1ItXgNd.md) - [plain]
 | 49 | [Río](https://open.spotify.com/track/7J2fYxmeM13rdTRcD0zOJR) | [Marta Santos](https://open.spotify.com/artist/2NeFajzkAQ4UfviWdzf0pK) | [Río](https://open.spotify.com/album/09gecWroBMpIr2CSsVIhBP) | 2:49 |
 | 50 | [Si Tú Te Vas](https://open.spotify.com/track/3qh9SrScSV7wEzIccdECR8) | [Luis Cortés](https://open.spotify.com/artist/49wxwtIqjRKbj0d3eHDMRJ) | [Si Tú Te Vas](https://open.spotify.com/album/1jxKltNf8xeT9pb1NmX8CV) | 3:13 |
 
-Snapshot ID: `AAAAAGd+VRpsjFHE2NEWI2XE5rSJ3bOJ`
+Snapshot ID: `AAAAAOC+r4xfmiAntbDKQ//N5Xa2m/Ut`

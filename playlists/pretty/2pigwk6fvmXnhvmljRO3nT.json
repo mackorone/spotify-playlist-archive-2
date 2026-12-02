@@ -6,7 +6,7 @@
     "name": "deet",
     "url": "https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh"
   },
-  "snapshot_id": "AAAOPrV8dNbkfS4gUoG1pG5ur8Afy7iS",
+  "snapshot_id": "AAAOQl6DsPSXAo0BSzyDxzEEKadjjWxx",
   "tracks": [
     {
       "added_at": "2024-12-05 07:59:22",
@@ -15459,26 +15459,6 @@
       "duration_ms": 138035,
       "name": "Supply Luh",
       "url": "https://open.spotify.com/track/6KxbdasRYnD0VhbFezcIUC"
-    },
-    {
-      "added_at": "2024-12-14 06:24:35",
-      "album": {
-        "name": "Here To Save You All",
-        "url": "https://open.spotify.com/album/5aBRwyAUZ6dLD7ceXYcLbi"
-      },
-      "artists": [
-        {
-          "name": "Chino XL",
-          "url": "https://open.spotify.com/artist/5LwKO8miPaSz4jW0jcuNFX"
-        },
-        {
-          "name": "Carlos Bess",
-          "url": "https://open.spotify.com/artist/4lSrxcPrS5d7lO9aGfm3Kx"
-        }
-      ],
-      "duration_ms": 320733,
-      "name": "Kreep",
-      "url": "https://open.spotify.com/track/3oQ5nOysLvK8LuCK4cDyJ2"
     },
     {
       "added_at": "2024-12-14 06:24:35",
@@ -51875,22 +51855,6 @@
       "duration_ms": 287600,
       "name": "Distant Fantasies",
       "url": "https://open.spotify.com/track/0dBXCFV75G0mdi5fo7eO9v"
-    },
-    {
-      "added_at": "2025-01-03 01:25:28",
-      "album": {
-        "name": "Passion, Pain & Demon Slayin'",
-        "url": "https://open.spotify.com/album/5bCk3kWAy2JbbTfHqzZCII"
-      },
-      "artists": [
-        {
-          "name": "Kid Cudi",
-          "url": "https://open.spotify.com/artist/0fA0VVWsXO9YnASrzqfmYu"
-        }
-      ],
-      "duration_ms": 243560,
-      "name": "Wounds",
-      "url": "https://open.spotify.com/track/5ND2pMuoFVtT0Ocug5A4KT"
     },
     {
       "added_at": "2025-01-03 01:25:28",
@@ -135829,7 +135793,7 @@
         }
       ],
       "duration_ms": 250800,
-      "name": "again (Cover)",
+      "name": "again - Cover",
       "url": "https://open.spotify.com/track/2VpDDQnJx8LLc72IubjJYI"
     },
     {
@@ -147645,7 +147609,7 @@
         }
       ],
       "duration_ms": 188233,
-      "name": "\u96d1\u8e0f\u3001\u50d5\u3089\u306e\u8857 (Cover)",
+      "name": "\u96d1\u8e0f\u3001\u50d5\u3089\u306e\u8857 - Cover",
       "url": "https://open.spotify.com/track/0GyfVaFXVNAtn5ee9FTHeN"
     },
     {
@@ -150579,6 +150543,38 @@
       "duration_ms": 191459,
       "name": "INVISIBLE",
       "url": "https://open.spotify.com/track/51EpFns3CG9taCMQz6XDom"
+    },
+    {
+      "added_at": "2026-12-02 04:05:04",
+      "album": {
+        "name": "Rumours (Super Deluxe)",
+        "url": "https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu"
+      },
+      "artists": [
+        {
+          "name": "Fleetwood Mac",
+          "url": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X"
+        }
+      ],
+      "duration_ms": 257800,
+      "name": "Dreams - 2004 Remaster",
+      "url": "https://open.spotify.com/track/0ofHAoxe9vBkTCp2UQIavz"
+    },
+    {
+      "added_at": "2026-12-02 12:02:59",
+      "album": {
+        "name": "Elvis' Christmas Album",
+        "url": "https://open.spotify.com/album/6zk4RKl6JFlgLCV4Z7DQ7N"
+      },
+      "artists": [
+        {
+          "name": "Elvis Presley",
+          "url": "https://open.spotify.com/artist/43ZHCT0cAZBISjO8DG9PnE"
+        }
+      ],
+      "duration_ms": 130234,
+      "name": "Blue Christmas",
+      "url": "https://open.spotify.com/track/3QiAAp20rPC3dcAtKtMaqQ"
     }
   ],
   "unique_name": "Purge",

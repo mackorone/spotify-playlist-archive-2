@@ -4,7 +4,7 @@
 
 > Today’s pop, plugged into the culture w/ Preston Pablo
 
-3,635 songs - 7 day 16 hr 48 min
+3,636 songs - 7 day 16 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -3139,6 +3139,7 @@
 | [the middle](https://open.spotify.com/track/6B78WUX5itO7nSEx4ZjUp8) | [347aidan](https://open.spotify.com/artist/0bBz5bRBkExaej2HxtVfCw) | [the middle](https://open.spotify.com/album/2WlczGZGOWDR3igZva0zKs) | 3:14 | 2025-08-17 | 2025-09-27 |
 | [The Mood](https://open.spotify.com/track/12IzrBskU17Z10IrXBa6C7) | [FLO](https://open.spotify.com/artist/0s4kXsjYeH0S1xRyVGN4NO), [KAYTRANADA](https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu) | [The Mood](https://open.spotify.com/album/6IvB1z8H8pwGCWzDCoyvBs) | 2:52 | 2025-07-11 | 2025-08-30 |
 | [The Motto](https://open.spotify.com/track/18asYwWugKjjsihZ0YvRxO) | [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z), [Ava Max](https://open.spotify.com/artist/4npEfmQ6YuiwW1GpUmaq3F) | [The Motto](https://open.spotify.com/album/278z9UXJaMNDH9Bel9uAxV) | 2:44 | 2021-12-31 | 2022-07-09 |
+| [The Neighborhood](https://open.spotify.com/track/6Qp9lGCDdiASYObxtvyhC6) | [Scott Helman](https://open.spotify.com/artist/2LgklPXmvWVOQfzPVkuChg) | [The Neighborhood](https://open.spotify.com/album/2czw39c3tnWgHqTh5IXRiA) | 3:55 | 2026-12-02 |  |
 | [The Old Me](https://open.spotify.com/track/2dW8FQL3XdiMd08FGCz6OE) | [Ria Mae](https://open.spotify.com/artist/3QvuHlyW42Ei3AyGOO4AMT) | [Therapy](https://open.spotify.com/album/6mzxiA4wsf2FEDjWaIUjuo) | 2:56 | 2022-03-18 | 2022-05-14 |
 | [The one to fall](https://open.spotify.com/track/137jxRXPI7v0YlnFFtzKOW) | [MICO](https://open.spotify.com/artist/0wajW5BBnk40YAhJdTkrrG) | [Internet hometown hero](https://open.spotify.com/album/3YiqDcJoSTFWuHB87yVD8V) | 3:26 | 2024-10-25 | 2025-02-01 |
 | [The Other Side](https://open.spotify.com/track/10U8wmvelEGOTIXJhjY9mk) | [Alice Merton](https://open.spotify.com/artist/7f0OLhGgBMX9fUjm1dcPip) | [S.i.d.e.s.](https://open.spotify.com/album/486groONGZO3VIRKvoy2Z9) | 3:30 | 2022-06-17 | 2022-07-02 |

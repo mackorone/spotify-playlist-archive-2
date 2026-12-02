@@ -1,12 +1,12 @@
 {
   "description": "The official soundtrack for EA SPORTS FC 27.",
-  "num_followers": 437916,
+  "num_followers": 437805,
   "original_name": "EA SPORTS FC 27 Official Soundtrack",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADUAzKd1r5mE3WKqeX+zi4suuRmJ",
+  "snapshot_id": "AAAAAPG/h3wF98MJi1xquHDHTcOb6Obv",
   "tracks": [
     {
       "added_at": "2026-09-25 16:48:56",
@@ -827,18 +827,22 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Stain",
-        "url": "https://open.spotify.com/album/6HVBzBJLeI9yDFf0IprO85"
+        "name": "Feel So Good Around U",
+        "url": "https://open.spotify.com/album/5pitE0A89EPXOxhkl3HJYh"
       },
       "artists": [
         {
-          "name": "LEMONSUCKR",
-          "url": "https://open.spotify.com/artist/3GOEpVQKFuVvZeFAyu8a8M"
+          "name": "LB aka LABAT",
+          "url": "https://open.spotify.com/artist/02fHczhlgEBCCjzjsNvJAh"
+        },
+        {
+          "name": "Skin On Skin",
+          "url": "https://open.spotify.com/artist/5mnxMXIM6BNhVVTXnBatKa"
         }
       ],
-      "duration_ms": 187949,
-      "name": "Stain",
-      "url": "https://open.spotify.com/track/6VDZf8IXQapl5FGw2nduU6"
+      "duration_ms": 272492,
+      "name": "Feel So Good Around U",
+      "url": "https://open.spotify.com/track/7arXWdNWVrppJH0w9hgGKf"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -859,22 +863,18 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Feel So Good Around U",
-        "url": "https://open.spotify.com/album/5pitE0A89EPXOxhkl3HJYh"
+        "name": "Stain",
+        "url": "https://open.spotify.com/album/6HVBzBJLeI9yDFf0IprO85"
       },
       "artists": [
         {
-          "name": "LB aka LABAT",
-          "url": "https://open.spotify.com/artist/02fHczhlgEBCCjzjsNvJAh"
-        },
-        {
-          "name": "Skin On Skin",
-          "url": "https://open.spotify.com/artist/5mnxMXIM6BNhVVTXnBatKa"
+          "name": "LEMONSUCKR",
+          "url": "https://open.spotify.com/artist/3GOEpVQKFuVvZeFAyu8a8M"
         }
       ],
-      "duration_ms": 272492,
-      "name": "Feel So Good Around U",
-      "url": "https://open.spotify.com/track/7arXWdNWVrppJH0w9hgGKf"
+      "duration_ms": 187949,
+      "name": "Stain",
+      "url": "https://open.spotify.com/track/6VDZf8IXQapl5FGw2nduU6"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -911,22 +911,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "This Mirror Weighs a Ton/See Out Loud",
-        "url": "https://open.spotify.com/album/53ZH0bU5CZ1QVfz92eImpl"
-      },
-      "artists": [
-        {
-          "name": "Interpol",
-          "url": "https://open.spotify.com/artist/3WaJSfKnzc65VDgmj2zU8B"
-        }
-      ],
-      "duration_ms": 296746,
-      "name": "See Out Loud",
-      "url": "https://open.spotify.com/track/0xPCZvjwl2myKKPhw4Rqhj"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Crystalpunk",
         "url": "https://open.spotify.com/album/7r3eIQLhtzJmQObC4GuUac"
       },
@@ -939,6 +923,22 @@
       "duration_ms": 217509,
       "name": "Can't Feel It",
       "url": "https://open.spotify.com/track/4moWJefMHCuUPCpwKAqI7A"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "This Mirror Weighs a Ton/See Out Loud",
+        "url": "https://open.spotify.com/album/53ZH0bU5CZ1QVfz92eImpl"
+      },
+      "artists": [
+        {
+          "name": "Interpol",
+          "url": "https://open.spotify.com/artist/3WaJSfKnzc65VDgmj2zU8B"
+        }
+      ],
+      "duration_ms": 296746,
+      "name": "See Out Loud",
+      "url": "https://open.spotify.com/track/0xPCZvjwl2myKKPhw4Rqhj"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1371,6 +1371,22 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
+        "name": "TRINITY",
+        "url": "https://open.spotify.com/album/48GuVeZZVvfy6lpdprJFlv"
+      },
+      "artists": [
+        {
+          "name": "Laylow",
+          "url": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
+        }
+      ],
+      "duration_ms": 176146,
+      "name": "MEGATRON",
+      "url": "https://open.spotify.com/track/1rLgNK4AuVQj5ZimlUkX9l"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
         "name": "Aguar\u00e1chate",
         "url": "https://open.spotify.com/album/4VZJ6snqnaC0Z2eNrcbeSv"
       },
@@ -1399,22 +1415,6 @@
       "duration_ms": 205099,
       "name": "Do As I Please",
       "url": "https://open.spotify.com/track/0750whlQFm7r6nN3RTKcif"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
-        "name": "TRINITY",
-        "url": "https://open.spotify.com/album/48GuVeZZVvfy6lpdprJFlv"
-      },
-      "artists": [
-        {
-          "name": "Laylow",
-          "url": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
-        }
-      ],
-      "duration_ms": 176146,
-      "name": "MEGATRON",
-      "url": "https://open.spotify.com/track/1rLgNK4AuVQj5ZimlUkX9l"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1475,6 +1475,22 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
+        "name": "Heaven 2",
+        "url": "https://open.spotify.com/album/5DNFT7cSHevC4ayOuLA22e"
+      },
+      "artists": [
+        {
+          "name": "Lala Lala",
+          "url": "https://open.spotify.com/artist/492I2sQFcHDcsZECYX25dE"
+        }
+      ],
+      "duration_ms": 209533,
+      "name": "Arrow",
+      "url": "https://open.spotify.com/track/3nAcQSav21VEB1alqUHnZy"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
         "name": "It Grows On Trees (Money)",
         "url": "https://open.spotify.com/album/3p1P70gZCWLHlPbDFpDR4W"
       },
@@ -1491,18 +1507,18 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Heaven 2",
-        "url": "https://open.spotify.com/album/5DNFT7cSHevC4ayOuLA22e"
+        "name": "PULL!",
+        "url": "https://open.spotify.com/album/648lpKLEqArep6MeMl90ae"
       },
       "artists": [
         {
-          "name": "Lala Lala",
-          "url": "https://open.spotify.com/artist/492I2sQFcHDcsZECYX25dE"
+          "name": "Kumo 99",
+          "url": "https://open.spotify.com/artist/31UoyJXnXTjUzdwSX1Ylg5"
         }
       ],
-      "duration_ms": 209533,
-      "name": "Arrow",
-      "url": "https://open.spotify.com/track/3nAcQSav21VEB1alqUHnZy"
+      "duration_ms": 145116,
+      "name": "Eyesore",
+      "url": "https://open.spotify.com/track/4U34LgBduKiubvUIbqaLmc"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1523,22 +1539,6 @@
       "duration_ms": 183333,
       "name": "Look Into My Eyes",
       "url": "https://open.spotify.com/track/5ecgJKrVy6Kl7tcjo6QJg2"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
-        "name": "PULL!",
-        "url": "https://open.spotify.com/album/648lpKLEqArep6MeMl90ae"
-      },
-      "artists": [
-        {
-          "name": "Kumo 99",
-          "url": "https://open.spotify.com/artist/31UoyJXnXTjUzdwSX1Ylg5"
-        }
-      ],
-      "duration_ms": 145116,
-      "name": "Eyesore",
-      "url": "https://open.spotify.com/track/4U34LgBduKiubvUIbqaLmc"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1823,26 +1823,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "BOP",
-        "url": "https://open.spotify.com/album/6w1Dq46a5GjDEcVCmgnYrv"
-      },
-      "artists": [
-        {
-          "name": "Gentleman's Dub Club",
-          "url": "https://open.spotify.com/artist/6AGZSUNP6AVZ2BTxUsbJsr"
-        },
-        {
-          "name": "Jolie P",
-          "url": "https://open.spotify.com/artist/7LoympcZMyx1ySTpekLmzB"
-        }
-      ],
-      "duration_ms": 255617,
-      "name": "BOP",
-      "url": "https://open.spotify.com/track/55B7h4UVKWsKG5prz7xRr3"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "The Runner",
         "url": "https://open.spotify.com/album/2h7hFPWXL3oVSdo41PgTCh"
       },
@@ -1883,6 +1863,26 @@
       "duration_ms": 149677,
       "name": "POR ESTAS CALLES",
       "url": "https://open.spotify.com/track/41mPzEjgJiP3wifIO6H1tL"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "BOP",
+        "url": "https://open.spotify.com/album/6w1Dq46a5GjDEcVCmgnYrv"
+      },
+      "artists": [
+        {
+          "name": "Gentleman's Dub Club",
+          "url": "https://open.spotify.com/artist/6AGZSUNP6AVZ2BTxUsbJsr"
+        },
+        {
+          "name": "Jolie P",
+          "url": "https://open.spotify.com/artist/7LoympcZMyx1ySTpekLmzB"
+        }
+      ],
+      "duration_ms": 255617,
+      "name": "BOP",
+      "url": "https://open.spotify.com/track/55B7h4UVKWsKG5prz7xRr3"
     },
     {
       "added_at": "2026-09-25 16:48:56",

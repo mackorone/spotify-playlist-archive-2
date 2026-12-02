@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ViL9RcFABv.md) - [plain]
 
 > Uma playlist de pura alma pop! Foto: Buba Espinho
 
-[Spotify](https://open.spotify.com/user/spotify) - 124,625 likes - 75 songs - 4 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 124,620 likes - 75 songs - 4 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ViL9RcFABv.md) - [plain]
 | 74 | [Contentores](https://open.spotify.com/track/0jAI1MJ1CKajiV6UIIhRF5) | [HMB](https://open.spotify.com/artist/4zV7RMrLwCXYZyzLyGqDFC) | [E Agora?](https://open.spotify.com/album/4sGwNQcixJ5xtYFHOUJ5sp) | 3:30 |
 | 75 | [POUCA AÇÃO](https://open.spotify.com/track/4CNNxC0M9lSlC2NtDopz2k) | [Mia Benita](https://open.spotify.com/artist/7JUhLYbVExHkPDu3i2fc4e) | [MIA](https://open.spotify.com/album/3Atrd1sPOXBjtVkJaqTrDq) | 3:10 |
 
-Snapshot ID: `AAAAAGpF5I7vT0i1XFwRZgwprSXYAp/p`
+Snapshot ID: `AAAAAO8GHUE5AhPKbHYy2vMAhh890aIo`

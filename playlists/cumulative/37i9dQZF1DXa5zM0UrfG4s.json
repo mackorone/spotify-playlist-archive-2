@@ -5439,6 +5439,24 @@
     },
     {
       "album": {
+        "name": "Kj\u00f8r m\u00e6 te d\u00f8ra",
+        "url": "https://open.spotify.com/album/4INxxTAgU923HvFc4Go2rJ"
+      },
+      "artists": [
+        {
+          "name": "MinTrio",
+          "url": "https://open.spotify.com/artist/59tKOkhJrclGzrKPygAHiV"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205536,
+      "name": "Kj\u00f8r m\u00e6 te d\u00f8ra",
+      "url": "https://open.spotify.com/track/2RT24c9As9ldoRawlx4Gjn"
+    },
+    {
+      "album": {
         "name": "Kj\u00f8rer Som En Bestemor",
         "url": "https://open.spotify.com/album/61FHg6nwPlTc84cQaGhL8c"
       },
@@ -6790,7 +6808,7 @@
       ],
       "date_added": "2025-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 199920,
       "name": "N\u00e5r sol\u00e5 g\u00e5r ned",
       "url": "https://open.spotify.com/track/4AqDTmKxJMMAOsNhhKVI5V"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnyndhASBe.md) - [plain]
 
 > Największe rapowe kawałki w tej chwili\. Cover: Oliwka Brazil
 
-[Spotify](https://open.spotify.com/user/spotify) - 572,724 likes - 50 songs - 2 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 572,547 likes - 50 songs - 2 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnyndhASBe.md) - [plain]
 | 49 | [Powiedz To](https://open.spotify.com/track/5yiFrvo6ivcgyVamCQ6nmy) | [wane](https://open.spotify.com/artist/3KL9m4NwBRDjBEcybcgfyh) | [Powiedz To](https://open.spotify.com/album/101DVZzw8zmWQnPyUsDv39) | 1:32 |
 | 50 | [Dom](https://open.spotify.com/track/3Lxr86TMVB6os3baoF8cmL) | [wane](https://open.spotify.com/artist/3KL9m4NwBRDjBEcybcgfyh) | [BLUEPRINT](https://open.spotify.com/album/3yicFMcjxT9VPawzGoDKhG) | 2:26 |
 
-Snapshot ID: `AAAAAKwfwV7R3C/iZIe4wxJPQgfWUPjw`
+Snapshot ID: `AAAAAHgU2tTe89mmMEZ37Ov6SANHgoMf`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX39Q9ceUSQK1.md) - [plain]
 
 > Nieuwe alternative & rock releases\. Cover: Warhaus
 
-[Spotify](https://open.spotify.com/user/spotify) - 59,372 likes - 100 songs - 5 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 59,378 likes - 100 songs - 5 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX39Q9ceUSQK1.md) - [plain]
 | 99 | [DUTCH HOUSE PARTIES](https://open.spotify.com/track/5G0r1pZOcqGcXKVfsG1a99) | [BERTHAJU](https://open.spotify.com/artist/78ZYaBigpiwJBwo2owu6ks) | [DUTCH HOUSE PARTIES](https://open.spotify.com/album/3Y3rCw2HAkjAux5Bu4v3cm) | 3:14 |
 | 100 | [Wilson's At The Door](https://open.spotify.com/track/1rcneJH2JD4t2dzkEJApxy) | [Wilson A.](https://open.spotify.com/artist/5brK3zQCrbjQMdfAaiwlL2) | [Wilson's At The Door](https://open.spotify.com/album/3OJPJSRiZ23PRvW0XG5Gd6) | 2:25 |
 
-Snapshot ID: `AAAAAKDKRScHB47afLnfWeddUZiTCgrI`
+Snapshot ID: `AAAAAA+3G5yRyViY+JngeTjlY6YNof6S`

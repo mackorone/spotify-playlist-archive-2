@@ -2,9 +2,9 @@
 
 ### [T\-Pop Now](https://open.spotify.com/playlist/37i9dQZF1DX8peoGqrSg0H)
 
-> T\-Pop ไม่ไหว ต้องฟัง T\-Pop Now แล้ว\. ศิลปิน: DICERED
+> T\-Pop ไม่ไหว ต้องฟัง T\-Pop Now แล้ว\. ศิลปิน: PERSES
 
-1,035 songs - 2 day 12 hr 30 min
+1,036 songs - 2 day 12 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -139,7 +139,7 @@
 | [HPNY](https://open.spotify.com/track/4lLjvJe6oxDIL2VJjWWwf7) | [PUN](https://open.spotify.com/artist/6HEMZkIMQAPnd36iLsUlTx) | [HPNY](https://open.spotify.com/album/7BgmebGsX4EtbM0rsEnZn3) | 3:20 | 2026-11-26 |  |
 | [HUH?](https://open.spotify.com/track/0utAUYiWZZatIr8hZ5SLGP) | [PiXXiE](https://open.spotify.com/artist/6HlUN1Md7UT62mNJHOYRsK) | [HUH?](https://open.spotify.com/album/3qz6SkDht9QOuFUqDghIzu) | 3:27 | 2025-12-11 | 2026-01-30 |
 | [HURRICANE](https://open.spotify.com/track/4EBha8njgnyRajfMvrvfBW) | [NAMP](https://open.spotify.com/artist/3PswRd4t5e69N3OEMZrzSA) | [HURRICANE](https://open.spotify.com/album/7KFCnbqQzV4qFyoqjTaGno) | 3:26 | 2026-03-27 | 2026-04-03 |
-| [HUSH](https://open.spotify.com/track/2WrodjdVp9x42hoihQ4Obo) | [VIIS \(วิส\)](https://open.spotify.com/artist/0PDZDpg6VsAznmLDVxP2au) | [HUSH](https://open.spotify.com/album/3H6inCLmkPQkOUEz1cKlq0) | 2:50 | 2026-11-26 |  |
+| [HUSH](https://open.spotify.com/track/2WrodjdVp9x42hoihQ4Obo) | [VIIS \(วิส\)](https://open.spotify.com/artist/0PDZDpg6VsAznmLDVxP2au) | [HUSH](https://open.spotify.com/album/3H6inCLmkPQkOUEz1cKlq0) | 2:50 | 2026-11-26 | 2026-12-02 |
 | [HYPEWAY](https://open.spotify.com/track/6JbdpwZ9B2IpOHn5CWmmwj) | [RedSpin](https://open.spotify.com/artist/3NM9LMFT0J6AhkQXov8Ck7) | [HYPEWAY](https://open.spotify.com/album/4YQ1Hfz8vpWMRJxdEU1pS0) | 3:06 | 2024-04-11 | 2024-04-26 |
 | [I DON'T KNOW](https://open.spotify.com/track/2phiE1WK9XCqgumBH4AKuo) | [GRACE](https://open.spotify.com/artist/07QhtaY2Bl5FNhrWTVycwr) | [I DON'T KNOW](https://open.spotify.com/album/4iL1Ec3VImGfbjOWih4IRd) | 3:00 | 2022-09-29 | 2022-10-08 |
 | [I DON'T MISS YOU](https://open.spotify.com/track/0Xv1iMu2DaRL7R7g7dhQIa) | [TRINITY](https://open.spotify.com/artist/70iyLnJ4uH2zMmLLdGM9oM) | [I DON'T MISS YOU](https://open.spotify.com/album/58Yq6ydlcwCNCmoHmyHxuC) | 3:27 | 2022-05-26 | 2022-06-17 |
@@ -263,6 +263,7 @@
 | [Skinship](https://open.spotify.com/track/6vMeYJ8b8KDz1XWbqNYdlb) | [DEXX](https://open.spotify.com/artist/00xcYloqQIi9MrDTP7NUuA) | [Skinship](https://open.spotify.com/album/652GYbL961aNdadtqUEpHU) | 2:55 | 2025-12-11 | 2026-01-30 |
 | [Sleepin' Pill](https://open.spotify.com/track/1cgolP8DdBgHq6s9DWgsNC) | [BRIGHT](https://open.spotify.com/artist/00AG9ycUdGUSIWuekBMp5H), [Timethai](https://open.spotify.com/artist/2VV4AGhL9jU2GuW9CIOpj2) | [Sleepin' Pill](https://open.spotify.com/album/1QyyEhCscmMupc04jqN3CU) | 3:34 | 2024-06-27 | 2024-07-12 |
 | [Smash or Pass \- Original Soundtrack From Out of the nest](https://open.spotify.com/track/442Za23vtvJthRqBVBkSc5) | [4EVE](https://open.spotify.com/artist/3aBwCcP4CB8M6S7YV8QkOg) | [Smash or Pass \(Original Soundtrack From Out of the nest\)](https://open.spotify.com/album/0Fkt3VKyuPCTXNOLDMjLGE) | 2:46 | 2024-08-01 | 2024-08-09 |
+| [SMOOSH \(บดส์\)](https://open.spotify.com/track/0Z2Tru8fFAXTjSstfPBztC) | [PERSES](https://open.spotify.com/artist/1rRs0oN28NPUQxO4TffpSY) | [SMOOSH \(บดส์\)](https://open.spotify.com/album/1LFk5XWgL4ENhFdvXABSh0) | 2:58 | 2026-12-02 |  |
 | [Snooze](https://open.spotify.com/track/6C5WwJEDLnOYSWFU8AGfEk) | [4EVE](https://open.spotify.com/artist/3aBwCcP4CB8M6S7YV8QkOg) | [GLOW](https://open.spotify.com/album/5bN1rEaxjAkoIRRVk6R2iz) | 2:59 | 2025-06-19 | 2025-07-10 |
 | [So Big](https://open.spotify.com/track/6QB644JBem2AXeb3q4OLtT) | [Wonderframe](https://open.spotify.com/artist/5bzFXP4FjQKAwuiHJTsNp9) | [Yours <3](https://open.spotify.com/album/3VUPo0U0ZShcYi1wmTipRr) | 3:04 | 2022-06-09 | 2022-06-17 |
 | [So Blue](https://open.spotify.com/track/2yWjkStHfK0BYmV1HdexvX) | [BUS](https://open.spotify.com/artist/5kU6FKYW7YBB2ikPQnk8cS) | [So Blue](https://open.spotify.com/album/1glJl6KpvOWoXxHoMK9QlB) | 3:32 | 2026-01-22 | 2026-02-03 |

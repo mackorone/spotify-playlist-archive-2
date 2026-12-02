@@ -4,7 +4,7 @@
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-468 songs - 1 day 3 hr 13 min
+472 songs - 1 day 3 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -105,6 +105,7 @@
 | [Culto](https://open.spotify.com/track/7nVkgRiVGIHSPuwr0UnoPE) | [SANGRE ÁCIDA](https://open.spotify.com/artist/5jnpAyC3qAfR6KfzZQNAtY) | [Culto](https://open.spotify.com/album/3GgDueGu4ci0zCHtLnFPhr) | 4:13 | 2025-08-29 | 2026-04-06 |
 | [Cómo Olvidarte \(Versión Fiesta\)](https://open.spotify.com/track/468voyLxVFkRgiXIZ2cw65) | [Alfio Maccari](https://open.spotify.com/artist/5jZI4JcJqkokZOY1Np4N3k) | [Cómo Olvidarte](https://open.spotify.com/album/6wJWogyYf0eBr7FMkFLXMG) | 3:22 | 2025-09-23 | 2026-04-06 |
 | [DALI](https://open.spotify.com/track/4t5E47KbYMw4E1y2KkKP9z) | [Lukrean](https://open.spotify.com/artist/6nTAxRksalcLLw2KVkhazq) | [DALI](https://open.spotify.com/album/3GyaXYY1zIhdqzltuO2pzp) | 2:05 | 2025-06-17 | 2026-04-06 |
+| [DANGATA](https://open.spotify.com/track/4WQB95AKx7xcjCkB0BPV1j) | [PI Almighty](https://open.spotify.com/artist/0gqZoG2KEo7cCtEQzlseMs) | [\#Z2ROW](https://open.spotify.com/album/0d4gMNkyEfZOgd99jLfOnL) | 2:24 | 2026-12-02 |  |
 | [De los 90](https://open.spotify.com/track/64zqxW7RxyjQORzlFZ6OEy) | [Protocolo Tumbao](https://open.spotify.com/artist/3xCzUkstvWKv77Ve0gHAfh) | [Insólito](https://open.spotify.com/album/0zQSXpTX02JHrGuTr0MwuH) | 3:17 | 2025-04-04 | 2026-04-06 |
 | [Deep Pain](https://open.spotify.com/track/0exb86ht5m4MXd9EBCS0OG) | [GRANDTURK](https://open.spotify.com/artist/3r64rpOyek39eXyi5k5wXx) | [Deep Pain](https://open.spotify.com/album/2Kwb4L8iN7HH3RV2RHinis) | 3:30 | 2026-11-21 |  |
 | [DEEWANA BANAAYE](https://open.spotify.com/track/7rqnNYYWG02LsfNzxnlae8) | [Avinash Kumar Raghuvanshi](https://open.spotify.com/artist/6JEaQ1Ukzoh1Hr4Z4d0YVI) | [DEEWANA BANAAYE](https://open.spotify.com/album/6LFzpdCnP52ICF9IIEgm6a) | 6:14 | 2026-11-20 |  |
@@ -121,6 +122,7 @@
 | [Dime, ¿por qué?](https://open.spotify.com/track/1fiBfIOJZvdsGRJeQqGPHG) | [varezzz](https://open.spotify.com/artist/7LBMHjY7HMQrcqhshF49gj) | [Dime, ¿por qué?](https://open.spotify.com/album/4ckFbOj39hzANt7eKNHgfZ) | 2:48 | 2025-05-11 | 2026-04-06 |
 | [Dingsbums](https://open.spotify.com/track/5djlBzwk9RD1Kt28aNCnVa) | [Gigi Ferruccio](https://open.spotify.com/artist/3fikedCCBng5WYQxVJsjuk) | [Dingsbums](https://open.spotify.com/album/2RE6R9p2UPDheL3OJl0uD2) | 4:17 | 2026-11-20 |  |
 | [Do Like This](https://open.spotify.com/track/3yK33rTtd5CCpoB8e6AG5u) | [Biggest Chicago](https://open.spotify.com/artist/27zWBgBptsOMXBMMkIQ0wn) | [Sound Of Many Colors](https://open.spotify.com/album/6l5IZspkyIGzJ37Enai6xP) | 3:21 | 2026-11-22 |  |
+| [Do U?](https://open.spotify.com/track/6fmbiafun3V0Wrm8vbecUg) | [Niad](https://open.spotify.com/artist/5v6YLlJcZQIg8E5FINaK0b) | [Do U?](https://open.spotify.com/album/0ijAixfu4OlepRV81ZNXPO) | 3:03 | 2026-12-02 |  |
 | [Dracula](https://open.spotify.com/track/709ZIqPHyFOpx2QdjmeWAM) | [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb) | [Dracula](https://open.spotify.com/album/2kCjkEVRnLdEV5UOaQSAG4) | 3:25 | 2026-10-07 |  |
 | [Drama Queen](https://open.spotify.com/track/613vtBkDfBbvwYixROuc5p) | [Issa Solchaga](https://open.spotify.com/artist/10E3nziZZuHlG97n7TJuy5) | [Drama Queen](https://open.spotify.com/album/2CaPenNzoZVRHvnloRFAaw) | 3:37 | 2025-08-17 | 2026-04-06 |
 | [Dreaming of Better Days](https://open.spotify.com/track/5xakJCIWkJMDDJL4kQgtBC) | [PM not AM](https://open.spotify.com/artist/59FYG63fAJ258g4kNk3Ast) | [Dreaming of Better Days](https://open.spotify.com/album/2NLhQ3pPgmNBzi44IrYkuI) | 2:42 | 2026-09-04 |  |
@@ -232,6 +234,7 @@
 | [Listen To The Music](https://open.spotify.com/track/3AL3IiWCwFgyBXOl7wI8eJ) | [Ultra Funkular Sound](https://open.spotify.com/artist/0JTRg5WSk5K5E2GBRZzRVN) | [Listen To The Music](https://open.spotify.com/album/5UsgZcXieIlFKrN9RBn7NI) | 2:14 | 2026-09-15 |  |
 | [Lo Imposible](https://open.spotify.com/track/2737YHqIcjnFxegOQSV8CF) | [David Balmes](https://open.spotify.com/artist/58QviqNC5ugAlAKbP1ilBE) | [Lo Imposible](https://open.spotify.com/album/5CkYQlHQBcvuoKLH6RDICU) | 3:15 | 2025-04-15 | 2026-04-06 |
 | [Loco](https://open.spotify.com/track/63EQbNhgaih4yg5412usWG) | [Neton Vega](https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa) | [Loco](https://open.spotify.com/album/1vNUD9sUBRHFFQiwYZm232) | 3:06 | 2025-01-24 | 2026-06-12 |
+| [Logoligi \(Sped up Version\) \- TikTok edit](https://open.spotify.com/track/3wWSLLXSHk2u2HxnNYUMvi) | [Kollours](https://open.spotify.com/artist/07zheaFM7CR1CrELVb2JXu) | [Logoligi](https://open.spotify.com/album/6wVz76FtzHHM29sdgYQ1vQ) | 2:26 | 2026-12-02 |  |
 | [Looking Glass](https://open.spotify.com/track/4hNY5a2IyPhGP3L1pmxzIz) | [Little Minutes](https://open.spotify.com/artist/6mUIMAzbR8LBxkFMVv5LRr) | [Looking Glass](https://open.spotify.com/album/1M7S5wDIpV74wryVCsXLa8) | 4:11 | 2026-11-28 |  |
 | [Los Días Que Pasan](https://open.spotify.com/track/7eTRf5Zv9DEKWIOwizRemP) | [Bautista Stocchi](https://open.spotify.com/artist/2AxLb5luLJ38OVyBrh24VN) | [Humo](https://open.spotify.com/album/6N89nT1jqqUcwXanNtolv6) | 3:42 | 2025-08-20 | 2026-04-06 |
 | [Love lasts less than a Netflix subscription \. \- Live](https://open.spotify.com/track/0KkVeWwEBwAhHNJ4FF10mH) | [Oscar Cirac Molina](https://open.spotify.com/artist/6yZRTIETqBAOYn0ApSNWjq) | [Live the Thunder](https://open.spotify.com/album/2hYvIuG6II3Lnfsq2Lw8Xd) | 3:46 | 2025-10-24 | 2026-04-06 |
@@ -273,6 +276,7 @@
 | [Million](https://open.spotify.com/track/07iJK8nWv2MW1MBkN8SP1T) | [MoneyMoneySignz](https://open.spotify.com/artist/1q59Cv56z11lB059OwXxca) | [Million](https://open.spotify.com/album/7LrhWzVjRwTF0J20aVsYaQ) | 1:23 | 2026-11-19 |  |
 | [MILLION DOLLAR BABY](https://open.spotify.com/track/5AJ9hqTS2wcFQCELCFRO7A) | [Tommy Richman](https://open.spotify.com/artist/1WaFQSHVGZQJTbf0BdxdNo) | [MILLION DOLLAR BABY](https://open.spotify.com/album/2Z1gnUf3nbn6DtwZSUIH54) | 2:35 | 2025-01-24 | 2026-06-12 |
 | [Mimi](https://open.spotify.com/track/5RGioDWuF0Jehyj4ixLJkg) | [Kan Did](https://open.spotify.com/artist/3RFy6N380sMiCNg3WIbwXL) | [Color of Feeling](https://open.spotify.com/album/2FoRbwEnZY3dq8ERQWgC56) | 2:48 | 2026-11-18 |  |
+| [Mimi Na Yesu](https://open.spotify.com/track/0Ww7EKEPRlin8x1bP6ABmA) | [Blessed Paul](https://open.spotify.com/artist/5ozKR62HLzf2ytTNhYqhG8) | [Kali](https://open.spotify.com/album/5mLz7Ep711UKExhQPUiJuf) | 4:10 | 2026-12-02 |  |
 | [Momentos Divinos](https://open.spotify.com/track/434hwE4mQl44qOCiVeM9dQ) | [Negro Cabezas](https://open.spotify.com/artist/5eOu4zosbZuzC3KbUr34K3) | [Momentos Divinos](https://open.spotify.com/album/2s9JxBUIx6DNuyQfaVOcRH) | 4:21 | 2025-09-13 | 2026-04-06 |
 | [Money & Power](https://open.spotify.com/track/7FLNhnSboUnPj6sv6Ue1LN) | [Cuzzo Guapp](https://open.spotify.com/artist/50SKfJ8vhjgbfbep2ogHgC) | [Money & Power](https://open.spotify.com/album/3TqrmqVxiOsFZqZaclE66l) | 2:00 | 2026-11-23 |  |
 | [Mono](https://open.spotify.com/track/2HtOCOJ3OQJ327NJgjrTLj) | [Nilo Senn](https://open.spotify.com/artist/3PV7pMosaF4ZzlFpU4uBhI), [JunkSoul](https://open.spotify.com/artist/1pLNRHwZYRrbZXr6qobBFQ) | [Mono](https://open.spotify.com/album/4YRpgx6qcNqzYcMYHJhqho) | 4:41 | 2026-06-13 | 2026-10-08 |

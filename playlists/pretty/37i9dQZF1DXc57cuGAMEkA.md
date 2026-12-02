@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 
 > 洋楽を中心に今週の新曲をチェック。Travis Scott, Slayyyter, 21 Savage, The Rolling Stones and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 176,213 likes - 76 songs - 4 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 176,204 likes - 76 songs - 4 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -85,4 +85,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 | 75 | [Kosetsu](https://open.spotify.com/track/2VxSdLbc5OFC3KD7Zmmn27) | [Benjamin Herman](https://open.spotify.com/artist/1dZtTzcPTFBsbmqNohoKUR), [BIGYUKI](https://open.spotify.com/artist/5bQhICu3eC2RFDr4OPRQHq) | [Kosetsu](https://open.spotify.com/album/5w6biWoaQ984GO05dHdB1q) | 4:04 |
 | 76 | [Blue Spring](https://open.spotify.com/track/7raBaLl4gvPzcY6LNSbbni) | [Chihei Hatakeyama](https://open.spotify.com/artist/4G1ZsxfEEztbE1VcnNInPg) | [Children of Phoenix](https://open.spotify.com/album/4WDqC7YFvLat3Wmy5A3hoh) | 4:13 |
 
-Snapshot ID: `AAAAAGJuEXdG6rTeJX7RBQB0AAZSV0do`
+Snapshot ID: `AAAAAD8t73wbkv2ZrhZYAJ2uAesOLcnQ`

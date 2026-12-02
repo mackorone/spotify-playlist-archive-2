@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSVQreDCvFMf.md) - [plain]
 
 > Mga bago at lumilitaw sa mundo ng OPM\. Cover: Adie
 
-[Spotify](https://open.spotify.com/user/spotify) - 204,412 likes - 100 songs - 6 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 204,458 likes - 100 songs - 6 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSVQreDCvFMf.md) - [plain]
 | 4 | [Cry To Your Mother \- From “BINIverse and Chorus”](https://open.spotify.com/track/3SGJZZCpp75HOX5mUjCTaA) | [BINI](https://open.spotify.com/artist/7tNO3vJC9zlHy2IJOx34ga) | [Cry to Your Mother \(From "BINIverse and Chorus"\)](https://open.spotify.com/album/3bxt1dDJD8xvNnHNsC0nJB) | 3:04 |
 | 5 | [Panaginip Lang](https://open.spotify.com/track/3kbhOKxtNYV10RMMAaSePI) | [Jason Marvin](https://open.spotify.com/artist/4eK6vQqh6wpgldKVWm7560), [KAYLA](https://open.spotify.com/artist/0FneqzLCMxc6iSKtPxkUzW) | [Panaginip Lang](https://open.spotify.com/album/161Qx54CVFMHvTkbSdYOwf) | 3:37 |
 | 6 | [Alice](https://open.spotify.com/track/4VnWT9DFcirLS1w90neMmM) | [GDEE](https://open.spotify.com/artist/2VHxdmlEtPaC9BIWOSTeon) | [Alice](https://open.spotify.com/album/5ILL97a3SShg3yVwkYN3Wt) | 3:19 |
-| 7 | [Yakap 2018](https://open.spotify.com/track/78tNDVuqPJAr2e3uNaNCqJ) | [Panty Droppaz League](https://open.spotify.com/artist/0EESVFKGC94mi53r6Y4IQD), [Skusta Clee](https://open.spotify.com/artist/117XFtbZPnCI1EYKjYZWJc), [Flow G](https://open.spotify.com/artist/3PDFGpPl4ienSn5Vwisfrh), [jikamarie](https://open.spotify.com/artist/2M1iyuNJojQoNdyfIMr54j) | [For Keeps](https://open.spotify.com/album/0tNgCNPYCC4mOmngCrCOK4) | 5:10 |
+| 7 | [Yakap 2018](https://open.spotify.com/track/78tNDVuqPJAr2e3uNaNCqJ) | [Panty Droppaz League](https://open.spotify.com/artist/0EESVFKGC94mi53r6Y4IQD) | [For Keeps](https://open.spotify.com/album/0tNgCNPYCC4mOmngCrCOK4) | 5:10 |
 | 8 | [Dumating](https://open.spotify.com/track/62Gu9IhnnUm2hCJ5VDYT7z) | [Yeng Constantino](https://open.spotify.com/artist/0DnjaQqb436AH1idffI6CQ) | [Dumating](https://open.spotify.com/album/1qKSMYPNbb7SEbZlreO5lk) | 4:29 |
 | 9 | [Pakiusap Ko](https://open.spotify.com/track/0xMT56sgyqLKzIKkmwOFnL) | [leanne](https://open.spotify.com/artist/0V39TQSFg4VAwmwJ6JWdsU) | [Pakiusap Ko](https://open.spotify.com/album/06oKG6QYFXkWNi6BnJ2SJm) | 3:02 |
 | 10 | [Closer](https://open.spotify.com/track/7D2ZnXa4KgOg68ojItelCe) | [GEHLEE](https://open.spotify.com/artist/1OfZxFJgP1iSUivDRJRzr7) | [Closer](https://open.spotify.com/album/2WkAmRyQh7XqtnVRUWzX30) | 2:42 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSVQreDCvFMf.md) - [plain]
 | 99 | [Filipina Baddie](https://open.spotify.com/track/1Lvc8sAZk57p6jpR9cqxPD) | [Yudino](https://open.spotify.com/artist/48Nnq14bV6DdMvkYPuw7Z5) | [LOVER BOY: CHAPTER 2: Filipina Baddie](https://open.spotify.com/album/2hVX32xk8lhlpIL0PquT4w) | 2:50 |
 | 100 | [Lubayan](https://open.spotify.com/track/3WVEy2IJKDvKVqZ604VwGE) | [Pastel Sky](https://open.spotify.com/artist/1CAWvuliUzB5ORBEkRoS0r), [Enrique Hidalgo](https://open.spotify.com/artist/1Ml5mXmoyL1dLoeSICEseI) | [Lubayan](https://open.spotify.com/album/00fzwjzPNJLAtOaiCnmEvH) | 2:55 |
 
-Snapshot ID: `AAAAALD9ZRgBtTJPDdM5q4sHsopl2GrZ`
+Snapshot ID: `AAAAAJq7KvqCq90+SwvkceaeRyaQeJmS`

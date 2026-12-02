@@ -6,7 +6,7 @@
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAZ70i7HjyZqo83tYSJl2J+qdl/i6/e",
+  "snapshot_id": "AAAZ8VdxJulY453EWKR2drG+NKmiAhzz",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -2751,6 +2751,46 @@
       "duration_ms": 424800,
       "name": "Chiki",
       "url": "https://open.spotify.com/track/4nKvyVGf3FY0HbjVCBhhsM"
+    },
+    {
+      "added_at": "2026-12-02 08:32:35",
+      "album": {
+        "name": "Red You Won",
+        "url": "https://open.spotify.com/album/1bcUPRa02FzUOyRQEY0vSg"
+      },
+      "artists": [
+        {
+          "name": "Matteo Madafferi",
+          "url": "https://open.spotify.com/artist/1fJOfwAeepTyvkLwDHYxWk"
+        },
+        {
+          "name": "The Ties",
+          "url": "https://open.spotify.com/artist/0FDzh7qELH2RqY2ljueSkY"
+        }
+      ],
+      "duration_ms": 211948,
+      "name": "Red You Won",
+      "url": "https://open.spotify.com/track/4M7wHmIr1xdXFk31hCSA4h"
+    },
+    {
+      "added_at": "2026-12-02 08:32:51",
+      "album": {
+        "name": "I Just Like You",
+        "url": "https://open.spotify.com/album/20asNxMSpx32t0YoSOAi5A"
+      },
+      "artists": [
+        {
+          "name": "Keith McLoughlin",
+          "url": "https://open.spotify.com/artist/2tjiG7yZ0iTo4F5wcT518A"
+        },
+        {
+          "name": "june",
+          "url": "https://open.spotify.com/artist/1ML0EH92ouiwnYU8rog4AR"
+        }
+      ],
+      "duration_ms": 173472,
+      "name": "I Just Like You",
+      "url": "https://open.spotify.com/track/1i89tENowWJlEa4dc1dFhj"
     }
   ],
   "unique_name": "New Indie Music",

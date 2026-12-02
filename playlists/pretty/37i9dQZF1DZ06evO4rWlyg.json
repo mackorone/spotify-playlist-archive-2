@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 157865,
+  "num_followers": 157901,
   "original_name": "This Is Bj\u00f6rk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAACr5cxoVzPKENA/xf5KGUkX",
+  "snapshot_id": "awy8gAAAAAB46hCCf1PE6A0mLqd0fwwS",
   "tracks": [
     {
       "added_at": null,
@@ -559,18 +559,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Selma Songs",
-        "url": "https://open.spotify.com/album/28zkgsBzWmhEAQfuZF5M2S"
+        "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
+        "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
       },
       "artists": [
         {
           "name": "Bj\u00f6rk",
           "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        },
+        {
+          "name": "The Hamrahl\u00ed\u00f0 Choir",
+          "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 329360,
-      "name": "I\u2019ve Seen It All",
-      "url": "https://open.spotify.com/track/47GoneztCss0TMaTQfl4Sv"
+      "duration_ms": 147169,
+      "name": "Sonnets Unrealities XI - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/0puyr1QOK8r4pwIKVnKLmM"
     },
     {
       "added_at": null,
@@ -607,6 +611,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Selma Songs",
+        "url": "https://open.spotify.com/album/28zkgsBzWmhEAQfuZF5M2S"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 329360,
+      "name": "I\u2019ve Seen It All",
+      "url": "https://open.spotify.com/track/47GoneztCss0TMaTQfl4Sv"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
         "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
       },
@@ -620,9 +640,9 @@
           "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 147169,
-      "name": "Sonnets Unrealities XI - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/0puyr1QOK8r4pwIKVnKLmM"
+      "duration_ms": 234876,
+      "name": "Pleasure Is All Mine - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/6clKjChhj6ig6Anq2rFXff"
     },
     {
       "added_at": null,
@@ -688,9 +708,9 @@
           "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 234876,
-      "name": "Pleasure Is All Mine - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/6clKjChhj6ig6Anq2rFXff"
+      "duration_ms": 291798,
+      "name": "Cosmogony - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/2YOBKsuI9BgY8muGQNP5rY"
     },
     {
       "added_at": null,
@@ -815,6 +835,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
+        "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        },
+        {
+          "name": "The Hamrahl\u00ed\u00f0 Choir",
+          "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
+        }
+      ],
+      "duration_ms": 205510,
+      "name": "Mouth's Cradle - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/0OR4cBZjLHZnBWg0S9NKZf"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Pagan Poetry",
         "url": "https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ"
       },
@@ -827,42 +867,6 @@
       "duration_ms": 205506,
       "name": "Domestica",
       "url": "https://open.spotify.com/track/45r7XddgDSbaWuG7J1N9rf"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Utopia",
-        "url": "https://open.spotify.com/album/0lCGnNzATPLJ0esTn8FrNs"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        },
-        {
-          "name": "Arca",
-          "url": "https://open.spotify.com/artist/4SQdUpG4f7UbkJG3cJ2Iyj"
-        }
-      ],
-      "duration_ms": 305703,
-      "name": "Blissing Me",
-      "url": "https://open.spotify.com/track/7FViqcH4AgoFG1JbzGk9HC"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Selma Songs",
-        "url": "https://open.spotify.com/album/28zkgsBzWmhEAQfuZF5M2S"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 261826,
-      "name": "New World",
-      "url": "https://open.spotify.com/track/2jUYg9usDopRe5GaicS8gn"
     }
   ],
   "unique_name": "This Is Bj\u00f6rk",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6JdAKMqGwZ5.md) - [plain]
 
 > Las mejores novedades emergentes del mundo indie, cada viernes\. Foto: Diego 900.
 
-[Spotify](https://open.spotify.com/user/spotify) - 199,947 likes - 120 songs - 6 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 199,933 likes - 120 songs - 6 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -129,4 +129,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6JdAKMqGwZ5.md) - [plain]
 | 119 | [Belarrimotza](https://open.spotify.com/track/0lAbQk5ywbR0hSpa7wc0t0) | [Dupla](https://open.spotify.com/artist/5kcrF8TL0L4P4VuzDyRQuU) | [Belarrimotza](https://open.spotify.com/album/4BEzTjamvOMxuOgSqeGnWc) | 2:36 |
 | 120 | [mi sitio](https://open.spotify.com/track/0MIu6Zo0urBZqE1bjDk37y) | [Gozzo](https://open.spotify.com/artist/6HDR2lQmTURDW8wfd7Gbz4), [JNull](https://open.spotify.com/artist/6n4XUJWTCbESSDDmeomYDn) | [mi sitio](https://open.spotify.com/album/6QW1khSpbfV7VJmCbNJBdW) | 2:42 |
 
-Snapshot ID: `AAAAAFHSqYpOpvhCklS9suqH+B3EM6ev`
+Snapshot ID: `AAAAAIYBKOWayygDKswpVLwdEd0hJyVY`

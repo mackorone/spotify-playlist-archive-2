@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVHkDVXyDP0L.md) - [plain]
 
 > New and local indie noise\. Cover: COTERIE
 
-[Spotify](https://open.spotify.com/user/spotify) - 60,792 likes - 100 songs - 5 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 60,791 likes - 100 songs - 5 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVHkDVXyDP0L.md) - [plain]
 | 99 | [Broke My Jaw](https://open.spotify.com/track/2dtiMGU46xRCa4pw68kx6l) | [Zach Stephenson](https://open.spotify.com/artist/1HIoL8j6NeBRIdZLO8alwN) | [Broke My Jaw](https://open.spotify.com/album/19i9uS4A0eAotKP4MWrA67) | 3:27 |
 | 100 | [Country Mile](https://open.spotify.com/track/4Vefl0xmqS9xxoPAzbt5LQ) | [The Grogans](https://open.spotify.com/artist/3LiQA7CeDBEpoWI0TNBJgv) | [Country Mile](https://open.spotify.com/album/3N2vpOlFsSBwWD6CLAcWNS) | 2:56 |
 
-Snapshot ID: `AAAAANoQJPM2ozo9ZpdLLmAwmpnSTyGc`
+Snapshot ID: `AAAAAGjmmF2rm2MZ65YynUGn8dZiHk3w`

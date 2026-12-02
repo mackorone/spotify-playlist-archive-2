@@ -1,12 +1,12 @@
 {
   "description": "Las mujeres que la rompieron este a\u00f1o con su m\u00fasica. Mon Laferte en portada.",
-  "num_followers": 342941,
+  "num_followers": 342917,
   "original_name": "Mujeres latinas del 2025",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAC4UizeAE4piVJS3/UJ26Vx0LhuT",
+  "snapshot_id": "AAAAAEiGyBgpZfYHyCh1gO/60umZTmW4",
   "tracks": [
     {
       "added_at": "2025-12-03 13:14:43",
@@ -339,22 +339,6 @@
     {
       "added_at": "2025-12-03 13:14:43",
       "album": {
-        "name": "TOTO DE LOCA",
-        "url": "https://open.spotify.com/album/2NskudT1sgEVLPqmJ39JPn"
-      },
-      "artists": [
-        {
-          "name": "Metrika",
-          "url": "https://open.spotify.com/artist/51WwqSqhXeyz3q9Q105Kjy"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "TOTO DE LOCA",
-      "url": "https://open.spotify.com/track/3uSN0SuaW9gMtWGUK7FPup"
-    },
-    {
-      "added_at": "2025-12-03 13:14:43",
-      "album": {
         "name": "No Escuro, Quem \u00c9 Voc\u00ea?",
         "url": "https://open.spotify.com/album/5RibeqZd7ps8S6bhOVHuDk"
       },
@@ -367,6 +351,22 @@
       "duration_ms": 148411,
       "name": "Dilemas da vida moderna",
       "url": "https://open.spotify.com/track/6TKBDgjEsyB2AGprNMpZyy"
+    },
+    {
+      "added_at": "2025-12-03 13:14:43",
+      "album": {
+        "name": "TOTO DE LOCA",
+        "url": "https://open.spotify.com/album/2NskudT1sgEVLPqmJ39JPn"
+      },
+      "artists": [
+        {
+          "name": "Metrika",
+          "url": "https://open.spotify.com/artist/51WwqSqhXeyz3q9Q105Kjy"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "TOTO DE LOCA",
+      "url": "https://open.spotify.com/track/3uSN0SuaW9gMtWGUK7FPup"
     },
     {
       "added_at": "2025-12-03 13:14:43",

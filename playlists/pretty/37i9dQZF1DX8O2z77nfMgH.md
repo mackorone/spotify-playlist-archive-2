@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 
 > Lo nuevo de toda Iberoamérica\. Foto: Feid y Snoop Dogg.
 
-[Spotify](https://open.spotify.com/user/spotify) - 825,146 likes - 52 songs - 2 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 825,027 likes - 52 songs - 2 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -61,4 +61,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 51 | [¿Qué Nos Falta?](https://open.spotify.com/track/0RsaJ6ybppC8xd2gClMOoE) | [Victor Garcia](https://open.spotify.com/artist/4GZOqR1Cx6YeBN2Lmv0B1e) | [De Piedra o Acero](https://open.spotify.com/album/1CcGHeJyyiNAsuBxv38ayc) | 3:18 |
 | 52 | [La Moza](https://open.spotify.com/track/4csQzyvnAdQQP1RlIiwuGo) | [Ricardo Montaner](https://open.spotify.com/artist/4uoz4FUMvpeyGClFTTDBsD) | [Sentimiento Venezolano](https://open.spotify.com/album/02kBldKjDPc0xmHuY0NI80) | 3:29 |
 
-Snapshot ID: `AAAAAG5ZvN1SPapXJOaL/AdTZdPldnqD`
+Snapshot ID: `AAAAAN5BGVlep51ftRDyDYsIlnc3TxSh`

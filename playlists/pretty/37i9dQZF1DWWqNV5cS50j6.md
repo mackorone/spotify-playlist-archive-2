@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqNV5cS50j6.md) - [plain]
 
 > Alternative indie music etc\. Cover: Saya Gray
 
-[Spotify](https://open.spotify.com/user/spotify) - 733,302 likes - 104 songs - 5 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 733,339 likes - 104 songs - 5 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Plastic Poppies](https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [Plastic Poppies](https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG) | 3:03 |
+| 1 | [Plastic Poppies](https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [Plastic Poppies](https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG) | 3:01 |
 | 2 | [Jeffrey's Son](https://open.spotify.com/track/0uWDR6hzMrPWhgBiT6J9Zs) | [Louis Ottley](https://open.spotify.com/artist/6lq9zv8FElQShSuFYolkp5) | [Jeffrey's Son](https://open.spotify.com/album/7mrAbnESZTPGefHcHbLETf) | 3:17 |
 | 3 | [Queen Cong](https://open.spotify.com/track/27l4R5mKqUiLvmgIaupN2l) | [DVTR](https://open.spotify.com/artist/2qLPU8fMazHXW2IzNklrZF) | [Queen Cong](https://open.spotify.com/album/7kOcnFHtNzfTFJT9Ywr2V7) | 2:41 |
 | 4 | [SPOOO0OOOOF](https://open.spotify.com/track/4t8uO5Qi5QfW7w89ahJLjc) | [Saya Gray](https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl) | [QWERTY III](https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY) | 4:08 |
@@ -113,4 +113,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqNV5cS50j6.md) - [plain]
 | 103 | [Woohoo](https://open.spotify.com/track/4um1LI7lfwbCXDGfPmnXyC) | [Deb Fan](https://open.spotify.com/artist/7s1vLo9XJCtiFWWzidpl9m) | [ACT II: Silkworm](https://open.spotify.com/album/42v7lt7rHS8PatbcLTvnXV) | 2:16 |
 | 104 | [Head Up \(feat\. EKKSTACY\)](https://open.spotify.com/track/0olie3vMDEjcdfi5rxxCQ8) | [Passion Mango](https://open.spotify.com/artist/1duhcJbPuZ66kIsntXd9zn), [EKKSTACY](https://open.spotify.com/artist/0ynzbXwyCzxicMKHBoOkSH) | [Head Up \(feat\. EKKSTACY\)](https://open.spotify.com/album/6jRIQx7QxpBm5cvWqfGDlU) | 1:56 |
 
-Snapshot ID: `AAAAAILWppOAoW4/AioBaboKIIdL6UD4`
+Snapshot ID: `AAAAABbNUeJemMnreiOIrcFWUkUVJQqw`

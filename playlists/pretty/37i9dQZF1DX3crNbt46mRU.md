@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 
 > This week's top new releases, including Sido, Aya Nakamura, Pronto, RnBoi, Jain, felix jaehn & many more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,553 likes - 99 songs - 4 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,550 likes - 99 songs - 4 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 | 98 | [immerstyle](https://open.spotify.com/track/76RVGPmgXxPkXJM98NRRjx) | [Filow](https://open.spotify.com/artist/0BRUlYcw8Rr4MGHe8kRgTv), [yani5000](https://open.spotify.com/artist/0r3Z6CRp3OFCSilrtkKeMX) | [immerstyle](https://open.spotify.com/album/7s4N6GaDSzUd7vyefgy9K1) | 2:22 |
 | 99 | [Ende](https://open.spotify.com/track/0PuSWSVcvKqYCpDggD5hL5) | [Katha Pauer](https://open.spotify.com/artist/2YxWusBgSh4BLJdypUbFbC) | [unverschämt](https://open.spotify.com/album/2Q7Ll7mg6aPbyGsLsin1zw) | 3:43 |
 
-Snapshot ID: `AAAAAKdk8tup9EFDp/bMAxHj0JDXK6nN`
+Snapshot ID: `AAAAAKkM8sY2zZ2kjeB/9Mw7eo1VhHan`

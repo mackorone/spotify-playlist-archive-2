@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2c7QgpQBJFr.md) - [plain]
 
 > la nuova scena pop 🇮🇹 Rizzo e le sue foto bellissime in cover 🎀
 
-[Spotify](https://open.spotify.com/user/spotify) - 15,801 likes - 99 songs - 4 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 15,800 likes - 99 songs - 4 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2c7QgpQBJFr.md) - [plain]
 | 98 | [SENZ'ALLEGRIA](https://open.spotify.com/track/2hbrk0CNaGmQNZWlFhkTZg) | [Gaia](https://open.spotify.com/artist/3AVx3OBPIk4pJQllAXoVs1) | [SENZ'ALLEGRIA](https://open.spotify.com/album/77oDrvHHBmNUZFW9xvwSM2) | 3:30 |
 | 99 | [Goodbye \(rabbia, ti giuro, come stai\)](https://open.spotify.com/track/36GWAY6ThW9k0dxQsvjXNA) | [Emili Kasa](https://open.spotify.com/artist/3RjZIfNhuaISMsbzISGxvA) | [Goodbye \(rabbia, ti giuro, come stai\)](https://open.spotify.com/album/2TlHQ2CyD17BEPeXC5cuim) | 2:55 |
 
-Snapshot ID: `AAAAAJKBwTJkyn4G6toORsc/MOJWz5Bw`
+Snapshot ID: `AAAAAMmXXgxjM0IXvJA0E1RwoqJ9s9oE`

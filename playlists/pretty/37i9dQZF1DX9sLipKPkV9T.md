@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9sLipKPkV9T.md) - [plain]
 
 > כל הפופ היפה והמרגש של ישראל\. קאבר: ליהי טולדנו
 
-[Spotify](https://open.spotify.com/user/spotify) - 61,603 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 61,605 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9sLipKPkV9T.md) - [plain]
 | 49 | [Terrified](https://open.spotify.com/track/6Bz6DN42ftWAuyIxkA1ndk) | [Gali Givon](https://open.spotify.com/artist/2DiOrNDsdtk2BAPfBhnPEQ) | [Terrified](https://open.spotify.com/album/6EJSpC8jDIxbK1AqieDSu0) | 3:17 |
 | 50 | [הירח שם בינינו](https://open.spotify.com/track/1UKPvbMTDV6ToDZ4GZ4wyi) | [May Sfadia](https://open.spotify.com/artist/4Bl08QHOgjjt8Hcg53iq0j) | [הירח שם בינינו](https://open.spotify.com/album/0IFjXYvbusLe2c1IIvLQo1) | 2:40 |
 
-Snapshot ID: `AAAAADbFNLHuWgYBg6dlnWhy0Pa1rhmm`
+Snapshot ID: `AAAAAAN99cplJ4yeVTcpGPxNeT9V42cw`

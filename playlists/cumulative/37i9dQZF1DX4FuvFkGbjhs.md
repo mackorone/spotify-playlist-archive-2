@@ -4,7 +4,7 @@
 
 > Beyond titles, beyond genre\. Cover: Zukovstheworld
 
-1,095 songs - 2 day 14 hr 33 min
+1,095 songs - 2 day 14 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -722,7 +722,7 @@
 | [Pipe Dream](https://open.spotify.com/track/5C3OWPfMnUxeJUdnuz9u1a) | [GB](https://open.spotify.com/artist/4YMJGenzGCHYz30PRdTJP8), [Alba Akvama](https://open.spotify.com/artist/0aOHcQWEx7wsZg277ZOcGe) | [Herzsprung](https://open.spotify.com/album/0bOMbuBlJbKyajSoFMJxf1) | 3:01 | 2026-08-20 | 2026-11-27 |
 | [PIRATE RADIO](https://open.spotify.com/track/6HQFxxX9d7HailblPX0Nxy) | [Genesis Owusu](https://open.spotify.com/artist/1HvH97rzvCH6lfnLlgyfke) | [PIRATE RADIO](https://open.spotify.com/album/1bxj95VYRQYbEzaEHD3fp3) | 2:54 | 2025-09-11 | 2026-01-16 |
 | [PIXELATED KISSES](https://open.spotify.com/track/2OZVskV28xxJjjhQqKTLSg) | [Joji](https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq) | [PIXELATED KISSES](https://open.spotify.com/album/3FLlai6YTV9IwCU0KolG1w) | 1:50 | 2025-10-16 | 2026-01-15 |
-| [Plastic Poppies](https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [Plastic Poppies](https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG) | 3:03 | 2026-11-27 |  |
+| [Plastic Poppies](https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr) | [The Femcels](https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK) | [Plastic Poppies](https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG) | 3:01 | 2026-11-27 |  |
 | [Play](https://open.spotify.com/track/4EbKAHT7I23BeXQFJ041Ls) | [james K](https://open.spotify.com/artist/25BObiRSDCMwVrBGIVaLIf) | [Play](https://open.spotify.com/album/6ftc3vTUK6umbu9YvAtXJo) | 4:34 | 2025-12-19 | 2026-02-06 |
 | [play](https://open.spotify.com/track/0VjFUemUuObcbFlpynM6d4) | [not not cool](https://open.spotify.com/artist/5m9YsHvdvj6CEu1vYJcKbv), [The Last Dinosaur](https://open.spotify.com/artist/69sFt37arbuC0hGSFAoWqZ), [Jack in Water](https://open.spotify.com/artist/2TR91e9wZCzK7QGBKtL8lb) | [play](https://open.spotify.com/album/23DZluFqPwk3JjjEWn6p6I) | 2:22 | 2025-08-28 | 2026-02-06 |
 | [PLAY HARD!](https://open.spotify.com/track/0nHVBKax5stRHnSjA249t7) | [MOIO](https://open.spotify.com/artist/4D35LiRbeEHboAHa0bYUJb) | [Earthday](https://open.spotify.com/album/5daBB3dy2KLzIOnZnG4mzm) | 3:00 | 2025-10-02 | 2026-02-20 |

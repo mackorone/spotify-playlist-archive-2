@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3XfcfEnrDRE.md) - [plain]
 
 > Songs representing Alternative music's ever\-evolving sound paired with these artists' everlasting faith\.  Cover: Isla Vista Worship
 
-[Spotify](https://open.spotify.com/user/spotify) - 259,831 likes - 80 songs - 4 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 259,822 likes - 80 songs - 4 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3XfcfEnrDRE.md) - [plain]
 | 45 | [To The Dust](https://open.spotify.com/track/57M6k69lGmqMwnLOTtvaHI) | [Ivan Castro](https://open.spotify.com/artist/4HElG82P9GRSfQhqs1mt14) | [To The Dust](https://open.spotify.com/album/3ja3H7W02PYxo5HUDCbZkq) | 3:42 |
 | 46 | [Feels Like High School Again](https://open.spotify.com/track/7p7o5Ne7mfinJmBPu9BOBE) | [Grace Graber](https://open.spotify.com/artist/5zKLAqfSLwj61spd5ereRK) | [Sophomore Year](https://open.spotify.com/album/7cpjW23C2P2IoETCq18mQI) | 2:49 |
 | 47 | [Reach Out](https://open.spotify.com/track/5RnGsbzXKi1zAoI35mQqAz) | [Dâmares Gomes](https://open.spotify.com/artist/5vH1WRgVmc2mwF0iXgOibC) | [Reach Out](https://open.spotify.com/album/0CWgKwjftxN11Fay8KOjmB) | 3:19 |
-| 48 | [Trust…Fall!](https://open.spotify.com/track/0itJM3ixZ3fKV5tfd2Mi2o) | [Joseph O'Brien](https://open.spotify.com/artist/1ibVSKkKjRcDYXTJrUprGa) | [Trust…Fall!](https://open.spotify.com/album/5JkSJVPrTaIacdoTBhaoRB) | 2:59 |
+| 48 | [Trust…Fall!](https://open.spotify.com/track/0itJM3ixZ3fKV5tfd2Mi2o) | [Joseph O'Brien](https://open.spotify.com/artist/1ibVSKkKjRcDYXTJrUprGa) | [Trust…Fall!](https://open.spotify.com/album/5JkSJVPrTaIacdoTBhaoRB) | 3:00 |
 | 49 | [I Don't Want to Die](https://open.spotify.com/track/6TjsV4NaDofpzpQKfgKGSg) | [Beach Chapel](https://open.spotify.com/artist/0xDQejb43c7yJ5nfCA7jv5) | [A Special Place in Heaven](https://open.spotify.com/album/2hI3xWb1gBbWVdRQP1wYr2) | 3:52 |
 | 50 | [Oceans \(house partiii\)](https://open.spotify.com/track/26FAm0JGHPC70q1M7DQ8Zm) | [Matt Crocker](https://open.spotify.com/artist/6vGCQS2VmikoQOsXgFN3Ec) | [MATT CROCKER \- house partiii \(Vol\. 1\) \- EP](https://open.spotify.com/album/7ojAogNQ3CqOP7xJjnwVCp) | 6:14 |
 | 51 | [open handed](https://open.spotify.com/track/2IXbgOj8rHiisb2msOzNVx) | [Grace Runkle](https://open.spotify.com/artist/3sB1uuUqvXkvicjALA4CwM) | [open handed](https://open.spotify.com/album/7KYDaBirndbDqQPTzfxYVF) | 3:28 |
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3XfcfEnrDRE.md) - [plain]
 | 79 | [Saviour](https://open.spotify.com/track/71uSTMTvKJyXPH4bEuUlxo) | [Dâmares Gomes](https://open.spotify.com/artist/5vH1WRgVmc2mwF0iXgOibC) | [Saviour](https://open.spotify.com/album/0ypejZnUC1REB7wE1PLaba) | 4:07 |
 | 80 | [Didn't Make It Easy](https://open.spotify.com/track/7dvewBjpeleXmtJMfaYzt7) | [Tobi Adey](https://open.spotify.com/artist/6gSsCWWxWpW2zy7wXswdPE), [KamiKwazi](https://open.spotify.com/artist/3zMmT9071elwPpL9obVnZw) | [Didn't Make It Easy](https://open.spotify.com/album/3D49jvNFzL3wmxrVkIV4Jm) | 3:35 |
 
-Snapshot ID: `AAAAAPsFgXkTCQFlPuyiL1hfRZBBlK3+`
+Snapshot ID: `AAAAABm9IRhQg94mI3GFkz3h6e2KcHxE`

@@ -827,6 +827,32 @@
     },
     {
       "album": {
+        "name": "alhamdulillah",
+        "url": "https://open.spotify.com/album/52ShCaW3QVT3vxHmFUWSyA"
+      },
+      "artists": [
+        {
+          "name": "raze",
+          "url": "https://open.spotify.com/artist/2bHCMsJhQQqw4A3RvzryGP"
+        },
+        {
+          "name": "CJ J",
+          "url": "https://open.spotify.com/artist/6bVL3yWdI21Kj0nRYJXuNB"
+        },
+        {
+          "name": "gouthammm",
+          "url": "https://open.spotify.com/artist/43Vt9P8hBXvNLz23OGzYoU"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148124,
+      "name": "alhamdulillah",
+      "url": "https://open.spotify.com/track/3HDJ77YzdZaSXxkgkM4yh3"
+    },
+    {
+      "album": {
         "name": "All Divine",
         "url": "https://open.spotify.com/album/49ficLfuUA7y7Uczvf7IzQ"
       },
@@ -1446,7 +1472,7 @@
       ],
       "date_added": "2023-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 220253,
       "name": "Ayyayyo",
       "url": "https://open.spotify.com/track/5yX1n7GniBnjMlrS5GairC"
@@ -3326,6 +3352,24 @@
       "duration_ms": 156060,
       "name": "Fight The Night (From \"Nellikkampoyil Night Riders\")",
       "url": "https://open.spotify.com/track/141moUhb2xgUVbGpznbqa3"
+    },
+    {
+      "album": {
+        "name": "Finest",
+        "url": "https://open.spotify.com/album/6KXQ1iFcamHgSWg0H8Uxn9"
+      },
+      "artists": [
+        {
+          "name": "JoozBoi",
+          "url": "https://open.spotify.com/artist/5ItUqOqMzREwyVLXQfunk9"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162778,
+      "name": "Finest",
+      "url": "https://open.spotify.com/track/1YhkSGnyemK53ikFfrLt2e"
     },
     {
       "album": {
@@ -5693,6 +5737,28 @@
     },
     {
       "album": {
+        "name": "Kiththa",
+        "url": "https://open.spotify.com/album/05ygBvzF7kjvNtGiY9tu0j"
+      },
+      "artists": [
+        {
+          "name": "Jeffin Jestin",
+          "url": "https://open.spotify.com/artist/2cdsHrTfRxRpSdVm9M6BbC"
+        },
+        {
+          "name": "MC Mushti",
+          "url": "https://open.spotify.com/artist/4IeboPJbQPfxDC04f2FmGm"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "Kiththa",
+      "url": "https://open.spotify.com/track/1qYr980c558DgtZBWWGTsd"
+    },
+    {
+      "album": {
         "name": "KL42",
         "url": "https://open.spotify.com/album/7jp8mlpnbba5T3Mjj0A49w"
       },
@@ -6088,7 +6154,7 @@
       ],
       "date_added": "2025-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 240327,
       "name": "Kuthanthram",
       "url": "https://open.spotify.com/track/11BKSlBxpkxrHvPi8uxXzV"
@@ -6346,6 +6412,28 @@
       "duration_ms": 160333,
       "name": "Loading Bazooka (From \"Bazooka\")",
       "url": "https://open.spotify.com/track/1FU4zTnVKJ7X8rAV8p3W9K"
+    },
+    {
+      "album": {
+        "name": "Local Gang",
+        "url": "https://open.spotify.com/album/4OcastxivZBL0rvDp1k8Hx"
+      },
+      "artists": [
+        {
+          "name": "SAMJU ZAG",
+          "url": "https://open.spotify.com/artist/6UmqznGDf6FWjpZBJEfiKO"
+        },
+        {
+          "name": "Baluccciiii",
+          "url": "https://open.spotify.com/artist/7wOhPadZzkMCYcHo8GIpho"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190153,
+      "name": "Local Gang",
+      "url": "https://open.spotify.com/track/11fCQY6ick8xH0t85qeYDv"
     },
     {
       "album": {
@@ -7102,7 +7190,7 @@
       ],
       "date_added": "2024-04-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 261923,
       "name": "MANKA",
       "url": "https://open.spotify.com/track/3jlLMjkV2zm6Kdt4CQd1Z5"
@@ -11378,10 +11466,28 @@
       ],
       "date_added": "2024-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 160824,
       "name": "SAVUSAI",
       "url": "https://open.spotify.com/track/2vJ3ADBUlFDbdCd1H25PFI"
+    },
+    {
+      "album": {
+        "name": "SCARFACE",
+        "url": "https://open.spotify.com/album/3QAGNx5ltqkeMRWjqOPZ9N"
+      },
+      "artists": [
+        {
+          "name": "SULTHAN",
+          "url": "https://open.spotify.com/artist/2igXuXwesIHwPoEn8hWqkl"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172732,
+      "name": "SCARFACE",
+      "url": "https://open.spotify.com/track/6WgJK35i7WaQBrTBOrEbWy"
     },
     {
       "album": {
@@ -13982,7 +14088,7 @@
       ],
       "date_added": "2025-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 186875,
       "name": "Voice of Voiceless",
       "url": "https://open.spotify.com/track/52vgdbSVwANM6LKZXDpMao"

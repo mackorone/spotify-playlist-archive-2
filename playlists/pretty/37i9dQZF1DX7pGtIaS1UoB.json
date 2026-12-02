@@ -1,12 +1,12 @@
 {
   "description": "\u9019\u4e9b\u6709\u7bc0\u594f\u6709\u6eab\u5ea6\u7684\u60c5\u6b4c\uff0c\u80fd\u8b93\u4f60\u6642\u6642\u523b\u523b\u90fd\u6709\u5728\u5e78\u798f\u4e2d\u904a\u8d70\u7684\u611f\u89ba\u3002",
-  "num_followers": 101215,
+  "num_followers": 101205,
   "original_name": "\u6696\u5fc3\u60c5\u6b4c",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKXHiDMRqwir3n605aOIVjG64hTj",
+  "snapshot_id": "AAAAAIcpSD0thTFR4YjGs13v6z0wpdmA",
   "tracks": [
     {
       "added_at": "2026-01-29 16:00:38",
@@ -463,26 +463,6 @@
     {
       "added_at": "2026-01-29 16:00:38",
       "album": {
-        "name": "Make Sense",
-        "url": "https://open.spotify.com/album/42M8HFYWPDvXyk9sXLYeQz"
-      },
-      "artists": [
-        {
-          "name": "\u5a41\u5cfb\u78a9",
-          "url": "https://open.spotify.com/artist/40sntfyZsRwGfDgSJnxYuX"
-        },
-        {
-          "name": "\u7126\u51e1\u51e1",
-          "url": "https://open.spotify.com/artist/1vgep0h29N7GekPN4MTOW3"
-        }
-      ],
-      "duration_ms": 178636,
-      "name": "Make Sense",
-      "url": "https://open.spotify.com/track/5fufhzT3tgaMEJTZel4cJT"
-    },
-    {
-      "added_at": "2026-01-29 16:00:38",
-      "album": {
         "name": "\u4eca\u5929\u967d\u5149\u5c31\u662f\u7279\u5225\u8000\u773c\u7279\u5225\u548c\u8ae7",
         "url": "https://open.spotify.com/album/2QREzTJk3ddhLIxoiLRveT"
       },
@@ -499,6 +479,26 @@
       "duration_ms": 186014,
       "name": "\u4eca\u5929\u967d\u5149\u5c31\u662f\u7279\u5225\u8000\u773c\u7279\u5225\u548c\u8ae7 feat. \u97cb\u79ae\u5b89",
       "url": "https://open.spotify.com/track/6qnSA1GSwRtgHCqaD1jQin"
+    },
+    {
+      "added_at": "2026-01-29 16:00:38",
+      "album": {
+        "name": "Make Sense",
+        "url": "https://open.spotify.com/album/42M8HFYWPDvXyk9sXLYeQz"
+      },
+      "artists": [
+        {
+          "name": "\u5a41\u5cfb\u78a9",
+          "url": "https://open.spotify.com/artist/40sntfyZsRwGfDgSJnxYuX"
+        },
+        {
+          "name": "\u7126\u51e1\u51e1",
+          "url": "https://open.spotify.com/artist/1vgep0h29N7GekPN4MTOW3"
+        }
+      ],
+      "duration_ms": 178636,
+      "name": "Make Sense",
+      "url": "https://open.spotify.com/track/5fufhzT3tgaMEJTZel4cJT"
     },
     {
       "added_at": "2026-01-29 16:00:38",
@@ -635,6 +635,22 @@
     {
       "added_at": "2026-01-29 16:00:38",
       "album": {
+        "name": "story that never ends",
+        "url": "https://open.spotify.com/album/4aiPkG3hycKgbDJrT3rwkq"
+      },
+      "artists": [
+        {
+          "name": "CONSTANCE",
+          "url": "https://open.spotify.com/artist/3d1QXYgWNVRHT5V5j5NozP"
+        }
+      ],
+      "duration_ms": 208023,
+      "name": "story that never ends",
+      "url": "https://open.spotify.com/track/1U92diBuPuPhWpQ3KbPPGd"
+    },
+    {
+      "added_at": "2026-01-29 16:00:38",
+      "album": {
         "name": "Fall in Love",
         "url": "https://open.spotify.com/album/0VVLT0MV0GlFNKLYjxmgP7"
       },
@@ -667,22 +683,6 @@
       "duration_ms": 177757,
       "name": "\u5c6c\u65bc\u4f60 - \u96fb\u5f71\u300a\u4e00\u5468\u7684\u670b\u53cb\u300b\u63d2\u66f2",
       "url": "https://open.spotify.com/track/6aAWv8sFAh1l1buBTUgTWo"
-    },
-    {
-      "added_at": "2026-01-29 16:00:38",
-      "album": {
-        "name": "story that never ends",
-        "url": "https://open.spotify.com/album/4aiPkG3hycKgbDJrT3rwkq"
-      },
-      "artists": [
-        {
-          "name": "CONSTANCE",
-          "url": "https://open.spotify.com/artist/3d1QXYgWNVRHT5V5j5NozP"
-        }
-      ],
-      "duration_ms": 208023,
-      "name": "story that never ends",
-      "url": "https://open.spotify.com/track/1U92diBuPuPhWpQ3KbPPGd"
     },
     {
       "added_at": "2026-01-29 16:00:38",
@@ -823,22 +823,6 @@
     {
       "added_at": "2026-01-29 16:00:38",
       "album": {
-        "name": "\u5225\u8457\u6025",
-        "url": "https://open.spotify.com/album/58hw4uGpGXtHTh0u7vypZL"
-      },
-      "artists": [
-        {
-          "name": "\u5442\u5141",
-          "url": "https://open.spotify.com/artist/0IOTVYHqENzrhSgJQmIkE9"
-        }
-      ],
-      "duration_ms": 177400,
-      "name": "\u600e\u9ebc\u8fa6\u90fd\u662f\u4f60\u5566",
-      "url": "https://open.spotify.com/track/3Okhe6t5SHvjkmdHz4VqEM"
-    },
-    {
-      "added_at": "2026-01-29 16:00:38",
-      "album": {
         "name": "\u559c\u6b61\u4f60\u6bd4\u8aaa\u559c\u6b61\u4f60\u66f4\u5bb9\u6613",
         "url": "https://open.spotify.com/album/6q3p7QtWtE260uTuw1UJqc"
       },
@@ -851,6 +835,22 @@
       "duration_ms": 253809,
       "name": "\u559c\u6b61\u4f60\u6bd4\u8aaa\u559c\u6b61\u4f60\u66f4\u5bb9\u6613",
       "url": "https://open.spotify.com/track/5tSgmaLq4GjHuyAcs0TCsu"
+    },
+    {
+      "added_at": "2026-01-29 16:00:38",
+      "album": {
+        "name": "\u5225\u8457\u6025",
+        "url": "https://open.spotify.com/album/58hw4uGpGXtHTh0u7vypZL"
+      },
+      "artists": [
+        {
+          "name": "\u5442\u5141",
+          "url": "https://open.spotify.com/artist/0IOTVYHqENzrhSgJQmIkE9"
+        }
+      ],
+      "duration_ms": 177400,
+      "name": "\u600e\u9ebc\u8fa6\u90fd\u662f\u4f60\u5566",
+      "url": "https://open.spotify.com/track/3Okhe6t5SHvjkmdHz4VqEM"
     },
     {
       "added_at": "2026-01-29 16:00:38",
@@ -927,18 +927,18 @@
     {
       "added_at": "2026-01-29 16:00:38",
       "album": {
-        "name": "\u9047\u4e0a\u611b",
-        "url": "https://open.spotify.com/album/50xBfOCnFW58MOYmxljZiJ"
+        "name": "\u8b1d\u8b1d\u4f60\u7684\u7f8e\u597d",
+        "url": "https://open.spotify.com/album/7l8wuAhY4aCPnc9ZmwxvSE"
       },
       "artists": [
         {
-          "name": "Rainie Yang",
-          "url": "https://open.spotify.com/artist/0MEchSWR9pJvw1S5CV3Kuk"
+          "name": "Yen-J",
+          "url": "https://open.spotify.com/artist/2GzmpDXimCEph6SAw4YdNi"
         }
       ],
-      "duration_ms": 231426,
-      "name": "\u9047\u4e0a\u611b",
-      "url": "https://open.spotify.com/track/33Qa9FMlFCbWHGaJCcnpEt"
+      "duration_ms": 248400,
+      "name": "\u6211\u559c\u6b61(\u4e0d,\u6211\u611b)",
+      "url": "https://open.spotify.com/track/7lqtdXxC38KOrQ33SB5wVo"
     },
     {
       "added_at": "2026-01-29 16:00:38",
@@ -959,18 +959,18 @@
     {
       "added_at": "2026-01-29 16:00:38",
       "album": {
-        "name": "\u8b1d\u8b1d\u4f60\u7684\u7f8e\u597d",
-        "url": "https://open.spotify.com/album/7l8wuAhY4aCPnc9ZmwxvSE"
+        "name": "\u9047\u4e0a\u611b",
+        "url": "https://open.spotify.com/album/50xBfOCnFW58MOYmxljZiJ"
       },
       "artists": [
         {
-          "name": "Yen-J",
-          "url": "https://open.spotify.com/artist/2GzmpDXimCEph6SAw4YdNi"
+          "name": "Rainie Yang",
+          "url": "https://open.spotify.com/artist/0MEchSWR9pJvw1S5CV3Kuk"
         }
       ],
-      "duration_ms": 248400,
-      "name": "\u6211\u559c\u6b61(\u4e0d,\u6211\u611b)",
-      "url": "https://open.spotify.com/track/7lqtdXxC38KOrQ33SB5wVo"
+      "duration_ms": 231426,
+      "name": "\u9047\u4e0a\u611b",
+      "url": "https://open.spotify.com/track/33Qa9FMlFCbWHGaJCcnpEt"
     },
     {
       "added_at": "2026-01-29 16:00:38",
@@ -1011,6 +1011,22 @@
     {
       "added_at": "2026-01-29 16:00:38",
       "album": {
+        "name": "\u5e7e\u5206\u4e4b\u5e7e",
+        "url": "https://open.spotify.com/album/2yBLZVs24cFju6t8Jrnpbx"
+      },
+      "artists": [
+        {
+          "name": "Crowd Lu",
+          "url": "https://open.spotify.com/artist/2JBUyLiFvpFPWdZGqIGYLD"
+        }
+      ],
+      "duration_ms": 218700,
+      "name": "\u4f60\u662f\u6211\u7684\u6c34 - \u96fb\u5f71<\u82b1\u7532\u5927\u4eba\u8f49\u7537\u5b69>\u63d2\u66f2",
+      "url": "https://open.spotify.com/track/6K95j4rov7rzTljwWXVibx"
+    },
+    {
+      "added_at": "2026-01-29 16:00:38",
+      "album": {
         "name": "moonlight",
         "url": "https://open.spotify.com/album/5lKpuRqLRvNHpsZzIkSg7A"
       },
@@ -1027,18 +1043,18 @@
     {
       "added_at": "2026-01-29 16:00:38",
       "album": {
-        "name": "\u5e7e\u5206\u4e4b\u5e7e",
-        "url": "https://open.spotify.com/album/2yBLZVs24cFju6t8Jrnpbx"
+        "name": "\u611b\u5b58\u5728",
+        "url": "https://open.spotify.com/album/7zd08ApPXJVrg7bXitxz0f"
       },
       "artists": [
         {
-          "name": "Crowd Lu",
-          "url": "https://open.spotify.com/artist/2JBUyLiFvpFPWdZGqIGYLD"
+          "name": "\u674e\u552f\u6953",
+          "url": "https://open.spotify.com/artist/4I6CD3b2KblXRnARGKESwk"
         }
       ],
-      "duration_ms": 218700,
-      "name": "\u4f60\u662f\u6211\u7684\u6c34 - \u96fb\u5f71<\u82b1\u7532\u5927\u4eba\u8f49\u7537\u5b69>\u63d2\u66f2",
-      "url": "https://open.spotify.com/track/6K95j4rov7rzTljwWXVibx"
+      "duration_ms": 268960,
+      "name": "\u8f49\u89d2\u90a3\u500b\u5973\u5b69 - \u96fb\u8996\u5287\u300e\u5e78\u798f\u9078\u64c7\u984c\u300f\u63d2\u66f2",
+      "url": "https://open.spotify.com/track/0DVNe65MMU4hduuKbBl1HK"
     },
     {
       "added_at": "2026-01-29 16:00:38",
@@ -1059,22 +1075,6 @@
       "duration_ms": 167013,
       "name": "\u591a\u60f3\u8981\u7d66\u4f60\u6211\u7684\u611b",
       "url": "https://open.spotify.com/track/4nF5bO53yo6JWN0K9rrFZq"
-    },
-    {
-      "added_at": "2026-01-29 16:00:38",
-      "album": {
-        "name": "\u611b\u5b58\u5728",
-        "url": "https://open.spotify.com/album/7zd08ApPXJVrg7bXitxz0f"
-      },
-      "artists": [
-        {
-          "name": "\u674e\u552f\u6953",
-          "url": "https://open.spotify.com/artist/4I6CD3b2KblXRnARGKESwk"
-        }
-      ],
-      "duration_ms": 268960,
-      "name": "\u8f49\u89d2\u90a3\u500b\u5973\u5b69 - \u96fb\u8996\u5287\u300e\u5e78\u798f\u9078\u64c7\u984c\u300f\u63d2\u66f2",
-      "url": "https://open.spotify.com/track/0DVNe65MMU4hduuKbBl1HK"
     },
     {
       "added_at": "2026-01-29 16:00:38",
@@ -1147,22 +1147,6 @@
     {
       "added_at": "2026-01-29 16:00:38",
       "album": {
-        "name": "\u5b98\u5ba3",
-        "url": "https://open.spotify.com/album/13B0fljkWc7JaiSm3M3J4R"
-      },
-      "artists": [
-        {
-          "name": "\u5433\u970f",
-          "url": "https://open.spotify.com/artist/2q5HrJWKwU4iHaTTSKGZC4"
-        }
-      ],
-      "duration_ms": 169301,
-      "name": "\u5b98\u5ba3",
-      "url": "https://open.spotify.com/track/2PJdqbmvMlwmvCKvXbS0x3"
-    },
-    {
-      "added_at": "2026-01-29 16:00:38",
-      "album": {
         "name": "\u6d6a\u6f2b\u4e3b\u610f",
         "url": "https://open.spotify.com/album/1obAdjTU5cy11BMIOpBHAo"
       },
@@ -1175,6 +1159,22 @@
       "duration_ms": 211442,
       "name": "\u6d6a\u6f2b\u4e3b\u610f",
       "url": "https://open.spotify.com/track/43OtONkkpQsJkOqZd6hdF0"
+    },
+    {
+      "added_at": "2026-01-29 16:00:38",
+      "album": {
+        "name": "\u5b98\u5ba3",
+        "url": "https://open.spotify.com/album/13B0fljkWc7JaiSm3M3J4R"
+      },
+      "artists": [
+        {
+          "name": "\u5433\u970f",
+          "url": "https://open.spotify.com/artist/2q5HrJWKwU4iHaTTSKGZC4"
+        }
+      ],
+      "duration_ms": 169301,
+      "name": "\u5b98\u5ba3",
+      "url": "https://open.spotify.com/track/2PJdqbmvMlwmvCKvXbS0x3"
     },
     {
       "added_at": "2026-01-29 16:00:38",

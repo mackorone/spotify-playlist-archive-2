@@ -1,12 +1,12 @@
 {
   "description": "Log drums y perreo mexa \ud83d\udd25 la combinaci\u00f3n que no sab\u00edas que necesitabas. Al Xapo & Benzoo \ud83d\udcf8",
-  "num_followers": 22418,
+  "num_followers": 22442,
   "original_name": "Amapiano vs Reggaet\u00f3n Mexa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAG0O2jIs7jTiESD9iFq0rh4D1xdm",
+  "snapshot_id": "AAAAALv7zTK68CYriaRO9ey2kUrSLBty",
   "tracks": [
     {
       "added_at": "2026-06-11 17:14:08",
@@ -451,6 +451,26 @@
     {
       "added_at": "2026-06-11 17:14:08",
       "album": {
+        "name": "Reggaeto\u00f1erito",
+        "url": "https://open.spotify.com/album/0qxfppXkQz8k6CRrERCJQL"
+      },
+      "artists": [
+        {
+          "name": "El Bogueto",
+          "url": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP"
+        },
+        {
+          "name": "Uzielito Mix",
+          "url": "https://open.spotify.com/artist/7wgrXbrp9RJQMri26GZgyH"
+        }
+      ],
+      "duration_ms": 180880,
+      "name": "Piripituchy",
+      "url": "https://open.spotify.com/track/0VkOlHynCZ4vcCNJeiDvXA"
+    },
+    {
+      "added_at": "2026-06-11 17:14:08",
+      "album": {
         "name": "Linea Del Perreo",
         "url": "https://open.spotify.com/album/2nLtuCcGaknLAHGWBsSEsQ"
       },
@@ -475,26 +495,6 @@
       "duration_ms": 181137,
       "name": "Linea Del Perreo",
       "url": "https://open.spotify.com/track/7x71d080PuRWNh2cYyDuCE"
-    },
-    {
-      "added_at": "2026-06-11 17:14:08",
-      "album": {
-        "name": "Reggaeto\u00f1erito",
-        "url": "https://open.spotify.com/album/0qxfppXkQz8k6CRrERCJQL"
-      },
-      "artists": [
-        {
-          "name": "El Bogueto",
-          "url": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP"
-        },
-        {
-          "name": "Uzielito Mix",
-          "url": "https://open.spotify.com/artist/7wgrXbrp9RJQMri26GZgyH"
-        }
-      ],
-      "duration_ms": 180880,
-      "name": "Piripituchy",
-      "url": "https://open.spotify.com/track/0VkOlHynCZ4vcCNJeiDvXA"
     },
     {
       "added_at": "2026-06-11 17:14:08",

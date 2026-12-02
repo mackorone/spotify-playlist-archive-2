@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9BPHmsKo7pf.md) - [plain]
 
 > Cele mai de succes 50 de hituri în România\. Cover: Tzanca Uraganu
 
-[Spotify](https://open.spotify.com/user/spotify) - 128,258 likes - 50 songs - 2 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 128,218 likes - 50 songs - 2 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9BPHmsKo7pf.md) - [plain]
 | 49 | [STIU CA TI\-E DOR](https://open.spotify.com/track/2PQDJhSNFJE1YM1lxTSZk9) | [Berechet](https://open.spotify.com/artist/50vNYJ9Cj5MfsFqGqI7JXQ), [VANILLA](https://open.spotify.com/artist/1fofiypUoSWqYH2i4frmHn), [21SIIEMPRE](https://open.spotify.com/artist/5EgunYI2GFYRdYCIJc77ky), [CERCEL](https://open.spotify.com/artist/5VH2lbLnYKXXHSJcbemxwR) | [STIU CA TI\-E DOR](https://open.spotify.com/album/7pheGPrr4n6NfTPbb2sqij) | 3:34 |
 | 50 | [PRINCESS](https://open.spotify.com/track/2ZNB1QNtHS0bUqqUfIiTqz) | [NOUA UNSPE](https://open.spotify.com/artist/1fYKCWegShlSGe4yATnpdp) | [PRINCESS](https://open.spotify.com/album/4b8B5zfTZ9mBIZoMchHa5G) | 2:19 |
 
-Snapshot ID: `AAAAALoIm2vhnfMzbamFBuNGOr+qJjoJ`
+Snapshot ID: `AAAAAK2QM/2BVLDW0SjLx0zxjCG/T/3n`

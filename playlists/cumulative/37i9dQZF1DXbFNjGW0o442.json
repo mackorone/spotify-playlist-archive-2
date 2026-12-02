@@ -3920,24 +3920,6 @@
     {
       "album": {
         "name": "Perfume",
-        "url": "https://open.spotify.com/album/2TwCe53zNSiW6XnnsSwafC"
-      },
-      "artists": [
-        {
-          "name": "Maria Gabriela Epumer",
-          "url": "https://open.spotify.com/artist/0G0wjvWRWLREOBLLE1JcOQ"
-        }
-      ],
-      "date_added": "2022-07-15",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 291280,
-      "name": "Perfume",
-      "url": "https://open.spotify.com/track/19X0yGQHffnGEIiaocf63K"
-    },
-    {
-      "album": {
-        "name": "Perfume",
         "url": "https://open.spotify.com/album/2ScArsV4DA9vxTHKObJ3Ch"
       },
       "artists": [
@@ -3952,6 +3934,24 @@
       "duration_ms": 291280,
       "name": "Perfume",
       "url": "https://open.spotify.com/track/4gawpeejkzpK5i8yfqHtD2"
+    },
+    {
+      "album": {
+        "name": "Perfume",
+        "url": "https://open.spotify.com/album/2TwCe53zNSiW6XnnsSwafC"
+      },
+      "artists": [
+        {
+          "name": "Mar\u00eda Gabriela Epumer",
+          "url": "https://open.spotify.com/artist/0VG0Lve504TVrZ9AAZxeY3"
+        }
+      ],
+      "date_added": "2022-07-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 291280,
+      "name": "Perfume",
+      "url": "https://open.spotify.com/track/19X0yGQHffnGEIiaocf63K"
     },
     {
       "album": {
@@ -4302,8 +4302,8 @@
       },
       "artists": [
         {
-          "name": "Maria Gabriela Epumer",
-          "url": "https://open.spotify.com/artist/0G0wjvWRWLREOBLLE1JcOQ"
+          "name": "Mar\u00eda Gabriela Epumer",
+          "url": "https://open.spotify.com/artist/0VG0Lve504TVrZ9AAZxeY3"
         }
       ],
       "date_added": "2024-09-12",

@@ -1,12 +1,12 @@
 {
   "description": "Updated every Friday with the very best classical new releases. Cover:  Mao Fujita\n\n",
-  "num_followers": 761062,
+  "num_followers": 761051,
   "original_name": "New Classical",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEQ0TVV0tLuvSaDmxqgUI+b4PCDl",
+  "snapshot_id": "AAAAAMGHHpSM8XHaeRlvNutSPpkDgm+U",
   "tracks": [
     {
       "added_at": "2026-11-27 04:00:37",
@@ -319,6 +319,30 @@
     {
       "added_at": "2026-11-27 04:00:37",
       "album": {
+        "name": "Louis Glass: Symphony No. 2 in C Minor, Op. 28 & Episodes from H.C. Andersen's Fairy-Tale \"The Elf Hill\", Op. 67",
+        "url": "https://open.spotify.com/album/1gKuiRnPcFYaffb9KEvGYZ"
+      },
+      "artists": [
+        {
+          "name": "Louis Glass",
+          "url": "https://open.spotify.com/artist/2auwaSid4ZHVqorBocPGyk"
+        },
+        {
+          "name": "Staatsorchester Rheinische Philharmonie",
+          "url": "https://open.spotify.com/artist/3LAco04qVwPlKbZb2Dd677"
+        },
+        {
+          "name": "Daniel Raiskin",
+          "url": "https://open.spotify.com/artist/1lSZs0Q7lOGujWeSizY37A"
+        }
+      ],
+      "duration_ms": 583474,
+      "name": "Symphony No. 2 in C Minor, Op. 28: II. Presto",
+      "url": "https://open.spotify.com/track/3XdcUTsH1upBc7Q2cMW99Y"
+    },
+    {
+      "added_at": "2026-11-27 04:00:37",
+      "album": {
         "name": "Schubert: Am Fenster, D. 878 (Musical Moments)",
         "url": "https://open.spotify.com/album/0wk8JYwXv288GGVwCw12so"
       },
@@ -359,6 +383,26 @@
       "duration_ms": 228251,
       "name": "Time Flies",
       "url": "https://open.spotify.com/track/3ddQNnOgOp8A5uNwBBGKeZ"
+    },
+    {
+      "added_at": "2026-11-27 04:00:37",
+      "album": {
+        "name": "Beethoven: Complete String Quartets",
+        "url": "https://open.spotify.com/album/2M2fwgs8QKhEon6mma3mTW"
+      },
+      "artists": [
+        {
+          "name": "Ludwig van Beethoven",
+          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
+        },
+        {
+          "name": "Kamus Quartet",
+          "url": "https://open.spotify.com/artist/7dP2RQQ3stP7aMb04iXJzR"
+        }
+      ],
+      "duration_ms": 370013,
+      "name": "String Quartet No. 14 in C-Sharp Minor, Op. 131: VII. Allegro",
+      "url": "https://open.spotify.com/track/5UtOLWvJr5dXWExMydgPEj"
     },
     {
       "added_at": "2026-11-27 04:00:37",
@@ -463,6 +507,34 @@
       "duration_ms": 111376,
       "name": "Vesti la giubba Variation (After Pagliacci, Act I: Vesti la giubba)",
       "url": "https://open.spotify.com/track/2sSawS36ITSyqmQf4RHhlF"
+    },
+    {
+      "added_at": "2026-11-27 04:00:37",
+      "album": {
+        "name": "Pachelbel: Magnificat III",
+        "url": "https://open.spotify.com/album/7BBCzokVH6RsmcoOn0Qwaj"
+      },
+      "artists": [
+        {
+          "name": "Johann Pachelbel",
+          "url": "https://open.spotify.com/artist/62TD7509VQIxUe4WpwO0s3"
+        },
+        {
+          "name": "Himlische Cantorey",
+          "url": "https://open.spotify.com/artist/4HDFuftm38FiD1fkc1gbYx"
+        },
+        {
+          "name": "Hofkapelle Schloss Seehaus",
+          "url": "https://open.spotify.com/artist/3BRn5N8R2mV5hQCJnBczwj"
+        },
+        {
+          "name": "Jan Kobow",
+          "url": "https://open.spotify.com/artist/0Yn468tSIsDATfHXkFmUoC"
+        }
+      ],
+      "duration_ms": 245664,
+      "name": "Deus in adiutorium in D Major, PWV 1404: IV. Sicut erat in principio",
+      "url": "https://open.spotify.com/track/2C81xhcVCcMhY67MEYcCLg"
     },
     {
       "added_at": "2026-11-27 04:00:37",

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 34066,
+  "num_followers": 34077,
   "original_name": "This Is Glen Hansard",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAABFD4dRh9wvLfe7ZorhOfXc",
+  "snapshot_id": "awy8gAAAAADptmEsCMJt1vgqoaVVyfEC",
   "tracks": [
     {
       "added_at": null,
@@ -403,26 +403,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Cost",
-        "url": "https://open.spotify.com/album/27hjUL4KLOUjA0mhswsWuH"
-      },
-      "artists": [
-        {
-          "name": "The Frames",
-          "url": "https://open.spotify.com/artist/6lyku6lhbB3tLc3Dghs5CM"
-        },
-        {
-          "name": "Glen Hansard",
-          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
-        }
-      ],
-      "duration_ms": 275946,
-      "name": "Falling Slowly",
-      "url": "https://open.spotify.com/track/2GsPNtDbbTLnQ0nISq9MmC"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Swell Season",
         "url": "https://open.spotify.com/album/21FlPPRXTywONIRkB4g6Mb"
       },
@@ -443,6 +423,26 @@
       "duration_ms": 284626,
       "name": "The Moon",
       "url": "https://open.spotify.com/track/6nuMBIXdGs2wL3mp49Ndf6"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Cost",
+        "url": "https://open.spotify.com/album/27hjUL4KLOUjA0mhswsWuH"
+      },
+      "artists": [
+        {
+          "name": "The Frames",
+          "url": "https://open.spotify.com/artist/6lyku6lhbB3tLc3Dghs5CM"
+        },
+        {
+          "name": "Glen Hansard",
+          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
+        }
+      ],
+      "duration_ms": 275946,
+      "name": "Falling Slowly",
+      "url": "https://open.spotify.com/track/2GsPNtDbbTLnQ0nISq9MmC"
     },
     {
       "added_at": null,
@@ -515,22 +515,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Drive All Night",
-        "url": "https://open.spotify.com/album/5MqCESCpPOV6kvh2m6qM9z"
-      },
-      "artists": [
-        {
-          "name": "Glen Hansard",
-          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
-        }
-      ],
-      "duration_ms": 134022,
-      "name": "Step out of the Shadows",
-      "url": "https://open.spotify.com/track/4Ez56zhSkr9tgusv4EHDWk"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Strict Joy (Deluxe Edition)",
         "url": "https://open.spotify.com/album/7iqI8yPfkZSzDXYrwXgWvX"
       },
@@ -551,6 +535,22 @@
       "duration_ms": 213853,
       "name": "In These Arms",
       "url": "https://open.spotify.com/track/1qHB7ObGoYmYEVall8JZIq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Drive All Night",
+        "url": "https://open.spotify.com/album/5MqCESCpPOV6kvh2m6qM9z"
+      },
+      "artists": [
+        {
+          "name": "Glen Hansard",
+          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
+        }
+      ],
+      "duration_ms": 134022,
+      "name": "Step out of the Shadows",
+      "url": "https://open.spotify.com/track/4Ez56zhSkr9tgusv4EHDWk"
     },
     {
       "added_at": null,
@@ -631,22 +631,6 @@
       "duration_ms": 249773,
       "name": "Flag Day",
       "url": "https://open.spotify.com/track/6vPFMaNspciL76HBtf05rk"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Between Two Shores",
-        "url": "https://open.spotify.com/album/3tjUgeVvMqN457eeVeunb0"
-      },
-      "artists": [
-        {
-          "name": "Glen Hansard",
-          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
-        }
-      ],
-      "duration_ms": 266242,
-      "name": "Time Will Be The Healer",
-      "url": "https://open.spotify.com/track/2Wl9dGzDkgW0jUrUzKO2Ln"
     },
     {
       "added_at": null,
@@ -735,6 +719,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Between Two Shores",
+        "url": "https://open.spotify.com/album/3tjUgeVvMqN457eeVeunb0"
+      },
+      "artists": [
+        {
+          "name": "Glen Hansard",
+          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
+        }
+      ],
+      "duration_ms": 266242,
+      "name": "Time Will Be The Healer",
+      "url": "https://open.spotify.com/track/2Wl9dGzDkgW0jUrUzKO2Ln"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "The Swell Season",
         "url": "https://open.spotify.com/album/21FlPPRXTywONIRkB4g6Mb"
       },
@@ -819,6 +819,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Don\u2019t Settle (Vol. 1 - Transmissions East)",
+        "url": "https://open.spotify.com/album/1turbfBjdvisgkk6XLfKB1"
+      },
+      "artists": [
+        {
+          "name": "Glen Hansard",
+          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
+        }
+      ],
+      "duration_ms": 380095,
+      "name": "Fitzcarraldo (Funkhaus Version)",
+      "url": "https://open.spotify.com/track/5bgNDhKnTLFedQFTClTMx7"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Bottle of Smoke",
         "url": "https://open.spotify.com/album/0Pn5FzzU5r98Wg0dTKD4T3"
       },
@@ -839,22 +855,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Don\u2019t Settle (Vol. 1 - Transmissions East)",
-        "url": "https://open.spotify.com/album/1turbfBjdvisgkk6XLfKB1"
-      },
-      "artists": [
-        {
-          "name": "Glen Hansard",
-          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
-        }
-      ],
-      "duration_ms": 380095,
-      "name": "Fitzcarraldo (Funkhaus Version)",
-      "url": "https://open.spotify.com/track/5bgNDhKnTLFedQFTClTMx7"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Didn't He Ramble",
         "url": "https://open.spotify.com/album/0VR0U8c34soFl7IWPyqqwY"
       },
@@ -867,50 +867,6 @@
       "duration_ms": 211746,
       "name": "Grace Beneath the Pines",
       "url": "https://open.spotify.com/track/60bZEVHMlFny9Hend37Pjm"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Longitude",
-        "url": "https://open.spotify.com/album/7ccMftz19C1aZM6ihllj2m"
-      },
-      "artists": [
-        {
-          "name": "The Frames",
-          "url": "https://open.spotify.com/artist/6lyku6lhbB3tLc3Dghs5CM"
-        },
-        {
-          "name": "Glen Hansard",
-          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
-        }
-      ],
-      "duration_ms": 231410,
-      "name": "Revelate",
-      "url": "https://open.spotify.com/track/3OewNP6Uo0YqgaqSYdyrXX"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Forward",
-        "url": "https://open.spotify.com/album/57mnXn8AGiqH6eulFq5fTQ"
-      },
-      "artists": [
-        {
-          "name": "The Swell Season",
-          "url": "https://open.spotify.com/artist/2buJppisWV2GWWBWgkK074"
-        },
-        {
-          "name": "Glen Hansard",
-          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
-        },
-        {
-          "name": "Mark\u00e9ta Irglov\u00e1",
-          "url": "https://open.spotify.com/artist/4SklVMGMsWTq7cJd9MixUx"
-        }
-      ],
-      "duration_ms": 250196,
-      "name": "Factory Street Bells",
-      "url": "https://open.spotify.com/track/38Ucsa7LdzsD41YI5ggudF"
     },
     {
       "added_at": null,
@@ -939,10 +895,14 @@
     {
       "added_at": null,
       "album": {
-        "name": "I'm Not There (Music From The Motion Picture - Original Soundtrack)",
-        "url": "https://open.spotify.com/album/5cFprh5OBIF7G9kXRSBsr3"
+        "name": "Forward",
+        "url": "https://open.spotify.com/album/57mnXn8AGiqH6eulFq5fTQ"
       },
       "artists": [
+        {
+          "name": "The Swell Season",
+          "url": "https://open.spotify.com/artist/2buJppisWV2GWWBWgkK074"
+        },
         {
           "name": "Glen Hansard",
           "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
@@ -952,9 +912,9 @@
           "url": "https://open.spotify.com/artist/4SklVMGMsWTq7cJd9MixUx"
         }
       ],
-      "duration_ms": 185053,
-      "name": "You Ain't Goin' Nowhere",
-      "url": "https://open.spotify.com/track/1vWgBZ8Uu89MMZaFkgJymR"
+      "duration_ms": 250196,
+      "name": "Factory Street Bells",
+      "url": "https://open.spotify.com/track/38Ucsa7LdzsD41YI5ggudF"
     },
     {
       "added_at": null,
@@ -972,9 +932,29 @@
           "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
         }
       ],
-      "duration_ms": 238174,
-      "name": "Star Star",
-      "url": "https://open.spotify.com/track/601Y6igy4Xewfm3daAN5c5"
+      "duration_ms": 231410,
+      "name": "Revelate",
+      "url": "https://open.spotify.com/track/3OewNP6Uo0YqgaqSYdyrXX"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "I'm Not There (Music From The Motion Picture - Original Soundtrack)",
+        "url": "https://open.spotify.com/album/5cFprh5OBIF7G9kXRSBsr3"
+      },
+      "artists": [
+        {
+          "name": "Glen Hansard",
+          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
+        },
+        {
+          "name": "Mark\u00e9ta Irglov\u00e1",
+          "url": "https://open.spotify.com/artist/4SklVMGMsWTq7cJd9MixUx"
+        }
+      ],
+      "duration_ms": 185053,
+      "name": "You Ain't Goin' Nowhere",
+      "url": "https://open.spotify.com/track/1vWgBZ8Uu89MMZaFkgJymR"
     },
     {
       "added_at": null,
@@ -1019,22 +999,42 @@
     {
       "added_at": null,
       "album": {
-        "name": "It's All Good: The Best of Damien Dempsey",
-        "url": "https://open.spotify.com/album/6mArzbdy3bnN9yYtFXBI6W"
+        "name": "Longitude",
+        "url": "https://open.spotify.com/album/7ccMftz19C1aZM6ihllj2m"
       },
       "artists": [
         {
-          "name": "Damien Dempsey",
-          "url": "https://open.spotify.com/artist/0bmF1w9eyJrY4CHyjpTQOW"
+          "name": "The Frames",
+          "url": "https://open.spotify.com/artist/6lyku6lhbB3tLc3Dghs5CM"
         },
         {
           "name": "Glen Hansard",
           "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
         }
       ],
-      "duration_ms": 257096,
-      "name": "The Auld Triangle",
-      "url": "https://open.spotify.com/track/0msIH3VZXj6qAwrCliqqiN"
+      "duration_ms": 238174,
+      "name": "Star Star",
+      "url": "https://open.spotify.com/track/601Y6igy4Xewfm3daAN5c5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Cost",
+        "url": "https://open.spotify.com/album/27hjUL4KLOUjA0mhswsWuH"
+      },
+      "artists": [
+        {
+          "name": "The Frames",
+          "url": "https://open.spotify.com/artist/6lyku6lhbB3tLc3Dghs5CM"
+        },
+        {
+          "name": "Glen Hansard",
+          "url": "https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0"
+        }
+      ],
+      "duration_ms": 206413,
+      "name": "Rise",
+      "url": "https://open.spotify.com/track/4mHLZO8iKoHQSkxRVavhC1"
     }
   ],
   "unique_name": "This Is Glen Hansard",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTBz12MDeCuX.md) - [plain]
 
 > Die Playlist, die dich fühlt\. Cover: makko, Farin Urlaub
 
-[Spotify](https://open.spotify.com/user/spotify) - 473,424 likes - 100 songs - 4 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 473,341 likes - 100 songs - 4 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTBz12MDeCuX.md) - [plain]
 | 99 | [Ain't In LA](https://open.spotify.com/track/02HyFYmpzt02VJ8k0CqxKj) | [ADÉLA](https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP) | [Ain't In LA](https://open.spotify.com/album/3qGInqGfOePTekb0y7AZ4s) | 3:04 |
 | 100 | [Der einzige Ort](https://open.spotify.com/track/2mxxVYy22sJBNOXkKd8Ob2) | [LUNA](https://open.spotify.com/artist/2RrkjxcwXz281MxRs8Oqp7) | [Der einzige Ort](https://open.spotify.com/album/4XEoS4uSjP9r3nY5thup6g) | 2:18 |
 
-Snapshot ID: `AAAAANJXK4uDkWU0Xzs+eSD21zg/o70+`
+Snapshot ID: `AAAAAAGeRSoqMFckXK9B14Yn8Pe80Ren`

@@ -1,12 +1,12 @@
 {
   "description": "Alle oude party tunes!",
-  "num_followers": 112328,
+  "num_followers": 112357,
   "original_name": "Oude Party Tunes",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMEzcLMVXBw0GxLXzh6yZcCHjWeR",
+  "snapshot_id": "AAAAAKM5b55VENazqbBp9Y+nJS4hII86",
   "tracks": [
     {
       "added_at": "2024-07-19 06:38:33",
@@ -271,30 +271,26 @@
     {
       "added_at": "2024-07-19 06:38:33",
       "album": {
-        "name": "Hij Is Van Mij (feat. Bizzey)",
-        "url": "https://open.spotify.com/album/2H2PQhGTflXeBbPunZh2mL"
+        "name": "Overal (feat. DJ Youss-F)",
+        "url": "https://open.spotify.com/album/7C5iaQAlPVjxtGnlbWswqx"
       },
       "artists": [
         {
-          "name": "Kris Kross Amsterdam",
-          "url": "https://open.spotify.com/artist/4LcUpNlXFEleaLlelmkv2R"
+          "name": "F1rstman",
+          "url": "https://open.spotify.com/artist/0IA4SdCS8HBDX6oBoOlgaf"
         },
         {
-          "name": "Maan",
-          "url": "https://open.spotify.com/artist/5vmwWgrlwCfHm1P0vdDFbU"
+          "name": "Boef",
+          "url": "https://open.spotify.com/artist/0Jsk5iYMr5aNjHury7blm1"
         },
         {
-          "name": "Tabitha",
-          "url": "https://open.spotify.com/artist/7iBY1RLWDV5zX9NDNQxurm"
-        },
-        {
-          "name": "Bizzey",
-          "url": "https://open.spotify.com/artist/5GIcOzVFTNnzArytjmTkW8"
+          "name": "DJ Youss-F",
+          "url": "https://open.spotify.com/artist/5DP8uQLYvY07JGJvtVklwV"
         }
       ],
-      "duration_ms": 214387,
-      "name": "Hij Is Van Mij (feat. Bizzey)",
-      "url": "https://open.spotify.com/track/6716bTJI7qiHJFFSR0Ethe"
+      "duration_ms": 182970,
+      "name": "Overal (feat. DJ Youss-F)",
+      "url": "https://open.spotify.com/track/7bQQ2B4EVLDiMA79EbT2qe"
     },
     {
       "added_at": "2024-07-19 06:38:33",
@@ -335,26 +331,30 @@
     {
       "added_at": "2024-07-19 06:38:33",
       "album": {
-        "name": "Overal (feat. DJ Youss-F)",
-        "url": "https://open.spotify.com/album/7C5iaQAlPVjxtGnlbWswqx"
+        "name": "Hij Is Van Mij (feat. Bizzey)",
+        "url": "https://open.spotify.com/album/2H2PQhGTflXeBbPunZh2mL"
       },
       "artists": [
         {
-          "name": "F1rstman",
-          "url": "https://open.spotify.com/artist/0IA4SdCS8HBDX6oBoOlgaf"
+          "name": "Kris Kross Amsterdam",
+          "url": "https://open.spotify.com/artist/4LcUpNlXFEleaLlelmkv2R"
         },
         {
-          "name": "Boef",
-          "url": "https://open.spotify.com/artist/0Jsk5iYMr5aNjHury7blm1"
+          "name": "Maan",
+          "url": "https://open.spotify.com/artist/5vmwWgrlwCfHm1P0vdDFbU"
         },
         {
-          "name": "DJ Youss-F",
-          "url": "https://open.spotify.com/artist/5DP8uQLYvY07JGJvtVklwV"
+          "name": "Tabitha",
+          "url": "https://open.spotify.com/artist/7iBY1RLWDV5zX9NDNQxurm"
+        },
+        {
+          "name": "Bizzey",
+          "url": "https://open.spotify.com/artist/5GIcOzVFTNnzArytjmTkW8"
         }
       ],
-      "duration_ms": 182970,
-      "name": "Overal (feat. DJ Youss-F)",
-      "url": "https://open.spotify.com/track/7bQQ2B4EVLDiMA79EbT2qe"
+      "duration_ms": 214387,
+      "name": "Hij Is Van Mij (feat. Bizzey)",
+      "url": "https://open.spotify.com/track/6716bTJI7qiHJFFSR0Ethe"
     },
     {
       "added_at": "2024-07-19 06:38:33",
@@ -743,26 +743,6 @@
     {
       "added_at": "2024-07-19 06:38:33",
       "album": {
-        "name": "Vakantie",
-        "url": "https://open.spotify.com/album/2BXnoTFrD8mbIwYHyzZl4f"
-      },
-      "artists": [
-        {
-          "name": "Dopebwoy",
-          "url": "https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr"
-        },
-        {
-          "name": "Jonna Fraser",
-          "url": "https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg"
-        }
-      ],
-      "duration_ms": 165077,
-      "name": "Vakantie (with Jonna Fraser)",
-      "url": "https://open.spotify.com/track/2sE0IOF0pCl7hd4pi5QpgI"
-    },
-    {
-      "added_at": "2024-07-19 06:38:33",
-      "album": {
         "name": "Visionair",
         "url": "https://open.spotify.com/album/2HTLRDquouddfqMAmhiY8Q"
       },
@@ -779,6 +759,26 @@
       "duration_ms": 156081,
       "name": "DomDoen",
       "url": "https://open.spotify.com/track/5vJpSCkDDqLE6bNF4cRqRG"
+    },
+    {
+      "added_at": "2024-07-19 06:38:33",
+      "album": {
+        "name": "Vakantie",
+        "url": "https://open.spotify.com/album/2BXnoTFrD8mbIwYHyzZl4f"
+      },
+      "artists": [
+        {
+          "name": "Dopebwoy",
+          "url": "https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr"
+        },
+        {
+          "name": "Jonna Fraser",
+          "url": "https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg"
+        }
+      ],
+      "duration_ms": 165077,
+      "name": "Vakantie (with Jonna Fraser)",
+      "url": "https://open.spotify.com/track/2sE0IOF0pCl7hd4pi5QpgI"
     },
     {
       "added_at": "2024-07-19 06:38:33",
@@ -923,6 +923,26 @@
     {
       "added_at": "2024-07-19 06:38:33",
       "album": {
+        "name": "We Doen Ons Best",
+        "url": "https://open.spotify.com/album/6nqXDeemQeUvHHduoZxRjp"
+      },
+      "artists": [
+        {
+          "name": "Murda",
+          "url": "https://open.spotify.com/artist/2y1VzMKAa5nmfXKtJL9jnj"
+        },
+        {
+          "name": "Ronnie Flex",
+          "url": "https://open.spotify.com/artist/5eir5zFJpES4j7gsymbVyl"
+        }
+      ],
+      "duration_ms": 175238,
+      "name": "Niet Zo",
+      "url": "https://open.spotify.com/track/3BPj1UADA4VyAUGvp9Vx4V"
+    },
+    {
+      "added_at": "2024-07-19 06:38:33",
+      "album": {
         "name": "Culo",
         "url": "https://open.spotify.com/album/6H55FrOOybLadaCeXnBGSn"
       },
@@ -947,26 +967,6 @@
       "duration_ms": 196637,
       "name": "Culo",
       "url": "https://open.spotify.com/track/442ctQ3OBBk8aMo3Ma3wRX"
-    },
-    {
-      "added_at": "2024-07-19 06:38:33",
-      "album": {
-        "name": "We Doen Ons Best",
-        "url": "https://open.spotify.com/album/6nqXDeemQeUvHHduoZxRjp"
-      },
-      "artists": [
-        {
-          "name": "Murda",
-          "url": "https://open.spotify.com/artist/2y1VzMKAa5nmfXKtJL9jnj"
-        },
-        {
-          "name": "Ronnie Flex",
-          "url": "https://open.spotify.com/artist/5eir5zFJpES4j7gsymbVyl"
-        }
-      ],
-      "duration_ms": 175238,
-      "name": "Niet Zo",
-      "url": "https://open.spotify.com/track/3BPj1UADA4VyAUGvp9Vx4V"
     },
     {
       "added_at": "2024-07-19 06:38:33",
@@ -1327,30 +1327,6 @@
     {
       "added_at": "2024-07-19 06:38:33",
       "album": {
-        "name": "HIT-SIG",
-        "url": "https://open.spotify.com/album/0d3bCQl6iYxeKQAomdJnZp"
-      },
-      "artists": [
-        {
-          "name": "Tabitha",
-          "url": "https://open.spotify.com/artist/7iBY1RLWDV5zX9NDNQxurm"
-        },
-        {
-          "name": "Rolf Sanchez",
-          "url": "https://open.spotify.com/artist/3R6VoMjUANEP9wb7fRNXws"
-        },
-        {
-          "name": "Poke",
-          "url": "https://open.spotify.com/artist/0hgX6slgQFj1QpjpKHbcK1"
-        }
-      ],
-      "duration_ms": 179277,
-      "name": "Ai",
-      "url": "https://open.spotify.com/track/2dEoEy7wqvJ4xq90lrPEwU"
-    },
-    {
-      "added_at": "2024-07-19 06:38:33",
-      "album": {
         "name": "Big Man",
         "url": "https://open.spotify.com/album/5GKqyIUHBWSwyCF1apkT9X"
       },
@@ -1371,6 +1347,30 @@
       "duration_ms": 163125,
       "name": "Big Man",
       "url": "https://open.spotify.com/track/6bJ9c5VIx8jbf5U34qHAFm"
+    },
+    {
+      "added_at": "2024-07-19 06:38:33",
+      "album": {
+        "name": "HIT-SIG",
+        "url": "https://open.spotify.com/album/0d3bCQl6iYxeKQAomdJnZp"
+      },
+      "artists": [
+        {
+          "name": "Tabitha",
+          "url": "https://open.spotify.com/artist/7iBY1RLWDV5zX9NDNQxurm"
+        },
+        {
+          "name": "Rolf Sanchez",
+          "url": "https://open.spotify.com/artist/3R6VoMjUANEP9wb7fRNXws"
+        },
+        {
+          "name": "Poke",
+          "url": "https://open.spotify.com/artist/0hgX6slgQFj1QpjpKHbcK1"
+        }
+      ],
+      "duration_ms": 179277,
+      "name": "Ai",
+      "url": "https://open.spotify.com/track/2dEoEy7wqvJ4xq90lrPEwU"
     },
     {
       "added_at": "2024-07-19 06:38:33",
@@ -1795,6 +1795,26 @@
     {
       "added_at": "2024-07-19 06:38:33",
       "album": {
+        "name": "HIT-SIG",
+        "url": "https://open.spotify.com/album/0d3bCQl6iYxeKQAomdJnZp"
+      },
+      "artists": [
+        {
+          "name": "Tabitha",
+          "url": "https://open.spotify.com/artist/7iBY1RLWDV5zX9NDNQxurm"
+        },
+        {
+          "name": "Latifah",
+          "url": "https://open.spotify.com/artist/1a4DIEh9pp70HzDHgyjioB"
+        }
+      ],
+      "duration_ms": 155701,
+      "name": "Come My Way",
+      "url": "https://open.spotify.com/track/5wo3Opxvcc5SsszgmwV9Lh"
+    },
+    {
+      "added_at": "2024-07-19 06:38:33",
+      "album": {
         "name": "Baby Momma",
         "url": "https://open.spotify.com/album/0AVuIBvF2ojywBFCJDO5Bg"
       },
@@ -1815,26 +1835,6 @@
       "duration_ms": 136875,
       "name": "Baby Momma",
       "url": "https://open.spotify.com/track/1JPqCol2aFreho0bfkhiqc"
-    },
-    {
-      "added_at": "2024-07-19 06:38:33",
-      "album": {
-        "name": "HIT-SIG",
-        "url": "https://open.spotify.com/album/0d3bCQl6iYxeKQAomdJnZp"
-      },
-      "artists": [
-        {
-          "name": "Tabitha",
-          "url": "https://open.spotify.com/artist/7iBY1RLWDV5zX9NDNQxurm"
-        },
-        {
-          "name": "Latifah",
-          "url": "https://open.spotify.com/artist/1a4DIEh9pp70HzDHgyjioB"
-        }
-      ],
-      "duration_ms": 155701,
-      "name": "Come My Way",
-      "url": "https://open.spotify.com/track/5wo3Opxvcc5SsszgmwV9Lh"
     },
     {
       "added_at": "2024-07-19 06:38:33",

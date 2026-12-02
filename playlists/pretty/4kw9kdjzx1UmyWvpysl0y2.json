@@ -1,13 +1,29 @@
 {
   "description": "Brand new music from Monstercat, all in one place.",
-  "num_followers": 121942,
+  "num_followers": 121923,
   "original_name": "New Music Weekly | Monstercat",
   "owner": {
     "name": "Monstercat",
     "url": "https://open.spotify.com/user/monstercatmedia"
   },
-  "snapshot_id": "AAAV9MvieO6eVuVZQ8S9hda1G+QV5vwr",
+  "snapshot_id": "AAAV9T6vkCeD6uy/dN0JzL2byRWLNoM9",
   "tracks": [
+    {
+      "added_at": "2026-12-02 14:44:34",
+      "album": {
+        "name": "FRESH (BALLS)",
+        "url": "https://open.spotify.com/album/3LtC82tTIUy80HSgtzuW6C"
+      },
+      "artists": [
+        {
+          "name": "Tokyo Machine",
+          "url": "https://open.spotify.com/artist/3bwENxqj9nhaAI3fsAwmv9"
+        }
+      ],
+      "duration_ms": 183281,
+      "name": "FRESH (BALLS)",
+      "url": "https://open.spotify.com/track/56kZWabmrZFJV0G4oWo4BE"
+    },
     {
       "added_at": "2026-11-30 15:26:44",
       "album": {

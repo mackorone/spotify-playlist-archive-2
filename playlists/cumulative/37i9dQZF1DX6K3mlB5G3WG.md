@@ -4,7 +4,7 @@
 
 > Santamarea in cover  + le migliori nuove uscite 🇮🇹 e 🌎!
 
-4,116 songs - 8 day 20 hr 56 min
+4,117 songs - 8 day 20 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2153,6 +2153,7 @@
 | [Mal di te](https://open.spotify.com/track/4OkzRJ7eaAtIeaRZEqDLaz) | [Coez](https://open.spotify.com/artist/5dXlc7MnpaTeUIsHLVe3n4) | [Mal di te](https://open.spotify.com/album/6xHBZ21IhmGakzi2Vd1OtA) | 2:59 | 2025-01-16 | 2025-02-12 |
 | [Mala mia](https://open.spotify.com/track/4hRfnv8MfjajsHdUhNYBY2) | [YEИDRY](https://open.spotify.com/artist/3Lk9AWrpD4bminO5LwmBOw) | [Mala mia](https://open.spotify.com/album/3pxLH5loVkpPediVMKeRQx) | 3:41 | 2026-06-18 | 2026-07-10 |
 | [malalengua](https://open.spotify.com/track/75IEhqTMl96ufVw2O61Vya) | [DIANARA](https://open.spotify.com/artist/6PAvPEmRdQXqiFvOewiN1O) | [malalengua](https://open.spotify.com/album/6OXUzdAOGr2O4rUe6B687A) | 2:22 | 2026-05-28 | 2026-06-19 |
+| [Malas Ideas \(feat\. De La Rose\)](https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo) | [Malas Ideas \(feat\. De La Rose\)](https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v) | 3:37 | 2026-11-27 |  |
 | [malasuerte](https://open.spotify.com/track/2UKhVyZh0fJWFndQd5T1sr) | [LOWRAH](https://open.spotify.com/artist/2JDox6TzjUdGSIaFPPCa1d) | [malasuerte](https://open.spotify.com/album/6jqognQoRJsmpFJzbfwkB7) | 2:34 | 2024-11-21 | 2024-12-06 |
 | [MALE](https://open.spotify.com/track/7ChwsnLawCXDSV54rsu4a7) | [MOLLENBECK](https://open.spotify.com/artist/3rb7dklrYmQyEgRr74KdBO) | [MALE](https://open.spotify.com/album/5ge2lN9lz32vgkOAyCgEWD) | 2:43 | 2025-01-14 | 2025-02-12 |
 | [Male d'amore \(una canzone cretina\)](https://open.spotify.com/track/3WlpXhNXs7SImueEfq2LE6) | [KAPUT](https://open.spotify.com/artist/38F18Z9miixWwRSOpycFyt) | [Male d'amore \(una canzone cretina\)](https://open.spotify.com/album/6aTdxWgiEiKiXqzh4FemrW) | 3:23 | 2025-06-05 | 2025-07-04 |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 323,
+  "num_followers": 326,
   "original_name": "This Is Jai'Len Josey",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAADYfcnxB88dfHVlL/+49rki",
+  "snapshot_id": "awy8gAAAAAAfFdH8SMfLg9bM2UJKJZSO",
   "tracks": [
     {
       "added_at": null,
@@ -387,22 +387,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Illustrations",
-        "url": "https://open.spotify.com/album/00pFZrH0XRIXJGo86PQSYW"
-      },
-      "artists": [
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 249733,
-      "name": "You Ain't Gotta Worry",
-      "url": "https://open.spotify.com/track/2FPutcjGpvreg2cAOw2X5f"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Death of a Black Girl",
         "url": "https://open.spotify.com/album/60xqp6M0V9taSTnnScMoDR"
       },
@@ -419,6 +403,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Illustrations",
+        "url": "https://open.spotify.com/album/00pFZrH0XRIXJGo86PQSYW"
+      },
+      "artists": [
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 249733,
+      "name": "You Ain't Gotta Worry",
+      "url": "https://open.spotify.com/track/2FPutcjGpvreg2cAOw2X5f"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Southern Delicacy",
         "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
       },
@@ -431,6 +431,26 @@
       "duration_ms": 180795,
       "name": "Take Me Higher",
       "url": "https://open.spotify.com/track/20Qi5xqrPlQXAW7wzn72gG"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "A Few Things",
+        "url": "https://open.spotify.com/album/3WsKR6yPEDVmkB4auGVWwv"
+      },
+      "artists": [
+        {
+          "name": "Guapdad 4000",
+          "url": "https://open.spotify.com/artist/0NcPKaSNIHAM2RfioH9vMT"
+        },
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 201600,
+      "name": "A Few Things",
+      "url": "https://open.spotify.com/track/2OsQEM8BSFHky9SmDgmocL"
     },
     {
       "added_at": null,
@@ -467,26 +487,6 @@
       "duration_ms": 400391,
       "name": "Fall",
       "url": "https://open.spotify.com/track/6INqijEvx76YGUVYYRCyPE"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "A Few Things",
-        "url": "https://open.spotify.com/album/3WsKR6yPEDVmkB4auGVWwv"
-      },
-      "artists": [
-        {
-          "name": "Guapdad 4000",
-          "url": "https://open.spotify.com/artist/0NcPKaSNIHAM2RfioH9vMT"
-        },
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 201600,
-      "name": "A Few Things",
-      "url": "https://open.spotify.com/track/2OsQEM8BSFHky9SmDgmocL"
     },
     {
       "added_at": null,

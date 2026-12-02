@@ -4,7 +4,7 @@
 
 > New videos from your favorite rock & alternative artists.
 
-85 songs - 4 hr 51 min
+88 songs - 5 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | [American Porn](https://open.spotify.com/track/0QE33yF9DCM0rqG5kVCKKA) | [Die Spitz](https://open.spotify.com/artist/0zfZmpHTu0MlkkNr5KHeXE) | [Something To Consume](https://open.spotify.com/album/0FdOJumn3KGRDwCoLTt8CY) | 3:42 | 2026-10-23 |  |
 | [Angel Wings](https://open.spotify.com/track/4TrjpPYCFeBASiz8OVyjc8) | [PRESIDENT](https://open.spotify.com/artist/40nPYop0FOD9Syyu5y4dAU) | [Blood Of Your Empire](https://open.spotify.com/album/4RZYD8Q0pCPCs2cuW4CK4k) | 3:52 | 2026-10-23 |  |
 | [Bang Bang Bang](https://open.spotify.com/track/6fhNTP2BZzR3wri0qh1iKx) | [Lambrini Girls](https://open.spotify.com/artist/6VR4TJ20WGiho2xZWMuuWb) | [Bang Bang Bang](https://open.spotify.com/album/2OQAMmezHYf03fpDoJngrN) | 2:22 | 2026-10-23 |  |
-| [Be Happy](https://open.spotify.com/track/2vQ2jaoKYz6651c4qwjy69) | [Keo](https://open.spotify.com/artist/30FAFv3oKzNR9amC0XfmUA) | [Put A Smile On For Me](https://open.spotify.com/album/3lNBELeJGdsWUJYYtv6aLB) | 3:12 | 2026-10-23 |  |
+| [Be Happy](https://open.spotify.com/track/2vQ2jaoKYz6651c4qwjy69) | [Keo](https://open.spotify.com/artist/30FAFv3oKzNR9amC0XfmUA) | [Put A Smile On For Me](https://open.spotify.com/album/3lNBELeJGdsWUJYYtv6aLB) | 3:12 | 2026-10-23 | 2026-12-02 |
 | [Beaches In Tennessee](https://open.spotify.com/track/20TOJbuP4XyGBEFbwB8Vbm) | [Cage The Elephant](https://open.spotify.com/artist/26T3LtbuGT1Fu9m0eRq5X3) | [Beaches In Tennessee](https://open.spotify.com/album/4AB0To8YbkXhU8VHDdiEDQ) | 3:16 | 2026-10-23 |  |
 | [Better Man](https://open.spotify.com/track/6kNcp1ZJPtDPbzJ6nuaKvx) | [Slow Pulp](https://open.spotify.com/artist/2JFTRDi5v7JtqoouVe1z5D) | [Better Man](https://open.spotify.com/album/3KlipsmFkGdsG0GDZqhuuc) | 3:03 | 2026-10-23 |  |
 | [BIRDS](https://open.spotify.com/track/0kshHISCRGn9MwpkbqafG4) | [Turnstile](https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x) | [NEVER ENOUGH](https://open.spotify.com/album/52yD51X7yDinwlg6tbCtpP) | 2:26 | 2026-10-23 |  |
@@ -27,6 +27,7 @@
 | [Burning Out](https://open.spotify.com/track/7z9fpbJY14C3SkwpwNZGzU) | [The Linda Lindas](https://open.spotify.com/artist/13dTrWNNrnZ3AkgNyQNKP5) | [GOTTA GET OUT](https://open.spotify.com/album/3mzfWcRxRWAstm92UwJ9td) | 3:18 | 2026-10-23 |  |
 | [Call It What You Want](https://open.spotify.com/track/46museEHuxvmYT16wjAEkD) | [Fat Dog](https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe) | [Call It What You Want](https://open.spotify.com/album/0uTweYClqGCcTGFnUoBme9) | 2:50 | 2026-10-23 |  |
 | [Cold](https://open.spotify.com/track/3TaeBT5aGh7qxbxTPoLpf1) | [Dead Poet Society](https://open.spotify.com/artist/31M8EXHYtEqOqVb1X7JRVe) | [Cold](https://open.spotify.com/album/20Tmo6elKHBrSnz6hsuHKz) | 3:23 | 2026-10-23 |  |
+| [Confidant](https://open.spotify.com/track/2PACvwUizEINxJsWzNxtL1) | [Palaye Royale](https://open.spotify.com/artist/0hAd6zwEgt9ILuMDY1prcI) | [Confidant](https://open.spotify.com/album/6ttSnR1qtWvcX5WyGlh2q1) | 3:06 | 2026-12-01 |  |
 | [Cryogen](https://open.spotify.com/track/7vZ9v4c0ft0ro30awMw32V) | [Muse](https://open.spotify.com/artist/12Chz98pHFMPJEknJQMWvI) | [The Wow! Signal](https://open.spotify.com/album/6TObgE5QDLYzA3Exu5vGhS) | 5:01 | 2026-10-23 |  |
 | [Dead Company](https://open.spotify.com/track/01oyX4Sq1w6ZpgeOUHdqsJ) | [Royal Blood](https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15) | [Dead Company](https://open.spotify.com/album/76Ef0MsA8Z7bhBlCQsowir) | 3:19 | 2026-10-23 |  |
 | [Do What’s Right \(Happy\) \(Live\) \- Spotify Live Room](https://open.spotify.com/track/7aFuo1wnHfOKRPhJpjNajO) | [Show Me the Body](https://open.spotify.com/artist/5jh7sgXW2njALiIh0aPXjB) | [Spotify Live Room](https://open.spotify.com/album/0F6WmHuS2Cohk0rnnOv879) | 4:05 | 2026-10-23 |  |
@@ -40,6 +41,7 @@
 | [Giving In](https://open.spotify.com/track/6kefW3Y1dDyrGRiuzhCWqV) | [Sleep Theory](https://open.spotify.com/artist/26eBHxdouBH2KB7P6Oi9HN) | [Giving In](https://open.spotify.com/album/17kdDVpDQpOZUPVQEhA4kN) | 3:27 | 2026-11-14 |  |
 | [Glowing Buzz](https://open.spotify.com/track/0xuXdd6ZbkK678e3DohQAP) | [Girl Tones](https://open.spotify.com/artist/1Tq0nryXkwLARcHDMIZbY6) | [Precious](https://open.spotify.com/album/4qzGA7IumMUT0t33JtebFB) | 2:54 | 2026-11-07 |  |
 | [Hanging Out To Dry](https://open.spotify.com/track/1GZ5KqHOdkU0cZoz1JfQo8) | [Florence Road](https://open.spotify.com/artist/0zzKEeF2bAVKrWeKc9CyJV) | [Spring Forward](https://open.spotify.com/album/61NGKj9SdXHHxDWU8ZsnaS) | 3:32 | 2026-10-23 |  |
+| [Hound](https://open.spotify.com/track/5iBrFAs9no7GJJmKtIUrUr) | [Julien Baker](https://open.spotify.com/artist/12zbUHbPHL5DGuJtiUfsip) | [Hound](https://open.spotify.com/album/3IMaSJPDmxhDDNWPPSh0Il) | 4:41 | 2026-12-01 |  |
 | [Hysteria](https://open.spotify.com/track/0bIpDIXEcFefn9dmKoAxNy) | [Destroy Boys](https://open.spotify.com/artist/7KeN0XX71T4fGysIYLB5J5) | [Hysteria](https://open.spotify.com/album/1C9mEJJHUKBwdujuDpRjdY) | 2:48 | 2026-10-23 |  |
 | [I don’t want to fall in love](https://open.spotify.com/track/3U4RHTgysqhks5sNrvs1Tc) | [Amira Elfeky](https://open.spotify.com/artist/6Z4kwq0LOaYQW2CqudoOIk) | [It was only a dream](https://open.spotify.com/album/22DbAhXhwLN1Q4xkA047OC) | 3:22 | 2026-11-14 |  |
 | [I Kinda Like That](https://open.spotify.com/track/0d1VAPSDzDRZMNIndiC2x2) | [The Paradox](https://open.spotify.com/artist/6GhcI55xfZf5vqmmNqYzxW) | [I Kinda Like That](https://open.spotify.com/album/1JAdAgj3z46aOZl5KHk56x) | 2:39 | 2026-10-23 |  |
@@ -65,14 +67,15 @@
 | [Push the River](https://open.spotify.com/track/0HffjoYID4kfTPHwPcVNvR) | [Alexisonfire](https://open.spotify.com/artist/53RsXctnNmj9oKXvcbvzI2) | [Push the River](https://open.spotify.com/album/3vhapgOEEpYTHTitvs2Nsx) | 4:47 | 2026-11-14 |  |
 | [Roar Of The Heliac Goat](https://open.spotify.com/track/4hjBehyyL8JPQJ0LiYOHnl) | [mercury](https://open.spotify.com/artist/0MaDtBu4Hw0qLH95poDSCk) | [Roar Of The Heliac Goat](https://open.spotify.com/album/58bNzzNI4WXtLym3d8Nup5) | 4:36 | 2026-10-23 |  |
 | [Saw You Stand](https://open.spotify.com/track/5bfBYLi32nYvrKbtPi78ek) | [Greta Van Fleet](https://open.spotify.com/artist/4NpFxQe2UvRCAjto3JqlSl) | [Saw You Stand](https://open.spotify.com/album/0nJNVpLzyGyYcS7Qz0qkQT) | 4:49 | 2026-10-23 |  |
-| [Shut Out](https://open.spotify.com/track/5zGTcOcS7yjmJlZi47XiGU) | [Porch Light](https://open.spotify.com/artist/71gxkPYviG8kwEzEZGM1FH) | [Hush](https://open.spotify.com/album/0eNoVhh3gT8bc67J72EQLF) | 3:57 | 2026-10-23 |  |
+| [Shadows](https://open.spotify.com/track/3SRU8EXHgzr7ZdGTqDSqsg) | [bby](https://open.spotify.com/artist/04PoYcw0Zcevr7MQC0kzUM) | [2](https://open.spotify.com/album/0OV2Oh9w52VScvy99guYWk) | 3:58 | 2026-12-01 |  |
+| [Shut Out](https://open.spotify.com/track/5zGTcOcS7yjmJlZi47XiGU) | [Porch Light](https://open.spotify.com/artist/71gxkPYviG8kwEzEZGM1FH) | [Hush](https://open.spotify.com/album/0eNoVhh3gT8bc67J72EQLF) | 3:57 | 2026-10-23 | 2026-12-02 |
 | [Sit With](https://open.spotify.com/track/7gAaTedliEH4NFFjvqpA5H) | [HEADSEND](https://open.spotify.com/artist/3Q9ixqkrzaQW2lFDSe8il1) | [A Delicate Balance](https://open.spotify.com/album/1GfBEGAufhyuYh0f79vuvP) | 4:38 | 2026-11-07 |  |
 | [Smoking In Bed](https://open.spotify.com/track/71JHNo27wn8FhFnJsWgy4E) | [The Bends](https://open.spotify.com/artist/2xBejdNon0VS3Egq8he7sb) | [Smoking In Bed](https://open.spotify.com/album/54Y3v3gyEaQNTTAcV2M0HJ) | 3:24 | 2026-10-23 |  |
 | [SO COOL](https://open.spotify.com/track/7B8EdW5nswmkMLZmjhCHnn) | [Stand Atlantic](https://open.spotify.com/artist/1W2Fv4YUnjC8hx2qQd6fGh) | [GODBREATH](https://open.spotify.com/album/3g7lwQp0XcwYQve5ECItKt) | 2:22 | 2026-10-23 |  |
 | [Someone Out There Loves You \- Live from Hoboken](https://open.spotify.com/track/0FlbG2EqlvXmFLyPAD0wGC) | [My Chemical Romance](https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb) | [The Black Parade \(20th Anniversary Deluxe Edition\)](https://open.spotify.com/album/4M2QW8nne81nwIX7pBCk2U) | 3:28 | 2026-10-23 |  |
-| [Sweet Escape](https://open.spotify.com/track/3TIcdBMwO0edjegqERapnm) | [Return to Dust](https://open.spotify.com/artist/53Hm23U3dtaHeB5Oy6GbaS) | [Sweet Escape](https://open.spotify.com/album/3eHChYoYd4IKPDnflk5fWo) | 3:11 | 2026-10-23 |  |
+| [Sweet Escape](https://open.spotify.com/track/3TIcdBMwO0edjegqERapnm) | [Return to Dust](https://open.spotify.com/artist/53Hm23U3dtaHeB5Oy6GbaS) | [Sweet Escape](https://open.spotify.com/album/3eHChYoYd4IKPDnflk5fWo) | 3:11 | 2026-10-23 | 2026-12-02 |
 | [The Fountain](https://open.spotify.com/track/0HnLhPc4Vdg2HS1p6fJblv) | [DIIV](https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd) | [The Fountain](https://open.spotify.com/album/5c0apRbvlzHy0JCWSk7x6E) | 3:25 | 2026-10-23 |  |
-| [THE GOLDEN RECORD](https://open.spotify.com/track/45pjyoIrCWOxambo6btVBf) | [ivri](https://open.spotify.com/artist/5EjK7aUvQ9LMNqc2zXiWLS) | [evidence of you](https://open.spotify.com/album/52vE1yVOpSlZFxQy3k3DvC) | 4:15 | 2026-10-23 |  |
+| [THE GOLDEN RECORD](https://open.spotify.com/track/45pjyoIrCWOxambo6btVBf) | [ivri](https://open.spotify.com/artist/5EjK7aUvQ9LMNqc2zXiWLS) | [evidence of you](https://open.spotify.com/album/52vE1yVOpSlZFxQy3k3DvC) | 4:15 | 2026-10-23 | 2026-12-02 |
 | [The Greatest Show On Earth](https://open.spotify.com/track/1nuMwM4FenyuzMbcmx6Lxk) | [U2](https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ) | [The Greatest Show On Earth](https://open.spotify.com/album/1QUyNWLkJ8tEaYuxBCagCb) | 5:34 | 2026-10-23 |  |
 | [time loop at hot slit](https://open.spotify.com/track/6c8pSAIdGhJhYipnjY2dQb) | [PISS](https://open.spotify.com/artist/1nGBerMI4y0SI6fZk97uYf) | [time loop at hot slit](https://open.spotify.com/album/6pTyAyVoNqlOIEmDRPcgsZ) | 1:56 | 2026-10-23 |  |
 | [To Whom It May Concern](https://open.spotify.com/track/5RnRyDM0I6IGh09cGIAZFh) | [A Perfect Circle](https://open.spotify.com/artist/4DFhHyjvGYa9wxdHUjtDkc) | [To Whom It May Concern](https://open.spotify.com/album/5BPkjNSFiYFf07MQLi8Y9W) | 3:52 | 2026-10-23 |  |

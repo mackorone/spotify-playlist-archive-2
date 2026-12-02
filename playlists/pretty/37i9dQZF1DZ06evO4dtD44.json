@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 64410,
+  "num_followers": 64419,
   "original_name": "This Is Jo\u00e3o Gilberto",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAADt2jUngB4LZxI7n/65mvwm",
+  "snapshot_id": "awy8gAAAAABb10AvS8AlX/nkSlIH0B1R",
   "tracks": [
     {
       "added_at": null,
@@ -355,22 +355,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Amoroso",
-        "url": "https://open.spotify.com/album/2SQ2YrWlVLAZ05jogsM5bH"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 249960,
-      "name": "'S Wonderful",
-      "url": "https://open.spotify.com/track/3lSpczrXGWy6Bzc28KGHhE"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "O Amor, O Sorriso e a Flor (Ultimate Mix)",
         "url": "https://open.spotify.com/album/31wFbkHhgPP1c8S3wYx7it"
       },
@@ -383,6 +367,22 @@
       "duration_ms": 106110,
       "name": "Medita\u00e7\u00e3o - Ultimate Mix",
       "url": "https://open.spotify.com/track/0mdesrM7UZZuDAu8RjBkMy"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Amoroso",
+        "url": "https://open.spotify.com/album/2SQ2YrWlVLAZ05jogsM5bH"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "duration_ms": 249960,
+      "name": "'S Wonderful",
+      "url": "https://open.spotify.com/track/3lSpczrXGWy6Bzc28KGHhE"
     },
     {
       "added_at": null,
@@ -484,9 +484,9 @@
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
         }
       ],
-      "duration_ms": 259200,
-      "name": "Triste",
-      "url": "https://open.spotify.com/track/7gYM9I0k3OTAh2RHlspaxN"
+      "duration_ms": 526200,
+      "name": "Besame Mucho",
+      "url": "https://open.spotify.com/track/2yEpIibskkd64N9l5NsuJC"
     },
     {
       "added_at": null,
@@ -560,9 +560,9 @@
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
         }
       ],
-      "duration_ms": 526200,
-      "name": "Besame Mucho",
-      "url": "https://open.spotify.com/track/2yEpIibskkd64N9l5NsuJC"
+      "duration_ms": 259200,
+      "name": "Triste",
+      "url": "https://open.spotify.com/track/7gYM9I0k3OTAh2RHlspaxN"
     },
     {
       "added_at": null,
@@ -867,6 +867,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Chega de saudade by Jo\u00e3o Gilberto",
+        "url": "https://open.spotify.com/album/0qiXOkJRFqDLFppLNobKPG"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "duration_ms": 126573,
+      "name": "Brigas Nunca Mais",
+      "url": "https://open.spotify.com/track/2e7rOjqAJYTJ12BN4uk53L"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Jo\u00e3o Voz E Viol\u00e3o",
         "url": "https://open.spotify.com/album/19cy0SZ66hIGL7Ko5UaURX"
       },
@@ -899,22 +915,6 @@
       "duration_ms": 171253,
       "name": "Um Abraco No Bonfa - Live At Carnegie Hall/1964",
       "url": "https://open.spotify.com/track/7liJC6YxpvOly4zq6X5JJg"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Chega de saudade by Jo\u00e3o Gilberto",
-        "url": "https://open.spotify.com/album/0qiXOkJRFqDLFppLNobKPG"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 126573,
-      "name": "Brigas Nunca Mais",
-      "url": "https://open.spotify.com/track/2e7rOjqAJYTJ12BN4uk53L"
     },
     {
       "added_at": null,

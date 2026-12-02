@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX07Bg0Q5GozA.md) - [plain]
 
 > New music off the beaten track\. Cover: Dixon, Trikk
 
-[Spotify](https://open.spotify.com/user/spotify) - 437,705 likes - 75 songs - 4 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 437,657 likes - 75 songs - 4 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX07Bg0Q5GozA.md) - [plain]
 | 74 | [Your Lovin'](https://open.spotify.com/track/1CzwbuxixZXvQjfvNqsK8d) | [Tonique & Man](https://open.spotify.com/artist/42vNl6qfOzdJe4oiTPONpq), [Jean Tonique](https://open.spotify.com/artist/6BVLQfvzlvlNZ43WjbFgbI), [Mi Man](https://open.spotify.com/artist/2Jj0VBATkPlLpZ37IxUiA7) | [Your Lovin'](https://open.spotify.com/album/2IBfTB4yaFwniF9lzIm1be) | 3:27 |
 | 75 | [Rayon](https://open.spotify.com/track/2weT26RNcHVHWcLiIpsk4l) | [LA Priest](https://open.spotify.com/artist/2JYMUWD8r1jFFjD1V3WcCX) | [Rayon](https://open.spotify.com/album/62d0c6tLm8P9EPRw2XBe2C) | 4:23 |
 
-Snapshot ID: `AAAAAEanQIna3Gjiw+IixZQwmRc59x/F`
+Snapshot ID: `AAAAANwtf/DbVtzSYwhkUJFXc5+myuGL`

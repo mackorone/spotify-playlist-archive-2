@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbbEu9bFtnTl.md) - [plain]
 
 > no c k poner xd  👾 Saramalacara en portada
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,982 likes - 99 songs - 4 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,012 likes - 99 songs - 4 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbbEu9bFtnTl.md) - [plain]
 | 20 | [CONGELADO](https://open.spotify.com/track/0aJRbbQgKMZg9HO7V7Vj6w) | [katsu energy](https://open.spotify.com/artist/1RoI58gNaq35wexcKAMnUQ), [Kusuomario](https://open.spotify.com/artist/2tt8YLhRQoHy89FMDwqg1o) | [CONGELADO](https://open.spotify.com/album/0kQqlWcacdLs5hnqTwhrPh) | 2:34 |
 | 21 | [WAKE UP!](https://open.spotify.com/track/3zZmzw7QWPydq7yrntzpyH) | [KyozeH](https://open.spotify.com/artist/258O12vApWppL528cs0gQf), [Sicdoll](https://open.spotify.com/artist/0yjUvq99vHm9H0XkGJ4efX) | [WAKE UP!](https://open.spotify.com/album/3ly4gGcAgTLHqH3NnZ5jaI) | 2:07 |
 | 22 | [techno s3x!](https://open.spotify.com/track/3TWPapEzNeVlkPqCIMDxpe) | [RIXXIA](https://open.spotify.com/artist/3hYqpAsKi9wuhkkFNwdihn) | [techno s3x!](https://open.spotify.com/album/2PVldRuU7VY5l29EHD4FBc) | 2:25 |
-| 23 | [Lo Ke Quieras☆⌒\(>。<\)](https://open.spotify.com/track/3kOn95SB1ZIu82XXsWcyI3) | [Abnerxd](https://open.spotify.com/artist/38DNB5yq30k6tcxmDNDMGd), [Ab1xd.mp3](https://open.spotify.com/artist/5figENKgII1lqutHDUpkgS), [xXGamerXx](https://open.spotify.com/artist/6gnRIDoZzLxv9NsB814zWe), [ChrizKnow](https://open.spotify.com/artist/02XUOW2fvxvmfmyzWKVVb5) | [Lo Ke Quieras☆⌒\(>。<\)](https://open.spotify.com/album/1gixQctYpTMk3XJhvM7wxR) | 1:42 |
+| 23 | [Lo Ke Quieras☆⌒\(>。<\)](https://open.spotify.com/track/3kOn95SB1ZIu82XXsWcyI3) | [Abnerxd](https://open.spotify.com/artist/38DNB5yq30k6tcxmDNDMGd), [xXGamerXx](https://open.spotify.com/artist/6gnRIDoZzLxv9NsB814zWe), [Ab1xd.mp3](https://open.spotify.com/artist/5figENKgII1lqutHDUpkgS) | [Lo Ke Quieras☆⌒\(>。<\)](https://open.spotify.com/album/1gixQctYpTMk3XJhvM7wxR) | 1:42 |
 | 24 | [Solo](https://open.spotify.com/track/4ylOUDujBJOFfBBmvQhNrA) | [Cuauh](https://open.spotify.com/artist/3nVY2YFUkLFklG2qTfbPVc) | [Solo](https://open.spotify.com/album/464WAWkRuvLH82ty8qAglt) | 2:48 |
 | 25 | [desesperadaaa \(,,>﹏<,,\)](https://open.spotify.com/track/1DaIskSxkg3zNjot7iBUri) | [Linxes](https://open.spotify.com/artist/6dk5stiRd8YEY9knhBEUhx) | [desesperadaaa \(,,>﹏<,,\)](https://open.spotify.com/album/4rpxTW8bSF75MPfTHb4Z6r) | 3:48 |
 | 26 | [=ñ..ñ=](https://open.spotify.com/track/0mRTyTls6O4MSAsUktsKCM) | [Deser](https://open.spotify.com/artist/5QREXPJFppI5PzfpVb8Rny) | [=ñ..ñ=](https://open.spotify.com/album/1ZHkZzSBzeJICTpsB5GTvg) | 2:38 |
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbbEu9bFtnTl.md) - [plain]
 | 98 | [Muero de Fiesta Este Finde](https://open.spotify.com/track/7vUZ4l9XWZLlYdkaRw5kXh) | [Duki](https://open.spotify.com/artist/1bAftSH8umNcGZ0uyV7LMg), [CA7RIEL](https://open.spotify.com/artist/348pk4o3EhKmsSahzuClSf) | [Desde el Fin del Mundo](https://open.spotify.com/album/3MKQjYpaES80tFP7Qo2zH0) | 3:13 |
 | 99 | [Más Feliz](https://open.spotify.com/track/4WzZeR4d8mhRsaiNQVXHnt) | [Saramalacara](https://open.spotify.com/artist/3QchzUOTSCKWmaRGEEiuir) | [Heráldica](https://open.spotify.com/album/1llfWsTfOoTmG3vK0cdyNr) | 2:59 |
 
-Snapshot ID: `AAAAAKqhSu/xNo8W0PA1O7FfWYBJnGXF`
+Snapshot ID: `AAAAAEJE3d+yF+lC3clvnhP0MBzJHB19`

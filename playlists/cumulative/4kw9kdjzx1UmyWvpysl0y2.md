@@ -4,7 +4,7 @@
 
 > Brand new music from Monstercat, all in one place.
 
-1,348 songs - 3 day 2 hr 39 min
+1,349 songs - 3 day 2 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -469,6 +469,7 @@
 | [Free](https://open.spotify.com/track/2fI8duj2PRrFtBjuZ56Ukz) | [ARMNHMR](https://open.spotify.com/artist/0P2bZXPyjHYRW4guHVAFl1), [LOCKBOX](https://open.spotify.com/artist/4yqp9NiO7zJLy1eHzb54Ro), [Sara Benyo](https://open.spotify.com/artist/6jJS6oEAQ78VJ7RhG3KS4M), [Gabriel Eli](https://open.spotify.com/artist/6Ro6AlBLndB1ttsLAOZP6h) | [Free](https://open.spotify.com/album/7sVd8b6lVLOWfshRtXqvTX) | 2:47 | 2025-09-04 | 2025-11-28 |
 | [Free Your Mind](https://open.spotify.com/track/5gKnbJH2bfDdvSZNK0I3Qe) | [Freaks & Geeks](https://open.spotify.com/artist/6Qcn4TflUyLRoA6w44IQSU) | [Free Your Mind](https://open.spotify.com/album/3zbBA8vdwChCma3CB36bVz) | 3:46 | 2026-10-02 |  |
 | [Frequency Fusion](https://open.spotify.com/track/5VeCxkNBNIp5wwHk6XkQY2) | [VESK GREEN](https://open.spotify.com/artist/4D6SwsmIOKAcd2sMavDqxo) | [Frequency Fusion](https://open.spotify.com/album/4gKmRkOzbynrohmMZQOkwl) | 2:47 | 2023-09-01 | 2023-12-14 |
+| [FRESH \(BALLS\)](https://open.spotify.com/track/56kZWabmrZFJV0G4oWo4BE) | [Tokyo Machine](https://open.spotify.com/artist/3bwENxqj9nhaAI3fsAwmv9) | [FRESH \(BALLS\)](https://open.spotify.com/album/3LtC82tTIUy80HSgtzuW6C) | 3:03 | 2026-12-02 |  |
 | [FULL ASSAULT](https://open.spotify.com/track/3cfaX2K9Jv3Aj8joDU1Iz0) | [Varien](https://open.spotify.com/artist/2g1JSu9UfRcQQYb3b03Km7), [Psylla](https://open.spotify.com/artist/0glz26CRdAXpDqL31326C8), [JACKIE EXTREME](https://open.spotify.com/artist/3lTxQgwx9i1S3u0UoZHCRr) | [FULL ASSAULT / ALL THAT U WANT](https://open.spotify.com/album/377f6e2rHXRuE09ksYvWhS) | 2:44 | 2022-09-29 | 2022-12-02 |
 | [Full Speed](https://open.spotify.com/track/22efJ20TrKDfYaawh85fNj) | [Topi](https://open.spotify.com/artist/6WP0h3qR0awvIWPMvE72F8), [hayve](https://open.spotify.com/artist/6HT10ZbNJFIRYirBe3PTxs) | [Full Speed](https://open.spotify.com/album/6Uy49ZyfFwVoV6sFM9eiHh) | 2:53 | 2023-07-31 | 2023-12-14 |
 | [Funk Machine](https://open.spotify.com/track/7eqYmCSmDl2UqcLfGJZegj) | [Higgo](https://open.spotify.com/artist/0f1qSxprIDtLaJfIaEJb64) | [Funk Machine](https://open.spotify.com/album/4eJxnNlmXqUHzltXMWJ67K) | 2:55 | 2025-10-09 | 2026-01-15 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1PgTwYgvl4t.md) - [plain]
 
 > Get served with the best Nigerian worship songs\. Cover: Minister GUC
 
-[Spotify](https://open.spotify.com/user/spotify) - 136,576 likes - 100 songs - 15 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 136,740 likes - 100 songs - 15 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1PgTwYgvl4t.md) - [plain]
 | 99 | [Unseen](https://open.spotify.com/track/7t9P8auS1hqsQWEMT2watl) | [Heart of God Church](https://open.spotify.com/artist/2FfsXXadtqUpYzJFEZR5dN), [Daniel Goh](https://open.spotify.com/artist/4CdYgcqqyJDghd3WgXra5z), [Folabi Nuel](https://open.spotify.com/artist/0zBTbtoYVNCJmbN3MWHcRe), [Joshua Artono](https://open.spotify.com/artist/2CsQjrxOjnKlQlJ0zBOyuG) | [Unseen](https://open.spotify.com/album/01422x7wGqTnEt5epX6G7E) | 5:27 |
 | 100 | [Empty](https://open.spotify.com/track/6pxVg4hiauSl9KgLmEZ4qw) | [David Dam](https://open.spotify.com/artist/1vNw15c6UztXmCZTCwTPdc) | [SEASONS](https://open.spotify.com/album/1BmP4YuPhP9LlLywQBVHLy) | 5:06 |
 
-Snapshot ID: `AAAAACtp2xsxnfNuINy6+nvzqc2AM/WB`
+Snapshot ID: `AAAAADt64Pk4tT2XUmbDRoYPWu91r9ym`

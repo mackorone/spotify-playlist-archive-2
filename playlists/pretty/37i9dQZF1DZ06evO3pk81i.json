@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 10863,
+  "num_followers": 10875,
   "original_name": "This Is Los Primos del Este",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAADjA7BjtiOMhvAQA69UuzC7",
+  "snapshot_id": "awy8gAAAAAA2jl3t9s2uONhfLuwoZLOH",
   "tracks": [
     {
       "added_at": null,
@@ -190,15 +190,11 @@
         {
           "name": "Los Primos del Este",
           "url": "https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo"
-        },
-        {
-          "name": "El Padrinito Toys",
-          "url": "https://open.spotify.com/artist/04mzq9GH08zOBRdV2gzmXm"
         }
       ],
-      "duration_ms": 149457,
-      "name": "CHEYENNE",
-      "url": "https://open.spotify.com/track/716faZsCF8J3qHpkIsB8DX"
+      "duration_ms": 172322,
+      "name": "HOY",
+      "url": "https://open.spotify.com/track/5Lik2PinuEVEcHEwCDGlkC"
     },
     {
       "added_at": null,
@@ -266,11 +262,15 @@
         {
           "name": "Los Primos del Este",
           "url": "https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo"
+        },
+        {
+          "name": "El Padrinito Toys",
+          "url": "https://open.spotify.com/artist/04mzq9GH08zOBRdV2gzmXm"
         }
       ],
-      "duration_ms": 172322,
-      "name": "HOY",
-      "url": "https://open.spotify.com/track/5Lik2PinuEVEcHEwCDGlkC"
+      "duration_ms": 149457,
+      "name": "CHEYENNE",
+      "url": "https://open.spotify.com/track/716faZsCF8J3qHpkIsB8DX"
     },
     {
       "added_at": null,

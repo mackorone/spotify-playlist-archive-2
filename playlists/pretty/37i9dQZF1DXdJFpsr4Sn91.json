@@ -1,12 +1,12 @@
 {
   "description": "Nousussa olevat hitit. \ud83c\udf2a\ufe0f ",
-  "num_followers": 59233,
+  "num_followers": 59223,
   "original_name": "Nousussa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPIfNu/LbMwy7QHiVGlm0r4tLj0s",
+  "snapshot_id": "AAAAAGr9gPGtZWJHCfmaoMPBoY6n5UNI",
   "tracks": [
     {
       "added_at": "2026-11-26 22:00:20",
@@ -851,22 +851,6 @@
     {
       "added_at": "2026-11-26 22:00:20",
       "album": {
-        "name": "Ep\u00e4luotettava kertoja",
-        "url": "https://open.spotify.com/album/30YMu7mvj6yBP5w2VMkqGz"
-      },
-      "artists": [
-        {
-          "name": "Lilja Lund\u00e9n",
-          "url": "https://open.spotify.com/artist/0wNcJZGfhunx6ws14pNya1"
-        }
-      ],
-      "duration_ms": 191373,
-      "name": "Kaurism\u00e4ki",
-      "url": "https://open.spotify.com/track/5Y4H1CSghOI3oi4a0hOY90"
-    },
-    {
-      "added_at": "2026-11-26 22:00:20",
-      "album": {
         "name": "V\u00e4rit",
         "url": "https://open.spotify.com/album/2lihJzuMtlNJASqgaIKFRA"
       },
@@ -879,6 +863,22 @@
       "duration_ms": 169846,
       "name": "V\u00e4rit",
       "url": "https://open.spotify.com/track/0wvcMn4YYcmdAzvcvJkRZQ"
+    },
+    {
+      "added_at": "2026-11-26 22:00:20",
+      "album": {
+        "name": "Ep\u00e4luotettava kertoja",
+        "url": "https://open.spotify.com/album/30YMu7mvj6yBP5w2VMkqGz"
+      },
+      "artists": [
+        {
+          "name": "Lilja Lund\u00e9n",
+          "url": "https://open.spotify.com/artist/0wNcJZGfhunx6ws14pNya1"
+        }
+      ],
+      "duration_ms": 191373,
+      "name": "Kaurism\u00e4ki",
+      "url": "https://open.spotify.com/track/5Y4H1CSghOI3oi4a0hOY90"
     }
   ],
   "unique_name": "Nousussa",

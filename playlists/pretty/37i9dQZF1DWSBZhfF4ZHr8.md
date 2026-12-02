@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSBZhfF4ZHr8.md) - [plain]
 
 > Les meilleures nouveautés de la variété française avec Marine.
 
-[Spotify](https://open.spotify.com/user/spotify) - 287,229 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 287,236 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSBZhfF4ZHr8.md) - [plain]
 | 49 | [Être moi \(déguisé·e en fleur\)](https://open.spotify.com/track/2ctJxIV3dpToTzoJvgPiNW) | [MPL](https://open.spotify.com/artist/7pcG7za39JaUHalwqiuCt9) | [Être moi \(déguisé·e en fleur\)](https://open.spotify.com/album/3M9PFUZ8HhWoZeR0YGO02s) | 3:09 |
 | 50 | [Si loin](https://open.spotify.com/track/60dkenskdn3vriPM9JNtz8) | [Achile](https://open.spotify.com/artist/21KPPMcnfzFYt3yseua9Nl) | [Vivement les vacances \(Deluxe\)](https://open.spotify.com/album/4i1J4AyGI3W887L2pBymSZ) | 2:29 |
 
-Snapshot ID: `AAAAAKtgVxnRv4A0Iz6Wt+tX0rRK+n7M`
+Snapshot ID: `AAAAACkSBSiq5zKXHPurYx6JFQ3Ja1bd`

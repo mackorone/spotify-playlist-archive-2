@@ -1,12 +1,12 @@
 {
   "description": "Journey through the sounds of South African Jazz. Cover: Saul Madiope",
-  "num_followers": 14981,
+  "num_followers": 14985,
   "original_name": "Jazz NEXT",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOJ1XzhgTiOD8KxFFifYJwea7nNC",
+  "snapshot_id": "AAAAAH9a6vefZp3CIVrWZHE+7chyakAi",
   "tracks": [
     {
       "added_at": "2026-11-27 08:57:45",
@@ -619,6 +619,22 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
+        "name": "Common Ground",
+        "url": "https://open.spotify.com/album/0CxcBTRqAXosN7Ux6aNqAw"
+      },
+      "artists": [
+        {
+          "name": "Kujenga",
+          "url": "https://open.spotify.com/artist/46zBMWkU58KyXCD5WuS3ha"
+        }
+      ],
+      "duration_ms": 398891,
+      "name": "Inveterate",
+      "url": "https://open.spotify.com/track/3rADL2yuY67rUBUs5o2Zib"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
         "name": "Come Home (feat. Filah Lah Lah)",
         "url": "https://open.spotify.com/album/4aotwHazC1DeazuX3hmLIW"
       },
@@ -635,22 +651,6 @@
       "duration_ms": 366048,
       "name": "Come Home (feat. Filah Lah Lah)",
       "url": "https://open.spotify.com/track/6vMe5lYrd4xHK10r2kJCto"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
-        "name": "Common Ground",
-        "url": "https://open.spotify.com/album/0CxcBTRqAXosN7Ux6aNqAw"
-      },
-      "artists": [
-        {
-          "name": "Kujenga",
-          "url": "https://open.spotify.com/artist/46zBMWkU58KyXCD5WuS3ha"
-        }
-      ],
-      "duration_ms": 398891,
-      "name": "Inveterate",
-      "url": "https://open.spotify.com/track/3rADL2yuY67rUBUs5o2Zib"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -711,22 +711,6 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "H.O.P.E (Holding On to Positive Expectations)",
-        "url": "https://open.spotify.com/album/0hbHnPzMH1eesjHzByYvSF"
-      },
-      "artists": [
-        {
-          "name": "Ofentse Moses Sebula",
-          "url": "https://open.spotify.com/artist/0raJ8N8Li4aGwfYveT9I2E"
-        }
-      ],
-      "duration_ms": 365000,
-      "name": "H.O.P.E",
-      "url": "https://open.spotify.com/track/0R15zq6ZETyMiu1bG2lf3a"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
         "name": "Ransome",
         "url": "https://open.spotify.com/album/1OVSlDC8KEWjuB7kpI2zHl"
       },
@@ -739,6 +723,22 @@
       "duration_ms": 322073,
       "name": "Ransome, Pt. 1",
       "url": "https://open.spotify.com/track/6Qq0U6mp8ziiObrYHiVFwU"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "H.O.P.E (Holding On to Positive Expectations)",
+        "url": "https://open.spotify.com/album/0hbHnPzMH1eesjHzByYvSF"
+      },
+      "artists": [
+        {
+          "name": "Ofentse Moses Sebula",
+          "url": "https://open.spotify.com/artist/0raJ8N8Li4aGwfYveT9I2E"
+        }
+      ],
+      "duration_ms": 365000,
+      "name": "H.O.P.E",
+      "url": "https://open.spotify.com/track/0R15zq6ZETyMiu1bG2lf3a"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -767,6 +767,22 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
+        "name": "Our People",
+        "url": "https://open.spotify.com/album/2wyTG0UqnHXTJ4FffxJ9PS"
+      },
+      "artists": [
+        {
+          "name": "NLite.",
+          "url": "https://open.spotify.com/artist/1LtjSJhBTIHe7auEuEg7VZ"
+        }
+      ],
+      "duration_ms": 199480,
+      "name": "Our People",
+      "url": "https://open.spotify.com/track/4knK9nXhnH4k01cVOo33jj"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
         "name": "Rain",
         "url": "https://open.spotify.com/album/3s5eLz0oFuLKU6O0lo3mBH"
       },
@@ -791,18 +807,18 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "geza",
-        "url": "https://open.spotify.com/album/35azJIrFdyKbviBqU57vhi"
+        "name": "Let The Sky Open Under Your Feet",
+        "url": "https://open.spotify.com/album/5KbTt2xYPBeZXvChMbMwec"
       },
       "artists": [
         {
-          "name": "vuyo viwe",
-          "url": "https://open.spotify.com/artist/0izMndRrjUpSI7mig8yIBj"
+          "name": "Skyjack",
+          "url": "https://open.spotify.com/artist/6gSBRCbcqIIaD7slbHymwa"
         }
       ],
-      "duration_ms": 429019,
-      "name": "geza",
-      "url": "https://open.spotify.com/track/4dD6lOcZUNi4M6yA6iUivs"
+      "duration_ms": 395213,
+      "name": "Let The Sky Open Under Your Feet",
+      "url": "https://open.spotify.com/track/2Pe4C7EbOhkb2ELEGsLfDc"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -823,34 +839,18 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "Our People",
-        "url": "https://open.spotify.com/album/2wyTG0UqnHXTJ4FffxJ9PS"
+        "name": "geza",
+        "url": "https://open.spotify.com/album/35azJIrFdyKbviBqU57vhi"
       },
       "artists": [
         {
-          "name": "NLite.",
-          "url": "https://open.spotify.com/artist/1LtjSJhBTIHe7auEuEg7VZ"
+          "name": "vuyo viwe",
+          "url": "https://open.spotify.com/artist/0izMndRrjUpSI7mig8yIBj"
         }
       ],
-      "duration_ms": 199480,
-      "name": "Our People",
-      "url": "https://open.spotify.com/track/4knK9nXhnH4k01cVOo33jj"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
-        "name": "Let The Sky Open Under Your Feet",
-        "url": "https://open.spotify.com/album/5KbTt2xYPBeZXvChMbMwec"
-      },
-      "artists": [
-        {
-          "name": "Skyjack",
-          "url": "https://open.spotify.com/artist/6gSBRCbcqIIaD7slbHymwa"
-        }
-      ],
-      "duration_ms": 395213,
-      "name": "Let The Sky Open Under Your Feet",
-      "url": "https://open.spotify.com/track/2Pe4C7EbOhkb2ELEGsLfDc"
+      "duration_ms": 429019,
+      "name": "geza",
+      "url": "https://open.spotify.com/track/4dD6lOcZUNi4M6yA6iUivs"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -907,26 +907,26 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "One",
-        "url": "https://open.spotify.com/album/7EtFs3HiEq0a0hTd9ClMbx"
+        "name": "Water from an Ancient Well",
+        "url": "https://open.spotify.com/album/1uv54Z6J6BygVGHWYzFHN0"
       },
       "artists": [
         {
-          "name": "Modise Sekgothe",
-          "url": "https://open.spotify.com/artist/19xYGHhFoNER9GR8sgUpo4"
+          "name": "Abdullah Ibrahim",
+          "url": "https://open.spotify.com/artist/39mb0I6tdTcCXkeigvzxOJ"
         },
         {
-          "name": "Siya Makuzeni",
-          "url": "https://open.spotify.com/artist/6v9uhvfn5BnIsBCKf4Mq8k"
+          "name": "Noah Jackson",
+          "url": "https://open.spotify.com/artist/5n3YSxzEv2ZTuEpCNAsUDe"
         },
         {
-          "name": "Shane Cooper",
-          "url": "https://open.spotify.com/artist/49JnjDWq7kySXbzplQsnhN"
+          "name": "Cleave Guyton Jr.",
+          "url": "https://open.spotify.com/artist/705SGaMmdej3DZJ8cJdMLC"
         }
       ],
-      "duration_ms": 310961,
-      "name": "One",
-      "url": "https://open.spotify.com/track/4kytiTENCQoF0Rhnqy0PHm"
+      "duration_ms": 244278,
+      "name": "Water from an Ancient Well - Single Edit",
+      "url": "https://open.spotify.com/track/3Bvd6K9tTXq51kJxtL9sbj"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -963,6 +963,30 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
+        "name": "One",
+        "url": "https://open.spotify.com/album/7EtFs3HiEq0a0hTd9ClMbx"
+      },
+      "artists": [
+        {
+          "name": "Modise Sekgothe",
+          "url": "https://open.spotify.com/artist/19xYGHhFoNER9GR8sgUpo4"
+        },
+        {
+          "name": "Siya Makuzeni",
+          "url": "https://open.spotify.com/artist/6v9uhvfn5BnIsBCKf4Mq8k"
+        },
+        {
+          "name": "Shane Cooper",
+          "url": "https://open.spotify.com/artist/49JnjDWq7kySXbzplQsnhN"
+        }
+      ],
+      "duration_ms": 310961,
+      "name": "One",
+      "url": "https://open.spotify.com/track/4kytiTENCQoF0Rhnqy0PHm"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
         "name": "ZINZA",
         "url": "https://open.spotify.com/album/7zGVonHUJ4gCvcFNrol6qv"
       },
@@ -983,30 +1007,6 @@
       "duration_ms": 298400,
       "name": "Sombhuluka",
       "url": "https://open.spotify.com/track/48jlBxbv2YX3l29ivsYn8t"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
-        "name": "Water from an Ancient Well",
-        "url": "https://open.spotify.com/album/1uv54Z6J6BygVGHWYzFHN0"
-      },
-      "artists": [
-        {
-          "name": "Abdullah Ibrahim",
-          "url": "https://open.spotify.com/artist/39mb0I6tdTcCXkeigvzxOJ"
-        },
-        {
-          "name": "Noah Jackson",
-          "url": "https://open.spotify.com/artist/5n3YSxzEv2ZTuEpCNAsUDe"
-        },
-        {
-          "name": "Cleave Guyton Jr.",
-          "url": "https://open.spotify.com/artist/705SGaMmdej3DZJ8cJdMLC"
-        }
-      ],
-      "duration_ms": 244278,
-      "name": "Water from an Ancient Well - Single Edit",
-      "url": "https://open.spotify.com/track/3Bvd6K9tTXq51kJxtL9sbj"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -1083,22 +1083,18 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "ZINZA",
-        "url": "https://open.spotify.com/album/7zGVonHUJ4gCvcFNrol6qv"
+        "name": "Modeh Ani",
+        "url": "https://open.spotify.com/album/1CqHrW7AbDQhEfhc8JRTDx"
       },
       "artists": [
         {
-          "name": "BandaBanda",
-          "url": "https://open.spotify.com/artist/3OLZRJOs5iUQCJfzhRBT6k"
-        },
-        {
-          "name": "Fatoumata Diawara",
-          "url": "https://open.spotify.com/artist/4G5ZJny3HvX6Il7eHVfnNC"
+          "name": "Yosef Gutman",
+          "url": "https://open.spotify.com/artist/1OwUfPzYcaJWE1TwWyNfhr"
         }
       ],
-      "duration_ms": 270120,
-      "name": "Ngeke!",
-      "url": "https://open.spotify.com/track/0Km8060UTy8Bd2pUnbRanR"
+      "duration_ms": 239107,
+      "name": "Modeh Ani",
+      "url": "https://open.spotify.com/track/3u1zpgT2edkhYKSoO0aTy8"
     }
   ],
   "unique_name": "Jazz NEXT",

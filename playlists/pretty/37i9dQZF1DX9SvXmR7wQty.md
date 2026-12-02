@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9SvXmR7wQty.md) - [plain]
 
 > Du neuf, du bon, du  <a href="https://open.spotify.com/genre/0JQ5DAqbMKFAH7OEQjCEex">franco</a> !  avec Louane, Rymz, LinLin, Theodora, Blynk, 2Frères, Etienne Dufresne, et plus!
 
-[Spotify](https://open.spotify.com/user/spotify) - 48,373 likes - 100 songs - 5 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 48,371 likes - 100 songs - 5 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9SvXmR7wQty.md) - [plain]
 | 99 | [DÉPLACER DE L'AiR](https://open.spotify.com/track/70RpyoIp7Dwnl1shbxkl5T) | [ENOMiS](https://open.spotify.com/artist/7EBKk7SrOTPGHaLDh9nsiB) | [DÉPLACER DE L'AiR](https://open.spotify.com/album/5vwSkJN0RwuE5dTOHmpoBN) | 3:02 |
 | 100 | [crash](https://open.spotify.com/track/31pVIAzSraGD26uL4bhj3H) | [Loïc Nottet](https://open.spotify.com/artist/5nAiCPenjjdpUJAmElxmuu) | [crash](https://open.spotify.com/album/4qsEflcoeLFpdV65tl5hpF) | 2:27 |
 
-Snapshot ID: `AAAAAN+s7rdzgcN51wl83frOYOOZn51O`
+Snapshot ID: `AAAAAPr0h1YPncn89MV3gVLEawFmMTLG`

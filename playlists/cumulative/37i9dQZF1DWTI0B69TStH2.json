@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "Najciekawsze muzyczne odkrycia od niezale\u017cnych polskich artyst\u00f3w. Cover:  <a href=\"spotify:artist:2taU3Fsy7TWxGNHDtY9UbO\">waitforfriday</a>",
-  "name": "Fresh Finds Polska",
+  "description": "Najlepsze utwory Fresh Finds Polska w 2026 wed\u0142ug naszej redakcji. Cover: Natalia Marczuk",
+  "name": "Best of Fresh Finds Polska 2026",
   "tracks": [
     {
       "album": {
@@ -924,7 +924,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-26",
+      "date_removed": null,
       "duration_ms": 213741,
       "name": "23",
       "url": "https://open.spotify.com/track/2BZpU2VNzSCvn1Ye3hj7CY"
@@ -978,7 +978,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-07",
+      "date_removed": null,
       "duration_ms": 185103,
       "name": "24H",
       "url": "https://open.spotify.com/track/5evH3j5oDpSzcLbANPedzh"
@@ -1246,7 +1246,7 @@
       ],
       "date_added": "2026-06-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-22",
+      "date_removed": null,
       "duration_ms": 178859,
       "name": "404",
       "url": "https://open.spotify.com/track/2a8EQPYgTe27hg4SYTao02"
@@ -1582,7 +1582,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 165569,
       "name": "8 Miles Away",
       "url": "https://open.spotify.com/track/57PKa4ic8MHfEo4Krb6YRk"
@@ -2766,7 +2766,7 @@
       ],
       "date_added": "2026-04-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-01",
+      "date_removed": null,
       "duration_ms": 138000,
       "name": "always be there",
       "url": "https://open.spotify.com/track/6rA1ZbeoOgwOo4MV7exMb3"
@@ -3118,7 +3118,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-21",
+      "date_removed": null,
       "duration_ms": 101610,
       "name": "Another",
       "url": "https://open.spotify.com/track/5kAR1u54YGZM55Q8XVSRKi"
@@ -3720,7 +3720,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 133333,
       "name": "Away",
       "url": "https://open.spotify.com/track/2v3Xu59V4lqBZvYvL5a8fb"
@@ -4060,7 +4060,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 212979,
       "name": "Bana\u0142",
       "url": "https://open.spotify.com/track/7KNkmEcrGxzRgShBgvF3Zz"
@@ -6878,7 +6878,7 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-29",
+      "date_removed": null,
       "duration_ms": 213818,
       "name": "bright",
       "url": "https://open.spotify.com/track/5ONqkSbebAuNh8e9l1bMQA"
@@ -7764,7 +7764,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 235000,
       "name": "By\u0142o warto (Kayax Talent Hunt)",
       "url": "https://open.spotify.com/track/2tQxtlI8RoU8UyjLijC0zJ"
@@ -8144,7 +8144,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-07",
+      "date_removed": null,
       "duration_ms": 244800,
       "name": "Cadillac",
       "url": "https://open.spotify.com/track/3gW6rUooSwRl99nxtOlI6K"
@@ -8462,7 +8462,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 212177,
       "name": "Ca\u0142y Tw\u00f3j!",
       "url": "https://open.spotify.com/track/6k28AO1fGmrpfiD4yuAFAG"
@@ -9082,7 +9082,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-11",
+      "date_removed": null,
       "duration_ms": 179979,
       "name": "chc\u0119 tu zosta\u0107",
       "url": "https://open.spotify.com/track/0EHfwu3900Lz5BwocEch4S"
@@ -10542,7 +10542,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 100934,
       "name": "co przynios\u0105 te zmiany?",
       "url": "https://open.spotify.com/track/3vFoTd1j1uUMqqseORi2EF"
@@ -10712,7 +10712,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 97777,
       "name": "Co z tego",
       "url": "https://open.spotify.com/track/1GUOrDnxEa5Y4et1d9XG0k"
@@ -10752,7 +10752,7 @@
       ],
       "date_added": "2026-07-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-16",
+      "date_removed": null,
       "duration_ms": 189260,
       "name": "Co Z Tego?",
       "url": "https://open.spotify.com/track/2trKj0KxpBzB4cqpevuTch"
@@ -11060,7 +11060,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 160041,
       "name": "COPY+PASTE",
       "url": "https://open.spotify.com/track/3mt4cM5BwbDBEt8g27Em9R"
@@ -12141,6 +12141,28 @@
     },
     {
       "album": {
+        "name": "P\u0142acz\u0119 dzi\u015b po sobie",
+        "url": "https://open.spotify.com/album/1U8fAnNjFKICmCg0DWnjah"
+      },
+      "artists": [
+        {
+          "name": "Linda",
+          "url": "https://open.spotify.com/artist/0kuyTWxry4ZGnRiamkFuKD"
+        },
+        {
+          "name": "bieran",
+          "url": "https://open.spotify.com/artist/2vIMpjqjpFbfrAHB7ayYT3"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219522,
+      "name": "Czere\u015bniowy",
+      "url": "https://open.spotify.com/track/2LPnqcWGWSekU21iFsvkJB"
+    },
+    {
+      "album": {
         "name": "Czere\u015bniowy sad",
         "url": "https://open.spotify.com/album/7sVLrVMUqzMIicInyYhmmb"
       },
@@ -12456,7 +12478,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 74842,
       "name": "Czuj\u0119",
       "url": "https://open.spotify.com/track/6ya5V4b6sX8V9WmQ5ikIUU"
@@ -12684,7 +12706,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 244363,
       "name": "czy to minie?",
       "url": "https://open.spotify.com/track/0jW1CjII1TrO1uxtqLScm0"
@@ -13314,7 +13336,7 @@
       ],
       "date_added": "2026-06-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-15",
+      "date_removed": null,
       "duration_ms": 147310,
       "name": "Dear",
       "url": "https://open.spotify.com/track/2lz7ex1AeD8AFIB5lsZZQg"
@@ -15362,7 +15384,7 @@
       ],
       "date_added": "2026-01-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-02-04",
+      "date_removed": null,
       "duration_ms": 219047,
       "name": "Drawing a line (Kayax Talent Hunt)",
       "url": "https://open.spotify.com/track/1U5foAHovYGQqOjiQSrdrQ"
@@ -16334,7 +16356,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 224717,
       "name": "Dystans",
       "url": "https://open.spotify.com/track/0IdK2qlEXqcbm2RASQKK8W"
@@ -17420,7 +17442,7 @@
       ],
       "date_added": "2026-05-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-15",
+      "date_removed": null,
       "duration_ms": 355000,
       "name": "Echo",
       "url": "https://open.spotify.com/track/3G1eupiw1Qr6pePMeGeA7N"
@@ -18610,7 +18632,7 @@
       ],
       "date_added": "2026-03-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-29",
+      "date_removed": null,
       "duration_ms": 196666,
       "name": "Fiko\u0142ki",
       "url": "https://open.spotify.com/track/5hvRnzLIutgAFcAm4mCfso"
@@ -20010,7 +20032,7 @@
       ],
       "date_added": "2026-03-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-03",
+      "date_removed": null,
       "duration_ms": 175759,
       "name": "gdyby\u015b istnia\u0142",
       "url": "https://open.spotify.com/track/6bqFDYGOfZccRDqsbae9we"
@@ -22125,6 +22147,28 @@
     },
     {
       "album": {
+        "name": "Plamy",
+        "url": "https://open.spotify.com/album/13XuGo1xqZV4gfrD7rB72P"
+      },
+      "artists": [
+        {
+          "name": "Natalia Marczuk",
+          "url": "https://open.spotify.com/artist/5WQXxSI1Mw50K1bAo7rd62"
+        },
+        {
+          "name": "Micha\u0142 Rajca",
+          "url": "https://open.spotify.com/artist/6ohnGF7EJugDureSIvIIWe"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189974,
+      "name": "Herbaciana",
+      "url": "https://open.spotify.com/track/6SFQnmvGiNcCjob46kvhkw"
+    },
+    {
+      "album": {
         "name": "herbata",
         "url": "https://open.spotify.com/album/6RcoNthIWy13K8ME7x5PRA"
       },
@@ -22626,7 +22670,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 214736,
       "name": "Horses",
       "url": "https://open.spotify.com/track/5Pc5o69bjurxp5M6nddnOv"
@@ -23748,7 +23792,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 204915,
       "name": "ILE DNI",
       "url": "https://open.spotify.com/track/592Aeon7tqa4GGfWJlDZ43"
@@ -25582,7 +25626,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 154434,
       "name": "JESIE\u0143",
       "url": "https://open.spotify.com/track/6r5oxlujHFY5GAkQrEgc0U"
@@ -26504,7 +26548,7 @@
       ],
       "date_added": "2026-03-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-03",
+      "date_removed": null,
       "duration_ms": 134526,
       "name": "Ju\u017c stop",
       "url": "https://open.spotify.com/track/5WPcQE4AAUcTChwvzLfOc6"
@@ -28044,7 +28088,7 @@
       ],
       "date_added": "2026-09-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-04",
+      "date_removed": null,
       "duration_ms": 251250,
       "name": "klucze na dach",
       "url": "https://open.spotify.com/track/0DVTWUvfL4SI3mYTrSgLkf"
@@ -29590,7 +29634,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 198046,
       "name": "Kreski + kratki",
       "url": "https://open.spotify.com/track/582GDp6BICrp55QWLyCrhh"
@@ -30604,7 +30648,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-18",
+      "date_removed": null,
       "duration_ms": 211339,
       "name": "Kurze melodie",
       "url": "https://open.spotify.com/track/3SxVGr5njYuvrUjnTvC8v8"
@@ -31420,7 +31464,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-11",
+      "date_removed": null,
       "duration_ms": 177375,
       "name": "LASTDAYS",
       "url": "https://open.spotify.com/track/7qeSBpGkbrcCCYJUNdQ4yQ"
@@ -31792,7 +31836,7 @@
       ],
       "date_added": "2026-06-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-19",
+      "date_removed": null,
       "duration_ms": 196000,
       "name": "Lawenda",
       "url": "https://open.spotify.com/track/0drGhZGTBdkiqzRpMjyM9b"
@@ -33190,7 +33234,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-07",
+      "date_removed": null,
       "duration_ms": 210461,
       "name": "LOFI",
       "url": "https://open.spotify.com/track/5FJ3opeK1ADMqzoqB2lRdC"
@@ -34294,7 +34338,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-21",
+      "date_removed": null,
       "duration_ms": 166153,
       "name": "Malta",
       "url": "https://open.spotify.com/track/1yiIxGo07LNfxUvYbVAePg"
@@ -34880,7 +34924,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-21",
+      "date_removed": null,
       "duration_ms": 186267,
       "name": "martwy pkt",
       "url": "https://open.spotify.com/track/1v7hCGGpA3LEjJXWGVSqt5"
@@ -35342,7 +35386,7 @@
       ],
       "date_added": "2026-04-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-24",
+      "date_removed": null,
       "duration_ms": 188813,
       "name": "Ma\u0142ym palcem o pr\u00f3g",
       "url": "https://open.spotify.com/track/3o6SILJ2UlYFAt7cQrxHrr"
@@ -36420,7 +36464,7 @@
       ],
       "date_added": "2026-06-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-12",
+      "date_removed": null,
       "duration_ms": 121399,
       "name": "Miliony monet",
       "url": "https://open.spotify.com/track/6sBGJxNbGz52xKnLj1uELI"
@@ -36756,7 +36800,7 @@
       ],
       "date_added": "2026-04-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-01",
+      "date_removed": null,
       "duration_ms": 159000,
       "name": "mi\u0119kn\u0119&wi\u0119dn\u0119",
       "url": "https://open.spotify.com/track/5VGl9p1HU0lBGmyZtfitbG"
@@ -36778,7 +36822,7 @@
       ],
       "date_added": "2026-04-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-17",
+      "date_removed": null,
       "duration_ms": 206769,
       "name": "MI\u0118SKO",
       "url": "https://open.spotify.com/track/7jVc2p4KVKwxM2XMMbbQET"
@@ -38422,7 +38466,7 @@
       ],
       "date_added": "2026-02-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-22",
+      "date_removed": null,
       "duration_ms": 201230,
       "name": "musz\u0119 troch\u0119 si\u0119 rozpa\u015b\u0107",
       "url": "https://open.spotify.com/track/1XJCkfXkcALBRQAzODt1Ku"
@@ -38520,7 +38564,7 @@
       ],
       "date_added": "2026-08-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-14",
+      "date_removed": null,
       "duration_ms": 204335,
       "name": "My",
       "url": "https://open.spotify.com/track/1I4O7oDFPYI6ksobPPiZm6"
@@ -39366,7 +39410,7 @@
       ],
       "date_added": "2026-02-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-25",
+      "date_removed": null,
       "duration_ms": 239260,
       "name": "Na start",
       "url": "https://open.spotify.com/track/71nAxA4dPuCsiEj7p7wA6Z"
@@ -40072,7 +40116,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-26",
+      "date_removed": null,
       "duration_ms": 249578,
       "name": "Nasze historie",
       "url": "https://open.spotify.com/track/3bkgBYavs4XiVq92R0t091"
@@ -40546,7 +40590,7 @@
       ],
       "date_added": "2026-07-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-02",
+      "date_removed": null,
       "duration_ms": 157122,
       "name": "Nic nie zmienia\u0107",
       "url": "https://open.spotify.com/track/4EiuaygJyyyZ7QI5ucI2qN"
@@ -40684,7 +40728,7 @@
       ],
       "date_added": "2026-04-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-17",
+      "date_removed": null,
       "duration_ms": 234033,
       "name": "Nic?",
       "url": "https://open.spotify.com/track/2OtKphailgIlLV5t1S2wlK"
@@ -42204,7 +42248,7 @@
       ],
       "date_added": "2026-06-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-19",
+      "date_removed": null,
       "duration_ms": 178500,
       "name": "Nie musz\u0119 mie\u0107 nic",
       "url": "https://open.spotify.com/track/2315J0BhNqSKWcqGcPHkvf"
@@ -42442,7 +42486,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 268994,
       "name": "Nie przeszkadza\u0107",
       "url": "https://open.spotify.com/track/0LvatiW1vcEbmmnnqrfTdR"
@@ -43086,7 +43130,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 192631,
       "name": "NIE ZAWRACAJ",
       "url": "https://open.spotify.com/track/1Hahfb553fKbhy5NIR2gRz"
@@ -43104,7 +43148,7 @@
       ],
       "date_added": "2026-08-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-14",
+      "date_removed": null,
       "duration_ms": 190506,
       "name": "Nie za\u015bpiewam Twojej mamie",
       "url": "https://open.spotify.com/track/2utoajLfufNnNWFdYgbPLm"
@@ -43462,7 +43506,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 212000,
       "name": "niebieskie \u015bwiat\u0142o",
       "url": "https://open.spotify.com/track/6ikN2zD3bCOZbpvjUECRw3"
@@ -45164,7 +45208,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-26",
+      "date_removed": null,
       "duration_ms": 233966,
       "name": "No i co teraz",
       "url": "https://open.spotify.com/track/7hIhzCfDxWly0XcLeA2MkZ"
@@ -45630,7 +45674,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 153789,
       "name": "nothing personal",
       "url": "https://open.spotify.com/track/3ynHxRetvlG0svYuz2WVbF"
@@ -48090,7 +48134,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 170696,
       "name": "OOS",
       "url": "https://open.spotify.com/track/4DQBLBEOmBZdsAQSlUr93V"
@@ -48196,7 +48240,7 @@
       ],
       "date_added": "2026-04-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-24",
+      "date_removed": null,
       "duration_ms": 215322,
       "name": "Opiesza\u0142o\u015b\u0107",
       "url": "https://open.spotify.com/track/51E50VZcEuVuCQh5XYHbfu"
@@ -49052,7 +49096,7 @@
       ],
       "date_added": "2026-08-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-14",
+      "date_removed": null,
       "duration_ms": 209820,
       "name": "Over-",
       "url": "https://open.spotify.com/track/0mmAXzeTlOlFJgnKCMtRDl"
@@ -49438,7 +49482,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 177230,
       "name": "palma",
       "url": "https://open.spotify.com/track/59oDFLVjWCfiY3RjZptbI0"
@@ -49722,7 +49766,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 193628,
       "name": "PAMI\u0118\u0106 MNIE MYLI",
       "url": "https://open.spotify.com/track/75D2eH1bBGvFBPFnravbF8"
@@ -50632,7 +50676,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 175376,
       "name": "Pech",
       "url": "https://open.spotify.com/track/76SidE9PbrH5B7daxXkOdI"
@@ -50936,7 +50980,7 @@
       ],
       "date_added": "2026-06-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-12",
+      "date_removed": null,
       "duration_ms": 224295,
       "name": "Per\u0142y za Kredensem",
       "url": "https://open.spotify.com/track/6dJnEeG7fhkGwfngdgQ45u"
@@ -51880,7 +51924,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 130000,
       "name": "pi\u0105tki, niedziele",
       "url": "https://open.spotify.com/track/3HygPPT1b8KMYxH6gOHkMo"
@@ -52628,7 +52672,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 144000,
       "name": "po co?",
       "url": "https://open.spotify.com/track/5kRyHVJkGrBk9IMxUBuTeO"
@@ -52976,7 +53020,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 176727,
       "name": "Pod pr\u0105d",
       "url": "https://open.spotify.com/track/5ibk27ZtPIAw47iXLbgcDM"
@@ -53348,7 +53392,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 187450,
       "name": "poka\u017c mi",
       "url": "https://open.spotify.com/track/4gGzNeLpXzzJKjAgu0N9iR"
@@ -53818,7 +53862,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-04",
+      "date_removed": null,
       "duration_ms": 200888,
       "name": "porzucone my\u015bli",
       "url": "https://open.spotify.com/track/72FttWE6kXh9KPIQhdBygO"
@@ -56678,7 +56722,7 @@
       ],
       "date_added": "2026-06-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-12",
+      "date_removed": null,
       "duration_ms": 147789,
       "name": "Rachunek na mnie",
       "url": "https://open.spotify.com/track/528dBAwnKHf5O7ZjpXdD3D"
@@ -57014,7 +57058,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 170357,
       "name": "rdza",
       "url": "https://open.spotify.com/track/6MDg9fT0fgCptKYGoicm7R"
@@ -57162,7 +57206,7 @@
       ],
       "date_added": "2026-08-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-23",
+      "date_removed": null,
       "duration_ms": 200538,
       "name": "red dinosaur",
       "url": "https://open.spotify.com/track/5MvvFr5XkmUwMa8WNcN0tS"
@@ -58860,7 +58904,7 @@
       ],
       "date_added": "2026-04-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-01",
+      "date_removed": null,
       "duration_ms": 173333,
       "name": "SALTO",
       "url": "https://open.spotify.com/track/3QfnBaww0hnXovBOM5GMSz"
@@ -62736,7 +62780,7 @@
       ],
       "date_added": "2026-08-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-16",
+      "date_removed": null,
       "duration_ms": 195963,
       "name": "SPLOT S\u0141ONECZNY",
       "url": "https://open.spotify.com/track/641zXocKRhoGWBwcF4kC07"
@@ -62772,7 +62816,7 @@
       ],
       "date_added": "2026-07-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-02",
+      "date_removed": null,
       "duration_ms": 163687,
       "name": "SPOK\u00d3J",
       "url": "https://open.spotify.com/track/2G072HrgSDTCDkf66aXPZl"
@@ -63570,7 +63614,7 @@
       ],
       "date_added": "2026-04-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-17",
+      "date_removed": null,
       "duration_ms": 218000,
       "name": "STOP",
       "url": "https://open.spotify.com/track/3013kbrUL77NILb88oviXr"
@@ -63588,7 +63632,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 300016,
       "name": "Stop Looking At Me",
       "url": "https://open.spotify.com/track/6SDLiYr3G2611eGiDAd0ti"
@@ -64498,7 +64542,7 @@
       ],
       "date_added": "2026-03-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-17",
+      "date_removed": null,
       "duration_ms": 317537,
       "name": "syreny",
       "url": "https://open.spotify.com/track/4szhqxE9Bf3rsPumS3MRA5"
@@ -65226,7 +65270,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 155482,
       "name": "Szpilki",
       "url": "https://open.spotify.com/track/12WtvuCD3lzzIDP0ttuMe2"
@@ -65588,7 +65632,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 209880,
       "name": "szybko min\u0119\u0142o",
       "url": "https://open.spotify.com/track/6LF5vinFe1PmvSQ6LGxJUL"
@@ -66516,7 +66560,7 @@
       ],
       "date_added": "2026-06-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-05",
+      "date_removed": null,
       "duration_ms": 174000,
       "name": "Taka jak ty",
       "url": "https://open.spotify.com/track/0Oyu6LRiBCEVawrBzMPD7Y"
@@ -66606,7 +66650,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-21",
+      "date_removed": null,
       "duration_ms": 240136,
       "name": "taki zwyk\u0142y dzie\u0144",
       "url": "https://open.spotify.com/track/6KC95IZDSK7Ao83VvyGWLS"
@@ -66624,7 +66668,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 224000,
       "name": "takie nietypowe",
       "url": "https://open.spotify.com/track/3wjeTOJ5Fdd54q8ruEm9t9"
@@ -66642,8 +66686,8 @@
       ],
       "date_added": "2026-02-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-15",
-      "duration_ms": 214860,
+      "date_removed": null,
+      "duration_ms": 213000,
       "name": "TakTakTak",
       "url": "https://open.spotify.com/track/3H8itVosE3ZaV3hAHSAqfv"
     },
@@ -68312,7 +68356,7 @@
       ],
       "date_added": "2026-07-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-16",
+      "date_removed": null,
       "duration_ms": 268125,
       "name": "Tkanka Miasta",
       "url": "https://open.spotify.com/track/5NRKE5dlvOhAZbE7ZmlxZv"
@@ -68822,7 +68866,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 184615,
       "name": "To nie tak",
       "url": "https://open.spotify.com/track/4D5OfBgY4MeaAzYyEADgud"
@@ -68916,7 +68960,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-26",
+      "date_removed": null,
       "duration_ms": 190153,
       "name": "to nienormalne",
       "url": "https://open.spotify.com/track/3XzUoBuFSVnkbxh0lCsdia"
@@ -69752,7 +69796,7 @@
       ],
       "date_added": "2026-03-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-14",
+      "date_removed": null,
       "duration_ms": 224146,
       "name": "Treehouse",
       "url": "https://open.spotify.com/track/7GINKMcfLDQEBQaTEPOjr8"
@@ -69788,7 +69832,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 140540,
       "name": "Triage",
       "url": "https://open.spotify.com/track/2TWVRR2YEefjq8PXDs4MPz"
@@ -70414,7 +70458,7 @@
       ],
       "date_added": "2026-06-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-19",
+      "date_removed": null,
       "duration_ms": 301465,
       "name": "Trzy jab\u0142ka",
       "url": "https://open.spotify.com/track/3hJurUosg3ArOuxCr50CPX"
@@ -70542,7 +70586,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 231406,
       "name": "tsunami",
       "url": "https://open.spotify.com/track/349FRybvknRPvvE9bcQJ0r"
@@ -70578,7 +70622,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 257793,
       "name": "Tu b\u0119dzie le\u017ca\u0142 cz\u0142owiek",
       "url": "https://open.spotify.com/track/7FiCDBG2qFCcjzBdkCWLBW"
@@ -70932,7 +70976,7 @@
       ],
       "date_added": "2026-03-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-14",
+      "date_removed": null,
       "duration_ms": 190033,
       "name": "tw\u00f3j g\u0142os",
       "url": "https://open.spotify.com/track/3mfxm9Y3tC4dwdFuyCSxEv"
@@ -70950,7 +70994,7 @@
       ],
       "date_added": "2026-05-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-24",
+      "date_removed": null,
       "duration_ms": 204251,
       "name": "Tw\u00f3j j\u0119zyk",
       "url": "https://open.spotify.com/track/0vgGnvRsKclHJhhBdEeAdN"
@@ -71510,7 +71554,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 175692,
       "name": "t\u0119dy",
       "url": "https://open.spotify.com/track/0Fu6EOtszBw8TTXttjRGUW"
@@ -73878,7 +73922,7 @@
       ],
       "date_added": "2026-04-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-17",
+      "date_removed": null,
       "duration_ms": 108415,
       "name": "w_moim_ma\u0142ym_pokoju.mp3",
       "url": "https://open.spotify.com/track/4nbYIpyJ2Np7exXt7TGV0R"
@@ -74940,7 +74984,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 244000,
       "name": "What used to be",
       "url": "https://open.spotify.com/track/22uQ5GaBCfVIDQRgjLMffp"
@@ -75668,7 +75712,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-11",
+      "date_removed": null,
       "duration_ms": 182000,
       "name": "wiem, \u017ce ty te\u017c",
       "url": "https://open.spotify.com/track/47X8qFKHOqHxY8iHh9XiIK"
@@ -76446,7 +76490,7 @@
       ],
       "date_added": "2026-04-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-06",
+      "date_removed": null,
       "duration_ms": 181791,
       "name": "Wi\u0119cej",
       "url": "https://open.spotify.com/track/3ByByCFVlvPljSTUHAMd4h"
@@ -77366,13 +77410,13 @@
           "url": "https://open.spotify.com/artist/436f7n8DsF6X9sgy4yqY2C"
         },
         {
-          "name": "Gaba Ko\u015bciug",
+          "name": "ggluv",
           "url": "https://open.spotify.com/artist/2YjBfW9J5WxnoYKDuYyj5D"
         }
       ],
       "date_added": "2026-07-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-16",
+      "date_removed": null,
       "duration_ms": 138181,
       "name": "wr\u00f3cisz",
       "url": "https://open.spotify.com/track/3M2O9HDLhkEMyQlj6pqsHd"
@@ -78860,7 +78904,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 109825,
       "name": "W\u0104\u017b NA SZYI",
       "url": "https://open.spotify.com/track/4ZutCkY14lfvIYzQrf1mAF"
@@ -78988,7 +79032,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 168000,
       "name": "XXL",
       "url": "https://open.spotify.com/track/4xzt807pi6G0yPkvcDRsuX"
@@ -80226,7 +80270,7 @@
       ],
       "date_added": "2026-08-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-23",
+      "date_removed": null,
       "duration_ms": 191102,
       "name": "Zaloty",
       "url": "https://open.spotify.com/track/7e07gvdtoAR9f1SD5Tzgsq"
@@ -82394,7 +82438,7 @@
       ],
       "date_added": "2026-06-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-19",
+      "date_removed": null,
       "duration_ms": 206272,
       "name": "Zosta\u0144my przyjaci\u00f3\u0142mi",
       "url": "https://open.spotify.com/track/1qjCc3MbrR7V1KIEm1MIU0"
@@ -82800,7 +82844,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 188173,
       "name": "Z\u0142y sen",
       "url": "https://open.spotify.com/track/0RbejPZbknfIpJ993m0jMU"
@@ -83042,7 +83086,7 @@
       ],
       "date_added": "2026-09-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-04",
+      "date_removed": null,
       "duration_ms": 178893,
       "name": "\u0141YK",
       "url": "https://open.spotify.com/track/0GaUDdNvmoXXz4Ek6MzBVJ"
@@ -83408,7 +83452,7 @@
       ],
       "date_added": "2026-07-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-09",
+      "date_removed": null,
       "duration_ms": 205689,
       "name": "\u015anieg ju\u017c stopnia\u0142",
       "url": "https://open.spotify.com/track/5GNH7L6kAXFEDOvRdHFunw"
@@ -83684,6 +83728,24 @@
       "duration_ms": 298947,
       "name": "\u015awieci si\u0119 niebo",
       "url": "https://open.spotify.com/track/4X9nAcdPZkUQzM4aJ9BFIM"
+    },
+    {
+      "album": {
+        "name": "\u015awietlik",
+        "url": "https://open.spotify.com/album/6quuXSNzMfGLhIGABW3fAs"
+      },
+      "artists": [
+        {
+          "name": "Ola Poskrop",
+          "url": "https://open.spotify.com/artist/2CJ1ODOHx6DhVpaDJaq6dy"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264333,
+      "name": "\u015awietlik",
+      "url": "https://open.spotify.com/track/3zJLf5fKHfdmwpSfPKB7L6"
     },
     {
       "album": {

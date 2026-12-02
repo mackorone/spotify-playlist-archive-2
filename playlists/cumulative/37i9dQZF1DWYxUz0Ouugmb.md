@@ -1,10 +1,10 @@
 [pretty](/playlists/pretty/37i9dQZF1DWYxUz0Ouugmb.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DWYxUz0Ouugmb) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DWYxUz0Ouugmb)
 
-### [RADAR Indonesia ](https://open.spotify.com/playlist/37i9dQZF1DWYxUz0Ouugmb)
+### [Best of RADAR Indonesia 2026](https://open.spotify.com/playlist/37i9dQZF1DWYxUz0Ouugmb)
 
-> Deretan musisi dalam negeri yang patut diantisipasi di 2026\.  Cover: Betrand Putra Onsu
+> Lagu\-lagu terbaik dari para artist RADAR Indonesia 2026\.  Cover: Betrand Putra Onsu
 
-349 songs - 22 hr 23 min
+351 songs - 22 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -39,6 +39,7 @@
 | [Atas Nama Cinta \- From Cinta Fitri](https://open.spotify.com/track/3cUwOFPDREgrYpnLbexQvo) | [Tissa Biani](https://open.spotify.com/artist/30VMqU6hVQqn46eGWn5rXM) | [Atas Nama Cinta \(From Cinta Fitri\)](https://open.spotify.com/album/6eZk7fjvefNbJaeUKi67ES) | 3:40 | 2025-12-04 | 2026-01-17 |
 | [Baby Don't Let Me Go](https://open.spotify.com/track/1NKjWIAEYAjNlzk8qePK8F) | [Oslo Ibrahim](https://open.spotify.com/artist/58tCW7poCEjQCqJTaeVsSF) | [Baby Don't Let Me Go](https://open.spotify.com/album/74FMJYc6vXTplYWmS7hxMY) | 3:53 | 2021-11-25 | 2022-03-25 |
 | [Balada Semburan Naga](https://open.spotify.com/track/2RtoG9G8lFbdcMqXMLP05j) | [The Panturas](https://open.spotify.com/artist/1eblwVFP5H4whVZrYmXQLl), [Adipati 'The Kuda'](https://open.spotify.com/artist/6swIALUfGBjKO9eGwHpipX) | [Balada Semburan Naga](https://open.spotify.com/album/4dlBcajEgrrep6NtFGM0s6) | 4:07 | 2021-11-25 | 2022-03-25 |
+| [BAWA TEAM](https://open.spotify.com/track/30ESkb7C6XJ1aAVXdGmW8W) | [PORIS](https://open.spotify.com/artist/6oW4eaSyUiBItGKBghBSTe), [Bhanz](https://open.spotify.com/artist/4ZD0SSgtx6xpX7uYqsIE5Q), [Obyrins](https://open.spotify.com/artist/7vhgzCwxeHScUnjGutCXXg) | [BAWA TEAM](https://open.spotify.com/album/7wAZ53vX6io4watK5kewWp) | 2:51 | 2026-12-02 |  |
 | [Begal](https://open.spotify.com/track/37hXg8ANTcG13pKX0X16XM) | [BAP.](https://open.spotify.com/artist/1C844mwQd4BOI6pJSgxfiC), [Basboi](https://open.spotify.com/artist/0mmlthXmJKSeIhvmXso3z9) | [Songs To Begal To](https://open.spotify.com/album/0Ji2j5R9apVWxkaF0eADlu) | 2:58 | 2021-11-25 | 2022-03-25 |
 | [Belahan Jiwa](https://open.spotify.com/track/2A5joRlbEXx444aMmfneD9) | [The Lantis](https://open.spotify.com/artist/1REvGGP2H7cFLGZgK2sStO) | [Pancarona](https://open.spotify.com/album/1pUhL7RoOg7Lce3VCdIwbx) | 3:02 | 2025-12-04 | 2026-01-17 |
 | [Belum Siap Sendiri](https://open.spotify.com/track/1FM1bUhgHRH6d7nk3hjLYT) | [Alisha Dira](https://open.spotify.com/artist/7HGA1yaatBdtc7N7S7gPFi) | [Belum Siap Sendiri](https://open.spotify.com/album/4ZXYDvP6cnLcQv8i5aANv3) | 3:05 | 2026-04-06 |  |
@@ -304,6 +305,7 @@
 | [Tak Lagi Sama](https://open.spotify.com/track/4Anesm4EHw6NsJ8WnXo9CI) | [Rizwan Fadilah](https://open.spotify.com/artist/6usptTdSkyzOX8rWIE4Y12) | [Tak Lagi Sama](https://open.spotify.com/album/4g7zsb46SxBSuorGLdWJMv) | 3:22 | 2025-12-04 | 2026-01-17 |
 | [Tak Pernah Sendiri](https://open.spotify.com/track/0fL3GBgfFcfQ18iyJmTX1o) | [Abeliano](https://open.spotify.com/artist/5MVMpQxOa7Ax5ps1J6E2uE) | [Tak Pernah Sendiri](https://open.spotify.com/album/7j9qy88hw4ZKfQVJFwy0RX) | 4:01 | 2024-09-12 | 2025-04-16 |
 | [Tak Satu Cerita](https://open.spotify.com/track/2Jp7oaFGIyaSV30pFoALV5) | [Rizwan Fadilah](https://open.spotify.com/artist/6usptTdSkyzOX8rWIE4Y12), [Nabila Taqiyyah](https://open.spotify.com/artist/0sLoVTeBT6akDY7ecDxKYe) | [Tak Satu Cerita](https://open.spotify.com/album/3wcIIqXWuSAe0ULRsjpMpv) | 3:46 | 2025-01-30 | 2025-04-16 |
+| [Tak Searah](https://open.spotify.com/track/4YORBiimffFDtOa6PFQLkg) | [Betrand Putra Onsu](https://open.spotify.com/artist/6Pu9A4Pe31OK06u1GL8q4c) | [Tak Searah](https://open.spotify.com/album/05bXBasbAt8H28Mw4WkuiH) | 2:58 | 2026-12-02 |  |
 | [Tak Segampang Itu](https://open.spotify.com/track/26cvTWJq2E1QqN4jyH2OTU) | [Anggi Marito](https://open.spotify.com/artist/1JvbNeV9zG9Sew1JyaWsyx) | [Tak Segampang Itu](https://open.spotify.com/album/6gO5mDyNTqiIqHItRil4OG) | 3:51 | 2023-04-13 | 2025-11-14 |
 | [Take Me](https://open.spotify.com/track/7Ix7tEAw8le0lP3YSJFPp3) | [Dreane](https://open.spotify.com/artist/3jGBrkfigCO8a21DpyiOMa) | [Take Me](https://open.spotify.com/album/31yx6tPI7RvMRN0yvDqf4r) | 3:38 | 2024-03-29 | 2025-04-16 |
 | [Takkan Berpaling DariMu](https://open.spotify.com/track/5Qxu9EgGSc4RvICFGWcOCF) | [Deborah Hanna](https://open.spotify.com/artist/0FfSzdaR7cyBeFlKDd0P0c) | [Panggil Saja Hanna](https://open.spotify.com/album/6PmNwvDjjpY5QCOFdtaOYO) | 3:58 | 2025-12-04 | 2026-01-17 |

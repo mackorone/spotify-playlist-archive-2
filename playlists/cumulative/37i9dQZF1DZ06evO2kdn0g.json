@@ -785,6 +785,24 @@
     },
     {
       "album": {
+        "name": "Superficial",
+        "url": "https://open.spotify.com/album/3Jk5gg6x0T1dWMuCzxYjlb"
+      },
+      "artists": [
+        {
+          "name": "Avenoir",
+          "url": "https://open.spotify.com/artist/3Z7onAknzpinUu3KtmgeZb"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164000,
+      "name": "Superficial",
+      "url": "https://open.spotify.com/track/2DvzjqPnXCOdqTZiPIyTub"
+    },
+    {
+      "album": {
         "name": "Medea",
         "url": "https://open.spotify.com/album/4EuJgqGe5oYxN36oSqZ3Jd"
       },

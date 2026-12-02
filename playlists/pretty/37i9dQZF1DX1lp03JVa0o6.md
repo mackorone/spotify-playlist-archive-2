@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lp03JVa0o6.md) - [plain]
 
 > Today's biggest dance hits! Cover: PAWSA
 
-[Spotify](https://open.spotify.com/user/spotify) - 448,461 likes - 85 songs - 4 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 448,422 likes - 85 songs - 4 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lp03JVa0o6.md) - [plain]
 | 84 | [BAD BEHAVIOUR](https://open.spotify.com/track/0dTmdNvehhnQKXtafbGmbm) | [Joel Fletcher](https://open.spotify.com/artist/2Z4QqhmV5Xw5vX2ZI70HOR) | [BAD BEHAVIOUR](https://open.spotify.com/album/61due0SVoUMBxlYzDd4kpr) | 2:35 |
 | 85 | [HYPE](https://open.spotify.com/track/6k7QsqmyWc9Y2G2VXB6fTw) | [Darude](https://open.spotify.com/artist/0LhHRmSd1EYM5QdNeNnCoQ), [Mashd N Kutcher](https://open.spotify.com/artist/0G5lZVxoMwoY8oV6zR8E7k) | [HYPE](https://open.spotify.com/album/0rekevcYYxTEEgoAxYlNrd) | 3:05 |
 
-Snapshot ID: `AAAAAEPg3+/kKJLdZqF/nT0otQVHOAzJ`
+Snapshot ID: `AAAAAN95ton1/PpzhitAR77xuF3Zj/7H`

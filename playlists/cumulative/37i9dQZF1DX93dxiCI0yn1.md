@@ -4,7 +4,7 @@
 
 > 【ROOTSステージ楽曲を公開！】ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を毎週更新。 マイライブラリに保存して毎週チェックしよう。
 
-488 songs - 23 hr 26 min
+491 songs - 23 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -78,6 +78,7 @@
 | [Chip 'n' Dale](https://open.spotify.com/track/1FTS4GkfIdholeliuIRebx) | [KVGGLV](https://open.spotify.com/artist/5OHEsmlG3h8uYCTi08UktJ), [NORIKIYO](https://open.spotify.com/artist/4mNrY8D5uTNbiCBtnh3YmL) | [Chip 'n' Dale](https://open.spotify.com/album/1JZbTUTU9isyKqsyMLBA2Q) | 2:20 | 2023-10-24 | 2024-04-19 |
 | [Chip 'n' Dale](https://open.spotify.com/track/6QWAIDNEjjXHBTJAVgUkaF) | [KVGGLV](https://open.spotify.com/artist/5OHEsmlG3h8uYCTi08UktJ), [NORIKIYO](https://open.spotify.com/artist/4mNrY8D5uTNbiCBtnh3YmL) | [Chip 'n' Dale](https://open.spotify.com/album/4oBnHe0KjK1s4Y8RWtPAN8) | 2:20 | 2024-02-27 | 2024-07-04 |
 | [City Gyals](https://open.spotify.com/track/3onnvmWiFAjzbu6maCuS1X) | [Tokyo Gal](https://open.spotify.com/artist/4Og0GstkKZkmI5BkkntBwX) | [City Gyals](https://open.spotify.com/album/1cqjrf3oyQuu2MEJn6J3vl) | 2:55 | 2023-10-24 | 2024-07-04 |
+| [classic](https://open.spotify.com/track/6hoP1gQ6miFfzwIuyIuaJ4) | [Buz](https://open.spotify.com/artist/5Z5UpcQFMr8Z61EJ7EuY1i) | [classic](https://open.spotify.com/album/2x2njmibFpMfCoXNaFRvIS) | 2:50 | 2026-12-01 |  |
 | [Clouday](https://open.spotify.com/track/4J8wPFx7zZ2temEZUXiaZa) | [Yxxg Eye](https://open.spotify.com/artist/1HdpnNz1nNA00lguSy9amk) | [fragments](https://open.spotify.com/album/2xBMHbTiP1jQyxk8c7fBb9) | 2:45 | 2026-10-06 | 2026-10-14 |
 | [Control \(feat\. siki\)](https://open.spotify.com/track/5bh7mpMAzNQDXLJ49SjVVc) | [Frankkiss](https://open.spotify.com/artist/7uj4zg34enYInzpT64qAB2), [siki](https://open.spotify.com/artist/1jcAJFyTyN6LJ4bFdh1LwS), [MASA TAMAKI](https://open.spotify.com/artist/5HZmg2mtdOt5EhxwlssrMo) | [Control \(feat\. siki\)](https://open.spotify.com/album/78UbpYpFaiSFprKkmEvjVj) | 3:19 | 2024-07-04 | 2026-10-07 |
 | [Cookies&Cream](https://open.spotify.com/track/2jx5rMjlD4cT2DTnzaoYhD) | [ksr:3](https://open.spotify.com/artist/2TvJf1zElSYseuDf5WBGBI) | [Cookies&Cream](https://open.spotify.com/album/2DiNcQGmyN1zJeIwl0KgsM) | 2:56 | 2026-11-10 |  |
@@ -364,7 +365,8 @@
 | [Still Blond, Stay Gold](https://open.spotify.com/track/6Et5GQ81uB0HVcoNWQaOGP) | [AOTO](https://open.spotify.com/artist/3hcgrXE2f4dTzHc1WS4JGs) | [Still Blond, Stay Gold](https://open.spotify.com/album/5YwqWNQnSouKevVCKw54L7) | 2:44 | 2026-10-06 | 2026-11-22 |
 | [Stop That](https://open.spotify.com/track/0HHMRPW8lD1l7UIVaba70w) | [Esosa Vee](https://open.spotify.com/artist/5kPHeikKvfVPeoJ9n1BgfN) | [Stop That](https://open.spotify.com/album/0etXo12zanFSSSuussMYDf) | 2:53 | 2026-11-24 |  |
 | [Sunny Day](https://open.spotify.com/track/50Gbse2cd1N5xF5MjLOJL2) | [TOKYO世界](https://open.spotify.com/artist/5awYSpPNWD5u40s35biaKf) | [Sunny Day](https://open.spotify.com/album/3muT6VHrpJM16MqMc3yc97) | 3:00 | 2024-07-11 | 2026-10-07 |
-| [SUPERPOWER](https://open.spotify.com/track/6TsfiMlk1p8WayAM7EoZnm) | [Kee Rooz](https://open.spotify.com/artist/6aelVE9DrlIT69rDWD29lh) | [SUPERPOWER](https://open.spotify.com/album/0X3laBrh8jy9zIZp9VCxJe) | 2:03 | 2026-11-27 |  |
+| [SUPERPOWER](https://open.spotify.com/track/6TsfiMlk1p8WayAM7EoZnm) | [Kee Rooz](https://open.spotify.com/artist/6aelVE9DrlIT69rDWD29lh) | [SUPERPOWER](https://open.spotify.com/album/0X3laBrh8jy9zIZp9VCxJe) | 2:03 | 2026-11-27 | 2026-12-02 |
+| [SUPERPOWER](https://open.spotify.com/track/6c0mZ8kY4REe4mpMxAyyq3) | [Kee Rooz](https://open.spotify.com/artist/6aelVE9DrlIT69rDWD29lh) | [SUPERPOWER](https://open.spotify.com/album/2ztMu3sWiZK4Cb6EagFhh9) | 2:03 | 2026-12-01 |  |
 | [Swagg1n shit](https://open.spotify.com/track/7FdTdQ1ihRRk6duMxMKiHI) | [MADEINBEN10](https://open.spotify.com/artist/0k1GMH23HmiT7ffgRs8kkX), [DJ JAM](https://open.spotify.com/artist/3bWx6JK8wvNjxMLZ9WUkUc) | [Swagg1n shit](https://open.spotify.com/album/1K6pwpN76G4Qiyktjxkwdp) | 2:37 | 2026-11-03 |  |
 | [Swallow](https://open.spotify.com/track/0Z7SlXr0jp6jElysc8xwUb) | [MARONI](https://open.spotify.com/artist/2k0Qus01xR72uS8ctdFDzM) | [SWALLOW KNOWS...](https://open.spotify.com/album/7axhxJaSVd7qreCuUnSh4z) | 2:42 | 2026-10-20 |  |
 | [Swervin](https://open.spotify.com/track/1qveERsaCbg1nvPfvnPsyt) | [Bonbero](https://open.spotify.com/artist/4XOzeKvdkxm12dE22GJrpM) | [Swervin](https://open.spotify.com/album/3lnRrmdoFss71XpNS5j6d9) | 2:51 | 2023-10-24 | 2023-11-29 |
@@ -396,6 +398,7 @@
 | [UNTIL](https://open.spotify.com/track/6ei4t00X5OFwwsmuS6itGm) | [Benjazzy](https://open.spotify.com/artist/491qzCBIds12Ab7kNjlZMb) | [UNTIL](https://open.spotify.com/album/4fgxqE5qY4QFwtOiA4TaWJ) | 5:08 | 2026-10-06 | 2026-10-21 |
 | [Untold](https://open.spotify.com/track/3r3HLnLyd7qRbXgbGnk7MN) | [Nust B](https://open.spotify.com/artist/7oHVVNzpDc4oxhQ8INY6X5) | [Untold / 23](https://open.spotify.com/album/4mFv6RPGK8zoGx5fNUamXS) | 3:16 | 2026-11-03 |  |
 | [Urban Escape](https://open.spotify.com/track/26nQxLrmxDOLfkjVYeC0mN) | [KM](https://open.spotify.com/artist/2Nz5XwOa02deTyyS2vw5Wa), [BERLINETTA BOY NEEDS TOO MUCH MONEY](https://open.spotify.com/artist/0VSDjQze2bHTTfAVjgzIgk) | [Post Poet](https://open.spotify.com/album/4b7k0gx2k2ATNPKIxwBKvg) | 2:21 | 2026-10-06 | 2026-11-04 |
+| [Victory Royale](https://open.spotify.com/track/3b4DPCBfovUotRq4LgPCg4) | [will away](https://open.spotify.com/artist/3Eb0QAEpwk7AcvcJH51E36) | [Victory Royale](https://open.spotify.com/album/6qFAPUkC1SFwfkO2oEjtz0) | 1:56 | 2026-12-01 |  |
 | [VISTY](https://open.spotify.com/track/6ZWNaSdXbtJxqXEJEnFl05) | [Only U](https://open.spotify.com/artist/7p5yGL3yNq2pqUUKvt2vnt), [Hezron](https://open.spotify.com/artist/1f9ZbrwYAXYyFCf3PGDWfq) | [WANTED 2](https://open.spotify.com/album/6hutdlOal5B7LBCQRHYw5T) | 2:49 | 2024-07-04 | 2026-10-07 |
 | [wait4me \(feat\. SHO\-SENSEI!!\)](https://open.spotify.com/track/61CqHbAAZ3gKo6VtIZqRW7) | [who28](https://open.spotify.com/artist/2CYpYNuLTZkBW4tgkRbbSB), [SHO\-SENSEI!!](https://open.spotify.com/artist/6JGm1QXoCHtzV2oKcAu2Xc) | [Memo](https://open.spotify.com/album/6O0mwea9nUXcOtWv1jN3pj) | 3:07 | 2024-07-04 | 2026-10-07 |
 | [WAKARENAI](https://open.spotify.com/track/7ucI8n0ZgPr6L7ONCr8IRV) | [NARIMIMI](https://open.spotify.com/artist/1JTdS745UntF44DnNXTS9W), [Whoopee Bomb](https://open.spotify.com/artist/6RKtwqOBWohO7mOrmSA6g3) | [WAKARENAI](https://open.spotify.com/album/3ASUzKTGsaRr3VvaOHVbRl) | 2:35 | 2024-07-04 | 2026-10-07 |
@@ -409,7 +412,7 @@
 | [WE'LL DIE THIS WAY](https://open.spotify.com/track/28nI6Aum8oazhOQ6tsbI7t) | [Skaai](https://open.spotify.com/artist/4L05lOQs0iZSVhrnnqS66E) | [WE'LL DIE THIS WAY](https://open.spotify.com/album/6V6js4VLbS2fdq9SYcarNj) | 3:06 | 2023-10-24 | 2024-07-04 |
 | [Welcome 2 Wakayama](https://open.spotify.com/track/7dyq6dkHxMUSNuLRw9NSAB) | [TOFU](https://open.spotify.com/artist/2eCKRzPa2s6XLmdGZhBlnZ), [MIKADO](https://open.spotify.com/artist/2snBLq7pgphB4ObS2otWiM) | [New Vintage](https://open.spotify.com/album/4c59zUaORT4VV062BXPT8o) | 2:50 | 2024-07-04 | 2026-10-07 |
 | [What Did You Say?](https://open.spotify.com/track/5A7LTM7fYeyt49u4lE19U8) | [Alif Wolf](https://open.spotify.com/artist/3xay8lCxVdpKFFEhD1crEz) | [What Did You Say?](https://open.spotify.com/album/0NX1hFSevewylKBMzHKpUO) | 2:16 | 2026-10-06 | 2026-11-04 |
-| [What I gotta do](https://open.spotify.com/track/23fjHeaxdl74F3atEF0dKn) | [will away](https://open.spotify.com/artist/3Eb0QAEpwk7AcvcJH51E36) | [What I gotta do](https://open.spotify.com/album/7xEoz6Iz7oasOtmgQvt3fY) | 2:17 | 2026-10-25 |  |
+| [What I gotta do](https://open.spotify.com/track/23fjHeaxdl74F3atEF0dKn) | [will away](https://open.spotify.com/artist/3Eb0QAEpwk7AcvcJH51E36) | [What I gotta do](https://open.spotify.com/album/7xEoz6Iz7oasOtmgQvt3fY) | 2:17 | 2026-10-25 | 2026-12-02 |
 | [WHITE DOWN JKT](https://open.spotify.com/track/3tmbeNhGonMxauKcmBPMaH) | [valknee](https://open.spotify.com/artist/5XOjyFVFORvz5wwievXJNn) | [WHITE DOWN JKT](https://open.spotify.com/album/5cdp6CeC6nB5zS9o7g3xOQ) | 1:55 | 2023-10-24 | 2024-04-14 |
 | [WHITE DOWN JKT](https://open.spotify.com/track/4VaBSsAzLTt875KWOmFKpr) | [valknee](https://open.spotify.com/artist/5XOjyFVFORvz5wwievXJNn) | [WHITE DOWN JKT](https://open.spotify.com/album/00kzXdUs2PwK6j0acnfShR) | 1:55 | 2024-02-27 | 2024-07-04 |
 | [WHITE DOWN JKT](https://open.spotify.com/track/63FuRAAfnYTl5HdhpHb5jX) | [valknee](https://open.spotify.com/artist/5XOjyFVFORvz5wwievXJNn) | [Ordinary](https://open.spotify.com/album/68dcRmA0w3EAOfOFq4o1gc) | 1:55 | 2024-02-27 | 2024-04-19 |

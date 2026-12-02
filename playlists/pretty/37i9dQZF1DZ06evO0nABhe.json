@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 12579,
+  "num_followers": 12584,
   "original_name": "This Is Story Of The Year",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awtrAAAAAACs7f6Gk8YgfkkOWPDOQqtY",
+  "snapshot_id": "awy8gAAAAAD49O+i+hZu0Fce6gNQ4Xzd",
   "tracks": [
     {
       "added_at": null,
@@ -312,9 +312,9 @@
           "url": "https://open.spotify.com/artist/0KDuKk6YdEu3hR56HtXmxt"
         }
       ],
-      "duration_ms": 192978,
-      "name": "Halos",
-      "url": "https://open.spotify.com/track/6JhrwJgdChkPu2eTjQuNwR"
+      "duration_ms": 207625,
+      "name": "Into The Dark",
+      "url": "https://open.spotify.com/track/3vmzd0WZcVir4OPYWgr3L5"
     },
     {
       "added_at": null,
@@ -376,9 +376,9 @@
           "url": "https://open.spotify.com/artist/0KDuKk6YdEu3hR56HtXmxt"
         }
       ],
-      "duration_ms": 207625,
-      "name": "Into The Dark",
-      "url": "https://open.spotify.com/track/3vmzd0WZcVir4OPYWgr3L5"
+      "duration_ms": 192978,
+      "name": "Halos",
+      "url": "https://open.spotify.com/track/6JhrwJgdChkPu2eTjQuNwR"
     },
     {
       "added_at": null,
@@ -572,25 +572,29 @@
           "url": "https://open.spotify.com/artist/0KDuKk6YdEu3hR56HtXmxt"
         }
       ],
-      "duration_ms": 232453,
-      "name": "The Dream Is Over",
-      "url": "https://open.spotify.com/track/6wffAUccqKIcvdNiqgJzEA"
+      "duration_ms": 223546,
+      "name": "Holding On To You",
+      "url": "https://open.spotify.com/track/4ZuRyACv6x2R1cWW93l7TA"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Wolves",
-        "url": "https://open.spotify.com/album/17q9CmOhDYE5vu1wGRWfzi"
+        "name": "Can't Slow Down",
+        "url": "https://open.spotify.com/album/37lVwJXOk93Xblhs8GkVsY"
       },
       "artists": [
+        {
+          "name": "Kayzo",
+          "url": "https://open.spotify.com/artist/72iCiKwu6nu6Qq9emIwzYv"
+        },
         {
           "name": "Story Of The Year",
           "url": "https://open.spotify.com/artist/0KDuKk6YdEu3hR56HtXmxt"
         }
       ],
-      "duration_ms": 247950,
-      "name": "Goodnight, My Love",
-      "url": "https://open.spotify.com/track/0KRm82wbZfjdbaCy0fF69H"
+      "duration_ms": 230666,
+      "name": "Can't Slow Down",
+      "url": "https://open.spotify.com/track/3Dfr1VIJGTlnEymtHbrosb"
     },
     {
       "added_at": null,
@@ -636,29 +640,25 @@
           "url": "https://open.spotify.com/artist/0KDuKk6YdEu3hR56HtXmxt"
         }
       ],
-      "duration_ms": 223546,
-      "name": "Holding On To You",
-      "url": "https://open.spotify.com/track/4ZuRyACv6x2R1cWW93l7TA"
+      "duration_ms": 232453,
+      "name": "The Dream Is Over",
+      "url": "https://open.spotify.com/track/6wffAUccqKIcvdNiqgJzEA"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Can't Slow Down",
-        "url": "https://open.spotify.com/album/37lVwJXOk93Xblhs8GkVsY"
+        "name": "Wolves",
+        "url": "https://open.spotify.com/album/17q9CmOhDYE5vu1wGRWfzi"
       },
       "artists": [
-        {
-          "name": "Kayzo",
-          "url": "https://open.spotify.com/artist/72iCiKwu6nu6Qq9emIwzYv"
-        },
         {
           "name": "Story Of The Year",
           "url": "https://open.spotify.com/artist/0KDuKk6YdEu3hR56HtXmxt"
         }
       ],
-      "duration_ms": 230666,
-      "name": "Can't Slow Down",
-      "url": "https://open.spotify.com/track/3Dfr1VIJGTlnEymtHbrosb"
+      "duration_ms": 247950,
+      "name": "Goodnight, My Love",
+      "url": "https://open.spotify.com/track/0KRm82wbZfjdbaCy0fF69H"
     },
     {
       "added_at": null,

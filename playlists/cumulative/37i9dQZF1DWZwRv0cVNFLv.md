@@ -256,6 +256,6 @@
 | [Williamsburg Park I](https://open.spotify.com/track/6jlbLCUpYYtdaP9QiNJvBw) | [William R\. Walker](https://open.spotify.com/artist/08naVjWqOcpcZInrTpQ8bu) | [Williamsburg Park](https://open.spotify.com/album/1ZYJHFQNO0S6obemWNhDrl) | 3:49 | 2022-02-09 |  |
 | [Williamsburg Park II](https://open.spotify.com/track/3pGIES3WpoJs1vOAPP88Lu) | [William R\. Walker](https://open.spotify.com/artist/08naVjWqOcpcZInrTpQ8bu) | [Williamsburg Park](https://open.spotify.com/album/1ZYJHFQNO0S6obemWNhDrl) | 6:21 | 2022-02-09 |  |
 | [Windowside Chill](https://open.spotify.com/track/70H83tJZMGosUL2h5wMTDY) | [Snoozatronica](https://open.spotify.com/artist/6Ik1AwpZwK66FCXtsdPaLt) | [Through The Window](https://open.spotify.com/album/01K3ey1yKi5pK1Abq60ZpC) | 3:18 | 2022-06-03 |  |
-| [Windy State Rain](https://open.spotify.com/track/4lyBgF8EiRwYk9uDIubPDj) | [Elvine](https://open.spotify.com/artist/3udPu5UsIIGPmxUVqhjj2n) | [Heavy Clouds Above Chicago](https://open.spotify.com/album/1Thj8M5pb4p1EvDfEDha6H) | 2:21 | 2022-08-03 |  |
+| [Windy State Rain](https://open.spotify.com/track/4lyBgF8EiRwYk9uDIubPDj) | [esperos](https://open.spotify.com/artist/3nQdnUJzgAr6z8bsk87q0L) | [Heavy Clouds Above Chicago](https://open.spotify.com/album/1Thj8M5pb4p1EvDfEDha6H) | 2:21 | 2022-08-03 |  |
 
 \*This playlist was first scraped on 2022-03-23. Prior content cannot be recovered.

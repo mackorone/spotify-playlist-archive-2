@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMqPveJ+8B0Cysi1DxCFZXXZjIUC",
+  "snapshot_id": "AAAAABBmLZgQqjtRioWLMzlG+HhaVayq",
   "tracks": [
     {
       "added_at": "2026-09-18 19:07:30",
@@ -651,22 +651,6 @@
     {
       "added_at": "2026-09-18 19:07:30",
       "album": {
-        "name": "\u00a1BANG BANG!",
-        "url": "https://open.spotify.com/album/2ug2WZctSV73uTG44lJ3GM"
-      },
-      "artists": [
-        {
-          "name": "\u00bfT\u00e9o?",
-          "url": "https://open.spotify.com/artist/0jsnWH4QCKcAMpR7vEhh9u"
-        }
-      ],
-      "duration_ms": 142758,
-      "name": "DURO",
-      "url": "https://open.spotify.com/track/6ndhH1Tj2ffz1xWoYQ2e6I"
-    },
-    {
-      "added_at": "2026-09-18 19:07:30",
-      "album": {
         "name": "(nostalgia)",
         "url": "https://open.spotify.com/album/7Jc36cWAbQI2NpvcmBik5A"
       },
@@ -679,6 +663,22 @@
       "duration_ms": 204560,
       "name": "nostalgia",
       "url": "https://open.spotify.com/track/16kZ7Y8zNwrVJXXoo9lYeR"
+    },
+    {
+      "added_at": "2026-09-18 19:07:30",
+      "album": {
+        "name": "\u00a1BANG BANG!",
+        "url": "https://open.spotify.com/album/2ug2WZctSV73uTG44lJ3GM"
+      },
+      "artists": [
+        {
+          "name": "\u00bfT\u00e9o?",
+          "url": "https://open.spotify.com/artist/0jsnWH4QCKcAMpR7vEhh9u"
+        }
+      ],
+      "duration_ms": 142758,
+      "name": "DURO",
+      "url": "https://open.spotify.com/track/6ndhH1Tj2ffz1xWoYQ2e6I"
     },
     {
       "added_at": "2026-09-18 19:07:30",
@@ -771,22 +771,6 @@
     {
       "added_at": "2026-09-18 19:07:30",
       "album": {
-        "name": "Ivory (Marfil)",
-        "url": "https://open.spotify.com/album/3ZexesAv5PN4RPMiEkOEXC"
-      },
-      "artists": [
-        {
-          "name": "Omar Apollo",
-          "url": "https://open.spotify.com/artist/5FxD8fkQZ6KcsSYupDVoSO"
-        }
-      ],
-      "duration_ms": 146786,
-      "name": "En El Olvido",
-      "url": "https://open.spotify.com/track/6cj2ifwMpLG8EiOUGfsFX0"
-    },
-    {
-      "added_at": "2026-09-18 19:07:30",
-      "album": {
         "name": "Low Sun (Spotify OUTSIDE Version) - Live from Ghost Ranch",
         "url": "https://open.spotify.com/album/18kTggzUoBtbM6dQY3bzQc"
       },
@@ -799,6 +783,22 @@
       "duration_ms": 177026,
       "name": "Low Sun - (Spotify OUTSIDE Version) - Live from Ghost Ranch",
       "url": "https://open.spotify.com/track/4nGuaghHjPh6bIX1NNpGLF"
+    },
+    {
+      "added_at": "2026-09-18 19:07:30",
+      "album": {
+        "name": "Ivory (Marfil)",
+        "url": "https://open.spotify.com/album/3ZexesAv5PN4RPMiEkOEXC"
+      },
+      "artists": [
+        {
+          "name": "Omar Apollo",
+          "url": "https://open.spotify.com/artist/5FxD8fkQZ6KcsSYupDVoSO"
+        }
+      ],
+      "duration_ms": 146786,
+      "name": "En El Olvido",
+      "url": "https://open.spotify.com/track/6cj2ifwMpLG8EiOUGfsFX0"
     },
     {
       "added_at": "2026-09-18 19:07:30",

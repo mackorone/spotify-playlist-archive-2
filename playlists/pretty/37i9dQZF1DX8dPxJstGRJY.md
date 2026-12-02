@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8dPxJstGRJY.md) - [plain]
 
 > Pop classics and show tunes, sung by legendary classical voices\. Cover: Andrea Bocelli
 
-[Spotify](https://open.spotify.com/user/spotify) - 437,784 likes - 87 songs - 5 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 437,903 likes - 87 songs - 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8dPxJstGRJY.md) - [plain]
 | 43 | [Songbird \- Orchestral Version](https://open.spotify.com/track/6LutEnXy3mfA1pSglqssNO) | [Christine McVie](https://open.spotify.com/artist/6RCsx4p5smZHYz2P5HLcL2) | [Songbird \(Orchestral Version\)](https://open.spotify.com/album/2wPyxNiLVSmsPcgqUizdY2) | 3:38 |
 | 44 | [Hallelujah](https://open.spotify.com/track/1jTI06Buy2Tpoy2ddBwbX3) | [The Italian Tenors](https://open.spotify.com/artist/7a8BaftaL1KRlItwhsxNOU) | [Viva La Vita](https://open.spotify.com/album/64E2O1kyI9QZWGuptzmRiJ) | 3:14 |
 | 45 | [Il Mare Calmo della Sera \(feat\. Chris Stapleton\)](https://open.spotify.com/track/6hIPQdA0r7ulZQFnMakEdh) | [Andrea Bocelli](https://open.spotify.com/artist/3EA9hVIzKfFiQI0Kikz2wo), [Chris Stapleton](https://open.spotify.com/artist/4YLtscXsxbVgi031ovDDdh) | [Duets \(30th Anniversary\)](https://open.spotify.com/album/0Iv3XfTgPnPqxPyCf9yt2C) | 4:35 |
-| 46 | [So Far Away](https://open.spotify.com/track/3SGrE5fV1ys8ZyAAHcTL9B) | [Ronan Hardiman](https://open.spotify.com/artist/6UxYW4p6OoRf85fNMupsfV), [Amici forever](https://open.spotify.com/artist/2VOQX0sezyQ23LmfJNIcDX), [Prague Film Orchestra](https://open.spotify.com/artist/6CLo6dHLYutnDFkGsjrbps) | [Defined](https://open.spotify.com/album/2tTr8FUVIv2JnvODik4Tef) | 4:24 |
+| 46 | [So Far Away](https://open.spotify.com/track/3SGrE5fV1ys8ZyAAHcTL9B) | [Ronan Hardiman](https://open.spotify.com/artist/6UxYW4p6OoRf85fNMupsfV), [Amici forever](https://open.spotify.com/artist/2VOQX0sezyQ23LmfJNIcDX), [Prague Film Orchestra](https://open.spotify.com/artist/5o9IkeuZoaQm6r1xvYMTjS) | [Defined](https://open.spotify.com/album/2tTr8FUVIv2JnvODik4Tef) | 4:24 |
 | 47 | [The Lark's Last Song \(Liebesträume, S\. 541: No\. 3, Oh Lieb, so lang du lieben kannst\) \[Arr\. for Choir by Josh Madine\]](https://open.spotify.com/track/7aIDPYP4bWgRXfnw1YQCQt) | [Libera](https://open.spotify.com/artist/235C4ktJ2aGIyqaBlXyg7e) | [Dream](https://open.spotify.com/album/095QDJfBThZnsxe0AQqCPC) | 3:41 |
 | 48 | [Hero](https://open.spotify.com/track/6o9bPZq7uryo2bgq1lJaDm) | [Mark Vincent](https://open.spotify.com/artist/0pSg4jDXGzhiXGQaodiA90) | [In the Eyes of a Child](https://open.spotify.com/album/7tBSzCp4dIFyCA51NE4sr7) | 4:12 |
 | 49 | [Somewhere Over The Rainbow](https://open.spotify.com/track/1wgUTAbPQkblN0nykDueMI) | [Plácido Domingo](https://open.spotify.com/artist/4pU3BpenOZFEBzORx2YBJW) | [Because You're Mine](https://open.spotify.com/album/58fpQPkrpLYmBjkf5vLvGB) | 4:03 |
@@ -96,4 +96,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8dPxJstGRJY.md) - [plain]
 | 86 | [Beau Soir \- Voice](https://open.spotify.com/track/0gikrP8DY96Q6Xo08bIYWL) | [Claude Debussy](https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP), [Barbra Streisand](https://open.spotify.com/artist/7jmTilWYlKOuavFfmQAcu6), [Claus Ogerman](https://open.spotify.com/artist/3lZyF2ZG6fZLQvxgJU0y5r) | [Classical Barbra \(Re\-Mastered\)](https://open.spotify.com/album/2oO80GRPrKiWzAiOoXg3xp) | 2:41 |
 | 87 | [These Are Special Times](https://open.spotify.com/track/7nmumY8ELmqBhXPCF9IBBc) | [Diane Warren](https://open.spotify.com/artist/3A2jfQOLgo5rV4GYFHbEA2), [Jonathan Antoine](https://open.spotify.com/artist/2oYXPOHsXljvSD7jDatP22), [Royal Philharmonic Orchestra](https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1) | [These Are The Special Times \(Momenti Splendidi\)](https://open.spotify.com/album/2PG4FagRQNckeShV5upT71) | 4:08 |
 
-Snapshot ID: `AAAAAIswxE9V1dvaDCE25FVd6zU8Gf36`
+Snapshot ID: `AAAAAPSoO0jIzudKOElOf0/QvVTWjV4c`

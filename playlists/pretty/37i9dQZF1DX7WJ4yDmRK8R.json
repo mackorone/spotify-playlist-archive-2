@@ -1,12 +1,12 @@
 {
   "description": "This is the best of ska, new and classic. Travelers All Stars  on cover ",
-  "num_followers": 415314,
+  "num_followers": 415322,
   "original_name": "The Essential Ska",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOC8Po1/szyO7IasGEoo/U+AckAK",
+  "snapshot_id": "AAAAAG4wvnUAyW7JfwxjU1K7ZXvyegbr",
   "tracks": [
     {
       "added_at": "2026-10-16 06:00:42",
@@ -595,22 +595,6 @@
     {
       "added_at": "2026-10-16 06:00:42",
       "album": {
-        "name": "Tears of a Clown",
-        "url": "https://open.spotify.com/album/3ySSPA5ZmFTi0q9HbdpKtw"
-      },
-      "artists": [
-        {
-          "name": "The Beat",
-          "url": "https://open.spotify.com/artist/4R90PNicCsCsEoRm8XwiMS"
-        }
-      ],
-      "duration_ms": 167457,
-      "name": "Ranking Full Stop",
-      "url": "https://open.spotify.com/track/64LfShvHappqFPT3Ftwbjq"
-    },
-    {
-      "added_at": "2026-10-16 06:00:42",
-      "album": {
         "name": "A Passage In Time (Explicit Version)",
         "url": "https://open.spotify.com/album/2bEpe22aeh5r5UP0jHeggE"
       },
@@ -623,6 +607,22 @@
       "duration_ms": 388466,
       "name": "One More Minute",
       "url": "https://open.spotify.com/track/45Q1nT2ec3wXZV3RvS769L"
+    },
+    {
+      "added_at": "2026-10-16 06:00:42",
+      "album": {
+        "name": "Tears of a Clown",
+        "url": "https://open.spotify.com/album/3ySSPA5ZmFTi0q9HbdpKtw"
+      },
+      "artists": [
+        {
+          "name": "The Beat",
+          "url": "https://open.spotify.com/artist/4R90PNicCsCsEoRm8XwiMS"
+        }
+      ],
+      "duration_ms": 167457,
+      "name": "Ranking Full Stop",
+      "url": "https://open.spotify.com/track/64LfShvHappqFPT3Ftwbjq"
     },
     {
       "added_at": "2026-10-16 06:00:42",
@@ -659,22 +659,6 @@
     {
       "added_at": "2026-10-16 06:00:42",
       "album": {
-        "name": "Too Much Pressure",
-        "url": "https://open.spotify.com/album/5wnNTpK8zZCzbEblOvKmUV"
-      },
-      "artists": [
-        {
-          "name": "The Selecter",
-          "url": "https://open.spotify.com/artist/3wRksusBxJ6npu0PryYheF"
-        }
-      ],
-      "duration_ms": 231493,
-      "name": "Too Much Pressure",
-      "url": "https://open.spotify.com/track/5UwELoOykVTB1WiVknlyh4"
-    },
-    {
-      "added_at": "2026-10-16 06:00:42",
-      "album": {
         "name": "El Enemigo",
         "url": "https://open.spotify.com/album/3zz6uN6pTbTVNHNmzVrTXq"
       },
@@ -687,6 +671,22 @@
       "duration_ms": 212253,
       "name": "La \u00daltima Carta",
       "url": "https://open.spotify.com/track/2A66FBk36QAMcOychXojNS"
+    },
+    {
+      "added_at": "2026-10-16 06:00:42",
+      "album": {
+        "name": "Too Much Pressure",
+        "url": "https://open.spotify.com/album/5wnNTpK8zZCzbEblOvKmUV"
+      },
+      "artists": [
+        {
+          "name": "The Selecter",
+          "url": "https://open.spotify.com/artist/3wRksusBxJ6npu0PryYheF"
+        }
+      ],
+      "duration_ms": 231493,
+      "name": "Too Much Pressure",
+      "url": "https://open.spotify.com/track/5UwELoOykVTB1WiVknlyh4"
     },
     {
       "added_at": "2026-10-16 06:00:42",
@@ -1051,22 +1051,6 @@
     {
       "added_at": "2026-10-16 06:00:42",
       "album": {
-        "name": "Reggae Greats",
-        "url": "https://open.spotify.com/album/4X1ILb0MYP4JB6KQGtULc0"
-      },
-      "artists": [
-        {
-          "name": "Jimmy Cliff",
-          "url": "https://open.spotify.com/artist/3rJ3m1tM6vUgiWLjfV8sRf"
-        }
-      ],
-      "duration_ms": 159400,
-      "name": "You Can Get It If You Really Want",
-      "url": "https://open.spotify.com/track/6IwTuQuQ4suJTQ43plwZef"
-    },
-    {
-      "added_at": "2026-10-16 06:00:42",
-      "album": {
         "name": "Class of Nations",
         "url": "https://open.spotify.com/album/0j2TrwJjrxrhg07Orrmmj1"
       },
@@ -1079,6 +1063,22 @@
       "duration_ms": 191824,
       "name": "Marchez",
       "url": "https://open.spotify.com/track/6p58iYVehQwqvMKPgSENyE"
+    },
+    {
+      "added_at": "2026-10-16 06:00:42",
+      "album": {
+        "name": "Reggae Greats",
+        "url": "https://open.spotify.com/album/4X1ILb0MYP4JB6KQGtULc0"
+      },
+      "artists": [
+        {
+          "name": "Jimmy Cliff",
+          "url": "https://open.spotify.com/artist/3rJ3m1tM6vUgiWLjfV8sRf"
+        }
+      ],
+      "duration_ms": 159400,
+      "name": "You Can Get It If You Really Want",
+      "url": "https://open.spotify.com/track/6IwTuQuQ4suJTQ43plwZef"
     },
     {
       "added_at": "2026-10-16 06:00:42",
@@ -1179,22 +1179,6 @@
     {
       "added_at": "2026-10-16 06:00:42",
       "album": {
-        "name": "388",
-        "url": "https://open.spotify.com/album/7edG5yOWTvv6lVhB0NNlt6"
-      },
-      "artists": [
-        {
-          "name": "The Coral",
-          "url": "https://open.spotify.com/artist/6OiHleP2bHM18dXq4aZQWt"
-        }
-      ],
-      "duration_ms": 187062,
-      "name": "Leave It In The Past",
-      "url": "https://open.spotify.com/track/7juxf6MgWlYbt5hLhbaJxv"
-    },
-    {
-      "added_at": "2026-10-16 06:00:42",
-      "album": {
         "name": "The Essential Fishbone",
         "url": "https://open.spotify.com/album/5A34elKkckMgG5Y4tMAi2H"
       },
@@ -1223,6 +1207,22 @@
       "duration_ms": 229813,
       "name": "Hey Road",
       "url": "https://open.spotify.com/track/0GnkpXQV1n2W6gJ5Mq4b9T"
+    },
+    {
+      "added_at": "2026-10-16 06:00:42",
+      "album": {
+        "name": "388",
+        "url": "https://open.spotify.com/album/7edG5yOWTvv6lVhB0NNlt6"
+      },
+      "artists": [
+        {
+          "name": "The Coral",
+          "url": "https://open.spotify.com/artist/6OiHleP2bHM18dXq4aZQWt"
+        }
+      ],
+      "duration_ms": 187062,
+      "name": "Leave It In The Past",
+      "url": "https://open.spotify.com/track/7juxf6MgWlYbt5hLhbaJxv"
     },
     {
       "added_at": "2026-10-16 06:00:42",
@@ -1491,22 +1491,6 @@
     {
       "added_at": "2026-10-16 06:00:42",
       "album": {
-        "name": "Cold in the City",
-        "url": "https://open.spotify.com/album/55U2sYG01pdlcsY847uw0z"
-      },
-      "artists": [
-        {
-          "name": "Millington",
-          "url": "https://open.spotify.com/artist/674oSgXMvyLNHMGQKHcUpp"
-        }
-      ],
-      "duration_ms": 206163,
-      "name": "Cold in the City",
-      "url": "https://open.spotify.com/track/15W2XqolwVw2F8TYNMTP7r"
-    },
-    {
-      "added_at": "2026-10-16 06:00:42",
-      "album": {
         "name": "Don't Speak",
         "url": "https://open.spotify.com/album/7b7AM8NvWaj5A8iyEAvjTw"
       },
@@ -1523,6 +1507,22 @@
       "duration_ms": 280293,
       "name": "Don't Speak",
       "url": "https://open.spotify.com/track/7D823Ok1jHreqNkVwic81R"
+    },
+    {
+      "added_at": "2026-10-16 06:00:42",
+      "album": {
+        "name": "Cold in the City",
+        "url": "https://open.spotify.com/album/55U2sYG01pdlcsY847uw0z"
+      },
+      "artists": [
+        {
+          "name": "Millington",
+          "url": "https://open.spotify.com/artist/674oSgXMvyLNHMGQKHcUpp"
+        }
+      ],
+      "duration_ms": 206163,
+      "name": "Cold in the City",
+      "url": "https://open.spotify.com/track/15W2XqolwVw2F8TYNMTP7r"
     },
     {
       "added_at": "2026-10-16 06:00:42",
@@ -1575,22 +1575,6 @@
     {
       "added_at": "2026-10-16 06:00:42",
       "album": {
-        "name": "University",
-        "url": "https://open.spotify.com/album/0Ljrx55mzrcgccJD6KSSmi"
-      },
-      "artists": [
-        {
-          "name": "Millington",
-          "url": "https://open.spotify.com/artist/674oSgXMvyLNHMGQKHcUpp"
-        }
-      ],
-      "duration_ms": 214000,
-      "name": "University",
-      "url": "https://open.spotify.com/track/63boKN9qNhEnKvLXnAZtvl"
-    },
-    {
-      "added_at": "2026-10-16 06:00:42",
-      "album": {
         "name": "Broadcasting to the Nations",
         "url": "https://open.spotify.com/album/3RrUzc5Tuxt481nSHDWpKS"
       },
@@ -1603,6 +1587,22 @@
       "duration_ms": 196773,
       "name": "Revolution Riot",
       "url": "https://open.spotify.com/track/7FK3roNAFpxl3vfhtRiPH9"
+    },
+    {
+      "added_at": "2026-10-16 06:00:42",
+      "album": {
+        "name": "University",
+        "url": "https://open.spotify.com/album/0Ljrx55mzrcgccJD6KSSmi"
+      },
+      "artists": [
+        {
+          "name": "Millington",
+          "url": "https://open.spotify.com/artist/674oSgXMvyLNHMGQKHcUpp"
+        }
+      ],
+      "duration_ms": 214000,
+      "name": "University",
+      "url": "https://open.spotify.com/track/63boKN9qNhEnKvLXnAZtvl"
     },
     {
       "added_at": "2026-10-16 06:00:42",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZxM58TRkuqg.md) - [plain]
 
 > Deretan musik Indonesia terpopuler saat ini\.  Cover: Mario G Klau, Lyodra
 
-[Spotify](https://open.spotify.com/user/spotify) - 788,110 likes - 101 songs - 6 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 788,102 likes - 101 songs - 6 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZxM58TRkuqg.md) - [plain]
 | 12 | [bergema sampai selamanya](https://open.spotify.com/track/1RaJdXCj61oSRUUciGKoWe) | [Nadhif Basalamah](https://open.spotify.com/artist/6UgERnTHmjk3qXM9x5vzyO) | [bergema sampai selamanya](https://open.spotify.com/album/0kHOWC0D1GUQmvIz2nK1Mc) | 3:18 |
 | 13 | [iqro'](https://open.spotify.com/track/1w0tQpNChqgM7oBWsV3erJ) | [Raim Laode](https://open.spotify.com/artist/5LcNPa8f8bRmZqELgoRFkN) | [Iqro'](https://open.spotify.com/album/1tfOH9j7lcUsCMByB3j6RC) | 3:54 |
 | 14 | [Terbuang Dalam Waktu](https://open.spotify.com/track/5fmyW3X3kncOOVlmcWhORH) | [Barasuara](https://open.spotify.com/artist/5RbI1PF4n02wWKmgjk7hAE) | [Jalaran Sadrah](https://open.spotify.com/album/65hiBZugUD4hPjDM4RurWC) | 4:41 |
-| 15 | [KOPDES](https://open.spotify.com/track/0BPUWH111fESmUAqtGXd5U) | [Juan Reza](https://open.spotify.com/artist/1BHC0jEJgDvNXlLhojMUbf), [Silet Open Up](https://open.spotify.com/artist/5naPJsWUJ6y22yKXA6dX36), [Roy Ricardo](https://open.spotify.com/artist/5FNjcLo3JUBlYPrOH2bOIr) | [KOPDES](https://open.spotify.com/album/7th9VYwBBMnarku0vkEMck) | 4:01 |
+| 15 | [KOPDES](https://open.spotify.com/track/0BPUWH111fESmUAqtGXd5U) | [Juan Reza](https://open.spotify.com/artist/1BHC0jEJgDvNXlLhojMUbf), [Silet Open Up](https://open.spotify.com/artist/5naPJsWUJ6y22yKXA6dX36), [Roy Ricardo](https://open.spotify.com/artist/5FNjcLo3JUBlYPrOH2bOIr) | [KOPDES](https://open.spotify.com/album/7th9VYwBBMnarku0vkEMck) | 3:30 |
 | 16 | [Beranjak](https://open.spotify.com/track/3VDyZtx4ixbiM6UFsshwCb) | [Awdella](https://open.spotify.com/artist/2A7XpBQ8X227lVi5BphdPw) | [Beranjak](https://open.spotify.com/album/2OcyX9fqBm9UqozlqgDR7J) | 3:38 |
 | 17 | [Siapa Aku Sebenarnya?](https://open.spotify.com/track/7BFfiTpxxbtNiGjoqCyuuf) | [Celyna Grace](https://open.spotify.com/artist/7ofzlcvCaN0u5naaoIiPKi) | [Siapa Aku Sebenarnya?](https://open.spotify.com/album/0j4RMnYFaNNHrAnWg5Q4Zq) | 4:14 |
 | 18 | [Rabun Jauh](https://open.spotify.com/track/670sqeIKIxTu0DweRjnjKt) | [Bernadya](https://open.spotify.com/artist/47z98pKd71yIbgXwe9LPVC) | [Rabun Jauh](https://open.spotify.com/album/0gD4VL7vdxZfeUkRfTpLRM) | 2:55 |
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZxM58TRkuqg.md) - [plain]
 | 100 | [Unspoken Goodbye](https://open.spotify.com/track/4R2TH8TO2JkjcHbWiQIgoD) | [Jordy Riz](https://open.spotify.com/artist/02b3NF3lcXPtBGDsrWAbfo) | [Never Ours](https://open.spotify.com/album/7IZqcST46LL3ByZTt4nbRu) | 3:36 |
 | 101 | [Strategi Memilikimu](https://open.spotify.com/track/1mwLvEiFXRKrxdFIDiuySS) | [Alisha Dira](https://open.spotify.com/artist/7HGA1yaatBdtc7N7S7gPFi) | [Strategi Memilikimu](https://open.spotify.com/album/6h0LAtMzO6fNCDQjgsQUtJ) | 3:34 |
 
-Snapshot ID: `AAAAAKg+J8CmkDkJyFAH/+ikSLWBBqPp`
+Snapshot ID: `AAAAAJO2bt81gvdTfmCkaJ3TWa03zmdB`

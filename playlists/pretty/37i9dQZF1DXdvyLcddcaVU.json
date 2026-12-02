@@ -1,12 +1,12 @@
 {
   "description": "#fyp\n",
-  "num_followers": 880958,
+  "num_followers": 881012,
   "original_name": "t'as la ref ?",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAE/yXjYiD7lPeRKhX2aT/7DzBOBQ",
+  "snapshot_id": "AAAAAMdPwqPTmbSfaPsokExNfqr7QNqh",
   "tracks": [
     {
       "added_at": "2026-10-14 13:35:02",
@@ -95,6 +95,22 @@
       "duration_ms": 193072,
       "name": "Habiba",
       "url": "https://open.spotify.com/track/1ixnGkLXZJuEueqJioIjmm"
+    },
+    {
+      "added_at": "2026-12-01 19:31:38",
+      "album": {
+        "name": "IN INFINITUM",
+        "url": "https://open.spotify.com/album/0TTw79ACe1zYcMGZxuFhM0"
+      },
+      "artists": [
+        {
+          "name": "SDM",
+          "url": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
+        }
+      ],
+      "duration_ms": 187880,
+      "name": "\u00c7A CHAUFFE",
+      "url": "https://open.spotify.com/track/5zj2b4dFoGXkpsxV2BkN5x"
     },
     {
       "added_at": "2026-11-06 12:20:43",
@@ -195,6 +211,26 @@
       "duration_ms": 142613,
       "name": "Shotta's.",
       "url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3"
+    },
+    {
+      "added_at": "2026-12-01 19:26:43",
+      "album": {
+        "name": "Burn This Shit Down (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/0jgRjaxbK29djrWFc8qcTN"
+      },
+      "artists": [
+        {
+          "name": "Travis Scott",
+          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "duration_ms": 260000,
+      "name": "Burn This Shit Down (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -1125,26 +1161,6 @@
       "url": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb"
     },
     {
-      "added_at": "2026-06-09 14:17:45",
-      "album": {
-        "name": "S\u00e9 Miimii",
-        "url": "https://open.spotify.com/album/6POEgRFXk9dDYxWvQW8To4"
-      },
-      "artists": [
-        {
-          "name": "Miimii KDS",
-          "url": "https://open.spotify.com/artist/0mpZpEH8VcL0tYoGLhR8sd"
-        },
-        {
-          "name": "DJ SKYCEE",
-          "url": "https://open.spotify.com/artist/2LhAINHQMEMY2qL0AyNHmv"
-        }
-      ],
-      "duration_ms": 121858,
-      "name": "S\u00e9 Miimii",
-      "url": "https://open.spotify.com/track/46BNhNbHZi98svu6pFwYVq"
-    },
-    {
       "added_at": "2026-09-10 22:02:05",
       "album": {
         "name": "Vibin",
@@ -1355,22 +1371,6 @@
       "duration_ms": 156186,
       "name": "Entre nous",
       "url": "https://open.spotify.com/track/4zLOxRhqBNFePYic2RhGt0"
-    },
-    {
-      "added_at": "2026-10-08 22:01:51",
-      "album": {
-        "name": "GOTY EDITION",
-        "url": "https://open.spotify.com/album/5gzgpxFb9278tbOEbMrMBi"
-      },
-      "artists": [
-        {
-          "name": "Jolagreen23",
-          "url": "https://open.spotify.com/artist/2jZ78PLlC1PuYKQ2bVwRvz"
-        }
-      ],
-      "duration_ms": 184720,
-      "name": "300.000",
-      "url": "https://open.spotify.com/track/7It4MD8ok9QJIZ63hl2hc1"
     },
     {
       "added_at": "2026-11-12 23:01:42",

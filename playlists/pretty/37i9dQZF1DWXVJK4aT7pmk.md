@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVJK4aT7pmk.md) - [plain]
 
 > Catch the hottest Punjabi tracks\. Cover: Sidhu Moosewala
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,585,031 likes - 50 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,585,360 likes - 50 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVJK4aT7pmk.md) - [plain]
 | 49 | [One Call Away](https://open.spotify.com/track/2Wtl8Lr6ZF2XSnGcakH4zG) | [Arjan Dhillon](https://open.spotify.com/artist/64DvMieEUCdrYKmEIhDt8G), [Jazzy B](https://open.spotify.com/artist/25bvyjHJAszeSV3q0TmEhY), [Mxrci](https://open.spotify.com/artist/5Us2dsq4VHlfLbKOrskg7K) | [Enigma](https://open.spotify.com/album/0mUdGUIB3n2lIXkarHHHyf) | 3:04 |
 | 50 | [Shady AF](https://open.spotify.com/track/33K736rFp5T2TvQluF5B9O) | [Jass Goraya](https://open.spotify.com/artist/69HryyPGvyQHAbI0K5ulce), [Prem Dhillon](https://open.spotify.com/artist/6IP4VnqS1pOiQcPVP4zx0H), [CHEETAH](https://open.spotify.com/artist/48jxktLmsxYggMW9XpdI15) | [The Takeover](https://open.spotify.com/album/7BO4EeSXksZZ8s5GZ88cE1) | 3:15 |
 
-Snapshot ID: `AAAAAHbaRjelAxjrpiBE3eEz70GB13yM`
+Snapshot ID: `AAAAAIiZOkgEZESfDGgbGvP0QG5oj8QC`

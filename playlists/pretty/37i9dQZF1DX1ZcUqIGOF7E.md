@@ -1,0 +1,47 @@
+pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1ZcUqIGOF7E.md) - [plain](/playlists/plain/37i9dQZF1DX1ZcUqIGOF7E) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DX1ZcUqIGOF7E)
+
+### [GTAVI Radio: Emotion 98.3](https://open.spotify.com/playlist/37i9dQZF1DX1ZcUqIGOF7E)
+
+> Doug Van Dyke \(Doug Stanhope\) reminds us that ballads are the only fix to life’s ups and downs on Emotion 98.3\. Pack your tissues and your microphone.
+
+[Spotify](https://open.spotify.com/user/spotify) - 21,925 likes - 35 songs - 2 hr 38 min
+
+| No. | Title | Artist(s) | Album | Length |
+|---|---|---|---|---|
+| 1 | [Hard to Say I'm Sorry / Get Away](https://open.spotify.com/track/5dVKhxdQopMxc7sFNP7agq) | [Chicago](https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0) | [The Very Best of Chicago: Only the Beginning](https://open.spotify.com/album/0z3eL2W3UZVcBiOWwe461h) | 5:06 |
+| 2 | [Listen To Your Heart](https://open.spotify.com/track/1WrwmNLeltkG6BuXv2DEWS) | [Roxette](https://open.spotify.com/artist/2SHhfs4BiDxGQ3oxqf0UHY) | [Look Sharp! 30th Anniversary Edition](https://open.spotify.com/album/70EpMMqKGTqr61NHxBlLvt) | 5:28 |
+| 3 | [Against All Odds \(Take a Look at Me Now\) \- 2016 Remaster](https://open.spotify.com/track/63CHa6rmamv9OsehkRD8oz) | [Phil Collins](https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp) | [The Singles \(Expanded\)](https://open.spotify.com/album/7yZHLfxqiGPbSQLrVJljah) | 3:26 |
+| 4 | [Father Figure](https://open.spotify.com/track/1dPDTi85C6Bek1K0EKB51K) | [George Michael](https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo) | [Father Figure](https://open.spotify.com/album/6j96ZIHgpevcc1XVVBEUQ5) | 5:40 |
+| 5 | [Alone](https://open.spotify.com/track/54b8qPFqYqIndfdxiLApea) | [Heart](https://open.spotify.com/artist/34jw2BbxjoYalTp8cJFCPv) | [Bad Animals](https://open.spotify.com/album/56dfEbntfVTMCxjrjggL1e) | 3:38 |
+| 6 | [It Keeps You Runnin'](https://open.spotify.com/track/5wFdcY9O6cEn1PL6V3AEmu) | [The Doobie Brothers](https://open.spotify.com/artist/39T6qqI0jDtSWWioX8eGJz) | [Takin' It to the Streets](https://open.spotify.com/album/6yXfAEtkB6MUyhRkiGg5X2) | 4:17 |
+| 7 | [Lie To Me](https://open.spotify.com/track/2o3eZ4Y0PbtaYgpzIDQWL2) | [Chris Isaak](https://open.spotify.com/artist/7290H8m1Dwt8G7jm1y9CQx) | [Chris Isaak](https://open.spotify.com/album/6TSG34NxECXMGlZr04k6WB) | 4:13 |
+| 8 | [Stop Draggin' My Heart Around \(with Tom Petty and The Heartbreakers\) \- 2016 Remaster](https://open.spotify.com/track/66LhCsc06aTa2Ig7iYPDSP) | [Stevie Nicks](https://open.spotify.com/artist/7crPfGd2k81ekOoSqQKWWz), [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [Bella Donna \(2016 Remastered\)](https://open.spotify.com/album/0IomjU2bXFng4LQBYn7Het) | 4:04 |
+| 9 | [Devil Woman \- 2001 Remaster](https://open.spotify.com/track/29YcYtqUNLWaYvGVGdYtZy) | [Cliff Richard](https://open.spotify.com/artist/2nvKpWcP8etYTq4JrRiUiy) | [I'm Nearly Famous](https://open.spotify.com/album/3zNPtljTj1NPNfs1H4hEqn) | 3:37 |
+| 10 | [All Out of Love](https://open.spotify.com/track/7dQC53NiYOY9gKg3Qsu2Bs) | [Air Supply](https://open.spotify.com/artist/4xXCRXOfQKQ2gjWxNhNzYW) | [Lost in Love](https://open.spotify.com/album/3fB2z5YtmKvSCu77Z3nTnW) | 4:03 |
+| 11 | [In the Air Tonight](https://open.spotify.com/track/63WVeFX5l2UHPhLlQv0ipB) | [Phil Collins](https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp) | [R\-Kive](https://open.spotify.com/album/70H64F7Q65tqTkRf3qxAzs) | 5:30 |
+| 12 | [But I Think It's A Dream](https://open.spotify.com/track/6mM4FYEtBWaosh60vaJTgh) | [Captain & Tennille](https://open.spotify.com/artist/7BEfMxbaqx6dOpbtlEqScm) | [Keeping Our Love Warm](https://open.spotify.com/album/2gmNIveGdMhCIRDvQ3wFiO) | 4:13 |
+| 13 | [The Flame](https://open.spotify.com/track/528CAH5pTLq86oZ52fHifA) | [Cheap Trick](https://open.spotify.com/artist/1LB8qB5BPb3MHQrfkvifXU) | [Lap Of Luxury](https://open.spotify.com/album/1aYjx4tcmci0lYwT5sKgvM) | 5:40 |
+| 14 | [I Guess That's Why They Call It The Blues](https://open.spotify.com/track/23l1kVpqMVREiwU1YAlcr4) | [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [Too Low For Zero](https://open.spotify.com/album/0OmYuz9hwn1XoqmDaU0yJ7) | 4:45 |
+| 15 | [No Regrets](https://open.spotify.com/track/6hzqAmGSQv3Sb5tY0WB8RA) | [The Walker Brothers](https://open.spotify.com/artist/49WlsIvcUYj7Awo93hDKgf) | [No Regrets](https://open.spotify.com/album/3idhSBAaROCp9U4fQCj4Xs) | 5:43 |
+| 16 | [Drive](https://open.spotify.com/track/3wfujdbamR3Z46F4xav7LM) | [The Cars](https://open.spotify.com/artist/6DCIj8jNaNpBz8e5oKFPtp) | [Heartbeat City](https://open.spotify.com/album/5ycnwHGkzOlTuMOI3Zh4iO) | 3:54 |
+| 17 | [Love Bites](https://open.spotify.com/track/4qWizh4UB8BuSypZ3T1zAz) | [Def Leppard](https://open.spotify.com/artist/6H1RjVyNruCmrBEWRbD0VZ) | [Hysteria](https://open.spotify.com/album/1ja2qzCrh6bZykcojbZs82) | 5:46 |
+| 18 | [Baby, I Love Your Way / Freebird](https://open.spotify.com/track/7oTHmN972nHbhijwBYy9su) | [Will To Power](https://open.spotify.com/artist/63I04Kj1gXC1LLSVcrOzLN) | [Schmusesongs Vol\. 1](https://open.spotify.com/album/0VsEEKlpQHOPrQms0RYAg6) | 4:07 |
+| 19 | [Stranger In My House](https://open.spotify.com/track/3byhGb1jyYOj8uNhA1UXoO) | [Ronnie Milsap](https://open.spotify.com/artist/6Sb8EHpZvyjSTT5KD9DjUZ) | [Sings His Best Hits For Capitol Records](https://open.spotify.com/album/4WQmzwrNO6bk1P6J0szhq5) | 4:13 |
+| 20 | [In the Mood \- 2006 Remaster](https://open.spotify.com/track/1fOrdq5lDitklPno27DeHV) | [Robert Plant](https://open.spotify.com/artist/1OwarW4LEHnoep20ixRA0y) | [The Principle of Moments](https://open.spotify.com/album/7GwY9afibQt4oUfsOucXpl) | 5:22 |
+| 21 | [On My Own](https://open.spotify.com/track/5HrVgmO1govSOrPUehW1VV) | [Patti LaBelle](https://open.spotify.com/artist/0ty0xha1dbprYIUAQufkFn), [Michael McDonald](https://open.spotify.com/artist/24hJWbo98sH84tb0nkeaqy) | [Winner In You](https://open.spotify.com/album/5wESpjGUZ1QKY2DziNM5fN) | 4:50 |
+| 22 | [All By Myself \- Single Version](https://open.spotify.com/track/6G3DBTj1s8fuKMAvzTK5JI) | [Eric Carmen](https://open.spotify.com/artist/2ekjTXgjxbWwBX5lTAj4DU) | [The Definitive Collection](https://open.spotify.com/album/02CxAhdSRhzcm6XQ8m5RNp) | 4:31 |
+| 23 | [Trouble](https://open.spotify.com/track/04ijIUVdT4Qy1SBWFUPROY) | [Lindsey Buckingham](https://open.spotify.com/artist/3Dzj993UEz8Z5ovxuirzFO) | [Law and Order](https://open.spotify.com/album/38UhlwlFmxKBRVCUdaY21m) | 3:56 |
+| 24 | [Angel Of The Morning](https://open.spotify.com/track/11y8GSP2ASv8S9n0FiiDva) | [Juice Newton](https://open.spotify.com/artist/4L1z1IcfK7lbqx8izGHaw5) | [Juice](https://open.spotify.com/album/13TOuCZy3QU2Tt1llKPUqc) | 4:10 |
+| 25 | [The Way It Is](https://open.spotify.com/track/6V50MyHPGhEmwYu0Wdyf0t) | [Bruce Hornsby and the Range](https://open.spotify.com/artist/7CwJ4VEWs7HV7MWQt9cgyk) | [The Way It Is](https://open.spotify.com/album/243jhZJtyIZtEkrD6vhRLn) | 4:57 |
+| 26 | [Dream Weaver](https://open.spotify.com/track/74DrA5fFoGSy4xgkZarZtP) | [Gary Wright](https://open.spotify.com/artist/3z6Uf5IZkN4TogRpRpgD84) | [The Dream Weaver](https://open.spotify.com/album/0tFPDkiH2TpnjoVcrWtZHp) | 4:16 |
+| 27 | [Tonight, Tonight, Tonight](https://open.spotify.com/track/5Djof0IgvGDl5RN0TZnNgT) | [Genesis](https://open.spotify.com/artist/3CkvROUTQ6nRi9yQOcsB50) | [Invisible Touch](https://open.spotify.com/album/7jYfZ6i2taKDkiuxncR8P1) | 4:28 |
+| 28 | [How Long](https://open.spotify.com/track/6Wgst4P9SOnc6WGLtfTb1z) | [Ace](https://open.spotify.com/artist/6QNkSI0c63lCTNXpHDBiqP) | [Five\-A\-Side](https://open.spotify.com/album/0Co0NZP0lt2Qi7rHZDngxh) | 3:24 |
+| 29 | [The Captain of Her Heart](https://open.spotify.com/track/5EwltLwI9hRLyiTUAjMsQ6) | [Double](https://open.spotify.com/artist/4NOA8osMRoNN1FZ5vrR4y2) | [Blue](https://open.spotify.com/album/2HcvBDlEXTVoDc6cudfagT) | 4:34 |
+| 30 | [Fool \(If You Think It's Over\)](https://open.spotify.com/track/0UHiH4dy1hXULYl8CgNxRV) | [Chris Rea](https://open.spotify.com/artist/5KEG7G8LDYlHgFDqZyEEs2) | [Whatever Happened to Benny Santini?](https://open.spotify.com/album/2A2QeagYGmPHhuavSFQXnL) | 4:44 |
+| 31 | [Overnite](https://open.spotify.com/track/5G9Vy0SF7a0sBYMRFM6lWN) | [Scritti Politti](https://open.spotify.com/artist/59luKpdal8UwxcuLJNoKwS) | [Provision](https://open.spotify.com/album/430UGbBovXlE3CRl1PGINW) | 4:44 |
+| 32 | [Voices](https://open.spotify.com/track/1E6caAhjKnBEGcO4tgoVJ0) | [Russ Ballard](https://open.spotify.com/artist/1TOvAjOdz0YBx2wVRlBvFA) | [Russ Ballard](https://open.spotify.com/album/1hGYJPEaXCWmspAjcQQfEC) | 5:34 |
+| 33 | [Coming Around Again](https://open.spotify.com/track/58Ga5VQlZMnCUV6ZRqf76k) | [Carly Simon](https://open.spotify.com/artist/4FtSnMlCVxCswABUmdhwpm) | [Coming Around Again](https://open.spotify.com/album/53533bK65tCzXnCdM5itUX) | 3:39 |
+| 34 | [When You're In Love With A Beautiful Woman](https://open.spotify.com/track/1UiKUFbCfgbVjwY8W657Pv) | [Dr\. Hook](https://open.spotify.com/artist/2Mhi3jfuRSdbVZPdjqsnnN) | [Pleasure & Pain](https://open.spotify.com/album/35XG1sovYmuWPpYCJsEX6F) | 2:58 |
+| 35 | [Kiss You All Over](https://open.spotify.com/track/2DizXuCkbDsLcGYu0XtE1I) | [Exile](https://open.spotify.com/artist/2enKa9Yqr6PZy3xGlxQEu7) | [Mixed Emotions](https://open.spotify.com/album/5LqH5E2B4PUklSMj49IMjj) | 4:56 |
+
+Snapshot ID: `AAAAAHaNBL9OxoK8Uiqfdi7DZkaQ3fhp`

@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2022-01-21",
-  "description": "Ou\u00e7a BUDAH e mais mulheres incr\u00edveis no volume m\u00e1ximo! Ou\u00e7a Maria Beth\u00e2nia e mais mulheres incr\u00edveis no volume m\u00e1ximo! Co-curado por <a href=\"spotify:artist:78WvOgIBo2emAnJLbv7nXO\">BUDAH</a>",
-  "name": "EQUAL Brasil",
+  "description": "Mulheres que marcaram o ano de 2026 na m\u00fasica - pelas nossas editoras. Ou\u00e7a no volume m\u00e1ximo! ",
+  "name": "O Melhor de EQUAL Brasil 2026",
   "tracks": [
     {
       "album": {
@@ -655,6 +655,24 @@
     },
     {
       "album": {
+        "name": "Estrela",
+        "url": "https://open.spotify.com/album/7rqbuDl2LJx0ebJUWDKjsJ"
+      },
+      "artists": [
+        {
+          "name": "UANA",
+          "url": "https://open.spotify.com/artist/2fHwMQjss3D6RfkPN0ZkwO"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187578,
+      "name": "A Estrela",
+      "url": "https://open.spotify.com/track/4ccQhtL76jcpLcPoIMiMnq"
+    },
+    {
+      "album": {
         "name": "Aleat\u00f3rias",
         "url": "https://open.spotify.com/album/7l7O18Vj86XDa46RroXjpJ"
       },
@@ -1032,10 +1050,28 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 183210,
       "name": "a1",
       "url": "https://open.spotify.com/track/6hUeReosw7wnQ2EMit2Rgk"
+    },
+    {
+      "album": {
+        "name": "REIMAGIN\u00c1RIO",
+        "url": "https://open.spotify.com/album/23jlk5jfOi5avX1JVZWF5v"
+      },
+      "artists": [
+        {
+          "name": "Claudia Leitte",
+          "url": "https://open.spotify.com/artist/2OjoIDVPQKT9B7loZbPEfp"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176915,
+      "name": "Abelha Rainha",
+      "url": "https://open.spotify.com/track/2hls78NLsCkgmAkq2UoH3u"
     },
     {
       "album": {
@@ -1108,7 +1144,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 224466,
       "name": "Acalanto",
       "url": "https://open.spotify.com/track/5TTWOyGAjATPEuDiTIRd62"
@@ -1537,6 +1573,24 @@
     },
     {
       "album": {
+        "name": "Ai, Que Ci\u00fame",
+        "url": "https://open.spotify.com/album/6UMzCWpCuNe9vVJH48ZvG4"
+      },
+      "artists": [
+        {
+          "name": "Ana Laura Lopes",
+          "url": "https://open.spotify.com/artist/0uGD30yANzeWbNUAQoiJF2"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160588,
+      "name": "Ai, Que Ci\u00fame",
+      "url": "https://open.spotify.com/track/715HUkc9npkx00kT8MsbCB"
+    },
+    {
+      "album": {
         "name": "Miucha canta Vin\u00edcius & Vin\u00edcius",
         "url": "https://open.spotify.com/album/7kliSLW5Nxb9pZuh5mFPwj"
       },
@@ -1822,6 +1876,28 @@
       "duration_ms": 304866,
       "name": "Algu\u00e9m Me Avisou/Acreditar/Sonho Meu",
       "url": "https://open.spotify.com/track/6YJIXLfsDa9sR5iTmlCkoX"
+    },
+    {
+      "album": {
+        "name": "Quarto Cora\u00e7\u00e3o",
+        "url": "https://open.spotify.com/album/6o6okkJ5d9iwA0VAha2IXv"
+      },
+      "artists": [
+        {
+          "name": "Joyce Alane",
+          "url": "https://open.spotify.com/artist/3oDfBqnWBkgMSag02YYXHG"
+        },
+        {
+          "name": "Agnes Nunes",
+          "url": "https://open.spotify.com/artist/0OVOH98bZTn0lsdL7MclGw"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169066,
+      "name": "Algu\u00e9m Melhor",
+      "url": "https://open.spotify.com/track/3xPL74iZjL7Ndl2znVQDjX"
     },
     {
       "album": {
@@ -3214,7 +3290,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 226427,
       "name": "ARRUME-SE COMIGO",
       "url": "https://open.spotify.com/track/2sfvrhzNdjTDjQyMROmfHs"
@@ -3406,7 +3482,7 @@
       ],
       "date_added": "2023-09-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 121031,
       "name": "Atlanta - Spotify Singles",
       "url": "https://open.spotify.com/track/40gXrlLYOAK6O4QVunjRRp"
@@ -3886,6 +3962,28 @@
       "duration_ms": 256743,
       "name": "Bandida - Remix",
       "url": "https://open.spotify.com/track/3uCaGqSBKi5ujNvPqZosnl"
+    },
+    {
+      "album": {
+        "name": "BANDIDONA BB LINDA",
+        "url": "https://open.spotify.com/album/6zl7j5YXQlcjiofKnDw1e3"
+      },
+      "artists": [
+        {
+          "name": "Ra\u00edssa Real",
+          "url": "https://open.spotify.com/artist/17SKZag0ny1UYaeuEJdyqk"
+        },
+        {
+          "name": "Chris Beats Zn",
+          "url": "https://open.spotify.com/artist/0YOr5sV4zMMyj5xviWiFjW"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132000,
+      "name": "BANDIDONA BB LINDA",
+      "url": "https://open.spotify.com/track/0y1TC0lz0ANIA1bOh9WIvN"
     },
     {
       "album": {
@@ -4936,7 +5034,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 128000,
       "name": "Bonde do esculacho",
       "url": "https://open.spotify.com/track/7cTN37m9Lhl1p6QAH5d0V6"
@@ -5218,7 +5316,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 174465,
       "name": "Break Me Off",
       "url": "https://open.spotify.com/track/0KDYm0fzKFjavVoRA0T3vM"
@@ -5872,7 +5970,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 183000,
       "name": "Caminhador",
       "url": "https://open.spotify.com/track/3fGnaaAry8lj1k65QBiUTp"
@@ -6020,7 +6118,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 163897,
       "name": "Candidato",
       "url": "https://open.spotify.com/track/2ZHoXrDBfOdt3SU0IM7VIW"
@@ -6241,6 +6339,24 @@
     },
     {
       "album": {
+        "name": "Coisas Naturais",
+        "url": "https://open.spotify.com/album/2PRDU8Oeb9f0lpgSjbaJXE"
+      },
+      "artists": [
+        {
+          "name": "Marina Sena",
+          "url": "https://open.spotify.com/artist/0nFdWpwl7h6fp3ADRyG14L"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 73661,
+      "name": "CARNAVAL",
+      "url": "https://open.spotify.com/track/3CaW1cyS7f9PC8Bf0XCpZ6"
+    },
+    {
+      "album": {
         "name": "Carrossel",
         "url": "https://open.spotify.com/album/6HX2UuIXOHTMP5Wrijn1xo"
       },
@@ -6270,7 +6386,7 @@
       ],
       "date_added": "2026-07-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-04",
+      "date_removed": null,
       "duration_ms": 302549,
       "name": "Carta Branca / Tr\u00eas Palavras / Nem Pensar - Ao Vivo",
       "url": "https://open.spotify.com/track/3ogXYZ71jgO9hxfhIkfkDp"
@@ -6767,6 +6883,28 @@
     },
     {
       "album": {
+        "name": "Circo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/7B5Tyl9g7Z3J00ptBEetSk"
+      },
+      "artists": [
+        {
+          "name": "Paula Fernandes",
+          "url": "https://open.spotify.com/artist/1nca3OA1kKCpP6aPJcBL92"
+        },
+        {
+          "name": "Simone Mendes",
+          "url": "https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170526,
+      "name": "Circo - Ao Vivo",
+      "url": "https://open.spotify.com/track/6vAktd1q4mCewhxKRlCSla"
+    },
+    {
+      "album": {
         "name": "Indigo Borboleta Anil",
         "url": "https://open.spotify.com/album/7GCAjZgKwHBucSRz7rQize"
       },
@@ -7000,7 +7138,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 216224,
       "name": "COISAS GRANDES",
       "url": "https://open.spotify.com/track/1lVjMAOMmLesaeQ7njDcZU"
@@ -7337,6 +7475,32 @@
     },
     {
       "album": {
+        "name": "Copacabana",
+        "url": "https://open.spotify.com/album/6ylV7GsWXQUvPRa8rbYfic"
+      },
+      "artists": [
+        {
+          "name": "Lourena",
+          "url": "https://open.spotify.com/artist/3jLj1sAQaEpLpktyJmyGIh"
+        },
+        {
+          "name": "Luedji Luna",
+          "url": "https://open.spotify.com/artist/0sWTkzCrdEvuX7Du6MFLzc"
+        },
+        {
+          "name": "Malibu",
+          "url": "https://open.spotify.com/artist/0PMk31f9Log4ixwUUY40p6"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202477,
+      "name": "Copacabana",
+      "url": "https://open.spotify.com/track/04gUXiclg2dWKTWI2cUb71"
+    },
+    {
+      "album": {
         "name": "Timeline",
         "url": "https://open.spotify.com/album/1oiKxPK04HMTSuksPSMUgI"
       },
@@ -7660,7 +7824,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 250970,
       "name": "Cranes in the Sky",
       "url": "https://open.spotify.com/track/48EjSdYh8wz2gBxxqzrsLe"
@@ -8348,7 +8512,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 163764,
       "name": "Dedo no Gatilho",
       "url": "https://open.spotify.com/track/3wZMF4qdGh3wQoPi4dFuGa"
@@ -9110,7 +9274,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 200989,
       "name": "Dharma",
       "url": "https://open.spotify.com/track/5jSzJVIrtAaj6xQtslPBq8"
@@ -9190,7 +9354,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 191088,
       "name": "Dilema",
       "url": "https://open.spotify.com/track/4fJWANIINf6cHT0woUuxkL"
@@ -9274,6 +9438,50 @@
       "duration_ms": 221538,
       "name": "Dil\u00favio",
       "url": "https://open.spotify.com/track/2munsJnflycsB0jAPgDxaU"
+    },
+    {
+      "album": {
+        "name": "O Come\u00e7o de Algo Novo",
+        "url": "https://open.spotify.com/album/0v78d5gyOHWhxexMv0QEwf"
+      },
+      "artists": [
+        {
+          "name": "Afrodite Bxd",
+          "url": "https://open.spotify.com/artist/6yofdBnMvY2T1pjLwlN6i5"
+        },
+        {
+          "name": "Duquesa",
+          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
+        },
+        {
+          "name": "Taleko",
+          "url": "https://open.spotify.com/artist/1YMyvUKZLJeBYhN9nmJhyz"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176000,
+      "name": "Ding Dong",
+      "url": "https://open.spotify.com/track/769Gi21VgDNZY3jsS6gJnP"
+    },
+    {
+      "album": {
+        "name": "O Melhor De Mim (Ao Vivo)",
+        "url": "https://open.spotify.com/album/46PTw3tiyZoQXh1DySE873"
+      },
+      "artists": [
+        {
+          "name": "Simone Mendes",
+          "url": "https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198823,
+      "name": "Direitos Iguais - Ao Vivo",
+      "url": "https://open.spotify.com/track/5KXnmEJ4VmmYpSd2fCy0ec"
     },
     {
       "album": {
@@ -9904,7 +10112,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 242352,
       "name": "Donas do Plaque",
       "url": "https://open.spotify.com/track/0mdytA1LWltYL5LPzE3ltU"
@@ -10807,6 +11015,28 @@
     },
     {
       "album": {
+        "name": "escapismo",
+        "url": "https://open.spotify.com/album/4GeMvdIy9pvdgujgRmjavJ"
+      },
+      "artists": [
+        {
+          "name": "Gabi Melim",
+          "url": "https://open.spotify.com/artist/4FrPUH8ZkNnw9DPpqts5OM"
+        },
+        {
+          "name": "Lu\u00edsa Sonza",
+          "url": "https://open.spotify.com/artist/4PzYKhC14sTJNEr0dzoo0d"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180343,
+      "name": "escapismo",
+      "url": "https://open.spotify.com/track/5iT4Hmll1xk9eEiGg6zrTS"
+    },
+    {
+      "album": {
         "name": "Sinto Muito",
         "url": "https://open.spotify.com/album/2KL9wBrkZmBeElWCKBuAiV"
       },
@@ -11522,7 +11752,7 @@
       ],
       "date_added": "2024-03-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 326533,
       "name": "Ex-Factor",
       "url": "https://open.spotify.com/track/2VjXGuPVVxyhMgER3Uz2Fe"
@@ -11785,6 +12015,24 @@
     },
     {
       "album": {
+        "name": "Ver\u00e3o da Sensa\u00e7\u00e3o",
+        "url": "https://open.spotify.com/album/34t32sJpOWxuQvwOfzCIey"
+      },
+      "artists": [
+        {
+          "name": "Yasmin Sensa\u00e7\u00e3o",
+          "url": "https://open.spotify.com/artist/30tExRU8h8VOiCeL9ia2aK"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147224,
+      "name": "Fanatismo",
+      "url": "https://open.spotify.com/track/5agQBdgdGVOGiTnNNemHOY"
+    },
+    {
+      "album": {
         "name": "Fantasmas de N\u00f3s",
         "url": "https://open.spotify.com/album/4RoNIzFfgHwJyvbmF5lZKm"
       },
@@ -12028,7 +12276,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 201621,
       "name": "Feature Me",
       "url": "https://open.spotify.com/track/1CcorUngVSo7k2GX8GLB53"
@@ -12064,7 +12312,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 152195,
       "name": "FEEL SOMETHING",
       "url": "https://open.spotify.com/track/20QCGkd9sKJKuBbkWUkb3b"
@@ -12086,6 +12334,28 @@
       "duration_ms": 196600,
       "name": "Feirinha da Pavuna (Confus\u00e3o de Legumes)",
       "url": "https://open.spotify.com/track/1WVwzE16WxGYVydJSUhWq6"
+    },
+    {
+      "album": {
+        "name": "Feiti\u00e7o",
+        "url": "https://open.spotify.com/album/3GRJF0oBM0ZPUgdoAyCjtJ"
+      },
+      "artists": [
+        {
+          "name": "Mariana Volker",
+          "url": "https://open.spotify.com/artist/0L8NDdn0V7vaqvUyibKLmq"
+        },
+        {
+          "name": "Rachel Reis",
+          "url": "https://open.spotify.com/artist/12i4XNuGj3mOnIsmeyw1HR"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196201,
+      "name": "Feiti\u00e7o",
+      "url": "https://open.spotify.com/track/29wwUpwmxfcQEg8hWyQIvd"
     },
     {
       "album": {
@@ -13660,7 +13930,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 162797,
       "name": "Gin Com Suco De Laranja",
       "url": "https://open.spotify.com/track/5SUAeZK4t0cgV4xf7ZK6QM"
@@ -14014,7 +14284,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 215492,
       "name": "Here We Go (Uh Oh)",
       "url": "https://open.spotify.com/track/5ShqaLCQm38x3Y1K4kQDqm"
@@ -14102,7 +14372,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 141742,
       "name": "HISTERIA",
       "url": "https://open.spotify.com/track/4SWO4FtUOn5N34iyT4cr2M"
@@ -14802,7 +15072,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 225454,
       "name": "INTUI\u00c7\u00c3O",
       "url": "https://open.spotify.com/track/0maxReIRGuc3rYIaAc2qxW"
@@ -14914,7 +15184,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 130285,
       "name": "JA FAZEM HORAS",
       "url": "https://open.spotify.com/track/3ktjRiYWnKIJv277yiaDGC"
@@ -15200,7 +15470,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 186666,
       "name": "Juicy",
       "url": "https://open.spotify.com/track/64WK0FPVYNJkFsRFICD4kA"
@@ -15244,6 +15514,24 @@
       "duration_ms": 229312,
       "name": "Jurema do Mar",
       "url": "https://open.spotify.com/track/1MgxzC2nIvg5yn7r4ZUp8U"
+    },
+    {
+      "album": {
+        "name": "Cacha\u00e7a e Pared\u00e3o, Vol. 1",
+        "url": "https://open.spotify.com/album/6mB4QDkNr8JBKVMnFdElsT"
+      },
+      "artists": [
+        {
+          "name": "Manu",
+          "url": "https://open.spotify.com/artist/0CdnnCbbKD4oIzBmxi2o7r"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151248,
+      "name": "Jurer\u00ea (Volta pro Teu Dengo)",
+      "url": "https://open.spotify.com/track/3g3Ae1LiAPOjGDhh8oAd0o"
     },
     {
       "album": {
@@ -16493,6 +16781,40 @@
     },
     {
       "album": {
+        "name": "Machine",
+        "url": "https://open.spotify.com/album/1oJnkZN4sHgx9vRwbOd2hk"
+      },
+      "artists": [
+        {
+          "name": "Bia Soull",
+          "url": "https://open.spotify.com/artist/0VYAyZttWMdlpWDl07itbd"
+        },
+        {
+          "name": "Vita",
+          "url": "https://open.spotify.com/artist/6dfQmJiIvW1OedMalPDMnO"
+        },
+        {
+          "name": "Adame DJ",
+          "url": "https://open.spotify.com/artist/7lOdAZzqR1Ju4bhq1kZUvy"
+        },
+        {
+          "name": "DJ CARLOZS",
+          "url": "https://open.spotify.com/artist/1tdUkusb60eDS6p0fgXexU"
+        },
+        {
+          "name": "DJ LUKINHAS",
+          "url": "https://open.spotify.com/artist/1ftCFF307OmsAVDAHHpn07"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203076,
+      "name": "Machine",
+      "url": "https://open.spotify.com/track/5iiJgAxw4oWc1apcCSQ9Ij"
+    },
+    {
+      "album": {
         "name": "MACIA BAHIA",
         "url": "https://open.spotify.com/album/2izmFvNA5URpZJ7eiAm1ac"
       },
@@ -17099,6 +17421,24 @@
     },
     {
       "album": {
+        "name": "Mares da Espanha / Palavras de Rita / Diz Que Fui Por A\u00ed (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0K3AFoxXjbC8s845JsUYBz"
+      },
+      "artists": [
+        {
+          "name": "Maria Beth\u00e2nia",
+          "url": "https://open.spotify.com/artist/3f5VCwd57gZsqMad28jyLV"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152094,
+      "name": "Mares da Espanha - Ao Vivo",
+      "url": "https://open.spotify.com/track/4JezCGwd9kujHk55Z2cPfZ"
+    },
+    {
+      "album": {
         "name": "Margarida Perfumada",
         "url": "https://open.spotify.com/album/2PscMuM1kzWxvUdyqa7519"
       },
@@ -17666,7 +18006,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 175200,
       "name": "Me Tem",
       "url": "https://open.spotify.com/track/2LOJz7RtrxujgbDrOF5FeO"
@@ -17754,7 +18094,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 180000,
       "name": "Medley 4x4",
       "url": "https://open.spotify.com/track/5iwPuUC3SCUxZ753JeGJEn"
@@ -17932,7 +18272,7 @@
       ],
       "date_added": "2026-07-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 302000,
       "name": "MELHOR NOT\u00cdCIA",
       "url": "https://open.spotify.com/track/4DqQqIMiD3YqnUwR13xLmA"
@@ -17958,6 +18298,24 @@
       "duration_ms": 227215,
       "name": "melhor sozinha :-)-:",
       "url": "https://open.spotify.com/track/0gpZ8zy9OAE98nNBVIxWvi"
+    },
+    {
+      "album": {
+        "name": "NOSSOS PASSOS - Parte 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5Golc35kmWHhYJo2Q8MKQ0"
+      },
+      "artists": [
+        {
+          "name": "Cristinas",
+          "url": "https://open.spotify.com/artist/7DmKgIhj9hUClv6a1iF4Q3"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174084,
+      "name": "Melhores Estranhos - Ao Vivo",
+      "url": "https://open.spotify.com/track/1Rngrk3mdzbRluwOPVsu6V"
     },
     {
       "album": {
@@ -18619,6 +18977,24 @@
     },
     {
       "album": {
+        "name": "Mar\u00edlia Mendon\u00e7a: Sentimento Louco (M\u00fasica da S\u00e9rie Original Amazon Prime)",
+        "url": "https://open.spotify.com/album/6gXIrQucEJrSjWxJZn61l0"
+      },
+      "artists": [
+        {
+          "name": "Mar\u00edlia Mendon\u00e7a",
+          "url": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221410,
+      "name": "Minha Heran\u00e7a",
+      "url": "https://open.spotify.com/track/18s4aBaBI64S70hv3ghiDw"
+    },
+    {
+      "album": {
         "name": "Minha Heran\u00e7a (Ao Vivo)",
         "url": "https://open.spotify.com/album/2boxN9IacevwsFdvVPJ4xO"
       },
@@ -19244,7 +19620,7 @@
       ],
       "date_added": "2025-02-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 242600,
       "name": "Mundo das Espertas",
       "url": "https://open.spotify.com/track/65PfSR01GTeObr5iapDNT3"
@@ -20402,7 +20778,7 @@
       ],
       "date_added": "2024-10-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 187405,
       "name": "Novinho Chora",
       "url": "https://open.spotify.com/track/5QP1fLUkCtROoIGWTSKQR3"
@@ -20428,7 +20804,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 143856,
       "name": "Novo Movimento",
       "url": "https://open.spotify.com/track/0J1QGax7lTFTIhVMi6REKD"
@@ -20494,6 +20870,28 @@
       "duration_ms": 529585,
       "name": "Numanice Lud Session - Modo Avi\u00e3o / A Tua Voz / 700 Por Hora / Radar / A M\u00fasica Mais Triste do Ano - Ao vivo",
       "url": "https://open.spotify.com/track/3hXCANK2ys6D2HZE3kuDfz"
+    },
+    {
+      "album": {
+        "name": "Nunca (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1Hu9FD0vAoKNhlCifNYl3S"
+      },
+      "artists": [
+        {
+          "name": "Duda Bertelli",
+          "url": "https://open.spotify.com/artist/0Zuy8Df6xyPDVxstUOsHQO"
+        },
+        {
+          "name": "Mariana Fagundes",
+          "url": "https://open.spotify.com/artist/63yBOaK3N1kG2g1M5ZxBox"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142699,
+      "name": "Nunca - Ao Vivo",
+      "url": "https://open.spotify.com/track/1VS0p774MhhcDUdNqrqVUI"
     },
     {
       "album": {
@@ -21236,7 +21634,7 @@
       ],
       "date_added": "2026-01-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 156500,
       "name": "O que a Julia vai ser?",
       "url": "https://open.spotify.com/track/7LzAlJ41rNAtvLJZC7xnks"
@@ -21548,7 +21946,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 155595,
       "name": "Olha na Minha Cara",
       "url": "https://open.spotify.com/track/6ICyicVvXIS8Xx9MrqaurO"
@@ -21831,6 +22229,24 @@
     },
     {
       "album": {
+        "name": "Chama no Breg\u00e3o 2 | Vol. 2 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1j4DtyNxlFCvz97NPluobZ"
+      },
+      "artists": [
+        {
+          "name": "Raphaela Santos",
+          "url": "https://open.spotify.com/artist/1xUYzPQi0zdezdLkEjuqQH"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164304,
+      "name": "Orgulho Apagou - Ao Vivo",
+      "url": "https://open.spotify.com/track/7hzmedIETbZqX4tHnCJiMs"
+    },
+    {
+      "album": {
         "name": "Rimas & Melodias",
         "url": "https://open.spotify.com/album/55K5ih7JhMrNR6YecU84Vb"
       },
@@ -22056,6 +22472,24 @@
       "duration_ms": 179368,
       "name": "Oxum",
       "url": "https://open.spotify.com/track/74cfc18Lsm3WoibKvpce27"
+    },
+    {
+      "album": {
+        "name": "Oy\u00e1 por N\u00f3s (Mangueira)",
+        "url": "https://open.spotify.com/album/2pm6c2QgmsI7ImGuNEcr0L"
+      },
+      "artists": [
+        {
+          "name": "Daniela Mercury",
+          "url": "https://open.spotify.com/artist/2krrkKvM52JgvfGu2Uewbg"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225333,
+      "name": "Oy\u00e1 por N\u00f3s (Mangueira)",
+      "url": "https://open.spotify.com/track/7237MSe4oWExQNFSzMYBnN"
     },
     {
       "album": {
@@ -23528,7 +23962,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 183510,
       "name": "PONTO MAIS ALTO",
       "url": "https://open.spotify.com/track/6l28Fqcrg4tG81zlDSCELE"
@@ -24218,7 +24652,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 197647,
       "name": "Prisioneira de Mim",
       "url": "https://open.spotify.com/track/6wt6zTlUopQ8yR1rTUZIrA"
@@ -24504,6 +24938,28 @@
       "duration_ms": 185466,
       "name": "Pr\u00edncipe Encantado",
       "url": "https://open.spotify.com/track/6mgPf1zvEz6UcL9eo9PstI"
+    },
+    {
+      "album": {
+        "name": "PR\u00d3LOGO (Levando O Sol Comigo)",
+        "url": "https://open.spotify.com/album/4By2pwKdLSDPNyoEbrAcX5"
+      },
+      "artists": [
+        {
+          "name": "NandaTsunami",
+          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
+        },
+        {
+          "name": "Supernova Ent",
+          "url": "https://open.spotify.com/artist/3prRKGJz16RRMRSIM97nHw"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132000,
+      "name": "PR\u00d3LOGO (Levando O Sol Comigo)",
+      "url": "https://open.spotify.com/track/6gp2F6jcBdNllpl5yE7kn9"
     },
     {
       "album": {
@@ -25169,6 +25625,28 @@
     },
     {
       "album": {
+        "name": "Quem Errou Fui Eu",
+        "url": "https://open.spotify.com/album/7uTrbsqHdVGFAvV76RXlbR"
+      },
+      "artists": [
+        {
+          "name": "Mannda Lym",
+          "url": "https://open.spotify.com/artist/78WvOgIBo2emAnJLbv7nXO"
+        },
+        {
+          "name": "Bruna Lipiani",
+          "url": "https://open.spotify.com/artist/3qsb1v2HkuCUWGWI0rHOPK"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169852,
+      "name": "Quem Errou Fui Eu",
+      "url": "https://open.spotify.com/track/1Y1gRxdngXDaLJXqBL9hvX"
+    },
+    {
+      "album": {
         "name": "Quem Jura Mente",
         "url": "https://open.spotify.com/album/5xKZcT2cd4xVQ0OAhuu6y3"
       },
@@ -25292,7 +25770,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 123128,
       "name": "QUENTE",
       "url": "https://open.spotify.com/track/0u36aIP4TgvvRcvP8GxB9C"
@@ -25969,6 +26447,24 @@
     },
     {
       "album": {
+        "name": "Esquina do Sol",
+        "url": "https://open.spotify.com/album/5X30ATquawvTC3sySlEtMv"
+      },
+      "artists": [
+        {
+          "name": "Mari Froes",
+          "url": "https://open.spotify.com/artist/60oAQJsBmykZP3GwjbSL6S"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204208,
+      "name": "Reza Braba",
+      "url": "https://open.spotify.com/track/05IQB3ByghBrhl1U0hYA6a"
+    },
+    {
+      "album": {
         "name": "Mate Ou Morra",
         "url": "https://open.spotify.com/album/344humbhc6gfKZdZLqCRdY"
       },
@@ -26014,7 +26510,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 177584,
       "name": "Roda Viva",
       "url": "https://open.spotify.com/track/0S9IVxPtzRXvJzT7YOWx1t"
@@ -26040,7 +26536,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 183428,
       "name": "Romance de Fevereiro",
       "url": "https://open.spotify.com/track/0MI5t0bfLWpgQ8VBBvFOLr"
@@ -26558,7 +27054,7 @@
       ],
       "date_added": "2026-01-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-01",
+      "date_removed": null,
       "duration_ms": 191810,
       "name": "Sa\u00ed para ver o mar",
       "url": "https://open.spotify.com/track/3IFWQxX0TlPCKlyju1kAHB"
@@ -27171,6 +27667,24 @@
     },
     {
       "album": {
+        "name": "Brega da Morena 2.0",
+        "url": "https://open.spotify.com/album/07OtuzvT4alF2W8E8KLlab"
+      },
+      "artists": [
+        {
+          "name": "Simone Morena",
+          "url": "https://open.spotify.com/artist/6ZLrr7ThUgVtMaIZRAhK9R"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205147,
+      "name": "Ser\u00e1 Tarde Demais",
+      "url": "https://open.spotify.com/track/2n7AWpAXJauJKLejzW4uxo"
+    },
+    {
+      "album": {
         "name": "Set Ajc",
         "url": "https://open.spotify.com/album/3DymWr7vqMdUQbX7ko9OFh"
       },
@@ -27236,7 +27750,7 @@
       ],
       "date_added": "2024-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 265234,
       "name": "Set Ajc 2",
       "url": "https://open.spotify.com/track/2QidZpzobGL0Mhmq25oKdK"
@@ -28233,6 +28747,24 @@
     },
     {
       "album": {
+        "name": "Sua Vez De Terminar (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5gCT5DQ1zZFdQWGIMkXVd1"
+      },
+      "artists": [
+        {
+          "name": "Priscila Senna",
+          "url": "https://open.spotify.com/artist/44F6hbmusaHQR96WFbo6Lv"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186086,
+      "name": "Sua Vez De Terminar - Ao Vivo",
+      "url": "https://open.spotify.com/track/4zs2OiwpfrNUvuObP9Bjgl"
+    },
+    {
+      "album": {
         "name": "GRACINHA",
         "url": "https://open.spotify.com/album/0Nf3vjP7Uxtnyxt3GTibrS"
       },
@@ -28500,6 +29032,52 @@
       "duration_ms": 174915,
       "name": "s\u00f3 dessa vez",
       "url": "https://open.spotify.com/track/6xecMMyNysSPvshPPnlxdq"
+    },
+    {
+      "album": {
+        "name": "S\u00f3 Elas (feat. Klessinha, Fernanda e Amanda, Gabi & Rapha & Filtr Music Brasil) [Ao Vivo]",
+        "url": "https://open.spotify.com/album/0yb9fMx7K43iNHL3wzXgNO"
+      },
+      "artists": [
+        {
+          "name": "Yasmin Santos",
+          "url": "https://open.spotify.com/artist/597XBqZtaiZC7laCNx3nVz"
+        },
+        {
+          "name": "Raphaela Santos",
+          "url": "https://open.spotify.com/artist/1xUYzPQi0zdezdLkEjuqQH"
+        },
+        {
+          "name": "Fiorella",
+          "url": "https://open.spotify.com/artist/6cX9Qyl1Ug5lli2y2yBm52"
+        },
+        {
+          "name": "Reddy",
+          "url": "https://open.spotify.com/artist/7nOz5jOgDguue2Zbr7W603"
+        },
+        {
+          "name": "Klessinha",
+          "url": "https://open.spotify.com/artist/6pNNbixzbEeQvi5jMaxugZ"
+        },
+        {
+          "name": "Fernanda e Amanda",
+          "url": "https://open.spotify.com/artist/3l28N5cWmSQEXuhMvZNaW8"
+        },
+        {
+          "name": "Gabi & Rapha",
+          "url": "https://open.spotify.com/artist/0wFCZHWqWZeqZGxnEPCaBD"
+        },
+        {
+          "name": "Filtr Music Brasil",
+          "url": "https://open.spotify.com/artist/3HS6PhyJJP5YNb5OFw1E5Q"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154026,
+      "name": "S\u00f3 Elas (feat. Klessinha, Fernanda e Amanda, Gabi & Rapha & Filtr Music Brasil) - Ao Vivo",
+      "url": "https://open.spotify.com/track/0OphSZmgHVpdXHVr9No13U"
     },
     {
       "album": {
@@ -29157,6 +29735,24 @@
     },
     {
       "album": {
+        "name": "Mari no Barzinho (Ao Vivo em Fortaleza)",
+        "url": "https://open.spotify.com/album/6P4kv2DgtMn2d9YnxZYBrX"
+      },
+      "artists": [
+        {
+          "name": "Mari Fernandez",
+          "url": "https://open.spotify.com/artist/0BHm7qbh3ENxvXzkQAG7MP"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167692,
+      "name": "Telefone Sem Fio - Ao Vivo",
+      "url": "https://open.spotify.com/track/0mo4IFJlaejAEzwUmyOyTD"
+    },
+    {
+      "album": {
         "name": "Telepatia",
         "url": "https://open.spotify.com/album/3VqbvFIVanUEBnSHnIVNHS"
       },
@@ -29655,6 +30251,32 @@
     },
     {
       "album": {
+        "name": "IRREFRE\u00c1VEL (EP\u00cdLOGO)",
+        "url": "https://open.spotify.com/album/5n6TkcQDHprWUoPPiZE5Y0"
+      },
+      "artists": [
+        {
+          "name": "Mc Luanna",
+          "url": "https://open.spotify.com/artist/6VpdTQWCRE01WVoEuby2a6"
+        },
+        {
+          "name": "Ci\u00e7a",
+          "url": "https://open.spotify.com/artist/0lUYB8xnN8wbO41njBbep4"
+        },
+        {
+          "name": "Greezy",
+          "url": "https://open.spotify.com/artist/3exY81LSlWqpL03GFPTEgB"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128181,
+      "name": "Tira Meu Nome da Boca",
+      "url": "https://open.spotify.com/track/2qQ4MOfz8ncY43DdtNMOAj"
+    },
+    {
+      "album": {
         "name": "Tira Uma Foto",
         "url": "https://open.spotify.com/album/7Bvg4IJIBa2ewWmOEHe7X1"
       },
@@ -30034,7 +30656,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 249218,
       "name": "touch myself",
       "url": "https://open.spotify.com/track/3tyDv1Qwsr7MSZB45ywgj7"
@@ -30314,6 +30936,24 @@
       "duration_ms": 193449,
       "name": "Tropical do Brasil",
       "url": "https://open.spotify.com/track/6xxQg0AaTIJXWkaQXczGFv"
+    },
+    {
+      "album": {
+        "name": "BRUTAL PARA\u00cdSO",
+        "url": "https://open.spotify.com/album/3MhU6GRGIRgdjoDgltogAQ"
+      },
+      "artists": [
+        {
+          "name": "Lu\u00edsa Sonza",
+          "url": "https://open.spotify.com/artist/4PzYKhC14sTJNEr0dzoo0d"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 112276,
+      "name": "Tropical Paradise",
+      "url": "https://open.spotify.com/track/1aOo5rg36qqtvFllrGbOT5"
     },
     {
       "album": {
@@ -30663,6 +31303,24 @@
     },
     {
       "album": {
+        "name": "T\u00f4 Bem (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4kWqk2i4C8ymIwahXm6v2Z"
+      },
+      "artists": [
+        {
+          "name": "Simaria",
+          "url": "https://open.spotify.com/artist/1DvMyNx25NgalSWBp0kZWF"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177968,
+      "name": "T\u00f4 Bem - Ao Vivo",
+      "url": "https://open.spotify.com/track/1EM8eeis0fqn5HKtaxYIv8"
+    },
+    {
+      "album": {
         "name": "T\u00f4 de Partida",
         "url": "https://open.spotify.com/album/50f6RFDOEIod99NJVc274S"
       },
@@ -30846,6 +31504,28 @@
       "duration_ms": 209250,
       "name": "Um dia eu te encontro",
       "url": "https://open.spotify.com/track/37QAkaScwdWBOwj8pBpCLo"
+    },
+    {
+      "album": {
+        "name": "\u00d3pera Grunkie",
+        "url": "https://open.spotify.com/album/1W3vMj7OmKb8SwdiHwpHfK"
+      },
+      "artists": [
+        {
+          "name": "Marina Lima",
+          "url": "https://open.spotify.com/artist/28IcRPf399RPv4TUiZ7uol"
+        },
+        {
+          "name": "Ana Frango El\u00e9trico",
+          "url": "https://open.spotify.com/artist/7uvxsk688pwnBNA62cTKS1"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149500,
+      "name": "Um Dia na Vida",
+      "url": "https://open.spotify.com/track/3LqY0uafhBzb1qW29UhZ8n"
     },
     {
       "album": {
@@ -31398,7 +32078,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 218666,
       "name": "Verdades amargas",
       "url": "https://open.spotify.com/track/4io6XR0J4fX4UgOLPGfnQy"
@@ -31731,6 +32411,50 @@
     },
     {
       "album": {
+        "name": "EQUILIBRIVM II",
+        "url": "https://open.spotify.com/album/0SU1jLaS0QasvGqIT8XIVg"
+      },
+      "artists": [
+        {
+          "name": "Anitta",
+          "url": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
+        },
+        {
+          "name": "Los Brasileros",
+          "url": "https://open.spotify.com/artist/0j1Tuh5A6zWMI4nAjPjBsW"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164511,
+      "name": "Voc\u00ea J\u00e1 Sabe",
+      "url": "https://open.spotify.com/track/0kcS3YhPRQnpUOUSiHDW1R"
+    },
+    {
+      "album": {
+        "name": "Voc\u00ea Marcou",
+        "url": "https://open.spotify.com/album/1DXaDsZwRUTHYgN2ORtROt"
+      },
+      "artists": [
+        {
+          "name": "Noara Marques",
+          "url": "https://open.spotify.com/artist/4eFqje2bI9eezAflyVBbIB"
+        },
+        {
+          "name": "Rainha da Farra",
+          "url": "https://open.spotify.com/artist/0AEVIV7men6BB9fGD9qNd1"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172135,
+      "name": "Voc\u00ea Marcou",
+      "url": "https://open.spotify.com/track/3mq1Kd7PwTprLFHYNFWCcG"
+    },
+    {
+      "album": {
         "name": "A Paix\u00e3o Tem Mem\u00f3ria",
         "url": "https://open.spotify.com/album/0RHOy2yMiGSIctpV7ediQl"
       },
@@ -31970,7 +32694,7 @@
       ],
       "date_added": "2026-01-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-02",
       "duration_ms": 204767,
       "name": "voc\u00ea vai gostar",
       "url": "https://open.spotify.com/track/6Tz1pVZASlwQAAEi7Rb9Ut"
@@ -32090,6 +32814,24 @@
       "duration_ms": 198895,
       "name": "Voltei Pra Mim",
       "url": "https://open.spotify.com/track/3eRFn9YJBN2l2TmQkEQUlS"
+    },
+    {
+      "album": {
+        "name": "CARRANCA",
+        "url": "https://open.spotify.com/album/0cdntdbjR5jgoKaIHSXJuK"
+      },
+      "artists": [
+        {
+          "name": "Urias",
+          "url": "https://open.spotify.com/artist/6BXiBj4eAZsiynbcmSRHUs"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253914,
+      "name": "Vontade De Voar",
+      "url": "https://open.spotify.com/track/7w8IIeqtYJBodS0P9zB0El"
     },
     {
       "album": {
@@ -32489,6 +33231,24 @@
     },
     {
       "album": {
+        "name": "ZAZA",
+        "url": "https://open.spotify.com/album/4wUsPVUyVmpw52IqkWfClM"
+      },
+      "artists": [
+        {
+          "name": "IZA",
+          "url": "https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198175,
+      "name": "Zaza",
+      "url": "https://open.spotify.com/track/4DsxUkkPv7SPXTxMuVUW1A"
+    },
+    {
+      "album": {
         "name": "Leci Brand\u00e3o",
         "url": "https://open.spotify.com/album/4AnfgQ4FOryX8qy0w1xzm6"
       },
@@ -32649,6 +33409,24 @@
     },
     {
       "album": {
+        "name": "\u00c9 Falta Sua (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1MRqZ59ooXyNaxEsVWzHip"
+      },
+      "artists": [
+        {
+          "name": "Bruna Lipiani",
+          "url": "https://open.spotify.com/artist/3qsb1v2HkuCUWGWI0rHOPK"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132399,
+      "name": "\u00c9 Falta Sua - Ao Vivo",
+      "url": "https://open.spotify.com/track/54Nzo3u1Ae4r3eIutiJCnc"
+    },
+    {
+      "album": {
         "name": "\u00c9 o Poder",
         "url": "https://open.spotify.com/album/0Fdps7yyNESfqZsISQSsOc"
       },
@@ -32708,6 +33486,24 @@
       "duration_ms": 164307,
       "name": "\u00c9 Por Isso Que Sofre",
       "url": "https://open.spotify.com/track/2wjTTRCmCeaNrpFG4YVsFy"
+    },
+    {
+      "album": {
+        "name": "Fire Arena \u2764\ufe0f\u200d\ud83d\udd25",
+        "url": "https://open.spotify.com/album/5XBlACB0p8q28Or9SiCSBL"
+      },
+      "artists": [
+        {
+          "name": "Ana Castela",
+          "url": "https://open.spotify.com/artist/2CKOmarVWvWqkNWUatHCex"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163722,
+      "name": "\u00c9 Que Eu N\u00e3o Te Esqueci \ud83d\udc94",
+      "url": "https://open.spotify.com/track/3D71jvd5cyuaW5c3jBCw4i"
     },
     {
       "album": {

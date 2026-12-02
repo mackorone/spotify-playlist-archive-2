@@ -6,43 +6,83 @@
     "name": "Netmune",
     "url": "https://open.spotify.com/user/31e6dqbfoohkwlm47nh6e763jbnm"
   },
-  "snapshot_id": "AAAHy1lhidJQS9a4tdz69MizHLpBoTVA",
+  "snapshot_id": "AAAH6VqcBSWLIZAiNuW6FMA7vJyK877R",
   "tracks": [
     {
-      "added_at": "2026-11-18 05:26:44",
+      "added_at": "2026-12-02 05:10:47",
       "album": {
-        "name": "\u30e1\u30e2\u30ea",
-        "url": "https://open.spotify.com/album/0t2XQpElr6IydLzXnLaDHy"
+        "name": "\u30b8\u30a7\u30b9\u30c1\u30e3",
+        "url": "https://open.spotify.com/album/3SAj6KgtOoZsUYAVKAI9fq"
       },
       "artists": [
         {
-          "name": "\u6771\u4eac\u771f\u4e2d",
-          "url": "https://open.spotify.com/artist/1XpZKw5ml9resg2tXiAk7K"
+          "name": "DECO*27",
+          "url": "https://open.spotify.com/artist/7kZTWx6cRLc0TSRPq1XBMP"
         },
         {
           "name": "Hatsune Miku",
           "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
         }
       ],
-      "duration_ms": 137653,
-      "name": "\u30e1\u30e2\u30ea (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/18m83huw7UkJTmAfbX1AKm"
+      "duration_ms": 158293,
+      "name": "\u30b8\u30a7\u30b9\u30c1\u30e3 (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/6DQ4T87fC8TrviHyYN47qG"
     },
     {
-      "added_at": "2026-11-18 05:27:05",
+      "added_at": "2026-12-02 05:11:15",
       "album": {
-        "name": "\u306f\u3074\u3089\u304d\u3061\u3085\u30fc",
-        "url": "https://open.spotify.com/album/1hu49P4mQXjnvsRf3TroZK"
+        "name": "\u30a2\u30d5\u30bf\u30fc\u30fb\u30d5\u30ec\u30fc\u30d0\u30fc (feat. GUMI)",
+        "url": "https://open.spotify.com/album/6hx6xo07ELULFd5RtWKyfW"
       },
       "artists": [
         {
-          "name": "Giga",
-          "url": "https://open.spotify.com/artist/73agKiU7x2AtIEH2IAK2iS"
+          "name": "MIMI",
+          "url": "https://open.spotify.com/artist/0nwGsQzwVqdlBAg0eSNxmd"
+        },
+        {
+          "name": "GUMI",
+          "url": "https://open.spotify.com/artist/2XEx6N3gknSmtshM0PVuxu"
         }
       ],
-      "duration_ms": 168509,
-      "name": "\u306f\u3074\u3089\u304d\u3061\u3085\u30fc",
-      "url": "https://open.spotify.com/track/3woV99ZZQ3nzDoAdNy8zDL"
+      "duration_ms": 153000,
+      "name": "\u30a2\u30d5\u30bf\u30fc\u30fb\u30d5\u30ec\u30fc\u30d0\u30fc (feat. GUMI)",
+      "url": "https://open.spotify.com/track/2UQAUG16tHgM07goveHQPD"
+    },
+    {
+      "added_at": "2026-12-02 05:11:56",
+      "album": {
+        "name": "\u6708\u9762\u7ba1\u5236\u5854\u30e9\u30b8\u30aa",
+        "url": "https://open.spotify.com/album/6ALEnAJwsfADboVNXYg9O2"
+      },
+      "artists": [
+        {
+          "name": "\u3064\u308b",
+          "url": "https://open.spotify.com/artist/1T4Xq0NxK8tuXQSqisrONH"
+        }
+      ],
+      "duration_ms": 204800,
+      "name": "\u6708\u9762\u7ba1\u5236\u5854\u30e9\u30b8\u30aa",
+      "url": "https://open.spotify.com/track/0C5N0ExL0rlfXiCFO7yZis"
+    },
+    {
+      "added_at": "2026-10-21 05:54:45",
+      "album": {
+        "name": "\u30e2\u30cb\u30bf\u30ea\u30f3\u30b0",
+        "url": "https://open.spotify.com/album/66YO0i7JPJqriHH4olIqdr"
+      },
+      "artists": [
+        {
+          "name": "DECO*27",
+          "url": "https://open.spotify.com/artist/7kZTWx6cRLc0TSRPq1XBMP"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "duration_ms": 176800,
+      "name": "\u30e2\u30cb\u30bf\u30ea\u30f3\u30b0 (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/1iywVk6Xx1XmJwd0rExYI3"
     },
     {
       "added_at": "2026-09-16 05:23:03",
@@ -67,226 +107,6 @@
       "duration_ms": 156972,
       "name": "\u30e1\u30ba\u30de\u30e9\u30a4\u30b6\u30fc (feat. \u521d\u97f3\u30df\u30af&\u91cd\u97f3\u30c6\u30c8)",
       "url": "https://open.spotify.com/track/5ic62hKqeDhZsa9l6YQxzJ"
-    },
-    {
-      "added_at": "2026-09-30 04:43:39",
-      "album": {
-        "name": "\u30e9\u30d3\u30c3\u30c8\u30db\u30fc\u30eb",
-        "url": "https://open.spotify.com/album/6VlacW4pQH4G97p8vsOJNS"
-      },
-      "artists": [
-        {
-          "name": "DECO*27",
-          "url": "https://open.spotify.com/artist/7kZTWx6cRLc0TSRPq1XBMP"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 159000,
-      "name": "\u30e9\u30d3\u30c3\u30c8\u30db\u30fc\u30eb (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/6CIQOFf01zQ9qJaqhD6rlH"
-    },
-    {
-      "added_at": "2026-11-18 05:27:36",
-      "album": {
-        "name": "\u7a7a\u60f3\u5e78\u798f\u4e16\u754c\u3078\u9003\u907f\u884c",
-        "url": "https://open.spotify.com/album/0ygkeUDetBjCO87Eztcdmf"
-      },
-      "artists": [
-        {
-          "name": "Aliey:S",
-          "url": "https://open.spotify.com/artist/4H1m2OzE9Gd2TjBlfNLbaT"
-        }
-      ],
-      "duration_ms": 215757,
-      "name": "\u7a7a\u60f3\u5e78\u798f\u4e16\u754c\u3078\u9003\u907f\u884c",
-      "url": "https://open.spotify.com/track/5jHpPHU33jrYQvfXXjxdzK"
-    },
-    {
-      "added_at": "2026-09-16 05:19:55",
-      "album": {
-        "name": "\u30c7\u30d3\u30c3\u30c8\u30d3\u30c3\u30c8",
-        "url": "https://open.spotify.com/album/21GgJqz5CNcAHq8aXwD5PN"
-      },
-      "artists": [
-        {
-          "name": "\u30a2\u30dc\u30ac\u30c96",
-          "url": "https://open.spotify.com/artist/7egGCs59AmbQMrEARlQcuU"
-        }
-      ],
-      "duration_ms": 145000,
-      "name": "\u30c7\u30d3\u30c3\u30c8\u30d3\u30c3\u30c8",
-      "url": "https://open.spotify.com/track/0rRVGPfIWnkBfzGINFLf6b"
-    },
-    {
-      "added_at": "2026-11-18 05:28:02",
-      "album": {
-        "name": "\u3053\u3053\u306f\u3069\u3053\u3060",
-        "url": "https://open.spotify.com/album/3v2AVZuB3F2F9XAJAaGvnD"
-      },
-      "artists": [
-        {
-          "name": "\u8aad\u8c37\u3042\u304b\u306d",
-          "url": "https://open.spotify.com/artist/6hmC01ibmH7YxREDOvLaqE"
-        }
-      ],
-      "duration_ms": 174677,
-      "name": "\u30af\u30e9\u30d6\u30fb\u30af\u30e9\u30d6",
-      "url": "https://open.spotify.com/track/3Mndyviy5i9xsmUNHkAbab"
-    },
-    {
-      "added_at": "2026-10-21 05:54:45",
-      "album": {
-        "name": "\u30e2\u30cb\u30bf\u30ea\u30f3\u30b0",
-        "url": "https://open.spotify.com/album/66YO0i7JPJqriHH4olIqdr"
-      },
-      "artists": [
-        {
-          "name": "DECO*27",
-          "url": "https://open.spotify.com/artist/7kZTWx6cRLc0TSRPq1XBMP"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 176800,
-      "name": "\u30e2\u30cb\u30bf\u30ea\u30f3\u30b0 (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/1iywVk6Xx1XmJwd0rExYI3"
-    },
-    {
-      "added_at": "2026-09-24 03:35:21",
-      "album": {
-        "name": "\u795e\u3063\u307d\u3044\u306a",
-        "url": "https://open.spotify.com/album/5NQnpToG5tTdZ6aGVfx35J"
-      },
-      "artists": [
-        {
-          "name": "PinocchioP",
-          "url": "https://open.spotify.com/artist/3b7jPCedJ2VH4l4rcOTvNC"
-        }
-      ],
-      "duration_ms": 203760,
-      "name": "\u795e\u3063\u307d\u3044\u306a",
-      "url": "https://open.spotify.com/track/5ALRT96oaGuX7VHySBLbQu"
-    },
-    {
-      "added_at": "2026-11-18 05:29:27",
-      "album": {
-        "name": "Drop The Mic!!",
-        "url": "https://open.spotify.com/album/7iUITTulyg4oBADc9LLpdj"
-      },
-      "artists": [
-        {
-          "name": "\u594f",
-          "url": "https://open.spotify.com/artist/5nonBPpWazDcBBBHa2g3Sz"
-        },
-        {
-          "name": "\u661f\u5c18Infinity",
-          "url": "https://open.spotify.com/artist/4bt1JFKukFNgBrMlBusd8h"
-        }
-      ],
-      "duration_ms": 186976,
-      "name": "Drop The Mic!!",
-      "url": "https://open.spotify.com/track/6wluq49mqeKfL7YlUoARNF"
-    },
-    {
-      "added_at": "2026-11-18 05:30:57",
-      "album": {
-        "name": "\u30ea\u30af\u30eb\u30fc\u30c8",
-        "url": "https://open.spotify.com/album/0wnPKSAMQy9TYeySOS7yDv"
-      },
-      "artists": [
-        {
-          "name": "wotaku",
-          "url": "https://open.spotify.com/artist/0685luDRQZRkN4JnhnRSKX"
-        },
-        {
-          "name": "\u304c\u304f\u3063\u307d\u3044\u3069",
-          "url": "https://open.spotify.com/artist/6Da5yiUozbKBkjI6u5dEFx"
-        }
-      ],
-      "duration_ms": 209000,
-      "name": "Engelsjagd (feat. \u304c\u304f\u3063\u307d\u3044\u3069)",
-      "url": "https://open.spotify.com/track/7ogUJipxt0FlIQcK029Bll"
-    },
-    {
-      "added_at": "2026-11-18 05:33:04",
-      "album": {
-        "name": "Spicy Butler",
-        "url": "https://open.spotify.com/album/5n7SkypEYxY947ABJ4Byr6"
-      },
-      "artists": [
-        {
-          "name": "\u5bae\u5b88\u6587\u5b66",
-          "url": "https://open.spotify.com/artist/2PeQLZVv6ueArQHvjjJrjU"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 140840,
-      "name": "\u30d2\u30d7\u30ce\u30bb\u30e9\u30d4\u30fc (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/0eREkdTQ8Fx5XMzPWggJKy"
-    },
-    {
-      "added_at": "2026-11-18 05:34:00",
-      "album": {
-        "name": "\u30c6\u30c8\u30ea\u30b9",
-        "url": "https://open.spotify.com/album/2oyxublk7MjXShFbm7ca0S"
-      },
-      "artists": [
-        {
-          "name": "\u67ca\u30de\u30b0\u30cd\u30bf\u30a4\u30c8",
-          "url": "https://open.spotify.com/artist/4kmKTxjchPXGEcnpiW8iTx"
-        }
-      ],
-      "duration_ms": 142588,
-      "name": "\u30c6\u30c8\u30ea\u30b9",
-      "url": "https://open.spotify.com/track/6LIpqsMbsfc8I7F0dsFXsv"
-    },
-    {
-      "added_at": "2026-11-18 05:34:21",
-      "album": {
-        "name": "\u30c8\u30fc\u30ad\u30e7\u30fc\u30da\u30c8\u30ea\u30b3\u30fc\u30eb (feat. \u97f3\u8857\u30a6\u30ca)",
-        "url": "https://open.spotify.com/album/0mFi98zkalwpfJk9gGagQ4"
-      },
-      "artists": [
-        {
-          "name": "\u96e8\u826f Amala",
-          "url": "https://open.spotify.com/artist/0KV9aMuLw3TDXZXBR1Fibl"
-        },
-        {
-          "name": "Una Otomachi",
-          "url": "https://open.spotify.com/artist/3hv0cVJtEVUppVUb9Gp5xp"
-        }
-      ],
-      "duration_ms": 225151,
-      "name": "\u30c8\u30fc\u30ad\u30e7\u30fc\u30da\u30c8\u30ea\u30b3\u30fc\u30eb (feat. \u97f3\u8857\u30a6\u30ca)",
-      "url": "https://open.spotify.com/track/15qZJpI2XfMQ4V1xo5ohwG"
-    },
-    {
-      "added_at": "2026-10-28 05:34:41",
-      "album": {
-        "name": "LEGENDS",
-        "url": "https://open.spotify.com/album/2bi53lg1VS3SfIcWQ5zxGC"
-      },
-      "artists": [
-        {
-          "name": "ryo (supercell)",
-          "url": "https://open.spotify.com/artist/5Ud2lekREUXjinNlIGjJIX"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 215500,
-      "name": "LEGENDS (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/3ixQbQNE2wNRlIUa2WktOj"
     }
   ],
   "unique_name": "\u30cb\u30b3\u30cb\u30b3 VOCALOID SONGS TOP20",

@@ -1,12 +1,12 @@
 {
   "description": "The songs soundtracking the best years ",
-  "num_followers": 88372,
+  "num_followers": 88469,
   "original_name": "Rewind: Naija Hits",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIRAwgbP7n08hsbnB3EM4nQaoteX",
+  "snapshot_id": "AAAAAG8WrUClr6ziLomt5l8WsKMeuzcz",
   "tracks": [
     {
       "added_at": "2026-09-22 19:05:19",
@@ -883,6 +883,30 @@
     {
       "added_at": "2026-09-22 19:05:19",
       "album": {
+        "name": "Issa Goal",
+        "url": "https://open.spotify.com/album/5KBQm2cd0OVCCkOc23wQ4E"
+      },
+      "artists": [
+        {
+          "name": "Naira Marley",
+          "url": "https://open.spotify.com/artist/5DfaMudUwkoz6TAPYifqkJ"
+        },
+        {
+          "name": "Lil Kesh",
+          "url": "https://open.spotify.com/artist/38XiDu0kK3Z5jdHUDqBzNT"
+        },
+        {
+          "name": "Olamide",
+          "url": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
+        }
+      ],
+      "duration_ms": 216774,
+      "name": "Issa Goal",
+      "url": "https://open.spotify.com/track/6PeDYFqR0COrg3IeHajh4F"
+    },
+    {
+      "added_at": "2026-09-22 19:05:19",
+      "album": {
         "name": "Shele Gan Gan",
         "url": "https://open.spotify.com/album/59vlF8oPYgqngDXwuHKfTp"
       },
@@ -895,22 +919,6 @@
       "duration_ms": 220493,
       "name": "Shele Gan Gan",
       "url": "https://open.spotify.com/track/4umLGm81374u2zCfa4ugjQ"
-    },
-    {
-      "added_at": "2026-09-22 19:05:19",
-      "album": {
-        "name": "Rema",
-        "url": "https://open.spotify.com/album/2S0vU69yNYqOkHA62JSjT8"
-      },
-      "artists": [
-        {
-          "name": "Rema",
-          "url": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
-        }
-      ],
-      "duration_ms": 179775,
-      "name": "Dumebi",
-      "url": "https://open.spotify.com/track/1sBX7EfLOgP3u6gHJBSqQg"
     }
   ],
   "unique_name": "Rewind: Naija Hits",

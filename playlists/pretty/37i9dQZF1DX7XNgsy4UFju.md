@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7XNgsy4UFju.md) - [plain]
 
 > The Best Indie Tracks of the Moment w/ Old Man Canyon
 
-[Spotify](https://open.spotify.com/user/spotify) - 161,438 likes - 102 songs - 5 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 161,421 likes - 102 songs - 5 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -111,4 +111,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7XNgsy4UFju.md) - [plain]
 | 101 | [Missing](https://open.spotify.com/track/6cjLzYXcciwqS0CtSuZNSh) | [Madrid Exit](https://open.spotify.com/artist/3WFmXJyXjp3MEf97eT0uzO) | [Strangers](https://open.spotify.com/album/1kU0H9ztrvumgynaerkHOm) | 2:46 |
 | 102 | [Safe Bet](https://open.spotify.com/track/1M5nsffIhlZC4OtQrNMiwZ) | [j ember](https://open.spotify.com/artist/4UUDpbs7gikfzHz0CRvdnv) | [Safe Bet](https://open.spotify.com/album/1Cd2uRXtyORXJDai5of0iN) | 3:08 |
 
-Snapshot ID: `AAAAAJur9KTc3+2MPfGMlic9DqIq3C86`
+Snapshot ID: `AAAAAL5hKgggvKyAnDVT1C4kxcnHUrav`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0IXk7nnh7Jx.md) - [plain]
 
 > Listen to the best songs from faith\-based indie artists\.  Cover: Gable Price without Friends
 
-[Spotify](https://open.spotify.com/user/spotify) - 98,890 likes - 75 songs - 4 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 98,902 likes - 75 songs - 4 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0IXk7nnh7Jx.md) - [plain]
 | 13 | [Origami \- Pt\. 2](https://open.spotify.com/track/1GsnWpfrj6Dx2fUmDwcxtC) | [Claudia Isaki](https://open.spotify.com/artist/5Q8asiEUYLobc6DvKIsqOP), [Kojey Radical](https://open.spotify.com/artist/1HMhQzj2QXxR40zGDdaK6y) | [Origami \(Pt\. 2\)](https://open.spotify.com/album/4OOXw3sUcAYtO8jjGTbeII) | 3:06 |
 | 14 | [promise](https://open.spotify.com/track/0qtY6wDzL1S56oWw7AiwiZ) | [sun haze](https://open.spotify.com/artist/2fm6kygt9BS4un4NcXC5E2) | [promise](https://open.spotify.com/album/1d8zkVUyZQ7pZCIo17VkxI) | 3:54 |
 | 15 | [To God Be The Glory](https://open.spotify.com/track/5DTyY5w9NT214c8hrUDZ9H) | [Mosaic MSC](https://open.spotify.com/artist/4hAridhpYF50cbO6o7jB3b) | [To God Be The Glory](https://open.spotify.com/album/45c0d22lk0ttL7aZvWEWmI) | 4:44 |
-| 16 | [Trust…Fall!](https://open.spotify.com/track/0itJM3ixZ3fKV5tfd2Mi2o) | [Joseph O'Brien](https://open.spotify.com/artist/1ibVSKkKjRcDYXTJrUprGa) | [Trust…Fall!](https://open.spotify.com/album/5JkSJVPrTaIacdoTBhaoRB) | 2:59 |
+| 16 | [Trust…Fall!](https://open.spotify.com/track/0itJM3ixZ3fKV5tfd2Mi2o) | [Joseph O'Brien](https://open.spotify.com/artist/1ibVSKkKjRcDYXTJrUprGa) | [Trust…Fall!](https://open.spotify.com/album/5JkSJVPrTaIacdoTBhaoRB) | 3:00 |
 | 17 | [If You Love Me At All](https://open.spotify.com/track/4ngvuKVNHXpAa7c96OBAKD) | [Hollyn](https://open.spotify.com/artist/2E6Nnh7AAOVajEHHRDALav), [Weathrman](https://open.spotify.com/artist/5IaOwPd8I1gV2jNDaeWz5s) | [Theology of Beauty: Winter](https://open.spotify.com/album/4eyZo16EMKXFtM8bvEzRg9) | 3:49 |
 | 18 | [Your Will](https://open.spotify.com/track/0iWOdu95ZS9X5o5Bwnavjy) | [Sarah Juers](https://open.spotify.com/artist/39mgk0y3gWDfKqHTAcc2LG) | [OTW](https://open.spotify.com/album/6J0mKjH3sp31CvryORtQcK) | 3:02 |
 | 19 | [Deep End](https://open.spotify.com/track/2F4ZMrm8fcZXibtFXAoi5j) | [Rashid Saint\-Fleur](https://open.spotify.com/artist/61UpX29ka8i1TPCwhoh3Lr) | [Deep End](https://open.spotify.com/album/4Z5Iy5WM3rDuYgsXc472sI) | 3:55 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0IXk7nnh7Jx.md) - [plain]
 | 74 | [ALWAYS](https://open.spotify.com/track/5TDt4YuWyWYrZBBXYKrCkL) | [Kings Kaleidoscope](https://open.spotify.com/artist/6P9fFbQ875B2bnmdiYwN9A) | [ALWAYS](https://open.spotify.com/album/1kMGQjZwn3aZFyBnA6DDZL) | 3:38 |
 | 75 | [All Because](https://open.spotify.com/track/16PbsJ1W3fqZ1cYnTj45AC) | [Dell Mac](https://open.spotify.com/artist/1EswPCHgI3tydeJlDVMEFl) | [All Because](https://open.spotify.com/album/1htlLuIrbPnynzNNVYT5vx) | 2:31 |
 
-Snapshot ID: `AAAAAJnw8XBR/SYAW76Mw57zVhSN7IFf`
+Snapshot ID: `AAAAAKNlrM2KUWK9FrCOn8QVHLZKYgrx`

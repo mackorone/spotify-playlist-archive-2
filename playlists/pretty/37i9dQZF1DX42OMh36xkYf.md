@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX42OMh36xkYf.md) - [plain]
 
 > Resonancias extraordinarias de luminiscencia inclasificable\. Con Lady Arias en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 171,579 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 171,555 likes - 50 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX42OMh36xkYf.md) - [plain]
 | 49 | [se van las luces](https://open.spotify.com/track/0MTINDkhOLAFf9YF0E34kq) | [Greccia](https://open.spotify.com/artist/7Kt1VI4cn5dO0jv8SzzV6K), [Sotomonte](https://open.spotify.com/artist/635jBFbh5dBCfigU7SHNNa) | [se van las luces](https://open.spotify.com/album/5uXqLKJC1a3LKF1Zjg9mvu) | 2:51 |
 | 50 | [Alma Mia](https://open.spotify.com/track/0UbHQ7wLwqGetrn2dOVBVc) | [Hermanos Gutiérrez](https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV) | [Los Ojos Del Cóndor](https://open.spotify.com/album/2C8ZUoLNFrEO7KzPg03329) | 3:14 |
 
-Snapshot ID: `AAAAAOzeVIKB6sehxoPL7UCPIBg4mvko`
+Snapshot ID: `AAAAAKW1afFjDL8fIv7RuFsWOk+X99il`

@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,547 songs - 12 day 22 hr 24 min
+5,549 songs - 12 day 22 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1975,6 +1975,7 @@
 | [Ghunghat Mein Chhupa Hai Chehra](https://open.spotify.com/track/3EpjVf2yHa1UBe5KgWXKtc) | [Digital Pandit](https://open.spotify.com/artist/2bvkbJhJKy40qcIipIbPjT) | [Ghunghat Mein Chhupa Hai Chehra](https://open.spotify.com/album/362wVpruWIxJjqC6Pekp40) | 3:49 | 2025-05-20 |  |
 | [Giallo Neri Forever Summer](https://open.spotify.com/track/4UJd2xAGXXPlNJQIqsFbZp) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [PROVAI SUMMER](https://open.spotify.com/album/1CeAeb6aLQb4lhvHMHUQIT) | 2:42 | 2025-12-10 |  |
 | [Gigantes Caerán](https://open.spotify.com/track/1WOiMDM8mM1kOUte8Z4MYy) | [Pulso Divino](https://open.spotify.com/artist/2XK1i9oymQY7yT0CsaVALI) | [Tu Palabra](https://open.spotify.com/album/404H6EidSC1PmqDFfgr8Q8) | 3:07 | 2026-06-21 |  |
+| [Gimme Brains](https://open.spotify.com/track/0cakAafcP75ffXnF2PFsVa) | [Bratmobile](https://open.spotify.com/artist/3GTaO7e3uPaG0SJR7Hxy8L) | [Ladies, Women and Girls](https://open.spotify.com/album/29E1FezjXN4fitk4GE3eCq) | 2:16 | 2026-12-01 |  |
 | [Gin tonic sulla neve](https://open.spotify.com/track/5iiW1CMlN1jFGE7348D142) | [Ivan PolliX](https://open.spotify.com/artist/59dMTfr8L1qzJaGPpzwzZt), [Luca Berga](https://open.spotify.com/artist/2lQTeZR7h9sPvnZexNQSFr) | [Gin tonic sulla neve](https://open.spotify.com/album/4YwMJVkYTmDr9EPjr3v6u3) | 2:33 | 2026-01-31 |  |
 | [Ginger Red \(Oh, So Bad\)](https://open.spotify.com/track/19t6cnKhQsDLuZzyeRKcaU) | [Blackened Rose](https://open.spotify.com/artist/0LGlGxDSHcyyLK0xOWfSVL) | [Ginger Red \(Oh, So Bad\)](https://open.spotify.com/album/0GBfTTT1ml0FrVMaAi1AzF) | 3:39 | 2025-05-18 |  |
 | [Giocattolo](https://open.spotify.com/track/69kLu8BAypcpAha6sxz78M) | [LEONE PRIMO](https://open.spotify.com/artist/0IlaTQDcOlHYtNdnSoUYfe) | [CRINGE](https://open.spotify.com/album/5tmgSk2cwKZEne551QfWWE) | 3:05 | 2025-05-12 |  |
@@ -3982,6 +3983,7 @@
 | [Rumore l'Amore](https://open.spotify.com/track/4kF8lwOoEwFZ3Aj0vE9jAZ) | [ANNAPURNA](https://open.spotify.com/artist/024P13nvZpteU80GYonzzQ) | [Rumore l'Amore](https://open.spotify.com/album/4aXdBaQT4oCD4V3klbz5kL) | 3:35 | 2025-10-17 |  |
 | [Rumors](https://open.spotify.com/track/7s8Muzy74MwG6bAWzn4UaS) | [Scarlet Tantrum](https://open.spotify.com/artist/68krtGioZxrKpiidxfFxcY) | [Rumors](https://open.spotify.com/album/1OJNVVc41xZXVdSBUJkJw5) | 3:45 | 2026-07-17 |  |
 | [run away](https://open.spotify.com/track/50JeCLOYeGSkZ1BfZVhDlW) | [yogyety](https://open.spotify.com/artist/0eWeSaAWeytNuogll1VxST) | [found the lost sound](https://open.spotify.com/album/09GlCuLN5uIjUFnF9LXpWI) | 4:00 | 2026-02-01 |  |
+| [Run For Your Life](https://open.spotify.com/track/18EwDzxsmKfHA1xs4bZNWC) | [Barrel Smoke](https://open.spotify.com/artist/79SgkUb8r8C6sLwvSJs8xG) | [Run For Your Life](https://open.spotify.com/album/1cZrhJFjHlKEIfWbBQJ5oW) | 3:48 | 2026-12-01 |  |
 | [Run To You](https://open.spotify.com/track/2RWFncSWZEhSRRifqiDNVV) | [Bryan Adams](https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc) | [Reckless \(30th Anniversary / Deluxe Edition\)](https://open.spotify.com/album/2o2G49EPi4lua5zgxUKhLL) | 3:53 | 2026-11-03 |  |
 | [RUNAROUND](https://open.spotify.com/track/7vIeWjMRYqgkJZBalVs6Dj) | [Chandler](https://open.spotify.com/artist/7hKEIXWtAS2LHVE8FK4kQx), [TuffLuckKid](https://open.spotify.com/artist/35Z9ISGpsxeonwsS63zNVN) | [RUNAROUND](https://open.spotify.com/album/1Oui1eGT7UEc8D3IMoLSfh) | 2:00 | 2025-07-28 |  |
 | [Runaway](https://open.spotify.com/track/12P912FtE9X2dWtZkhhs9z) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [Runaway](https://open.spotify.com/album/6uN8P6tJ391RjfL1g7qaLi) | 2:26 | 2025-05-27 |  |

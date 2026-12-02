@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1MT1Ubz4wvO.md) - [plain]
 
 > Todas las semanas los nuevos lanzamientos de rock en español 📸 Meme del Real
 
-[Spotify](https://open.spotify.com/user/spotify) - 462,767 likes - 50 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 462,714 likes - 50 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1MT1Ubz4wvO.md) - [plain]
 | 49 | [Refugio](https://open.spotify.com/track/442wIqwy0fd1yRkOA28QL0) | [Margarita Siempre Viva](https://open.spotify.com/artist/2XNJ1dXD5AjaHZTSM7qPlH) | [Refugio](https://open.spotify.com/album/4pbtawMzdmHKmaVg85Dgzv) | 2:58 |
 | 50 | [Loba](https://open.spotify.com/track/2z6IkKOVT8iCfrJDKHxckB) | [Tu Otra Bonita](https://open.spotify.com/artist/4dGKPIQgs3bhGLPaPXLl3a) | [Loba](https://open.spotify.com/album/6UQz9dVDv2jt6qWkmYdyvI) | 17:49 |
 
-Snapshot ID: `AAAAANnCABsE8RWRrOR/5AXz9DQHkVu4`
+Snapshot ID: `AAAAAA7uK/KOzfKkpbJDoE+e3/Ccsyjc`

@@ -4,7 +4,7 @@
 
 > The songs soundtracking the best years
 
-136 songs - 9 hr 38 min
+137 songs - 9 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -39,7 +39,7 @@
 | [Dododo \- Ekassa 1](https://open.spotify.com/track/6bCmlUUb3u8MOSlu9myY1C) | [Sir Victor Uwaifo](https://open.spotify.com/artist/2hCi6vXJyyTG9szd63b4LU) | [Sir Victor Uwaifo: Guitar Boy Superstar 1970\-76 \(Soundway Records\)](https://open.spotify.com/album/5FCUyTp1uErvfLcj1b1Tj7) | 5:19 | 2024-09-27 | 2025-08-27 |
 | [Don't Dull](https://open.spotify.com/track/7AT7oI9QTl5OAulYItiz6v) | [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp) | [Superstar](https://open.spotify.com/album/16xW2AvG6yVXJJ0ZYJ5Dlb) | 4:39 | 2025-08-26 | 2026-09-23 |
 | [Drogba \(Joanna\)](https://open.spotify.com/track/55Onv3xbnjms6xPzPOrJo1) | [Afro B](https://open.spotify.com/artist/7oMRcCu0OYSCtCyS3P37iC) | [Afrowave 2](https://open.spotify.com/album/6cYoh6lBH4p6wbK4lP2x0R) | 3:19 | 2026-09-22 |  |
-| [Dumebi](https://open.spotify.com/track/1sBX7EfLOgP3u6gHJBSqQg) | [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS) | [Rema](https://open.spotify.com/album/2S0vU69yNYqOkHA62JSjT8) | 2:59 | 2026-09-22 |  |
+| [Dumebi](https://open.spotify.com/track/1sBX7EfLOgP3u6gHJBSqQg) | [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS) | [Rema](https://open.spotify.com/album/2S0vU69yNYqOkHA62JSjT8) | 2:59 | 2026-09-22 | 2026-12-02 |
 | [Dumebi](https://open.spotify.com/track/6CJD4LDNULzE645JA2XHpx) | [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS) | [Rema Compilation](https://open.spotify.com/album/5H6TAMOUgLUX1RfSOG1Al5) | 2:59 | 2025-08-26 | 2026-09-23 |
 | [Electric \(feat\. Wizkid & London\)](https://open.spotify.com/track/2g59YEtG3OZq3lp4eDj97p) | [StarBoy](https://open.spotify.com/artist/6w2IGYYbcQENdjdjU2IFo4), [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp), [London](https://open.spotify.com/artist/48XO5sXDsZ0NgyVmGT5qxW) | [SoundMan Vol\. 1](https://open.spotify.com/album/5nhLODdncnkg3rVlzva3YY) | 2:58 | 2025-08-26 | 2026-09-23 |
 | [Ello Baby](https://open.spotify.com/track/5zN3hyqfKLYMZ0VGnBvahT) | [Tiwa Savage](https://open.spotify.com/artist/1hNaHKp2Za5YdOAG0WnRbc), [Kizz Daniel](https://open.spotify.com/artist/1X6cBGnXpEpN7CmflLKmLV), [Young John](https://open.spotify.com/artist/0qfFZU0MyOgRZyZL39YVGF) | [Ello Baby](https://open.spotify.com/album/4ReAUEHOS4yJSnTjiYQdyf) | 2:46 | 2026-09-22 |  |
@@ -64,6 +64,7 @@
 | [Imagine That](https://open.spotify.com/track/7zZdhUwZnYEtjBRv9VFY1J) | [Styl\-Plus](https://open.spotify.com/artist/3WzoYG00RDcrAD5ZPAUmPy) | [Expressions](https://open.spotify.com/album/4dSUWYw7R9pvrdJJEkTy0n) | 4:59 | 2024-09-27 | 2025-08-27 |
 | [Implication](https://open.spotify.com/track/2JgnAVPrS91zBkuCZ05AXX) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp) | [T.I.A "This Is Afrobeats"](https://open.spotify.com/album/3JmTzkOMwlIlXWfvzZbMj4) | 3:27 | 2024-09-27 | 2025-08-27 |
 | [Iskaba](https://open.spotify.com/track/1GuLgNKd4lrI1vugkxMCAX) | [Wande Coal](https://open.spotify.com/artist/1fYVmAFB7sC7eDoF3mJXla), [DJ Tunez](https://open.spotify.com/artist/64oW4P0vsDhlorOxZKQi6a) | [Iskaba](https://open.spotify.com/album/0Xv3hpglXQQXDw1927aJvu) | 3:44 | 2025-08-26 |  |
+| [Issa Goal](https://open.spotify.com/track/6PeDYFqR0COrg3IeHajh4F) | [Naira Marley](https://open.spotify.com/artist/5DfaMudUwkoz6TAPYifqkJ), [Lil Kesh](https://open.spotify.com/artist/38XiDu0kK3Z5jdHUDqBzNT), [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr) | [Issa Goal](https://open.spotify.com/album/5KBQm2cd0OVCCkOc23wQ4E) | 3:36 | 2026-09-22 |  |
 | [IYABO](https://open.spotify.com/track/4fNHV8GNXvxVL0GJrZDqZa) | [GuiltyBeatz](https://open.spotify.com/artist/5DCdWXQ0QHQYlok4KK97em), [Falz](https://open.spotify.com/artist/2s187JqHC9kipPLBLWXubl), [Joey B](https://open.spotify.com/artist/7ACLUXo71FsLZaKMOPDnEJ) | [IYABO](https://open.spotify.com/album/5ARHGcV1uY1RokdvrAj5UA) | 2:04 | 2026-09-22 |  |
 | [Ja Funmi](https://open.spotify.com/track/4LidH8Kgu792vuq5avk2aL) | [King Sunny Ade](https://open.spotify.com/artist/0eatcjNWvGuDEPNnjgPNn1) | [Ju Ju Music](https://open.spotify.com/album/73Sm0AObUMEtnCu53o6QfX) | 7:08 | 2024-09-27 | 2025-08-27 |
 | [Jamb Question](https://open.spotify.com/track/3UEr2skHqjc4WSmQiI6Vmn) | [Simi](https://open.spotify.com/artist/4Ns55iOSe1Im2WU2e1Eym0) | [Jamb Question](https://open.spotify.com/album/3RGCZabTafNhGBKbZ75UY8) | 3:24 | 2026-09-22 |  |

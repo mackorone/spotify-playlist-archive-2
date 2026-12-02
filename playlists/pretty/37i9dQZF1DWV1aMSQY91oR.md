@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV1aMSQY91oR.md) - [plain]
 
 > The latest in hip\-hop, refreshed weekly\. Cover: Thelonious
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,419 likes - 50 songs - 2 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,447 likes - 50 songs - 2 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV1aMSQY91oR.md) - [plain]
 | 19 | [Primera Plana](https://open.spotify.com/track/1tDCfcbvFhT2CtQUzYxVnc) | [Neto Peña](https://open.spotify.com/artist/0U5RYP2HMdGv2GhicLhkOI), [TREN LOKOTE](https://open.spotify.com/artist/6DjBv6gyR1HLsvwGUOD5V9) | [Primera Plana](https://open.spotify.com/album/1mrz91HsBVhnWMewXZVC7V) | 3:24 |
 | 20 | [Hate Sleeping Alone](https://open.spotify.com/track/60lYKxEGm5MytZQeCC2yCD) | [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4) | [Take Care \(Deluxe Version\)](https://open.spotify.com/album/2479Wl5cmBOwYtv7R2Lwoy) | 3:33 |
 | 21 | [Forever](https://open.spotify.com/track/61TkW9fjBA5PfKinXEiIxk) | [Molly Santana](https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU) | [Black Punk](https://open.spotify.com/album/2MsrhQ8K9Qc2l8AeSnAOJT) | 2:38 |
-| 22 | [So What ?](https://open.spotify.com/track/4qeB1ctb4jOSO2u63Xd2Cx) | [Sultaan](https://open.spotify.com/artist/7frYUe4C7A42uZqCzD34Y4) | [So What ?](https://open.spotify.com/album/3yvJhSR0xZ77cAR88QmfcH) | 2:38 |
+| 22 | [So What?](https://open.spotify.com/track/4qeB1ctb4jOSO2u63Xd2Cx) | [Sultaan](https://open.spotify.com/artist/7frYUe4C7A42uZqCzD34Y4), [Byg Byrd](https://open.spotify.com/artist/1QO8PBgZ3Cv1xtKyw9ihjT), [Chubbs](https://open.spotify.com/artist/6Uz31eS6LDYSHztJnJcFqE) | [So What?](https://open.spotify.com/album/3yvJhSR0xZ77cAR88QmfcH) | 2:38 |
 | 23 | [MICHELIN](https://open.spotify.com/track/71F2hpX1B69RcRsvox6gox) | [Cochise](https://open.spotify.com/artist/46HzS7yz0c9udVwtbHk1sx) | [MICHELIN](https://open.spotify.com/album/4opqkb3SWYTxIIYgMkzQ48) | 2:45 |
 | 24 | [CASHOUT \(from GTAVI: The Album\)](https://open.spotify.com/track/765aJVfsO6fOH4duzzp7bC) | [SoFaygo](https://open.spotify.com/artist/2SJhf6rTOU53g8yBdAjPby), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [CASHOUT \(from GTAVI: The Album\)](https://open.spotify.com/album/6meByiJwcURkgRB5Hb968w) | 1:54 |
 | 25 | [Good Karma](https://open.spotify.com/track/3mPIT4FDXOIYDFmDLV9WAP) | [ARDN](https://open.spotify.com/artist/5jxe5kzLkm5ICEy03BcLwo) | [Good Karma](https://open.spotify.com/album/4ynfISPekj2DBoTL09R3ta) | 3:07 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV1aMSQY91oR.md) - [plain]
 | 49 | [La Recipe](https://open.spotify.com/track/4moiwijtkSi9XKtfS6JomR) | [Naya Ali](https://open.spotify.com/artist/6xsuPHpz2MgwF8OhEc9ScC) | [Black Forest Cake](https://open.spotify.com/album/0VAi9LfWJ6xKYtpo79QRBx) | 3:01 |
 | 50 | [WAKIN UP FLEX \(from GTAVI: The Album\)](https://open.spotify.com/track/6eLaE9KmhmPGzRvdKetHM2) | [Young Thug](https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [WAKIN UP FLEX \(from GTAVI: The Album\)](https://open.spotify.com/album/3q7YqPBzfD9ux2VP9ukBrU) | 1:56 |
 
-Snapshot ID: `AAAAAH+fVmFu9xPCJAUbIZB8HvzlO+MA`
+Snapshot ID: `AAAAAMNzYrkwI/iv4/YkCrh+135VE6ng`

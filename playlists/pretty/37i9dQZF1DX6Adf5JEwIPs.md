@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6Adf5JEwIPs.md) - [plain]
 
 > Lo más nuevo de la Música Mexicana\. Cover: Victor García 📸
 
-[Spotify](https://open.spotify.com/user/spotify) - 730,325 likes - 75 songs - 4 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 730,310 likes - 75 songs - 4 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6Adf5JEwIPs.md) - [plain]
 | 74 | [Pero Ni Modo](https://open.spotify.com/track/7MtsTEp0im1TuCZFBKOwF3) | [Axel Terrazas](https://open.spotify.com/artist/6m91SHIkTDOwVXGVRU4F5n) | [Pero Ni Modo](https://open.spotify.com/album/7zkGnuXRdmg6Xn1OpPbIXo) | 2:49 |
 | 75 | [Oveja Negra](https://open.spotify.com/track/7LcDqOSX8tVQSAbDAdFUuk) | [Los Dos Carnales](https://open.spotify.com/artist/25UNJbwGZSQKvz5cPLWlv3), [Luis R Conriquez](https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8) | [Oveja Negra](https://open.spotify.com/album/1v4zFBshC4YmJv1snxbxWC) | 2:23 |
 
-Snapshot ID: `AAAAAIiS1Cmjjwh6Y3tF+GDDmNShVlOE`
+Snapshot ID: `AAAAAHg+3uZ0lNqiZD708lbpmdHkPO3y`

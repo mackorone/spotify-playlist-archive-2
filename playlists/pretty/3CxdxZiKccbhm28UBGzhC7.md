@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3CxdxZiKccbhm28UBGzhC7.md) - [plain]
 
 > 
 
-[Evan](https://open.spotify.com/user/sn313e4ludhgj8lelf5kmxk1l) - 0 likes - 142 songs - 8 hr 24 min
+[Evan](https://open.spotify.com/user/sn313e4ludhgj8lelf5kmxk1l) - 0 likes - 143 songs - 8 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -150,5 +150,6 @@ pretty - [cumulative](/playlists/cumulative/3CxdxZiKccbhm28UBGzhC7.md) - [plain]
 | 140 | [Mimesis](https://open.spotify.com/track/0nLkVbVlIYIPsCTUYYiOuu) | [Fontaines D.C.](https://open.spotify.com/artist/3SXwqSqAoBz9WCI9PDQzY6) | [Dopamine Chamber](https://open.spotify.com/album/0JICUfSKOdGqzE9FJSrNci) | 3:51 |
 | 141 | [WALLFLOWER](https://open.spotify.com/track/20cre5t6pqsZPCF794uJpT) | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | [HOW TO QUIT SMOKING](https://open.spotify.com/album/4JxUxYheA8Xs2dvEZTWsyg) | 2:58 |
 | 142 | [Moaning Lisa Smile](https://open.spotify.com/track/7viqrQhPnl3YYgXwMoGtI3) | [Wolf Alice](https://open.spotify.com/artist/3btzEQD6sugImIHPMRgkwV) | [Creature Songs EP](https://open.spotify.com/album/7HVdYVFbPoR0ILDyKYXemR) | 2:40 |
+| 143 | [Tangerine](https://open.spotify.com/track/1Fqa1DbKbangJTaarhYCpm) | [Teleman](https://open.spotify.com/artist/3wrtQM9ICPPeHwoc1GWiyV) | [Brilliant Sanity](https://open.spotify.com/album/6ejYQw87MGGhuw3oJpX0ZO) | 3:03 |
 
-Snapshot ID: `AAABAS15etTolnHOhEFm1DIm5wkNrY8x`
+Snapshot ID: `AAABAh/9l3l0dinNbseogtjm1ZODwkCj`

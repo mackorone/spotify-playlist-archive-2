@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 
 > This week's best new tracks of all Christian, Gospel, Worship & Inspirational music genres! Cover: Sondae
 
-[Spotify](https://open.spotify.com/user/spotify) - 376,915 likes - 98 songs - 6 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 376,928 likes - 98 songs - 6 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -107,4 +107,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 | 97 | [I Can't Buy Groceries](https://open.spotify.com/track/2rNGl6pIQc4sKMUJV8c07Z) | [Zoe Levert](https://open.spotify.com/artist/0f7KVpp4sPg1v2EzCwTmD8) | [I Can't Buy Groceries](https://open.spotify.com/album/151oEWuoCdYWvr7p6Qs0Wg) | 3:01 |
 | 98 | [MY LITTLE MIRACLE \(feat\. ZVC\)](https://open.spotify.com/track/0Rz7rUqQGpaCV7AUqvj5oC) | [Forrest Frank](https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ), [ZVC](https://open.spotify.com/artist/178yogXdTxSjPnonPUtnoI) | [MY LITTLE MIRACLE \(feat\. ZVC\)](https://open.spotify.com/album/5Rm0dMyMcmVyb9xnJpOykN) | 2:50 |
 
-Snapshot ID: `AAAAAN+4WtrjrHbnr5ztDzihRPZK+XG0`
+Snapshot ID: `AAAAACAXr00EYpEssVIneN8fYf0OLt+T`

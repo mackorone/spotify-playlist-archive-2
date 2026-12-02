@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ0Zsena4JFh.md) - [plain]
 
 > The xx en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 675,393 likes - 49 songs - 2 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 675,333 likes - 49 songs - 2 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ0Zsena4JFh.md) - [plain]
 | 48 | [Going Shopping](https://open.spotify.com/track/4dUOhTTMy4ITIbNQKPKYFP) | [The Strokes](https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V) | [Going Shopping](https://open.spotify.com/album/4XCAqkLSm0CozIX5dQRXPI) | 4:21 |
 | 49 | [Benny's Video](https://open.spotify.com/track/5N4sQdc3npLGzNfjg8kxlY) | [Gang of Youths](https://open.spotify.com/artist/142YBUGmLWCJigFLzgguf8) | [Benny's Video](https://open.spotify.com/album/6c3Ol8A3dtGWvo3fa9jun2) | 5:18 |
 
-Snapshot ID: `AAAAAHdTIiqDSj+cdYpBwBLEu5461RYt`
+Snapshot ID: `AAAAAEkZzwb2ejwlPv8ALValTOr43P20`

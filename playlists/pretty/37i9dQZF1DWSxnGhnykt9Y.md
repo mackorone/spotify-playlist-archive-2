@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSxnGhnykt9Y.md) - [plain]
 
 > Some of the most influential and innovative voices in afrobeats, afropop, amapiano, hiplife and everything in between, from earliest acts to newest stars\. <br/><br/>Cover: Kold AF
 
-[Spotify](https://open.spotify.com/user/spotify) - 52,588 likes - 79 songs - 3 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 52,619 likes - 79 songs - 3 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -88,4 +88,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSxnGhnykt9Y.md) - [plain]
 | 78 | [Bilingual Baddie\(BB\)](https://open.spotify.com/track/5OhIiYqDiGngTojSmC11ZP) | [TÖME](https://open.spotify.com/artist/2aRiWRO2A7xUI2sqZyJJmX) | [Bilingual Baddie\(BB\)](https://open.spotify.com/album/5w9mCgHkFdDDrHVzTmuToU) | 1:58 |
 | 79 | [Woman](https://open.spotify.com/track/5oJbBeEZEBmltcKPkLW8Ok) | [ginius](https://open.spotify.com/artist/1mLnlcLJuK1VpACCwhuciw) | [Here's Where We Once Were](https://open.spotify.com/album/6LB53Bq9oKwQcPehJgevNe) | 3:02 |
 
-Snapshot ID: `AAAAACTn0qjrRc+1cQGLOFAM4nkPhl3N`
+Snapshot ID: `AAAAAPcicMtGKOlFOHFwOOYvI1V6qniH`

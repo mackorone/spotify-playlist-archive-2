@@ -1,12 +1,12 @@
 {
   "description": "Trending songs from Tollywood! \nCover: Aaya Sher",
-  "num_followers": 708597,
+  "num_followers": 709030,
   "original_name": "Trending Now Telugu",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMqvINbbsVQ964OTKdUrD1TMH+yY",
+  "snapshot_id": "AAAAANP8xHerbWUdb0zq66Z5LuDHfXgU",
   "tracks": [
     {
       "added_at": "2026-11-25 11:38:00",
@@ -153,6 +153,50 @@
       "url": "https://open.spotify.com/track/6O1VWYPfl85dDeKiaCJKza"
     },
     {
+      "added_at": "2026-12-02 04:36:58",
+      "album": {
+        "name": "Hushaaru",
+        "url": "https://open.spotify.com/album/0BKMB5hTOzMIydGIzaspoa"
+      },
+      "artists": [
+        {
+          "name": "Radhan",
+          "url": "https://open.spotify.com/artist/5FOhBMFQo0pDhvISlFmxdi"
+        },
+        {
+          "name": "Sid Sriram",
+          "url": "https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN"
+        }
+      ],
+      "duration_ms": 173932,
+      "name": "Undiporaadhey",
+      "url": "https://open.spotify.com/track/5ObA6QZNWSfwKcwjmVagqu"
+    },
+    {
+      "added_at": "2026-12-02 04:36:58",
+      "album": {
+        "name": "V",
+        "url": "https://open.spotify.com/album/47S3yMixAINohfHXD5vHfc"
+      },
+      "artists": [
+        {
+          "name": "Amit Trivedi",
+          "url": "https://open.spotify.com/artist/7HCqGPJcQTyGJ2yqntbuyr"
+        },
+        {
+          "name": "Shashaa Tirupati",
+          "url": "https://open.spotify.com/artist/12CpR4SNDzVIlDoPSeNFeW"
+        },
+        {
+          "name": "Yazin Nizar",
+          "url": "https://open.spotify.com/artist/2pVurQy6iuWWx707gilSdX"
+        }
+      ],
+      "duration_ms": 267500,
+      "name": "Manasu Maree",
+      "url": "https://open.spotify.com/track/57xczqwxDF0HZsuPyVEJXa"
+    },
+    {
       "added_at": "2026-11-25 11:38:00",
       "album": {
         "name": "Bangula",
@@ -167,26 +211,6 @@
       "duration_ms": 254026,
       "name": "Bangula",
       "url": "https://open.spotify.com/track/0wpOd4w1bNa7hjk1OpgqET"
-    },
-    {
-      "added_at": "2026-11-25 11:38:00",
-      "album": {
-        "name": "Pokiri",
-        "url": "https://open.spotify.com/album/3kqeFrlPfnGdhHraAvAByi"
-      },
-      "artists": [
-        {
-          "name": "Mani Sharma",
-          "url": "https://open.spotify.com/artist/3AMxH9QIPZbK8ND8C9j4Ss"
-        },
-        {
-          "name": "Naveen",
-          "url": "https://open.spotify.com/artist/4xbLzGsR7W5QMlLS08BNGt"
-        }
-      ],
-      "duration_ms": 270086,
-      "name": "Noppi Noppi",
-      "url": "https://open.spotify.com/track/4ZeeQUewlSkiXNPp9Be8Vv"
     },
     {
       "added_at": "2026-11-25 11:38:00",
@@ -219,26 +243,6 @@
     {
       "added_at": "2026-11-25 11:38:00",
       "album": {
-        "name": "Fidaa",
-        "url": "https://open.spotify.com/album/1OvVwAKJtoUrpumzZfUDYz"
-      },
-      "artists": [
-        {
-          "name": "Shakthikanth Karthick",
-          "url": "https://open.spotify.com/artist/6riFF3Iw8FPGnfzPcIVDmr"
-        },
-        {
-          "name": "Hemachandra Vedala",
-          "url": "https://open.spotify.com/artist/26R3WRFIf6FbbNAQuMIjkN"
-        }
-      ],
-      "duration_ms": 273181,
-      "name": "Oosupodu",
-      "url": "https://open.spotify.com/track/6pG9X3nTo02BbtPXfOkd3u"
-    },
-    {
-      "added_at": "2026-11-25 11:38:00",
-      "album": {
         "name": "Anjaana Anjaani (From \"The Paradise\") (Telugu)",
         "url": "https://open.spotify.com/album/3SBWD56siGLfTGGm40Zsre"
       },
@@ -259,38 +263,6 @@
       "duration_ms": 230976,
       "name": "Anjaana Anjaani (From \"The Paradise\") (Telugu)",
       "url": "https://open.spotify.com/track/5TjLPa8M104c3bImxulwpR"
-    },
-    {
-      "added_at": "2026-11-30 08:24:19",
-      "album": {
-        "name": "Annamayya",
-        "url": "https://open.spotify.com/album/6rMl6JDfVR3Nz2VCTeSoGg"
-      },
-      "artists": [
-        {
-          "name": "Annamayya Keerthana",
-          "url": "https://open.spotify.com/artist/4ik94hI7KwXxr7Tth6inQH"
-        },
-        {
-          "name": "S. P. Balasubrahmanyam",
-          "url": "https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8"
-        },
-        {
-          "name": "M. M. Keeravaani",
-          "url": "https://open.spotify.com/artist/12l1SqSNsg2mI2IcXpPWjR"
-        },
-        {
-          "name": "Anand Bhattacharya",
-          "url": "https://open.spotify.com/artist/5S1Oloqr6UmNf10taKpdcE"
-        },
-        {
-          "name": "Anuradha Paudwal",
-          "url": "https://open.spotify.com/artist/4hkB2bR5ek6lJChj6aunCn"
-        }
-      ],
-      "duration_ms": 478300,
-      "name": "Govindaa Sritha",
-      "url": "https://open.spotify.com/track/04nlhW5yUcW4dDvHhi0Hh4"
     },
     {
       "added_at": "2026-11-25 11:38:00",
@@ -659,6 +631,34 @@
       "duration_ms": 262246,
       "name": "Guruvaram",
       "url": "https://open.spotify.com/track/5VkOYTc7uRLjLiAOKj497a"
+    },
+    {
+      "added_at": "2026-12-02 04:36:58",
+      "album": {
+        "name": "Komaram Puli (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/2KuHX2KKB5225pSiA1h7m9"
+      },
+      "artists": [
+        {
+          "name": "A.R. Rahman",
+          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
+        },
+        {
+          "name": "Javed Ali",
+          "url": "https://open.spotify.com/artist/4W91bbPB2CTSsHwt7eqNl7"
+        },
+        {
+          "name": "Suchitra",
+          "url": "https://open.spotify.com/artist/3R0YzDT1gl2mMDLMrgdNjR"
+        },
+        {
+          "name": "Mili Nair",
+          "url": "https://open.spotify.com/artist/4aR25YYg7R0ROZi1VJ5ONE"
+        }
+      ],
+      "duration_ms": 248786,
+      "name": "Maham Maye",
+      "url": "https://open.spotify.com/track/5CX4bMScIGGd9d9ddykyHp"
     },
     {
       "added_at": "2026-11-25 11:38:00",

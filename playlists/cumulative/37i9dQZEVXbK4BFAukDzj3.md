@@ -4,7 +4,7 @@
 
 > Your weekly update of the most played tracks right now \- Netherlands.
 
-584 songs - 1 day 6 hr 14 min
+585 songs - 1 day 6 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -126,7 +126,8 @@
 | [Dans Gewoon](https://open.spotify.com/track/3YrzQVu7wdv1d5MO2DvVdl) | [Rijck](https://open.spotify.com/artist/0TzY5bHHF5sZsm1XV5UCzZ), [Cristian D](https://open.spotify.com/artist/1uBw9o9xJfe2H3geRocQq4), [$hirak](https://open.spotify.com/artist/1uUuCEXmWpKN2YLl5xSoT2) | [Dans Gewoon](https://open.spotify.com/album/3PvUWA9XY1FQhKikmc5NK6) | 2:32 | 2025-12-12 | 2025-12-18 |
 | [Dans Gewoon](https://open.spotify.com/track/7aOdTSNgDp6Mtix1oOu2Rs) | [Rijck](https://open.spotify.com/artist/0TzY5bHHF5sZsm1XV5UCzZ), [Cristian D](https://open.spotify.com/artist/1uBw9o9xJfe2H3geRocQq4), [$hirak](https://open.spotify.com/artist/1uUuCEXmWpKN2YLl5xSoT2) | [Zó Dan \(Deluxe\)](https://open.spotify.com/album/2ZeN7aPktFllZL3jkh9HRg) | 2:32 | 2025-12-17 | 2025-12-27 |
 | [Dansen Met De Duivel](https://open.spotify.com/track/5K6hIAGtjKkleBDLgLK4Yz) | [Samuel Welten](https://open.spotify.com/artist/3smrOozTm8zGvRfrcIyRg9) | [Dansen Met De Duivel](https://open.spotify.com/album/6JD2quoltCcUcemaonqNWT) | 2:26 | 2025-10-24 | 2025-11-15 |
-| [DAT ENE](https://open.spotify.com/track/5uCgcRQtGCoQmnNWK8FAV7) | [JoeyAK](https://open.spotify.com/artist/4iCzh7b2cLbHVsPOwhr8W0) | [DAT ENE](https://open.spotify.com/album/49WPlsOQPPoCgzZNQOnjYF) | 3:22 | 2026-11-27 |  |
+| [DAT ENE](https://open.spotify.com/track/2oHESPG37tqrg0vaxYNMZp) | [JoeyAK](https://open.spotify.com/artist/4iCzh7b2cLbHVsPOwhr8W0) | [DAT ENE](https://open.spotify.com/album/6t2IRF5QnNlcEm5D9zt9Xj) | 3:22 | 2026-11-27 |  |
+| [DAT ENE](https://open.spotify.com/track/5uCgcRQtGCoQmnNWK8FAV7) | [JoeyAK](https://open.spotify.com/artist/4iCzh7b2cLbHVsPOwhr8W0) | [DAT ENE](https://open.spotify.com/album/49WPlsOQPPoCgzZNQOnjYF) | 3:22 | 2026-11-27 | 2026-12-02 |
 | [De Enige](https://open.spotify.com/track/4WH5g5hyfQxgN94JGNOUZk) | [Antoon](https://open.spotify.com/artist/5sBoNBXFMzoZjgHLbQueeG) | [De Enige](https://open.spotify.com/album/23nN46ulvMESVJFJJovgSu) | 2:38 | 2026-06-05 | 2026-10-10 |
 | [De Leeuw Komt Eraan](https://open.spotify.com/track/28GAHI5g37JbdtdwcTyfI7) | [Samuel Welten](https://open.spotify.com/artist/3smrOozTm8zGvRfrcIyRg9) | [De Leeuw Komt Eraan](https://open.spotify.com/album/2cYpryI2g6eu20whof2VI8) | 2:14 | 2026-06-26 | 2026-07-11 |
 | [De Tent Moet Op Z'n Kop](https://open.spotify.com/track/0mrH6rhI90NeoXXhI2xT6p) | [Likke Pêhp](https://open.spotify.com/artist/4aO9wZpEijSfCiaXZjR2ma) | [De Tent Moet Op Z'n Kop](https://open.spotify.com/album/4NBqEWNdp6HwnNymhFSYZJ) | 2:37 | 2026-02-20 | 2026-02-28 |

@@ -4,7 +4,7 @@
 
 > Mantras for meditation
 
-211 songs - 2 day 2 hr 27 min
+212 songs - 2 day 2 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -31,6 +31,7 @@
 | [Gaiye Ganpati Jagvandan LoFi](https://open.spotify.com/track/1Dnu8hhYk4ZfANofhQizyr) | [Jagjit Singh](https://open.spotify.com/artist/2ijWbN5KykTYiBoVmhzCTU) | [Gaiye Ganpati Jagvandan LoFi](https://open.spotify.com/album/3zlMtlTdavvMI8as1oZrCH) | 5:10 | 2025-02-07 | 2025-03-01 |
 | [Ganesh Mantra](https://open.spotify.com/track/16nKhvMOqdeGrYQF3vurog) | [Raghav Sarangal](https://open.spotify.com/artist/6670l7bZPECHs6RgUhLLu9) | [Ganesh Mantra](https://open.spotify.com/album/5CVVbGzAkku6oG0AI7bE4B) | 26:40 | 2023-05-04 | 2025-04-12 |
 | [Ganesh Mantra](https://open.spotify.com/track/4Cd4lQdse8xNPfXOgpUfPF) | [Uma Mohan](https://open.spotify.com/artist/3IJsrpcwlIt9wYIFISmc4q) | [Ganesh Mantra](https://open.spotify.com/album/7Fl31P8ZIOJivw5OPfjTKs) | 4:43 | 2024-02-22 | 2026-04-13 |
+| [Ganesh Mantra 417 Hz](https://open.spotify.com/track/2GdgJaAIyMtMNuHSzMoyTl) | [Spiritual Sisters](https://open.spotify.com/artist/4ry9AOlwbM8e5zElKSvit7), [Gauri Yadwadkar](https://open.spotify.com/artist/7KsCXwkMPYda7CQRRuTIYF) | [Ganesh Mantra 417 Hz](https://open.spotify.com/album/2R5aOKdBqE3v69wKuEVuiA) | 4:29 | 2026-12-02 |  |
 | [Ganesh Panchratna Stotram](https://open.spotify.com/track/4VM3QCwCdwHxCbaLmgSlG4) | [Shankar Mahadevan](https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a) | [Phaldata Ganesh](https://open.spotify.com/album/4gfFKxRzFVNbZBabQWVxOd) | 7:43 | 2024-12-30 |  |
 | [Ganesh Stuti](https://open.spotify.com/track/2VkyL7OvkQqABhtM3hyPaf) | [Ankita Bramhe](https://open.spotify.com/artist/1FKFRFij4L7rPTm8J4HPkj) | [Ganesh Stuti](https://open.spotify.com/album/6yta2A7hXHC2Cmv1eKVUOv) | 2:34 | 2024-02-15 | 2024-04-19 |
 | [Ganesh Stuti](https://open.spotify.com/track/30s5J8ytFaCovIy0rrNPZO) | [Ankita Bramhe](https://open.spotify.com/artist/1FKFRFij4L7rPTm8J4HPkj) | [Ganesh Bhakti Sangrah](https://open.spotify.com/album/0nL4UuEp3jT8dL68IXuWEs) | 2:34 | 2023-09-14 | 2024-12-31 |
@@ -117,7 +118,7 @@
 | [OM \- 108 Times](https://open.spotify.com/track/1t5yedcqt2kacFRM8uXMwP) | [Meditative Mind](https://open.spotify.com/artist/1PTLyE54UyxphMo43yaSc7) | [9 Golden Mantras](https://open.spotify.com/album/13IRm41CPRStJifiLLyIw1) | 31:12 | 2022-01-24 | 2024-04-19 |
 | [OM \- 108 Times](https://open.spotify.com/track/2KHcNmJUnVFXSX63rrD4st) | [Meditative Mind](https://open.spotify.com/artist/1PTLyE54UyxphMo43yaSc7) | [9 Golden Mantras](https://open.spotify.com/album/5nQV0wq77XlLeRHXCregdk) | 31:12 | 2022-01-24 | 2024-12-31 |
 | [Om Bhur Bhuvah Swaha\- Gayatri Mantra \- Meditative Chants](https://open.spotify.com/track/5RUSSmZ7vbtRc3ZPDoENoP) | [Bhakti Choir](https://open.spotify.com/artist/3hFVgyDqcY7Od03ErfoxEl) | [Om Bhur Bhuvah Swaha\- Gayatri Mantra \- Meditative Chants](https://open.spotify.com/album/3oxxfzWdXsWc7XuZn7sU5l) | 6:34 | 2025-10-22 |  |
-| [Om Chakra Mantra To Find Your True Purpose](https://open.spotify.com/track/7JOIEkKNLcydn9p2BjlFZ6) | [Mahakatha](https://open.spotify.com/artist/5yMmIhZ6dUYvVjjqzFOOzN) | [Divine Chakra Mantras](https://open.spotify.com/album/6t8wp9eKRc1QX9FR1un53X) | 5:42 | 2026-07-03 |  |
+| [Om Chakra Mantra To Find Your True Purpose](https://open.spotify.com/track/7JOIEkKNLcydn9p2BjlFZ6) | [Mahakatha](https://open.spotify.com/artist/5yMmIhZ6dUYvVjjqzFOOzN) | [Divine Chakra Mantras](https://open.spotify.com/album/6t8wp9eKRc1QX9FR1un53X) | 5:42 | 2026-07-03 | 2026-12-02 |
 | [Om Chanting](https://open.spotify.com/track/5klNR4AlnRhWqP7vgqmWkB) | [Nidhi Prasad](https://open.spotify.com/artist/1XqI0P6I0FRHz1zgKwKVga) | [Om Chanting](https://open.spotify.com/album/5LAEodG3B8AITPjaSAY42X) | 5:44 | 2025-02-07 |  |
 | [Om Chanting](https://open.spotify.com/track/5JuFkSsuadASsHKgKtFLl8) | [Tochi Raina](https://open.spotify.com/artist/6k6dimE4a6OFnD0HWmkIUW) | [Tochi Mantras](https://open.spotify.com/album/6VUJesvxQBUsMrF09NO0tN) | 21:58 | 2022-01-24 | 2022-07-29 |
 | [Om Chanting 108 Times](https://open.spotify.com/track/38i3t6tDoVgcCJaAbsbMU5) | [Lakshit Patiyal](https://open.spotify.com/artist/3hnTXNBUgGp2FJ2Pu6hBbe) | [Om Chanting 108 Times](https://open.spotify.com/album/26a2UUjxnbEfjfTMxdxIkw) | 27:33 | 2024-09-30 | 2026-11-08 |

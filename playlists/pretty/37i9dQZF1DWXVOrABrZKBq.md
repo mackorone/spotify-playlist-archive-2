@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVOrABrZKBq.md) - [plain]
 
 > Les nouveautés rap franco sans frontières\. Photo: Alpha Wann
 
-[Spotify](https://open.spotify.com/user/spotify) - 25,528 likes - 100 songs - 4 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 25,544 likes - 100 songs - 4 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,8 +74,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVOrABrZKBq.md) - [plain]
 | 64 | [Amiri](https://open.spotify.com/track/1rRMf5yOHijWyYICSRkxxT) | [Le Crime](https://open.spotify.com/artist/00edlcHg3ILdHtrYL54bxX), [Gambi](https://open.spotify.com/artist/1lB3I3SI30v2ZOpR4XQqzJ) | [Amiri](https://open.spotify.com/album/6hV6hjrXHXpACouXF1LeAa) | 2:56 |
 | 65 | [Outfit](https://open.spotify.com/track/1HQwlH7X57uel45g0gAX8l) | [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [Outfit](https://open.spotify.com/album/4NZPLdLPNP6WTS0TjdPdlt) | 2:28 |
 | 66 | [Prohibé](https://open.spotify.com/track/7oNYzT2f496mdWLzE4J7XK) | [Bello&Dallas](https://open.spotify.com/artist/2zW6nGPGBEaGNENvqaw9lo) | [Sarah B.](https://open.spotify.com/album/3aBWGrSwqmQwcEGpCvXXLu) | 3:07 |
-| 67 | [BBL](https://open.spotify.com/track/3zoUavHhrlojdvFOxZo1Ny) | [OG Plugging](https://open.spotify.com/artist/4nNMVdEVJRDHBVpKbvtsPx) | [BBL](https://open.spotify.com/album/5vETXvgVjoVMQPuduE0pqM) | 2:15 |
-| 68 | [Maman ne dort pas](https://open.spotify.com/track/13s4WADIFnSBfLYJ8KW4hr) | [Djadja & Dinaz](https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v) | [Matière Noire](https://open.spotify.com/album/7zfXEgQCawBuwXsG5ycP4A) | 3:30 |
+| 67 | [Maman ne dort pas](https://open.spotify.com/track/13s4WADIFnSBfLYJ8KW4hr) | [Djadja & Dinaz](https://open.spotify.com/artist/5hREZP0zTQbTLkZ2M8RS4v) | [Matière Noire](https://open.spotify.com/album/7zfXEgQCawBuwXsG5ycP4A) | 3:30 |
+| 68 | [BBL](https://open.spotify.com/track/3zoUavHhrlojdvFOxZo1Ny) | [OG Plugging](https://open.spotify.com/artist/4nNMVdEVJRDHBVpKbvtsPx) | [BBL](https://open.spotify.com/album/5vETXvgVjoVMQPuduE0pqM) | 2:15 |
 | 69 | [ATL](https://open.spotify.com/track/6FfgsAZ4s1D6X7jKNpw7lt) | [La Mano 1.9](https://open.spotify.com/artist/78iJ2FMbYAFY3djO4PbWZi), [Gazo](https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I), [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [ATL](https://open.spotify.com/album/727sWTkDYJa8EcqR7uLrt2) | 2:43 |
 | 70 | [AVEC MOI](https://open.spotify.com/track/2ZxulKXVUpatqUe0quNMtP) | [RnBoi](https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc), [Nono La Grinta](https://open.spotify.com/artist/4P2HohWBtvSxxwabNDdYXN) | [AVEC MOI](https://open.spotify.com/album/3mT7JQV1sTV81SKPxkq0OA) | 3:02 |
 | 71 | [PILIER](https://open.spotify.com/track/14Gt0PQM7nxO5Etc2wwcpU) | [Ninho](https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH) | [M.I.L.S 4](https://open.spotify.com/album/11XkHp613L7iXDGbQV9lAJ) | 3:10 |
@@ -102,11 +102,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVOrABrZKBq.md) - [plain]
 | 92 | [NZELA](https://open.spotify.com/track/1xBS5qYuqGDF4nTlgItgcq) | [SDM](https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB) | [NZELA](https://open.spotify.com/album/38rowpiWYFIVqvrL6UFK7s) | 3:11 |
 | 93 | [Cinéma](https://open.spotify.com/track/59NwklVbw1kpggri6gWN9p) | [No Limit](https://open.spotify.com/artist/2Ns3GuAU2LYllDr7z20d0e), [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY), [Timar](https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D) | [Cinéma](https://open.spotify.com/album/2lmv8sms6t9KNdpVAlL8Ot) | 3:12 |
 | 94 | [LÉ TAL](https://open.spotify.com/track/3jL0jnNJLEC2zUHBtILCXS) | [Ino Casablanca](https://open.spotify.com/artist/5blvB6N3OACeH0gJL9BRqf) | [EXTASIAAAAA](https://open.spotify.com/album/3UgEqtgcM9rzK7wMmnwmTq) | 2:51 |
-| 95 | [Noir pour demain](https://open.spotify.com/track/0qSFgDDJp1SjU2F5QM96wZ) | [Bekar](https://open.spotify.com/artist/6wjkiUBMMYSIx5UBTp7eKC) | [Noir pour demain](https://open.spotify.com/album/1j1M39SOdvam6lIMqbmYIl) | 3:36 |
+| 95 | [Savage](https://open.spotify.com/track/70d4L0yzI02bOylHPHI77m) | [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh) | [Savage](https://open.spotify.com/album/7F1ev5jdIskBh4UhwrQCua) | 3:25 |
 | 96 | [Jet Set](https://open.spotify.com/track/5lUGD5wlB44y2DPFEi79vL) | [La Mano 1.9](https://open.spotify.com/artist/78iJ2FMbYAFY3djO4PbWZi) | [Jet Set](https://open.spotify.com/album/3smO8kZ2tt7EsHv6UzqFPu) | 2:30 |
-| 97 | [Savage](https://open.spotify.com/track/70d4L0yzI02bOylHPHI77m) | [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh) | [Savage](https://open.spotify.com/album/7F1ev5jdIskBh4UhwrQCua) | 3:25 |
-| 98 | [TERIYAKI \- Nouvelle École](https://open.spotify.com/track/1kbzRJsAFqLuAHZRDH7L5A) | [Typhee](https://open.spotify.com/artist/2FNbkJyVSLs6NM7ATd7BIH), [Nouvelle École](https://open.spotify.com/artist/4Yv6fnHVbZNKaCtYZxaHuZ) | [Typhee \| Nouvelle École \| Saison 5 \(Série Netflix\)](https://open.spotify.com/album/13lA1x9JECEaNJMcKNkrnq) | 2:54 |
-| 99 | [Bara \- Freestyle](https://open.spotify.com/track/2AOXJs5CMW8ojiwhg3h3Xo) | [Guy2Bezbar](https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh) | [Bara \(Freestyle\)](https://open.spotify.com/album/1Bd9qZ7Geg4wXDD6W5URhT) | 2:23 |
-| 100 | [Huracan](https://open.spotify.com/track/6QRy8EXr1ZzPQNRXlAm4TH) | [Kaaris](https://open.spotify.com/artist/1ntQKIMIgESKpKoNXVBvQg) | [BYAKUGAN](https://open.spotify.com/album/6HQt23uDVxzyucxDtqRSKI) | 4:08 |
+| 97 | [Noir pour demain](https://open.spotify.com/track/0qSFgDDJp1SjU2F5QM96wZ) | [Bekar](https://open.spotify.com/artist/6wjkiUBMMYSIx5UBTp7eKC) | [Noir pour demain](https://open.spotify.com/album/1j1M39SOdvam6lIMqbmYIl) | 3:36 |
+| 98 | [Bara \- Freestyle](https://open.spotify.com/track/2AOXJs5CMW8ojiwhg3h3Xo) | [Guy2Bezbar](https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh) | [Bara \(Freestyle\)](https://open.spotify.com/album/1Bd9qZ7Geg4wXDD6W5URhT) | 2:23 |
+| 99 | [TERIYAKI \- Nouvelle École](https://open.spotify.com/track/1kbzRJsAFqLuAHZRDH7L5A) | [Typhee](https://open.spotify.com/artist/2FNbkJyVSLs6NM7ATd7BIH), [Nouvelle École](https://open.spotify.com/artist/4Yv6fnHVbZNKaCtYZxaHuZ) | [Typhee \| Nouvelle École \| Saison 5 \(Série Netflix\)](https://open.spotify.com/album/13lA1x9JECEaNJMcKNkrnq) | 2:54 |
+| 100 | [L.T.P](https://open.spotify.com/track/65zLXqR3Odxg5P4BepHoKi) | [Tvslym](https://open.spotify.com/artist/7jPzAS2xqIxyKHhGHIfuyf), [Ninho](https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH) | [L.T.P](https://open.spotify.com/album/346djqe1ayiS4I67IvgwM5) | 2:06 |
 
-Snapshot ID: `AAAAALqimTa0WXbf4jUlGACRlNnpQF6b`
+Snapshot ID: `AAAAAK0bAc3r489sOxG+9iwfuj+JPyTU`

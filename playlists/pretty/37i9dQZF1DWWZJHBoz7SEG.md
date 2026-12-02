@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 
 > Evita el frío y quédate tapadito escuchando lo nuevo de Ed Maverick y compañía
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,260,072 likes - 86 songs - 4 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,259,890 likes - 86 songs - 4 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -95,4 +95,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 | 85 | [Abrázame Muy Fuerte](https://open.spotify.com/track/2LW3WUVx7vXu7btDTkJ1FA) | [Viviann Baeza](https://open.spotify.com/artist/7fuBwrGHaKmyFlbSHcABvo), [Orquesta Sinfónica Esperanza Azteca](https://open.spotify.com/artist/1kCdFCqMe6LWOylXtcQ6O5) | [Abrázame Muy Fuerte](https://open.spotify.com/album/11wTtfRzjBySYQKMwFkUhQ) | 4:32 |
 | 86 | [NaDA dE ti \( •̯́ ₃ •̯̀\)](https://open.spotify.com/track/5pQT1ygYGvKDj85QtdAdb8) | [matt](https://open.spotify.com/artist/6p5YTwc0ujpm6YXoy9Wgxy), [EVOP](https://open.spotify.com/artist/1MvgC3ru3bfh7g5xb2o4RE) | [NaDA dE ti \( •̯́ ₃ •̯̀\)](https://open.spotify.com/album/542QLQwvhMAZGNJtAtex2c) | 2:39 |
 
-Snapshot ID: `AAAAAPK4MrA4t6pIq8sFVOU735n3e+eW`
+Snapshot ID: `AAAAAPvpEGlsWYXJBJl6z4g1L6YnRebu`
