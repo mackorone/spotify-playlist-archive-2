@@ -4,7 +4,7 @@
 
 > Super Cool Indie Tracks from Gods Own Country<br/>Cover: Eechuu
 
-574 songs - 1 day 11 hr 23 min
+575 songs - 1 day 11 hr 27 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -489,6 +489,7 @@
 | [Shubha Mangalyam](https://open.spotify.com/track/7mSSBrlzOJDALdFjgbpwy9) | [Vidya Vox](https://open.spotify.com/artist/4OFJbe1HHVcpnw480py1uN) | [Shubha Mangalyam](https://open.spotify.com/album/1n0LIIlZryTZjICC2Jn5ar) | 3:25 | 2023-06-13 | 2024-02-19 |
 | [Snehithe](https://open.spotify.com/track/7KmabzyKrpjsvWR8AIuyrb) | [Swalih CK](https://open.spotify.com/artist/419WNgeBMwdlziHzMJ2SrX), [Sudeep Palanad](https://open.spotify.com/artist/5gEbn8GU8GPvl5V7nnbHF3), [Manjari](https://open.spotify.com/artist/1jtuCB1QvOAOiyXxqxBeOz) | [Snehithe](https://open.spotify.com/album/4nWT5f6V7bTvWMJiYMnttS) | 4:03 | 2026-06-19 |  |
 | [Souhridham](https://open.spotify.com/track/6xEOKRBzBUndWjkpGjFH7o) | [ACTIVE RADIO](https://open.spotify.com/artist/4myX6NO3fLknDwMk5S4lml) | [Souhridham](https://open.spotify.com/album/6eUj0skPcm5lDArY9yleKe) | 4:40 | 2025-09-26 | 2026-06-20 |
+| [Soul Meets](https://open.spotify.com/track/6bDqL4G05FGEGKieqpmCrs) | [Baheej](https://open.spotify.com/artist/2zTtb5zrOuFRb3YFPcXiC3), [Harib Hussain](https://open.spotify.com/artist/4iyev3kRd7VmmV0X8Z3yS2), [Devika Babu](https://open.spotify.com/artist/3KTZAjVfTvfLyTop3OwSeb) | [Soul Meets](https://open.spotify.com/album/2wQl1kEkrHvYJ4vR11qv8z) | 4:32 | 2026-12-03 |  |
 | [South Side](https://open.spotify.com/track/6ylnJLtaw2V8zSvzyMZRB5) | [Parimal Shais](https://open.spotify.com/artist/2epRpDIZDqjmxSyysULdTQ) | [South Side](https://open.spotify.com/album/5BvTKsX41gRcYIzkY8AmUg) | 2:32 | 2023-05-26 | 2023-07-28 |
 | [Spot On](https://open.spotify.com/track/6Z81IruV4O8roYjAuYuCx4) | [Prakash Alex](https://open.spotify.com/artist/5SWR0sXeoxKCuU987oQTUz), [Christakala](https://open.spotify.com/artist/6oMdITZxR2CdwfbzPGRK3P) | [Spot On](https://open.spotify.com/album/10O8TAwWGW8uRpjwCz7NNb) | 3:17 | 2024-12-06 | 2025-02-14 |
 | [Stay Black](https://open.spotify.com/track/4ONnl3tda3QIDaDzcGfr7b) | [Radhika Ashok](https://open.spotify.com/artist/1WNM1Dc7PZdvmXg1JMkawe) | [Stay Black](https://open.spotify.com/album/38E5Yfcse1Law9FTJwb8wU) | 3:46 | 2025-07-15 | 2025-08-20 |

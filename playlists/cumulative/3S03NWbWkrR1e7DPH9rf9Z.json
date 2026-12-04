@@ -1495,6 +1495,24 @@
     },
     {
       "album": {
+        "name": "Dominator",
+        "url": "https://open.spotify.com/album/5XbwCDZNxkEQyACa7a0zBw"
+      },
+      "artists": [
+        {
+          "name": "Dirty Signal",
+          "url": "https://open.spotify.com/artist/5RI5dWAuSTNZy8GiWN3pzZ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193714,
+      "name": "Dominator",
+      "url": "https://open.spotify.com/track/0eVeIy7oIaBs38hNcvQSpk"
+    },
+    {
+      "album": {
         "name": "Drop It Like That",
         "url": "https://open.spotify.com/album/1tiYWqA7ObdrvaxTFIH6x1"
       },
@@ -6062,6 +6080,32 @@
       "duration_ms": 185785,
       "name": "Unstoppable",
       "url": "https://open.spotify.com/track/1mbxcxfklTT0S2r4xcOKgH"
+    },
+    {
+      "album": {
+        "name": "Upside Down",
+        "url": "https://open.spotify.com/album/5Cz74G9UtJniyvBMwvKcN8"
+      },
+      "artists": [
+        {
+          "name": "Alex Mueller",
+          "url": "https://open.spotify.com/artist/6hPJjDkls4G9H1nRUqBPGS"
+        },
+        {
+          "name": "Retrika",
+          "url": "https://open.spotify.com/artist/6SLVPua1BJCUt85y4bug2Z"
+        },
+        {
+          "name": "Mixo",
+          "url": "https://open.spotify.com/artist/5K47dvOH9Rm4dWJVeWXvMp"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166478,
+      "name": "Upside Down",
+      "url": "https://open.spotify.com/track/0T3Hhyft6HM5Wvn7N89Gr1"
     },
     {
       "album": {

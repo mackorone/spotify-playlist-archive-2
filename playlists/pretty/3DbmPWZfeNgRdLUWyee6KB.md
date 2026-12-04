@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,341 likes - 169 songs - 10 hr 9 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,342 likes - 173 songs - 10 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -177,5 +177,9 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 167 | [Chiki](https://open.spotify.com/track/4nKvyVGf3FY0HbjVCBhhsM) | [DOXAN](https://open.spotify.com/artist/5X246ObvluQlKKfjS2nZVJ) | [Chiki](https://open.spotify.com/album/5ajueYcuut5sq5npBLoODJ) | 7:04 |
 | 168 | [Red You Won](https://open.spotify.com/track/4M7wHmIr1xdXFk31hCSA4h) | [Matteo Madafferi](https://open.spotify.com/artist/1fJOfwAeepTyvkLwDHYxWk), [The Ties](https://open.spotify.com/artist/0FDzh7qELH2RqY2ljueSkY) | [Red You Won](https://open.spotify.com/album/1bcUPRa02FzUOyRQEY0vSg) | 3:31 |
 | 169 | [I Just Like You](https://open.spotify.com/track/1i89tENowWJlEa4dc1dFhj) | [Keith McLoughlin](https://open.spotify.com/artist/2tjiG7yZ0iTo4F5wcT518A), [june](https://open.spotify.com/artist/1ML0EH92ouiwnYU8rog4AR) | [I Just Like You](https://open.spotify.com/album/20asNxMSpx32t0YoSOAi5A) | 2:53 |
+| 170 | [WE ARE NUMBER 1](https://open.spotify.com/track/3WRjSsYsHs49pNaGBG9IW4) | [ILEKTRA](https://open.spotify.com/artist/1KSXF3RslyOfUJzkaxb6o1) | [WE ARE NUMBER 1](https://open.spotify.com/album/2KMbp6tGu5OJPpViU5fv3n) | 2:59 |
+| 171 | [Christmas with You](https://open.spotify.com/track/31DAxBe8mCEzBjwiOZiAbv) | [Midnight Son](https://open.spotify.com/artist/5Ehjve6JJioXns7mYbrgbI) | [Christmas with You](https://open.spotify.com/album/0hUH16ibQjsLk9fH3xaPPW) | 3:01 |
+| 172 | [One Day Less To Face](https://open.spotify.com/track/7kH8QoqvAadjcbpAh5VyeC) | [NAPOCK](https://open.spotify.com/artist/77ED2nkxoyZuvzbrFqbjqG) | [One Day Less To Face](https://open.spotify.com/album/0SiPIfIEhFADFbQo23z7xR) | 4:24 |
+| 173 | [Last Cigarette](https://open.spotify.com/track/4WoFa8K6gyEU5LupgdSIqh) | [fawcett & the peregrine](https://open.spotify.com/artist/3IgkoOeAVfJsHyW8Z4Srgd) | [Prayers to Reach the Porch in the Summer Night](https://open.spotify.com/album/4l45JknbF2u0N6vyvvAreg) | 3:47 |
 
-Snapshot ID: `AAAZ8VdxJulY453EWKR2drG+NKmiAhzz`
+Snapshot ID: `AAAZ9U34NN3XXoEVmYEsIDGcP3uV5NTY`

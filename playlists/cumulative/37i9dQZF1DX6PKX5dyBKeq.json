@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2020-05-22",
-  "description": "The Best of Hip-Hop, Rap, Grime and Drill from the UK. Cover: Novelist",
+  "description": "The Best of Hip-Hop, Rap, Grime and Drill from the UK. Cover: Finessekid, TR Gobrazy",
   "name": "Rap UK",
   "tracks": [
     {
@@ -2028,6 +2028,24 @@
       "duration_ms": 249862,
       "name": "Action",
       "url": "https://open.spotify.com/track/7pqBcWTminu7yB3czinmNf"
+    },
+    {
+      "album": {
+        "name": "activate.",
+        "url": "https://open.spotify.com/album/1WDxdv3e9N4p3R1LPuO2hN"
+      },
+      "artists": [
+        {
+          "name": "Saiming",
+          "url": "https://open.spotify.com/artist/7iIrU7sHGT5yo0TOKIe6D9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203636,
+      "name": "activate.",
+      "url": "https://open.spotify.com/track/2h26QtIguGtsJtQrS9RQ4J"
     },
     {
       "album": {
@@ -6574,7 +6592,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 208390,
       "name": "Bloccstar (BITW)",
       "url": "https://open.spotify.com/track/0ybWFXaU7T7Wo0PVSXmAgd"
@@ -15974,7 +15992,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 139907,
       "name": "Favourite In The Slums",
       "url": "https://open.spotify.com/track/042sYOwgKGAdmc3321kqeR"
@@ -17550,7 +17568,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 152166,
       "name": "FWM",
       "url": "https://open.spotify.com/track/2XJVOM6rxTkQhIHV6b6cyx"
@@ -17674,6 +17692,28 @@
       "duration_ms": 182769,
       "name": "G41",
       "url": "https://open.spotify.com/track/2JZnCIyCEskf4hpdF3JAWe"
+    },
+    {
+      "album": {
+        "name": "CRASHIN' OUT",
+        "url": "https://open.spotify.com/album/3oWHMk3MZLQ9WyKj6PnTcC"
+      },
+      "artists": [
+        {
+          "name": "Finessekid",
+          "url": "https://open.spotify.com/artist/3V0BdWlUGoiNckM4Ivt8HL"
+        },
+        {
+          "name": "TR Gobrazy",
+          "url": "https://open.spotify.com/artist/2bWovm0DNeEkCevemRHN0C"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123287,
+      "name": "G6",
+      "url": "https://open.spotify.com/track/7lVlAJvTphJLINWmzEZdpX"
     },
     {
       "album": {
@@ -18456,7 +18496,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 157808,
       "name": "GOAT",
       "url": "https://open.spotify.com/track/5a2pWLjKJoOkR1rcl0qcXH"
@@ -25565,6 +25605,28 @@
     },
     {
       "album": {
+        "name": "lifetoricky",
+        "url": "https://open.spotify.com/album/450HUKV27VrW7Ow7BWnykT"
+      },
+      "artists": [
+        {
+          "name": "deathtoricky",
+          "url": "https://open.spotify.com/artist/2dj6hqelYanB2vqOgf1O4T"
+        },
+        {
+          "name": "YT",
+          "url": "https://open.spotify.com/artist/0YsYhESxyHC1kuMm9Mbm3C"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153947,
+      "name": "like this like that",
+      "url": "https://open.spotify.com/track/6t8V4vcSAkmLpoVlgAfPYp"
+    },
+    {
+      "album": {
         "name": "Like Us",
         "url": "https://open.spotify.com/album/0EdKtp2PsQczMcdb5DdohC"
       },
@@ -27240,6 +27302,24 @@
       "duration_ms": 179348,
       "name": "Make You Smile",
       "url": "https://open.spotify.com/track/7au23Qf6zRs72N3RztqUQe"
+    },
+    {
+      "album": {
+        "name": "malcolm",
+        "url": "https://open.spotify.com/album/54zt3hEIvKh588GtpL6NXY"
+      },
+      "artists": [
+        {
+          "name": "Lex Amarni",
+          "url": "https://open.spotify.com/artist/1GJLP5vEHWn08VOlzfR8ID"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 90879,
+      "name": "malcolm",
+      "url": "https://open.spotify.com/track/0tTyLnn4IMQwlozratab7p"
     },
     {
       "album": {
@@ -32388,7 +32468,7 @@
       ],
       "date_added": "2026-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 207659,
       "name": "Ol\u00e9",
       "url": "https://open.spotify.com/track/2YCjQTGpQvYDLDWfw45mtD"
@@ -32572,6 +32652,24 @@
       "duration_ms": 165338,
       "name": "On Route",
       "url": "https://open.spotify.com/track/0LMmEkY8wjH7fqcEjd1L2b"
+    },
+    {
+      "album": {
+        "name": "ON SIGHT",
+        "url": "https://open.spotify.com/album/2zTLNi4x5gsqPSuOApfb8Q"
+      },
+      "artists": [
+        {
+          "name": "TeeboFG",
+          "url": "https://open.spotify.com/artist/7edFyKusasb7yyeTkBqVsI"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 97093,
+      "name": "ON SIGHT",
+      "url": "https://open.spotify.com/track/737YacjYuynKJMtqaj5ZXV"
     },
     {
       "album": {
@@ -44906,7 +45004,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 84705,
       "name": "Time To Move Forward",
       "url": "https://open.spotify.com/track/08yfsqg4r1BkSnOoIgeifF"
@@ -48362,6 +48460,24 @@
       "duration_ms": 202594,
       "name": "What If?",
       "url": "https://open.spotify.com/track/2mdszIpAeBCmV0EkufJPrs"
+    },
+    {
+      "album": {
+        "name": "What Now ?",
+        "url": "https://open.spotify.com/album/5LkWlnabGtHMArFuot30wo"
+      },
+      "artists": [
+        {
+          "name": "fakemink",
+          "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176938,
+      "name": "What Now ?",
+      "url": "https://open.spotify.com/track/2cQljIHojHcH6jgTFwXVqq"
     },
     {
       "album": {

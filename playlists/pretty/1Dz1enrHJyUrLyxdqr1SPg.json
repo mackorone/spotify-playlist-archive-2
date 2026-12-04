@@ -6,24 +6,8 @@
     "name": "enilsounds",
     "url": "https://open.spotify.com/user/enilsounds"
   },
-  "snapshot_id": "AABkQCTz4AvTIzyJbUQkdcJgpUesC/cO",
+  "snapshot_id": "AABkTcsA8AsE5oDk8+jOGwFvvUHvenTj",
   "tracks": [
-    {
-      "added_at": "2026-11-01 14:28:10",
-      "album": {
-        "name": "HALLOWEEN CANDY TRICKS",
-        "url": "https://open.spotify.com/album/0h0PodJwJuYQAcTPzHLVYO"
-      },
-      "artists": [
-        {
-          "name": "Dolly Demeli",
-          "url": "https://open.spotify.com/artist/62iOQq0JgS45GsWjuUtVZU"
-        }
-      ],
-      "duration_ms": 120279,
-      "name": "HALLOWEEN CANDY TRICKS",
-      "url": "https://open.spotify.com/track/3Xh8fpDnP89rnRXfMdol3R"
-    },
     {
       "added_at": "2026-08-21 11:52:39",
       "album": {
@@ -73,6 +57,38 @@
       "url": "https://open.spotify.com/track/0afp9RSQvTz1IWyD0bT9JL"
     },
     {
+      "added_at": "2026-09-05 19:08:38",
+      "album": {
+        "name": "borderlinda",
+        "url": "https://open.spotify.com/album/5C9snPTfbJX9gDGhtEvXxv"
+      },
+      "artists": [
+        {
+          "name": "Oghamyst",
+          "url": "https://open.spotify.com/artist/2XAUEzj8PjNIJFRlL4UR12"
+        },
+        {
+          "name": "Zaratu$tra",
+          "url": "https://open.spotify.com/artist/1MfpD66gW14yrNNdgqcCzZ"
+        },
+        {
+          "name": "Subkronos",
+          "url": "https://open.spotify.com/artist/0b21fbAWFf7T2eFKZtE3vr"
+        },
+        {
+          "name": "Marvy",
+          "url": "https://open.spotify.com/artist/5gxMLATm0iC82ZFLfXOYu5"
+        },
+        {
+          "name": "Danos",
+          "url": "https://open.spotify.com/artist/6lWSNaLlIITAVNO0u76ikK"
+        }
+      ],
+      "duration_ms": 175238,
+      "name": "borderlinda",
+      "url": "https://open.spotify.com/track/25bFm5HNIsoITlsQG1URVd"
+    },
+    {
       "added_at": "2026-11-25 17:25:30",
       "album": {
         "name": "ON THE ELECTRO HIGHWAY",
@@ -87,22 +103,6 @@
       "duration_ms": 180000,
       "name": "Escape from the vortex",
       "url": "https://open.spotify.com/track/0W8l4EaDMfYNXh6AVoafQ9"
-    },
-    {
-      "added_at": "2026-09-02 14:54:53",
-      "album": {
-        "name": "Dobi dobi",
-        "url": "https://open.spotify.com/album/4dpb9axgVa3lb7dQX1tXiq"
-      },
-      "artists": [
-        {
-          "name": "Alterkix",
-          "url": "https://open.spotify.com/artist/5GTkfbNzzJDrQFbG3x4oZu"
-        }
-      ],
-      "duration_ms": 107500,
-      "name": "Dobi dobi",
-      "url": "https://open.spotify.com/track/7qr0TOXdVYCmRBaptThuzq"
     },
     {
       "added_at": "2026-10-28 19:54:23",
@@ -125,20 +125,20 @@
       "url": "https://open.spotify.com/track/5Hk2jymqYWyHQ8ZElS9rDj"
     },
     {
-      "added_at": "2025-10-31 11:22:09",
+      "added_at": "2026-09-02 14:54:53",
       "album": {
-        "name": "TRICK and TREAT",
-        "url": "https://open.spotify.com/album/1WPgTdmt0CCN1Ff81i4igu"
+        "name": "Dobi dobi",
+        "url": "https://open.spotify.com/album/4dpb9axgVa3lb7dQX1tXiq"
       },
       "artists": [
         {
-          "name": "Dolly Demeli",
-          "url": "https://open.spotify.com/artist/62iOQq0JgS45GsWjuUtVZU"
+          "name": "Alterkix",
+          "url": "https://open.spotify.com/artist/5GTkfbNzzJDrQFbG3x4oZu"
         }
       ],
-      "duration_ms": 90167,
-      "name": "TRICK and TREAT",
-      "url": "https://open.spotify.com/track/71wsNbnZ7S3NiOStYg8DVY"
+      "duration_ms": 107500,
+      "name": "Dobi dobi",
+      "url": "https://open.spotify.com/track/7qr0TOXdVYCmRBaptThuzq"
     },
     {
       "added_at": "2026-11-14 11:57:20",
@@ -189,28 +189,20 @@
       "url": "https://open.spotify.com/track/6Gj1LPrs1G23Hn5WkBJ9JG"
     },
     {
-      "added_at": "2026-06-09 16:45:41",
+      "added_at": "2025-10-31 11:22:09",
       "album": {
-        "name": "Centelha de Amor",
-        "url": "https://open.spotify.com/album/5CbGYHt9QZsQg4rgiNGRRK"
+        "name": "TRICK and TREAT",
+        "url": "https://open.spotify.com/album/1WPgTdmt0CCN1Ff81i4igu"
       },
       "artists": [
         {
-          "name": "Oghamyst",
-          "url": "https://open.spotify.com/artist/2XAUEzj8PjNIJFRlL4UR12"
-        },
-        {
-          "name": "Randy Resnick",
-          "url": "https://open.spotify.com/artist/76Mc94TXj6u7ruadFVyJXq"
-        },
-        {
-          "name": "Aur\u00e9lie Perenon",
-          "url": "https://open.spotify.com/artist/5PlFthPPNgUrotkALMXy2f"
+          "name": "Dolly Demeli",
+          "url": "https://open.spotify.com/artist/62iOQq0JgS45GsWjuUtVZU"
         }
       ],
-      "duration_ms": 190120,
-      "name": "Centelha de Amor",
-      "url": "https://open.spotify.com/track/4Zd1Eq4BdxnoUbB2s0dhXE"
+      "duration_ms": 90167,
+      "name": "TRICK and TREAT",
+      "url": "https://open.spotify.com/track/71wsNbnZ7S3NiOStYg8DVY"
     },
     {
       "added_at": "2026-10-27 13:01:50",
@@ -227,6 +219,22 @@
       "duration_ms": 167374,
       "name": "ROCKEFELLER",
       "url": "https://open.spotify.com/track/16zpaklmrzP6PS67MJUG45"
+    },
+    {
+      "added_at": "2026-11-01 14:28:10",
+      "album": {
+        "name": "HALLOWEEN CANDY TRICKS",
+        "url": "https://open.spotify.com/album/0h0PodJwJuYQAcTPzHLVYO"
+      },
+      "artists": [
+        {
+          "name": "Dolly Demeli",
+          "url": "https://open.spotify.com/artist/62iOQq0JgS45GsWjuUtVZU"
+        }
+      ],
+      "duration_ms": 120279,
+      "name": "HALLOWEEN CANDY TRICKS",
+      "url": "https://open.spotify.com/track/3Xh8fpDnP89rnRXfMdol3R"
     },
     {
       "added_at": "2026-09-06 15:47:12",
@@ -283,38 +291,6 @@
       "duration_ms": 263454,
       "name": "Swan Song",
       "url": "https://open.spotify.com/track/1ISCNU8HMf4JM2kprnOjHt"
-    },
-    {
-      "added_at": "2026-09-05 19:08:38",
-      "album": {
-        "name": "borderlinda",
-        "url": "https://open.spotify.com/album/5C9snPTfbJX9gDGhtEvXxv"
-      },
-      "artists": [
-        {
-          "name": "Oghamyst",
-          "url": "https://open.spotify.com/artist/2XAUEzj8PjNIJFRlL4UR12"
-        },
-        {
-          "name": "Zaratu$tra",
-          "url": "https://open.spotify.com/artist/1MfpD66gW14yrNNdgqcCzZ"
-        },
-        {
-          "name": "Subkronos",
-          "url": "https://open.spotify.com/artist/0b21fbAWFf7T2eFKZtE3vr"
-        },
-        {
-          "name": "Marvy",
-          "url": "https://open.spotify.com/artist/5gxMLATm0iC82ZFLfXOYu5"
-        },
-        {
-          "name": "Danos",
-          "url": "https://open.spotify.com/artist/6lWSNaLlIITAVNO0u76ikK"
-        }
-      ],
-      "duration_ms": 175238,
-      "name": "borderlinda",
-      "url": "https://open.spotify.com/track/25bFm5HNIsoITlsQG1URVd"
     },
     {
       "added_at": "2026-09-03 19:14:07",
@@ -453,10 +429,10 @@
       "url": "https://open.spotify.com/track/7vUe8kn8KYiFrQi3z8EN7W"
     },
     {
-      "added_at": "2026-08-07 13:55:40",
+      "added_at": "2026-12-02 20:06:28",
       "album": {
-        "name": "Soul Flower",
-        "url": "https://open.spotify.com/album/32llxqKo294oatISYV8rzu"
+        "name": "What We Made",
+        "url": "https://open.spotify.com/album/367kcd4ybtCHhKbeqPH5wd"
       },
       "artists": [
         {
@@ -464,13 +440,13 @@
           "url": "https://open.spotify.com/artist/3fpD5vtZUbFpcP8yhA42gZ"
         },
         {
-          "name": "Awon",
-          "url": "https://open.spotify.com/artist/2M9OIHcdVSxhPVCYQ3z5Rf"
+          "name": "Samuel Wallace",
+          "url": "https://open.spotify.com/artist/0IdsFMsj4oJFFxgaUj6U0Q"
         }
       ],
-      "duration_ms": 173278,
-      "name": "Soul Flower",
-      "url": "https://open.spotify.com/track/7yhFEiJYlJwC0nAgpZvLPe"
+      "duration_ms": 157524,
+      "name": "What We Made",
+      "url": "https://open.spotify.com/track/2sRhduQM41AGTYDapKW7Ss"
     },
     {
       "added_at": "2026-09-03 19:19:40",
@@ -695,6 +671,30 @@
       "duration_ms": 197112,
       "name": "Ogbe",
       "url": "https://open.spotify.com/track/1lDt2ZkQORKmv8bKfnbosM"
+    },
+    {
+      "added_at": "2026-06-09 16:45:41",
+      "album": {
+        "name": "Centelha de Amor",
+        "url": "https://open.spotify.com/album/5CbGYHt9QZsQg4rgiNGRRK"
+      },
+      "artists": [
+        {
+          "name": "Oghamyst",
+          "url": "https://open.spotify.com/artist/2XAUEzj8PjNIJFRlL4UR12"
+        },
+        {
+          "name": "Randy Resnick",
+          "url": "https://open.spotify.com/artist/76Mc94TXj6u7ruadFVyJXq"
+        },
+        {
+          "name": "Aur\u00e9lie Perenon",
+          "url": "https://open.spotify.com/artist/5PlFthPPNgUrotkALMXy2f"
+        }
+      ],
+      "duration_ms": 190120,
+      "name": "Centelha de Amor",
+      "url": "https://open.spotify.com/track/4Zd1Eq4BdxnoUbB2s0dhXE"
     },
     {
       "added_at": "2023-10-12 16:25:42",
@@ -1305,6 +1305,22 @@
       "url": "https://open.spotify.com/track/10lXkXqFsKjwBa9nYrDEX6"
     },
     {
+      "added_at": "2026-11-30 16:05:14",
+      "album": {
+        "name": "Veil Of The Eternal Night",
+        "url": "https://open.spotify.com/album/15RQ6QwM8voyLiVoSUxlRT"
+      },
+      "artists": [
+        {
+          "name": "Vesper Chants",
+          "url": "https://open.spotify.com/artist/1kB2jqrc0g4Xl7FOjSUmXk"
+        }
+      ],
+      "duration_ms": 220000,
+      "name": "Veil Of The Eternal Night",
+      "url": "https://open.spotify.com/track/5XYYmcUtTD2Ed0NY8c1E6N"
+    },
+    {
       "added_at": "2024-06-24 06:48:53",
       "album": {
         "name": "OnePianoSong",
@@ -1697,124 +1713,36 @@
       "url": "https://open.spotify.com/track/1FhBbgnhr2pxRWlTXpl4MU"
     },
     {
-      "added_at": "2026-11-01 19:35:38",
+      "added_at": "2026-12-03 06:33:56",
       "album": {
-        "name": "Brown Door",
-        "url": "https://open.spotify.com/album/3eILRXWLfUX1mm9OLEpnO0"
+        "name": "Jimothy",
+        "url": "https://open.spotify.com/album/0ZhAnncGPNRcFm5rxK84c2"
       },
       "artists": [
         {
-          "name": "Westshore",
-          "url": "https://open.spotify.com/artist/5Xx0X72nNvUqxDbJ1vcX1p"
+          "name": "Laurie Miller",
+          "url": "https://open.spotify.com/artist/6IzJq5jhRMwWBmyCVX37tz"
         }
       ],
-      "duration_ms": 242416,
-      "name": "Brown Door",
-      "url": "https://open.spotify.com/track/3nZLuDlKf2bZDdDqPsEfov"
+      "duration_ms": 88928,
+      "name": "Jimothy",
+      "url": "https://open.spotify.com/track/3tTUsxjd8I0PgmQN3i03uC"
     },
     {
-      "added_at": "2026-11-01 19:35:52",
+      "added_at": "2026-12-03 17:49:00",
       "album": {
-        "name": "Il Mare",
-        "url": "https://open.spotify.com/album/2lIeTeoTo9QVWGxclThgUa"
+        "name": "Amantes (Version percusi\u00f3n)",
+        "url": "https://open.spotify.com/album/3xTSXCRbnISzXoan6i8icc"
       },
       "artists": [
         {
-          "name": "Walter Nestola",
-          "url": "https://open.spotify.com/artist/3coAcYbeeNA0IX8xK2CbtL"
-        }
-      ],
-      "duration_ms": 202747,
-      "name": "Il Mare",
-      "url": "https://open.spotify.com/track/5Nhcl6kpHONxF8a5rjMfqZ"
-    },
-    {
-      "added_at": "2026-11-01 19:38:09",
-      "album": {
-        "name": "Kim Kiminle",
-        "url": "https://open.spotify.com/album/0KlLqfSVsFbUJSuWNN13uz"
-      },
-      "artists": [
-        {
-          "name": "Cem Onur Se\u00e7kin",
-          "url": "https://open.spotify.com/artist/4XtVem56Aic26h1rbAcOW6"
+          "name": "AbrilT",
+          "url": "https://open.spotify.com/artist/1lO0gmychxsHeKkpLYrUmS"
         }
       ],
       "duration_ms": 188000,
-      "name": "Kim Kiminle",
-      "url": "https://open.spotify.com/track/5T70WBM5quNGLLrWZ2yBji"
-    },
-    {
-      "added_at": "2026-11-01 19:38:35",
-      "album": {
-        "name": "Shore",
-        "url": "https://open.spotify.com/album/4xqU6Iymdrx74JdjCoPfPg"
-      },
-      "artists": [
-        {
-          "name": "Purple Microdot",
-          "url": "https://open.spotify.com/artist/7a8uvG9bm2pkf2BeVpJiB4"
-        },
-        {
-          "name": "Enlia",
-          "url": "https://open.spotify.com/artist/4pGE3dPAL7rlSvoBgTw91S"
-        }
-      ],
-      "duration_ms": 182433,
-      "name": "Shore",
-      "url": "https://open.spotify.com/track/7APVFRanbYN3p12ykiERSs"
-    },
-    {
-      "added_at": "2026-11-12 19:30:36",
-      "album": {
-        "name": "Rainbow",
-        "url": "https://open.spotify.com/album/3T9MyhIWzknmBECzO1DR4x"
-      },
-      "artists": [
-        {
-          "name": "OS",
-          "url": "https://open.spotify.com/artist/2reYn5CRdrqSoiIwODFqUg"
-        },
-        {
-          "name": "Silverbird",
-          "url": "https://open.spotify.com/artist/035EbN0ZDZgyxcR2nzZUvW"
-        }
-      ],
-      "duration_ms": 179066,
-      "name": "Rainbow",
-      "url": "https://open.spotify.com/track/3GB94rRWmLt9bHNWgy7Z80"
-    },
-    {
-      "added_at": "2026-11-12 19:30:55",
-      "album": {
-        "name": "When I'm with You",
-        "url": "https://open.spotify.com/album/4r3NS62R3Ru8rPAwdstcny"
-      },
-      "artists": [
-        {
-          "name": "RCKYLNDN",
-          "url": "https://open.spotify.com/artist/5WSiPMaJ4FK3v4v7mqXewG"
-        }
-      ],
-      "duration_ms": 254400,
-      "name": "When I'm with You",
-      "url": "https://open.spotify.com/track/47CJxF0UrfLxJjTXf194MN"
-    },
-    {
-      "added_at": "2026-11-30 16:05:14",
-      "album": {
-        "name": "Veil Of The Eternal Night",
-        "url": "https://open.spotify.com/album/15RQ6QwM8voyLiVoSUxlRT"
-      },
-      "artists": [
-        {
-          "name": "Vesper Chants",
-          "url": "https://open.spotify.com/artist/1kB2jqrc0g4Xl7FOjSUmXk"
-        }
-      ],
-      "duration_ms": 220000,
-      "name": "Veil Of The Eternal Night",
-      "url": "https://open.spotify.com/track/5XYYmcUtTD2Ed0NY8c1E6N"
+      "name": "Amantes - Version percusi\u00f3n",
+      "url": "https://open.spotify.com/track/4mRPgIn69c4RxBlX92tMRs"
     }
   ],
   "unique_name": "MY FAVOURITE NEW ONES ",

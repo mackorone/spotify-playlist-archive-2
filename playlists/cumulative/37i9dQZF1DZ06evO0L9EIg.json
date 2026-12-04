@@ -636,7 +636,7 @@
       ],
       "date_added": "2026-10-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 44444,
       "name": "First Day",
       "url": "https://open.spotify.com/track/7tP45Qi15FCSYsok4PDDkC"
@@ -1584,7 +1584,7 @@
       ],
       "date_added": "2026-10-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 59256,
       "name": "The Abyss Calls Out",
       "url": "https://open.spotify.com/track/5vqycYWZ2owUDqhzlOB1OW"

@@ -896,7 +896,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 723340,
       "name": "ALPHA and OMEGA (Revelation 1:8)",
       "url": "https://open.spotify.com/track/1WaEVyo1sIamqDwQTmFULr"
@@ -7141,6 +7141,24 @@
     },
     {
       "album": {
+        "name": "I AM",
+        "url": "https://open.spotify.com/album/3amAtXcoaTXcohsAnVcC1W"
+      },
+      "artists": [
+        {
+          "name": "Sandra Boakye-Duah",
+          "url": "https://open.spotify.com/artist/7y1otdxrmiZ3GVTcxkwZGI"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 564204,
+      "name": "I AM",
+      "url": "https://open.spotify.com/track/50aGBqIYdXDvX3UrxhEX6m"
+    },
+    {
+      "album": {
         "name": "Gata 2 (Gospel According to Amapiano)",
         "url": "https://open.spotify.com/album/7f3AFQFqN86wyR3wW057Rp"
       },
@@ -12660,7 +12678,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 266750,
       "name": "Omemma",
       "url": "https://open.spotify.com/track/22M26W7IWo0P9s0pZWpCLV"
@@ -14728,7 +14746,7 @@
       ],
       "date_added": "2025-05-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-03",
+      "date_removed": null,
       "duration_ms": 382789,
       "name": "Sound The Alarm (Anazao)",
       "url": "https://open.spotify.com/track/57geoXJIJ8969kz6ThQyLA"

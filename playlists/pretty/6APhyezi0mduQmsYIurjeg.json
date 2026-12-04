@@ -6,7 +6,7 @@
     "name": "RADIO PLUG PRO",
     "url": "https://open.spotify.com/user/31j62y3lgk2wiycoov2nuie5hp3e"
   },
-  "snapshot_id": "AAADIAws1kz5NcDuZt4U0U0ZzokAsniU",
+  "snapshot_id": "AAADJPwqI3piC1AZV/DoGZObulgXY/Ly",
   "tracks": [
     {
       "added_at": "2023-08-20 17:59:56",
@@ -10651,6 +10651,74 @@
       "duration_ms": 184848,
       "name": "playing god - spanish acoustic cover",
       "url": "https://open.spotify.com/track/3HktUewEjgTD7JSG4BHbBU"
+    },
+    {
+      "added_at": "2026-12-03 12:02:29",
+      "album": {
+        "name": "Hermit",
+        "url": "https://open.spotify.com/album/4No9ottvng1dl1CgoJMUMl"
+      },
+      "artists": [
+        {
+          "name": "David A. Blaze",
+          "url": "https://open.spotify.com/artist/5NuPQyuqzgzMa3Ga4zM1g4"
+        }
+      ],
+      "duration_ms": 210999,
+      "name": "Hermit",
+      "url": "https://open.spotify.com/track/749UoTdVvZbsYs5taXd7lc"
+    },
+    {
+      "added_at": "2026-12-03 12:06:08",
+      "album": {
+        "name": "Tras las V\u00edas",
+        "url": "https://open.spotify.com/album/2hQ1snLP14MEsk32QQXEA6"
+      },
+      "artists": [
+        {
+          "name": "Soporte 68",
+          "url": "https://open.spotify.com/artist/7o3krkEDErKnl4s0D7JpSJ"
+        }
+      ],
+      "duration_ms": 202284,
+      "name": "Triste Se\u00f1al",
+      "url": "https://open.spotify.com/track/1JoEJgeDlUi6GjTrkS0xDa"
+    },
+    {
+      "added_at": "2026-12-03 13:25:56",
+      "album": {
+        "name": "Then I Looked At You (T\u00edr na n\u00d3g)",
+        "url": "https://open.spotify.com/album/5g0iHEhyTDmn14QCu7KuPE"
+      },
+      "artists": [
+        {
+          "name": "Ty McElroy",
+          "url": "https://open.spotify.com/artist/4Gf1eXHCYpPISY8tYCHzI9"
+        },
+        {
+          "name": "Grant Nesmith",
+          "url": "https://open.spotify.com/artist/4wetEkSdgGinGlReTyLCzG"
+        }
+      ],
+      "duration_ms": 232320,
+      "name": "Then I Looked At You (T\u00edr na n\u00d3g)",
+      "url": "https://open.spotify.com/track/0tEQmp7WJpC3Ry6F5HUZnY"
+    },
+    {
+      "added_at": "2026-12-03 13:25:57",
+      "album": {
+        "name": "13 Years (Thank You For The Past)",
+        "url": "https://open.spotify.com/album/30Bb19NyX6RlpqPmYqPhsm"
+      },
+      "artists": [
+        {
+          "name": "Moes Planet Music",
+          "url": "https://open.spotify.com/artist/4PjFysWgJziFXOkADrM7KA"
+        }
+      ],
+      "duration_ms": 253240,
+      "name": "13 Years (Thank You For The Past)",
+      "url": "https://open.spotify.com/track/6qENecMTTT9m6eXYeeibdd"
     }
   ],
   "unique_name": "Rock Frequency (2)",

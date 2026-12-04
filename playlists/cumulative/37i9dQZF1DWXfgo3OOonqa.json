@@ -8204,7 +8204,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 141956,
       "name": "CA VA",
       "url": "https://open.spotify.com/track/2XLqkqAFdlamHFUx1bTD4A"
@@ -20268,7 +20268,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 115914,
       "name": "Houdini",
       "url": "https://open.spotify.com/track/6dGrBtOUtC5FSPSxRkwJsI"
@@ -28224,7 +28224,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 145990,
       "name": "Malo Malo (Klack)",
       "url": "https://open.spotify.com/track/3ICyFrEE6ga4pyhb1i41bw"
@@ -28648,6 +28648,24 @@
       "duration_ms": 156000,
       "name": "Mansion",
       "url": "https://open.spotify.com/track/66k2PSiBumV3PAKC4norJN"
+    },
+    {
+      "album": {
+        "name": "Many Men",
+        "url": "https://open.spotify.com/album/1pWB4qvxNAF1Fc6KJBXEEm"
+      },
+      "artists": [
+        {
+          "name": "Aj B",
+          "url": "https://open.spotify.com/artist/7HNexSRBLdVWgYldSK1EN4"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 113823,
+      "name": "Many Men",
+      "url": "https://open.spotify.com/track/5R1bnL7d1rxOZ3BYMGZl1g"
     },
     {
       "album": {
@@ -37111,6 +37129,24 @@
     },
     {
       "album": {
+        "name": "Roll Up",
+        "url": "https://open.spotify.com/album/721J8YuLRsyzm4RhN3YtC5"
+      },
+      "artists": [
+        {
+          "name": "2M",
+          "url": "https://open.spotify.com/artist/0gQ38ZwplqsXARPDmNIL9c"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156083,
+      "name": "Roll Up",
+      "url": "https://open.spotify.com/track/1wfrXpNIHFxEK8GXBg0tPR"
+    },
+    {
+      "album": {
         "name": "ROM & BACARDI",
         "url": "https://open.spotify.com/album/6CaEhxaKnqtw6YzmGkCCH8"
       },
@@ -38116,6 +38152,24 @@
       "duration_ms": 135400,
       "name": "Scandinavia (feat. ADAAM)",
       "url": "https://open.spotify.com/track/3vtJ5kQWB7BC9u0jdDSq7Z"
+    },
+    {
+      "album": {
+        "name": "SCEN",
+        "url": "https://open.spotify.com/album/1K2dmLdXP7e4dkZAu3X4Gs"
+      },
+      "artists": [
+        {
+          "name": "MIGI",
+          "url": "https://open.spotify.com/artist/6SQ1V0fuKnQGrLYE37Q1n3"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 111428,
+      "name": "SCEN",
+      "url": "https://open.spotify.com/track/3j3DV2ssvgi2Pqudd7giRj"
     },
     {
       "album": {

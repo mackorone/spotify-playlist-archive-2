@@ -9345,6 +9345,24 @@
     },
     {
       "album": {
+        "name": "FOREVER",
+        "url": "https://open.spotify.com/album/4OJXJd1ltrZuZ4vLZpBEZA"
+      },
+      "artists": [
+        {
+          "name": "ghost.",
+          "url": "https://open.spotify.com/artist/4Ctl4vMI3xOgy3rNrEWZjJ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168857,
+      "name": "FOREVER",
+      "url": "https://open.spotify.com/track/1rRYQ2UjfePoQVNeXSMiOw"
+    },
+    {
+      "album": {
         "name": "Forever",
         "url": "https://open.spotify.com/album/2ZeAmtRg9exjRNBM9kDAdH"
       },

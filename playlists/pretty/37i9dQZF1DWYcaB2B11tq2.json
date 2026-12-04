@@ -1,6 +1,6 @@
 {
   "description": "Alaba al Se\u0144or con estas canciones cl\u00e1sicas! Foto: Marcela Gandara",
-  "num_followers": 527772,
+  "num_followers": 527850,
   "original_name": "Cl\u00e1sicos Cristianos",
   "owner": {
     "name": "Spotify",
@@ -327,22 +327,6 @@
     {
       "added_at": "2026-05-12 05:08:23",
       "album": {
-        "name": "S\u00e9 Fuerte",
-        "url": "https://open.spotify.com/album/49IgbjzO62GQp2vqOkm4vh"
-      },
-      "artists": [
-        {
-          "name": "Sarai Rivera",
-          "url": "https://open.spotify.com/artist/202VnAr2CvQpJJrYXK78jk"
-        }
-      ],
-      "duration_ms": 251429,
-      "name": "S\u00e9 fuerte",
-      "url": "https://open.spotify.com/track/4bqXBoZT5yzGmMoppIeuvv"
-    },
-    {
-      "added_at": "2026-05-12 05:08:23",
-      "album": {
         "name": "De Vuelta al Jardin",
         "url": "https://open.spotify.com/album/3Wqr5yNRTsQJQg1buZDYmZ"
       },
@@ -355,6 +339,22 @@
       "duration_ms": 299600,
       "name": "Como Dijiste",
       "url": "https://open.spotify.com/track/7BY5JRklkQUu4e0tlZDBy7"
+    },
+    {
+      "added_at": "2026-05-12 05:08:23",
+      "album": {
+        "name": "S\u00e9 Fuerte",
+        "url": "https://open.spotify.com/album/49IgbjzO62GQp2vqOkm4vh"
+      },
+      "artists": [
+        {
+          "name": "Sarai Rivera",
+          "url": "https://open.spotify.com/artist/202VnAr2CvQpJJrYXK78jk"
+        }
+      ],
+      "duration_ms": 251429,
+      "name": "S\u00e9 fuerte",
+      "url": "https://open.spotify.com/track/4bqXBoZT5yzGmMoppIeuvv"
     },
     {
       "added_at": "2026-05-12 05:08:23",
@@ -479,26 +479,6 @@
     {
       "added_at": "2026-05-12 05:08:23",
       "album": {
-        "name": "Promesas",
-        "url": "https://open.spotify.com/album/6AhZUgRb9ONblfzevQACl8"
-      },
-      "artists": [
-        {
-          "name": "Funky",
-          "url": "https://open.spotify.com/artist/4B4YYJ0BAYBK86yxqQV7mu"
-        },
-        {
-          "name": "Indiomar",
-          "url": "https://open.spotify.com/artist/4fdudhIT1GNNvtvM309dyM"
-        }
-      ],
-      "duration_ms": 241072,
-      "name": "Promesas",
-      "url": "https://open.spotify.com/track/4fCR5COPBAKXUJAhuUl5W7"
-    },
-    {
-      "added_at": "2026-05-12 05:08:23",
-      "album": {
         "name": "Homenaje a Jes\u00fas (En Vivo)",
         "url": "https://open.spotify.com/album/0tZHLKTmqIiWnNjOEszm7J"
       },
@@ -523,6 +503,26 @@
       "duration_ms": 321619,
       "name": "Somos el pueblo de Dios",
       "url": "https://open.spotify.com/track/3MF7cqKTCqQ6Xm8Pe2igJh"
+    },
+    {
+      "added_at": "2026-05-12 05:08:23",
+      "album": {
+        "name": "Promesas",
+        "url": "https://open.spotify.com/album/6AhZUgRb9ONblfzevQACl8"
+      },
+      "artists": [
+        {
+          "name": "Funky",
+          "url": "https://open.spotify.com/artist/4B4YYJ0BAYBK86yxqQV7mu"
+        },
+        {
+          "name": "Indiomar",
+          "url": "https://open.spotify.com/artist/4fdudhIT1GNNvtvM309dyM"
+        }
+      ],
+      "duration_ms": 241072,
+      "name": "Promesas",
+      "url": "https://open.spotify.com/track/4fCR5COPBAKXUJAhuUl5W7"
     },
     {
       "added_at": "2026-05-12 05:08:23",
@@ -611,18 +611,22 @@
     {
       "added_at": "2026-05-12 05:08:23",
       "album": {
-        "name": "Amanece (Deluxe)",
-        "url": "https://open.spotify.com/album/4QAINDXWRYZ40GJun5RHfG"
+        "name": "Encuentros Con Dios, Vol. 1 (En Vivo)",
+        "url": "https://open.spotify.com/album/5HXu7IjkXfju5ZO5S8qBdo"
       },
       "artists": [
         {
           "name": "Marco Barrientos",
           "url": "https://open.spotify.com/artist/4VYSLPSI9yb8qkUpKyVQSJ"
+        },
+        {
+          "name": "Yvonne Mu\u00f1oz",
+          "url": "https://open.spotify.com/artist/5eF9oy3uIgTMRIX3xkAfGi"
         }
       ],
-      "duration_ms": 262354,
-      "name": "De Gloria en Gloria",
-      "url": "https://open.spotify.com/track/3foGcmDonUcTOCxtQZqZsb"
+      "duration_ms": 260190,
+      "name": "Dame de Beber",
+      "url": "https://open.spotify.com/track/6o3ErDVIenw0j4ZrP7nJkC"
     },
     {
       "added_at": "2026-05-12 05:08:23",
@@ -699,22 +703,18 @@
     {
       "added_at": "2026-05-12 05:08:23",
       "album": {
-        "name": "Encuentros Con Dios, Vol. 1 (En Vivo)",
-        "url": "https://open.spotify.com/album/5HXu7IjkXfju5ZO5S8qBdo"
+        "name": "Amanece (Deluxe)",
+        "url": "https://open.spotify.com/album/4QAINDXWRYZ40GJun5RHfG"
       },
       "artists": [
         {
           "name": "Marco Barrientos",
           "url": "https://open.spotify.com/artist/4VYSLPSI9yb8qkUpKyVQSJ"
-        },
-        {
-          "name": "Yvonne Mu\u00f1oz",
-          "url": "https://open.spotify.com/artist/5eF9oy3uIgTMRIX3xkAfGi"
         }
       ],
-      "duration_ms": 260190,
-      "name": "Dame de Beber",
-      "url": "https://open.spotify.com/track/6o3ErDVIenw0j4ZrP7nJkC"
+      "duration_ms": 262354,
+      "name": "De Gloria en Gloria",
+      "url": "https://open.spotify.com/track/3foGcmDonUcTOCxtQZqZsb"
     },
     {
       "added_at": "2026-05-12 05:08:23",
@@ -1023,6 +1023,22 @@
     {
       "added_at": "2026-05-12 05:08:23",
       "album": {
+        "name": "Agnus Dei",
+        "url": "https://open.spotify.com/album/5P3RnPvWsPZemalJKpbVRx"
+      },
+      "artists": [
+        {
+          "name": "Salida 7",
+          "url": "https://open.spotify.com/artist/75JfkurB5mkbatZL5xrsiv"
+        }
+      ],
+      "duration_ms": 229176,
+      "name": "Agnus Dei",
+      "url": "https://open.spotify.com/track/6qcqrsTclFz9XJJoezAHOL"
+    },
+    {
+      "added_at": "2026-05-12 05:08:23",
+      "album": {
         "name": "Le Pertenezco",
         "url": "https://open.spotify.com/album/3yuypQS5iLMuJ7oPHwrIjy"
       },
@@ -1039,22 +1055,6 @@
       "duration_ms": 226040,
       "name": "Le Pertenezco",
       "url": "https://open.spotify.com/track/2b2fnwZfLapxMAlskAj3M0"
-    },
-    {
-      "added_at": "2026-05-12 05:08:23",
-      "album": {
-        "name": "Agnus Dei",
-        "url": "https://open.spotify.com/album/5P3RnPvWsPZemalJKpbVRx"
-      },
-      "artists": [
-        {
-          "name": "Salida 7",
-          "url": "https://open.spotify.com/artist/75JfkurB5mkbatZL5xrsiv"
-        }
-      ],
-      "duration_ms": 229176,
-      "name": "Agnus Dei",
-      "url": "https://open.spotify.com/track/6qcqrsTclFz9XJJoezAHOL"
     },
     {
       "added_at": "2026-05-12 05:08:23",
@@ -1079,26 +1079,6 @@
     {
       "added_at": "2026-05-12 05:08:23",
       "album": {
-        "name": "Mi Libertador",
-        "url": "https://open.spotify.com/album/3jCrSepI3QyihfgochlS1m"
-      },
-      "artists": [
-        {
-          "name": "Miel San Marcos",
-          "url": "https://open.spotify.com/artist/7zpvy5B9gb5KprNUzNCOEE"
-        },
-        {
-          "name": "Christine D'Clario",
-          "url": "https://open.spotify.com/artist/6JaSyvyg28SHC0Of8YE6M9"
-        }
-      ],
-      "duration_ms": 491232,
-      "name": "Mi Libertador",
-      "url": "https://open.spotify.com/track/3PDI2JGivXW4WguUBbhPgw"
-    },
-    {
-      "added_at": "2026-05-12 05:08:23",
-      "album": {
         "name": "Vuelve a So\u00f1ar - EP",
         "url": "https://open.spotify.com/album/7qtu9kgujZ7Ze82Cuj8zJv"
       },
@@ -1119,22 +1099,6 @@
     {
       "added_at": "2026-05-12 05:08:23",
       "album": {
-        "name": "Volver a Ti",
-        "url": "https://open.spotify.com/album/2vERRM9qaKZN3UB7lP29Mz"
-      },
-      "artists": [
-        {
-          "name": "Anagrace",
-          "url": "https://open.spotify.com/artist/7DmgYRbHlVv86Kc48VeT2w"
-        }
-      ],
-      "duration_ms": 250720,
-      "name": "Volver a Ti",
-      "url": "https://open.spotify.com/track/3VZsvgWzGJ7O72hcY0xMAa"
-    },
-    {
-      "added_at": "2026-05-12 05:08:23",
-      "album": {
         "name": "Jhoni",
         "url": "https://open.spotify.com/album/0ZOO5oBb4wmvXa4yPaRVfr"
       },
@@ -1151,6 +1115,42 @@
     {
       "added_at": "2026-05-12 05:08:23",
       "album": {
+        "name": "Mi Libertador",
+        "url": "https://open.spotify.com/album/3jCrSepI3QyihfgochlS1m"
+      },
+      "artists": [
+        {
+          "name": "Miel San Marcos",
+          "url": "https://open.spotify.com/artist/7zpvy5B9gb5KprNUzNCOEE"
+        },
+        {
+          "name": "Christine D'Clario",
+          "url": "https://open.spotify.com/artist/6JaSyvyg28SHC0Of8YE6M9"
+        }
+      ],
+      "duration_ms": 491232,
+      "name": "Mi Libertador",
+      "url": "https://open.spotify.com/track/3PDI2JGivXW4WguUBbhPgw"
+    },
+    {
+      "added_at": "2026-05-12 05:08:23",
+      "album": {
+        "name": "Volver a Ti",
+        "url": "https://open.spotify.com/album/2vERRM9qaKZN3UB7lP29Mz"
+      },
+      "artists": [
+        {
+          "name": "Anagrace",
+          "url": "https://open.spotify.com/artist/7DmgYRbHlVv86Kc48VeT2w"
+        }
+      ],
+      "duration_ms": 250720,
+      "name": "Volver a Ti",
+      "url": "https://open.spotify.com/track/3VZsvgWzGJ7O72hcY0xMAa"
+    },
+    {
+      "added_at": "2026-05-12 05:08:23",
+      "album": {
         "name": "SEU Worship HOLA",
         "url": "https://open.spotify.com/album/3cHcSuyQ21qQhO3h5KvjeW"
       },
@@ -1163,34 +1163,6 @@
       "duration_ms": 369420,
       "name": "Gracia",
       "url": "https://open.spotify.com/track/7kKn5FBPScYL4QEo9Z1sxI"
-    },
-    {
-      "added_at": "2026-05-12 05:08:23",
-      "album": {
-        "name": "Coritos (En Vivo)",
-        "url": "https://open.spotify.com/album/4uQI1yz6vAfBTncWNqd48k"
-      },
-      "artists": [
-        {
-          "name": "Miel San Marcos",
-          "url": "https://open.spotify.com/artist/7zpvy5B9gb5KprNUzNCOEE"
-        },
-        {
-          "name": "Daniel Calveti",
-          "url": "https://open.spotify.com/artist/4lZXpKLxWjMDFeNmiU4H1h"
-        },
-        {
-          "name": "Marcos Witt",
-          "url": "https://open.spotify.com/artist/4x7kxyIgzgtrHYDQ8SCzo2"
-        },
-        {
-          "name": "Ingrid Rosario",
-          "url": "https://open.spotify.com/artist/39PYJNgoQuBHjE6LEn3ZdE"
-        }
-      ],
-      "duration_ms": 687091,
-      "name": "Coritos (En Vivo)",
-      "url": "https://open.spotify.com/track/0t95oHRKMBi5wxaD8RSXC7"
     },
     {
       "added_at": "2026-05-12 05:08:23",
@@ -1223,6 +1195,34 @@
       "duration_ms": 544864,
       "name": "Eres Mi Padre",
       "url": "https://open.spotify.com/track/0FxQAc8hF5Uk6p0UJj53qh"
+    },
+    {
+      "added_at": "2026-05-12 05:08:23",
+      "album": {
+        "name": "Coritos (En Vivo)",
+        "url": "https://open.spotify.com/album/4uQI1yz6vAfBTncWNqd48k"
+      },
+      "artists": [
+        {
+          "name": "Miel San Marcos",
+          "url": "https://open.spotify.com/artist/7zpvy5B9gb5KprNUzNCOEE"
+        },
+        {
+          "name": "Daniel Calveti",
+          "url": "https://open.spotify.com/artist/4lZXpKLxWjMDFeNmiU4H1h"
+        },
+        {
+          "name": "Marcos Witt",
+          "url": "https://open.spotify.com/artist/4x7kxyIgzgtrHYDQ8SCzo2"
+        },
+        {
+          "name": "Ingrid Rosario",
+          "url": "https://open.spotify.com/artist/39PYJNgoQuBHjE6LEn3ZdE"
+        }
+      ],
+      "duration_ms": 687091,
+      "name": "Coritos (En Vivo)",
+      "url": "https://open.spotify.com/track/0t95oHRKMBi5wxaD8RSXC7"
     },
     {
       "added_at": "2026-05-12 05:08:23",
@@ -1651,22 +1651,6 @@
     {
       "added_at": "2026-05-12 05:08:23",
       "album": {
-        "name": "Jes\u00fas en el Centro (En Vivo)",
-        "url": "https://open.spotify.com/album/4vBRmMYDBILOKwtIeXm9EK"
-      },
-      "artists": [
-        {
-          "name": "Israel & New Breed",
-          "url": "https://open.spotify.com/artist/77HU1Zb1VDIFvWKteJii0E"
-        }
-      ],
-      "duration_ms": 402626,
-      "name": "Jesus En El Centro - Live",
-      "url": "https://open.spotify.com/track/1Nrx8iiWCJWxn6OrVuREz3"
-    },
-    {
-      "added_at": "2026-05-12 05:08:23",
-      "album": {
         "name": "ESTAR BIEN",
         "url": "https://open.spotify.com/album/0xaShTX3JNAeEGq1PaapGT"
       },
@@ -1679,6 +1663,22 @@
       "duration_ms": 207100,
       "name": "ESTAR BIEN",
       "url": "https://open.spotify.com/track/4cuHB56Vlh6dHycYLSzowC"
+    },
+    {
+      "added_at": "2026-05-12 05:08:23",
+      "album": {
+        "name": "Jes\u00fas en el Centro (En Vivo)",
+        "url": "https://open.spotify.com/album/4vBRmMYDBILOKwtIeXm9EK"
+      },
+      "artists": [
+        {
+          "name": "Israel & New Breed",
+          "url": "https://open.spotify.com/artist/77HU1Zb1VDIFvWKteJii0E"
+        }
+      ],
+      "duration_ms": 402626,
+      "name": "Jesus En El Centro - Live",
+      "url": "https://open.spotify.com/track/1Nrx8iiWCJWxn6OrVuREz3"
     },
     {
       "added_at": "2026-05-12 05:08:23",

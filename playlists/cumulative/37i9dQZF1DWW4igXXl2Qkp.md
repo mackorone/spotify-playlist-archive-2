@@ -1,6 +1,6 @@
 [pretty](/playlists/pretty/37i9dQZF1DWW4igXXl2Qkp.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DWW4igXXl2Qkp) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DWW4igXXl2Qkp)
 
-### [Best of Fresh Finds Hip\-Hop 2026](https://open.spotify.com/playlist/37i9dQZF1DWW4igXXl2Qkp)
+### [Fresh Finds Hip\-Hop Best of 2026](https://open.spotify.com/playlist/37i9dQZF1DWW4igXXl2Qkp)
 
 > The 75 best hip\-hop tracks of 2026 from independent artists & labels\. Cover: Belly Gang Kushington
 

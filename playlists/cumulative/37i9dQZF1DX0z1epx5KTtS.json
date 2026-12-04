@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-29",
-  "description": "The best of Coup\u00e9 D\u00e9cal\u00e9 and Biama from the continent to Paris. Photo : Shado Chris ",
+  "description": "The best of Coup\u00e9 D\u00e9cal\u00e9 and Biama from the continent to Paris. Photo : KOMMANDER SAMO",
   "name": "Coup\u00e9 D\u00e9cal\u00e9",
   "tracks": [
     {
@@ -1718,7 +1718,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 158797,
       "name": "C\u2019est pas matata",
       "url": "https://open.spotify.com/track/6cPLTuY7vi5spSn6IbaeCh"
@@ -5382,7 +5382,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 128003,
       "name": "Ripapa",
       "url": "https://open.spotify.com/track/2y0fuyMt2jFQFZGVB0Ru4e"
@@ -5869,6 +5869,28 @@
     },
     {
       "album": {
+        "name": "Supr\u00e9matie",
+        "url": "https://open.spotify.com/album/74D1F1QzgjUiiMnWuyjLfq"
+      },
+      "artists": [
+        {
+          "name": "Kadirov Mania",
+          "url": "https://open.spotify.com/artist/7l5TdraorF9Nm4j3LTvIcK"
+        },
+        {
+          "name": "Renard Barakissa",
+          "url": "https://open.spotify.com/artist/723b4uVlhopiahp6hgHGRj"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198518,
+      "name": "Tch\u00f4 tch\u00f4",
+      "url": "https://open.spotify.com/track/5DzMfqbMkY4L20VvZMXWEl"
+    },
+    {
+      "album": {
         "name": "TCH\u00d4K\u00d4R\u00d4BA",
         "url": "https://open.spotify.com/album/1NUTQf3AsMDfcCdshXx2gL"
       },
@@ -6290,6 +6312,24 @@
       "duration_ms": 188307,
       "name": "UN PIED DEDANS",
       "url": "https://open.spotify.com/track/04lbmeWHODu3QBxt7oz3BX"
+    },
+    {
+      "album": {
+        "name": "Vedette",
+        "url": "https://open.spotify.com/album/2ynPmfUjQAOPhKEv8BmJgt"
+      },
+      "artists": [
+        {
+          "name": "Azazou Satelite",
+          "url": "https://open.spotify.com/artist/4IvJKBoOsYWf433rkicglV"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197562,
+      "name": "Vedette",
+      "url": "https://open.spotify.com/track/7sxebUxhdt4Rl5S43x4rkn"
     },
     {
       "album": {

@@ -2142,7 +2142,7 @@
       ],
       "date_added": "2025-03-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 164475,
       "name": "CHAAK",
       "url": "https://open.spotify.com/track/75bFXmSzjxpyWDRNgsW8OQ"
@@ -5906,7 +5906,7 @@
       ],
       "date_added": "2023-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 226285,
       "name": "Koode Thullu",
       "url": "https://open.spotify.com/track/2GbsYQkwNsUufkGz5HK4Yz"
@@ -8893,6 +8893,28 @@
     },
     {
       "album": {
+        "name": "No.555",
+        "url": "https://open.spotify.com/album/0uoegyiuvMP4c3Rzr0UURv"
+      },
+      "artists": [
+        {
+          "name": "Solomane",
+          "url": "https://open.spotify.com/artist/3F6pRHkXteo6L007L3IGAA"
+        },
+        {
+          "name": "Caakka",
+          "url": "https://open.spotify.com/artist/30HqndkpXVuMDt5FkKAkqH"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139072,
+      "name": "No.555",
+      "url": "https://open.spotify.com/track/0ivV9V3y0GMUzbxZpYrINg"
+    },
+    {
+      "album": {
         "name": "NOKKANDA",
         "url": "https://open.spotify.com/album/2anwCSpUflsrCdLDi8pEPN"
       },
@@ -9685,6 +9707,28 @@
     },
     {
       "album": {
+        "name": "Pada Orukkam (From \"Eden\")",
+        "url": "https://open.spotify.com/album/5XtMXLmL8U2kzX0vTElFP4"
+      },
+      "artists": [
+        {
+          "name": "P S Ajmal Shah",
+          "url": "https://open.spotify.com/artist/6UfrHGnTCdPQQvvB8XHPtR"
+        },
+        {
+          "name": "Tasi",
+          "url": "https://open.spotify.com/artist/4Wz5b2upw4vwm0tFSCZd5F"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118150,
+      "name": "Pada Orukkam (From \"Eden\")",
+      "url": "https://open.spotify.com/track/7vHxQ3p7bhKZcvYETjPJoA"
+    },
+    {
+      "album": {
         "name": "PADACHATTA",
         "url": "https://open.spotify.com/album/68leHkjIczj2JdUiLXWwhT"
       },
@@ -9976,7 +10020,7 @@
       ],
       "date_added": "2025-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 229780,
       "name": "Panthalchant",
       "url": "https://open.spotify.com/track/3pdqA52jfLMiIGx6Xma0OT"
@@ -10914,6 +10958,28 @@
       "duration_ms": 149394,
       "name": "Puthen Og",
       "url": "https://open.spotify.com/track/6YBSzFhBJCUzKbV9LxX7FH"
+    },
+    {
+      "album": {
+        "name": "Puthu Malayalam",
+        "url": "https://open.spotify.com/album/5UAHNjF0aD5qB2yWEeJFKo"
+      },
+      "artists": [
+        {
+          "name": "VKDKV",
+          "url": "https://open.spotify.com/artist/2is3kAPzIxjgRHXd9qZB3n"
+        },
+        {
+          "name": "$OB",
+          "url": "https://open.spotify.com/artist/5oHn5LClD58CLpCSa2gBBd"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181200,
+      "name": "Puthu Malayalam",
+      "url": "https://open.spotify.com/track/29In13wdNnEmHWhAYnfwb2"
     },
     {
       "album": {

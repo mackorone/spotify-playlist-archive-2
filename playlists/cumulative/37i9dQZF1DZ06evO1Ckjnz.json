@@ -517,6 +517,32 @@
     },
     {
       "album": {
+        "name": "Black Punk",
+        "url": "https://open.spotify.com/album/2MsrhQ8K9Qc2l8AeSnAOJT"
+      },
+      "artists": [
+        {
+          "name": "Molly Santana",
+          "url": "https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU"
+        },
+        {
+          "name": "SlimeGetEm",
+          "url": "https://open.spotify.com/artist/7b5FD1wsy3KBIrMjTqTNBi"
+        },
+        {
+          "name": "Rico Nasty",
+          "url": "https://open.spotify.com/artist/2OaHYHb2XcFPvqL3VsyPzU"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195801,
+      "name": "Freecar",
+      "url": "https://open.spotify.com/track/1ClBqGislITm78eyWaLTEK"
+    },
+    {
+      "album": {
         "name": "RX",
         "url": "https://open.spotify.com/album/5j2EAjv7w54NxKUTGdzYhE"
       },
@@ -1317,6 +1343,36 @@
     },
     {
       "album": {
+        "name": "Black Punk",
+        "url": "https://open.spotify.com/album/2MsrhQ8K9Qc2l8AeSnAOJT"
+      },
+      "artists": [
+        {
+          "name": "Molly Santana",
+          "url": "https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU"
+        },
+        {
+          "name": "Rico Nasty",
+          "url": "https://open.spotify.com/artist/2OaHYHb2XcFPvqL3VsyPzU"
+        },
+        {
+          "name": "Pz'",
+          "url": "https://open.spotify.com/artist/1lLUEzsrrtS8LRMtg5xTGT"
+        },
+        {
+          "name": "Bby Kell",
+          "url": "https://open.spotify.com/artist/5WRWYkfhIvW4PULAcT4Owq"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231776,
+      "name": "Power",
+      "url": "https://open.spotify.com/track/7FhAKMSYNyOwo4kr0G9I3c"
+    },
+    {
+      "album": {
         "name": "LETHAL-ER",
         "url": "https://open.spotify.com/album/72kZaYF0tE4PBhlbfv6kIq"
       },
@@ -1328,7 +1384,7 @@
       ],
       "date_added": "2025-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 157466,
       "name": "PRETEA",
       "url": "https://open.spotify.com/track/0FGmiYt607UXBrInNFXtpU"
@@ -1928,7 +1984,7 @@
       ],
       "date_added": "2025-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 109788,
       "name": "Vaderz (feat. Bktherula)",
       "url": "https://open.spotify.com/track/4weoQ8CuXh0X9xvFfWsT6X"

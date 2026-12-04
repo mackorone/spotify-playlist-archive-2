@@ -4,7 +4,7 @@
 
 > OffAxisTours.com \| Indie \| Folk \| Electro \| Rock \| Pop \| Metal \| Punk etc  NO autotune, AI or instrumental
 
-502 songs - 1 day 6 hr 12 min
+503 songs - 1 day 6 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -278,6 +278,7 @@
 | [LITTLE FIRE](https://open.spotify.com/track/17viPu9V17mTHtM9GveWNr) | [Looperian](https://open.spotify.com/artist/6Z5SR6G9SpWPpp42YqNkkl) | [LITTLE FIRE](https://open.spotify.com/album/4gA5EyN0nyvVeKMYb0dlQX) | 2:36 | 2026-07-11 | 2026-07-22 |
 | [Little Luck](https://open.spotify.com/track/48Fkgrv3JBO8Q68ypMxKp6) | [Junior Varsity](https://open.spotify.com/artist/27tsCOGutD6wmFnv4eKWMp) | [My Star \(Deluxe\)](https://open.spotify.com/album/3jXRErosrQELn4XWbP4Ucw) | 2:25 | 2026-09-03 | 2026-11-16 |
 | [Loaded Gun](https://open.spotify.com/track/2T3dk6Cx6jQcT0ZfSPusSy) | [The Falls Band](https://open.spotify.com/artist/2fVYWVFLpWFpLnuhCUhyuu) | [Loaded Gun](https://open.spotify.com/album/6EhbXe2D3NAEQOXRyTa0yw) | 4:05 | 2026-08-05 | 2026-11-16 |
+| [Local Heroes](https://open.spotify.com/track/5ZMFJyBfZhn6oF3Ght3iFG) | [Dubinski](https://open.spotify.com/artist/28QbbtfH9j2mOoswDXnDKk) | [Local Heroes](https://open.spotify.com/album/4gcBQDsyzBsP5SFDKMXk5J) | 4:28 | 2026-12-03 |  |
 | [Long Way Down](https://open.spotify.com/track/02yqNMBzwugwzOYq2eBfiC) | [Mike Nisbet](https://open.spotify.com/artist/6Tc074ljZ44daReadmzyOU) | [Bucket Of Blood](https://open.spotify.com/album/6jQCYLssJ4O1D08spqUs2P) | 3:58 | 2025-11-23 | 2025-12-07 |
 | [Longnor](https://open.spotify.com/track/3BZcOmxBYdhrqq68OlmaPW) | [Kev Howell](https://open.spotify.com/artist/38Gs10vnRQfKJ1ayxh7WsG) | [It's Gonna Get Heavy](https://open.spotify.com/album/1B4l546X3Ry4dP4CSLQ1DX) | 4:36 | 2025-11-16 | 2025-11-24 |
 | [Look Me In The Eye](https://open.spotify.com/track/4V6D8bxGBhhqFhe6pTWbHg) | [FAEDA](https://open.spotify.com/artist/5fC6wqfNjhmkVh6cYB4Gru) | [Look Me In The Eye](https://open.spotify.com/album/122QcOvBCwlu4MUQ7Pq1N0) | 3:33 | 2026-04-17 |  |

@@ -275,6 +275,28 @@
     },
     {
       "album": {
+        "name": "24hrs in Shanghai",
+        "url": "https://open.spotify.com/album/0jWhkOTfp0tiU2kIML6qtk"
+      },
+      "artists": [
+        {
+          "name": "Connor Price",
+          "url": "https://open.spotify.com/artist/5zixe6AbgXPqt4c1uSl94L"
+        },
+        {
+          "name": "Kaien Nuen",
+          "url": "https://open.spotify.com/artist/3jY7jpzlATDcExp1QOA35I"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156926,
+      "name": "24hrs in Shanghai",
+      "url": "https://open.spotify.com/track/5B7M7SmE2UHT5PhkNK7jpx"
+    },
+    {
+      "album": {
         "name": "2EAZY",
         "url": "https://open.spotify.com/album/4mDcKwiEyYRpjdVgQAkLFx"
       },
@@ -1286,6 +1308,24 @@
       "duration_ms": 161562,
       "name": "And We",
       "url": "https://open.spotify.com/track/2bKnka3kbhgqGb4pCHPmYl"
+    },
+    {
+      "album": {
+        "name": "ANONYMOUS",
+        "url": "https://open.spotify.com/album/1GvZ5kfmqian1afqd1tL23"
+      },
+      "artists": [
+        {
+          "name": "M Huncho",
+          "url": "https://open.spotify.com/artist/491U1PrV1EoQuhM0aUCn9r"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130909,
+      "name": "ANONYMOUS",
+      "url": "https://open.spotify.com/track/3OB1h5XUdhy5BN097aXT2N"
     },
     {
       "album": {
@@ -6408,7 +6448,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 199720,
       "name": "Fire In The Booth",
       "url": "https://open.spotify.com/track/1yIuPXnyODACJxaX9DjCuY"
@@ -6544,7 +6584,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 176603,
       "name": "Flow Switcher",
       "url": "https://open.spotify.com/track/2oBQwujmEJjU0webyuU7bm"
@@ -9019,6 +9059,24 @@
     },
     {
       "album": {
+        "name": "I.S.P.",
+        "url": "https://open.spotify.com/album/1lJEb5S1u6vNJRb6Y9BeBI"
+      },
+      "artists": [
+        {
+          "name": "The 046",
+          "url": "https://open.spotify.com/artist/0rJUZobNG4r8bsot6DiF8g"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166170,
+      "name": "I.S.P.",
+      "url": "https://open.spotify.com/track/2hLuFYtWoZXP266YPb0wqu"
+    },
+    {
+      "album": {
         "name": "Ibiza (feat. Blade Brown)",
         "url": "https://open.spotify.com/album/28ZXQStyaSyp1rMm027ofw"
       },
@@ -9606,7 +9664,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 164050,
       "name": "Jiggly Bow Bow (with Sexyy Red)",
       "url": "https://open.spotify.com/track/5WUaJ72FfYy1mQRWaLmOtn"
@@ -12004,7 +12062,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 170666,
       "name": "Mr. Do Something",
       "url": "https://open.spotify.com/track/76NXZbJq6nsXOHR4iJDbZY"
@@ -13204,6 +13262,24 @@
       "duration_ms": 179266,
       "name": "One By One",
       "url": "https://open.spotify.com/track/3desWYUkTBp3imvV6VkdXx"
+    },
+    {
+      "album": {
+        "name": "one hit wonder",
+        "url": "https://open.spotify.com/album/1sjWfNOxq3MtTPDIlUC6UA"
+      },
+      "artists": [
+        {
+          "name": "That Kid Kearve",
+          "url": "https://open.spotify.com/artist/6XBbh6vh6VvVIPlebmPPLR"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139160,
+      "name": "one hit wonder",
+      "url": "https://open.spotify.com/track/4wNtAAHmQBwXyaigkEzYv8"
     },
     {
       "album": {
@@ -17014,7 +17090,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 180326,
       "name": "STOLEN WAGES",
       "url": "https://open.spotify.com/track/2aiHW27abPahmF26aVA395"
@@ -18010,7 +18086,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 146392,
       "name": "Thin Ice",
       "url": "https://open.spotify.com/track/30kdhH71QYFC1WBBz89chu"

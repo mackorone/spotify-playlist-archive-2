@@ -1,6 +1,6 @@
 {
   "description": "From the very deep spirit of the almighty North. ",
-  "num_followers": 603632,
+  "num_followers": 603699,
   "original_name": "Northern Spirits",
   "owner": {
     "name": "Spotify",
@@ -423,18 +423,18 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Norupo",
-        "url": "https://open.spotify.com/album/2dqDsdWvvKA1CDHcD3UwFc"
+        "name": "Winter Storm",
+        "url": "https://open.spotify.com/album/6w4uNQ6QRqrBZ546GjNQLU"
       },
       "artists": [
         {
-          "name": "Heilung",
-          "url": "https://open.spotify.com/artist/7sTKZr30LqC928DZ5P9mNQ"
+          "name": "Ensiferum",
+          "url": "https://open.spotify.com/artist/0krXCIkthz13P8o0v2tksH"
         }
       ],
-      "duration_ms": 257972,
-      "name": "Norupo",
-      "url": "https://open.spotify.com/track/6HptVLMwjkTcwjDi4Tq6if"
+      "duration_ms": 291960,
+      "name": "Fatherland",
+      "url": "https://open.spotify.com/track/3Ptlm6O9Cs9Q789a8YJ1dl"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -507,18 +507,18 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Winter Storm",
-        "url": "https://open.spotify.com/album/6w4uNQ6QRqrBZ546GjNQLU"
+        "name": "Norupo",
+        "url": "https://open.spotify.com/album/2dqDsdWvvKA1CDHcD3UwFc"
       },
       "artists": [
         {
-          "name": "Ensiferum",
-          "url": "https://open.spotify.com/artist/0krXCIkthz13P8o0v2tksH"
+          "name": "Heilung",
+          "url": "https://open.spotify.com/artist/7sTKZr30LqC928DZ5P9mNQ"
         }
       ],
-      "duration_ms": 291960,
-      "name": "Fatherland",
-      "url": "https://open.spotify.com/track/3Ptlm6O9Cs9Q789a8YJ1dl"
+      "duration_ms": 257972,
+      "name": "Norupo",
+      "url": "https://open.spotify.com/track/6HptVLMwjkTcwjDi4Tq6if"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -619,22 +619,6 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Der Himmel muss warten",
-        "url": "https://open.spotify.com/album/43Q7gDUQETLoJmJLDa4LhF"
-      },
-      "artists": [
-        {
-          "name": "Saltatio Mortis",
-          "url": "https://open.spotify.com/artist/09Z51O0q4AwHl7FjUUlFKw"
-        }
-      ],
-      "duration_ms": 143425,
-      "name": "Der Himmel muss warten",
-      "url": "https://open.spotify.com/track/0FRAUkJtl4bn92ySux8EEg"
-    },
-    {
-      "added_at": "2026-10-19 15:51:47",
-      "album": {
         "name": "Hugrheim",
         "url": "https://open.spotify.com/album/3WbglHRd8SBDNQmHlVv8gA"
       },
@@ -647,6 +631,22 @@
       "duration_ms": 199000,
       "name": "Hugrheim",
       "url": "https://open.spotify.com/track/3CDB1v0zmz0nfzZrWqqwbq"
+    },
+    {
+      "added_at": "2026-10-19 15:51:47",
+      "album": {
+        "name": "Der Himmel muss warten",
+        "url": "https://open.spotify.com/album/43Q7gDUQETLoJmJLDa4LhF"
+      },
+      "artists": [
+        {
+          "name": "Saltatio Mortis",
+          "url": "https://open.spotify.com/artist/09Z51O0q4AwHl7FjUUlFKw"
+        }
+      ],
+      "duration_ms": 143425,
+      "name": "Der Himmel muss warten",
+      "url": "https://open.spotify.com/track/0FRAUkJtl4bn92ySux8EEg"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -667,6 +667,22 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
+        "name": "Seidfylgjur",
+        "url": "https://open.spotify.com/album/6gFf0gVsTsA1gB3d1Whj8e"
+      },
+      "artists": [
+        {
+          "name": "R\u00fanahild",
+          "url": "https://open.spotify.com/artist/6B28AjXpmQglsDG2hHAwg3"
+        }
+      ],
+      "duration_ms": 260916,
+      "name": "Seidfylgjur",
+      "url": "https://open.spotify.com/track/0kyH6SWNBMNnBiK8R15dwl"
+    },
+    {
+      "added_at": "2026-10-19 15:51:47",
+      "album": {
         "name": "Galdr",
         "url": "https://open.spotify.com/album/5EIujAPdoMNJepCWvKA6Tn"
       },
@@ -683,22 +699,6 @@
       "duration_ms": 318213,
       "name": "Vindr",
       "url": "https://open.spotify.com/track/6zcPcvIJ1pf9eAdrWFHdgR"
-    },
-    {
-      "added_at": "2026-10-19 15:51:47",
-      "album": {
-        "name": "Seidfylgjur",
-        "url": "https://open.spotify.com/album/6gFf0gVsTsA1gB3d1Whj8e"
-      },
-      "artists": [
-        {
-          "name": "R\u00fanahild",
-          "url": "https://open.spotify.com/artist/6B28AjXpmQglsDG2hHAwg3"
-        }
-      ],
-      "duration_ms": 260916,
-      "name": "Seidfylgjur",
-      "url": "https://open.spotify.com/track/0kyH6SWNBMNnBiK8R15dwl"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -947,22 +947,6 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Shelter",
-        "url": "https://open.spotify.com/album/1mznHNl2GKfIdiZYZThVsM"
-      },
-      "artists": [
-        {
-          "name": "Equilibrium",
-          "url": "https://open.spotify.com/artist/5KvkOKroKLz202ioXfGWR2"
-        }
-      ],
-      "duration_ms": 279147,
-      "name": "Shelter",
-      "url": "https://open.spotify.com/track/2WBybEifpPpXx38HUUegV5"
-    },
-    {
-      "added_at": "2026-10-19 15:51:47",
-      "album": {
         "name": "Cyning",
         "url": "https://open.spotify.com/album/7rovqzFc7Vtb0XQBJiEgbo"
       },
@@ -975,6 +959,22 @@
       "duration_ms": 209536,
       "name": "The Green Knight",
       "url": "https://open.spotify.com/track/3a6eoJDZAEW7TtH5KsVljC"
+    },
+    {
+      "added_at": "2026-10-19 15:51:47",
+      "album": {
+        "name": "Shelter",
+        "url": "https://open.spotify.com/album/1mznHNl2GKfIdiZYZThVsM"
+      },
+      "artists": [
+        {
+          "name": "Equilibrium",
+          "url": "https://open.spotify.com/artist/5KvkOKroKLz202ioXfGWR2"
+        }
+      ],
+      "duration_ms": 279147,
+      "name": "Shelter",
+      "url": "https://open.spotify.com/track/2WBybEifpPpXx38HUUegV5"
     },
     {
       "added_at": "2026-10-19 15:51:47",

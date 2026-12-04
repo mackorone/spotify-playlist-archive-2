@@ -4,7 +4,7 @@
 
 > get into the groove with a selection of new underground deep house
 
-731 songs - 2 day 20 hr 39 min
+732 songs - 2 day 20 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -360,7 +360,7 @@
 | [Loosen Your Bones \- Instrumental Dub](https://open.spotify.com/track/7bWIgUCERJWbdj3g5xKHju) | [Makèz](https://open.spotify.com/artist/0jJ2FmezizVLUIll3rbXmE), [Pinty](https://open.spotify.com/artist/0TUhwf3LG9K23fyL6oftFV) | [Loosen Your Bones](https://open.spotify.com/album/1EMXZIAURF4rnnElcrD8kf) | 5:05 | 2025-02-14 | 2026-02-15 |
 | [Lose Yourself](https://open.spotify.com/track/0MSuNP3R7SziYnf8Ve4Hdl) | [Cellini](https://open.spotify.com/artist/5wFiSr66v5LC5Lt8MF06n3), [AMOS](https://open.spotify.com/artist/4YznhYq21QSUGqRPLhhrRW) | [Lose Yourself](https://open.spotify.com/album/3RG8gW5oohnm5MNlDxWvTN) | 3:10 | 2022-09-15 | 2023-07-08 |
 | [Loss \- Mr\. G's Raw Dub](https://open.spotify.com/track/6yVOkK6DWRZ8GEqdMKT1gH) | [Scuba](https://open.spotify.com/artist/48hZklIMPklae2Mssfp8Cx), [SCB](https://open.spotify.com/artist/7wXzAJOG2A0jtJXh5VucxT), [Mr\. G](https://open.spotify.com/artist/1xietQVw6iUIK01sfhmWSN) | [Loss \(Mr\. G's Raw Dub\)](https://open.spotify.com/album/3KIyMbsvumiVKXUNCMQvQ3) | 5:46 | 2025-08-30 |  |
-| [Lost in Loops](https://open.spotify.com/track/5yScrYlwTZFbs7vu6DHQF0) | [Beraber](https://open.spotify.com/artist/1cD9tbKLNxATeTNNBpDDAx) | [Gentle Actions](https://open.spotify.com/album/1c5zRd2dU1RKOkqEZFsvfs) | 5:04 | 2025-06-12 |  |
+| [Lost in Loops](https://open.spotify.com/track/5yScrYlwTZFbs7vu6DHQF0) | [Beraber](https://open.spotify.com/artist/1cD9tbKLNxATeTNNBpDDAx) | [Gentle Actions](https://open.spotify.com/album/1c5zRd2dU1RKOkqEZFsvfs) | 5:04 | 2025-06-12 | 2026-12-03 |
 | [Lost In Sound \- Extended Mix](https://open.spotify.com/track/64B9uKoJ8Oo4wpwln3MCkb) | [Rulers Of The Deep](https://open.spotify.com/artist/6shNqvibyEhEsaLF2ZYe0r), [Juliet Mendoza](https://open.spotify.com/artist/1NeZEhcwWoLpkNzByUetzR) | [Lost In Sound](https://open.spotify.com/album/2GrYOTloKeUFkEykyWRPa6) | 5:58 | 2026-09-07 |  |
 | [Love Can Make It Happen \- Edit](https://open.spotify.com/track/3ZEertVkqoZQuqWyfbYphA) | [DJ Sneak](https://open.spotify.com/artist/5He9yPmPv0Du9hASUlTUjr) | [Love Can Make It Happen \(Edit\)](https://open.spotify.com/album/2ny81t6Z0wNGNfabGJU3eb) | 3:56 | 2024-01-31 | 2024-08-31 |
 | [Love For The People](https://open.spotify.com/track/5SR68S7NMJUFMzY9MAqWtR) | [Lance DeSardi](https://open.spotify.com/artist/7cYLfTUVc516FJmVTClnmN) | [Live Trax Vol\. 2](https://open.spotify.com/album/5p58iL8fedvN9nTBOkQRPX) | 3:46 | 2026-09-07 |  |
@@ -512,6 +512,7 @@
 | [Reel It In \- Fingers Remix](https://open.spotify.com/track/3aMGW3UACxVBjodBKepkRh) | [FINGERS N FLOWERS](https://open.spotify.com/artist/64KCTfDbEPJOcOiNB15uAa), [Mr\. Fingers](https://open.spotify.com/artist/0dRiUTGvNV17AMIULRYsvn) | [FINGERS N FLOWERS EP](https://open.spotify.com/album/7kga8z0YpQSFyCqmjkgn0d) | 5:49 | 2025-02-24 | 2025-09-21 |
 | [Relax Yourself](https://open.spotify.com/track/4ZZbPgotZ7FGKDpOBkd2ls) | [Ky William](https://open.spotify.com/artist/2dIpuJtQApGRmGeUobllYq) | [Relax Yourself](https://open.spotify.com/album/48rzCIZ2b7pxhKrsvAz1PC) | 6:11 | 2022-09-15 | 2023-04-09 |
 | [Rescue Me \- DJ Island Remix](https://open.spotify.com/track/0eRaC5PKJ4BEYI1L1m6Tfg) | [Groove Armada](https://open.spotify.com/artist/67tgMwUfnmqzYsNAtnP6YJ), [DJ Island](https://open.spotify.com/artist/0B8uvQRg70TpBi26MKtJxY) | [Rescue Me](https://open.spotify.com/album/1VO0UZdtY2nPzF47zYzcmU) | 5:44 | 2023-04-07 | 2024-03-01 |
+| [Resistance](https://open.spotify.com/track/7ARehX1SMJGafNisR6H8iW) | [Beraber](https://open.spotify.com/artist/1cD9tbKLNxATeTNNBpDDAx) | [Places We Know](https://open.spotify.com/album/4BcJFa2WXqpl0FS3ogo8Xt) | 6:19 | 2026-12-03 |  |
 | [Reverie, Let It Sing](https://open.spotify.com/track/4HPKMbiB1RMbKQlyQujC01) | [Melle Jutte](https://open.spotify.com/artist/29NcmXvID0g9FtDLTvTrxZ) | [Reverie, Let It Sing](https://open.spotify.com/album/0bwlubmwxpI53bC3mVZAqD) | 4:43 | 2026-11-26 |  |
 | [Revival](https://open.spotify.com/track/2fKi4l56EdQLupwQdCJfah) | [Keith Lorraine](https://open.spotify.com/artist/60sCDlQ235xaIC5gU1HNdR) | [Revival](https://open.spotify.com/album/6oMDyiYueO2DbAjsTerpMw) | 5:58 | 2024-04-09 | 2025-01-26 |
 | [Rhythm & Blaze](https://open.spotify.com/track/6iTJEZzKU9VHtxuERFWCKn) | [Frits Wentink](https://open.spotify.com/artist/6RU8a6xLRtKJckACb5wf5D) | [Heartbeat FM](https://open.spotify.com/album/5zrby8C0dH6QwyCAoSVycz) | 5:16 | 2025-01-25 | 2025-09-21 |

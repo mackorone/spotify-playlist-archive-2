@@ -1825,6 +1825,24 @@
     },
     {
       "album": {
+        "name": "Belong to You",
+        "url": "https://open.spotify.com/album/7BbD5LjGwT19pgBh2KOLWe"
+      },
+      "artists": [
+        {
+          "name": "Eros for you",
+          "url": "https://open.spotify.com/artist/6hFvN0YDYv2sbSn7aY9AOa"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163544,
+      "name": "Belong to You",
+      "url": "https://open.spotify.com/track/5K2CT4AScq9faK9NWdxzUd"
+    },
+    {
+      "album": {
         "name": "Beside Me",
         "url": "https://open.spotify.com/album/7muAHpfi1dzcITcDKnjdAc"
       },
@@ -2938,6 +2956,24 @@
       "duration_ms": 151515,
       "name": "Ceasefire",
       "url": "https://open.spotify.com/track/4RIw1uiwQ1dnr8hXUB8Hpy"
+    },
+    {
+      "album": {
+        "name": "CHANGING : RAVERMOD",
+        "url": "https://open.spotify.com/album/4O0Vrg0sNo9Fr6ylyEb9IO"
+      },
+      "artists": [
+        {
+          "name": "Montell2099",
+          "url": "https://open.spotify.com/artist/47MGg5VHBSS5yHRuMGt6b0"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250285,
+      "name": "CHANGING",
+      "url": "https://open.spotify.com/track/7zz745dKtRwu9SUwawMNBu"
     },
     {
       "album": {
@@ -6300,7 +6336,7 @@
       ],
       "date_added": "2026-03-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 145004,
       "name": "Flowers",
       "url": "https://open.spotify.com/track/1fAOChP0Za3YK8Z26dYN6H"
@@ -7271,6 +7307,24 @@
     },
     {
       "album": {
+        "name": "headlights",
+        "url": "https://open.spotify.com/album/6DMmgIabz6EmirDCg4XiGM"
+      },
+      "artists": [
+        {
+          "name": "teddy",
+          "url": "https://open.spotify.com/artist/3cXLYj4Tkl0W3aHBk3rn8C"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211875,
+      "name": "headlights",
+      "url": "https://open.spotify.com/track/6rJm8Ly3254e4Sfmz6MX3z"
+    },
+    {
+      "album": {
         "name": "Healing (Falling For You)",
         "url": "https://open.spotify.com/album/7CCPEoTXFDdT7Sn7X19E4W"
       },
@@ -7850,7 +7904,7 @@
       ],
       "date_added": "2026-02-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 143038,
       "name": "HOLD ON",
       "url": "https://open.spotify.com/track/2zRHL8LMAENGLez8HoJzrU"
@@ -10268,7 +10322,7 @@
       ],
       "date_added": "2025-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 162711,
       "name": "Just Talk",
       "url": "https://open.spotify.com/track/0ad6KxOEjAKkLSSGvi00Mo"
@@ -12230,7 +12284,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 153088,
       "name": "Lovers On The Dancefloor",
       "url": "https://open.spotify.com/track/1NlIoNToanthaXHzapI3ct"
@@ -12756,6 +12810,24 @@
       "duration_ms": 136363,
       "name": "Miracle",
       "url": "https://open.spotify.com/track/5OlArCCMZ8Jxs30WSQYFRv"
+    },
+    {
+      "album": {
+        "name": "miss me",
+        "url": "https://open.spotify.com/album/6FzRanTSOtjQJaPEZybaKF"
+      },
+      "artists": [
+        {
+          "name": "abelon",
+          "url": "https://open.spotify.com/artist/6RknJW6TTU6TQfTZDptOui"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173970,
+      "name": "miss me",
+      "url": "https://open.spotify.com/track/3qsry220mKje1BtVYT1fd2"
     },
     {
       "album": {
@@ -13602,7 +13674,7 @@
       ],
       "date_added": "2026-02-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 402000,
       "name": "Night Blooming",
       "url": "https://open.spotify.com/track/7Jur43jHDkU1cZMheGQfPi"
@@ -14440,6 +14512,28 @@
       "duration_ms": 140826,
       "name": "On My Mind",
       "url": "https://open.spotify.com/track/3Z8pXlydvG00cjalDZgiUq"
+    },
+    {
+      "album": {
+        "name": "On My Own",
+        "url": "https://open.spotify.com/album/6kfx9D7E9qJLQWciXDxOwn"
+      },
+      "artists": [
+        {
+          "name": "AVE",
+          "url": "https://open.spotify.com/artist/65aOyzXKa857ZYymGRKmqE"
+        },
+        {
+          "name": "Reflect",
+          "url": "https://open.spotify.com/artist/6yWLx1Sm7WlgEyZ1UZzubz"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165739,
+      "name": "On My Own",
+      "url": "https://open.spotify.com/track/2GPGpIY0ZKIC0J6ExSbGCD"
     },
     {
       "album": {
@@ -18282,7 +18376,7 @@
       ],
       "date_added": "2025-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 137790,
       "name": "Spellbound",
       "url": "https://open.spotify.com/track/4KNjK6R0aB4j8IT9LU0o6T"
@@ -18446,7 +18540,7 @@
       ],
       "date_added": "2025-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 221538,
       "name": "Stay Blessed",
       "url": "https://open.spotify.com/track/40QdEchi3gLmZitmXFef9z"
@@ -18476,6 +18570,24 @@
       "duration_ms": 124800,
       "name": "Stay By My Side",
       "url": "https://open.spotify.com/track/0yMIZRZLBG7rh3xiHAFR9Z"
+    },
+    {
+      "album": {
+        "name": "text me when you get home",
+        "url": "https://open.spotify.com/album/5aqOI627bCjTmUwrvxZuR4"
+      },
+      "artists": [
+        {
+          "name": "Sonnee",
+          "url": "https://open.spotify.com/artist/2QmItUyhRFr5NBHFTVOBxr"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192346,
+      "name": "stay close",
+      "url": "https://open.spotify.com/track/6oU7A5jkknQ7JO2rXSQJJN"
     },
     {
       "album": {
@@ -20386,6 +20498,24 @@
       "duration_ms": 115654,
       "name": "Toy",
       "url": "https://open.spotify.com/track/02Jfe2Wl9MGcKPVfFZyj4K"
+    },
+    {
+      "album": {
+        "name": "We Shouldn\u2019t Party",
+        "url": "https://open.spotify.com/album/5q0zmMcXEaixkcrcwmlIuE"
+      },
+      "artists": [
+        {
+          "name": "oskar med k",
+          "url": "https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 4",
+      "url": "https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Les  meilleures nouveaut\u00e9s de la chanson fran\u00e7aise avec TeddyBear.",
+  "description": "Les  meilleures nouveaut\u00e9s de la chanson fran\u00e7aise avec Feu! Chatterton",
   "name": "Exception Fran\u00e7aise",
   "tracks": [
     {
@@ -874,7 +874,7 @@
       ],
       "date_added": "2026-06-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 229306,
       "name": "Ce qu\u2019on devient - La cl\u00e9",
       "url": "https://open.spotify.com/track/6AKgRLO2zVrFdEddw0EIWj"
@@ -2055,6 +2055,24 @@
     },
     {
       "album": {
+        "name": "10 ans plus tard (R\u00e9\u00e9dition)",
+        "url": "https://open.spotify.com/album/2yOq5UCNtm5pY7bmXtUJwU"
+      },
+      "artists": [
+        {
+          "name": "Clio",
+          "url": "https://open.spotify.com/artist/0TMi4dfaeWLOtRybyX09XW"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133773,
+      "name": "Haussmann \u00e0 l'envers - R\u00e9\u00e9dition",
+      "url": "https://open.spotify.com/track/2Cgu9iQtiAdCu0Q3nonUQP"
+    },
+    {
+      "album": {
         "name": "Haut les coeurs*",
         "url": "https://open.spotify.com/album/2ZZB68unzpDYt770nYA57y"
       },
@@ -2430,7 +2448,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 195453,
       "name": "jamais danser!",
       "url": "https://open.spotify.com/track/3DpKI6j6d8IDt1fERqHGk6"
@@ -2600,6 +2618,24 @@
       "duration_ms": 207266,
       "name": "JEAN",
       "url": "https://open.spotify.com/track/2KQaZMOnSVvUws99I5H6y2"
+    },
+    {
+      "album": {
+        "name": "Grand Labyrinthe",
+        "url": "https://open.spotify.com/album/2vrYu2oY170V8ajSGLLuUg"
+      },
+      "artists": [
+        {
+          "name": "Feu! Chatterton",
+          "url": "https://open.spotify.com/artist/538TfjnJpRXI80MHYWfKlo"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207053,
+      "name": "Jour de Gamberge",
+      "url": "https://open.spotify.com/track/05IRcstYkfFrEnvlyc6Ds6"
     },
     {
       "album": {
@@ -3440,7 +3476,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 169920,
       "name": "Le bout du monde - R\u00e9\u00e9dition",
       "url": "https://open.spotify.com/track/0sdl8iR0JH2uBYiFCPUrb7"
@@ -5058,7 +5094,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 157290,
       "name": "mon c\u0153ur",
       "url": "https://open.spotify.com/track/6dvR4ZMJsNRMtOeWAFqhtB"
@@ -5884,7 +5920,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 193840,
       "name": "Plus rien ne m'\u00e9tonne (Partager le monde)",
       "url": "https://open.spotify.com/track/3PAISi9AWltKfvhnwfJf17"
@@ -6000,6 +6036,24 @@
       "duration_ms": 205493,
       "name": "Pri\u00e8re de n'pas d\u00e9ranger",
       "url": "https://open.spotify.com/track/21x29ojKg5qjtoCD1ZUO5y"
+    },
+    {
+      "album": {
+        "name": "proche de Toi!",
+        "url": "https://open.spotify.com/album/6J7yZLXPZJ3jWrhzAsXzEn"
+      },
+      "artists": [
+        {
+          "name": "Nikola",
+          "url": "https://open.spotify.com/artist/0JEBnGhyAmu2hlEgZE2Ydj"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256402,
+      "name": "proche de Toi!",
+      "url": "https://open.spotify.com/track/5knR7X1SGP4xLJLQen4wyf"
     },
     {
       "album": {
@@ -6169,6 +6223,24 @@
     },
     {
       "album": {
+        "name": "Qui je suis",
+        "url": "https://open.spotify.com/album/4FkRIXP7dxVHUYzUsfuYTV"
+      },
+      "artists": [
+        {
+          "name": "Montemarco",
+          "url": "https://open.spotify.com/artist/3A86WsWLl8c2VVUhIKbQHq"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181733,
+      "name": "Qui je suis",
+      "url": "https://open.spotify.com/track/4rsfYBYSSgPM7gLjLJ4TXg"
+    },
+    {
+      "album": {
         "name": "Quitter la ville",
         "url": "https://open.spotify.com/album/7LxezQ4HtOMd7R31t2J2Ms"
       },
@@ -6242,6 +6314,24 @@
       "duration_ms": 198546,
       "name": "Rendez-vous",
       "url": "https://open.spotify.com/track/71hIA7hPCWal1J1l2JskIG"
+    },
+    {
+      "album": {
+        "name": "Rendez-vous au 51",
+        "url": "https://open.spotify.com/album/5t0a7BfD0l2jZY2eumI8KR"
+      },
+      "artists": [
+        {
+          "name": "Hermance",
+          "url": "https://open.spotify.com/artist/06pkb3CsbufVE05fENCofS"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210468,
+      "name": "Rendez-vous au 51",
+      "url": "https://open.spotify.com/track/2ExV98mKHvluwn3jDgpL7k"
     },
     {
       "album": {

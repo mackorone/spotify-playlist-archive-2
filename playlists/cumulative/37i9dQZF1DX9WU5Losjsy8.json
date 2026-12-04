@@ -1353,6 +1353,28 @@
     },
     {
       "album": {
+        "name": "dersch\u00f6nstetaginmeinemleben (Harris & Ford Remix)",
+        "url": "https://open.spotify.com/album/14J700HFzzx1qgEYbWOrAY"
+      },
+      "artists": [
+        {
+          "name": "F\u00e4aschtB\u00e4nkler",
+          "url": "https://open.spotify.com/artist/5eLTULECbpoiNT8czpulxX"
+        },
+        {
+          "name": "Harris & Ford",
+          "url": "https://open.spotify.com/artist/4FDj6mh458K7m9Txwyj2rt"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "dersch\u00f6nstetaginmeinemleben - Harris & Ford Remix",
+      "url": "https://open.spotify.com/track/6mu3Fxs9NNOcaHy9vCei1h"
+    },
+    {
+      "album": {
         "name": "Dicht im Flieger",
         "url": "https://open.spotify.com/album/1bfKjFlmLw8jFBpJMsvU32"
       },
@@ -5738,7 +5760,7 @@
       ],
       "date_added": "2026-05-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 147724,
       "name": "WIR SIND DIE DEUTSCHEN",
       "url": "https://open.spotify.com/track/4zFSajqGWIvzih1dfyfwjP"

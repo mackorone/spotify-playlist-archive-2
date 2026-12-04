@@ -1,12 +1,12 @@
 {
   "description": "The best new indie music, indie folk &amp; rock discoveries. Fresh songs for your daily chill, focus and road trips. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists. Updated daily with new releases \u2014 hit save to stay tuned!",
-  "num_followers": 1341,
+  "num_followers": 1342,
   "original_name": "New Indie Music",
   "owner": {
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAZ8VdxJulY453EWKR2drG+NKmiAhzz",
+  "snapshot_id": "AAAZ9U34NN3XXoEVmYEsIDGcP3uV5NTY",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -2791,6 +2791,70 @@
       "duration_ms": 173472,
       "name": "I Just Like You",
       "url": "https://open.spotify.com/track/1i89tENowWJlEa4dc1dFhj"
+    },
+    {
+      "added_at": "2026-12-03 09:42:35",
+      "album": {
+        "name": "WE ARE NUMBER 1",
+        "url": "https://open.spotify.com/album/2KMbp6tGu5OJPpViU5fv3n"
+      },
+      "artists": [
+        {
+          "name": "ILEKTRA",
+          "url": "https://open.spotify.com/artist/1KSXF3RslyOfUJzkaxb6o1"
+        }
+      ],
+      "duration_ms": 179417,
+      "name": "WE ARE NUMBER 1",
+      "url": "https://open.spotify.com/track/3WRjSsYsHs49pNaGBG9IW4"
+    },
+    {
+      "added_at": "2026-12-03 09:42:36",
+      "album": {
+        "name": "Christmas with You",
+        "url": "https://open.spotify.com/album/0hUH16ibQjsLk9fH3xaPPW"
+      },
+      "artists": [
+        {
+          "name": "Midnight Son",
+          "url": "https://open.spotify.com/artist/5Ehjve6JJioXns7mYbrgbI"
+        }
+      ],
+      "duration_ms": 181920,
+      "name": "Christmas with You",
+      "url": "https://open.spotify.com/track/31DAxBe8mCEzBjwiOZiAbv"
+    },
+    {
+      "added_at": "2026-12-03 09:42:37",
+      "album": {
+        "name": "One Day Less To Face",
+        "url": "https://open.spotify.com/album/0SiPIfIEhFADFbQo23z7xR"
+      },
+      "artists": [
+        {
+          "name": "NAPOCK",
+          "url": "https://open.spotify.com/artist/77ED2nkxoyZuvzbrFqbjqG"
+        }
+      ],
+      "duration_ms": 264759,
+      "name": "One Day Less To Face",
+      "url": "https://open.spotify.com/track/7kH8QoqvAadjcbpAh5VyeC"
+    },
+    {
+      "added_at": "2026-12-03 09:42:38",
+      "album": {
+        "name": "Prayers to Reach the Porch in the Summer Night",
+        "url": "https://open.spotify.com/album/4l45JknbF2u0N6vyvvAreg"
+      },
+      "artists": [
+        {
+          "name": "fawcett & the peregrine",
+          "url": "https://open.spotify.com/artist/3IgkoOeAVfJsHyW8Z4Srgd"
+        }
+      ],
+      "duration_ms": 227126,
+      "name": "Last Cigarette",
+      "url": "https://open.spotify.com/track/4WoFa8K6gyEU5LupgdSIqh"
     }
   ],
   "unique_name": "New Indie Music",

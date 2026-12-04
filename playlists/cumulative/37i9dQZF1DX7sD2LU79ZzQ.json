@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-01-20",
-  "description": "Lagu-lagu terkini yang sedang beranjak menjadi hit. Cover: Rendy Pandugo",
+  "description": "Lagu-lagu terkini yang sedang beranjak menjadi hit. Cover: kira",
   "name": "Naik Daun",
   "tracks": [
     {
@@ -3440,7 +3440,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 205002,
       "name": "Bangga",
       "url": "https://open.spotify.com/track/1NajyXjwvpw1E9XTCWFSep"
@@ -7040,7 +7040,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 196245,
       "name": "CingCong",
       "url": "https://open.spotify.com/track/24iV1DaDT2yGXzrMHZx8bz"
@@ -8412,6 +8412,24 @@
       "duration_ms": 260074,
       "name": "Denyut",
       "url": "https://open.spotify.com/track/1JfKPwPFswBi3kiOkDSkcj"
+    },
+    {
+      "album": {
+        "name": "Generasi Rubah",
+        "url": "https://open.spotify.com/album/04X45Y17MqYHg4jTcGZ0wK"
+      },
+      "artists": [
+        {
+          "name": "Bimbim",
+          "url": "https://open.spotify.com/artist/4pohKRVfLCrs0tdSYPGHdU"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183893,
+      "name": "Desember Lagi",
+      "url": "https://open.spotify.com/track/3nlaRrIIGaYTMUnvbNMoxl"
     },
     {
       "album": {
@@ -16452,7 +16470,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 225227,
       "name": "Kita Yang Mesra",
       "url": "https://open.spotify.com/track/5Dr0kHJTKfd5KlbCUfjPJB"
@@ -18427,6 +18445,28 @@
     },
     {
       "album": {
+        "name": "Love You All The Way",
+        "url": "https://open.spotify.com/album/07VTJIknhsoxxPbSQJK8OP"
+      },
+      "artists": [
+        {
+          "name": "Ardhito Pramono",
+          "url": "https://open.spotify.com/artist/3TkSKriI4EZmTxSFyzs0fd"
+        },
+        {
+          "name": "Bemby Gusti",
+          "url": "https://open.spotify.com/artist/2zNEPvZy29H7geJyxMxQB5"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244201,
+      "name": "Love You All The Way",
+      "url": "https://open.spotify.com/track/3Z8qCgVigXcdDkTv2GNytD"
+    },
+    {
+      "album": {
         "name": "LUAP",
         "url": "https://open.spotify.com/album/4t1d7lp7cX2v1HnqhlPuXd"
       },
@@ -18714,7 +18754,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 211915,
       "name": "maha benar",
       "url": "https://open.spotify.com/track/1F81vgtWgT5jzbpCJO6e2q"
@@ -21320,7 +21360,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 174705,
       "name": "Moonlight",
       "url": "https://open.spotify.com/track/2YssforqRMPhhncRjoj1as"
@@ -22858,7 +22898,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 255260,
       "name": "OVERGROWN",
       "url": "https://open.spotify.com/track/0aCh19u9RJjOcba6twWKQu"
@@ -23408,6 +23448,24 @@
       "duration_ms": 290526,
       "name": "Pelengkap Hidupku",
       "url": "https://open.spotify.com/track/3TCTdsKefTNfrDWmfnIVd1"
+    },
+    {
+      "album": {
+        "name": "MAKHLUK TUHAN PALING SASSY",
+        "url": "https://open.spotify.com/album/4HNsENfY56eyeMYxb80dRO"
+      },
+      "artists": [
+        {
+          "name": "kira",
+          "url": "https://open.spotify.com/artist/18nKUAfNnowoqfqDhwI3X3"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187636,
+      "name": "pelet",
+      "url": "https://open.spotify.com/track/29nZBMow5xcCEU5yKM0FvY"
     },
     {
       "album": {
@@ -24152,7 +24210,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 133080,
       "name": "Persetan Dunia",
       "url": "https://open.spotify.com/track/0Xf3fUeaePv6ZpZqBPAKJu"
@@ -26843,6 +26901,32 @@
     },
     {
       "album": {
+        "name": "Sampaikan Ke Kawan",
+        "url": "https://open.spotify.com/album/51LmLJc17WDzCTs5F9uv18"
+      },
+      "artists": [
+        {
+          "name": "Lafa Pratomo",
+          "url": "https://open.spotify.com/artist/7Dvs3xSjt5dSftGq0Onkud"
+        },
+        {
+          "name": "Hindia",
+          "url": "https://open.spotify.com/artist/51kyrUsAVqUBcoDEMFkX12"
+        },
+        {
+          "name": "Banda Neira",
+          "url": "https://open.spotify.com/artist/3f49JTIdjQTVVx2Y6ifVLc"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281328,
+      "name": "Sampaikan Ke Kawan",
+      "url": "https://open.spotify.com/track/2RQ543hjDZbA9ZxoGUGPQz"
+    },
+    {
+      "album": {
         "name": "Sampaikan Kepadanya",
         "url": "https://open.spotify.com/album/25g3WqPL8izBIxfkHsx678"
       },
@@ -26902,6 +26986,28 @@
       "duration_ms": 181428,
       "name": "SAMPE BAWAH",
       "url": "https://open.spotify.com/track/5km1LUVUHnGlPpGvpKNsjM"
+    },
+    {
+      "album": {
+        "name": "Samudra Cahaya (From \"5 cm: Revolusi Hati\" Movie)",
+        "url": "https://open.spotify.com/album/1rkDvW1vgnl0DcRJFOcNMF"
+      },
+      "artists": [
+        {
+          "name": "For Revenge",
+          "url": "https://open.spotify.com/artist/0f6TyESD8E1mD2oLJ4TGv1"
+        },
+        {
+          "name": "Bounty Ramdhan",
+          "url": "https://open.spotify.com/artist/0d9XXYtBL6BnmaPKpkZphU"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243658,
+      "name": "Samudra Cahaya (From \"5 cm: Revolusi Hati\" Movie)",
+      "url": "https://open.spotify.com/track/0zevFze6oBBpNGMknOQBgD"
     },
     {
       "album": {
@@ -29178,7 +29284,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 241224,
       "name": "Senyum Tidurnya",
       "url": "https://open.spotify.com/track/0usfbBRsRYoGzvjpwZjpkj"
@@ -30578,6 +30684,24 @@
       "duration_ms": 197826,
       "name": "So Easy",
       "url": "https://open.spotify.com/track/1G25dxb0WaPlLgjPdTkQYy"
+    },
+    {
+      "album": {
+        "name": "so mad, so sad",
+        "url": "https://open.spotify.com/album/7wYsB42RoDxbbyy8yOLebw"
+      },
+      "artists": [
+        {
+          "name": "yowha",
+          "url": "https://open.spotify.com/artist/6fNC8J5n7BnYgmRXWQdb3m"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205714,
+      "name": "so mad, so sad",
+      "url": "https://open.spotify.com/track/24jirWheELvkXKFEiiZYMj"
     },
     {
       "album": {
@@ -35786,6 +35910,24 @@
       "duration_ms": 257674,
       "name": "waiting (come home)",
       "url": "https://open.spotify.com/track/2LXksa3hvj46aQxe8ZabBY"
+    },
+    {
+      "album": {
+        "name": "Wajah Mimpi",
+        "url": "https://open.spotify.com/album/36Ps1q5gEQKY0YpNDuL3DE"
+      },
+      "artists": [
+        {
+          "name": "Paul Aro",
+          "url": "https://open.spotify.com/artist/1ZRLddMCJmTZ6pUb9h8czB"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225160,
+      "name": "Wajah Mimpi",
+      "url": "https://open.spotify.com/track/6BFL3aVuXiwOORbAw1vbID"
     },
     {
       "album": {

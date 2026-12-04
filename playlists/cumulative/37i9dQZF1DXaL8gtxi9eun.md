@@ -2,9 +2,9 @@
 
 ### [بوب جديد](https://open.spotify.com/playlist/37i9dQZF1DXaL8gtxi9eun)
 
-> كل ما هو جديد في عالم البوب المصري\. الغلاف: مها فتوني
+> كل ما هو جديد في عالم البوب المصري\. الغلاف: الماس
 
-599 songs - 1 day 11 hr 8 min
+603 songs - 1 day 11 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -81,7 +81,7 @@
 | [Ba3esh \(New Arrangement\)](https://open.spotify.com/track/0WlmcWbTjiVKsLNQR7UPOs) | [Tamer Hosny](https://open.spotify.com/artist/4cGfgRmpFc9zgZMfuSXhqy) | [Ba3esh \(New Arrangement\)](https://open.spotify.com/album/1ICdaODhox6ZLn8i61ujZ4) | 3:34 | 2026-04-08 | 2026-07-07 |
 | [Ba3tzrlek](https://open.spotify.com/track/4pnApCJBljUP7YQdCxGEbI) | [Ahmed Saad](https://open.spotify.com/artist/5D2ui1KD49TfyCDb35zf5V) | [Ba3tzrlek](https://open.spotify.com/album/4JDSRQMIQdhad4iatxB5bU) | 4:09 | 2024-02-06 | 2024-07-16 |
 | [Bagheeb Bmzagy](https://open.spotify.com/track/6pC4o086d8fwArcIVdlyJT) | [Fadel Chaker](https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs) | [Bagheeb Bmzagy](https://open.spotify.com/album/4WL5gL4OulnpsFDXzba3ZT) | 3:20 | 2023-07-24 | 2024-02-07 |
-| [Bagheer 3alek](https://open.spotify.com/track/1xCrCyg2qLQDwZnhuOCzzs) | [Lella Fadda](https://open.spotify.com/artist/2yV4zQzvNPMyHncf60u9sr) | [LouliPop](https://open.spotify.com/album/4Vulv2M3AiggpLd8h2BIcf) | 2:48 | 2026-09-28 |  |
+| [Bagheer 3alek](https://open.spotify.com/track/1xCrCyg2qLQDwZnhuOCzzs) | [Lella Fadda](https://open.spotify.com/artist/2yV4zQzvNPMyHncf60u9sr) | [LouliPop](https://open.spotify.com/album/4Vulv2M3AiggpLd8h2BIcf) | 2:48 | 2026-09-28 | 2026-12-03 |
 | [Bahki Annak](https://open.spotify.com/track/7MqKFhAg2hHT4ek4bqonoJ) | [Nawal Al Zoghbi](https://open.spotify.com/artist/1KqJqf6cDp26AtuXFqrJaK) | [Bahki Annak](https://open.spotify.com/album/0rE6jaJiZYOKePt6H6f2VX) | 3:33 | 2024-02-06 | 2024-11-19 |
 | [Bakallem Nafsi](https://open.spotify.com/track/4T72Cl494pSlvShMDlis8z) | [Hamza Namira](https://open.spotify.com/artist/2N72bJ8IYB4KZmKmxz5Xkk) | [Bakallem Nafsi](https://open.spotify.com/album/1yiGfrFYYLRrZhFETZUK74) | 2:29 | 2026-11-12 |  |
 | [Baklem Nafsi \(From "Ezma"\)](https://open.spotify.com/track/3sjUMYe10I7WOSNcv0llZD) | [Bahaa Sultan](https://open.spotify.com/artist/2KJgliIl1dMyeOMyCcnYv7) | [Baklem Nafsi \(From "Ezma"\)](https://open.spotify.com/album/1d5zG7QYqdWp262xOTdTJr) | 3:31 | 2026-07-06 |  |
@@ -173,6 +173,7 @@
 | [Ghali](https://open.spotify.com/track/6cSXWBLwV9I3Pe421kfCw5) | [Khaled Selim](https://open.spotify.com/artist/5J4acKeUuK5k6oZfx8e1rr) | [Ghali](https://open.spotify.com/album/2l79fD9WGZGNxcvvMGcZzO) | 4:11 | 2026-04-08 | 2026-07-07 |
 | [Gowak Halak](https://open.spotify.com/track/02OQ4bSdjDmFO2VITeD7M3) | [Bassma Atta](https://open.spotify.com/artist/0kYSjEPqFB08F7EP4Q1qgC) | [Gowak Halak](https://open.spotify.com/album/3PJOsXOH50LgFyXBqyj57z) | 4:27 | 2025-04-17 | 2026-04-09 |
 | [GPS](https://open.spotify.com/track/0cvB8z1iA7Xe82yPaFii7U) | [Ramy Gamal](https://open.spotify.com/artist/5miyPYjh5EcpOSqloDJPID) | [GPS](https://open.spotify.com/album/1aAzxjWZOSGO7TCHXhNCeD) | 3:17 | 2023-07-14 | 2023-08-12 |
+| [Ha Tergaali](https://open.spotify.com/track/4HokQOMv9ou9640BmGHlpf) | [Abeer Nehme](https://open.spotify.com/artist/22VZmipYTMSoNzvBaWkVwF) | [Ha Tergaali](https://open.spotify.com/album/13ehyNZiKOEbsBtgachK0d) | 3:04 | 2026-12-03 |  |
 | [Ha'ak Alaya](https://open.spotify.com/track/5Bnn1c9zu1qmtRU6ZTqmkd) | [TUL8TE](https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf) | [Sadeek El Bernameg](https://open.spotify.com/album/1GH8hyS9kFWIu5m0EE2kvn) | 3:08 | 2026-08-07 |  |
 | [Habayeb Albi](https://open.spotify.com/track/1CXQ0YBCjBpNjjzPB7WCxn) | [Carmen Soliman](https://open.spotify.com/artist/5gPruOKbqIMNHlXASmRXXt) | [Habayeb Albi](https://open.spotify.com/album/7nC3FjyXyZtIglo9Zphvfv) | 2:58 | 2024-07-29 | 2025-02-19 |
 | [Habaytak Bel Thalata](https://open.spotify.com/track/4BRl1dAguWtRwCF8BXiztL) | [Nedaa Shrara](https://open.spotify.com/artist/73GigUB11JrOl85L4ma1AI) | [Habaytak Bel Thalata](https://open.spotify.com/album/3nUZWXDVZ9kXlK3FUfU5k5) | 3:36 | 2022-05-04 | 2022-07-15 |
@@ -239,11 +240,11 @@
 | [Law Khayef](https://open.spotify.com/track/7gOtWJHThMDq7gLYTbMAOa) | [Haifa Wehbe](https://open.spotify.com/artist/05ai8foZsZwk0cni0IOuNj), [Al Nather](https://open.spotify.com/artist/5qvrUMJ8oO3BswrQO3w0hl) | [Law Khayef](https://open.spotify.com/album/5hMdszshrK5CGpYaDtMyhb) | 3:53 | 2026-11-26 |  |
 | [Law Leila](https://open.spotify.com/track/7qWCbA7On2hYM1U3ymCmtR) | [Yonyo](https://open.spotify.com/artist/5EGFmTVcpHl9uKZqXBKrH5) | [Kalemny](https://open.spotify.com/album/0uOZsMawECJyo7pgBmKJVF) | 2:41 | 2026-09-03 |  |
 | [Law Tseeb Haseeb](https://open.spotify.com/track/7jFS9fKFHqgEGlrz7YUDNv) | [Tommyy](https://open.spotify.com/artist/40zCGXzhrnG6Lz4hQ7XK0l) | [Law Tseeb Haseeb](https://open.spotify.com/album/0rTXCEzys2Opo7pQ6R1xux) | 2:59 | 2026-07-06 |  |
-| [Layali](https://open.spotify.com/track/7oqjCeb21Ju6DJtys5PEPg) | [Elyanna](https://open.spotify.com/artist/0jIWKlfmD4Ew7HeVVrq03g) | [Ghazali \(Part I\)](https://open.spotify.com/album/48t5uBGJucx2rRiS7HKWR6) | 3:35 | 2026-11-10 |  |
+| [Layali](https://open.spotify.com/track/7oqjCeb21Ju6DJtys5PEPg) | [Elyanna](https://open.spotify.com/artist/0jIWKlfmD4Ew7HeVVrq03g) | [Ghazali \(Part I\)](https://open.spotify.com/album/48t5uBGJucx2rRiS7HKWR6) | 3:35 | 2026-11-10 | 2026-12-03 |
 | [Lberra7](https://open.spotify.com/track/1d96Lyf6HTHDXTifQSYkqN) | [Mehdi Mozayine](https://open.spotify.com/artist/6oq0gQN2p7AYmdP1Rc1lDk) | [Lberra7](https://open.spotify.com/album/3RYCCI7kZ8UxGmul4sockq) | 3:16 | 2022-10-24 | 2022-12-27 |
 | [Leebat Al Ayam](https://open.spotify.com/track/2xpUFDmcokjBEx8zWDPJv8) | [Elissa](https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR) | [Leebat Al Ayam](https://open.spotify.com/album/32HaLHT6mqvleKQv8LrWYG) | 4:09 | 2026-07-27 |  |
 | [Leh](https://open.spotify.com/track/0188UV5nlwUYejX3HKhphw) | [Mohamed Fouad](https://open.spotify.com/artist/4FzNAmPr13nex81xINu16D) | [Leh](https://open.spotify.com/album/2Uf6xHsAZVMKqie8koQSfC) | 3:59 | 2022-05-04 | 2022-07-15 |
-| [Leh Bas2al 3aleik?](https://open.spotify.com/track/6WKtOnqLIiZHuQigE0Kz42) | [ENGY](https://open.spotify.com/artist/7D2kIiyYlfZFHGUgybRR1C), [Ahmed Diaa](https://open.spotify.com/artist/4lO4iNwFLpdjj2JRTJlFyy) | [Leh Bas2al 3aleik?](https://open.spotify.com/album/4vCBy4UXDTRdn9urdFD4kV) | 2:38 | 2026-10-22 |  |
+| [Leh Bas2al 3aleik?](https://open.spotify.com/track/6WKtOnqLIiZHuQigE0Kz42) | [ENGY](https://open.spotify.com/artist/7D2kIiyYlfZFHGUgybRR1C), [Ahmed Diaa](https://open.spotify.com/artist/4lO4iNwFLpdjj2JRTJlFyy) | [Leh Bas2al 3aleik?](https://open.spotify.com/album/4vCBy4UXDTRdn9urdFD4kV) | 2:38 | 2026-10-22 | 2026-12-03 |
 | [LEH KEDA YA ZEINA](https://open.spotify.com/track/7v2SVEsL83YorCRK0WL1BM) | [abulhawa](https://open.spotify.com/artist/6tRlI9czT4r9FOqR2KknHQ) | [MALAMEH](https://open.spotify.com/album/0kISxppnK5Oi9Pruq9cDGD) | 2:21 | 2026-08-13 |  |
 | [Lem Ashamak](https://open.spotify.com/track/0dvjvNU9disvGnOFlZ3pMF) | [Soma](https://open.spotify.com/artist/4lVEjRrFtykgXkHL1YFEZN) | [Lem Ashamak](https://open.spotify.com/album/28zYSQHpPeUnvE0OJxHZVt) | 4:04 | 2024-07-29 | 2024-12-12 |
 | [Lessa El Kalam Zaalan](https://open.spotify.com/track/399Q2o51ye2iv9X8ZYK9ur) | [Ramy Gamal](https://open.spotify.com/artist/5miyPYjh5EcpOSqloDJPID) | [Lessa El Kalam Zaalan](https://open.spotify.com/album/6wDgTjqUMDomxXqifhSUGT) | 4:35 | 2022-05-04 | 2023-05-18 |
@@ -310,6 +311,7 @@
 | [Rouh](https://open.spotify.com/track/5sIBV8CrFL1NzVEZWu7B6T) | [Moustafa Hagag](https://open.spotify.com/artist/5jii08sWD8V92EdOofQo52) | [Rouh](https://open.spotify.com/album/08Rw6H6OHaOcCeAMBKFDlD) | 2:54 | 2024-08-01 | 2025-06-21 |
 | [Sa'af](https://open.spotify.com/track/2KBVedkyvdFdbm2AQOBTYM) | [Ramy Gamal](https://open.spotify.com/artist/5miyPYjh5EcpOSqloDJPID) | [Sa'af](https://open.spotify.com/album/1R2gySJizByGXC2rLdVE7X) | 3:36 | 2022-05-04 | 2022-07-13 |
 | [Sa3ada Bas](https://open.spotify.com/track/6FXDazcZlxNdcx8q1lMltR) | [Ahmed Gamal](https://open.spotify.com/artist/37ZFIxEwsxUpd09dNpRMVj) | [Sa3ada Bas](https://open.spotify.com/album/4saMOO0D4cdeVsHpRUZEVF) | 4:08 | 2025-02-05 | 2026-04-09 |
+| [Sa3at](https://open.spotify.com/track/726AxmjvUXbflo5YUrxIsg) | [Almas](https://open.spotify.com/artist/3HctDes7HXVEnK9uuejru0) | [Sa3at](https://open.spotify.com/album/3eZV1k6PRIiWWwuhk0yTeK) | 4:06 | 2026-12-03 |  |
 | [Saaba](https://open.spotify.com/track/3SZ3zSiJynzOAXYqwQqXeG) | [Tamer Hosny](https://open.spotify.com/artist/4cGfgRmpFc9zgZMfuSXhqy) | [Saaba](https://open.spotify.com/album/2ZSFVfGQxDQvUvha7Vze6j) | 3:01 | 2022-05-04 | 2022-09-27 |
 | [Saahabit Saif](https://open.spotify.com/track/6ftsJkHUh93b1VEFDKVmSy) | [Latifa](https://open.spotify.com/artist/1PuTOfIYIEdoxKNnXJAPZe) | [Saahabit Saif](https://open.spotify.com/album/1X2ySoDIHfDk2pVBoR8cTc) | 2:57 | 2023-10-06 | 2024-02-10 |
 | [Sabb Farhety](https://open.spotify.com/track/4e7lA8xFXF1Fw7v2nZqtro) | [Assala Nasri](https://open.spotify.com/artist/6MQnUjIjnIOfHDFzqBJOAl), [Ahmed Saad](https://open.spotify.com/artist/5D2ui1KD49TfyCDb35zf5V) | [Sabb Farhety](https://open.spotify.com/album/5u9MUiMx6rkuCrGgwzfGuq) | 5:02 | 2024-02-17 | 2025-01-16 |
@@ -417,6 +419,7 @@
 | [ZEKRA](https://open.spotify.com/track/32is7x8ALfhlgd04BUBbmV) | [Khaled Ali](https://open.spotify.com/artist/4usD9NgDPMmANZrcqBvgK1), [Ahmed Diaa](https://open.spotify.com/artist/4lO4iNwFLpdjj2JRTJlFyy) | [ZEKRA](https://open.spotify.com/album/1SNBCKKs6CNPi7P9LyUvUG) | 3:16 | 2026-11-05 |  |
 | [Zidini](https://open.spotify.com/track/1b7xtXSt71WhXrL9khIlCK) | [Dunia Batma](https://open.spotify.com/artist/3GCRdccrBJ7DKUQvNMHQmU) | [Zidini](https://open.spotify.com/album/6ezbHGVbpC41VtjbLJn4Vs) | 3:20 | 2023-05-30 | 2023-09-02 |
 | [آخر إصدار](https://open.spotify.com/track/1IxYVfYIWehtSsTZW4PwrD) | [Nancy Ajram](https://open.spotify.com/artist/0LnHdW6HMPoOlNdhG3DHjE) | [آخر إصدار](https://open.spotify.com/album/23L8LytnejUzj4JUQWKxR5) | 4:14 | 2023-06-23 | 2023-08-02 |
+| [آه من عيونه](https://open.spotify.com/track/6HCdDl1yAcv2pCo2ISgVZ4) | [Mohamed Ramadan](https://open.spotify.com/artist/4CflzQprp6nZxKiv0t78tH), [Houda](https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH) | [آه من عيونه](https://open.spotify.com/album/2fr27vCeXk6kDQkFHKL2ij) | 2:41 | 2026-12-03 |  |
 | [أحلام ما تحققتش](https://open.spotify.com/track/4eX6jhQeLhbUR2tVu5h7hy) | [Maha Ftouni](https://open.spotify.com/artist/2alZWWB8btL8F9NCeoR1Xn) | [أحلام ما تحققتش](https://open.spotify.com/album/5ulb57VEcynop87Fgp6l7z) | 3:45 | 2026-11-26 |  |
 | [أمانة ماتمشيش](https://open.spotify.com/track/0trItpxok4P4Wjn80gn6U3) | [Ramy Gamal](https://open.spotify.com/artist/5miyPYjh5EcpOSqloDJPID) | [أمانة ماتمشيش](https://open.spotify.com/album/39wyOun2YvyHWYfpttmu6t) | 3:40 | 2026-09-22 |  |
 | [أنا الخسارة](https://open.spotify.com/track/6RzYEAbaq10zalHUyzIexV) | [Rahma Mohsen](https://open.spotify.com/artist/6TCllXW2SWfhcUzBOOGTLD) | [‎ أنا الخسارة](https://open.spotify.com/album/1n0p9iqLXdkUzPtT1B7kiC) | 3:55 | 2026-10-01 |  |
@@ -429,7 +432,7 @@
 | [ابو الصحاب](https://open.spotify.com/track/0TuFI8epFFPM0K6kwLyRzv) | [Loai](https://open.spotify.com/artist/5OcZpV21cb8KFH7iTEnNwe), [Tooma](https://open.spotify.com/artist/06DFi3gbAAErstJENtIa5z) | [ابو الصحاب](https://open.spotify.com/album/49jBaLPVwsWXFS07AmSR4O) | 3:21 | 2026-11-26 |  |
 | [احلي قرار](https://open.spotify.com/track/4ugxlKTD5lRMYNyip1QlLo) | [Amr Gaber](https://open.spotify.com/artist/5BpkUYoUu7tprTj4yiLNoo) | [احلي قرار](https://open.spotify.com/album/61Ahm3ihljIMN2MojfuJON) | 2:17 | 2026-04-08 | 2026-07-23 |
 | [احنا الجامدين](https://open.spotify.com/track/0B4u800WdESFRidwRfD1Hg) | [Amr Gaber](https://open.spotify.com/artist/5BpkUYoUu7tprTj4yiLNoo) | [احنا الجامدين](https://open.spotify.com/album/5j9AnfTCF5pENpwof4YirU) | 2:42 | 2026-09-28 |  |
-| [اسمعيني](https://open.spotify.com/track/5AHlmgFX4hhiKpUlMtigyz) | [Ramy Sabry](https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc) | [القمر](https://open.spotify.com/album/5RdwG4WQd1R7t6gABF6v2b) | 3:25 | 2026-07-06 |  |
+| [اسمعيني](https://open.spotify.com/track/5AHlmgFX4hhiKpUlMtigyz) | [Ramy Sabry](https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc) | [القمر](https://open.spotify.com/album/5RdwG4WQd1R7t6gABF6v2b) | 3:25 | 2026-07-06 | 2026-12-03 |
 | [اصحى للكلام](https://open.spotify.com/track/2UT9rAvXb95knln6VgVgtT) | [Tamer Ashour](https://open.spotify.com/artist/5rCq30EbJ3DfZPKybGZj8F) | [اصحى للكلام](https://open.spotify.com/album/0Fx94IBKPo7V7CCRwIVgH1) | 3:14 | 2023-06-29 | 2023-08-19 |
 | [اصعد للكمر](https://open.spotify.com/track/6ZKcyeppoycSkUn2FNPco2) | [Rahma Riad](https://open.spotify.com/artist/1JrJQz0AlGYbLxBnOEWfLx) | [اصعد للكمر](https://open.spotify.com/album/4IpLAgv5vUkUT9yX2LK3QA) | 3:04 | 2023-05-17 | 2023-07-12 |
 | [اضحك](https://open.spotify.com/track/2Du4t16DUMIQl15VyC6Hi2) | [Ahmed Khaled](https://open.spotify.com/artist/5j6v310BfwEmAPM5bezCrG) | [اضحك](https://open.spotify.com/album/56I8KK1PEo0ckpnKe3R157) | 2:51 | 2024-08-02 | 2024-12-06 |
@@ -572,6 +575,7 @@
 | [معايا هتبدع](https://open.spotify.com/track/5j45BEfUuIKCZ2eQvkTlTV) | [Ramy Sabry](https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc) | [معايا هتبدع](https://open.spotify.com/album/08JBX3tJAbu2ctc7Ui3hXF) | 3:16 | 2023-01-11 | 2023-05-18 |
 | [معرفش ينساني Ma3refsh yensany](https://open.spotify.com/track/0rLWtukItSaXp0MuGh8aIL) | [Amr Mostafa](https://open.spotify.com/artist/6YZXwVnjrIIz9SlBd8l2Cg) | [معرفش ينساني Ma3refsh yensany](https://open.spotify.com/album/067UFFeScR8TSYslrA8TrF) | 3:32 | 2024-09-24 | 2025-07-18 |
 | [مغرم](https://open.spotify.com/track/0IfhHUUJt8ai4nZDpA0moL) | [Ahmed Zaeem](https://open.spotify.com/artist/36vOw5rJH8SM7GymEeg73T), [Haidy Moussa](https://open.spotify.com/artist/6ZXFOb1VHMTICAYM1LUfFW) | [مغرم](https://open.spotify.com/album/1LCWgLc2Gl6WezP38PjZOA) | 1:53 | 2026-09-03 |  |
+| [مفروغ منه](https://open.spotify.com/track/4FjndmM4YjKQStbQCpzJn3) | [Youssif Elashry](https://open.spotify.com/artist/4IMgqWorWJUqUlbULGdoBa) | [مفروغ منه](https://open.spotify.com/album/4sEfQUGJsfkPJMi51bwPkX) | 2:28 | 2026-12-03 |  |
 | [مكانك](https://open.spotify.com/track/3QLwspqylF5pypDsi63F8r) | [Abdul Majeed Abdullah](https://open.spotify.com/artist/2RxCv6j8Wu2rYbmtOBvg6F) | [مكانك](https://open.spotify.com/album/6shrlkAp819uLJ9WNXT2DN) | 3:48 | 2023-07-11 | 2024-02-07 |
 | [ملك الفرفشة](https://open.spotify.com/track/1kQRL3taxrcisyzV8IQoj1) | [Ramy Sabry](https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc) | [ملك الفرفشة](https://open.spotify.com/album/45urWO1EZCOYFsWFWQrf4S) | 3:16 | 2023-07-10 | 2023-08-19 |
 | [موضوع رجوعنا](https://open.spotify.com/track/3n3qHIdb2dpQwaBpPEYKI2) | [Tamer Hosny](https://open.spotify.com/artist/4cGfgRmpFc9zgZMfuSXhqy) | [موضوع رجوعنا](https://open.spotify.com/album/15k72PP3lUVocnlPRNjVZQ) | 4:26 | 2024-02-09 | 2025-03-13 |

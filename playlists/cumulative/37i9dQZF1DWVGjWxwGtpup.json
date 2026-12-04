@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-29",
-  "description": "Tous les hits latino du moment sont ici. Photo : KAROL G",
+  "description": "Tous les hits latino du moment sont ici. Photo : Ozuna x De La Rose",
   "name": "Caliente",
   "tracks": [
     {
@@ -453,6 +453,28 @@
     },
     {
       "album": {
+        "name": "Real Hasta La Muerte II",
+        "url": "https://open.spotify.com/album/4Gqg391dMB9BA7pPW331Ag"
+      },
+      "artists": [
+        {
+          "name": "Anuel AA",
+          "url": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+        },
+        {
+          "name": "Haze",
+          "url": "https://open.spotify.com/artist/77iZVjeYoYSl5P0K9mIiUE"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190004,
+      "name": "Amanece",
+      "url": "https://open.spotify.com/track/3fV4G0Ane0m5VEBu75OrOK"
+    },
+    {
+      "album": {
         "name": "Amanece (DJ Katch Remix)",
         "url": "https://open.spotify.com/album/27Pu03QbeVez3nNz3vl6tx"
       },
@@ -680,7 +702,7 @@
       ],
       "date_added": "2026-05-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 202413,
       "name": "Aquel diciembre",
       "url": "https://open.spotify.com/track/6A2VAtuRu5p5LymL4RSCBG"
@@ -1814,7 +1836,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 165256,
       "name": "CAPRICHOSA",
       "url": "https://open.spotify.com/track/4pWJP3xEbYqqRlW38GKIEx"
@@ -2584,7 +2606,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 144546,
       "name": "Cu\u00e1l Es La Necesidad",
       "url": "https://open.spotify.com/track/1eIJVAmYYui2VHcQ1cmwR2"
@@ -3790,7 +3812,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 202542,
       "name": "EPA",
       "url": "https://open.spotify.com/track/1DtGtvgGRxsfHfwQu3cqfw"
@@ -6274,6 +6296,28 @@
       "duration_ms": 125560,
       "name": "Mal o Bien",
       "url": "https://open.spotify.com/track/2EzovFuGDAcjzMGuz39pt4"
+    },
+    {
+      "album": {
+        "name": "Malas Ideas (feat. De La Rose)",
+        "url": "https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v"
+      },
+      "artists": [
+        {
+          "name": "Ozuna",
+          "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+        },
+        {
+          "name": "De La Rose",
+          "url": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217374,
+      "name": "Malas Ideas (feat. De La Rose)",
+      "url": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv"
     },
     {
       "album": {

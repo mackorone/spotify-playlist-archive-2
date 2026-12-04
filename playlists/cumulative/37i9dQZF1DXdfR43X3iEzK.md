@@ -2,9 +2,9 @@
 
 ### [alt/pop](https://open.spotify.com/playlist/37i9dQZF1DXdfR43X3iEzK)
 
-> my alt/pop could mean anything ⚔️ cover: cikho
+> my alt/pop could mean anything ⚔️ cover: Soraya Cinema
 
-778 songs - 1 day 17 hr 53 min
+781 songs - 1 day 18 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -142,6 +142,7 @@
 | [CHIHIRO](https://open.spotify.com/track/7BRD7x5pt8Lqa1eGYC4dzj) | [Billie Eilish](https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH) | [HIT ME HARD AND SOFT](https://open.spotify.com/album/7aJuG4TFXa2hmE4z1yxc3n) | 5:03 | 2024-06-07 | 2025-03-14 |
 | [Cinder Block](https://open.spotify.com/track/4ocbhbmq4kUNWFqCEoUOLs) | [Samia](https://open.spotify.com/artist/1Uk1GyijF6fSfX4mWq5bfR) | [Cinder Block](https://open.spotify.com/album/2XMx3ZVns6LFVKu3GpAYN6) | 3:42 | 2025-09-19 | 2026-01-15 |
 | [CITY IN LOVE](https://open.spotify.com/track/5kpgZCndlAvQXrzuiFjVdp) | [Aki Oke](https://open.spotify.com/artist/7d76hQbV3M2NOwec3e16bv) | [CITY IN LOVE](https://open.spotify.com/album/2fPJV6UZsm54pYXX7HFRf1) | 2:42 | 2025-03-21 | 2025-04-04 |
+| [Click](https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD) | [yeule](https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X) | [a+e](https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT) | 3:05 | 2026-12-04 |  |
 | [Close Range](https://open.spotify.com/track/7cHlNnLJD0RPhALmesnneD) | [Wet](https://open.spotify.com/artist/2i9uaNzfUtuApAjEf1omV8) | [Close Range](https://open.spotify.com/album/4USUstWxap4sq9pHQPbVPI) | 3:18 | 2025-03-14 | 2025-04-04 |
 | [Close To You](https://open.spotify.com/track/5MPi9e7z46wopyad10R6qx) | [Gracie Abrams](https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5) | [Close To You](https://open.spotify.com/album/2gxGzfvXQvjVbQiuVcfKDM) | 3:45 | 2024-06-07 | 2024-10-14 |
 | [Cold Heart](https://open.spotify.com/track/5WRdonm8caliL2JA6fT2fL) | [Nilüfer Yanya](https://open.spotify.com/artist/09kXLeOXRyfNQMXRaDO4qA) | [Cold Heart](https://open.spotify.com/album/03BbCLJ40xtTP3NBNL5pYU) | 3:45 | 2025-05-01 | 2025-07-25 |
@@ -202,7 +203,7 @@
 | [dont just exist](https://open.spotify.com/track/3cmVJGqzUeDgZrHGT8yhyZ) | [OPYa OPYa](https://open.spotify.com/artist/3rvYuoygDinY9IATreW2Op) | [dont just exist](https://open.spotify.com/album/36etASQb6mKz9j63sS2Jcy) | 1:36 | 2025-07-24 | 2025-09-20 |
 | [dont let me go](https://open.spotify.com/track/7uVwJHgkpOI8mCCa0T23Vr) | [mgk](https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX) | [dont let me go](https://open.spotify.com/album/2Sn6jvX2QNfeE0mW1gmhCS) | 2:53 | 2024-06-07 | 2025-03-08 |
 | [donuts](https://open.spotify.com/track/00btkkQGU2MdhLy2zWGfc3) | [third slate](https://open.spotify.com/artist/4HVkflr3NrTnFBpg1JWBLj) | [donuts](https://open.spotify.com/album/7lgLXVA4QvFT8AqdgiSiR7) | 2:59 | 2025-05-22 | 2025-08-15 |
-| [drag](https://open.spotify.com/track/5VTEwE0fYvTNxwmIelS6XF) | [ratbag](https://open.spotify.com/artist/6v6OE9MQreCmwuAqF0NfzQ) | [drag](https://open.spotify.com/album/2nTAc6jYcRAHf7C7gf0tFu) | 3:49 | 2026-05-21 |  |
+| [drag](https://open.spotify.com/track/5VTEwE0fYvTNxwmIelS6XF) | [ratbag](https://open.spotify.com/artist/6v6OE9MQreCmwuAqF0NfzQ) | [drag](https://open.spotify.com/album/2nTAc6jYcRAHf7C7gf0tFu) | 3:49 | 2026-05-21 | 2026-12-03 |
 | [Dream Cheater](https://open.spotify.com/track/7wwwpMpKfM7HktpHSbrXTI) | [Precious Pepala](https://open.spotify.com/artist/2i6GoBzXmwxdD44bUM26M1) | [Dream Cheater](https://open.spotify.com/album/6zhDwwOMrwyER7Rqtw0TL2) | 3:00 | 2025-11-14 | 2026-04-10 |
 | [Dudu](https://open.spotify.com/track/1jQlSkOq1gA8GWnLF3RV0H) | [yeule](https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X) | [Dudu](https://open.spotify.com/album/69qGL5rzRs1VSxLSHOuVTB) | 3:06 | 2025-05-15 | 2025-10-03 |
 | [DUMB](https://open.spotify.com/track/5spmxbavbQ3keV5hx4jwM2) | [EMM](https://open.spotify.com/artist/1pYPWJEmCbWjcqnxw3qcyo) | [BLACK DIAMOND](https://open.spotify.com/album/00aWPd7iB5wgq8oaarPFKf) | 2:38 | 2025-03-07 | 2025-03-28 |
@@ -211,6 +212,7 @@
 | [Ease Your Mind](https://open.spotify.com/track/73c34EROCHGpIDvSPUbqZ5) | [Ghostly Kisses](https://open.spotify.com/artist/7EkzQPP0cgt2qCnXUg6PHj) | [Ease Your Mind](https://open.spotify.com/album/6dZrX3G7FhaEDIXSU5UgYA) | 3:02 | 2026-07-09 |  |
 | [Eastside Girls](https://open.spotify.com/track/2GmMuH5UXe9DazNasUgGgM) | [MUNA](https://open.spotify.com/artist/6xdRb2GypJ7DqnWAI2mHGn) | [Dancing On The Wall](https://open.spotify.com/album/2CJw4ooOgUAxJkJpNiKcd3) | 3:50 | 2026-05-07 | 2026-09-18 |
 | [Easy Love](https://open.spotify.com/track/23QXuv4NHqC4TKUPLJhW4e) | [Beattie](https://open.spotify.com/artist/3wymvWMpCgtYf1CtV4ZddR) | [Inside My Mind](https://open.spotify.com/album/3lAWm2kc4A3A5SLLesRagS) | 3:52 | 2026-10-15 |  |
+| [Echoes](https://open.spotify.com/track/0AphxcBsDkEL93mPrupZ9m) | [Lenii](https://open.spotify.com/artist/63X5yxHWDkAl13ZIOWHV94) | [Echoes](https://open.spotify.com/album/5hCk7mV2b69885zsa3emGz) | 3:17 | 2026-12-04 |  |
 | [effort in](https://open.spotify.com/track/45EMmryo2aQRD7HMDHlVzj) | [Nina Cobham](https://open.spotify.com/artist/4ETeWE9SAfaNU7XQ1RB2wq) | [effort in](https://open.spotify.com/album/7rC7eOZPlaNImntVvrhRRi) | 2:25 | 2024-06-07 | 2025-03-03 |
 | [Ego](https://open.spotify.com/track/2GrW3HhogphOsmsRZ18ndR) | [Ari Abdul](https://open.spotify.com/artist/25jJ6vyXwTRa0e6XCcdR6U) | [Ego](https://open.spotify.com/album/5wfBR3x36Lva6PyTaVnwCw) | 2:56 | 2026-05-07 | 2026-08-14 |
 | [Ego](https://open.spotify.com/track/1mGM4dJe4v9DhBY3pRSpRj) | [Halsey](https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2) | [Ego](https://open.spotify.com/album/6uHcRBlMpgXSXv0I0rpxBx) | 3:18 | 2024-10-10 | 2025-03-14 |
@@ -255,7 +257,7 @@
 | [Freak](https://open.spotify.com/track/12lCiNF2arVzkXIF7CA8Yu) | [Hyd](https://open.spotify.com/artist/3pYle1qnqjdGhG0agFZLj5) | [Freak](https://open.spotify.com/album/14Wbq1nfuIJZ7XwrbQW45N) | 2:55 | 2026-04-30 | 2026-07-10 |
 | [Free](https://open.spotify.com/track/0w78hawHvWANKTeFe8Vouv) | [Rose Gray](https://open.spotify.com/artist/5YYrWH3w4JYijU4JZrOXWA) | [Free](https://open.spotify.com/album/7o6p1Siw6MlP1lsPS6uucX) | 3:11 | 2024-07-12 | 2025-02-11 |
 | [Free Soloin](https://open.spotify.com/track/0epZhavoMxMPzvBaQeQgHx) | [Suzi Wu](https://open.spotify.com/artist/0AZ01mYEHgw7ZwKIbgEjBi) | [Free Soloin](https://open.spotify.com/album/5c614EUjbSsVGepaQHgIqS) | 2:50 | 2026-07-30 |  |
-| [From Down Here](https://open.spotify.com/track/7Hg7l5aOygIHuaNDVFp3ox) | [Lola Young](https://open.spotify.com/artist/67FB4n52MgexGQIG8s0yUH) | [From Down Here](https://open.spotify.com/album/3oyrHxgRO9HNMQx5mdML1u) | 4:01 | 2026-05-21 |  |
+| [From Down Here](https://open.spotify.com/track/7Hg7l5aOygIHuaNDVFp3ox) | [Lola Young](https://open.spotify.com/artist/67FB4n52MgexGQIG8s0yUH) | [From Down Here](https://open.spotify.com/album/3oyrHxgRO9HNMQx5mdML1u) | 4:01 | 2026-05-21 | 2026-12-03 |
 | [front seat honey](https://open.spotify.com/track/5bwErSkWEn7erwob3o00d0) | [SOFY](https://open.spotify.com/artist/34TRRbxNJYpDV7VJ7kBzQd) | [Another Day In Paradise](https://open.spotify.com/album/6qkrUuqvTFKdLfJurM8jAJ) | 3:07 | 2025-03-21 | 2025-04-18 |
 | [Fuck It](https://open.spotify.com/track/2EvTsqvQ1nT7Mp2xgPl1fm) | [PUNCHBAG](https://open.spotify.com/artist/4cIkY1R6unpsnIdkLfOTFf) | [Fuck It](https://open.spotify.com/album/1eg74Dv2l9Rq2fWvkici0w) | 2:16 | 2025-03-14 | 2025-04-04 |
 | [Fuck Me Eyes](https://open.spotify.com/track/4KtafAcacAzTeuTgjgt2Ei) | [Ethel Cain](https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2) | [Fuck Me Eyes](https://open.spotify.com/album/0soRY8izk0j2rBBtiACqwU) | 6:04 | 2025-07-10 | 2026-01-30 |
@@ -508,6 +510,7 @@
 | [New Mind](https://open.spotify.com/track/7kO3rAu2GgV3Vy6hwWs7L3) | [Elijah Waters](https://open.spotify.com/artist/4N4n2TRyL6exNfazJotLeH) | [New Mind](https://open.spotify.com/album/5z2Wtm9imitPqU7jo3IbiA) | 2:46 | 2025-03-14 | 2025-04-04 |
 | [NIGHT OUT](https://open.spotify.com/track/2I0d5mI7uU4NqJJ9uD9fmK) | [Jea Mira](https://open.spotify.com/artist/251W9nU4osxaBuBkU9HXT3) | [Ironic?](https://open.spotify.com/album/6H1ou0W0EZl6JO6CyjU8Df) | 2:32 | 2026-06-25 |  |
 | [Nightmare\-1000](https://open.spotify.com/track/5AJFzzHaJSiog0iU61haCF) | [Sølv](https://open.spotify.com/artist/4QmC9vyeUlNcmR9sKzbmxe) | [Nightmare\-1000](https://open.spotify.com/album/1zOa3iFibeCxIv2LmyUN2n) | 4:30 | 2025-03-14 | 2025-03-28 |
+| [no indication](https://open.spotify.com/track/7dANeBcbg08qI0mZ4xa2II) | [Luz](https://open.spotify.com/artist/3cdI6SvJ24KsOcvYyBwH9c) | [repeat it aloud](https://open.spotify.com/album/6PW7s1KjrVaDZmiKqAcWiW) | 4:06 | 2026-12-04 |  |
 | [No One Noticed](https://open.spotify.com/track/3siwsiaEoU4Kuuc9WKMUy5) | [The Marías](https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx) | [Submarine](https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG) | 3:56 | 2024-10-10 | 2025-03-14 |
 | [Nosebleeds](https://open.spotify.com/track/1y8dE03i6y4c5wCODt4pxr) | [Lowswimmer](https://open.spotify.com/artist/7FW2qwsY0zLV9GppWatQ5P) | [Nosebleeds / Open Season](https://open.spotify.com/album/0RTlR2Q599mgWnBiR8jq2z) | 3:09 | 2025-03-21 | 2025-04-11 |
 | [Nosedive](https://open.spotify.com/track/7H5O0aoIWMU5rfGSqGzLDB) | [SOMOH](https://open.spotify.com/artist/6uwvfnsp74AHafIT1vxAG3) | [Nosedive](https://open.spotify.com/album/1kgFz7lLSrIfQ9sEaNigdP) | 2:51 | 2025-11-28 | 2026-02-27 |
@@ -770,7 +773,7 @@
 | [Wishbone](https://open.spotify.com/track/3dB0KvsRNfSg3vv7l9JPam) | [Isaac Jones](https://open.spotify.com/artist/07Otr2GoEFP3sRUUXpYMQN) | [Wishbone](https://open.spotify.com/album/0Mq2xOwG0LAKVXBy7nBhWX) | 3:01 | 2025-03-28 | 2025-05-02 |
 | [Wishing Well](https://open.spotify.com/track/7iU74nTWQMKlbmVasRY6Kf) | [daine](https://open.spotify.com/artist/4lyCoxLN0aW7nJy5rec0tG) | [Wishing Well](https://open.spotify.com/album/73agEe7EOBj973yHVERdiX) | 3:53 | 2026-10-08 |  |
 | [Wolf River](https://open.spotify.com/track/5XyN4ThYy7yLPol7FEGRty) | [Etta Marcus](https://open.spotify.com/artist/2OWXhbFm7SsZN0DXAD7iBg) | [Wolf River](https://open.spotify.com/album/134mZBbvgtMVVdxG1BItmx) | 3:41 | 2025-05-30 | 2025-07-11 |
-| [Word Vomit](https://open.spotify.com/track/29XRcFuqT5quAetizfP8d4) | [Baby Queen](https://open.spotify.com/artist/4VqlewwKZJoIcA88PYHUDd) | [Word Vomit](https://open.spotify.com/album/4f675l51sEciftAWInTtKB) | 2:46 | 2026-05-21 |  |
+| [Word Vomit](https://open.spotify.com/track/29XRcFuqT5quAetizfP8d4) | [Baby Queen](https://open.spotify.com/artist/4VqlewwKZJoIcA88PYHUDd) | [Word Vomit](https://open.spotify.com/album/4f675l51sEciftAWInTtKB) | 2:46 | 2026-05-21 | 2026-12-03 |
 | [words](https://open.spotify.com/track/26jHXGOE2EENKlCByolM1x) | [Kaeto](https://open.spotify.com/artist/49haq8aaaDI1pXbY1XcQaK) | [words](https://open.spotify.com/album/0wV2RsQZbMRVH1MynpbBSD) | 2:17 | 2025-05-01 | 2025-08-01 |
 | [World's Worst Girlfriend](https://open.spotify.com/track/22NOtyVXO6HsxpmEZFHdMh) | [Shura](https://open.spotify.com/artist/1qpR5mURxk3d8f6mww6uKT) | [World's Worst Girlfriend](https://open.spotify.com/album/4VQtiwqwug58DnnejHvGv6) | 2:41 | 2025-04-24 | 2025-08-01 |
 | [WOULDN'T I MAKE A GOOD FATHER \(feat\. JayaHadADream\)](https://open.spotify.com/track/2Rpu0oXgMlxSJkpsY6Vdtz) | [Låpsley](https://open.spotify.com/artist/27ze6hCgfr3HcDZAHY60pg), [JayaHadADream](https://open.spotify.com/artist/1Zr6I0quVpqoCSTs6TRCpo) | [I'M A HURRICANE I'M A WOMAN IN LOVE](https://open.spotify.com/album/07nlICOpAmXfEbi8mXRNox) | 3:31 | 2025-10-02 | 2025-11-07 |

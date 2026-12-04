@@ -4,7 +4,7 @@
 
 > Meet the future of Pakistani music ♥️ Cover: Shareh
 
-187 songs - 10 hr 32 min
+188 songs - 10 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -139,13 +139,14 @@
 | [OUIJA](https://open.spotify.com/track/6cXGq3VUhLg0CQArHnzV1K) | [Rozeo](https://open.spotify.com/artist/0mojEh0eM7WmhBI4WBCmE0) | [OUIJA](https://open.spotify.com/album/4nQCfJKGANKKHOIbUEMZLB) | 2:13 | 2023-07-31 | 2025-11-04 |
 | [Out Of Your Mind](https://open.spotify.com/track/3158tIsGVTvferWVA1O6iE) | [Afusic](https://open.spotify.com/artist/1pS0qiLG23HMMLFwsQALKx), [AliSoomroMusic](https://open.spotify.com/artist/2hXbxDaLthfodvgEpP6Xpm) | [Out Of Your Mind](https://open.spotify.com/album/7Fv5ITtniDNrMBJXGXSTSw) | 2:54 | 2025-07-18 |  |
 | [Pal Pal](https://open.spotify.com/track/4LMlVCXHJtCE9abhmn0mYo) | [Afusic](https://open.spotify.com/artist/1pS0qiLG23HMMLFwsQALKx), [AliSoomroMusic](https://open.spotify.com/artist/2hXbxDaLthfodvgEpP6Xpm) | [Pal Pal](https://open.spotify.com/album/2PxW90KYw7dKSgRTwu45hS) | 2:27 | 2025-07-18 |  |
-| [Paray Jaa](https://open.spotify.com/track/7KRBIwe87MeSXvz9yoajAL) | [Shareh](https://open.spotify.com/artist/3y9g9xthZriyjyUu8ZeEHa), [superdupersultan](https://open.spotify.com/artist/04ENOEpTQgKEVWrvlHwdzN) | [Wake Up Call](https://open.spotify.com/album/10dC38ihjvwpAWiPpGj8YP) | 2:55 | 2026-11-06 |  |
+| [Paray Jaa](https://open.spotify.com/track/7KRBIwe87MeSXvz9yoajAL) | [Shareh](https://open.spotify.com/artist/3y9g9xthZriyjyUu8ZeEHa), [superdupersultan](https://open.spotify.com/artist/04ENOEpTQgKEVWrvlHwdzN) | [Wake Up Call](https://open.spotify.com/album/10dC38ihjvwpAWiPpGj8YP) | 2:55 | 2026-11-06 | 2026-12-03 |
 | [Pardes Katenda](https://open.spotify.com/track/4IR5cCTkL4DjgJwtSijbjL) | [Adnan Dhool](https://open.spotify.com/artist/4XTiRlcZr4ACFHAXgV34Sc) | [Pardes Katenda](https://open.spotify.com/album/0Vvg3mHBvuZkXTg7rRSLnd) | 2:47 | 2023-09-03 |  |
 | [Pasoori](https://open.spotify.com/track/7lvDsmTRXFE3dK4OjvRiWB) | [Ali Sethi](https://open.spotify.com/artist/3NegWDGp038A3FIi3gSYzl), [Shae Gill](https://open.spotify.com/artist/3bWIy9AUrQdiNeS62Bp3OP) | [Pasoori](https://open.spotify.com/album/7wgrW5XyZdtk0K8PkW5A7h) | 3:44 | 2026-01-14 |  |
 | [Post You](https://open.spotify.com/track/3ua0JRIbusVpdYMqwmq5kd) | [Hasan Raheem](https://open.spotify.com/artist/6gIqKYKRmltKfkTnxhMv8V), [Afusic](https://open.spotify.com/artist/1pS0qiLG23HMMLFwsQALKx), [AliSoomroMusic](https://open.spotify.com/artist/2hXbxDaLthfodvgEpP6Xpm) | [Dil Kay Parday](https://open.spotify.com/album/2syS3QElH8i353yYdXNBam) | 2:55 | 2025-10-10 |  |
 | [Preacher](https://open.spotify.com/track/4QFFhLBBvMyb6USdMYV6eN) | [Abdullah Siddiqui](https://open.spotify.com/artist/3PbkSdpJnYRF18jau74b7R) | [Heterotopia](https://open.spotify.com/album/1npykN4Zpbo7FQR61o1oAr) | 3:17 | 2023-07-31 | 2026-05-23 |
 | [Pyaar Mein](https://open.spotify.com/track/0ZGfGStyu8s02fzpmmOF2l) | [Murtaza Qizilbash](https://open.spotify.com/artist/6hIXwlI4wny3zYuB6cDBBk) | [Pyaar Mein](https://open.spotify.com/album/73LzbMdjxsCA3ItV7KtHYo) | 3:36 | 2026-04-16 |  |
 | [Qasam \| Coke Studio Nu.WAV](https://open.spotify.com/track/3NzuLGv6JWOQ8qo8DnLSOd) | [Shae Gill](https://open.spotify.com/artist/3bWIy9AUrQdiNeS62Bp3OP), [Afusic](https://open.spotify.com/artist/1pS0qiLG23HMMLFwsQALKx), [Abdullah Kasumbi](https://open.spotify.com/artist/0GlE0oxdKhuakcFHkeZ7fR) | [Qasam \| Coke Studio Nu.WAV](https://open.spotify.com/album/4q5WpIQxf8CdHmihsCJGmM) | 3:07 | 2026-11-02 |  |
+| [Raabta](https://open.spotify.com/track/23KKf2qQPRe1Hv7NnllHmk) | [Afusic](https://open.spotify.com/artist/1pS0qiLG23HMMLFwsQALKx), [AliSoomroMusic](https://open.spotify.com/artist/2hXbxDaLthfodvgEpP6Xpm) | [Raabta](https://open.spotify.com/album/2W7nTgQQkyuxUYk5apgZ4R) | 2:43 | 2026-12-03 |  |
 | [Radar](https://open.spotify.com/track/6pViIIalrxQmqaD6UnLJeP) | [Rap Demon](https://open.spotify.com/artist/5Op1QmEE3Eye8gdNrla3ok), [Hashim Nawaz](https://open.spotify.com/artist/2zurwnLzcPvY8n3jJEse5E) | [Radar](https://open.spotify.com/album/1w77vihTVRKuA4gzl7G1Na) | 3:33 | 2023-07-31 | 2023-09-04 |
 | [Rangeen](https://open.spotify.com/track/5oR58bDC1H53YMEARuTQV6) | [Talal Qureshi](https://open.spotify.com/artist/0nES9rTgJJV7uJF2cIkJNS), [Maanu](https://open.spotify.com/artist/3scNK8e4mqnP6Rb8a3lwZY) | [TURBO](https://open.spotify.com/album/2Rnc46rrppQJeRnaK80GFP) | 2:41 | 2023-10-05 | 2024-07-23 |
 | [Ranjheya Ve](https://open.spotify.com/track/4uxuqSSwxaN1HDKWm3Qx7P) | [Zain Zohaib](https://open.spotify.com/artist/0M4wzwZKh9SSHkOXYNvQlP) | [Ranjheya Ve](https://open.spotify.com/album/54NHimWyJ1NFHKQUxyFalk) | 4:38 | 2023-07-31 |  |

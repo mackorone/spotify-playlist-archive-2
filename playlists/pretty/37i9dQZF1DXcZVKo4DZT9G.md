@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcZVKo4DZT9G.md) - [plain]
 
 > Theme songs from TV/ movie series of "Crayon Shinchan"! ©臼井儀人／双葉社・シンエイ・テレビ朝日・ADK 2026
 
-[Spotify](https://open.spotify.com/user/spotify) - 66,214 likes - 33 songs - 2 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 66,216 likes - 33 songs - 2 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcZVKo4DZT9G.md) - [plain]
 | 24 | [うたをうたおう](https://open.spotify.com/track/4HVzTENSxdLPwbvnX5acod) | [Daijiman Brothers Band](https://open.spotify.com/artist/3XA6oxaRzxYNoLwDeOTu36) | [ゴールデン★ベスト 大事MANブラザーズバンド](https://open.spotify.com/album/0ivMGCmbCGMG3WeDLjUayS) | 4:40 |
 | 25 | [しんちゃんマ－チ～オラといっしょにあるこうよ！～](https://open.spotify.com/track/5Yq3Y1VVejFxrBe1gmTa7F) | [Haruo Minami](https://open.spotify.com/artist/7sNPjkkxGTUvMWqrlgztni), [のはらしんのすけ](https://open.spotify.com/artist/6llUTHSSYBAyRZtZiwj0bm) | [～歌芸の軌跡～ザッツ・エンターテインメント三波春夫ワールド全曲集](https://open.spotify.com/album/4OerlhTt40VYginvxSClDZ) | 4:36 |
 | 26 | [ありの歌](https://open.spotify.com/track/5AoL1SV17GvfEpXrhxaGbb) | [Yanawaraba](https://open.spotify.com/artist/26fgUj6cT6YrmPCc4Ey3e3) | [結\~ベスト&コラボレーション\~/ベスト盤](https://open.spotify.com/album/33QyXOCv3TF3N9o6gaLain) | 2:27 |
-| 27 | [少年よ 嘘をつけ!](https://open.spotify.com/track/0vS2O49M0kUZCHQIyI10KA) | [渡り廊下走り隊7](https://open.spotify.com/artist/5gauvPoxEs5GOAcs0tdW6K) | [少年よ 嘘をつけ!](https://open.spotify.com/album/0CvqNTdZMZbW5b5pQ0R6jo) | 4:38 |
+| 27 | [少年よ 嘘をつけ!](https://open.spotify.com/track/0vS2O49M0kUZCHQIyI10KA) | [渡り廊下走り隊7](https://open.spotify.com/artist/5gauvPoxEs5GOAcs0tdW6K) | [少年よ 嘘をつけ! \(通常盤\)](https://open.spotify.com/album/0CvqNTdZMZbW5b5pQ0R6jo) | 4:38 |
 | 28 | [ハピハピ](https://open.spotify.com/track/4ecUBWw0u8FF7gB6JE53a0) | [Becky](https://open.spotify.com/artist/5zeStppuiuAdHTVpcH2o9C) | [心の星](https://open.spotify.com/album/6a6nqYDtUPQ6MIEsdAeYl9) | 3:16 |
 | 29 | [夜明けのMEW](https://open.spotify.com/track/41EaBnIuAQTEHjePnBQlk5) | [Kyoko Koizumi](https://open.spotify.com/artist/47CIQFAst7iOrRZ16XOfP8) | [ザ・ベスト](https://open.spotify.com/album/0fMGKKYaZ1G0eIs5Nx6FmO) | 3:48 |
 | 30 | [Hey baby!](https://open.spotify.com/track/0MyB2GqSgFY5pK37jHSSH3) | [Kumi Koda](https://open.spotify.com/artist/2mGYHril2LuZodRtTX06BC) | [Dejavu](https://open.spotify.com/album/1wEHnUyeTsnlJFXuh5dWBY) | 2:35 |

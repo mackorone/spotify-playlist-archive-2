@@ -1,6 +1,6 @@
 {
   "description": "Les plus grands tubes fran\u00e7ais des ann\u00e9es 70. Photo : Dalida",
-  "num_followers": 628888,
+  "num_followers": 628853,
   "original_name": "Tubes Fran\u00e7ais 70",
   "owner": {
     "name": "Spotify",
@@ -263,18 +263,18 @@
     {
       "added_at": "2025-12-28 17:29:00",
       "album": {
-        "name": "Coucou Me Revoilou",
-        "url": "https://open.spotify.com/album/3wqj1dmx9XqLSdPGwaWEDk"
+        "name": "20eme anniversaire",
+        "url": "https://open.spotify.com/album/45feqbqIXi45boCrjlo0cV"
       },
       "artists": [
         {
-          "name": "Michel Polnareff",
-          "url": "https://open.spotify.com/artist/7aKldvGENbL4bj8TCWHuhT"
+          "name": "Mike Brant",
+          "url": "https://open.spotify.com/artist/1u9tovPnCMYuZiV3EMZqDV"
         }
       ],
-      "duration_ms": 290680,
-      "name": "Lettre \u00e0 France",
-      "url": "https://open.spotify.com/track/7wOv0Qd3aKaDEw0QplvJzl"
+      "duration_ms": 200933,
+      "name": "Qui saura",
+      "url": "https://open.spotify.com/track/17X2d0BXk1sgVvH94JIiOR"
     },
     {
       "added_at": "2025-12-28 17:29:00",
@@ -295,18 +295,18 @@
     {
       "added_at": "2025-12-28 17:29:00",
       "album": {
-        "name": "20eme anniversaire",
-        "url": "https://open.spotify.com/album/45feqbqIXi45boCrjlo0cV"
+        "name": "Coucou Me Revoilou",
+        "url": "https://open.spotify.com/album/3wqj1dmx9XqLSdPGwaWEDk"
       },
       "artists": [
         {
-          "name": "Mike Brant",
-          "url": "https://open.spotify.com/artist/1u9tovPnCMYuZiV3EMZqDV"
+          "name": "Michel Polnareff",
+          "url": "https://open.spotify.com/artist/7aKldvGENbL4bj8TCWHuhT"
         }
       ],
-      "duration_ms": 200933,
-      "name": "Qui saura",
-      "url": "https://open.spotify.com/track/17X2d0BXk1sgVvH94JIiOR"
+      "duration_ms": 290680,
+      "name": "Lettre \u00e0 France",
+      "url": "https://open.spotify.com/track/7wOv0Qd3aKaDEw0QplvJzl"
     },
     {
       "added_at": "2025-12-28 17:29:00",
@@ -327,22 +327,6 @@
     {
       "added_at": "2025-12-28 17:29:00",
       "album": {
-        "name": "Magnolias for Ever",
-        "url": "https://open.spotify.com/album/3Q7plxq5RjD1ba3L6vslrM"
-      },
-      "artists": [
-        {
-          "name": "Claude Fran\u00e7ois",
-          "url": "https://open.spotify.com/artist/0P2p1bqVyP2EgqubwjTBUJ"
-        }
-      ],
-      "duration_ms": 262186,
-      "name": "Alexandrie Alexandra",
-      "url": "https://open.spotify.com/track/2e9Sa881KIjKK0y86iNZ6C"
-    },
-    {
-      "added_at": "2025-12-28 17:29:00",
-      "album": {
         "name": "Mon Vieux",
         "url": "https://open.spotify.com/album/1DJRvlJg6vGlXWQihVdMtb"
       },
@@ -355,6 +339,22 @@
       "duration_ms": 210466,
       "name": "Mon vieux",
       "url": "https://open.spotify.com/track/6xs2iOXaBfCeVKeyfo2VNE"
+    },
+    {
+      "added_at": "2025-12-28 17:29:00",
+      "album": {
+        "name": "Magnolias for Ever",
+        "url": "https://open.spotify.com/album/3Q7plxq5RjD1ba3L6vslrM"
+      },
+      "artists": [
+        {
+          "name": "Claude Fran\u00e7ois",
+          "url": "https://open.spotify.com/artist/0P2p1bqVyP2EgqubwjTBUJ"
+        }
+      ],
+      "duration_ms": 262186,
+      "name": "Alexandrie Alexandra",
+      "url": "https://open.spotify.com/track/2e9Sa881KIjKK0y86iNZ6C"
     },
     {
       "added_at": "2025-12-28 17:29:00",
@@ -455,6 +455,22 @@
     {
       "added_at": "2025-12-28 17:29:00",
       "album": {
+        "name": "Le mal aim\u00e9 / Le t\u00e9l\u00e9phone pleure",
+        "url": "https://open.spotify.com/album/2nNfGK1Gcwie6YAiwZ1chD"
+      },
+      "artists": [
+        {
+          "name": "Claude Fran\u00e7ois",
+          "url": "https://open.spotify.com/artist/0P2p1bqVyP2EgqubwjTBUJ"
+        }
+      ],
+      "duration_ms": 159253,
+      "name": "Le mal aim\u00e9",
+      "url": "https://open.spotify.com/track/36JTsxq9ywTGHpBjg3Wf4J"
+    },
+    {
+      "added_at": "2025-12-28 17:29:00",
+      "album": {
         "name": "Belle Ile En Mer",
         "url": "https://open.spotify.com/album/3t7Px1E95fR5PXNt4GtIRl"
       },
@@ -467,22 +483,6 @@
       "duration_ms": 250746,
       "name": "Rockollection",
       "url": "https://open.spotify.com/track/1jL4dBrmBpkAwxiMFzHulz"
-    },
-    {
-      "added_at": "2025-12-28 17:29:00",
-      "album": {
-        "name": "Les 50 plus belles chansons",
-        "url": "https://open.spotify.com/album/1ZTF0dEVmL0sXSUecpvBu0"
-      },
-      "artists": [
-        {
-          "name": "Regine",
-          "url": "https://open.spotify.com/artist/2RhiWS0GZaDS22fguBZ1f2"
-        }
-      ],
-      "duration_ms": 190746,
-      "name": "Je survivrai",
-      "url": "https://open.spotify.com/track/5y74lcKWh9u3F7NP1bcUXV"
     },
     {
       "added_at": "2025-12-28 17:29:00",
@@ -503,18 +503,18 @@
     {
       "added_at": "2025-12-28 17:29:00",
       "album": {
-        "name": "Le mal aim\u00e9 / Le t\u00e9l\u00e9phone pleure",
-        "url": "https://open.spotify.com/album/2nNfGK1Gcwie6YAiwZ1chD"
+        "name": "Les 50 plus belles chansons",
+        "url": "https://open.spotify.com/album/1ZTF0dEVmL0sXSUecpvBu0"
       },
       "artists": [
         {
-          "name": "Claude Fran\u00e7ois",
-          "url": "https://open.spotify.com/artist/0P2p1bqVyP2EgqubwjTBUJ"
+          "name": "Regine",
+          "url": "https://open.spotify.com/artist/2RhiWS0GZaDS22fguBZ1f2"
         }
       ],
-      "duration_ms": 159253,
-      "name": "Le mal aim\u00e9",
-      "url": "https://open.spotify.com/track/36JTsxq9ywTGHpBjg3Wf4J"
+      "duration_ms": 190746,
+      "name": "Je survivrai",
+      "url": "https://open.spotify.com/track/5y74lcKWh9u3F7NP1bcUXV"
     },
     {
       "added_at": "2025-12-28 17:29:00",

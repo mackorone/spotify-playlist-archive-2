@@ -4,7 +4,7 @@
 
 > Discover the classical side of anime with these orchestral soundtracks and classical masterpieces\.  Illustration by <a href="https://www.instagram.com/nostalook7090/">NOSTALOOK</a>
 
-111 songs - 6 hr 8 min
+112 songs - 6 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -94,6 +94,7 @@
 | [Very little wishes](https://open.spotify.com/track/0sy481jsaYC1fNqGWgKTM2) | [MEMBERS OF ISRAEL](https://open.spotify.com/artist/3YuzaXle16gxckseOvaznO), [Philharmonic Orchestra](https://open.spotify.com/artist/4nUgYF7wmkUux1M9SdXM0h) | [MACROSS PLUS ORIGINAL SOUNDTRACK](https://open.spotify.com/album/13vrWwIfBEpGPJOfqfjNk8) | 2:29 | 2022-04-19 | 2024-04-19 |
 | [We Gotta Power \(from Dragon Ball Z\) \(feat\. ThatViolaKid\)](https://open.spotify.com/track/1z04Ns1kFACBMF0tZ6oWUe) | [Vitamin String Quartet](https://open.spotify.com/artist/6MERXsiRbur2oJZFgYRDKz), [ThatViolaKid](https://open.spotify.com/artist/4NUssuHyRMkU7AM6bDU1OC) | [Otaku](https://open.spotify.com/album/6RW42G2juaVRdN5emGgbZt) | 3:40 | 2024-11-15 | 2025-11-19 |
 | [where you are](https://open.spotify.com/track/3Yr8fFmMIW72uVPX9HnuaX) | [梶浦 由記](https://open.spotify.com/artist/0BLHMPWOZ2aTI0ZCCbtZem) | [.hack//SIGN ORIGINAL SOUND & SONG TRACK２](https://open.spotify.com/album/4kwNMHXCWOkqy1MmwqCV2y) | 1:26 | 2022-03-25 |  |
+| [With All My Heart](https://open.spotify.com/track/6vEdzFJ7L6NchH4TnuGOY4) | [Naoki”naotyu\-”Chiba](https://open.spotify.com/artist/0rDpmaoRczQC0M5wkWGTW1) | [プリズム輪舞曲 \- Vol\. 2 \(Soundtrack from the Netflix Anime Series\)](https://open.spotify.com/album/3c8Bo5o284tb1WPxxLDAq7) | 2:17 | 2026-11-27 |  |
 | [Your Lie in April Theme Song \- Piano Version](https://open.spotify.com/track/2Q6OKffZvDWknp13n0ZwZc) | [GabAnime](https://open.spotify.com/artist/3CF7ubKw1qc5TY8avl0huW) | [Your Lie in April Theme Song \(Piano Version\)](https://open.spotify.com/album/6rKNo6PN6KuF8PC0vLaBlD) | 1:44 | 2024-11-15 | 2025-02-19 |
 | [あの夏へ](https://open.spotify.com/track/6RxsExIM2y163Iy1Qst36S) | [Joe Hisaishi](https://open.spotify.com/artist/7nzSoJISlVJsn7O0yTeMOB) | [千と千尋の神隠し サウンドトラック](https://open.spotify.com/album/3nok62UEPi0gHJsIrHbhMY) | 3:09 | 2022-03-25 |  |
 | [すずさん](https://open.spotify.com/track/3IJb1ea8z7JI0MGhXEvl2r) | [Kotringo](https://open.spotify.com/artist/0vCz02RulLug6oS9zzyVF0) | [映画「この世界の片隅に」さらにいくつものサウンドトラック](https://open.spotify.com/album/62ggBxN36q1BKWnzKFGDO7) | 3:08 | 2022-11-25 |  |

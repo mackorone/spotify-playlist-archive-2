@@ -4,7 +4,7 @@
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-3,376 songs - 7 day 9 hr 17 min
+3,377 songs - 7 day 9 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2058,6 +2058,7 @@
 | [Nuevo Dia](https://open.spotify.com/track/3j3HNtiajwo5bRHCxQqJE5) | [Arturo Papan](https://open.spotify.com/artist/3SBXbHfsR3uWMZb2qGIhjx) | [Nuevo Dia](https://open.spotify.com/album/23rozEIeeSjylNRxZFpCvM) | 2:48 | 2026-07-04 | 2026-08-08 |
 | [Numb](https://open.spotify.com/track/7HqIvd6PvGOw7pl5JQzu6w) | [Lone Tree](https://open.spotify.com/artist/0VAj0iiD96mFA60tqZrtUU) | [Numb](https://open.spotify.com/album/3EsDA8iLpBu1NIUAYCGTRR) | 4:26 | 2026-12-01 |  |
 | [O Holy Night](https://open.spotify.com/track/1WUUSGyzL9UZ9GgJHoMdZ8) | [Kate Stanford](https://open.spotify.com/artist/4BVwjeV33enWxFuRSwMNpk) | [O Holy Night](https://open.spotify.com/album/4UaZUgXTHsnap5WudAQ0Ei) | 4:52 | 2025-11-04 | 2025-12-07 |
+| [O Milagre da Maria](https://open.spotify.com/track/6B0tBgwxgRFvPKlZgHTlPw) | [Marie Saintonge](https://open.spotify.com/artist/4zoazU56tM6R4SgnnlLEcb) | [Casa Mangará Musical, Vol\. 1](https://open.spotify.com/album/2KQixxxuuSDda6nqxgk2Yr) | 4:39 | 2026-12-03 |  |
 | [Obscura](https://open.spotify.com/track/5SY0hjB1T6rHhxZ9XiS92G) | [Rubens Schiozer](https://open.spotify.com/artist/7lSIRXg7Vle9dPrM9EkIYe) | [Obscura \(Original Soundtrack\)](https://open.spotify.com/album/55SfLin6hcQUSF4KxEj68U) | 1:45 | 2025-12-06 | 2026-01-15 |
 | [OBSESSION](https://open.spotify.com/track/2wYrbjEEJ6Wt1yslt0yjc8) | [Jyhan](https://open.spotify.com/artist/7BS1KJrNdinhchJgt51gFe) | [OBSESSION](https://open.spotify.com/album/2eIn7EUv4C4WrNXrQAykpa) | 1:22 | 2026-10-14 | 2026-11-15 |
 | [Obsession](https://open.spotify.com/track/56TU9dO13Dx7wYG0wOr1Ex) | [PRÝNCESS](https://open.spotify.com/artist/4rZKv505SlTFRbNmmmRhmt) | [Obsession](https://open.spotify.com/album/1vz8PBy1HjEAZ9oyglOaoT) | 3:23 | 2026-01-19 | 2026-02-21 |

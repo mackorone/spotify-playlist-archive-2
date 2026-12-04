@@ -2302,7 +2302,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 243758,
       "name": "Battez-vous",
       "url": "https://open.spotify.com/track/7IlmHApoMCIv39Z5JRZyrk"
@@ -12739,7 +12739,7 @@
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 336501,
+      "duration_ms": 336398,
       "name": "Life Is Real",
       "url": "https://open.spotify.com/track/70Ou8rph9E3tqebWIhn8T9"
     },
@@ -17086,6 +17086,28 @@
       "duration_ms": 178253,
       "name": "On ira",
       "url": "https://open.spotify.com/track/0O7j6n6xv3XtsqAqZw0nYM"
+    },
+    {
+      "album": {
+        "name": "On M'appelle",
+        "url": "https://open.spotify.com/album/0T3PBy3cMtadWT2in0liWV"
+      },
+      "artists": [
+        {
+          "name": "Free-B",
+          "url": "https://open.spotify.com/artist/59smr0LT44HccJ5cgqGaGZ"
+        },
+        {
+          "name": "Merveille",
+          "url": "https://open.spotify.com/artist/6a4YQ8ebVHffAYNkHn9nc8"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172500,
+      "name": "On M'appelle",
+      "url": "https://open.spotify.com/track/2D5fOZIFcCDHJURmvA59wL"
     },
     {
       "album": {

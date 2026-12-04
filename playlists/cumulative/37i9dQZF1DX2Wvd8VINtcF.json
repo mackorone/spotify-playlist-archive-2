@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-11-02",
-  "description": "pearl of the week \u2728finnj\u00e4vel & Grant\u2728",
+  "description": "pearl of the week \u2728NATHALIA\u2728",
   "name": "Oyster",
   "tracks": [
     {
@@ -3395,6 +3395,32 @@
     },
     {
       "album": {
+        "name": "Audi 100 Metallic",
+        "url": "https://open.spotify.com/album/10t85bwCentcxPCD6CWjPq"
+      },
+      "artists": [
+        {
+          "name": "Aasthma",
+          "url": "https://open.spotify.com/artist/0oWDC2Rq9mbNIzMxoRpdoc"
+        },
+        {
+          "name": "Grindvik",
+          "url": "https://open.spotify.com/artist/3Wbd2KTQchnWgoc5jkbFCu"
+        },
+        {
+          "name": "Peder Mannerfelt",
+          "url": "https://open.spotify.com/artist/3IuyAl5gMAvYhn0VjRzC1g"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 313973,
+      "name": "Audi 100 Metallic",
+      "url": "https://open.spotify.com/track/5Of3XSgmu2bn7jg3vZncWG"
+    },
+    {
+      "album": {
         "name": "AUDIOCORE",
         "url": "https://open.spotify.com/album/2icYwjHAqgeEhrTBX3dZn0"
       },
@@ -3906,7 +3932,7 @@
       ],
       "date_added": "2026-03-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 163506,
       "name": "Bad Love",
       "url": "https://open.spotify.com/track/6INyqCPYlGF06UD2sf9MdU"
@@ -4110,6 +4136,24 @@
       "duration_ms": 200295,
       "name": "Barcelona (feat. Samm Henshaw)",
       "url": "https://open.spotify.com/track/04hxf6171aKFM67gNkOfKt"
+    },
+    {
+      "album": {
+        "name": "bark bark bark",
+        "url": "https://open.spotify.com/album/0PindUKbZh2ZFkgILpvTH6"
+      },
+      "artists": [
+        {
+          "name": "aLex vs aLex",
+          "url": "https://open.spotify.com/artist/5faWaRmwlvIin04bFM0tfM"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146114,
+      "name": "bark bark bark",
+      "url": "https://open.spotify.com/track/6Ik4yw27YQfVhhTt1tOtmV"
     },
     {
       "album": {
@@ -4822,7 +4866,7 @@
       ],
       "date_added": "2026-06-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 191799,
       "name": "Beyond The Brilliant Haze",
       "url": "https://open.spotify.com/track/4DjTD6mX5Cu2ZFduKT64X5"
@@ -5266,7 +5310,7 @@
       ],
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 232933,
       "name": "Blackberry Marmalade",
       "url": "https://open.spotify.com/track/3FxrOAlvKSGGloyWOOgRDA"
@@ -7377,6 +7421,24 @@
     },
     {
       "album": {
+        "name": "Can't You See",
+        "url": "https://open.spotify.com/album/2N6XnufTMUMCe5SIhVpp2s"
+      },
+      "artists": [
+        {
+          "name": "Prof. Stranger",
+          "url": "https://open.spotify.com/artist/10oCYNVAWe1XK0Ui8sgzgp"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213451,
+      "name": "Can't You See",
+      "url": "https://open.spotify.com/track/6FKI639ARM9k00d1T0f8Va"
+    },
+    {
+      "album": {
         "name": "DIAMANTE",
         "url": "https://open.spotify.com/album/6KoGMkF6Fp3W9C339E5eVx"
       },
@@ -8657,6 +8719,24 @@
     },
     {
       "album": {
+        "name": "a+e",
+        "url": "https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT"
+      },
+      "artists": [
+        {
+          "name": "yeule",
+          "url": "https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185744,
+      "name": "Click",
+      "url": "https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD"
+    },
+    {
+      "album": {
         "name": "Close (The Dare Remix)",
         "url": "https://open.spotify.com/album/7qG3vzHHOy07lVTG4VJjgc"
       },
@@ -9426,7 +9506,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 189869,
       "name": "coreshadow",
       "url": "https://open.spotify.com/track/1LpG1YWOoihZSi8LlXMExb"
@@ -14472,7 +14552,7 @@
       ],
       "date_added": "2026-04-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 177958,
       "name": "Fade To Black",
       "url": "https://open.spotify.com/track/00KOoRqO6Gs9JsEUS1T9RL"
@@ -15950,7 +16030,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 222089,
       "name": "for once",
       "url": "https://open.spotify.com/track/28Gw3YgKmd5hFftDJv3ktx"
@@ -19193,6 +19273,24 @@
     },
     {
       "album": {
+        "name": "Hasenheide",
+        "url": "https://open.spotify.com/album/49bL1yeTgI982g5sjNAnEY"
+      },
+      "artists": [
+        {
+          "name": "Zhala",
+          "url": "https://open.spotify.com/artist/2vI70V5Tc6jB3d2uzb2UEA"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266007,
+      "name": "Hasenheide",
+      "url": "https://open.spotify.com/track/0aB0kKLRAN230PYOCi4TkP"
+    },
+    {
+      "album": {
         "name": "Hate Me",
         "url": "https://open.spotify.com/album/2X0L3mHPZqsAbMewqVtV9e"
       },
@@ -19374,7 +19472,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 248571,
       "name": "Heart",
       "url": "https://open.spotify.com/track/0p7xa6EfNLHiwcf130aQRT"
@@ -21476,7 +21574,7 @@
       ],
       "date_added": "2026-06-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 144680,
       "name": "I Haven\u2019t Forgotten You",
       "url": "https://open.spotify.com/track/10dei2pRZz9USduNqb2BsY"
@@ -22300,6 +22398,24 @@
       "duration_ms": 255920,
       "name": "Ice Slippin",
       "url": "https://open.spotify.com/track/7BWN70acf9J6f37SCNNCCQ"
+    },
+    {
+      "album": {
+        "name": "IDEA 4",
+        "url": "https://open.spotify.com/album/3kBqdy8Q3b3DtiBHq6ExPD"
+      },
+      "artists": [
+        {
+          "name": "H.LLS",
+          "url": "https://open.spotify.com/artist/2O29wNJCgkJCJf4a5HlfMD"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138762,
+      "name": "IDEA 4",
+      "url": "https://open.spotify.com/track/7tDH8OcYvo7m9a7Rj6XAYC"
     },
     {
       "album": {
@@ -23132,6 +23248,24 @@
       "duration_ms": 119026,
       "name": "Inferno",
       "url": "https://open.spotify.com/track/31O8ZZCnYkHonBL00glsTT"
+    },
+    {
+      "album": {
+        "name": "Paley Various Artists",
+        "url": "https://open.spotify.com/album/7cEbFa45SBa7bqluVAN0st"
+      },
+      "artists": [
+        {
+          "name": "DJ Rawel",
+          "url": "https://open.spotify.com/artist/00AbykXgDLIcBQLFH1ZPUL"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 306428,
+      "name": "Infinity",
+      "url": "https://open.spotify.com/track/3Qe4D5I303VBQxonf61Cky"
     },
     {
       "album": {
@@ -25527,6 +25661,24 @@
     },
     {
       "album": {
+        "name": "Giving Up",
+        "url": "https://open.spotify.com/album/1xCDrwC7QTl0ZTXcj22Cq3"
+      },
+      "artists": [
+        {
+          "name": "Lancer",
+          "url": "https://open.spotify.com/artist/5vRmD7KJ6YTo3tMKaywbbb"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209647,
+      "name": "Leave",
+      "url": "https://open.spotify.com/track/1uYffKisDaqKtBhfSqcNeJ"
+    },
+    {
+      "album": {
         "name": "Withering",
         "url": "https://open.spotify.com/album/1EX0HxNyID0uOOiKeYF9wG"
       },
@@ -26110,6 +26262,24 @@
       "duration_ms": 180720,
       "name": "Lights Off",
       "url": "https://open.spotify.com/track/1XUhkF8S4ZB4sOdw00vIbc"
+    },
+    {
+      "album": {
+        "name": "Miss 101 Mixtape",
+        "url": "https://open.spotify.com/album/3nIIuDC7Zp6jMKT7Hps04N"
+      },
+      "artists": [
+        {
+          "name": "NATHALIA",
+          "url": "https://open.spotify.com/artist/5NTS78KR2R1X37eRqtuEDE"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200000,
+      "name": "Like A B*tch",
+      "url": "https://open.spotify.com/track/1GoYveYEIrVnXiJtRGqy59"
     },
     {
       "album": {
@@ -30842,7 +31012,7 @@
       ],
       "date_added": "2026-06-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 190000,
       "name": "Needja",
       "url": "https://open.spotify.com/track/4nSZNVMfBzkLOQva33OLJJ"
@@ -34678,7 +34848,7 @@
       ],
       "date_added": "2026-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 265878,
       "name": "Plastic Camelia",
       "url": "https://open.spotify.com/track/0ep3CnoP0dSWyFPUhQJU0D"
@@ -37090,6 +37260,28 @@
       "duration_ms": 269760,
       "name": "Robin",
       "url": "https://open.spotify.com/track/7e2mC2KBL71WFrYPjImfdg"
+    },
+    {
+      "album": {
+        "name": "Sugar Rush Remix EP",
+        "url": "https://open.spotify.com/album/6ALYd2Ikt7DeqZ4QdfLwx2"
+      },
+      "artists": [
+        {
+          "name": "Clutter",
+          "url": "https://open.spotify.com/artist/5HnivENHHPzXpjX0SIRVGq"
+        },
+        {
+          "name": "Cockhouse",
+          "url": "https://open.spotify.com/artist/5nkUzSkAxBlloQPjRLzyJG"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258042,
+      "name": "Robot (Cockhouse Remix)",
+      "url": "https://open.spotify.com/track/7ex855SPgZMGCEBNQESqZ4"
     },
     {
       "album": {
@@ -42408,7 +42600,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 331440,
       "name": "Stop Dreaming",
       "url": "https://open.spotify.com/track/63Bbwme1KUESI8bwTq5GoM"
@@ -43888,7 +44080,7 @@
       ],
       "date_added": "2026-06-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 206500,
       "name": "Talk To The Foot",
       "url": "https://open.spotify.com/track/10PckyDY29m5qRABg7jtAo"
@@ -46796,6 +46988,24 @@
       "duration_ms": 326906,
       "name": "Track 10",
       "url": "https://open.spotify.com/track/4t9PBD27dndlf6YMBK2ROc"
+    },
+    {
+      "album": {
+        "name": "eye/spy/skinwalker",
+        "url": "https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK"
+      },
+      "artists": [
+        {
+          "name": "Junior Mesa",
+          "url": "https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 4",
+      "url": "https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7"
     },
     {
       "album": {

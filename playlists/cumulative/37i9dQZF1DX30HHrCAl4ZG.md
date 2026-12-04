@@ -4,7 +4,7 @@
 
 > Explore all things indie rock right now\. Featuring music from Pinegrove
 
-2,286 songs - 5 day 9 hr 42 min
+2,287 songs - 5 day 9 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -137,6 +137,7 @@
 | [Apartment Complex on the Eastside](https://open.spotify.com/track/2nm0J9sicQTiW8M8k2yZ4x) | [Dylan Fraser](https://open.spotify.com/artist/6Awp6fgyzqQ2XuEvOMjq8D) | [Apartment Complex on the Eastside](https://open.spotify.com/album/52bzMUfIaS9YeVADl51eoT) | 4:07 | 2022-04-15 | 2022-09-03 |
 | [apartment402](https://open.spotify.com/track/3tzhG9Y64aTdoQj9p2pije) | [maxime.](https://open.spotify.com/artist/4jd8Wp3Os5tXFV0NYm1570) | [apartment402](https://open.spotify.com/album/2qLK5cRG3do78g2y8RFjpn) | 4:16 | 2023-09-08 | 2023-09-16 |
 | [April Baby](https://open.spotify.com/track/2Uq8YwiAYhbG2jNzLimd7A) | [Summer Salt](https://open.spotify.com/artist/3MATPJ9tYbcMhw5VOZrRU6) | [April Baby](https://open.spotify.com/album/1VX0j5c4IKT9VRKWNJ0i5U) | 3:53 | 2022-04-08 | 2022-07-02 |
+| [Aquarium](https://open.spotify.com/track/0WLqor3vdz9fDloR46nLB7) | [Being Dead](https://open.spotify.com/artist/3EFae6NKxawpxdiZDQPqp8) | [Being Dead \- Aquarium \[OFFICIAL MUSIC VIDEO\]](https://open.spotify.com/album/3KDx51JLjtMhJsdyPmwzRH) | 2:45 | 2026-12-03 |  |
 | [Arcade](https://open.spotify.com/track/3gZHd2vSxknZBvNXaKsdOE) | [Ghost Care](https://open.spotify.com/artist/5kbK7MXSEO00Bw9AVTmXdy) | [Arcade](https://open.spotify.com/album/5SLCLGN4Gq2Jx3R27bz0nL) | 3:59 | 2023-08-11 | 2023-09-23 |
 | [Arctic](https://open.spotify.com/track/2JuuDTjgN7FkR6p0QxOuTw) | [Porch Light](https://open.spotify.com/artist/71gxkPYviG8kwEzEZGM1FH) | [Arctic](https://open.spotify.com/album/6A5kz0EFCFBf9gXNgddAOo) | 2:53 | 2026-06-26 |  |
 | [Are You Happy?](https://open.spotify.com/track/4kLdC0g4IzdTL1sUlIpnh4) | [Oscar Lang](https://open.spotify.com/artist/6deCiWT7ATcDWP2Cvlalvn) | [Are You Happy?](https://open.spotify.com/album/0XqYtsDMA5ORWlPLkc2LGF) | 3:12 | 2021-06-07 | 2022-06-11 |

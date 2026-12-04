@@ -290,10 +290,28 @@
       ],
       "date_added": "2026-01-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 290000,
       "name": "birth",
       "url": "https://open.spotify.com/track/2VXijxrpCGnWb7pM3LkYZY"
+    },
+    {
+      "album": {
+        "name": "Epoch",
+        "url": "https://open.spotify.com/album/5P3QE1VJY7fUCGxbBv0mMw"
+      },
+      "artists": [
+        {
+          "name": "Re-Trick",
+          "url": "https://open.spotify.com/artist/2REVGgaMg2H19D8aItIWPK"
+        }
+      ],
+      "date_added": "2026-09-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 274000,
+      "name": "Black Flow",
+      "url": "https://open.spotify.com/track/2WuXNoUz0ej0WpnErKQbbQ"
     },
     {
       "album": {

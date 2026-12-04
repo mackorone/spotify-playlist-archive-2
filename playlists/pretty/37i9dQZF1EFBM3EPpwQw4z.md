@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBM3EPpwQw4z.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/0Nl3w7ubARwONg9aY6uEuw">KLP</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 36 likes - 113 songs - 6 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 36 likes - 114 songs - 6 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -67,8 +67,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBM3EPpwQw4z.md) - [plain]
 | 57 | [Surrender](https://open.spotify.com/track/4NioEMZU2xoSIZ0a75zE6Z) | [RSCL](https://open.spotify.com/artist/5pkU7zjIzHgfN1n91e51r3), [JÄMO](https://open.spotify.com/artist/5BatmKqX0n63qHXQTcKoPr), [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Surrender](https://open.spotify.com/album/1IXhcZeZLOoj7MsV0XJ6bW) | 3:44 |
 | 58 | [All Over Me](https://open.spotify.com/track/7qZ5eBzlVn2NHNyj5vy44Q) | [BIJOU](https://open.spotify.com/artist/3abRKajGbb3kLMy9AWzfMA), [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [LIGHTS OUT](https://open.spotify.com/album/1pnbCkn2nMrmuBtm2AykJn) | 3:16 |
 | 59 | [Air](https://open.spotify.com/track/0YTvDuHw4qzliDTF2iYBrQ) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Air](https://open.spotify.com/album/6aZrr0cg7NjjEukpda7GWJ) | 3:34 |
-| 60 | [Stir It Up](https://open.spotify.com/track/3pE7t5Ot2WtPgcNQKoZUHQ) | [BIJOU](https://open.spotify.com/artist/3abRKajGbb3kLMy9AWzfMA), [Lucy Lucy](https://open.spotify.com/artist/7uYoEtXQoNAmnvOkIPjwcs) | [Stir It Up](https://open.spotify.com/album/4BgiNsZY4M5YuBkIJrGjY4) | 3:21 |
-| 61 | [My Way](https://open.spotify.com/track/3bstaL7RoXaTTRsT53OdVn) | [Just A Gent](https://open.spotify.com/artist/1kwGj7uDO5WXVXtQLvGJr0) | [My Way](https://open.spotify.com/album/6zLvmGu1VnBkCZr6GmaXqD) | 3:24 |
+| 60 | [My Way](https://open.spotify.com/track/3bstaL7RoXaTTRsT53OdVn) | [Just A Gent](https://open.spotify.com/artist/1kwGj7uDO5WXVXtQLvGJr0) | [My Way](https://open.spotify.com/album/6zLvmGu1VnBkCZr6GmaXqD) | 3:24 |
+| 61 | [Stir It Up](https://open.spotify.com/track/3pE7t5Ot2WtPgcNQKoZUHQ) | [BIJOU](https://open.spotify.com/artist/3abRKajGbb3kLMy9AWzfMA), [Lucy Lucy](https://open.spotify.com/artist/7uYoEtXQoNAmnvOkIPjwcs) | [Stir It Up](https://open.spotify.com/album/4BgiNsZY4M5YuBkIJrGjY4) | 3:21 |
 | 62 | [Feelings](https://open.spotify.com/track/18hbGUsN8W78410grd2LbA) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Feelings](https://open.spotify.com/album/1QgVcblEUZCamV97fxz2Hh) | 3:13 |
 | 63 | [Orbit](https://open.spotify.com/track/4fhf9sVGx2dWj1BE1lCfJ1) | [Rosie Kate](https://open.spotify.com/artist/0xrLQlrBpNDgPr0DrBmpxg) | [Orbit](https://open.spotify.com/album/2bRfwK4p6vXu04r3hMVFd5) | 3:38 |
 | 64 | [Amnesia](https://open.spotify.com/track/47YhTrS1XxAwNc30dUQaAn) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Amnesia](https://open.spotify.com/album/6ZSrm89DwkJOknE3PZRo2d) | 3:20 |
@@ -114,12 +114,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBM3EPpwQw4z.md) - [plain]
 | 104 | [Ghost](https://open.spotify.com/track/20gc52nPIfr9tuvTe2RukI) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Giver](https://open.spotify.com/album/01cbm7RUoB7Xs9A4lrzPyd) | 3:45 |
 | 105 | [Stranded](https://open.spotify.com/track/7dGc9PVajCX7ZEWt8Tu6qv) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Giver](https://open.spotify.com/album/01cbm7RUoB7Xs9A4lrzPyd) | 4:48 |
 | 106 | [Safe And Sound](https://open.spotify.com/track/6UHGXZ9uMBMCdUrbZuj591) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Giver](https://open.spotify.com/album/01cbm7RUoB7Xs9A4lrzPyd) | 5:00 |
-| 107 | [Vision of Love](https://open.spotify.com/track/4Vq21syz7y2dTZYW2PVab9) | [Husky](https://open.spotify.com/artist/1BQ5NhlyhxAO1CdRYGHmQe) | [Break Free](https://open.spotify.com/album/0OOa1ua526wFSIdcVZz8X9) | 6:00 |
-| 108 | [What I Got](https://open.spotify.com/track/2dSwYx6yx7wBuQcQMyXFTQ) | [Paluma](https://open.spotify.com/artist/7vIAu0l7icbujUGaOK8HT4), [ATHANASIA](https://open.spotify.com/artist/56sUrWqaCdTyKmSs4glQ7N) | [Waiting \- EP](https://open.spotify.com/album/3amD749bBCslLZkXzOb9Ji) | 3:12 |
-| 109 | [I Know](https://open.spotify.com/track/5OdmwBCqwtOXfYpLXocxxP) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Alter EP](https://open.spotify.com/album/1cNtoofX8TnCb3ExzRg86J) | 3:18 |
-| 110 | [Before Goodbyes](https://open.spotify.com/track/6pUAlW0yIC8ySMNSaPpJZp) | [Dainty](https://open.spotify.com/artist/7qz5GofoKgs2V3bSP5quAr) | [Before Goodbyes](https://open.spotify.com/album/2STzRQPDd5oukOCsvy11jP) | 3:21 |
-| 111 | [People Happy \- Ferreck Dawn Extended Mix](https://open.spotify.com/track/2pGgl37Wmb2RgjQnlXfawM) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3), [Stace Cadet](https://open.spotify.com/artist/4C825UjHAWCMvdZwbtpwDT), [Ferreck Dawn](https://open.spotify.com/artist/3cnAJv9gydgm52KFIsdvO8) | [People Happy \(Ferreck Dawn Remix\)](https://open.spotify.com/album/7wKOwtN0oTkqt1LzoKKgd6) | 5:52 |
-| 112 | [For Myself](https://open.spotify.com/track/7pZVOPDehm7pTj9LFsOH9s) | [Jjoska](https://open.spotify.com/artist/30jtQ4tZS8uBg285avUmBb) | [For Myself](https://open.spotify.com/album/1UA45mIsnhI4y021tUbhnw) | 4:50 |
-| 113 | [Bye from Diver City](https://open.spotify.com/track/6Xcqc0mPY3hTysRngiyMd1) | [Diver City](https://open.spotify.com/artist/7tlC25wkoaK9cCpTF6Ex8k) | [Dance Silly](https://open.spotify.com/album/2tAzTmRwDTTbaLUoO6A6Js) | 0:13 |
+| 107 | [Another Place \(feat\. KLP\)](https://open.spotify.com/track/0lShoNr7ikcQVNCB5oncKr) | [VNSSA](https://open.spotify.com/artist/6fjbZ7zQBYEy3kvB5JL5PM), [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Emergency Loop](https://open.spotify.com/album/41xG3nkj5Lbb126IxngC4t) | 5:25 |
+| 108 | [Vision of Love](https://open.spotify.com/track/4Vq21syz7y2dTZYW2PVab9) | [Husky](https://open.spotify.com/artist/1BQ5NhlyhxAO1CdRYGHmQe) | [Break Free](https://open.spotify.com/album/0OOa1ua526wFSIdcVZz8X9) | 6:00 |
+| 109 | [What I Got](https://open.spotify.com/track/2dSwYx6yx7wBuQcQMyXFTQ) | [Paluma](https://open.spotify.com/artist/7vIAu0l7icbujUGaOK8HT4), [ATHANASIA](https://open.spotify.com/artist/56sUrWqaCdTyKmSs4glQ7N) | [Waiting \- EP](https://open.spotify.com/album/3amD749bBCslLZkXzOb9Ji) | 3:12 |
+| 110 | [I Know](https://open.spotify.com/track/5OdmwBCqwtOXfYpLXocxxP) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Alter EP](https://open.spotify.com/album/1cNtoofX8TnCb3ExzRg86J) | 3:18 |
+| 111 | [Before Goodbyes](https://open.spotify.com/track/6pUAlW0yIC8ySMNSaPpJZp) | [Dainty](https://open.spotify.com/artist/7qz5GofoKgs2V3bSP5quAr) | [Before Goodbyes](https://open.spotify.com/album/2STzRQPDd5oukOCsvy11jP) | 3:21 |
+| 112 | [People Happy \- Ferreck Dawn Extended Mix](https://open.spotify.com/track/2pGgl37Wmb2RgjQnlXfawM) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3), [Stace Cadet](https://open.spotify.com/artist/4C825UjHAWCMvdZwbtpwDT), [Ferreck Dawn](https://open.spotify.com/artist/3cnAJv9gydgm52KFIsdvO8) | [People Happy \(Ferreck Dawn Remix\)](https://open.spotify.com/album/7wKOwtN0oTkqt1LzoKKgd6) | 5:52 |
+| 113 | [For Myself](https://open.spotify.com/track/7pZVOPDehm7pTj9LFsOH9s) | [Jjoska](https://open.spotify.com/artist/30jtQ4tZS8uBg285avUmBb) | [For Myself](https://open.spotify.com/album/1UA45mIsnhI4y021tUbhnw) | 4:50 |
+| 114 | [Bye from Diver City](https://open.spotify.com/track/6Xcqc0mPY3hTysRngiyMd1) | [Diver City](https://open.spotify.com/artist/7tlC25wkoaK9cCpTF6Ex8k) | [Dance Silly](https://open.spotify.com/album/2tAzTmRwDTTbaLUoO6A6Js) | 0:13 |
 
-Snapshot ID: `AcjO7gAAAAAzMS3Q6jAGHyP5lNMT6RW5`
+Snapshot ID: `AcjVfgAAAADy97dSW5D7I/uhDlwAlQ+f`

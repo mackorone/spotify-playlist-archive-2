@@ -2914,7 +2914,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 195453,
       "name": "jamais danser!",
       "url": "https://open.spotify.com/track/3DpKI6j6d8IDt1fERqHGk6"
@@ -4028,7 +4028,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 94346,
       "name": "MALADE!",
       "url": "https://open.spotify.com/track/3YS37AuvybZaRj5w3Z9Vs9"
@@ -5263,6 +5263,24 @@
     },
     {
       "album": {
+        "name": "proche de Toi!",
+        "url": "https://open.spotify.com/album/6J7yZLXPZJ3jWrhzAsXzEn"
+      },
+      "artists": [
+        {
+          "name": "Nikola",
+          "url": "https://open.spotify.com/artist/0JEBnGhyAmu2hlEgZE2Ydj"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256402,
+      "name": "proche de Toi!",
+      "url": "https://open.spotify.com/track/5knR7X1SGP4xLJLQen4wyf"
+    },
+    {
+      "album": {
         "name": "DND",
         "url": "https://open.spotify.com/album/2h1wZbM8PiBWi8vu6zwCAM"
       },
@@ -5408,6 +5426,24 @@
       "duration_ms": 188059,
       "name": "Rare",
       "url": "https://open.spotify.com/track/5A0vRRLkGSBrpLRlbWRGDY"
+    },
+    {
+      "album": {
+        "name": "RATER SA VIE!",
+        "url": "https://open.spotify.com/album/1Kg5lxxXk7J5XlzKcKS0SD"
+      },
+      "artists": [
+        {
+          "name": "MDNS",
+          "url": "https://open.spotify.com/artist/0IQF3RvCO0IkvmGj0RvOcA"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145733,
+      "name": "RATER SA VIE!",
+      "url": "https://open.spotify.com/track/7Jda0fml04dtBGnm3w4Zqd"
     },
     {
       "album": {
@@ -6555,6 +6591,28 @@
     },
     {
       "album": {
+        "name": "industry punk?????",
+        "url": "https://open.spotify.com/album/625zEJM0Chgb57ypaBwzNy"
+      },
+      "artists": [
+        {
+          "name": "miki",
+          "url": "https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6"
+        },
+        {
+          "name": "Milky",
+          "url": "https://open.spotify.com/artist/5AvCP5qzxTmk4cQmh0SUEw"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120819,
+      "name": "tu d\u00e9gages (JTWYA)",
+      "url": "https://open.spotify.com/track/0leHvlNFpKVo5vuRA9Lr5S"
+    },
+    {
+      "album": {
         "name": "tu me manques",
         "url": "https://open.spotify.com/album/1PqeiuxMzUiRN5RRQlvkKs"
       },
@@ -6974,7 +7032,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 137026,
       "name": "\u00e7a pik un peu quand m\u00eame",
       "url": "https://open.spotify.com/track/7Fu1fTmuyFgm2V16ACSVOk"

@@ -750,7 +750,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 324935,
       "name": "Amma - Kannada",
       "url": "https://open.spotify.com/track/20lUzsYKSSrVLt6G5DbeZT"
@@ -5026,7 +5026,7 @@
       ],
       "date_added": "2026-04-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 227691,
       "name": "Hog Le Hog",
       "url": "https://open.spotify.com/track/2Clu0vhBFMrNhMRY934Scn"
@@ -6955,6 +6955,44 @@
     },
     {
       "album": {
+        "name": "Karnataka Rap Cypher",
+        "url": "https://open.spotify.com/album/3aEE8Y0d5TC6S3saeHUJfx"
+      },
+      "artists": [
+        {
+          "name": "Chirayu",
+          "url": "https://open.spotify.com/artist/6ATwCoaGJH1ah0xWbhpaBZ"
+        },
+        {
+          "name": "dixit",
+          "url": "https://open.spotify.com/artist/3wlPT5A93NA3xtwjmKIeRy"
+        },
+        {
+          "name": "Harshith Shetty",
+          "url": "https://open.spotify.com/artist/11JDJZpkeGxs4H5psWgRfN"
+        },
+        {
+          "name": "RaiSon",
+          "url": "https://open.spotify.com/artist/7BeOC4noWoC7o7zTeHkVJc"
+        },
+        {
+          "name": "Mc Kidney",
+          "url": "https://open.spotify.com/artist/1cLnhkMWTtMLhtqFqARr6y"
+        },
+        {
+          "name": "Syc Sai",
+          "url": "https://open.spotify.com/artist/1mtdfvNrO0wxsB3DeXbD0B"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209998,
+      "name": "Karnataka Rap Cypher",
+      "url": "https://open.spotify.com/track/3pBqmtoy4YtXTRj3ONBDHg"
+    },
+    {
+      "album": {
         "name": "Karunada Rajakumara",
         "url": "https://open.spotify.com/album/0zIYEfryqVg73pCF4Q932C"
       },
@@ -7430,7 +7468,7 @@
       ],
       "date_added": "2026-05-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 172051,
       "name": "Life",
       "url": "https://open.spotify.com/track/6IryKSsE8v4pJcra0Hn0yn"
@@ -8026,7 +8064,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 213600,
       "name": "Manase",
       "url": "https://open.spotify.com/track/6H5eVwMQDwRQdC3B0cOYz3"
@@ -8238,6 +8276,24 @@
       "duration_ms": 245124,
       "name": "Manna Yaana - Echoes of Tulunadu",
       "url": "https://open.spotify.com/track/0dk8n7WWSzr48rKkboWzwW"
+    },
+    {
+      "album": {
+        "name": "Mansinda",
+        "url": "https://open.spotify.com/album/4y9bU8pvfEc9I81oKN4xAx"
+      },
+      "artists": [
+        {
+          "name": "Vasuki Vaibhav",
+          "url": "https://open.spotify.com/artist/5vdQaS4RKtL7t7n6Php6A5"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223024,
+      "name": "Mansinda",
+      "url": "https://open.spotify.com/track/612aiDbO3QdWpaOPjGWPYP"
     },
     {
       "album": {
@@ -10799,6 +10855,28 @@
     },
     {
       "album": {
+        "name": "Neeniru",
+        "url": "https://open.spotify.com/album/6hQHYUR27mL34xfLxJJaYx"
+      },
+      "artists": [
+        {
+          "name": "Rosh Halebeedu",
+          "url": "https://open.spotify.com/artist/10ivXrpryMTqhEE44HwGZd"
+        },
+        {
+          "name": "Madhuri Seshadri",
+          "url": "https://open.spotify.com/artist/4so2LO2B3OqrAlpG9ulXqx"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232894,
+      "name": "Neeniru",
+      "url": "https://open.spotify.com/track/5UGPeASp51LJo7DUeyQeN3"
+    },
+    {
+      "album": {
         "name": "Neerige Hogo Henne!",
         "url": "https://open.spotify.com/album/16T0Q8WdjYGBRy1JNKPmET"
       },
@@ -11340,7 +11418,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 189230,
       "name": "Ninna Daari Kaayutali",
       "url": "https://open.spotify.com/track/3ooOeJYHc8J2xwJpmN5jmo"
@@ -11588,7 +11666,7 @@
       ],
       "date_added": "2026-04-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 172312,
       "name": "Ninnane Bayaside",
       "url": "https://open.spotify.com/track/5x2OL1p8B5qsYb13kzps5e"
@@ -11833,6 +11911,24 @@
     },
     {
       "album": {
+        "name": "Notorious",
+        "url": "https://open.spotify.com/album/6f41tsBo2QO7ufMpMXburf"
+      },
+      "artists": [
+        {
+          "name": "CHARLIE",
+          "url": "https://open.spotify.com/artist/4lab8XoG0x9TbeClnEHmFA"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158134,
+      "name": "Notorious",
+      "url": "https://open.spotify.com/track/4IaqVO7NythBhpUWXr7LsM"
+    },
+    {
+      "album": {
         "name": "NUMB",
         "url": "https://open.spotify.com/album/6TXFBkH8hdPSrAp25sHynT"
       },
@@ -11946,6 +12042,32 @@
       "duration_ms": 225223,
       "name": "Oh Nanna Preethiye",
       "url": "https://open.spotify.com/track/37vKwAguB6Bh7ZlmcKPg7v"
+    },
+    {
+      "album": {
+        "name": "Olavagidhe Ninnindhale",
+        "url": "https://open.spotify.com/album/6FcpeNJZmbhQAvI9B8t7pr"
+      },
+      "artists": [
+        {
+          "name": "Nihal Tauro",
+          "url": "https://open.spotify.com/artist/64KzOsbd6ajeLLswNgJ8RF"
+        },
+        {
+          "name": "VIKYK",
+          "url": "https://open.spotify.com/artist/7vJpZ5o50LXRpwIGKn9s2G"
+        },
+        {
+          "name": "Suprith Sharma S",
+          "url": "https://open.spotify.com/artist/51B2gBGLKXNrKomRj8HKjz"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224234,
+      "name": "Olavagidhe Ninnindhale",
+      "url": "https://open.spotify.com/track/6vaotPkP6tbnPeuDBKwDPg"
     },
     {
       "album": {
@@ -13194,6 +13316,28 @@
       "duration_ms": 159995,
       "name": "ROUGH ROACH",
       "url": "https://open.spotify.com/track/689FJCbzH68posJE4MEcF3"
+    },
+    {
+      "album": {
+        "name": "Rudhira",
+        "url": "https://open.spotify.com/album/5aVVubqsMEOoq7IJe6Pc80"
+      },
+      "artists": [
+        {
+          "name": "Mitra Hegde",
+          "url": "https://open.spotify.com/artist/3boqeGhnLs24Kw3k7wybcN"
+        },
+        {
+          "name": "Dennis Nikhil",
+          "url": "https://open.spotify.com/artist/26PUHw3ZITUIJictYIRyzN"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218000,
+      "name": "Rudhira",
+      "url": "https://open.spotify.com/track/2jV7Ba1DaqFrF16Bf0qzVN"
     },
     {
       "album": {

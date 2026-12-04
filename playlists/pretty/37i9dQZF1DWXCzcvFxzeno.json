@@ -1,6 +1,6 @@
 {
   "description": "\ud83d\ude08 welcome to the rave \ud83d\ude08  Cover: Sara Landry, Alt8",
-  "num_followers": 565671,
+  "num_followers": 566135,
   "original_name": "Hard Techno",
   "owner": {
     "name": "Spotify",
@@ -419,6 +419,26 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
+        "name": "THIS IS NOT HOUSE",
+        "url": "https://open.spotify.com/album/1CuUS1wWPY004n33gEUUmM"
+      },
+      "artists": [
+        {
+          "name": "SLVL",
+          "url": "https://open.spotify.com/artist/2w2F0FNIB80MQPxICKbjqf"
+        },
+        {
+          "name": "Teletech",
+          "url": "https://open.spotify.com/artist/30tToHC6q3nB7Lious0MZW"
+        }
+      ],
+      "duration_ms": 192000,
+      "name": "THIS IS NOT HOUSE",
+      "url": "https://open.spotify.com/track/6wGN7pDziScOy42Rye1qvC"
+    },
+    {
+      "added_at": "2026-11-13 05:01:19",
+      "album": {
         "name": "SHIVA",
         "url": "https://open.spotify.com/album/4pgOQhCIH376eZLAeKOv0u"
       },
@@ -439,26 +459,6 @@
       "duration_ms": 220714,
       "name": "SHIVA",
       "url": "https://open.spotify.com/track/6NOMfX95ei3MYvs7pIbUzL"
-    },
-    {
-      "added_at": "2026-11-13 05:01:19",
-      "album": {
-        "name": "THIS IS NOT HOUSE",
-        "url": "https://open.spotify.com/album/1CuUS1wWPY004n33gEUUmM"
-      },
-      "artists": [
-        {
-          "name": "SLVL",
-          "url": "https://open.spotify.com/artist/2w2F0FNIB80MQPxICKbjqf"
-        },
-        {
-          "name": "Teletech",
-          "url": "https://open.spotify.com/artist/30tToHC6q3nB7Lious0MZW"
-        }
-      ],
-      "duration_ms": 192000,
-      "name": "THIS IS NOT HOUSE",
-      "url": "https://open.spotify.com/track/6wGN7pDziScOy42Rye1qvC"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -627,6 +627,26 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
+        "name": "Lose Control",
+        "url": "https://open.spotify.com/album/6s4Spso2Zp8PWS9QFNbFLn"
+      },
+      "artists": [
+        {
+          "name": "RayRay",
+          "url": "https://open.spotify.com/artist/4FS6bomikvJR2E9JHNwiAM"
+        },
+        {
+          "name": "T A N E",
+          "url": "https://open.spotify.com/artist/76vKcd8tKbbD9Ryrmsshgn"
+        }
+      ],
+      "duration_ms": 151800,
+      "name": "Lose Control",
+      "url": "https://open.spotify.com/track/3Bi2SYUeN1CRZBvu8ocKND"
+    },
+    {
+      "added_at": "2026-11-13 05:01:19",
+      "album": {
         "name": "WTF?",
         "url": "https://open.spotify.com/album/1GbFabrDm9f8oFuwWhRjj5"
       },
@@ -663,26 +683,6 @@
       "duration_ms": 256511,
       "name": "See Me Coming",
       "url": "https://open.spotify.com/track/2h7C1TrUOKCqI5DTM3XW3m"
-    },
-    {
-      "added_at": "2026-11-13 05:01:19",
-      "album": {
-        "name": "Lose Control",
-        "url": "https://open.spotify.com/album/6s4Spso2Zp8PWS9QFNbFLn"
-      },
-      "artists": [
-        {
-          "name": "RayRay",
-          "url": "https://open.spotify.com/artist/4FS6bomikvJR2E9JHNwiAM"
-        },
-        {
-          "name": "T A N E",
-          "url": "https://open.spotify.com/artist/76vKcd8tKbbD9Ryrmsshgn"
-        }
-      ],
-      "duration_ms": 151800,
-      "name": "Lose Control",
-      "url": "https://open.spotify.com/track/3Bi2SYUeN1CRZBvu8ocKND"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -739,22 +739,6 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
-        "name": "Legacy",
-        "url": "https://open.spotify.com/album/3e337N4JrILh8eZsyjAL2b"
-      },
-      "artists": [
-        {
-          "name": "Sara Landry",
-          "url": "https://open.spotify.com/artist/7eILArMiTFTQf8SEh5fFHK"
-        }
-      ],
-      "duration_ms": 409000,
-      "name": "Legacy",
-      "url": "https://open.spotify.com/track/0aMonkh8OKgqx1K0viRHRT"
-    },
-    {
-      "added_at": "2026-11-13 05:01:19",
-      "album": {
         "name": "REMEMBER THIS FACE",
         "url": "https://open.spotify.com/album/3cYKPp26P57F81IdlAtSnI"
       },
@@ -771,6 +755,22 @@
       "duration_ms": 231374,
       "name": "REMEMBER THIS FACE",
       "url": "https://open.spotify.com/track/7bwjc2oYo6mkLblcqh0IcD"
+    },
+    {
+      "added_at": "2026-11-13 05:01:19",
+      "album": {
+        "name": "Legacy",
+        "url": "https://open.spotify.com/album/3e337N4JrILh8eZsyjAL2b"
+      },
+      "artists": [
+        {
+          "name": "Sara Landry",
+          "url": "https://open.spotify.com/artist/7eILArMiTFTQf8SEh5fFHK"
+        }
+      ],
+      "duration_ms": 409000,
+      "name": "Legacy",
+      "url": "https://open.spotify.com/track/0aMonkh8OKgqx1K0viRHRT"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -987,6 +987,22 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
+        "name": "Let the Bass Kick",
+        "url": "https://open.spotify.com/album/1YE4DRmquv66glbyTpY2ul"
+      },
+      "artists": [
+        {
+          "name": "Marie Vaunt",
+          "url": "https://open.spotify.com/artist/50KydUSYhBFGorhAgUcrL5"
+        }
+      ],
+      "duration_ms": 146100,
+      "name": "Let the Bass Kick",
+      "url": "https://open.spotify.com/track/7ASQWCYtKa2JD2oz9LWkA2"
+    },
+    {
+      "added_at": "2026-11-13 05:01:19",
+      "album": {
         "name": "Heaven",
         "url": "https://open.spotify.com/album/1ZDVL85CeBfljGDtwOVvW9"
       },
@@ -1007,34 +1023,18 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
-        "name": "Let the Bass Kick",
-        "url": "https://open.spotify.com/album/1YE4DRmquv66glbyTpY2ul"
+        "name": "Nobody EP",
+        "url": "https://open.spotify.com/album/6A10XLlVnPAbASx866mMr8"
       },
       "artists": [
         {
-          "name": "Marie Vaunt",
-          "url": "https://open.spotify.com/artist/50KydUSYhBFGorhAgUcrL5"
+          "name": "POLTERGST",
+          "url": "https://open.spotify.com/artist/0QlnfOIWscqfuWTcci7IwM"
         }
       ],
-      "duration_ms": 146100,
-      "name": "Let the Bass Kick",
-      "url": "https://open.spotify.com/track/7ASQWCYtKa2JD2oz9LWkA2"
-    },
-    {
-      "added_at": "2026-11-13 05:01:19",
-      "album": {
-        "name": "2 LOUD",
-        "url": "https://open.spotify.com/album/1533UIDsnAOCIqXEXgtdM9"
-      },
-      "artists": [
-        {
-          "name": "BYORN",
-          "url": "https://open.spotify.com/artist/6PNduxfJ9CVW1bVXUR16AD"
-        }
-      ],
-      "duration_ms": 303483,
-      "name": "2 LOUD",
-      "url": "https://open.spotify.com/track/6kxx5snJ8o2MG9FuCJuGAQ"
+      "duration_ms": 199966,
+      "name": "Without Me (Nobody)",
+      "url": "https://open.spotify.com/track/4Bht2REFx5AxM48HMEi5BQ"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -1059,18 +1059,34 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
-        "name": "Nobody EP",
-        "url": "https://open.spotify.com/album/6A10XLlVnPAbASx866mMr8"
+        "name": "2 LOUD",
+        "url": "https://open.spotify.com/album/1533UIDsnAOCIqXEXgtdM9"
       },
       "artists": [
         {
-          "name": "POLTERGST",
-          "url": "https://open.spotify.com/artist/0QlnfOIWscqfuWTcci7IwM"
+          "name": "BYORN",
+          "url": "https://open.spotify.com/artist/6PNduxfJ9CVW1bVXUR16AD"
         }
       ],
-      "duration_ms": 199966,
-      "name": "Without Me (Nobody)",
-      "url": "https://open.spotify.com/track/4Bht2REFx5AxM48HMEi5BQ"
+      "duration_ms": 303483,
+      "name": "2 LOUD",
+      "url": "https://open.spotify.com/track/6kxx5snJ8o2MG9FuCJuGAQ"
+    },
+    {
+      "added_at": "2026-11-13 05:01:19",
+      "album": {
+        "name": "Turn The Music Down",
+        "url": "https://open.spotify.com/album/5ooFxrtOHrD0IEfnmhV6dL"
+      },
+      "artists": [
+        {
+          "name": "Nicolas Julian",
+          "url": "https://open.spotify.com/artist/5Y1nFir8L9kJP7n1yZSeYb"
+        }
+      ],
+      "duration_ms": 148800,
+      "name": "Turn The Music Down",
+      "url": "https://open.spotify.com/track/71FDSY7yVj6NzoAqb9E1ah"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -1091,18 +1107,18 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
-        "name": "Turn The Music Down",
-        "url": "https://open.spotify.com/album/5ooFxrtOHrD0IEfnmhV6dL"
+        "name": "DIE TONIGHT EP",
+        "url": "https://open.spotify.com/album/6ctoVbtzXSqLZqwjW428Zg"
       },
       "artists": [
         {
-          "name": "Nicolas Julian",
-          "url": "https://open.spotify.com/artist/5Y1nFir8L9kJP7n1yZSeYb"
+          "name": "KUKO",
+          "url": "https://open.spotify.com/artist/4sCQPElBVBfJNFGydeWwnU"
         }
       ],
-      "duration_ms": 148800,
-      "name": "Turn The Music Down",
-      "url": "https://open.spotify.com/track/71FDSY7yVj6NzoAqb9E1ah"
+      "duration_ms": 194509,
+      "name": "Kummer",
+      "url": "https://open.spotify.com/track/145D2Gzn5X1ScHZywCmWqM"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -1127,22 +1143,6 @@
       "duration_ms": 168124,
       "name": "Energy",
       "url": "https://open.spotify.com/track/5ZRJhwwzvgK5iDGtxFRECM"
-    },
-    {
-      "added_at": "2026-11-13 05:01:19",
-      "album": {
-        "name": "DIE TONIGHT EP",
-        "url": "https://open.spotify.com/album/6ctoVbtzXSqLZqwjW428Zg"
-      },
-      "artists": [
-        {
-          "name": "KUKO",
-          "url": "https://open.spotify.com/artist/4sCQPElBVBfJNFGydeWwnU"
-        }
-      ],
-      "duration_ms": 194509,
-      "name": "Kummer",
-      "url": "https://open.spotify.com/track/145D2Gzn5X1ScHZywCmWqM"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -1183,6 +1183,22 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
+        "name": "Rave 4 love",
+        "url": "https://open.spotify.com/album/55Xq8cuPZ1qPTijcDm4qsU"
+      },
+      "artists": [
+        {
+          "name": "999999999",
+          "url": "https://open.spotify.com/artist/6uD2LjPHUjxrpax0se17Nc"
+        }
+      ],
+      "duration_ms": 301627,
+      "name": "Rave 4 love",
+      "url": "https://open.spotify.com/track/4sGzJs8jikSDbnpN0vXsuO"
+    },
+    {
+      "added_at": "2026-11-13 05:01:19",
+      "album": {
         "name": "Keep Me High",
         "url": "https://open.spotify.com/album/78NmoLq9IRdXxIoKl5efia"
       },
@@ -1207,22 +1223,6 @@
       "duration_ms": 147695,
       "name": "Keep Me High",
       "url": "https://open.spotify.com/track/5A5CbxniOX2JeZL72Qf0yd"
-    },
-    {
-      "added_at": "2026-11-13 05:01:19",
-      "album": {
-        "name": "Rave 4 love",
-        "url": "https://open.spotify.com/album/55Xq8cuPZ1qPTijcDm4qsU"
-      },
-      "artists": [
-        {
-          "name": "999999999",
-          "url": "https://open.spotify.com/artist/6uD2LjPHUjxrpax0se17Nc"
-        }
-      ],
-      "duration_ms": 301627,
-      "name": "Rave 4 love",
-      "url": "https://open.spotify.com/track/4sGzJs8jikSDbnpN0vXsuO"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -1351,26 +1351,6 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
-        "name": "Pressure",
-        "url": "https://open.spotify.com/album/1RRaRpdxpCQzwhPPpK6bLq"
-      },
-      "artists": [
-        {
-          "name": "Sara Landry",
-          "url": "https://open.spotify.com/artist/7eILArMiTFTQf8SEh5fFHK"
-        },
-        {
-          "name": "LEGZDINA",
-          "url": "https://open.spotify.com/artist/16pj4sabH3akPo4s0IUx9N"
-        }
-      ],
-      "duration_ms": 259023,
-      "name": "Pressure",
-      "url": "https://open.spotify.com/track/3LgA6sFAEZ30TqeTWmGDlV"
-    },
-    {
-      "added_at": "2026-11-13 05:01:19",
-      "album": {
         "name": "TASTE MY LOVE",
         "url": "https://open.spotify.com/album/19Uc3mdOToJZ1iEfMhUlrR"
       },
@@ -1403,22 +1383,38 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
-        "name": "Five Day Bender",
-        "url": "https://open.spotify.com/album/4cDQmOW5K2scqDD0Jq8FWf"
+        "name": "I Wanna Go Bang",
+        "url": "https://open.spotify.com/album/4MBSs3JI4WMhx4lqqOOGg5"
       },
       "artists": [
         {
-          "name": "Angerfist",
-          "url": "https://open.spotify.com/artist/4sQNUQjOYj9rV2sdfJ8laS"
-        },
-        {
-          "name": "The Obsessed",
-          "url": "https://open.spotify.com/artist/3FoGeeCexOhZ81jJvAWSzs"
+          "name": "NIKOLINA",
+          "url": "https://open.spotify.com/artist/3d0OOhNi5k69JBZ5BVV8bc"
         }
       ],
-      "duration_ms": 134814,
-      "name": "Five Day Bender",
-      "url": "https://open.spotify.com/track/5rPRF6dh8jAhGvti3QYVkA"
+      "duration_ms": 271153,
+      "name": "I Wanna Go Bang",
+      "url": "https://open.spotify.com/track/7cpQ1J9ODJBZPCJJttgCLR"
+    },
+    {
+      "added_at": "2026-11-13 05:01:19",
+      "album": {
+        "name": "Pressure",
+        "url": "https://open.spotify.com/album/1RRaRpdxpCQzwhPPpK6bLq"
+      },
+      "artists": [
+        {
+          "name": "Sara Landry",
+          "url": "https://open.spotify.com/artist/7eILArMiTFTQf8SEh5fFHK"
+        },
+        {
+          "name": "LEGZDINA",
+          "url": "https://open.spotify.com/artist/16pj4sabH3akPo4s0IUx9N"
+        }
+      ],
+      "duration_ms": 259023,
+      "name": "Pressure",
+      "url": "https://open.spotify.com/track/3LgA6sFAEZ30TqeTWmGDlV"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -1447,34 +1443,22 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
-        "name": "Orbit Motion",
-        "url": "https://open.spotify.com/album/3Xum5DACzoAoyKPEZE9TNS"
+        "name": "Five Day Bender",
+        "url": "https://open.spotify.com/album/4cDQmOW5K2scqDD0Jq8FWf"
       },
       "artists": [
         {
-          "name": "Space 92",
-          "url": "https://open.spotify.com/artist/6TVdVlY6irsNPkMHT2HkfD"
-        }
-      ],
-      "duration_ms": 229160,
-      "name": "Orbit Motion",
-      "url": "https://open.spotify.com/track/0pll0XZcEoIfjThu0Yx4s6"
-    },
-    {
-      "added_at": "2026-11-13 05:01:19",
-      "album": {
-        "name": "Bye Bye",
-        "url": "https://open.spotify.com/album/749Q9MDcHCeK6TwYVVYvn1"
-      },
-      "artists": [
+          "name": "Angerfist",
+          "url": "https://open.spotify.com/artist/4sQNUQjOYj9rV2sdfJ8laS"
+        },
         {
-          "name": "Luciid",
-          "url": "https://open.spotify.com/artist/3YMs2NjzmU8oc5muj4LxgL"
+          "name": "The Obsessed",
+          "url": "https://open.spotify.com/artist/3FoGeeCexOhZ81jJvAWSzs"
         }
       ],
-      "duration_ms": 294207,
-      "name": "Bye Bye",
-      "url": "https://open.spotify.com/track/6OeE8CehRJaqiD8soZpAgq"
+      "duration_ms": 134814,
+      "name": "Five Day Bender",
+      "url": "https://open.spotify.com/track/5rPRF6dh8jAhGvti3QYVkA"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -1499,18 +1483,34 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
-        "name": "I Wanna Go Bang",
-        "url": "https://open.spotify.com/album/4MBSs3JI4WMhx4lqqOOGg5"
+        "name": "Bye Bye",
+        "url": "https://open.spotify.com/album/749Q9MDcHCeK6TwYVVYvn1"
       },
       "artists": [
         {
-          "name": "NIKOLINA",
-          "url": "https://open.spotify.com/artist/3d0OOhNi5k69JBZ5BVV8bc"
+          "name": "Luciid",
+          "url": "https://open.spotify.com/artist/3YMs2NjzmU8oc5muj4LxgL"
         }
       ],
-      "duration_ms": 271153,
-      "name": "I Wanna Go Bang",
-      "url": "https://open.spotify.com/track/7cpQ1J9ODJBZPCJJttgCLR"
+      "duration_ms": 294207,
+      "name": "Bye Bye",
+      "url": "https://open.spotify.com/track/6OeE8CehRJaqiD8soZpAgq"
+    },
+    {
+      "added_at": "2026-11-13 05:01:19",
+      "album": {
+        "name": "Orbit Motion",
+        "url": "https://open.spotify.com/album/3Xum5DACzoAoyKPEZE9TNS"
+      },
+      "artists": [
+        {
+          "name": "Space 92",
+          "url": "https://open.spotify.com/artist/6TVdVlY6irsNPkMHT2HkfD"
+        }
+      ],
+      "duration_ms": 229160,
+      "name": "Orbit Motion",
+      "url": "https://open.spotify.com/track/0pll0XZcEoIfjThu0Yx4s6"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -1635,26 +1635,6 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
-        "name": "Check This Out",
-        "url": "https://open.spotify.com/album/3UjwWgBtFDygUwVeCqrH7s"
-      },
-      "artists": [
-        {
-          "name": "SLVL",
-          "url": "https://open.spotify.com/artist/2w2F0FNIB80MQPxICKbjqf"
-        },
-        {
-          "name": "Exproz",
-          "url": "https://open.spotify.com/artist/22jcDppDfbm4cqqUDzM8tU"
-        }
-      ],
-      "duration_ms": 156003,
-      "name": "Check This Out",
-      "url": "https://open.spotify.com/track/56A3AtbRJMMUu7o6N9qWIn"
-    },
-    {
-      "added_at": "2026-11-13 05:01:19",
-      "album": {
         "name": "Shivaya (Remix)",
         "url": "https://open.spotify.com/album/6yfZ47yb1kEVBDjPatR0cn"
       },
@@ -1671,6 +1651,26 @@
       "duration_ms": 202838,
       "name": "Shivaya - Remix",
       "url": "https://open.spotify.com/track/3IGStl3M5BrxGyD01kZJ7Q"
+    },
+    {
+      "added_at": "2026-11-13 05:01:19",
+      "album": {
+        "name": "Check This Out",
+        "url": "https://open.spotify.com/album/3UjwWgBtFDygUwVeCqrH7s"
+      },
+      "artists": [
+        {
+          "name": "SLVL",
+          "url": "https://open.spotify.com/artist/2w2F0FNIB80MQPxICKbjqf"
+        },
+        {
+          "name": "Exproz",
+          "url": "https://open.spotify.com/artist/22jcDppDfbm4cqqUDzM8tU"
+        }
+      ],
+      "duration_ms": 156003,
+      "name": "Check This Out",
+      "url": "https://open.spotify.com/track/56A3AtbRJMMUu7o6N9qWIn"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -1735,22 +1735,6 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
-        "name": "No Escape",
-        "url": "https://open.spotify.com/album/0pnDi9VBfDa51K9aHN9rAx"
-      },
-      "artists": [
-        {
-          "name": "AZYR",
-          "url": "https://open.spotify.com/artist/1Ujj9Jh1Z4tDJ4j6qGRml8"
-        }
-      ],
-      "duration_ms": 160522,
-      "name": "No Escape",
-      "url": "https://open.spotify.com/track/6e3F1pz262XJ9n74DArbt4"
-    },
-    {
-      "added_at": "2026-11-13 05:01:19",
-      "album": {
         "name": "Adagio For Strings",
         "url": "https://open.spotify.com/album/34mJXRnbnNsqSJ1gH2MB3O"
       },
@@ -1779,6 +1763,22 @@
       "duration_ms": 238509,
       "name": "Medication",
       "url": "https://open.spotify.com/track/5xiIzjYM9C7zM40Q4jB6Wm"
+    },
+    {
+      "added_at": "2026-11-13 05:01:19",
+      "album": {
+        "name": "No Escape",
+        "url": "https://open.spotify.com/album/0pnDi9VBfDa51K9aHN9rAx"
+      },
+      "artists": [
+        {
+          "name": "AZYR",
+          "url": "https://open.spotify.com/artist/1Ujj9Jh1Z4tDJ4j6qGRml8"
+        }
+      ],
+      "duration_ms": 160522,
+      "name": "No Escape",
+      "url": "https://open.spotify.com/track/6e3F1pz262XJ9n74DArbt4"
     },
     {
       "added_at": "2026-11-13 05:01:19",
@@ -1835,22 +1835,6 @@
     {
       "added_at": "2026-11-13 05:01:19",
       "album": {
-        "name": "Kann es sein\u2026 (dass Du dumm bist?)",
-        "url": "https://open.spotify.com/album/4bgZ38lWZNtjGNSrZWRStx"
-      },
-      "artists": [
-        {
-          "name": "Teknoclash",
-          "url": "https://open.spotify.com/artist/0Q900eSnku7mrRFfi1Eoyb"
-        }
-      ],
-      "duration_ms": 139500,
-      "name": "Kann es sein\u2026 (dass Du dumm bist?)",
-      "url": "https://open.spotify.com/track/1Zgcxf3HStFlE7i7vdNegw"
-    },
-    {
-      "added_at": "2026-11-13 05:01:19",
-      "album": {
         "name": "H\u00d6LLE IM HERZ",
         "url": "https://open.spotify.com/album/7cig8YOq7vbKOK0nj6avi6"
       },
@@ -1863,6 +1847,22 @@
       "duration_ms": 150193,
       "name": "H\u00d6LLE IM HERZ",
       "url": "https://open.spotify.com/track/1HN3FURbRaojGtKpIt9kSN"
+    },
+    {
+      "added_at": "2026-11-13 05:01:19",
+      "album": {
+        "name": "Kann es sein\u2026 (dass Du dumm bist?)",
+        "url": "https://open.spotify.com/album/4bgZ38lWZNtjGNSrZWRStx"
+      },
+      "artists": [
+        {
+          "name": "Teknoclash",
+          "url": "https://open.spotify.com/artist/0Q900eSnku7mrRFfi1Eoyb"
+        }
+      ],
+      "duration_ms": 139500,
+      "name": "Kann es sein\u2026 (dass Du dumm bist?)",
+      "url": "https://open.spotify.com/track/1Zgcxf3HStFlE7i7vdNegw"
     },
     {
       "added_at": "2026-11-13 05:01:19",

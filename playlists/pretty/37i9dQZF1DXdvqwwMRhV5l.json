@@ -1,6 +1,6 @@
 {
   "description": "Allerbeste songs uit de 00's! Cover: Dinand Woesthoff (Kane)",
-  "num_followers": 75561,
+  "num_followers": 75572,
   "original_name": "00's Allerbeste",
   "owner": {
     "name": "Spotify",
@@ -239,22 +239,6 @@
     {
       "added_at": "2024-07-19 06:48:03",
       "album": {
-        "name": "Fever",
-        "url": "https://open.spotify.com/album/4WzTXHp8bVKkKNu3UQ2Fqu"
-      },
-      "artists": [
-        {
-          "name": "Kylie Minogue",
-          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
-        }
-      ],
-      "duration_ms": 230640,
-      "name": "Can't Get You out of My Head",
-      "url": "https://open.spotify.com/track/3E7ZwUMJFqpsDOJzEkBrQ7"
-    },
-    {
-      "added_at": "2024-07-19 06:48:03",
-      "album": {
         "name": "Justified",
         "url": "https://open.spotify.com/album/6QPkyl04rXwTGlGlcYaRoW"
       },
@@ -267,6 +251,22 @@
       "duration_ms": 267266,
       "name": "Rock Your Body",
       "url": "https://open.spotify.com/track/1AWQoqb9bSvzTjaLralEkT"
+    },
+    {
+      "added_at": "2024-07-19 06:48:03",
+      "album": {
+        "name": "Fever",
+        "url": "https://open.spotify.com/album/4WzTXHp8bVKkKNu3UQ2Fqu"
+      },
+      "artists": [
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "duration_ms": 230640,
+      "name": "Can't Get You out of My Head",
+      "url": "https://open.spotify.com/track/3E7ZwUMJFqpsDOJzEkBrQ7"
     },
     {
       "added_at": "2024-07-19 06:48:03",
@@ -1415,22 +1415,6 @@
     {
       "added_at": "2024-07-19 06:48:03",
       "album": {
-        "name": "Piece By Piece",
-        "url": "https://open.spotify.com/album/4BoYXQwGGdlxKEKXNZcxjJ"
-      },
-      "artists": [
-        {
-          "name": "Katie Melua",
-          "url": "https://open.spotify.com/artist/5uCXJWo3WoXgqv3T1RlAbh"
-        }
-      ],
-      "duration_ms": 195453,
-      "name": "Nine Million Bicycles",
-      "url": "https://open.spotify.com/track/258WCBHPsUHZvyBJcY2LCw"
-    },
-    {
-      "added_at": "2024-07-19 06:48:03",
-      "album": {
         "name": "Hallelujah",
         "url": "https://open.spotify.com/album/6gBHHYfOLj1FgZIqU3ujbr"
       },
@@ -1443,6 +1427,22 @@
       "duration_ms": 226360,
       "name": "Hallelujah",
       "url": "https://open.spotify.com/track/0m86OeKQHxdpygDPzGQUPK"
+    },
+    {
+      "added_at": "2024-07-19 06:48:03",
+      "album": {
+        "name": "Piece By Piece",
+        "url": "https://open.spotify.com/album/4BoYXQwGGdlxKEKXNZcxjJ"
+      },
+      "artists": [
+        {
+          "name": "Katie Melua",
+          "url": "https://open.spotify.com/artist/5uCXJWo3WoXgqv3T1RlAbh"
+        }
+      ],
+      "duration_ms": 195453,
+      "name": "Nine Million Bicycles",
+      "url": "https://open.spotify.com/track/258WCBHPsUHZvyBJcY2LCw"
     },
     {
       "added_at": "2024-07-19 06:48:03",
@@ -1639,22 +1639,18 @@
     {
       "added_at": "2024-07-19 06:48:03",
       "album": {
-        "name": "Remix Hits, Vol.1",
-        "url": "https://open.spotify.com/album/6W8E52skHCswgx7R4hfTgb"
+        "name": "Ocean Eyes",
+        "url": "https://open.spotify.com/album/5Afh5z6eTtJ62nfqpKZtGv"
       },
       "artists": [
         {
-          "name": "The Underdog Project",
-          "url": "https://open.spotify.com/artist/06XDzzi31mBGSsaAABTZLb"
-        },
-        {
-          "name": "Summermix",
-          "url": "https://open.spotify.com/artist/4u4Kde9i4PU3IeJpfAHpCx"
+          "name": "Owl City",
+          "url": "https://open.spotify.com/artist/07QEuhtrNmmZ0zEcqE9SF6"
         }
       ],
-      "duration_ms": 229880,
-      "name": "Summer Jam 2003 - Remix",
-      "url": "https://open.spotify.com/track/6eQQLxpKeoNqwT90zSD4Em"
+      "duration_ms": 228346,
+      "name": "Fireflies",
+      "url": "https://open.spotify.com/track/1mr3616BzLdhXfJmLmRsO8"
     }
   ],
   "unique_name": "00's Allerbeste",

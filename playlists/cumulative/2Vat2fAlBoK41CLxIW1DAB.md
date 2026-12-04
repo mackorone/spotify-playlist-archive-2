@@ -4,7 +4,7 @@
 
 > 
 
-1,225 songs - 3 day 4 hr 37 min
+1,230 songs - 3 day 5 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -103,6 +103,7 @@
 | [Basement Beer Pong](https://open.spotify.com/track/1ExKfwGeB1lIiLyz0iSRtG) | [S/ash66](https://open.spotify.com/artist/1xsscyfz0W3JGZSUmIqp68) | [Don't Trust Anyone Over 21](https://open.spotify.com/album/7yIX3meztExaI6ViFxAxg5) | 2:09 | 2026-09-11 |  |
 | [Bastards & Broken Things](https://open.spotify.com/track/11lSGvKG4iozYAVfM4vnD8) | [Valar Morghulis](https://open.spotify.com/artist/36ziR9uhd3p9xhOJ93zWqa) | [Bastards & Broken Things](https://open.spotify.com/album/2qJ04VblqiNdiYwzwEOOoW) | 4:26 | 2025-05-06 |  |
 | [Batteries Are Not Included](https://open.spotify.com/track/5Yvf4ahxBIsMkQ9PWjSpT8) | [WakeUpCall](https://open.spotify.com/artist/3Gcd8bWz8E9Kwmk0DgESve) | [Batteries Are Not Included](https://open.spotify.com/album/6ZuVQpTUoh1HIrftDoxiH8) | 3:31 | 2025-12-17 |  |
+| [Battle](https://open.spotify.com/track/6r9DBuFZpRfcJpGHbtuWw1) | [Sergey Rybytskyy](https://open.spotify.com/artist/0BTNYP2Ikj45blsUGoPEvQ) | [Battle](https://open.spotify.com/album/02Geg23ij40PTs2vVXtlnb) | 3:54 | 2026-12-03 |  |
 | [Be Fine](https://open.spotify.com/track/5P7QYmlOAGLbiThDsPYRCr) | [Uba Stephen](https://open.spotify.com/artist/4cRKxH1MPIUVbCcGpIbOZH) | [Americana On A Lagos Blue Rock](https://open.spotify.com/album/008Zi78Bpbq2bZvISxuLqw) | 3:21 | 2026-08-28 |  |
 | [Beatdown Bells](https://open.spotify.com/track/3cH4kgahHKmYLsniWHuE6H) | [No One Leaves](https://open.spotify.com/artist/1IqC2HBqkWcCCiclMwAA9I) | [Beatdown Bells](https://open.spotify.com/album/5oI8VQYCpiTDDEm6FUYk9W) | 2:05 | 2026-07-30 |  |
 | [Bebeğim](https://open.spotify.com/track/0UE1X4VimOchf2p37eE4uh) | [Evren Uğur](https://open.spotify.com/artist/2AZPixOsGHxuc0gqq3XOy4) | [Bebeğim](https://open.spotify.com/album/78VtGQ3K0YPQxKHXrFuAyh) | 3:11 | 2026-01-14 |  |
@@ -228,6 +229,7 @@
 | [Dark Forest](https://open.spotify.com/track/6VbCboaJYYjOXOBuFsK2QN) | [Becker](https://open.spotify.com/artist/1JBAK5V2WNlY6lFqztPcbh) | [Dark Forest](https://open.spotify.com/album/0ifQAWD02Axlof1r5uRaMb) | 3:52 | 2026-03-06 |  |
 | [Dark Horse](https://open.spotify.com/track/4jbmgIyjGoXjY01XxatOx6) | [Katy Perry](https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X), [Juicy J](https://open.spotify.com/artist/5gCRApTajqwbnHHPbr2Fpi) | [PRISM](https://open.spotify.com/album/3jB9yFDwRe3KhtGnHXJntk) | 3:35 | 2024-11-12 |  |
 | [Dark Match](https://open.spotify.com/track/5MB2LqLeo2TBMAo11yZhSx) | [Bartertown](https://open.spotify.com/artist/38qnXcLuvsv61loNVcXJvX) | [Fire on the Lighthouse](https://open.spotify.com/album/3aa1qVfJJNAQKW5yvCu1wL) | 4:42 | 2025-03-18 |  |
+| [Darkness Reigns](https://open.spotify.com/track/5NNSnDlWidpmWgku1cSETg) | [Nightsteel](https://open.spotify.com/artist/4cJK4pYCAC4UEAW78lAXzZ) | [Nightsteel](https://open.spotify.com/album/31AFZ2VKwlc2mTssd26sCP) | 5:16 | 2026-12-03 |  |
 | [Days of Cold Sleep](https://open.spotify.com/track/1jJ6Ig2seZGuEHrEgQTDi2) | [Tethra](https://open.spotify.com/artist/5BO4GJKBmoRm1Ejhl4ebUg) | [Withered Heart Standing](https://open.spotify.com/album/11SbvxXRPa8fGLffqrG8J5) | 7:12 | 2025-02-09 |  |
 | [Dead To Me](https://open.spotify.com/track/0P9XoT0xpvQUSU8PfkJ9Al) | [GATE49](https://open.spotify.com/artist/3H6d2Ium6kqak079Rg0LHG) | [Dead To Me](https://open.spotify.com/album/0naLIat48W6NkYybVCckCo) | 2:13 | 2025-06-30 |  |
 | [DEAD TO ME](https://open.spotify.com/track/3qMCxw1Ft0kwAlxd95U1m8) | [Stitched Up Heart](https://open.spotify.com/artist/4XG961Y3fzZF5k2gfpnaNt), [Geena Fontanella](https://open.spotify.com/artist/10wiqOOU6bWDY4TavxRO42), [Judge & Jury](https://open.spotify.com/artist/2p1FiOhFr2sED9OxKVNRbB) | [MEDUSA](https://open.spotify.com/album/4RQq7Irj68CN1uYQhO1qDC) | 3:16 | 2026-08-28 |  |
@@ -327,6 +329,7 @@
 | [Everything Going Well is a Bad Thing, Right?](https://open.spotify.com/track/5aiW08yblQAddo0F5Snn3O) | [All Systems Go](https://open.spotify.com/artist/3vUgiedsWyaAljWZL0MMCo) | [Everything Going Well is a Bad Thing, Right?](https://open.spotify.com/album/6bfqFc7um2xcUYApvma8KY) | 3:36 | 2025-12-03 |  |
 | [Exanimus](https://open.spotify.com/track/0LGv9X8OEccarwamolQaal) | [Marccon](https://open.spotify.com/artist/3Wjbb98nW9w8jQRsFqgqtE) | [Nihil](https://open.spotify.com/album/2QGlKLGVZXZe54Hp4Y82m3) | 7:16 | 2025-08-21 |  |
 | [F.A.F.O.](https://open.spotify.com/track/0lm3441aIq4fAsLAX4XKZC) | [AudioCide](https://open.spotify.com/artist/2a1Pi1SeB9Uvo5yKa2QPel) | [F.A.F.O.](https://open.spotify.com/album/4Ld62MMDrt8MlGQH8UJGXH) | 4:12 | 2026-09-11 |  |
+| [Factory of dreams](https://open.spotify.com/track/6DGR1UxomNwAd3vQTb143e) | [Existential \[T\]Error](https://open.spotify.com/artist/1vh75V9b1AibNe4uh1tPcc) | [Factory of dreams](https://open.spotify.com/album/6qyI3otcEoe7R2G3xJKkAo) | 4:08 | 2026-12-03 |  |
 | [Fade Away](https://open.spotify.com/track/0FhSbyG2YHlzXlczrRSkxZ) | [Andreas Gavlén](https://open.spotify.com/artist/3oyWiGnLb2la5YPtEZEeXL) | [Fade Away](https://open.spotify.com/album/5pn8fGISB7z9lPkm8NqsHO) | 4:25 | 2024-12-12 |  |
 | [Faith](https://open.spotify.com/track/5rxxCShjsfENHyTEFxm2LX) | [The Marica Frequency](https://open.spotify.com/artist/0s9He55onisVMQR4FVMWm0) | [Lifelike Figures](https://open.spotify.com/album/2eRVXNj2T29DPJqFsB7A7H) | 4:57 | 2026-06-28 |  |
 | [Fake](https://open.spotify.com/track/4fu0V8IkgHO8xLKPFUExj1) | [Slave To Sin](https://open.spotify.com/artist/7wj1eU7FmWZiBJqPziYtHl) | [Fake](https://open.spotify.com/album/7FmLwrCJbP0lOlXKMg2335) | 3:35 | 2025-01-15 |  |
@@ -386,6 +389,7 @@
 | [Give Me A Reason](https://open.spotify.com/track/3E9UwbONa8WkVloJAHNrvp) | [ALL I LIVE FOR](https://open.spotify.com/artist/0ctNWTAY952oN0bGaFZmkP) | [Into The Ether](https://open.spotify.com/album/6yUePvsSDBwDVQkaADWqPn) | 4:06 | 2025-12-03 |  |
 | [Give Me Everything \(feat\. Nayer\)](https://open.spotify.com/track/4QNpBfC0zvjKqPJcyqBy9W) | [Pitbull](https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg), [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Ne\-Yo](https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj), [Nayer](https://open.spotify.com/artist/1ruutHJcECI7cos2n5TqpO) | [Planet Pit \(Deluxe Version\)](https://open.spotify.com/album/4rG0MhkU6UojACJxkMHIXB) | 4:12 | 2024-11-02 |  |
 | [Given Up](https://open.spotify.com/track/2PcTQxer6wobPdt2k2UozL) | [Arsenic Kitchen](https://open.spotify.com/artist/5eQGqzkt479Fgnn4IJMJu1) | [Given Up](https://open.spotify.com/album/1woWviNayzJrOf29oocqfj) | 3:09 | 2025-07-17 |  |
+| [Gloomtown Radio](https://open.spotify.com/track/4XBM7CshRAdce0w8Pt87F6) | [Mystigma](https://open.spotify.com/artist/1tLkcRDALZXMqyf944I1Gg) | [Gloomtown Radio](https://open.spotify.com/album/4i4adA9lAjjuzmwrqRbO7b) | 4:53 | 2026-12-03 |  |
 | [Glum](https://open.spotify.com/track/23ZPR0lgoyjpw9aT1kplH6) | [Hiding from Humans](https://open.spotify.com/artist/6An6djnsnRfFEKVqnSr5B8) | [Radio](https://open.spotify.com/album/5EWounwm5DI4ypI4xAcZgH) | 3:30 | 2026-09-11 |  |
 | [GO, ASPES, GO!](https://open.spotify.com/track/1mpuTkfVafb22RRsbyVYqm) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb), [001 BEST](https://open.spotify.com/artist/6TRNSImrwuzqY01nZHXiSn) | [GO, ASPES, GO!](https://open.spotify.com/album/5v5VtoURQd0LyfEumtJwW9) | 2:13 | 2026-05-13 |  |
 | [God is Dead](https://open.spotify.com/track/3GTLWFpws1laRSWCp8IWv7) | [Reflection of Flesh](https://open.spotify.com/artist/0Rs07zaVCdgBdjxQQEBAOh) | [We Are Legion](https://open.spotify.com/album/0SkYNxbu2XwUkfdIy6Wyuc) | 4:31 | 2025-07-02 |  |
@@ -1006,6 +1010,7 @@
 | [The Beat](https://open.spotify.com/track/7kR63NcJAsBqC0ITzotuae) | [Baby and the Beats](https://open.spotify.com/artist/6lOkM52lTEtUVl4qgEHJ7Z), [Patrick Lariviere](https://open.spotify.com/artist/6lXXdIe3it2AbyrKZRTA6K), [cassandra crapanzano](https://open.spotify.com/artist/62gZVLpGJdCvax4D5zpMSJ), [Serge Barbuti](https://open.spotify.com/artist/5ss21U8im5Cu2kkShls1Wv) | [The Beat](https://open.spotify.com/album/0SGlHdLL1eF5cOYC6GRmLh) | 4:01 | 2025-11-12 |  |
 | [The Beginning Of The End](https://open.spotify.com/track/2fN6H4ncv3uYMG7mMEtbcA) | [Roses!Hands!](https://open.spotify.com/artist/2IIPLXX4gc8oKR37sOsa9o) | [MMXXII](https://open.spotify.com/album/6vRRH7PlhC05goJHMlpwGN) | 3:08 | 2026-01-14 |  |
 | [The Best I Ever Had](https://open.spotify.com/track/4kN0Ubypez9j3PwRsigim4) | [No Friends Left](https://open.spotify.com/artist/4SDEigdJCKwEnByUzQhgNj) | [The Best I Ever Had](https://open.spotify.com/album/1DoLpPzVKAP1rouoBVrgYU) | 4:05 | 2026-11-07 |  |
+| [The Blessed](https://open.spotify.com/track/7jAIaL8EcLSq8lkr7Z5iSd) | [Pair O'Dee's](https://open.spotify.com/artist/4R6q4HRD8s62hfWECwPKLG) | [The Blessed](https://open.spotify.com/album/60xYDXxn5TSY8qAMa28R2B) | 4:03 | 2026-12-03 |  |
 | [The blood can hear](https://open.spotify.com/track/4cXLR3kcDn42n21OF1ql8h) | [B.J Starink](https://open.spotify.com/artist/6tBJu6bwF9iKth36fU4QqB) | [The blood can hear](https://open.spotify.com/album/18rAOpUy3p90TvjSjqya3S) | 3:10 | 2026-02-19 |  |
 | [The Calling](https://open.spotify.com/track/04ApIeZH9OSfcTMZGcijZe) | [Virya](https://open.spotify.com/artist/6bbW0jOKAWJWm3h6CTWaAS) | [Echoes Of The Modern Mind](https://open.spotify.com/album/5dAAKIVnr96ILc9gxPnRzt) | 4:35 | 2025-11-27 |  |
 | [The Choice](https://open.spotify.com/track/3Wp48B6JhO3DJPg577OY5J) | [BAGHATUR](https://open.spotify.com/artist/6GjMrcC2XGoVW86Z0JBBY7) | [The Choice](https://open.spotify.com/album/7oDp11Qb1cOMyc7zZcIbmz) | 3:13 | 2025-05-15 |  |

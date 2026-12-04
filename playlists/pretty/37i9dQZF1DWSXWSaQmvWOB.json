@@ -1,12 +1,12 @@
 {
   "description": "New soul-infused music! Cover: Bruno Mars",
-  "num_followers": 824953,
+  "num_followers": 824998,
   "original_name": "Soul 'n' the City",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAC51cOGzU1/Cg846u1XXPczqk4ZO",
+  "snapshot_id": "AAAAALkPvnrsFigKOEErPTwGeTjfjmlz",
   "tracks": [
     {
       "added_at": "2026-11-23 15:39:04",
@@ -47,6 +47,22 @@
     {
       "added_at": "2026-11-23 15:39:04",
       "album": {
+        "name": "Legendary Love",
+        "url": "https://open.spotify.com/album/74ExA1UleSA3kSC0TyNObv"
+      },
+      "artists": [
+        {
+          "name": "Snoh Aalegra",
+          "url": "https://open.spotify.com/artist/1A9o3Ljt67pFZ89YtPPL5X"
+        }
+      ],
+      "duration_ms": 171813,
+      "name": "Supernova",
+      "url": "https://open.spotify.com/track/5UQPo4DofgIrrSZfliJYKR"
+    },
+    {
+      "added_at": "2026-11-23 15:39:04",
+      "album": {
         "name": "(Self) Therapy",
         "url": "https://open.spotify.com/album/3opDWtbpgQFHKnmfmgxyrU"
       },
@@ -83,22 +99,6 @@
       "duration_ms": 225419,
       "name": "Right Time",
       "url": "https://open.spotify.com/track/3X1a4hcEb7Tfek7dkoCtCU"
-    },
-    {
-      "added_at": "2026-11-23 15:39:04",
-      "album": {
-        "name": "Legendary Love",
-        "url": "https://open.spotify.com/album/74ExA1UleSA3kSC0TyNObv"
-      },
-      "artists": [
-        {
-          "name": "Snoh Aalegra",
-          "url": "https://open.spotify.com/artist/1A9o3Ljt67pFZ89YtPPL5X"
-        }
-      ],
-      "duration_ms": 171813,
-      "name": "Supernova",
-      "url": "https://open.spotify.com/track/5UQPo4DofgIrrSZfliJYKR"
     },
     {
       "added_at": "2026-11-23 15:39:04",

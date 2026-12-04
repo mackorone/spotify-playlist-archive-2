@@ -1,6 +1,6 @@
 {
   "description": "Lo nuevo y lo mejor en el estilo mariachi. Cover: Lucero, Majo Aguilar \ud83d\udcf8",
-  "num_followers": 368493,
+  "num_followers": 368499,
   "original_name": "Mariachi 2026",
   "owner": {
     "name": "Spotify",
@@ -363,18 +363,18 @@
     {
       "added_at": "2026-11-20 21:42:08",
       "album": {
-        "name": "Sabor A Ti",
-        "url": "https://open.spotify.com/album/0vlDCouQwOpSd2p299lUJ9"
+        "name": "La Perra",
+        "url": "https://open.spotify.com/album/7bsNQ0GpPPiP7mRvOGsCzw"
       },
       "artists": [
         {
-          "name": "Alex Fern\u00e1ndez",
-          "url": "https://open.spotify.com/artist/4Xwvz864z2uP3bwPcjKJjC"
+          "name": "Chuy Lizarraga y Su Banda Tierra Sinaloense",
+          "url": "https://open.spotify.com/artist/1DA8SLXtp8MMVpgaOWzMQr"
         }
       ],
-      "duration_ms": 159923,
-      "name": "Sabor A Ti",
-      "url": "https://open.spotify.com/track/5HQjTtE2s7SxaMI87WoPxH"
+      "duration_ms": 188640,
+      "name": "La Perra",
+      "url": "https://open.spotify.com/track/2l34uHM6mHVi6glzqRpk3y"
     },
     {
       "added_at": "2026-11-20 21:42:08",
@@ -395,6 +395,22 @@
     {
       "added_at": "2026-11-20 21:42:08",
       "album": {
+        "name": "Sabor A Ti",
+        "url": "https://open.spotify.com/album/0vlDCouQwOpSd2p299lUJ9"
+      },
+      "artists": [
+        {
+          "name": "Alex Fern\u00e1ndez",
+          "url": "https://open.spotify.com/artist/4Xwvz864z2uP3bwPcjKJjC"
+        }
+      ],
+      "duration_ms": 159923,
+      "name": "Sabor A Ti",
+      "url": "https://open.spotify.com/track/5HQjTtE2s7SxaMI87WoPxH"
+    },
+    {
+      "added_at": "2026-11-20 21:42:08",
+      "album": {
         "name": "AL ESTILO JALISCO",
         "url": "https://open.spotify.com/album/4tMqk85yHl5KPiXbDypOlc"
       },
@@ -411,22 +427,6 @@
     {
       "added_at": "2026-11-20 21:42:08",
       "album": {
-        "name": "La Perra",
-        "url": "https://open.spotify.com/album/7bsNQ0GpPPiP7mRvOGsCzw"
-      },
-      "artists": [
-        {
-          "name": "Chuy Lizarraga y Su Banda Tierra Sinaloense",
-          "url": "https://open.spotify.com/artist/1DA8SLXtp8MMVpgaOWzMQr"
-        }
-      ],
-      "duration_ms": 188640,
-      "name": "La Perra",
-      "url": "https://open.spotify.com/track/2l34uHM6mHVi6glzqRpk3y"
-    },
-    {
-      "added_at": "2026-11-20 21:42:08",
-      "album": {
         "name": "Se Me Olvid\u00f3 Otra Vez",
         "url": "https://open.spotify.com/album/6zxsZbK1XJBFpDx4QtJ2gt"
       },
@@ -439,22 +439,6 @@
       "duration_ms": 176741,
       "name": "Se Me Olvid\u00f3 Otra Vez",
       "url": "https://open.spotify.com/track/7vZFlThbbfmOqSPkgzGGC4"
-    },
-    {
-      "added_at": "2026-11-20 21:42:08",
-      "album": {
-        "name": "Voz De Mi Sangre",
-        "url": "https://open.spotify.com/album/5NHM9KspGB52hSxbsJSTfa"
-      },
-      "artists": [
-        {
-          "name": "Alex Fern\u00e1ndez",
-          "url": "https://open.spotify.com/artist/4Xwvz864z2uP3bwPcjKJjC"
-        }
-      ],
-      "duration_ms": 212615,
-      "name": "Me Declaro Culpable",
-      "url": "https://open.spotify.com/track/5pdJChOYdT3fbM3oCBWI0G"
     },
     {
       "added_at": "2026-11-20 21:42:08",
@@ -491,40 +475,8 @@
     {
       "added_at": "2026-11-20 21:42:08",
       "album": {
-        "name": "Se\u00f1ora",
-        "url": "https://open.spotify.com/album/2oyHnW61jWoGpPP28HbbpP"
-      },
-      "artists": [
-        {
-          "name": "Pipe Bueno",
-          "url": "https://open.spotify.com/artist/4RXxwBtdt6k1YNyyAyiOng"
-        }
-      ],
-      "duration_ms": 179892,
-      "name": "Se\u00f1ora",
-      "url": "https://open.spotify.com/track/06nwHtAD2U2k2YrE9xCrBh"
-    },
-    {
-      "added_at": "2026-11-20 21:42:08",
-      "album": {
-        "name": "Por Debajo De La Mesa",
-        "url": "https://open.spotify.com/album/5hGNkM9FmYIDSGvQElWcpR"
-      },
-      "artists": [
-        {
-          "name": "Majo Aguilar",
-          "url": "https://open.spotify.com/artist/77WEAaYIiO4SbK5IU9pWZP"
-        }
-      ],
-      "duration_ms": 184313,
-      "name": "Por Debajo De La Mesa",
-      "url": "https://open.spotify.com/track/3fkdu0ySrFF0Y3VAyyGPjL"
-    },
-    {
-      "added_at": "2026-11-20 21:42:08",
-      "album": {
-        "name": "Disculpe Usted",
-        "url": "https://open.spotify.com/album/4Sj3RVZse1XYxZnyGdK7f7"
+        "name": "Voz De Mi Sangre",
+        "url": "https://open.spotify.com/album/5NHM9KspGB52hSxbsJSTfa"
       },
       "artists": [
         {
@@ -532,9 +484,9 @@
           "url": "https://open.spotify.com/artist/4Xwvz864z2uP3bwPcjKJjC"
         }
       ],
-      "duration_ms": 185798,
-      "name": "Disculpe Usted",
-      "url": "https://open.spotify.com/track/79Fchr207sdYoIarAaJX7v"
+      "duration_ms": 212615,
+      "name": "Me Declaro Culpable",
+      "url": "https://open.spotify.com/track/5pdJChOYdT3fbM3oCBWI0G"
     },
     {
       "added_at": "2026-11-20 21:42:08",
@@ -551,6 +503,22 @@
       "duration_ms": 149569,
       "name": "\u2060Cuatro Caminos",
       "url": "https://open.spotify.com/track/1yVjUAt8Jn2ZCwXpWJ8Ohp"
+    },
+    {
+      "added_at": "2026-11-20 21:42:08",
+      "album": {
+        "name": "Por Debajo De La Mesa",
+        "url": "https://open.spotify.com/album/5hGNkM9FmYIDSGvQElWcpR"
+      },
+      "artists": [
+        {
+          "name": "Majo Aguilar",
+          "url": "https://open.spotify.com/artist/77WEAaYIiO4SbK5IU9pWZP"
+        }
+      ],
+      "duration_ms": 184313,
+      "name": "Por Debajo De La Mesa",
+      "url": "https://open.spotify.com/track/3fkdu0ySrFF0Y3VAyyGPjL"
     },
     {
       "added_at": "2026-11-20 21:42:08",
@@ -587,6 +555,38 @@
       "duration_ms": 174133,
       "name": "Malagradecido",
       "url": "https://open.spotify.com/track/09GKeaFkvYFasYLWC0S0Fm"
+    },
+    {
+      "added_at": "2026-11-20 21:42:08",
+      "album": {
+        "name": "Disculpe Usted",
+        "url": "https://open.spotify.com/album/4Sj3RVZse1XYxZnyGdK7f7"
+      },
+      "artists": [
+        {
+          "name": "Alex Fern\u00e1ndez",
+          "url": "https://open.spotify.com/artist/4Xwvz864z2uP3bwPcjKJjC"
+        }
+      ],
+      "duration_ms": 185798,
+      "name": "Disculpe Usted",
+      "url": "https://open.spotify.com/track/79Fchr207sdYoIarAaJX7v"
+    },
+    {
+      "added_at": "2026-11-20 21:42:08",
+      "album": {
+        "name": "Se\u00f1ora",
+        "url": "https://open.spotify.com/album/2oyHnW61jWoGpPP28HbbpP"
+      },
+      "artists": [
+        {
+          "name": "Pipe Bueno",
+          "url": "https://open.spotify.com/artist/4RXxwBtdt6k1YNyyAyiOng"
+        }
+      ],
+      "duration_ms": 179892,
+      "name": "Se\u00f1ora",
+      "url": "https://open.spotify.com/track/06nwHtAD2U2k2YrE9xCrBh"
     },
     {
       "added_at": "2026-11-20 21:42:08",
@@ -659,22 +659,6 @@
     {
       "added_at": "2026-11-20 21:42:08",
       "album": {
-        "name": "Segunda Opci\u00f3n",
-        "url": "https://open.spotify.com/album/3Y5wuyGo040iGF41w8Az6t"
-      },
-      "artists": [
-        {
-          "name": "Alex Fern\u00e1ndez",
-          "url": "https://open.spotify.com/artist/4Xwvz864z2uP3bwPcjKJjC"
-        }
-      ],
-      "duration_ms": 209942,
-      "name": "Segunda Opci\u00f3n",
-      "url": "https://open.spotify.com/track/0x4XZXxwOmAsbMCuAnIqpN"
-    },
-    {
-      "added_at": "2026-11-20 21:42:08",
-      "album": {
         "name": "Cas\u00ed 16",
         "url": "https://open.spotify.com/album/1RTYkT9Z40oP1lASdKEGhB"
       },
@@ -687,6 +671,22 @@
       "duration_ms": 192928,
       "name": "Cas\u00ed 16",
       "url": "https://open.spotify.com/track/1HnlNGgq9Y0tRJdh1jqz8i"
+    },
+    {
+      "added_at": "2026-11-20 21:42:08",
+      "album": {
+        "name": "Segunda Opci\u00f3n",
+        "url": "https://open.spotify.com/album/3Y5wuyGo040iGF41w8Az6t"
+      },
+      "artists": [
+        {
+          "name": "Alex Fern\u00e1ndez",
+          "url": "https://open.spotify.com/artist/4Xwvz864z2uP3bwPcjKJjC"
+        }
+      ],
+      "duration_ms": 209942,
+      "name": "Segunda Opci\u00f3n",
+      "url": "https://open.spotify.com/track/0x4XZXxwOmAsbMCuAnIqpN"
     },
     {
       "added_at": "2026-11-20 21:42:08",
@@ -739,22 +739,6 @@
     {
       "added_at": "2026-11-20 21:42:08",
       "album": {
-        "name": "Vives En M\u00ed",
-        "url": "https://open.spotify.com/album/1vQADX1pnQEI17CjpAe5UQ"
-      },
-      "artists": [
-        {
-          "name": "Alex Fern\u00e1ndez",
-          "url": "https://open.spotify.com/artist/4Xwvz864z2uP3bwPcjKJjC"
-        }
-      ],
-      "duration_ms": 210471,
-      "name": "Vives En M\u00ed",
-      "url": "https://open.spotify.com/track/5wWtNPiu1pd9jzdJ7MJqMm"
-    },
-    {
-      "added_at": "2026-11-20 21:42:08",
-      "album": {
         "name": "MIL RAZONES",
         "url": "https://open.spotify.com/album/6iYxOAcJG12yCBuNrNY27x"
       },
@@ -767,6 +751,22 @@
       "duration_ms": 176597,
       "name": "MIL RAZONES",
       "url": "https://open.spotify.com/track/2Wa2x4jWNGIyWWSc1vg0oa"
+    },
+    {
+      "added_at": "2026-11-20 21:42:08",
+      "album": {
+        "name": "Vives En M\u00ed",
+        "url": "https://open.spotify.com/album/1vQADX1pnQEI17CjpAe5UQ"
+      },
+      "artists": [
+        {
+          "name": "Alex Fern\u00e1ndez",
+          "url": "https://open.spotify.com/artist/4Xwvz864z2uP3bwPcjKJjC"
+        }
+      ],
+      "duration_ms": 210471,
+      "name": "Vives En M\u00ed",
+      "url": "https://open.spotify.com/track/5wWtNPiu1pd9jzdJ7MJqMm"
     },
     {
       "added_at": "2026-11-20 21:42:08",
@@ -787,6 +787,22 @@
     {
       "added_at": "2026-11-20 21:42:08",
       "album": {
+        "name": "Cielito Lindo (Live)",
+        "url": "https://open.spotify.com/album/1rxc2o8hqZEomeDpS7yD9B"
+      },
+      "artists": [
+        {
+          "name": "\u00c1ngela Aguilar",
+          "url": "https://open.spotify.com/artist/3abT87tqQ4Q5PA5nw6CYyH"
+        }
+      ],
+      "duration_ms": 206043,
+      "name": "Cielito Lindo - Live",
+      "url": "https://open.spotify.com/track/10pbth84T3pKmAwb6Pn9kU"
+    },
+    {
+      "added_at": "2026-11-20 21:42:08",
+      "album": {
         "name": "Culpa M\u00eda+ El Mimoso Luis Antonio L\u00f3pez",
         "url": "https://open.spotify.com/album/3WYhM3JvuFDIkGRVxP4HL3"
       },
@@ -803,22 +819,6 @@
       "duration_ms": 190384,
       "name": "Culpa M\u00eda",
       "url": "https://open.spotify.com/track/3g6rZd5OcdxsVgYbTDkJv2"
-    },
-    {
-      "added_at": "2026-11-20 21:42:08",
-      "album": {
-        "name": "Cielito Lindo (Live)",
-        "url": "https://open.spotify.com/album/1rxc2o8hqZEomeDpS7yD9B"
-      },
-      "artists": [
-        {
-          "name": "\u00c1ngela Aguilar",
-          "url": "https://open.spotify.com/artist/3abT87tqQ4Q5PA5nw6CYyH"
-        }
-      ],
-      "duration_ms": 206043,
-      "name": "Cielito Lindo - Live",
-      "url": "https://open.spotify.com/track/10pbth84T3pKmAwb6Pn9kU"
     },
     {
       "added_at": "2026-11-20 21:42:08",
@@ -1027,22 +1027,6 @@
     {
       "added_at": "2026-11-20 21:42:08",
       "album": {
-        "name": "Jalisco",
-        "url": "https://open.spotify.com/album/1r0B4vJsMJZO9Px4T76h8f"
-      },
-      "artists": [
-        {
-          "name": "Alberto Vazquez",
-          "url": "https://open.spotify.com/artist/3vYC7LFneIpmJRSgrYy6dc"
-        }
-      ],
-      "duration_ms": 208266,
-      "name": "Cuando Ya No Me Quieras",
-      "url": "https://open.spotify.com/track/1iY4NtSxVzsjZzA9mMsoqS"
-    },
-    {
-      "added_at": "2026-11-20 21:42:08",
-      "album": {
         "name": "Ahora Si Quieres Querer",
         "url": "https://open.spotify.com/album/3aIjThnbR5oNGF5D4NTC4n"
       },
@@ -1071,6 +1055,22 @@
       "duration_ms": 168238,
       "name": "Angelito Sin Alas",
       "url": "https://open.spotify.com/track/3qSXwUNvSMFAfmrs1m4FIp"
+    },
+    {
+      "added_at": "2026-11-20 21:42:08",
+      "album": {
+        "name": "Jalisco",
+        "url": "https://open.spotify.com/album/1r0B4vJsMJZO9Px4T76h8f"
+      },
+      "artists": [
+        {
+          "name": "Alberto Vazquez",
+          "url": "https://open.spotify.com/artist/3vYC7LFneIpmJRSgrYy6dc"
+        }
+      ],
+      "duration_ms": 208266,
+      "name": "Cuando Ya No Me Quieras",
+      "url": "https://open.spotify.com/track/1iY4NtSxVzsjZzA9mMsoqS"
     },
     {
       "added_at": "2026-11-20 21:42:08",
@@ -1187,22 +1187,6 @@
     {
       "added_at": "2026-11-20 21:42:08",
       "album": {
-        "name": "Recu\u00e9rdame",
-        "url": "https://open.spotify.com/album/3GoCeYeJL0fnHHoPlKWpsQ"
-      },
-      "artists": [
-        {
-          "name": "Mariachi Sol De Mexico De Jose Hernandez",
-          "url": "https://open.spotify.com/artist/0MnQvecFg1VbNkiFcPnsaG"
-        }
-      ],
-      "duration_ms": 242697,
-      "name": "La Calaca",
-      "url": "https://open.spotify.com/track/3sVruZT0twZzmcz2SrgN6V"
-    },
-    {
-      "added_at": "2026-11-20 21:42:08",
-      "album": {
         "name": "Pagar\u00e9 Condena",
         "url": "https://open.spotify.com/album/4rEta5YoGKqAas5frnNZJS"
       },
@@ -1215,6 +1199,22 @@
       "duration_ms": 164960,
       "name": "Pagar\u00e9 Condena",
       "url": "https://open.spotify.com/track/7j1MTMjDWlbyzanmsoeLTW"
+    },
+    {
+      "added_at": "2026-11-20 21:42:08",
+      "album": {
+        "name": "Recu\u00e9rdame",
+        "url": "https://open.spotify.com/album/3GoCeYeJL0fnHHoPlKWpsQ"
+      },
+      "artists": [
+        {
+          "name": "Mariachi Sol De Mexico De Jose Hernandez",
+          "url": "https://open.spotify.com/artist/0MnQvecFg1VbNkiFcPnsaG"
+        }
+      ],
+      "duration_ms": 242697,
+      "name": "La Calaca",
+      "url": "https://open.spotify.com/track/3sVruZT0twZzmcz2SrgN6V"
     },
     {
       "added_at": "2026-11-20 21:42:08",

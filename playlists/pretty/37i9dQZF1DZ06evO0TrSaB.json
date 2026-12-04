@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 326,
+  "num_followers": 330,
   "original_name": "This Is Jai'Len Josey",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awy8gAAAAAAfFdH8SMfLg9bM2UJKJZSO",
+  "snapshot_id": "aw4OAAAAAACLcuNAe7rgvXQJi5jPJiVa",
   "tracks": [
     {
       "added_at": null,
@@ -163,6 +163,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Conversations From A Payphone",
+        "url": "https://open.spotify.com/album/0T4Z5y6addAX9snpSlDNr7"
+      },
+      "artists": [
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 280495,
+      "name": "Playground",
+      "url": "https://open.spotify.com/track/1perwA1K2XAy6wSRzrVW7Q"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "HunnyMoon Mountain",
         "url": "https://open.spotify.com/album/2rVpyULucip4FgLYR2rw26"
       },
@@ -179,22 +195,6 @@
       "duration_ms": 276322,
       "name": "Painting The Stars - feat. Jai\u2019Len Josey",
       "url": "https://open.spotify.com/track/1f3eqj3tjdUMi3JYyMEhMZ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Conversations From A Payphone",
-        "url": "https://open.spotify.com/album/0T4Z5y6addAX9snpSlDNr7"
-      },
-      "artists": [
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 280495,
-      "name": "Playground",
-      "url": "https://open.spotify.com/track/1perwA1K2XAy6wSRzrVW7Q"
     },
     {
       "added_at": null,

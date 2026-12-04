@@ -3337,6 +3337,24 @@
     },
     {
       "album": {
+        "name": "Ooh La Luxe",
+        "url": "https://open.spotify.com/album/4FixsL1HhupnVDMqOTfX0P"
+      },
+      "artists": [
+        {
+          "name": "Guster",
+          "url": "https://open.spotify.com/artist/34XlPCFfB4vT7P1ekWq9Jc"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226866,
+      "name": "It's Wild",
+      "url": "https://open.spotify.com/track/16Riqjvs0Cl0bllXTTTnYU"
+    },
+    {
+      "album": {
         "name": "Jesus Christ & Country Clubs",
         "url": "https://open.spotify.com/album/17myOP7pQ31MueJ66ru1UE"
       },

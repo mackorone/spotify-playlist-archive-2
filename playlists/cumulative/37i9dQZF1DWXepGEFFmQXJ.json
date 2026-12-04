@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-02",
-  "description": "The cream of today's country crop. Cover: James Johnston",
+  "description": "The cream of today's country crop. Cover: Tyler Hubbard",
   "name": "Fresh Country",
   "tracks": [
     {
@@ -4387,6 +4387,24 @@
     },
     {
       "album": {
+        "name": "Coming Home",
+        "url": "https://open.spotify.com/album/1g2hOSHkqRsve1Dyn57I4a"
+      },
+      "artists": [
+        {
+          "name": "The Jack Wharff Band",
+          "url": "https://open.spotify.com/artist/7Hw6prEoT6M58ChR8A1Rlz"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167746,
+      "name": "Coming Home",
+      "url": "https://open.spotify.com/track/2lKwW267UQ3pigwNd6dC23"
+    },
+    {
+      "album": {
         "name": "Coming Home To You (Bigger Houses)",
         "url": "https://open.spotify.com/album/2ZAkNuDxQ6nqU70U7FShFl"
       },
@@ -6986,7 +7004,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 193120,
       "name": "Farmland",
       "url": "https://open.spotify.com/track/4w3iBFtBz7fIAItnGVpn1g"
@@ -9598,7 +9616,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 243129,
       "name": "Hell Or Highwater",
       "url": "https://open.spotify.com/track/0vXToEUE9g0AqSm1BSVyQV"
@@ -15742,7 +15760,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 202819,
       "name": "Nowhere Bound",
       "url": "https://open.spotify.com/track/0WvGHCpwn8nqHYJK7kzG8z"
@@ -19842,6 +19860,24 @@
       "duration_ms": 172491,
       "name": "Songs About Us",
       "url": "https://open.spotify.com/track/7Mt9l5xWp9u5eP0KOfF7Ss"
+    },
+    {
+      "album": {
+        "name": "Made You Look",
+        "url": "https://open.spotify.com/album/3iy9oLOppchWLZ6SqNTqvW"
+      },
+      "artists": [
+        {
+          "name": "Hudson Westbrook",
+          "url": "https://open.spotify.com/artist/0C4gtx1iHMfuaQ73GKWvtZ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207123,
+      "name": "Sore Eyes",
+      "url": "https://open.spotify.com/track/4Xf6ROMykMi0X8MnwXHIs3"
     },
     {
       "album": {
@@ -24038,6 +24074,24 @@
       "duration_ms": 176366,
       "name": "WHERE YOU BEEN",
       "url": "https://open.spotify.com/track/26kFs0e2PJjeJQDJeljHnt"
+    },
+    {
+      "album": {
+        "name": "Whiplash",
+        "url": "https://open.spotify.com/album/4i1PbRC3VhmqiQbAbfoMaa"
+      },
+      "artists": [
+        {
+          "name": "Thelma & James",
+          "url": "https://open.spotify.com/artist/60WW5HfHRijpxoTRlaU8BE"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187054,
+      "name": "Whiplash",
+      "url": "https://open.spotify.com/track/7o4boEkeyoQWvBQrJwMl04"
     },
     {
       "album": {

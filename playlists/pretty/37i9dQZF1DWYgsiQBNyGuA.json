@@ -1,6 +1,6 @@
 {
   "description": "Soul to brighten up your day. Cover: NAO",
-  "num_followers": 1006090,
+  "num_followers": 1006067,
   "original_name": "Soulful Day",
   "owner": {
     "name": "Spotify",
@@ -1637,6 +1637,22 @@
       "url": "https://open.spotify.com/track/2Ph4qrjAKjD3qDu7z5znjF"
     },
     {
+      "added_at": "2025-02-21 07:15:25",
+      "album": {
+        "name": "Jupiter",
+        "url": "https://open.spotify.com/album/66HcLnKvY2NUrUta3OduYH"
+      },
+      "artists": [
+        {
+          "name": "Nao",
+          "url": "https://open.spotify.com/artist/7aFTOGFDEqDtJUCziLVsVC"
+        }
+      ],
+      "duration_ms": 185603,
+      "name": "Elevate",
+      "url": "https://open.spotify.com/track/3nHgOnUhWqLoc5OPUjvDqi"
+    },
+    {
       "added_at": "2024-08-30 05:32:52",
       "album": {
         "name": "Beautiful Pain",
@@ -1671,22 +1687,6 @@
       "duration_ms": 382508,
       "name": "Just Can't Wait",
       "url": "https://open.spotify.com/track/3aWWdmdsBva7kiOnacL4tf"
-    },
-    {
-      "added_at": "2025-02-21 07:15:25",
-      "album": {
-        "name": "Jupiter",
-        "url": "https://open.spotify.com/album/66HcLnKvY2NUrUta3OduYH"
-      },
-      "artists": [
-        {
-          "name": "Nao",
-          "url": "https://open.spotify.com/artist/7aFTOGFDEqDtJUCziLVsVC"
-        }
-      ],
-      "duration_ms": 185603,
-      "name": "Elevate",
-      "url": "https://open.spotify.com/track/3nHgOnUhWqLoc5OPUjvDqi"
     }
   ],
   "unique_name": "Soulful Day",

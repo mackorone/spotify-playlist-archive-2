@@ -8169,6 +8169,24 @@
     },
     {
       "album": {
+        "name": "control",
+        "url": "https://open.spotify.com/album/42pkXP2QLLTMvekBMIEsr1"
+      },
+      "artists": [
+        {
+          "name": "CXSMPX",
+          "url": "https://open.spotify.com/artist/5Oqwobm3opos4qxXF5jLhA"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220875,
+      "name": "control",
+      "url": "https://open.spotify.com/track/1n0fRRT5vuSHi7yLg0fcdg"
+    },
+    {
+      "album": {
         "name": "Control",
         "url": "https://open.spotify.com/album/3WEPzTQTjVJSCVv0lKEKq0"
       },

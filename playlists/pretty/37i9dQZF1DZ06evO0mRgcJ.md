@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0mRgcJ.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 811 likes - 50 songs - 2 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 812 likes - 50 songs - 2 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,8 +14,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0mRgcJ.md) - [plain]
 | 4 | [Aqui Sigo Cheveriando](https://open.spotify.com/track/6nHBqyIy3NhKzU9D6Wu2rX) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Legion Del Corrido](https://open.spotify.com/album/0r9jqZqqorVlus4zZLTiO7) | 2:49 |
 | 5 | [Cerveza Al Aire](https://open.spotify.com/track/0lclNVJgbfNZDdwIwkAZbO) | [Los Farmerz](https://open.spotify.com/artist/5aZppZ1lCv3Y09RuunlN1a), [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Cerveza Al Aire](https://open.spotify.com/album/1zrNUiT3MeXWxOIHhbW5kQ) | 3:51 |
 | 6 | [Quién Será](https://open.spotify.com/track/68SU3twVPfkMalr5jko3Yk) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Quién Será](https://open.spotify.com/album/2wbUWdOCXxdxycsqRZId6f) | 4:02 |
-| 7 | [ERA Mi destino](https://open.spotify.com/track/0HqqGn94ykvvsy3Qn4vQln) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [ERA Mi destino](https://open.spotify.com/album/2euxkkWCWtxfuvbCLbwByP) | 4:12 |
-| 8 | [Y Se Logro](https://open.spotify.com/track/2c6kUOPQfCjVWcC9FctYNF) | [Kompa Marley](https://open.spotify.com/artist/1mBO23E1cp3ltS0Idp7aea), [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Y Se Logro](https://open.spotify.com/album/3SFVEshPdEFhSQOb1Wd84t) | 2:27 |
+| 7 | [Y Se Logro](https://open.spotify.com/track/2c6kUOPQfCjVWcC9FctYNF) | [Kompa Marley](https://open.spotify.com/artist/1mBO23E1cp3ltS0Idp7aea), [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Y Se Logro](https://open.spotify.com/album/3SFVEshPdEFhSQOb1Wd84t) | 2:27 |
+| 8 | [ERA Mi destino](https://open.spotify.com/track/0HqqGn94ykvvsy3Qn4vQln) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [ERA Mi destino](https://open.spotify.com/album/2euxkkWCWtxfuvbCLbwByP) | 4:12 |
 | 9 | [Mr\. Seal the Deal](https://open.spotify.com/track/0HIIT1vaPTt5CuYZ74sonO) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Mr\. Seal the Deal](https://open.spotify.com/album/0onvZ8hmwRKN7NgwmHVuPH) | 4:30 |
 | 10 | [EL NIÑO FAME](https://open.spotify.com/track/0qbKFZVCMIZ9LWyOEVTeeP) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [CORRIDOS UNDERGROUND \(Vol\. 4\)](https://open.spotify.com/album/2Nqb3yTWqrq8IJ5hPMn9UY) | 2:38 |
 | 11 | [Gato Del Infierno](https://open.spotify.com/track/1u5qaB4m4tA5iN6qPFKpGt) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9), [Kompa Marley](https://open.spotify.com/artist/1mBO23E1cp3ltS0Idp7aea) | [Gato Del Infierno](https://open.spotify.com/album/32lMPL2qsmUvNMZA0rYFdl) | 2:49 |
@@ -52,11 +52,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0mRgcJ.md) - [plain]
 | 42 | [Mr\. Make It Happen](https://open.spotify.com/track/4Dyht9NcFwLHZG1uxUmWnI) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Mr\. Make It Happen](https://open.spotify.com/album/4CwKfeFdH5rzGirruzHGOv) | 3:48 |
 | 43 | [Johnny Boy \(feat\. Los Nuevos Ilegales & La Decima Banda\)](https://open.spotify.com/track/4APetySIwtHz0sUdBcwsNw) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9), [La Decima Banda](https://open.spotify.com/artist/1C2CCqiE3rxq2H4ErMzz9U), [Los Nuevos Ilegales](https://open.spotify.com/artist/0dAcy3ayJIW98jdHTacqac) | [Johnny Boy \(feat\. Los Nuevos Ilegales & La Decima Banda\)](https://open.spotify.com/album/7MgODVOyJPFXuThp6bivKL) | 2:37 |
 | 44 | [Bien Pilas \- En Vivo](https://open.spotify.com/track/5ZqOPZHB23bTEh0Q0p3Qii) | [Alex Favela](https://open.spotify.com/artist/5TcnuUD5MHBfd1cO4kweWD), [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Bien Pilas \(En Vivo\)](https://open.spotify.com/album/01XwB5pr3dKiLgahNUSvLg) | 1:58 |
-| 45 | [El Burro \(En Vivo\)](https://open.spotify.com/track/4PeRWR5tReFefm2qCyNpX9) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Corridos Underground Desde Culiacan Sin \(En Vivo\)](https://open.spotify.com/album/0h0VNlor4eGbnLPC71mRdp) | 2:49 |
+| 45 | [En Uno al 7 \(En Vivo\)](https://open.spotify.com/track/0MDB6Pst3BtDbp0rk7uiWs) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Corridos Underground Desde Culiacan Sin \(En Vivo\)](https://open.spotify.com/album/0h0VNlor4eGbnLPC71mRdp) | 3:06 |
 | 46 | [Uno Nueve](https://open.spotify.com/track/6iAlYAuGyh73zwIj35gula) | [Grupo Elexion](https://open.spotify.com/artist/5JQFHFB2VCcven5RfSH1d7), [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Uno Nueve](https://open.spotify.com/album/1EkygNp1Nv1WYx63blh8tg) | 3:36 |
 | 47 | [Todo a la Sorda](https://open.spotify.com/track/0owjn0WHFxKKFcUjS4Cd2L) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9), [Clave 602](https://open.spotify.com/artist/7lpQI8bhkynzTuFUPsLPUS) | [Todo a la Sorda](https://open.spotify.com/album/3ByNTbZMgtQCZF4pzUVvwa) | 3:17 |
 | 48 | [Aquí No Se Espanten](https://open.spotify.com/track/68aNWmJxy1nlAhxclCg53F) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9), [Thomas Perez](https://open.spotify.com/artist/2EdC50BoBfEMqEFUncN9F4) | [Aquí No Se Espanten](https://open.spotify.com/album/6BczdtPtn0MIwchBO5Zttb) | 3:48 |
-| 49 | [En Uno al 7 \(En Vivo\)](https://open.spotify.com/track/0MDB6Pst3BtDbp0rk7uiWs) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Corridos Underground Desde Culiacan Sin \(En Vivo\)](https://open.spotify.com/album/0h0VNlor4eGbnLPC71mRdp) | 3:06 |
+| 49 | [El Burro \(En Vivo\)](https://open.spotify.com/track/4PeRWR5tReFefm2qCyNpX9) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Corridos Underground Desde Culiacan Sin \(En Vivo\)](https://open.spotify.com/album/0h0VNlor4eGbnLPC71mRdp) | 2:49 |
 | 50 | [Jueves 10](https://open.spotify.com/track/5dcAGr47scJTq3xO7t15f8) | [Los Desvelados](https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9) | [Jueves 10 \- EP](https://open.spotify.com/album/45q42PqoUrX4apu9SMFISp) | 4:02 |
 
-Snapshot ID: `awy8gAAAAABEWppsaTLA0QcBh5OlU5yh`
+Snapshot ID: `aw4OAAAAAADKYGyQfcJmb45DbozeHU+X`

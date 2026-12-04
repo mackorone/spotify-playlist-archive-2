@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFM8W7LTsCrZx.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/5aLMfjiruumRxGGkZpYdTQ">Ben \(of Waterboutus\)</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 108 likes - 146 songs - 5 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 110 likes - 146 songs - 5 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -63,8 +63,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFM8W7LTsCrZx.md) - [plain]
 | 53 | [Water Freestyle](https://open.spotify.com/track/75CfQ5KmvgV3WsJ8dFOHwJ) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Say Less \(Bonus\)](https://open.spotify.com/album/14S5zqF3K8R0XX15aKEXoV) | 3:27 |
 | 54 | [Tage die uns brechen](https://open.spotify.com/track/4A6FX1XiK7tD48Omknk2Bs) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Bossbaby Tape](https://open.spotify.com/album/5GWhPUtYOpjZo28JNQaFzq) | 3:16 |
 | 55 | [Nebel](https://open.spotify.com/track/5qpsr6fAJd12dd1TsCofZl) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Ich wünschte, es würd' mich kümmern](https://open.spotify.com/album/0N5tvHsq4LEOH7snMpeRbW) | 1:23 |
-| 56 | [Strasse brennt](https://open.spotify.com/track/5JFLVMxSuepBp8O4oL8nHj) | [Gzuz](https://open.spotify.com/artist/5eioJDe26lOqkAMbuhzZYs), [Sa4](https://open.spotify.com/artist/5qZLYtTL3ldN6Uw7OXHESR) | [SCHERBENHAUS](https://open.spotify.com/album/6NmkkyoVSFlXVCHEoT8I7M) | 3:05 |
-| 57 | [Moneyfeen](https://open.spotify.com/track/0AuQf2tbJaP5gNw6xVUtc0) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moneyfeen](https://open.spotify.com/album/2h0BSzn8CrAUCYENsGpbFI) | 2:39 |
+| 56 | [Moneyfeen](https://open.spotify.com/track/0AuQf2tbJaP5gNw6xVUtc0) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moneyfeen](https://open.spotify.com/album/2h0BSzn8CrAUCYENsGpbFI) | 2:39 |
+| 57 | [Strasse brennt](https://open.spotify.com/track/5JFLVMxSuepBp8O4oL8nHj) | [Gzuz](https://open.spotify.com/artist/5eioJDe26lOqkAMbuhzZYs), [Sa4](https://open.spotify.com/artist/5qZLYtTL3ldN6Uw7OXHESR) | [SCHERBENHAUS](https://open.spotify.com/album/6NmkkyoVSFlXVCHEoT8I7M) | 3:05 |
 | 58 | [ROLLING LOUD](https://open.spotify.com/track/459vC3MIlA0fxybzgnsmxO) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [Lelosa](https://open.spotify.com/artist/0RHTQm9f0cO7uay999YTiW) | [ROLLING LOUD](https://open.spotify.com/album/3hYzftzzaINi005lS6mpG6) | 2:46 |
 | 59 | [Du](https://open.spotify.com/track/26ofPvyl0PjSGiU6FiP4fs) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [traence](https://open.spotify.com/album/3Oxkc0e9D6eTJUL4e1yiEE) | 3:19 |
 | 60 | [ECHTE LOVE](https://open.spotify.com/track/3F4WrtfP3UMC43bVPUDlMi) | [t\-low](https://open.spotify.com/artist/3tQzzidoPfVifoURnDfgmD) | [ECHTE LOVE](https://open.spotify.com/album/7r2f85yuFrRSwLcWCW0Pb5) | 3:14 |
@@ -104,15 +104,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFM8W7LTsCrZx.md) - [plain]
 | 94 | [STOP](https://open.spotify.com/track/10wN7VGTQH6EyFTtc6Jquk) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [DONT TRY THIS AT HOME](https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE) | 2:05 |
 | 95 | [fast schon frei](https://open.spotify.com/track/6MYE0gOvIj9PjJHdsCgRBw) | [Trettmann](https://open.spotify.com/artist/6QzzeKV0VcnT2vJMYDPuL4), [Lolito](https://open.spotify.com/artist/76LT1zhDz5oUDEwc8RQmBm) | [fast schon frei](https://open.spotify.com/album/4PXceGxLxyso7XLQw2oB3h) | 3:29 |
 | 96 | [ECONOMY](https://open.spotify.com/track/744E5g7AfGI5BUEqqPwFuF) | [makko](https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt) | [IM GLASHAUS MIT SCHEINEN WERFEN](https://open.spotify.com/album/3dRCzJDuGz31Br2sHSnHAb) | 2:02 |
-| 97 | [Song 2](https://open.spotify.com/track/6xEa5BXEjrJrJoztiYNnCs) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 2:20 |
-| 98 | [Motte](https://open.spotify.com/track/2GMODpP7Gm5vI1upzdRnCz) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 3:17 |
+| 97 | [Motte](https://open.spotify.com/track/2GMODpP7Gm5vI1upzdRnCz) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 3:17 |
+| 98 | [Song 2](https://open.spotify.com/track/6xEa5BXEjrJrJoztiYNnCs) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 2:20 |
 | 99 | [WHY](https://open.spotify.com/track/72tfgwu0AurwnMyhpxOK4c) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:20 |
 | 100 | [GRILL ROYAL](https://open.spotify.com/track/7jJR5j9jZd8ELDph3B26gT) | [t\-low](https://open.spotify.com/artist/3tQzzidoPfVifoURnDfgmD) | [EVERYTHINGS PURPLE 3](https://open.spotify.com/album/5rtzdLY5wUHxFoNscDt3Ih) | 2:15 |
 | 101 | [FRONTPAGE](https://open.spotify.com/track/7fb3D6aVEIU6P5L6J8oUxQ) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [idolinjo](https://open.spotify.com/artist/7slJ8mgbVwvyPEzQMJ5qYO) | [DONT TRY THIS AT HOME](https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE) | 2:55 |
 | 102 | [Kein Student](https://open.spotify.com/track/1TMz6AxsBdXni4dnPiDn0S) | [Lugatti & 9ine](https://open.spotify.com/artist/4eZg2h2Qez5XuD6PQAqGie) | [Bis Hierher](https://open.spotify.com/album/6AuAIsbkZUFcASEPVG744R) | 2:13 |
 | 103 | [HATER](https://open.spotify.com/track/4khKHse9TmZ8fGs5aUyAZg) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 3:10 |
-| 104 | [RIPPED JEANS](https://open.spotify.com/track/1KxLdkhwgYyFX65BjoL6lH) | [makko](https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt) | [IM GLASHAUS MIT SCHEINEN WERFEN](https://open.spotify.com/album/3dRCzJDuGz31Br2sHSnHAb) | 2:22 |
-| 105 | [birds](https://open.spotify.com/track/3aTBITPIwTfsqI8y1dbwOj) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [birds](https://open.spotify.com/album/5c8ZviKZol2R0Ce2h5uO33) | 2:14 |
+| 104 | [birds](https://open.spotify.com/track/3aTBITPIwTfsqI8y1dbwOj) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [birds](https://open.spotify.com/album/5c8ZviKZol2R0Ce2h5uO33) | 2:14 |
+| 105 | [RIPPED JEANS](https://open.spotify.com/track/1KxLdkhwgYyFX65BjoL6lH) | [makko](https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt) | [IM GLASHAUS MIT SCHEINEN WERFEN](https://open.spotify.com/album/3dRCzJDuGz31Br2sHSnHAb) | 2:22 |
 | 106 | [work life balance](https://open.spotify.com/track/0wjnOT3bQwMD752qIAn2W5) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [work life balance](https://open.spotify.com/album/20NecpMT468TQi84dtSMYM) | 2:27 |
 | 107 | [STERBEN UM ZU LEBEN](https://open.spotify.com/track/0kR0gl8L3TxGWWRagBKYog) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [DONT TRY THIS AT HOME](https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE) | 1:45 |
 | 108 | [sum2prove](https://open.spotify.com/track/1q7IYCxubbwfV282bpcK9H) | [Joje](https://open.spotify.com/artist/2S6bNoFLN4xiDSoEHlPE3s) | [sum2prove](https://open.spotify.com/album/1qEOjUnBtxpxgcQHpRUGLT) | 1:31 |
@@ -155,4 +155,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFM8W7LTsCrZx.md) - [plain]
 | 145 | [prelude german dream](https://open.spotify.com/track/01evqoqXak7CRQfusYyKff) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 0:28 |
 | 146 | [prelude girls night](https://open.spotify.com/track/5ee8yJCvuureS0rSQDJywm) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 0:14 |
 
-Snapshot ID: `AcjPAgAAAABW7tSLTwVp+a9IJerwQEh7`
+Snapshot ID: `AcjVkgAAAADX1gZerhofSHHzic6qRj2J`

@@ -1,12 +1,12 @@
 {
   "description": "New & Hottest K-Hip Hop is here. (Cover: Kid Milli, OKASHII)",
-  "num_followers": 766522,
+  "num_followers": 766341,
   "original_name": "KrOWN",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANbIjoMMdfqZJSRuULfILaJd4CTG",
+  "snapshot_id": "AAAAAKip7YLxu6Fi2QSDukUseMHjboa/",
   "tracks": [
     {
       "added_at": "2026-12-02 09:26:18",
@@ -111,6 +111,26 @@
       "duration_ms": 259090,
       "name": "Higher Than Rap",
       "url": "https://open.spotify.com/track/3jKKRNUPqqIT1gsHW1vWyq"
+    },
+    {
+      "added_at": "2026-12-03 09:03:03",
+      "album": {
+        "name": "L1F3",
+        "url": "https://open.spotify.com/album/2MC8Bpc5UoIxAz1uWiV8GD"
+      },
+      "artists": [
+        {
+          "name": "Kanto",
+          "url": "https://open.spotify.com/artist/1Pr77yszl1ikj6k9sy4Cju"
+        },
+        {
+          "name": "JUNHEE",
+          "url": "https://open.spotify.com/artist/19edNqjH3rTGrvHs9VF9Xe"
+        }
+      ],
+      "duration_ms": 226341,
+      "name": "SHEETS",
+      "url": "https://open.spotify.com/track/73cAvVWN4Cu470hpvVTd1M"
     },
     {
       "added_at": "2026-12-02 09:26:18",
@@ -2043,26 +2063,6 @@
       "duration_ms": 164128,
       "name": "I Been Freestyle",
       "url": "https://open.spotify.com/track/6Jr7oKWtqJqs9TXcErdM4z"
-    },
-    {
-      "added_at": "2026-12-02 09:26:18",
-      "album": {
-        "name": "mp3",
-        "url": "https://open.spotify.com/album/4YOpO4iotuFawWYcUHvlYF"
-      },
-      "artists": [
-        {
-          "name": "Woo",
-          "url": "https://open.spotify.com/artist/5a8EJtOEbUJDF4RX3mKK02"
-        },
-        {
-          "name": "BIBI",
-          "url": "https://open.spotify.com/artist/6UbmqUEgjLA6jAcXwbM1Z9"
-        }
-      ],
-      "duration_ms": 151106,
-      "name": "Cocky (Feat. BIBI)",
-      "url": "https://open.spotify.com/track/0f6Es3lVLNI4niwc8QsHRF"
     }
   ],
   "unique_name": "KrOWN",

@@ -2,9 +2,9 @@
 
 ### [ملوك السين](https://open.spotify.com/playlist/37i9dQZF1DWZyonhntyFxW)
 
-> أقوى تراكات الهيب هوب في مصر\. الغلاف: ويجز
+> أقوى تراكات الهيب هوب في مصر\. الغلاف: زياد ظاظا
 
-509 songs - 1 day 0 hr 44 min
+510 songs - 1 day 0 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -224,7 +224,7 @@
 | [Java](https://open.spotify.com/track/6deC9d7m91vkxwHnhMS3v6) | [Shehab](https://open.spotify.com/artist/5764EiAfWT26wi1CdLcnwz) | [Java](https://open.spotify.com/album/57ZEDWQQWUpKVrasCLRsRS) | 2:20 | 2022-09-27 | 2022-10-26 |
 | [John Cena](https://open.spotify.com/track/4HKDKyMh6vEW77QxpzKbfd) | [3ab3az](https://open.spotify.com/artist/1L2TmL1IEbktDOsTtAy6sr) | [John Cena](https://open.spotify.com/album/6Iruz4sv6jyUWqbtC3feHc) | 2:08 | 2025-08-01 | 2026-05-29 |
 | [Justin Bieber](https://open.spotify.com/track/6gf1hPyK9vn60kJQoTZw4c) | [Shehab](https://open.spotify.com/artist/5764EiAfWT26wi1CdLcnwz) | [Justin Bieber](https://open.spotify.com/album/1v8ywufxiUSUBD2wB9Ib2f) | 3:13 | 2023-02-09 | 2023-05-17 |
-| [K 7 M S](https://open.spotify.com/track/2bwXTWy0FDmReiCbdnV83J) | [Abyusif](https://open.spotify.com/artist/4o6vIkdmHiEXZOesrJj3KO), [Lil Baba](https://open.spotify.com/artist/0BoBtCqcbWMR0aa64eUuUa) | [BAL MASQUE](https://open.spotify.com/album/5C4ZjsZbMdwQi8Y3fzvtGG) | 3:54 | 2026-06-09 |  |
+| [K 7 M S](https://open.spotify.com/track/2bwXTWy0FDmReiCbdnV83J) | [Abyusif](https://open.spotify.com/artist/4o6vIkdmHiEXZOesrJj3KO), [Lil Baba](https://open.spotify.com/artist/0BoBtCqcbWMR0aa64eUuUa) | [BAL MASQUE](https://open.spotify.com/album/5C4ZjsZbMdwQi8Y3fzvtGG) | 3:54 | 2026-06-09 | 2026-12-03 |
 | [Kadaba](https://open.spotify.com/track/0WqqQ8uHKDbkPbo2ASI9U6) | [Karim Osama](https://open.spotify.com/artist/4bQtsYtDirwKccFyRXzwUW) | [Kadaba](https://open.spotify.com/album/3L1t71V8i7ZGFJOTy6cYYg) | 2:56 | 2025-06-04 |  |
 | [KALAM MANTEQY](https://open.spotify.com/track/7oKulWKm0k80hKAu1oHOoX) | [Marwan Moussa](https://open.spotify.com/artist/2BBnFUgIaLHqoRYPfshoPb) | [IMPORT//EXPORT](https://open.spotify.com/album/2MUyfrxcVoLhkPDI7hVDp9) | 3:49 | 2023-09-06 | 2023-09-22 |
 | [KALEMENY BELEL](https://open.spotify.com/track/7IqxOQ0Wjb4JcsIoY5I1hF) | [Marwan Moussa](https://open.spotify.com/artist/2BBnFUgIaLHqoRYPfshoPb), [Lege\-Cy](https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9) | [الرجل الذي فقد قلبه](https://open.spotify.com/album/05d95d67XSA7hIaijdy6HZ) | 2:39 | 2025-08-12 |  |
@@ -280,6 +280,7 @@
 | [MAREED](https://open.spotify.com/track/2Mv3lhZmdcCFjSWpMKf70i) | [Afroto](https://open.spotify.com/artist/7yBuSjd5Z3w7acodk51evR) | [SAN STEFANO](https://open.spotify.com/album/0AkGcmpMk9Ctaa8LgigTT1) | 3:36 | 2022-07-30 | 2022-08-24 |
 | [MAREED](https://open.spotify.com/track/7oNfKLvHUu7tIe5AUIlhrL) | [Afroto](https://open.spotify.com/artist/7yBuSjd5Z3w7acodk51evR) | [SAN STEFANO](https://open.spotify.com/album/3CgLfVX8nK0jEZZMY3PHM1) | 3:36 | 2022-07-28 | 2022-07-31 |
 | [Mashakel Kteera](https://open.spotify.com/track/2puegkqXvCbBEXZmRlcXg3) | [Abo El Anwar](https://open.spotify.com/artist/2H6XYL9D5Z3ErkxCD0gmD6) | [Mashakel Kteera](https://open.spotify.com/album/2UvsAaor3uvlU8RJr0APQJ) | 3:01 | 2024-02-28 | 2024-03-12 |
+| [MASHY](https://open.spotify.com/track/7jR7dkhWFvgCatqwfE8bi8) | [ZIAD ZAZA](https://open.spotify.com/artist/03V846UE00DEjP9OaGvjKM) | [OSSOL](https://open.spotify.com/album/46YZM9hGrxKuikLx5vT16U) | 3:12 | 2026-12-03 |  |
 | [Mashy 3almaya](https://open.spotify.com/track/3pvFAPBiDUQPX5vxjZu4f9) | [Mousv](https://open.spotify.com/artist/6CGE1o9Swi1tAEa23wRTah), [El Sadaat](https://open.spotify.com/artist/2w5WXQsG6LL3W5VV3Cdb5T) | [Mashy 3almaya](https://open.spotify.com/album/5RCZizYMvmyhcY75A8c32C) | 3:25 | 2024-05-14 | 2024-08-16 |
 | [Masr7ya](https://open.spotify.com/track/0NRCKDMBB0RB9vKWO9ePY1) | [Marwan Pablo](https://open.spotify.com/artist/56chSp36PsMhpQvUn1kdR3) | [آخر قطعة فنية](https://open.spotify.com/album/5YxBzNI1LIAI86UHm1kTrS) | 3:37 | 2023-11-27 | 2024-06-21 |
 | [matador](https://open.spotify.com/track/2397d2hCrov6ouuoG67dW7) | [Marwan Moussa](https://open.spotify.com/artist/2BBnFUgIaLHqoRYPfshoPb) | [MATADOR](https://open.spotify.com/album/4p50wCLmX3dorhUIDFIYF2) | 3:05 | 2025-08-30 | 2026-05-12 |
@@ -428,7 +429,7 @@
 | [VOLT 3ALY](https://open.spotify.com/track/6AWF8puOSMgTbxnd8mtuTG) | [Marwan Moussa](https://open.spotify.com/artist/2BBnFUgIaLHqoRYPfshoPb) | [IMPORT//EXPORT](https://open.spotify.com/album/2MUyfrxcVoLhkPDI7hVDp9) | 3:28 | 2023-09-21 | 2024-08-06 |
 | [W Bashot](https://open.spotify.com/track/3bhQZfZf8NEiZDkwAafdpe) | [Abo El Anwar](https://open.spotify.com/artist/2H6XYL9D5Z3ErkxCD0gmD6), [Ahmed Santa](https://open.spotify.com/artist/2jRxGTrLGVw35yRsElgsXj) | [7abba Fo2 // 7abba Ta7t](https://open.spotify.com/album/1o6axxoJca4D2hO5l288gi) | 2:34 | 2024-01-25 | 2024-07-16 |
 | [Wa7da Wa7da](https://open.spotify.com/track/2JNWhT4ztVhpXtEN20sWd6) | [Lil Baba](https://open.spotify.com/artist/0BoBtCqcbWMR0aa64eUuUa) | [Wa7da Wa7da](https://open.spotify.com/album/6VbzgGPehHK88jWQeT9Wc0) | 2:30 | 2026-07-06 | 2026-07-22 |
-| [WADINI](https://open.spotify.com/track/2NVujx5LgFAIWPshaI6IYM) | [Afroto](https://open.spotify.com/artist/7yBuSjd5Z3w7acodk51evR) | [أفضل أغانى 2024](https://open.spotify.com/album/7Fx2opgiB62sccFEmebS9o) | 3:22 | 2025-08-01 |  |
+| [WADINI](https://open.spotify.com/track/2NVujx5LgFAIWPshaI6IYM) | [Afroto](https://open.spotify.com/artist/7yBuSjd5Z3w7acodk51evR) | [أفضل أغانى 2024](https://open.spotify.com/album/7Fx2opgiB62sccFEmebS9o) | 3:22 | 2025-08-01 | 2026-12-03 |
 | [Wala Yehemak](https://open.spotify.com/track/7FeflOB46MGCh7Wzj1JuOW) | [Lege\-Cy](https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9) | [6 Shohour](https://open.spotify.com/album/06wzYMLZWW2AawVYKlPkcz) | 1:58 | 2025-07-24 | 2026-05-29 |
 | [WARDA](https://open.spotify.com/track/0PDIhSsznBZYgp1EGTSZKd) | [Ahmed Santa](https://open.spotify.com/artist/2jRxGTrLGVw35yRsElgsXj), [Dr\. Mo3geza](https://open.spotify.com/artist/2uqzfYOC6xMRyqLeIw0gDl) | [WARDA](https://open.spotify.com/album/3ixrabd0zsEVW1XPVhOgXb) | 2:44 | 2025-08-21 | 2025-10-08 |
 | [Wasa3](https://open.spotify.com/track/2Zo8Kn2PslabnsvrouOJxk) | [Abyusif](https://open.spotify.com/artist/4o6vIkdmHiEXZOesrJj3KO) | [Wasa3](https://open.spotify.com/album/1MtIYYteuLNUM2EBUJt0wU) | 2:09 | 2022-09-27 | 2022-12-24 |
@@ -451,7 +452,7 @@
 | [YAZMEELY](https://open.spotify.com/track/3WOiSsqfXPZAtGTr2PFj6S) | [Muhab](https://open.spotify.com/artist/3mUUUQDWnVlttF1yERxmPQ) | [Ya Kahera](https://open.spotify.com/album/3dUTTXt9860nBInTMPkFDm) | 3:16 | 2023-09-05 | 2023-12-30 |
 | [Yom Gdeed](https://open.spotify.com/track/3datZzuNBdUMzfdNfQPb1E) | [Husayn](https://open.spotify.com/artist/388NKDhzE7FJ40ODmOr7aI) | [SWITCH](https://open.spotify.com/album/2Qoqb8UvELqy3tSb1hsGI3) | 2:12 | 2023-02-22 | 2023-02-24 |
 | [Zamaleky](https://open.spotify.com/track/4Sd0aXa7w3n7RyavDcRDkC) | [Sho Madjozi](https://open.spotify.com/artist/08V2vgJBY6VLoUPWlznRKo), [Double Zuksh](https://open.spotify.com/artist/02T4vKIGje48LHpXmJoEwo) | [Zamaleky](https://open.spotify.com/album/3lM5wCpiFml8KP80IF8Rrx) | 3:34 | 2026-05-11 | 2026-05-21 |
-| [ZY MANA](https://open.spotify.com/track/3mitXGIRZeNw94Fgvni3st) | [5mstashr](https://open.spotify.com/artist/6Tg1CwS2wxOOkCoqtiIR3b), [HADY MOAMER](https://open.spotify.com/artist/0jPg8Ugy7n2JrD9jBaBptD) | [ZY MANA](https://open.spotify.com/album/1nbdZehjsGAobHJPGjFjtf) | 2:45 | 2026-10-09 | 2026-11-13 |
+| [ZY MANA](https://open.spotify.com/track/3mitXGIRZeNw94Fgvni3st) | [5mstashr](https://open.spotify.com/artist/6Tg1CwS2wxOOkCoqtiIR3b), [HADY MOAMER](https://open.spotify.com/artist/0jPg8Ugy7n2JrD9jBaBptD) | [ZY MANA](https://open.spotify.com/album/1nbdZehjsGAobHJPGjFjtf) | 2:45 | 2026-10-09 |  |
 | [أبو هشيمة](https://open.spotify.com/track/060s5GPy5RcZfkHgcJvpyf) | [Youssef Rousse \- يوسف روسي](https://open.spotify.com/artist/1uQxcX7hKLKAXFb3R93uFp) | [البوم منوعات](https://open.spotify.com/album/7r23izP4dTdT73v5B6M8sg) | 3:16 | 2025-08-02 | 2025-08-05 |
 | [أنا](https://open.spotify.com/track/2s48Dw0M65FKzaZT51bTX7) | [Wegz](https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q) | [أنا](https://open.spotify.com/album/6kRoXSdcEbAAwDv8dsQZ1X) | 1:45 | 2024-12-06 | 2025-08-02 |
 | [احنا كده](https://open.spotify.com/track/3cpL15cLhwR2EPjj3MNCRa) | [FL EX](https://open.spotify.com/artist/4rACOXTxSYqwgynYKJJpDX) | [شياطين](https://open.spotify.com/album/0n2l3w9YeFAHKV2PkzmKv3) | 3:23 | 2022-10-10 | 2022-11-17 |

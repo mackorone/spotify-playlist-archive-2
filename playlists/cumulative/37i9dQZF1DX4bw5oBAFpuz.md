@@ -4,7 +4,7 @@
 
 > Ideale muziek voor de werkdag
 
-697 songs - 1 day 15 hr 32 min
+698 songs - 1 day 15 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -119,6 +119,7 @@
 | [COMPLETE MESS](https://open.spotify.com/track/7tqcKt5H9BmBLaT22VHqBX) | [5 Seconds of Summer](https://open.spotify.com/artist/5Rl15oVamLq7FbSb0NNBNy) | [5SOS5](https://open.spotify.com/album/6aPyqaE53xagYyLIYZjB1e) | 3:26 | 2023-11-02 | 2024-04-19 |
 | [Conversations in the Dark](https://open.spotify.com/track/6TYlDTa9AQDvjqwbxlvFyI) | [John Legend](https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t) | [Conversations in the Dark](https://open.spotify.com/album/5LVi2qET36RvkLil7mJclb) | 3:57 | 2023-02-23 | 2026-08-21 |
 | [Cover Me In Sunshine](https://open.spotify.com/track/6Tio0ZoDeSQnI7EBAqWer2) | [P!nk](https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR), [Willow Sage Hart](https://open.spotify.com/artist/0gAILSEru1PKMwP0tAqNLS) | [Cover Me In Sunshine](https://open.spotify.com/album/7p0HJKqXo2WpApHFp1iDcI) | 2:21 | 2024-03-21 | 2025-04-12 |
+| [cracks beneath my skin](https://open.spotify.com/track/3Zjn7AqCWczAR75m8r8vTU) | [Noha Saré](https://open.spotify.com/artist/2r3TXsrjx7eICwgL0Bk2l7) | [sleeping with the lights on \(the first nights\)](https://open.spotify.com/album/4mqA0shfAULmUa8Lnnt5dC) | 3:05 | 2026-12-03 |  |
 | [Crazy](https://open.spotify.com/track/0JYPUB7FFVAew3qXxhfXVa) | [Lisa Lois](https://open.spotify.com/artist/1dGsUN9Hwx78H6MdDquxLL) | [Crazy](https://open.spotify.com/album/31r84Xu8EUGaws9CrhlzV8) | 3:43 | 2023-04-25 |  |
 | [Crazy](https://open.spotify.com/track/1KxO3MDB1mNUm4AHvxeRPF) | [Steffen Morrison](https://open.spotify.com/artist/2KV4sKhTlyrtxaJWZTPj8r) | [Crazy](https://open.spotify.com/album/2IUqvXtUJG23ozaIffSr28) | 3:15 | 2024-04-11 |  |
 | [Crossroads](https://open.spotify.com/track/00s6DXiI1QKcmC6Rgpv5rA) | [Tomas Ferdinand](https://open.spotify.com/artist/04wssUBpRPfy8WOL1JKaLf) | [Crossroads](https://open.spotify.com/album/0WxWpSTJASFJofnbr7vA76) | 2:35 | 2023-02-23 |  |
@@ -379,7 +380,7 @@
 | [Matilda](https://open.spotify.com/track/6uvh0In7u1Xn4HgxOfAn8O) | [Harry Styles](https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3) | [Harry's House](https://open.spotify.com/album/5r36AJ6VOJtp00oxSkBZ5h) | 4:05 | 2023-06-06 | 2023-06-15 |
 | [Meet You In The Middle](https://open.spotify.com/track/7KNfqyUKqkIkhHV4Xo5g6K) | [Orange Skyline](https://open.spotify.com/artist/2khmzZ3jOfcd9tJ821E6Xx) | [Meet You In The Middle](https://open.spotify.com/album/2UWD7JfYUKklHrdaVN5xGV) | 3:30 | 2023-02-23 |  |
 | [Melancholy Rain](https://open.spotify.com/track/3QE2QILtex7klQNA6lPysv) | [Goldkimono](https://open.spotify.com/artist/3krHIfEy37pVe0zjdisDBk) | [Something Out Of Nothing](https://open.spotify.com/album/52avYCo20BfLgGk50FvyRW) | 3:18 | 2023-11-02 | 2024-04-19 |
-| [Melancholy Rain](https://open.spotify.com/track/7bCYUO2k83VMK0yWIeyYPw) | [Goldkimono](https://open.spotify.com/artist/3krHIfEy37pVe0zjdisDBk) | [Melancholy Rain](https://open.spotify.com/album/18zEVRFEE4NOr4VwgWTh6m) | 3:18 | 2023-02-23 |  |
+| [Melancholy Rain](https://open.spotify.com/track/7bCYUO2k83VMK0yWIeyYPw) | [Goldkimono](https://open.spotify.com/artist/3krHIfEy37pVe0zjdisDBk) | [Melancholy Rain](https://open.spotify.com/album/18zEVRFEE4NOr4VwgWTh6m) | 3:18 | 2023-02-23 | 2026-12-03 |
 | [Meltdown \- Acoustic](https://open.spotify.com/track/73FSsylmR8pD3q4PVGmOqc) | [Niall Horan](https://open.spotify.com/artist/1Hsdzj7Dlq2I7tHP7501T4) | [Meltdown \(Acoustic\)](https://open.spotify.com/album/4WnJjgV05k7SlsFI4u7mEK) | 3:44 | 2023-05-18 | 2026-04-17 |
 | [Memories](https://open.spotify.com/track/2VDTqhsSzrRxsbjvv4KLPl) | [Dean Lewis](https://open.spotify.com/artist/3QSQFmccmX81fWCUSPTS7y) | [Memories](https://open.spotify.com/album/4UCjvqGiMnghqo31aPQQ09) | 2:59 | 2024-07-22 | 2026-08-14 |
 | [Middle Of The Night \- Radio Mix](https://open.spotify.com/track/6NljwIzPEd3saqUsp4s4kT) | [Geike](https://open.spotify.com/artist/5mkzx9Hq5mYTx1LZ0CUGiP) | [Middle Of The Night \(Radio Mix\)](https://open.spotify.com/album/7ucOHGF9Ud1nC3SY6KoSiU) | 2:47 | 2023-02-23 |  |

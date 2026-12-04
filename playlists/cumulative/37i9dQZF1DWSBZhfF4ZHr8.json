@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Les meilleures nouveaut\u00e9s de la vari\u00e9t\u00e9 fran\u00e7aise avec Marine.\n\n",
+  "description": "Les meilleures nouveaut\u00e9s de la vari\u00e9t\u00e9 fran\u00e7aise avec Ambre.\n\n",
   "name": "Fresh Vari\u00e9t\u00e9",
   "tracks": [
     {
@@ -550,7 +550,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 205738,
       "name": "Au revoir",
       "url": "https://open.spotify.com/track/7fI6oGb9FBWHru0W4sI1Ca"
@@ -1279,6 +1279,24 @@
     },
     {
       "album": {
+        "name": "Ce qu'on va laisser",
+        "url": "https://open.spotify.com/album/7bO8QrVpup8XbO4SGLzd8N"
+      },
+      "artists": [
+        {
+          "name": "Victorien",
+          "url": "https://open.spotify.com/artist/4hCY20IkGa63aUoV82yMBE"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182693,
+      "name": "Ce qu'on va laisser",
+      "url": "https://open.spotify.com/track/6lLkOUT9V7w1D5hro6ch1X"
+    },
+    {
+      "album": {
         "name": "Chaque seconde (Edition deluxe)",
         "url": "https://open.spotify.com/album/2za8PKjP87DWKaqsgb44Ly"
       },
@@ -1366,6 +1384,24 @@
       "duration_ms": 166154,
       "name": "Changer",
       "url": "https://open.spotify.com/track/0wiXd1EP1zSxI2mSycHz4S"
+    },
+    {
+      "album": {
+        "name": "Chanson triste",
+        "url": "https://open.spotify.com/album/4Jaw5WDyJ6kx6OYR6fiVC4"
+      },
+      "artists": [
+        {
+          "name": "Thomas Da Costa",
+          "url": "https://open.spotify.com/artist/4sD5tVJwevkJK2rcgZHaLD"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174720,
+      "name": "Chanson triste",
+      "url": "https://open.spotify.com/track/2XIaOsqvWLr0z8JNgvS0KQ"
     },
     {
       "album": {
@@ -3508,7 +3544,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 158244,
       "name": "HIBERNATUS",
       "url": "https://open.spotify.com/track/3U7WGYXTosPECl0G3Gg8VP"
@@ -3566,7 +3602,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 151874,
       "name": "HOL\u00c0 QUE TAL",
       "url": "https://open.spotify.com/track/225wygqZ0HYFVpnVMMg51g"
@@ -4564,7 +4600,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 147400,
       "name": "Jeune Demoiselle",
       "url": "https://open.spotify.com/track/4uie9TydlbuQRptziBOzss"
@@ -6798,7 +6834,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 189760,
       "name": "melancholia",
       "url": "https://open.spotify.com/track/7KxY8mBCQcqBw4IkvRk25c"
@@ -6838,7 +6874,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 184685,
       "name": "Memories (Souvenirs)",
       "url": "https://open.spotify.com/track/1oiid8PZMSK5qVRuyEjYhE"
@@ -7040,7 +7076,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 170441,
       "name": "mode avion",
       "url": "https://open.spotify.com/track/2lB2ZierONlZoEKGzxNLsp"
@@ -7725,6 +7761,24 @@
     },
     {
       "album": {
+        "name": "Instinct",
+        "url": "https://open.spotify.com/album/2VmBZ9e83yVxu4CFMpMOjq"
+      },
+      "artists": [
+        {
+          "name": "Ang\u00e8le",
+          "url": "https://open.spotify.com/artist/3QVolfxko2UyCOtexhVTli"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 274315,
+      "name": "On verra",
+      "url": "https://open.spotify.com/track/6OU27Zn7lEdPvp9waORiTO"
+    },
+    {
+      "album": {
         "name": "Opinel",
         "url": "https://open.spotify.com/album/3h2kLKVyMxIF6EpTNnUI60"
       },
@@ -7736,7 +7790,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-09",
+      "date_removed": null,
       "duration_ms": 202626,
       "name": "Opinel",
       "url": "https://open.spotify.com/track/2nR25G8kcXqk9U1rkZFSSh"
@@ -8868,7 +8922,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 196015,
       "name": "Quasiment parfait",
       "url": "https://open.spotify.com/track/4M9fLn8fL9yXy0Cv3xLWAW"
@@ -9334,6 +9388,24 @@
       "duration_ms": 149969,
       "name": "Rose",
       "url": "https://open.spotify.com/track/2vaKqWn0w9Tkv5dj9ecsvr"
+    },
+    {
+      "album": {
+        "name": "Roses et dentelles",
+        "url": "https://open.spotify.com/album/0XMa3wtgo7pSxvscpQDl5j"
+      },
+      "artists": [
+        {
+          "name": "Jeck",
+          "url": "https://open.spotify.com/artist/1kvygchIwU4XHXY8xD6ugf"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155207,
+      "name": "Roses et dentelles",
+      "url": "https://open.spotify.com/track/2yBFoCQFXGEYc1cNAWRgpw"
     },
     {
       "album": {
@@ -9824,7 +9896,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 149350,
       "name": "Si loin",
       "url": "https://open.spotify.com/track/60dkenskdn3vriPM9JNtz8"
@@ -10499,6 +10571,24 @@
     },
     {
       "album": {
+        "name": "TON PR\u00c9NOM",
+        "url": "https://open.spotify.com/album/3hSgOPpn6W1YCwgXNgvBSD"
+      },
+      "artists": [
+        {
+          "name": "Anabel",
+          "url": "https://open.spotify.com/artist/50L9hhqxqvBX5FjcBV5t8P"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156013,
+      "name": "TON PR\u00c9NOM",
+      "url": "https://open.spotify.com/track/5C6SPX5n3LgqAbQi46Ltyz"
+    },
+    {
+      "album": {
         "name": "Ton regard",
         "url": "https://open.spotify.com/album/1988pIjDPXPRwSLJQHIKvH"
       },
@@ -10868,6 +10958,24 @@
       "duration_ms": 189520,
       "name": "Triste",
       "url": "https://open.spotify.com/track/0updbmtMXsLlh6c2W737wj"
+    },
+    {
+      "album": {
+        "name": "Carri\u00e7a",
+        "url": "https://open.spotify.com/album/2Q4xpuIV1EnE4Bnov49MTQ"
+      },
+      "artists": [
+        {
+          "name": "L\u00e9a Doffey",
+          "url": "https://open.spotify.com/artist/4N3P932zx2klMMAjBTgVxC"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157440,
+      "name": "TROP",
+      "url": "https://open.spotify.com/track/0rZVW643s0c7xISKz3SpSD"
     },
     {
       "album": {
@@ -11323,6 +11431,24 @@
     },
     {
       "album": {
+        "name": "Victoria",
+        "url": "https://open.spotify.com/album/2bzGYcOx57o3FLJVpA1E4a"
+      },
+      "artists": [
+        {
+          "name": "Ambre",
+          "url": "https://open.spotify.com/artist/28YPWin68aYoxfouVteGYQ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198613,
+      "name": "victoria",
+      "url": "https://open.spotify.com/track/5qmiwa0OV398JpaRVADAId"
+    },
+    {
+      "album": {
         "name": "Vide",
         "url": "https://open.spotify.com/album/7r2RSKrWUQ4sw5y990H6Aj"
       },
@@ -11472,6 +11598,24 @@
       "duration_ms": 174893,
       "name": "Voulez-Vous",
       "url": "https://open.spotify.com/track/513s60DKMknigRNGVzSORD"
+    },
+    {
+      "album": {
+        "name": "Nouveau souffle (Version deluxe)",
+        "url": "https://open.spotify.com/album/7KoKIAH5cZ1yVC1I0bJTRk"
+      },
+      "artists": [
+        {
+          "name": "Claudio Cap\u00e9o",
+          "url": "https://open.spotify.com/artist/5KBbs98MK59UNMF1VTwMmz"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187105,
+      "name": "Vu du ciel",
+      "url": "https://open.spotify.com/track/5EuK9iyMQdVHtzkHRkVMze"
     },
     {
       "album": {

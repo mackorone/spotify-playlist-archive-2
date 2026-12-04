@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2Vat2fAlBoK41CLxIW1DAB.md) - [plain]
 
 > 
 
-[Nitro Square](https://open.spotify.com/user/31axnmyfs3rzdpedj6kiuibxqy6a) - 1,578 likes - 1,225 songs - 3 day 4 hr 37 min
+[Nitro Square](https://open.spotify.com/user/31axnmyfs3rzdpedj6kiuibxqy6a) - 1,578 likes - 1,230 songs - 3 day 5 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -1233,5 +1233,10 @@ pretty - [cumulative](/playlists/cumulative/2Vat2fAlBoK41CLxIW1DAB.md) - [plain]
 | 1223 | [Father Time](https://open.spotify.com/track/6yG2tmhMQ1bUyPV55urRoq) | [Dangerous Times for the Dead](https://open.spotify.com/artist/3oYyw3Wy4IuN27X2eIFVWD) | [Father Time](https://open.spotify.com/album/1Pjg1qTNDTwtDUuSNNfraK) | 7:42 |
 | 1224 | [I'm On Fire](https://open.spotify.com/track/2YkStnBSMoFi5lNyub4xRd) | [W\. Charles Hall](https://open.spotify.com/artist/1YJgR9U2T5deghpvxv7VSj) | [Heartland](https://open.spotify.com/album/3qamfjUyjGNTFBDxI6g9uY) | 2:38 |
 | 1225 | [I Hate Your Family More Than Mine](https://open.spotify.com/track/5zPFClNMyTQhWJrgyKqAyf) | [S/ash66](https://open.spotify.com/artist/1xsscyfz0W3JGZSUmIqp68) | [Family Dinner Fight Club](https://open.spotify.com/album/1nH7TUJSGqyZGcIsH9L9JL) | 2:06 |
+| 1226 | [Darkness Reigns](https://open.spotify.com/track/5NNSnDlWidpmWgku1cSETg) | [Nightsteel](https://open.spotify.com/artist/4cJK4pYCAC4UEAW78lAXzZ) | [Nightsteel](https://open.spotify.com/album/31AFZ2VKwlc2mTssd26sCP) | 5:16 |
+| 1227 | [Factory of dreams](https://open.spotify.com/track/6DGR1UxomNwAd3vQTb143e) | [Existential \[T\]Error](https://open.spotify.com/artist/1vh75V9b1AibNe4uh1tPcc) | [Factory of dreams](https://open.spotify.com/album/6qyI3otcEoe7R2G3xJKkAo) | 4:08 |
+| 1228 | [Gloomtown Radio](https://open.spotify.com/track/4XBM7CshRAdce0w8Pt87F6) | [Mystigma](https://open.spotify.com/artist/1tLkcRDALZXMqyf944I1Gg) | [Gloomtown Radio](https://open.spotify.com/album/4i4adA9lAjjuzmwrqRbO7b) | 4:53 |
+| 1229 | [Battle](https://open.spotify.com/track/6r9DBuFZpRfcJpGHbtuWw1) | [Sergey Rybytskyy](https://open.spotify.com/artist/0BTNYP2Ikj45blsUGoPEvQ) | [Battle](https://open.spotify.com/album/02Geg23ij40PTs2vVXtlnb) | 3:54 |
+| 1230 | [The Blessed](https://open.spotify.com/track/7jAIaL8EcLSq8lkr7Z5iSd) | [Pair O'Dee's](https://open.spotify.com/artist/4R6q4HRD8s62hfWECwPKLG) | [The Blessed](https://open.spotify.com/album/60xYDXxn5TSY8qAMa28R2B) | 4:03 |
 
-Snapshot ID: `AAAE9zQ83NmunFqLV/LT7CueFXGIRL6j`
+Snapshot ID: `AAAE/O1SxafVJhhet7siKo1z5XCU7SHm`

@@ -402,7 +402,7 @@
       ],
       "date_added": "2026-03-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 189179,
       "name": "Addicted To Bass (Dom Dolla Relapse)",
       "url": "https://open.spotify.com/track/0umvGSFCXSyrHGcXKwsvCg"
@@ -10737,6 +10737,28 @@
     },
     {
       "album": {
+        "name": "Jiyara",
+        "url": "https://open.spotify.com/album/4f0siNX58YNzkp3AvLF6qu"
+      },
+      "artists": [
+        {
+          "name": "Alesso",
+          "url": "https://open.spotify.com/artist/4AVFqumd2ogHFlRbKIjp1t"
+        },
+        {
+          "name": "Shreya Ghoshal",
+          "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212307,
+      "name": "Jiyara",
+      "url": "https://open.spotify.com/track/486BV3q4IqkBkPhaJO7Uwc"
+    },
+    {
+      "album": {
         "name": "Jump In",
         "url": "https://open.spotify.com/album/2JifGzJQPmV1rF22CyYW4H"
       },
@@ -14973,6 +14995,24 @@
     },
     {
       "album": {
+        "name": "Oh My Dayz",
+        "url": "https://open.spotify.com/album/5393UcmZ0qQYy5zavjOTXy"
+      },
+      "artists": [
+        {
+          "name": "Creeds",
+          "url": "https://open.spotify.com/artist/2gW0M5fn2r7Lo4Hn1r8HZ5"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221854,
+      "name": "Oh My Dayz",
+      "url": "https://open.spotify.com/track/3xEmoermmCR2roaBSwNmfC"
+    },
+    {
+      "album": {
         "name": "Oh My Love",
         "url": "https://open.spotify.com/album/0CLi6QUhvPY2ds8JZsKbaP"
       },
@@ -18420,7 +18460,7 @@
       ],
       "date_added": "2026-04-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 203076,
       "name": "SHADES OF BLUE",
       "url": "https://open.spotify.com/track/6Pr51Pbeeu9PXskLUBfaBf"

@@ -1,6 +1,6 @@
 {
   "description": "The xx en portada.",
-  "num_followers": 675333,
+  "num_followers": 675254,
   "original_name": "el indie no es un g\u00e9nero ",
   "owner": {
     "name": "Spotify",
@@ -679,18 +679,22 @@
     {
       "added_at": "2026-11-20 06:00:05",
       "album": {
-        "name": "SWALLOW!",
-        "url": "https://open.spotify.com/album/3dQzmmWFcow0z84wGW6RpD"
+        "name": "everything was fickle (feat. Arden Jones)",
+        "url": "https://open.spotify.com/album/47gHozXpQgqtM96O02nqF7"
       },
       "artists": [
         {
-          "name": "Shygirl",
-          "url": "https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy"
+          "name": "Newport",
+          "url": "https://open.spotify.com/artist/3BfSHf6fsuUA1KMXLX1Tur"
+        },
+        {
+          "name": "Arden Jones",
+          "url": "https://open.spotify.com/artist/3mMogqf2JyBUQZxFZlC79w"
         }
       ],
-      "duration_ms": 216053,
-      "name": "Eternal",
-      "url": "https://open.spotify.com/track/7CyqGGsu0bV0fvwzQA7z9F"
+      "duration_ms": 195770,
+      "name": "everything was fickle (feat. Arden Jones)",
+      "url": "https://open.spotify.com/track/4IfbHtrx4H1iupwGmiFbTJ"
     },
     {
       "added_at": "2026-11-20 06:00:05",
@@ -727,22 +731,18 @@
     {
       "added_at": "2026-11-20 06:00:05",
       "album": {
-        "name": "everything was fickle (feat. Arden Jones)",
-        "url": "https://open.spotify.com/album/47gHozXpQgqtM96O02nqF7"
+        "name": "SWALLOW!",
+        "url": "https://open.spotify.com/album/3dQzmmWFcow0z84wGW6RpD"
       },
       "artists": [
         {
-          "name": "Newport",
-          "url": "https://open.spotify.com/artist/3BfSHf6fsuUA1KMXLX1Tur"
-        },
-        {
-          "name": "Arden Jones",
-          "url": "https://open.spotify.com/artist/3mMogqf2JyBUQZxFZlC79w"
+          "name": "Shygirl",
+          "url": "https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy"
         }
       ],
-      "duration_ms": 195770,
-      "name": "everything was fickle (feat. Arden Jones)",
-      "url": "https://open.spotify.com/track/4IfbHtrx4H1iupwGmiFbTJ"
+      "duration_ms": 216053,
+      "name": "Eternal",
+      "url": "https://open.spotify.com/track/7CyqGGsu0bV0fvwzQA7z9F"
     },
     {
       "added_at": "2026-11-20 06:00:05",

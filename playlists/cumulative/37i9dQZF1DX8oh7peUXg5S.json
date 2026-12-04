@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-06-10",
-  "description": "El don de cantar y componer, una playlist llena de talento. Foto: Luis Eduardo Aute.",
+  "description": "El don de cantar y componer, una playlist llena de talento. Foto: Javier \u00c1lvarez y Pedro Guerra.",
   "name": "Cantautores",
   "tracks": [
     {
@@ -56,6 +56,28 @@
       "duration_ms": 187720,
       "name": "A c\u00e1ntaros",
       "url": "https://open.spotify.com/track/6mZQ848txlUxzLmHtKTlxx"
+    },
+    {
+      "album": {
+        "name": "A la babal\u00e1",
+        "url": "https://open.spotify.com/album/5P0bxzDyTpfAJLFeBc8lMy"
+      },
+      "artists": [
+        {
+          "name": "Karmento",
+          "url": "https://open.spotify.com/artist/5QcmgtNbUfqgAOgj7XRRZF"
+        },
+        {
+          "name": "Juliana Linhares",
+          "url": "https://open.spotify.com/artist/06nnwdhfK1jBLXF9uwyDlN"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221590,
+      "name": "A la babal\u00e1",
+      "url": "https://open.spotify.com/track/1KiGk07vdabaeaKfgBK97g"
     },
     {
       "album": {
@@ -2207,6 +2229,24 @@
     },
     {
       "album": {
+        "name": "El Nieto Manuel",
+        "url": "https://open.spotify.com/album/6XsRHXIdmh8YROBg6YHZuB"
+      },
+      "artists": [
+        {
+          "name": "El Nieto Manuel",
+          "url": "https://open.spotify.com/artist/4r8Txd7qcx8jg07gCxKJyS"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181133,
+      "name": "D\u00f3nde And\u00e1is",
+      "url": "https://open.spotify.com/track/00uZZdnCHbBCEsptPbmbOG"
+    },
+    {
+      "album": {
         "name": "Ef\u00edmera",
         "url": "https://open.spotify.com/album/76zI7H8SmY6myHlHdWQKJS"
       },
@@ -2320,7 +2360,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 214485,
       "name": "El Camino",
       "url": "https://open.spotify.com/track/4xDm04cG0wzTJV7pqjuj6A"
@@ -2346,6 +2386,24 @@
       "duration_ms": 299778,
       "name": "El coraz\u00f3n por delante",
       "url": "https://open.spotify.com/track/26miS6DXixXA2WbJNz1qi0"
+    },
+    {
+      "album": {
+        "name": "El Cuartito de la Lavadora / Flor de Piel",
+        "url": "https://open.spotify.com/album/0sxUR3hlAWnWGkkiqSmIsS"
+      },
+      "artists": [
+        {
+          "name": "Rupatrupa",
+          "url": "https://open.spotify.com/artist/4NMzrymQlZzpXs0LT3Arei"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 342714,
+      "name": "El Cuartito de la Lavadora",
+      "url": "https://open.spotify.com/track/1jqwXZqRwPxohSYCoH78Mj"
     },
     {
       "album": {
@@ -2698,7 +2756,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 238487,
       "name": "El \u00e1rbol que t\u00fa olvidaste - Mostaza (Cupl\u00e9 por Buler\u00edas)",
       "url": "https://open.spotify.com/track/5PgkTASj9mmEASyIdlby1W"
@@ -3180,7 +3238,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 214000,
       "name": "Girasol",
       "url": "https://open.spotify.com/track/1YgoVUsdb5ZUgjuO5gbGqB"
@@ -3304,7 +3362,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 265349,
       "name": "Guerra y Paz",
       "url": "https://open.spotify.com/track/6ld0IVJU7GGWeFuVq7lQNl"
@@ -3322,7 +3380,7 @@
       ],
       "date_added": "2022-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 346920,
       "name": "Habaneras de C\u00e1diz",
       "url": "https://open.spotify.com/track/6Mhw12JZfaRullIwuiDrnW"
@@ -3427,6 +3485,28 @@
     },
     {
       "album": {
+        "name": "Aunque Ya No Soy Dos",
+        "url": "https://open.spotify.com/album/7h1YkJn5YqglJeRGvy9HOa"
+      },
+      "artists": [
+        {
+          "name": "Pedro Guerra",
+          "url": "https://open.spotify.com/artist/2GrNjfw23jqL1NTopPlc6c"
+        },
+        {
+          "name": "javier \u00e1lvarez",
+          "url": "https://open.spotify.com/artist/7npPHFVavArmlInnza5R5n"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143920,
+      "name": "Houdini",
+      "url": "https://open.spotify.com/track/6Ut2FWXQIhiYS5U9q2S20P"
+    },
+    {
+      "album": {
         "name": "Con Cierto Aire a Ti",
         "url": "https://open.spotify.com/album/3sE2cw64lJ7L5jqbBkDcBA"
       },
@@ -3482,6 +3562,24 @@
       "duration_ms": 185743,
       "name": "Humo",
       "url": "https://open.spotify.com/track/64b4H2swBOouj8J0AZ4buE"
+    },
+    {
+      "album": {
+        "name": "Ikusten Zaitut",
+        "url": "https://open.spotify.com/album/1LSbdrQa7hfilGeYg0hvBL"
+      },
+      "artists": [
+        {
+          "name": "Amaia Gajate",
+          "url": "https://open.spotify.com/artist/6cx7dDx0HmeQmeRV5GNy25"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 289016,
+      "name": "Ikusten Zaitut",
+      "url": "https://open.spotify.com/track/2qdrpKsV0UKWf0skivQ7N8"
     },
     {
       "album": {
@@ -4180,7 +4278,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 252533,
       "name": "La Verdad",
       "url": "https://open.spotify.com/track/2tBWyqvCOm2YZTc4hMbBS7"
@@ -4334,7 +4432,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 197956,
       "name": "Las ganas de vivir de las pistolas",
       "url": "https://open.spotify.com/track/2I3zziCp3bMHF1urxzjKpI"
@@ -4562,6 +4660,28 @@
       "duration_ms": 209471,
       "name": "Loco",
       "url": "https://open.spotify.com/track/4OCBvT6SZHbNVQF4i2x5HX"
+    },
+    {
+      "album": {
+        "name": "Los d\u00edas inmortales",
+        "url": "https://open.spotify.com/album/4h6uEnHv3nltU286GYKyd3"
+      },
+      "artists": [
+        {
+          "name": "GUADA",
+          "url": "https://open.spotify.com/artist/7DQKTS3zA63QhllsHFT2UN"
+        },
+        {
+          "name": "Quique Gonz\u00e1lez",
+          "url": "https://open.spotify.com/artist/0uCwhAtvXQlTGZJWDJQykZ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233253,
+      "name": "Los d\u00edas inmortales",
+      "url": "https://open.spotify.com/track/2DM2k5SNhznH6PGzpnxX9I"
     },
     {
       "album": {
@@ -6286,7 +6406,7 @@
       ],
       "date_added": "2023-02-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 172000,
       "name": "Pasaba por Aqui",
       "url": "https://open.spotify.com/track/6XhZIUzlCGABARgSgZby2v"
@@ -6660,6 +6780,28 @@
       "duration_ms": 231706,
       "name": "Que yo no lo sab\u00eda (feat. Antonio Vega)",
       "url": "https://open.spotify.com/track/0XlybA6F3v5XcHl6rqmNRw"
+    },
+    {
+      "album": {
+        "name": "Quedarme free",
+        "url": "https://open.spotify.com/album/1ZcpZ2IyqfNyOUqDPYQmX3"
+      },
+      "artists": [
+        {
+          "name": "Gabriel Vidanauta",
+          "url": "https://open.spotify.com/artist/2f2xsmfNoZhf5FiX0gcRtQ"
+        },
+        {
+          "name": "Elenitakat\u00e1",
+          "url": "https://open.spotify.com/artist/2FnAlrcjGmXRRvIY57rTwy"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232318,
+      "name": "Quedarme free",
+      "url": "https://open.spotify.com/track/5MSz9pqSiYGq1OJiwm2PzM"
     },
     {
       "album": {
@@ -7710,7 +7852,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 216618,
       "name": "Sobre el Cielo de Madrid",
       "url": "https://open.spotify.com/track/59sjVDV7jSoxCShewMFie5"
@@ -8441,6 +8583,24 @@
     },
     {
       "album": {
+        "name": "ARKITEKTURA",
+        "url": "https://open.spotify.com/album/5S8Z2vDYWQxlNwokhs5VKR"
+      },
+      "artists": [
+        {
+          "name": "IZARO",
+          "url": "https://open.spotify.com/artist/2brDaxeIxhXevIcKDrGMAb"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 12",
+      "url": "https://open.spotify.com/track/1oRdObZKB1L2G5mlliIxdk"
+    },
+    {
+      "album": {
         "name": "Final de viaje",
         "url": "https://open.spotify.com/album/5mFm9r7wr4YFDs7w8L9fpc"
       },
@@ -8456,6 +8616,28 @@
       "duration_ms": 228000,
       "name": "Tristeza de amor",
       "url": "https://open.spotify.com/track/4wCFuKKGHErY1mZIZEPaw9"
+    },
+    {
+      "album": {
+        "name": "Tu olor",
+        "url": "https://open.spotify.com/album/6GlUJy9kF1EJMcGdYxVVxk"
+      },
+      "artists": [
+        {
+          "name": "Albert Pla",
+          "url": "https://open.spotify.com/artist/0oIls1SE66gDuk4BZObFaN"
+        },
+        {
+          "name": "Rodrigo Cuevas",
+          "url": "https://open.spotify.com/artist/1d3CepUS2V6F3cP9YWNfUO"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194623,
+      "name": "Tu olor",
+      "url": "https://open.spotify.com/track/7vpcTFTROeeEcmx7Op7SiI"
     },
     {
       "album": {
@@ -8514,7 +8696,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 200000,
       "name": "T\u00fa y Yo",
       "url": "https://open.spotify.com/track/7HPZopT5gwiSC8J4MXsxWA"
@@ -9170,6 +9352,28 @@
       "duration_ms": 152906,
       "name": "Yo no soy esa",
       "url": "https://open.spotify.com/track/4wJNcICQAv1ZNj8tkoMJab"
+    },
+    {
+      "album": {
+        "name": "Yo te espero siempre",
+        "url": "https://open.spotify.com/album/2TR89A3eZhOVpRfLIx9Lct"
+      },
+      "artists": [
+        {
+          "name": "Mar\u00eda Ruiz",
+          "url": "https://open.spotify.com/artist/0AFj9y8WKAlLA0s0om6NaI"
+        },
+        {
+          "name": "La Mare",
+          "url": "https://open.spotify.com/artist/1Gfli7cnJl5WUShQAG6oja"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258708,
+      "name": "Yo te espero siempre",
+      "url": "https://open.spotify.com/track/0KOm3bCn73K7PCU4NyN0Wi"
     },
     {
       "album": {

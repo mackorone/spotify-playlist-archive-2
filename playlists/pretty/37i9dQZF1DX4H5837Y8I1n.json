@@ -1,6 +1,6 @@
 {
   "description": "For your workouts!\nCover : Ram Charan",
-  "num_followers": 116785,
+  "num_followers": 116803,
   "original_name": "Telugu Workout",
   "owner": {
     "name": "Spotify",
@@ -349,6 +349,22 @@
       "url": "https://open.spotify.com/track/2FlZUzauNwhQnaTANiwEP3"
     },
     {
+      "added_at": "2022-01-05 09:39:29",
+      "album": {
+        "name": "Naa Peru Surya Naa Illu India",
+        "url": "https://open.spotify.com/album/2bTvu2JbjPQFRPDdVo2Vae"
+      },
+      "artists": [
+        {
+          "name": "Vishal Dadlani",
+          "url": "https://open.spotify.com/artist/6CXEwIaXYfVJ84biCxqc9k"
+        }
+      ],
+      "duration_ms": 260514,
+      "name": "Sainika",
+      "url": "https://open.spotify.com/track/1yzetU0NF7DWaMIyjkDiJO"
+    },
+    {
       "added_at": "2026-10-14 16:25:02",
       "album": {
         "name": "Ranabaali [TELUGU]",
@@ -375,22 +391,6 @@
       "duration_ms": 270031,
       "name": "Paalegaadu",
       "url": "https://open.spotify.com/track/6ccV9Px6ao28HZISoIYemL"
-    },
-    {
-      "added_at": "2022-01-05 09:39:29",
-      "album": {
-        "name": "Naa Peru Surya Naa Illu India",
-        "url": "https://open.spotify.com/album/2bTvu2JbjPQFRPDdVo2Vae"
-      },
-      "artists": [
-        {
-          "name": "Vishal Dadlani",
-          "url": "https://open.spotify.com/artist/6CXEwIaXYfVJ84biCxqc9k"
-        }
-      ],
-      "duration_ms": 260514,
-      "name": "Sainika",
-      "url": "https://open.spotify.com/track/1yzetU0NF7DWaMIyjkDiJO"
     },
     {
       "added_at": "2025-12-02 10:01:43",
@@ -501,26 +501,6 @@
       "url": "https://open.spotify.com/track/5WnlpdU8nHfbogtkAl6k8E"
     },
     {
-      "added_at": "2026-06-29 03:38:32",
-      "album": {
-        "name": "Village Rocker (From \"Peddi\")",
-        "url": "https://open.spotify.com/album/7FrPq7FDPvx5zVKTIURMqt"
-      },
-      "artists": [
-        {
-          "name": "A.R. Rahman",
-          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
-        },
-        {
-          "name": "Nitesh Aher",
-          "url": "https://open.spotify.com/artist/2lf5Ta8hBg1ZbaqW1aJKM2"
-        }
-      ],
-      "duration_ms": 222080,
-      "name": "Village Rocker (From \"Peddi\")",
-      "url": "https://open.spotify.com/track/1OEGqm9Hgk2LtWGleZ33cr"
-    },
-    {
       "added_at": "2022-01-05 09:39:29",
       "album": {
         "name": "Saaho",
@@ -539,6 +519,26 @@
       "duration_ms": 177761,
       "name": "Bad Boy",
       "url": "https://open.spotify.com/track/1lOcaNzf3u1CGjV88g8MpW"
+    },
+    {
+      "added_at": "2026-06-29 03:38:32",
+      "album": {
+        "name": "Village Rocker (From \"Peddi\")",
+        "url": "https://open.spotify.com/album/7FrPq7FDPvx5zVKTIURMqt"
+      },
+      "artists": [
+        {
+          "name": "A.R. Rahman",
+          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
+        },
+        {
+          "name": "Nitesh Aher",
+          "url": "https://open.spotify.com/artist/2lf5Ta8hBg1ZbaqW1aJKM2"
+        }
+      ],
+      "duration_ms": 222080,
+      "name": "Village Rocker (From \"Peddi\")",
+      "url": "https://open.spotify.com/track/1OEGqm9Hgk2LtWGleZ33cr"
     },
     {
       "added_at": "2025-12-02 10:01:43",
@@ -741,6 +741,26 @@
       "url": "https://open.spotify.com/track/4S4aK9Fc9gfJ3uSE9kyoB8"
     },
     {
+      "added_at": "2022-01-05 09:39:29",
+      "album": {
+        "name": "Yevadu",
+        "url": "https://open.spotify.com/album/4pOqsafnYYQqZcmbfDZDCd"
+      },
+      "artists": [
+        {
+          "name": "Sagar",
+          "url": "https://open.spotify.com/artist/6CWBs7ul78QwnBrcOCwhf5"
+        },
+        {
+          "name": "Ranina Reddy",
+          "url": "https://open.spotify.com/artist/5wr6cv6sLD88vQKkMy8w2H"
+        }
+      ],
+      "duration_ms": 251819,
+      "name": "Pimple Dimple",
+      "url": "https://open.spotify.com/track/4TjRZSNivRDpGKDOL0SlSx"
+    },
+    {
       "added_at": "2025-12-02 10:01:43",
       "album": {
         "name": "Bharat Ane Nenu",
@@ -793,6 +813,22 @@
       "url": "https://open.spotify.com/track/6BQ8arQgffLVGyJdajQSXK"
     },
     {
+      "added_at": "2025-12-02 10:01:43",
+      "album": {
+        "name": "Damarukam",
+        "url": "https://open.spotify.com/album/2clc3aZYwJcXmStbfYS0E3"
+      },
+      "artists": [
+        {
+          "name": "Shankar Mahadevan",
+          "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a"
+        }
+      ],
+      "duration_ms": 294973,
+      "name": "Shiva Shiva Shankara",
+      "url": "https://open.spotify.com/track/4gtLJww6QLeIrFujN8glJg"
+    },
+    {
       "added_at": "2022-01-05 09:39:29",
       "album": {
         "name": "Temper",
@@ -815,22 +851,6 @@
       "duration_ms": 250971,
       "name": "Choolenge Aasma",
       "url": "https://open.spotify.com/track/3RyfIFxOrHLJV3reR37Xwr"
-    },
-    {
-      "added_at": "2025-12-02 10:01:43",
-      "album": {
-        "name": "Damarukam",
-        "url": "https://open.spotify.com/album/2clc3aZYwJcXmStbfYS0E3"
-      },
-      "artists": [
-        {
-          "name": "Shankar Mahadevan",
-          "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a"
-        }
-      ],
-      "duration_ms": 294973,
-      "name": "Shiva Shiva Shankara",
-      "url": "https://open.spotify.com/track/4gtLJww6QLeIrFujN8glJg"
     },
     {
       "added_at": "2025-12-02 10:01:43",
@@ -911,26 +931,6 @@
     {
       "added_at": "2025-12-02 10:01:43",
       "album": {
-        "name": "Darling Prabhas Birthday Special Hit Songs 2019",
-        "url": "https://open.spotify.com/album/1McMY9YKvJpcsGRCav6d7m"
-      },
-      "artists": [
-        {
-          "name": "Ranjith Govind",
-          "url": "https://open.spotify.com/artist/7zFlr6Y537SdALqy0Xfvth"
-        },
-        {
-          "name": "Naveen",
-          "url": "https://open.spotify.com/artist/4xbLzGsR7W5QMlLS08BNGt"
-        }
-      ],
-      "duration_ms": 237232,
-      "name": "My Name Is Billa (From \"Billa\")",
-      "url": "https://open.spotify.com/track/1KE8R4uTm0IzwAzkBufKkK"
-    },
-    {
-      "added_at": "2025-12-02 10:01:43",
-      "album": {
         "name": "Ramayya Vasthavayya",
         "url": "https://open.spotify.com/album/7w8tu9PbmjDrBP8wAe2JRK"
       },
@@ -949,24 +949,24 @@
       "url": "https://open.spotify.com/track/2NOTi5LCnVtftncWP9nXiG"
     },
     {
-      "added_at": "2022-01-05 09:39:29",
+      "added_at": "2025-12-02 10:01:43",
       "album": {
-        "name": "Yevadu",
-        "url": "https://open.spotify.com/album/4pOqsafnYYQqZcmbfDZDCd"
+        "name": "Darling Prabhas Birthday Special Hit Songs 2019",
+        "url": "https://open.spotify.com/album/1McMY9YKvJpcsGRCav6d7m"
       },
       "artists": [
         {
-          "name": "Sagar",
-          "url": "https://open.spotify.com/artist/6CWBs7ul78QwnBrcOCwhf5"
+          "name": "Ranjith Govind",
+          "url": "https://open.spotify.com/artist/7zFlr6Y537SdALqy0Xfvth"
         },
         {
-          "name": "Ranina Reddy",
-          "url": "https://open.spotify.com/artist/5wr6cv6sLD88vQKkMy8w2H"
+          "name": "Naveen",
+          "url": "https://open.spotify.com/artist/4xbLzGsR7W5QMlLS08BNGt"
         }
       ],
-      "duration_ms": 251819,
-      "name": "Pimple Dimple",
-      "url": "https://open.spotify.com/track/4TjRZSNivRDpGKDOL0SlSx"
+      "duration_ms": 237232,
+      "name": "My Name Is Billa (From \"Billa\")",
+      "url": "https://open.spotify.com/track/1KE8R4uTm0IzwAzkBufKkK"
     },
     {
       "added_at": "2025-12-02 10:01:43",

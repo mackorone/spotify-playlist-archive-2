@@ -437,6 +437,24 @@
     },
     {
       "album": {
+        "name": "Afrikaanse Baby",
+        "url": "https://open.spotify.com/album/23XdVnHX1PUAfINiy1Nui3"
+      },
+      "artists": [
+        {
+          "name": "Hendriek Bleik",
+          "url": "https://open.spotify.com/artist/4k0tcb0DEpNlQzOD8mKtCT"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146833,
+      "name": "Afrikaanse Baby",
+      "url": "https://open.spotify.com/track/7iN4dzMmabr2CDrMHepFBI"
+    },
+    {
+      "album": {
         "name": "Ultimate Zoid",
         "url": "https://open.spotify.com/album/6umebim7hsEZeR3DfsWmpX"
       },
@@ -2258,7 +2276,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 212718,
       "name": "Brief",
       "url": "https://open.spotify.com/track/1zA437pL5gDbPRNPeYR8fi"
@@ -2844,6 +2862,24 @@
       "duration_ms": 223960,
       "name": "Cherry Lips",
       "url": "https://open.spotify.com/track/3eeGnOzHh8kT1J3cipgTb5"
+    },
+    {
+      "album": {
+        "name": "Cherry Pit",
+        "url": "https://open.spotify.com/album/6wfKDHGt51f5aZN73OWECX"
+      },
+      "artists": [
+        {
+          "name": "All Out Problems",
+          "url": "https://open.spotify.com/artist/6JxJp4ssXkII6PW77lR8Qe"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202285,
+      "name": "Cherry Pit",
+      "url": "https://open.spotify.com/track/6XmYgfEbp790XzR5SUociG"
     },
     {
       "album": {
@@ -3707,6 +3743,24 @@
     },
     {
       "album": {
+        "name": "Dead in LA",
+        "url": "https://open.spotify.com/album/1wJypzBcYpdPBeElgJvskx"
+      },
+      "artists": [
+        {
+          "name": "Our Bodies",
+          "url": "https://open.spotify.com/artist/1WROvbRgHUv2btWps6WzGW"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225038,
+      "name": "Dead in LA",
+      "url": "https://open.spotify.com/track/3bFklBWv7RzbUPPMPDKZYV"
+    },
+    {
+      "album": {
         "name": "Dead Weight",
         "url": "https://open.spotify.com/album/2wmfuymectP3TLRP50kko3"
       },
@@ -4512,6 +4566,24 @@
       "duration_ms": 196588,
       "name": "Don't Stop Believing",
       "url": "https://open.spotify.com/track/62sjLSvrIDVpBjR3WqI6IS"
+    },
+    {
+      "album": {
+        "name": "Donderweer",
+        "url": "https://open.spotify.com/album/2PICDkTnD8hSUQptHxoQeT"
+      },
+      "artists": [
+        {
+          "name": "Dian Roux",
+          "url": "https://open.spotify.com/artist/4BEqu4XnNSCazGvgtSYbOo"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230344,
+      "name": "Donderweer",
+      "url": "https://open.spotify.com/track/4Onr4ELjuCB3JSCTblDbHT"
     },
     {
       "album": {
@@ -6268,7 +6340,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 179646,
       "name": "Geraas",
       "url": "https://open.spotify.com/track/5LD0EBj1uxohnFsXNsvQ41"
@@ -6412,7 +6484,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 145659,
       "name": "GHUBULUZA",
       "url": "https://open.spotify.com/track/5U0jSMQGv5xaWmC1FAaes9"
@@ -6918,7 +6990,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 134651,
       "name": "groot drome, KLEIN SAKKE",
       "url": "https://open.spotify.com/track/7hobozD86POZaUGtUvHF1E"
@@ -8323,6 +8395,24 @@
     },
     {
       "album": {
+        "name": "I'm the Evidence",
+        "url": "https://open.spotify.com/album/0OGhqFPTEVOLek3f3dnITp"
+      },
+      "artists": [
+        {
+          "name": "Babette",
+          "url": "https://open.spotify.com/artist/4U4ZzduTBxu3bSKxWo3DJa"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192343,
+      "name": "I'm the Evidence",
+      "url": "https://open.spotify.com/track/6fYgcG1G63KpfaL3SU8tA9"
+    },
+    {
+      "album": {
         "name": "Iemand Anders",
         "url": "https://open.spotify.com/album/3f6FXe5rpR9JISvkT7C7bl"
       },
@@ -9435,6 +9525,24 @@
     },
     {
       "album": {
+        "name": "Kruispad",
+        "url": "https://open.spotify.com/album/4AcQbCsXHEqxN8DdevvjbS"
+      },
+      "artists": [
+        {
+          "name": "RAAF",
+          "url": "https://open.spotify.com/artist/66vg0qEPZEfpw4hZcrzsGi"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 371202,
+      "name": "Kruispad",
+      "url": "https://open.spotify.com/track/16WvxcWwG3Op0hIclKRLrO"
+    },
+    {
+      "album": {
         "name": "Kwart Voor Agt",
         "url": "https://open.spotify.com/album/4xBSzNEi7mGjeLmZd3GGAN"
       },
@@ -9742,7 +9850,7 @@
       ],
       "date_added": "2024-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 151329,
       "name": "Lego",
       "url": "https://open.spotify.com/track/7nyB4Ld3JW9cTC0zv3v3nJ"
@@ -9818,7 +9926,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 273674,
       "name": "Liewe Heiden",
       "url": "https://open.spotify.com/track/2GeokH1mbKOPkbkivgHYEe"
@@ -10106,7 +10214,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 179855,
       "name": "Long Way Down",
       "url": "https://open.spotify.com/track/4p1Ff1v4iZGGe1gPhcs18U"
@@ -12645,6 +12753,24 @@
     },
     {
       "album": {
+        "name": "Penguin Small",
+        "url": "https://open.spotify.com/album/6vckJ8klWEbGiHSRMQYM3Y"
+      },
+      "artists": [
+        {
+          "name": "Metro Villa",
+          "url": "https://open.spotify.com/artist/5ix8M9VgoCHupwSJu5022W"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 267945,
+      "name": "Penguin Small",
+      "url": "https://open.spotify.com/track/3wxY93aaiHl4NAkPN2QgYy"
+    },
+    {
+      "album": {
         "name": "Penny Sleeps",
         "url": "https://open.spotify.com/album/7ddzeb1G5JmAqTagzbphFU"
       },
@@ -13586,6 +13712,24 @@
       "duration_ms": 166588,
       "name": "roadkill~",
       "url": "https://open.spotify.com/track/7oPBtckFtCURWFEn55xb2C"
+    },
+    {
+      "album": {
+        "name": "Robot Girlfriend (Unplugged)",
+        "url": "https://open.spotify.com/album/1jFEVPi9njkwc8dBBcboSB"
+      },
+      "artists": [
+        {
+          "name": "Kabaal Klankbaan",
+          "url": "https://open.spotify.com/artist/4HrNCPJFdxokdkYcRHk4mb"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215980,
+      "name": "Robot Girlfriend (Unplugged)",
+      "url": "https://open.spotify.com/track/0PsZ3C0d5LMq3SazB4qMza"
     },
     {
       "album": {
@@ -14540,7 +14684,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 204435,
       "name": "Skeur My in Twee",
       "url": "https://open.spotify.com/track/3hwLdzX3gbmiOyjVvDx6px"
@@ -15138,7 +15282,7 @@
       ],
       "date_added": "2025-03-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 266868,
       "name": "Sonskyn Vrou",
       "url": "https://open.spotify.com/track/30xeRzXZ2B8fm1T0TcPccl"
@@ -17175,6 +17319,24 @@
     },
     {
       "album": {
+        "name": "Too Bad",
+        "url": "https://open.spotify.com/album/1VX5hKU3Mbn75FtvDFhoFv"
+      },
+      "artists": [
+        {
+          "name": "VlaMaste",
+          "url": "https://open.spotify.com/artist/6rN6GjRQQ1Zhi6XjcBtQp7"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190290,
+      "name": "Too Bad",
+      "url": "https://open.spotify.com/track/61BxF64i3cWiV3qNIxdndA"
+    },
+    {
+      "album": {
         "name": "Fine thanks, and you?",
         "url": "https://open.spotify.com/album/7w9HwmPatYwQd2MgIUqyM8"
       },
@@ -17454,7 +17616,7 @@
       ],
       "date_added": "2025-01-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 228804,
       "name": "U Wanna?",
       "url": "https://open.spotify.com/track/7BPTBvp60w8GUxtl60uhxY"
@@ -17884,6 +18046,24 @@
       "duration_ms": 161424,
       "name": "Versmoor",
       "url": "https://open.spotify.com/track/4meblP6oLazdZUZPIizdbh"
+    },
+    {
+      "album": {
+        "name": "Verwag",
+        "url": "https://open.spotify.com/album/1Joq6pbiJBQh0OwsqDiXdI"
+      },
+      "artists": [
+        {
+          "name": "Tot Stilstand",
+          "url": "https://open.spotify.com/artist/7DLmVHAVKRMGZuA1KEk11S"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202894,
+      "name": "Verwag",
+      "url": "https://open.spotify.com/track/13xa30KT5OsWNeUlBpeEhK"
     },
     {
       "album": {

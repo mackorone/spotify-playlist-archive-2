@@ -1,6 +1,6 @@
 {
   "description": "Novidades e hits do pop nacional pra te deixar mais leve. Foto: Vitor Kley",
-  "num_followers": 432655,
+  "num_followers": 432628,
   "original_name": "Pop Leve",
   "owner": {
     "name": "Spotify",
@@ -295,6 +295,30 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
+        "name": "NOVA: eu posso at\u00e9 n\u00e3o ser um g\u00eanio",
+        "url": "https://open.spotify.com/album/0QfwStEnVuZVqgy6lfjLuC"
+      },
+      "artists": [
+        {
+          "name": "Podpah Records",
+          "url": "https://open.spotify.com/artist/2T7D6AqqCy0OIZyx3m8829"
+        },
+        {
+          "name": "Marcelo Tofani",
+          "url": "https://open.spotify.com/artist/59EQw7iHjbElOkznITe43m"
+        },
+        {
+          "name": "Davi Horta",
+          "url": "https://open.spotify.com/artist/2ia6PDZ2wzFoPyCxuPnCaD"
+        }
+      ],
+      "duration_ms": 112000,
+      "name": "NOVA: eu posso at\u00e9 n\u00e3o ser um g\u00eanio",
+      "url": "https://open.spotify.com/track/5Mdjy9au3KNC5PqmYbdVeX"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
         "name": "Fuleragem",
         "url": "https://open.spotify.com/album/6yM3HKN6TnSYbGqrJZaqWO"
       },
@@ -371,30 +395,6 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "NOVA: eu posso at\u00e9 n\u00e3o ser um g\u00eanio",
-        "url": "https://open.spotify.com/album/0QfwStEnVuZVqgy6lfjLuC"
-      },
-      "artists": [
-        {
-          "name": "Podpah Records",
-          "url": "https://open.spotify.com/artist/2T7D6AqqCy0OIZyx3m8829"
-        },
-        {
-          "name": "Marcelo Tofani",
-          "url": "https://open.spotify.com/artist/59EQw7iHjbElOkznITe43m"
-        },
-        {
-          "name": "Davi Horta",
-          "url": "https://open.spotify.com/artist/2ia6PDZ2wzFoPyCxuPnCaD"
-        }
-      ],
-      "duration_ms": 112000,
-      "name": "NOVA: eu posso at\u00e9 n\u00e3o ser um g\u00eanio",
-      "url": "https://open.spotify.com/track/5Mdjy9au3KNC5PqmYbdVeX"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
         "name": "O Fim do Planeta Azul",
         "url": "https://open.spotify.com/album/3Yhx5e16SeM79GZC9SBOQM"
       },
@@ -407,6 +407,22 @@
       "duration_ms": 206739,
       "name": "O Fim do Planeta Azul",
       "url": "https://open.spotify.com/track/7i1G8Z7ylrF8TwsrsVhAA6"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
+        "name": "A Menina Dan\u00e7a",
+        "url": "https://open.spotify.com/album/6aNPMqIIQKlCZWWEQVOggq"
+      },
+      "artists": [
+        {
+          "name": "Ananda",
+          "url": "https://open.spotify.com/artist/2TqXAXuNUnnzzCTuAs5DX5"
+        }
+      ],
+      "duration_ms": 177978,
+      "name": "A Menina Dan\u00e7a",
+      "url": "https://open.spotify.com/track/1yBwbJLOt9BcGIfrULEfun"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -431,22 +447,6 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "A Menina Dan\u00e7a",
-        "url": "https://open.spotify.com/album/6aNPMqIIQKlCZWWEQVOggq"
-      },
-      "artists": [
-        {
-          "name": "Ananda",
-          "url": "https://open.spotify.com/artist/2TqXAXuNUnnzzCTuAs5DX5"
-        }
-      ],
-      "duration_ms": 177978,
-      "name": "A Menina Dan\u00e7a",
-      "url": "https://open.spotify.com/track/1yBwbJLOt9BcGIfrULEfun"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
         "name": "N\u00e3o Resisto",
         "url": "https://open.spotify.com/album/11UAPwO6V0XwUxs0cd5Dhm"
       },
@@ -467,18 +467,22 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Navio",
-        "url": "https://open.spotify.com/album/3uTPn1oRVyrY4aLFm9yCgg"
+        "name": "Sussurrou",
+        "url": "https://open.spotify.com/album/4XdszGEKZYCWSpB3cwEONA"
       },
       "artists": [
         {
-          "name": "Sim\u00e3o",
-          "url": "https://open.spotify.com/artist/2wkEw9j9xteOnF00DqUI34"
+          "name": "Guga Lamar",
+          "url": "https://open.spotify.com/artist/3QigRg4SZFhg2NWT9LD80N"
+        },
+        {
+          "name": "IVYSON",
+          "url": "https://open.spotify.com/artist/4oZ941RuRcTCaWxV8YptJu"
         }
       ],
-      "duration_ms": 182678,
-      "name": "Navio",
-      "url": "https://open.spotify.com/track/7qzbZOrOhXz3V0H5uXFL8P"
+      "duration_ms": 165500,
+      "name": "Sussurrou",
+      "url": "https://open.spotify.com/track/0icRdAELjHn3D3nKjSSDkh"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -519,22 +523,18 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Final de Semana",
-        "url": "https://open.spotify.com/album/0hVVFYhXLucCmoMEjUmC91"
+        "name": "Navio",
+        "url": "https://open.spotify.com/album/3uTPn1oRVyrY4aLFm9yCgg"
       },
       "artists": [
         {
-          "name": "Leo Dpaula",
-          "url": "https://open.spotify.com/artist/119DJqAN7mjGXPf6k8XPTg"
-        },
-        {
-          "name": "Vicka",
-          "url": "https://open.spotify.com/artist/5ITGPHkPyU6uvvrhMjCGai"
+          "name": "Sim\u00e3o",
+          "url": "https://open.spotify.com/artist/2wkEw9j9xteOnF00DqUI34"
         }
       ],
-      "duration_ms": 183363,
-      "name": "Final de Semana",
-      "url": "https://open.spotify.com/track/2Qu4IxBRzk0HpqgUwwwIMN"
+      "duration_ms": 182678,
+      "name": "Navio",
+      "url": "https://open.spotify.com/track/7qzbZOrOhXz3V0H5uXFL8P"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -563,6 +563,26 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
+        "name": "Final de Semana",
+        "url": "https://open.spotify.com/album/0hVVFYhXLucCmoMEjUmC91"
+      },
+      "artists": [
+        {
+          "name": "Leo Dpaula",
+          "url": "https://open.spotify.com/artist/119DJqAN7mjGXPf6k8XPTg"
+        },
+        {
+          "name": "Vicka",
+          "url": "https://open.spotify.com/artist/5ITGPHkPyU6uvvrhMjCGai"
+        }
+      ],
+      "duration_ms": 183363,
+      "name": "Final de Semana",
+      "url": "https://open.spotify.com/track/2Qu4IxBRzk0HpqgUwwwIMN"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
         "name": "TUDO VAI SER COMO DEVE SER (Deluxe)",
         "url": "https://open.spotify.com/album/33uSEqj6YybfciJaKJlHsb"
       },
@@ -575,58 +595,6 @@
       "duration_ms": 202285,
       "name": "Seu Her\u00f3i",
       "url": "https://open.spotify.com/track/4fjX60Go7EkJNuUPz2Snqq"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
-        "name": "Quando me ver passar",
-        "url": "https://open.spotify.com/album/2xUiJzdSoTEB16fD117fR7"
-      },
-      "artists": [
-        {
-          "name": "Bryan Behr",
-          "url": "https://open.spotify.com/artist/1nbIxJpSdhe1dzImxd8WfF"
-        }
-      ],
-      "duration_ms": 134753,
-      "name": "Quando me ver passar",
-      "url": "https://open.spotify.com/track/2CUIL76u0Nh37k1hcIwC4P"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
-        "name": "Camila",
-        "url": "https://open.spotify.com/album/40FPjU7VemrLrAzSLWWXpn"
-      },
-      "artists": [
-        {
-          "name": "Bruno Chelles",
-          "url": "https://open.spotify.com/artist/0QRmYyPJ4gzQmSVWMYgF2d"
-        }
-      ],
-      "duration_ms": 148786,
-      "name": "Camila",
-      "url": "https://open.spotify.com/track/62mxnhi9nH86C2AhmVik9L"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
-        "name": "Quero Descobrir",
-        "url": "https://open.spotify.com/album/5wzKrU0eUxhcdf6nNxtBze"
-      },
-      "artists": [
-        {
-          "name": "Doral",
-          "url": "https://open.spotify.com/artist/3yMvydJf1VUFfuFjdYK3Hp"
-        },
-        {
-          "name": "Reis do Nada",
-          "url": "https://open.spotify.com/artist/53uVJS9yN2F0iVsZU05or3"
-        }
-      ],
-      "duration_ms": 177647,
-      "name": "Quero Descobrir",
-      "url": "https://open.spotify.com/track/2IqfiQXWiJs4uWUO3GGcM0"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -651,6 +619,58 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
+        "name": "Quando me ver passar",
+        "url": "https://open.spotify.com/album/2xUiJzdSoTEB16fD117fR7"
+      },
+      "artists": [
+        {
+          "name": "Bryan Behr",
+          "url": "https://open.spotify.com/artist/1nbIxJpSdhe1dzImxd8WfF"
+        }
+      ],
+      "duration_ms": 134753,
+      "name": "Quando me ver passar",
+      "url": "https://open.spotify.com/track/2CUIL76u0Nh37k1hcIwC4P"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
+        "name": "Quero Descobrir",
+        "url": "https://open.spotify.com/album/5wzKrU0eUxhcdf6nNxtBze"
+      },
+      "artists": [
+        {
+          "name": "Doral",
+          "url": "https://open.spotify.com/artist/3yMvydJf1VUFfuFjdYK3Hp"
+        },
+        {
+          "name": "Reis do Nada",
+          "url": "https://open.spotify.com/artist/53uVJS9yN2F0iVsZU05or3"
+        }
+      ],
+      "duration_ms": 177647,
+      "name": "Quero Descobrir",
+      "url": "https://open.spotify.com/track/2IqfiQXWiJs4uWUO3GGcM0"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
+        "name": "Camila",
+        "url": "https://open.spotify.com/album/40FPjU7VemrLrAzSLWWXpn"
+      },
+      "artists": [
+        {
+          "name": "Bruno Chelles",
+          "url": "https://open.spotify.com/artist/0QRmYyPJ4gzQmSVWMYgF2d"
+        }
+      ],
+      "duration_ms": 148786,
+      "name": "Camila",
+      "url": "https://open.spotify.com/track/62mxnhi9nH86C2AhmVik9L"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
         "name": "Do Outro Lado da Avenida",
         "url": "https://open.spotify.com/album/4vmcqR8xKACMPvBX1R79qe"
       },
@@ -663,22 +683,6 @@
       "duration_ms": 231413,
       "name": "A \u00daltima Can\u00e7\u00e3o De Amor",
       "url": "https://open.spotify.com/track/3awnK0B1KMlpxLkhW2CewR"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
-        "name": "Bela Vista, 133",
-        "url": "https://open.spotify.com/album/47l7dEphOlDIUb0anLNH0w"
-      },
-      "artists": [
-        {
-          "name": "Bryan Behr",
-          "url": "https://open.spotify.com/artist/1nbIxJpSdhe1dzImxd8WfF"
-        }
-      ],
-      "duration_ms": 143810,
-      "name": "Concreto, ferro e saudade",
-      "url": "https://open.spotify.com/track/5F93PvARHaMpnkzCdK7rkQ"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -699,22 +703,18 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Sussurrou",
-        "url": "https://open.spotify.com/album/4XdszGEKZYCWSpB3cwEONA"
+        "name": "Bela Vista, 133",
+        "url": "https://open.spotify.com/album/47l7dEphOlDIUb0anLNH0w"
       },
       "artists": [
         {
-          "name": "Guga Lamar",
-          "url": "https://open.spotify.com/artist/3QigRg4SZFhg2NWT9LD80N"
-        },
-        {
-          "name": "IVYSON",
-          "url": "https://open.spotify.com/artist/4oZ941RuRcTCaWxV8YptJu"
+          "name": "Bryan Behr",
+          "url": "https://open.spotify.com/artist/1nbIxJpSdhe1dzImxd8WfF"
         }
       ],
-      "duration_ms": 165500,
-      "name": "Sussurrou",
-      "url": "https://open.spotify.com/track/0icRdAELjHn3D3nKjSSDkh"
+      "duration_ms": 143810,
+      "name": "Concreto, ferro e saudade",
+      "url": "https://open.spotify.com/track/5F93PvARHaMpnkzCdK7rkQ"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -763,18 +763,18 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Setembro",
-        "url": "https://open.spotify.com/album/664fP87yIBwGsVN1ceZjO5"
+        "name": "Deixa Eu Te Amar",
+        "url": "https://open.spotify.com/album/4LK8RiByhQv0Jh8XEGbTwI"
       },
       "artists": [
         {
-          "name": "Sim\u00e3o",
-          "url": "https://open.spotify.com/artist/2wkEw9j9xteOnF00DqUI34"
+          "name": "Sofia Oliveira",
+          "url": "https://open.spotify.com/artist/5B4uV21S8qu6VkJ5diJsLC"
         }
       ],
-      "duration_ms": 181690,
-      "name": "Setembro",
-      "url": "https://open.spotify.com/track/5R7UoAtZIQACKBWe4nY7Mi"
+      "duration_ms": 153765,
+      "name": "Deixa Eu Te Amar",
+      "url": "https://open.spotify.com/track/3OgUROJuhlVT1Sa8KQAcMd"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -819,6 +819,22 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
+        "name": "Setembro",
+        "url": "https://open.spotify.com/album/664fP87yIBwGsVN1ceZjO5"
+      },
+      "artists": [
+        {
+          "name": "Sim\u00e3o",
+          "url": "https://open.spotify.com/artist/2wkEw9j9xteOnF00DqUI34"
+        }
+      ],
+      "duration_ms": 181690,
+      "name": "Setembro",
+      "url": "https://open.spotify.com/track/5R7UoAtZIQACKBWe4nY7Mi"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
         "name": "Noturno",
         "url": "https://open.spotify.com/album/4gXC0yDQK58P5Baj1C49PA"
       },
@@ -835,18 +851,18 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Deixa Eu Te Amar",
-        "url": "https://open.spotify.com/album/4LK8RiByhQv0Jh8XEGbTwI"
+        "name": "Inimagin\u00e1vel (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/1AjehfvtwQTt5vFZMbv8Ue"
       },
       "artists": [
         {
-          "name": "Sofia Oliveira",
-          "url": "https://open.spotify.com/artist/5B4uV21S8qu6VkJ5diJsLC"
+          "name": "Rod Melim",
+          "url": "https://open.spotify.com/artist/1jrAx0NUqEwHHkkxD2UbAM"
         }
       ],
-      "duration_ms": 153765,
-      "name": "Deixa Eu Te Amar",
-      "url": "https://open.spotify.com/track/3OgUROJuhlVT1Sa8KQAcMd"
+      "duration_ms": 189073,
+      "name": "M\u00e1gica - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/3FH8pFYgAjejTNrztxUU0B"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -871,22 +887,6 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Inimagin\u00e1vel (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/1AjehfvtwQTt5vFZMbv8Ue"
-      },
-      "artists": [
-        {
-          "name": "Rod Melim",
-          "url": "https://open.spotify.com/artist/1jrAx0NUqEwHHkkxD2UbAM"
-        }
-      ],
-      "duration_ms": 189073,
-      "name": "M\u00e1gica - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/3FH8pFYgAjejTNrztxUU0B"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
         "name": "Pura Magia",
         "url": "https://open.spotify.com/album/6R7mMrwV8JIgnQWulpGT8X"
       },
@@ -903,22 +903,6 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Muita Sede",
-        "url": "https://open.spotify.com/album/6KPdqbAdr9hFFzOxfd9SmT"
-      },
-      "artists": [
-        {
-          "name": "Filipe Toca",
-          "url": "https://open.spotify.com/artist/0jODqzGbGbc5yl0nfnGhVZ"
-        }
-      ],
-      "duration_ms": 185166,
-      "name": "Outro \u00c1udio Meu",
-      "url": "https://open.spotify.com/track/45eC4p277r4CJukj5RZiHN"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
         "name": "Camomila",
         "url": "https://open.spotify.com/album/2nJ0mtFA55IltDGnAlXhYl"
       },
@@ -931,6 +915,22 @@
       "duration_ms": 190000,
       "name": "Camomila",
       "url": "https://open.spotify.com/track/5ArcYmUZCUH5tVQCNP7IhR"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
+        "name": "Muita Sede",
+        "url": "https://open.spotify.com/album/6KPdqbAdr9hFFzOxfd9SmT"
+      },
+      "artists": [
+        {
+          "name": "Filipe Toca",
+          "url": "https://open.spotify.com/artist/0jODqzGbGbc5yl0nfnGhVZ"
+        }
+      ],
+      "duration_ms": 185166,
+      "name": "Outro \u00c1udio Meu",
+      "url": "https://open.spotify.com/track/45eC4p277r4CJukj5RZiHN"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -1011,18 +1011,18 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "N\u00e3o H\u00e1 Nada Mais Honesto Que Um Sonho",
-        "url": "https://open.spotify.com/album/26qyuO801t5LJ8ApwgpB58"
+        "name": "A Festa Que Minha Cabe\u00e7a Faz",
+        "url": "https://open.spotify.com/album/4IMUVuMVO2DiLJ3Cz7yFwD"
       },
       "artists": [
         {
-          "name": "Jade Baraldo",
-          "url": "https://open.spotify.com/artist/5sz2Sp7OkasBBmDkKerv45"
+          "name": "Sim\u00e3o",
+          "url": "https://open.spotify.com/artist/2wkEw9j9xteOnF00DqUI34"
         }
       ],
-      "duration_ms": 211295,
-      "name": "Doente",
-      "url": "https://open.spotify.com/track/2oXtA7nfgRgwZOMt3RCu7L"
+      "duration_ms": 172500,
+      "name": "Sem Ela",
+      "url": "https://open.spotify.com/track/2R7JgqigrKtftAAJrCVBDk"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -1063,6 +1063,22 @@
       "duration_ms": 145130,
       "name": "L\u00e1 Vem Voc\u00ea",
       "url": "https://open.spotify.com/track/48rkL7YjjRwa66GceSkOHl"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
+        "name": "N\u00e3o H\u00e1 Nada Mais Honesto Que Um Sonho",
+        "url": "https://open.spotify.com/album/26qyuO801t5LJ8ApwgpB58"
+      },
+      "artists": [
+        {
+          "name": "Jade Baraldo",
+          "url": "https://open.spotify.com/artist/5sz2Sp7OkasBBmDkKerv45"
+        }
+      ],
+      "duration_ms": 211295,
+      "name": "Doente",
+      "url": "https://open.spotify.com/track/2oXtA7nfgRgwZOMt3RCu7L"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -1155,18 +1171,18 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "s\u00f3 n\u00f3s dois",
-        "url": "https://open.spotify.com/album/2kuhmuTN0leFEBwPDJbKzs"
+        "name": "QUASE",
+        "url": "https://open.spotify.com/album/5i3ZFneZMIxAtBSpcQFyFZ"
       },
       "artists": [
         {
-          "name": "Davi Sham\u00e1",
-          "url": "https://open.spotify.com/artist/2VYUK62O7RydFXkOBS7rGV"
+          "name": "Gabi Vicari",
+          "url": "https://open.spotify.com/artist/5A0FNnwAduqJICXU1PGBg8"
         }
       ],
-      "duration_ms": 180526,
-      "name": "s\u00f3 n\u00f3s dois",
-      "url": "https://open.spotify.com/track/5UabYY9L9GDv2ua4NGY9MV"
+      "duration_ms": 158023,
+      "name": "QUASE",
+      "url": "https://open.spotify.com/track/5df0v8MZSS3Tp5f1dgVSjo"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -1187,6 +1203,22 @@
       "duration_ms": 187154,
       "name": "Del Amor Una Bandera",
       "url": "https://open.spotify.com/track/2UVQCFIHDHAvLEABsn5bqE"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
+        "name": "s\u00f3 n\u00f3s dois",
+        "url": "https://open.spotify.com/album/2kuhmuTN0leFEBwPDJbKzs"
+      },
+      "artists": [
+        {
+          "name": "Davi Sham\u00e1",
+          "url": "https://open.spotify.com/artist/2VYUK62O7RydFXkOBS7rGV"
+        }
+      ],
+      "duration_ms": 180526,
+      "name": "s\u00f3 n\u00f3s dois",
+      "url": "https://open.spotify.com/track/5UabYY9L9GDv2ua4NGY9MV"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -1251,6 +1283,22 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
+        "name": "Minha Solid\u00e3o",
+        "url": "https://open.spotify.com/album/1xlzjASuzIOSk3l2SVQdSu"
+      },
+      "artists": [
+        {
+          "name": "Luisa Meirelles",
+          "url": "https://open.spotify.com/artist/0lwH9AE7SHTN8JZf0lYZmU"
+        }
+      ],
+      "duration_ms": 184380,
+      "name": "Minha Solid\u00e3o",
+      "url": "https://open.spotify.com/track/2g6MDfkuJglDyRR2LREkfS"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
         "name": "Ressaca de saudade",
         "url": "https://open.spotify.com/album/5vZFGhNC15YJ7yow6y2MM9"
       },
@@ -1287,54 +1335,6 @@
     {
       "added_at": "2026-11-27 03:00:38",
       "album": {
-        "name": "Minha Solid\u00e3o",
-        "url": "https://open.spotify.com/album/1xlzjASuzIOSk3l2SVQdSu"
-      },
-      "artists": [
-        {
-          "name": "Luisa Meirelles",
-          "url": "https://open.spotify.com/artist/0lwH9AE7SHTN8JZf0lYZmU"
-        }
-      ],
-      "duration_ms": 184380,
-      "name": "Minha Solid\u00e3o",
-      "url": "https://open.spotify.com/track/2g6MDfkuJglDyRR2LREkfS"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
-        "name": "QUASE",
-        "url": "https://open.spotify.com/album/5i3ZFneZMIxAtBSpcQFyFZ"
-      },
-      "artists": [
-        {
-          "name": "Gabi Vicari",
-          "url": "https://open.spotify.com/artist/5A0FNnwAduqJICXU1PGBg8"
-        }
-      ],
-      "duration_ms": 158023,
-      "name": "QUASE",
-      "url": "https://open.spotify.com/track/5df0v8MZSS3Tp5f1dgVSjo"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
-        "name": "Cen\u00e1rio a Dois",
-        "url": "https://open.spotify.com/album/34vZmU9FRIXRJqL01Vz2w8"
-      },
-      "artists": [
-        {
-          "name": "RAY",
-          "url": "https://open.spotify.com/artist/4oYYR4eNAYMvum6DfqhHot"
-        }
-      ],
-      "duration_ms": 221099,
-      "name": "Cen\u00e1rio a Dois",
-      "url": "https://open.spotify.com/track/2Xn3GarBXoDiQhK7wm5CPD"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
         "name": "QUANDO ASSUM VOAR",
         "url": "https://open.spotify.com/album/0m909aW6kNTzgB05lzga06"
       },
@@ -1351,6 +1351,22 @@
       "duration_ms": 175801,
       "name": "QUANDO ASSUM VOAR",
       "url": "https://open.spotify.com/track/5yNhzae5tKwrQgiXVJtpcq"
+    },
+    {
+      "added_at": "2026-11-27 03:00:38",
+      "album": {
+        "name": "Cen\u00e1rio a Dois",
+        "url": "https://open.spotify.com/album/34vZmU9FRIXRJqL01Vz2w8"
+      },
+      "artists": [
+        {
+          "name": "RAY",
+          "url": "https://open.spotify.com/artist/4oYYR4eNAYMvum6DfqhHot"
+        }
+      ],
+      "duration_ms": 221099,
+      "name": "Cen\u00e1rio a Dois",
+      "url": "https://open.spotify.com/track/2Xn3GarBXoDiQhK7wm5CPD"
     },
     {
       "added_at": "2026-11-27 03:00:38",
@@ -1443,22 +1459,6 @@
       "duration_ms": 195718,
       "name": "GOSTO DE VOC\u00ca",
       "url": "https://open.spotify.com/track/0Wk81KrRymVXfLVmJcpfnZ"
-    },
-    {
-      "added_at": "2026-11-27 03:00:38",
-      "album": {
-        "name": "A Festa Que Minha Cabe\u00e7a Faz",
-        "url": "https://open.spotify.com/album/4IMUVuMVO2DiLJ3Cz7yFwD"
-      },
-      "artists": [
-        {
-          "name": "Sim\u00e3o",
-          "url": "https://open.spotify.com/artist/2wkEw9j9xteOnF00DqUI34"
-        }
-      ],
-      "duration_ms": 172500,
-      "name": "Sem Ela",
-      "url": "https://open.spotify.com/track/2R7JgqigrKtftAAJrCVBDk"
     },
     {
       "added_at": "2026-11-27 03:00:38",

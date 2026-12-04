@@ -2,9 +2,9 @@
 
 ### [ТОП ПОП 2026](https://open.spotify.com/playlist/37i9dQZF1DX5Wynp5mlXCZ)
 
-> Українські та світові артисти в добірці найцікавіших поп треків\. Обкладинка: Dua Lipa
+> Українські та світові артисти в добірці найцікавіших поп треків\. Обкладинка: KADNAY
 
-709 songs - 1 day 12 hr 4 min
+710 songs - 1 day 12 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -14,9 +14,9 @@
 | [2 hands](https://open.spotify.com/track/1f18HzFpegqvH4ibGJyeMJ) | [Tate McRae](https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym) | [2 hands](https://open.spotify.com/album/2BdJwrx2wMJi7x06wWkUFg) | 3:01 | 2024-11-14 | 2024-12-20 |
 | [360](https://open.spotify.com/track/4w2GLmK2wnioVnb5CPQeex) | [Charli xcx](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5) | [BRAT](https://open.spotify.com/album/2lIZef4lzdvZkiiCzvPKj7) | 2:13 | 2024-08-01 | 2024-11-29 |
 | [505 \- Remix](https://open.spotify.com/track/2qGJ5zgXBIfqEjxpAYJ4v7) | [DOROFEEVA](https://open.spotify.com/artist/7wl1m5vgWkCP3cqYVj2noM), [Elysees](https://open.spotify.com/artist/51XJSRmRUa7EifeJld9Wn9) | [505 \(Remix\)](https://open.spotify.com/album/4o3EOvTc73thHnvteMEXoD) | 2:30 | 2026-01-15 | 2026-05-14 |
-| [747](https://open.spotify.com/track/0fOk5gmlKmhKEmSWpI6Cc0) | [DOROFEEVA](https://open.spotify.com/artist/7wl1m5vgWkCP3cqYVj2noM) | [747](https://open.spotify.com/album/3J3ITSVDv3uw2gdOB2EtRR) | 2:53 | 2026-08-06 |  |
+| [747](https://open.spotify.com/track/0fOk5gmlKmhKEmSWpI6Cc0) | [DOROFEEVA](https://open.spotify.com/artist/7wl1m5vgWkCP3cqYVj2noM) | [747](https://open.spotify.com/album/3J3ITSVDv3uw2gdOB2EtRR) | 2:53 | 2026-08-06 | 2026-12-03 |
 | [911](https://open.spotify.com/track/16Ssmu3cwZjySQWJ8MXyZt) | [LAUD](https://open.spotify.com/artist/5SFA8vO07EK8SGJVdr9mX6) | [911](https://open.spotify.com/album/3pKldQ7aSXiE9qD6oaxNre) | 2:22 | 2025-06-19 | 2025-07-11 |
-| [A Little More](https://open.spotify.com/track/18FN1Kz7KMF0ujN6ID4ans) | [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V) | [A Little More](https://open.spotify.com/album/0FFwoqf6fRZCxERyjIOI4X) | 3:12 | 2025-08-07 |  |
+| [A Little More](https://open.spotify.com/track/18FN1Kz7KMF0ujN6ID4ans) | [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V) | [A Little More](https://open.spotify.com/album/0FFwoqf6fRZCxERyjIOI4X) | 3:12 | 2025-08-07 | 2026-12-03 |
 | [Abracadabra](https://open.spotify.com/track/5ZLUm9eab8y3tqQ1OhQSHI) | [Lady Gaga](https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms) | [Abracadabra](https://open.spotify.com/album/2I6LyArz82waG94e9V5B9d) | 3:43 | 2025-02-06 | 2026-04-24 |
 | [Ahi](https://open.spotify.com/track/5rVy4OrfXilu9iQE423JO0) | [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb), [Sam Smith](https://open.spotify.com/artist/2wY79sveU1sp5g7SokKOiI) | [Funk Generation](https://open.spotify.com/album/6z6VObudfoxrvGNC5MtiTY) | 2:37 | 2024-06-27 | 2024-09-14 |
 | [ALL MY LOVE](https://open.spotify.com/track/6iYxkBHyMpsgVxUgfy5fSx) | [Coldplay](https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU) | [Moon Music](https://open.spotify.com/album/5SGtrmYbIo0Dsg4kJ4qjM6) | 3:42 | 2024-10-04 | 2025-03-21 |
@@ -496,7 +496,7 @@
 | [Людина](https://open.spotify.com/track/7Ai5QZHLkaQr0HJt0Z3CIH) | [Jamala](https://open.spotify.com/artist/4EXfia20rgVLyubQiYtOIC), [ONUKA](https://open.spotify.com/artist/2MVGuFg7kJgmXC2RkpJxz6) | [Людина](https://open.spotify.com/album/5kBCsg0PyVsIJ8rVdC4PAP) | 3:48 | 2026-10-15 | 2026-10-23 |
 | [Людина для мене](https://open.spotify.com/track/62vzgg6Lx13JHk5Lzlhuln) | [MAX BARSKIH](https://open.spotify.com/artist/5zXGVPJHUzQPUXKA7AlTi5) | [Людина для мене](https://open.spotify.com/album/4JK6ynAd87SklnVH1P6YpE) | 4:27 | 2026-05-21 | 2026-07-24 |
 | [Люмени](https://open.spotify.com/track/6l1YfMI0d8ODrftaUJEP25) | [Golubenko](https://open.spotify.com/artist/5XPjmh7BsTQfSfp9wqSoJQ) | [Люмени](https://open.spotify.com/album/1zogCq3gjVftrmmlad8v6i) | 2:08 | 2026-03-13 | 2026-03-20 |
-| [Лють](https://open.spotify.com/track/1rUffJvosR7nhsKOPnNe5y) | [KHAYAT](https://open.spotify.com/artist/1YHTEJ3H4Qop7qxN5hZ5jK), [alyona alyona](https://open.spotify.com/artist/2ic3GGGmkixOZP4qnakSA8) | [Лють](https://open.spotify.com/album/7oOjmB9FmNwlNn33H1FxIw) | 2:11 | 2026-11-19 |  |
+| [Лють](https://open.spotify.com/track/1rUffJvosR7nhsKOPnNe5y) | [KHAYAT](https://open.spotify.com/artist/1YHTEJ3H4Qop7qxN5hZ5jK), [alyona alyona](https://open.spotify.com/artist/2ic3GGGmkixOZP4qnakSA8) | [Лють](https://open.spotify.com/album/7oOjmB9FmNwlNn33H1FxIw) | 2:11 | 2026-11-19 | 2026-12-03 |
 | [Лямур](https://open.spotify.com/track/7lmnlYXtiLM0W44QuPmWXp) | [Маша Кондратенко](https://open.spotify.com/artist/1YgQMGLeH8C8Y6552fZ3Lm) | [Лямур](https://open.spotify.com/album/20DldChWyZX9ytEcokOosh) | 2:37 | 2026-03-26 | 2026-04-03 |
 | [Ліза](https://open.spotify.com/track/0L5gNlkXbKJNgKXM7Futrf) | [BRYKULETS](https://open.spotify.com/artist/7JThbRHgQpaRM87SKqPqoB) | [Ліза](https://open.spotify.com/album/2DOtrd6CqfbupbI319TzDy) | 3:01 | 2025-05-01 | 2025-05-16 |
 | [лікую](https://open.spotify.com/track/5nm5ctbjUoTRQkztMaTckL) | [NANA](https://open.spotify.com/artist/5nqfEPmgH1HtrcPJeIt51G) | [лікую](https://open.spotify.com/album/4r026BckhTLJBXMcCnl7e2) | 2:56 | 2024-08-30 | 2024-11-22 |
@@ -605,7 +605,7 @@
 | [Потяг](https://open.spotify.com/track/65LmDmSkJ7Vwims4LP5Rnu) | [Gunna Chorna](https://open.spotify.com/artist/6svqgn8444V7khZxeHQ0c1) | [Потяг](https://open.spotify.com/album/28WLeebIldOpgWN5i68D1N) | 2:35 | 2026-11-05 | 2026-11-20 |
 | [Поясни](https://open.spotify.com/track/6wLeuvh9WPaedJfdjfSUTx) | [Maryna Krut](https://open.spotify.com/artist/1Bmaz25pIQGUjunO4d1a9Z), [ONUKA](https://open.spotify.com/artist/2MVGuFg7kJgmXC2RkpJxz6) | [Поясни](https://open.spotify.com/album/1bzAxGtPbod0mmHZmd9uza) | 3:30 | 2026-04-16 | 2026-04-24 |
 | [прайм](https://open.spotify.com/track/5hW8kk2LOUcaG69EU0K6A1) | [NANA SOLIS](https://open.spotify.com/artist/5nqfEPmgH1HtrcPJeIt51G), [Фабрика Зірок](https://open.spotify.com/artist/0y4n8SgvVOPp74lxOCky84) | [прайм](https://open.spotify.com/album/1EjsCZaIe68tiCiTeHsPlB) | 2:35 | 2026-11-19 | 2026-11-27 |
-| [Привиди](https://open.spotify.com/track/6TAh7usxRITlesov4pgS09) | [Golubenko](https://open.spotify.com/artist/5XPjmh7BsTQfSfp9wqSoJQ), [Shmiska](https://open.spotify.com/artist/0896FugzPOpBDwYEfhMAVY) | [Будинок Художника](https://open.spotify.com/album/2IwuGXatz2kx60pVvVutBd) | 2:36 | 2026-11-19 | 2026-11-27 |
+| [Привиди](https://open.spotify.com/track/6TAh7usxRITlesov4pgS09) | [Golubenko](https://open.spotify.com/artist/5XPjmh7BsTQfSfp9wqSoJQ), [Shmiska](https://open.spotify.com/artist/0896FugzPOpBDwYEfhMAVY) | [Будинок Художника](https://open.spotify.com/album/2IwuGXatz2kx60pVvVutBd) | 2:36 | 2026-11-19 |  |
 | [Привіт\. Hello](https://open.spotify.com/track/6hZJocUHCjpSmWOghwdHkL) | [Jerry Heil](https://open.spotify.com/artist/71DkA619tW0bpaMi4QBzmr) | [Привіт\. Hello](https://open.spotify.com/album/7a4jaPDUORkJUUXCU1X43o) | 3:02 | 2026-03-26 | 2026-07-18 |
 | [Принцеса](https://open.spotify.com/track/08PPxO6VxUG3GBvv4rqafQ) | [Ганна Польська](https://open.spotify.com/artist/2VSBrTn1uztlSxi9zm8nIE), [Лабра Дудлі](https://open.spotify.com/artist/6SKL2QTqSFypGMaQbacibM), [Tember Blanche](https://open.spotify.com/artist/4IGHF22vbC33ColRBUHIXd) | [Принцеса](https://open.spotify.com/album/4VJO30kapvFkWVpwVzA1GE) | 3:27 | 2025-09-05 | 2025-09-19 |
 | [Приставай](https://open.spotify.com/track/3DAT2VfqWZT70HmFPNQXjn) | [The Curly](https://open.spotify.com/artist/1JK4hfx5B8oTtjsfYgaOeD) | [Приставай](https://open.spotify.com/album/3OnrWv1Q70GocwpBHFkeQX) | 2:43 | 2026-10-08 | 2026-11-06 |
@@ -617,6 +617,7 @@
 | [Під пледом](https://open.spotify.com/track/1ZEHCbqnpu2joFrKAiDE8t) | [KLER](https://open.spotify.com/artist/6rHWskJ6ifvI2GNvX1rjui) | [Під пледом](https://open.spotify.com/album/7A7f2QyUidKk2TMiX17vOn) | 2:45 | 2024-10-31 | 2024-12-13 |
 | [Пінаколада](https://open.spotify.com/track/4PMQ591DnjhGRYZNLETsno) | [Vitaliy Kozlovskiy](https://open.spotify.com/artist/1xn58akm1S6uU3ZVbNNfSw) | [Пінаколада](https://open.spotify.com/album/112jvnaQDUj6eHextLkaaS) | 3:15 | 2025-05-15 | 2026-04-24 |
 | [Піони](https://open.spotify.com/track/5NkJKbDnuOtpiITSejQGTh) | [Схожа](https://open.spotify.com/artist/70MEj6TnbVEjYdKgE8ZRGC) | [Піони](https://open.spotify.com/album/1K0SIldIslWPu6pOwBvOyk) | 2:59 | 2024-10-10 | 2024-10-19 |
+| [Раз, два, три](https://open.spotify.com/track/2HOcoDpZXBjFabRDIH1w7y) | [Kadnay](https://open.spotify.com/artist/5uXIaMULUstVp4F5Jq1irJ) | [Раз, два, три](https://open.spotify.com/album/7kheqcctycqh0VUa1DagLi) | 3:22 | 2026-12-03 |  |
 | [Речення](https://open.spotify.com/track/4ZS7HI7WyTJvXkfaaSkIyf) | [MAYOROVA](https://open.spotify.com/artist/3C25DyRTXI62MvfFYBMP7Y) | [Речення](https://open.spotify.com/album/4dUjngMo0uaedjVM0dGbj2) | 2:13 | 2026-09-17 | 2026-10-02 |
 | [РИБКИ ЗА СКЛОМ](https://open.spotify.com/track/1uxwkiscO1SySoGMmIrfh8) | [Jerry Heil](https://open.spotify.com/artist/71DkA619tW0bpaMi4QBzmr) | [АРХЕТИПИ](https://open.spotify.com/album/5Kru1f3VVwSz8LRI9ubVjj) | 2:05 | 2025-05-01 | 2025-05-09 |
 | [РИБОLove](https://open.spotify.com/track/4TuVPo2nomR1QcY2eksuuq) | [Jerry Heil](https://open.spotify.com/artist/71DkA619tW0bpaMi4QBzmr) | [АРХЕТИПИ](https://open.spotify.com/album/5Kru1f3VVwSz8LRI9ubVjj) | 3:04 | 2025-05-01 | 2025-05-09 |
@@ -663,7 +664,7 @@
 | [телепат](https://open.spotify.com/track/29mR5kErscjoPTQEYvmYHV) | [JASE51](https://open.spotify.com/artist/4p0zdj463b929YZnJ5PcJg) | [телепат](https://open.spotify.com/album/698zBjj6KmtkPbc9E7wTzG) | 2:51 | 2026-10-01 | 2026-10-09 |
 | [Температура](https://open.spotify.com/track/4jv6YqdzJSlDfCbvW3F6o6) | [KOLA](https://open.spotify.com/artist/3DUi7MrtGNXwgYKAG3mBCh), [Parfeniuk](https://open.spotify.com/artist/64XGTiElvPUfmJjyWJnW8C) | [Температура](https://open.spotify.com/album/2lCyQUHZvCZeL1kfGOoqTT) | 2:56 | 2024-07-19 | 2025-04-18 |
 | [Ти лиха](https://open.spotify.com/track/2nf6UI96SAnltWFZJzzDtz) | [temstime](https://open.spotify.com/artist/2EKtYTgQP4Lu1PFE6yzEUi) | [PSEUDONYM](https://open.spotify.com/album/7m9OSVhVvgsKz0Tk6dqEEZ) | 2:42 | 2025-08-01 | 2025-08-16 |
-| [Тисяча пісень](https://open.spotify.com/track/2GufmBTxp2K4SyZUJ5xmev) | [KLER](https://open.spotify.com/artist/6rHWskJ6ifvI2GNvX1rjui) | [Тисяча пісень](https://open.spotify.com/album/0PFAI5uq4WBUqkVnZ8YDUV) | 3:51 | 2025-10-30 | 2026-07-24 |
+| [Тисяча пісень](https://open.spotify.com/track/2GufmBTxp2K4SyZUJ5xmev) | [KLER](https://open.spotify.com/artist/6rHWskJ6ifvI2GNvX1rjui) | [Тисяча пісень](https://open.spotify.com/album/0PFAI5uq4WBUqkVnZ8YDUV) | 3:51 | 2025-10-30 |  |
 | [Титанік](https://open.spotify.com/track/4BhZHhEHOPBebQiUoqJrzl) | [KOLA](https://open.spotify.com/artist/3DUi7MrtGNXwgYKAG3mBCh) | [Титанік](https://open.spotify.com/album/1PWaSmD6dd7MXU5s2DXKG2) | 2:36 | 2024-10-18 | 2025-01-14 |
 | [Тих слів](https://open.spotify.com/track/3ht586DecmF8Aglfkj0y7X) | [Tember Blanche](https://open.spotify.com/artist/4IGHF22vbC33ColRBUHIXd) | [Тих слів](https://open.spotify.com/album/4g1RFqWuW9EhIv4xeqCLZw) | 2:54 | 2026-11-12 | 2026-11-20 |
 | [Тихий дощ](https://open.spotify.com/track/4O6ZrjsRsloeEmjCfVCPeZ) | [CHEEV](https://open.spotify.com/artist/0PWfuxCvPtyeCLLWjf4EzJ) | [Тихий дощ](https://open.spotify.com/album/6oe5IqZMIR9oxwCXAHPBci) | 2:26 | 2024-10-31 | 2025-05-02 |

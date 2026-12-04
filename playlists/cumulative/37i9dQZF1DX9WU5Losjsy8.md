@@ -4,7 +4,7 @@
 
 > Mit dieser Playlist hört die Party nie auf!
 
-283 songs - 13 hr 45 min
+284 songs - 13 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -72,6 +72,7 @@
 | [Delfin](https://open.spotify.com/track/4jAHH8WkHiJQP9JlW2PlEi) | [Honk!](https://open.spotify.com/artist/24UmQq4ccfSLpXXurb40ig), [Isi Glück](https://open.spotify.com/artist/6rCSN5ZYcBpBWIY2GEiKdQ) | [Delfin](https://open.spotify.com/album/1mJVITyXpxZqITt9O5iS5i) | 2:55 | 2023-07-14 | 2024-01-19 |
 | [Delfin](https://open.spotify.com/track/5WJEoex0MzOYDk66Knt2iz) | [Isi Glück](https://open.spotify.com/artist/6rCSN5ZYcBpBWIY2GEiKdQ), [Honk!](https://open.spotify.com/artist/24UmQq4ccfSLpXXurb40ig) | [Delfin](https://open.spotify.com/album/2iQfLRK1JiGkgIHcbtgyGY) | 2:55 | 2023-12-19 | 2024-04-19 |
 | [Der Zug hat keine Bremse \- Mallorcastyle Edition](https://open.spotify.com/track/3T4DdPVqWeaC4U7vrIxlKz) | [Mia Julia](https://open.spotify.com/artist/3tN4jv8IaO9UAKTWqpXaV4), [Malle Anja](https://open.spotify.com/artist/7GgR71h3yQSxU4bwfX9gRd), [Lorenz Büffel](https://open.spotify.com/artist/6dKYo2aegt1Cpez6tyd2ai) | [Der Zug hat keine Bremse \(Mallorcastyle Edition\)](https://open.spotify.com/album/1EqQTMuCCCO7wXH8S9pZyZ) | 3:27 | 2023-07-14 |  |
+| [derschönstetaginmeinemleben \- Harris & Ford Remix](https://open.spotify.com/track/6mu3Fxs9NNOcaHy9vCei1h) | [FäaschtBänkler](https://open.spotify.com/artist/5eLTULECbpoiNT8czpulxX), [Harris & Ford](https://open.spotify.com/artist/4FDj6mh458K7m9Txwyj2rt) | [derschönstetaginmeinemleben \(Harris & Ford Remix\)](https://open.spotify.com/album/14J700HFzzx1qgEYbWOrAY) | 3:00 | 2026-12-03 |  |
 | [Dicht im Flieger](https://open.spotify.com/track/6sS77FZh2eJfYBsFUW6hjI) | [Julian Sommer](https://open.spotify.com/artist/77puYb4Nubacm3PAzkY1UQ) | [Dicht im Flieger](https://open.spotify.com/album/1bfKjFlmLw8jFBpJMsvU32) | 3:45 | 2023-07-14 | 2026-08-18 |
 | [Dideldum](https://open.spotify.com/track/0tuq5SYY46Ra31sHgAHnKp) | [GroßstadtEngel](https://open.spotify.com/artist/5h2WkXswHLkZe60EEf3eiG) | [Dideldum](https://open.spotify.com/album/0fojFr89kar4mJGuJsl7zu) | 2:59 | 2026-09-03 | 2026-09-25 |
 | [Die längste Nacht der Welt](https://open.spotify.com/track/5AJhnZPDr8kQ3NqtNGzYWr) | [voXXclub](https://open.spotify.com/artist/1MTZLkTHs5s3jUV5ezuSIu) | [Die längste Nacht der Welt](https://open.spotify.com/album/0Lh5k7AbPLHJdLV4cLbZ7G) | 2:41 | 2026-03-19 | 2026-03-27 |
@@ -283,7 +284,7 @@
 | [Windows 98](https://open.spotify.com/track/5wwRcCJILTtZNfKyHwSdZJ) | [Aline Jost](https://open.spotify.com/artist/2wPCXr6cKxbaCEa7UCyeCC), [Markus Becker](https://open.spotify.com/artist/4JvTPg21oy9Ybu8ISOSWG3) | [Windows 98](https://open.spotify.com/album/33fJ0LxuNqnP4fkI5qyqmn) | 2:41 | 2026-04-02 | 2026-04-16 |
 | [Wir eskalieren](https://open.spotify.com/track/2gxG1d0SZNpJHJFSQlE7Vm) | [FiNCH](https://open.spotify.com/artist/1ZyqnbV7Brg5LgyS4EZCUD), [Mia Julia](https://open.spotify.com/artist/3tN4jv8IaO9UAKTWqpXaV4) | [Wir eskalieren](https://open.spotify.com/album/2XgIdJXUCfdSJIbXAglyHA) | 3:36 | 2023-07-14 |  |
 | [Wir haben Grund zum Feiern](https://open.spotify.com/track/2PEojc0GwYAhnQTi9UAXaH) | [Mickie Krause](https://open.spotify.com/artist/0cXE2SrE0M4Vn7F2NVzG6q) | [Fussball WM Party 2026](https://open.spotify.com/album/4mjHsqQxAmpHpsr8xQOdXF) | 2:57 | 2026-06-11 | 2026-06-26 |
-| [WIR SIND DIE DEUTSCHEN](https://open.spotify.com/track/4zFSajqGWIvzih1dfyfwjP) | [Luca\-Dante Spadafora](https://open.spotify.com/artist/6k9e4mFFVtEAAhGdvJBtqB), [Julian Sommer](https://open.spotify.com/artist/77puYb4Nubacm3PAzkY1UQ), [Andre Schnura](https://open.spotify.com/artist/1kVBxbzTGmSjLrr3dPioHK) | [WIR SIND DIE DEUTSCHEN](https://open.spotify.com/album/602HAtnVA6Z3YC0UOXD8yO) | 2:27 | 2026-05-28 |  |
+| [WIR SIND DIE DEUTSCHEN](https://open.spotify.com/track/4zFSajqGWIvzih1dfyfwjP) | [Luca\-Dante Spadafora](https://open.spotify.com/artist/6k9e4mFFVtEAAhGdvJBtqB), [Julian Sommer](https://open.spotify.com/artist/77puYb4Nubacm3PAzkY1UQ), [Andre Schnura](https://open.spotify.com/artist/1kVBxbzTGmSjLrr3dPioHK) | [WIR SIND DIE DEUTSCHEN](https://open.spotify.com/album/602HAtnVA6Z3YC0UOXD8yO) | 2:27 | 2026-05-28 | 2026-12-03 |
 | [Wir sind zuhause](https://open.spotify.com/track/2Cb4gy45Yh8dzKjq896vyw) | [Mia Julia](https://open.spotify.com/artist/3tN4jv8IaO9UAKTWqpXaV4), [Maxwell](https://open.spotify.com/artist/0b62itBWBdLgiecXjXCqKC) | [Wir sind zuhause](https://open.spotify.com/album/74dlaREzXTWf5mHExvriK3) | 3:15 | 2026-07-30 |  |
 | [Wo ist Florian?](https://open.spotify.com/track/5QdEDO5WNSfzJtm1f3OPfz) | [Die Draufgänger](https://open.spotify.com/artist/6poBa7e0hqMo8tfNjh0TAV) | [Wo ist Florian?](https://open.spotify.com/album/3WowvBLrOoQPKBQixJjrrz) | 2:46 | 2026-06-11 | 2026-06-26 |
 | [WOW!](https://open.spotify.com/track/4xfEcpw3EcHWX3IEEhG5ua) | [Mia Julia](https://open.spotify.com/artist/3tN4jv8IaO9UAKTWqpXaV4), [Marc Eggers](https://open.spotify.com/artist/7jJXsd4MyYxs06qwrs5Wtf) | [WOW!](https://open.spotify.com/album/2M6KtlSMelRaIBneRuXeZg) | 1:59 | 2025-07-09 |  |

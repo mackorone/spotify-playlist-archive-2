@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-29",
-  "description": "Photo : L2B",
+  "description": "Photo : Jul",
   "name": "Best Life",
   "tracks": [
     {
@@ -1070,6 +1070,24 @@
       "duration_ms": 131500,
       "name": "Ballon d'or",
       "url": "https://open.spotify.com/track/79VtonGgvoyENawzktwOrt"
+    },
+    {
+      "album": {
+        "name": "Banana",
+        "url": "https://open.spotify.com/album/5VnOCfUSF5E5C2Rh75MzZk"
+      },
+      "artists": [
+        {
+          "name": "LIMO",
+          "url": "https://open.spotify.com/artist/5xAlCUQtUJeKkomigruxxR"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159416,
+      "name": "Banana",
+      "url": "https://open.spotify.com/track/70twXqI4cPkF8BfhEDuGnl"
     },
     {
       "album": {
@@ -2554,7 +2572,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 123495,
       "name": "Champagne",
       "url": "https://open.spotify.com/track/0x6IplozYNa5nzqm9jawbv"
@@ -4585,6 +4603,24 @@
     },
     {
       "album": {
+        "name": "Ensemble",
+        "url": "https://open.spotify.com/album/2X7BHr9rKRwLeRo5Vph4ds"
+      },
+      "artists": [
+        {
+          "name": "GIMS",
+          "url": "https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160645,
+      "name": "Ensemble",
+      "url": "https://open.spotify.com/track/7ecPn9EQiyAKNkMuyqy9gk"
+    },
+    {
+      "album": {
         "name": "\u00c9TAT DES LIEUX",
         "url": "https://open.spotify.com/album/14kmgUtxkJEi78a7F7TzxW"
       },
@@ -5393,6 +5429,28 @@
     },
     {
       "album": {
+        "name": "Houma",
+        "url": "https://open.spotify.com/album/4nRHGwV7tKkrBAJ2C5yoXv"
+      },
+      "artists": [
+        {
+          "name": "LauCarr\u00e9",
+          "url": "https://open.spotify.com/artist/0NuAhoKXhbTZEQwKzvVYRm"
+        },
+        {
+          "name": "Igothekay",
+          "url": "https://open.spotify.com/artist/6E1rI9vQo14PgtLoyuCouH"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169789,
+      "name": "Houma",
+      "url": "https://open.spotify.com/track/4IXpyCJPImhQ80cSyOI3CP"
+    },
+    {
+      "album": {
         "name": "H\u00c9H\u00c9 H\u00c9",
         "url": "https://open.spotify.com/album/5Ja9Da9rK2h6NwaMSe9Eor"
       },
@@ -5684,6 +5742,24 @@
       "duration_ms": 162000,
       "name": "Jamais trop",
       "url": "https://open.spotify.com/track/1TS2H4EgnFuNENRWcckuIP"
+    },
+    {
+      "album": {
+        "name": "Rien \u00e0 prouver",
+        "url": "https://open.spotify.com/album/1vr3ksphBtGJqiYQW1B9D9"
+      },
+      "artists": [
+        {
+          "name": "Jul",
+          "url": "https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206000,
+      "name": "Je p\u00e8te les plombs",
+      "url": "https://open.spotify.com/track/3cO1eQbsIOXT6w9x0vXLNZ"
     },
     {
       "album": {
@@ -6100,6 +6176,28 @@
       "duration_ms": 175465,
       "name": "Khemem",
       "url": "https://open.spotify.com/track/1KcVcJuQEnUQoQ8IzjsdKV"
+    },
+    {
+      "album": {
+        "name": "Rue Andr\u00e9 Br\u00e9chet",
+        "url": "https://open.spotify.com/album/74kZNtneLHV8DTaKZjPxW5"
+      },
+      "artists": [
+        {
+          "name": "Leto",
+          "url": "https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY"
+        },
+        {
+          "name": "Aya Nakamura",
+          "url": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155796,
+      "name": "Kiffeuse",
+      "url": "https://open.spotify.com/track/0QVfFkcxiojAtGqG7U2Lwg"
     },
     {
       "album": {
@@ -6886,7 +6984,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 171776,
       "name": "L\u00c9 TAL",
       "url": "https://open.spotify.com/track/3jL0jnNJLEC2zUHBtILCXS"
@@ -7876,7 +7974,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 132833,
       "name": "MISS DES MISS",
       "url": "https://open.spotify.com/track/76z3Qyexa0tKqqDnSbqmQw"
@@ -9724,7 +9822,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 172000,
       "name": "Paysage",
       "url": "https://open.spotify.com/track/4fTMiWoGKTcFgSROCiYoLA"
@@ -10072,7 +10170,7 @@
       ],
       "date_added": "2026-03-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 168546,
       "name": "Pocahontas",
       "url": "https://open.spotify.com/track/6P0oYDUPYf2CNJxcokIH09"
@@ -10670,7 +10768,7 @@
       ],
       "date_added": "2026-04-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 137973,
       "name": "REN\u00c9 CAOVILLA",
       "url": "https://open.spotify.com/track/4oJxjHkaEq07v25iTcDIxT"
@@ -11434,6 +11532,24 @@
       "duration_ms": 134379,
       "name": "SENSUAL",
       "url": "https://open.spotify.com/track/2CMTnNnEXPAHqHIlDUyXkE"
+    },
+    {
+      "album": {
+        "name": "Sentiment Moko",
+        "url": "https://open.spotify.com/album/2EnFSSoA8SLzhv1cUlrSNy"
+      },
+      "artists": [
+        {
+          "name": "KeBlack",
+          "url": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136076,
+      "name": "Sentiment Moko",
+      "url": "https://open.spotify.com/track/62RfM8Sr48JIZ1SHDavP88"
     },
     {
       "album": {

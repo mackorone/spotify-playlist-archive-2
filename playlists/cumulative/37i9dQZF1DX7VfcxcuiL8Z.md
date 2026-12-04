@@ -4,7 +4,7 @@
 
 > The best in new rock\. Cover: Ball Park Music
 
-823 songs - 2 day 0 hr 33 min
+825 songs - 2 day 0 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -270,6 +270,7 @@
 | [Ghosts](https://open.spotify.com/track/6FVK5UcCwZ3k34vT2wenhd) | [YUNGBLUD](https://open.spotify.com/artist/6Ad91Jof8Niiw0lGLLi3NW) | [Idols](https://open.spotify.com/album/19PD2IPfceDn9fLAa05TFE) | 6:26 | 2025-06-19 | 2025-08-22 |
 | [Giant's Despair](https://open.spotify.com/track/6ZM932VVT6gSgo2ATdtt4i) | [One Step Closer](https://open.spotify.com/artist/4yGs9CrVnCHJ96553ySxFb) | [All You Embrace](https://open.spotify.com/album/5fXeDBzHjkgwYod1kt4EUL) | 3:40 | 2024-05-23 | 2024-08-02 |
 | [GIRL$](https://open.spotify.com/track/1VKDQlo1k2ObpufovXHagN) | [Stand Atlantic](https://open.spotify.com/artist/1W2Fv4YUnjC8hx2qQd6fGh), [PVRIS](https://open.spotify.com/artist/6oFs3qk4VepIVFdoD4jmsy), [Bruses](https://open.spotify.com/artist/5bRLeMl4Tnozmg9wR1pY7y) | [GIRL$](https://open.spotify.com/album/5PiG8SxQgviIgBa3Pb3Shn) | 2:12 | 2024-04-09 | 2024-07-27 |
+| [Glory](https://open.spotify.com/track/70k3lWvXRNUwFEAc6nUEj9) | [West Thebarton](https://open.spotify.com/artist/6ZQNx5JnPy6CmVur8jRPrv) | [Glory](https://open.spotify.com/album/62q3Spgk1zhpyi3xFxuu0r) | 1:44 | 2026-12-03 |  |
 | [GO WASTE MY TIME](https://open.spotify.com/track/7DFfCiPrHqsI0Qa1qFDu33) | [Teen Jesus and the Jean Teasers](https://open.spotify.com/artist/3KrgUUwoRQ6OQp4IOmqnSF) | [GLORY \(Deluxe\)](https://open.spotify.com/album/7MIsmUZTR5rR4jYZbOGXFV) | 2:55 | 2026-04-23 | 2026-06-19 |
 | [Goal Post](https://open.spotify.com/track/2oJUwKNnM0eysM2IZAkJNS) | [GRUB](https://open.spotify.com/artist/66GRbUYE1YuX6pkchfN64v) | [GRUB](https://open.spotify.com/album/6dBXS0RrxDRshph90OMc21) | 4:16 | 2026-10-08 |  |
 | [God Owes Me Money](https://open.spotify.com/track/6MmXxggQZ12nAVpeIeEXLT) | [Militarie Gun](https://open.spotify.com/artist/4us4NMG5wuqdUZvthZrj0Q) | [God Owes Me Money](https://open.spotify.com/album/7tbEM7bL2urcY7uRoUyA78) | 3:21 | 2025-10-17 | 2026-04-10 |
@@ -381,7 +382,7 @@
 | [Just Fine](https://open.spotify.com/track/71Re2CdkQKaANfrj7wamde) | [Bugs](https://open.spotify.com/artist/6kjbCSFaHOo2deId1wSaeL) | [Just Fine](https://open.spotify.com/album/73NRRphTqoKyjai7s6i3oM) | 3:50 | 2026-08-20 | 2026-10-02 |
 | [Just Not Into You](https://open.spotify.com/track/1IixYZT6QHVItNi9LVbFnl) | [emerson](https://open.spotify.com/artist/6LcSy8gx2Eb1FVRd1NoONZ) | [Just Not Into You](https://open.spotify.com/album/36hItLGZtD6gPZUyC061CN) | 3:37 | 2026-03-26 | 2026-07-17 |
 | [Just Two Girls](https://open.spotify.com/track/5yKfoYiHtMr7v6A1dk5ooh) | [Wolf Alice](https://open.spotify.com/artist/3btzEQD6sugImIHPMRgkwV) | [The Clearing](https://open.spotify.com/album/2kKc3Yid0YR3SSbeQ3x5kV) | 3:49 | 2025-08-21 | 2025-10-10 |
-| [Katy Bar the Door](https://open.spotify.com/track/3VApbvq1y9u4VgV8GxXN5i) | [Rise Against](https://open.spotify.com/artist/6Wr3hh341P84m3EI8qdn9O) | [Katy Bar the Door / Living Undercover](https://open.spotify.com/album/68cC5stW1SQBptOMnywDbs) | 3:25 | 2026-08-14 |  |
+| [Katy Bar the Door](https://open.spotify.com/track/3VApbvq1y9u4VgV8GxXN5i) | [Rise Against](https://open.spotify.com/artist/6Wr3hh341P84m3EI8qdn9O) | [Katy Bar the Door / Living Undercover](https://open.spotify.com/album/68cC5stW1SQBptOMnywDbs) | 3:25 | 2026-08-14 | 2026-12-03 |
 | [Keep on Moving](https://open.spotify.com/track/78QbRv8ek0BCKvLN8PXtmb) | [Jake Bugg](https://open.spotify.com/artist/4hf3caW9H8uFwwbv5pFjcg) | [Keep on Moving](https://open.spotify.com/album/6yoQ4DhCRvnd9KqXwnuCdE) | 2:51 | 2024-08-15 | 2024-09-27 |
 | [Kick in the Shins](https://open.spotify.com/track/49HPE6994YbBkPBZ2p88HJ) | [Radio Free Alice](https://open.spotify.com/artist/4cCA6V2DRIDqeYDyGIcEoj) | [Kick in the Shins](https://open.spotify.com/album/2uKLlmvupV6Kx6BheOIZcA) | 2:59 | 2026-07-30 | 2026-10-09 |
 | [Kickboxer](https://open.spotify.com/track/08Q6bcPGaSSeBttJjToFJN) | [The Amity Affliction](https://open.spotify.com/artist/6kNKUYGn6VNGsRoXmyoDPK) | [House of Cards](https://open.spotify.com/album/5V0ZWdLXKyHg9Ry1tRhVv5) | 2:46 | 2026-04-23 | 2026-06-12 |
@@ -653,7 +654,7 @@
 | [Stepper](https://open.spotify.com/track/1Zgttkd7YzZfaYsqAStfsU) | [Good Charlotte](https://open.spotify.com/artist/5aYyPjAsLj7UzANzdupwnS) | [Stepper](https://open.spotify.com/album/5dBr1Boqy6E8nzO41caVvO) | 3:16 | 2025-07-17 | 2025-10-03 |
 | [Still Around](https://open.spotify.com/track/7juNlAXIudyUaFCmtXZovu) | [Friko](https://open.spotify.com/artist/5HViQsHNdOovxKa420CPGR) | [Still Around](https://open.spotify.com/album/5cdSrrqvN3I3EMJ5A7u5FU) | 3:24 | 2026-04-02 | 2026-05-08 |
 | [Stitches](https://open.spotify.com/track/3OjP1LPQS6v6Lw9g8JXKPj) | [Blindspott](https://open.spotify.com/artist/3ygVOsvZu30UQVK26idggu) | [Stitches](https://open.spotify.com/album/7oMX6wZaw5suQy56lTrf4y) | 4:23 | 2026-10-22 |  |
-| [Stone Fruit](https://open.spotify.com/track/0GuYLoC2G9eXMGwwXH8xt1) | [Blondshell](https://open.spotify.com/artist/7qrEXiLLnWkkYHhadZ1Oij) | [Violins](https://open.spotify.com/album/6ahtjSXlZpJsOxSOucSuRg) | 3:35 | 2026-09-24 |  |
+| [Stone Fruit](https://open.spotify.com/track/0GuYLoC2G9eXMGwwXH8xt1) | [Blondshell](https://open.spotify.com/artist/7qrEXiLLnWkkYHhadZ1Oij) | [Violins](https://open.spotify.com/album/6ahtjSXlZpJsOxSOucSuRg) | 3:35 | 2026-09-24 | 2026-12-03 |
 | [Strange Place](https://open.spotify.com/track/0mz5SWYPnVLjReRyOB5ItI) | [The Living End](https://open.spotify.com/artist/3ExT45ORJ8pT516HRZbr7G) | [Strange Place](https://open.spotify.com/album/4RejF2vhT7y1NwE080Hy0i) | 2:50 | 2025-06-26 | 2025-09-12 |
 | [Stray Dogs](https://open.spotify.com/track/2PPfvgdNJqXzHjg61y9AWh) | [Nothing But Thieves](https://open.spotify.com/artist/1kDGbuxWknIKx4FlgWxiSp) | [Stray Dogs](https://open.spotify.com/album/6wwFB0YmjCiqCwyrQVXAkU) | 5:23 | 2026-07-09 | 2026-09-18 |
 | [Street Of Dreams](https://open.spotify.com/track/70X6SFkjCUZ0nRBUGXddTn) | [U2](https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ) | [Street Of Dreams](https://open.spotify.com/album/1ivlBe4lilutfAmOoQWxxS) | 3:54 | 2026-07-09 | 2026-09-11 |
@@ -662,6 +663,7 @@
 | [Subject A](https://open.spotify.com/track/0VruXJV888vDHzRO8qUexM) | [The Buoys](https://open.spotify.com/artist/338GHPl8NnzUwqpm6wpqjc) | [Subject A](https://open.spotify.com/album/0jR4UjNMiTlnhpEa7haW6a) | 2:59 | 2024-04-09 | 2024-08-31 |
 | [Sucker](https://open.spotify.com/track/7KoEgsFYq8mk37AiPqQZKP) | [Chloe Slater](https://open.spotify.com/artist/43R8Umt7qVmJCcOZGWJy24) | [Love Me Please](https://open.spotify.com/album/66ZYTPi0jLZ6geTByqUiIv) | 2:38 | 2025-02-06 | 2025-05-09 |
 | [Suction Cup](https://open.spotify.com/track/3GYfz14wywcK3JfJIGOPmE) | [Zach Stephenson](https://open.spotify.com/artist/1HIoL8j6NeBRIdZLO8alwN) | [I Needed To Hear Me Say It](https://open.spotify.com/album/7EkSLhc3BHY2buIIcU0isD) | 3:42 | 2026-10-29 |  |
+| [sugar high](https://open.spotify.com/track/50umPO4k9RqiTu0w7MCoii) | [REDD.](https://open.spotify.com/artist/57P5LrPq0ndI2MXkwVeDa9) | [heaven's here](https://open.spotify.com/album/4U2vQfXUm8FcYGDu3obM3J) | 2:23 | 2026-12-03 |  |
 | [Sun Has Set](https://open.spotify.com/track/3CnEw0mRAXVlLw36iL0mbe) | [beabadoobee](https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB) | [Sun Has Set](https://open.spotify.com/album/2YwRomMDFX0sttDNVqBrXR) | 2:21 | 2026-06-25 | 2026-10-09 |
 | [Sunburned in London](https://open.spotify.com/track/3yl2nZ7PzggmJ0QOqA8OZT) | [Rolling Blackouts Coastal Fever](https://open.spotify.com/artist/65mMkD9WW39U9Yadv0dWUF) | [Sunburned in London](https://open.spotify.com/album/0QhhQxOzxnkc78HbKI94Nv) | 6:37 | 2026-02-05 | 2026-05-22 |
 | [Sunburnt St](https://open.spotify.com/track/1GcWZxhpLg0syUlfwS4wGW) | [Keli Holiday](https://open.spotify.com/artist/53IyqdnGZpmI0dRsySPdIM) | [Sunburnt St](https://open.spotify.com/album/5FtumlnUHJK2CIPU5GRIuy) | 3:34 | 2026-11-19 |  |

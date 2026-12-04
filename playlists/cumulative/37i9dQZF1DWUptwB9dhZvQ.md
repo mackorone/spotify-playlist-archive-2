@@ -4,7 +4,7 @@
 
 > Its time to relish the best themes of Kollywood!<br/>Cover : DC
 
-253 songs - 7 hr 47 min
+254 songs - 7 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -109,7 +109,7 @@
 | [Kaala \(Tamil\) Teaser Theme](https://open.spotify.com/track/26yOMBYGKZUzYMAfslSjaE) | [Santhosh Narayanan](https://open.spotify.com/artist/5FVBduYaeVBb6JIghza7v6), [Yogi B](https://open.spotify.com/artist/614RN5ndeqpLlqg1yDbjtm) | [Kaala \(Tamil\) \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5Uq2YDSGPR3Lb7dw8te7Qm) | 1:10 | 2021-11-01 | 2024-04-12 |
 | [Kaala \(Tamil\) Teaser Theme](https://open.spotify.com/track/5qn6YDWxmMbW31AOzts8aF) | [Yogi B](https://open.spotify.com/artist/614RN5ndeqpLlqg1yDbjtm) | [Kaala \(Tamil\) \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7ypfdQ9KvJb9NizV0dqh8y) | 1:10 | 2021-11-01 |  |
 | [Kaala \(Tamil\) Teaser Theme](https://open.spotify.com/track/7AUudXoM8en4CeyasZaP0c) | [Yogi B](https://open.spotify.com/artist/614RN5ndeqpLlqg1yDbjtm) | [Kaala \(Tamil\) \[Original Motion Picture Soundtrack\]](https://open.spotify.com/album/5BYybOtYzeSdkmiMmvGM6j) | 1:10 | 2021-11-01 | 2024-04-19 |
-| [Kaali Theme \- From "Petta"](https://open.spotify.com/track/61uPaVyWRi1HykhNR5Ldtw) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O) | [Petta \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3NAMtgP845mM6cJjYDYy1g) | 1:05 | 2021-11-01 |  |
+| [Kaali Theme \- From "Petta"](https://open.spotify.com/track/61uPaVyWRi1HykhNR5Ldtw) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O) | [Petta \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3NAMtgP845mM6cJjYDYy1g) | 1:05 | 2021-11-01 | 2026-12-03 |
 | [Kaatru Maram](https://open.spotify.com/track/0TWtslwk8XtCCuTJ9gPkIE) | [Ilaiyaraaja](https://open.spotify.com/artist/3m49WVMU4zCkaVEKb8kFW7) | [Dorothy \(Original Background Score\)](https://open.spotify.com/album/3YqDASfbZeuiKGnjHqceh6) | 4:19 | 2026-09-07 |  |
 | [Kabadi](https://open.spotify.com/track/5TLFiGnxajzsG9aSdkFzep) | [Vidyasagar](https://open.spotify.com/artist/5TB837uKG65w8Jnz5D0bS5), [Jayamoorthy](https://open.spotify.com/artist/1d0FDTTmRwnzgSTDLx0pEX), [Maran](https://open.spotify.com/artist/6H929oSANZnlbUZMcv9lCZ) | [Ghilli](https://open.spotify.com/album/7Bdcd9jHBes2xdvxuzto28) | 1:44 | 2021-11-01 |  |
 | [Kabadi](https://open.spotify.com/track/0RVwHo27QrxbC7i6ed6OCq) | [Vidyasagar](https://open.spotify.com/artist/5TB837uKG65w8Jnz5D0bS5), [Maran](https://open.spotify.com/artist/6H929oSANZnlbUZMcv9lCZ), [Jayamoorthy](https://open.spotify.com/artist/1d0FDTTmRwnzgSTDLx0pEX) | [Ghilli \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3mg9ASfIe2gsUbL1JK18JL) | 1:44 | 2021-11-01 | 2023-11-05 |
@@ -173,6 +173,7 @@
 | [Powerhouse Promo \(From "Coolie"\)](https://open.spotify.com/track/35qzAcXwtHq1c0lcbSPXLP) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O), [Arivu](https://open.spotify.com/artist/7rVV9d6vc4FLT752uRuk71) | [Powerhouse Promo \(From "Coolie"\)](https://open.spotify.com/album/3JoVnOPGiIOqjvXA30w9AE) | 0:52 | 2025-06-18 | 2025-09-14 |
 | [Powerhouse x Disco](https://open.spotify.com/track/6SSnh9P1xYHjTfbVBMmsTv) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O) | [Coolie \(Original Background Score\)](https://open.spotify.com/album/2xSjbEyF1GTL6hJdvvvfd8) | 1:25 | 2025-09-10 | 2026-08-11 |
 | [Prabanjan Theme \- Background Score](https://open.spotify.com/track/0PHhtgecVrG1HhJ5viLLIG) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O) | [Vikram \(Original Background Score\)](https://open.spotify.com/album/6S5qpNyT3ZAg7m0e2XSOqx) | 2:56 | 2022-07-08 | 2023-02-07 |
+| [Price of the Throne \(From "Rajan Vagaiyaraa"\)](https://open.spotify.com/track/2G9Dec57ctxRH1WHhJUg89) | [Sai Abhyankkar](https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc), [Nick Johnathan](https://open.spotify.com/artist/1e8IciMJ5INhroA13mqohm), [Kaber Vasuki](https://open.spotify.com/artist/7dDSQfbUWrNvRqpNP92slb) | [Price of the Throne \(From "Rajan Vagaiyaraa"\)](https://open.spotify.com/album/1Nr41IZ17SU86OlP26EGvz) | 2:55 | 2026-12-03 |  |
 | [PS vs VT](https://open.spotify.com/track/2s9xmFKi7AHRFPaGi1t7yU) | [A.R\. Rahman](https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG) | [Ponniyin Selvan \(Original Score\)](https://open.spotify.com/album/23HAmfHXpbuaGW2PRgHUu1) | 2:25 | 2024-01-08 | 2024-06-08 |
 | [Raayan Rules](https://open.spotify.com/track/1dAe59cjQvKeoO1cfHMAsE) | [A.R\. Rahman](https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG) | [Raayan \(Original Background Score\)](https://open.spotify.com/album/0ZlKGiNXYO5G8Gpg5iFTUm) | 0:56 | 2024-12-10 | 2025-06-06 |
 | [Raayan's Lullaby](https://open.spotify.com/track/76QBbZb1mrmGYwRKT4Tg21) | [A.R\. Rahman](https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG) | [Raayan \(Original Background Score\)](https://open.spotify.com/album/0ZlKGiNXYO5G8Gpg5iFTUm) | 2:21 | 2024-12-10 | 2025-01-17 |

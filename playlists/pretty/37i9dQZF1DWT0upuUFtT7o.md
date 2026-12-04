@@ -1,10 +1,10 @@
 pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT0upuUFtT7o.md) - [plain](/playlists/plain/37i9dQZF1DWT0upuUFtT7o) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DWT0upuUFtT7o)
 
-### [Best of Fresh Finds Indie 2026](https://open.spotify.com/playlist/37i9dQZF1DWT0upuUFtT7o)
+### [Fresh Finds Indie Best of 2026](https://open.spotify.com/playlist/37i9dQZF1DWT0upuUFtT7o)
 
 > The 50 best indie songs from new, independent artists in 2026, as chosen by our editors\. Cover: Victoryland
 
-[Spotify](https://open.spotify.com/user/spotify) - 262,076 likes - 75 songs - 4 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 262,582 likes - 75 songs - 4 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT0upuUFtT7o.md) - [plain]
 | 74 | [substack girl](https://open.spotify.com/track/1KtQOlLH1dKEYVys18V3Fz) | [NEW LORE](https://open.spotify.com/artist/6qJpZtfyp8a3D2bXq1eQ5E) | [substack girl](https://open.spotify.com/album/21DkCT5JXgHgaVWPoaDGTl) | 2:40 |
 | 75 | [Bleeding Love](https://open.spotify.com/track/7dp9Qx4m621G9Re70JfRQi) | [Lorien Well](https://open.spotify.com/artist/3hiyw1zl4FPYlUTn3nMUae) | [Bleeding Love](https://open.spotify.com/album/32gUPqoTPUDDhU24umDtBG) | 2:31 |
 
-Snapshot ID: `AAAAACRRdw1DhlQpwPTxbmQy2GJC8Z52`
+Snapshot ID: `AAAAAIvRolYiTMoeimKj1jRas+jHAra3`

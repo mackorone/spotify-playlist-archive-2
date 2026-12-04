@@ -1,6 +1,6 @@
 [pretty](/playlists/pretty/37i9dQZF1DWWvrRGuT6dlZ.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DWWvrRGuT6dlZ) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DWWvrRGuT6dlZ)
 
-### [Best of Fresh Finds SG & MY 2026](https://open.spotify.com/playlist/37i9dQZF1DWWvrRGuT6dlZ)
+### [ Fresh Finds SG & MY Best of 2026](https://open.spotify.com/playlist/37i9dQZF1DWWvrRGuT6dlZ)
 
 > Editor's picks from Fresh Finds Singapore & Malaysia in 2026\. Cover: Glen Wee\. Artwork: Isu Kim.
 

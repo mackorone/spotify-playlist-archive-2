@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,764 songs - 4 day 7 hr 9 min
+1,768 songs - 4 day 7 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -282,6 +282,7 @@
 | [Chris](https://open.spotify.com/track/1Nefj4hzD1o6kLHygse9px) | [Zaré](https://open.spotify.com/artist/7bSj4WmjeZYWoUnRSG8yz1) | [Chris](https://open.spotify.com/album/6yz1csN8aXWVufZ8ZpeeSk) | 2:59 | 2026-08-15 | 2026-09-17 |
 | [Christmas in the Islands](https://open.spotify.com/track/0LxDXf95Mx9c1vZxEFqTFR) | [Harold Payne](https://open.spotify.com/artist/1BfgVctke9PP5LJDIWrUxC) | [Christmas in the Islands](https://open.spotify.com/album/3aHAeBe9ZjWw3wduUdNC1u) | 3:01 | 2025-11-21 | 2026-01-05 |
 | [Christmas Tale \- Piano solo](https://open.spotify.com/track/2Lwqoc8WJ6AKsyg4cKRY2g) | [Beato Angelico](https://open.spotify.com/artist/5CJ0yEhrvURVrFstPuxFdG) | [Christmas Tale \(Piano solo\)](https://open.spotify.com/album/7BVwM2QRfdXULtpWhQVMmr) | 3:00 | 2023-11-30 | 2025-11-29 |
+| [Christmas with You](https://open.spotify.com/track/31DAxBe8mCEzBjwiOZiAbv) | [Midnight Son](https://open.spotify.com/artist/5Ehjve6JJioXns7mYbrgbI) | [Christmas with You](https://open.spotify.com/album/0hUH16ibQjsLk9fH3xaPPW) | 3:01 | 2026-12-03 |  |
 | [Cidade Dormitório](https://open.spotify.com/track/0SqFqFcBLIN1bAltPWiepo) | [Sonho Lúcido](https://open.spotify.com/artist/1Coxq0swNDoPOgi6QAWrZk) | [SubUrbano](https://open.spotify.com/album/5EZDQI4VELo8R6WYK3ZLqv) | 4:13 | 2026-09-29 | 2026-11-12 |
 | [Ciego](https://open.spotify.com/track/15apmAe5SqNBGzG0FXrrqj) | [Julian Kancepolski](https://open.spotify.com/artist/6DDqxjhbPR5KUwZ6TomVYE) | [Estantes](https://open.spotify.com/album/4NUa8r6wjIix0KCQZpvQtn) | 2:28 | 2026-08-07 | 2026-09-17 |
 | [circles](https://open.spotify.com/track/6AN1RdJk3621MSbxtvGJJG) | [Abby Hayes](https://open.spotify.com/artist/4uq3sajRfWtL1i1mN2SZA7) | [circles](https://open.spotify.com/album/0nKPivAAFf8tkRBYVNlmeN) | 2:57 | 2026-08-24 | 2026-09-20 |
@@ -806,6 +807,7 @@
 | [Laptop On The Shore](https://open.spotify.com/track/3l8xEb2AndT9E8Iw99liKN) | [LoFeld](https://open.spotify.com/artist/1FU0ab74tj0rwvsfMBBFGO), [Schönfelder Entertainment](https://open.spotify.com/artist/6Sh7cBPFsRls63qlBK8Ldn) | [Miami Wave](https://open.spotify.com/album/6lwmkp0wvLOTLQC1o0t8in) | 3:56 | 2026-04-17 | 2026-06-05 |
 | [Lara's Song](https://open.spotify.com/track/1NgIKvwjtB9Igm9s8IgkaN) | [Bob Salmieri Bastarduna Quintet](https://open.spotify.com/artist/3IdFWdDrVGP4KOF3F6BHc3), [Francesco Consaga](https://open.spotify.com/artist/46YcHNc1RagPGq1l8t7N6L), [Danilo Gambardella](https://open.spotify.com/artist/79S5c90qxy2Bo0AxYfZMJE), [Carlo Colombo](https://open.spotify.com/artist/6CPbxGm2Uetd32H4OX1aZS) | [Lara's Song](https://open.spotify.com/album/7GVgNdIAtsWckAPZzToEzm) | 3:35 | 2024-07-18 | 2025-12-28 |
 | [Last Call](https://open.spotify.com/track/2gyG5UbBkej1ibLJoP4lWB) | [Six Years Gone](https://open.spotify.com/artist/3BYUpsDqN6Wk7wWehl3hSZ) | [Last Call](https://open.spotify.com/album/7KE21nAsBUZThp7imkUvcK) | 3:47 | 2025-11-30 | 2026-01-05 |
+| [Last Cigarette](https://open.spotify.com/track/4WoFa8K6gyEU5LupgdSIqh) | [fawcett & the peregrine](https://open.spotify.com/artist/3IgkoOeAVfJsHyW8Z4Srgd) | [Prayers to Reach the Porch in the Summer Night](https://open.spotify.com/album/4l45JknbF2u0N6vyvvAreg) | 3:47 | 2026-12-03 |  |
 | [Last goodbye](https://open.spotify.com/track/6O9SFmIBLtzo4TfnWoxt4g) | [Amovura](https://open.spotify.com/artist/73Yp1MIb1iXRJBYcwzPOSq) | [Last goodbye](https://open.spotify.com/album/7wA0mOThGfDXOBy4boUHpV) | 4:03 | 2025-12-22 | 2026-01-24 |
 | [Last rodeo](https://open.spotify.com/track/266WcmftXBccJkcTOl3tWU) | [Torfevas](https://open.spotify.com/artist/0XBartTCLbhKPDOZsOgwG1) | [Last rodeo](https://open.spotify.com/album/4XHy4WlsrfeHMWDufDoYkg) | 3:11 | 2026-07-29 | 2026-08-30 |
 | [Last Song](https://open.spotify.com/track/3cEZDNypHqy8MMzOjxS3b2) | [ToloV](https://open.spotify.com/artist/4t3awapuIDzb4fGOMWR35Q) | [Last Song](https://open.spotify.com/album/4IZRDZwXAturTiBDTxAiUh) | 3:12 | 2025-09-11 | 2025-11-29 |
@@ -1102,6 +1104,7 @@
 | [Once Upon a Time](https://open.spotify.com/track/77Ypdobls6qY06nEKS727G) | [The Marica Frequency](https://open.spotify.com/artist/0s9He55onisVMQR4FVMWm0) | [The Clone](https://open.spotify.com/album/1FxRojzhFPsMqXMPagDBBs) | 4:13 | 2026-09-25 | 2026-10-23 |
 | [One Big Love](https://open.spotify.com/track/1TacV2Z6hOXpC0Wxm4GeVx) | [Maria Maltseva](https://open.spotify.com/artist/19a7inyeBBxVwWxFY1n5Lf) | [One Big Love](https://open.spotify.com/album/5wEsY96xkxGfqsmoUM6Un6) | 3:45 | 2025-12-22 | 2026-01-24 |
 | [One Day I Turned Green](https://open.spotify.com/track/4UKLM7ILJLJoMXmXi3wJzy) | [Ralph Escava](https://open.spotify.com/artist/2cCoLEiISTVexQpjlAaohG) | [One Day I Turned Green](https://open.spotify.com/album/5K1Sne4ScDrCHUe0rh1C4H) | 3:25 | 2026-03-26 | 2026-04-22 |
+| [One Day Less To Face](https://open.spotify.com/track/7kH8QoqvAadjcbpAh5VyeC) | [NAPOCK](https://open.spotify.com/artist/77ED2nkxoyZuvzbrFqbjqG) | [One Day Less To Face](https://open.spotify.com/album/0SiPIfIEhFADFbQo23z7xR) | 4:24 | 2026-12-03 |  |
 | [One I Choose](https://open.spotify.com/track/4AviqYGbYeoyrV9fFTMr0j) | [Rogue](https://open.spotify.com/artist/64161WbeOZvWb8N5RmxgFQ), [Avaraj](https://open.spotify.com/artist/6LTM1sXyyToaTPdm4B4WDC) | [One I Choose](https://open.spotify.com/album/0BcaHDbCaRgVQYmyEYdaJL) | 2:34 | 2026-08-25 | 2026-09-20 |
 | [One Moment In Time](https://open.spotify.com/track/1kpFGklu2GSzgDAp4jau48) | [Arbor Rose](https://open.spotify.com/artist/5xArhGFY5mmdgNX4fdDCpY) | [One Moment In Time](https://open.spotify.com/album/4Pb35D9TncvTjxNgxcUR6q) | 4:02 | 2026-07-04 | 2026-08-10 |
 | [Only If](https://open.spotify.com/track/7E3znxuTcgo6IabVmn409Q) | [GRG T](https://open.spotify.com/artist/5oTck4BXfW8SzyEkQRyozd) | [Only If](https://open.spotify.com/album/4lMnQhU9PMqmeDD6FhUl1n) | 1:40 | 2026-10-14 | 2026-11-12 |
@@ -1661,6 +1664,7 @@
 | [Way She Goes](https://open.spotify.com/track/6RxRMnvwRMrygN4baCLMKb) | [KAY BRETTE](https://open.spotify.com/artist/5upymWMVUM7pZ2XvrUDyZo) | [Way She Goes](https://open.spotify.com/album/2Kc0j3Pq0ydAw6VlWU1GTK) | 3:31 | 2025-12-15 | 2026-01-15 |
 | [Wayfaring stranger](https://open.spotify.com/track/5mxDs8Vh2Ho262f5OF6IF3) | [Juan El Grande](https://open.spotify.com/artist/1EKGn7PcgUA19OXlhZ7xgS) | [Wayfaring stranger](https://open.spotify.com/album/1x5z1sFMbEzJ6LVrBaDU1B) | 3:38 | 2026-03-08 | 2026-04-12 |
 | [We All Need a Cat](https://open.spotify.com/track/4mrUBjGtZ309H5nXYPlvtA) | [Deptford Sound Collective](https://open.spotify.com/artist/6c9JRO3gcCLarrBUQlsx3H) | [We All Need a Cat](https://open.spotify.com/album/4of0QFGlHFFyqc9WPWqQTy) | 3:05 | 2026-04-06 | 2026-05-03 |
+| [WE ARE NUMBER 1](https://open.spotify.com/track/3WRjSsYsHs49pNaGBG9IW4) | [ILEKTRA](https://open.spotify.com/artist/1KSXF3RslyOfUJzkaxb6o1) | [WE ARE NUMBER 1](https://open.spotify.com/album/2KMbp6tGu5OJPpViU5fv3n) | 2:59 | 2026-12-03 |  |
 | [We Back](https://open.spotify.com/track/30Q6sXYF71gQphk9W99TLC) | [213NINJA](https://open.spotify.com/artist/1cyR5va0xoqUL8D8dqxMzH), [Sheesh](https://open.spotify.com/artist/0wBHjJw2HX3BcFjQc9rBpi) | [We Back](https://open.spotify.com/album/2q5sV2oNX6v9TwbeVlW0Dd) | 4:04 | 2026-07-22 | 2026-08-30 |
 | [WE CAN TRY](https://open.spotify.com/track/00Ev00L99Lb4zWvxbHIZR7) | [XORXE](https://open.spotify.com/artist/5slrVjAepvQSLBRQ7dIZAD) | [WE CAN TRY](https://open.spotify.com/album/49mup2btItIOyPGOJIfkN5) | 3:41 | 2026-03-24 | 2026-04-22 |
 | [we fell in love in october](https://open.spotify.com/track/4dypby4Vd2fggpXJSRPdbx) | [REIVEN](https://open.spotify.com/artist/4Fwo4QvaDDRtYMMRX0oIVW) | [we fell in love in october](https://open.spotify.com/album/3fNXvKXbLLB0NJhbcGViWJ) | 3:08 | 2026-11-17 |  |

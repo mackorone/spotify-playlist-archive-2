@@ -1,13 +1,53 @@
 {
   "description": "best festival music - summer festival - best festivals - festival summer - mainstage music - tomorrowland festival - awakenings festival - zomer festivals - festival vibes",
-  "num_followers": 85338,
+  "num_followers": 85331,
   "original_name": "Summer Festival 2026 \ud83d\udca5 Festival Summer Music",
   "owner": {
     "name": "Revealed Recordings",
     "url": "https://open.spotify.com/user/revealedrec"
   },
-  "snapshot_id": "AAANGsj3xDq002Z9RyynK1kgg1Iu7itb",
+  "snapshot_id": "AAANHFEnKX1YLQHGkl6X+g1gEyiEZf19",
   "tracks": [
+    {
+      "added_at": "2026-12-03 19:49:02",
+      "album": {
+        "name": "Do Or Die",
+        "url": "https://open.spotify.com/album/4FucuMwkMmPA4QRkRFiysD"
+      },
+      "artists": [
+        {
+          "name": "Hardwell",
+          "url": "https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174"
+        },
+        {
+          "name": "Carston",
+          "url": "https://open.spotify.com/artist/0WRqpklDf9jCcdVitOJGn6"
+        }
+      ],
+      "duration_ms": 105428,
+      "name": "Do Or Die",
+      "url": "https://open.spotify.com/track/7kH32UyMbwVz6IY6BZLB6S"
+    },
+    {
+      "added_at": "2026-12-03 19:58:24",
+      "album": {
+        "name": "Around The World (La La La La La)",
+        "url": "https://open.spotify.com/album/3QI1V0jjRPj8sMK9IZYwSN"
+      },
+      "artists": [
+        {
+          "name": "Maddix",
+          "url": "https://open.spotify.com/artist/0RMeG9M8QFzss9bAbq99KA"
+        },
+        {
+          "name": "Olly James",
+          "url": "https://open.spotify.com/artist/04Ze9i5w3NXno5DdMNpJZC"
+        }
+      ],
+      "duration_ms": 137225,
+      "name": "Around The World (La La La La La)",
+      "url": "https://open.spotify.com/track/5yBLzfCK7ijdsuVRGVCjnZ"
+    },
     {
       "added_at": "2026-11-27 10:46:16",
       "album": {

@@ -4343,6 +4343,28 @@
     },
     {
       "album": {
+        "name": "Archetype",
+        "url": "https://open.spotify.com/album/0V05VDOzKm4Uy5yLNCvgB2"
+      },
+      "artists": [
+        {
+          "name": "Dani Catal\u00e1",
+          "url": "https://open.spotify.com/artist/47KS10JqzPOZND1Uxr7U1i"
+        },
+        {
+          "name": "very noise person",
+          "url": "https://open.spotify.com/artist/1YAZ1Efx4AY14uJAfsBEDv"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 102437,
+      "name": "Archetype",
+      "url": "https://open.spotify.com/track/30COJLBV6e8LJcPvhuJwj8"
+    },
+    {
+      "album": {
         "name": "Arise",
         "url": "https://open.spotify.com/album/2WvCYKa6FGuFfzeumegj4e"
       },
@@ -4380,7 +4402,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 149624,
       "name": "Arizona",
       "url": "https://open.spotify.com/track/2mag4uJrjz3ub8ycjASBrZ"
@@ -13858,6 +13880,24 @@
       "duration_ms": 96008,
       "name": "chill",
       "url": "https://open.spotify.com/track/3Ubll7InWuFIXXJBQYlFqf"
+    },
+    {
+      "album": {
+        "name": "Chilldays",
+        "url": "https://open.spotify.com/album/5TLGLbM4RAwqEhmGZSujmQ"
+      },
+      "artists": [
+        {
+          "name": "Screen Jazzmaster",
+          "url": "https://open.spotify.com/artist/0ccv58yNhOu5FERx9Kpvgt"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 109367,
+      "name": "Chilldays",
+      "url": "https://open.spotify.com/track/2OWcdvvv3xd9dmlf9yclWb"
     },
     {
       "album": {
@@ -24770,7 +24810,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 115324,
       "name": "Fading Sunlight",
       "url": "https://open.spotify.com/track/7xm5AAqhagjl1dVbyvViHI"
@@ -30014,7 +30054,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 108240,
       "name": "Glowtime",
       "url": "https://open.spotify.com/track/0WyHg5KbYHfPd7bWq7aQBl"
@@ -30908,7 +30948,7 @@
       ],
       "date_added": "2023-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 129209,
       "name": "Good Times In Lagoa",
       "url": "https://open.spotify.com/track/3PnGuLHTLguXtczSGhuFNe"
@@ -32536,7 +32576,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 128888,
       "name": "Harmony",
       "url": "https://open.spotify.com/track/3QY1tpcHJRJupHyN3W99Rx"
@@ -40480,7 +40520,7 @@
       ],
       "date_added": "2023-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 140666,
       "name": "Keep It Up",
       "url": "https://open.spotify.com/track/4HseTAkmR3lvidL8ut0NvB"
@@ -46182,7 +46222,7 @@
       ],
       "date_added": "2024-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 155121,
       "name": "Lovely Places",
       "url": "https://open.spotify.com/track/7FdXOLMEnvyyB20WiKWWuT"
@@ -47510,6 +47550,28 @@
       "duration_ms": 125333,
       "name": "Mango Tree",
       "url": "https://open.spotify.com/track/697J2HJPgF7klXERmeLs4f"
+    },
+    {
+      "album": {
+        "name": "Manhattan After Midnight",
+        "url": "https://open.spotify.com/album/6iGmFUgCFIHsrtKzqdX0UF"
+      },
+      "artists": [
+        {
+          "name": "B\u01b1BBLE",
+          "url": "https://open.spotify.com/artist/2wWyy4LUiILXOvvCF0RSQk"
+        },
+        {
+          "name": "alhivi",
+          "url": "https://open.spotify.com/artist/7ulf45VD9Q3ZazcIG3v79P"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 106675,
+      "name": "Manhattan After Midnight",
+      "url": "https://open.spotify.com/track/5TJpTd3RS7PLwXdxeJDpLR"
     },
     {
       "album": {
@@ -48854,7 +48916,7 @@
       ],
       "date_added": "2025-06-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 99512,
       "name": "MIA",
       "url": "https://open.spotify.com/track/6MKZTI0G2RexXvKcCe8jsG"
@@ -58567,6 +58629,24 @@
     },
     {
       "album": {
+        "name": "Other Side",
+        "url": "https://open.spotify.com/album/2tEXEPegrwJvpUE9JtCIrj"
+      },
+      "artists": [
+        {
+          "name": "Screen Jazzmaster",
+          "url": "https://open.spotify.com/artist/0ccv58yNhOu5FERx9Kpvgt"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108000,
+      "name": "Other Side",
+      "url": "https://open.spotify.com/track/6aGLWMrVDzow8G8Lk4x3Yx"
+    },
+    {
+      "album": {
         "name": "Otters",
         "url": "https://open.spotify.com/album/72CicGuIXlZpVJUIkcTNPE"
       },
@@ -66310,7 +66390,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 120000,
       "name": "Room 388",
       "url": "https://open.spotify.com/track/5w3hSbpsxFytvVYrjEmIEb"
@@ -72504,7 +72584,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 121481,
       "name": "Somewhere",
       "url": "https://open.spotify.com/track/03W7SAX0oTXQqWkeO1Eoql"
@@ -74714,7 +74794,7 @@
       ],
       "date_added": "2024-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 124000,
       "name": "Stellar Swing",
       "url": "https://open.spotify.com/track/3XCIcRyYOQIrzh24k2Kzev"
@@ -74798,6 +74878,28 @@
       "duration_ms": 145666,
       "name": "Steps",
       "url": "https://open.spotify.com/track/3NjaAnj7Q3EtZgrsBFRJaG"
+    },
+    {
+      "album": {
+        "name": "steps ahead",
+        "url": "https://open.spotify.com/album/71iIHOpmYDBiDfBIaL2myU"
+      },
+      "artists": [
+        {
+          "name": "Sundaze",
+          "url": "https://open.spotify.com/artist/2YxIkLC16Y21afaSqjP9b0"
+        },
+        {
+          "name": "iamkosmos",
+          "url": "https://open.spotify.com/artist/6Fwz7z7P6QfQA6mNW5Nze5"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124235,
+      "name": "steps ahead",
+      "url": "https://open.spotify.com/track/6HDtHypaGgTIIh154hSbIQ"
     },
     {
       "album": {
@@ -88862,7 +88964,7 @@
       ],
       "date_added": "2024-08-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 121558,
       "name": "way home",
       "url": "https://open.spotify.com/track/3qFu1A9mh9eG8xIGhYjOmR"
@@ -91996,7 +92098,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 122926,
       "name": "Your Vibe",
       "url": "https://open.spotify.com/track/6j28jY5MmBEnokS9i3irIr"

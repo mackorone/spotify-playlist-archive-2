@@ -1,13 +1,29 @@
 {
   "description": "Brand new music from Monstercat, all in one place.",
-  "num_followers": 121923,
+  "num_followers": 121901,
   "original_name": "New Music Weekly | Monstercat",
   "owner": {
     "name": "Monstercat",
     "url": "https://open.spotify.com/user/monstercatmedia"
   },
-  "snapshot_id": "AAAV9T6vkCeD6uy/dN0JzL2byRWLNoM9",
+  "snapshot_id": "AAAV9g0jtxnTnnTM0E1T1GUSew2BDYhP",
   "tracks": [
+    {
+      "added_at": "2026-12-03 17:50:39",
+      "album": {
+        "name": "FOREVER",
+        "url": "https://open.spotify.com/album/4OJXJd1ltrZuZ4vLZpBEZA"
+      },
+      "artists": [
+        {
+          "name": "ghost.",
+          "url": "https://open.spotify.com/artist/4Ctl4vMI3xOgy3rNrEWZjJ"
+        }
+      ],
+      "duration_ms": 168857,
+      "name": "FOREVER",
+      "url": "https://open.spotify.com/track/1rRYQ2UjfePoQVNeXSMiOw"
+    },
     {
       "added_at": "2026-12-02 14:44:34",
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 
 > albums i plan to listen to eventually
 
-[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 817 songs - 2 day 4 hr 59 min
+[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 820 songs - 2 day 5 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -823,7 +823,10 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 | 813 | [No Soldier](https://open.spotify.com/track/0os3966pX6VV2Plye1CqQE) | [Alex Cameron](https://open.spotify.com/artist/6kGMx9MqwnbKR2EYvZvvrG) | [Late to Set](https://open.spotify.com/album/0qbSHm1NgNqr441POZacaa) | 3:34 |
 | 814 | [This Old Town](https://open.spotify.com/track/2EV7fjhWx7DTq6R2wCAwNu) | [Uncles](https://open.spotify.com/artist/1iOGH7OvP71LuP5BCJfS41) | [M4W](https://open.spotify.com/album/2AIneXt3SXtNgAtCujtZsF) | 4:56 |
 | 815 | [Deaf Dumb Dog](https://open.spotify.com/track/0geRWl6xR5TK8BsGo06sam) | [Uncles](https://open.spotify.com/artist/1iOGH7OvP71LuP5BCJfS41) | [Replacing Words With Other Words](https://open.spotify.com/album/07WxGvOnmIqJqRtppJ5e8o) | 5:06 |
-| 816 | [Ichabod Crane](https://open.spotify.com/track/7bkI0GU7PnnN9AQyv4zSJs) | [Frog](https://open.spotify.com/artist/3ME5MgDqwM6G3UDLmwjftA) | [Frog](https://open.spotify.com/album/2Lw9qDuZdVCthZFcsy5hG6) | 3:49 |
+| 816 | [Before](https://open.spotify.com/track/25Wtmfe2ynuMZRj78tOSkz) | [Charlotte Cornfield](https://open.spotify.com/artist/59aqTTQGnvttJ4BCThaABZ) | [Hurts Like Hell](https://open.spotify.com/album/21IyvAnogGM9zfJYOShEBj) | 2:46 |
 | 817 | [Wasted On You](https://open.spotify.com/track/15WJWyrI3c6aRuvbYgMcKv) | [Andy Shauf](https://open.spotify.com/artist/5mFKYdmiYwNJTDtSzgFyQx) | [Norm](https://open.spotify.com/album/0TaN6TZg6BpT0lQNJAhGrC) | 3:36 |
+| 818 | [Starblind](https://open.spotify.com/track/62LIwyPj6QglvdWsTfxGSG) | [Zach Phillips](https://open.spotify.com/artist/4IMrFd3S6UGSpX6BJEYgQ3), [Davin Givhan](https://open.spotify.com/artist/5M4uSQjMDa2j96jhgzc5rc) | [Feed a Pigeon, Breed a Rat](https://open.spotify.com/album/1TCCFtSBaFIPX4FIznCZpH) | 2:23 |
+| 819 | [The Moat \(feat\. Shoko Igarashi\)](https://open.spotify.com/track/4PuFAwHZLfIzlX0KiDGw7Q) | [Perfect Angels](https://open.spotify.com/artist/4MhKmr86h9cgtmRisd5SE4), [Shoko Igarashi](https://open.spotify.com/artist/0rhogygCtWJLauB3rYvQsK) | [Exit from the Ultra\-World](https://open.spotify.com/album/5dmzc4dkA74g3ei6w7MbDN) | 2:22 |
+| 820 | [More Than Cords](https://open.spotify.com/track/2mPso14prg8dCEAKrEjFvR) | [Martyr Group](https://open.spotify.com/artist/23dOS1od9s4MesAPrMHhj2) | [Non\-Bloody Martyrdom](https://open.spotify.com/album/5W0aQfkHx1RWh20lyeC82R) | 2:19 |
 
-Snapshot ID: `AAAKEagfTniT1sktU1R3C9lZciQTnXW/`
+Snapshot ID: `AAAKGLaXd3unfzgsYunHWaBSWrFj5dmB`

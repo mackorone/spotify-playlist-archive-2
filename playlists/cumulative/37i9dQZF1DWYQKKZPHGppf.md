@@ -2,7 +2,7 @@
 
 ### [Plus Ultra: il meglio del rap nel 2026](https://open.spotify.com/playlist/37i9dQZF1DWYQKKZPHGppf)
 
-> Abbiamo qualcosa da dirti <a href="spotify:playlist:37i9dQZF1DX14EWeH2Pwf3">sul rap italiano quest'anno, premi qua</a> 👈 Cover: Madame
+> Abbiamo qualcosa da dirti <a href="spotify:watch\-feed:story:1kWkunx9oDddy3Zzb1Lenh">sul rap italiano quest'anno, premi qua</a> 👈 Cover: Madame
 
 333 songs - 16 hr 16 min
 

@@ -1,6 +1,6 @@
 {
   "description": "atopa risers",
-  "num_followers": 25138,
+  "num_followers": 25157,
   "original_name": "Soloku ",
   "owner": {
     "name": "Spotify",
@@ -299,22 +299,18 @@
     {
       "added_at": "2026-11-27 00:02:03",
       "album": {
-        "name": "SUN SHERIF",
-        "url": "https://open.spotify.com/album/4P9orjsOtA6EMnQHomKhpY"
+        "name": "IRON BOY",
+        "url": "https://open.spotify.com/album/3gi5efMf1SiQfnqpy1o0CK"
       },
       "artists": [
         {
           "name": "Black Sherif",
           "url": "https://open.spotify.com/artist/2LiqbH7OhqP0yuaG8VL1wJ"
-        },
-        {
-          "name": "AratheJay",
-          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
         }
       ],
-      "duration_ms": 196347,
-      "name": "Forever (feat. AratheJay)",
-      "url": "https://open.spotify.com/track/3tc3pVVcG9S3B30Jte0EJd"
+      "duration_ms": 161639,
+      "name": "Soma Obi",
+      "url": "https://open.spotify.com/track/6QLkRE9Px8RvInJGvms5X6"
     },
     {
       "added_at": "2026-11-27 00:02:03",
@@ -359,8 +355,8 @@
     {
       "added_at": "2026-11-27 00:02:03",
       "album": {
-        "name": "Melody",
-        "url": "https://open.spotify.com/album/2axOP78ZsT56u65SbW1Asx"
+        "name": "Terminator",
+        "url": "https://open.spotify.com/album/27KnOMqnTWsnfBMXZ4YEuZ"
       },
       "artists": [
         {
@@ -368,9 +364,9 @@
           "url": "https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf"
         }
       ],
-      "duration_ms": 187187,
-      "name": "Melody",
-      "url": "https://open.spotify.com/track/6EzmOUvFrYs0H7m25S5IwT"
+      "duration_ms": 234024,
+      "name": "Terminator",
+      "url": "https://open.spotify.com/track/1oq33HJBs0rDmjjZ2rVFyG"
     },
     {
       "added_at": "2026-11-27 00:02:03",
@@ -391,18 +387,22 @@
     {
       "added_at": "2026-11-27 00:02:03",
       "album": {
-        "name": "IRON BOY",
-        "url": "https://open.spotify.com/album/3gi5efMf1SiQfnqpy1o0CK"
+        "name": "SUN SHERIF",
+        "url": "https://open.spotify.com/album/4P9orjsOtA6EMnQHomKhpY"
       },
       "artists": [
         {
           "name": "Black Sherif",
           "url": "https://open.spotify.com/artist/2LiqbH7OhqP0yuaG8VL1wJ"
+        },
+        {
+          "name": "AratheJay",
+          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
         }
       ],
-      "duration_ms": 161639,
-      "name": "Soma Obi",
-      "url": "https://open.spotify.com/track/6QLkRE9Px8RvInJGvms5X6"
+      "duration_ms": 196347,
+      "name": "Forever (feat. AratheJay)",
+      "url": "https://open.spotify.com/track/3tc3pVVcG9S3B30Jte0EJd"
     },
     {
       "added_at": "2026-11-27 00:02:03",
@@ -447,8 +447,8 @@
     {
       "added_at": "2026-11-27 00:02:03",
       "album": {
-        "name": "Terminator",
-        "url": "https://open.spotify.com/album/27KnOMqnTWsnfBMXZ4YEuZ"
+        "name": "Melody",
+        "url": "https://open.spotify.com/album/2axOP78ZsT56u65SbW1Asx"
       },
       "artists": [
         {
@@ -456,9 +456,9 @@
           "url": "https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf"
         }
       ],
-      "duration_ms": 234024,
-      "name": "Terminator",
-      "url": "https://open.spotify.com/track/1oq33HJBs0rDmjjZ2rVFyG"
+      "duration_ms": 187187,
+      "name": "Melody",
+      "url": "https://open.spotify.com/track/6EzmOUvFrYs0H7m25S5IwT"
     },
     {
       "added_at": "2026-11-27 00:02:03",
@@ -531,6 +531,22 @@
     {
       "added_at": "2026-11-27 00:02:03",
       "album": {
+        "name": "Barnabas",
+        "url": "https://open.spotify.com/album/0uk18xBtNopYpvMT1t7BCU"
+      },
+      "artists": [
+        {
+          "name": "Kizz Daniel",
+          "url": "https://open.spotify.com/artist/1X6cBGnXpEpN7CmflLKmLV"
+        }
+      ],
+      "duration_ms": 184800,
+      "name": "Eh God (Barnabas)",
+      "url": "https://open.spotify.com/track/2Ydj7wgn4ZrFFQsfFBTTYJ"
+    },
+    {
+      "added_at": "2026-11-27 00:02:03",
+      "album": {
         "name": "Lonely World",
         "url": "https://open.spotify.com/album/09FHjhBG2ymGRc7IHEKyZD"
       },
@@ -547,22 +563,6 @@
       "duration_ms": 186240,
       "name": "Lonely World",
       "url": "https://open.spotify.com/track/0wA8CNc2GD1YIQyXEfbj4t"
-    },
-    {
-      "added_at": "2026-11-27 00:02:03",
-      "album": {
-        "name": "Barnabas",
-        "url": "https://open.spotify.com/album/0uk18xBtNopYpvMT1t7BCU"
-      },
-      "artists": [
-        {
-          "name": "Kizz Daniel",
-          "url": "https://open.spotify.com/artist/1X6cBGnXpEpN7CmflLKmLV"
-        }
-      ],
-      "duration_ms": 184800,
-      "name": "Eh God (Barnabas)",
-      "url": "https://open.spotify.com/track/2Ydj7wgn4ZrFFQsfFBTTYJ"
     },
     {
       "added_at": "2026-11-27 00:02:03",
@@ -727,26 +727,6 @@
     {
       "added_at": "2026-11-27 00:02:03",
       "album": {
-        "name": "Deja Vu",
-        "url": "https://open.spotify.com/album/3Y2wX1odxcF1oiPCGlAgOU"
-      },
-      "artists": [
-        {
-          "name": "Sarkodie",
-          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
-        },
-        {
-          "name": "KiDi",
-          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
-        }
-      ],
-      "duration_ms": 237561,
-      "name": "Deja Vu",
-      "url": "https://open.spotify.com/track/5DY6BHrUCp98AesuKVjuxd"
-    },
-    {
-      "added_at": "2026-11-27 00:02:03",
-      "album": {
         "name": "ASANA",
         "url": "https://open.spotify.com/album/1IX1PCNExmr3K5ExB8faqK"
       },
@@ -767,18 +747,22 @@
     {
       "added_at": "2026-11-27 00:02:03",
       "album": {
-        "name": "Wings",
-        "url": "https://open.spotify.com/album/0BGYDElNNZBTxdp2FZflOF"
+        "name": "Deja Vu",
+        "url": "https://open.spotify.com/album/3Y2wX1odxcF1oiPCGlAgOU"
       },
       "artists": [
         {
-          "name": "AratheJay",
-          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
+          "name": "Sarkodie",
+          "url": "https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8"
+        },
+        {
+          "name": "KiDi",
+          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
         }
       ],
-      "duration_ms": 160000,
-      "name": "Wings",
-      "url": "https://open.spotify.com/track/4OLg97i6GF3qN6RbjsA2vi"
+      "duration_ms": 237561,
+      "name": "Deja Vu",
+      "url": "https://open.spotify.com/track/5DY6BHrUCp98AesuKVjuxd"
     },
     {
       "added_at": "2026-11-27 00:02:03",
@@ -799,18 +783,18 @@
     {
       "added_at": "2026-11-27 00:02:03",
       "album": {
-        "name": "SWAGGA",
-        "url": "https://open.spotify.com/album/2ait40lrJyFVOkV4tABe80"
+        "name": "Wings",
+        "url": "https://open.spotify.com/album/0BGYDElNNZBTxdp2FZflOF"
       },
       "artists": [
         {
-          "name": "SSSoundGawd",
-          "url": "https://open.spotify.com/artist/3rCVow8RScBBIyrdceDOiw"
+          "name": "AratheJay",
+          "url": "https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN"
         }
       ],
-      "duration_ms": 156473,
-      "name": "SWAGGA",
-      "url": "https://open.spotify.com/track/3TGKQazDOeJyub3Bg7Te7K"
+      "duration_ms": 160000,
+      "name": "Wings",
+      "url": "https://open.spotify.com/track/4OLg97i6GF3qN6RbjsA2vi"
     },
     {
       "added_at": "2026-11-27 00:02:03",
@@ -871,6 +855,22 @@
       "duration_ms": 175148,
       "name": "Stranger",
       "url": "https://open.spotify.com/track/242WBNiAmAI4iF41XEr4Vx"
+    },
+    {
+      "added_at": "2026-11-27 00:02:03",
+      "album": {
+        "name": "SWAGGA",
+        "url": "https://open.spotify.com/album/2ait40lrJyFVOkV4tABe80"
+      },
+      "artists": [
+        {
+          "name": "SSSoundGawd",
+          "url": "https://open.spotify.com/artist/3rCVow8RScBBIyrdceDOiw"
+        }
+      ],
+      "duration_ms": 156473,
+      "name": "SWAGGA",
+      "url": "https://open.spotify.com/track/3TGKQazDOeJyub3Bg7Te7K"
     },
     {
       "added_at": "2026-11-27 00:02:03",

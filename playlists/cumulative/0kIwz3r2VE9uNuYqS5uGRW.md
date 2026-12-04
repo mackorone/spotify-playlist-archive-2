@@ -4,7 +4,7 @@
 
 > 
 
-305 songs - 15 hr 59 min
+310 songs - 16 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -66,6 +66,7 @@
 | [Crying \(In September\)](https://open.spotify.com/track/6DhVlfBpDjqnGQHx2LhxK2) | [Roses!Hands!](https://open.spotify.com/artist/2IIPLXX4gc8oKR37sOsa9o), [DJ Rozwell](https://open.spotify.com/artist/5ETn9pXrEi2upRr6P87jew) | [MMXXII](https://open.spotify.com/album/6vRRH7PlhC05goJHMlpwGN) | 3:37 | 2025-12-28 |  |
 | [Cueca Vermelha](https://open.spotify.com/track/0psQlXBy3LAWiYGcg2Vz6Y) | [Marcos Yury Dieper](https://open.spotify.com/artist/2NgqmdXxP8paU9uQWL3btf) | [Cueca Vermelha](https://open.spotify.com/album/4hJlPnSql0scw26e7qr0l4) | 3:30 | 2025-06-22 |  |
 | [Cuentame](https://open.spotify.com/track/1ofaTXh8Vp8j8JDjFkcvoN) | [J MART](https://open.spotify.com/artist/4U5QlsisiFasO599Hn5rTK) | [Cuentame](https://open.spotify.com/album/5aPjoYmj0AuOvC3pg6Xzrv) | 1:48 | 2025-08-17 |  |
+| [Dancing Shadows](https://open.spotify.com/track/4PBjW6rOC7YpMLNg0ghfXS) | [Kaspar Bakken](https://open.spotify.com/artist/73aB9IUwHBom7J4GdONOky), [Bjun](https://open.spotify.com/artist/0iR66PzQEU9JFsnGycCwze) | [Dancing Shadows](https://open.spotify.com/album/7mA6S1Pjn34Dm4YlyCGV3Q) | 2:55 | 2026-12-03 |  |
 | [dangerose](https://open.spotify.com/track/2OLJ7bMkW54MYfD6BprIx0) | [Ebonii](https://open.spotify.com/artist/5GgTzAqlQ9YkISvrWN4x7e), [Alektra](https://open.spotify.com/artist/5wBJh4LU47mXERWr0DsR2Q), [Roses!Hands!](https://open.spotify.com/artist/2IIPLXX4gc8oKR37sOsa9o) | [elixir remixes](https://open.spotify.com/album/6W7i36tGCQu1MYkKZuW9KL) | 2:54 | 2026-06-13 |  |
 | [Deadline](https://open.spotify.com/track/7m4aYJfsylAXqh7ubCBAYu) | [Dylan Debiase](https://open.spotify.com/artist/31BVM6BLaoSP8ad00i8m25) | [Deadline](https://open.spotify.com/album/0F90Lm1VW1f7YNQ0BRHwQd) | 2:54 | 2026-07-02 |  |
 | [Deadly Bargain](https://open.spotify.com/track/2GcKDv6tEGW1It3WTTxbxQ) | [The Thick Uns'](https://open.spotify.com/artist/6ccHRbcIouqzsSExLYiRCq) | [Deadly Bargain](https://open.spotify.com/album/5vphnozEZ5bBylR35UxvG2) | 3:35 | 2026-06-17 |  |
@@ -111,10 +112,12 @@
 | [for the day \(my life doesn't seem so gray\)](https://open.spotify.com/track/5jEA3MfSYes1opYzW1A15B) | [jj!s](https://open.spotify.com/artist/2JashvlZeoFOiLpIy6dFE6) | [for the day \(my life doesn't seem so gray\)](https://open.spotify.com/album/54etYLc84CmETgjN65td9C) | 1:58 | 2026-03-05 |  |
 | [FRESA](https://open.spotify.com/track/6MW4bg0ThytV9jELeTYkI2) | [Jack SS](https://open.spotify.com/artist/2oQMY35cF4L9Xvaksl8ifB) | [FRESA](https://open.spotify.com/album/4uqqB0p3BjugeFdIVzvdD1) | 1:54 | 2026-06-30 |  |
 | [Genuine](https://open.spotify.com/track/51mLBSASbfih09HkTViS8M) | [Pixiewolf](https://open.spotify.com/artist/2MjyIcU2BRGLYXtpW9aVa7) | [Genuine](https://open.spotify.com/album/1yhCbT665XRK4sbp19WRCQ) | 2:43 | 2025-04-07 |  |
+| [Ghosts](https://open.spotify.com/track/3GS6UX0jdS8CvfI8lJ1Puq) | [This Broken Beat](https://open.spotify.com/artist/7z9BL0k0dDNBP86OLwXVUr) | [Ghosts](https://open.spotify.com/album/7DPBuhmGxIiKsMzuwAIxiS) | 4:32 | 2026-12-03 |  |
 | [Gimme Someone I Can Hold on to \(Instrumental\)](https://open.spotify.com/track/5LcrOJjKRQ8opafD72lCm6) | [David Bluefield](https://open.spotify.com/artist/0irPPvv6YVj3bqFuQ4Yix0) | [Gimme Someone I Can Hold on to \(Instrumental\)](https://open.spotify.com/album/4WIZ3Cf2dJTEKeGLdhKLmZ) | 3:26 | 2025-03-12 |  |
 | [Gimmick](https://open.spotify.com/track/4uFT0D47ztptmYn4lfybCb) | [Pigeon Pye](https://open.spotify.com/artist/72kLEU6mRB5iLrmABFhjlz) | [Story](https://open.spotify.com/album/1SEFpmr6CmYvQWXHDTMFa6) | 2:50 | 2026-06-19 |  |
 | [Girl Like Me](https://open.spotify.com/track/2DstLe32Gt83sN32IEoKik) | [Whimzi](https://open.spotify.com/artist/7reGlLkLSVxJe3OUjyjqPh) | [Girl Like Me](https://open.spotify.com/album/7rBihut7UrW4zNtODmU0lP) | 2:20 | 2025-06-06 |  |
 | [GO, ASPES, GO!](https://open.spotify.com/track/1mpuTkfVafb22RRsbyVYqm) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb), [001 BEST](https://open.spotify.com/artist/6TRNSImrwuzqY01nZHXiSn) | [GO, ASPES, GO!](https://open.spotify.com/album/5v5VtoURQd0LyfEumtJwW9) | 2:13 | 2026-08-05 |  |
+| [Good Feeling](https://open.spotify.com/track/6N2xNs1V1jU2j1K2stuDiW) | [Nicole Gi](https://open.spotify.com/artist/0tgBoKNlruzIxaE0CwNhhr), [Thundason](https://open.spotify.com/artist/2rI1l3PrvcjkXU4JbwTTp8), [1depth](https://open.spotify.com/artist/6WCG6NUWO7AegpQN8asWwq) | [Good Feeling](https://open.spotify.com/album/2bWNDUFJZwdBLOsVT1LXnJ) | 2:11 | 2026-12-03 |  |
 | [Got Me Feeling Down](https://open.spotify.com/track/3mdi1GiOhAAyNcVd72wDoy) | [Crimson Helles](https://open.spotify.com/artist/6bFi5UTNn2BgqBKkbuBdi2), [Chris Cool](https://open.spotify.com/artist/7A73QX7I2ArWocgWfBY6Bs) | [Got Me Feeling Down](https://open.spotify.com/album/70kSlrGmXFDGE9LoGFr8x9) | 3:33 | 2025-11-07 |  |
 | [GROW](https://open.spotify.com/track/3htcj4Dd4cIfHVFTD2ajh6) | [Kamy](https://open.spotify.com/artist/2i03xVEyzsYwm84ifehJUS) | [GROW](https://open.spotify.com/album/1ZAvMLlyVmb1gM3bNzdNuN) | 3:35 | 2025-08-20 |  |
 | [Heart Don't Beat No Fear](https://open.spotify.com/track/5pmLY4W35dyS7VvUpoBtHM) | [Your Friend Death](https://open.spotify.com/artist/2wFQuwL5t22Xi117f8nzRx) | [Heart Don't Beat No Fear](https://open.spotify.com/album/3cP2lWFVTlDHhqtWQN12Zl) | 3:08 | 2026-04-02 |  |
@@ -168,7 +171,9 @@
 | [Lisa](https://open.spotify.com/track/04iAtfM5oQS6wvrido4xDY) | [BEVIxPlanett](https://open.spotify.com/artist/0QgxDZ9yAoGgSRfxipFOtM) | [Lisa](https://open.spotify.com/album/0p6GGF380E8EIMoBEeNcBs) | 2:37 | 2026-01-18 |  |
 | [Llueve a las 3 de la mañana](https://open.spotify.com/track/5jWQXuWUFN4b4lhYZsk4HD) | [No Hana](https://open.spotify.com/artist/2O6qXZs283cofBBPPxbMAT) | [Llueve a las 3 de la mañana](https://open.spotify.com/album/1Ek1TXnz4Fs68b7lkbrTeI) | 2:11 | 2026-08-05 |  |
 | [Looking For Someone Else](https://open.spotify.com/track/1utWfzvkT6PKtaX2Bgtr3t) | [Yudiee](https://open.spotify.com/artist/0dNbGpKbJIlqywH7WOeBZi) | [Looking For Someone Else](https://open.spotify.com/album/1ZrVlTdpWzSJtUFSr78Smy) | 2:42 | 2025-03-12 |  |
+| [loser](https://open.spotify.com/track/6N4F8vM1pFsP3CD9kIQGBU) | [Rafael Dies](https://open.spotify.com/artist/4td046m3qUPVqi53lzbw3N) | [Rush](https://open.spotify.com/album/7ebWM0t73rVrgOpS1Cazs0) | 1:34 | 2026-12-03 |  |
 | [Love Aside](https://open.spotify.com/track/04P00jBNn198CWuLm0TSgb) | [Porcelain People](https://open.spotify.com/artist/6v9XtT9VXOY2003I5f8amB) | [Love Aside](https://open.spotify.com/album/3WQJCq2gk6DoRdwaWGJmQU) | 3:35 | 2025-04-07 |  |
+| [Love Story](https://open.spotify.com/track/1vrd6UOGamcKNGnSHJQlSt) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | [Fearless](https://open.spotify.com/album/2dqn5yOQWdyGwOpOIi9O4x) | 3:55 | 2026-12-03 |  |
 | [MAJJIK CAT EARS](https://open.spotify.com/track/0fNuqRQWwAnLMndmWFtjlq) | [Screaming Lord Byron](https://open.spotify.com/artist/3o2K8R7odtpShOCa08g5Hk) | [MAJJIK CAT EARS](https://open.spotify.com/album/0UvSfg6f8TuwkNC3jjU2aN) | 5:32 | 2026-07-01 |  |
 | [Me Confundes](https://open.spotify.com/track/3p4zlX5oex6W0FhAWgl9gr) | [Draxess](https://open.spotify.com/artist/31eiTFPa3SmEug6EbLH3d3) | [Me Confundes](https://open.spotify.com/album/512JlbUPseSvuO0ZiKj9GR) | 2:04 | 2026-06-19 |  |
 | [Me Piden Reggaeton](https://open.spotify.com/track/3n6TRgeHQXEgx0PCL5GVWH) | [Big Puffah](https://open.spotify.com/artist/6N12UNHqDV4FRVELXkz6Tw) | [Me Piden Reggaeton](https://open.spotify.com/album/1GHvESbUF8VDfXEB71q8kH) | 2:37 | 2026-03-12 |  |

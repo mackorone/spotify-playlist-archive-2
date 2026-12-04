@@ -4,13 +4,14 @@
 
 > Submit your song: https:&\#x2F;&\#x2F;dailyplaylists.com&\#x2F;playlists&\#x2F;6APhyezi0mduQmsYIurjeg
 
-643 songs - 1 day 14 hr 57 min
+647 songs - 1 day 15 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | ['Til It All Goes up in Flames](https://open.spotify.com/track/3PKQRbSgi6DzeS9L0rBgS2) | [Narcotic Hearts](https://open.spotify.com/artist/4icQIBDsvhbkTnrFuctLV0) | ['Til It All Goes up in Flames](https://open.spotify.com/album/2le4AUKaXXzAgvaTeBY2qE) | 2:45 | 2026-09-22 |  |
 | [\(You Make Me Feel Like\) a Natural Woman](https://open.spotify.com/track/5LtrxQp3PyGoArlj3A6e0V) | [Companhia da Música](https://open.spotify.com/artist/0ssB1qf1ATFwpRWDkZZFmr) | [20](https://open.spotify.com/album/6t01iFld3K2PUfxwc6X1bD) | 3:29 | 2023-01-10 |  |
 | [1000](https://open.spotify.com/track/0GvRrODCK9IOLGSTtBpa2e) | [romeo lowercase](https://open.spotify.com/artist/3sQ2cEmJTO9mgmkjSAWptH) | [1000](https://open.spotify.com/album/2PFh9IL2F1pF8LxS8AquAh) | 3:13 | 2025-01-07 |  |
+| [13 Years \(Thank You For The Past\)](https://open.spotify.com/track/6qENecMTTT9m6eXYeeibdd) | [Moes Planet Music](https://open.spotify.com/artist/4PjFysWgJziFXOkADrM7KA) | [13 Years \(Thank You For The Past\)](https://open.spotify.com/album/30Bb19NyX6RlpqPmYqPhsm) | 4:13 | 2026-12-03 |  |
 | [1969](https://open.spotify.com/track/6Qab6S5q4yUxgRdXkZa0xr) | [The Fuzes](https://open.spotify.com/artist/2FTrpNcKeBFvF9iKZa5kEA) | [1969 \(Remastered 2024\)](https://open.spotify.com/album/514Bco4YigBzdv8bAk9kHP) | 3:30 | 2024-12-24 |  |
 | [1ne](https://open.spotify.com/track/4GbahnbbVLTfUcHnFurgkS) | [Sol Marineris](https://open.spotify.com/artist/6fLLkzsoaz9ceyLoGYmUIP) | [Songs of Repetition](https://open.spotify.com/album/7gnvkbbUp2aazXJg53fB6L) | 4:11 | 2026-09-23 |  |
 | [2006](https://open.spotify.com/track/3Sxko84nHVm1FHA0wHuXig) | [Carlos Diem](https://open.spotify.com/artist/52eCukmvzQTZ45VpgpEfNP) | [2006](https://open.spotify.com/album/3nQuESzI46J1FnV1j5b0Oq) | 3:10 | 2026-11-26 |  |
@@ -229,6 +230,7 @@
 | [Heart Too Big To Break](https://open.spotify.com/track/1MXTrUQH8reL53xlRDwOqC) | [Jolene Harnish](https://open.spotify.com/artist/22VyEhA1s5rMiqI8hSyM6t) | [Heart Too Big To Break](https://open.spotify.com/album/1niCXjN0e8R0wFCltRTR8k) | 2:56 | 2023-05-02 |  |
 | [Heavy](https://open.spotify.com/track/7KEYVYIQs0fGpasrwD49KC) | [The Curve](https://open.spotify.com/artist/7scLDhUJV92qAunNa3jIr2) | [Revelation](https://open.spotify.com/album/3DOaAEbe41J9VqMhIJeOUh) | 4:36 | 2023-05-30 |  |
 | [Hell Yeah! \- Live](https://open.spotify.com/track/20nc8GukCpUXya4TtHigcH) | [First Date Fuckers](https://open.spotify.com/artist/4UCxI5qHOs4Gi8xyfDDlVd) | [LIVE IN LONDON](https://open.spotify.com/album/4TjxfhIrZog2yGEeU8rAsg) | 3:52 | 2026-09-12 |  |
+| [Hermit](https://open.spotify.com/track/749UoTdVvZbsYs5taXd7lc) | [David A\. Blaze](https://open.spotify.com/artist/5NuPQyuqzgzMa3Ga4zM1g4) | [Hermit](https://open.spotify.com/album/4No9ottvng1dl1CgoJMUMl) | 3:30 | 2026-12-03 |  |
 | [Heroes \- Cover](https://open.spotify.com/track/0BY9nprwMSqfClfDxowHSo) | [Man Maze](https://open.spotify.com/artist/7kWch5Y73BCAXUGn25rusq) | [Heroes](https://open.spotify.com/album/7yDkljUEbrcegJeRQwGGNJ) | 3:42 | 2024-12-09 |  |
 | [Heroes Get Hurt](https://open.spotify.com/track/6b7WpA3GgmjyNoKcIdUSfk) | [David Bluefield](https://open.spotify.com/artist/0irPPvv6YVj3bqFuQ4Yix0), [Terry Lupton](https://open.spotify.com/artist/5AnahQXYD6pptWAhpsuU9i) | [Heroes Get Hurt](https://open.spotify.com/album/3UxqFJUxb39E7sSFR4K9Kl) | 3:42 | 2026-09-09 |  |
 | [Hey Man](https://open.spotify.com/track/3DytEPUq0s7HzcGJjqOStu) | [DJ Connery](https://open.spotify.com/artist/4hqpFbarG3QRQHWu5PE1au), [Reinhard Zwisler](https://open.spotify.com/artist/71ye10XRGQdJ2l9s8LZENB) | [Hey Man](https://open.spotify.com/album/3zyGmKSkXfCtB6AWzTqQUh) | 2:37 | 2023-02-27 |  |
@@ -570,6 +572,7 @@
 | [The Swan Island Sentinel](https://open.spotify.com/track/58KaOSS0fc2MwP1V5q5eA9) | [The Marica Frequency](https://open.spotify.com/artist/0s9He55onisVMQR4FVMWm0) | [Robin](https://open.spotify.com/album/2oQKKenWAS8mnkzgSElzpS) | 3:07 | 2023-03-08 |  |
 | [The Taster](https://open.spotify.com/track/7ox0uF3ai7BX9idCGyzgoA) | [Automatic Kafka](https://open.spotify.com/artist/2MxUQ6VUpXfDov3Fyz7Wnm) | [The Taster](https://open.spotify.com/album/51WHA1xnpbqCIUcSriJnKe) | 3:45 | 2025-01-08 |  |
 | [The Walls Came Down](https://open.spotify.com/track/5ojcZeg9zb8SkOenNJ7dwn) | [The Call](https://open.spotify.com/artist/2bSugToVO8DavocRulW3Yj), [Todd Rundgren](https://open.spotify.com/artist/0Lpr5wXzWLtDWm1SjNbpPb) | [The Walls Came Down](https://open.spotify.com/album/10k9jaFnO75BbNh2eJll5p) | 3:53 | 2026-05-13 |  |
+| [Then I Looked At You \(Tír na nÓg\)](https://open.spotify.com/track/0tEQmp7WJpC3Ry6F5HUZnY) | [Ty McElroy](https://open.spotify.com/artist/4Gf1eXHCYpPISY8tYCHzI9), [Grant Nesmith](https://open.spotify.com/artist/4wetEkSdgGinGlReTyLCzG) | [Then I Looked At You \(Tír na nÓg\)](https://open.spotify.com/album/5g0iHEhyTDmn14QCu7KuPE) | 3:52 | 2026-12-03 |  |
 | [There Is](https://open.spotify.com/track/5dMtLrgqM8t05PkduImNFZ) | [Light Deafening](https://open.spotify.com/artist/488GgEpVdXQc8Z3Vl9HpGy) | [There Is](https://open.spotify.com/album/5uvW6sxR7CM1TnpZ1vDKXq) | 3:10 | 2023-03-13 |  |
 | [There Is a World](https://open.spotify.com/track/2lsErqJ4KA7M0CK0pT6fSn) | [Cormac O Caoimh](https://open.spotify.com/artist/5tTI635bEYNCY5PDx79cvt) | [There Is a World](https://open.spotify.com/album/5TX0ToBVrzgBX9f0dw6BM8) | 4:07 | 2023-09-24 |  |
 | [There You Go \(Remix\)](https://open.spotify.com/track/4AZCsJVqRos6ydnyPxytqN) | [Papa Satch](https://open.spotify.com/artist/1KtGpfVZwrSIZlaitv87q4) | [Waiting on a Sunny Day](https://open.spotify.com/album/70SElP6rt9NiAefcv3eXFE) | 3:50 | 2024-10-03 |  |
@@ -589,6 +592,7 @@
 | [Travel The World](https://open.spotify.com/track/0NVMnYPBrEGWdGItxqHC5s) | [Bradzbaby](https://open.spotify.com/artist/5RxS8uxGlmuyEnu7WXwPOP) | [Travel The World](https://open.spotify.com/album/7jhzPMEUNLcT70j77Ne92M) | 3:12 | 2023-08-20 |  |
 | [tried](https://open.spotify.com/track/4tpbidJIGZLC0aAEC6odzb) | [Shunk](https://open.spotify.com/artist/359TdwOBcq9EK1vT8IuQ5J) | [tried](https://open.spotify.com/album/462ANaG1kidEM2E9L9JbzK) | 4:17 | 2025-11-03 |  |
 | [Tripping](https://open.spotify.com/track/5IfL4S6UDRQW92p2LupRg2) | [The American Hotel System](https://open.spotify.com/artist/6brMI3t9gWQkmJVGhxCQnJ) | [Can You Hear It?](https://open.spotify.com/album/1p3UCtpOE0i0L2uIV6lyBs) | 4:26 | 2024-11-18 |  |
+| [Triste Señal](https://open.spotify.com/track/1JoEJgeDlUi6GjTrkS0xDa) | [Soporte 68](https://open.spotify.com/artist/7o3krkEDErKnl4s0D7JpSJ) | [Tras las Vías](https://open.spotify.com/album/2hQ1snLP14MEsk32QQXEA6) | 3:22 | 2026-12-03 |  |
 | [Try Again](https://open.spotify.com/track/3kZHYkQQoYZCIYBr3SJE47) | [Vix 20](https://open.spotify.com/artist/01fEKKUsAN1pp9jguVrTQG) | [Try Again](https://open.spotify.com/album/4FoxMAW25usMPTL933rx3Q) | 3:06 | 2024-12-09 |  |
 | [Träume](https://open.spotify.com/track/7uIWIBImy0vSdjxdPQR2Mw) | [Who's Amber?](https://open.spotify.com/artist/1k1JkZDYdPfGr7sMhuzReV) | [No More Serenades](https://open.spotify.com/album/7hg2r5z10RFSoWQrBm1up3) | 3:29 | 2024-02-26 |  |
 | [Tu Aroma](https://open.spotify.com/track/3A6JkCmA0c5WaDsLPXLNEs) | [Daniela Andrea](https://open.spotify.com/artist/6UOHvkCo1MGmDicW6hzyR1) | [Tu Aroma](https://open.spotify.com/album/4hCVAmUeB98XjwccbLukbF) | 3:34 | 2024-05-01 |  |

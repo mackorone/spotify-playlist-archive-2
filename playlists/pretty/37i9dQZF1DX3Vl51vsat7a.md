@@ -4,15 +4,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Vl51vsat7a.md) - [plain]
 
 > Discover your new favourite artists with a focus on Germany, Switzerland, Austria\. Cover: KUKO
 
-[Spotify](https://open.spotify.com/user/spotify) - 29,403 likes - 50 songs - 2 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 29,399 likes - 50 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Zu viel zu wenig](https://open.spotify.com/track/3yxUEMvOwCWq6rRJMHJrOX) | [Magda](https://open.spotify.com/artist/5yjjgmQfOQTB2s8XQxQwup) | [Zu viel zu wenig](https://open.spotify.com/album/4y9RlF78mlYa10fK31NtkZ) | 2:16 |
-| 2 | [Jeffrey's Son](https://open.spotify.com/track/0uWDR6hzMrPWhgBiT6J9Zs) | [Louis Ottley](https://open.spotify.com/artist/6lq9zv8FElQShSuFYolkp5) | [Jeffrey's Son](https://open.spotify.com/album/7mrAbnESZTPGefHcHbLETf) | 3:17 |
-| 3 | [mauerblümchen/rampensau](https://open.spotify.com/track/5uplPVp0jUJhOBA6zR83Ti) | [Dani Lia](https://open.spotify.com/artist/69vud63wR3OkrAPirhsOMC) | [mauerblümchen/rampensau](https://open.spotify.com/album/5aj4oL2tAiqPetbKmGyNUY) | 2:03 |
-| 4 | [Bottle Service VIG](https://open.spotify.com/track/6kPXvN6u28Ku8xcHtpL0yV) | [DJ Gigola](https://open.spotify.com/artist/7feJmqQ32fTIPKBmPXwHXf) | [Bottle Service VIG](https://open.spotify.com/album/70IKjzaI9Kdvd0LOPtLy2S) | 3:21 |
-| 5 | [Staub](https://open.spotify.com/track/0FGlqrnlph0XIruUPaPACE) | [KUKO](https://open.spotify.com/artist/4sCQPElBVBfJNFGydeWwnU) | [CATHARSIS](https://open.spotify.com/album/5VPzxNAublssw5EEKT22wd) | 3:25 |
+| 1 | [Schnee Engel](https://open.spotify.com/track/008b4ht7djFxqqZWUGZZ7D) | [KUKO](https://open.spotify.com/artist/4sCQPElBVBfJNFGydeWwnU), [panicbaby](https://open.spotify.com/artist/2na7I8tiC5cQ1TxJlXlrRA) | [Schnee Engel](https://open.spotify.com/album/0qulQcuUPzJfIIPCPhuhLL) | 4:19 |
+| 2 | [Zu viel zu wenig](https://open.spotify.com/track/3yxUEMvOwCWq6rRJMHJrOX) | [Magda](https://open.spotify.com/artist/5yjjgmQfOQTB2s8XQxQwup) | [Zu viel zu wenig](https://open.spotify.com/album/4y9RlF78mlYa10fK31NtkZ) | 2:16 |
+| 3 | [Jeffrey's Son](https://open.spotify.com/track/0uWDR6hzMrPWhgBiT6J9Zs) | [Louis Ottley](https://open.spotify.com/artist/6lq9zv8FElQShSuFYolkp5) | [Jeffrey's Son](https://open.spotify.com/album/7mrAbnESZTPGefHcHbLETf) | 3:17 |
+| 4 | [mauerblümchen/rampensau](https://open.spotify.com/track/5uplPVp0jUJhOBA6zR83Ti) | [Dani Lia](https://open.spotify.com/artist/69vud63wR3OkrAPirhsOMC) | [mauerblümchen/rampensau](https://open.spotify.com/album/5aj4oL2tAiqPetbKmGyNUY) | 2:03 |
+| 5 | [Bottle Service VIG](https://open.spotify.com/track/6kPXvN6u28Ku8xcHtpL0yV) | [DJ Gigola](https://open.spotify.com/artist/7feJmqQ32fTIPKBmPXwHXf) | [Bottle Service VIG](https://open.spotify.com/album/70IKjzaI9Kdvd0LOPtLy2S) | 3:21 |
 | 6 | [Tiptoes](https://open.spotify.com/track/1qeLlMkDuVySs1febJY0fI) | [Eileen Alister](https://open.spotify.com/artist/2XPubfqZp6J4uEEJop2OL2) | [Tiptoes](https://open.spotify.com/album/2ODOdUYUH0eIXmW1mdzYf3) | 3:28 |
 | 7 | [Gutmensch](https://open.spotify.com/track/5P2tmoRAhJp5TpLxuE7UIK) | [JAS](https://open.spotify.com/artist/6z8C5UXOpIz82zLSvj1Xc9) | [Wir sind so schön verloren](https://open.spotify.com/album/6e7jHChBwEjCFAeXgSTpGK) | 2:24 |
 | 8 | [Dance It Out](https://open.spotify.com/track/1TZngJL0DBk2i13ESMiDBQ) | [Zimmer90](https://open.spotify.com/artist/7cViIoKAQrjHURdxb9ACCX) | [Endless Summer](https://open.spotify.com/album/6YDXIYzh182auw0avklzbq) | 3:14 |
@@ -42,13 +42,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Vl51vsat7a.md) - [plain]
 | 32 | [Dankbar](https://open.spotify.com/track/0iggusHoFL0jVH9a3rMMUT) | [ENNIO](https://open.spotify.com/artist/6ztKrKekC3nb3nCBoy9HUt) | [Dankbar](https://open.spotify.com/album/7I41RkVYbBHhTrnPdCjaDm) | 2:43 |
 | 33 | [Sesquicentennial](https://open.spotify.com/track/2mL6kQBqh3uy8RqYftposl) | [Sofie Royer](https://open.spotify.com/artist/2P2BXSc0Wxpf10Fpno38rl) | [Sesquicentennial](https://open.spotify.com/album/6oA7RFLJEdoJBlRWrsIb0a) | 3:12 |
 | 34 | [Ponder Neek](https://open.spotify.com/track/3FQwEFzzf40iVo0xA6SjBb) | [Louis Ottley](https://open.spotify.com/artist/6lq9zv8FElQShSuFYolkp5) | [Ponder Neek](https://open.spotify.com/album/0qoSNEhxEAQCgMg9p65AEq) | 2:35 |
-| 35 | [Gib uns nicht auf](https://open.spotify.com/track/4Rfv2xTvaOIrJpYTmrMiju) | [Florentina](https://open.spotify.com/artist/7adCbfW9aRcBxWhuuSNXTo), [JIGGO](https://open.spotify.com/artist/5Pmsa0FeoMFWsjhpo2bIAK) | [Gib uns nicht auf](https://open.spotify.com/album/3uMI5CuOOqZLw2rUqa5uit) | 2:36 |
-| 36 | [Feels Right](https://open.spotify.com/track/0DBoPzmkOR9XdAUy3RgvtH) | [Zimmer90](https://open.spotify.com/artist/7cViIoKAQrjHURdxb9ACCX) | [Feels Right](https://open.spotify.com/album/7Dgjb7GxypoHyoiXZPUDAj) | 3:09 |
-| 37 | [4 am](https://open.spotify.com/track/02E8qv06f7gm7q1tontVZh) | [Clara Cuvé](https://open.spotify.com/artist/7daFW9cX9jHmOxZ0PIofRm) | [SEKTION 4](https://open.spotify.com/album/4l2Jz96DR1AldgAYtJVnra) | 4:11 |
-| 38 | [w4sted love](https://open.spotify.com/track/01LZoihC5sUdqq66rmkncI) | [Cloudy June](https://open.spotify.com/artist/5sBBS3CQNPDzmuTJjYwnpa) | [w4sted love](https://open.spotify.com/album/2aUrzpUptSYY4fUPNcJmYk) | 3:08 |
-| 39 | [vergötter mich \(mit bürgermeisterin von wien\)](https://open.spotify.com/track/4bMPMbobqUqDf99x2CQhNg) | [Dani Lia](https://open.spotify.com/artist/69vud63wR3OkrAPirhsOMC), [yola](https://open.spotify.com/artist/6rLUiFCfqWOUPgrfHccwkF), [verifiziert](https://open.spotify.com/artist/1SF4jakSq8kI38MYjFdaJG) | [harte mackerinnen ep](https://open.spotify.com/album/4VodSIlJvAw3EcrKg8PgVC) | 2:41 |
-| 40 | [Modern Dreaming](https://open.spotify.com/track/4MrsOZiOUIuyq2gt1A3hsf) | [Eileen Alister](https://open.spotify.com/artist/2XPubfqZp6J4uEEJop2OL2) | [Modern Dreaming](https://open.spotify.com/album/1Cp1Pl0VveGx9vYlezypOC) | 2:53 |
-| 41 | [Speakers Blowing](https://open.spotify.com/track/2qVqEzl038sc3Br5pp9b8K) | [Funk Tribu](https://open.spotify.com/artist/1vK8NnrPlBlF34LaiFX1SK) | [Speakers Blowing](https://open.spotify.com/album/1RmuOXWU4VmyJYFvHS9nSN) | 3:41 |
+| 35 | [Feels Right](https://open.spotify.com/track/0DBoPzmkOR9XdAUy3RgvtH) | [Zimmer90](https://open.spotify.com/artist/7cViIoKAQrjHURdxb9ACCX) | [Feels Right](https://open.spotify.com/album/7Dgjb7GxypoHyoiXZPUDAj) | 3:09 |
+| 36 | [4 am](https://open.spotify.com/track/02E8qv06f7gm7q1tontVZh) | [Clara Cuvé](https://open.spotify.com/artist/7daFW9cX9jHmOxZ0PIofRm) | [SEKTION 4](https://open.spotify.com/album/4l2Jz96DR1AldgAYtJVnra) | 4:11 |
+| 37 | [w4sted love](https://open.spotify.com/track/01LZoihC5sUdqq66rmkncI) | [Cloudy June](https://open.spotify.com/artist/5sBBS3CQNPDzmuTJjYwnpa) | [w4sted love](https://open.spotify.com/album/2aUrzpUptSYY4fUPNcJmYk) | 3:08 |
+| 38 | [vergötter mich \(mit bürgermeisterin von wien\)](https://open.spotify.com/track/4bMPMbobqUqDf99x2CQhNg) | [Dani Lia](https://open.spotify.com/artist/69vud63wR3OkrAPirhsOMC), [yola](https://open.spotify.com/artist/6rLUiFCfqWOUPgrfHccwkF), [verifiziert](https://open.spotify.com/artist/1SF4jakSq8kI38MYjFdaJG) | [harte mackerinnen ep](https://open.spotify.com/album/4VodSIlJvAw3EcrKg8PgVC) | 2:41 |
+| 39 | [Modern Dreaming](https://open.spotify.com/track/4MrsOZiOUIuyq2gt1A3hsf) | [Eileen Alister](https://open.spotify.com/artist/2XPubfqZp6J4uEEJop2OL2) | [Modern Dreaming](https://open.spotify.com/album/1Cp1Pl0VveGx9vYlezypOC) | 2:53 |
+| 40 | [Speakers Blowing](https://open.spotify.com/track/2qVqEzl038sc3Br5pp9b8K) | [Funk Tribu](https://open.spotify.com/artist/1vK8NnrPlBlF34LaiFX1SK) | [Speakers Blowing](https://open.spotify.com/album/1RmuOXWU4VmyJYFvHS9nSN) | 3:41 |
+| 41 | [Staub](https://open.spotify.com/track/0FGlqrnlph0XIruUPaPACE) | [KUKO](https://open.spotify.com/artist/4sCQPElBVBfJNFGydeWwnU) | [CATHARSIS](https://open.spotify.com/album/5VPzxNAublssw5EEKT22wd) | 3:25 |
 | 42 | [Große Fragen](https://open.spotify.com/track/4eXkBcQR26SLaoWYsPyZwJ) | [JAS](https://open.spotify.com/artist/6z8C5UXOpIz82zLSvj1Xc9) | [Große Fragen](https://open.spotify.com/album/5KmpkBEqeXCtnKVKFyAvKB) | 2:53 |
 | 43 | [Zwilling](https://open.spotify.com/track/28eswYbPQEl1dCvxz5lWQc) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Zwilling](https://open.spotify.com/album/2kZQkjTic3M1mG1dVIB0Av) | 1:44 |
 | 44 | [soft prn](https://open.spotify.com/track/19KtAWkvjC37sWGIDf76CH) | [panicbaby](https://open.spotify.com/artist/2na7I8tiC5cQ1TxJlXlrRA) | [soft prn](https://open.spotify.com/album/4ni9Y0IHtsDXzTqG4fPatp) | 2:25 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Vl51vsat7a.md) - [plain]
 | 49 | [Lonely](https://open.spotify.com/track/0Z6wRXvwfrCGZSZRmbOnAi) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3), [Fimiguerrero](https://open.spotify.com/artist/4M5b70A8aORXdyJVjRJ8du) | [Lonely](https://open.spotify.com/album/73eC5wTTB0XFpHUZ29ma8X) | 2:40 |
 | 50 | [belly of the beast](https://open.spotify.com/track/1wM7wW0GWCvWcWyDUjuQOF) | [LIE NING](https://open.spotify.com/artist/1X6lOLyGCw9kfdChwHIbVs), [Eugénie](https://open.spotify.com/artist/47aUSMdD5Sf0DpeOCyPL5K) | [bullfight](https://open.spotify.com/album/6nrmlkU9elKQBL5rePqqaD) | 3:36 |
 
-Snapshot ID: `AAAAAMH16BBbCSKeAr4myhUB/utGk+1q`
+Snapshot ID: `AAAAAKB3AR9eTKZSsqRs3nZf+tWPpXMU`

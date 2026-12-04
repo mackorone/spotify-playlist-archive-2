@@ -34,7 +34,7 @@
       ],
       "date_added": "2026-07-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 259213,
       "name": "A Palavra (Ao Vivo)",
       "url": "https://open.spotify.com/track/1hW3OWRu4arg3CUUAiWn3H"
@@ -1002,6 +1002,28 @@
       "duration_ms": 313946,
       "name": "Ningu\u00e9m Explica Deus (Ao Vivo)",
       "url": "https://open.spotify.com/track/0ncjOJnEhVGr4oJaTzEDsY"
+    },
+    {
+      "album": {
+        "name": "Eurice Diniz e Amigos (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4pPk6dMByVksp7zv4KAzJN"
+      },
+      "artists": [
+        {
+          "name": "Eurice Diniz",
+          "url": "https://open.spotify.com/artist/4NdrEKAXRsAWjuA5ojUlWF"
+        },
+        {
+          "name": "Elaine Martins",
+          "url": "https://open.spotify.com/artist/4rVAT3ktBeOdexcKic0mC8"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253000,
+      "name": "Ningu\u00e9m Pode Impedir (Ao Vivo)",
+      "url": "https://open.spotify.com/track/0D1GQXpWCZsd8HdnNSkR3N"
     },
     {
       "album": {

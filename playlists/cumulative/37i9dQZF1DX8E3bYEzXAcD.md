@@ -4,7 +4,7 @@
 
 > "Omringd door muizen om motors en al die vieze ratten\. Voor die hele kleine prijs is hij niet meer je makker." \- Casperr
 
-101 songs - 4 hr 31 min
+102 songs - 4 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@
 | [MANNSCHAFT](https://open.spotify.com/track/1MAs7Bj45yopDgZzRV5sYL) | [JoeyAK](https://open.spotify.com/artist/4iCzh7b2cLbHVsPOwhr8W0), [THIZZY52](https://open.spotify.com/artist/1dVKBw8iMPpS1almxwIVI3) | [MANNSCHAFT](https://open.spotify.com/album/7DfOrLwvEfGX6CkO3fXiIZ) | 2:19 | 2026-11-06 |  |
 | [METEN & WEGEN](https://open.spotify.com/track/28bjLDVYB7Eu7S1zDYEBTY) | [Mula](https://open.spotify.com/artist/6zEaCvF0CqEHs7kFyBkLHi), [IliassOpDeBeat](https://open.spotify.com/artist/7jlzu3WivGk7tszA2QUSxw) | [DOMUS](https://open.spotify.com/album/17bPG03ez6fQfwvMH2wYGP) | 2:52 | 2026-11-26 |  |
 | [MULALA](https://open.spotify.com/track/3ZEZUgpOUO4Po0eXtBt4oF) | [Gregossan](https://open.spotify.com/artist/0p2nWJAXVkj0IkhGiTcPdC) | [MULALA](https://open.spotify.com/album/7ykykZsyyh5fEVBmkkZZwc) | 2:36 | 2025-06-27 |  |
-| [Nada Riba Mi](https://open.spotify.com/track/5BxSiuCKf3APOW2bH6WSJn) | [Highguest](https://open.spotify.com/artist/5Wmp0SPkZCGuTNHHa3jJdj) | [Nada Riba Mi](https://open.spotify.com/album/7ukTv0tM4ttS15sivt33Fg) | 2:08 | 2026-11-26 |  |
+| [Nada Riba Mi](https://open.spotify.com/track/5BxSiuCKf3APOW2bH6WSJn) | [Highguest](https://open.spotify.com/artist/5Wmp0SPkZCGuTNHHa3jJdj) | [Nada Riba Mi](https://open.spotify.com/album/7ukTv0tM4ttS15sivt33Fg) | 2:08 | 2026-11-26 | 2026-12-03 |
 | [Nardo RS](https://open.spotify.com/track/0nJz0YOgj4iXWayoewi6F8) | [DJEZJA](https://open.spotify.com/artist/6bJ0SXA2VXkqXpJBR2SQkf), [Rockywhereyoubeen](https://open.spotify.com/artist/5pieMKHiTXhVZEmlMT0ij7) | [Nardo RS](https://open.spotify.com/album/0mdF7CR6FPfSxS0LZdoXDu) | 2:17 | 2025-06-27 | 2026-11-20 |
 | [New Bestie](https://open.spotify.com/track/5dYyoRxPWVaV36XSD49yGS) | [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4) | [MAID OF HONOUR](https://open.spotify.com/album/71yBvOeRZ9os9LYFEy9eOk) | 4:19 | 2026-07-07 | 2026-09-08 |
 | [Niet Beefen](https://open.spotify.com/track/5MzDa2q3jCJlIz008pW9ue) | [Bigidagoe](https://open.spotify.com/artist/3LIf7xkBp0kqBy9P5vUkFC) | [Zes Gangen Menu](https://open.spotify.com/album/4nD1iPRy6jhO8bvtHgCFFE) | 2:19 | 2025-06-27 | 2026-03-04 |
@@ -88,6 +88,7 @@
 | [RDC](https://open.spotify.com/track/4Aybeee4YD46QE9zyhr3Pq) | [C7EVN](https://open.spotify.com/artist/1x3tuAfcbsouIU4tcaSKFw) | [RDC](https://open.spotify.com/album/2JhDtQbd9AeT0bLz9CGlDf) | 1:54 | 2026-11-26 |  |
 | [Ready 4 War](https://open.spotify.com/track/4ZT0SLVKbIL3M5HreJTyLI) | [Djaga Djaga](https://open.spotify.com/artist/4mg1S6eUvRL9IZKzEShYB8) | [Ready 4 War](https://open.spotify.com/album/4Jyi5of9SsyQmpXmhF6z3S) | 2:25 | 2025-06-27 | 2026-03-04 |
 | [Rennen op Nikes](https://open.spotify.com/track/5YbVM3iiKMkTEEjNceOz8I) | [Jordymone9](https://open.spotify.com/artist/60gg31QLbNuGwl12YPBAUK) | [Rennen op Nikes](https://open.spotify.com/album/2VGz9VEVizwT9DkIoXRBf1) | 2:47 | 2026-06-17 |  |
+| [Risico\`s](https://open.spotify.com/track/7KkJ9DdRsDHRisUplHfpVC) | [KLEPPER](https://open.spotify.com/artist/76iMU8XC2lppYq8q05j8I6) | [Risico\`s](https://open.spotify.com/album/6X9cyveAhtYDgord9U3glt) | 2:34 | 2026-12-03 |  |
 | [Safi](https://open.spotify.com/track/5rLme8r9UjeQgmgcBiMYKc) | [Saaff](https://open.spotify.com/artist/5N0oMOcqrh2ycDSKCo3raQ), [3robi](https://open.spotify.com/artist/51MxI9mWmRMPLK9eNlyQ7o), [Lijpe](https://open.spotify.com/artist/6INEFmHKLhMIJAQzHUBAMd), [Omachh](https://open.spotify.com/artist/3aOOX1imR5rxI4Gx7BiPbK) | [Safi](https://open.spotify.com/album/0Sg8Q8EKjRcD9uXPIL70yK) | 3:24 | 2026-10-22 |  |
 | [Sel3a Money](https://open.spotify.com/track/30MxZg09HHybWP0VMuACr1) | [Iliass](https://open.spotify.com/artist/2odjh53kLQBRUy7hi97EZL) | [Sel3a Money](https://open.spotify.com/album/15OKfnir5TmKU9t4ZV8Lrw) | 2:25 | 2026-11-02 |  |
 | [Smalle Wegen](https://open.spotify.com/track/6eL0xjEi0wuliOHy4VEhu7) | [Zarfani](https://open.spotify.com/artist/3jU0uVi2Njx9HZ59lSk3H1) | [Smalle Wegen](https://open.spotify.com/album/7zeehn9vOJGj1iUwiZbM0H) | 2:33 | 2025-06-27 | 2026-03-04 |

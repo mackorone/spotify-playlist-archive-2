@@ -4,7 +4,7 @@
 
 > BIG ROOM NEVER DIES \- big room \- bigroom \- bigroom songs \- big room music \- festival music \- future rave songs \- big room dance \- party music \- mainstage songs \- mainstage music \- rave songs \- new edm \- edm songs
 
-304 songs - 14 hr 40 min
+306 songs - 14 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -75,6 +75,7 @@
 | [Dirty Bitch](https://open.spotify.com/track/7udDnfqAROjEOIvH1FDlOA) | [Kevin D'Angello](https://open.spotify.com/artist/5cg7ESNx1k1NLAkdx78P9y) | [Dirty Bitch](https://open.spotify.com/album/3SFOy56VSF5ZduGGgDXP1E) | 2:19 | 2026-10-01 |  |
 | [Do You Even Want Me](https://open.spotify.com/track/6spdhkGpHWAmPahxARUMyX) | [Gelida](https://open.spotify.com/artist/3zlRoYmaLR1ogMVyJxfjag), [Otto Palmborg](https://open.spotify.com/artist/1YQWn973MCGK5yzVeukVtc) | [Do You Even Want Me](https://open.spotify.com/album/7r2ZFHvNkwzsBVJbLAZVhU) | 2:55 | 2025-07-04 |  |
 | [Dogtown](https://open.spotify.com/track/03o8yrizhOdYQjb5l1YMFz) | [Retrika](https://open.spotify.com/artist/6SLVPua1BJCUt85y4bug2Z), [Alex Mueller](https://open.spotify.com/artist/6hPJjDkls4G9H1nRUqBPGS) | [Dogtown](https://open.spotify.com/album/1UwrLouwHmWRvvdPBf5AfT) | 2:16 | 2025-07-04 |  |
+| [Dominator](https://open.spotify.com/track/0eVeIy7oIaBs38hNcvQSpk) | [Dirty Signal](https://open.spotify.com/artist/5RI5dWAuSTNZy8GiWN3pzZ) | [Dominator](https://open.spotify.com/album/5XbwCDZNxkEQyACa7a0zBw) | 3:13 | 2026-12-03 |  |
 | [Drop It Like That](https://open.spotify.com/track/4cl0QOgmoU0RIcJYwHDWAR) | [Robin Aristo](https://open.spotify.com/artist/0bwRoL3Q12u1FuEsT3X0cs) | [Drop It Like That](https://open.spotify.com/album/1tiYWqA7ObdrvaxTFIH6x1) | 2:31 | 2025-07-04 |  |
 | [Drown In You](https://open.spotify.com/track/0a067edtuAk4JVKYJqia6a) | [Roy Orion](https://open.spotify.com/artist/5vDWsMvaFghBZj9e6y8qSk), [Max Landry](https://open.spotify.com/artist/0wJDbxpqtwjA2FxfU6KI0E) | [Drown In You](https://open.spotify.com/album/2goekpluWfRLC0opyls0dd) | 3:36 | 2025-07-04 | 2026-09-11 |
 | [Drowning](https://open.spotify.com/track/6rR3NmX8RZCgfXHU57Z695) | [Sikdope](https://open.spotify.com/artist/3EXfNuPuR3OFEdlyoSutcG), [Rikki](https://open.spotify.com/artist/68XPsXfnqGfO4VUdAKKrx3), [Otto Palmborg](https://open.spotify.com/artist/1YQWn973MCGK5yzVeukVtc) | [Drowning](https://open.spotify.com/album/3W7Tul1WGF2tosDg4sdWqt) | 3:06 | 2025-07-04 |  |
@@ -288,6 +289,7 @@
 | [Turn Up The Volume](https://open.spotify.com/track/6eA17OjmhaKOaLsSdkzQxk) | [Blackcode](https://open.spotify.com/artist/2O0GPxVfZuYNQP0V6mJ3FL), [Gaz Meeko](https://open.spotify.com/artist/6kkKiBUNMmJk9NnsSKMuE6) | [Turn Up The Volume](https://open.spotify.com/album/0fqsIXjekfrVEPggWdgvFg) | 2:30 | 2026-02-05 |  |
 | [Unobsidian](https://open.spotify.com/track/7hK5LzrcxkYFDrrWTL2La3) | [Kx5](https://open.spotify.com/artist/2avRYQUWQpIkzJOEkf0MdY), [deadmau5](https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx), [Kaskade](https://open.spotify.com/artist/6TQj5BFPooTa08A7pk8AQ1) | [Kx5](https://open.spotify.com/album/7krgzxFJr9YxsmyWlO5Ubg) | 6:11 | 2025-07-04 |  |
 | [Unstoppable](https://open.spotify.com/track/1mbxcxfklTT0S2r4xcOKgH) | [Dyro](https://open.spotify.com/artist/03MVmfitJTVJIxYmObhQn9), [Dannic](https://open.spotify.com/artist/1PFc84GHTYPL0G12JHh9Mc) | [Unstoppable](https://open.spotify.com/album/2c2tM8qDfR7ELliJ4hatPa) | 3:05 | 2026-07-31 |  |
+| [Upside Down](https://open.spotify.com/track/0T3Hhyft6HM5Wvn7N89Gr1) | [Alex Mueller](https://open.spotify.com/artist/6hPJjDkls4G9H1nRUqBPGS), [Retrika](https://open.spotify.com/artist/6SLVPua1BJCUt85y4bug2Z), [Mixo](https://open.spotify.com/artist/5K47dvOH9Rm4dWJVeWXvMp) | [Upside Down](https://open.spotify.com/album/5Cz74G9UtJniyvBMwvKcN8) | 2:46 | 2026-12-03 |  |
 | [Venno](https://open.spotify.com/track/5c6b3gmHsKRh06BMsZeJNa) | [Erik Hubo](https://open.spotify.com/artist/1imbx6HxQr0PkQtA5LHB9b) | [Venno](https://open.spotify.com/album/4nJ3zZhKsHvUTYuRF0osKI) | 3:04 | 2025-08-29 | 2026-02-14 |
 | [Virus \(How About Now\) \- Radio Edit](https://open.spotify.com/track/6GLzN6o2fkOupy8e1vGzwp) | [Martin Garrix](https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ), [MOTi](https://open.spotify.com/artist/1vo8zHmO1KzkuU9Xxh6J7W) | [Virus \(How About Now\) \[Radio Edit\]](https://open.spotify.com/album/22GK1YrW3XnIFnhifmv5nZ) | 3:19 | 2025-07-04 |  |
 | [Voodoo](https://open.spotify.com/track/7sKCIyN4Sdeo7OBBUeMCfy) | [Martin Garrix](https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ), [R3HAB](https://open.spotify.com/artist/6cEuCEZu7PAE9ZSzLLc2oQ), [Skytech](https://open.spotify.com/artist/4CrDEHL7ysNabeYvL3xjUX) | [Voodoo](https://open.spotify.com/album/0JnmszyYOgIIF7x4GLILSM) | 2:49 | 2025-10-08 |  |

@@ -519,6 +519,28 @@
     },
     {
       "album": {
+        "name": "Forever",
+        "url": "https://open.spotify.com/album/2XS96LIj7FuG0GuBTvV0SV"
+      },
+      "artists": [
+        {
+          "name": "Cr8tive Space",
+          "url": "https://open.spotify.com/artist/5RouwoARj37feZzUuWxd0v"
+        },
+        {
+          "name": "Wambui Katee",
+          "url": "https://open.spotify.com/artist/6yFV8QOPLZkbSOb6xkv0OA"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236326,
+      "name": "Asante",
+      "url": "https://open.spotify.com/track/37jyrIHpjjEKDvisODT5St"
+    },
+    {
+      "album": {
         "name": "Asante",
         "url": "https://open.spotify.com/album/6y8LWCcXI7BK7tlV8f3WVF"
       },
@@ -1466,6 +1488,28 @@
       "duration_ms": 422263,
       "name": "Hakuna Jambo",
       "url": "https://open.spotify.com/track/6jKksLPcFzE2JvFQENhpn7"
+    },
+    {
+      "album": {
+        "name": "Hakuna Kama Wewe",
+        "url": "https://open.spotify.com/album/2z0BOG9LoAaC1ZZdTURJbe"
+      },
+      "artists": [
+        {
+          "name": "DianaRose Nyawira",
+          "url": "https://open.spotify.com/artist/0xPgnoS4NmQ2RB98KelhVt"
+        },
+        {
+          "name": "Langa Mbonambi",
+          "url": "https://open.spotify.com/artist/66InXHufoSqNQGp5zOaH5S"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 529920,
+      "name": "Hakuna Kama Wewe",
+      "url": "https://open.spotify.com/track/3LvoiIuUGlsoPw6sDBOJvJ"
     },
     {
       "album": {

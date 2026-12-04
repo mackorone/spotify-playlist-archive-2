@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYQKKZPHGppf.md) - [plain]
 
 ### [Plus Ultra: il meglio del rap nel 2026](https://open.spotify.com/playlist/37i9dQZF1DWYQKKZPHGppf)
 
-> Abbiamo qualcosa da dirti <a href="spotify:playlist:37i9dQZF1DX14EWeH2Pwf3">sul rap italiano quest'anno, premi qua</a> 👈 Cover: Madame
+> Abbiamo qualcosa da dirti <a href="spotify:watch\-feed:story:1kWkunx9oDddy3Zzb1Lenh">sul rap italiano quest'anno, premi qua</a> 👈 Cover: Madame
 
-[Spotify](https://open.spotify.com/user/spotify) - 60,790 likes - 60 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 60,817 likes - 60 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYQKKZPHGppf.md) - [plain]
 | 59 | [SPORTLIFE](https://open.spotify.com/track/7l2vPfyoq0ssCGCOA8Af50) | [Nabi](https://open.spotify.com/artist/5CqlDzj8DSqsklkXuTYfSd) | [SPORTLIFE](https://open.spotify.com/album/78hhxZVZlrHJV4UxmirBUv) | 3:20 |
 | 60 | [Trama](https://open.spotify.com/track/21gbVv0OpDZNqIYQ6vr4hi) | [R£d](https://open.spotify.com/artist/4hZ6NhyyFrGR6TAnEROtVs) | [Trama](https://open.spotify.com/album/3IDym4wyo6zI9wcbc6oA2S) | 2:10 |
 
-Snapshot ID: `AAAAAAjcO+Ut3HqqkFL1/0K1fxPZem4n`
+Snapshot ID: `AAAAAJFQwpnyg0rOm7PtwOG3NIu8/dEc`

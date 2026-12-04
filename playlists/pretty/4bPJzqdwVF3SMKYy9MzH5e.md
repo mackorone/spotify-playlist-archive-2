@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4bPJzqdwVF3SMKYy9MzH5e.md) - [plain]
 
 > 
 
-[mg](https://open.spotify.com/user/yom8mary) - 1 like - 2,453 songs - 5 day 11 hr 38 min
+[mg](https://open.spotify.com/user/yom8mary) - 1 like - 2,456 songs - 5 day 11 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -2369,7 +2369,7 @@ pretty - [cumulative](/playlists/cumulative/4bPJzqdwVF3SMKYy9MzH5e.md) - [plain]
 | 2359 | [Nothing To Do](https://open.spotify.com/track/5p8cpRDCuoFONFIHRGg1ae) | [Mark Broom](https://open.spotify.com/artist/56HBXB2JoYhf04oMeko90l) | [Circular Motions EP](https://open.spotify.com/album/5VjCr8Wo4yIlRjkFXNaT2h) | 3:20 |
 | 2360 | [Value of Madness](https://open.spotify.com/track/1a64eV1T4xqvNSLbxQTIjC) | [Pablo Say](https://open.spotify.com/artist/6SaiHV8IusL0jz3eGbGMDU) | [Faith](https://open.spotify.com/album/1VapQJD8hmdaHfpQVnVibV) | 3:26 |
 | 2361 | [Frozen Society](https://open.spotify.com/track/5A0vSZAzJb26WgIFMroCh3) | [Uncertain](https://open.spotify.com/artist/0u1M59PvHe4xP7dhzi2ccm), [Skov Bowden](https://open.spotify.com/artist/0mAUgfTXil9O5M78I7fguJ) | [Seekwhensir](https://open.spotify.com/album/5S4lU2Ll0TMQ6qLEvRiKXj) | 4:34 |
-| 2362 | [Remain \- Mixed](https://open.spotify.com/track/1DkhbVztJlCV91j5M3lgSP) | [Slam](https://open.spotify.com/artist/3dvQNG65MMzLa0Cosf6Ztq) | [DJ\-Kicks \(Robert Hood\) \[DJ Mix\]](https://open.spotify.com/album/5PWn0llSl0y4RSVuVwwrjZ) | 3:51 |
+| 2362 | [Remain \- Mixed](https://open.spotify.com/track/1DkhbVztJlCV91j5M3lgSP) | [Slam](https://open.spotify.com/artist/4dUWQE8zONXTMeDtrZ7SjS) | [DJ\-Kicks \(Robert Hood\) \[DJ Mix\]](https://open.spotify.com/album/5PWn0llSl0y4RSVuVwwrjZ) | 3:51 |
 | 2363 | [Pure Grooves](https://open.spotify.com/track/1BYb1aQjPwvZILk1z0B9CR) | [Mark Williams](https://open.spotify.com/artist/1cRkAGaVektX9Zyy8PNWSP) | [What You Need](https://open.spotify.com/album/0x5SuSKuJHtn5z2T3fCo02) | 3:47 |
 | 2364 | [Acid Electronic \- Edit](https://open.spotify.com/track/3M7Gp9l56dz1aWG4IhMK91) | [Richy Ahmed](https://open.spotify.com/artist/1ac5NUFh98sMs0DGX4xlSt) | [Acid Electronic](https://open.spotify.com/album/2YSasbU45gg7iZUugdhWnw) | 3:20 |
 | 2365 | [Yugoslavskiy Groove](https://open.spotify.com/track/0CRZ3cFFZEUglP5RlU2f9o) | [Soft Blade](https://open.spotify.com/artist/6LwKCnpeCVffopaYO3pafG) | [Softic](https://open.spotify.com/album/5hQpBkgc7bPYpay3Sbz843) | 4:04 |
@@ -2461,5 +2461,8 @@ pretty - [cumulative](/playlists/cumulative/4bPJzqdwVF3SMKYy9MzH5e.md) - [plain]
 | 2451 | [TYPE SHI](https://open.spotify.com/track/3pqAHyTDoKF5Q4voRgk75S) | [Luci Gang](https://open.spotify.com/artist/6bdK4VbII2XlfccYCeK47S), [HYOI](https://open.spotify.com/artist/4sbejcT4ZvYQmTVfMGbGYG) | [Rolling Stone](https://open.spotify.com/album/15JnezogBxXXyURiWqNFMA) | 2:35 |
 | 2452 | [BIG WISH](https://open.spotify.com/track/5SxXq68lRL2RHMkJ9LN92v) | [Ledbyher](https://open.spotify.com/artist/4UDkTxtdr3HpZrDRu9727s) | [The Elephant](https://open.spotify.com/album/1fML3Ns0a3fXw8A4Y7CPiK) | 2:40 |
 | 2453 | [Don't You Feel](https://open.spotify.com/track/11xvUU40hy2hCVLrNjQFjt) | [Snow Strippers](https://open.spotify.com/artist/6TsAG8Ve1icEC8ydeHm3C8) | [April Mixtape 3](https://open.spotify.com/album/1HXwvX1Ph4yoGRZ51ssBH2) | 2:35 |
+| 2454 | [Music and Me](https://open.spotify.com/track/23c1TrkpPPYOcJT6DYRRPH) | [fakemink](https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi) | [Music and Me](https://open.spotify.com/album/1TGE1fYvsSXrLabduuvPdJ) | 2:06 |
+| 2455 | [>>> \(FWD\)](https://open.spotify.com/track/5t36OE0vfmJ5wf4BqYIh8w) | [3l3d3p](https://open.spotify.com/artist/1Q2WlUWRQZVxpBBO4UHRV5) | [General!](https://open.spotify.com/album/7yQGaOzvjsb3OlZxSqnLpU) | 2:41 |
+| 2456 | [This Could Be Us](https://open.spotify.com/track/4jTiyLlOJVJj3mCr7yfPQD) | [Rae Sremmurd](https://open.spotify.com/artist/7iZtZyCzp3LItcw1wtPI3D) | [SremmLife](https://open.spotify.com/album/6eDx949ONWDCN0O22wFZf7) | 3:26 |
 
-Snapshot ID: `AAAFoHVSbxOm+96t9MqPNKp5jt+YKDFo`
+Snapshot ID: `AAAFolj+RveGjPw41rvY9e0N1L79Jbx0`

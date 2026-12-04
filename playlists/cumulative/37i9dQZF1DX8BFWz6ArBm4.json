@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u039a\u03b1\u03c4\u03b5\u03c5\u03b8\u03b5\u03af\u03b1\u03bd \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd \u03c0\u03af\u03c3\u03c4\u03b1, \u03c4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b1 \u03bb\u03b1\u03ca\u03ba\u03ac \u03c4\u03c1\u03b1\u03b3\u03bf\u03cd\u03b4\u03b9\u03b1 \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c3\u03c4\u03b9\u03b3\u03bc\u03ae. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bfr: Ioulia Kallimani \n",
+  "description": "\u039a\u03b1\u03c4\u03b5\u03c5\u03b8\u03b5\u03af\u03b1\u03bd \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd \u03c0\u03af\u03c3\u03c4\u03b1, \u03c4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b1 \u03bb\u03b1\u03ca\u03ba\u03ac \u03c4\u03c1\u03b1\u03b3\u03bf\u03cd\u03b4\u03b9\u03b1 \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c3\u03c4\u03b9\u03b3\u03bc\u03ae. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bfr: Petros Iakovidis\n",
   "name": "Laika tou Simera",
   "tracks": [
     {
@@ -1032,7 +1032,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 166250,
       "name": "Den Ehei Na Paei Pouthena",
       "url": "https://open.spotify.com/track/5arYIWlpbfmfM4PTEOn4pR"
@@ -2545,6 +2545,24 @@
     },
     {
       "album": {
+        "name": "Isos",
+        "url": "https://open.spotify.com/album/1XH4ZqZLKLG3BnVTwqLJil"
+      },
+      "artists": [
+        {
+          "name": "Petros Iakovidis",
+          "url": "https://open.spotify.com/artist/3MOXMqbM9HGr0zQgUOoVL5"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192800,
+      "name": "Isos",
+      "url": "https://open.spotify.com/track/3MlP91OfrhwTIvMDAnLFHe"
+    },
+    {
+      "album": {
         "name": "Oi Nixtes Exoun Onoma",
         "url": "https://open.spotify.com/album/5W06SLpUQuAe0rInfM1nVB"
       },
@@ -3639,6 +3657,28 @@
     },
     {
       "album": {
+        "name": "Milaei Olo to Xorio",
+        "url": "https://open.spotify.com/album/1Mi20qeDRkCvYa6AG8oAuq"
+      },
+      "artists": [
+        {
+          "name": "Panos Kiamos",
+          "url": "https://open.spotify.com/artist/2EsTolBYIEICM1kx7MGluy"
+        },
+        {
+          "name": "Tzeni Katsigianni",
+          "url": "https://open.spotify.com/artist/4C0zdQ06888XuaH6X0ljAA"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165777,
+      "name": "Milaei Olo to Xorio",
+      "url": "https://open.spotify.com/track/0D2TRoxEGk3b3X2467oBql"
+    },
+    {
+      "album": {
         "name": "Min Pas Pouthena",
         "url": "https://open.spotify.com/album/71THflgIcL7hz2PzXkPHqX"
       },
@@ -3856,6 +3896,24 @@
       "duration_ms": 180600,
       "name": "Na M' Agapas",
       "url": "https://open.spotify.com/track/3gE0aPgt8hXdVFY6ocKfRO"
+    },
+    {
+      "album": {
+        "name": "Na M' Agapas",
+        "url": "https://open.spotify.com/album/2zUt4bdFFAybBBACZQZg81"
+      },
+      "artists": [
+        {
+          "name": "Giorgos Papadopoulos",
+          "url": "https://open.spotify.com/artist/4ONfSbgDnJ1fGfSRHKPbyz"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213889,
+      "name": "Na M' Agapas",
+      "url": "https://open.spotify.com/track/31EmvBAijjgE5Z6JaXVdje"
     },
     {
       "album": {
@@ -4701,6 +4759,24 @@
     },
     {
       "album": {
+        "name": "Pino Monaxia",
+        "url": "https://open.spotify.com/album/2Q7rQHOQz0Wb2vL6cXTDU5"
+      },
+      "artists": [
+        {
+          "name": "Christos Menidiatis",
+          "url": "https://open.spotify.com/artist/4SU6LvM9nyvqJqycIt1M0X"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217153,
+      "name": "Pino Monaxia",
+      "url": "https://open.spotify.com/track/2hEQBkiEZ4XOZfaa23ec7W"
+    },
+    {
+      "album": {
         "name": "Planitis Gi",
         "url": "https://open.spotify.com/album/3NrhsZPgo6Z72XmnDizCTK"
       },
@@ -5416,7 +5492,7 @@
       ],
       "date_added": "2025-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 190030,
       "name": "Siopi Sti Diapason",
       "url": "https://open.spotify.com/track/1Zw1dBNnFCyHWTRWTRk3wW"
@@ -5912,7 +5988,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 213197,
       "name": "Teleiosame Loipon",
       "url": "https://open.spotify.com/track/4k6FKH6j5EQ9R2Q7WjTUPE"
@@ -6208,7 +6284,7 @@
       ],
       "date_added": "2025-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 251308,
       "name": "Thalassografia",
       "url": "https://open.spotify.com/track/0PfaNcbiGZHzadkKGdetYg"
@@ -6513,6 +6589,28 @@
     },
     {
       "album": {
+        "name": "To Gramma",
+        "url": "https://open.spotify.com/album/1QmoAhTmd9dkMsKb6Yy3IT"
+      },
+      "artists": [
+        {
+          "name": "Ioulia Kallimani",
+          "url": "https://open.spotify.com/artist/6HsM9NbNIunWMEFLOk4d9p"
+        },
+        {
+          "name": "Michael Touratzidis",
+          "url": "https://open.spotify.com/artist/5dwadtCk3MY582FXpBAHwz"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168552,
+      "name": "To Gramma",
+      "url": "https://open.spotify.com/track/779ZHFhxbhqYEkLks35Rnq"
+    },
+    {
+      "album": {
         "name": "To Mystiko",
         "url": "https://open.spotify.com/album/0yaV7hs9aKvylS64s8mGLM"
       },
@@ -6626,7 +6724,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 177383,
       "name": "To Tilefono Mou",
       "url": "https://open.spotify.com/track/2ZgHymPMGki3kX1hnZ3Ayd"

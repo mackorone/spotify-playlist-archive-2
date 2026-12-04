@@ -151,6 +151,24 @@
     },
     {
       "album": {
+        "name": "Amantes (Version percusi\u00f3n)",
+        "url": "https://open.spotify.com/album/3xTSXCRbnISzXoan6i8icc"
+      },
+      "artists": [
+        {
+          "name": "AbrilT",
+          "url": "https://open.spotify.com/artist/1lO0gmychxsHeKkpLYrUmS"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188000,
+      "name": "Amantes - Version percusi\u00f3n",
+      "url": "https://open.spotify.com/track/4mRPgIn69c4RxBlX92tMRs"
+    },
+    {
+      "album": {
         "name": "Amor",
         "url": "https://open.spotify.com/album/54AZRd8MI8X6zJmyIWdRq7"
       },
@@ -384,7 +402,7 @@
       ],
       "date_added": "2026-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 242416,
       "name": "Brown Door",
       "url": "https://open.spotify.com/track/3nZLuDlKf2bZDdDqPsEfov"
@@ -1578,7 +1596,7 @@
       ],
       "date_added": "2026-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 202747,
       "name": "Il Mare",
       "url": "https://open.spotify.com/track/5Nhcl6kpHONxF8a5rjMfqZ"
@@ -1675,6 +1693,24 @@
     },
     {
       "album": {
+        "name": "Jimothy",
+        "url": "https://open.spotify.com/album/0ZhAnncGPNRcFm5rxK84c2"
+      },
+      "artists": [
+        {
+          "name": "Laurie Miller",
+          "url": "https://open.spotify.com/artist/6IzJq5jhRMwWBmyCVX37tz"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 88928,
+      "name": "Jimothy",
+      "url": "https://open.spotify.com/track/3tTUsxjd8I0PgmQN3i03uC"
+    },
+    {
+      "album": {
         "name": "Jo Nj\u00ebsoj (Gotta Release This Pain)",
         "url": "https://open.spotify.com/album/5nxq3qQwgvnpluEjx3Ut0i"
       },
@@ -1766,7 +1802,7 @@
       ],
       "date_added": "2026-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 188000,
       "name": "Kim Kiminle",
       "url": "https://open.spotify.com/track/5T70WBM5quNGLLrWZ2yBji"
@@ -2410,7 +2446,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 179066,
       "name": "Rainbow",
       "url": "https://open.spotify.com/track/3GB94rRWmLt9bHNWgy7Z80"
@@ -2552,7 +2588,7 @@
       ],
       "date_added": "2026-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 182433,
       "name": "Shore",
       "url": "https://open.spotify.com/track/7APVFRanbYN3p12ykiERSs"
@@ -2736,7 +2772,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 173278,
       "name": "Soul Flower",
       "url": "https://open.spotify.com/track/7yhFEiJYlJwC0nAgpZvLPe"
@@ -3745,6 +3781,28 @@
     },
     {
       "album": {
+        "name": "What We Made",
+        "url": "https://open.spotify.com/album/367kcd4ybtCHhKbeqPH5wd"
+      },
+      "artists": [
+        {
+          "name": "Mojo Flows",
+          "url": "https://open.spotify.com/artist/3fpD5vtZUbFpcP8yhA42gZ"
+        },
+        {
+          "name": "Samuel Wallace",
+          "url": "https://open.spotify.com/artist/0IdsFMsj4oJFFxgaUj6U0Q"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157524,
+      "name": "What We Made",
+      "url": "https://open.spotify.com/track/2sRhduQM41AGTYDapKW7Ss"
+    },
+    {
+      "album": {
         "name": "When I'm with You",
         "url": "https://open.spotify.com/album/4r3NS62R3Ru8rPAwdstcny"
       },
@@ -3756,7 +3814,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 254400,
       "name": "When I'm with You",
       "url": "https://open.spotify.com/track/47CJxF0UrfLxJjTXf194MN"

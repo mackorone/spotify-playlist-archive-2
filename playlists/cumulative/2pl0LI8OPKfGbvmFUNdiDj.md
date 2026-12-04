@@ -4,7 +4,7 @@
 
 > Hand\-picked songs by unsigned bands and independent artists\. Updated Daily.
 
-634 songs - 1 day 12 hr 1 min
+636 songs - 1 day 12 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [1721](https://open.spotify.com/track/2o9VXvH23n3IGgkaogject) | [Recheal Chrismild](https://open.spotify.com/artist/0Y0N5wtZyxYHA67np5VXIO) | [1721](https://open.spotify.com/album/0CoDvYVYINl0w9eJAXBNpl) | 3:44 | 2026-05-05 | 2026-06-14 |
 | [1969](https://open.spotify.com/track/7mzfM2tTKNEgHIWdvXqJyQ) | [The Fuzes](https://open.spotify.com/artist/2FTrpNcKeBFvF9iKZa5kEA) | [The Fuzes Best Of](https://open.spotify.com/album/16zoHx9wW6EVMvPDo1sha5) | 3:30 | 2026-04-19 | 2026-05-26 |
 | [2 0 4 5](https://open.spotify.com/track/3mS5wAqw8WxYGw4Hdc0hag) | [Wyatt Leach](https://open.spotify.com/artist/6Rl58oDVByLhttQgFkTTW1) | [2 0 4 5](https://open.spotify.com/album/1NXZMjp4olFbvITfoegqea) | 2:21 | 2025-11-30 | 2026-01-05 |
+| [2006](https://open.spotify.com/track/3Sxko84nHVm1FHA0wHuXig) | [Carlos Diem](https://open.spotify.com/artist/52eCukmvzQTZ45VpgpEfNP) | [2006](https://open.spotify.com/album/3nQuESzI46J1FnV1j5b0Oq) | 3:10 | 2026-12-02 |  |
 | [37 Guns](https://open.spotify.com/track/6O5NzMNLYRIhazkUmlqE0W) | [Glife](https://open.spotify.com/artist/3OstriB6t4uPV55YmNf3V3), [Bloswick](https://open.spotify.com/artist/6gKWJHwJJNsAKlAIDX1yug) | [Pals](https://open.spotify.com/album/6DgMKpmqw4gzWfVD0Ket9r) | 3:05 | 2026-05-31 | 2026-10-14 |
 | [40](https://open.spotify.com/track/0efLMYEhoCsvPEjMTug7cY) | [The Katawicks](https://open.spotify.com/artist/3hqty8aRn2EImLsrckK6mk) | [For The Seasons](https://open.spotify.com/album/7dDWirfVw0eWCOovuiREaa) | 3:10 | 2026-04-03 | 2026-10-14 |
 | [5 День](https://open.spotify.com/track/06mRNsQnoRr46AOj0CHBjb) | [YANKEE](https://open.spotify.com/artist/2H4v0yVZxaCTgekZFBCR5V) | [5 День](https://open.spotify.com/album/0VJiRSvYM2RQORPHTO2UW6) | 1:54 | 2026-08-12 | 2026-11-23 |
@@ -223,6 +224,7 @@
 | [Gamification](https://open.spotify.com/track/30U8vus9dlgxmGHWiW3BK2) | [Jason Waroff](https://open.spotify.com/artist/1tAoX2x3TC1kp4eIewKZ77) | [Gamification](https://open.spotify.com/album/6ZuRU3huqGcILmzAsqXT9K) | 1:53 | 2026-04-24 |  |
 | [Garden Again](https://open.spotify.com/track/5VSOcF7z8Kempq4yn16mpz) | [Evva Polak](https://open.spotify.com/artist/507ea9h4rltyLfB1fqpIfV) | [Garden Again](https://open.spotify.com/album/0NvOpi04hZyaswKLQGYOBT) | 4:19 | 2025-12-26 | 2026-01-15 |
 | [Gas](https://open.spotify.com/track/6jk8mZxQUkXnVrA4rwMoIR) | [Saiper](https://open.spotify.com/artist/1SNP1qcRZA4CyUu7B4ldt4), [GVG Void](https://open.spotify.com/artist/7l1jI8ej8SjPyCAEKQHnlp) | [Gas](https://open.spotify.com/album/3fllpdqiNlvTB17h3hheeC) | 2:43 | 2025-11-11 | 2025-12-01 |
+| [Get up on Your Feet](https://open.spotify.com/track/4VLGjzt1wVmO9EUGzEODcC) | [Beau Audio](https://open.spotify.com/artist/0rNKItJKS1Cku4iKnNv4f0) | [Get up on Your Feet](https://open.spotify.com/album/6Ns9h4hxtV23HcBtga3uFP) | 2:52 | 2026-12-02 |  |
 | [Get your ...](https://open.spotify.com/track/6PV7cqHIpL8M2Lgk4nuAbR) | [Sebastian McQueen](https://open.spotify.com/artist/35DV0SZfNbQyrILm1UYHzP), [Lil'CB 1](https://open.spotify.com/artist/4d5VwcJpZsArGRLrhdThf8) | [Get your ...](https://open.spotify.com/album/4bXZ8oN4J7yxmkdQuMzoyw) | 2:50 | 2025-10-23 | 2026-01-15 |
 | [Give Me A Shout](https://open.spotify.com/track/3zIZ8fu1beiuWwybBLB3Pc) | [SINEAD](https://open.spotify.com/artist/1W8hGPWp51WM8s8abI0B94) | [Ixora](https://open.spotify.com/album/31b85ZfTbz5OsrILSlerVR) | 3:12 | 2026-03-09 | 2026-05-26 |
 | [GOD COMPLEX](https://open.spotify.com/track/2mIQlRDu72rSaQozH4YvIS) | [Hellex](https://open.spotify.com/artist/6PuNkhoTKOgsmnLhUqZBRt) | [GOD COMPLEX](https://open.spotify.com/album/3P7c8yQ8QdTIxiotvmGk42) | 2:38 | 2025-11-01 | 2025-12-01 |

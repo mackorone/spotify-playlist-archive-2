@@ -1,12 +1,12 @@
 {
   "description": "Hand-picked songs by unsigned bands and independent artists. Updated Daily.",
-  "num_followers": 1388,
+  "num_followers": 1395,
   "original_name": "Fresh Sounds From The Underground: Discover Unsigned and Independent Emerging Artists",
   "owner": {
     "name": "pma4real",
     "url": "https://open.spotify.com/user/jasonwaroff"
   },
-  "snapshot_id": "AAAEyIXq3El39302e6S7pDUTNfalqGmJ",
+  "snapshot_id": "AAAEyhjVgUfmyvfoum6fps+py3L9B59q",
   "tracks": [
     {
       "added_at": "2026-06-05 18:13:27",
@@ -775,6 +775,38 @@
       "duration_ms": 227706,
       "name": "Once More Again (Promo)",
       "url": "https://open.spotify.com/track/6te6JY4BzKxhDPxjdru98T"
+    },
+    {
+      "added_at": "2026-12-02 20:58:45",
+      "album": {
+        "name": "2006",
+        "url": "https://open.spotify.com/album/3nQuESzI46J1FnV1j5b0Oq"
+      },
+      "artists": [
+        {
+          "name": "Carlos Diem",
+          "url": "https://open.spotify.com/artist/52eCukmvzQTZ45VpgpEfNP"
+        }
+      ],
+      "duration_ms": 190206,
+      "name": "2006",
+      "url": "https://open.spotify.com/track/3Sxko84nHVm1FHA0wHuXig"
+    },
+    {
+      "added_at": "2026-12-02 21:40:42",
+      "album": {
+        "name": "Get up on Your Feet",
+        "url": "https://open.spotify.com/album/6Ns9h4hxtV23HcBtga3uFP"
+      },
+      "artists": [
+        {
+          "name": "Beau Audio",
+          "url": "https://open.spotify.com/artist/0rNKItJKS1Cku4iKnNv4f0"
+        }
+      ],
+      "duration_ms": 172235,
+      "name": "Get up on Your Feet",
+      "url": "https://open.spotify.com/track/4VLGjzt1wVmO9EUGzEODcC"
     }
   ],
   "unique_name": "Fresh Sounds From The Underground: Discover Unsigned and Independent Emerging Artists",

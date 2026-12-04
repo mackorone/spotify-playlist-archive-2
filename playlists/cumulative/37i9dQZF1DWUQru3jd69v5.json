@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-12",
-  "description": "Zizzu in cover della playlist con il futuro del rap italiano \ud83d\udcc8",
+  "description": "PRACI in cover della playlist con il futuro del rap italiano \ud83d\udcc8",
   "name": "Raptopia",
   "tracks": [
     {
@@ -482,7 +482,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 175090,
       "name": "10 DI SPADE",
       "url": "https://open.spotify.com/track/2JryBrtULcJhPlg6ta39wE"
@@ -1635,6 +1635,24 @@
     },
     {
       "album": {
+        "name": "Non voglio morire in provincia",
+        "url": "https://open.spotify.com/album/3XRaCYTA583b2oBFGxzSDe"
+      },
+      "artists": [
+        {
+          "name": "6occia",
+          "url": "https://open.spotify.com/artist/2VXJau991JXvbeF48YVjoX"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "4 Ragazze",
+      "url": "https://open.spotify.com/track/5TXilflSqMv1kh1OaSPezq"
+    },
+    {
+      "album": {
         "name": "4 Stelle",
         "url": "https://open.spotify.com/album/2jV9SX1RlnZ61bzVpjtIfm"
       },
@@ -2258,7 +2276,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 144013,
       "name": "8 MONTAGNE",
       "url": "https://open.spotify.com/track/6tNW0Mo1JrMBrLxEjXHSyq"
@@ -7732,7 +7750,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 123711,
       "name": "BLACKSTAR",
       "url": "https://open.spotify.com/track/4Yju5iw7C1yvngvZIFiQ8T"
@@ -9420,7 +9438,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 157611,
       "name": "CADILLAC",
       "url": "https://open.spotify.com/track/376z4LozUrJKZuBjct7lPx"
@@ -10869,6 +10887,24 @@
     },
     {
       "album": {
+        "name": "CHAN3L",
+        "url": "https://open.spotify.com/album/0HqxxIAWgGPkOMIMFG8Nct"
+      },
+      "artists": [
+        {
+          "name": "Lito",
+          "url": "https://open.spotify.com/artist/3Es16vmqYL43ifHZR4YjbO"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133038,
+      "name": "CHAN3L",
+      "url": "https://open.spotify.com/track/1p3VZrR2AVeD5Vth6uVO14"
+    },
+    {
+      "album": {
         "name": "CHANELINA SOUBRETTE (feat. Disme & Ele A)",
         "url": "https://open.spotify.com/album/6fKwRnm0PQ64ynXzqCVdHC"
       },
@@ -11314,6 +11350,28 @@
       "duration_ms": 170666,
       "name": "CHICCHI DI MAIS",
       "url": "https://open.spotify.com/track/6DfiF3w7udIgertxVxACql"
+    },
+    {
+      "album": {
+        "name": "YESSIRSKI",
+        "url": "https://open.spotify.com/album/6b31H4S8aynI12qodFQkt8"
+      },
+      "artists": [
+        {
+          "name": "Chibu",
+          "url": "https://open.spotify.com/artist/5SV7YOVMLYJppa3E56N7DN"
+        },
+        {
+          "name": "twentyone21",
+          "url": "https://open.spotify.com/artist/4p631lz9dfbF3JbUDCkIyK"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117818,
+      "name": "CHICKEN (feat. twentyone21)",
+      "url": "https://open.spotify.com/track/0P7JGugIvZzJLvuOU1WhLW"
     },
     {
       "album": {
@@ -14220,7 +14278,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 83769,
       "name": "Deep Web",
       "url": "https://open.spotify.com/track/3E5kvavu8lOcDlSrbWhgKi"
@@ -17368,6 +17426,24 @@
       "duration_ms": 124714,
       "name": "FAKE LOV3",
       "url": "https://open.spotify.com/track/0uddaGz9eiKu58im2uqqlG"
+    },
+    {
+      "album": {
+        "name": "Falsi dei",
+        "url": "https://open.spotify.com/album/7akWMYY3iy6BeAVhsogEBq"
+      },
+      "artists": [
+        {
+          "name": "HEVA",
+          "url": "https://open.spotify.com/artist/1L4n1oqjzmZqXVWD9V4V4z"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135636,
+      "name": "Falsi dei",
+      "url": "https://open.spotify.com/track/1ZNxjIWQ47vi3lakk5Tb04"
     },
     {
       "album": {
@@ -23418,7 +23494,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 156500,
       "name": "IL NECESSARIO (feat. LILCR)",
       "url": "https://open.spotify.com/track/02oCXv6y35fkdDH1HBKeyX"
@@ -24516,7 +24592,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 150003,
       "name": "Italiano come...",
       "url": "https://open.spotify.com/track/3noPlqVlRGPsalEgxxHRs3"
@@ -26450,6 +26526,28 @@
       "duration_ms": 133040,
       "name": "LA SCOPO CO O' SGUARDO",
       "url": "https://open.spotify.com/track/4jQRIx85zOOBY07JJg61To"
+    },
+    {
+      "album": {
+        "name": "La Sedia Girata / Hogwarts",
+        "url": "https://open.spotify.com/album/5DSl4oRnWrQLXw98RxOSE5"
+      },
+      "artists": [
+        {
+          "name": "Suspect CB",
+          "url": "https://open.spotify.com/artist/25qHQgRHUtHRnSZBzhixOz"
+        },
+        {
+          "name": "Ex\u2227",
+          "url": "https://open.spotify.com/artist/3qif25LstGEGZsuUO6FsPJ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123891,
+      "name": "La Sedia Girata / Hogwarts",
+      "url": "https://open.spotify.com/track/0blwSfCvSTsUzPM9VubXJo"
     },
     {
       "album": {
@@ -34913,6 +35011,28 @@
     },
     {
       "album": {
+        "name": "NON \u00c8 SOLO SWAG, made by Ballas",
+        "url": "https://open.spotify.com/album/7z1FzKlkCaNP7TWoXvmddT"
+      },
+      "artists": [
+        {
+          "name": "Diss Gacha",
+          "url": "https://open.spotify.com/artist/4TKF8KSK6bgHgszFxu5xzu"
+        },
+        {
+          "name": "Sala",
+          "url": "https://open.spotify.com/artist/3JgYm8oVvcrFpJBUNIonqM"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118500,
+      "name": "NO GANGSTER",
+      "url": "https://open.spotify.com/track/241ycVc9UBaYBLfZOEWRf6"
+    },
+    {
+      "album": {
         "name": "No iPhone",
         "url": "https://open.spotify.com/album/2U8fPsJLJGwykY38e1vfDG"
       },
@@ -36778,6 +36898,28 @@
       "duration_ms": 143505,
       "name": "O BEN E NA VOT (feat. Bekkeria)",
       "url": "https://open.spotify.com/track/1A5lDj6lVBJoTQbYwCmsI5"
+    },
+    {
+      "album": {
+        "name": "O CON ME O CONTRO DI ME",
+        "url": "https://open.spotify.com/album/07W6BBWmwnDj96wRKX3sFv"
+      },
+      "artists": [
+        {
+          "name": "LILCR",
+          "url": "https://open.spotify.com/artist/44pyDZDAHZP2Tt0kcPHK1S"
+        },
+        {
+          "name": "Babyciaga",
+          "url": "https://open.spotify.com/artist/1ddxMgwdifNNAtJRgxjcV5"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161619,
+      "name": "O CON ME O CONTRO DI ME",
+      "url": "https://open.spotify.com/track/6VGnNBplnp7GthYJOEKKQ1"
     },
     {
       "album": {
@@ -39122,7 +39264,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 198292,
       "name": "pelliccia di giaguaro",
       "url": "https://open.spotify.com/track/3a0qysReY8rJhCgUPlewPv"
@@ -41020,7 +41162,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 141176,
       "name": "PRECIPIZIO",
       "url": "https://open.spotify.com/track/5nVmjkK33VX0cShm64PVyI"
@@ -43102,7 +43244,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 113739,
       "name": "REAL BADGYAL",
       "url": "https://open.spotify.com/track/5rydjM0mFhs4Y5wIQcJ5eE"
@@ -43452,7 +43594,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 121212,
       "name": "resti",
       "url": "https://open.spotify.com/track/0DlKadSlaBLCwA4ISsqmCA"
@@ -44518,6 +44660,24 @@
       "duration_ms": 161632,
       "name": "ROUTINE (feat. Kuremino, Bekkeria, Promessa)",
       "url": "https://open.spotify.com/track/0iqoV33m3Zfw2h7QPJD1aI"
+    },
+    {
+      "album": {
+        "name": "ROUTINE KILLER",
+        "url": "https://open.spotify.com/album/6YeXTNK1kgnNnN2iNG6qyL"
+      },
+      "artists": [
+        {
+          "name": "Colo",
+          "url": "https://open.spotify.com/artist/4edn04TuNAXFrOn8Xdyt8k"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 76470,
+      "name": "ROUTINE KILLER",
+      "url": "https://open.spotify.com/track/2rsvv7AHnT0uUY28xx1NLO"
     },
     {
       "album": {
@@ -45867,6 +46027,24 @@
     },
     {
       "album": {
+        "name": "SCUSA, SONO OUT",
+        "url": "https://open.spotify.com/album/1HDalsAFOL4l5Vaonp018i"
+      },
+      "artists": [
+        {
+          "name": "UNK",
+          "url": "https://open.spotify.com/artist/7hs3MC7AhseBcED6K2bysr"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 112381,
+      "name": "SCUSA, SONO OUT",
+      "url": "https://open.spotify.com/track/1Rm9eEwbufedZFTdDib76z"
+    },
+    {
+      "album": {
         "name": "SCUSAMI",
         "url": "https://open.spotify.com/album/2ZlHgGqQRef018SqvzKGiq"
       },
@@ -46056,6 +46234,24 @@
       "duration_ms": 132578,
       "name": "SEDICENNE INCINTA (From the Netflix Rap Show \u201cNuova Scena\u201d)",
       "url": "https://open.spotify.com/track/0cdHN2xOVKzyMnEC3S7Q28"
+    },
+    {
+      "album": {
+        "name": "SEEKER",
+        "url": "https://open.spotify.com/album/2YDIpjvZn6hsNcVRfxyp30"
+      },
+      "artists": [
+        {
+          "name": "gixnmah",
+          "url": "https://open.spotify.com/artist/6hh3hotdjBtIn9SPvdtjlb"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130925,
+      "name": "SEEKER",
+      "url": "https://open.spotify.com/track/21lABKLq2Aiz18SlTAlKoV"
     },
     {
       "album": {
@@ -49728,7 +49924,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 171692,
       "name": "STRADE + SICURE",
       "url": "https://open.spotify.com/track/5AdX88e8xDZDKUpOAziX8U"
@@ -50062,7 +50258,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 155675,
       "name": "Sui Kick",
       "url": "https://open.spotify.com/track/7qWI6iZNrJTYZZ6wFwbbgP"
@@ -50642,7 +50838,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 140321,
       "name": "TAFANI",
       "url": "https://open.spotify.com/track/27aMJdmilLupMXmsLnjRww"
@@ -50660,7 +50856,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 177005,
       "name": "TAGLI",
       "url": "https://open.spotify.com/track/3rRK8Sy5Q92EA2PlVrKAL0"
@@ -50770,7 +50966,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 142400,
       "name": "TAME IMPALA",
       "url": "https://open.spotify.com/track/1BC8Hjl7ZaUQE0dkGRCAvR"
@@ -55626,6 +55822,28 @@
       "duration_ms": 143500,
       "name": "VOLDEMORT",
       "url": "https://open.spotify.com/track/0AMDTiUh3S5niOi5PmimAu"
+    },
+    {
+      "album": {
+        "name": "DAL GOLFO DEGLI ANGELI (La Sella Del Diavolo)",
+        "url": "https://open.spotify.com/album/5L61BZIrSbBJVxYkddpFhc"
+      },
+      "artists": [
+        {
+          "name": "PRACI",
+          "url": "https://open.spotify.com/artist/4mW1PRTVIA38Yv9ZDezrj5"
+        },
+        {
+          "name": "Promessa",
+          "url": "https://open.spotify.com/artist/57XSE1wSSI6Xnpx6LMWAKN"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152470,
+      "name": "Volevo (feat. Promessa)",
+      "url": "https://open.spotify.com/track/5Hz7J8twrH2lVYyz5sliXc"
     },
     {
       "album": {

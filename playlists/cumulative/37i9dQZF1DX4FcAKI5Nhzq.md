@@ -2,9 +2,9 @@
 
 ### [K\-Pop Rising](https://open.spotify.com/playlist/37i9dQZF1DX4FcAKI5Nhzq)
 
-> Future K\-Pop hits! \(Cover: SAY MY NAME\)
+> Future K\-Pop hits! \(Cover: CODE KUNST\)
 
-1,831 songs - 4 day 1 hr 32 min
+1,832 songs - 4 day 1 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -949,6 +949,7 @@
 | [Love Effect](https://open.spotify.com/track/5jBdF52105JBOQN4HyBCW5) | [ONF](https://open.spotify.com/artist/0eEhOgZ2x6kv8kLz77WO7b) | [LOVE EFFECT](https://open.spotify.com/album/1TtgaKSwHIh4KPtwSD3Kwz) | 2:52 | 2023-10-05 | 2023-11-08 |
 | [Love In Space](https://open.spotify.com/track/0lML1OdwDWQIyGF3i9vk2y) | [Cherry Bullet](https://open.spotify.com/artist/3IJCdgkBZbieocLZ4e94GZ) | [Cherry Wish](https://open.spotify.com/album/1vcO0a7uQpoIoEjJ5lJ4Hf) | 3:36 | 2022-03-02 | 2022-05-25 |
 | [Love in the City](https://open.spotify.com/track/6CR555XA7zP2P3N7KqLlnN) | [FTISLAND](https://open.spotify.com/artist/6KhH771vq2X2Aom91nNzpZ) | [Love in the City](https://open.spotify.com/album/0QFqaVrdzz9qAcLllxknWI) | 3:30 | 2025-09-30 | 2025-11-07 |
+| [Love is Blind \(Feat\. Jung Kook of BTS\)](https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7) | [CODE KUNST](https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ), [Jung Kook](https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc) | [Prankstar](https://open.spotify.com/album/2I2DbkSLXDCCo097uevmah) | 3:18 | 2026-12-03 |  |
 | [Love Is Enough](https://open.spotify.com/track/6MS3ZMuVHKSE4yi84kKVNS) | [NAYEON](https://open.spotify.com/artist/1VwDG9aBflQupaFNjUru9A) | [Love Is Enough \(from Sold Out On You \(Original Soundtrack\) Part 7\)](https://open.spotify.com/album/4OCK8PY77FI8t0wRFCFfO2) | 2:56 | 2026-05-08 | 2026-06-13 |
 | [Love Is Enough \- Original](https://open.spotify.com/track/12j2uOHURUckRvAuFPJKdR) | [PLAVE](https://open.spotify.com/artist/0k2zyzGq6HX383VlMBOvRG) | [Love Is Enough \(from Sold Out On You \(Original Soundtrack\) Part 10\)](https://open.spotify.com/album/6EuFn4FZ5t6W7bdYShepWZ) | 3:07 | 2026-05-22 | 2026-06-28 |
 | [LOVE me](https://open.spotify.com/track/3oiMjDZ1bShIpFfOQf55IW) | [BE'O](https://open.spotify.com/artist/5NUVwRESNqYBUTRbiATjy7) | [LOVE me](https://open.spotify.com/album/47PYjiWlimZJ2QT1LOrtLK) | 2:53 | 2022-04-17 | 2022-06-30 |
@@ -1600,7 +1601,7 @@
 | [TILT](https://open.spotify.com/track/1etiDVN61JMXErlRMia2oR) | [Red Velvet \- IRENE & SEULGI](https://open.spotify.com/artist/6bwp9ObI8FWvMPCIWVBmhl) | [TILT \- The 2nd Mini Album](https://open.spotify.com/album/706xdC5SJBOk85HoJSFJeq) | 3:04 | 2025-05-26 | 2025-07-16 |
 | [TIME CAPSULE](https://open.spotify.com/track/3CQw6HqsBu12wUj89vUQ5M) | [DAVICHI](https://open.spotify.com/artist/4z6yrDz5GfKXkeQZjOaZdq) | [TIME CAPSULE](https://open.spotify.com/album/4rBya5shYbNkTLfc1IhRq2) | 4:12 | 2025-10-17 | 2025-11-21 |
 | [Time Spent Walking Through Memories \(Feat\. 10CM\)](https://open.spotify.com/track/484dgUyawknLkNyQfXoDkh) | [Sion](https://open.spotify.com/artist/2dEBKqLtvdFTnPcwpWEw0r), [10cm](https://open.spotify.com/artist/6zn0ihyAApAYV51zpXxdEp) | [Memories](https://open.spotify.com/album/38BploYaSSuEFrk7974uX1) | 3:34 | 2023-09-21 | 2023-10-21 |
-| [Time's Tickin'](https://open.spotify.com/track/6WcdWooQTruqc17klaufxm) | [U\-KNOW](https://open.spotify.com/artist/4lqxrwkJ16gYkKNumLA3SL) | [Time's Tickin'](https://open.spotify.com/album/1NGt4e7RBPOoT4jGlmOJOT) | 3:15 | 2026-07-28 |  |
+| [Time's Tickin'](https://open.spotify.com/track/6WcdWooQTruqc17klaufxm) | [U\-KNOW](https://open.spotify.com/artist/4lqxrwkJ16gYkKNumLA3SL) | [Time's Tickin'](https://open.spotify.com/album/1NGt4e7RBPOoT4jGlmOJOT) | 3:15 | 2026-07-28 | 2026-12-03 |
 | [TIPI\-TAP](https://open.spotify.com/track/5ufLXgP0f4GTghZO05XMpy) | [Kep1er](https://open.spotify.com/artist/5R7AMwDeroq6Ls0COQYpS4) | [Kep1er The 6th Mini Album <TIPI\-TAP>](https://open.spotify.com/album/1mNCEsMLc2YkZt22rhNdg7) | 2:52 | 2024-11-01 | 2025-03-19 |
 | [Tiramisu Cake](https://open.spotify.com/track/3DQ0La44USGRB03vyrKJDx) | [10CM](https://open.spotify.com/artist/6zn0ihyAApAYV51zpXxdEp) | [Tiramisu Cake \(The Last 10 Years X 10CM\)](https://open.spotify.com/album/6MD3fe4HBpcEp2Mk7fTwkT) | 3:04 | 2024-06-27 | 2024-07-19 |
 | [TO BE OR NOT TO BE](https://open.spotify.com/track/2KGUQQwqIBTDKrHeR85Ahp) | [ONEUS](https://open.spotify.com/artist/3CVYSpM7nfHFG5qCTW7Ht9) | [LIVED](https://open.spotify.com/album/0mSy6jNUnvlE1xiUFbx8Dm) | 3:47 | 2020-10-13\* | 2021-01-21 |

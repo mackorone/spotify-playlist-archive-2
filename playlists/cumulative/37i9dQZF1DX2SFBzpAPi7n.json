@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-04-20",
-  "description": "K'ID = Korean ID. Welcome to the K-Rock anthem! (Cover: Sultan of the Disco) (\ud56b\ud55c \uad6d\ub0b4 \ub85d \uc74c\uc545\uc744 \ub9cc\ub098\ubcf4\uc138\uc694!)",
+  "description": "K'ID = Korean ID. Welcome to the K-Rock anthem! (Cover: Wetter) (\ud56b\ud55c \uad6d\ub0b4 \ub85d \uc74c\uc545\uc744 \ub9cc\ub098\ubcf4\uc138\uc694!)",
   "name": "Cool K'IDs Rock",
   "tracks": [
     {
@@ -900,7 +900,7 @@
       ],
       "date_added": "2024-01-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 199133,
       "name": "AMNESIA",
       "url": "https://open.spotify.com/track/0DvArwBhUjoOaRjluR7gCr"
@@ -3902,7 +3902,7 @@
       ],
       "date_added": "2025-02-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 174533,
       "name": "Dash",
       "url": "https://open.spotify.com/track/2sDcIrosoXqiGv1D5OQUvF"
@@ -4352,7 +4352,7 @@
       ],
       "date_added": "2023-10-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 167800,
       "name": "Discord",
       "url": "https://open.spotify.com/track/2kTKlEtnGx5z8oi4O06yqC"
@@ -22140,6 +22140,24 @@
       "duration_ms": 205200,
       "name": "yours.",
       "url": "https://open.spotify.com/track/3C4KOIMBDPK21oTsvdMDRn"
+    },
+    {
+      "album": {
+        "name": "LTNS",
+        "url": "https://open.spotify.com/album/0z6z71JxKAByY9oG2FVWLB"
+      },
+      "artists": [
+        {
+          "name": "Wetter",
+          "url": "https://open.spotify.com/artist/02qCfZpNgd0FQ1BFOPaqvq"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288125,
+      "name": "Youth",
+      "url": "https://open.spotify.com/track/1U02DMBWpOQ1S9F1ToPJKw"
     },
     {
       "album": {

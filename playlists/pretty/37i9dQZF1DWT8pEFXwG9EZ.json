@@ -1,6 +1,6 @@
 {
   "description": "Jazz soundtracks and Jazz songs from the movies.",
-  "num_followers": 197479,
+  "num_followers": 197503,
   "original_name": "Jazz Soundtracks",
   "owner": {
     "name": "Spotify",
@@ -815,34 +815,18 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "Daily Battles (From Motherless Brooklyn: Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/6EqM2rlOCixg83ma0o4uDB"
+        "name": "Singing in the Rain (Original Film Soundtrack)",
+        "url": "https://open.spotify.com/album/3wQD48TmNWtEDeSgxY4Xhm"
       },
       "artists": [
         {
-          "name": "Wynton Marsalis",
-          "url": "https://open.spotify.com/artist/375zxMmh2cSgUzFFnva0O7"
-        },
-        {
-          "name": "Jerry Weldon",
-          "url": "https://open.spotify.com/artist/04x8WUfUIXvBy0I8UmvO9U"
-        },
-        {
-          "name": "Joe Farnsworth",
-          "url": "https://open.spotify.com/artist/42ICgxJl0MTeVV8IeFGuP4"
-        },
-        {
-          "name": "Isaiah J. Thompson",
-          "url": "https://open.spotify.com/artist/0P56i1KRTfv8CWGuPBjJD9"
-        },
-        {
-          "name": "Russell Hall",
-          "url": "https://open.spotify.com/artist/2IZLjkTpDvr514Y8RBrpQT"
+          "name": "Gene Kelly",
+          "url": "https://open.spotify.com/artist/1mhlGWeiNrWnhJJc2EufYk"
         }
       ],
-      "duration_ms": 204064,
-      "name": "Daily Battles (feat. Joe Farnsworth, Russell Hall, Isaiah J. Thompson & Jerry Weldon) - Jazz Arrangement",
-      "url": "https://open.spotify.com/track/6c9Z0OpPG69o6ULaiYpMu2"
+      "duration_ms": 175226,
+      "name": "Singing in the Rain",
+      "url": "https://open.spotify.com/track/1v3WeKMbJ3jy8SqDIV8coD"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -879,18 +863,34 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "Singing in the Rain (Original Film Soundtrack)",
-        "url": "https://open.spotify.com/album/3wQD48TmNWtEDeSgxY4Xhm"
+        "name": "Daily Battles (From Motherless Brooklyn: Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/6EqM2rlOCixg83ma0o4uDB"
       },
       "artists": [
         {
-          "name": "Gene Kelly",
-          "url": "https://open.spotify.com/artist/1mhlGWeiNrWnhJJc2EufYk"
+          "name": "Wynton Marsalis",
+          "url": "https://open.spotify.com/artist/375zxMmh2cSgUzFFnva0O7"
+        },
+        {
+          "name": "Jerry Weldon",
+          "url": "https://open.spotify.com/artist/04x8WUfUIXvBy0I8UmvO9U"
+        },
+        {
+          "name": "Joe Farnsworth",
+          "url": "https://open.spotify.com/artist/42ICgxJl0MTeVV8IeFGuP4"
+        },
+        {
+          "name": "Isaiah J. Thompson",
+          "url": "https://open.spotify.com/artist/0P56i1KRTfv8CWGuPBjJD9"
+        },
+        {
+          "name": "Russell Hall",
+          "url": "https://open.spotify.com/artist/2IZLjkTpDvr514Y8RBrpQT"
         }
       ],
-      "duration_ms": 175226,
-      "name": "Singing in the Rain",
-      "url": "https://open.spotify.com/track/1v3WeKMbJ3jy8SqDIV8coD"
+      "duration_ms": 204064,
+      "name": "Daily Battles (feat. Joe Farnsworth, Russell Hall, Isaiah J. Thompson & Jerry Weldon) - Jazz Arrangement",
+      "url": "https://open.spotify.com/track/6c9Z0OpPG69o6ULaiYpMu2"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -927,22 +927,6 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "Knives Out (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/5SjrBY5Dguvw7UYDIC9Fut"
-      },
-      "artists": [
-        {
-          "name": "Nathan Johnson",
-          "url": "https://open.spotify.com/artist/0zWHBQv6knnmZSovIvl6b1"
-        }
-      ],
-      "duration_ms": 107034,
-      "name": "The Thrombey Family Theme",
-      "url": "https://open.spotify.com/track/0Enx3TsvhCkP3Ip1XU6PoO"
-    },
-    {
-      "added_at": "2025-12-11 09:06:36",
-      "album": {
         "name": "Bullitt (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/5E1Rw9xvIgCOJtlrVKsnYO"
       },
@@ -955,6 +939,22 @@
       "duration_ms": 143066,
       "name": "Room \"26\"",
       "url": "https://open.spotify.com/track/1p1KxxcWqRsun63SshXLo3"
+    },
+    {
+      "added_at": "2025-12-11 09:06:36",
+      "album": {
+        "name": "Knives Out (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5SjrBY5Dguvw7UYDIC9Fut"
+      },
+      "artists": [
+        {
+          "name": "Nathan Johnson",
+          "url": "https://open.spotify.com/artist/0zWHBQv6knnmZSovIvl6b1"
+        }
+      ],
+      "duration_ms": 107034,
+      "name": "The Thrombey Family Theme",
+      "url": "https://open.spotify.com/track/0Enx3TsvhCkP3Ip1XU6PoO"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -995,6 +995,22 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
+        "name": "Alfie",
+        "url": "https://open.spotify.com/album/5vU75tE3FqpzFnbCXZuRE5"
+      },
+      "artists": [
+        {
+          "name": "Sonny Rollins",
+          "url": "https://open.spotify.com/artist/1VEzN9lxvG6KPR3QQGsebR"
+        }
+      ],
+      "duration_ms": 584760,
+      "name": "Alfie's Theme - From \"Alfie\" Score",
+      "url": "https://open.spotify.com/track/0LITSYvjbQzgcumESz6Z7l"
+    },
+    {
+      "added_at": "2025-12-11 09:06:36",
+      "album": {
         "name": "The Very Best Of Louis Armstrong",
         "url": "https://open.spotify.com/album/4s62VcqCCYckLiPnBU1ZkC"
       },
@@ -1011,22 +1027,6 @@
       "duration_ms": 349373,
       "name": "On The Sunny Side Of The Street",
       "url": "https://open.spotify.com/track/3w4x6Xd6hSHzR2G1VeHVzP"
-    },
-    {
-      "added_at": "2025-12-11 09:06:36",
-      "album": {
-        "name": "Alfie",
-        "url": "https://open.spotify.com/album/5vU75tE3FqpzFnbCXZuRE5"
-      },
-      "artists": [
-        {
-          "name": "Sonny Rollins",
-          "url": "https://open.spotify.com/artist/1VEzN9lxvG6KPR3QQGsebR"
-        }
-      ],
-      "duration_ms": 584760,
-      "name": "Alfie's Theme - From \"Alfie\" Score",
-      "url": "https://open.spotify.com/track/0LITSYvjbQzgcumESz6Z7l"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -1347,26 +1347,6 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "Amarcord (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/6OeChQ1Mo9fFrcIu2pMmGy"
-      },
-      "artists": [
-        {
-          "name": "Nino Rota",
-          "url": "https://open.spotify.com/artist/0RYyGExpy57GLGa1GtFoVo"
-        },
-        {
-          "name": "Carlo Savina",
-          "url": "https://open.spotify.com/artist/0JPH3a8DUy38JvZsdhmEnC"
-        }
-      ],
-      "duration_ms": 127786,
-      "name": "Amarcord",
-      "url": "https://open.spotify.com/track/7wjJIZiFfH8o2nBANoz4IG"
-    },
-    {
-      "added_at": "2025-12-11 09:06:36",
-      "album": {
         "name": "The Good Shepherd (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/5zUhkvbroh4veWDGqWA34C"
       },
@@ -1387,18 +1367,22 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "You've Got Mail",
-        "url": "https://open.spotify.com/album/3xTwLJZLgcVVmUPszU8NeB"
+        "name": "Amarcord (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/6OeChQ1Mo9fFrcIu2pMmGy"
       },
       "artists": [
         {
-          "name": "Randy Newman",
-          "url": "https://open.spotify.com/artist/3HQyFCFFfJO3KKBlUfZsyW"
+          "name": "Nino Rota",
+          "url": "https://open.spotify.com/artist/0RYyGExpy57GLGa1GtFoVo"
+        },
+        {
+          "name": "Carlo Savina",
+          "url": "https://open.spotify.com/artist/0JPH3a8DUy38JvZsdhmEnC"
         }
       ],
-      "duration_ms": 152333,
-      "name": "Lonely at the Top",
-      "url": "https://open.spotify.com/track/37S5D7qzgl7SAGcpFYMDej"
+      "duration_ms": 127786,
+      "name": "Amarcord",
+      "url": "https://open.spotify.com/track/7wjJIZiFfH8o2nBANoz4IG"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -1415,6 +1399,22 @@
       "duration_ms": 354674,
       "name": "Body and Soul",
       "url": "https://open.spotify.com/track/07rtOUm7B438woNQ9wbvlc"
+    },
+    {
+      "added_at": "2025-12-11 09:06:36",
+      "album": {
+        "name": "You've Got Mail",
+        "url": "https://open.spotify.com/album/3xTwLJZLgcVVmUPszU8NeB"
+      },
+      "artists": [
+        {
+          "name": "Randy Newman",
+          "url": "https://open.spotify.com/artist/3HQyFCFFfJO3KKBlUfZsyW"
+        }
+      ],
+      "duration_ms": 152333,
+      "name": "Lonely at the Top",
+      "url": "https://open.spotify.com/track/37S5D7qzgl7SAGcpFYMDej"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -1467,22 +1467,6 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "Anatomy of a Murder",
-        "url": "https://open.spotify.com/album/3WbMnT3abDjzrCzZQ9WtLK"
-      },
-      "artists": [
-        {
-          "name": "Duke Ellington",
-          "url": "https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A"
-        }
-      ],
-      "duration_ms": 130933,
-      "name": "Flirtibird",
-      "url": "https://open.spotify.com/track/3AGAKhMTukNdbPz9ADELxT"
-    },
-    {
-      "added_at": "2025-12-11 09:06:36",
-      "album": {
         "name": "Blow-Up (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/1NACGaotxNRFPquvQb4Crs"
       },
@@ -1495,6 +1479,22 @@
       "duration_ms": 156773,
       "name": "The Bed",
       "url": "https://open.spotify.com/track/3guEqtLw8c0jMpRDWzXquO"
+    },
+    {
+      "added_at": "2025-12-11 09:06:36",
+      "album": {
+        "name": "Anatomy of a Murder",
+        "url": "https://open.spotify.com/album/3WbMnT3abDjzrCzZQ9WtLK"
+      },
+      "artists": [
+        {
+          "name": "Duke Ellington",
+          "url": "https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A"
+        }
+      ],
+      "duration_ms": 130933,
+      "name": "Flirtibird",
+      "url": "https://open.spotify.com/track/3AGAKhMTukNdbPz9ADELxT"
     },
     {
       "added_at": "2025-12-11 09:06:36",
@@ -1547,22 +1547,6 @@
     {
       "added_at": "2025-12-11 09:06:36",
       "album": {
-        "name": "Les Liasions Dangereuses",
-        "url": "https://open.spotify.com/album/3Li2B3hyujN2O04sfeReJO"
-      },
-      "artists": [
-        {
-          "name": "Duke Jordan",
-          "url": "https://open.spotify.com/artist/27Zmfr3VpJSgOf8iyWiZzM"
-        }
-      ],
-      "duration_ms": 438266,
-      "name": "The Feeling Of Love",
-      "url": "https://open.spotify.com/track/4lFk0O1MprjoBYo128ZEtP"
-    },
-    {
-      "added_at": "2025-12-11 09:06:36",
-      "album": {
         "name": "'Round Midnight - Original Motion Picture Soundtrack",
         "url": "https://open.spotify.com/album/3Q2orNwiRxvZlvxqSttl4i"
       },
@@ -1575,6 +1559,22 @@
       "duration_ms": 365602,
       "name": "Fair Weather",
       "url": "https://open.spotify.com/track/2RRtTdnhPHrpFgHW60IoMl"
+    },
+    {
+      "added_at": "2025-12-11 09:06:36",
+      "album": {
+        "name": "Les Liasions Dangereuses",
+        "url": "https://open.spotify.com/album/3Li2B3hyujN2O04sfeReJO"
+      },
+      "artists": [
+        {
+          "name": "Duke Jordan",
+          "url": "https://open.spotify.com/artist/27Zmfr3VpJSgOf8iyWiZzM"
+        }
+      ],
+      "duration_ms": 438266,
+      "name": "The Feeling Of Love",
+      "url": "https://open.spotify.com/track/4lFk0O1MprjoBYo128ZEtP"
     },
     {
       "added_at": "2025-12-11 09:06:36",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 
 > These are some independent alternative rock bands you need to hear\. Updated weekly.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 949 likes - 61 songs - 3 hr 25 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 951 likes - 62 songs - 3 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,5 +69,6 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 | 59 | [Medusa](https://open.spotify.com/track/0cTXQ1A2Xda6TIPGeUQlbM) | [The Last Pioneers](https://open.spotify.com/artist/47VNhQMeBaWxOZG6aJHYvM) | [Medusa](https://open.spotify.com/album/3ofnl4UCPVKIPznm20tb3N) | 3:59 |
 | 60 | [Just Another Sun Going Down](https://open.spotify.com/track/0opwEDW1ipm3aGgCawAyye) | [Unquiet Nights](https://open.spotify.com/artist/5t9geVnj0iCBhJfdT3R2ot) | [Seasons in Exile](https://open.spotify.com/album/2JpF6zKefRMIsMZIWEjk0c) | 3:42 |
 | 61 | [Lullaby](https://open.spotify.com/track/0FA9cvyi34mdfwsjEoWsUg) | [The Streetlights](https://open.spotify.com/artist/4wkbEfCePFwRy83imzOOuy) | [Lullaby](https://open.spotify.com/album/1kXCVoaXp2o3SLD5qbzk70) | 3:17 |
+| 62 | [Send the Chariot \(Tetsuo is Born\)](https://open.spotify.com/track/4cIf5kdFjQaQPukZavybb4) | [Resident Hero](https://open.spotify.com/artist/6ov0ZOdwUGfWOPPP1DhfzY) | [Send the Chariot \(Tetsuo is Born\)](https://open.spotify.com/album/7kYqPexPJbs0s47VZxoxFv) | 3:00 |
 
-Snapshot ID: `AAAELgQR9TCIhbP3hGSA91nBQvehiTwK`
+Snapshot ID: `AAAEL7tDKr4sMB3SBGMxE0wf9FfqncuI`

@@ -1,6 +1,6 @@
 {
   "description": "Um pouco de reggae pra acompanhar a brisa do mar.",
-  "num_followers": 421380,
+  "num_followers": 421392,
   "original_name": "Praiana",
   "owner": {
     "name": "Spotify",
@@ -99,22 +99,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "Origem",
-        "url": "https://open.spotify.com/album/2KKjEHuggCAzRGkIy2kPwE"
-      },
-      "artists": [
-        {
-          "name": "Maneva",
-          "url": "https://open.spotify.com/artist/1OFP2fSFWTfJ80rzUo5AGb"
-        }
-      ],
-      "duration_ms": 153165,
-      "name": "Vestido De Seda",
-      "url": "https://open.spotify.com/track/15zdm7Jr5dUi0abgkW1d9Z"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "ZAZA",
         "url": "https://open.spotify.com/album/4wUsPVUyVmpw52IqkWfClM"
       },
@@ -127,6 +111,22 @@
       "duration_ms": 198175,
       "name": "Zaza",
       "url": "https://open.spotify.com/track/4DsxUkkPv7SPXTxMuVUW1A"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
+        "name": "Origem",
+        "url": "https://open.spotify.com/album/2KKjEHuggCAzRGkIy2kPwE"
+      },
+      "artists": [
+        {
+          "name": "Maneva",
+          "url": "https://open.spotify.com/artist/1OFP2fSFWTfJ80rzUo5AGb"
+        }
+      ],
+      "duration_ms": 153165,
+      "name": "Vestido De Seda",
+      "url": "https://open.spotify.com/track/15zdm7Jr5dUi0abgkW1d9Z"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -507,26 +507,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "Time Won\u2019t Wait",
-        "url": "https://open.spotify.com/album/53BphEUeLMphh5CCKe8Uo2"
-      },
-      "artists": [
-        {
-          "name": "SOJA",
-          "url": "https://open.spotify.com/artist/2vaWvC8suCFkRXejDOK7EE"
-        },
-        {
-          "name": "Di Ferrero",
-          "url": "https://open.spotify.com/artist/2aimTInXI8IgnUeEwu25mB"
-        }
-      ],
-      "duration_ms": 210010,
-      "name": "Time Won\u2019t Wait",
-      "url": "https://open.spotify.com/track/3wbqx5euzFgiPWg6zQRK7J"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "Entre Borboletas e Avi\u00f5es",
         "url": "https://open.spotify.com/album/6YnU3FIZ2JZ5dNkU0TkpIC"
       },
@@ -543,6 +523,26 @@
       "duration_ms": 207808,
       "name": "Rede no Coqueiro",
       "url": "https://open.spotify.com/track/4MUJnjOOaAlitUZKduaw3Q"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
+        "name": "Time Won\u2019t Wait",
+        "url": "https://open.spotify.com/album/53BphEUeLMphh5CCKe8Uo2"
+      },
+      "artists": [
+        {
+          "name": "SOJA",
+          "url": "https://open.spotify.com/artist/2vaWvC8suCFkRXejDOK7EE"
+        },
+        {
+          "name": "Di Ferrero",
+          "url": "https://open.spotify.com/artist/2aimTInXI8IgnUeEwu25mB"
+        }
+      ],
+      "duration_ms": 210010,
+      "name": "Time Won\u2019t Wait",
+      "url": "https://open.spotify.com/track/3wbqx5euzFgiPWg6zQRK7J"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -607,26 +607,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "Andei S\u00f3",
-        "url": "https://open.spotify.com/album/6HJf6QbEk7IR6zpDRiHMMd"
-      },
-      "artists": [
-        {
-          "name": "Francisco, el Hombre",
-          "url": "https://open.spotify.com/artist/317yGDHMNsNQMfjsNNPYUg"
-        },
-        {
-          "name": "La Delio Valdez",
-          "url": "https://open.spotify.com/artist/3tzacGOmngxUV8W8lU9h3Q"
-        }
-      ],
-      "duration_ms": 357533,
-      "name": "Andei S\u00f3",
-      "url": "https://open.spotify.com/track/3SfD0MD4vj9vRRqxbmvhLI"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "Brisa e Mar",
         "url": "https://open.spotify.com/album/2ZjUzoMYq0dv7EjTETGNQN"
       },
@@ -643,6 +623,26 @@
       "duration_ms": 192562,
       "name": "Brisa e Mar - Ac\u00fastico",
       "url": "https://open.spotify.com/track/3k24pSrvDTQOuIIOHAQ85q"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
+        "name": "Andei S\u00f3",
+        "url": "https://open.spotify.com/album/6HJf6QbEk7IR6zpDRiHMMd"
+      },
+      "artists": [
+        {
+          "name": "Francisco, el Hombre",
+          "url": "https://open.spotify.com/artist/317yGDHMNsNQMfjsNNPYUg"
+        },
+        {
+          "name": "La Delio Valdez",
+          "url": "https://open.spotify.com/artist/3tzacGOmngxUV8W8lU9h3Q"
+        }
+      ],
+      "duration_ms": 357533,
+      "name": "Andei S\u00f3",
+      "url": "https://open.spotify.com/track/3SfD0MD4vj9vRRqxbmvhLI"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -1043,22 +1043,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "Filho do Mar",
-        "url": "https://open.spotify.com/album/4ZVhVkoYsJn5ZykZfQGfBO"
-      },
-      "artists": [
-        {
-          "name": "Banda Nossa Praia",
-          "url": "https://open.spotify.com/artist/7ES8RFsuGv3pM0x34FSTIv"
-        }
-      ],
-      "duration_ms": 215172,
-      "name": "Filho do Mar",
-      "url": "https://open.spotify.com/track/3kVixQI3JlFiIUPy3jjck9"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "Em Paz Com o Mundo",
         "url": "https://open.spotify.com/album/6oqchEHdaJHysZvNeNXAqo"
       },
@@ -1075,6 +1059,22 @@
       "duration_ms": 217500,
       "name": "Em Paz Com o Mundo",
       "url": "https://open.spotify.com/track/0MgmxMEBSIa1PCPNG2DLs0"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
+        "name": "Filho do Mar",
+        "url": "https://open.spotify.com/album/4ZVhVkoYsJn5ZykZfQGfBO"
+      },
+      "artists": [
+        {
+          "name": "Banda Nossa Praia",
+          "url": "https://open.spotify.com/artist/7ES8RFsuGv3pM0x34FSTIv"
+        }
+      ],
+      "duration_ms": 215172,
+      "name": "Filho do Mar",
+      "url": "https://open.spotify.com/track/3kVixQI3JlFiIUPy3jjck9"
     },
     {
       "added_at": "2026-11-20 03:02:02",
@@ -1239,26 +1239,6 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
-        "name": "LEVE",
-        "url": "https://open.spotify.com/album/2SSx10zSB8ZtF98MgDEKvr"
-      },
-      "artists": [
-        {
-          "name": "Thiago Muller",
-          "url": "https://open.spotify.com/artist/6WyIBfeJIvg5bYY0GRFZwi"
-        },
-        {
-          "name": "zebidart",
-          "url": "https://open.spotify.com/artist/6MXfdmayzycpV03KZAfBBw"
-        }
-      ],
-      "duration_ms": 143023,
-      "name": "LEVE",
-      "url": "https://open.spotify.com/track/7dnmU4oMR74LOnR9x5NQUo"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
         "name": "Minha Varanda",
         "url": "https://open.spotify.com/album/4MwXKFT82r7pVKp1ty3mCp"
       },
@@ -1279,6 +1259,26 @@
       "duration_ms": 140571,
       "name": "Minha Varanda",
       "url": "https://open.spotify.com/track/3haGgMWMiTeKIa1Ejeb9oc"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
+        "name": "LEVE",
+        "url": "https://open.spotify.com/album/2SSx10zSB8ZtF98MgDEKvr"
+      },
+      "artists": [
+        {
+          "name": "Thiago Muller",
+          "url": "https://open.spotify.com/artist/6WyIBfeJIvg5bYY0GRFZwi"
+        },
+        {
+          "name": "zebidart",
+          "url": "https://open.spotify.com/artist/6MXfdmayzycpV03KZAfBBw"
+        }
+      ],
+      "duration_ms": 143023,
+      "name": "LEVE",
+      "url": "https://open.spotify.com/track/7dnmU4oMR74LOnR9x5NQUo"
     },
     {
       "added_at": "2026-11-20 03:02:02",

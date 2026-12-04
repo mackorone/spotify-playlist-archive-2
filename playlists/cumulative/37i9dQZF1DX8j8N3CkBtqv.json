@@ -8251,6 +8251,32 @@
     },
     {
       "album": {
+        "name": "Dilbar",
+        "url": "https://open.spotify.com/album/74X29k47mwPMuvuab2IFjl"
+      },
+      "artists": [
+        {
+          "name": "Akanksha Bhandari",
+          "url": "https://open.spotify.com/artist/2U5K35Kwj0LqkfG3ENnnSL"
+        },
+        {
+          "name": "REHAT",
+          "url": "https://open.spotify.com/artist/4Zg2ou2uzzlXFhudJt7qpo"
+        },
+        {
+          "name": "Cymbol",
+          "url": "https://open.spotify.com/artist/0wKGz0DA4DP6egoQTouL1w"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141126,
+      "name": "Dilbar",
+      "url": "https://open.spotify.com/track/4wfj4uPw5JbC7y4y1s4suL"
+    },
+    {
+      "album": {
         "name": "Dilbar Maanja",
         "url": "https://open.spotify.com/album/4tKDE1D37FyuGaElcNwW2i"
       },
@@ -15683,6 +15709,24 @@
     },
     {
       "album": {
+        "name": "Kal Jo Tum",
+        "url": "https://open.spotify.com/album/7xYCXRgxpXieSXXXPjDY68"
+      },
+      "artists": [
+        {
+          "name": "Arham Fulfagar",
+          "url": "https://open.spotify.com/artist/4ul4X6GIdmYLXjWpsYRU4E"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175609,
+      "name": "Kal Jo Tum",
+      "url": "https://open.spotify.com/track/40TBAHx38X0ZBpByVtXnML"
+    },
+    {
+      "album": {
         "name": "KAMLI (From \"Chamkillah\")",
         "url": "https://open.spotify.com/album/1eSbfv80dcE4E5zuUllTxb"
       },
@@ -21100,7 +21144,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 180033,
       "name": "Meri Rehna",
       "url": "https://open.spotify.com/track/1GCzNRLI60sS048zVrrxbh"
@@ -33988,7 +34032,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 216250,
       "name": "wastetime",
       "url": "https://open.spotify.com/track/5MMdi15nRIRUvI8PvTP9Pr"

@@ -1466,7 +1466,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 208173,
       "name": "By and By",
       "url": "https://open.spotify.com/track/5JZ07LF0eSj9rgmGNlrLjl"
@@ -8064,7 +8064,7 @@
       ],
       "date_added": "2026-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 154293,
       "name": "Of All People",
       "url": "https://open.spotify.com/track/1jhI5gfOIA2iGOWk6gp1xc"
@@ -8122,6 +8122,24 @@
       "duration_ms": 181960,
       "name": "Om igen",
       "url": "https://open.spotify.com/track/6tx6iWDAZP2iZjnXxY07Tq"
+    },
+    {
+      "album": {
+        "name": "Ompa Lompa",
+        "url": "https://open.spotify.com/album/7vDiObsuneGZ9M9zHlQE7s"
+      },
+      "artists": [
+        {
+          "name": "Arvid Nero",
+          "url": "https://open.spotify.com/artist/3f0ldp5c4bOfR1zVcaFYew"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186863,
+      "name": "Ompa Lompa",
+      "url": "https://open.spotify.com/track/2MBlgQaha3XpeEySlvAY2d"
     },
     {
       "album": {
@@ -8486,6 +8504,24 @@
       "duration_ms": 299861,
       "name": "Pl\u00e5ster",
       "url": "https://open.spotify.com/track/7mWeGv6VVIP13nyaTL4XvI"
+    },
+    {
+      "album": {
+        "name": "Porslin - Live p\u00e5 Scandinavium",
+        "url": "https://open.spotify.com/album/0OE1IqBEnutC8piq2iACSf"
+      },
+      "artists": [
+        {
+          "name": "Miss Li",
+          "url": "https://open.spotify.com/artist/04HqRx07Bv9gh7rsrMTqs7"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255700,
+      "name": "Porslin - Live p\u00e5 Scandinavium",
+      "url": "https://open.spotify.com/track/0IPYlFnqmw3TfhN3FGdyiS"
     },
     {
       "album": {
@@ -10442,7 +10478,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 195500,
       "name": "S\u00e5 n\u00e4ra som nu",
       "url": "https://open.spotify.com/track/12n1M2QzamfcaxNxdbDTLz"
@@ -10960,6 +10996,24 @@
       "duration_ms": 195400,
       "name": "Tre hj\u00e4rtan",
       "url": "https://open.spotify.com/track/3L2rFytbqORYicZmWVAigP"
+    },
+    {
+      "album": {
+        "name": "TRE MINUTER TILL",
+        "url": "https://open.spotify.com/album/1CGJModO9zIuRGnjgmiJPb"
+      },
+      "artists": [
+        {
+          "name": "Petra Marklund",
+          "url": "https://open.spotify.com/artist/2ZX1rncu0C7WOuSFC1aEbh"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222225,
+      "name": "TRE MINUTER TILL",
+      "url": "https://open.spotify.com/track/21yCCFqQQEJ4kFgCztHHMQ"
     },
     {
       "album": {

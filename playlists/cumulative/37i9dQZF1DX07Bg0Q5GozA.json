@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-12-29",
-  "description": "New music off the beaten track. Cover: Dixon, Trikk ",
+  "description": "New music off the beaten track. Cover: Everything Everything",
   "name": "OFF POP",
   "tracks": [
     {
@@ -566,6 +566,24 @@
       "duration_ms": 119333,
       "name": "About Us",
       "url": "https://open.spotify.com/track/431TEfCxX6oZaQX3wPTmmN"
+    },
+    {
+      "album": {
+        "name": "Close To The Giants",
+        "url": "https://open.spotify.com/album/3i7rqmhDCwX0JBMODXGcOX"
+      },
+      "artists": [
+        {
+          "name": "French 79",
+          "url": "https://open.spotify.com/artist/6MJKlN8ya42Agsw3iQZs6e"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 303636,
+      "name": "Above the Clouds",
+      "url": "https://open.spotify.com/track/0OnKcjpcz1kpLMM2RFl5JU"
     },
     {
       "album": {
@@ -3494,7 +3512,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 237172,
       "name": "Burning Up",
       "url": "https://open.spotify.com/track/4LJ0y24EWNaEgAfAOLXCHM"
@@ -8380,7 +8398,7 @@
       ],
       "date_added": "2026-06-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 130133,
       "name": "Every Single Weekend (feat. Jamie xx)",
       "url": "https://open.spotify.com/track/0nac7FVmtrYm0O3Iu27ijo"
@@ -12414,7 +12432,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 138504,
       "name": "Hooves",
       "url": "https://open.spotify.com/track/1zhMSR3ocV1XDCmRq5HgCa"
@@ -14910,7 +14928,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 168966,
       "name": "IWUDLYK",
       "url": "https://open.spotify.com/track/0ETCwiSL7d6N9Wg4jJn5Gz"
@@ -15747,6 +15765,28 @@
     },
     {
       "album": {
+        "name": "Klouds Will Carry Me To Sleep (Peaches Remix)",
+        "url": "https://open.spotify.com/album/19EfzP2kcNpSglAcU59WOh"
+      },
+      "artists": [
+        {
+          "name": "Gelli Haha",
+          "url": "https://open.spotify.com/artist/4O0acxqHYUQGGMqOICiSeI"
+        },
+        {
+          "name": "Peaches",
+          "url": "https://open.spotify.com/artist/1gkSl4XpHIHI4I1WQbfXOE"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 245235,
+      "name": "Klouds Will Carry Me To Sleep - Peaches Remix",
+      "url": "https://open.spotify.com/track/05d30WbI7PeWxGOTaicQDd"
+    },
+    {
+      "album": {
         "name": "Fantezi M\u00fczik",
         "url": "https://open.spotify.com/album/6bI6pxat8HAtwkQcXXEkge"
       },
@@ -15780,6 +15820,32 @@
       "duration_ms": 277866,
       "name": "Konichiwa",
       "url": "https://open.spotify.com/track/5qY5MMXsrlCmYj9X4qKqBX"
+    },
+    {
+      "album": {
+        "name": "L'Anima (COMA Remix)",
+        "url": "https://open.spotify.com/album/537pd30kxX7p2cdE1y0E0G"
+      },
+      "artists": [
+        {
+          "name": "GiGi Girls",
+          "url": "https://open.spotify.com/artist/2Ye4DtL7eIPpcDnlum0wXR"
+        },
+        {
+          "name": "COMA",
+          "url": "https://open.spotify.com/artist/5t9SPy7c5n665XZCoAuR52"
+        },
+        {
+          "name": "John Moods",
+          "url": "https://open.spotify.com/artist/49H7TP0j57PzefFWfHZGJb"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 269162,
+      "name": "L'Anima - COMA Remix",
+      "url": "https://open.spotify.com/track/2azltgOVPMrbCmFlGI0Zb9"
     },
     {
       "album": {
@@ -16118,7 +16184,7 @@
       ],
       "date_added": "2026-06-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 223660,
       "name": "Lemme Dance",
       "url": "https://open.spotify.com/track/5mw7Yu0K0iCAI3pIKxnZ9B"
@@ -17908,6 +17974,32 @@
       "duration_ms": 181550,
       "name": "Lucky Again",
       "url": "https://open.spotify.com/track/0n63xAny4NjxRNgKnboEp8"
+    },
+    {
+      "album": {
+        "name": "lucky2",
+        "url": "https://open.spotify.com/album/4TRz8ccRvu3wXia4wwgDUX"
+      },
+      "artists": [
+        {
+          "name": "Fcukers",
+          "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO"
+        },
+        {
+          "name": "Cassius",
+          "url": "https://open.spotify.com/artist/4sf3QZW8a3xZ14IGsOAzoy"
+        },
+        {
+          "name": "Uffie",
+          "url": "https://open.spotify.com/artist/2s6lxOYvvCvzpHtd3VyuMj"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185586,
+      "name": "lucky2",
+      "url": "https://open.spotify.com/track/2zljh354j3qDj79AUyLa1t"
     },
     {
       "album": {
@@ -20023,6 +20115,24 @@
     },
     {
       "album": {
+        "name": "Never Settle Down",
+        "url": "https://open.spotify.com/album/2wGCVjD2iVj0UZEIMEPPts"
+      },
+      "artists": [
+        {
+          "name": "Sono",
+          "url": "https://open.spotify.com/artist/7vBGVjjUKLWS8zLNSYwVVC"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208124,
+      "name": "Never Settle Down",
+      "url": "https://open.spotify.com/track/25k6yHkexjNRFOHgYRTWF8"
+    },
+    {
+      "album": {
         "name": "Hyperdrama",
         "url": "https://open.spotify.com/album/6ooBxhsOVedpX4zPTCyL86"
       },
@@ -21948,7 +22058,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 247106,
       "name": "Paris Worldwide",
       "url": "https://open.spotify.com/track/0ZKT7SvligG7WRzPSiYUjk"
@@ -22467,6 +22577,28 @@
     },
     {
       "album": {
+        "name": "Protein",
+        "url": "https://open.spotify.com/album/4874eoSV82BTGeda0UUy5P"
+      },
+      "artists": [
+        {
+          "name": "Tom Rasmussen",
+          "url": "https://open.spotify.com/artist/1FWk2wt5rW1viTKVsPd4Gf"
+        },
+        {
+          "name": "Alison Goldfrapp",
+          "url": "https://open.spotify.com/artist/72f5AR6hMeL3BwtcO7HqhS"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186520,
+      "name": "Protein",
+      "url": "https://open.spotify.com/track/15DH47DvvAN621LRKqUPPJ"
+    },
+    {
+      "album": {
         "name": "Pull Me Back",
         "url": "https://open.spotify.com/album/3xs74lOmX9CWx2ZC7nbEYC"
       },
@@ -22842,6 +22974,24 @@
       "duration_ms": 155019,
       "name": "Refresh",
       "url": "https://open.spotify.com/track/3vB73MV91lZgfHQ8DztNuC"
+    },
+    {
+      "album": {
+        "name": "Rekt (pt II)",
+        "url": "https://open.spotify.com/album/0KkWFqxwCP3ojP1cfEuFvH"
+      },
+      "artists": [
+        {
+          "name": "TEED",
+          "url": "https://open.spotify.com/artist/0g3NiCRhEv7M4SEDMrpItN"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 278219,
+      "name": "Rekt (pt II)",
+      "url": "https://open.spotify.com/track/4sD7fsY8PnlHr9UZPSltxI"
     },
     {
       "album": {
@@ -23266,6 +23416,24 @@
       "duration_ms": 206529,
       "name": "Round",
       "url": "https://open.spotify.com/track/7r1gaUJMOm7NPLOM7KUtSU"
+    },
+    {
+      "album": {
+        "name": "Rubber God",
+        "url": "https://open.spotify.com/album/2Pz3W4bA1tZRiVLeBESeZZ"
+      },
+      "artists": [
+        {
+          "name": "Everything Everything",
+          "url": "https://open.spotify.com/artist/1HOeqtP7tHkKNJNLzQ2tnr"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188933,
+      "name": "Rubber God",
+      "url": "https://open.spotify.com/track/3YaERDbtVuOOIl6LLTpbhi"
     },
     {
       "album": {
@@ -30026,7 +30194,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 178909,
       "name": "Until we die",
       "url": "https://open.spotify.com/track/5egIdSg0Kf5wSnUxjlcUzp"
@@ -32636,7 +32804,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 207533,
       "name": "Your Lovin'",
       "url": "https://open.spotify.com/track/1CzwbuxixZXvQjfvNqsK8d"

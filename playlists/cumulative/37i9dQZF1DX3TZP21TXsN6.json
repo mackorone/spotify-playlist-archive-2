@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-07-20",
-  "description": "Oomto, LV, CT & GREUYY en meer..",
+  "description": "Marous, Massin, Blacka, 247Loosey en meer..",
   "name": "Fresh Flows",
   "tracks": [
     {
@@ -400,7 +400,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 118977,
       "name": "22",
       "url": "https://open.spotify.com/track/7dpSwxaouKuhCTSrDf5gUh"
@@ -975,6 +975,24 @@
     },
     {
       "album": {
+        "name": "Afdoen",
+        "url": "https://open.spotify.com/album/5dKuqgjvQBOeH406y1RjcZ"
+      },
+      "artists": [
+        {
+          "name": "Gior",
+          "url": "https://open.spotify.com/artist/5cT3NUrkdYpSsAWLLlUaFA"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192004,
+      "name": "Afdoen",
+      "url": "https://open.spotify.com/track/7zPmWilVPrkBq9YlL15SEO"
+    },
+    {
+      "album": {
         "name": "Afstand",
         "url": "https://open.spotify.com/album/12KBnPtKOf1SJMx4aZ4N0Q"
       },
@@ -1026,7 +1044,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 152258,
       "name": "Afwezig",
       "url": "https://open.spotify.com/track/6mJiX3dm52aFehmZETIQ71"
@@ -1179,6 +1197,28 @@
     },
     {
       "album": {
+        "name": "Alles Op Mij",
+        "url": "https://open.spotify.com/album/2YwzvLhZPRYNmHX9bKdGvI"
+      },
+      "artists": [
+        {
+          "name": "Marou",
+          "url": "https://open.spotify.com/artist/787K0Q2xGqiAL0jcoo5kb5"
+        },
+        {
+          "name": "Massin",
+          "url": "https://open.spotify.com/artist/7g8HFGXym7WNVPMsuAINQE"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "Alles Op Mij",
+      "url": "https://open.spotify.com/track/4gJWdoFGZjYPCf566MzKRG"
+    },
+    {
+      "album": {
         "name": "Alo",
         "url": "https://open.spotify.com/album/7gvJTfD0bqq6h9ziaze3tO"
       },
@@ -1282,7 +1322,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 148453,
       "name": "Ambtenaar",
       "url": "https://open.spotify.com/track/2L4Wvkk9gwX6zpXtFr0jSx"
@@ -2120,7 +2160,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 125000,
       "name": "Beat It",
       "url": "https://open.spotify.com/track/12c8pPj9vT5yxpFVJsxdG9"
@@ -2338,6 +2378,28 @@
       "duration_ms": 148333,
       "name": "Beverly",
       "url": "https://open.spotify.com/track/7ascVFvbcbSH0kFwNUBglZ"
+    },
+    {
+      "album": {
+        "name": "Bewaren",
+        "url": "https://open.spotify.com/album/7EIXdfvaTgTisLLHx6Cmal"
+      },
+      "artists": [
+        {
+          "name": "JG",
+          "url": "https://open.spotify.com/artist/3bri9jcTp6y3kd87PTnbW4"
+        },
+        {
+          "name": "M&n Pro",
+          "url": "https://open.spotify.com/artist/13qKpK0ZU4XuJJTuoSXASK"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162500,
+      "name": "Bewaren",
+      "url": "https://open.spotify.com/track/7ER2AONhxEVMFrxDUfM7sj"
     },
     {
       "album": {
@@ -3334,7 +3396,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 134400,
       "name": "Charlie Kirk",
       "url": "https://open.spotify.com/track/1cE1AiWINLYfrSUA97u0Al"
@@ -3484,6 +3546,24 @@
       "duration_ms": 128695,
       "name": "COCKTAIL",
       "url": "https://open.spotify.com/track/0YcSO16l8VaOvRTBKd7TuW"
+    },
+    {
+      "album": {
+        "name": "Come My Way",
+        "url": "https://open.spotify.com/album/4UiQoIU2GB5RptD6HjJHA5"
+      },
+      "artists": [
+        {
+          "name": "Rocher",
+          "url": "https://open.spotify.com/artist/2gVPi9fTLuumDLlkRn2G5j"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120454,
+      "name": "Come My Way",
+      "url": "https://open.spotify.com/track/67l21XdKkQNgK5XrnUsTkq"
     },
     {
       "album": {
@@ -4759,6 +4839,28 @@
     },
     {
       "album": {
+        "name": "Eindeloze Rit",
+        "url": "https://open.spotify.com/album/7iMrPi8RqFcDmmdrc41Bwn"
+      },
+      "artists": [
+        {
+          "name": "esbey",
+          "url": "https://open.spotify.com/artist/5Ft2PhqpTz2TjRKu59CHIf"
+        },
+        {
+          "name": "JOJO AIR",
+          "url": "https://open.spotify.com/artist/6cA3ifwf6ueJ87ecdDPMOF"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157885,
+      "name": "Eindeloze Rit",
+      "url": "https://open.spotify.com/track/1dV15bNQ5e8w8GxYRTXQRK"
+    },
+    {
+      "album": {
         "name": "Eindhalte",
         "url": "https://open.spotify.com/album/2d8t72juAMxL3GT3p0cxWN"
       },
@@ -5782,7 +5884,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 131737,
       "name": "Geen Probleem",
       "url": "https://open.spotify.com/track/4aaBD6KF5ZoPNMf9QnHUBt"
@@ -6616,6 +6718,24 @@
       "duration_ms": 235200,
       "name": "Hart Ligt",
       "url": "https://open.spotify.com/track/4Sax88ogIOBA9ytqxqLIaH"
+    },
+    {
+      "album": {
+        "name": "Hartpijn!",
+        "url": "https://open.spotify.com/album/2m1PFrP4MzFKQFEkPbXnQO"
+      },
+      "artists": [
+        {
+          "name": "Blacka",
+          "url": "https://open.spotify.com/artist/30pd29wLmBULRRp7k5yIxW"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179154,
+      "name": "Hartpijn!",
+      "url": "https://open.spotify.com/track/5d1JAvhviqnD1MuSZpbHdz"
     },
     {
       "album": {
@@ -7508,7 +7628,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 152869,
       "name": "Ik Wens",
       "url": "https://open.spotify.com/track/5nZe9LTAPKzrSxrBkdj5W1"
@@ -8568,7 +8688,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 183829,
       "name": "krokodillentranen",
       "url": "https://open.spotify.com/track/3pVaCqMrxdDS4dph15lK7i"
@@ -9538,7 +9658,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 112483,
       "name": "LOOP ALTIJD DE MOEILIJKE WEG",
       "url": "https://open.spotify.com/track/1hEpyUMwJEkPePdGyjRAWa"
@@ -9874,7 +9994,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 115369,
       "name": "Makkie",
       "url": "https://open.spotify.com/track/5Tj2SjmEqtqw2SzWlfDiWO"
@@ -10046,6 +10166,24 @@
       "duration_ms": 173076,
       "name": "Marbella",
       "url": "https://open.spotify.com/track/1tJTmiK5BWSlcwvleKFHUD"
+    },
+    {
+      "album": {
+        "name": "Martin & Gina",
+        "url": "https://open.spotify.com/album/2gL3GGEWv4jH8g3Kti3SR5"
+      },
+      "artists": [
+        {
+          "name": "247Loosey",
+          "url": "https://open.spotify.com/artist/6uaH5YMYW84lVDWbBFWk2x"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145714,
+      "name": "Martin & Gina",
+      "url": "https://open.spotify.com/track/35vFoxgHpaHegdcH314bwp"
     },
     {
       "album": {
@@ -11062,6 +11200,40 @@
     {
       "album": {
         "name": "Motherland",
+        "url": "https://open.spotify.com/album/07S769imNCaysxKxf5CXNH"
+      },
+      "artists": [
+        {
+          "name": "W19",
+          "url": "https://open.spotify.com/artist/5016jZ4DoKPDuKy5xZyUpU"
+        },
+        {
+          "name": "Devo again",
+          "url": "https://open.spotify.com/artist/1IeuC3gQosGED5Nkaf4vIa"
+        },
+        {
+          "name": "P2B",
+          "url": "https://open.spotify.com/artist/5aMdqV8y8PivfptBRgQMdQ"
+        },
+        {
+          "name": "Gina",
+          "url": "https://open.spotify.com/artist/0Uk9zTPdKWZxctyvybqRkI"
+        },
+        {
+          "name": "Ja\u00efr",
+          "url": "https://open.spotify.com/artist/6vG755giuevRw6BkA3ZQLB"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214153,
+      "name": "Motherland",
+      "url": "https://open.spotify.com/track/228wLzbDBDvFpkCN0oszTL"
+    },
+    {
+      "album": {
+        "name": "Motherland",
         "url": "https://open.spotify.com/album/7MB0IZluX85gbyfVTiF9JJ"
       },
       "artists": [
@@ -11717,6 +11889,24 @@
     },
     {
       "album": {
+        "name": "Niet Inkakken",
+        "url": "https://open.spotify.com/album/0SLSPdAghbRIFv19aF1ffl"
+      },
+      "artists": [
+        {
+          "name": "PN",
+          "url": "https://open.spotify.com/artist/2R3ccmRzKs416pa2YAUYc1"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183000,
+      "name": "Niet Inkakken",
+      "url": "https://open.spotify.com/track/510DjZ7WQqlAbccOH22nQ2"
+    },
+    {
+      "album": {
         "name": "B-Elftal",
         "url": "https://open.spotify.com/album/0dmQxkArc75K2N9lwn573i"
       },
@@ -11750,7 +11940,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 136745,
       "name": "Niet Mijn Soort",
       "url": "https://open.spotify.com/track/42PhGBPlWzrQYrqERhzuGW"
@@ -12060,7 +12250,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 174096,
       "name": "Noach",
       "url": "https://open.spotify.com/track/2hNyQCSvN2dm9dwbZN5CP8"
@@ -12645,6 +12835,24 @@
     },
     {
       "album": {
+        "name": "ONZE LIEFDE",
+        "url": "https://open.spotify.com/album/17dplGtA05O2bQVpfUfjMH"
+      },
+      "artists": [
+        {
+          "name": "Gregossan",
+          "url": "https://open.spotify.com/artist/0p2nWJAXVkj0IkhGiTcPdC"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157440,
+      "name": "ONZE LIEFDE",
+      "url": "https://open.spotify.com/track/6vdgVaCdWNMJYwouS6c4si"
+    },
+    {
+      "album": {
         "name": "OOGCONTACT",
         "url": "https://open.spotify.com/album/5PxzeJOcmSkALYrbGwUSoB"
       },
@@ -12962,7 +13170,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 118098,
       "name": "PATSERS & PRINCESSEN",
       "url": "https://open.spotify.com/track/2FSS6xRAXB2WaFZIGflaWW"
@@ -13126,7 +13334,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 152877,
       "name": "Pieter",
       "url": "https://open.spotify.com/track/4qCdrtC95a0yDvB2hgC8pa"
@@ -13206,6 +13414,24 @@
       "duration_ms": 233325,
       "name": "PINAS STICK UP KID",
       "url": "https://open.spotify.com/track/3o8IzTF31dkmoG1TCr1QTG"
+    },
+    {
+      "album": {
+        "name": "Plastic",
+        "url": "https://open.spotify.com/album/696eYRb2hbxPLYSj4W1rr0"
+      },
+      "artists": [
+        {
+          "name": "Skiezo",
+          "url": "https://open.spotify.com/artist/5VL1Dsii72aph9qChrkuJC"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135384,
+      "name": "Plastic",
+      "url": "https://open.spotify.com/track/7ody4tMobS5MEAaQqb9uK0"
     },
     {
       "album": {
@@ -13540,7 +13766,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 144578,
       "name": "Pure Shit",
       "url": "https://open.spotify.com/track/1Pmr5ftIDePBmxvmtiJC5a"
@@ -13646,7 +13872,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 151719,
       "name": "Radiozenders",
       "url": "https://open.spotify.com/track/2CcasxxpPWrxTDiUc6R6ln"
@@ -13969,6 +14195,24 @@
     },
     {
       "album": {
+        "name": "Risico`s",
+        "url": "https://open.spotify.com/album/6X9cyveAhtYDgord9U3glt"
+      },
+      "artists": [
+        {
+          "name": "KLEPPER",
+          "url": "https://open.spotify.com/artist/76iMU8XC2lppYq8q05j8I6"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154920,
+      "name": "Risico`s",
+      "url": "https://open.spotify.com/track/7KkJ9DdRsDHRisUplHfpVC"
+    },
+    {
+      "album": {
         "name": "Robin van Persie",
         "url": "https://open.spotify.com/album/1l4PTuHMIrTSDgHShraGk5"
       },
@@ -14104,6 +14348,28 @@
       "duration_ms": 123428,
       "name": "Sandals",
       "url": "https://open.spotify.com/track/0bcxJ7lBtPLC7sDjYUlcRi"
+    },
+    {
+      "album": {
+        "name": "Schade",
+        "url": "https://open.spotify.com/album/7Ei2QFNI0q5Lf7Xkh0SLZZ"
+      },
+      "artists": [
+        {
+          "name": "Bailey KBC",
+          "url": "https://open.spotify.com/artist/3Cf9anMB3CrNzdcOgeLVC4"
+        },
+        {
+          "name": "Omachh",
+          "url": "https://open.spotify.com/artist/3aOOX1imR5rxI4Gx7BiPbK"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128543,
+      "name": "Schade",
+      "url": "https://open.spotify.com/track/4Q5ac1XjRg3SLcOGx2hEmx"
     },
     {
       "album": {
@@ -14602,7 +14868,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 240000,
       "name": "SO BIG",
       "url": "https://open.spotify.com/track/5WNLq4A4aZZgVm3UEhs6r2"
@@ -16270,7 +16536,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 187313,
       "name": "Uniform 2 (feat. Faberyayo)",
       "url": "https://open.spotify.com/track/5SH6KLgYhebyUeAzLhLUqo"
@@ -16335,6 +16601,28 @@
     },
     {
       "album": {
+        "name": "Van De Bodem",
+        "url": "https://open.spotify.com/album/0zSEm9iDNnw3OJjbzyJtEE"
+      },
+      "artists": [
+        {
+          "name": "Jama MW",
+          "url": "https://open.spotify.com/artist/6NaZ5cHB2rJbBB2NU3T9VX"
+        },
+        {
+          "name": "Jea",
+          "url": "https://open.spotify.com/artist/5or8yHJVELOiVcb4FaraKJ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164210,
+      "name": "Van De Bodem",
+      "url": "https://open.spotify.com/track/13YdyAxnibTrNPgSG8sh2Z"
+    },
+    {
+      "album": {
         "name": "Citroen",
         "url": "https://open.spotify.com/album/2UO6dfhdgb9LdowdL4Ir6N"
       },
@@ -16346,7 +16634,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 173493,
       "name": "Vegen uit de pan",
       "url": "https://open.spotify.com/track/4K9FsIjcEyTTuXSJrbC8Mp"
@@ -17280,7 +17568,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 128000,
       "name": "Wereld Groter Dan Europa",
       "url": "https://open.spotify.com/track/1IbatAITVLonvFy0K0PQVV"
@@ -18022,7 +18310,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 183050,
       "name": "Zij Wil Dansen",
       "url": "https://open.spotify.com/track/4XwGIfp7A6v2Vz0Ow3FdyA"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO034BCF.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,429 likes - 31 songs - 3 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,430 likes - 31 songs - 3 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,4 +40,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO034BCF.md) - [plain]
 | 30 | [Symphony No\. 8 in G Major, Op\. 88, B\. 163: I\. Allegro con brio](https://open.spotify.com/track/3Xg6nZtQsjamXL7vDrdNMl) | [Antonín Dvořák](https://open.spotify.com/artist/6n7nd5iceYpXVwcx8VPpxF), [Los Angeles Philharmonic](https://open.spotify.com/artist/6yeL5iw4hXNZtd8T7FOoFU), [Gustavo Dudamel](https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY) | [Dvořák: Symphonies Nos\. 7\-9](https://open.spotify.com/album/6b7rzLJNjDot2WLtTyFQwt) | 9:51 |
 | 31 | [Symphony No\. 7 in D Minor, Op\. 70, B\. 141: III\. Scherzo\. Vivace](https://open.spotify.com/track/5SNUNIE3AsANf6wBF4gcmg) | [Antonín Dvořák](https://open.spotify.com/artist/6n7nd5iceYpXVwcx8VPpxF), [Los Angeles Philharmonic](https://open.spotify.com/artist/6yeL5iw4hXNZtd8T7FOoFU), [Gustavo Dudamel](https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY) | [Dvořák: Symphonies Nos\. 7\-9](https://open.spotify.com/album/6b7rzLJNjDot2WLtTyFQwt) | 7:34 |
 
-Snapshot ID: `awy8gAAAAAC0LJ9kVOeAGR2ytcICtPaC`
+Snapshot ID: `aw4OAAAAAABgS3D6dTYaiz/rTK4ZC75i`

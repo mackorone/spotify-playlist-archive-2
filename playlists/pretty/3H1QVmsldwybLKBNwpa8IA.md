@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/3H1QVmsldwybLKBNwpa8IA.md) - [plain]
 
 ### [christmas songs 2026 🎄holiday music](https://open.spotify.com/playlist/3H1QVmsldwybLKBNwpa8IA)
 
-> All I Want For Christmas Is...this playlist! Listen to your fav holiday classics here.
+> All I Want For Christmas Is...this playlist! Listen to your fav holiday classics here\.  <a href="https://shop.sonymusic.ca/collections/holiday">Shop Here!</a>
 
-[Filtr Canada	](https://open.spotify.com/user/filtr.ca) - 35,313 likes - 178 songs - 9 hr 33 min
+[Filtr Canada	](https://open.spotify.com/user/filtr.ca) - 35,480 likes - 178 songs - 9 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -187,4 +187,4 @@ pretty - [cumulative](/playlists/cumulative/3H1QVmsldwybLKBNwpa8IA.md) - [plain]
 | 177 | [Christmas Kisses](https://open.spotify.com/track/65C5qFME49TCZPN3HFo0O3) | [Meghan Patrick](https://open.spotify.com/artist/5bQxLohAAiOat0EMYuHjzJ), [Mitchell Tenpenny](https://open.spotify.com/artist/1p6CdzJRoicjRcSdWoB9Qc) | [Best Part of Christmas](https://open.spotify.com/album/2zrrVLiRfaN0JolzhjF9qh) | 3:17 |
 | 178 | [With or Without Snow](https://open.spotify.com/track/5VWS9ZodFhonOzebqUsmlR) | [Caity Gyorgy](https://open.spotify.com/artist/7MCpoKftSxsTCS8UBu1GFa), [Mark Limacher](https://open.spotify.com/artist/2FyolspKay4voViiywFNFs) | [With or Without Snow](https://open.spotify.com/album/3RdAu5tVKAVZjPylF6CRUv) | 2:58 |
 
-Snapshot ID: `AAAFfkxImixjz89ME/NGkmKN/HmI9VIP`
+Snapshot ID: `AAAFf0bNgKP5a17epCP/u6blSkblDtJ8`

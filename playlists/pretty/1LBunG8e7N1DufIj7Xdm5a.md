@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 288 likes - 5,598 songs - 13 day 1 hr 9 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 288 likes - 5,600 songs - 13 day 1 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5606,5 +5606,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5596 | [Wine Sound](https://open.spotify.com/track/3yoAVng4IzQXjo8ZRuxm6t) | [WINE SOUND](https://open.spotify.com/artist/1BA0Y1sowD4bze4nVOhlVk) | [Wine Sound](https://open.spotify.com/album/0D2iL8L6DCSRmFdAAq4L8M) | 2:45 |
 | 5597 | [Run For Your Life](https://open.spotify.com/track/18EwDzxsmKfHA1xs4bZNWC) | [Barrel Smoke](https://open.spotify.com/artist/79SgkUb8r8C6sLwvSJs8xG) | [Run For Your Life](https://open.spotify.com/album/1cZrhJFjHlKEIfWbBQJ5oW) | 3:48 |
 | 5598 | [Gimme Brains](https://open.spotify.com/track/0cakAafcP75ffXnF2PFsVa) | [Bratmobile](https://open.spotify.com/artist/3GTaO7e3uPaG0SJR7Hxy8L) | [Ladies, Women and Girls](https://open.spotify.com/album/29E1FezjXN4fitk4GE3eCq) | 2:16 |
+| 5599 | [Christmas at Mariah's](https://open.spotify.com/track/3jGersy1ZaGwueuf6m7l3j) | [DJAR3K](https://open.spotify.com/artist/5ALUe1gls6ACDZjlmpFRo8) | [Christmas free\. The message of peace to the world](https://open.spotify.com/album/6aLzUz56xxEcM0rZH1TrRg) | 2:32 |
+| 5600 | [Caught In The Fire](https://open.spotify.com/track/1wZTA7r6Vh9paSdQF1KNvg) | [Dance Commander](https://open.spotify.com/artist/6FV1UNy1YQ5dCZWgtv6LEl) | [Caught In The Fire](https://open.spotify.com/album/3ovBPaAaRZZHVZ1SSHP2t5) | 3:20 |
 
-Snapshot ID: `AAALMjWfsD450RAG+1yJuYaLlsC2rPa5`
+Snapshot ID: `AAALNLg/U8MBDaYrq7ZHQrlUKDFfDqUp`

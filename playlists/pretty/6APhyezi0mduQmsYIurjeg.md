@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6APhyezi0mduQmsYIurjeg.md) - [plain]
 
 > Submit your song: https:&\#x2F;&\#x2F;dailyplaylists.com&\#x2F;playlists&\#x2F;6APhyezi0mduQmsYIurjeg
 
-[RADIO PLUG PRO](https://open.spotify.com/user/31j62y3lgk2wiycoov2nuie5hp3e) - 1,281 likes - 650 songs - 1 day 15 hr 23 min
+[RADIO PLUG PRO](https://open.spotify.com/user/31j62y3lgk2wiycoov2nuie5hp3e) - 1,281 likes - 654 songs - 1 day 15 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -658,5 +658,9 @@ pretty - [cumulative](/playlists/cumulative/6APhyezi0mduQmsYIurjeg.md) - [plain]
 | 648 | [2006](https://open.spotify.com/track/3Sxko84nHVm1FHA0wHuXig) | [Carlos Diem](https://open.spotify.com/artist/52eCukmvzQTZ45VpgpEfNP) | [2006](https://open.spotify.com/album/3nQuESzI46J1FnV1j5b0Oq) | 3:10 |
 | 649 | [2006](https://open.spotify.com/track/3Sxko84nHVm1FHA0wHuXig) | [Carlos Diem](https://open.spotify.com/artist/52eCukmvzQTZ45VpgpEfNP) | [2006](https://open.spotify.com/album/3nQuESzI46J1FnV1j5b0Oq) | 3:10 |
 | 650 | [playing god \- spanish acoustic cover](https://open.spotify.com/track/3HktUewEjgTD7JSG4BHbBU) | [Blanca O](https://open.spotify.com/artist/2iR8lMNlhkCx6s86sSJUb5) | [playing god \(spanish acoustic cover\)](https://open.spotify.com/album/3zPHe6DiSgA0y5fxt9spB9) | 3:04 |
+| 651 | [Hermit](https://open.spotify.com/track/749UoTdVvZbsYs5taXd7lc) | [David A\. Blaze](https://open.spotify.com/artist/5NuPQyuqzgzMa3Ga4zM1g4) | [Hermit](https://open.spotify.com/album/4No9ottvng1dl1CgoJMUMl) | 3:30 |
+| 652 | [Triste Señal](https://open.spotify.com/track/1JoEJgeDlUi6GjTrkS0xDa) | [Soporte 68](https://open.spotify.com/artist/7o3krkEDErKnl4s0D7JpSJ) | [Tras las Vías](https://open.spotify.com/album/2hQ1snLP14MEsk32QQXEA6) | 3:22 |
+| 653 | [Then I Looked At You \(Tír na nÓg\)](https://open.spotify.com/track/0tEQmp7WJpC3Ry6F5HUZnY) | [Ty McElroy](https://open.spotify.com/artist/4Gf1eXHCYpPISY8tYCHzI9), [Grant Nesmith](https://open.spotify.com/artist/4wetEkSdgGinGlReTyLCzG) | [Then I Looked At You \(Tír na nÓg\)](https://open.spotify.com/album/5g0iHEhyTDmn14QCu7KuPE) | 3:52 |
+| 654 | [13 Years \(Thank You For The Past\)](https://open.spotify.com/track/6qENecMTTT9m6eXYeeibdd) | [Moes Planet Music](https://open.spotify.com/artist/4PjFysWgJziFXOkADrM7KA) | [13 Years \(Thank You For The Past\)](https://open.spotify.com/album/30Bb19NyX6RlpqPmYqPhsm) | 4:13 |
 
-Snapshot ID: `AAADIAws1kz5NcDuZt4U0U0ZzokAsniU`
+Snapshot ID: `AAADJPwqI3piC1AZV/DoGZObulgXY/Ly`

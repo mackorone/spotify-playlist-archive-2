@@ -4,7 +4,7 @@
 
 > A new world of alternative noise\. Cover: Snõõper
 
-321 songs - 17 hr 46 min
+323 songs - 17 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -18,7 +18,7 @@
 | [Adore](https://open.spotify.com/track/3o2HsnIllbCX9zexne2UMV) | [ENOLA](https://open.spotify.com/artist/0JwAxa5LS26N0e6wEedRnB) | [Nothing Lasts Forever](https://open.spotify.com/album/6JrQW1Fh2Kid92f7hJFdgJ) | 3:43 | 2026-07-23 | 2026-08-14 |
 | [Advent](https://open.spotify.com/track/4wwIHkbzhbFldUz420aDDY) | [G.U.N](https://open.spotify.com/artist/1isYB1JfzwRLNg0SkXHH1U), [Megan Joy](https://open.spotify.com/artist/1kwj0sY4n6bPlKcHTm39Cj) | [To Heaven, From Hollywood](https://open.spotify.com/album/4D2S3rrJFLT47lJjUHEzdc) | 3:05 | 2025-10-23 | 2026-03-13 |
 | [AIN'T DYING FOR THE COUNTRY](https://open.spotify.com/track/7xaL8AqkHrwxVljVZXML6a) | [h3nce](https://open.spotify.com/artist/2NII5V3cxjPuP5cg6UK7Ob) | [AIN'T DYING FOR THE COUNTRY](https://open.spotify.com/album/25Sf4dG49tYXgp1sicDoL4) | 1:50 | 2026-05-21 | 2026-07-17 |
-| [Alarm Bell](https://open.spotify.com/track/6l7UWZ3Gt3bDl1KGAXFiyW) | [Shock Corridor](https://open.spotify.com/artist/0JT08KMWRxr4z0J8sUp7Em) | [Shock Corridor](https://open.spotify.com/album/17gMcCILR3WdtxduhoSn98) | 5:30 | 2026-08-13 |  |
+| [Alarm Bell](https://open.spotify.com/track/6l7UWZ3Gt3bDl1KGAXFiyW) | [Shock Corridor](https://open.spotify.com/artist/0JT08KMWRxr4z0J8sUp7Em) | [Shock Corridor](https://open.spotify.com/album/17gMcCILR3WdtxduhoSn98) | 5:30 | 2026-08-13 | 2026-12-03 |
 | [All My Friends \(Are Making Love\)](https://open.spotify.com/track/3bqomlTrrQSWJ8C8V4zVsO) | [Special Guest](https://open.spotify.com/artist/4WPcB3czUtzQ2QT1MAikKu) | [All My Friends \(Are Making Love\)](https://open.spotify.com/album/5AFC0orAeXSH2FdKwNecJs) | 2:54 | 2026-11-05 |  |
 | [Alogia](https://open.spotify.com/track/6MM1dTKvqvaaUfoMIFqJ1J) | [Gilla Band](https://open.spotify.com/artist/7IdPmzvB3PugXieZE9vS4S) | [Alogia](https://open.spotify.com/album/58TF0bXpganBLiPrTz8Xl8) | 3:24 | 2026-09-10 |  |
 | [Ambulance!](https://open.spotify.com/track/3RCuSsrITvgcEFx35Dkx4j) | [Shock Corridor](https://open.spotify.com/artist/0JT08KMWRxr4z0J8sUp7Em) | [Ambulance!](https://open.spotify.com/album/6pO6ipcfEtTFGMRd8ibsJt) | 3:39 | 2026-07-16 | 2026-08-14 |
@@ -209,6 +209,7 @@
 | [Out in the Cold](https://open.spotify.com/track/2C6F59QTIWhaSseXYh98HT) | [Bennetts Grove](https://open.spotify.com/artist/4LLUP13hqBwDZJqDse7UbA) | [Out in the Cold](https://open.spotify.com/album/0yw2HPjvofIC090IOFx28b) | 4:36 | 2026-04-09 | 2026-07-17 |
 | [Outside](https://open.spotify.com/track/2Jlb8RDEDuObHS224aQOIo) | [Mac The Knife](https://open.spotify.com/artist/3EH6Un3g3K7KwvfOVygIMb) | [Outside](https://open.spotify.com/album/3jjnX7SGyab9IkMFonKuDk) | 2:59 | 2026-09-03 |  |
 | [Parasite](https://open.spotify.com/track/6JIh5QYBFfoaRQkYvpnkvH) | [Big Modern](https://open.spotify.com/artist/6YqLPGpAOXTBVndsTaQXxp) | [Parasite](https://open.spotify.com/album/50MUt4o2af60ChoEniSgfB) | 2:27 | 2025-10-23 | 2026-03-27 |
+| [Pelicans](https://open.spotify.com/track/6Hej8F0N1mwjD91mqH0cUt) | [Special Features](https://open.spotify.com/artist/0GYif3C9g5VGcpv2PHnWWT), [Charlotte Meade](https://open.spotify.com/artist/34YDoBYDwPJFGQ0KM7ix6B) | [Pelicans](https://open.spotify.com/album/3PKUrWrSwQCcV4pBBBG1e0) | 3:51 | 2026-12-03 |  |
 | [Penny Drop](https://open.spotify.com/track/32GjuqtqII6OOUIzPYbrfs) | [studio20](https://open.spotify.com/artist/2RLTzU6T70BdbKDd7Fcata) | [Penny Drop](https://open.spotify.com/album/6GlTwfD72bVGcDYyG4Jyv9) | 2:12 | 2026-10-08 |  |
 | [Perla](https://open.spotify.com/track/3AS7Y4Oh1tgy8x7w3C35Dm) | [Cherry Chola](https://open.spotify.com/artist/6NXpBkPBwe9xbTHSwOuquz), [Chico Sonido](https://open.spotify.com/artist/6ERvvCWVTxrN4VRhnBktTS) | [Perla](https://open.spotify.com/album/7nLDUciyhxmS4Mk7QVcSCj) | 3:04 | 2026-08-13 | 2026-10-23 |
 | [Pieces](https://open.spotify.com/track/3sNJK6XOSqwnKZKXKXXBtK) | [Robber Robber](https://open.spotify.com/artist/7kXZ3iTr0blml9QgUdfwGM) | [Pieces](https://open.spotify.com/album/65Eocfc9lOiXl4WmPPFUrp) | 4:12 | 2026-03-12 | 2026-07-17 |
@@ -221,7 +222,7 @@
 | [Ponzi](https://open.spotify.com/track/54oTZtcIgSCA7grkVTxk1L) | [Delivery](https://open.spotify.com/artist/44qDh9SR4FYA9V1yb7Amig) | [Ponzi](https://open.spotify.com/album/0MKPkkwSioCaAOo5qaNfRw) | 4:15 | 2026-11-19 |  |
 | [Pose](https://open.spotify.com/track/1EEZ2F8L9dwVhWIgRtRsp2) | [Blush](https://open.spotify.com/artist/3KUgWcAo6tBZwJPGMpgn1F) | [Pose](https://open.spotify.com/album/4dnXR7WoTbMXPs8vt03NkY) | 3:22 | 2026-07-30 | 2026-10-09 |
 | [Pray To That](https://open.spotify.com/track/00FPHiKX0CAJ767v58xmhO) | [Fat Dog](https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe) | [Pray To That](https://open.spotify.com/album/3qczr2RYA7bpl3ABKpUgXo) | 3:06 | 2025-10-23 | 2026-02-21 |
-| [Product of Profit \(P.O.P\)](https://open.spotify.com/track/5UC5TYNozc9cqm0zSrLNTf) | [daine](https://open.spotify.com/artist/4lyCoxLN0aW7nJy5rec0tG) | [Product of Profit \(P.O.P\)](https://open.spotify.com/album/4nesad7XJjFFoQc0FhZF0C) | 3:29 | 2026-09-10 |  |
+| [Product of Profit \(P.O.P\)](https://open.spotify.com/track/5UC5TYNozc9cqm0zSrLNTf) | [daine](https://open.spotify.com/artist/4lyCoxLN0aW7nJy5rec0tG) | [Product of Profit \(P.O.P\)](https://open.spotify.com/album/4nesad7XJjFFoQc0FhZF0C) | 3:29 | 2026-09-10 | 2026-12-03 |
 | [Punching Up](https://open.spotify.com/track/32Xt9yW9HLdMTtUpMooCr0) | [Garage Sale](https://open.spotify.com/artist/5mKieFMfRUdzfTKG1FtOXu) | [Punching Up](https://open.spotify.com/album/46URcwbxXPLxI6ATPCHnBt) | 3:23 | 2025-10-23 | 2026-01-15 |
 | [Punish](https://open.spotify.com/track/4o4QEtyFluglGxzRG114We) | [The Engine](https://open.spotify.com/artist/5i3cjWes0xYvWVPH6R2Fah) | [Punish / Years of Carnival](https://open.spotify.com/album/367LnvzdH5f3SXfq3EFBBF) | 4:00 | 2026-07-02 | 2026-08-21 |
 | [Puppet \- Taken From Peaky Blinders: The Immortal Man \(Soundtrack from the Netflix Film\)](https://open.spotify.com/track/7dtX124bngqv8RPPccWYUC) | [Grian Chatten](https://open.spotify.com/artist/6XyAI3jtlsss5mJjAAJXzE), [Antony Genn](https://open.spotify.com/artist/0havfeAeChSqpSggNGyysW), [Martin Slattery](https://open.spotify.com/artist/6t3PJIhjCRRJ1SH1O3zbLp), [The Immortal Man](https://open.spotify.com/artist/30m2gfOVcyLAAcSW8JZpFs) | [Puppet \- Taken From Peaky Blinders: The Immortal Man \(Soundtrack from the Netflix Film\)](https://open.spotify.com/album/6Ear3FNXxaxeTUqTinbPRD) | 4:26 | 2026-02-19 | 2026-05-15 |
@@ -305,6 +306,7 @@
 | [Tongue](https://open.spotify.com/track/1XzQ57ONjIpRYB878VuGnF) | [Fontaines D.C.](https://open.spotify.com/artist/3SXwqSqAoBz9WCI9PDQzY6) | [Tongue](https://open.spotify.com/album/1jX87XzSqfV3GJVA2v8csw) | 3:13 | 2026-10-01 |  |
 | [tough luck](https://open.spotify.com/track/2tzM3oS9IyfDzSCIgzT31M) | [Faerybabyy](https://open.spotify.com/artist/2jp9e4qVPGoS2X2fyNy9id) | [tough luck](https://open.spotify.com/album/6AfNejrkObB7aCHssKIM0j) | 1:31 | 2026-07-16 |  |
 | [Toyota Camry](https://open.spotify.com/track/7xAgpLgXL0Hi1q2pW48zNa) | [Radio Free Alice](https://open.spotify.com/artist/4cCA6V2DRIDqeYDyGIcEoj) | [Toyota Camry](https://open.spotify.com/album/1iabNMrVo9EZjQdWvJkwHB) | 3:10 | 2025-10-23 | 2025-11-14 |
+| [Track 1](https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA) | [DIVEBAR YOUTH](https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT) | [Echo Chamber \(Deluxe\)](https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK) | 0:00 | 2026-12-03 |  |
 | [Trickle Down](https://open.spotify.com/track/371ba2eszCmnxTSzAbkyg4) | [SPRINTS](https://open.spotify.com/artist/27nD8P491xX8UzG3j01eIY) | [Trickle Down](https://open.spotify.com/album/2dQKcjHdSTqW7lN9oM45yr) | 2:47 | 2026-03-05 | 2026-09-04 |
 | [Trillions](https://open.spotify.com/track/4FZA8C75s6Zm1Tqj71ej3M) | [DIIV](https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd) | [Trillions](https://open.spotify.com/album/3kiUaXYBALEztZZ6ujxKGw) | 3:00 | 2026-10-01 |  |
 | [u should'nt b here](https://open.spotify.com/track/1bU7v5kGBrFWSlrJxmbJIP) | [The world is against you](https://open.spotify.com/artist/5jsUB6RwIhNXHZMUGskMpz), [king hit](https://open.spotify.com/artist/0DmOFLuNPdYcTFMsbcontO) | [u shouldn't b here](https://open.spotify.com/album/2yxQObV1Ou9Ypt5iLpB79y) | 4:12 | 2026-11-26 |  |

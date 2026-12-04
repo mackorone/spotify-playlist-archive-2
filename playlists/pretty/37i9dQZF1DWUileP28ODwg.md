@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUileP28ODwg.md) - [plain]
 
 > Tune in here for new and current hits in Contemporary Christian music! Cover:  Brandon Lake
 
-[Spotify](https://open.spotify.com/user/spotify) - 457,466 likes - 80 songs - 4 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 457,547 likes - 80 songs - 4 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUileP28ODwg.md) - [plain]
 | 48 | [Lean In](https://open.spotify.com/track/6FEoJFSGPLBw03T0SJ7sF0) | [Abbie Gamboa](https://open.spotify.com/artist/4TJVQinD20ZEoJXSuV6IU5) | [Lean In](https://open.spotify.com/album/1FMrGozlbBfIZwUtf8pqQW) | 2:46 |
 | 49 | [Wake Up Sleeper](https://open.spotify.com/track/1gqHYvRQC849Q4xj1935yx) | [MercyMe](https://open.spotify.com/artist/6APm8EjxOHSYM5B4i3vT3q) | [Wake Up Sleeper](https://open.spotify.com/album/3eU9yS4x2wQMR5acqDtZLk) | 3:14 |
 | 50 | [tide](https://open.spotify.com/track/5cnpqXnGR6EvPbagw5HMiq) | [Jervis Campbell](https://open.spotify.com/artist/31Bh5G3Q9JzwqPpHDLIQtW) | [tide](https://open.spotify.com/album/2cNQa9pBlv6tU4iKc5Neam) | 2:52 |
-| 51 | [Runs In The Blood](https://open.spotify.com/track/0VRNfCYpbLDM2QJapqw9aC) | [Cochren & Co.](https://open.spotify.com/artist/50hkKRxo0g8Ck4JqlwoJr4) | [Runs In The Blood](https://open.spotify.com/album/2koZ327e01iwRUcOEzWd69) | 3:04 |
+| 51 | [Runs In The Blood](https://open.spotify.com/track/0VRNfCYpbLDM2QJapqw9aC) | [Cochren & Co.](https://open.spotify.com/artist/50hkKRxo0g8Ck4JqlwoJr4) | [Runs In The Blood](https://open.spotify.com/album/2koZ327e01iwRUcOEzWd69) | 3:05 |
 | 52 | [Vagabond](https://open.spotify.com/track/1Lw4wTss8VphIoRG9UmkdA) | [Alex Jude](https://open.spotify.com/artist/7aO4PyqL8ghobpK0yhtol6), [Drake White](https://open.spotify.com/artist/29ijED2bnnprp2TciAK1aO) | [Vagabond](https://open.spotify.com/album/2ReNvOLdpPB2En3yqEkN6E) | 3:55 |
 | 53 | [I Need You More](https://open.spotify.com/track/5jEt01ZrrgaCL1cM8fI8ER) | [Jim Brickman](https://open.spotify.com/artist/2NzWRNaaLByHyI3wpuec8P), [Kayley Bishop](https://open.spotify.com/artist/6T6PhZvVp4pb5rbnj1ygeQ) | [I Need You More](https://open.spotify.com/album/7I4lYPzLWIk21GKK9QDCRl) | 3:36 |
 | 54 | [There Is a God](https://open.spotify.com/track/7yRA2d7Cc6XjhfKNy95DBX) | [Tasha Layton](https://open.spotify.com/artist/3yCv2yloJueOb4Y3HEYgSq) | [There Is a God](https://open.spotify.com/album/6C6P0jtnKcWA45t2rfuDSt) | 3:45 |

@@ -2,9 +2,9 @@
 
 ### [+852 Rising](https://open.spotify.com/playlist/37i9dQZF1DX5JZ2TewQjUr)
 
-> 香港獨立樂隊及音樂人新浪潮集合晒喺度！記得聽真啲！Cover: KALAI 家麗
+> 香港獨立樂隊及音樂人新浪潮集合晒喺度！記得聽真啲！Cover: Mato
 
-1,786 songs - 4 day 4 hr 47 min
+1,789 songs - 4 day 4 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -885,7 +885,7 @@
 | [She's Not The One](https://open.spotify.com/track/3E7WLP6R6uNg3SIYCtMMan) | [Am.ok](https://open.spotify.com/artist/7sScZEc4lJXRPmrPWobyU6) | [She's Not The One](https://open.spotify.com/album/5FbRDNYH6mm2m6OOecnF6t) | 4:25 | 2023-09-07 | 2023-12-01 |
 | [shining star](https://open.spotify.com/track/6vPHRUbdk8footyUuDDBj2) | [Kudos Lam](https://open.spotify.com/artist/2HeMjjQtquPvkToAGftuS7) | [shining star](https://open.spotify.com/album/6oi5sKlz0WhAcv5HpjSmF7) | 3:05 | 2024-08-15 | 2024-12-13 |
 | [SHOTGUN](https://open.spotify.com/track/0wznQcXqhJhR7eX6hAfjLv) | [Potlim](https://open.spotify.com/artist/5uYT7MuoKJtXYjrjOfHTCm), [Lai Kei](https://open.spotify.com/artist/35T5iqhntCprz61MWcrgiB), [FreezLhy](https://open.spotify.com/artist/5LOJ11BmQxqHkx0Hilc4pz) | [SHOTGUN](https://open.spotify.com/album/4m7s8U7u5rA2cB36SgNGcm) | 2:52 | 2023-08-31 | 2023-12-01 |
-| [Shy Away](https://open.spotify.com/track/6si3gqiANd1aEuX6SclGTq) | [COPAK](https://open.spotify.com/artist/1sHepQ4XjdF9ReWrHFAQTo) | [Shy Away](https://open.spotify.com/album/60sV27UR1E0AQsEcPAGXxV) | 4:05 | 2026-06-11 |  |
+| [Shy Away](https://open.spotify.com/track/6si3gqiANd1aEuX6SclGTq) | [COPAK](https://open.spotify.com/artist/1sHepQ4XjdF9ReWrHFAQTo) | [Shy Away](https://open.spotify.com/album/60sV27UR1E0AQsEcPAGXxV) | 4:05 | 2026-06-11 | 2026-12-03 |
 | [Sick And Tired](https://open.spotify.com/track/2Df1Lx1Ahk7G9eTGlEVCxg) | [Lewsz](https://open.spotify.com/artist/2ZMYwxzLbeJ8yXwZQNXypy) | [Sick And Tired](https://open.spotify.com/album/6mO84EaybYVN9XlkSHPQOb) | 2:59 | 2022-10-20 | 2023-03-18 |
 | [Sight](https://open.spotify.com/track/4YrMQvibYkbFr1hT4TDj9h) | [Oh! Sheep](https://open.spotify.com/artist/6J1qygxBY60B6lwIBTYTTU) | [Sight](https://open.spotify.com/album/6JINo7ryCS8YmYnk6zzPdS) | 3:13 | 2025-03-20 | 2025-07-11 |
 | [signals](https://open.spotify.com/track/4pwRNo6lhuKEcG3L73P380) | [mue](https://open.spotify.com/artist/4nINHlTXP0sDUGWHmf4cLi) | [signals](https://open.spotify.com/album/6TgDjGJVslGBOnoxQ7Lhls) | 3:33 | 2024-04-18 | 2024-11-15 |
@@ -989,6 +989,7 @@
 | [Temptation](https://open.spotify.com/track/6p52RSR5MJdQf1p8LZ5zYx) | [Pabylon](https://open.spotify.com/artist/1Bw6PlMIF1Vm2suJcgyA8E) | [Temptation](https://open.spotify.com/album/2S6RCowJ4LKF3X2KDZnkzT) | 3:37 | 2024-05-30 | 2024-11-15 |
 | [tenderly](https://open.spotify.com/track/4oE64Nfd25mBzYcdlymJgv) | [Daniel Toh](https://open.spotify.com/artist/2j04ll9T2gPPbI5mxl867U) | [tenderly](https://open.spotify.com/album/7rGLqte04OEyOWJGvKTEvN) | 3:39 | 2024-01-25 | 2024-05-10 |
 | [text u](https://open.spotify.com/track/3cmk459dDNAu7WLtPJhAnv) | [sanjay.](https://open.spotify.com/artist/3gWt5GuzFWCmAHwWVvs4rw), [Lushroom](https://open.spotify.com/artist/148CIiPmaCUhmHddOFWzSu) | [text u](https://open.spotify.com/album/1mSRlipSmdZwuX6pZGSKJP) | 2:29 | 2026-07-17 |  |
+| [Tha Thing U Do](https://open.spotify.com/track/61QK1Bv59ZW8LVr3If4P1W) | [cehryl](https://open.spotify.com/artist/0bBrsS9ufPAmeFQgDNG54O) | [Tha Thing U Do](https://open.spotify.com/album/4NSlue8binxWFIQm83x31u) | 2:48 | 2026-12-03 |  |
 | [THAT'S HOW WE MOVE](https://open.spotify.com/track/59r8X3lX1ZoEbA2v8kchX5) | [KALAI 家麗](https://open.spotify.com/artist/1TwAmYMVhBwnBdNVKCHsOT) | [THAT'S HOW WE MOVE](https://open.spotify.com/album/7wiHVvju2bNSChdXaMdZfg) | 2:04 | 2026-09-17 |  |
 | [That's ok](https://open.spotify.com/track/3RINdYUikBUKApA7U0uiIU) | [ProdiG](https://open.spotify.com/artist/08CriCUDwsWSTvFDWsfpk1) | [Purple Heart](https://open.spotify.com/album/27FcEUK2T1DWv0IYOzW3JW) | 3:14 | 2022-05-26 | 2022-07-29 |
 | [That’s Life](https://open.spotify.com/track/4fyOgvqzyo1U5WNy2fQdAW) | [OJ Reambillo](https://open.spotify.com/artist/7zS274KksKzIjjLd6fpAu4) | [That's Life](https://open.spotify.com/album/6LV0XTTfXauQKnAYSCDf0A) | 3:06 | 2023-12-28 | 2024-05-10 |
@@ -1135,6 +1136,7 @@
 | [Wishlist](https://open.spotify.com/track/5JmDcBEAvOQJ5m4nx3AF9S) | [ALITZ](https://open.spotify.com/artist/7fwnSGugEZKjdV3aTji7Dy) | [Wishlist](https://open.spotify.com/album/7v6GMAIJ3H2aS8IMpvbFP2) | 3:16 | 2025-12-04 | 2026-06-12 |
 | [Witch](https://open.spotify.com/track/1DAlrq5j3Y6eVburtC4K1I) | [milos](https://open.spotify.com/artist/6SqVZR2beS3E0tzj6LTSn6) | [Witch](https://open.spotify.com/album/0VAsugkwDAl2fs8spQLdoY) | 4:07 | 2023-08-17 | 2023-12-01 |
 | [WITHOUT ME](https://open.spotify.com/track/002yzqyjtaiZblyHSmmeS5) | [ben chow](https://open.spotify.com/artist/3O9Vari0d5odpXVPlRT04w) | [WITHOUT ME](https://open.spotify.com/album/1IEkO3DC6WV5MlpHpnkJlK) | 2:08 | 2024-02-01 | 2024-05-10 |
+| [Without you](https://open.spotify.com/track/7yqlUV4ZDN5vF4BOZVVo9I) | [TELLER](https://open.spotify.com/artist/23mpKE76RtF9bmcz18m88D) | [Without you](https://open.spotify.com/album/4hocbGe6wg1KahbaicBKPu) | 2:44 | 2026-12-03 |  |
 | [Without You](https://open.spotify.com/track/2bqfD3YhJTpHJsuwmfG1hI) | [thisisgrant](https://open.spotify.com/artist/1kAFDd4QiDBpkhMB4O0rzZ) | [Without You](https://open.spotify.com/album/5fbfTUERZ5wQTOPjep5d7m) | 3:02 | 2023-02-23 | 2023-07-14 |
 | [Wondering](https://open.spotify.com/track/7uL1EQOXRHV36aPxCcrltC) | [mue](https://open.spotify.com/artist/4nINHlTXP0sDUGWHmf4cLi) | [Wondering](https://open.spotify.com/album/6YWHGKMDDHYdxjAIYaId5K) | 4:09 | 2022-10-27 | 2023-02-03 |
 | [Woohoo](https://open.spotify.com/track/4um1LI7lfwbCXDGfPmnXyC) | [Deb Fan](https://open.spotify.com/artist/7s1vLo9XJCtiFWWzidpl9m) | [ACT II: Silkworm](https://open.spotify.com/album/42v7lt7rHS8PatbcLTvnXV) | 2:16 | 2026-09-03 |  |
@@ -1290,7 +1292,7 @@
 | [卦彖象爻 Hexagrams](https://open.spotify.com/track/2Pi0ZC9ra6hOTyJs1xdsS6) | [寧花月](https://open.spotify.com/artist/7opW2DKxUqFJTtbbe9Q6gp) | [卦彖象爻 Hexagrams](https://open.spotify.com/album/6VTaIJdZoRWIlXafYvv2cQ) | 4:29 | 2023-02-02 | 2023-07-14 |
 | [原來太幼稚](https://open.spotify.com/track/6jjDMlKak4jKhJX9Y3xGjI) | [kkisnotemo](https://open.spotify.com/artist/2aB7jLiCnCBpZyx897Vuls) | [原來太幼稚](https://open.spotify.com/album/6VLCSD6NUmHbBxUXoRVxHJ) | 4:43 | 2025-01-30 | 2025-04-25 |
 | [原來發現](https://open.spotify.com/track/7MNkxlV4Oj4OgEOS0RfQRs) | [Relic](https://open.spotify.com/artist/3didQr0Ljzt9uzRsSSynXO) | [原來發現](https://open.spotify.com/album/0w8ZelBC2rT1qa58kwWu2S) | 3:50 | 2025-11-13 | 2025-11-21 |
-| [原地消失](https://open.spotify.com/track/2JiOdHNcYRCaUnHhJYIozr) | [Chancharlie](https://open.spotify.com/artist/43ibupoLM6nWMGBh14Og4T) | [原地消失](https://open.spotify.com/album/6O15ST0SmR4tPiYGqGZPsc) | 4:50 | 2026-06-11 |  |
+| [原地消失](https://open.spotify.com/track/2JiOdHNcYRCaUnHhJYIozr) | [Chancharlie](https://open.spotify.com/artist/43ibupoLM6nWMGBh14Og4T) | [原地消失](https://open.spotify.com/album/6O15ST0SmR4tPiYGqGZPsc) | 4:50 | 2026-06-11 | 2026-12-03 |
 | [原生結](https://open.spotify.com/track/0KFnJisJRHA8m68fOjaS1n) | [The Hertz](https://open.spotify.com/artist/7fzX9P6uA9rnaPvp4QRD1b) | [ngo⁵](https://open.spotify.com/album/41KGazA3CEnkvVVr2FQuNN) | 4:28 | 2025-10-29 | 2026-05-08 |
 | [原石](https://open.spotify.com/track/216a8TsFRn5PtsR6nRMPag) | [Dvk.](https://open.spotify.com/artist/014lHDdSXKmOzcw3VLWNdD) | [岸邊 I](https://open.spotify.com/album/3P7a5UgCtvbt8c27DRq4vZ) | 2:41 | 2022-10-20 | 2023-02-03 |
 | [叉燒飯（加埋辣椒油\)](https://open.spotify.com/track/7fQdGScdX0LOLg42ccr83I) | [非洲王子 Kunbi](https://open.spotify.com/artist/4bsY8pqiRupho6S3ymcZHz) | [叉燒飯（加埋辣椒油\)](https://open.spotify.com/album/2flAQ1k7Bz9d3POAOEMDPK) | 2:29 | 2025-11-27 | 2026-05-08 |
@@ -1705,7 +1707,7 @@
 | [西方極樂](https://open.spotify.com/track/1BaWtTnOgSXSEaDzpFTU2p) | [Rawtrack](https://open.spotify.com/artist/2rtmiGX447uwtb0bcQ5bDE) | [西方極樂](https://open.spotify.com/album/1ZsJDmzCevkMRPZFs5NiXa) | 4:06 | 2022-06-30 | 2022-09-09 |
 | [要怎麼書寫](https://open.spotify.com/track/04lt7lHdDr1rrY4WclNxTp) | [Luna Is A Bep](https://open.spotify.com/artist/5ltDGYW0Lwwp4ZZoz4q3r8) | [如是我聞](https://open.spotify.com/album/65XUM0Ky3AYlOoLC62l1Du) | 2:29 | 2022-08-04 | 2022-11-04 |
 | [要還](https://open.spotify.com/track/0htSMEYzCEqaVedtTUYuCt) | [CONSTANCE](https://open.spotify.com/artist/3d1QXYgWNVRHT5V5j5NozP) | [要還](https://open.spotify.com/album/0VuUCTaVoxR1HWIfRQLBai) | 3:34 | 2026-04-30 | 2026-10-30 |
-| [說真的](https://open.spotify.com/track/5lImeKcFuPcoBGDLkUYgwC) | [Zelos Wong 黃凱逸](https://open.spotify.com/artist/7q8BUwEEDO6iayv3AUq9bv) | [說真的](https://open.spotify.com/album/3oFHKTGnyVz9qsi3swiBVj) | 3:50 | 2026-06-18 |  |
+| [說真的](https://open.spotify.com/track/5lImeKcFuPcoBGDLkUYgwC) | [Zelos Wong 黃凱逸](https://open.spotify.com/artist/7q8BUwEEDO6iayv3AUq9bv) | [說真的](https://open.spotify.com/album/3oFHKTGnyVz9qsi3swiBVj) | 3:50 | 2026-06-18 | 2026-12-03 |
 | [誰不想當個chill人](https://open.spotify.com/track/1TtD7fk1GDIokj7qboMPAn) | [NatS](https://open.spotify.com/artist/367T9M6uiP4jr6u5DtMD1l) | [誰不想當個chill人](https://open.spotify.com/album/2gD4dEyvAPwowxvJ0kckYA) | 1:58 | 2025-01-16 | 2025-03-14 |
 | [談戀愛甚麽時候變成一場比賽](https://open.spotify.com/track/2S0jex9nwUk6rRB0kByFjL) | [Nj Ho](https://open.spotify.com/artist/25GIEfY5XJejZgXcfvtj7m) | [談戀愛甚麽時候變成一場比賽](https://open.spotify.com/album/7FTK6VQCBzjwapvrZFU931) | 2:56 | 2022-08-04 | 2022-11-04 |
 | [請問](https://open.spotify.com/track/1s4nIhUCJC1jGVSudAODXw) | [東涌事發](https://open.spotify.com/artist/6ClTWrZnl5uWikZC82fhAT) | [請問](https://open.spotify.com/album/5fHKmQM5ImaaoMyB8AradI) | 2:46 | 2026-11-26 |  |
@@ -1764,6 +1766,7 @@
 | [雲泥](https://open.spotify.com/track/4Rl12IO8tkhgLwFJEOolKN) | [SOPHY](https://open.spotify.com/artist/5Hx1PRV6i7vQdc8gAGE8eq), [Alan](https://open.spotify.com/artist/0ca2rgFK8t0ov38HvK5rU4) | [雲泥](https://open.spotify.com/album/1G7PDGcCgNRlEaqiGzh9j7) | 3:14 | 2026-10-15 |  |
 | [雷公](https://open.spotify.com/track/0TEuWQfz9iMdjD6Q21PXRq) | [iii](https://open.spotify.com/artist/3pQeUO1dZJCsibkawRfUYT), [陳健安](https://open.spotify.com/artist/5g1lCXhXTqGf2QNpyQXh9S) | [雷公](https://open.spotify.com/album/6JDauC0CXDtwXujYRschuK) | 2:06 | 2022-06-09 | 2022-07-29 |
 | [靈魂伴侶](https://open.spotify.com/track/3nDIImUmb9iIlKUVvof5HO) | [盧華](https://open.spotify.com/artist/02bKj9c6JChnTRQN6vy6YQ) | [murmur](https://open.spotify.com/album/7JQzj25vVtOQu3GRPEDg6D) | 4:04 | 2025-06-26 | 2025-11-21 |
+| [非你不可](https://open.spotify.com/track/0R23Dq2TenvYmabkXmv34g) | [Mato](https://open.spotify.com/artist/2J8EoaDc0OqXH5UAykHEVV) | [非你不可](https://open.spotify.com/album/1kxJAeSiUVnjAVAaYUIaUT) | 3:38 | 2026-12-03 |  |
 | [非如此不可](https://open.spotify.com/track/4lCntWwCXxXYNw8PQZvPhz) | [BEAT FRIDAY](https://open.spotify.com/artist/4kVEF1XkJrrgDFA209drro) | [非如此不可](https://open.spotify.com/album/58r9j7HMNHgwzeDQm1TmzM) | 2:12 | 2022-05-26 | 2022-07-29 |
 | [音魂不散](https://open.spotify.com/track/36Wgl4JNyYnVsNO6sO8f7N) | [J Jelly](https://open.spotify.com/artist/6P03BlZWRPQGNSyiauTllj) | [音魂不散](https://open.spotify.com/album/4QLXftWFp47188dsZt4hQQ) | 2:29 | 2023-11-02 | 2024-01-05 |
 | [領跑](https://open.spotify.com/track/1Bm5H9QiBm4Mm1qDlQUhzy) | [薛德勇 Monkey](https://open.spotify.com/artist/3JwDfxWk8xVPg2ia8CN3MS) | [領跑](https://open.spotify.com/album/6US9zybEL3MmatjMVaK2B4) | 3:42 | 2024-01-18 | 2024-05-10 |

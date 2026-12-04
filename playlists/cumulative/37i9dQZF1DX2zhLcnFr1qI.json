@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "Baby, it's cold outside \ud83c\udf81\ud83c\udf32 here's some festive EDM to keep warm!",
+  "description": "Santa and the reindeers love these drops  \ud83c\udf81\ud83c\udf32 the best festive EDM straight from the North Pole",
   "name": "Christmas EDM",
   "tracks": [
     {
@@ -856,7 +856,7 @@
       ],
       "date_added": "2021-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 193846,
       "name": "Christmas Trees",
       "url": "https://open.spotify.com/track/5QfF5xitFXtiqLBS3vdRkx"
@@ -2523,6 +2523,28 @@
     },
     {
       "album": {
+        "name": "A Little Christmas Techno",
+        "url": "https://open.spotify.com/album/77FRclQrDuLpjJvv5EtbBV"
+      },
+      "artists": [
+        {
+          "name": "dj tani",
+          "url": "https://open.spotify.com/artist/4c59nmQyhUfXe5RkS0bjNA"
+        },
+        {
+          "name": "N\u00d8VA",
+          "url": "https://open.spotify.com/artist/0E1WSsAmsKjqXf7thu4iWD"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 101245,
+      "name": "Rockin' Around The Christmas Tree",
+      "url": "https://open.spotify.com/track/2IyHoHDu7SCvzI59xDop0M"
+    },
+    {
+      "album": {
         "name": "Christmas Dance Party Vol. 2",
         "url": "https://open.spotify.com/album/0xWMPWLiF1VAU72qr96ew2"
       },
@@ -3119,6 +3141,24 @@
     },
     {
       "album": {
+        "name": "We Three Kings",
+        "url": "https://open.spotify.com/album/4ZnbsgYPI7oW3wccLgvVw4"
+      },
+      "artists": [
+        {
+          "name": "DENIAL",
+          "url": "https://open.spotify.com/artist/2JzhTTfgvj7fX6XDO8B1Jd"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189384,
+      "name": "We Three Kings",
+      "url": "https://open.spotify.com/track/4Vr4Di8VvVJ98oDJlIKJrz"
+    },
+    {
+      "album": {
         "name": "We Wish You A Merry Christmas",
         "url": "https://open.spotify.com/album/1ZJ1Mc23tkKYi5F4srBp1A"
       },
@@ -3570,7 +3610,7 @@
       ],
       "date_added": "2023-12-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 127285,
       "name": "Xmas is here_Nutcracker Mix",
       "url": "https://open.spotify.com/track/03lgw8qUJyAi8bsHb6e4zG"

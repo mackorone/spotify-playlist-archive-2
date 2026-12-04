@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u0397 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae \u03c1\u03b1\u03c0 \u03c3\u03ba\u03b7\u03bd\u03ae \u03c3\u03c4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03ac \u03c4\u03b7\u03c2. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Bres",
+  "description": "\u0397 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae \u03c1\u03b1\u03c0 \u03c3\u03ba\u03b7\u03bd\u03ae \u03c3\u03c4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03ac \u03c4\u03b7\u03c2. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Negros Tou Moria, SIDARTA",
   "name": "Hot Greek Rap",
   "tracks": [
     {
@@ -134,6 +134,32 @@
       "duration_ms": 133500,
       "name": "123",
       "url": "https://open.spotify.com/track/2kvgUHSXAmdz1K3x8D7Kkc"
+    },
+    {
+      "album": {
+        "name": "18+",
+        "url": "https://open.spotify.com/album/6cUCJihtroY57Ut5S1UAtj"
+      },
+      "artists": [
+        {
+          "name": "Hoodie No",
+          "url": "https://open.spotify.com/artist/6tJ6x7j0z8rpLA4PXTTPeY"
+        },
+        {
+          "name": "Merko",
+          "url": "https://open.spotify.com/artist/3NBuryo6MsorZpU4VRpHOJ"
+        },
+        {
+          "name": "Spize",
+          "url": "https://open.spotify.com/artist/35k7GJlhaFK7qHpOJ1JWbm"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135519,
+      "name": "18+",
+      "url": "https://open.spotify.com/track/6xdct8dTuxtQK6ECs5KOrZ"
     },
     {
       "album": {
@@ -754,7 +780,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 146400,
       "name": "A$$AP",
       "url": "https://open.spotify.com/track/7v1BQ1smP2OnG8HpaLzKkg"
@@ -3994,7 +4020,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 116571,
       "name": "CHICAGO",
       "url": "https://open.spotify.com/track/0pmjIHnzC5cA4bxMxEAviW"
@@ -4278,7 +4304,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 167333,
       "name": "CRAZY",
       "url": "https://open.spotify.com/track/6LL7oAi6BOKpMJ8ZCwK8JS"
@@ -4408,6 +4434,32 @@
       "duration_ms": 155000,
       "name": "CRIMINAL",
       "url": "https://open.spotify.com/track/0enTHNKELe4TR67h17qxoN"
+    },
+    {
+      "album": {
+        "name": "Cucaracha",
+        "url": "https://open.spotify.com/album/64TDirhi18pBuPYHeCmeDA"
+      },
+      "artists": [
+        {
+          "name": "ATC Coco",
+          "url": "https://open.spotify.com/artist/4t0acKz54CB6uUA1PeB5wq"
+        },
+        {
+          "name": "ATC Nico",
+          "url": "https://open.spotify.com/artist/1uENJBsvFjDUv7OrH3DaKR"
+        },
+        {
+          "name": "Seaside",
+          "url": "https://open.spotify.com/artist/37j45bXWiOUD9Z1LpNvGe5"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167887,
+      "name": "Cucaracha",
+      "url": "https://open.spotify.com/track/4Zi63Pv68gTxju8RaphVVt"
     },
     {
       "album": {
@@ -5730,6 +5782,28 @@
       "duration_ms": 178487,
       "name": "EKANA TO LATHOS",
       "url": "https://open.spotify.com/track/70r70apaAnBPVf8va0IR3K"
+    },
+    {
+      "album": {
+        "name": "ELA KOUNISOU",
+        "url": "https://open.spotify.com/album/2SGxlhq8BKN7sx11dDTVLy"
+      },
+      "artists": [
+        {
+          "name": "Mc Daddy",
+          "url": "https://open.spotify.com/artist/3wuLkQuhEoK7byB0cfCCWT"
+        },
+        {
+          "name": "SAD",
+          "url": "https://open.spotify.com/artist/7DJB5te59md0kjAwUTzXWY"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140542,
+      "name": "ELA KOUNISOU",
+      "url": "https://open.spotify.com/track/5aXTRqcrIJSWTSG3otdTGL"
     },
     {
       "album": {
@@ -7243,6 +7317,36 @@
     },
     {
       "album": {
+        "name": "Se 5 Eimai Ekei",
+        "url": "https://open.spotify.com/album/65gKTBK4p8S9qCVrXzAcUC"
+      },
+      "artists": [
+        {
+          "name": "Ndryshe",
+          "url": "https://open.spotify.com/artist/3IhXm91mCcvaTdb1avMfbC"
+        },
+        {
+          "name": "DAIMA",
+          "url": "https://open.spotify.com/artist/7r4upKMzJSsSZUrSBSBrwN"
+        },
+        {
+          "name": "Arab",
+          "url": "https://open.spotify.com/artist/69ZjKSFVJg6UBBLMz0jWsW"
+        },
+        {
+          "name": "Skive",
+          "url": "https://open.spotify.com/artist/3RX4nQqNG0ASic9EgL3ksV"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133607,
+      "name": "Geitonas",
+      "url": "https://open.spotify.com/track/4Ee2v1YTC8CIkZ243j9b2f"
+    },
+    {
+      "album": {
         "name": "Fthina Tricks 3",
         "url": "https://open.spotify.com/album/7KA4oKgG0mzJ62dzs9SlyK"
       },
@@ -7310,7 +7414,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 174315,
       "name": "GEITONIA KAI TILEFONO",
       "url": "https://open.spotify.com/track/3DqnrR1bD21LufNyXJLIsz"
@@ -9128,6 +9232,28 @@
       "duration_ms": 186947,
       "name": "KAKO",
       "url": "https://open.spotify.com/track/28kpCoILnxmKUc6AMO6NEu"
+    },
+    {
+      "album": {
+        "name": "KAKO DUO",
+        "url": "https://open.spotify.com/album/1f9Yk4F8aH1ahhhYGSgjqL"
+      },
+      "artists": [
+        {
+          "name": "Ivan Greko",
+          "url": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
+        },
+        {
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126000,
+      "name": "KAKO DUO",
+      "url": "https://open.spotify.com/track/3e4kpfR9sIvBcObRA4bIke"
     },
     {
       "album": {
@@ -11269,6 +11395,32 @@
     },
     {
       "album": {
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166607,
+      "name": "MASHALLAH",
+      "url": "https://open.spotify.com/track/6APmdxSkn82DfxYPVppLNO"
+    },
+    {
+      "album": {
         "name": "MASKA",
         "url": "https://open.spotify.com/album/5JbM9QNwEMVhrCPXtMrHgE"
       },
@@ -11292,6 +11444,32 @@
       "duration_ms": 152917,
       "name": "MASKA",
       "url": "https://open.spotify.com/track/4l08FdIZvs9DdJAwFMCGVI"
+    },
+    {
+      "album": {
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171764,
+      "name": "MASSARI",
+      "url": "https://open.spotify.com/track/201UQwOad7OehawHN6wRr8"
     },
     {
       "album": {
@@ -11332,7 +11510,7 @@
       ],
       "date_added": "2026-06-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 166282,
       "name": "MAVRA MATIA",
       "url": "https://open.spotify.com/track/6vIqTijrFYRTVi3G8i09JU"
@@ -12024,7 +12202,7 @@
       ],
       "date_added": "2026-07-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 146820,
       "name": "MOLIS GNORISTIKAME",
       "url": "https://open.spotify.com/track/4SGfLxbpqOCh1xLCLDzK5g"
@@ -13228,7 +13406,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 159660,
       "name": "OLA",
       "url": "https://open.spotify.com/track/10HdOwmrZ9IrX9vYIfXNKZ"
@@ -17554,7 +17732,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 111264,
       "name": "Star Hellas",
       "url": "https://open.spotify.com/track/0fADVkrBJZeUvHUodFoIV8"
@@ -18798,6 +18976,32 @@
       "duration_ms": 229341,
       "name": "To Deltio - A COLORS SHOW",
       "url": "https://open.spotify.com/track/4W2lw91tvgia2PmT8ZGTl1"
+    },
+    {
+      "album": {
+        "name": "TO PAN",
+        "url": "https://open.spotify.com/album/5yr5QrctNn0CMpZCMIQLjF"
+      },
+      "artists": [
+        {
+          "name": "Negros Tou Moria",
+          "url": "https://open.spotify.com/artist/0kw0RBxQ5PjqTePr8TrTI1"
+        },
+        {
+          "name": "SIDARTA",
+          "url": "https://open.spotify.com/artist/3jPN2U65cMPzvozEBue5zp"
+        },
+        {
+          "name": "ODYDOZE",
+          "url": "https://open.spotify.com/artist/3joZFtD641x3Iv1fJ74ybQ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "TO PAN",
+      "url": "https://open.spotify.com/track/2q4mPMLnizqRYi6Adoq8jd"
     },
     {
       "album": {

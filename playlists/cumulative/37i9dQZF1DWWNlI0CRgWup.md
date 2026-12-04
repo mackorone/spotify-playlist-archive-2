@@ -4,7 +4,7 @@
 
 > Découvrez les nouveautés des artistes RADAR France\. Photo : \(D\)Juno
 
-386 songs - 19 hr 23 min
+389 songs - 19 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -167,7 +167,7 @@
 | [J'Suis Pas Bo](https://open.spotify.com/track/1wPrfGvINb3lWrGbLWXedI) | [Sam Sauvage](https://open.spotify.com/artist/1tlWl5ltF7CudnGGjF96KL) | [Mesdames, Messieurs !](https://open.spotify.com/album/43Kjt22AJCNFvCjnYtsuqn) | 2:31 | 2026-01-30 | 2026-09-18 |
 | [Jack Sparrow](https://open.spotify.com/track/2rmsk2OmSVRvZteMIA2Jxc) | [Meryl](https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA) | [Ozoror](https://open.spotify.com/album/6OPqZboiTNSYCKd3fSiSLX) | 3:31 | 2024-04-10 | 2025-06-20 |
 | [Jamais](https://open.spotify.com/track/0eldDLympvtBACN1lWAA2s) | [Joseph Kamel](https://open.spotify.com/artist/5SQFDZOMgKao4hMpULEaoI), [Vitaa](https://open.spotify.com/artist/0Ntl0oWMPWfBOoi9Qcr9ht) | [Jamais](https://open.spotify.com/album/0IDj2r98eWhp9xWirfb0tL) | 3:06 | 2026-09-17 | 2026-11-13 |
-| [jamais danser!](https://open.spotify.com/track/3DpKI6j6d8IDt1fERqHGk6) | [Nikola](https://open.spotify.com/artist/0JEBnGhyAmu2hlEgZE2Ydj) | [jamais danser!](https://open.spotify.com/album/4y3itidUZSRAufNXvCohWv) | 3:15 | 2026-09-24 |  |
+| [jamais danser!](https://open.spotify.com/track/3DpKI6j6d8IDt1fERqHGk6) | [Nikola](https://open.spotify.com/artist/0JEBnGhyAmu2hlEgZE2Ydj) | [jamais danser!](https://open.spotify.com/album/4y3itidUZSRAufNXvCohWv) | 3:15 | 2026-09-24 | 2026-12-03 |
 | [JE NE SERAI JAMAIS.](https://open.spotify.com/track/5CsTN4ciEHv5bwAIkeB6oL) | [Zélie](https://open.spotify.com/artist/0TGeOStDbxqVi8UJdBQsEx) | [LE CŒUR ET SA DICTATURE.](https://open.spotify.com/album/4rM6sNDT33rocB4UpauxyM) | 4:04 | 2026-09-17 |  |
 | [JE NE SERAI JAMAIS.](https://open.spotify.com/track/7vdBAYpq0yZlntJ3zcWWHK) | [Zélie](https://open.spotify.com/artist/0TGeOStDbxqVi8UJdBQsEx) | [JE NE SERAI JAMAIS.](https://open.spotify.com/album/7jhFTnyEI0HlSu1cztxbW5) | 4:06 | 2025-11-12 | 2026-01-15 |
 | [Je Ne T'Aime Plus](https://open.spotify.com/track/0L4EzEIPK3SEcz0PKXURlp) | [Sam Sauvage](https://open.spotify.com/artist/1tlWl5ltF7CudnGGjF96KL) | [Je Ne T'Aime Plus](https://open.spotify.com/album/31othSVbJmYGw12cF2fPxg) | 3:31 | 2026-01-08 | 2026-01-31 |
@@ -228,7 +228,7 @@
 | [madame](https://open.spotify.com/track/11mG8zAlXntqPSo3um9kZX) | [Nikola](https://open.spotify.com/artist/0JEBnGhyAmu2hlEgZE2Ydj) | [madame](https://open.spotify.com/album/01vzBMHu7LAeGT2Y3IQaYg) | 2:42 | 2023-03-10 | 2023-10-14 |
 | [Magazine](https://open.spotify.com/track/73uh2ljClIx1ALJL5ALqts) | [Johnny Jane](https://open.spotify.com/artist/5ZtagJrNULymltW3pEbfhr) | [L'Heure Bleue](https://open.spotify.com/album/0wEqOXWzjdKgo7JLGLKf5B) | 3:04 | 2026-11-05 |  |
 | [Mal](https://open.spotify.com/track/1LvAoQEorMNKwhSb3AC20o) | [Ofé](https://open.spotify.com/artist/6BStglzFvs6FDKMzHbZzV0) | [process](https://open.spotify.com/album/2rjqDCxSc9fgwllCVMGLXZ) | 3:25 | 2026-10-08 |  |
-| [MALADE!](https://open.spotify.com/track/3YS37AuvybZaRj5w3Z9Vs9) | [MDNS](https://open.spotify.com/artist/0IQF3RvCO0IkvmGj0RvOcA) | [MALADE!](https://open.spotify.com/album/5gTFsUMApzVa40elOuNUwf) | 1:34 | 2026-10-01 |  |
+| [MALADE!](https://open.spotify.com/track/3YS37AuvybZaRj5w3Z9Vs9) | [MDNS](https://open.spotify.com/artist/0IQF3RvCO0IkvmGj0RvOcA) | [MALADE!](https://open.spotify.com/album/5gTFsUMApzVa40elOuNUwf) | 1:34 | 2026-10-01 | 2026-12-03 |
 | [Maman travaille trop](https://open.spotify.com/track/0Zb5KVGsjfRkO7l9NrhEbb) | [P.R2B](https://open.spotify.com/artist/6R6tuqCxJRopO4bE8nfLGk) | [Maman travaille trop](https://open.spotify.com/album/6nDXRhzA8UopxeGIeaQePJ) | 2:52 | 2026-10-15 |  |
 | [man down](https://open.spotify.com/track/5wXIjuSQ0wxBnATunXtslu) | [63OG](https://open.spotify.com/artist/1wRx48q25O8HPDTyNOUQ2k) | [man down](https://open.spotify.com/album/5hboPejEJjKJ1Pr0mSrgrB) | 2:08 | 2026-01-08 | 2026-09-18 |
 | [Manteau chagrin](https://open.spotify.com/track/5QLlufXqdXZEcvrAmtqFvR) | [Coline Rio](https://open.spotify.com/artist/0avwZ2v9jOgVLB1IfimwdA) | [Manteau chagrin](https://open.spotify.com/album/70Gb0hozJ6iIx6gOZxxchY) | 4:13 | 2025-06-19 | 2026-09-18 |
@@ -295,6 +295,7 @@
 | [Presque Punk](https://open.spotify.com/track/75HY55DJoZNg8lK1IZ2i4m) | [P.R2B](https://open.spotify.com/artist/6R6tuqCxJRopO4bE8nfLGk) | [Presque Punk](https://open.spotify.com/album/7Ismclfo1TZYljMc8FGfAj) | 3:53 | 2025-11-12 | 2026-09-18 |
 | [Princesse chaos \- Marine's Version](https://open.spotify.com/track/7y4qFoUVbDhJRJI0L9wVZZ) | [Yoa](https://open.spotify.com/artist/7d1ctWXfrUvAe804Zld3Gy), [Marine](https://open.spotify.com/artist/5IcaqAG12inAfarGuGqpW1) | [La Favorite, suite et fin](https://open.spotify.com/album/21cNAngHUeUUJWI4Lrh3PX) | 2:55 | 2026-09-17 |  |
 | [problème problème](https://open.spotify.com/track/06GlYvE9CUWUV83OUrDBUI) | [Styleto](https://open.spotify.com/artist/4vbZKiwmvbbW6onily9SJ5) | [problème problème](https://open.spotify.com/album/3dqSveAkJ0DezC4IkzS3qE) | 2:38 | 2025-11-12 |  |
+| [proche de Toi!](https://open.spotify.com/track/5knR7X1SGP4xLJLQen4wyf) | [Nikola](https://open.spotify.com/artist/0JEBnGhyAmu2hlEgZE2Ydj) | [proche de Toi!](https://open.spotify.com/album/6J7yZLXPZJ3jWrhzAsXzEn) | 4:16 | 2026-12-03 |  |
 | [PRÉSIDENTIEL](https://open.spotify.com/track/0XmHplbgn6zTdfAcJw4q48) | [Yvnnis](https://open.spotify.com/artist/2Av0IgTSSDYLJNajJrQwyb) | [DND](https://open.spotify.com/album/2h1wZbM8PiBWi8vu6zwCAM) | 2:14 | 2025-11-12 | 2026-09-18 |
 | [Pum Fat](https://open.spotify.com/track/08ckCoQXKD3GbSHGOoQG5J) | [Maureen](https://open.spotify.com/artist/2r78U7GOo9XMOVbpFkXtYD) | [BAD QUEEN](https://open.spotify.com/album/6tFR7Oob6kt98NLhTpfZ90) | 2:20 | 2024-03-11 | 2025-06-20 |
 | [Pêche passion](https://open.spotify.com/track/4hu0o3B2d087RhfDmEdzv9) | [VEN1](https://open.spotify.com/artist/3Cz37xnWAOtQEa5jfrTUbL) | [Nichen](https://open.spotify.com/album/6eiMp5iV6B2njgjq743EOF) | 2:50 | 2025-06-19 | 2025-11-13 |
@@ -303,6 +304,7 @@
 | [QUI FERA TAIRE LES KIDZ FUCKED UP??](https://open.spotify.com/track/6aLLPBxLZUK4E8DIKdcbN8) | [THÉA](https://open.spotify.com/artist/6GGkEuZHoNpJsKYNZml2gL) | [COMÈTE](https://open.spotify.com/album/4CKVF1Nic1t4j02iZnfi8Y) | 3:33 | 2025-06-19 | 2025-11-13 |
 | [Quitter la partie](https://open.spotify.com/track/50vPjC5LIsxs9kYEud96B3) | [Beendo Z](https://open.spotify.com/artist/7a35Zdc78bDXJv2vYf5hSO) | [PROPA](https://open.spotify.com/album/3eOY4I0SrMZUlpe8UKUe1z) | 2:41 | 2025-06-19 | 2025-11-13 |
 | [Rare](https://open.spotify.com/track/5A0vRRLkGSBrpLRlbWRGDY) | [VEN1](https://open.spotify.com/artist/3Cz37xnWAOtQEa5jfrTUbL) | [Rare](https://open.spotify.com/album/5z9ftSP43qrCBjPgQ8tQAd) | 3:08 | 2025-11-12 | 2026-09-18 |
+| [RATER SA VIE!](https://open.spotify.com/track/7Jda0fml04dtBGnm3w4Zqd) | [MDNS](https://open.spotify.com/artist/0IQF3RvCO0IkvmGj0RvOcA) | [RATER SA VIE!](https://open.spotify.com/album/1Kg5lxxXk7J5XlzKcKS0SD) | 2:25 | 2026-12-03 |  |
 | [Rayons Gamma](https://open.spotify.com/track/3vk4CWWFlo1UAjCFG6ctZq) | [P.R2B](https://open.spotify.com/artist/6R6tuqCxJRopO4bE8nfLGk) | [Rayons Gamma](https://open.spotify.com/album/6ehX4nmU1nqwljgu7ZPbbn) | 3:15 | 2022-02-07 | 2022-06-11 |
 | [Rek](https://open.spotify.com/track/4QCBVk0hoDdy9Hukn7r6fF) | [Saaro](https://open.spotify.com/artist/7EhNT3E3h56XbuohaGE0Z1) | [Rek](https://open.spotify.com/album/1332zGUkyb6h12VzbhPdS4) | 2:43 | 2026-09-17 | 2026-10-02 |
 | [Rends\-moi mes secondes](https://open.spotify.com/track/7Fib92j6rWWhyIkN8goIxg) | [Nuit Incolore](https://open.spotify.com/artist/2oOAiE62UgqjCEWTHPdn0F) | [Re:Naissance Part\. 1](https://open.spotify.com/album/4WdMh8A2LAf4RATENEXu9a) | 2:31 | 2026-11-05 |  |
@@ -365,6 +367,7 @@
 | [Trop bonnes](https://open.spotify.com/track/31TWH0ExBSFWfQqEmDnLzG) | [Styleto](https://open.spotify.com/artist/4vbZKiwmvbbW6onily9SJ5) | [Trop bonnes](https://open.spotify.com/album/1d5vTrUDJ7OrB5KaLg4lIx) | 2:32 | 2023-04-11 | 2023-07-12 |
 | [Trop bonnes](https://open.spotify.com/track/7iK13xTzFJPPigdz62zh7X) | [Styleto](https://open.spotify.com/artist/4vbZKiwmvbbW6onily9SJ5) | [Trop bonnes](https://open.spotify.com/album/7clsSaHNGevHo4oN6OQE95) | 2:32 | 2023-06-22 | 2023-09-09 |
 | [Trop d'amour](https://open.spotify.com/track/1T4piDEPs3Bxqd0i0oY3cT) | [Emma'a](https://open.spotify.com/artist/45icwBBgjnEtg9ETR1Nipx) | [Trop d'amour](https://open.spotify.com/album/5IVp8pHVUHEYWpddQDrkzy) | 2:26 | 2025-11-12 | 2026-09-18 |
+| [tu dégages \(JTWYA\)](https://open.spotify.com/track/0leHvlNFpKVo5vuRA9Lr5S) | [miki](https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6), [Milky](https://open.spotify.com/artist/5AvCP5qzxTmk4cQmh0SUEw) | [industry punk?????](https://open.spotify.com/album/625zEJM0Chgb57ypaBwzNy) | 2:00 | 2026-12-03 |  |
 | [tu me manques](https://open.spotify.com/track/05kQsZQjZ20wu3Ku791ie9) | [ANAÏS MVA](https://open.spotify.com/artist/2MBvn4Y3ugNmUlWp1W65QL) | [tu me manques](https://open.spotify.com/album/1PqeiuxMzUiRN5RRQlvkKs) | 2:36 | 2026-09-17 |  |
 | [Téco](https://open.spotify.com/track/4rlAcwbAvwpqcmeHSya6fd) | [Ronisia](https://open.spotify.com/artist/4krMq8pXkLVTGplpYgHlnV) | [Téco](https://open.spotify.com/album/6WTs5DpsunR2QnVfW9FIEN) | 2:42 | 2022-02-03 | 2022-02-08 |
 | [U&I](https://open.spotify.com/track/0ngXPktDn76JGvEi1yi4Yr) | [Jersey](https://open.spotify.com/artist/7C4JBZtbD3cLEOufhgSHzQ) | [Goodbye](https://open.spotify.com/album/0reCuoSpZMDrx2LX87wsXS) | 2:32 | 2026-09-17 | 2026-10-16 |
@@ -387,7 +390,7 @@
 | [Ça me va](https://open.spotify.com/track/5IrSaHFfKuSzG6pv6jWXJS) | [Alice et Moi](https://open.spotify.com/artist/1NcCVE1FRpBSlN3LcAfhn3) | [Ça me va](https://open.spotify.com/album/3Zv13w5LwijoudLshMtkRc) | 3:09 | 2023-03-10 | 2023-09-09 |
 | [Ça me va](https://open.spotify.com/track/50buPmiBu8HJrykNSPKofs) | [Alice et Moi](https://open.spotify.com/artist/1NcCVE1FRpBSlN3LcAfhn3) | [Photographie](https://open.spotify.com/album/3OUdDelS2copkJpYt7LEP2) | 3:09 | 2024-01-18 | 2025-06-20 |
 | [ça pik un peu quand même](https://open.spotify.com/track/2ujqZZagehmL85kUTw8qFc) | [miki](https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6) | [industry plant](https://open.spotify.com/album/3wx2wcQ53Ilo5NOUU6Mw65) | 2:17 | 2025-11-12 | 2026-01-15 |
-| [ça pik un peu quand même](https://open.spotify.com/track/7Fu1fTmuyFgm2V16ACSVOk) | [miki](https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6) | [ça pik un peu quand même](https://open.spotify.com/album/5xUIGLAWrim2JV9e4pVx4l) | 2:17 | 2026-09-17 |  |
+| [ça pik un peu quand même](https://open.spotify.com/track/7Fu1fTmuyFgm2V16ACSVOk) | [miki](https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6) | [ça pik un peu quand même](https://open.spotify.com/album/5xUIGLAWrim2JV9e4pVx4l) | 2:17 | 2026-09-17 | 2026-12-03 |
 | [échec et mat](https://open.spotify.com/track/0G6lvIMuVEteFdNmndnU7w) | [Miki](https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6) | [graou](https://open.spotify.com/album/0PDmJd61cK6jh15jsaBfb4) | 2:48 | 2024-10-07 | 2025-06-20 |
 | [Été brûlant](https://open.spotify.com/track/5ZYNSdAGH1znlbUXqt8T84) | [blond](https://open.spotify.com/artist/6bAfbEF8yCMBTtXEBFLh2x), [Sandra Nicolle](https://open.spotify.com/artist/2zVnYGjWyf1PXEm5kru4Ll) | [Été brûlant](https://open.spotify.com/album/3H7feFG23ok09jr6Mby8MY) | 2:54 | 2022-02-03 | 2022-02-08 |
 | [Été indien](https://open.spotify.com/track/3Yplad4pUttI1nNpTXqOLB) | [Oscar Anton](https://open.spotify.com/artist/1g3dAnqp218LiNN9ng5dIh) | [Été indien](https://open.spotify.com/album/071IfO6HQAdFPOVXlW2qPQ) | 2:52 | 2026-09-17 |  |

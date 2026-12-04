@@ -100,10 +100,32 @@
       ],
       "date_added": "2023-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 176549,
       "name": "50 por Cento",
       "url": "https://open.spotify.com/track/1d7Z2HUkWno2w4452Jaqt6"
+    },
+    {
+      "album": {
+        "name": "50 por Cento",
+        "url": "https://open.spotify.com/album/3L09MC1MokEKUnN5j5dqnz"
+      },
+      "artists": [
+        {
+          "name": "Naiara Azevedo",
+          "url": "https://open.spotify.com/artist/0jD7VeE1m2SdHbOWeCtB9l"
+        },
+        {
+          "name": "Mar\u00edlia Mendon\u00e7a",
+          "url": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176549,
+      "name": "50 por Cento",
+      "url": "https://open.spotify.com/track/5FFL5k08X8NAv1TP9Vr0FO"
     },
     {
       "album": {
@@ -3560,6 +3582,24 @@
     {
       "album": {
         "name": "Plural (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0iC8gKwHNkgWyYZaNc9SXc"
+      },
+      "artists": [
+        {
+          "name": "Naiara Azevedo",
+          "url": "https://open.spotify.com/artist/0jD7VeE1m2SdHbOWeCtB9l"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123900,
+      "name": "C\u00ea Bateu na Cama Errada - Ao Vivo",
+      "url": "https://open.spotify.com/track/22SKtJcUUDqEu9qftWLq9i"
+    },
+    {
+      "album": {
+        "name": "Plural (Ao Vivo)",
         "url": "https://open.spotify.com/album/6QEtOPxW9kjocx4h5UGv9B"
       },
       "artists": [
@@ -3570,7 +3610,7 @@
       ],
       "date_added": "2025-05-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 123900,
       "name": "C\u00ea Bateu na Cama Errada - Ao Vivo",
       "url": "https://open.spotify.com/track/7f66V9Vnpx3YMpDhpjo7Wh"
@@ -8908,6 +8948,24 @@
     {
       "album": {
         "name": "Baseado em Fatos Reais (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6HHe6F4INeM2aIV7PgZbIh"
+      },
+      "artists": [
+        {
+          "name": "Naiara Azevedo",
+          "url": "https://open.spotify.com/artist/0jD7VeE1m2SdHbOWeCtB9l"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212655,
+      "name": "Nem Te Culpo - Ao Vivo",
+      "url": "https://open.spotify.com/track/1GcC9fcjbEPfcCDesmpjBT"
+    },
+    {
+      "album": {
+        "name": "Baseado em Fatos Reais (Ao Vivo)",
         "url": "https://open.spotify.com/album/1mRLjxXIVUgbiDwpBCcZhg"
       },
       "artists": [
@@ -8918,7 +8976,7 @@
       ],
       "date_added": "2023-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 212655,
       "name": "Nem Te Culpo - Ao Vivo",
       "url": "https://open.spotify.com/track/1bG761V1hery70N8RtVZXl"
@@ -9568,6 +9626,28 @@
     {
       "album": {
         "name": "Olha o Que C\u00ea Perdeu",
+        "url": "https://open.spotify.com/album/2WSxRY2TFeeFwjKSmZX85a"
+      },
+      "artists": [
+        {
+          "name": "Naiara Azevedo",
+          "url": "https://open.spotify.com/artist/0jD7VeE1m2SdHbOWeCtB9l"
+        },
+        {
+          "name": "Ra\u00ed Saia Rodada",
+          "url": "https://open.spotify.com/artist/0NiaKn55OzJswiYevvlKfz"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170581,
+      "name": "Olha o Que C\u00ea Perdeu",
+      "url": "https://open.spotify.com/track/29r9cWKKZ7PamnJyxZzRCG"
+    },
+    {
+      "album": {
+        "name": "Olha o Que C\u00ea Perdeu",
         "url": "https://open.spotify.com/album/7Mq3uescz8MIsmuiFipX7z"
       },
       "artists": [
@@ -9582,7 +9662,7 @@
       ],
       "date_added": "2023-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 170581,
       "name": "Olha o Que C\u00ea Perdeu",
       "url": "https://open.spotify.com/track/4aFAgEHqLmJGRN1Td8pbqr"
@@ -9688,6 +9768,28 @@
     {
       "album": {
         "name": "Plural (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0iC8gKwHNkgWyYZaNc9SXc"
+      },
+      "artists": [
+        {
+          "name": "Naiara Azevedo",
+          "url": "https://open.spotify.com/artist/0jD7VeE1m2SdHbOWeCtB9l"
+        },
+        {
+          "name": "Ana Castela",
+          "url": "https://open.spotify.com/artist/2CKOmarVWvWqkNWUatHCex"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170191,
+      "name": "Palha\u00e7a - Ao Vivo",
+      "url": "https://open.spotify.com/track/08BZmwAigIn93QuhSs6zVa"
+    },
+    {
+      "album": {
+        "name": "Plural (Ao Vivo)",
         "url": "https://open.spotify.com/album/6QEtOPxW9kjocx4h5UGv9B"
       },
       "artists": [
@@ -9702,7 +9804,7 @@
       ],
       "date_added": "2023-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 170191,
       "name": "Palha\u00e7a - Ao Vivo",
       "url": "https://open.spotify.com/track/3zKJWk2l4uZ46KNRSFHriG"

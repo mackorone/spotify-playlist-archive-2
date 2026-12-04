@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "\u9999\u6e2f\u7368\u7acb\u6a02\u968a\u53ca\u97f3\u6a02\u4eba\u65b0\u6d6a\u6f6e\u96c6\u5408\u6652\u55ba\u5ea6\uff01\u8a18\u5f97\u807d\u771f\u5572\uff01Cover: KALAI \u5bb6\u9e97 ",
+  "description": "\u9999\u6e2f\u7368\u7acb\u6a02\u968a\u53ca\u97f3\u6a02\u4eba\u65b0\u6d6a\u6f6e\u96c6\u5408\u6652\u55ba\u5ea6\uff01\u8a18\u5f97\u807d\u771f\u5572\uff01Cover: Mato",
   "name": "+852 Rising",
   "tracks": [
     {
@@ -16710,7 +16710,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 245856,
       "name": "Shy Away",
       "url": "https://open.spotify.com/track/6si3gqiANd1aEuX6SclGTq"
@@ -18708,6 +18708,24 @@
       "duration_ms": 149743,
       "name": "text u",
       "url": "https://open.spotify.com/track/3cmk459dDNAu7WLtPJhAnv"
+    },
+    {
+      "album": {
+        "name": "Tha Thing U Do",
+        "url": "https://open.spotify.com/album/4NSlue8binxWFIQm83x31u"
+      },
+      "artists": [
+        {
+          "name": "cehryl",
+          "url": "https://open.spotify.com/artist/0bBrsS9ufPAmeFQgDNG54O"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168717,
+      "name": "Tha Thing U Do",
+      "url": "https://open.spotify.com/track/61QK1Bv59ZW8LVr3If4P1W"
     },
     {
       "album": {
@@ -21484,6 +21502,24 @@
       "duration_ms": 128201,
       "name": "WITHOUT ME",
       "url": "https://open.spotify.com/track/002yzqyjtaiZblyHSmmeS5"
+    },
+    {
+      "album": {
+        "name": "Without you",
+        "url": "https://open.spotify.com/album/4hocbGe6wg1KahbaicBKPu"
+      },
+      "artists": [
+        {
+          "name": "TELLER",
+          "url": "https://open.spotify.com/artist/23mpKE76RtF9bmcz18m88D"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164950,
+      "name": "Without you",
+      "url": "https://open.spotify.com/track/7yqlUV4ZDN5vF4BOZVVo9I"
     },
     {
       "album": {
@@ -24484,7 +24520,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 290191,
       "name": "\u539f\u5730\u6d88\u5931",
       "url": "https://open.spotify.com/track/2JiOdHNcYRCaUnHhJYIozr"
@@ -32370,7 +32406,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 230000,
       "name": "\u8aaa\u771f\u7684",
       "url": "https://open.spotify.com/track/5lImeKcFuPcoBGDLkUYgwC"
@@ -33490,6 +33526,24 @@
       "duration_ms": 244000,
       "name": "\u9748\u9b42\u4f34\u4fb6",
       "url": "https://open.spotify.com/track/3nDIImUmb9iIlKUVvof5HO"
+    },
+    {
+      "album": {
+        "name": "\u975e\u4f60\u4e0d\u53ef",
+        "url": "https://open.spotify.com/album/1kxJAeSiUVnjAVAaYUIaUT"
+      },
+      "artists": [
+        {
+          "name": "Mato",
+          "url": "https://open.spotify.com/artist/2J8EoaDc0OqXH5UAykHEVV"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218507,
+      "name": "\u975e\u4f60\u4e0d\u53ef",
+      "url": "https://open.spotify.com/track/0R23Dq2TenvYmabkXmv34g"
     },
     {
       "album": {

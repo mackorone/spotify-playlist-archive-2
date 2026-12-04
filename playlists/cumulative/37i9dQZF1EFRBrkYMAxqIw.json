@@ -1765,6 +1765,24 @@
     },
     {
       "album": {
+        "name": "Tjuvjakt",
+        "url": "https://open.spotify.com/album/5JFlDupz4gmCicJa9YFrLx"
+      },
+      "artists": [
+        {
+          "name": "Tjuvjakt",
+          "url": "https://open.spotify.com/artist/0XDfNJsQy7B3q0GfsMHSkp"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175602,
+      "name": "Island",
+      "url": "https://open.spotify.com/track/6176xRigXzrzNg62x6EOLC"
+    },
+    {
+      "album": {
         "name": "Jungle",
         "url": "https://open.spotify.com/album/6YFH6hee6fTJjlRddtl8gN"
       },

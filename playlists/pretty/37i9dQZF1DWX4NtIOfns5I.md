@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX4NtIOfns5I.md) - [plain]
 
 > we can finally listen to “river of dust” on repeat!!! and this phoebe cover…
 
-[Spotify](https://open.spotify.com/user/spotify) - 153,681 likes - 161 songs - 10 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 153,683 likes - 161 songs - 10 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

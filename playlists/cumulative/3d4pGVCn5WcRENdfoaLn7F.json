@@ -6057,6 +6057,24 @@
     },
     {
       "album": {
+        "name": "Send the Chariot (Tetsuo is Born)",
+        "url": "https://open.spotify.com/album/7kYqPexPJbs0s47VZxoxFv"
+      },
+      "artists": [
+        {
+          "name": "Resident Hero",
+          "url": "https://open.spotify.com/artist/6ov0ZOdwUGfWOPPP1DhfzY"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180666,
+      "name": "Send the Chariot (Tetsuo is Born)",
+      "url": "https://open.spotify.com/track/4cIf5kdFjQaQPukZavybb4"
+    },
+    {
+      "album": {
         "name": "Set Your Life On Fire",
         "url": "https://open.spotify.com/album/4rUIlLpeOwgUvfJ8NMkmeD"
       },

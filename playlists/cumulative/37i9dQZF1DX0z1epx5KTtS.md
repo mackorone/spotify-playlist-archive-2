@@ -2,9 +2,9 @@
 
 ### [Coupé Décalé](https://open.spotify.com/playlist/37i9dQZF1DX0z1epx5KTtS)
 
-> The best of Coupé Décalé and Biama from the continent to Paris\. Photo : Shado Chris
+> The best of Coupé Décalé and Biama from the continent to Paris\. Photo : KOMMANDER SAMO
 
-328 songs - 17 hr 37 min
+330 songs - 17 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@
 | [Créatair \(Dokui\)](https://open.spotify.com/track/3icNhDoAQVBPtBe8NcoQnt) | [Serge Beynaud](https://open.spotify.com/artist/5ec33wcEQ79fGKDP3SK6D1) | [Créatair](https://open.spotify.com/album/6NLn3piJhLvA01cVl6Ytk0) | 2:53 | 2025-08-07 | 2026-07-10 |
 | [Côte d'Ivoire est Zo](https://open.spotify.com/track/2FHdjSKM2QJ4S1LJIaWHH1) | [Serge Beynaud](https://open.spotify.com/artist/5ec33wcEQ79fGKDP3SK6D1) | [Original](https://open.spotify.com/album/5I4B1XJgKp8k6HLm6RADCS) | 2:46 | 2023-11-09 | 2023-12-22 |
 | [Côte d'Ivoire est Zo](https://open.spotify.com/track/5sx7LpOTySbPCcisFczEL0) | [Serge Beynaud](https://open.spotify.com/artist/5ec33wcEQ79fGKDP3SK6D1) | [Original](https://open.spotify.com/album/5oT182GLec59tXn1Glc3hI) | 2:46 | 2023-11-09 | 2023-11-12 |
-| [C’est pas matata](https://open.spotify.com/track/6cPLTuY7vi5spSn6IbaeCh) | [Jolina Verdigo](https://open.spotify.com/artist/25DUsTo92CWw5pklzFEMyO) | [C’est pas matata](https://open.spotify.com/album/5g0yK6gAZRml1VHFI1vJoZ) | 2:38 | 2026-10-22 |  |
+| [C’est pas matata](https://open.spotify.com/track/6cPLTuY7vi5spSn6IbaeCh) | [Jolina Verdigo](https://open.spotify.com/artist/25DUsTo92CWw5pklzFEMyO) | [C’est pas matata](https://open.spotify.com/album/5g0yK6gAZRml1VHFI1vJoZ) | 2:38 | 2026-10-22 | 2026-12-03 |
 | [Dadado](https://open.spotify.com/track/5vl7f5amLLp8nYv4b74XxZ) | [Bébé Baya](https://open.spotify.com/artist/5zJCChWvZvn93HvWKNPvod), [Fishkiller](https://open.spotify.com/artist/1C6LOx5DP2ylyB2KVuV4fs) | [Dadado](https://open.spotify.com/album/0dli480IYmrLBuhhKmPKoJ) | 3:22 | 2021-12-20 | 2022-05-06 |
 | [DANI AGN'](https://open.spotify.com/track/00W5q1hvkgyUKC6METOcwh) | [Roma Chiyaya](https://open.spotify.com/artist/2aHgdotevWLyzsIMyeLMX0) | [DANI AGN'](https://open.spotify.com/album/7re6sfBf6dnhpw7qff5mbY) | 2:54 | 2024-11-28 | 2025-01-24 |
 | [Danse comme nicapol](https://open.spotify.com/track/1ERTZRnikTXqFzWlvYjidK) | [Juncko](https://open.spotify.com/artist/4tKswSKzVZ0hQ35Fo5TLes) | [Danse comme nicapol](https://open.spotify.com/album/7cOvEs8WATDI5f6mrShnCy) | 2:47 | 2024-08-01 | 2025-04-10 |
@@ -271,7 +271,7 @@
 | [Reste Là Bas](https://open.spotify.com/track/6yax3hE8ZZ4TvtdhWqjahI) | [AB LE SUPERMAN](https://open.spotify.com/artist/6K0TZzd8j1q00kwLoncFgJ) | [Reste Là Bas](https://open.spotify.com/album/42lwVZ4BrzvOWlImQgrYCd) | 3:05 | 2025-05-08 | 2025-08-29 |
 | [Retour à l'envoyeur](https://open.spotify.com/track/1TPJuA1nHM2YoVQ1AAEJ4O) | [Anderson 1er](https://open.spotify.com/artist/2MF2HhouHc4XEbRl7N6Jpp) | [Retour à l'envoyeur](https://open.spotify.com/album/2WOzhUZkErZQG4s07tV8Sl) | 3:53 | 2022-08-25 | 2023-01-27 |
 | [Rien du Tout](https://open.spotify.com/track/0OAe0ZaxtHyeUhqqJx541P) | [Josey](https://open.spotify.com/artist/5Dd8Qrck8pEc9EucV9xdjq) | [Rien du Tout](https://open.spotify.com/album/681SfsZjkHI1Q7zeCA6652) | 2:36 | 2026-02-19 | 2026-08-21 |
-| [Ripapa](https://open.spotify.com/track/2y0fuyMt2jFQFZGVB0Ru4e) | [Renard Barakissa](https://open.spotify.com/artist/723b4uVlhopiahp6hgHGRj), [Kadirov Mania](https://open.spotify.com/artist/7l5TdraorF9Nm4j3LTvIcK) | [Meilleur Joueur](https://open.spotify.com/album/4aRRGfxiiOP6FbkRGXlb5p) | 2:08 | 2026-10-01 |  |
+| [Ripapa](https://open.spotify.com/track/2y0fuyMt2jFQFZGVB0Ru4e) | [Renard Barakissa](https://open.spotify.com/artist/723b4uVlhopiahp6hgHGRj), [Kadirov Mania](https://open.spotify.com/artist/7l5TdraorF9Nm4j3LTvIcK) | [Meilleur Joueur](https://open.spotify.com/album/4aRRGfxiiOP6FbkRGXlb5p) | 2:08 | 2026-10-01 | 2026-12-03 |
 | [Réveilles toi](https://open.spotify.com/track/03DoyyfEZu5MeN97YZtzaF) | [Rocky Gold](https://open.spotify.com/artist/0pagPxNrVGh9Qxjh7gn5t7) | [Réveilles toi](https://open.spotify.com/album/6fWiUekVUcszo2DiSBdwqr) | 2:36 | 2024-09-26 | 2024-11-15 |
 | [Révolté](https://open.spotify.com/track/6JXg1zMsPigCQernsCbPnV) | [Team Paiya](https://open.spotify.com/artist/5UGLLBEL0U3j4OzxxgVTmk), [Grand Homme](https://open.spotify.com/artist/2F3A4fm1tsB1kBe6idGcO9) | [Révolté](https://open.spotify.com/album/3LudMCBqaRDovkc4gUeONI) | 2:36 | 2025-04-17 | 2025-05-30 |
 | [S'envolement](https://open.spotify.com/track/4qTtDG8wnFPBuMT9gX8e2d) | [Dydy Yeman](https://open.spotify.com/artist/6vW6A3qZVzesahMxmW1qvp) | [S'envolement](https://open.spotify.com/album/43kB8Cbtaz8nI0GFOUivXg) | 3:18 | 2023-03-09 | 2023-05-19 |
@@ -296,6 +296,7 @@
 | [Tchayeh](https://open.spotify.com/track/6DXBVqs3KRJtdp4XxJxLRk) | [Serge Beynaud](https://open.spotify.com/artist/5ec33wcEQ79fGKDP3SK6D1) | [Tchayeh](https://open.spotify.com/album/15ILd1c6laBM0aiS7s1lHF) | 2:56 | 2024-07-25 | 2024-11-08 |
 | [Tchokoroba](https://open.spotify.com/track/2JkqP8VfGQNXXWdNJcnHsO) | [Rémy Adan](https://open.spotify.com/artist/4C4OK8Lx2rf53IUo1FUUBo) | [Tchokoroba](https://open.spotify.com/album/2jLzAMi7FjfcUbgOYXHv6I) | 2:46 | 2025-02-06 | 2025-04-04 |
 | [Tchoutchou Kpangor](https://open.spotify.com/track/5vkNdyVfPM2j7Coke8yIU3) | [DOUPI PAPILLON](https://open.spotify.com/artist/0Ndfw3wuP0M6OTL0jv96le) | [Tchoutchou Kpangor](https://open.spotify.com/album/0ObUOMDhaZC9jlxdd4EU07) | 3:43 | 2023-06-15 | 2024-10-11 |
+| [Tchô tchô](https://open.spotify.com/track/5DzMfqbMkY4L20VvZMXWEl) | [Kadirov Mania](https://open.spotify.com/artist/7l5TdraorF9Nm4j3LTvIcK), [Renard Barakissa](https://open.spotify.com/artist/723b4uVlhopiahp6hgHGRj) | [Suprématie](https://open.spotify.com/album/74D1F1QzgjUiiMnWuyjLfq) | 3:18 | 2026-12-03 |  |
 | [TCHÔKÔRÔBA](https://open.spotify.com/track/3sUcopiGb0rdBfKNprd2Pa) | [DJ KEROZEN](https://open.spotify.com/artist/6CPW7jlE6totfvrymgqV7W), [Ste Milano](https://open.spotify.com/artist/3z0zOzORjgGBn9NdYfgRYd) | [TCHÔKÔRÔBA](https://open.spotify.com/album/1NUTQf3AsMDfcCdshXx2gL) | 3:06 | 2023-02-02 | 2023-07-07 |
 | [Terminator](https://open.spotify.com/track/7fzjepyW5Hdsk3MUqoNNs0) | [DJ KEROZEN](https://open.spotify.com/artist/6CPW7jlE6totfvrymgqV7W), [Koffi Olomide](https://open.spotify.com/artist/7e14Bh8oZXNRmZxjhhTARb) | [Terminator](https://open.spotify.com/album/4rlPB2WMMA6uSGOVtr7DA8) | 3:02 | 2023-09-28 | 2023-11-24 |
 | [Tia Lokolo](https://open.spotify.com/track/2HF3vfhadGD8031QYEi9UK) | [Kedjevara](https://open.spotify.com/artist/0aP3R0xostpYHSxtLFmny6), [Extra Musica Nouvel Horizon](https://open.spotify.com/artist/2euF0knOB1Cv50nTlXGW98) | [Tia Lokolo](https://open.spotify.com/album/1ztxb2s1GFytG2MiUhNJge) | 4:12 | 2022-05-26 | 2023-02-24 |
@@ -316,6 +317,7 @@
 | [Tu veux gâter ?](https://open.spotify.com/track/7IEJeRkgjVNp1CtkU0Pr12) | [Jojo le Barbu](https://open.spotify.com/artist/2vTdlbSIfq0koZNrQB2WV9), [Bigyne wiz](https://open.spotify.com/artist/2wEFYJGGlDtJz7hrN2USb9), [Jspeed beatz](https://open.spotify.com/artist/1n756IRf35UE7TmwSfeyPg) | [Tu veux gâter ?](https://open.spotify.com/album/7jjHgpnkOj35TqAuORFdVx) | 2:28 | 2026-02-19 | 2026-03-27 |
 | [Tui Tui](https://open.spotify.com/track/3iH43p8bTxZCYReFtkj4Lp) | [Team Paiya](https://open.spotify.com/artist/5UGLLBEL0U3j4OzxxgVTmk), [Grand Homme](https://open.spotify.com/artist/2F3A4fm1tsB1kBe6idGcO9), [L'Oiseau Rare](https://open.spotify.com/artist/4IAlTRWiKoAqAQLgyupL0U) | [Tui Tui](https://open.spotify.com/album/0oFUxlJkZJVhED9kdQw5hv) | 2:45 | 2025-09-11 | 2026-01-23 |
 | [UN PIED DEDANS](https://open.spotify.com/track/04lbmeWHODu3QBxt7oz3BX) | [Vitale](https://open.spotify.com/artist/2EIvPjbDmvkpdvqMLZ00me), [Dydy Yeman](https://open.spotify.com/artist/6vW6A3qZVzesahMxmW1qvp) | [UN PIED DEDANS](https://open.spotify.com/album/6647YsDOZIa1ayZ9VSAeNf) | 3:08 | 2026-08-20 | 2026-11-13 |
+| [Vedette](https://open.spotify.com/track/7sxebUxhdt4Rl5S43x4rkn) | [Azazou Satelite](https://open.spotify.com/artist/4IvJKBoOsYWf433rkicglV) | [Vedette](https://open.spotify.com/album/2ynPmfUjQAOPhKEv8BmJgt) | 3:17 | 2026-12-03 |  |
 | [Ventripotent](https://open.spotify.com/track/5zbEHbA8QzH4R3aHfOuEqm) | [DJ Arafat](https://open.spotify.com/artist/0ipkUaXENFuJxWcCFfXXQ8), [Naza](https://open.spotify.com/artist/7xNYY1Zkb1vks5m9ATlJok) | [Renaissance](https://open.spotify.com/album/6c0kX3fNWwvnWCttIpJsg8) | 3:16 | 2021-12-20 | 2022-02-19 |
 | [WA WA DÉ DÉ](https://open.spotify.com/track/0UvThmUxfn5IRVbChCs11I) | [Dydy Yeman](https://open.spotify.com/artist/6vW6A3qZVzesahMxmW1qvp) | [WA WA DÉ DÉ](https://open.spotify.com/album/04sYiTnXJ6ZFyTFWNYMJ0e) | 2:44 | 2024-06-06 | 2025-03-07 |
 | [Watterman](https://open.spotify.com/track/2WwolPx58TEp6qKRnwiuaM) | [Serge Beynaud](https://open.spotify.com/artist/5ec33wcEQ79fGKDP3SK6D1), [David Eto'o](https://open.spotify.com/artist/6FTQrbUiUqltYJVuBne3a6) | [Watterman](https://open.spotify.com/album/19D7JqNkNDqahu9IketHmC) | 3:39 | 2022-05-05 | 2022-09-02 |

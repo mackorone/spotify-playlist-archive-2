@@ -1,6 +1,6 @@
 {
   "description": "Tu lista favorita de Bachata \u2764\ufe0f Cover: Romeo Santos & Prince Royce",
-  "num_followers": 1783917,
+  "num_followers": 1783674,
   "original_name": "Bachata Lovers",
   "owner": {
     "name": "Spotify",
@@ -379,22 +379,6 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
-        "name": "Natti Natasha en Amargue",
-        "url": "https://open.spotify.com/album/2JMAAMlcZEg2wOl7b0fRA9"
-      },
-      "artists": [
-        {
-          "name": "NATTI NATASHA",
-          "url": "https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7"
-        }
-      ],
-      "duration_ms": 203563,
-      "name": "Desde Hoy",
-      "url": "https://open.spotify.com/track/4ob6ms155NnDHo3NcNqeue"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
         "name": "No Vas a Encontrar",
         "url": "https://open.spotify.com/album/7LEOqYU7W9dFTLwq7xoBd0"
       },
@@ -411,6 +395,22 @@
       "duration_ms": 192253,
       "name": "No Vas a Encontrar",
       "url": "https://open.spotify.com/track/1GGpgUDxD5bjEq0OSEDTvc"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
+        "name": "Natti Natasha en Amargue",
+        "url": "https://open.spotify.com/album/2JMAAMlcZEg2wOl7b0fRA9"
+      },
+      "artists": [
+        {
+          "name": "NATTI NATASHA",
+          "url": "https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7"
+        }
+      ],
+      "duration_ms": 203563,
+      "name": "Desde Hoy",
+      "url": "https://open.spotify.com/track/4ob6ms155NnDHo3NcNqeue"
     },
     {
       "added_at": "2026-11-20 05:01:19",
@@ -643,8 +643,8 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
-        "name": "Desconocidos",
-        "url": "https://open.spotify.com/album/624xcZVXB6YCcaHHmdAGL9"
+        "name": "Qu\u00edmica",
+        "url": "https://open.spotify.com/album/4pt3YzSijT0QJBowxRd7Jm"
       },
       "artists": [
         {
@@ -652,9 +652,9 @@
           "url": "https://open.spotify.com/artist/3EVZsBWq5KqdtS6eVNHN8d"
         }
       ],
-      "duration_ms": 170170,
-      "name": "Desconocidos",
-      "url": "https://open.spotify.com/track/0qkXMXSaDVQfQ7qiP9DDGU"
+      "duration_ms": 188677,
+      "name": "Qu\u00edmica",
+      "url": "https://open.spotify.com/track/3Gq7jBOYcn2SsbTdfEFWtU"
     },
     {
       "added_at": "2026-11-20 05:01:19",
@@ -731,8 +731,8 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
-        "name": "Qu\u00edmica",
-        "url": "https://open.spotify.com/album/4pt3YzSijT0QJBowxRd7Jm"
+        "name": "Desconocidos",
+        "url": "https://open.spotify.com/album/624xcZVXB6YCcaHHmdAGL9"
       },
       "artists": [
         {
@@ -740,25 +740,9 @@
           "url": "https://open.spotify.com/artist/3EVZsBWq5KqdtS6eVNHN8d"
         }
       ],
-      "duration_ms": 188677,
-      "name": "Qu\u00edmica",
-      "url": "https://open.spotify.com/track/3Gq7jBOYcn2SsbTdfEFWtU"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
-        "name": "1ra. Cita",
-        "url": "https://open.spotify.com/album/0YlPvYXJhtn2a74qgG5zQ3"
-      },
-      "artists": [
-        {
-          "name": "Henry Santos",
-          "url": "https://open.spotify.com/artist/1cUfMJtWJXfhTQvYGJQtaF"
-        }
-      ],
-      "duration_ms": 234000,
-      "name": "1ra. Cita",
-      "url": "https://open.spotify.com/track/6BOUinUGu3mTwcRgrh22Ia"
+      "duration_ms": 170170,
+      "name": "Desconocidos",
+      "url": "https://open.spotify.com/track/0qkXMXSaDVQfQ7qiP9DDGU"
     },
     {
       "added_at": "2026-11-20 05:01:19",
@@ -775,6 +759,22 @@
       "duration_ms": 234431,
       "name": "El Amante",
       "url": "https://open.spotify.com/track/75o9TCfKzMTpNJ5QrHvrdj"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
+        "name": "1ra. Cita",
+        "url": "https://open.spotify.com/album/0YlPvYXJhtn2a74qgG5zQ3"
+      },
+      "artists": [
+        {
+          "name": "Henry Santos",
+          "url": "https://open.spotify.com/artist/1cUfMJtWJXfhTQvYGJQtaF"
+        }
+      ],
+      "duration_ms": 234000,
+      "name": "1ra. Cita",
+      "url": "https://open.spotify.com/track/6BOUinUGu3mTwcRgrh22Ia"
     },
     {
       "added_at": "2026-11-20 05:01:19",
@@ -891,18 +891,18 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
-        "name": "La Rueda",
-        "url": "https://open.spotify.com/album/4wOmtNiEwFgpJkMqpPvw2k"
+        "name": "De Azua Pal\u00b4mundo, Vol. 2",
+        "url": "https://open.spotify.com/album/0BhAPJv3CwI0LbXes1HJHL"
       },
       "artists": [
         {
-          "name": "Ralphy Dreamz",
-          "url": "https://open.spotify.com/artist/5elxYg57OGXnqXm6wZDmvm"
+          "name": "Luis Miguel Del Amargue",
+          "url": "https://open.spotify.com/artist/0tJDMMp9vT1q6zrPih0yFQ"
         }
       ],
-      "duration_ms": 235500,
-      "name": "La Rueda",
-      "url": "https://open.spotify.com/track/1IhFRotuBhS4jJGxfk10LR"
+      "duration_ms": 209000,
+      "name": "Que Voy a Hacer",
+      "url": "https://open.spotify.com/track/5PeTkjViSGyv9Zo8Gq9QjQ"
     }
   ],
   "unique_name": "Bachata Lovers",

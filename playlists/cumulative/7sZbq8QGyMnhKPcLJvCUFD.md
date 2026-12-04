@@ -4,7 +4,7 @@
 
 > The best NCS songs that are copyright free and safe music for gaming, live streaming, studying\. Official playlist from NoCopyrightSounds\. Cover: Don Diablo
 
-2,492 songs - 5 day 12 hr 3 min
+2,493 songs - 5 day 12 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -400,6 +400,7 @@
 | [CONNECTION](https://open.spotify.com/track/6fTL9rV3H58MCjRc6kXx8p) | [Rxm リム](https://open.spotify.com/artist/6xQr9sbtrCuoW4qJoATNLB) | [CONNECTION](https://open.spotify.com/album/0QPEm7KBy0Pk9lWDICefku) | 1:48 | 2026-11-22 |  |
 | [Consume Me](https://open.spotify.com/track/2eBajT1oKY0ugtD1Lc5zaq) | [CITYWLKR](https://open.spotify.com/artist/37195HH4Ces0cQkYr4rSCU), [Voicians](https://open.spotify.com/artist/5DNApAt05XowaylsOJo1eW) | [Consume Me](https://open.spotify.com/album/4Z5cARDkDPUcU2i5ona0GH) | 5:12 | 2023-01-13 | 2023-04-28 |
 | [Consume Me](https://open.spotify.com/track/3eJgnI6zPSAyeHQrbQRI7G) | [CITYWLKR](https://open.spotify.com/artist/37195HH4Ces0cQkYr4rSCU), [Voicians](https://open.spotify.com/artist/5DNApAt05XowaylsOJo1eW) | [Consume Me](https://open.spotify.com/album/75nnZkLL1B0tYHJDR3RKMv) | 5:12 | 2026-11-22 |  |
+| [control](https://open.spotify.com/track/1n0fRRT5vuSHi7yLg0fcdg) | [CXSMPX](https://open.spotify.com/artist/5Oqwobm3opos4qxXF5jLhA) | [control](https://open.spotify.com/album/42pkXP2QLLTMvekBMIEsr1) | 3:40 | 2026-12-03 |  |
 | [Control](https://open.spotify.com/track/46MUbxLye12SKBN7xHg3CF) | [Unknown Brain](https://open.spotify.com/artist/0okpgBQamDqOZazBeH0J3I), [Jex](https://open.spotify.com/artist/0NO8SsF6umjI3iQJzTycVF), [Rival](https://open.spotify.com/artist/4u1nYxjl132D6rcMeYQ6Zz) | [Control](https://open.spotify.com/album/3WEPzTQTjVJSCVv0lKEKq0) | 2:46 | 2023-08-08 | 2024-03-13 |
 | [Control](https://open.spotify.com/track/3U7pqcZePqk0ssupTC37NK) | [Unknown Brain](https://open.spotify.com/artist/0okpgBQamDqOZazBeH0J3I), [Rival](https://open.spotify.com/artist/4u1nYxjl132D6rcMeYQ6Zz), [Jex](https://open.spotify.com/artist/0NO8SsF6umjI3iQJzTycVF) | [Control](https://open.spotify.com/album/3PScfYISMYH5HBO4u0yo7n) | 2:46 | 2026-11-22 |  |
 | [Cool](https://open.spotify.com/track/18r66ZhBEkpOy5oUVeNN8D) | [MAGNUS](https://open.spotify.com/artist/7aL5FxPB3DZPA4ZzJc7sFf), [Unread](https://open.spotify.com/artist/1t4zXUOD1mDn5Ng5cBe9oy), [Alessia Labate](https://open.spotify.com/artist/3znJOYi3CDM5ZQkbo6kmjd) | [Cool](https://open.spotify.com/album/1ytglq7RmfSUWW5kR17KxT) | 2:21 | 2026-11-22 |  |

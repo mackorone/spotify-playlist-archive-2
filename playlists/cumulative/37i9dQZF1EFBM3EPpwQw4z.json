@@ -179,6 +179,28 @@
     },
     {
       "album": {
+        "name": "Emergency Loop",
+        "url": "https://open.spotify.com/album/41xG3nkj5Lbb126IxngC4t"
+      },
+      "artists": [
+        {
+          "name": "VNSSA",
+          "url": "https://open.spotify.com/artist/6fjbZ7zQBYEy3kvB5JL5PM"
+        },
+        {
+          "name": "KLP",
+          "url": "https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 325023,
+      "name": "Another Place (feat. KLP)",
+      "url": "https://open.spotify.com/track/0lShoNr7ikcQVNCB5oncKr"
+    },
+    {
+      "album": {
         "name": "Giver",
         "url": "https://open.spotify.com/album/01cbm7RUoB7Xs9A4lrzPyd"
       },

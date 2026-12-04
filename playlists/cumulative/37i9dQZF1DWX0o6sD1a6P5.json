@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-29",
-  "description": "The hottest Afrobeats, Afropop and Afro-Caribbean hits, all in one place. Cover: Tiakola x Jorja Smith",
+  "description": "The hottest Afrobeats, Afropop and Afro-Caribbean hits, all in one place. Cover: Aya Nakamura",
   "name": "Afro Hits",
   "tracks": [
     {
@@ -3298,6 +3298,28 @@
       "duration_ms": 175053,
       "name": "C'est mort",
       "url": "https://open.spotify.com/track/3QFUkZtiiFUNSOxsHBjf6r"
+    },
+    {
+      "album": {
+        "name": "C'EST PAS UN JEU",
+        "url": "https://open.spotify.com/album/0eoQiYeUFsYKgFmHy9wJEL"
+      },
+      "artists": [
+        {
+          "name": "Himra",
+          "url": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+        },
+        {
+          "name": "Mauvais djo",
+          "url": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224397,
+      "name": "C'EST PAS UN JEU",
+      "url": "https://open.spotify.com/track/0bRdi0cqdcC0Y0DDmOx1eE"
     },
     {
       "album": {
@@ -15004,7 +15026,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 172000,
       "name": "Paysage",
       "url": "https://open.spotify.com/track/4fTMiWoGKTcFgSROCiYoLA"
@@ -17055,6 +17077,24 @@
     },
     {
       "album": {
+        "name": "Sentiment Moko",
+        "url": "https://open.spotify.com/album/2EnFSSoA8SLzhv1cUlrSNy"
+      },
+      "artists": [
+        {
+          "name": "KeBlack",
+          "url": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136076,
+      "name": "Sentiment Moko",
+      "url": "https://open.spotify.com/track/62RfM8Sr48JIZ1SHDavP88"
+    },
+    {
+      "album": {
         "name": "Sentiments",
         "url": "https://open.spotify.com/album/5TR28HTV1YVgMZqO0S89oH"
       },
@@ -17580,7 +17620,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 129230,
       "name": "Somay\u00e9",
       "url": "https://open.spotify.com/track/1bBoK40Rb0LvRDXyJSxCYj"

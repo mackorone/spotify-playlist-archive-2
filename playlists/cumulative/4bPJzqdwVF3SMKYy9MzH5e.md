@@ -4,7 +4,7 @@
 
 > 
 
-2,480 songs - 5 day 13 hr 19 min
+2,483 songs - 5 day 13 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -84,6 +84,7 @@
 | [</3makeitworse.Mp166<3](https://open.spotify.com/track/6bgee2UykHPh01e9tzmgLt) | [Slur S1nt6n6](https://open.spotify.com/artist/4sON5Fk1puHg1G5oMpTaAN) | [</3makeitworse.Mp166<3](https://open.spotify.com/album/2qqqVp5LkPtozHKFOwcoz3) | 1:54 | 2021-08-05 |  |
 | [<demons>](https://open.spotify.com/track/4YhG0wYSsxcpe3RGeXgj9v) | [Kim Petras](https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J) | [TURN OFF THE LIGHT](https://open.spotify.com/album/6uqXwF2cBNS3V4fw8YM575) | 1:57 | 2022-02-18 |  |
 | [<maybe> it's my fault](https://open.spotify.com/track/5qMq8ITRVuTwqd2pDL0gff) | [WILLOW](https://open.spotify.com/artist/3rWZHrfrsPBxVy692yAIxF) | [<COPINGMECHANISM>](https://open.spotify.com/album/0oMXn0MNLNyvB4iJPZXOuV) | 2:39 | 2023-04-23 |  |
+| [>>> \(FWD\)](https://open.spotify.com/track/5t36OE0vfmJ5wf4BqYIh8w) | [3l3d3p](https://open.spotify.com/artist/1Q2WlUWRQZVxpBBO4UHRV5) | [General!](https://open.spotify.com/album/7yQGaOzvjsb3OlZxSqnLpU) | 2:41 | 2026-12-04 |  |
 | [\\\\\\](https://open.spotify.com/track/6eKSIGhYDpuaqRssFGclTs) | [c678924](https://open.spotify.com/artist/1s7yEBXZWlCUwSQQ4Jljnc) | [678924](https://open.spotify.com/album/5p0jdAqW3vkJdMH5cGgONn) | 1:33 | 2022-11-23 |  |
 | [A Cold Freezin' Night](https://open.spotify.com/track/5E0zmXN9E5gJREtMadj0rd) | [The Books](https://open.spotify.com/artist/4UvhuGdFf75Cfan7lEU1J1) | [The Way Out](https://open.spotify.com/album/7GutGLnvQaDBedEDbwHIvM) | 3:22 | 2021-08-05 |  |
 | [A Devil's Touch in the Midwest](https://open.spotify.com/track/0W2CHYtNLuEBJCCuqOona7) | [Macabre Plaza](https://open.spotify.com/artist/7r8EHfxHZHU16sUV3BEH1t) | [An Old Smile](https://open.spotify.com/album/6CqtWGd1BcpvH4bDTIMvua) | 1:08 | 2022-10-13 |  |
@@ -1449,6 +1450,7 @@
 | [MURDER DEATH KILL](https://open.spotify.com/track/5uktdc4mnFoe0C4fk1BiAg) | [HEALTH](https://open.spotify.com/artist/6FfjnGXMhxSsJTuGLWBDth), [Ada Rook](https://open.spotify.com/artist/1x1MfkVjf8yEzwKhAYZtPY), [PlayThatBoiZay](https://open.spotify.com/artist/04eqrYwakzHXxRABNRWbwM) | [DISCO4 :: PART II](https://open.spotify.com/album/4pk3IXbfaU0cK7oHuEdbEJ) | 2:01 | 2022-11-10 |  |
 | [Murder on My Mind](https://open.spotify.com/track/7eBqSVxrzQZtK2mmgRG6lC) | [YNW Melly](https://open.spotify.com/artist/1cNDP5yjU5vjeR8qMf4grg) | [I AM YOU](https://open.spotify.com/album/7naY6j4wcgUxfHB98G79CW) | 4:28 | 2021-08-05 |  |
 | [Murders](https://open.spotify.com/track/0AFydkgl5Creero3gNjqvF) | [Miracle Musical](https://open.spotify.com/artist/2FRXiAz5Uz78LLLSwEUhLt) | [Hawaii: Part II](https://open.spotify.com/album/1CbtBQqibzdxhmpiLD7vzN) | 3:42 | 2021-08-05 |  |
+| [Music and Me](https://open.spotify.com/track/23c1TrkpPPYOcJT6DYRRPH) | [fakemink](https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi) | [Music and Me](https://open.spotify.com/album/1TGE1fYvsSXrLabduuvPdJ) | 2:06 | 2026-12-03 |  |
 | [MUSIC BOX](https://open.spotify.com/track/1FXB6Ws5Vp0clbyqSxUqTr) | [CMTEN](https://open.spotify.com/artist/3ReVTyprRfKmKquryr9UeA) | [MUSIC BOX](https://open.spotify.com/album/4FdAkhYfsuzkBy2z5elUAy) | 3:17 | 2022-02-04 |  |
 | [Musical Genius](https://open.spotify.com/track/5IN1WK3kO5YjJ7mNHph3bm) | [Dorian Electra](https://open.spotify.com/artist/202HZzqKvPsMHcbwnDZx7u) | [Flamboyant \(Deluxe\)](https://open.spotify.com/album/1NcvdqVDbyvZFaZW0cptZe) | 1:55 | 2022-06-08 |  |
 | [Mutant Exotic](https://open.spotify.com/track/73bJ5zBhjkY6alC6mpupgr) | [LSDXOXO](https://open.spotify.com/artist/2M2blWl1LBN2UoxlJdaug2) | [Dedicated 2 Disrespect EP](https://open.spotify.com/album/5RoqnNPtlVOM1blmKaLlv8) | 3:51 | 2026-03-30 |  |
@@ -1775,7 +1777,7 @@
 | [Reflections](https://open.spotify.com/track/5Zf25eS8E1znm9mez4cGsm) | [Toshifumi Hinata](https://open.spotify.com/artist/08tfDO4dSrwxax35a3HIMC) | [ひとつぶの海](https://open.spotify.com/album/0k4j3uetJHFATIt4VxwCPz) | 2:10 | 2022-10-31 |  |
 | [REI AMI](https://open.spotify.com/track/7BacijGqi0XJDN5thJFlt7) | [REI AMI](https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5) | [FOIL](https://open.spotify.com/album/7D2GIBF8kzc2WDouhqoRa4) | 2:36 | 2021-09-08 |  |
 | [reivelations](https://open.spotify.com/track/1zW7q0oseTmYV1NZKa4XMF) | [REI AMI](https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5) | [FOIL](https://open.spotify.com/album/7D2GIBF8kzc2WDouhqoRa4) | 0:33 | 2021-09-08 |  |
-| [Remain \- Mixed](https://open.spotify.com/track/1DkhbVztJlCV91j5M3lgSP) | [Slam](https://open.spotify.com/artist/3dvQNG65MMzLa0Cosf6Ztq) | [DJ\-Kicks \(Robert Hood\) \[DJ Mix\]](https://open.spotify.com/album/5PWn0llSl0y4RSVuVwwrjZ) | 3:51 | 2026-03-05 |  |
+| [Remain \- Mixed](https://open.spotify.com/track/1DkhbVztJlCV91j5M3lgSP) | [Slam](https://open.spotify.com/artist/4dUWQE8zONXTMeDtrZ7SjS) | [DJ\-Kicks \(Robert Hood\) \[DJ Mix\]](https://open.spotify.com/album/5PWn0llSl0y4RSVuVwwrjZ) | 3:51 | 2026-03-05 |  |
 | [Remember \(feat\. Ty Dolla $ign\)](https://open.spotify.com/track/0apCIaqGTn0zJ2Xiwh8Ftg) | [KATIE](https://open.spotify.com/artist/2nDC4PH8XE1gHeeAxVLXRO), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq) | [Remember \(feat\. Ty Dolla $ign\)](https://open.spotify.com/album/2JXkfP70zDFfrTxeNrntYY) | 3:04 | 2021-08-05 |  |
 | [remember the times we had](https://open.spotify.com/track/6lamQh2uPvhdZ4QI9mFvoI) | [omgkirby](https://open.spotify.com/artist/6LlLRudDi60Uy4jcmOSEs1) | [remember the times we had](https://open.spotify.com/album/1BbI1dJTLWl0415qEqqubL) | 1:40 | 2021-08-05 |  |
 | [Remember When](https://open.spotify.com/track/5naar7XewEOAjOywIp6Jjq) | [Wallows](https://open.spotify.com/artist/0NIPkIjTV8mB795yEIiPYL) | [Nothing Happens](https://open.spotify.com/album/7eed9MBclFPjjjvotfR2e9) | 2:35 | 2021-08-05 |  |
@@ -2198,6 +2200,7 @@
 | [think of you](https://open.spotify.com/track/0phoyYg8cCu9nQfrjuIyxX) | [NEW YORK](https://open.spotify.com/artist/6SLzOcVFLuSRuJ0DNOpz0Z) | [think of you / 2am](https://open.spotify.com/album/4z6TTItKzcy42zvgdarCX7) | 4:07 | 2026-01-13 |  |
 | [This Ain't A Scene, It's An Arms Race](https://open.spotify.com/track/1oagRT7LfpVlNJN6FSZDGp) | [Fall Out Boy](https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX) | [Infinity On High](https://open.spotify.com/album/0hHopYqXhuvYSHtVyrcb1g) | 3:32 | 2021-08-05 |  |
 | [This Charming Man \- 2011 Remaster](https://open.spotify.com/track/1FvDJ9KGxcqwv1utyPL3JZ) | [The Smiths](https://open.spotify.com/artist/3yY2gUcIsjMr8hjo51PoJ8) | [The Smiths](https://open.spotify.com/album/6cI1XoZsOhkyrCwtuI70CN) | 2:42 | 2022-02-04 |  |
+| [This Could Be Us](https://open.spotify.com/track/4jTiyLlOJVJj3mCr7yfPQD) | [Rae Sremmurd](https://open.spotify.com/artist/7iZtZyCzp3LItcw1wtPI3D) | [SremmLife](https://open.spotify.com/album/6eDx949ONWDCN0O22wFZf7) | 3:26 | 2026-12-04 |  |
 | [This Could Build Us a Home](https://open.spotify.com/track/7Cp2PE6Id35QlK1pIpu7X9) | [The Garden](https://open.spotify.com/artist/4UVlSeEFDPmlkYKaRMRoOz) | [haha](https://open.spotify.com/album/2tH1S9Q2RUcLrOizMy9I1K) | 2:00 | 2022-06-06 |  |
 | [This Feeling](https://open.spotify.com/track/3vefdW0Zsk57Qn0qxXeVCI) | [my!lane](https://open.spotify.com/artist/5AEk8UqmJ2lCUG3xke82Or) | [Sakura's Shadows](https://open.spotify.com/album/2Ve9vOvILPIDomVfrFr4bH) | 2:43 | 2022-02-04 |  |
 | [This Is How We Do It](https://open.spotify.com/track/6uQKuonTU8VKBz5SHZuQXD) | [Montell Jordan](https://open.spotify.com/artist/0iVrCROxeyon7MZUW3MfzT), [Wino](https://open.spotify.com/artist/2UEm3mXEPGyxeWQJYc8WSx) | [This Is How We Do It](https://open.spotify.com/album/4GZFWGyRE8SfRw8wEu3WoL) | 3:58 | 2021-08-05 |  |

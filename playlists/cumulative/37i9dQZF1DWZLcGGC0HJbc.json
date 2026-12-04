@@ -510,7 +510,7 @@
       ],
       "date_added": "2025-01-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 204653,
       "name": "Autopilot",
       "url": "https://open.spotify.com/track/6NeKTunrQMG4nPNjlNxYCm"
@@ -6226,6 +6226,24 @@
       "duration_ms": 268778,
       "name": "Wild Mountain Thyme",
       "url": "https://open.spotify.com/track/1uDOVXkGFMJlsTndb2h3Mk"
+    },
+    {
+      "album": {
+        "name": "The Great Divide",
+        "url": "https://open.spotify.com/album/2fnkyn9EybagIoFJ7a13oz"
+      },
+      "artists": [
+        {
+          "name": "Noah Kahan",
+          "url": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 297262,
+      "name": "Willing and Able",
+      "url": "https://open.spotify.com/track/6pk6E0SZxILzfaAGFngxEs"
     },
     {
       "album": {

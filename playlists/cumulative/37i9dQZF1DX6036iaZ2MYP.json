@@ -1,8 +1,26 @@
 {
   "date_first_scraped": "2022-07-19",
-  "description": "Tracks popping off in the Afro scene. Cover: LinLin x Theodora",
+  "description": "Tracks popping off in the Afro scene. Cover: Lil Kesh",
   "name": "Afro Station",
   "tracks": [
+    {
+      "album": {
+        "name": "LO$",
+        "url": "https://open.spotify.com/album/5RwrsID65LZpVuIhYv6lsm"
+      },
+      "artists": [
+        {
+          "name": "Minz",
+          "url": "https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158181,
+      "name": "0pay",
+      "url": "https://open.spotify.com/track/3jiDWRbHgavViEFVHTBF9A"
+    },
     {
       "album": {
         "name": "100K",
@@ -644,7 +662,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 168591,
       "name": "AFFECTION (feat. Genezio)",
       "url": "https://open.spotify.com/track/16HcZnsLVs8wIZSrvK5lL5"
@@ -1020,6 +1038,28 @@
       "duration_ms": 148474,
       "name": "ALL NIGHT LONG",
       "url": "https://open.spotify.com/track/5DvdtBY6G6swbOsS1nwhfY"
+    },
+    {
+      "album": {
+        "name": "All Over Me",
+        "url": "https://open.spotify.com/album/00LxxfL5tc7pZ1ZvmAAUzZ"
+      },
+      "artists": [
+        {
+          "name": "Lil Kesh",
+          "url": "https://open.spotify.com/artist/38XiDu0kK3Z5jdHUDqBzNT"
+        },
+        {
+          "name": "Young Jonn",
+          "url": "https://open.spotify.com/artist/4JM1zsVj1pt38Q8mhv5teI"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164788,
+      "name": "All Over Me",
+      "url": "https://open.spotify.com/track/4SEaNUI2xC4iBqvs5fA1yT"
     },
     {
       "album": {
@@ -5164,7 +5204,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 156610,
       "name": "CA$H OUT",
       "url": "https://open.spotify.com/track/0wPfrIdkJq1w6oQX3h6mdi"
@@ -5817,6 +5857,24 @@
     },
     {
       "album": {
+        "name": "Charmante",
+        "url": "https://open.spotify.com/album/12ZpWYDS037ylSIdm5g402"
+      },
+      "artists": [
+        {
+          "name": "Varaine Ben",
+          "url": "https://open.spotify.com/artist/6dP1hrA6zbtVabsfbjiTL8"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224052,
+      "name": "Charmante",
+      "url": "https://open.spotify.com/track/4A4V4SF48Op7EuHChOTO0I"
+    },
+    {
+      "album": {
         "name": "RDF",
         "url": "https://open.spotify.com/album/3lBcud1MgtDd45B7SMrZ1S"
       },
@@ -6350,7 +6408,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 169565,
       "name": "Colado Na Bo",
       "url": "https://open.spotify.com/track/6PJD8inlYxWwZfF6VWB87r"
@@ -10452,7 +10510,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 261067,
       "name": "FIN KANOU",
       "url": "https://open.spotify.com/track/1YsgIvcAD491KMZWgLgUJp"
@@ -13512,6 +13570,28 @@
       "duration_ms": 130000,
       "name": "International Party",
       "url": "https://open.spotify.com/track/29LLFp0xnO2DjIZAWeljje"
+    },
+    {
+      "album": {
+        "name": "Comfort Zone Vol 1",
+        "url": "https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8"
+      },
+      "artists": [
+        {
+          "name": "Boj",
+          "url": "https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW"
+        },
+        {
+          "name": "Kunmie",
+          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161632,
+      "name": "Into You",
+      "url": "https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH"
     },
     {
       "album": {
@@ -17740,7 +17820,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 171805,
       "name": "Me Sisi",
       "url": "https://open.spotify.com/track/02w07PEgTDY7IiuGWhqBWM"
@@ -22922,7 +23002,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 171428,
       "name": "POSITION",
       "url": "https://open.spotify.com/track/0oQt33z06qIMUrFPO8C5Nw"
@@ -24972,6 +25052,24 @@
       "duration_ms": 146468,
       "name": "SHINO",
       "url": "https://open.spotify.com/track/3fFA0WjTKhmzUvZfs7oSMP"
+    },
+    {
+      "album": {
+        "name": "Shonba",
+        "url": "https://open.spotify.com/album/0oURm63MASKd1R3TJpK1es"
+      },
+      "artists": [
+        {
+          "name": "Bella Shmurda",
+          "url": "https://open.spotify.com/artist/7kK5badbqOjd8WlT2XWMeM"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "Shonba",
+      "url": "https://open.spotify.com/track/4V0GPGZRxpoJ3rvbG7bhlp"
     },
     {
       "album": {
@@ -27337,6 +27435,28 @@
     },
     {
       "album": {
+        "name": "TOP MODEL",
+        "url": "https://open.spotify.com/album/2dKq7HX8a304T4cAItlWdq"
+      },
+      "artists": [
+        {
+          "name": "Supremnova",
+          "url": "https://open.spotify.com/artist/4fUvYApN6RKS0A4oPnHciR"
+        },
+        {
+          "name": "Jemma's Palace",
+          "url": "https://open.spotify.com/artist/3RHXu7mYWlyIhAzg7HkkmZ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 94000,
+      "name": "TOP MODEL",
+      "url": "https://open.spotify.com/track/5jZUfFtCnqzkuEaF46XyBJ"
+    },
+    {
+      "album": {
         "name": "Tornado",
         "url": "https://open.spotify.com/album/2zQhdFu3XNlJe6hvZwKQ6U"
       },
@@ -27586,6 +27706,24 @@
       "duration_ms": 155860,
       "name": "Traboski",
       "url": "https://open.spotify.com/track/2woGTVY8Vx46aYuXfMmwwE"
+    },
+    {
+      "album": {
+        "name": "Euphoria",
+        "url": "https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW"
+      },
+      "artists": [
+        {
+          "name": "Zinoleesky",
+          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 7",
+      "url": "https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW"
     },
     {
       "album": {

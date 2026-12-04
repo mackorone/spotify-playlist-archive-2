@@ -2,7 +2,7 @@
 
 ### [Grand Theft Auto Official Playlist](https://open.spotify.com/playlist/37i9dQZF1DX6RSJAsEDz7H)
 
-> Listen to all the music from Grand Theft Auto VI, out NOW!
+> Listen to all the music from <a href="spotify:webview:editorial\-gta\-vi">Grand Theft Auto VI</a> and more, out NOW!
 
 308 songs - 20 hr 3 min
 

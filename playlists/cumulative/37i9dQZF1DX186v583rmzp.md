@@ -4,7 +4,7 @@
 
 > Real rap music from the golden era.
 
-237 songs - 16 hr 54 min
+238 songs - 16 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -123,7 +123,7 @@
 | [In Baltimore](https://open.spotify.com/track/23pzem7llHfO63hvD7fHSh) | [K\-Mack](https://open.spotify.com/artist/3tHcdFp6JmDHNYnK1wHARp) | [UnLimited](https://open.spotify.com/album/0UNjrR71cw9CU0TVhiFTOs) | 4:22 | 2021-12-16 | 2022-02-25 |
 | [Insane in the Brain](https://open.spotify.com/track/1oTHteQbmJw15rPxPVXUTv) | [Cypress Hill](https://open.spotify.com/artist/4P0dddbxPil35MNN9G2MEX) | [Black Sunday](https://open.spotify.com/album/02lktkm4J7K7N8T63Gm7KX) | 3:28 | 2022-07-13 |  |
 | [Intergalactic \- Remastered 2009](https://open.spotify.com/track/5fpizYGbi5IQoEraj6FP0R) | [Beastie Boys](https://open.spotify.com/artist/03r4iKL2g2442PT9n2UKsx) | [Hello Nasty \(Deluxe Edition/Remastered\)](https://open.spotify.com/album/6eGYLONkDMja0MNtZWnRRB) | 3:51 | 2022-07-13 |  |
-| [Invocation](https://open.spotify.com/track/1zS4PMsHfkSXPkzrEkCkC6) | [Common](https://open.spotify.com/artist/2GHclqNVjqGuiE5mA7BEoc) | [One Day It'll All Make Sense](https://open.spotify.com/album/6nXto9rlPmmhdoUmGMKbtE) | 2:14 | 2021-12-16 |  |
+| [Invocation](https://open.spotify.com/track/1zS4PMsHfkSXPkzrEkCkC6) | [Common](https://open.spotify.com/artist/2GHclqNVjqGuiE5mA7BEoc) | [One Day It'll All Make Sense](https://open.spotify.com/album/6nXto9rlPmmhdoUmGMKbtE) | 2:14 | 2021-12-16 | 2026-12-03 |
 | [It Ain't Hard to Tell](https://open.spotify.com/track/2CPturRUlpvirYr7VpkXCV) | [Nas](https://open.spotify.com/artist/20qISvAhX20dpIbOOzGK3q) | [Illmatic](https://open.spotify.com/album/3kEtdS2pH6hKcMU9Wioob1) | 3:22 | 2021-12-16 |  |
 | [It Was A Good Day](https://open.spotify.com/track/2lUirvUhqfBqJzUvk4tLoK) | [Ice Cube](https://open.spotify.com/artist/3Mcii5XWf6E0lrY3Uky4cA) | [The Predator \(World\) \[Explicit\]](https://open.spotify.com/album/47PmvCtma4WBbGQ7SZ78XZ) | 4:19 | 2021-12-16 | 2022-07-29 |
 | [It Was A Good Day](https://open.spotify.com/track/2qOm7ukLyHUXWyR4ZWLwxA) | [Ice Cube](https://open.spotify.com/artist/3Mcii5XWf6E0lrY3Uky4cA) | [The Predator](https://open.spotify.com/album/71HM1CMYWeZzws8pyiEn46) | 4:20 | 2022-07-13 | 2024-04-19 |
@@ -176,6 +176,7 @@
 | [Put Your Hands Where My Eyes Could See \(feat\. Jamal\)](https://open.spotify.com/track/1NHwvBmrUje4L1dxfWnXCH) | [Busta Rhymes](https://open.spotify.com/artist/1YfEcTuGvBQ8xSD1f53UnK), [Jamal](https://open.spotify.com/artist/7wljsIwScBNShUPFULDCB3) | [When Disaster Strikes...](https://open.spotify.com/album/6nPdlsKWGOFepgMMXTZReP) | 3:14 | 2021-12-16 |  |
 | [Quiet Storm](https://open.spotify.com/track/6nwAubYnLGl7F7cDuOoVLp) | [Mobb Deep](https://open.spotify.com/artist/6O2zJ0tId7g07yzHtX0yap) | [Murda Muzik](https://open.spotify.com/album/25NNQGZBd9oLAO1xTeq5oQ) | 4:25 | 2022-01-13 |  |
 | [Ready or Not](https://open.spotify.com/track/3vZO25GdYuqFrR1kzZADnp) | [Fugees](https://open.spotify.com/artist/2WKdxPFRD7IqZvlIAvhMgY), [Ms\. Lauryn Hill](https://open.spotify.com/artist/2Mu5NfyYm8n5iTomuKAEHl), [Wyclef Jean](https://open.spotify.com/artist/7aBzpmFXB4WWpPl2F7RjBe), [Pras](https://open.spotify.com/artist/0kJMPTXq7h3ztpDukSx5iD) | [The Score \(Expanded Edition\)](https://open.spotify.com/album/18XFe4CPBgVezXkxZP6rTb) | 3:46 | 2022-07-13 | 2024-04-19 |
+| [Real Hip\-Hop](https://open.spotify.com/track/7Kutf53V4k0CvU4nKu5oK6) | [Das EFX](https://open.spotify.com/artist/0auu2itHTxEdAMRHvx7CyG) | [Hold It Down](https://open.spotify.com/album/2t70lfxoIbKZHKFKN9ZnqE) | 4:07 | 2024-06-28 |  |
 | [Real Muthaphuckkin G's](https://open.spotify.com/track/4G19iP1Ltd4GLknCiS2k7y) | [Eazy\-E](https://open.spotify.com/artist/7B4hKK0S9QYnaoqa9OuwgX) | [It's On \(Dr\. Dre\) 187um Killa](https://open.spotify.com/album/71eBk8GA96rDQYOhIparqH) | 5:32 | 2021-12-16 | 2022-07-29 |
 | [Real Muthaphuckkin G's](https://open.spotify.com/track/7q6lr1W6cmGWijl5kCv5RG) | [Eazy\-E](https://open.spotify.com/artist/7B4hKK0S9QYnaoqa9OuwgX) | [It's On \(Dr\. Dre\) 187um Killa](https://open.spotify.com/album/1SZNTl621XOcjFwOKtVy56) | 5:32 | 2023-10-11 | 2024-04-19 |
 | [Real Muthaphuckkin' G's](https://open.spotify.com/track/53BZ6XygAoubR5DU5w38Vq) | [Eazy\-E](https://open.spotify.com/artist/7B4hKK0S9QYnaoqa9OuwgX) | [Gangsta Memorial](https://open.spotify.com/album/63e4jpPrJzjGsTxM4QOOFb) | 5:32 | 2022-07-13 | 2023-09-15 |

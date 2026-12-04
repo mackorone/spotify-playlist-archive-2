@@ -2,7 +2,7 @@
 
 ### [christmas songs 2026 🎄holiday music](https://open.spotify.com/playlist/3H1QVmsldwybLKBNwpa8IA)
 
-> All I Want For Christmas Is...this playlist! Listen to your fav holiday classics here.
+> All I Want For Christmas Is...this playlist! Listen to your fav holiday classics here\.  <a href="https://shop.sonymusic.ca/collections/holiday">Shop Here!</a>
 
 181 songs - 9 hr 43 min
 

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 15911,
+  "num_followers": 15912,
   "original_name": "This Is Tony! Toni! Ton\u00e9!",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awy8gAAAAADQoBuRfjtmlh0oTgjyvxlp",
+  "snapshot_id": "aw4OAAAAAAApsVGrNPEV8uVW22n1Bzsp",
   "tracks": [
     {
       "added_at": null,
@@ -335,8 +335,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "House Of Music",
-        "url": "https://open.spotify.com/album/3I4ObAZqVRcENUqxwv10If"
+        "name": "House Party II (I Don't Know What You Come To Do)",
+        "url": "https://open.spotify.com/album/4SbpI46qdXCwKnbpjfYLLI"
       },
       "artists": [
         {
@@ -344,9 +344,9 @@
           "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
         }
       ],
-      "duration_ms": 301800,
-      "name": "Holy Smokes & Gee Whiz",
-      "url": "https://open.spotify.com/track/6oy8I8FQl5riiH0zZKDoBU"
+      "duration_ms": 255133,
+      "name": "House Party II (I Don't Know What You Come To Do) - Single Version",
+      "url": "https://open.spotify.com/track/3VunH0kgoUEcR4Yq6ACgCH"
     },
     {
       "added_at": null,
@@ -367,8 +367,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "House Party II (I Don't Know What You Come To Do)",
-        "url": "https://open.spotify.com/album/4SbpI46qdXCwKnbpjfYLLI"
+        "name": "House Of Music",
+        "url": "https://open.spotify.com/album/3I4ObAZqVRcENUqxwv10If"
       },
       "artists": [
         {
@@ -376,9 +376,9 @@
           "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
         }
       ],
-      "duration_ms": 255133,
-      "name": "House Party II (I Don't Know What You Come To Do) - Single Version",
-      "url": "https://open.spotify.com/track/3VunH0kgoUEcR4Yq6ACgCH"
+      "duration_ms": 301800,
+      "name": "Holy Smokes & Gee Whiz",
+      "url": "https://open.spotify.com/track/6oy8I8FQl5riiH0zZKDoBU"
     },
     {
       "added_at": null,
@@ -399,18 +399,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "House Of Music",
-        "url": "https://open.spotify.com/album/3I4ObAZqVRcENUqxwv10If"
+        "name": "Own Thang (feat. Tony! Toni! Ton\u00e9!)",
+        "url": "https://open.spotify.com/album/4UZZzT8VtWr2WHafHraL4d"
       },
       "artists": [
+        {
+          "name": "Tuxedo",
+          "url": "https://open.spotify.com/artist/0CCqHvxGgfjJzwzQzmPlEr"
+        },
         {
           "name": "Tony! Toni! Ton\u00e9!",
           "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
         }
       ],
-      "duration_ms": 335666,
-      "name": "Wild Child",
-      "url": "https://open.spotify.com/track/3ZrEVZGGTNWtQMEW9xXkJU"
+      "duration_ms": 236124,
+      "name": "Own Thang (feat. Tony! Toni! Ton\u00e9!)",
+      "url": "https://open.spotify.com/track/45EtM1eyhsJV6d7PPaBxsg"
     },
     {
       "added_at": null,
@@ -431,22 +435,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Own Thang (feat. Tony! Toni! Ton\u00e9!)",
-        "url": "https://open.spotify.com/album/4UZZzT8VtWr2WHafHraL4d"
+        "name": "House Of Music",
+        "url": "https://open.spotify.com/album/3I4ObAZqVRcENUqxwv10If"
       },
       "artists": [
-        {
-          "name": "Tuxedo",
-          "url": "https://open.spotify.com/artist/0CCqHvxGgfjJzwzQzmPlEr"
-        },
         {
           "name": "Tony! Toni! Ton\u00e9!",
           "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
         }
       ],
-      "duration_ms": 236124,
-      "name": "Own Thang (feat. Tony! Toni! Ton\u00e9!)",
-      "url": "https://open.spotify.com/track/45EtM1eyhsJV6d7PPaBxsg"
+      "duration_ms": 335666,
+      "name": "Wild Child",
+      "url": "https://open.spotify.com/track/3ZrEVZGGTNWtQMEW9xXkJU"
     },
     {
       "added_at": null,
@@ -499,8 +499,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "It's a Beautiful Thing",
-        "url": "https://open.spotify.com/album/23WqQ1vWS6lI5NpqFO2G3m"
+        "name": "Poetic Justice: Music from the Motion Picture",
+        "url": "https://open.spotify.com/album/4cexzIEP1mkthBusUZZeB3"
       },
       "artists": [
         {
@@ -508,9 +508,9 @@
           "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
         }
       ],
-      "duration_ms": 257790,
-      "name": "It's a Beautiful Thing - Sly Mix",
-      "url": "https://open.spotify.com/track/5KfFIkuhL7setqTd9DbXDa"
+      "duration_ms": 313093,
+      "name": "Waiting For You",
+      "url": "https://open.spotify.com/track/0B1u3npvHJrld0nW95xIwC"
     },
     {
       "added_at": null,
@@ -547,8 +547,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Poetic Justice: Music from the Motion Picture",
-        "url": "https://open.spotify.com/album/4cexzIEP1mkthBusUZZeB3"
+        "name": "It's a Beautiful Thing",
+        "url": "https://open.spotify.com/album/23WqQ1vWS6lI5NpqFO2G3m"
       },
       "artists": [
         {
@@ -556,9 +556,9 @@
           "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
         }
       ],
-      "duration_ms": 313093,
-      "name": "Waiting For You",
-      "url": "https://open.spotify.com/track/0B1u3npvHJrld0nW95xIwC"
+      "duration_ms": 257790,
+      "name": "It's a Beautiful Thing - Sly Mix",
+      "url": "https://open.spotify.com/track/5KfFIkuhL7setqTd9DbXDa"
     },
     {
       "added_at": null,
@@ -615,22 +615,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Swing",
-        "url": "https://open.spotify.com/album/173zgLYUQJXLa3NXTKgvce"
-      },
-      "artists": [
-        {
-          "name": "Tony! Toni! Ton\u00e9!",
-          "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
-        }
-      ],
-      "duration_ms": 188003,
-      "name": "It Feels Good",
-      "url": "https://open.spotify.com/track/1j9jJcfR7xK154OX6XTwFj"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Going Down",
         "url": "https://open.spotify.com/album/6KW4VeHycSLe3rBh4sTqQd"
       },
@@ -651,6 +635,22 @@
       "duration_ms": 177454,
       "name": "Going Down",
       "url": "https://open.spotify.com/track/5CCukfXPy9NGfXzKKMIB4x"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Swing",
+        "url": "https://open.spotify.com/album/173zgLYUQJXLa3NXTKgvce"
+      },
+      "artists": [
+        {
+          "name": "Tony! Toni! Ton\u00e9!",
+          "url": "https://open.spotify.com/artist/7vWlb4pM85jCHvV771qZZW"
+        }
+      ],
+      "duration_ms": 188003,
+      "name": "It Feels Good",
+      "url": "https://open.spotify.com/track/1j9jJcfR7xK154OX6XTwFj"
     },
     {
       "added_at": null,

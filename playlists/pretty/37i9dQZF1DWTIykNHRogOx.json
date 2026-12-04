@@ -1,15 +1,31 @@
 {
-  "description": "Les  meilleures nouveaut\u00e9s de la chanson fran\u00e7aise avec TeddyBear.",
-  "num_followers": 444834,
+  "description": "Les  meilleures nouveaut\u00e9s de la chanson fran\u00e7aise avec Feu! Chatterton",
+  "num_followers": 444791,
   "original_name": "Exception Fran\u00e7aise",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACEXcLV5DeOIHCc2cezo+Iudu6j6",
+  "snapshot_id": "AAAAAJYdBgBaeA8Y0mU+gHG8g1Xfh/JT",
   "tracks": [
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
+      "album": {
+        "name": "Grand Labyrinthe",
+        "url": "https://open.spotify.com/album/2vrYu2oY170V8ajSGLLuUg"
+      },
+      "artists": [
+        {
+          "name": "Feu! Chatterton",
+          "url": "https://open.spotify.com/artist/538TfjnJpRXI80MHYWfKlo"
+        }
+      ],
+      "duration_ms": 207053,
+      "name": "Jour de Gamberge",
+      "url": "https://open.spotify.com/track/05IRcstYkfFrEnvlyc6Ds6"
+    },
+    {
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Le Plus Beau",
         "url": "https://open.spotify.com/album/4s8YhG1eTxmFmpHRiaig1P"
@@ -25,7 +41,7 @@
       "url": "https://open.spotify.com/track/1hDnVeTL6IHjuCyacA7QvV"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Te rencontrer encore",
         "url": "https://open.spotify.com/album/1rLH6Yw3PKo031vtGiatiQ"
@@ -41,7 +57,7 @@
       "url": "https://open.spotify.com/track/5SqwlP6o9AjDRO1yNu7b09"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "sous influence",
         "url": "https://open.spotify.com/album/0AZn8rDfgVMki7b14gtJzP"
@@ -57,39 +73,7 @@
       "url": "https://open.spotify.com/track/5Sj7ykVPBZsbviXmpcJ3NO"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
-      "album": {
-        "name": "la forteresse",
-        "url": "https://open.spotify.com/album/2POSTbp0bu75bHYaJXkX6f"
-      },
-      "artists": [
-        {
-          "name": "Pomme",
-          "url": "https://open.spotify.com/artist/6e3pZKXUxrPfnUPJ960Hd9"
-        }
-      ],
-      "duration_ms": 227760,
-      "name": "lumi\u00e8re bleue",
-      "url": "https://open.spotify.com/track/7JNYcxW2CXCInrrXaT6ABy"
-    },
-    {
-      "added_at": "2026-11-26 23:00:42",
-      "album": {
-        "name": "Voir la mer",
-        "url": "https://open.spotify.com/album/0synaRkeUsZP3UbdzoeK0T"
-      },
-      "artists": [
-        {
-          "name": "Grand Corps Malade",
-          "url": "https://open.spotify.com/artist/3PsyPWjsftbfeXGorZv4AM"
-        }
-      ],
-      "duration_ms": 205383,
-      "name": "Mes doutes avec toi",
-      "url": "https://open.spotify.com/track/2kfX3ueJBbaJ6ZTXAt7htf"
-    },
-    {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Mon monde",
         "url": "https://open.spotify.com/album/1ufpZnehdaOPmtx4OLktAu"
@@ -109,7 +93,39 @@
       "url": "https://open.spotify.com/track/5CrXlhVamNz4Xa3KcAfZ3G"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
+      "album": {
+        "name": "la forteresse",
+        "url": "https://open.spotify.com/album/2POSTbp0bu75bHYaJXkX6f"
+      },
+      "artists": [
+        {
+          "name": "Pomme",
+          "url": "https://open.spotify.com/artist/6e3pZKXUxrPfnUPJ960Hd9"
+        }
+      ],
+      "duration_ms": 227760,
+      "name": "lumi\u00e8re bleue",
+      "url": "https://open.spotify.com/track/7JNYcxW2CXCInrrXaT6ABy"
+    },
+    {
+      "added_at": "2026-12-03 23:01:49",
+      "album": {
+        "name": "Voir la mer",
+        "url": "https://open.spotify.com/album/0synaRkeUsZP3UbdzoeK0T"
+      },
+      "artists": [
+        {
+          "name": "Grand Corps Malade",
+          "url": "https://open.spotify.com/artist/3PsyPWjsftbfeXGorZv4AM"
+        }
+      ],
+      "duration_ms": 205383,
+      "name": "Mes doutes avec toi",
+      "url": "https://open.spotify.com/track/2kfX3ueJBbaJ6ZTXAt7htf"
+    },
+    {
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Ici No\u00e9",
         "url": "https://open.spotify.com/album/7vdPcR5eHr8WjKcY7bgOkc"
@@ -125,7 +141,23 @@
       "url": "https://open.spotify.com/track/1wk6Zve0KRioYIbDVmR3tS"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
+      "album": {
+        "name": "Qui je suis",
+        "url": "https://open.spotify.com/album/4FkRIXP7dxVHUYzUsfuYTV"
+      },
+      "artists": [
+        {
+          "name": "Montemarco",
+          "url": "https://open.spotify.com/artist/3A86WsWLl8c2VVUhIKbQHq"
+        }
+      ],
+      "duration_ms": 181733,
+      "name": "Qui je suis",
+      "url": "https://open.spotify.com/track/4rsfYBYSSgPM7gLjLJ4TXg"
+    },
+    {
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Loin de la ville",
         "url": "https://open.spotify.com/album/4CbHx94ju5KRFIXv9vdgLC"
@@ -141,7 +173,23 @@
       "url": "https://open.spotify.com/track/1CQlsWUaLSW3al3yiTdMzY"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
+      "album": {
+        "name": "proche de Toi!",
+        "url": "https://open.spotify.com/album/6J7yZLXPZJ3jWrhzAsXzEn"
+      },
+      "artists": [
+        {
+          "name": "Nikola",
+          "url": "https://open.spotify.com/artist/0JEBnGhyAmu2hlEgZE2Ydj"
+        }
+      ],
+      "duration_ms": 256402,
+      "name": "proche de Toi!",
+      "url": "https://open.spotify.com/track/5knR7X1SGP4xLJLQen4wyf"
+    },
+    {
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Les voisins",
         "url": "https://open.spotify.com/album/1pDy98VvBdcc18X9lOCxD8"
@@ -161,7 +209,23 @@
       "url": "https://open.spotify.com/track/5tHP98Iqg4mvSnVwJPZDRB"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
+      "album": {
+        "name": "10 ans plus tard (R\u00e9\u00e9dition)",
+        "url": "https://open.spotify.com/album/2yOq5UCNtm5pY7bmXtUJwU"
+      },
+      "artists": [
+        {
+          "name": "Clio",
+          "url": "https://open.spotify.com/artist/0TMi4dfaeWLOtRybyX09XW"
+        }
+      ],
+      "duration_ms": 133773,
+      "name": "Haussmann \u00e0 l'envers - R\u00e9\u00e9dition",
+      "url": "https://open.spotify.com/track/2Cgu9iQtiAdCu0Q3nonUQP"
+    },
+    {
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "La nouvelle vie",
         "url": "https://open.spotify.com/album/50cl3pRU5PT2OHogfFtAmu"
@@ -177,7 +241,7 @@
       "url": "https://open.spotify.com/track/1NzhIPjideyZm4idjBHkaY"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "les solitudes extr\u00eames",
         "url": "https://open.spotify.com/album/7MWKgRebujrZsGumgrF1RZ"
@@ -193,7 +257,7 @@
       "url": "https://open.spotify.com/track/558N9BuWPKmkck0jBu3B3P"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "CHANTER",
         "url": "https://open.spotify.com/album/3scvdGDkxJLuF3KolQaDrT"
@@ -209,7 +273,7 @@
       "url": "https://open.spotify.com/track/5wqp2pdY6R9Gf3KiRDQaIM"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "BATMAN",
         "url": "https://open.spotify.com/album/6uARLMmJtcFedhaCV500Sj"
@@ -225,7 +289,7 @@
       "url": "https://open.spotify.com/track/6xbm3SABfyvW2MQD4wj5Bd"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Soleil secret",
         "url": "https://open.spotify.com/album/46xYc1ijNz2rL8LvNfYwB7"
@@ -241,7 +305,7 @@
       "url": "https://open.spotify.com/track/3I4I2AZNtlEtcQAfdTTAJb"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Les rats, les pigeons",
         "url": "https://open.spotify.com/album/4m3d2RW4SOtL3Kd3YrwkiT"
@@ -257,7 +321,7 @@
       "url": "https://open.spotify.com/track/1KDAxYzHuPFwf1k2x7Pioh"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "melancholia",
         "url": "https://open.spotify.com/album/1ngGU6RUAJTdYkJMT0Bv0W"
@@ -273,7 +337,23 @@
       "url": "https://open.spotify.com/track/4HHPjlibX7LB2DVcpArVpC"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
+      "album": {
+        "name": "Rendez-vous au 51",
+        "url": "https://open.spotify.com/album/5t0a7BfD0l2jZY2eumI8KR"
+      },
+      "artists": [
+        {
+          "name": "Hermance",
+          "url": "https://open.spotify.com/artist/06pkb3CsbufVE05fENCofS"
+        }
+      ],
+      "duration_ms": 210468,
+      "name": "Rendez-vous au 51",
+      "url": "https://open.spotify.com/track/2ExV98mKHvluwn3jDgpL7k"
+    },
+    {
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Le Plus Beau",
         "url": "https://open.spotify.com/album/0UePPL79EhjZxsylVP6CJq"
@@ -289,7 +369,7 @@
       "url": "https://open.spotify.com/track/5uN0K0RK3aLnGdmppbeRoV"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Les temps perdus",
         "url": "https://open.spotify.com/album/0FaSs00i3luTMzpEU0TNvx"
@@ -305,7 +385,7 @@
       "url": "https://open.spotify.com/track/47hhYmWvXeEa3XYUy3lDcR"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Rendez-vous avec toi / Rendez-vous in your arms",
         "url": "https://open.spotify.com/album/2mROGvypd4sVFJ4p8OrGAw"
@@ -321,7 +401,7 @@
       "url": "https://open.spotify.com/track/7hRlKQepxO18TKr5DreeET"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Dispara\u00eetre",
         "url": "https://open.spotify.com/album/0JHe5X2xIUozToFlOLKzIL"
@@ -337,7 +417,7 @@
       "url": "https://open.spotify.com/track/2w8zt3mBOcgD9AftcMaUtI"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "mononoke",
         "url": "https://open.spotify.com/album/3vAbOmWlcBq56XtkiRcLAm"
@@ -353,23 +433,7 @@
       "url": "https://open.spotify.com/track/53oxxT1yPpRlGiF6svD17o"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
-      "album": {
-        "name": "On ne rattrape pas le vent",
-        "url": "https://open.spotify.com/album/6OlJbk3PLVUrj2vOZH1aiJ"
-      },
-      "artists": [
-        {
-          "name": "ESTL",
-          "url": "https://open.spotify.com/artist/06iezeOUHGb86SaoYTyexg"
-        }
-      ],
-      "duration_ms": 237013,
-      "name": "On ne rattrape pas le vent",
-      "url": "https://open.spotify.com/track/4zHQZTWc1Ek4zvkNQDalHb"
-    },
-    {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "pardon",
         "url": "https://open.spotify.com/album/0Q5pn58hAeyfl8Nyypq6hv"
@@ -385,39 +449,23 @@
       "url": "https://open.spotify.com/track/7sRJsdhXJm7T6WafdIBgxx"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
-        "name": "Plus rien ne m'\u00e9tonne (Partager le monde)",
-        "url": "https://open.spotify.com/album/62l59GYI179OIDENsm93wr"
+        "name": "On ne rattrape pas le vent",
+        "url": "https://open.spotify.com/album/6OlJbk3PLVUrj2vOZH1aiJ"
       },
       "artists": [
         {
-          "name": "Dinaa",
-          "url": "https://open.spotify.com/artist/0shR2PS00avJ6Wp3npUBwS"
+          "name": "ESTL",
+          "url": "https://open.spotify.com/artist/06iezeOUHGb86SaoYTyexg"
         }
       ],
-      "duration_ms": 193840,
-      "name": "Plus rien ne m'\u00e9tonne (Partager le monde)",
-      "url": "https://open.spotify.com/track/3PAISi9AWltKfvhnwfJf17"
+      "duration_ms": 237013,
+      "name": "On ne rattrape pas le vent",
+      "url": "https://open.spotify.com/track/4zHQZTWc1Ek4zvkNQDalHb"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
-      "album": {
-        "name": "Le bout du monde (R\u00e9\u00e9dition)",
-        "url": "https://open.spotify.com/album/489ZXIVLgpRuns1pVJRorc"
-      },
-      "artists": [
-        {
-          "name": "Clio",
-          "url": "https://open.spotify.com/artist/0TMi4dfaeWLOtRybyX09XW"
-        }
-      ],
-      "duration_ms": 169920,
-      "name": "Le bout du monde - R\u00e9\u00e9dition",
-      "url": "https://open.spotify.com/track/0sdl8iR0JH2uBYiFCPUrb7"
-    },
-    {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Ailleurs",
         "url": "https://open.spotify.com/album/4zn8kg7LmD3DZ7iOfeosoH"
@@ -437,23 +485,7 @@
       "url": "https://open.spotify.com/track/3RTQFIpITuWmeh0N4DpcFc"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
-      "album": {
-        "name": "Ce qu'on devient",
-        "url": "https://open.spotify.com/album/1rIf7dwV3e6J6TFlQ2UYBs"
-      },
-      "artists": [
-        {
-          "name": "Feu! Chatterton",
-          "url": "https://open.spotify.com/artist/538TfjnJpRXI80MHYWfKlo"
-        }
-      ],
-      "duration_ms": 229306,
-      "name": "Ce qu\u2019on devient - La cl\u00e9",
-      "url": "https://open.spotify.com/track/6AKgRLO2zVrFdEddw0EIWj"
-    },
-    {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Toute petite",
         "url": "https://open.spotify.com/album/6az46amYWZEnt0Wr1qtNYv"
@@ -469,7 +501,7 @@
       "url": "https://open.spotify.com/track/668rCHv7ge4zx6iwsb02ca"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Pourquoi m'a-t-on faite ? (R\u00e9\u00e9criture de What Was I Made For ?)",
         "url": "https://open.spotify.com/album/0zK5LjCexCNExurcZ6QtLm"
@@ -485,7 +517,7 @@
       "url": "https://open.spotify.com/track/7wN6yGEWUbvJPi5RZEhuBH"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "flou",
         "url": "https://open.spotify.com/album/1iz6rmdBHKkLSRz8XY7j6c"
@@ -501,7 +533,7 @@
       "url": "https://open.spotify.com/track/0rOhvG8dRlXc0jwA9B0HTJ"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "N\u00e9on rose",
         "url": "https://open.spotify.com/album/1cGrv6NMzHJaqSVsTXp78N"
@@ -517,7 +549,7 @@
       "url": "https://open.spotify.com/track/4H7QMFGU8eUhkgnMxnCrZo"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Le prochain r\u00eave (feat. Styleto)",
         "url": "https://open.spotify.com/album/1wsEpdvPcsITTV5wd0LAuv"
@@ -537,7 +569,7 @@
       "url": "https://open.spotify.com/track/477sMUpyAj8Am3a5VLfy8p"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Mieux que nous",
         "url": "https://open.spotify.com/album/3KAy4eR1PFtMlDP2PXGbwQ"
@@ -553,7 +585,7 @@
       "url": "https://open.spotify.com/track/3J6WWLbj1i1EStaZNas0Q2"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Comme Les Grands",
         "url": "https://open.spotify.com/album/0E1faWHqxDFfhGk5QQLSEL"
@@ -569,7 +601,7 @@
       "url": "https://open.spotify.com/track/7dUSBPzL053R3aI9iCXw68"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Dis m'man",
         "url": "https://open.spotify.com/album/3FOPVP28ZItnmOUwjI77ka"
@@ -585,7 +617,7 @@
       "url": "https://open.spotify.com/track/1FOvOSEGiy0vM0PogmrWzU"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Intranquilles",
         "url": "https://open.spotify.com/album/0Ry4UIq0RbMDMMx3E91F0x"
@@ -605,7 +637,23 @@
       "url": "https://open.spotify.com/track/0oAOrQmbQ8rigpHxZcHIyF"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
+      "album": {
+        "name": "d\u00e9s\u00e9quilibres",
+        "url": "https://open.spotify.com/album/4okVRJyOQDd3WbbffKPp5L"
+      },
+      "artists": [
+        {
+          "name": "Mathilda",
+          "url": "https://open.spotify.com/artist/3G3kiaWiTm0mUdzujLRuji"
+        }
+      ],
+      "duration_ms": 148573,
+      "name": "Comment se dire au revoir ?",
+      "url": "https://open.spotify.com/track/4nRamxYeVAhKjvdDEIiidl"
+    },
+    {
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "the Sound of Art",
         "url": "https://open.spotify.com/album/7Mit6sJO0PT3XtICMqtTko"
@@ -625,23 +673,7 @@
       "url": "https://open.spotify.com/track/2IQZJUcLTe6CcTZ4Ek6YI5"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
-      "album": {
-        "name": "d\u00e9s\u00e9quilibres",
-        "url": "https://open.spotify.com/album/4okVRJyOQDd3WbbffKPp5L"
-      },
-      "artists": [
-        {
-          "name": "Mathilda",
-          "url": "https://open.spotify.com/artist/3G3kiaWiTm0mUdzujLRuji"
-        }
-      ],
-      "duration_ms": 148573,
-      "name": "Comment se dire au revoir ?",
-      "url": "https://open.spotify.com/track/4nRamxYeVAhKjvdDEIiidl"
-    },
-    {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "L'Ultrableu (R\u00e9\u00e9dition)",
         "url": "https://open.spotify.com/album/2cQ92jgW7MfEEPebhOIFh7"
@@ -661,23 +693,7 @@
       "url": "https://open.spotify.com/track/0paG03UHBFUMUqAcZrlZTa"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
-      "album": {
-        "name": "jamais danser!",
-        "url": "https://open.spotify.com/album/4y3itidUZSRAufNXvCohWv"
-      },
-      "artists": [
-        {
-          "name": "Nikola",
-          "url": "https://open.spotify.com/artist/0JEBnGhyAmu2hlEgZE2Ydj"
-        }
-      ],
-      "duration_ms": 195453,
-      "name": "jamais danser!",
-      "url": "https://open.spotify.com/track/3DpKI6j6d8IDt1fERqHGk6"
-    },
-    {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "LA FOUDRE",
         "url": "https://open.spotify.com/album/2VvPIsb2nd1cZuK9qnAdU5"
@@ -693,23 +709,7 @@
       "url": "https://open.spotify.com/track/4wR2ueWgpEzprelpKiX1ib"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
-      "album": {
-        "name": "mon c\u0153ur",
-        "url": "https://open.spotify.com/album/5Xth6RihPf7hiP0a8pCXY6"
-      },
-      "artists": [
-        {
-          "name": "Coralie Fischer",
-          "url": "https://open.spotify.com/artist/25ci5VcVyFwZBinEPmxQFE"
-        }
-      ],
-      "duration_ms": 157290,
-      "name": "mon c\u0153ur",
-      "url": "https://open.spotify.com/track/6dvR4ZMJsNRMtOeWAFqhtB"
-    },
-    {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Il faut que tu m'attendes",
         "url": "https://open.spotify.com/album/5gYAmd2Y2Q9xaFiYZASJ3E"
@@ -725,7 +725,7 @@
       "url": "https://open.spotify.com/track/1m2gwUIMW2EtbqgmUhn9jo"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "DANS LE LOINTAIN DE TA VOIX, UN REFUGE",
         "url": "https://open.spotify.com/album/7JQWXnbHUzptmsoaFBfhFM"
@@ -741,23 +741,7 @@
       "url": "https://open.spotify.com/track/0wMCbU9J9rCMMEwNo0i5D1"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
-      "album": {
-        "name": "Juste une femme (Rendez-vous Sylvestre - Saison 2)",
-        "url": "https://open.spotify.com/album/3qXijU5DRIwNx3cCXl1dfx"
-      },
-      "artists": [
-        {
-          "name": "Albin de la Simone",
-          "url": "https://open.spotify.com/artist/4VuZOySa9AIegZZzNIjPLC"
-        }
-      ],
-      "duration_ms": 246853,
-      "name": "Juste une femme - Rendez-vous Sylvestre - Saison 2",
-      "url": "https://open.spotify.com/track/4DIXbnG6kIGmkwwPRzBOHH"
-    },
-    {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "Maman travaille trop",
         "url": "https://open.spotify.com/album/6nDXRhzA8UopxeGIeaQePJ"
@@ -773,7 +757,7 @@
       "url": "https://open.spotify.com/track/0Zb5KVGsjfRkO7l9NrhEbb"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "J'ai perdu mon p\u00e8re",
         "url": "https://open.spotify.com/album/2b5RBTQSpaTCt6aGMQteoy"
@@ -789,7 +773,7 @@
       "url": "https://open.spotify.com/track/47iNzDNVcQ4XDI2IJiyHch"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "\u00c0 l'abri dans mes r\u00eaves",
         "url": "https://open.spotify.com/album/5jHZOQlP8hOy1tVIthIidO"
@@ -805,7 +789,7 @@
       "url": "https://open.spotify.com/track/2csKp1zfjB2olJzatWyKAe"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "la maison s'effondre",
         "url": "https://open.spotify.com/album/1WOYjbzToKQ2v1KgwHBeZP"
@@ -821,7 +805,7 @@
       "url": "https://open.spotify.com/track/0oiXMt5EJNWdw6CZjbIm3O"
     },
     {
-      "added_at": "2026-11-26 23:00:42",
+      "added_at": "2026-12-03 23:01:49",
       "album": {
         "name": "oreiller froid",
         "url": "https://open.spotify.com/album/1dWWUkcGsFJJzkotmAEjLP"
@@ -835,6 +819,22 @@
       "duration_ms": 145781,
       "name": "oreiller froid",
       "url": "https://open.spotify.com/track/0eloccyjeMx4sOfVcNGuS4"
+    },
+    {
+      "added_at": "2026-12-03 23:01:49",
+      "album": {
+        "name": "Juste une femme (Rendez-vous Sylvestre - Saison 2)",
+        "url": "https://open.spotify.com/album/3qXijU5DRIwNx3cCXl1dfx"
+      },
+      "artists": [
+        {
+          "name": "Albin de la Simone",
+          "url": "https://open.spotify.com/artist/4VuZOySa9AIegZZzNIjPLC"
+        }
+      ],
+      "duration_ms": 246853,
+      "name": "Juste une femme - Rendez-vous Sylvestre - Saison 2",
+      "url": "https://open.spotify.com/track/4DIXbnG6kIGmkwwPRzBOHH"
     }
   ],
   "unique_name": "Exception Fran\u00e7aise",

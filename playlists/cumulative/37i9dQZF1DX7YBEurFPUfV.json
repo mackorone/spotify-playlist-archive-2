@@ -1147,6 +1147,28 @@
     },
     {
       "album": {
+        "name": "GHARIBA",
+        "url": "https://open.spotify.com/album/1n70nO7PpU9Mgf4zdkFvqt"
+      },
+      "artists": [
+        {
+          "name": "Ramoon",
+          "url": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja"
+        },
+        {
+          "name": "Kaso",
+          "url": "https://open.spotify.com/artist/1Brdq29oq6t0jyJeeLLMx0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181440,
+      "name": "GHARIBA",
+      "url": "https://open.spotify.com/track/2SDpttrAPy8jIpEqE0VyQL"
+    },
+    {
+      "album": {
         "name": "Ghazali",
         "url": "https://open.spotify.com/album/6hbOaD0XIJeDJ6QRHrnrDC"
       },
@@ -1994,7 +2016,7 @@
       ],
       "date_added": "2025-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 170547,
       "name": "LOUMNI",
       "url": "https://open.spotify.com/track/0ENM5reWF2EpNb3msvqCQ0"

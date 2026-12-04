@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,549 songs - 12 day 22 hr 30 min
+5,551 songs - 12 day 22 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -731,6 +731,7 @@
 | [Catching Matches](https://open.spotify.com/track/6E6mN52PjtMl9I0fEtPdLL) | [Dymer](https://open.spotify.com/artist/31uajf71LLM3lkx3jG05Tv) | [The End Is Always Nigh, The End Is Never Now](https://open.spotify.com/album/7azdUfeULBd4TBHO1NKoUy) | 3:28 | 2026-07-30 |  |
 | [Catena Aurea](https://open.spotify.com/track/1yiiFvAPbIaKGkbwjecgEP) | [Gilgulim](https://open.spotify.com/artist/3qknrzxuZcqDS2TZksVWLj) | [Catena Aurea](https://open.spotify.com/album/56e8OMpTfiEI8L3MMrrdrS) | 2:21 | 2026-02-01 |  |
 | [Catene](https://open.spotify.com/track/65QRaMmFkW99QtEJm0njVV) | [Autovelox](https://open.spotify.com/artist/6j939hNvhiJsV0LgCuPMbd), [Cicco](https://open.spotify.com/artist/3hj4GdQf4eDG45DsiGHvnp) | [Balance](https://open.spotify.com/album/0MOSwa4DmYfQHuMmFniHK4) | 3:38 | 2026-10-13 |  |
+| [Caught In The Fire](https://open.spotify.com/track/1wZTA7r6Vh9paSdQF1KNvg) | [Dance Commander](https://open.spotify.com/artist/6FV1UNy1YQ5dCZWgtv6LEl) | [Caught In The Fire](https://open.spotify.com/album/3ovBPaAaRZZHVZ1SSHP2t5) | 3:20 | 2026-12-03 |  |
 | [Cavaliere mascherato](https://open.spotify.com/track/3iXX8xiXGzHHWvKZE5K3LM) | [AEROFAGIA](https://open.spotify.com/artist/6eVRVwalD8ZWo66MNxT1UA) | [Cavaliere mascherato](https://open.spotify.com/album/4ajPDhfPyY0ACQdtYrxKZr) | 2:13 | 2026-02-01 |  |
 | [cavaliere mascherato](https://open.spotify.com/track/0nnBKLXCHPzuw6WzwfT9kr) | [AEROFAGIA](https://open.spotify.com/artist/6eVRVwalD8ZWo66MNxT1UA) | [acustica](https://open.spotify.com/album/6lQngfE6PQjzuAQgJzw70b) | 2:28 | 2026-02-01 |  |
 | [Cavaliere mascherato](https://open.spotify.com/track/4zfwZXjlzjbLOZMfzk3SUy) | [AEROFAGIA](https://open.spotify.com/artist/6eVRVwalD8ZWo66MNxT1UA) | [Affetti d'aerofagismo](https://open.spotify.com/album/5WquDWAAfgcnVTRM5m1CUG) | 2:28 | 2026-02-01 |  |
@@ -796,6 +797,7 @@
 | [Chissà Se Anche Tu Ci Pensi Mai](https://open.spotify.com/track/6GxWBiC4CHdxI60iho30ML) | [LEONE PRIMO](https://open.spotify.com/artist/0IlaTQDcOlHYtNdnSoUYfe) | [Lo Scommettitore](https://open.spotify.com/album/5IfnJZpGKhohKV3yjQUuc0) | 2:21 | 2025-04-04 |  |
 | [Choke](https://open.spotify.com/track/7jm63qwHLmemNcMzORjwfi) | [I Prevail](https://open.spotify.com/artist/3Uobr6LgQpBbk6k4QGAb3V) | [TRUE POWER](https://open.spotify.com/album/6SjY4WK6VMFYEINGVOHzGa) | 3:02 | 2025-04-09 |  |
 | [Choke On Shame](https://open.spotify.com/track/3Uj9MWSuSluWsAwvLB9r5H) | [Wildchains](https://open.spotify.com/artist/6LTDVLBOAZYAcrn459uQf8) | [Choke On Shame](https://open.spotify.com/album/1PwPl6Nf3pfmr4gVvVu5SM) | 5:15 | 2025-07-10 |  |
+| [Christmas at Mariah's](https://open.spotify.com/track/3jGersy1ZaGwueuf6m7l3j) | [DJAR3K](https://open.spotify.com/artist/5ALUe1gls6ACDZjlmpFRo8) | [Christmas free\. The message of peace to the world](https://open.spotify.com/album/6aLzUz56xxEcM0rZH1TrRg) | 2:32 | 2026-12-03 |  |
 | [Chronic Riddim](https://open.spotify.com/track/5wxJToqppsSE2WHiFQ5AXB) | [Nahlaff](https://open.spotify.com/artist/08VbtbeP8MuixVpC8UA2cb) | [Chronic Riddim](https://open.spotify.com/album/40TUjTQYpTPlKhBHaHImHb) | 2:58 | 2025-06-04 |  |
 | [CHULERIA](https://open.spotify.com/track/4hwOCqPkTCHIuxfXLknt6r) | [Ares King](https://open.spotify.com/artist/3GkOybDIwGRVuBUT2P8SLf), [KID BOY](https://open.spotify.com/artist/1wjmPR7jrYn7AHipvh0EiA) | [CHULERIA](https://open.spotify.com/album/2OR28ltRsFU4HyFzQSAJl3) | 3:06 | 2026-07-10 |  |
 | [Ci risiamo un'altra volta](https://open.spotify.com/track/2OtEmNDqfCcqwafYJ8moiq) | [DreamerWild](https://open.spotify.com/artist/31lDG1hUYSmIw5jYclernj) | [Ci risiamo un'altra volta](https://open.spotify.com/album/6m6CUnDG0Wi5BerxGjWKG8) | 3:10 | 2026-02-13 |  |

@@ -34,7 +34,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 164737,
       "name": "Agent secret",
       "url": "https://open.spotify.com/track/30B10lRLJJkHttK73Ghyo5"
@@ -348,6 +348,28 @@
       "duration_ms": 164312,
       "name": "C pas normal",
       "url": "https://open.spotify.com/track/01BN8m09yMyhKHJL3PDUzC"
+    },
+    {
+      "album": {
+        "name": "C'EST PAS UN JEU",
+        "url": "https://open.spotify.com/album/0eoQiYeUFsYKgFmHy9wJEL"
+      },
+      "artists": [
+        {
+          "name": "Himra",
+          "url": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+        },
+        {
+          "name": "Mauvais djo",
+          "url": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224397,
+      "name": "C'EST PAS UN JEU",
+      "url": "https://open.spotify.com/track/0bRdi0cqdcC0Y0DDmOx1eE"
     },
     {
       "album": {
@@ -1724,7 +1746,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 149714,
       "name": "So Badd",
       "url": "https://open.spotify.com/track/6CSCKFY8fK9qzt37EuCbbO"
@@ -1812,6 +1834,28 @@
       "duration_ms": 160615,
       "name": "TAPER CREER (feat. Gazo)",
       "url": "https://open.spotify.com/track/3YKg1eTKqjwFI8pPjZ75xP"
+    },
+    {
+      "album": {
+        "name": "TAPER POTO",
+        "url": "https://open.spotify.com/album/3Fn4cFnKup5vNFRNyif87c"
+      },
+      "artists": [
+        {
+          "name": "MAGIC SYSTEM",
+          "url": "https://open.spotify.com/artist/6MvRVq0CtpQQlwnIiszV8F"
+        },
+        {
+          "name": "Tayc",
+          "url": "https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161293,
+      "name": "TAPER POTO",
+      "url": "https://open.spotify.com/track/5CLdYQozg5y1GFPnC7vaNc"
     },
     {
       "album": {

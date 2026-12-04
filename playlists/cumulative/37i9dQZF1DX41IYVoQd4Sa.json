@@ -2414,7 +2414,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 192835,
       "name": "Summer Rain",
       "url": "https://open.spotify.com/track/21hXLnC7sgCI3wO1g8lyy2"
@@ -3214,7 +3214,7 @@
       ],
       "date_added": "2026-07-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 213000,
       "name": "\u05d0\u05dd \u05e0\u05d5\u05ea\u05e8\u05e0\u05d5 \u05e0\u05d0\u05d4\u05d1",
       "url": "https://open.spotify.com/track/5qTc8bd77U6gGOVnV8ztLG"
@@ -4138,6 +4138,24 @@
       "duration_ms": 211234,
       "name": "\u05d4\u05d1\u05d0 \u05e9\u05e0\u05d5\u05d2\u05e2 \u05d1\u05d9 \u05de\u05ea",
       "url": "https://open.spotify.com/track/1i4kcAV0Sbs9wJPmD8GPAD"
+    },
+    {
+      "album": {
+        "name": "\u05d4\u05d1\u05d7\u05d5\u05e8\u05d4 \u05de\u05d4\u05e4\u05d9\u05e6\u05d4 / \u05e4\u05e9\u05d5\u05d8 \u05de\u05d9 \u05e9\u05d0\u05ea",
+        "url": "https://open.spotify.com/album/2byRoCcfCJSz8wKPWgzHB5"
+      },
+      "artists": [
+        {
+          "name": "\u05e7\u05d9\u05e7\u05d9 \u05de\u05dc\u05d9\u05e0\u05e7\u05d9",
+          "url": "https://open.spotify.com/artist/3IC3e7Xim7DpP5jBbzqdmo"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168526,
+      "name": "\u05d4\u05d1\u05d7\u05d5\u05e8\u05d4 \u05de\u05d4\u05e4\u05d9\u05e6\u05d4",
+      "url": "https://open.spotify.com/track/0cJpz66wMAfuGBH0alnZ3V"
     },
     {
       "album": {
@@ -8902,6 +8920,24 @@
       "duration_ms": 263853,
       "name": "\u05e9\u05de\u05e9 \u05e7\u05d8\u05e0\u05d4",
       "url": "https://open.spotify.com/track/5VXm7PRmaUziuU5s0u84qy"
+    },
+    {
+      "album": {
+        "name": "\u05d1\u05d0\u05ea\u05d9 \u05dc\u05d3\u05d1\u05e8 \u05e8\u05d2\u05e9\u05d5\u05ea",
+        "url": "https://open.spotify.com/album/7qUIpSOzg1J5WUjWZSwmJv"
+      },
+      "artists": [
+        {
+          "name": "Aviv Peck",
+          "url": "https://open.spotify.com/artist/5fw6WCTMo2YveO5IP6cz6W"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207583,
+      "name": "\u05e9\u05de\u05e9 \u05e9\u05d6\u05d5\u05e8\u05d7\u05ea \u05d1\u05e1\u05d9\u05e0\u05d9",
+      "url": "https://open.spotify.com/track/3pslexQONUx4UMRZUFH5wf"
     },
     {
       "album": {

@@ -4,7 +4,7 @@
 
 > Submit your song: https:&\#x2F;&\#x2F;dailyplaylists.com&\#x2F;playlists&\#x2F;1sxp36xhSTsWgyoJTwHYTS
 
-271 songs - 14 hr 31 min
+274 songs - 14 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -136,6 +136,7 @@
 | [La Nuit](https://open.spotify.com/track/21tJYf8GxZ2nbMOu2i2aVg) | [Mike Moonnight](https://open.spotify.com/artist/6T8Ols663KRRS4UdzGPbFf) | [La Nuit](https://open.spotify.com/album/6SBT3l51BiLME0uhMwUUuU) | 2:47 | 2026-06-25 |  |
 | [La Nuit n'a pas Sommeil](https://open.spotify.com/track/6VMyovpmPXZrKQHAM6nsH9) | [Jeremy Laroch](https://open.spotify.com/artist/0KC8MXn0i9tjZNf4txHmKJ), [Christianne Braspenning](https://open.spotify.com/artist/4Dw0rwTMGywJ3WPAWEGO58) | [La Nuit n'a pas Sommeil](https://open.spotify.com/album/1TimoJpAjnHtAVqV2NZHo1) | 2:47 | 2024-12-04 |  |
 | [La nuit pour adresse](https://open.spotify.com/track/4gvFL12l3nmL4ynUJ82yyZ) | [Olive](https://open.spotify.com/artist/6vAVYxk3IayFetuFPhSuVw) | [OLIIVE](https://open.spotify.com/album/3fGq1NUKCuNW4sBcWJvceC) | 3:41 | 2026-11-16 |  |
+| [La passion de nos coeurs](https://open.spotify.com/track/4Ng9ivKdFAe0xgHpDM1NOn) | [Kendra Fano](https://open.spotify.com/artist/0VU3m0uCtP0PXtCDvdezt3) | [La passion de nos coeurs](https://open.spotify.com/album/7bOaq91UihyfCedsD2bdCs) | 2:12 | 2026-12-03 |  |
 | [La Paye](https://open.spotify.com/track/7eCwjQQvoe4k3iMUUjwHaC) | [Seroan](https://open.spotify.com/artist/0ES16jKLCbea3NsA9utjis) | [La Paye](https://open.spotify.com/album/0wgcFjReyuWvjcxZKpTvYi) | 2:45 | 2023-10-24 |  |
 | [la pluie sur un sourire](https://open.spotify.com/track/7EPM28iVOgUqfDc8mcssz5) | [Indécis](https://open.spotify.com/artist/2Ob8Sw8cUGdNE1t1ZtFFDC) | [la pluie sur un sourire](https://open.spotify.com/album/62DYJajnXXjqOHP4oEzVWm) | 2:29 | 2026-09-22 |  |
 | [Laisse filer](https://open.spotify.com/track/40SuTRwcXhStcIKm5s5wZd) | [Hub30](https://open.spotify.com/artist/385GnVcvtt3cbhl512XWp0) | [Laisse filer](https://open.spotify.com/album/3P3QbHcKoWht4IraOk7EPH) | 3:16 | 2024-05-28 |  |
@@ -143,10 +144,12 @@
 | [LAUNDRY DAY](https://open.spotify.com/track/5eYSDrU3OwMBlRaRO56jXq) | [Ellis Evason](https://open.spotify.com/artist/6w8E53hPHlIEl7TVL9BVrA) | [LAUNDRY DAY](https://open.spotify.com/album/3UEmminxc6c4QcEAUTXHEy) | 3:37 | 2024-10-08 |  |
 | [Le jour se lève](https://open.spotify.com/track/4YJkUJLREKTtWQKNPis4Zc) | [ELEKTROWAN](https://open.spotify.com/artist/6PAHshSRQPQLC0UWb9v43v) | [Le jour se lève](https://open.spotify.com/album/2e7iSC7AcAFVma80PAIbXU) | 3:22 | 2024-12-04 |  |
 | [Le monde est à nous](https://open.spotify.com/track/6MTC0XG2GTDyWDV4cWBGTV) | [Elcoz](https://open.spotify.com/artist/2u9WlVGeviYXltf6rEvLBU) | [Le monde est à nous](https://open.spotify.com/album/19I8sZZ9kjGXooMEdmqGyw) | 3:31 | 2023-04-24 |  |
+| [Le mur](https://open.spotify.com/track/5nilHQoyR8wQFoWdZDGNMl) | [Olive](https://open.spotify.com/artist/6vAVYxk3IayFetuFPhSuVw) | [OLIIVE](https://open.spotify.com/album/3fGq1NUKCuNW4sBcWJvceC) | 3:19 | 2026-12-03 |  |
 | [Le New Me](https://open.spotify.com/track/1NuLzJXBlLYM8x4MI8DRGh) | [Colossale](https://open.spotify.com/artist/1eektsWsMeBWe0icYCQj2x) | [Le New Me](https://open.spotify.com/album/6OTIISgld9aUZ9mWTjojdJ) | 3:22 | 2023-05-29 |  |
 | [Les bonnes manières](https://open.spotify.com/track/3Gp36IydZoAw6p1Lb9HvIS) | [Blond](https://open.spotify.com/artist/6bAfbEF8yCMBTtXEBFLh2x) | [Pour la vie entière](https://open.spotify.com/album/1zB0u5tMdZF5RkAXZvr6yb) | 2:59 | 2023-01-11 |  |
 | [Les dormantes](https://open.spotify.com/track/5FRYkF4q7TJ3QRHn2aWZHr) | [Zaho de Sagazan](https://open.spotify.com/artist/38GSybQjdc6sxptciOkxMq) | [Les dormantes](https://open.spotify.com/album/58Gqv2FeIlHyw0mxSnRs9Q) | 3:18 | 2023-01-11 |  |
 | [Let's Not Take It Slowly](https://open.spotify.com/track/0nJoBWcbh3DjHeXin21QHy) | [Eddie Zar](https://open.spotify.com/artist/36LzPiVbpx9xKEYRrlwUB6) | [Let's Not Take It Slowly](https://open.spotify.com/album/5paGKVFlDaAgIxiU8hkRfh) | 2:39 | 2023-04-28 |  |
+| [Leva\-me](https://open.spotify.com/track/0t8XrwbVyLHp1b0p7bBSr6) | [SATNIK](https://open.spotify.com/artist/1xtaRlIJ0phsrjkimeMFul), [Silvia Lages](https://open.spotify.com/artist/7HTQNoKHH3G6n2O1uB3Rlt) | [Leva\-me](https://open.spotify.com/album/20moHMXY8enNWU1Q9uomfp) | 2:41 | 2026-12-03 |  |
 | [Leva\-me](https://open.spotify.com/track/3ZKcjylD8tr3F3H9Jt14rc) | [Silvia Lages](https://open.spotify.com/artist/7HTQNoKHH3G6n2O1uB3Rlt) | [Leva\-me](https://open.spotify.com/album/05nxsfhrAMpZlb5SYgv3YK) | 3:39 | 2025-11-05 |  |
 | [LIFE OUTRO](https://open.spotify.com/track/6GysAib8wckSekIjT6OSUi) | [Bello](https://open.spotify.com/artist/4mWgQMhFbTAyRtjyOFmm50) | [LIFE](https://open.spotify.com/album/21sAlmHIKubDSlJUtLiFOM) | 2:32 | 2026-06-08 |  |
 | [Little Bo Peep II](https://open.spotify.com/track/6QL42PWANtywhBv6YmtXnL) | [The Logan](https://open.spotify.com/artist/6NKlvdETMk97JN5n4YqTde) | [Little Bo Peep II](https://open.spotify.com/album/7eNayLDhWReySWyHjurwBx) | 2:40 | 2024-10-08 |  |

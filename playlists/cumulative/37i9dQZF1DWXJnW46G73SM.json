@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "Sine :\u0634\u062c\u0651\u0639 \u0627\u0644\u0645\u0646\u062a\u064e\u062c \u0627\u0644\u0645\u062d\u0644\u064a. \u0627\u0644\u063a\u0644\u0627\u0641",
+  "description": "\u0634\u062c\u0651\u0639 \u0627\u0644\u0645\u0646\u062a\u064e\u062c \u0627\u0644\u0645\u062d\u0644\u064a. \u0627\u0644\u063a\u0644\u0627\u0641: \u062a\u0648\u062a\u064a \u0648 \u0639\u0628\u062f\u0627\u0644\u0644\u0647 \u0639\u0644\u064a",
   "name": "\u0645\u0635\u0631\u064a \u062c\u062f\u064a\u062f",
   "tracks": [
     {
@@ -864,7 +864,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 184030,
       "name": "5AMSA MWAH",
       "url": "https://open.spotify.com/track/30eHJV8vBuEJ0TNvsGB9t6"
@@ -5542,6 +5542,28 @@
       "duration_ms": 190003,
       "name": "Dawsha - Afrojack MDLBEAST Remix",
       "url": "https://open.spotify.com/track/7aTEsH7WVc5lPZ0uVoSJ2m"
+    },
+    {
+      "album": {
+        "name": "DAYE3",
+        "url": "https://open.spotify.com/album/2IMQhLSi9iVsXRUDyVsUAs"
+      },
+      "artists": [
+        {
+          "name": "Abdullah Aley",
+          "url": "https://open.spotify.com/artist/3HQOgLwtrDCeY7OAnfsI2Y"
+        },
+        {
+          "name": "TOTTI",
+          "url": "https://open.spotify.com/artist/6sm3nTKVNrdKN3iAo73oda"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212934,
+      "name": "DAYE3",
+      "url": "https://open.spotify.com/track/17jpXqiNjB28XcHS33RWOX"
     },
     {
       "album": {
@@ -10848,7 +10870,7 @@
       ],
       "date_added": "2026-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 193380,
       "name": "Kabarty El Mawdo3",
       "url": "https://open.spotify.com/track/3Y6Op9rKRUpPDSigXKKzcs"
@@ -12008,7 +12030,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 196000,
       "name": "Kol El Ebar",
       "url": "https://open.spotify.com/track/7K6g96al7xyKQa94s0Q6vq"
@@ -14120,7 +14142,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 276000,
       "name": "Makan",
       "url": "https://open.spotify.com/track/27hALW7OIHRBVsbMDTHhjG"
@@ -19671,6 +19693,28 @@
     },
     {
       "album": {
+        "name": "tany",
+        "url": "https://open.spotify.com/album/6ZwVDk4n71LWFTjbn4eJBK"
+      },
+      "artists": [
+        {
+          "name": "omar1",
+          "url": "https://open.spotify.com/artist/7jjjKCy2gmItj6XvRQcwA4"
+        },
+        {
+          "name": "Hila",
+          "url": "https://open.spotify.com/artist/3A3pot8KOSN2Yozwl0NLuU"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125982,
+      "name": "tany",
+      "url": "https://open.spotify.com/track/0PQQMhDOuXuRCOFo5TOdce"
+    },
+    {
+      "album": {
         "name": "Tany",
         "url": "https://open.spotify.com/album/2aGxS8IHtdBwj9Fux8oUNk"
       },
@@ -22274,6 +22318,28 @@
       "duration_ms": 191727,
       "name": "Yekhrbet El Hob",
       "url": "https://open.spotify.com/track/2eILqHyR1dVkyyQu8aFTba"
+    },
+    {
+      "album": {
+        "name": "Yemken Bokra",
+        "url": "https://open.spotify.com/album/2NWrgD74ZMRXGgSjAUw7y7"
+      },
+      "artists": [
+        {
+          "name": "Fzaza",
+          "url": "https://open.spotify.com/artist/5EWsT8t0NtJpMvH6KAgcOi"
+        },
+        {
+          "name": "Skemo",
+          "url": "https://open.spotify.com/artist/1JviJSmVUuU1AQurKlFUjw"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143991,
+      "name": "Yemken Bokra",
+      "url": "https://open.spotify.com/track/3UwtcM7ZBCVajSMbsl5CqJ"
     },
     {
       "album": {
@@ -29967,6 +30033,28 @@
     },
     {
       "album": {
+        "name": "\u0639\u0646\u064a \u062a\u0633\u0645\u0639",
+        "url": "https://open.spotify.com/album/1M58JfV7THaG9KKohDx14G"
+      },
+      "artists": [
+        {
+          "name": "Dalia Omar",
+          "url": "https://open.spotify.com/artist/4BTYqwzIds7SK6mRNnH8HW"
+        },
+        {
+          "name": "Fady Haroun",
+          "url": "https://open.spotify.com/artist/1D2jk1MgsTms2iiJgNRXdV"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166500,
+      "name": "\u0639\u0646\u064a \u062a\u0633\u0645\u0639",
+      "url": "https://open.spotify.com/track/1yTIdpjMcPEsKCDTaOEfVV"
+    },
+    {
+      "album": {
         "name": "\u0639\u064a\u0628 \u0639\u0644\u064a\u0643",
         "url": "https://open.spotify.com/album/2VnptIglpsakIaCYyAy4j0"
       },
@@ -34926,6 +35014,28 @@
       "duration_ms": 247028,
       "name": "\u064a\u0627 \u0631\u062a\u0647\u0627 \u0628\u062a\u064a\u062c\u064a",
       "url": "https://open.spotify.com/track/3Y5gHvhzaVhTpZDwMoBqOW"
+    },
+    {
+      "album": {
+        "name": "\u064a\u0627 \u0631\u0648\u062d - \u062a\u062a\u0631 \u0645\u0633\u0644\u0633\u0644 \u0639\u0646\u0628\u0631 \u0627\u0644\u0645\u0648\u062a",
+        "url": "https://open.spotify.com/album/2jA18tDla1n5yNwPFvFMOs"
+      },
+      "artists": [
+        {
+          "name": "Mina Samy",
+          "url": "https://open.spotify.com/artist/6b2YMk5FFcYt1dVVpjl2oQ"
+        },
+        {
+          "name": "Nagham Saleh",
+          "url": "https://open.spotify.com/artist/0wrEkzmsrMABB9Kd3IBuuL"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122624,
+      "name": "\u064a\u0627 \u0631\u0648\u062d - \u062a\u062a\u0631 \u0645\u0633\u0644\u0633\u0644 \u0639\u0646\u0628\u0631 \u0627\u0644\u0645\u0648\u062a",
+      "url": "https://open.spotify.com/track/1zERa6ala2Ibd4QTipiHo6"
     },
     {
       "album": {

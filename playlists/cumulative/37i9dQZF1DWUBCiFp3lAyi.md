@@ -2,7 +2,7 @@
 
 ### [Grand Theft Auto Radio](https://open.spotify.com/playlist/37i9dQZF1DWUBCiFp3lAyi)
 
-> Your personalized GTA radio station
+> Your personalized GTA radio station\. Explore <a href="spotify:webview:editorial\-gta\-vi">Grand Theft Auto VI</a> and more.
 
 184 songs - 12 hr 31 min
 

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-09",
-  "description": "musica per un autunno non proprio felice (sairo e iperiixo in cover)",
+  "description": "musica per un inverno non proprio felice (lil kaneki in cover)",
   "name": "sanguegiovane \ud83e\ude78",
   "tracks": [
     {
@@ -4256,6 +4256,24 @@
       "duration_ms": 172973,
       "name": "Blue Sky",
       "url": "https://open.spotify.com/track/3J90t7XbwIsoa43WHbIKEK"
+    },
+    {
+      "album": {
+        "name": "bolle di sapone",
+        "url": "https://open.spotify.com/album/4R8mxoEyvnUNTuCZA5Pjz9"
+      },
+      "artists": [
+        {
+          "name": "PICCOLE EMOZIONI",
+          "url": "https://open.spotify.com/artist/63FskuwgyUygrwm8M7WzLi"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178500,
+      "name": "bolle di sapone",
+      "url": "https://open.spotify.com/track/5AQ6Kelnnhs2UF7XxpbWw9"
     },
     {
       "album": {
@@ -11061,6 +11079,32 @@
     },
     {
       "album": {
+        "name": "FALLIN' (feat. Plant & Storma)",
+        "url": "https://open.spotify.com/album/1jyZljzZov2NDloRw5vrAM"
+      },
+      "artists": [
+        {
+          "name": "Faster",
+          "url": "https://open.spotify.com/artist/6y3YL8atGp96e9pvlB3snd"
+        },
+        {
+          "name": "Plant",
+          "url": "https://open.spotify.com/artist/6gHfqtW8exAkwlpwHN4JyZ"
+        },
+        {
+          "name": "Storma",
+          "url": "https://open.spotify.com/artist/0QXvmypdjGuSTB4pWYBdvI"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177711,
+      "name": "FALLIN' (feat. Plant & Storma)",
+      "url": "https://open.spotify.com/track/4oaw8LNs3MqzCoKrF0qF2F"
+    },
+    {
+      "album": {
         "name": "FAMMI A PEZZI",
         "url": "https://open.spotify.com/album/347O7g3xqeTyxAIsD9W9Cv"
       },
@@ -12102,7 +12146,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 167466,
       "name": "FOGLIE DI TABACCO (feat. Shama24k)",
       "url": "https://open.spotify.com/track/6779Vm2PYeM1gXoPeiMxBk"
@@ -15032,7 +15076,7 @@
       ],
       "date_added": "2026-01-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 145634,
       "name": "i walk this earth all by myself",
       "url": "https://open.spotify.com/track/6oofvZ4K8vBHnCT1oKERcd"
@@ -15492,7 +15536,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 121444,
       "name": "incastro!",
       "url": "https://open.spotify.com/track/6PyvWGINnDRWNY8cFQQgs6"
@@ -15626,7 +15670,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 165500,
       "name": "INOSSIDABILE",
       "url": "https://open.spotify.com/track/5GVDpXYTjffKfCuFTogFQ8"
@@ -17576,7 +17620,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 157752,
       "name": "Legami",
       "url": "https://open.spotify.com/track/6eGSfiPfFyrYXsOcMNTZFJ"
@@ -19255,6 +19299,28 @@
     },
     {
       "album": {
+        "name": "MEA CULPA (feat. Nitro)",
+        "url": "https://open.spotify.com/album/1a3AfOPaa58xanVmiCDxFU"
+      },
+      "artists": [
+        {
+          "name": "Finley",
+          "url": "https://open.spotify.com/artist/7JOervne0BnU0raxSI5Ooc"
+        },
+        {
+          "name": "Nitro",
+          "url": "https://open.spotify.com/artist/6jQZzWW3JlEtcRDSzFVKSP"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185647,
+      "name": "MEA CULPA (feat. Nitro)",
+      "url": "https://open.spotify.com/track/2EeMRWXPsmblOEa9lFANVZ"
+    },
+    {
+      "album": {
         "name": "TRAUMA",
         "url": "https://open.spotify.com/album/4viNe5RBvDbJkaz5fDGQM0"
       },
@@ -20558,7 +20624,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 158181,
       "name": "MUSICA VELOCE",
       "url": "https://open.spotify.com/track/6X8tOMUlOOOAeI3AOyxKng"
@@ -21042,7 +21108,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 170580,
       "name": "NO GRAZIE!",
       "url": "https://open.spotify.com/track/1MK64NZjjTvBALeGEXZrcK"
@@ -21416,6 +21482,24 @@
       "duration_ms": 177910,
       "name": "Non ho bisogno di Te",
       "url": "https://open.spotify.com/track/6Kg4sgqZ2hT5ugzm5C46Lq"
+    },
+    {
+      "album": {
+        "name": "NON IMPARO MAI",
+        "url": "https://open.spotify.com/album/5O1BzMJe2DNPzOYsZLs7D5"
+      },
+      "artists": [
+        {
+          "name": "rob",
+          "url": "https://open.spotify.com/artist/3l27L67Ia3t46fkOZ7B7o7"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185793,
+      "name": "NON IMPARO MAI",
+      "url": "https://open.spotify.com/track/1uF5FgExGMVIN0P25zMRsV"
     },
     {
       "album": {
@@ -23502,6 +23586,24 @@
       "duration_ms": 166153,
       "name": "paura fottuta",
       "url": "https://open.spotify.com/track/77zlroHqI96ZKLdrOi8ngP"
+    },
+    {
+      "album": {
+        "name": "Paxxo2000",
+        "url": "https://open.spotify.com/album/1WRggLUbXqVxjgCHKhbNx0"
+      },
+      "artists": [
+        {
+          "name": "CALI!",
+          "url": "https://open.spotify.com/artist/0Z2oleyYfipmfCvGMtKhph"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171428,
+      "name": "Paxxo2000",
+      "url": "https://open.spotify.com/track/4lWSPUJDLX4beZ0OnAxypL"
     },
     {
       "album": {
@@ -26319,6 +26421,24 @@
     },
     {
       "album": {
+        "name": "RELAX",
+        "url": "https://open.spotify.com/album/4agJKIczx5kND1ND35H1oj"
+      },
+      "artists": [
+        {
+          "name": "Caleydo",
+          "url": "https://open.spotify.com/artist/0LQI1hrK6naJCuxcY0CNQG"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118983,
+      "name": "RELAX",
+      "url": "https://open.spotify.com/track/10R4kDe645RcHFCvgkFt98"
+    },
+    {
+      "album": {
         "name": "REQUIEM",
         "url": "https://open.spotify.com/album/2W09xIZ63nBstT9nLW2mAu"
       },
@@ -26586,7 +26706,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 176000,
       "name": "Rimorsi (feat. Ozone Dehumanizer) - remix",
       "url": "https://open.spotify.com/track/6uQn1s2piQ24J9eLzBHyuX"
@@ -29386,7 +29506,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 182250,
       "name": "Soliloquio",
       "url": "https://open.spotify.com/track/1GvEKb6zYVp08d3sDZ2Knq"
@@ -29838,6 +29958,24 @@
       "duration_ms": 153294,
       "name": "sottosopra (feat. bnkr44)",
       "url": "https://open.spotify.com/track/5Oz7PhqmcrSXA3Ngn6cHbB"
+    },
+    {
+      "album": {
+        "name": "Tropico del Cancro",
+        "url": "https://open.spotify.com/album/54fYf9tpwk9klcz6dH0Bzr"
+      },
+      "artists": [
+        {
+          "name": "Lil Kvneki",
+          "url": "https://open.spotify.com/artist/5NT6SamVXGrIp1Z1lE2Eyn"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154029,
+      "name": "Sottosostanza",
+      "url": "https://open.spotify.com/track/5p2Qv9EFJGCanZjU0ZifFk"
     },
     {
       "album": {
@@ -32164,7 +32302,7 @@
       ],
       "date_added": "2026-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 297090,
       "name": "the cure",
       "url": "https://open.spotify.com/track/4EoJ151oQ5jY48z4RhSE96"
@@ -35198,6 +35336,24 @@
       "duration_ms": 186352,
       "name": "Voglia Di Te",
       "url": "https://open.spotify.com/track/370DMYKNBFMtOlQNzwY3Vk"
+    },
+    {
+      "album": {
+        "name": "Tropico del Cancro",
+        "url": "https://open.spotify.com/album/54fYf9tpwk9klcz6dH0Bzr"
+      },
+      "artists": [
+        {
+          "name": "Lil Kvneki",
+          "url": "https://open.spotify.com/artist/5NT6SamVXGrIp1Z1lE2Eyn"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202857,
+      "name": "Voglio dare fastidio",
+      "url": "https://open.spotify.com/track/2H0uzVNkK0Pg2jmqtjBGB2"
     },
     {
       "album": {

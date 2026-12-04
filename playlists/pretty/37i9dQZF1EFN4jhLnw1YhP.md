@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFN4jhLnw1YhP.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/5v6MaLqxxiqzxlVKg0gUBg">Julia Church</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 48 likes - 126 songs - 7 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 49 likes - 126 songs - 7 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -95,8 +95,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFN4jhLnw1YhP.md) - [plain]
 | 85 | [Blink](https://open.spotify.com/track/2d8cSHSPAUCIN7CKzBLEeb) | [Kaskade](https://open.spotify.com/artist/6TQj5BFPooTa08A7pk8AQ1), [Julia Church](https://open.spotify.com/artist/4dHGNdVhBxCJUyMk9dR727) | [ORIGIN //](https://open.spotify.com/album/5WefrvxluoqwDRSHC0UUav) | 3:28 |
 | 86 | [The Last Time](https://open.spotify.com/track/2L0zhlf3PzOuoxr3WfCBhX) | [Immersed](https://open.spotify.com/artist/32gWxeDN3ZzMUNfoiKWGEr) | [The Last Time](https://open.spotify.com/album/0z8wNo1gsaFX1CP2wuqwwo) | 3:13 |
 | 87 | [all for you \(with SPINALL & Julia Church\)](https://open.spotify.com/track/4gvZygpnkSKKPtVDqe0SGl) | [Jaydon Lewis](https://open.spotify.com/artist/6n6eA9x4MjOENHu6NgumKu), [SPINALL](https://open.spotify.com/artist/2NtQA3PY9chI8l65ejZLTP), [Julia Church](https://open.spotify.com/artist/4dHGNdVhBxCJUyMk9dR727) | [all for you \(with SPINALL & Julia Church\)](https://open.spotify.com/album/3kW636hGa3BR1DLqkqNC9v) | 2:47 |
-| 88 | [Pink Rocket](https://open.spotify.com/track/3IoFCMDfNJn8EpWh9a0tRg) | [Alex Preston](https://open.spotify.com/artist/0f8HuVIxsHG6bnEZsz0RuD), [Julia Church](https://open.spotify.com/artist/4dHGNdVhBxCJUyMk9dR727) | [Pink Rocket](https://open.spotify.com/album/4o7djMUwflYpEuhwcy9DZV) | 3:07 |
-| 89 | [Hurricane \- Riot Ten Remix](https://open.spotify.com/track/560EpE0jS13RzydxTRX8pR) | [Seven Lions](https://open.spotify.com/artist/6fcTRFpz0yH79qSKfof7lp), [Andrew Bayer](https://open.spotify.com/artist/5dFuu05x8SPBuymudrTBU8), [Oaks](https://open.spotify.com/artist/1X2sRzO3K7Uvry9JWbG2iO), [Riot Ten](https://open.spotify.com/artist/2Zxy5LwBatI5kw4uponwHQ) | [Asleep in the Garden of Infernal Stars & The Dreams Strange and Eternal \- Remixes](https://open.spotify.com/album/2vo8lxrsiRsRHUsUb4D7Ao) | 3:15 |
+| 88 | [Hurricane \- Riot Ten Remix](https://open.spotify.com/track/560EpE0jS13RzydxTRX8pR) | [Seven Lions](https://open.spotify.com/artist/6fcTRFpz0yH79qSKfof7lp), [Andrew Bayer](https://open.spotify.com/artist/5dFuu05x8SPBuymudrTBU8), [Oaks](https://open.spotify.com/artist/1X2sRzO3K7Uvry9JWbG2iO), [Riot Ten](https://open.spotify.com/artist/2Zxy5LwBatI5kw4uponwHQ) | [Asleep in the Garden of Infernal Stars & The Dreams Strange and Eternal \- Remixes](https://open.spotify.com/album/2vo8lxrsiRsRHUsUb4D7Ao) | 3:15 |
+| 89 | [Pink Rocket](https://open.spotify.com/track/3IoFCMDfNJn8EpWh9a0tRg) | [Alex Preston](https://open.spotify.com/artist/0f8HuVIxsHG6bnEZsz0RuD), [Julia Church](https://open.spotify.com/artist/4dHGNdVhBxCJUyMk9dR727) | [Pink Rocket](https://open.spotify.com/album/4o7djMUwflYpEuhwcy9DZV) | 3:07 |
 | 90 | [Hello Baby \(Club mix\) \(feat\. Julia Church\)](https://open.spotify.com/track/5sKYDY92Yw5JvwT1I4y2MZ) | [Cinimin](https://open.spotify.com/artist/7x5rKYGYaTOSjr5B3EBAkC), [Julia Church](https://open.spotify.com/artist/4dHGNdVhBxCJUyMk9dR727) | [Hello Baby](https://open.spotify.com/album/6EZ1IVem77ZD7ElB6iAy7i) | 5:01 |
 | 91 | [Lucky Secret](https://open.spotify.com/track/002moL8vrvcntzM73R4ath) | [LUNA](https://open.spotify.com/artist/0AZgkXW6n0zfyOhVAnIopA) | [Fairy Pop](https://open.spotify.com/album/3cPdL4VimfdCUNqkfvdArO) | 3:19 |
 | 92 | [I Don't Think I Love You Anymore](https://open.spotify.com/track/1os3LM7fXjKRJowVkWZnwu) | [Julia Church](https://open.spotify.com/artist/4dHGNdVhBxCJUyMk9dR727) | [I Don't Think I Love You Anymore](https://open.spotify.com/album/05AOf7DlzBSXcuNlJUXI0A) | 2:52 |
@@ -111,7 +111,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFN4jhLnw1YhP.md) - [plain]
 | 101 | [Paradise](https://open.spotify.com/track/5Fpjih4NZh3zP1pXrGsBwi) | [Julia Church](https://open.spotify.com/artist/4dHGNdVhBxCJUyMk9dR727) | [Paradise](https://open.spotify.com/album/0GPDwSguRhujUI0sVLJvQL) | 3:22 |
 | 102 | [Marionette](https://open.spotify.com/track/0QieeEtXNrvnC6ePaQYGFz) | [Julia Church](https://open.spotify.com/artist/4dHGNdVhBxCJUyMk9dR727) | [Marionette](https://open.spotify.com/album/1kT0ji8CxcH7EnjkOOvG9k) | 3:04 |
 | 103 | [Tightropes](https://open.spotify.com/track/6ihtjwDFO3MB8nCeYN9MdE) | [Braxton](https://open.spotify.com/artist/3yOWDl4RunYUhE6dWCXhp4), [Adam Butler](https://open.spotify.com/artist/59OcLANY6VTX2eInlGP3GG) | [Tightropes](https://open.spotify.com/album/4jayika7Sm4T9JM6at4a9H) | 4:21 |
-| 104 | [Big Blue](https://open.spotify.com/track/4y9gk842Csn0wVRrx5s9Kg) | [Yasmin Hass](https://open.spotify.com/artist/1ngeTsUw6Wo2W4TTgTSCcC) | [Big Blue](https://open.spotify.com/album/2lFBIpW2YMFPwdkLzTXSu5) | 3:00 |
+| 104 | [Big Blue](https://open.spotify.com/track/2fzMiqVQQWcLmpjdgTtRpH) | [Yasmin Hass](https://open.spotify.com/artist/1ngeTsUw6Wo2W4TTgTSCcC) | [Big Blue](https://open.spotify.com/album/5Zn48ht4dUVJqOQbd4vjUz) | 3:00 |
 | 105 | [Tremble](https://open.spotify.com/track/2ZOyOZcZvt5cMld3Dv5TQr) | [Julia Church](https://open.spotify.com/artist/4dHGNdVhBxCJUyMk9dR727) | [Tremble](https://open.spotify.com/album/2xpcbmsFPntg4cI1t15diw) | 3:18 |
 | 106 | [Going Home](https://open.spotify.com/track/2vnwpmeBG6JuxLpXGbgoik) | [Julia Church](https://open.spotify.com/artist/4dHGNdVhBxCJUyMk9dR727) | [Take What You Want, Do As You Please](https://open.spotify.com/album/5LHbBEPs1lSN7x3iW9DuMX) | 4:18 |
 | 107 | [Belong](https://open.spotify.com/track/6blPhUuaJYCg38wUvUjSxB) | [Bruno Martini](https://open.spotify.com/artist/5veVxxPm1vzgi6pO2iVA8L) | [Belong](https://open.spotify.com/album/72EZQPxBJuuPJrE1Y84jqZ) | 3:07 |
@@ -135,4 +135,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFN4jhLnw1YhP.md) - [plain]
 | 125 | [Stars](https://open.spotify.com/track/3mnToYOHkOq2xtTLSDLXYq) | [Julia Church](https://open.spotify.com/artist/4dHGNdVhBxCJUyMk9dR727) | [Take What You Want, Do As You Please](https://open.spotify.com/album/5LHbBEPs1lSN7x3iW9DuMX) | 4:14 |
 | 126 | [Ripple](https://open.spotify.com/track/5K9wVa20dEVdqU0SEXFRVU) | [Lost Voice](https://open.spotify.com/artist/7aAaXn1p5LdxLIGqDuguGw) | [Ripple](https://open.spotify.com/album/4mCXYL78yDh115b3Otmurr) | 3:56 |
 
-Snapshot ID: `AcjPKgAAAAB9IU8lAcSQ1j0F2xWbRIeK`
+Snapshot ID: `AcjVfgAAAACmQvMS/2OdvmJ8yZhTgX56`

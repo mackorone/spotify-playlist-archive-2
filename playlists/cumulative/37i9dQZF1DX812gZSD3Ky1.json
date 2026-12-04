@@ -16,7 +16,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 239000,
       "name": "1 \u0e41\u0e16\u0e21 1 (1 get 1)",
       "url": "https://open.spotify.com/track/3xm3OfWxUwfGes8OLPAj2f"
@@ -3728,7 +3728,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 218718,
       "name": "Cool With It",
       "url": "https://open.spotify.com/track/08hUXtrnTTHi4FRAhEZ5nk"
@@ -4672,7 +4672,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 200000,
       "name": "DND (\u0e42\u0e2b\u0e21\u0e14\u0e1e\u0e23\u0e30\u0e08\u0e31\u0e19\u0e17\u0e23\u0e4c\ud83c\udf19)",
       "url": "https://open.spotify.com/track/0bwzEJDyFoZYQ3byuS7NPX"
@@ -12639,6 +12639,24 @@
     },
     {
       "album": {
+        "name": "My Moon My Man",
+        "url": "https://open.spotify.com/album/0ad1DSuEgQce3MSSI5CU9k"
+      },
+      "artists": [
+        {
+          "name": "FINNEAS",
+          "url": "https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202217,
+      "name": "My Moon My Man",
+      "url": "https://open.spotify.com/track/3VYSKGBdjbGC4owpHULCPe"
+    },
+    {
+      "album": {
         "name": "Deadbeat",
         "url": "https://open.spotify.com/album/5WulAOx9ilWy1h8UGZ1gkI"
       },
@@ -15710,6 +15728,24 @@
       "duration_ms": 198321,
       "name": "ROS\u00c8E - English Version",
       "url": "https://open.spotify.com/track/1ptIM6pRpUa7szirpvLH8s"
+    },
+    {
+      "album": {
+        "name": "Run Away With Me",
+        "url": "https://open.spotify.com/album/4VzabwrRyW9Fyc2cLkw9DG"
+      },
+      "artists": [
+        {
+          "name": "Carly Rae Jepsen",
+          "url": "https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251327,
+      "name": "Run Away With Me",
+      "url": "https://open.spotify.com/track/6uIKIVwiGB6duZ0rVGYDee"
     },
     {
       "album": {
@@ -22629,6 +22665,42 @@
     },
     {
       "album": {
+        "name": "\u0e01\u0e25\u0e31\u0e1a\u0e15\u0e31\u0e27\u0e01\u0e25\u0e31\u0e1a\u0e43\u0e08",
+        "url": "https://open.spotify.com/album/5bcgmHGnYbQG0AYTz9iudy"
+      },
+      "artists": [
+        {
+          "name": "Dax Rock Rider",
+          "url": "https://open.spotify.com/artist/0RU2fFNGlb8seZkETkiUAu"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 279456,
+      "name": "\u0e01\u0e25\u0e31\u0e1a\u0e15\u0e31\u0e27\u0e01\u0e25\u0e31\u0e1a\u0e43\u0e08",
+      "url": "https://open.spotify.com/track/59QeyJ5oFyiNDKroRfW2oQ"
+    },
+    {
+      "album": {
+        "name": "\u0e01\u0e25\u0e31\u0e27\u0e27\u0e48\u0e32\u0e09\u0e31\u0e19\u0e08\u0e30\u0e44\u0e21\u0e48\u0e40\u0e2a\u0e35\u0e22\u0e43\u0e08 (Fear)",
+        "url": "https://open.spotify.com/album/1Uwz9ZHd0kCz4cqxNCUs7K"
+      },
+      "artists": [
+        {
+          "name": "PURPEECH",
+          "url": "https://open.spotify.com/artist/3xlC7Dw0uiwprXDHCU9SAu"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 287000,
+      "name": "\u0e01\u0e25\u0e31\u0e27\u0e27\u0e48\u0e32\u0e09\u0e31\u0e19\u0e08\u0e30\u0e44\u0e21\u0e48\u0e40\u0e2a\u0e35\u0e22\u0e43\u0e08 (Fear)",
+      "url": "https://open.spotify.com/track/4ntIPuXf6DpvrZExXrn5QA"
+    },
+    {
+      "album": {
         "name": "\u0e01\u0e25\u0e32\u0e07\u0e21\u0e2b\u0e32\u0e2a\u0e21\u0e38\u0e17\u0e23",
         "url": "https://open.spotify.com/album/24KlGswQvpqvsgBYOzLZOE"
       },
@@ -23134,6 +23206,28 @@
       "duration_ms": 266813,
       "name": "\u0e04\u0e33\u0e22\u0e34\u0e19\u0e14\u0e35",
       "url": "https://open.spotify.com/track/1ur8R3ThdEg3BdD844G6Mw"
+    },
+    {
+      "album": {
+        "name": "\u0e04\u0e37\u0e19\u0e04\u0e33",
+        "url": "https://open.spotify.com/album/1BZnNxnNw2zuKR12N5NtEp"
+      },
+      "artists": [
+        {
+          "name": "guncharlie",
+          "url": "https://open.spotify.com/artist/1qveov8f3HXFhDIWtFO5tG"
+        },
+        {
+          "name": "Ink Waruntorn",
+          "url": "https://open.spotify.com/artist/1Twi7NfmUzbXF7lEMaGCqF"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251136,
+      "name": "\u0e04\u0e37\u0e19\u0e04\u0e33",
+      "url": "https://open.spotify.com/track/2I61H5jf6gYBzrg1oAwXUj"
     },
     {
       "album": {
@@ -24067,6 +24161,24 @@
     },
     {
       "album": {
+        "name": "\u0e1b\u0e34\u0e14\u0e1b\u0e23\u0e31\u0e1a\u0e1b\u0e23\u0e38\u0e07",
+        "url": "https://open.spotify.com/album/0fmW1wt7D2wzp9Vb8YrMof"
+      },
+      "artists": [
+        {
+          "name": "ZENTYARB",
+          "url": "https://open.spotify.com/artist/4Wv4SEO2ZQAOBl4yJcjdxi"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227027,
+      "name": "\u0e1b\u0e34\u0e14\u0e1b\u0e23\u0e31\u0e1a\u0e1b\u0e23\u0e38\u0e07",
+      "url": "https://open.spotify.com/track/2la1fpDVStXTBfbCeA6U2n"
+    },
+    {
+      "album": {
         "name": "\u0e1c\u0e21\u0e21\u0e35\u0e2b\u0e31\u0e27\u0e43\u0e08\u0e08\u0e23\u0e34\u0e07\u0e46 (For The Girl...)",
         "url": "https://open.spotify.com/album/4hnaPredSGZI91cmD8WqGB"
       },
@@ -24548,7 +24660,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 171879,
       "name": "\u0e23\u0e32\u0e07\u0e27\u0e31\u0e25\u0e0a\u0e19\u0e30\u0e40\u0e25\u0e34\u0e01 (Commentator)",
       "url": "https://open.spotify.com/track/4JaL3orE17LXpx0o1Aohew"
@@ -25280,7 +25392,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 207187,
       "name": "\u0e2d\u0e32\u0e23\u0e21\u0e13\u0e4c\u0e2a\u0e35\u0e40\u0e17\u0e32",
       "url": "https://open.spotify.com/track/3gxK6ehmktiz8QRElreh5S"
@@ -25587,6 +25699,28 @@
     },
     {
       "album": {
+        "name": "\u0e40\u0e1e\u0e25\u0e07\u0e23\u0e31\u0e01\u0e17\u0e35\u0e48\u0e40\u0e18\u0e2d\u0e44\u0e21\u0e48\u0e1f\u0e31\u0e07",
+        "url": "https://open.spotify.com/album/4bCz1jTSF9d9TJHBdKHMHU"
+      },
+      "artists": [
+        {
+          "name": "fellow fellow",
+          "url": "https://open.spotify.com/artist/1aEKvjRnbf1laB7DVXFqsG"
+        },
+        {
+          "name": "Kakagoesbackhome",
+          "url": "https://open.spotify.com/artist/3FmE7HqD23T9KKQmiu94M1"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260853,
+      "name": "\u0e40\u0e1e\u0e25\u0e07\u0e23\u0e31\u0e01\u0e17\u0e35\u0e48\u0e40\u0e18\u0e2d\u0e44\u0e21\u0e48\u0e1f\u0e31\u0e07",
+      "url": "https://open.spotify.com/track/2IZ1SkyxPu4MN3nAgMCnVf"
+    },
+    {
+      "album": {
         "name": "\u0e40\u0e1e\u0e25\u0e34\u0e14\u0e40\u0e1e\u0e25\u0e34\u0e19 (Loop)",
         "url": "https://open.spotify.com/album/1JUoBWuD2rx6H0x2FsS6wT"
       },
@@ -25768,7 +25902,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 258153,
       "name": "\u0e40\u0e2b\u0e15\u0e38\u0e1c\u0e25\u0e02\u0e2d\u0e07\u0e40\u0e27\u0e25\u0e32 (We Met, We Parted)",
       "url": "https://open.spotify.com/track/2ZdohVX9Cgsu1sgHrmgXKa"
@@ -25884,7 +26018,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 171262,
       "name": "\u0e41\u0e1f\u0e19\u0e43\u0e04\u0e23\u0e1b\u0e30\u0e04\u0e30 (Final Call)",
       "url": "https://open.spotify.com/track/3NoLOb2z1kWZCNNQDO9eE3"

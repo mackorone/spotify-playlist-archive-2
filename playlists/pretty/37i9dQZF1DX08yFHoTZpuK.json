@@ -1,6 +1,6 @@
 {
   "description": "Cutting-edge dance music emerging from Japan.",
-  "num_followers": 36067,
+  "num_followers": 36129,
   "original_name": "Tokyo Club Beat",
   "owner": {
     "name": "Spotify",
@@ -243,22 +243,6 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "\u30d5\u30e9\u30ef\u30fc",
-        "url": "https://open.spotify.com/album/2EcW1SjKIISp8sZImkbFgu"
-      },
-      "artists": [
-        {
-          "name": "Lucky Kilimanjaro",
-          "url": "https://open.spotify.com/artist/2V8UZPMR1EbkXhzvEGBTrV"
-        }
-      ],
-      "duration_ms": 287828,
-      "name": "\u30d5\u30e9\u30ef\u30fc",
-      "url": "https://open.spotify.com/track/3BF4RksNihC06UoqYi6hnq"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
         "name": "WANDALAND",
         "url": "https://open.spotify.com/album/7yqwdkrebsVsReTU6dAc5j"
       },
@@ -271,6 +255,22 @@
       "duration_ms": 159600,
       "name": "WANDALAND",
       "url": "https://open.spotify.com/track/21RATvsNy4HSe1pJogs0Xx"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
+        "name": "\u30d5\u30e9\u30ef\u30fc",
+        "url": "https://open.spotify.com/album/2EcW1SjKIISp8sZImkbFgu"
+      },
+      "artists": [
+        {
+          "name": "Lucky Kilimanjaro",
+          "url": "https://open.spotify.com/artist/2V8UZPMR1EbkXhzvEGBTrV"
+        }
+      ],
+      "duration_ms": 287828,
+      "name": "\u30d5\u30e9\u30ef\u30fc",
+      "url": "https://open.spotify.com/track/3BF4RksNihC06UoqYi6hnq"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -339,18 +339,26 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "RESONATE",
-        "url": "https://open.spotify.com/album/2n6Qa6luOJMhzPIE30XmDR"
+        "name": "Attracted to you",
+        "url": "https://open.spotify.com/album/30ZNvOTFgeEcXI2oMq4N9z"
       },
       "artists": [
         {
-          "name": "Surya Hearts",
-          "url": "https://open.spotify.com/artist/5aCk9NvlEoOf1t18LKItin"
+          "name": "Uilou",
+          "url": "https://open.spotify.com/artist/3CdEu2bSpVDTmpSMWqFKCL"
+        },
+        {
+          "name": "AFAMoo",
+          "url": "https://open.spotify.com/artist/3A45aBAjydAM6h6iic8GOl"
+        },
+        {
+          "name": "Lily June",
+          "url": "https://open.spotify.com/artist/0bspB4ERg4mbPRwlsYW8k6"
         }
       ],
-      "duration_ms": 175200,
-      "name": "RESONATE",
-      "url": "https://open.spotify.com/track/1mdRxbIa2bhGhx62PWxHK5"
+      "duration_ms": 162711,
+      "name": "Attracted to you",
+      "url": "https://open.spotify.com/track/0Bb9a95zKTFs7E6ecyDYea"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -395,26 +403,34 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "Attracted to you",
-        "url": "https://open.spotify.com/album/30ZNvOTFgeEcXI2oMq4N9z"
+        "name": "Shinichiro Yokota Presents Do It Again and Again",
+        "url": "https://open.spotify.com/album/6mZgfFzwF7kWToQgcUh9me"
       },
       "artists": [
         {
-          "name": "Uilou",
-          "url": "https://open.spotify.com/artist/3CdEu2bSpVDTmpSMWqFKCL"
-        },
-        {
-          "name": "AFAMoo",
-          "url": "https://open.spotify.com/artist/3A45aBAjydAM6h6iic8GOl"
-        },
-        {
-          "name": "Lily June",
-          "url": "https://open.spotify.com/artist/0bspB4ERg4mbPRwlsYW8k6"
+          "name": "Shinichiro Yokota",
+          "url": "https://open.spotify.com/artist/37CyZqs6qCIOn5nj7L04bV"
         }
       ],
-      "duration_ms": 162711,
-      "name": "Attracted to you",
-      "url": "https://open.spotify.com/track/0Bb9a95zKTFs7E6ecyDYea"
+      "duration_ms": 366421,
+      "name": "Quiet Town of Tokyo",
+      "url": "https://open.spotify.com/track/0kb67RaD8MDgyRNKgLJaFu"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
+        "name": "RESONATE",
+        "url": "https://open.spotify.com/album/2n6Qa6luOJMhzPIE30XmDR"
+      },
+      "artists": [
+        {
+          "name": "Surya Hearts",
+          "url": "https://open.spotify.com/artist/5aCk9NvlEoOf1t18LKItin"
+        }
+      ],
+      "duration_ms": 175200,
+      "name": "RESONATE",
+      "url": "https://open.spotify.com/track/1mdRxbIa2bhGhx62PWxHK5"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -435,22 +451,6 @@
       "duration_ms": 247826,
       "name": "techwav_1",
       "url": "https://open.spotify.com/track/4Hz35kw6JW0X1CgRekqZya"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
-        "name": "Shinichiro Yokota Presents Do It Again and Again",
-        "url": "https://open.spotify.com/album/6mZgfFzwF7kWToQgcUh9me"
-      },
-      "artists": [
-        {
-          "name": "Shinichiro Yokota",
-          "url": "https://open.spotify.com/artist/37CyZqs6qCIOn5nj7L04bV"
-        }
-      ],
-      "duration_ms": 366421,
-      "name": "Quiet Town of Tokyo",
-      "url": "https://open.spotify.com/track/0kb67RaD8MDgyRNKgLJaFu"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -507,6 +507,38 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
+        "name": "DONGRHYTHM",
+        "url": "https://open.spotify.com/album/5o8ATHooApz4U9coWaM8Cw"
+      },
+      "artists": [
+        {
+          "name": "DONGURIZU",
+          "url": "https://open.spotify.com/artist/1K4Acb9dvEU10jF5pGfJ3v"
+        }
+      ],
+      "duration_ms": 146867,
+      "name": "Let's go",
+      "url": "https://open.spotify.com/track/4uaI8J5stgjiOi8Tmq4o9U"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
+        "name": "TRASHURE",
+        "url": "https://open.spotify.com/album/2YDyOI32WjvZLSaFlOfn1U"
+      },
+      "artists": [
+        {
+          "name": "Shinichi Osawa",
+          "url": "https://open.spotify.com/artist/0s9KIyjWtFcsRdKtMECxFp"
+        }
+      ],
+      "duration_ms": 161300,
+      "name": "TRASHURE",
+      "url": "https://open.spotify.com/track/0x9hcN9M7tZL8VipEkh6b4"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
         "name": "BAMBOO",
         "url": "https://open.spotify.com/album/18FMxfzDfynb8iaND3adcy"
       },
@@ -559,38 +591,6 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "DONGRHYTHM",
-        "url": "https://open.spotify.com/album/5o8ATHooApz4U9coWaM8Cw"
-      },
-      "artists": [
-        {
-          "name": "DONGURIZU",
-          "url": "https://open.spotify.com/artist/1K4Acb9dvEU10jF5pGfJ3v"
-        }
-      ],
-      "duration_ms": 146867,
-      "name": "Let's go",
-      "url": "https://open.spotify.com/track/4uaI8J5stgjiOi8Tmq4o9U"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
-        "name": "TRASHURE",
-        "url": "https://open.spotify.com/album/2YDyOI32WjvZLSaFlOfn1U"
-      },
-      "artists": [
-        {
-          "name": "Shinichi Osawa",
-          "url": "https://open.spotify.com/artist/0s9KIyjWtFcsRdKtMECxFp"
-        }
-      ],
-      "duration_ms": 161300,
-      "name": "TRASHURE",
-      "url": "https://open.spotify.com/track/0x9hcN9M7tZL8VipEkh6b4"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
         "name": "Sounds Good",
         "url": "https://open.spotify.com/album/5FLunA52rATXNpp7eVk9fo"
       },
@@ -627,22 +627,6 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "me\u30fb\u611b\u30fb\u30e9\u30fbsun\u30fb\u866b",
-        "url": "https://open.spotify.com/album/24EfgEw5TZSjpDFruH1ncL"
-      },
-      "artists": [
-        {
-          "name": "\u30c6\u30af\u30ce\u30dd\u30c3\u30d7\u30fb\u6709\u6a5f\u30fb\u30b7\u30f3\u30bb\u30b5\u30a4\u30b6\u30fc\u3061\u3083\u3093",
-          "url": "https://open.spotify.com/artist/5BWGgPJAAcuOiFmitBvlFe"
-        }
-      ],
-      "duration_ms": 159700,
-      "name": "me\u30fb\u611b\u30fb\u30e9\u30fbsun\u30fb\u866b",
-      "url": "https://open.spotify.com/track/22WnGkB0uYyJ3zincc220Y"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
         "name": "Love Flutter",
         "url": "https://open.spotify.com/album/7Fnt5RXowlmGbfdnWtjj2z"
       },
@@ -655,6 +639,22 @@
       "duration_ms": 243626,
       "name": "Fabric",
       "url": "https://open.spotify.com/track/2SFQD2ZQ6NVrn7zKTy3Fsp"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
+        "name": "me\u30fb\u611b\u30fb\u30e9\u30fbsun\u30fb\u866b",
+        "url": "https://open.spotify.com/album/24EfgEw5TZSjpDFruH1ncL"
+      },
+      "artists": [
+        {
+          "name": "\u30c6\u30af\u30ce\u30dd\u30c3\u30d7\u30fb\u6709\u6a5f\u30fb\u30b7\u30f3\u30bb\u30b5\u30a4\u30b6\u30fc\u3061\u3083\u3093",
+          "url": "https://open.spotify.com/artist/5BWGgPJAAcuOiFmitBvlFe"
+        }
+      ],
+      "duration_ms": 159700,
+      "name": "me\u30fb\u611b\u30fb\u30e9\u30fbsun\u30fb\u866b",
+      "url": "https://open.spotify.com/track/22WnGkB0uYyJ3zincc220Y"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -751,6 +751,22 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
+        "name": "DONGURI ZOO",
+        "url": "https://open.spotify.com/album/6oyRi1OJMpPhUtvNGd3zNL"
+      },
+      "artists": [
+        {
+          "name": "DONGURIZU",
+          "url": "https://open.spotify.com/artist/1K4Acb9dvEU10jF5pGfJ3v"
+        }
+      ],
+      "duration_ms": 139384,
+      "name": "GORILLA",
+      "url": "https://open.spotify.com/track/1mCOIZ9bgvXOC0PDsTzqE2"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
         "name": "In Your Arms",
         "url": "https://open.spotify.com/album/2IFMTH7WeuwFkA69GrPYe9"
       },
@@ -783,34 +799,18 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "Critical Presents: Binary Vol.30",
-        "url": "https://open.spotify.com/album/3YMCQhRT3Z10tjn0bRfBtf"
+        "name": "ALL HAZE",
+        "url": "https://open.spotify.com/album/6rQIB992oYHKN1TZvf1DsJ"
       },
       "artists": [
         {
-          "name": "Fonts",
-          "url": "https://open.spotify.com/artist/4No3pE4t0zPwiGn63cfXEL"
+          "name": "TESTSET",
+          "url": "https://open.spotify.com/artist/5yNHyOo143SXywbGvCAXhD"
         }
       ],
-      "duration_ms": 292215,
-      "name": "Crystals",
-      "url": "https://open.spotify.com/track/5H58Ng0T6YjfNXi9UClWPF"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
-        "name": "DONGURI ZOO",
-        "url": "https://open.spotify.com/album/6oyRi1OJMpPhUtvNGd3zNL"
-      },
-      "artists": [
-        {
-          "name": "DONGURIZU",
-          "url": "https://open.spotify.com/artist/1K4Acb9dvEU10jF5pGfJ3v"
-        }
-      ],
-      "duration_ms": 139384,
-      "name": "GORILLA",
-      "url": "https://open.spotify.com/track/1mCOIZ9bgvXOC0PDsTzqE2"
+      "duration_ms": 259400,
+      "name": "Dry Action Pump",
+      "url": "https://open.spotify.com/track/0nonTTE1UucPmcFJOyns1n"
     },
     {
       "added_at": "2026-11-15 14:04:15",
@@ -835,22 +835,6 @@
     {
       "added_at": "2026-11-15 14:04:15",
       "album": {
-        "name": "ALL HAZE",
-        "url": "https://open.spotify.com/album/6rQIB992oYHKN1TZvf1DsJ"
-      },
-      "artists": [
-        {
-          "name": "TESTSET",
-          "url": "https://open.spotify.com/artist/5yNHyOo143SXywbGvCAXhD"
-        }
-      ],
-      "duration_ms": 259400,
-      "name": "Dry Action Pump",
-      "url": "https://open.spotify.com/track/0nonTTE1UucPmcFJOyns1n"
-    },
-    {
-      "added_at": "2026-11-15 14:04:15",
-      "album": {
         "name": "Say Less",
         "url": "https://open.spotify.com/album/1QgcS44kySkqDwLTkf3OJX"
       },
@@ -867,6 +851,22 @@
       "duration_ms": 163255,
       "name": "Say Less",
       "url": "https://open.spotify.com/track/6p8JSLla78rp2FvhoVFpGu"
+    },
+    {
+      "added_at": "2026-11-15 14:04:15",
+      "album": {
+        "name": "Critical Presents: Binary Vol.30",
+        "url": "https://open.spotify.com/album/3YMCQhRT3Z10tjn0bRfBtf"
+      },
+      "artists": [
+        {
+          "name": "Fonts",
+          "url": "https://open.spotify.com/artist/4No3pE4t0zPwiGn63cfXEL"
+        }
+      ],
+      "duration_ms": 292215,
+      "name": "Crystals",
+      "url": "https://open.spotify.com/track/5H58Ng0T6YjfNXi9UClWPF"
     },
     {
       "added_at": "2026-11-15 14:04:15",

@@ -1,6 +1,6 @@
 {
   "description": "Let Japanese beats guide you into a calm and blissful evening. / \u5fc3\u5730\u3088\u3044\u591c\u3092\u904e\u3054\u3059\u305f\u3081\u306e\u65e5\u672c\u88fd\u30d3\u30fc\u30c8\u30b5\u30a6\u30f3\u30c9",
-  "num_followers": 35506,
+  "num_followers": 35552,
   "original_name": "Fujiyama Beats",
   "owner": {
     "name": "Spotify",
@@ -91,6 +91,22 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
+        "name": "Collections 01",
+        "url": "https://open.spotify.com/album/6MfmIuNJmgLZ0kGE5ot8vi"
+      },
+      "artists": [
+        {
+          "name": "Teebs",
+          "url": "https://open.spotify.com/artist/2L2unNFaPbDxjg3NqzpqhJ"
+        }
+      ],
+      "duration_ms": 207244,
+      "name": "While You Dooooo (Extended)",
+      "url": "https://open.spotify.com/track/7pbEoh1Jx2TSN6nAQ93WQz"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
         "name": "Carefree",
         "url": "https://open.spotify.com/album/1t0tGWj576akBoj8m9VpXX"
       },
@@ -107,22 +123,6 @@
       "duration_ms": 121833,
       "name": "Cove",
       "url": "https://open.spotify.com/track/5uRkzJn0E5snSTGcvfSegC"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
-        "name": "Collections 01",
-        "url": "https://open.spotify.com/album/6MfmIuNJmgLZ0kGE5ot8vi"
-      },
-      "artists": [
-        {
-          "name": "Teebs",
-          "url": "https://open.spotify.com/artist/2L2unNFaPbDxjg3NqzpqhJ"
-        }
-      ],
-      "duration_ms": 207244,
-      "name": "While You Dooooo (Extended)",
-      "url": "https://open.spotify.com/track/7pbEoh1Jx2TSN6nAQ93WQz"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -215,26 +215,6 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "Eyes Closed",
-        "url": "https://open.spotify.com/album/0thdFPy1sf2iLHQCcvcRui"
-      },
-      "artists": [
-        {
-          "name": "Leo Motta",
-          "url": "https://open.spotify.com/artist/6ugB87XnwqEwHL5s6ovPAP"
-        },
-        {
-          "name": "Toti Cisneros",
-          "url": "https://open.spotify.com/artist/2RzBTtaoFmXDvt5vP8lPYf"
-        }
-      ],
-      "duration_ms": 130533,
-      "name": "Eyes Closed",
-      "url": "https://open.spotify.com/track/0e7Zh5sczPvNV40Y9f5ujU"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
         "name": "FLIP & DRAW II",
         "url": "https://open.spotify.com/album/3bOb4olmZMw8jigZrZVCtd"
       },
@@ -251,6 +231,26 @@
       "duration_ms": 154773,
       "name": "Everything",
       "url": "https://open.spotify.com/track/1UlwVFnl6JaQBL0tujTFJ8"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
+        "name": "Eyes Closed",
+        "url": "https://open.spotify.com/album/0thdFPy1sf2iLHQCcvcRui"
+      },
+      "artists": [
+        {
+          "name": "Leo Motta",
+          "url": "https://open.spotify.com/artist/6ugB87XnwqEwHL5s6ovPAP"
+        },
+        {
+          "name": "Toti Cisneros",
+          "url": "https://open.spotify.com/artist/2RzBTtaoFmXDvt5vP8lPYf"
+        }
+      ],
+      "duration_ms": 130533,
+      "name": "Eyes Closed",
+      "url": "https://open.spotify.com/track/0e7Zh5sczPvNV40Y9f5ujU"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -411,22 +411,6 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "Paris Nights",
-        "url": "https://open.spotify.com/album/2td1WP2YHS2pieTpm3uqCQ"
-      },
-      "artists": [
-        {
-          "name": "Bajune Tobeta",
-          "url": "https://open.spotify.com/artist/1fAAIQj0OEjNlUeGTW26W7"
-        }
-      ],
-      "duration_ms": 244000,
-      "name": "Paris Nights",
-      "url": "https://open.spotify.com/track/5g7QWbsPaa6QenF1FlOYcy"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
         "name": "Stack Wave (feat. STUTS)",
         "url": "https://open.spotify.com/album/00n7OlFDIC3zpWOXmV2bAV"
       },
@@ -443,6 +427,22 @@
       "duration_ms": 271162,
       "name": "Stack Wave (feat. STUTS)",
       "url": "https://open.spotify.com/track/0U3IxVP9vj56VAuVGHrSuo"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
+        "name": "Paris Nights",
+        "url": "https://open.spotify.com/album/2td1WP2YHS2pieTpm3uqCQ"
+      },
+      "artists": [
+        {
+          "name": "Bajune Tobeta",
+          "url": "https://open.spotify.com/artist/1fAAIQj0OEjNlUeGTW26W7"
+        }
+      ],
+      "duration_ms": 244000,
+      "name": "Paris Nights",
+      "url": "https://open.spotify.com/track/5g7QWbsPaa6QenF1FlOYcy"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -703,6 +703,22 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
+        "name": "Tones",
+        "url": "https://open.spotify.com/album/5GQMwiF23cqZ5Fk3gQ76zp"
+      },
+      "artists": [
+        {
+          "name": "tajima hal",
+          "url": "https://open.spotify.com/artist/5SuPIkCZe2U5TZCqYX4mcI"
+        }
+      ],
+      "duration_ms": 168677,
+      "name": "For a While",
+      "url": "https://open.spotify.com/track/3ceTmI36BzFxm6zbI0bfnn"
+    },
+    {
+      "added_at": "2026-11-15 14:02:32",
+      "album": {
         "name": "Ripples",
         "url": "https://open.spotify.com/album/5ztlKFULn1KS4rGKd2YJWo"
       },
@@ -723,18 +739,22 @@
     {
       "added_at": "2026-11-15 14:02:32",
       "album": {
-        "name": "Tones",
-        "url": "https://open.spotify.com/album/5GQMwiF23cqZ5Fk3gQ76zp"
+        "name": "A Journey Beyond Time",
+        "url": "https://open.spotify.com/album/0lH8ty5RoGVQtWiXQAKgyq"
       },
       "artists": [
         {
-          "name": "tajima hal",
-          "url": "https://open.spotify.com/artist/5SuPIkCZe2U5TZCqYX4mcI"
+          "name": "CO-MA",
+          "url": "https://open.spotify.com/artist/32JeU19j6OcAwsPpI1dYSt"
+        },
+        {
+          "name": "Melanie Faye",
+          "url": "https://open.spotify.com/artist/4pcfFC9isxezJyTwbV1nIp"
         }
       ],
-      "duration_ms": 168677,
-      "name": "For a While",
-      "url": "https://open.spotify.com/track/3ceTmI36BzFxm6zbI0bfnn"
+      "duration_ms": 135000,
+      "name": "Clutch",
+      "url": "https://open.spotify.com/track/7M2YumoAHuH684xZICZlCC"
     },
     {
       "added_at": "2026-11-15 14:02:32",
@@ -775,26 +795,6 @@
       "duration_ms": 144498,
       "name": "20250327",
       "url": "https://open.spotify.com/track/0nEu50RsMP6XI5JkImwbCQ"
-    },
-    {
-      "added_at": "2026-11-15 14:02:32",
-      "album": {
-        "name": "A Journey Beyond Time",
-        "url": "https://open.spotify.com/album/0lH8ty5RoGVQtWiXQAKgyq"
-      },
-      "artists": [
-        {
-          "name": "CO-MA",
-          "url": "https://open.spotify.com/artist/32JeU19j6OcAwsPpI1dYSt"
-        },
-        {
-          "name": "Melanie Faye",
-          "url": "https://open.spotify.com/artist/4pcfFC9isxezJyTwbV1nIp"
-        }
-      ],
-      "duration_ms": 135000,
-      "name": "Clutch",
-      "url": "https://open.spotify.com/track/7M2YumoAHuH684xZICZlCC"
     },
     {
       "added_at": "2026-11-15 14:02:32",

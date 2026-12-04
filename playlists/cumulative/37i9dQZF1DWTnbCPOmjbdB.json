@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Najlepsze polskie piosenki na czasie. Cover: Livka",
+  "description": "Najlepsze polskie piosenki na czasie. Cover: Oskar Cyms",
   "name": "Polskie hity",
   "tracks": [
     {
@@ -224,7 +224,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 218096,
       "name": "A co je\u015bli",
       "url": "https://open.spotify.com/track/0bgUWNUzCMj9PTo2OgQjjm"
@@ -1096,6 +1096,24 @@
       "duration_ms": 158457,
       "name": "BESOS",
       "url": "https://open.spotify.com/track/7xgb8DRD74b2UhUUkRtzqv"
+    },
+    {
+      "album": {
+        "name": "Bez Ciebie Nie Ma \u015awi\u0105t",
+        "url": "https://open.spotify.com/album/50FwOoDbFpfPFZRLiPzZ6D"
+      },
+      "artists": [
+        {
+          "name": "Doda",
+          "url": "https://open.spotify.com/artist/3Gln8Jmda3Nb94qAMPyn4A"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207310,
+      "name": "Bez Ciebie Nie Ma \u015awi\u0105t",
+      "url": "https://open.spotify.com/track/6t9qhwhrNPWSgjfVkkl6nF"
     },
     {
       "album": {
@@ -2374,7 +2392,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 172615,
       "name": "Ca\u0142\u0105 noc",
       "url": "https://open.spotify.com/track/3rdOArgTazJOV5JFNFZSTr"
@@ -2600,6 +2618,24 @@
       "duration_ms": 161280,
       "name": "Chmury",
       "url": "https://open.spotify.com/track/15WtVL7P6tBzXDY87zPjUd"
+    },
+    {
+      "album": {
+        "name": "CHODZI MI TYLKO O CIEBIE",
+        "url": "https://open.spotify.com/album/2kS2LS2LwiWToXKmWl2TBp"
+      },
+      "artists": [
+        {
+          "name": "Sara James",
+          "url": "https://open.spotify.com/artist/6flsK6BZEkCqoz4t3M4oeV"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "CHODZI MI TYLKO O CIEBIE",
+      "url": "https://open.spotify.com/track/6f89ZxMH2GG7Z4vDPLWFUL"
     },
     {
       "album": {
@@ -3938,7 +3974,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 170769,
       "name": "DESZCZOWE DNI",
       "url": "https://open.spotify.com/track/0orsG9bSOEiG0EDB6ujAEU"
@@ -5700,6 +5736,28 @@
       "duration_ms": 181224,
       "name": "Gdy b\u0119dziesz sam",
       "url": "https://open.spotify.com/track/2D3KypXOFJWiZMz40ZwJCy"
+    },
+    {
+      "album": {
+        "name": "Gdy dotkn\u0119 dna",
+        "url": "https://open.spotify.com/album/2lzTR7HwboLHWUPheaRL4h"
+      },
+      "artists": [
+        {
+          "name": "Anastazja",
+          "url": "https://open.spotify.com/artist/7FUSTVgPrNPjB3I3QYPby3"
+        },
+        {
+          "name": "Dizzma",
+          "url": "https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162034,
+      "name": "Gdy dotkn\u0119 dna",
+      "url": "https://open.spotify.com/track/50lnX7OKiWqpVhLepRf02P"
     },
     {
       "album": {
@@ -8202,6 +8260,24 @@
       "duration_ms": 191701,
       "name": "Kosmos",
       "url": "https://open.spotify.com/track/4w7gUp41Q2QpudY88FLB9K"
+    },
+    {
+      "album": {
+        "name": "Koty dachowe",
+        "url": "https://open.spotify.com/album/27ZBHmGWBXosevAv00TQoy"
+      },
+      "artists": [
+        {
+          "name": "Wiktor Dydu\u0142a",
+          "url": "https://open.spotify.com/artist/7FauNoLr3HWvWfsaBlFPhs"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186677,
+      "name": "Koty dachowe",
+      "url": "https://open.spotify.com/track/3KjhAdJgrugQHh31NVspFK"
     },
     {
       "album": {
@@ -11012,7 +11088,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 208213,
       "name": "Na niebie",
       "url": "https://open.spotify.com/track/6FfoLWOXIXpZliH7NPyKPx"
@@ -11060,6 +11136,24 @@
       "duration_ms": 135000,
       "name": "NA PARTY",
       "url": "https://open.spotify.com/track/0Y5AtDt5XzNznVhnM8jtuL"
+    },
+    {
+      "album": {
+        "name": "Kr\u00f3tka EPka na koniec roku, bo jeszcze ko\u0144cz\u0119 album, kt\u00f3ry wydam po ZORZY.",
+        "url": "https://open.spotify.com/album/6H7JQsqrGDcoJmYOlnwoYm"
+      },
+      "artists": [
+        {
+          "name": "Dawid Podsiad\u0142o",
+          "url": "https://open.spotify.com/artist/6EB8VE9f7Ut6NOgviN6gDW"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184300,
+      "name": "na pewno",
+      "url": "https://open.spotify.com/track/1F3WkcbMpfWaIwyrvHyk4j"
     },
     {
       "album": {
@@ -13484,7 +13578,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 246683,
       "name": "Ojciec",
       "url": "https://open.spotify.com/track/5w8OlXrEsSfusHUYWeWUmv"
@@ -16470,7 +16564,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 168240,
       "name": "Serce",
       "url": "https://open.spotify.com/track/7CLoNAwsM3ObHdNCo6XNwn"
@@ -18097,6 +18191,24 @@
     },
     {
       "album": {
+        "name": "Tatua\u017ce",
+        "url": "https://open.spotify.com/album/23Pt0aqMTuhgIW5tu0BI5U"
+      },
+      "artists": [
+        {
+          "name": "Iga Jaworska",
+          "url": "https://open.spotify.com/artist/7vZNNXqodOE1TWpiZnSqYv"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191035,
+      "name": "Tatua\u017ce",
+      "url": "https://open.spotify.com/track/6K8fFCTdhgDm1tpSYGLT0V"
+    },
+    {
+      "album": {
         "name": "TATUSIU",
         "url": "https://open.spotify.com/album/7pmpwLX3JgXaifXz5S0dJP"
       },
@@ -18258,6 +18370,28 @@
       "duration_ms": 188499,
       "name": "Tch\u00f3rz",
       "url": "https://open.spotify.com/track/1FGdEpj33Y8oEdfP2O3D9P"
+    },
+    {
+      "album": {
+        "name": "Tego typu",
+        "url": "https://open.spotify.com/album/0OTUhLe3nxPa2el3u87pCb"
+      },
+      "artists": [
+        {
+          "name": "Ana Andrzejewska",
+          "url": "https://open.spotify.com/artist/2D37AVlAm1JBWFTpMfjJpW"
+        },
+        {
+          "name": "Wuja HZG",
+          "url": "https://open.spotify.com/artist/5fvxRg4qqtJ72QdsCOotTj"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171000,
+      "name": "Tego typu",
+      "url": "https://open.spotify.com/track/3QrTNMNIxbd4pp6iiCwqyQ"
     },
     {
       "album": {
@@ -19994,7 +20128,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 192525,
       "name": "Wieczna Wiosna",
       "url": "https://open.spotify.com/track/3puZSJHZa3eilg6dMbbWSq"

@@ -563,6 +563,24 @@
     },
     {
       "album": {
+        "name": "9 to 5",
+        "url": "https://open.spotify.com/album/5CMpUYzBojSXUD8LorXKE4"
+      },
+      "artists": [
+        {
+          "name": "uu$er",
+          "url": "https://open.spotify.com/artist/6gjoxzAPNFDOiBp7UcJTNS"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170984,
+      "name": "9 to 5",
+      "url": "https://open.spotify.com/track/2VgaTDRAUfGixLJ62UIMJA"
+    },
+    {
+      "album": {
         "name": "A.D.I",
         "url": "https://open.spotify.com/album/5C10qYGb5tVa9LVkXKLok6"
       },
@@ -1929,6 +1947,28 @@
     },
     {
       "album": {
+        "name": "Bad and Boujee",
+        "url": "https://open.spotify.com/album/3L2QnNmNZkhYboqTQVm0Kk"
+      },
+      "artists": [
+        {
+          "name": "Nupe",
+          "url": "https://open.spotify.com/artist/5u0QamnXCuX8MNukIIkkee"
+        },
+        {
+          "name": "BENJi",
+          "url": "https://open.spotify.com/artist/0uJWi84kU9XM1tE9YTShX1"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "Bad and Boujee",
+      "url": "https://open.spotify.com/track/2DTOzB8PZrC70xeqEPr8ui"
+    },
+    {
+      "album": {
         "name": "W1NDY SEASON",
         "url": "https://open.spotify.com/album/0AMQd51PmhVYbnM3M35dBL"
       },
@@ -2290,6 +2330,24 @@
       "duration_ms": 144489,
       "name": "Big Steppa",
       "url": "https://open.spotify.com/track/6DMa71al0ZY3WaXMKfwsRG"
+    },
+    {
+      "album": {
+        "name": "BILEET",
+        "url": "https://open.spotify.com/album/7565mlzRX0A0GNTVJNBjrC"
+      },
+      "artists": [
+        {
+          "name": "Oscaviar",
+          "url": "https://open.spotify.com/artist/6QXgWxKOsnuuzpSHv40g32"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140540,
+      "name": "BILEET",
+      "url": "https://open.spotify.com/track/6qeFKnTQ0od4D9VS8gDjOh"
     },
     {
       "album": {
@@ -3880,7 +3938,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 174801,
       "name": "Edelleen uskon",
       "url": "https://open.spotify.com/track/2IwizrHQjtsqfxHiSeXOdQ"
@@ -4818,6 +4876,24 @@
       "duration_ms": 166524,
       "name": "En oo palaamas",
       "url": "https://open.spotify.com/track/6eZQ7IrivR42e6jjUOoef0"
+    },
+    {
+      "album": {
+        "name": "EN TEE USEIN N\u00c4IN",
+        "url": "https://open.spotify.com/album/4Ygh6FwmRueu5x4ibxuFoE"
+      },
+      "artists": [
+        {
+          "name": "LEWI",
+          "url": "https://open.spotify.com/artist/3Rw9RAezi1FGQrglVYoU4J"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 111428,
+      "name": "EN TEE USEIN N\u00c4IN",
+      "url": "https://open.spotify.com/track/1J1kEROWVq00Or1d7R6GyL"
     },
     {
       "album": {
@@ -7327,6 +7403,28 @@
     },
     {
       "album": {
+        "name": "H\u00e4vett\u00e4is olla sin\u00e4",
+        "url": "https://open.spotify.com/album/0xm5irMmnWX998QvvCCyd3"
+      },
+      "artists": [
+        {
+          "name": "Sana",
+          "url": "https://open.spotify.com/artist/4QofvyRFuC4c4XXrQhcmog"
+        },
+        {
+          "name": "Juno",
+          "url": "https://open.spotify.com/artist/5iFuIxdmHNEiGJaR49TLL9"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210421,
+      "name": "H\u00e4vett\u00e4is olla sin\u00e4",
+      "url": "https://open.spotify.com/track/2LVpyNwzVXf8JSPlIhm0kO"
+    },
+    {
+      "album": {
         "name": "I MADE IT",
         "url": "https://open.spotify.com/album/2eYpiQQvI9WPYMbsPpXSr7"
       },
@@ -8792,7 +8890,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 105494,
       "name": "Juoni",
       "url": "https://open.spotify.com/track/5YN7IqmTUOMRJGyZwPZ7yo"
@@ -9500,7 +9598,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 125217,
       "name": "karalahti",
       "url": "https://open.spotify.com/track/7zppaWUtNJ9vIgK5P6p9nl"
@@ -10270,7 +10368,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 149734,
       "name": "Kiitos siit\u00e4",
       "url": "https://open.spotify.com/track/48eeKUtgcRhu5SkVh7xvxH"
@@ -13607,6 +13705,24 @@
     },
     {
       "album": {
+        "name": "Luotisateessa",
+        "url": "https://open.spotify.com/album/79IA8Sxug3ofkSyfkfeosZ"
+      },
+      "artists": [
+        {
+          "name": "Horse Attack Sqwad",
+          "url": "https://open.spotify.com/artist/24LKxLWbV018hPbn5YQ34K"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197241,
+      "name": "Luotisateessa",
+      "url": "https://open.spotify.com/track/1MzLDgBVBvI306d7GEzfSU"
+    },
+    {
+      "album": {
         "name": "Luottamusongelmii",
         "url": "https://open.spotify.com/album/4BAdAOzyH1lsFkLcIEjZc0"
       },
@@ -16276,7 +16392,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 87272,
       "name": "MUL ON",
       "url": "https://open.spotify.com/track/59zQ2Kt7ItLtsMAFeYDlVO"
@@ -19774,7 +19890,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 181500,
       "name": "Pirates",
       "url": "https://open.spotify.com/track/4zz4lsoXI4oFWPboPz4Mku"
@@ -20278,6 +20394,28 @@
       "duration_ms": 143857,
       "name": "PUM PUM",
       "url": "https://open.spotify.com/track/4ORilZ3pic1Ptw2xS9aQO5"
+    },
+    {
+      "album": {
+        "name": "PUNANEN LANKA",
+        "url": "https://open.spotify.com/album/26G17zdLOv4rrrb4H5Dh5z"
+      },
+      "artists": [
+        {
+          "name": "Villehart",
+          "url": "https://open.spotify.com/artist/78ncUJDU9aXOTPC90a6SY3"
+        },
+        {
+          "name": "M\u00dcSLI",
+          "url": "https://open.spotify.com/artist/0zV7wjbzHLYEKynxZK3EJY"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168888,
+      "name": "PUNANEN LANKA",
+      "url": "https://open.spotify.com/track/3sK7Y26fK0KtJdxphICuAu"
     },
     {
       "album": {
@@ -22056,7 +22194,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 149334,
       "name": "SAY LESS",
       "url": "https://open.spotify.com/track/1AIq0POMVtXp2WmSZTTx7C"
@@ -22328,7 +22466,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 129323,
       "name": "SEKASiN",
       "url": "https://open.spotify.com/track/5ACQ8MjG6XqOEihfpQKBUY"
@@ -26705,6 +26843,24 @@
     },
     {
       "album": {
+        "name": "Uus pari",
+        "url": "https://open.spotify.com/album/03WIPbsHFCHPsY1hBOwzTw"
+      },
+      "artists": [
+        {
+          "name": "Kube",
+          "url": "https://open.spotify.com/artist/56fNXc6wRoO6rkxs0mNtL4"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "Uus pari",
+      "url": "https://open.spotify.com/track/5ww1bTPOwhZbFuyl2U6GCb"
+    },
+    {
+      "album": {
         "name": "UUS VUOS SAMA M\u00c4",
         "url": "https://open.spotify.com/album/2JquxU9arQ3QQkqAGh8Jy7"
       },
@@ -26904,7 +27060,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 157575,
       "name": "Vaativa",
       "url": "https://open.spotify.com/track/3NzkmTeLVdUsN0vUoPXiJy"
@@ -28624,6 +28780,28 @@
       "duration_ms": 207080,
       "name": "Yks mun ongelmist (feat. Jore & Zpoppa)",
       "url": "https://open.spotify.com/track/7FsF80Hta5P4bSZ3HL6KRr"
+    },
+    {
+      "album": {
+        "name": "Yksin et oo",
+        "url": "https://open.spotify.com/album/4YEoB9NEF8fQmaNQc3ANaG"
+      },
+      "artists": [
+        {
+          "name": "Averagekidluke",
+          "url": "https://open.spotify.com/artist/6lFrRAoT64zvrLiL1edMhk"
+        },
+        {
+          "name": "Vesala",
+          "url": "https://open.spotify.com/artist/5fyBhURKALJ81CC9X4DvZP"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179500,
+      "name": "Yksin et oo",
+      "url": "https://open.spotify.com/track/1Emv4UD667jfQnk4qrqndU"
     },
     {
       "album": {

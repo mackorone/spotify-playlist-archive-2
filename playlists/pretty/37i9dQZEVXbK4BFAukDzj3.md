@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbK4BFAukDzj3.md) - [plain]
 
 > Your weekly update of the most played tracks right now \- Netherlands.
 
-[Spotify](https://open.spotify.com/user/spotify) - 51,483 likes - 50 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 51,476 likes - 50 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbK4BFAukDzj3.md) - [plain]
 | 30 | [AA Meeting](https://open.spotify.com/track/3IIWW0fpf1mq81TsHKUdbv) | [Kevin](https://open.spotify.com/artist/0IxgA9wO4Op3CSnPlhfwV1) | [DE GIER](https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw) | 2:33 |
 | 31 | [My Body Isn't Ready](https://open.spotify.com/track/79RJg6MqIJlBuedcMqB9F0) | [sombr](https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S) | [My Body Isn't Ready](https://open.spotify.com/album/27fL8TMJUfW4XRXZqougTh) | 3:37 |
 | 32 | [Just Give Me a Reason \(feat\. Nate Ruess\)](https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e) | [P!nk](https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR), [Nate Ruess](https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ) | [The Truth About Love](https://open.spotify.com/album/2Q9oTK48eb85waX1fFJsvj) | 4:02 |
-| 33 | [DAT ENE](https://open.spotify.com/track/2oHESPG37tqrg0vaxYNMZp) | [JoeyAK](https://open.spotify.com/artist/4iCzh7b2cLbHVsPOwhr8W0) | [DAT ENE](https://open.spotify.com/album/6t2IRF5QnNlcEm5D9zt9Xj) | 3:22 |
+| 33 | [DAT ENE](https://open.spotify.com/track/5uCgcRQtGCoQmnNWK8FAV7) | [JoeyAK](https://open.spotify.com/artist/4iCzh7b2cLbHVsPOwhr8W0) | [DAT ENE](https://open.spotify.com/album/49WPlsOQPPoCgzZNQOnjYF) | 3:22 |
 | 34 | [Op Dreef](https://open.spotify.com/track/7vf7WvEwNxTLpADC5pHA4K) | [Kevin](https://open.spotify.com/artist/0IxgA9wO4Op3CSnPlhfwV1), [Jordan](https://open.spotify.com/artist/0b3RMzjORTOTEREn3mv3fF), [KA](https://open.spotify.com/artist/7DpYMZzVNrjqw1geHziUEd) | [DE GIER](https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw) | 3:06 |
 | 35 | [Het Is Al Laat Toch](https://open.spotify.com/track/0rG3E7ZQ5zDUjrpAzKT1qB) | [Racoon](https://open.spotify.com/artist/30mNTnmvPn3HwXA5dW1Iza) | [Spijt Is Iets Voor Later](https://open.spotify.com/album/6d8hSrvIeJoUbeQ6iYAFZx) | 3:28 |
 | 36 | [Moeie Knakker](https://open.spotify.com/track/0gf5xUMqQgntkswO5U2kZG) | [Kevin](https://open.spotify.com/artist/0IxgA9wO4Op3CSnPlhfwV1) | [DE GIER](https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw) | 3:15 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbK4BFAukDzj3.md) - [plain]
 | 49 | [Go Bad Girl](https://open.spotify.com/track/1dKY1wHQwfJvhjOXPlYxzD) | [Jonna Fraser](https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg), [Frenna](https://open.spotify.com/artist/6m1LYS5NQonxjOcQFPQOb5) | [Go Bad Girl](https://open.spotify.com/album/1NO4KM0OnLT1U6sju1V0DC) | 2:31 |
 | 50 | [Pepernoot](https://open.spotify.com/track/2IVtE6jHdCiF7Pg71IlHRO) | [Pietje Fernando](https://open.spotify.com/artist/4KkrryLOEp23xrIS0Bmp1C), [De Club van Sinterklaas](https://open.spotify.com/artist/4GaAzGCRu6rYPmVDn3iEJ1), [Frans Duijts](https://open.spotify.com/artist/3VVxpV5qfkhLkLZjXB274t) | [Pepernoot](https://open.spotify.com/album/2ietIhIB4ZiLDhyYNAtg0J) | 2:35 |
 
-Snapshot ID: `MqMuOAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`

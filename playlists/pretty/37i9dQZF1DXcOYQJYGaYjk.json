@@ -1,6 +1,6 @@
 {
   "description": "For those that like it hard and heavy. Cover: Motionless In White",
-  "num_followers": 214796,
+  "num_followers": 214775,
   "original_name": "Heavy Gamers",
   "owner": {
     "name": "Spotify",
@@ -291,22 +291,6 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
-        "name": "Machine",
-        "url": "https://open.spotify.com/album/1YSWmWb80zzj9Sp9ZEvyoD"
-      },
-      "artists": [
-        {
-          "name": "Architects",
-          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
-        }
-      ],
-      "duration_ms": 240494,
-      "name": "Machine",
-      "url": "https://open.spotify.com/track/4OZsL523QNwRZMgJGwC2Lq"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
         "name": "Fear Inoculum",
         "url": "https://open.spotify.com/album/7acEciVtnuTzmwKptkjth5"
       },
@@ -319,6 +303,22 @@
       "duration_ms": 713191,
       "name": "Pneuma",
       "url": "https://open.spotify.com/track/03sEzk1VyrUZSgyhoQR0LZ"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
+        "name": "Machine",
+        "url": "https://open.spotify.com/album/1YSWmWb80zzj9Sp9ZEvyoD"
+      },
+      "artists": [
+        {
+          "name": "Architects",
+          "url": "https://open.spotify.com/artist/3ZztVuWxHzNpl0THurTFCv"
+        }
+      ],
+      "duration_ms": 240494,
+      "name": "Machine",
+      "url": "https://open.spotify.com/track/4OZsL523QNwRZMgJGwC2Lq"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -583,22 +583,6 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
-        "name": "Pray",
-        "url": "https://open.spotify.com/album/62WjM9e9gRlBD7vukuXRQq"
-      },
-      "artists": [
-        {
-          "name": "Vana",
-          "url": "https://open.spotify.com/artist/6o2D1YBpFJDDaMwZYGyW3T"
-        }
-      ],
-      "duration_ms": 209250,
-      "name": "Pray",
-      "url": "https://open.spotify.com/track/06jQrdwR5Cby21cZ8hfDPa"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
         "name": "BLACK SHEEP",
         "url": "https://open.spotify.com/album/1SsXI4HzkULJ9IgCRNdobu"
       },
@@ -611,6 +595,22 @@
       "duration_ms": 249520,
       "name": "BLACK SHEEP",
       "url": "https://open.spotify.com/track/68chs4vh0WYHDXrUgxKdWj"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
+        "name": "Pray",
+        "url": "https://open.spotify.com/album/62WjM9e9gRlBD7vukuXRQq"
+      },
+      "artists": [
+        {
+          "name": "Vana",
+          "url": "https://open.spotify.com/artist/6o2D1YBpFJDDaMwZYGyW3T"
+        }
+      ],
+      "duration_ms": 209250,
+      "name": "Pray",
+      "url": "https://open.spotify.com/track/06jQrdwR5Cby21cZ8hfDPa"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -783,22 +783,6 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
-        "name": "The Death of Me",
-        "url": "https://open.spotify.com/album/415LpbInk4LGm9q9ILX1s1"
-      },
-      "artists": [
-        {
-          "name": "Polaris",
-          "url": "https://open.spotify.com/artist/0v2e0oznnTaIXKLGKHphfX"
-        }
-      ],
-      "duration_ms": 247924,
-      "name": "Masochist",
-      "url": "https://open.spotify.com/track/2a05MFdR1vtm8QVKFs1SGn"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
         "name": "Pressure",
         "url": "https://open.spotify.com/album/2tStEaMvl7vkfgAEwysgYP"
       },
@@ -815,6 +799,22 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
+        "name": "The Death of Me",
+        "url": "https://open.spotify.com/album/415LpbInk4LGm9q9ILX1s1"
+      },
+      "artists": [
+        {
+          "name": "Polaris",
+          "url": "https://open.spotify.com/artist/0v2e0oznnTaIXKLGKHphfX"
+        }
+      ],
+      "duration_ms": 247924,
+      "name": "Masochist",
+      "url": "https://open.spotify.com/track/2a05MFdR1vtm8QVKFs1SGn"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
         "name": "A Fate Worse Than Loneliness",
         "url": "https://open.spotify.com/album/05Le7pf7KPD3PzN060P8KM"
       },
@@ -827,38 +827,6 @@
       "duration_ms": 209939,
       "name": "Make It Out",
       "url": "https://open.spotify.com/track/4AheSnVw03Gilc49ArDskT"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
-        "name": "Crown In The Grave",
-        "url": "https://open.spotify.com/album/0jOdCEw4os9y6W5ciRsyhQ"
-      },
-      "artists": [
-        {
-          "name": "Trivium",
-          "url": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP"
-        }
-      ],
-      "duration_ms": 345106,
-      "name": "Serpent in The Flame",
-      "url": "https://open.spotify.com/track/0sEkqqYXhA3QNzyibUYcmg"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
-        "name": "Kool-Aid",
-        "url": "https://open.spotify.com/album/1JYAxspYlODs9LjYO8Okut"
-      },
-      "artists": [
-        {
-          "name": "Bring Me The Horizon",
-          "url": "https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF"
-        }
-      ],
-      "duration_ms": 228470,
-      "name": "Kool-Aid",
-      "url": "https://open.spotify.com/track/1rBiNR61IhvbzeKwfs3AwE"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -883,6 +851,22 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
+        "name": "Kool-Aid",
+        "url": "https://open.spotify.com/album/1JYAxspYlODs9LjYO8Okut"
+      },
+      "artists": [
+        {
+          "name": "Bring Me The Horizon",
+          "url": "https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF"
+        }
+      ],
+      "duration_ms": 228470,
+      "name": "Kool-Aid",
+      "url": "https://open.spotify.com/track/1rBiNR61IhvbzeKwfs3AwE"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
         "name": "Landfall",
         "url": "https://open.spotify.com/album/0Ay1TtiMnvGMq1SnRXOnHp"
       },
@@ -895,6 +879,22 @@
       "duration_ms": 190796,
       "name": "Silk",
       "url": "https://open.spotify.com/track/7Hepbsz7yVixj34ykgwOxp"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
+        "name": "Crown In The Grave",
+        "url": "https://open.spotify.com/album/0jOdCEw4os9y6W5ciRsyhQ"
+      },
+      "artists": [
+        {
+          "name": "Trivium",
+          "url": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP"
+        }
+      ],
+      "duration_ms": 345106,
+      "name": "Serpent in The Flame",
+      "url": "https://open.spotify.com/track/0sEkqqYXhA3QNzyibUYcmg"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -915,22 +915,6 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
-        "name": "Does Heaven Ever Mourn For Me",
-        "url": "https://open.spotify.com/album/3xsXZziFbYhdjgqklWcn7T"
-      },
-      "artists": [
-        {
-          "name": "Like Moths To Flames",
-          "url": "https://open.spotify.com/artist/6RRpZz1uPqY9E28kmSPAhw"
-        }
-      ],
-      "duration_ms": 193500,
-      "name": "Tie the Ivy Through My Ribcage",
-      "url": "https://open.spotify.com/track/4U7kgwMO35nNjvjae86cHR"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
         "name": "Lost in the Waves (The Complete Edition)",
         "url": "https://open.spotify.com/album/6N1zjfchsRYKmiqyQZSudl"
       },
@@ -947,6 +931,22 @@
       "duration_ms": 223547,
       "name": "Death",
       "url": "https://open.spotify.com/track/2e9HC16cEYxDnj4QAmsYi4"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
+        "name": "Does Heaven Ever Mourn For Me",
+        "url": "https://open.spotify.com/album/3xsXZziFbYhdjgqklWcn7T"
+      },
+      "artists": [
+        {
+          "name": "Like Moths To Flames",
+          "url": "https://open.spotify.com/artist/6RRpZz1uPqY9E28kmSPAhw"
+        }
+      ],
+      "duration_ms": 193500,
+      "name": "Tie the Ivy Through My Ribcage",
+      "url": "https://open.spotify.com/track/4U7kgwMO35nNjvjae86cHR"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -999,22 +999,6 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
-        "name": "Squeeze",
-        "url": "https://open.spotify.com/album/4Ki0BVKrJQCutQZs9Wdiei"
-      },
-      "artists": [
-        {
-          "name": "Thy Art Is Murder",
-          "url": "https://open.spotify.com/artist/3et9upNERQI5IYt5jEDTxM"
-        }
-      ],
-      "duration_ms": 245108,
-      "name": "Squeeze",
-      "url": "https://open.spotify.com/track/5k7jFZjFGrqMDM4dsF1F9e"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
         "name": "The Unquestionable Truth (Pt. 1)",
         "url": "https://open.spotify.com/album/0VsNR8ay7aO8DQGNng2Fko"
       },
@@ -1027,6 +1011,22 @@
       "duration_ms": 325520,
       "name": "The Truth",
       "url": "https://open.spotify.com/track/52h4yQrQZD3BkycTqlKsjj"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
+        "name": "Squeeze",
+        "url": "https://open.spotify.com/album/4Ki0BVKrJQCutQZs9Wdiei"
+      },
+      "artists": [
+        {
+          "name": "Thy Art Is Murder",
+          "url": "https://open.spotify.com/artist/3et9upNERQI5IYt5jEDTxM"
+        }
+      ],
+      "duration_ms": 245108,
+      "name": "Squeeze",
+      "url": "https://open.spotify.com/track/5k7jFZjFGrqMDM4dsF1F9e"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -1091,6 +1091,26 @@
       "duration_ms": 151200,
       "name": "Eyes Wide Shut",
       "url": "https://open.spotify.com/track/4EMQgiOJcduxSGqjwbDorP"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
+        "name": "PeelingFlesh",
+        "url": "https://open.spotify.com/album/3QPyiUIOXOLFyolBw7v7cu"
+      },
+      "artists": [
+        {
+          "name": "PeelingFlesh",
+          "url": "https://open.spotify.com/artist/40DbKvYvADTiks7hZIUPHG"
+        },
+        {
+          "name": "Missing Link",
+          "url": "https://open.spotify.com/artist/77iXzlVmGIOFyieeHf4qYZ"
+        }
+      ],
+      "duration_ms": 112613,
+      "name": "Murderous Intent",
+      "url": "https://open.spotify.com/track/1Hu2rtwNoQC153PH39QhST"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -1187,26 +1207,6 @@
       "duration_ms": 307933,
       "name": "Four Walls",
       "url": "https://open.spotify.com/track/04np64OjIt01Z7KSYWwhcC"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
-        "name": "PeelingFlesh",
-        "url": "https://open.spotify.com/album/3QPyiUIOXOLFyolBw7v7cu"
-      },
-      "artists": [
-        {
-          "name": "PeelingFlesh",
-          "url": "https://open.spotify.com/artist/40DbKvYvADTiks7hZIUPHG"
-        },
-        {
-          "name": "Missing Link",
-          "url": "https://open.spotify.com/artist/77iXzlVmGIOFyieeHf4qYZ"
-        }
-      ],
-      "duration_ms": 112613,
-      "name": "Murderous Intent",
-      "url": "https://open.spotify.com/track/1Hu2rtwNoQC153PH39QhST"
     },
     {
       "added_at": "2026-11-30 03:29:00",

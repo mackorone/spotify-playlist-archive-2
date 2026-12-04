@@ -2,9 +2,9 @@
 
 ### [The Rock List](https://open.spotify.com/playlist/37i9dQZF1DX4DZAVUAwHMT)
 
-> The UK's biggest rock playlist\. Cover: Kings of Leon
+> The UK's biggest rock playlist\. Cover: bby
 
-1,648 songs - 3 day 21 hr 17 min
+1,649 songs - 3 day 21 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -92,7 +92,7 @@
 | [All The Problems](https://open.spotify.com/track/0yMBgZk0AkUKBqx4noEW19) | [Shelf Lives](https://open.spotify.com/artist/2RgHe4GuLjWoJmgdAOVubr) | [All The Problems](https://open.spotify.com/album/5tApkeDzogxfZB7DOoukd2) | 2:56 | 2023-04-27 | 2023-06-09 |
 | [All The Rage](https://open.spotify.com/track/7j3wkOWJzTylQrZ85CsaPf) | [Higher Power](https://open.spotify.com/artist/6yv0Vd63iiAaW4665Cs9vT) | [There's Love In This World If You Want It](https://open.spotify.com/album/2yFT16aiGIbFbeCTYVsmw7) | 4:00 | 2025-06-26 | 2025-09-19 |
 | [ALL WE HAVE IS US](https://open.spotify.com/track/6KZujDsgkXLe0qfdCZMtrQ) | [Crawlers](https://open.spotify.com/artist/2xtmoxSauQs0TQFUoHmbfy) | [TURN OFF THE TV](https://open.spotify.com/album/7tUiEjuHXAgVB7R0yzd9hD) | 3:56 | 2026-08-13 | 2026-09-18 |
-| [All Your Friends](https://open.spotify.com/track/20tHqQkAVG1e3ambaAtEFd) | [Mayday Parade](https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy) | [All Your Friends](https://open.spotify.com/album/0ADqAf6vTOAROsRt56nn5a) | 2:33 | 2026-11-27 |  |
+| [All Your Friends](https://open.spotify.com/track/20tHqQkAVG1e3ambaAtEFd) | [Mayday Parade](https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy) | [All Your Friends](https://open.spotify.com/album/0ADqAf6vTOAROsRt56nn5a) | 2:33 | 2026-11-27 | 2026-12-03 |
 | [All Yours](https://open.spotify.com/track/2ep1Ni8QYPcZZ3ggr1vGoc) | [Balancing Act](https://open.spotify.com/artist/6ZHfuZhV3q15jxpOY8S1m6) | [Who've You Come As?, Pt\. 2](https://open.spotify.com/album/3AVhzOJ1jUZB5uSB4reg6i) | 3:20 | 2026-03-27 | 2026-06-19 |
 | [Alone](https://open.spotify.com/track/7zHhP0CHO4cONkImJ0Oau6) | [The Cure](https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s) | [Alone](https://open.spotify.com/album/5Fe0AaIdua2BPx5cTXMM4M) | 6:48 | 2024-09-26 | 2024-10-11 |
 | [Already Over](https://open.spotify.com/track/4Akq61SpQYUE8IuE7hHNH8) | [Mike Shinoda](https://open.spotify.com/artist/6xBZgSMsnKVmaAxzWEwMSD) | [Already Over](https://open.spotify.com/album/3c2fbU1EH35iSMWlTRqLih) | 2:40 | 2023-10-06 | 2023-12-15 |
@@ -794,6 +794,7 @@
 | [Kids Vs Guns](https://open.spotify.com/track/2lZuh8MJd6wEexdXmx0FJT) | [Basht.](https://open.spotify.com/artist/0bIaFZHuLgWlw8UiE9qBAE) | [Kids Vs Guns](https://open.spotify.com/album/6rHLEBwoYhva337hdMtKjo) | 3:53 | 2026-09-24 | 2026-10-22 |
 | [Kill Me Fast](https://open.spotify.com/track/7C7riddHoIPSCW8rhwFSYc) | [Three Days Grace](https://open.spotify.com/artist/2xiIXseIJcq3nG7C8fHeBj) | [Kill Me Fast](https://open.spotify.com/album/4E6FXPPGQhdtBEHRyky87y) | 3:17 | 2025-07-24 | 2025-10-03 |
 | [kill the girl](https://open.spotify.com/track/5z5Tph3uXkhy9CWANGbv7h) | [LØLØ](https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0) | [kill the girl](https://open.spotify.com/album/6POWvEgFWeIkFq35tMWUpH) | 2:30 | 2024-05-02 | 2024-06-01 |
+| [Killer](https://open.spotify.com/track/0ltj6EMgbgTXspFIVw6imI) | [loveshy](https://open.spotify.com/artist/2xZvyZ5a4pTOvLexCZ91lv) | [Killer](https://open.spotify.com/album/73Us7css2HCl12m0c2PeJo) | 2:26 | 2026-12-04 |  |
 | [Killing Time](https://open.spotify.com/track/4Vey6RaBSbEYvBJi5mpwEE) | [DMA'S](https://open.spotify.com/artist/1iUTUix5kea176M0uJTsh4) | [Killing Time](https://open.spotify.com/album/1tupvkLDJoeUuiBf0VJsy7) | 3:32 | 2026-07-03 | 2026-08-07 |
 | [Kills Me To Be Kind](https://open.spotify.com/track/1wgfWQz5Fh3R6P6xPIAVuY) | [Crawlers](https://open.spotify.com/artist/2xtmoxSauQs0TQFUoHmbfy) | [Kills Me To Be Kind](https://open.spotify.com/album/3czh2aXLBfbPOXpEgB9gJg) | 4:40 | 2024-01-19 | 2024-02-16 |
 | [kinda smacks](https://open.spotify.com/track/4cwi0Yd3pq1GfvHj7FLMdn) | [Royal & the Serpent](https://open.spotify.com/artist/64EHXDoln95lnccszdPum0), [GAYLE](https://open.spotify.com/artist/2VSHKHBTiXWplO8lxcnUC9) | [kinda smacks](https://open.spotify.com/album/09Aw6tRqufmeBbVjR5kHrm) | 2:16 | 2024-02-16 | 2024-06-01 |
@@ -1552,7 +1553,7 @@
 | [Violins](https://open.spotify.com/track/2xgOrdZIgcckxGam4dZNVA) | [Blondshell](https://open.spotify.com/artist/7qrEXiLLnWkkYHhadZ1Oij) | [Violins](https://open.spotify.com/album/2dkOtTHYlj2DzIgLaf6FGy) | 4:10 | 2026-06-25 | 2026-08-21 |
 | [Voodoo Science](https://open.spotify.com/track/06krSNKYuVOzGxzwqsWegk) | [Demob Happy](https://open.spotify.com/artist/6FKokxvL5PCWIxrVhMyDgI) | [Voodoo Science](https://open.spotify.com/album/0C83LlAVD0nAhM1wn5aGFS) | 3:09 | 2023-01-27 | 2023-03-31 |
 | [W.T.F](https://open.spotify.com/track/6Alx6Gew5EWNf2edgKGSdp) | [Calva Louise](https://open.spotify.com/artist/02nZLQtQ4vL5iHyp6atBrh) | [W.T.F](https://open.spotify.com/album/0s9QZIw7B6fRydBMKa3Oqm) | 3:27 | 2025-02-07 | 2025-05-09 |
-| [Waist 36 Leg 32](https://open.spotify.com/track/3Sm6Ytyh4Rd1bdHz03pxHB) | [Jamie T](https://open.spotify.com/artist/3Rsr4Z96O6U3lToOiV3zBh) | [Waist 36 Leg 32](https://open.spotify.com/album/5YtUriXwFzwLrgB22mu82w) | 3:50 | 2026-10-08 |  |
+| [Waist 36 Leg 32](https://open.spotify.com/track/3Sm6Ytyh4Rd1bdHz03pxHB) | [Jamie T](https://open.spotify.com/artist/3Rsr4Z96O6U3lToOiV3zBh) | [Waist 36 Leg 32](https://open.spotify.com/album/5YtUriXwFzwLrgB22mu82w) | 3:50 | 2026-10-08 | 2026-12-03 |
 | [Waiting For Fisher](https://open.spotify.com/track/1i6RUTWpIoXKTdhcU1upVf) | [Gurriers](https://open.spotify.com/artist/0bPAi2zCrxUrPBREWdetZ5) | [Nobody's Coming To Save You](https://open.spotify.com/album/0Fbl6tfN7XDyNutXNI3nlD) | 3:00 | 2026-09-24 |  |
 | [Waiting On A Twist Of Fate](https://open.spotify.com/track/5PCMU8scAoT4sz4Fn2Umua) | [Sum 41](https://open.spotify.com/artist/0qT79UgT5tY4yudH9VfsdT) | [Waiting On A Twist Of Fate](https://open.spotify.com/album/5oK4d9R1CpF1jVdLaL4fj8) | 2:46 | 2024-02-23 | 2024-06-14 |
 | [Waiting To Know](https://open.spotify.com/track/3COerH8qeZERHv69TypVPT) | [Death Lens](https://open.spotify.com/artist/4WqVsCKvGiqrgF9v27Dsa8), [Militarie Gun](https://open.spotify.com/artist/4us4NMG5wuqdUZvthZrj0Q) | [Waiting To Know](https://open.spotify.com/album/09UUsrLflP1LU7GxcI1zr7) | 2:56 | 2026-04-23 | 2026-05-08 |

@@ -6347,6 +6347,24 @@
     },
     {
       "album": {
+        "name": "Perfect Shape",
+        "url": "https://open.spotify.com/album/0KphWBooMKaWjb9m1ljvk1"
+      },
+      "artists": [
+        {
+          "name": "Ani",
+          "url": "https://open.spotify.com/artist/3W5apiMDqy6v6ai4tP3SkX"
+        }
+      ],
+      "date_added": "2026-11-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184239,
+      "name": "Perfect Shape",
+      "url": "https://open.spotify.com/track/2lqNlW0zeVSnH2JitwCr9v"
+    },
+    {
+      "album": {
         "name": "Phayao",
         "url": "https://open.spotify.com/album/1l8NuTRGtFlHgiMivm4oA9"
       },
@@ -7690,7 +7708,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 155121,
       "name": "Soft Embrace",
       "url": "https://open.spotify.com/track/7fdbp2sO9tishNMGSLn8aj"

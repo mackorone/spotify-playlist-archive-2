@@ -3437,6 +3437,28 @@
     },
     {
       "album": {
+        "name": "Thee Kural - Episode 5",
+        "url": "https://open.spotify.com/album/31EBgvsTLMZqjq9dFzwMrK"
+      },
+      "artists": [
+        {
+          "name": "Ramina",
+          "url": "https://open.spotify.com/artist/7MPijiLrVdebOusmqMjHBk"
+        },
+        {
+          "name": "Stan On The Track",
+          "url": "https://open.spotify.com/artist/1W0A0mopzgf5fCl5dQ1SXb"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172173,
+      "name": "Kaali Aatam - From \"Thee Kural - Episode 5\"",
+      "url": "https://open.spotify.com/track/6puoSyKQoqvusSffNhc9Jg"
+    },
+    {
+      "album": {
         "name": "O Kadhal Kanmani (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/6XBC9UsX48MzHICIr9m0hj"
       },
@@ -5679,7 +5701,7 @@
         },
         {
           "name": "Sumo",
-          "url": "https://open.spotify.com/artist/10AzTrYMPVVmpKoBP5bX9W"
+          "url": "https://open.spotify.com/artist/3lepy94OYuFBUJ1LC9gGHA"
         }
       ],
       "date_added": "2026-12-02",
@@ -6700,6 +6722,32 @@
       "duration_ms": 330663,
       "name": "Rajes",
       "url": "https://open.spotify.com/track/4KXvHvxYDLE80lUfA1Vtgi"
+    },
+    {
+      "album": {
+        "name": "Rangale",
+        "url": "https://open.spotify.com/album/74kMmuRBxNOLH70h41PYw6"
+      },
+      "artists": [
+        {
+          "name": "Ratty Adhiththan",
+          "url": "https://open.spotify.com/artist/06qlB4GYIEJsYDEh6yhTuF"
+        },
+        {
+          "name": "Maizu",
+          "url": "https://open.spotify.com/artist/4KB86rl9F9MdgIq3ilN6Ai"
+        },
+        {
+          "name": "Aiyo Rasa",
+          "url": "https://open.spotify.com/artist/33cWexqqRnmkiOsEbS7kwt"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175555,
+      "name": "Rangale",
+      "url": "https://open.spotify.com/track/4lUne8bnEOCSA6KniA0CHR"
     },
     {
       "album": {

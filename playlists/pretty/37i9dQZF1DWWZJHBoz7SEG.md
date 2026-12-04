@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 
 > Evita el frío y quédate tapadito escuchando lo nuevo de Ed Maverick y compañía
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,259,890 likes - 86 songs - 4 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,259,743 likes - 86 songs - 4 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 | 8 | [Máscara](https://open.spotify.com/track/0EaRUdHtdMq2PzOFqB8dCC) | [Yandel](https://open.spotify.com/artist/0eHQ9o50hj6ZDNBt6Ys1sD), [Grupo Frontera](https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW) | [Máscara](https://open.spotify.com/album/1azhxOhp22sBy9vbyclsVN) | 3:29 |
 | 9 | [Piensa En Mi](https://open.spotify.com/track/5JEpWYBljlsHOI6LAeJ4md) | [Edgardo Nuñez](https://open.spotify.com/artist/0mA4dkNGiN4fqTBi2SLlAv) | [Piensa En Mi](https://open.spotify.com/album/0K5BsqjqsY79t1bYz2Pb1l) | 2:19 |
 | 10 | [Por Este Amor](https://open.spotify.com/track/5UahBVdvOJ2CSCeiQRXjgj) | [Cazzu](https://open.spotify.com/artist/6w3SkAHYPsQ1bxV7VDlG5y) | [Latinaje Deluxe](https://open.spotify.com/album/7DzgFCStzRVvhHA9miIMxo) | 3:06 |
-| 11 | [Tal Para Cual](https://open.spotify.com/track/5KezpWrhtkuy32i9QrNldH) | [Elefante](https://open.spotify.com/artist/5oYHL2SijkMY52gKIhYJNb), [Reyli Barba](https://open.spotify.com/artist/69BUYvpG9MbjCyIZfsFdhJ) | [Tal Para Cual](https://open.spotify.com/album/1ItataI0UwsJRVF4ojXarM) | 3:36 |
+| 11 | [Tal Para Cual](https://open.spotify.com/track/5KezpWrhtkuy32i9QrNldH) | [Elefante](https://open.spotify.com/artist/5oYHL2SijkMY52gKIhYJNb), [Reyli Barba](https://open.spotify.com/artist/69BUYvpG9MbjCyIZfsFdhJ) | [Tal Para Cual](https://open.spotify.com/album/1ItataI0UwsJRVF4ojXarM) | 3:34 |
 | 12 | [LLAGAS](https://open.spotify.com/track/41iS6YhKj5BaYXrJZfDzyz) | [Ed Maverick](https://open.spotify.com/artist/3JSSjGYcIkgsrz7892CelT) | [Sin Agua Es Ruta Yerma \(Vol\. I\)](https://open.spotify.com/album/1LQKPf9Jei0ByEgUsMD4IF) | 4:28 |
 | 13 | [GRACIAS X TODO](https://open.spotify.com/track/4WmcJk3pLqQuwVcFePYZJA) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo), [Snoop Dogg](https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG) | [GRACIAS X TODO](https://open.spotify.com/album/05yVCXvCap5aglKYrDMHx7) | 3:02 |
 | 14 | [Primera Plana](https://open.spotify.com/track/1tDCfcbvFhT2CtQUzYxVnc) | [Neto Peña](https://open.spotify.com/artist/0U5RYP2HMdGv2GhicLhkOI), [TREN LOKOTE](https://open.spotify.com/artist/6DjBv6gyR1HLsvwGUOD5V9) | [Primera Plana](https://open.spotify.com/album/1mrz91HsBVhnWMewXZVC7V) | 3:24 |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 20409,
+  "num_followers": 20411,
   "original_name": "This Is ClariS",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awy8gAAAAAAuZPAWqXFrMG4/J1SeHK2e",
+  "snapshot_id": "aw4OAAAAAABbL0sC9M/NExVA88RPaZ1Q",
   "tracks": [
     {
       "added_at": null,
@@ -172,22 +172,6 @@
       "added_at": null,
       "album": {
         "name": "\u30b7\u30f3\u30af\u30ed\u30d6\u30eb\u30fc",
-        "url": "https://open.spotify.com/album/7fcGdcjTAkkYxM9ffgYcvU"
-      },
-      "artists": [
-        {
-          "name": "ClariS",
-          "url": "https://open.spotify.com/artist/5htVtReJ3NAwcAdxdHpim3"
-        }
-      ],
-      "duration_ms": 219564,
-      "name": "\u30b7\u30f3\u30af\u30ed\u30d6\u30eb\u30fc",
-      "url": "https://open.spotify.com/track/7MoPFmVvf5JNrZlMNvkI14"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "\u30b7\u30f3\u30af\u30ed\u30d6\u30eb\u30fc",
         "url": "https://open.spotify.com/album/3D7SWZt8DjxiNII2tN1W1C"
       },
       "artists": [
@@ -199,6 +183,22 @@
       "duration_ms": 229849,
       "name": "Little Brave",
       "url": "https://open.spotify.com/track/2Rw2nZPPL435S4wPZqyKHD"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "\u30b7\u30f3\u30af\u30ed\u30d6\u30eb\u30fc",
+        "url": "https://open.spotify.com/album/7fcGdcjTAkkYxM9ffgYcvU"
+      },
+      "artists": [
+        {
+          "name": "ClariS",
+          "url": "https://open.spotify.com/artist/5htVtReJ3NAwcAdxdHpim3"
+        }
+      ],
+      "duration_ms": 219564,
+      "name": "\u30b7\u30f3\u30af\u30ed\u30d6\u30eb\u30fc",
+      "url": "https://open.spotify.com/track/7MoPFmVvf5JNrZlMNvkI14"
     },
     {
       "added_at": null,
@@ -491,6 +491,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "BIRTHDAY",
+        "url": "https://open.spotify.com/album/4bRHjrsaHEtOVdxmZrFAy7"
+      },
+      "artists": [
+        {
+          "name": "ClariS",
+          "url": "https://open.spotify.com/artist/5htVtReJ3NAwcAdxdHpim3"
+        }
+      ],
+      "duration_ms": 291706,
+      "name": "nexus",
+      "url": "https://open.spotify.com/track/1j6UfYcCYnSJa1FpdFBMEr"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Fairy Castle(Deluxe Edition\uff09",
         "url": "https://open.spotify.com/album/0rH0uunj6T2TNLNKuHXjy4"
       },
@@ -507,22 +523,6 @@
       "duration_ms": 259906,
       "name": "clever",
       "url": "https://open.spotify.com/track/7qNnUhpCnFBjOM37bysD0H"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "BIRTHDAY",
-        "url": "https://open.spotify.com/album/4bRHjrsaHEtOVdxmZrFAy7"
-      },
-      "artists": [
-        {
-          "name": "ClariS",
-          "url": "https://open.spotify.com/artist/5htVtReJ3NAwcAdxdHpim3"
-        }
-      ],
-      "duration_ms": 291706,
-      "name": "nexus",
-      "url": "https://open.spotify.com/track/1j6UfYcCYnSJa1FpdFBMEr"
     },
     {
       "added_at": null,

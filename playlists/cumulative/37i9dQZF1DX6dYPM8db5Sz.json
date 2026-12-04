@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-10-01",
-  "description": "The best Indie sounds from South Africa and beyond. Cover: Coasters",
+  "description": "The best Indie sounds from South Africa and beyond. Cover: HONEYMOAN",
   "name": "Indie GO",
   "tracks": [
     {
@@ -732,7 +732,7 @@
       ],
       "date_added": "2025-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 181172,
       "name": "Air Maxes",
       "url": "https://open.spotify.com/track/1Lqe8uCWPfAjjuztMplsYA"
@@ -3096,7 +3096,7 @@
       ],
       "date_added": "2025-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 245836,
       "name": "Boston",
       "url": "https://open.spotify.com/track/63pmBYIUu7bbGipIOBccyr"
@@ -6840,7 +6840,7 @@
       ],
       "date_added": "2025-05-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 203370,
       "name": "Entertainer",
       "url": "https://open.spotify.com/track/2MTGcrlm3vnMdzlgS2eKe8"
@@ -15557,6 +15557,24 @@
     },
     {
       "album": {
+        "name": "Not The Same",
+        "url": "https://open.spotify.com/album/5v3NFhp4dYwClFJUwOfYwg"
+      },
+      "artists": [
+        {
+          "name": "Baves O",
+          "url": "https://open.spotify.com/artist/42tS8RFwfqTZFuyW0FrPIs"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140352,
+      "name": "Not The Same",
+      "url": "https://open.spotify.com/track/2eOBHB39DMBmJjmz5436uO"
+    },
+    {
+      "album": {
         "name": "Nothing Matters",
         "url": "https://open.spotify.com/album/2YSFu2hX0S6fnXlaeqLhP3"
       },
@@ -22869,6 +22887,24 @@
     },
     {
       "album": {
+        "name": "Tomorrow's Plans",
+        "url": "https://open.spotify.com/album/1Cej2VUVeBpXlzVBehqxXV"
+      },
+      "artists": [
+        {
+          "name": "Louis Island",
+          "url": "https://open.spotify.com/artist/6rJfoutBvVApGcMV0FNIft"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207406,
+      "name": "Tomorrow's Plans",
+      "url": "https://open.spotify.com/track/3GSS3rkfnWs2t7P5a6P4t7"
+    },
+    {
+      "album": {
         "name": "tongue-tied & starry-eyed",
         "url": "https://open.spotify.com/album/0zAFbHU4JRS86B8lbFbjBA"
       },
@@ -23058,6 +23094,24 @@
       "duration_ms": 174545,
       "name": "Toxic",
       "url": "https://open.spotify.com/track/6JdUt6DtsCUxzhA3W7Iq0J"
+    },
+    {
+      "album": {
+        "name": "eye/spy/skinwalker",
+        "url": "https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK"
+      },
+      "artists": [
+        {
+          "name": "Junior Mesa",
+          "url": "https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 4",
+      "url": "https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "description": "Music from the award-winning doc: The Black Power Mixtape 1967\u20131975.",
-  "num_followers": 834511,
+  "num_followers": 834553,
   "original_name": "The Black Power Mixtape 1967\u20131975",
   "owner": {
     "name": "Spotify",
@@ -607,22 +607,6 @@
     {
       "added_at": "2024-07-02 22:47:47",
       "album": {
-        "name": "Motown Remixed & Unmixed",
-        "url": "https://open.spotify.com/album/7kRPqxlWTvT7F4fKX9ruOc"
-      },
-      "artists": [
-        {
-          "name": "Edwin Starr",
-          "url": "https://open.spotify.com/artist/1B8AXU6gIIafpyLEpbcv1u"
-        }
-      ],
-      "duration_ms": 203373,
-      "name": "War",
-      "url": "https://open.spotify.com/track/3yCRbRnRraIpWzWTOZDyX9"
-    },
-    {
-      "added_at": "2024-07-02 22:47:47",
-      "album": {
         "name": "Soul, Vol. 1",
         "url": "https://open.spotify.com/album/5qwkIFb6Kz2s7vgMRh3WGT"
       },
@@ -635,6 +619,22 @@
       "duration_ms": 233026,
       "name": "Hang On In There Baby",
       "url": "https://open.spotify.com/track/03ZrvcYZGCYpimu6dYdhPY"
+    },
+    {
+      "added_at": "2024-07-02 22:47:47",
+      "album": {
+        "name": "Motown Remixed & Unmixed",
+        "url": "https://open.spotify.com/album/7kRPqxlWTvT7F4fKX9ruOc"
+      },
+      "artists": [
+        {
+          "name": "Edwin Starr",
+          "url": "https://open.spotify.com/artist/1B8AXU6gIIafpyLEpbcv1u"
+        }
+      ],
+      "duration_ms": 203373,
+      "name": "War",
+      "url": "https://open.spotify.com/track/3yCRbRnRraIpWzWTOZDyX9"
     },
     {
       "added_at": "2024-07-02 22:47:47",

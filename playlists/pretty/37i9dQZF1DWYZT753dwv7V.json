@@ -1,6 +1,6 @@
 {
   "description": "I pi\u00f9 grandi successi della storia del festival \ud83c\udfc6 ",
-  "num_followers": 102955,
+  "num_followers": 102949,
   "original_name": "Sanremo: La Storia",
   "owner": {
     "name": "Spotify",
@@ -527,6 +527,22 @@
     {
       "added_at": "2026-01-25 23:01:06",
       "album": {
+        "name": "Canta En Italiano",
+        "url": "https://open.spotify.com/album/3PIns2QvAPHuDZ807zmHJz"
+      },
+      "artists": [
+        {
+          "name": "Luis Miguel",
+          "url": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
+        }
+      ],
+      "duration_ms": 221865,
+      "name": "Noi Ragazzi Di Oggi",
+      "url": "https://open.spotify.com/track/3nMQMdlNAlPJVwJ6frem76"
+    },
+    {
+      "added_at": "2026-01-25 23:01:06",
+      "album": {
         "name": "Microchip Emozionale",
         "url": "https://open.spotify.com/album/1R6tWYMVH2NOVsejTwAHxg"
       },
@@ -559,22 +575,6 @@
     {
       "added_at": "2026-01-25 23:01:06",
       "album": {
-        "name": "Canta En Italiano",
-        "url": "https://open.spotify.com/album/3PIns2QvAPHuDZ807zmHJz"
-      },
-      "artists": [
-        {
-          "name": "Luis Miguel",
-          "url": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
-        }
-      ],
-      "duration_ms": 221865,
-      "name": "Noi Ragazzi Di Oggi",
-      "url": "https://open.spotify.com/track/3nMQMdlNAlPJVwJ6frem76"
-    },
-    {
-      "added_at": "2026-01-25 23:01:06",
-      "album": {
         "name": "Sincero (feat. Morgan)",
         "url": "https://open.spotify.com/album/1N1j43lLEbPtcH2agEYos7"
       },
@@ -595,6 +595,22 @@
     {
       "added_at": "2026-01-25 23:01:06",
       "album": {
+        "name": "Fai rumore",
+        "url": "https://open.spotify.com/album/3aXHRHTglQaQ1KGtVZlbwQ"
+      },
+      "artists": [
+        {
+          "name": "Diodato",
+          "url": "https://open.spotify.com/artist/2QWrpLRDeBD1NwWAsytBRi"
+        }
+      ],
+      "duration_ms": 216140,
+      "name": "Fai rumore",
+      "url": "https://open.spotify.com/track/5OaBhC8NjdqDhHF9I6r9lS"
+    },
+    {
+      "added_at": "2026-01-25 23:01:06",
+      "album": {
         "name": "Polvere",
         "url": "https://open.spotify.com/album/0lEwP61rmUmXbvskEQuTgM"
       },
@@ -611,22 +627,6 @@
       "duration_ms": 166791,
       "name": "Polvere",
       "url": "https://open.spotify.com/track/3llceZeLx6TjP8WDcluSIu"
-    },
-    {
-      "added_at": "2026-01-25 23:01:06",
-      "album": {
-        "name": "Fai rumore",
-        "url": "https://open.spotify.com/album/3aXHRHTglQaQ1KGtVZlbwQ"
-      },
-      "artists": [
-        {
-          "name": "Diodato",
-          "url": "https://open.spotify.com/artist/2QWrpLRDeBD1NwWAsytBRi"
-        }
-      ],
-      "duration_ms": 216140,
-      "name": "Fai rumore",
-      "url": "https://open.spotify.com/track/5OaBhC8NjdqDhHF9I6r9lS"
     },
     {
       "added_at": "2026-01-25 23:01:06",
@@ -679,22 +679,6 @@
     {
       "added_at": "2026-01-25 23:01:06",
       "album": {
-        "name": "Vado al massimo (Remastered)",
-        "url": "https://open.spotify.com/album/6E94kQ6nvwprEL5XtidoxM"
-      },
-      "artists": [
-        {
-          "name": "Vasco Rossi",
-          "url": "https://open.spotify.com/artist/5l4nhyz8876RhgE2d18h65"
-        }
-      ],
-      "duration_ms": 243866,
-      "name": "Vado al massimo",
-      "url": "https://open.spotify.com/track/3vSvzXZVJ92x9fHPQAqgVo"
-    },
-    {
-      "added_at": "2026-01-25 23:01:06",
-      "album": {
         "name": "Stella 'E Matina",
         "url": "https://open.spotify.com/album/70YSojRDllSp9yE0KYOe5P"
       },
@@ -707,6 +691,22 @@
       "duration_ms": 254693,
       "name": "Senza giacca e cravatta",
       "url": "https://open.spotify.com/track/7DkFHdtNlzHE5gcJT7vGKV"
+    },
+    {
+      "added_at": "2026-01-25 23:01:06",
+      "album": {
+        "name": "Vado al massimo (Remastered)",
+        "url": "https://open.spotify.com/album/6E94kQ6nvwprEL5XtidoxM"
+      },
+      "artists": [
+        {
+          "name": "Vasco Rossi",
+          "url": "https://open.spotify.com/artist/5l4nhyz8876RhgE2d18h65"
+        }
+      ],
+      "duration_ms": 243866,
+      "name": "Vado al massimo",
+      "url": "https://open.spotify.com/track/3vSvzXZVJ92x9fHPQAqgVo"
     },
     {
       "added_at": "2026-01-25 23:01:06",
@@ -811,22 +811,6 @@
     {
       "added_at": "2026-01-25 23:01:06",
       "album": {
-        "name": "SESSO OCCASIONALE",
-        "url": "https://open.spotify.com/album/51lcCxrqnkTxRLbmbL7KX6"
-      },
-      "artists": [
-        {
-          "name": "Tananai",
-          "url": "https://open.spotify.com/artist/35V1WomiedCJeGfupcPm7s"
-        }
-      ],
-      "duration_ms": 195923,
-      "name": "SESSO OCCASIONALE",
-      "url": "https://open.spotify.com/track/0Dz9zyx2w3zYtRK6yp3VKD"
-    },
-    {
-      "added_at": "2026-01-25 23:01:06",
-      "album": {
         "name": "1995",
         "url": "https://open.spotify.com/album/0jDgMZrhUnBCPTH0W9sxRD"
       },
@@ -839,6 +823,22 @@
       "duration_ms": 250053,
       "name": "Siamo uguali",
       "url": "https://open.spotify.com/track/1E646EbKhR5pVWZGswXta8"
+    },
+    {
+      "added_at": "2026-01-25 23:01:06",
+      "album": {
+        "name": "SESSO OCCASIONALE",
+        "url": "https://open.spotify.com/album/51lcCxrqnkTxRLbmbL7KX6"
+      },
+      "artists": [
+        {
+          "name": "Tananai",
+          "url": "https://open.spotify.com/artist/35V1WomiedCJeGfupcPm7s"
+        }
+      ],
+      "duration_ms": 195923,
+      "name": "SESSO OCCASIONALE",
+      "url": "https://open.spotify.com/track/0Dz9zyx2w3zYtRK6yp3VKD"
     },
     {
       "added_at": "2026-01-25 23:01:06",
@@ -1007,6 +1007,22 @@
     {
       "added_at": "2026-01-25 23:01:06",
       "album": {
+        "name": "Due Parole",
+        "url": "https://open.spotify.com/album/5uNzCs9eLmDcUn7DtZvhq7"
+      },
+      "artists": [
+        {
+          "name": "Carmen Consoli",
+          "url": "https://open.spotify.com/artist/6C3OLzdOvBI9yCOCf7iC4E"
+        }
+      ],
+      "duration_ms": 244573,
+      "name": "Amore Di Plastica",
+      "url": "https://open.spotify.com/track/4Phog5jQ2VeTPevfFH0UcH"
+    },
+    {
+      "added_at": "2026-01-25 23:01:06",
+      "album": {
         "name": "Italian Love Songs",
         "url": "https://open.spotify.com/album/1og5fGuVXjSWeAGQMkfLrX"
       },
@@ -1023,22 +1039,6 @@
       "duration_ms": 296533,
       "name": "Non amarmi",
       "url": "https://open.spotify.com/track/0YRMOyyJw458JBQhZMEvce"
-    },
-    {
-      "added_at": "2026-01-25 23:01:06",
-      "album": {
-        "name": "Due Parole",
-        "url": "https://open.spotify.com/album/5uNzCs9eLmDcUn7DtZvhq7"
-      },
-      "artists": [
-        {
-          "name": "Carmen Consoli",
-          "url": "https://open.spotify.com/artist/6C3OLzdOvBI9yCOCf7iC4E"
-        }
-      ],
-      "duration_ms": 244573,
-      "name": "Amore Di Plastica",
-      "url": "https://open.spotify.com/track/4Phog5jQ2VeTPevfFH0UcH"
     },
     {
       "added_at": "2026-01-25 23:01:06",
@@ -1331,6 +1331,22 @@
     {
       "added_at": "2026-01-25 23:01:06",
       "album": {
+        "name": "Per Tutte Le Volte Che...",
+        "url": "https://open.spotify.com/album/75d3bNl0ruuqr5tAnJoBJW"
+      },
+      "artists": [
+        {
+          "name": "Valerio Scanu",
+          "url": "https://open.spotify.com/artist/6YqnuGUFh2n0bnLdxpszxE"
+        }
+      ],
+      "duration_ms": 238080,
+      "name": "Per Tutte Le Volte Che...",
+      "url": "https://open.spotify.com/track/1qBKrPkpVNu11W4tjY88Gj"
+    },
+    {
+      "added_at": "2026-01-25 23:01:06",
+      "album": {
         "name": "Ringo Starr",
         "url": "https://open.spotify.com/album/7Li84Fi6QLiE5SAlsruDwS"
       },
@@ -1359,22 +1375,6 @@
       "duration_ms": 184093,
       "name": "Ciao amore, ciao",
       "url": "https://open.spotify.com/track/388Rzi0ggGLhG20fZnssLS"
-    },
-    {
-      "added_at": "2026-01-25 23:01:06",
-      "album": {
-        "name": "Per Tutte Le Volte Che...",
-        "url": "https://open.spotify.com/album/75d3bNl0ruuqr5tAnJoBJW"
-      },
-      "artists": [
-        {
-          "name": "Valerio Scanu",
-          "url": "https://open.spotify.com/artist/6YqnuGUFh2n0bnLdxpszxE"
-        }
-      ],
-      "duration_ms": 238080,
-      "name": "Per Tutte Le Volte Che...",
-      "url": "https://open.spotify.com/track/1qBKrPkpVNu11W4tjY88Gj"
     },
     {
       "added_at": "2026-01-25 23:01:06",
@@ -1495,22 +1495,6 @@
     {
       "added_at": "2026-01-25 23:01:06",
       "album": {
-        "name": "Greatest Hits (Le Cose Non Vanno Mai come Credi)",
-        "url": "https://open.spotify.com/album/3PibNS6DdY2iM5xRorGPqm"
-      },
-      "artists": [
-        {
-          "name": "Giorgia",
-          "url": "https://open.spotify.com/artist/0gm1lHoOXAdy5OB4AwFYRr"
-        }
-      ],
-      "duration_ms": 300040,
-      "name": "Come saprei",
-      "url": "https://open.spotify.com/track/1m9xilREL0BRWpwArPvpec"
-    },
-    {
-      "added_at": "2026-01-25 23:01:06",
-      "album": {
         "name": "Le origini - Gli anni d'oro (1978 - 1982)",
         "url": "https://open.spotify.com/album/3u9mKrMogJjg9W0Y8tYKMH"
       },
@@ -1523,6 +1507,22 @@
       "duration_ms": 183541,
       "name": "Contessa - Original Version 1980",
       "url": "https://open.spotify.com/track/0CWJIpU0D8Bk78H1k7ELC6"
+    },
+    {
+      "added_at": "2026-01-25 23:01:06",
+      "album": {
+        "name": "Greatest Hits (Le Cose Non Vanno Mai come Credi)",
+        "url": "https://open.spotify.com/album/3PibNS6DdY2iM5xRorGPqm"
+      },
+      "artists": [
+        {
+          "name": "Giorgia",
+          "url": "https://open.spotify.com/artist/0gm1lHoOXAdy5OB4AwFYRr"
+        }
+      ],
+      "duration_ms": 300040,
+      "name": "Come saprei",
+      "url": "https://open.spotify.com/track/1m9xilREL0BRWpwArPvpec"
     },
     {
       "added_at": "2026-01-25 23:01:06",
@@ -1591,22 +1591,6 @@
     {
       "added_at": "2026-01-25 23:01:06",
       "album": {
-        "name": "Fiamme negli occhi",
-        "url": "https://open.spotify.com/album/63QloB2LteDzQMKstFJ3XK"
-      },
-      "artists": [
-        {
-          "name": "Coma_Cose",
-          "url": "https://open.spotify.com/artist/0Sv8sjzMHBbAWXt4CGB9Us"
-        }
-      ],
-      "duration_ms": 206001,
-      "name": "Fiamme negli occhi",
-      "url": "https://open.spotify.com/track/5qn15Hs4s26YaNd5UWVe00"
-    },
-    {
-      "added_at": "2026-01-25 23:01:06",
-      "album": {
         "name": "Piccole donne",
         "url": "https://open.spotify.com/album/1RxoV74OBAtBIoA44GTJGD"
       },
@@ -1619,6 +1603,22 @@
       "duration_ms": 218413,
       "name": "Margherita non lo sa",
       "url": "https://open.spotify.com/track/0cZH2LWRTEMQvSr2rdmX82"
+    },
+    {
+      "added_at": "2026-01-25 23:01:06",
+      "album": {
+        "name": "Fiamme negli occhi",
+        "url": "https://open.spotify.com/album/63QloB2LteDzQMKstFJ3XK"
+      },
+      "artists": [
+        {
+          "name": "Coma_Cose",
+          "url": "https://open.spotify.com/artist/0Sv8sjzMHBbAWXt4CGB9Us"
+        }
+      ],
+      "duration_ms": 206001,
+      "name": "Fiamme negli occhi",
+      "url": "https://open.spotify.com/track/5qn15Hs4s26YaNd5UWVe00"
     },
     {
       "added_at": "2026-01-25 23:01:06",

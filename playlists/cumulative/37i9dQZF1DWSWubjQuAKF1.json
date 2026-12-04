@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Kinga Wo\u0142oszyn",
+  "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Jan Marczewski, Hugo Tarres",
   "name": "up next",
   "tracks": [
     {
@@ -342,6 +342,24 @@
       "duration_ms": 175448,
       "name": "A Bodaj Tebe",
       "url": "https://open.spotify.com/track/1sxMhqsMqk3yILuJi0Kai9"
+    },
+    {
+      "album": {
+        "name": "A co je\u015bli",
+        "url": "https://open.spotify.com/album/4YvuRqa9HwEMJOpZaqV3lD"
+      },
+      "artists": [
+        {
+          "name": "Natalia Zast\u0119pa",
+          "url": "https://open.spotify.com/artist/7bXYYWnAtHMVj0lSOHryno"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218096,
+      "name": "A co je\u015bli",
+      "url": "https://open.spotify.com/track/0bgUWNUzCMj9PTo2OgQjjm"
     },
     {
       "album": {
@@ -1464,7 +1482,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 179636,
       "name": "Bez dw\u00f3ch zda\u0144",
       "url": "https://open.spotify.com/track/6dzN6hJv8xDvhPkXy2D8G4"
@@ -2873,6 +2891,24 @@
     },
     {
       "album": {
+        "name": "CHODZI MI TYLKO O CIEBIE",
+        "url": "https://open.spotify.com/album/2kS2LS2LwiWToXKmWl2TBp"
+      },
+      "artists": [
+        {
+          "name": "Sara James",
+          "url": "https://open.spotify.com/artist/6flsK6BZEkCqoz4t3M4oeV"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "CHODZI MI TYLKO O CIEBIE",
+      "url": "https://open.spotify.com/track/6f89ZxMH2GG7Z4vDPLWFUL"
+    },
+    {
+      "album": {
         "name": "chodzi o nas",
         "url": "https://open.spotify.com/album/7LnqXRWxS6hWDUkTOMupx8"
       },
@@ -2986,7 +3022,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 170381,
       "name": "Ch\u0142opaki",
       "url": "https://open.spotify.com/track/2nI04xLBi0oRFsGmTJYeUU"
@@ -3062,6 +3098,32 @@
       "duration_ms": 190842,
       "name": "Cinnamon",
       "url": "https://open.spotify.com/track/7CxcxeNMisYRbiXULp7L0L"
+    },
+    {
+      "album": {
+        "name": "cisza",
+        "url": "https://open.spotify.com/album/7Ftb9pgEDjmwd4fJ1XDlyj"
+      },
+      "artists": [
+        {
+          "name": "emi",
+          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
+        },
+        {
+          "name": "obi",
+          "url": "https://open.spotify.com/artist/6Gh0YoujtVlBjRqHG2i7Pk"
+        },
+        {
+          "name": "Urmi",
+          "url": "https://open.spotify.com/artist/1I0a9OFpfIRCFZwe7yz1TX"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "cisza",
+      "url": "https://open.spotify.com/track/4C0HV53u6x8EeDBvSN1JKt"
     },
     {
       "album": {
@@ -4657,6 +4719,28 @@
     },
     {
       "album": {
+        "name": "Dzie\u0144 jeden w roku",
+        "url": "https://open.spotify.com/album/5V0vOFwhpbyCaHYxZHC0ce"
+      },
+      "artists": [
+        {
+          "name": "Evelina Ross",
+          "url": "https://open.spotify.com/artist/1oKaZug8yJYjW4ljicp8Iw"
+        },
+        {
+          "name": "DrySkull",
+          "url": "https://open.spotify.com/artist/3wdl0d5sycxPazuAEBTxEp"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177777,
+      "name": "Dzie\u0144 jeden w roku",
+      "url": "https://open.spotify.com/track/4J7ClqjoH6UswvnWUnYHEK"
+    },
+    {
+      "album": {
         "name": "Dzikie R\u00f3\u017ce",
         "url": "https://open.spotify.com/album/5zfh0diDFVQtVc5mZTNNvR"
       },
@@ -5410,6 +5494,28 @@
       "duration_ms": 231000,
       "name": "Gdy czytasz w my\u015blach",
       "url": "https://open.spotify.com/track/3FvlduH528Ob6V9mFCex5Y"
+    },
+    {
+      "album": {
+        "name": "Gdy dotkn\u0119 dna",
+        "url": "https://open.spotify.com/album/2lzTR7HwboLHWUPheaRL4h"
+      },
+      "artists": [
+        {
+          "name": "Anastazja",
+          "url": "https://open.spotify.com/artist/7FUSTVgPrNPjB3I3QYPby3"
+        },
+        {
+          "name": "Dizzma",
+          "url": "https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162034,
+      "name": "Gdy dotkn\u0119 dna",
+      "url": "https://open.spotify.com/track/50lnX7OKiWqpVhLepRf02P"
     },
     {
       "album": {
@@ -7200,7 +7306,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 142538,
       "name": "Je\u015bli co\u015b ma by\u0107",
       "url": "https://open.spotify.com/track/4682JPUNG75eyc65Ophq5w"
@@ -11098,7 +11204,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 190879,
       "name": "Nie umiem kocha\u0107",
       "url": "https://open.spotify.com/track/11bRjv4HeXGINazFrkOdh4"
@@ -11783,6 +11889,24 @@
     },
     {
       "album": {
+        "name": "Po/wieje",
+        "url": "https://open.spotify.com/album/2TmeIvpdRmnKVnX7YgWHIT"
+      },
+      "artists": [
+        {
+          "name": "maks.tachasiuk",
+          "url": "https://open.spotify.com/artist/14RpuKZYyyikmsRU3zPoWz"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206522,
+      "name": "N\u00f3w",
+      "url": "https://open.spotify.com/track/1mVEhUXDZhsfxKNXFz1LdU"
+    },
+    {
+      "album": {
         "name": "O mi\u0142o\u015bci, nie ten czas",
         "url": "https://open.spotify.com/album/0M2gGwhhvMpcqJB7wJWwMM"
       },
@@ -12248,7 +12372,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 152727,
       "name": "OPIUM",
       "url": "https://open.spotify.com/track/7CQhVGB9R9o8OHobV5tpSH"
@@ -13538,7 +13662,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 173760,
       "name": "poza Tob\u0105 nic",
       "url": "https://open.spotify.com/track/4fxmxMlrViwVyolXZJUJ8Z"

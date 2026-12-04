@@ -4,7 +4,7 @@
 
 > Classical tunes to make you feel good.
 
-141 songs - 9 hr 30 min
+142 songs - 9 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -109,6 +109,7 @@
 | [Still Hope](https://open.spotify.com/track/47xbAcUvVQ22xg12aCbD97) | [Justus Rümenapp](https://open.spotify.com/artist/5ReWt14yNNEEllVZddhEDl), [Deutsches Filmorchester Babelsberg](https://open.spotify.com/artist/3gGJa6qH96mfOdii1Wzuir) | [Still Hope](https://open.spotify.com/album/1OS0EEEiH1cqFuwxhKTyEd) | 2:20 | 2026-07-17 |  |
 | [Strauss II, J: Die Fledermaus: Ouvertüre](https://open.spotify.com/track/6nMDgThpHMB5JiT9CYXRZ0) | [Johann Strauss II](https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM), [Hallé](https://open.spotify.com/artist/0VzwesVsEMjYDaMrrdukam), [Bramwell Tovey](https://open.spotify.com/artist/3AWvdlYTAW4dVzfeqZY9tK) | [Johann Strauss II: Waltzes, Polkas & Overtures](https://open.spotify.com/album/2in2i8Jrnk42CmkxPn7scy) | 8:23 | 2024-11-15 |  |
 | [String Quartet in E\-Flat Major, H\. 277: II\. Allegretto](https://open.spotify.com/track/1xWatkcOFPdkyVubqPMkGC) | [Fanny Mendelssohn](https://open.spotify.com/artist/2Wj0NreQeOfrGxnPIaLcCi), [Quatuor Cobalt](https://open.spotify.com/artist/7DB3PThRACKSehOKYZed2P) | [String Quartet in E\-flat major, H.277: II\. Allegretto](https://open.spotify.com/album/7wxj5L3bStPox3zFQdnzU4) | 3:44 | 2024-11-15 |  |
+| [String Quartet No\. 2 in G Major, Op\. 18 No\. 2: III\. Scherzo\. Allegro](https://open.spotify.com/track/0xj2kAHouyqBQgZxSL9Zie) | [Ludwig van Beethoven](https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS), [Quatuor Modigliani](https://open.spotify.com/artist/2fbteiPyBVLs1bq9Vw6ucK) | [Beethoven: The Complete String Quartets – Vol\. 1](https://open.spotify.com/album/3fGeVIxMFLSxiLoUHV3TvV) | 4:23 | 2026-11-27 |  |
 | [String Quintet in C Major, K\. 515: II\. Menuetto\. Allegretto – Trio](https://open.spotify.com/track/1V2W71OU2EcZbEla1qctaF) | [Wolfgang Amadeus Mozart](https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS), [Takács Quartet](https://open.spotify.com/artist/5DwQvVHPVspRvStEAN722N), [Timothy Ridout](https://open.spotify.com/artist/5Ff3ExmaueX5f8ROQjeB4g) | [Mozart: String Quintet in C Major, K\. 515: II\. Menuetto\. Allegretto – Trio](https://open.spotify.com/album/7aZFmRrzpCiMz9xh1151nB) | 5:42 | 2026-09-04 |  |
 | [String Quintet in C Major, Op\. 29: III\. Scherzo \(Allegro\)](https://open.spotify.com/track/3lfUv5v8yvrIUCViqSDVy3) | [Ludwig van Beethoven](https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS), [WDR Symphony Orchestra Cologne Chamber Players](https://open.spotify.com/artist/7kbWsCQwryrCGdykU9h3PO) | [Beethoven: String Quintets Op\. 29 and 104, Fugue Op\. 137](https://open.spotify.com/album/0ltkuezXFiwGT35lsu1zmo) | 4:12 | 2022-06-10 | 2024-04-19 |
 | [String Quintet in C Major, Op\. 29: III\. Scherzo \(Allegro\)](https://open.spotify.com/track/6mqYpI1zLtUMuIDLtkocJ5) | [Ludwig van Beethoven](https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS), [WDR Symphony Orchestra Cologne Chamber Players](https://open.spotify.com/artist/7kbWsCQwryrCGdykU9h3PO) | [Beethoven: String Quintets Op\. 29 and 104, Fugue Op\. 137](https://open.spotify.com/album/5GcnQWHi9g4kg84QrBwgSE) | 4:12 | 2021-07-02 |  |

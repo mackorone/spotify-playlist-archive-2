@@ -4,7 +4,7 @@
 
 > Throwback to the golden age of Indian pop\. Cover \- Alisha Chinai
 
-122 songs - 10 hr 4 min
+123 songs - 10 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | [Ab Ke Saawan](https://open.spotify.com/track/3f6lUIjrM4b5jOjKmwcPK5) | [Shubha Mudgal](https://open.spotify.com/artist/1cXjeY6DeuvHqOLioXcHZk) | [Ab Ke Sawan](https://open.spotify.com/album/2VQ9C15delsfFKIqbQwscv) | 4:29 | 2022-04-11 | 2026-11-15 |
 | [Ab Mujhe Raat Din](https://open.spotify.com/track/4y5mqhrI0tdYI4M3EFluxP) | [Sonu Nigam](https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2) | [Deewana](https://open.spotify.com/album/1dVyr572avgdyQPtLoEWnI) | 6:25 | 2022-12-14 |  |
 | [Afreen Afreen](https://open.spotify.com/track/2hGJkkAaI7GsfktrIhz8yg) | [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl) | [Sangam And Salaam](https://open.spotify.com/album/55jlS2B7OrgAPFdMxgiiNB) | 5:48 | 2022-12-14 | 2024-03-14 |
-| [Afreen Afreen](https://open.spotify.com/track/6rW0xXiKajbihwXuPDNN8k) | [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl) | [Baby Doll Fully Loaded](https://open.spotify.com/album/0q9CXF0SHe4JK7q9I5b0Rw) | 5:49 | 2024-02-06 |  |
+| [Afreen Afreen](https://open.spotify.com/track/6rW0xXiKajbihwXuPDNN8k) | [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl) | [Baby Doll Fully Loaded](https://open.spotify.com/album/0q9CXF0SHe4JK7q9I5b0Rw) | 5:49 | 2024-02-06 | 2026-12-03 |
 | [Afreen Afreen \- Dance Mix](https://open.spotify.com/track/4WqBHzqGq7AlWsFRg6Iokz) | [Nusrat Fateh Ali Khan](https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl) | [Nusrat & Rahat Fateh Ali Khan and Other Hits](https://open.spotify.com/album/5p085cUF4HKBFMAXDEZUhl) | 5:47 | 2024-02-06 | 2024-04-19 |
 | [Ahista](https://open.spotify.com/track/6vIII4miUMUjCYtluFwbnP) | [Pankaj Udhas](https://open.spotify.com/artist/4Qpbhxe0sO2zhvUVfODdZw) | [The Legend Forever \- Pankaj Udhas \- Vol.1](https://open.spotify.com/album/45ctARvK5Rph0MaAcCwJ8Z) | 7:13 | 2023-01-19 | 2024-04-19 |
 | [Ahista](https://open.spotify.com/track/3GIxNehfNB1vsDCTWBoGiU) | [Pankaj Udhas](https://open.spotify.com/artist/4Qpbhxe0sO2zhvUVfODdZw) | [Stolen Moments](https://open.spotify.com/album/1rH4PEQvD7A4PcXcuc05K9) | 7:14 | 2022-12-14 |  |
@@ -89,6 +89,7 @@
 | [Meri Neend](https://open.spotify.com/track/56zSBd38fcPGjawa6TTTri) | [A Band Of Boys](https://open.spotify.com/artist/7fxBPUc2bTUgl7GLuqjajk) | [Ye Bhi Woh Bhi](https://open.spotify.com/album/38Xw5OWbtsvXFlSFG6rGyG) | 5:00 | 2022-12-29 | 2025-01-20 |
 | [Mona Re](https://open.spotify.com/track/5QHEv9iTvsZc6sSK2Bq8u0) | [Bombay Vikings](https://open.spotify.com/artist/0IOJyZSSqmto4oze5nSCo0) | [Kya Surat Hai](https://open.spotify.com/album/2bQctlBwJyk3uL2jG8f3bN) | 5:00 | 2023-06-15 | 2023-10-13 |
 | [Musu Musu \(From "Pyaar Mein Kabhi Kabhi"\)](https://open.spotify.com/track/3akTx7f3zkKeQI9jPOziL3) | [Vishal Dadlani](https://open.spotify.com/artist/6CXEwIaXYfVJ84biCxqc9k), [Shiraz](https://open.spotify.com/artist/7xVc0E3yppOTdqFbG7fYkA), [Samrat](https://open.spotify.com/artist/5RwriSLPFn4NLfH0ln4wT2), [Shaan](https://open.spotify.com/artist/5cB4d4jPYjMT326sjihQ4m) | [Rediscovered Gems: Shaan](https://open.spotify.com/album/3UpecWk3GRINATioR0ZlKz) | 4:07 | 2022-04-11 | 2022-12-15 |
+| [Nachangeh Sari Raat\(Hindi+English\)](https://open.spotify.com/track/5MuSleZamRvTXjmzdBMNSh) | [Stereo Nation](https://open.spotify.com/artist/4yg2tDrBwZAUD4d7eUGG0l) | [Oh Laila](https://open.spotify.com/album/1pLRlMrokZC62EMMxdCQBw) | 5:25 | 2025-01-31 |  |
 | [Nachangeh Sari Raath](https://open.spotify.com/track/0tFVfArJG8BY54jo3UkADg) | [Stereo Nation](https://open.spotify.com/artist/4yg2tDrBwZAUD4d7eUGG0l), [Hunterz](https://open.spotify.com/artist/0G4H2fBVHbe6grWwuPH0uo) | [Slave II Fusion](https://open.spotify.com/album/7iEHiUNsbnpsGs72QFRzQg) | 5:15 | 2022-04-11 | 2025-01-01 |
 | [Nain Katari](https://open.spotify.com/track/3vAkvUTS3Ie9ClSJzonEW7) | [A Band Of Boys](https://open.spotify.com/artist/7fxBPUc2bTUgl7GLuqjajk) | [Gaane Bhi Do Yaaro](https://open.spotify.com/album/0xsEXZSUFxzL9xvPVr8eFX) | 4:11 | 2023-10-12 | 2023-11-20 |
 | [Nain Se Naino Ko Mila](https://open.spotify.com/track/5dU0yXUXYjP1e6e2s6OSh2) | [Adnan Sami](https://open.spotify.com/artist/0kJO65h553i1iGsZutBuqz) | [Tera Chehra](https://open.spotify.com/album/5RzyMZc5rfjS1G8JzuI97a) | 4:12 | 2024-12-31 |  |

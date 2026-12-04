@@ -4,7 +4,7 @@
 
 > 
 
-196 songs - 13 hr 8 min
+199 songs - 13 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -61,10 +61,12 @@
 | [Dreams of Venice](https://open.spotify.com/track/29dQao1vi5o0OBJW0iG7RO) | [Jesper Kyd](https://open.spotify.com/artist/3m6alJyeKYSCZ8078ttfaH), [Assassin's Creed](https://open.spotify.com/artist/5ct8AlcDgWMp4O25vbcjpC) | [Assassin's Creed: The Best of Jesper Kyd](https://open.spotify.com/album/3wZlREjJIfZoXPskuiire7) | 4:18 | 2021-01-19 |  |
 | [Dreiton](https://open.spotify.com/track/0lEikZP9JffOW4sufCKtQO) | [C418](https://open.spotify.com/artist/4uFZsG1vXrPcvnZ4iSQyrx) | [Minecraft \- Volume Beta](https://open.spotify.com/album/7CYDRyFCKtAYJBSpfovLyX) | 8:17 | 2021-01-19 |  |
 | [Dry Hands](https://open.spotify.com/track/1gNcPHAiVIQZmqJFJdt3ti) | [C418](https://open.spotify.com/artist/4uFZsG1vXrPcvnZ4iSQyrx) | [Minecraft \- Volume Alpha](https://open.spotify.com/album/3Gt7rOjcZQoHCfnKl5AkK7) | 1:08 | 2021-01-19 |  |
+| [Dumbledore's Farewell](https://open.spotify.com/track/0bmb8jg6ljmt8qBmIsMNvL) | [Nicholas Hooper](https://open.spotify.com/artist/6S9bLkEZSVIcY18RNcNG50) | [Harry Potter And The Half\-Blood Prince: Original Motion Picture Soundtrack](https://open.spotify.com/album/2xXblCIb5G6ji70efT7THx) | 2:22 | 2026-12-03 |  |
 | [Each Man Is a Little War](https://open.spotify.com/track/4ClLx8EUuahEmWLf3EfRAa) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Dune: Part Two \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1PeYjDmxcRNvxLd5mGHuCC) | 1:21 | 2024-06-25 |  |
 | [Eclipse](https://open.spotify.com/track/7997Fg3oHuE4FLeikWGk1k) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Dune: Part Two \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1PeYjDmxcRNvxLd5mGHuCC) | 5:13 | 2024-06-25 |  |
 | [Elysium](https://open.spotify.com/track/0uHQILSXjwft3sQMX7VUO1) | [Ryan Amon](https://open.spotify.com/artist/4m8YgyH0msUxsVx1QfCcMz) | [Elysium \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2o2zBJaUdrrHzMFOXNvdBW) | 3:45 | 2023-01-30 |  |
 | [Emerge](https://open.spotify.com/track/3vyKSb9sAdXl0kQ1KnS9fY) | [Fischerspooner](https://open.spotify.com/artist/5R7K1GezC0jy24v1R2n4x3) | [\#1](https://open.spotify.com/album/3OCiJ6mbOzJdzTrk8R9hy2) | 4:48 | 2020-04-15 |  |
+| [Emma](https://open.spotify.com/track/4TuGt2O2iqrisOsNQNrL0j) | [Steven Price](https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK) | [Fury \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5CuCzQvtWe5Pbhmy5o12Lv) | 2:35 | 2026-12-03 |  |
 | [Excuse](https://open.spotify.com/track/2FD2StPTst6uMJF7cHBbP0) | [C418](https://open.spotify.com/artist/4uFZsG1vXrPcvnZ4iSQyrx) | [Minecraft \- Volume Alpha](https://open.spotify.com/album/3Gt7rOjcZQoHCfnKl5AkK7) | 2:04 | 2021-01-19 |  |
 | [Extraction Point](https://open.spotify.com/track/69EN77bAhbLQ4ACzCrVk72) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Call of Duty: Modern Warfare 2 \(Original Game Score\)](https://open.spotify.com/album/2b1A9NPz9XwJjvbtE5aCuh) | 3:35 | 2021-01-19 |  |
 | [Ezio's Family](https://open.spotify.com/track/05UMQXFCsa9oPnLgfJHVyF) | [Jesper Kyd](https://open.spotify.com/artist/3m6alJyeKYSCZ8078ttfaH), [Assassin's Creed](https://open.spotify.com/artist/5ct8AlcDgWMp4O25vbcjpC) | [Assassin's Creed 2 \(Original Game Soundtrack\)](https://open.spotify.com/album/09ixa10YNG75H0HDKbMAiZ) | 3:57 | 2021-01-19 |  |
@@ -97,6 +99,7 @@
 | [Intro](https://open.spotify.com/track/6MFoqu0qP9MNxj7UgYaxpD) | [C418](https://open.spotify.com/artist/4uFZsG1vXrPcvnZ4iSQyrx) | [Minecraft \- Volume Beta](https://open.spotify.com/album/7CYDRyFCKtAYJBSpfovLyX) | 4:36 | 2021-01-19 |  |
 | [Introduce a Little Anarchy](https://open.spotify.com/track/2LfWRXYCr1jM3RkEDOY8Dj) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ), [James Newton Howard](https://open.spotify.com/artist/2M4eNCvV3CJUswavkhAQg2) | [The Dark Knight \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/63uFfOZpC7jrV7wfuBY2lX) | 3:41 | 2021-09-23 |  |
 | [Journey Into Night](https://open.spotify.com/track/1aPQf1C7bPifWT5Iq4hLnt) | [Ramin Djawadi](https://open.spotify.com/artist/1hCkSJcXREhrodeIHQdav8) | [Westworld: Season 2 \(Music From the HBO Series\)](https://open.spotify.com/album/4U6mv2dfPwbp3NQlq2CSaj) | 5:29 | 2020-04-07 |  |
+| [Journey Sequence](https://open.spotify.com/track/3FrevVKgfRQfBh9oGxnjaE) | [Max Richter](https://open.spotify.com/artist/2VZNmg4vCnew4Pavo8zDdW) | [Ad Astra \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7A0KkKcwRKJYLrWQQsO3bH) | 3:20 | 2026-12-03 |  |
 | [Kamal Collapses](https://open.spotify.com/track/7obgbvIfuW49QcFUq0YsML) | [Hannes De Maeyer](https://open.spotify.com/artist/2xTO7Je4Ur98jTbLTKaIbP), [Oum](https://open.spotify.com/artist/4io8n4UJrGAd0T3uf2S72f) | [Rebel \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/20LGCDs3PdwzquMj1DNyvh) | 2:56 | 2022-10-18 |  |
 | [Kamal's Speech](https://open.spotify.com/track/3F2OMgE4qvdmjyXzXiSjK6) | [Hannes De Maeyer](https://open.spotify.com/artist/2xTO7Je4Ur98jTbLTKaIbP), [Oum](https://open.spotify.com/artist/4io8n4UJrGAd0T3uf2S72f), [Aboubakr Bensaihi](https://open.spotify.com/artist/0sJJQPLPibaqbHtnfS8lTa) | [Rebel \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/20LGCDs3PdwzquMj1DNyvh) | 5:31 | 2022-10-17 |  |
 | [Khazad\-dûm](https://open.spotify.com/track/3nfmgykmdHpX0M5dSVnMnX) | [Howard Shore](https://open.spotify.com/artist/0OcclcP5o8VKH2TRqSY2A7) | [The Lord of the Rings: The Fellowship of the Ring \- the Complete Recordings](https://open.spotify.com/album/55RTkgUCP7t80hiTUhATMH) | 8:00 | 2020-04-07 |  |

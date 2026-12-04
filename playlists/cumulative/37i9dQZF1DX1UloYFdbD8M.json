@@ -10547,6 +10547,32 @@
     },
     {
       "album": {
+        "name": "Soul Meets",
+        "url": "https://open.spotify.com/album/2wQl1kEkrHvYJ4vR11qv8z"
+      },
+      "artists": [
+        {
+          "name": "Baheej",
+          "url": "https://open.spotify.com/artist/2zTtb5zrOuFRb3YFPcXiC3"
+        },
+        {
+          "name": "Harib Hussain",
+          "url": "https://open.spotify.com/artist/4iyev3kRd7VmmV0X8Z3yS2"
+        },
+        {
+          "name": "Devika Babu",
+          "url": "https://open.spotify.com/artist/3KTZAjVfTvfLyTop3OwSeb"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 272450,
+      "name": "Soul Meets",
+      "url": "https://open.spotify.com/track/6bDqL4G05FGEGKieqpmCrs"
+    },
+    {
+      "album": {
         "name": "South Side",
         "url": "https://open.spotify.com/album/5BvTKsX41gRcYIzkY8AmUg"
       },

@@ -238,7 +238,7 @@
       ],
       "date_added": "2025-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 534782,
       "name": "Amandla - Live",
       "url": "https://open.spotify.com/track/1aouk0cuImwh43TboSr12l"
@@ -2909,6 +2909,28 @@
     },
     {
       "album": {
+        "name": "Izibongo",
+        "url": "https://open.spotify.com/album/3TyQSSrsWQhxOEMA31ROuw"
+      },
+      "artists": [
+        {
+          "name": "The Pursued",
+          "url": "https://open.spotify.com/artist/6cFKsWnFO5y7GrI8t2nV14"
+        },
+        {
+          "name": "Puleng March",
+          "url": "https://open.spotify.com/artist/65cfvyR00rBULLtOhWfNTn"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 562208,
+      "name": "Izibongo",
+      "url": "https://open.spotify.com/track/2blMDYFHqO7RV5Ilr5g2LN"
+    },
+    {
+      "album": {
         "name": "Izindlela Zakhe",
         "url": "https://open.spotify.com/album/24xdSohbhBFnCyBG82EqYq"
       },
@@ -3118,7 +3140,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 454940,
       "name": "Jeso Fela - Live",
       "url": "https://open.spotify.com/track/0bjKWSEBjlqhry3CQSoqfR"
@@ -3812,7 +3834,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 704670,
       "name": "Kgo\u0161i Ya Rena (Live)",
       "url": "https://open.spotify.com/track/3ax1L2SdIEfH9bBSty1vs8"
@@ -6970,7 +6992,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 529453,
       "name": "Size Kuwe - Live",
       "url": "https://open.spotify.com/track/0cR1wFA3TEP8Hi9RUcs0hA"
@@ -7024,7 +7046,7 @@
       ],
       "date_added": "2026-04-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 574000,
       "name": "Solala Ngokonwaba - Live",
       "url": "https://open.spotify.com/track/1qZCNkmOLC17Pvh3AoIWqb"
@@ -8820,7 +8842,7 @@
       ],
       "date_added": "2024-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 630480,
       "name": "Uyalalela - Live",
       "url": "https://open.spotify.com/track/0EXa43pAwb2RrqVoGLcRnm"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2tUcRG.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 269,066 likes - 50 songs - 5 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 269,063 likes - 50 songs - 5 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,11 +13,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2tUcRG.md) - [plain]
 | 3 | [Toda Terra \- Ao Vivo](https://open.spotify.com/track/0UYYzvAgbbNOqZJ9Izdp4I) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [A Igreja \(Ao Vivo\)](https://open.spotify.com/album/3LCZFpQBcwQcfPkfU6Zhv6) | 8:39 |
 | 4 | [Me Atraiu \- Ao Vivo](https://open.spotify.com/track/1eBtAeZsbg61jOxoQjn6Wq) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [A Presença \(Ao Vivo\)](https://open.spotify.com/album/1gJRrBTFtZn4gSbFzyOezh) | 8:23 |
 | 5 | [A CRISTO SEJA A GLÓRIA](https://open.spotify.com/track/3R92iO0RYDUBUeRCBmt2ll) | [Julliany Souza](https://open.spotify.com/artist/0d71FlLkqZzdpEQifcngQq), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [A CRISTO SEJA A GLÓRIA](https://open.spotify.com/album/23mpLYp1CECNRnK9Xy7xgu) | 9:38 |
-| 6 | [Diz](https://open.spotify.com/track/1vqtc9aS3VMRLBmcii8q5R) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Hosana \(Ao Vivo\)](https://open.spotify.com/album/6G29V5ldWXs8hYLuE7NlvN) | 4:35 |
+| 6 | [A Ele a Glória \- Ao Vivo](https://open.spotify.com/track/5MG9H2i8Y1JusQ3SxE7Daf) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Hosana \(Ao Vivo\)](https://open.spotify.com/album/6G29V5ldWXs8hYLuE7NlvN) | 7:17 |
 | 7 | [Eu Navegarei](https://open.spotify.com/track/0sorp0Pmik7rpLFMvTOQgL) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Céu](https://open.spotify.com/album/4llTlSnHmylkIjAMm5I6sU) | 7:49 |
 | 8 | [Atos 2](https://open.spotify.com/track/0L3UFMmq5An0W3j1Q9cLG6) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [EP Gabriela Rocha](https://open.spotify.com/album/2rUBQJxzkFWK2Qofmitap9) | 5:14 |
 | 9 | [Hino da Vitória](https://open.spotify.com/track/41R2tjp5LaS08HyKrhlJXX) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Hino da Vitória](https://open.spotify.com/album/7dFYWdmq2ZU1jOKisXyHM8) | 4:57 |
-| 10 | [A Ele a Glória \- Ao Vivo](https://open.spotify.com/track/5MG9H2i8Y1JusQ3SxE7Daf) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Hosana \(Ao Vivo\)](https://open.spotify.com/album/6G29V5ldWXs8hYLuE7NlvN) | 7:17 |
+| 10 | [Diz](https://open.spotify.com/track/1vqtc9aS3VMRLBmcii8q5R) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Hosana \(Ao Vivo\)](https://open.spotify.com/album/6G29V5ldWXs8hYLuE7NlvN) | 4:35 |
 | 11 | [Eu Creio \(Believe For It\)](https://open.spotify.com/track/3q3hss0yeNOfg2N3tRj0o2) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Eu Creio \(Believe For It\)](https://open.spotify.com/album/6OMG3md8PGHwWCJtOkLyCG) | 6:23 |
 | 12 | [Único \- Acústico](https://open.spotify.com/track/4RInpfmS5zuJ8xKjrfwOaI) | [Fernandinho](https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Único \(Acústico\)](https://open.spotify.com/album/0U4MNi9Hwj1BIThUf571cb) | 8:26 |
 | 13 | [Enche\-me \- Ao Vivo](https://open.spotify.com/track/2NgqH3StQH1wDv0oLRh6iY) | [Isaias Saad](https://open.spotify.com/artist/1THj0JI7zld7YDsWERcSUz), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Enche\-me \(Ao Vivo\)](https://open.spotify.com/album/7u1zIszeUcfKfrz1SVxyDb) | 7:30 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2tUcRG.md) - [plain]
 | 49 | [Tu És Real \(feat\. Fernandinho & Gabriela Rocha\)](https://open.spotify.com/track/4DGIx4poXzDrzh0U1qguyT) | [DJ PV](https://open.spotify.com/artist/6jdJKaM0mCqZzbUgeO5e0j), [Fernandinho](https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Som da Liberdade 2.0](https://open.spotify.com/album/2bRpKofUSDkDG6Dlwem8Nr) | 4:24 |
 | 50 | [Senhor Formoso És / Ele é Exaltado](https://open.spotify.com/track/6PGTtlFYNqK8nyYpuMj4wi) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Senhor Formoso És / Ele é Exaltado](https://open.spotify.com/album/17bkTKEjHWr60N9bMUrGo6) | 5:09 |
 
-Snapshot ID: `awy8gAAAAABi6xRBoBX2xljmI9TfKJy0`
+Snapshot ID: `aw4OAAAAAABsC21csK4Gts0cb5BTipp0`

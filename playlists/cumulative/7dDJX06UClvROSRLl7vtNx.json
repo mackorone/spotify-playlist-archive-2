@@ -900,6 +900,24 @@
     {
       "album": {
         "name": "All Night Long",
+        "url": "https://open.spotify.com/album/6GXbHw5BOYBs04QcaKxk09"
+      },
+      "artists": [
+        {
+          "name": "P.A.V",
+          "url": "https://open.spotify.com/artist/4pqyg42kTh4xrULdghsTGV"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158709,
+      "name": "All Night Long",
+      "url": "https://open.spotify.com/track/1Bji2z1b0A2X3BlWy2G0Zk"
+    },
+    {
+      "album": {
+        "name": "All Night Long",
         "url": "https://open.spotify.com/album/00yjI7EzUOUCTQ8lVxUBoV"
       },
       "artists": [
@@ -3950,6 +3968,24 @@
       "duration_ms": 135360,
       "name": "By Your Side",
       "url": "https://open.spotify.com/track/5gq9bAhDyCrEdB5SS41X6X"
+    },
+    {
+      "album": {
+        "name": "California Dreamin'",
+        "url": "https://open.spotify.com/album/7cbdEZhFCAu4binaNnUmlb"
+      },
+      "artists": [
+        {
+          "name": "Nico Sol",
+          "url": "https://open.spotify.com/artist/2YCUMKtJeXKE4mseMN8tVJ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118928,
+      "name": "California Dreamin'",
+      "url": "https://open.spotify.com/track/6oALwOJ7pBF0pjeY3E8MH4"
     },
     {
       "album": {
@@ -9180,6 +9216,24 @@
       "duration_ms": 164331,
       "name": "Feel It Now",
       "url": "https://open.spotify.com/track/2P08J0uy6gkCJ2JKJJ7ULm"
+    },
+    {
+      "album": {
+        "name": "Feel Like Home",
+        "url": "https://open.spotify.com/album/5gTmKIbpf6lOMUHUBzPVdp"
+      },
+      "artists": [
+        {
+          "name": "After June",
+          "url": "https://open.spotify.com/artist/54ca7OngsDRKrfApI0An72"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161803,
+      "name": "Feel Like Home",
+      "url": "https://open.spotify.com/track/07RZ9hOKfw5ZPQ9gie0Z9A"
     },
     {
       "album": {
@@ -32844,7 +32898,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 144000,
       "name": "We're Going Home",
       "url": "https://open.spotify.com/track/0tVII33iee88rKGTd2HmGS"
@@ -33976,7 +34030,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 121428,
       "name": "Wide Open",
       "url": "https://open.spotify.com/track/2Ia6O1SIMz8ab2YZm8yYu9"

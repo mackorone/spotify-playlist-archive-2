@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "New and local indie noise. Cover: COTERIE",
+  "description": "New and local indie noise. Cover: West Thebarton",
   "name": "Local Noise",
   "tracks": [
     {
@@ -402,6 +402,24 @@
       "duration_ms": 198786,
       "name": "A Little More",
       "url": "https://open.spotify.com/track/102ije0G4zfAUBsLV5wVkW"
+    },
+    {
+      "album": {
+        "name": "Get a Rise",
+        "url": "https://open.spotify.com/album/69JGBvHeYU6rvH7FobPRUK"
+      },
+      "artists": [
+        {
+          "name": "Dopamine",
+          "url": "https://open.spotify.com/artist/26HBq6EeiEPfTkfHm24j1l"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233075,
+      "name": "A Little While",
+      "url": "https://open.spotify.com/track/3iXLpQw5qLANHdcok3vBN2"
     },
     {
       "album": {
@@ -1338,7 +1356,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 188213,
       "name": "ATLAS",
       "url": "https://open.spotify.com/track/2qNYQOeGigA0Wwj2TZuxPj"
@@ -2826,7 +2844,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 207026,
       "name": "Broke My Jaw",
       "url": "https://open.spotify.com/track/2dtiMGU46xRCa4pw68kx6l"
@@ -4386,7 +4404,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 176845,
       "name": "Country Mile",
       "url": "https://open.spotify.com/track/4Vefl0xmqS9xxoPAzbt5LQ"
@@ -4844,6 +4862,24 @@
       "duration_ms": 272186,
       "name": "Debugger",
       "url": "https://open.spotify.com/track/38bQZzy0ENspCAKYzzTanc"
+    },
+    {
+      "album": {
+        "name": "December",
+        "url": "https://open.spotify.com/album/617kTxmenr7QsT1MlAGbEy"
+      },
+      "artists": [
+        {
+          "name": "Sugar Soap",
+          "url": "https://open.spotify.com/artist/0YC3Wpu3bK68UYP9xSL2Ir"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172632,
+      "name": "December",
+      "url": "https://open.spotify.com/track/3s43OeU8iZQQKCw1EiKiBH"
     },
     {
       "album": {
@@ -7099,6 +7135,24 @@
     },
     {
       "album": {
+        "name": "Formaldehyde",
+        "url": "https://open.spotify.com/album/2tvsQPVtir5jpdCkPJCWmd"
+      },
+      "artists": [
+        {
+          "name": "Teenage Joans",
+          "url": "https://open.spotify.com/artist/6i78AQeGl4IGuGePiz3woE"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232083,
+      "name": "Formaldehyde",
+      "url": "https://open.spotify.com/track/3t0NqGCHnUR0m8EAsUtdb5"
+    },
+    {
+      "album": {
         "name": "Foxtrap",
         "url": "https://open.spotify.com/album/01mswWCdsOBOKGQHcPVjC2"
       },
@@ -7730,6 +7784,24 @@
       "duration_ms": 286562,
       "name": "Glory",
       "url": "https://open.spotify.com/track/2h03aCUR0z5fKu5a26NGSt"
+    },
+    {
+      "album": {
+        "name": "Glory",
+        "url": "https://open.spotify.com/album/62q3Spgk1zhpyi3xFxuu0r"
+      },
+      "artists": [
+        {
+          "name": "West Thebarton",
+          "url": "https://open.spotify.com/artist/6ZQNx5JnPy6CmVur8jRPrv"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 104745,
+      "name": "Glory",
+      "url": "https://open.spotify.com/track/70k3lWvXRNUwFEAc6nUEj9"
     },
     {
       "album": {
@@ -12491,6 +12563,24 @@
     },
     {
       "album": {
+        "name": "In Motion",
+        "url": "https://open.spotify.com/album/6zAd2YACWX1vkdUUJLv29C"
+      },
+      "artists": [
+        {
+          "name": "Pisco Sour",
+          "url": "https://open.spotify.com/artist/0gRIS2Y8uAgl8KfjeTIqYm"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184099,
+      "name": "Minimum Wage",
+      "url": "https://open.spotify.com/track/55OLpJgEK5OELgt8qAnIJs"
+    },
+    {
+      "album": {
         "name": "Mirror",
         "url": "https://open.spotify.com/album/1zAju40tQJxkCBm0VuO3y8"
       },
@@ -13276,7 +13366,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 196508,
       "name": "NEXT2U",
       "url": "https://open.spotify.com/track/5JOqNAfQNJROZkJsR21Dxs"
@@ -14432,7 +14522,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 195484,
       "name": "Parallel",
       "url": "https://open.spotify.com/track/5OigmRXpyfSLb2B3kR2spD"
@@ -15178,7 +15268,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 169642,
       "name": "Push My Buttons",
       "url": "https://open.spotify.com/track/4MdZDv0iHDYCHGIKy0pSPM"
@@ -20664,6 +20754,24 @@
       "duration_ms": 190728,
       "name": "Toyota Camry",
       "url": "https://open.spotify.com/track/7xAgpLgXL0Hi1q2pW48zNa"
+    },
+    {
+      "album": {
+        "name": "Echo Chamber (Deluxe)",
+        "url": "https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK"
+      },
+      "artists": [
+        {
+          "name": "DIVEBAR YOUTH",
+          "url": "https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 1",
+      "url": "https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA"
     },
     {
       "album": {

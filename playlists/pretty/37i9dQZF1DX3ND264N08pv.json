@@ -1,6 +1,6 @@
 {
   "description": "Hardcore, Frenchcore and uptempo to get you pumped",
-  "num_followers": 97968,
+  "num_followers": 97977,
   "original_name": "Hardcore Rage 2026",
   "owner": {
     "name": "Spotify",
@@ -395,6 +395,26 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
+        "name": "Bass Go Boom",
+        "url": "https://open.spotify.com/album/7h3i3y44K4yQDUgCxt9CKk"
+      },
+      "artists": [
+        {
+          "name": "N-Vitral",
+          "url": "https://open.spotify.com/artist/5yirHkilaq4YSjO9BY6oy3"
+        },
+        {
+          "name": "Dither",
+          "url": "https://open.spotify.com/artist/2CTPZndAY5BwdgHk8AX0B7"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "Bass Go Boom",
+      "url": "https://open.spotify.com/track/7Iy0uVPtplh8WsntcIXP0J"
+    },
+    {
+      "added_at": "2026-11-23 15:00:03",
+      "album": {
         "name": "Turbo (Satirized & Aalst Turbo Sat\u00e9 Remix)",
         "url": "https://open.spotify.com/album/5dE0ilPDZfTdJ8eXk7tRpq"
       },
@@ -419,26 +439,6 @@
       "duration_ms": 178015,
       "name": "Turbo (Satirized & Aalst Turbo Sat\u00e9 Remix)",
       "url": "https://open.spotify.com/track/5A3XI5pI1a6utykQVy7twn"
-    },
-    {
-      "added_at": "2026-11-23 15:00:03",
-      "album": {
-        "name": "Bass Go Boom",
-        "url": "https://open.spotify.com/album/7h3i3y44K4yQDUgCxt9CKk"
-      },
-      "artists": [
-        {
-          "name": "N-Vitral",
-          "url": "https://open.spotify.com/artist/5yirHkilaq4YSjO9BY6oy3"
-        },
-        {
-          "name": "Dither",
-          "url": "https://open.spotify.com/artist/2CTPZndAY5BwdgHk8AX0B7"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "Bass Go Boom",
-      "url": "https://open.spotify.com/track/7Iy0uVPtplh8WsntcIXP0J"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -499,26 +499,6 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "Voices In My Head",
-        "url": "https://open.spotify.com/album/7KpN5YOLMSR9L1BZEjTtD8"
-      },
-      "artists": [
-        {
-          "name": "Angerfist",
-          "url": "https://open.spotify.com/artist/4sQNUQjOYj9rV2sdfJ8laS"
-        },
-        {
-          "name": "N-Vitral",
-          "url": "https://open.spotify.com/artist/5yirHkilaq4YSjO9BY6oy3"
-        }
-      ],
-      "duration_ms": 188914,
-      "name": "Voices In My Head",
-      "url": "https://open.spotify.com/track/1Wh4d4pQj9LXkTb02OYbQA"
-    },
-    {
-      "added_at": "2026-11-23 15:00:03",
-      "album": {
         "name": "Burn Out",
         "url": "https://open.spotify.com/album/0qTZSwiA8pCbsKxbWOSE7w"
       },
@@ -539,6 +519,26 @@
       "duration_ms": 161684,
       "name": "Burn Out",
       "url": "https://open.spotify.com/track/1nN8uMR9h1pk6wvXYuLG5R"
+    },
+    {
+      "added_at": "2026-11-23 15:00:03",
+      "album": {
+        "name": "Voices In My Head",
+        "url": "https://open.spotify.com/album/7KpN5YOLMSR9L1BZEjTtD8"
+      },
+      "artists": [
+        {
+          "name": "Angerfist",
+          "url": "https://open.spotify.com/artist/4sQNUQjOYj9rV2sdfJ8laS"
+        },
+        {
+          "name": "N-Vitral",
+          "url": "https://open.spotify.com/artist/5yirHkilaq4YSjO9BY6oy3"
+        }
+      ],
+      "duration_ms": 188914,
+      "name": "Voices In My Head",
+      "url": "https://open.spotify.com/track/1Wh4d4pQj9LXkTb02OYbQA"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -591,22 +591,6 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "No Mercy",
-        "url": "https://open.spotify.com/album/2p5dKH6CI5On3gOUo4Czii"
-      },
-      "artists": [
-        {
-          "name": "Dimitri K",
-          "url": "https://open.spotify.com/artist/1WXsfnqh2lT56nFMI5Pc0E"
-        }
-      ],
-      "duration_ms": 272628,
-      "name": "No Mercy",
-      "url": "https://open.spotify.com/track/7lwbUfP0iTVG9bZS3VQdU7"
-    },
-    {
-      "added_at": "2026-11-23 15:00:03",
-      "album": {
         "name": "Midnight Rain",
         "url": "https://open.spotify.com/album/1mmrfH43IiAI7uuQCqrapO"
       },
@@ -643,6 +627,22 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
+        "name": "Round My Mind",
+        "url": "https://open.spotify.com/album/2jW0vRxCDQkL1o9js2JUeI"
+      },
+      "artists": [
+        {
+          "name": "Revealer",
+          "url": "https://open.spotify.com/artist/2QNMNOR2Sbsedf6pxxACgN"
+        }
+      ],
+      "duration_ms": 216000,
+      "name": "Round My Mind",
+      "url": "https://open.spotify.com/track/4j8CfFD1QzZrQqm0srghvN"
+    },
+    {
+      "added_at": "2026-11-23 15:00:03",
+      "album": {
         "name": "Psycho Mode",
         "url": "https://open.spotify.com/album/3omr3yfYAv3k7h8vZJdPF3"
       },
@@ -663,18 +663,18 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "Round My Mind",
-        "url": "https://open.spotify.com/album/2jW0vRxCDQkL1o9js2JUeI"
+        "name": "No Mercy",
+        "url": "https://open.spotify.com/album/2p5dKH6CI5On3gOUo4Czii"
       },
       "artists": [
         {
-          "name": "Revealer",
-          "url": "https://open.spotify.com/artist/2QNMNOR2Sbsedf6pxxACgN"
+          "name": "Dimitri K",
+          "url": "https://open.spotify.com/artist/1WXsfnqh2lT56nFMI5Pc0E"
         }
       ],
-      "duration_ms": 216000,
-      "name": "Round My Mind",
-      "url": "https://open.spotify.com/track/4j8CfFD1QzZrQqm0srghvN"
+      "duration_ms": 272628,
+      "name": "No Mercy",
+      "url": "https://open.spotify.com/track/7lwbUfP0iTVG9bZS3VQdU7"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -699,30 +699,6 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "Una Hora M\u00e1s (Dimitri K & The Dark Horror Remix)",
-        "url": "https://open.spotify.com/album/5dCqGrC8C7PBSNHN7j3vxL"
-      },
-      "artists": [
-        {
-          "name": "Dimitri K",
-          "url": "https://open.spotify.com/artist/1WXsfnqh2lT56nFMI5Pc0E"
-        },
-        {
-          "name": "The Dark Horror",
-          "url": "https://open.spotify.com/artist/3e7LfI39pUL22PeGn1mlFa"
-        },
-        {
-          "name": "The Rocketman",
-          "url": "https://open.spotify.com/artist/6ArtT03Hv9H55Y3EVa7d2V"
-        }
-      ],
-      "duration_ms": 216000,
-      "name": "Una Hora M\u00e1s - Dimitri K & The Dark Horror Remix",
-      "url": "https://open.spotify.com/track/6l6z5YY5uJCjWenk71Fm7f"
-    },
-    {
-      "added_at": "2026-11-23 15:00:03",
-      "album": {
         "name": "RECKLESS",
         "url": "https://open.spotify.com/album/2gWiPWgY15f84iCo3LP4CE"
       },
@@ -739,6 +715,26 @@
       "duration_ms": 160457,
       "name": "RECKLESS",
       "url": "https://open.spotify.com/track/5JeMxnOJoVRRCupHZTLXEw"
+    },
+    {
+      "added_at": "2026-11-23 15:00:03",
+      "album": {
+        "name": "Uptempo Airlines",
+        "url": "https://open.spotify.com/album/6odpg6tRWQ9ZzJA8jT1tuP"
+      },
+      "artists": [
+        {
+          "name": "Gezellige Uptempo",
+          "url": "https://open.spotify.com/artist/7H94tjDpGeDAoLEaQR0tOv"
+        },
+        {
+          "name": "Pinotello",
+          "url": "https://open.spotify.com/artist/1WjmW8uqn4LwwsJxrDMM4d"
+        }
+      ],
+      "duration_ms": 164400,
+      "name": "Uptempo Airlines",
+      "url": "https://open.spotify.com/track/1nk67tv0nCtBkjYJ5Oa2km"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -763,22 +759,26 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "Uptempo Airlines",
-        "url": "https://open.spotify.com/album/6odpg6tRWQ9ZzJA8jT1tuP"
+        "name": "Una Hora M\u00e1s (Dimitri K & The Dark Horror Remix)",
+        "url": "https://open.spotify.com/album/5dCqGrC8C7PBSNHN7j3vxL"
       },
       "artists": [
         {
-          "name": "Gezellige Uptempo",
-          "url": "https://open.spotify.com/artist/7H94tjDpGeDAoLEaQR0tOv"
+          "name": "Dimitri K",
+          "url": "https://open.spotify.com/artist/1WXsfnqh2lT56nFMI5Pc0E"
         },
         {
-          "name": "Pinotello",
-          "url": "https://open.spotify.com/artist/1WjmW8uqn4LwwsJxrDMM4d"
+          "name": "The Dark Horror",
+          "url": "https://open.spotify.com/artist/3e7LfI39pUL22PeGn1mlFa"
+        },
+        {
+          "name": "The Rocketman",
+          "url": "https://open.spotify.com/artist/6ArtT03Hv9H55Y3EVa7d2V"
         }
       ],
-      "duration_ms": 164400,
-      "name": "Uptempo Airlines",
-      "url": "https://open.spotify.com/track/1nk67tv0nCtBkjYJ5Oa2km"
+      "duration_ms": 216000,
+      "name": "Una Hora M\u00e1s - Dimitri K & The Dark Horror Remix",
+      "url": "https://open.spotify.com/track/6l6z5YY5uJCjWenk71Fm7f"
     },
     {
       "added_at": "2026-11-23 15:00:03",

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 16783,
+  "num_followers": 16787,
   "original_name": "This Is Ludwig G\u00f6ransson",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awy8gAAAAABxOxcU6h4/DOMIQZTzurJ0",
+  "snapshot_id": "aw4OAAAAAACOMsGLMfxBhMTwHCrCLf9E",
   "tracks": [
     {
       "added_at": null,
@@ -392,9 +392,9 @@
           "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
         }
       ],
-      "duration_ms": 183413,
-      "name": "Groves",
-      "url": "https://open.spotify.com/track/1hAiPMWwuIqPDPu6UzFXMe"
+      "duration_ms": 347533,
+      "name": "Meeting Kitty",
+      "url": "https://open.spotify.com/track/6iOuLRFr7G2bvUSOtYx4jw"
     },
     {
       "added_at": null,
@@ -567,22 +567,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Book of Boba Fett: Vol. 2 (Chapters 5-7) [Original Soundtrack]",
-        "url": "https://open.spotify.com/album/1qC4chTx1ZdqWZHJHS48yC"
+        "name": "Creed II (Score & Music from the Original Motion Picture)",
+        "url": "https://open.spotify.com/album/4VODNHZZp8qxuMLJQK2G4u"
       },
       "artists": [
         {
-          "name": "Joseph Shirley",
-          "url": "https://open.spotify.com/artist/6QeQA8W6WZNwHfDU1mOA2e"
-        },
-        {
           "name": "Ludwig G\u00f6ransson",
           "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        },
+        {
+          "name": "Jacob Banks",
+          "url": "https://open.spotify.com/artist/0AepkoQhYvkjEzzwIcGxdV"
         }
       ],
-      "duration_ms": 170598,
-      "name": "Two Paths Diverged",
-      "url": "https://open.spotify.com/track/60lUxQu8QRSfeU458DG2rw"
+      "duration_ms": 147360,
+      "name": "You Might Find Me (From \"Creed II\" Soundtrack)",
+      "url": "https://open.spotify.com/track/0QTOw32h1G2LD8EFExxedV"
     },
     {
       "added_at": null,
@@ -603,22 +603,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Creed II (Score & Music from the Original Motion Picture)",
-        "url": "https://open.spotify.com/album/4VODNHZZp8qxuMLJQK2G4u"
+        "name": "The Book of Boba Fett: Vol. 2 (Chapters 5-7) [Original Soundtrack]",
+        "url": "https://open.spotify.com/album/1qC4chTx1ZdqWZHJHS48yC"
       },
       "artists": [
         {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+          "name": "Joseph Shirley",
+          "url": "https://open.spotify.com/artist/6QeQA8W6WZNwHfDU1mOA2e"
         },
         {
-          "name": "Jacob Banks",
-          "url": "https://open.spotify.com/artist/0AepkoQhYvkjEzzwIcGxdV"
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
         }
       ],
-      "duration_ms": 147360,
-      "name": "You Might Find Me (From \"Creed II\" Soundtrack)",
-      "url": "https://open.spotify.com/track/0QTOw32h1G2LD8EFExxedV"
+      "duration_ms": 170598,
+      "name": "Two Paths Diverged",
+      "url": "https://open.spotify.com/track/60lUxQu8QRSfeU458DG2rw"
     },
     {
       "added_at": null,

@@ -4,7 +4,7 @@
 
 > Aus der Schweiz für dich – musique suisse – musica svizzera 🇨🇭<br/>Cover: Zoë Më
 
-614 songs - 1 day 7 hr 52 min
+615 songs - 1 day 7 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -363,7 +363,7 @@
 | [Mond](https://open.spotify.com/track/2Jb3Hv9Wj4gnhv9APP99rK) | [Andryy](https://open.spotify.com/artist/7EOSMyuCedHppuXhVBsbEP), [Marius Bear](https://open.spotify.com/artist/6thEUEg4pJq0H4aLVqNMwb) | [Mond](https://open.spotify.com/album/12IgBWXsy2s0UJggqj5OtH) | 2:35 | 2024-10-03 | 2024-11-05 |
 | [moonflower](https://open.spotify.com/track/2cCdH558afXwJ38FkWRNmB) | [Milune](https://open.spotify.com/artist/5cNySpFzIt0eGmYywx4pPe) | [Hearts Lust](https://open.spotify.com/album/2TDqdAcDobWRHzGeisJQyj) | 2:47 | 2025-03-07 | 2025-06-08 |
 | [more light](https://open.spotify.com/track/6qp9ZDjiBv1sAO15FDNRpB) | [Nativ](https://open.spotify.com/artist/7ufLkxlHrq3NRaS1fCHOgq), [88eastBoae](https://open.spotify.com/artist/0a8zYN9NHy5KrJUQdqMrFI) | [more light](https://open.spotify.com/album/6EgoKoNllJjZYMlfxc632C) | 2:46 | 2025-04-24 | 2025-05-02 |
-| [mother´s day](https://open.spotify.com/track/4Kj2PXfQuRT9IpM1ihyTqJ) | [Miyu Hansen](https://open.spotify.com/artist/5DJDdhg9Qijhlqf6F1Mu5L) | [mother´s day](https://open.spotify.com/album/0nO5L4AdpmvwvyYgkqPiL7) | 3:01 | 2026-11-26 |  |
+| [mother´s day](https://open.spotify.com/track/4Kj2PXfQuRT9IpM1ihyTqJ) | [Miyu Hansen](https://open.spotify.com/artist/5DJDdhg9Qijhlqf6F1Mu5L) | [mother´s day](https://open.spotify.com/album/0nO5L4AdpmvwvyYgkqPiL7) | 3:01 | 2026-11-26 | 2026-12-03 |
 | [Moved On](https://open.spotify.com/track/7IL5ARQEHeafMPLIVDDkIk) | [Noemi Beza](https://open.spotify.com/artist/6VxYXAGO7LTKvpNv2n93TD) | [Moved On](https://open.spotify.com/album/5TDKyr1AvPZeO23bZWVDgc) | 3:08 | 2025-11-13 |  |
 | [MOVIE](https://open.spotify.com/track/0r8UouuzeMayDncGRbkEzw) | [James Gruntz](https://open.spotify.com/artist/3vyUTiW9vClzOUXCHVNWsy) | [MOVIE](https://open.spotify.com/album/0KdfnlW2K5kkELz1nVgAsX) | 3:41 | 2024-09-27 | 2024-11-16 |
 | [Mundo Feliz](https://open.spotify.com/track/1p6iZYXOelfUiGPrz602d9) | [Juan Daniél](https://open.spotify.com/artist/5WW37hDz5ZbsDIEPfuKvLh), [Gionathan](https://open.spotify.com/artist/2q2iy7pVFjNPMwLOOAtYVz), [ItsNotAboutMe](https://open.spotify.com/artist/0wDQVGEvPZRwvWSlxWIRgS) | [Mundo Feliz](https://open.spotify.com/album/79MbLKlFq6Da47IJBl7Pr9) | 2:34 | 2026-04-23 | 2026-10-02 |
@@ -523,6 +523,7 @@
 | [The Promise](https://open.spotify.com/track/1kybBeFkZLhwkEDipwQWVL) | [Kings Elliot](https://open.spotify.com/artist/3iUGCPBBseYhEhwqCG7PNy) | [The Promise](https://open.spotify.com/album/1vuq0WLHEMPZ1xRcMWJkiM) | 2:58 | 2025-06-20 | 2025-11-06 |
 | [The Question](https://open.spotify.com/track/50RGJ5taeuSpuazkXtsHyU) | [Mary Middlefield](https://open.spotify.com/artist/4AHdi9slY1QQdgFXRFUUIs) | [The Question](https://open.spotify.com/album/6zsq8K8QnXFagaTq5Oytwv) | 4:14 | 2026-11-19 |  |
 | [The Right to Cry](https://open.spotify.com/track/5YzUTY6zW8TFGfGsknq9vQ) | [Eileen Alister](https://open.spotify.com/artist/2XPubfqZp6J4uEEJop2OL2) | [The Right to Cry](https://open.spotify.com/album/7rLRzdGMjn0kRQo6TRnMqc) | 3:09 | 2024-11-29 | 2025-03-08 |
+| [the void](https://open.spotify.com/track/7bvRDkiuMf2CmanX8HZ9r3) | [Benjamin Amaru](https://open.spotify.com/artist/05HjXsZCR2S4JW473HsFvp) | [the void](https://open.spotify.com/album/3uxlz1jJ6H1MXisUHdjfJo) | 3:35 | 2026-12-03 |  |
 | [the way](https://open.spotify.com/track/5Qov55diS0eUnDwpU2AizD) | [Benjamin Amaru](https://open.spotify.com/artist/05HjXsZCR2S4JW473HsFvp) | [i always remember all of my dreams](https://open.spotify.com/album/5uul9EttWCRZtIkvxLwNwq) | 2:45 | 2025-04-17 | 2025-04-25 |
 | [The Way to Be Loved](https://open.spotify.com/track/0sgw1ChfPhDRREkKxH9BBs) | [Linda Wolf](https://open.spotify.com/artist/5k0bwTI10kfhSyDkg0fvEo) | [The Way to Be Loved](https://open.spotify.com/album/5EArDctbqYka99acXcBCGN) | 3:05 | 2026-05-14 | 2026-05-22 |
 | [The World \(AR\)](https://open.spotify.com/track/7yNz3NhMVoWP4g7zqdEvns) | [Benjamin Amaru](https://open.spotify.com/artist/05HjXsZCR2S4JW473HsFvp) | [The World \(AR\)](https://open.spotify.com/album/0Z3Y8pPAKhiJpVZTd1p8t6) | 3:47 | 2025-11-06 | 2026-11-27 |

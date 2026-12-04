@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-12-01",
-  "description": "Le R&B fran\u00e7ais, nouvelle \u00e8re. Photo : RnBoi",
+  "description": "Le R&B fran\u00e7ais, nouvelle \u00e8re. Photo : DAKEEZ",
   "name": "R&Bae",
   "tracks": [
     {
@@ -454,7 +454,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 158372,
       "name": "Alov",
       "url": "https://open.spotify.com/track/2IcYyyyn0RbB36N5Pglgmd"
@@ -516,7 +516,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 188160,
       "name": "AMOUR & SACRIFICE PART.II",
       "url": "https://open.spotify.com/track/6ptAjfB1A5qMT3H0JX8k0o"
@@ -596,6 +596,24 @@
       "duration_ms": 167740,
       "name": "Anh\u00e9donie",
       "url": "https://open.spotify.com/track/3VStsmGNOH9IhNt9a0Kq7u"
+    },
+    {
+      "album": {
+        "name": "Antidote",
+        "url": "https://open.spotify.com/album/3IHQ0ibn3CAF5VxvXuARuU"
+      },
+      "artists": [
+        {
+          "name": "Obcess",
+          "url": "https://open.spotify.com/artist/4Q04Ql9zpWNwJaE0Yto1rr"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 112258,
+      "name": "Antidote",
+      "url": "https://open.spotify.com/track/1M8TobkNwD1aMYCWYuELZq"
     },
     {
       "album": {
@@ -7390,7 +7408,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 192958,
       "name": "La guerre",
       "url": "https://open.spotify.com/track/3PEwWCwgsc3qnYcDgNOuq0"
@@ -8933,6 +8951,24 @@
     },
     {
       "album": {
+        "name": "MEMO 853",
+        "url": "https://open.spotify.com/album/3JC5mDyt6aQdRzqVCq4rry"
+      },
+      "artists": [
+        {
+          "name": "Dioo",
+          "url": "https://open.spotify.com/artist/6n8tHRFjXKVv3b7WmWLr9a"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183842,
+      "name": "MEMO 853",
+      "url": "https://open.spotify.com/track/3l3nJsNxGtmETu8jyWACLb"
+    },
+    {
+      "album": {
         "name": "Menteur (feat. Ronisia)",
         "url": "https://open.spotify.com/album/0XEMqLQn4Egdsh1lZKdpUd"
       },
@@ -9975,6 +10011,28 @@
     },
     {
       "album": {
+        "name": "Nostalgie",
+        "url": "https://open.spotify.com/album/2E6tb0Q74o8290l8E6vjX4"
+      },
+      "artists": [
+        {
+          "name": "Arma Jackson",
+          "url": "https://open.spotify.com/artist/22I8wvU1Zw6EMiOt4W98BN"
+        },
+        {
+          "name": "Tayron Kwidan's",
+          "url": "https://open.spotify.com/artist/1wlqglR1kdPF2T0Rxee11v"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179361,
+      "name": "Nostalgie",
+      "url": "https://open.spotify.com/track/4OL4yypv1wOkTeYwAXG2Jg"
+    },
+    {
+      "album": {
         "name": "NOUS",
         "url": "https://open.spotify.com/album/0AdeOaA497bwfn0PqjoWNT"
       },
@@ -10066,6 +10124,24 @@
       "duration_ms": 125420,
       "name": "Nouvelle B*tch",
       "url": "https://open.spotify.com/track/2cdl0gciaNFSaVS3DiwWdT"
+    },
+    {
+      "album": {
+        "name": "NOUVELLE GADJI",
+        "url": "https://open.spotify.com/album/6gtqPw9RabXQkTdCXuoYt6"
+      },
+      "artists": [
+        {
+          "name": "Still Fresh",
+          "url": "https://open.spotify.com/artist/3AGggQTwJaSofLcpDlYhV4"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174666,
+      "name": "NOUVELLE GADJI",
+      "url": "https://open.spotify.com/track/1VJ1LsugSmNnNN2W6B5lAk"
     },
     {
       "album": {
@@ -10236,6 +10312,28 @@
       "duration_ms": 188000,
       "name": "On m'a d\u00e9j\u00e0",
       "url": "https://open.spotify.com/track/4TCCaDy1XyKLBm6eFXDmrz"
+    },
+    {
+      "album": {
+        "name": "On M'appelle",
+        "url": "https://open.spotify.com/album/0T3PBy3cMtadWT2in0liWV"
+      },
+      "artists": [
+        {
+          "name": "Free-B",
+          "url": "https://open.spotify.com/artist/59smr0LT44HccJ5cgqGaGZ"
+        },
+        {
+          "name": "Merveille",
+          "url": "https://open.spotify.com/artist/6a4YQ8ebVHffAYNkHn9nc8"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172500,
+      "name": "On M'appelle",
+      "url": "https://open.spotify.com/track/2D5fOZIFcCDHJURmvA59wL"
     },
     {
       "album": {
@@ -11476,7 +11574,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 173195,
       "name": "POSITION",
       "url": "https://open.spotify.com/track/03PUBNIQ75G1EoQVWyn2i2"
@@ -12922,7 +13020,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 139428,
       "name": "SENTIMENTS",
       "url": "https://open.spotify.com/track/69c047hFRsd6uFND548cfD"
@@ -13034,7 +13132,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 176252,
       "name": "SEXY DINO",
       "url": "https://open.spotify.com/track/3mDTu0kKfjj72JqboYClnn"
@@ -13980,7 +14078,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 120000,
       "name": "Sweet Flick",
       "url": "https://open.spotify.com/track/5n5oMheJepImS9whrKTbaD"
@@ -15061,6 +15159,24 @@
     },
     {
       "album": {
+        "name": "De retour \u00e0 Konoha",
+        "url": "https://open.spotify.com/album/06EMw6WnmOqIuiFufY7eYg"
+      },
+      "artists": [
+        {
+          "name": "SenSey'",
+          "url": "https://open.spotify.com/artist/23u2dvae3e0f3caJSqdlN5"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 12",
+      "url": "https://open.spotify.com/track/269DbrTGcrViFXKbNw7per"
+    },
+    {
+      "album": {
         "name": "Pi\u00e8ce Ma\u00eetresse",
         "url": "https://open.spotify.com/album/3ZAiBEiCKVYwdeiWHEYIU3"
       },
@@ -15192,6 +15308,24 @@
       "duration_ms": 198773,
       "name": "Un bout de nous",
       "url": "https://open.spotify.com/track/2vn8j2f7rqfaz3myB5j4vp"
+    },
+    {
+      "album": {
+        "name": "UN GO\u00dbT DE RISQUE",
+        "url": "https://open.spotify.com/album/3EMjpKCzZ1dfcU7mjIJCov"
+      },
+      "artists": [
+        {
+          "name": "DAKEEZ",
+          "url": "https://open.spotify.com/artist/63TYAXPLsZ7A3AFeGiGGGu"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 127573,
+      "name": "UN GO\u00dbT DE RISQUE",
+      "url": "https://open.spotify.com/track/3wGqJsb1gbzGFrJsDvIPoC"
     },
     {
       "album": {

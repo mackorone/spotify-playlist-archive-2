@@ -2387,6 +2387,24 @@
     },
     {
       "album": {
+        "name": "Being Dead - Aquarium [OFFICIAL MUSIC VIDEO]",
+        "url": "https://open.spotify.com/album/3KDx51JLjtMhJsdyPmwzRH"
+      },
+      "artists": [
+        {
+          "name": "Being Dead",
+          "url": "https://open.spotify.com/artist/3EFae6NKxawpxdiZDQPqp8"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165900,
+      "name": "Aquarium",
+      "url": "https://open.spotify.com/track/0WLqor3vdz9fDloR46nLB7"
+    },
+    {
+      "album": {
         "name": "Arcade",
         "url": "https://open.spotify.com/album/5SLCLGN4Gq2Jx3R27bz0nL"
       },

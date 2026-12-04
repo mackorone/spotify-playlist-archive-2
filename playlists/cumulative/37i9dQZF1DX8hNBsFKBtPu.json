@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "We got you! Den bedste nye pop er samlet her. Lippe p\u00e5 cover \u2600\ufe0f",
+  "description": "We got you! Den bedste nye pop er samlet her. Blaue Blume p\u00e5 cover \u2600\ufe0f",
   "name": "Ny Pop (3)",
   "tracks": [
     {
@@ -1969,6 +1969,24 @@
     },
     {
       "album": {
+        "name": "Bl\u00e5 bl\u00e5 blomst",
+        "url": "https://open.spotify.com/album/1lFrRXG3pHm4x4Nsaw9y9S"
+      },
+      "artists": [
+        {
+          "name": "Blaue Blume",
+          "url": "https://open.spotify.com/artist/2RMn57qMY0yhUiIYdtUXlh"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 320182,
+      "name": "Bl\u00e5 bl\u00e5 blomst",
+      "url": "https://open.spotify.com/track/4QKT10uBWVaWr9g3B84de4"
+    },
+    {
+      "album": {
         "name": "bl\u00e5 n\u00e6tter",
         "url": "https://open.spotify.com/album/1Rb8lqf2mIY0DyerLKkVhS"
       },
@@ -2502,6 +2520,24 @@
       "duration_ms": 153221,
       "name": "Campingsangen",
       "url": "https://open.spotify.com/track/6ih43fu9hehE11lbYXsRNK"
+    },
+    {
+      "album": {
+        "name": "Can I Learn",
+        "url": "https://open.spotify.com/album/4NXkfAiI0jh1Nx3FEuxar5"
+      },
+      "artists": [
+        {
+          "name": "nikocorlin",
+          "url": "https://open.spotify.com/artist/4eIb8b7I3OGJGnEacJgtXm"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155117,
+      "name": "Can I Learn",
+      "url": "https://open.spotify.com/track/2FN3wL34cNobx3DZjiyDUm"
     },
     {
       "album": {
@@ -3636,6 +3672,32 @@
       "duration_ms": 138332,
       "name": "DEPRESSED",
       "url": "https://open.spotify.com/track/1kO8TSZU0ORR4eJpirLPGW"
+    },
+    {
+      "album": {
+        "name": "H\u00d8JSKOLESANGE 2.0",
+        "url": "https://open.spotify.com/album/6xAu0SlzscexEA5kcWcqU7"
+      },
+      "artists": [
+        {
+          "name": "SIMON SIGER",
+          "url": "https://open.spotify.com/artist/7fQJUNNx565NripOipa8gc"
+        },
+        {
+          "name": "Mumle",
+          "url": "https://open.spotify.com/artist/6xfKNngTw1zxViM96HSTCq"
+        },
+        {
+          "name": "Saveus",
+          "url": "https://open.spotify.com/artist/2rR0cafJvL0JVTC8E2qIqt"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150301,
+      "name": "DER ER ET YNDIGT LAND (feat. Mumle & Saveus)",
+      "url": "https://open.spotify.com/track/3vMdmbXYzYhIYchNpPy2aU"
     },
     {
       "album": {
@@ -6777,6 +6839,28 @@
     },
     {
       "album": {
+        "name": "Ginger",
+        "url": "https://open.spotify.com/album/4FNCOZvUoeKeZdTPHdPXVa"
+      },
+      "artists": [
+        {
+          "name": "Emil Kruse",
+          "url": "https://open.spotify.com/artist/4WnhWF0prnUJ7sHHi5Aoun"
+        },
+        {
+          "name": "OK OK",
+          "url": "https://open.spotify.com/artist/0h4efFgEzH6VH5DP5Yqtqt"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142721,
+      "name": "Ginger",
+      "url": "https://open.spotify.com/track/3Zcf08xO4duBIPUGygaw0S"
+    },
+    {
+      "album": {
         "name": "Girl, so confusing featuring lorde",
         "url": "https://open.spotify.com/album/7mwumbLY3qKZOQRCv0OdyX"
       },
@@ -8725,6 +8809,24 @@
     },
     {
       "album": {
+        "name": "Hvorfor er det ikke mig?",
+        "url": "https://open.spotify.com/album/1mxRkzT75bWbedQYooR5pF"
+      },
+      "artists": [
+        {
+          "name": "Laura Vejlby",
+          "url": "https://open.spotify.com/artist/4V4WZwkKxV8Y2u5GVF3cIJ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170540,
+      "name": "Hvorfor er det ikke mig?",
+      "url": "https://open.spotify.com/track/0csO2ZNdMW64T4dUxBOMMn"
+    },
+    {
+      "album": {
         "name": "Hvorfor skulle jeg vide det?",
         "url": "https://open.spotify.com/album/360MgRzxQLYOT70TgyPyg4"
       },
@@ -9987,6 +10089,24 @@
     },
     {
       "album": {
+        "name": "Jeg vil v\u00e6re der hvor du er",
+        "url": "https://open.spotify.com/album/3hrbbTRX0aSuMIQDJENvBm"
+      },
+      "artists": [
+        {
+          "name": "Cecilie Elise",
+          "url": "https://open.spotify.com/artist/0POO9SvUYRYXGnslLTbLHt"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157500,
+      "name": "Jeg vil v\u00e6re der hvor du er",
+      "url": "https://open.spotify.com/track/6FgYA4B1lWnhAltltvo52B"
+    },
+    {
+      "album": {
         "name": "Jellyfish",
         "url": "https://open.spotify.com/album/2iCLCNU6syUwGxn8wa6VCi"
       },
@@ -10088,7 +10208,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 190476,
       "name": "Just Because (Nine to Six : Original Television Soundtrack)",
       "url": "https://open.spotify.com/track/2Uvz3LstH9r7mlKDU9yZWb"

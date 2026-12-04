@@ -4,7 +4,7 @@
 
 > brutal breakdowns and riffs to amp you up.
 
-413 songs - 1 day 3 hr 27 min
+414 songs - 1 day 3 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -95,7 +95,8 @@
 | [critic](https://open.spotify.com/track/6rXaE630jO1Mzc86aJuUN7) | [thrown](https://open.spotify.com/artist/5eBCPtU2iPbzuMRre9BePt) | [critic](https://open.spotify.com/album/4v8eiMaBeDhakgqoJh92Fm) | 2:26 | 2026-09-25 |  |
 | [Cryin' Like A Bitch!!](https://open.spotify.com/track/4a9i7rCLfPjbS1sNamZeQN) | [Godsmack](https://open.spotify.com/artist/6gZq1Q6bdOxsUPUG1TaFbF) | [The Oracle \(Deluxe Edition\)](https://open.spotify.com/album/6yOWKkrlpmUWOC5yndULeq) | 3:21 | 2021-12-17 |  |
 | [Curse of Darkness](https://open.spotify.com/track/3LUFvlVXNOm2CAmVF11Xbl) | [DragonForce](https://open.spotify.com/artist/2pH3wEn4eYlMMIIQyKPbVR) | [Reaching into Infinity](https://open.spotify.com/album/5lW7oJLGH5ggUyqJEBXu59) | 5:35 | 2021-12-17 | 2022-07-21 |
-| [CUT\_it](https://open.spotify.com/track/20UAoMZQ3XFRrc1U7eGDgB) | [Northlane](https://open.spotify.com/artist/3qyg72RGnGdF521zMU02u9) | [CUT\_it](https://open.spotify.com/album/3wnXc6Rid7z6wGO0XYeVAz) | 3:14 | 2026-09-25 |  |
+| [CUT\_it](https://open.spotify.com/track/20UAoMZQ3XFRrc1U7eGDgB) | [Northlane](https://open.spotify.com/artist/3qyg72RGnGdF521zMU02u9) | [CUT\_it](https://open.spotify.com/album/3wnXc6Rid7z6wGO0XYeVAz) | 3:14 | 2026-09-25 | 2026-12-03 |
+| [CUT\_it](https://open.spotify.com/track/4txLGqug2l5NFyj93UmnYH) | [Northlane](https://open.spotify.com/artist/3qyg72RGnGdF521zMU02u9) | [Anemoia](https://open.spotify.com/album/7yMWsbfHNltTLoasYCbXBw) | 3:14 | 2026-11-30 |  |
 | [Cycle Of Hurting](https://open.spotify.com/track/4xLGcvIrAtVaN8FYhd6poT) | [Staind](https://open.spotify.com/artist/5KDIH2gF0VpelTqyQS7udb) | [Cycle Of Hurting](https://open.spotify.com/album/2VpUANQDj0xi2A57MejBzy) | 3:49 | 2023-09-12 | 2023-09-29 |
 | [Dance!](https://open.spotify.com/track/70GR0y0UQoWDOzApauQqpN) | [Attack Attack!](https://open.spotify.com/artist/1FcRUsTmnEQfVCH5OIKSpb), [Will Ramos](https://open.spotify.com/artist/0LQyNolD82BRJeXoEr4bwa) | [Dance!](https://open.spotify.com/album/4SDP4cjecVJyK4Y7dJSRHL) | 3:06 | 2025-05-09 | 2026-09-26 |
 | [Dark Void](https://open.spotify.com/track/5qI0O2liRuEC6Mnv8BKl0S) | [Asking Alexandria](https://open.spotify.com/artist/1caBfBEapzw8z2Qz9q0OaQ) | [Dark Void](https://open.spotify.com/album/78j5yRbo6TI6xpPJoRjSWH) | 3:52 | 2023-06-22 | 2026-11-30 |

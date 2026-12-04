@@ -3544,7 +3544,7 @@
       ],
       "date_added": "2022-09-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 124273,
       "name": "BAGIRA",
       "url": "https://open.spotify.com/track/18DVypBkvcJtVFzQr5Ly7J"
@@ -4644,7 +4644,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 161219,
       "name": "Blood In Your Eyes (from GTAVI: The Album)",
       "url": "https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj"
@@ -5216,7 +5216,7 @@
       ],
       "date_added": "2026-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 171692,
       "name": "BOSZORK\u00c1NY",
       "url": "https://open.spotify.com/track/6QDyDA2a5ZhjTEZ61XQics"
@@ -9840,7 +9840,7 @@
       ],
       "date_added": "2026-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 180000,
       "name": "EGYED\u00dcL",
       "url": "https://open.spotify.com/track/0MshmUV7K4soF2IIfVegqn"
@@ -10634,7 +10634,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 197538,
       "name": "Estelente",
       "url": "https://open.spotify.com/track/3vATKG0ju6znf3IchoY3aQ"
@@ -13812,7 +13812,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 145653,
       "name": "Ha valami b\u00e1nt",
       "url": "https://open.spotify.com/track/6xGC6iuuoAfGbBf5qx8Fjd"
@@ -14874,7 +14874,7 @@
       ],
       "date_added": "2025-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 121526,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
@@ -17468,7 +17468,7 @@
       ],
       "date_added": "2026-02-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 150725,
       "name": "J\u00f3l leszek \u00fajra",
       "url": "https://open.spotify.com/track/3g5hOdWycmk8C49MXdfAGo"
@@ -17836,7 +17836,7 @@
       ],
       "date_added": "2026-04-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-21",
+      "date_removed": null,
       "duration_ms": 197025,
       "name": "Kell egy p\u00e1r nap",
       "url": "https://open.spotify.com/track/3mt6G4z1RwWMIbmzWi7gPC"
@@ -27034,7 +27034,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-25",
+      "date_removed": null,
       "duration_ms": 154666,
       "name": "PONT J\u00d3",
       "url": "https://open.spotify.com/track/7K7nE6SeqGPcYpQ6Z1M6qx"
@@ -27056,6 +27056,24 @@
       "duration_ms": 130742,
       "name": "Pont \u00e9n",
       "url": "https://open.spotify.com/track/0YrojVR0LLrXAQQu8o6GuE"
+    },
+    {
+      "album": {
+        "name": "gy\u00f3gy\u00edt\u00f3 frekvenci\u00e1k",
+        "url": "https://open.spotify.com/album/6gkKqaV7xx606MJbzt4rDG"
+      },
+      "artists": [
+        {
+          "name": "gyuris",
+          "url": "https://open.spotify.com/artist/19w3KViMCX0eq1UjNic2W9"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167244,
+      "name": "ponyvareg\u00e9ny",
+      "url": "https://open.spotify.com/track/6DrfQHh6q7ugiGeE6DSN5E"
     },
     {
       "album": {
@@ -32866,7 +32884,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 163905,
       "name": "SZEXI BB - Bruno",
       "url": "https://open.spotify.com/track/5LFEksBRiR2Nyyr7NSteyl"
@@ -36710,7 +36728,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 162555,
       "name": "UTCA",
       "url": "https://open.spotify.com/track/1HKO552g5ZkCXubx3i3MwW"
@@ -39854,7 +39872,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 149685,
       "name": "ZSIGULI",
       "url": "https://open.spotify.com/track/2OQgnH5DucpjpNYWesOAAc"

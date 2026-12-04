@@ -702,7 +702,7 @@
       ],
       "date_added": "2021-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 165493,
       "name": "Christmas Gift (feat. Ashley Alisha & Sonny Zero)",
       "url": "https://open.spotify.com/track/3c1Dp25RwHWmTuqx5jHMW4"
@@ -764,7 +764,7 @@
       ],
       "date_added": "2025-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 206520,
       "name": "Christmas is Coming (feat. Kelsey Kuan & prettyhappy)",
       "url": "https://open.spotify.com/track/2CiRzMXe6uk1RmDHLADsOx"
@@ -2745,6 +2745,24 @@
     },
     {
       "album": {
+        "name": "All I Want Is Christmas",
+        "url": "https://open.spotify.com/album/2X3mTdn3nwWGHZmdSKhDaf"
+      },
+      "artists": [
+        {
+          "name": "Jukjae",
+          "url": "https://open.spotify.com/artist/7bWYN0sHvyH7yv1uefX07U"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234421,
+      "name": "Merry Messy Christmas (with SUNMI)",
+      "url": "https://open.spotify.com/track/7jylDQsPVI9ZrTausfLkeu"
+    },
+    {
+      "album": {
         "name": "Lonely",
         "url": "https://open.spotify.com/album/08HS95j5F5FTAVBBFXZ603"
       },
@@ -3088,6 +3106,24 @@
       "duration_ms": 216776,
       "name": "My Winter Wonderland",
       "url": "https://open.spotify.com/track/078ruO4bb8PNlWo5BAwTZv"
+    },
+    {
+      "album": {
+        "name": "My Wish",
+        "url": "https://open.spotify.com/album/0tIeLjFQLgpqM7pF51mdV5"
+      },
+      "artists": [
+        {
+          "name": "D.O.",
+          "url": "https://open.spotify.com/artist/2CQZr2RPZmrcvDnaod1ldC"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203000,
+      "name": "My Wish",
+      "url": "https://open.spotify.com/track/4LgK2koJ7xIcYuldfCRm9t"
     },
     {
       "album": {

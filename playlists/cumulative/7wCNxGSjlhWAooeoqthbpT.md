@@ -1,10 +1,10 @@
 [pretty](/playlists/pretty/7wCNxGSjlhWAooeoqthbpT.md) - cumulative - [plain](/playlists/plain/7wCNxGSjlhWAooeoqthbpT) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/7wCNxGSjlhWAooeoqthbpT)
 
-### [EPIC VIBES](https://open.spotify.com/playlist/7wCNxGSjlhWAooeoqthbpT)
+### [ E \- LIST](https://open.spotify.com/playlist/7wCNxGSjlhWAooeoqthbpT)
 
-> Vibe out with Epic Records cover: Molly Santana
+> Vibe out with Epic's latest releases here on the &quot;E\-LIST&quot; cover: Molly Santana
 
-316 songs - 15 hr 55 min
+317 songs - 15 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -41,6 +41,7 @@
 | [Been Thinking](https://open.spotify.com/track/2TDovGBTIpZ6zXKeyhsFzz) | [Tyla](https://open.spotify.com/artist/3SozjO3Lat463tQICI9LcE) | [Been Thinking](https://open.spotify.com/album/3GkG4c6zjKYvyiJA52q0Dn) | 3:07 | 2023-01-27 | 2024-01-10 |
 | [Better Than Yours \(feat\. Youngboy Never Broke Again\)](https://open.spotify.com/track/1adJw30WgMgM3EHs21D3U9) | [Coi Leray](https://open.spotify.com/artist/6AMd49uBDJfhf30Ak2QR5s), [YoungBoy Never Broke Again](https://open.spotify.com/artist/7wlFDEWiM5OoIAt8RSli8b) | [Outside](https://open.spotify.com/album/5zl5XG90weUWtbROL75GCT) | 2:40 | 2026-09-30 |  |
 | [Big Payment](https://open.spotify.com/track/55ZFgWnBbvzPQNwlIczIx0) | [AAP Deno](https://open.spotify.com/artist/52f48nUbzOy6buKHxUZP2G) | [Big Payment](https://open.spotify.com/album/0HWRp4KD4U8k3C6p8E0edk) | 2:21 | 2022-12-02 | 2023-06-10 |
+| [Black Bandana](https://open.spotify.com/track/655CvpZ5IlPksoSNS6V4qq) | [Molly Santana](https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU), [Che](https://open.spotify.com/artist/5A7T1LAGJg5NXySBoIKUmF) | [Black Punk](https://open.spotify.com/album/2MsrhQ8K9Qc2l8AeSnAOJT) | 2:38 | 2026-12-03 |  |
 | [Blessings \(feat\. Chronixx\)](https://open.spotify.com/track/0VoCmyKz6GRRl6AuT7if6t) | [Young T & Bugsey](https://open.spotify.com/artist/6M6XXCcO5gI68XpIlrUL3Z), [Chronixx](https://open.spotify.com/artist/2oZcMYiKpjaA2Et5mU3RPP) | [Blessings \(feat\. Chronixx\)](https://open.spotify.com/album/59eVgCnvJgjlEX4vLiOSHm) | 3:44 | 2022-01-07 | 2022-07-09 |
 | [Blick \(feat\. NLE Choppa\) \- Remix](https://open.spotify.com/track/6W5l0WMb1BTvUsYmVfywco) | [ScarLip](https://open.spotify.com/artist/0XSAX3u9L4gKXmbhSwPnIJ), [NLE Choppa](https://open.spotify.com/artist/0ErzCpIMyLcjPiwT4elrtZ) | [Blick \(feat\. NLE Choppa\) \[Remix\]](https://open.spotify.com/album/4luQV28tZT0RsxoXgboGnc) | 3:08 | 2024-01-09 | 2026-11-07 |
 | [Bradley Beal](https://open.spotify.com/track/0Nc9IKSP3I0e8NWuqJetKc) | [ADÉ](https://open.spotify.com/artist/5pDY9dgZO8O1yNZDARb62q), [GuiltyBeatz](https://open.spotify.com/artist/5DCdWXQ0QHQYlok4KK97em) | [Bradley Beal](https://open.spotify.com/album/7gkje8lNZkA2Jaa30SYrPb) | 3:00 | 2021-09-10 | 2022-07-16 |

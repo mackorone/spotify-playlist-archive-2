@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 
 > The best new rock & alternative tracks every week\. Cover: Chiodos
 
-[Spotify](https://open.spotify.com/user/spotify) - 959,684 likes - 288 songs - 16 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 959,662 likes - 288 songs - 16 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -161,7 +161,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 | 151 | [handshakes](https://open.spotify.com/track/3JfYJe9NboPG532ML96vhg) | [bugsy](https://open.spotify.com/artist/550HK4Z4yrcThhCm0An7NZ) | [I Become Lake Water](https://open.spotify.com/album/0ynWuHzRsHXBiC46MVhjZG) | 2:24 |
 | 152 | [Warm](https://open.spotify.com/track/24hSAnduGNCgoBrGd871xB) | [Teenage Priest](https://open.spotify.com/artist/4BzY7yI5iqNP7OmEtO0a34), [Pool Girl](https://open.spotify.com/artist/7t7suXYznGBtoP2uCT0Wv2) | [Warm](https://open.spotify.com/album/71VitLTI1WaIHdXQmhS6gZ) | 2:07 |
 | 153 | [Feed Me](https://open.spotify.com/track/7lWH4HAUV9O7IdSPppswqy) | [Sludge Mother](https://open.spotify.com/artist/4z2Ca5a6IR3ZLMEgMVRTjH) | [Feed Me](https://open.spotify.com/album/04sBkvY4MvsNtHDwfreJil) | 2:37 |
-| 154 | [Double Barrel](https://open.spotify.com/track/6YgaAuoTelKG2IzFrY6Qn1) | [Rapture](https://open.spotify.com/artist/4djYxsoHH99VaAENYWIboT) | [Your Own Death](https://open.spotify.com/album/5VzrSvLfOxNcymeaqPlJkq) | 2:35 |
+| 154 | [Double Barrel](https://open.spotify.com/track/6YgaAuoTelKG2IzFrY6Qn1) | [Rapture KS](https://open.spotify.com/artist/4djYxsoHH99VaAENYWIboT) | [Your Own Death](https://open.spotify.com/album/5VzrSvLfOxNcymeaqPlJkq) | 2:35 |
 | 155 | [SPIDER](https://open.spotify.com/track/6WqcZe2i6KQQNYGvf5jmTV) | [Liily](https://open.spotify.com/artist/2asx6eXv9qzj5rA0ESrdO3) | [WAX](https://open.spotify.com/album/37Wi06BEEb2kzol34pHcQY) | 3:57 |
 | 156 | [i want 2](https://open.spotify.com/track/7kzhuIArFYBZqHv2yy5aHA) | [Babe Dylan](https://open.spotify.com/artist/0xd16ai4mtpBCnoaAHCw1a) | [i want 2](https://open.spotify.com/album/45fp1rYGmyf9VLFewyUCp4) | 2:51 |
 | 157 | [Water for Nothing](https://open.spotify.com/track/2QxODPfzF1MM3NW7R0MAWQ) | [Glom](https://open.spotify.com/artist/0OY528sf5HGsPB2xi8BJ4H) | [Water for Nothing](https://open.spotify.com/album/6jxwsvbgJYctMwM5FxhRlo) | 2:55 |

@@ -5300,7 +5300,7 @@
       ],
       "date_added": "2025-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 146750,
       "name": "Baqueado - Ao Vivo",
       "url": "https://open.spotify.com/track/25CffgwZg6vlUdCsHJijZo"
@@ -9760,7 +9760,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 174418,
       "name": "Cuidar de Mim - Ao Vivo",
       "url": "https://open.spotify.com/track/56frtLalKaEVLqIIfqrurh"
@@ -18606,6 +18606,28 @@
       "duration_ms": 280615,
       "name": "Hoje Tem, Hoje Tem",
       "url": "https://open.spotify.com/track/3mfJvLwi1VocsfO2VUXuHO"
+    },
+    {
+      "album": {
+        "name": "HOLLYWOOD (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2POFYuZfHSQTM3jnc5Ah40"
+      },
+      "artists": [
+        {
+          "name": "Luan Pereira",
+          "url": "https://open.spotify.com/artist/5kVgcCdPbeUwxBqWxi2Ktl"
+        },
+        {
+          "name": "Heitor Santos",
+          "url": "https://open.spotify.com/artist/2FQg4JX9rAIDnakUJb8hgj"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153845,
+      "name": "HOLLYWOOD - Ao Vivo",
+      "url": "https://open.spotify.com/track/7njCuCakgsWwPr15pdT1Ir"
     },
     {
       "album": {
@@ -34384,6 +34406,10 @@
         {
           "name": "Ana Liz",
           "url": "https://open.spotify.com/artist/3IGD9W9i4JwkWkGSRH6tND"
+        },
+        {
+          "name": "Camila Miranda",
+          "url": "https://open.spotify.com/artist/1n4E2Ua058VwEmX9oC4B7Y"
         }
       ],
       "date_added": "2026-12-02",
@@ -34494,6 +34520,10 @@
         {
           "name": "Sofia Reis",
           "url": "https://open.spotify.com/artist/1LkRepfjV4zoEgl8IopZtX"
+        },
+        {
+          "name": "Camila Miranda",
+          "url": "https://open.spotify.com/artist/1n4E2Ua058VwEmX9oC4B7Y"
         }
       ],
       "date_added": "2026-11-29",
@@ -35722,7 +35752,7 @@
       ],
       "date_added": "2026-08-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-30",
+      "date_removed": null,
       "duration_ms": 174794,
       "name": "Saudade Estranha - Du Nada - Ao Vivo",
       "url": "https://open.spotify.com/track/2YwupCiayMlumvtFwToiVG"

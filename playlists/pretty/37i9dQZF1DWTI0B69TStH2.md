@@ -1,10 +1,10 @@
 pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTI0B69TStH2.md) - [plain](/playlists/plain/37i9dQZF1DWTI0B69TStH2) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DWTI0B69TStH2)
 
-### [Best of Fresh Finds Polska 2026](https://open.spotify.com/playlist/37i9dQZF1DWTI0B69TStH2)
+### [Fresh Finds Polska Best of 2026](https://open.spotify.com/playlist/37i9dQZF1DWTI0B69TStH2)
 
 > Najlepsze utwory Fresh Finds Polska w 2026 według naszej redakcji\. Cover: Natalia Marczuk
 
-[Spotify](https://open.spotify.com/user/spotify) - 32,156 likes - 75 songs - 4 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 32,169 likes - 75 songs - 4 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTI0B69TStH2.md) - [plain]
 | 74 | [Miliony monet](https://open.spotify.com/track/6sBGJxNbGz52xKnLj1uELI) | [Kuba Kamik](https://open.spotify.com/artist/4D2PCg640w5R8SGfAlO2ZR) | [Greatest Hits: Side A+B](https://open.spotify.com/album/4Ljb1dccvl4r71qM0JzCze) | 2:01 |
 | 75 | [muszę trochę się rozpaść](https://open.spotify.com/track/1XJCkfXkcALBRQAzODt1Ku) | [misia horbatowska](https://open.spotify.com/artist/0AnhClvd0lTTUibEslLMAI) | [muszę trochę się rozpaść](https://open.spotify.com/album/2bSS4iqAio3vmeQboU2Frr) | 3:21 |
 
-Snapshot ID: `AAAAANeqVfV1aV/dpGaUsbkCNT+4gsOG`
+Snapshot ID: `AAAAAAOuTP/EgG1FjQYE3NhIGppMEbVV`

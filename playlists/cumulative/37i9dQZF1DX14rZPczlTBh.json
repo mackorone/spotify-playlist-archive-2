@@ -24,7 +24,7 @@
       ],
       "date_added": "2026-01-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-24",
+      "date_removed": null,
       "duration_ms": 47741,
       "name": "23 Theme (From \"AA23\")",
       "url": "https://open.spotify.com/track/3Zfq0a19kF3wGMmqxolt3d"
@@ -86,7 +86,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-03",
+      "date_removed": null,
       "duration_ms": 189880,
       "name": "Agni Skalana",
       "url": "https://open.spotify.com/track/547drAxnHv6qRwvJMceREO"
@@ -104,7 +104,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2025-02-04",
+      "date_removed": null,
       "duration_ms": 61357,
       "name": "Ala Vaikunthapurramuloo Theme",
       "url": "https://open.spotify.com/track/5auPwTDLSnm5syWYDQ0f1a"
@@ -276,7 +276,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-25",
+      "date_removed": null,
       "duration_ms": 139000,
       "name": "Arjun & Nani\u2019s Theme",
       "url": "https://open.spotify.com/track/3AxmlfbUYBjL2N7BRAAY8l"
@@ -294,7 +294,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-18",
+      "date_removed": null,
       "duration_ms": 137753,
       "name": "Badrenath Theme",
       "url": "https://open.spotify.com/track/2Fh0F8p45Ef4FNvZTWEGNj"
@@ -382,7 +382,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2025-05-28",
+      "date_removed": null,
       "duration_ms": 288376,
       "name": "Bhaagamathie Theme Song",
       "url": "https://open.spotify.com/track/70aOLJxqeaGqSAM2QcyHr5"
@@ -446,7 +446,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-07",
+      "date_removed": null,
       "duration_ms": 242478,
       "name": "Bheemla Back On Duty",
       "url": "https://open.spotify.com/track/5WCPHz4v4tbjTZn0PiEUmR"
@@ -744,7 +744,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-19",
+      "date_removed": null,
       "duration_ms": 167240,
       "name": "Businessman Theme",
       "url": "https://open.spotify.com/track/7CDtNYmYLreTJB3NCQOOz6"
@@ -926,7 +926,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-02-10",
+      "date_removed": null,
       "duration_ms": 113506,
       "name": "CMGR Theme",
       "url": "https://open.spotify.com/track/32pkOK9wETE4BwlGTRmeeL"
@@ -1326,7 +1326,7 @@
       ],
       "date_added": "2024-11-12",
       "date_added_asterisk": false,
-      "date_removed": "2025-10-26",
+      "date_removed": null,
       "duration_ms": 98698,
       "name": "Game Changer Teaser Theme (From \"Game Changer\") (Telugu)",
       "url": "https://open.spotify.com/track/0PvmPyJUbKxIqCkHF6KhTO"
@@ -1344,7 +1344,7 @@
       ],
       "date_added": "2025-01-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-09",
+      "date_removed": null,
       "duration_ms": 43889,
       "name": "Ghaati Theme",
       "url": "https://open.spotify.com/track/0Gv0dkofefppyS3PQSDOyR"
@@ -1480,7 +1480,7 @@
       ],
       "date_added": "2024-09-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-15",
+      "date_removed": null,
       "duration_ms": 68402,
       "name": "Hero Entry",
       "url": "https://open.spotify.com/track/4sKe2yK6ceIhoBYRdr8BLY"
@@ -1498,7 +1498,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-21",
+      "date_removed": null,
       "duration_ms": 236000,
       "name": "Hero Intro",
       "url": "https://open.spotify.com/track/65OIg0LBpcYxyOCFs5Eknd"
@@ -1713,6 +1713,28 @@
     },
     {
       "album": {
+        "name": "King Of Chaos (From \"Dada\")",
+        "url": "https://open.spotify.com/album/2KFBm7MajFPmVWdNapC1ux"
+      },
+      "artists": [
+        {
+          "name": "Thaman S",
+          "url": "https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN"
+        },
+        {
+          "name": "Adviteeya Vojjala",
+          "url": "https://open.spotify.com/artist/09J325BgRreHJKVVVAECLx"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140965,
+      "name": "King Of Chaos - From \"Dada\"",
+      "url": "https://open.spotify.com/track/3JzFWXn2osCsQv9ZpniwST"
+    },
+    {
+      "album": {
         "name": "King Of The Crowd 'Title Song' (From \"Ramarao On Duty\")",
         "url": "https://open.spotify.com/album/37hM9dL91U4SDRksCn7kHJ"
       },
@@ -1808,7 +1830,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-01",
+      "date_removed": null,
       "duration_ms": 204320,
       "name": "Leader Instrumental",
       "url": "https://open.spotify.com/track/4Ts5DWlmFI8DL8bqAY9RwN"
@@ -1870,7 +1892,7 @@
       ],
       "date_added": "2026-05-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 47541,
       "name": "Love Unfolds",
       "url": "https://open.spotify.com/track/00Lr28wIf0sHcmoCmP8brr"
@@ -2104,7 +2126,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-12",
+      "date_removed": null,
       "duration_ms": 76226,
       "name": "Mirapakai",
       "url": "https://open.spotify.com/track/5XzWkd0hxTesChmAs2o00G"
@@ -2188,7 +2210,7 @@
       ],
       "date_added": "2026-01-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-28",
+      "date_removed": null,
       "duration_ms": 82064,
       "name": "Mysaa First Glimpse",
       "url": "https://open.spotify.com/track/15r90H77e3GKztWk306F3m"
@@ -2754,7 +2776,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-05-13",
+      "date_removed": null,
       "duration_ms": 81000,
       "name": "Rise of Karthikeya",
       "url": "https://open.spotify.com/track/2tdFX0TdftpyaixQ2OJPvE"
@@ -3018,7 +3040,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-15",
+      "date_removed": null,
       "duration_ms": 149628,
       "name": "Shock Theme",
       "url": "https://open.spotify.com/track/08VzrRcQmO0qM8oWni6iag"
@@ -3098,7 +3120,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2025-11-12",
+      "date_removed": null,
       "duration_ms": 54334,
       "name": "Skanda Teaser Theme",
       "url": "https://open.spotify.com/track/0cbIbniZF1FGevzRyn7HW7"
@@ -3156,7 +3178,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2025-11-05",
+      "date_removed": null,
       "duration_ms": 164777,
       "name": "Stranger in Black - Theme Song",
       "url": "https://open.spotify.com/track/0PIRM1sf42d0BvnMIQuaKx"
@@ -3174,7 +3196,7 @@
       ],
       "date_added": "2024-09-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 82036,
       "name": "Surya's Saturday",
       "url": "https://open.spotify.com/track/1yPKhZYC785EHBuqddCg18"
@@ -3312,7 +3334,7 @@
       ],
       "date_added": "2025-02-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-19",
+      "date_removed": null,
       "duration_ms": 82785,
       "name": "The Raid",
       "url": "https://open.spotify.com/track/4rXh49XtpUTwQtKaWy9x1o"
@@ -3388,7 +3410,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-11",
+      "date_removed": null,
       "duration_ms": 137118,
       "name": "Theme Of Gharshana",
       "url": "https://open.spotify.com/track/4uGnRhL3ZKDyTmLaDD0kMP"
@@ -3482,7 +3504,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-07",
+      "date_removed": null,
       "duration_ms": 172000,
       "name": "Train Station Scene",
       "url": "https://open.spotify.com/track/5HhXKkr32mR7zWqSDlajGy"
@@ -3522,7 +3544,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": "2025-05-28",
+      "date_removed": null,
       "duration_ms": 80091,
       "name": "Vaasu - Stick Dance Bit",
       "url": "https://open.spotify.com/track/3zFhY37Mhyy0Qc4NY13mmA"

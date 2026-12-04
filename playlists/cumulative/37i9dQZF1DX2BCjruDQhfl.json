@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-07-20",
-  "description": "Tracks voor de juiste vibe. Cover: Idaly & CHO",
+  "description": "Tracks voor de juiste vibe. Cover: F3miii",
   "name": "Vibes",
   "tracks": [
     {
@@ -144,7 +144,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 184000,
       "name": "2am in toronto",
       "url": "https://open.spotify.com/track/6Y4gGndf0AXpLGXi1P0HTE"
@@ -1738,7 +1738,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 120000,
       "name": "CC",
       "url": "https://open.spotify.com/track/7oDTTCgG3SUhb1fhRftN4Q"
@@ -1972,6 +1972,24 @@
       "duration_ms": 205161,
       "name": "Combinatie",
       "url": "https://open.spotify.com/track/1gbc2lBN65iPiXTATrs5YQ"
+    },
+    {
+      "album": {
+        "name": "Come My Way",
+        "url": "https://open.spotify.com/album/4UiQoIU2GB5RptD6HjJHA5"
+      },
+      "artists": [
+        {
+          "name": "Rocher",
+          "url": "https://open.spotify.com/artist/2gVPi9fTLuumDLlkRn2G5j"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120454,
+      "name": "Come My Way",
+      "url": "https://open.spotify.com/track/67l21XdKkQNgK5XrnUsTkq"
     },
     {
       "album": {
@@ -3414,7 +3432,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 124029,
       "name": "Golven",
       "url": "https://open.spotify.com/track/2QnnN5e1gKC8bu0MWp0vQL"
@@ -3820,6 +3838,28 @@
       "duration_ms": 127653,
       "name": "Hoe Vaak",
       "url": "https://open.spotify.com/track/086iE611jmCDai0oWfWR8C"
+    },
+    {
+      "album": {
+        "name": "hoe vaak nog?",
+        "url": "https://open.spotify.com/album/1Rqkv5eqr3CcMgpUpbA5kd"
+      },
+      "artists": [
+        {
+          "name": "Shanee",
+          "url": "https://open.spotify.com/artist/5HU2bzuycGkCc5CNvwm8wV"
+        },
+        {
+          "name": "Eves Laurent",
+          "url": "https://open.spotify.com/artist/5QWQYxfuoNq7iJBlbIAYRS"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176000,
+      "name": "hoe vaak nog?",
+      "url": "https://open.spotify.com/track/7FOAgVJtq3tzvDur6Upcqt"
     },
     {
       "album": {
@@ -4704,7 +4744,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 127289,
       "name": "l i f e o f t h e p a r t y",
       "url": "https://open.spotify.com/track/0ylXkg7shq3ATRYkxwAzVH"
@@ -5867,6 +5907,24 @@
     },
     {
       "album": {
+        "name": "Cupido Me",
+        "url": "https://open.spotify.com/album/13YfAW7jZrPW4TjqD9fGiW"
+      },
+      "artists": [
+        {
+          "name": "Nyarko",
+          "url": "https://open.spotify.com/artist/72s7X3AeRHBhWdziRzAZFM"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201000,
+      "name": "Mr Money",
+      "url": "https://open.spotify.com/track/0gbpGDB0vKEpHGKmHASwLv"
+    },
+    {
+      "album": {
         "name": "MUTT (CB REMIX)",
         "url": "https://open.spotify.com/album/3aWAm4NZkp9kxSqOZ51h5s"
       },
@@ -6024,7 +6082,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 139812,
       "name": "nari",
       "url": "https://open.spotify.com/track/4t8pC46YO3f9mP8PMhHsJw"
@@ -9841,6 +9899,24 @@
     },
     {
       "album": {
+        "name": "WHAT I DO",
+        "url": "https://open.spotify.com/album/7mdKikROwLh4DrZz0DAn6B"
+      },
+      "artists": [
+        {
+          "name": "F3miii",
+          "url": "https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "WHAT I DO",
+      "url": "https://open.spotify.com/track/3m6Jmlj2z9LUKaloDv8vrT"
+    },
+    {
+      "album": {
         "name": "What You Like",
         "url": "https://open.spotify.com/album/214fxxQheYugUjBlc4DkOZ"
       },
@@ -9976,6 +10052,28 @@
       "duration_ms": 189805,
       "name": "Whine It Up",
       "url": "https://open.spotify.com/track/6YlcxKcCplZTr80U5s2SB2"
+    },
+    {
+      "album": {
+        "name": "Whiskey",
+        "url": "https://open.spotify.com/album/2BnIG9ZtR8aB4kbPZAITOk"
+      },
+      "artists": [
+        {
+          "name": "Darkoo",
+          "url": "https://open.spotify.com/artist/4QSTyDpxsKmv3UfavVUImR"
+        },
+        {
+          "name": "FOLA",
+          "url": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173155,
+      "name": "Whiskey",
+      "url": "https://open.spotify.com/track/02738G92Zhe8W7iCVxyVgY"
     },
     {
       "album": {

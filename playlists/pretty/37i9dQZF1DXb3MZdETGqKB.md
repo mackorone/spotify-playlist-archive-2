@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb3MZdETGqKB.md) - [plain]
 
 > All new, all blues\. Cover: Sonny Gullage
 
-[Spotify](https://open.spotify.com/user/spotify) - 159,837 likes - 100 songs - 5 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 159,841 likes - 100 songs - 5 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb3MZdETGqKB.md) - [plain]
 | 12 | [Naked In The Jungle](https://open.spotify.com/track/1O5x5VyiR3eWMnTPPJnFEJ) | [ZZ Ward](https://open.spotify.com/artist/7aJSIsbI5wV8aFi2kkFfPi) | [Naked In The Jungle](https://open.spotify.com/album/7rGhM1ak9y2bbqG66WxX5c) | 3:14 |
 | 13 | [Alone](https://open.spotify.com/track/3LGHAzSDMm9KDxSrJlWIqV) | [Jackie Venson](https://open.spotify.com/artist/2HlgRiOR33BVVE9hdEftxg) | [The Love Anthology](https://open.spotify.com/album/1Przkz0IqwGmtFQ4Va2wxM) | 3:45 |
 | 14 | [Risk Everythang](https://open.spotify.com/track/35BWdWmb60A8Ng3B8QhfkT) | [Davis Chris](https://open.spotify.com/artist/22pJFdsUssxfZ6RB6NPztj) | [Risk Everythang](https://open.spotify.com/album/1vjYtX0meIbFdnFdcwvouZ) | 2:12 |
-| 15 | [Love Is A Fight](https://open.spotify.com/track/5HUl558IsVPiihUQ6jMNoh) | [Cochren & Co.](https://open.spotify.com/artist/50hkKRxo0g8Ck4JqlwoJr4) | [Love Is A Fight](https://open.spotify.com/album/5ZhvK1Ms5736iNs8cC9Sga) | 3:33 |
+| 15 | [Love Is A Fight](https://open.spotify.com/track/5HUl558IsVPiihUQ6jMNoh) | [Cochren & Co.](https://open.spotify.com/artist/50hkKRxo0g8Ck4JqlwoJr4) | [Love Is A Fight](https://open.spotify.com/album/5ZhvK1Ms5736iNs8cC9Sga) | 3:34 |
 | 16 | [Count On Me \- Edit](https://open.spotify.com/track/3UhOT6UdA5ioHmpwCYDwzx) | [Toby Lee](https://open.spotify.com/artist/059zYnVrxnkUTiNIrHHYyz) | [Count On Me](https://open.spotify.com/album/5hlNOvF2Fn1Xn3mygRwjGa) | 3:17 |
 | 17 | [Changing Suits](https://open.spotify.com/track/5UG0YMXwPnszPDDW4DXtPB) | [Jax Hollow](https://open.spotify.com/artist/25MQQTJdMDKnJoGMyOdHYB) | [Come Up Kid](https://open.spotify.com/album/1OOYRUliVouUyeqTDjTNB9) | 3:57 |
 | 18 | [Gossip](https://open.spotify.com/track/65XSifoolPRjDZAQQnwJOa) | [Steven Rodriguez](https://open.spotify.com/artist/2a84LFOuPFQX3qGB26eu9O) | [Gossip](https://open.spotify.com/album/0lafTsLHcigE5J0EMO9HKx) | 3:10 |

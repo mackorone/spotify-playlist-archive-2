@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-04-20",
-  "description": "The world's biggest Drum 'n' Bass playlist! Cover: Emily Makis",
+  "description": "The world's biggest Drum 'n' Bass playlist! Cover: Grafix",
   "name": "Massive Drum & Bass",
   "tracks": [
     {
@@ -4006,7 +4006,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 223664,
       "name": "Buss One",
       "url": "https://open.spotify.com/track/35KkOvwhqhdnKfYXQq52aw"
@@ -8244,6 +8244,28 @@
       "duration_ms": 160701,
       "name": "Facile",
       "url": "https://open.spotify.com/track/03zrWyC3lrmkoMyCOLK2hr"
+    },
+    {
+      "album": {
+        "name": "Fade Away",
+        "url": "https://open.spotify.com/album/0XsA3F3i3HgqSIyjV9kgHo"
+      },
+      "artists": [
+        {
+          "name": "Brookes Brothers",
+          "url": "https://open.spotify.com/artist/2FPeVdIIXD9Wb9Kbn1Hyz6"
+        },
+        {
+          "name": "Josie Man",
+          "url": "https://open.spotify.com/artist/1bkxOwOWP9R4SzB6poMhtQ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179912,
+      "name": "Fade Away",
+      "url": "https://open.spotify.com/track/5QK5Ub0jC8Mth2ABZSC7tg"
     },
     {
       "album": {
@@ -13251,6 +13273,28 @@
     },
     {
       "album": {
+        "name": "In On It",
+        "url": "https://open.spotify.com/album/1FOm4jJ5JmMEEcoqzjOhIR"
+      },
+      "artists": [
+        {
+          "name": "Tim Reaper",
+          "url": "https://open.spotify.com/artist/03KZUWKQujlCcgEdcrkvWd"
+        },
+        {
+          "name": "Harmony",
+          "url": "https://open.spotify.com/artist/16gfjjn0IbPiW4oVu9iNA4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 311500,
+      "name": "In On It",
+      "url": "https://open.spotify.com/track/1E6c2CTaMY48cdJ5XqxXDl"
+    },
+    {
+      "album": {
         "name": "In The City / Wasted",
         "url": "https://open.spotify.com/album/6fD63DrkcebHWfu9a5krd0"
       },
@@ -13942,7 +13986,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 245423,
       "name": "Junglist Nation",
       "url": "https://open.spotify.com/track/2m2bjBD0PBGyZN4aEIoPxD"
@@ -22610,7 +22654,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 190628,
       "name": "Same Thing",
       "url": "https://open.spotify.com/track/5Q2PPwWLpoKmZhTCZkMOA1"
@@ -23006,6 +23050,24 @@
       "duration_ms": 259000,
       "name": "Search Deep",
       "url": "https://open.spotify.com/track/0owYbe12JnBtAXki4KkYUo"
+    },
+    {
+      "album": {
+        "name": "Anti/Thesis: Vol. 3",
+        "url": "https://open.spotify.com/album/0bhzCLxST05r9o6ntfDdu9"
+      },
+      "artists": [
+        {
+          "name": "High Contrast",
+          "url": "https://open.spotify.com/artist/0bxHci3JIhhKA53n8rH3tT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228000,
+      "name": "Search Party",
+      "url": "https://open.spotify.com/track/7zgiWPecsydaTV3ybsz15X"
     },
     {
       "album": {
@@ -27753,6 +27815,24 @@
     },
     {
       "album": {
+        "name": "Up (Way Down)",
+        "url": "https://open.spotify.com/album/4p9hxcahDO3gpDzpiPh5Ww"
+      },
+      "artists": [
+        {
+          "name": "Grafix",
+          "url": "https://open.spotify.com/artist/27YdXZOMLqvxI2pB5GyqyY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184827,
+      "name": "Up (Way Down)",
+      "url": "https://open.spotify.com/track/7ipbn17WuskTeyS1iE3rDr"
+    },
+    {
+      "album": {
         "name": "ur mine <3",
         "url": "https://open.spotify.com/album/2WNyvLSrqeBLFWUBAxexhN"
       },
@@ -29134,7 +29214,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 253793,
       "name": "Where Did You Go",
       "url": "https://open.spotify.com/track/5a62ibJyiPkTZ7q4m8D33H"

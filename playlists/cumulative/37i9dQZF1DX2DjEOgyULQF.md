@@ -4,7 +4,7 @@
 
 > Ambient with the soothing sounds of water, rain and birds.
 
-554 songs - 1 day 2 hr 8 min
+555 songs - 1 day 2 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -359,6 +359,7 @@
 | [Peaceful Oasis](https://open.spotify.com/track/31DnMj7hs5zUQcT82WSfil) | [Harlow Moss](https://open.spotify.com/artist/1sVm3d1J0iADPftVNfTdBE) | [Peaceful Oasis](https://open.spotify.com/album/6iM47rcVv5oeECBmoqgjDP) | 2:57 | 2025-03-04 |  |
 | [Peacefully Floating](https://open.spotify.com/track/6EmfQGQ8osa2Qsomej3zv0) | [Collected Dreams](https://open.spotify.com/artist/663shNr1wUnWbD1TQ5v8Sx) | [Peacefully Floating](https://open.spotify.com/album/4LcZdO9XmLlsKkFA1ScT4w) | 3:00 | 2025-10-24 | 2025-12-18 |
 | [Perennial Waterflow](https://open.spotify.com/track/1y5VTWasp7vgqUxjaKUK0B) | [D'Verti](https://open.spotify.com/artist/09rAM5GlzBVG3FODKTlrRu) | [Jillion](https://open.spotify.com/album/0Qi6IIzYtaFw3dr19FFPmr) | 4:01 | 2023-04-28 | 2025-05-22 |
+| [Perfect Shape](https://open.spotify.com/track/2lqNlW0zeVSnH2JitwCr9v) | [Ani](https://open.spotify.com/artist/3W5apiMDqy6v6ai4tP3SkX) | [Perfect Shape](https://open.spotify.com/album/0KphWBooMKaWjb9m1ljvk1) | 3:04 | 2026-11-12 |  |
 | [Phayao](https://open.spotify.com/track/7h62zRF9tmtVzJvihGyiW4) | [Natthiko](https://open.spotify.com/artist/2WhAGlrlrhnSrEtFnahLmh) | [Phayao](https://open.spotify.com/album/1l8NuTRGtFlHgiMivm4oA9) | 2:30 | 2026-06-12 |  |
 | [Philosophy of Mind](https://open.spotify.com/track/7i0bw8dAa72b1fOe3mo070) | [Pure Purposes](https://open.spotify.com/artist/4kbLiTWkq9FIV3VHRS24EY) | [Philosophy of Mind](https://open.spotify.com/album/1JSa4EWk3EaFNyJMpc8wnG) | 3:17 | 2026-04-03 |  |
 | [Photosynthesis](https://open.spotify.com/track/33K1CabCTz04Ht8G67PTPD) | [Endless Voyager](https://open.spotify.com/artist/15TXDkpu2tSyiy77G5ckRa) | [Photosynthesis](https://open.spotify.com/album/2n2FsaAK3UHnPdgYNbcGhx) | 2:42 | 2025-05-21 | 2026-04-04 |
@@ -433,7 +434,7 @@
 | [Slowly Stream](https://open.spotify.com/track/3K5TE2OlvFLnXbRLarLlBd) | [Mystisse](https://open.spotify.com/artist/6IpbJpzWfnVDsdJG9fJHWp) | [Slowly](https://open.spotify.com/album/2zKxxUDZeLSpm6whXgcnGo) | 3:11 | 2023-11-24 | 2026-08-20 |
 | [Slumber](https://open.spotify.com/track/4zE3EZNDuoLabKLlvWcuBw) | [Nebuu](https://open.spotify.com/artist/4OHXOR1h0JhQBarufXpOtP) | [Slumber](https://open.spotify.com/album/6HwXGFUGqfDeaisYykNZGw) | 2:17 | 2024-08-23 | 2026-07-05 |
 | [Soft and Secluded](https://open.spotify.com/track/3pm88ndOSvKfDbC28FGb7E) | [Forest Gold](https://open.spotify.com/artist/12Lj4bvVL57SoslmmpalNU) | [Soft and Secluded](https://open.spotify.com/album/4EqmSSOmcAXzvtT18N3mUZ) | 3:00 | 2026-04-03 |  |
-| [Soft Embrace](https://open.spotify.com/track/7fdbp2sO9tishNMGSLn8aj) | [Luna's Garden](https://open.spotify.com/artist/3zrgUBWKbLbpOkrFqGZMqt) | [Soft Embrace](https://open.spotify.com/album/68JgLqQGjzoTN4CUmULF60) | 2:35 | 2026-11-12 |  |
+| [Soft Embrace](https://open.spotify.com/track/7fdbp2sO9tishNMGSLn8aj) | [Luna's Garden](https://open.spotify.com/artist/3zrgUBWKbLbpOkrFqGZMqt) | [Soft Embrace](https://open.spotify.com/album/68JgLqQGjzoTN4CUmULF60) | 2:35 | 2026-11-12 | 2026-12-03 |
 | [Soft Lights](https://open.spotify.com/track/5wCsBYlomdTdpCMYoguRCg) | [Astral Ocean](https://open.spotify.com/artist/3bV8AeagkRMuP7GwSrK4J6) | [Soft Lights](https://open.spotify.com/album/2Xj4CDF8lq5dYHZEPCsrUd) | 3:02 | 2025-06-12 | 2026-06-13 |
 | [Soft Terrain](https://open.spotify.com/track/1c3y19gfwFbpP4AeEanJTA) | [Terra Silva](https://open.spotify.com/artist/3QcRF5A3knoVN56ZQgcvWV) | [Soft Terrain](https://open.spotify.com/album/71QvOPd5Trz79tbK1JyXuQ) | 3:13 | 2026-11-03 |  |
 | [Solemn Echo](https://open.spotify.com/track/5NtSWnA98CIXpE6HloLurX) | [Stormfields](https://open.spotify.com/artist/1PlgaV9zKrbKabenfaMf0C) | [Solemn Echo](https://open.spotify.com/album/4b8EHzObZBqI6KXyU3DE2g) | 2:12 | 2023-04-28 | 2025-04-21 |

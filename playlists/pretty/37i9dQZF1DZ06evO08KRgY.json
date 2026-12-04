@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 205333,
+  "num_followers": 205394,
   "original_name": "This Is Duran Duran",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awy8gAAAAADX4yWKGEMlEcTRZ/xU+xgD",
+  "snapshot_id": "aw4OAAAAAAAybvmmX/1BSKKIk1HH6jlH",
   "tracks": [
     {
       "added_at": null,
@@ -235,8 +235,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Arena",
-        "url": "https://open.spotify.com/album/2KAC3bWcF023kRkPUD4X1D"
+        "name": "Rio (Collector's Edition)",
+        "url": "https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm"
       },
       "artists": [
         {
@@ -244,9 +244,9 @@
           "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
         }
       ],
-      "duration_ms": 258973,
-      "name": "The Wild Boys - Live at Oakland Coliseum, Oakland, CA, 14/04/1984; 2004 Remaster",
-      "url": "https://open.spotify.com/track/4YZPNMikflNQnTs67GfKKX"
+      "duration_ms": 321533,
+      "name": "The Chauffeur - 2009 Remaster",
+      "url": "https://open.spotify.com/track/4kZOi9K2i06Syi2DiSfEqT"
     },
     {
       "added_at": null,
@@ -267,8 +267,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Rio (Collector's Edition)",
-        "url": "https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm"
+        "name": "Arena",
+        "url": "https://open.spotify.com/album/2KAC3bWcF023kRkPUD4X1D"
       },
       "artists": [
         {
@@ -276,9 +276,9 @@
           "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
         }
       ],
-      "duration_ms": 321533,
-      "name": "The Chauffeur - 2009 Remaster",
-      "url": "https://open.spotify.com/track/4kZOi9K2i06Syi2DiSfEqT"
+      "duration_ms": 258973,
+      "name": "The Wild Boys - Live at Oakland Coliseum, Oakland, CA, 14/04/1984; 2004 Remaster",
+      "url": "https://open.spotify.com/track/4YZPNMikflNQnTs67GfKKX"
     },
     {
       "added_at": null,
@@ -667,6 +667,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Liberty",
+        "url": "https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 262266,
+      "name": "Violence of Summer (Love's Taking Over)",
+      "url": "https://open.spotify.com/track/7dH1uyeLjl0OHWjaJ1GC5k"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "FUTURE PAST",
         "url": "https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A"
       },
@@ -683,22 +699,6 @@
       "duration_ms": 307280,
       "name": "GIVE IT ALL UP (feat. Tove Lo)",
       "url": "https://open.spotify.com/track/413QqGPLAKATGfeFCpk1h5"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Liberty",
-        "url": "https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        }
-      ],
-      "duration_ms": 262266,
-      "name": "Violence of Summer (Love's Taking Over)",
-      "url": "https://open.spotify.com/track/7dH1uyeLjl0OHWjaJ1GC5k"
     },
     {
       "added_at": null,
@@ -739,22 +739,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "FUTURE PAST",
-        "url": "https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        }
-      ],
-      "duration_ms": 245292,
-      "name": "ALL OF YOU",
-      "url": "https://open.spotify.com/track/6S4HtlwwMGeBHpMJf7EqXL"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Thank You",
         "url": "https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54"
       },
@@ -779,6 +763,22 @@
       "duration_ms": 331426,
       "name": "White Lines (Don't Do It) [feat. Melle Mel & Grandmaster Flash & The Furious Five]",
       "url": "https://open.spotify.com/track/6v3VwiYjFuSYe1pwXGkrOV"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "FUTURE PAST",
+        "url": "https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 245292,
+      "name": "ALL OF YOU",
+      "url": "https://open.spotify.com/track/6S4HtlwwMGeBHpMJf7EqXL"
     },
     {
       "added_at": null,

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Uma playlist de pura alma pop! Foto: Buba Espinho",
+  "description": "Uma playlist de pura alma pop! Foto: Lucas Maia",
   "name": "Pop PT",
   "tracks": [
     {
@@ -1862,7 +1862,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 256293,
       "name": "Carta",
       "url": "https://open.spotify.com/track/5XTbxQOMNC56Gtx2yGps2R"
@@ -2517,6 +2517,24 @@
     },
     {
       "album": {
+        "name": "Cara a Cara (Live Session)",
+        "url": "https://open.spotify.com/album/2zrYAYUvYe2vr8nSpaKrBW"
+      },
+      "artists": [
+        {
+          "name": "Expensive Soul",
+          "url": "https://open.spotify.com/artist/1VNjh8n6mHSSNQZU4sUVY9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 271297,
+      "name": "CONTADOR DE HIST\u00d3RIAS - LIVE",
+      "url": "https://open.spotify.com/track/6OjCWOrmZCMbcJtDd3r7AN"
+    },
+    {
+      "album": {
         "name": "E Agora?",
         "url": "https://open.spotify.com/album/4sGwNQcixJ5xtYFHOUJ5sp"
       },
@@ -2528,7 +2546,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 210653,
       "name": "Contentores",
       "url": "https://open.spotify.com/track/0jAI1MJ1CKajiV6UIIhRF5"
@@ -2972,6 +2990,24 @@
       "duration_ms": 156809,
       "name": "Deixa Arder",
       "url": "https://open.spotify.com/track/4FY8CQXo4r2Q57bW1iSfgg"
+    },
+    {
+      "album": {
+        "name": "Deixa Chover",
+        "url": "https://open.spotify.com/album/6dpmATPQH1tAdZFqtCiCfV"
+      },
+      "artists": [
+        {
+          "name": "Joana Banza",
+          "url": "https://open.spotify.com/artist/43JJyX15QTzYIGYNPvWHtg"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172424,
+      "name": "Deixa Chover",
+      "url": "https://open.spotify.com/track/0A6lV4Li3IP13fd7dHsYId"
     },
     {
       "album": {
@@ -4218,7 +4254,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 179266,
       "name": "Est\u00e1s Com Quem?",
       "url": "https://open.spotify.com/track/4aXxiSClwJLhIalFM3zeZM"
@@ -5564,7 +5600,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 131640,
       "name": "Jasmim",
       "url": "https://open.spotify.com/track/4D8n0c5mxOh3glkLeefmX2"
@@ -6607,6 +6643,24 @@
     },
     {
       "album": {
+        "name": "Meu Amor",
+        "url": "https://open.spotify.com/album/1WxAukyfRW9cXxFdp7WzyL"
+      },
+      "artists": [
+        {
+          "name": "No Maka",
+          "url": "https://open.spotify.com/artist/35dFX8XteNIxKbFW6VmdW3"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189230,
+      "name": "Meu Amor",
+      "url": "https://open.spotify.com/track/2qf1xaNiDmNdXzqahO8MkK"
+    },
+    {
+      "album": {
         "name": "Meu Amor, Dorme Bem",
         "url": "https://open.spotify.com/album/5R3oXkOZfl2wJJkzOgbFLI"
       },
@@ -6848,10 +6902,28 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 180645,
       "name": "Mulher Bonita",
       "url": "https://open.spotify.com/track/3EqysxvIY7mf7ED1MvkKSt"
+    },
+    {
+      "album": {
+        "name": "Mulher Da Minha Terra",
+        "url": "https://open.spotify.com/album/2P6nZowtY8SLAhMkoOBxYU"
+      },
+      "artists": [
+        {
+          "name": "CRICI",
+          "url": "https://open.spotify.com/artist/6dJRAgJ3IKr5hP7lpWcu7d"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162344,
+      "name": "Mulher Da Minha Terra",
+      "url": "https://open.spotify.com/track/1AMbWeLGPOpIwV2H4BfDOH"
     },
     {
       "album": {
@@ -8101,6 +8173,24 @@
     },
     {
       "album": {
+        "name": "Outro Algu\u00e9m",
+        "url": "https://open.spotify.com/album/6rf2BnZutHJK04IhlyLedV"
+      },
+      "artists": [
+        {
+          "name": "Nayra Mirella",
+          "url": "https://open.spotify.com/artist/2I7XfmIcxcr0mVB2llZNb1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174315,
+      "name": "Outro Algu\u00e9m",
+      "url": "https://open.spotify.com/track/0HrhrmusAxC9Rc4Mh2PyVF"
+    },
+    {
+      "album": {
         "name": "Outro Planeta",
         "url": "https://open.spotify.com/album/2QEjRxraeyKj7iYlLLQUCM"
       },
@@ -8272,7 +8362,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 177777,
       "name": "Paragem",
       "url": "https://open.spotify.com/track/501AJ5a3BH7JoBkh4lkp0R"
@@ -8446,6 +8536,24 @@
       "duration_ms": 164816,
       "name": "Pensar Em Mim",
       "url": "https://open.spotify.com/track/6HZIbKTqiac2EqFAVvcxNc"
+    },
+    {
+      "album": {
+        "name": "Pequenina Estrela",
+        "url": "https://open.spotify.com/album/2vvSTOaS8JQDK6ZozDofUG"
+      },
+      "artists": [
+        {
+          "name": "Joana Alegre",
+          "url": "https://open.spotify.com/artist/3cNMSW7AIN2WILAlRBU2cX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181000,
+      "name": "Pequenina Estrela",
+      "url": "https://open.spotify.com/track/3lNhvURUnoUvmiXTVQpaMo"
     },
     {
       "album": {
@@ -8896,7 +9004,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 190714,
       "name": "POUCA A\u00c7\u00c3O",
       "url": "https://open.spotify.com/track/4CNNxC0M9lSlC2NtDopz2k"
@@ -11412,6 +11520,24 @@
       "duration_ms": 170986,
       "name": "Tiginni",
       "url": "https://open.spotify.com/track/2mRcL3BrPlfg0ZQjzzSkiZ"
+    },
+    {
+      "album": {
+        "name": "TIKI TIKI TA",
+        "url": "https://open.spotify.com/album/7zhONs5GPlXUZ3oCsPnbRr"
+      },
+      "artists": [
+        {
+          "name": "Lucas Maia",
+          "url": "https://open.spotify.com/artist/38DMFcRvqwBt7yWsQmNZOr"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156106,
+      "name": "TIKI TIKI TA",
+      "url": "https://open.spotify.com/track/6Ua2Yqh3hYCjLUeP589BiB"
     },
     {
       "album": {

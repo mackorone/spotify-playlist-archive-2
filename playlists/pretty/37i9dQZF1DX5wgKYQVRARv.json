@@ -1,12 +1,12 @@
 {
   "description": "New and recent favorites of Progressive Metal. Cover: Enslaved",
-  "num_followers": 572695,
+  "num_followers": 572715,
   "original_name": "Progressive Metal",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGoL8c3/6e3qvHrqnLIcEcwEyfQk",
+  "snapshot_id": "AAAAAJOtG6qmySyA2t0jKc+CyyQq31gC",
   "tracks": [
     {
       "added_at": "2026-11-20 05:02:04",
@@ -547,22 +547,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "A Pale White Dot",
-        "url": "https://open.spotify.com/album/3fCeSYZN3kgerwF2Tf87WX"
-      },
-      "artists": [
-        {
-          "name": "Periphery",
-          "url": "https://open.spotify.com/artist/6d24kC5fxHFOSEAmjQPPhc"
-        }
-      ],
-      "duration_ms": 268433,
-      "name": "Unlocking",
-      "url": "https://open.spotify.com/track/2xtsQMhP8cfuuU2sTDXdTQ"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Les Chants de l'Aurore",
         "url": "https://open.spotify.com/album/24nGcIMJdnThRbgxpovlpy"
       },
@@ -575,6 +559,22 @@
       "duration_ms": 317946,
       "name": "Flamme Jumelle",
       "url": "https://open.spotify.com/track/6qWYIFxZV0ZkmTynlhR1qk"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "A Pale White Dot",
+        "url": "https://open.spotify.com/album/3fCeSYZN3kgerwF2Tf87WX"
+      },
+      "artists": [
+        {
+          "name": "Periphery",
+          "url": "https://open.spotify.com/artist/6d24kC5fxHFOSEAmjQPPhc"
+        }
+      ],
+      "duration_ms": 268433,
+      "name": "Unlocking",
+      "url": "https://open.spotify.com/track/2xtsQMhP8cfuuU2sTDXdTQ"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -775,18 +775,18 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Annihilist",
-        "url": "https://open.spotify.com/album/52PAn8vUovx1ZLdfPymklZ"
+        "name": "A View From The Top Of The World",
+        "url": "https://open.spotify.com/album/5eukDoHISjksEavVxVKcXn"
       },
       "artists": [
         {
-          "name": "Hippotraktor",
-          "url": "https://open.spotify.com/artist/2gK9GyHbKYyvigK6wOb7pv"
+          "name": "Dream Theater",
+          "url": "https://open.spotify.com/artist/2aaLAng2L2aWD2FClzwiep"
         }
       ],
-      "duration_ms": 341000,
-      "name": "Builder of Eden",
-      "url": "https://open.spotify.com/track/2i511UKbqR4TBpYjxdhblz"
+      "duration_ms": 390760,
+      "name": "Invisible Monster",
+      "url": "https://open.spotify.com/track/62oMXLTGaewaJ93gQVyZ4Y"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -807,22 +807,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "A View From The Top Of The World",
-        "url": "https://open.spotify.com/album/5eukDoHISjksEavVxVKcXn"
-      },
-      "artists": [
-        {
-          "name": "Dream Theater",
-          "url": "https://open.spotify.com/artist/2aaLAng2L2aWD2FClzwiep"
-        }
-      ],
-      "duration_ms": 390760,
-      "name": "Invisible Monster",
-      "url": "https://open.spotify.com/track/62oMXLTGaewaJ93gQVyZ4Y"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Every Sound Has A Color In The Valley Of Night",
         "url": "https://open.spotify.com/album/6vcoKJhkNPj3HeTOudcRLO"
       },
@@ -835,6 +819,22 @@
       "duration_ms": 228440,
       "name": "Arrival",
       "url": "https://open.spotify.com/track/06Vnpa8wqFpQFJaRAA4oVC"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Annihilist",
+        "url": "https://open.spotify.com/album/52PAn8vUovx1ZLdfPymklZ"
+      },
+      "artists": [
+        {
+          "name": "Hippotraktor",
+          "url": "https://open.spotify.com/artist/2gK9GyHbKYyvigK6wOb7pv"
+        }
+      ],
+      "duration_ms": 341000,
+      "name": "Builder of Eden",
+      "url": "https://open.spotify.com/track/2i511UKbqR4TBpYjxdhblz"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -895,22 +895,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Innerdeeps",
-        "url": "https://open.spotify.com/album/4xwYM5jKD90isd07LLUCGD"
-      },
-      "artists": [
-        {
-          "name": "Royal Sorrow",
-          "url": "https://open.spotify.com/artist/0HadlhyA8MupHSseNEvpLK"
-        }
-      ],
-      "duration_ms": 338813,
-      "name": "Innerdeeps",
-      "url": "https://open.spotify.com/track/5vFwvq8OvcZEtbdYRZe4jf"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Trame Noire",
         "url": "https://open.spotify.com/album/4kGXM3pTwu8EmDFn9MqnTV"
       },
@@ -939,6 +923,22 @@
       "duration_ms": 628453,
       "name": "Absent Thereafter",
       "url": "https://open.spotify.com/track/55nkp5SGyMMweXrAlbv4a9"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Innerdeeps",
+        "url": "https://open.spotify.com/album/4xwYM5jKD90isd07LLUCGD"
+      },
+      "artists": [
+        {
+          "name": "Royal Sorrow",
+          "url": "https://open.spotify.com/artist/0HadlhyA8MupHSseNEvpLK"
+        }
+      ],
+      "duration_ms": 338813,
+      "name": "Innerdeeps",
+      "url": "https://open.spotify.com/track/5vFwvq8OvcZEtbdYRZe4jf"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1039,22 +1039,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "GREIF",
-        "url": "https://open.spotify.com/album/1chw1DFmefTueG1VbNVoGN"
-      },
-      "artists": [
-        {
-          "name": "Zeal & Ardor",
-          "url": "https://open.spotify.com/artist/6yCjbLFZ9qAnWfsy9ujm5Y"
-        }
-      ],
-      "duration_ms": 247293,
-      "name": "Kilonova",
-      "url": "https://open.spotify.com/track/6AQk9MuNAClIEeXiBxYKUs"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Diluted Dreams",
         "url": "https://open.spotify.com/album/1a01YAkWypznv6q2fQcpzr"
       },
@@ -1071,6 +1055,22 @@
       "duration_ms": 167200,
       "name": "Diluted Dreams",
       "url": "https://open.spotify.com/track/4yDiN4Ak4T47JUAoXsTHQp"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "GREIF",
+        "url": "https://open.spotify.com/album/1chw1DFmefTueG1VbNVoGN"
+      },
+      "artists": [
+        {
+          "name": "Zeal & Ardor",
+          "url": "https://open.spotify.com/artist/6yCjbLFZ9qAnWfsy9ujm5Y"
+        }
+      ],
+      "duration_ms": 247293,
+      "name": "Kilonova",
+      "url": "https://open.spotify.com/track/6AQk9MuNAClIEeXiBxYKUs"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1235,22 +1235,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Stories to Forget",
-        "url": "https://open.spotify.com/album/7dx2PWJ9lSRMPflWwiTjYY"
-      },
-      "artists": [
-        {
-          "name": "Words Of Farewell",
-          "url": "https://open.spotify.com/artist/1tcrgTKBUpGVRGnPz4breO"
-        }
-      ],
-      "duration_ms": 281187,
-      "name": "A Lesser King",
-      "url": "https://open.spotify.com/track/47QynH6AAUDiwxzQ8tnHcP"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "A World Without Heroes",
         "url": "https://open.spotify.com/album/2xtkmBmtF01sbu1vTpM4y4"
       },
@@ -1263,6 +1247,22 @@
       "duration_ms": 166040,
       "name": "A World Without Heroes",
       "url": "https://open.spotify.com/track/0kHAefyoCG9uauaDPVKfdI"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Stories to Forget",
+        "url": "https://open.spotify.com/album/7dx2PWJ9lSRMPflWwiTjYY"
+      },
+      "artists": [
+        {
+          "name": "Words Of Farewell",
+          "url": "https://open.spotify.com/artist/1tcrgTKBUpGVRGnPz4breO"
+        }
+      ],
+      "duration_ms": 281187,
+      "name": "A Lesser King",
+      "url": "https://open.spotify.com/track/47QynH6AAUDiwxzQ8tnHcP"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1427,6 +1427,22 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
+        "name": "Setting Fire To The Sky",
+        "url": "https://open.spotify.com/album/5f1d3KSsXZedFCsjMOosaV"
+      },
+      "artists": [
+        {
+          "name": "URNE",
+          "url": "https://open.spotify.com/artist/1daJkdlSgLE2kmnNUjmRpU"
+        }
+      ],
+      "duration_ms": 232653,
+      "name": "The Spirit, Alive",
+      "url": "https://open.spotify.com/track/5RKmJCENJNZ07Wa37sdIy5"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
         "name": "Ophelia (feat. SHAOLIN G)",
         "url": "https://open.spotify.com/album/083FnaHDQgQbQ7VVwnH5nc"
       },
@@ -1455,22 +1471,6 @@
       "duration_ms": 406000,
       "name": "Paradise Lost",
       "url": "https://open.spotify.com/track/2cXaW4pdpDmtAqkAyWKcLx"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
-        "name": "Setting Fire To The Sky",
-        "url": "https://open.spotify.com/album/5f1d3KSsXZedFCsjMOosaV"
-      },
-      "artists": [
-        {
-          "name": "URNE",
-          "url": "https://open.spotify.com/artist/1daJkdlSgLE2kmnNUjmRpU"
-        }
-      ],
-      "duration_ms": 232653,
-      "name": "The Spirit, Alive",
-      "url": "https://open.spotify.com/track/5RKmJCENJNZ07Wa37sdIy5"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1671,6 +1671,22 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
+        "name": "Skinwalker",
+        "url": "https://open.spotify.com/album/4Hh7tX3QEPb05FmTm5s32f"
+      },
+      "artists": [
+        {
+          "name": "Artificial Language",
+          "url": "https://open.spotify.com/artist/10Mmz2UngxRjkZmz0a1H32"
+        }
+      ],
+      "duration_ms": 280511,
+      "name": "Skinwalker",
+      "url": "https://open.spotify.com/track/5GHWsrntdACLugXdAGMQOo"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
         "name": "Waving at the Sky",
         "url": "https://open.spotify.com/album/0cIqjMVGszUlgY8Aq7v98L"
       },
@@ -1711,22 +1727,6 @@
       "duration_ms": 267813,
       "name": "Purified by Vengeance (Instrumental) [feat. Mark Holcomb, Periphery & Mick Gordon]",
       "url": "https://open.spotify.com/track/39TLRxXsT5Ar1vM0q7JZS2"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
-        "name": "Skinwalker",
-        "url": "https://open.spotify.com/album/4Hh7tX3QEPb05FmTm5s32f"
-      },
-      "artists": [
-        {
-          "name": "Artificial Language",
-          "url": "https://open.spotify.com/artist/10Mmz2UngxRjkZmz0a1H32"
-        }
-      ],
-      "duration_ms": 280511,
-      "name": "Skinwalker",
-      "url": "https://open.spotify.com/track/5GHWsrntdACLugXdAGMQOo"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1795,22 +1795,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Into the Light",
-        "url": "https://open.spotify.com/album/2jnmtzzMUJhgPmcYD62WVV"
-      },
-      "artists": [
-        {
-          "name": "Myrath",
-          "url": "https://open.spotify.com/artist/72500XOYPw5e7OgFWuW2Gl"
-        }
-      ],
-      "duration_ms": 295866,
-      "name": "Into the Light",
-      "url": "https://open.spotify.com/track/0i0XScjsRN92yj56FR2N7t"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Enter the City",
         "url": "https://open.spotify.com/album/5EFHnhXAwF6eYy6u0lmNgh"
       },
@@ -1823,6 +1807,22 @@
       "duration_ms": 154333,
       "name": "Enter the City",
       "url": "https://open.spotify.com/track/58npauGm62yQgWgS5X2nd6"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Into the Light",
+        "url": "https://open.spotify.com/album/2jnmtzzMUJhgPmcYD62WVV"
+      },
+      "artists": [
+        {
+          "name": "Myrath",
+          "url": "https://open.spotify.com/artist/72500XOYPw5e7OgFWuW2Gl"
+        }
+      ],
+      "duration_ms": 295866,
+      "name": "Into the Light",
+      "url": "https://open.spotify.com/track/0i0XScjsRN92yj56FR2N7t"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1875,22 +1875,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "From Nothing",
-        "url": "https://open.spotify.com/album/6NBzyj5wkRF2ILEoAaIQRQ"
-      },
-      "artists": [
-        {
-          "name": "Benthos",
-          "url": "https://open.spotify.com/artist/0A7v88d7h8uYeGaBhflb45"
-        }
-      ],
-      "duration_ms": 341480,
-      "name": "From Nothing",
-      "url": "https://open.spotify.com/track/3nr4oL6HxiQjged4NWngEs"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Say",
         "url": "https://open.spotify.com/album/2g8ONadKlayzd8dz1Os4IM"
       },
@@ -1903,6 +1887,22 @@
       "duration_ms": 262256,
       "name": "Say",
       "url": "https://open.spotify.com/track/5PezSLrWvLPGYpQyGAuC7P"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "From Nothing",
+        "url": "https://open.spotify.com/album/6NBzyj5wkRF2ILEoAaIQRQ"
+      },
+      "artists": [
+        {
+          "name": "Benthos",
+          "url": "https://open.spotify.com/artist/0A7v88d7h8uYeGaBhflb45"
+        }
+      ],
+      "duration_ms": 341480,
+      "name": "From Nothing",
+      "url": "https://open.spotify.com/track/3nr4oL6HxiQjged4NWngEs"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1955,22 +1955,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Of Death",
-        "url": "https://open.spotify.com/album/5NzgRiNRMxIK0fQkE9z5tA"
-      },
-      "artists": [
-        {
-          "name": "Mors Principium Est",
-          "url": "https://open.spotify.com/artist/1k0jnWb55QS6FjTU9LzMhi"
-        }
-      ],
-      "duration_ms": 335426,
-      "name": "Of Death",
-      "url": "https://open.spotify.com/track/6C6vM7g7l4pytVTAT4sIzz"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Noir",
         "url": "https://open.spotify.com/album/4OsCLyDn92nl4vJp7FH41u"
       },
@@ -1983,6 +1967,22 @@
       "duration_ms": 292093,
       "name": "Noir",
       "url": "https://open.spotify.com/track/7L3ocnzkhY2BXKKWBd7xOY"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Of Death",
+        "url": "https://open.spotify.com/album/5NzgRiNRMxIK0fQkE9z5tA"
+      },
+      "artists": [
+        {
+          "name": "Mors Principium Est",
+          "url": "https://open.spotify.com/artist/1k0jnWb55QS6FjTU9LzMhi"
+        }
+      ],
+      "duration_ms": 335426,
+      "name": "Of Death",
+      "url": "https://open.spotify.com/track/6C6vM7g7l4pytVTAT4sIzz"
     },
     {
       "added_at": "2026-11-20 05:02:04",

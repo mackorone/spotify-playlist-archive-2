@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pl0LI8OPKfGbvmFUNdiDj.md) - [plain]
 
 > Hand\-picked songs by unsigned bands and independent artists\. Updated Daily.
 
-[pma4real](https://open.spotify.com/user/jasonwaroff) - 1,388 likes - 47 songs - 2 hr 43 min
+[pma4real](https://open.spotify.com/user/jasonwaroff) - 1,395 likes - 49 songs - 2 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -55,5 +55,7 @@ pretty - [cumulative](/playlists/cumulative/2pl0LI8OPKfGbvmFUNdiDj.md) - [plain]
 | 45 | [Break the Walls](https://open.spotify.com/track/5fM2U7gWzsjwNkGC8r1bS5) | [Eyewonder](https://open.spotify.com/artist/382fgUv3X5FVJYa4tlBHsu) | [Break the Walls](https://open.spotify.com/album/1r8zL7koKiba4nWkhZAOjW) | 3:09 |
 | 46 | [Birds of a feather](https://open.spotify.com/track/0nB0Oi1gyh8cgmo3RR4yVX) | [Johnny Scott](https://open.spotify.com/artist/2Puyl7pb2WOipiBORyFKKH) | [Urban Legends](https://open.spotify.com/album/5Rl9408O7edQI7kXWQWfuH) | 3:12 |
 | 47 | [Once More Again \(Promo\)](https://open.spotify.com/track/6te6JY4BzKxhDPxjdru98T) | [Karyttah](https://open.spotify.com/artist/17QfBgyjtw9q54wXpTkXKu) | [Once More Again](https://open.spotify.com/album/2iK2jSzblXqV1SSozzXQU8) | 3:47 |
+| 48 | [2006](https://open.spotify.com/track/3Sxko84nHVm1FHA0wHuXig) | [Carlos Diem](https://open.spotify.com/artist/52eCukmvzQTZ45VpgpEfNP) | [2006](https://open.spotify.com/album/3nQuESzI46J1FnV1j5b0Oq) | 3:10 |
+| 49 | [Get up on Your Feet](https://open.spotify.com/track/4VLGjzt1wVmO9EUGzEODcC) | [Beau Audio](https://open.spotify.com/artist/0rNKItJKS1Cku4iKnNv4f0) | [Get up on Your Feet](https://open.spotify.com/album/6Ns9h4hxtV23HcBtga3uFP) | 2:52 |
 
-Snapshot ID: `AAAEyIXq3El39302e6S7pDUTNfalqGmJ`
+Snapshot ID: `AAAEyhjVgUfmyvfoum6fps+py3L9B59q`

@@ -4,7 +4,7 @@
 
 > The latest, greatest cinematic soundtracks from the big and small screen.
 
-1,023 songs - 2 day 0 hr 40 min
+1,024 songs - 2 day 0 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1004,6 +1004,7 @@
 | [Wild Ride](https://open.spotify.com/track/6vo5T14EGkzZ1x6JbuJVrQ) | [Siddhartha Khosla](https://open.spotify.com/artist/7o8qzsL7eTuGP4piR7XQiY) | [No Good Deed \(Soundtrack from the Netflix Series\)](https://open.spotify.com/album/1JBo3QTKlvZvByfef1sTj8) | 1:23 | 2025-01-07 | 2025-08-09 |
 | [Windmill Showdown](https://open.spotify.com/track/2O8Mq7qacfjmxDHiC2qM3I) | [Natalie Holt](https://open.spotify.com/artist/04ZLnodB6WbVvYg2LECqpQ) | [Shaun the Sheep: The Beast of Mossy Bottom \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7Aj599n2SDVKJPGmxqe1tr) | 2:25 | 2026-09-18 |  |
 | [Winifred Pounds](https://open.spotify.com/track/5if5fl8jdEO8qdgwJmSiC1) | [Ariel Marx](https://open.spotify.com/artist/1Legop6AbLacZwD00LIEgq) | [Victorian Psycho \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6a27yHjSmVqMyoJLDYQiw7) | 2:04 | 2026-11-13 |  |
+| [With All My Heart](https://open.spotify.com/track/6vEdzFJ7L6NchH4TnuGOY4) | [Naoki”naotyu\-”Chiba](https://open.spotify.com/artist/0rDpmaoRczQC0M5wkWGTW1) | [プリズム輪舞曲 \- Vol\. 2 \(Soundtrack from the Netflix Anime Series\)](https://open.spotify.com/album/3c8Bo5o284tb1WPxxLDAq7) | 2:17 | 2026-11-27 |  |
 | [World On The Move](https://open.spotify.com/track/4VLgTzZqAJmvYgoOgrxDz5) | [Jasha Klebe](https://open.spotify.com/artist/7owBDVkVmRAeJINp1Ou9N3), [Thomas Farnon](https://open.spotify.com/artist/21toYB9udeC6Zdi9fJL0wu), [Empara Mi](https://open.spotify.com/artist/2nhyc8aipr32vUz8Sd5Gp6) | [Our Planet II \(Soundtrack from the Netflix Series\)](https://open.spotify.com/album/7sN39aRsV6AQEOWELmxYaT) | 2:31 | 2023-06-23 | 2025-01-11 |
 | [World returned](https://open.spotify.com/track/3AKN6Lr4xszvbvfbeu0We3) | [joseph bishara](https://open.spotify.com/artist/4fVy28K9jDfbyHtPGFYqjk) | [Insidious: Out of the Further \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1O5ya5zS410Jp1GDwfuB3X) | 1:53 | 2026-08-21 |  |
 | [Worlds Collide](https://open.spotify.com/track/5s3kCq0CzYs1lb2TPjU3MC) | [Benjamin Wallfisch](https://open.spotify.com/artist/2xOp0rCDPAmYqnL2UFbaDY) | [Worlds Collide / Run \(from "The Flash"\)](https://open.spotify.com/album/7IoCIyv2Ji5oGxrGF9S0mt) | 2:29 | 2023-05-12 | 2025-01-11 |

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-11-24",
-  "description": "The home for alternative electronic music. Cover: DJ Boring",
+  "description": "The home for alternative electronic music. Cover: ATRIP",
   "name": "Altar",
   "tracks": [
     {
@@ -3488,6 +3488,28 @@
       "duration_ms": 216070,
       "name": "Blow Out",
       "url": "https://open.spotify.com/track/5xWn1sBr3ZkFOSUrfp6Iz4"
+    },
+    {
+      "album": {
+        "name": "PLASTERBOY",
+        "url": "https://open.spotify.com/album/0cA8651b8WpTtatqBRXfQk"
+      },
+      "artists": [
+        {
+          "name": "ATRIP",
+          "url": "https://open.spotify.com/artist/4fu0Er7pG6kZZa7Awf3NMI"
+        },
+        {
+          "name": "Jessica Winter",
+          "url": "https://open.spotify.com/artist/0gCYUYF1zfqZk5pG0e2ojy"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292173,
+      "name": "blue eyes",
+      "url": "https://open.spotify.com/track/2suFbFtRBTrs8imo7XsEPz"
     },
     {
       "album": {
@@ -10130,7 +10152,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 266277,
       "name": "Floo",
       "url": "https://open.spotify.com/track/1fgPVwPWvRDzI0yUKxFWzX"
@@ -22626,7 +22648,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 227924,
       "name": "Presence",
       "url": "https://open.spotify.com/track/3dqG9I5mbntF3FaNJ8HCV9"
@@ -25631,6 +25653,24 @@
     },
     {
       "album": {
+        "name": "Shy Occult / Laters",
+        "url": "https://open.spotify.com/album/7DYCyQSSJxT344qPKLLoiN"
+      },
+      "artists": [
+        {
+          "name": "Burial",
+          "url": "https://open.spotify.com/artist/0uCCBpmg6MrPb1KY2msceF"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 889981,
+      "name": "Shy Occult",
+      "url": "https://open.spotify.com/track/7h8t06IOsumtzaEpGuqzB2"
+    },
+    {
+      "album": {
         "name": "Sierra",
         "url": "https://open.spotify.com/album/6WzMt8T4SIuxFBjmgcpSzX"
       },
@@ -26672,7 +26712,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 172082,
       "name": "South of the Thames",
       "url": "https://open.spotify.com/track/23AlkF4Vp1EMadT6JvBWU1"
@@ -27028,6 +27068,24 @@
       "duration_ms": 234586,
       "name": "Stay",
       "url": "https://open.spotify.com/track/42zNAZKGKyZG8dprZc7JCc"
+    },
+    {
+      "album": {
+        "name": "text me when you get home",
+        "url": "https://open.spotify.com/album/5aqOI627bCjTmUwrvxZuR4"
+      },
+      "artists": [
+        {
+          "name": "Sonnee",
+          "url": "https://open.spotify.com/artist/2QmItUyhRFr5NBHFTVOBxr"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192346,
+      "name": "stay close",
+      "url": "https://open.spotify.com/track/6oU7A5jkknQ7JO2rXSQJJN"
     },
     {
       "album": {
@@ -28012,7 +28070,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 195709,
       "name": "Talk To Us",
       "url": "https://open.spotify.com/track/3seQbLVKLV93Gt3rLbala4"
@@ -32782,6 +32840,24 @@
       "duration_ms": 266375,
       "name": "Yosemite",
       "url": "https://open.spotify.com/track/2I7Ph7hRkjOMgy9WCsE4F3"
+    },
+    {
+      "album": {
+        "name": "Still Moving",
+        "url": "https://open.spotify.com/album/0V7WIH71JkvEJFxFCfaWJf"
+      },
+      "artists": [
+        {
+          "name": "Kassian",
+          "url": "https://open.spotify.com/artist/4w6VhlUuzrUoJ5NbCpefXx"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 294882,
+      "name": "You",
+      "url": "https://open.spotify.com/track/3jBWaOXVzu0ri9Lp42AI3V"
     },
     {
       "album": {

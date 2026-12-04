@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-02-03",
-  "description": "Indie, Pop und Rap mit deutschen Texten. Cover: Jonny Mahoro, fiora",
+  "description": "Indie, Pop und Rap mit deutschen Texten. Cover: Hank",
   "name": "Wilde Herzen",
   "tracks": [
     {
@@ -466,7 +466,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 171605,
       "name": "2005",
       "url": "https://open.spotify.com/track/1Qb13MKmHX1eCAUhstvgec"
@@ -484,7 +484,7 @@
       ],
       "date_added": "2026-06-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 158547,
       "name": "2008 (Venloer Stra\u00dfe)",
       "url": "https://open.spotify.com/track/50oGdD3sbDILiEUKcCJvq8"
@@ -1892,6 +1892,24 @@
       "duration_ms": 141454,
       "name": "Alles In Mir",
       "url": "https://open.spotify.com/track/7MmFcP5x6RcPmAWKKjvY5n"
+    },
+    {
+      "album": {
+        "name": "Alles Mal 2",
+        "url": "https://open.spotify.com/album/2YVOrOfxWe1UOf5l6UVVHN"
+      },
+      "artists": [
+        {
+          "name": "PaulWetz",
+          "url": "https://open.spotify.com/artist/1uaDw0T6O916Kv8TxJsQzb"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137100,
+      "name": "Alles Mal 2",
+      "url": "https://open.spotify.com/track/4GOrqZkWbVYQVqkdtlaJDO"
     },
     {
       "album": {
@@ -3962,7 +3980,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 88613,
       "name": "beetlejuice",
       "url": "https://open.spotify.com/track/1gO2LUB4HopqYa5heKylkt"
@@ -5737,6 +5755,24 @@
     },
     {
       "album": {
+        "name": "Bunter Hund",
+        "url": "https://open.spotify.com/album/6nJJbLFZH8APl8QmekBIVA"
+      },
+      "artists": [
+        {
+          "name": "FINJA",
+          "url": "https://open.spotify.com/artist/6FZKD8kAyVIHpXkdhzxUvk"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168104,
+      "name": "Bunter Hund",
+      "url": "https://open.spotify.com/track/2J02OnWRnWP9y9EXa9HDUT"
+    },
+    {
+      "album": {
         "name": "BYE BYE",
         "url": "https://open.spotify.com/album/6jAipl6QinNFySL8dFq7CZ"
       },
@@ -7174,7 +7210,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 161860,
       "name": "Deine L\u00fcgen",
       "url": "https://open.spotify.com/track/4cQT8KUTB9fy6457pEWyyY"
@@ -9717,6 +9753,24 @@
     },
     {
       "album": {
+        "name": "elefanten",
+        "url": "https://open.spotify.com/album/6Z6GhpxChZsgWNpM8fh9Kq"
+      },
+      "artists": [
+        {
+          "name": "Hank",
+          "url": "https://open.spotify.com/artist/1OZz0inGRhM1MojienwKeN"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134652,
+      "name": "elefanten",
+      "url": "https://open.spotify.com/track/7z7gp9QutCPKcyuGFRhqiR"
+    },
+    {
+      "album": {
         "name": "Elendig",
         "url": "https://open.spotify.com/album/5hGBNX1x3YCbFxoaxbQEYE"
       },
@@ -11285,6 +11339,24 @@
     },
     {
       "album": {
+        "name": "Feuerland",
+        "url": "https://open.spotify.com/album/6u93aDRx7ykrRyJLNBUqhN"
+      },
+      "artists": [
+        {
+          "name": "Carlo5",
+          "url": "https://open.spotify.com/artist/1A8G3z6a78odCcAjUDaU6a"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154202,
+      "name": "Feuerland",
+      "url": "https://open.spotify.com/track/3DpKPVwr8QSsw5JpkJnxf5"
+    },
+    {
+      "album": {
         "name": "feuerwerk",
         "url": "https://open.spotify.com/album/7zCkmNNqGVlZQ46Wa6QNUC"
       },
@@ -11564,6 +11636,24 @@
       "duration_ms": 186900,
       "name": "Fliegengewicht",
       "url": "https://open.spotify.com/track/03ADpV2GfahBPHyFvD5hfB"
+    },
+    {
+      "album": {
+        "name": "flixtrain",
+        "url": "https://open.spotify.com/album/4VyMD1YO5RNdKL5LGKFa72"
+      },
+      "artists": [
+        {
+          "name": "YRRRE",
+          "url": "https://open.spotify.com/artist/1wwT1eZWyAjVXbb1qpzEVC"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234760,
+      "name": "flixtrain",
+      "url": "https://open.spotify.com/track/7rWF25lnu83n82DmlaOxfN"
     },
     {
       "album": {
@@ -13238,7 +13328,7 @@
       ],
       "date_added": "2026-06-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 213035,
       "name": "Genauso allein",
       "url": "https://open.spotify.com/track/0bjarKTUb3IrD9yFuB4DKQ"
@@ -13722,7 +13812,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 127173,
       "name": "GL\u00dcCKLICH",
       "url": "https://open.spotify.com/track/1btpQH1Drooqqmn2fZpvQ7"
@@ -15544,7 +15634,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 183573,
       "name": "himmelblau",
       "url": "https://open.spotify.com/track/6CmtS8fJO5nezVHRdzw4j3"
@@ -18057,6 +18147,24 @@
     },
     {
       "album": {
+        "name": "Julia ruf mich an!",
+        "url": "https://open.spotify.com/album/01VCCxc6haW2YBZf39T5cC"
+      },
+      "artists": [
+        {
+          "name": "luisa schweig",
+          "url": "https://open.spotify.com/artist/0xh4h2jM3Iv58jGpeTGj5I"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188217,
+      "name": "Julia ruf mich an!",
+      "url": "https://open.spotify.com/track/1xZH46dtvAdr7XEaFA0oYR"
+    },
+    {
+      "album": {
         "name": "jumpscares",
         "url": "https://open.spotify.com/album/03fPIemxL5cAENoieHwNcg"
       },
@@ -20351,6 +20459,24 @@
     },
     {
       "album": {
+        "name": "K\u00d6NIGIN IM DRECK",
+        "url": "https://open.spotify.com/album/3J8egVrPw4TjpgfpuQVPJA"
+      },
+      "artists": [
+        {
+          "name": "CARLI",
+          "url": "https://open.spotify.com/artist/669JFUZgZaJ9uuBT7cGpU6"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151200,
+      "name": "K\u00d6NIGIN IM DRECK",
+      "url": "https://open.spotify.com/track/6NsY9IUMJ6Fzix2hNpOGFe"
+    },
+    {
+      "album": {
         "name": "K\u00f6rper",
         "url": "https://open.spotify.com/album/1iJiYMc1fgf3c2cuiuTdmR"
       },
@@ -20840,7 +20966,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 161240,
       "name": "Lawinen",
       "url": "https://open.spotify.com/track/6qk2G8FueSqKE4KWE3lnja"
@@ -33249,6 +33375,24 @@
     },
     {
       "album": {
+        "name": "NEMESIS",
+        "url": "https://open.spotify.com/album/5OpC16IY0fMFtMwag2b961"
+      },
+      "artists": [
+        {
+          "name": "ENNI",
+          "url": "https://open.spotify.com/artist/1xfDtBGP0PhXYiFJXbfudW"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 5",
+      "url": "https://open.spotify.com/track/4IWVDlGPZAMeeG3Qi9OUiw"
+    },
+    {
+      "album": {
         "name": "trauen",
         "url": "https://open.spotify.com/album/1chQKL06AdfzCwZBCX68Po"
       },
@@ -33658,6 +33802,24 @@
       "duration_ms": 132402,
       "name": "Turin",
       "url": "https://open.spotify.com/track/71iQu9ijhijAGati5rLn6O"
+    },
+    {
+      "album": {
+        "name": "Turm",
+        "url": "https://open.spotify.com/album/6Ts6DShtwFQu8GYXXkFSFJ"
+      },
+      "artists": [
+        {
+          "name": "Baumgart",
+          "url": "https://open.spotify.com/artist/0246ulS40LyInkc84zSYcO"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236400,
+      "name": "Turm",
+      "url": "https://open.spotify.com/track/3h2ePCFeuQ48JroDpFfR9f"
     },
     {
       "album": {
@@ -34480,6 +34642,24 @@
       "duration_ms": 143154,
       "name": "Vergessen",
       "url": "https://open.spotify.com/track/4m4hXm2iOa5fNIEpvIiXye"
+    },
+    {
+      "album": {
+        "name": "BRANCHEN\u00dcBLICHE QUALIT\u00c4T EP",
+        "url": "https://open.spotify.com/album/4LW0XW1KF3Oeao8LAwfSfk"
+      },
+      "artists": [
+        {
+          "name": "rosmarin",
+          "url": "https://open.spotify.com/artist/1uvUgsd70vqSzaF4bl3kZK"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174506,
+      "name": "vergiss uns nicht",
+      "url": "https://open.spotify.com/track/0YI9kkHzOOLr01JU8GzePi"
     },
     {
       "album": {
@@ -37710,7 +37890,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 144202,
       "name": "WIMPERN",
       "url": "https://open.spotify.com/track/6PG7Icq1H6gv6KIIO1o8Pe"
@@ -39044,7 +39224,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 146496,
       "name": "zur\u00fcck zu mir",
       "url": "https://open.spotify.com/track/1cavWrghYHINKm5a31mPTY"

@@ -1,6 +1,6 @@
 [pretty](/playlists/pretty/37i9dQZF1DWTI0B69TStH2.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DWTI0B69TStH2) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DWTI0B69TStH2)
 
-### [Best of Fresh Finds Polska 2026](https://open.spotify.com/playlist/37i9dQZF1DWTI0B69TStH2)
+### [Fresh Finds Polska Best of 2026](https://open.spotify.com/playlist/37i9dQZF1DWTI0B69TStH2)
 
 > Najlepsze utwory Fresh Finds Polska w 2026 według naszej redakcji\. Cover: Natalia Marczuk
 

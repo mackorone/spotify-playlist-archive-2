@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u03a4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b1 \u03c4\u03b7\u03c2 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae\u03c2 \u03c0\u03bf\u03c0 \u03c3\u03ba\u03b7\u03bd\u03ae\u03c2 \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c3\u03c4\u03b9\u03b3\u03bc\u03ae. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: LILA",
+  "description": "\u03a4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b1 \u03c4\u03b7\u03c2 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae\u03c2 \u03c0\u03bf\u03c0 \u03c3\u03ba\u03b7\u03bd\u03ae\u03c2 \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c3\u03c4\u03b9\u03b3\u03bc\u03ae. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Akylas",
   "name": "Greek Pop",
   "tracks": [
     {
@@ -746,6 +746,24 @@
       "duration_ms": 258600,
       "name": "Ap' Ton Ourano",
       "url": "https://open.spotify.com/track/1QcHKq0Y7pue3WYWVmmIGS"
+    },
+    {
+      "album": {
+        "name": "Apagorevmeno",
+        "url": "https://open.spotify.com/album/65RQ9xSgkAbljmlQUww7Ii"
+      },
+      "artists": [
+        {
+          "name": "Akylas",
+          "url": "https://open.spotify.com/artist/0ryXG4cu4Ac81CojYsKcTL"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183556,
+      "name": "Apagorevmeno",
+      "url": "https://open.spotify.com/track/3W4jO5tJ7QhUGhHzBMuuyD"
     },
     {
       "album": {
@@ -2618,7 +2636,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 198805,
       "name": "Fotia Sti Nihta",
       "url": "https://open.spotify.com/track/6JsLcU3XFElXEhC7tPbeIl"
@@ -3419,6 +3437,24 @@
     },
     {
       "album": {
+        "name": "Kala Xristougenna",
+        "url": "https://open.spotify.com/album/1UppgJ0D0ZyCFqQ5CoDiG4"
+      },
+      "artists": [
+        {
+          "name": "Ria Ellinidou",
+          "url": "https://open.spotify.com/artist/5xs1rri2ZKfDpkKLqreHlc"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202032,
+      "name": "Kala Xristougenna",
+      "url": "https://open.spotify.com/track/6ECqcOHEOPzKcpPkwwedbb"
+    },
+    {
+      "album": {
         "name": "Kalinixta",
         "url": "https://open.spotify.com/album/2KmVPAlqvFAUyBdXv1NlqO"
       },
@@ -3694,6 +3730,24 @@
       "duration_ms": 206400,
       "name": "KONTEVW",
       "url": "https://open.spotify.com/track/4hSKkLxvckNq8iEz32ojGW"
+    },
+    {
+      "album": {
+        "name": "Kontra (Live at OAKA)",
+        "url": "https://open.spotify.com/album/4PcW48CpACPGWBp5Z6TM38"
+      },
+      "artists": [
+        {
+          "name": "Anna Vissi",
+          "url": "https://open.spotify.com/artist/3qg78GGGWP04yTv0ZQMsXl"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 239557,
+      "name": "Kontra - Live at OAKA",
+      "url": "https://open.spotify.com/track/2IJ5mOkRoqwr8Ex15gxjiS"
     },
     {
       "album": {
@@ -4724,7 +4778,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 263841,
       "name": "Ola Magika",
       "url": "https://open.spotify.com/track/77lMJ52oex6UM1TbafMD7y"

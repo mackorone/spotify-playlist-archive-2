@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/0Nl3w7ubARwONg9aY6uEuw">KLP</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-174 songs - 10 hr 15 min
+175 songs - 10 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -17,6 +17,7 @@
 | [All Over Me](https://open.spotify.com/track/7qZ5eBzlVn2NHNyj5vy44Q) | [BIJOU](https://open.spotify.com/artist/3abRKajGbb3kLMy9AWzfMA), [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [LIGHTS OUT](https://open.spotify.com/album/1pnbCkn2nMrmuBtm2AykJn) | 3:16 | 2024-06-21 |  |
 | [Already There](https://open.spotify.com/track/5lMAVRozKMHg9aQPUJ2gwO) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Ember EP](https://open.spotify.com/album/2leC9bFdVDkE4feqKf7xOX) | 3:59 | 2023-12-30 |  |
 | [Amnesia](https://open.spotify.com/track/47YhTrS1XxAwNc30dUQaAn) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Amnesia](https://open.spotify.com/album/6ZSrm89DwkJOknE3PZRo2d) | 3:20 | 2023-12-30 |  |
+| [Another Place \(feat\. KLP\)](https://open.spotify.com/track/0lShoNr7ikcQVNCB5oncKr) | [VNSSA](https://open.spotify.com/artist/6fjbZ7zQBYEy3kvB5JL5PM), [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Emergency Loop](https://open.spotify.com/album/41xG3nkj5Lbb126IxngC4t) | 5:25 | 2026-12-03 |  |
 | [Avalanche](https://open.spotify.com/track/4GavDWsnBIP0Q9GfQkhvyD) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Giver](https://open.spotify.com/album/01cbm7RUoB7Xs9A4lrzPyd) | 3:08 | 2023-12-30 |  |
 | [Avalanche](https://open.spotify.com/track/7iYuUOOv1knNy9SFF1PdQj) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Giver](https://open.spotify.com/album/1Ehf6Qpd3skQE5P8yV6U6l) | 3:08 | 2026-06-12 | 2026-06-14 |
 | [Baby Hand Clap](https://open.spotify.com/track/24pvUUQl3RrA1UZYF2T88c) | [Diver City](https://open.spotify.com/artist/7tlC25wkoaK9cCpTF6Ex8k) | [Welcome to Diver City](https://open.spotify.com/album/60gI1kcOLfTGBUBftJXnfJ) | 3:06 | 2023-12-30 |  |

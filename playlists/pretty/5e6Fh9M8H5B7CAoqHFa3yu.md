@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 364 likes - 2,963 songs - 7 day 3 hr 49 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 2,973 songs - 7 day 4 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -2971,5 +2971,15 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 2961 | [Stay for a While](https://open.spotify.com/track/5G5n2OTRpZzOOG1gmdIRdQ) | [N3RO](https://open.spotify.com/artist/3VH4ac2WZh76HJm6nqIPIF) | [Stay for a While](https://open.spotify.com/album/4cF2R40r11Zp5suf7uArjY) | 3:54 |
 | 2962 | [I’m Just Done](https://open.spotify.com/track/0j52oTrDSCgTceK2eEIaV7) | [Hafz.](https://open.spotify.com/artist/2phHvkbTp0Gq4ert6PstjR) | [Still Here](https://open.spotify.com/album/7GnF8WgEvLz6zB8zX6FM0A) | 3:33 |
 | 2963 | [Heartless boy](https://open.spotify.com/track/7xXox9e0m5zXadAgUDDg1o) | [tearful](https://open.spotify.com/artist/6dgOtybDlazA0WetD97OZi), [lucille](https://open.spotify.com/artist/0g6CutYJWOLpnIfjju8n8o) | [Heartless boy](https://open.spotify.com/album/23ItqYbVurtetVJQ8BoDl8) | 1:16 |
+| 2964 | [Wistful Winter](https://open.spotify.com/track/3ONAWsMQrr6u2CaNlIq43h) | [CozyCorner](https://open.spotify.com/artist/6NbAmKbYssuR5149X0EtX4) | [Wistful Winter](https://open.spotify.com/album/5QYW7uJg05wg1uVYWvWvIj) | 2:52 |
+| 2965 | [Wistful Winter](https://open.spotify.com/track/3ONAWsMQrr6u2CaNlIq43h) | [CozyCorner](https://open.spotify.com/artist/6NbAmKbYssuR5149X0EtX4) | [Wistful Winter](https://open.spotify.com/album/5QYW7uJg05wg1uVYWvWvIj) | 2:52 |
+| 2966 | [Ballu 'E Ischina](https://open.spotify.com/track/4Om8rjIh4eYhtK2Px3yBP3) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [BALLOS SARDOS DUOS](https://open.spotify.com/album/0BJHKAnAVCQG1IScTtr0QR) | 3:32 |
+| 2967 | [Ballu Campidanesu](https://open.spotify.com/track/1KvvawpGYU3qVDOUPa7Ksg) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [BALLOS SARDOS DUOS](https://open.spotify.com/album/0BJHKAnAVCQG1IScTtr0QR) | 2:47 |
+| 2968 | [Ballu Currende](https://open.spotify.com/track/78pg6fxiz2xptF48TNqSVn) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [BALLOS SARDOS DUOS](https://open.spotify.com/album/0BJHKAnAVCQG1IScTtr0QR) | 2:42 |
+| 2969 | [Su Passu Torrau](https://open.spotify.com/track/6otgFDVHCFVhBSX6vRMJGY) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [BALLOS SARDOS DUOS](https://open.spotify.com/album/0BJHKAnAVCQG1IScTtr0QR) | 3:21 |
+| 2970 | [Passu Torrau \(Sa Mamujadina\)](https://open.spotify.com/track/5klvKzyBojKdl19WOdkbvA) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [BALLOS SARDOS DUOS](https://open.spotify.com/album/0BJHKAnAVCQG1IScTtr0QR) | 3:42 |
+| 2971 | [Su Bichiri](https://open.spotify.com/track/3Kj8Au325pib7laCpzfm5C) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [BALLOS SARDOS DUOS](https://open.spotify.com/album/0BJHKAnAVCQG1IScTtr0QR) | 2:48 |
+| 2972 | [Ballittu \- Christmas Version](https://open.spotify.com/track/4BPaXKBrI9akQuFhccEVOO) | [Sassari Orchestra](https://open.spotify.com/artist/4LptTv753wvqCwoS6cu2Ra), [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [BALLOS SARDOS DUOS](https://open.spotify.com/album/0BJHKAnAVCQG1IScTtr0QR) | 2:39 |
+| 2973 | [from the beginning please!](https://open.spotify.com/track/3vsIJOUkRxj3AifMpSTcoG) | [Zapfhahnparty](https://open.spotify.com/artist/2oyb5tx0uO28TzbIFUh9Ak) | [CRAZYYYY](https://open.spotify.com/album/1tSMR83Ulydaac8YBomVS8) | 1:39 |
 
-Snapshot ID: `AAAMb2U4jIwcidxYX5xjG3ezrzd2tSWF`
+Snapshot ID: `AAAMcwSft2JRpOGBdjmh1AsHrtr8rgMN`

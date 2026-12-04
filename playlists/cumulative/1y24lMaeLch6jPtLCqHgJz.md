@@ -4,7 +4,7 @@
 
 > best festival music \- summer festival \- best festivals \- festival summer \- mainstage music \- tomorrowland festival \- awakenings festival \- zomer festivals \- festival vibes
 
-522 songs - 1 day 2 hr 5 min
+524 songs - 1 day 2 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -38,6 +38,7 @@
 | [Anybody Out There \- Keanu Silva Remix](https://open.spotify.com/track/5hxKlTpjhp4SU8R7HGHuev) | [Hardwell](https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174), [Azteck](https://open.spotify.com/artist/13NpuESz6tlK819yBs0PuS), [Alex Hepburn](https://open.spotify.com/artist/1rQ2ssALv6BirzJJxwETXO) | [Anybody Out There \(The Remixes\)](https://open.spotify.com/album/61G1ZfB0GEK0809oWXRiCk) | 2:46 | 2023-12-21 | 2025-07-31 |
 | [Apart Together](https://open.spotify.com/track/0X7YZdWOn5deNtx5WUJZGV) | [Jeffrey Sutorius](https://open.spotify.com/artist/2XGg454n1pSdgoqrfcSDbq) | [\#aparttogether](https://open.spotify.com/album/69gjrVGn8OAOGfCz5jAuLC) | 3:33 | 2022-07-29 | 2023-04-14 |
 | [Apollo \- SICK INDIVIDUALS Remix](https://open.spotify.com/track/03PgbAWbsMhzaJc8uK3AyU) | [Hardwell](https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174), [Amba Shepherd](https://open.spotify.com/artist/4RTCIP5yp2tL1AtBCq7ukj), [Sick Individuals](https://open.spotify.com/artist/0XqFDQJjqW5PfhfBCb53LR) | [Revealed 10 Year Anniversary Remixed](https://open.spotify.com/album/4Pn9DreQQj0WtcNqDeBc7S) | 3:33 | 2022-07-29 | 2023-07-29 |
+| [Around The World \(La La La La La\)](https://open.spotify.com/track/5yBLzfCK7ijdsuVRGVCjnZ) | [Maddix](https://open.spotify.com/artist/0RMeG9M8QFzss9bAbq99KA), [Olly James](https://open.spotify.com/artist/04Ze9i5w3NXno5DdMNpJZC) | [Around The World \(La La La La La\)](https://open.spotify.com/album/3QI1V0jjRPj8sMK9IZYwSN) | 2:17 | 2026-12-03 |  |
 | [Ascend](https://open.spotify.com/track/199wv1uOJYZ1XyK8FTzwh2) | [Dezko](https://open.spotify.com/artist/4FAahCBNlbpgoAhVfuUHPD) | [Ascend](https://open.spotify.com/album/4mAF3peOEA7768ugEsKNHk) | 3:20 | 2023-11-21 | 2024-01-10 |
 | [At Night](https://open.spotify.com/track/2D9XsitJsf4ZpzLAeLDFVd) | [Cuebrick](https://open.spotify.com/artist/2ONoOunWxnWn1DikA6rjBM) | [At Night](https://open.spotify.com/album/6kImPQjtwRJAuPzZWu3mNT) | 3:09 | 2023-11-02 | 2025-07-31 |
 | [Atmosphere](https://open.spotify.com/track/4f36yOtuLrOVxfWopiDjiw) | [Sick Individuals](https://open.spotify.com/artist/0XqFDQJjqW5PfhfBCb53LR) | [Atmosphere](https://open.spotify.com/album/5Z34tqOAHVByFmFK6hyhyg) | 2:44 | 2024-02-01 | 2024-08-17 |
@@ -140,6 +141,7 @@
 | [Dive In](https://open.spotify.com/track/1WPTlwzEsggW9XoAih2oa5) | [Holly](https://open.spotify.com/artist/6RwJwtGVyIGSs1oSAPnxYV), [Roy Orion](https://open.spotify.com/artist/5vDWsMvaFghBZj9e6y8qSk), [Xtina Louise](https://open.spotify.com/artist/2vKEblNGdmCIp2OUEI21YN) | [Dive In](https://open.spotify.com/album/4nptbGAc6p5WCISLHOyqse) | 3:20 | 2022-07-29 | 2023-03-18 |
 | [Do It](https://open.spotify.com/track/3io02UYaVGJFlOmQKoOc7H) | [Maxmillion](https://open.spotify.com/artist/3Swlqbun5ENqlTL8HI2dyM), [Revealed Recordings](https://open.spotify.com/artist/6aaMlV5Qz8DK66IWgwoUH8) | [Do It](https://open.spotify.com/album/7xbqz4Eh51yYnpqYOgD15L) | 2:47 | 2023-08-10 | 2025-10-09 |
 | [Do It To It](https://open.spotify.com/track/20on25jryn53hWghthWWW3) | [ACRAZE](https://open.spotify.com/artist/4pnp4w9g30yLfVIAFnZMRd), [Cherish](https://open.spotify.com/artist/1c70yCa8sRgIiQxl3HOEFo) | [Do It To It](https://open.spotify.com/album/58cd90Jkrovggh556JPN9L) | 2:37 | 2023-08-10 |  |
+| [Do Or Die](https://open.spotify.com/track/7kH32UyMbwVz6IY6BZLB6S) | [Hardwell](https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174), [Carston](https://open.spotify.com/artist/0WRqpklDf9jCcdVitOJGn6) | [Do Or Die](https://open.spotify.com/album/4FucuMwkMmPA4QRkRFiysD) | 1:45 | 2026-12-03 |  |
 | [Dog Fight](https://open.spotify.com/track/0CvTL5VbGI846pRKpxvgXH) | [Jimmi Rider](https://open.spotify.com/artist/1cd0IMgYU4aMsi2fSh8jJV), [Revealed Recordings](https://open.spotify.com/artist/6aaMlV5Qz8DK66IWgwoUH8) | [Forest Anomaly EP](https://open.spotify.com/album/7Br3mIMYbeQPRApuKw9V5x) | 2:33 | 2023-08-25 | 2024-05-25 |
 | [Don't Let Me Sleep](https://open.spotify.com/track/3fWyH9GyeuWe0rZnot7XJh) | [KILIAM](https://open.spotify.com/artist/4ZrxOfDOpKOTOzXVn7YGzx), [Joe Alderson](https://open.spotify.com/artist/4xXH09kBCA16y6y9snOUZH) | [For The Love Of Progressive EP 4.0](https://open.spotify.com/album/1IriK0TQbkjOWt20BTx8PF) | 3:23 | 2025-04-10 |  |
 | [Don't Miss Out](https://open.spotify.com/track/05KOPCjuI41iWJeoaRuIrI) | [Manse](https://open.spotify.com/artist/2jGvmFH6YE352p9LKmuB0y), [Blackcode](https://open.spotify.com/artist/2O0GPxVfZuYNQP0V6mJ3FL), [Heleen](https://open.spotify.com/artist/71GRU9wS94BTdNwQWRMJV6) | [Don't Miss Out](https://open.spotify.com/album/24kJEQZi1LrPPg86WxBilA) | 3:15 | 2022-07-29 | 2023-01-14 |

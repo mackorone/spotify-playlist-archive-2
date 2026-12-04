@@ -1,6 +1,6 @@
 {
   "description": "Trending Sinhalese pop hits. Cover - Yuki Navaratne",
-  "num_followers": 45024,
+  "num_followers": 45028,
   "original_name": "Sinhala Pop",
   "owner": {
     "name": "Spotify",
@@ -322,6 +322,10 @@
         {
           "name": "Yasas Medagedara",
           "url": "https://open.spotify.com/artist/7ztQG7rQkPNasrhffZTqY9"
+        },
+        {
+          "name": "Sajith Akmeemana",
+          "url": "https://open.spotify.com/artist/0o3PJxWGQvr0zs2W2jYHLs"
         }
       ],
       "duration_ms": 305526,

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,040 likes - 86 songs - 5 hr 32 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,050 likes - 103 songs - 6 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,5 +94,22 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 84 | [A Cor do Ar](https://open.spotify.com/track/5U7dxgVY9JjrRKIWZ30shL) | [Akayama João](https://open.spotify.com/artist/3ElN1hJYpFJ3hPwu5tVLDZ) | [A Cor do Ar](https://open.spotify.com/album/2YBUbVBrdYxKspYYn8qaYm) | 3:23 |
 | 85 | [Uncle Mud](https://open.spotify.com/track/18e5bQEwVAEOCziZeRNd7H) | [Mays Hounds](https://open.spotify.com/artist/0uyaofsOLmzcYezAAKtYkj) | [Deliverance](https://open.spotify.com/album/4JWS6dUdADr2OTwQucLVh6) | 3:49 |
 | 86 | [Brother Tom](https://open.spotify.com/track/1ckimmyMF4Q7Zpi5A6J0cj) | [The Peter Vogel Project](https://open.spotify.com/artist/5GfwW6PSwCFacrFumAFFKk) | [Brother Tom](https://open.spotify.com/album/3uxtWMymY3KdYgrRXyTjUE) | 3:24 |
+| 87 | [Shine on Above](https://open.spotify.com/track/0xCX8MwJva1UNak7liCS2e) | [Buried in Ashes](https://open.spotify.com/artist/383ORheYnz1YLgCugxJKsb) | [Shine on Above](https://open.spotify.com/album/0sZzZ9KUapfDETQm4hrDaV) | 3:51 |
+| 88 | [Kiss Me Under the Bad Decisions](https://open.spotify.com/track/5Fn3QeqNpy5aL0iH0GiJdY) | [S/ash66](https://open.spotify.com/artist/1xsscyfz0W3JGZSUmIqp68) | [I Ruined Christmas Again](https://open.spotify.com/album/6dP4TsevFEz6CFXouvBJ01) | 2:17 |
+| 89 | [Music to Me](https://open.spotify.com/track/3Wvm5TDj6xx7am68wNPdej) | [Matthew Bruce](https://open.spotify.com/artist/0gOjczvkySl2dLCAzhp52M) | [Music to Me](https://open.spotify.com/album/0nk3C7wBQ2qlv6nt3ywHuG) | 3:08 |
+| 90 | [Mudar de Piel](https://open.spotify.com/track/2iVaOqACkiNCF4MkM0NYfC) | [Danilo Pira](https://open.spotify.com/artist/7A4czDJpi2rhwdubWHp4X2) | [Mudar de Piel](https://open.spotify.com/album/1fsjBeNdhP2RtQPTOUMknM) | 3:16 |
+| 91 | [kinder aspirations](https://open.spotify.com/track/5VGg15Pk32cAuKHkDqXdIV) | [houseguest](https://open.spotify.com/artist/6XtyTmPj45U9yijIsLdpDQ) | [kinder aspirations](https://open.spotify.com/album/2PZ1zCBvPUSKzXnHLkDlFe) | 3:56 |
+| 92 | [Champagne & Caviar](https://open.spotify.com/track/0xBnzLuiZ7iQVB19QSOSa6) | [HOOLIGANO](https://open.spotify.com/artist/17nMcEbapxnmW7VT4qEwUg) | [Champagne & Caviar](https://open.spotify.com/album/7yxbHE9j9dTH7pDQqvvdvn) | 2:29 |
+| 93 | [Todo es Eventual](https://open.spotify.com/track/2Qjc1Lbxde8V6L7hUE7IM8) | [Sin Corona](https://open.spotify.com/artist/1lF60ZMoPORT3DnIGv8mRa) | [Todo es Eventual](https://open.spotify.com/album/4AJAg5p9P9se4fxDOMoIX1) | 4:15 |
+| 94 | [MENEMUKANMU](https://open.spotify.com/track/16kwA8VCsWGnJDAQ30QNHZ) | [HYPE](https://open.spotify.com/artist/2LlBDeqxDZeTbstDFXkuA6), [KENICHI YAMASAKI](https://open.spotify.com/artist/3YEsTlZbZZFI77vtjoJazN) | [MENEMUKANMU](https://open.spotify.com/album/5uo10Ip1sl1pJCpMns9DZ2) | 4:23 |
+| 95 | [Good Man](https://open.spotify.com/track/46PE7Vlt3n82t9A3WX9V2U) | [Carl Speaks](https://open.spotify.com/artist/4kYWW4xqLmYW5ocMbp2xwY) | [Good Man](https://open.spotify.com/album/7eCjOa8SmYhv0W1YIddrmf) | 3:49 |
+| 96 | [Näkemiin & Secundaa](https://open.spotify.com/track/3CKUOcYNNA7bwkmGO5Hq1l) | [Muupe B\. Horto](https://open.spotify.com/artist/6Dq8fIdjjfW20AXixOxyKa) | [Dörf](https://open.spotify.com/album/7qBnyrXwtdNaGiv3PHh9QO) | 1:59 |
+| 97 | [Schildwall der Frauen](https://open.spotify.com/track/2F2Zm96c1GcuRtzc12IXZC) | [LostViking75](https://open.spotify.com/artist/3hejWfbLzYlAUCMuZepOTU) | [Walhalla's Tore](https://open.spotify.com/album/4vVIBpxmealJ6WbAruZUz5) | 4:54 |
+| 98 | [One More Day](https://open.spotify.com/track/1XaTKUu0EH45mevZ4WKv29) | [SS.PERSIAN](https://open.spotify.com/artist/0OrIsLM9dCRG7SzGpzlhNJ) | [One More Day](https://open.spotify.com/album/36xvFfyP7EOBi9Deof9tSP) | 5:19 |
+| 99 | [Empty When You're Gone](https://open.spotify.com/track/0a24rQbZPkTcAaN4KN8fAv) | [DSYG](https://open.spotify.com/artist/3zc7Vpu3e393y4CoCzukQN), [soberparanoia](https://open.spotify.com/artist/5Gyuyf9Nu7B2DxIDBmJQ3f), [Don’t Stunt Ya Growth](https://open.spotify.com/artist/1Nw7xQt5qX9tRmFugfxlxr) | [Empty When You're Gone](https://open.spotify.com/album/6yBanXPj4h3H32ExxzpkF2) | 2:35 |
+| 100 | [Then I Looked At You \(Tír na nÓg\)](https://open.spotify.com/track/0tEQmp7WJpC3Ry6F5HUZnY) | [Ty McElroy](https://open.spotify.com/artist/4Gf1eXHCYpPISY8tYCHzI9), [Grant Nesmith](https://open.spotify.com/artist/4wetEkSdgGinGlReTyLCzG) | [Then I Looked At You \(Tír na nÓg\)](https://open.spotify.com/album/5g0iHEhyTDmn14QCu7KuPE) | 3:52 |
+| 101 | [Glücksgefühle](https://open.spotify.com/track/5dj9XChx45S4mgwSqpF9HE) | [Der Mika](https://open.spotify.com/artist/5RDMMbJKlOMHQPjvmbN9w0) | [Glücksgefühle](https://open.spotify.com/album/26zHpgEG1CGJ3lzZDJHOmz) | 3:01 |
+| 102 | [Dulce Coraza](https://open.spotify.com/track/17QTWbGxbesTLCjcfNRVhm) | [La Comanche](https://open.spotify.com/artist/3ZU45hZrcYZ3g5geokQQmg) | [Dulce Coraza](https://open.spotify.com/album/3rcS4BWrCdNmZMfTnmXUEp) | 4:02 |
+| 103 | [Non sono la tua bambola](https://open.spotify.com/track/3MigGr0K9NsWp9v9SBN3nQ) | [Klaudia DG](https://open.spotify.com/artist/0WyWixivFk2XT2nn8WTJRZ) | [Non sono la tua bambola](https://open.spotify.com/album/2MLgasDNDJyWMghnTaTwPk) | 2:43 |
 
-Snapshot ID: `AAANdRgdDhVaSpzew5EfHdNqcAywSx5/`
+Snapshot ID: `AAANhtB5gOuzHqBXhzSx6w4jjsw8iIKg`

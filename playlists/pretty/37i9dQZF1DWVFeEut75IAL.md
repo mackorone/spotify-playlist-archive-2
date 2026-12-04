@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVFeEut75IAL.md) - [plain]
 
 > The most calming classical music.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,356,292 likes - 146 songs - 9 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,356,666 likes - 146 songs - 9 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVFeEut75IAL.md) - [plain]
 | 17 | [Filma Solo](https://open.spotify.com/track/4SsDrt7HV1ECcJ2A7EHfLL) | [Gabríel Ólafs](https://open.spotify.com/artist/1vYrIm6O7VtBGszIWe75mB) | [Piano Works](https://open.spotify.com/album/0HYTxeKs2ySnsuAkwnwDrd) | 3:15 |
 | 18 | [Touch Her Soft Lips and Part \(From "Henry V"\)](https://open.spotify.com/track/5WEmDvDiRpE7p3y8SMMAPJ) | [William Walton](https://open.spotify.com/artist/6RsX7qYw5KVKiOjS8BxjL5), [The Cambridge Singers](https://open.spotify.com/artist/0daVGEYMVnQZ3NZIpIuFWn), [Aurora Orchestra](https://open.spotify.com/artist/0nrZ1B05azLrMkhTOFaoGJ), [John Rutter](https://open.spotify.com/artist/0qlhpgr87PEG89Jd5iRpxe) | [This Is the Day: Music on Royal Occasions](https://open.spotify.com/album/1EbxP2aC9lpKRDk5lhcO5Y) | 1:33 |
 | 19 | [Thaïs, Act II: Méditation](https://open.spotify.com/track/0gavEJ0UzuYXGi69dk8aSy) | [Jules Massenet](https://open.spotify.com/artist/1AoIc5YFH0aSFc4mKqBEeB), [Joshua Bell](https://open.spotify.com/artist/3Ka1nDpDzxDveEqUPzIeom), [Royal Philharmonic Orchestra](https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1), [Andrew Litton](https://open.spotify.com/artist/6YVQX2N8puDVWKE1StJVqn) | [Poème](https://open.spotify.com/album/2yfm52ZPze4778BSWM1jf1) | 5:20 |
-| 20 | [Kancheli: 33 Miniatures: No\. 3, Theme from "When Almonds Blossomed"](https://open.spotify.com/track/1mlZtJvP9bKIuTT0S9kQIH) | [Gia Kancheli](https://open.spotify.com/artist/5xW70tCVhylaxAg7oRl0H6), [Mariam Batsashvili](https://open.spotify.com/artist/5EfRmAMpdmiA8NDoBxGYci) | [Kancheli: When Almonds Blossomed](https://open.spotify.com/album/025dCC1pbeIyXanMf2QrLw) | 2:01 |
+| 20 | [Kancheli: 33 Miniatures: No\. 3, Theme from "When Almonds Blossomed"](https://open.spotify.com/track/1mlZtJvP9bKIuTT0S9kQIH) | [Giya Kancheli](https://open.spotify.com/artist/7eZXdqPC0XYtALWzaVjGLh), [Mariam Batsashvili](https://open.spotify.com/artist/5EfRmAMpdmiA8NDoBxGYci) | [Kancheli: When Almonds Blossomed](https://open.spotify.com/album/025dCC1pbeIyXanMf2QrLw) | 2:01 |
 | 21 | [Positano](https://open.spotify.com/track/6By3SpQrptW5IErRnCaR9S) | [Stephan Moccio](https://open.spotify.com/artist/25s9H1JQmTu3iuFzpXWUIg) | [Positano](https://open.spotify.com/album/5djBNJPkICIaN6MfNg14AC) | 3:27 |
 | 22 | [Adieux](https://open.spotify.com/track/1ymzdmQYjO3ThdlToYZnTq) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Adieux](https://open.spotify.com/album/5PPK24qrJdeoZBb8pVNWF6) | 2:55 |
 | 23 | [The Man I Love, Mirage in E\-Flat](https://open.spotify.com/track/6o1Tw94q7SX5AwwY8b2kD4) | [Lucas Debargue](https://open.spotify.com/artist/3gGFrz3hjzLPTKFwjzfm3n), [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4) | [The Man I Love, Mirage in E\-Flat](https://open.spotify.com/album/1Yzh9vvNXhR0PyI9skuryi) | 2:53 |

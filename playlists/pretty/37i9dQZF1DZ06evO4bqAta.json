@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 595380,
+  "num_followers": 595359,
   "original_name": "This Is Bob Dylan",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awy8gAAAAACUY31wQY2XD3WgwLIFJskt",
+  "snapshot_id": "aw4OAAAAAADn4RWJOUs2MqknfyUr9jeL",
   "tracks": [
     {
       "added_at": null,
@@ -819,8 +819,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Blonde On Blonde",
-        "url": "https://open.spotify.com/album/4NP1rhnsPdYpnyJP0p0k0L"
+        "name": "Oh Mercy",
+        "url": "https://open.spotify.com/album/18ue4s9PsV3WBw7kkzD689"
       },
       "artists": [
         {
@@ -828,9 +828,9 @@
           "url": "https://open.spotify.com/artist/74ASZWbe4lXaubB36ztrGX"
         }
       ],
-      "duration_ms": 426505,
-      "name": "Stuck Inside of Mobile with the Memphis Blues Again",
-      "url": "https://open.spotify.com/track/1NYTj6JEw3IOh4ggiBh82h"
+      "duration_ms": 180478,
+      "name": "Ring Them Bells",
+      "url": "https://open.spotify.com/track/1Y3VFY4mkLqMIkqxC51p6l"
     }
   ],
   "unique_name": "This Is Bob Dylan",

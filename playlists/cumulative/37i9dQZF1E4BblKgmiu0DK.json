@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Kaelis Virel, Eileen Noise, Die Mannequin and more",
+  "description": "With Die Mannequin, STACY, Eileen Noise and more",
   "name": "Renee Cassar Radio",
   "tracks": [
     {
@@ -1057,6 +1057,24 @@
     },
     {
       "album": {
+        "name": "Bad Seed Rising",
+        "url": "https://open.spotify.com/album/2n55Yy4sv8x2ACFDTAU09I"
+      },
+      "artists": [
+        {
+          "name": "Bad Seed Rising",
+          "url": "https://open.spotify.com/artist/1SQPpVksSrbif6zjT30Obe"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200000,
+      "name": "Bad Seed Rising",
+      "url": "https://open.spotify.com/track/30OdWrjBADhSyav9PCLyXl"
+    },
+    {
+      "album": {
         "name": "Tonight And The Rest Of My Life",
         "url": "https://open.spotify.com/album/5e3dHNK5bb3sg95F5VF7CZ"
       },
@@ -1378,7 +1396,7 @@
       ],
       "date_added": "2025-11-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 168853,
       "name": "Better This Way",
       "url": "https://open.spotify.com/track/7brQyMRAa0J1VfQUAauNhy"
@@ -2876,7 +2894,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 189044,
       "name": "County Fair Disaster",
       "url": "https://open.spotify.com/track/4Dka7PTrJoPVra8PNS4kiV"
@@ -3056,7 +3074,7 @@
       ],
       "date_added": "2026-04-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 213453,
       "name": "D Is For Dangerous",
       "url": "https://open.spotify.com/track/2w89uUFddutMqIZIw6FtcG"
@@ -3200,7 +3218,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 220150,
       "name": "Death of Me",
       "url": "https://open.spotify.com/track/16d0yg7oUxPbVwipccQ2L2"
@@ -3258,6 +3276,24 @@
       "duration_ms": 236139,
       "name": "Devils",
       "url": "https://open.spotify.com/track/13eCdD6vz9d2BzkiEb0VFG"
+    },
+    {
+      "album": {
+        "name": "Revenge of the Nearly Deads",
+        "url": "https://open.spotify.com/album/06cPgu1TGPbbMuziuNcwNY"
+      },
+      "artists": [
+        {
+          "name": "The Nearly Deads",
+          "url": "https://open.spotify.com/artist/02xGrkvi3hMrDW023OJNAc"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168969,
+      "name": "Diamond in the Rough",
+      "url": "https://open.spotify.com/track/1IglIQGYYMyGv9C38rzl5H"
     },
     {
       "album": {
@@ -3348,7 +3384,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 253846,
       "name": "Divine",
       "url": "https://open.spotify.com/track/50S1t4twWPp2FgUAhZZkRc"
@@ -3474,7 +3510,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 280620,
       "name": "Don't Cry - Powerful Rock - Sped Up",
       "url": "https://open.spotify.com/track/6pnC6yDJz9FSPuaD3Wu4Rl"
@@ -3730,7 +3766,7 @@
       ],
       "date_added": "2025-12-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 167786,
       "name": "Drawing a Blank",
       "url": "https://open.spotify.com/track/4uq8q972ePu8YT6cy2eTgj"
@@ -4072,7 +4108,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 229102,
       "name": "Every Last Thing",
       "url": "https://open.spotify.com/track/3BLqyrYxkmxlvwVtFhOvfM"
@@ -4664,7 +4700,7 @@
       ],
       "date_added": "2025-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 199133,
       "name": "Fragile",
       "url": "https://open.spotify.com/track/1zX3GyOLGPLO0ZBnvtGn3L"
@@ -4700,7 +4736,7 @@
       ],
       "date_added": "2026-04-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-20",
+      "date_removed": null,
       "duration_ms": 237080,
       "name": "Freaks Like Us",
       "url": "https://open.spotify.com/track/6FvEXczXsFq0P92Oe3prqs"
@@ -4826,7 +4862,7 @@
       ],
       "date_added": "2026-04-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 195146,
       "name": "Fuck You 2",
       "url": "https://open.spotify.com/track/3lOMHsQnZ5E6XXqz8fEMPD"
@@ -4916,7 +4952,7 @@
       ],
       "date_added": "2026-04-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 156683,
       "name": "Funeral Of A Good Grrl",
       "url": "https://open.spotify.com/track/2UOEWzQIGIwxxBdT64ZV8J"
@@ -5262,7 +5298,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 248124,
       "name": "Go Ahead - Ao Vivo",
       "url": "https://open.spotify.com/track/3JXSYJO4rpPT3P6OJeiALh"
@@ -5730,7 +5766,7 @@
       ],
       "date_added": "2026-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 226117,
       "name": "Hear Me Break",
       "url": "https://open.spotify.com/track/5YHeqtTgcGW19SOZA1ySB4"
@@ -6108,7 +6144,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 265161,
       "name": "Home Alive",
       "url": "https://open.spotify.com/track/1VQSz949m1JJAW6Txi0N4d"
@@ -7580,7 +7616,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 140368,
       "name": "Kennedy's Dad",
       "url": "https://open.spotify.com/track/5g7NRsc4Vk4H5F1gTze3ZU"
@@ -7706,7 +7742,7 @@
       ],
       "date_added": "2025-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 193587,
       "name": "Knock Me Out",
       "url": "https://open.spotify.com/track/45iyMCubmptie947BIWKdl"
@@ -7760,7 +7796,7 @@
       ],
       "date_added": "2026-05-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 188040,
       "name": "Ladylike",
       "url": "https://open.spotify.com/track/6IKbsDfLFuTxliuw0U3zEQ"
@@ -8394,7 +8430,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 276617,
       "name": "Lost & Found",
       "url": "https://open.spotify.com/track/7nitGpFPPNULZbGBniIv1v"
@@ -8412,7 +8448,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 155225,
       "name": "Love is Art",
       "url": "https://open.spotify.com/track/7btiHIJnBI10uE4BHfKpTO"
@@ -8564,7 +8600,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 191249,
       "name": "Madness",
       "url": "https://open.spotify.com/track/7EVqbCGN0bSKwmkooJphmv"
@@ -9832,7 +9868,7 @@
       ],
       "date_added": "2026-05-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 211291,
       "name": "Not Listening",
       "url": "https://open.spotify.com/track/38MVfDV99sgd5GaMvZrxRR"
@@ -12092,7 +12128,7 @@
       ],
       "date_added": "2026-09-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 234442,
       "name": "Shot to the Heart",
       "url": "https://open.spotify.com/track/4uoSBgdA5GDqpN6LN8SoPF"
@@ -12240,7 +12276,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-24",
+      "date_removed": null,
       "duration_ms": 188750,
       "name": "Snake Oil",
       "url": "https://open.spotify.com/track/6guKD661VTP8RApMXF9gPm"
@@ -12384,7 +12420,7 @@
       ],
       "date_added": "2025-12-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 193899,
       "name": "So What",
       "url": "https://open.spotify.com/track/17mDkw99uAJnjFOXeDuLbE"
@@ -13312,7 +13348,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 208385,
       "name": "The Clock",
       "url": "https://open.spotify.com/track/54lXd0GcFZShE6K8QCC1UF"
@@ -13420,7 +13456,7 @@
       ],
       "date_added": "2026-09-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 177187,
       "name": "The One",
       "url": "https://open.spotify.com/track/1qURvQI23nMGYzRyt8dGNF"
@@ -13474,7 +13510,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 266386,
       "name": "The Pretender",
       "url": "https://open.spotify.com/track/5aWZYkmFgLC9XAUNJimLjz"
@@ -14242,7 +14278,7 @@
       ],
       "date_added": "2026-03-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 234640,
       "name": "Upside Down Cross",
       "url": "https://open.spotify.com/track/0lM3X9CdTPbL5B7wnFsBs8"
@@ -14548,7 +14584,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 253136,
       "name": "We Should Never Be Alone",
       "url": "https://open.spotify.com/track/4brZGwllzw61JLPFM7hnbt"
@@ -14728,7 +14764,7 @@
       ],
       "date_added": "2026-03-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-06",
+      "date_removed": null,
       "duration_ms": 169173,
       "name": "What's It Gonna Be",
       "url": "https://open.spotify.com/track/5DDd2Gq55LpJYmmoRYLqqe"
@@ -14926,7 +14962,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 162933,
       "name": "Whyyawannabringmedown",
       "url": "https://open.spotify.com/track/1jGNjpHdQVaMBeSnpCv5Jy"
@@ -15034,7 +15070,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-24",
+      "date_removed": null,
       "duration_ms": 199186,
       "name": "Wolves at the Door",
       "url": "https://open.spotify.com/track/6a727qR2qmlyHgw7wLE3sV"
@@ -15196,7 +15232,7 @@
       ],
       "date_added": "2026-05-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 154386,
       "name": "You Don't Know Me",
       "url": "https://open.spotify.com/track/5rmvHsh0W46tZWioPDNlwa"

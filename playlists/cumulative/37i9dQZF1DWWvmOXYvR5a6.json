@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-04-20",
-  "description": "Trendy x Chill K-Hip Hop.  (Cover: Colde) (\ud2b8\ub80c\ub514 x \uce60! \uc138\ub828\ub418\uace0 \ub4e3\uae30 \ud3b8\ud55c \ud799\ud569\uc74c\uc545\ub4e4\uc744 \uc990\uaca8\ubcf4\uc138\uc694.) ",
+  "description": "Trendy x Chill K-Hip Hop.  (Cover: Kanto) (\ud2b8\ub80c\ub514 x \uce60! \uc138\ub828\ub418\uace0 \ub4e3\uae30 \ud3b8\ud55c \ud799\ud569\uc74c\uc545\ub4e4\uc744 \uc990\uaca8\ubcf4\uc138\uc694.) ",
   "name": "TrenChill K-Hip Hop",
   "tracks": [
     {
@@ -4694,6 +4694,24 @@
       "duration_ms": 174493,
       "name": "Ethics",
       "url": "https://open.spotify.com/track/1LUrUB4aM5sMOulZDvQxZb"
+    },
+    {
+      "album": {
+        "name": "EU rodeo",
+        "url": "https://open.spotify.com/album/31aVv9Q9u7Lp6e7AcS6Ba9"
+      },
+      "artists": [
+        {
+          "name": "THUGBOYY",
+          "url": "https://open.spotify.com/artist/7FuTAPO4AnPd3cvD648Dxs"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117333,
+      "name": "EU rodeo",
+      "url": "https://open.spotify.com/track/6zoRkJ8XBXykxZdVyLtutg"
     },
     {
       "album": {
@@ -10912,7 +10930,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 183428,
       "name": "NEW AMBITION SOUND!",
       "url": "https://open.spotify.com/track/0U9DUG6WjqUjRsvEMziUJC"
@@ -14002,6 +14020,28 @@
       "duration_ms": 212857,
       "name": "She's from LA",
       "url": "https://open.spotify.com/track/3xu6DqwH6gVSds158Flc05"
+    },
+    {
+      "album": {
+        "name": "L1F3",
+        "url": "https://open.spotify.com/album/2MC8Bpc5UoIxAz1uWiV8GD"
+      },
+      "artists": [
+        {
+          "name": "Kanto",
+          "url": "https://open.spotify.com/artist/1Pr77yszl1ikj6k9sy4Cju"
+        },
+        {
+          "name": "JUNHEE",
+          "url": "https://open.spotify.com/artist/19edNqjH3rTGrvHs9VF9Xe"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226341,
+      "name": "SHEETS",
+      "url": "https://open.spotify.com/track/73cAvVWN4Cu470hpvVTd1M"
     },
     {
       "album": {
@@ -18422,7 +18462,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 171989,
       "name": "\uc18c\ub77c\uc0c9(Serenity)",
       "url": "https://open.spotify.com/track/38H4u9icNiBSxnKZM61Wgp"

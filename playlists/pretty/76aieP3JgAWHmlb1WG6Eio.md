@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/76aieP3JgAWHmlb1WG6Eio.md) - [plain]
 
 > 
 
-[Bram Bloemen](https://open.spotify.com/user/21mzyyu2wqo4fyajrorwxm2dq) - 0 likes - 196 songs - 13 hr 8 min
+[Bram Bloemen](https://open.spotify.com/user/21mzyyu2wqo4fyajrorwxm2dq) - 0 likes - 199 songs - 13 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -204,5 +204,8 @@ pretty - [cumulative](/playlists/cumulative/76aieP3JgAWHmlb1WG6Eio.md) - [plain]
 | 194 | [1.1\_3\-oneor0.wma](https://open.spotify.com/track/66LSGgGsvhqvnDP0inq4pw) | [Mac Quayle](https://open.spotify.com/artist/3HLApxqtvULlffnRnW88O8) | [Mr\. Robot, Vol\. 1 \(Original Television Series Soundtrack\)](https://open.spotify.com/album/012oKUlmu9qA84z4kYrOAj) | 3:07 |
 | 195 | [One Simple Idea](https://open.spotify.com/track/3C12og48CWBrxVV2FK6Dhw) | [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Inception \(Music from the Motion Picture\)](https://open.spotify.com/album/2qvA7HmSg1iM6XMiFF76dp) | 2:28 |
 | 196 | [Norman](https://open.spotify.com/track/0r3ORGlp6TvNLxYJH1A7G8) | [Steven Price](https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK) | [Fury \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5CuCzQvtWe5Pbhmy5o12Lv) | 2:50 |
+| 197 | [Journey Sequence](https://open.spotify.com/track/3FrevVKgfRQfBh9oGxnjaE) | [Max Richter](https://open.spotify.com/artist/2VZNmg4vCnew4Pavo8zDdW) | [Ad Astra \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7A0KkKcwRKJYLrWQQsO3bH) | 3:20 |
+| 198 | [Dumbledore's Farewell](https://open.spotify.com/track/0bmb8jg6ljmt8qBmIsMNvL) | [Nicholas Hooper](https://open.spotify.com/artist/6S9bLkEZSVIcY18RNcNG50) | [Harry Potter And The Half\-Blood Prince: Original Motion Picture Soundtrack](https://open.spotify.com/album/2xXblCIb5G6ji70efT7THx) | 2:22 |
+| 199 | [Emma](https://open.spotify.com/track/4TuGt2O2iqrisOsNQNrL0j) | [Steven Price](https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK) | [Fury \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5CuCzQvtWe5Pbhmy5o12Lv) | 2:35 |
 
-Snapshot ID: `AAAAmrE4P7+98t1VKzkY6z2NGNaMqlQa`
+Snapshot ID: `AAAAnQaeDV7KidACSVNXztUtcaC13uP+`

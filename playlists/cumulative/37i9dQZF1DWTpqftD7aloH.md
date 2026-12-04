@@ -4,7 +4,7 @@
 
 > No caminho para igreja, trabalho ou voltando para casa, louve ao Senhor em todo o tempo.
 
-525 songs - 2 day 2 hr 53 min
+526 songs - 2 day 3 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -178,6 +178,7 @@
 | [Eu Tenho um Pai](https://open.spotify.com/track/0a0h6tLDv7tDUaL4EsQIV4) | [Virginia Arruda](https://open.spotify.com/artist/5RUMApncGMcAxDhgg7akQa), [Pr\. Lucas](https://open.spotify.com/artist/5uBdPagL8e7AwfIzrM8zuS) | [Eu Tenho um Pai](https://open.spotify.com/album/6vuQGR2TDY2u1pUPQdKSkV) | 4:39 | 2024-10-25 | 2025-02-16 |
 | [Eu Tenho uma Promessa](https://open.spotify.com/track/1QeiFzV3c26r6k9g6s5iFY) | [Kailane Frauches](https://open.spotify.com/artist/4Gbrv0tqC8CkFU639l5VjD), [Todah Music](https://open.spotify.com/artist/1A5kGvmKIVtX7NhcbtTZJY) | [Eu Tenho uma Promessa](https://open.spotify.com/album/29IH8z7nCBUzWPsf2Z4iVc) | 4:31 | 2025-05-23 |  |
 | [Eu Tenho Você \(Ao Vivo\)](https://open.spotify.com/track/2FG6DJRP9URLUHWn8GDYex) | [Incendiários](https://open.spotify.com/artist/2jEIa3BLL1ZFailXlZGm0x), [Marcelo Markes](https://open.spotify.com/artist/6SuvEQMnKI1I4rfErcOdi2) | [Eu Tenho Você \(Ao Vivo\)](https://open.spotify.com/album/28YHRkBPCjYKUx3Yn7G00T) | 7:51 | 2023-10-06 | 2025-05-24 |
+| [Eu Vou \- Ao Vivo](https://open.spotify.com/track/4YAoTTQIiaMc37309bOjtX) | [Ministério Zoe](https://open.spotify.com/artist/6bxqwbU9pD8GXcuSmNSSHU) | [Eu Vou \(Ao Vivo\)](https://open.spotify.com/album/0dZnuPgRHF7sGF5ttPVghh) | 11:25 | 2026-04-10 |  |
 | [Eu Vou Construir](https://open.spotify.com/track/4DVIA9RLre5v407SeMerY3) | [Nívea Soares](https://open.spotify.com/artist/7FJXPSSrHgr0YDfeiQ63uk) | [Eu Vou Construir](https://open.spotify.com/album/4KeInSoEi4lcW498jnvbdH) | 6:49 | 2023-07-07 | 2023-09-02 |
 | [Eu Vou Orar \- Ao Vivo](https://open.spotify.com/track/7wZQH168Uz7cZQbLyoid2U) | [Nair Nany](https://open.spotify.com/artist/2FytFld4ckIocJkdotYqho) | [Eu Vou Orar \(Ao Vivo\)](https://open.spotify.com/album/13tq7LjAnlaJCzbICKvp6W) | 22:36 | 2025-11-30 | 2026-01-06 |
 | [Excelso Criador \- Ao Vivo](https://open.spotify.com/track/2IuwD2nnXDdSjE8nW72U5C) | [Mateus Brito](https://open.spotify.com/artist/12sMRxeNux6TB0Kz1rVcLN), [Julliany Souza](https://open.spotify.com/artist/0d71FlLkqZzdpEQifcngQq) | [Excelso Criador \(Ao Vivo\)](https://open.spotify.com/album/6KWEGW4sFieBrSk4OGxcW5) | 8:36 | 2024-07-19 | 2024-11-19 |
@@ -491,7 +492,7 @@
 | [Um Refrão Pra Sua Alma](https://open.spotify.com/track/4wQtpt8H34SIyIvz4FG5Mx) | [Leandro Borges](https://open.spotify.com/artist/1W08UTn6HSj0dHarQE7ReQ), [Julia Vitória](https://open.spotify.com/artist/6tLHGlt7L7raSf6vr96hWi) | [Um Refrão Pra Sua Alma](https://open.spotify.com/album/4ZutxcTq9XmVHdKhGto4OI) | 4:16 | 2022-09-09 | 2024-08-17 |
 | [Uma Nova História \- Acústico](https://open.spotify.com/track/2xyhQb4ybKZzd8AdtqDEcB) | [Fernandinho](https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY) | [Acústico](https://open.spotify.com/album/5WSufwHXuerKqxUiLZQ5To) | 4:38 | 2022-09-09 | 2025-02-15 |
 | [Unidos em Fé](https://open.spotify.com/track/38jE2OTK942nevMNlcPZg9) | [fhop music](https://open.spotify.com/artist/0V208yTQ5OGOUBZuszu6Fn), [Upstream Quest](https://open.spotify.com/artist/2f66U8Hf5HyZ251ZbIrRgv), [fhop camps](https://open.spotify.com/artist/4bgLn3V7COx7sLc2h8Mbvv) | [Unidos em Fé](https://open.spotify.com/album/3DVwdMLFGY4DcUHRPUgiMo) | 4:36 | 2025-10-03 | 2025-11-13 |
-| [Unção Pelo Ar \- Ao Vivo](https://open.spotify.com/track/51K9AGSwKC6QTEMt7ic35E) | [Gabi Sampaio](https://open.spotify.com/artist/1mwuQroxtrC6ANU2Jwb8ZQ), [SOM DO CÉU](https://open.spotify.com/artist/4Tq5E0plsM6uNnLmxJWKNp), [Nívea Izabella](https://open.spotify.com/artist/22dXmOwdGFFSJhRnB9oXWJ) | [Unção Pelo Ar \(Ao Vivo\)](https://open.spotify.com/album/1vf5HDDGqzLvBsNV92pA22) | 10:41 | 2024-04-26 |  |
+| [Unção Pelo Ar \- Ao Vivo](https://open.spotify.com/track/51K9AGSwKC6QTEMt7ic35E) | [Gabi Sampaio](https://open.spotify.com/artist/1mwuQroxtrC6ANU2Jwb8ZQ), [SOM DO CÉU](https://open.spotify.com/artist/4Tq5E0plsM6uNnLmxJWKNp), [Nívea Izabella](https://open.spotify.com/artist/22dXmOwdGFFSJhRnB9oXWJ) | [Unção Pelo Ar \(Ao Vivo\)](https://open.spotify.com/album/1vf5HDDGqzLvBsNV92pA22) | 10:41 | 2024-04-26 | 2026-12-03 |
 | [Vai Passar \- Acústico](https://open.spotify.com/track/1hFe34pro0Dt4a74njqOhB) | [Isadora Pompeo](https://open.spotify.com/artist/0f59qYByNYzspwAr7huTSB) | [Vai Passar \(Acústico\)](https://open.spotify.com/album/7fstEEn2fBN6WM4zE12Ovm) | 4:45 | 2022-09-09 | 2023-03-12 |
 | [Vai Valer a Pena](https://open.spotify.com/track/7fzImqefMkagp3jEeKtdVy) | [Juliano Son](https://open.spotify.com/artist/1eKT4nyBWQbYdHm19DrV2P) | [Pra que outros possam viver](https://open.spotify.com/album/0hPCxbrJbUeArwhQpBbq2h) | 6:26 | 2022-09-09 | 2024-12-21 |
 | [Vem Habitar](https://open.spotify.com/track/1FDIMAX5iHWzygoJwDTHHp) | [Alessandro Vilas Boas](https://open.spotify.com/artist/7nMA5jUpayvsedWUkX9lx7), [ONE\-Sounds](https://open.spotify.com/artist/71awyf4ddRgZM3UXc9s7ki) | [Filho do Homem](https://open.spotify.com/album/6Jpo32Eydd58JyX8HzA0b1) | 7:09 | 2025-08-22 | 2026-04-11 |

@@ -1803,6 +1803,24 @@
     },
     {
       "album": {
+        "name": "PROJECT X",
+        "url": "https://open.spotify.com/album/2UNJOZcWFBhtjUrKBNS9bc"
+      },
+      "artists": [
+        {
+          "name": "Key Glock",
+          "url": "https://open.spotify.com/artist/0RESbWvOMyua0yuyVrztJ5"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156386,
+      "name": "DUMMY",
+      "url": "https://open.spotify.com/track/3MeZ6RlUUq95xFutvvZ9n2"
+    },
+    {
+      "album": {
         "name": "East Memphis Maniac",
         "url": "https://open.spotify.com/album/5OEoU8caLGSPsLPGomY3PH"
       },

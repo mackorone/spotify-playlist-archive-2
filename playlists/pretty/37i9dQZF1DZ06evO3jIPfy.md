@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3jIPfy.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 104,394 likes - 50 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 104,411 likes - 50 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3jIPfy.md) - [plain]
 | 49 | [Unaccompanied Cello Suite No\. 2 in D Minor, BWV 1008: III\. Courante](https://open.spotify.com/track/1xvvuNKdndTwtS6EH4AxFZ) | [Johann Sebastian Bach](https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408), [Yo\-Yo Ma](https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk) | [Six Evolutions \- Bach: Cello Suites](https://open.spotify.com/album/6XaCGjrIRFiS5D5IVg66vb) | 1:48 |
 | 50 | [Attaboy](https://open.spotify.com/track/2Y0tFR4iYR57EnBK4mf34l) | [Stuart Duncan](https://open.spotify.com/artist/53pmIwVqcTM68qW6PVhjW2), [Edgar Meyer](https://open.spotify.com/artist/7jkhwa4XMe9XSt1r0AWNqD), [Chris Thile](https://open.spotify.com/artist/1dyGPAYZZHHW6WIqwKN5QF), [Yo\-Yo Ma](https://open.spotify.com/artist/5Dl3HXZjG6ZOWT5cV375lk) | [The Goat Rodeo Sessions](https://open.spotify.com/album/3P7xbl4YB4T73vWRHgcHMa) | 5:41 |
 
-Snapshot ID: `awy8gAAAAABt0XrICsw+FtnJ3rqgDyrt`
+Snapshot ID: `aw4OAAAAAADsh6FlCZ3tcJQOdF0pnINs`

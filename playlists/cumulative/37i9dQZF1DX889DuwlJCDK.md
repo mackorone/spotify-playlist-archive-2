@@ -4,7 +4,7 @@
 
 > 新進気鋭の邦ロックサウンドをひとつのプレイリストに。cover: 終活クラブ
 
-2,087 songs - 5 day 6 hr 19 min
+2,088 songs - 5 day 6 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1034,7 +1034,7 @@
 | [たぶん、愛](https://open.spotify.com/track/56jN79KhF1sdSyo6ZVnff5) | [なきごと](https://open.spotify.com/artist/0TuzJGIGYfXb4jIlr4flYl) | [たぶん、愛](https://open.spotify.com/album/41bq7AYY8Io7xZJ9qees2I) | 3:11 | 2025-04-08 | 2025-05-17 |
 | [たぶん悪魔が](https://open.spotify.com/track/5b0g5HwI78H21tN7sTq5zS) | [ゆうらん船](https://open.spotify.com/artist/4SDLL3cZT6a7CKfcOreWZm) | [MY CHEMICAL ROMANCE](https://open.spotify.com/album/2Rsi3rsTQuOZTJECcFh2zn) | 3:57 | 2025-07-08 | 2025-08-18 |
 | [たべすぎ！いもたれ！](https://open.spotify.com/track/6cYZtFTP5YhU5QMhLHIBfG) | [Guiba](https://open.spotify.com/artist/2sQDtRUhEQYV97PR2EWESN) | [新しい！](https://open.spotify.com/album/2iDTny8iF1dmT69Ehsb1xK) | 1:12 | 2026-11-17 | 2026-11-25 |
-| [たゆたね](https://open.spotify.com/track/0rERyzEzEhFDlovyksAU7M) | [rubens](https://open.spotify.com/artist/00hFIHBsO61UDTsJ3iym1T) | [たゆたね](https://open.spotify.com/album/44HqbURRhQO1ZPhPaHphN0) | 5:26 | 2026-11-24 |  |
+| [たゆたね](https://open.spotify.com/track/0rERyzEzEhFDlovyksAU7M) | [rubens](https://open.spotify.com/artist/00hFIHBsO61UDTsJ3iym1T) | [たゆたね](https://open.spotify.com/album/44HqbURRhQO1ZPhPaHphN0) | 5:26 | 2026-11-24 | 2026-12-03 |
 | [たられば](https://open.spotify.com/track/4yYsNhxb8oyU8jKPFUZeG4) | [ガラクタ](https://open.spotify.com/artist/7lcx8q6UJSp5VnlV0FRJOA) | [たられば](https://open.spotify.com/album/5t3hoO6482UAbnF8rN5orm) | 2:40 | 2026-04-14 | 2026-08-26 |
 | [だから僕は音楽を辞めた](https://open.spotify.com/track/5j7ixaLeGTGSv4DzKs0pCM) | [ヨルシカ](https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik) | [だから僕は音楽を辞めた](https://open.spotify.com/album/4b9nOSXSf1LROzgfYFxdxI) | 4:02 | 2023-11-27 | 2024-12-18 |
 | [だって眩しくて](https://open.spotify.com/track/7facN99tw4e96msXrdPRcm) | [Sundae May Club](https://open.spotify.com/artist/75EyBBrypGbb1fNT8dagLM) | [なみなみならぬ](https://open.spotify.com/album/2VvUBERRms5ZubnGCd3G2r) | 2:54 | 2026-04-21 | 2026-08-26 |
@@ -1590,6 +1590,7 @@
 | [君とParadiso](https://open.spotify.com/track/1xUgSvJTDmpx6ff3iesKRu) | [セブンス・ベガ](https://open.spotify.com/artist/4vTpw8jh1edDWj0ATZYgd7) | [君とParadiso](https://open.spotify.com/album/6C2JYnPf5SN2TwhanqnFWn) | 4:06 | 2025-07-08 | 2025-07-18 |
 | [君と指](https://open.spotify.com/track/1sYucVpMuUrNDNUVLY0l60) | [アンと私](https://open.spotify.com/artist/77KkjvrS1UpnQX2KldfB1J) | [君と指](https://open.spotify.com/album/2hhf7qDCYmg7ywCrHNQSSd) | 2:49 | 2026-09-01 | 2026-09-16 |
 | [君と癖](https://open.spotify.com/track/4bpZMZWxnYc9zDejhHgjbN) | [yutori](https://open.spotify.com/artist/4XFmgxfJrxEHZ1nLXf2Zv0) | [君と癖](https://open.spotify.com/album/425Y4ywoE1Ab2GNCXWEjU7) | 3:58 | 2023-07-27 | 2024-12-18 |
+| [君に、いつか。](https://open.spotify.com/track/6NMMNtnSkkA4pODjnsUoDs) | [明くる夜の羊](https://open.spotify.com/artist/0a6W3KiBwHJQwCbh5blGwi) | [日々を越えて](https://open.spotify.com/album/3lfITVglirdj8SQIHBjvP7) | 3:13 | 2026-12-01 |  |
 | [君にさよなら](https://open.spotify.com/track/5om7Qq6ot7zwUvv5Nxwi2p) | [Kaneyorimasaru](https://open.spotify.com/artist/5h5smZjPHUEDyYNuafjehf) | [君にさよなら](https://open.spotify.com/album/5tnV5FmdmPujh7fm44BbG9) | 4:19 | 2023-10-17 | 2023-10-19 |
 | [君に夢中!!](https://open.spotify.com/track/2Vu9VkTShTMN0LHhR0zGFu) | [浪漫派マシュマロ](https://open.spotify.com/artist/0Y2vXzpo1eVUcgIku1UQIn) | [君に夢中!!](https://open.spotify.com/album/5HX6NuxtG5ajeJpJB7FF5m) | 3:53 | 2024-10-15 | 2025-07-09 |
 | [君のことが大好きだ](https://open.spotify.com/track/3InZvawPwSGtiv3oCH3jEx) | [からあげ弁当](https://open.spotify.com/artist/3YCsPDGZvNkIqn5PxHE2uz) | [君のことが大好きだ](https://open.spotify.com/album/4vsjbvdje7UhvaQApSKAoL) | 1:58 | 2025-08-05 | 2025-08-13 |

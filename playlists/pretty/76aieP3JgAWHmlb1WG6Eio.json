@@ -6,7 +6,7 @@
     "name": "Bram Bloemen",
     "url": "https://open.spotify.com/user/21mzyyu2wqo4fyajrorwxm2dq"
   },
-  "snapshot_id": "AAAAmrE4P7+98t1VKzkY6z2NGNaMqlQa",
+  "snapshot_id": "AAAAnQaeDV7KidACSVNXztUtcaC13uP+",
   "tracks": [
     {
       "added_at": "2020-04-07 17:34:00",
@@ -3339,6 +3339,54 @@
       "duration_ms": 170844,
       "name": "Norman",
       "url": "https://open.spotify.com/track/0r3ORGlp6TvNLxYJH1A7G8"
+    },
+    {
+      "added_at": "2026-12-03 13:14:33",
+      "album": {
+        "name": "Ad Astra (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/7A0KkKcwRKJYLrWQQsO3bH"
+      },
+      "artists": [
+        {
+          "name": "Max Richter",
+          "url": "https://open.spotify.com/artist/2VZNmg4vCnew4Pavo8zDdW"
+        }
+      ],
+      "duration_ms": 200066,
+      "name": "Journey Sequence",
+      "url": "https://open.spotify.com/track/3FrevVKgfRQfBh9oGxnjaE"
+    },
+    {
+      "added_at": "2026-12-03 13:24:39",
+      "album": {
+        "name": "Harry Potter And The Half-Blood Prince: Original Motion Picture Soundtrack",
+        "url": "https://open.spotify.com/album/2xXblCIb5G6ji70efT7THx"
+      },
+      "artists": [
+        {
+          "name": "Nicholas Hooper",
+          "url": "https://open.spotify.com/artist/6S9bLkEZSVIcY18RNcNG50"
+        }
+      ],
+      "duration_ms": 142253,
+      "name": "Dumbledore's Farewell",
+      "url": "https://open.spotify.com/track/0bmb8jg6ljmt8qBmIsMNvL"
+    },
+    {
+      "added_at": "2026-12-03 13:34:42",
+      "album": {
+        "name": "Fury (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5CuCzQvtWe5Pbhmy5o12Lv"
+      },
+      "artists": [
+        {
+          "name": "Steven Price",
+          "url": "https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK"
+        }
+      ],
+      "duration_ms": 155826,
+      "name": "Emma",
+      "url": "https://open.spotify.com/track/4TuGt2O2iqrisOsNQNrL0j"
     }
   ],
   "unique_name": "soundtracks",

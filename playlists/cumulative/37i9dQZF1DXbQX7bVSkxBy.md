@@ -2,7 +2,7 @@
 
 ### [Testify](https://open.spotify.com/playlist/37i9dQZF1DXbQX7bVSkxBy)
 
-> Raise a voice and testify the goodness of God\.  Cover: Malcolm Rue
+> Raise a voice and testify the goodness of God\.  Cover: Itohan
 
 626 songs - 2 day 1 hr 33 min
 

@@ -1,6 +1,6 @@
 {
   "description": "90\ub144\ub300\ub97c \uc218 \ub193\uc558\ub358 \uba85\uace1\ub4e4\uc744 \ub9cc\ub098\ubcf4\uc138\uc694.",
-  "num_followers": 22051,
+  "num_followers": 22057,
   "original_name": "90\ub144\ub300 \ubca0\uc2a4\ud2b8",
   "owner": {
     "name": "Spotify",
@@ -155,22 +155,6 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
-        "name": "Chapter 3",
-        "url": "https://open.spotify.com/album/0VGsALBGf70NwQBqF3LlNn"
-      },
-      "artists": [
-        {
-          "name": "god",
-          "url": "https://open.spotify.com/artist/7h3uRR9CdZGjnAY9stn0es"
-        }
-      ],
-      "duration_ms": 211253,
-      "name": "\ucd1b\ubd88\ud558\ub098",
-      "url": "https://open.spotify.com/track/2APM0MB4txhD5Oir3Ahae2"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
         "name": "\uc784\uc7ac\ubc941\uc9d1",
         "url": "https://open.spotify.com/album/5bRAb4iY8eF180lWtfsd2n"
       },
@@ -183,6 +167,22 @@
       "duration_ms": 250279,
       "name": "\uc774\ubc24\uc774\uc9c0\ub098\uba74",
       "url": "https://open.spotify.com/track/2bAMoEukdKb0Rk4u6IcUM3"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
+        "name": "Chapter 3",
+        "url": "https://open.spotify.com/album/0VGsALBGf70NwQBqF3LlNn"
+      },
+      "artists": [
+        {
+          "name": "god",
+          "url": "https://open.spotify.com/artist/7h3uRR9CdZGjnAY9stn0es"
+        }
+      ],
+      "duration_ms": 211253,
+      "name": "\ucd1b\ubd88\ud558\ub098",
+      "url": "https://open.spotify.com/track/2APM0MB4txhD5Oir3Ahae2"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -623,22 +623,6 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
-        "name": "Papaya 1st",
-        "url": "https://open.spotify.com/album/1Glo0W3cv0WvAZbrlnX4Kf"
-      },
-      "artists": [
-        {
-          "name": "Papaya",
-          "url": "https://open.spotify.com/artist/4y739qehPAFewYCj2YILWs"
-        }
-      ],
-      "duration_ms": 214026,
-      "name": "\ub0b4 \uc598\uae38 \ub4e4\uc5b4\ubd10",
-      "url": "https://open.spotify.com/track/6N4WEHW6yiudpF05o8cb1F"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
         "name": "PERFECT LOVE",
         "url": "https://open.spotify.com/album/5a9jEV89Z6yWa6zxam79of"
       },
@@ -655,18 +639,18 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
-        "name": "The Third Eye",
-        "url": "https://open.spotify.com/album/0B3aIlP9B06FS9oF1DIKxq"
+        "name": "Papaya 1st",
+        "url": "https://open.spotify.com/album/1Glo0W3cv0WvAZbrlnX4Kf"
       },
       "artists": [
         {
-          "name": "Kim Hyun Jung",
-          "url": "https://open.spotify.com/artist/43POv7qZZ3vVHxpa1kUZsO"
+          "name": "Papaya",
+          "url": "https://open.spotify.com/artist/4y739qehPAFewYCj2YILWs"
         }
       ],
-      "duration_ms": 207693,
-      "name": "Bruise",
-      "url": "https://open.spotify.com/track/6hXay0R9yHoV2FpmrXpepw"
+      "duration_ms": 214026,
+      "name": "\ub0b4 \uc598\uae38 \ub4e4\uc5b4\ubd10",
+      "url": "https://open.spotify.com/track/6N4WEHW6yiudpF05o8cb1F"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -683,6 +667,22 @@
       "duration_ms": 234888,
       "name": "White",
       "url": "https://open.spotify.com/track/37Bv9wyQg01DjaMe4uj93a"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
+        "name": "The Third Eye",
+        "url": "https://open.spotify.com/album/0B3aIlP9B06FS9oF1DIKxq"
+      },
+      "artists": [
+        {
+          "name": "Kim Hyun Jung",
+          "url": "https://open.spotify.com/artist/43POv7qZZ3vVHxpa1kUZsO"
+        }
+      ],
+      "duration_ms": 207693,
+      "name": "Bruise",
+      "url": "https://open.spotify.com/track/6hXay0R9yHoV2FpmrXpepw"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -719,22 +719,6 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
-        "name": "Rouge",
-        "url": "https://open.spotify.com/album/6zVFnvhl88fdYTOQNBkySs"
-      },
-      "artists": [
-        {
-          "name": "Baek Z Young",
-          "url": "https://open.spotify.com/artist/3l0MJ9LCiBlMyOMaz485Q5"
-        }
-      ],
-      "duration_ms": 226377,
-      "name": "Dash",
-      "url": "https://open.spotify.com/track/1dal60q6fDKWx4Y1Xtf6tC"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
         "name": "Seotaiji and Boys II",
         "url": "https://open.spotify.com/album/2Jtnnru7rcvRnU4tywT4X7"
       },
@@ -747,6 +731,22 @@
       "duration_ms": 277160,
       "name": "To You",
       "url": "https://open.spotify.com/track/35gsxb0rqBnLX7G3TwCulU"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
+        "name": "Rouge",
+        "url": "https://open.spotify.com/album/6zVFnvhl88fdYTOQNBkySs"
+      },
+      "artists": [
+        {
+          "name": "Baek Z Young",
+          "url": "https://open.spotify.com/artist/3l0MJ9LCiBlMyOMaz485Q5"
+        }
+      ],
+      "duration_ms": 226377,
+      "name": "Dash",
+      "url": "https://open.spotify.com/track/1dal60q6fDKWx4Y1Xtf6tC"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -799,22 +799,6 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
-        "name": "School Byeolgok",
-        "url": "https://open.spotify.com/album/18P1aqSLQA9WdNljjEhv9q"
-      },
-      "artists": [
-        {
-          "name": "SECHSKIES",
-          "url": "https://open.spotify.com/artist/6uRyNreOHUvWPNGnKfIo27"
-        }
-      ],
-      "duration_ms": 240560,
-      "name": "The way this guy lives",
-      "url": "https://open.spotify.com/track/3zpTFOea1bEMJxj0gwBDSZ"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
         "name": "Seotaiji and Boys IV",
         "url": "https://open.spotify.com/album/6wZ64exaxdBrA0bK1zciva"
       },
@@ -831,6 +815,22 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
+        "name": "School Byeolgok",
+        "url": "https://open.spotify.com/album/18P1aqSLQA9WdNljjEhv9q"
+      },
+      "artists": [
+        {
+          "name": "SECHSKIES",
+          "url": "https://open.spotify.com/artist/6uRyNreOHUvWPNGnKfIo27"
+        }
+      ],
+      "duration_ms": 240560,
+      "name": "The way this guy lives",
+      "url": "https://open.spotify.com/track/3zpTFOea1bEMJxj0gwBDSZ"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
         "name": "Let Me Love",
         "url": "https://open.spotify.com/album/0GanXCG4Dw1hdhb4vVSMXM"
       },
@@ -843,6 +843,22 @@
       "duration_ms": 240653,
       "name": "\ub2e4\uc9d0",
       "url": "https://open.spotify.com/track/1aQwP7MaUmsCW65Pck7CLE"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
+        "name": "\ub9e8\ubc1c\uc758 \uccad\ucd98",
+        "url": "https://open.spotify.com/album/4ACjsPLOJaR6rLX9MQVHP1"
+      },
+      "artists": [
+        {
+          "name": "\ubc85",
+          "url": "https://open.spotify.com/artist/6ZCegWpMqRwxCCXNVmunVq"
+        }
+      ],
+      "duration_ms": 222982,
+      "name": "\ub9e8\ubc1c\uc758 \uccad\ucd98",
+      "url": "https://open.spotify.com/track/0JytKNtWz1sBQIlB4qwKwL"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -875,22 +891,6 @@
       "duration_ms": 228000,
       "name": "Just A Feeling - Original Version",
       "url": "https://open.spotify.com/track/7BrWFGg6iIfSVDO7IVKAbN"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
-        "name": "\ub9e8\ubc1c\uc758 \uccad\ucd98",
-        "url": "https://open.spotify.com/album/4ACjsPLOJaR6rLX9MQVHP1"
-      },
-      "artists": [
-        {
-          "name": "\ubc85",
-          "url": "https://open.spotify.com/artist/6ZCegWpMqRwxCCXNVmunVq"
-        }
-      ],
-      "duration_ms": 222982,
-      "name": "\ub9e8\ubc1c\uc758 \uccad\ucd98",
-      "url": "https://open.spotify.com/track/0JytKNtWz1sBQIlB4qwKwL"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -991,6 +991,22 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
+        "name": "\uc5c4\ub9c8\uc758 \uc77c\uae30",
+        "url": "https://open.spotify.com/album/4CtBSFdCGAiZ5GapzP9J3b"
+      },
+      "artists": [
+        {
+          "name": "WAX",
+          "url": "https://open.spotify.com/artist/5eBvKkLCbBNcsSxzrgahHZ"
+        }
+      ],
+      "duration_ms": 206706,
+      "name": "\uc624\ube60",
+      "url": "https://open.spotify.com/track/2BqE61QmxAj3ZKc0xt2mtx"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
         "name": "Power Bit Techno Space A",
         "url": "https://open.spotify.com/album/6z7TaPYMRd2qR50w7VTR7S"
       },
@@ -1019,22 +1035,6 @@
       "duration_ms": 210893,
       "name": "Returned Break up",
       "url": "https://open.spotify.com/track/20pRpdvWh7BLIKpRZVLhMF"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
-        "name": "\uc5c4\ub9c8\uc758 \uc77c\uae30",
-        "url": "https://open.spotify.com/album/4CtBSFdCGAiZ5GapzP9J3b"
-      },
-      "artists": [
-        {
-          "name": "WAX",
-          "url": "https://open.spotify.com/artist/5eBvKkLCbBNcsSxzrgahHZ"
-        }
-      ],
-      "duration_ms": 206706,
-      "name": "\uc624\ube60",
-      "url": "https://open.spotify.com/track/2BqE61QmxAj3ZKc0xt2mtx"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -1071,22 +1071,6 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
-        "name": "Power Bit Techno Space A",
-        "url": "https://open.spotify.com/album/6z7TaPYMRd2qR50w7VTR7S"
-      },
-      "artists": [
-        {
-          "name": "\uc2a4\ud398\uc774\uc2a4\uc5d0\uc774",
-          "url": "https://open.spotify.com/artist/5rP3DIvtsg7OlTqq0pI66Y"
-        }
-      ],
-      "duration_ms": 226893,
-      "name": "\uc131\uc219",
-      "url": "https://open.spotify.com/track/1Mr3U7Ku6Y30EShsQtGoiS"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
         "name": "Exchange Kg. M4",
         "url": "https://open.spotify.com/album/0r7DQWB1NLwAPxC4zlQoVJ"
       },
@@ -1099,6 +1083,22 @@
       "duration_ms": 226266,
       "name": "Speed",
       "url": "https://open.spotify.com/track/3c2FIZMJrhl7BrEEKHGiG0"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
+        "name": "Power Bit Techno Space A",
+        "url": "https://open.spotify.com/album/6z7TaPYMRd2qR50w7VTR7S"
+      },
+      "artists": [
+        {
+          "name": "\uc2a4\ud398\uc774\uc2a4\uc5d0\uc774",
+          "url": "https://open.spotify.com/artist/5rP3DIvtsg7OlTqq0pI66Y"
+        }
+      ],
+      "duration_ms": 226893,
+      "name": "\uc131\uc219",
+      "url": "https://open.spotify.com/track/1Mr3U7Ku6Y30EShsQtGoiS"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -1119,22 +1119,6 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
-        "name": "Choose My Life-U",
-        "url": "https://open.spotify.com/album/7apoRHFUdYNuaR5tRrOnPd"
-      },
-      "artists": [
-        {
-          "name": "S.E.S.",
-          "url": "https://open.spotify.com/artist/61HUG80Xma4rnXsqfZkzeM"
-        }
-      ],
-      "duration_ms": 213533,
-      "name": "\ub2ec\ub9ac\uae30",
-      "url": "https://open.spotify.com/track/6PxV0qSZZ4Wv4mtv4UcKWo"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
         "name": "The Reign",
         "url": "https://open.spotify.com/album/2mtlNInQJMycvTN1losasj"
       },
@@ -1147,6 +1131,22 @@
       "duration_ms": 225946,
       "name": "A-Yo",
       "url": "https://open.spotify.com/track/0VmxLVoAW9AR5cNm7JKIqY"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
+        "name": "Choose My Life-U",
+        "url": "https://open.spotify.com/album/7apoRHFUdYNuaR5tRrOnPd"
+      },
+      "artists": [
+        {
+          "name": "S.E.S.",
+          "url": "https://open.spotify.com/artist/61HUG80Xma4rnXsqfZkzeM"
+        }
+      ],
+      "duration_ms": 213533,
+      "name": "\ub2ec\ub9ac\uae30",
+      "url": "https://open.spotify.com/track/6PxV0qSZZ4Wv4mtv4UcKWo"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -1215,22 +1215,6 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
-        "name": "#007 Another Days\u2026",
-        "url": "https://open.spotify.com/album/0QMnDxAi0gDANQrGJMuxeq"
-      },
-      "artists": [
-        {
-          "name": "Kim Gun Mo",
-          "url": "https://open.spotify.com/artist/7ueOlHsDGBjqZfjpDj4oJO"
-        }
-      ],
-      "duration_ms": 176493,
-      "name": "The woman in the rain",
-      "url": "https://open.spotify.com/track/3mha9zJ31Ya9vSMhkcYnJF"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
         "name": "We Hate All Kinds of Violence... - The 1st Album",
         "url": "https://open.spotify.com/album/23Xh3YpgzRuJ2DAW5X7MsP"
       },
@@ -1243,6 +1227,22 @@
       "duration_ms": 264600,
       "name": "Descent of Warriors",
       "url": "https://open.spotify.com/track/0HiKR0bVxA7VJCShQ6HrUC"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
+        "name": "#007 Another Days\u2026",
+        "url": "https://open.spotify.com/album/0QMnDxAi0gDANQrGJMuxeq"
+      },
+      "artists": [
+        {
+          "name": "Kim Gun Mo",
+          "url": "https://open.spotify.com/artist/7ueOlHsDGBjqZfjpDj4oJO"
+        }
+      ],
+      "duration_ms": 176493,
+      "name": "The woman in the rain",
+      "url": "https://open.spotify.com/track/3mha9zJ31Ya9vSMhkcYnJF"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -1263,22 +1263,6 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
-        "name": "Now",
-        "url": "https://open.spotify.com/album/7u9Yum8NlMqnS8FtdgSZdO"
-      },
-      "artists": [
-        {
-          "name": "Fin.K.L",
-          "url": "https://open.spotify.com/artist/2aRLyjYp7WPr4EkjkI1gvS"
-        }
-      ],
-      "duration_ms": 211426,
-      "name": "Now",
-      "url": "https://open.spotify.com/track/2lo3hI7t1AQCCoeqrxYexu"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
         "name": "Summer",
         "url": "https://open.spotify.com/album/53RiRIKK0CzEHKGqVDN1XE"
       },
@@ -1291,54 +1275,6 @@
       "duration_ms": 245890,
       "name": "Summer Story (Sky Mix)",
       "url": "https://open.spotify.com/track/1fKwKMhJzkLcHfo3Hr4VQT"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
-        "name": "\ube44\ub828",
-        "url": "https://open.spotify.com/album/5UugLklhrCgoXmaqVue8X1"
-      },
-      "artists": [
-        {
-          "name": "\uad6c\ud53c",
-          "url": "https://open.spotify.com/artist/4kmE4cLvCDs9tBY18fwXs1"
-        }
-      ],
-      "duration_ms": 235213,
-      "name": "\ube44\ub828",
-      "url": "https://open.spotify.com/track/2saze3DWopH6ArRTxXN2nd"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
-        "name": "Myself",
-        "url": "https://open.spotify.com/album/6mlVLQt9U7RD7hYWWNwoe9"
-      },
-      "artists": [
-        {
-          "name": "Kim Gun Mo",
-          "url": "https://open.spotify.com/artist/7ueOlHsDGBjqZfjpDj4oJO"
-        }
-      ],
-      "duration_ms": 203693,
-      "name": "One Flew over the Cuckoo's Nest",
-      "url": "https://open.spotify.com/track/6ar1APgRyWIxHQotMgeYdM"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
-        "name": "Near",
-        "url": "https://open.spotify.com/album/5kQUU3anzMorpejpvGKNgc"
-      },
-      "artists": [
-        {
-          "name": "S#arp",
-          "url": "https://open.spotify.com/artist/4IQMpwDgwfxBhZPhiBq3I4"
-        }
-      ],
-      "duration_ms": 212662,
-      "name": "Tell Me, Tell Me",
-      "url": "https://open.spotify.com/track/2bwetLLe8jn43ikuOfjF5v"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -1359,18 +1295,18 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
-        "name": "Funky Diva",
-        "url": "https://open.spotify.com/album/4lRrvmz53grVtlVdRPU2UU"
+        "name": "\ube44\ub828",
+        "url": "https://open.spotify.com/album/5UugLklhrCgoXmaqVue8X1"
       },
       "artists": [
         {
-          "name": "Diva",
-          "url": "https://open.spotify.com/artist/0CI6MkDddUbiuI8T7V5ZcF"
+          "name": "\uad6c\ud53c",
+          "url": "https://open.spotify.com/artist/4kmE4cLvCDs9tBY18fwXs1"
         }
       ],
-      "duration_ms": 210076,
-      "name": "\uadf8\ub798",
-      "url": "https://open.spotify.com/track/3z6VUjAfvYveNtr31Mxe4V"
+      "duration_ms": 235213,
+      "name": "\ube44\ub828",
+      "url": "https://open.spotify.com/track/2saze3DWopH6ArRTxXN2nd"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -1391,6 +1327,70 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
+        "name": "Myself",
+        "url": "https://open.spotify.com/album/6mlVLQt9U7RD7hYWWNwoe9"
+      },
+      "artists": [
+        {
+          "name": "Kim Gun Mo",
+          "url": "https://open.spotify.com/artist/7ueOlHsDGBjqZfjpDj4oJO"
+        }
+      ],
+      "duration_ms": 203693,
+      "name": "One Flew over the Cuckoo's Nest",
+      "url": "https://open.spotify.com/track/6ar1APgRyWIxHQotMgeYdM"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
+        "name": "Funky Diva",
+        "url": "https://open.spotify.com/album/4lRrvmz53grVtlVdRPU2UU"
+      },
+      "artists": [
+        {
+          "name": "Diva",
+          "url": "https://open.spotify.com/artist/0CI6MkDddUbiuI8T7V5ZcF"
+        }
+      ],
+      "duration_ms": 210076,
+      "name": "\uadf8\ub798",
+      "url": "https://open.spotify.com/track/3z6VUjAfvYveNtr31Mxe4V"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
+        "name": "Now",
+        "url": "https://open.spotify.com/album/7u9Yum8NlMqnS8FtdgSZdO"
+      },
+      "artists": [
+        {
+          "name": "Fin.K.L",
+          "url": "https://open.spotify.com/artist/2aRLyjYp7WPr4EkjkI1gvS"
+        }
+      ],
+      "duration_ms": 211426,
+      "name": "Now",
+      "url": "https://open.spotify.com/track/2lo3hI7t1AQCCoeqrxYexu"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
+        "name": "Near",
+        "url": "https://open.spotify.com/album/5kQUU3anzMorpejpvGKNgc"
+      },
+      "artists": [
+        {
+          "name": "S#arp",
+          "url": "https://open.spotify.com/artist/4IQMpwDgwfxBhZPhiBq3I4"
+        }
+      ],
+      "duration_ms": 212662,
+      "name": "Tell Me, Tell Me",
+      "url": "https://open.spotify.com/track/2bwetLLe8jn43ikuOfjF5v"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
         "name": "\ub0a0\uac1c \uc783\uc740 \ucc9c\uc0ac",
         "url": "https://open.spotify.com/album/2FtHrfBijh49IGnbjtlScO"
       },
@@ -1403,6 +1403,22 @@
       "duration_ms": 226667,
       "name": "\ud504\ub85c\uc640 \uc544\ub9c8\uce04\uc5b4",
       "url": "https://open.spotify.com/track/4iYW28u7mpxEokJT2zPGmp"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
+        "name": "T.O.P - The 2nd Album",
+        "url": "https://open.spotify.com/album/6pu3g3bwekMRa0QWQ7XGyG"
+      },
+      "artists": [
+        {
+          "name": "SHINHWA",
+          "url": "https://open.spotify.com/artist/0jVvkFPa6YbFXQ3Qmhita0"
+        }
+      ],
+      "duration_ms": 281760,
+      "name": "T.O.P. (Twinkling Of Paradise)",
+      "url": "https://open.spotify.com/track/3b0Bt0CBAEesLLO0CifT5r"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -1455,22 +1471,6 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
-        "name": "T.O.P - The 2nd Album",
-        "url": "https://open.spotify.com/album/6pu3g3bwekMRa0QWQ7XGyG"
-      },
-      "artists": [
-        {
-          "name": "SHINHWA",
-          "url": "https://open.spotify.com/artist/0jVvkFPa6YbFXQ3Qmhita0"
-        }
-      ],
-      "duration_ms": 281760,
-      "name": "T.O.P. (Twinkling Of Paradise)",
-      "url": "https://open.spotify.com/track/3b0Bt0CBAEesLLO0CifT5r"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
         "name": "Cool Best",
         "url": "https://open.spotify.com/album/1zVmfOfaYgVnKPOgy4TZFA"
       },
@@ -1483,22 +1483,6 @@
       "duration_ms": 225098,
       "name": "\uc6b4\uba85",
       "url": "https://open.spotify.com/track/3BhXBoIr4YcQcf9mMVhoOG"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
-        "name": "Seotaiji and Boys",
-        "url": "https://open.spotify.com/album/53OG0dLStOizLfNxsD3LPr"
-      },
-      "artists": [
-        {
-          "name": "Seo Taiji and Boys",
-          "url": "https://open.spotify.com/artist/52Gsa9Zypqztm2DeNkQfCm"
-        }
-      ],
-      "duration_ms": 235013,
-      "name": "As the Night Goes On",
-      "url": "https://open.spotify.com/track/1uczIRSpydgkLAi8kfAwwV"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -1519,6 +1503,22 @@
     {
       "added_at": "2024-08-05 17:06:13",
       "album": {
+        "name": "Seotaiji and Boys",
+        "url": "https://open.spotify.com/album/53OG0dLStOizLfNxsD3LPr"
+      },
+      "artists": [
+        {
+          "name": "Seo Taiji and Boys",
+          "url": "https://open.spotify.com/artist/52Gsa9Zypqztm2DeNkQfCm"
+        }
+      ],
+      "duration_ms": 235013,
+      "name": "As the Night Goes On",
+      "url": "https://open.spotify.com/track/1uczIRSpydgkLAi8kfAwwV"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
         "name": "Wax02 : \ud654\uc7a5\uc744 \uace0\uce58\uace0",
         "url": "https://open.spotify.com/album/0lxaVhnSUrnsCreJm5sBj6"
       },
@@ -1531,6 +1531,22 @@
       "duration_ms": 202613,
       "name": "Money",
       "url": "https://open.spotify.com/track/09ZsaP4ytdLXSc9rHuScMR"
+    },
+    {
+      "added_at": "2024-08-05 17:06:13",
+      "album": {
+        "name": "\ub05d\uc5c6\ub294 \uc0ac\ub791\uc744 \uafc8\uafb8\uba70",
+        "url": "https://open.spotify.com/album/2VarrkK8GFFky0LxKqbnoR"
+      },
+      "artists": [
+        {
+          "name": "\ud669\uaddc\uc601",
+          "url": "https://open.spotify.com/artist/2L6DQNg4BMFogSjX2Vi2qJ"
+        }
+      ],
+      "duration_ms": 259775,
+      "name": "\ub098\ub294 \ubb38\uc81c\uc5c6\uc5b4",
+      "url": "https://open.spotify.com/track/6lzuJ5dVXJE3baoMePiO9x"
     },
     {
       "added_at": "2024-08-05 17:06:13",
@@ -1563,22 +1579,6 @@
       "duration_ms": 226066,
       "name": "Beauty and the Beast (OK? OK!)",
       "url": "https://open.spotify.com/track/2KxNT1oxH6WfFmCQnpRq7t"
-    },
-    {
-      "added_at": "2024-08-05 17:06:13",
-      "album": {
-        "name": "\ub05d\uc5c6\ub294 \uc0ac\ub791\uc744 \uafc8\uafb8\uba70",
-        "url": "https://open.spotify.com/album/2VarrkK8GFFky0LxKqbnoR"
-      },
-      "artists": [
-        {
-          "name": "\ud669\uaddc\uc601",
-          "url": "https://open.spotify.com/artist/2L6DQNg4BMFogSjX2Vi2qJ"
-        }
-      ],
-      "duration_ms": 259775,
-      "name": "\ub098\ub294 \ubb38\uc81c\uc5c6\uc5b4",
-      "url": "https://open.spotify.com/track/6lzuJ5dVXJE3baoMePiO9x"
     },
     {
       "added_at": "2024-08-05 17:06:13",

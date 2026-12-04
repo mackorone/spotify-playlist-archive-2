@@ -2580,7 +2580,7 @@
       ],
       "date_added": "2026-04-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 299389,
       "name": "Ama Baffalo Nama Elephant",
       "url": "https://open.spotify.com/track/0CyUpyCXdfg3j3aeNefnvE"
@@ -11124,7 +11124,7 @@
       ],
       "date_added": "2026-06-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 283582,
       "name": "Chocolate Gaga",
       "url": "https://open.spotify.com/track/0sz5lMk2ifLqcbqHTFVLeC"
@@ -11986,7 +11986,7 @@
       ],
       "date_added": "2026-07-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 252652,
       "name": "Commander",
       "url": "https://open.spotify.com/track/6PETjry7SA70CzGLjy9ePR"
@@ -30530,7 +30530,7 @@
       ],
       "date_added": "2026-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 332447,
       "name": "Khanyisa",
       "url": "https://open.spotify.com/track/3GsPtcvp0lpkBwoiFVnoN5"
@@ -33956,7 +33956,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 475763,
       "name": "Lomhlaba (feat. Nobuhle)",
       "url": "https://open.spotify.com/track/7rQ07dU4g2HFcRlj5jX8xV"
@@ -39602,6 +39602,24 @@
       "duration_ms": 273554,
       "name": "My wallpaper feat Ayarhkay",
       "url": "https://open.spotify.com/track/24Ts5b6SgQHwz6QYl0zT3F"
+    },
+    {
+      "album": {
+        "name": "My wallpaper feat Ayarhkay",
+        "url": "https://open.spotify.com/album/1PFrCTKhxVLFhM9wiKhJn7"
+      },
+      "artists": [
+        {
+          "name": "Nzuzoh",
+          "url": "https://open.spotify.com/artist/7IVMakpnTa2q7hjxdJLKZ8"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273554,
+      "name": "My wallpaper feat Ayarhkay",
+      "url": "https://open.spotify.com/track/60EMtESe6RCs0XlROxowru"
     },
     {
       "album": {
@@ -51140,7 +51158,7 @@
       ],
       "date_added": "2026-04-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 278073,
       "name": "Sekuzolunga Mama",
       "url": "https://open.spotify.com/track/6W8CWNHx5yktT9EPIPBYFR"
@@ -57360,7 +57378,7 @@
       ],
       "date_added": "2026-09-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 220264,
       "name": "Thando lwathola kabi (feat. KaMaphanga & Yolokazi)",
       "url": "https://open.spotify.com/track/3YsFaC4312p9Zu3CoRg2Eo"
@@ -60938,7 +60956,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 304448,
       "name": "uBhanyazile",
       "url": "https://open.spotify.com/track/2vAXhH6mBuKPD3hb0xHQne"
@@ -61190,6 +61208,28 @@
       "duration_ms": 320339,
       "name": "UKHETHE MINA",
       "url": "https://open.spotify.com/track/35nJgry48wr2AaxRfouhfD"
+    },
+    {
+      "album": {
+        "name": "Loluthando",
+        "url": "https://open.spotify.com/album/3W3yeXtBZKTosB5P1idcsX"
+      },
+      "artists": [
+        {
+          "name": "Mbuzeni",
+          "url": "https://open.spotify.com/artist/7wayRI97YKruzv8kyy3zok"
+        },
+        {
+          "name": "Sminofu",
+          "url": "https://open.spotify.com/artist/7lpGctutZNeN7UKIyEFbPg"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238000,
+      "name": "Ukhokhoba Nje Uphumaphi",
+      "url": "https://open.spotify.com/track/6K30tzcJNhvaZQMIdpsgwU"
     },
     {
       "album": {

@@ -2,22 +2,22 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUQM3rmTXpBR.md) - [plain]
 
 ### [Arab Indie](https://open.spotify.com/playlist/37i9dQZF1DWUQM3rmTXpBR)
 
-> Alternative Arabic songs\. Cover: Kazdoura
+> Alternative Arabic songs\. Cover: Massar Egbari
 
-[Spotify](https://open.spotify.com/user/spotify) - 153,369 likes - 40 songs - 2 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 153,378 likes - 40 songs - 2 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Ala Mahlak](https://open.spotify.com/track/3NlAlZb79jl3zjRP4W9VsM) | [Kazdoura](https://open.spotify.com/artist/7zm6lF98wKwyohB2zFetum) | [Ala Mahlak](https://open.spotify.com/album/2W1eijKTTh51wSK57sPSMB) | 3:58 |
-| 2 | [مساحة اولى](https://open.spotify.com/track/0EaKBXMBGzvm5xADM9hAIr) | [Faraj Suleiman](https://open.spotify.com/artist/081FrpTgjmgvEy78DZOcpu), [Stephanie Atala](https://open.spotify.com/artist/3JdUFXhNjJufnoXDwK3rjs) | [مساحة](https://open.spotify.com/album/79LPgTbWWCYoQmNbftwFuR) | 3:49 |
-| 3 | [Inni Mneeh](https://open.spotify.com/track/5DZqSd5MS5ubyXnc7PIMtR) | [Mashrou' Leila](https://open.spotify.com/artist/2RIrl9cApI8HwM6aF4Jt5m) | [El Hal Romancy](https://open.spotify.com/album/0WV17sD6xRIcndI9o20HqP) | 3:23 |
-| 4 | [HAWAJEES](https://open.spotify.com/track/1fNZP4KHcumdoR9HMXzFOm) | [AL7AMDAN](https://open.spotify.com/artist/0rKBPvNmQMHFGNf8RCYLt8) | [HAWAJEES](https://open.spotify.com/album/3RA250kyDYtXQMuEPN8LYh) | 2:49 |
-| 5 | [Arooh Le Fein](https://open.spotify.com/track/6hoZwWCrJyhIDuoj7RYCFo) | [Amir Eid](https://open.spotify.com/artist/1dYkjdBHkbyolcShgkh2Vp), [Donia Wael](https://open.spotify.com/artist/1gUWwjX6wyoX6fOJ4z5Ha1), [Galaleo](https://open.spotify.com/artist/60W1OtLk0gjWoE4kEP8tuY) | [Arooh Le Fein](https://open.spotify.com/album/6Ed5PYqq2rIc0u3eBXZz1E) | 2:46 |
-| 6 | [Ya Weel Weely](https://open.spotify.com/track/0SVfaNq8jB4boSfBjEQhf3) | [SAFAR](https://open.spotify.com/artist/1iUKQz9tEcGbhps9vvtd67) | [تجربة رقم ١ \\ ٢](https://open.spotify.com/album/4IFxGT5v6ONryGGHxcOcf4) | 3:44 |
-| 7 | [Lulu Lady](https://open.spotify.com/track/6mJ74VrWJnfAKnqaC6PVmt) | [Jay Abo](https://open.spotify.com/artist/1Uad5DOAyWNd3yTUsF6mP7) | [Lulu Lady](https://open.spotify.com/album/4tK3r3WdHtyFBltKz15yYc) | 4:27 |
-| 8 | [MAGHNATEES](https://open.spotify.com/track/4IiBjQvzo7vUUyCNnwH2o6) | [Maii Waleed](https://open.spotify.com/artist/1e9RnsEdnC3LG7vHcAozc8), [Mallawany](https://open.spotify.com/artist/0xoZtBTTyfp39ynzncYZj3) | [MAGHNATEES](https://open.spotify.com/album/11Ufqlrk9JYC32uqFDQd4u) | 6:34 |
-| 9 | [Lw](https://open.spotify.com/track/21pRBYqcpAHzzyrSrX2HCb) | [Samar Tarik](https://open.spotify.com/artist/4WGpAuX9toAVyVL38o5wA0), [El Waili](https://open.spotify.com/artist/0OUma98suuyyJqFHtjX5oU) | [Lw](https://open.spotify.com/album/1zHi1zlyhdrFkM00DoDNVL) | 3:21 |
-| 10 | [Wainek Min Zaman](https://open.spotify.com/track/1R69Raqo1YOHxk2fOpk9xS) | [Yazan Haifawi](https://open.spotify.com/artist/1XNUjQOaJHx64HU5plUCdO) | [Wahad](https://open.spotify.com/album/50h20MwAWGy4qMiA1eueuV) | 3:13 |
+| 1 | [100 So\`al](https://open.spotify.com/track/5ILMxemEvIkrO3UUkKFpMt) | [Massar Egbari](https://open.spotify.com/artist/1RJ4fUIqNW9jyKFMtRZOD4) | [Wad3 El Tayaran](https://open.spotify.com/album/6YdvPmn4gNmLRy9TuqL364) | 3:02 |
+| 2 | [Inni Mneeh](https://open.spotify.com/track/5DZqSd5MS5ubyXnc7PIMtR) | [Mashrou' Leila](https://open.spotify.com/artist/2RIrl9cApI8HwM6aF4Jt5m) | [El Hal Romancy](https://open.spotify.com/album/0WV17sD6xRIcndI9o20HqP) | 3:23 |
+| 3 | [HAWAJEES](https://open.spotify.com/track/1fNZP4KHcumdoR9HMXzFOm) | [AL7AMDAN](https://open.spotify.com/artist/0rKBPvNmQMHFGNf8RCYLt8) | [HAWAJEES](https://open.spotify.com/album/3RA250kyDYtXQMuEPN8LYh) | 2:49 |
+| 4 | [Arooh Le Fein](https://open.spotify.com/track/6hoZwWCrJyhIDuoj7RYCFo) | [Amir Eid](https://open.spotify.com/artist/1dYkjdBHkbyolcShgkh2Vp), [Donia Wael](https://open.spotify.com/artist/1gUWwjX6wyoX6fOJ4z5Ha1), [Galaleo](https://open.spotify.com/artist/60W1OtLk0gjWoE4kEP8tuY) | [Arooh Le Fein](https://open.spotify.com/album/6Ed5PYqq2rIc0u3eBXZz1E) | 2:46 |
+| 5 | [Ya Weel Weely](https://open.spotify.com/track/0SVfaNq8jB4boSfBjEQhf3) | [SAFAR](https://open.spotify.com/artist/1iUKQz9tEcGbhps9vvtd67) | [تجربة رقم ١ \\ ٢](https://open.spotify.com/album/4IFxGT5v6ONryGGHxcOcf4) | 3:44 |
+| 6 | [MAGHNATEES](https://open.spotify.com/track/4IiBjQvzo7vUUyCNnwH2o6) | [Maii Waleed](https://open.spotify.com/artist/1e9RnsEdnC3LG7vHcAozc8), [Mallawany](https://open.spotify.com/artist/0xoZtBTTyfp39ynzncYZj3) | [MAGHNATEES](https://open.spotify.com/album/11Ufqlrk9JYC32uqFDQd4u) | 6:34 |
+| 7 | [Lw](https://open.spotify.com/track/21pRBYqcpAHzzyrSrX2HCb) | [Samar Tarik](https://open.spotify.com/artist/4WGpAuX9toAVyVL38o5wA0), [El Waili](https://open.spotify.com/artist/0OUma98suuyyJqFHtjX5oU) | [Lw](https://open.spotify.com/album/1zHi1zlyhdrFkM00DoDNVL) | 3:21 |
+| 8 | [Wainek Min Zaman](https://open.spotify.com/track/1R69Raqo1YOHxk2fOpk9xS) | [Yazan Haifawi](https://open.spotify.com/artist/1XNUjQOaJHx64HU5plUCdO) | [Wahad](https://open.spotify.com/album/50h20MwAWGy4qMiA1eueuV) | 3:13 |
+| 9 | [Ala Mahlak](https://open.spotify.com/track/3NlAlZb79jl3zjRP4W9VsM) | [Kazdoura](https://open.spotify.com/artist/7zm6lF98wKwyohB2zFetum) | [Ala Mahlak](https://open.spotify.com/album/2W1eijKTTh51wSK57sPSMB) | 3:58 |
+| 10 | [مساحة اولى](https://open.spotify.com/track/0EaKBXMBGzvm5xADM9hAIr) | [Faraj Suleiman](https://open.spotify.com/artist/081FrpTgjmgvEy78DZOcpu), [Stephanie Atala](https://open.spotify.com/artist/3JdUFXhNjJufnoXDwK3rjs) | [مساحة](https://open.spotify.com/album/79LPgTbWWCYoQmNbftwFuR) | 3:49 |
 | 11 | [احساس جديد](https://open.spotify.com/track/2uA6IrTzirvcwHKD5INtg0) | [Sama Shoufani](https://open.spotify.com/artist/4DYG4ZxARarxXYmym4NuEr) | [احساس جديد](https://open.spotify.com/album/1RdtnFxaKh4SdF7zmUdQim) | 2:52 |
 | 12 | [Zaman \(زمن\)](https://open.spotify.com/track/7FuKhxqlfiqEZdtcTZtmP9) | [Seera](https://open.spotify.com/artist/2F1QgtQgZA2gx2ovc1bEkc) | [Sarab \(سراب\)](https://open.spotify.com/album/1iNbgYCR4hjyxWFvtvenei) | 5:33 |
 | 13 | [Afkarik](https://open.spotify.com/track/1ebIGIiewKtLSjLf6n76KX) | [Salim Tarabay](https://open.spotify.com/artist/4gLyumFZwjNYDdiHPpl9Pq) | [Afkarik](https://open.spotify.com/album/4aATb7Kb0iTifiMphvFpbW) | 3:42 |
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUQM3rmTXpBR.md) - [plain]
 | 39 | [تحدثت](https://open.spotify.com/track/22IprcmkNlpg3rNQ9YSlDS) | [Abdulrahman Mohammed](https://open.spotify.com/artist/1sWV2X7SzXd06hEO2EttHl) | [تحدثت](https://open.spotify.com/album/3MoqHEUB3Adi1uaYCnD7Mg) | 4:40 |
 | 40 | [Etganen](https://open.spotify.com/track/2vXD1wBUPRyb2NYf72vBbT) | [Cairokee](https://open.spotify.com/artist/2GVksDv9UpY60i4CvytrZK), [Aida El Ayoubi](https://open.spotify.com/artist/1SWcCkT5tDP5cNIfl3S7Yt), [Zap Tharwat](https://open.spotify.com/artist/3yLKIh0kKryfCRygWN5wFv) | [Etganen](https://open.spotify.com/album/7BOOPQBTleS4c5dtHJ3aRN) | 3:06 |
 
-Snapshot ID: `AAAAAEHpsNir2AK0kV6fV81mM0ypu21J`
+Snapshot ID: `AAAAAL8RxxkA2Xl1rlMhIRSNV1Ig2Qml`

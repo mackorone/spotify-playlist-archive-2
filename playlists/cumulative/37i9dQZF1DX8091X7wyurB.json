@@ -132,7 +132,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 102912,
       "name": "Acoustic Worship Medley",
       "url": "https://open.spotify.com/track/2b9WSGOgA1nHVHTLDDJqCk"
@@ -1998,7 +1998,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 602653,
       "name": "Big God - Live",
       "url": "https://open.spotify.com/track/6uKOZlVxeuXbXiUEXEkvaq"
@@ -2522,7 +2522,7 @@
       ],
       "date_added": "2023-12-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 243522,
       "name": "Chances",
       "url": "https://open.spotify.com/track/58jKfEKmPpXkHx9ujeAzr8"
@@ -3840,7 +3840,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 411119,
       "name": "Ebenezer - Live",
       "url": "https://open.spotify.com/track/50dnCP1nXtv4zUGPdifoPJ"
@@ -4310,7 +4310,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 779000,
       "name": "Ese Olore",
       "url": "https://open.spotify.com/track/1bJzg8QXIxBiGsgMKUq7d9"
@@ -5265,6 +5265,28 @@
     },
     {
       "album": {
+        "name": "Forever Yours (Live)",
+        "url": "https://open.spotify.com/album/09VmDNg5jwxYkPr8FXLJA9"
+      },
+      "artists": [
+        {
+          "name": "kaestrings",
+          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
+        },
+        {
+          "name": "Rhema Onuoha",
+          "url": "https://open.spotify.com/artist/5nsPtwNBlugfTFBzgSzgVX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 907962,
+      "name": "Forever Yours - Live",
+      "url": "https://open.spotify.com/track/1cpsi2Mo8O1zeQYsz6QY9k"
+    },
+    {
+      "album": {
         "name": "Fragrance",
         "url": "https://open.spotify.com/album/2e8K2P2XWzFxeyGWEHVEKV"
       },
@@ -5918,7 +5940,7 @@
       ],
       "date_added": "2025-08-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-23",
+      "date_removed": null,
       "duration_ms": 392870,
       "name": "God Will Work It Out",
       "url": "https://open.spotify.com/track/5evSnRhml9lC1iYr0Oanet"
@@ -9114,7 +9136,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 226377,
       "name": "IF NO BE GOD",
       "url": "https://open.spotify.com/track/5I4atOdDnOm2dQoueDLo2N"
@@ -10185,6 +10207,24 @@
     },
     {
       "album": {
+        "name": "Jesus, You\u2019re My Peace (Live)",
+        "url": "https://open.spotify.com/album/0HAE9paL9pORgietnD2laN"
+      },
+      "artists": [
+        {
+          "name": "Prospa Ochimana",
+          "url": "https://open.spotify.com/artist/4tFkCYyWjDUXCHKqBpqw4g"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 541920,
+      "name": "Jesus, You\u2019re My Peace - Live",
+      "url": "https://open.spotify.com/track/5v9S0OiiHYh8AuBON7wXVQ"
+    },
+    {
+      "album": {
         "name": "Old Church Basement",
         "url": "https://open.spotify.com/album/1lsf7hKaOd3r214nvwmtwg"
       },
@@ -10512,7 +10552,7 @@
       ],
       "date_added": "2025-08-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 284853,
       "name": "Kulungile Baba",
       "url": "https://open.spotify.com/track/1lVle6qDY5DRMiJFgHyd3i"
@@ -12590,7 +12630,7 @@
       ],
       "date_added": "2022-06-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-17",
+      "date_removed": null,
       "duration_ms": 267572,
       "name": "Na You Dey Reign",
       "url": "https://open.spotify.com/track/66KhGOqJXHLZQCmfWKMdqC"
@@ -12896,7 +12936,7 @@
       ],
       "date_added": "2024-01-19",
       "date_added_asterisk": false,
-      "date_removed": "2025-09-26",
+      "date_removed": null,
       "duration_ms": 648235,
       "name": "New Generation",
       "url": "https://open.spotify.com/track/6k5pDJkWlIV0130iomHl38"
@@ -15282,7 +15322,7 @@
       ],
       "date_added": "2026-03-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-10",
+      "date_removed": null,
       "duration_ms": 537386,
       "name": "Reckless Lover",
       "url": "https://open.spotify.com/track/65jA8kJUA3BHyH1h1QGkwk"
@@ -15402,7 +15442,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 402000,
       "name": "Remember Mercy",
       "url": "https://open.spotify.com/track/2OHs7Fj2HUAKXmtv6hesZA"
@@ -17558,7 +17598,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 232122,
       "name": "The Name of Jesus",
       "url": "https://open.spotify.com/track/4NqTtJ6dyVNY8zs2TiJuCP"
@@ -17606,6 +17646,24 @@
       "duration_ms": 678253,
       "name": "The Reason - Live",
       "url": "https://open.spotify.com/track/6lWEDYrm4CXpfMCHYQOu9n"
+    },
+    {
+      "album": {
+        "name": "The Same Man (Live)",
+        "url": "https://open.spotify.com/album/74V3oX1Gk3WWtbJz53FzHC"
+      },
+      "artists": [
+        {
+          "name": "Busi Sibiya",
+          "url": "https://open.spotify.com/artist/4Socq1uqmPOvJoneN5NiFe"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 388000,
+      "name": "The Same Man - Live",
+      "url": "https://open.spotify.com/track/2eqHg80eRRnow7dSSWQkUX"
     },
     {
       "album": {
@@ -18134,7 +18192,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 257027,
       "name": "Touch Of Heaven",
       "url": "https://open.spotify.com/track/2fMJGilgB6kmyTu3b9Vgbd"
@@ -18572,7 +18630,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 473761,
       "name": "Wake Up",
       "url": "https://open.spotify.com/track/6jAZ01E5YwSrOR2Gw0wUol"
@@ -19640,7 +19698,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 943500,
       "name": "Wonder",
       "url": "https://open.spotify.com/track/6lDtOEonI6yUjuyYp6g7X4"
@@ -20690,7 +20748,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 1485000,
       "name": "You Are Worthy Lord",
       "url": "https://open.spotify.com/track/7gnIaKUsQxgNMdRxXkgd8X"

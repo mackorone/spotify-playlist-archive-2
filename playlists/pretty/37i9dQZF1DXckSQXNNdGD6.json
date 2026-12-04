@@ -1,6 +1,6 @@
 {
   "description": "La banda sonora de tu orgullo. Foto: Hidrogenesse.",
-  "num_followers": 22999,
+  "num_followers": 22997,
   "original_name": "Glow Espa\u00f1a",
   "owner": {
     "name": "Spotify",
@@ -375,22 +375,6 @@
     {
       "added_at": "2026-11-10 09:36:55",
       "album": {
-        "name": "Ay!",
-        "url": "https://open.spotify.com/album/1zWnErkis3epAQsy7wx7M5"
-      },
-      "artists": [
-        {
-          "name": "Mar\u00eda Pel\u00e1e",
-          "url": "https://open.spotify.com/artist/1b6ctmaHGrw89ZUmm0nGXq"
-        }
-      ],
-      "duration_ms": 183483,
-      "name": "Ay!",
-      "url": "https://open.spotify.com/track/5kdbE9Yf6cOMvk0edZ1Ocs"
-    },
-    {
-      "added_at": "2026-11-10 09:36:55",
-      "album": {
         "name": "V\u00e1monos de aqu\u00ed",
         "url": "https://open.spotify.com/album/7cB57OAYP688kLE9Hor4lt"
       },
@@ -407,6 +391,22 @@
       "duration_ms": 152163,
       "name": "V\u00e1monos de aqu\u00ed",
       "url": "https://open.spotify.com/track/7DcOJdgDYMRDKpRY4OHWiB"
+    },
+    {
+      "added_at": "2026-11-10 09:36:55",
+      "album": {
+        "name": "Ay!",
+        "url": "https://open.spotify.com/album/1zWnErkis3epAQsy7wx7M5"
+      },
+      "artists": [
+        {
+          "name": "Mar\u00eda Pel\u00e1e",
+          "url": "https://open.spotify.com/artist/1b6ctmaHGrw89ZUmm0nGXq"
+        }
+      ],
+      "duration_ms": 183483,
+      "name": "Ay!",
+      "url": "https://open.spotify.com/track/5kdbE9Yf6cOMvk0edZ1Ocs"
     },
     {
       "added_at": "2026-11-10 09:36:55",
@@ -679,6 +679,22 @@
     {
       "added_at": "2026-11-10 09:36:55",
       "album": {
+        "name": "Manual de Romer\u00eda",
+        "url": "https://open.spotify.com/album/74g36yb3N2FdsGIoUf4CH0"
+      },
+      "artists": [
+        {
+          "name": "Rodrigo Cuevas",
+          "url": "https://open.spotify.com/artist/1d3CepUS2V6F3cP9YWNfUO"
+        }
+      ],
+      "duration_ms": 201316,
+      "name": "ALL\u00c1 ARRIBITA",
+      "url": "https://open.spotify.com/track/1C5K3rwkMi81uq2maBIAfm"
+    },
+    {
+      "added_at": "2026-11-10 09:36:55",
+      "album": {
         "name": "El Destello",
         "url": "https://open.spotify.com/album/0gwNvd96sZlBHuI2af1TRD"
       },
@@ -695,22 +711,6 @@
       "duration_ms": 160684,
       "name": "El Destello",
       "url": "https://open.spotify.com/track/3RejEb5bp6ixsZxUa9yEWA"
-    },
-    {
-      "added_at": "2026-11-10 09:36:55",
-      "album": {
-        "name": "Manual de Romer\u00eda",
-        "url": "https://open.spotify.com/album/74g36yb3N2FdsGIoUf4CH0"
-      },
-      "artists": [
-        {
-          "name": "Rodrigo Cuevas",
-          "url": "https://open.spotify.com/artist/1d3CepUS2V6F3cP9YWNfUO"
-        }
-      ],
-      "duration_ms": 201316,
-      "name": "ALL\u00c1 ARRIBITA",
-      "url": "https://open.spotify.com/track/1C5K3rwkMi81uq2maBIAfm"
     },
     {
       "added_at": "2026-11-10 09:36:55",
@@ -743,26 +743,6 @@
       "duration_ms": 187634,
       "name": "D\u00e9jalo Ir",
       "url": "https://open.spotify.com/track/3dwNV44galFE5WawZyK9Z7"
-    },
-    {
-      "added_at": "2026-11-10 09:36:55",
-      "album": {
-        "name": "A\u00c9REO",
-        "url": "https://open.spotify.com/album/6PEgDdQksRav7vosjgAxtl"
-      },
-      "artists": [
-        {
-          "name": "Jimena Amarillo",
-          "url": "https://open.spotify.com/artist/29cPgYFoxExwmptUrlnYmm"
-        },
-        {
-          "name": "Richard Houghten",
-          "url": "https://open.spotify.com/artist/1CsZ0ihKPWBDUERlQt8ekr"
-        }
-      ],
-      "duration_ms": 161100,
-      "name": "A\u00c9REO",
-      "url": "https://open.spotify.com/track/6ZxC73SVxO8BmDMqYwuESq"
     },
     {
       "added_at": "2026-11-10 09:36:55",
@@ -803,6 +783,26 @@
       "duration_ms": 271383,
       "name": "Un Mundo Feliz",
       "url": "https://open.spotify.com/track/2DYuMgoUq4Dyiz7k2UfCJf"
+    },
+    {
+      "added_at": "2026-11-10 09:36:55",
+      "album": {
+        "name": "A\u00c9REO",
+        "url": "https://open.spotify.com/album/6PEgDdQksRav7vosjgAxtl"
+      },
+      "artists": [
+        {
+          "name": "Jimena Amarillo",
+          "url": "https://open.spotify.com/artist/29cPgYFoxExwmptUrlnYmm"
+        },
+        {
+          "name": "Richard Houghten",
+          "url": "https://open.spotify.com/artist/1CsZ0ihKPWBDUERlQt8ekr"
+        }
+      ],
+      "duration_ms": 161100,
+      "name": "A\u00c9REO",
+      "url": "https://open.spotify.com/track/6ZxC73SVxO8BmDMqYwuESq"
     },
     {
       "added_at": "2026-11-10 09:36:55",
@@ -859,26 +859,18 @@
     {
       "added_at": "2026-11-10 09:36:55",
       "album": {
-        "name": "Ritmo de la noche",
-        "url": "https://open.spotify.com/album/5oqZ28bRnsIrp34g9VzL2B"
+        "name": "pop blandito",
+        "url": "https://open.spotify.com/album/0ZvkT6crYCQ2Xp0vBERqwi"
       },
       "artists": [
         {
-          "name": "Sof\u00eda Cristo",
-          "url": "https://open.spotify.com/artist/1BVrVRzHPqy06rF8fA6MSU"
-        },
-        {
-          "name": "Roi Porto",
-          "url": "https://open.spotify.com/artist/7AVryYGZFMkBlsocjl6XzR"
-        },
-        {
-          "name": "Seiken",
-          "url": "https://open.spotify.com/artist/34f48dfVeUd5RbOnFVRKbd"
+          "name": "Gala Nell",
+          "url": "https://open.spotify.com/artist/4CVNESQIOFNvurriZVBarY"
         }
       ],
-      "duration_ms": 190086,
-      "name": "Ritmo de la noche",
-      "url": "https://open.spotify.com/track/5CnUSPfCLU0lpktXeSv6yo"
+      "duration_ms": 188693,
+      "name": "desayunarte",
+      "url": "https://open.spotify.com/track/1GHGbb0clnbZfGCxSODmtF"
     }
   ],
   "unique_name": "Glow Espa\u00f1a",

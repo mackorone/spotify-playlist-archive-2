@@ -876,6 +876,24 @@
     {
       "album": {
         "name": "Vai Passar Mal",
+        "url": "https://open.spotify.com/album/2VFABQjDJFfVBMHl7SsjOT"
+      },
+      "artists": [
+        {
+          "name": "Pabllo Vittar",
+          "url": "https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168510,
+      "name": "Ent\u00e3o Vai",
+      "url": "https://open.spotify.com/track/4XuipQwcnLHpFUI3aLpBw3"
+    },
+    {
+      "album": {
+        "name": "Vai Passar Mal",
         "url": "https://open.spotify.com/album/2HTrcsRAZAfD28QdqNc2jT"
       },
       "artists": [
@@ -894,7 +912,7 @@
       ],
       "date_added": "2024-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 168510,
       "name": "Ent\u00e3o Vai (Get By) (feat. Diplo)",
       "url": "https://open.spotify.com/track/5SOxxG6ju1Oq2hpoa6wARV"

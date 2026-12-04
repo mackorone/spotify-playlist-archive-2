@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0rfzJZ1SihB.md) - [plain]
 
 > 金音獎進入第 16 年了！Spotify 當然全力支持！立即欣賞這些最令人驚喜與回味的好作品 ！
 
-[Spotify](https://open.spotify.com/user/spotify) - 53,576 likes - 90 songs - 5 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 53,566 likes - 90 songs - 5 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0rfzJZ1SihB.md) - [plain]
 | 8 | [吸塵器 維他命 \(beat by Flowstrong\)](https://open.spotify.com/track/6tstuyTHbctierl7WDl4Lc) | [陳嫺靜](https://open.spotify.com/artist/4wbipbaGeTXkuF5paNuJqB) | [如果每天都可以 happy happy 誰想要sad:＊\- 合作的秘密](https://open.spotify.com/album/54y9HZviKYV9sohtlYmBEb) | 2:32 |
 | 9 | [五毒](https://open.spotify.com/track/5dUVYSA5fMz0z0VJ5OYbuF) | [FTK](https://open.spotify.com/artist/12RXaZpOaCVZJ6CdyqbqXz) | [五毒](https://open.spotify.com/album/5KF16ru73xkdfIXirt9pxE) | 4:13 |
 | 10 | [Palette \- 馬鈴薯大兵](https://open.spotify.com/track/1fyRhFgIqEwjueBNWoaAgE) | [Plutato](https://open.spotify.com/artist/3A3zuAop7uM5dY6Vs41dsR) | [Ctrl+Z](https://open.spotify.com/album/63qLX0ZafYEXOHIEFDmDt6) | 3:04 |
-| 11 | [Qrasun 讚美](https://open.spotify.com/track/7fsW7MXSbrx6xTW2Gf7xYV) | [Kumu Basaw 姑慕·巴紹](https://open.spotify.com/artist/1AJCereA3JUP2yOzSvrlk9), [Ray Lin](https://open.spotify.com/artist/36ddcDgOAF7WCbqoaUbhBr) | [Qrasun 格拉孫](https://open.spotify.com/album/7n5Q7GHaN66fcnfl6cFp2N) | 4:52 |
+| 11 | [Qrasun 讚美](https://open.spotify.com/track/7fsW7MXSbrx6xTW2Gf7xYV) | [Kumu Basaw 姑慕·巴紹](https://open.spotify.com/artist/1AJCereA3JUP2yOzSvrlk9), [Ray Lin](https://open.spotify.com/artist/5APhsgSerffhTtzCN4Eyhi) | [Qrasun 格拉孫](https://open.spotify.com/album/7n5Q7GHaN66fcnfl6cFp2N) | 4:52 |
 | 12 | [Nothing ever stops me](https://open.spotify.com/track/5q51RJauUWosTdl6XMrQR2) | [LÜCY](https://open.spotify.com/artist/6opBMmpW2ODmI9iPF2btzD), [Jaguar Sun](https://open.spotify.com/artist/4WQwU51LUtrVrw0K8BMpAC) | [Dance on the Shoreline](https://open.spotify.com/album/6kxz8fmF1Fq1mllkaOrnzI) | 4:01 |
 | 13 | [Something New](https://open.spotify.com/track/6v4chp0Jl6h2rlymiGMljy) | [Destroyers](https://open.spotify.com/artist/0n2SzMMLz0dcLCTFvKkxO7) | [Something](https://open.spotify.com/album/05VoquuU1OXbFlp5Vqspza) | 5:43 |
 | 14 | [燒香拜佛](https://open.spotify.com/track/5lSgwHGiopjN5ShUZFgbHp) | [Reversing into Garage](https://open.spotify.com/artist/5dnOo3EpTCmEnLwoC4tP78) | [當然無恙](https://open.spotify.com/album/2Of76YsFKAuVmdenA46sAg) | 3:45 |

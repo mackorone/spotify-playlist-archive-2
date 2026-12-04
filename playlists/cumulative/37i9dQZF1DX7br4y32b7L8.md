@@ -4,7 +4,7 @@
 
 > \#fyp songs voor je playlist: Issah & Frenna, No Scrubs, Mi Chico en meer...
 
-957 songs - 2 day 0 hr 0 min
+958 songs - 2 day 0 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -503,7 +503,7 @@
 | [Made For Me](https://open.spotify.com/track/0WIv5qV41y6YjjB9V1biuC) | [Muni Long](https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6) | [Made For Me](https://open.spotify.com/album/2VIJu8iWncUpGcv64UOxnv) | 3:08 | 2024-01-25 | 2024-03-22 |
 | [Made in Romania](https://open.spotify.com/track/58U2OeaIAkQ6scuGNVazuT) | [Ionut Cercel](https://open.spotify.com/artist/3nEGbFFQiHXnjhbJVwzega) | [Sapte trandafiri](https://open.spotify.com/album/6Pr1PMiL3fc6EHRmRVRmoh) | 4:05 | 2024-03-23 | 2024-03-30 |
 | [Made in Romeniá \- Sahmiir Officiall Remix](https://open.spotify.com/track/3Er2CGuUZlGKQ1puctyYsB) | [Sahmiir Official](https://open.spotify.com/artist/3CXyRvkXdBR1Dqk96vcYLq), [Sahmiir Officiall](https://open.spotify.com/artist/43xc9kEoIRMxrIf0CCxOqQ) | [Made in Romeniá \(Sahmiir Officiall Remix\)](https://open.spotify.com/album/2Kn8N2Et2cb3xny4jjBuBy) | 4:03 | 2024-03-06 | 2024-03-24 |
-| [Magnetic](https://open.spotify.com/track/4hFDFmMnSYZ32ssqNUOCjt) | [The Bausa](https://open.spotify.com/artist/7krakxeyEmge6pzTthKNyg) | [Magnetic / Addicted To Your Love](https://open.spotify.com/album/5spP5OwikL076tVBuw7gb8) | 3:01 | 2026-03-04 |  |
+| [Magnetic](https://open.spotify.com/track/4hFDFmMnSYZ32ssqNUOCjt) | [The Bausa](https://open.spotify.com/artist/7krakxeyEmge6pzTthKNyg) | [Magnetic / Addicted To Your Love](https://open.spotify.com/album/5spP5OwikL076tVBuw7gb8) | 3:01 | 2026-03-04 | 2026-12-03 |
 | [Make Me Feel](https://open.spotify.com/track/1GfJCWGLfdev016PSsrUO8) | [oskar med k](https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ) | [Make Me Feel](https://open.spotify.com/album/1c6Y4gCvI7Ey2M07Ahvwva) | 3:06 | 2025-09-04 | 2025-12-02 |
 | [Makeba](https://open.spotify.com/track/4TNFLwe6DhtR3Wn1JKMqMJ) | [Jain](https://open.spotify.com/artist/2HHmvvSQ44ePDH7IKVzgK0) | [Zanaka \(Deluxe\)](https://open.spotify.com/album/2rb6C1wUwk7hFOVmfgt19k) | 4:08 | 2023-06-07 | 2023-06-16 |
 | [Makeba \- Radio Edit](https://open.spotify.com/track/5FkBFIGzG8lYFktLyZNUq6) | [Jain](https://open.spotify.com/artist/2HHmvvSQ44ePDH7IKVzgK0) | [Makeba \(Radio Edit\)](https://open.spotify.com/album/4GtRTtBrGPlgzhuXTuGFx1) | 3:36 | 2023-06-16 | 2023-11-10 |
@@ -564,6 +564,7 @@
 | [Mulala](https://open.spotify.com/track/5WrVGLYy0YNDijnCStN2CH) | [Sabri](https://open.spotify.com/artist/1BcQY5zmqzlHgEYIXwOopx), [Reboir](https://open.spotify.com/artist/0l6ghsW3fNY4iMtwgFq4i1) | [Mulala](https://open.spotify.com/album/1IvhCuXq0CkOPbgr8BOvaH) | 2:22 | 2023-06-26 | 2023-12-30 |
 | [Murder On The Dancefloor](https://open.spotify.com/track/5rtpGGu3bPKsJEFjDGs63M) | [Sophie Ellis\-Bextor](https://open.spotify.com/artist/2cBh5lVMg222FFuRU7EfDE) | [Read My Lips](https://open.spotify.com/album/6OGq6qvKCDeUkRl0FgxTUH) | 3:49 | 2024-04-18 | 2024-04-23 |
 | [Murder On The Dancefloor](https://open.spotify.com/track/4tKGFmENO69tZR9ahgZu48) | [Sophie Ellis\-Bextor](https://open.spotify.com/artist/2cBh5lVMg222FFuRU7EfDE) | [Read My Lips](https://open.spotify.com/album/68ishLKwqH5oH79kUteEHG) | 3:50 | 2024-01-03 | 2024-04-19 |
+| [Music All Over Her Body](https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8) | [Finn Askew](https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X) | [Music All Over Her Body](https://open.spotify.com/album/4JFxbRpXOCpwTX17AVL9qP) | 2:33 | 2026-12-03 |  |
 | [Mwaki](https://open.spotify.com/track/5KTZgG84bKFGm53lhLtTqc) | [Zerb](https://open.spotify.com/artist/6mDl7lQiLxT0iQ8LYhAlWy), [Sofiya Nzau](https://open.spotify.com/artist/5Y2FS5YbGf7yRDumzD5nY3) | [SURRENDER](https://open.spotify.com/album/5asqLE8StjaHpMWSyjzo2D) | 3:28 | 2023-11-16 | 2024-11-01 |
 | [My Barn My Rules](https://open.spotify.com/track/1bXW9UIZWmXtoSGXJvyyAm) | [MCR\-T](https://open.spotify.com/artist/4m7q9onIm2bqhwHy9utqmw), [horsegiirL](https://open.spotify.com/artist/0auP293abZeTWwMUi3fZw2) | [My Barn My Rules](https://open.spotify.com/album/0mJRlyJ18EPNEGXromb9d0) | 4:26 | 2023-06-19 | 2023-07-19 |
 | [My Bubble Gum](https://open.spotify.com/track/37IZHbmUmuhZITM4SW6PtV) | [Rasheeda](https://open.spotify.com/artist/3x6gZfwmkDn92EKOwnYq4H) | [Dat Type Of Gurl](https://open.spotify.com/album/2n2sXuFZW2FrhI8JYhicI7) | 3:28 | 2025-05-12 | 2025-10-03 |

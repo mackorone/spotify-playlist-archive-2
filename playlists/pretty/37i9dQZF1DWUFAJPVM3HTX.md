@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUFAJPVM3HTX.md) - [plain]
 
 > The 75 best r&b songs from new, independent artists in 2026, as chosen by our editors\. Featuring LAYA, REMI, rjtheweirdo and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 296,270 likes - 76 songs - 3 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 296,700 likes - 76 songs - 3 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

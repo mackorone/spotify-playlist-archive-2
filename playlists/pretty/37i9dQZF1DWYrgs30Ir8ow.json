@@ -1,15 +1,15 @@
 {
   "description": "Altijd frisse hits! Cover: Kris Kross Amsterdam, Carel & Jonna Fraser",
-  "num_followers": 38431,
+  "num_followers": 38427,
   "original_name": "Fresh Hits",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAIEo0QxXlGNWBJxqXL1XHXEKhxv",
+  "snapshot_id": "AAAAAJ8Lghp0rbmxu3AM7/0Tx8GpQnIW",
   "tracks": [
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
       "album": {
         "name": "Hoe Ik Je Loev (CRUSH)",
         "url": "https://open.spotify.com/album/72OEaD0vFVuyOFrEk52kpN"
@@ -33,39 +33,7 @@
       "url": "https://open.spotify.com/track/2qoa8BDGy8kiW2GsPiQcLU"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Roze",
-        "url": "https://open.spotify.com/album/3lGXWWtE3mzjuvkBHDS09k"
-      },
-      "artists": [
-        {
-          "name": "Flaire",
-          "url": "https://open.spotify.com/artist/24prX5FxY9YygEvM0AkXOH"
-        }
-      ],
-      "duration_ms": 153500,
-      "name": "Roze",
-      "url": "https://open.spotify.com/track/5qwIUc2vAc4uub3Iut7iaQ"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "DE GIER",
-        "url": "https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw"
-      },
-      "artists": [
-        {
-          "name": "Kevin",
-          "url": "https://open.spotify.com/artist/0IxgA9wO4Op3CSnPlhfwV1"
-        }
-      ],
-      "duration_ms": 159564,
-      "name": "Belangrijk",
-      "url": "https://open.spotify.com/track/1SStwka8Rc6xFWMsViJgOf"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
       "album": {
         "name": "Midnight Sun",
         "url": "https://open.spotify.com/album/2IdHrETl3jsOYQRsF0nV16"
@@ -81,7 +49,79 @@
       "url": "https://open.spotify.com/track/2yASo8VKTM1Xpj9Wi5I0Fj"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "My Moon My Man",
+        "url": "https://open.spotify.com/album/0ad1DSuEgQce3MSSI5CU9k"
+      },
+      "artists": [
+        {
+          "name": "FINNEAS",
+          "url": "https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX"
+        }
+      ],
+      "duration_ms": 202217,
+      "name": "My Moon My Man",
+      "url": "https://open.spotify.com/track/3VYSKGBdjbGC4owpHULCPe"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Roze",
+        "url": "https://open.spotify.com/album/3lGXWWtE3mzjuvkBHDS09k"
+      },
+      "artists": [
+        {
+          "name": "Flaire",
+          "url": "https://open.spotify.com/artist/24prX5FxY9YygEvM0AkXOH"
+        }
+      ],
+      "duration_ms": 153500,
+      "name": "Roze",
+      "url": "https://open.spotify.com/track/5qwIUc2vAc4uub3Iut7iaQ"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "SINGLE, niet alleen",
+        "url": "https://open.spotify.com/album/4vgyDD3a79nSaIR3awndw7"
+      },
+      "artists": [
+        {
+          "name": "Idaly",
+          "url": "https://open.spotify.com/artist/1EYdbYpGAuJy6uZo4sVMoM"
+        },
+        {
+          "name": "CHO",
+          "url": "https://open.spotify.com/artist/0YPIovtLh5msFPFuCcn30R"
+        }
+      ],
+      "duration_ms": 206859,
+      "name": "DENK AAN JOU",
+      "url": "https://open.spotify.com/track/78uPJgnNXWO4qYZlwKdW94"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Dat Ik Je Zie",
+        "url": "https://open.spotify.com/album/7E6x182kA3x2OYMWYQ6KZS"
+      },
+      "artists": [
+        {
+          "name": "Mart Hoogkamer",
+          "url": "https://open.spotify.com/artist/6jhluGyF1XVIlfPol7oXqa"
+        },
+        {
+          "name": "Jennifer",
+          "url": "https://open.spotify.com/artist/3LdfkUJyJmYBCtY7RQ8lKa"
+        }
+      ],
+      "duration_ms": 160236,
+      "name": "Dat Ik Je Zie",
+      "url": "https://open.spotify.com/track/64vwRYnUDKYLFMyeioYbgc"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
       "album": {
         "name": "Wrapped in Gold",
         "url": "https://open.spotify.com/album/4Bxx9stsFbZRLfj9BgkOXC"
@@ -97,7 +137,27 @@
       "url": "https://open.spotify.com/track/7aiJMqO8u6PipXYLi7MewD"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "DE GIER",
+        "url": "https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw"
+      },
+      "artists": [
+        {
+          "name": "Kevin",
+          "url": "https://open.spotify.com/artist/0IxgA9wO4Op3CSnPlhfwV1"
+        },
+        {
+          "name": "Willem",
+          "url": "https://open.spotify.com/artist/0QuIRxRWYAl4oRHSQYCYds"
+        }
+      ],
+      "duration_ms": 210037,
+      "name": "Rook",
+      "url": "https://open.spotify.com/track/0b2z6Y30P0MHVtVmoYVG3c"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
       "album": {
         "name": "Burn This Shit Down (from GTAVI: The Album)",
         "url": "https://open.spotify.com/album/0jgRjaxbK29djrWFc8qcTN"
@@ -117,7 +177,39 @@
       "url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Adem Uit Adem In",
+        "url": "https://open.spotify.com/album/6ccEehFu4iu3Omesd2OwAj"
+      },
+      "artists": [
+        {
+          "name": "Hannah Mae",
+          "url": "https://open.spotify.com/artist/5oNWzcU0mYK1zDUxBGHIaG"
+        }
+      ],
+      "duration_ms": 167622,
+      "name": "Adem Uit Adem In",
+      "url": "https://open.spotify.com/track/46jmrLsm5R65DtFErMIQy8"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Zolang Als Het Kan",
+        "url": "https://open.spotify.com/album/0mhKIkLsJZUJ60YqxHTJ8b"
+      },
+      "artists": [
+        {
+          "name": "Zo\u00eb Livay",
+          "url": "https://open.spotify.com/artist/2avtvk1ZeiEf3wZ8dE8JfE"
+        }
+      ],
+      "duration_ms": 180952,
+      "name": "Zolang Als Het Kan",
+      "url": "https://open.spotify.com/track/1j8CnoN2fMtPrAbxJEs5iW"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
       "album": {
         "name": "SINGLE, niet alleen",
         "url": "https://open.spotify.com/album/4vgyDD3a79nSaIR3awndw7"
@@ -133,27 +225,43 @@
       "url": "https://open.spotify.com/track/2xE2AmTnzpNaGrK145PCBr"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
       "album": {
-        "name": "Go Bad Girl",
-        "url": "https://open.spotify.com/album/1NO4KM0OnLT1U6sju1V0DC"
+        "name": "Blood In Your Eyes (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/2J5ttiLhgBPxcLyHlhQVKO"
       },
       "artists": [
         {
-          "name": "Jonna Fraser",
-          "url": "https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg"
+          "name": "Tove Lo",
+          "url": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK"
         },
         {
-          "name": "Frenna",
-          "url": "https://open.spotify.com/artist/6m1LYS5NQonxjOcQFPQOb5"
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
         }
       ],
-      "duration_ms": 151266,
-      "name": "Go Bad Girl",
-      "url": "https://open.spotify.com/track/1dKY1wHQwfJvhjOXPlYxzD"
+      "duration_ms": 161219,
+      "name": "Blood In Your Eyes (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "DE GIER",
+        "url": "https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw"
+      },
+      "artists": [
+        {
+          "name": "Kevin",
+          "url": "https://open.spotify.com/artist/0IxgA9wO4Op3CSnPlhfwV1"
+        }
+      ],
+      "duration_ms": 141074,
+      "name": "Wildeburg",
+      "url": "https://open.spotify.com/track/5XUX0a6gjFDIv0fqOloS8u"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
       "album": {
         "name": "Perfect Man",
         "url": "https://open.spotify.com/album/1Oa19Clqi3niOnlDvz0v2F"
@@ -169,23 +277,23 @@
       "url": "https://open.spotify.com/track/6Gf8utzDFG6eImqetkF0Px"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
       "album": {
-        "name": "Ms. Lauren",
-        "url": "https://open.spotify.com/album/1V1B6QOOeJexGmKbgHDIWL"
+        "name": "brand new chanel$",
+        "url": "https://open.spotify.com/album/75NIUjwFzYkzok7nRwNurg"
       },
       "artists": [
         {
-          "name": "Yade Lauren",
-          "url": "https://open.spotify.com/artist/2YkP9pfIZ6hJKeuppuz8qT"
+          "name": "Slayyyter",
+          "url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
         }
       ],
-      "duration_ms": 138782,
-      "name": "Wat Zou Je Doen",
-      "url": "https://open.spotify.com/track/0czJd9NMIXgWynWNlHa3US"
+      "duration_ms": 238505,
+      "name": "brand new chanel$",
+      "url": "https://open.spotify.com/track/3FZoov0ORtnr8TznSNI1y2"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
       "album": {
         "name": "SEPHORA",
         "url": "https://open.spotify.com/album/4aBOrCEczQjaWE2oiyGhT0"
@@ -201,7 +309,7 @@
       "url": "https://open.spotify.com/track/06XvfZtvE0ZMjodXteivH5"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
       "album": {
         "name": "F*ck You",
         "url": "https://open.spotify.com/album/69nKLe98ow7SRHwOSpC3fm"
@@ -221,7 +329,23 @@
       "url": "https://open.spotify.com/track/35DcwDIAtIIXZd8qsLl7hx"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Pijnstiller",
+        "url": "https://open.spotify.com/album/5QM6B3t3Efdnq2X3vde6ml"
+      },
+      "artists": [
+        {
+          "name": "Suzan & Freek",
+          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
+        }
+      ],
+      "duration_ms": 165645,
+      "name": "Wie Anders",
+      "url": "https://open.spotify.com/track/6Ls19nMcXyvxP3sw4N4mWh"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
       "album": {
         "name": "What If I Told You",
         "url": "https://open.spotify.com/album/2VeXDmD0M2LImNl3t3LwwA"
@@ -241,415 +365,7 @@
       "url": "https://open.spotify.com/track/1vyW6Xjn8fWDJaMSKGIX7U"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "BADBAD",
-        "url": "https://open.spotify.com/album/2mGXbyNmiYH5erBTQJIPtJ"
-      },
-      "artists": [
-        {
-          "name": "Noano",
-          "url": "https://open.spotify.com/artist/5eDdy8QxB47JsLASK2FI1m"
-        },
-        {
-          "name": "KM",
-          "url": "https://open.spotify.com/artist/0MSYpagcvnSP2o91Ji2OCw"
-        }
-      ],
-      "duration_ms": 145779,
-      "name": "BADBAD",
-      "url": "https://open.spotify.com/track/5YHHKmrMGrgPK1rnHS9Oag"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "DE GIER",
-        "url": "https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw"
-      },
-      "artists": [
-        {
-          "name": "Kevin",
-          "url": "https://open.spotify.com/artist/0IxgA9wO4Op3CSnPlhfwV1"
-        }
-      ],
-      "duration_ms": 141074,
-      "name": "Wildeburg",
-      "url": "https://open.spotify.com/track/5XUX0a6gjFDIv0fqOloS8u"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Duizend Keer",
-        "url": "https://open.spotify.com/album/7qOEx2BJbj2w0cQizQ4IFi"
-      },
-      "artists": [
-        {
-          "name": "Kaya Imani",
-          "url": "https://open.spotify.com/artist/1vGqIJlfH4QS0KQzrKU8tw"
-        }
-      ],
-      "duration_ms": 166751,
-      "name": "Duizend Keer",
-      "url": "https://open.spotify.com/track/4GBDj8ZRT8jZfWgd2Nzjem"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Party With The Boys",
-        "url": "https://open.spotify.com/album/5Ei8O7C8Fa5oXZTNB166Sf"
-      },
-      "artists": [
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "duration_ms": 155492,
-      "name": "Party With The Boys",
-      "url": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Go Easy (from GTAVI: The Album)",
-        "url": "https://open.spotify.com/album/7o1zyOQAQwAcseaLOHRpHe"
-      },
-      "artists": [
-        {
-          "name": "Dua Lipa",
-          "url": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        }
-      ],
-      "duration_ms": 191500,
-      "name": "Go Easy (from GTAVI: The Album)",
-      "url": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Waar Ben Jij",
-        "url": "https://open.spotify.com/album/1oaWbAqd6MMkVmYXTer7a5"
-      },
-      "artists": [
-        {
-          "name": "Rutger van Barneveld",
-          "url": "https://open.spotify.com/artist/5N0fvYueADU53qanvPfmV7"
-        }
-      ],
-      "duration_ms": 180333,
-      "name": "Waar Ben Jij",
-      "url": "https://open.spotify.com/track/3urXPhe8sZOz3yVAr3Z1H4"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Pijnstiller",
-        "url": "https://open.spotify.com/album/5QM6B3t3Efdnq2X3vde6ml"
-      },
-      "artists": [
-        {
-          "name": "Suzan & Freek",
-          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
-        }
-      ],
-      "duration_ms": 206938,
-      "name": "Vaders & Moeders",
-      "url": "https://open.spotify.com/track/77Q36rQQxPruhT2npadwgr"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Alles Wat Ik Wil",
-        "url": "https://open.spotify.com/album/34n69oaIPTCbl4KjYugNC6"
-      },
-      "artists": [
-        {
-          "name": "Claude",
-          "url": "https://open.spotify.com/artist/205nyHBi0lspcUT37YqWom"
-        }
-      ],
-      "duration_ms": 200823,
-      "name": "Alles Wat Ik Wil",
-      "url": "https://open.spotify.com/track/3BhRPtVVQ4LMcpbnRZGBQi"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "The Great Divide",
-        "url": "https://open.spotify.com/album/2fnkyn9EybagIoFJ7a13oz"
-      },
-      "artists": [
-        {
-          "name": "Noah Kahan",
-          "url": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
-        }
-      ],
-      "duration_ms": 297262,
-      "name": "Willing and Able",
-      "url": "https://open.spotify.com/track/6pk6E0SZxILzfaAGFngxEs"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Project Flex",
-        "url": "https://open.spotify.com/album/7E1vZAyUrCRUE0l3LYp4MT"
-      },
-      "artists": [
-        {
-          "name": "Dopebwoy",
-          "url": "https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr"
-        },
-        {
-          "name": "Aitch",
-          "url": "https://open.spotify.com/artist/2PJEagPIxaBugeMjIyKVXF"
-        }
-      ],
-      "duration_ms": 135423,
-      "name": "TOMA",
-      "url": "https://open.spotify.com/track/16MvPzav0kCaGCmMtAX6qb"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Gezelligheidsdier",
-        "url": "https://open.spotify.com/album/7eNtzN3qTNStyQpD5p3qpU"
-      },
-      "artists": [
-        {
-          "name": "Donnie",
-          "url": "https://open.spotify.com/artist/2ylIKKdMukkuprCgY4ZDFE"
-        },
-        {
-          "name": "Marco Schuitmaker",
-          "url": "https://open.spotify.com/artist/5kukvi4C18gvtXbDS1eKjQ"
-        }
-      ],
-      "duration_ms": 155374,
-      "name": "Gezelligheidsdier",
-      "url": "https://open.spotify.com/track/17QtUCnGatxnb0ojq2NzlZ"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Qlassiek",
-        "url": "https://open.spotify.com/album/5JgmudoP2UJkXBLtFtUoxt"
-      },
-      "artists": [
-        {
-          "name": "Qlas",
-          "url": "https://open.spotify.com/artist/4bB3nz947QqaXQ5DZFcZgS"
-        }
-      ],
-      "duration_ms": 143684,
-      "name": "Geen Lovesong",
-      "url": "https://open.spotify.com/track/2cUSsISFlJ8EOB2EtLiTrO"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "DE GIER",
-        "url": "https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw"
-      },
-      "artists": [
-        {
-          "name": "Kevin",
-          "url": "https://open.spotify.com/artist/0IxgA9wO4Op3CSnPlhfwV1"
-        },
-        {
-          "name": "Milolaathetlukken",
-          "url": "https://open.spotify.com/artist/31RYhg7Auitqp3eg9rTB9i"
-        }
-      ],
-      "duration_ms": 179361,
-      "name": "Monogaam",
-      "url": "https://open.spotify.com/track/4nW4SAY2ahh7WWFFv46VjW"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Hey Poes",
-        "url": "https://open.spotify.com/album/5eKGfJrhNXed8KYrsJAOkp"
-      },
-      "artists": [
-        {
-          "name": "Senna",
-          "url": "https://open.spotify.com/artist/4oMzH6lIWPhCdx7KADXLJZ"
-        },
-        {
-          "name": "Monique Smit",
-          "url": "https://open.spotify.com/artist/5z4lUxGyk6fWkbqoITgJTv"
-        }
-      ],
-      "duration_ms": 141374,
-      "name": "Hey Poes",
-      "url": "https://open.spotify.com/track/3or3wODEzHipOyhbn9GBZp"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Zolang Als Het Kan",
-        "url": "https://open.spotify.com/album/0mhKIkLsJZUJ60YqxHTJ8b"
-      },
-      "artists": [
-        {
-          "name": "Zo\u00eb Livay",
-          "url": "https://open.spotify.com/artist/2avtvk1ZeiEf3wZ8dE8JfE"
-        }
-      ],
-      "duration_ms": 180952,
-      "name": "Zolang Als Het Kan",
-      "url": "https://open.spotify.com/track/1j8CnoN2fMtPrAbxJEs5iW"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Somebody New",
-        "url": "https://open.spotify.com/album/64ot0PGuCe2LEcT8qtrG2E"
-      },
-      "artists": [
-        {
-          "name": "Sven Cilliers",
-          "url": "https://open.spotify.com/artist/2kdpZZXmU872tr8L0cYwnI"
-        }
-      ],
-      "duration_ms": 198932,
-      "name": "Somebody New",
-      "url": "https://open.spotify.com/track/083IXbUGlHYi4Ia1Trrzyv"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Pijnstiller",
-        "url": "https://open.spotify.com/album/5QM6B3t3Efdnq2X3vde6ml"
-      },
-      "artists": [
-        {
-          "name": "Suzan & Freek",
-          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
-        }
-      ],
-      "duration_ms": 130666,
-      "name": "Alleen",
-      "url": "https://open.spotify.com/track/1wUDxkCx1zJZLYz71Z5k9g"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Here You Come, There You Go",
-        "url": "https://open.spotify.com/album/2Qj0IRHX4YllH22PNlmaBQ"
-      },
-      "artists": [
-        {
-          "name": "Gracie Abrams",
-          "url": "https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5"
-        }
-      ],
-      "duration_ms": 170582,
-      "name": "Here You Come, There You Go",
-      "url": "https://open.spotify.com/track/2zUjgk6YpHn78MCzkj4R5B"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Vrienden Voor Altijd",
-        "url": "https://open.spotify.com/album/6HUkKUsSc7gvuyQ4yLjbhI"
-      },
-      "artists": [
-        {
-          "name": "Justen de Wildt",
-          "url": "https://open.spotify.com/artist/3z2daXDBOR0uFDF3TB788X"
-        },
-        {
-          "name": "Sven Versteeg",
-          "url": "https://open.spotify.com/artist/0NJI3CV8t7MIgRhC3Ov2vV"
-        },
-        {
-          "name": "Samantha Steenwijk",
-          "url": "https://open.spotify.com/artist/74KdLwJ1opjUx5tahaMZo8"
-        }
-      ],
-      "duration_ms": 167898,
-      "name": "Vrienden Voor Altijd",
-      "url": "https://open.spotify.com/track/3WmyRqkjV14uKcueq03IEV"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Onderweg",
-        "url": "https://open.spotify.com/album/2u5c3GvKrTaEoWAr9XmKSH"
-      },
-      "artists": [
-        {
-          "name": "Robert van Hemert",
-          "url": "https://open.spotify.com/artist/79TBgzOALTo3GOcKl1Rn8k"
-        }
-      ],
-      "duration_ms": 153947,
-      "name": "Onderweg",
-      "url": "https://open.spotify.com/track/1M2eFR96x0IwVDD2G6Gdns"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "NIET MEER",
-        "url": "https://open.spotify.com/album/1ZfPIviWyaUohJORBDznkD"
-      },
-      "artists": [
-        {
-          "name": "Carel",
-          "url": "https://open.spotify.com/artist/5qbldCiZAkn2KfwyUfithX"
-        }
-      ],
-      "duration_ms": 148160,
-      "name": "NIET MEER",
-      "url": "https://open.spotify.com/track/34jfwpytzPDiUqd3Q11NGz"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "Grof Geschud",
-        "url": "https://open.spotify.com/album/76EhZE1BXNn1HMYdCKzQxY"
-      },
-      "artists": [
-        {
-          "name": "Rijck",
-          "url": "https://open.spotify.com/artist/0TzY5bHHF5sZsm1XV5UCzZ"
-        },
-        {
-          "name": "Yung Felix",
-          "url": "https://open.spotify.com/artist/6J2bFI9tQDWfPHjoKHKrOu"
-        }
-      ],
-      "duration_ms": 179520,
-      "name": "Grof Geschud",
-      "url": "https://open.spotify.com/track/3MbJfytR4PKUyxOg5EFoKI"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
-      "album": {
-        "name": "HABIBTI (FOMO)",
-        "url": "https://open.spotify.com/album/4gvyJRNQPBb1kOWqwZjUYI"
-      },
-      "artists": [
-        {
-          "name": "Drake",
-          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        },
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "duration_ms": 218388,
-      "name": "Solar Eclipse (feat. Don Toliver)",
-      "url": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u"
-    },
-    {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
       "album": {
         "name": "Draw You Out",
         "url": "https://open.spotify.com/album/6AAZV1VyL6Y6HC4hbPg3Cr"
@@ -669,23 +385,303 @@
       "url": "https://open.spotify.com/track/5KTcGJKm4HgLhLt8Tc7EQ5"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
       "album": {
-        "name": "SLICK",
-        "url": "https://open.spotify.com/album/1f0zvTxIYJMZ1L87qfGEsZ"
+        "name": "IMPULSIVE",
+        "url": "https://open.spotify.com/album/1kO4Cbjb4fLeHsUDq5PbyC"
       },
       "artists": [
         {
-          "name": "Victony",
-          "url": "https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG"
+          "name": "Thekidszn",
+          "url": "https://open.spotify.com/artist/138UAIyJocdHT5PpR0iTJE"
         }
       ],
-      "duration_ms": 106909,
-      "name": "SLICK",
-      "url": "https://open.spotify.com/track/3AcgT1ZcF0e9YknCUD269u"
+      "duration_ms": 156106,
+      "name": "IMPULSIVE",
+      "url": "https://open.spotify.com/track/4TnnvhiNjsYdcHxODzNiKA"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "BADBAD",
+        "url": "https://open.spotify.com/album/2mGXbyNmiYH5erBTQJIPtJ"
+      },
+      "artists": [
+        {
+          "name": "Noano",
+          "url": "https://open.spotify.com/artist/5eDdy8QxB47JsLASK2FI1m"
+        },
+        {
+          "name": "KM",
+          "url": "https://open.spotify.com/artist/0MSYpagcvnSP2o91Ji2OCw"
+        }
+      ],
+      "duration_ms": 145779,
+      "name": "BADBAD",
+      "url": "https://open.spotify.com/track/5YHHKmrMGrgPK1rnHS9Oag"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Duizend Keer",
+        "url": "https://open.spotify.com/album/7qOEx2BJbj2w0cQizQ4IFi"
+      },
+      "artists": [
+        {
+          "name": "Kaya Imani",
+          "url": "https://open.spotify.com/artist/1vGqIJlfH4QS0KQzrKU8tw"
+        }
+      ],
+      "duration_ms": 166751,
+      "name": "Duizend Keer",
+      "url": "https://open.spotify.com/track/4GBDj8ZRT8jZfWgd2Nzjem"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Waar Ben Jij",
+        "url": "https://open.spotify.com/album/1oaWbAqd6MMkVmYXTer7a5"
+      },
+      "artists": [
+        {
+          "name": "Rutger van Barneveld",
+          "url": "https://open.spotify.com/artist/5N0fvYueADU53qanvPfmV7"
+        }
+      ],
+      "duration_ms": 180333,
+      "name": "Waar Ben Jij",
+      "url": "https://open.spotify.com/track/3urXPhe8sZOz3yVAr3Z1H4"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Daughter from Hell (Deluxe)",
+        "url": "https://open.spotify.com/album/7hAEgpAEje0obsJ8SrJKg2"
+      },
+      "artists": [
+        {
+          "name": "Gracie Abrams",
+          "url": "https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5"
+        }
+      ],
+      "duration_ms": 175970,
+      "name": "Lost in It",
+      "url": "https://open.spotify.com/track/3DS1UrDXwnpnYZsLjNnugt"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Alles Wat Ik Wil",
+        "url": "https://open.spotify.com/album/34n69oaIPTCbl4KjYugNC6"
+      },
+      "artists": [
+        {
+          "name": "Claude",
+          "url": "https://open.spotify.com/artist/205nyHBi0lspcUT37YqWom"
+        }
+      ],
+      "duration_ms": 200823,
+      "name": "Alles Wat Ik Wil",
+      "url": "https://open.spotify.com/track/3BhRPtVVQ4LMcpbnRZGBQi"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Project Flex",
+        "url": "https://open.spotify.com/album/7E1vZAyUrCRUE0l3LYp4MT"
+      },
+      "artists": [
+        {
+          "name": "Dopebwoy",
+          "url": "https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr"
+        },
+        {
+          "name": "Aitch",
+          "url": "https://open.spotify.com/artist/2PJEagPIxaBugeMjIyKVXF"
+        }
+      ],
+      "duration_ms": 135423,
+      "name": "TOMA",
+      "url": "https://open.spotify.com/track/16MvPzav0kCaGCmMtAX6qb"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Hey Poes",
+        "url": "https://open.spotify.com/album/5eKGfJrhNXed8KYrsJAOkp"
+      },
+      "artists": [
+        {
+          "name": "Senna",
+          "url": "https://open.spotify.com/artist/4oMzH6lIWPhCdx7KADXLJZ"
+        },
+        {
+          "name": "Monique Smit",
+          "url": "https://open.spotify.com/artist/5z4lUxGyk6fWkbqoITgJTv"
+        }
+      ],
+      "duration_ms": 141374,
+      "name": "Hey Poes",
+      "url": "https://open.spotify.com/track/3or3wODEzHipOyhbn9GBZp"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Gezelligheidsdier",
+        "url": "https://open.spotify.com/album/7eNtzN3qTNStyQpD5p3qpU"
+      },
+      "artists": [
+        {
+          "name": "Donnie",
+          "url": "https://open.spotify.com/artist/2ylIKKdMukkuprCgY4ZDFE"
+        },
+        {
+          "name": "Marco Schuitmaker",
+          "url": "https://open.spotify.com/artist/5kukvi4C18gvtXbDS1eKjQ"
+        }
+      ],
+      "duration_ms": 155374,
+      "name": "Gezelligheidsdier",
+      "url": "https://open.spotify.com/track/17QtUCnGatxnb0ojq2NzlZ"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Pijnstiller",
+        "url": "https://open.spotify.com/album/5QM6B3t3Efdnq2X3vde6ml"
+      },
+      "artists": [
+        {
+          "name": "Suzan & Freek",
+          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
+        }
+      ],
+      "duration_ms": 206938,
+      "name": "Vaders & Moeders",
+      "url": "https://open.spotify.com/track/77Q36rQQxPruhT2npadwgr"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Party With The Boys",
+        "url": "https://open.spotify.com/album/5Ei8O7C8Fa5oXZTNB166Sf"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "duration_ms": 155492,
+      "name": "Party With The Boys",
+      "url": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Qlassiek",
+        "url": "https://open.spotify.com/album/5JgmudoP2UJkXBLtFtUoxt"
+      },
+      "artists": [
+        {
+          "name": "Qlas",
+          "url": "https://open.spotify.com/artist/4bB3nz947QqaXQ5DZFcZgS"
+        }
+      ],
+      "duration_ms": 143684,
+      "name": "Geen Lovesong",
+      "url": "https://open.spotify.com/track/2cUSsISFlJ8EOB2EtLiTrO"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Somebody New",
+        "url": "https://open.spotify.com/album/64ot0PGuCe2LEcT8qtrG2E"
+      },
+      "artists": [
+        {
+          "name": "Sven Cilliers",
+          "url": "https://open.spotify.com/artist/2kdpZZXmU872tr8L0cYwnI"
+        }
+      ],
+      "duration_ms": 198932,
+      "name": "Somebody New",
+      "url": "https://open.spotify.com/track/083IXbUGlHYi4Ia1Trrzyv"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Here You Come, There You Go",
+        "url": "https://open.spotify.com/album/2Qj0IRHX4YllH22PNlmaBQ"
+      },
+      "artists": [
+        {
+          "name": "Gracie Abrams",
+          "url": "https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5"
+        }
+      ],
+      "duration_ms": 170582,
+      "name": "Here You Come, There You Go",
+      "url": "https://open.spotify.com/track/2zUjgk6YpHn78MCzkj4R5B"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Onderweg",
+        "url": "https://open.spotify.com/album/2u5c3GvKrTaEoWAr9XmKSH"
+      },
+      "artists": [
+        {
+          "name": "Robert van Hemert",
+          "url": "https://open.spotify.com/artist/79TBgzOALTo3GOcKl1Rn8k"
+        }
+      ],
+      "duration_ms": 153947,
+      "name": "Onderweg",
+      "url": "https://open.spotify.com/track/1M2eFR96x0IwVDD2G6Gdns"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "Grof Geschud",
+        "url": "https://open.spotify.com/album/76EhZE1BXNn1HMYdCKzQxY"
+      },
+      "artists": [
+        {
+          "name": "Rijck",
+          "url": "https://open.spotify.com/artist/0TzY5bHHF5sZsm1XV5UCzZ"
+        },
+        {
+          "name": "Yung Felix",
+          "url": "https://open.spotify.com/artist/6J2bFI9tQDWfPHjoKHKrOu"
+        }
+      ],
+      "duration_ms": 179520,
+      "name": "Grof Geschud",
+      "url": "https://open.spotify.com/track/3MbJfytR4PKUyxOg5EFoKI"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
+      "album": {
+        "name": "HABIBTI (FOMO)",
+        "url": "https://open.spotify.com/album/4gvyJRNQPBb1kOWqwZjUYI"
+      },
+      "artists": [
+        {
+          "name": "Drake",
+          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        },
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "duration_ms": 218388,
+      "name": "Solar Eclipse (feat. Don Toliver)",
+      "url": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u"
+    },
+    {
+      "added_at": "2026-12-03 23:01:15",
       "album": {
         "name": "Team",
         "url": "https://open.spotify.com/album/0fIZfL92hzRoUXA7MCS85f"
@@ -713,7 +709,7 @@
       "url": "https://open.spotify.com/track/5AAmx0PVyKogRIn9bEfO47"
     },
     {
-      "added_at": "2026-12-02 12:19:21",
+      "added_at": "2026-12-03 23:01:15",
       "album": {
         "name": "Kiss All The Time. Disco, Occasionally.",
         "url": "https://open.spotify.com/album/69BqE1V8Bzb9GCyeP1fFeR"

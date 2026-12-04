@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPeYMCDRQeg.md) - [plain]
 
 > My love language is all of em, do all that $\#\*!
 
-[Spotify](https://open.spotify.com/user/spotify) - 647,979 likes - 102 songs - 5 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 648,147 likes - 102 songs - 5 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPeYMCDRQeg.md) - [plain]
 | 2 | [YUKON](https://open.spotify.com/track/29iva9idM6rFCPUlu7Rhxl) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | [SWAG](https://open.spotify.com/album/5vD5M5VW62LL78Ko8x0CVZ) | 2:43 |
 | 3 | [WWYG \(Where Would You Go\)](https://open.spotify.com/track/3YJMzsaG5tbfSehpfSCWag) | [6LACK](https://open.spotify.com/artist/4IVAbR2w4JJNJDDRFP3E83) | [Vault 6](https://open.spotify.com/album/55x70IxJx3dtwgUDpAF1Fo) | 2:27 |
 | 4 | [Sweet Nuthins \(feat\. Leon Thomas\)](https://open.spotify.com/track/1mwWTCmOKSlAaHJWj0or4N) | [Kehlani](https://open.spotify.com/artist/0cGUm45nv7Z6M6qdXYQGTX), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Kehlani](https://open.spotify.com/album/5KS0QmxwUmSPsolg9VaSAU) | 2:42 |
-| 5 | [Try Again](https://open.spotify.com/track/01s9gCVdEXXp4nvPEPCLww) | [Simone Ayers](https://open.spotify.com/artist/5jAWj0flMZexzp2nTuZchV) | [However Perceived \(EP\)](https://open.spotify.com/album/4JCI5siJmDrb8yXrhddjMg) | 2:40 |
+| 5 | [Try Again](https://open.spotify.com/track/01s9gCVdEXXp4nvPEPCLww) | [Simone Ayers](https://open.spotify.com/artist/5jAWj0flMZexzp2nTuZchV) | [However Perceived](https://open.spotify.com/album/4JCI5siJmDrb8yXrhddjMg) | 2:40 |
 | 6 | [Snooze](https://open.spotify.com/track/4iZ4pt7kvcaH6Yo8UoZ4s2) | [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP) | [SOS](https://open.spotify.com/album/07w0rG5TETcyihsEIZR3qG) | 3:21 |
 | 7 | [Broken Heart](https://open.spotify.com/track/7eV2xojNojjQ33NzZhHlzf) | [Trae Taylor](https://open.spotify.com/artist/2pT7KoajeJudQMhB5rNGl4) | [Broken Heart](https://open.spotify.com/album/6YEv6wQoKPP5IYPP3PUYjQ) | 2:41 |
 | 8 | [forever be mine \(feat\. Wizkid\)](https://open.spotify.com/track/46yD4yZk5XdaLWM6WSN8cC) | [Gunna](https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ), [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp) | [forever be mine \(feat\. Wizkid\)](https://open.spotify.com/album/7tWxhICLUYrxpalqEqT4kT) | 2:53 |

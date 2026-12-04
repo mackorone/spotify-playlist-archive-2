@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Najlepsza \u015bwie\u017ca polska alternatywa. Cover: Igo, Kasia Lins",
+  "description": "Najlepsza \u015bwie\u017ca polska alternatywa. Cover: maks.tachasiuk",
   "name": "Alternatywna Polska",
   "tracks": [
     {
@@ -900,6 +900,24 @@
       "duration_ms": 175618,
       "name": "Anagram",
       "url": "https://open.spotify.com/track/0YIoEwrNk4HcHJu7EA84VB"
+    },
+    {
+      "album": {
+        "name": "Ani tw\u00f3j wzrok, ani d\u0142onie",
+        "url": "https://open.spotify.com/album/1GPun4TwkIeWjKThBZRB6F"
+      },
+      "artists": [
+        {
+          "name": "Pola Maj",
+          "url": "https://open.spotify.com/artist/0B4TTzKvNuF5Jcmbe5uQ1T"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171118,
+      "name": "Ani tw\u00f3j wzrok, ani d\u0142onie",
+      "url": "https://open.spotify.com/track/527hYrIwLkrDRxD9NZYQ3Z"
     },
     {
       "album": {
@@ -3752,7 +3770,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 191718,
       "name": "B\u0142ysk",
       "url": "https://open.spotify.com/track/4PJCgoSFXXdEMgXVhoHcma"
@@ -6603,6 +6621,24 @@
     },
     {
       "album": {
+        "name": "Deszcz",
+        "url": "https://open.spotify.com/album/58c5dX9XO5eFfmmi17SWJj"
+      },
+      "artists": [
+        {
+          "name": "Ola Budzy\u0144ska",
+          "url": "https://open.spotify.com/artist/1Qc8DxCV91HhFNnoQbS5m6"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 347155,
+      "name": "Deszcz",
+      "url": "https://open.spotify.com/track/0Im2xt9Uvu8UKG5ydfvGqr"
+    },
+    {
+      "album": {
         "name": "romantyzuj\u0119 EP",
         "url": "https://open.spotify.com/album/1npaNdX2BlFVJut1qvGzpR"
       },
@@ -7746,7 +7782,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 224717,
       "name": "Dystans",
       "url": "https://open.spotify.com/track/0IdK2qlEXqcbm2RASQKK8W"
@@ -11007,6 +11043,24 @@
     },
     {
       "album": {
+        "name": "PLOT TWIST EP",
+        "url": "https://open.spotify.com/album/358Sz13WRqOfaPLJW7UxJ0"
+      },
+      "artists": [
+        {
+          "name": "Dziwna Wiosna",
+          "url": "https://open.spotify.com/artist/2tAn2eNFnu7gP3mTdQE3ML"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183169,
+      "name": "I Wish I Was J Mascis",
+      "url": "https://open.spotify.com/track/7qhERQIU6JkGioMyvMEMkj"
+    },
+    {
+      "album": {
         "name": "I'm in love",
         "url": "https://open.spotify.com/album/7v6ybJ0OVTGWyjHdSKeffm"
       },
@@ -13486,6 +13540,28 @@
       "duration_ms": 251250,
       "name": "klucze na dach",
       "url": "https://open.spotify.com/track/0DVTWUvfL4SI3mYTrSgLkf"
+    },
+    {
+      "album": {
+        "name": "DOWNHILL EP",
+        "url": "https://open.spotify.com/album/5dRPQxmsns8sQYRjWIdh1r"
+      },
+      "artists": [
+        {
+          "name": "Holak",
+          "url": "https://open.spotify.com/artist/4nOJhl27dVniTozwVZYa4c"
+        },
+        {
+          "name": "SHD\u00d8W",
+          "url": "https://open.spotify.com/artist/1k4FU2VP9e8I3yY9tz3Stt"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147226,
+      "name": "Kl\u0105twa",
+      "url": "https://open.spotify.com/track/1WKy25lI05m1gELBptXoy4"
     },
     {
       "album": {
@@ -16527,6 +16603,28 @@
     },
     {
       "album": {
+        "name": "REQUIEM DLA SNU",
+        "url": "https://open.spotify.com/album/4oMfwvmvGaau2WV4ynnvy5"
+      },
+      "artists": [
+        {
+          "name": "Marcin Masecki",
+          "url": "https://open.spotify.com/artist/5q3lPRiypUmNNLhmoz8WFg"
+        },
+        {
+          "name": "Anna Radwan",
+          "url": "https://open.spotify.com/artist/5vWxY2NKlLOuDzCMbmRTt4"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163826,
+      "name": "Mangiare",
+      "url": "https://open.spotify.com/track/4fr9MEDNtHuIpV5gKT2qpU"
+    },
+    {
+      "album": {
         "name": "mario",
         "url": "https://open.spotify.com/album/0Nl6cjFMv3HsWbOjooWtID"
       },
@@ -19139,6 +19237,24 @@
     },
     {
       "album": {
+        "name": "Kr\u00f3tka EPka na koniec roku, bo jeszcze ko\u0144cz\u0119 album, kt\u00f3ry wydam po ZORZY.",
+        "url": "https://open.spotify.com/album/6H7JQsqrGDcoJmYOlnwoYm"
+      },
+      "artists": [
+        {
+          "name": "Dawid Podsiad\u0142o",
+          "url": "https://open.spotify.com/artist/6EB8VE9f7Ut6NOgviN6gDW"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184300,
+      "name": "na pewno",
+      "url": "https://open.spotify.com/track/1F3WkcbMpfWaIwyrvHyk4j"
+    },
+    {
+      "album": {
         "name": "Stacja Serce",
         "url": "https://open.spotify.com/album/7bxTWZV6eUr5C8g916GGcR"
       },
@@ -20960,7 +21076,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 282260,
       "name": "Nie powiesz nic?",
       "url": "https://open.spotify.com/track/41aWxp1puhArKUo94ifNpY"
@@ -21518,7 +21634,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 151578,
       "name": "Niebo",
       "url": "https://open.spotify.com/track/4b4tRWoQJJD6eDvK2S7NGz"
@@ -21710,6 +21826,24 @@
       "duration_ms": 148500,
       "name": "Niedoczas",
       "url": "https://open.spotify.com/track/2MRnxTu7c0TNBvnHyiu6gK"
+    },
+    {
+      "album": {
+        "name": "Niedziele \u017cycia",
+        "url": "https://open.spotify.com/album/528wI3vWdbAN9F8kCPCC6d"
+      },
+      "artists": [
+        {
+          "name": "Jakub Sikora",
+          "url": "https://open.spotify.com/artist/2t9EhhAidLC5g56sb8i2oD"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 313440,
+      "name": "Niedziele \u017cycia",
+      "url": "https://open.spotify.com/track/6RkDoWJ5mJe32rpSLkKvZh"
     },
     {
       "album": {
@@ -22378,7 +22512,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 153789,
       "name": "nothing personal",
       "url": "https://open.spotify.com/track/3ynHxRetvlG0svYuz2WVbF"
@@ -22458,6 +22592,24 @@
       "duration_ms": 204657,
       "name": "Numbers",
       "url": "https://open.spotify.com/track/3VHvquhSxPAlbsyV65FdmZ"
+    },
+    {
+      "album": {
+        "name": "Po/wieje",
+        "url": "https://open.spotify.com/album/2TmeIvpdRmnKVnX7YgWHIT"
+      },
+      "artists": [
+        {
+          "name": "maks.tachasiuk",
+          "url": "https://open.spotify.com/artist/14RpuKZYyyikmsRU3zPoWz"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206522,
+      "name": "N\u00f3w",
+      "url": "https://open.spotify.com/track/1mVEhUXDZhsfxKNXFz1LdU"
     },
     {
       "album": {
@@ -22570,6 +22722,32 @@
       "duration_ms": 206887,
       "name": "O NIEJ",
       "url": "https://open.spotify.com/track/1DLzOcjIvnYEyR1DZERsHM"
+    },
+    {
+      "album": {
+        "name": "O sensie i wypaleniu",
+        "url": "https://open.spotify.com/album/7HHTMAXYf2UubO2NclhqWe"
+      },
+      "artists": [
+        {
+          "name": "Ch\u00f3r Pog\u0142osy",
+          "url": "https://open.spotify.com/artist/3ricBYTLXs3jHh7M7Hy4XI"
+        },
+        {
+          "name": "Daga Gregorowicz",
+          "url": "https://open.spotify.com/artist/6upCaPWGCfON770iQUexFf"
+        },
+        {
+          "name": "Piotr Bajzel Piasecki",
+          "url": "https://open.spotify.com/artist/1WOhOkZu7WqL0ckWLJ1JvZ"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214386,
+      "name": "O sensie i wypaleniu",
+      "url": "https://open.spotify.com/track/2QI25nbZ7AzhrjextMxuJQ"
     },
     {
       "album": {
@@ -23884,7 +24062,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 129230,
       "name": "Pal\u0119 si\u0119",
       "url": "https://open.spotify.com/track/2adYJHk0xOBk4AXBAOoH2W"
@@ -26038,7 +26216,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 208000,
       "name": "Powidok",
       "url": "https://open.spotify.com/track/1UOElHaDoSaLNfcoR2mfyy"
@@ -27588,7 +27766,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 245000,
       "name": "Razem",
       "url": "https://open.spotify.com/track/0Akx2PMrYYs8sThaHbs0jB"
@@ -28076,6 +28254,32 @@
       "duration_ms": 173926,
       "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
       "url": "https://open.spotify.com/track/2P5bFUdYdTZq13FIRbqdzo"
+    },
+    {
+      "album": {
+        "name": "Runnin\u2019 Away",
+        "url": "https://open.spotify.com/album/2o1xBLKSukYl1eBmBla6To"
+      },
+      "artists": [
+        {
+          "name": "Lowra",
+          "url": "https://open.spotify.com/artist/1xQFHbh6Ontj5Tud1eJ30o"
+        },
+        {
+          "name": "Rosalie.",
+          "url": "https://open.spotify.com/artist/65RQbLHJIWPfWwxYJ5a5BZ"
+        },
+        {
+          "name": "2K88",
+          "url": "https://open.spotify.com/artist/1U1CwZeD8SU65TWHjLoPFY"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249000,
+      "name": "Runnin\u2019 Away",
+      "url": "https://open.spotify.com/track/64FJSBnLQtCCIyZAcTxxpQ"
     },
     {
       "album": {
@@ -31143,6 +31347,24 @@
     },
     {
       "album": {
+        "name": "Szko\u0142a \u017cycia",
+        "url": "https://open.spotify.com/album/34ghkhnC2JGTskSDOCXYyA"
+      },
+      "artists": [
+        {
+          "name": "Heima",
+          "url": "https://open.spotify.com/artist/1aYeYHF941WNJDRlII88WD"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191500,
+      "name": "Szko\u0142a \u017cycia",
+      "url": "https://open.spotify.com/track/4LM8W4VwdPCpJcbZrA7qH9"
+    },
+    {
+      "album": {
         "name": "Szk\u0142a kontaktowe",
         "url": "https://open.spotify.com/album/4KhuJT2mjRRe410vaqihdj"
       },
@@ -33706,7 +33928,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 257793,
       "name": "Tu b\u0119dzie le\u017ca\u0142 cz\u0142owiek",
       "url": "https://open.spotify.com/track/7FiCDBG2qFCcjzBdkCWLBW"
@@ -38030,7 +38252,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 144114,
       "name": "zakocha\u0142em si\u0119 w tobie",
       "url": "https://open.spotify.com/track/23qy4ZfzAx6p52Hv4PMuTR"
@@ -38490,7 +38712,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 179613,
       "name": "Zatrzymaj mnie",
       "url": "https://open.spotify.com/track/1zEx8OZHwNgW1PSbsUrikg"

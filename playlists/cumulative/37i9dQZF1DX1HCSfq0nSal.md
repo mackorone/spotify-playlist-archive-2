@@ -4,7 +4,7 @@
 
 > Si está pegao, está aquí\. Feat\. Anuel
 
-1,047 songs - 2 day 9 hr 41 min
+1,048 songs - 2 day 9 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -501,7 +501,7 @@
 | [LACONE](https://open.spotify.com/track/4Rjq1TZbF0bDstOs6SiI6J) | [Polimá Westcoast](https://open.spotify.com/artist/768O5GliF0bqscyghggrbE), [Quevedo](https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K), [Mora](https://open.spotify.com/artist/0Q8NcsJwoCbZOHHW63su5S) | [LACONE](https://open.spotify.com/album/05nsQTXQ0rPJbqnW4uOxx2) | 4:20 | 2022-11-29 | 2023-04-28 |
 | [Lagos](https://open.spotify.com/track/0gVL5vLKAJTP8vQmYPbKDJ) | [Itchy & Buco Sounds](https://open.spotify.com/artist/4KiWwlk4Uf1vcWi3txXLgy), [Cruz Cafuné](https://open.spotify.com/artist/0jeYkqwckGJoHQhhXwgzk3), [L.A.X](https://open.spotify.com/artist/6lNEt5LSOQRUFl43OnnHUL) | [Lagos / Monalisa](https://open.spotify.com/album/4PMILwSLE3YLwZOqI9d6qX) | 1:55 | 2025-11-24 | 2025-12-02 |
 | [LALA](https://open.spotify.com/track/7ABLbnD53cQK00mhcaOUVG) | [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W) | [LA VIDA ES UNA](https://open.spotify.com/album/3puAvurwvtvi1rodndIPW8) | 3:17 | 2023-06-26 | 2023-09-01 |
-| [LAMINE YAMAL \(feat\. La Pantera\)](https://open.spotify.com/track/4iUjotWvNyG99ldTZTRysc) | [Nemzzz](https://open.spotify.com/artist/3DHtfeD4PsmR9YGhCP4VF7), [La Pantera](https://open.spotify.com/artist/0IEzMvarfVycBJAXjjEZOL) | [LOCKED IN \(EUROLUXE\)](https://open.spotify.com/album/2H2FFVVPzAYw3Qhw3IAxbb) | 2:13 | 2026-11-23 |  |
+| [LAMINE YAMAL \(feat\. La Pantera\)](https://open.spotify.com/track/4iUjotWvNyG99ldTZTRysc) | [Nemzzz](https://open.spotify.com/artist/3DHtfeD4PsmR9YGhCP4VF7), [La Pantera](https://open.spotify.com/artist/0IEzMvarfVycBJAXjjEZOL) | [LOCKED IN \(EUROLUXE\)](https://open.spotify.com/album/2H2FFVVPzAYw3Qhw3IAxbb) | 2:13 | 2026-11-23 | 2026-12-03 |
 | [Las Bratz](https://open.spotify.com/track/30rjbvIhIx0lqZoALz4Q7y) | [Aissa](https://open.spotify.com/artist/6RWMnZmXs8Ob715qLr4374), [El Bobe](https://open.spotify.com/artist/3FtVhV92rZyHa7ot2ioG5a), [GIO](https://open.spotify.com/artist/1DzHYzxnMTpElJgNoq1bEH) | [Las Bratz](https://open.spotify.com/album/4VkemF9u9KfApg1E5LxHOQ) | 3:25 | 2022-07-18 | 2022-08-30 |
 | [Las Bratz \(Remix\)](https://open.spotify.com/track/36W1V6ft4fX7HQVSdIYL0J) | [Aissa](https://open.spotify.com/artist/6RWMnZmXs8Ob715qLr4374), [Saiko](https://open.spotify.com/artist/2O8vbr4RYPpk6MRA4fio7u), [JC Reyes](https://open.spotify.com/artist/0FwnPHExlRRxEZPLAi5tmG), [Nickzzy](https://open.spotify.com/artist/6ddcxDK0BEkhe5LCdoA5Ki), [El Bobe](https://open.spotify.com/artist/3FtVhV92rZyHa7ot2ioG5a), [Juseph](https://open.spotify.com/artist/5kgDdP7a4TsvkF08gpJGX0), [GIO](https://open.spotify.com/artist/1DzHYzxnMTpElJgNoq1bEH) | [Las Bratz \(Remix\)](https://open.spotify.com/album/6c5uQ7ApweOF7C9mw7Bvge) | 7:24 | 2023-03-13 | 2023-05-26 |
 | [Las mas bonitas son p\#tas](https://open.spotify.com/track/4vJaNTSA8fYLLLSauHmkLe) | [Anuel AA](https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66) | [Las mas bonitas son p\#tas](https://open.spotify.com/album/6ylkMDI1T3kWWSeDdD8yyO) | 2:39 | 2026-06-29 | 2026-10-07 |
@@ -933,6 +933,7 @@
 | [TOY PERDIO](https://open.spotify.com/track/3JXGcoxUTyBU7AYdpsLdH6) | [Sech](https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht) | [TOY PERDIO](https://open.spotify.com/album/41Fx3xFa1msZKkLGXVgm4t) | 2:55 | 2024-10-28 | 2024-10-31 |
 | [TQMQA](https://open.spotify.com/track/6FvMc0dfKvSbzFmqfT1GoG) | [Eladio Carrion](https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e) | [TQMQA](https://open.spotify.com/album/2AUNqh31eFHMUCqM1aIl2r) | 2:49 | 2023-12-14 | 2024-02-13 |
 | [Traductor](https://open.spotify.com/track/77l75UICfUZK5k0G7WRGqg) | [Tiago PZK](https://open.spotify.com/artist/5Y3MV9DZ0d87NnVm56qSY1), [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W) | [Traductor](https://open.spotify.com/album/5b4J3ESXsrkLZ3hLcoVVpl) | 3:42 | 2022-07-26 | 2022-12-17 |
+| [TRAMBOLIKEO](https://open.spotify.com/track/4CdyO02tnDMLEGRJATF2Fg) | [SHARAPOVA](https://open.spotify.com/artist/40rmPaz7KHZKzTVjOqiV62), [Danny Mads](https://open.spotify.com/artist/62WySLOsYr3NZKIi8SwOFX) | [COCOTEO FM](https://open.spotify.com/album/2vcRtUuPpOqYQRMGmrTmY4) | 2:42 | 2026-12-03 |  |
 | [TRAMPA](https://open.spotify.com/track/52Vhx5T4MUIsIkar8D9Ovi) | [YOLAMASCARA](https://open.spotify.com/artist/7b3s3AO7HK6A2MJHFvSDvd) | [TRAMPA](https://open.spotify.com/album/1YjqNF0ynaNtkomCyICFdw) | 2:57 | 2026-09-29 | 2026-11-11 |
 | [TRANKAITO](https://open.spotify.com/track/3MHWnw2doUPj2ILmsyRhhN) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo) | [EL GREEN PRINT: La Saga \(Disc 1\) — FEID VS FERXXO](https://open.spotify.com/album/2TXU5Ie2RcPLT1cp7ztKXa) | 2:42 | 2026-03-20 | 2026-04-22 |
 | [Trato De Estar Bien](https://open.spotify.com/track/7gxUtbjZzb6tXvs7mJfhOG) | [Duki](https://open.spotify.com/artist/1bAftSH8umNcGZ0uyV7LMg), [Morad](https://open.spotify.com/artist/4az97MtWmBQ5Db3GfDh9j9) | [AMERI](https://open.spotify.com/album/3rVk419T7ct4qoW52h2q2d) | 3:33 | 2024-10-30 | 2025-02-18 |

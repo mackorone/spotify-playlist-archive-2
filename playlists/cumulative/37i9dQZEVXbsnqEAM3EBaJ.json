@@ -56604,7 +56604,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 185720,
       "name": "Piano Sonata No. 4 in E-Flat Major, K. 282: III. Allegro",
       "url": "https://open.spotify.com/track/4FZqLzDlLuSRq3GGe46Pqe"
@@ -65734,7 +65734,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 205920,
       "name": "Sin City",
       "url": "https://open.spotify.com/track/1TJ7znkrgtsdguQVOuUDxt"
@@ -71422,7 +71422,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 277000,
       "name": "Symphony No. 19 in E Flat Major, K132 - IV. Allegro",
       "url": "https://open.spotify.com/track/40IAdRuFiscsTr5sBDT3MA"
@@ -79148,6 +79148,24 @@
       "duration_ms": 287857,
       "name": "Too Late - Live 1986",
       "url": "https://open.spotify.com/track/3Zb1ij7HDCTj2oZ2kwzrNv"
+    },
+    {
+      "album": {
+        "name": "Origins 1971-1978",
+        "url": "https://open.spotify.com/album/2yADEJKwZP4vta8iEKmG8z"
+      },
+      "artists": [
+        {
+          "name": "Tom Petty and the Heartbreakers",
+          "url": "https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185300,
+      "name": "Too Much Ain't Enough - Extended Version - 2026 Mix",
+      "url": "https://open.spotify.com/track/682l5RpDUX4UZqUeyYA6Xc"
     },
     {
       "album": {
@@ -88776,7 +88794,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-30",
+      "date_removed": null,
       "duration_ms": 228658,
       "name": "\u0411\u0435\u043b\u044b\u0439 \u043f\u0435\u043f\u0435\u043b",
       "url": "https://open.spotify.com/track/69mlgaf58CaclDfrMDXeZK"
@@ -88870,7 +88888,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 229250,
       "name": "\u0421\u0435\u043c\u0430\u043d\u0442\u0438\u043a\u0430",
       "url": "https://open.spotify.com/track/62DzGZn5fyEauyciLYOqGk"

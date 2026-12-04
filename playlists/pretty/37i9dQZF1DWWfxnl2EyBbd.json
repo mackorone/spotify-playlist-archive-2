@@ -1,6 +1,6 @@
 {
   "description": "Unwind and relax to the soft sound of jazz piano. ",
-  "num_followers": 371837,
+  "num_followers": 371845,
   "original_name": "Relaxing Jazz Piano",
   "owner": {
     "name": "Spotify",
@@ -283,22 +283,6 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "Soulfully",
-        "url": "https://open.spotify.com/album/1aiakRrbaOPZy5mr4dkZAf"
-      },
-      "artists": [
-        {
-          "name": "Rudy Winston",
-          "url": "https://open.spotify.com/artist/0eg5Y6qtyXmuDqBqEHbJ6L"
-        }
-      ],
-      "duration_ms": 178699,
-      "name": "Soulfully",
-      "url": "https://open.spotify.com/track/6ztls9EIQ5BtPOo2bbmQ3D"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
         "name": "Brooklyn Lights",
         "url": "https://open.spotify.com/album/6D64hYWbeTBlzuy8BZmVda"
       },
@@ -311,6 +295,22 @@
       "duration_ms": 133250,
       "name": "Brooklyn Lights",
       "url": "https://open.spotify.com/track/6QZ8YKI12M3YxAI83hpERc"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
+        "name": "Soulfully",
+        "url": "https://open.spotify.com/album/1aiakRrbaOPZy5mr4dkZAf"
+      },
+      "artists": [
+        {
+          "name": "Rudy Winston",
+          "url": "https://open.spotify.com/artist/0eg5Y6qtyXmuDqBqEHbJ6L"
+        }
+      ],
+      "duration_ms": 178699,
+      "name": "Soulfully",
+      "url": "https://open.spotify.com/track/6ztls9EIQ5BtPOo2bbmQ3D"
     },
     {
       "added_at": "2026-10-23 08:02:52",
@@ -795,6 +795,22 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
+        "name": "A Few Horizons",
+        "url": "https://open.spotify.com/album/4mx4n0shq5AdIy5TfFNaGP"
+      },
+      "artists": [
+        {
+          "name": "Harper Avery",
+          "url": "https://open.spotify.com/artist/6wkcjnTRQKVK4YoRcWgy8L"
+        }
+      ],
+      "duration_ms": 140997,
+      "name": "A Few Horizons",
+      "url": "https://open.spotify.com/track/2s2stQDViffflCkrdkC8MD"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
         "name": "Midnight on 5th Avenue",
         "url": "https://open.spotify.com/album/5e3YlISXye6cegkORKd27J"
       },
@@ -807,22 +823,6 @@
       "duration_ms": 180259,
       "name": "Midnight on 5th Avenue",
       "url": "https://open.spotify.com/track/6qSZ4ntHZPh6FplkbDwOdv"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
-        "name": "Everyone Will Know",
-        "url": "https://open.spotify.com/album/1c19UtVFYbhGNPIPkAbHL9"
-      },
-      "artists": [
-        {
-          "name": "Hveiti Brauo",
-          "url": "https://open.spotify.com/artist/2O2JMN24QaUJRR2UlnjULK"
-        }
-      ],
-      "duration_ms": 173318,
-      "name": "Everyone Will Know",
-      "url": "https://open.spotify.com/track/1ZWDi0dUOje7fcTGS14rzC"
     },
     {
       "added_at": "2026-10-23 08:02:52",
@@ -843,22 +843,6 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "No More Talk",
-        "url": "https://open.spotify.com/album/6NB7QDJfD9DbmkoHKrSwA0"
-      },
-      "artists": [
-        {
-          "name": "Tyler Marshall",
-          "url": "https://open.spotify.com/artist/0fGoqU6EcyjcEEas59ee3k"
-        }
-      ],
-      "duration_ms": 162857,
-      "name": "No More Talk",
-      "url": "https://open.spotify.com/track/2a2BJiTnJrD0qnf6FtbiMW"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
         "name": "Moonlit Moods",
         "url": "https://open.spotify.com/album/75mZ4x4uJIz5pdvOpvdjls"
       },
@@ -875,18 +859,34 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "A Few Horizons",
-        "url": "https://open.spotify.com/album/4mx4n0shq5AdIy5TfFNaGP"
+        "name": "Everyone Will Know",
+        "url": "https://open.spotify.com/album/1c19UtVFYbhGNPIPkAbHL9"
       },
       "artists": [
         {
-          "name": "Harper Avery",
-          "url": "https://open.spotify.com/artist/6wkcjnTRQKVK4YoRcWgy8L"
+          "name": "Hveiti Brauo",
+          "url": "https://open.spotify.com/artist/2O2JMN24QaUJRR2UlnjULK"
         }
       ],
-      "duration_ms": 140997,
-      "name": "A Few Horizons",
-      "url": "https://open.spotify.com/track/2s2stQDViffflCkrdkC8MD"
+      "duration_ms": 173318,
+      "name": "Everyone Will Know",
+      "url": "https://open.spotify.com/track/1ZWDi0dUOje7fcTGS14rzC"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
+        "name": "No More Talk",
+        "url": "https://open.spotify.com/album/6NB7QDJfD9DbmkoHKrSwA0"
+      },
+      "artists": [
+        {
+          "name": "Tyler Marshall",
+          "url": "https://open.spotify.com/artist/0fGoqU6EcyjcEEas59ee3k"
+        }
+      ],
+      "duration_ms": 162857,
+      "name": "No More Talk",
+      "url": "https://open.spotify.com/track/2a2BJiTnJrD0qnf6FtbiMW"
     },
     {
       "added_at": "2026-10-23 08:02:52",
@@ -939,22 +939,6 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "Sk\u00f3gafoss",
-        "url": "https://open.spotify.com/album/6mYArGcIpsQxuUXvVQ03qK"
-      },
-      "artists": [
-        {
-          "name": "Haukur \u00d3lafsson",
-          "url": "https://open.spotify.com/artist/6FtBiuWcOOhvkGYHJ9N87w"
-        }
-      ],
-      "duration_ms": 201315,
-      "name": "Sk\u00f3gafoss",
-      "url": "https://open.spotify.com/track/0yGxX6e3dXHreh1YXjQJxs"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
         "name": "For One Night Only",
         "url": "https://open.spotify.com/album/0XXtHDAZ0LARMC649OzMap"
       },
@@ -971,18 +955,18 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "It's Probably True",
-        "url": "https://open.spotify.com/album/0Txq2OlEdEfyh8eUXpuPz7"
+        "name": "Sk\u00f3gafoss",
+        "url": "https://open.spotify.com/album/6mYArGcIpsQxuUXvVQ03qK"
       },
       "artists": [
         {
-          "name": "Kim Lawrence",
-          "url": "https://open.spotify.com/artist/6uRFzRVkhIKxnOohUy45N4"
+          "name": "Haukur \u00d3lafsson",
+          "url": "https://open.spotify.com/artist/6FtBiuWcOOhvkGYHJ9N87w"
         }
       ],
-      "duration_ms": 172200,
-      "name": "It's Probably True",
-      "url": "https://open.spotify.com/track/5IyPuOrKPiLirp64hEfvG5"
+      "duration_ms": 201315,
+      "name": "Sk\u00f3gafoss",
+      "url": "https://open.spotify.com/track/0yGxX6e3dXHreh1YXjQJxs"
     },
     {
       "added_at": "2026-10-23 08:02:52",
@@ -999,6 +983,22 @@
       "duration_ms": 197190,
       "name": "Here with Me",
       "url": "https://open.spotify.com/track/1Ea4Xe2SCtPJmdeJk4bI17"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
+        "name": "It's Probably True",
+        "url": "https://open.spotify.com/album/0Txq2OlEdEfyh8eUXpuPz7"
+      },
+      "artists": [
+        {
+          "name": "Kim Lawrence",
+          "url": "https://open.spotify.com/artist/6uRFzRVkhIKxnOohUy45N4"
+        }
+      ],
+      "duration_ms": 172200,
+      "name": "It's Probably True",
+      "url": "https://open.spotify.com/track/5IyPuOrKPiLirp64hEfvG5"
     },
     {
       "added_at": "2026-10-23 08:02:52",
@@ -1083,6 +1083,22 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
+        "name": "Drift Away",
+        "url": "https://open.spotify.com/album/76BJgGibNh2LYqQfZETaQR"
+      },
+      "artists": [
+        {
+          "name": "Nova Blanche",
+          "url": "https://open.spotify.com/artist/5jiNBpPFvATaOvPifxoOGf"
+        }
+      ],
+      "duration_ms": 165833,
+      "name": "Drift Away",
+      "url": "https://open.spotify.com/track/70bHt1pbqpofJt4JaP6TUD"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
         "name": "Heart And Soul",
         "url": "https://open.spotify.com/album/35EC2QYo6vOT7gg7FAaRd4"
       },
@@ -1099,22 +1115,6 @@
     {
       "added_at": "2026-10-23 08:02:52",
       "album": {
-        "name": "Summer with You",
-        "url": "https://open.spotify.com/album/43JfSeY3jM158FdpfoqgGe"
-      },
-      "artists": [
-        {
-          "name": "Timothy Reisen",
-          "url": "https://open.spotify.com/artist/4rJYlfkVsUwDk0iDUUBU01"
-        }
-      ],
-      "duration_ms": 144533,
-      "name": "Summer with You",
-      "url": "https://open.spotify.com/track/7qZeDhgJdRcXOUmIAyCEor"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
         "name": "Too Close for Comfort",
         "url": "https://open.spotify.com/album/6SQKJbpX46rUn9gTtHgzyV"
       },
@@ -1127,6 +1127,22 @@
       "duration_ms": 161379,
       "name": "Too Close for Comfort",
       "url": "https://open.spotify.com/track/4MKNeTEzXe3jdLNZlf5oDG"
+    },
+    {
+      "added_at": "2026-10-23 08:02:52",
+      "album": {
+        "name": "Summer with You",
+        "url": "https://open.spotify.com/album/43JfSeY3jM158FdpfoqgGe"
+      },
+      "artists": [
+        {
+          "name": "Timothy Reisen",
+          "url": "https://open.spotify.com/artist/4rJYlfkVsUwDk0iDUUBU01"
+        }
+      ],
+      "duration_ms": 144533,
+      "name": "Summer with You",
+      "url": "https://open.spotify.com/track/7qZeDhgJdRcXOUmIAyCEor"
     },
     {
       "added_at": "2026-10-23 08:02:52",
@@ -1159,22 +1175,6 @@
       "duration_ms": 197382,
       "name": "Be Calm My Friend",
       "url": "https://open.spotify.com/track/1if9t68jDrFkOqFyrAKHVz"
-    },
-    {
-      "added_at": "2026-10-23 08:02:52",
-      "album": {
-        "name": "Drift Away",
-        "url": "https://open.spotify.com/album/76BJgGibNh2LYqQfZETaQR"
-      },
-      "artists": [
-        {
-          "name": "Nova Blanche",
-          "url": "https://open.spotify.com/artist/5jiNBpPFvATaOvPifxoOGf"
-        }
-      ],
-      "duration_ms": 165833,
-      "name": "Drift Away",
-      "url": "https://open.spotify.com/track/70bHt1pbqpofJt4JaP6TUD"
     },
     {
       "added_at": "2026-10-23 08:02:52",

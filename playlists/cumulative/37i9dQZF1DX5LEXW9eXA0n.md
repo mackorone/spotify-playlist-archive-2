@@ -4,7 +4,7 @@
 
 > New & hot K\-Pop ballads\. \(Cover: Shin Yong Jae \(신용재\)\) \(가장 핫한 최신 국내 발라드를 만나보세요!\)
 
-1,833 songs - 4 day 23 hr 4 min
+1,835 songs - 4 day 23 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -124,6 +124,7 @@
 | [appear](https://open.spotify.com/track/1bCUwy65Rbnxf2EvCOG9Na) | [SLAY](https://open.spotify.com/artist/0mKLeAOe2gIPTqqOdSC0UJ) | [appear](https://open.spotify.com/album/2QXxhvRZEKI8bFSMR1QeH0) | 3:02 | 2026-04-03 | 2026-11-12 |
 | [Are we done? \(prod\. ROCOBERRY\)](https://open.spotify.com/track/4eqcmmcuNXjDTb7578WI6E) | [JUSTHIS](https://open.spotify.com/artist/0Ch0t9gI47Lkal71uQnmV3) | [Are we done?](https://open.spotify.com/album/524LwEcjDKf0Ki5nNNz5r5) | 3:24 | 2022-09-05 | 2022-12-27 |
 | [Are you fine](https://open.spotify.com/track/3OktuEJfIoProT1eBIRUSb) | [Kassy](https://open.spotify.com/artist/6pU8o91xAS0aWNjj06nQSU) | [Memories of Autumn](https://open.spotify.com/album/3ZJ3BjXSvVRzaOJ250czUc) | 3:54 | 2022-02-17 | 2022-04-20 |
+| [As a miracle \(Vocal HAEUN\)](https://open.spotify.com/track/6Lism4uwPcelmPMDWdo1HR) | [Sweden Laundry](https://open.spotify.com/artist/4saSwzwWZffYhoS1aFgncp) | [As a miracle](https://open.spotify.com/album/35Dy9biZnEfhyWF15pBr6W) | 2:44 | 2026-12-03 |  |
 | [As always](https://open.spotify.com/track/2vwbkdH4deV947bonfeKI4) | [LEE CHANGSUB](https://open.spotify.com/artist/1rp5HzWaNwgauM5W5YmZ3U) | [As always](https://open.spotify.com/album/6tMA69q44j87tm123uSouo) | 3:49 | 2024-04-30 | 2024-09-14 |
 | [As Autumn Brings Cold Wind](https://open.spotify.com/track/6Nrkbf2TodraiIu0BHcFYN) | [HYNN](https://open.spotify.com/artist/64jfAecBriamQmMs0WAKtj) | [As Autumn Brings Cold Wind](https://open.spotify.com/album/45hrhqXvP86clCVmptlKBA) | 4:19 | 2023-10-05 | 2024-03-09 |
 | [As If](https://open.spotify.com/track/4CBQXkillvktWczebMlqip) | [Jung Seung Hwan](https://open.spotify.com/artist/7l8rOFwZFQ3G0sgZ7gjGng) | [As If](https://open.spotify.com/album/5cQBqXCPndAmOPRZfLLL3a) | 4:34 | 2026-05-28 |  |
@@ -166,7 +167,7 @@
 | [Because I Don't Love You](https://open.spotify.com/track/5mdl3TlXrImNPrIo3aO70q) | [Onestar](https://open.spotify.com/artist/6EmgTIhhXGtfAmYYTfdtlz) | [Because I Don't Love You](https://open.spotify.com/album/7LX3cJhfSEBEX8zhw1LrKU) | 3:43 | 2023-09-14 | 2025-05-19 |
 | [Because I love you](https://open.spotify.com/track/6woYtxbk3DWDbNz5sLLafG) | [PL](https://open.spotify.com/artist/3ZRrPmnB6ORWKeEJ8qawnP) | [Because I love you \(Payback X PL\)](https://open.spotify.com/album/6NjmoJUKJqt3Y0Hj5Qqotp) | 3:51 | 2023-01-20 | 2023-02-25 |
 | [Because It's Raining](https://open.spotify.com/track/45wtKqTsplQDFyBd7lNgpu) | [LEE HONG GI](https://open.spotify.com/artist/6sLiM3MFm3Yzd0JwELsAG4) | [Because It's Raining](https://open.spotify.com/album/6XUJibvHZxh8N9YlAgK5YO) | 4:25 | 2025-07-07 | 2025-11-10 |
-| [Because It′s Raining](https://open.spotify.com/track/0t2GFirVkkczyT5nBmjoVQ) | [RYU MIN HEE](https://open.spotify.com/artist/0Le2D9d1fECvdS0fYWkyjg) | [Because It's Raining](https://open.spotify.com/album/2yFpR6EV5X4faofOSWhhot) | 4:19 | 2026-04-30 |  |
+| [Because It′s Raining](https://open.spotify.com/track/0t2GFirVkkczyT5nBmjoVQ) | [RYU MIN HEE](https://open.spotify.com/artist/0Le2D9d1fECvdS0fYWkyjg) | [Because It's Raining](https://open.spotify.com/album/2yFpR6EV5X4faofOSWhhot) | 4:19 | 2026-04-30 | 2026-12-03 |
 | [Because of love](https://open.spotify.com/track/7u8cKCV0mrXirJcHhhFFz6) | [Huh Gak](https://open.spotify.com/artist/49vOeJAPxAz6YmVZPNM7ys), [Zia](https://open.spotify.com/artist/2vAxwTAH2OaInCfMxriCqk) | [Because of love](https://open.spotify.com/album/6pfIavz40knR8l2TixGw5X) | 3:40 | 2024-05-17 | 2024-09-14 |
 | [Because There Is Love](https://open.spotify.com/track/70oz4lCNYc3v3p1prvisYO) | [Isaac Hong](https://open.spotify.com/artist/4bST03NJ0YEysocK5AV1wB) | [Because There Is Love](https://open.spotify.com/album/1YFEA7tMipoZp6C2kFWBwq) | 4:35 | 2024-03-12 | 2024-08-01 |
 | [Because we loved](https://open.spotify.com/track/2JIaYEoBsURkmNab7EgYwA) | [KANG MINKYUNG](https://open.spotify.com/artist/15Dv0lqpiL5zD6OqqwUEP4), [CHOI JUNG HOON of JANNABI](https://open.spotify.com/artist/5Fa7oN67rqbrgxbRVux7F4) | [Because we loved](https://open.spotify.com/album/2qarSzZiUyIe8RCdsilL7s) | 3:41 | 2022-09-26 | 2023-01-21 |
@@ -209,7 +210,7 @@
 | [Blue Rain](https://open.spotify.com/track/0yJcEYL12KrFvcM7Wlk59r) | [Ok Joo Hyun](https://open.spotify.com/artist/2e88kBLGROab1vqnuT4Gp5) | [Blue Rain](https://open.spotify.com/album/5Ud5PMfYFoa4bqye6MaNHx) | 4:25 | 2025-05-26 | 2025-10-02 |
 | [Blue Sky](https://open.spotify.com/track/4KHTeInKLpN83MtOenzyxn) | [BDC](https://open.spotify.com/artist/3FgebbL1Lp8wynkXgtscfd) | [Blue Sky](https://open.spotify.com/album/56pwxoS3n0wBSpDmBrOIVp) | 3:26 | 2022-06-18 | 2022-09-06 |
 | [Bluebird](https://open.spotify.com/track/7JC9LqrsGddVUm1s1kkVtM) | [BIBI](https://open.spotify.com/artist/6UbmqUEgjLA6jAcXwbM1Z9) | [Bluebird](https://open.spotify.com/album/0vfXAOcQKcNCJJNRbY6tbj) | 2:59 | 2025-02-20 | 2025-08-01 |
-| [bluescreen](https://open.spotify.com/track/3ZXW65JwQ2hwQab4dOSP9b) | [JI SUYEON](https://open.spotify.com/artist/70iA690AZviTkQKgfjlSK6) | [bluescreen](https://open.spotify.com/album/6syQENwrbxw2L266pROpdn) | 3:25 | 2026-04-30 |  |
+| [bluescreen](https://open.spotify.com/track/3ZXW65JwQ2hwQab4dOSP9b) | [JI SUYEON](https://open.spotify.com/artist/70iA690AZviTkQKgfjlSK6) | [bluescreen](https://open.spotify.com/album/6syQENwrbxw2L266pROpdn) | 3:25 | 2026-04-30 | 2026-12-03 |
 | [BORN TO LOVE YOU](https://open.spotify.com/track/3gOfgRZp9Cglmn2p0I68YP) | [Kang Seung Yoon](https://open.spotify.com/artist/2Ip3x4XtEEhlGg8qI146jL) | [BORN TO LOVE YOU](https://open.spotify.com/album/3qzLoa9H5KHNdhU7qcINmo) | 2:54 | 2022-03-14 | 2022-07-08 |
 | [Bouquet](https://open.spotify.com/track/1xwe99Xdw6AbNtBLCePb7p) | [Tia](https://open.spotify.com/artist/5JYckt6cBD2B7EXn6kE4gR), [DAVII](https://open.spotify.com/artist/7qvsi3nQ5V6Np0MdEpdmoc) | [Bouquet](https://open.spotify.com/album/5Q0hd1CyniwbSz5dPUCpQK) | 3:29 | 2024-01-05 | 2024-02-16 |
 | [Boy in time \- HUI Solo](https://open.spotify.com/track/6RQ7IDXf8kKcSYYugGoJZf) | [PENTAGON](https://open.spotify.com/artist/1wKpMkucynaTfG8lyPprYV) | [LOVE or TAKE](https://open.spotify.com/album/5iu1d69dqEo9UaKpZDYoIV) | 3:38 | 2022-01-17 | 2022-04-04 |
@@ -1602,6 +1603,7 @@
 | [Weird](https://open.spotify.com/track/0MUJdif0DqzHsJCpBnD3PN) | [TAEIL](https://open.spotify.com/artist/1z0Hi3myYw4x32xCq0H3aq) | [Weird](https://open.spotify.com/album/09nEHFRgp3gWym7gvqlu2y) | 4:08 | 2024-03-15 | 2024-08-01 |
 | [What do you think](https://open.spotify.com/track/67eDtcGNwhdNbjAJCuTd23) | [KYUHYUN](https://open.spotify.com/artist/0il5ZP3xYOECtONJtZ38Ln) | [Delivery Man, Pt\. 3 \(Original Soundtrack\)](https://open.spotify.com/album/1k2WDyfk5bfjnVhKi2enLC) | 4:42 | 2023-03-27 | 2023-08-25 |
 | [What else](https://open.spotify.com/track/489iFTivqvY74tf9LSyTHK) | [Jung Seung Hwan](https://open.spotify.com/artist/7l8rOFwZFQ3G0sgZ7gjGng) | [What else \(Crushology 101 OST Part.5\)](https://open.spotify.com/album/6fLPZLlVwHR3eXFSz283Ay) | 3:09 | 2025-05-07 | 2025-09-25 |
+| [What I Want to Say Is](https://open.spotify.com/track/4WYImSwTDEcSTOtPseIWR9) | [Han Dong Geun](https://open.spotify.com/artist/69K447yK7IW0NCZGEh79e1) | [What I Want to Say Is](https://open.spotify.com/album/2zznixRacicXhn15IDBuTm) | 4:18 | 2026-12-03 |  |
 | [What If](https://open.spotify.com/track/6K39bcks5wn5oCtTGl6UCf) | [Kim Na Young](https://open.spotify.com/artist/4dvmLXorXADxVq8EcySEWk) | [What If](https://open.spotify.com/album/0IXJjQbwEaAx1asY1fWiVR) | 4:32 | 2023-05-03 | 2023-09-19 |
 | [What If](https://open.spotify.com/track/0CN7xUFQbPRzffogC4FgBR) | [PLAVE](https://open.spotify.com/artist/0k2zyzGq6HX383VlMBOvRG) | [Dear Hyeri, Pt\. 4 \(Original Soundtrack\)](https://open.spotify.com/album/27qLyaon8bQXrQb4mO6Dy2) | 3:51 | 2025-02-06 | 2025-06-03 |
 | [When I Close My Eyes](https://open.spotify.com/track/177RNC6mpCBnry2nF66rYT) | [JOONIL JUNG](https://open.spotify.com/artist/2dhnFfsPxve8lzhwfXVFpS) | [When I Close My Eyes](https://open.spotify.com/album/4qCeoxwrJVyacT8irO3n4W) | 4:42 | 2025-04-22 | 2025-06-27 |

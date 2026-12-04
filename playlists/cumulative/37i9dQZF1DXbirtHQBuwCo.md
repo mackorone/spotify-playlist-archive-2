@@ -2,9 +2,9 @@
 
 ### [TrenChill K\-R&B](https://open.spotify.com/playlist/37i9dQZF1DXbirtHQBuwCo)
 
-> Trendy & Chill Korean R&B music\. \(Cover: Shane\)
+> Trendy & Chill Korean R&B music\. \(Cover: CODE KUNST\)
 
-955 songs - 2 day 2 hr 15 min
+956 songs - 2 day 2 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -127,7 +127,7 @@
 | [Blue mood](https://open.spotify.com/track/6xGDC4fXG9luyGcEKognnT) | [entoy](https://open.spotify.com/artist/25OMfKk5AnZxUdzwDy3bOj), [suru](https://open.spotify.com/artist/2yXGQV7YrtoaLyJsxTqUNe) | [Lost Mood](https://open.spotify.com/album/0r5N2nH1VGrbYYp5wkERkh) | 2:39 | 2022-09-30 | 2022-10-06 |
 | [BLUE MOON](https://open.spotify.com/track/2CETP9YyMZchRIxp7z5LUf) | [JAY](https://open.spotify.com/artist/0cfDzbuRREWQNBbINvCckB) | [BLUE MOON](https://open.spotify.com/album/3dJWDvZt09Ri4ikTtjWzlh) | 2:51 | 2023-07-21 | 2023-08-05 |
 | [Body \(Feat\. Sik\-K\)](https://open.spotify.com/track/079SEIMEJQsLIaE8QYqvCh) | [JMIN](https://open.spotify.com/artist/6iXlk59DNP0FJWQPpUP4zo), [Sik\-K](https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn) | [Sorry I’m Late](https://open.spotify.com/album/4jAS9dmF3PQmns8L00w3bv) | 2:55 | 2024-02-06 | 2024-02-14 |
-| [BOLERO](https://open.spotify.com/track/6pEnFhmM5XOcg8OQXww6p4) | [Shane](https://open.spotify.com/artist/3BBmWyvut6k6gHFeIzlx5v), [Molly Yam](https://open.spotify.com/artist/52Rh1eNJIw4i8E3qZGTSHP) | [sofa bed](https://open.spotify.com/album/0X2COGpUXX7OOrUMHxLVfG) | 3:03 | 2026-11-25 |  |
+| [BOLERO](https://open.spotify.com/track/6pEnFhmM5XOcg8OQXww6p4) | [Shane](https://open.spotify.com/artist/3BBmWyvut6k6gHFeIzlx5v), [Molly Yam](https://open.spotify.com/artist/52Rh1eNJIw4i8E3qZGTSHP) | [sofa bed](https://open.spotify.com/album/0X2COGpUXX7OOrUMHxLVfG) | 3:03 | 2026-11-25 | 2026-12-03 |
 | [Bonnie & Clyde](https://open.spotify.com/track/2395WKvJwfuqPBgsyC5k9C) | [DeVita](https://open.spotify.com/artist/5PS3ZZE5bBiZ3Ct9HiRG2B) | [American Gothic](https://open.spotify.com/album/6e7McZxhV5in98Ai5gTfnJ) | 3:12 | 2022-04-19 | 2022-07-29 |
 | [Boyhood \(Feat\. VVON, DANA\)](https://open.spotify.com/track/4mjHZGcLuttpM6upxu35mP) | [JOPH](https://open.spotify.com/artist/3Jn4TDQyolues3v10Ncj7D), [VVON](https://open.spotify.com/artist/6CJEP3Ma2sqPIl1c9ppZby), [DANA](https://open.spotify.com/artist/2XcNpF7crTNlL3XEoU4PT9) | [Ones left behind](https://open.spotify.com/album/5F12jY2brlUyryOPSzxCiG) | 2:58 | 2023-05-03 | 2023-05-16 |
 | [Brand New](https://open.spotify.com/track/1ueAM35cpUd8EjbrIq26AD) | [XIUMIN](https://open.spotify.com/artist/5t0Js3X9t4wpgXGlaiTFe6) | [Brand New \- The 1st Mini Album](https://open.spotify.com/album/2cmaMDT5b91omh5W6ilQ2R) | 3:04 | 2022-09-28 | 2022-10-01 |
@@ -494,6 +494,7 @@
 | [Love Eventually](https://open.spotify.com/track/15CJ0oqfcOeF0ySnqpW05E) | [Samuel Seo](https://open.spotify.com/artist/4ZPInhlYlpaCsk1vnHmKBP) | [Love Eventually](https://open.spotify.com/album/3I3z1EN6WoUO8TT2fJrdmg) | 3:37 | 2023-07-07 | 2023-07-15 |
 | [Love game](https://open.spotify.com/track/0qjjy799gEJdFKNvILwZRq) | [jeebanoff](https://open.spotify.com/artist/6FK6uP46ntwU9gaQQxTlDV) | [Talking Book 2](https://open.spotify.com/album/77ud4wz2LUtWAQtr732DIo) | 3:02 | 2026-09-22 | 2026-10-08 |
 | [Love Hangover \(feat\. Dominic Fike\)](https://open.spotify.com/track/2P6YMsU9jt22CXfizfudi3) | [JENNIE](https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M), [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | [Love Hangover \(feat\. Dominic Fike\)](https://open.spotify.com/album/3awd1TKrdd3emCecvza61j) | 3:00 | 2025-01-31 |  |
+| [Love is Blind \(Feat\. Jung Kook of BTS\)](https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7) | [CODE KUNST](https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ), [Jung Kook](https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc) | [Prankstar](https://open.spotify.com/album/2I2DbkSLXDCCo097uevmah) | 3:18 | 2026-12-03 |  |
 | [Love Is Ugly \(Feat\. Hwa Sa\)](https://open.spotify.com/track/3MUmPh3UxWs9p25e6B3M7N) | [Jay Park](https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI), [Hwa Sa](https://open.spotify.com/artist/7bmYpVgQub656uNTu6qGNQ) | [Yesterday](https://open.spotify.com/album/2SrVGg8uLdBqztuflHxiiT) | 3:43 | 2023-02-13 | 2023-09-01 |
 | [Love Like That](https://open.spotify.com/track/3sR1RNcVEDJKUfS8rX20Lx) | [LambC](https://open.spotify.com/artist/0BpbTGO68X4wV2aLBzjnhL) | [Absence 'Side A'](https://open.spotify.com/album/2Hj1CHpYxGpj4by92fu9iz) | 3:34 | 2022-04-22 | 2022-05-01 |
 | [LOVE ME](https://open.spotify.com/track/7LreeC9Gh242SqbUEWLlo1) | [Zion.T](https://open.spotify.com/artist/5HenzRvMtSrgtvU16XAoby) | [POSER](https://open.spotify.com/album/0nMWRJyIjND1q5lSMW4fus) | 2:26 | 2025-08-27 | 2025-10-18 |

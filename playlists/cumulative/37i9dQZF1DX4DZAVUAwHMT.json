@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-01-15",
-  "description": "The UK's biggest rock playlist. Cover: Kings of Leon",
+  "description": "The UK's biggest rock playlist. Cover: bby",
   "name": "The Rock List",
   "tracks": [
     {
@@ -1544,7 +1544,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 153253,
       "name": "All Your Friends",
       "url": "https://open.spotify.com/track/20tHqQkAVG1e3ambaAtEFd"
@@ -14394,6 +14394,24 @@
       "duration_ms": 150235,
       "name": "kill the girl",
       "url": "https://open.spotify.com/track/5z5Tph3uXkhy9CWANGbv7h"
+    },
+    {
+      "album": {
+        "name": "Killer",
+        "url": "https://open.spotify.com/album/73Us7css2HCl12m0c2PeJo"
+      },
+      "artists": [
+        {
+          "name": "loveshy",
+          "url": "https://open.spotify.com/artist/2xZvyZ5a4pTOvLexCZ91lv"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146136,
+      "name": "Killer",
+      "url": "https://open.spotify.com/track/0ltj6EMgbgTXspFIVw6imI"
     },
     {
       "album": {
@@ -28240,7 +28258,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 230328,
       "name": "Waist 36 Leg 32",
       "url": "https://open.spotify.com/track/3Sm6Ytyh4Rd1bdHz03pxHB"

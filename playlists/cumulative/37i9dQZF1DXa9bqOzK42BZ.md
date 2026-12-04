@@ -4,7 +4,7 @@
 
 > The best of Swahili gospel music\. Cover: Moses Luka
 
-367 songs - 1 day 8 hr 24 min
+369 songs - 1 day 8 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -33,6 +33,7 @@
 | [Anaweza {Musyoka Mix}](https://open.spotify.com/track/7JGT10rzWMPwf2ogzCIInk) | [Ben Cyco](https://open.spotify.com/artist/357UDX6McIJEWiI0ttqWug) | [Misimu](https://open.spotify.com/album/6YlYPW6kjMlkoctwpTPGS8) | 3:34 | 2025-07-04 | 2025-08-15 |
 | [Anza Nami \(feat\. Guardian Angel\)](https://open.spotify.com/track/3V6MVehktSGLq4yIR2kdyf) | [Boss MOG](https://open.spotify.com/artist/5bymobnzzgQnuh60dY84Ie), [Guardian Angel](https://open.spotify.com/artist/4GH5MurAeyms73h1WLx1FZ) | [Anza Nami \(feat\. Guardian Angel\)](https://open.spotify.com/album/7jVZb2169KDjIBMrLDjiDo) | 3:51 | 2025-01-17 | 2025-10-10 |
 | [Asante](https://open.spotify.com/track/4DXLuVfYociqDPabhKFLtE) | [Arrow Bwoy](https://open.spotify.com/artist/7jHbsm6yjbct2wbuvzBEKr), [Masauti](https://open.spotify.com/artist/7IP0gLYelgi6FYU9mkzyAn) | [Asante \(feat\. Masauti\)](https://open.spotify.com/album/6XiJLVRcX89F7uDXtzq1mS) | 3:33 | 2025-08-15 |  |
+| [Asante](https://open.spotify.com/track/37jyrIHpjjEKDvisODT5St) | [Cr8tive Space](https://open.spotify.com/artist/5RouwoARj37feZzUuWxd0v), [Wambui Katee](https://open.spotify.com/artist/6yFV8QOPLZkbSOb6xkv0OA) | [Forever](https://open.spotify.com/album/2XS96LIj7FuG0GuBTvV0SV) | 3:56 | 2026-12-04 |  |
 | [Asante](https://open.spotify.com/track/0T0pA9Gv401iZcuX9sMjEc) | [Nandy](https://open.spotify.com/artist/2YfO4GV7JrFSXyfEoa5id3) | [Asante](https://open.spotify.com/album/6y8LWCcXI7BK7tlV8f3WVF) | 3:26 | 2026-02-04 | 2026-02-06 |
 | [Asante](https://open.spotify.com/track/0mWtLeDDVOBzul9dMYda79) | [Nandy](https://open.spotify.com/artist/2YfO4GV7JrFSXyfEoa5id3) | [911](https://open.spotify.com/album/2GbjisCZ2WprELtU0wTp2o) | 3:26 | 2026-11-27 |  |
 | [Asante](https://open.spotify.com/track/2q6d3jUYtq6jcJLRNCdTZL) | [PAUL CLEMENT](https://open.spotify.com/artist/4BkrM8kWqVUH2GKIJ8hAPR) | [Asante](https://open.spotify.com/album/3OQhPS52juljB5hPz0lm8O) | 9:26 | 2026-03-27 |  |
@@ -82,6 +83,7 @@
 | [Hafanani](https://open.spotify.com/track/4y3Xoxq7l4JvZcEDN2tUZX) | [Otile Brown](https://open.spotify.com/artist/25txWhgJAzekbAaHuDzmwj) | [Hafanani](https://open.spotify.com/album/4C5MP6vOv9gSXbYKSeRdNg) | 3:28 | 2024-04-05 | 2025-10-10 |
 | [Hakawii](https://open.spotify.com/track/0Y0wxp8SGWwAkfa3wRwgke) | [J blessing](https://open.spotify.com/artist/63aaHMQvSM2mORk2LWPLdr), [Kambua](https://open.spotify.com/artist/5dIF0Bc36g8YZ5UHYwGHFo) | [Hakawii](https://open.spotify.com/album/3SUFJpvDLJfXHbgsARm0xl) | 4:17 | 2025-07-25 |  |
 | [Hakuna Jambo](https://open.spotify.com/track/6jKksLPcFzE2JvFQENhpn7) | [Karura Voices](https://open.spotify.com/artist/1d5SkVdPJfoutTu1HdhpYT) | [Hakuna Jambo](https://open.spotify.com/album/4TIqbHg2aBn6BRpQjuqudg) | 7:02 | 2026-03-27 |  |
+| [Hakuna Kama Wewe](https://open.spotify.com/track/3LvoiIuUGlsoPw6sDBOJvJ) | [DianaRose Nyawira](https://open.spotify.com/artist/0xPgnoS4NmQ2RB98KelhVt), [Langa Mbonambi](https://open.spotify.com/artist/66InXHufoSqNQGp5zOaH5S) | [Hakuna Kama Wewe](https://open.spotify.com/album/2z0BOG9LoAaC1ZZdTURJbe) | 8:49 | 2026-12-04 |  |
 | [Hakuna Kama Wewe](https://open.spotify.com/track/66xyIlcQ2OkouvA8XtzpVG) | [PRAISE TEAM TAG FOREST YA KWANZA](https://open.spotify.com/artist/50hp2iuwBlYltAQboCN8k3) | [Utukufu wa Nyumba Hii](https://open.spotify.com/album/0hgFtUKr3UU41K8DYZP6BQ) | 8:53 | 2024-10-04 | 2025-07-25 |
 | [Hakuna Wa Kufanana Na Yeye](https://open.spotify.com/track/5aBT3GfDCZP2GQZa3OqOF6) | [Sifaeli Mwabuka](https://open.spotify.com/artist/1o3pLofmtcArrMaoHPgrqq) | [Hakuna Wa Kufanana Na Yeye](https://open.spotify.com/album/5Sv5uFjTEmMzgMg0MXyg9c) | 7:16 | 2023-09-22 | 2024-05-24 |
 | [Hakuna Wakufanana](https://open.spotify.com/track/2iDJTL5XerzoErsduFYWVQ) | [Dan Em](https://open.spotify.com/artist/5UysAc77bsT1C6XJIZn1u1) | [Halleluya \(Worship 1\)](https://open.spotify.com/album/6iHWWsouuBWpKUzJlROoYr) | 5:06 | 2022-06-24 | 2025-07-25 |

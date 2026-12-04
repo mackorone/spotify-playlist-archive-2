@@ -4,7 +4,7 @@
 
 > albums i plan to listen to eventually
 
-1,292 songs - 3 day 11 hr 32 min
+1,296 songs - 3 day 11 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -138,6 +138,7 @@
 | [Beatopia Cultsong](https://open.spotify.com/track/2HnZ0YqhP2BxYQUhCd9Zov) | [beabadoobee](https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB) | [Beatopia](https://open.spotify.com/album/2rhNQbqRNxiNQkDXTffe1V) | 2:31 | 2023-01-12 | 2023-08-11 |
 | [Beautiful Seven](https://open.spotify.com/track/3LIOzrflkzUxW5GFeBCkXx) | [Osibisa](https://open.spotify.com/artist/12X85dtebfc7JTZ8iMBT2o) | [Woyaya](https://open.spotify.com/album/72hcKrMgA7vVJLAOAKW8c2) | 6:46 | 2024-05-27 |  |
 | [Bed Case](https://open.spotify.com/track/2PO7jULh5zITUydxMJSTzv) | [Tancred](https://open.spotify.com/artist/4rdoYKpVduYtHfKJgUnOkS) | [Out of the Garden](https://open.spotify.com/album/53sM38B5s8UptdvmAYJwWk) | 2:50 | 2024-01-18 | 2024-01-22 |
+| [Before](https://open.spotify.com/track/25Wtmfe2ynuMZRj78tOSkz) | [Charlotte Cornfield](https://open.spotify.com/artist/59aqTTQGnvttJ4BCThaABZ) | [Hurts Like Hell](https://open.spotify.com/album/21IyvAnogGM9zfJYOShEBj) | 2:46 | 2026-12-03 |  |
 | [Before Today](https://open.spotify.com/track/1Emw4zGXubKhKshl6U27Eb) | [Everything But The Girl](https://open.spotify.com/artist/13ccXrK7AmXb4TddMkE7jy) | [Walking Wounded](https://open.spotify.com/album/2mKMc9g06B2uYTaYRYqpAk) | 4:18 | 2023-06-24 | 2023-07-21 |
 | [Begin Now!](https://open.spotify.com/track/0j7HViAeH0Z1tMk5SDYaXw) | [The Olivia Tremor Control](https://open.spotify.com/artist/4a2nAPF15Gv8V65Ba3IJSB) | [The Same Place](https://open.spotify.com/album/22Qa4J7PkfP23xfqx4QBat) | 2:15 | 2026-11-02 |  |
 | [Beginner's Luck](https://open.spotify.com/track/0jc2df1zmrGPnLZhcPyEuR) | [King Gizzard & The Lizard Wizard](https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn) | [Gumboot Soup](https://open.spotify.com/album/7uDfs1lmoDlKJTGjLaipEg) | 4:25 | 2024-01-15 | 2024-01-17 |
@@ -531,7 +532,7 @@
 | [I\. The Sun](https://open.spotify.com/track/3shp7WxHTjIWGTPf3Pww7c) | [The Microphones](https://open.spotify.com/artist/7Ht57YadlBXcFJDK3plmhO) | [Mount Eerie](https://open.spotify.com/album/5qvuDzzdqHFID4IlUMGZcb) | 17:11 | 2024-10-14 |  |
 | [Icarus](https://open.spotify.com/track/66BoVWjtxH7RZRLLvQUnaq) | [Adeline](https://open.spotify.com/artist/2MUW8E2Dy6sWwo07cfWBzQ) | [Good TV](https://open.spotify.com/album/0DOKzE7LbAyYqTAyWq9qUF) | 4:03 | 2026-06-12 | 2026-06-18 |
 | [Ice In My OJ](https://open.spotify.com/track/5mmnCxPS0eJIVySUDVNGsV) | [Hayley Williams](https://open.spotify.com/artist/6Rx1JKzBrSzoKQtmbVmBnM) | [Ego Death At A Bachelorette Party](https://open.spotify.com/album/0U0Qv2jYtsgGxFDpQJKAxQ) | 2:11 | 2025-10-09 | 2025-10-23 |
-| [Ichabod Crane](https://open.spotify.com/track/7bkI0GU7PnnN9AQyv4zSJs) | [Frog](https://open.spotify.com/artist/3ME5MgDqwM6G3UDLmwjftA) | [Frog](https://open.spotify.com/album/2Lw9qDuZdVCthZFcsy5hG6) | 3:49 | 2026-12-02 |  |
+| [Ichabod Crane](https://open.spotify.com/track/7bkI0GU7PnnN9AQyv4zSJs) | [Frog](https://open.spotify.com/artist/3ME5MgDqwM6G3UDLmwjftA) | [Frog](https://open.spotify.com/album/2Lw9qDuZdVCthZFcsy5hG6) | 3:49 | 2026-12-02 | 2026-12-03 |
 | [if im honest](https://open.spotify.com/track/0Fv07HimnYZTgDxoVkPt4t) | [Sydney Sprague](https://open.spotify.com/artist/6kclOkS27VyWBtdnNq5GHs) | [somebody in hell loves you](https://open.spotify.com/album/73L8Gv41xHG3RYdhXoFggn) | 2:50 | 2025-01-06 |  |
 | [If Not Now, Then When?](https://open.spotify.com/track/1nkMRXPRGtwWGIfWaXt3na) | [King Gizzard & The Lizard Wizard](https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn) | [L.W.](https://open.spotify.com/album/7mGW0YccQQZPCD1acHaClx) | 3:50 | 2024-01-15 |  |
 | [If This Tour Doesn't Kill You, I Will](https://open.spotify.com/track/273GJ8gvmeGI4LXKlcbBGJ) | [PUP](https://open.spotify.com/artist/6A7uqgC2N1nUhrCLAytHxN) | [The Dream Is Over](https://open.spotify.com/album/3l94HZBpKFTn1plZ1WWQPf) | 2:18 | 2024-01-18 | 2025-04-25 |
@@ -723,6 +724,7 @@
 | [Moonlight](https://open.spotify.com/track/1qcJdr8TYuGjFhjRoYNC3e) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [Dangerous Woman](https://open.spotify.com/album/5X7x18kW3mVIvnuNeedM6b) | 3:22 | 2026-10-12 | 2026-10-15 |
 | [Moonshine](https://open.spotify.com/track/3ruBXwL19x2aqvwLPWZd5F) | [Hippo Campus](https://open.spotify.com/artist/1btWGBz4Uu1HozTwb2Lm8A) | [Wasteland](https://open.spotify.com/album/6A6M2w1PVPOPY8Jp8aV0Ao) | 4:00 | 2023-07-08 | 2023-08-09 |
 | [Morbid Stuff](https://open.spotify.com/track/19Sozc70q82PgkezdFv80F) | [PUP](https://open.spotify.com/artist/6A7uqgC2N1nUhrCLAytHxN) | [Morbid Stuff](https://open.spotify.com/album/5bVJC9KPcUvQPcibNpjAk9) | 2:44 | 2025-09-09 |  |
+| [More Than Cords](https://open.spotify.com/track/2mPso14prg8dCEAKrEjFvR) | [Martyr Group](https://open.spotify.com/artist/23dOS1od9s4MesAPrMHhj2) | [Non\-Bloody Martyrdom](https://open.spotify.com/album/5W0aQfkHx1RWh20lyeC82R) | 2:19 | 2026-12-03 |  |
 | [More Today](https://open.spotify.com/track/6hmpvFKplIrMc7sySSl94Q) | [Hand Habits](https://open.spotify.com/artist/5poU7FPEYoBlwjzOEWMbX5) | [Blue Reminder](https://open.spotify.com/album/7GeWoOysWD8oI0BdddsMxH) | 5:07 | 2025-09-08 |  |
 | [Mornin'!](https://open.spotify.com/track/5c3OcRPB9vCgCtenGQpIUv) | [Jeff Rosenstock](https://open.spotify.com/artist/0wNZvrIMNUCs24G0wFg2D6) | [POST\-](https://open.spotify.com/album/4dvUYqwZfiRuFvSbqKF2FZ) | 0:05 | 2023-01-03 | 2024-03-28 |
 | [Morning Morgantown](https://open.spotify.com/track/6jhvDPA1wPvyZgt4Sd0jV2) | [Joni Mitchell](https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve) | [Ladies of the Canyon](https://open.spotify.com/album/7JOdtLDLyXJIppDRB7kxr9) | 3:13 | 2026-01-29 |  |
@@ -1022,6 +1024,7 @@
 | [Stanley Kubrick](https://open.spotify.com/track/7rzhQEtfMy3Xinzs0aLnaQ) | [Angry Blackmen](https://open.spotify.com/artist/5wgdXBYakv0C8v0b6hxnpC) | [The Legend of ABM](https://open.spotify.com/album/5KwBvabWfSo1rHbFldITCS) | 2:32 | 2024-03-28 |  |
 | [Star Side Intro](https://open.spotify.com/track/0YiizfHPZxx0LfUQsEzsDo) | [Chance the Rapper](https://open.spotify.com/artist/1anyVhU62p31KFi8MEzkbf) | [STAR LINE](https://open.spotify.com/album/4if1BvvWfmG4go4uAmow8h) | 3:43 | 2025-08-15 | 2025-08-20 |
 | [star\-crossed](https://open.spotify.com/track/0EYDsKvLtGMdvsA7PaUvJO) | [Kacey Musgraves](https://open.spotify.com/artist/70kkdajctXSbqSMJbQO424) | [star\-crossed](https://open.spotify.com/album/6y9LbrjY2TpaLvtbE7FTkc) | 3:19 | 2022-07-24 | 2024-06-08 |
+| [Starblind](https://open.spotify.com/track/62LIwyPj6QglvdWsTfxGSG) | [Zach Phillips](https://open.spotify.com/artist/4IMrFd3S6UGSpX6BJEYgQ3), [Davin Givhan](https://open.spotify.com/artist/5M4uSQjMDa2j96jhgzc5rc) | [Feed a Pigeon, Breed a Rat](https://open.spotify.com/album/1TCCFtSBaFIPX4FIznCZpH) | 2:23 | 2026-12-03 |  |
 | [Start Together](https://open.spotify.com/track/4SNT00TXXyb3WqzpW1YyEu) | [Sleater\-Kinney](https://open.spotify.com/artist/4wLIbcoqmqI4WZHDiBxeCB) | [The Hot Rock \(Remastered\)](https://open.spotify.com/album/3vQgWAY8c5ObfngAR3z32s) | 2:38 | 2023-07-31 | 2023-08-20 |
 | [State](https://open.spotify.com/track/1odBPCG4oYPIUto81Kf8PG) | [Laura Stevenson](https://open.spotify.com/artist/1lVadNivMiSkc2N6irhWdg) | [Laura Stevenson](https://open.spotify.com/album/6cGqxbJPOioemofhNznpLK) | 2:58 | 2024-01-19 |  |
 | [State of the Nation](https://open.spotify.com/track/4FQVCrUvtl4yRJd5bWpupn) | [Deltron 3030](https://open.spotify.com/artist/2efzHZrUGhawnSOTpyAHOQ), [Del The Funky Homosapien](https://open.spotify.com/artist/0YsLR3SQd5QTXAhGIGX7cl), [Dan The Automator](https://open.spotify.com/artist/4fv5w0LJib9OMbXQegqZ01), [Kid Koala](https://open.spotify.com/artist/2s0438sn0pYL2OuukcFqPN) | [Deltron 3030](https://open.spotify.com/album/04uhhcjGVCHodMgZjXOlye) | 0:25 | 2023-03-24 | 2023-05-09 |
@@ -1123,6 +1126,7 @@
 | [The Long Run \- 2013 Remaster](https://open.spotify.com/track/2YOwVfcUTRjNpcLny4UC4r) | [Eagles](https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL) | [The Long Run \(2013 Remaster\)](https://open.spotify.com/album/1sW1HxI9VppbiXqgFQHVCP) | 3:41 | 2024-01-01 | 2024-07-31 |
 | [The Lord](https://open.spotify.com/track/3INAQHsX20r9mGc2zrVXOf) | [Paul Simon](https://open.spotify.com/artist/2CvCyf1gEVhI0mX6aFXmVI) | [Seven Psalms](https://open.spotify.com/album/6Wc49gvfaqavawjjYzjWti) | 6:09 | 2025-07-24 | 2025-08-04 |
 | [The Medium](https://open.spotify.com/track/2evdiqJddtt5vfocPme5l7) | [Navy Blue](https://open.spotify.com/artist/5qRbfEf4Ooo19aRXKQzvUV) | [Ways of Knowing](https://open.spotify.com/album/65buOcLOPAzBGLeW46tIDO) | 2:14 | 2023-06-03 |  |
+| [The Moat \(feat\. Shoko Igarashi\)](https://open.spotify.com/track/4PuFAwHZLfIzlX0KiDGw7Q) | [Perfect Angels](https://open.spotify.com/artist/4MhKmr86h9cgtmRisd5SE4), [Shoko Igarashi](https://open.spotify.com/artist/0rhogygCtWJLauB3rYvQsK) | [Exit from the Ultra\-World](https://open.spotify.com/album/5dmzc4dkA74g3ei6w7MbDN) | 2:22 | 2026-12-03 |  |
 | [THE NEW SUBLIME](https://open.spotify.com/track/5G5PVQTylw22ClQKIlXpto) | [Isaiah Rashad](https://open.spotify.com/artist/6aaMZ3fcfLv4tEbmY7bjRM) | [IT'S BEEN AWFUL](https://open.spotify.com/album/2ZDgH9uDdjRFNdjEyQCZtH) | 2:43 | 2026-09-02 |  |
 | [The Nights of Wine and Roses](https://open.spotify.com/track/3uS4xj4hCZfEKYJxZyw0r7) | [Japandroids](https://open.spotify.com/artist/2WcCoPxAWFNSCvsFPrpf30) | [Celebration Rock](https://open.spotify.com/album/2UdWvqAgpwhALQniIICGMZ) | 4:02 | 2023-11-04 |  |
 | [The Only Picture](https://open.spotify.com/track/3YEHs8spNnp4erj65qhhfz) | [Aesop Rock](https://open.spotify.com/artist/2fSaE6BXtQy0x7R7v9IOmZ), [Blockhead](https://open.spotify.com/artist/7bHm3B3jJju0q9FUdOgp3b) | [Garbology](https://open.spotify.com/album/5vRUE4UELZbjkjjQDI7sSz) | 0:45 | 2024-01-03 | 2025-01-19 |

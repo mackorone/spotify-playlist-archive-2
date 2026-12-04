@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYfNJLV7OBMA.md) - [plain]
 
 > Trending Sinhalese pop hits\. Cover \- Yuki Navaratne
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,024 likes - 62 songs - 3 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,028 likes - 62 songs - 3 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYfNJLV7OBMA.md) - [plain]
 | 13 | [Numba Daka Ma](https://open.spotify.com/track/19HrRQjjYXkhdWehUfCL8z) | [Sasindu Raveen](https://open.spotify.com/artist/5PtWlMsL7mHRpmJTwVVnWy) | [Numba Daka Ma](https://open.spotify.com/album/3uXNSXG8bScSDHAtypGSC0) | 3:42 |
 | 14 | [Manali](https://open.spotify.com/track/7cg3ddKVkg4benueRkqtYr) | [Yuki Navaratne](https://open.spotify.com/artist/00ZpGGB5F7Ytw781Qsr1sR), [Ravi Jay](https://open.spotify.com/artist/2OXLUIzYqgydsWcHh38LJ2) | [Manali](https://open.spotify.com/album/1jUBdlcy1UFW7IHIfTSMr7) | 2:47 |
 | 15 | [Dekopul Kandulin Thema](https://open.spotify.com/track/5q95k2ht4oE5rJSUTGyKU3) | [La Signore](https://open.spotify.com/artist/3wRgCqDCo0rwgjvCEPoDMP) | [Gold](https://open.spotify.com/album/2jQHW7TwPc83Ux3LeM1w25) | 2:53 |
-| 16 | [Sansarini](https://open.spotify.com/track/3omtCFShCkIxVCPCGshA3g) | [Yasas Medagedara](https://open.spotify.com/artist/7ztQG7rQkPNasrhffZTqY9) | [Sansarini](https://open.spotify.com/album/2CubDrzqBPpsZ2tmy0Y46S) | 5:05 |
+| 16 | [Sansarini](https://open.spotify.com/track/3omtCFShCkIxVCPCGshA3g) | [Yasas Medagedara](https://open.spotify.com/artist/7ztQG7rQkPNasrhffZTqY9), [Sajith Akmeemana](https://open.spotify.com/artist/0o3PJxWGQvr0zs2W2jYHLs) | [Sansarini](https://open.spotify.com/album/2CubDrzqBPpsZ2tmy0Y46S) | 5:05 |
 | 17 | [Thamarasa](https://open.spotify.com/track/04zcTEJlcrynVJIWWl01Bn) | [Dinesh Gamage](https://open.spotify.com/artist/6c4RrYCE1gOHAGZPJRmG2o) | [Thamarasa](https://open.spotify.com/album/1N96g0SkTQmZ9GpK5sM1F6) | 3:10 |
 | 18 | [Manabandu Karanawak](https://open.spotify.com/track/7ha2TzmkgClpKKiLD2WJG8) | [Yuki Navaratne](https://open.spotify.com/artist/00ZpGGB5F7Ytw781Qsr1sR) | [Manabandu Karanawak](https://open.spotify.com/album/5sJnrVN5bVRlPa3Vmhug7P) | 2:57 |
 | 19 | [Hinahenne mung \(Nil Nayaniye\)](https://open.spotify.com/track/1zCGWOEgZR3gNcTQ9aRvw3) | [Ranidu](https://open.spotify.com/artist/29A2v7wxGk7GK0EmRKgrOW) | [Hinahenne Mung](https://open.spotify.com/album/0boxtVsTzHrAIqzx368Eyy) | 3:58 |

@@ -2,9 +2,9 @@
 
 ### [PVNCHLNRS](https://open.spotify.com/playlist/37i9dQZF1DX1X23oiQRTB5)
 
-> Cherry Pie au top de la première playlist de rap français.
+> Bouss au top de la première playlist de rap français.
 
-507 songs - 1 day 1 hr 18 min
+508 songs - 1 day 1 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -221,7 +221,7 @@
 | [JACK HONEY](https://open.spotify.com/track/7xr5N76go3yqgihOkHfCjz) | [Niaks](https://open.spotify.com/artist/2vVtmqEXliBFxqCa3Juo5W) | [TOUT DROIT](https://open.spotify.com/album/1dQqqh5dopbGCLSzHt5dYl) | 2:21 | 2026-02-19 | 2026-04-10 |
 | [JAMAIS TOI](https://open.spotify.com/track/5cvDRCSNLdK0WR52177H8B) | [R2](https://open.spotify.com/artist/2D8Vb8JwQhndC6H6heA1kD) | [JAMAIS TOI](https://open.spotify.com/album/6dQWtrLDBGl3pQEXEV5hXm) | 2:47 | 2025-10-02 | 2026-06-05 |
 | [Jamie Bynoe\-Gittens](https://open.spotify.com/track/0oT6Wo33U7xaFXVC34kGoP) | [PLK](https://open.spotify.com/artist/3DCWeG2J1fZeu0Oe6i5Q6m), [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN) | [Grand Garçon](https://open.spotify.com/album/3S0xe0lkUMdi0H6qZcRrIr) | 2:20 | 2026-03-26 | 2026-10-09 |
-| [Je pense à toi](https://open.spotify.com/track/5qq9r3KUlpinOXLO7zEDo8) | [Guy2Bezbar](https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh) | [Jeunesse Dorée](https://open.spotify.com/album/2W8FV0Qcb6DsyZWFWPVTD3) | 2:52 | 2026-07-30 |  |
+| [Je pense à toi](https://open.spotify.com/track/5qq9r3KUlpinOXLO7zEDo8) | [Guy2Bezbar](https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh) | [Jeunesse Dorée](https://open.spotify.com/album/2W8FV0Qcb6DsyZWFWPVTD3) | 2:52 | 2026-07-30 | 2026-12-03 |
 | [Jefe](https://open.spotify.com/track/6HTJgY7iWWlVLSDHsfHePf) | [Ninho](https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH) | [Jefe](https://open.spotify.com/album/0RBanMMBVaRdM7SOwgAmaK) | 2:57 | 2022-01-06 | 2022-11-11 |
 | [Jerrican \(feat\. La Mano 1.9\)](https://open.spotify.com/track/1Rn5zyHq4ocm7L5LSplVAB) | [Guy2Bezbar](https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh), [La Mano 1.9](https://open.spotify.com/artist/78iJ2FMbYAFY3djO4PbWZi) | [Black House](https://open.spotify.com/album/0RUlByO4JNPRUWBVJPCJnb) | 2:52 | 2025-03-13 | 2025-10-03 |
 | [Jet Set](https://open.spotify.com/track/5lUGD5wlB44y2DPFEi79vL) | [La Mano 1.9](https://open.spotify.com/artist/78iJ2FMbYAFY3djO4PbWZi) | [Jet Set](https://open.spotify.com/album/3smO8kZ2tt7EsHv6UzqFPu) | 2:30 | 2026-07-02 | 2026-09-18 |
@@ -426,6 +426,7 @@
 | [RODEO DRIVE \(feat\. Hamza\)](https://open.spotify.com/track/2IiCeifwD1U5cvb5rgUh6g) | [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY), [Hamza](https://open.spotify.com/artist/5gs4Sm2WQUkcGeikMcVHbh) | [RODEO DRIVE \(feat\. Hamza\)](https://open.spotify.com/album/7KJcR218DxsTSr2RpVgYTK) | 2:25 | 2025-02-13 | 2025-04-11 |
 | [Ronnie Kray](https://open.spotify.com/track/3v0SxUb7KgiR65hKRQW1ak) | [Landy](https://open.spotify.com/artist/2EFpb61Lpi0l5ldOiqbZkK), [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh) | [Ronnie Kray](https://open.spotify.com/album/4KgE0uYQDDCYEpWiL8eL5f) | 3:46 | 2026-04-02 | 2026-06-19 |
 | [Roule un autre \- A COLORS SHOW](https://open.spotify.com/track/7FKZix4pk2qf4SZVMOYich) | [Kerchak](https://open.spotify.com/artist/1nRbtbdYK51y71nVOxu332) | [Roule un autre \(A COLORS SHOW\)](https://open.spotify.com/album/0ddT6KMNHM7qXZQww6yZWx) | 2:56 | 2023-10-19 | 2024-02-02 |
+| [Roulette Russe](https://open.spotify.com/track/3RgVZ2FbE42vJvpXWsdHFl) | [Lagui](https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4) | [Roulette Russe](https://open.spotify.com/album/16YcNlsPPEW1GaGw6G8ou9) | 2:31 | 2026-12-03 |  |
 | [RR Phantom](https://open.spotify.com/track/2ZEHv7uVlIJA1fUZNWP1YQ) | [Timal](https://open.spotify.com/artist/2ptKt4yP4mYRZmvi09JYyi) | [RR Phantom](https://open.spotify.com/album/6biiy3ANhJ4vl57sXa9MxY) | 2:32 | 2024-05-02 | 2024-09-06 |
 | [RUINART](https://open.spotify.com/track/0vZyOrmcNCzkz73HSEMfLk) | [R2](https://open.spotify.com/artist/2D8Vb8JwQhndC6H6heA1kD) | [RUINART](https://open.spotify.com/album/6DDz77QqTYGIWIj9g4fUN1) | 2:54 | 2025-06-26 | 2026-03-06 |
 | [ruiné \(comme un dj\)](https://open.spotify.com/track/73QO4ZPYZOm2t3F1kTC62j) | [63OG](https://open.spotify.com/artist/1wRx48q25O8HPDTyNOUQ2k) | [6TR9C9](https://open.spotify.com/album/0UE21vCQWLqiruKJmX4Ihg) | 2:07 | 2025-09-04 | 2025-11-07 |

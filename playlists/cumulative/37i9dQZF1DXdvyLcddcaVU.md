@@ -4,7 +4,7 @@
 
 > \#fyp
 
-1,273 songs - 2 day 17 hr 47 min
+1,274 songs - 2 day 17 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -123,7 +123,7 @@
 | [Barbie Girl](https://open.spotify.com/track/5ZrDlcxIDZyjOzHdYW1ydr) | [Aqua](https://open.spotify.com/artist/6kBjAFKyd0he7LiA5GQ3Gz) | [Aquarium \(Special Edition\)](https://open.spotify.com/album/3hHmYc6mrl6NkmRW1ZwYvm) | 3:17 | 2023-07-07 | 2023-09-16 |
 | [Barbie World \(with Aqua\) \[From Barbie The Album\]](https://open.spotify.com/track/741UUVE2kuITl0c6zuqqbO) | [Nicki Minaj](https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh), [Ice Spice](https://open.spotify.com/artist/3LZZPxNDGDFVSIPqf4JuEf), [Aqua](https://open.spotify.com/artist/6kBjAFKyd0he7LiA5GQ3Gz) | [Barbie World \(with Aqua\) \[From Barbie The Album\]](https://open.spotify.com/album/5CM66hwjlbZ06LhONWXOAs) | 1:49 | 2023-07-07 | 2023-11-18 |
 | [Batcha](https://open.spotify.com/track/39yQagzLGEbc9hEud0Ivvz) | [GAZY MP](https://open.spotify.com/artist/5CWqAxPyMw1opbJyhvs6YO) | [Batcha](https://open.spotify.com/album/0wrOkKIL36F7JoE1EUuo1B) | 2:31 | 2023-03-24 | 2023-10-02 |
-| [Battez\-vous](https://open.spotify.com/track/7IlmHApoMCIv39Z5JRZyrk) | [Brigitte](https://open.spotify.com/artist/3pwoLiEbkKB4c4Vj9Mzypk) | [Et vous, tu m'aimes ?](https://open.spotify.com/album/3YaeTL1gQ9CkWK0hj0foVU) | 4:03 | 2026-11-12 |  |
+| [Battez\-vous](https://open.spotify.com/track/7IlmHApoMCIv39Z5JRZyrk) | [Brigitte](https://open.spotify.com/artist/3pwoLiEbkKB4c4Vj9Mzypk) | [Et vous, tu m'aimes ?](https://open.spotify.com/album/3YaeTL1gQ9CkWK0hj0foVU) | 4:03 | 2026-11-12 | 2026-12-03 |
 | [BB](https://open.spotify.com/track/4DpyGhHSEcum0tJzkqiIxJ) | [Jul](https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy) | [Mise à jour](https://open.spotify.com/album/2M8IRxOB9vV2P2OoaeMrkQ) | 2:49 | 2024-06-28 | 2025-01-25 |
 | [BB BRINGUE](https://open.spotify.com/track/5soAhRxbSV61OhWAc8l5xj) | [D Juno](https://open.spotify.com/artist/47NPZW7ZtxGEY1P8Pa4AzY) | [BB BRINGUE](https://open.spotify.com/album/0wEK1pl9QUkjkV1tYlkYyG) | 2:29 | 2026-06-09 | 2026-07-28 |
 | [BBL](https://open.spotify.com/track/4vyW7yLnnO01ZIoZR21PIq) | [Arma Jackson](https://open.spotify.com/artist/22I8wvU1Zw6EMiOt4W98BN), [Josman](https://open.spotify.com/artist/6dbdXbyAWk2qx8Qttw0knR) | [BBL](https://open.spotify.com/album/595vG7VzrjghpR8TlhgFaD) | 2:52 | 2024-04-03 | 2024-09-21 |
@@ -874,6 +874,7 @@
 | [Olivia Pope](https://open.spotify.com/track/2viXbEreOuX9UIQEECT4Fu) | [Raplume](https://open.spotify.com/artist/2ci4Or1nFI30YCiRS2YXV8), [Bilouki](https://open.spotify.com/artist/1NB6QyaNXhrDd82y0WyG3I) | [Olivia Pope](https://open.spotify.com/album/2PVXytiR9RCW8cI5QnM9wR) | 2:50 | 2024-11-15 | 2025-02-22 |
 | [ON EST DEUX](https://open.spotify.com/track/7MXbeplDGMtIKf0rAyGiVE) | [KLM](https://open.spotify.com/artist/51IIEUubMmZPCLqgGCSvgn) | [JUSTE EN CRIME](https://open.spotify.com/album/1widntZK5i5lcVEtApk8xK) | 2:42 | 2025-04-25 | 2025-06-12 |
 | [On ira](https://open.spotify.com/track/0O7j6n6xv3XtsqAqZw0nYM) | [Zaz](https://open.spotify.com/artist/1mbgj8ERPs8lWi7t5cYrdy) | [Recto verso \(Deluxe\)](https://open.spotify.com/album/0rFKJTkteZamC0YcH3ZWf4) | 2:58 | 2024-01-12 | 2024-05-04 |
+| [On M'appelle](https://open.spotify.com/track/2D5fOZIFcCDHJURmvA59wL) | [Free\-B](https://open.spotify.com/artist/59smr0LT44HccJ5cgqGaGZ), [Merveille](https://open.spotify.com/artist/6a4YQ8ebVHffAYNkHn9nc8) | [On M'appelle](https://open.spotify.com/album/0T3PBy3cMtadWT2in0liWV) | 2:52 | 2026-12-03 |  |
 | [On my mind](https://open.spotify.com/track/6gKQMPemGGxgdCgeqNMBBp) | [Yamê](https://open.spotify.com/artist/0wiCfDEHaEcPkKZOi7Nivl), [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [On my mind](https://open.spotify.com/album/43w6KiIP8mCiOCc1RFVcvT) | 2:43 | 2026-08-14 | 2026-10-06 |
 | [On se connaît](https://open.spotify.com/track/18m3o2kmvnYJn2cCOZ4LD9) | [Youssoupha](https://open.spotify.com/artist/5DW7NxqQ2875JtjuV7KMn4), [Noémie](https://open.spotify.com/artist/6I4Y1OpnBcs0srZPVBGAxO) | [On se connaît](https://open.spotify.com/album/1hHkSXJ6hAXPAO3Y2UMGP9) | 4:33 | 2025-07-04 | 2025-11-22 |
 | [On The Floor](https://open.spotify.com/track/3C0nOe05EIt1390bVABLyN) | [Jennifer Lopez](https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR), [Pitbull](https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg) | [Love?](https://open.spotify.com/album/3sysiYphqNRQw7VKLCg1yE) | 4:44 | 2026-05-29 | 2026-08-21 |

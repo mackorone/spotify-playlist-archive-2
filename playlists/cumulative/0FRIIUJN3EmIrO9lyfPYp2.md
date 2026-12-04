@@ -4,7 +4,7 @@
 
 > updated with new <a href="https://youtube.com/c/dreamscapeyt">youtube uploads</a>...
 
-1,121 songs - 1 day 14 hr 55 min
+1,125 songs - 1 day 15 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -383,6 +383,7 @@
 | [Forgotten](https://open.spotify.com/track/61szk1iW4yTFKemx9KFeg6) | [Nox Quarta](https://open.spotify.com/artist/34zMVLLW7mJclM2z8u8Lm6) | [In Another Life](https://open.spotify.com/album/5uipHBZ7VPgs6citSbeDIT) | 1:29 | 2025-02-28 |  |
 | [forgotten dreams](https://open.spotify.com/track/0L1h80QPKKEOgYhTsOSv2S) | [Bluegaze](https://open.spotify.com/artist/01pwFek4TL5JjzczP9lriM), [hiræth](https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf) | [forgotten dreams](https://open.spotify.com/album/2gkhloQAvOHRi5TMVFH4SU) | 2:08 | 2026-09-19 |  |
 | [forgotten memories](https://open.spotify.com/track/7ydLd2yNQajjeiEm4GymmS) | [Bluegaze](https://open.spotify.com/artist/01pwFek4TL5JjzczP9lriM) | [forgotten memories](https://open.spotify.com/album/588oPBUbM6kEy8fPqKuA7u) | 2:27 | 2025-11-07 | 2026-01-03 |
+| [formed idea](https://open.spotify.com/track/39h5JhslJpdL191spTOxyA) | [Fabient](https://open.spotify.com/artist/4IpyzrRwL6yMgbTqPvXY1I) | [What can be seen behind close doors](https://open.spotify.com/album/0HpXiM6mKa1vCfprKrcW4T) | 3:08 | 2026-12-02 |  |
 | [Fourth Night](https://open.spotify.com/track/1Qa9jqyNeMgnrXCrRk3ns5) | [Nox Quarta](https://open.spotify.com/artist/34zMVLLW7mJclM2z8u8Lm6) | [Fourth Night](https://open.spotify.com/album/4xXWJN1tXzUV0op0yGWwV3) | 1:56 | 2025-02-07 |  |
 | [Fourth Night](https://open.spotify.com/track/5eeP29IuaJYx097SCOT7l4) | [Nox Quarta](https://open.spotify.com/artist/34zMVLLW7mJclM2z8u8Lm6) | [In Another Life](https://open.spotify.com/album/5uipHBZ7VPgs6citSbeDIT) | 1:56 | 2025-02-28 |  |
 | [fractured dream](https://open.spotify.com/track/2DBhc7xyDZvE5RjDhOEXrR) | [Soli2ude](https://open.spotify.com/artist/7ubxVOWczeDrGXewrxeNpu) | [broken dreams](https://open.spotify.com/album/5meV7MUTXITWkvikfkZnpN) | 2:04 | 2025-05-02 |  |
@@ -719,6 +720,7 @@
 | [one day i want to feel alive](https://open.spotify.com/track/1eY9w9a0g95lkQvIdlNXl7) | [Eleftherios](https://open.spotify.com/artist/6z7DDiVB1Cca0P1VcsvxM9), [Fade to Black](https://open.spotify.com/artist/5ZKPOfpY9qPbL1etFwrkde) | [one day i want to feel alive](https://open.spotify.com/album/5tIMu4vq5dbxb2lcTO5tgv) | 2:08 | 2025-02-07 |  |
 | [Oneiric Pulsation](https://open.spotify.com/track/3xXgjYttt1LCvdprzpXMEU) | [Redamancia](https://open.spotify.com/artist/3lqsyfxa3aF75hhaGWS7RE) | [Oneiric Pulsation](https://open.spotify.com/album/7foeciqe3pPucD060KhAVG) | 1:57 | 2025-12-05 | 2026-01-03 |
 | [opaque](https://open.spotify.com/track/7AxjcZqTLgcGSqy6lTOljp) | [remind me](https://open.spotify.com/artist/60xAlF5GiiiIY7uvQL9NxI) | [opaque](https://open.spotify.com/album/354yEDDqT5X4PEoUiSavBe) | 1:46 | 2025-04-11 |  |
+| [our dreams are broken](https://open.spotify.com/track/2RwoCItnPCsny1es7vJZsz) | [Aphrosyne](https://open.spotify.com/artist/0JXUt0kCDTQLT4AESRuRa9), [мертвая милая icant](https://open.spotify.com/artist/2dmEygE121mgGjzC3Yf3IS) | [our dreams are broken](https://open.spotify.com/album/7yh4CTFeNgkaAly8RCh6Dt) | 1:47 | 2026-12-02 |  |
 | [out at sea](https://open.spotify.com/track/2N8lqeXm4ubl0jfOnRlLvb) | [remind me](https://open.spotify.com/artist/60xAlF5GiiiIY7uvQL9NxI) | [out at sea](https://open.spotify.com/album/3Hm2eKEQ4H4FK0BvD1T8dc) | 2:39 | 2025-02-07 |  |
 | [outer world](https://open.spotify.com/track/7rw41Yjd8eUfUxXXFGNZGB) | [statika](https://open.spotify.com/artist/3KPFNV6o4yLNlhNGPBGz83) | [outer world](https://open.spotify.com/album/0Ig55lknnNGqj3o7SuWKmn) | 1:44 | 2025-01-17 | 2026-01-03 |
 | [outlands](https://open.spotify.com/track/2CRMi4AI5xsmUsWJUC0ZHv) | [.diedlonely](https://open.spotify.com/artist/2LbjW13j6rNtFgYcPjR2ur), [Unnholy](https://open.spotify.com/artist/5um0tGaoeKhLVjLjPFG0UX), [alixe.](https://open.spotify.com/artist/5CqGgJNg6sTMBr8KbBCqYn) | [outlands](https://open.spotify.com/album/31KTNuHLFfqHjbaZBw5n6O) | 1:26 | 2026-10-04 |  |
@@ -736,6 +738,7 @@
 | [passed out](https://open.spotify.com/track/0pKhnd73Z6jcqYBte7Q9yr) | [remind me](https://open.spotify.com/artist/60xAlF5GiiiIY7uvQL9NxI) | [passed out](https://open.spotify.com/album/6P2aBQw0oqXULDX0o4Lou9) | 1:53 | 2026-11-01 |  |
 | [passenger](https://open.spotify.com/track/6ctiO7KQ5yQ5uXkMlX13Ui) | [METAHESH](https://open.spotify.com/artist/0GOeXrdg9HYdG0etf07eyP) | [passenger](https://open.spotify.com/album/4uPSN7g7UImvjON30Gdcd0) | 2:23 | 2025-01-10 | 2026-01-03 |
 | [passing by strangers](https://open.spotify.com/track/4PxUiqaATNk2EK3fvZ5k3e) | [still surface](https://open.spotify.com/artist/2uRI6ZNZLsmNnc7qRoyOcs), [hiræth](https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf) | [reflections of the past](https://open.spotify.com/album/0U2Fp4pSeNcckyAkLgCO38) | 2:45 | 2026-11-14 |  |
+| [path and destiny](https://open.spotify.com/track/3VMufJoCbBKF75Prx2tmPS) | [Fabient](https://open.spotify.com/artist/4IpyzrRwL6yMgbTqPvXY1I) | [What can be seen behind close doors](https://open.spotify.com/album/0HpXiM6mKa1vCfprKrcW4T) | 2:15 | 2026-12-02 |  |
 | [path less traveled](https://open.spotify.com/track/5jxukK2EsbEBI5N9PyVFs0) | [Fieldnøte](https://open.spotify.com/artist/0lFZFORfkO4KUR7f2a3gLN) | [path less traveled](https://open.spotify.com/album/7C8nxsdpfEmGuzczCaeIzE) | 1:33 | 2025-06-06 | 2026-01-03 |
 | [patterning heart](https://open.spotify.com/track/7jCwm7YY6STVFEmV9izto8) | [METAHESH](https://open.spotify.com/artist/0GOeXrdg9HYdG0etf07eyP) | [patterning heart](https://open.spotify.com/album/0F7Iar9gixS1iMyDa1ZiIj) | 2:15 | 2025-05-23 |  |
 | [patterns](https://open.spotify.com/track/2eSYXYr7KHuD8apXHUw2Ja) | [inertia.](https://open.spotify.com/artist/3g0TdQT1NW2ZQUiertTxxH) | [Analog Works \#1](https://open.spotify.com/album/5kJRrs5UUqTw2ft2Px9C5S) | 1:58 | 2025-03-28 |  |
@@ -1024,6 +1027,7 @@
 | [vibrations](https://open.spotify.com/track/0RsFLXMBudz7r9ONCXpjfT) | [inertia.](https://open.spotify.com/artist/3g0TdQT1NW2ZQUiertTxxH) | [Analog Works \#1](https://open.spotify.com/album/5kJRrs5UUqTw2ft2Px9C5S) | 2:32 | 2025-03-28 |  |
 | [Vignette](https://open.spotify.com/track/68aJ5UWmNMLgoOxHJezGPL) | [Nox Quarta](https://open.spotify.com/artist/34zMVLLW7mJclM2z8u8Lm6), [ulysses ives](https://open.spotify.com/artist/4KsDFL7lZVbf3Xnam3Zzvv) | [In Another Life](https://open.spotify.com/album/5uipHBZ7VPgs6citSbeDIT) | 2:11 | 2025-02-28 |  |
 | [virtual boy](https://open.spotify.com/track/3COADCQhooAym4GPZSdLZ1) | [still surface](https://open.spotify.com/artist/2uRI6ZNZLsmNnc7qRoyOcs), [Arbee](https://open.spotify.com/artist/4jO3BZbmJcXOlIrIsWPSqo) | [transmutation](https://open.spotify.com/album/1JbWSArARifWWMWnjxv6C5) | 2:23 | 2026-01-16 |  |
+| [vision](https://open.spotify.com/track/7KI8NevbMiDe9IF1q18ghA) | [Fabient](https://open.spotify.com/artist/4IpyzrRwL6yMgbTqPvXY1I) | [What can be seen behind close doors](https://open.spotify.com/album/0HpXiM6mKa1vCfprKrcW4T) | 2:47 | 2026-12-02 |  |
 | [vital signs](https://open.spotify.com/track/0QDDFcVqm9nwFrk37L5mGo) | [distvnt](https://open.spotify.com/artist/5N92pkygd7ftsemgq1iLxO) | [vital signs](https://open.spotify.com/album/0kZWXRLvCk8yb0QQze4JVw) | 1:48 | 2025-08-15 | 2026-01-03 |
 | [voener](https://open.spotify.com/track/68pDOV1Ba3VtXZGzurNhJk) | [hiræth](https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf), [énouement](https://open.spotify.com/artist/4Si65uDCzmOuXSLocLHiaU) | [ambient furniture vol\. 1](https://open.spotify.com/album/67UXMf6wcWrn6t8tkRDukq) | 1:41 | 2026-10-11 |  |
 | [Void Stare](https://open.spotify.com/track/0oCwhhwFCax6n78a9Sr4wK) | [Imxone](https://open.spotify.com/artist/5dQkXg88bY6gNMyNo3gtDP) | [Void Stare](https://open.spotify.com/album/7IKRN8KkXyQcvbHd1rIZct) | 2:31 | 2025-04-25 |  |

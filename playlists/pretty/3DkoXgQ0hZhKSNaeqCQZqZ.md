@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DkoXgQ0hZhKSNaeqCQZqZ.md) - [plain]
 
 > FurryRadio.com, furry music for furs, by furs.
 
-[Zunkz](https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya) - 1,283 likes - 441 songs - 22 hr 39 min
+[Zunkz](https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya) - 1,286 likes - 441 songs - 22 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -80,7 +80,7 @@ pretty - [cumulative](/playlists/cumulative/3DkoXgQ0hZhKSNaeqCQZqZ.md) - [plain]
 | 70 | [Puppygirl Soju](https://open.spotify.com/track/1E2aPP5kbg3ZMNLY5qB95D) | [Mek\-9](https://open.spotify.com/artist/1hwHio6WU1HAhrevPbEqTQ) | [DVMVGX // CVNTRXL](https://open.spotify.com/album/4YaTlXVTaSsFgEJaKZDX9S) | 3:30 |
 | 71 | [WORKITOUT \(RUSSY STYLE\)](https://open.spotify.com/track/4nRrpSTSONaZUevPwMARsE) | [r u s s e l b u c k](https://open.spotify.com/artist/3Si34xQXMZlrics4njesF2), [Can of Bliss](https://open.spotify.com/artist/7aU24qpooQbJgquWphpTdT) | [WORKITOUT \(RUSSY STYLE\)](https://open.spotify.com/album/5b7hK8Std1vcpKCT0aOoYx) | 2:58 |
 | 72 | [bound](https://open.spotify.com/track/6VhKv3V6Hj67qfXeRYwAsI) | [fauxx](https://open.spotify.com/artist/4smmSBpafc7gjOz5qIB8mU) | [bound](https://open.spotify.com/album/1JpukiqrKVnipgp2xIy8Da) | 2:55 |
-| 73 | [kiss u on the lips :3c](https://open.spotify.com/track/5KBgzYcGy7cKvkLwiKRdEt) | [Kookie](https://open.spotify.com/artist/4lXLshdg09Wxh0oPdSNNwW) | [kiss u on the lips :3c](https://open.spotify.com/album/0PittEt72JGuC0kGZ5kCYW) | 3:41 |
+| 73 | [kiss u on the lips :3c](https://open.spotify.com/track/5KBgzYcGy7cKvkLwiKRdEt) | [curbside daisy ❁](https://open.spotify.com/artist/11nbxqR254lFazQRVjNA0Z) | [kiss u on the lips :3c](https://open.spotify.com/album/0PittEt72JGuC0kGZ5kCYW) | 3:41 |
 | 74 | [Creature Feature](https://open.spotify.com/track/7eAYDLOCkAPqNDO6N40sKk) | [Strat Strat](https://open.spotify.com/artist/77pGG1bc5vcSGDrYsISCyB) | [Digital Pawprint](https://open.spotify.com/album/1zhvGGnmBC9VGJpi58SBOP) | 2:07 |
 | 75 | [Light Shines on You](https://open.spotify.com/track/4fCfWY8suCaLrTq7rhZpbj) | [Ian Martyn](https://open.spotify.com/artist/2Cr72BRpUOdDM2Bt3YCmvB) | [Light Shines on You](https://open.spotify.com/album/7mPSyGNxdwWrIcQxEysaDx) | 2:01 |
 | 76 | [Surf Slowly](https://open.spotify.com/track/0ta7inTx4QTgBC8UHWWnIb) | [fearozzles](https://open.spotify.com/artist/4XgmepqLvHMHSFgHbTKWns), [2MANYCOLOURS](https://open.spotify.com/artist/1fCwwwIrJnXSg2075O9Vf5) | [Surf Slowly](https://open.spotify.com/album/3zZ7FQUM4PGacfvEnVMzPk) | 3:23 |

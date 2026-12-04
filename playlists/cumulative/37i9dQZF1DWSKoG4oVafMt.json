@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "The very best of Punjabi romance featuring Josh Brar & Kinza Hashmi",
+  "description": "The very best of Punjabi romance featuring Jassie Gill & Neha Sharma",
   "name": "Punjabi Pyaar",
   "tracks": [
     {
@@ -4796,6 +4796,32 @@
       "duration_ms": 205042,
       "name": "Dil Diyan Gallan (From \"Carry On Jatta 4\")",
       "url": "https://open.spotify.com/track/7C0Ta9M4lE9UerPZFEUG5q"
+    },
+    {
+      "album": {
+        "name": "Dil Diyan Gallan (From \"Sanjog\")",
+        "url": "https://open.spotify.com/album/5aieLkJ16iYGfj0raroxhX"
+      },
+      "artists": [
+        {
+          "name": "Jassie Gill",
+          "url": "https://open.spotify.com/artist/3xZnxcyeC0vVaJvEA9VqrA"
+        },
+        {
+          "name": "Happy Raikoti",
+          "url": "https://open.spotify.com/artist/6q71Xu33Q9DBhLFSUCLMUM"
+        },
+        {
+          "name": "Avvy Sra",
+          "url": "https://open.spotify.com/artist/4qjiRRFcM4WZ0aJ3IHdWPN"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198571,
+      "name": "Dil Diyan Gallan (From \"Sanjog\")",
+      "url": "https://open.spotify.com/track/2NLvE4FT9ecCtr5S1tmHzk"
     },
     {
       "album": {
@@ -23409,6 +23435,36 @@
     },
     {
       "album": {
+        "name": "Tuu",
+        "url": "https://open.spotify.com/album/2dWIdOxVv9NvNEEvaopnE5"
+      },
+      "artists": [
+        {
+          "name": "Harrdy Sandhu",
+          "url": "https://open.spotify.com/artist/4ITkqBlf5eoVCOFwsJCnqo"
+        },
+        {
+          "name": "Rony Ajnali",
+          "url": "https://open.spotify.com/artist/0N2lT1m7rG0klYHZrkyMPw"
+        },
+        {
+          "name": "Gill Machhrai",
+          "url": "https://open.spotify.com/artist/4r4r2gGaA74pul0n6FiRsE"
+        },
+        {
+          "name": "MixSingh",
+          "url": "https://open.spotify.com/artist/05dG9pMLRWenxzvSmefE6U"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201854,
+      "name": "Tuu",
+      "url": "https://open.spotify.com/track/0EAnqEVLCcbRj3TXa6UC0K"
+    },
+    {
+      "album": {
         "name": "U & I",
         "url": "https://open.spotify.com/album/1TG6eUZ3IiI173LUoe0oRI"
       },
@@ -24190,7 +24246,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 172075,
       "name": "Waliyan",
       "url": "https://open.spotify.com/track/7mUdTT1OXUwuSJfnljWB2b"
@@ -24692,7 +24748,7 @@
       ],
       "date_added": "2025-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 163200,
       "name": "WITH YOU (feat. Sync)",
       "url": "https://open.spotify.com/track/5YpjkbI4Go4r4V0qwdOSJB"

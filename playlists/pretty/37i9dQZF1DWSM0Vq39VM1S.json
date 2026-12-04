@@ -1,6 +1,6 @@
 {
   "description": "C'est parti pour une bonne journ\u00e9e.",
-  "num_followers": 388336,
+  "num_followers": 388292,
   "original_name": "R\u00e9veil en douceur",
   "owner": {
     "name": "Spotify",
@@ -283,22 +283,6 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
-        "name": "Pale Blue Eyes",
-        "url": "https://open.spotify.com/album/2LnTh8KbcYBW8C8WmVS46D"
-      },
-      "artists": [
-        {
-          "name": "Lucy Rose",
-          "url": "https://open.spotify.com/artist/2uvY5pgdD9t1CZ5zMNw1rl"
-        }
-      ],
-      "duration_ms": 189905,
-      "name": "Pale Blue Eyes",
-      "url": "https://open.spotify.com/track/4aK4bJInGOV0Skp8uYrWuE"
-    },
-    {
-      "added_at": "2026-11-13 13:42:26",
-      "album": {
         "name": "Rent California",
         "url": "https://open.spotify.com/album/0LYAS83ZYKtL3JYwZOWAKV"
       },
@@ -311,6 +295,22 @@
       "duration_ms": 243595,
       "name": "Rent California",
       "url": "https://open.spotify.com/track/5pM6G3SNUe0YIvdbo6YMV8"
+    },
+    {
+      "added_at": "2026-11-13 13:42:26",
+      "album": {
+        "name": "Pale Blue Eyes",
+        "url": "https://open.spotify.com/album/2LnTh8KbcYBW8C8WmVS46D"
+      },
+      "artists": [
+        {
+          "name": "Lucy Rose",
+          "url": "https://open.spotify.com/artist/2uvY5pgdD9t1CZ5zMNw1rl"
+        }
+      ],
+      "duration_ms": 189905,
+      "name": "Pale Blue Eyes",
+      "url": "https://open.spotify.com/track/4aK4bJInGOV0Skp8uYrWuE"
     },
     {
       "added_at": "2026-11-13 13:42:26",
@@ -351,22 +351,6 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
-        "name": "Sit Back Baby",
-        "url": "https://open.spotify.com/album/049xHwMikU5vc99m0Xo5Z1"
-      },
-      "artists": [
-        {
-          "name": "n\u00e9om\u00ed",
-          "url": "https://open.spotify.com/artist/7bfwKXhmR1JF1PiBzaxY2b"
-        }
-      ],
-      "duration_ms": 234723,
-      "name": "Sit Back Baby",
-      "url": "https://open.spotify.com/track/3uJHRqJcli8SMnZx1M2KXD"
-    },
-    {
-      "added_at": "2026-11-13 13:42:26",
-      "album": {
         "name": "And In The Darkness, Hearts Aglow",
         "url": "https://open.spotify.com/album/1hngVRZt95TrqPqXoJzQ4A"
       },
@@ -379,6 +363,22 @@
       "duration_ms": 376520,
       "name": "It's Not Just Me, It's Everybody",
       "url": "https://open.spotify.com/track/7G6NU3cp3ufNMEFCI2l90X"
+    },
+    {
+      "added_at": "2026-11-13 13:42:26",
+      "album": {
+        "name": "Sit Back Baby",
+        "url": "https://open.spotify.com/album/049xHwMikU5vc99m0Xo5Z1"
+      },
+      "artists": [
+        {
+          "name": "n\u00e9om\u00ed",
+          "url": "https://open.spotify.com/artist/7bfwKXhmR1JF1PiBzaxY2b"
+        }
+      ],
+      "duration_ms": 234723,
+      "name": "Sit Back Baby",
+      "url": "https://open.spotify.com/track/3uJHRqJcli8SMnZx1M2KXD"
     },
     {
       "added_at": "2026-11-13 13:42:26",
@@ -463,18 +463,18 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
-        "name": "Anyone In Love",
-        "url": "https://open.spotify.com/album/2XWTgpZp4up1zFIIUApP3G"
+        "name": "Satin Psicodelic",
+        "url": "https://open.spotify.com/album/1HRzxvSMJSc6sNHrU2JA1W"
       },
       "artists": [
         {
-          "name": "Jalen Ngonda",
-          "url": "https://open.spotify.com/artist/2kEDso93O2hDgCbnuiSkkZ"
+          "name": "Sunni Col\u00f3n",
+          "url": "https://open.spotify.com/artist/4tRZRfhgfLEIUI9mw9Njy2"
         }
       ],
-      "duration_ms": 186990,
-      "name": "Anyone In Love",
-      "url": "https://open.spotify.com/track/5fjaHwIsvJKxkhODCYY0EB"
+      "duration_ms": 324130,
+      "name": "Mornin Dew",
+      "url": "https://open.spotify.com/track/6bxtai04eVsvV7IZGqOXMy"
     },
     {
       "added_at": "2026-11-13 13:42:26",
@@ -495,18 +495,18 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
-        "name": "Satin Psicodelic",
-        "url": "https://open.spotify.com/album/1HRzxvSMJSc6sNHrU2JA1W"
+        "name": "Anyone In Love",
+        "url": "https://open.spotify.com/album/2XWTgpZp4up1zFIIUApP3G"
       },
       "artists": [
         {
-          "name": "Sunni Col\u00f3n",
-          "url": "https://open.spotify.com/artist/4tRZRfhgfLEIUI9mw9Njy2"
+          "name": "Jalen Ngonda",
+          "url": "https://open.spotify.com/artist/2kEDso93O2hDgCbnuiSkkZ"
         }
       ],
-      "duration_ms": 324130,
-      "name": "Mornin Dew",
-      "url": "https://open.spotify.com/track/6bxtai04eVsvV7IZGqOXMy"
+      "duration_ms": 186990,
+      "name": "Anyone In Love",
+      "url": "https://open.spotify.com/track/5fjaHwIsvJKxkhODCYY0EB"
     },
     {
       "added_at": "2026-11-13 13:42:26",
@@ -547,6 +547,22 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
+        "name": "Welcome to the Mood / Sundown",
+        "url": "https://open.spotify.com/album/41XgAI6YFm0zl6bwDWLXhk"
+      },
+      "artists": [
+        {
+          "name": "LEISURE",
+          "url": "https://open.spotify.com/artist/7b04D0yLktCUpvxQBhmG7R"
+        }
+      ],
+      "duration_ms": 135866,
+      "name": "Welcome to the Mood",
+      "url": "https://open.spotify.com/track/1zaVcXWNLLL4sgLg8q9uvD"
+    },
+    {
+      "added_at": "2026-11-13 13:42:26",
+      "album": {
         "name": "The Rest Of Me",
         "url": "https://open.spotify.com/album/3JZctelEqYNf7zNBiMQuXh"
       },
@@ -563,18 +579,18 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
-        "name": "Welcome to the Mood / Sundown",
-        "url": "https://open.spotify.com/album/41XgAI6YFm0zl6bwDWLXhk"
+        "name": "Paint The Picture",
+        "url": "https://open.spotify.com/album/2mIgyg5OiYlHAJ0IWKZnJe"
       },
       "artists": [
         {
-          "name": "LEISURE",
-          "url": "https://open.spotify.com/artist/7b04D0yLktCUpvxQBhmG7R"
+          "name": "Aaron Frazer",
+          "url": "https://open.spotify.com/artist/4dwDVC6lrMINxVBxETE1AB"
         }
       ],
-      "duration_ms": 135866,
-      "name": "Welcome to the Mood",
-      "url": "https://open.spotify.com/track/1zaVcXWNLLL4sgLg8q9uvD"
+      "duration_ms": 195093,
+      "name": "Paint The Picture",
+      "url": "https://open.spotify.com/track/4Mr1kvqFKseh4iKiB5GoYx"
     },
     {
       "added_at": "2026-11-13 13:42:26",
@@ -615,18 +631,22 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
-        "name": "Paint The Picture",
-        "url": "https://open.spotify.com/album/2mIgyg5OiYlHAJ0IWKZnJe"
+        "name": "Celebrate",
+        "url": "https://open.spotify.com/album/4qiEMrSLAIUn2zPrANiH2o"
       },
       "artists": [
         {
-          "name": "Aaron Frazer",
-          "url": "https://open.spotify.com/artist/4dwDVC6lrMINxVBxETE1AB"
+          "name": "Jordan Rakei",
+          "url": "https://open.spotify.com/artist/24icoQNJSEWNu3XvqKBR68"
+        },
+        {
+          "name": "STUTS",
+          "url": "https://open.spotify.com/artist/0qC4CNzOUtgdmdVzRqCa1d"
         }
       ],
-      "duration_ms": 195093,
-      "name": "Paint The Picture",
-      "url": "https://open.spotify.com/track/4Mr1kvqFKseh4iKiB5GoYx"
+      "duration_ms": 223443,
+      "name": "Celebrate",
+      "url": "https://open.spotify.com/track/0wDTskEQUKP63CjogXK6yc"
     },
     {
       "added_at": "2026-11-13 13:42:26",
@@ -651,26 +671,6 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
-        "name": "Celebrate",
-        "url": "https://open.spotify.com/album/4qiEMrSLAIUn2zPrANiH2o"
-      },
-      "artists": [
-        {
-          "name": "Jordan Rakei",
-          "url": "https://open.spotify.com/artist/24icoQNJSEWNu3XvqKBR68"
-        },
-        {
-          "name": "STUTS",
-          "url": "https://open.spotify.com/artist/0qC4CNzOUtgdmdVzRqCa1d"
-        }
-      ],
-      "duration_ms": 223443,
-      "name": "Celebrate",
-      "url": "https://open.spotify.com/track/0wDTskEQUKP63CjogXK6yc"
-    },
-    {
-      "added_at": "2026-11-13 13:42:26",
-      "album": {
         "name": "Gliding for the sun",
         "url": "https://open.spotify.com/album/7wOV4zU3RI6JTNhgultRwU"
       },
@@ -683,6 +683,26 @@
       "duration_ms": 285026,
       "name": "Forever",
       "url": "https://open.spotify.com/track/6F67iZ1PGel8iMkLipvTIY"
+    },
+    {
+      "added_at": "2026-11-13 13:42:26",
+      "album": {
+        "name": "Stranger - A COLORS SHOW",
+        "url": "https://open.spotify.com/album/4Yzt0EVPbpFPVFvaN4BUkF"
+      },
+      "artists": [
+        {
+          "name": "Jordan Ward",
+          "url": "https://open.spotify.com/artist/3DGlTwdM5Dim9XQipb3jMf"
+        },
+        {
+          "name": "COLORS",
+          "url": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+        }
+      ],
+      "duration_ms": 146430,
+      "name": "Stranger - A COLORS SHOW",
+      "url": "https://open.spotify.com/track/1QzvrIv4uCWf3pv1xCUvAf"
     },
     {
       "added_at": "2026-11-13 13:42:26",
@@ -723,22 +743,18 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
-        "name": "Stranger - A COLORS SHOW",
-        "url": "https://open.spotify.com/album/4Yzt0EVPbpFPVFvaN4BUkF"
+        "name": "Disarray",
+        "url": "https://open.spotify.com/album/5PnRdsovy10n2k5l4J6KqW"
       },
       "artists": [
         {
-          "name": "Jordan Ward",
-          "url": "https://open.spotify.com/artist/3DGlTwdM5Dim9XQipb3jMf"
-        },
-        {
-          "name": "COLORS",
-          "url": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+          "name": "Lianne La Havas",
+          "url": "https://open.spotify.com/artist/2RP4pPHTXlQpDnO9LvR7Yt"
         }
       ],
-      "duration_ms": 146430,
-      "name": "Stranger - A COLORS SHOW",
-      "url": "https://open.spotify.com/track/1QzvrIv4uCWf3pv1xCUvAf"
+      "duration_ms": 310853,
+      "name": "Disarray",
+      "url": "https://open.spotify.com/track/6TyWbo6XJzcPjo36hGjFrA"
     },
     {
       "added_at": "2026-11-13 13:42:26",
@@ -759,22 +775,6 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
-        "name": "Disarray",
-        "url": "https://open.spotify.com/album/5PnRdsovy10n2k5l4J6KqW"
-      },
-      "artists": [
-        {
-          "name": "Lianne La Havas",
-          "url": "https://open.spotify.com/artist/2RP4pPHTXlQpDnO9LvR7Yt"
-        }
-      ],
-      "duration_ms": 310853,
-      "name": "Disarray",
-      "url": "https://open.spotify.com/track/6TyWbo6XJzcPjo36hGjFrA"
-    },
-    {
-      "added_at": "2026-11-13 13:42:26",
-      "album": {
         "name": "Horsepower For The Streets (Deluxe Version)",
         "url": "https://open.spotify.com/album/7b2eQ7mqxXZDq5GqF6agfP"
       },
@@ -787,22 +787,6 @@
       "duration_ms": 221626,
       "name": "Small Mercies",
       "url": "https://open.spotify.com/track/5dOIyahZY3ZmzoidvVbELF"
-    },
-    {
-      "added_at": "2026-11-13 13:42:26",
-      "album": {
-        "name": "Coming Home",
-        "url": "https://open.spotify.com/album/39JRixi3qOjhXvEWjvigfT"
-      },
-      "artists": [
-        {
-          "name": "NAVENI",
-          "url": "https://open.spotify.com/artist/6SKl45GZWlPXXiRgAP9Kmg"
-        }
-      ],
-      "duration_ms": 218962,
-      "name": "Coming Home",
-      "url": "https://open.spotify.com/track/4XMjBid32yY7UsphrpJevX"
     },
     {
       "added_at": "2026-11-13 13:42:26",
@@ -823,6 +807,22 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
+        "name": "Coming Home",
+        "url": "https://open.spotify.com/album/39JRixi3qOjhXvEWjvigfT"
+      },
+      "artists": [
+        {
+          "name": "NAVENI",
+          "url": "https://open.spotify.com/artist/6SKl45GZWlPXXiRgAP9Kmg"
+        }
+      ],
+      "duration_ms": 218962,
+      "name": "Coming Home",
+      "url": "https://open.spotify.com/track/4XMjBid32yY7UsphrpJevX"
+    },
+    {
+      "added_at": "2026-11-13 13:42:26",
+      "album": {
         "name": "Grateful For",
         "url": "https://open.spotify.com/album/78y8zxdtwe1dIuMkPED0Wc"
       },
@@ -839,22 +839,6 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
-        "name": "Your Woman",
-        "url": "https://open.spotify.com/album/63f4ACjDE8ucRFZgnglWOm"
-      },
-      "artists": [
-        {
-          "name": "Annie Lalalove",
-          "url": "https://open.spotify.com/artist/0rXEHQAzDXBvblE2EZRBjL"
-        }
-      ],
-      "duration_ms": 228586,
-      "name": "Your Woman",
-      "url": "https://open.spotify.com/track/1PJEzOSG67yPOarjKAlvg6"
-    },
-    {
-      "added_at": "2026-11-13 13:42:26",
-      "album": {
         "name": "just us",
         "url": "https://open.spotify.com/album/0drZaGi92vT9ZNzXRdJdX3"
       },
@@ -867,6 +851,22 @@
       "duration_ms": 190163,
       "name": "just us",
       "url": "https://open.spotify.com/track/6rwJHiDMnVEYLDi06lHtOK"
+    },
+    {
+      "added_at": "2026-11-13 13:42:26",
+      "album": {
+        "name": "Your Woman",
+        "url": "https://open.spotify.com/album/63f4ACjDE8ucRFZgnglWOm"
+      },
+      "artists": [
+        {
+          "name": "Annie Lalalove",
+          "url": "https://open.spotify.com/artist/0rXEHQAzDXBvblE2EZRBjL"
+        }
+      ],
+      "duration_ms": 228586,
+      "name": "Your Woman",
+      "url": "https://open.spotify.com/track/1PJEzOSG67yPOarjKAlvg6"
     },
     {
       "added_at": "2026-11-13 13:42:26",
@@ -919,22 +919,6 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
-        "name": "Smoke",
-        "url": "https://open.spotify.com/album/2ATkJp3riBcNpJ153QTrif"
-      },
-      "artists": [
-        {
-          "name": "\u00c1sgeir",
-          "url": "https://open.spotify.com/artist/7xUZ4069zcyBM4Bn10NQ1c"
-        }
-      ],
-      "duration_ms": 201133,
-      "name": "Smoke",
-      "url": "https://open.spotify.com/track/36FBF9QJIxMIGh3uTnUAH1"
-    },
-    {
-      "added_at": "2026-11-13 13:42:26",
-      "album": {
         "name": "Learning to Live",
         "url": "https://open.spotify.com/album/74g5xcLgklxM0bu3UxBCCs"
       },
@@ -947,6 +931,22 @@
       "duration_ms": 185344,
       "name": "My Whole Life",
       "url": "https://open.spotify.com/track/34GAk6onUPTSyOsISSQY3L"
+    },
+    {
+      "added_at": "2026-11-13 13:42:26",
+      "album": {
+        "name": "Smoke",
+        "url": "https://open.spotify.com/album/2ATkJp3riBcNpJ153QTrif"
+      },
+      "artists": [
+        {
+          "name": "\u00c1sgeir",
+          "url": "https://open.spotify.com/artist/7xUZ4069zcyBM4Bn10NQ1c"
+        }
+      ],
+      "duration_ms": 201133,
+      "name": "Smoke",
+      "url": "https://open.spotify.com/track/36FBF9QJIxMIGh3uTnUAH1"
     },
     {
       "added_at": "2026-11-13 13:42:26",
@@ -983,22 +983,6 @@
     {
       "added_at": "2026-11-13 13:42:26",
       "album": {
-        "name": "Corners",
-        "url": "https://open.spotify.com/album/7A0DxbpL7NG9q3AC5wsyB1"
-      },
-      "artists": [
-        {
-          "name": "Aaron Frazer",
-          "url": "https://open.spotify.com/artist/4dwDVC6lrMINxVBxETE1AB"
-        }
-      ],
-      "duration_ms": 181080,
-      "name": "Tell Me",
-      "url": "https://open.spotify.com/track/5NxOgIEt0nNwjZ5wjgWop6"
-    },
-    {
-      "added_at": "2026-11-13 13:42:26",
-      "album": {
         "name": "L.A.B VI",
         "url": "https://open.spotify.com/album/7Cq7tNfVMckpwGX4llhsVN"
       },
@@ -1011,6 +995,22 @@
       "duration_ms": 254920,
       "name": "Give Me That Feeling",
       "url": "https://open.spotify.com/track/1TttmYJbJ5SfbmA06qJ8kZ"
+    },
+    {
+      "added_at": "2026-11-13 13:42:26",
+      "album": {
+        "name": "Corners",
+        "url": "https://open.spotify.com/album/7A0DxbpL7NG9q3AC5wsyB1"
+      },
+      "artists": [
+        {
+          "name": "Aaron Frazer",
+          "url": "https://open.spotify.com/artist/4dwDVC6lrMINxVBxETE1AB"
+        }
+      ],
+      "duration_ms": 181080,
+      "name": "Tell Me",
+      "url": "https://open.spotify.com/track/5NxOgIEt0nNwjZ5wjgWop6"
     }
   ],
   "unique_name": "R\u00e9veil en douceur",

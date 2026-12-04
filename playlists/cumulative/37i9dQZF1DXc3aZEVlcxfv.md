@@ -4,7 +4,7 @@
 
 > If you're blessed!
 
-713 songs - 2 day 0 hr 17 min
+714 songs - 2 day 0 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -606,6 +606,7 @@
 | [tethered](https://open.spotify.com/track/60WK2pLEcXCv2dD1VJqHOu) | [Sinmidele](https://open.spotify.com/artist/0xmUZqkqmJfezc0fzyfboj) | [tethered](https://open.spotify.com/album/27LjFky5f562Kp8nMPvlWA) | 3:45 | 2024-10-18 | 2025-02-28 |
 | [Thank God](https://open.spotify.com/track/5zSDNI0cZhZUtcZ2XudlhB) | [Mike Abdul](https://open.spotify.com/artist/2xsK8uSdgTzy65SicS3LzK) | [Ojoro](https://open.spotify.com/album/1hrPADcMzKDNC3EEGcGpsO) | 3:27 | 2024-11-22 | 2025-02-07 |
 | [Thank You](https://open.spotify.com/track/6PV14ycJMqNCCFg3bYZeTS) | [Damien Ollar](https://open.spotify.com/artist/677x4y8hdU2ZjSqjyoeRgF) | [Thank You](https://open.spotify.com/album/6ervtbTUEHtz0lNQsbFXA9) | 3:15 | 2025-06-20 | 2025-07-11 |
+| [Thank You \(Psalm 7:17\)](https://open.spotify.com/track/7zCdoLDBEmdgkrYc4rAkHY) | [Moses Joshua](https://open.spotify.com/artist/3yoj6wF76XFEYRLi3EDTA8), [Daniel Ojo](https://open.spotify.com/artist/7C8rUwAKMYgQifAuQGNS7r) | [Thank You \(Psalm 7:17\)](https://open.spotify.com/album/2mecqM2S9BeBMbKdPLLSeP) | 4:04 | 2026-11-20 |  |
 | [Thank You for Answering Me \- Live](https://open.spotify.com/track/5ohAamICIisi460hJ8dN29) | [Mr M & Revelation](https://open.spotify.com/artist/7Cj72Nr0p08Jibt7ADcEDa) | [Thank You for Answering Me \(Live\)](https://open.spotify.com/album/7hUyNuMIqJ3X7D8oOvjZl0) | 7:22 | 2026-06-19 | 2026-07-24 |
 | [THANK YOU FOR BEING GOD](https://open.spotify.com/track/5vkYr5LARcSmBeBe72XoQH) | [Rehmahz](https://open.spotify.com/artist/2n4Cjxgsst568zKdsmsEnY) | [THANK YOU FOR BEING GOD](https://open.spotify.com/album/5DxuuH3I49aT4DoQsfLFqQ) | 3:15 | 2025-02-28 | 2025-05-02 |
 | [Thank you Jesus \- Refix](https://open.spotify.com/track/1aZpLeU19W5QrBZ9CxpN9l) | [Joyce Blessing](https://open.spotify.com/artist/4ilNroq4d7QN2djHi3IVZI) | [Thank you Jesus \(Refix\)](https://open.spotify.com/album/43Q2DxWJjveYobyFWLKf2o) | 4:27 | 2025-05-16 | 2025-08-08 |
@@ -691,7 +692,7 @@
 | [You Are Great](https://open.spotify.com/track/0JgTmcVrSqq4dbfmlRSixK) | [Moses Bliss](https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM), [Festizie](https://open.spotify.com/artist/2uimm8D8LQw4mlFRGWPLQu), [Chizie](https://open.spotify.com/artist/0lRLfkXoAdbBLSfokQH9xE), [Neeja](https://open.spotify.com/artist/2Q6hH4KzIrMYrpP601GUJi), [S.O.N Music](https://open.spotify.com/artist/4nEEmsqor0MO2UiIjw1P8T), [Ajay Asika](https://open.spotify.com/artist/6JTtYSXFQweCccnZnRkVs1) | [You Are Great](https://open.spotify.com/album/7EgJ4tFv1FjsMJA1voRnQb) | 3:03 | 2024-09-27 |  |
 | [You are the reason](https://open.spotify.com/track/4oRAFhEZxc9j3uXjTxkgJC) | [Jvson](https://open.spotify.com/artist/0CbUlmC1cMua8bl6aQvP6F), [LAMB CULTURE.](https://open.spotify.com/artist/7ekDyLis0zh78DffR8wjW9) | [Still](https://open.spotify.com/album/4b3zDcT5IgrA6MTPRo4qvy) | 2:24 | 2026-11-06 |  |
 | [You Are The Reason](https://open.spotify.com/track/3D2Q41aYlsxIeVVNZelWkd) | [Toyin Ogunniyi](https://open.spotify.com/artist/485KdhvKOxbZt0CDo0fdAx) | [You Are The Reason](https://open.spotify.com/album/0J0hZeitQaKoLa5RPW8ob2) | 3:50 | 2025-06-27 | 2025-08-08 |
-| [You Are There](https://open.spotify.com/track/3EAHBjhFMwuIdAS5FodQTF) | [Yinka Okeleye](https://open.spotify.com/artist/0QD66eLbMvlwcjQVUtKpo9), [Olamiji Rasheed](https://open.spotify.com/artist/797ilaBFnTzTvavwB225LX) | [You Are There](https://open.spotify.com/album/0rFk98XNaIJkoPATUDYCjm) | 6:21 | 2026-02-20 |  |
+| [You Are There](https://open.spotify.com/track/3EAHBjhFMwuIdAS5FodQTF) | [Yinka Okeleye](https://open.spotify.com/artist/0QD66eLbMvlwcjQVUtKpo9), [Olamiji Rasheed](https://open.spotify.com/artist/797ilaBFnTzTvavwB225LX) | [You Are There](https://open.spotify.com/album/0rFk98XNaIJkoPATUDYCjm) | 6:21 | 2026-02-20 | 2026-12-03 |
 | [You Are Yahweh](https://open.spotify.com/track/7Cfe74owuRtozH7Yyx3WSI) | [Steve Crown](https://open.spotify.com/artist/6ssJ7jGUrvWN8XZjggRBF3) | [You Are Yahweh](https://open.spotify.com/album/5jx5lmaMmzQZ6NA4QWiDfp) | 4:38 | 2024-09-30 | 2025-11-28 |
 | [You Light up My World](https://open.spotify.com/track/3tOpvUIflyoYJOGF8XgnfL) | [Rayen Drapper](https://open.spotify.com/artist/5q4vaBtxc1QBQADgAw8Idw), [The Excentric](https://open.spotify.com/artist/3XrrUDnJSH7bX0DEbSUCu3) | [You Light up My World](https://open.spotify.com/album/3o8LzmiJVGc8Hv800JhMIa) | 2:17 | 2025-06-20 | 2025-07-11 |
 | [You Love Me](https://open.spotify.com/track/19GWStqMBCbCN4dmWu7D9H) | [Masterkraft](https://open.spotify.com/artist/0lEUtJddtvvDlxtEmF9j0m) | [You Love Me](https://open.spotify.com/album/7JhjE23QaNnQxa4nT3AQBk) | 3:26 | 2025-04-18 | 2025-06-06 |

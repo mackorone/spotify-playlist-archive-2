@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/0xuf5cMMFZpfFUGH02Kuh8">Irving Berlin</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-632 songs - 1 day 7 hr 35 min
+633 songs - 1 day 7 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -24,7 +24,8 @@
 | [A Little Old Church In England](https://open.spotify.com/track/2cltUHVl8nUXTcjDCZyoLG) | [Glenn Miller](https://open.spotify.com/artist/2aAHdB5HweT3mFcRzm0swc) | [The Complete Glenn Miller and His Orchestra](https://open.spotify.com/album/58rMb0yOYCIqwoDjdhwGlK) | 2:55 | 2024-07-26 |  |
 | [A Little Old Church In England](https://open.spotify.com/track/3dl5MRdpb7srWY2vxZ8YTp) | [Glenn Miller](https://open.spotify.com/artist/2aAHdB5HweT3mFcRzm0swc) | [INTEGRAL GLENN MILLER 1940 \- 1942](https://open.spotify.com/album/1s1c0qHFzVbp3JlaHtmwv0) | 2:57 | 2025-10-15 | 2026-01-22 |
 | [A Man Chases A Girl \(Until She Catches Him\)](https://open.spotify.com/track/3AZO0xzf7q48Ll0sfVRBuN) | [Irving Berlin](https://open.spotify.com/artist/32zXZpxwb2bq7oGzAhe1Ii), [Donald O'Connor](https://open.spotify.com/artist/6JGPCu8A5iBnvYuGx5vKP0), [Marilyn Monroe](https://open.spotify.com/artist/5sEocv1pFst7o3pam69obY) | [There's No Business Like Show Business \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/4m8lz4Bz6gREUfuXVesIIS) | 5:15 | 2026-10-19 |  |
-| [A Pretty Girl Is Like a Melody](https://open.spotify.com/track/3XTGJlIluS71fut4P7uBsI) | [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx) | [Djangologie Vol9 / 1939 \- 1940](https://open.spotify.com/album/1YEji9IzxLNdkjXiYANqun) | 2:37 | 2025-08-29 |  |
+| [A Pretty Girl Is Like a Melody](https://open.spotify.com/track/3XTGJlIluS71fut4P7uBsI) | [Django Reinhardt](https://open.spotify.com/artist/5Z1XZyEFY0dewG8faEIiEx) | [Djangologie Vol9 / 1939 \- 1940](https://open.spotify.com/album/1YEji9IzxLNdkjXiYANqun) | 2:37 | 2025-08-29 | 2026-12-03 |
+| [A Pretty Girl Is Like A Melody](https://open.spotify.com/track/1ng2Dr2fikF0WlSMowyMFS) | [Jackie Gleason](https://open.spotify.com/artist/2F0kPpQ5mtta1ORIyO2xex) | [Champagne, Candlelight And Kisses](https://open.spotify.com/album/7v2A1HlTNWgPxs8p101dCx) | 3:18 | 2026-12-03 |  |
 | [A Pretty Girl Is Like a Melody](https://open.spotify.com/track/1rcVsylyLrhB88g3ZjZTpH) | [Rudy Vallee](https://open.spotify.com/artist/1HQEVO4UcNxifjZU4KfyXP) | [The Voice That Had Them Fainting](https://open.spotify.com/album/2lXYaZYaXZxJ03WSpEeFJu) | 3:04 | 2024-12-11 | 2024-12-20 |
 | [A Pretty Girl Is Like a Melody](https://open.spotify.com/track/1mOxxz4NivPp5pfx2NR09S) | [Rudy Vallee](https://open.spotify.com/artist/1HQEVO4UcNxifjZU4KfyXP) | [The One in the World](https://open.spotify.com/album/3LGgkqfgSiNQHWgxjYFqq5) | 3:04 | 2024-12-19 | 2025-08-30 |
 | [A Pretty Girl Is Like a Melody](https://open.spotify.com/track/3HXpAPVFrOveYOZR7Nn9ny) | [Rudy Vallee](https://open.spotify.com/artist/1HQEVO4UcNxifjZU4KfyXP) | [Presenting Rudy Vallee](https://open.spotify.com/album/2BWyfhpVb1mgUR0hZVVPbM) | 3:04 | 2024-07-26 | 2024-12-12 |

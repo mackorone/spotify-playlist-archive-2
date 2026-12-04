@@ -4,7 +4,7 @@
 
 > it's wrapped day but it's also britney's birthday\. <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack ft Heathers & Sammie Pearson here\~</a>
 
-4,104 songs - 9 day 9 hr 18 min
+4,105 songs - 9 day 9 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -925,6 +925,7 @@
 | [Despierto](https://open.spotify.com/track/3SFFAZ3QH7clx7uA7BpLqJ) | [Andrea Bejar](https://open.spotify.com/artist/5l3g6Xp8KQE4prw9hk6rQ8), [Diàgo](https://open.spotify.com/artist/7c4D4GARDnPEe1arEIKp0s) | [Despierto](https://open.spotify.com/album/1dSihfk7gkcm5IjSYO9AAp) | 3:19 | 2024-01-10 | 2024-05-11 |
 | [Despise](https://open.spotify.com/track/0xU8MQy8teYAROsQ3kzS4J) | [Miles](https://open.spotify.com/artist/6VNWy1nX6Wf6yDmhFHjHMy) | [Despise](https://open.spotify.com/album/53XAwk5E0gcSOEKTirICBO) | 1:22 | 2021-12-22 | 2022-01-08 |
 | [detest me](https://open.spotify.com/track/0XZ5gv6EBByIEuSOIiYaon) | [glaive](https://open.spotify.com/artist/4cJKDGSv4Dz9QycXYmo565) | [detest me](https://open.spotify.com/album/4HeO25Tx14zJgMwiDO8NkV) | 1:58 | 2021-06-05 | 2021-11-13 |
+| [Diana](https://open.spotify.com/track/6NYQgPZWYCEvAZbrFqvvVi) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE) | [Babylon](https://open.spotify.com/album/4L3rNOGiNwXAVy7q1drV8s) | 3:41 | 2026-12-03 |  |
 | [Dice](https://open.spotify.com/track/2NxR8uqQ4AMV8lk09xfqFV) | [Finley Quaye](https://open.spotify.com/artist/1pf3joSSGlPRxmUoWSsh1W), [William Orbit](https://open.spotify.com/artist/2AHGrNDMKFi8rHqQ8kJqfl) | [Much More Than Much Love](https://open.spotify.com/album/3SBIR2Obk5xmyPcvg3nsAF) | 4:14 | 2022-06-22 | 2022-06-24 |
 | [did i tell u that i miss u](https://open.spotify.com/track/3qeFjtPJ1lIRKDTB5DZWpt) | [adore](https://open.spotify.com/artist/7ofG5BaSiQp8WeL4YCYDhF) | [did i tell u that i miss u](https://open.spotify.com/album/5mw5lqpHiII2dtNFjWfKTd) | 1:55 | 2024-10-04 | 2025-02-12 |
 | [Did you know that there's a tunnel under Ocean Blvd](https://open.spotify.com/track/0HEzuLLojblUOaUSdmJ9gl) | [Lana Del Rey](https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa) | [Did you know that there's a tunnel under Ocean Blvd](https://open.spotify.com/album/5HOHne1wzItQlIYmLXLYfZ) | 4:45 | 2024-02-06 | 2024-02-22 |
@@ -1286,7 +1287,7 @@
 | [FORCE OF HABIT](https://open.spotify.com/track/5HxZVwYpdu1SgUvl411nZ6) | [Paris Texas](https://open.spotify.com/artist/1SCrMreNPJYSRZIlRe9SUq) | [BOY ANONYMOUS](https://open.spotify.com/album/3ErmhbEFnhCLRqKibj245w) | 4:04 | 2021-08-05 | 2021-11-13 |
 | [forever](https://open.spotify.com/track/5GsJIVCBFjhCcUwJaTW2sB) | [Charli XCX](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5) | [how i'm feeling now](https://open.spotify.com/album/3a9qH2VEsSiOZvMrjaS0Nu) | 4:03 | 2022-12-14 | 2023-01-21 |
 | [Forever](https://open.spotify.com/track/37GUzBOW6gbF68KIAFnjh6) | [Quiet Light](https://open.spotify.com/artist/6Uy2IwBjxdF0MxQVIN18n9) | [Forever](https://open.spotify.com/album/2iIbQxBJG9cX0HCtfVDXQt) | 4:05 | 2026-11-11 |  |
-| [Forever](https://open.spotify.com/track/38C5EMmXonGMK1M9z5PxeP) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE) | [Rockie](https://open.spotify.com/album/6WTSHcoqgD3WFDscaQudku) | 3:48 | 2026-10-07 |  |
+| [Forever](https://open.spotify.com/track/38C5EMmXonGMK1M9z5PxeP) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE) | [Rockie](https://open.spotify.com/album/6WTSHcoqgD3WFDscaQudku) | 3:48 | 2026-10-07 | 2026-12-03 |
 | [Forever](https://open.spotify.com/track/32GOfiLnbER2VOOxJkg29P) | [ZULAN](https://open.spotify.com/artist/2Yz9F5lQVc0p6SDxkw2BvF) | [Forever](https://open.spotify.com/album/7cXPqivcSwwoWsx29zT6lq) | 2:39 | 2025-04-11 | 2025-08-02 |
 | [Forever salty](https://open.spotify.com/track/2BNWCIN4nxYbNhcSIol2BG) | [Bassvictim](https://open.spotify.com/artist/7f8ydynRRnrJBqWxevKLcM) | [Basspunk 2](https://open.spotify.com/album/5rkvqB9hpyAd8ZpSg9UL4r) | 2:25 | 2025-02-07 | 2025-10-25 |
 | [forever&more](https://open.spotify.com/track/0UMFm4ndFr3PH5VsVYnCNG) | [ROLE MODEL](https://open.spotify.com/artist/1dy5WNgIKQU6ezkpZs4y8z) | [forever&more](https://open.spotify.com/album/2ox1YSN2qTOg170HnzqqI3) | 2:55 | 2021-07-23 | 2022-01-08 |
@@ -1654,7 +1655,7 @@
 | [House featuring John Cale](https://open.spotify.com/track/6lYUgmE829m06SMC6tG3qD) | [Charli xcx](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5), [John Cale](https://open.spotify.com/artist/5MWBg16f5UYiaSlyVhzlIW) | [House featuring John Cale](https://open.spotify.com/album/6bUbneSMvxPLFuOEeyHgJo) | 3:17 | 2025-11-10 | 2026-04-18 |
 | [House Song](https://open.spotify.com/track/1kr0XkYcWe2HTuCFN3BuGA) | [Searows](https://open.spotify.com/artist/0nugNBwdWaptgIAsEtx1It) | [House Song](https://open.spotify.com/album/7oOTLwRSrfnGY1yFjBZYL2) | 4:54 | 2023-02-08 | 2024-02-22 |
 | [How Are You Feeling?](https://open.spotify.com/track/4J3iVfVZXoop7UrhyhTN85) | [No Rome](https://open.spotify.com/artist/6auWB5YAlcKaHyrbTH66nd) | [It's All Smiles](https://open.spotify.com/album/1nx7N9E7k5AfKwjWIb2DQd) | 2:04 | 2021-12-03 | 2022-01-08 |
-| [How Did I Get It So Wrong](https://open.spotify.com/track/17SqEPGKzwJdd6mTib8lBo) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE) | [How Did I Get It So Wrong](https://open.spotify.com/album/5LdQ9fE2VLRD234D0D9E5D) | 2:33 | 2026-11-13 |  |
+| [How Did I Get It So Wrong](https://open.spotify.com/track/17SqEPGKzwJdd6mTib8lBo) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE) | [How Did I Get It So Wrong](https://open.spotify.com/album/5LdQ9fE2VLRD234D0D9E5D) | 2:33 | 2026-11-13 | 2026-12-03 |
 | [how did they know](https://open.spotify.com/track/3b8M7JYleRsiMlvwad6IQ1) | [Kilu](https://open.spotify.com/artist/795iruo8TSJsZPVAps6Iow) | [how did they know](https://open.spotify.com/album/5XQnun6cfXG7S7KmXagM1K) | 4:03 | 2025-08-08 | 2025-11-01 |
 | [How Does It Feel](https://open.spotify.com/track/7F2aEO8pNlweq3JWJyeyig) | [papichuloteej](https://open.spotify.com/artist/1a9GLZX6UUiS0togwq1Viq) | [How Does It Feel](https://open.spotify.com/album/3Gcf5R2r95JU5ZLc369Dgs) | 3:12 | 2020-01-31 | 2020-05-14 |
 | [How I Get Myself Killed](https://open.spotify.com/track/2Kj95VOpBEJzBFNzwirZwU) | [Indigo De Souza](https://open.spotify.com/artist/3ir2pF2mkiEWqyPenKTh5e) | [I Love My Mom](https://open.spotify.com/album/43Ly01iLJ2uIQPfqjZmH8Y) | 3:16 | 2024-10-04 | 2024-11-16 |

@@ -1510,7 +1510,7 @@
       ],
       "date_added": "2026-01-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 184437,
       "name": "ANGELS",
       "url": "https://open.spotify.com/track/6aQ3TBrTQ2mLzecfMpM3Og"
@@ -5036,7 +5036,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 144000,
       "name": "CHE",
       "url": "https://open.spotify.com/track/6sPehU8iJcnrSndiAoFONQ"
@@ -5134,7 +5134,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 154800,
       "name": "Chokehold",
       "url": "https://open.spotify.com/track/1TjEMCS5Swwh5uPBsLszKh"
@@ -6448,6 +6448,24 @@
       "duration_ms": 190641,
       "name": "Despasito",
       "url": "https://open.spotify.com/track/2r8Ji4hSbuPlQojrxY7Tyg"
+    },
+    {
+      "album": {
+        "name": "LO$",
+        "url": "https://open.spotify.com/album/5RwrsID65LZpVuIhYv6lsm"
+      },
+      "artists": [
+        {
+          "name": "Minz",
+          "url": "https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147539,
+      "name": "detty decemba",
+      "url": "https://open.spotify.com/track/2xemUae3IA0SlPUqIdawjv"
     },
     {
       "album": {
@@ -11973,6 +11991,28 @@
     },
     {
       "album": {
+        "name": "Friistyle '26",
+        "url": "https://open.spotify.com/album/0QEMuUW0aLpqt88DruXlj0"
+      },
+      "artists": [
+        {
+          "name": "Rii",
+          "url": "https://open.spotify.com/artist/7qUIE0IFXYbRganFGgTvzT"
+        },
+        {
+          "name": "Pheelz",
+          "url": "https://open.spotify.com/artist/5Jv1MsZBh0sqokFq7pU8Xg"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235471,
+      "name": "Idinma",
+      "url": "https://open.spotify.com/track/4WWvP5kgnBfw9YcAQfojh6"
+    },
+    {
+      "album": {
         "name": "S2",
         "url": "https://open.spotify.com/album/24bAAFr3dK2TMVMaCZWMJM"
       },
@@ -12108,6 +12148,40 @@
       "duration_ms": 197288,
       "name": "IKEBE 3000",
       "url": "https://open.spotify.com/track/6MFuUHqRLqMoZ1cQf3s6bY"
+    },
+    {
+      "album": {
+        "name": "Ikebe Supa",
+        "url": "https://open.spotify.com/album/0xiGTItw45KsnOqZRr3vua"
+      },
+      "artists": [
+        {
+          "name": "Choke Boi",
+          "url": "https://open.spotify.com/artist/2XQhD5SUQGYr8TRYWWChGp"
+        },
+        {
+          "name": "EF Moon",
+          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
+        },
+        {
+          "name": "Ashidapo",
+          "url": "https://open.spotify.com/artist/4btl0VpVHJdsT5PlyNhmKg"
+        },
+        {
+          "name": "Millamix Sound",
+          "url": "https://open.spotify.com/artist/4sXIQgc0nj2cXkWPbtKoPG"
+        },
+        {
+          "name": "Billirano",
+          "url": "https://open.spotify.com/artist/6Sb1ugPkZ8pwimM3wb378v"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156106,
+      "name": "Ikebe Supa",
+      "url": "https://open.spotify.com/track/3n1Be6YWSQsSxWggGc0V4l"
     },
     {
       "album": {
@@ -15806,7 +15880,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 213451,
       "name": "Mbiri",
       "url": "https://open.spotify.com/track/7HuWPTmnO8hhZz03R3dXMr"
@@ -22649,6 +22723,24 @@
     },
     {
       "album": {
+        "name": "Shonba",
+        "url": "https://open.spotify.com/album/0oURm63MASKd1R3TJpK1es"
+      },
+      "artists": [
+        {
+          "name": "Bella Shmurda",
+          "url": "https://open.spotify.com/artist/7kK5badbqOjd8WlT2XWMeM"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "Shonba",
+      "url": "https://open.spotify.com/track/4V0GPGZRxpoJ3rvbG7bhlp"
+    },
+    {
+      "album": {
         "name": "Show Me Something",
         "url": "https://open.spotify.com/album/2lhMtPZJOQRmwdCgONmZqb"
       },
@@ -23702,7 +23794,7 @@
       ],
       "date_added": "2026-05-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 170679,
       "name": "Stars Misaligned II",
       "url": "https://open.spotify.com/track/0awbfWjQjaoogyh2VzUw9u"
@@ -25274,6 +25366,24 @@
       "duration_ms": 155860,
       "name": "Traboski",
       "url": "https://open.spotify.com/track/2woGTVY8Vx46aYuXfMmwwE"
+    },
+    {
+      "album": {
+        "name": "Euphoria",
+        "url": "https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW"
+      },
+      "artists": [
+        {
+          "name": "Zinoleesky",
+          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 7",
+      "url": "https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW"
     },
     {
       "album": {

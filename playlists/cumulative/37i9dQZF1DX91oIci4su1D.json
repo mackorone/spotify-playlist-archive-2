@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "DJ HEARTSTRING album is finally outtttt \ud83d\udc98",
+  "description": " \ud83e\udee7 when everything lifts to a higher state \ud83e\udee7 DJ HEARTSTRING in cover ",
   "name": "trance mission",
   "tracks": [
     {
@@ -2462,6 +2462,10 @@
         {
           "name": "Duke Dumont",
           "url": "https://open.spotify.com/artist/61lyPtntblHJvA7FMMhi7E"
+        },
+        {
+          "name": "EV",
+          "url": "https://open.spotify.com/artist/1qOueWotu6CIb1GMoib2GX"
         }
       ],
       "date_added": "2026-11-20",
@@ -3330,7 +3334,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 191286,
       "name": "Blind",
       "url": "https://open.spotify.com/track/0HgCPFrL49BKiQv6WSJlMG"
@@ -3506,6 +3510,24 @@
       "duration_ms": 456480,
       "name": "Born Slippy (Nuxx)",
       "url": "https://open.spotify.com/track/7xQYVjs4wZNdCwO0EeAWMC"
+    },
+    {
+      "album": {
+        "name": "Born To Rave",
+        "url": "https://open.spotify.com/album/3sOMvhuTSwfotlbfsS6R8j"
+      },
+      "artists": [
+        {
+          "name": "T78",
+          "url": "https://open.spotify.com/artist/5FgLkieOqGXPn01dnbJp9Z"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201387,
+      "name": "Born To Rave",
+      "url": "https://open.spotify.com/track/2F8Ekz8EJfyxfFQ2s7slid"
     },
     {
       "album": {
@@ -10677,6 +10699,28 @@
     },
     {
       "album": {
+        "name": "Go With The Flow",
+        "url": "https://open.spotify.com/album/1awbOpkYmJcS9sjObunTYL"
+      },
+      "artists": [
+        {
+          "name": "Gusta",
+          "url": "https://open.spotify.com/artist/1fNsy2CqJXAA2kA0dIPGFS"
+        },
+        {
+          "name": "Ocean",
+          "url": "https://open.spotify.com/artist/0WRpHrzIKi44X6ARRQKeGg"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193718,
+      "name": "Go With The Flow",
+      "url": "https://open.spotify.com/track/6N8mpKVWKRVRGIBMwfEcHJ"
+    },
+    {
+      "album": {
         "name": "Go!",
         "url": "https://open.spotify.com/album/0UJM4jZxI3ljOHwN6ItICI"
       },
@@ -16795,6 +16839,28 @@
     },
     {
       "album": {
+        "name": "Missing",
+        "url": "https://open.spotify.com/album/0u767lahqzQC2K2ptgKqiW"
+      },
+      "artists": [
+        {
+          "name": "Gabry Ponte",
+          "url": "https://open.spotify.com/artist/5ENS85nZShljwNgg4wFD7D"
+        },
+        {
+          "name": "Frankyeffe",
+          "url": "https://open.spotify.com/artist/1YeRLPqVEJIpa6jstdiD0O"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192328,
+      "name": "Missing (Gabry Ponte Version)",
+      "url": "https://open.spotify.com/track/4yctG5tlsFczUfsRgzZDCS"
+    },
+    {
+      "album": {
         "name": "Missing You (Ben Gold Remix)",
         "url": "https://open.spotify.com/album/75qcElRfP3Teho5KIjIInX"
       },
@@ -18784,7 +18850,7 @@
       ],
       "date_added": "2025-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 210236,
       "name": "On Repeat",
       "url": "https://open.spotify.com/track/6EWpyMOKacMLSPhJ5VS0dt"
@@ -19128,7 +19194,7 @@
       ],
       "date_added": "2025-10-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 212903,
       "name": "Origins",
       "url": "https://open.spotify.com/track/7qBNcYFqCEKFsxxICaaxqO"

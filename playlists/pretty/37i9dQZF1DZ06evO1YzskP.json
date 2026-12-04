@@ -1,29 +1,13 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 72570,
+  "num_followers": 72601,
   "original_name": "This Is La Receta",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awy8gAAAAABO0neY7VON333KQSMGbD0N",
+  "snapshot_id": "aw4OAAAAAADjSqAOZiEz+AzPzcawobx/",
   "tracks": [
-    {
-      "added_at": null,
-      "album": {
-        "name": "Ex de Verdad",
-        "url": "https://open.spotify.com/album/4hD0pkPksY2fzoBCWcQrG3"
-      },
-      "artists": [
-        {
-          "name": "La Receta",
-          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
-        }
-      ],
-      "duration_ms": 187722,
-      "name": "Ex de Verdad",
-      "url": "https://open.spotify.com/track/1lumdrQ8SWVfnHwrWLaSHw"
-    },
     {
       "added_at": null,
       "album": {
@@ -215,6 +199,22 @@
       "duration_ms": 216800,
       "name": "Ojitos Lindos",
       "url": "https://open.spotify.com/track/7BnMbXmqb42ZvaFCJeQNhE"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ex de Verdad",
+        "url": "https://open.spotify.com/album/4hD0pkPksY2fzoBCWcQrG3"
+      },
+      "artists": [
+        {
+          "name": "La Receta",
+          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
+        }
+      ],
+      "duration_ms": 187722,
+      "name": "Ex de Verdad",
+      "url": "https://open.spotify.com/track/1lumdrQ8SWVfnHwrWLaSHw"
     },
     {
       "added_at": null,
@@ -419,26 +419,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Serafin Zambada",
-        "url": "https://open.spotify.com/album/4F2fbkwSDTWxX9s2ThmRCt"
-      },
-      "artists": [
-        {
-          "name": "La Receta",
-          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
-        },
-        {
-          "name": "Grupo Arriesgado",
-          "url": "https://open.spotify.com/artist/5NUPPRjsbXHNyVDrUESYeh"
-        }
-      ],
-      "duration_ms": 128933,
-      "name": "Serafin Zambada",
-      "url": "https://open.spotify.com/track/6xelfxDNolbBvTbpHMtNrs"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Ojal\u00e1 Quiten la \u00d1 del abecedario",
         "url": "https://open.spotify.com/album/5niTpXG51RrSUwstqTpjJZ"
       },
@@ -459,6 +439,26 @@
       "duration_ms": 156096,
       "name": "OJAL\u00c1 QUITEN LA \u00d1 DEL ABECEDARIO",
       "url": "https://open.spotify.com/track/715OEJvMTorH7SYrVs8Xr3"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Serafin Zambada",
+        "url": "https://open.spotify.com/album/4F2fbkwSDTWxX9s2ThmRCt"
+      },
+      "artists": [
+        {
+          "name": "La Receta",
+          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
+        },
+        {
+          "name": "Grupo Arriesgado",
+          "url": "https://open.spotify.com/artist/5NUPPRjsbXHNyVDrUESYeh"
+        }
+      ],
+      "duration_ms": 128933,
+      "name": "Serafin Zambada",
+      "url": "https://open.spotify.com/track/6xelfxDNolbBvTbpHMtNrs"
     },
     {
       "added_at": null,

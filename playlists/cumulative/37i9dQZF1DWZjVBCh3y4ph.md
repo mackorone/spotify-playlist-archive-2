@@ -2,9 +2,9 @@
 
 ### [Zouk Station](https://open.spotify.com/playlist/37i9dQZF1DWZjVBCh3y4ph)
 
-> Les hits zouk & kompa du moment\. Photo : LÉA CHURROS x Mik L
+> Les hits zouk & kompa du moment\. Photo : Kim x Youka
 
-512 songs - 1 day 2 hr 54 min
+514 songs - 1 day 3 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -204,6 +204,7 @@
 | [Je serai la](https://open.spotify.com/track/7crxjo022nm3xtLb0QweOU) | [Jordan M](https://open.spotify.com/artist/4eylC3GhKMlNcrLN1RhsLk), [R Dydy](https://open.spotify.com/artist/5jdXOizrMwWDhvYvtFWs0m) | [Je serai la](https://open.spotify.com/album/3tG4GyqFh5AOjycfCAEnl3) | 2:30 | 2025-01-23 | 2025-02-21 |
 | [Je serai là](https://open.spotify.com/track/3cSBNPAxl5sBTELSuKftrs) | [Nesly](https://open.spotify.com/artist/7mlT0u4rarQ2SkRMEWme8L), [Mik L](https://open.spotify.com/artist/7aLBaAtUjEwZSUIr3S2BtR) | [Je serai là](https://open.spotify.com/album/14YwgmIOf2qBgi8KF7FCgX) | 2:49 | 2025-06-05 | 2026-05-08 |
 | [Je t'aime beaucoup](https://open.spotify.com/track/4GpEFAaY1Z4GvO3uyZbSD2) | [Kipili](https://open.spotify.com/artist/6xZr3qhSDTiUTuYt49khaJ) | [Je t'aime beaucoup](https://open.spotify.com/album/6fw2eIDBiZO4T1lQuEzIBx) | 2:44 | 2025-05-01 | 2025-06-06 |
+| [Je te chercherai \(feat\. Kim\)](https://open.spotify.com/track/4YcV8e51Pr2NI8X0nlxyvy) | [Youka](https://open.spotify.com/artist/5dDL6ReckbbD5JBnZdobv6), [Kim](https://open.spotify.com/artist/1bufaOa1xsdvxGxeqQJtzW) | [Je te chercherai \(feat\. Kim\)](https://open.spotify.com/album/0YXQG6YNSR6WuEikhM7J6l) | 4:30 | 2026-12-03 |  |
 | [Je T’Aime](https://open.spotify.com/track/2t56Csn4lIBda2efJM6If0) | [Neyna](https://open.spotify.com/artist/6lrpKiPnrnPLeKxKqIq7A7) | [Je T’Aime](https://open.spotify.com/album/1LukIBsRA8SqSgyUfak6mh) | 3:34 | 2024-05-30 | 2024-07-19 |
 | [Je veux](https://open.spotify.com/track/4I6YvRIzin2wFyWh1ibyCB) | [Jordan M](https://open.spotify.com/artist/4eylC3GhKMlNcrLN1RhsLk) | [Je veux](https://open.spotify.com/album/2fsKRRUbCbrGjkUJH0WVp0) | 3:01 | 2026-04-23 | 2026-05-15 |
 | [Je veux ton coeur](https://open.spotify.com/track/0qAlln8GToiVhlmS9VTokc) | [Teety](https://open.spotify.com/artist/6HeLKMKnHapbFxCOFppEF9) | [Je veux ton coeur \(Audio\)](https://open.spotify.com/album/3KzcVgfho9IgIo24nqWtVt) | 3:37 | 2023-09-28 | 2023-10-06 |
@@ -221,7 +222,7 @@
 | [Ki lang ou palé](https://open.spotify.com/track/3EPVc7i0lj4KllwBCSgjfM) | [Saina Manotte](https://open.spotify.com/artist/0ftpDCmIMJEV7wODuCu6Cj), [Lion P](https://open.spotify.com/artist/7JVYJr41SahTd7eGMinGyB) | [Ki lang ou palé](https://open.spotify.com/album/4i3Sbk2nODZN2oCNze2iso) | 3:21 | 2026-06-25 | 2026-07-24 |
 | [Kitem Ale](https://open.spotify.com/track/5j7mEjt9YzWhE5hBQmKlkZ) | [Joé Dwèt Filé](https://open.spotify.com/artist/26zgIfFyTCImkHAp5gwKW8) | [Goumin](https://open.spotify.com/album/478yYBhIJvfduzaiRWDfZF) | 3:52 | 2024-04-04 | 2025-03-14 |
 | [Kité mwen viv](https://open.spotify.com/track/5SvnOPyDmVeKX7ScUvHeBH) | [Rohane](https://open.spotify.com/artist/4sOYdAl0sCehEnO9T1BqS4), [Kailyn](https://open.spotify.com/artist/4xErERAoqrxnCgLiSz4uV4) | [Kité mwen viv](https://open.spotify.com/album/66bbikdf2Uz1ufYHVieGAu) | 3:27 | 2024-10-17 | 2024-11-29 |
-| [KOMA](https://open.spotify.com/track/56IfxRhu7CoNayLuSGaSsJ) | [VJ Awax](https://open.spotify.com/artist/0OgRGQfnDRVuDL6U43xPJm), [Rashel](https://open.spotify.com/artist/6qtBdBdgQ74RTfQ7VEwCrh) | [KOMA](https://open.spotify.com/album/4qn6BK3QRi1kAzSS728KqG) | 3:11 | 2026-10-08 |  |
+| [KOMA](https://open.spotify.com/track/56IfxRhu7CoNayLuSGaSsJ) | [VJ Awax](https://open.spotify.com/artist/0OgRGQfnDRVuDL6U43xPJm), [Rashel](https://open.spotify.com/artist/6qtBdBdgQ74RTfQ7VEwCrh) | [KOMA](https://open.spotify.com/album/4qn6BK3QRi1kAzSS728KqG) | 3:11 | 2026-10-08 | 2026-12-03 |
 | [Konpa Paradise 4 \- Wasnt me remix](https://open.spotify.com/track/7aVCFK6lDTQlaLa5voH5pf) | [DJ Kawest](https://open.spotify.com/artist/3kEcQwpYE06lQJAAA3fVAA), [Forever Music](https://open.spotify.com/artist/5h452pRjLcTPSrgg1MpSje) | [Konpa Paradise 4 \(Wasnt me remix\)](https://open.spotify.com/album/7dOC0qSj6TQmOlcNyCxDco) | 2:59 | 2026-02-26 | 2026-10-09 |
 | [Kè m Nan Men w](https://open.spotify.com/track/1tPhjL2a68EuAchJiG7zwJ) | [Rutshelle Guillaume](https://open.spotify.com/artist/6LUu9GMlm6tW5m2Ox34pzk) | [Kè m Nan Men w](https://open.spotify.com/album/0MZfhWvePxkfAXl1JmlC76) | 4:35 | 2023-09-28 | 2023-11-17 |
 | [LA BEST](https://open.spotify.com/track/6JWqSrA6W2r2P1ZIQFLBC4) | [TMatt](https://open.spotify.com/artist/2iUL25NMZgC1jW7TNuwaVQ), [RMN’PROD](https://open.spotify.com/artist/2mV9eCX5doDUKeBRD4uV1i) | [LA BEST](https://open.spotify.com/album/2AnxHAMKA64G2gat36DDVa) | 3:31 | 2023-09-28 | 2023-11-17 |
@@ -260,7 +261,7 @@
 | [Ma woman](https://open.spotify.com/track/5mxkWPEeK9xtESvK7dA8in) | [Mik L](https://open.spotify.com/artist/7aLBaAtUjEwZSUIr3S2BtR) | [Ma woman](https://open.spotify.com/album/0zxfdqT2f5DqI3u35Ki3ed) | 3:42 | 2024-10-17 | 2025-05-09 |
 | [Madame](https://open.spotify.com/track/6RcTLTiuhMr7ufrehTkT47) | [Maiko](https://open.spotify.com/artist/2Q9GRYHW7SsDdDrZghr3Sd) | [Madame](https://open.spotify.com/album/1kzwySJHeTPXZ5Ryqj6fcE) | 3:12 | 2023-11-23 | 2024-06-07 |
 | [Magic](https://open.spotify.com/track/7irKeE5J5mE58a0V6aqmNg) | [LIMO](https://open.spotify.com/artist/5xAlCUQtUJeKkomigruxxR), [Kim](https://open.spotify.com/artist/1bufaOa1xsdvxGxeqQJtzW) | [Magic](https://open.spotify.com/album/4FHQhZ4GDfheOaOv7e9DD6) | 2:58 | 2025-06-05 | 2025-09-19 |
-| [Magic Gouyad \#14](https://open.spotify.com/track/2JIOyhvQvc7SMx1x6Rw5cD) | [R Dydy](https://open.spotify.com/artist/5jdXOizrMwWDhvYvtFWs0m), [Tamaryo](https://open.spotify.com/artist/7ioMggRkKixyLcyg4WmOeX) | [Magic Gouyad \#14](https://open.spotify.com/album/1hg34jThqPqzZNyg1bbV2e) | 4:20 | 2026-10-08 |  |
+| [Magic Gouyad \#14](https://open.spotify.com/track/2JIOyhvQvc7SMx1x6Rw5cD) | [R Dydy](https://open.spotify.com/artist/5jdXOizrMwWDhvYvtFWs0m), [Tamaryo](https://open.spotify.com/artist/7ioMggRkKixyLcyg4WmOeX) | [Magic Gouyad \#14](https://open.spotify.com/album/1hg34jThqPqzZNyg1bbV2e) | 4:20 | 2026-10-08 | 2026-12-03 |
 | [Maladie](https://open.spotify.com/track/6tcZNDUISmZgUG1nu843mc) | [Bamby](https://open.spotify.com/artist/1fuooeJa0UywkC89lN5tl6), [Tamillia](https://open.spotify.com/artist/5yjlPxR2NMOjm2JiHtJR3Q) | [MUSE](https://open.spotify.com/album/7fZfHGgmDkyMDOTYFS5lfz) | 2:54 | 2025-03-20 | 2025-08-08 |
 | [Malin](https://open.spotify.com/track/1K2GYTdC5izc5ccZ1joDM2) | [Cadie Nelva](https://open.spotify.com/artist/5bc40hS4uxthRoyQeyAbqG), [Kany](https://open.spotify.com/artist/0bD7mEP1eG7KRK84O1SjkF) | [Malin](https://open.spotify.com/album/18HpPvMadrNskTcePF4ZVY) | 2:27 | 2025-07-03 | 2025-09-05 |
 | [MAMA](https://open.spotify.com/track/6G6sTbhiki0vle9pYyftPB) | [Senyss](https://open.spotify.com/artist/41yZRhcJMRMFWihPbLxGkM), [MARVIN](https://open.spotify.com/artist/2TltjHpjaHa8yep3KpIIWq) | [MAMA](https://open.spotify.com/album/7GDdmcdwLwbW8HkNO6zYdU) | 3:46 | 2026-11-19 |  |
@@ -438,6 +439,7 @@
 | [STOP CA](https://open.spotify.com/track/2juogVxiOaHQhKColeLdw0) | [Naya Subtil](https://open.spotify.com/artist/4VPAcrsBL7hbHYw3teVnyC) | [STOP CA](https://open.spotify.com/album/5eafYCtCmWYZNrpgRr3Y96) | 4:33 | 2023-12-21 | 2024-01-12 |
 | [Succomber](https://open.spotify.com/track/6e0mrjKeAMZQoaEz5W7z0z) | [LÉA CHURROS](https://open.spotify.com/artist/1wroQVdy6a6jempVrScxJC), [Magical Nrick](https://open.spotify.com/artist/57C1xJXu10Mi0X3toUb8Ig) | [Succomber](https://open.spotify.com/album/1UXhTaV1jujtX4kbwyEbMs) | 4:07 | 2024-04-11 | 2025-03-14 |
 | [Suis\-Moi](https://open.spotify.com/track/1NEuyzZSYNocoilNQGcZaN) | [Laconi](https://open.spotify.com/artist/0G6NSKnh543lt7f6dJiJ67) | [Suis\-Moi](https://open.spotify.com/album/2UMnRYTYnbbJBPEjR2f5Jf) | 2:37 | 2026-06-04 | 2026-06-26 |
+| [Sur du kompa](https://open.spotify.com/track/2KeEYOSSNAj0ALtDfIU7qr) | [Liljooe](https://open.spotify.com/artist/1fXRDObcekmH7aEVbCqsYZ), [Klowdy](https://open.spotify.com/artist/4Jxoi0KEOB0qGbpIleASuY) | [Sur du kompa](https://open.spotify.com/album/0cmV9nhvc4cg9yn2r8cwHR) | 2:36 | 2026-12-03 |  |
 | [Sylvani](https://open.spotify.com/track/4rLKmKo0tutkAbMqi7fMQt) | [Oswald](https://open.spotify.com/artist/7ezufohumWc050JeTn0kqZ) | [Sylvani](https://open.spotify.com/album/7FInE5VRrjROrd6KUi8pZ4) | 3:46 | 2025-09-18 | 2026-05-08 |
 | [Sèkré An Nou](https://open.spotify.com/track/1Tlh2PH1sPLyMMg3pGfDl1) | [Were\-vana](https://open.spotify.com/artist/1f1DjtYgH6yBzBSiGteBJl), [Rachelle Allison](https://open.spotify.com/artist/5M0cj31cGkk0sbevwtSG52), [Mister Francky](https://open.spotify.com/artist/4kXQgX9t5ijlfWnybY6SW5) | [Sèkré An Nou](https://open.spotify.com/album/2aP8NDRCglflOdIjXOHK6b) | 2:53 | 2026-08-20 | 2026-09-25 |
 | [Sé ou li yé](https://open.spotify.com/track/5ichOjIHZCEcxqu5qXISOZ) | [Antonny Drew](https://open.spotify.com/artist/49wsVk3gEe6pOjZtbf0oFm), [Vanessa Desire](https://open.spotify.com/artist/6xVcovJKcJRop6h8Ik9DIa) | [Sé ou li yé](https://open.spotify.com/album/4IljTvx5yN0KmWPuEyZUsE) | 4:13 | 2025-06-05 | 2025-07-25 |

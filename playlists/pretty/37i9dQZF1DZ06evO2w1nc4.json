@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 150150,
+  "num_followers": 150179,
   "original_name": "This Is Pierce The Veil",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "awy8gAAAAADNzGJRO14x6rQjUXbqaz1Q",
+  "snapshot_id": "aw4OAAAAAADUOyathb2HlLYAEhpjc9pU",
   "tracks": [
     {
       "added_at": null,
@@ -476,9 +476,9 @@
           "url": "https://open.spotify.com/artist/4iJLPqClelZOBCBifm8Fzv"
         }
       ],
-      "duration_ms": 341053,
-      "name": "Wonderless",
-      "url": "https://open.spotify.com/track/4QCczE24wLpDmPJ3qwwEvC"
+      "duration_ms": 176960,
+      "name": "Drella",
+      "url": "https://open.spotify.com/track/2tr3bmoQBQrLHUYxsg8LpF"
     },
     {
       "added_at": null,
@@ -540,9 +540,9 @@
           "url": "https://open.spotify.com/artist/4iJLPqClelZOBCBifm8Fzv"
         }
       ],
-      "duration_ms": 176960,
-      "name": "Drella",
-      "url": "https://open.spotify.com/track/2tr3bmoQBQrLHUYxsg8LpF"
+      "duration_ms": 341053,
+      "name": "Wonderless",
+      "url": "https://open.spotify.com/track/4QCczE24wLpDmPJ3qwwEvC"
     },
     {
       "added_at": null,

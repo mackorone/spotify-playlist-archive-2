@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-23",
-  "description": "Najwi\u0119ksze rapowe kawa\u0142ki w tej chwili. Cover: Oliwka Brazil",
+  "description": "Najwi\u0119ksze rapowe kawa\u0142ki w tej chwili. Cover: SVM!R",
   "name": "RAP GENERACJA",
   "tracks": [
     {
@@ -72,7 +72,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 169846,
       "name": "1 na 1 000 000",
       "url": "https://open.spotify.com/track/7jMU2K9PjmI1tW0mG67Xqq"
@@ -2143,6 +2143,28 @@
     },
     {
       "album": {
+        "name": "NO COMPETITION",
+        "url": "https://open.spotify.com/album/1DYqZL9iHzjOHSew41vCnk"
+      },
+      "artists": [
+        {
+          "name": "SVM!R",
+          "url": "https://open.spotify.com/artist/4K8wRpyAE3Cwq4q5Jpgpdh"
+        },
+        {
+          "name": "Offset",
+          "url": "https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129000,
+      "name": "ATLANTA",
+      "url": "https://open.spotify.com/track/14UwnRa77ODWZdrTwHj3Rw"
+    },
+    {
+      "album": {
         "name": "Ay ya yay",
         "url": "https://open.spotify.com/album/03ljyLrIWh8KfpvyCrjiiy"
       },
@@ -2344,6 +2366,28 @@
       "duration_ms": 217142,
       "name": "Ballada",
       "url": "https://open.spotify.com/track/1Ll8ulnIENXJTvUjjrfk1K"
+    },
+    {
+      "album": {
+        "name": "Baller",
+        "url": "https://open.spotify.com/album/2CSuwGT9n8adcF3UbG0pZC"
+      },
+      "artists": [
+        {
+          "name": "Malik Montana",
+          "url": "https://open.spotify.com/artist/1Kjs5u8GQf6zCFdTj6SI9E"
+        },
+        {
+          "name": "FRNKIE",
+          "url": "https://open.spotify.com/artist/6gVw7sj444868peBFpH0O4"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131612,
+      "name": "Baller",
+      "url": "https://open.spotify.com/track/4vjNk4jC66azDJIx2fUbAN"
     },
     {
       "album": {
@@ -5677,6 +5721,32 @@
     },
     {
       "album": {
+        "name": "CUZIMAN (Jingle Bells)",
+        "url": "https://open.spotify.com/album/4oqo5mjBQG5UkRvxM8U5X4"
+      },
+      "artists": [
+        {
+          "name": "Kronkel Dom",
+          "url": "https://open.spotify.com/artist/1dkyORGHN0TOmjzu5qCO45"
+        },
+        {
+          "name": "JONNI HERMAN",
+          "url": "https://open.spotify.com/artist/2Kzxgli57GcRx0v6NJfsiL"
+        },
+        {
+          "name": "Polski",
+          "url": "https://open.spotify.com/artist/6uz8zc2txDqWvPfzm5SXNW"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123419,
+      "name": "CUZIMAN (Jingle Bells)",
+      "url": "https://open.spotify.com/track/4VO5FHL1vW4bJzXUIaVB6F"
+    },
+    {
+      "album": {
         "name": "CYRK",
         "url": "https://open.spotify.com/album/4TJI9SIZlf2LvsxhZfkcqh"
       },
@@ -7446,7 +7516,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 144000,
       "name": "DYMI2",
       "url": "https://open.spotify.com/track/2M3CpMK4bZD3G2KuqyKweW"
@@ -10850,7 +10920,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 136822,
       "name": "Ile Razy",
       "url": "https://open.spotify.com/track/0j92B1VgYkHWBlR2nAzqtM"
@@ -14354,7 +14424,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 98888,
       "name": "make up",
       "url": "https://open.spotify.com/track/01Oijl44SKF2gjz12IMZtV"
@@ -15287,6 +15357,36 @@
     },
     {
       "album": {
+        "name": "Mimosa",
+        "url": "https://open.spotify.com/album/7076VhukMjM3FRqRDAO9mU"
+      },
+      "artists": [
+        {
+          "name": "Kazior",
+          "url": "https://open.spotify.com/artist/3bSbo5ZCbrTle7S2q8nqf8"
+        },
+        {
+          "name": "bryska",
+          "url": "https://open.spotify.com/artist/5I8Y0U8doFLVCsSY88v4Vh"
+        },
+        {
+          "name": "Young Leosia",
+          "url": "https://open.spotify.com/artist/0iBTVnJ1Sff92zCDujfvyJ"
+        },
+        {
+          "name": "CUZCO$",
+          "url": "https://open.spotify.com/artist/5YX5w3ApI8if9LJHhh8tei"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189374,
+      "name": "Mimosa",
+      "url": "https://open.spotify.com/track/4Z5K6cZkHGZ0TQYP6IFFPw"
+    },
+    {
+      "album": {
         "name": "Mini Man",
         "url": "https://open.spotify.com/album/4fjYBRd2IduLUZyXRB06tw"
       },
@@ -15830,6 +15930,24 @@
       "duration_ms": 169756,
       "name": "MONOPOL",
       "url": "https://open.spotify.com/track/5hEr8DxL1QQYziUK2pnFfl"
+    },
+    {
+      "album": {
+        "name": "Liguria: Act I",
+        "url": "https://open.spotify.com/album/1PwAbUlwg7DhI4X1v8TApT"
+      },
+      "artists": [
+        {
+          "name": "Aleshen",
+          "url": "https://open.spotify.com/artist/4lmMkf4tLyEKBslusiNZdu"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145263,
+      "name": "Monte Carlo",
+      "url": "https://open.spotify.com/track/3ak0FMOZxWRc5GVbQzQUB7"
     },
     {
       "album": {
@@ -20987,6 +21105,32 @@
     },
     {
       "album": {
+        "name": "Poeta Patus",
+        "url": "https://open.spotify.com/album/12zyS3xEitijhz9w99Kf4b"
+      },
+      "artists": [
+        {
+          "name": "Bia\u0142as",
+          "url": "https://open.spotify.com/artist/2ufQfSFDFXfMS7MEMzdGZE"
+        },
+        {
+          "name": "Kaz Ba\u0142agane",
+          "url": "https://open.spotify.com/artist/2GzZAv52VCMdVli7QzkteT"
+        },
+        {
+          "name": "Lanek",
+          "url": "https://open.spotify.com/artist/7afPAbg5jb45KFUSnHIMFG"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157811,
+      "name": "Poeta Patus",
+      "url": "https://open.spotify.com/track/5B5hlYpN13280Xyp3Aniar"
+    },
+    {
+      "album": {
         "name": "Pogwarzymy",
         "url": "https://open.spotify.com/album/00asx7ifsxwIatumLVJySH"
       },
@@ -21862,7 +22006,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 138757,
       "name": "Prze\u0142om (Rap Bez Dubli)",
       "url": "https://open.spotify.com/track/5NhokEbCi7I8uFj5Z6gsaU"
@@ -22438,7 +22582,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 142091,
       "name": "Real Deal",
       "url": "https://open.spotify.com/track/1SLH44qLRwPlc8n95HsGZr"
@@ -22827,6 +22971,28 @@
     },
     {
       "album": {
+        "name": "RIP MACIAS",
+        "url": "https://open.spotify.com/album/4jTQ8v2SLXsfzOPgdqvY5X"
+      },
+      "artists": [
+        {
+          "name": "Macias",
+          "url": "https://open.spotify.com/artist/7zdVXqEouAJwLWJBVLxYho"
+        },
+        {
+          "name": "White Widow",
+          "url": "https://open.spotify.com/artist/1KyVviwmYP83FyOApt86K0"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166262,
+      "name": "RIP MACIAS",
+      "url": "https://open.spotify.com/track/0VpDb6gdokdRohEpMnzVrl"
+    },
+    {
+      "album": {
         "name": "RMB (Ring My Bell) [Polish Remix]",
         "url": "https://open.spotify.com/album/4KJse0mCl8eubruetOozS7"
       },
@@ -22912,7 +23078,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 164129,
       "name": "Rollin",
       "url": "https://open.spotify.com/track/3Q2pwsWVtVByyG490fXYtU"

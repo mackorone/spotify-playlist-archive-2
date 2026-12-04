@@ -3039,6 +3039,24 @@
     },
     {
       "album": {
+        "name": "Til Every Petal Drops",
+        "url": "https://open.spotify.com/album/1UVCp05RQ7M90Ffle2viPQ"
+      },
+      "artists": [
+        {
+          "name": "Daya",
+          "url": "https://open.spotify.com/artist/6Dd3NScHWwnW6obMFbl1BH"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198606,
+      "name": "Petals",
+      "url": "https://open.spotify.com/track/7fM6wZWhGYiMhbwfzXGxOA"
+    },
+    {
+      "album": {
         "name": "PIECES",
         "url": "https://open.spotify.com/album/49oqAXVpNnPGyucWw91Eyo"
       },

@@ -1775,6 +1775,28 @@
     },
     {
       "album": {
+        "name": "C8 (feat. Yrj\u00e4n\u00e4)",
+        "url": "https://open.spotify.com/album/6FU3XYnj2fYVPGEP5lMWl4"
+      },
+      "artists": [
+        {
+          "name": "Ina",
+          "url": "https://open.spotify.com/artist/6U0qpV1jByBImJl8oRFnlQ"
+        },
+        {
+          "name": "Yrj\u00e4n\u00e4",
+          "url": "https://open.spotify.com/artist/4CmFTG3y5YXHlV7vQ3jvH7"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159096,
+      "name": "C8 (feat. Yrj\u00e4n\u00e4)",
+      "url": "https://open.spotify.com/track/2UaSGi69ElpFBWE9FV3QQV"
+    },
+    {
+      "album": {
         "name": "Caliente",
         "url": "https://open.spotify.com/album/1z209B6YRUcVRRz94ogicP"
       },
@@ -3228,7 +3250,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 158142,
       "name": "ENEMM\u00c4",
       "url": "https://open.spotify.com/track/4Scfek8VyWiZaME1vaLcXl"
@@ -4770,7 +4792,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 167922,
       "name": "I'm on fire (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
       "url": "https://open.spotify.com/track/6mq8CbDh6WOM1yaFJtFTGx"
@@ -6410,7 +6432,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 160350,
       "name": "Kaikki Kunnos",
       "url": "https://open.spotify.com/track/3lFVihVnqjVOTABmwtnpLs"
@@ -17325,6 +17347,24 @@
     },
     {
       "album": {
+        "name": "Suolaa ja tequilaa",
+        "url": "https://open.spotify.com/album/53pllkHZBQUsRihsg37O01"
+      },
+      "artists": [
+        {
+          "name": "NOTO",
+          "url": "https://open.spotify.com/artist/3aXzx5ES0capjaDyvYsdRI"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145416,
+      "name": "Suolaa ja tequilaa",
+      "url": "https://open.spotify.com/track/1y7bEdgTbbcrneR4TGswMJ"
+    },
+    {
+      "album": {
         "name": "Suomalainen Superstara",
         "url": "https://open.spotify.com/album/7tLEy14aDUE1SQNd7yMQyW"
       },
@@ -21882,6 +21922,28 @@
       "duration_ms": 182288,
       "name": "Yksi, kaksi ...tuoppia ja taksi (Vain el\u00e4m\u00e4\u00e4 kausi 15)",
       "url": "https://open.spotify.com/track/5Ojn0w97U4M45vT4IiJ287"
+    },
+    {
+      "album": {
+        "name": "Yksin et oo",
+        "url": "https://open.spotify.com/album/4YEoB9NEF8fQmaNQc3ANaG"
+      },
+      "artists": [
+        {
+          "name": "Averagekidluke",
+          "url": "https://open.spotify.com/artist/6lFrRAoT64zvrLiL1edMhk"
+        },
+        {
+          "name": "Vesala",
+          "url": "https://open.spotify.com/artist/5fyBhURKALJ81CC9X4DvZP"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179500,
+      "name": "Yksin et oo",
+      "url": "https://open.spotify.com/track/1Emv4UD667jfQnk4qrqndU"
     },
     {
       "album": {

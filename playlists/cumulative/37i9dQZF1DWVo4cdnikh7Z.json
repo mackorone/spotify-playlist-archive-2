@@ -33811,6 +33811,32 @@
     },
     {
       "album": {
+        "name": "Mangalyam Thanthunaane (From \"Hello Kadhal\")",
+        "url": "https://open.spotify.com/album/5P1E0shbrnVqczSMQonoN6"
+      },
+      "artists": [
+        {
+          "name": "G. V. Prakash",
+          "url": "https://open.spotify.com/artist/5VVN3xZw1i2qihfITZlvCZ"
+        },
+        {
+          "name": "Sublahshini",
+          "url": "https://open.spotify.com/artist/0nh5cRtt03SU6LhzhVC5fv"
+        },
+        {
+          "name": "Vivek",
+          "url": "https://open.spotify.com/artist/25Pa1Vz1ZuTHmXPiYeMcgx"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184411,
+      "name": "Mangalyam Thanthunaane - From \"Hello Kadhal\"",
+      "url": "https://open.spotify.com/track/6TYr5c1cXLjNN9y16wJQIz"
+    },
+    {
+      "album": {
         "name": "Sasanasabha (Tamil)",
         "url": "https://open.spotify.com/album/4VS5UD7JUwIU4bkumaLs32"
       },
@@ -36650,7 +36676,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 232758,
       "name": "Mozhiye",
       "url": "https://open.spotify.com/track/05t1jolYNzEN4br7QbgVOW"
@@ -41482,7 +41508,7 @@
       ],
       "date_added": "2026-09-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 264444,
       "name": "Netru Ponavai",
       "url": "https://open.spotify.com/track/5odnxAm5ArTwQtLYH03h9u"
@@ -48780,6 +48806,32 @@
       "duration_ms": 197000,
       "name": "Pretty Baby - Tamil",
       "url": "https://open.spotify.com/track/0feDA4mlh1Zy2ADv0OgGGm"
+    },
+    {
+      "album": {
+        "name": "Price of the Throne (From \"Rajan Vagaiyaraa\")",
+        "url": "https://open.spotify.com/album/1Nr41IZ17SU86OlP26EGvz"
+      },
+      "artists": [
+        {
+          "name": "Sai Abhyankkar",
+          "url": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc"
+        },
+        {
+          "name": "Nick Johnathan",
+          "url": "https://open.spotify.com/artist/1e8IciMJ5INhroA13mqohm"
+        },
+        {
+          "name": "Kaber Vasuki",
+          "url": "https://open.spotify.com/artist/7dDSQfbUWrNvRqpNP92slb"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175166,
+      "name": "Price of the Throne (From \"Rajan Vagaiyaraa\")",
+      "url": "https://open.spotify.com/track/2G9Dec57ctxRH1WHhJUg89"
     },
     {
       "album": {

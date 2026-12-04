@@ -1,6 +1,6 @@
 [pretty](/playlists/pretty/37i9dQZF1DWT0upuUFtT7o.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DWT0upuUFtT7o) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DWT0upuUFtT7o)
 
-### [Best of Fresh Finds Indie 2026](https://open.spotify.com/playlist/37i9dQZF1DWT0upuUFtT7o)
+### [Fresh Finds Indie Best of 2026](https://open.spotify.com/playlist/37i9dQZF1DWT0upuUFtT7o)
 
 > The 50 best indie songs from new, independent artists in 2026, as chosen by our editors\. Cover: Victoryland
 

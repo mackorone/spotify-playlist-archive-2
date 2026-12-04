@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "my alt/pop could mean anything \u2694\ufe0f cover: cikho",
+  "description": "my alt/pop could mean anything \u2694\ufe0f cover: Soraya Cinema",
   "name": "alt/pop",
   "tracks": [
     {
@@ -2497,6 +2497,24 @@
     },
     {
       "album": {
+        "name": "a+e",
+        "url": "https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT"
+      },
+      "artists": [
+        {
+          "name": "yeule",
+          "url": "https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185744,
+      "name": "Click",
+      "url": "https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD"
+    },
+    {
+      "album": {
         "name": "Close Range",
         "url": "https://open.spotify.com/album/4USUstWxap4sq9pHQPbVPI"
       },
@@ -3612,7 +3630,7 @@
       ],
       "date_added": "2026-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 229683,
       "name": "drag",
       "url": "https://open.spotify.com/track/5VTEwE0fYvTNxwmIelS6XF"
@@ -3760,6 +3778,24 @@
       "duration_ms": 232962,
       "name": "Easy Love",
       "url": "https://open.spotify.com/track/23QXuv4NHqC4TKUPLJhW4e"
+    },
+    {
+      "album": {
+        "name": "Echoes",
+        "url": "https://open.spotify.com/album/5hCk7mV2b69885zsa3emGz"
+      },
+      "artists": [
+        {
+          "name": "Lenii",
+          "url": "https://open.spotify.com/artist/63X5yxHWDkAl13ZIOWHV94"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197333,
+      "name": "Echoes",
+      "url": "https://open.spotify.com/track/0AphxcBsDkEL93mPrupZ9m"
     },
     {
       "album": {
@@ -4582,7 +4618,7 @@
       ],
       "date_added": "2026-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 241470,
       "name": "From Down Here",
       "url": "https://open.spotify.com/track/7Hg7l5aOygIHuaNDVFp3ox"
@@ -9262,6 +9298,24 @@
       "duration_ms": 270675,
       "name": "Nightmare-1000",
       "url": "https://open.spotify.com/track/5AJFzzHaJSiog0iU61haCF"
+    },
+    {
+      "album": {
+        "name": "repeat it aloud",
+        "url": "https://open.spotify.com/album/6PW7s1KjrVaDZmiKqAcWiW"
+      },
+      "artists": [
+        {
+          "name": "Luz",
+          "url": "https://open.spotify.com/artist/3cdI6SvJ24KsOcvYyBwH9c"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246884,
+      "name": "no indication",
+      "url": "https://open.spotify.com/track/7dANeBcbg08qI0mZ4xa2II"
     },
     {
       "album": {
@@ -14112,7 +14166,7 @@
       ],
       "date_added": "2026-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 166439,
       "name": "Word Vomit",
       "url": "https://open.spotify.com/track/29XRcFuqT5quAetizfP8d4"

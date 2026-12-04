@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "S\u00fabete a la nueva ola del rock espa\u00f1ol. Foto: Sanguijuelas del Guadiana.",
+  "description": "S\u00fabete a la nueva ola del rock espa\u00f1ol. Foto: Las Petunias.",
   "name": "Rock 2026",
   "tracks": [
     {
@@ -1544,6 +1544,24 @@
       "duration_ms": 164462,
       "name": "BAJO CONTROL",
       "url": "https://open.spotify.com/track/54QO2oFUdlOWSGbKA4mQsD"
+    },
+    {
+      "album": {
+        "name": "Balc\u00f3n",
+        "url": "https://open.spotify.com/album/3J8CYvP4IgYIhTWYA7p8Nt"
+      },
+      "artists": [
+        {
+          "name": "Chicle",
+          "url": "https://open.spotify.com/artist/0ndlPDlxgSChUM9bNexLBU"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159090,
+      "name": "Balc\u00f3n",
+      "url": "https://open.spotify.com/track/3UfDQG405b2bCu2CvFRXW9"
     },
     {
       "album": {
@@ -3114,7 +3132,7 @@
       ],
       "date_added": "2026-04-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 116003,
       "name": "C\u00c1LLATE YA",
       "url": "https://open.spotify.com/track/2Koj4wXXKYUiETuqGsXbNZ"
@@ -8370,7 +8388,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 242065,
       "name": "Los Llamados Pitag\u00f3ricos",
       "url": "https://open.spotify.com/track/7ydaxAURHTlX3JGOo7JEsW"
@@ -10799,6 +10817,24 @@
     },
     {
       "album": {
+        "name": "OBAMA HOPE",
+        "url": "https://open.spotify.com/album/4bERb7aZ57jfqv5Z4HWnuV"
+      },
+      "artists": [
+        {
+          "name": "Las Petunias",
+          "url": "https://open.spotify.com/artist/5ahvDss0AH60cd2AWqoU1r"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234777,
+      "name": "OBAMA HOPE",
+      "url": "https://open.spotify.com/track/2ACymUqk6vRhU7mCcn6Buj"
+    },
+    {
+      "album": {
         "name": "RABIA & TERNURA",
         "url": "https://open.spotify.com/album/2FHVsnYothCQdzPmO4GMlk"
       },
@@ -11650,7 +11686,7 @@
       ],
       "date_added": "2025-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 180576,
       "name": "Poeta en NY",
       "url": "https://open.spotify.com/track/7roSNKc6cTpdsaE9lmV51z"
@@ -12198,7 +12234,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 195629,
       "name": "Qu\u00e9 Dir\u00e1n",
       "url": "https://open.spotify.com/track/3CMl9ajUF0gqHHLahmoqw2"
@@ -12274,7 +12310,7 @@
       ],
       "date_added": "2026-02-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 198094,
       "name": "Qu\u00e9 pena",
       "url": "https://open.spotify.com/track/0QMZpdGfspLMWiOA8UDjFL"
@@ -12538,6 +12574,24 @@
       "duration_ms": 123309,
       "name": "Rob Gordon",
       "url": "https://open.spotify.com/track/40O5fHVDXbesbgnNOyJdy7"
+    },
+    {
+      "album": {
+        "name": "Robert De Niro",
+        "url": "https://open.spotify.com/album/6iPUgeJ30SOv61zXYOept3"
+      },
+      "artists": [
+        {
+          "name": "LOS GALGOS",
+          "url": "https://open.spotify.com/artist/6eRluh6i0eiujCIRRA7FEj"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207470,
+      "name": "Robert De Niro",
+      "url": "https://open.spotify.com/track/3LtDAoLlNYDZazJSOHeDPf"
     },
     {
       "album": {
@@ -13813,6 +13867,24 @@
     },
     {
       "album": {
+        "name": "Tarde",
+        "url": "https://open.spotify.com/album/0aTWfu015zbvY4CRw8FtvP"
+      },
+      "artists": [
+        {
+          "name": "Belice",
+          "url": "https://open.spotify.com/artist/6unATkWwRup0ljm6DXIx9g"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270535,
+      "name": "Tarde",
+      "url": "https://open.spotify.com/track/1ZJtlgN7IrSzLSWO9OLJMd"
+    },
+    {
+      "album": {
         "name": "Tatuaje",
         "url": "https://open.spotify.com/album/417fHqcqbqBfOs1sjXefEH"
       },
@@ -13908,6 +13980,24 @@
       "duration_ms": 155800,
       "name": "Te matar\u00e9",
       "url": "https://open.spotify.com/track/2cZmRibufSnJylo0g29vXg"
+    },
+    {
+      "album": {
+        "name": "PUEDO Y NO QUIERO",
+        "url": "https://open.spotify.com/album/6SgzIM6APyYhiTsBYuGkXR"
+      },
+      "artists": [
+        {
+          "name": "MARTIZ",
+          "url": "https://open.spotify.com/artist/3EhQ0MJjbGPIHsolimNXh6"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196175,
+      "name": "TE QUIERO PERO NO",
+      "url": "https://open.spotify.com/track/5aXhUBYIo4CnfXSmlSgBtK"
     },
     {
       "album": {
@@ -14096,6 +14186,24 @@
       "duration_ms": 235840,
       "name": "Tirant lo Blanc",
       "url": "https://open.spotify.com/track/4xv0OxmZ1p2gJLxxVDAA8m"
+    },
+    {
+      "album": {
+        "name": "Toda la paciencia del mundo",
+        "url": "https://open.spotify.com/album/03HWvWYSLNd46DbwLhm2Bc"
+      },
+      "artists": [
+        {
+          "name": "El Gavira",
+          "url": "https://open.spotify.com/artist/1UvQwGhNMpOK3fqW1kBW8s"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148650,
+      "name": "Toda la paciencia del mundo",
+      "url": "https://open.spotify.com/track/2NbsoxJJsa1gKT65u2j6Lv"
     },
     {
       "album": {
@@ -14903,6 +15011,24 @@
     },
     {
       "album": {
+        "name": "Un a\u00f1o entero",
+        "url": "https://open.spotify.com/album/1kbgYXkoLKCo2WhXs53sLH"
+      },
+      "artists": [
+        {
+          "name": "el momento inc\u00f3modo",
+          "url": "https://open.spotify.com/artist/5aWqwamv84KqpNLOestUqh"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156142,
+      "name": "Un a\u00f1o entero",
+      "url": "https://open.spotify.com/track/5ztsyEBBUS3z0mxN1OaIzf"
+    },
+    {
+      "album": {
         "name": "Un beso y una flor",
         "url": "https://open.spotify.com/album/4Qu1tWIqp9wzL18E5xfiRx"
       },
@@ -15120,7 +15246,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 184821,
       "name": "UNA BALA",
       "url": "https://open.spotify.com/track/0eHFfmM3rN5jeEreFtl0pc"
@@ -15276,7 +15402,7 @@
       ],
       "date_added": "2026-06-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 187537,
       "name": "Ven (d\u00f3nde est\u00e1s)",
       "url": "https://open.spotify.com/track/2tCmocAp3QSuzze6uGezCi"

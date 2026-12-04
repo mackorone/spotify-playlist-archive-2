@@ -6,7 +6,7 @@
     "name": "Zack Amiton",
     "url": "https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt"
   },
-  "snapshot_id": "AAAKEagfTniT1sktU1R3C9lZciQTnXW/",
+  "snapshot_id": "AAAKGLaXd3unfzgsYunHWaBSWrFj5dmB",
   "tracks": [
     {
       "added_at": "2021-08-26 23:11:19",
@@ -13637,20 +13637,20 @@
       "url": "https://open.spotify.com/track/0geRWl6xR5TK8BsGo06sam"
     },
     {
-      "added_at": "2026-12-02 15:45:14",
+      "added_at": "2026-12-03 04:37:34",
       "album": {
-        "name": "Frog",
-        "url": "https://open.spotify.com/album/2Lw9qDuZdVCthZFcsy5hG6"
+        "name": "Hurts Like Hell",
+        "url": "https://open.spotify.com/album/21IyvAnogGM9zfJYOShEBj"
       },
       "artists": [
         {
-          "name": "Frog",
-          "url": "https://open.spotify.com/artist/3ME5MgDqwM6G3UDLmwjftA"
+          "name": "Charlotte Cornfield",
+          "url": "https://open.spotify.com/artist/59aqTTQGnvttJ4BCThaABZ"
         }
       ],
-      "duration_ms": 229866,
-      "name": "Ichabod Crane",
-      "url": "https://open.spotify.com/track/7bkI0GU7PnnN9AQyv4zSJs"
+      "duration_ms": 166480,
+      "name": "Before",
+      "url": "https://open.spotify.com/track/25Wtmfe2ynuMZRj78tOSkz"
     },
     {
       "added_at": "2026-12-02 18:27:05",
@@ -13667,6 +13667,62 @@
       "duration_ms": 216186,
       "name": "Wasted On You",
       "url": "https://open.spotify.com/track/15WJWyrI3c6aRuvbYgMcKv"
+    },
+    {
+      "added_at": "2026-12-03 18:17:58",
+      "album": {
+        "name": "Feed a Pigeon, Breed a Rat",
+        "url": "https://open.spotify.com/album/1TCCFtSBaFIPX4FIznCZpH"
+      },
+      "artists": [
+        {
+          "name": "Zach Phillips",
+          "url": "https://open.spotify.com/artist/4IMrFd3S6UGSpX6BJEYgQ3"
+        },
+        {
+          "name": "Davin Givhan",
+          "url": "https://open.spotify.com/artist/5M4uSQjMDa2j96jhgzc5rc"
+        }
+      ],
+      "duration_ms": 143306,
+      "name": "Starblind",
+      "url": "https://open.spotify.com/track/62LIwyPj6QglvdWsTfxGSG"
+    },
+    {
+      "added_at": "2026-12-03 18:18:18",
+      "album": {
+        "name": "Exit from the Ultra-World",
+        "url": "https://open.spotify.com/album/5dmzc4dkA74g3ei6w7MbDN"
+      },
+      "artists": [
+        {
+          "name": "Perfect Angels",
+          "url": "https://open.spotify.com/artist/4MhKmr86h9cgtmRisd5SE4"
+        },
+        {
+          "name": "Shoko Igarashi",
+          "url": "https://open.spotify.com/artist/0rhogygCtWJLauB3rYvQsK"
+        }
+      ],
+      "duration_ms": 142324,
+      "name": "The Moat (feat. Shoko Igarashi)",
+      "url": "https://open.spotify.com/track/4PuFAwHZLfIzlX0KiDGw7Q"
+    },
+    {
+      "added_at": "2026-12-03 18:18:34",
+      "album": {
+        "name": "Non-Bloody Martyrdom",
+        "url": "https://open.spotify.com/album/5W0aQfkHx1RWh20lyeC82R"
+      },
+      "artists": [
+        {
+          "name": "Martyr Group",
+          "url": "https://open.spotify.com/artist/23dOS1od9s4MesAPrMHhj2"
+        }
+      ],
+      "duration_ms": 139693,
+      "name": "More Than Cords",
+      "url": "https://open.spotify.com/track/2mPso14prg8dCEAKrEjFvR"
     }
   ],
   "unique_name": "Zacklog",

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-06-02",
-  "description": "Le meilleur du rap africain francophone. Photo : d\u00f8pelym",
+  "description": "Le meilleur du rap africain francophone. Photo : TRK.",
   "name": "Afro Rap",
   "tracks": [
     {
@@ -260,7 +260,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 140145,
       "name": "Abogahiss",
       "url": "https://open.spotify.com/track/0Lgp1x6woa8ypLpnzX2PPT"
@@ -822,7 +822,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 141929,
       "name": "BABI TRAP",
       "url": "https://open.spotify.com/track/4ar5dV03RJ23W87YZVl4T0"
@@ -1182,7 +1182,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 129295,
       "name": "Blue Bird",
       "url": "https://open.spotify.com/track/4iW60NNMkamRJZTOOHIs7B"
@@ -1414,7 +1414,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 131495,
       "name": "BRAND NEW",
       "url": "https://open.spotify.com/track/5qYAdm0GCganxCPKlbMlgS"
@@ -1524,6 +1524,28 @@
       "duration_ms": 189959,
       "name": "B\u00c9B\u00c9",
       "url": "https://open.spotify.com/track/4SjH4Cqa2QyX0jJpxNfJAk"
+    },
+    {
+      "album": {
+        "name": "B\u00e9b\u00e9 Lion",
+        "url": "https://open.spotify.com/album/3JsxkC5DFysabOSsYDfEfs"
+      },
+      "artists": [
+        {
+          "name": "Kaaris",
+          "url": "https://open.spotify.com/artist/1ntQKIMIgESKpKoNXVBvQg"
+        },
+        {
+          "name": "LA B7",
+          "url": "https://open.spotify.com/artist/2DDfQfbUPLpF75S7bIDuod"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192934,
+      "name": "B\u00e9b\u00e9 Lion",
+      "url": "https://open.spotify.com/track/6bCEd2aEw9S8oYFGnqlQsN"
     },
     {
       "album": {
@@ -2461,6 +2483,24 @@
     },
     {
       "album": {
+        "name": "CONTROLLA",
+        "url": "https://open.spotify.com/album/4hb0np1TwA29Dfa7vRzuiy"
+      },
+      "artists": [
+        {
+          "name": "TRK.",
+          "url": "https://open.spotify.com/artist/1n8sswL2m5gBFjC6JQF1b7"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163068,
+      "name": "CONTROLLA",
+      "url": "https://open.spotify.com/track/1b96Eh6vYij2NTjZ5nzsZe"
+    },
+    {
+      "album": {
         "name": "Couch\u00e9",
         "url": "https://open.spotify.com/album/78lbkI27HpzQfpGezdP73X"
       },
@@ -2738,6 +2778,32 @@
       "duration_ms": 160500,
       "name": "De m\u00eame",
       "url": "https://open.spotify.com/track/3XO0tNE3uSwcBCYUNbdCzP"
+    },
+    {
+      "album": {
+        "name": "Debout",
+        "url": "https://open.spotify.com/album/7iat6cyK8i6N8p2bgO1XxJ"
+      },
+      "artists": [
+        {
+          "name": "Kill B Psycatra",
+          "url": "https://open.spotify.com/artist/0TgVB8vHRFwo5uhZYFwfRH"
+        },
+        {
+          "name": "Lucasdu237",
+          "url": "https://open.spotify.com/artist/69Lfohj1CqaLTxqFVEWMcl"
+        },
+        {
+          "name": "Willy Wallas",
+          "url": "https://open.spotify.com/artist/5Y2ZxwT6skaSDBUyteBCL1"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171391,
+      "name": "Debout",
+      "url": "https://open.spotify.com/track/1qDz3gXfENP69rhKKaM8Fc"
     },
     {
       "album": {
@@ -4041,6 +4107,24 @@
     },
     {
       "album": {
+        "name": "FULL",
+        "url": "https://open.spotify.com/album/3NsS1Sj0LKrmYTx3wuESpI"
+      },
+      "artists": [
+        {
+          "name": "IB-RA",
+          "url": "https://open.spotify.com/artist/0Y1Oe1ueiQzwkunkwWT9MF"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212124,
+      "name": "FULL",
+      "url": "https://open.spotify.com/track/5Sogt2sSGbTXtjCyOkg0W8"
+    },
+    {
+      "album": {
         "name": "GAMME 2 BOSS",
         "url": "https://open.spotify.com/album/7FNEycoTOLPCJdat5EoIGs"
       },
@@ -4446,7 +4530,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 180000,
       "name": "Happiness",
       "url": "https://open.spotify.com/track/6y3eM48BvzpMCk9DaiFarx"
@@ -4948,6 +5032,24 @@
       "duration_ms": 176644,
       "name": "Kandia Camara",
       "url": "https://open.spotify.com/track/47hLXntnfGRAp2vp0yQXF1"
+    },
+    {
+      "album": {
+        "name": "Le Calme Avant L\u2019Or",
+        "url": "https://open.spotify.com/album/7zo0DSbK1FoeQv8xqFAUal"
+      },
+      "artists": [
+        {
+          "name": "KAGE",
+          "url": "https://open.spotify.com/artist/5oNgpBQyteJdewZ0emcyfb"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179070,
+      "name": "Karaba",
+      "url": "https://open.spotify.com/track/4dpyBMBMTWOEtueMpJfobt"
     },
     {
       "album": {
@@ -7933,6 +8035,24 @@
     },
     {
       "album": {
+        "name": "SCORPION",
+        "url": "https://open.spotify.com/album/64AkognjmDoysARgp6MH9J"
+      },
+      "artists": [
+        {
+          "name": "ADM",
+          "url": "https://open.spotify.com/artist/2DnoYrGL58H8RMHGWOhLWu"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178285,
+      "name": "Quitte Dedans",
+      "url": "https://open.spotify.com/track/1Ghiv0xEybediWxU7hxEBL"
+    },
+    {
+      "album": {
         "name": "DACHIBA KOUMGBA TCHAIBA : DALSHIM",
         "url": "https://open.spotify.com/album/6qtytRvjDiVRsYweV2svgi"
       },
@@ -9548,7 +9668,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 146225,
       "name": "Urban D\u00c9Cal\u00c9 #3",
       "url": "https://open.spotify.com/track/3z6L17Np1W7gtOAHaGC6uj"

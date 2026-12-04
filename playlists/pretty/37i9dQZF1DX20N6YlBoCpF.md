@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX20N6YlBoCpF.md) - [plain]
 
 > Al die nuutste Afrikaanse musiek met Tamlyn Wessels, Zoé,  Demi Lee Moore, Ruhan Du Toit, Snotkop, Justin Vega en meer!
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,127 likes - 90 songs - 4 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,132 likes - 90 songs - 4 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

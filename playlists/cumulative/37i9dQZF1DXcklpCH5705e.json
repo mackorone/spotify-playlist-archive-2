@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-06-09",
-  "description": "Hotpot & HOTPOP \u6211\u5011\u90fd\u611b\uff01\u65b0\u9bae\u6efe\u71b1\u8fa3 Mando-HOTpop track ! Cover: Eric Chou \u5468\u8208\u54f2 ",
+  "description": "Hotpot & HOTPOP \u6211\u5011\u90fd\u611b\uff01\u65b0\u9bae\u6efe\u71b1\u8fa3 Mando-HOTpop track ! Cover: \u5f90\u4f73\u7469LaLa Hsu",
   "name": "HOTPOP",
   "tracks": [
     {
@@ -1808,7 +1808,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 237831,
       "name": "\u4f60\u5f9e\u6625\u5929\u8d70\u4f86",
       "url": "https://open.spotify.com/track/5edfT0solUtpLFB1Mv1TV7"
@@ -2476,7 +2476,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 152195,
       "name": "\u53ea\u60f3\u7ad9\u5728\u4f60\u8eab\u908a",
       "url": "https://open.spotify.com/track/3tay6rt9Q5K7zlRk4lHqjo"
@@ -2772,7 +2772,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 229264,
       "name": "\u5929\u5802\u548c\u6211\u4e4b\u9593\u7684\u8ddd\u96e2\uff08\u5f71\u96c6\u300a\u7537\u516c\u9928\u300b\u63d2\u66f2\uff09",
       "url": "https://open.spotify.com/track/7fsuhPKDSuyRPTKGDVW975"
@@ -2812,6 +2812,24 @@
       "duration_ms": 262000,
       "name": "\u592a\u967d\u8207\u5730\u7403",
       "url": "https://open.spotify.com/track/0bQSWXtpau3VkNI1ZcXTQA"
+    },
+    {
+      "album": {
+        "name": "LOVE WEI BACK Vol.3",
+        "url": "https://open.spotify.com/album/6t8QOeyXPmwda3nYJfJxn9"
+      },
+      "artists": [
+        {
+          "name": "WeiBird",
+          "url": "https://open.spotify.com/artist/7y3HnWCFEvWj4KM9GFSkiX"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234460,
+      "name": "\u5931\u6200\u4e00\u842c\u6b21",
+      "url": "https://open.spotify.com/track/0kBZz5Mk6GMrw21NXnzZx4"
     },
     {
       "album": {
@@ -3032,7 +3050,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 260468,
       "name": "\u5b64\u55ae\u5fc3\u4e8b-\u97f3\u6a02\u7522\u623f(\u539f\u5531:\u85cd\u53c8\u6642)(Live)",
       "url": "https://open.spotify.com/track/2vKdD7BJ3kDE1Rqpr3ZJIN"
@@ -3220,7 +3238,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 246554,
       "name": "\u5f88\u4e45\u5f88\u4e45",
       "url": "https://open.spotify.com/track/16e5HuKQQOBxJqO2wAljfL"
@@ -5618,10 +5636,28 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 358932,
       "name": "\u8001\u5e08\u6211\u8981\u4e0a\u5395\u6240",
       "url": "https://open.spotify.com/track/0nd6mdm0teIBHMAzkzOsXa"
+    },
+    {
+      "album": {
+        "name": "\u8072\u97f3\u7684\u96b1\u55bb",
+        "url": "https://open.spotify.com/album/5LFhJfK26lPIHaHtuH7b4U"
+      },
+      "artists": [
+        {
+          "name": "LaLa Hsu",
+          "url": "https://open.spotify.com/artist/3dI4Io8XE33J2o04ZwjR0Y"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266580,
+      "name": "\u8072\u97f3\u7684\u96b1\u55bb",
+      "url": "https://open.spotify.com/track/6V3XoMrmMNyaVrJhhqIxT5"
     },
     {
       "album": {
@@ -5748,7 +5784,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 179796,
       "name": "\u8584\u8377\u7da0\u8272",
       "url": "https://open.spotify.com/track/1BspmOVjMeIDLU3kPriNcf"

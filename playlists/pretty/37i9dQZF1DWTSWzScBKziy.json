@@ -1,6 +1,6 @@
 {
   "description": "Dive into a diverse collection of recent releases from Christian and inspirational artists across all genres. Cover: Strings & Heart",
-  "num_followers": 444321,
+  "num_followers": 444316,
   "original_name": "Faith Rising",
   "owner": {
     "name": "Spotify",
@@ -399,22 +399,6 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "before the world began",
-        "url": "https://open.spotify.com/album/4AaulFfSuy79gM9oUCZ3VE"
-      },
-      "artists": [
-        {
-          "name": "Strings & Heart",
-          "url": "https://open.spotify.com/artist/5lHDypXbNmHTDoFWpSTqXd"
-        }
-      ],
-      "duration_ms": 261597,
-      "name": "before the world began",
-      "url": "https://open.spotify.com/track/3oqjKpRNlNlC7usmofeVdN"
-    },
-    {
-      "added_at": "2026-11-20 06:20:10",
-      "album": {
         "name": "Gethsemane",
         "url": "https://open.spotify.com/album/5yQd81Om5SCUBsBimL3U3N"
       },
@@ -427,22 +411,6 @@
       "duration_ms": 173350,
       "name": "Gethsemane",
       "url": "https://open.spotify.com/track/0LGXeV4PrAYhKZQeTNONeu"
-    },
-    {
-      "added_at": "2026-11-20 06:20:10",
-      "album": {
-        "name": "HOST",
-        "url": "https://open.spotify.com/album/1XrgI7xzJxwPtAubo0i2Rn"
-      },
-      "artists": [
-        {
-          "name": "Kory Miller",
-          "url": "https://open.spotify.com/artist/0QCjdltvL9ZrRhayylw97h"
-        }
-      ],
-      "duration_ms": 464733,
-      "name": "Host",
-      "url": "https://open.spotify.com/track/2W6j8N1jYns9OvVCoCFNUm"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -463,26 +431,34 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Maranatha / East Gate",
-        "url": "https://open.spotify.com/album/7jqbrkurduXbJmc1ZvLPJL"
+        "name": "HOST",
+        "url": "https://open.spotify.com/album/1XrgI7xzJxwPtAubo0i2Rn"
       },
       "artists": [
         {
-          "name": "UPPERROOM",
-          "url": "https://open.spotify.com/artist/107CG0UhUl9GJnPwF83N63"
-        },
-        {
-          "name": "Sarahbeth Smith",
-          "url": "https://open.spotify.com/artist/31aU0Wqs7rmaYaOOgfKcYi"
-        },
-        {
-          "name": "Raffi Greco",
-          "url": "https://open.spotify.com/artist/01p8kdKJ0NXFqKym7SlOza"
+          "name": "Kory Miller",
+          "url": "https://open.spotify.com/artist/0QCjdltvL9ZrRhayylw97h"
         }
       ],
-      "duration_ms": 608447,
-      "name": "Maranatha / East Gate",
-      "url": "https://open.spotify.com/track/5xMXo51jXTXh1clB4PaUoL"
+      "duration_ms": 464733,
+      "name": "Host",
+      "url": "https://open.spotify.com/track/2W6j8N1jYns9OvVCoCFNUm"
+    },
+    {
+      "added_at": "2026-11-20 06:20:10",
+      "album": {
+        "name": "before the world began",
+        "url": "https://open.spotify.com/album/4AaulFfSuy79gM9oUCZ3VE"
+      },
+      "artists": [
+        {
+          "name": "Strings & Heart",
+          "url": "https://open.spotify.com/artist/5lHDypXbNmHTDoFWpSTqXd"
+        }
+      ],
+      "duration_ms": 261597,
+      "name": "before the world began",
+      "url": "https://open.spotify.com/track/3oqjKpRNlNlC7usmofeVdN"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -507,6 +483,30 @@
       "duration_ms": 390720,
       "name": "FEAR THE LORD",
       "url": "https://open.spotify.com/track/62gmYwJoqkiToryhmf7syi"
+    },
+    {
+      "added_at": "2026-11-20 06:20:10",
+      "album": {
+        "name": "Maranatha / East Gate",
+        "url": "https://open.spotify.com/album/7jqbrkurduXbJmc1ZvLPJL"
+      },
+      "artists": [
+        {
+          "name": "UPPERROOM",
+          "url": "https://open.spotify.com/artist/107CG0UhUl9GJnPwF83N63"
+        },
+        {
+          "name": "Sarahbeth Smith",
+          "url": "https://open.spotify.com/artist/31aU0Wqs7rmaYaOOgfKcYi"
+        },
+        {
+          "name": "Raffi Greco",
+          "url": "https://open.spotify.com/artist/01p8kdKJ0NXFqKym7SlOza"
+        }
+      ],
+      "duration_ms": 608447,
+      "name": "Maranatha / East Gate",
+      "url": "https://open.spotify.com/track/5xMXo51jXTXh1clB4PaUoL"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -599,22 +599,22 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "You'll Provide",
-        "url": "https://open.spotify.com/album/00eKLraFplS4tY6zU2h60z"
+        "name": "MAD HOUSE II",
+        "url": "https://open.spotify.com/album/0rjA4PvLIVR0sFW0cxnOmk"
       },
       "artists": [
         {
-          "name": "Munn",
-          "url": "https://open.spotify.com/artist/3cKS6z9VNfN9u5ZyNiph4l"
+          "name": "Taylor Hill",
+          "url": "https://open.spotify.com/artist/5enXh7VYtH8x63M7coq9tJ"
         },
         {
-          "name": "Dylan Stiles",
-          "url": "https://open.spotify.com/artist/4qpXsbG051Mn4vXWHBcXij"
+          "name": "Lecrae",
+          "url": "https://open.spotify.com/artist/1CFCsEqKrCyvAFKOATQHiW"
         }
       ],
-      "duration_ms": 165925,
-      "name": "You'll Provide",
-      "url": "https://open.spotify.com/track/0YeOZlK1bODwKArCSHyzaK"
+      "duration_ms": 177350,
+      "name": "MAD HOUSE II",
+      "url": "https://open.spotify.com/track/4dnHhGEfdmPDIrkImja3WG"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -635,22 +635,18 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "MAD HOUSE II",
-        "url": "https://open.spotify.com/album/0rjA4PvLIVR0sFW0cxnOmk"
+        "name": "Had It All",
+        "url": "https://open.spotify.com/album/4eahcFOdr2iIdiJvF0XYPb"
       },
       "artists": [
         {
-          "name": "Taylor Hill",
-          "url": "https://open.spotify.com/artist/5enXh7VYtH8x63M7coq9tJ"
-        },
-        {
-          "name": "Lecrae",
-          "url": "https://open.spotify.com/artist/1CFCsEqKrCyvAFKOATQHiW"
+          "name": "Meyta",
+          "url": "https://open.spotify.com/artist/60cyMKkZ9lTL1KwfvzK7Mc"
         }
       ],
-      "duration_ms": 177350,
-      "name": "MAD HOUSE II",
-      "url": "https://open.spotify.com/track/4dnHhGEfdmPDIrkImja3WG"
+      "duration_ms": 253241,
+      "name": "Had It All",
+      "url": "https://open.spotify.com/track/3qkTCNRFKnXCSJuWxfuIgo"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -675,18 +671,22 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Won't Miss A Moment",
-        "url": "https://open.spotify.com/album/6kfa2x0oYe2tWEEiGW97c1"
+        "name": "You'll Provide",
+        "url": "https://open.spotify.com/album/00eKLraFplS4tY6zU2h60z"
       },
       "artists": [
         {
-          "name": "Francesca Battistelli",
-          "url": "https://open.spotify.com/artist/29ywwKkxfoH7iWwNY1UezA"
+          "name": "Munn",
+          "url": "https://open.spotify.com/artist/3cKS6z9VNfN9u5ZyNiph4l"
+        },
+        {
+          "name": "Dylan Stiles",
+          "url": "https://open.spotify.com/artist/4qpXsbG051Mn4vXWHBcXij"
         }
       ],
-      "duration_ms": 191503,
-      "name": "Won't Miss A Moment",
-      "url": "https://open.spotify.com/track/0EIDUbt5A03HtbRDpUBMgP"
+      "duration_ms": 165925,
+      "name": "You'll Provide",
+      "url": "https://open.spotify.com/track/0YeOZlK1bODwKArCSHyzaK"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -711,18 +711,18 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Had It All",
-        "url": "https://open.spotify.com/album/4eahcFOdr2iIdiJvF0XYPb"
+        "name": "Won't Miss A Moment",
+        "url": "https://open.spotify.com/album/6kfa2x0oYe2tWEEiGW97c1"
       },
       "artists": [
         {
-          "name": "Meyta",
-          "url": "https://open.spotify.com/artist/60cyMKkZ9lTL1KwfvzK7Mc"
+          "name": "Francesca Battistelli",
+          "url": "https://open.spotify.com/artist/29ywwKkxfoH7iWwNY1UezA"
         }
       ],
-      "duration_ms": 253241,
-      "name": "Had It All",
-      "url": "https://open.spotify.com/track/3qkTCNRFKnXCSJuWxfuIgo"
+      "duration_ms": 191503,
+      "name": "Won't Miss A Moment",
+      "url": "https://open.spotify.com/track/0EIDUbt5A03HtbRDpUBMgP"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -815,6 +815,26 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
+        "name": "Leaning on Jesus",
+        "url": "https://open.spotify.com/album/5KRjpZsCTV6JUTAZfHUI91"
+      },
+      "artists": [
+        {
+          "name": "Evelyn Cormier",
+          "url": "https://open.spotify.com/artist/6oOuy3kZ9Sk07JEER1C7En"
+        },
+        {
+          "name": "Jordan St. Cyr",
+          "url": "https://open.spotify.com/artist/4RbkVdTJEHZEfppvxBD6Il"
+        }
+      ],
+      "duration_ms": 220110,
+      "name": "Leaning on Jesus",
+      "url": "https://open.spotify.com/track/6uYHSa69GyZqdsqEyHLiHC"
+    },
+    {
+      "added_at": "2026-11-20 06:20:10",
+      "album": {
         "name": "Mona Lisa",
         "url": "https://open.spotify.com/album/6KN5LC3wTZgMTfyUbGfFky"
       },
@@ -827,22 +847,6 @@
       "duration_ms": 189473,
       "name": "Mona Lisa",
       "url": "https://open.spotify.com/track/3jr6a0wOCFD1sziCz2WHiM"
-    },
-    {
-      "added_at": "2026-11-20 06:20:10",
-      "album": {
-        "name": "Take It To The Throne",
-        "url": "https://open.spotify.com/album/5932JNQ1Qei0mFe1eMq28j"
-      },
-      "artists": [
-        {
-          "name": "7 Hills Worship",
-          "url": "https://open.spotify.com/artist/0SLXOHoqcGPOsH9RZETtp1"
-        }
-      ],
-      "duration_ms": 248592,
-      "name": "Take It To The Throne",
-      "url": "https://open.spotify.com/track/2A5pSLvuyoB0Z7yogdIBDw"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -867,22 +871,18 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Leaning on Jesus",
-        "url": "https://open.spotify.com/album/5KRjpZsCTV6JUTAZfHUI91"
+        "name": "Take It To The Throne",
+        "url": "https://open.spotify.com/album/5932JNQ1Qei0mFe1eMq28j"
       },
       "artists": [
         {
-          "name": "Evelyn Cormier",
-          "url": "https://open.spotify.com/artist/6oOuy3kZ9Sk07JEER1C7En"
-        },
-        {
-          "name": "Jordan St. Cyr",
-          "url": "https://open.spotify.com/artist/4RbkVdTJEHZEfppvxBD6Il"
+          "name": "7 Hills Worship",
+          "url": "https://open.spotify.com/artist/0SLXOHoqcGPOsH9RZETtp1"
         }
       ],
-      "duration_ms": 220110,
-      "name": "Leaning on Jesus",
-      "url": "https://open.spotify.com/track/6uYHSa69GyZqdsqEyHLiHC"
+      "duration_ms": 248592,
+      "name": "Take It To The Throne",
+      "url": "https://open.spotify.com/track/2A5pSLvuyoB0Z7yogdIBDw"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -983,22 +983,6 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Who's That Girl?",
-        "url": "https://open.spotify.com/album/0YpkddhRo26E3WTN3068Sm"
-      },
-      "artists": [
-        {
-          "name": "Claire Leslie",
-          "url": "https://open.spotify.com/artist/5GkuwRdmvp8r48JCPwqM7E"
-        }
-      ],
-      "duration_ms": 168386,
-      "name": "Who's That Girl?",
-      "url": "https://open.spotify.com/track/1k0ZOcukgLven36iBa9ZYv"
-    },
-    {
-      "added_at": "2026-11-20 06:20:10",
-      "album": {
         "name": "You Remain (Radio Version)",
         "url": "https://open.spotify.com/album/6RInGhVSjMBm3yOwJJlRpt"
       },
@@ -1011,6 +995,22 @@
       "duration_ms": 175374,
       "name": "You Remain - Radio Version",
       "url": "https://open.spotify.com/track/5aaGxmiGi7O69fgaXFXGok"
+    },
+    {
+      "added_at": "2026-11-20 06:20:10",
+      "album": {
+        "name": "Who's That Girl?",
+        "url": "https://open.spotify.com/album/0YpkddhRo26E3WTN3068Sm"
+      },
+      "artists": [
+        {
+          "name": "Claire Leslie",
+          "url": "https://open.spotify.com/artist/5GkuwRdmvp8r48JCPwqM7E"
+        }
+      ],
+      "duration_ms": 168386,
+      "name": "Who's That Girl?",
+      "url": "https://open.spotify.com/track/1k0ZOcukgLven36iBa9ZYv"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -1071,22 +1071,6 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Over and Over Again",
-        "url": "https://open.spotify.com/album/6axsnUzsI5IV8mqkd60tkq"
-      },
-      "artists": [
-        {
-          "name": "Bryan & Katie Torwalt",
-          "url": "https://open.spotify.com/artist/7bvAtcPT3evvSeHDyu2zBC"
-        }
-      ],
-      "duration_ms": 247814,
-      "name": "Glory To The One",
-      "url": "https://open.spotify.com/track/5Cprr24d6TPp4yCK5VvhLd"
-    },
-    {
-      "added_at": "2026-11-20 06:20:10",
-      "album": {
         "name": "FAITH OVER FAME",
         "url": "https://open.spotify.com/album/3FnKPMzKFcoISmM5LT5YsI"
       },
@@ -1099,6 +1083,22 @@
       "duration_ms": 194527,
       "name": "SUPERHERO",
       "url": "https://open.spotify.com/track/4IXKuIqYieftE5Qe8caNQp"
+    },
+    {
+      "added_at": "2026-11-20 06:20:10",
+      "album": {
+        "name": "Over and Over Again",
+        "url": "https://open.spotify.com/album/6axsnUzsI5IV8mqkd60tkq"
+      },
+      "artists": [
+        {
+          "name": "Bryan & Katie Torwalt",
+          "url": "https://open.spotify.com/artist/7bvAtcPT3evvSeHDyu2zBC"
+        }
+      ],
+      "duration_ms": 247814,
+      "name": "Glory To The One",
+      "url": "https://open.spotify.com/track/5Cprr24d6TPp4yCK5VvhLd"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -1139,18 +1139,34 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Jesus Is Walking With You",
-        "url": "https://open.spotify.com/album/6a1MiP3OCqKWxoFKaZPVSm"
+        "name": "Fast",
+        "url": "https://open.spotify.com/album/6zLW29hCIfExxihcDUX736"
       },
       "artists": [
         {
-          "name": "Amanda Nolan",
-          "url": "https://open.spotify.com/artist/1M62wAGkipCrvniBF6ZCa8"
+          "name": "Jordan Feliz",
+          "url": "https://open.spotify.com/artist/0TgNiaeQaWssaH9aWjbqnA"
         }
       ],
-      "duration_ms": 219588,
-      "name": "Jesus Is Walking With You",
-      "url": "https://open.spotify.com/track/5lvdIorv5V8WOSNj1oC9cX"
+      "duration_ms": 208272,
+      "name": "Fast",
+      "url": "https://open.spotify.com/track/20ul3aAdt2mPvPZ9t4iPKz"
+    },
+    {
+      "added_at": "2026-11-20 06:20:10",
+      "album": {
+        "name": "Forever 23 / Good God",
+        "url": "https://open.spotify.com/album/6J6j6NZc7UuphaX5Lvu1eN"
+      },
+      "artists": [
+        {
+          "name": "Jordan O'Keefe",
+          "url": "https://open.spotify.com/artist/5fCQtP3FiwsFOv84fnPV8x"
+        }
+      ],
+      "duration_ms": 177357,
+      "name": "Good God",
+      "url": "https://open.spotify.com/track/0sYKHcNn4qMJ0AR6utkQQ4"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -1175,18 +1191,18 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Fast",
-        "url": "https://open.spotify.com/album/6zLW29hCIfExxihcDUX736"
+        "name": "Jesus Is Walking With You",
+        "url": "https://open.spotify.com/album/6a1MiP3OCqKWxoFKaZPVSm"
       },
       "artists": [
         {
-          "name": "Jordan Feliz",
-          "url": "https://open.spotify.com/artist/0TgNiaeQaWssaH9aWjbqnA"
+          "name": "Amanda Nolan",
+          "url": "https://open.spotify.com/artist/1M62wAGkipCrvniBF6ZCa8"
         }
       ],
-      "duration_ms": 208272,
-      "name": "Fast",
-      "url": "https://open.spotify.com/track/20ul3aAdt2mPvPZ9t4iPKz"
+      "duration_ms": 219588,
+      "name": "Jesus Is Walking With You",
+      "url": "https://open.spotify.com/track/5lvdIorv5V8WOSNj1oC9cX"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -1203,22 +1219,6 @@
       "duration_ms": 213938,
       "name": "Hallelujah",
       "url": "https://open.spotify.com/track/2prxVbNBYsu5jj44QfqVbb"
-    },
-    {
-      "added_at": "2026-11-20 06:20:10",
-      "album": {
-        "name": "Forever 23 / Good God",
-        "url": "https://open.spotify.com/album/6J6j6NZc7UuphaX5Lvu1eN"
-      },
-      "artists": [
-        {
-          "name": "Jordan O'Keefe",
-          "url": "https://open.spotify.com/artist/5fCQtP3FiwsFOv84fnPV8x"
-        }
-      ],
-      "duration_ms": 177357,
-      "name": "Good God",
-      "url": "https://open.spotify.com/track/0sYKHcNn4qMJ0AR6utkQQ4"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -1339,22 +1339,6 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Can't Believe You're Mine",
-        "url": "https://open.spotify.com/album/4FveZSTM0gkjV7JtmrBrZn"
-      },
-      "artists": [
-        {
-          "name": "Citizens",
-          "url": "https://open.spotify.com/artist/3e7KVnSiZjsBkReSv0L6db"
-        }
-      ],
-      "duration_ms": 181975,
-      "name": "Can't Believe You're Mine",
-      "url": "https://open.spotify.com/track/2PQcxTWll5XQQJKTIRIZ3L"
-    },
-    {
-      "added_at": "2026-11-20 06:20:10",
-      "album": {
         "name": "OUT THE MUD",
         "url": "https://open.spotify.com/album/3GuKEj6rHImj9ah47iHbkO"
       },
@@ -1367,6 +1351,22 @@
       "duration_ms": 145923,
       "name": "OUT THE MUD",
       "url": "https://open.spotify.com/track/1WxqRq5g8DjzFBDf48UsuF"
+    },
+    {
+      "added_at": "2026-11-20 06:20:10",
+      "album": {
+        "name": "Can't Believe You're Mine",
+        "url": "https://open.spotify.com/album/4FveZSTM0gkjV7JtmrBrZn"
+      },
+      "artists": [
+        {
+          "name": "Citizens",
+          "url": "https://open.spotify.com/artist/3e7KVnSiZjsBkReSv0L6db"
+        }
+      ],
+      "duration_ms": 181975,
+      "name": "Can't Believe You're Mine",
+      "url": "https://open.spotify.com/track/2PQcxTWll5XQQJKTIRIZ3L"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -1407,38 +1407,18 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Take It Slow",
-        "url": "https://open.spotify.com/album/7qnXQlNoUT5mZhdX6N1R9P"
+        "name": "Days God Gave (Acoustic)",
+        "url": "https://open.spotify.com/album/6MwQAukSgn95xLJyntxWwf"
       },
       "artists": [
         {
-          "name": "Isla Vista Worship",
-          "url": "https://open.spotify.com/artist/6SPi7yJRY3SAhwhUlFFsNB"
-        },
-        {
-          "name": "Aaron Cottman",
-          "url": "https://open.spotify.com/artist/7pTOhmw9MyalrQj6vKRRw2"
+          "name": "Matt Hammitt",
+          "url": "https://open.spotify.com/artist/0o77vi5tCsW348tzvdjNPw"
         }
       ],
-      "duration_ms": 154585,
-      "name": "Take It Slow",
-      "url": "https://open.spotify.com/track/21yNrcEHo9vFSbuByDgHeg"
-    },
-    {
-      "added_at": "2026-11-20 06:20:10",
-      "album": {
-        "name": "My Forever",
-        "url": "https://open.spotify.com/album/3tTVKzLEPClBY7e4TT1RP6"
-      },
-      "artists": [
-        {
-          "name": "Sal Ly",
-          "url": "https://open.spotify.com/artist/0FozbkkgjGS40HDmqhC5WZ"
-        }
-      ],
-      "duration_ms": 249714,
-      "name": "My Forever",
-      "url": "https://open.spotify.com/track/1R8I3H65pxDY4t9ujP0huO"
+      "duration_ms": 191336,
+      "name": "Days God Gave - Acoustic",
+      "url": "https://open.spotify.com/track/4AwJLKAB1rZD0Ti4OasdMv"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -1463,6 +1443,22 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
+        "name": "My Forever",
+        "url": "https://open.spotify.com/album/3tTVKzLEPClBY7e4TT1RP6"
+      },
+      "artists": [
+        {
+          "name": "Sal Ly",
+          "url": "https://open.spotify.com/artist/0FozbkkgjGS40HDmqhC5WZ"
+        }
+      ],
+      "duration_ms": 249714,
+      "name": "My Forever",
+      "url": "https://open.spotify.com/track/1R8I3H65pxDY4t9ujP0huO"
+    },
+    {
+      "added_at": "2026-11-20 06:20:10",
+      "album": {
         "name": "Stay",
         "url": "https://open.spotify.com/album/6iPfZgFPXtZwuPtsE0LzML"
       },
@@ -1479,6 +1475,26 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
+        "name": "Take It Slow",
+        "url": "https://open.spotify.com/album/7qnXQlNoUT5mZhdX6N1R9P"
+      },
+      "artists": [
+        {
+          "name": "Isla Vista Worship",
+          "url": "https://open.spotify.com/artist/6SPi7yJRY3SAhwhUlFFsNB"
+        },
+        {
+          "name": "Aaron Cottman",
+          "url": "https://open.spotify.com/artist/7pTOhmw9MyalrQj6vKRRw2"
+        }
+      ],
+      "duration_ms": 154585,
+      "name": "Take It Slow",
+      "url": "https://open.spotify.com/track/21yNrcEHo9vFSbuByDgHeg"
+    },
+    {
+      "added_at": "2026-11-20 06:20:10",
+      "album": {
         "name": "Blessed Assurance (This Is My Story)",
         "url": "https://open.spotify.com/album/1uFHJmsfpmDsQLoojKKtcX"
       },
@@ -1491,22 +1507,6 @@
       "duration_ms": 215240,
       "name": "Blessed Assurance (This Is My Story)",
       "url": "https://open.spotify.com/track/2bPnahexzbKdl6l3mLHcFU"
-    },
-    {
-      "added_at": "2026-11-20 06:20:10",
-      "album": {
-        "name": "Days God Gave (Acoustic)",
-        "url": "https://open.spotify.com/album/6MwQAukSgn95xLJyntxWwf"
-      },
-      "artists": [
-        {
-          "name": "Matt Hammitt",
-          "url": "https://open.spotify.com/artist/0o77vi5tCsW348tzvdjNPw"
-        }
-      ],
-      "duration_ms": 191336,
-      "name": "Days God Gave - Acoustic",
-      "url": "https://open.spotify.com/track/4AwJLKAB1rZD0Ti4OasdMv"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -1531,22 +1531,22 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "My King",
-        "url": "https://open.spotify.com/album/6hN6HKKheCc6Ge9OnEZAwA"
+        "name": "SUPERNATURAL",
+        "url": "https://open.spotify.com/album/1fpUIJNTyZv4ZV0v5LRrKo"
       },
       "artists": [
         {
-          "name": "Bishop Leonard Scott",
-          "url": "https://open.spotify.com/artist/5hBHhFHuxrQ5CjjTBTRChW"
+          "name": "MARV",
+          "url": "https://open.spotify.com/artist/4jBiLv1a8QGElMKTozxv35"
         },
         {
-          "name": "Bri Babineaux",
-          "url": "https://open.spotify.com/artist/6YedxQjw8pGzw9B8owaEnF"
+          "name": "Gabby Poli",
+          "url": "https://open.spotify.com/artist/4gLuj01C8v07FzdFOkHPFq"
         }
       ],
-      "duration_ms": 271761,
-      "name": "My King",
-      "url": "https://open.spotify.com/track/6HovbmMG2sr6fOtadqtLvN"
+      "duration_ms": 181760,
+      "name": "SUPERNATURAL",
+      "url": "https://open.spotify.com/track/5doDmvxFfC4OI2Ct95FuuG"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -1567,22 +1567,22 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "SUPERNATURAL",
-        "url": "https://open.spotify.com/album/1fpUIJNTyZv4ZV0v5LRrKo"
+        "name": "My King",
+        "url": "https://open.spotify.com/album/6hN6HKKheCc6Ge9OnEZAwA"
       },
       "artists": [
         {
-          "name": "MARV",
-          "url": "https://open.spotify.com/artist/4jBiLv1a8QGElMKTozxv35"
+          "name": "Bishop Leonard Scott",
+          "url": "https://open.spotify.com/artist/5hBHhFHuxrQ5CjjTBTRChW"
         },
         {
-          "name": "Gabby Poli",
-          "url": "https://open.spotify.com/artist/4gLuj01C8v07FzdFOkHPFq"
+          "name": "Bri Babineaux",
+          "url": "https://open.spotify.com/artist/6YedxQjw8pGzw9B8owaEnF"
         }
       ],
-      "duration_ms": 181760,
-      "name": "SUPERNATURAL",
-      "url": "https://open.spotify.com/track/5doDmvxFfC4OI2Ct95FuuG"
+      "duration_ms": 271761,
+      "name": "My King",
+      "url": "https://open.spotify.com/track/6HovbmMG2sr6fOtadqtLvN"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -1607,22 +1607,6 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Hymns From A Barstool",
-        "url": "https://open.spotify.com/album/2VlZoaLtLjx8fQOLkUI9Zt"
-      },
-      "artists": [
-        {
-          "name": "Belle Frantz",
-          "url": "https://open.spotify.com/artist/7impCQSfqOMNU2WJPuoGXL"
-        }
-      ],
-      "duration_ms": 216675,
-      "name": "Hymns From a Barstool",
-      "url": "https://open.spotify.com/track/3xOb0DXCOh2JyCIZlUFgfn"
-    },
-    {
-      "added_at": "2026-11-20 06:20:10",
-      "album": {
         "name": "Man on the Middle Tree",
         "url": "https://open.spotify.com/album/28fjRupwoRacIHsX0ZmHQ8"
       },
@@ -1635,6 +1619,22 @@
       "duration_ms": 183018,
       "name": "Man on the Middle Tree",
       "url": "https://open.spotify.com/track/1A17Kfq0Y8rQa98XseKqGo"
+    },
+    {
+      "added_at": "2026-11-20 06:20:10",
+      "album": {
+        "name": "Hymns From A Barstool",
+        "url": "https://open.spotify.com/album/2VlZoaLtLjx8fQOLkUI9Zt"
+      },
+      "artists": [
+        {
+          "name": "Belle Frantz",
+          "url": "https://open.spotify.com/artist/7impCQSfqOMNU2WJPuoGXL"
+        }
+      ],
+      "duration_ms": 216675,
+      "name": "Hymns From a Barstool",
+      "url": "https://open.spotify.com/track/3xOb0DXCOh2JyCIZlUFgfn"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -1719,50 +1719,22 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Perfect Love",
-        "url": "https://open.spotify.com/album/6EphvU1Sxv8977sZz88xpW"
+        "name": "Suddenly Testimonies",
+        "url": "https://open.spotify.com/album/0wwWBtq1dR2gkLUg9UvgKe"
       },
       "artists": [
         {
-          "name": "Iveth Luna",
-          "url": "https://open.spotify.com/artist/2fiP5LcBybuvRJlE9RW8zv"
-        }
-      ],
-      "duration_ms": 212295,
-      "name": "Perfect Love",
-      "url": "https://open.spotify.com/track/1Xbd80mlOh9eCtKffcNnlR"
-    },
-    {
-      "added_at": "2026-11-20 06:20:10",
-      "album": {
-        "name": "Invite You In (Live)",
-        "url": "https://open.spotify.com/album/29K271yr3PZmOgwmVKjyXF"
-      },
-      "artists": [
+          "name": "Pastor Mike Jr.",
+          "url": "https://open.spotify.com/artist/1aNtFg4D7HdF8jOppyKpUS"
+        },
         {
-          "name": "Victory House Worship",
-          "url": "https://open.spotify.com/artist/6kzOnutG18rqaBCLzY0gwI"
+          "name": "Brother Devan",
+          "url": "https://open.spotify.com/artist/4TIlPRWMtNB76LRimT5K9M"
         }
       ],
-      "duration_ms": 500289,
-      "name": "Invite You In - Live",
-      "url": "https://open.spotify.com/track/6YUIo2LeiUVPB7j2QINS6p"
-    },
-    {
-      "added_at": "2026-11-20 06:20:10",
-      "album": {
-        "name": "Hollow of Your Hands",
-        "url": "https://open.spotify.com/album/1WxjNXWW9tcct8k9Z07GIK"
-      },
-      "artists": [
-        {
-          "name": "Moses Akoh",
-          "url": "https://open.spotify.com/artist/6mUEeS22r3xn9ksKKgENrT"
-        }
-      ],
-      "duration_ms": 277000,
-      "name": "Hollow of Your Hands",
-      "url": "https://open.spotify.com/track/0qNXioiAXhoRi5IuCBSRGN"
+      "duration_ms": 187354,
+      "name": "Suddenly (feat. Brother Devan)",
+      "url": "https://open.spotify.com/track/09zsalPplDaqvL5LjqyGAn"
     },
     {
       "added_at": "2026-11-20 06:20:10",
@@ -1783,22 +1755,50 @@
     {
       "added_at": "2026-11-20 06:20:10",
       "album": {
-        "name": "Suddenly Testimonies",
-        "url": "https://open.spotify.com/album/0wwWBtq1dR2gkLUg9UvgKe"
+        "name": "Invite You In (Live)",
+        "url": "https://open.spotify.com/album/29K271yr3PZmOgwmVKjyXF"
       },
       "artists": [
         {
-          "name": "Pastor Mike Jr.",
-          "url": "https://open.spotify.com/artist/1aNtFg4D7HdF8jOppyKpUS"
-        },
-        {
-          "name": "Brother Devan",
-          "url": "https://open.spotify.com/artist/4TIlPRWMtNB76LRimT5K9M"
+          "name": "Victory House Worship",
+          "url": "https://open.spotify.com/artist/6kzOnutG18rqaBCLzY0gwI"
         }
       ],
-      "duration_ms": 187354,
-      "name": "Suddenly (feat. Brother Devan)",
-      "url": "https://open.spotify.com/track/09zsalPplDaqvL5LjqyGAn"
+      "duration_ms": 500289,
+      "name": "Invite You In - Live",
+      "url": "https://open.spotify.com/track/6YUIo2LeiUVPB7j2QINS6p"
+    },
+    {
+      "added_at": "2026-11-20 06:20:10",
+      "album": {
+        "name": "Perfect Love",
+        "url": "https://open.spotify.com/album/6EphvU1Sxv8977sZz88xpW"
+      },
+      "artists": [
+        {
+          "name": "Iveth Luna",
+          "url": "https://open.spotify.com/artist/2fiP5LcBybuvRJlE9RW8zv"
+        }
+      ],
+      "duration_ms": 212295,
+      "name": "Perfect Love",
+      "url": "https://open.spotify.com/track/1Xbd80mlOh9eCtKffcNnlR"
+    },
+    {
+      "added_at": "2026-11-20 06:20:10",
+      "album": {
+        "name": "Hollow of Your Hands",
+        "url": "https://open.spotify.com/album/1WxjNXWW9tcct8k9Z07GIK"
+      },
+      "artists": [
+        {
+          "name": "Moses Akoh",
+          "url": "https://open.spotify.com/artist/6mUEeS22r3xn9ksKKgENrT"
+        }
+      ],
+      "duration_ms": 277000,
+      "name": "Hollow of Your Hands",
+      "url": "https://open.spotify.com/track/0qNXioiAXhoRi5IuCBSRGN"
     },
     {
       "added_at": "2026-11-20 06:20:10",

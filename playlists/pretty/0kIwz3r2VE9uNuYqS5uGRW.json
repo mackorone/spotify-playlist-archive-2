@@ -1,13 +1,29 @@
 {
   "description": "",
-  "num_followers": 523,
+  "num_followers": 522,
   "original_name": "u pwetty",
   "owner": {
     "name": "CerVon Campbell",
     "url": "https://open.spotify.com/user/1275620579"
   },
-  "snapshot_id": "AAAWRAYe6qM7LJzzTuL8ttnjXliv/th4",
+  "snapshot_id": "AAAWStEP3lieDVJNlhdjoBlrXUQxFADQ",
   "tracks": [
+    {
+      "added_at": "2026-12-03 19:48:25",
+      "album": {
+        "name": "Fearless",
+        "url": "https://open.spotify.com/album/2dqn5yOQWdyGwOpOIi9O4x"
+      },
+      "artists": [
+        {
+          "name": "Taylor Swift",
+          "url": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
+        }
+      ],
+      "duration_ms": 235266,
+      "name": "Love Story",
+      "url": "https://open.spotify.com/track/1vrd6UOGamcKNGnSHJQlSt"
+    },
     {
       "added_at": "2025-03-12 13:37:59",
       "album": {
@@ -5423,6 +5439,82 @@
       "duration_ms": 361786,
       "name": "The Golden West",
       "url": "https://open.spotify.com/track/3aRUelYfSHAu7ajSUMFcOV"
+    },
+    {
+      "added_at": "2026-12-03 19:02:20",
+      "album": {
+        "name": "Rush",
+        "url": "https://open.spotify.com/album/7ebWM0t73rVrgOpS1Cazs0"
+      },
+      "artists": [
+        {
+          "name": "Rafael Dies",
+          "url": "https://open.spotify.com/artist/4td046m3qUPVqi53lzbw3N"
+        }
+      ],
+      "duration_ms": 94138,
+      "name": "loser",
+      "url": "https://open.spotify.com/track/6N4F8vM1pFsP3CD9kIQGBU"
+    },
+    {
+      "added_at": "2026-12-03 19:02:27",
+      "album": {
+        "name": "Dancing Shadows",
+        "url": "https://open.spotify.com/album/7mA6S1Pjn34Dm4YlyCGV3Q"
+      },
+      "artists": [
+        {
+          "name": "Kaspar Bakken",
+          "url": "https://open.spotify.com/artist/73aB9IUwHBom7J4GdONOky"
+        },
+        {
+          "name": "Bjun",
+          "url": "https://open.spotify.com/artist/0iR66PzQEU9JFsnGycCwze"
+        }
+      ],
+      "duration_ms": 175312,
+      "name": "Dancing Shadows",
+      "url": "https://open.spotify.com/track/4PBjW6rOC7YpMLNg0ghfXS"
+    },
+    {
+      "added_at": "2026-12-03 20:36:22",
+      "album": {
+        "name": "Good Feeling",
+        "url": "https://open.spotify.com/album/2bWNDUFJZwdBLOsVT1LXnJ"
+      },
+      "artists": [
+        {
+          "name": "Nicole Gi",
+          "url": "https://open.spotify.com/artist/0tgBoKNlruzIxaE0CwNhhr"
+        },
+        {
+          "name": "Thundason",
+          "url": "https://open.spotify.com/artist/2rI1l3PrvcjkXU4JbwTTp8"
+        },
+        {
+          "name": "1depth",
+          "url": "https://open.spotify.com/artist/6WCG6NUWO7AegpQN8asWwq"
+        }
+      ],
+      "duration_ms": 131428,
+      "name": "Good Feeling",
+      "url": "https://open.spotify.com/track/6N2xNs1V1jU2j1K2stuDiW"
+    },
+    {
+      "added_at": "2026-12-03 22:12:52",
+      "album": {
+        "name": "Ghosts",
+        "url": "https://open.spotify.com/album/7DPBuhmGxIiKsMzuwAIxiS"
+      },
+      "artists": [
+        {
+          "name": "This Broken Beat",
+          "url": "https://open.spotify.com/artist/7z9BL0k0dDNBP86OLwXVUr"
+        }
+      ],
+      "duration_ms": 272021,
+      "name": "Ghosts",
+      "url": "https://open.spotify.com/track/3GS6UX0jdS8CvfI8lJ1Puq"
     }
   ],
   "unique_name": "u pwetty",

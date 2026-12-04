@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-03-22",
-  "description": "The best new AUS & NZ Rap. Cover: Miles Nautu",
+  "description": "The best new AUS & NZ Rap. Cover: Yung Milla",
   "name": "Local Hype",
   "tracks": [
     {
@@ -2604,7 +2604,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 163497,
       "name": "Banks Open",
       "url": "https://open.spotify.com/track/71JmH8maSAXmBZ2eC4nitm"
@@ -5540,6 +5540,36 @@
       "duration_ms": 121882,
       "name": "change",
       "url": "https://open.spotify.com/track/4XjgLzuduKAlFwE301P7Ac"
+    },
+    {
+      "album": {
+        "name": "CHANGES",
+        "url": "https://open.spotify.com/album/3SMd6xgobBk3ntyUeAB0OH"
+      },
+      "artists": [
+        {
+          "name": "Coin Banks",
+          "url": "https://open.spotify.com/artist/5T3g6A8mQin4ISKlPwBdIJ"
+        },
+        {
+          "name": "DJ Mitsu The Beats",
+          "url": "https://open.spotify.com/artist/4F8O7axjzw3z0xVPRG8JFS"
+        },
+        {
+          "name": "Thomas Atom",
+          "url": "https://open.spotify.com/artist/684xIHMh47MERmdpOAOea3"
+        },
+        {
+          "name": "Long Nguyen",
+          "url": "https://open.spotify.com/artist/40yEnvXTmrQepAmC9OOtmd"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199682,
+      "name": "CHANGES",
+      "url": "https://open.spotify.com/track/5lVTbC1MQmXK2hmncFKrbv"
     },
     {
       "album": {
@@ -9212,7 +9242,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 128991,
       "name": "evil again",
       "url": "https://open.spotify.com/track/31vBLMjRL0zLgsQzse3tmJ"
@@ -9256,7 +9286,7 @@
       ],
       "date_added": "2026-06-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 179565,
       "name": "Exclusive",
       "url": "https://open.spotify.com/track/0uucUWlkXK5XxwNhc3ZHvG"
@@ -10958,7 +10988,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 240000,
       "name": "FREQUENCY",
       "url": "https://open.spotify.com/track/3pV3EpwBaTsiBHnujMU7Iy"
@@ -14713,6 +14743,24 @@
     },
     {
       "album": {
+        "name": "I'm good",
+        "url": "https://open.spotify.com/album/7wTc76Ng0Nasoh3FR2uKuf"
+      },
+      "artists": [
+        {
+          "name": "Sumi.",
+          "url": "https://open.spotify.com/artist/4dVQLVQD7MpsgCaD9U8BTk"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128000,
+      "name": "I'm good",
+      "url": "https://open.spotify.com/track/3j6zsvZgaO3sp0imh6GmBB"
+    },
+    {
+      "album": {
         "name": "SPRING",
         "url": "https://open.spotify.com/album/7daufRMnOOB2v2CP1ev9cN"
       },
@@ -14790,6 +14838,24 @@
       "duration_ms": 165350,
       "name": "I'm So Lit",
       "url": "https://open.spotify.com/track/0Xs0D1qBJiszN4T77xe4y8"
+    },
+    {
+      "album": {
+        "name": "I.S.P.",
+        "url": "https://open.spotify.com/album/1lJEb5S1u6vNJRb6Y9BeBI"
+      },
+      "artists": [
+        {
+          "name": "The 046",
+          "url": "https://open.spotify.com/artist/0rJUZobNG4r8bsot6DiF8g"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166170,
+      "name": "I.S.P.",
+      "url": "https://open.spotify.com/track/2hLuFYtWoZXP266YPb0wqu"
     },
     {
       "album": {
@@ -16308,6 +16374,32 @@
       "duration_ms": 178578,
       "name": "Lalaland",
       "url": "https://open.spotify.com/track/7fJhooeTwsnUs3XBMXfQ8w"
+    },
+    {
+      "album": {
+        "name": "Lame",
+        "url": "https://open.spotify.com/album/5GE5DcfmotleTv5I6aOPrB"
+      },
+      "artists": [
+        {
+          "name": "Scan00",
+          "url": "https://open.spotify.com/artist/6FEBSjvekMMIvlTjreV3rd"
+        },
+        {
+          "name": ".cutspace",
+          "url": "https://open.spotify.com/artist/2m4VJTsvqmF14oRsPaBm3E"
+        },
+        {
+          "name": "chinapoet",
+          "url": "https://open.spotify.com/artist/0sGxcnS5CqaIqPohP9Cgy7"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146346,
+      "name": "Lame",
+      "url": "https://open.spotify.com/track/7zkY9GC51vDx4b2pLEIQzu"
     },
     {
       "album": {
@@ -18008,7 +18100,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 127058,
       "name": "Louie V",
       "url": "https://open.spotify.com/track/4bWPw0TEHHWsd1OwaIbvg3"
@@ -24156,7 +24248,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 122372,
       "name": "PRIVATE LIFE",
       "url": "https://open.spotify.com/track/6JMHk8TQL2ONvoSpreLlp2"
@@ -24468,6 +24560,28 @@
       "duration_ms": 142262,
       "name": "PULL'D UP (11PM)",
       "url": "https://open.spotify.com/track/7BqPLWIlvzDBbXAYjIWVWF"
+    },
+    {
+      "album": {
+        "name": "punch drunk love",
+        "url": "https://open.spotify.com/album/54vc2qtC1HyrnZ7kpDUx63"
+      },
+      "artists": [
+        {
+          "name": "redhead",
+          "url": "https://open.spotify.com/artist/4ydcBYfaWaPzvGVA3OcyY5"
+        },
+        {
+          "name": "Yibby",
+          "url": "https://open.spotify.com/artist/5C6BguP2BiutcDIJqx35qT"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206571,
+      "name": "punch drunk love",
+      "url": "https://open.spotify.com/track/6i3xar4oEfBPgmTS8GYaoG"
     },
     {
       "album": {
@@ -24944,7 +25058,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 148000,
       "name": "REAL",
       "url": "https://open.spotify.com/track/3Xt76AnPYy9cwwx6tdXMPz"
@@ -28536,10 +28650,28 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 204243,
       "name": "Stay Blessed",
       "url": "https://open.spotify.com/track/6I5C9Kp5Zhx2Zqpcjxk1VO"
+    },
+    {
+      "album": {
+        "name": "CHOSEN",
+        "url": "https://open.spotify.com/album/0F7XC7velBXJMKepjOrlDe"
+      },
+      "artists": [
+        {
+          "name": "Name UL",
+          "url": "https://open.spotify.com/artist/4FJ0TYqGMHOXE9nIcZLAHv"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199148,
+      "name": "Stay By The Phone",
+      "url": "https://open.spotify.com/track/63aG0X0Y0ZPKanvNSypGO0"
     },
     {
       "album": {
@@ -31767,6 +31899,24 @@
     },
     {
       "album": {
+        "name": "TALANOA FROM THE CULDESAC",
+        "url": "https://open.spotify.com/album/4WRymKLhcDkHl1HfHEHb2w"
+      },
+      "artists": [
+        {
+          "name": "TANIELA",
+          "url": "https://open.spotify.com/artist/7EonSQbTffX4sXIG8m7isu"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154934,
+      "name": "TUPENU",
+      "url": "https://open.spotify.com/track/0EhUI0dqaWqyLs67Hk05IQ"
+    },
+    {
+      "album": {
         "name": "TURAK",
         "url": "https://open.spotify.com/album/2fsM1FlnZ5BkVXuWMsrIvT"
       },
@@ -34656,6 +34806,28 @@
       "duration_ms": 195500,
       "name": "WTF - Remix",
       "url": "https://open.spotify.com/track/6F9obVSOtG6Ncpt958idIj"
+    },
+    {
+      "album": {
+        "name": "WWALLACE",
+        "url": "https://open.spotify.com/album/0WIzHWbSJMCTcgqCzyvnU0"
+      },
+      "artists": [
+        {
+          "name": "MALI JO$E",
+          "url": "https://open.spotify.com/artist/2dW8glpVWvAL8tODw7sxy4"
+        },
+        {
+          "name": "REMI",
+          "url": "https://open.spotify.com/artist/5t69dnux4K2vcJO4VjS39q"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165461,
+      "name": "WWALLACE",
+      "url": "https://open.spotify.com/track/64pRH4iGNbQAozYzGbBWGC"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-29",
-  "description": "\ud83c\udf6f\ud83c\udf6f\ud83c\udf6f\nPhoto : Gol.d x Lestin",
+  "description": "\ud83c\udf6f\ud83c\udf6f\ud83c\udf6f\nPhoto : Ocevne",
   "name": "le miel",
   "tracks": [
     {
@@ -966,7 +966,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 185280,
       "name": "BAD X3",
       "url": "https://open.spotify.com/track/6uptbeAQr2tohxkbLUlLj3"
@@ -2475,6 +2475,24 @@
     },
     {
       "album": {
+        "name": "Dans le noir, je sais",
+        "url": "https://open.spotify.com/album/3ipt5Y76Tt5iBefGGlVpWm"
+      },
+      "artists": [
+        {
+          "name": "Kady",
+          "url": "https://open.spotify.com/artist/4LQsz27cvpkFZ00qTtC1Lz"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "Dans le noir, je sais",
+      "url": "https://open.spotify.com/track/7rkn3wHB7yVdOY4EUsEw2T"
+    },
+    {
+      "album": {
         "name": "Dans son tel",
         "url": "https://open.spotify.com/album/3Ua1IfFgIPVlD9aiNGD2AG"
       },
@@ -2732,7 +2750,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 170000,
       "name": "DIFF\u00c9RENT",
       "url": "https://open.spotify.com/track/07bWqH57VKXxT6jbLzalCs"
@@ -3990,7 +4008,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 171707,
       "name": "Flemme",
       "url": "https://open.spotify.com/track/4WZK3AZ4k32AiQWPhvFfwS"
@@ -5331,6 +5349,36 @@
     },
     {
       "album": {
+        "name": "ronnie & ses ami.es, vol. 1",
+        "url": "https://open.spotify.com/album/6WJxxF7DxpGGKQEfO4nxG5"
+      },
+      "artists": [
+        {
+          "name": "ronnie janaae",
+          "url": "https://open.spotify.com/artist/241kdsyQmEvvKMOdhjM8A1"
+        },
+        {
+          "name": "Keziah",
+          "url": "https://open.spotify.com/artist/4cb2ZxZGOmiYmGUfPfWd8q"
+        },
+        {
+          "name": "IZAYA",
+          "url": "https://open.spotify.com/artist/5vmFxyYQhaSH4DgBzuc6dg"
+        },
+        {
+          "name": "MAYRA",
+          "url": "https://open.spotify.com/artist/1ki2sUB0sOdK0HlAwQ7Mk5"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211612,
+      "name": "j'attends",
+      "url": "https://open.spotify.com/track/5svB1ocHRY1LIwnRXKKh5q"
+    },
+    {
+      "album": {
         "name": "J'avais pr\u00e9venu",
         "url": "https://open.spotify.com/album/1wRvC3m4OPlSH8cDhpSo35"
       },
@@ -5472,6 +5520,24 @@
       "duration_ms": 178624,
       "name": "JALOUX*",
       "url": "https://open.spotify.com/track/4KbrtSLhDm4KeOsw2lAmaw"
+    },
+    {
+      "album": {
+        "name": "Jamais dit - Music Monday",
+        "url": "https://open.spotify.com/album/33AYJKH0KTW2BfEqjMJV1H"
+      },
+      "artists": [
+        {
+          "name": "Ocevne",
+          "url": "https://open.spotify.com/artist/0K4D8NX2d2sMQlvWcfLhSL"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192805,
+      "name": "Jamais dit",
+      "url": "https://open.spotify.com/track/3o1OWsQ1DB2hTMgSF5P8Vx"
     },
     {
       "album": {
@@ -5944,7 +6010,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 240525,
       "name": "L'autre banc - live version",
       "url": "https://open.spotify.com/track/5gE7obTHQ4koCMk6naXYnO"
@@ -7498,7 +7564,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 171891,
       "name": "meilleur",
       "url": "https://open.spotify.com/track/7bK6Ss2JFy1dETsTRdwbli"
@@ -9094,7 +9160,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-03",
       "duration_ms": 194437,
       "name": "PERIPETIES",
       "url": "https://open.spotify.com/track/4bLBmjjfDTrIdXRPwXNPVy"
@@ -10783,6 +10849,24 @@
     },
     {
       "album": {
+        "name": "SANS ATTENDRE",
+        "url": "https://open.spotify.com/album/7dwPtvvsuiP4BNGKt7M9RQ"
+      },
+      "artists": [
+        {
+          "name": "Ivoraa",
+          "url": "https://open.spotify.com/artist/1WE1Bc72k8ADNCiNB2xOuN"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171176,
+      "name": "SE CHOISIR",
+      "url": "https://open.spotify.com/track/4rwZ9yeB1c152Zfv4hyCUh"
+    },
+    {
+      "album": {
         "name": "Sentiments mentent",
         "url": "https://open.spotify.com/album/6VgblRYgItu2DXd3b8CU1X"
       },
@@ -11575,6 +11659,24 @@
     },
     {
       "album": {
+        "name": "S\u00c9 OU",
+        "url": "https://open.spotify.com/album/1spHuUCQxsXzZRFV6hS0Ep"
+      },
+      "artists": [
+        {
+          "name": "K\u00e9naelle",
+          "url": "https://open.spotify.com/artist/3by3Xd0fEJ9n81IJeeVab7"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207786,
+      "name": "S\u00c9 OU",
+      "url": "https://open.spotify.com/track/3BwqjkgnLAHE6cd6nFTFbq"
+    },
+    {
+      "album": {
         "name": "Saison 00",
         "url": "https://open.spotify.com/album/0MdN6wfUWZtMFXV0ESjYuf"
       },
@@ -11832,6 +11934,24 @@
       "duration_ms": 111226,
       "name": "TOMBER",
       "url": "https://open.spotify.com/track/2dd9zGIh8vPvki0zVaNkaV"
+    },
+    {
+      "album": {
+        "name": "Tomber love.",
+        "url": "https://open.spotify.com/album/4Pso2LbliS8ytr5bb9c0OT"
+      },
+      "artists": [
+        {
+          "name": "Ninha",
+          "url": "https://open.spotify.com/artist/5Kgu7ezxEReIInR1o0PVy2"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134545,
+      "name": "Tomber love.",
+      "url": "https://open.spotify.com/track/72VolZA0pMIf7Va62opU1H"
     },
     {
       "album": {

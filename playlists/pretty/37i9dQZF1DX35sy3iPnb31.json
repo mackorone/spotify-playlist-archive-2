@@ -1,6 +1,6 @@
 {
   "description": "The best Canadian songs of the year, handpicked by Spotify Canada editors. Cover: Angine de Poitrine",
-  "num_followers": 3072,
+  "num_followers": 3177,
   "original_name": "Editors' Picks: Best Canadian Songs of 2026",
   "owner": {
     "name": "Spotify",
@@ -339,18 +339,18 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "\u7231",
-        "url": "https://open.spotify.com/album/2Y8q8UKpgrmPGV8mFchvIj"
+        "name": "The Neighborhood",
+        "url": "https://open.spotify.com/album/2czw39c3tnWgHqTh5IXRiA"
       },
       "artists": [
         {
-          "name": "Grimes",
-          "url": "https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab"
+          "name": "Scott Helman",
+          "url": "https://open.spotify.com/artist/2LgklPXmvWVOQfzPVkuChg"
         }
       ],
-      "duration_ms": 197373,
-      "name": "KILLING GOD WITH COMPUTERS",
-      "url": "https://open.spotify.com/track/45wasIhGDIplDfMXXAaiEJ"
+      "duration_ms": 235784,
+      "name": "The Neighborhood",
+      "url": "https://open.spotify.com/track/6Qp9lGCDdiASYObxtvyhC6"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -387,18 +387,18 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "The Neighborhood",
-        "url": "https://open.spotify.com/album/2czw39c3tnWgHqTh5IXRiA"
+        "name": "\u7231",
+        "url": "https://open.spotify.com/album/2Y8q8UKpgrmPGV8mFchvIj"
       },
       "artists": [
         {
-          "name": "Scott Helman",
-          "url": "https://open.spotify.com/artist/2LgklPXmvWVOQfzPVkuChg"
+          "name": "Grimes",
+          "url": "https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab"
         }
       ],
-      "duration_ms": 235784,
-      "name": "The Neighborhood",
-      "url": "https://open.spotify.com/track/6Qp9lGCDdiASYObxtvyhC6"
+      "duration_ms": 197373,
+      "name": "KILLING GOD WITH COMPUTERS",
+      "url": "https://open.spotify.com/track/45wasIhGDIplDfMXXAaiEJ"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -511,22 +511,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Sleeping Lion",
-        "url": "https://open.spotify.com/album/1uDux5bGlSh9JUxMkQ05dE"
-      },
-      "artists": [
-        {
-          "name": "Lennon Stella",
-          "url": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot"
-        }
-      ],
-      "duration_ms": 202086,
-      "name": "Smartest Person in the Room",
-      "url": "https://open.spotify.com/track/6VDE9z9Ld25UhlC9SXnbRX"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "GET A GRIP",
         "url": "https://open.spotify.com/album/21WtvLOkmyhyTcFAOTfwW8"
       },
@@ -555,6 +539,22 @@
       "duration_ms": 266103,
       "name": "HOW TO BE A LOVER",
       "url": "https://open.spotify.com/track/1xbP92TbLVfUlS2BtkTidi"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Sleeping Lion",
+        "url": "https://open.spotify.com/album/1uDux5bGlSh9JUxMkQ05dE"
+      },
+      "artists": [
+        {
+          "name": "Lennon Stella",
+          "url": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot"
+        }
+      ],
+      "duration_ms": 202086,
+      "name": "Smartest Person in the Room",
+      "url": "https://open.spotify.com/track/6VDE9z9Ld25UhlC9SXnbRX"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -611,22 +611,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "\"forever\"",
-        "url": "https://open.spotify.com/album/03GwlzAfUKRGtr1jI8mSVK"
-      },
-      "artists": [
-        {
-          "name": "Alicia Moffet",
-          "url": "https://open.spotify.com/artist/5ph9A8j6xyDlLNZTqYgNV1"
-        }
-      ],
-      "duration_ms": 210263,
-      "name": "\"forever\"",
-      "url": "https://open.spotify.com/track/4gjGFK3zf2I3Rq6topLZQW"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "we fly for the ones we love",
         "url": "https://open.spotify.com/album/3jl8hPTGLX9Jc5dYfGeLa2"
       },
@@ -643,18 +627,18 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Mademoiselle",
-        "url": "https://open.spotify.com/album/5OCHnxfcb5Rgi3SmDsZJEJ"
+        "name": "\"forever\"",
+        "url": "https://open.spotify.com/album/03GwlzAfUKRGtr1jI8mSVK"
       },
       "artists": [
         {
-          "name": "Fredz",
-          "url": "https://open.spotify.com/artist/6vclJnUiJ9D7IW0OP54MFT"
+          "name": "Alicia Moffet",
+          "url": "https://open.spotify.com/artist/5ph9A8j6xyDlLNZTqYgNV1"
         }
       ],
-      "duration_ms": 197435,
-      "name": "Mademoiselle",
-      "url": "https://open.spotify.com/track/6l6bh1BetpFBtKZRhNIN2v"
+      "duration_ms": 210263,
+      "name": "\"forever\"",
+      "url": "https://open.spotify.com/track/4gjGFK3zf2I3Rq6topLZQW"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -675,6 +659,22 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
+        "name": "Mademoiselle",
+        "url": "https://open.spotify.com/album/5OCHnxfcb5Rgi3SmDsZJEJ"
+      },
+      "artists": [
+        {
+          "name": "Fredz",
+          "url": "https://open.spotify.com/artist/6vclJnUiJ9D7IW0OP54MFT"
+        }
+      ],
+      "duration_ms": 197435,
+      "name": "Mademoiselle",
+      "url": "https://open.spotify.com/track/6l6bh1BetpFBtKZRhNIN2v"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
         "name": "QWERTY III",
         "url": "https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY"
       },
@@ -691,22 +691,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Serial Kisser",
-        "url": "https://open.spotify.com/album/33QYD1uYMCpsPMKllkvGZ6"
-      },
-      "artists": [
-        {
-          "name": "Devon Cole",
-          "url": "https://open.spotify.com/artist/1VFt2HpmFG8Ufq6SDCoZe4"
-        }
-      ],
-      "duration_ms": 166407,
-      "name": "Serial Kisser",
-      "url": "https://open.spotify.com/track/0XSj08H0vgkV8MFZiaL2D5"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Lovesweet",
         "url": "https://open.spotify.com/album/6N28jc2uCBf2mswIramLRa"
       },
@@ -719,6 +703,22 @@
       "duration_ms": 145710,
       "name": "tonight",
       "url": "https://open.spotify.com/track/475GGAi2O9yqMvQ5VJwvDi"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Serial Kisser",
+        "url": "https://open.spotify.com/album/33QYD1uYMCpsPMKllkvGZ6"
+      },
+      "artists": [
+        {
+          "name": "Devon Cole",
+          "url": "https://open.spotify.com/artist/1VFt2HpmFG8Ufq6SDCoZe4"
+        }
+      ],
+      "duration_ms": 166407,
+      "name": "Serial Kisser",
+      "url": "https://open.spotify.com/track/0XSj08H0vgkV8MFZiaL2D5"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -975,22 +975,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Two Roads",
-        "url": "https://open.spotify.com/album/0Vc48CANIrBcl0VBDy1TTX"
-      },
-      "artists": [
-        {
-          "name": "Majid Jordan",
-          "url": "https://open.spotify.com/artist/4HzKw8XcD0piJmDrrPRCYk"
-        }
-      ],
-      "duration_ms": 240000,
-      "name": "Two Roads",
-      "url": "https://open.spotify.com/track/4lckDin71amXXS9UdhLFMu"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "FromTheMud. (Northside Edition)",
         "url": "https://open.spotify.com/album/6KBOS8WbwmKkDq6tiI7ykq"
       },
@@ -1027,6 +1011,22 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
+        "name": "Two Roads",
+        "url": "https://open.spotify.com/album/0Vc48CANIrBcl0VBDy1TTX"
+      },
+      "artists": [
+        {
+          "name": "Majid Jordan",
+          "url": "https://open.spotify.com/artist/4HzKw8XcD0piJmDrrPRCYk"
+        }
+      ],
+      "duration_ms": 240000,
+      "name": "Two Roads",
+      "url": "https://open.spotify.com/track/4lckDin71amXXS9UdhLFMu"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
         "name": "the afterparty",
         "url": "https://open.spotify.com/album/3pLr1vkqIbe2SXdWEhpiaN"
       },
@@ -1039,6 +1039,22 @@
       "duration_ms": 171219,
       "name": "losing",
       "url": "https://open.spotify.com/track/68HOXJC0DollthoJOWk73S"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Steady",
+        "url": "https://open.spotify.com/album/2baQtWqbXN5xXxUHJ0GwaV"
+      },
+      "artists": [
+        {
+          "name": "Shaina Hayes",
+          "url": "https://open.spotify.com/artist/07BSJfATf49EmPNOzM01cZ"
+        }
+      ],
+      "duration_ms": 252033,
+      "name": "Steady",
+      "url": "https://open.spotify.com/track/42Ux4Cb5iR6prDveFvLNv9"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1079,22 +1095,6 @@
       "duration_ms": 204504,
       "name": "The 4",
       "url": "https://open.spotify.com/track/5qdJdovmMW639cxGDXs9X9"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
-        "name": "Steady",
-        "url": "https://open.spotify.com/album/2baQtWqbXN5xXxUHJ0GwaV"
-      },
-      "artists": [
-        {
-          "name": "Shaina Hayes",
-          "url": "https://open.spotify.com/artist/07BSJfATf49EmPNOzM01cZ"
-        }
-      ],
-      "duration_ms": 252033,
-      "name": "Steady",
-      "url": "https://open.spotify.com/track/42Ux4Cb5iR6prDveFvLNv9"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1195,22 +1195,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Le X du Y",
-        "url": "https://open.spotify.com/album/1MOJ3yoBkhKu4avZl3jc04"
-      },
-      "artists": [
-        {
-          "name": "Thierry Larose",
-          "url": "https://open.spotify.com/artist/3yg2vJlvkadhe8wLeLlzxt"
-        }
-      ],
-      "duration_ms": 229466,
-      "name": "Si j'avais un clou",
-      "url": "https://open.spotify.com/track/3qxoAuUcgSN5V1TfftMLUg"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "you made me / skin on linen",
         "url": "https://open.spotify.com/album/6PYUJiPj48Mgg9IWKk84pK"
       },
@@ -1223,6 +1207,22 @@
       "duration_ms": 116783,
       "name": "time loop at hot slit",
       "url": "https://open.spotify.com/track/6yjpSlde3xhOKY7HantvGG"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Le X du Y",
+        "url": "https://open.spotify.com/album/1MOJ3yoBkhKu4avZl3jc04"
+      },
+      "artists": [
+        {
+          "name": "Thierry Larose",
+          "url": "https://open.spotify.com/artist/3yg2vJlvkadhe8wLeLlzxt"
+        }
+      ],
+      "duration_ms": 229466,
+      "name": "Si j'avais un clou",
+      "url": "https://open.spotify.com/track/3qxoAuUcgSN5V1TfftMLUg"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1263,22 +1263,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "aries baby",
-        "url": "https://open.spotify.com/album/4vS61q0dNLJXi72MhlgU54"
-      },
-      "artists": [
-        {
-          "name": "Ami Cheon",
-          "url": "https://open.spotify.com/artist/4fIRV4mZdzChf9duFt1KCb"
-        }
-      ],
-      "duration_ms": 152014,
-      "name": "aries baby",
-      "url": "https://open.spotify.com/track/2nHotWvTAWEpSYzv7s0Bk9"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "A Sign In The Weather",
         "url": "https://open.spotify.com/album/17nzheejzWjrbPH3DjOcmz"
       },
@@ -1295,18 +1279,34 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "redstar",
-        "url": "https://open.spotify.com/album/0Urk10HzyKwZz3ziPj3dlf"
+        "name": "Lady In the GPS (Acoustic Version)",
+        "url": "https://open.spotify.com/album/6m1LLKSiYYtZy3eunoctBR"
       },
       "artists": [
         {
-          "name": "Hockitay",
-          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
+          "name": "Dominique Way",
+          "url": "https://open.spotify.com/artist/5kROZ1F7ExRZyFnHvKdlJ7"
         }
       ],
-      "duration_ms": 220893,
-      "name": "over/over",
-      "url": "https://open.spotify.com/track/4tFHTGEQqHCAfqN1HtP8kq"
+      "duration_ms": 161506,
+      "name": "Lady In the GPS",
+      "url": "https://open.spotify.com/track/1eoLjrSg1XOv3ghUEwNUgN"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "aries baby",
+        "url": "https://open.spotify.com/album/4vS61q0dNLJXi72MhlgU54"
+      },
+      "artists": [
+        {
+          "name": "Ami Cheon",
+          "url": "https://open.spotify.com/artist/4fIRV4mZdzChf9duFt1KCb"
+        }
+      ],
+      "duration_ms": 152014,
+      "name": "aries baby",
+      "url": "https://open.spotify.com/track/2nHotWvTAWEpSYzv7s0Bk9"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1327,6 +1327,22 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
+        "name": "redstar",
+        "url": "https://open.spotify.com/album/0Urk10HzyKwZz3ziPj3dlf"
+      },
+      "artists": [
+        {
+          "name": "Hockitay",
+          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
+        }
+      ],
+      "duration_ms": 220893,
+      "name": "over/over",
+      "url": "https://open.spotify.com/track/4tFHTGEQqHCAfqN1HtP8kq"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
         "name": "transmutations",
         "url": "https://open.spotify.com/album/3Fig23wl4QG9f6mXGlSWmi"
       },
@@ -1339,22 +1355,6 @@
       "duration_ms": 205000,
       "name": "lemonlime",
       "url": "https://open.spotify.com/track/1gJOHaHQj1FBNLkKMNgOEi"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
-        "name": "Lady In the GPS (Acoustic Version)",
-        "url": "https://open.spotify.com/album/6m1LLKSiYYtZy3eunoctBR"
-      },
-      "artists": [
-        {
-          "name": "Dominique Way",
-          "url": "https://open.spotify.com/artist/5kROZ1F7ExRZyFnHvKdlJ7"
-        }
-      ],
-      "duration_ms": 161506,
-      "name": "Lady In the GPS",
-      "url": "https://open.spotify.com/track/1eoLjrSg1XOv3ghUEwNUgN"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1443,22 +1443,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Hard Hearted Woman",
-        "url": "https://open.spotify.com/album/1r3wE07afZnLGbikNXDt3X"
-      },
-      "artists": [
-        {
-          "name": "Ora Cogan",
-          "url": "https://open.spotify.com/artist/0zZHy0tQvwi4L5HNvNq0QY"
-        }
-      ],
-      "duration_ms": 218800,
-      "name": "The Smoke",
-      "url": "https://open.spotify.com/track/5GuJ1ju9zTTH0IsKXK5eeZ"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Deux places au cimeti\u00e8re",
         "url": "https://open.spotify.com/album/2Gar69x6vCCYKUfuTLvVUf"
       },
@@ -1487,6 +1471,22 @@
       "duration_ms": 196035,
       "name": "Stimulated",
       "url": "https://open.spotify.com/track/4YbOnkvXUMHh2Mm0zSdtD9"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Hard Hearted Woman",
+        "url": "https://open.spotify.com/album/1r3wE07afZnLGbikNXDt3X"
+      },
+      "artists": [
+        {
+          "name": "Ora Cogan",
+          "url": "https://open.spotify.com/artist/0zZHy0tQvwi4L5HNvNq0QY"
+        }
+      ],
+      "duration_ms": 218800,
+      "name": "The Smoke",
+      "url": "https://open.spotify.com/track/5GuJ1ju9zTTH0IsKXK5eeZ"
     },
     {
       "added_at": "2026-12-02 12:18:43",

@@ -4,7 +4,7 @@
 
 > Praise and Worship your way with the best South African Gospel music\.  Cover: Benjamin Dube
 
-287 songs - 1 day 7 hr 33 min
+288 songs - 1 day 7 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -86,6 +86,7 @@
 | [iNtwenhle](https://open.spotify.com/track/5EuU8UQ4bWYr5oUeiGAUhL) | [Thando Zide](https://open.spotify.com/artist/4szs3im3aqSWr8MbdoW1W2), [Kaelan DiJulio](https://open.spotify.com/artist/3HxvUjDyy77UJ71voY3G6P) | [iNtwenhle](https://open.spotify.com/album/4YldSI7awi0p2CgqxphLTn) | 3:34 | 2025-08-01 | 2025-08-06 |
 | [Itshokwadi \(Live at Carnival City, 2012\)](https://open.spotify.com/track/0UzgJvhYSu2i6gNbeUClRb) | [Joyous Celebration](https://open.spotify.com/artist/6jG7VTyXJjdrVP4jNjDX9W) | [Joyous Celebration, Vol\. 16 \(Live at Carnival City, 2012\)](https://open.spotify.com/album/1Todx56OeEZLka6ovR7prO) | 6:32 | 2024-10-11 | 2025-10-31 |
 | [Ivangeli](https://open.spotify.com/track/3Dty5aNckcIkJdBhBl81ml) | [Spirit of Praise Choir](https://open.spotify.com/artist/598iFL4vIXJNBPQHcB8jDG), [Nhlanhla Sibisi](https://open.spotify.com/artist/0IVAeXQr9He3cUd2QTdsHK) | [Ivangeli](https://open.spotify.com/album/249JJMW3R8hNiFgOzpkCTz) | 5:25 | 2026-07-03 |  |
+| [Izibongo](https://open.spotify.com/track/2blMDYFHqO7RV5Ilr5g2LN) | [The Pursued](https://open.spotify.com/artist/6cFKsWnFO5y7GrI8t2nV14), [Puleng March](https://open.spotify.com/artist/65cfvyR00rBULLtOhWfNTn) | [Izibongo](https://open.spotify.com/album/3TyQSSrsWQhxOEMA31ROuw) | 9:22 | 2026-12-04 |  |
 | [Izindlela Zakhe \- Live at The Playhouse](https://open.spotify.com/track/3rOm6rtALrqKEoBjwhY9Rr) | [Ntokozo Ngongoma](https://open.spotify.com/artist/5IGR73moHopegctzMOpM10) | [Izindlela Zakhe \(Live at The Playhouse\)](https://open.spotify.com/album/44qTX6pyLy6y5TNrhy3SzW) | 6:28 | 2025-12-05 | 2026-02-14 |
 | [iZono Zami](https://open.spotify.com/track/43c0XDVLdVzxeu3lWrmxLp) | [Nomcebo Zikode](https://open.spotify.com/artist/4cfKtwkefMW3aiXtxfw8w6) | [iZono Zami](https://open.spotify.com/album/4DvwJkQT8zr14KE4YAYg1b) | 5:19 | 2024-10-04 | 2026-02-27 |
 | [Jehova Retshepile \- Live](https://open.spotify.com/track/3XzXAVjqEn9Sz3leK8I8YV) | [Spirit Of Praise](https://open.spotify.com/artist/4WN1JAeUnvBiLteTeFSwUa), [Neyi Zimu](https://open.spotify.com/artist/0N6QkCxUjse1zelEGozglt) | [Spirit of Praise, Vol\. 6 \(Live\)](https://open.spotify.com/album/1HcsuCBcgQOZs96LGKO9Ba) | 8:08 | 2024-10-11 | 2025-12-05 |
@@ -186,7 +187,7 @@
 | [Phakama \- Live](https://open.spotify.com/track/7zfWPFtYijR2StQfCkTpdY) | [Duduza Serenade](https://open.spotify.com/artist/4TgyqHirthyfGBduIaUXwI) | [Phakama \(Live\)](https://open.spotify.com/album/2V7SDIi43gD6YUcnR1OEUI) | 5:01 | 2025-09-05 | 2025-10-03 |
 | [Philisa](https://open.spotify.com/track/1sdWnOwub4AZKqwtzLd9Sb) | [Afrotraction](https://open.spotify.com/artist/5nWUxMDXCniEU2M0VXZPH3) | [Moya Movement](https://open.spotify.com/album/1k7Juh1VvEk0tkqMjEQWTb) | 5:31 | 2025-08-01 | 2025-08-06 |
 | [Phindukhulume \- Live](https://open.spotify.com/track/0BiiuyivAWS0ipgH98pSto) | [Joyous Celebration](https://open.spotify.com/artist/6jG7VTyXJjdrVP4jNjDX9W) | [Joyous Celebration 20 \- Part 2: The Alumni \(Live\)](https://open.spotify.com/album/0Pkah6jXv0075edSio9Qgf) | 3:51 | 2024-10-11 | 2025-10-24 |
-| [Praise Medley 2.0](https://open.spotify.com/track/1OCyrtQVxOCRHSGTxPAo27) | [Eternal Glory Worship](https://open.spotify.com/artist/6voEVpE79uGDjCM1j7qLJg) | [Praise Medley 2.0](https://open.spotify.com/album/57HwaO1HGu40UtFLTUHqs6) | 7:53 | 2025-04-18 |  |
+| [Praise Medley 2.0](https://open.spotify.com/track/1OCyrtQVxOCRHSGTxPAo27) | [Eternal Glory Worship](https://open.spotify.com/artist/6voEVpE79uGDjCM1j7qLJg) | [Praise Medley 2.0](https://open.spotify.com/album/57HwaO1HGu40UtFLTUHqs6) | 7:53 | 2025-04-18 | 2026-12-03 |
 | [Pride \(A Deeper Love\)](https://open.spotify.com/track/2IW6l9VuFJDDhGU2IXz4sC) | [Soweto Gospel Choir](https://open.spotify.com/artist/6mMaqfhEcPjrR2FEKWVpOl), [Groove Terminator](https://open.spotify.com/artist/1bA9XJwgaR3yVHNMTCqJ02), [Latroit](https://open.spotify.com/artist/4keJDDQx0ac2jhmknbSLFK) | [Pride \(A Deeper Love\)](https://open.spotify.com/album/3ZKEYuxs7up1KWfIqM9Uhd) | 2:50 | 2024-10-04 | 2024-10-25 |
 | [Psalms 23 \(uMusa Wakho\) \(feat\. Oncemore Six\)](https://open.spotify.com/track/1djXbEcTIH17Bc8qS7PxJ2) | [Mmuso Worship](https://open.spotify.com/artist/5r5sBwAXxOibX4NHzP6j9s), [Oncemore Six](https://open.spotify.com/artist/2dvNUHcfNDLyItfiAB40Rd) | [Testify \(Live at 012 Central, Pretoria 2024\)](https://open.spotify.com/album/5ZOKJWzsqwjYYq3IAseHFF) | 8:12 | 2025-04-18 | 2025-05-23 |
 | [Rafiki](https://open.spotify.com/track/0cSMbkqNF20ryCR8rKfs70) | [Neema Gospel Choir](https://open.spotify.com/artist/0Rj46magWSjvL3hnxTaNGy), [Xolly Mncwango](https://open.spotify.com/artist/3kSRqsGHRSxw2jBJ6DffE4) | [Rafiki](https://open.spotify.com/album/3brcdzwtTWgILOS5dTtuUL) | 11:43 | 2026-08-07 | 2026-11-20 |

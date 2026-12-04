@@ -4,7 +4,7 @@
 
 > Come alive with this progressive & melodic house selection.
 
-421 songs - 1 day 3 hr 54 min
+422 songs - 1 day 3 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -152,6 +152,7 @@
 | [Heartbeat](https://open.spotify.com/track/6autWijbEdpktfTNI5fkx5) | [Yotto](https://open.spotify.com/artist/5Dyfxq0ZrFjjeFBdSNxDbo) | [Heartbeat](https://open.spotify.com/album/0mZhESlUF6AQ9aUAer6LI1) | 3:01 | 2024-07-05 | 2024-09-13 |
 | [Hero](https://open.spotify.com/track/42j9s3ezCCR9wC1fJ4X3iz) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Emery Taylor](https://open.spotify.com/artist/73xTk3QtMXI3Hd5PBVkNwx) | [Hero](https://open.spotify.com/album/3YwNWS7OPQHEp1wBorm5T0) | 3:52 | 2024-07-05 | 2024-08-16 |
 | [Hey Hey \- Jack Back Remix](https://open.spotify.com/track/1MLxfMNuBOYnCbZDMhb1Zl) | [Dennis Ferrer](https://open.spotify.com/artist/0MGTHZpAGf7isSfw8yMIoi), [Jack Back](https://open.spotify.com/artist/4bXUaTjc7TQTvLqqCAlfYt), [David Guetta](https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai) | [Hey Hey \(Jack Back Remix\)](https://open.spotify.com/album/28B0sfg0u9x74Z7gT6CLJD) | 2:29 | 2024-02-23 | 2025-03-13 |
+| [Heya](https://open.spotify.com/track/0OLfRXw4duU8mxijdy0Iz4) | [Romain Garcia](https://open.spotify.com/artist/7iCW4xyVOIklzZ2qc7pS5h) | [EURÊKA!](https://open.spotify.com/album/2pF6x8gOVAVKPVW6ZubvmS) | 3:13 | 2026-11-06 |  |
 | [Heyoka](https://open.spotify.com/track/17cVuIl1z18wO2cZda3sxA) | [My Friend](https://open.spotify.com/artist/1hg70WTHwGUQ7XDbjy3szw), [Lauren L'aimant](https://open.spotify.com/artist/2M2QzPADSybcVig2CBTcFJ) | [Lager Beers EP](https://open.spotify.com/album/5izcjEZQUvnhfeLWM67n72) | 4:13 | 2022-01-14 | 2022-11-26 |
 | [Hide \- Original Mix](https://open.spotify.com/track/2xsQqjipGiLW7yD3Pbepdn) | [KARAAL](https://open.spotify.com/artist/3Y7PbeV4kHellR2AzG636b) | [Hide](https://open.spotify.com/album/35Qr8Kfqkut5j7WWJTAXdd) | 3:26 | 2022-01-14 | 2024-02-16 |
 | [Hide U](https://open.spotify.com/track/4V5CI7i0zZJxXUgwzfjuDI) | [Kosheen](https://open.spotify.com/artist/5squ8uM6fhMQY71t9xobJC), [Marten Lou](https://open.spotify.com/artist/7MmHXD2ESooP0XdgrVuKTK), [Isidoros](https://open.spotify.com/artist/7mruJTmwlBJyHBAdnMtCrb) | [Hide U](https://open.spotify.com/album/1M1V1AUFqCvUMqREoveuAG) | 3:48 | 2025-02-14 | 2026-08-14 |
@@ -377,7 +378,7 @@
 | [Thinkin' Bout You](https://open.spotify.com/track/3HCVUH2yntYEwkdCMSV7ao) | [Because of Art](https://open.spotify.com/artist/4Cmrx83CCgN8X1hkyhkUkq) | [Thinkin' Bout You](https://open.spotify.com/album/64RcVLjy4BzPOrHWFC526Q) | 3:55 | 2026-04-23 | 2026-08-29 |
 | [This Is It](https://open.spotify.com/track/1RmdXgrkvOYnHrXbz2A8WC) | [Kasbo](https://open.spotify.com/artist/1ikID9RZZMvkuBGDWrqajq), [Frida Sundemo](https://open.spotify.com/artist/5vuIOnOp6NI06rjLgTpYiY) | [This Is It](https://open.spotify.com/album/0XI1OLkA9VGYzzK5lNPu0z) | 4:23 | 2024-03-29 | 2024-06-21 |
 | [This Is It](https://open.spotify.com/track/1eF1JXR4hUi7IrHjByXruI) | [Kasbo](https://open.spotify.com/artist/1ikID9RZZMvkuBGDWrqajq), [Frida Sundemo](https://open.spotify.com/artist/5vuIOnOp6NI06rjLgTpYiY) | [The Learning of Urgency](https://open.spotify.com/album/7uAP4tFWMugcNZOrk5xBED) | 4:23 | 2024-06-21 | 2024-11-22 |
-| [Three](https://open.spotify.com/track/2b0xpf2dOP8qsRPAAEOHcw) | [Mahmut Orhan](https://open.spotify.com/artist/3t8WiyalpvnB9AObcMufiE), [Felix Raphael](https://open.spotify.com/artist/4nknUpUYu4baxWwkunq81Z) | [Three](https://open.spotify.com/album/3rRRiDr7Z47Lv2DTZRIuGV) | 2:59 | 2026-09-10 |  |
+| [Three](https://open.spotify.com/track/2b0xpf2dOP8qsRPAAEOHcw) | [Mahmut Orhan](https://open.spotify.com/artist/3t8WiyalpvnB9AObcMufiE), [Felix Raphael](https://open.spotify.com/artist/4nknUpUYu4baxWwkunq81Z) | [Three](https://open.spotify.com/album/3rRRiDr7Z47Lv2DTZRIuGV) | 2:59 | 2026-09-10 | 2026-12-03 |
 | [Throwing Stones](https://open.spotify.com/track/1IWIcqxOyoCDnzRHKTc1F5) | [Massano](https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ) | [Throwing Stones](https://open.spotify.com/album/1oqD3HkCzU48MmKANuFb6c) | 3:39 | 2025-03-21 | 2025-07-01 |
 | [Tibet](https://open.spotify.com/track/7xvl39LuJ8o5yeHR1kta90) | [ARTBAT](https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1), [Argy](https://open.spotify.com/artist/1NaQOKgddaJipUtmptb7GI), [Zafrir](https://open.spotify.com/artist/3DJVDo0kd19fZXpTabasOX) | [Tibet](https://open.spotify.com/album/6mQ61LMEZzW5HAvFWFumbK) | 6:43 | 2022-11-25 | 2024-07-05 |
 | [Time](https://open.spotify.com/track/4mQw0wkyombRwP19uS2mLB) | [Carlita](https://open.spotify.com/artist/1GVbOnrND8b3eh2JZ4opw8) | [Time](https://open.spotify.com/album/0Q4VYWUJUfB8nRz4XNNEEp) | 4:09 | 2024-08-15 | 2025-02-21 |

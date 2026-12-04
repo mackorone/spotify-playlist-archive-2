@@ -1,54 +1,114 @@
 {
-  "description": "Zen\u00e9k, amik f\u00e9lreugranak a m\u0171faji hat\u00e1rok el\u0151l. Cover: \u0414eva",
-  "num_followers": 17203,
+  "description": "Zen\u00e9k, amik f\u00e9lreugranak a m\u0171faji hat\u00e1rok el\u0151l. Cover: girlhood, Indigo, laurie.",
+  "num_followers": 17208,
   "original_name": "Nemazapop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFCmxjhp7kUj1ecUY1vX1+aSj9Vb",
+  "snapshot_id": "AAAAADxexBAQmHjNvVMagvr92fPY5GYu",
   "tracks": [
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Egy ezer\u00e9ves orsz\u00e1g hangjegyzetei",
-        "url": "https://open.spotify.com/album/3RptKQTe5FcqjNuCPMJYb9"
+        "name": "posztmodern fi\u00fak",
+        "url": "https://open.spotify.com/album/1xNx15gHm4Pfy2yIKT6KKW"
       },
       "artists": [
         {
-          "name": "\u0414eva",
-          "url": "https://open.spotify.com/artist/2wfO6DMEhzft4IfwM1YzEQ"
+          "name": "girlhood",
+          "url": "https://open.spotify.com/artist/3fNcMexoD7MGbJ2rzqpk6U"
         },
         {
-          "name": "Zagar",
-          "url": "https://open.spotify.com/artist/3zhmiYvMt6ScobjEnbVB4I"
+          "name": "Indigo",
+          "url": "https://open.spotify.com/artist/7JpalwREu08h1nkdkmh2ZA"
+        },
+        {
+          "name": "laurie.",
+          "url": "https://open.spotify.com/artist/6RNq4wuvQfF7WbDtBkiuET"
         }
       ],
-      "duration_ms": 228571,
-      "name": "Szikra - Zagar Revision",
-      "url": "https://open.spotify.com/track/1JSHbvNkH0D60lrc0x2uQa"
+      "duration_ms": 176405,
+      "name": "posztmodern fi\u00fak",
+      "url": "https://open.spotify.com/track/7IWGLCvUk3BuNAm49iUyiW"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "TE HIB\u00c1D",
-        "url": "https://open.spotify.com/album/5Rvn8nHAah36fq0hfv2p9W"
+        "name": "Nefelejcs / R\u00e1csok",
+        "url": "https://open.spotify.com/album/1b67yZHm8JJXV4Bu1U1gbe"
       },
       "artists": [
         {
-          "name": "Szabikeyz",
-          "url": "https://open.spotify.com/artist/7cyFxt9SpkC7aQb8yULboZ"
+          "name": "\u00c0b\u00e1se",
+          "url": "https://open.spotify.com/artist/0oXcSv2sZaRTblkhsDHnba"
+        },
+        {
+          "name": "Beton.Hofi",
+          "url": "https://open.spotify.com/artist/5x9gQC3VztdH5mQO5EEi9y"
         }
       ],
-      "duration_ms": 175609,
-      "name": "TE HIB\u00c1D",
-      "url": "https://open.spotify.com/track/0fQnEumbJjq7Az4j3iIQ6l"
+      "duration_ms": 179232,
+      "name": "Nefelejcs / R\u00e1csok",
+      "url": "https://open.spotify.com/track/21p70jYnIIdodQgpEYrvTC"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Fata Morgana",
-        "url": "https://open.spotify.com/album/3ZRc2GuMZJXBDzVTTgh1zW"
+        "name": "Boh\u00f3caut\u00f3",
+        "url": "https://open.spotify.com/album/0RO8YXAiKN8kQYsuPJQWNU"
+      },
+      "artists": [
+        {
+          "name": "Carson Coma",
+          "url": "https://open.spotify.com/artist/1q7g5SBAxtjizS3Vcof6Y6"
+        }
+      ],
+      "duration_ms": 263341,
+      "name": "Boh\u00f3caut\u00f3",
+      "url": "https://open.spotify.com/track/6UriJ0x7VM0llmdijoNPkQ"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Sz\u00fcrkeg\u00e9m",
+        "url": "https://open.spotify.com/album/6YiJr2cX6m4MItfkuiUXty"
+      },
+      "artists": [
+        {
+          "name": "Indigo",
+          "url": "https://open.spotify.com/artist/7JpalwREu08h1nkdkmh2ZA"
+        },
+        {
+          "name": "OB",
+          "url": "https://open.spotify.com/artist/04DZtaXcurMKKFIdV4FNvt"
+        }
+      ],
+      "duration_ms": 213750,
+      "name": "Sz\u00fcrkeg\u00e9m",
+      "url": "https://open.spotify.com/track/0IkNvZpKZNHNP0agqkOGsj"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "J\u00f3 a V\u00e9ge",
+        "url": "https://open.spotify.com/album/4Nt087E0smUnBHRc64rkug"
+      },
+      "artists": [
+        {
+          "name": "Szlimmy",
+          "url": "https://open.spotify.com/artist/5rNkX3yvQhR4BBN11HVTJY"
+        }
+      ],
+      "duration_ms": 154500,
+      "name": "J\u00f3 a V\u00e9ge",
+      "url": "https://open.spotify.com/track/3GwOyj7TGNH71GCB4HWV8m"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Vallom\u00e1s",
+        "url": "https://open.spotify.com/album/1mfc78R9uEpXV0KUeosYRq"
       },
       "artists": [
         {
@@ -56,179 +116,47 @@
           "url": "https://open.spotify.com/artist/5Tnw6MRgzvpCp6iH0YHKJ6"
         }
       ],
-      "duration_ms": 234374,
-      "name": "Fata Morgana",
-      "url": "https://open.spotify.com/track/1ntMM1lwR5bNE9T7K4rV2T"
+      "duration_ms": 165187,
+      "name": "Vallom\u00e1s",
+      "url": "https://open.spotify.com/track/6baTdFGoA31dPB4GW6v8wh"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "semmi sem ugyanaz",
-        "url": "https://open.spotify.com/album/3tAEo8tyRahkHAxZnucWsZ"
+        "name": "Of grace",
+        "url": "https://open.spotify.com/album/07gCGunaGgO10iaSvWPomH"
       },
       "artists": [
         {
-          "name": "imago mundi",
-          "url": "https://open.spotify.com/artist/4pD0Y4NqCiTWh4IhpH2NQO"
+          "name": "OHNODY",
+          "url": "https://open.spotify.com/artist/3NzgQIuDyjcGAFns3Tc3tS"
         }
       ],
-      "duration_ms": 206129,
-      "name": "semmi sem ugyanaz",
-      "url": "https://open.spotify.com/track/487o5NI9bETaABhCKVFYTP"
+      "duration_ms": 196624,
+      "name": "Of grace",
+      "url": "https://open.spotify.com/track/0cexdEfd2DnslZ9VbimG1x"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "ATTENBOROUGH",
-        "url": "https://open.spotify.com/album/4RCwBkjmjRcwfnC14pO3C5"
+        "name": "Tetszhal\u00e1l",
+        "url": "https://open.spotify.com/album/2aY8cXrGHvBql4CACd5pBn"
       },
       "artists": [
         {
-          "name": "cibi",
-          "url": "https://open.spotify.com/artist/3e1iDJzrvTCdGOzTCjuiuf"
-        },
-        {
-          "name": "WaTa",
-          "url": "https://open.spotify.com/artist/0y4UlAL3MRNRaPWGzZrmT0"
+          "name": "Waiting Room",
+          "url": "https://open.spotify.com/artist/6AkIWFj7J1rzYkGRgqZndc"
         }
       ],
-      "duration_ms": 230839,
-      "name": "ATTENBOROUGH",
-      "url": "https://open.spotify.com/track/7iKx6lVVOSZMxjH36oXmyu"
+      "duration_ms": 211765,
+      "name": "Tetszhal\u00e1l",
+      "url": "https://open.spotify.com/track/4agnYe1m1yOLOksVBoeOQH"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "\u00c9rted b\u00e1rmit",
-        "url": "https://open.spotify.com/album/1ooWMpU32rLXp8aLBVxOyy"
-      },
-      "artists": [
-        {
-          "name": "4ma",
-          "url": "https://open.spotify.com/artist/61NzhhZc18XgC6318Da9dX"
-        },
-        {
-          "name": "szolnoki",
-          "url": "https://open.spotify.com/artist/7xTpU206maLjUZtvl5xx4X"
-        }
-      ],
-      "duration_ms": 136605,
-      "name": "\u00c9rted b\u00e1rmit",
-      "url": "https://open.spotify.com/track/1bb9zeLZCFS20A5r36MQqg"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Viper",
-        "url": "https://open.spotify.com/album/6wbCMNf5j61VfZhirwAPtU"
-      },
-      "artists": [
-        {
-          "name": "Samurai Drive",
-          "url": "https://open.spotify.com/artist/3KJXAVUBjcuGGU7A7ExedX"
-        }
-      ],
-      "duration_ms": 268000,
-      "name": "Viper",
-      "url": "https://open.spotify.com/track/5OxHwzzSvoJOOqjw4oivfZ"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "leszarom",
-        "url": "https://open.spotify.com/album/5b0DXRW0KKSoHdLeZlDwmT"
-      },
-      "artists": [
-        {
-          "name": "Art\u016br Rambo",
-          "url": "https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe"
-        }
-      ],
-      "duration_ms": 161000,
-      "name": "leszarom",
-      "url": "https://open.spotify.com/track/06o0WCrrk7cejkfVVIzvLw"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Tiszta",
-        "url": "https://open.spotify.com/album/3GPnAcSz02JpmbzwkewUdS"
-      },
-      "artists": [
-        {
-          "name": "Czeglady",
-          "url": "https://open.spotify.com/artist/6uTpA5i7V2IfR8FOOZiLWm"
-        },
-        {
-          "name": "sosehol",
-          "url": "https://open.spotify.com/artist/69McIb2evNk4IXDj7pipai"
-        }
-      ],
-      "duration_ms": 175488,
-      "name": "Tiszta",
-      "url": "https://open.spotify.com/track/4f0RLuiRxRbXPQ2R24NZ4O"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "MEREDEK",
-        "url": "https://open.spotify.com/album/1MI1354mgUMkUVthQPX2of"
-      },
-      "artists": [
-        {
-          "name": "Lenkke_",
-          "url": "https://open.spotify.com/artist/4tX2dLblK9T1yJ9s6dYjZr"
-        }
-      ],
-      "duration_ms": 191250,
-      "name": "MEREDEK",
-      "url": "https://open.spotify.com/track/3I95UyZXJ3vEJBkyhv6JEu"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "B\u00fasulni Nem Tudtam / Learning Sorrow",
-        "url": "https://open.spotify.com/album/03fN0hotsPmMu86gYIGGJ3"
-      },
-      "artists": [
-        {
-          "name": "\u00c0b\u00e1se",
-          "url": "https://open.spotify.com/artist/0oXcSv2sZaRTblkhsDHnba"
-        },
-        {
-          "name": "Kacs\u00f3 Hanga",
-          "url": "https://open.spotify.com/artist/45mfOSi5tapX8bgQLKt3Fh"
-        }
-      ],
-      "duration_ms": 164053,
-      "name": "B\u00fasulni Nem Tudtam / Learning Sorrow",
-      "url": "https://open.spotify.com/track/3cKFb3RVZE5b5jvdmWtLIL"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "MATRJOSKA",
-        "url": "https://open.spotify.com/album/5TK0OmjzbTpWStQMKQMVAo"
-      },
-      "artists": [
-        {
-          "name": "Fi\u00fak",
-          "url": "https://open.spotify.com/artist/18sTF3DgwshbIZU9vdghG7"
-        },
-        {
-          "name": "WaTa",
-          "url": "https://open.spotify.com/artist/0y4UlAL3MRNRaPWGzZrmT0"
-        }
-      ],
-      "duration_ms": 223225,
-      "name": "Matrjoska",
-      "url": "https://open.spotify.com/track/1RvB8t84KFXebj9o1mYWhx"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "\u00f6szt\u00f6nl\u00e9ny",
-        "url": "https://open.spotify.com/album/004wN5oBtLrQXu2aG81bpp"
+        "name": "london",
+        "url": "https://open.spotify.com/album/6zpf94lGzhtktClRLbQhbK"
       },
       "artists": [
         {
@@ -236,124 +164,44 @@
           "url": "https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw"
         }
       ],
-      "duration_ms": 255804,
-      "name": "\u00f6szt\u00f6nl\u00e9ny",
-      "url": "https://open.spotify.com/track/4QTDgBwVECjKz17iMlTCN0"
+      "duration_ms": 271565,
+      "name": "london",
+      "url": "https://open.spotify.com/track/6Dt9aNJAnl1ONaQaJCl5fy"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Cousteau's Organ",
-        "url": "https://open.spotify.com/album/2RxvqiXYW9qf5Nhkit6ZOL"
+        "name": "A t\u00faloldal visszhangja",
+        "url": "https://open.spotify.com/album/05RFaKUwhiVshwBMyh7X0k"
       },
       "artists": [
         {
-          "name": "Mark Zentai\u0308 ",
-          "url": "https://open.spotify.com/artist/0h3a2a9FOPPUEA5TaOfBHO"
+          "name": "L\u00e1bas Viki",
+          "url": "https://open.spotify.com/artist/1FVZNAWNizA5FuYp5UvYOL"
         }
       ],
-      "duration_ms": 229000,
-      "name": "Cousteau's Organ",
-      "url": "https://open.spotify.com/track/11munlQW2nvTR3gZQvX1Pu"
+      "duration_ms": 255483,
+      "name": "A t\u00faloldal visszhangja",
+      "url": "https://open.spotify.com/track/2lyg8G0GGzXjsVUjT4AaL8"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "The One",
-        "url": "https://open.spotify.com/album/1wY4wFEpFW4SJOtDTFHrQb"
+        "name": "MEGHALNI A SZ\u00cdNPADON",
+        "url": "https://open.spotify.com/album/7xPPMOchFnlwn9DDZO52XO"
       },
       "artists": [
         {
-          "name": "ROSE MAY",
-          "url": "https://open.spotify.com/artist/3xAMdoZgV5uPPm6qeZl08I"
+          "name": "Szabikeyz",
+          "url": "https://open.spotify.com/artist/7cyFxt9SpkC7aQb8yULboZ"
         }
       ],
-      "duration_ms": 166153,
-      "name": "The One",
-      "url": "https://open.spotify.com/track/3BX8ngHfLNdEHGAiz1winC"
+      "duration_ms": 249010,
+      "name": "MEGNEM\u00c9RDEMELT",
+      "url": "https://open.spotify.com/track/3wsbU2k5b4dUR5Vu4a6meV"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Civiliz\u00e1ci\u00f3 szitu\u00e1ci\u00f3",
-        "url": "https://open.spotify.com/album/7dCD9lqWkBdWgkryum5yQ4"
-      },
-      "artists": [
-        {
-          "name": "Kauk\u00e1zus",
-          "url": "https://open.spotify.com/artist/1jf18UNlvDrLdEixB3yXNo"
-        }
-      ],
-      "duration_ms": 234000,
-      "name": "Civiliz\u00e1ci\u00f3 szitu\u00e1ci\u00f3",
-      "url": "https://open.spotify.com/track/7krW6a8grSGY30IHTnhmsZ"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Bolg\u00e1r T\u00e1ncok / Bulgarian Dances",
-        "url": "https://open.spotify.com/album/0K4Ee3NXHC0kRINKjSxXfc"
-      },
-      "artists": [
-        {
-          "name": "\u00c0b\u00e1se",
-          "url": "https://open.spotify.com/artist/0oXcSv2sZaRTblkhsDHnba"
-        }
-      ],
-      "duration_ms": 263786,
-      "name": "Bolg\u00e1r T\u00e1ncok / Bulgarian Dances",
-      "url": "https://open.spotify.com/track/3IRmgh1snuxzfPOJVyMJ2p"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Vagyok A",
-        "url": "https://open.spotify.com/album/0znIv35KwePo6BGcWmdVFR"
-      },
-      "artists": [
-        {
-          "name": "Anna and The Barbies",
-          "url": "https://open.spotify.com/artist/1c8vsLWY82GMwKdHwXlEBV"
-        }
-      ],
-      "duration_ms": 170000,
-      "name": "Vagyok A",
-      "url": "https://open.spotify.com/track/25GvC4yB0dSyqxvDiFkNLP"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "safe space",
-        "url": "https://open.spotify.com/album/5RWNdUiLPPXnUfDctZ33sk"
-      },
-      "artists": [
-        {
-          "name": "som som",
-          "url": "https://open.spotify.com/artist/5QsyNOmpemZtsGIjTcufjN"
-        }
-      ],
-      "duration_ms": 133125,
-      "name": "moss moss",
-      "url": "https://open.spotify.com/track/35fPkBUveWjCbI7sDwKj67"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Igazs\u00e1g",
-        "url": "https://open.spotify.com/album/2DiNBUFjR7b4iZXZkUOQly"
-      },
-      "artists": [
-        {
-          "name": "kisbet\u0171s \u00fcnnepnapok",
-          "url": "https://open.spotify.com/artist/3sZtUBmiswtOEPMBwtBEGt"
-        }
-      ],
-      "duration_ms": 193411,
-      "name": "Igazs\u00e1g",
-      "url": "https://open.spotify.com/track/7nyEbKpOF32bRC3iX00Gbm"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "SZ\u00c9THULLIKAVIL\u00c1G",
         "url": "https://open.spotify.com/album/61j7GEdlMGrqUluP2G6oi8"
@@ -369,7 +217,7 @@
       "url": "https://open.spotify.com/track/3vATKG0ju6znf3IchoY3aQ"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Gabi",
         "url": "https://open.spotify.com/album/5QcfodgaXvDCZNm0waFcBZ"
@@ -385,7 +233,7 @@
       "url": "https://open.spotify.com/track/5XTOQnTIpi49kuycmAuTut"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "J\u00e1ratlan",
         "url": "https://open.spotify.com/album/6ND8Ft1X16BRRQxGLpTtKY"
@@ -405,7 +253,7 @@
       "url": "https://open.spotify.com/track/7gt3yKDsnuyD3klF0uOEXW"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Lobog",
         "url": "https://open.spotify.com/album/1eVdNYdWMyuBeksfdJa4V4"
@@ -429,7 +277,7 @@
       "url": "https://open.spotify.com/track/4uYodtawzMLvVcRSuIDbu0"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "S\u0171r\u0171 V\u00e9gtelen",
         "url": "https://open.spotify.com/album/3wlOuACIG4NJP4Sve8yVIF"
@@ -445,10 +293,10 @@
       "url": "https://open.spotify.com/track/2qs3bIFrzK1EgBCM4Q8uCO"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "k\u00e1osz",
-        "url": "https://open.spotify.com/album/7t8Ri7TyMFBbuQVl0EW83z"
+        "name": "semmi sem ugyanaz",
+        "url": "https://open.spotify.com/album/3tAEo8tyRahkHAxZnucWsZ"
       },
       "artists": [
         {
@@ -456,12 +304,12 @@
           "url": "https://open.spotify.com/artist/4pD0Y4NqCiTWh4IhpH2NQO"
         }
       ],
-      "duration_ms": 165000,
-      "name": "k\u00e1osz",
-      "url": "https://open.spotify.com/track/6Xr1706cN98IonpssEDZP6"
+      "duration_ms": 206129,
+      "name": "semmi sem ugyanaz",
+      "url": "https://open.spotify.com/track/487o5NI9bETaABhCKVFYTP"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Pesti b\u00e1rdok",
         "url": "https://open.spotify.com/album/45uG02RJkRCwM5yAcLoeG8"
@@ -477,7 +325,7 @@
       "url": "https://open.spotify.com/track/6GbI4lomlbCVHGfufZrjOv"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Velem \u00c9g",
         "url": "https://open.spotify.com/album/4DZxey1QDt1tfLYCKIzrIW"
@@ -493,7 +341,7 @@
       "url": "https://open.spotify.com/track/32p6hZN0tIOqj25rHPTx3n"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "KALITKA",
         "url": "https://open.spotify.com/album/7qvRUUUPdKDbyC3qjbL9nJ"
@@ -509,7 +357,7 @@
       "url": "https://open.spotify.com/track/5nvw8Wj7y1GA9SlLCU5Lm3"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "AMORE (de nem veled)",
         "url": "https://open.spotify.com/album/6Col5y7vKRtqIkmS3e8P3i"
@@ -525,27 +373,23 @@
       "url": "https://open.spotify.com/track/0C06vewM8LGiOcOsVvOkdf"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "K\u00f6szi",
-        "url": "https://open.spotify.com/album/56kLFYIxLorgmAY1wZuTed"
+        "name": "k\u00e1osz",
+        "url": "https://open.spotify.com/album/7t8Ri7TyMFBbuQVl0EW83z"
       },
       "artists": [
         {
-          "name": "Zaporozsec",
-          "url": "https://open.spotify.com/artist/6sCNFSN1IvhWtxSEjPk4vP"
-        },
-        {
-          "name": "Mez\u0151 Misi",
-          "url": "https://open.spotify.com/artist/3ABBNYcEBmkQHx3ASmvJze"
+          "name": "imago mundi",
+          "url": "https://open.spotify.com/artist/4pD0Y4NqCiTWh4IhpH2NQO"
         }
       ],
-      "duration_ms": 207541,
-      "name": "K\u00f6szi",
-      "url": "https://open.spotify.com/track/00nULt6n8Hb3DYJNopXJKF"
+      "duration_ms": 165000,
+      "name": "k\u00e1osz",
+      "url": "https://open.spotify.com/track/6Xr1706cN98IonpssEDZP6"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Frida Kahlo",
         "url": "https://open.spotify.com/album/5HMnxIdbBRvoTW5PvNbBoo"
@@ -565,7 +409,43 @@
       "url": "https://open.spotify.com/track/7CMqBgZAFANJNyQueevWvR"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Nem \u00c9rtek Semmit",
+        "url": "https://open.spotify.com/album/10Yu0Agnm40vmmhxX82wAD"
+      },
+      "artists": [
+        {
+          "name": "Kolibri",
+          "url": "https://open.spotify.com/artist/5zNPKDqaFEf8JemuyGaC72"
+        }
+      ],
+      "duration_ms": 158878,
+      "name": "Nem \u00c9rtek Semmit",
+      "url": "https://open.spotify.com/track/22AGF3mDQdLgdrURvXhAkV"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "K\u00f6szi",
+        "url": "https://open.spotify.com/album/56kLFYIxLorgmAY1wZuTed"
+      },
+      "artists": [
+        {
+          "name": "Zaporozsec",
+          "url": "https://open.spotify.com/artist/6sCNFSN1IvhWtxSEjPk4vP"
+        },
+        {
+          "name": "Mez\u0151 Misi",
+          "url": "https://open.spotify.com/artist/3ABBNYcEBmkQHx3ASmvJze"
+        }
+      ],
+      "duration_ms": 207541,
+      "name": "K\u00f6szi",
+      "url": "https://open.spotify.com/track/00nULt6n8Hb3DYJNopXJKF"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Kontakthiba",
         "url": "https://open.spotify.com/album/19y6cLO0OetFxyVBRngZjV"
@@ -581,7 +461,7 @@
       "url": "https://open.spotify.com/track/5MWMzP0Kx3aMcZXA8J0OTH"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Most",
         "url": "https://open.spotify.com/album/6396B6J5ZtLprsPfHz59gs"
@@ -597,47 +477,7 @@
       "url": "https://open.spotify.com/track/6W9fv7TBvValaakqwvRHCP"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Harmadnap",
-        "url": "https://open.spotify.com/album/2LzIw0PoK0K7UtcqUGkyXy"
-      },
-      "artists": [
-        {
-          "name": "Lil Frakk",
-          "url": "https://open.spotify.com/artist/0CJxR2iBZb64SRwApcj2Ev"
-        },
-        {
-          "name": "laurie.",
-          "url": "https://open.spotify.com/artist/6RNq4wuvQfF7WbDtBkiuET"
-        },
-        {
-          "name": "SOMODY",
-          "url": "https://open.spotify.com/artist/0fPUO5A7hBvmZMQG7RNKCB"
-        }
-      ],
-      "duration_ms": 156633,
-      "name": "Cricket",
-      "url": "https://open.spotify.com/track/3jnSu7TBVVyF1Ptbpn0kLr"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Nem Ismerlek",
-        "url": "https://open.spotify.com/album/4t5PgPflmxqNpv0F4OcW4O"
-      },
-      "artists": [
-        {
-          "name": "Kolibri",
-          "url": "https://open.spotify.com/artist/5zNPKDqaFEf8JemuyGaC72"
-        }
-      ],
-      "duration_ms": 137400,
-      "name": "Nem Ismerlek",
-      "url": "https://open.spotify.com/track/4ImLn4Eg8tUHdNBhnmRmhF"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Purgat\u00f3rium",
         "url": "https://open.spotify.com/album/0YjlfSP4BgfFzEeVx8mMf7"
@@ -661,7 +501,63 @@
       "url": "https://open.spotify.com/track/6WljAxThjbT9RPTDo25MqC"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Harmadnap",
+        "url": "https://open.spotify.com/album/2LzIw0PoK0K7UtcqUGkyXy"
+      },
+      "artists": [
+        {
+          "name": "Lil Frakk",
+          "url": "https://open.spotify.com/artist/0CJxR2iBZb64SRwApcj2Ev"
+        },
+        {
+          "name": "laurie.",
+          "url": "https://open.spotify.com/artist/6RNq4wuvQfF7WbDtBkiuET"
+        },
+        {
+          "name": "SOMODY",
+          "url": "https://open.spotify.com/artist/0fPUO5A7hBvmZMQG7RNKCB"
+        }
+      ],
+      "duration_ms": 156633,
+      "name": "Cricket",
+      "url": "https://open.spotify.com/track/3jnSu7TBVVyF1Ptbpn0kLr"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Fata Morgana",
+        "url": "https://open.spotify.com/album/3ZRc2GuMZJXBDzVTTgh1zW"
+      },
+      "artists": [
+        {
+          "name": "Csinszka",
+          "url": "https://open.spotify.com/artist/5Tnw6MRgzvpCp6iH0YHKJ6"
+        }
+      ],
+      "duration_ms": 234374,
+      "name": "Fata Morgana",
+      "url": "https://open.spotify.com/track/1ntMM1lwR5bNE9T7K4rV2T"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Nem Ismerlek",
+        "url": "https://open.spotify.com/album/4t5PgPflmxqNpv0F4OcW4O"
+      },
+      "artists": [
+        {
+          "name": "Kolibri",
+          "url": "https://open.spotify.com/artist/5zNPKDqaFEf8JemuyGaC72"
+        }
+      ],
+      "duration_ms": 137400,
+      "name": "Nem Ismerlek",
+      "url": "https://open.spotify.com/track/4ImLn4Eg8tUHdNBhnmRmhF"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "SZINTIPOP",
         "url": "https://open.spotify.com/album/76HGfnlgAvUzsBnd7z77ou"
@@ -685,7 +581,95 @@
       "url": "https://open.spotify.com/track/2Uc4wbnLvtDu9jLvYg96fs"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Tegnapr\u00f3l",
+        "url": "https://open.spotify.com/album/3VzA5HgPg0K40vanfTIOCQ"
+      },
+      "artists": [
+        {
+          "name": "Indigo",
+          "url": "https://open.spotify.com/artist/7JpalwREu08h1nkdkmh2ZA"
+        },
+        {
+          "name": "sosehol",
+          "url": "https://open.spotify.com/artist/69McIb2evNk4IXDj7pipai"
+        }
+      ],
+      "duration_ms": 179580,
+      "name": "\u00dct\u00f6tt kopott",
+      "url": "https://open.spotify.com/track/2iF0jIPxbWCe0KstpEYgt5"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "\u00c9rted b\u00e1rmit",
+        "url": "https://open.spotify.com/album/1ooWMpU32rLXp8aLBVxOyy"
+      },
+      "artists": [
+        {
+          "name": "4ma",
+          "url": "https://open.spotify.com/artist/61NzhhZc18XgC6318Da9dX"
+        },
+        {
+          "name": "szolnoki",
+          "url": "https://open.spotify.com/artist/7xTpU206maLjUZtvl5xx4X"
+        }
+      ],
+      "duration_ms": 136605,
+      "name": "\u00c9rted b\u00e1rmit",
+      "url": "https://open.spotify.com/track/1bb9zeLZCFS20A5r36MQqg"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Hirtelen m\u00e9ly\u00fcl",
+        "url": "https://open.spotify.com/album/1JpVOO3Ncy4yNWk8yawm0R"
+      },
+      "artists": [
+        {
+          "name": "cserihanna",
+          "url": "https://open.spotify.com/artist/7MHRzj7k1gqYcJ2P7V8mwl"
+        }
+      ],
+      "duration_ms": 206000,
+      "name": "S\u00d6RSEGG\u0170 L\u00c1NY",
+      "url": "https://open.spotify.com/track/0WNJF2hXPt6XmPIYfWrf4s"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "V\u00e1rok R\u00e1d",
+        "url": "https://open.spotify.com/album/2zr6C54DVZWC8pPmPuOThx"
+      },
+      "artists": [
+        {
+          "name": "Kolibri",
+          "url": "https://open.spotify.com/artist/5zNPKDqaFEf8JemuyGaC72"
+        }
+      ],
+      "duration_ms": 169870,
+      "name": "V\u00e1rok R\u00e1d",
+      "url": "https://open.spotify.com/track/5ilhxSrCOfJSQNYfC022mT"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "\u00c9rkez\u0151s Indul\u00f3",
+        "url": "https://open.spotify.com/album/22wXi4UKNsLpG0EQX9enfZ"
+      },
+      "artists": [
+        {
+          "name": "Duckshell",
+          "url": "https://open.spotify.com/artist/0UwipkMBTtmv6dORNlafC9"
+        }
+      ],
+      "duration_ms": 247246,
+      "name": "\u00c9rkez\u0151s Indul\u00f3",
+      "url": "https://open.spotify.com/track/7n6PZ0ZFy3G7UDNWe7NcFP"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Jerik\u00f3",
         "url": "https://open.spotify.com/album/455HvLY620gM3Ia8tO7JR7"
@@ -709,55 +693,7 @@
       "url": "https://open.spotify.com/track/2buK5D1SetmgAPAl10tCq3"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Hirtelen m\u00e9ly\u00fcl",
-        "url": "https://open.spotify.com/album/1JpVOO3Ncy4yNWk8yawm0R"
-      },
-      "artists": [
-        {
-          "name": "cserihanna",
-          "url": "https://open.spotify.com/artist/7MHRzj7k1gqYcJ2P7V8mwl"
-        }
-      ],
-      "duration_ms": 206000,
-      "name": "S\u00d6RSEGG\u0170 L\u00c1NY",
-      "url": "https://open.spotify.com/track/0WNJF2hXPt6XmPIYfWrf4s"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "V\u00e1rok R\u00e1d",
-        "url": "https://open.spotify.com/album/2zr6C54DVZWC8pPmPuOThx"
-      },
-      "artists": [
-        {
-          "name": "Kolibri",
-          "url": "https://open.spotify.com/artist/5zNPKDqaFEf8JemuyGaC72"
-        }
-      ],
-      "duration_ms": 169870,
-      "name": "V\u00e1rok R\u00e1d",
-      "url": "https://open.spotify.com/track/5ilhxSrCOfJSQNYfC022mT"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "plusz egy (+1)",
-        "url": "https://open.spotify.com/album/2BBLfh0N2WWcBo7G7KVHgv"
-      },
-      "artists": [
-        {
-          "name": "Carson Coma",
-          "url": "https://open.spotify.com/artist/1q7g5SBAxtjizS3Vcof6Y6"
-        }
-      ],
-      "duration_ms": 209449,
-      "name": "plusz egy (+1)",
-      "url": "https://open.spotify.com/track/1ibXEymBvy9ZX8alE2dFoh"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "\u00daszunk az \u00e1rral",
         "url": "https://open.spotify.com/album/1EtIyDqDAdNQc7LbZmGrku"
@@ -773,43 +709,7 @@
       "url": "https://open.spotify.com/track/6nHlJ0Iq3lGzggoQ3v1OHj"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Tegnapr\u00f3l",
-        "url": "https://open.spotify.com/album/3VzA5HgPg0K40vanfTIOCQ"
-      },
-      "artists": [
-        {
-          "name": "Indigo",
-          "url": "https://open.spotify.com/artist/7JpalwREu08h1nkdkmh2ZA"
-        },
-        {
-          "name": "sosehol",
-          "url": "https://open.spotify.com/artist/69McIb2evNk4IXDj7pipai"
-        }
-      ],
-      "duration_ms": 179580,
-      "name": "\u00dct\u00f6tt kopott",
-      "url": "https://open.spotify.com/track/2iF0jIPxbWCe0KstpEYgt5"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "\u00c9rkez\u0151s Indul\u00f3",
-        "url": "https://open.spotify.com/album/22wXi4UKNsLpG0EQX9enfZ"
-      },
-      "artists": [
-        {
-          "name": "Duckshell",
-          "url": "https://open.spotify.com/artist/0UwipkMBTtmv6dORNlafC9"
-        }
-      ],
-      "duration_ms": 247246,
-      "name": "\u00c9rkez\u0151s Indul\u00f3",
-      "url": "https://open.spotify.com/track/7n6PZ0ZFy3G7UDNWe7NcFP"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Jazzbois Around The World",
         "url": "https://open.spotify.com/album/0NckwWyCO69wyU3JM7v3PN"
@@ -829,23 +729,7 @@
       "url": "https://open.spotify.com/track/3eaTbDqn8wAbKvhbK2j0Nd"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Sz\u00edven \u00fctnek a m\u00e9lyek",
-        "url": "https://open.spotify.com/album/31fF9TEfPk5yCoVrmiGz1o"
-      },
-      "artists": [
-        {
-          "name": "Lenkke_",
-          "url": "https://open.spotify.com/artist/4tX2dLblK9T1yJ9s6dYjZr"
-        }
-      ],
-      "duration_ms": 270830,
-      "name": "Sz\u00edven \u00fctnek a m\u00e9lyek",
-      "url": "https://open.spotify.com/track/7cpvbgMfldIejIVFMpUiVZ"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "A sz\u00edv vezet",
         "url": "https://open.spotify.com/album/5kVYf3Gm7wgk1F7Jjcm3Lm"
@@ -865,7 +749,7 @@
       "url": "https://open.spotify.com/track/4DYbJ4osRQVvzr5Stzq22q"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Sehovaval\u00f3",
         "url": "https://open.spotify.com/album/59MgYQgY8TPlQLIZ5UwZu4"
@@ -885,7 +769,7 @@
       "url": "https://open.spotify.com/track/40H2mLXeC2gxJuQPzpyWhT"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Blicc",
         "url": "https://open.spotify.com/album/6XjzZGNmJh7cAfrxI5WiKS"
@@ -901,7 +785,23 @@
       "url": "https://open.spotify.com/track/2lXERDGIK7xnA6klLbMFy6"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Sz\u00edven \u00fctnek a m\u00e9lyek",
+        "url": "https://open.spotify.com/album/31fF9TEfPk5yCoVrmiGz1o"
+      },
+      "artists": [
+        {
+          "name": "Lenkke_",
+          "url": "https://open.spotify.com/artist/4tX2dLblK9T1yJ9s6dYjZr"
+        }
+      ],
+      "duration_ms": 270830,
+      "name": "Sz\u00edven \u00fctnek a m\u00e9lyek",
+      "url": "https://open.spotify.com/track/7cpvbgMfldIejIVFMpUiVZ"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "IM\u00c1G\u00d3",
         "url": "https://open.spotify.com/album/6a7Dw3UNp2o57zyLn2vFeQ"
@@ -917,23 +817,27 @@
       "url": "https://open.spotify.com/track/6lqGo3OzCYhPGIX4IRZYDT"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Az a szerelem",
-        "url": "https://open.spotify.com/album/4Cm8J5Zn1umsJcHpUvYwnh"
+        "name": "Gondolatok / Budapest Juke",
+        "url": "https://open.spotify.com/album/54CwBk0xvXiVulVD16c0BT"
       },
       "artists": [
         {
-          "name": "Blahalouisiana",
-          "url": "https://open.spotify.com/artist/0W2LWS5PPbVl0f6prrMcoP"
+          "name": "\u00c0b\u00e1se",
+          "url": "https://open.spotify.com/artist/0oXcSv2sZaRTblkhsDHnba"
+        },
+        {
+          "name": "Otis Sandsj\u00f6",
+          "url": "https://open.spotify.com/artist/6diHo4GRFDIubnyPcfdt44"
         }
       ],
-      "duration_ms": 293888,
-      "name": "Az a szerelem",
-      "url": "https://open.spotify.com/track/1NjWjcJmIL9QMXes0R1nWz"
+      "duration_ms": 151693,
+      "name": "Gondolatok / Budapest Juke",
+      "url": "https://open.spotify.com/track/32y1hCqBAVI0muf5t0V4I1"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "buligyilkos",
         "url": "https://open.spotify.com/album/5yDcPJnMl1F01uAYXuT1ah"
@@ -949,7 +853,23 @@
       "url": "https://open.spotify.com/track/1GeJtHPMPHRrYkA4jX3MDb"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Az a szerelem",
+        "url": "https://open.spotify.com/album/4Cm8J5Zn1umsJcHpUvYwnh"
+      },
+      "artists": [
+        {
+          "name": "Blahalouisiana",
+          "url": "https://open.spotify.com/artist/0W2LWS5PPbVl0f6prrMcoP"
+        }
+      ],
+      "duration_ms": 293888,
+      "name": "Az a szerelem",
+      "url": "https://open.spotify.com/track/1NjWjcJmIL9QMXes0R1nWz"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "TRANSFORMANIA",
         "url": "https://open.spotify.com/album/43q2bqCPhvFRjIC6p64VtO"
@@ -965,23 +885,7 @@
       "url": "https://open.spotify.com/track/01P21N3rbuulKkskjgDXCI"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "SZ\u00d3LNI KELL",
-        "url": "https://open.spotify.com/album/47JjFF1Xmb9vnGFSLbTV1l"
-      },
-      "artists": [
-        {
-          "name": "HIPERKARMA",
-          "url": "https://open.spotify.com/artist/3I4YFS0OzOA9yDOu0hcGqs"
-        }
-      ],
-      "duration_ms": 223386,
-      "name": "KICSIKE F\u00c9NY",
-      "url": "https://open.spotify.com/track/0zSJD8hIVRARlAXr6zLnWb"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "\u00c9LEK \u00c9S VIRULOK",
         "url": "https://open.spotify.com/album/0PuEl5Tdjlt0bF4vFdzUaT"
@@ -1001,7 +905,39 @@
       "url": "https://open.spotify.com/track/7EknOyrrRIVBQNWrwOkuSl"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "SZ\u00d3LNI KELL",
+        "url": "https://open.spotify.com/album/47JjFF1Xmb9vnGFSLbTV1l"
+      },
+      "artists": [
+        {
+          "name": "HIPERKARMA",
+          "url": "https://open.spotify.com/artist/3I4YFS0OzOA9yDOu0hcGqs"
+        }
+      ],
+      "duration_ms": 223386,
+      "name": "KICSIKE F\u00c9NY",
+      "url": "https://open.spotify.com/track/0zSJD8hIVRARlAXr6zLnWb"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "1%",
+        "url": "https://open.spotify.com/album/7CS8xqnsr8hihSZBNGH69n"
+      },
+      "artists": [
+        {
+          "name": "Kolibri",
+          "url": "https://open.spotify.com/artist/5zNPKDqaFEf8JemuyGaC72"
+        }
+      ],
+      "duration_ms": 218675,
+      "name": "1%",
+      "url": "https://open.spotify.com/track/3nMdLmpwXWPE8JtJ8bQQVn"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Vadvir\u00e1g",
         "url": "https://open.spotify.com/album/1Gw3DCeIDdhIBPv3TtRdFV"
@@ -1021,39 +957,7 @@
       "url": "https://open.spotify.com/track/3KH2XUm2Zybsd5Nt1l6vjW"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Tell Me",
-        "url": "https://open.spotify.com/album/2ULTvsSBYu727gTsgab8Ln"
-      },
-      "artists": [
-        {
-          "name": "Saya No\u00e9",
-          "url": "https://open.spotify.com/artist/563nLkswIGnyeDcdWHeead"
-        }
-      ],
-      "duration_ms": 205688,
-      "name": "Tell Me",
-      "url": "https://open.spotify.com/track/6AzZIx5XOcopwhj08yavjk"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "1%",
-        "url": "https://open.spotify.com/album/7CS8xqnsr8hihSZBNGH69n"
-      },
-      "artists": [
-        {
-          "name": "Kolibri",
-          "url": "https://open.spotify.com/artist/5zNPKDqaFEf8JemuyGaC72"
-        }
-      ],
-      "duration_ms": 218675,
-      "name": "1%",
-      "url": "https://open.spotify.com/track/3nMdLmpwXWPE8JtJ8bQQVn"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "csendh\u00e1bor\u00edt\u00e1s?!",
         "url": "https://open.spotify.com/album/1xjOE1GQmQQzq0OCae1XMl"
@@ -1069,23 +973,23 @@
       "url": "https://open.spotify.com/track/4eMZw6XRSLEXrVWLmXCgyq"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Pillang\u00f3hat\u00e1s",
-        "url": "https://open.spotify.com/album/1qA0swttSHDYjbQ3cwOX5Y"
+        "name": "Tell Me",
+        "url": "https://open.spotify.com/album/2ULTvsSBYu727gTsgab8Ln"
       },
       "artists": [
         {
-          "name": "T\u00f3th Abig\u00e9l",
-          "url": "https://open.spotify.com/artist/4Cm5LvpsuI6maYo55R7CaS"
+          "name": "Saya No\u00e9",
+          "url": "https://open.spotify.com/artist/563nLkswIGnyeDcdWHeead"
         }
       ],
-      "duration_ms": 138351,
-      "name": "Pillang\u00f3hat\u00e1s",
-      "url": "https://open.spotify.com/track/5L9mdXBFc2g6l2XmfSsSJN"
+      "duration_ms": 205688,
+      "name": "Tell Me",
+      "url": "https://open.spotify.com/track/6AzZIx5XOcopwhj08yavjk"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "NEM N\u00c9M\u00cdTHATTOK EL",
         "url": "https://open.spotify.com/album/2R1Psv1ZPyF3FggKde4rfp"
@@ -1101,7 +1005,7 @@
       "url": "https://open.spotify.com/track/7hiLmgxXlxzfpOQlfqeBU0"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Vadnyugati",
         "url": "https://open.spotify.com/album/2HOkcyEGG8wrf8bGrLdj1O"
@@ -1121,7 +1025,23 @@
       "url": "https://open.spotify.com/track/5oPCKEKVVbcu7WwvLr5Lrn"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Pillang\u00f3hat\u00e1s",
+        "url": "https://open.spotify.com/album/1qA0swttSHDYjbQ3cwOX5Y"
+      },
+      "artists": [
+        {
+          "name": "T\u00f3th Abig\u00e9l",
+          "url": "https://open.spotify.com/artist/4Cm5LvpsuI6maYo55R7CaS"
+        }
+      ],
+      "duration_ms": 138351,
+      "name": "Pillang\u00f3hat\u00e1s",
+      "url": "https://open.spotify.com/track/5L9mdXBFc2g6l2XmfSsSJN"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "ALL-IN",
         "url": "https://open.spotify.com/album/5OBtMgai6IIIudhnm0hGBz"
@@ -1141,39 +1061,7 @@
       "url": "https://open.spotify.com/track/2y4F6BLHSKnwfaML1PVWk0"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Eddig k\u00e9s\u0151n fek\u00fcdtem le",
-        "url": "https://open.spotify.com/album/4UxNUQrYMao52xRB5CbhFE"
-      },
-      "artists": [
-        {
-          "name": "cserihanna",
-          "url": "https://open.spotify.com/artist/7MHRzj7k1gqYcJ2P7V8mwl"
-        }
-      ],
-      "duration_ms": 181121,
-      "name": "A nyaral\u00f3 terasz\u00e1n",
-      "url": "https://open.spotify.com/track/3ZWlG6uEp0wZldavExZVWG"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
-      "album": {
-        "name": "Gy\u00f6ny\u00f6r\u0171 Rendetlens\u00e9g",
-        "url": "https://open.spotify.com/album/3g6kFvFJ0eJdymybxhynlr"
-      },
-      "artists": [
-        {
-          "name": "Blahalouisiana",
-          "url": "https://open.spotify.com/artist/0W2LWS5PPbVl0f6prrMcoP"
-        }
-      ],
-      "duration_ms": 259624,
-      "name": "Gy\u00f6ny\u00f6r\u0171 Rendetlens\u00e9g",
-      "url": "https://open.spotify.com/track/7hA3VR2GHMbddFVTw2QJ5K"
-    },
-    {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Portug\u00edzer",
         "url": "https://open.spotify.com/album/05V71VFk9C52HFiLSLt1Mx"
@@ -1189,7 +1077,59 @@
       "url": "https://open.spotify.com/track/0lnVWY8vppgZX8rfw3twUg"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Eddig k\u00e9s\u0151n fek\u00fcdtem le",
+        "url": "https://open.spotify.com/album/4UxNUQrYMao52xRB5CbhFE"
+      },
+      "artists": [
+        {
+          "name": "cserihanna",
+          "url": "https://open.spotify.com/artist/7MHRzj7k1gqYcJ2P7V8mwl"
+        }
+      ],
+      "duration_ms": 181121,
+      "name": "A nyaral\u00f3 terasz\u00e1n",
+      "url": "https://open.spotify.com/track/3ZWlG6uEp0wZldavExZVWG"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Egy ezer\u00e9ves orsz\u00e1g hangjegyzetei",
+        "url": "https://open.spotify.com/album/3RptKQTe5FcqjNuCPMJYb9"
+      },
+      "artists": [
+        {
+          "name": "\u0414eva",
+          "url": "https://open.spotify.com/artist/2wfO6DMEhzft4IfwM1YzEQ"
+        },
+        {
+          "name": "Zagar",
+          "url": "https://open.spotify.com/artist/3zhmiYvMt6ScobjEnbVB4I"
+        }
+      ],
+      "duration_ms": 228571,
+      "name": "Szikra - Zagar Revision",
+      "url": "https://open.spotify.com/track/1JSHbvNkH0D60lrc0x2uQa"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Gy\u00f6ny\u00f6r\u0171 Rendetlens\u00e9g",
+        "url": "https://open.spotify.com/album/3g6kFvFJ0eJdymybxhynlr"
+      },
+      "artists": [
+        {
+          "name": "Blahalouisiana",
+          "url": "https://open.spotify.com/artist/0W2LWS5PPbVl0f6prrMcoP"
+        }
+      ],
+      "duration_ms": 259624,
+      "name": "Gy\u00f6ny\u00f6r\u0171 Rendetlens\u00e9g",
+      "url": "https://open.spotify.com/track/7hA3VR2GHMbddFVTw2QJ5K"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "z\u00fagj sz\u00e9l",
         "url": "https://open.spotify.com/album/053TgtTiFDCDCL9v3S3cDS"
@@ -1205,27 +1145,23 @@
       "url": "https://open.spotify.com/track/0R1J9WiI9xyMppsuLJKRYU"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "LAKKATLAN SZEEGET",
-        "url": "https://open.spotify.com/album/5AtXdTEllUA0nbKhC1iyQI"
+        "name": "MEREDEK",
+        "url": "https://open.spotify.com/album/1MI1354mgUMkUVthQPX2of"
       },
       "artists": [
         {
-          "name": "cibi",
-          "url": "https://open.spotify.com/artist/3e1iDJzrvTCdGOzTCjuiuf"
-        },
-        {
-          "name": "ROSE MAY",
-          "url": "https://open.spotify.com/artist/3xAMdoZgV5uPPm6qeZl08I"
+          "name": "Lenkke_",
+          "url": "https://open.spotify.com/artist/4tX2dLblK9T1yJ9s6dYjZr"
         }
       ],
-      "duration_ms": 165000,
-      "name": "DONEKIRK",
-      "url": "https://open.spotify.com/track/019GjG59HXJGly9yuhDb7n"
+      "duration_ms": 191250,
+      "name": "MEREDEK",
+      "url": "https://open.spotify.com/track/3I95UyZXJ3vEJBkyhv6JEu"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "N\u00e1rcisz",
         "url": "https://open.spotify.com/album/2Ds2rjH6PrfQ5c6VTqUqLK"
@@ -1249,10 +1185,30 @@
       "url": "https://open.spotify.com/track/7DEz8GHB8LxhYNgamY9zXa"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Utcasarki f\u00e9ny",
-        "url": "https://open.spotify.com/album/1V3e1jy9kToUikxhzK7Ges"
+        "name": "LAKKATLAN SZEEGET",
+        "url": "https://open.spotify.com/album/5AtXdTEllUA0nbKhC1iyQI"
+      },
+      "artists": [
+        {
+          "name": "cibi",
+          "url": "https://open.spotify.com/artist/3e1iDJzrvTCdGOzTCjuiuf"
+        },
+        {
+          "name": "ROSE MAY",
+          "url": "https://open.spotify.com/artist/3xAMdoZgV5uPPm6qeZl08I"
+        }
+      ],
+      "duration_ms": 165000,
+      "name": "DONEKIRK",
+      "url": "https://open.spotify.com/track/019GjG59HXJGly9yuhDb7n"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "leszarom",
+        "url": "https://open.spotify.com/album/5b0DXRW0KKSoHdLeZlDwmT"
       },
       "artists": [
         {
@@ -1260,12 +1216,12 @@
           "url": "https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe"
         }
       ],
-      "duration_ms": 190724,
-      "name": "Utcasarki f\u00e9ny",
-      "url": "https://open.spotify.com/track/4hXUyPaRvIleZ0kyxfFw8R"
+      "duration_ms": 161000,
+      "name": "leszarom",
+      "url": "https://open.spotify.com/track/06o0WCrrk7cejkfVVIzvLw"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "MR. CITYWIDE",
         "url": "https://open.spotify.com/album/68sblQXoXXUG7KHyXw6RGz"
@@ -1289,7 +1245,23 @@
       "url": "https://open.spotify.com/track/08m9oJ1bpBWLl1k66Uk7LS"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "TE HIB\u00c1D",
+        "url": "https://open.spotify.com/album/5Rvn8nHAah36fq0hfv2p9W"
+      },
+      "artists": [
+        {
+          "name": "Szabikeyz",
+          "url": "https://open.spotify.com/artist/7cyFxt9SpkC7aQb8yULboZ"
+        }
+      ],
+      "duration_ms": 175609,
+      "name": "TE HIB\u00c1D",
+      "url": "https://open.spotify.com/track/0fQnEumbJjq7Az4j3iIQ6l"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "AK\u00c1RKIFIA",
         "url": "https://open.spotify.com/album/0TvpE8pe9RGmp5hP6S9Nk7"
@@ -1305,7 +1277,7 @@
       "url": "https://open.spotify.com/track/3S1PfBDw6xuePLFD7fH0WD"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "Harmincvalah\u00e1ny",
         "url": "https://open.spotify.com/album/48NeJ5HjTPHbp56HwP9dYW"
@@ -1321,10 +1293,26 @@
       "url": "https://open.spotify.com/track/1YcmGlWobFYsT03A4I0kmE"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Menj",
-        "url": "https://open.spotify.com/album/3eiwFheSvjaecLq4PpNsB9"
+        "name": "Utcasarki f\u00e9ny",
+        "url": "https://open.spotify.com/album/1V3e1jy9kToUikxhzK7Ges"
+      },
+      "artists": [
+        {
+          "name": "Art\u016br Rambo",
+          "url": "https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe"
+        }
+      ],
+      "duration_ms": 190724,
+      "name": "Utcasarki f\u00e9ny",
+      "url": "https://open.spotify.com/track/4hXUyPaRvIleZ0kyxfFw8R"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "\u00f6szt\u00f6nl\u00e9ny",
+        "url": "https://open.spotify.com/album/004wN5oBtLrQXu2aG81bpp"
       },
       "artists": [
         {
@@ -1332,12 +1320,12 @@
           "url": "https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw"
         }
       ],
-      "duration_ms": 227391,
-      "name": "Menj",
-      "url": "https://open.spotify.com/track/7kk5ouFxBgw5e2TZitUsZ9"
+      "duration_ms": 255804,
+      "name": "\u00f6szt\u00f6nl\u00e9ny",
+      "url": "https://open.spotify.com/track/4QTDgBwVECjKz17iMlTCN0"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
         "name": "kurvanagy ???",
         "url": "https://open.spotify.com/album/5rtV49XeYdexhaF7uk0N5W"
@@ -1353,68 +1341,88 @@
       "url": "https://open.spotify.com/track/5BwHgUkJOPriDnrH5RNEwc"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "i was wrong",
-        "url": "https://open.spotify.com/album/7EXMGa3bhTuRvarlYcGI05"
+        "name": "MATRJOSKA",
+        "url": "https://open.spotify.com/album/5TK0OmjzbTpWStQMKQMVAo"
       },
       "artists": [
         {
-          "name": "The Anahit",
-          "url": "https://open.spotify.com/artist/1MaK1Vfc104UBALiVspffb"
+          "name": "Fi\u00fak",
+          "url": "https://open.spotify.com/artist/18sTF3DgwshbIZU9vdghG7"
+        },
+        {
+          "name": "WaTa",
+          "url": "https://open.spotify.com/artist/0y4UlAL3MRNRaPWGzZrmT0"
         }
       ],
-      "duration_ms": 178432,
-      "name": "i was wrong",
-      "url": "https://open.spotify.com/track/6YMgZe04qLOXyc84DCyTHN"
+      "duration_ms": 223225,
+      "name": "Matrjoska",
+      "url": "https://open.spotify.com/track/1RvB8t84KFXebj9o1mYWhx"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "T\u00e9lbe \u00e1t",
-        "url": "https://open.spotify.com/album/1zXzbm4fRPft8o8rJBruSQ"
+        "name": "Fel\u00e9m futnak a p\u00f3kok",
+        "url": "https://open.spotify.com/album/5hs1Ppqukjc7Qd8XJK8cvv"
       },
       "artists": [
         {
-          "name": "Kolibri",
-          "url": "https://open.spotify.com/artist/5zNPKDqaFEf8JemuyGaC72"
+          "name": "kisbet\u0171s \u00fcnnepnapok",
+          "url": "https://open.spotify.com/artist/3sZtUBmiswtOEPMBwtBEGt"
         }
       ],
-      "duration_ms": 161280,
-      "name": "T\u00e9lbe \u00e1t",
-      "url": "https://open.spotify.com/track/2yhLSp2tSxQsKdaYBJ1vNl"
+      "duration_ms": 193411,
+      "name": "Igazs\u00e1g",
+      "url": "https://open.spotify.com/track/6VDnsAXtocGGsmynJBN7AC"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Hulljanak r\u00e1m az \u00e9vek",
-        "url": "https://open.spotify.com/album/4M6yJbeE626gvo8PcKg77C"
+        "name": "Fejedbe sz\u00e1llhatn\u00e9k",
+        "url": "https://open.spotify.com/album/1RGRIuB2zfLYXz0FRFye86"
       },
       "artists": [
         {
-          "name": "M\u00e1klik\u0151r",
-          "url": "https://open.spotify.com/artist/1mEClPszmbqTkgnBgQ57Ui"
+          "name": "Art\u016br Rambo",
+          "url": "https://open.spotify.com/artist/6ojhS7hjck7Lztk5mHagHe"
         }
       ],
-      "duration_ms": 258000,
-      "name": "Sosem el\u00e9g",
-      "url": "https://open.spotify.com/track/2iu6Nf7YsIknHMCs09pxEI"
+      "duration_ms": 200375,
+      "name": "Fejedbe sz\u00e1llhatn\u00e9k",
+      "url": "https://open.spotify.com/track/3fcyGUXA3UfovVsi9JYzzj"
     },
     {
-      "added_at": "2026-09-18 15:19:05",
+      "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "H\u00e9ra",
-        "url": "https://open.spotify.com/album/1IEtuvTgixEj2jmiGxOuFc"
+        "name": "Menj",
+        "url": "https://open.spotify.com/album/3eiwFheSvjaecLq4PpNsB9"
       },
       "artists": [
         {
-          "name": "H\u00e9ra Barnab\u00e1s",
-          "url": "https://open.spotify.com/artist/42xKpR9Qeev4I5IFby0WUR"
+          "name": "Aurevoir.",
+          "url": "https://open.spotify.com/artist/51BZWZTWqI7GjrgHw3Wvuw"
         }
       ],
-      "duration_ms": 206829,
-      "name": "4 akkordos sz\u00e1mok",
-      "url": "https://open.spotify.com/track/6Phs4DJE9Vb7mMCZnHIH9m"
+      "duration_ms": 227391,
+      "name": "Menj",
+      "url": "https://open.spotify.com/track/7kk5ouFxBgw5e2TZitUsZ9"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "Tekereg az \u00e9let",
+        "url": "https://open.spotify.com/album/7L8Ppy9sgDdwTK6sCr9NB0"
+      },
+      "artists": [
+        {
+          "name": "Intim Torna Illeg\u00e1l",
+          "url": "https://open.spotify.com/artist/5Eu0ZKYxPuLFCIEmtxzOGV"
+        }
+      ],
+      "duration_ms": 202000,
+      "name": "Tekereg az \u00e9let",
+      "url": "https://open.spotify.com/track/39QcXc8dDjemVeC4DetHuF"
     }
   ],
   "unique_name": "Nemazapop",
