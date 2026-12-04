@@ -4,7 +4,7 @@
 
 > Las mejores novedades emergentes del mundo indie, cada viernes\. Foto: Teo Planell, Azuleja.
 
-1,108 songs - 2 day 9 hr 21 min
+1,108 songs - 2 day 9 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -623,7 +623,7 @@
 | [Me Cago En Tus Muertos](https://open.spotify.com/track/7FNZ22EPTcr0wySdMiHAUX) | [Venga, Bea](https://open.spotify.com/artist/1FV2X3n9fruTFxyjLJA6cM) | [Me Cago En Tus Muertos](https://open.spotify.com/album/7f0cqUGXKaudOdPyMYe2M5) | 2:49 | 2024-08-22 | 2024-09-13 |
 | [Me da igual](https://open.spotify.com/track/5GhPY7com5UF8FOeYUczAF) | [Perfecto Miserable](https://open.spotify.com/artist/48z3nG28oOK5eXgDOCjcon), [pablo morfeo](https://open.spotify.com/artist/2LIf6qH4Lc71sFtILoF9GB) | [Me da igual](https://open.spotify.com/album/4BxtMUES9diwHKdNlYgDjR) | 2:27 | 2026-05-28 | 2026-06-12 |
 | [Me gusta, me encanta](https://open.spotify.com/track/7wtSmwHVOo47FMMdbdgzg3) | [Amatria](https://open.spotify.com/artist/5aINmhPWfAHvZ5qaMdBezq) | [Me gusta, me encanta](https://open.spotify.com/album/330WIzpvpEa3PXSIjwlzu4) | 2:41 | 2025-03-27 | 2026-10-23 |
-| [Me Imagino](https://open.spotify.com/track/2A2RJoq8VLWcQSxqhtEAqD) | [NAZZZ](https://open.spotify.com/artist/6wTmJT0q2BgbcGTYRxEI9j), [Marcelo Oquendo](https://open.spotify.com/artist/7reoMoPFieTkZgSztB0fzt) | [Me Imagino](https://open.spotify.com/album/5daBAyanQoM4kpQukCDxI1) | 2:40 | 2026-12-03 |  |
+| [Me Imagino](https://open.spotify.com/track/2A2RJoq8VLWcQSxqhtEAqD) | [NAZZZ](https://open.spotify.com/artist/6wTmJT0q2BgbcGTYRxEI9j) | [Me Imagino](https://open.spotify.com/album/5daBAyanQoM4kpQukCDxI1) | 2:40 | 2026-12-03 |  |
 | [Me la pegué](https://open.spotify.com/track/5If3lF4jq4JiNAhgcdGo56) | [Delaporte](https://open.spotify.com/artist/1GDip5phlxYzeZ36vnf9kJ) | [Me la pegué](https://open.spotify.com/album/51wfIhnYN76YmKEOyge1fv) | 3:04 | 2024-06-27 | 2024-09-27 |
 | [Me lo invento](https://open.spotify.com/track/2ZEgEmU37LwtUBmFF8hYxV) | [Jimena Amarillo](https://open.spotify.com/artist/29cPgYFoxExwmptUrlnYmm) | [Me lo invento](https://open.spotify.com/album/5OCLobbyMjMBXJ8Iv1ASYj) | 3:15 | 2025-02-13 | 2025-03-07 |
 | [Me Perdono](https://open.spotify.com/track/6xXYaE5cstVvcBhwCJFOGJ) | [Andrés Iwasaki](https://open.spotify.com/artist/62uG1tWKBp8gheU91KT1Fj) | [Me Perdono](https://open.spotify.com/album/3CCGWWOZtZHtWhYiQNa1yA) | 3:20 | 2025-08-07 | 2025-08-29 |
@@ -923,6 +923,7 @@
 | [Sobre tu ventana](https://open.spotify.com/track/1JtwJSA3g5fNAdpgoz269g) | [Rebe](https://open.spotify.com/artist/09JzopXDnVeP5YvaNh7VhF), [AMORE](https://open.spotify.com/artist/2JfbhY0uEDLi1d89RzdU9S) | [Sobre tu ventana](https://open.spotify.com/album/0Yi2dZdkbd58pYZ6AcIG6k) | 3:04 | 2026-02-05 | 2026-05-22 |
 | [Sobrenatural](https://open.spotify.com/track/5cGG2CzNcWygO1Qxc8K4X4) | [Besmaya](https://open.spotify.com/artist/1yk1KXKWdvXVUC1TLAnO97) | [Sobrenatural](https://open.spotify.com/album/5GhvmERcZCHt8D4BUrQgRd) | 2:58 | 2025-05-08 | 2025-12-05 |
 | [socios fundadores](https://open.spotify.com/track/5pRZdE0dOEj8v1Faic3nTR) | [diego vega](https://open.spotify.com/artist/6ag0VsoRhre1BF6GBwWyU7) | [socios fundadores](https://open.spotify.com/album/0nX4FTalEQWy0WD7AoYNAV) | 3:00 | 2025-11-13 | 2026-01-23 |
+| [Sol en la piel](https://open.spotify.com/track/1oRdObZKB1L2G5mlliIxdk) | [IZARO](https://open.spotify.com/artist/2brDaxeIxhXevIcKDrGMAb) | [ARKITEKTURA](https://open.spotify.com/album/5S8Z2vDYWQxlNwokhs5VKR) | 3:06 | 2026-12-03 |  |
 | [Soldado Herido](https://open.spotify.com/track/6Y6Aba9CTircJuuwHlTNtD) | [Queidem](https://open.spotify.com/artist/1Rhh50B7hX1KLom9agA3Cf) | [Soldado Herido](https://open.spotify.com/album/2ufrduUFGxNZqrXlt2bXrY) | 3:57 | 2026-11-19 |  |
 | [Soldados Subacuáticos](https://open.spotify.com/track/0Uy9t4zfESnwJmSORA9Gsd) | [Roy Borland](https://open.spotify.com/artist/5Vr2AKX7BHkLTslxmuSMF7) | [Considérame](https://open.spotify.com/album/0WCE80Kl32TjYzQSWPih0m) | 4:57 | 2025-06-26 | 2025-12-19 |
 | [Solenoide](https://open.spotify.com/track/1HTBa703p7HUyf44nh8EV7) | [Marcelo Criminal](https://open.spotify.com/artist/1SPSd5y08FaINSXacHnqVK) | [Falto de Consuelo y Oro](https://open.spotify.com/album/44FSHQfpi1oOvnkhblwSal) | 2:12 | 2026-10-29 | 2026-11-13 |
@@ -1008,7 +1009,6 @@
 | [Tormenta de Verano](https://open.spotify.com/track/2VxJ25Mth6Sgo1s8gJJmcL) | [Ciao Marina](https://open.spotify.com/artist/2Xhr9xrjtvIj1mmkUDUUTo) | [Tormenta de Verano](https://open.spotify.com/album/7xOmZtxBm956kqWkq5IkR9) | 2:14 | 2026-05-21 |  |
 | [Toujours oui <3](https://open.spotify.com/track/0G2h1Z7o0xLIkhCyPnUrGO) | [Yoly Saa](https://open.spotify.com/artist/599d8L6EF6XYR133olSRTW) | [Toujours oui <3](https://open.spotify.com/album/641w6gi2pPsJG6kcQU6vcA) | 3:25 | 2026-07-02 | 2026-07-10 |
 | [TRABAJAR EN VERANO](https://open.spotify.com/track/6lTJGk4VIeMViR74OiCzsT) | [HORROCRUX](https://open.spotify.com/artist/1voKh33KLw9EzZHBms3NzW) | [AMARILLO VERANO](https://open.spotify.com/album/2HLAjP0WXLbYbWCFF03TZP) | 2:40 | 2025-08-07 | 2025-10-31 |
-| [Track 12](https://open.spotify.com/track/1oRdObZKB1L2G5mlliIxdk) | [IZARO](https://open.spotify.com/artist/2brDaxeIxhXevIcKDrGMAb) | [ARKITEKTURA](https://open.spotify.com/album/5S8Z2vDYWQxlNwokhs5VKR) | 0:00 | 2026-12-03 |  |
 | [TRAGEDIA](https://open.spotify.com/track/1FnRaQDk3s7RkWBXKmnuLv) | [Marta Sango](https://open.spotify.com/artist/4rVronLhqEXcfu8CjCmLQv) | [TRAGEDIA](https://open.spotify.com/album/6zTRAEX6goxJb5wXBqoSLO) | 2:30 | 2026-07-09 | 2026-07-17 |
 | [Traigo](https://open.spotify.com/track/00mZ0Ic1WKL41QD1dIXr0g) | [La Plazuela](https://open.spotify.com/artist/3iNrNJ38T7OEaI1UofQcIB), [DeLasRosas](https://open.spotify.com/artist/5zMRHPAISUGTHuFZkpaH4b) | [Traigo](https://open.spotify.com/album/6qUy1RwN6e2weEtEj00OJp) | 4:07 | 2026-11-05 |  |
 | [Tres Otoños \(feat\. alberto.vela\)](https://open.spotify.com/track/0cHAaDELCxNqaGfz9GMwWf) | [Colectivo Panamera](https://open.spotify.com/artist/7aFW3s8aXxis0oiGyOM3Yw), [alberto.vela](https://open.spotify.com/artist/56BJ9TARPYDpPBpxwDdNok) | [Tres Otoños \(feat\. alberto.vela\)](https://open.spotify.com/album/1SqBggflYIVC1nFyj9dXYB) | 3:51 | 2024-06-27 | 2025-03-28 |

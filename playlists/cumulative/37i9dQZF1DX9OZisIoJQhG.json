@@ -1315,6 +1315,24 @@
     },
     {
       "album": {
+        "name": "Latin American Suite No. 1 for String Quintet",
+        "url": "https://open.spotify.com/album/2GCs2foFjpOIyQRlaAve4T"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Marcondes",
+          "url": "https://open.spotify.com/artist/2mD77cPDGmHGBrJoSa5fS5"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179591,
+      "name": "Latin American Suite No. 1: III. Canci\u00f3n de Cuna",
+      "url": "https://open.spotify.com/track/2xQgjVA1M4aKo215KKeB2v"
+    },
+    {
+      "album": {
         "name": "Avec Esprit: Gouvy, M\u00e9lan-Gu\u00e9roult, Saint-Saens, Ysaye",
         "url": "https://open.spotify.com/album/6zqdSi4fgfl5Y1IGJbFgsI"
       },
@@ -2007,6 +2025,28 @@
     },
     {
       "album": {
+        "name": "Debussy: R\u00eaverie, CD 76",
+        "url": "https://open.spotify.com/album/2W0kS2snDbRyZkpaTpJI4j"
+      },
+      "artists": [
+        {
+          "name": "Claude Debussy",
+          "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
+        },
+        {
+          "name": "Bruce Liu",
+          "url": "https://open.spotify.com/artist/3GMPZX0AZo90KkPjFpgPT9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259799,
+      "name": "R\u00eaverie, CD 76",
+      "url": "https://open.spotify.com/track/3VXIpxYMlX4GMSbR2Ijerb"
+    },
+    {
+      "album": {
         "name": "Cello Moods",
         "url": "https://open.spotify.com/album/7i83TEHhrYpSdiemOVqajE"
       },
@@ -2322,6 +2362,28 @@
       "duration_ms": 263826,
       "name": "Suite bergamasque, CD 82: III. Clair de lune - Recorded 2017",
       "url": "https://open.spotify.com/track/26KykHLogeIep4OrurliDS"
+    },
+    {
+      "album": {
+        "name": "Symphonic Etudes, Op. 13: Additional Variation V",
+        "url": "https://open.spotify.com/album/3JsRAyno6EMqLXbCGl6mSh"
+      },
+      "artists": [
+        {
+          "name": "Schumann",
+          "url": "https://open.spotify.com/artist/0vlBgnKZcebJYVZruCPPpC"
+        },
+        {
+          "name": "Zlata Chochieva",
+          "url": "https://open.spotify.com/artist/17Lk8hvcGG9cqBLZUNHFSj"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 113000,
+      "name": "Symphonic Etudes, Op. 13: Additional Variation V",
+      "url": "https://open.spotify.com/track/6DmGWFq1QCX5VvECGjnj06"
     },
     {
       "album": {

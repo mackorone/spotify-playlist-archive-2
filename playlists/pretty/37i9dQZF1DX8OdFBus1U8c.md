@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8OdFBus1U8c.md) - [plain]
 
 > Best of Malayalam Hip\-Hop! <br/>Cover :  Fejo
 
-[Spotify](https://open.spotify.com/user/spotify) - 215,423 likes - 100 songs - 4 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 215,410 likes - 100 songs - 4 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8OdFBus1U8c.md) - [plain]
 | 7 | [Qadr](https://open.spotify.com/track/5H0K0T8FhjNJXcqEq6g9io) | [PARAVA 98](https://open.spotify.com/artist/1tm6Pu0OuBh3EL762k7AKc), [AZWIN](https://open.spotify.com/artist/79AwAZkhxUkl7fsIrYcdE8) | [Qadr](https://open.spotify.com/album/2GJVZdm6L4zbHcrK9ZKbDk) | 3:16 |
 | 8 | [KALYANI](https://open.spotify.com/track/2Uyj6K6mSaFTZsPvov415i) | [ARJN](https://open.spotify.com/artist/5j2JTk8JqepIgv1zxYOuIi), [KDS](https://open.spotify.com/artist/41opZo9bHh8CZoIdR3IgP7), [FIFTY4](https://open.spotify.com/artist/1NApv6DzDP19uLuxJ0CuuP), [RONN](https://open.spotify.com/artist/6jw1jO7iGLcrQyXL1Ia0IW) | [KALYANI](https://open.spotify.com/album/5MwY2xvTLLDNXi3qiX0GhF) | 3:54 |
 | 9 | [Return Of The Dragon Machi](https://open.spotify.com/track/4Wu2mjty32wB7Fh4thxcrH) | [Hiphop Tamizha](https://open.spotify.com/artist/7zFBW2JxM4bgTTKxCRcS8Q), [Fejo](https://open.spotify.com/artist/3bJ59Z94USftWXWfO7vCH3) | [Return Of The Dragon Machi](https://open.spotify.com/album/0OrWRSFfebQOSFSmVAa2hA) | 3:03 |
-| 10 | [Pada Orukkam \(From "Eden"\)](https://open.spotify.com/track/7vHxQ3p7bhKZcvYETjPJoA) | [P S Ajmal Shah](https://open.spotify.com/artist/6UfrHGnTCdPQQvvB8XHPtR), [Tasi](https://open.spotify.com/artist/4Wz5b2upw4vwm0tFSCZd5F) | [Pada Orukkam \(From "Eden"\)](https://open.spotify.com/album/5XtMXLmL8U2kzX0vTElFP4) | 1:58 |
+| 10 | [Pada Orukkam \(From "Eden"\)](https://open.spotify.com/track/7vHxQ3p7bhKZcvYETjPJoA) | [P S Ajmal Shah](https://open.spotify.com/artist/6UfrHGnTCdPQQvvB8XHPtR), [Tasi](https://open.spotify.com/artist/4Wz5b2upw4vwm0tFSCZd5F) | [Pada Orukkam \(From "Eden"\)](https://open.spotify.com/album/5XtMXLmL8U2kzX0vTElFP4) | 2:01 |
 | 11 | [Kaappi](https://open.spotify.com/track/6xu5geso9UchGDOgwF7JNB) | [GABRI](https://open.spotify.com/artist/4NPVKDDjJUl4qJX0soxyng), [copiedthecat](https://open.spotify.com/artist/1t3dzWfQqSMa3uIziPcWBO) | [Kaappi](https://open.spotify.com/album/45VrGt6lhX9JXMrfOjgFUi) | 2:08 |
 | 12 | [Finest](https://open.spotify.com/track/1YhkSGnyemK53ikFfrLt2e) | [JoozBoi](https://open.spotify.com/artist/5ItUqOqMzREwyVLXQfunk9) | [Finest](https://open.spotify.com/album/6KXQ1iFcamHgSWg0H8Uxn9) | 2:42 |
 | 13 | [Puthu Malayalam](https://open.spotify.com/track/29In13wdNnEmHWhAYnfwb2) | [VKDKV](https://open.spotify.com/artist/2is3kAPzIxjgRHXd9qZB3n), [$OB](https://open.spotify.com/artist/5oHn5LClD58CLpCSa2gBBd) | [Puthu Malayalam](https://open.spotify.com/album/5UAHNjF0aD5qB2yWEeJFKo) | 3:01 |

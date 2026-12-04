@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0AMssoUKCz7.md) - [plain]
 
 > Take down the tempo but keep the dance party going with the biggest tropical house jams.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,343,811 likes - 200 songs - 9 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,343,666 likes - 200 songs - 9 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -198,8 +198,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0AMssoUKCz7.md) - [plain]
 | 188 | [You Make Me Feel Alive](https://open.spotify.com/track/7qyyRciWnIXp1Bv56xnFrm) | [Bobby & Djenko](https://open.spotify.com/artist/66FPEh7FWHOM30bckLmOux) | [Burning Up EP](https://open.spotify.com/album/0BaMRGO3uK8zIa6SESoVjq) | 3:47 |
 | 189 | [Hey, Soul Sister](https://open.spotify.com/track/3xSk2fq9Fo8iFt6VeHcxCA) | [James Lacey](https://open.spotify.com/artist/1aT67zKHExe9eCqc0Ny0GG), [Little Venice](https://open.spotify.com/artist/3CO23gK5THkoucYiRmPMAo), [Lesley Rains](https://open.spotify.com/artist/4N3lWor0nvoakWuvOugOU4) | [Hey, Soul Sister](https://open.spotify.com/album/66cMm7Bg1zcV8XgVEIQRmA) | 2:45 |
 | 190 | [Losing My Religion](https://open.spotify.com/track/3eAPgAxZ1A7FNEKKROOfNj) | [Braaten](https://open.spotify.com/artist/0odPXKGYqtTpiWJFBhqyVB), [Tom Bailey](https://open.spotify.com/artist/6nUOrgkHVLMY7Zoe3IXQhJ) | [Losing My Religion](https://open.spotify.com/album/22wgZ3xbP89yLJoNYjkgzp) | 3:19 |
-| 191 | [Show Me Love \- EDX Remix / Radio Edit](https://open.spotify.com/track/4bAmAVdks2Y84VNVVLXFwN) | [Sam Feldt](https://open.spotify.com/artist/20gsENnposVs2I4rQ5kvrf), [Kimberly Anne](https://open.spotify.com/artist/3dfslm6CkJXlsvGSQxGgxt), [EDX](https://open.spotify.com/artist/7GMot9WvBYqhhJz92vhBp6) | [Show Me Love \(Remixes 2\)](https://open.spotify.com/album/3Lyu7NctI2QfKiO6eLHjsb) | 3:00 |
-| 192 | [One Headlight](https://open.spotify.com/track/72gWe2ylvTGOfvYqhZkCPP) | [Nate VanDeusen](https://open.spotify.com/artist/125PCXGTE6sFhvG8w0EnvU), [Bayshore Court](https://open.spotify.com/artist/0lMvjrlg2CPHQiVHPIzdDg) | [One Headlight](https://open.spotify.com/album/4IF9h4GCADDPRJKs8avQvi) | 2:28 |
+| 191 | [One Headlight](https://open.spotify.com/track/72gWe2ylvTGOfvYqhZkCPP) | [Nate VanDeusen](https://open.spotify.com/artist/125PCXGTE6sFhvG8w0EnvU), [Bayshore Court](https://open.spotify.com/artist/0lMvjrlg2CPHQiVHPIzdDg) | [One Headlight](https://open.spotify.com/album/4IF9h4GCADDPRJKs8avQvi) | 2:28 |
+| 192 | [Show Me Love \- EDX Remix / Radio Edit](https://open.spotify.com/track/4bAmAVdks2Y84VNVVLXFwN) | [Sam Feldt](https://open.spotify.com/artist/20gsENnposVs2I4rQ5kvrf), [Kimberly Anne](https://open.spotify.com/artist/3dfslm6CkJXlsvGSQxGgxt), [EDX](https://open.spotify.com/artist/7GMot9WvBYqhhJz92vhBp6) | [Show Me Love \(Remixes 2\)](https://open.spotify.com/album/3Lyu7NctI2QfKiO6eLHjsb) | 3:00 |
 | 193 | [Coming With You](https://open.spotify.com/track/37dOHwcr6tqyELw6SH8uxw) | [Horizon Blue](https://open.spotify.com/artist/2vOzV5WdvOYH3K1NJyt7wb), [Felix Samuel](https://open.spotify.com/artist/2FMdAViOScZVhMjAunoYNK) | [Coming With You](https://open.spotify.com/album/6oRJdhphLtxg8IaTIWYjXP) | 2:19 |
 | 194 | [Fallin' In Love](https://open.spotify.com/track/2YDJCPY2OwX6j5pMUPUhY4) | [Ruxolf](https://open.spotify.com/artist/35UJGn6qRHJ2rWqWJl9ps5), [Marphil](https://open.spotify.com/artist/24ADYkDVoc2vnB6P2Fs1R1) | [Fallin' In Love](https://open.spotify.com/album/643BjQv5phRpMGFRKOBJ9K) | 2:38 |
 | 195 | [Find Paradise](https://open.spotify.com/track/63NfJVW76BRuph6WFmTZo2) | [Sunset Oasis](https://open.spotify.com/artist/4id2I8vbOlykCeD2GTkZua), [Sean Blanc](https://open.spotify.com/artist/5zOgJO7Uyh5ALdB7Ts9vxt), [Femi](https://open.spotify.com/artist/5Vbv7OzVGfjFx60pwBEDke) | [Find Paradise](https://open.spotify.com/album/6CofROrbKT9g5kE05T97YE) | 2:43 |

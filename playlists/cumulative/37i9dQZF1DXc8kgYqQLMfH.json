@@ -326,7 +326,7 @@
       ],
       "date_added": "2023-02-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 146823,
       "name": "A better day",
       "url": "https://open.spotify.com/track/5zS0cbkkN08L77RKpixCUj"
@@ -3446,7 +3446,7 @@
       ],
       "date_added": "2024-02-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-29",
+      "date_removed": null,
       "duration_ms": 127058,
       "name": "Channel 4",
       "url": "https://open.spotify.com/track/2oh5lRVcuSJKXuIYaQyTna"
@@ -6374,7 +6374,7 @@
       ],
       "date_added": "2022-05-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 190054,
       "name": "Eagle",
       "url": "https://open.spotify.com/track/7y59bf74fnWo54y3cSLBvx"
@@ -7746,7 +7746,7 @@
       ],
       "date_added": "2022-11-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-24",
+      "date_removed": null,
       "duration_ms": 110057,
       "name": "Flight",
       "url": "https://open.spotify.com/track/0QRnRAGO39PZNTb2CcxuZu"
@@ -8278,7 +8278,7 @@
       ],
       "date_added": "2022-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 89600,
       "name": "Forgotten",
       "url": "https://open.spotify.com/track/6kOTW7PCRfhd2I4hpq6BVT"
@@ -9216,7 +9216,7 @@
       ],
       "date_added": "2025-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 113850,
       "name": "Half Moon",
       "url": "https://open.spotify.com/track/0iWxaTdBHSLRtDIUEh16Ee"
@@ -9368,6 +9368,24 @@
       "duration_ms": 156004,
       "name": "Hashtag Beat",
       "url": "https://open.spotify.com/track/7oyFxQvP9oQC1B2QFc9xOr"
+    },
+    {
+      "album": {
+        "name": "Hazy Days",
+        "url": "https://open.spotify.com/album/7CW73i5gcU7ZZuU6fYnBoV"
+      },
+      "artists": [
+        {
+          "name": "[LO]",
+          "url": "https://open.spotify.com/artist/7iF96rlSu8OqaTPxA6oaRq"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142069,
+      "name": "Hazy Days",
+      "url": "https://open.spotify.com/track/2gAl6NGSPmoipnh7GV80WO"
     },
     {
       "album": {
@@ -12536,6 +12554,24 @@
       "duration_ms": 144000,
       "name": "little horse",
       "url": "https://open.spotify.com/track/6pJI9B6N9cYUZ1fBTpeECg"
+    },
+    {
+      "album": {
+        "name": "little stars",
+        "url": "https://open.spotify.com/album/3wxyih5WvZG1GdD8Ye1q5r"
+      },
+      "artists": [
+        {
+          "name": "May-Flowa",
+          "url": "https://open.spotify.com/artist/3nYAsFmuTO2M6A9Gpb8CCr"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146129,
+      "name": "little stars",
+      "url": "https://open.spotify.com/track/4ZgFBXhRiUhqQebDj4Qrtg"
     },
     {
       "album": {
@@ -17584,7 +17620,7 @@
       ],
       "date_added": "2023-04-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 143004,
       "name": "Playground Days",
       "url": "https://open.spotify.com/track/3Z4xamn5gkIDOxcbQWTZbI"
@@ -17992,7 +18028,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 162000,
       "name": "Quietude",
       "url": "https://open.spotify.com/track/4y3mdViy762R955psB5OhT"

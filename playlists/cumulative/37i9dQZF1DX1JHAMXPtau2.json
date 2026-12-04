@@ -1031,6 +1031,42 @@
     },
     {
       "album": {
+        "name": "Christmas in Blue",
+        "url": "https://open.spotify.com/album/5znOapKXZZQvY5vwIXKjKw"
+      },
+      "artists": [
+        {
+          "name": "East Unit",
+          "url": "https://open.spotify.com/artist/21XiJ0fv9Z5YyourXQlndy"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172455,
+      "name": "When You Wish Upon a Star",
+      "url": "https://open.spotify.com/track/4sR64XKu8JCqIW2ecl6qMe"
+    },
+    {
+      "album": {
+        "name": "This Time of Year",
+        "url": "https://open.spotify.com/album/6yqggFiP0bNnqd8iHz4cvr"
+      },
+      "artists": [
+        {
+          "name": "Jeroen Granneman",
+          "url": "https://open.spotify.com/artist/1R0UpoenE1gqapaTNm9d0f"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 113719,
+      "name": "White Christmas",
+      "url": "https://open.spotify.com/track/2NoCS1RUsHGnf2eqhfQdFi"
+    },
+    {
+      "album": {
         "name": "Merry Jazzmas!",
         "url": "https://open.spotify.com/album/3VycMqU4q8PbpBMVUiGV4i"
       },

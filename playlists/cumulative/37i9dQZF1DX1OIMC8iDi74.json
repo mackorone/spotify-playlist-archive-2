@@ -53,6 +53,28 @@
     },
     {
       "album": {
+        "name": "BELOW*GROUND",
+        "url": "https://open.spotify.com/album/0raSbWZbWMZrqMu7mszRxB"
+      },
+      "artists": [
+        {
+          "name": "MEMBA",
+          "url": "https://open.spotify.com/artist/7nJNuftnqwrFGFs3ZRRe0u"
+        },
+        {
+          "name": "Tucker Kreway",
+          "url": "https://open.spotify.com/artist/1H2sQcxrSaufbwZfOJCENB"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134117,
+      "name": "26 MURK",
+      "url": "https://open.spotify.com/track/6J820Ntxl8Hov3uayap8Kg"
+    },
+    {
+      "album": {
         "name": "2MINUTES",
         "url": "https://open.spotify.com/album/2v3aGtCv3R0C2cTqa0bMon"
       },
@@ -2614,6 +2636,24 @@
       "duration_ms": 163208,
       "name": "Bust Out",
       "url": "https://open.spotify.com/track/7bXODu5FcCot1HiqVGZHQo"
+    },
+    {
+      "album": {
+        "name": "Bust This",
+        "url": "https://open.spotify.com/album/77oKZ697QtBol3izwjm0OY"
+      },
+      "artists": [
+        {
+          "name": "REXY=DEXY",
+          "url": "https://open.spotify.com/artist/2dDxUopU3lpeumfdSzsICh"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147724,
+      "name": "Bust This",
+      "url": "https://open.spotify.com/track/2pc8eSFpbrClrBAOHM7aEj"
     },
     {
       "album": {
@@ -5628,7 +5668,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 212800,
       "name": "FAULTLINE",
       "url": "https://open.spotify.com/track/7uOn5FrrXnNFHY31loS34c"
@@ -6046,6 +6086,24 @@
       "duration_ms": 187916,
       "name": "Flip It - Tape B Remix",
       "url": "https://open.spotify.com/track/3xE0aFAEDbS3hjtBB5PKLT"
+    },
+    {
+      "album": {
+        "name": "Floorshaker",
+        "url": "https://open.spotify.com/album/2WzzhE1E4eyrnzhvGq2q5k"
+      },
+      "artists": [
+        {
+          "name": "Godlands",
+          "url": "https://open.spotify.com/artist/2BW6zD5lzOxdEFWrgsHMq8"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164571,
+      "name": "Floorshaker",
+      "url": "https://open.spotify.com/track/2ScHJMzBbBzeP586nrm2MN"
     },
     {
       "album": {
@@ -7104,7 +7162,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 216600,
       "name": "GOIN' ALL THE WAY",
       "url": "https://open.spotify.com/track/0y7coha2WoxWkEBsKVfBBz"
@@ -7360,7 +7418,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 145655,
       "name": "H.I.M.",
       "url": "https://open.spotify.com/track/0cS1M0GcQqWBa2uB21wgFR"
@@ -13846,7 +13904,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 201290,
       "name": "Picante",
       "url": "https://open.spotify.com/track/2OieKfzEmyyTKZyBUsZAg4"
@@ -20594,6 +20652,28 @@
       "duration_ms": 242102,
       "name": "Wrong Kind",
       "url": "https://open.spotify.com/track/4RsiHeY3G77kcmDygKtqda"
+    },
+    {
+      "album": {
+        "name": "HEAR2MOVE, Vol. 1",
+        "url": "https://open.spotify.com/album/37ayPPDNcaMkiGy9l8EgUS"
+      },
+      "artists": [
+        {
+          "name": "TroyBoi",
+          "url": "https://open.spotify.com/artist/0tvpihdAsKiNnP6sWS3jUI"
+        },
+        {
+          "name": "Jon Casey",
+          "url": "https://open.spotify.com/artist/5ttBnysifryX99bjzeFPGr"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137742,
+      "name": "WTF? (What the Funk?)",
+      "url": "https://open.spotify.com/track/1ktEblZsU673oiLFXhY2rd"
     },
     {
       "album": {

@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw4OAAAAAACC/0TH5Zd4447KUe25t8EH",
+  "snapshot_id": "aw9fgAAAAAANc3a3a5pMLS1d114staa7",
   "tracks": [
     {
       "added_at": null,
@@ -403,6 +403,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Supercalifragilisticexpialidocious (Arr. Hough for Piano) [From \"Mary Poppins\"]",
+        "url": "https://open.spotify.com/album/0Cxa5G932GY5wTzQne8rfs"
+      },
+      "artists": [
+        {
+          "name": "Stephen Hough",
+          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
+        }
+      ],
+      "duration_ms": 216680,
+      "name": "Supercalifragilisticexpialidocious (Arr. Hough for Piano) - From \"Mary Poppins\"",
+      "url": "https://open.spotify.com/track/4HpJHD8XOh2Gpc00q9jhwq"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Franck & Rachmaninoff: Cello Sonatas etc.",
         "url": "https://open.spotify.com/album/38H4oMTiHtbWpd3vUJ55kG"
       },
@@ -423,22 +439,6 @@
       "duration_ms": 366946,
       "name": "Cello Sonata in G Minor, Op. 19: III. Andante",
       "url": "https://open.spotify.com/track/2xvenu1AxjHRuUBntQbxix"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Supercalifragilisticexpialidocious (Arr. Hough for Piano) [From \"Mary Poppins\"]",
-        "url": "https://open.spotify.com/album/0Cxa5G932GY5wTzQne8rfs"
-      },
-      "artists": [
-        {
-          "name": "Stephen Hough",
-          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
-        }
-      ],
-      "duration_ms": 216680,
-      "name": "Supercalifragilisticexpialidocious (Arr. Hough for Piano) - From \"Mary Poppins\"",
-      "url": "https://open.spotify.com/track/4HpJHD8XOh2Gpc00q9jhwq"
     },
     {
       "added_at": null,
@@ -675,26 +675,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Chaminade: Les sylvains, Op. 60",
-        "url": "https://open.spotify.com/album/0SxfV2lTnlKN0ZznvVa7tB"
-      },
-      "artists": [
-        {
-          "name": "C\u00e9cile Chaminade",
-          "url": "https://open.spotify.com/artist/6yb2PUxafSVe2441W50jbk"
-        },
-        {
-          "name": "Stephen Hough",
-          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
-        }
-      ],
-      "duration_ms": 250000,
-      "name": "Les sylvains, Op. 60",
-      "url": "https://open.spotify.com/track/4WsXp6fVboRE5XW0VyYSgJ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "\"A Classical Evening\" - Music by Chopin & More",
         "url": "https://open.spotify.com/album/7zbaOlgmFWGhDYby9QGRyP"
       },
@@ -711,6 +691,26 @@
       "duration_ms": 195746,
       "name": "4 Klavierst\u00fccke, Op. 119: No. 1, Intermezzo in B Minor",
       "url": "https://open.spotify.com/track/0OtcM97gUaIOdcadJZXXTy"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Chaminade: Les sylvains, Op. 60",
+        "url": "https://open.spotify.com/album/0SxfV2lTnlKN0ZznvVa7tB"
+      },
+      "artists": [
+        {
+          "name": "C\u00e9cile Chaminade",
+          "url": "https://open.spotify.com/artist/6yb2PUxafSVe2441W50jbk"
+        },
+        {
+          "name": "Stephen Hough",
+          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
+        }
+      ],
+      "duration_ms": 250000,
+      "name": "Les sylvains, Op. 60",
+      "url": "https://open.spotify.com/track/4WsXp6fVboRE5XW0VyYSgJ"
     },
     {
       "added_at": null,
@@ -755,26 +755,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "\"An Era of Classical\": Piano and Orchestral Works",
-        "url": "https://open.spotify.com/album/5CEHCB6KsbNnQbkDRrCV4D"
-      },
-      "artists": [
-        {
-          "name": "Johannes Brahms",
-          "url": "https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq"
-        },
-        {
-          "name": "Stephen Hough",
-          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
-        }
-      ],
-      "duration_ms": 149453,
-      "name": "6 Klavierst\u00fccke, Op. 118: No. 4, Intermezzo in F Minor",
-      "url": "https://open.spotify.com/track/71OGi8SpiJfeTgcWBWCDuH"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "\"A Classical Evening\" - Music by Chopin & More",
         "url": "https://open.spotify.com/album/7zbaOlgmFWGhDYby9QGRyP"
       },
@@ -795,26 +775,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Chopin: Nocturnes (Complete)",
-        "url": "https://open.spotify.com/album/4laomoW9n1HN2R2DRoFVCn"
-      },
-      "artists": [
-        {
-          "name": "Fr\u00e9d\u00e9ric Chopin",
-          "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
-        },
-        {
-          "name": "Stephen Hough",
-          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
-        }
-      ],
-      "duration_ms": 347533,
-      "name": "Nocturne No. 3 in B Major, Op. 9 No. 3",
-      "url": "https://open.spotify.com/track/4XJN9TjefebndyPh03Ade4"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Granados: Danzas espa\u00f1olas, Op. 37: V. Andaluza (Playera)",
         "url": "https://open.spotify.com/album/0jNKhUj2hAvAiWhHK5LT4Y"
       },
@@ -831,6 +791,26 @@
       "duration_ms": 242333,
       "name": "Danzas espa\u00f1olas, Op. 37: V. Andaluza (Playera)",
       "url": "https://open.spotify.com/track/0UBIdVOxNgYMU8MjvTVYhO"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Chopin: Nocturnes (Complete)",
+        "url": "https://open.spotify.com/album/4laomoW9n1HN2R2DRoFVCn"
+      },
+      "artists": [
+        {
+          "name": "Fr\u00e9d\u00e9ric Chopin",
+          "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
+        },
+        {
+          "name": "Stephen Hough",
+          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
+        }
+      ],
+      "duration_ms": 347533,
+      "name": "Nocturne No. 3 in B Major, Op. 9 No. 3",
+      "url": "https://open.spotify.com/track/4XJN9TjefebndyPh03Ade4"
     },
     {
       "added_at": null,
@@ -868,9 +848,29 @@
           "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
         }
       ],
-      "duration_ms": 98200,
-      "name": "4 Klavierst\u00fccke, Op. 119: No. 3, Intermezzo in C Major",
-      "url": "https://open.spotify.com/track/2hPR3RwJJt12LbGxyi1RRs"
+      "duration_ms": 149453,
+      "name": "6 Klavierst\u00fccke, Op. 118: No. 4, Intermezzo in F Minor",
+      "url": "https://open.spotify.com/track/10N0zEwZ9IUUJAiNOLoZHO"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Stephen Hough's Piano Postcards",
+        "url": "https://open.spotify.com/album/2AwD9dxLg4Y3vUZYaJ5rAK"
+      },
+      "artists": [
+        {
+          "name": "Jean Sibelius",
+          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
+        },
+        {
+          "name": "Stephen Hough",
+          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
+        }
+      ],
+      "duration_ms": 93000,
+      "name": "13 Pieces for Piano, Op. 76: No. 2, Etude in A Minor",
+      "url": "https://open.spotify.com/track/6gqUhKdS9mXpXZ0jYvAriS"
     },
     {
       "added_at": null,
@@ -923,26 +923,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Stephen Hough's Piano Postcards",
-        "url": "https://open.spotify.com/album/2AwD9dxLg4Y3vUZYaJ5rAK"
-      },
-      "artists": [
-        {
-          "name": "Jean Sibelius",
-          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
-        },
-        {
-          "name": "Stephen Hough",
-          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
-        }
-      ],
-      "duration_ms": 93000,
-      "name": "13 Pieces for Piano, Op. 76: No. 2, Etude in A Minor",
-      "url": "https://open.spotify.com/track/6gqUhKdS9mXpXZ0jYvAriS"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "\"A Classical Evening\" - Music by Chopin & More",
         "url": "https://open.spotify.com/album/7zbaOlgmFWGhDYby9QGRyP"
       },
@@ -956,29 +936,9 @@
           "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
         }
       ],
-      "duration_ms": 120133,
-      "name": "6 Klavierst\u00fccke, Op. 118: No. 1, Intermezzo in A Minor",
-      "url": "https://open.spotify.com/track/16fmKgeoQcxmnYE79EHSgM"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Chopin: Nocturnes (Complete)",
-        "url": "https://open.spotify.com/album/4laomoW9n1HN2R2DRoFVCn"
-      },
-      "artists": [
-        {
-          "name": "Fr\u00e9d\u00e9ric Chopin",
-          "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
-        },
-        {
-          "name": "Stephen Hough",
-          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
-        }
-      ],
-      "duration_ms": 252933,
-      "name": "Nocturne No. 4 in F Major, Op. 15 No. 1",
-      "url": "https://open.spotify.com/track/6DUEOpmJdEXsE7bm7aitHD"
+      "duration_ms": 98200,
+      "name": "4 Klavierst\u00fccke, Op. 119: No. 3, Intermezzo in C Major",
+      "url": "https://open.spotify.com/track/2hPR3RwJJt12LbGxyi1RRs"
     },
     {
       "added_at": null,
@@ -1007,22 +967,42 @@
     {
       "added_at": null,
       "album": {
-        "name": "A Classical Thanksgiving Dinner",
-        "url": "https://open.spotify.com/album/14uZUlLIjasLIk5b9sOAGF"
+        "name": "Chopin: Nocturnes (Complete)",
+        "url": "https://open.spotify.com/album/4laomoW9n1HN2R2DRoFVCn"
       },
       "artists": [
         {
-          "name": "Benjamin Britten",
-          "url": "https://open.spotify.com/artist/7MJ1pB5d6Vjmzep2zQlorn"
+          "name": "Fr\u00e9d\u00e9ric Chopin",
+          "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
         },
         {
           "name": "Stephen Hough",
           "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
         }
       ],
-      "duration_ms": 178426,
-      "name": "Britten: 5 Waltzes: No. 5, Variations. Quiet and Simple",
-      "url": "https://open.spotify.com/track/4o5btWHjs5TNQS9tY5obs0"
+      "duration_ms": 252933,
+      "name": "Nocturne No. 4 in F Major, Op. 15 No. 1",
+      "url": "https://open.spotify.com/track/6DUEOpmJdEXsE7bm7aitHD"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Piano Album 1: Music by Paderewski, Godowsky, Dohn\u00e1nyi...",
+        "url": "https://open.spotify.com/album/7EpprRSNyrDC5Mgh4CRk6a"
+      },
+      "artists": [
+        {
+          "name": "Roger Quilter",
+          "url": "https://open.spotify.com/artist/3uFNhCH4eh3y1BN0sPwQzC"
+        },
+        {
+          "name": "Stephen Hough",
+          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
+        }
+      ],
+      "duration_ms": 129386,
+      "name": "Quilter: 3 Songs, Op. 3: No. 2, Now Sleeps the Crimson Petal (Arr. Hough for Piano)",
+      "url": "https://open.spotify.com/track/1CvZunMt1k73dAtRltTo2S"
     },
     {
       "added_at": null,
@@ -1047,22 +1027,42 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Piano Album 1: Music by Paderewski, Godowsky, Dohn\u00e1nyi...",
-        "url": "https://open.spotify.com/album/7EpprRSNyrDC5Mgh4CRk6a"
+        "name": "A Classical Thanksgiving Dinner",
+        "url": "https://open.spotify.com/album/14uZUlLIjasLIk5b9sOAGF"
       },
       "artists": [
         {
-          "name": "Roger Quilter",
-          "url": "https://open.spotify.com/artist/3uFNhCH4eh3y1BN0sPwQzC"
+          "name": "Benjamin Britten",
+          "url": "https://open.spotify.com/artist/7MJ1pB5d6Vjmzep2zQlorn"
         },
         {
           "name": "Stephen Hough",
           "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
         }
       ],
-      "duration_ms": 129386,
-      "name": "Quilter: 3 Songs, Op. 3: No. 2, Now Sleeps the Crimson Petal (Arr. Hough for Piano)",
-      "url": "https://open.spotify.com/track/1CvZunMt1k73dAtRltTo2S"
+      "duration_ms": 178426,
+      "name": "Britten: 5 Waltzes: No. 5, Variations. Quiet and Simple",
+      "url": "https://open.spotify.com/track/4o5btWHjs5TNQS9tY5obs0"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mompou: M\u00fasica callada",
+        "url": "https://open.spotify.com/album/1beT6dgdmYDnIJViobuwib"
+      },
+      "artists": [
+        {
+          "name": "Federico Mompou",
+          "url": "https://open.spotify.com/artist/25OpIkirunuJjVw6TgTV9M"
+        },
+        {
+          "name": "Stephen Hough",
+          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
+        }
+      ],
+      "duration_ms": 44266,
+      "name": "M\u00fasica callada I: No. 8, Semplice",
+      "url": "https://open.spotify.com/track/3dTNkYYlQN54pkpKJyYhra"
     }
   ],
   "unique_name": "This Is Stephen Hough",

@@ -1,6 +1,6 @@
 {
   "description": "You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now. \ud83e\udea9\ud83d\udd7a\ud83c\udffd",
-  "num_followers": 242325,
+  "num_followers": 242328,
   "original_name": "Christian Dance",
   "owner": {
     "name": "Spotify",
@@ -1651,6 +1651,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "HOLY",
+        "url": "https://open.spotify.com/album/4f4tqDPM23OYNrYO0sUBuR"
+      },
+      "artists": [
+        {
+          "name": "Ki Alexis",
+          "url": "https://open.spotify.com/artist/5qQlhqqrbs8kTsaq7yBOch"
+        }
+      ],
+      "duration_ms": 181671,
+      "name": "HOLY",
+      "url": "https://open.spotify.com/track/5h4hjkImb5c9ewpOiZIkU6"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Better Off (Ok Evan Remix)",
         "url": "https://open.spotify.com/album/0b9m6JPv4MEJGMoeis9TDA"
       },
@@ -1667,22 +1683,6 @@
       "duration_ms": 174720,
       "name": "Better Off (Ok Evan Remix)",
       "url": "https://open.spotify.com/track/1ybhxQzinBAIKAVKMeLDUG"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "HOLY",
-        "url": "https://open.spotify.com/album/4f4tqDPM23OYNrYO0sUBuR"
-      },
-      "artists": [
-        {
-          "name": "Ki Alexis",
-          "url": "https://open.spotify.com/artist/5qQlhqqrbs8kTsaq7yBOch"
-        }
-      ],
-      "duration_ms": 181671,
-      "name": "HOLY",
-      "url": "https://open.spotify.com/track/5h4hjkImb5c9ewpOiZIkU6"
     },
     {
       "added_at": "2026-11-27 05:01:54",

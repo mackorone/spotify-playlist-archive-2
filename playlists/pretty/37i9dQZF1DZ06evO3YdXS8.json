@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 646174,
+  "num_followers": 646158,
   "original_name": "This Is Selena",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw4OAAAAAAAjpevVzBgKGFzztC2Ey2xI",
+  "snapshot_id": "aw9fgAAAAADGo/ZvVT559JdJPNNsFJcv",
   "tracks": [
     {
       "added_at": null,
@@ -627,22 +627,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mis Primeros \u00c9xitos",
-        "url": "https://open.spotify.com/album/1j1baA236Z6dGkrXKAIAYU"
-      },
-      "artists": [
-        {
-          "name": "Selena",
-          "url": "https://open.spotify.com/artist/6IE6z7DcZIT4Ml3Fh5Ivch"
-        }
-      ],
-      "duration_ms": 217133,
-      "name": "Siempre",
-      "url": "https://open.spotify.com/track/4OGmMSjKfVIEEwp7oHCUxp"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "For You",
         "url": "https://open.spotify.com/album/78GeZ5IA1KSbI0MiR4bAhH"
       },
@@ -659,6 +643,22 @@
       "duration_ms": 253733,
       "name": "Bidi Bidi Bom Bom",
       "url": "https://open.spotify.com/track/7brHejB8gAkS3nUNyvllWp"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mis Primeros \u00c9xitos",
+        "url": "https://open.spotify.com/album/1j1baA236Z6dGkrXKAIAYU"
+      },
+      "artists": [
+        {
+          "name": "Selena",
+          "url": "https://open.spotify.com/artist/6IE6z7DcZIT4Ml3Fh5Ivch"
+        }
+      ],
+      "duration_ms": 217133,
+      "name": "Siempre",
+      "url": "https://open.spotify.com/track/4OGmMSjKfVIEEwp7oHCUxp"
     },
     {
       "added_at": null,
@@ -699,22 +699,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mis Primeros \u00c9xitos",
-        "url": "https://open.spotify.com/album/1j1baA236Z6dGkrXKAIAYU"
-      },
-      "artists": [
-        {
-          "name": "Selena",
-          "url": "https://open.spotify.com/artist/6IE6z7DcZIT4Ml3Fh5Ivch"
-        }
-      ],
-      "duration_ms": 191133,
-      "name": "Cien A\u00f1os",
-      "url": "https://open.spotify.com/track/2PAo9vxNI34cHnYqYBDPFa"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Selena: The Series Soundtrack",
         "url": "https://open.spotify.com/album/4zKd7rKQ7dXKXEEGcRoFNN"
       },
@@ -727,6 +711,22 @@
       "duration_ms": 183933,
       "name": "Yo Fui Aquella - .",
       "url": "https://open.spotify.com/track/1xoNViCJArwctEfzI1POqS"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mis Primeros \u00c9xitos",
+        "url": "https://open.spotify.com/album/1j1baA236Z6dGkrXKAIAYU"
+      },
+      "artists": [
+        {
+          "name": "Selena",
+          "url": "https://open.spotify.com/artist/6IE6z7DcZIT4Ml3Fh5Ivch"
+        }
+      ],
+      "duration_ms": 191133,
+      "name": "Cien A\u00f1os",
+      "url": "https://open.spotify.com/track/2PAo9vxNI34cHnYqYBDPFa"
     },
     {
       "added_at": null,
@@ -763,22 +763,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mis Primeros \u00c9xitos",
-        "url": "https://open.spotify.com/album/1j1baA236Z6dGkrXKAIAYU"
-      },
-      "artists": [
-        {
-          "name": "Selena",
-          "url": "https://open.spotify.com/artist/6IE6z7DcZIT4Ml3Fh5Ivch"
-        }
-      ],
-      "duration_ms": 217826,
-      "name": "Dulce Amor",
-      "url": "https://open.spotify.com/track/20GXVF6YKr4AUP3B0m3g8v"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Mis Mejores Canciones: 17 Super Exitos",
         "url": "https://open.spotify.com/album/6GW6cczPmDKNBf7zE9vu95"
       },
@@ -791,6 +775,22 @@
       "duration_ms": 181066,
       "name": "Sukiyaki",
       "url": "https://open.spotify.com/track/57EDc5eHTTK1YjYH80jNsP"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mis Primeros \u00c9xitos",
+        "url": "https://open.spotify.com/album/1j1baA236Z6dGkrXKAIAYU"
+      },
+      "artists": [
+        {
+          "name": "Selena",
+          "url": "https://open.spotify.com/artist/6IE6z7DcZIT4Ml3Fh5Ivch"
+        }
+      ],
+      "duration_ms": 217826,
+      "name": "Dulce Amor",
+      "url": "https://open.spotify.com/track/20GXVF6YKr4AUP3B0m3g8v"
     },
     {
       "added_at": null,

@@ -4,7 +4,7 @@
 
 > Instrumental beats to lock\-in.
 
-1,244 songs - 1 day 23 hr 47 min
+1,245 songs - 1 day 23 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -491,7 +491,7 @@
 | [Is It Summer Yet?](https://open.spotify.com/track/5Ay3j13L32nercEHUNTQCd) | [Lazy Leopard](https://open.spotify.com/artist/41IKlkMyLVlT0OAkxXQtw4) | [Is It Summer Yet?](https://open.spotify.com/album/6YeBEcDch5a4xAVgCi4VHR) | 1:31 | 2022-04-15 | 2022-09-03 |
 | [Isometric](https://open.spotify.com/track/03WLofqjCXR2xFL3cQqc0E) | [Thomas Iller](https://open.spotify.com/artist/4U1tn7XGK5ORITYsGd7BZB) | [Isometric](https://open.spotify.com/album/2NDyW7mVvtl0kunbgYJpHA) | 1:36 | 2022-04-15 | 2022-05-27 |
 | [It Was One Look Into Your Eyes](https://open.spotify.com/track/6SzTq1f5TBnJ0RE4QDw52J) | [Lightover](https://open.spotify.com/artist/3YArYgoxRyJPcpSLjKJeX3) | [Love Letters to O](https://open.spotify.com/album/0dqq6Rhr6HDGozqx1EVxVC) | 2:54 | 2022-04-15 | 2025-07-10 |
-| [It's just a phase](https://open.spotify.com/track/1lbU8i2RPO0DKGWCzkjdDP) | [cuttingwood](https://open.spotify.com/artist/629aG7piEGvXf094FpTqGw) | [It's just a phase](https://open.spotify.com/album/2UbjJdAj76M4lMHp2m0ZAN) | 2:18 | 2023-01-13 |  |
+| [It's just a phase](https://open.spotify.com/track/1lbU8i2RPO0DKGWCzkjdDP) | [cuttingwood](https://open.spotify.com/artist/629aG7piEGvXf094FpTqGw) | [It's just a phase](https://open.spotify.com/album/2UbjJdAj76M4lMHp2m0ZAN) | 2:18 | 2023-01-13 | 2026-12-04 |
 | [It's Real](https://open.spotify.com/track/43cvBPKTYdJESkGr9jqmOR) | [Suede Wallet](https://open.spotify.com/artist/2oTCWOKOMia5kg2jep7nKY), [mariussax](https://open.spotify.com/artist/5w7HPDu1t1FSCEfjEm3tKE) | [It's Real](https://open.spotify.com/album/0M6zhqqm3JwLaSr5Amkt55) | 2:30 | 2022-11-11 | 2025-07-10 |
 | [Ivy Shadow](https://open.spotify.com/track/1WyVxCp5Xtxc4moD8zNO3m) | [Half Memory](https://open.spotify.com/artist/5oDGsGsO36Sruc5NNySUTe) | [Ivy Shadow](https://open.spotify.com/album/566IWZDkVGAmjSHqNSlAwo) | 2:10 | 2026-08-20 | 2026-10-06 |
 | [jamaica water](https://open.spotify.com/track/5jeuCbfP5AhszbtUcVHPqa) | [rollinsmpls](https://open.spotify.com/artist/2IQUECU4moSgtL1qqJuois) | [jamaica water](https://open.spotify.com/album/2t020FCabBHFBWwEVpuxWN) | 2:34 | 2025-07-18 |  |
@@ -645,6 +645,7 @@
 | [Moonlight Lake](https://open.spotify.com/track/1whNyC7iUGuRypP24a0K1K) | [Shayla Sereno](https://open.spotify.com/artist/0d2oMUkzD4I5It0MFXNVpb) | [Moonlight Lake](https://open.spotify.com/album/3fTfNJ6tryQQt5ytIajdGP) | 2:20 | 2025-10-24 |  |
 | [Moonlight Shower](https://open.spotify.com/track/0YlzEOlGyoV1N3rbmqQKAx) | [BROCKBEATS](https://open.spotify.com/artist/0DrshpbzI0ItncVhYZ2BtW) | [Moonlight Shower](https://open.spotify.com/album/6pjgTwJwTV7mX8Zf2bshQH) | 2:55 | 2022-12-09 | 2025-07-10 |
 | [moonmilk](https://open.spotify.com/track/1hse9zteQhsyMnASrJWXJr) | [Govii](https://open.spotify.com/artist/2rVT5Vmfp9tvqtvAQU0r4f) | [moonmilk](https://open.spotify.com/album/4SrUtkYFnFTwDUEL5OcrTy) | 2:18 | 2026-11-12 |  |
+| [moontide](https://open.spotify.com/track/1v1wLL8fLSKZfGtepL2CYL) | [new vibe](https://open.spotify.com/artist/4opkbCiRUcXTOudZGFZAeo) | [moontide](https://open.spotify.com/album/1tj1NdwZUncUGGAvWnLV4A) | 2:24 | 2026-12-04 |  |
 | [more love](https://open.spotify.com/track/5Y4xIiKuNFbMcZV5saKHJW) | [emptydream.](https://open.spotify.com/artist/5eVZVouJSvjH5UNfhJy1BX) | [more love](https://open.spotify.com/album/6r780vED6HK9DJsuPPOqUI) | 2:00 | 2026-10-09 | 2026-11-06 |
 | [More That](https://open.spotify.com/track/78pvwbs4dWV7oA1McET7II) | [CrazyJaZz](https://open.spotify.com/artist/7nT0BfoHBOjL5yGLTRLmhm) | [A Hot Summer](https://open.spotify.com/album/1W10pwjC3Dkx1uTpgfPLV0) | 2:39 | 2022-07-08 | 2022-10-14 |
 | [Morning Bop](https://open.spotify.com/track/7zK6zgXTPYVpWa2W0mRghL) | [Vancgroover](https://open.spotify.com/artist/4oAJgYdsGm7zkJgZTCPA0a) | [Morning Bop](https://open.spotify.com/album/2EuhBsy4LXpc2gPZ8BJ2HJ) | 2:39 | 2022-04-15 | 2022-04-22 |
@@ -1141,7 +1142,7 @@
 | [Tropical Getaway](https://open.spotify.com/track/3ZLsiAI1wMmG5FEtJ8yjwl) | [BestPaul](https://open.spotify.com/artist/4eU3csxp3Lu6bHzPjS2TPx) | [Tropical Getaway](https://open.spotify.com/album/0s9K9GMT5Sk6tdKUTYoDCS) | 2:36 | 2022-10-28 | 2023-10-20 |
 | [true story](https://open.spotify.com/track/3jXAxzSWwe9p7Su33zbKUO) | [zoemoon.](https://open.spotify.com/artist/4p3SsPKnaomOEyJ42L21Yd) | [true story](https://open.spotify.com/album/2WqNuu9YdJAqUwxbYE92D6) | 2:08 | 2025-05-16 | 2025-05-24 |
 | [Try Again](https://open.spotify.com/track/7wrXYrhwg4MfjowXE87GsW) | [Lovetime Rhapsody](https://open.spotify.com/artist/1khPvt8OPAxBnQTIZ0kHJi) | [Sixth Degree](https://open.spotify.com/album/7lD5tqgt3RULe8A2YCSR1h) | 2:42 | 2022-04-15 | 2022-05-20 |
-| [Trying](https://open.spotify.com/track/2qJFQSEsquzkTsfoD0RHcz) | [aUra Lu](https://open.spotify.com/artist/2KF0lKsVByoJPAnLjby9ag) | [Trying](https://open.spotify.com/album/00MKK3iQ6Gi3j7iOM2j9Dc) | 2:14 | 2026-09-14 |  |
+| [Trying](https://open.spotify.com/track/2qJFQSEsquzkTsfoD0RHcz) | [aUra Lu](https://open.spotify.com/artist/2KF0lKsVByoJPAnLjby9ag) | [Trying](https://open.spotify.com/album/00MKK3iQ6Gi3j7iOM2j9Dc) | 2:14 | 2026-09-14 | 2026-12-04 |
 | [tubulars](https://open.spotify.com/track/2FDXqN9DvsbafzQjp0e32T) | [rob aspen](https://open.spotify.com/artist/51acBWR9xEgFguEAEj3jqV) | [tubulars](https://open.spotify.com/album/43cQfbyKgAQ6wNLs45gPcr) | 1:50 | 2022-04-15 | 2022-05-27 |
 | [turkish coffee](https://open.spotify.com/track/0wx7syOwfp8llgB9GtDZKm) | [Raouf Beats](https://open.spotify.com/artist/5KVCvRxkmEVquvmkLe0fII) | [Fnatic Island Vol\. 1](https://open.spotify.com/album/7wX06Zgl00aBrSMBaRQmbO) | 2:03 | 2022-11-11 | 2025-07-10 |
 | [Turntable Tale](https://open.spotify.com/track/01L7KnIlkQVwAVpxbh3TKr) | [Dusty Decks](https://open.spotify.com/artist/5mWkhlLhHU9FKT8vU8lBIR) | [Turntable Tale](https://open.spotify.com/album/4XacEvaFzX4GdDkUV6x1E9) | 2:59 | 2022-04-15 | 2022-09-09 |
@@ -1223,7 +1224,7 @@
 | [Winding Paths](https://open.spotify.com/track/2Zbx2FhSITYmBSGZ3oMxB1) | [grenedine](https://open.spotify.com/artist/5Zl6z0uleWI3PhrBQFque1) | [Winding Paths](https://open.spotify.com/album/0vhZxa3VnfDDfI6QN5rDh4) | 2:17 | 2025-04-03 | 2025-05-13 |
 | [window seat](https://open.spotify.com/track/4TrxWjFGGjmfqcLxdL8Wbb) | [chill.farm](https://open.spotify.com/artist/4tPOKN9ZM2sn8f6F0cRVmF) | [window seat](https://open.spotify.com/album/0dlRzrxJAu3gzKfg5VgkE5) | 3:07 | 2025-06-13 |  |
 | [Wine To The Plants](https://open.spotify.com/track/6XqLGVVMtx8ZUK8jsZhAWR) | [Green Bicycle](https://open.spotify.com/artist/6pusENjxOSBxgEdWFNCA3j) | [Wine To The Plants](https://open.spotify.com/album/3V0GXWAPQnhMiYuWnr8jzi) | 2:27 | 2022-04-15 | 2022-07-08 |
-| [Winter Postcards](https://open.spotify.com/track/3iQWv46fN8B5R9vwckT6SA) | [minoumi](https://open.spotify.com/artist/4ZgI4V653zyvBVnIv20F0K) | [Winter Postcards](https://open.spotify.com/album/0Xw7bhI8q582y8dgMkZI9p) | 2:10 | 2026-11-20 | 2026-11-23 |
+| [Winter Postcards](https://open.spotify.com/track/3iQWv46fN8B5R9vwckT6SA) | [minoumi](https://open.spotify.com/artist/4ZgI4V653zyvBVnIv20F0K) | [Winter Postcards](https://open.spotify.com/album/0Xw7bhI8q582y8dgMkZI9p) | 2:10 | 2026-11-20 |  |
 | [Winter Wander](https://open.spotify.com/track/3EPBKsUyZH08juX1WfKOXS) | [kosmikk](https://open.spotify.com/artist/7ttBQqZEqRcKAyTstldlyj), [himood](https://open.spotify.com/artist/5aMnmWZJalu86v3QPyITpD) | [Winter Wander](https://open.spotify.com/album/1A5gxXGpnI1l7jGHzDt66n) | 1:46 | 2023-01-06 | 2026-02-07 |
 | [Wishy Washy](https://open.spotify.com/track/6OhsbZaeG6IQX8aysiXTzx) | [soft mode](https://open.spotify.com/artist/4NMeQfwkOFJFGGgV8NQfS2) | [Wishy Washy](https://open.spotify.com/album/2c58MEsuXvM64ELLBlDfBP) | 2:12 | 2025-09-19 |  |
 | [Wisps Of Mist](https://open.spotify.com/track/2kfrKI1L3INqbbTY7zDWZ5) | [Kosibeats](https://open.spotify.com/artist/2Yrmz6F0FhNkIVOt2Lfco3), [Whilst](https://open.spotify.com/artist/1TuQVlt2pf14yyNcXunZYt), [Disruptive LoFi](https://open.spotify.com/artist/7EvLN33JkyPlB7gpnonjHI) | [Wisps Of Mist](https://open.spotify.com/album/3ojY79JiyqFY39CIwmZ5oD) | 2:26 | 2022-04-15 | 2022-12-10 |

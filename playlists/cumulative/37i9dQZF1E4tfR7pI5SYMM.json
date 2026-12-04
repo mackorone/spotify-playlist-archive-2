@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Sanguine, Autoimmune, Moillrock and more",
+  "description": "With Sanguine, Autoimmune, Bad Scullianz and more",
   "name": "Bipolar Superstar Radio",
   "tracks": [
     {
@@ -410,7 +410,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 541554,
       "name": "Abyss",
       "url": "https://open.spotify.com/track/174HDKwBeGA7hRKpSsqAdc"
@@ -2750,7 +2750,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 201245,
       "name": "Capsized Dance",
       "url": "https://open.spotify.com/track/4w9GC49Zn4OWGhCSrIctBz"
@@ -3240,6 +3240,24 @@
       "duration_ms": 177632,
       "name": "Colder",
       "url": "https://open.spotify.com/track/5Sv84yfmPUvqMHS8WP7dWv"
+    },
+    {
+      "album": {
+        "name": "Collateral Damage",
+        "url": "https://open.spotify.com/album/033UEnaY3vLjKhhhzGRsxa"
+      },
+      "artists": [
+        {
+          "name": "Scribe",
+          "url": "https://open.spotify.com/artist/3CKBTOnHcMEeSWt7fZeMVg"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 252160,
+      "name": "Collateral Damage",
+      "url": "https://open.spotify.com/track/2PW5UO5bPK0WEguc7FnkNg"
     },
     {
       "album": {
@@ -3856,7 +3874,7 @@
       ],
       "date_added": "2026-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 175169,
       "name": "Danish Rush",
       "url": "https://open.spotify.com/track/53xrVLMMQzs3aJUJK6QSQ5"
@@ -3874,7 +3892,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 212487,
       "name": "Danse p\u00e5 bordet",
       "url": "https://open.spotify.com/track/29GTV7qlqfoRK3EDc7h4df"
@@ -4696,7 +4714,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 285400,
       "name": "Do What You Do",
       "url": "https://open.spotify.com/track/7pKmzz47bY2aINTsJWhix4"
@@ -4714,7 +4732,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-26",
+      "date_removed": null,
       "duration_ms": 231808,
       "name": "Do You Remember",
       "url": "https://open.spotify.com/track/3Mkwbxqb9xDTSSBzEevOS5"
@@ -5150,7 +5168,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 274924,
       "name": "Drunk",
       "url": "https://open.spotify.com/track/2rOt3Al0ORGvf3CYxcMKPK"
@@ -6332,7 +6350,7 @@
       ],
       "date_added": "2025-11-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 261821,
       "name": "Fake News",
       "url": "https://open.spotify.com/track/5bpsccASJsBhAibqbEq3A8"
@@ -7732,7 +7750,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 204624,
       "name": "Halo & Horns",
       "url": "https://open.spotify.com/track/4HayngMO4qfmnUu8vPoZ48"
@@ -9542,7 +9560,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 299655,
       "name": "IO",
       "url": "https://open.spotify.com/track/78IlRY43O1FTXkXQFEKCU1"
@@ -9722,7 +9740,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 138187,
       "name": "Jag f\u00e5r ingen luft",
       "url": "https://open.spotify.com/track/1qK1jKi4datgKIed8lIpNR"
@@ -10044,7 +10062,7 @@
       ],
       "date_added": "2026-11-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 211626,
       "name": "Kanskje p\u00e5 tide",
       "url": "https://open.spotify.com/track/3oDizYKL6swQ5DIARE5ojF"
@@ -10286,7 +10304,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 214001,
       "name": "Klokkene ringer for kvelden",
       "url": "https://open.spotify.com/track/3nO9J7Dfm4GTQkcQtYRVO0"
@@ -11257,6 +11275,24 @@
     },
     {
       "album": {
+        "name": "Long Way Down (Radio Edit)",
+        "url": "https://open.spotify.com/album/3T6U2dCpCeJGmOoNS2MGBu"
+      },
+      "artists": [
+        {
+          "name": "ULRIK TELL",
+          "url": "https://open.spotify.com/artist/1TzWGgsCqcc5Ola5Xqz3ky"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210000,
+      "name": "Long Way Down - Radio Edit",
+      "url": "https://open.spotify.com/track/0v8GvStMmSqQTHRIO2PKqk"
+    },
+    {
+      "album": {
         "name": "Look at the Violence",
         "url": "https://open.spotify.com/album/6meFqd2lBMj93ofCWPNTHz"
       },
@@ -11726,7 +11762,7 @@
       ],
       "date_added": "2026-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 227600,
       "name": "Mannen i speilet",
       "url": "https://open.spotify.com/track/2XMkSnJrJwg7NbkJaiYFXY"
@@ -11964,7 +12000,7 @@
       ],
       "date_added": "2026-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 222624,
       "name": "Meet The Hoopla",
       "url": "https://open.spotify.com/track/3GmK5H8aPYlJ8QQ1XrGnAv"
@@ -12610,7 +12646,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 250500,
       "name": "Mother Earth",
       "url": "https://open.spotify.com/track/7EayrfRHK8Z42fsPDafL29"
@@ -14360,7 +14396,7 @@
       ],
       "date_added": "2026-01-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 338747,
       "name": "Pandora",
       "url": "https://open.spotify.com/track/3ErzdaWtq7GJvLN0VfPFh5"
@@ -15102,7 +15138,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 168186,
       "name": "Problema",
       "url": "https://open.spotify.com/track/7uqrdHj4iiZb1jIn7hJPNZ"
@@ -15174,7 +15210,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 218504,
       "name": "Prolog",
       "url": "https://open.spotify.com/track/3jY33HrpQnWcRD6MDNYvEq"
@@ -15210,7 +15246,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 184240,
       "name": "Protest Dommer",
       "url": "https://open.spotify.com/track/4TxgkuOsPy0b3CMAuGTR30"
@@ -15752,6 +15788,24 @@
       "duration_ms": 240500,
       "name": "Rockin'n'rollin'",
       "url": "https://open.spotify.com/track/1HwFFjxr6QyZVxRheVVQdA"
+    },
+    {
+      "album": {
+        "name": "Roll Down Easy",
+        "url": "https://open.spotify.com/album/5I0EkKfioYrwAYEpD932Kv"
+      },
+      "artists": [
+        {
+          "name": "Jim Rhoads",
+          "url": "https://open.spotify.com/artist/0jFA4U4pxtA3iighmSPwRJ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212700,
+      "name": "Roll Down Easy",
+      "url": "https://open.spotify.com/track/553wYIYlSxbBMEzq8mSLZ2"
     },
     {
       "album": {
@@ -16300,7 +16354,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 286520,
       "name": "Sette fyr p\u00e5 Oslo",
       "url": "https://open.spotify.com/track/3irxPdtsN5Rih0qi2bngrb"
@@ -16718,7 +16772,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 217293,
       "name": "Ska vi r\u00e6ke, f\u00f8r vi ryk? - Live p\u00e5 Vulkan Arena 2023",
       "url": "https://open.spotify.com/track/62qwm7IoldofVRVUdYbMyP"
@@ -19371,6 +19425,24 @@
     },
     {
       "album": {
+        "name": "Country Western",
+        "url": "https://open.spotify.com/album/7gQlfgtD9lt3g6RjwUFPxY"
+      },
+      "artists": [
+        {
+          "name": "Simone Vignini",
+          "url": "https://open.spotify.com/artist/2nJ85JfXrhJCBmEhkGlMaU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137620,
+      "name": "The Pool Hustler",
+      "url": "https://open.spotify.com/track/3St6PYzcp3BASu7ccWjLuX"
+    },
+    {
+      "album": {
         "name": "The Queen of Iceni",
         "url": "https://open.spotify.com/album/3veo6htTTXh96qkBBM1j1a"
       },
@@ -19660,7 +19732,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 235000,
       "name": "The Velvet Light",
       "url": "https://open.spotify.com/track/4nLNpk0PiIksd1qWSPA1us"
@@ -22479,6 +22551,24 @@
     },
     {
       "album": {
+        "name": "Abracadabra",
+        "url": "https://open.spotify.com/album/5ReTowdz28PXtjYAXFk0Cb"
+      },
+      "artists": [
+        {
+          "name": "Doug Pinnick",
+          "url": "https://open.spotify.com/artist/51S9dRF8a9hrdg4N1PbEWT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183016,
+      "name": "Yes Means Nothing",
+      "url": "https://open.spotify.com/track/4Hapo1oVlPhoq9sjDmkxpk"
+    },
+    {
+      "album": {
         "name": "Saatanan Sirkus",
         "url": "https://open.spotify.com/album/4vLPg5UMYbn8sSxo28Wx3A"
       },
@@ -23002,7 +23092,7 @@
       ],
       "date_added": "2026-07-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 142321,
       "name": "\u00c6 G\u00e5r R\u00e6tt P\u00e5",
       "url": "https://open.spotify.com/track/3VxDsrk7ktvrkjv3JFz1ms"
@@ -23446,7 +23536,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 220874,
       "name": "\u2018Cause The Night Comes Too Soon",
       "url": "https://open.spotify.com/track/3qsfjT0KOsBiuLTOgiNi1j"

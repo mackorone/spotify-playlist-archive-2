@@ -4,7 +4,7 @@
 
 > 国内外のオルタナティブダンスミュージック  Cover: ATRIP \*金曜更新。マイライブラリに保存して毎週チェックしよう
 
-2,732 songs - 8 day 6 hr 25 min
+2,732 songs - 8 day 6 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2445,7 +2445,6 @@
 | [Toxic Love \- Yukio Nohara Remix](https://open.spotify.com/track/4JuwPIKIX3uXYZxOgzwT20) | [QPLO](https://open.spotify.com/artist/5mJwgdNPd9Qqn1eA2uU0LH), [Yukio Nohara](https://open.spotify.com/artist/1TmlY6IesLUBi6RhLuuOFU) | [Toxic Love Remixes](https://open.spotify.com/album/5zkxJQvWCOTN69opdlhsIN) | 7:47 | 2024-04-18 | 2024-05-10 |
 | [Toxic Love \- Yukio Nohara Remix](https://open.spotify.com/track/6vO9hzoGnOyZ8ehMO5PE0N) | [QPLO](https://open.spotify.com/artist/5mJwgdNPd9Qqn1eA2uU0LH), [Yukio Nohara](https://open.spotify.com/artist/1TmlY6IesLUBi6RhLuuOFU) | [Toxic Love Remixes](https://open.spotify.com/album/7LRFlGGg6bTNirLJSAbYj2) | 7:47 | 2024-02-01 | 2024-04-19 |
 | [TR Smooth](https://open.spotify.com/track/6NV9a8WK4MvuJZg6VSu2KD) | [Tiga](https://open.spotify.com/artist/5l9wiTZVfqQTfMDOt0HtwC), [Hudson Mohawke](https://open.spotify.com/artist/6olWbKW2VLhFCHfOi0iEDb) | [L'Ecstasy](https://open.spotify.com/album/5gHsDs3ofg8qejWBcIGtJv) | 3:42 | 2023-12-07 | 2024-04-05 |
-| [Track 4](https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6) | [oskar med k](https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ) | [We Shouldn’t Party](https://open.spotify.com/album/5q0zmMcXEaixkcrcwmlIuE) | 0:00 | 2026-12-03 |  |
 | [TRACKER](https://open.spotify.com/track/63DALyIGsR35njSyCT5BU2) | [SYCLES](https://open.spotify.com/artist/6gJjkwWveT0RtNy6FsRG4I) | [TRACKER](https://open.spotify.com/album/6EbWsQynRa6poZbkK5KCMz) | 7:34 | 2024-03-14 | 2024-08-09 |
 | [Traffic Jams](https://open.spotify.com/track/1fcRwdRZGwoTpaff2Fn4bd) | [Theo Parrish](https://open.spotify.com/artist/3qMRvSHJpaRjGDkIeNMoGz) | [Traffic Jams](https://open.spotify.com/album/2HEvv6LAWeKF29ZuLQswNX) | 11:05 | 2024-09-12 | 2024-11-29 |
 | [Train Dash](https://open.spotify.com/track/78BwUaTvpWUcQOWwnY8Ag3) | [Anish Kumar](https://open.spotify.com/artist/4pSMnAlD8JVEW3eZDuaQH8) | [In Sri Lanka](https://open.spotify.com/album/2sIpOaUihE0eLxmYWkAbOD) | 1:09 | 2023-12-07 | 2024-02-10 |
@@ -2593,6 +2592,7 @@
 | [We Got To Hit It Off \(Dimitri From Paris Liberated Women Mix \- Edit\)](https://open.spotify.com/track/3MPbNCW7Iroa8aZRcaHnJP) | [Millie Jackson](https://open.spotify.com/artist/27XI002zivG9xuzrZ9dIb1), [Dimitri From Paris](https://open.spotify.com/artist/5Il27M5JXuQLgwDgVrQMgo) | [We Got To Hit It Off \(Dimitri From Paris Liberated Women Mix\)](https://open.spotify.com/album/5241huGlDz9oZs9Oz9Ah3H) | 3:36 | 2025-03-29 | 2025-05-02 |
 | [We Know You](https://open.spotify.com/track/4l9ZAERoQHlFCuxkwXs1HO) | [Pretty Girl](https://open.spotify.com/artist/6KkltYAOOGsCaW7dO9jF98) | [Near Water](https://open.spotify.com/album/3waFQlYKEfnFHwe1xMmYrF) | 5:12 | 2026-11-05 |  |
 | [We Need To Do Something About That Horse](https://open.spotify.com/track/0R7RCkr8V5XjMyYXJDz7jD) | [X CLUB.](https://open.spotify.com/artist/4CYPaFp9yDrNduNptv0DPQ) | [We Need To Do Something About That Horse](https://open.spotify.com/album/0bnPMv0O579GNX4yD6rqxS) | 3:56 | 2025-10-10 | 2025-11-14 |
+| [We Shouldn't Party](https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6) | [oskar med k](https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ), [Killen.](https://open.spotify.com/artist/0faVSLrVTvEXkpSVBUQ3Wt), [KURT.](https://open.spotify.com/artist/3fuEM4uMji5Jt4aLtabj3F) | [We Shouldn’t Party](https://open.spotify.com/album/5q0zmMcXEaixkcrcwmlIuE) | 4:26 | 2026-12-03 |  |
 | [We Still Believe](https://open.spotify.com/track/0uoaYBn3prfGyWQR59wkeQ) | [The Blessed Madonna](https://open.spotify.com/artist/4TvhRzxIL1le2PWCeUqxQw), [Jamie Principle](https://open.spotify.com/artist/5obQFNrkFoWB51hm1JTHMw) | [We Still Believe](https://open.spotify.com/album/4U5Eel8ZnGcI15TLj33QYe) | 3:50 | 2023-03-16 | 2023-07-14 |
 | [We're Good \- Elkka's Swing Yo Hips Remix](https://open.spotify.com/track/50pfhXV47GqpfFTNzNJQ8U) | [BELLA](https://open.spotify.com/artist/5GwSwlEJFFjdpIHYPQ6qdy), [Elkka](https://open.spotify.com/artist/5Ly0z60jjgsY4rkmjRFtPS) | [We're Good \(Elkka's Swing Yo Hips Remix\)](https://open.spotify.com/album/6NBfgycbkxo2wPq4r5g10P) | 4:53 | 2025-08-29 | 2025-10-17 |
 | [Weekend](https://open.spotify.com/track/4fv1qeXHQA1gGoA7TKYm3g) | [Eliza Rose](https://open.spotify.com/artist/4XC335ouK6pXyq4QiIb8bP), [The Trip](https://open.spotify.com/artist/0wy1aZ1F0C9LYA49ol6QQW) | [Weekend](https://open.spotify.com/album/4kCI75IoniUlYK3l4tm7ND) | 3:16 | 2025-07-03 | 2025-09-26 |

@@ -905,6 +905,28 @@
     },
     {
       "album": {
+        "name": "Subliminals",
+        "url": "https://open.spotify.com/album/1DqLBriOvyyDpCSLE9jRWd"
+      },
+      "artists": [
+        {
+          "name": "Pz'",
+          "url": "https://open.spotify.com/artist/1lLUEzsrrtS8LRMtg5xTGT"
+        },
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182535,
+      "name": "Subliminals",
+      "url": "https://open.spotify.com/track/2u3kLqyJuBpiKjeguKOskX"
+    },
+    {
+      "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },

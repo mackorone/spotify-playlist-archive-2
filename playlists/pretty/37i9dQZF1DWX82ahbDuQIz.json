@@ -1,12 +1,12 @@
 {
   "description": "Musical songs from Broadway, the West End and beyond. Cover: EVITA",
-  "num_followers": 585654,
+  "num_followers": 585658,
   "original_name": "Broadway Hits",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAI3AaXYLZSzfdvIdWLw1oqxwyw30",
+  "snapshot_id": "AAAAAGO4kCvP/6yQwa3vEhpkwrMppQ3I",
   "tracks": [
     {
       "added_at": "2026-08-28 13:54:54",
@@ -353,6 +353,34 @@
       "url": "https://open.spotify.com/track/3fJJ28RcXGkgKlgbgBSbc8"
     },
     {
+      "added_at": "2026-12-04 05:00:12",
+      "album": {
+        "name": "The Rum Tum Tugger",
+        "url": "https://open.spotify.com/album/7CMXcVE57JhAPFW5ImSINg"
+      },
+      "artists": [
+        {
+          "name": "Sydney James Harcourt",
+          "url": "https://open.spotify.com/artist/2fHcpUAFhqmfloo2HkBN3e"
+        },
+        {
+          "name": "Garnet Williams",
+          "url": "https://open.spotify.com/artist/7F1or5btWMOrxanCO1NmQs"
+        },
+        {
+          "name": "Cats: The Jellicle Ball",
+          "url": "https://open.spotify.com/artist/6pf57zyzHsduE19An9zIcO"
+        },
+        {
+          "name": "Andrew Lloyd Webber",
+          "url": "https://open.spotify.com/artist/4aP1lp10BRYZO658B2NwkG"
+        }
+      ],
+      "duration_ms": 259648,
+      "name": "The Rum Tum Tugger",
+      "url": "https://open.spotify.com/track/5ccSBc0u04ZPe68eyOcFJU"
+    },
+    {
       "added_at": "2026-08-28 13:54:54",
       "album": {
         "name": "Hamilton (Original Broadway Cast Recording)",
@@ -371,6 +399,26 @@
       "duration_ms": 329228,
       "name": "Satisfied",
       "url": "https://open.spotify.com/track/3dP0pLbg9OfVwssDjp9aT0"
+    },
+    {
+      "added_at": "2026-08-28 13:54:54",
+      "album": {
+        "name": "Gypsy Starring Audra McDonald (2024 Broadway Cast Recording)",
+        "url": "https://open.spotify.com/album/5PA6UdeWgZ5B3308hc7X0S"
+      },
+      "artists": [
+        {
+          "name": "Audra McDonald",
+          "url": "https://open.spotify.com/artist/7F6surn3OpdyOzupSawyli"
+        },
+        {
+          "name": "Gypsy 2024 Broadway Company",
+          "url": "https://open.spotify.com/artist/026ZtmUJxea729DcQpyMTC"
+        }
+      ],
+      "duration_ms": 305597,
+      "name": "Rose's Turn",
+      "url": "https://open.spotify.com/track/0VCqanO64Shc6RKBCuPfr1"
     },
     {
       "added_at": "2026-08-28 13:54:54",
@@ -443,26 +491,6 @@
       "duration_ms": 217280,
       "name": "El Tango De Roxanne",
       "url": "https://open.spotify.com/track/70XYXbSf4g5IfnDJ13se9L"
-    },
-    {
-      "added_at": "2026-08-28 13:54:54",
-      "album": {
-        "name": "Gypsy Starring Audra McDonald (2024 Broadway Cast Recording)",
-        "url": "https://open.spotify.com/album/5PA6UdeWgZ5B3308hc7X0S"
-      },
-      "artists": [
-        {
-          "name": "Audra McDonald",
-          "url": "https://open.spotify.com/artist/7F6surn3OpdyOzupSawyli"
-        },
-        {
-          "name": "Gypsy 2024 Broadway Company",
-          "url": "https://open.spotify.com/artist/026ZtmUJxea729DcQpyMTC"
-        }
-      ],
-      "duration_ms": 305597,
-      "name": "Rose's Turn",
-      "url": "https://open.spotify.com/track/0VCqanO64Shc6RKBCuPfr1"
     },
     {
       "added_at": "2026-08-28 13:54:54",
@@ -1023,30 +1051,6 @@
       "duration_ms": 180093,
       "name": "Maybe This Time",
       "url": "https://open.spotify.com/track/3qXqF0iZqC9ibQesMsspvH"
-    },
-    {
-      "added_at": "2026-08-28 13:54:54",
-      "album": {
-        "name": "EVITA: The Full Album",
-        "url": "https://open.spotify.com/album/4yp4ryiYyXn4UuRE60TBns"
-      },
-      "artists": [
-        {
-          "name": "Andrew Lloyd Webber",
-          "url": "https://open.spotify.com/artist/4aP1lp10BRYZO658B2NwkG"
-        },
-        {
-          "name": "Rachel Zegler",
-          "url": "https://open.spotify.com/artist/1q9hWC9JAJXjXwZN9aDKW3"
-        },
-        {
-          "name": "Diego Andres Rodriguez",
-          "url": "https://open.spotify.com/artist/4cMuBfFAzJjMV4kyMIGON4"
-        }
-      ],
-      "duration_ms": 231096,
-      "name": "Waltz for Eva and Che",
-      "url": "https://open.spotify.com/track/5AXukxDAcPYUHWMriGH6E8"
     },
     {
       "added_at": "2026-08-28 13:54:54",

@@ -2,13 +2,14 @@
 
 ### [R&B Right Now](https://open.spotify.com/playlist/37i9dQZF1DX2WkIBRaChxW)
 
-> What's happening in r&b, right now – featuring GIVĒON.
+> What's happening in r&b, right now – featuring GoldLink.
 
-1,622 songs - 3 day 14 hr 59 min
+1,624 songs - 3 day 15 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | ['97](https://open.spotify.com/track/7tIu9ED2WcV8wGKw7Jniqj) | [Sevyn Streeter](https://open.spotify.com/artist/6If57j6e3TXXk0HiLcIZca) | ['97](https://open.spotify.com/album/5l6ijvFLGz3jwol7wowEnt) | 3:24 | 2025-12-19 | 2026-02-07 |
+| ['99 Gemini](https://open.spotify.com/track/1qxMnSXoxfF4leLoXKqdVe) | [GoldLink](https://open.spotify.com/artist/5XenQ7XfcvQdfIbpLEFaKQ) | ['99 Gemini](https://open.spotify.com/album/6c4RHlXYk6hQCLGvZtJbaO) | 2:10 | 2026-12-04 |  |
 | [\*\*CUDN’T B ME\*\*](https://open.spotify.com/track/2MEwzbnd94ru6DkUR9pxA7) | [Jessie Reyez](https://open.spotify.com/artist/3KedxarmBCyFBevnqQHy3P) | [PAID IN MEMORIES](https://open.spotify.com/album/5L3z1dICHHIS9FWewUhvu9) | 3:02 | 2025-04-11 | 2025-10-25 |
 | [\*\*GOLIATH\*\*](https://open.spotify.com/track/62Z5rlfm5y3VU8Q3QXceLT) | [Jessie Reyez](https://open.spotify.com/artist/3KedxarmBCyFBevnqQHy3P) | [GOLIATH](https://open.spotify.com/album/58WQafW2FPSWC3LDe0Jh90) | 3:05 | 2025-01-31 | 2025-04-12 |
 | [+1 \(404\) 476\-6404](https://open.spotify.com/track/4OLXP8Bgh2AouRvSKQTRbj) | [Summer Walker](https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS) | [+1 \(404\) 476\-6404](https://open.spotify.com/album/41Bnkkh7oh5qMLw7bI32DX) | 0:48 | 2024-10-11 | 2024-10-19 |
@@ -448,7 +449,7 @@
 | [Fast Asleep](https://open.spotify.com/track/4EMW9BdGJ8avDfuab1ostA) | [GIVĒON](https://open.spotify.com/artist/4fxd5Ee7UefO4CUXgwJ7IP) | [Fast Asleep](https://open.spotify.com/album/3W4zbFnTRn0dUvkzm8HjLd) | 3:00 | 2026-11-20 |  |
 | [Fatal Attraction](https://open.spotify.com/track/3y9JbvYZAhVeQsAECrKAgt) | [6LACK](https://open.spotify.com/artist/4IVAbR2w4JJNJDDRFP3E83) | [Since I Have A Lover](https://open.spotify.com/album/39JZhYotu5zFYJ8jw1D8bF) | 3:16 | 2023-04-21 | 2023-09-30 |
 | [Fatal Attraction](https://open.spotify.com/track/4YZw8g4J3FM98EWoKH8Tfo) | [6LACK](https://open.spotify.com/artist/4IVAbR2w4JJNJDDRFP3E83) | [Fatal Attraction](https://open.spotify.com/album/7jDNiSy9M2tWnvZRl8WsGT) | 3:16 | 2023-03-17 | 2023-04-27 |
-| [Faux pas](https://open.spotify.com/track/5Tr0QsVcH8V7xPpxSJLwU0) | [RnBoi](https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc) | [Après Minuit](https://open.spotify.com/album/1VgZg4mE4Uq1YqrIkQgQDv) | 2:24 | 2026-11-27 |  |
+| [Faux pas](https://open.spotify.com/track/5Tr0QsVcH8V7xPpxSJLwU0) | [RnBoi](https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc) | [Après Minuit](https://open.spotify.com/album/1VgZg4mE4Uq1YqrIkQgQDv) | 2:24 | 2026-11-27 | 2026-12-04 |
 | [Faux Real](https://open.spotify.com/track/3DHsps2o59HhPxhEdbp3gm) | [Zach Zoya](https://open.spotify.com/artist/0lMsSW9R8prEif6Q3aVnEH), [High Klassified](https://open.spotify.com/artist/4V5f0tr4dGBGUvW5HsR22O) | [Misstape 2](https://open.spotify.com/album/0huxZwTSdGZcd9KaDwTh6k) | 2:28 | 2026-04-17 | 2026-06-13 |
 | [Favorite](https://open.spotify.com/track/4Aw9OJJDJFCbVlVBAb0EdM) | [IkeN](https://open.spotify.com/artist/7CaVQkC4udPIDQmSUrr4t0) | [Favorite](https://open.spotify.com/album/7LcNdnjDCwb9SLjDxi2FPP) | 4:19 | 2026-04-03 | 2026-05-02 |
 | [Favorite \(feat\. Anderson .Paak\)](https://open.spotify.com/track/7tWfPoTJQu7QzbQmy3omtL) | [Chlöe](https://open.spotify.com/artist/1FtBEIWAwvw5ymBen5GICR), [Anderson .Paak](https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa) | [Trouble In Paradise](https://open.spotify.com/album/4xD7yXdXUDdaen8uvanwIw) | 2:32 | 2024-08-09 | 2024-12-21 |
@@ -1067,7 +1068,7 @@
 | [Passport Stamps](https://open.spotify.com/track/26KmUR6GPdC9d7nR7vW1SR) | [Bolu Ajibade](https://open.spotify.com/artist/44HFYth2ExH9jiZrlLjxTg), [PRIMO](https://open.spotify.com/artist/1b0KsC0utT7mnfZSQXQ9iP) | [Passport Stamps](https://open.spotify.com/album/1BN7JMmV7h7XL6QFvKdXIB) | 3:37 | 2026-06-05 |  |
 | [Past Tense](https://open.spotify.com/track/0D2vwxWkb9im42QBScXHZG) | [Glenn Lewis](https://open.spotify.com/artist/28821fRwpAWk44HfJ96PGV) | [Past Tense](https://open.spotify.com/album/1SF4DIA5or8VegMN03sSaA) | 3:18 | 2026-03-13 | 2026-06-13 |
 | [Patience](https://open.spotify.com/track/7o1NOJIVTxUqSY6C9YpPo7) | [RealestK](https://open.spotify.com/artist/35R1B97CfrqKFFI3QBkTDx) | [Patience](https://open.spotify.com/album/19Tg0DpJK3hdnNRxJhkb6v) | 2:13 | 2021-12-31 | 2022-01-22 |
-| [Pay The Price](https://open.spotify.com/track/7zvMiiBpCcz3Uqm5yBoTzD) | [Pino](https://open.spotify.com/artist/58DUKFTIbamsxqTHfoofpu) | [’02 \(Deluxe Edition\)](https://open.spotify.com/album/54oXviXcqjqb1L3p2BvwSw) | 3:56 | 2026-06-26 |  |
+| [Pay The Price](https://open.spotify.com/track/7zvMiiBpCcz3Uqm5yBoTzD) | [Pino](https://open.spotify.com/artist/58DUKFTIbamsxqTHfoofpu) | [’02 \(Deluxe Edition\)](https://open.spotify.com/album/54oXviXcqjqb1L3p2BvwSw) | 3:56 | 2026-06-26 | 2026-12-04 |
 | [Personal \(feat\. Popcaan\)](https://open.spotify.com/track/21rpfAvdK99sKm1LGETyag) | [Nia Smith](https://open.spotify.com/artist/50MUpOKyCZMtBcYlBQP260), [Popcaan](https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR) | [Personal](https://open.spotify.com/album/7izPGQLyw1mfYtAh7JkjC3) | 2:42 | 2024-08-16 | 2025-03-01 |
 | [Persuasion \(feat\. Victoria Monét\)](https://open.spotify.com/track/49v5ttae4SvGE6XqfP7PY4) | [Bryson Tiller](https://open.spotify.com/artist/2EMAnMvWE2eb56ToJVfCWs), [Victoria Monét](https://open.spotify.com/artist/63XBtGSEZINSyXylZxEUbv) | [Bryson Tiller](https://open.spotify.com/album/0frVQ5nctt6zS9ZR1g5HMX) | 2:49 | 2024-04-12 | 2024-10-19 |
 | [Persuasive](https://open.spotify.com/track/5MA0iU2dyAFwWUzfyrk2di) | [Doechii](https://open.spotify.com/artist/4E2rKHVDssGJm2SCDOMMJB) | [Persuasive](https://open.spotify.com/album/3WTIoQzJzDyR8Oc0qiWayx) | 3:36 | 2022-03-25 | 2022-05-20 |
@@ -1559,6 +1560,7 @@
 | [When It Comes To You](https://open.spotify.com/track/3JmmzgSs6VvBa3gQzcijsm) | [Fridayy](https://open.spotify.com/artist/7sP4SQ0WY6jfps1I19Ot7i) | [When It Comes To You](https://open.spotify.com/album/0somiwdLc587aSOGWsJhTi) | 2:48 | 2023-07-21 | 2024-03-09 |
 | [When You Bad Like That \(feat\. Future\)](https://open.spotify.com/track/275YNZEcI6UKFU7hO1kzKX) | [Jacquees](https://open.spotify.com/artist/4tMm1dU6Gn04VAZ9ClHcIZ), [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i) | [Sincerely For You](https://open.spotify.com/album/6KqdU8DuBJiho89Rjznzze) | 3:10 | 2022-12-16 | 2022-12-24 |
 | [Where I Go \(feat\. H.E.R.\)](https://open.spotify.com/track/3MlQPB0wJuopo3NTZGlMpI) | [NxWorries](https://open.spotify.com/artist/6PEMFpe3PTOksdV4ZXUpbE), [Anderson .Paak](https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa), [H.E.R.](https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os), [Knxwledge](https://open.spotify.com/artist/17Zu03OgBVxgLxWmRUyNOJ) | [Where I Go \(feat\. H.E.R.\)](https://open.spotify.com/album/1o8zUe3QYHV42SHSsg6ffu) | 3:21 | 2022-10-21 | 2023-03-18 |
+| [where it was \(things i’ve said\)](https://open.spotify.com/track/1jJumXg87HUfdbSR5EZU8u) | [Pino](https://open.spotify.com/artist/58DUKFTIbamsxqTHfoofpu) | [where it was \(things i’ve said\)](https://open.spotify.com/album/2h62ARe8q36OR04vEjaEwP) | 3:29 | 2026-12-04 |  |
 | [Where Ya From](https://open.spotify.com/track/74kvijB0vU5BK44QnNb4Gt) | [K\. Forest](https://open.spotify.com/artist/1uaS3ZokV40ZrpzSRhx4Ol) | [Hyde Out](https://open.spotify.com/album/3ChAAathOrBgPaXDJJk5Wy) | 3:48 | 2022-07-29 | 2022-10-22 |
 | [Where You Been Hiding](https://open.spotify.com/track/2HP4s284PWEMYota5vKZXz) | [Sinéad Harnett](https://open.spotify.com/artist/6tUJpYN2aYiXbzAcg0pIOo) | [Where You Been Hiding](https://open.spotify.com/album/2NpQN2CCXGgOzkC09oTqxv) | 3:26 | 2021-12-31 | 2022-01-15 |
 | [white rice déjà vu](https://open.spotify.com/track/4knVIbR3KouTZI1R26W3yy) | [Musiq Soulchild](https://open.spotify.com/artist/3UVRliakQfa1pMWIsNuiZ8), [Hit\-Boy](https://open.spotify.com/artist/6q3p11nP1p80Ey6LrOOSed) | [Victims & Villains](https://open.spotify.com/album/75gfDhxXd2V3SbWZUYhGia) | 3:50 | 2023-03-10 | 2023-04-29 |

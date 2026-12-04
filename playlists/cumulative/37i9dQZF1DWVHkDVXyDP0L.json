@@ -5849,6 +5849,24 @@
     },
     {
       "album": {
+        "name": "Echo Chamber (Deluxe)",
+        "url": "https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK"
+      },
+      "artists": [
+        {
+          "name": "DIVEBAR YOUTH",
+          "url": "https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189405,
+      "name": "echo chamber",
+      "url": "https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA"
+    },
+    {
+      "album": {
         "name": "EDGE OF VEGAS",
         "url": "https://open.spotify.com/album/3KpH2DBCKo1lF8wNZxo4NU"
       },
@@ -20754,24 +20772,6 @@
       "duration_ms": 190728,
       "name": "Toyota Camry",
       "url": "https://open.spotify.com/track/7xAgpLgXL0Hi1q2pW48zNa"
-    },
-    {
-      "album": {
-        "name": "Echo Chamber (Deluxe)",
-        "url": "https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK"
-      },
-      "artists": [
-        {
-          "name": "DIVEBAR YOUTH",
-          "url": "https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT"
-        }
-      ],
-      "date_added": "2026-12-03",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 1",
-      "url": "https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA"
     },
     {
       "album": {

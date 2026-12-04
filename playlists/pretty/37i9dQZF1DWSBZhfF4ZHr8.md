@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSBZhfF4ZHr8.md) - [plain]
 
 > Les meilleures nouveautés de la variété française avec Ambre.
 
-[Spotify](https://open.spotify.com/user/spotify) - 287,239 likes - 50 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 287,232 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSBZhfF4ZHr8.md) - [plain]
 | 14 | [La guitare de mon papa](https://open.spotify.com/track/0VNfCvXwQKCCl4ZoHmuFkW) | [Linh](https://open.spotify.com/artist/15h1AB4jpLCdXLZNT7glWj) | [Boîte à musique \(Édition précieuse\)](https://open.spotify.com/album/57vRmWJ8bcQHHta826TCA7) | 3:24 |
 | 15 | [J'oublierai ton nom](https://open.spotify.com/track/5jojskteXhiCAVOe6WX9hX) | [Charles Doré](https://open.spotify.com/artist/5pkg2J5CWBiP3bPJZj5Ra9), [Anisha Jo](https://open.spotify.com/artist/02JuysA06XJoyLQfZnvH48) | [J'oublierai ton nom](https://open.spotify.com/album/0gfi3fEAoZb55FRXQKVx41) | 4:07 |
 | 16 | [TROP](https://open.spotify.com/track/0rZVW643s0c7xISKz3SpSD) | [Léa Doffey](https://open.spotify.com/artist/4N3P932zx2klMMAjBTgVxC) | [Carriça](https://open.spotify.com/album/2Q4xpuIV1EnE4Bnov49MTQ) | 2:37 |
-| 17 | [J'aimerais m'aimer](https://open.spotify.com/track/409GDPMOZoLZEZUYg3CU8r) | [LECYA](https://open.spotify.com/artist/08KSZ8jpESjY7kRm1KoAQI) | [J'aimerais m'aimer](https://open.spotify.com/album/7dY9mp5GyNIMi6cMSURDjL) | 2:32 |
+| 17 | [J'AIMERAIS M'AIMER](https://open.spotify.com/track/409GDPMOZoLZEZUYg3CU8r) | [LECYA](https://open.spotify.com/artist/08KSZ8jpESjY7kRm1KoAQI) | [J'AIMERAIS M'AIMER](https://open.spotify.com/album/7dY9mp5GyNIMi6cMSURDjL) | 2:32 |
 | 18 | [On verra](https://open.spotify.com/track/6OU27Zn7lEdPvp9waORiTO) | [Angèle](https://open.spotify.com/artist/3QVolfxko2UyCOtexhVTli) | [Instinct](https://open.spotify.com/album/2VmBZ9e83yVxu4CFMpMOjq) | 4:34 |
 | 19 | [Ce qu'on va laisser](https://open.spotify.com/track/6lLkOUT9V7w1D5hro6ch1X) | [Victorien](https://open.spotify.com/artist/4hCY20IkGa63aUoV82yMBE) | [Ce qu'on va laisser](https://open.spotify.com/album/7bO8QrVpup8XbO4SGLzd8N) | 3:02 |
 | 20 | [Tu me manques](https://open.spotify.com/track/6G3JQwgmxifa4VK8owGgNE) | [Linh](https://open.spotify.com/artist/15h1AB4jpLCdXLZNT7glWj), [Claudio Capéo](https://open.spotify.com/artist/5KBbs98MK59UNMF1VTwMmz) | [Tu me manques](https://open.spotify.com/album/3wRH5zf3HfuMR00tpGj4tI) | 2:41 |

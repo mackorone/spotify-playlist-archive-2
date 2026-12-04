@@ -2,9 +2,9 @@
 
 ### [Women of Afro](https://open.spotify.com/playlist/37i9dQZF1DWSxnGhnykt9Y)
 
-> Some of the most influential and innovative voices in afrobeats, afropop, amapiano, hiplife and everything in between, from earliest acts to newest stars\. <br/><br/>Cover: Kold AF
+> Some of the most influential and innovative voices in afrobeats, afropop, amapiano, hiplife and everything in between, from earliest acts to newest stars\. <br/><br/>Cover: Lady Du
 
-349 songs - 16 hr 32 min
+350 songs - 16 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -166,6 +166,7 @@
 | [Kash and Karry](https://open.spotify.com/track/3biNFviRXIJFhNULZxZHM0) | [Raebel](https://open.spotify.com/artist/0KI1FiHaIOzeP9UFB8l6LO) | [Kash and Karry](https://open.spotify.com/album/0tqImbmIBOdXGzPKBDbFo2) | 2:57 | 2024-11-29 | 2025-03-01 |
 | [Keep On Loving Me \(Biko Biko\)](https://open.spotify.com/track/6P6NBxeNQTQIu1ZGpoTwks) | [Lady Donli](https://open.spotify.com/artist/5joHzVrVQzu41KFBlZQDvG) | [Keep On Loving Me \(Biko Biko\)](https://open.spotify.com/album/2uRLG0A0JXYaXfe0zLCbrR) | 2:14 | 2025-03-21 | 2025-10-25 |
 | [Keep on Rocking](https://open.spotify.com/track/45zEXK2pGjbpD19Gkq8lC4) | [Numie](https://open.spotify.com/artist/69PdRVeTO6z9bdr3lZKBpN), [Alpha P](https://open.spotify.com/artist/3dUPwMGYAsymFv80wkqEKl) | [Keep on Rocking](https://open.spotify.com/album/1cJzV1g6TSUB55A6wpkOGT) | 3:15 | 2026-05-01 | 2026-06-12 |
+| [Khuphuka Wena](https://open.spotify.com/track/03wawoLeJcLICWhh1HN0RH) | [Lady Du](https://open.spotify.com/artist/1eQJUHJRurFXGd3j8i8W4x), [LeeMcKrazy](https://open.spotify.com/artist/5vFGtc23dtvt3f7FSK7vtg), [Mthetho The Law](https://open.spotify.com/artist/2tM44Z00h7cyd3NkHfUmqz), [El.Stephano](https://open.spotify.com/artist/0tY7AbZffD5QWpNNRy2XT4), [Smillz](https://open.spotify.com/artist/6fVGXBeRfl43oOicVZaMJ7), [Reign Racks](https://open.spotify.com/artist/1zptEeXxvqoIGjily6wUgI) | [Back Like Umqolo](https://open.spotify.com/album/2eDBGL1oAMLCHbV1xx2M3k) | 6:57 | 2026-12-04 |  |
 | [Knock](https://open.spotify.com/track/14k9nxK5v4bLLpqPdHQKVl) | [Efe Keyz](https://open.spotify.com/artist/6Tdbrk6PZeJ1p8Nr2NUQ5y) | [Knock](https://open.spotify.com/album/7Aq9uJUnF5cIRoJjONlEY0) | 3:38 | 2025-03-28 | 2025-05-17 |
 | [Know You](https://open.spotify.com/track/58nwReMJ5wix6IvUt78sya) | [Darkua](https://open.spotify.com/artist/4zDTokzX1QoX7Wh9PKYcgP), [TAR1Q](https://open.spotify.com/artist/33KPqwPnEKJY6Tm9WfJQKq) | [Know You](https://open.spotify.com/album/2O4HKK60xZkvArl0Il5fha) | 2:43 | 2026-09-04 |  |
 | [Kor \(Thank You\)](https://open.spotify.com/track/4Tqpu067VKD9yRDYhIZWCb) | [Sista Afia](https://open.spotify.com/artist/62sda22OXnPueH8d35gZKf) | [Kor \(Thank You\)](https://open.spotify.com/album/1C5fdseqZUwdypojIoyhps) | 3:17 | 2026-03-13 | 2026-03-27 |

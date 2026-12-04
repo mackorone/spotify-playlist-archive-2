@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "heartbreak feels good in a place like sad hour, with Sienna Spiro",
+  "description": "heartbreak feels good in a place like sad hour, with Emelie Trahan",
   "name": "sad hour",
   "tracks": [
     {
@@ -10782,7 +10782,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 212013,
       "name": "Let It Die",
       "url": "https://open.spotify.com/track/4DsFw6tYSCof1P6DZ32Clk"
@@ -14698,7 +14698,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 219924,
       "name": "Pure",
       "url": "https://open.spotify.com/track/31IKMjvv6Oskp4hjGVeYsT"
@@ -14886,6 +14886,24 @@
       "duration_ms": 227186,
       "name": "Remember That Night?",
       "url": "https://open.spotify.com/track/1nYzjrdVQ8RpF93M0jPFW7"
+    },
+    {
+      "album": {
+        "name": "Big Believer",
+        "url": "https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq"
+      },
+      "artists": [
+        {
+          "name": "Emelie Trahan",
+          "url": "https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199862,
+      "name": "Remote Control",
+      "url": "https://open.spotify.com/track/5MAa4suys2YASzXidVgImO"
     },
     {
       "album": {
@@ -17007,6 +17025,24 @@
     },
     {
       "album": {
+        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
+      },
+      "artists": [
+        {
+          "name": "SIENNA SPIRO",
+          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170718,
+      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
+    },
+    {
+      "album": {
         "name": "The Gold (Phoebe Bridgers Version)",
         "url": "https://open.spotify.com/album/5pCfjopxazLdvmLae6My9w"
       },
@@ -17250,7 +17286,7 @@
       ],
       "date_added": "2025-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 136693,
       "name": "The Motive",
       "url": "https://open.spotify.com/track/4U1hLzm0Hwd3UTLeWKHhVt"
@@ -18942,6 +18978,24 @@
       "duration_ms": 215783,
       "name": "What Did I Do?",
       "url": "https://open.spotify.com/track/3olUFMwgASQGeXrlm4g6OH"
+    },
+    {
+      "album": {
+        "name": "What Happened to Love",
+        "url": "https://open.spotify.com/album/3q27YlRlD2usc43fmAwZCT"
+      },
+      "artists": [
+        {
+          "name": "Kaleb Cohen",
+          "url": "https://open.spotify.com/artist/0OBwcfakkopHjezAQGbgl8"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187883,
+      "name": "What Happened to Love",
+      "url": "https://open.spotify.com/track/5DHe3wk4ojJTmQWP5V1rhX"
     },
     {
       "album": {

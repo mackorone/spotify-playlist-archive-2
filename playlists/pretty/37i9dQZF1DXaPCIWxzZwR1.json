@@ -1,13 +1,29 @@
 {
-  "description": "next gen pop\nCover: Haute & Freddy",
-  "num_followers": 1253363,
+  "description": "next gen pop\nCover: Avery Cochrane",
+  "num_followers": 1253307,
   "original_name": "Pop Sauce",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKkU54rwEZ0A3ELdKN1E6w07UTgK",
+  "snapshot_id": "AAAAAH/r9IXkf19HtSQl1cLzrC63QVZ3",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:02:04",
+      "album": {
+        "name": "Supersonic!",
+        "url": "https://open.spotify.com/album/5g7c6VuSNMq7WPs739AGT4"
+      },
+      "artists": [
+        {
+          "name": "Avery Cochrane",
+          "url": "https://open.spotify.com/artist/2I0aPV0zqzG1LKhsMaKFDR"
+        }
+      ],
+      "duration_ms": 218063,
+      "name": "Supersonic!",
+      "url": "https://open.spotify.com/track/0Za6voUYuSJRPbYXMjatHQ"
+    },
     {
       "added_at": "2026-11-23 17:24:44",
       "album": {
@@ -23,6 +39,38 @@
       "duration_ms": 187658,
       "name": "Shy Girl",
       "url": "https://open.spotify.com/track/2LIOTreGvPk5GdpeGUqYIu"
+    },
+    {
+      "added_at": "2026-10-23 04:14:58",
+      "album": {
+        "name": "Just Your Type",
+        "url": "https://open.spotify.com/album/5StVRBMRPbnQ4VoXSzP0gL"
+      },
+      "artists": [
+        {
+          "name": "JYT",
+          "url": "https://open.spotify.com/artist/1xL72kHj5mvMJyFKLj0rg4"
+        }
+      ],
+      "duration_ms": 193872,
+      "name": "Which One",
+      "url": "https://open.spotify.com/track/2SsR0sFUhVlWIyjjlcRDnw"
+    },
+    {
+      "added_at": "2026-12-04 05:02:04",
+      "album": {
+        "name": "Scissors",
+        "url": "https://open.spotify.com/album/0PJT373ZFLD7CdAcrJ4Zj0"
+      },
+      "artists": [
+        {
+          "name": "Mckayla Twiggs",
+          "url": "https://open.spotify.com/artist/6cAwTZhJ1jlCrTlNGKzvAt"
+        }
+      ],
+      "duration_ms": 159530,
+      "name": "Scissors",
+      "url": "https://open.spotify.com/track/1LhD5wDr2ImQMHBl9WHgKD"
     },
     {
       "added_at": "2026-11-27 05:01:18",
@@ -57,6 +105,58 @@
       "url": "https://open.spotify.com/track/5u74bjEr8UeSVFcBAcYGtP"
     },
     {
+      "added_at": "2026-12-04 05:02:04",
+      "album": {
+        "name": "crushed",
+        "url": "https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN"
+      },
+      "artists": [
+        {
+          "name": "Freya Skye",
+          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
+        }
+      ],
+      "duration_ms": 187834,
+      "name": "crushed",
+      "url": "https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS"
+    },
+    {
+      "added_at": "2026-12-04 05:02:04",
+      "album": {
+        "name": "Half Alive",
+        "url": "https://open.spotify.com/album/2RtwzCVjgLkIpVXyB67kct"
+      },
+      "artists": [
+        {
+          "name": "Mckenna Grace",
+          "url": "https://open.spotify.com/artist/1ZjXhESKpjsv31L7ykuJBE"
+        },
+        {
+          "name": "The Hunger Games",
+          "url": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
+        }
+      ],
+      "duration_ms": 241036,
+      "name": "Half Alive - From The Hunger Games: Sunrise on the Reaping - The Album",
+      "url": "https://open.spotify.com/track/1kz9S3PUFmvuApkUlbFV3e"
+    },
+    {
+      "added_at": "2026-11-27 05:01:18",
+      "album": {
+        "name": "gay allegations ft. my girlfriend",
+        "url": "https://open.spotify.com/album/25Tz6DIP1gvJwmYoou46g3"
+      },
+      "artists": [
+        {
+          "name": "OK MICKEY",
+          "url": "https://open.spotify.com/artist/5wqzQ2vZdhoZRAnvT463PC"
+        }
+      ],
+      "duration_ms": 119999,
+      "name": "gay allegations ft. my girlfriend",
+      "url": "https://open.spotify.com/track/4NDpamy9vSpyRjVRf8D6ld"
+    },
+    {
       "added_at": "2026-11-21 02:56:53",
       "album": {
         "name": "Music All Over Her Body",
@@ -89,70 +189,6 @@
       "url": "https://open.spotify.com/track/1ONuYJSDYgRsmcYiXTSiRa"
     },
     {
-      "added_at": "2026-11-13 05:02:15",
-      "album": {
-        "name": "Leave You (Never)",
-        "url": "https://open.spotify.com/album/719K239D6kQI3oi3Bw8rbJ"
-      },
-      "artists": [
-        {
-          "name": "FLO",
-          "url": "https://open.spotify.com/artist/0s4kXsjYeH0S1xRyVGN4NO"
-        }
-      ],
-      "duration_ms": 168154,
-      "name": "Leave You (Never)",
-      "url": "https://open.spotify.com/track/3e3CdVMNH7gIvjKrzO63b7"
-    },
-    {
-      "added_at": "2026-11-27 05:01:18",
-      "album": {
-        "name": "gay allegations ft. my girlfriend",
-        "url": "https://open.spotify.com/album/25Tz6DIP1gvJwmYoou46g3"
-      },
-      "artists": [
-        {
-          "name": "OK MICKEY",
-          "url": "https://open.spotify.com/artist/5wqzQ2vZdhoZRAnvT463PC"
-        }
-      ],
-      "duration_ms": 119999,
-      "name": "gay allegations ft. my girlfriend",
-      "url": "https://open.spotify.com/track/4NDpamy9vSpyRjVRf8D6ld"
-    },
-    {
-      "added_at": "2026-11-27 05:01:18",
-      "album": {
-        "name": "Goth Rave",
-        "url": "https://open.spotify.com/album/2vrQ3X57McmWG6AzjO4HZX"
-      },
-      "artists": [
-        {
-          "name": "Grace Enger",
-          "url": "https://open.spotify.com/artist/49EzPBcvDdWe93QJcA7UPf"
-        }
-      ],
-      "duration_ms": 196321,
-      "name": "Goth Rave",
-      "url": "https://open.spotify.com/track/42NrToIoZCMQ7GjSsx3cKD"
-    },
-    {
-      "added_at": "2026-11-13 07:29:30",
-      "album": {
-        "name": "Tell Him",
-        "url": "https://open.spotify.com/album/4xBplgdBasQJe7XBEaFhmH"
-      },
-      "artists": [
-        {
-          "name": "Romy Mars",
-          "url": "https://open.spotify.com/artist/6cJxlOHcaXLNUUKYkSecTd"
-        }
-      ],
-      "duration_ms": 157082,
-      "name": "Tell Him",
-      "url": "https://open.spotify.com/track/48OQwFBixhT1hfocKYRDOW"
-    },
-    {
       "added_at": "2026-11-20 05:02:25",
       "album": {
         "name": "Fantasize",
@@ -169,36 +205,20 @@
       "url": "https://open.spotify.com/track/6dLKFSdxcmYCl1Qeb97RGO"
     },
     {
-      "added_at": "2026-11-27 05:01:18",
+      "added_at": "2026-12-04 05:02:04",
       "album": {
-        "name": "Sensitive to the room, sensitive to the sound",
-        "url": "https://open.spotify.com/album/0M4FDYpeIBg0PUSOBuld8s"
+        "name": "Rendezvous",
+        "url": "https://open.spotify.com/album/3lKYICIwp170QvrQvzHBqC"
       },
       "artists": [
         {
-          "name": "Presley Regier",
-          "url": "https://open.spotify.com/artist/7AAHfakMQan4p04ozZhhwc"
+          "name": "SUM SUN",
+          "url": "https://open.spotify.com/artist/3Rkl3UpmEVgW3vEoISzJUT"
         }
       ],
-      "duration_ms": 216736,
-      "name": "You Make Heaven Look So Cheap",
-      "url": "https://open.spotify.com/track/6qgeFdo2ncVSxMlGULUIy9"
-    },
-    {
-      "added_at": "2026-10-30 04:01:53",
-      "album": {
-        "name": "You're the Only One (I Never Performed For)",
-        "url": "https://open.spotify.com/album/6mUeTOMh838S1pNUEqdI7D"
-      },
-      "artists": [
-        {
-          "name": "Avery Cochrane",
-          "url": "https://open.spotify.com/artist/2I0aPV0zqzG1LKhsMaKFDR"
-        }
-      ],
-      "duration_ms": 212185,
-      "name": "You're the Only One (I Never Performed For)",
-      "url": "https://open.spotify.com/track/4LtOlJEraMqp3i9rK60K84"
+      "duration_ms": 172095,
+      "name": "Shook",
+      "url": "https://open.spotify.com/track/1yUuCRozEiOHZzoObFMKRw"
     },
     {
       "added_at": "2026-11-27 05:01:18",
@@ -219,6 +239,54 @@
     {
       "added_at": "2026-11-13 05:02:15",
       "album": {
+        "name": "Leave You (Never)",
+        "url": "https://open.spotify.com/album/719K239D6kQI3oi3Bw8rbJ"
+      },
+      "artists": [
+        {
+          "name": "FLO",
+          "url": "https://open.spotify.com/artist/0s4kXsjYeH0S1xRyVGN4NO"
+        }
+      ],
+      "duration_ms": 168154,
+      "name": "Leave You (Never)",
+      "url": "https://open.spotify.com/track/3e3CdVMNH7gIvjKrzO63b7"
+    },
+    {
+      "added_at": "2026-11-27 05:01:18",
+      "album": {
+        "name": "Goth Rave",
+        "url": "https://open.spotify.com/album/2vrQ3X57McmWG6AzjO4HZX"
+      },
+      "artists": [
+        {
+          "name": "Grace Enger",
+          "url": "https://open.spotify.com/artist/49EzPBcvDdWe93QJcA7UPf"
+        }
+      ],
+      "duration_ms": 196321,
+      "name": "Goth Rave",
+      "url": "https://open.spotify.com/track/42NrToIoZCMQ7GjSsx3cKD"
+    },
+    {
+      "added_at": "2026-12-04 05:02:04",
+      "album": {
+        "name": "What Happened to Love",
+        "url": "https://open.spotify.com/album/3q27YlRlD2usc43fmAwZCT"
+      },
+      "artists": [
+        {
+          "name": "Kaleb Cohen",
+          "url": "https://open.spotify.com/artist/0OBwcfakkopHjezAQGbgl8"
+        }
+      ],
+      "duration_ms": 187883,
+      "name": "What Happened to Love",
+      "url": "https://open.spotify.com/track/5DHe3wk4ojJTmQWP5V1rhX"
+    },
+    {
+      "added_at": "2026-11-13 05:02:15",
+      "album": {
         "name": "New to the City",
         "url": "https://open.spotify.com/album/4CzT8kDhShsf7cJuC3QwXV"
       },
@@ -231,6 +299,150 @@
       "duration_ms": 212501,
       "name": "I Want to Push You in Front of the Subway",
       "url": "https://open.spotify.com/track/0dl7gKsFn8eb78zJ0Pghi9"
+    },
+    {
+      "added_at": "2026-12-04 05:02:04",
+      "album": {
+        "name": "warning label",
+        "url": "https://open.spotify.com/album/5f6TZToQ8D8wBQMxabppQ9"
+      },
+      "artists": [
+        {
+          "name": "Ella Boh",
+          "url": "https://open.spotify.com/artist/3UWNE3idxa2v2TMzrBRX11"
+        }
+      ],
+      "duration_ms": 224219,
+      "name": "warning label",
+      "url": "https://open.spotify.com/track/05eDNzVwTqvy9sj0XqQvTb"
+    },
+    {
+      "added_at": "2026-11-13 07:29:30",
+      "album": {
+        "name": "Tell Him",
+        "url": "https://open.spotify.com/album/4xBplgdBasQJe7XBEaFhmH"
+      },
+      "artists": [
+        {
+          "name": "Romy Mars",
+          "url": "https://open.spotify.com/artist/6cJxlOHcaXLNUUKYkSecTd"
+        }
+      ],
+      "duration_ms": 157082,
+      "name": "Tell Him",
+      "url": "https://open.spotify.com/track/48OQwFBixhT1hfocKYRDOW"
+    },
+    {
+      "added_at": "2026-09-25 04:02:26",
+      "album": {
+        "name": "Talk",
+        "url": "https://open.spotify.com/album/2OFhbCpaulAiQr1AxmKIMP"
+      },
+      "artists": [
+        {
+          "name": "Hudson Stone",
+          "url": "https://open.spotify.com/artist/2i8MybJZlckvB0dnB8oLFH"
+        }
+      ],
+      "duration_ms": 181490,
+      "name": "Talk",
+      "url": "https://open.spotify.com/track/3P8mp28VUVV0YQtyAYgwRM"
+    },
+    {
+      "added_at": "2026-12-04 05:02:04",
+      "album": {
+        "name": "Sea salt",
+        "url": "https://open.spotify.com/album/6CJ5GVkj1pEO2Z972coSMq"
+      },
+      "artists": [
+        {
+          "name": "Mila Bea",
+          "url": "https://open.spotify.com/artist/2zNoOjMtnHPRWgZKqEhxXm"
+        }
+      ],
+      "duration_ms": 332185,
+      "name": "Sea salt",
+      "url": "https://open.spotify.com/track/5y9XZg2stiFDc3RhnESDU4"
+    },
+    {
+      "added_at": "2026-11-27 05:01:18",
+      "album": {
+        "name": "Sensitive to the room, sensitive to the sound",
+        "url": "https://open.spotify.com/album/0M4FDYpeIBg0PUSOBuld8s"
+      },
+      "artists": [
+        {
+          "name": "Presley Regier",
+          "url": "https://open.spotify.com/artist/7AAHfakMQan4p04ozZhhwc"
+        }
+      ],
+      "duration_ms": 216736,
+      "name": "You Make Heaven Look So Cheap",
+      "url": "https://open.spotify.com/track/6qgeFdo2ncVSxMlGULUIy9"
+    },
+    {
+      "added_at": "2026-11-20 05:02:25",
+      "album": {
+        "name": "There's someone in the yard",
+        "url": "https://open.spotify.com/album/5gt3wkqKkmJGij649DwBpF"
+      },
+      "artists": [
+        {
+          "name": "Lambb",
+          "url": "https://open.spotify.com/artist/6mzQRecVBUMepkVGAhn6io"
+        }
+      ],
+      "duration_ms": 209000,
+      "name": "FRONT LAWN",
+      "url": "https://open.spotify.com/track/3PuDoKjY9Xz0OtYv22E34Y"
+    },
+    {
+      "added_at": "2026-10-09 04:00:47",
+      "album": {
+        "name": "Broken chair",
+        "url": "https://open.spotify.com/album/6BuY0ylaghbGdm5ohYl30w"
+      },
+      "artists": [
+        {
+          "name": "Rachel Chinouriri",
+          "url": "https://open.spotify.com/artist/4wrzxtBZw20ufDstKyTnnP"
+        }
+      ],
+      "duration_ms": 220677,
+      "name": "Broken chair",
+      "url": "https://open.spotify.com/track/7tkVtE5Tf2vM2W4oZD0hqd"
+    },
+    {
+      "added_at": "2026-12-04 05:02:04",
+      "album": {
+        "name": "Repeat",
+        "url": "https://open.spotify.com/album/1O0ZZD6GYCzm6EVDtCW7J7"
+      },
+      "artists": [
+        {
+          "name": "Soulidified",
+          "url": "https://open.spotify.com/artist/3nE9FhhwfDdyuObjky2v55"
+        }
+      ],
+      "duration_ms": 169343,
+      "name": "Repeat",
+      "url": "https://open.spotify.com/track/1C6QAbsL1cwwxqV20oD4w9"
+    },
+    {
+      "added_at": "2026-10-30 04:01:53",
+      "album": {
+        "name": "You're the Only One (I Never Performed For)",
+        "url": "https://open.spotify.com/album/6mUeTOMh838S1pNUEqdI7D"
+      },
+      "artists": [
+        {
+          "name": "Avery Cochrane",
+          "url": "https://open.spotify.com/artist/2I0aPV0zqzG1LKhsMaKFDR"
+        }
+      ],
+      "duration_ms": 212185,
+      "name": "You're the Only One (I Never Performed For)",
+      "url": "https://open.spotify.com/track/4LtOlJEraMqp3i9rK60K84"
     },
     {
       "added_at": "2026-11-13 05:02:15",
@@ -265,22 +477,6 @@
       "url": "https://open.spotify.com/track/4Dsr8SRfTTrhNoAeNu8nBE"
     },
     {
-      "added_at": "2026-11-20 05:02:25",
-      "album": {
-        "name": "There's someone in the yard",
-        "url": "https://open.spotify.com/album/5gt3wkqKkmJGij649DwBpF"
-      },
-      "artists": [
-        {
-          "name": "Lambb",
-          "url": "https://open.spotify.com/artist/6mzQRecVBUMepkVGAhn6io"
-        }
-      ],
-      "duration_ms": 209000,
-      "name": "FRONT LAWN",
-      "url": "https://open.spotify.com/track/3PuDoKjY9Xz0OtYv22E34Y"
-    },
-    {
       "added_at": "2026-11-27 05:01:18",
       "album": {
         "name": "JUST ENOUGH OF YOU (TO GET ME BY)",
@@ -297,20 +493,20 @@
       "url": "https://open.spotify.com/track/7ovXa6X91yNWK1Zpse2WYs"
     },
     {
-      "added_at": "2026-10-09 04:00:47",
+      "added_at": "2026-12-04 05:02:04",
       "album": {
-        "name": "Broken chair",
-        "url": "https://open.spotify.com/album/6BuY0ylaghbGdm5ohYl30w"
+        "name": "don't stop talking",
+        "url": "https://open.spotify.com/album/143xa892JWuyMKuKlVoQ4X"
       },
       "artists": [
         {
-          "name": "Rachel Chinouriri",
-          "url": "https://open.spotify.com/artist/4wrzxtBZw20ufDstKyTnnP"
+          "name": "Prestyn Smith",
+          "url": "https://open.spotify.com/artist/1J6uxKkYke0sUt5vcmy7Xi"
         }
       ],
-      "duration_ms": 220677,
-      "name": "Broken chair",
-      "url": "https://open.spotify.com/track/7tkVtE5Tf2vM2W4oZD0hqd"
+      "duration_ms": 192000,
+      "name": "don't stop talking",
+      "url": "https://open.spotify.com/track/11DGehdEl1xhW0V1RC9571"
     },
     {
       "added_at": "2026-11-27 05:01:18",
@@ -857,22 +1053,6 @@
       "url": "https://open.spotify.com/track/28lnAZtEMdyBW3IWYsqko5"
     },
     {
-      "added_at": "2026-10-23 04:14:58",
-      "album": {
-        "name": "Just Your Type",
-        "url": "https://open.spotify.com/album/5StVRBMRPbnQ4VoXSzP0gL"
-      },
-      "artists": [
-        {
-          "name": "JYT",
-          "url": "https://open.spotify.com/artist/1xL72kHj5mvMJyFKLj0rg4"
-        }
-      ],
-      "duration_ms": 193872,
-      "name": "Which One",
-      "url": "https://open.spotify.com/track/2SsR0sFUhVlWIyjjlcRDnw"
-    },
-    {
       "added_at": "2026-10-23 04:00:10",
       "album": {
         "name": "God Forbid a Girl Gets Used To This",
@@ -1117,22 +1297,6 @@
       "url": "https://open.spotify.com/track/49zQ9uJk6ssNFUYeqUmMwq"
     },
     {
-      "added_at": "2026-09-25 04:02:26",
-      "album": {
-        "name": "Talk",
-        "url": "https://open.spotify.com/album/2OFhbCpaulAiQr1AxmKIMP"
-      },
-      "artists": [
-        {
-          "name": "Hudson Stone",
-          "url": "https://open.spotify.com/artist/2i8MybJZlckvB0dnB8oLFH"
-        }
-      ],
-      "duration_ms": 181490,
-      "name": "Talk",
-      "url": "https://open.spotify.com/track/3P8mp28VUVV0YQtyAYgwRM"
-    },
-    {
       "added_at": "2026-08-21 04:02:52",
       "album": {
         "name": "My Lover (Deluxe)",
@@ -1293,22 +1457,6 @@
       "url": "https://open.spotify.com/track/4uiWXurzJvxA3yL1CvJTqo"
     },
     {
-      "added_at": "2026-09-25 04:02:26",
-      "album": {
-        "name": "Not Normal",
-        "url": "https://open.spotify.com/album/5dulP5WwG87ui2VKeEQ60b"
-      },
-      "artists": [
-        {
-          "name": "Cara Delevingne",
-          "url": "https://open.spotify.com/artist/4sv0K6oriSqkSI5O9bQbmd"
-        }
-      ],
-      "duration_ms": 173245,
-      "name": "Looking for You",
-      "url": "https://open.spotify.com/track/0DC66w1mim0UhUQF9uL6Fx"
-    },
-    {
       "added_at": "2026-08-21 04:02:52",
       "album": {
         "name": "LOVER GIRL",
@@ -1409,38 +1557,6 @@
       "url": "https://open.spotify.com/track/3iecnkddipTVKwQdxz41FW"
     },
     {
-      "added_at": "2026-09-25 04:02:26",
-      "album": {
-        "name": "Isn't That Sweet?",
-        "url": "https://open.spotify.com/album/3wqrUSyblqilEKanMoRpWw"
-      },
-      "artists": [
-        {
-          "name": "OSTON",
-          "url": "https://open.spotify.com/artist/4PR77KtW5drJXCsqcyfuzJ"
-        }
-      ],
-      "duration_ms": 236400,
-      "name": "Sorta, kinda",
-      "url": "https://open.spotify.com/track/3Upct5fD1ec5RSOqEvJJut"
-    },
-    {
-      "added_at": "2026-07-03 04:02:12",
-      "album": {
-        "name": "Sunburn",
-        "url": "https://open.spotify.com/album/1dF6Na5IDeVsVnC9MSzZBI"
-      },
-      "artists": [
-        {
-          "name": "Charli Lucas",
-          "url": "https://open.spotify.com/artist/2uBSEsTRvk0bDhOD0ZCUWx"
-        }
-      ],
-      "duration_ms": 182933,
-      "name": "Sunburn",
-      "url": "https://open.spotify.com/track/3KnNRJwe3Vzv3cyjNaS4Bd"
-    },
-    {
       "added_at": "2026-07-03 04:02:12",
       "album": {
         "name": "Malibu (Falling Over The Edge)",
@@ -1503,118 +1619,6 @@
       "duration_ms": 235006,
       "name": "I Always Say I'm Leaving",
       "url": "https://open.spotify.com/track/5cKe5uG14ySc9DNb15np2J"
-    },
-    {
-      "added_at": "2026-07-10 04:02:17",
-      "album": {
-        "name": "POWER HOUSE",
-        "url": "https://open.spotify.com/album/5kUUGiBRGfcA8tN0b79Z7h"
-      },
-      "artists": [
-        {
-          "name": "Magi Merlin",
-          "url": "https://open.spotify.com/artist/6uOvQgcFOmdzhunx7n83J2"
-        }
-      ],
-      "duration_ms": 192095,
-      "name": "WHIP",
-      "url": "https://open.spotify.com/track/5VSUBxfNbjniBXbK4vjg72"
-    },
-    {
-      "added_at": "2026-06-26 04:02:40",
-      "album": {
-        "name": "The Pavement",
-        "url": "https://open.spotify.com/album/7ccdqbOO6BGC2p76PFODaZ"
-      },
-      "artists": [
-        {
-          "name": "Abbie Gordon",
-          "url": "https://open.spotify.com/artist/7IgI8F0xewLUxs1oNRVlFy"
-        }
-      ],
-      "duration_ms": 184720,
-      "name": "The Pavement",
-      "url": "https://open.spotify.com/track/6V30H2ExMpKrJ3eMJ7QByY"
-    },
-    {
-      "added_at": "2026-05-29 04:35:52",
-      "album": {
-        "name": "Run Rabbit",
-        "url": "https://open.spotify.com/album/1d5wcguxg3968t6WLUGmx4"
-      },
-      "artists": [
-        {
-          "name": "Mollie Elizabeth",
-          "url": "https://open.spotify.com/artist/7a5GcLbKGNuyqIfl6mw99Z"
-        }
-      ],
-      "duration_ms": 189111,
-      "name": "Run Rabbit",
-      "url": "https://open.spotify.com/track/0xVSc4Gvf5ua1yb96Ku5D2"
-    },
-    {
-      "added_at": "2026-06-12 18:13:16",
-      "album": {
-        "name": "Night at the Opera",
-        "url": "https://open.spotify.com/album/30XL7bANBr0cBA9nVCq8CN"
-      },
-      "artists": [
-        {
-          "name": "Emei",
-          "url": "https://open.spotify.com/artist/7E2aQQjErJocovYFjYLzWU"
-        }
-      ],
-      "duration_ms": 159929,
-      "name": "Noah",
-      "url": "https://open.spotify.com/track/1Ez185Inp2jiQWtcvtAQXl"
-    },
-    {
-      "added_at": "2026-07-24 04:02:07",
-      "album": {
-        "name": "Head First",
-        "url": "https://open.spotify.com/album/6JLlSBC50bWGZhtZ8hYj5L"
-      },
-      "artists": [
-        {
-          "name": "Will Linley",
-          "url": "https://open.spotify.com/artist/3xnCBQeZDec3FFo8vUSt4N"
-        }
-      ],
-      "duration_ms": 161066,
-      "name": "Head First",
-      "url": "https://open.spotify.com/track/4I5lKYfIKEpZNHZUZrrY65"
-    },
-    {
-      "added_at": "2026-05-29 04:35:52",
-      "album": {
-        "name": "scars to prove it",
-        "url": "https://open.spotify.com/album/73Sgh6sfNyy8ZA3RZLJmKS"
-      },
-      "artists": [
-        {
-          "name": "Hailey Picardi",
-          "url": "https://open.spotify.com/artist/1DmaV9kf0Na68JAi0NylBI"
-        }
-      ],
-      "duration_ms": 194020,
-      "name": "chaotic",
-      "url": "https://open.spotify.com/track/1yqQANXMu1CgGTjHQewP6G"
-    },
-    {
-      "added_at": "2026-06-26 04:02:40",
-      "album": {
-        "name": "SICK",
-        "url": "https://open.spotify.com/album/1HhWdO64tB0AQLoXJtyhyO"
-      },
-      "artists": [
-        {
-          "name": "Wafia",
-          "url": "https://open.spotify.com/artist/0FL2d6iFFNAV3yBUbXjZ1U"
-        }
-      ],
-      "duration_ms": 132500,
-      "name": "SICK",
-      "url": "https://open.spotify.com/track/2F6YUXi48PHfXEXfP8LSnO"
     }
   ],
   "unique_name": "Pop Sauce",

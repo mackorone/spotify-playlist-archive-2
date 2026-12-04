@@ -5464,7 +5464,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 237345,
       "name": "Body Without A Voice",
       "url": "https://open.spotify.com/track/2fn0KIBiIEqeeaJWuMpn7S"
@@ -7057,6 +7057,24 @@
     },
     {
       "album": {
+        "name": "Can You Hear It",
+        "url": "https://open.spotify.com/album/7Chwm9UEImVyBWWWsrM1PJ"
+      },
+      "artists": [
+        {
+          "name": "Delaney Bailey",
+          "url": "https://open.spotify.com/artist/3Os4q49SgEN0Tv3fxKw3Sp"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128196,
+      "name": "Can You Hear It",
+      "url": "https://open.spotify.com/track/2hp6esqkGHNDOhU8hMrCVk"
+    },
+    {
+      "album": {
         "name": "Kathleen II",
         "url": "https://open.spotify.com/album/7CRBrLgKYp3sWbNO4T5zqv"
       },
@@ -8131,6 +8149,24 @@
     },
     {
       "album": {
+        "name": "a+e",
+        "url": "https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT"
+      },
+      "artists": [
+        {
+          "name": "yeule",
+          "url": "https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185744,
+      "name": "Click",
+      "url": "https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD"
+    },
+    {
+      "album": {
         "name": "Cliff Drive",
         "url": "https://open.spotify.com/album/1D41CViWI68S6RuDu3Wbzt"
       },
@@ -9180,7 +9216,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 195577,
       "name": "Crab",
       "url": "https://open.spotify.com/track/6v1d0oFmJnq0Md14QjTnAB"
@@ -25639,6 +25675,24 @@
     },
     {
       "album": {
+        "name": "Love Don\u2019t Come For Free",
+        "url": "https://open.spotify.com/album/2vhtlxhGL1jnS4NVBeAUnr"
+      },
+      "artists": [
+        {
+          "name": "Stevie Bill",
+          "url": "https://open.spotify.com/artist/72TRHiF9vPzDe78D4PmHWv"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241766,
+      "name": "Love Don\u2019t Come For Free",
+      "url": "https://open.spotify.com/track/65E8WX6GeWQtJM6kT4sbgG"
+    },
+    {
+      "album": {
         "name": "Love from the Other Side",
         "url": "https://open.spotify.com/album/7Fbph706oR8vaTPcYYvp9n"
       },
@@ -30300,7 +30354,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 199333,
       "name": "Nothing's Accidental",
       "url": "https://open.spotify.com/track/3kY3wfC4Z6hzYxLS3mb0EH"
@@ -30892,6 +30946,24 @@
       "duration_ms": 228292,
       "name": "Olivia",
       "url": "https://open.spotify.com/track/5ruQHtb5I60wPAq0672ytg"
+    },
+    {
+      "album": {
+        "name": "Olivia Newton-John",
+        "url": "https://open.spotify.com/album/7rDD2fn53NRhcBax5utsUy"
+      },
+      "artists": [
+        {
+          "name": "Sydney Ross Mitchell",
+          "url": "https://open.spotify.com/artist/6ehbjKYJwaDdHpiw52vdGr"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174920,
+      "name": "Olivia Newton-John",
+      "url": "https://open.spotify.com/track/7jbYrvGxNKl5F4UgQCSNiq"
     },
     {
       "album": {
@@ -36774,7 +36846,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 206627,
       "name": "Shuteye",
       "url": "https://open.spotify.com/track/5HucDMZoey3DlT4jvofjuf"

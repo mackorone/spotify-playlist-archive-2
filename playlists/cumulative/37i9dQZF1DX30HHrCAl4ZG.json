@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "Explore all things indie rock right now. Featuring music from Pinegrove",
+  "description": "Explore all things indie rock right now. Featuring music from Julien Baker",
   "name": "Today's Indie Rock",
   "tracks": [
     {
@@ -25595,6 +25595,32 @@
     },
     {
       "album": {
+        "name": "Babylon",
+        "url": "https://open.spotify.com/album/4L3rNOGiNwXAVy7q1drV8s"
+      },
+      "artists": [
+        {
+          "name": "Rockie Rode",
+          "url": "https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE"
+        },
+        {
+          "name": "Samba Jean-Baptiste",
+          "url": "https://open.spotify.com/artist/7nfBxjb99prCqaT3wk87u5"
+        },
+        {
+          "name": "Izzy Goldbow",
+          "url": "https://open.spotify.com/artist/1hdpTtLAyASD4EhAumECbj"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176506,
+      "name": "My Way Or The Highway",
+      "url": "https://open.spotify.com/track/44kaVfH682pZGMJau7RMnu"
+    },
+    {
+      "album": {
         "name": "My Year (This Is Going To Be)",
         "url": "https://open.spotify.com/album/0KzhJE2glINzrNpfRoXjcY"
       },
@@ -33531,6 +33557,28 @@
     },
     {
       "album": {
+        "name": "South On 35",
+        "url": "https://open.spotify.com/album/2wjzxKuov0Pp86kcaka23l"
+      },
+      "artists": [
+        {
+          "name": "Waxahatchee",
+          "url": "https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF"
+        },
+        {
+          "name": "Kevin Morby",
+          "url": "https://open.spotify.com/artist/6fxk3UXHTFYET8qCT9WlBF"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219123,
+      "name": "South On 35",
+      "url": "https://open.spotify.com/track/6is9aaGhntwg9dJFADbojE"
+    },
+    {
+      "album": {
         "name": "Southern Life (What It Must Be Like)",
         "url": "https://open.spotify.com/album/3MNnWYFEBWSo8bfbCwtkd7"
       },
@@ -36206,6 +36254,24 @@
       "duration_ms": 156733,
       "name": "The Fringe",
       "url": "https://open.spotify.com/track/0wgK70WRbb00WoWaiGzAMR"
+    },
+    {
+      "album": {
+        "name": "The Grafton",
+        "url": "https://open.spotify.com/album/6szGSB24XEl62uM1GqMCsq"
+      },
+      "artists": [
+        {
+          "name": "Nat & Alex Wolff",
+          "url": "https://open.spotify.com/artist/32fNbCzrzfsTbMHjznvm4S"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211961,
+      "name": "The Grafton",
+      "url": "https://open.spotify.com/track/2flq4J0IXitadTtv3OaGEn"
     },
     {
       "album": {
@@ -38958,6 +39024,24 @@
       "duration_ms": 224000,
       "name": "Utopian",
       "url": "https://open.spotify.com/track/6Y73gYOJzsXMxp5JVmYRCk"
+    },
+    {
+      "album": {
+        "name": "Utopian Impulse",
+        "url": "https://open.spotify.com/album/3GXR7iUdLOFsJWPT7ZQq1m"
+      },
+      "artists": [
+        {
+          "name": "Hurray For The Riff Raff",
+          "url": "https://open.spotify.com/artist/2xLEV2jDreAOcpJXFNoXyt"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 338629,
+      "name": "Utopian Impulse",
+      "url": "https://open.spotify.com/track/2a1Y2muT8OvS4xFxhDiS39"
     },
     {
       "album": {

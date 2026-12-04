@@ -30,7 +30,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbN6itCcaL3Tt.md) - [plain]
 | 20 | [Housewife](https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0) | [Tate McRae](https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym) | [Housewife](https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl) | 3:28 |
 | 21 | [Stop The Wedding!](https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8) | [Ashe](https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM) | [The Girl Of Your Dreams](https://open.spotify.com/album/03HD0ohJOvejRoesXWKZFl) | 3:19 |
 | 22 | [Nad Wisłą robi się zimno](https://open.spotify.com/track/0fHyD5FJkjyjzFRAC6tam2) | [MODELKI](https://open.spotify.com/artist/3cBLJizprytrMpuFbnRnaE), [Vłodarski](https://open.spotify.com/artist/75wMNgYkzacOI08FN7BaG0) | [Nad Wisłą robi się zimno](https://open.spotify.com/album/5nAdkbeNJmhMYAcnLH46ZP) | 2:09 |
-| 23 | [Underneath the Tree](https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6) | 3:49 |
+| 23 | [Underneath the Tree](https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ) | 3:49 |
 | 24 | [Merry Christmas Everyone](https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn) | [Shakin' Stevens](https://open.spotify.com/artist/0wi4yTYlGtEnbGo4ltZTib) | [Merry Christmas Everyone](https://open.spotify.com/album/2jCRKrNZVbG2lGMs0S9Opa) | 3:40 |
 | 25 | [Tajlandia](https://open.spotify.com/track/23UjETx2quDxCNkdqdbAIe) | [Major SPZ](https://open.spotify.com/artist/5iM4dDbBN6a4OqxKPuxgS6), [Kemzy](https://open.spotify.com/artist/2ndjtSEkBCGp3v9wCC6zrE) | [Tajlandia](https://open.spotify.com/album/03hgsxHlj5cqeFQnZfr0Cp) | 2:28 |
 | 26 | [It's Beginning to Look a Lot like Christmas](https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas \(Deluxe 10th Anniversary Edition\)](https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt) | 3:27 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbN6itCcaL3Tt.md) - [plain]
 | 49 | [Zakochany kundel](https://open.spotify.com/track/2S0tIyYwk80XvzJzYqMiNV) | [Kaz Bałagane](https://open.spotify.com/artist/2GzZAv52VCMdVli7QzkteT) | [Lot022](https://open.spotify.com/album/2jUCsJeIgdNnIFmNzreeCG) | 3:10 |
 | 50 | [Luty](https://open.spotify.com/track/7ubcimU18HA4wojQd51M7a) | [Otsochodzi](https://open.spotify.com/artist/4zvO09rVUIVTeALhs6xLoB) | [Tarcho Terror](https://open.spotify.com/album/5MSOlbfRiWEjL8VhZilRCd) | 2:37 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

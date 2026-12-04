@@ -4,7 +4,7 @@
 
 > Artistas para descubrir 📸 Trouve Feraud
 
-372 songs - 19 hr 12 min
+374 songs - 19 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -329,6 +329,7 @@
 | [SHANTI \(acústico\) \- Live](https://open.spotify.com/track/6kUMb18LDiUs3r3qXT4Gd8) | [JOTTA](https://open.spotify.com/artist/3bssLS5nuLXRJMvAPBzLN0) | [Acústicos \(Live\)](https://open.spotify.com/album/4DYcYZyzJXgaKsa63o3LOI) | 2:39 | 2026-07-06 |  |
 | [Si las paredes hablaran](https://open.spotify.com/track/6qE6dya3vfVGFx4bDrtjsW) | [Katriel Arguello](https://open.spotify.com/artist/2tbOQq04W7s6H3HkXbuwSq) | [Si las paredes hablaran](https://open.spotify.com/album/2Yi23Ftn1d5j693eaqA3rn) | 3:13 | 2024-05-07 | 2025-05-10 |
 | [Si me viste llorando](https://open.spotify.com/track/1S2SIFditHMcRjYlLMU9am) | [Valentina López](https://open.spotify.com/artist/2AOyr7DqTvHM66otEUQZCZ) | [Si me viste llorando](https://open.spotify.com/album/3elH26NX5ttsmUyPpMMCBw) | 2:15 | 2024-05-07 | 2025-05-10 |
+| [Sin Rumbo](https://open.spotify.com/track/3yaAX8Wp1ZsnJXg2vTg6vz) | [Veeyam](https://open.spotify.com/artist/0mUKZR7k8cOSewS6faryVf), [Veeyam & Los Gauchos](https://open.spotify.com/artist/2T62lS5PKNjBgZgrMEKtSH), [jjjulián](https://open.spotify.com/artist/1QQyeUqjjqvo9CNTIkzTAE) | [Naturaleza Nuestra](https://open.spotify.com/album/6t4fsxc5oHmL0HtG3hjbWl) | 3:07 | 2026-12-04 |  |
 | [SITDOWN](https://open.spotify.com/track/78lGsPNlOrqrpLQfXw5PEX) | [Manu Torres](https://open.spotify.com/artist/3eNiRhneYnzWd5MUZ5MiP1) | [SITDOWN](https://open.spotify.com/album/2p4lSSlmfH4mhLn6LC53mI) | 2:20 | 2026-08-14 |  |
 | [Sola, Solita](https://open.spotify.com/track/2mEnWya32G6CxxZpH59h1F) | [K\-mila](https://open.spotify.com/artist/1f30jRUIByoP31jrmLInD7) | [Sola, Solita](https://open.spotify.com/album/4tq0sVxdMNtMj3Y2O6bxO1) | 2:40 | 2024-05-07 | 2025-05-10 |
 | [SPACE SEX](https://open.spotify.com/track/0gk8KeUZy6MGycu06QgBf1) | [COSMIC KID](https://open.spotify.com/artist/4JuwA35M2yrQkpOSokiH9h) | [SPACE SEX](https://open.spotify.com/album/5LGvRtKKfzkQPbVLy1u80o) | 3:07 | 2023-06-01 | 2024-05-08 |
@@ -354,7 +355,7 @@
 | [Tres Viernes](https://open.spotify.com/track/1VWSXYPCYrZ7e1gJzlk81f) | [Radicäl](https://open.spotify.com/artist/4JyGBDOEYSDmMphGEacNAC) | [Tres Viernes](https://open.spotify.com/album/5lBRbfueJUu2GoikRpzSxl) | 2:37 | 2025-05-09 | 2026-04-15 |
 | [Tu Bar](https://open.spotify.com/track/0iP5B6MjWzyCD7r7idZZqb) | [Jero Jones](https://open.spotify.com/artist/4Tk06wQxbCfPYcxqxGE8yJ) | [¿De Qué Hablamos Cuando Hablamos de Amor?](https://open.spotify.com/album/4erCBs27VUtGcGFkN7XBly) | 5:09 | 2026-04-14 |  |
 | [Tu Foto \- En Vivo](https://open.spotify.com/track/3cWo162YkfLIFyB3DWbVoH) | [Q' Lokura](https://open.spotify.com/artist/7dlkBH23ERFXxuNoMHq94Y), [Valentino Merlo](https://open.spotify.com/artist/55ru5B05MMBunM1tvH7Di6) | [Tu Foto](https://open.spotify.com/album/2zsRRXZwCOTRvF8r2m7TRv) | 3:00 | 2024-05-23 | 2025-05-10 |
-| [Tu Sello](https://open.spotify.com/track/2cmVPHeF2T6kdToJPGpV4w) | [Veeyam](https://open.spotify.com/artist/0mUKZR7k8cOSewS6faryVf), [Veeyam & Los Gauchos](https://open.spotify.com/artist/2T62lS5PKNjBgZgrMEKtSH), [jjjulián](https://open.spotify.com/artist/1QQyeUqjjqvo9CNTIkzTAE) | [Naturaleza Nuestra](https://open.spotify.com/album/6t4fsxc5oHmL0HtG3hjbWl) | 3:50 | 2026-11-27 |  |
+| [Tu Sello](https://open.spotify.com/track/2cmVPHeF2T6kdToJPGpV4w) | [Veeyam](https://open.spotify.com/artist/0mUKZR7k8cOSewS6faryVf), [Veeyam & Los Gauchos](https://open.spotify.com/artist/2T62lS5PKNjBgZgrMEKtSH), [jjjulián](https://open.spotify.com/artist/1QQyeUqjjqvo9CNTIkzTAE) | [Naturaleza Nuestra](https://open.spotify.com/album/6t4fsxc5oHmL0HtG3hjbWl) | 3:50 | 2026-11-27 | 2026-12-04 |
 | [Turros Viejos](https://open.spotify.com/track/1zlYs93Rcsf6VptEZcdXnw) | [Mir Nicolas](https://open.spotify.com/artist/0wTR1DXxJ3Ok60O4K4U9WT), [Santiki](https://open.spotify.com/artist/3cAXfkjh2dTrId7mrYsbqW), [Lulo](https://open.spotify.com/artist/5PBqui5EQjUM8MfYM8sH6E) | [La Ciudad del Pop](https://open.spotify.com/album/3S1ugX75zwHqXYpOTaMmWb) | 3:12 | 2025-10-15 | 2026-04-15 |
 | [Tussiclub](https://open.spotify.com/track/5ZF5cxPEpnlEus4rVt7fw5) | [Las Tussi](https://open.spotify.com/artist/5Zc1hvy8HoaA0vymJgcx6Q) | [Jajaquefuerte](https://open.spotify.com/album/686d0bcLnWMQa0DrXx1hPh) | 2:16 | 2025-05-09 | 2026-04-15 |
 | [Tuyo](https://open.spotify.com/track/4NiqCP7CvELNJDd1sue38b) | [Romeo El Santo](https://open.spotify.com/artist/7b2GRLYNoKPanoqh7lzsbT) | [Tuyo](https://open.spotify.com/album/0I0JpmGYWTNFVOLcRlY8wR) | 2:52 | 2021-11-11 | 2023-06-02 |
@@ -379,6 +380,7 @@
 | [Yo Me Quedo](https://open.spotify.com/track/54YX6dxHnQfXIr899xDVyn) | [RYAN](https://open.spotify.com/artist/3g7K56xAln97Nmy0G1hx8E) | [Vaqueros](https://open.spotify.com/album/3TdceuWSFHJExeVZmKPFbW) | 2:53 | 2025-05-09 | 2026-04-15 |
 | [¡Pop!](https://open.spotify.com/track/1Wqw1spmVG9hmU8MeKH402) | [Catalina Ammaturo](https://open.spotify.com/artist/2qDGiovKpP5yS5jD2WfH7a) | [I Just Wanna Make My Daddy Proud](https://open.spotify.com/album/0NL0Tl9jSVm6pO5cm8GsYX) | 3:02 | 2026-11-06 |  |
 | [Ángel](https://open.spotify.com/track/3kkwI7KE3MMo5GVDqJuuyp) | [Mia Zeta](https://open.spotify.com/artist/3yYiftL3pMw7AyTLfsitUH), [Juana Aguirre](https://open.spotify.com/artist/0BqnaIeIaSncq1NPK4kpD2) | [Ángel](https://open.spotify.com/album/55ksPAqOEAjS4OiN9EK88x) | 2:45 | 2026-10-09 |  |
+| [Última foto](https://open.spotify.com/track/2t2sGnJsjZjlmpXejQuSDX) | [jjjulián](https://open.spotify.com/artist/1QQyeUqjjqvo9CNTIkzTAE), [Giu Azul](https://open.spotify.com/artist/2WeIvQUrTkrmwhB3ZmQwXf) | [Última foto](https://open.spotify.com/album/530eSUqXhg1c1UF5tZ3kKb) | 3:07 | 2026-12-04 |  |
 | [Úsame](https://open.spotify.com/track/1TYqggFVoo2ILv5leZRFpE) | [RYAN](https://open.spotify.com/artist/3g7K56xAln97Nmy0G1hx8E) | [Úsame](https://open.spotify.com/album/4vnJLpo5yCmBCOpEVG33A6) | 3:03 | 2026-04-14 |  |
 
 \*This playlist was first scraped on 2022-01-02. Prior content cannot be recovered.

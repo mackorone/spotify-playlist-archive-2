@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2nijhEsl8AZJkEaIAeF4lj.md) - [plain]
 
 > melancholic dreaming… or my go\-to plane playlist
 
-[lanuarii](https://open.spotify.com/user/22u4wz3kivvtfwyr6rzyeyp6y) - 20 likes - 366 songs - 23 hr 29 min
+[lanuarii](https://open.spotify.com/user/22u4wz3kivvtfwyr6rzyeyp6y) - 20 likes - 369 songs - 23 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -374,5 +374,8 @@ pretty - [cumulative](/playlists/cumulative/2nijhEsl8AZJkEaIAeF4lj.md) - [plain]
 | 364 | [I'm Going Home](https://open.spotify.com/track/0mpAxd8iOa74mPyaHaHHGh) | [Tim Curry](https://open.spotify.com/artist/5upLeyz8OjRZcbFuXOF59B), [The Rocky Horror Picture Show](https://open.spotify.com/artist/76bQhD0x4b8VlS0gLG016G) | [The Rocky Horror Picture Show \- Original Soundtrack \(Soundtrack from the Motion Picture\)](https://open.spotify.com/album/22wHP6MgVndK4lNQo6UXBa) | 2:54 |
 | 365 | [Just Look My Way](https://open.spotify.com/track/2IPa8rnAGLeXcMglmv7Ibn) | [Bryce Pinkham](https://open.spotify.com/artist/4btoHQmPd0eXBRdxsN7AJd) | [Helluva Boss Season Three, Part 1 \(Deluxe\)](https://open.spotify.com/album/5xFntJ0fkIn66ZiFuiMUKa) | 3:44 |
 | 366 | [I Know The End](https://open.spotify.com/track/0pJW1Xw3aY4Eh6k5iuBkfI) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [Punisher](https://open.spotify.com/album/6Pp6qGEywDdofgFC1oFbSH) | 5:44 |
+| 367 | [brand new chanel$](https://open.spotify.com/track/0Tz4SUJBcaw7F90HfZXmyy) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [WOR$T GIRL IN AMERICA / wor$t man in america](https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA) | 3:58 |
+| 368 | [perfect woman](https://open.spotify.com/track/1wZG6fNNoPf1eyxP5oeDkr) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [WOR$T GIRL IN AMERICA / wor$t man in america](https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA) | 4:09 |
+| 369 | [\*hymn\*](https://open.spotify.com/track/5GvLjuGQvN2chbpcy1Lg7V) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [WOR$T GIRL IN AMERICA / wor$t man in america](https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA) | 3:19 |
 
-Snapshot ID: `AAAETRlecp2ClVsoD4z/zAfUwylTSgYj`
+Snapshot ID: `AAAEUF+EsYa4OGmwHfvrm92BEM8Y3znN`

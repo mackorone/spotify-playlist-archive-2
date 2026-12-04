@@ -4,7 +4,7 @@
 
 > ¡Trópico y vanguardia! Deja que la brisa impulse tu espíritu.
 
-212 songs - 11 hr 38 min
+214 songs - 11 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -31,6 +31,7 @@
 | [Azul](https://open.spotify.com/track/7sIE5XUDPjx7W0kygSwQUU) | [La Beat Machine](https://open.spotify.com/artist/6mCAbMWEuo0uz3pRMVZZN6) | [Azul](https://open.spotify.com/album/2jFiD51oGy84NQoHjtiRZb) | 3:22 | 2023-04-28 | 2024-04-19 |
 | [Baby Prime](https://open.spotify.com/track/0wM3i3lZSv8pv8ffQobB7q) | [Jossman](https://open.spotify.com/artist/4nei2uq1QH20K0WitlHqvH), [DanDizzy](https://open.spotify.com/artist/6xXPMuWSjIYafdBhXLpVZK) | [Baby Prime](https://open.spotify.com/album/3KtYriNAr8k2slfPNfCYXg) | 2:13 | 2026-05-22 | 2026-09-19 |
 | [Babylon](https://open.spotify.com/track/274QOpK63LLyLPhDKDIkZ2) | [Venesti](https://open.spotify.com/artist/50oHbeWPotfWlzdi4bojSU), [Nicky Jam](https://open.spotify.com/artist/1SupJlEpv7RS2tPNRaHViT) | [Babylon](https://open.spotify.com/album/10evLNLrgCUrShWYttpITu) | 3:26 | 2026-02-20 | 2026-09-19 |
+| [Barú](https://open.spotify.com/track/0tFYP5TZGWElsxiSLHDKg4) | [Lil Silvio](https://open.spotify.com/artist/0iEsMMMvNaDBX3l61sRkok) | [Barú](https://open.spotify.com/album/1YkJi2xJmuBVJ7rzlcyhC0) | 2:46 | 2026-12-04 |  |
 | [BCN](https://open.spotify.com/track/3zNyqsJCrqXzgCWgD8zcd4) | [Ysa C](https://open.spotify.com/artist/6jmYNc5XuhmHOEf58AGeRk), [Yexel](https://open.spotify.com/artist/1PeS3QND0gDk8tLtyQg4NL) | [BCN](https://open.spotify.com/album/0Ao8K0FieTNrsTJO3Npdpl) | 2:43 | 2026-04-10 | 2026-09-19 |
 | [Belleza](https://open.spotify.com/track/1RCLBRAJc2iEDE8DTXHCxj) | [Montano](https://open.spotify.com/artist/3LlWsXsjIJmaKmPaB9GIyH), [Piso 21](https://open.spotify.com/artist/4bw2Am3p9ji3mYsXNXtQcd), [Gangsta](https://open.spotify.com/artist/5ayJu41CsIbLfnMldF6bj3) | [Belleza](https://open.spotify.com/album/7dFEzeWR3MbGdQEykDTVbF) | 4:00 | 2026-04-10 |  |
 | [Beso a Beso](https://open.spotify.com/track/1hih4xsBd6rHYETs8wI79C) | [Hamilton](https://open.spotify.com/artist/2Gke7HMz6MgNWSX71pBMyX) | [Beso a Beso](https://open.spotify.com/album/3ltYEasCkX4XZJxBScFNln) | 2:17 | 2026-06-19 |  |
@@ -74,6 +75,7 @@
 | [Dale Melón](https://open.spotify.com/track/6N5InQVKjsRlof8moRIv5I) | [Contento](https://open.spotify.com/artist/3yQ4D1hK8dmhy2q5gDFg3h) | [Dale Melón](https://open.spotify.com/album/4JaUBwYHmzxxqTiC7WOFJg) | 4:20 | 2023-09-22 | 2024-03-11 |
 | [Dame Un Break](https://open.spotify.com/track/0GcoJFAS8gvhdMZ7OkSwYH) | [Rawayana](https://open.spotify.com/artist/2AbQwU2cuEGfD465wCXlg2) | [Dame Un Break](https://open.spotify.com/album/1FOZrLg79d0DCro3tsnRJq) | 3:20 | 2023-04-28 |  |
 | [Decir Adiós](https://open.spotify.com/track/3HtgDkkz75AuFIPA8Pfw6X) | [10 QUI](https://open.spotify.com/artist/7IdLxoTRYCmshnnFh8V6Fq), [Esteban Rojas](https://open.spotify.com/artist/680tleL97NcpJiib89V6UU) | [Decir Adiós](https://open.spotify.com/album/2B8V0BWHYqDKaBgzfoGc4v) | 3:00 | 2026-02-20 | 2026-09-19 |
+| [Dile Que Tu](https://open.spotify.com/track/5CTwsWjCWvkwKDo4AJp1Xk) | [Hector Nazza](https://open.spotify.com/artist/1WGxt0iUo8qfQlzwIAlxQB), [Maisak](https://open.spotify.com/artist/6B1hSmaLdOvChinK2Z7gfi) | [AURA](https://open.spotify.com/album/0xDAR4nDF29Q7Wohr9Uzw3) | 3:24 | 2026-12-04 |  |
 | [El AchanTAdo](https://open.spotify.com/track/3fr52NaaVxb2UxPNxDtaQx) | [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY) | [El AchanTAdo](https://open.spotify.com/album/1T8WIYEepKDl4j27kdZIox) | 3:45 | 2026-02-27 |  |
 | [El Boton del Pantalon](https://open.spotify.com/track/5buBommaU2Fky8bZGd6aLW) | [Systema Solar](https://open.spotify.com/artist/2fsQcmsoEVZD4EHZOzARdx) | [La Revancha del Burro](https://open.spotify.com/album/6wcGpbAMUEAMiqNuVS8nbt) | 5:11 | 2023-04-28 |  |
 | [El Pozo](https://open.spotify.com/track/3NWmE8R8Ly7RBRakINvnj6) | [Soley](https://open.spotify.com/artist/1zo2ucFhzu58hKcniMpSQs), [FARIANA](https://open.spotify.com/artist/7cYik4OyfBXYV5Z2TI7p90), [Jøtta](https://open.spotify.com/artist/2wnVvfvSkFJbtOinte4sC3) | [El Pozo](https://open.spotify.com/album/1Eix5nUL3MbKdHSTXK0NaT) | 3:05 | 2026-07-31 | 2026-09-19 |
@@ -99,7 +101,7 @@
 | [Gimidi](https://open.spotify.com/track/6wX0Jmo6ojeMXhFNTrzYuH) | [Kybba](https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA), [Kapo](https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i), [Busy Signal](https://open.spotify.com/artist/4RfTXjK9aiiIKDaKUHpL57) | [Gimidi](https://open.spotify.com/album/3FDRHQZ14TUixAZwwYLQXP) | 2:34 | 2026-08-21 | 2026-10-10 |
 | [Gozá Gozá](https://open.spotify.com/track/1Mi4KFAuHfJKRORYYNEQ9B) | [Buendia](https://open.spotify.com/artist/4DgmNZDjpk4Zj547a2bfcH) | [En el Caribe También Pasa Esto](https://open.spotify.com/album/5nasMHFwjeW93OHvHwDWCp) | 3:53 | 2023-04-28 | 2024-11-27 |
 | [Hora Loca](https://open.spotify.com/track/5vgwmo15qa4jKLFW726iaF) | [Rawayana](https://open.spotify.com/artist/2AbQwU2cuEGfD465wCXlg2), [Monsieur Periné](https://open.spotify.com/artist/36KsCCwgI0Dep97yVJWmkK) | [Hora Loca](https://open.spotify.com/album/5L7vepCGsq5Ji84DPEDjP8) | 3:11 | 2023-09-22 |  |
-| [I Like](https://open.spotify.com/track/52SfHOhe7ipBcNryfocmye) | [Hector Nazza](https://open.spotify.com/artist/1WGxt0iUo8qfQlzwIAlxQB) | [AURA](https://open.spotify.com/album/0xDAR4nDF29Q7Wohr9Uzw3) | 2:46 | 2026-11-27 |  |
+| [I Like](https://open.spotify.com/track/52SfHOhe7ipBcNryfocmye) | [Hector Nazza](https://open.spotify.com/artist/1WGxt0iUo8qfQlzwIAlxQB) | [AURA](https://open.spotify.com/album/0xDAR4nDF29Q7Wohr9Uzw3) | 2:46 | 2026-11-27 | 2026-12-04 |
 | [ILY](https://open.spotify.com/track/5ru2w4Y7xP58IXE6m4orW0) | [Kapo](https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i), [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W) | [ILY](https://open.spotify.com/album/7ct2yMkPUUMjmgjJh9MdQW) | 3:36 | 2025-04-11 |  |
 | [Imagínate](https://open.spotify.com/track/4zbEItKoaRId1vRZkoO0Uh) | [Danny Ocean](https://open.spotify.com/artist/5H1nN1SzW0qNeUEZvuXjAj), [Kapo](https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i) | [Imagínate](https://open.spotify.com/album/3kzUHIIJdOeP7mwyfT3qJ8) | 2:50 | 2024-11-26 |  |
 | [Insomnio](https://open.spotify.com/track/6s2hzq62m1ZR1HTrUTA6Pc) | [Nicky Jam](https://open.spotify.com/artist/1SupJlEpv7RS2tPNRaHViT) | [Insomnio](https://open.spotify.com/album/5rh4F5LkfBtGxBCjgMqV4M) | 3:38 | 2024-11-26 | 2026-04-11 |

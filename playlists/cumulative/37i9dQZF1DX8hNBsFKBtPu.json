@@ -18601,6 +18601,28 @@
     },
     {
       "album": {
+        "name": "De N\u00e6ste fortolker Rasmus Seebach",
+        "url": "https://open.spotify.com/album/4JnIZWeCdQHhtEYBK1VfAi"
+      },
+      "artists": [
+        {
+          "name": "Fri\u00f0a Saiya",
+          "url": "https://open.spotify.com/artist/6IiXrasPoQjldn8FF3N7Mm"
+        },
+        {
+          "name": "De N\u00e6ste",
+          "url": "https://open.spotify.com/artist/3MV8IRGHykvPSECmpfxQ9f"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164000,
+      "name": "Tusind Farver (fra DRs \"De N\u00e6ste\")",
+      "url": "https://open.spotify.com/track/5niIIDJX6qf1pdIIfiZfrZ"
+    },
+    {
+      "album": {
         "name": "(over)lever",
         "url": "https://open.spotify.com/album/7wyTjH07QtN3flUKLrcYHN"
       },

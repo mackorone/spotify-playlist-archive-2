@@ -2,13 +2,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTMVK39I3IIK.md) - [plain]
 
 ### [ung kniv ](https://open.spotify.com/playlist/37i9dQZF1DWTMVK39I3IIK)
 
-> unge kniv 🔪 @AstridMatthesen
+> unge kniv 🔪 @Friða Saiya
 
-[Spotify](https://open.spotify.com/user/spotify) - 47,142 likes - 70 songs - 3 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 47,139 likes - 70 songs - 3 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Memo](https://open.spotify.com/track/2sfbUZrbgKtGG32q5cDSCt) | [Astrid Matthesen](https://open.spotify.com/artist/2DQ9yWHmT4sWYbMRtXae6C) | [Memo](https://open.spotify.com/album/5GR5rOaGVQdkWJ8ueFM6C7) | 4:11 |
+| 1 | [Tusind Farver \(fra DRs "De Næste"\)](https://open.spotify.com/track/5niIIDJX6qf1pdIIfiZfrZ) | [Friða Saiya](https://open.spotify.com/artist/6IiXrasPoQjldn8FF3N7Mm), [De Næste](https://open.spotify.com/artist/3MV8IRGHykvPSECmpfxQ9f) | [De Næste fortolker Rasmus Seebach](https://open.spotify.com/album/4JnIZWeCdQHhtEYBK1VfAi) | 2:44 |
 | 2 | [I Hate Endings](https://open.spotify.com/track/3lDXbWPcHuIC0nqIpiyQk7) | [GUZO](https://open.spotify.com/artist/5kYNsgbRhmiRs9FZxwaFwV) | [Long Way Home](https://open.spotify.com/album/0pe1IhCBa259ryvQITblYO) | 3:09 |
 | 3 | [99 Lives](https://open.spotify.com/track/3fF0dHEDUDgSyVglTLW5s3) | [Blondage](https://open.spotify.com/artist/44XhQBXnAIhby5VC4GRo81) | [99 Lives](https://open.spotify.com/album/4Jw4iV4aObtj1MVbZPIVAx) | 3:18 |
 | 4 | [Før Det Blir’ Vinter Igen](https://open.spotify.com/track/5ukozUB1V85YxUlzSIqebi) | [LUCY](https://open.spotify.com/artist/3YYCYfeypDt0g0kwgNYIWw) | [Før Det Blir’ Vinter Igen](https://open.spotify.com/album/0PhiuD1zupU27ke1TScWeI) | 3:29 |
@@ -64,19 +64,19 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTMVK39I3IIK.md) - [plain]
 | 54 | [Alt hvad jeg vil](https://open.spotify.com/track/7LXkZBJYXjXIYCV9sUpNNk) | [Von Quar](https://open.spotify.com/artist/5B7f5pkLEMpnY20go77xX3) | [Alt hvad jeg vil](https://open.spotify.com/album/1TqxFYrfpBc3OYJTPatQhF) | 3:44 |
 | 55 | [lao shi](https://open.spotify.com/track/6Z3mpXWlxpH91pkxtvhfYK) | [Helena Gao](https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h) | [lao shi](https://open.spotify.com/album/2QAToXwax3o7UkhpMZSsW3) | 2:11 |
 | 56 | [Hvad Med Mig](https://open.spotify.com/track/7vdrHqdOQ7TuZSngyiIiTx) | [August Høyen](https://open.spotify.com/artist/3nvGdNkcrq1IYHgJBw28Nm) | [August](https://open.spotify.com/album/3pPCyjrhrxAO7PC4JI2STb) | 3:15 |
-| 57 | [Infrarød](https://open.spotify.com/track/0vMQPo3QV3i1jAKGkhg9tK) | [Nikolaj Manuel Vonsild](https://open.spotify.com/artist/1PWTPCO6vddVyU1g1TxCcO) | [Infrarød](https://open.spotify.com/album/5Hi0UdVPpFA4xLlnH7Rngj) | 2:40 |
-| 58 | [Jeg håber \(feat\. Mekdes\)](https://open.spotify.com/track/7grS76cFWGhWDnlkA9DkxO) | [KEDDE](https://open.spotify.com/artist/1Vh77WpgUBG9bYi1X0kMQZ), [Mekdes](https://open.spotify.com/artist/2wQCkBACRNTFCSLPfUikBx) | [Jeg håber \(feat\. Mekdes\)](https://open.spotify.com/album/6kIp7hgt0wpyZheKKklQrG) | 2:48 |
-| 59 | [Dødvande](https://open.spotify.com/track/4xmR81dksRzRinebqUDKb9) | [will](https://open.spotify.com/artist/6CVpx38ZMlFNcepKyWTcfB) | [Dødvande](https://open.spotify.com/album/0PjEG7TBeZ3o3pPEDwxFKL) | 2:10 |
-| 60 | [En Stor Lykkelig Familie](https://open.spotify.com/track/4djG0CzBPUSugXvokqz3mr) | [Mathias Ranch](https://open.spotify.com/artist/1mWocDhzyzvNZJD0T2poQ8) | [En Stor Lykkelig Familie](https://open.spotify.com/album/2EwuPoBKkcHDwIx6xTH4Vh) | 3:15 |
-| 61 | [Okay](https://open.spotify.com/track/0q2Ku7OAuNGNUOEK5rUjs5) | [Yangze](https://open.spotify.com/artist/41ZgBrHYJcdi3LEiZX1RMt) | [Okay](https://open.spotify.com/album/1pb4KZOOnq4TC82aeDbJtT) | 2:52 |
-| 62 | [Sætter Alt På Spil](https://open.spotify.com/track/3m6Qqi5fgMhlJJyRgeOx1d) | [Bifald](https://open.spotify.com/artist/0digldp7orPQLSfADZojvH) | [Sætter Alt På Spil](https://open.spotify.com/album/6ZnTQdsr38N6WkW7O98ZDA) | 3:17 |
-| 63 | [Ender Altid Hos Dig](https://open.spotify.com/track/4Zp401EEGLDe557Jx7uaLv) | [Dos Santos](https://open.spotify.com/artist/5MCNh315T9Mi2yQTD4bYkn) | [4CANTOS](https://open.spotify.com/album/1QSx9yNnaglCCs2hMb3qBw) | 2:20 |
-| 64 | [Violetblå](https://open.spotify.com/track/7bIpmmq4AEIE7TwmETUvKa) | [Østen](https://open.spotify.com/artist/0dMc2FDDeU7OzAn5EsYKuU) | [Når Vi Taler Om Solen](https://open.spotify.com/album/3ZRtlOcWoUI8tZZp0gb6fS) | 3:17 |
-| 65 | [Til Enden Og Tilbage \(feat\. Ungklang\)](https://open.spotify.com/track/6YBPH4jB34gdSdDJE1ktKc) | [Cyd](https://open.spotify.com/artist/6JYcDUfoOtgxTCnAJU9O3A), [Ungklang](https://open.spotify.com/artist/4g6UJfNBiSyqnvK3sJOSnD) | [Til Enden Og Tilbage \(feat\. Ungklang\)](https://open.spotify.com/album/6AyEcAj5lzs9BxxavSUpAu) | 3:09 |
-| 66 | [Somebody Else](https://open.spotify.com/track/42TZ8v1FCmjONt811taDFA) | [Brimheim](https://open.spotify.com/artist/2ROf9t2bzHTnVuf8btRd5J) | [Somebody Else](https://open.spotify.com/album/5ixLrST22xz2PcqTsHb6zu) | 2:58 |
-| 67 | [Førhen](https://open.spotify.com/track/2sgEeIveQ0pn5AnVSMhjHk) | [will](https://open.spotify.com/artist/6CVpx38ZMlFNcepKyWTcfB) | [Førhen](https://open.spotify.com/album/5Mt0SEkl9UPcCuWVebIxqR) | 3:19 |
-| 68 | [Kitchen](https://open.spotify.com/track/4JJagujzRqfQYMAR4PfUWy) | [haloplus+](https://open.spotify.com/artist/224oiUpyCYmxo3WJQW3EPB) | [Kitchen](https://open.spotify.com/album/0VpOOpDI53treIk8ZLf23h) | 2:55 |
-| 69 | [HEL IGEN \(feat\. Chris Abolade\)](https://open.spotify.com/track/27U7IT8vYLgI4tZnKTKf0r) | [Blaadage](https://open.spotify.com/artist/0ttQJRduN0NrldVyK7WRDy), [Chris Abolade](https://open.spotify.com/artist/4wqjUmydj8rX3foHUjNOtB) | [HEL IGEN \(feat\. Chris Abolade\)](https://open.spotify.com/album/6lvkflWV8rpLiRSWKVkqkT) | 3:35 |
-| 70 | [Uendelighed](https://open.spotify.com/track/21O5X4CcPTXfeD5CYZJJ7Q) | [Ella Augusta](https://open.spotify.com/artist/77Y8znH6FsXmoGzwxbFlOz) | [Uendelighed](https://open.spotify.com/album/3kBaB5xqZQj2Qtq3WG5HRX) | 2:53 |
+| 57 | [Memo](https://open.spotify.com/track/2sfbUZrbgKtGG32q5cDSCt) | [Astrid Matthesen](https://open.spotify.com/artist/2DQ9yWHmT4sWYbMRtXae6C) | [Memo](https://open.spotify.com/album/5GR5rOaGVQdkWJ8ueFM6C7) | 4:11 |
+| 58 | [Infrarød](https://open.spotify.com/track/0vMQPo3QV3i1jAKGkhg9tK) | [Nikolaj Manuel Vonsild](https://open.spotify.com/artist/1PWTPCO6vddVyU1g1TxCcO) | [Infrarød](https://open.spotify.com/album/5Hi0UdVPpFA4xLlnH7Rngj) | 2:40 |
+| 59 | [Jeg håber \(feat\. Mekdes\)](https://open.spotify.com/track/7grS76cFWGhWDnlkA9DkxO) | [KEDDE](https://open.spotify.com/artist/1Vh77WpgUBG9bYi1X0kMQZ), [Mekdes](https://open.spotify.com/artist/2wQCkBACRNTFCSLPfUikBx) | [Jeg håber \(feat\. Mekdes\)](https://open.spotify.com/album/6kIp7hgt0wpyZheKKklQrG) | 2:48 |
+| 60 | [Dødvande](https://open.spotify.com/track/4xmR81dksRzRinebqUDKb9) | [will](https://open.spotify.com/artist/6CVpx38ZMlFNcepKyWTcfB) | [Dødvande](https://open.spotify.com/album/0PjEG7TBeZ3o3pPEDwxFKL) | 2:10 |
+| 61 | [En Stor Lykkelig Familie](https://open.spotify.com/track/4djG0CzBPUSugXvokqz3mr) | [Mathias Ranch](https://open.spotify.com/artist/1mWocDhzyzvNZJD0T2poQ8) | [En Stor Lykkelig Familie](https://open.spotify.com/album/2EwuPoBKkcHDwIx6xTH4Vh) | 3:15 |
+| 62 | [Okay](https://open.spotify.com/track/0q2Ku7OAuNGNUOEK5rUjs5) | [Yangze](https://open.spotify.com/artist/41ZgBrHYJcdi3LEiZX1RMt) | [Okay](https://open.spotify.com/album/1pb4KZOOnq4TC82aeDbJtT) | 2:52 |
+| 63 | [Sætter Alt På Spil](https://open.spotify.com/track/3m6Qqi5fgMhlJJyRgeOx1d) | [Bifald](https://open.spotify.com/artist/0digldp7orPQLSfADZojvH) | [Sætter Alt På Spil](https://open.spotify.com/album/6ZnTQdsr38N6WkW7O98ZDA) | 3:17 |
+| 64 | [Ender Altid Hos Dig](https://open.spotify.com/track/4Zp401EEGLDe557Jx7uaLv) | [Dos Santos](https://open.spotify.com/artist/5MCNh315T9Mi2yQTD4bYkn) | [4CANTOS](https://open.spotify.com/album/1QSx9yNnaglCCs2hMb3qBw) | 2:20 |
+| 65 | [Violetblå](https://open.spotify.com/track/7bIpmmq4AEIE7TwmETUvKa) | [Østen](https://open.spotify.com/artist/0dMc2FDDeU7OzAn5EsYKuU) | [Når Vi Taler Om Solen](https://open.spotify.com/album/3ZRtlOcWoUI8tZZp0gb6fS) | 3:17 |
+| 66 | [Til Enden Og Tilbage \(feat\. Ungklang\)](https://open.spotify.com/track/6YBPH4jB34gdSdDJE1ktKc) | [Cyd](https://open.spotify.com/artist/6JYcDUfoOtgxTCnAJU9O3A), [Ungklang](https://open.spotify.com/artist/4g6UJfNBiSyqnvK3sJOSnD) | [Til Enden Og Tilbage \(feat\. Ungklang\)](https://open.spotify.com/album/6AyEcAj5lzs9BxxavSUpAu) | 3:09 |
+| 67 | [Somebody Else](https://open.spotify.com/track/42TZ8v1FCmjONt811taDFA) | [Brimheim](https://open.spotify.com/artist/2ROf9t2bzHTnVuf8btRd5J) | [Somebody Else](https://open.spotify.com/album/5ixLrST22xz2PcqTsHb6zu) | 2:58 |
+| 68 | [Førhen](https://open.spotify.com/track/2sgEeIveQ0pn5AnVSMhjHk) | [will](https://open.spotify.com/artist/6CVpx38ZMlFNcepKyWTcfB) | [Førhen](https://open.spotify.com/album/5Mt0SEkl9UPcCuWVebIxqR) | 3:19 |
+| 69 | [Kitchen](https://open.spotify.com/track/4JJagujzRqfQYMAR4PfUWy) | [haloplus+](https://open.spotify.com/artist/224oiUpyCYmxo3WJQW3EPB) | [Kitchen](https://open.spotify.com/album/0VpOOpDI53treIk8ZLf23h) | 2:55 |
+| 70 | [HEL IGEN \(feat\. Chris Abolade\)](https://open.spotify.com/track/27U7IT8vYLgI4tZnKTKf0r) | [Blaadage](https://open.spotify.com/artist/0ttQJRduN0NrldVyK7WRDy), [Chris Abolade](https://open.spotify.com/artist/4wqjUmydj8rX3foHUjNOtB) | [HEL IGEN \(feat\. Chris Abolade\)](https://open.spotify.com/album/6lvkflWV8rpLiRSWKVkqkT) | 3:35 |
 
-Snapshot ID: `AAAAAJHVIPuXwn9dSGx5gwtfOPQHMAGR`
+Snapshot ID: `AAAAAK5uxuLLgmSKKtHA26aaZb/XWgwQ`

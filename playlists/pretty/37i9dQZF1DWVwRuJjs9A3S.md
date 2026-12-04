@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVwRuJjs9A3S.md) - [plain]
 
 > Det senaste och bästa från världen av indie\. Cover: Girl Scout
 
-[Spotify](https://open.spotify.com/user/spotify) - 115,691 likes - 199 songs - 11 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 115,683 likes - 199 songs - 11 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Clean](https://open.spotify.com/track/0uHRbqbPW19pBgqD9NF6qE) | [Girl Scout](https://open.spotify.com/artist/4CbghtwTo6bvxk5QacvRrE) | [Clean](https://open.spotify.com/album/1wDAIGeXoztRt3IjIlLr2z) | 3:19 |
 | 2 | [Another Way](https://open.spotify.com/track/7rg2YE4upUVlAeEo49RLuE) | [Gone Future](https://open.spotify.com/artist/4qlD6ohmoQ4jbj8Bu27Ci5) | [Signs](https://open.spotify.com/album/6hX1vRNXPouIKxa2ZuA4cg) | 3:49 |
 | 3 | [LIVE FRÅN HELL](https://open.spotify.com/track/6b1FGCydyQ8WUv5B0AuScc) | [Little Jinder](https://open.spotify.com/artist/5QYBoZAoupoPPuFB1KHfx0) | [LIVE FRÅN HELL](https://open.spotify.com/album/1HxG25yRFHE7SwmofPtVX4) | 2:35 |
-| 4 | [Track 3](https://open.spotify.com/track/5MAa4suys2YASzXidVgImO) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Big Believer](https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq) | 0:00 |
+| 4 | [Remote Control](https://open.spotify.com/track/5MAa4suys2YASzXidVgImO) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Big Believer](https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq) | 3:19 |
 | 5 | [Sista beställningen \(igen\)](https://open.spotify.com/track/4s65YOJRpeWLlQK4jEY7sD) | [bob hund](https://open.spotify.com/artist/6OZxE19iim1JKvCA3GmCVx), [Esther](https://open.spotify.com/artist/3POjAYvvEzzCFAWm4uHEza) | [Sista beställningen \(igen\)](https://open.spotify.com/album/1KOWDHnu0OW8M23uDQnJhQ) | 4:11 |
 | 6 | [Proud Of Me](https://open.spotify.com/track/6yOCbu1kRjLxoABaN5N6Ov) | [Horse Vision](https://open.spotify.com/artist/28gAkTGnjn8QZllb4EU4OM) | [Proud Of Me](https://open.spotify.com/album/5zLM2ebQmRQURg85VHt4fx) | 3:02 |
 | 7 | [The Mouth \- London](https://open.spotify.com/track/1sqcOxUbEbrG1YU6V1Xmzp) | [Anna von Hausswolff](https://open.spotify.com/artist/1eiXrvua27VlWgZ9kiaIn6) | [The Mouth \(London\)](https://open.spotify.com/album/3AAwIBsL1jfd5UkKZV8QFq) | 7:37 |

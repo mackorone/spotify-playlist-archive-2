@@ -4,7 +4,7 @@
 
 > time\-stretching granular synthesis
 
-647 songs - 2 day 3 hr 40 min
+649 songs - 2 day 3 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -49,7 +49,7 @@
 | [Aqua Beast](https://open.spotify.com/track/52SFP6FbRYlIdEEVeHho6m) | [Ilya Gurin\-Babayeu](https://open.spotify.com/artist/6dx0SIZSjYH5sbqTQ1fItS) | [GAME\-O](https://open.spotify.com/album/2qCok0WxYFPabb3rK8JqTt) | 5:12 | 2025-07-30 | 2025-10-25 |
 | [Archaeans](https://open.spotify.com/track/1kHbjqdVYRQZHwI1abKgEj) | [Domingæ](https://open.spotify.com/artist/43UALB725slLtqdyze6RZp) | [Archaeans](https://open.spotify.com/album/0bUfKOHhJQGTEn59ZatDFy) | 4:22 | 2021-10-06 | 2025-07-17 |
 | [Archipelago](https://open.spotify.com/track/1BR8BSWk384I8bubLo54Yf) | [Los Pulpitos](https://open.spotify.com/artist/7ABaeJZHvaqUVZpvI0ohgO) | [Archipelago](https://open.spotify.com/album/2GN2JNhReSLx4RmSTUAPQN) | 4:12 | 2025-06-20 | 2025-10-11 |
-| [Arp Angels](https://open.spotify.com/track/0yHU14vhz98spCJzaKHdK7) | [Discovery Zone](https://open.spotify.com/artist/4Q3A7ukbHFR5xThu9hZDZt), [World Brain](https://open.spotify.com/artist/2CiVXlqZHnOj4nWFBj3s2k) | [Arp Angels](https://open.spotify.com/album/7ERxaYlFTnLGN5r5gxSzrJ) | 6:02 | 2026-05-13 |  |
+| [Arp Angels](https://open.spotify.com/track/0yHU14vhz98spCJzaKHdK7) | [Discovery Zone](https://open.spotify.com/artist/4Q3A7ukbHFR5xThu9hZDZt), [World Brain](https://open.spotify.com/artist/2CiVXlqZHnOj4nWFBj3s2k) | [Arp Angels](https://open.spotify.com/album/7ERxaYlFTnLGN5r5gxSzrJ) | 6:02 | 2026-05-13 | 2026-12-04 |
 | [Arpeggi](https://open.spotify.com/track/5c30Lqd4zY3dpMK2usb9yU) | [Kelly Lee Owens](https://open.spotify.com/artist/5eitAUlYmlha3LLWg7aBn5) | [Inner Song](https://open.spotify.com/album/3DzlkHEQtb0ABoxze4Zxi7) | 4:45 | 2021-10-06 | 2025-07-31 |
 | [Arpeggi](https://open.spotify.com/track/6OQTJ7llyUiejKFxR4MUuy) | [Kelly Lee Owens](https://open.spotify.com/artist/5eitAUlYmlha3LLWg7aBn5) | [Inner Song](https://open.spotify.com/album/79fGMhdBAKmCiih3K8Gwqz) | 4:45 | 2021-10-06 | 2024-04-19 |
 | [Arrival](https://open.spotify.com/track/2viTyPYxXYaPDF2ktsI5QN) | [Lodzy](https://open.spotify.com/artist/210SAMFdPHWUdxUdrtLMnt) | [Arrival](https://open.spotify.com/album/5JOfkQJiThzaywp0yMH1bU) | 4:26 | 2025-06-06 | 2025-10-11 |
@@ -202,6 +202,7 @@
 | [F7](https://open.spotify.com/track/1djSx1nXAb7nekBdshLXjE) | [Autechre](https://open.spotify.com/artist/6WH1V41LwGDGmlPUhSZLHO) | [SIGN](https://open.spotify.com/album/6bZID6hhfiOoLYwAm3fliK) | 5:56 | 2021-10-06 | 2024-04-19 |
 | [F7](https://open.spotify.com/track/3s8PqUjMSpcJkfPdb2Fucf) | [Autechre](https://open.spotify.com/artist/6WH1V41LwGDGmlPUhSZLHO) | [SIGN](https://open.spotify.com/album/1KBFcrlvo6vDVOSrWoYy3K) | 5:56 | 2021-10-06 | 2025-06-07 |
 | [Fade](https://open.spotify.com/track/027QQV3rywenJC1rEhaTIa) | [Bodhi](https://open.spotify.com/artist/1C545778m57qWQwISWGAHD) | [Fade](https://open.spotify.com/album/25YIBPkU9cu4DFICOurORz) | 4:45 | 2025-10-17 |  |
+| [Fading to Flicker](https://open.spotify.com/track/7KalqqQNBxVpMsO0KYoa7X) | [Nuage](https://open.spotify.com/artist/40aC0ICH8LjuNvZrh30WtD) | [Fading to Flicker](https://open.spotify.com/album/2h9TZPmYUx1Du1rlnfmcp4) | 3:35 | 2026-12-04 |  |
 | [Falcon Paradise](https://open.spotify.com/track/24BLbKyr3DlTGeov4Goes7) | [Mr\. Mitch](https://open.spotify.com/artist/2XiGESIh2E2ockoVUG4NGv) | [Patrimony](https://open.spotify.com/album/7olQu6AkixLOum1nfMkZvf) | 3:19 | 2021-10-06 | 2025-07-17 |
 | [Falling](https://open.spotify.com/track/5KDZD4b5rDoSoBjm6Wk5Lz) | [Squarepusher](https://open.spotify.com/artist/4mtHSXwIHihO6MWNq5Qoko) | [Stereotype](https://open.spotify.com/album/6YoFtf2Ou3IrsoS4xybT3y) | 5:44 | 2025-10-24 |  |
 | [FALLING RIZLAS](https://open.spotify.com/track/2KeaniyEzZlYZzR1qodSso) | [Actress](https://open.spotify.com/artist/3bg5rmICvmA8dmYVAdKGYH) | [AZD](https://open.spotify.com/album/7BgZb2snTbs5xpRHlQ8VYt) | 2:25 | 2021-10-06 | 2025-07-17 |
@@ -464,6 +465,7 @@
 | [S.O](https://open.spotify.com/track/1rPVwDsOQngRvmfkFgXLjn) | [Kelly Lee Owens](https://open.spotify.com/artist/5eitAUlYmlha3LLWg7aBn5) | [Kelly Lee Owens](https://open.spotify.com/album/0aol42apbylFf2POjiAOeP) | 3:12 | 2021-10-06 | 2024-04-19 |
 | [Sage](https://open.spotify.com/track/1IXmU0CSRnnH8BLxZD7kVK) | [Tim Reaper](https://open.spotify.com/artist/03KZUWKQujlCcgEdcrkvWd), [Mantra](https://open.spotify.com/artist/0pURdJtqEp2EZz5L1LIYhy), [Decibella](https://open.spotify.com/artist/7dgq4diTXTqfB2DhGsO69L) | [Sage \- EP](https://open.spotify.com/album/0OmdGJIRwiqi650UkLFiPW) | 6:17 | 2025-10-17 | 2026-03-21 |
 | [Satellite](https://open.spotify.com/track/1ZujYf9faGjNWfb5kChIYY) | [HAAi](https://open.spotify.com/artist/0pkLgeB9j465x1QB2kRoy4), [Obi Franky](https://open.spotify.com/artist/7wcA5gBY4GRUDwcfyoj0p0), [Jon Hopkins](https://open.spotify.com/artist/7yxi31szvlbwvKq9dYOmFI), [ILĀ](https://open.spotify.com/artist/2vHCmNtVE5TAEgVn024QTF), [Trans Voices](https://open.spotify.com/artist/5gKkDU3PBlwJF3KXTfgplH) | [Satellite](https://open.spotify.com/album/340HOvCalhkakUkfdtZohg) | 4:24 | 2025-05-30 | 2026-10-03 |
+| [Satellite Tornado](https://open.spotify.com/track/65jLmr17VHI74mhAhKwISr) | [Donato Dozzy](https://open.spotify.com/artist/2LmP2eHIAmprDBQfi4jiBC), [Mike Parker](https://open.spotify.com/artist/09CEhdsMmOdtetLfiqxFlh) | [Storm Runner](https://open.spotify.com/album/1lnfc82cPREZ3EvZVJHoOU) | 4:28 | 2026-12-04 |  |
 | [Scanners](https://open.spotify.com/track/5p9JMOuMlYLDtfWtzW23v6) | [Anthony Naples](https://open.spotify.com/artist/20bB5IFRjHw1EIAHvZ3tgd) | [Scanners](https://open.spotify.com/album/6UoOcnOdy6hnb6p63inGC0) | 5:37 | 2025-04-16 |  |
 | [Schwarm](https://open.spotify.com/track/30UUETsGGeu6hosEjWw6pC) | [Harald Björk](https://open.spotify.com/artist/2VvFUDg4FDXzEQkQdgWz9h) | [Off Key & Time](https://open.spotify.com/album/2mAUdJBGZhaL21dimNZggf) | 5:41 | 2025-06-06 | 2025-11-11 |
 | [Seaford Sunset](https://open.spotify.com/track/50f3T8LZ1ILhUA6DohGShZ) | [Pretty Girl](https://open.spotify.com/artist/6KkltYAOOGsCaW7dO9jF98) | [Seaford Sunset](https://open.spotify.com/album/6QyjzhzhZrYj8C4ALNJIlM) | 3:38 | 2026-10-30 |  |
@@ -592,7 +594,7 @@
 | [Unknown](https://open.spotify.com/track/1v2DncllklUbNrrXlTVd4h) | [Verses GT](https://open.spotify.com/artist/4iJE0jzx9tLd3JE9TGhcpC), [Nosaj Thing](https://open.spotify.com/artist/0IVapwlnM3dEOiMsHXsghT), [Jacques Greene](https://open.spotify.com/artist/0ygIgsjUzKivFgxgjQ9iV9) | [Unknown](https://open.spotify.com/album/67Su044sk5CBq6c6z03VEA) | 4:00 | 2025-05-30 | 2025-11-04 |
 | [Ur Luv](https://open.spotify.com/track/1TaDpSIEbWbusLjU8LddEv) | [Jonas Landwehr](https://open.spotify.com/artist/6F1uLUaXAt2YmgW9lz1xt1) | [Ur Luv](https://open.spotify.com/album/5AVIux5SDjPmwdUsje8jlj) | 4:22 | 2025-11-03 | 2026-07-25 |
 | [Vale Da Lua](https://open.spotify.com/track/7aZlJBPtjrvbgrdNrJzLMz) | [LAZA](https://open.spotify.com/artist/6OplzHOsBjoyyYIkkfmu9D) | [Chamas Do Cerrado](https://open.spotify.com/album/6BVJFFh1kOBNNwKiRABk9h) | 3:33 | 2022-03-30 | 2025-07-17 |
-| [Vali](https://open.spotify.com/track/37bzxhJjcx7OO0D1nBhoma) | [Tyondai Braxton](https://open.spotify.com/artist/3LxogQGFWIVPpDWNOVlSzK) | [Splayed Werks](https://open.spotify.com/album/3gralcjkI8QCnIgCmlJ6RP) | 4:41 | 2026-08-14 |  |
+| [Vali](https://open.spotify.com/track/37bzxhJjcx7OO0D1nBhoma) | [Tyondai Braxton](https://open.spotify.com/artist/3LxogQGFWIVPpDWNOVlSzK) | [Splayed Werks](https://open.spotify.com/album/3gralcjkI8QCnIgCmlJ6RP) | 4:41 | 2026-08-14 | 2026-12-04 |
 | [Vanda](https://open.spotify.com/track/5GYuOUZ8XIFYgQRfiyNSz7) | [Auscultation](https://open.spotify.com/artist/5KlOanD5FKL6qWZ8auNVKQ) | [L'étreinte Imaginaire](https://open.spotify.com/album/1E5qllAtZJmSI94vHGMdGn) | 10:17 | 2021-10-06 | 2025-07-17 |
 | [Vegetal Passivity](https://open.spotify.com/track/500NwswktI6j2aVYW5mZkh) | [Rzekomo](https://open.spotify.com/artist/67Prupu7EtgJIYm8Zx4rku) | [Vegetal Passivity](https://open.spotify.com/album/438fQG8XXxqeW5QU8vm5kW) | 3:58 | 2023-03-03 | 2025-08-21 |
 | [Verba Aliena](https://open.spotify.com/track/1I4wMTKv80yAZ9S9ao802G) | [Rone](https://open.spotify.com/artist/3Dw9w3jnmr58ocgxiwITcq) | [Megaptera \(Original Soundtrack from the Movie the Musician and the Whale\)](https://open.spotify.com/album/5iUcoJgzmQzog02G4JgewC) | 2:43 | 2026-06-12 |  |

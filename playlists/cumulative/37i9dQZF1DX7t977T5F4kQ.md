@@ -4,7 +4,7 @@
 
 > The hottest and recent Ghana party starters\. Cover:   Kuami Eugene
 
-764 songs - 1 day 14 hr 36 min
+765 songs - 1 day 14 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@
 | [A Fuul](https://open.spotify.com/track/2kMYpI02BoSrdQhNgmXeWl) | [Olivetheboy](https://open.spotify.com/artist/6yCYm86uDrfUteHNs6zcg1), [Mayorkun](https://open.spotify.com/artist/3DNCUaKdMZcMVJIS7yTskd) | [A Fuul](https://open.spotify.com/album/4pC90geT6Amug9vtCIxoYq) | 2:47 | 2024-10-18 | 2026-08-21 |
 | [A POET's BOOK](https://open.spotify.com/track/4E38NnL7k4ttirYrJ7Hxve) | [Jayadi](https://open.spotify.com/artist/4mfk4OCq0FQMYKEJsFjdAl) | [A POET's BOOK](https://open.spotify.com/album/631de2gJdyYojP3aixNqyq) | 2:04 | 2024-03-29 | 2024-04-04 |
 | [A Thing I Like](https://open.spotify.com/track/6ZDbOXXPFVyCMjd5cfnUOU) | [Camidoh](https://open.spotify.com/artist/6Z9Xe5mjocmPOhz2TLNrAi), [PBee](https://open.spotify.com/artist/2ltl5IUN4CbKKt58lWycXT) | [A Thing I Like](https://open.spotify.com/album/4eIYf9ATBQ7NeAuyNUU2Qy) | 2:34 | 2026-06-12 | 2026-07-17 |
+| [Aba Jane](https://open.spotify.com/track/6Av0AzALj5GnUJvWqIlIWu) | [MANAMEPEE](https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk) | [TRAPEEZIUM](https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD) | 2:11 | 2026-12-04 |  |
 | [Abasakom](https://open.spotify.com/track/2eNSIR3kE2bhulBkVgCkcc) | [NS Tino](https://open.spotify.com/artist/5LWf1fvuHtGShL9KQ2YuaI), [Mickey Lux](https://open.spotify.com/artist/0hJNmRtD9lt2OjvkfYsauD), [Kweku Flick](https://open.spotify.com/artist/2lSLuh2H1mtsxFBNm9ZbKF) | [Abasakom](https://open.spotify.com/album/1Rjd0CPRKWz0EGwh0Qaj8r) | 2:59 | 2024-03-15 | 2024-06-21 |
 | [Abena](https://open.spotify.com/track/4KEBHEiQve5RAIgX1LPYzw) | [Jubed](https://open.spotify.com/artist/1cRKqHdKhNPTdouuF6HcbC), [KOJO BLAK](https://open.spotify.com/artist/6h7BNyws6Z0ISo5JfgdCnW) | [From The Soil](https://open.spotify.com/album/7Fg63uNtYiTRMrJjMsHhTI) | 3:01 | 2025-07-04 | 2025-10-17 |
 | [Abena](https://open.spotify.com/track/12ZauZJSO1DbNcaFI1qr6c) | [KOJO BLAK](https://open.spotify.com/artist/6h7BNyws6Z0ISo5JfgdCnW) | [757](https://open.spotify.com/album/0509XspJuKs2kUv31D9ED4) | 2:22 | 2024-05-17 | 2025-03-14 |
@@ -333,7 +334,7 @@
 | [I Don't Care](https://open.spotify.com/track/2FU37MmVlpgnHaP6TCm3W0) | [Kixx Alphah](https://open.spotify.com/artist/4QETJXRJe1ngdzifCC9D4a), [Lasmid](https://open.spotify.com/artist/3WDXKsCKcxJhvrvpdg5IGI) | [I Don't Care](https://open.spotify.com/album/1HqSh0DlOiG2Sn9i5Hgdj2) | 3:01 | 2023-09-14 | 2023-10-13 |
 | [I Lied](https://open.spotify.com/track/1qZUGjuBSXh5sJfjYqOXWo) | [KiDi](https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V) | [I Lied](https://open.spotify.com/album/1Fkg0HRPJ5NsY570H1KpsL) | 2:37 | 2023-04-27 | 2024-06-28 |
 | [I Pray](https://open.spotify.com/track/4f3pIJLTJ7pA72AHEBaPc2) | [DopeNation](https://open.spotify.com/artist/25vbw2Uw68Ny6ae7tekmky) | [I Pray](https://open.spotify.com/album/68scxYj7Ja7saSvTGNeBik) | 3:28 | 2025-01-31 | 2025-02-22 |
-| [I Stress II](https://open.spotify.com/track/6THiPzkRrFreY63C8xl7cU) | [OV](https://open.spotify.com/artist/6m4OztP0eEgXadXD9biIN0), [King Paluta](https://open.spotify.com/artist/7b6IvXftHBf6fYfFRsEhQT) | [I Stress II](https://open.spotify.com/album/2vGimwotRmaY6GgkT0vzXD) | 2:48 | 2026-11-13 |  |
+| [I Stress II](https://open.spotify.com/track/6THiPzkRrFreY63C8xl7cU) | [OV](https://open.spotify.com/artist/6m4OztP0eEgXadXD9biIN0), [King Paluta](https://open.spotify.com/artist/7b6IvXftHBf6fYfFRsEhQT) | [I Stress II](https://open.spotify.com/album/2vGimwotRmaY6GgkT0vzXD) | 2:48 | 2026-11-13 | 2026-12-04 |
 | [I Want](https://open.spotify.com/track/3D2zP0zJA2GbpMlxBPfQWy) | [Fameye](https://open.spotify.com/artist/3qzyWumjTf8agsBgNTkx7L) | [I Want](https://open.spotify.com/album/2Ij6kBFCbkv5u0U9xDqoNg) | 3:28 | 2024-12-13 | 2025-08-09 |
 | [I Want You Back](https://open.spotify.com/track/05vvj3SjXQd3eseXNgOAU7) | [Bisa Kdei](https://open.spotify.com/artist/4AN8jBgYwV1ieMsX1Ntxwc) | [Original](https://open.spotify.com/album/4yFA6Gmc7juhuJzPCTgeIS) | 2:11 | 2023-01-20 | 2023-02-24 |
 | [IDK \(with Sarkodie\)](https://open.spotify.com/track/1GHsOfL6Sx8NxKHSEbpVpr) | [KiDi](https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V), [Sarkodie](https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8) | [Where Do We Go From Here](https://open.spotify.com/album/0amZp5xPOzIaq0LqhhP5xD) | 2:23 | 2026-08-28 |  |
@@ -676,7 +677,7 @@
 | [That Way](https://open.spotify.com/track/3xJToX5HgVTY3XC1Xvw9MF) | [King Promise](https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf), [Mr Eazi](https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW) | [That Way](https://open.spotify.com/album/6NlpkuCdrj36zSuSnqnDP1) | 2:35 | 2026-02-06 | 2026-05-15 |
 | [The End \(Nicotine\)](https://open.spotify.com/track/5l1DdcMPmSbN3qfTDbArj8) | [Dayonthetrack](https://open.spotify.com/artist/7vsaQwuPAG2PSWPVitnXrc) | [The End \(Nicotine\)](https://open.spotify.com/album/1655zT6VbJkNL5UJPCr4NS) | 2:35 | 2023-02-16 | 2023-03-11 |
 | [The Matter \- Remix](https://open.spotify.com/track/2ts0q5y3aJYT4zXAqjzBxe) | [Lalid](https://open.spotify.com/artist/18eUnEkhFO7mnMNDURU1UV), [Medikal](https://open.spotify.com/artist/1GkDOlQU3LvNDsWe2mx4uM) | [The Matter \(Remix\)](https://open.spotify.com/album/3IE0To3pknSPzlnYY6OdF6) | 3:01 | 2025-09-22 | 2026-11-13 |
-| [Therapy](https://open.spotify.com/track/4jTRj7jqpWFIOCcBXWRIqD) | [Akuvi](https://open.spotify.com/artist/41VbuWKdlHSsk8By8pA68h) | [Therapy](https://open.spotify.com/album/5O6e7jDzxV5kvNwaHrKHpm) | 2:39 | 2026-11-13 |  |
+| [Therapy](https://open.spotify.com/track/4jTRj7jqpWFIOCcBXWRIqD) | [Akuvi](https://open.spotify.com/artist/41VbuWKdlHSsk8By8pA68h) | [Therapy](https://open.spotify.com/album/5O6e7jDzxV5kvNwaHrKHpm) | 2:39 | 2026-11-13 | 2026-12-04 |
 | [Therapy](https://open.spotify.com/track/1qIATFQg93M6KvhPh9QSNc) | [Stonebwoy](https://open.spotify.com/artist/2ayt5jDUuTCpoTG7sHSvuq) | [Therapy](https://open.spotify.com/album/5HTQ5jXZYHmG0rsYpABqGp) | 3:05 | 2022-11-04 | 2024-03-15 |
 | [Thermometer \(Ma Lo\)](https://open.spotify.com/track/0R7KRqS9h8gLVzLc7mDE8q) | [DJ Mic Smith](https://open.spotify.com/artist/55vSMtCiV6fMgUMh9TEl6i), [Mr Drew](https://open.spotify.com/artist/4pW48O5XBTgEEJWfr8btdK), [Yung D3mz](https://open.spotify.com/artist/2PWdxiDyY5rv1qBHEUfqQf) | [Thermometer \(Ma Lo\)](https://open.spotify.com/album/2rlMfViK6osmXLiaWPRfco) | 3:41 | 2023-03-17 | 2023-06-17 |
 | [This & That](https://open.spotify.com/track/5NbP5ui2Y4tfV1QmwMSUrU) | [Wendy Shay](https://open.spotify.com/artist/5yrRN6GxtTSHbcw7qxPg4S), [Sarkodie](https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8) | [This & That](https://open.spotify.com/album/0tVLgekXw4qWrenZo6HtzD) | 2:34 | 2026-11-13 |  |

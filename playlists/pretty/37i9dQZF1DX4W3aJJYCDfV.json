@@ -1,12 +1,12 @@
 {
   "description": "Brand new music from Slayyyter, Don Toliver, F3miii, SIENNA SPIRO and more! ",
-  "num_followers": 1041067,
+  "num_followers": 1041173,
   "original_name": "New Music Friday UK & Ireland",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALANNjHauVNDMx0hAnvxMbBe+e0M",
+  "snapshot_id": "AAAAAA4b4nGAvy5fb8JPTTO17E7NBmou",
   "tracks": [
     {
       "added_at": "2026-12-04 00:00:25",
@@ -23,6 +23,22 @@
       "duration_ms": 192881,
       "name": "nekromantik!",
       "url": "https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW"
+    },
+    {
+      "added_at": "2026-12-04 00:00:25",
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "duration_ms": 187906,
+      "name": "VOGUE",
+      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
     },
     {
       "added_at": "2026-12-04 00:00:25",
@@ -103,6 +119,22 @@
       "duration_ms": 176938,
       "name": "What Now ?",
       "url": "https://open.spotify.com/track/2cQljIHojHcH6jgTFwXVqq"
+    },
+    {
+      "added_at": "2026-12-04 10:22:12",
+      "album": {
+        "name": "Ghosts (100 Days of Morning)",
+        "url": "https://open.spotify.com/album/7KU6XSSkVJ0qilLLZyjaNp"
+      },
+      "artists": [
+        {
+          "name": "Jamie T",
+          "url": "https://open.spotify.com/artist/3Rsr4Z96O6U3lToOiV3zBh"
+        }
+      ],
+      "duration_ms": 153147,
+      "name": "Contra Guns",
+      "url": "https://open.spotify.com/track/665taL0XBVi9k4KpOU83YU"
     },
     {
       "added_at": "2026-12-04 00:00:25",
@@ -339,6 +371,22 @@
     {
       "added_at": "2026-12-04 00:00:25",
       "album": {
+        "name": "FRESH (Deluxe)",
+        "url": "https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP"
+      },
+      "artists": [
+        {
+          "name": "Lil Baby",
+          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+        }
+      ],
+      "duration_ms": 210054,
+      "name": "Most Highest",
+      "url": "https://open.spotify.com/track/6gjEK2dfUFIEmq1rrQEmO8"
+    },
+    {
+      "added_at": "2026-12-04 00:00:25",
+      "album": {
         "name": "All the Reasons Why",
         "url": "https://open.spotify.com/album/4MbeBopLTHgrDwNapW1Etx"
       },
@@ -348,8 +396,8 @@
           "url": "https://open.spotify.com/artist/3WtrH1zNpzoPSz6XpwCh6y"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 6",
+      "duration_ms": 183459,
+      "name": "Changed but Nothing's Different",
       "url": "https://open.spotify.com/track/3o7rBfNvvehnMXo9cZFCwD"
     },
     {
@@ -362,10 +410,14 @@
         {
           "name": "2 Chainz",
           "url": "https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp"
+        },
+        {
+          "name": "Leon Thomas",
+          "url": "https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 6",
+      "duration_ms": 153444,
+      "name": "Mirror",
       "url": "https://open.spotify.com/track/3YZ83H2rWSvAn7rl8KkkVM"
     },
     {
@@ -578,6 +630,10 @@
         {
           "name": "Larry Latenight",
           "url": "https://open.spotify.com/artist/23wFOj7b7mywwkpPOAUjZf"
+        },
+        {
+          "name": "CircoLoco Records",
+          "url": "https://open.spotify.com/artist/473Lb5bIpzUsXMsHKhZGDf"
         }
       ],
       "duration_ms": 218798,
@@ -844,8 +900,8 @@
           "url": "https://open.spotify.com/artist/4ZdG27oG6K31RhN9XKHt7m"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 2",
+      "duration_ms": 187913,
+      "name": "For Life",
       "url": "https://open.spotify.com/track/592W4aPrbdFz6ed7PxRKn4"
     },
     {
@@ -948,7 +1004,7 @@
           "url": "https://open.spotify.com/artist/0uAUrmEQbwcDFzg0v7VicO"
         }
       ],
-      "duration_ms": 254772,
+      "duration_ms": 217695,
       "name": "Simple",
       "url": "https://open.spotify.com/track/46ahaxHK0EOfAUKSuur423"
     },
@@ -1174,10 +1230,18 @@
         {
           "name": "oskar med k",
           "url": "https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ"
+        },
+        {
+          "name": "Killen.",
+          "url": "https://open.spotify.com/artist/0faVSLrVTvEXkpSVBUQ3Wt"
+        },
+        {
+          "name": "KURT.",
+          "url": "https://open.spotify.com/artist/3fuEM4uMji5Jt4aLtabj3F"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 4",
+      "duration_ms": 266118,
+      "name": "We Shouldn't Party",
       "url": "https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6"
     },
     {
@@ -1372,8 +1436,8 @@
           "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 3",
+      "duration_ms": 186000,
+      "name": "Move",
       "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
     },
     {

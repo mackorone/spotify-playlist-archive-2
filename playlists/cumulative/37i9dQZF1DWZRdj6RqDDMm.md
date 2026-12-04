@@ -4,7 +4,7 @@
 
 > Just wanna Praise the Lord and chill\. Here is a perfect one! Cover: Sal Ly
 
-735 songs - 1 day 16 hr 44 min
+737 songs - 1 day 16 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -53,6 +53,7 @@
 | [AYE](https://open.spotify.com/track/5wDtmZ8wKSUN6oozVrSjNA) | [Scott Evans](https://open.spotify.com/artist/7cNvuCgJHQfzdOZlhQ3W5r), [PEREZ MUSIK](https://open.spotify.com/artist/64jhMYAtHXyKNnHxPmCJth) | [GRACE IS LUXURY](https://open.spotify.com/album/5znp5BsEEbvcJkWjXXQLoB) | 2:42 | 2023-11-10 | 2024-01-26 |
 | [AYO](https://open.spotify.com/track/5eEQZ65yYoI0rUo5rGhyac) | [Rotimikeys](https://open.spotify.com/artist/6kMfCacgijUReCAskGVQwR) | [AYO](https://open.spotify.com/album/1199pVmktIpFtvTGHDzK5H) | 3:43 | 2024-11-01 |  |
 | [Baba](https://open.spotify.com/track/232eeADNA3bz9OmurYANKQ) | [Aghogho](https://open.spotify.com/artist/4yAFPEJ5k77Ev31V4e5POh) | [Baba](https://open.spotify.com/album/51wJ2YFD6Ci13LEOQPInqj) | 2:55 | 2025-03-28 | 2026-07-24 |
+| [Baba \(I owe it all to you\)](https://open.spotify.com/track/10uj2POqOl5Q4ChMs1LB8c) | [Tolu Adeagbo](https://open.spotify.com/artist/79LpvL2Wj8VGoTIaoWdAzz) | [Seasons](https://open.spotify.com/album/7F5w16m7qM3fWCH3gSA9db) | 3:11 | 2026-12-04 |  |
 | [Baba O](https://open.spotify.com/track/1wuIyhGG69MYXgJxxLqDa8) | [Sarah Téibo](https://open.spotify.com/artist/2TiTzlqsBiRzHXSHQIIabT) | [Baba O](https://open.spotify.com/album/3VFZNkKuxUWT7SvRxDetQK) | 2:15 | 2024-04-26 | 2024-06-07 |
 | [Babylonia](https://open.spotify.com/track/6ctXUT5djvU3OE9AVxuab6) | [RACHL](https://open.spotify.com/artist/7GHCpCmmUgy7LRtIeo2uw3), [Lilmizzy](https://open.spotify.com/artist/5r7lPFWqzEAQu7RkzGYqPy) | [Babylonia](https://open.spotify.com/album/6iHbMxKu2Doj3D1pOVFZdR) | 3:13 | 2025-05-16 | 2025-06-27 |
 | [Back then](https://open.spotify.com/track/2OcEsFLvvLvR7701AQRnih) | [meakén](https://open.spotify.com/artist/4quM0Q6pIwIuKPVWgYEDNY) | [Back then](https://open.spotify.com/album/2XJsgVFFAO4eHkBi5SnwQt) | 2:36 | 2025-03-28 | 2025-05-30 |
@@ -258,6 +259,7 @@
 | [He Fights For Me](https://open.spotify.com/track/5vQM35aV3Q7tXdITJgc8wi) | [Ty Bello](https://open.spotify.com/artist/2iWK4awJAvQtgg1cUHaU9J), [Tomi Favored](https://open.spotify.com/artist/3ioczYyxauJe6sFCd300bZ), [Grace Omosebi](https://open.spotify.com/artist/0MjHUPDq9KVCCqjAcTdVRQ), [121SELAH](https://open.spotify.com/artist/3D0PnJS2WA0lgjLgMz0Oqq) | [HEAVEN HAS COME](https://open.spotify.com/album/6NxdOsigezOUD537lSYTDz) | 6:19 | 2023-10-20 |  |
 | [Healer](https://open.spotify.com/track/54CGIAeSJL9cO7Lu0DW0FY) | [Esua](https://open.spotify.com/artist/4d4PXQtoasXLoQHuguk2U2) | [Healer](https://open.spotify.com/album/4CnpfAL2P5gKv9myxRwH24) | 4:45 | 2025-01-31 | 2025-03-28 |
 | [Heartbeat](https://open.spotify.com/track/379e7xFZMpNG4JIpZhKwFq) | [Vblaiz](https://open.spotify.com/artist/3rCZErjQlU5ZvkMrQQCJca) | [Heal EP](https://open.spotify.com/album/1gjmh0v22FYyROLtVJQewM) | 3:10 | 2026-06-26 | 2026-09-11 |
+| [Heaven](https://open.spotify.com/track/0bfUeaNE5MX8DfzZJeJke1) | [Itohan](https://open.spotify.com/artist/20fyD4LblbtXAouj5h8IT1) | [Heaven](https://open.spotify.com/album/4J59ph3wYXm80sxkC2jC3P) | 3:00 | 2026-12-04 |  |
 | [heaven on earth](https://open.spotify.com/track/5z2Iiuh9BOAyeiKNm4H6Ck) | [Sinmidele](https://open.spotify.com/artist/0xmUZqkqmJfezc0fzyfboj) | [heaven on earth](https://open.spotify.com/album/4gyOK38hfHydcIWYZxrWeA) | 3:23 | 2024-03-21 |  |
 | [here](https://open.spotify.com/track/6C4DacOnoWaXnXXjg0AmRu) | [Tjsarx](https://open.spotify.com/artist/4Ndq7v7oiQdrRJvlrRY2KJ) | [Soliloquy II](https://open.spotify.com/album/3ZnyJyblnIdEDtYXP6D9A5) | 2:25 | 2025-10-31 | 2025-12-26 |
 | [here for you \- Live](https://open.spotify.com/track/3VQmZWus8cAatajKOqkCxQ) | [Sinmidele](https://open.spotify.com/artist/0xmUZqkqmJfezc0fzyfboj) | [perfect union \(but make it live\) \[Live\]](https://open.spotify.com/album/5Iq8WTQ6bKrti2uX5F3lgz) | 4:32 | 2025-08-29 | 2026-01-30 |

@@ -8097,6 +8097,24 @@
     },
     {
       "album": {
+        "name": "Past Made Summer",
+        "url": "https://open.spotify.com/album/2DqJRSoBRXrzC1rlY5vzfy"
+      },
+      "artists": [
+        {
+          "name": "BROTHER SUN SISTER MOON",
+          "url": "https://open.spotify.com/artist/4jYamjqQ1wmOLS41qNiZ0i"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193205,
+      "name": "Past Made Summer",
+      "url": "https://open.spotify.com/track/62LTpexhGVNQptWlfrp7Sv"
+    },
+    {
+      "album": {
         "name": "The Essential John Moods",
         "url": "https://open.spotify.com/album/6yluHZ4EXwXBrjecaBcgwP"
       },

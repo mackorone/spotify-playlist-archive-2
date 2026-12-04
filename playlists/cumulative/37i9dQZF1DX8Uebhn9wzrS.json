@@ -640,7 +640,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 141642,
       "name": "a.m. mist",
       "url": "https://open.spotify.com/track/2DjrTNvyYRn8X8V6Ta32HN"
@@ -12881,6 +12881,24 @@
     },
     {
       "album": {
+        "name": "everlasting",
+        "url": "https://open.spotify.com/album/0CucNToaoptRTxUkp1cbvS"
+      },
+      "artists": [
+        {
+          "name": "nearly monday",
+          "url": "https://open.spotify.com/artist/77lm1CStze3sAtsBUvW2Rm"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141228,
+      "name": "everlasting",
+      "url": "https://open.spotify.com/track/1bvHoYExMj8H5KHMjAnabg"
+    },
+    {
+      "album": {
         "name": "evermore",
         "url": "https://open.spotify.com/album/1erD8eaOmcmXFXwXLeDGpJ"
       },
@@ -16962,6 +16980,24 @@
       "duration_ms": 164869,
       "name": "Going to the Moon",
       "url": "https://open.spotify.com/track/7H61dXriqHsS2zoSfr69Os"
+    },
+    {
+      "album": {
+        "name": "Golden Errand",
+        "url": "https://open.spotify.com/album/0vvSjHQwKXxMH3QKQozzUz"
+      },
+      "artists": [
+        {
+          "name": "Eliro Tape",
+          "url": "https://open.spotify.com/artist/4EnArTD3WwwOJ6MF7gEDmT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133661,
+      "name": "Golden Errand",
+      "url": "https://open.spotify.com/track/1aHaKoZVP3nGTI8OBXMvNX"
     },
     {
       "album": {
@@ -34110,7 +34146,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 113333,
       "name": "Reminding Me",
       "url": "https://open.spotify.com/track/0vFPWn1lDWI11N8RarZkNM"
@@ -35652,7 +35688,7 @@
       ],
       "date_added": "2025-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 134153,
       "name": "schoolyard at night",
       "url": "https://open.spotify.com/track/0xcQHLr7ZYeH5XZFHGOTqv"
@@ -37308,7 +37344,7 @@
       ],
       "date_added": "2026-02-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 149333,
       "name": "Slide",
       "url": "https://open.spotify.com/track/0nIku3kUgjkbL0BCdsLvdi"
@@ -38178,6 +38214,24 @@
       "duration_ms": 145930,
       "name": "Solitude",
       "url": "https://open.spotify.com/track/4mjZxP6wc7FKV3ylwblakq"
+    },
+    {
+      "album": {
+        "name": "Solitude",
+        "url": "https://open.spotify.com/album/22JuRoTLKYpEhMKSQrcGYL"
+      },
+      "artists": [
+        {
+          "name": "Spring Bingo",
+          "url": "https://open.spotify.com/artist/6nKx4Rzt8UvlMs3zEiwMif"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162000,
+      "name": "Solitude",
+      "url": "https://open.spotify.com/track/0LXNVfDHIKNbj6jvCJK224"
     },
     {
       "album": {
@@ -47200,7 +47254,7 @@
       ],
       "date_added": "2023-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 136941,
       "name": "Wistful Silhouettes",
       "url": "https://open.spotify.com/track/5Ltgq6XMTilOXhNiSQZrVT"

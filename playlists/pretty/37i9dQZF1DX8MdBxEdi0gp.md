@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8MdBxEdi0gp.md) - [plain]
 
 > Con el mismo sazón y amor que una sopita de fideo.
 
-[Spotify](https://open.spotify.com/user/spotify) - 180,420 likes - 150 songs - 8 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 180,423 likes - 150 songs - 8 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -154,8 +154,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8MdBxEdi0gp.md) - [plain]
 | 144 | [Dejenme Si Estoy Llorando](https://open.spotify.com/track/1AKVp391WhJwzhqVmhqosu) | [Nelson Ned](https://open.spotify.com/artist/1qBGWp46vgiATN7mfKJd3s) | [La Música Que Inspiró La Serie Original De Netflix, La Casa De Las Flores \(Creada Por Manolo Caro\)](https://open.spotify.com/album/5oXSUte6OU8D1FplG0QTkH) | 3:02 |
 | 145 | [Volveré](https://open.spotify.com/track/350kyj3PwTFlQMOpWzRd3O) | [Diego Verdaguer](https://open.spotify.com/artist/2UFqwY8A3PLcx8pAkg9g5P) | [Diego En Los 70](https://open.spotify.com/album/1ohlNZAwfRCOaMQxKsQDIb) | 4:02 |
 | 146 | [Por Si el Amor](https://open.spotify.com/track/6I8M7biJ2PouHIIOnQfK09) | [Nydia Caro](https://open.spotify.com/artist/7GP8u0rf1IMKqhaBvjOgzo) | [Lo Mejor De](https://open.spotify.com/album/3ZZ58IiyV1tioHIkvhYAlu) | 2:47 |
-| 147 | [Pobre gente de París](https://open.spotify.com/track/158scw1c7XqzLqnrrAQOtN) | [Juan García Medeles y su Orquesta](https://open.spotify.com/artist/0C439HfJvEeZQg74IGBksG) | [Grandes de la Musica Instrumental](https://open.spotify.com/album/2ZYPcXGFMkEnwcrTjxXgUP) | 2:32 |
-| 148 | [Yo,Tú y las Rosas](https://open.spotify.com/track/26bc0h5bngOkWEv5944ZEA) | [Regina Alcover](https://open.spotify.com/artist/4KLsvXkmpe7TOzwush9YLh) | [Serie de Colección de la Nueva Ola en el Perú](https://open.spotify.com/album/738VKlMASfWSgL7xVgOEcB) | 2:24 |
+| 147 | [Yo,Tú y las Rosas](https://open.spotify.com/track/26bc0h5bngOkWEv5944ZEA) | [Regina Alcover](https://open.spotify.com/artist/4KLsvXkmpe7TOzwush9YLh) | [Serie de Colección de la Nueva Ola en el Perú](https://open.spotify.com/album/738VKlMASfWSgL7xVgOEcB) | 2:24 |
+| 148 | [Pobre gente de París](https://open.spotify.com/track/158scw1c7XqzLqnrrAQOtN) | [Juan García Medeles y su Orquesta](https://open.spotify.com/artist/0C439HfJvEeZQg74IGBksG) | [Grandes de la Musica Instrumental](https://open.spotify.com/album/2ZYPcXGFMkEnwcrTjxXgUP) | 2:32 |
 | 149 | [Antes De Que Te Vayas](https://open.spotify.com/track/7DewwHhdPazof5cOYwrLQw) | [Grupo Yndio](https://open.spotify.com/artist/2ExqFhtOJ3rXrYJkBMqAxD) | [Lo Basico](https://open.spotify.com/album/4PvLHMuUveLw9A1FpGulDS) | 3:56 |
 | 150 | [Te Juro Que Te Amo](https://open.spotify.com/track/3slDIEuZJqMRq0P0UI8Ps9) | [Los Terricolas](https://open.spotify.com/artist/2nrSPPSfNesng85eRV4W4m) | [Llorarás](https://open.spotify.com/album/5YNFzMy6Y8GBjKli0KZbV7) | 4:01 |
 

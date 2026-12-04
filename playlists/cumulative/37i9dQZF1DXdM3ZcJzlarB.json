@@ -1862,7 +1862,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 478000,
       "name": "Cut Across the Axis",
       "url": "https://open.spotify.com/track/36P3tcnAfaapATSgiNQ71o"
@@ -2048,7 +2048,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 293000,
       "name": "Delfin.exe - Tom Tom Clubber Remix",
       "url": "https://open.spotify.com/track/7bOIdI2txra4FwouR81qAA"
@@ -3146,6 +3146,24 @@
       "duration_ms": 428823,
       "name": "Fluctuating Consciousness",
       "url": "https://open.spotify.com/track/1QU34oSGR7fkUk8zVTL5Pm"
+    },
+    {
+      "album": {
+        "name": "Forever Pimpin EP",
+        "url": "https://open.spotify.com/album/0L7i1wv5Gr7hOMHxQL3eUv"
+      },
+      "artists": [
+        {
+          "name": "Jay de Lys",
+          "url": "https://open.spotify.com/artist/6hr0SehcycxwgYfCgVy32M"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238604,
+      "name": "Forever Pimpin",
+      "url": "https://open.spotify.com/track/3h6Ht7BAzL1rjXZLIftpdv"
     },
     {
       "album": {
@@ -8336,6 +8354,28 @@
       "duration_ms": 220645,
       "name": "Trilogy",
       "url": "https://open.spotify.com/track/7gTLrT0LhImQ1Y83rAdhtv"
+    },
+    {
+      "album": {
+        "name": "TU MIRADA",
+        "url": "https://open.spotify.com/album/3rPJSItJ4wm7HL6F3aHN3n"
+      },
+      "artists": [
+        {
+          "name": "ANITA B QUEEN",
+          "url": "https://open.spotify.com/artist/2YcZup1n6AW4BxoikeUswf"
+        },
+        {
+          "name": "The Red Noise",
+          "url": "https://open.spotify.com/artist/16GROXdUWl1AUTaSbwM072"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220140,
+      "name": "TU MIRADA",
+      "url": "https://open.spotify.com/track/2uIMcLhS0WtYuMw1cf8UmI"
     },
     {
       "album": {

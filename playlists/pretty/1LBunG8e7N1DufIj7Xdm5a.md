@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 288 likes - 5,600 songs - 13 day 1 hr 15 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 288 likes - 5,601 songs - 13 day 1 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5608,5 +5608,6 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5598 | [Gimme Brains](https://open.spotify.com/track/0cakAafcP75ffXnF2PFsVa) | [Bratmobile](https://open.spotify.com/artist/3GTaO7e3uPaG0SJR7Hxy8L) | [Ladies, Women and Girls](https://open.spotify.com/album/29E1FezjXN4fitk4GE3eCq) | 2:16 |
 | 5599 | [Christmas at Mariah's](https://open.spotify.com/track/3jGersy1ZaGwueuf6m7l3j) | [DJAR3K](https://open.spotify.com/artist/5ALUe1gls6ACDZjlmpFRo8) | [Christmas free\. The message of peace to the world](https://open.spotify.com/album/6aLzUz56xxEcM0rZH1TrRg) | 2:32 |
 | 5600 | [Caught In The Fire](https://open.spotify.com/track/1wZTA7r6Vh9paSdQF1KNvg) | [Dance Commander](https://open.spotify.com/artist/6FV1UNy1YQ5dCZWgtv6LEl) | [Caught In The Fire](https://open.spotify.com/album/3ovBPaAaRZZHVZ1SSHP2t5) | 3:20 |
+| 5601 | [Betrayer](https://open.spotify.com/track/6W16hXY77kRPe3PKZ2eZkE) | [DJAR3K](https://open.spotify.com/artist/5ALUe1gls6ACDZjlmpFRo8) | [Betrayer](https://open.spotify.com/album/2Og3i4xp6eSGHCpEe20KSU) | 5:56 |
 
-Snapshot ID: `AAALNLg/U8MBDaYrq7ZHQrlUKDFfDqUp`
+Snapshot ID: `AAALNZ3kOnxlUn2IL/vspeERxcMXT1/4`

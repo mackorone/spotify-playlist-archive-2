@@ -5605,6 +5605,28 @@
     },
     {
       "album": {
+        "name": "Black Dress",
+        "url": "https://open.spotify.com/album/6w5Q2e8qwhYSdnlGdEHYyB"
+      },
+      "artists": [
+        {
+          "name": "Jay Critch",
+          "url": "https://open.spotify.com/artist/6Av6GMCOznZIlHuNcBWgf4"
+        },
+        {
+          "name": "Rich The Kid",
+          "url": "https://open.spotify.com/artist/1pPmIToKXyGdsCF6LmqLmI"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 115212,
+      "name": "Black Dress",
+      "url": "https://open.spotify.com/track/2GbmgmdjToKZcgIMOQosSC"
+    },
+    {
+      "album": {
         "name": "black enuff",
         "url": "https://open.spotify.com/album/6hm8EXSOCKbRxEypqsmag4"
       },
@@ -22114,7 +22136,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 140856,
       "name": "JUST THIS ONCE (feat. Loe Shimmy)",
       "url": "https://open.spotify.com/track/5rUgmVkRN3QamTCEEofX0o"
@@ -25725,6 +25747,24 @@
     },
     {
       "album": {
+        "name": "Matthew19",
+        "url": "https://open.spotify.com/album/1OfZtiBcsszb5o3kILSfvE"
+      },
+      "artists": [
+        {
+          "name": "MoRuf",
+          "url": "https://open.spotify.com/artist/4CDdX65xiVUgqF6VfoXXzz"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132519,
+      "name": "Matthew19",
+      "url": "https://open.spotify.com/track/1jbAVijH9IaZd8zAlNUCMT"
+    },
+    {
+      "album": {
         "name": "Max Julien",
         "url": "https://open.spotify.com/album/0pXT8h1meziQU01MyMA89Z"
       },
@@ -28436,7 +28476,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 208693,
       "name": "No Favors",
       "url": "https://open.spotify.com/track/0Fl9eh4cLZ27pRlUXTZgV8"
@@ -32483,6 +32523,24 @@
     },
     {
       "album": {
+        "name": "Pretty Girls",
+        "url": "https://open.spotify.com/album/5WmX11zQlhBct8fNVt3wtR"
+      },
+      "artists": [
+        {
+          "name": "PARNIA",
+          "url": "https://open.spotify.com/artist/2zPeKvX43A7BzFWoJcwlic"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182875,
+      "name": "Pretty Girls",
+      "url": "https://open.spotify.com/track/4YqpWN0VZg181Zr36vgNnp"
+    },
+    {
+      "album": {
         "name": "Pretty Girlz (with Fridayy, J.I the Prince of N.Y)",
         "url": "https://open.spotify.com/album/6iZnOGegu66eQzPSJuY6kf"
       },
@@ -34072,7 +34130,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 110813,
       "name": "Regal",
       "url": "https://open.spotify.com/track/5ji2fXHMkJusCrZRobIftq"
@@ -36884,7 +36942,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 195210,
       "name": "Shroom Clouds (feat. reggie & Jeremih)",
       "url": "https://open.spotify.com/track/3V1MhUIvoXig2YrrBg0gJH"
@@ -39191,6 +39249,24 @@
     },
     {
       "album": {
+        "name": "WHOVILLE: THE OTHER SIDE",
+        "url": "https://open.spotify.com/album/2FZ3s9UZUNzkIHFWCcfMed"
+      },
+      "artists": [
+        {
+          "name": "Surf7",
+          "url": "https://open.spotify.com/artist/1GqOAHeo3iMrmaisKTANNj"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 111593,
+      "name": "SUNSHINE",
+      "url": "https://open.spotify.com/track/2AqCR6YDU2IDQfYkBm51EJ"
+    },
+    {
+      "album": {
         "name": "Dirty Harry 2",
         "url": "https://open.spotify.com/album/5wdd3JdgKfEciDBDu2EMAn"
       },
@@ -39678,6 +39754,44 @@
       "duration_ms": 161337,
       "name": "T'D UP",
       "url": "https://open.spotify.com/track/7frUchhNJ2GHlINC5LbcNL"
+    },
+    {
+      "album": {
+        "name": "TAHITIAN TREAT (with Rome Streetz & Smoke DZA)",
+        "url": "https://open.spotify.com/album/0zQ7dZljYP5OwOhyg73kr3"
+      },
+      "artists": [
+        {
+          "name": "Meechy Darko",
+          "url": "https://open.spotify.com/artist/5QRlmTynCos8JyojtmgNq6"
+        },
+        {
+          "name": "Zombie Juice",
+          "url": "https://open.spotify.com/artist/3yAXW26fnch5fOTDL1vvJR"
+        },
+        {
+          "name": "2DEAD BOYZ",
+          "url": "https://open.spotify.com/artist/4JuXkitoXoAUH9cLRjVOre"
+        },
+        {
+          "name": "Flatbush Zombies",
+          "url": "https://open.spotify.com/artist/1dqGS5sT6PE2wEvP1gROZC"
+        },
+        {
+          "name": "Rome Streetz",
+          "url": "https://open.spotify.com/artist/7c0zOr4ffb5eteXrxWt7oB"
+        },
+        {
+          "name": "Smoke DZA",
+          "url": "https://open.spotify.com/artist/3kf0gOpxWtkyeMNJVDQPtd"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 261822,
+      "name": "TAHITIAN TREAT (with Rome Streetz & Smoke DZA)",
+      "url": "https://open.spotify.com/track/2EWYmlrnmWmG8IG9d7lex6"
     },
     {
       "album": {

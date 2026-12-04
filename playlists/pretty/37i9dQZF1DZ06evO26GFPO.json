@@ -1,37 +1,13 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 304303,
+  "num_followers": 304292,
   "original_name": "This Is LUDMILLA",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw4OAAAAAACi9xuj7z5JAoTE/BkovndL",
+  "snapshot_id": "aw9fgAAAAAB9hIevOZAPPxWnPoEmPZtS",
   "tracks": [
-    {
-      "added_at": null,
-      "album": {
-        "name": "Bi Festinha",
-        "url": "https://open.spotify.com/album/6ux1QRc7s8cSkHIdZdMoUN"
-      },
-      "artists": [
-        {
-          "name": "LUDMILLA",
-          "url": "https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi"
-        },
-        {
-          "name": "HITMAKER",
-          "url": "https://open.spotify.com/artist/0Otd1ReHJtVAzwAuRj09Zg"
-        },
-        {
-          "name": "Puterrier",
-          "url": "https://open.spotify.com/artist/0zbO4WWM2wJM3ulFmCbMwB"
-        }
-      ],
-      "duration_ms": 148288,
-      "name": "Bi Festinha",
-      "url": "https://open.spotify.com/track/4TODvJGQ6l1HmtpgyPrGbl"
-    },
     {
       "added_at": null,
       "album": {
@@ -103,6 +79,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "+18 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/18j7jK4Gi7DakkwjJSKl7T"
+      },
+      "artists": [
+        {
+          "name": "Murilo Huff",
+          "url": "https://open.spotify.com/artist/3hq7WoPJsrRP0KMSLhUgRz"
+        },
+        {
+          "name": "LUDMILLA",
+          "url": "https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi"
+        }
+      ],
+      "duration_ms": 162529,
+      "name": "+18 - Ao Vivo",
+      "url": "https://open.spotify.com/track/7ae4DZknJ5SOjnKGM95LTG"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Numanice Lud Session - Modo Avi\u00e3o / A Tua Voz / 700 Por Hora / Radar / A M\u00fasica Mais Triste do Ano (Ao vivo)",
         "url": "https://open.spotify.com/album/2HKlCAIctOxLg9KCvtX4Yu"
       },
@@ -139,26 +135,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "+18 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/18j7jK4Gi7DakkwjJSKl7T"
-      },
-      "artists": [
-        {
-          "name": "Murilo Huff",
-          "url": "https://open.spotify.com/artist/3hq7WoPJsrRP0KMSLhUgRz"
-        },
-        {
-          "name": "LUDMILLA",
-          "url": "https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi"
-        }
-      ],
-      "duration_ms": 162529,
-      "name": "+18 - Ao Vivo",
-      "url": "https://open.spotify.com/track/7ae4DZknJ5SOjnKGM95LTG"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Numanice #3 (Ao Vivo)",
         "url": "https://open.spotify.com/album/2uNEA9woVB0GKJuv4vA9Af"
       },
@@ -175,6 +151,30 @@
       "duration_ms": 194211,
       "name": "1% - Ao Vivo",
       "url": "https://open.spotify.com/track/6gu8xo31Bsg22KhwTLJsmJ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Bi Festinha",
+        "url": "https://open.spotify.com/album/6ux1QRc7s8cSkHIdZdMoUN"
+      },
+      "artists": [
+        {
+          "name": "LUDMILLA",
+          "url": "https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi"
+        },
+        {
+          "name": "HITMAKER",
+          "url": "https://open.spotify.com/artist/0Otd1ReHJtVAzwAuRj09Zg"
+        },
+        {
+          "name": "Puterrier",
+          "url": "https://open.spotify.com/artist/0zbO4WWM2wJM3ulFmCbMwB"
+        }
+      ],
+      "duration_ms": 148288,
+      "name": "Bi Festinha",
+      "url": "https://open.spotify.com/track/4TODvJGQ6l1HmtpgyPrGbl"
     },
     {
       "added_at": null,
@@ -263,26 +263,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Saudade da Gente (Ao Vivo na Resenha Pagode e Chinelo)",
-        "url": "https://open.spotify.com/album/39IY5gyzMAY6N8ufNZKP93"
-      },
-      "artists": [
-        {
-          "name": "Grupo BalacoBaco",
-          "url": "https://open.spotify.com/artist/3rPWjTxht8F3lTQpEUn8gJ"
-        },
-        {
-          "name": "LUDMILLA",
-          "url": "https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi"
-        }
-      ],
-      "duration_ms": 167256,
-      "name": "Saudade da Gente (Ao Vivo na Resenha Pagode e Chinelo)",
-      "url": "https://open.spotify.com/track/0SzZVQw0tEazwNko6bdKwS"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Sorriso Eu Gosto No Pagode - Lado B (Ao Vivo)",
         "url": "https://open.spotify.com/album/54RttVJOjVBXLcfd45boul"
       },
@@ -303,6 +283,26 @@
       "duration_ms": 206105,
       "name": "Meu Plano - Ao Vivo",
       "url": "https://open.spotify.com/track/6vpSFcL1L7rEGsrGOOhkA9"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Saudade da Gente (Ao Vivo na Resenha Pagode e Chinelo)",
+        "url": "https://open.spotify.com/album/39IY5gyzMAY6N8ufNZKP93"
+      },
+      "artists": [
+        {
+          "name": "Grupo BalacoBaco",
+          "url": "https://open.spotify.com/artist/3rPWjTxht8F3lTQpEUn8gJ"
+        },
+        {
+          "name": "LUDMILLA",
+          "url": "https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi"
+        }
+      ],
+      "duration_ms": 167256,
+      "name": "Saudade da Gente (Ao Vivo na Resenha Pagode e Chinelo)",
+      "url": "https://open.spotify.com/track/0SzZVQw0tEazwNko6bdKwS"
     },
     {
       "added_at": null,
@@ -967,18 +967,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Fragmentos",
-        "url": "https://open.spotify.com/album/1DWhHgH2ra49Hr6Lml6WJb"
+        "name": "Numanice #2 (Ao Vivo) - Deluxe",
+        "url": "https://open.spotify.com/album/6iCqu8WWngOqpEGxGthyvv"
       },
       "artists": [
         {
           "name": "LUDMILLA",
           "url": "https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi"
+        },
+        {
+          "name": "Alcione",
+          "url": "https://open.spotify.com/artist/0hPar6ePAELiu9rYMdvMEo"
         }
       ],
-      "duration_ms": 165249,
-      "name": "Whiskey Com \u00c1gua de Choro",
-      "url": "https://open.spotify.com/track/3EX5wGiv3N2iAwvpgk4d9E"
+      "duration_ms": 301682,
+      "name": "Faz uma Loucura por mim / Voc\u00ea me vira a cabe\u00e7a - Ao Vivo",
+      "url": "https://open.spotify.com/track/2hy9PyCleGC4HRe5MsPwfF"
     },
     {
       "added_at": null,
@@ -1015,8 +1019,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Numanice (Ao vivo)",
-        "url": "https://open.spotify.com/album/5u9JxohIzAYCPE53Ev4uiN"
+        "name": "Fragmentos",
+        "url": "https://open.spotify.com/album/1DWhHgH2ra49Hr6Lml6WJb"
       },
       "artists": [
         {
@@ -1024,9 +1028,9 @@
           "url": "https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi"
         }
       ],
-      "duration_ms": 160455,
-      "name": "Um P\u00f4r do Sol na Praia - Ao vivo",
-      "url": "https://open.spotify.com/track/7M1YydD0jJ9teSC62fhfY9"
+      "duration_ms": 165249,
+      "name": "Whiskey Com \u00c1gua de Choro",
+      "url": "https://open.spotify.com/track/3EX5wGiv3N2iAwvpgk4d9E"
     }
   ],
   "unique_name": "This Is LUDMILLA",

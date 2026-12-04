@@ -1449,6 +1449,28 @@
     },
     {
       "album": {
+        "name": "Behemoth! (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/6T8pvVcwmkguMHYOM1Prxx"
+      },
+      "artists": [
+        {
+          "name": "The Behemoth! Collective",
+          "url": "https://open.spotify.com/artist/6HTXMXDCWGCb67hXXdRyFb"
+        },
+        {
+          "name": "Emily Bear",
+          "url": "https://open.spotify.com/artist/0K1ilFOGrYhSKNZaDCYRvk"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 112306,
+      "name": "Season of Glass - Dallas Waltz",
+      "url": "https://open.spotify.com/track/1Vaj5RdX8mJa8nYr8eJdGZ"
+    },
+    {
+      "album": {
         "name": "SPARKLES",
         "url": "https://open.spotify.com/album/0XR2sP6y7KWHfZGo2JPyCq"
       },

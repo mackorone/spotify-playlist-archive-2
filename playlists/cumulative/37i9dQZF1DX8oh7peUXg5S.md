@@ -2,9 +2,9 @@
 
 ### [Cantautores](https://open.spotify.com/playlist/37i9dQZF1DX8oh7peUXg5S)
 
-> El don de cantar y componer, una playlist llena de talento\. Foto: Javier Álvarez y Pedro Guerra.
+> El don de cantar y componer, una playlist llena de talento\. Foto: Joaquín Sabina.
 
-476 songs - 1 day 6 hr 4 min
+476 songs - 1 day 6 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -182,7 +182,7 @@
 | [Helicrisum](https://open.spotify.com/track/2u7ZGeYkCjZDQ5wNR3ivKM) | [Kiko Veneno](https://open.spotify.com/artist/5TDssiSO1YPd3BINGZx3XP) | [Helicrisum](https://open.spotify.com/album/4jrnCscEUsX2iDWEoBhTDw) | 3:54 | 2026-08-06 | 2026-09-18 |
 | [Historia compartida](https://open.spotify.com/track/6zTENE7A75dlTnjvi0VMKu) | [GUADA](https://open.spotify.com/artist/7DQKTS3zA63QhllsHFT2UN), [Ismael Serrano](https://open.spotify.com/artist/4eyF2eDCunzeFykH90Ej34) | [Historia compartida](https://open.spotify.com/album/2JsSP393r9H1oluJ5otK6V) | 4:34 | 2024-10-03 | 2026-02-28 |
 | [Honrar la Vida](https://open.spotify.com/track/5qAYAoahHsmbH8l1BhIoQ6) | [Sole Gimenez](https://open.spotify.com/artist/56FObtReljLqgs2bgQ0kZS), [Rozalén](https://open.spotify.com/artist/5soMpG6E6oApEiCZgrWeVz) | [Honrar la Vida](https://open.spotify.com/album/4cLGB4NfJG9nll9zTPPSb4) | 3:49 | 2022-06-09 | 2022-07-29 |
-| [Houdini](https://open.spotify.com/track/6Ut2FWXQIhiYS5U9q2S20P) | [Pedro Guerra](https://open.spotify.com/artist/2GrNjfw23jqL1NTopPlc6c), [javier álvarez](https://open.spotify.com/artist/7npPHFVavArmlInnza5R5n) | [Aunque Ya No Soy Dos](https://open.spotify.com/album/7h1YkJn5YqglJeRGvy9HOa) | 2:23 | 2026-12-03 |  |
+| [Houdini](https://open.spotify.com/track/6Ut2FWXQIhiYS5U9q2S20P) | [Pedro Guerra](https://open.spotify.com/artist/2GrNjfw23jqL1NTopPlc6c), [javier álvarez](https://open.spotify.com/artist/7npPHFVavArmlInnza5R5n) | [Aunque Ya No Soy Dos](https://open.spotify.com/album/7h1YkJn5YqglJeRGvy9HOa) | 2:23 | 2026-12-03 | 2026-12-04 |
 | [Hoy Ten Miedo De Mi](https://open.spotify.com/track/4gXv9Rw5aLPkgzdhKFBCir) | [Fernando Delgadillo](https://open.spotify.com/artist/3dzMXO1RxEyQnFemhMIvnc) | [Con Cierto Aire a Ti](https://open.spotify.com/album/3sE2cw64lJ7L5jqbBkDcBA) | 2:58 | 2022-08-11 |  |
 | [Huapango](https://open.spotify.com/track/7Kwq0t6Tmg9eZYG0GAlT3R) | [Pedro Pastor](https://open.spotify.com/artist/12L0n6FPcTKBtKvWcFEbmP), [El Kanka](https://open.spotify.com/artist/4Byu6VBhuMYzcoIUrIyLuL) | [Huapango](https://open.spotify.com/album/6Fh0a12aVxYBRRSQ39a4os) | 3:44 | 2025-09-11 | 2025-10-19 |
 | [Humo](https://open.spotify.com/track/64b4H2swBOouj8J0AZ4buE) | [Jarabe De Palo](https://open.spotify.com/artist/5B6H1Dq77AV1LZWrbNsuH5) | [50 Palos](https://open.spotify.com/album/0U70gjCcYSvuBtgRbHAXnB) | 3:05 | 2022-06-09 |  |
@@ -327,7 +327,7 @@
 | [Para Vivir](https://open.spotify.com/track/6uny5S3nEA9ZYVsXRftnaL) | [El Kanka](https://open.spotify.com/artist/4Byu6VBhuMYzcoIUrIyLuL), [Silvana Estrada](https://open.spotify.com/artist/72VywtXEoONiBLNu3ibGI7) | [Para Vivir](https://open.spotify.com/album/1VgH6rT91PMeArFHCQEjoI) | 3:41 | 2022-10-20 | 2022-11-11 |
 | [Paraules D'Amor](https://open.spotify.com/track/2uW0L7iEX9DZReb6iucOnD) | [Ismael Serrano](https://open.spotify.com/artist/4eyF2eDCunzeFykH90Ej34), [Maria Pascual](https://open.spotify.com/artist/3AIvKx542oZzRrAWimbm3H) | [Paraules D'Amor](https://open.spotify.com/album/4G1MiF9hMkizqjvtvBvzvR) | 3:23 | 2025-11-06 | 2025-12-05 |
 | [PARAUL·LES D'AMOR](https://open.spotify.com/track/5a1Z8buhrysaqn6MYCFW4T) | [Al·lèrgiques al pol·len](https://open.spotify.com/artist/0M6k9ahckv10ACmoT6IIbS), [Ven'nus](https://open.spotify.com/artist/37sDYqqodoEv0XbJxCSLSK), [Joan Manuel Serrat](https://open.spotify.com/artist/1t7t8q4zoYHp22JLIx3FM7) | [AL·LARMA](https://open.spotify.com/album/48iK0OQ3J1CeYAJ5Z8o369) | 3:48 | 2024-12-19 | 2025-01-10 |
-| [Pasaba por Aqui](https://open.spotify.com/track/6XhZIUzlCGABARgSgZby2v) | [Luis Eduardo Aute](https://open.spotify.com/artist/67h1eGw2OFs89l8EnaOdoS) | [Auterretratos](https://open.spotify.com/album/6D0h0IHPCoZag4aphOG7Mv) | 2:52 | 2023-02-16 | 2026-12-03 |
+| [Pasaba por Aqui](https://open.spotify.com/track/6XhZIUzlCGABARgSgZby2v) | [Luis Eduardo Aute](https://open.spotify.com/artist/67h1eGw2OFs89l8EnaOdoS) | [Auterretratos](https://open.spotify.com/album/6D0h0IHPCoZag4aphOG7Mv) | 2:52 | 2023-02-16 |  |
 | [Pastores](https://open.spotify.com/track/60ks4Mzs16IM7mlbtB7y8H) | [Sílvia Pérez Cruz](https://open.spotify.com/artist/7qJXYbBDibZ1Zixi89aUnw) | [Pastores](https://open.spotify.com/album/4OFeXqdVRgjOkOFd6rGHYQ) | 2:21 | 2024-09-23 | 2024-10-20 |
 | [Peces de Ciudad \(feat\. Pablo López\)](https://open.spotify.com/track/7sLYuvEf4lqz6zSnjYBkkP) | [Pablo Alborán](https://open.spotify.com/artist/5M9Bb4adKAgrOFOhc05Y50), [Pablo López](https://open.spotify.com/artist/4uyqaioPEdClDxU6zvYlAZ) | [Peces de Ciudad \(feat\. Pablo López\)](https://open.spotify.com/album/1z62EMbonbN8m5fjpzT9cn) | 6:30 | 2022-06-09 |  |
 | [Pelea](https://open.spotify.com/track/6QR5lxnnoHQYp2mzPaQLoA) | [Zenet](https://open.spotify.com/artist/2s7td67DdtSXTx2TGzs01i) | [Pelea](https://open.spotify.com/album/4qdxRH2Bky1scYkme2xAY9) | 4:21 | 2024-03-21 | 2024-05-10 |
@@ -401,6 +401,7 @@
 | [Slowly](https://open.spotify.com/track/2ZZvtilGKmGDAdz9IU1EG2) | [Luis Eduardo Aute](https://open.spotify.com/artist/67h1eGw2OFs89l8EnaOdoS) | [Auterretratos](https://open.spotify.com/album/6D0h0IHPCoZag4aphOG7Mv) | 5:39 | 2022-06-09 |  |
 | [So Payaso](https://open.spotify.com/track/3je2COsiyhHwCVhrqV6rxq) | [Ismael Serrano](https://open.spotify.com/artist/4eyF2eDCunzeFykH90Ej34) | [So Payaso](https://open.spotify.com/album/16xGuRtquTcKECMhV4vLn8) | 3:00 | 2025-12-04 | 2026-02-06 |
 | [Sobre el Cielo de Madrid](https://open.spotify.com/track/59sjVDV7jSoxCShewMFie5) | [Escala Dubai](https://open.spotify.com/artist/6NXj64PHNSbLeHThZeVK5H), [Carlos Chaouen](https://open.spotify.com/artist/3Xp6HhLVX7bivkjhrAkVUt) | [Sobre el Cielo de Madrid](https://open.spotify.com/album/0Ksp4AXPyQOzIfjlAeotrE) | 3:36 | 2026-11-19 | 2026-12-03 |
+| [Sol en la piel](https://open.spotify.com/track/1oRdObZKB1L2G5mlliIxdk) | [IZARO](https://open.spotify.com/artist/2brDaxeIxhXevIcKDrGMAb) | [ARKITEKTURA](https://open.spotify.com/album/5S8Z2vDYWQxlNwokhs5VKR) | 3:06 | 2026-12-03 |  |
 | [Soldadito marinero](https://open.spotify.com/track/0eVborSuxUeSg0meWYd9dZ) | [Fito y Fitipaldis](https://open.spotify.com/artist/1tZ99AnqyjgrmPwLfGU5eo) | [Lo mas lejos a tu lado](https://open.spotify.com/album/5ARI6MI0J9CnAqT9vfhd4n) | 4:14 | 2022-06-09 |  |
 | [Solo le Pido a Dios](https://open.spotify.com/track/5zXJVUTFMZlwZ3BKC9FBSC) | [Mercedes Sosa](https://open.spotify.com/artist/2HvyR5FsU37QMqVzIbGwl7), [León Gieco](https://open.spotify.com/artist/5yoimVE1rbc3kAx4uwr7eq) | [La Negra \- The Definitive Collection](https://open.spotify.com/album/0a46V30Rb49IYla0NQQaqe) | 4:39 | 2022-06-09 |  |
 | [Solo Otra Vez \- Alone Again](https://open.spotify.com/track/2Oeu9Qz2fRSgtKohOvGgEP) | [Vicentico](https://open.spotify.com/artist/25THA9HUHoxpCT4LBp7UsZ) | [Último Acto](https://open.spotify.com/album/3ZwIwLuB8YNlhwV2xuGWbt) | 3:26 | 2022-06-09 |  |
@@ -437,7 +438,6 @@
 | [Todo ocurrió de pie](https://open.spotify.com/track/63l8okgvybzixVYIhcLcig) | [Coque Malla](https://open.spotify.com/artist/2VR9eUwDCe6jccal0ZQ5FV) | [Todo ocurrió de pie](https://open.spotify.com/album/7yOAs2VelstGs5Fr8Xd9s8) | 4:39 | 2024-02-15 | 2024-03-01 |
 | [Todo se transforma](https://open.spotify.com/track/4YEU9N2XAE0DfUwxWI5ijA) | [Jorge Drexler](https://open.spotify.com/artist/4ssUf5gLb1GBLxi1BhPrVt) | [Eco](https://open.spotify.com/album/5iy3qKctiZAsvb2ORx8vR7) | 3:37 | 2022-06-09 | 2026-06-19 |
 | [Todo te parece normal](https://open.spotify.com/track/1jQ695vF4J7RQz9vHhHj80) | [GUADA](https://open.spotify.com/artist/7DQKTS3zA63QhllsHFT2UN) | [Todo te parece normal](https://open.spotify.com/album/6w60jUW5MJdacklytIan1H) | 4:56 | 2025-01-30 | 2025-04-18 |
-| [Track 12](https://open.spotify.com/track/1oRdObZKB1L2G5mlliIxdk) | [IZARO](https://open.spotify.com/artist/2brDaxeIxhXevIcKDrGMAb) | [ARKITEKTURA](https://open.spotify.com/album/5S8Z2vDYWQxlNwokhs5VKR) | 0:00 | 2026-12-03 |  |
 | [Tristeza de amor](https://open.spotify.com/track/4wCFuKKGHErY1mZIZEPaw9) | [Hilario Camacho](https://open.spotify.com/artist/1cOxGAaoIcFJlo7WiuKciZ) | [Final de viaje](https://open.spotify.com/album/5mFm9r7wr4YFDs7w8L9fpc) | 3:48 | 2022-06-09 | 2022-07-21 |
 | [Tu olor](https://open.spotify.com/track/7vpcTFTROeeEcmx7Op7SiI) | [Albert Pla](https://open.spotify.com/artist/0oIls1SE66gDuk4BZObFaN), [Rodrigo Cuevas](https://open.spotify.com/artist/1d3CepUS2V6F3cP9YWNfUO) | [Tu olor](https://open.spotify.com/album/6GlUJy9kF1EJMcGdYxVVxk) | 3:14 | 2026-12-03 |  |
 | [Tócame](https://open.spotify.com/track/2TDPkO4JsdkMeAsCLIQwY2) | [La Otra](https://open.spotify.com/artist/5mHe4QndQw0Jc5dFYn1Qe7), [Guillem Roma](https://open.spotify.com/artist/6JOlZGgTWBmJESRlaPBhro) | [Vuelve](https://open.spotify.com/album/3QfGs7DDFiZo4bv5HELUaD) | 3:32 | 2024-03-21 | 2024-05-23 |

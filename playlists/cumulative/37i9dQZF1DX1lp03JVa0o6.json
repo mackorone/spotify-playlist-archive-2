@@ -10196,7 +10196,7 @@
       ],
       "date_added": "2026-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 185454,
       "name": "HYPE",
       "url": "https://open.spotify.com/track/6k7QsqmyWc9Y2G2VXB6fTw"
@@ -13554,6 +13554,28 @@
       "duration_ms": 159130,
       "name": "Mickey",
       "url": "https://open.spotify.com/track/1xQNzLluHdgoJKElrPAMqm"
+    },
+    {
+      "album": {
+        "name": "Midnight Drill",
+        "url": "https://open.spotify.com/album/5e4z3RkVZoSYKqglYpEhQD"
+      },
+      "artists": [
+        {
+          "name": "The Martinez Brothers",
+          "url": "https://open.spotify.com/artist/7B1LLuCQk13H4Mb6CFBftU"
+        },
+        {
+          "name": "Baby Keem",
+          "url": "https://open.spotify.com/artist/5SXuuuRpukkTvsLuUknva1"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258358,
+      "name": "Midnight Drill",
+      "url": "https://open.spotify.com/track/0HIEQLL20vklSusGgzw4nL"
     },
     {
       "album": {
@@ -19453,6 +19475,28 @@
     },
     {
       "album": {
+        "name": "AHHCade (Deluxe)",
+        "url": "https://open.spotify.com/album/4tHqU9WNHwD0eYCupMVbx9"
+      },
+      "artists": [
+        {
+          "name": "PNAU",
+          "url": "https://open.spotify.com/artist/6n28c9qs9hNGriNa72b26u"
+        },
+        {
+          "name": "LATASH\u00c1",
+          "url": "https://open.spotify.com/artist/2lW1SPnxy7JqGV84TcSINi"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194168,
+      "name": "So Alive",
+      "url": "https://open.spotify.com/track/5YjHN8CF0FFjBTrMJ3okj9"
+    },
+    {
+      "album": {
         "name": "3AM (LA LA LA)",
         "url": "https://open.spotify.com/album/4kye7T51OG0GxK30q8NkxH"
       },
@@ -22331,24 +22375,6 @@
     },
     {
       "album": {
-        "name": "AHHCade (Deluxe)",
-        "url": "https://open.spotify.com/album/4tHqU9WNHwD0eYCupMVbx9"
-      },
-      "artists": [
-        {
-          "name": "PNAU",
-          "url": "https://open.spotify.com/artist/6n28c9qs9hNGriNa72b26u"
-        }
-      ],
-      "date_added": "2026-12-03",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 12",
-      "url": "https://open.spotify.com/track/5YjHN8CF0FFjBTrMJ3okj9"
-    },
-    {
-      "album": {
         "name": "Trigger Finger",
         "url": "https://open.spotify.com/album/0TbP7nFBGhpPmL60tL7HBH"
       },
@@ -22840,6 +22866,24 @@
       "duration_ms": 134170,
       "name": "Vibrate",
       "url": "https://open.spotify.com/track/7wSyLZthdqBgxVRHOLPSSo"
+    },
+    {
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187906,
+      "name": "VOGUE",
+      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
     },
     {
       "album": {

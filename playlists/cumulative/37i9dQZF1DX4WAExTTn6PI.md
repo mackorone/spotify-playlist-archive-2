@@ -4,7 +4,7 @@
 
 > Rising voices, enduring roots\. Cover: Kenny Sharp
 
-502 songs - 1 day 6 hr 23 min
+503 songs - 1 day 6 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -108,7 +108,7 @@
 | [Dreamer](https://open.spotify.com/track/3ao3WYYhnCFzds3Iz23lrP) | [Jack Barksdale](https://open.spotify.com/artist/0Xr86XoAGFGXZTAFjr3EMt) | [Dreamer](https://open.spotify.com/album/5YO19y0xmwn6XYKh64Nc1x) | 3:50 | 2023-03-24 | 2025-11-08 |
 | [Dreamer Dreamer](https://open.spotify.com/track/0VciKkrBcrbkuvckK315DI) | [Julianna Zachariou](https://open.spotify.com/artist/3MKLoCXEXufW2ldiQtUokO) | [Dreamer Dreamer](https://open.spotify.com/album/3R0XB9WrGBYfxNM2MZZEjl) | 2:26 | 2026-01-09 | 2026-07-18 |
 | [Drive Like I Never Been Hurt](https://open.spotify.com/track/5iapMnzWFfdwEM7h3iPIZm) | [Deloyd Elze](https://open.spotify.com/artist/74ERN7iYMRTDYfWz2BspQo) | [Nellene \(Extended\)](https://open.spotify.com/album/4FQFPdKVFFBkRk1PySInOq) | 4:16 | 2026-08-07 |  |
-| [E\-350](https://open.spotify.com/track/1WNpKT5QYALA3YhzXlPxpI) | [Susto](https://open.spotify.com/artist/7foyQbi7GKriLiv1GPVEwt), [Susto Stringband](https://open.spotify.com/artist/1nRwDuf4z8nUSvRhAsUf4d), [Joshua Hedley](https://open.spotify.com/artist/6OJg4GNkAEtu0cfDVRbnjh) | [E\-350](https://open.spotify.com/album/0xfHOLl0LPD96FsxZLWzCl) | 2:58 | 2026-05-08 |  |
+| [E\-350](https://open.spotify.com/track/1WNpKT5QYALA3YhzXlPxpI) | [Susto](https://open.spotify.com/artist/7foyQbi7GKriLiv1GPVEwt), [Susto Stringband](https://open.spotify.com/artist/1nRwDuf4z8nUSvRhAsUf4d), [Joshua Hedley](https://open.spotify.com/artist/6OJg4GNkAEtu0cfDVRbnjh) | [E\-350](https://open.spotify.com/album/0xfHOLl0LPD96FsxZLWzCl) | 2:58 | 2026-05-08 | 2026-12-04 |
 | [Early Morning Rising](https://open.spotify.com/track/5RAumrYJ1PTAbrHVemrgWv) | [Kassi Valazza](https://open.spotify.com/artist/4qIi20XYGNXcVvCzBZFumH) | [Early Morning Rising](https://open.spotify.com/album/37jSSdk11uBf4rRVcJ6IIt) | 4:49 | 2023-01-13 | 2025-10-18 |
 | [Easy On You](https://open.spotify.com/track/3Gr1lC83cKYlKSpbf52YGG) | [Lola Kirke](https://open.spotify.com/artist/1g5bYOQ7ZHGbn0tuUHxSgE) | [Trailblazer](https://open.spotify.com/album/7mHwbl4LkxtFRU6WksoHxb) | 3:44 | 2025-03-21 | 2026-01-24 |
 | [Eden and Her Borderlands](https://open.spotify.com/track/4bkQi6kVXsm2tbIJruVfDz) | [Anya Hinkle](https://open.spotify.com/artist/6g2FWv22yEWMqEiaEv5CNc) | [Eden and Her Borderlands](https://open.spotify.com/album/0HDAngkED519CKHJGdjTCR) | 5:17 | 2022-01-28 | 2023-06-17 |
@@ -438,6 +438,7 @@
 | [The Ones](https://open.spotify.com/track/5MMgIJBWZt8gpfDlx47Y87) | [The Autumn Defense](https://open.spotify.com/artist/71I7zoXe7aIZvzN19S1gIo) | [The Ones](https://open.spotify.com/album/5owlTY9RcBaEnPJBmtGVLU) | 6:07 | 2025-10-10 | 2026-06-06 |
 | [The Ridge](https://open.spotify.com/track/6KKD2JNwUK7tAh2pCTcr1j) | [Jobi Riccio](https://open.spotify.com/artist/0iBeDti8V9DLGVPA2xHMeO) | [The Ridge](https://open.spotify.com/album/097jShaJ3ieb9co95tFAoX) | 3:50 | 2025-12-12 | 2026-02-28 |
 | [The Show](https://open.spotify.com/track/0jnw9Xz16uRCKFubrbEVQS) | [Jess Woodland](https://open.spotify.com/artist/20IXA7HkfD8CccYusWwEsq) | [High Road](https://open.spotify.com/album/0RCAxG8f8jZUIlwaRDqbI7) | 4:00 | 2025-12-12 | 2026-07-18 |
+| [The Simple Things](https://open.spotify.com/track/186S5xhYcdZgtmDfIySw74) | [Denitia](https://open.spotify.com/artist/6Dfjb3S1itIcLl2toYSiRp) | [The Simple Things](https://open.spotify.com/album/5TxJfP7LPNMFweRi4sRGrq) | 2:55 | 2026-12-04 |  |
 | [The Storm](https://open.spotify.com/track/4bUtK3pb9bSQ4b3PkDpACx) | [Dori Freeman](https://open.spotify.com/artist/4GCMwhffO4BBQZp2eoOapt) | [Ten Thousand Roses](https://open.spotify.com/album/1IR5XtRzYQd7U2WFXkZc45) | 3:07 | 2022-01-28 | 2024-12-18 |
 | [The Walking Song](https://open.spotify.com/track/6u2abfGSaWeWOZgBWb3ZT6) | [The Foreign Landers](https://open.spotify.com/artist/2sVahQ0cbVn83ccFg0klQv) | [The Walking Song](https://open.spotify.com/album/5sPzi6msAiYJThiuSD7cCH) | 3:43 | 2025-12-12 | 2026-02-28 |
 | [The Way I Oughta Go](https://open.spotify.com/track/05Cag2o2f2h3R3WGyArxUV) | [Bella White](https://open.spotify.com/artist/7Bk7ojRJfkv48w69JNF66V) | [Rhododendron](https://open.spotify.com/album/1aY75uq0ccpS9E9SzgVbHP) | 4:10 | 2023-01-13 | 2025-12-13 |

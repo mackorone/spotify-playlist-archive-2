@@ -2103,6 +2103,24 @@
     },
     {
       "album": {
+        "name": "Auburn",
+        "url": "https://open.spotify.com/album/23ZJuQDHG8oP7X6L9tQdGO"
+      },
+      "artists": [
+        {
+          "name": "Juli\u00e0n",
+          "url": "https://open.spotify.com/artist/2SJLGPoAJhy9Id6N8oAftk"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141176,
+      "name": "Auburn",
+      "url": "https://open.spotify.com/track/0WCvhfP7tMdwoHRjMt2H8v"
+    },
+    {
+      "album": {
         "name": "Growing Up, Vol. 1",
         "url": "https://open.spotify.com/album/1qxLJGTmKJZVXzqKwLdzxD"
       },
@@ -5752,6 +5770,28 @@
       "duration_ms": 111818,
       "name": "Coffee Visit",
       "url": "https://open.spotify.com/track/27ms1wvWsuFCwUUEPtmmna"
+    },
+    {
+      "album": {
+        "name": "Cold",
+        "url": "https://open.spotify.com/album/1LazMhPaHmswKlyam2Qltq"
+      },
+      "artists": [
+        {
+          "name": "Jackcem",
+          "url": "https://open.spotify.com/artist/175eRj1lYZUTPJe7Fnvsc8"
+        },
+        {
+          "name": "Sundaze",
+          "url": "https://open.spotify.com/artist/2YxIkLC16Y21afaSqjP9b0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123157,
+      "name": "Cold",
+      "url": "https://open.spotify.com/track/7JuBNHgxVPZJrKjm5YLNuc"
     },
     {
       "album": {
@@ -16979,6 +17019,24 @@
     },
     {
       "album": {
+        "name": "Long Flights",
+        "url": "https://open.spotify.com/album/0agsfIPRJMUBY02TBlXgr8"
+      },
+      "artists": [
+        {
+          "name": "so.tired",
+          "url": "https://open.spotify.com/artist/4ordIijwezMyR8fJkOaVNy"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159545,
+      "name": "Long Flights",
+      "url": "https://open.spotify.com/track/6RFulPLqct0PkGfcsCJpuT"
+    },
+    {
+      "album": {
         "name": "The Moon and the Mind",
         "url": "https://open.spotify.com/album/6EzlIIHKHZtnpdiTmDLZ9X"
       },
@@ -19680,7 +19738,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 109870,
       "name": "morning shadow",
       "url": "https://open.spotify.com/track/7bFa6ac5xEIhXKvZTKRaWF"
@@ -20881,6 +20939,28 @@
     },
     {
       "album": {
+        "name": "Nocturnal",
+        "url": "https://open.spotify.com/album/0XjJXhzyVWLkLa81bZHGEf"
+      },
+      "artists": [
+        {
+          "name": "Ptr.",
+          "url": "https://open.spotify.com/artist/6NjVgE12RKrH5MjW9Tgd0o"
+        },
+        {
+          "name": "Hazue",
+          "url": "https://open.spotify.com/artist/3YnVojTjzOoV0xMr7Am0EU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 98000,
+      "name": "Nocturnal",
+      "url": "https://open.spotify.com/track/10vGfBlHWVEsajP8CqdV0O"
+    },
+    {
+      "album": {
         "name": "Animal Kingdom: Ash",
         "url": "https://open.spotify.com/album/6WDA1oq2x6WHGVsywhDAnP"
       },
@@ -21082,7 +21162,7 @@
       ],
       "date_added": "2026-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 120468,
       "name": "Nostalgia",
       "url": "https://open.spotify.com/track/38OAWFc0Rhc8zLryBOtmOz"
@@ -27726,7 +27806,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 106000,
       "name": "So Long Sailor",
       "url": "https://open.spotify.com/track/4KMylpRkwex03DV3ov0UvP"
@@ -33482,7 +33562,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 127228,
       "name": "Venice",
       "url": "https://open.spotify.com/track/60Ct4E9BoMSG7KWAFwQ6TP"

@@ -862,7 +862,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 208735,
       "name": "autumn",
       "url": "https://open.spotify.com/track/5nQUv2ikT1ZomcjTOt4DzB"
@@ -7267,6 +7267,24 @@
     },
     {
       "album": {
+        "name": "Punish II",
+        "url": "https://open.spotify.com/album/1WgtwZ7ImVXSVa5F7fo8es"
+      },
+      "artists": [
+        {
+          "name": "Ethel Cain",
+          "url": "https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 515368,
+      "name": "Punish II",
+      "url": "https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42"
+    },
+    {
+      "album": {
         "name": "Puro",
         "url": "https://open.spotify.com/album/7LRVYzAIgLOvrDvezhVd6r"
       },
@@ -7954,7 +7972,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 200399,
       "name": "Silver Springs - Spotify Singles",
       "url": "https://open.spotify.com/track/171L1i9B8JSR234FJbKDPi"
@@ -9368,7 +9386,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 193177,
       "name": "tired",
       "url": "https://open.spotify.com/track/6Su2NSVqxgb8MPn9nj7YBg"

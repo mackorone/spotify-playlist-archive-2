@@ -138,4 +138,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFFhg9UVfjzNc.md) - [plain]
 | 128 | [Preço de Sangue \- Playback](https://open.spotify.com/track/0tH8h6NxKrOtZp1XXyqYCH) | [BRAVE](https://open.spotify.com/artist/0HEKgwjfWOG03c4KMBMa3h), [Salmistas](https://open.spotify.com/artist/1IrtF2Mnk8i4OJY2zgdZiq) | [Preço de Sangue \(Playback\)](https://open.spotify.com/album/14QhQbzxFC2Dp0zOpDJWjx) | 10:05 |
 | 129 | [Primeiro Natal + Deus Emanuel](https://open.spotify.com/track/1XGR4wrmM8ZOfu55X3mtUL) | [Adoração Central](https://open.spotify.com/artist/3eAdvab03DC4n3jZ18HYP4), [Igor Zolla](https://open.spotify.com/artist/6ZdLo0RUhtq8nTOZwj7QPX) | [O Natal de Verdade](https://open.spotify.com/album/0ExDUtT2k0ZglDNgCIgZHJ) | 4:40 |
 
-Snapshot ID: `AcjVfgAAAABF4eadfG+Khka4T58e4slW`
+Snapshot ID: `AcjYigAAAADSCX9yOKX1FpWamkzSPTVx`

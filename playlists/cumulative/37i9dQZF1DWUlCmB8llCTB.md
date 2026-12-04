@@ -2,9 +2,9 @@
 
 ### [Perreo City](https://open.spotify.com/playlist/37i9dQZF1DWUlCmB8llCTB)
 
-> Perreando toda la noche con Ryan Castro.
+> Perreando toda la noche con Kidd Voodoo y Maluma.
 
-1,147 songs - 2 day 12 hr 43 min
+1,149 songs - 2 day 12 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -58,6 +58,7 @@
 | [ALMAS GEMELAS](https://open.spotify.com/track/2KcNrONbZ0hvBPjvrDO2tx) | [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W) | [ALMAS GEMELAS](https://open.spotify.com/album/3DcHy54Up1gEXKXbsv8xeT) | 3:55 | 2021-12-24 | 2022-03-12 |
 | [Alocate](https://open.spotify.com/track/7iEAp0IvE0qMQnQWiKEf2D) | [Montana the Producer](https://open.spotify.com/artist/2mFWbxWrBZ0dTkG5b6NGnZ), [Ñengo Flow](https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz) | [Alocate](https://open.spotify.com/album/49L5bEUxeeZTxs21q672OL) | 3:06 | 2025-02-28 | 2025-04-26 |
 | [ALOHA](https://open.spotify.com/track/5WwBpc6NYJ4wN8IPDP6laT) | [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W) | [LVEU: VIVE LA TUYA...NO LA MIA](https://open.spotify.com/album/1ZVJTCW5rxpHKNgsNL91J2) | 2:54 | 2023-11-24 | 2024-06-22 |
+| [altafarra\_remix](https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla), [La Obsesion](https://open.spotify.com/artist/16xTQXyj7LORVb9kupiE1y) | [altafarra\_remix](https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX) | 2:38 | 2026-12-04 |  |
 | [AMANECIÓ](https://open.spotify.com/track/4DxbTPS1DUzTKzpNfCbYjy) | [Quevedo](https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo), [De La Ghetto](https://open.spotify.com/artist/3EiLUeyEcA6fbRPSHkG5kb) | [BUENAS NOCHES](https://open.spotify.com/album/3V2ApPxUSquOkjLQU3wmjh) | 4:15 | 2024-11-22 | 2026-03-21 |
 | [AMARGURA](https://open.spotify.com/track/505v13epFXodT9fVAJ6h8k) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla) | [MAÑANA SERÁ BONITO](https://open.spotify.com/album/4kS7bSuU0Jm9LYMosFU2x5) | 2:50 | 2023-02-24 | 2023-06-10 |
 | [Amigos](https://open.spotify.com/track/40jgBnBitjAwrWszYMLrvR) | [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5) | [Amigos](https://open.spotify.com/album/3DkbgLj1xLcDI5aCDnajVQ) | 3:15 | 2023-12-08 | 2024-05-25 |
@@ -195,6 +196,7 @@
 | [CHICKEN FINGERS](https://open.spotify.com/track/6FJblYXja2pJGplZwvpMeq) | [ZARAMAY](https://open.spotify.com/artist/3wsYquQ9CiMlYG54BUR2ff), [Nahuel The Coach](https://open.spotify.com/artist/0hlv0auaYL5p7H0M27Gtrg) | [CHICKEN FINGERS](https://open.spotify.com/album/66FCjHvE7LTjhomCttjgC1) | 3:37 | 2025-05-09 | 2025-06-14 |
 | [CHICOKIS](https://open.spotify.com/track/0B4pPvg3BkxwfqleM2ZSWM) | [Nicky Jam](https://open.spotify.com/artist/1SupJlEpv7RS2tPNRaHViT), [Ryan Castro](https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz) | [CHICOKIS](https://open.spotify.com/album/7nwpYVW58MD6SmbW8beX7s) | 3:05 | 2024-06-14 | 2024-12-07 |
 | [Chimbiando](https://open.spotify.com/track/2JuzL1lCVol7VJaKn8WnCn) | [El Clooy](https://open.spotify.com/artist/2iBSDwlk9bvp1aKT4ubGoC) | [Chimbiando](https://open.spotify.com/album/7crWoBYWALhKVmqFF3Bx22) | 2:37 | 2023-10-20 | 2024-02-17 |
+| [CHIMBIAR](https://open.spotify.com/track/2lIXeV7rgzDaOoXTHfDtI1) | [Kidd Voodoo](https://open.spotify.com/artist/10VBp06W8NIgMW4JruLCC4), [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau), [Los Money Makers](https://open.spotify.com/artist/3xqON5f18PRtZ7jqPIXOHx) | [CHIMBIAR](https://open.spotify.com/album/1IrxyNc8Gl6YblSQ8l542c) | 3:15 | 2026-12-04 |  |
 | [Chin Chan Chon](https://open.spotify.com/track/4eFlZPv1mbhwGcXM03Qfok) | [Mala Santa](https://open.spotify.com/artist/26IeIGjoYZ4QOLFY3TWyve), [Alan Marcos](https://open.spotify.com/artist/1RFuShAGN3rRIlRXQdpN4t), [Falsetto](https://open.spotify.com/artist/0D32yLpOpAgkcrGs4C14LO) | [Chin Chan Chon](https://open.spotify.com/album/4NC8qDQo2gdBV1B7STADAX) | 3:57 | 2025-01-14 | 2025-02-15 |
 | [Chingar \(Remix\)](https://open.spotify.com/track/3yPV7Z22Hf1Zsw8wkpExCc) | [Philip Ariaz](https://open.spotify.com/artist/0OJB7a56o2eMyB6hOmv6vC), [El Clooy](https://open.spotify.com/artist/2iBSDwlk9bvp1aKT4ubGoC) | [Chingar \(Remix\)](https://open.spotify.com/album/1JVd3rY42r8rDAZb4X6Pq5) | 3:07 | 2023-02-03 | 2023-06-03 |
 | [Choca](https://open.spotify.com/track/23mky9Mapr5oQVLJKDIBRX) | [Kevin Santin](https://open.spotify.com/artist/0CH20f2zSaGWyFnuJM9EsW), [Ovi](https://open.spotify.com/artist/4o0NtnL2m0lzZmEdRas1qv) | [Choca](https://open.spotify.com/album/6n78qHP0XdbhhSnNwjKEkB) | 2:44 | 2024-03-01 | 2024-04-13 |

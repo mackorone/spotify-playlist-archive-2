@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2024-03-09",
-  "description": "Los videos m\u00e1s frescos de la <a href=\"spotify:genre:0JQ5DAqbMKFDTEtSaS4R92\"> M\u00fasica Mexicana</a>, las que van pegar. Palomazo Norte\u00f1o en portada \ud83c\udf39",
-  "name": "La Miscel\u00e1nea",
+  "description": "Los videos m\u00e1s frescos de la <a href=\"spotify:genre:0JQ5DAqbMKFDTEtSaS4R92\"> M\u00fasica Mexicana</a>. Marco Marroquin en portada \ud83c\udf39",
+  "name": "Videos de Norte\u00f1o Banda y Corridos",
   "tracks": [
     {
       "album": {
@@ -1143,6 +1143,24 @@
     },
     {
       "album": {
+        "name": "Desde La Oficina Vol.2 (Con Banda)",
+        "url": "https://open.spotify.com/album/2IFzo2BG7F3WKkyt32tgLu"
+      },
+      "artists": [
+        {
+          "name": "El Rabbanito",
+          "url": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154186,
+      "name": "Camaron con Pulpo",
+      "url": "https://open.spotify.com/track/3a2P62PfCsYqxzkBizCHu1"
+    },
+    {
+      "album": {
         "name": "Camaron Pelao",
         "url": "https://open.spotify.com/album/23sx3VV6hMtdvRvkMx52uF"
       },
@@ -1250,6 +1268,24 @@
       "duration_ms": 225663,
       "name": "Caraluna",
       "url": "https://open.spotify.com/track/6XitPMvbyJka63xQQBQXKr"
+    },
+    {
+      "album": {
+        "name": "Nueva Era (Edici\u00f3n Deluxe)",
+        "url": "https://open.spotify.com/album/2HvAKgbSwdtaaUfkfGNi5V"
+      },
+      "artists": [
+        {
+          "name": "Los Rojos",
+          "url": "https://open.spotify.com/artist/4N76v8ETS7Q5sod9W0dgIo"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 277346,
+      "name": "Caraluna / Mi Primer Mill\u00f3n - Medley Bacilos",
+      "url": "https://open.spotify.com/track/16ToQwY7VTZSRW3yObXrBv"
     },
     {
       "album": {
@@ -1810,6 +1846,24 @@
       "duration_ms": 166500,
       "name": "Cupido",
       "url": "https://open.spotify.com/track/5suRLk68ZCsr7K8MO0X7uX"
+    },
+    {
+      "album": {
+        "name": "Curitas (Pretty)",
+        "url": "https://open.spotify.com/album/2Dwa3dlmMrmPVCBoxD4igw"
+      },
+      "artists": [
+        {
+          "name": "Marco Marroquin",
+          "url": "https://open.spotify.com/artist/1HvIYWtS5X45onioOfaSCB"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141312,
+      "name": "Curitas (Pretty)",
+      "url": "https://open.spotify.com/track/7iviencQT1qNrb4eDERmZd"
     },
     {
       "album": {
@@ -2560,6 +2614,28 @@
       "duration_ms": 195851,
       "name": "El Muchacho Alegre",
       "url": "https://open.spotify.com/track/06uBDOgQwcKcrKWXHoF2zv"
+    },
+    {
+      "album": {
+        "name": "El M\u00e1s Poderoso (En Vivo)",
+        "url": "https://open.spotify.com/album/5mKuD0OUALwucmN53wDaY2"
+      },
+      "artists": [
+        {
+          "name": "Grupo 3 Mandos",
+          "url": "https://open.spotify.com/artist/30NWCe5fNf3m9yC6wbPltS"
+        },
+        {
+          "name": "Airam Paez",
+          "url": "https://open.spotify.com/artist/4CpBebr8ODROqjgGVmiF7X"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196500,
+      "name": "El M\u00e1s Poderoso - En Vivo",
+      "url": "https://open.spotify.com/track/5gyITw65WglasUOeFXZs4a"
     },
     {
       "album": {
@@ -3400,6 +3476,24 @@
       "duration_ms": 187386,
       "name": "holanda - Remix",
       "url": "https://open.spotify.com/track/5ZZT0sywNVtrYhpbVER8lO"
+    },
+    {
+      "album": {
+        "name": "Homenaje A Juan Gabriel (En Vivo)",
+        "url": "https://open.spotify.com/album/4scFvYa89NipA8w99Pgpse"
+      },
+      "artists": [
+        {
+          "name": "Banda Los Sebastianes De Sa\u00fal Plata",
+          "url": "https://open.spotify.com/artist/2XTrqe2RU5niqO0RNA6Zct"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 316914,
+      "name": "Homenaje A Juan Gabriel - En Vivo",
+      "url": "https://open.spotify.com/track/1OrisoErIrNhgMrSQj5lm3"
     },
     {
       "album": {
@@ -9414,6 +9508,28 @@
       "duration_ms": 213674,
       "name": "Ya No Vuelvas",
       "url": "https://open.spotify.com/track/1vhV61LBldZ7Wvg0eP9wLZ"
+    },
+    {
+      "album": {
+        "name": "Ya P\u00e1rale",
+        "url": "https://open.spotify.com/album/3rMMddZg1hyn2LXhNsVGFS"
+      },
+      "artists": [
+        {
+          "name": "Pancho Barraza",
+          "url": "https://open.spotify.com/artist/5dmU7FrmtbQaSzIvGsE4Jp"
+        },
+        {
+          "name": "Miguel Martinez",
+          "url": "https://open.spotify.com/artist/2Uh4Ct7WnBkQRiQHD5pYDl"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207192,
+      "name": "Ya P\u00e1rale",
+      "url": "https://open.spotify.com/track/1JB5vIxyCqQJrHnPDX7c3Q"
     },
     {
       "album": {

@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/1y24lMaeLch6jPtLCqHgJz.md) - [plain]
 
 > best festival music \- summer festival \- best festivals \- festival summer \- mainstage music \- tomorrowland festival \- awakenings festival \- zomer festivals \- festival vibes
 
-[Revealed Recordings](https://open.spotify.com/user/revealedrec) - 85,331 likes - 150 songs - 7 hr 29 min
+[Revealed Recordings](https://open.spotify.com/user/revealedrec) - 85,329 likes - 150 songs - 7 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Do Or Die](https://open.spotify.com/track/7kH32UyMbwVz6IY6BZLB6S) | [Hardwell](https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174), [Carston](https://open.spotify.com/artist/0WRqpklDf9jCcdVitOJGn6) | [Do Or Die](https://open.spotify.com/album/4FucuMwkMmPA4QRkRFiysD) | 1:45 |
+| 1 | [Do Or Die](https://open.spotify.com/track/7kH32UyMbwVz6IY6BZLB6S) | [Hardwell](https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174), [Carston](https://open.spotify.com/artist/0WRqpklDf9jCcdVitOJGn6) | [Do Or Die](https://open.spotify.com/album/4FucuMwkMmPA4QRkRFiysD) | 1:46 |
 | 2 | [Around The World \(La La La La La\)](https://open.spotify.com/track/5yBLzfCK7ijdsuVRGVCjnZ) | [Maddix](https://open.spotify.com/artist/0RMeG9M8QFzss9bAbq99KA), [Olly James](https://open.spotify.com/artist/04Ze9i5w3NXno5DdMNpJZC) | [Around The World \(La La La La La\)](https://open.spotify.com/album/3QI1V0jjRPj8sMK9IZYwSN) | 2:17 |
 | 3 | [RE4SON](https://open.spotify.com/track/6553wCdVuWciRZbLd0T1r5) | [Hardwell](https://open.spotify.com/artist/6BrvowZBreEkXzJQMpL174), [4444 OF A KIND](https://open.spotify.com/artist/69aOmjpvxqUDUaZUvuw6Di), [Sub Zero Project](https://open.spotify.com/artist/4f0OXMMSxr0r8Ztx6CdpAl), [D\-Block & S\-te\-Fan](https://open.spotify.com/artist/6L7a6wPGpvLtTwOsMLnF1z) | [RE4SON](https://open.spotify.com/album/6gXoFS4tXwFCRPWHfvqCKL) | 3:37 |
 | 4 | [Blinded](https://open.spotify.com/track/17z7bNhgW8TvHrKAYkduK2) | [The Rocketman](https://open.spotify.com/artist/6ArtT03Hv9H55Y3EVa7d2V), [Exceed](https://open.spotify.com/artist/3adLeGiO2CUnDGgHrFhok2) | [Blinded](https://open.spotify.com/album/0NpiWNWP7yALXT1RpLwCjb) | 3:15 |

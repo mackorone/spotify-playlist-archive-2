@@ -4,7 +4,7 @@
 
 > it's a vibe \(◡ ‿ ◡ ✿\).
 
-1,809 songs - 3 day 22 hr 13 min
+1,812 songs - 3 day 22 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -359,6 +359,7 @@
 | [Cruel Lover](https://open.spotify.com/track/3Mh7mMOetadl22rdUBVbMQ) | [ARI LEE](https://open.spotify.com/artist/2CR4RXDXZVMvjEV3rrEVA7) | [Cruel Lover](https://open.spotify.com/album/2gjIgSUjNaXklJybK2hztB) | 2:27 | 2025-10-24 | 2026-02-21 |
 | [Cruel World](https://open.spotify.com/track/6ixFBgPQbt7tII7yAShbT1) | [Holly Humberstone](https://open.spotify.com/artist/0nnYdIpahs41QiZ9MWp5Wx) | [Cruel World](https://open.spotify.com/album/0FTIFzNoKAbv4kjpjbRbDQ) | 3:26 | 2026-03-13 | 2026-06-06 |
 | [cruise control](https://open.spotify.com/track/72uh8sdfHtUQcD1asTVOqf) | [Chakky](https://open.spotify.com/artist/6OVdtD62dqKYHBz10L7h5q) | [cruise control](https://open.spotify.com/album/1CsMgEIO593nWdRmCobzL1) | 3:00 | 2022-02-14 | 2022-06-25 |
+| [Crumble](https://open.spotify.com/track/1bRQGfMJG7ZDKpEWyK3Cs3) | [Ankur Sinha](https://open.spotify.com/artist/7mjhgSwusziNyc30mt5fYV) | [Tether](https://open.spotify.com/album/4PULwAi3Ee3s6mRgjaT3BL) | 2:41 | 2026-12-04 |  |
 | [Crush](https://open.spotify.com/track/4jeRUuq7dy7rAPuPb1f4Po) | [Sasha Cee](https://open.spotify.com/artist/4vhO32tbkt2HLcENE65OX5) | [Crush](https://open.spotify.com/album/5o89yAWJisGXbpRHVZSQ9M) | 2:57 | 2026-11-06 |  |
 | [Crutches](https://open.spotify.com/track/4MdxHfa5fmIdvPwYXM56gS) | [Deb Never](https://open.spotify.com/artist/55EarwWraRQY9diMo9Oeul) | [Crutches](https://open.spotify.com/album/4U59RIA6eisih8TNjz7CzP) | 2:50 | 2022-02-25 | 2022-10-08 |
 | [Cry Over Boys](https://open.spotify.com/track/218q4fCmVERKhXEZDr6g4P) | [Alexander 23](https://open.spotify.com/artist/6sFHvCyqklnJpXC9Nh1aag) | [Cry Over Boys](https://open.spotify.com/album/6hEdISwurRTZlHPsyQhYy6) | 2:50 | 2021-01-30 | 2021-02-27 |
@@ -1540,6 +1541,7 @@
 | [talk about it](https://open.spotify.com/track/2ExQbPnMD7WSvnWFgOTdiV) | [Ivytide](https://open.spotify.com/artist/1FYG11siqeY73Lu2hrFMYp) | [talk about it](https://open.spotify.com/album/1WvVoT8KKTAFKWmdVczz9E) | 2:36 | 2021-02-20 | 2021-05-03 |
 | [Tangled](https://open.spotify.com/track/65SZxsjrhQge2VkrFDJurh) | [Peach Luffe](https://open.spotify.com/artist/6KvuacOcxH22xWgQTAwxui) | [Tangled](https://open.spotify.com/album/42g06wFRUxK2mziASc1BXw) | 2:50 | 2021-03-14 | 2021-03-27 |
 | [Target](https://open.spotify.com/track/0BISpmx11CA0SK6jMFlFZd) | [Jay Portal](https://open.spotify.com/artist/2mE6lFglCyhkrseEcufU0d) | [Target](https://open.spotify.com/album/538oLJYmSNM6UnVwqPtHgQ) | 2:07 | 2021-11-27 | 2022-01-15 |
+| [Taste In Music](https://open.spotify.com/track/0oSowW30tNC6r8o0ZEFOtm) | [Holly Hebe](https://open.spotify.com/artist/3K511ClkYJM2a9tcaf2R3t) | [Taste In Music](https://open.spotify.com/album/4YUNGENRZvxORi7fjDJyxU) | 3:01 | 2026-12-04 |  |
 | [taxi](https://open.spotify.com/track/0P9Ae9w3C4A0SnNHvNPrMf) | [Alex Porat](https://open.spotify.com/artist/3aROeSNBd69DWHpcyyMOcI) | [taxi](https://open.spotify.com/album/7uvIEzp4BtkQZxkmRBrnmD) | 3:17 | 2021-08-28 | 2021-11-06 |
 | [Teeth](https://open.spotify.com/track/4xgXivGYKauPmdv8YoBWbp) | [Mallrat](https://open.spotify.com/artist/4OSArit7O2Jaj4mgf3YN7A) | [Teeth](https://open.spotify.com/album/22La1ks9s5n2pNQgEhW0Xj) | 3:09 | 2022-03-04 | 2022-09-24 |
 | [Tek It](https://open.spotify.com/track/751srcHf5tUqcEa9pRCQwP) | [Cafuné](https://open.spotify.com/artist/581C5Qwl87TskfBEzuoisu) | [Running](https://open.spotify.com/album/2dEf6lN5qYFQQy3Jd3ScHG) | 3:11 | 2022-05-06 | 2022-11-12 |
@@ -1627,6 +1629,7 @@
 | [To Space](https://open.spotify.com/track/356x2OD1llA9NfOMXVmGSk) | [Kings of Leon](https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx) | [EP \#2](https://open.spotify.com/album/4LZ7eLsW6zSsLjBFxhbBg8) | 3:53 | 2025-11-07 | 2026-02-28 |
 | [Toast with the Butter](https://open.spotify.com/track/34hdwAVK7oA3OswpGv5gVX) | [Blu DeTiger](https://open.spotify.com/artist/5NyCIBCeU080ynEj33S4hC) | [How Did We Get Here?](https://open.spotify.com/album/05SVSMRmcL2ESnkwQFlgyt) | 3:26 | 2021-03-06 | 2021-03-19 |
 | [Todas mis amigas](https://open.spotify.com/track/0JoOGk5R9Sa9ISqQJamDeq) | [Gabriella Olivo](https://open.spotify.com/artist/16TtQYVADdkb4Ay75wCVhO) | [Todas mis amigas](https://open.spotify.com/album/0j4qMqHkx8fQ2dCYtx2v2s) | 3:48 | 2026-06-26 | 2026-09-19 |
+| [toi](https://open.spotify.com/track/2RDma14EsSGFh9E4HfGLzV) | [110%](https://open.spotify.com/artist/4e7fZNYDyxnVTtPq0NTP9t) | [toi](https://open.spotify.com/album/5LeYwpOR3ksg5q9ptyhvcL) | 3:36 | 2026-12-04 |  |
 | [tolerance](https://open.spotify.com/track/6hCHlNGUPq5nAUSVPGPEhT) | [Asal](https://open.spotify.com/artist/2CPDwyokR2lgqu0yNGe2cU) | [tolerance](https://open.spotify.com/album/4sIcBCrZRD6yStBxSF3BnE) | 3:13 | 2026-05-29 | 2026-07-11 |
 | [Tomorrow](https://open.spotify.com/track/7BKwEybys8ZWeYCMykvUrL) | [afternoon bike ride](https://open.spotify.com/artist/1iXLcpr2SlUwrU2oCP8nI9), [Aso](https://open.spotify.com/artist/45Ui3GdcxzbdJhhTtZLXO8) | [Tomorrow](https://open.spotify.com/album/77Xaj1yittcrI9g7PWbXxq) | 2:08 | 2021-08-21 | 2021-10-09 |
 | [Tonight](https://open.spotify.com/track/7DTqqSUuUhixiAv4nR0JQW) | [girlsweetvoiced](https://open.spotify.com/artist/5pQD8yR8sjmxwgZfLnZzmT) | [Tonight](https://open.spotify.com/album/3vdKcTeYb0JmsiBlyVDuTe) | 2:25 | 2026-03-27 | 2026-05-23 |

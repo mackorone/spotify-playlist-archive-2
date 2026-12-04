@@ -1,13 +1,69 @@
 {
   "description": "The best in blues right now. Cover: Christone \"Kingfish\" Ingram",
-  "num_followers": 161555,
+  "num_followers": 161579,
   "original_name": "Got Blues",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANm5bqtpky9SDPSdnuPB9wH6DJTq",
+  "snapshot_id": "AAAAAOvhuqiYpPwHlDLsQWKL8Eu0g0rQ",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:00:10",
+      "album": {
+        "name": "Neighbor, Neighbor",
+        "url": "https://open.spotify.com/album/6bRcYFIkVa7XIHG9O60V4L"
+      },
+      "artists": [
+        {
+          "name": "Robert Cray",
+          "url": "https://open.spotify.com/artist/6eMlKSBFAoXVJLoeHmwKEj"
+        },
+        {
+          "name": "The Robert Cray Band",
+          "url": "https://open.spotify.com/artist/6cAtGdArQhrU7tTBoeWY3P"
+        }
+      ],
+      "duration_ms": 267859,
+      "name": "Neighbor, Neighbor",
+      "url": "https://open.spotify.com/track/2IFVxNgNwARNbqHjQLVFyF"
+    },
+    {
+      "added_at": "2026-12-04 05:00:10",
+      "album": {
+        "name": "Running My Mind",
+        "url": "https://open.spotify.com/album/4knZO8gwSW549y9RPxn6Hz"
+      },
+      "artists": [
+        {
+          "name": "Ash Grunwald",
+          "url": "https://open.spotify.com/artist/04HjibunL2jGRLEqVEMfZY"
+        }
+      ],
+      "duration_ms": 165413,
+      "name": "Running My Mind",
+      "url": "https://open.spotify.com/track/3llcge6upmhoSzMaMkr8qB"
+    },
+    {
+      "added_at": "2026-12-04 05:00:10",
+      "album": {
+        "name": "Texas Party (radio edit)",
+        "url": "https://open.spotify.com/album/39pXy1XrWzymL2fan5OW3P"
+      },
+      "artists": [
+        {
+          "name": "Mike Merritt",
+          "url": "https://open.spotify.com/artist/3E5z6zMvcq8yju4liwavL2"
+        },
+        {
+          "name": "Joe Louis Walker",
+          "url": "https://open.spotify.com/artist/5MPJKwuEzyWgfueKrogllD"
+        }
+      ],
+      "duration_ms": 237657,
+      "name": "Texas Party - radio edit",
+      "url": "https://open.spotify.com/track/5l7nbLY9AREd4RjP0MkqIk"
+    },
     {
       "added_at": "2026-11-20 05:00:37",
       "album": {
@@ -71,26 +127,6 @@
       "duration_ms": 235066,
       "name": "The Normal One",
       "url": "https://open.spotify.com/track/2YbkQLB1NLFtF9iAujj3Z2"
-    },
-    {
-      "added_at": "2026-10-23 04:00:28",
-      "album": {
-        "name": "Push Through",
-        "url": "https://open.spotify.com/album/3u39SiaHiktRMEzOE4mhPm"
-      },
-      "artists": [
-        {
-          "name": "Robert Cray",
-          "url": "https://open.spotify.com/artist/6eMlKSBFAoXVJLoeHmwKEj"
-        },
-        {
-          "name": "The Robert Cray Band",
-          "url": "https://open.spotify.com/artist/6cAtGdArQhrU7tTBoeWY3P"
-        }
-      ],
-      "duration_ms": 332068,
-      "name": "Push Through",
-      "url": "https://open.spotify.com/track/1WHswKK7hmiSS0O3AWF3w4"
     },
     {
       "added_at": "2026-10-23 04:00:28",
@@ -191,22 +227,6 @@
       "duration_ms": 251120,
       "name": "Emily",
       "url": "https://open.spotify.com/track/5D1BeoqqkzCXRlanfHKLia"
-    },
-    {
-      "added_at": "2026-10-02 04:00:41",
-      "album": {
-        "name": "Reborn",
-        "url": "https://open.spotify.com/album/3INlNOKvqPbbBcvLt9GKwV"
-      },
-      "artists": [
-        {
-          "name": "Ash Grunwald",
-          "url": "https://open.spotify.com/artist/04HjibunL2jGRLEqVEMfZY"
-        }
-      ],
-      "duration_ms": 191326,
-      "name": "Reborn",
-      "url": "https://open.spotify.com/track/0qBR7JwZ4IephpMpU7KcwS"
     },
     {
       "added_at": "2026-09-11 04:00:23",
@@ -1867,22 +1887,6 @@
       "duration_ms": 208000,
       "name": "Who Are These Men",
       "url": "https://open.spotify.com/track/52l5jET3AK3xJnFKYiQVvr"
-    },
-    {
-      "added_at": "2024-10-18 04:00:00",
-      "album": {
-        "name": "Son of a Broken Man",
-        "url": "https://open.spotify.com/album/5jL3XdYW4DmApDB3EAdm7O"
-      },
-      "artists": [
-        {
-          "name": "Fantastic Negrito",
-          "url": "https://open.spotify.com/artist/5QXLMdpKeByOo5ypH9gT13"
-        }
-      ],
-      "duration_ms": 298029,
-      "name": "Son of a Broken Man",
-      "url": "https://open.spotify.com/track/6sTKa8DhJcS7X53hBi3lrN"
     },
     {
       "added_at": "2024-10-18 04:00:00",

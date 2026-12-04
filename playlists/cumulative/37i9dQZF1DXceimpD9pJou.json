@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-03-01",
-  "description": "Las mejores nuevas canciones Cristianas. Foto: Marcos Brunet",
+  "description": "Las mejores nuevas canciones Cristianas. Foto: Tommy Royale & Aaron Moses",
   "name": "Todas Novedades Cristianas",
   "tracks": [
     {
@@ -468,7 +468,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 149333,
       "name": "50/50",
       "url": "https://open.spotify.com/track/6DBhQW3JPy2esBDXPGp6Po"
@@ -690,7 +690,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 225000,
       "name": "A Donde Ir\u00e9",
       "url": "https://open.spotify.com/track/2DlAgaxsOAqWcPqRSwi8nO"
@@ -1750,7 +1750,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 300133,
       "name": "Abba Padre - En Vivo Desde Cdmx",
       "url": "https://open.spotify.com/track/0BZW78yTB9fiGajtzKkKAS"
@@ -10763,6 +10763,24 @@
     },
     {
       "album": {
+        "name": "BYE BYE",
+        "url": "https://open.spotify.com/album/1jsm0hX6UDha5xt9CgTmkW"
+      },
+      "artists": [
+        {
+          "name": "Dahaira",
+          "url": "https://open.spotify.com/artist/3nIeDI9YmzJ4iWAoerBQVR"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 370360,
+      "name": "BYE BYE",
+      "url": "https://open.spotify.com/track/6LId5QtBiKOVQu3iDFywrH"
+    },
+    {
+      "album": {
         "name": "Bye Bye",
         "url": "https://open.spotify.com/album/6TT6QAsWIgjwNbqbv1Nai3"
       },
@@ -14205,6 +14223,24 @@
     },
     {
       "album": {
+        "name": "Con Poder",
+        "url": "https://open.spotify.com/album/1yKbOw6VWOyjABADvuF3Ta"
+      },
+      "artists": [
+        {
+          "name": "Alex Rodriguez",
+          "url": "https://open.spotify.com/artist/0xcJ6S4UGlO2NVwOU4mhxa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 373191,
+      "name": "Con Poder",
+      "url": "https://open.spotify.com/track/3n7xGe1oymnrxOvVigmGQ1"
+    },
+    {
+      "album": {
         "name": "Con Qu\u00e9 Pagar\u00e9?",
         "url": "https://open.spotify.com/album/5SOg5hB6NprWFePQ4uRcn7"
       },
@@ -17559,6 +17595,36 @@
     },
     {
       "album": {
+        "name": "Cuando Yo alabo (Remixes)",
+        "url": "https://open.spotify.com/album/6MCu57G3269iQ8l2yBR8Zh"
+      },
+      "artists": [
+        {
+          "name": "Lairos",
+          "url": "https://open.spotify.com/artist/527mUtlGTEtRGRXXoF1EGF"
+        },
+        {
+          "name": "Alex Marquez Oficial",
+          "url": "https://open.spotify.com/artist/0mWEEdgUmHziltREUUbcAt"
+        },
+        {
+          "name": "The Maestro",
+          "url": "https://open.spotify.com/artist/3OeoIvKHe9piEdiqPgHX4S"
+        },
+        {
+          "name": "DJ ADOS",
+          "url": "https://open.spotify.com/artist/20qX2f7YGzqEKw1vmZe7IP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183817,
+      "name": "Cuando Yo alabo - DJ ADOS Remix",
+      "url": "https://open.spotify.com/track/33jy5mKGz90Af8i1WKsJl1"
+    },
+    {
+      "album": {
         "name": "Cuando Yo Te Vuelva a Ver",
         "url": "https://open.spotify.com/album/2x8MAYmBxCEqRIjEVJ2atv"
       },
@@ -17782,6 +17848,36 @@
       "duration_ms": 224800,
       "name": "Curita",
       "url": "https://open.spotify.com/track/2FTqMJkAOthIqxdonvLiy8"
+    },
+    {
+      "album": {
+        "name": "Custodio de La Vida",
+        "url": "https://open.spotify.com/album/3djWALD7d6REUy70ZUm6Ml"
+      },
+      "artists": [
+        {
+          "name": "Fruto del Madero",
+          "url": "https://open.spotify.com/artist/2udrher3tAyZhAhTqOHktf"
+        },
+        {
+          "name": "Juan Delgado",
+          "url": "https://open.spotify.com/artist/6BbBuV789kG6hfQ4MKlUXe"
+        },
+        {
+          "name": "Santiago Ardila",
+          "url": "https://open.spotify.com/artist/01Qj4FIZsyfxQkwXwEwwom"
+        },
+        {
+          "name": "Efren Rivera",
+          "url": "https://open.spotify.com/artist/4OuQcs3ivm8kZxuKPTIMvj"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183786,
+      "name": "Custodio de La Vida",
+      "url": "https://open.spotify.com/track/2XlutREdZebcF7Car3b2qQ"
     },
     {
       "album": {
@@ -19026,7 +19122,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 202496,
       "name": "De Vuelta Al Redil",
       "url": "https://open.spotify.com/track/42G0FA4ITOeCpjS0ghAiRR"
@@ -21726,7 +21822,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 380116,
       "name": "Dios Eterno",
       "url": "https://open.spotify.com/track/5zrGLXpUTKcWfq0caAPV2Q"
@@ -34502,7 +34598,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 297461,
       "name": "Gracia Sublime Es",
       "url": "https://open.spotify.com/track/6t52GKXjTWc9ZJDQkHdNVD"
@@ -34642,7 +34738,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 234285,
       "name": "Gracias",
       "url": "https://open.spotify.com/track/2vlHRwGS6xgufxW1W5OKT0"
@@ -34740,6 +34836,28 @@
       "duration_ms": 208000,
       "name": "Gracias",
       "url": "https://open.spotify.com/track/1i9VV4U4QVWdhOODMfE229"
+    },
+    {
+      "album": {
+        "name": "Gracias",
+        "url": "https://open.spotify.com/album/5xIieQbveo1eE7pLL1hehD"
+      },
+      "artists": [
+        {
+          "name": "Mike Mu\u00f1oz",
+          "url": "https://open.spotify.com/artist/1RRMZVKi1FEa9ygl6WkqC8"
+        },
+        {
+          "name": "Kike Pav\u00f3n",
+          "url": "https://open.spotify.com/artist/2TkDdk47FGnvxcjQGDdPd0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141163,
+      "name": "Gracias",
+      "url": "https://open.spotify.com/track/7kqfV2aPsuW8jDXL2U35Ti"
     },
     {
       "album": {
@@ -36759,6 +36877,24 @@
     },
     {
       "album": {
+        "name": "Presencia (Live)",
+        "url": "https://open.spotify.com/album/7DrfZUMfsO93ZEkkDUcst9"
+      },
+      "artists": [
+        {
+          "name": "Averly Morillo",
+          "url": "https://open.spotify.com/artist/40oCnQkoBkpfTohVnTf40S"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 590000,
+      "name": "Hay Poder (YESHUA) - Live",
+      "url": "https://open.spotify.com/track/1jo50vx1lwREBCoCKzzMvG"
+    },
+    {
+      "album": {
         "name": "Hay Poder (YESHUA) [Live]",
         "url": "https://open.spotify.com/album/3cZoGPZmi8ogTAbSlzU3E8"
       },
@@ -38571,6 +38707,28 @@
     },
     {
       "album": {
+        "name": "HOY NO VOY A LLORAR",
+        "url": "https://open.spotify.com/album/1rRsTPuERndG9OENQ4jRyk"
+      },
+      "artists": [
+        {
+          "name": "Shepherd",
+          "url": "https://open.spotify.com/artist/0YHuTR40zc9yqfoSSArQxU"
+        },
+        {
+          "name": "Destiny Marko",
+          "url": "https://open.spotify.com/artist/3O82uyLK0yD0gQbqjrOoKa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159863,
+      "name": "HOY NO VOY A LLORAR",
+      "url": "https://open.spotify.com/track/2iSu6n9y9Cek0UoUtwGRvQ"
+    },
+    {
+      "album": {
         "name": "Hoy Quiero Entregar (Latin Pop)",
         "url": "https://open.spotify.com/album/6Hm4YqZZjH5OTNGZSVrlqS"
       },
@@ -39794,7 +39952,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 153388,
       "name": "INTENCI\u00d3N",
       "url": "https://open.spotify.com/track/3Cx0OoGN9xlTmyxgj3xSix"
@@ -50945,6 +51103,36 @@
     },
     {
       "album": {
+        "name": "Carro Roto",
+        "url": "https://open.spotify.com/album/4G37lL9PJKWC60lpdDBnuj"
+      },
+      "artists": [
+        {
+          "name": "David Muguercia",
+          "url": "https://open.spotify.com/artist/5nMM1vcEVt8ZMtMozqQ4fu"
+        },
+        {
+          "name": "Frank Miami",
+          "url": "https://open.spotify.com/artist/036v4kwZy1i0z79JX4or5K"
+        },
+        {
+          "name": "Alan Walker",
+          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
+        },
+        {
+          "name": "Jay Kalyl",
+          "url": "https://open.spotify.com/artist/0sHeKC0Zcxpz4wOHHE5oJ7"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204261,
+      "name": "Mi Fe",
+      "url": "https://open.spotify.com/track/0mVJt4uEPJZAjJGiBnUPtN"
+    },
+    {
+      "album": {
         "name": "Mi Fe",
         "url": "https://open.spotify.com/album/0VPJ1W9Et8WNq1rS6WeuUC"
       },
@@ -53374,7 +53562,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 174062,
       "name": "Montalvo",
       "url": "https://open.spotify.com/track/3yGDhFjkFyqndWXH4yPy60"
@@ -65089,6 +65277,24 @@
     },
     {
       "album": {
+        "name": "MIL RAZONES PA' CANTA'",
+        "url": "https://open.spotify.com/album/3zMvKeGpmumTvA4d0BDIhf"
+      },
+      "artists": [
+        {
+          "name": "Marcos Yaroide",
+          "url": "https://open.spotify.com/artist/6vg0y8f0OEXhKvk4EiKHtJ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193391,
+      "name": "Pr\u00e9ndete",
+      "url": "https://open.spotify.com/track/1EYZn0HFKZB924WGTZPwT8"
+    },
+    {
+      "album": {
         "name": "Pr\u00edncipe de paz",
         "url": "https://open.spotify.com/album/7l71nUBgPIrfg9YPrizJDU"
       },
@@ -66908,6 +67114,28 @@
       "duration_ms": 170637,
       "name": "Qu\u00edmica",
       "url": "https://open.spotify.com/track/1AknhtoV7lzwCY1Cbs4Y0q"
+    },
+    {
+      "album": {
+        "name": "QWENO",
+        "url": "https://open.spotify.com/album/3HfEQaQbac1j8KrqV8OiuQ"
+      },
+      "artists": [
+        {
+          "name": "Tommy Royale",
+          "url": "https://open.spotify.com/artist/0gqbW7Uf6BAWiAh5C6jlPs"
+        },
+        {
+          "name": "Aaron Moses",
+          "url": "https://open.spotify.com/artist/4QzrhxZWtXfuW6rZATPTE7"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151456,
+      "name": "QWENO (with Aaron Moses)",
+      "url": "https://open.spotify.com/track/5lnQnLoV5YV64Cs7d7MA0N"
     },
     {
       "album": {
@@ -68844,7 +69072,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 259400,
       "name": "Roca De Eternidad - Live Session",
       "url": "https://open.spotify.com/track/5zdVkGgLIYmtSpdhYwdKqJ"
@@ -73506,6 +73734,24 @@
       "duration_ms": 146000,
       "name": "Sin Biblia No",
       "url": "https://open.spotify.com/track/2UGO9Lgfs5l422pjen65ET"
+    },
+    {
+      "album": {
+        "name": "Sin Explicaciones",
+        "url": "https://open.spotify.com/album/2LrKcdbU773cCO8CPpUZ8v"
+      },
+      "artists": [
+        {
+          "name": "Kev Miranda",
+          "url": "https://open.spotify.com/artist/5mAsjDDm81xwtAbB6TrWVR"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138301,
+      "name": "Sin Explicaciones",
+      "url": "https://open.spotify.com/track/3D95v2w04Ro4efyrEvJqWN"
     },
     {
       "album": {
@@ -79106,6 +79352,28 @@
       "duration_ms": 292468,
       "name": "Tempestad & Suficiente Raz\u00f3n MEDLEY (Live Ac\u00fastico)",
       "url": "https://open.spotify.com/track/6yffH7CHMHYVSafTPJEnny"
+    },
+    {
+      "album": {
+        "name": "TEMPORADA",
+        "url": "https://open.spotify.com/album/1y13tU9lPncnYonBcYRa1l"
+      },
+      "artists": [
+        {
+          "name": "Samuel lonzoy",
+          "url": "https://open.spotify.com/artist/2p2UqHWUZaWmyClCbL2YAO"
+        },
+        {
+          "name": "Lizzy Parra",
+          "url": "https://open.spotify.com/artist/1Cm5r6LqrFQDuA0F4KUIQz"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171050,
+      "name": "TEMPORADA",
+      "url": "https://open.spotify.com/track/0haEytZwaL3xeDBhfOQXDE"
     },
     {
       "album": {
@@ -90319,6 +90587,32 @@
     },
     {
       "album": {
+        "name": "YAHWEH",
+        "url": "https://open.spotify.com/album/2B0aUjx6nQP19ifK7njVI8"
+      },
+      "artists": [
+        {
+          "name": "Vidanueva Musik",
+          "url": "https://open.spotify.com/artist/5ubZhIQ143EtH6yhqH0pOO"
+        },
+        {
+          "name": "Ismael Tejada",
+          "url": "https://open.spotify.com/artist/3IhvLUi9r0RXK87gr9dVqR"
+        },
+        {
+          "name": "Christian Ponce",
+          "url": "https://open.spotify.com/artist/4Xhe8s10yLiuTzG7k1Kq4W"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214453,
+      "name": "YAHWEH",
+      "url": "https://open.spotify.com/track/7vLtGGN8WmaBxjkBlDsyWz"
+    },
+    {
+      "album": {
         "name": "YAHWEH (YA TU SABES)",
         "url": "https://open.spotify.com/album/3A3jWpZNMVUsLz8YPmLNbC"
       },
@@ -90824,7 +91118,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 442774,
       "name": "Yo Declaro a Cristo",
       "url": "https://open.spotify.com/track/7EDuhjHeNxuLcxKYkjMFd5"
@@ -92498,7 +92792,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 264000,
       "name": "\u00c1ngeles",
       "url": "https://open.spotify.com/track/0tmoV8hxfFG5km4W1F0pFB"
@@ -92608,7 +92902,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 415701,
       "name": "\u00c9l Es Mi Rey",
       "url": "https://open.spotify.com/track/01a5wur3QTv2TykDzfyzRJ"

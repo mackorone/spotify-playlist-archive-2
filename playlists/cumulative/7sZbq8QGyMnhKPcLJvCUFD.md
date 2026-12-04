@@ -4,7 +4,7 @@
 
 > The best NCS songs that are copyright free and safe music for gaming, live streaming, studying\. Official playlist from NoCopyrightSounds\. Cover: Don Diablo
 
-2,493 songs - 5 day 12 hr 7 min
+2,494 songs - 5 day 12 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2265,6 +2265,7 @@
 | [Uncharted](https://open.spotify.com/track/13ykMF0rtvembnRG7bjtYN) | [NIVIRO](https://open.spotify.com/artist/2nsCjA4fEasmnlOK0wXU7T), [Nathalie Blue](https://open.spotify.com/artist/2VRgy5skIildisco3sF7Nt) | [Uncharted](https://open.spotify.com/album/2sRxVVqFRtvKTvtYF2iD7Q) | 3:06 | 2025-09-11 | 2026-11-23 |
 | [Uncharted](https://open.spotify.com/track/1daophXDaqWBPHKL0miiOK) | [NIVIRO](https://open.spotify.com/artist/2nsCjA4fEasmnlOK0wXU7T), [Nathalie Blue](https://open.spotify.com/artist/2VRgy5skIildisco3sF7Nt) | [Uncharted](https://open.spotify.com/album/17IbOi31D0jimLKPFDnuLu) | 3:06 | 2026-11-22 |  |
 | [Under Water](https://open.spotify.com/track/4gPm5mNRfWodpjY9J0zi6w) | [Fareoh](https://open.spotify.com/artist/1nVIHTQpQ8WroXnbc9TbD5) | [Under Water](https://open.spotify.com/album/3KyKoz1VzZa8veN0w3JjCH) | 2:45 | 2026-11-22 |  |
+| [UNDERGROUND](https://open.spotify.com/track/26srQu1N3z4ltP2w9WLAN3) | [Julian](https://open.spotify.com/artist/7g34C2v5CRE5K4objuYQSc) | [UNDERGROUND](https://open.spotify.com/album/3Yxk83Z0oaWGGalmlOfDPv) | 3:09 | 2026-12-04 |  |
 | [Underrated](https://open.spotify.com/track/0xABj8GJud97r7AXJSlpMg) | [Zushi&Vanko](https://open.spotify.com/artist/298Tr9fKPXEbDuEB4Bugmx), [Sunny Lukas](https://open.spotify.com/artist/25htISTA2qcgslohjTAF2b) | [Underrated](https://open.spotify.com/album/3t5D4dnXjMZY8PZsbO8xz8) | 3:41 | 2024-09-03 | 2026-11-23 |
 | [Underrated](https://open.spotify.com/track/6fOH4NXXpAxMekDZVeT8lJ) | [Zushi&Vanko](https://open.spotify.com/artist/298Tr9fKPXEbDuEB4Bugmx), [Sunny Lukas](https://open.spotify.com/artist/25htISTA2qcgslohjTAF2b) | [Underrated](https://open.spotify.com/album/0pWPhQwD0O8ewUoTIWmUbZ) | 3:41 | 2026-11-22 |  |
 | [underskin](https://open.spotify.com/track/65kKPiP6XmjkvHTUm8jGB4) | [WHVTHEDUCK](https://open.spotify.com/artist/1NnAXToM4FW883eTFGbHqy) | [underskin](https://open.spotify.com/album/3eLaNz2IgwtjHcjjlaY8Me) | 3:25 | 2026-11-03 |  |

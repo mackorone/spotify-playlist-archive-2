@@ -1,13 +1,33 @@
 {
-  "description": "Yes Boone is our supernova \ud83d\udc99 metropolis is your home for the best indie dance",
-  "num_followers": 865139,
+  "description": "Cosmo's Midnight sounding amazing as always \ud83c\udf1d  metropolis is your home for the best indie dance",
+  "num_followers": 865105,
   "original_name": "metropolis",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAwp8gsC5Vd9w1SZ7sC8W+Qse5ep",
+  "snapshot_id": "AAAAAEjXylS+5YCfTJCD4E6vZLwenoW3",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:01:55",
+      "album": {
+        "name": "Feelin You",
+        "url": "https://open.spotify.com/album/053kWUeZvDQmjchOddr1bm"
+      },
+      "artists": [
+        {
+          "name": "Cosmo's Midnight",
+          "url": "https://open.spotify.com/artist/4VivsO1n4n2Mi2Btyb5gfL"
+        },
+        {
+          "name": "Sofia D'Angelo",
+          "url": "https://open.spotify.com/artist/4dZ7XqXL0hD6rSIkUs11b5"
+        }
+      ],
+      "duration_ms": 218144,
+      "name": "Feelin You",
+      "url": "https://open.spotify.com/track/7Il3gxs20qvkdZRRB9emdN"
+    },
     {
       "added_at": "2026-11-13 05:01:44",
       "album": {
@@ -25,44 +45,28 @@
       "url": "https://open.spotify.com/track/6UzH32c5VrLD7bKCQFsg2p"
     },
     {
-      "added_at": "2026-11-20 05:01:12",
+      "added_at": "2026-12-04 05:01:55",
       "album": {
-        "name": "Secret",
-        "url": "https://open.spotify.com/album/4T1FH6O9joSf1bSam4vCdC"
+        "name": "lucky2",
+        "url": "https://open.spotify.com/album/4TRz8ccRvu3wXia4wwgDUX"
       },
       "artists": [
         {
-          "name": "3DDY",
-          "url": "https://open.spotify.com/artist/7D53TPVCnMEjMMKP9EKv8q"
+          "name": "Fcukers",
+          "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO"
         },
         {
-          "name": "Gloria Maxi",
-          "url": "https://open.spotify.com/artist/3eEmoc45F5flCsdOvnhrRd"
-        }
-      ],
-      "duration_ms": 180917,
-      "name": "Secret",
-      "url": "https://open.spotify.com/track/4AXzlMc95oiWZRWPSu9hiv"
-    },
-    {
-      "added_at": "2026-11-13 05:01:44",
-      "album": {
-        "name": "I Still Want You",
-        "url": "https://open.spotify.com/album/69e5x0yppaBzFl3Qy4AQty"
-      },
-      "artists": [
-        {
-          "name": "No Suits",
-          "url": "https://open.spotify.com/artist/1B62oENW0VGjnBBUvwkYtX"
+          "name": "Cassius",
+          "url": "https://open.spotify.com/artist/4sf3QZW8a3xZ14IGsOAzoy"
         },
         {
-          "name": "MAE",
-          "url": "https://open.spotify.com/artist/6NfUUJWRYeDZxC8TXfSeKJ"
+          "name": "Uffie",
+          "url": "https://open.spotify.com/artist/2s6lxOYvvCvzpHtd3VyuMj"
         }
       ],
-      "duration_ms": 196564,
-      "name": "I Still Want You",
-      "url": "https://open.spotify.com/track/13wFtxe5iYKnUEpdnUw9Cx"
+      "duration_ms": 185586,
+      "name": "lucky2",
+      "url": "https://open.spotify.com/track/2zljh354j3qDj79AUyLa1t"
     },
     {
       "added_at": "2026-10-16 04:02:04",
@@ -85,6 +89,86 @@
       "url": "https://open.spotify.com/track/08DdQe8ybw5ya8ZMeYXkIu"
     },
     {
+      "added_at": "2026-11-13 05:01:44",
+      "album": {
+        "name": "I Still Want You",
+        "url": "https://open.spotify.com/album/69e5x0yppaBzFl3Qy4AQty"
+      },
+      "artists": [
+        {
+          "name": "No Suits",
+          "url": "https://open.spotify.com/artist/1B62oENW0VGjnBBUvwkYtX"
+        },
+        {
+          "name": "MAE",
+          "url": "https://open.spotify.com/artist/6NfUUJWRYeDZxC8TXfSeKJ"
+        }
+      ],
+      "duration_ms": 196564,
+      "name": "I Still Want You",
+      "url": "https://open.spotify.com/track/13wFtxe5iYKnUEpdnUw9Cx"
+    },
+    {
+      "added_at": "2026-12-04 05:01:55",
+      "album": {
+        "name": "Red Wine",
+        "url": "https://open.spotify.com/album/4Ru6d7ppQWNrpX9FbNSL6S"
+      },
+      "artists": [
+        {
+          "name": "GEE LEE",
+          "url": "https://open.spotify.com/artist/77uLXqHKG5n6UYMUr0b0e5"
+        },
+        {
+          "name": "Hutcher",
+          "url": "https://open.spotify.com/artist/2nwnPxZXwF9Mfaik9pQNXI"
+        },
+        {
+          "name": "Tentendo",
+          "url": "https://open.spotify.com/artist/3eUpxakSdjFZ5ROQKgfL2W"
+        },
+        {
+          "name": "MXXWLL",
+          "url": "https://open.spotify.com/artist/2KAcGNHkwCFJb7w19oaqmU"
+        }
+      ],
+      "duration_ms": 238817,
+      "name": "Red Wine",
+      "url": "https://open.spotify.com/track/6hPeHtTiDehuLGnz8PcTs3"
+    },
+    {
+      "added_at": "2026-12-04 05:01:55",
+      "album": {
+        "name": "Rekt (pt II)",
+        "url": "https://open.spotify.com/album/0KkWFqxwCP3ojP1cfEuFvH"
+      },
+      "artists": [
+        {
+          "name": "TEED",
+          "url": "https://open.spotify.com/artist/0g3NiCRhEv7M4SEDMrpItN"
+        }
+      ],
+      "duration_ms": 278219,
+      "name": "Rekt (pt II)",
+      "url": "https://open.spotify.com/track/4sD7fsY8PnlHr9UZPSltxI"
+    },
+    {
+      "added_at": "2026-11-13 05:01:44",
+      "album": {
+        "name": "tea party",
+        "url": "https://open.spotify.com/album/7rXG9wQpTNZaRE0f0nvRKz"
+      },
+      "artists": [
+        {
+          "name": "moonvine",
+          "url": "https://open.spotify.com/artist/5xSy1py3vJMMbZfwCPZHDF"
+        }
+      ],
+      "duration_ms": 121333,
+      "name": "tea party",
+      "url": "https://open.spotify.com/track/4Ld9itujTC7hLw1eFg1UdW"
+    },
+    {
       "added_at": "2026-11-20 05:01:12",
       "album": {
         "name": "Me In Your Head",
@@ -105,36 +189,32 @@
       "url": "https://open.spotify.com/track/7vQXPJFTVl9co8Fxqeb4yq"
     },
     {
-      "added_at": "2026-11-13 05:01:44",
+      "added_at": "2026-12-04 05:01:55",
       "album": {
-        "name": "tea party",
-        "url": "https://open.spotify.com/album/7rXG9wQpTNZaRE0f0nvRKz"
+        "name": "Nuova Persona",
+        "url": "https://open.spotify.com/album/13Mvraki4xdgXM0f3hmx22"
       },
       "artists": [
         {
-          "name": "moonvine",
-          "url": "https://open.spotify.com/artist/5xSy1py3vJMMbZfwCPZHDF"
-        }
-      ],
-      "duration_ms": 121333,
-      "name": "tea party",
-      "url": "https://open.spotify.com/track/4Ld9itujTC7hLw1eFg1UdW"
-    },
-    {
-      "added_at": "2026-11-06 05:01:12",
-      "album": {
-        "name": "Feels Right",
-        "url": "https://open.spotify.com/album/4TNQ25B1pzIYnB62jSmxw9"
-      },
-      "artists": [
+          "name": "Fundido",
+          "url": "https://open.spotify.com/artist/1to9uaFDyrcHAbK8PUhXfh"
+        },
         {
-          "name": "Nao",
-          "url": "https://open.spotify.com/artist/1iIbF9CDPDhOXepmwAxQBi"
+          "name": "Nieri",
+          "url": "https://open.spotify.com/artist/0208Hg5nvzWSEUaS24p5cz"
+        },
+        {
+          "name": "Justin Strauss",
+          "url": "https://open.spotify.com/artist/0Ffu60mxLNLa7b7Z3VSS01"
+        },
+        {
+          "name": "La Piscina",
+          "url": "https://open.spotify.com/artist/4phkjavwkiBMcaK44GhQHj"
         }
       ],
-      "duration_ms": 218260,
-      "name": "ESPOIR",
-      "url": "https://open.spotify.com/track/5kQ4PsjOxKx9krM47EB9WE"
+      "duration_ms": 283278,
+      "name": "Nuova Persona - (Justin Strauss En La Piscina Remix) (Edit)",
+      "url": "https://open.spotify.com/track/48BShkp4RNxk1OQxvdtki6"
     },
     {
       "added_at": "2026-10-09 04:02:18",
@@ -167,6 +247,66 @@
       "duration_ms": 188702,
       "name": "SL670",
       "url": "https://open.spotify.com/track/68IQrHbZiRzEXEO33IDxFm"
+    },
+    {
+      "added_at": "2026-12-04 05:01:55",
+      "album": {
+        "name": "Two Of Us",
+        "url": "https://open.spotify.com/album/7KuTC0j25Bvcvtv9aMOndT"
+      },
+      "artists": [
+        {
+          "name": "Riva Starr",
+          "url": "https://open.spotify.com/artist/1TRFAJu3Cw64APToZaGk9D"
+        },
+        {
+          "name": "Tamaraebi",
+          "url": "https://open.spotify.com/artist/5PRqaEB5d1aoPXZzCHNmoZ"
+        },
+        {
+          "name": "Soul Speech",
+          "url": "https://open.spotify.com/artist/1EAcO01N3yXpUGqhCJjPiT"
+        }
+      ],
+      "duration_ms": 185341,
+      "name": "Two Of Us",
+      "url": "https://open.spotify.com/track/34gHPOvuNnF7V5f3Yw5gBY"
+    },
+    {
+      "added_at": "2026-12-04 05:01:55",
+      "album": {
+        "name": "Klouds Will Carry Me To Sleep (Peaches Remix)",
+        "url": "https://open.spotify.com/album/19EfzP2kcNpSglAcU59WOh"
+      },
+      "artists": [
+        {
+          "name": "Gelli Haha",
+          "url": "https://open.spotify.com/artist/4O0acxqHYUQGGMqOICiSeI"
+        },
+        {
+          "name": "Peaches",
+          "url": "https://open.spotify.com/artist/1gkSl4XpHIHI4I1WQbfXOE"
+        }
+      ],
+      "duration_ms": 245235,
+      "name": "Klouds Will Carry Me To Sleep - Peaches Remix",
+      "url": "https://open.spotify.com/track/05d30WbI7PeWxGOTaicQDd"
+    },
+    {
+      "added_at": "2026-11-06 05:01:12",
+      "album": {
+        "name": "Feels Right",
+        "url": "https://open.spotify.com/album/4TNQ25B1pzIYnB62jSmxw9"
+      },
+      "artists": [
+        {
+          "name": "Nao",
+          "url": "https://open.spotify.com/artist/1iIbF9CDPDhOXepmwAxQBi"
+        }
+      ],
+      "duration_ms": 218260,
+      "name": "ESPOIR",
+      "url": "https://open.spotify.com/track/5kQ4PsjOxKx9krM47EB9WE"
     },
     {
       "added_at": "2026-11-13 05:01:44",
@@ -411,6 +551,26 @@
       "duration_ms": 194431,
       "name": "Dance It Out",
       "url": "https://open.spotify.com/track/1al9nKR0YXCPEX0JbTSIRA"
+    },
+    {
+      "added_at": "2026-11-20 05:01:12",
+      "album": {
+        "name": "Secret",
+        "url": "https://open.spotify.com/album/4T1FH6O9joSf1bSam4vCdC"
+      },
+      "artists": [
+        {
+          "name": "3DDY",
+          "url": "https://open.spotify.com/artist/7D53TPVCnMEjMMKP9EKv8q"
+        },
+        {
+          "name": "Gloria Maxi",
+          "url": "https://open.spotify.com/artist/3eEmoc45F5flCsdOvnhrRd"
+        }
+      ],
+      "duration_ms": 180917,
+      "name": "Secret",
+      "url": "https://open.spotify.com/track/4AXzlMc95oiWZRWPSu9hiv"
     },
     {
       "added_at": "2026-11-13 05:01:44",
@@ -741,22 +901,6 @@
       "url": "https://open.spotify.com/track/7Im3WV5PgWf9BxARvEhkPz"
     },
     {
-      "added_at": "2026-09-11 04:02:15",
-      "album": {
-        "name": "Nosebleeds",
-        "url": "https://open.spotify.com/album/6uYtjltsjNgIJIb5Uuq8eH"
-      },
-      "artists": [
-        {
-          "name": "Yes Boone",
-          "url": "https://open.spotify.com/artist/38AjHGnP1jV6bCn2fnx4F5"
-        }
-      ],
-      "duration_ms": 192855,
-      "name": "Nosebleeds",
-      "url": "https://open.spotify.com/track/4nL8u0wNU4jUPNf0CnKzbp"
-    },
-    {
       "added_at": "2026-10-09 04:02:18",
       "album": {
         "name": "Sunshine",
@@ -805,22 +949,6 @@
       "url": "https://open.spotify.com/track/1NBv7FQrdPomUgceVWawKX"
     },
     {
-      "added_at": "2026-10-02 04:02:21",
-      "album": {
-        "name": "JUMP ON IT",
-        "url": "https://open.spotify.com/album/0C3UIzYBdYk7Scrz2wreGM"
-      },
-      "artists": [
-        {
-          "name": "LOVE LANGUAGE",
-          "url": "https://open.spotify.com/artist/1S6Yd5OflS0VBmlfxlSoTM"
-        }
-      ],
-      "duration_ms": 255390,
-      "name": "JUMP ON IT",
-      "url": "https://open.spotify.com/track/2AonJGyraEhCrpjAv3Qp7b"
-    },
-    {
       "added_at": "2026-09-25 04:02:12",
       "album": {
         "name": "Heavenly Sea",
@@ -855,58 +983,6 @@
       "duration_ms": 262956,
       "name": "SOJU AGAIN",
       "url": "https://open.spotify.com/track/4hWE6urWGn5hwlu6oF8Kib"
-    },
-    {
-      "added_at": "2026-10-02 04:02:21",
-      "album": {
-        "name": "Make My Body Move Again",
-        "url": "https://open.spotify.com/album/5kmxa6mf8SJgpg0H4AyitI"
-      },
-      "artists": [
-        {
-          "name": "MLF",
-          "url": "https://open.spotify.com/artist/0CjhUACd0GPS2hBPZZIoQi"
-        },
-        {
-          "name": "Axel Boman",
-          "url": "https://open.spotify.com/artist/59qo8jHDlC1i30HVjQQW3O"
-        }
-      ],
-      "duration_ms": 251272,
-      "name": "Make My Body Move Again - Axel Boman Edit",
-      "url": "https://open.spotify.com/track/1X5bAMGmKoHu2fYckEejRO"
-    },
-    {
-      "added_at": "2026-10-02 04:02:21",
-      "album": {
-        "name": "Picking Sides",
-        "url": "https://open.spotify.com/album/6bXQYo7BkOEEYTMo8p4cTe"
-      },
-      "artists": [
-        {
-          "name": "Disfreq",
-          "url": "https://open.spotify.com/artist/2r6S8dhE6TLxyYJndSd345"
-        }
-      ],
-      "duration_ms": 181732,
-      "name": "Picking Sides",
-      "url": "https://open.spotify.com/track/6Mh9cogR0TX3b2gkpEvnMa"
-    },
-    {
-      "added_at": "2026-09-25 04:02:12",
-      "album": {
-        "name": "Feel At Home",
-        "url": "https://open.spotify.com/album/6r4EIWWuvehofN8G6BCpFG"
-      },
-      "artists": [
-        {
-          "name": "ISHA",
-          "url": "https://open.spotify.com/artist/55hWeru6WpyvzFME9pokm5"
-        }
-      ],
-      "duration_ms": 145822,
-      "name": "Feel At Home",
-      "url": "https://open.spotify.com/track/4RZHzZtfExcjFAqgFtwwrZ"
     },
     {
       "added_at": "2026-09-04 04:26:07",
@@ -1001,22 +1077,6 @@
       "url": "https://open.spotify.com/track/2LfIvkV7kBvqo3tx1H9sqw"
     },
     {
-      "added_at": "2026-08-21 04:02:03",
-      "album": {
-        "name": "catch me if you can",
-        "url": "https://open.spotify.com/album/42RpxhGSGMrQMbOLIqKTZE"
-      },
-      "artists": [
-        {
-          "name": "moonvine",
-          "url": "https://open.spotify.com/artist/5xSy1py3vJMMbZfwCPZHDF"
-        }
-      ],
-      "duration_ms": 169846,
-      "name": "catch me if you can",
-      "url": "https://open.spotify.com/track/4tloBnrmsdF3lDDCMRQbJA"
-    },
-    {
       "added_at": "2026-09-22 18:18:16",
       "album": {
         "name": "Wish You Luck",
@@ -1087,26 +1147,6 @@
       "duration_ms": 210028,
       "name": "Jersey (feat. Jam City)",
       "url": "https://open.spotify.com/track/2edXxLt3xK8NR8uJ5yIxmk"
-    },
-    {
-      "added_at": "2026-09-25 04:02:12",
-      "album": {
-        "name": "I can send you to space (Will Saul Remix)",
-        "url": "https://open.spotify.com/album/0GSvV6rrMY1XMKqehFNh1f"
-      },
-      "artists": [
-        {
-          "name": "Bambounou",
-          "url": "https://open.spotify.com/artist/48P6su5lHrVCZtJVXMjJnX"
-        },
-        {
-          "name": "Will Saul",
-          "url": "https://open.spotify.com/artist/3qtVupTIjHwH8BLBZXog53"
-        }
-      ],
-      "duration_ms": 464858,
-      "name": "I can send you to space - Will Saul Remix",
-      "url": "https://open.spotify.com/track/0soGbdnO5XCXzvMl3Y9kig"
     },
     {
       "added_at": "2026-08-14 04:02:00",

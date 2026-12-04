@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-11-11",
-  "description": "En modo: simulacro navide\u00f1o \ud83c\udf84 \ud83c\udf85\ud83c\udffc",
+  "description": "Presentando a: Los Tres Reyes Magos y el que se perdi\u00f3 \ud83d\udc51 \ud83d\udc51 \ud83d\udc51 Con Fruko, Joe Arroyo y Rodolfo Aicardi en portada.",
   "name": "M\u00fasica Decembrina",
   "tracks": [
     {
@@ -1902,7 +1902,7 @@
       ],
       "date_added": "2023-12-20",
       "date_added_asterisk": false,
-      "date_removed": "2025-11-29",
+      "date_removed": null,
       "duration_ms": 243086,
       "name": "Distancia",
       "url": "https://open.spotify.com/track/1uCs7r1Col4jCPsfMrVUwS"
@@ -3282,7 +3282,7 @@
       ],
       "date_added": "2023-12-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-14",
+      "date_removed": null,
       "duration_ms": 244608,
       "name": "En Mi Pensamiento (Te Necesito)",
       "url": "https://open.spotify.com/track/4yXMkjU2NQkF2mFipkTF4q"
@@ -3804,7 +3804,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 173800,
       "name": "Juanita Bonita",
       "url": "https://open.spotify.com/track/2NfVzt5hIFhLhJvVxNzgRK"
@@ -4504,7 +4504,7 @@
       ],
       "date_added": "2026-02-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 335626,
       "name": "La Vamo a Tumbar",
       "url": "https://open.spotify.com/track/5dmXJosu601fRpmS0FBMbj"
@@ -5364,7 +5364,7 @@
       ],
       "date_added": "2023-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 156467,
       "name": "Mar\u00eda Teresa",
       "url": "https://open.spotify.com/track/6lWukOjF9fOuvP54733WbK"
@@ -5829,6 +5829,28 @@
     },
     {
       "album": {
+        "name": "Modita Antigua",
+        "url": "https://open.spotify.com/album/5YbfMA0xnWlvU0pw6Liim2"
+      },
+      "artists": [
+        {
+          "name": "Ryan Castro",
+          "url": "https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz"
+        },
+        {
+          "name": "SOG",
+          "url": "https://open.spotify.com/artist/18dspUI6gqabm5XCC2RcUD"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175428,
+      "name": "Modita Antigua",
+      "url": "https://open.spotify.com/track/1eyNaXZnDLAahd3HdR0XgP"
+    },
+    {
+      "album": {
         "name": "Para Bailar y Bailar con El Cuarteto Imperial",
         "url": "https://open.spotify.com/album/6Fc5kI4aGrWAEH067iJQmd"
       },
@@ -5862,6 +5884,28 @@
       "duration_ms": 479480,
       "name": "Mosaico de Merengues - Rio Manzanares / La Lora / Hace un Mes / La Cinta Verde / El Perico / Se Enamor\u00f3 de Manuel / El P\u00e1jaro Amarillo / El Gavil\u00e1n",
       "url": "https://open.spotify.com/track/71boEve6Xf0iiORrgVkwiP"
+    },
+    {
+      "album": {
+        "name": "Moster Inc.",
+        "url": "https://open.spotify.com/album/50xxB2pic5SGoIuz7ytPMW"
+      },
+      "artists": [
+        {
+          "name": "Carlos Vives",
+          "url": "https://open.spotify.com/artist/4vhNDa5ycK0ST968ek7kRr"
+        },
+        {
+          "name": "Juanes",
+          "url": "https://open.spotify.com/artist/0UWZUmn7sybxMCqrw9tGa7"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217570,
+      "name": "Moster Inc.",
+      "url": "https://open.spotify.com/track/6m9s0UcNccuLB270vibYVF"
     },
     {
       "album": {
@@ -7282,7 +7326,7 @@
       ],
       "date_added": "2026-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 167884,
       "name": "Sabes",
       "url": "https://open.spotify.com/track/08ids3UHTUOWvz9IfHUAFV"

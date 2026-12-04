@@ -1,591 +1,31 @@
 {
-  "description": "This year's new country holiday songs! Cover: Ingrid Andress",
-  "num_followers": 12861,
+  "description": "This year's new country holiday songs! Cover: Ashley Cooke",
+  "num_followers": 12877,
   "original_name": "New Country Christmas",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAG6xUTDlveGYXt7RtAnFdE1NnKpg",
+  "snapshot_id": "AAAAACWllNsWN6SiTGQbw527RNRdAXc1",
   "tracks": [
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
-        "name": "Santa Claus Is Comin' To Town",
-        "url": "https://open.spotify.com/album/5rMSqfOfN6y8AQK3hwjbCO"
+        "name": "wrapped",
+        "url": "https://open.spotify.com/album/0I8rdVH8xmtoNLSs5wfuG4"
       },
       "artists": [
         {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+          "name": "Ashley Cooke",
+          "url": "https://open.spotify.com/artist/2qwXeRk8VBAegbUnf3xdyi"
         }
       ],
-      "duration_ms": 151040,
-      "name": "Santa Claus Is Comin' To Town",
-      "url": "https://open.spotify.com/track/2fSJL4jfb6AKz0eDvVn1M1"
+      "duration_ms": 170800,
+      "name": "wrapped",
+      "url": "https://open.spotify.com/track/4P9G6gHP2NnNXhwDA3qVuB"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "With You Christmas Eve",
-        "url": "https://open.spotify.com/album/7Ftj5arxbUlhjNhhUVeI3w"
-      },
-      "artists": [
-        {
-          "name": "Midland",
-          "url": "https://open.spotify.com/artist/1DTZRmlVZBxx2wRQBtx6yi"
-        }
-      ],
-      "duration_ms": 259853,
-      "name": "With You Christmas Eve",
-      "url": "https://open.spotify.com/track/1FebnUsbPM98yMwVZNO99p"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Best Part of Christmas",
-        "url": "https://open.spotify.com/album/2zrrVLiRfaN0JolzhjF9qh"
-      },
-      "artists": [
-        {
-          "name": "Meghan Patrick",
-          "url": "https://open.spotify.com/artist/5bQxLohAAiOat0EMYuHjzJ"
-        },
-        {
-          "name": "Mitchell Tenpenny",
-          "url": "https://open.spotify.com/artist/1p6CdzJRoicjRcSdWoB9Qc"
-        }
-      ],
-      "duration_ms": 197460,
-      "name": "Christmas Kisses",
-      "url": "https://open.spotify.com/track/65C5qFME49TCZPN3HFo0O3"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Snowed In With Me",
-        "url": "https://open.spotify.com/album/2j7BarIpVo1yEXEphxuf3g"
-      },
-      "artists": [
-        {
-          "name": "Ingrid Andress",
-          "url": "https://open.spotify.com/artist/0jPnVIasXzBYjrlpO5irii"
-        }
-      ],
-      "duration_ms": 188557,
-      "name": "Snowed In With Me",
-      "url": "https://open.spotify.com/track/3hdaU2rPibQW0AgFE2a467"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Last Christmas",
-        "url": "https://open.spotify.com/album/0CNARSoYjYRPPBWqczgUVU"
-      },
-      "artists": [
-        {
-          "name": "Gareth",
-          "url": "https://open.spotify.com/artist/0r0HGFrFjLgQZch834rCSq"
-        }
-      ],
-      "duration_ms": 212666,
-      "name": "Last Christmas",
-      "url": "https://open.spotify.com/track/6aeRxaKlhnqHTDmXDfniX9"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Leroy The Redneck Reindeer",
-        "url": "https://open.spotify.com/album/5ba3IUM1aSlMgZj1R0bvED"
-      },
-      "artists": [
-        {
-          "name": "Kenny Whitmire",
-          "url": "https://open.spotify.com/artist/2LCnNZoA4EmYW1RgZS6R1N"
-        },
-        {
-          "name": "Tyce Delk",
-          "url": "https://open.spotify.com/artist/75jIXNJTz4SWN3gNpKGy6f"
-        }
-      ],
-      "duration_ms": 196093,
-      "name": "Leroy The Redneck Reindeer (with Tyce Delk)",
-      "url": "https://open.spotify.com/track/16yYYRNCb5Lx7KqyTcvxCN"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Santa, I Can Explain",
-        "url": "https://open.spotify.com/album/0fZgBHDhSt9qnTsOo2vZcj"
-      },
-      "artists": [
-        {
-          "name": "Julia Cole",
-          "url": "https://open.spotify.com/artist/48rpE75ZIsnfNFyojfYene"
-        },
-        {
-          "name": "Chanel Yates",
-          "url": "https://open.spotify.com/artist/5YABtAJlBJAzqxfIJA4nQd"
-        }
-      ],
-      "duration_ms": 153553,
-      "name": "Santa, I Can Explain",
-      "url": "https://open.spotify.com/track/07t9oYCdVhiOwHFjLdf6UT"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "J.O.Y.",
-        "url": "https://open.spotify.com/album/2xvfq7di1InCuDUkQolymX"
-      },
-      "artists": [
-        {
-          "name": "Gretchen Wilson",
-          "url": "https://open.spotify.com/artist/0IdYRFTswLdsGwSnzOaGNF"
-        }
-      ],
-      "duration_ms": 166023,
-      "name": "J.O.Y.",
-      "url": "https://open.spotify.com/track/4a2sc1agiYUQZMSjDPE5Dg"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "White Christmas",
-        "url": "https://open.spotify.com/album/2DqrIDtsMiWnpQj1nGEoaH"
-      },
-      "artists": [
-        {
-          "name": "Caylee Hammack",
-          "url": "https://open.spotify.com/artist/1ok6sI97SuTRNc7Hjj7Uj9"
-        }
-      ],
-      "duration_ms": 177173,
-      "name": "White Christmas",
-      "url": "https://open.spotify.com/track/6REo9jyRDwtxUitmDINr1T"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "I'll Be Home for Christmas",
-        "url": "https://open.spotify.com/album/2hynGJg2KmmD1bHVeMJN1Z"
-      },
-      "artists": [
-        {
-          "name": "Tenille Arts",
-          "url": "https://open.spotify.com/artist/0gSAxSvAApQc71cTpoXDFu"
-        }
-      ],
-      "duration_ms": 180800,
-      "name": "I'll Be Home for Christmas",
-      "url": "https://open.spotify.com/track/1HPO3zdIF4B2A5wV47Txj0"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Christmas on the Beach",
-        "url": "https://open.spotify.com/album/76E70OVYEv41Y8EdJepbJR"
-      },
-      "artists": [
-        {
-          "name": "Smithfield",
-          "url": "https://open.spotify.com/artist/1aPmWgDU4JXEWg1d2BwH5M"
-        }
-      ],
-      "duration_ms": 170027,
-      "name": "Christmas on the Beach",
-      "url": "https://open.spotify.com/track/1WxrrWecAEh8KhEYNknoyn"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "I Hate Christmas",
-        "url": "https://open.spotify.com/album/2I6tQXBGSieGrq5zDIEdgj"
-      },
-      "artists": [
-        {
-          "name": "Kylie Morgan",
-          "url": "https://open.spotify.com/artist/3g2yaL04Uapb5fxmwsUZgV"
-        }
-      ],
-      "duration_ms": 146878,
-      "name": "I Hate Christmas",
-      "url": "https://open.spotify.com/track/1HFWW9XofvJpwBIHImqJpD"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Camo for Christmas",
-        "url": "https://open.spotify.com/album/4TSrFnyo8IK1P3gaa9NOdU"
-      },
-      "artists": [
-        {
-          "name": "Trea Landon",
-          "url": "https://open.spotify.com/artist/0uzF7KK6coJpJvOW6Vrv1H"
-        }
-      ],
-      "duration_ms": 171520,
-      "name": "Camo for Christmas",
-      "url": "https://open.spotify.com/track/1EhF0gSghIa9JrOnW3bB3h"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "O Holy Night",
-        "url": "https://open.spotify.com/album/6V8sOWzQ11ldDHZXzrntdn"
-      },
-      "artists": [
-        {
-          "name": "Paul Cauthen",
-          "url": "https://open.spotify.com/artist/6yHM0XQEdu9sIlbILMaKBp"
-        }
-      ],
-      "duration_ms": 250896,
-      "name": "O Holy Night",
-      "url": "https://open.spotify.com/track/5l7iSMdGK03Cikeb47segj"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "X in Christmas",
-        "url": "https://open.spotify.com/album/7mg2SZPQ3HeWVOSouGxuwl"
-      },
-      "artists": [
-        {
-          "name": "Jenna Davis",
-          "url": "https://open.spotify.com/artist/6oXQgzqvbeAem9kPX0pXnD"
-        }
-      ],
-      "duration_ms": 194623,
-      "name": "X in Christmas",
-      "url": "https://open.spotify.com/track/6CZryVIiTm7MWY9uvhbtiI"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Kissing You on Christmas",
-        "url": "https://open.spotify.com/album/4Q7CVZBN7Lxrx0Te7ZNuZ6"
-      },
-      "artists": [
-        {
-          "name": "Lakelin Lemmings",
-          "url": "https://open.spotify.com/artist/6rD2PsyfQ3F86DbVnjVSn2"
-        }
-      ],
-      "duration_ms": 195241,
-      "name": "Kissing You on Christmas",
-      "url": "https://open.spotify.com/track/2FqPnR2uU7jG7Abd8F3rV6"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Gone For Christmas",
-        "url": "https://open.spotify.com/album/2hZ1tluYGqVL8gr3kxA0QE"
-      },
-      "artists": [
-        {
-          "name": "The Swon Brothers",
-          "url": "https://open.spotify.com/artist/1nf0nRF0W4ybnJdda00pKY"
-        }
-      ],
-      "duration_ms": 167571,
-      "name": "Gone For Christmas",
-      "url": "https://open.spotify.com/track/33WDUjCGXwLfCzR1ATio4t"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Single Belle",
-        "url": "https://open.spotify.com/album/0429eqh9qy8W0Nvpe5xc47"
-      },
-      "artists": [
-        {
-          "name": "Tatum Scott",
-          "url": "https://open.spotify.com/artist/7qnInIoAbmwOwIVkOgQCwy"
-        }
-      ],
-      "duration_ms": 171126,
-      "name": "Single Belle",
-      "url": "https://open.spotify.com/track/58et9Puxu1IuHHUTFqXBty"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "12 TWENTY 5IVE",
-        "url": "https://open.spotify.com/album/2bwiNn7tT1EnniJwIUH0PQ"
-      },
-      "artists": [
-        {
-          "name": "The War And Treaty",
-          "url": "https://open.spotify.com/artist/6HhV0jtMMK5HYnYgG0xgtz"
-        }
-      ],
-      "duration_ms": 222549,
-      "name": "O Holy Night",
-      "url": "https://open.spotify.com/track/2nHVXjrP1goDay3cQuKpKq"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Meet Me Under The Mistletoe",
-        "url": "https://open.spotify.com/album/3YlcU7fCvOG14TXxmEpySO"
-      },
-      "artists": [
-        {
-          "name": "Tyla Rodrigues",
-          "url": "https://open.spotify.com/artist/5SwnYxaLFxCb2LQ7Kl7JAV"
-        }
-      ],
-      "duration_ms": 167453,
-      "name": "Meet Me Under The Mistletoe",
-      "url": "https://open.spotify.com/track/2NnCcY7h7IraxIxUn5b4mF"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Christmas List",
-        "url": "https://open.spotify.com/album/3wQIW2YfCu0PnzlaEo2Dxp"
-      },
-      "artists": [
-        {
-          "name": "Morgan Wade",
-          "url": "https://open.spotify.com/artist/4eYE8Z6cfEHEdG22lTyucP"
-        }
-      ],
-      "duration_ms": 215675,
-      "name": "Christmas List",
-      "url": "https://open.spotify.com/track/67V2i0ZWDs0yJK3t0VwntH"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "I'll Be Home For Christmas",
-        "url": "https://open.spotify.com/album/04j1nAJ91R6zfLr0Ha8DZH"
-      },
-      "artists": [
-        {
-          "name": "Colton Dawson",
-          "url": "https://open.spotify.com/artist/6JlJsYnStS2L1D06mgFHjg"
-        }
-      ],
-      "duration_ms": 336693,
-      "name": "I'll Be Home For Christmas",
-      "url": "https://open.spotify.com/track/7wJaDvOE3wdzGAUIpUqZNb"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Hard Candy Christmas",
-        "url": "https://open.spotify.com/album/2ZOIKBm9H39w1L6sQ7TbXe"
-      },
-      "artists": [
-        {
-          "name": "Maddie Lenhart",
-          "url": "https://open.spotify.com/artist/2vqBHPrnigNJCWusHebgMV"
-        }
-      ],
-      "duration_ms": 191875,
-      "name": "Hard Candy Christmas",
-      "url": "https://open.spotify.com/track/7EOiKLOogt6Tf2Ow5VhJ4t"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Reason For The Season",
-        "url": "https://open.spotify.com/album/5D8cyBYo45sHLdICvd2lNz"
-      },
-      "artists": [
-        {
-          "name": "Chris Janson",
-          "url": "https://open.spotify.com/artist/60gmlHZmT16wiO9GiXKYK9"
-        }
-      ],
-      "duration_ms": 190608,
-      "name": "Reason For The Season",
-      "url": "https://open.spotify.com/track/1Co8FViCttn8BCcwyNvDE6"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Holly Jolly Christmas",
-        "url": "https://open.spotify.com/album/1MOEpCJkW2gAQo7T5uinpW"
-      },
-      "artists": [
-        {
-          "name": "Jessie James Decker",
-          "url": "https://open.spotify.com/artist/0GzIauSfKRc5BlNXpTWAGz"
-        },
-        {
-          "name": "Jo Dee Messina",
-          "url": "https://open.spotify.com/artist/3ltFy7g6KKQPPttsdOMlq3"
-        }
-      ],
-      "duration_ms": 134153,
-      "name": "Holly Jolly Christmas",
-      "url": "https://open.spotify.com/track/6s0T4MKJKuadFEAehLDrab"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Back Home Christmas",
-        "url": "https://open.spotify.com/album/6kjNEWOQF9AYcjiyCYX2qq"
-      },
-      "artists": [
-        {
-          "name": "High Valley",
-          "url": "https://open.spotify.com/artist/5sQqZtsAbXAoAnvA8iN9kN"
-        }
-      ],
-      "duration_ms": 205719,
-      "name": "Make You Mine - Christmas",
-      "url": "https://open.spotify.com/track/4vifuhkW1abpQ5i5cnmHjz"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "It's Gonna Snow",
-        "url": "https://open.spotify.com/album/4wfVThgHbNE8MZohHhWXUE"
-      },
-      "artists": [
-        {
-          "name": "Braden Hull",
-          "url": "https://open.spotify.com/artist/6HhLzHoMHji3wtrHBFqXbz"
-        }
-      ],
-      "duration_ms": 170463,
-      "name": "It's Gonna Snow",
-      "url": "https://open.spotify.com/track/2f5xOOZO8mX5MZCjy4SbGl"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Mary, Did You Know?",
-        "url": "https://open.spotify.com/album/6YdAZCrrfLkuymsgXB2MZ0"
-      },
-      "artists": [
-        {
-          "name": "Kinsley",
-          "url": "https://open.spotify.com/artist/7I1gwssPVIVURZ2EaBt2hU"
-        }
-      ],
-      "duration_ms": 214460,
-      "name": "Mary, Did You Know?",
-      "url": "https://open.spotify.com/track/0MAADLLPGtKzQIXy67xLt1"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Jayne Christmas",
-        "url": "https://open.spotify.com/album/3i0Sqvoxqe3gd8gO82rBxM"
-      },
-      "artists": [
-        {
-          "name": "Just Jayne",
-          "url": "https://open.spotify.com/artist/1ru5TgKifGAHTGB5mr4OxE"
-        }
-      ],
-      "duration_ms": 175524,
-      "name": "Santa Baby",
-      "url": "https://open.spotify.com/track/6O9o9QoIze9LVqQBYHXvg8"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Christmas Eve",
-        "url": "https://open.spotify.com/album/1J61XYNUWmbiGNIb4G2F2U"
-      },
-      "artists": [
-        {
-          "name": "Anna Rae",
-          "url": "https://open.spotify.com/artist/4aQ52tbH4voTjlrYduJkNA"
-        }
-      ],
-      "duration_ms": 257840,
-      "name": "Shouldn't It Be Christmas",
-      "url": "https://open.spotify.com/track/4Ht4fxnysX3NI8GMo5hDqe"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Merry, Merry Christmas Baby",
-        "url": "https://open.spotify.com/album/2rRJppcob92475iQAomdFM"
-      },
-      "artists": [
-        {
-          "name": "Dalton Davis",
-          "url": "https://open.spotify.com/artist/6J9RN4Pef3aGhMaIPt4d6B"
-        }
-      ],
-      "duration_ms": 208380,
-      "name": "Merry, Merry Christmas Baby",
-      "url": "https://open.spotify.com/track/6J8TlUIsFuq62QCv9nwm0I"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Florida Somewhere",
-        "url": "https://open.spotify.com/album/2YiAesrwbR26SrCKwEdsV1"
-      },
-      "artists": [
-        {
-          "name": "Madden Metcalf",
-          "url": "https://open.spotify.com/artist/6GtOqnhdtDDMhoNAf8ox1D"
-        }
-      ],
-      "duration_ms": 182497,
-      "name": "Florida Somewhere",
-      "url": "https://open.spotify.com/track/27IaURqrnZTtN4CCpOvAhW"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "It Ain't Christmas Time",
-        "url": "https://open.spotify.com/album/1oFsjwNkffMdKNM75EhlLQ"
-      },
-      "artists": [
-        {
-          "name": "Karissa Ella",
-          "url": "https://open.spotify.com/artist/60SgxHhlYxHNXdA6obPu6X"
-        }
-      ],
-      "duration_ms": 167174,
-      "name": "It Ain't Christmas Time",
-      "url": "https://open.spotify.com/track/5YT9YWosJN30TVYQxAmHst"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "Something To Believe In",
-        "url": "https://open.spotify.com/album/5hdIZH76EFIz9zmKEWkHib"
-      },
-      "artists": [
-        {
-          "name": "Dasha",
-          "url": "https://open.spotify.com/artist/7Ez6lTtSMjMf2YSYpukP1I"
-        }
-      ],
-      "duration_ms": 201666,
-      "name": "Something To Believe In",
-      "url": "https://open.spotify.com/track/1rm5dH9ImBKUgpx6xzPdAI"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "It's Beginning To Look A Lot Like Christmas",
-        "url": "https://open.spotify.com/album/4cR5n1PGL2ROVd8l9fDxZY"
-      },
-      "artists": [
-        {
-          "name": "Dan + Shay",
-          "url": "https://open.spotify.com/artist/7z5WFjZAIYejWy0NI5lv4T"
-        }
-      ],
-      "duration_ms": 135920,
-      "name": "It's Beginning To Look A Lot Like Christmas",
-      "url": "https://open.spotify.com/track/0U68mMLSwoessj3EGlaEn3"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
         "name": "Let It Snow! Let It Snow! Let It Snow! (feat. Meghan Trainor)",
         "url": "https://open.spotify.com/album/0oBqA7UCiAUM9chjGyKlnM"
@@ -605,87 +45,107 @@
       "url": "https://open.spotify.com/track/1GXnG9vkH3eMUGNapFd2U3"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
-        "name": "wrapped",
-        "url": "https://open.spotify.com/album/5YRVpljGiwjcVGQCblftzO"
+        "name": "It's Beginning To Look A Lot Like Christmas",
+        "url": "https://open.spotify.com/album/4cR5n1PGL2ROVd8l9fDxZY"
       },
       "artists": [
         {
-          "name": "Ashley Cooke",
-          "url": "https://open.spotify.com/artist/2qwXeRk8VBAegbUnf3xdyi"
+          "name": "Dan + Shay",
+          "url": "https://open.spotify.com/artist/7z5WFjZAIYejWy0NI5lv4T"
         }
       ],
-      "duration_ms": 138680,
-      "name": "secret santa",
-      "url": "https://open.spotify.com/track/0UH0HzKyrD4XpKuPbHGgDJ"
+      "duration_ms": 135920,
+      "name": "It's Beginning To Look A Lot Like Christmas",
+      "url": "https://open.spotify.com/track/0U68mMLSwoessj3EGlaEn3"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
-        "name": "A Very Band Perry Christmas",
-        "url": "https://open.spotify.com/album/6V4KNcyBVMMSDvPPHLxGxS"
+        "name": "Run Run Rudolph",
+        "url": "https://open.spotify.com/album/2zY7eN2JttpaRmulu4f36W"
       },
       "artists": [
         {
-          "name": "The Band Perry",
-          "url": "https://open.spotify.com/artist/75FnCoo4FBxH5K1Rrx0k5A"
+          "name": "Russell Dickerson",
+          "url": "https://open.spotify.com/artist/1E2AEtxaFaJtH0lO7kgNKw"
         }
       ],
-      "duration_ms": 237935,
-      "name": "All I Want For Christmas Is You",
-      "url": "https://open.spotify.com/track/5vBkp0GUvnw4inNer9c8KL"
+      "duration_ms": 154325,
+      "name": "Run Run Rudolph",
+      "url": "https://open.spotify.com/track/0KdRbQf8jmAUyWswnI50Ek"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
-        "name": "A Very Grace Christmas",
-        "url": "https://open.spotify.com/album/4hlwbCZXLAtkjFHNwJTICr"
+        "name": "Santa Claus Is Comin' To Town",
+        "url": "https://open.spotify.com/album/5rMSqfOfN6y8AQK3hwjbCO"
       },
       "artists": [
         {
-          "name": "Grace Tyler",
-          "url": "https://open.spotify.com/artist/7rJg0c4D0Xu1TtLmkaEMDH"
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
         }
       ],
-      "duration_ms": 171049,
-      "name": "Christmas in July",
-      "url": "https://open.spotify.com/track/5vvqRqpxUuALe6WS0PDlg5"
+      "duration_ms": 151040,
+      "name": "Santa Claus Is Comin' To Town",
+      "url": "https://open.spotify.com/track/2fSJL4jfb6AKz0eDvVn1M1"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
-        "name": "A Clay Walker Family Christmas",
-        "url": "https://open.spotify.com/album/30UEhg5YL3bvJjUhSmkOeM"
+        "name": "Mary, Did You Know?",
+        "url": "https://open.spotify.com/album/5g27oMpku2qrueMxkG85gB"
       },
       "artists": [
         {
-          "name": "Clay Walker",
-          "url": "https://open.spotify.com/artist/4MPkNgar5uTd8Sqvrr7par"
+          "name": "The Creekers",
+          "url": "https://open.spotify.com/artist/2Ee2dvrxHJvnpWgaqC5T0i"
+        },
+        {
+          "name": "The Band Loula",
+          "url": "https://open.spotify.com/artist/3BkvqhICmG3IyD4z9xGu7i"
         }
       ],
-      "duration_ms": 153360,
-      "name": "Jingle Bell Rock",
-      "url": "https://open.spotify.com/track/0PLZaX9mPzM8y6OBvi8gUP"
+      "duration_ms": 194262,
+      "name": "Mary, Did You Know?",
+      "url": "https://open.spotify.com/track/51g3B7QraMeZoSQnOxBZZt"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
-        "name": "My Kinda Christmas",
-        "url": "https://open.spotify.com/album/6fogaZTc5hLGDbKD8JPhQn"
+        "name": "King Size Bed",
+        "url": "https://open.spotify.com/album/2hTAyu2WI7NGKi8CZpuwgt"
       },
       "artists": [
         {
-          "name": "LOCASH",
-          "url": "https://open.spotify.com/artist/5IcGbIAgdns0R5EJKHMjCQ"
+          "name": "Scotty McCreery",
+          "url": "https://open.spotify.com/artist/6ZV6lGY0prbqpTD0Md8i29"
         }
       ],
-      "duration_ms": 181230,
-      "name": "My Kinda Christmas",
-      "url": "https://open.spotify.com/track/4r7LYpDFEOAS46qdjHwbfW"
+      "duration_ms": 196600,
+      "name": "King Size Bed",
+      "url": "https://open.spotify.com/track/5hVheB2BEydJG6n9lEc9Cg"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Something To Believe In",
+        "url": "https://open.spotify.com/album/5hdIZH76EFIz9zmKEWkHib"
+      },
+      "artists": [
+        {
+          "name": "Dasha",
+          "url": "https://open.spotify.com/artist/7Ez6lTtSMjMf2YSYpukP1I"
+        }
+      ],
+      "duration_ms": 201666,
+      "name": "Something To Believe In",
+      "url": "https://open.spotify.com/track/1rm5dH9ImBKUgpx6xzPdAI"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
       "album": {
         "name": "Pretty Paper",
         "url": "https://open.spotify.com/album/32QtuDgjI7DyC2Qml2XdOS"
@@ -705,7 +165,743 @@
       "url": "https://open.spotify.com/track/54fafGLl0DJqbYtTSwOkZh"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "White Christmas",
+        "url": "https://open.spotify.com/album/3lZstgDdP8HK7UhW8nbmMv"
+      },
+      "artists": [
+        {
+          "name": "Chayce Beckham",
+          "url": "https://open.spotify.com/artist/5ujvZU2thXjZgFKPUt1rDt"
+        }
+      ],
+      "duration_ms": 170439,
+      "name": "White Christmas",
+      "url": "https://open.spotify.com/track/0FLyIRYB5bLP3g4Twj2OeE"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Holly Jolly Christmas",
+        "url": "https://open.spotify.com/album/1MOEpCJkW2gAQo7T5uinpW"
+      },
+      "artists": [
+        {
+          "name": "Jessie James Decker",
+          "url": "https://open.spotify.com/artist/0GzIauSfKRc5BlNXpTWAGz"
+        },
+        {
+          "name": "Jo Dee Messina",
+          "url": "https://open.spotify.com/artist/3ltFy7g6KKQPPttsdOMlq3"
+        }
+      ],
+      "duration_ms": 134153,
+      "name": "Holly Jolly Christmas",
+      "url": "https://open.spotify.com/track/6s0T4MKJKuadFEAehLDrab"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Blue Christmas",
+        "url": "https://open.spotify.com/album/5ohYfPWPHtwuFiHBGlZ0HF"
+      },
+      "artists": [
+        {
+          "name": "Benny G",
+          "url": "https://open.spotify.com/artist/3QuQwLqdQBjhieJ1c6uLc8"
+        }
+      ],
+      "duration_ms": 179204,
+      "name": "Blue Christmas",
+      "url": "https://open.spotify.com/track/4F9yZcxergWnqDiF2IZZZI"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "With You Christmas Eve",
+        "url": "https://open.spotify.com/album/7Ftj5arxbUlhjNhhUVeI3w"
+      },
+      "artists": [
+        {
+          "name": "Midland",
+          "url": "https://open.spotify.com/artist/1DTZRmlVZBxx2wRQBtx6yi"
+        }
+      ],
+      "duration_ms": 259853,
+      "name": "With You Christmas Eve",
+      "url": "https://open.spotify.com/track/1FebnUsbPM98yMwVZNO99p"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Best Part of Christmas",
+        "url": "https://open.spotify.com/album/2zrrVLiRfaN0JolzhjF9qh"
+      },
+      "artists": [
+        {
+          "name": "Meghan Patrick",
+          "url": "https://open.spotify.com/artist/5bQxLohAAiOat0EMYuHjzJ"
+        },
+        {
+          "name": "Mitchell Tenpenny",
+          "url": "https://open.spotify.com/artist/1p6CdzJRoicjRcSdWoB9Qc"
+        }
+      ],
+      "duration_ms": 197460,
+      "name": "Christmas Kisses",
+      "url": "https://open.spotify.com/track/65C5qFME49TCZPN3HFo0O3"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Snowed In With Me",
+        "url": "https://open.spotify.com/album/2j7BarIpVo1yEXEphxuf3g"
+      },
+      "artists": [
+        {
+          "name": "Ingrid Andress",
+          "url": "https://open.spotify.com/artist/0jPnVIasXzBYjrlpO5irii"
+        }
+      ],
+      "duration_ms": 188557,
+      "name": "Snowed In With Me",
+      "url": "https://open.spotify.com/track/3hdaU2rPibQW0AgFE2a467"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Last Christmas",
+        "url": "https://open.spotify.com/album/0CNARSoYjYRPPBWqczgUVU"
+      },
+      "artists": [
+        {
+          "name": "Gareth",
+          "url": "https://open.spotify.com/artist/0r0HGFrFjLgQZch834rCSq"
+        }
+      ],
+      "duration_ms": 212666,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/6aeRxaKlhnqHTDmXDfniX9"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Leroy The Redneck Reindeer",
+        "url": "https://open.spotify.com/album/5ba3IUM1aSlMgZj1R0bvED"
+      },
+      "artists": [
+        {
+          "name": "Kenny Whitmire",
+          "url": "https://open.spotify.com/artist/2LCnNZoA4EmYW1RgZS6R1N"
+        },
+        {
+          "name": "Tyce Delk",
+          "url": "https://open.spotify.com/artist/75jIXNJTz4SWN3gNpKGy6f"
+        }
+      ],
+      "duration_ms": 196093,
+      "name": "Leroy The Redneck Reindeer (with Tyce Delk)",
+      "url": "https://open.spotify.com/track/16yYYRNCb5Lx7KqyTcvxCN"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Santa, I Can Explain",
+        "url": "https://open.spotify.com/album/0fZgBHDhSt9qnTsOo2vZcj"
+      },
+      "artists": [
+        {
+          "name": "Julia Cole",
+          "url": "https://open.spotify.com/artist/48rpE75ZIsnfNFyojfYene"
+        },
+        {
+          "name": "Chanel Yates",
+          "url": "https://open.spotify.com/artist/5YABtAJlBJAzqxfIJA4nQd"
+        }
+      ],
+      "duration_ms": 153553,
+      "name": "Santa, I Can Explain",
+      "url": "https://open.spotify.com/track/07t9oYCdVhiOwHFjLdf6UT"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "J.O.Y.",
+        "url": "https://open.spotify.com/album/2xvfq7di1InCuDUkQolymX"
+      },
+      "artists": [
+        {
+          "name": "Gretchen Wilson",
+          "url": "https://open.spotify.com/artist/0IdYRFTswLdsGwSnzOaGNF"
+        }
+      ],
+      "duration_ms": 166023,
+      "name": "J.O.Y.",
+      "url": "https://open.spotify.com/track/4a2sc1agiYUQZMSjDPE5Dg"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "White Christmas",
+        "url": "https://open.spotify.com/album/2DqrIDtsMiWnpQj1nGEoaH"
+      },
+      "artists": [
+        {
+          "name": "Caylee Hammack",
+          "url": "https://open.spotify.com/artist/1ok6sI97SuTRNc7Hjj7Uj9"
+        }
+      ],
+      "duration_ms": 177173,
+      "name": "White Christmas",
+      "url": "https://open.spotify.com/track/6REo9jyRDwtxUitmDINr1T"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "So Merry & Bright",
+        "url": "https://open.spotify.com/album/6czsw3ijfJJQsxrYp601k3"
+      },
+      "artists": [
+        {
+          "name": "Peytan Porter",
+          "url": "https://open.spotify.com/artist/6uB0wKbu8WGThZDsRmDBkT"
+        }
+      ],
+      "duration_ms": 175024,
+      "name": "So Merry & Bright",
+      "url": "https://open.spotify.com/track/3CbV1ruAH32JUEmRcW5hLq"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "I'll Be Home for Christmas",
+        "url": "https://open.spotify.com/album/2hynGJg2KmmD1bHVeMJN1Z"
+      },
+      "artists": [
+        {
+          "name": "Tenille Arts",
+          "url": "https://open.spotify.com/artist/0gSAxSvAApQc71cTpoXDFu"
+        }
+      ],
+      "duration_ms": 180800,
+      "name": "I'll Be Home for Christmas",
+      "url": "https://open.spotify.com/track/1HPO3zdIF4B2A5wV47Txj0"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Why Can't Every Day Be Like Christmas",
+        "url": "https://open.spotify.com/album/5kVliarD01IqBgIbPmoyEA"
+      },
+      "artists": [
+        {
+          "name": "Melanie Dyer",
+          "url": "https://open.spotify.com/artist/159pZhqLdWf1ttWtw0zBoL"
+        }
+      ],
+      "duration_ms": 200211,
+      "name": "Why Can't Every Day Be Like Christmas",
+      "url": "https://open.spotify.com/track/02Y7JFhKTEmOqUik4ZZiu5"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Christmas on the Beach",
+        "url": "https://open.spotify.com/album/76E70OVYEv41Y8EdJepbJR"
+      },
+      "artists": [
+        {
+          "name": "Smithfield",
+          "url": "https://open.spotify.com/artist/1aPmWgDU4JXEWg1d2BwH5M"
+        }
+      ],
+      "duration_ms": 170027,
+      "name": "Christmas on the Beach",
+      "url": "https://open.spotify.com/track/1WxrrWecAEh8KhEYNknoyn"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "I Hate Christmas",
+        "url": "https://open.spotify.com/album/2I6tQXBGSieGrq5zDIEdgj"
+      },
+      "artists": [
+        {
+          "name": "Kylie Morgan",
+          "url": "https://open.spotify.com/artist/3g2yaL04Uapb5fxmwsUZgV"
+        }
+      ],
+      "duration_ms": 146878,
+      "name": "I Hate Christmas",
+      "url": "https://open.spotify.com/track/1HFWW9XofvJpwBIHImqJpD"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Christmas Bag",
+        "url": "https://open.spotify.com/album/02yHPw6ifuJU5dWwGHLPQB"
+      },
+      "artists": [
+        {
+          "name": "Rodell Duff",
+          "url": "https://open.spotify.com/artist/4JMY9dX6C0SYxm1YEGAEky"
+        }
+      ],
+      "duration_ms": 207370,
+      "name": "Christmas Bag",
+      "url": "https://open.spotify.com/track/2uMlXHopX3y0sI6BeViiKs"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Camo for Christmas",
+        "url": "https://open.spotify.com/album/4TSrFnyo8IK1P3gaa9NOdU"
+      },
+      "artists": [
+        {
+          "name": "Trea Landon",
+          "url": "https://open.spotify.com/artist/0uzF7KK6coJpJvOW6Vrv1H"
+        }
+      ],
+      "duration_ms": 171520,
+      "name": "Camo for Christmas",
+      "url": "https://open.spotify.com/track/1EhF0gSghIa9JrOnW3bB3h"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "From Our House To Yours",
+        "url": "https://open.spotify.com/album/7MeSQfgyQOsAKn8D351tvZ"
+      },
+      "artists": [
+        {
+          "name": "Frank Ray",
+          "url": "https://open.spotify.com/artist/0LsBi7JKqWFCiFi0FsTbXF"
+        }
+      ],
+      "duration_ms": 163666,
+      "name": "From Our House To Yours",
+      "url": "https://open.spotify.com/track/1ogkypjcCcDr3n6u5ye4c9"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "O Holy Night",
+        "url": "https://open.spotify.com/album/6V8sOWzQ11ldDHZXzrntdn"
+      },
+      "artists": [
+        {
+          "name": "Paul Cauthen",
+          "url": "https://open.spotify.com/artist/6yHM0XQEdu9sIlbILMaKBp"
+        }
+      ],
+      "duration_ms": 250896,
+      "name": "O Holy Night",
+      "url": "https://open.spotify.com/track/5l7iSMdGK03Cikeb47segj"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "X in Christmas",
+        "url": "https://open.spotify.com/album/7mg2SZPQ3HeWVOSouGxuwl"
+      },
+      "artists": [
+        {
+          "name": "Jenna Davis",
+          "url": "https://open.spotify.com/artist/6oXQgzqvbeAem9kPX0pXnD"
+        }
+      ],
+      "duration_ms": 194623,
+      "name": "X in Christmas",
+      "url": "https://open.spotify.com/track/6CZryVIiTm7MWY9uvhbtiI"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Kissing You on Christmas",
+        "url": "https://open.spotify.com/album/4Q7CVZBN7Lxrx0Te7ZNuZ6"
+      },
+      "artists": [
+        {
+          "name": "Lakelin Lemmings",
+          "url": "https://open.spotify.com/artist/6rD2PsyfQ3F86DbVnjVSn2"
+        }
+      ],
+      "duration_ms": 195241,
+      "name": "Kissing You on Christmas",
+      "url": "https://open.spotify.com/track/2FqPnR2uU7jG7Abd8F3rV6"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Gone For Christmas",
+        "url": "https://open.spotify.com/album/2hZ1tluYGqVL8gr3kxA0QE"
+      },
+      "artists": [
+        {
+          "name": "The Swon Brothers",
+          "url": "https://open.spotify.com/artist/1nf0nRF0W4ybnJdda00pKY"
+        }
+      ],
+      "duration_ms": 167571,
+      "name": "Gone For Christmas",
+      "url": "https://open.spotify.com/track/33WDUjCGXwLfCzR1ATio4t"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Let It Snow",
+        "url": "https://open.spotify.com/album/2LdEdnVqaCKBOb07YujtxN"
+      },
+      "artists": [
+        {
+          "name": "Timothy Wayne",
+          "url": "https://open.spotify.com/artist/6lxAVYLWDhTJgluHuClQq6"
+        }
+      ],
+      "duration_ms": 128003,
+      "name": "Let It Snow",
+      "url": "https://open.spotify.com/track/3DxCK9019jSNkEERyXaM5P"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Single Belle",
+        "url": "https://open.spotify.com/album/0429eqh9qy8W0Nvpe5xc47"
+      },
+      "artists": [
+        {
+          "name": "Tatum Scott",
+          "url": "https://open.spotify.com/artist/7qnInIoAbmwOwIVkOgQCwy"
+        }
+      ],
+      "duration_ms": 171126,
+      "name": "Single Belle",
+      "url": "https://open.spotify.com/track/58et9Puxu1IuHHUTFqXBty"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "12 TWENTY 5IVE",
+        "url": "https://open.spotify.com/album/2bwiNn7tT1EnniJwIUH0PQ"
+      },
+      "artists": [
+        {
+          "name": "The War And Treaty",
+          "url": "https://open.spotify.com/artist/6HhV0jtMMK5HYnYgG0xgtz"
+        }
+      ],
+      "duration_ms": 222549,
+      "name": "O Holy Night",
+      "url": "https://open.spotify.com/track/2nHVXjrP1goDay3cQuKpKq"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Meet Me Under The Mistletoe",
+        "url": "https://open.spotify.com/album/3YlcU7fCvOG14TXxmEpySO"
+      },
+      "artists": [
+        {
+          "name": "Tyla Rodrigues",
+          "url": "https://open.spotify.com/artist/5SwnYxaLFxCb2LQ7Kl7JAV"
+        }
+      ],
+      "duration_ms": 167453,
+      "name": "Meet Me Under The Mistletoe",
+      "url": "https://open.spotify.com/track/2NnCcY7h7IraxIxUn5b4mF"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Christmas List",
+        "url": "https://open.spotify.com/album/3wQIW2YfCu0PnzlaEo2Dxp"
+      },
+      "artists": [
+        {
+          "name": "Morgan Wade",
+          "url": "https://open.spotify.com/artist/4eYE8Z6cfEHEdG22lTyucP"
+        }
+      ],
+      "duration_ms": 215675,
+      "name": "Christmas List",
+      "url": "https://open.spotify.com/track/67V2i0ZWDs0yJK3t0VwntH"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "I'll Be Home For Christmas",
+        "url": "https://open.spotify.com/album/04j1nAJ91R6zfLr0Ha8DZH"
+      },
+      "artists": [
+        {
+          "name": "Colton Dawson",
+          "url": "https://open.spotify.com/artist/6JlJsYnStS2L1D06mgFHjg"
+        }
+      ],
+      "duration_ms": 336693,
+      "name": "I'll Be Home For Christmas",
+      "url": "https://open.spotify.com/track/7wJaDvOE3wdzGAUIpUqZNb"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Hard Candy Christmas",
+        "url": "https://open.spotify.com/album/2ZOIKBm9H39w1L6sQ7TbXe"
+      },
+      "artists": [
+        {
+          "name": "Maddie Lenhart",
+          "url": "https://open.spotify.com/artist/2vqBHPrnigNJCWusHebgMV"
+        }
+      ],
+      "duration_ms": 191875,
+      "name": "Hard Candy Christmas",
+      "url": "https://open.spotify.com/track/7EOiKLOogt6Tf2Ow5VhJ4t"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Reason For The Season",
+        "url": "https://open.spotify.com/album/5D8cyBYo45sHLdICvd2lNz"
+      },
+      "artists": [
+        {
+          "name": "Chris Janson",
+          "url": "https://open.spotify.com/artist/60gmlHZmT16wiO9GiXKYK9"
+        }
+      ],
+      "duration_ms": 190608,
+      "name": "Reason For The Season",
+      "url": "https://open.spotify.com/track/1Co8FViCttn8BCcwyNvDE6"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Back Home Christmas",
+        "url": "https://open.spotify.com/album/6kjNEWOQF9AYcjiyCYX2qq"
+      },
+      "artists": [
+        {
+          "name": "High Valley",
+          "url": "https://open.spotify.com/artist/5sQqZtsAbXAoAnvA8iN9kN"
+        }
+      ],
+      "duration_ms": 205719,
+      "name": "Make You Mine - Christmas",
+      "url": "https://open.spotify.com/track/4vifuhkW1abpQ5i5cnmHjz"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "It's Gonna Snow",
+        "url": "https://open.spotify.com/album/4wfVThgHbNE8MZohHhWXUE"
+      },
+      "artists": [
+        {
+          "name": "Braden Hull",
+          "url": "https://open.spotify.com/artist/6HhLzHoMHji3wtrHBFqXbz"
+        }
+      ],
+      "duration_ms": 170463,
+      "name": "It's Gonna Snow",
+      "url": "https://open.spotify.com/track/2f5xOOZO8mX5MZCjy4SbGl"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Mary, Did You Know?",
+        "url": "https://open.spotify.com/album/6YdAZCrrfLkuymsgXB2MZ0"
+      },
+      "artists": [
+        {
+          "name": "Kinsley",
+          "url": "https://open.spotify.com/artist/7I1gwssPVIVURZ2EaBt2hU"
+        }
+      ],
+      "duration_ms": 214460,
+      "name": "Mary, Did You Know?",
+      "url": "https://open.spotify.com/track/0MAADLLPGtKzQIXy67xLt1"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Jayne Christmas",
+        "url": "https://open.spotify.com/album/3i0Sqvoxqe3gd8gO82rBxM"
+      },
+      "artists": [
+        {
+          "name": "Just Jayne",
+          "url": "https://open.spotify.com/artist/1ru5TgKifGAHTGB5mr4OxE"
+        }
+      ],
+      "duration_ms": 175524,
+      "name": "Santa Baby",
+      "url": "https://open.spotify.com/track/6O9o9QoIze9LVqQBYHXvg8"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Christmas Eve",
+        "url": "https://open.spotify.com/album/1J61XYNUWmbiGNIb4G2F2U"
+      },
+      "artists": [
+        {
+          "name": "Anna Rae",
+          "url": "https://open.spotify.com/artist/4aQ52tbH4voTjlrYduJkNA"
+        }
+      ],
+      "duration_ms": 257840,
+      "name": "Shouldn't It Be Christmas",
+      "url": "https://open.spotify.com/track/4Ht4fxnysX3NI8GMo5hDqe"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Merry, Merry Christmas Baby",
+        "url": "https://open.spotify.com/album/2rRJppcob92475iQAomdFM"
+      },
+      "artists": [
+        {
+          "name": "Dalton Davis",
+          "url": "https://open.spotify.com/artist/6J9RN4Pef3aGhMaIPt4d6B"
+        }
+      ],
+      "duration_ms": 208380,
+      "name": "Merry, Merry Christmas Baby",
+      "url": "https://open.spotify.com/track/6J8TlUIsFuq62QCv9nwm0I"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Florida Somewhere",
+        "url": "https://open.spotify.com/album/2YiAesrwbR26SrCKwEdsV1"
+      },
+      "artists": [
+        {
+          "name": "Madden Metcalf",
+          "url": "https://open.spotify.com/artist/6GtOqnhdtDDMhoNAf8ox1D"
+        }
+      ],
+      "duration_ms": 182497,
+      "name": "Florida Somewhere",
+      "url": "https://open.spotify.com/track/27IaURqrnZTtN4CCpOvAhW"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "It Ain't Christmas Time",
+        "url": "https://open.spotify.com/album/1oFsjwNkffMdKNM75EhlLQ"
+      },
+      "artists": [
+        {
+          "name": "Karissa Ella",
+          "url": "https://open.spotify.com/artist/60SgxHhlYxHNXdA6obPu6X"
+        }
+      ],
+      "duration_ms": 167174,
+      "name": "It Ain't Christmas Time",
+      "url": "https://open.spotify.com/track/5YT9YWosJN30TVYQxAmHst"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "wrapped",
+        "url": "https://open.spotify.com/album/5YRVpljGiwjcVGQCblftzO"
+      },
+      "artists": [
+        {
+          "name": "Ashley Cooke",
+          "url": "https://open.spotify.com/artist/2qwXeRk8VBAegbUnf3xdyi"
+        }
+      ],
+      "duration_ms": 138680,
+      "name": "secret santa",
+      "url": "https://open.spotify.com/track/0UH0HzKyrD4XpKuPbHGgDJ"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "A Very Band Perry Christmas",
+        "url": "https://open.spotify.com/album/6V4KNcyBVMMSDvPPHLxGxS"
+      },
+      "artists": [
+        {
+          "name": "The Band Perry",
+          "url": "https://open.spotify.com/artist/75FnCoo4FBxH5K1Rrx0k5A"
+        }
+      ],
+      "duration_ms": 237935,
+      "name": "All I Want For Christmas Is You",
+      "url": "https://open.spotify.com/track/5vBkp0GUvnw4inNer9c8KL"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "A Very Grace Christmas",
+        "url": "https://open.spotify.com/album/4hlwbCZXLAtkjFHNwJTICr"
+      },
+      "artists": [
+        {
+          "name": "Grace Tyler",
+          "url": "https://open.spotify.com/artist/7rJg0c4D0Xu1TtLmkaEMDH"
+        }
+      ],
+      "duration_ms": 171049,
+      "name": "Christmas in July",
+      "url": "https://open.spotify.com/track/5vvqRqpxUuALe6WS0PDlg5"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "Dear Santa",
+        "url": "https://open.spotify.com/album/4nL9KNKMh9cfptnjKC7iYi"
+      },
+      "artists": [
+        {
+          "name": "Brittany Elise",
+          "url": "https://open.spotify.com/artist/1UxAKBAttPaTJFHUoELrQa"
+        }
+      ],
+      "duration_ms": 167792,
+      "name": "Dear Santa",
+      "url": "https://open.spotify.com/track/7q5Q9oxIhb4lVGRN9wTZLf"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "A Clay Walker Family Christmas",
+        "url": "https://open.spotify.com/album/30UEhg5YL3bvJjUhSmkOeM"
+      },
+      "artists": [
+        {
+          "name": "Clay Walker",
+          "url": "https://open.spotify.com/artist/4MPkNgar5uTd8Sqvrr7par"
+        }
+      ],
+      "duration_ms": 153360,
+      "name": "Jingle Bell Rock",
+      "url": "https://open.spotify.com/track/0PLZaX9mPzM8y6OBvi8gUP"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
+      "album": {
+        "name": "My Kinda Christmas",
+        "url": "https://open.spotify.com/album/6fogaZTc5hLGDbKD8JPhQn"
+      },
+      "artists": [
+        {
+          "name": "LOCASH",
+          "url": "https://open.spotify.com/artist/5IcGbIAgdns0R5EJKHMjCQ"
+        }
+      ],
+      "duration_ms": 181230,
+      "name": "My Kinda Christmas",
+      "url": "https://open.spotify.com/track/4r7LYpDFEOAS46qdjHwbfW"
+    },
+    {
+      "added_at": "2026-12-04 05:01:25",
       "album": {
         "name": "Fa La La La La La Land",
         "url": "https://open.spotify.com/album/4QKWgK5LgLcuWNo7yfcTEu"
@@ -721,7 +917,7 @@
       "url": "https://open.spotify.com/track/4GSZgp7F2nPDlvmVSgUCjb"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
         "name": "Holiday Honky Tonk",
         "url": "https://open.spotify.com/album/1mAEbpz2c2c39y1gD3i11d"
@@ -737,7 +933,7 @@
       "url": "https://open.spotify.com/track/4T38YuftrkVsVIL9TF79ct"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
         "name": "Hard Candy Christmas",
         "url": "https://open.spotify.com/album/2cqDo3ONDFsXnyPq6grxQn"
@@ -753,7 +949,7 @@
       "url": "https://open.spotify.com/track/6ggToPEsHGRdanK1rpQW8H"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
         "name": "Mrs. Claus",
         "url": "https://open.spotify.com/album/1FJctZ7NPrQVUKAEluT4AV"
@@ -769,7 +965,7 @@
       "url": "https://open.spotify.com/track/0WbKLChU9kJty54ziErbas"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
         "name": "Shouldn't It Be Christmas",
         "url": "https://open.spotify.com/album/46kXjFVYtMieMjI5ExWEIl"
@@ -785,7 +981,7 @@
       "url": "https://open.spotify.com/track/2vKiGb72PDIryMsJnv41sk"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
         "name": "A Drake Milligan Christmas",
         "url": "https://open.spotify.com/album/5QaW8srykW5hiAiESZuWV4"
@@ -801,7 +997,7 @@
       "url": "https://open.spotify.com/track/0dPIPHcVQOpIITGai0NIhr"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
         "name": "All Wrapped Up In You (2026 Version)",
         "url": "https://open.spotify.com/album/1iJ9t4DG0517RBE3LhSKN3"
@@ -817,39 +1013,7 @@
       "url": "https://open.spotify.com/track/1VPhdrOA2wNeDOseBYf9K2"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "King Size Bed",
-        "url": "https://open.spotify.com/album/2hTAyu2WI7NGKi8CZpuwgt"
-      },
-      "artists": [
-        {
-          "name": "Scotty McCreery",
-          "url": "https://open.spotify.com/artist/6ZV6lGY0prbqpTD0Md8i29"
-        }
-      ],
-      "duration_ms": 196600,
-      "name": "King Size Bed",
-      "url": "https://open.spotify.com/track/5hVheB2BEydJG6n9lEc9Cg"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "wrapped",
-        "url": "https://open.spotify.com/album/0I8rdVH8xmtoNLSs5wfuG4"
-      },
-      "artists": [
-        {
-          "name": "Ashley Cooke",
-          "url": "https://open.spotify.com/artist/2qwXeRk8VBAegbUnf3xdyi"
-        }
-      ],
-      "duration_ms": 170800,
-      "name": "wrapped",
-      "url": "https://open.spotify.com/track/4P9G6gHP2NnNXhwDA3qVuB"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
         "name": "April's Gone (with Chris Stapleton)",
         "url": "https://open.spotify.com/album/1bqunVAYMifyWG4VXYRix5"
@@ -869,7 +1033,7 @@
       "url": "https://open.spotify.com/track/3dQGIaKFqXMaWunmfxPNjN"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
         "name": "Christmas in Dixie",
         "url": "https://open.spotify.com/album/17y61aySQrunp1m5a95hNo"
@@ -889,23 +1053,7 @@
       "url": "https://open.spotify.com/track/5jHnZ8W8oEmhBu6ZHbyJqs"
     },
     {
-      "added_at": "2026-11-27 05:00:23",
-      "album": {
-        "name": "White Christmas",
-        "url": "https://open.spotify.com/album/3lZstgDdP8HK7UhW8nbmMv"
-      },
-      "artists": [
-        {
-          "name": "Chayce Beckham",
-          "url": "https://open.spotify.com/artist/5ujvZU2thXjZgFKPUt1rDt"
-        }
-      ],
-      "duration_ms": 170439,
-      "name": "White Christmas",
-      "url": "https://open.spotify.com/track/0FLyIRYB5bLP3g4Twj2OeE"
-    },
-    {
-      "added_at": "2026-11-27 05:00:23",
+      "added_at": "2026-12-04 05:01:25",
       "album": {
         "name": "Candy Cane Cowboy",
         "url": "https://open.spotify.com/album/3D1PGwJlZ3MlwVLZ5yboGK"

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-25",
-  "description": "Electronic + Dance making waves, every month. Cover: TSHA, HoneyLuv & Ellie Maxwell",
+  "description": "Electronic + Dance making waves, every month. Cover: PAWSA",
   "name": "Electronic + Dance Frequency",
   "tracks": [
     {
@@ -632,7 +632,7 @@
       ],
       "date_added": "2025-06-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 285486,
       "name": "Aria",
       "url": "https://open.spotify.com/track/2bBvkqFf4jFssDHYOxDUrU"
@@ -2012,7 +2012,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 165483,
       "name": "Chulo",
       "url": "https://open.spotify.com/track/7oTKNOsKRAOqqnroRFrNqa"
@@ -3864,7 +3864,7 @@
       ],
       "date_added": "2025-06-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 160000,
       "name": "FREAK !",
       "url": "https://open.spotify.com/track/0Y9xKwUyMz42lI6N7j7U3r"
@@ -5018,6 +5018,24 @@
       "duration_ms": 212462,
       "name": "I Am Free - C&B's Deep Mix",
       "url": "https://open.spotify.com/track/6L0kVeuHGnSnrTJS53TwT8"
+    },
+    {
+      "album": {
+        "name": "afraid to feel",
+        "url": "https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC"
+      },
+      "artists": [
+        {
+          "name": "KTmelodies",
+          "url": "https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131428,
+      "name": "i havent heard from u in days",
+      "url": "https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy"
     },
     {
       "album": {
@@ -7280,6 +7298,28 @@
       "duration_ms": 181476,
       "name": "Never Let You Go",
       "url": "https://open.spotify.com/track/6Rh7AIaRBiP8tnCEblMS5j"
+    },
+    {
+      "album": {
+        "name": "Never Too Much: Revisited",
+        "url": "https://open.spotify.com/album/5D97IseLXjYM51XgmTbezh"
+      },
+      "artists": [
+        {
+          "name": "Luther Vandross",
+          "url": "https://open.spotify.com/artist/19y5MFBH7gohEdGwKM7QsP"
+        },
+        {
+          "name": "Austin Millz",
+          "url": "https://open.spotify.com/artist/43UmVQp9qZILibJ5vHq21k"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170978,
+      "name": "Never Too Much (feat. Austin Millz) - Austin Millz Remix",
+      "url": "https://open.spotify.com/track/2fr9R1YkDWHDTOS9uY6OU3"
     },
     {
       "album": {
@@ -10366,7 +10406,7 @@
       ],
       "date_added": "2025-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 244702,
       "name": "Symbolical",
       "url": "https://open.spotify.com/track/2jRzj7VqYZN1ZGIakSR8fr"
@@ -12677,6 +12717,24 @@
     },
     {
       "album": {
+        "name": "WORLDWIDE",
+        "url": "https://open.spotify.com/album/5ITTQkaQnJi4RmukFOtAup"
+      },
+      "artists": [
+        {
+          "name": "PAWSA",
+          "url": "https://open.spotify.com/artist/4E0HD2PMY8kQJIjlShrLUS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237151,
+      "name": "WORLDWIDE",
+      "url": "https://open.spotify.com/track/1KM2SquQT02mMqDKNwVieX"
+    },
+    {
+      "album": {
         "name": "Frame of a Fauna",
         "url": "https://open.spotify.com/album/3LPiHM4N1vvRyXYTo1oUB2"
       },
@@ -12844,6 +12902,24 @@
       "duration_ms": 218024,
       "name": "You Could Be",
       "url": "https://open.spotify.com/track/56tNMHvbcFPvYiDxA7xROH"
+    },
+    {
+      "album": {
+        "name": "You Lift Me Up EP",
+        "url": "https://open.spotify.com/album/7w9rokPgqrtBBiH5o0hnXF"
+      },
+      "artists": [
+        {
+          "name": "SYREETA",
+          "url": "https://open.spotify.com/artist/6NLeKpbb77Bgp6hPZjf6KJ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220135,
+      "name": "You Lift Me Up",
+      "url": "https://open.spotify.com/track/5jonQHclCUSdr5hYiXOoY2"
     },
     {
       "album": {

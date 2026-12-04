@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-08-09",
-  "description": "The xx en portada.",
+  "description": "Everything Everything en portada.",
   "name": "el indie no es un g\u00e9nero ",
   "tracks": [
     {
@@ -1614,7 +1614,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 318000,
       "name": "Benny's Video",
       "url": "https://open.spotify.com/track/5N4sQdc3npLGzNfjg8kxlY"
@@ -3117,6 +3117,24 @@
     },
     {
       "album": {
+        "name": "a+e",
+        "url": "https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT"
+      },
+      "artists": [
+        {
+          "name": "yeule",
+          "url": "https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185744,
+      "name": "Click",
+      "url": "https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD"
+    },
+    {
+      "album": {
         "name": "Close Quarters (From the Motel)",
         "url": "https://open.spotify.com/album/0RcYAShzVrwu9OvNEJBMSJ"
       },
@@ -3384,6 +3402,24 @@
       "duration_ms": 192133,
       "name": "Compass Will Fracture",
       "url": "https://open.spotify.com/track/63IqeRT97jGa1zIORhXCM2"
+    },
+    {
+      "album": {
+        "name": "Ghosts (100 Days of Morning) [Deluxe Edition]",
+        "url": "https://open.spotify.com/album/2NsR3uAIVE0dzyd6EMsY4J"
+      },
+      "artists": [
+        {
+          "name": "Jamie T",
+          "url": "https://open.spotify.com/artist/3Rsr4Z96O6U3lToOiV3zBh"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153147,
+      "name": "Contra Guns",
+      "url": "https://open.spotify.com/track/0DITZCsjVP4T87pmfwJ8BZ"
     },
     {
       "album": {
@@ -3862,7 +3898,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 166062,
       "name": "Day One",
       "url": "https://open.spotify.com/track/3gm5NScTs2JFzfoDbfUD1e"
@@ -4129,6 +4165,24 @@
     },
     {
       "album": {
+        "name": "die 4 u",
+        "url": "https://open.spotify.com/album/2pDMvihM2WBprDmx4kkHQa"
+      },
+      "artists": [
+        {
+          "name": "Cloudy June",
+          "url": "https://open.spotify.com/artist/5sBBS3CQNPDzmuTJjYwnpa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186178,
+      "name": "die 4 u",
+      "url": "https://open.spotify.com/track/1vDMIImTRiclzKGljF9Upk"
+    },
+    {
+      "album": {
         "name": "Different Kind Of Love",
         "url": "https://open.spotify.com/album/2ruEVIwYM4HjFXEjvnU45o"
       },
@@ -4306,7 +4360,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 217186,
       "name": "Do You Mind? - Bonus",
       "url": "https://open.spotify.com/track/5g9gehXKpP3X9pbxZqrnYc"
@@ -5298,7 +5352,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 180903,
       "name": "Evil",
       "url": "https://open.spotify.com/track/33fdsT0aOPGhHe3YUaWQz4"
@@ -6388,7 +6442,7 @@
       ],
       "date_added": "2026-04-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 261747,
       "name": "Going Shopping",
       "url": "https://open.spotify.com/track/4dUOhTTMy4ITIbNQKPKYFP"
@@ -6634,6 +6688,24 @@
       "duration_ms": 264205,
       "name": "Guericke's Unicorn",
       "url": "https://open.spotify.com/track/30P4n3zltqpxxCbeSijIcc"
+    },
+    {
+      "album": {
+        "name": "Guess That I'm Leaving",
+        "url": "https://open.spotify.com/album/0mTxPDqzPa8YzUxVQAtj8c"
+      },
+      "artists": [
+        {
+          "name": "Maverick Sabre",
+          "url": "https://open.spotify.com/artist/0ukgrNYk51TkMQr0f2Br4Q"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126075,
+      "name": "Guess That I'm Leaving",
+      "url": "https://open.spotify.com/track/2Evtvahgks6But9rqOlGrS"
     },
     {
       "album": {
@@ -7384,6 +7456,24 @@
       "duration_ms": 285375,
       "name": "How We See The Light",
       "url": "https://open.spotify.com/track/4i2lt1nfGMH13ZB7sZylwu"
+    },
+    {
+      "album": {
+        "name": "Human Space Volt",
+        "url": "https://open.spotify.com/album/763xmfHsa9P0kjtr2MX6Tq"
+      },
+      "artists": [
+        {
+          "name": "Portugal. The Man",
+          "url": "https://open.spotify.com/artist/4kI8Ie27vjvonwaB2ePh8T"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 308493,
+      "name": "Human Space Volt",
+      "url": "https://open.spotify.com/track/1mwWlMKcoYlVOCXoVTIylN"
     },
     {
       "album": {
@@ -9079,6 +9169,28 @@
     },
     {
       "album": {
+        "name": "LAST CALL (with honestav)",
+        "url": "https://open.spotify.com/album/7pUuqwuCeuFyn2gFZSxXMn"
+      },
+      "artists": [
+        {
+          "name": "Red Leather",
+          "url": "https://open.spotify.com/artist/2qltFRTCjw1j67Da9FR8F1"
+        },
+        {
+          "name": "honestav",
+          "url": "https://open.spotify.com/artist/5LvRazQ7EDZLfQU4HYc6XF"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188122,
+      "name": "LAST CALL (with honestav)",
+      "url": "https://open.spotify.com/track/2sywJFFujhxADvx45QU7ty"
+    },
+    {
+      "album": {
         "name": "Cacophony",
         "url": "https://open.spotify.com/album/6iotK7DPiIqhu707ysxYpH"
       },
@@ -9948,7 +10060,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 227760,
       "name": "lumi\u00e8re bleue",
       "url": "https://open.spotify.com/track/7JNYcxW2CXCInrrXaT6ABy"
@@ -10306,7 +10418,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 222186,
       "name": "Me In Your Head",
       "url": "https://open.spotify.com/track/7vQXPJFTVl9co8Fxqeb4yq"
@@ -10850,7 +10962,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 195760,
       "name": "Much Cry, Little Wool",
       "url": "https://open.spotify.com/track/2YwVYsnmnSdiFYMBBk5sXF"
@@ -11460,7 +11572,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 180000,
       "name": "Nobody Can Know Me Like You Do",
       "url": "https://open.spotify.com/track/0drT8Zlv5uzrQMAKNzDq2u"
@@ -13201,6 +13313,24 @@
     },
     {
       "album": {
+        "name": "Raise The Dead",
+        "url": "https://open.spotify.com/album/3JZCI7w27D5dFqfKXNmts4"
+      },
+      "artists": [
+        {
+          "name": "Generationals",
+          "url": "https://open.spotify.com/artist/57MtJQ6Sc4tIxrXIhrqVJL"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214906,
+      "name": "Raise The Dead",
+      "url": "https://open.spotify.com/track/3LvQdxdHm5llbLtZMw7XQJ"
+    },
+    {
+      "album": {
         "name": "rats in my walls",
         "url": "https://open.spotify.com/album/0UPov8dU2n2a9XvBrKUmSK"
       },
@@ -13599,6 +13729,24 @@
     },
     {
       "album": {
+        "name": "Rubber God",
+        "url": "https://open.spotify.com/album/2Pz3W4bA1tZRiVLeBESeZZ"
+      },
+      "artists": [
+        {
+          "name": "Everything Everything",
+          "url": "https://open.spotify.com/artist/1HOeqtP7tHkKNJNLzQ2tnr"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188933,
+      "name": "Rubber God",
+      "url": "https://open.spotify.com/track/3YaERDbtVuOOIl6LLTpbhi"
+    },
+    {
+      "album": {
         "name": "Run Girl",
         "url": "https://open.spotify.com/album/0kjh6SGPXj2Qe3yqfWh3ZD"
       },
@@ -13890,6 +14038,24 @@
       "duration_ms": 186200,
       "name": "Say That You Will",
       "url": "https://open.spotify.com/track/1RnOfKNZGMyAyBJtGXdeHy"
+    },
+    {
+      "album": {
+        "name": "Scala",
+        "url": "https://open.spotify.com/album/1GkQOScwNqxj5Lhpt4iqgy"
+      },
+      "artists": [
+        {
+          "name": "Everything But The Girl",
+          "url": "https://open.spotify.com/artist/13ccXrK7AmXb4TddMkE7jy"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201533,
+      "name": "Scala",
+      "url": "https://open.spotify.com/track/1U4lEylsCne4GKNndGv8d8"
     },
     {
       "album": {
@@ -14731,6 +14897,24 @@
     },
     {
       "album": {
+        "name": "Solar Flare",
+        "url": "https://open.spotify.com/album/6Ejs59FRjQxcFIKUWtwOfl"
+      },
+      "artists": [
+        {
+          "name": "Beach Weather",
+          "url": "https://open.spotify.com/artist/7I3bkknknQkIiatWiupQgD"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208290,
+      "name": "Solar Flare",
+      "url": "https://open.spotify.com/track/73mp9RK1LuSFcDnu1Lk9m4"
+    },
+    {
+      "album": {
         "name": "Solid",
         "url": "https://open.spotify.com/album/4eRtgOsveRqHt8wAZXQI1E"
       },
@@ -14952,6 +15136,28 @@
       "duration_ms": 301680,
       "name": "Spare Me The Decision - Cutouts Remix",
       "url": "https://open.spotify.com/track/6ovMHhjpZZAeL1c9KMChXZ"
+    },
+    {
+      "album": {
+        "name": "Ambulance Ride | Speedboat Sunset [From GTAVI: Original Score]",
+        "url": "https://open.spotify.com/album/1mLK1urHtYqoLtGTIbXV7y"
+      },
+      "artists": [
+        {
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230954,
+      "name": "Speedboat Sunset [From GTAVI: Original Score]",
+      "url": "https://open.spotify.com/track/3xoM5oSmwRO4VjLgGstJxh"
     },
     {
       "album": {
@@ -15220,7 +15426,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 207613,
       "name": "Strawberry Golden Skies",
       "url": "https://open.spotify.com/track/6klwTRtr1nlKtlNkgIRiKV"
@@ -16280,6 +16486,24 @@
       "duration_ms": 273293,
       "name": "The Light Nights",
       "url": "https://open.spotify.com/track/29qg46mkSEAvyN7l8TaBGX"
+    },
+    {
+      "album": {
+        "name": "The Living End",
+        "url": "https://open.spotify.com/album/70LUq9vxiWMSfYEeIar0EM"
+      },
+      "artists": [
+        {
+          "name": "The Shins",
+          "url": "https://open.spotify.com/artist/4LG4Bs1Gadht7TCrMytQUO"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121147,
+      "name": "The Living End",
+      "url": "https://open.spotify.com/track/0dWf3aKVtIu6dxAHFcWlVu"
     },
     {
       "album": {
@@ -17844,7 +18068,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 175227,
       "name": "Vivienne Westwood Tears (feat. Lil Novi)",
       "url": "https://open.spotify.com/track/2EzcIzh2kNgSRqmJWTSMMh"

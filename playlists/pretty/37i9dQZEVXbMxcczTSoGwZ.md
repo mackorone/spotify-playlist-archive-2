@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbMxcczTSoGwZ.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Finland.
 
-[Spotify](https://open.spotify.com/user/spotify) - 187,968 likes - 50 songs - 2 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 187,972 likes - 50 songs - 2 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbMxcczTSoGwZ.md) - [plain]
 | 33 | [Totuus sattuu](https://open.spotify.com/track/5D5wXQy4MpnTS5ZOPW5v94) | [Ares](https://open.spotify.com/artist/1iRlPYW9AnnyLTPfy53Mj9), [pehmoaino](https://open.spotify.com/artist/4Qk8DhjJRW0Dwd039aVOfr) | [Aris](https://open.spotify.com/album/7woVOwWOTjrixtxhIPjRXd) | 2:45 |
 | 34 | [Asento](https://open.spotify.com/track/5ITKYk4TMZM6a93koasyw5) | [Averagekidluke](https://open.spotify.com/artist/6lFrRAoT64zvrLiL1edMhk) | [Asento](https://open.spotify.com/album/71NH09eNnUzzFDFVDHiBwd) | 2:34 |
 | 35 | [Uskomaton \(feat\. Sara Bee\)](https://open.spotify.com/track/5x4GppUgT7BfL5KH2bgxLo) | [Elastinen](https://open.spotify.com/artist/7DdW8Ert3Z36hb1FkaZWiI), [Sara Bee](https://open.spotify.com/artist/5kvgJ8cZWc3pGpIHhksKTb) | [Uskomaton \(feat\. Sara Bee\)](https://open.spotify.com/album/2vg9UFL6IHsCnkXJpjahrR) | 2:43 |
-| 36 | [Join Me In Death](https://open.spotify.com/track/089jl361OtZ6VpYvhgPiTS) | [HIM](https://open.spotify.com/artist/74aLweE8FHHf4yN5TWv1GM) | [Razorblade Romance \(Deluxe Remastered Edition\)](https://open.spotify.com/album/7tRL0nif9woiO3r7iLl3iD) | 3:36 |
+| 36 | [Join Me \- Razorblade Mix](https://open.spotify.com/track/0d510tdfPL5wEdjUDe9CjH) | [HIM](https://open.spotify.com/artist/74aLweE8FHHf4yN5TWv1GM) | [Razorblade Romance](https://open.spotify.com/album/36tz5XLSdscEvXvzWQwSXv) | 3:36 |
 | 37 | [Reissumies](https://open.spotify.com/track/39lVGCV5FERL8pkx2lxCUw) | [Isac Elliot](https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D) | [Mansion Music](https://open.spotify.com/album/3OHRVdYcu2pavk5YNz73py) | 2:53 |
 | 38 | [Harvinaisuus](https://open.spotify.com/track/6XYB3HVpHrBRDw0rnwmbpP) | [Mirella](https://open.spotify.com/artist/5m8QXFAKCuty66pOzy9aPZ) | [ja nyt mä kerron](https://open.spotify.com/album/46lkq3OXx2m7Zg73moGm2p) | 3:27 |
 | 39 | [+\-0](https://open.spotify.com/track/1MWkXV0BeBUXYiqAKfPAdF) | [Ares](https://open.spotify.com/artist/1iRlPYW9AnnyLTPfy53Mj9), [Turisti](https://open.spotify.com/artist/6IKJyoGeFRCRDb90U6AEzp), [Averagekidluke](https://open.spotify.com/artist/6lFrRAoT64zvrLiL1edMhk) | [Aris](https://open.spotify.com/album/7woVOwWOTjrixtxhIPjRXd) | 3:53 |
@@ -51,12 +51,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbMxcczTSoGwZ.md) - [plain]
 | 41 | [Ehkä Se Siitä](https://open.spotify.com/track/30McQzUzWjcZbqQbW3Smd3) | [Isac Elliot](https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D) | [Vanhasta Uuteen](https://open.spotify.com/album/276dY1fRnOuBfSGA5w7Mfb) | 3:02 |
 | 42 | [Sydän \(feat\. Elastinen\)](https://open.spotify.com/track/5AcEKHR3zXgnYUvA6FMan9) | [VIIVI](https://open.spotify.com/artist/3OrwN1mr1zEbdm0OqnPphh), [Elastinen](https://open.spotify.com/artist/7DdW8Ert3Z36hb1FkaZWiI) | [Herkkisten liiga](https://open.spotify.com/album/4RkusM584xfB3xMgyufXzt) | 3:15 |
 | 43 | [Da Vinci](https://open.spotify.com/track/6C4PcSWun3Wp5WPSHfGNt6) | [Aliisa Syrjä](https://open.spotify.com/artist/22MRXgWTSxSeQG9NLCMezd) | [Vois kelle vaan tapahtuu](https://open.spotify.com/album/6c9vGT17RYPJkpB6bRMhY2) | 4:02 |
-| 44 | [Underneath the Tree](https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/7Jahqd1kx9Qau0E9x9iZj6) | 3:49 |
+| 44 | [Underneath the Tree](https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [Wrapped In Red](https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ) | 3:49 |
 | 45 | [Santa Tell Me](https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [Santa Tell Me](https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97) | 3:24 |
 | 46 | [Ikävä, kyllä](https://open.spotify.com/track/0ODbSS6Tq4WqqazALjwksv) | [Ares](https://open.spotify.com/artist/1iRlPYW9AnnyLTPfy53Mj9), [Bizi](https://open.spotify.com/artist/3sMD9js59UX6gYODxbg1VV) | [Aris](https://open.spotify.com/album/7woVOwWOTjrixtxhIPjRXd) | 2:54 |
-| 47 | [Tulkoon joulu](https://open.spotify.com/track/1TlGXGGjMlV1pQI59Qb6kM) | [Suvi Teräsniska](https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS) | [Kaikki joululaulut](https://open.spotify.com/album/0kok7W3X1uBA15CtXAD1KU) | 4:37 |
+| 47 | [Tulkoon joulu](https://open.spotify.com/track/1K0ZirzQ9KtHAKOLB5efXs) | [Suvi Teräsniska](https://open.spotify.com/artist/76BCq0XM9wlppqHy4pXmoS) | [Tulkoon joulu](https://open.spotify.com/album/0VDkoo0kc2g5TuTDSxDffP) | 4:37 |
 | 48 | [Hulda](https://open.spotify.com/track/0Rsf8OVSJlan9BgT7cecax) | [pehmoaino](https://open.spotify.com/artist/4Qk8DhjJRW0Dwd039aVOfr) | [soittorasia](https://open.spotify.com/album/49lFM84P2mYvVgbDWvDdZu) | 3:36 |
 | 49 | [Suomalaista käsityötä \(feat\. costee\)](https://open.spotify.com/track/4O5OVOlovqTX7oCjfAqufd) | [Tupe.](https://open.spotify.com/artist/4yJlK8mRoESpFoPq3sOAi5), [costee](https://open.spotify.com/artist/3I4GcOB25cSJHa9d7Bsgji) | [Suomalaista käsityötä \(feat\. costee\)](https://open.spotify.com/album/6fC4lXhQhc5YUtDuRKpAvy) | 2:49 |
 | 50 | [Mikä muutti kaiken](https://open.spotify.com/track/3Gk51KzdIrYiH1fYA8SSKk) | [AHTI](https://open.spotify.com/artist/2E93OTghhH2JKYUWt48gFK) | [Mikä muutti kaiken](https://open.spotify.com/album/0GvB5YVmzpXq6MyBE8UvLb) | 3:58 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

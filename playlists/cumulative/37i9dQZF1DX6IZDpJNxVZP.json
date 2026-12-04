@@ -63,6 +63,32 @@
     },
     {
       "album": {
+        "name": "12 Days of Christmas (with Dr. Seuss' The Grinch)",
+        "url": "https://open.spotify.com/album/37QFMpEMbSEQWgxK2KafAR"
+      },
+      "artists": [
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        },
+        {
+          "name": "Dr. Seuss",
+          "url": "https://open.spotify.com/artist/4mi47OiK1uIz0TygMvYgW2"
+        },
+        {
+          "name": "Dr. Seuss' The Grinch",
+          "url": "https://open.spotify.com/artist/4q05wtPY6EvBQfK903ITdy"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126733,
+      "name": "12 Days of Christmas (with Dr. Seuss' The Grinch)",
+      "url": "https://open.spotify.com/track/0deq9cFXJkKFdIegqMaOih"
+    },
+    {
+      "album": {
         "name": "Halloween With CoComelon",
         "url": "https://open.spotify.com/album/2BkpwLT0nO6fZQyOcYcILu"
       },
@@ -164,7 +190,7 @@
       ],
       "date_added": "2025-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 129269,
       "name": "A Paw Patrol Christmas - Skye's Music Party",
       "url": "https://open.spotify.com/track/1yA9WqlNziPTwYmOjsDOis"
@@ -1020,7 +1046,7 @@
       ],
       "date_added": "2024-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 125048,
       "name": "Christmas Time",
       "url": "https://open.spotify.com/track/6IDvTrlkrfNjbT5K8KDpIg"
@@ -1784,6 +1810,24 @@
       "duration_ms": 116000,
       "name": "Five Little Pumpkins Sitting on a Gate",
       "url": "https://open.spotify.com/track/3uawt11RygVvIMXVRMb4PN"
+    },
+    {
+      "album": {
+        "name": "Five Little Reindeer Jumping On The Bed",
+        "url": "https://open.spotify.com/album/51WazgZ2uQqo2QvxZPowb4"
+      },
+      "artists": [
+        {
+          "name": "Lah-Lah",
+          "url": "https://open.spotify.com/artist/6Cmgy0JwJP82zSFZkiCNmm"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177538,
+      "name": "Five Little Reindeer Jumping On The Bed",
+      "url": "https://open.spotify.com/track/6y81AcuyJtIOjV1Z26gN6Q"
     },
     {
       "album": {
@@ -3482,7 +3526,7 @@
       ],
       "date_added": "2024-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 110201,
       "name": "Jingle Bell Rock",
       "url": "https://open.spotify.com/track/4UUA9qltzLq1nCMXioOQTH"
@@ -3533,6 +3577,24 @@
     },
     {
       "album": {
+        "name": "Jingle Bells",
+        "url": "https://open.spotify.com/album/2Ib6Iug5Oov9Qsw1oyEuR9"
+      },
+      "artists": [
+        {
+          "name": "Mother Goose Club",
+          "url": "https://open.spotify.com/artist/6h76MLMaPUoWVPC7VnEw86"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141734,
+      "name": "Jingle Bells",
+      "url": "https://open.spotify.com/track/2khRbjgr93CAYJQUmXym8f"
+    },
+    {
+      "album": {
         "name": "Deck the Halls with MusicClubKids!",
         "url": "https://open.spotify.com/album/6VwAB01urKaj2iAUNklGRZ"
       },
@@ -3566,7 +3628,7 @@
       ],
       "date_added": "2024-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 146196,
       "name": "Jingle Bells",
       "url": "https://open.spotify.com/track/3GbvyzhCVaQq0grfcD9Y7O"
@@ -3986,6 +4048,28 @@
       "duration_ms": 123000,
       "name": "Love Potion No. 9",
       "url": "https://open.spotify.com/track/6cxhVMUVolU0x2LfSeUpGe"
+    },
+    {
+      "album": {
+        "name": "Merry Christmas",
+        "url": "https://open.spotify.com/album/7wuqm0i22OMICn5FcVU4GF"
+      },
+      "artists": [
+        {
+          "name": "PAW Patrol",
+          "url": "https://open.spotify.com/artist/1JPhbKU3boL67fftU3U1ED"
+        },
+        {
+          "name": "Nick Jr.",
+          "url": "https://open.spotify.com/artist/2hMLlEmFVPTsBh803qCfoC"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 45712,
+      "name": "Merry Christmas",
+      "url": "https://open.spotify.com/track/0Mv5lz80OKrKDeO4u4eEN5"
     },
     {
       "album": {

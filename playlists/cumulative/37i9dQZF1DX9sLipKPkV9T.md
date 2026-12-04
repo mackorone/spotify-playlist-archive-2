@@ -4,7 +4,7 @@
 
 > כל הפופ היפה והמרגש של ישראל\. קאבר: ליהי טולדנו
 
-794 songs - 1 day 17 hr 37 min
+795 songs - 1 day 17 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -547,7 +547,7 @@
 | [מהפנט](https://open.spotify.com/track/5bMbiBHgiwxKwCKl4DbbHR) | [נועם קלינשטיין](https://open.spotify.com/artist/0fApsdhIzCLZQh7hZShlqV) | [מהפנט](https://open.spotify.com/album/2CpwiTegJmyq6ZoeUPupbV) | 2:56 | 2026-08-27 | 2026-10-23 |
 | [מודה אני](https://open.spotify.com/track/7dFXMRBRtLu6GMku07kYGD) | [Moshe Peretz](https://open.spotify.com/artist/2kOE3Jm5tMqLh65EiDkHJi), [Mooki](https://open.spotify.com/artist/2RMH8nqc3YmaUEikglXlXm) | [מודה אני](https://open.spotify.com/album/7arNglLP1SeJUbR2IFETpn) | 3:19 | 2024-07-04 | 2024-07-12 |
 | [מודה אני](https://open.spotify.com/track/1yGzl0CqjQOqdVcFX94gic) | [Safe Space Sessions](https://open.spotify.com/artist/53iEneWNCdwCeXL5zde6Pg), [Shlomi Shaban](https://open.spotify.com/artist/4eIu7kgUUZzOgx6goRqEQX) | [מרחב מוגן](https://open.spotify.com/album/3GCd94fF78hbZbJIvrgA2X) | 4:39 | 2025-04-03 | 2025-06-06 |
-| [מודה לשם](https://open.spotify.com/track/7FJymyIc4hWyEzbmoIt5Wv) | [Idan Rafael Haviv](https://open.spotify.com/artist/57PnQxsNvOvG2ZDElDEUjW) | [מודה לשם](https://open.spotify.com/album/2bXpzPbCG8CqpLLZv0SPDp) | 2:40 | 2026-07-30 |  |
+| [מודה לשם](https://open.spotify.com/track/7FJymyIc4hWyEzbmoIt5Wv) | [Idan Rafael Haviv](https://open.spotify.com/artist/57PnQxsNvOvG2ZDElDEUjW) | [מודה לשם](https://open.spotify.com/album/2bXpzPbCG8CqpLLZv0SPDp) | 2:40 | 2026-07-30 | 2026-12-04 |
 | [מונולוג](https://open.spotify.com/track/5hPTcSI1Hq8pSZxTXShzp6) | [סטילה](https://open.spotify.com/artist/7lwdlhwSxbB36wqnOwo5Kd), [Ness](https://open.spotify.com/artist/2ygecp3YQJwBHL7LNzDgwe) | [מונולוג](https://open.spotify.com/album/7xE07wkBXOytQKyko6YIs4) | 3:43 | 2026-07-30 | 2026-11-20 |
 | [מונסון](https://open.spotify.com/track/1PoMO7QsjAFyggq2KtUEQ7) | [Liel Nahtom](https://open.spotify.com/artist/3kdL0pLB4ZtIwBOLpeh58o) | [מונסון](https://open.spotify.com/album/5Qa6dgTuqTE92tmzHPm0rR) | 3:00 | 2025-04-10 | 2025-06-06 |
 | [מועדון הלבבות השבורים](https://open.spotify.com/track/1RWuBpz8G6SpqClfU4eP4W) | [Liran Danino](https://open.spotify.com/artist/1DuDDXSYBMLr55q9lYmDEk) | [מועדון הלבבות השבורים](https://open.spotify.com/album/4C4H3ZUO25XWcGKzApymNy) | 2:35 | 2024-09-12 | 2025-02-14 |
@@ -607,6 +607,7 @@
 | [מתחת למים](https://open.spotify.com/track/0lY62MsgnDdmtiMbIGrrw1) | [Udi Schneider](https://open.spotify.com/artist/5DEX9UqXj4FoYCv8mZQDjy) | [מתחת למים](https://open.spotify.com/album/0WTNXIZAHcn7kr9wYkGD2h) | 2:59 | 2026-01-29 | 2026-04-17 |
 | [מתנה ללב](https://open.spotify.com/track/3zDXMW8kdru4FRM71yB42V) | [Kobi Aflalo](https://open.spotify.com/artist/0xYY2tRJGTvQC6rPjk758w) | [מתנה ללב](https://open.spotify.com/album/6W61lDnpwpr9M6xCJZ3TWB) | 3:01 | 2025-01-16 | 2025-02-21 |
 | [נאדי באדי](https://open.spotify.com/track/6g84RaMubeO44LyTDghqUB) | [שחר טבוך](https://open.spotify.com/artist/3uwJWwjkS3wKPICQ2ZztuC), [Agam Buhbut](https://open.spotify.com/artist/3JPKPnzWJGjccn8SnjwA5i) | [נאדי באדי](https://open.spotify.com/album/79JwxRq2qhfLrvxl7s03pR) | 2:30 | 2024-06-27 | 2024-07-27 |
+| [נבחר באהבה](https://open.spotify.com/track/0IJi7h1Igxb97XvQRqBqgc) | [Akiva](https://open.spotify.com/artist/308QpS53hDcYGZseJlXtma) | [הגיע הזמן לחיות](https://open.spotify.com/album/7mZ41raIsQprRY9s0zQpYb) | 3:28 | 2026-12-04 |  |
 | [נגה](https://open.spotify.com/track/4olpHwNTKgAncIajBtNJxT) | [Marina Maximilian](https://open.spotify.com/artist/4ejLVLFQUlsBRYVMcfpzNp) | [נגה](https://open.spotify.com/album/5192yySD6VHWjD7RfO6saY) | 3:42 | 2024-10-10 | 2024-12-06 |
 | [נוגע לא נוגע](https://open.spotify.com/track/0BqHfKTeknR4LQAD7y9NW6) | [Natali Dashti](https://open.spotify.com/artist/7ikUpBIjAJ9bRpwwE81fR8) | [נוגע לא נוגע](https://open.spotify.com/album/6XAiT18CXm0meVbuEIOCQy) | 2:10 | 2024-08-22 | 2024-09-13 |
 | [נופל פה](https://open.spotify.com/track/7Jd4FgmjGtSPK1Budu17FU) | [Omri Sabach](https://open.spotify.com/artist/3Mfj0eEUcnEo0fGZ2MTkA1) | [נופל פה](https://open.spotify.com/album/3wannZCj3vEwEVCIYobMxj) | 3:07 | 2026-09-10 | 2026-11-13 |

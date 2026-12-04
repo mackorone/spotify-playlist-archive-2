@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "The latest releases from bluegrass and string bands alike. Cover: The Creekers",
+  "description": "The latest releases from bluegrass and string bands alike. Cover: Britney Haas",
   "name": "New Grass",
   "tracks": [
     {
@@ -4697,6 +4697,24 @@
     },
     {
       "album": {
+        "name": "I'm Gonna Miss Missing You",
+        "url": "https://open.spotify.com/album/2CRRlDNf58n9tvirZQwt5L"
+      },
+      "artists": [
+        {
+          "name": "Seth Mulder & Midnight Run",
+          "url": "https://open.spotify.com/artist/6evegGCBbWtKn22mb9NcBp"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188727,
+      "name": "I'm Gonna Miss Missing You",
+      "url": "https://open.spotify.com/track/4O8NhzrjAlrk6r46ODjJSK"
+    },
+    {
+      "album": {
         "name": "I'm Here to Get My Baby Out of Jail",
         "url": "https://open.spotify.com/album/4HYExZANndHpTtLbTiW21C"
       },
@@ -8426,7 +8444,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 142184,
       "name": "Reign On, Queen Of Mountains (A Price To Pay)",
       "url": "https://open.spotify.com/track/6Xx2Pshl3cwYZc2BZv1KU0"
@@ -8604,7 +8622,7 @@
       ],
       "date_added": "2026-03-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 225328,
       "name": "Roan Mountain",
       "url": "https://open.spotify.com/track/0ofBs38aCFb6sAkwIoHNwx"
@@ -9120,6 +9138,24 @@
       "duration_ms": 177653,
       "name": "Sincerity",
       "url": "https://open.spotify.com/track/6YGSCfnP4JVH84Q2sTXmDc"
+    },
+    {
+      "album": {
+        "name": "Notes from the Badlands",
+        "url": "https://open.spotify.com/album/5hBUuyIhwq3MeD6UFGmtfT"
+      },
+      "artists": [
+        {
+          "name": "Brittany Haas",
+          "url": "https://open.spotify.com/artist/35HI5ILDlg2vduaII47ItP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 116956,
+      "name": "Sing with You",
+      "url": "https://open.spotify.com/track/5LM0Sph7z6GxD1LLxiH3iF"
     },
     {
       "album": {

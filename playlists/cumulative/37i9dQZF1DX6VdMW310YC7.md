@@ -4,7 +4,7 @@
 
 > Softer kinda <a href="spotify:genre:edm\_dance">dance</a>.
 
-1,948 songs - 5 day 12 hr 7 min
+1,949 songs - 5 day 12 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -547,7 +547,7 @@
 | [Feel Your Weight \- Poolside Remix](https://open.spotify.com/track/1hgX0ZmmP7IRRjUFCIBrnQ) | [Rhye](https://open.spotify.com/artist/2AcUPzkVWo81vumdzeLLRN), [Poolside](https://open.spotify.com/artist/5szdY7KaSi7epwyffrbV8c) | [Blood Remixed](https://open.spotify.com/album/1AvkRISSdzC7cq7eLoS5w1) | 5:10 | 2022-07-01 | 2024-04-19 |
 | [Feel Your Weight \- Poolside Remix](https://open.spotify.com/track/5heenx8v6qCOumRI9jpRBS) | [Rhye](https://open.spotify.com/artist/2AcUPzkVWo81vumdzeLLRN), [Poolside](https://open.spotify.com/artist/5szdY7KaSi7epwyffrbV8c) | [Blood Remixed](https://open.spotify.com/album/1NAMSrLzMJw5BlVeHn8Nqy) | 5:10 | 2020-05-18 | 2022-04-21 |
 | [Feeling \(Hold On You\)](https://open.spotify.com/track/6WAx8NDZE4V1EW7nCAU7tt) | [Rules](https://open.spotify.com/artist/3CYrfsHEf7AZRlKUvzTnpA), [MURPHY](https://open.spotify.com/artist/7fuOjHjKRKBlYUz1lTZ7WQ) | [Feeling \(Hold On You\)](https://open.spotify.com/album/5I47KwFb8gDioJY7BlKmDr) | 3:36 | 2026-02-20 |  |
-| [feeling something](https://open.spotify.com/track/1Sp9umOnqKXjsqhELwazBY) | [mölly](https://open.spotify.com/artist/6Xu5UlsnkfZs7hVBR9Gmxq), [OCULA](https://open.spotify.com/artist/2VzzhmEHXT4nGim8nBw4ij), [Richard Walters](https://open.spotify.com/artist/3rUqgY188kWz0hKkqnpk9F) | [feeling something](https://open.spotify.com/album/34j9PJGs4V9LPRDdOGSk92) | 4:16 | 2026-07-31 |  |
+| [feeling something](https://open.spotify.com/track/1Sp9umOnqKXjsqhELwazBY) | [mölly](https://open.spotify.com/artist/6Xu5UlsnkfZs7hVBR9Gmxq), [OCULA](https://open.spotify.com/artist/2VzzhmEHXT4nGim8nBw4ij), [Richard Walters](https://open.spotify.com/artist/3rUqgY188kWz0hKkqnpk9F) | [feeling something](https://open.spotify.com/album/34j9PJGs4V9LPRDdOGSk92) | 4:16 | 2026-07-31 | 2026-12-04 |
 | [Feels \- Jai Wolf Remix](https://open.spotify.com/track/57rOXabUKgkrwHPSqzo4s5) | [Kiiara](https://open.spotify.com/artist/4u5smJBskI6Adzv08PuiUP), [Jai Wolf](https://open.spotify.com/artist/24V5UY0nChKpnb1TBPJhCw) | [Feels \(Jai Wolf Remix\)](https://open.spotify.com/album/5TS42SVHSUrRj89XXmT3Ku) | 4:30 | 2020-05-18 | 2020-07-03 |
 | [Feels Just Like It](https://open.spotify.com/track/1hEnVkgNq0t9WFO5Smzq5Y) | [LP Giobbi](https://open.spotify.com/artist/3oKnyRhYWzNsTiss5n4Z1J), [Caroline Byrne](https://open.spotify.com/artist/2tVd9Bpt5Li9UsmKwhJ1nG) | [Light Places](https://open.spotify.com/album/5k3OoQgNSIK8dt0WhRRKku) | 4:01 | 2023-05-12 | 2023-09-16 |
 | [Feld](https://open.spotify.com/track/0upmaRJ3u80GMkzpC6lIF1) | [Lane 8](https://open.spotify.com/artist/27gtK7m9vYwCyJ04zz0kIb) | [Feld / Anthracite](https://open.spotify.com/album/5XrY8yQEAgpKQ5t8IxBPZT) | 4:15 | 2020-03-17 | 2021-03-06 |
@@ -580,6 +580,7 @@
 | [Firmoral](https://open.spotify.com/track/4o2LMdyunFhlVlDacprnUQ) | [Polar Inc.](https://open.spotify.com/artist/5r2fdrpH44S8EdFXO4jWfI) | [Purified Fragments Vi](https://open.spotify.com/album/7zy8P6zIkCeX5dEBwbNTGJ) | 3:48 | 2022-03-18 | 2022-12-29 |
 | [Fix](https://open.spotify.com/track/02eF4Cx7c8eiHWLDQKesTK) | [Punctual](https://open.spotify.com/artist/1ocnIbhFWM9bSPrd7Hu4zF) | [Eva & Fix](https://open.spotify.com/album/00CfmhunAY33FiEOb5VK6X) | 9:30 | 2020-05-18 | 2020-07-03 |
 | [Fjäll](https://open.spotify.com/track/7KuYN3fAlt1JM689zzx3wJ) | [Christian Löffler](https://open.spotify.com/artist/3tSvlEzeDnVbQJBTkIA6nO), [Fejká](https://open.spotify.com/artist/0VWvUvjaHaW1OeXtcVISu9) | [Fjäll](https://open.spotify.com/album/0QgzD9uaXYFfohdHQPKYG1) | 5:15 | 2022-09-09 | 2022-12-29 |
+| [Flexion](https://open.spotify.com/track/0jAw9jqDRPjnOuhTxMZAB5) | [Rampa](https://open.spotify.com/artist/08jywfUS0hp8XYlYs0cvz8), [Samm](https://open.spotify.com/artist/2IDtMW47SEAptw9RwNREm0), [AN21](https://open.spotify.com/artist/3wPBMtzFP84b7UN786Sxhn) | [Flexion](https://open.spotify.com/album/4CI9vOqg6i7PXi7XvHdwpi) | 4:43 | 2026-12-04 |  |
 | [Flicker](https://open.spotify.com/track/6BivCuyKJtgLa9ooFsvUoZ) | [Porter Robinson](https://open.spotify.com/artist/3dz0NnIZhtKKeXZxLOxCam) | [Worlds](https://open.spotify.com/album/7AJPV0L05IyIBid97AvwVD) | 4:39 | 2020-05-22 | 2020-07-03 |
 | [Float](https://open.spotify.com/track/1LKo1pAertanzWdCwjykFB) | [Anabel Englund](https://open.spotify.com/artist/3ky8xBRraNNzxzXEw6Ga0c) | [Messing With Magic](https://open.spotify.com/album/7uZGulWnnHuNfRkzGZ2yEa) | 3:32 | 2020-12-12 | 2021-01-11 |
 | [Floating](https://open.spotify.com/track/3joZa6YLg7MzLsh7rzXVH1) | [Massane](https://open.spotify.com/artist/0cjvrTtv350Ls87eGY80iz) | [Visage 5 \(Floating\)](https://open.spotify.com/album/7epHm3vYUTyuIjMj0HuU02) | 4:53 | 2022-08-05 | 2022-12-29 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbJqdarpmTJDL.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Greece.
 
-[Spotify](https://open.spotify.com/user/spotify) - 149,809 likes - 50 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 149,823 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbJqdarpmTJDL.md) - [plain]
 | 49 | [Cocaina Marijuana](https://open.spotify.com/track/7nsKK8k1I9f8mxpzg3wvYK) | [Roi 6/12](https://open.spotify.com/artist/1yBH6dqnD6xzSeCjXp9pKm), [Lived](https://open.spotify.com/artist/3IoxYnpv5Bkzms6liQrCLz) | [Cocaina Marijuana](https://open.spotify.com/album/4lJxvQPa5PmyZqmGvzJ5ip) | 3:30 |
 | 50 | [BACK](https://open.spotify.com/track/2Pfy1OZP2yuCTzkKAxSbeS) | [DIFF](https://open.spotify.com/artist/4rtNK25TiSGNcibilGWcQK), [Spize](https://open.spotify.com/artist/35k7GJlhaFK7qHpOJ1JWbm) | [COUP DE GRACE](https://open.spotify.com/album/6HA9Yo62lAQv2r52IbFzGX) | 2:43 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

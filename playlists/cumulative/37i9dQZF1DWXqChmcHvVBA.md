@@ -4,7 +4,7 @@
 
 > 📸 LA JOAQUI
 
-343 songs - 15 hr 29 min
+344 songs - 15 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -156,6 +156,7 @@
 | [Los Problematicos](https://open.spotify.com/track/39WNx2xHU4vTTfhMMo8wRg) | [ITHAN NY](https://open.spotify.com/artist/0LshXUmIub6xKvOq4QmtNs), [HDR](https://open.spotify.com/artist/17c1cvfb2tkpih3xZKd50M), [DJ Alan Daniel](https://open.spotify.com/artist/130Ev2tVgui6WjsrUFr6q5) | [Los Problematicos](https://open.spotify.com/album/18ICcbfi1K5djIjkt8Ymlw) | 3:01 | 2024-01-12 | 2024-03-02 |
 | [M.A \- Remix](https://open.spotify.com/track/7JB29gnUowzSGRdIpeVqRQ) | [BM](https://open.spotify.com/artist/5TP8Ubo4jLKEi4Mw2O8fAk), [Callejero Fino](https://open.spotify.com/artist/6GRwwWAtmusrgAL5JF9Dfr), [La Joaqui](https://open.spotify.com/artist/60XHOAhvEBiV6BGBOv8ClM), [Lola Indigo](https://open.spotify.com/artist/3bvfu2KAve4lPHrhEFDZna) | [M.A \(Remix\)](https://open.spotify.com/album/3iggaiQChBAIIfQP8ZH2bR) | 4:32 | 2023-12-15 | 2026-05-09 |
 | [MAS LENTITO RKT](https://open.spotify.com/track/2K1VdnrPKRQCzLT5EjLwJ9) | [djsantaa](https://open.spotify.com/artist/068E65n4GrnZLh7vEJtxqS), [Bruno Chavez Dj](https://open.spotify.com/artist/6pf1Aic1aYncmOxV1D9gh5) | [MAS LENTITO RKT](https://open.spotify.com/album/69n7QKDtjFcunerQJk4Wr2) | 3:02 | 2024-09-10 |  |
+| [MAYONESA](https://open.spotify.com/track/3WQUldTRSMLO5mIElhHzb8) | [DobleP](https://open.spotify.com/artist/2eXWodjj5K1vVq2CSjl036), [Ventu](https://open.spotify.com/artist/3yi6WvXQcDeVjqHRSMi9D6), [Matt Sebastian](https://open.spotify.com/artist/47LeSViBakxCTkCjQ1NYdt), [VERNAZ](https://open.spotify.com/artist/1CbPE1OSRQZheK22pe5T57) | [LA ÚLTIMA PARADA](https://open.spotify.com/album/0PYnrbWKLplX2dPjsCod1A) | 1:50 | 2026-12-04 |  |
 | [MDQ \- REMIX OFICIAL](https://open.spotify.com/track/1ACploEfZLPleQxgFQuNKU) | [RYH](https://open.spotify.com/artist/51zgwqGYELQ4W7SobIyv8R), [Big Apple](https://open.spotify.com/artist/5suUyNwJ1hw1M45oqdw8zE), [John C](https://open.spotify.com/artist/66lf5bQo2BIEue1pxfgxQS) | [MDQ \(REMIX OFICIAL\)](https://open.spotify.com/album/40Lldn1SgXPKNXM2JeaQCV) | 3:32 | 2023-12-15 | 2025-08-29 |
 | [Me Cela](https://open.spotify.com/track/1vZZg5VmPYkjfqzMgTowZG) | [Big Apple](https://open.spotify.com/artist/5suUyNwJ1hw1M45oqdw8zE), [Dj Lauuh](https://open.spotify.com/artist/1spz7NNmvQQbTAyFxPGKAF), [Locura Mix](https://open.spotify.com/artist/42cc22xiuvWzjmFHSKwwwv) | [Me Cela](https://open.spotify.com/album/0RGHE7BSRmR3Xg3MXXe9ru) | 2:09 | 2024-09-20 | 2024-10-12 |
 | [Me Escapé](https://open.spotify.com/track/3PMDGzzSA9T2KYEENEMEcD) | [DobleP](https://open.spotify.com/artist/2eXWodjj5K1vVq2CSjl036), [Lauty Gram](https://open.spotify.com/artist/6WAnQfBWB7ddhujPsFQ0pG), [Gusty dj](https://open.spotify.com/artist/5f9pQjPeDbuRF1GowQXo3L) | [Me Escapé](https://open.spotify.com/album/1qjTCgzjfvn68EIVa7l7qD) | 2:56 | 2026-09-18 |  |

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-18",
-  "description": "Vem com as tracks dos maiores nomes da m\u00fasica eletr\u00f4nica nacional. Foto: Liu",
+  "description": "Vem com as tracks dos maiores nomes da m\u00fasica eletr\u00f4nica nacional. Foto: Roddy Lima",
   "name": "mint brasil",
   "tracks": [
     {
@@ -2081,6 +2081,28 @@
     },
     {
       "album": {
+        "name": "Escape",
+        "url": "https://open.spotify.com/album/18ujBlPUvvvGh0x80zWJr1"
+      },
+      "artists": [
+        {
+          "name": "Gabe",
+          "url": "https://open.spotify.com/artist/0WoUrE9CjbROyWCMMdGMqu"
+        },
+        {
+          "name": "FatSync",
+          "url": "https://open.spotify.com/artist/6H11mqvcME7dP66oQ9Nf8U"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236250,
+      "name": "Escape",
+      "url": "https://open.spotify.com/track/1IjWEYUkC3kbbSwG0QBI3X"
+    },
+    {
+      "album": {
         "name": "Eventide",
         "url": "https://open.spotify.com/album/2OkJhrj1cXGzsJI0dFDOzk"
       },
@@ -3138,7 +3160,7 @@
       ],
       "date_added": "2026-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 212980,
       "name": "Groove In",
       "url": "https://open.spotify.com/track/6HNDqY2aY9L7UuRGzA9gw5"
@@ -3545,6 +3567,24 @@
     },
     {
       "album": {
+        "name": "I Get Love",
+        "url": "https://open.spotify.com/album/75JIdiJj5Uy5bEP0e2cTg5"
+      },
+      "artists": [
+        {
+          "name": "J\u00d8RD",
+          "url": "https://open.spotify.com/artist/2dhLVCzAEMbAu1SSkAoOGV"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200314,
+      "name": "I Get Love",
+      "url": "https://open.spotify.com/track/2Khe96feKM64ye5jdqOXcZ"
+    },
+    {
+      "album": {
         "name": "I Have No Memories About Last Night",
         "url": "https://open.spotify.com/album/1NF0ScrTAuBGbC8toF99Ip"
       },
@@ -3802,7 +3842,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 181620,
       "name": "In My House",
       "url": "https://open.spotify.com/track/3Lw69ZoWwno0K09kxFskKn"
@@ -3890,6 +3930,24 @@
       "duration_ms": 184041,
       "name": "In the Night - Sevek Remix",
       "url": "https://open.spotify.com/track/69B1qgfaaXirGSbdx3otxJ"
+    },
+    {
+      "album": {
+        "name": "In The Weekend",
+        "url": "https://open.spotify.com/album/3COe7CLjzsDz1VHzFjY6W0"
+      },
+      "artists": [
+        {
+          "name": "Sevek",
+          "url": "https://open.spotify.com/artist/0aOIluXr131XqrXFwFCFGT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184620,
+      "name": "In The Weekend",
+      "url": "https://open.spotify.com/track/6amm8tAfUEThvKJLUplUWc"
     },
     {
       "album": {
@@ -4970,7 +5028,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 195274,
       "name": "Metallic Lips",
       "url": "https://open.spotify.com/track/44o5QAoH7xEf5i4LOcro8v"
@@ -5386,6 +5444,28 @@
       "duration_ms": 209516,
       "name": "Nightmare",
       "url": "https://open.spotify.com/track/7eByPAx572J3cclC8y3mkp"
+    },
+    {
+      "album": {
+        "name": "No Signal",
+        "url": "https://open.spotify.com/album/3BG5IyNzxDAUraBD9moNFk"
+      },
+      "artists": [
+        {
+          "name": "\u00d6wnboss",
+          "url": "https://open.spotify.com/artist/37czgDRfGMvgRiUKHvnnhj"
+        },
+        {
+          "name": "Pat",
+          "url": "https://open.spotify.com/artist/68WgJ9sAiZP6T6CIL5t5QL"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "No Signal",
+      "url": "https://open.spotify.com/track/34O2C1oFA4FHWU7418ZYxS"
     },
     {
       "album": {
@@ -6296,7 +6376,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 306492,
       "name": "Run It Back",
       "url": "https://open.spotify.com/track/3LQyg19W4JLwPZVtAT1E0g"
@@ -7546,6 +7626,24 @@
       "duration_ms": 184761,
       "name": "U Can Feel It",
       "url": "https://open.spotify.com/track/5EaSnjnAg6PENntreY34Cz"
+    },
+    {
+      "album": {
+        "name": "U.S. Robotics 56K",
+        "url": "https://open.spotify.com/album/4NwzaYEKHeycmJtrqsTOUr"
+      },
+      "artists": [
+        {
+          "name": "KVSH",
+          "url": "https://open.spotify.com/artist/2uGKgNuq7MnKksXiSO6HjB"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161005,
+      "name": "U.S. Robotics 56K",
+      "url": "https://open.spotify.com/track/6v5Dxordyfp0J9HS8E1eeW"
     },
     {
       "album": {

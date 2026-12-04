@@ -459,6 +459,28 @@
     },
     {
       "album": {
+        "name": "By The Fire Place",
+        "url": "https://open.spotify.com/album/4G4Ae71wE0XN4zJ8mA7cF7"
+      },
+      "artists": [
+        {
+          "name": "xander.",
+          "url": "https://open.spotify.com/artist/6ysKfYgiKUTMCuq2fSTLK3"
+        },
+        {
+          "name": "Lazlow",
+          "url": "https://open.spotify.com/artist/4HDIsEQVKPkey4XVbvgUcT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 93913,
+      "name": "By The Fire Place",
+      "url": "https://open.spotify.com/track/4Fxm0vooG4rvGSpbYzAaJK"
+    },
+    {
+      "album": {
         "name": "By the Fireplace",
         "url": "https://open.spotify.com/album/408CjI5JW9BFytEgLlWskb"
       },
@@ -1010,7 +1032,7 @@
       ],
       "date_added": "2021-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 100807,
       "name": "Christmas Tree",
       "url": "https://open.spotify.com/track/1NPzhEJX7xvJ9Xpzbw2Ur1"
@@ -1572,7 +1594,7 @@
       ],
       "date_added": "2022-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 166125,
       "name": "El Tamborillero",
       "url": "https://open.spotify.com/track/5FhKEzzYnquRmc6yoMfZLq"
@@ -6202,7 +6224,7 @@
       ],
       "date_added": "2021-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 131165,
       "name": "Yule Tide",
       "url": "https://open.spotify.com/track/0WRloctZv2KVQDA3NvVSHq"

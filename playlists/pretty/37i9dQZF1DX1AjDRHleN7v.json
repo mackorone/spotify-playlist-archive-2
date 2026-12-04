@@ -1,6 +1,6 @@
 {
   "description": "Um pouco de reggae pra acompanhar a brisa do mar.",
-  "num_followers": 421392,
+  "num_followers": 421376,
   "original_name": "Praiana",
   "owner": {
     "name": "Spotify",
@@ -1239,6 +1239,26 @@
     {
       "added_at": "2026-11-20 03:02:02",
       "album": {
+        "name": "LEVE",
+        "url": "https://open.spotify.com/album/2SSx10zSB8ZtF98MgDEKvr"
+      },
+      "artists": [
+        {
+          "name": "Thiago Muller",
+          "url": "https://open.spotify.com/artist/6WyIBfeJIvg5bYY0GRFZwi"
+        },
+        {
+          "name": "zebidart",
+          "url": "https://open.spotify.com/artist/6MXfdmayzycpV03KZAfBBw"
+        }
+      ],
+      "duration_ms": 143023,
+      "name": "LEVE",
+      "url": "https://open.spotify.com/track/7dnmU4oMR74LOnR9x5NQUo"
+    },
+    {
+      "added_at": "2026-11-20 03:02:02",
+      "album": {
         "name": "Minha Varanda",
         "url": "https://open.spotify.com/album/4MwXKFT82r7pVKp1ty3mCp"
       },
@@ -1259,26 +1279,6 @@
       "duration_ms": 140571,
       "name": "Minha Varanda",
       "url": "https://open.spotify.com/track/3haGgMWMiTeKIa1Ejeb9oc"
-    },
-    {
-      "added_at": "2026-11-20 03:02:02",
-      "album": {
-        "name": "LEVE",
-        "url": "https://open.spotify.com/album/2SSx10zSB8ZtF98MgDEKvr"
-      },
-      "artists": [
-        {
-          "name": "Thiago Muller",
-          "url": "https://open.spotify.com/artist/6WyIBfeJIvg5bYY0GRFZwi"
-        },
-        {
-          "name": "zebidart",
-          "url": "https://open.spotify.com/artist/6MXfdmayzycpV03KZAfBBw"
-        }
-      ],
-      "duration_ms": 143023,
-      "name": "LEVE",
-      "url": "https://open.spotify.com/track/7dnmU4oMR74LOnR9x5NQUo"
     },
     {
       "added_at": "2026-11-20 03:02:02",

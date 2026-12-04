@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-951 songs - 2 day 11 hr 7 min
+953 songs - 2 day 11 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -557,6 +557,7 @@
 | [No Durará Mañana](https://open.spotify.com/track/7hgsM0WZJD0Isjx6dNSVRE) | [Almur](https://open.spotify.com/artist/74i8Ww4vUGlxxRlaMzkqQV) | [No Durará Mañana](https://open.spotify.com/album/0wr5e08FOEp85lFyIRBW0B) | 3:44 | 2026-03-05 | 2026-03-18 |
 | [No es pecado](https://open.spotify.com/track/0G6a9gaWPPFsmu3Cb9hMpx) | [Gal Baliero](https://open.spotify.com/artist/3IuWLDPy58I11hj2tOsn7M), [Isaac Gomez](https://open.spotify.com/artist/6OP5rawJOEJ3SGN6up8zOW), [Jacksa Suazo](https://open.spotify.com/artist/7rwpfamWDwfJ6F26zue6LV), [Banda Pope Joan](https://open.spotify.com/artist/1xG6VbKG0O3HUAhbu6UbR5) | [Pope Joan Sinfónico](https://open.spotify.com/album/2TvI5ziSqPflqifuBbcQbf) | 4:38 | 2026-06-23 | 2026-07-12 |
 | [No Fear](https://open.spotify.com/track/7caKs4RqUustcwHjWi3Gtp) | [Ask The Dust](https://open.spotify.com/artist/7F3WOicrHPUVKyOhZUCrND) | [No Fear](https://open.spotify.com/album/1Pz6qTKDsxqXsLRV4mfqcr) | 3:23 | 2026-02-16 | 2026-03-18 |
+| [No Le Tengas Compasión](https://open.spotify.com/track/7n8vwSXp2Y0PYSnUBNnBQu) | [Misstura](https://open.spotify.com/artist/1dqRzvr8qs4hidvm2HSJak) | [No Le Tengas Compasión](https://open.spotify.com/album/163Q020SJwtNCqDUEgOlN4) | 3:02 | 2026-12-04 |  |
 | [No me lo pidas esta noche](https://open.spotify.com/track/2otKc97JmHG7035LH4smqd) | [Madame Babilonia](https://open.spotify.com/artist/1U1z22LC7vMv8sVmPImg1b) | [Despierta](https://open.spotify.com/album/7vtpUhuSrPg6OJW8PYgTQX) | 5:09 | 2025-11-11 | 2025-12-17 |
 | [No More](https://open.spotify.com/track/3cZiSpCRzIxnA8OT3fobl0) | [Ugochill](https://open.spotify.com/artist/1kOGUspiJr2BQ7HMDQdTRw), [The Turtle Project](https://open.spotify.com/artist/062cY7RGKXM9XJyWM1VCXa) | [No More](https://open.spotify.com/album/4QLG7zjn0zEGbONemBieLw) | 4:23 | 2025-09-21 | 2026-07-12 |
 | [No One Will Make Me Cry](https://open.spotify.com/track/204IN6VlOhwU1v3EwmNJ29) | [Now or Never](https://open.spotify.com/artist/4wxoXPL3DZPq9MpUVQoqsl) | [The Legacy](https://open.spotify.com/album/5qDS2VjyIVxoyXrp1FvJCr) | 3:29 | 2025-12-31 | 2026-03-18 |
@@ -764,6 +765,7 @@
 | [Standing In The Light](https://open.spotify.com/track/4EFxWojLE1JWH8uxobQ5M4) | [Felix Commerell](https://open.spotify.com/artist/0oyPV1Y8OGya6ypcQJH36d), [Gianni Pontillo](https://open.spotify.com/artist/25WlZGbmXfwrs9dSWjyEZ7), [Thomy Gunn](https://open.spotify.com/artist/5LmWKf6HXvytwVL8ElnLcP) | [Standing In The Light](https://open.spotify.com/album/3gdxXCYrlx3NGSTtUPYSsn) | 3:46 | 2026-06-21 | 2026-07-12 |
 | [Staring Down the Night](https://open.spotify.com/track/5rGQ8O3YfVzyTaF18XNl37) | [The Boathouse](https://open.spotify.com/artist/4CEIPoMhewPh7hHijPrmP1) | [The Boathouse](https://open.spotify.com/album/49Ke9ga3FDjXfqzGdLqEJq) | 3:39 | 2026-12-01 |  |
 | [Starstruck](https://open.spotify.com/track/4BYasiV8oVyX8DHPtV0CMi) | [Victor Drux](https://open.spotify.com/artist/1aeuM7g2UuAoj07k1CC71h) | [Starstruck](https://open.spotify.com/album/0tiHXl3ywnPyCaooQNfgst) | 3:41 | 2026-07-08 | 2026-08-10 |
+| [State of Leonida](https://open.spotify.com/track/3MhbG1sOeCERYbjBpias4L) | [Adriaan van Willigen](https://open.spotify.com/artist/5B8NKMTyx9Dbnt6LQbnni5) | [State of Leonida](https://open.spotify.com/album/1TAxeQmTI0R3Sy79gEfDbL) | 3:25 | 2026-12-04 |  |
 | [Stay](https://open.spotify.com/track/5ih4AstOk7fxbPIDJZ45pi) | [The Marica Frequency](https://open.spotify.com/artist/0s9He55onisVMQR4FVMWm0) | [Washed Away](https://open.spotify.com/album/7FVNnbmjeSSrcKGSoErBre) | 5:25 | 2026-07-14 | 2026-08-01 |
 | [Stay Back](https://open.spotify.com/track/02wm1989sxHOnZJK9IY0EU) | [Jenny Scara](https://open.spotify.com/artist/0F4yegE6Xa3vC2KvCoJTGw) | [I've Got a Story to Tell](https://open.spotify.com/album/5Ssz0Vi0rbAGXRkF4hhOoX) | 2:25 | 2026-04-30 | 2026-05-26 |
 | [Stay With Me](https://open.spotify.com/track/1wRnOV1763A7YlB42Pvfpn) | [Steven Luke](https://open.spotify.com/artist/0qobGcpriZgcybhS24cc8f) | [Stay With Me](https://open.spotify.com/album/6isa4PolhfUDnsWuKMSeBP) | 2:25 | 2026-09-06 | 2026-09-20 |

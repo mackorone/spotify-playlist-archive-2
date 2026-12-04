@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdLEN7aqioXM.md) - [plain]
 
 > Equal parts nostalgic synthwave sounds and modern production.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,105,496 likes - 150 songs - 10 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,105,476 likes - 150 songs - 10 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -150,13 +150,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdLEN7aqioXM.md) - [plain]
 | 140 | [From The Bottom Of My Heart](https://open.spotify.com/track/57Plqw6EXfqcQ2AJrdWLOS) | [Leonardus](https://open.spotify.com/artist/5ap81YY6p3jVUz7efio00j) | [From The Bottom Of My Heart](https://open.spotify.com/album/6lFso6UovOAGFR1BtYXfHp) | 5:50 |
 | 141 | [Kosmos](https://open.spotify.com/track/4X0jbC7u4PJbz0p3IM72Xn) | [Casiopepe](https://open.spotify.com/artist/50BYdRx4iwg7QiBNyp5YM7) | [Kosmos](https://open.spotify.com/album/1AhovHx8BJ5GGaNtqlyB2z) | 6:01 |
 | 142 | [Buy Me](https://open.spotify.com/track/22ejcFtMrp99hdr3AFPxw2) | [Coloray](https://open.spotify.com/artist/6a3p6ZKDkTzrVbloxkD73E) | [Buy Me](https://open.spotify.com/album/59psRtPdqQKw9158IcjLtW) | 3:31 |
-| 143 | [Intelli](https://open.spotify.com/track/5nr4V4qlRTEJvhCjIeZr0K) | [Damon Jee](https://open.spotify.com/artist/0nyA3iBk3cFZvBsQalv78d) | [Unknown Memories](https://open.spotify.com/album/7nFASYumUoZr10jLO1jald) | 5:57 |
-| 144 | [Ellipse](https://open.spotify.com/track/48791UfuvihI3pL5GX05WZ) | [XOR Gate](https://open.spotify.com/artist/57kM3rAXbtSjGfbvfT7YGo) | [Ellipse](https://open.spotify.com/album/34ak2HWS5fLLQoG4QtSbVx) | 4:55 |
+| 143 | [Ellipse](https://open.spotify.com/track/48791UfuvihI3pL5GX05WZ) | [XOR Gate](https://open.spotify.com/artist/57kM3rAXbtSjGfbvfT7YGo) | [Ellipse](https://open.spotify.com/album/34ak2HWS5fLLQoG4QtSbVx) | 4:55 |
+| 144 | [Intelli](https://open.spotify.com/track/5nr4V4qlRTEJvhCjIeZr0K) | [Damon Jee](https://open.spotify.com/artist/0nyA3iBk3cFZvBsQalv78d) | [Unknown Memories](https://open.spotify.com/album/7nFASYumUoZr10jLO1jald) | 5:57 |
 | 145 | [Vertical Horizon](https://open.spotify.com/track/2zveRTYGSSfFbqePG6hv3n) | [BLANCAh](https://open.spotify.com/artist/2UlGQzanOYozGMseJ8qBRz) | [Vertical Horizon](https://open.spotify.com/album/2UBOmzhzVWQkC93x1uUHGg) | 8:01 |
 | 146 | [Uni\-Verse](https://open.spotify.com/track/2GNktRlF6uSSDBpecepGCe) | [Marco Faraone](https://open.spotify.com/artist/00IUMN7pWAU2jYWcdOt5c3), [The Florentian Cabaret](https://open.spotify.com/artist/3lCSDhZueO35GkIKaI3DRS) | [Uni\-Verse](https://open.spotify.com/album/3lgJunX75g6tt5X19HtOlW) | 5:50 |
 | 147 | [Hanami](https://open.spotify.com/track/3spPYsIHsMPi7WkdjRhNCo) | [Hagen Feetly](https://open.spotify.com/artist/3mnrTDPzT8EwZSFAhFprnC) | [Hanami](https://open.spotify.com/album/4SOrsOos05CDpeBbtDV3tm) | 3:00 |
 | 148 | [Darkness](https://open.spotify.com/track/539y2n1UYiM2gyYJKGNuuQ) | [Daniel Deluxe](https://open.spotify.com/artist/0OTY72l7CC7ynKzp6N2o5b) | [Darkness](https://open.spotify.com/album/1fw9QzRLdH01FAInVNT702) | 4:17 |
 | 149 | [Looking for Tracy Tzu](https://open.spotify.com/track/546WYUcLvrd9YifNgEaGsi) | [Carpenter Brut](https://open.spotify.com/artist/1l2oLiukA9i5jEtIyNWIEP) | [EP II](https://open.spotify.com/album/4qXB40wtbBbetffvic299O) | 4:17 |
-| 150 | [Release](https://open.spotify.com/track/3XVJx3ZIHAhSsjapF263Ql) | [Adieu Aru](https://open.spotify.com/artist/2OLKbeDx8WAJfKvc4Wh3k3) | [Release](https://open.spotify.com/album/1PhJNrjqTDMcHPp7VBsla3) | 3:40 |
+| 150 | [E.P.R.O.M.](https://open.spotify.com/track/7k1ULNLWrAyRJy0ZRbBILq) | [Waveshaper](https://open.spotify.com/artist/4N55TE3vFODMR4BX5B9fnM), [Oscillian](https://open.spotify.com/artist/6bNpZ2lr2qhlpEtDrimoI7) | [E.P.R.O.M.](https://open.spotify.com/album/5keuEvutmfqj8DNbcnoiZS) | 3:52 |
 
-Snapshot ID: `AAAAAM/DyiRHYaHdzmHaMuhRysgyCRGd`
+Snapshot ID: `AAAAAJj/2zqOHyHBWSBpEx1/95YSqn2Q`

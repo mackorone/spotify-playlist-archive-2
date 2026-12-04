@@ -4,7 +4,7 @@
 
 > Porque Colombia es tierra de MCs, Rap y Hip\-Hop\. Foto: Alcolirykoz
 
-162 songs - 8 hr 57 min
+163 songs - 9 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -77,7 +77,7 @@
 | [Inmune](https://open.spotify.com/track/2xrv8ar2mYYwmXPoCZY9se) | [N\. Hardem](https://open.spotify.com/artist/6oqagavQDMpR3KKeX4eqjL), [Edson Velandia](https://open.spotify.com/artist/3ljnYB3ODjEMEJgdHUPMPi) | [Verdor](https://open.spotify.com/album/3y6yqzgtEBTRShhEC7mRTN) | 4:32 | 2022-07-15 | 2024-04-19 |
 | [Inmune](https://open.spotify.com/track/637uiYNp6YmhmYJaCxmEHE) | [N\. Hardem](https://open.spotify.com/artist/6oqagavQDMpR3KKeX4eqjL), [Edson Velandia](https://open.spotify.com/artist/7a95K7TPXS9qqnMNcFM1x8) | [Verdor](https://open.spotify.com/album/58ucyDAKyLvEXL3M8YSzgF) | 4:32 | 2022-02-25 | 2026-04-11 |
 | [INTERNACIONAL WELTER](https://open.spotify.com/track/1yaar52W1nAFGm0GS7moE4) | [N\. Hardem](https://open.spotify.com/artist/6oqagavQDMpR3KKeX4eqjL), [L'Xuasma](https://open.spotify.com/artist/4lEh3rt391Jzx3edimVSBO), [Hi\-Kymon](https://open.spotify.com/artist/16WCvOujBHZJ3jKoLRpWKb) | [MAL DE ALTURA](https://open.spotify.com/album/75OUQCSkk96gwjHEfrIQEJ) | 4:10 | 2024-04-05 |  |
-| [La Caza de Nariño](https://open.spotify.com/track/5MeIi5WpWhvCmRAqn0ODgm) | [Alcolirykoz](https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D), [Junior Zamora](https://open.spotify.com/artist/1xbYDYZZRWQ0mG218SGVDQ) | [La Caza de Nariño](https://open.spotify.com/album/5hMkRwGOLJN3nQxJ4BkJwW) | 3:41 | 2022-02-25 |  |
+| [La Caza de Nariño](https://open.spotify.com/track/5MeIi5WpWhvCmRAqn0ODgm) | [Alcolirykoz](https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D), [Junior Zamora](https://open.spotify.com/artist/1xbYDYZZRWQ0mG218SGVDQ) | [La Caza de Nariño](https://open.spotify.com/album/5hMkRwGOLJN3nQxJ4BkJwW) | 3:41 | 2022-02-25 | 2026-12-04 |
 | [La Junta](https://open.spotify.com/track/33XO9zynI5v4lS2bxYbpc7) | [Tres Coronas](https://open.spotify.com/artist/5kROocD0ED0BYdVo7tJrSe) | [La Junta](https://open.spotify.com/album/4tmlpeh4UeaZPxyEblnAzV) | 3:54 | 2022-12-16 | 2023-08-26 |
 | [La Nada](https://open.spotify.com/track/1RqeXjIirY9nD9rypTvU2G) | [Tsh Sudaca](https://open.spotify.com/artist/6kfPkheKpxesJXLqA4h7jO) | [La Nada](https://open.spotify.com/album/5ziIa95wsIA1lUiDEpm2ad) | 3:06 | 2022-07-15 | 2024-04-19 |
 | [La Nada](https://open.spotify.com/track/3EXRgZtRcCgcjpCBj5Qi5Z) | [Tsh Sudaca](https://open.spotify.com/artist/6kfPkheKpxesJXLqA4h7jO) | [La Nada](https://open.spotify.com/album/4sLgEndvHbNyqRL0B6YB84) | 3:06 | 2022-02-25 |  |
@@ -126,6 +126,7 @@
 | [Pulso & Sudor](https://open.spotify.com/track/7uD7zOaghFbdV9bRz7SNAO) | [Nanpa Básico](https://open.spotify.com/artist/1cUpGtXcSQsovNYEZOQgOG) | [Pulso & Sudor](https://open.spotify.com/album/7MNIx7mV2OVCvO7ltXMFkl) | 3:21 | 2022-02-25 | 2023-08-26 |
 | [Quien Va](https://open.spotify.com/track/21WsQHnPcE2nGM7RUyuEay) | [No Rules Clan](https://open.spotify.com/artist/6i28S1MHCSNJtufoq0DnPv), [Alcolirykoz](https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D), [El Arkeologo](https://open.spotify.com/artist/6IB7haQdDZM6rdSssVRHre) | [Pantone](https://open.spotify.com/album/4KIYSo2O5ZqH03VeHXsWNX) | 4:25 | 2022-02-25 |  |
 | [Quién Pidió Pollo](https://open.spotify.com/track/3eg52bwJ7r5Ma9ZmLOGAts) | [Granuja](https://open.spotify.com/artist/5KBPxIED8ejHkvhs4KCzyS), [Doble Porcion](https://open.spotify.com/artist/4PLGokgPkAapRsKDwXq408) | [Círculo Vicioso](https://open.spotify.com/album/31HSq8pOXZCts7GqWXTRU1) | 3:52 | 2022-02-25 |  |
+| [R4 \(feat\. Roldán de Orishas\)](https://open.spotify.com/track/7eFKWAWehFMoe7c4oMZIUP) | [Alcolirykoz](https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D), [Roldán de Orishas](https://open.spotify.com/artist/1Gw3BhXXnOHHAX6NpXm9Ao) | [Inmensa Minoría](https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo) | 3:09 | 2026-12-04 |  |
 | [Receso Solo 1](https://open.spotify.com/track/1pLGlJF5gf5YDEKFzLg9Fz) | [Doble Porcion](https://open.spotify.com/artist/4PLGokgPkAapRsKDwXq408), [Crudo Means Raw](https://open.spotify.com/artist/3fQP5a7SIC91kV4N8AOy53), [Mañas Ru\-Fino](https://open.spotify.com/artist/78rkeQAvjl85yNyLAqEMVe), [Métricas Frías](https://open.spotify.com/artist/10MeG72hSqEKGbUdBowf9k) | [Receso Solo 1](https://open.spotify.com/album/0LhuysoUDHLhiV6BKkwk4m) | 3:33 | 2022-02-25 |  |
 | [Redundancia](https://open.spotify.com/track/5i8GlPFnvADXn8Q4UVKd82) | [Ruzto](https://open.spotify.com/artist/5Ti7e3WlCPPlcsZfxqtzTo) | [Redundancia](https://open.spotify.com/album/0zz0IURLbLlqT5ktM8OQSY) | 2:06 | 2023-08-25 |  |
 | [Relé](https://open.spotify.com/track/1HJbLgHCVVAWEAHMp0JZmB) | [Ruzto](https://open.spotify.com/artist/5Ti7e3WlCPPlcsZfxqtzTo), [Ecks One](https://open.spotify.com/artist/4kwGYV3ZRvWaEbRW1VuKBF) | [TABOGO'S FINEST](https://open.spotify.com/album/3DeRst2QWe9zsGpKP7zfEe) | 3:10 | 2024-08-23 | 2024-12-28 |

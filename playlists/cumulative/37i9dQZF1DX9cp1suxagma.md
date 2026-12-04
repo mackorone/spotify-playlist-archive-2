@@ -2,9 +2,9 @@
 
 ### [Pop Colombia](https://open.spotify.com/playlist/37i9dQZF1DX9cp1suxagma)
 
-> Pop de los mejores artistas colombianos\. ¡Dale play! Foto: Shonny
+> Pop de los mejores artistas colombianos\. ¡Dale play! Foto: Ela Taubert, Zhamira
 
-397 songs - 20 hr 47 min
+399 songs - 20 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -155,7 +155,7 @@
 | [GUERRA DE ALMOHADAS](https://open.spotify.com/track/5SDxtXN8aPNlkEMSj4iEPH) | [Manú](https://open.spotify.com/artist/3iyr6xJPyHx8ptqqzMHDVE) | [GUERRA DE ALMOHADAS](https://open.spotify.com/album/59TX39k20TTWKzpCSfBKx6) | 3:01 | 2024-06-28 | 2024-09-27 |
 | [Hagamos Que](https://open.spotify.com/track/6dERO18avM16kki5aCjTkb) | [Juanes](https://open.spotify.com/artist/0UWZUmn7sybxMCqrw9tGa7) | [Hagamos Que](https://open.spotify.com/album/1LzepHC5JM2kXvL5Fv7CgC) | 2:58 | 2026-01-23 |  |
 | [Hasta El Fin Del Mundo](https://open.spotify.com/track/3YTLDgIPG7AmwyPbSWUajQ) | [Ela Taubert](https://open.spotify.com/artist/5xS8cfsAaFyy188dNJGDbM) | [Hasta El Fin Del Mundo](https://open.spotify.com/album/57rQjR93zofRBceA9e3th3) | 2:55 | 2026-05-29 |  |
-| [Hotter Than Hot](https://open.spotify.com/track/1DcRZgk0OzhN9Fhxj0GiFs) | [Keke Minowa](https://open.spotify.com/artist/0jhgrCkiSuW5UPZRJoUXHb) | [Callaita Nunca](https://open.spotify.com/album/3YOR5sMAJNkkR43ZCN2TFd) | 3:10 | 2026-09-11 |  |
+| [Hotter Than Hot](https://open.spotify.com/track/1DcRZgk0OzhN9Fhxj0GiFs) | [Keke Minowa](https://open.spotify.com/artist/0jhgrCkiSuW5UPZRJoUXHb) | [Callaita Nunca](https://open.spotify.com/album/3YOR5sMAJNkkR43ZCN2TFd) | 3:10 | 2026-09-11 | 2026-12-04 |
 | [Idiota](https://open.spotify.com/track/7IXKGPuB0D0yFvfLoJFFWo) | [Arevalo](https://open.spotify.com/artist/66q4aUeE6L8715QQ2yD68G) | [Idiota](https://open.spotify.com/album/5fR1etMEVPIUUR2BdDFD0J) | 2:29 | 2023-04-28 | 2023-05-20 |
 | [Idiota](https://open.spotify.com/track/35nO174gX5eCh9mPWvUe3s) | [Morat](https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD), [DANNA](https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc) | [Idiota](https://open.spotify.com/album/2XbvwFhkiW4Jjusjl6n9ki) | 3:04 | 2023-02-17 | 2026-10-09 |
 | [Inevitable \- Cinco de Mil Pedazos](https://open.spotify.com/track/7nhPsUMAgvb80O9UFWGQ9I) | [Vale Garzón](https://open.spotify.com/artist/24fjoKudgR9S4p2flzJuzJ) | [Inevitable \(Cinco de Mil Pedazos\)](https://open.spotify.com/album/052FGJ4j8JLIcqBdAvmWTe) | 2:24 | 2023-11-10 | 2026-02-28 |
@@ -189,6 +189,7 @@
 | [Linda](https://open.spotify.com/track/77KDRAKMs1dRirOgKOKM9j) | [Barboza](https://open.spotify.com/artist/0HN3uHZSS2Bosw1cFImLVG) | [AFRO RED 2](https://open.spotify.com/album/2hbLXNfQdvgStp3QJN9HNg) | 2:23 | 2026-05-29 | 2026-09-12 |
 | [Llamada](https://open.spotify.com/track/4hPaJPc5kH10oVGkEMFmX4) | [Manuel Lizarazo](https://open.spotify.com/artist/3GAdaUGcZiphtBqlLxXHZC) | [Llamada](https://open.spotify.com/album/73sOoQbDORrAbgNjtU6h4F) | 2:25 | 2025-07-25 | 2026-05-02 |
 | [Llamada Perdida](https://open.spotify.com/track/1f6PB9enEpg3o07aHu0Cl4) | [Morat](https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD) | [Llamada Perdida](https://open.spotify.com/album/51D2HpSpX5cD0sSXcl6Nm1) | 2:46 | 2023-02-17 | 2026-11-27 |
+| [llórame bien](https://open.spotify.com/track/4Rjg0HUFbELPO9dwaogHTm) | [Vale Garzón](https://open.spotify.com/artist/24fjoKudgR9S4p2flzJuzJ) | [llórame bien](https://open.spotify.com/album/3qVClxW8KmfmWCkM8mDtdR) | 2:35 | 2026-12-04 |  |
 | [Lo Que Falta De Mí](https://open.spotify.com/track/3egTDzqctMyQ8VVxNDpycu) | [Juan Pablo Vega](https://open.spotify.com/artist/2PfyKA4qhjkxUVkerTCxz0), [Leonel García](https://open.spotify.com/artist/3t7UqWteBBmHXkcVhMSyay) | [Lo Que Falta De Mí](https://open.spotify.com/album/60wOFQr0bZZjerxuioYEqA) | 3:41 | 2023-09-22 | 2023-10-30 |
 | [Lo Que Había Olvidado](https://open.spotify.com/track/4I6XQsgfGKBxyadO7JLjQL) | [Andrés Cepeda](https://open.spotify.com/artist/49Z1AvGeUaBSanPaOmplK6) | [Lo Que Había Olvidado](https://open.spotify.com/album/4zwvvp5T1ecV8lyFQIIz23) | 2:58 | 2023-02-17 |  |
 | [Lo Que Me Harías En Otra Parte](https://open.spotify.com/track/1gCTNc0Jrk78CHiHbuT63w) | [Vale](https://open.spotify.com/artist/22p8vOZwMABvl5qt2nZHWD) | [A Contraluz](https://open.spotify.com/album/0fHMjHobSboBcY2NQ4JfAN) | 2:40 | 2023-04-28 | 2023-06-10 |
@@ -206,6 +207,7 @@
 | [Matizando](https://open.spotify.com/track/7qBYuqHrm5AyA6J500vhoq) | [Ana Sanz](https://open.spotify.com/artist/1wFieEqzZtcjkSIHtVk2YD) | [Matizando](https://open.spotify.com/album/0GLE4CLio2Kj4fLoBrHOU4) | 3:34 | 2023-09-08 | 2023-11-04 |
 | [Me Duele](https://open.spotify.com/track/2jG2P21A1c45YU0Z1euaNB) | [Bomba Estéreo](https://open.spotify.com/artist/5n9bMYfz9qss2VOW89EVs2), [Manu Chao](https://open.spotify.com/artist/6wH6iStAh4KIaWfuhf0NYM) | [Me Duele](https://open.spotify.com/album/3erPSNvC7zUmex1wdqc4uV) | 3:16 | 2023-02-17 | 2023-12-16 |
 | [Me Equivoqué](https://open.spotify.com/track/1Ab8LMRP4syFbYZKtGUwss) | [Ventino](https://open.spotify.com/artist/1G89WXRVVAEjU4VIwgg6XD) | [Ventino](https://open.spotify.com/album/4pAoxsmYFDVqf8jWBihOKz) | 3:43 | 2026-03-18 | 2026-03-27 |
+| [ME GUSTAS](https://open.spotify.com/track/3Ti6jMv7fOX8eW3F97tn8o) | [Ela Taubert](https://open.spotify.com/artist/5xS8cfsAaFyy188dNJGDbM), [Zhamira ](https://open.spotify.com/artist/2IdDxiUkjLI0WfypRO1Rh3) | [SEXTO SENTIDO](https://open.spotify.com/album/16bLEquATjiEIMglXXUDwj) | 2:29 | 2026-12-04 |  |
 | [Me Gustas](https://open.spotify.com/track/311zbdjnHkGQAVvVWUpnzK) | [TIMØ](https://open.spotify.com/artist/1KfRf4VkEYpL2G0FTWb7JX) | [Me Gustas](https://open.spotify.com/album/0ANgi1tSAd3ZL3jLBP0Cct) | 2:52 | 2024-04-12 | 2025-08-30 |
 | [Me Gustas](https://open.spotify.com/track/3MKBzb0FJQB5LOhCe0s8nN) | [TIMØ](https://open.spotify.com/artist/1KfRf4VkEYpL2G0FTWb7JX) | [Me Gustas](https://open.spotify.com/album/0NWOe4cctQ2NxLbXkMiO91) | 2:52 | 2023-02-17 | 2024-04-19 |
 | [Me Gustas Más Que Salir a Fumar](https://open.spotify.com/track/3e5qNP3CSArQiLLBMJQkUM) | [Nanpa Básico](https://open.spotify.com/artist/1cUpGtXcSQsovNYEZOQgOG) | [Me Gustas Más Que Salir a Fumar](https://open.spotify.com/album/0D1v1FFqRnSxLhxbU93gvs) | 3:23 | 2023-03-09 | 2023-04-29 |
@@ -273,7 +275,7 @@
 | [Pick Me](https://open.spotify.com/track/5djUJQMd8TGlDW6nhJs1uE) | [ZUCO OMG](https://open.spotify.com/artist/6hA5ALJWFb44ixgQMMvng7), [Annasofia](https://open.spotify.com/artist/37GbbR22KbzWN5Wfb9djSo) | [Pick Me](https://open.spotify.com/album/2YpbOugRMPqzmoTJW6F1J0) | 2:50 | 2026-09-25 | 2026-10-24 |
 | [Planeta](https://open.spotify.com/track/4rFB9ALhEivDQfGZ0XR4ih) | [Cristina Charry](https://open.spotify.com/artist/4wWSI10oOA9RsE0ELsAXAQ), [Ana Sanz](https://open.spotify.com/artist/1wFieEqzZtcjkSIHtVk2YD) | [Planeta](https://open.spotify.com/album/4acHHuwfEyhY1ZL381voCz) | 2:34 | 2024-08-02 | 2024-09-27 |
 | [Planetas](https://open.spotify.com/track/2WzigCWeKa1LrTPbe6nUJq) | [Alejandro Santamaria](https://open.spotify.com/artist/7HXJp9OMIL5tdwZYleuBvy) | [Planetas](https://open.spotify.com/album/5BsM6aELM0cxx7l67nP0EK) | 2:59 | 2023-02-17 | 2026-09-19 |
-| [platónica](https://open.spotify.com/track/2HpR61T0ec4lARBHi6PjRu) | [lila sky](https://open.spotify.com/artist/3LsIR9rVSsNmyRYcJOsdyH), [SIMONA](https://open.spotify.com/artist/7H7hLNfP9MzG8mt2A3s7nT), [jhelian](https://open.spotify.com/artist/5J6w6sluxiF0g0GqmfAfxh) | [platónica](https://open.spotify.com/album/0yxP62OVCD4h69n0h1VcQN) | 2:50 | 2026-09-25 |  |
+| [platónica](https://open.spotify.com/track/2HpR61T0ec4lARBHi6PjRu) | [lila sky](https://open.spotify.com/artist/3LsIR9rVSsNmyRYcJOsdyH), [SIMONA](https://open.spotify.com/artist/7H7hLNfP9MzG8mt2A3s7nT), [jhelian](https://open.spotify.com/artist/5J6w6sluxiF0g0GqmfAfxh) | [platónica](https://open.spotify.com/album/0yxP62OVCD4h69n0h1VcQN) | 2:50 | 2026-09-25 | 2026-12-04 |
 | [PLAYA FRÍA](https://open.spotify.com/track/4aKRWHJbiu8kFNow0o9JUS) | [Kapo](https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i) | [PLAYA FRÍA](https://open.spotify.com/album/7hbGSxtsZWVfuJ7pJkgmI2) | 2:08 | 2026-09-25 |  |
 | [Poema](https://open.spotify.com/track/4ki07OxnhAu6PT5iViZxye) | [Las Villa](https://open.spotify.com/artist/0sXJRmgbjbq6Q5uu4W1wDM) | [Flow Romántico](https://open.spotify.com/album/4r0PI0BKDrDhftCfvFjxWT) | 2:35 | 2026-03-18 | 2026-03-27 |
 | [Por Hacerme el Bueno](https://open.spotify.com/track/5kTBmo3zNcnlm6saZRFrHR) | [Bacilos](https://open.spotify.com/artist/1mux8L6xg2Cmrc7k0wQczl) | [Por Hacerme el Bueno](https://open.spotify.com/album/3M97oXb58OyZJrO8PdWaLp) | 4:12 | 2024-04-12 |  |

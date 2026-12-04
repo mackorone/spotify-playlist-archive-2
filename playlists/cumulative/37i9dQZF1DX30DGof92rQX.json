@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Latest Pakistani pop releases. Like this? Listen to the Pop hits in <a href=\"https://open.spotify.com/playlist/37i9dQZF1DWZj47aylvVUN?si=3569b01a867d4b2b\"> Pakistani Pop</a>. Cover - Umair Butt, Belaal, Sameen Khawaja",
+  "description": "Latest Pakistani pop releases. Like this? Listen to the Pop hits in <a href=\"https://open.spotify.com/playlist/37i9dQZF1DWZj47aylvVUN?si=3569b01a867d4b2b\"> Pakistani Pop</a>. Cover - Hassan Sheikh",
   "name": "New Pakistani Pop",
   "tracks": [
     {
@@ -486,7 +486,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 231063,
       "name": "AJA",
       "url": "https://open.spotify.com/track/7ASZG8GfikqNAWgHtJrHLT"
@@ -881,6 +881,24 @@
     },
     {
       "album": {
+        "name": "Alvida",
+        "url": "https://open.spotify.com/album/4GrF1ksCKPCv4Oh6qbkviA"
+      },
+      "artists": [
+        {
+          "name": "Zurarah",
+          "url": "https://open.spotify.com/artist/4TfpvEsSeuWd1ukEAxJIN3"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219020,
+      "name": "Alvida",
+      "url": "https://open.spotify.com/track/4yRyiQKVFNq7HYiY7FNkGG"
+    },
+    {
+      "album": {
         "name": "Ambran De Taare",
         "url": "https://open.spotify.com/album/0jB7gUuSgXDjy72P0NUrPr"
       },
@@ -914,7 +932,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 177580,
       "name": "Ambran Tey",
       "url": "https://open.spotify.com/track/1hlHBfRco9xbaQ9knHk50g"
@@ -966,7 +984,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 194535,
       "name": "Andaz E Karam",
       "url": "https://open.spotify.com/track/2Y7y1jYjtiJii59bTcdLXh"
@@ -1032,6 +1050,24 @@
       "duration_ms": 165884,
       "name": "ANGEL DUST",
       "url": "https://open.spotify.com/track/0AnXn5586TXikxvmMGjgFC"
+    },
+    {
+      "album": {
+        "name": "Ankahi ( \u0627\u0646 \u06a9\u06c1\u06cc )",
+        "url": "https://open.spotify.com/album/0PojG9VrSHASr7nBN6HH9y"
+      },
+      "artists": [
+        {
+          "name": "Parwan Khan",
+          "url": "https://open.spotify.com/artist/21bpeYVt41rBnl5VJpj3oy"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235337,
+      "name": "Ankahi ( \u0627\u0646 \u06a9\u06c1\u06cc )",
+      "url": "https://open.spotify.com/track/14JPf4nOpTcjd7f4EqGrvR"
     },
     {
       "album": {
@@ -1716,7 +1752,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 235482,
       "name": "Behla Ke",
       "url": "https://open.spotify.com/track/5syxhqzndnW2NimHYQZZIz"
@@ -2663,6 +2699,32 @@
     },
     {
       "album": {
+        "name": "Chanda Ga Re",
+        "url": "https://open.spotify.com/album/39lzCBAXKRlwLv3TucEcuk"
+      },
+      "artists": [
+        {
+          "name": "Justin Bibis",
+          "url": "https://open.spotify.com/artist/3KYrINL7nZTQEVAu83bHw5"
+        },
+        {
+          "name": "Fardeen Ali",
+          "url": "https://open.spotify.com/artist/7cR54ruZ0aWSM2fguGiENt"
+        },
+        {
+          "name": "Red Lion Records",
+          "url": "https://open.spotify.com/artist/5s2Eiy7sC2HKvkqKWekGhn"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170624,
+      "name": "Chanda Ga Re",
+      "url": "https://open.spotify.com/track/7B8XDevFX6upkMTY237fAG"
+    },
+    {
+      "album": {
         "name": "Chann Pichay",
         "url": "https://open.spotify.com/album/0HbHvB87vlZO82GLvt33f5"
       },
@@ -2770,7 +2832,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 156000,
       "name": "chasing you",
       "url": "https://open.spotify.com/track/4FKxdXC4Du5HCZRy3pWAet"
@@ -2938,7 +3000,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 258259,
       "name": "COLOURS",
       "url": "https://open.spotify.com/track/0tNnrhUuZOmBJ4mzVHYjvb"
@@ -3170,7 +3232,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 190105,
       "name": "Das Kaun Aye",
       "url": "https://open.spotify.com/track/4zsNRUET6wjLr479CE0IpS"
@@ -3432,7 +3494,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 184615,
       "name": "Dil Baat",
       "url": "https://open.spotify.com/track/6BGLl8Bv0DHU92Zaiqgbtc"
@@ -3600,7 +3662,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 127294,
       "name": "Dil Mere",
       "url": "https://open.spotify.com/track/3Q9WAZLUYaQiL0UCRbCM5n"
@@ -3622,7 +3684,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 176288,
       "name": "Dil Raat Bhar",
       "url": "https://open.spotify.com/track/4vX38LoW94Tp2kteZepp6x"
@@ -3810,6 +3872,24 @@
       "duration_ms": 180890,
       "name": "Distant",
       "url": "https://open.spotify.com/track/7Lw9zeFHaxoSUwAcCtGCP1"
+    },
+    {
+      "album": {
+        "name": "Divine",
+        "url": "https://open.spotify.com/album/0XA8Wsqo77hVvUr9DAki7n"
+      },
+      "artists": [
+        {
+          "name": "FARDEEN ZAFAR",
+          "url": "https://open.spotify.com/artist/5x4CjuIi3T6b2IohtR9IxU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192622,
+      "name": "Divine",
+      "url": "https://open.spotify.com/track/13fATOVtMQFTpGaNBIVpcw"
     },
     {
       "album": {
@@ -4208,7 +4288,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 200000,
       "name": "Duur",
       "url": "https://open.spotify.com/track/3fGsTzxC0qmfZO07YUyA9U"
@@ -5448,7 +5528,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 225697,
       "name": "Hairan Amanam (Radio Edit) [feat. Tissilawen]",
       "url": "https://open.spotify.com/track/15CHazvLnJvjvyat3BXKjQ"
@@ -5840,7 +5920,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 174000,
       "name": "Hold On",
       "url": "https://open.spotify.com/track/0oXzMatNWG4nx0VvVLr29v"
@@ -6773,6 +6853,32 @@
     },
     {
       "album": {
+        "name": "Jaza",
+        "url": "https://open.spotify.com/album/4akc7SqBJLHFq4jKlzlBZJ"
+      },
+      "artists": [
+        {
+          "name": "Hassan Sheikh",
+          "url": "https://open.spotify.com/artist/6rCIl3FfI0CUJQAWPO6GTc"
+        },
+        {
+          "name": "Nimra Mehra",
+          "url": "https://open.spotify.com/artist/54CllblgtvRRY3etlxRSq2"
+        },
+        {
+          "name": "AliSoomroMusic",
+          "url": "https://open.spotify.com/artist/2hXbxDaLthfodvgEpP6Xpm"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138976,
+      "name": "Jaza",
+      "url": "https://open.spotify.com/track/4mllBcL8YxL1ccJzBEvJYr"
+    },
+    {
+      "album": {
         "name": "Jee?",
         "url": "https://open.spotify.com/album/5OotuZJ1aMU2xspAnOlX2C"
       },
@@ -6864,7 +6970,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 193142,
       "name": "Jogi",
       "url": "https://open.spotify.com/track/3LzuJ9dOteBzSugqSU0vZg"
@@ -6992,7 +7098,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 159036,
       "name": "Judai - Acoustic",
       "url": "https://open.spotify.com/track/4lybxY49aRiOTUs724mm0E"
@@ -7104,7 +7210,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 253122,
       "name": "Kahani adhuri si",
       "url": "https://open.spotify.com/track/7a1CYnyYZE4MvdpmDdyo4y"
@@ -8048,7 +8154,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 353661,
       "name": "KI PUCHDAYO HAAL",
       "url": "https://open.spotify.com/track/51rqniG4m0cj89sXVGlhJg"
@@ -9256,7 +9362,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 200000,
       "name": "Maikhana",
       "url": "https://open.spotify.com/track/3nh2H3RJGVc9XfV6fE4we2"
@@ -9380,7 +9486,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 127741,
       "name": "Majaal",
       "url": "https://open.spotify.com/track/2meVP0hoJj3mJnP6OsXvS9"
@@ -9882,7 +9988,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 215316,
       "name": "Meri Zindagi Hai Tu",
       "url": "https://open.spotify.com/track/3eLifxILm4xomBJFzDXg9i"
@@ -10454,7 +10560,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 121518,
       "name": "Nakhray",
       "url": "https://open.spotify.com/track/7eEVR7tTemivccBKehEw3r"
@@ -10738,6 +10844,32 @@
       "duration_ms": 158571,
       "name": "No More",
       "url": "https://open.spotify.com/track/4MnrnDCyza1oBEzwN5jyh8"
+    },
+    {
+      "album": {
+        "name": "No Worries",
+        "url": "https://open.spotify.com/album/48Qy5ZzseD44ulnkCvEIg0"
+      },
+      "artists": [
+        {
+          "name": "Hamzay",
+          "url": "https://open.spotify.com/artist/3jZgv3hijK101spub7clyS"
+        },
+        {
+          "name": "HASEEB",
+          "url": "https://open.spotify.com/artist/6VTBfUo6LQmVKxat82WXNA"
+        },
+        {
+          "name": "Stuffed Toys",
+          "url": "https://open.spotify.com/artist/48WEqfXYEtw2vDj9e60tZv"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232000,
+      "name": "No Worries",
+      "url": "https://open.spotify.com/track/2Z41372G3XkAeHuoF1oZ7r"
     },
     {
       "album": {
@@ -11296,7 +11428,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 218803,
       "name": "Paheliyan",
       "url": "https://open.spotify.com/track/3FvIUbLlAEZ6MSG7U7Bva0"
@@ -11618,7 +11750,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 157946,
       "name": "Phir Se Dobara",
       "url": "https://open.spotify.com/track/2RPAeFX0C7c0UdYi4vUzLJ"
@@ -13228,7 +13360,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 196223,
       "name": "Safar",
       "url": "https://open.spotify.com/track/0AZHKTHRkXb6vqlMLCRIPK"
@@ -13610,7 +13742,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 178000,
       "name": "Sajni",
       "url": "https://open.spotify.com/track/2CVEVluOWok2OOQFAkao4j"
@@ -13900,7 +14032,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 195963,
       "name": "Shabnam | Coke Studio Nu.WAV",
       "url": "https://open.spotify.com/track/17WwR2B3eh8jJ8dII4oh9d"
@@ -14214,6 +14346,28 @@
       "duration_ms": 202800,
       "name": "Soch Le",
       "url": "https://open.spotify.com/track/1GRYbdL9yTKB3rsmVnsqww"
+    },
+    {
+      "album": {
+        "name": "Sohneya",
+        "url": "https://open.spotify.com/album/6rcNrblzfaxO0Ysxaj9qgS"
+      },
+      "artists": [
+        {
+          "name": "Omar Mukhtar",
+          "url": "https://open.spotify.com/artist/6FR7jutAadVl9LMNooryDl"
+        },
+        {
+          "name": "Noor",
+          "url": "https://open.spotify.com/artist/7F5LO6TFFBGkRhsQdCcLVm"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144033,
+      "name": "Sohneya",
+      "url": "https://open.spotify.com/track/4pw1gfdZOjEbBmEipy1PGK"
     },
     {
       "album": {
@@ -15548,7 +15702,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 174000,
       "name": "Trigger",
       "url": "https://open.spotify.com/track/298JAlQJJCeXJvZxJlW05t"
@@ -15654,7 +15808,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 251076,
       "name": "Tu Kahan",
       "url": "https://open.spotify.com/track/2OJy4N7kqQKiLLqcl2xd78"
@@ -15870,7 +16024,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 206774,
       "name": "Tum Bin",
       "url": "https://open.spotify.com/track/1DoR69qvFOoDvgqsuDotxA"
@@ -15932,7 +16086,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 276961,
       "name": "Tum Se",
       "url": "https://open.spotify.com/track/7fkuuy8l5K6V8ilO6MISvn"
@@ -16166,6 +16320,28 @@
       "duration_ms": 214117,
       "name": "Vivid",
       "url": "https://open.spotify.com/track/5YN3eEM3izFGUQeNa3bZZQ"
+    },
+    {
+      "album": {
+        "name": "Void",
+        "url": "https://open.spotify.com/album/1NqihVQCJCMHLhakzsbqVy"
+      },
+      "artists": [
+        {
+          "name": "Umer Anjum",
+          "url": "https://open.spotify.com/artist/1mpkZnWbtXXPB5QitvCnMV"
+        },
+        {
+          "name": "Z4NE",
+          "url": "https://open.spotify.com/artist/2td2YE8f304mP6oNBip6dZ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292817,
+      "name": "Void",
+      "url": "https://open.spotify.com/track/0IlsMWlZeuVhuH8lQNWt6T"
     },
     {
       "album": {
@@ -16686,7 +16862,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 244904,
       "name": "Yaad",
       "url": "https://open.spotify.com/track/5kYKr0SBl3Spu87eaSNuKx"
@@ -16964,7 +17140,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 145075,
       "name": "Zaalima",
       "url": "https://open.spotify.com/track/2w0zeQYU0ieoi78DUOGZ0O"

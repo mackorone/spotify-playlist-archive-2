@@ -4,7 +4,7 @@
 
 > With Yeat, Autumn!, Cuo Zay and more
 
-384 songs - 14 hr 56 min
+385 songs - 14 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@
 | [Barney](https://open.spotify.com/track/3Z1MunMxvhyk6l36QiyTop) | [41](https://open.spotify.com/artist/0yknvLWQZxwsMjhUhwWZQ8), [Kyle Richh](https://open.spotify.com/artist/0hF6lbAjRsq4svrQUr5sgU), [Jenn Carter](https://open.spotify.com/artist/3BcgTyEdL81zMljmXcilZM), [TaTa](https://open.spotify.com/artist/43s6uFZrdusv7ggmDSpO41) | [AREA 41](https://open.spotify.com/album/2Hn5BTivLqJy8bkKN3cUCI) | 2:18 | 2026-04-05 | 2026-05-24 |
 | [Barricade Tape](https://open.spotify.com/track/3JAv0p8M0kPoyOIZnMt9Ou) | [Cuo Zay](https://open.spotify.com/artist/6yFzNwvuceOObkopessurR) | [Barricade Tape](https://open.spotify.com/album/5mzcsXGpcKTzuoHc6VHYC4) | 1:48 | 2026-05-02 | 2026-05-10 |
 | [beaver](https://open.spotify.com/track/35JBdERw52rF5vNn2Zujbl) | [Hariroc](https://open.spotify.com/artist/3P0Ts5pJZKOyfWjuORxn5U), [Zukenee](https://open.spotify.com/artist/3FFfAZsrsx8ot1m6H5vzQc) | [THE SQUIDFATHER 2](https://open.spotify.com/album/3CIqtma4xiI9roddle2h58) | 1:34 | 2026-08-03 | 2026-08-10 |
-| [Been Off \(feat\. Yeat\)](https://open.spotify.com/track/1MTsf7pxtcAX2DVDVliJ2L) | [SeptembersRich](https://open.spotify.com/artist/2AXsnwUyL9eMUy3y0ly2si), [Yeat](https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx) | [2high](https://open.spotify.com/album/2ILSr2xQkOORnjsZgUjcJ6) | 3:12 | 2025-11-29 |  |
+| [Been Off \(feat\. Yeat\)](https://open.spotify.com/track/1MTsf7pxtcAX2DVDVliJ2L) | [SeptembersRich](https://open.spotify.com/artist/2AXsnwUyL9eMUy3y0ly2si), [Yeat](https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx) | [2high](https://open.spotify.com/album/2ILSr2xQkOORnjsZgUjcJ6) | 3:12 | 2025-11-29 | 2026-12-04 |
 | [BIG 3](https://open.spotify.com/track/62ymTJhwmpXPb2joOs1grs) | [Bloodhound Lil Jeff](https://open.spotify.com/artist/7cLnKyXKfZJN3EAKlrCrhZ), [BloodHound Q50](https://open.spotify.com/artist/7DVSW8TAJdesr6KT5C0rZx), [Slimeto](https://open.spotify.com/artist/4y7NSEDlLUWhRxbyr2huV4) | [BIG 3](https://open.spotify.com/album/0S2GlUSMCxWNpfQ61bAaTu) | 2:02 | 2025-11-29 |  |
 | [Black Trucks \(dirty souf\)](https://open.spotify.com/track/0kdwZawCRqIZjKHEXRO8aX) | [Jaybexo](https://open.spotify.com/artist/2EiZrhJaUqMPjo8qlVC93L) | [Sexiest Man Alive](https://open.spotify.com/album/6cxiMShncARBAZ72ydEXkT) | 1:57 | 2026-11-04 | 2026-11-27 |
 | [Blacked Out](https://open.spotify.com/track/0c7uMUPFCvPZGSHNEjv7z1) | [Yfg Reaper](https://open.spotify.com/artist/0feNk1Rpu53tZOXaaWfVzl) | [Reaper Files](https://open.spotify.com/album/1LkpG33vQtsDO7J16w9eE5) | 2:34 | 2026-06-15 | 2026-07-11 |
@@ -248,6 +248,7 @@
 | [Nottaburden](https://open.spotify.com/track/10nUAMDyOWjwqnwVxTaRbJ) | [Ysn yellowtape](https://open.spotify.com/artist/5TK14iTl8oeppeVviOLGcU), [Shadoh](https://open.spotify.com/artist/3xgRHY1EfWzGE80ETmOuk0), [Streameum](https://open.spotify.com/artist/1UznbdggJpgD7TdnaIq6Hh) | [Tape Talk 2](https://open.spotify.com/album/1XMZz853xRJX1gTPUiMadl) | 2:05 | 2026-11-04 |  |
 | [Off my Radar! \(2024\)](https://open.spotify.com/track/78Jy6aPmkDvJ3M7UnfJmnS) | [NV Man Man!](https://open.spotify.com/artist/24qegvIfxNIoImWf2iofdz) | [Off my Radar! \(2024\)](https://open.spotify.com/album/4YrRGajyPGemucDVQigEFD) | 1:51 | 2026-03-07 | 2026-03-15 |
 | [Off tha Lot \- Remix](https://open.spotify.com/track/0YD65NZU1x10Qjzz9JW1PV) | [tr3nt!](https://open.spotify.com/artist/3HSZDx6CVJuM0FvRqA2RZV) | [Off tha Lot \(Remix\)](https://open.spotify.com/album/0WaUSZ42kCZAKKwwkRwKtc) | 1:54 | 2026-02-12 | 2026-02-15 |
+| [On Baby](https://open.spotify.com/track/3dwVJA0W0SNZ4eCDJiCsYV) | [Slash4L](https://open.spotify.com/artist/3n6TbPQYtcx4F1w9Yg388N) | [On Baby](https://open.spotify.com/album/6Q3XxN0xlDdMZSEIkZz4EX) | 2:17 | 2026-12-04 |  |
 | [One Take](https://open.spotify.com/track/3uh5GDAjOou5BHvKvPEpOD) | [Young Slixe](https://open.spotify.com/artist/2Co2CaKKgnpRBuguJsI3uG) | [One Take](https://open.spotify.com/album/5KSWVXXIFylp2llAv448Sv) | 1:59 | 2026-03-01 | 2026-05-05 |
 | [Opp's Hood](https://open.spotify.com/track/2oe0X2oRea7TG5B77sDGO4) | [Backayarl](https://open.spotify.com/artist/77MreVLzNRDkMwkF8MBB21) | [Never Lose](https://open.spotify.com/album/6UePZA2W3KscieTmTiJyax) | 2:02 | 2025-12-06 | 2026-06-26 |
 | [Outcast Loyalty](https://open.spotify.com/track/2umGgxNHbu7lpwfv743kNl) | [The Outcastkid](https://open.spotify.com/artist/4BUKPBM2FnGlDqnNKE9FYt) | [Outcast Loyalty](https://open.spotify.com/album/3wBmmo5J0hujCTHn5YMMu9) | 2:00 | 2026-06-06 | 2026-06-27 |

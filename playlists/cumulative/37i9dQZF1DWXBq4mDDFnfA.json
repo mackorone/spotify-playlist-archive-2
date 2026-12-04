@@ -1461,6 +1461,28 @@
     },
     {
       "album": {
+        "name": "T\u00e1rrega: Caprice arabe (Volubilis)",
+        "url": "https://open.spotify.com/album/70wL4AeLrDRggH94f1DBb5"
+      },
+      "artists": [
+        {
+          "name": "Francisco T\u00e1rrega",
+          "url": "https://open.spotify.com/artist/3cYz1jb3gzmFv2R0Dj3U2t"
+        },
+        {
+          "name": "Thibaut Garc\u00eda",
+          "url": "https://open.spotify.com/artist/6ZgXLDSjEsWxgYP8MeLS1t"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 319933,
+      "name": "T\u00e1rrega: Capricho \u00e1rabe",
+      "url": "https://open.spotify.com/track/2aOPiPdZ1fLXvENJDR1jzF"
+    },
+    {
+      "album": {
         "name": "Thibault Cauvin",
         "url": "https://open.spotify.com/album/3xh9nAAn1jntzf6phXqYcG"
       },

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-10",
-  "description": "Fresh Latin Indie you should know. Cover: Ed Maverick",
+  "description": "Fresh Latin Indie you should know. Cover: trouve feraud",
   "name": "el nuevo indie",
   "tracks": [
     {
@@ -1396,6 +1396,28 @@
       "duration_ms": 205716,
       "name": "Amapolas",
       "url": "https://open.spotify.com/track/0z5yLgBmAtaylDYrgwzlpH"
+    },
+    {
+      "album": {
+        "name": "amarillo",
+        "url": "https://open.spotify.com/album/3eeDe2ejEjgQ1WXsm3xzxk"
+      },
+      "artists": [
+        {
+          "name": "Josearmen",
+          "url": "https://open.spotify.com/artist/2RB7pU0xCVApiluKSjpwyf"
+        },
+        {
+          "name": "Paula Prieto",
+          "url": "https://open.spotify.com/artist/03ZdCrkA0RaY3tslOLbSTl"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117500,
+      "name": "amarillo",
+      "url": "https://open.spotify.com/track/3PuId3DrRn8IcXEaBDSbJx"
     },
     {
       "album": {
@@ -3681,6 +3703,24 @@
     },
     {
       "album": {
+        "name": "Canciones de Fiesta",
+        "url": "https://open.spotify.com/album/585mycFqvW92pOUtXcrjFC"
+      },
+      "artists": [
+        {
+          "name": "AVEPARADISO",
+          "url": "https://open.spotify.com/artist/4zbxpLFyPdF7tSA1TPpJuL"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233839,
+      "name": "Canciones de Fiesta",
+      "url": "https://open.spotify.com/track/4IQIzgOQtoZDVZBRewExJ4"
+    },
+    {
+      "album": {
         "name": "Canciones Tristes",
         "url": "https://open.spotify.com/album/2wKs3Fz684CerCyUOhJOxP"
       },
@@ -4270,6 +4310,24 @@
       "duration_ms": 190733,
       "name": "CHOQU\u00e9 LA GUAGUA",
       "url": "https://open.spotify.com/track/5xhu6SrNkJkzfciup14VI7"
+    },
+    {
+      "album": {
+        "name": "chupacabra",
+        "url": "https://open.spotify.com/album/3Q0a0s0Ho3emlRo4cFDZj3"
+      },
+      "artists": [
+        {
+          "name": "adan diaz",
+          "url": "https://open.spotify.com/artist/6ktN7KRUuaLMHyKOog3tGP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173474,
+      "name": "chupacabra",
+      "url": "https://open.spotify.com/track/5mxv4QwQLyVKGB790tLOrP"
     },
     {
       "album": {
@@ -5832,7 +5890,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 204767,
       "name": "desaparecer-t",
       "url": "https://open.spotify.com/track/4KQq4OM7mWJpITgsIqVsZB"
@@ -8512,7 +8570,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 355173,
       "name": "Estar\u00e1s Mejor",
       "url": "https://open.spotify.com/track/1x9sg1RzYxXJF9NzbNGRMl"
@@ -8638,7 +8696,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 222400,
       "name": "Eterno aterrizaje",
       "url": "https://open.spotify.com/track/6Rn5RH9UK1Vcg0b3wKAdGQ"
@@ -8932,7 +8990,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 216923,
       "name": "FANTASMA",
       "url": "https://open.spotify.com/track/0lazlsptkeFaVRHBwnKBPZ"
@@ -9768,7 +9826,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 228681,
       "name": "Gu\u00e1rdame Una Parte",
       "url": "https://open.spotify.com/track/3vgy5BdC2GRwvuKQ4tuL3Z"
@@ -9786,7 +9844,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 145239,
       "name": "G\u00e1rg0la",
       "url": "https://open.spotify.com/track/6kYeCQqpCpEviJHTbHlXhR"
@@ -11022,7 +11080,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 315609,
       "name": "Iron\u00eda",
       "url": "https://open.spotify.com/track/7i9wOqXAvvzjvKH0NPdJWR"
@@ -12880,6 +12938,28 @@
       "duration_ms": 198750,
       "name": "lo que el viento se llev\u00f3",
       "url": "https://open.spotify.com/track/2aBCMKMDskrazQZqb3JFzc"
+    },
+    {
+      "album": {
+        "name": "Lo Que Har\u00eda Un Hombre",
+        "url": "https://open.spotify.com/album/634b5w35SGrpjR7rjDND4w"
+      },
+      "artists": [
+        {
+          "name": "Teo Planell",
+          "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
+        },
+        {
+          "name": "Azuleja",
+          "url": "https://open.spotify.com/artist/4HUGSxQ2lu31jm5BsQjksX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 360791,
+      "name": "Lo Que Har\u00eda Un Hombre",
+      "url": "https://open.spotify.com/track/2ESMY0IkrqZS1usNOx5Dl1"
     },
     {
       "album": {
@@ -15214,7 +15294,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 133757,
       "name": "missu(\uff0d\u2038 \u10da)",
       "url": "https://open.spotify.com/track/7xf8DSO5glEj5hC0an7mM8"
@@ -15610,6 +15690,24 @@
       "duration_ms": 176623,
       "name": "Mu\u00e9vete",
       "url": "https://open.spotify.com/track/2K2nInEDfZrfxMO7AhswCE"
+    },
+    {
+      "album": {
+        "name": "Dopamina (Deluxe)",
+        "url": "https://open.spotify.com/album/5XwNx11y0QKwmJaPk7ojFK"
+      },
+      "artists": [
+        {
+          "name": "Cancamusa",
+          "url": "https://open.spotify.com/artist/6GSnSFc0O2JMkPkGcBFsNc"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225341,
+      "name": "M\u00e1quina del Tiempo",
+      "url": "https://open.spotify.com/track/6XsmHcQVSbIxbxJtQJCLsn"
     },
     {
       "album": {
@@ -16154,7 +16252,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 191590,
       "name": "NO ES BUENO NI MALO",
       "url": "https://open.spotify.com/track/7kxUumvwTwV1DIC7l8eqwI"
@@ -18812,7 +18910,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 244125,
       "name": "poco+real",
       "url": "https://open.spotify.com/track/3eZd4uj9faJKV1GgsxViT2"
@@ -21384,7 +21482,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 162000,
       "name": "se\u00f1al",
       "url": "https://open.spotify.com/track/3nTTwsN9xC1LM3nsO8CXcT"
@@ -21438,7 +21536,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 151624,
       "name": "si",
       "url": "https://open.spotify.com/track/7bIHolmbqyiJ5lPtfoZfL4"
@@ -21717,6 +21815,24 @@
     },
     {
       "album": {
+        "name": "Ni dios, ni v\u00eda f\u00e1cil",
+        "url": "https://open.spotify.com/album/67O8qZbkzkbkAQhwZIECnp"
+      },
+      "artists": [
+        {
+          "name": "Toni Anzis",
+          "url": "https://open.spotify.com/artist/4Y1YeIY4yWN4U5Qwi68Soq"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212000,
+      "name": "siento k no puedo m\u00e1s",
+      "url": "https://open.spotify.com/track/5WDqBvcjFP5Nk6Zn5swDfO"
+    },
+    {
+      "album": {
         "name": "feel trip.",
         "url": "https://open.spotify.com/album/0ulcvQush73hnL6XY3odm7"
       },
@@ -21990,6 +22106,28 @@
       "duration_ms": 203572,
       "name": "Sola",
       "url": "https://open.spotify.com/track/4o2jzWYwxAWtgmdt2PpLO0"
+    },
+    {
+      "album": {
+        "name": "SOLA",
+        "url": "https://open.spotify.com/album/0kKFdO3gQ06hlKRg7VqcpX"
+      },
+      "artists": [
+        {
+          "name": "YOSHI",
+          "url": "https://open.spotify.com/artist/399j7KzhXlNysKZvb55lxd"
+        },
+        {
+          "name": "KUINA",
+          "url": "https://open.spotify.com/artist/2fjInVWSawW5FUnXd3QLqb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229411,
+      "name": "SOLA",
+      "url": "https://open.spotify.com/track/1ESjyYMfswTA6YJ1wqvrfr"
     },
     {
       "album": {
@@ -22842,6 +22980,28 @@
       "duration_ms": 197511,
       "name": "Talk Too Much",
       "url": "https://open.spotify.com/track/1klV5fgwM7BJYN01s8WYAm"
+    },
+    {
+      "album": {
+        "name": "Tambi\u00e9n Estar Mal Est\u00e1 Bien",
+        "url": "https://open.spotify.com/album/6oYJ36qdw8zlHn0aaIKQDu"
+      },
+      "artists": [
+        {
+          "name": "Hector Rodriguez",
+          "url": "https://open.spotify.com/artist/3rPwNylB4umQVxPaPWMsR5"
+        },
+        {
+          "name": "Luna Mart\u00ednez",
+          "url": "https://open.spotify.com/artist/1ka3TeE9jJYFat26butHIR"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193031,
+      "name": "Tambi\u00e9n Estar Mal Est\u00e1 Bien",
+      "url": "https://open.spotify.com/track/6qJO71uSVBUkRarzCv1R31"
     },
     {
       "album": {
@@ -24308,7 +24468,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 218149,
       "name": "Todo tan f\u00e1cil",
       "url": "https://open.spotify.com/track/3G5RfVISdi9LZBBJIYenhK"

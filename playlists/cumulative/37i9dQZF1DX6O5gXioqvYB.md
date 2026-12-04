@@ -4,7 +4,7 @@
 
 > tutte le migliori novità indie 🇮🇹 FARES in cover
 
-2,271 songs - 4 day 23 hr 34 min
+2,271 songs - 4 day 23 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -965,6 +965,7 @@
 | [Jolie](https://open.spotify.com/track/3d8Dckps5H9KHsd9704ESc) | [Napoleone](https://open.spotify.com/artist/4nQ1upAEMpLOBRRajwOoaG) | [Jolie](https://open.spotify.com/album/1wRtVRszg0bhXfkzqzDyHS) | 2:39 | 2025-05-01 | 2025-06-27 |
 | [K//A\\K//A](https://open.spotify.com/track/6kKMKmlX2EVe0X0yONPTVw) | [C'mon Tigre](https://open.spotify.com/artist/1ntP294de9KGcB3pTfpGfJ) | [K//A\\K//A](https://open.spotify.com/album/0LGoW4LEkyXrgTGhAAwMJu) | 3:54 | 2025-09-18 | 2025-10-10 |
 | [Karma ಌ \(con Venerus, Altea\)](https://open.spotify.com/track/48BqyelBy0M9kk04wqBwsO) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [Venerus](https://open.spotify.com/artist/49faW2w8eguUIAG5c85KcD), [Altea](https://open.spotify.com/artist/1yGCY2abK83JZlenHcgdws) | [SANGHA](https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD) | 3:48 | 2026-11-26 |  |
+| [Kill Your Father](https://open.spotify.com/track/6LuNAWNG03GtPxv1k5jmdP) | [DADE](https://open.spotify.com/artist/4a4Z6T50vqK7J1kjrYm2Uq), [Davide Toffolo](https://open.spotify.com/artist/5Or6NSwkamM2NsaHp9VMc2) | [Il Capo Perfetto: Stagione 1 \(Colonna sonora della serie Netflix\)](https://open.spotify.com/album/47PEttzIxy8vTrh8sOCaQH) | 3:00 | 2026-12-03 |  |
 | [ko cuore](https://open.spotify.com/track/6SuOMLn460vOrcIe01RMBC) | [okgiorgio](https://open.spotify.com/artist/3SAZh4k4iDPFngB60QKpxg) | [ko mixtape](https://open.spotify.com/album/77sTewe6uhw0100rEFzEXl) | 4:01 | 2025-10-16 | 2025-11-21 |
 | [Kodak](https://open.spotify.com/track/0WzI1nlVnx7SuVfojiuLj5) | [Willie Peyote](https://open.spotify.com/artist/00CsjN69YCczmdW0bDKaCC) | [Anatomia di uno schianto prolungato](https://open.spotify.com/album/7MC6hKYPdD8osqbRbLF2kN) | 3:40 | 2026-05-14 | 2026-06-12 |
 | [Kundela Mawedi](https://open.spotify.com/track/3lGcSLtbK1vBbm7CbXWULD) | [Atabasca](https://open.spotify.com/artist/2vIpX7cPlF9qmWNac8TbKi) | [Kundela Mawedi](https://open.spotify.com/album/5AHhPN1GiSsxdlbBZmlThN) | 5:37 | 2026-01-22 | 2026-02-13 |
@@ -2058,7 +2059,6 @@
 | [Tra il cielo e le strade](https://open.spotify.com/track/09K7Ac7StT4knd88GVzQoM) | [Alek](https://open.spotify.com/artist/6JWeknFiJE42BXED1AGOvY) | [Tra il cielo e le strade](https://open.spotify.com/album/1bDTbS6anSQaUC6SxCuEUX) | 3:43 | 2025-03-07 | 2025-05-09 |
 | [Tra le spine e i serpai](https://open.spotify.com/track/3hODiymuLEY1ghNuzHjpyQ) | [Nervi](https://open.spotify.com/artist/0chKXV04c85z3yZ5fjeXqm) | [Tra le spine e i serpai](https://open.spotify.com/album/45Vwg00UMNpVXsWZcL9wDu) | 3:11 | 2026-06-25 | 2026-09-11 |
 | [Tra le tue braccia \(feat\. Cosmo\)](https://open.spotify.com/track/4d6WWKu0HAs0psJP57AUrO) | [Venerus](https://open.spotify.com/artist/49faW2w8eguUIAG5c85KcD), [Cosmo](https://open.spotify.com/artist/09LxneoTmRpuN3Jp8Ut4EX) | [Speriamo](https://open.spotify.com/album/08rZN9vymIRuu4RWqdGYT3) | 3:30 | 2025-11-06 | 2025-12-05 |
-| [Track 1](https://open.spotify.com/track/6LuNAWNG03GtPxv1k5jmdP) | [DADE](https://open.spotify.com/artist/4a4Z6T50vqK7J1kjrYm2Uq) | [Il Capo Perfetto: Stagione 1 \(Colonna sonora della serie Netflix\)](https://open.spotify.com/album/47PEttzIxy8vTrh8sOCaQH) | 0:00 | 2026-12-03 |  |
 | [traffico](https://open.spotify.com/track/0AW1XiRq7CN6KZtwM51v9q) | [Nostalgia/Futuro](https://open.spotify.com/artist/2EZCeDSNYLij8SVtTsji3n) | [traffico](https://open.spotify.com/album/4DhmacndeoSITFKELZ5JG8) | 3:21 | 2026-01-15 | 2026-02-06 |
 | [Tralicci :\|: ELETTRICITÀ](https://open.spotify.com/track/0OK7GFhrMmMVzHppXk3DSv) | [Foramacchia](https://open.spotify.com/artist/6ST078zQG2Ddyc8K6YExIr), [Fiabba](https://open.spotify.com/artist/6eHnWGv1hiGzEEgdUvP2WT) | [Tralicci :\|: ELETTRICITÀ](https://open.spotify.com/album/0GxhWR52oyRYwp9SgBcjhk) | 2:44 | 2025-10-30 | 2025-11-14 |
 | [Tranky Funky](https://open.spotify.com/track/71axDWBLrFzciRUC8yPyfL) | [Wemme Flow](https://open.spotify.com/artist/7H5agcXkVZfGrisEOqZ8ny), [Zenit](https://open.spotify.com/artist/5f6ADyb6sglbANxDJdnAqN) | [Tranky Funky](https://open.spotify.com/album/1gzR5uvJuGujMKnyTGV3cl) | 2:49 | 2026-03-19 | 2026-04-17 |

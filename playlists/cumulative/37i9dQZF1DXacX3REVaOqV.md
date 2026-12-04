@@ -4,7 +4,7 @@
 
 > The best in house music
 
-888 songs - 2 day 8 hr 21 min
+888 songs - 2 day 8 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -562,6 +562,7 @@
 | [Not for Me](https://open.spotify.com/track/2I0cMbeTElEVio2R1OAqPk) | [Gregor Salto](https://open.spotify.com/artist/0l59CBSPDfKBXlyHya0pew), [Funkin Matt](https://open.spotify.com/artist/11chB4Th19iMA7j65oGMk1), [Lilitha](https://open.spotify.com/artist/0k3N0X3sZWTitHqc2sx6Ft) | [Not for Me](https://open.spotify.com/album/09b6NB5rfzqAELp4ksCSWD) | 3:40 | 2022-04-14 | 2022-07-29 |
 | [Not for Me](https://open.spotify.com/track/6wPA0m2bjRpXIUuKjbHjzF) | [Gregor Salto](https://open.spotify.com/artist/0l59CBSPDfKBXlyHya0pew), [Funkin Matt](https://open.spotify.com/artist/11chB4Th19iMA7j65oGMk1), [Lilitha](https://open.spotify.com/artist/0k3N0X3sZWTitHqc2sx6Ft) | [Not for Me](https://open.spotify.com/album/5exyN8eQ9ElyiPBXNX8o00) | 3:40 | 2022-07-28 | 2024-03-21 |
 | [Now Is Gone](https://open.spotify.com/track/7f0Wj4VRdNj8aPC3s9NcbH) | [Slow Motion](https://open.spotify.com/artist/6jmHuLfbWlq34KedQ7mA5I) | [Weapons of Peace](https://open.spotify.com/album/4KDdTK5jvpYextPXiDGF0x) | 5:04 | 2024-04-26 | 2025-03-21 |
+| [Now Its Time](https://open.spotify.com/track/2Zd7qrFXq3hhSEELRXDTzK) | [Leyo](https://open.spotify.com/artist/4AF8mOroQTHChfzH7GJ94p) | [Now Its Time EP](https://open.spotify.com/album/1v1aS4SusXnTV5BBKHdvEo) | 3:03 | 2026-12-03 |  |
 | [Now Or Never \- Gregor Salto Radio Edit](https://open.spotify.com/track/6SKfEQtJtub7opGLeMSd0m) | [Boddhi Satva](https://open.spotify.com/artist/1f1bsto5CRaRaaGkZvvjOn), [Erin Kimberly](https://open.spotify.com/artist/2ramOs79MnYC9oLFy3e3oe), [Gregor Salto](https://open.spotify.com/artist/0l59CBSPDfKBXlyHya0pew) | [Now Or Never \(Gregor Salto Remixes\)](https://open.spotify.com/album/3Gx4XYnvDECJEMRfEi0n2p) | 4:25 | 2024-02-08 | 2024-11-23 |
 | [Now We Are One](https://open.spotify.com/track/1AwmULJ7ZXNozQbFJ4rqj5) | [DJ PP](https://open.spotify.com/artist/5mrbZMjvRmXg6s1PeSWSoZ), [Eddie Amador](https://open.spotify.com/artist/4d4BTB5YOMdDyTCgU1boCN) | [Now We Are One](https://open.spotify.com/album/6bL5EMfxJQaQIusd69KFH9) | 3:07 | 2026-06-23 | 2026-07-14 |
 | [Nu World \- Solomun Remix](https://open.spotify.com/track/4AcPaPKQzv8bnfRMwuQXTK) | [Maceo Plex](https://open.spotify.com/artist/3TXQ1ddouwQAI78hV4hXDj), [Solomun](https://open.spotify.com/artist/5wJK4kQAkVGjqM9x46KQOC) | [Nu World](https://open.spotify.com/album/6XbTdRloYK1zTtnyxxzHu3) | 3:54 | 2023-11-17 | 2024-04-19 |
@@ -809,7 +810,6 @@
 | [Together One Time](https://open.spotify.com/track/76CpS4stsQvmXC45oPPvT5) | [CASSIMM](https://open.spotify.com/artist/1dA7pt23MNLlDsLpABATtG) | [Together One Time](https://open.spotify.com/album/2arvcqZRndNmNrUtWGJNny) | 2:37 | 2025-09-15 | 2026-09-11 |
 | [Tondo](https://open.spotify.com/track/0csz09qS2n8Jo7LogHKu7j) | [Disclosure](https://open.spotify.com/artist/6nS5roXSAGhTGr34W6n7Et), [Eko Roosevelt](https://open.spotify.com/artist/7hs75D38FalYWr7BDO1WPh) | [ENERGY \(Deluxe\)](https://open.spotify.com/album/6wp1us3xBnYz5qldxrZXRf) | 5:29 | 2022-04-14 | 2024-03-01 |
 | [Tracey in My Room](https://open.spotify.com/track/7B6qq76lHzyaVAuUOyN0tn) | [Mark Maxwell](https://open.spotify.com/artist/1yOjThq2IWrVGP3a2i0Ug7), [DÉ SAINT.](https://open.spotify.com/artist/2AmRVC2XYja9jnFXFzA4Rc) | [Tracey in My Room](https://open.spotify.com/album/554NrMskF38wSzcuZV2ZjG) | 2:54 | 2024-11-22 | 2026-01-24 |
-| [Track 1](https://open.spotify.com/track/2Zd7qrFXq3hhSEELRXDTzK) | [Leyo](https://open.spotify.com/artist/4AF8mOroQTHChfzH7GJ94p) | [Now Its Time EP](https://open.spotify.com/album/1v1aS4SusXnTV5BBKHdvEo) | 0:00 | 2026-12-03 |  |
 | [Trapped \- Club Mix](https://open.spotify.com/track/2sekK4cTkVmvC7YuikKyCF) | [Kevin McKay](https://open.spotify.com/artist/07VdEUK5mf0rifGeNqs0Wg), [Hotswing](https://open.spotify.com/artist/4c1uPButBrvsYP2XDrY0fe) | [Trapped](https://open.spotify.com/album/0Hxtes4PBdDwW22sgGf9Z0) | 2:33 | 2024-06-04 | 2025-06-06 |
 | [Trapped \- Radio\-Edit](https://open.spotify.com/track/7LhaYxesZoZQ8b9WJGuLDx) | [Kolter](https://open.spotify.com/artist/2Invsp3HSrAeJy4u7Retry) | [What Did You Come For ?](https://open.spotify.com/album/3HK2AgbyXwcMfYBjG2A71e) | 3:41 | 2026-07-13 |  |
 | [Tremble \(ft\. Kim English\)](https://open.spotify.com/track/4EPlJnDi3cE0V3H5iYjs6M) | [Yolanda Be Cool](https://open.spotify.com/artist/4KkHjCe8ouh8C2P9LPoD4F) | [Tremble \(ft\. Kim English\)](https://open.spotify.com/album/2Fji8FWMOMhF1mLiH5taPF) | 2:42 | 2025-02-20 | 2025-08-05 |

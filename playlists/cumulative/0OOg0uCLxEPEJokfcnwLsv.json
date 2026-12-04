@@ -7785,6 +7785,24 @@
     },
     {
       "album": {
+        "name": "Numb",
+        "url": "https://open.spotify.com/album/3EsDA8iLpBu1NIUAYCGTRR"
+      },
+      "artists": [
+        {
+          "name": "Lone Tree",
+          "url": "https://open.spotify.com/artist/0VAj0iiD96mFA60tqZrtUU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266036,
+      "name": "Numb",
+      "url": "https://open.spotify.com/track/7HqIvd6PvGOw7pl5JQzu6w"
+    },
+    {
+      "album": {
         "name": "O Acaso N\u00e3o Costuma Falhar",
         "url": "https://open.spotify.com/album/4tAeWlcuSKukgwJ49NhSRG"
       },
@@ -9994,6 +10012,24 @@
       "duration_ms": 164476,
       "name": "SOAPBOX - Single Version",
       "url": "https://open.spotify.com/track/11XQKzMwrZjBW9RCgKNEko"
+    },
+    {
+      "album": {
+        "name": "Social Sedative",
+        "url": "https://open.spotify.com/album/6MVZOefj4NB2t6sPjxvIl2"
+      },
+      "artists": [
+        {
+          "name": "One Dimensional Creatures",
+          "url": "https://open.spotify.com/artist/7o6WniivmQftDih58zgQ8o"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124881,
+      "name": "Social Sedative",
+      "url": "https://open.spotify.com/track/1PvqB5uLTFw9H9HQOdVuGZ"
     },
     {
       "album": {

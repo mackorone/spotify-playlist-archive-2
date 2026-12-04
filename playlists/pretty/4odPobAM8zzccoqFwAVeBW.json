@@ -6,8 +6,292 @@
     "name": "Cargo Independent Distribution",
     "url": "https://open.spotify.com/user/cargorecords"
   },
-  "snapshot_id": "AABPVR9R2kOz9mwj9CeogT4TOA/ieFzI",
+  "snapshot_id": "AABPeCakbMqObsfZYXVOvR0ywxm+7jqM",
   "tracks": [
+    {
+      "added_at": "2026-12-04 10:01:09",
+      "album": {
+        "name": "Shy Occult / Laters",
+        "url": "https://open.spotify.com/album/7DYCyQSSJxT344qPKLLoiN"
+      },
+      "artists": [
+        {
+          "name": "Burial",
+          "url": "https://open.spotify.com/artist/0uCCBpmg6MrPb1KY2msceF"
+        }
+      ],
+      "duration_ms": 889981,
+      "name": "Shy Occult",
+      "url": "https://open.spotify.com/track/7h8t06IOsumtzaEpGuqzB2"
+    },
+    {
+      "added_at": "2026-12-04 08:25:27",
+      "album": {
+        "name": "Ladybug 5",
+        "url": "https://open.spotify.com/album/5iB1UvoU6exlL8F3Bh8WlH"
+      },
+      "artists": [
+        {
+          "name": "The Bug",
+          "url": "https://open.spotify.com/artist/213i4NKah1DX9q0FNiKsuw"
+        },
+        {
+          "name": "YL Hooi",
+          "url": "https://open.spotify.com/artist/0IJ92bpsOtB6gFTWnUXrNY"
+        }
+      ],
+      "duration_ms": 180086,
+      "name": "It Is What It Is",
+      "url": "https://open.spotify.com/track/0QIjIx3lcIHjppVmmADQ7s"
+    },
+    {
+      "added_at": "2026-12-04 08:25:06",
+      "album": {
+        "name": "ON LIFE VOLUME 5",
+        "url": "https://open.spotify.com/album/4L705KEQWsHGdJJ2VbUkTm"
+      },
+      "artists": [
+        {
+          "name": "Traxman",
+          "url": "https://open.spotify.com/artist/0KyFKunOclAI5jah1T55lh"
+        },
+        {
+          "name": "Teklife",
+          "url": "https://open.spotify.com/artist/1GoZKzpOpwfoZLj1W6sjeg"
+        }
+      ],
+      "duration_ms": 198000,
+      "name": "Autobar",
+      "url": "https://open.spotify.com/track/7pbmaW2b2SccZSSsHCKgpV"
+    },
+    {
+      "added_at": "2026-12-04 08:28:50",
+      "album": {
+        "name": "\u5d29\u308c\u305f\u8a18\u9332 Kuzureta Kiroku",
+        "url": "https://open.spotify.com/album/7Da5XVjH4fh2jH2rwzQYtW"
+      },
+      "artists": [
+        {
+          "name": "Scotch Rolex",
+          "url": "https://open.spotify.com/artist/1Rfcqv8E6YFLULlT9g1fCq"
+        }
+      ],
+      "duration_ms": 253912,
+      "name": "\u9ed2\u96f2\u7adc Kokuunry\u016b",
+      "url": "https://open.spotify.com/track/3BP3ZJRBve7z2ackBQj14m"
+    },
+    {
+      "added_at": "2026-12-04 08:24:46",
+      "album": {
+        "name": "Forgive My Sins",
+        "url": "https://open.spotify.com/album/3b6EWq2LnkhBhe7mFUnBe0"
+      },
+      "artists": [
+        {
+          "name": "Cave Sex",
+          "url": "https://open.spotify.com/artist/5CAkIah9cTAFL5zb1f6cK0"
+        }
+      ],
+      "duration_ms": 276144,
+      "name": "Forgive My Sins",
+      "url": "https://open.spotify.com/track/11Oep4ZelSfFyuAryfskx3"
+    },
+    {
+      "added_at": "2026-12-04 08:30:34",
+      "album": {
+        "name": "A Bed Of Chrome Part I",
+        "url": "https://open.spotify.com/album/6l8NlI8KggsoJMqN5CsR2c"
+      },
+      "artists": [
+        {
+          "name": "Smote",
+          "url": "https://open.spotify.com/artist/343ATWFlCVF1Z3PyDwFEXp"
+        }
+      ],
+      "duration_ms": 644024,
+      "name": "A Bed Of Chrome Part I",
+      "url": "https://open.spotify.com/track/4vahu66WKpDW2qNkgvCk8o"
+    },
+    {
+      "added_at": "2026-12-04 08:24:10",
+      "album": {
+        "name": "gather rose",
+        "url": "https://open.spotify.com/album/2049SCAuHD4bdEQf2QkZlW"
+      },
+      "artists": [
+        {
+          "name": "heka",
+          "url": "https://open.spotify.com/artist/0pywJo7FyLovHMpmlIwWmL"
+        }
+      ],
+      "duration_ms": 197213,
+      "name": "anemone in ecstasy",
+      "url": "https://open.spotify.com/track/3mHhG9MEigl6niJ6uDqLWV"
+    },
+    {
+      "added_at": "2026-12-04 08:22:35",
+      "album": {
+        "name": "Toy Story 12",
+        "url": "https://open.spotify.com/album/690ftr33yKKRAGnx6S56uH"
+      },
+      "artists": [
+        {
+          "name": "Starkey",
+          "url": "https://open.spotify.com/artist/1jSXmAYCaHoqt7C6t0VZdK"
+        }
+      ],
+      "duration_ms": 213927,
+      "name": "Toy Story 12",
+      "url": "https://open.spotify.com/track/1QWrM32BiyTVIUVjUdGrWH"
+    },
+    {
+      "added_at": "2026-12-04 08:22:54",
+      "album": {
+        "name": "I'm Balancing The Scales In Time For My Inevitable Death",
+        "url": "https://open.spotify.com/album/1CtXrKdTNI3KnkNozecXwa"
+      },
+      "artists": [
+        {
+          "name": "Details",
+          "url": "https://open.spotify.com/artist/72xWXRGJW9fsNUebQG7dzx"
+        }
+      ],
+      "duration_ms": 336000,
+      "name": "I'm Balancing The Scales In Time For My Inevitable Death",
+      "url": "https://open.spotify.com/track/2NmfXJIpDsbHjrXyscnzqk"
+    },
+    {
+      "added_at": "2026-12-04 08:34:42",
+      "album": {
+        "name": "Classical Anthology: Piano Trios",
+        "url": "https://open.spotify.com/album/0snIMG3vg4pEigJbOgr9Hg"
+      },
+      "artists": [
+        {
+          "name": "Wolfgang Amadeus Mozart",
+          "url": "https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS"
+        },
+        {
+          "name": "Dom Johnson",
+          "url": "https://open.spotify.com/artist/6T5vCPZtFAhDsAlyW2DuwH"
+        }
+      ],
+      "duration_ms": 126965,
+      "name": "Lacrimosa",
+      "url": "https://open.spotify.com/track/2OrGfwZMo3MLBdNMjv5oOA"
+    },
+    {
+      "added_at": "2026-12-04 08:22:12",
+      "album": {
+        "name": "Good Times In Blame Valley",
+        "url": "https://open.spotify.com/album/2mkDz69PgatGvObrk64Ilk"
+      },
+      "artists": [
+        {
+          "name": "Dez Dare",
+          "url": "https://open.spotify.com/artist/1elbB348tXNuC92QkZlHLF"
+        }
+      ],
+      "duration_ms": 233965,
+      "name": "Good Times In Blame Valley",
+      "url": "https://open.spotify.com/track/4rJav3hhEyEpcZUpDXdSg6"
+    },
+    {
+      "added_at": "2026-12-04 08:27:57",
+      "album": {
+        "name": "A F\u00e9reg Pusztul\u00e1sa",
+        "url": "https://open.spotify.com/album/09x8U6079Ci3cz1sUqRKdG"
+      },
+      "artists": [
+        {
+          "name": "V\u00c9R",
+          "url": "https://open.spotify.com/artist/2UGsNaUbFY2xJKhHSSq0Gm"
+        }
+      ],
+      "duration_ms": 293869,
+      "name": "\u00c9l\u0151holt",
+      "url": "https://open.spotify.com/track/4pxyzxT0EBC93klJBllwZC"
+    },
+    {
+      "added_at": "2026-12-04 08:34:23",
+      "album": {
+        "name": "Music For Arcs And Diameters / Are Aquariums Moral",
+        "url": "https://open.spotify.com/album/5EZv3byNKdNtUqoNErQedV"
+      },
+      "artists": [
+        {
+          "name": "Fadi Tabbal",
+          "url": "https://open.spotify.com/artist/52a1TsBfhNLXIByHIZ8XDR"
+        }
+      ],
+      "duration_ms": 370027,
+      "name": "Music For Arcs And Diameters - 2026 Remaster",
+      "url": "https://open.spotify.com/track/5IT1qlBoY3eyw6T5tsU4oj"
+    },
+    {
+      "added_at": "2026-12-04 08:23:19",
+      "album": {
+        "name": "DOOMLODE 3",
+        "url": "https://open.spotify.com/album/4HgbC6dDKdzZD2LCsgkyCl"
+      },
+      "artists": [
+        {
+          "name": "DOOMLODE",
+          "url": "https://open.spotify.com/artist/2AYgQavaWBOEKHvBvRRAN2"
+        }
+      ],
+      "duration_ms": 152448,
+      "name": "Yellow Cake in the Night Jar",
+      "url": "https://open.spotify.com/track/15hHWXHGxvawwUN1mSqPyg"
+    },
+    {
+      "added_at": "2026-12-04 08:24:25",
+      "album": {
+        "name": "Early Ambient Dub Productions 1987-1990",
+        "url": "https://open.spotify.com/album/6oqt0qhEWXyizdJoDNrRxl"
+      },
+      "artists": [
+        {
+          "name": "Badawi",
+          "url": "https://open.spotify.com/artist/0foKk7wAe6zmt9GI6iSHyI"
+        }
+      ],
+      "duration_ms": 229314,
+      "name": "Raga Break",
+      "url": "https://open.spotify.com/track/4vJ6pWWGnjreWB8gf9k27B"
+    },
+    {
+      "added_at": "2026-12-04 08:29:28",
+      "album": {
+        "name": "WINWIN",
+        "url": "https://open.spotify.com/album/039V1rFCCiMTH80tvJJkog"
+      },
+      "artists": [
+        {
+          "name": "Elizabeth Lucky",
+          "url": "https://open.spotify.com/artist/2XmrzAOoNa9uQKzOZneaF1"
+        }
+      ],
+      "duration_ms": 203429,
+      "name": "WINWIN",
+      "url": "https://open.spotify.com/track/21yx77HXlSsK0Tp7NBhRNV"
+    },
+    {
+      "added_at": "2026-12-04 08:30:20",
+      "album": {
+        "name": "Haters Gonna Hate (live in Kyiv)",
+        "url": "https://open.spotify.com/album/77bTxqnWz8dIDiCPCWvjx1"
+      },
+      "artists": [
+        {
+          "name": "Shooting Daggers",
+          "url": "https://open.spotify.com/artist/6Fc3dby8KyX9W4puxDLz6J"
+        }
+      ],
+      "duration_ms": 77482,
+      "name": "Haters Gonna Hate - live in Kyiv",
+      "url": "https://open.spotify.com/track/1rZ7yBHnYlqFTT8HbOtLnb"
+    },
     {
       "added_at": "2026-11-27 08:35:07",
       "album": {
@@ -1243,282 +1527,6 @@
       "duration_ms": 220000,
       "name": "stop it",
       "url": "https://open.spotify.com/track/3WrbCuU9fsk3whnf1nDOsz"
-    },
-    {
-      "added_at": "2026-10-30 09:01:14",
-      "album": {
-        "name": "Witch Way Down",
-        "url": "https://open.spotify.com/album/5S1frPUTfVAd1shP8OsFqI"
-      },
-      "artists": [
-        {
-          "name": "Looks Professional",
-          "url": "https://open.spotify.com/artist/7wHy0CYxXPPWuJRmS8Sdn5"
-        }
-      ],
-      "duration_ms": 119679,
-      "name": "Witch Way Down",
-      "url": "https://open.spotify.com/track/5PyWMHDtashdVGy8kue9fR"
-    },
-    {
-      "added_at": "2026-10-30 09:02:10",
-      "album": {
-        "name": "Stereocaulon",
-        "url": "https://open.spotify.com/album/67hyRyXkDYIZ1Cvw9Irxdg"
-      },
-      "artists": [
-        {
-          "name": "Angelica",
-          "url": "https://open.spotify.com/artist/75kvX8HawPSKDuWZG4722j"
-        },
-        {
-          "name": "Ans M",
-          "url": "https://open.spotify.com/artist/5JSQJFQcdMQIvt1iKnbOyF"
-        }
-      ],
-      "duration_ms": 329875,
-      "name": "Selfconscious",
-      "url": "https://open.spotify.com/track/4RPVk4Xvtk21AgZwHRBdhE"
-    },
-    {
-      "added_at": "2026-10-30 09:02:32",
-      "album": {
-        "name": "Szerelem",
-        "url": "https://open.spotify.com/album/6Qa2kkwY0d9i9piyq1b2VW"
-      },
-      "artists": [
-        {
-          "name": "V\u00cdZ",
-          "url": "https://open.spotify.com/artist/63J9Mq346A6mBQS44syKYf"
-        }
-      ],
-      "duration_ms": 293439,
-      "name": "Szerelem",
-      "url": "https://open.spotify.com/track/3GGnByoVxBmXcfLQoTtXus"
-    },
-    {
-      "added_at": "2026-10-30 09:03:42",
-      "album": {
-        "name": "Every sweet thing must come to an end / The next is slow to arrive",
-        "url": "https://open.spotify.com/album/7ymj8DQgqRbWrP7rAIZmFp"
-      },
-      "artists": [
-        {
-          "name": "Ralph Chbeir",
-          "url": "https://open.spotify.com/artist/7GxPSMowzBnQ1vKaD4m55w"
-        }
-      ],
-      "duration_ms": 191177,
-      "name": "Every sweet thing must come to an end",
-      "url": "https://open.spotify.com/track/4rCD5MLBXtyhIa9OzoP0af"
-    },
-    {
-      "added_at": "2026-10-30 09:03:58",
-      "album": {
-        "name": "Forehead Kisses / Puttana",
-        "url": "https://open.spotify.com/album/5sh12F8aWYi0lijYZIjUS6"
-      },
-      "artists": [
-        {
-          "name": "Boond!",
-          "url": "https://open.spotify.com/artist/0idfJcg8F6e0mOid01W9Xd"
-        }
-      ],
-      "duration_ms": 177320,
-      "name": "Forehead Kisses",
-      "url": "https://open.spotify.com/track/2q8UVZl0aZ0CXIoCpi7b9X"
-    },
-    {
-      "added_at": "2026-10-30 09:04:59",
-      "album": {
-        "name": "Down With Love",
-        "url": "https://open.spotify.com/album/5lKwxwkJqsoDPpvJjmFWBV"
-      },
-      "artists": [
-        {
-          "name": "The Gentle Spring",
-          "url": "https://open.spotify.com/artist/7xOhRw8ID4Jdb3IeE6A693"
-        }
-      ],
-      "duration_ms": 249548,
-      "name": "Down With Love",
-      "url": "https://open.spotify.com/track/0g4S9eYb5i4v90HGIH7wzs"
-    },
-    {
-      "added_at": "2026-10-30 09:01:29",
-      "album": {
-        "name": "Oscurecer/Esclarecer (The Oscillation Remix)",
-        "url": "https://open.spotify.com/album/3u9ZG6VD6BMKUduHfOAo9h"
-      },
-      "artists": [
-        {
-          "name": "J. Zunz",
-          "url": "https://open.spotify.com/artist/31lyi66zk5a5safTLVRDVY"
-        },
-        {
-          "name": "The Oscillation",
-          "url": "https://open.spotify.com/artist/4LKwDbrupnIDmdBqNs4aAG"
-        }
-      ],
-      "duration_ms": 1592458,
-      "name": "Oscurecer/Esclarecer - The Oscillation Remix",
-      "url": "https://open.spotify.com/track/0qASfkrHELU0U1kXylgNJz"
-    },
-    {
-      "added_at": "2026-10-16 05:59:11",
-      "album": {
-        "name": "Majestic Animals",
-        "url": "https://open.spotify.com/album/6mJ2QvmS0YBGQBEX2SaAik"
-      },
-      "artists": [
-        {
-          "name": "Nikki Nair",
-          "url": "https://open.spotify.com/artist/27JCep1zDO3K8GY50trDo6"
-        }
-      ],
-      "duration_ms": 243000,
-      "name": "Tapir Spectrum",
-      "url": "https://open.spotify.com/track/40omkrnEXZXHlskbKr87W0"
-    },
-    {
-      "added_at": "2026-10-16 05:57:09",
-      "album": {
-        "name": "When The Sandbox Has No Edge",
-        "url": "https://open.spotify.com/album/2nAJjFuwkgdJNGauAWVFLw"
-      },
-      "artists": [
-        {
-          "name": "Saint Abdullah",
-          "url": "https://open.spotify.com/artist/4etazEwJ5tHdjhCyFihuIP"
-        },
-        {
-          "name": "Eomac",
-          "url": "https://open.spotify.com/artist/6J30Iyy8uZbhTzepsSs5yJ"
-        },
-        {
-          "name": "Armand Hammer",
-          "url": "https://open.spotify.com/artist/3SCI7sXHUZIeDKMWC5NT9C"
-        }
-      ],
-      "duration_ms": 160611,
-      "name": "As We Are",
-      "url": "https://open.spotify.com/track/5xVKpVxjEw9dgTVy2fv7Fu"
-    },
-    {
-      "added_at": "2026-10-16 06:11:26",
-      "album": {
-        "name": "Heavy Industry",
-        "url": "https://open.spotify.com/album/0VeYSatBK3dPZKtzvhj3SB"
-      },
-      "artists": [
-        {
-          "name": "Warrington-Runcorn New Town Development Plan",
-          "url": "https://open.spotify.com/artist/0kYGmuTQJNE0BrbEx6lqXr"
-        }
-      ],
-      "duration_ms": 274840,
-      "name": "Heavy Industry",
-      "url": "https://open.spotify.com/track/7BFGuSZykBi0LRlLtFYtXM"
-    },
-    {
-      "added_at": "2026-10-16 05:57:49",
-      "album": {
-        "name": "Los",
-        "url": "https://open.spotify.com/album/5lYgFGGZNkVDfXJKKYtK1t"
-      },
-      "artists": [
-        {
-          "name": "Ye Gods",
-          "url": "https://open.spotify.com/artist/2zyltGXZo5v2S42ucaGJFx"
-        }
-      ],
-      "duration_ms": 600253,
-      "name": "Wishful Thinking",
-      "url": "https://open.spotify.com/track/1KCYAkUy0Ha8rmvomd5vAs"
-    },
-    {
-      "added_at": "2026-10-16 06:08:57",
-      "album": {
-        "name": "Strinne Ett",
-        "url": "https://open.spotify.com/album/5CC1CwRluKmczivYtqKNtb"
-      },
-      "artists": [
-        {
-          "name": "Civilistj\u00e4vel!",
-          "url": "https://open.spotify.com/artist/3MVZ2vxkDeDuTy3cGsDuQC"
-        }
-      ],
-      "duration_ms": 365358,
-      "name": "Strinne Ett",
-      "url": "https://open.spotify.com/track/4P7yk4lnEF50vFB47nOcqh"
-    },
-    {
-      "added_at": "2026-10-16 05:56:34",
-      "album": {
-        "name": "MURMURATE, OSCILLATE",
-        "url": "https://open.spotify.com/album/49CitucGiDm0FUQu733nV1"
-      },
-      "artists": [
-        {
-          "name": "British Birds",
-          "url": "https://open.spotify.com/artist/3qeG4iaWZCauchpE2pgHfx"
-        }
-      ],
-      "duration_ms": 266883,
-      "name": "Murmurate, Oscillate",
-      "url": "https://open.spotify.com/track/0j9yn9SdXwN9CxM5ZXKAiK"
-    },
-    {
-      "added_at": "2026-10-16 05:58:47",
-      "album": {
-        "name": "Atlas",
-        "url": "https://open.spotify.com/album/2OJvYYltu6W09GlLYM24vk"
-      },
-      "artists": [
-        {
-          "name": "Barbican Estate",
-          "url": "https://open.spotify.com/artist/3WtysNDDHZPanheGthHRms"
-        }
-      ],
-      "duration_ms": 367853,
-      "name": "Atlas",
-      "url": "https://open.spotify.com/track/6j9yH8BppUxVhU7BjuPCD8"
-    },
-    {
-      "added_at": "2026-10-16 06:00:03",
-      "album": {
-        "name": "Close Encounter with Ignorance",
-        "url": "https://open.spotify.com/album/03WlkcRlfS7twzfOAnMzyr"
-      },
-      "artists": [
-        {
-          "name": "Posuposu Otani",
-          "url": "https://open.spotify.com/artist/5DMDm9tUtBrvsBWYC1JIIk"
-        }
-      ],
-      "duration_ms": 251572,
-      "name": "Close Encounter with Ignorance",
-      "url": "https://open.spotify.com/track/4fAAaNo3weF5zBqsl3F23Y"
-    },
-    {
-      "added_at": "2026-10-16 06:10:06",
-      "album": {
-        "name": "Half of the Time",
-        "url": "https://open.spotify.com/album/4lBW0PbhEJchHhAW1lRZUM"
-      },
-      "artists": [
-        {
-          "name": "James J. Clarke",
-          "url": "https://open.spotify.com/artist/6EGyszskFqKVpeIXC72dxG"
-        },
-        {
-          "name": "Aoife DeMille",
-          "url": "https://open.spotify.com/artist/4cqDQtNY2KJnbr3dbr8sUE"
-        }
-      ],
-      "duration_ms": 158893,
-      "name": "Half of the Time",
-      "url": "https://open.spotify.com/track/5uD927t8FTPUjTNJXSrot2"
     }
   ],
   "unique_name": "Cargo Independent Distribution New Release Playlist",

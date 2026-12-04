@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSlskcBvOTt0.md) - [plain]
 
 > Hypnotic melodic and afro <a href="spotify:genre:house">house</a> to light up the night.
 
-[Spotify](https://open.spotify.com/user/spotify) - 595,768 likes - 125 songs - 7 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 595,762 likes - 125 songs - 7 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -134,4 +134,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSlskcBvOTt0.md) - [plain]
 | 124 | [La La La](https://open.spotify.com/track/0FIAB3qd9n8Va9rhmRjteH) | [Sinego](https://open.spotify.com/artist/3UlAQex8nw3vquHcmY8fpb), [Fernando Milagros](https://open.spotify.com/artist/73swvRHLV2DJfD57xx5CBN), [Daybreaker](https://open.spotify.com/artist/6tlxu5AIXKdS2ODsaxjms1), [Benziê](https://open.spotify.com/artist/1YC2sOHtayOjFp3hQ8GeSH) | [La La La](https://open.spotify.com/album/726IuXpQlxUGdrlSr1fwKR) | 5:03 |
 | 125 | [The Whistle Tune](https://open.spotify.com/track/5P51136ZswyO6Qp6HCOUqx) | [Skepta](https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN) | [Más Tiempo Vol\. 2](https://open.spotify.com/album/60CFP8wv84lLr2QHBbaraA) | 6:20 |
 
-Snapshot ID: `AAAAAKTxNmpvhqtMnJ0Q+e/pL6alJGLR`
+Snapshot ID: `AAAAAMoOdPSaH2UfQB3q4EGiFxyISbn6`

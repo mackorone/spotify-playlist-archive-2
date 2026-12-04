@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-02-18",
-  "description": "Pop de los mejores artistas colombianos. \u00a1Dale play! Foto: Shonny",
+  "description": "Pop de los mejores artistas colombianos. \u00a1Dale play! Foto: Ela Taubert, Zhamira",
   "name": "Pop Colombia",
   "tracks": [
     {
@@ -2854,7 +2854,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 190086,
       "name": "Hotter Than Hot",
       "url": "https://open.spotify.com/track/1DcRZgk0OzhN9Fhxj0GiFs"
@@ -3483,6 +3483,24 @@
     },
     {
       "album": {
+        "name": "ll\u00f3rame bien",
+        "url": "https://open.spotify.com/album/3qVClxW8KmfmWCkM8mDtdR"
+      },
+      "artists": [
+        {
+          "name": "Vale Garz\u00f3n",
+          "url": "https://open.spotify.com/artist/24fjoKudgR9S4p2flzJuzJ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155304,
+      "name": "ll\u00f3rame bien",
+      "url": "https://open.spotify.com/track/4Rjg0HUFbELPO9dwaogHTm"
+    },
+    {
+      "album": {
         "name": "Lo Que Falta De M\u00ed",
         "url": "https://open.spotify.com/album/60wOFQr0bZZjerxuioYEqA"
       },
@@ -3810,6 +3828,28 @@
       "duration_ms": 223845,
       "name": "Me Equivoqu\u00e9",
       "url": "https://open.spotify.com/track/1Ab8LMRP4syFbYZKtGUwss"
+    },
+    {
+      "album": {
+        "name": "SEXTO SENTIDO",
+        "url": "https://open.spotify.com/album/16bLEquATjiEIMglXXUDwj"
+      },
+      "artists": [
+        {
+          "name": "Ela Taubert",
+          "url": "https://open.spotify.com/artist/5xS8cfsAaFyy188dNJGDbM"
+        },
+        {
+          "name": "Zhamira ",
+          "url": "https://open.spotify.com/artist/2IdDxiUkjLI0WfypRO1Rh3"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149175,
+      "name": "ME GUSTAS",
+      "url": "https://open.spotify.com/track/3Ti6jMv7fOX8eW3F97tn8o"
     },
     {
       "album": {
@@ -5134,7 +5174,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 170124,
       "name": "plat\u00f3nica",
       "url": "https://open.spotify.com/track/2HpR61T0ec4lARBHi6PjRu"

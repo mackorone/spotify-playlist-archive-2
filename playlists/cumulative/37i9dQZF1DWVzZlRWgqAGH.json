@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2019-09-29",
-  "description": "D'Angelo and music for your soul. \ud83d\udd4a",
+  "description": "TOBi and music for your soul. ",
   "name": "BUTTER",
   "tracks": [
     {
@@ -33876,7 +33876,7 @@
       ],
       "date_added": "2026-01-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 225011,
       "name": "To Love Somebody",
       "url": "https://open.spotify.com/track/00XRL8YKioCRcSb088xivh"
@@ -34208,6 +34208,24 @@
       "duration_ms": 217791,
       "name": "Treat U Good",
       "url": "https://open.spotify.com/track/7tqs4OKzl896INyq5af4Qu"
+    },
+    {
+      "album": {
+        "name": "Tree Of Life",
+        "url": "https://open.spotify.com/album/5Rooou0pXTm3ZLtAqxJzYK"
+      },
+      "artists": [
+        {
+          "name": "TOBi",
+          "url": "https://open.spotify.com/artist/0P54cVemq1DCHUfUMlWAoN"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139981,
+      "name": "Tree Of Life",
+      "url": "https://open.spotify.com/track/3zs7Z9IqzO2N8if1oFxqvu"
     },
     {
       "album": {

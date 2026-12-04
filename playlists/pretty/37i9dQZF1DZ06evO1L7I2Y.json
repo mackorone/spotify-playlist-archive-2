@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw4OAAAAAACFCtmA16Ef/RbiA4xTBEow",
+  "snapshot_id": "aw9fgAAAAACZ1VEScVvzF9YXIR9pEDsp",
   "tracks": [
     {
       "added_at": null,
@@ -251,6 +251,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Divina Sinuosa",
+        "url": "https://open.spotify.com/album/58xXV9FHQiAoPwSdi5Md1i"
+      },
+      "artists": [
+        {
+          "name": "Rachel Reis",
+          "url": "https://open.spotify.com/artist/12i4XNuGj3mOnIsmeyw1HR"
+        },
+        {
+          "name": "N.I.N.A",
+          "url": "https://open.spotify.com/artist/32NfHH4nSmu97Z4RQjPyET"
+        }
+      ],
+      "duration_ms": 134733,
+      "name": "Casca - Fase Azul",
+      "url": "https://open.spotify.com/track/4bJP6GuBJzflEAIMlBQi5z"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "PELE",
         "url": "https://open.spotify.com/album/1m0uPOECD4L4XIF127wXfh"
       },
@@ -299,26 +319,6 @@
       "duration_ms": 160784,
       "name": "Duas Vezes",
       "url": "https://open.spotify.com/track/29jtks0Ub0Ngt5K9WuF8uz"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Divina Sinuosa",
-        "url": "https://open.spotify.com/album/58xXV9FHQiAoPwSdi5Md1i"
-      },
-      "artists": [
-        {
-          "name": "Rachel Reis",
-          "url": "https://open.spotify.com/artist/12i4XNuGj3mOnIsmeyw1HR"
-        },
-        {
-          "name": "N.I.N.A",
-          "url": "https://open.spotify.com/artist/32NfHH4nSmu97Z4RQjPyET"
-        }
-      ],
-      "duration_ms": 134733,
-      "name": "Casca - Fase Azul",
-      "url": "https://open.spotify.com/track/4bJP6GuBJzflEAIMlBQi5z"
     },
     {
       "added_at": null,

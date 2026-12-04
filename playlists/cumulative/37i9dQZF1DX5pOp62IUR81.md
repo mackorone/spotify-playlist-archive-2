@@ -4,7 +4,7 @@
 
 > Doomsday is coming\. Listen to your favorite Marvel themes and get ready for Avengers: Doomsday in theaters soon.
 
-260 songs - 11 hr 31 min
+261 songs - 11 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -55,6 +55,7 @@
 | [Deadpool \- From "Marvel's Deadpool VR"](https://open.spotify.com/track/0HAnsm0as6pu2WzYfu7D6i) | [Christopher Young](https://open.spotify.com/artist/1FMXF1g4Fz2MWDTogFj9EC), [Gil Young](https://open.spotify.com/artist/6px1AsnVbinvEvNKkNRHYU) | [Deadpool \(From "Marvel's Deadpool VR"\)](https://open.spotify.com/album/3v4hNOK3KQxCzeOQXKjZ8R) | 3:30 | 2025-11-22 | 2026-04-15 |
 | [Did That Look Cool?](https://open.spotify.com/track/2cUIII8NsSGtBBxaadhoj5) | [John Murphy](https://open.spotify.com/artist/4UGoqrmNHDJ166XD6DtZni) | [Guardians of the Galaxy Vol\. 3 \(Original Score\)](https://open.spotify.com/album/4WrDwO2xf0pxNmrQpb7e5q) | 2:44 | 2024-01-05 | 2025-01-31 |
 | [Domo! Domo!](https://open.spotify.com/track/1voF8ZnnbMqRxndiVPs9P6) | [John Murphy](https://open.spotify.com/artist/4UGoqrmNHDJ166XD6DtZni) | [Guardians of the Galaxy Vol\. 3 \(Original Score\)](https://open.spotify.com/album/4WrDwO2xf0pxNmrQpb7e5q) | 3:48 | 2024-01-05 | 2025-01-31 |
+| [Doomsday](https://open.spotify.com/track/6acrekYEzNAcMnf6zF42we) | [ATEEZ](https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L) | [Doomsday \(From "MARVEL Rivals: Galactic Tunes Vol\. 3"\)](https://open.spotify.com/album/4Jwhfk6wfFj48ceVxSlj0M) | 3:15 | 2026-12-04 |  |
 | [Earth to Asgard](https://open.spotify.com/track/4LQEsLI5QjOVwHSR4ZZfgd) | [Patrick Doyle](https://open.spotify.com/artist/1W42coQfIlt6btgqpfJWYQ) | [Thor](https://open.spotify.com/album/6rGh1F77U9kZuXsjuCOEDw) | 2:33 | 2024-01-05 | 2026-05-13 |
 | [Echo](https://open.spotify.com/track/2W1819JHLnNhB4paubiPWK) | [Dave Porter](https://open.spotify.com/artist/1WkfFuCfD2BnsiyPElbEv5), [Brenner Billy](https://open.spotify.com/artist/39s2fv1CDe6pxNT3Kne2pj), [Bryon "Mahli" Billy](https://open.spotify.com/artist/4JHxRNU2YIhFMK6PpzbHso), [Philip L\. Billy](https://open.spotify.com/artist/1muYBPXPmzBlQIcSoize2D), [Lisa Johnson\-Billy](https://open.spotify.com/artist/4WFBUcHNMlLx2EqYsaFbMn), [Alisha Williams](https://open.spotify.com/artist/6w6aLgf6yZPXXaZ4ZSb63T), [Seth Fairchild](https://open.spotify.com/artist/6nYldcJGouosntBOf1N9Ik) | [Echo \(Original Soundtrack\)](https://open.spotify.com/album/2QA8kRrS8knS0JNX8PMbbV) | 2:13 | 2024-01-05 | 2024-04-19 |
 | [Echo \- From "Echo"](https://open.spotify.com/track/7MNFjEqc7G4kjskQSz7Bxn) | [Dave Porter](https://open.spotify.com/artist/1WkfFuCfD2BnsiyPElbEv5), [Brenner Billy](https://open.spotify.com/artist/39s2fv1CDe6pxNT3Kne2pj), [Bryon "Mahli" Billy](https://open.spotify.com/artist/4JHxRNU2YIhFMK6PpzbHso), [Philip L\. Billy](https://open.spotify.com/artist/1muYBPXPmzBlQIcSoize2D), [Lisa Johnson\-Billy](https://open.spotify.com/artist/4WFBUcHNMlLx2EqYsaFbMn), [Alisha Williams](https://open.spotify.com/artist/6w6aLgf6yZPXXaZ4ZSb63T), [Seth Fairchild](https://open.spotify.com/artist/6nYldcJGouosntBOf1N9Ik) | [Echo \(From "Echo"\)](https://open.spotify.com/album/1Fp8O0KHxXodPjvIAdUiCY) | 2:12 | 2024-01-05 | 2024-05-23 |

@@ -477,6 +477,28 @@
     },
     {
       "album": {
+        "name": "Avant-Go\u00fbt",
+        "url": "https://open.spotify.com/album/0LAekqr5rucWNHPqIOH2Er"
+      },
+      "artists": [
+        {
+          "name": "Revers Gagnant",
+          "url": "https://open.spotify.com/artist/1JJFKIcDjsMUEJAini15V8"
+        },
+        {
+          "name": "Val\u00e8re",
+          "url": "https://open.spotify.com/artist/0V78ret9j8rEFKVB480Rcs"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242738,
+      "name": "Avant-Go\u00fbt",
+      "url": "https://open.spotify.com/track/1h9sfZwf58w0U1XU9b9otz"
+    },
+    {
+      "album": {
         "name": "Average Guy (Blame)",
         "url": "https://open.spotify.com/album/3IDnvOtwynPayvIxyY7Zdo"
       },
@@ -4458,7 +4480,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 123506,
       "name": "La flemme",
       "url": "https://open.spotify.com/track/4bOIaQgprATStZk6AEPo71"

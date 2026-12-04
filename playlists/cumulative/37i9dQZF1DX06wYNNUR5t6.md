@@ -2,9 +2,9 @@
 
 ### [Christian Rock Hits](https://open.spotify.com/playlist/37i9dQZF1DX06wYNNUR5t6)
 
-> Recent hits from all your favorite Christian Rock artists!  Cover: Grace Garber
+> Recent hits from all your favorite Christian Rock artists!  Cover: Skillet
 
-110 songs - 6 hr 59 min
+112 songs - 7 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -31,12 +31,13 @@
 | [Cuff the Criminal](https://open.spotify.com/track/7DBd9nxx1EOivWRY3kYGZM) | [Disciple](https://open.spotify.com/artist/4D9k73VomKTnVQ6ROnt8IO) | [Love Letter Kill Shot](https://open.spotify.com/album/41gjae4gxbBmKia3hQaHmM) | 3:32 | 2021-04-10 | 2024-04-19 |
 | [Cuff the Criminal](https://open.spotify.com/track/7jXqscfS2bHSggVZuMLgZk) | [Disciple](https://open.spotify.com/artist/4D9k73VomKTnVQ6ROnt8IO) | [Love Letter Kill Shot \(Deluxe\)](https://open.spotify.com/album/1Lhyp4ZNyqk9HqusUePZNK) | 3:32 | 2021-04-10 | 2022-11-13 |
 | [DARKNESS BEFORE THE DAWN!](https://open.spotify.com/track/7fYPGeh5sIKyH2LXTZBTP6) | [Caleb Hyles](https://open.spotify.com/artist/6jDwZUFYUH1dC4xWzOd8QU), [Lacey Sturm](https://open.spotify.com/artist/09LCTrVGnMsGbxexUFJoap), [Wolves At The Gate](https://open.spotify.com/artist/0Z88iXWc4YVhtu1eFtsGk6), [Judge & Jury](https://open.spotify.com/artist/2p1FiOhFr2sED9OxKVNRbB) | [DARKNESS BEFORE THE DAWN!](https://open.spotify.com/album/2ZwtqxX23LK900g6vu1p3H) | 3:11 | 2024-07-04 |  |
-| [Deep Waters](https://open.spotify.com/track/2qEla8ZQF3FN5l5ay89J9m) | [Adelaide](https://open.spotify.com/artist/69GrMdd7iMIjeRJxxJJ1nl) | [Strong and Brave](https://open.spotify.com/album/2qqoxqSsHfSYeKf3VzYdWM) | 3:24 | 2021-04-10 |  |
+| [Deep Waters](https://open.spotify.com/track/2qEla8ZQF3FN5l5ay89J9m) | [Adelaide](https://open.spotify.com/artist/69GrMdd7iMIjeRJxxJJ1nl) | [Strong and Brave](https://open.spotify.com/album/2qqoxqSsHfSYeKf3VzYdWM) | 3:24 | 2021-04-10 | 2026-12-04 |
 | [Driftwood](https://open.spotify.com/track/2qLPxnOjFHilVIrZXZtMWQ) | [The Classic Crime](https://open.spotify.com/artist/4Y2ImQoh83EyhkbaJXmJr1) | [How to Be Human](https://open.spotify.com/album/6J9gRf2PpJL4pDsV5XwANi) | 4:21 | 2021-04-10 | 2024-11-30 |
 | [Drive](https://open.spotify.com/track/1TBujZFt2bUwq7Vy7AsiUK) | [Archers Rise](https://open.spotify.com/artist/6ApaGLSpdoD84Z3g7pKIi4) | [Drive](https://open.spotify.com/album/6EDV8HpxLYt7LWbqFMr6th) | 4:40 | 2021-04-10 | 2026-05-02 |
 | [Drown](https://open.spotify.com/track/7gZyVkRZKKmouF54ccQ5Pi) | [Zahna](https://open.spotify.com/artist/0HvsF5I55057H9hTIkn60F) | [Red For War](https://open.spotify.com/album/4N8Wt08zGOXDRC9wyoTm1Z) | 3:27 | 2021-04-10 | 2026-10-03 |
 | [Echoes](https://open.spotify.com/track/0iQa0axJxOqA5vlCSV3app) | [Ignite the Fire](https://open.spotify.com/artist/4xqGhP2gUWyaMMHqPU3UHj) | [Between Shadow and Solace](https://open.spotify.com/album/2IF2CZ13oq1wK51AXr0Lt6) | 4:24 | 2021-04-10 | 2025-04-05 |
 | [End of Days](https://open.spotify.com/track/40H69bQi9Mdu6TMGPXYreU) | [Stryper](https://open.spotify.com/artist/6lE1ly8K8H7u8k2ej2plvv) | [End of Days](https://open.spotify.com/album/4K5N1UTXyYcrFPmRwM9wqc) | 4:20 | 2024-07-04 | 2024-11-30 |
+| [Falls Through](https://open.spotify.com/track/0zKCjH1NmnXA3usBmh4Owh) | [Ben Fuller](https://open.spotify.com/artist/57zYbDb1zNVoTYNUGmv45d) | [Falls Through](https://open.spotify.com/album/2SIbZtKQxxQxHWE31EporE) | 3:36 | 2026-12-04 |  |
 | [Flicker](https://open.spotify.com/track/3VUpcKoeWMDn4SjgE0RiWA) | [Theocracy](https://open.spotify.com/artist/627g4H0WzOhvuRRsbdBR6T) | [Mosaic](https://open.spotify.com/album/5EL0L9rYE8pc1ZHpK0Vsem) | 3:58 | 2024-07-04 | 2026-03-24 |
 | [Fly](https://open.spotify.com/track/5lzec28JNA1x8Rjnz3zr1a) | [Stephen Stanley](https://open.spotify.com/artist/5uGLuPqfATGbvk6shtjDoX) | [Fly](https://open.spotify.com/album/55bAheFPgMQHbMR8WNs97r) | 3:04 | 2026-03-23 |  |
 | [Foreigner](https://open.spotify.com/track/550uiBzwI7c0mrtHpZMrY7) | [LEDGER](https://open.spotify.com/artist/3OuIyI0FYMUZtINxhQVCL3) | [LEDGER EP](https://open.spotify.com/album/4F8Wv1pdbgLiAOajJmZbA1) | 3:57 | 2021-04-10 | 2025-08-05 |
@@ -47,6 +48,7 @@
 | [Glitch In The Matrix](https://open.spotify.com/track/4bxBCX9Iw9IMeQe1vsujqt) | [Manafest](https://open.spotify.com/artist/4uOFEWy9mIcvQbr03IbPcL) | [Learning How To Be Human](https://open.spotify.com/album/3VeyUPjz688xgL01XFUSjt) | 2:42 | 2024-07-04 |  |
 | [Gone](https://open.spotify.com/track/49a2Kg7MPuycZqREq8IHzP) | [Red](https://open.spotify.com/artist/01crEa9G3pNpXZ5m7wuHOk) | [Gone \(Extended Single\)](https://open.spotify.com/album/4qiDcPBb7Fa6errKhDocSP) | 3:39 | 2021-04-10 | 2024-07-04 |
 | [GRATITUDE \(PUNK VERSION\)](https://open.spotify.com/track/624YC83QIECcwXCZmpzSb3) | [Grace Graber](https://open.spotify.com/artist/5zKLAqfSLwj61spd5ereRK) | [GRATITUDE \(PUNK VERSION\)](https://open.spotify.com/album/66KECyamPisaXZX8homxpF) | 4:16 | 2026-10-02 |  |
+| [Grave Stomper](https://open.spotify.com/track/00IJfwYpin6v5HkLXMCSnn) | [Skillet](https://open.spotify.com/artist/49bzE5vRBRIota4qeHtQM8) | [After The Storm](https://open.spotify.com/album/1GE38CgvNGJMxgm5lAfyOs) | 3:51 | 2026-12-04 |  |
 | [Great & Glorious](https://open.spotify.com/track/4mSVcERkW5b0xTXw0TXTiR) | [Martin Smith](https://open.spotify.com/artist/7ISMNhe95QNLqHgsCHAVeu) | [Great & Glorious](https://open.spotify.com/album/2vTv7MptGPseAOXVpH9z8J) | 5:34 | 2021-04-10 |  |
 | [Great & Glorious](https://open.spotify.com/track/6EfWQ6yGH0eR8LaBWjgsoy) | [Martin Smith](https://open.spotify.com/artist/7ISMNhe95QNLqHgsCHAVeu) | [Iron Lung](https://open.spotify.com/album/0aWcnFRgnB0HDMgCB7pr2t) | 5:34 | 2021-04-10 | 2024-04-19 |
 | [Holding Me Up](https://open.spotify.com/track/5hWtMn99mB2ckaLubacTuZ) | [Stephen Stanley](https://open.spotify.com/artist/5uGLuPqfATGbvk6shtjDoX) | [Divided Frame Of Mind](https://open.spotify.com/album/4QFDKgHuOrhiYYDhCy2cWy) | 2:57 | 2024-07-04 | 2024-11-30 |
@@ -90,7 +92,7 @@
 | [Scars](https://open.spotify.com/track/5zKKBcIm0sVDJhWlZhAi3C) | [In the Verse](https://open.spotify.com/artist/4Ilxsqfishc8GhrarGM7RS) | [Scars](https://open.spotify.com/album/7545gyNLbh98fjLrnAgLBK) | 3:03 | 2021-04-10 | 2025-08-05 |
 | [Set Me Free](https://open.spotify.com/track/4jmM3DfZKnNmdk9E1hu9lg) | [Relentless Flood](https://open.spotify.com/artist/6EvpEo8wSoAZMDb3oV2y0V) | [Escape the Fall](https://open.spotify.com/album/5rVRimOcZf9yLvTZ72xluq) | 4:24 | 2021-04-10 |  |
 | [SEVENS](https://open.spotify.com/track/2sglTkwKcBpufhmTX2X9YZ) | [Brandon Lake](https://open.spotify.com/artist/1bdnGJxkbIIys5Jhk1T74v) | [SEVENS](https://open.spotify.com/album/5e5OdQvdEb6hzOvTwMbjM6) | 4:21 | 2026-03-23 |  |
-| [Showtime \- Live](https://open.spotify.com/track/2JXVG3HKGQqgKF1a9XnjbE) | [Skillet](https://open.spotify.com/artist/49bzE5vRBRIota4qeHtQM8) | [Showtime \(Live\)](https://open.spotify.com/album/1aLb0v21t3iYfoEJKbGD4X) | 4:54 | 2025-10-06 |  |
+| [Showtime \- Live](https://open.spotify.com/track/2JXVG3HKGQqgKF1a9XnjbE) | [Skillet](https://open.spotify.com/artist/49bzE5vRBRIota4qeHtQM8) | [Showtime \(Live\)](https://open.spotify.com/album/1aLb0v21t3iYfoEJKbGD4X) | 4:54 | 2025-10-06 | 2026-12-04 |
 | [Stupid Deep](https://open.spotify.com/track/0CDc1hvrNZZw6qVNfq7Fp4) | [Wolves At The Gate](https://open.spotify.com/artist/0Z88iXWc4YVhtu1eFtsGk6) | [Stupid Deep](https://open.spotify.com/album/6iBbaoo5wrHot6lLJQVuqW) | 3:10 | 2024-07-04 |  |
 | [Take It All Back](https://open.spotify.com/track/1486GTNZyKS12K9NSP1QRj) | [Tauren Wells](https://open.spotify.com/artist/3SKza3YPBri1k43LB1Tqy4), [Skillet](https://open.spotify.com/artist/49bzE5vRBRIota4qeHtQM8), [Davies.](https://open.spotify.com/artist/4gHYwyqJOALI9pJO1QCzq8) | [Take It All Back](https://open.spotify.com/album/0JNxzwUAvDPOboU7nmP9GU) | 3:24 | 2024-11-29 |  |
 | [Tension](https://open.spotify.com/track/01l6eMjuUKrOgBW4ygu6Ka) | [Random Hero](https://open.spotify.com/artist/0FOuR45KED7o5G3bugebGA) | [Tension](https://open.spotify.com/album/7xE8XGR4Mcv9KUqDoqT9Q0) | 3:05 | 2021-04-10 | 2025-08-05 |

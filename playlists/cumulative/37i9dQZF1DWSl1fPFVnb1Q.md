@@ -4,10 +4,11 @@
 
 > Ibiza infiltrates Vice City and you’re on the guest list\. Antonio Carbonaro and Seth Troxler broadcast the latest and greatest underground house and techno from CircoLoco Records’ past, present, and future.
 
-10 songs - 43 min 50 sec
+11 songs - 47 min 29 sec
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
+| [Addicted](https://open.spotify.com/track/2q4ihvgDdJp7TxS5cNipao) | [Larry Latenight](https://open.spotify.com/artist/23wFOj7b7mywwkpPOAUjZf), [CircoLoco Records](https://open.spotify.com/artist/473Lb5bIpzUsXMsHKhZGDf) | [Addicted](https://open.spotify.com/album/5opZ5dcLlvWw4HL8rUlQnf) | 3:38 | 2026-12-04 |  |
 | [Baby](https://open.spotify.com/track/5q6QXK4K3DvIlwGEtElny3) | [Prospa](https://open.spotify.com/artist/6HabM2PUM519iIxervGWSb), [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC) | [Baby](https://open.spotify.com/album/4MbyPhOldP6NLm1CZf8Oxo) | 3:13 | 2026-11-20 |  |
 | [CLOWN](https://open.spotify.com/track/3O1sMHcNVoAn3vIZIIYU6L) | [The Ghostbusters](https://open.spotify.com/artist/3HfMzKTuXN3CuNJBj0ejdG) | [ANYWAY](https://open.spotify.com/album/3tWjC9TJ0F8iCyHDlYA76m) | 9:12 | 2026-11-20 |  |
 | [COLLECT THE COMMAS](https://open.spotify.com/track/5e3NwBC0E6xjX9c1Uc8RHy) | [PAWSA](https://open.spotify.com/artist/4E0HD2PMY8kQJIjlShrLUS) | [COLLECT THE COMMAS](https://open.spotify.com/album/6AVl6czEyN0v5GRaeCr4WY) | 3:41 | 2026-11-20 |  |

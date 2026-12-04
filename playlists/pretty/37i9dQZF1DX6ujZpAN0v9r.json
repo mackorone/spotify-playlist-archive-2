@@ -1,6 +1,6 @@
 {
   "description": "The essential beautiful noise: sweet and sour fuzz to warm your heart. Slowdive on cover",
-  "num_followers": 708818,
+  "num_followers": 708883,
   "original_name": "Shoegaze Classics",
   "owner": {
     "name": "Spotify",
@@ -1267,22 +1267,6 @@
     {
       "added_at": "2021-06-03 02:39:04",
       "album": {
-        "name": "In the Presence of Nothing",
-        "url": "https://open.spotify.com/album/2RWhRlMW0F8urFf7yRLXNP"
-      },
-      "artists": [
-        {
-          "name": "Lilys",
-          "url": "https://open.spotify.com/artist/2IG2KZZiXaYygnWGCC7uEj"
-        }
-      ],
-      "duration_ms": 418866,
-      "name": "Elizabeth Colour Wheel",
-      "url": "https://open.spotify.com/track/3CAuQjMgfYJrqSehDwP0nl"
-    },
-    {
-      "added_at": "2021-06-03 02:39:04",
-      "album": {
         "name": "Is the Is Are",
         "url": "https://open.spotify.com/album/5PPPABn2aZ0jRuHPMONwSR"
       },
@@ -1295,6 +1279,22 @@
       "duration_ms": 226999,
       "name": "Under the Sun",
       "url": "https://open.spotify.com/track/3yR8cAdli5Ohn3dUlS1PgV"
+    },
+    {
+      "added_at": "2021-06-03 02:39:04",
+      "album": {
+        "name": "In the Presence of Nothing",
+        "url": "https://open.spotify.com/album/2RWhRlMW0F8urFf7yRLXNP"
+      },
+      "artists": [
+        {
+          "name": "Lilys",
+          "url": "https://open.spotify.com/artist/2IG2KZZiXaYygnWGCC7uEj"
+        }
+      ],
+      "duration_ms": 418866,
+      "name": "Elizabeth Colour Wheel",
+      "url": "https://open.spotify.com/track/3CAuQjMgfYJrqSehDwP0nl"
     },
     {
       "added_at": "2021-06-03 02:39:04",
@@ -1363,22 +1363,6 @@
     {
       "added_at": "2021-06-03 02:39:04",
       "album": {
-        "name": "Whirlpool - The Original Recordings",
-        "url": "https://open.spotify.com/album/2eq2u7XWepjSNsf1YYUgb0"
-      },
-      "artists": [
-        {
-          "name": "Chapterhouse",
-          "url": "https://open.spotify.com/artist/3r94PF71LWRI5K6wqclNjQ"
-        }
-      ],
-      "duration_ms": 272373,
-      "name": "Breather",
-      "url": "https://open.spotify.com/track/0ZNj4TIIcZwrAI1l7GgZMT"
-    },
-    {
-      "added_at": "2021-06-03 02:39:04",
-      "album": {
         "name": "Blue Line Baby",
         "url": "https://open.spotify.com/album/7kHUFjQmaulpVgXQWTQFmj"
       },
@@ -1407,6 +1391,22 @@
       "duration_ms": 203536,
       "name": "Turn Into",
       "url": "https://open.spotify.com/track/0iIZNAtdihZR65sTst3KgZ"
+    },
+    {
+      "added_at": "2021-06-03 02:39:04",
+      "album": {
+        "name": "Whirlpool - The Original Recordings",
+        "url": "https://open.spotify.com/album/2eq2u7XWepjSNsf1YYUgb0"
+      },
+      "artists": [
+        {
+          "name": "Chapterhouse",
+          "url": "https://open.spotify.com/artist/3r94PF71LWRI5K6wqclNjQ"
+        }
+      ],
+      "duration_ms": 272373,
+      "name": "Breather",
+      "url": "https://open.spotify.com/track/0ZNj4TIIcZwrAI1l7GgZMT"
     },
     {
       "added_at": "2021-06-03 02:39:04",
@@ -1831,22 +1831,6 @@
     {
       "added_at": "2021-06-03 02:39:04",
       "album": {
-        "name": "Pink (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2rRHqBhUioCssa9VHMRJYO"
-      },
-      "artists": [
-        {
-          "name": "Boris",
-          "url": "https://open.spotify.com/artist/3EgMK920cIH5aLxFnJ6zSi"
-        }
-      ],
-      "duration_ms": 453440,
-      "name": "Farewell",
-      "url": "https://open.spotify.com/track/7HGOZac4VHXnWXWuvMniTv"
-    },
-    {
-      "added_at": "2021-06-03 02:39:04",
-      "album": {
         "name": "Ultra Vivid Scene",
         "url": "https://open.spotify.com/album/0lf5uU9vstokKznk6C1esx"
       },
@@ -1859,6 +1843,22 @@
       "duration_ms": 249853,
       "name": "Mercy Seat",
       "url": "https://open.spotify.com/track/58w6DAHu9ZPuG3xmp84snl"
+    },
+    {
+      "added_at": "2021-06-03 02:39:04",
+      "album": {
+        "name": "Pink (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2rRHqBhUioCssa9VHMRJYO"
+      },
+      "artists": [
+        {
+          "name": "Boris",
+          "url": "https://open.spotify.com/artist/3EgMK920cIH5aLxFnJ6zSi"
+        }
+      ],
+      "duration_ms": 453440,
+      "name": "Farewell",
+      "url": "https://open.spotify.com/track/7HGOZac4VHXnWXWuvMniTv"
     },
     {
       "added_at": "2021-06-03 02:39:04",
@@ -1959,8 +1959,8 @@
     {
       "added_at": "2021-06-03 02:39:04",
       "album": {
-        "name": "Slowdive",
-        "url": "https://open.spotify.com/album/4nSWX5A4xVomzrOEGDKLQ6"
+        "name": "Star Roving",
+        "url": "https://open.spotify.com/album/6pUMKhdr42lTqhzoqC3CBa"
       },
       "artists": [
         {
@@ -1968,9 +1968,9 @@
           "url": "https://open.spotify.com/artist/72X6FHxaShda0XeQw3vbeF"
         }
       ],
-      "duration_ms": 262056,
-      "name": "Everyone Knows",
-      "url": "https://open.spotify.com/track/5gCMldzBtCPajx3JNLtVB6"
+      "duration_ms": 338869,
+      "name": "Star Roving",
+      "url": "https://open.spotify.com/track/0eNeturRjWHoi2SxITY0XC"
     },
     {
       "added_at": "2021-06-03 02:39:04",
@@ -2039,8 +2039,8 @@
     {
       "added_at": "2021-06-03 02:39:04",
       "album": {
-        "name": "Star Roving",
-        "url": "https://open.spotify.com/album/6pUMKhdr42lTqhzoqC3CBa"
+        "name": "Slowdive",
+        "url": "https://open.spotify.com/album/4nSWX5A4xVomzrOEGDKLQ6"
       },
       "artists": [
         {
@@ -2048,9 +2048,9 @@
           "url": "https://open.spotify.com/artist/72X6FHxaShda0XeQw3vbeF"
         }
       ],
-      "duration_ms": 338869,
-      "name": "Star Roving",
-      "url": "https://open.spotify.com/track/0eNeturRjWHoi2SxITY0XC"
+      "duration_ms": 262056,
+      "name": "Everyone Knows",
+      "url": "https://open.spotify.com/track/5gCMldzBtCPajx3JNLtVB6"
     },
     {
       "added_at": "2021-06-03 02:39:04",

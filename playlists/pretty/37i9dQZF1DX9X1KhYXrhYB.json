@@ -1,13 +1,45 @@
 {
   "description": "Secrets will be spilled. Listen to the music from Yellowjackets, now streaming on Paramount+.",
-  "num_followers": 185853,
+  "num_followers": 185967,
   "original_name": "Yellowjackets Official Playlist",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJ8SntZNB5K1w5vNVykL8LMzJsZm",
+  "snapshot_id": "AAAAAN9JoC43MHucnV7hS5SLO8vqrF6i",
   "tracks": [
+    {
+      "added_at": "2026-12-04 08:00:19",
+      "album": {
+        "name": "Magnolia (Music from the Motion Picture)",
+        "url": "https://open.spotify.com/album/6jbjx0LGKl11H6UtrgS2nV"
+      },
+      "artists": [
+        {
+          "name": "Aimee Mann",
+          "url": "https://open.spotify.com/artist/3UpIbyXfGzmHG6TMH4dJEk"
+        }
+      ],
+      "duration_ms": 274493,
+      "name": "Save Me",
+      "url": "https://open.spotify.com/track/0EqtsCvcDjEz6svFsaV5HN"
+    },
+    {
+      "added_at": "2026-12-04 08:00:19",
+      "album": {
+        "name": "the 100 greatest love songs",
+        "url": "https://open.spotify.com/album/0yj8CEr0csSnOmDeBHyxbK"
+      },
+      "artists": [
+        {
+          "name": "Bette Midler",
+          "url": "https://open.spotify.com/artist/13y0kncDD4J9wxCyfKr10W"
+        }
+      ],
+      "duration_ms": 293853,
+      "name": "Wind Beneath My Wings",
+      "url": "https://open.spotify.com/track/6DhKGbbZfwPJMLw5maH8vU"
+    },
     {
       "added_at": "2026-11-27 08:00:12",
       "album": {

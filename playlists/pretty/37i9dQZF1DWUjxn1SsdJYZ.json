@@ -1,12 +1,12 @@
 {
   "description": "The best new AUS & NZ Rap. Cover: Yung Milla",
-  "num_followers": 142869,
+  "num_followers": 142876,
   "original_name": "Local Hype",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABKwA+ad+azLEu13JlhcgR7oFw0O",
+  "snapshot_id": "AAAAAHZuBWAhDIkvn5SLlP5RzC+2EZcG",
   "tracks": [
     {
       "added_at": "2026-10-08 13:01:08",
@@ -243,6 +243,30 @@
       "duration_ms": 122890,
       "name": "Balance",
       "url": "https://open.spotify.com/track/0ePDhKFen59WuvDXOD6mVf"
+    },
+    {
+      "added_at": "2026-12-04 01:22:57",
+      "album": {
+        "name": "Fortitude Gully",
+        "url": "https://open.spotify.com/album/4jYNXCrLVTNwkUbhr6Dl3m"
+      },
+      "artists": [
+        {
+          "name": "the browns",
+          "url": "https://open.spotify.com/artist/5R9WQFD2wG71yiC7lhKzmb"
+        },
+        {
+          "name": "aywy",
+          "url": "https://open.spotify.com/artist/6r38VaW3wElzmIlJ69Cz2L"
+        },
+        {
+          "name": "L-FRESH The LION",
+          "url": "https://open.spotify.com/artist/1pWigxBjUwEk9xH0Ks1r8L"
+        }
+      ],
+      "duration_ms": 163404,
+      "name": "Fortitude Gully",
+      "url": "https://open.spotify.com/track/1NRCRncLNmFb38JTBGtbbj"
     },
     {
       "added_at": "2026-11-19 13:00:36",
@@ -1807,22 +1831,6 @@
       "duration_ms": 230211,
       "name": "You",
       "url": "https://open.spotify.com/track/3OGhY7gLnDbilSiSfIKt4g"
-    },
-    {
-      "added_at": "2026-10-08 13:01:08",
-      "album": {
-        "name": "FREE AT LAST",
-        "url": "https://open.spotify.com/album/0nokDqIaXChWyg7naH2C1b"
-      },
-      "artists": [
-        {
-          "name": "Chandler Jewels",
-          "url": "https://open.spotify.com/artist/3Jd7z115OQPFsb8W96yPjv"
-        }
-      ],
-      "duration_ms": 209323,
-      "name": "FREE AT LAST",
-      "url": "https://open.spotify.com/track/0mQN6moZZUUZz0N3MheGtu"
     }
   ],
   "unique_name": "Local Hype",

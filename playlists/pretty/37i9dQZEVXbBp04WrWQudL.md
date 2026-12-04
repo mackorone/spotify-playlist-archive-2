@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbBp04WrWQudL.md) - [plain]
 
 > Your daily update of the most played music videos right now \- Global.
 
-[Spotify](https://open.spotify.com/user/spotify) - 12,027 likes - 50 songs - 2 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 12,051 likes - 50 songs - 2 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbBp04WrWQudL.md) - [plain]
 | 49 | [Pós \- Ao Vivo](https://open.spotify.com/track/7HwhXxizGIXkdZV8yzgoBH) | [Felipe e Rodrigo](https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F) | [Pós \(Ao Vivo\)](https://open.spotify.com/album/46ULCI22PFVSZqGWSZYKGI) | 1:32 |
 | 50 | [Happy Xmas \(War Is Over\)](https://open.spotify.com/track/0Md3tMXV3bvLQFJyuMYf8u) | [John Lennon](https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H), [Yoko Ono](https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ) | [Happy Xmas \(War Is Over\)](https://open.spotify.com/album/3IROpkbxKnPcxIWbGr76Kj) | 3:37 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

@@ -2438,6 +2438,24 @@
     {
       "album": {
         "name": "Dance",
+        "url": "https://open.spotify.com/album/6QgAGmD51wQ0vAP6zC5w2r"
+      },
+      "artists": [
+        {
+          "name": "Ghost Jr",
+          "url": "https://open.spotify.com/artist/4eFVDYhMMfEXPMJEPMooeQ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148333,
+      "name": "Dance",
+      "url": "https://open.spotify.com/track/20eljoeP56DIFrOfpV3N40"
+    },
+    {
+      "album": {
+        "name": "Dance",
         "url": "https://open.spotify.com/album/31JMEsEl6SsAArvR0WLwQ3"
       },
       "artists": [
@@ -8036,6 +8054,28 @@
       "duration_ms": 158095,
       "name": "Nightcap",
       "url": "https://open.spotify.com/track/5rh7fPHVG6Te556mfPeRUp"
+    },
+    {
+      "album": {
+        "name": "Nightwave",
+        "url": "https://open.spotify.com/album/1ksNst594fhjov6Ux0yGbx"
+      },
+      "artists": [
+        {
+          "name": "Borgeous",
+          "url": "https://open.spotify.com/artist/4uiMn2g0pgTrhN096QJhbp"
+        },
+        {
+          "name": "IAN VII",
+          "url": "https://open.spotify.com/artist/50PiwMEg93MS8LN2mAyBK4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169846,
+      "name": "Nightwave",
+      "url": "https://open.spotify.com/track/114YBAZZJMDNNX1b7YAzsv"
     },
     {
       "album": {

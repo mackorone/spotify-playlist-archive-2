@@ -2571,6 +2571,36 @@
     },
     {
       "album": {
+        "name": "FRITA",
+        "url": "https://open.spotify.com/album/475viyFTeBgpITohrRcMh8"
+      },
+      "artists": [
+        {
+          "name": "Lexa",
+          "url": "https://open.spotify.com/artist/0jTDeBJQr3unrK29LklnAv"
+        },
+        {
+          "name": "Erika Hilton",
+          "url": "https://open.spotify.com/artist/7FkyoGkcQriZBnMezsT2W0"
+        },
+        {
+          "name": "Puterrier",
+          "url": "https://open.spotify.com/artist/0zbO4WWM2wJM3ulFmCbMwB"
+        },
+        {
+          "name": "Katy da Voz e as abusadas",
+          "url": "https://open.spotify.com/artist/18d98atAsxwOOhHGF9Mhxb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130000,
+      "name": "FRITA",
+      "url": "https://open.spotify.com/track/6Wo9UWpmJXwH1MjVAjIE7J"
+    },
+    {
+      "album": {
         "name": "FUDER CHAPADA RMX",
         "url": "https://open.spotify.com/album/4R700TYguI6aw5B7WN2yGV"
       },
@@ -2840,6 +2870,24 @@
       "duration_ms": 236377,
       "name": "Humano",
       "url": "https://open.spotify.com/track/6kDgIYROzAqo3x43vbfvTy"
+    },
+    {
+      "album": {
+        "name": "iaiaia",
+        "url": "https://open.spotify.com/album/0mqp4oeBOnEkMjud4WywFI"
+      },
+      "artists": [
+        {
+          "name": "PECI",
+          "url": "https://open.spotify.com/artist/7aeHLKCANCJ2ATbtFdElsV"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133814,
+      "name": "iaiaia",
+      "url": "https://open.spotify.com/track/3HUkh5Wunkm8GPMRQ4zc88"
     },
     {
       "album": {
@@ -4496,7 +4544,7 @@
       ],
       "date_added": "2025-07-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 140930,
       "name": "Pra te amar as vezes",
       "url": "https://open.spotify.com/track/7kkHKnWWTKAq1pHOxXVtOF"
@@ -4874,7 +4922,7 @@
       ],
       "date_added": "2025-07-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 123446,
       "name": "Receita",
       "url": "https://open.spotify.com/track/2oVWlKVMpnwgMst98oAeQh"

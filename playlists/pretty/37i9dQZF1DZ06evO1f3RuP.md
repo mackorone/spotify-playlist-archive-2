@@ -4,20 +4,20 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1f3RuP.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 358 likes - 41 songs - 1 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 359 likes - 41 songs - 1 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Passenger Princess](https://open.spotify.com/track/6GAI8f3Kb4IfOPj28WXGUS) | [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [NO RE\-ENTRY](https://open.spotify.com/album/3gUwFjbvPiO4i5vseJHg5G) | 2:15 |
 | 2 | [hi fem](https://open.spotify.com/track/1JlBUmVN2rRyfJPaMfGyQz) | [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [NO RE\-ENTRY \(Nano Mixes\)](https://open.spotify.com/album/6yODHDXTOQfnomDLz32S9y) | 2:31 |
 | 3 | [Unoriginal \- BAYLI & Megra Remix](https://open.spotify.com/track/4o0fOtYOggx1qaxsPrLd0b) | [Cobrah](https://open.spotify.com/artist/1AHswQqsDNmu1xaE8KpBne), [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9), [Megra](https://open.spotify.com/artist/75JMPNQ1B2A6WZydvs06Ok) | [Torn \- Ssstretched](https://open.spotify.com/album/1LVScJagjUaWJ1r0LIhGTA) | 3:18 |
-| 4 | [sushi for breakfast](https://open.spotify.com/track/1tXi8DZG7q0eg9idatC5Zv) | [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [sushi for breakfast](https://open.spotify.com/album/6UedFShxAuOMdhcdnLNyt8) | 2:07 |
+| 4 | [foreigner](https://open.spotify.com/track/47WQxbmq9SEe7BC5ksgVJ0) | [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [stories from new york](https://open.spotify.com/album/2qk0vagquh5WnBcF54E8oI) | 2:37 |
 | 5 | [all of that](https://open.spotify.com/track/1uX94wwKxWLmMZX3MIgiIg) | [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [NO RE\-ENTRY](https://open.spotify.com/album/3gUwFjbvPiO4i5vseJHg5G) | 2:09 |
-| 6 | [foreigner](https://open.spotify.com/track/47WQxbmq9SEe7BC5ksgVJ0) | [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [stories from new york](https://open.spotify.com/album/2qk0vagquh5WnBcF54E8oI) | 2:37 |
+| 6 | [sushi for breakfast](https://open.spotify.com/track/1tXi8DZG7q0eg9idatC5Zv) | [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [sushi for breakfast](https://open.spotify.com/album/6UedFShxAuOMdhcdnLNyt8) | 2:07 |
 | 7 | [POP GIRL \(with BAYLI & Isabella Lovestory\)](https://open.spotify.com/track/1Gc4HLasqihMmsAJQacNuO) | [Lexie Liu](https://open.spotify.com/artist/6fs2or0cKLEM2xohWq8SoX), [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9), [Isabella Lovestory](https://open.spotify.com/artist/4wMQTWavQZgr8ySlo5s2Tt) | [POP GIRLS CLUB](https://open.spotify.com/album/3rrHA39a9wiiwedaML0jvO) | 2:53 |
-| 8 | [16](https://open.spotify.com/track/0l4KQtyqJVPrbE5xJeYhwG) | [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [16](https://open.spotify.com/album/1BDcSQxnRjIqba01dpoHbg) | 2:24 |
+| 8 | [Float \(feat\. BAYLI\)](https://open.spotify.com/track/20fWv7580PvwdmWnVqHPDc) | [Sparrow & Barbossa](https://open.spotify.com/artist/3c1sTwL4HuWkrciiKHpnmx), [Sparrow \(CH\)](https://open.spotify.com/artist/6tft5GigqFdQwILafx4hyO), [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [Float \(feat\. BAYLI\)](https://open.spotify.com/album/7oGQVPQR0LNdBcGpFaDag5) | 2:54 |
 | 9 | [SUGARCOAT](https://open.spotify.com/track/0OUDA18X0UoB1VJRXZiI9Z) | [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [NO RE\-ENTRY](https://open.spotify.com/album/3gUwFjbvPiO4i5vseJHg5G) | 2:01 |
-| 10 | [Float \(feat\. BAYLI\)](https://open.spotify.com/track/20fWv7580PvwdmWnVqHPDc) | [Sparrow & Barbossa](https://open.spotify.com/artist/3c1sTwL4HuWkrciiKHpnmx), [Sparrow \(CH\)](https://open.spotify.com/artist/6tft5GigqFdQwILafx4hyO), [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [Float \(feat\. BAYLI\)](https://open.spotify.com/album/7oGQVPQR0LNdBcGpFaDag5) | 2:54 |
+| 10 | [16](https://open.spotify.com/track/0l4KQtyqJVPrbE5xJeYhwG) | [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [16](https://open.spotify.com/album/1BDcSQxnRjIqba01dpoHbg) | 2:24 |
 | 11 | [TSUNAMI](https://open.spotify.com/track/7zMdBNMCNkwTlVgZfce3dY) | [Little Sis Nora](https://open.spotify.com/artist/1KYt3TMGpa1LtVi0m2A0F9), [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [TSUNAMI](https://open.spotify.com/album/1J26PJZThn7pSo1ZFcdawr) | 2:06 |
 | 12 | [Everyone](https://open.spotify.com/track/0IrQ3RIBwQVKcNVkiZspUD) | [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [NO RE\-ENTRY \(Nano Mixes\)](https://open.spotify.com/album/6yODHDXTOQfnomDLz32S9y) | 2:38 |
 | 13 | [Lucky Number One](https://open.spotify.com/track/3WuzwlDCQ4cQfkY9BlbRvL) | [BAYLI](https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9) | [NO RE\-ENTRY](https://open.spotify.com/album/3gUwFjbvPiO4i5vseJHg5G) | 2:26 |

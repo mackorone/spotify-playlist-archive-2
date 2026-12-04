@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTEbYi1zYy0Z.md) - [plain]
 
 > So fresh, so smooth\. Cover: Boney James
 
-[Spotify](https://open.spotify.com/user/spotify) - 94,031 likes - 100 songs - 6 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 94,042 likes - 100 songs - 6 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Keeping It Real](https://open.spotify.com/track/4dCDEgPDnX0livGKEXSOL4) | [Nathan Allen](https://open.spotify.com/artist/6IRnIHHQ6Fj5bEsGkHH2Ce) | [Keeping It Real](https://open.spotify.com/album/01MGIEh7Ka4L0OKBLYyTWI) | 4:17 |
-| 2 | [Lost Without You](https://open.spotify.com/track/0kAq0wmIIsNPrk51n07F7x) | [Marcus Anderson](https://open.spotify.com/artist/74w7jlHFeZ4x6cHFaHfHtf) | [My Inspiration Vol.3](https://open.spotify.com/album/1DJcwPSIGv8zCk93v7f1iF) | 4:12 |
-| 3 | [October Nights](https://open.spotify.com/track/33iFfeY7WZ37MVgvaOwp97) | [Nathan Mitchell](https://open.spotify.com/artist/3MFEZHs5sogmFDMISdJ5BX) | [October Nights](https://open.spotify.com/album/3Kpop9c8APS7fy7skeV7Ty) | 3:36 |
+| 1 | [Kisses In The Night](https://open.spotify.com/track/2xiDm6JMRIxdEnfLIU4O3r) | [Nathan Mitchell](https://open.spotify.com/artist/3MFEZHs5sogmFDMISdJ5BX), [Saxl Rose](https://open.spotify.com/artist/28VuUrhLvudCiA9zYn0FMq) | [Kisses In The Night](https://open.spotify.com/album/1RxBVzB4hzJ1QKTEGezK8n) | 3:50 |
+| 2 | [Keeping It Real](https://open.spotify.com/track/4dCDEgPDnX0livGKEXSOL4) | [Nathan Allen](https://open.spotify.com/artist/6IRnIHHQ6Fj5bEsGkHH2Ce) | [Keeping It Real](https://open.spotify.com/album/01MGIEh7Ka4L0OKBLYyTWI) | 4:17 |
+| 3 | [Lost Without You](https://open.spotify.com/track/0kAq0wmIIsNPrk51n07F7x) | [Marcus Anderson](https://open.spotify.com/artist/74w7jlHFeZ4x6cHFaHfHtf) | [My Inspiration Vol.3](https://open.spotify.com/album/1DJcwPSIGv8zCk93v7f1iF) | 4:12 |
 | 4 | [Things Are Looking Up](https://open.spotify.com/track/45WnqgBEa96VNsQEktGnM0) | [Boney James](https://open.spotify.com/artist/1sBRcMH8DDR8Nsk2RoJmjS) | [A Simple Man](https://open.spotify.com/album/0hcD1R6aZDW8IpSb909GwG) | 3:57 |
 | 5 | [FaceTime](https://open.spotify.com/track/5cfSKHoXLA7F9eLGUgMrpg) | [Kim Scott](https://open.spotify.com/artist/68nDtoCQKhf7AxQP0q3wSP), [Paul Brown](https://open.spotify.com/artist/4Hisv12GBxgMUsB2eBW5jy) | [FaceTime](https://open.spotify.com/album/61om1gZ99vIyd1rSKGEtw8) | 3:49 |
 | 6 | [You and Me](https://open.spotify.com/track/6TMdQwrtqoP7DdC29TSFMS) | [Tim Bowman](https://open.spotify.com/artist/0lVHG6dLy7suf4FaubTzF5) | [You and Me](https://open.spotify.com/album/6OwzNhcLXB8dIm9bpGVZQz) | 4:32 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTEbYi1zYy0Z.md) - [plain]
 | 99 | [Always \- Radio Version](https://open.spotify.com/track/73PcO9gphwQvjP6mgs7dkM) | [J\. White](https://open.spotify.com/artist/10LN78B3CGfkHBYptZGbov) | [Always \(Radio Version\)](https://open.spotify.com/album/1jphI1oDCBNRMExCdiccGL) | 4:11 |
 | 100 | [Love Crash](https://open.spotify.com/track/310LMuYWxmav6ZfeDFy71O) | [Ryan Montano](https://open.spotify.com/artist/60c1zWUz1UhsnemRwziySF), [Phil Denny](https://open.spotify.com/artist/4pN9L2TSzYcFFS5FL4Hppz) | [Love Crash](https://open.spotify.com/album/3tbZWfRBaLOcr2h5IDvW53) | 3:49 |
 
-Snapshot ID: `AAAAAO+ii8NgAowwXl5PS5kAZpQIrTvM`
+Snapshot ID: `AAAAAObNLuTjAKQoqpi8MwND9DjlYJAc`

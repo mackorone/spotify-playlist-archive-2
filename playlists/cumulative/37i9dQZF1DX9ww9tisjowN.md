@@ -2,9 +2,9 @@
 
 ### [Gacha Pop](https://open.spotify.com/playlist/37i9dQZF1DX9ww9tisjowN)
 
-> What pops out!? Roll the gacha and find your Neo J\-Pop treasure\. cover: YOASOBI
+> What pops out!? Roll the gacha and find your Neo J\-Pop treasure\. cover: Daoko
 
-1,295 songs - 3 day 2 hr 7 min
+1,298 songs - 3 day 2 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -389,6 +389,7 @@
 | [M4D LUV](https://open.spotify.com/track/1VvnwevAQLDauz6iZbbxDv) | [MILLENNIUM PARADE](https://open.spotify.com/artist/0GZ65zwBwkkwGNJ3zagtTZ) | [M4D LUV](https://open.spotify.com/album/4q7ZGmbDGNH3ZXRfKWqHbJ) | 3:17 | 2024-07-25 | 2024-08-02 |
 | [MAGIC](https://open.spotify.com/track/6hsBxoVdj9mg9m4tHlYE5K) | [Ado](https://open.spotify.com/artist/6mEQK9m2krja6X1cfsAjfl) | [MAGIC](https://open.spotify.com/album/2wzfAqKAR8tXWovPNbjqLM) | 2:52 | 2025-10-30 | 2026-01-30 |
 | [Magic Clock](https://open.spotify.com/track/1XzmDchjeqwC0VVjHuxKFz) | [f5ve](https://open.spotify.com/artist/6aiCF0pornq0j11wvKG4dy) | [Magic Clock](https://open.spotify.com/album/4m3R9tE7P4F9jqYYPgPJBK) | 2:13 | 2025-03-06 | 2025-05-09 |
+| [Magic Compact](https://open.spotify.com/track/1cayaRutrjyLyszz6jbsnp) | [Daoko](https://open.spotify.com/artist/5Qeyh2XKoITt1mlEVtzazC) | [BIRTH IN BLUE](https://open.spotify.com/album/5wwRjqby4CCuGMhcljHpbE) | 4:04 | 2026-12-04 |  |
 | [Magic sword](https://open.spotify.com/track/2SDG8TEEBGX3tPwSjqX5xG) | [4s4ki](https://open.spotify.com/artist/5yCWuaBlu42BKsnW89brND) | [Magic sword](https://open.spotify.com/album/4CZuzm3N2YLi8m7RM4Ek0A) | 2:56 | 2024-01-11 | 2024-01-24 |
 | [MAGICAL DREAM](https://open.spotify.com/track/6YCOnfmSd5G13hFBwcWO4P) | [DE DE MOUSE](https://open.spotify.com/artist/1mZtAFuxFAgqmTCqfKLWoj), [YUC'e](https://open.spotify.com/artist/0jP8a2o9Mw5qYoUz1SnQ2A) | [MAGICAL DREAM](https://open.spotify.com/album/3V6tFl2XWnYgSl5WUR6k6D) | 3:07 | 2023-05-09 | 2023-05-31 |
 | [Magnetized](https://open.spotify.com/track/3dBn4h8S8UhY9npfamBOSD) | [mekakushe](https://open.spotify.com/artist/0CWyD7hgBLQ7dIUGEDkAWz) | [Magnetized](https://open.spotify.com/album/2voD9UoVMxvAZwrK71UlWX) | 2:59 | 2023-11-28 | 2023-12-15 |
@@ -494,7 +495,7 @@
 | [Overlook](https://open.spotify.com/track/4DiOri4A9IVybvW9yzbfgT) | [Chogakusei](https://open.spotify.com/artist/1o3K28VZiWLErDUMWD6xuo) | [Mar6le](https://open.spotify.com/album/0U3YU3OcVdATKqONecYbf4) | 2:52 | 2024-03-28 | 2024-04-19 |
 | [O･TA･KUラブリー伝説](https://open.spotify.com/track/1i8HL5vylExlgvbUbVLLdC) | [花冷え。](https://open.spotify.com/artist/4N2I7VsF86h59tbsvVoB1h) | [O･TA･KUラブリー伝説](https://open.spotify.com/album/7BBa5Q3EcrambON0lW4xQb) | 3:12 | 2024-01-18 | 2025-01-17 |
 | [PAIN KILLER](https://open.spotify.com/track/5jq0a8bH5oQUqvlssMlrpS) | [Yojiro Noda](https://open.spotify.com/artist/1HAuPdrX1EKL7rtAdb1ZQY) | [PAIN KILLER](https://open.spotify.com/album/7dZK9rI6hBSqnaUNM1epP1) | 3:22 | 2024-09-12 | 2024-10-25 |
-| [Pang Pang Pang](https://open.spotify.com/track/17upXStU80To2HOMpCdn8t) | [Kyary Pamyu Pamyu](https://open.spotify.com/artist/7Gh6fW49xfXLP8DTWaLVJP) | [Pang Pang Pang](https://open.spotify.com/album/0fQWahCafW4WWZo5q05VI3) | 2:45 | 2026-10-01 |  |
+| [Pang Pang Pang](https://open.spotify.com/track/17upXStU80To2HOMpCdn8t) | [Kyary Pamyu Pamyu](https://open.spotify.com/artist/7Gh6fW49xfXLP8DTWaLVJP) | [Pang Pang Pang](https://open.spotify.com/album/0fQWahCafW4WWZo5q05VI3) | 2:45 | 2026-10-01 | 2026-12-04 |
 | [PARA PARA](https://open.spotify.com/track/29PEVvBaguhVOMMLkIVjDN) | [CHAI](https://open.spotify.com/artist/0NZsNnETGPWLKJj2Y0vpBx) | [PARA PARA](https://open.spotify.com/album/3aCunvSQeBwKpfsAUTst6A) | 2:50 | 2023-07-04 | 2023-09-25 |
 | [PARA PARA](https://open.spotify.com/track/2gEoLrQPZowcrjZoETZ3J2) | [CHAI](https://open.spotify.com/artist/0NZsNnETGPWLKJj2Y0vpBx) | [CHAI](https://open.spotify.com/album/5g4cqZOzCM2kUN6D1HX9ds) | 2:50 | 2023-09-21 | 2023-12-08 |
 | [Party Monster \(with Hatsune Miku, Odetari, & さたぱんP\)](https://open.spotify.com/track/6rmpvLs8EEOIA7A2MTT2o3) | [BEYOND BORDERs](https://open.spotify.com/artist/6jmTGwxX5Hn6RvxxzT4MBr), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl), [Odetari](https://open.spotify.com/artist/7ITMCzIU9uII8gwRg8JAhc), [さたぱんP](https://open.spotify.com/artist/7E811BDUJT2UvrpdNsF8tl) | [Party Monster \(with Hatsune Miku, Odetari, & さたぱんP\)](https://open.spotify.com/album/1yFgFwfDnxQB9iVJt9ql4R) | 3:17 | 2026-09-10 | 2026-09-25 |
@@ -629,7 +630,7 @@
 | [SWEET MAGIC](https://open.spotify.com/track/61tmQ29LoIoDmAgcZLqfyf) | [LiSA](https://open.spotify.com/artist/0blbVefuxOGltDBa00dspv) | [SWEET MAGIC](https://open.spotify.com/album/0suptqC4XOddvtb9eF0kUX) | 3:13 | 2026-02-05 | 2026-02-13 |
 | [Sweet Memories feat\. アイナ・ジ・エンド](https://open.spotify.com/track/5ohDaO3JClUzxArhvn1gjr) | [ATARASHII GAKKO!](https://open.spotify.com/artist/4OfU76YhPU04wlmbVFFgTJ), [AiNA THE END](https://open.spotify.com/artist/5k7KS34gxQbzdQaXWSOVKC) | [Sweet Memories feat\. アイナ・ジ・エンド](https://open.spotify.com/album/4Zo01uS5I7jLhyYtaFtFgn) | 4:12 | 2026-09-03 | 2026-11-13 |
 | [SWISH DAT](https://open.spotify.com/track/6Y8Wcj1NS3dy3tk7NTyhvB) | [PSYCHIC FEVER from EXILE TRIBE](https://open.spotify.com/artist/0PgE39BqM3dTVk5lyttaBb) | [SWISH DAT](https://open.spotify.com/album/3C9UtowLQZlhdJ6Ir99XS0) | 3:10 | 2025-10-23 | 2025-11-07 |
-| [SYNC](https://open.spotify.com/track/5BCgyZMQyzIFmr5OPRTtit) | [Daoko](https://open.spotify.com/artist/5Qeyh2XKoITt1mlEVtzazC) | [SYNC](https://open.spotify.com/album/58Dsrji7a2zYr6vTrmak1R) | 3:06 | 2026-10-08 |  |
+| [SYNC](https://open.spotify.com/track/5BCgyZMQyzIFmr5OPRTtit) | [Daoko](https://open.spotify.com/artist/5Qeyh2XKoITt1mlEVtzazC) | [SYNC](https://open.spotify.com/album/58Dsrji7a2zYr6vTrmak1R) | 3:06 | 2026-10-08 | 2026-12-04 |
 | [Synchrome](https://open.spotify.com/track/6lo3Acm236fCFGiisraVdU) | [TK from Ling tosite sigure](https://open.spotify.com/artist/3B9O5mYYw89fFXkwKh7jCS), [suis from Yorushika](https://open.spotify.com/artist/4UOdwKkaWHJ5k6UqnfC2w0) | [Whose Blue](https://open.spotify.com/album/3aNJMoH6q7vj0mMj3uVAdt) | 3:43 | 2025-05-02 | 2025-07-04 |
 | [TACTIC](https://open.spotify.com/track/2afdDEOkeioSUIwIpx2MPv) | [Daoko](https://open.spotify.com/artist/5Qeyh2XKoITt1mlEVtzazC) | [TACTIC](https://open.spotify.com/album/3BsfhYaVDDmUBwYLFv4Hfr) | 3:14 | 2026-07-09 | 2026-10-02 |
 | [TAIDADA](https://open.spotify.com/track/4cPwi7lcWxRQNEb4xC77fC) | [ZUTOMAYO](https://open.spotify.com/artist/38WbKH6oKAZskBhqDFA8Uj) | [TAIDADA](https://open.spotify.com/album/5z6M8BvLoHYhVbZZOdLbn6) | 3:46 | 2024-10-03 | 2025-01-24 |
@@ -844,7 +845,7 @@
 | [アドレナ](https://open.spotify.com/track/6RlkEHM3PohEge8Lfhe9Cs) | [YOASOBI](https://open.spotify.com/artist/64tJ2EAv1R6UaZqc4iOCyj) | [アドレナ](https://open.spotify.com/album/2QgUUmu8JSrgsuacr6dI6x) | 3:05 | 2026-01-11 | 2026-05-01 |
 | [アポリア](https://open.spotify.com/track/7ugSlmtBWNMAgTpdvBPcIh) | [ヨルシカ](https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik) | [アポリア](https://open.spotify.com/album/4AucYbX9MX5phmTpawxEfo) | 3:50 | 2024-10-10 | 2024-12-05 |
 | [アルキメデス](https://open.spotify.com/track/6mH5fl309vesqsRz84Bg3f) | [WEDNESDAY CAMPANELLA](https://open.spotify.com/artist/0bp9CvkjQYhUJvWRHjFRWI) | [アルキメデス](https://open.spotify.com/album/25as5JyWs3aP6wmYctfN0X) | 2:46 | 2024-05-16 | 2024-08-30 |
-| [アンタに言ってんの！](https://open.spotify.com/track/3KaZDoUNLRzLgVIfJKTxrH) | [ぴーなた](https://open.spotify.com/artist/3zPzQnEfIunvuYDX0iUJju), [重音テト](https://open.spotify.com/artist/7Al85ZdCo2ZoQiBghDSj7o) | [アンタに言ってんの！](https://open.spotify.com/album/2I38UN7Ws4f19n1pu0jHDN) | 2:13 | 2026-04-16 |  |
+| [アンタに言ってんの！](https://open.spotify.com/track/3KaZDoUNLRzLgVIfJKTxrH) | [ぴーなた](https://open.spotify.com/artist/3zPzQnEfIunvuYDX0iUJju), [重音テト](https://open.spotify.com/artist/7Al85ZdCo2ZoQiBghDSj7o) | [アンタに言ってんの！](https://open.spotify.com/album/2I38UN7Ws4f19n1pu0jHDN) | 2:13 | 2026-04-16 | 2026-12-04 |
 | [アンチサイノウ](https://open.spotify.com/track/3KvJPexXqenDgcP6RKRPip) | [syudou](https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa) | [アンチサイノウ](https://open.spotify.com/album/2FSOUzN3hM7QtcjlbYKErN) | 3:18 | 2026-08-27 | 2026-09-18 |
 | [イイコと妖狐](https://open.spotify.com/track/2MGSgGtpyKTjr7tY0pefZ8) | [Kikuo](https://open.spotify.com/artist/5FhcqamaRFfpZb4VHV47fu) | [きくおミク7](https://open.spotify.com/album/6SBHOST42KWt5IiDsOkx94) | 3:53 | 2024-07-18 | 2025-02-28 |
 | [イオ](https://open.spotify.com/track/39VPDfAqvjOhiA4EmikYeD) | [Rokudenashi](https://open.spotify.com/artist/4kpQdAU7yPjqtiJsFcBTBb) | [イオ](https://open.spotify.com/album/4xNg6oWMihtDxAg6zttebV) | 3:03 | 2025-09-04 | 2025-10-24 |
@@ -1038,7 +1039,9 @@
 | [中央フリーウェイ](https://open.spotify.com/track/1w3BXhVl88xDJOcrNh5sQH) | [YOASOBI](https://open.spotify.com/artist/64tJ2EAv1R6UaZqc4iOCyj), [Yumi Matsutoya](https://open.spotify.com/artist/1LQQtqc1vQ1neUgZrjYlEU) | [ユーミン乾杯!!～松任谷由実50周年記念コラボベストアルバム～](https://open.spotify.com/album/6LNustkOXsrHo2bt4bHyxX) | 3:22 | 2023-12-19 | 2024-01-10 |
 | [九尾](https://open.spotify.com/track/7yzVGmzJ32IQliZSK9kyR4) | [9Lana](https://open.spotify.com/artist/6ZmaNdAeG1XOHj6SKoeNNZ) | [九尾](https://open.spotify.com/album/6vjcdwSEBpuy8b1UQzaKlX) | 4:02 | 2025-08-21 | 2025-09-12 |
 | [二十歳の恋](https://open.spotify.com/track/1EA40FX9aBaKIXwIp83WzL) | [Lamp](https://open.spotify.com/artist/0rFHElzeddB9ymDjgpBENX) | [ランプ幻想](https://open.spotify.com/album/7b55VfUk2Vpuqnac9NDREc) | 3:13 | 2023-08-31 | 2023-12-27 |
+| [人形たちのキャロル](https://open.spotify.com/track/6102Gu3mXFV6AxnqOJcVuU) | [Empty old City](https://open.spotify.com/artist/3RvUqTyR1WwQzNaGuBKnCY) | [Clockwork Journey](https://open.spotify.com/album/6V8TLEb8IGrGlIRt5xkd19) | 2:34 | 2026-12-04 |  |
 | [人生ゲーム](https://open.spotify.com/track/2vKQgdBc9UZ1LN7lUjeLZb) | [Soushi Sakiyama](https://open.spotify.com/artist/1IEretLePzJKj8R6KCEaBA), [Mega Shinnosuke](https://open.spotify.com/artist/72owWXEwmyfKq3ajrajPAN), [紫 今](https://open.spotify.com/artist/0iWST9kIo1KHBRQ5mYAqmY) | [人生ゲーム](https://open.spotify.com/album/2Epq2aPkp64buMO6gJRiKy) | 3:18 | 2025-08-21 | 2025-09-02 |
+| [今だけ](https://open.spotify.com/track/6AC8rsMeA0vDEJon4einCs) | [Iga Nana](https://open.spotify.com/artist/5QcVz3aLRolOwZCVc3IpCu) | [Hey](https://open.spotify.com/album/6OI9upSXMBk0pHg3jAzIEt) | 3:08 | 2026-12-04 |  |
 | [伝言](https://open.spotify.com/track/7uUVK6nOtPPazkG8OEtnZs) | [VK Blanka](https://open.spotify.com/artist/0PYPjvZaOa7bsCq26JOX8d) | [×L×C×A×](https://open.spotify.com/album/7EJIvSY1MzWygiuQn6o02a) | 2:50 | 2025-06-05 | 2025-06-13 |
 | [修羅](https://open.spotify.com/track/3ZDeWNiSmXUFr98iTQKf0p) | [ヨルシカ](https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik) | [修羅](https://open.spotify.com/album/19ZpB6am7neMPrehzujnrU) | 3:56 | 2025-08-07 | 2025-11-14 |
 | [偉生人](https://open.spotify.com/track/3g1Ca8PPhR4FBN6a66wkyq) | [Vaundy](https://open.spotify.com/artist/2IUl3m1H1EQ7QfNbNWvgru) | [偉生人](https://open.spotify.com/album/63x5RuS6pMjBokIF7E7qBw) | 3:28 | 2025-11-13 | 2025-11-28 |

@@ -4,7 +4,7 @@
 
 > Tous les hits latino du moment sont ici\. Photo : Ozuna x De La Rose
 
-539 songs - 1 day 3 hr 35 min
+541 songs - 1 day 3 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [Algún Día](https://open.spotify.com/track/0xbJN9Y4ujGOusoTznFWfo) | [De La Ghetto](https://open.spotify.com/artist/3EiLUeyEcA6fbRPSHkG5kb), [Yandel](https://open.spotify.com/artist/0eHQ9o50hj6ZDNBt6Ys1sD) | [Algún Día \(Clean\)](https://open.spotify.com/album/5Iemgmw16bn8jnQKNVQvhz) | 3:09 | 2026-10-01 |  |
 | [Aloh Aloh](https://open.spotify.com/track/6Gs0ljTHKNdr0uJrSLIkGd) | [Kapo](https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i) | [Aloh Aloh](https://open.spotify.com/album/6XyfVd5MfpUW0aWiXfQrky) | 2:16 | 2025-01-09 | 2025-04-04 |
 | [ALOHA](https://open.spotify.com/track/5WwBpc6NYJ4wN8IPDP6laT) | [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W) | [LVEU: VIVE LA TUYA...NO LA MIA](https://open.spotify.com/album/1ZVJTCW5rxpHKNgsNL91J2) | 2:54 | 2023-11-23 | 2024-01-26 |
+| [altafarra\_remix](https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla), [La Obsesion](https://open.spotify.com/artist/16xTQXyj7LORVb9kupiE1y) | [altafarra\_remix](https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX) | 2:38 | 2026-12-03 |  |
 | [Amanece](https://open.spotify.com/track/3fV4G0Ane0m5VEBu75OrOK) | [Anuel AA](https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66), [Haze](https://open.spotify.com/artist/77iZVjeYoYSl5P0K9mIiUE) | [Real Hasta La Muerte II](https://open.spotify.com/album/4Gqg391dMB9BA7pPW331Ag) | 3:10 | 2026-12-03 |  |
 | [Amanece \(DJ Katch Remix\)](https://open.spotify.com/track/7Hi3759R0rOVpcQOIqTbLk) | [DJ Katch](https://open.spotify.com/artist/1AAfkmCFRTSDg18GQ3itgl), [Haze](https://open.spotify.com/artist/77iZVjeYoYSl5P0K9mIiUE), [Anuel AA](https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66) | [Amanece \(DJ Katch Remix\)](https://open.spotify.com/album/27Pu03QbeVez3nNz3vl6tx) | 2:38 | 2026-02-05 | 2026-03-14 |
 | [AMARGURA](https://open.spotify.com/track/505v13epFXodT9fVAJ6h8k) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla) | [MAÑANA SERÁ BONITO](https://open.spotify.com/album/4kS7bSuU0Jm9LYMosFU2x5) | 2:50 | 2024-04-25 | 2024-09-07 |
@@ -89,6 +90,7 @@
 | [Caminando](https://open.spotify.com/track/6bLD9jRpTzHIStyj5lwDDr) | [Avril del Mar](https://open.spotify.com/artist/3YDAuYVDujpBFJWQF6P5DK) | [Caminando](https://open.spotify.com/album/370GLaM5Cg7vJV6X4wWRf4) | 2:45 | 2025-09-11 | 2025-11-07 |
 | [CANAIMA](https://open.spotify.com/track/5QsTUq4tWI0QiVAMNoKDFs) | [Big Soto](https://open.spotify.com/artist/2TQ4CGgxxCWHqa9yYIGDoU), [Danny Ocean](https://open.spotify.com/artist/5H1nN1SzW0qNeUEZvuXjAj) | [CANAIMA](https://open.spotify.com/album/0mwHC4EpVfJ1y2hY7PvfYX) | 2:31 | 2026-04-16 | 2026-05-01 |
 | [CANCIÓN PARA REGRESAR](https://open.spotify.com/track/5dyDJ04aqWFuguQd6uWYWG) | [Sebastian Yatra](https://open.spotify.com/artist/07YUOmWljBTXwIseAUd9TW), [Lucho RK](https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ), [Belinda](https://open.spotify.com/artist/5LeiVcEnsZcwc133TUhJNW), [Gente De Zona](https://open.spotify.com/artist/2cy1zPcrFcXAJTP0APWewL) | [CANCIÓN PARA REGRESAR](https://open.spotify.com/album/6ahlEbmAQ9NfewACpSbqG7) | 4:14 | 2025-09-25 | 2025-12-05 |
+| [CANDELA](https://open.spotify.com/track/3Ax3SHv0xfaaB2pcwDxiVD) | [YOVNGCHIMI](https://open.spotify.com/artist/4aSlfXDn9R60UlbZEboBUy), [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq) | [CANDELA](https://open.spotify.com/album/1ydx8dgUaHteMYSrQbZbvR) | 3:34 | 2026-12-03 |  |
 | [Cantalo](https://open.spotify.com/track/5C2rHupK7Y5GnPyKT6D9d7) | [Vincè la petite culotte](https://open.spotify.com/artist/5sDptaTI5qN5FNrbFqQDyd), [Juanmih](https://open.spotify.com/artist/1ONFKxaF62UuzaaMwzuzm9) | [Cantalo](https://open.spotify.com/album/7hrArRp8C2tX9Hew12P6LI) | 2:58 | 2026-04-16 | 2026-06-12 |
 | [CAPRICHOSA](https://open.spotify.com/track/4pWJP3xEbYqqRlW38GKIEx) | [David Marley](https://open.spotify.com/artist/09ryxLeU3mzmubZtcyDGdA), [Juan Magán](https://open.spotify.com/artist/1ackd5XprZEkH3McKbQD51) | [CAPRICHOSA](https://open.spotify.com/album/0QTKRTVd0SbCsr6y9tEr2c) | 2:45 | 2026-11-26 | 2026-12-03 |
 | [Caramel](https://open.spotify.com/track/0VkehLUYXLieeTgHTC3quR) | [Danny Ocean](https://open.spotify.com/artist/5H1nN1SzW0qNeUEZvuXjAj) | [Caramel](https://open.spotify.com/album/2zoELihgdzNwMCftYhosAI) | 2:14 | 2026-06-18 | 2026-07-31 |

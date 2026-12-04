@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcAPgsGLgd43.md) - [plain]
 
 > The pulse of Latin House 🌀 featuring Andruss & Juos
 
-[Spotify](https://open.spotify.com/user/spotify) - 123,645 likes - 100 songs - 4 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 123,651 likes - 100 songs - 4 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcAPgsGLgd43.md) - [plain]
 | 99 | [La Gata](https://open.spotify.com/track/4qZeDhG7rRoNysWzpoglkC) | [Antho Decks](https://open.spotify.com/artist/1nPH0F1TGQSBWHa76MKBie), [PolyRhythm](https://open.spotify.com/artist/22B7oQnW4uoL75IbCuyoLY) | [La Gata](https://open.spotify.com/album/3v9ML87T9upUOXhPNSMEF8) | 2:24 |
 | 100 | [Baila Le Digo](https://open.spotify.com/track/464um5m6FnOIXD9s7P64OH) | [Ky William](https://open.spotify.com/artist/2dIpuJtQApGRmGeUobllYq), [James Poole](https://open.spotify.com/artist/14jYWAqwskpQJI3Uzg8XdT) | [Baila Le Digo](https://open.spotify.com/album/4DmYftMx2At8OLlO7oxk0B) | 2:19 |
 
-Snapshot ID: `AAAAAMRyIKOJAERRqUJ6yUl3KNNyHJ16`
+Snapshot ID: `AAAAAKfjZHj87oUxaThBpLq0U/alvguZ`

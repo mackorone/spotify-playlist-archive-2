@@ -4,7 +4,7 @@
 
 > El campo suena fuerte\. Sumate a la fiesta\. Foto: Santhyago Rios
 
-239 songs - 13 hr 19 min
+240 songs - 13 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -64,6 +64,7 @@
 | [El Asadí](https://open.spotify.com/track/2W4fJ2fgjnBIXf6iEn6P98) | [Guido Iacopetti](https://open.spotify.com/artist/2tLYc3sQZexJX8Ml1bb1x5), [Santi Martínez](https://open.spotify.com/artist/7Kndv1ZWPq6yJ5UYGr5oZr), [Juan Barone](https://open.spotify.com/artist/5AK0cSxwejfNy5XNQnNImV), [Los Tabaleros](https://open.spotify.com/artist/6aGMO33ETXuACXj9KfoyQg) | [El Asadí](https://open.spotify.com/album/2yjwionybSCrEYzvLjIp6V) | 3:19 | 2026-05-18 | 2026-07-21 |
 | [El Bailongo en Lo del Rengo](https://open.spotify.com/track/4JbQUJ6o0M80Q3GgvL87is) | [Sele Vera Y Los Pampas](https://open.spotify.com/artist/4HV6BIPvbEwBgQT3y7yGOM) | [Grandes Éxitos](https://open.spotify.com/album/1dRVRm0ZCt2OVx1Tg805HU) | 1:53 | 2024-10-14 | 2025-09-11 |
 | [El Buen Amor](https://open.spotify.com/track/2CIKfgKkXhzkBwLhKGvstL) | [Andrés Clerc](https://open.spotify.com/artist/1OR1n8BM2O2WcV33F9M6hf), [Piti Fernández](https://open.spotify.com/artist/4PJtMqmJX54aKaztYQfFYb) | [El Buen Amor](https://open.spotify.com/album/2s5IEssk2imk49CDHNRFdA) | 3:14 | 2022-07-01 | 2024-09-27 |
+| [El Costeño](https://open.spotify.com/track/6S0tL0SLrFAhupfnZZ5Q89) | [Piko Frank](https://open.spotify.com/artist/3mI58DYVnkz2fYOtmogyOi) | [El Costeño](https://open.spotify.com/album/5sFMgyQD9C1XTlQD6gAyIS) | 3:06 | 2026-12-04 |  |
 | [El Coya Dance](https://open.spotify.com/track/7oOFKgqS3oKmiBzMf5ODDq) | [La Cantada](https://open.spotify.com/artist/43JZjapoSHGJCjXhPdKRZb) | [Carnavalito](https://open.spotify.com/album/4fTZtP2wJgcdvLlyKFofoH) | 2:35 | 2021-12-31 | 2022-04-29 |
 | [El Dolor de Nuestras Vidas](https://open.spotify.com/track/0CFeT8jqA0D369nfsn2dUp) | [Los Manseros Santiagueños](https://open.spotify.com/artist/0IAWTLWnUIzKVQDTGoYJk2) | [Los 20 Años de Los Manseros Santiagueños](https://open.spotify.com/album/175Pk8soXmGSZPy2R6Ic3n) | 2:50 | 2026-07-20 |  |
 | [El Mismo Aire](https://open.spotify.com/track/6AAjuNnSGoXZZEZg5s17dv) | [Sele Vera y Pampas de Bariloche](https://open.spotify.com/artist/4HV6BIPvbEwBgQT3y7yGOM) | [Grandes Éxitos](https://open.spotify.com/album/1dRVRm0ZCt2OVx1Tg805HU) | 2:47 | 2022-02-25 | 2024-08-17 |

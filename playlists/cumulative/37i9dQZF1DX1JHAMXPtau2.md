@@ -4,7 +4,7 @@
 
 > Soft and cozy piano versions of all your favourite Christmas songs.
 
-60 songs - 2 hr 42 min
+62 songs - 2 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -65,6 +65,8 @@
 | [We Three Kings](https://open.spotify.com/track/7FXyGY7enbvRokLa4F3l93) | [Valentine Summers](https://open.spotify.com/artist/20rl2utHmZk0IPSLeyB7Fs) | [We Three Kings](https://open.spotify.com/album/1TSXtdyo5u58eIPx7hqDNa) | 2:28 | 2023-11-17 | 2025-09-05 |
 | [What Are You Doing New Year's Eve?](https://open.spotify.com/track/5fcwexbxECTYiCUvrBig0V) | [Ray Love](https://open.spotify.com/artist/3obhUFv6yw5E2dFE8d8LXy) | [What Are You Doing New Year's Eve?](https://open.spotify.com/album/5GMPCJizVO43fjyoj6to1V) | 2:25 | 2023-11-17 | 2025-09-05 |
 | [What Child Is This](https://open.spotify.com/track/04n38Hts6yUNPMW75kweVu) | [Ryan Marvel](https://open.spotify.com/artist/1QRBlM1kbpn7HsF42YKSY2) | [Winter II](https://open.spotify.com/album/1ikrIy4vNGnTWENBzXIdq9) | 2:48 | 2023-11-17 | 2025-10-18 |
+| [When You Wish Upon a Star](https://open.spotify.com/track/4sR64XKu8JCqIW2ecl6qMe) | [East Unit](https://open.spotify.com/artist/21XiJ0fv9Z5YyourXQlndy) | [Christmas in Blue](https://open.spotify.com/album/5znOapKXZZQvY5vwIXKjKw) | 2:52 | 2026-12-04 |  |
+| [White Christmas](https://open.spotify.com/track/2NoCS1RUsHGnf2eqhfQdFi) | [Jeroen Granneman](https://open.spotify.com/artist/1R0UpoenE1gqapaTNm9d0f) | [This Time of Year](https://open.spotify.com/album/6yqggFiP0bNnqd8iHz4cvr) | 1:53 | 2026-12-04 |  |
 | [White Christmas](https://open.spotify.com/track/7ptmRcVXsT3cQtCkKRLyho) | [Manfred Flynn](https://open.spotify.com/artist/1zGhQhooGB9J162ncgrR68) | [Merry Jazzmas!](https://open.spotify.com/album/3VycMqU4q8PbpBMVUiGV4i) | 2:18 | 2023-11-17 | 2026-05-20 |
 | [Winter Wonderland](https://open.spotify.com/track/6B0B31rzHq9nESGo2FOA2o) | [Zale Foster](https://open.spotify.com/artist/27JTZNNeGNDXRnzNH8w4On) | [Winter Wonderland](https://open.spotify.com/album/2BFqWPVHQTRDZBNLQVtSFF) | 2:10 | 2024-12-05 | 2026-11-07 |
 | [Wonderful Christmastime \- Cover](https://open.spotify.com/track/0G6XzAzphUDLsdmm89LgAk) | [Henri La Mer](https://open.spotify.com/artist/4pkV0vxYX43iSVbrQaFSO9) | [Wonderful Christmastime \(Cover\)](https://open.spotify.com/album/3BhemyGbhENo7QQwk6Mf8A) | 2:34 | 2024-12-12 | 2026-11-07 |

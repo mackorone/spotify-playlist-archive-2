@@ -4,7 +4,7 @@
 
 > Obama&\#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list\. \(2026, 2024 &amp; 2023 + bonus tracks\) Enjoy!
 
-6,769 songs - 15 day 18 hr 48 min
+6,772 songs - 15 day 19 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -867,6 +867,7 @@
 | [Butterflies](https://open.spotify.com/track/5Spi3ItLXLpNecjYEvhgSa) | [Ivana June](https://open.spotify.com/artist/0uKpC8kiMcqAxihriuu7cP) | [Butterflies](https://open.spotify.com/album/4Rs3BlRbT9tZYQnQkdQqAB) | 3:41 | 2025-07-11 | 2025-12-19 |
 | [Butterflies](https://open.spotify.com/track/1FK2WHTDg3SSOCLLEFTiAR) | [Osamu Fukuzawa](https://open.spotify.com/artist/7FumP227z8vPxFVjYWe80F), [IYAMAH](https://open.spotify.com/artist/3kf01riKEcjHq6eiATvWT1), [edbl](https://open.spotify.com/artist/7ncd26zzbpqgZRroBKmReO) | [Butterflies](https://open.spotify.com/album/09IZ5M2fQkTdyDsQzZDJWs) | 2:03 | 2026-08-26 | 2026-09-26 |
 | [BUTTERFLY](https://open.spotify.com/track/4tfyKCyAtK8bqfJtuhfGT9) | [Kendall Raesunnie](https://open.spotify.com/artist/72j13eu61qmDGfchFMiqF3) | [BUTTERFLY](https://open.spotify.com/album/6HEt8niox5G4PYTK1JtfVW) | 3:06 | 2022-10-07 | 2022-10-30 |
+| [butthurt](https://open.spotify.com/track/6wSP3uJpTmKDm0gqxL104Y) | [Ava Valianti](https://open.spotify.com/artist/3JhUfOmvrN5q0tDArJbQyT) | [butthurt](https://open.spotify.com/album/5dM3SC93QTm6BXzMyZ6smN) | 3:02 | 2026-12-04 |  |
 | [Buy Yourself a Dream](https://open.spotify.com/track/5lmkwCsjIAqlgbPn8RJ3aG) | [Monotronic](https://open.spotify.com/artist/6yRrkpttMRDY8KiZG193SU) | [Buy Yourself a Dream](https://open.spotify.com/album/4VTvz0ONIdFCdnYpw81SVk) | 4:08 | 2020-09-26 | 2025-05-16 |
 | [Buzz](https://open.spotify.com/track/2WxBFKwKRrzDbFJDBHPKN0) | [Julian Sometimes](https://open.spotify.com/artist/4tvbiasinxdLvPn8b9pSxG) | [Buzz](https://open.spotify.com/album/6SHB76lvBhA6attp61LsC3) | 2:20 | 2025-05-23 | 2025-06-08 |
 | [Buzzcut](https://open.spotify.com/track/7IWPJElIZaHh7eyvg6D46d) | [Estella Dawn](https://open.spotify.com/artist/00SIMc8XBD6NezPkMpkMcL) | [Buzzcut](https://open.spotify.com/album/4Ku9F96AbFCtQBVYzVvB9z) | 3:16 | 2022-03-25 | 2022-04-23 |
@@ -1212,6 +1213,7 @@
 | [Confiesale](https://open.spotify.com/track/3sJkuExSQtBF7e0wk2Os9B) | [L'Amor](https://open.spotify.com/artist/1PXnUCGUsRLrfO78C4J6s9) | [Confiesale](https://open.spotify.com/album/7f2ebsAGY7jE168od50cHu) | 4:05 | 2024-11-25 | 2024-12-08 |
 | [Confirmation](https://open.spotify.com/track/2Sym6hOXUGlWUSR43cJkj3) | [Yung Bleu](https://open.spotify.com/artist/3KNIG74xSTc3dj0TRy7pGX) | [Confirmation](https://open.spotify.com/album/5U4deWruWEu8HcWXc1E7eY) | 3:12 | 2023-12-29 | 2024-01-06 |
 | [Confía](https://open.spotify.com/track/2wn8ysepi1ENxTUDIJZnP3) | [Reyna Judí](https://open.spotify.com/artist/6KG9dU6v690H2sz4lTqXss) | [Confía](https://open.spotify.com/album/2fh8UsIYfAqQV9kDxynfc6) | 2:35 | 2022-02-20 | 2022-03-09 |
+| [Conga de San Benito](https://open.spotify.com/track/677h33bKyk87uwZArWmfmT) | [Que Siempre Sí](https://open.spotify.com/artist/27NRDUYpzoULIOr1hvzvz4) | [Que Siempre Sí](https://open.spotify.com/album/4CEI7IwZCwE9thJKaeXuIc) | 6:03 | 2026-12-04 |  |
 | [Conjuring](https://open.spotify.com/track/3iQQOVczbOsYyj078B5Ksd) | [Jeremy Toback](https://open.spotify.com/artist/1aH1XTozXuGinGzdNWzyrt) | [Conjuring](https://open.spotify.com/album/5nuVWiQeTqVEcaBiCNs3gh) | 5:35 | 2022-12-23 | 2023-01-14 |
 | [Connection](https://open.spotify.com/track/7oEkUm79Yr7LXpda0pzpv9) | [Antrix](https://open.spotify.com/artist/79zdbhO5VPbya23Nkj7Apr), [Lava Hong](https://open.spotify.com/artist/6yDrbCYEt6ICpuW4Uc9YZu) | [Connection](https://open.spotify.com/album/2KE7QtUidu4m91bbkxWTmf) | 2:52 | 2026-10-06 | 2026-11-06 |
 | [Connections](https://open.spotify.com/track/38UZvbn2LGCF7ZjVsR5l4s) | [Droo's Peace Crush](https://open.spotify.com/artist/3QPEx65Ji9k03ZCwPbmYED) | ['79 Playlist](https://open.spotify.com/album/03MvJvmxaiESXRyq5TG1oz) | 3:54 | 2021-06-25 | 2021-07-11 |
@@ -4724,6 +4726,7 @@
 | [Reach Out \(feat\. A Certain Energy\)](https://open.spotify.com/track/6OWMSm6x7da2aIlOWID5Yu) | [Stormin' Norman](https://open.spotify.com/artist/4UapLj1YVATnTBcTUGGOBp), [A Certain Energy](https://open.spotify.com/artist/5dI3gtbZH1SawdYOevXLHw) | [Reach Out \(feat\. A Certain Energy\)](https://open.spotify.com/album/7xv8wfRsDL6lWIpiOf8C6y) | 3:22 | 2022-10-21 | 2022-11-12 |
 | [Reach Out I'll Be There](https://open.spotify.com/track/6Pkj4nv5K53i64cLVgkVyY) | [Four Tops](https://open.spotify.com/artist/7fIvjotigTGWqjIz6EP1i4) | [Reach Out](https://open.spotify.com/album/4Jw0RycAqlXeAoymbc0CYp) | 2:58 | 2023-07-20 |  |
 | [Reaching](https://open.spotify.com/track/3OYkaKbx3bLP1Rt91SylaS) | [KT Laine](https://open.spotify.com/artist/45bWAmOWm6pQPdV3yH9s13) | [Knock Knee](https://open.spotify.com/album/7Mn60NcnLfnAxZfVpQBjNX) | 4:08 | 2022-12-04 | 2023-01-03 |
+| [Read the Room](https://open.spotify.com/track/1CUFMeAEFnR5OliMzjDHeK) | [Lynndigo](https://open.spotify.com/artist/1AFlJFCgGkFiqjZBtRuZvY) | [Uproot Me](https://open.spotify.com/album/0vOy5Q8EAeuHkW7hNziudf) | 4:54 | 2026-12-04 |  |
 | [ready](https://open.spotify.com/track/7plr9T97YP3VjW1fWPehmt) | [Kaitlyn Eve](https://open.spotify.com/artist/0qcGXk8Uqd1r9pECKA32Y2) | [ready](https://open.spotify.com/album/5tuO0U8N9tmMLnDxQBkzB0) | 3:43 | 2026-06-01 | 2026-06-13 |
 | [Ready](https://open.spotify.com/track/4GcfHmZTTUNB72ALAKoQFu) | [Teddy Grossman](https://open.spotify.com/artist/3E0jeQoIrqwpjGuhSIe7H0) | [Ready](https://open.spotify.com/album/6GDTlhYBPBsFWAk847WzMf) | 3:48 | 2021-11-19 | 2021-12-08 |
 | [Ready to Race](https://open.spotify.com/track/4nkjd0LUHZrlSolirX1Z7t) | [boyoutwest](https://open.spotify.com/artist/4S930dcGBA7jhMK0xv8IAg), [MartnWrld](https://open.spotify.com/artist/1ktpCdrQnsmfVg4WAToP2T) | [Ready to Race](https://open.spotify.com/album/1HQRl8XhlWJSrLeakAgiY1) | 2:24 | 2024-12-27 | 2025-01-08 |

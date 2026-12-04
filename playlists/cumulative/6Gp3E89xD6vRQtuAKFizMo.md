@@ -4,7 +4,7 @@
 
 > Brand new music from Steve Aoki’s Dim Mak Records, updated every week!
 
-593 songs - 1 day 4 hr 16 min
+595 songs - 1 day 4 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -124,6 +124,7 @@
 | [D House](https://open.spotify.com/track/6TKtoZBT8PGOgIP3e30hDN) | [DISTO](https://open.spotify.com/artist/1uodYnEBYYgZsExzoMeiGl) | [D House](https://open.spotify.com/album/7nIEkc3bIt0DIzUqQB3koJ) | 3:16 | 2022-12-06 | 2023-12-14 |
 | [Da Homies](https://open.spotify.com/track/47xNlfeg2FAIENeBC79kye) | [Steve Aoki](https://open.spotify.com/artist/77AiFEVeAVj2ORpC85QVJs), [MT11](https://open.spotify.com/artist/1dupVc2k1FzwKcGNPX08ks) | [Da Homies](https://open.spotify.com/album/3NJWsGiRPEyCOLKq1jB5Ac) | 3:35 | 2022-05-06 | 2023-04-09 |
 | [Dale Loca](https://open.spotify.com/track/2gadKaKUi5ZGtzawTUfLwr) | [Chemical Surf](https://open.spotify.com/artist/7LgAW1ZiEd8f3HtCMGFaGx), [Anna Marchesini](https://open.spotify.com/artist/5pgt3A5TmZz94jyIbUPbtD) | [Dale Loca](https://open.spotify.com/album/2lawLhKlGRsqvS4ETYdPqW) | 2:18 | 2022-10-28 | 2023-12-14 |
+| [Dance](https://open.spotify.com/track/20eljoeP56DIFrOfpV3N40) | [Ghost Jr](https://open.spotify.com/artist/4eFVDYhMMfEXPMJEPMooeQ) | [Dance](https://open.spotify.com/album/6QgAGmD51wQ0vAP6zC5w2r) | 2:28 | 2026-12-04 |  |
 | [Dance](https://open.spotify.com/track/3wlooR2v0HO309z0maRmO3) | [Lil Jon](https://open.spotify.com/artist/7sfl4Xt5KmfyDs2T3SVSMK), [GHASTLY](https://open.spotify.com/artist/2Sa4c9qKaI7ILJs8D6gUCh) | [Dance](https://open.spotify.com/album/31JMEsEl6SsAArvR0WLwQ3) | 3:07 | 2022-05-06 | 2023-04-09 |
 | [Dance With Me](https://open.spotify.com/track/3PKXTGsIpCDoBdUvb1FV2b) | [Sandro Silva](https://open.spotify.com/artist/53UXMZxwzQyV4j7tZaVF58), [Angger Dimas](https://open.spotify.com/artist/5tuOpj3ofDA06hxQjvjdGZ) | [Dance With Me](https://open.spotify.com/album/4EmOb8yIboAzx3XZp9gbTb) | 2:48 | 2023-05-26 | 2025-04-27 |
 | [Dark Side](https://open.spotify.com/track/5iDws8ebHXlm1Nh7vUjJ9i) | [Saint Punk](https://open.spotify.com/artist/0oad1RRAiN1UpaOWbIB0EW), [MASTERIA](https://open.spotify.com/artist/1cI5bP7j48xbopq0T3PRZO) | [Dark Side](https://open.spotify.com/album/2wsfXvFZaPK9bYpxVmv6ya) | 2:37 | 2022-12-09 | 2023-04-09 |
@@ -385,6 +386,7 @@
 | [Next Track](https://open.spotify.com/track/1q6EXjWwI7PSqG2QOZXRev) | [Otira](https://open.spotify.com/artist/0rEj1VGJGJIxCn3H9B3kWb) | [Next Track](https://open.spotify.com/album/5QG60uPzCpuXdxvHZWHzks) | 2:45 | 2022-05-06 | 2022-08-20 |
 | [Night Spot \(feat\. B Che\)](https://open.spotify.com/track/5n6ETg2Eeov0az6DLDPYfN) | [R3LL](https://open.spotify.com/artist/1oIdLFKLJx0NicqeiEvBj5), [B Che](https://open.spotify.com/artist/0vnNVC4zb0oOJotPEU7gFN) | [Night Spot \(feat\. B Che\)](https://open.spotify.com/album/0piJif1CsqBq86iQiCxsFJ) | 3:00 | 2022-11-18 | 2023-03-03 |
 | [Nightcap](https://open.spotify.com/track/5rh7fPHVG6Te556mfPeRUp) | [Cheyenne Giles](https://open.spotify.com/artist/2FoyDZAnGzikijRdXrocmj) | [Nightcap](https://open.spotify.com/album/6V5qLt3QspYLRe9Nz8dZ1K) | 2:38 | 2024-09-13 | 2025-04-27 |
+| [Nightwave](https://open.spotify.com/track/114YBAZZJMDNNX1b7YAzsv) | [Borgeous](https://open.spotify.com/artist/4uiMn2g0pgTrhN096QJhbp), [IAN VII](https://open.spotify.com/artist/50PiwMEg93MS8LN2mAyBK4) | [Nightwave](https://open.spotify.com/album/1ksNst594fhjov6Ux0yGbx) | 2:49 | 2026-12-04 |  |
 | [NNTS](https://open.spotify.com/track/4sOHlTI0wJCjwlZaZHOdoG) | [Ookay](https://open.spotify.com/artist/1HQGhla3VNj1dBmKTtVT2t) | [NNTS](https://open.spotify.com/album/6IiM3S96ZnWUPAXx9ue2KT) | 2:29 | 2024-05-24 | 2025-04-27 |
 | [No Beef \- R3HAB Remix](https://open.spotify.com/track/7JlyO7PxFXc1rV4NJQceHa) | [Afrojack](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Steve Aoki](https://open.spotify.com/artist/77AiFEVeAVj2ORpC85QVJs), [Miss Palmer](https://open.spotify.com/artist/2Vd2ZmSFVZ9LEwHeJ8vf7U), [R3HAB](https://open.spotify.com/artist/6cEuCEZu7PAE9ZSzLLc2oQ) | [No Beef \(REMIXES pt\. 2\)](https://open.spotify.com/album/34vw1mPnsLj6ref9RueohR) | 2:48 | 2022-05-06 | 2022-08-03 |
 | [No Beef \- Steve Aoki's 11 Years Later Remix](https://open.spotify.com/track/03PNqjZycgvVlRqSXEhM57) | [Afrojack](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz), [Steve Aoki](https://open.spotify.com/artist/77AiFEVeAVj2ORpC85QVJs), [Miss Palmer](https://open.spotify.com/artist/2Vd2ZmSFVZ9LEwHeJ8vf7U) | [No Beef \(REMIXES pt\. 1\)](https://open.spotify.com/album/2uOdq6lHvgGZWcKxUmn5ya) | 3:23 | 2022-05-06 | 2022-09-20 |

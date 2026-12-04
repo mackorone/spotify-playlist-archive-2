@@ -5239,6 +5239,28 @@
     },
     {
       "album": {
+        "name": "Kisses In The Night",
+        "url": "https://open.spotify.com/album/1RxBVzB4hzJ1QKTEGezK8n"
+      },
+      "artists": [
+        {
+          "name": "Nathan Mitchell",
+          "url": "https://open.spotify.com/artist/3MFEZHs5sogmFDMISdJ5BX"
+        },
+        {
+          "name": "Saxl Rose",
+          "url": "https://open.spotify.com/artist/28VuUrhLvudCiA9zYn0FMq"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230768,
+      "name": "Kisses In The Night",
+      "url": "https://open.spotify.com/track/2xiDm6JMRIxdEnfLIU4O3r"
+    },
+    {
+      "album": {
         "name": "Knock Out",
         "url": "https://open.spotify.com/album/6byxMiZfKh37vdUBMPfGuB"
       },
@@ -7176,7 +7198,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 216954,
       "name": "October Nights",
       "url": "https://open.spotify.com/track/33iFfeY7WZ37MVgvaOwp97"

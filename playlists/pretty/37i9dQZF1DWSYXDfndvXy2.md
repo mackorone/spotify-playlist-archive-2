@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSYXDfndvXy2.md) - [plain]
 
 > Meticulously selected by Spotify music experts\. Cover: Kelela
 
-[Spotify](https://open.spotify.com/user/spotify) - 18,050 likes - 100 songs - 5 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 18,309 likes - 100 songs - 5 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

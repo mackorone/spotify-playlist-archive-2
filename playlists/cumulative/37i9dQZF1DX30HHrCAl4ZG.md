@@ -2,9 +2,9 @@
 
 ### [Today's Indie Rock](https://open.spotify.com/playlist/37i9dQZF1DX30HHrCAl4ZG)
 
-> Explore all things indie rock right now\. Featuring music from Pinegrove
+> Explore all things indie rock right now\. Featuring music from Julien Baker
 
-2,287 songs - 5 day 9 hr 44 min
+2,291 songs - 5 day 10 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1405,6 +1405,7 @@
 | [My Name on a T\-Shirt](https://open.spotify.com/track/4CSI3i12ju7A4RfW3DhD0I) | [Odie Leigh](https://open.spotify.com/artist/7AgbNZPRrvTpWjVbbPoUmU) | [My Name on a T\-Shirt](https://open.spotify.com/album/5M01zE7XhWA9PWSSvfi67Y) | 4:03 | 2024-06-07 | 2024-08-24 |
 | [My Peace](https://open.spotify.com/track/4ftPxD0WFVI6VoySxh05Gd) | [Voxtrot](https://open.spotify.com/artist/7b697TI9p2abLzSo3eJTKW) | [My Peace](https://open.spotify.com/album/4MdYusrGiv5mLQ6ERXrPdv) | 3:13 | 2024-02-16 | 2024-04-19 |
 | [My Very Best](https://open.spotify.com/track/5mKhfuj8pEPFDUwnStFHKN) | [The Academic](https://open.spotify.com/artist/3VLf4DlBTN2ZRwygS3TNti) | [My Very Best](https://open.spotify.com/album/7Iwsrk4q7oW0kYXWXwOpK6) | 3:17 | 2023-01-20 | 2023-04-01 |
+| [My Way Or The Highway](https://open.spotify.com/track/44kaVfH682pZGMJau7RMnu) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE), [Samba Jean\-Baptiste](https://open.spotify.com/artist/7nfBxjb99prCqaT3wk87u5), [Izzy Goldbow](https://open.spotify.com/artist/1hdpTtLAyASD4EhAumECbj) | [Babylon](https://open.spotify.com/album/4L3rNOGiNwXAVy7q1drV8s) | 2:56 | 2026-12-04 |  |
 | [My Year \(This Is Going To Be\)](https://open.spotify.com/track/0kg6oQH6oFlw3qJTzSU4mE) | [12 RODS](https://open.spotify.com/artist/4aPT61obombRBkg2Fx69i2) | [My Year \(This Is Going To Be\)](https://open.spotify.com/album/0KzhJE2glINzrNpfRoXjcY) | 3:03 | 2023-04-21 | 2023-05-01 |
 | [My Year \(This Is Going To Be\)](https://open.spotify.com/track/7InbD5D74EaymYMIwzs4LL) | [12 RODS](https://open.spotify.com/artist/4aPT61obombRBkg2Fx69i2) | [My Year \(This Is Going To Be\)](https://open.spotify.com/album/3DnuVIeelvxu2wm0wei74W) | 3:03 | 2023-04-21 | 2023-06-10 |
 | [Mythologize Me](https://open.spotify.com/track/1VnUj5C0dmpUGRGkHZ8yWr) | [Eliza McLamb](https://open.spotify.com/artist/5jy9tglmQRLmTmcqz2qyUa) | [Mythologize Me](https://open.spotify.com/album/192kvfi5SsLfpgmwIZ5Iab) | 2:53 | 2023-08-11 | 2023-12-02 |
@@ -1835,6 +1836,7 @@
 | [sos](https://open.spotify.com/track/1yIXLkLDBKV70WvEUOCR7u) | [re6ce](https://open.spotify.com/artist/4ULUpM5hJYKWhWdIViYrGK) | [sos](https://open.spotify.com/album/5GbZEpMjNPvk9ctHaAXevK) | 2:29 | 2022-12-09 | 2023-01-16 |
 | [Soul\-net](https://open.spotify.com/track/084PPi63VMViMv7qrp2Ipz) | [DIIV](https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd) | [Soul\-net](https://open.spotify.com/album/00kD3E9hxwyMrzHq5EjCiQ) | 4:24 | 2024-03-08 | 2024-03-30 |
 | [Sour Patch](https://open.spotify.com/track/4I0XnxrpkwD7CvJuUm9DgB) | [Ruby Waters](https://open.spotify.com/artist/5ybU1P0ufoGH5CMclUKebd) | [Sour Patch](https://open.spotify.com/album/6CLdVHeb9EBQU0pnHdcyMO) | 3:21 | 2024-05-03 | 2024-07-27 |
+| [South On 35](https://open.spotify.com/track/6is9aaGhntwg9dJFADbojE) | [Waxahatchee](https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF), [Kevin Morby](https://open.spotify.com/artist/6fxk3UXHTFYET8qCT9WlBF) | [South On 35](https://open.spotify.com/album/2wjzxKuov0Pp86kcaka23l) | 3:39 | 2026-12-04 |  |
 | [Southern Life \(What It Must Be Like\)](https://open.spotify.com/track/4TxNMcYUWERQEiIKiCjEGY) | [Sharon Van Etten](https://open.spotify.com/artist/2wJ4vsxWd7df7dRU4KcoDe) | [Southern Life \(What It Must Be Like\)](https://open.spotify.com/album/3MNnWYFEBWSo8bfbCwtkd7) | 3:48 | 2024-12-06 | 2025-02-01 |
 | [space girl](https://open.spotify.com/track/7FjIYiD53wxlQmzTT6Wdpf) | [Frances Forever](https://open.spotify.com/artist/5uuqghaOBgtv92jDyDveQl) | [space girl](https://open.spotify.com/album/2kTyJsKMpVKd3dv87ePucD) | 3:51 | 2021-06-07 | 2022-06-11 |
 | [Space Invader](https://open.spotify.com/track/7eP181rqgdCB0q9HD4BzMK) | [The National](https://open.spotify.com/artist/2cCUtGK9sDU2EoElnk0GNB) | [Space Invader](https://open.spotify.com/album/3NYiaVQ8wD0rx56fMcAaFG) | 6:58 | 2023-08-18 | 2023-10-14 |
@@ -1980,6 +1982,7 @@
 | [The Fountain](https://open.spotify.com/track/0HnLhPc4Vdg2HS1p6fJblv) | [DIIV](https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd) | [The Fountain](https://open.spotify.com/album/5c0apRbvlzHy0JCWSk7x6E) | 3:25 | 2026-08-07 |  |
 | [The Freedom to Fuck Off](https://open.spotify.com/track/2DTRZKLOfm8BQOdNljrF7K) | [Petey](https://open.spotify.com/artist/4TeKBLCqmYXzvcgYX4t4YA) | [The Freedom to Fuck Off](https://open.spotify.com/album/2vym6dm3afTUtwAj48681k) | 4:02 | 2023-09-01 | 2024-01-06 |
 | [The Fringe](https://open.spotify.com/track/0wgK70WRbb00WoWaiGzAMR) | [Cheekface](https://open.spotify.com/artist/32kCEAvtuFzIZA15zrhQDW) | [It's Sorted](https://open.spotify.com/album/3wccolEvxrZatyfmcvfrgH) | 2:36 | 2024-01-26 | 2024-03-30 |
+| [The Grafton](https://open.spotify.com/track/2flq4J0IXitadTtv3OaGEn) | [Nat & Alex Wolff](https://open.spotify.com/artist/32fNbCzrzfsTbMHjznvm4S) | [The Grafton](https://open.spotify.com/album/6szGSB24XEl62uM1GqMCsq) | 3:31 | 2026-12-04 |  |
 | [The Hardest Thing](https://open.spotify.com/track/5ScaryMl0YslsJnBAb9CpD) | [Julia Jacklin](https://open.spotify.com/artist/12fRkVfO2fUsz1QHgDAG3g) | [The Hardest Thing](https://open.spotify.com/album/7LOVR9BqnzBE3fXoeq9XUi) | 3:21 | 2026-08-28 | 2026-09-26 |
 | [The Hole](https://open.spotify.com/track/1f2ef3Upp7f4On9KIoFoZZ) | [Sir Chloe](https://open.spotify.com/artist/6rniTPs9zN26kYnkPdFl1U) | [The Hole](https://open.spotify.com/album/4CT5At8cCKUiwtOWuTVKke) | 3:17 | 2025-06-27 | 2026-02-21 |
 | [The Idiot](https://open.spotify.com/track/529MfUPtJQHCSCvjD0IOKY) | [Horse Jumper of Love](https://open.spotify.com/artist/6U1lmwvy3I9dIYu9RalJi6) | [The Idiot / The Car Knows the Way](https://open.spotify.com/album/5AzJqaHvFTri1i439I5k2t) | 2:42 | 2025-03-28 | 2025-05-31 |
@@ -2130,6 +2133,7 @@
 | [Used To Surf](https://open.spotify.com/track/7CPhsiq8jRBePhgCWLcW5S) | [Husbands](https://open.spotify.com/artist/2FUIaEhxMNdiBpO8ykabdP) | [Used To Surf](https://open.spotify.com/album/4RqKJoagzQi2jOvYl3S0FA) | 3:09 | 2023-08-11 | 2023-09-09 |
 | [Utah](https://open.spotify.com/track/3HEBe9g9vNZ6AaAnRtsjvh) | [Kid Smoko](https://open.spotify.com/artist/16zg8eKBf9uqn7jLrCpo8I) | [Utah](https://open.spotify.com/album/3hWfrYNExzE25TccvjpHEC) | 2:49 | 2023-01-06 | 2023-03-18 |
 | [Utopian](https://open.spotify.com/track/6Y73gYOJzsXMxp5JVmYRCk) | [Liza Anne](https://open.spotify.com/artist/426VSUSxx9puUYFgp7l7EQ) | [Utopian](https://open.spotify.com/album/4EcdsdsmbPSKTaIWZLmF6t) | 3:44 | 2023-11-03 | 2024-01-13 |
+| [Utopian Impulse](https://open.spotify.com/track/2a1Y2muT8OvS4xFxhDiS39) | [Hurray For The Riff Raff](https://open.spotify.com/artist/2xLEV2jDreAOcpJXFNoXyt) | [Utopian Impulse](https://open.spotify.com/album/3GXR7iUdLOFsJWPT7ZQq1m) | 5:38 | 2026-12-04 |  |
 | [Uzumaki](https://open.spotify.com/track/0zLNFeLkfUi9Ei4ysZfPXP) | [Softcult](https://open.spotify.com/artist/13pYXGtaLO9d06VrXX4Aw0) | [Year Of The Snake](https://open.spotify.com/album/0zWHPn6Hlv1JSLMnarvVLE) | 3:31 | 2022-02-11 | 2022-04-15 |
 | [V.I.S.](https://open.spotify.com/track/2EUp86hKB1fsdr3Mf5y2dN) | [Portugal\. The Man](https://open.spotify.com/artist/4kI8Ie27vjvonwaB2ePh8T) | [V.I.S.](https://open.spotify.com/album/3QJDKsdfBMlx3LI6GNgMdd) | 3:45 | 2025-04-25 | 2025-09-13 |
 | [Valentine](https://open.spotify.com/track/21brT2CZwKz8VPCf0nFxiP) | [Snail Mail](https://open.spotify.com/artist/4QkSD9TRUnMtI8Fq1jXJJe) | [Valentine](https://open.spotify.com/album/4gYRifAy47Kiw1k152e6hv) | 3:16 | 2021-09-17 | 2022-04-08 |

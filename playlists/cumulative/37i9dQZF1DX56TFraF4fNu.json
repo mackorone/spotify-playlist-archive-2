@@ -1610,7 +1610,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 162333,
       "name": "Dame Dos",
       "url": "https://open.spotify.com/track/5qkrw8JxAZquZG2BDAp60z"
@@ -3682,7 +3682,7 @@
       ],
       "date_added": "2024-03-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 307546,
       "name": "No Me Conoce - Remix",
       "url": "https://open.spotify.com/track/7rknFhrVDyxzTJkPSf7LoW"
@@ -5184,6 +5184,24 @@
       "duration_ms": 157714,
       "name": "Sola En Mi Cuarto",
       "url": "https://open.spotify.com/track/1YBfRGZfJKVZnau5zWgGCt"
+    },
+    {
+      "album": {
+        "name": "SOLO QUIERO TUS BESOS",
+        "url": "https://open.spotify.com/album/5a8dcV1nmTI3g3TlD2dxBM"
+      },
+      "artists": [
+        {
+          "name": "Irepelusa",
+          "url": "https://open.spotify.com/artist/3KaNWDYObY73SDpcZBRzuw"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186706,
+      "name": "SOLO QUIERO TUS BESOS",
+      "url": "https://open.spotify.com/track/5cpDHKlrXTG4ROfR985X7H"
     },
     {
       "album": {

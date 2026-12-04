@@ -2,9 +2,9 @@
 
 ### [Hot Country](https://open.spotify.com/playlist/37i9dQZF1DX1lVhptIYRda)
 
-> Today's top country hits\. Cover: Cody Johnson
+> Today's top country hits\. Cover: Lainey Wilson
 
-1,053 songs - 2 day 9 hr 3 min
+1,054 songs - 2 day 9 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -346,7 +346,7 @@
 | [Good Enough](https://open.spotify.com/track/5j9PFsp0AceyYNc9lkmC42) | [Jana Kramer](https://open.spotify.com/artist/2PaRhxWFaqCUZybJDDoNrf) | [Good Enough \- Single](https://open.spotify.com/album/2579Sar9YIRlQQFbfiALX0) | 2:48 | 2019-10-26 | 2020-01-26 |
 | [Good Faith](https://open.spotify.com/track/57QLRAvrHOIkoU8yAU5WnZ) | [Sam Barber](https://open.spotify.com/artist/08GfvCW09pv2QP4y9sle2a) | [Outlier](https://open.spotify.com/album/79zGm562qzMTvoxJtoHRn5) | 3:44 | 2026-11-13 |  |
 | [Good Friends](https://open.spotify.com/track/5HVc3YeNKDFomPhXBKE90U) | [Maren Morris](https://open.spotify.com/artist/6WY7D3jk8zTrHtmkqqo5GI) | [Humble Quest](https://open.spotify.com/album/3BEDHGAd2zJh5dUL4dbmiw) | 3:28 | 2022-06-10 | 2022-09-17 |
-| [Good Girls & Cowgirls](https://open.spotify.com/track/34teaZ6EaOdPDmfbxfNVtP) | [Zach Top](https://open.spotify.com/artist/4FGPzWzgjURDNT7JQ8pYgH) | [Good Girls & Cowgirls](https://open.spotify.com/album/2b7e7TUNXhvbthypUy5ZNr) | 3:04 | 2026-08-21 |  |
+| [Good Girls & Cowgirls](https://open.spotify.com/track/34teaZ6EaOdPDmfbxfNVtP) | [Zach Top](https://open.spotify.com/artist/4FGPzWzgjURDNT7JQ8pYgH) | [Good Girls & Cowgirls](https://open.spotify.com/album/2b7e7TUNXhvbthypUy5ZNr) | 3:04 | 2026-08-21 | 2026-12-04 |
 | [Good News](https://open.spotify.com/track/54p6vNJwGkt4FTaM8SCsxt) | [Shaboozey](https://open.spotify.com/artist/3y2cIKLjiOlp1Np37WiUdH) | [Good News](https://open.spotify.com/album/7cBvtedB1E62VoOdnGx51w) | 3:19 | 2024-11-15 | 2025-07-05 |
 | [Good Ol' Man](https://open.spotify.com/track/106WZMD4t61E3WIBPtXTDK) | [Drew Green](https://open.spotify.com/artist/7xZTozOYTK6YKaxcQxeBdP) | [Good Ol' Man](https://open.spotify.com/album/1AUKevdHLZT2YYJqv3mf2s) | 3:22 | 2022-06-03 | 2022-09-17 |
 | [Good On You](https://open.spotify.com/track/4rgtVCZ85aJHX0MVPM6fjw) | [Priscilla Block](https://open.spotify.com/artist/6BpvASijzSWj7gnZD4Dvf1) | [Good On You](https://open.spotify.com/album/4FgGirHiQSaQS5BApIploW) | 3:07 | 2024-04-19 | 2024-08-03 |
@@ -627,6 +627,7 @@
 | [Miss Me More \- Summer Mix](https://open.spotify.com/track/3ECMpJCiC78O0w5gpmTVVk) | [Kelsea Ballerini](https://open.spotify.com/artist/3RqBeV12Tt7A8xH3zBDDUF) | [Miss Me More \(Summer Mix\)](https://open.spotify.com/album/5a5N5WxiYJBHf0zU9wSqi7) | 3:05 | 2019-06-22 | 2019-06-30 |
 | [Momma’s House](https://open.spotify.com/track/51FVpJr3WL7vvdfCa7j2jr) | [Dustin Lynch](https://open.spotify.com/artist/1dID9zgn0OV0Y8ud7Mh2tS) | [Tullahoma](https://open.spotify.com/album/2jGU6wUOYlyscEVAh6dtg5) | 3:40 | 2020-03-21 | 2021-04-30 |
 | [Money's All Gone](https://open.spotify.com/track/3m7eTcwnN3b11A2AkOj6kb) | [Clare Dunn](https://open.spotify.com/artist/2VDsDEKCdNm7c7Ve43Z9gw) | [Money's All Gone](https://open.spotify.com/album/10N23VjkID2eUCVjLi6xqy) | 3:40 | 2019-11-09 | 2020-01-13 |
+| [Moonshine](https://open.spotify.com/track/3inqjrjGhwqq77Kq1wI0zf) | [Zach Top](https://open.spotify.com/artist/4FGPzWzgjURDNT7JQ8pYgH) | [Moonshine](https://open.spotify.com/album/1LLHDptETZR8lRR5wkFS8n) | 3:08 | 2026-12-04 |  |
 | [More Hearts Than Mine](https://open.spotify.com/track/0LcspVKJxhEQQSvVMiTPWz) | [Ingrid Andress](https://open.spotify.com/artist/0jPnVIasXzBYjrlpO5irii) | [More Hearts Than Mine](https://open.spotify.com/album/4VMYwWFqX9vUv9otWLRRF5) | 3:34 | 2019-12-08 | 2020-03-28 |
 | [More Hearts Than Mine](https://open.spotify.com/track/60RFlt48hm0l4Fu0JoccOl) | [Ingrid Andress](https://open.spotify.com/artist/0jPnVIasXzBYjrlpO5irii) | [Lady Like](https://open.spotify.com/album/6qon3hv0lhwK8o57PvVWZl) | 3:34 | 2020-03-28 | 2020-05-02 |
 | [More Than My Hometown](https://open.spotify.com/track/6FniJZn4agmDtPx1pKZQsa) | [Morgan Wallen](https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM) | [More Than My Hometown](https://open.spotify.com/album/3YxTy8m1OZ3oNSdxYprbIg) | 3:36 | 2020-05-09 | 2021-02-03 |

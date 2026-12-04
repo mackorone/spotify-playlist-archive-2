@@ -4,7 +4,7 @@
 
 > Encuentra un mix de clásicos y nuevos talentos\. Foto: Fother Muckers
 
-332 songs - 21 hr 4 min
+333 songs - 21 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -199,6 +199,7 @@
 | [María Lucía \- Live](https://open.spotify.com/track/13DymC1nrvzRbsaYLjqPNq) | [Ignacio Arocena](https://open.spotify.com/artist/0TbWYLui7d7rhkKbjg94r9) | [María Lucía \(Live\)](https://open.spotify.com/album/5IPNMQ5YOKjWGpV1EGO9MB) | 5:15 | 2022-04-08 | 2022-07-27 |
 | [María Lucía \- Live](https://open.spotify.com/track/1PRs9Gh428DviHvAiH70Ma) | [Ignacio Arocena](https://open.spotify.com/artist/0TbWYLui7d7rhkKbjg94r9) | [María Lucía \(Live\)](https://open.spotify.com/album/5em6cQH7GLLUhOtSLkIN8T) | 5:15 | 2022-12-16 | 2023-03-02 |
 | [Me Incendié](https://open.spotify.com/track/62ekhOprWRIyIYGp1aC5Df) | [Cigarbox Man](https://open.spotify.com/artist/6KvYkMetRUoKfIjEt9A0QV) | [Me Incendié](https://open.spotify.com/album/6fXtxVIiTyR3N8G3izyW7M) | 3:12 | 2022-04-08 | 2022-07-24 |
+| [Me Va a Dar...](https://open.spotify.com/track/1AHU8Obx5N8f84DcKOFjkx) | [Sinergia](https://open.spotify.com/artist/1OgaghfYd1qr8DFoNrfDNk) | [Falla General: El problema no es usted](https://open.spotify.com/album/6Gm1xDujbDPsjv1m0uudw1) | 2:58 | 2026-12-04 |  |
 | [Me Verás Arder](https://open.spotify.com/track/4zkkLNSobRfnY0xfVZOtMc) | [Weichafe](https://open.spotify.com/artist/1V9tvIpFfMl1cFJjxJKAre) | [Me Verás Arder](https://open.spotify.com/album/1T9wtTULYIJxiOlDC2gI77) | 3:46 | 2022-04-08 | 2022-12-17 |
 | [Me Vuelves a Herir \- En Vivo](https://open.spotify.com/track/7H18lwb683he5Wwec7gfHH) | [De Saloon](https://open.spotify.com/artist/04Z3mRXKnp5PmZcJ8QCULt) | [Me Vuelves a Herir \(En Vivo\)](https://open.spotify.com/album/5XsMRVvQlZURZcjFqSvovq) | 4:42 | 2022-04-08 | 2026-09-06 |
 | [Mechón](https://open.spotify.com/track/68PYDFoH55e9euHECfuy8o) | [VerDor](https://open.spotify.com/artist/68oZgpDCBYNeOCncHDrE9o) | [Punk Para Gatitos](https://open.spotify.com/album/380arxDGMx4MMOgFZ9PwSn) | 2:52 | 2024-12-20 |  |
@@ -209,7 +210,7 @@
 | [Milagro](https://open.spotify.com/track/4IbgQmI6Pwh7fchypm4EEW) | [Lucybell](https://open.spotify.com/artist/3rqpBcetrJVphNTRHDv9ht), [Beto Cuevas](https://open.spotify.com/artist/0kUZTk2JLPEAUyCWoN6eoL) | [Milagro](https://open.spotify.com/album/43Qds07LHMxKUDjTJ6N57L) | 3:33 | 2022-04-08 | 2022-12-17 |
 | [Mis Hermanos Sueñan Despiertos](https://open.spotify.com/track/4zkPhAfJssqmudOKotu0vr) | [Plumas](https://open.spotify.com/artist/3y5Ow3rtN1WGkfFIXLIxMg) | [Mis Hermanos Sueñan Despiertos](https://open.spotify.com/album/5eSV2mQOF7eUBcyc59i4kg) | 3:24 | 2022-04-08 |  |
 | [Morada](https://open.spotify.com/track/6KQeXWaC0MW1w7Csykf1ME) | [Implos](https://open.spotify.com/artist/56YpnBaRqcv4nmiNmwV6k6) | [Morada](https://open.spotify.com/album/7jlHr6be9TdEtZtfDQsnWn) | 4:37 | 2022-04-08 | 2022-07-29 |
-| [Mujer Primavera](https://open.spotify.com/track/4lOvfLvl7BhAbNKMpVOY51) | [Julius Popper](https://open.spotify.com/artist/4ZWex7Cr0HbNkpnTZPCcfO) | [Mujer Primavera](https://open.spotify.com/album/4JBPCOkcSLndKUtKDg5JZQ) | 4:36 | 2023-04-14 |  |
+| [Mujer Primavera](https://open.spotify.com/track/4lOvfLvl7BhAbNKMpVOY51) | [Julius Popper](https://open.spotify.com/artist/4ZWex7Cr0HbNkpnTZPCcfO) | [Mujer Primavera](https://open.spotify.com/album/4JBPCOkcSLndKUtKDg5JZQ) | 4:36 | 2023-04-14 | 2026-12-04 |
 | [Mujer Robusta \(En Vivo Teatro Caupolicán\)](https://open.spotify.com/track/2LGVZgkkPNl2NRdKjytmoi) | [Sinergia](https://open.spotify.com/artist/1OgaghfYd1qr8DFoNrfDNk), [GrassBrass](https://open.spotify.com/artist/1eJudSmozfcZXqLhvnoWKV) | [25 Años \(En Vivo Teatro Caupolicán\)](https://open.spotify.com/album/6Hi5NK6c0xlretuT0p4epl) | 3:07 | 2022-04-08 | 2022-11-29 |
 | [Mágico](https://open.spotify.com/track/37uLyC9qkxus8WmyZQBRRx) | [Joe Vasconcellos](https://open.spotify.com/artist/4sGC7K2rSpWrWudBgYPMce) | [Éxitos Chilenos](https://open.spotify.com/album/09UbdY5tHTS6dhVu786BUw) | 3:07 | 2022-07-08 | 2022-12-17 |
 | [Mágico](https://open.spotify.com/track/4CtI6hFwdR0xlCdap0Fhyn) | [Joe Vasconcellos](https://open.spotify.com/artist/4sGC7K2rSpWrWudBgYPMce) | [Para noventeros chilenos](https://open.spotify.com/album/5PT5a0e9OJhMeejCDXdqqN) | 3:07 | 2022-09-05 | 2022-09-11 |

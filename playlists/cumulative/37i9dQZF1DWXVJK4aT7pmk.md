@@ -2,7 +2,7 @@
 
 ### [Hot Hits Punjabi](https://open.spotify.com/playlist/37i9dQZF1DWXVJK4aT7pmk)
 
-> Catch the hottest Punjabi tracks\. Cover: Sidhu Moosewala
+> Catch the hottest Punjabi tracks\. Cover: Gur Sidhu
 
 242 songs - 12 hr 19 min
 

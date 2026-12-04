@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5WTH49Vcnqp.md) - [plain]
 
 > Music that's hard to define, but easy to love\. Cover: Junior Mesa
 
-[Spotify](https://open.spotify.com/user/spotify) - 594,606 likes - 75 songs - 4 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 594,548 likes - 75 songs - 4 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Track 4](https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 0:00 |
+| 1 | [ur over reactin](https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 2:46 |
 | 2 | [Really Sing Good](https://open.spotify.com/track/3xKuCQ4YWevthwaaSdLvx9) | [Ninajirachi](https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR), [Mallrat](https://open.spotify.com/artist/4OSArit7O2Jaj4mgf3YN7A) | [Really Sing Good](https://open.spotify.com/album/0xgjuN0BZL8KZtOcM9qK6v) | 2:54 |
 | 3 | [Lavender Buds](https://open.spotify.com/track/3755f0ihUO09qh3dg7AH5A) | [El Michels Affair](https://open.spotify.com/artist/0cLrgpG3pW4MX4nD8h6qCc) | [Lavender Buds b/w Nettle Leaves](https://open.spotify.com/album/5iTPrPucPUw4QwEM8rCV5M) | 3:28 |
 | 4 | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & the Lizard Wizard\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1), [King Gizzard & The Lizard Wizard](https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn) | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & the Lizard Wizard\) \[From GTAVI: Original Score\]](https://open.spotify.com/album/1V8Qu6CwkBfYucnCWxynq8) | 3:44 |

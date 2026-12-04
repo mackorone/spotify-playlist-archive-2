@@ -2032,7 +2032,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 185030,
       "name": "Chaand (Unplugged)",
       "url": "https://open.spotify.com/track/71TXRxAtsO9Gi06W1yryAv"
@@ -4062,6 +4062,24 @@
       "duration_ms": 189877,
       "name": "Haye Ri Duniya - Live",
       "url": "https://open.spotify.com/track/0S2Ya5ds1PuCnef3Hubxa6"
+    },
+    {
+      "album": {
+        "name": "Heer Ni Meriye (Reprise)",
+        "url": "https://open.spotify.com/album/0T5vl6Q0eWgp4XAjxtnMvk"
+      },
+      "artists": [
+        {
+          "name": "Siddharth Behl",
+          "url": "https://open.spotify.com/artist/1qJBYlP49U7qFyOfVHisUE"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203250,
+      "name": "Heer Ni Meriye - Reprise",
+      "url": "https://open.spotify.com/track/0Z12DlV9Xc8CI1mFEF0zWL"
     },
     {
       "album": {

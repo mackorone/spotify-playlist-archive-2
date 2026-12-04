@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "Check out the latest hits from Sandalwood!\nCover : Mahaan",
+  "description": "Check out the latest hits from Sandalwood!\nCover : Anna from Mexico",
   "name": "Latest Kannada",
   "tracks": [
     {
@@ -2230,7 +2230,7 @@
       ],
       "date_added": "2026-09-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 262500,
       "name": "Amma Na Haadu (From \"Lakshmi Puthra\")",
       "url": "https://open.spotify.com/track/6ARQEMYAyDyh3zG4unC0Ak"
@@ -21924,7 +21924,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 239919,
       "name": "Jigi Jikka Jikka (From \"Nee Nange Allava\")",
       "url": "https://open.spotify.com/track/3i3GKpCqOyw6Fdi8Tko0cJ"
@@ -23838,7 +23838,7 @@
       ],
       "date_added": "2026-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 214379,
       "name": "Kanasalu",
       "url": "https://open.spotify.com/track/0quNrvYt0PTPMXiZJH9x86"
@@ -34657,6 +34657,32 @@
     },
     {
       "album": {
+        "name": "Nanna Doreye Doori (From \"Anna From Mexico\")",
+        "url": "https://open.spotify.com/album/11mLLwps0j7gIFCbLyM36E"
+      },
+      "artists": [
+        {
+          "name": "Vasuki Vaibhav",
+          "url": "https://open.spotify.com/artist/5vdQaS4RKtL7t7n6Php6A5"
+        },
+        {
+          "name": "V Nagendra Prasad",
+          "url": "https://open.spotify.com/artist/0BLgMgfFCQWmye32Yrt6UU"
+        },
+        {
+          "name": "Shubha Mudgal",
+          "url": "https://open.spotify.com/artist/1cXjeY6DeuvHqOLioXcHZk"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224607,
+      "name": "Nanna Doreye Doori (From \"Anna From Mexico\")",
+      "url": "https://open.spotify.com/track/1tg5FDfJl68eQ5vbUrNcBX"
+    },
+    {
+      "album": {
         "name": "Nanna Iniyana Neleya (From \"Sanju Weds Geetha 2\")",
         "url": "https://open.spotify.com/album/7x3SgFFXlcH2E3Dro7oVWb"
       },
@@ -38786,6 +38812,36 @@
       "duration_ms": 226081,
       "name": "O Praanave",
       "url": "https://open.spotify.com/track/2xwd7RCg2197tH6syHl7Je"
+    },
+    {
+      "album": {
+        "name": "O Sakhiye (From \"Dildar'')",
+        "url": "https://open.spotify.com/album/4iRN5fuYJ70itloFCsaBYx"
+      },
+      "artists": [
+        {
+          "name": "Arjun Janya",
+          "url": "https://open.spotify.com/artist/3IX32wm6CoEIYovZ0VcjBJ"
+        },
+        {
+          "name": "Chethan Kumar",
+          "url": "https://open.spotify.com/artist/3DsGNNhEpv3RwfFPkcEEfY"
+        },
+        {
+          "name": "Jaskaran Singh",
+          "url": "https://open.spotify.com/artist/20Xvd4mO28iHfkdL3a5MRL"
+        },
+        {
+          "name": "Aishwarya Rangarajan",
+          "url": "https://open.spotify.com/artist/3qVTevOjwQnsH1AcCsp0jO"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230666,
+      "name": "O Sakhiye (From \"Dildar'')",
+      "url": "https://open.spotify.com/track/1HHBIUPI83JSoI52UrKWMi"
     },
     {
       "album": {
@@ -48148,6 +48204,32 @@
       "duration_ms": 253788,
       "name": "Sudu Kempina",
       "url": "https://open.spotify.com/track/24UMIomnIGWm8jo3iuImlG"
+    },
+    {
+      "album": {
+        "name": "Suduva Nenapu (From \"Mr Jack\")",
+        "url": "https://open.spotify.com/album/06b5R5xgozm1j257ZRl25U"
+      },
+      "artists": [
+        {
+          "name": "Kiran Ravindranath",
+          "url": "https://open.spotify.com/artist/6DaLMiOobc3J5d4K82owip"
+        },
+        {
+          "name": "Hrudaya Shiva",
+          "url": "https://open.spotify.com/artist/2BKQzpgC3HMsKf3A72yTGK"
+        },
+        {
+          "name": "Dr.Devamshi",
+          "url": "https://open.spotify.com/artist/1BnQLcJ2pgIStNsJwt8GNU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150338,
+      "name": "Suduva Nenapu (From \"Mr Jack\")",
+      "url": "https://open.spotify.com/track/70QD1sw4dnUukSQqFZUuoC"
     },
     {
       "album": {

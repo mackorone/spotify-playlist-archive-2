@@ -3659,6 +3659,24 @@
     },
     {
       "album": {
+        "name": "brokenbruised",
+        "url": "https://open.spotify.com/album/0vrc9k8rLqEgQnVElxPwOs"
+      },
+      "artists": [
+        {
+          "name": "Club Angel",
+          "url": "https://open.spotify.com/artist/1reJK6xw6Lu0r1PMoTUTDj"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178758,
+      "name": "brokenbruised",
+      "url": "https://open.spotify.com/track/21zhwd37nOYhOh51mZslMV"
+    },
+    {
+      "album": {
         "name": "Bruv Parade",
         "url": "https://open.spotify.com/album/3VSItadIssVnqfu13Oxuek"
       },
@@ -6888,7 +6906,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 168784,
       "name": "DRIP",
       "url": "https://open.spotify.com/track/3tkNHEBilPeEv7n9nEN8Fc"
@@ -7942,7 +7960,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 207434,
       "name": "Fail-safe",
       "url": "https://open.spotify.com/track/6xD86PPhXcZQrgiTyhNAzW"
@@ -7968,6 +7986,24 @@
       "duration_ms": 212221,
       "name": "Fall Into Place",
       "url": "https://open.spotify.com/track/1wLg7RjXTcPUMfa5hZswmf"
+    },
+    {
+      "album": {
+        "name": "Fall Into Your Arms EP",
+        "url": "https://open.spotify.com/album/1D2RfwS8VhsVjIozef3Seb"
+      },
+      "artists": [
+        {
+          "name": "Faster Horses",
+          "url": "https://open.spotify.com/artist/3LpHT7su9Y4DLfV6NCfZKZ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 361798,
+      "name": "Fall Into Your Arms",
+      "url": "https://open.spotify.com/track/6Sv4BzjxzuuV8q0uW2ezRT"
     },
     {
       "album": {
@@ -11675,6 +11711,24 @@
     },
     {
       "album": {
+        "name": "Hurt Me One Time",
+        "url": "https://open.spotify.com/album/4YXfkqwaKcfXNzHU0nZw53"
+      },
+      "artists": [
+        {
+          "name": "Love Harder",
+          "url": "https://open.spotify.com/artist/09JJrjk6Mr5ZYwk1mk7aEb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 101015,
+      "name": "Hurt Me One Time",
+      "url": "https://open.spotify.com/track/5Gd1OmXz4ec2VbtfydluvG"
+    },
+    {
+      "album": {
         "name": "Hyper Feminine",
         "url": "https://open.spotify.com/album/7ylqEK4lcM5qaZQHALu1Ak"
       },
@@ -12235,6 +12289,24 @@
     },
     {
       "album": {
+        "name": "welcome to niinaland",
+        "url": "https://open.spotify.com/album/13ioCnYuURcOKxsCOvWgzV"
+      },
+      "artists": [
+        {
+          "name": "niina",
+          "url": "https://open.spotify.com/artist/4GUXcdZFwb8zNdpqkXQWkh"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231253,
+      "name": "i wanna love you like my friends love cocaine",
+      "url": "https://open.spotify.com/track/670BgVGY3wmT9oxIscqY9H"
+    },
+    {
+      "album": {
         "name": "Bad Behavior",
         "url": "https://open.spotify.com/album/5KpZDGzJLiqP0Ek0owr9xe"
       },
@@ -12622,7 +12694,7 @@
       ],
       "date_added": "2026-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 222978,
       "name": "Imagination",
       "url": "https://open.spotify.com/track/1eZVcDPxhC6lMYJvUZrmOy"
@@ -12880,7 +12952,7 @@
       ],
       "date_added": "2026-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 128695,
       "name": "In Time",
       "url": "https://open.spotify.com/track/1azcxfMO9cppLCnUsZv3dp"
@@ -17510,7 +17582,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 139354,
       "name": "notime\u2026",
       "url": "https://open.spotify.com/track/6qL1c0iuEhxV8a1Rt1l3ww"
@@ -18310,7 +18382,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 169968,
       "name": "Out My Body",
       "url": "https://open.spotify.com/track/1pA3PUVtJALwxZIQ6wj42X"
@@ -21216,7 +21288,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 190473,
       "name": "Sexy Hot Beat",
       "url": "https://open.spotify.com/track/3vTpAmszXz4Wbi1NdQs9kC"
@@ -26491,6 +26563,24 @@
     },
     {
       "album": {
+        "name": "When You're Gone",
+        "url": "https://open.spotify.com/album/5Xp3tHK9DbSqciZNP2C73E"
+      },
+      "artists": [
+        {
+          "name": "shor",
+          "url": "https://open.spotify.com/artist/4CWBsfvpr9nIFsJG97Dpo4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192700,
+      "name": "When You're Gone",
+      "url": "https://open.spotify.com/track/4IhIeJoLc9ZElUNi43VqbD"
+    },
+    {
+      "album": {
         "name": "Good Times",
         "url": "https://open.spotify.com/album/47KnE5LgFbToT7mWVyvGIO"
       },
@@ -27221,6 +27311,24 @@
     },
     {
       "album": {
+        "name": "You Look Good Tonight",
+        "url": "https://open.spotify.com/album/2TSq63GifTImZxPKVmtrtN"
+      },
+      "artists": [
+        {
+          "name": "howtin",
+          "url": "https://open.spotify.com/artist/17n21mJLkfRIaCnyYzuqWU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202031,
+      "name": "You Look Good Tonight",
+      "url": "https://open.spotify.com/track/3D3fO14MKcHCEnQ4FNV1LW"
+    },
+    {
+      "album": {
         "name": "You Tonight",
         "url": "https://open.spotify.com/album/5JYqh84YTLZfH5bcGBN3j6"
       },
@@ -27290,6 +27398,28 @@
       "duration_ms": 152450,
       "name": "you're a parasite",
       "url": "https://open.spotify.com/track/2uMv1AvQhvXk4F3DAeABGg"
+    },
+    {
+      "album": {
+        "name": "Your Love",
+        "url": "https://open.spotify.com/album/0QEY9z78M1ZcxM70SKc3GY"
+      },
+      "artists": [
+        {
+          "name": "Jay Jackson",
+          "url": "https://open.spotify.com/artist/50dhBrO1wVkvpHszNIELbi"
+        },
+        {
+          "name": "fka.m4a",
+          "url": "https://open.spotify.com/artist/4hNyVzQ8PL0LLA3fROBEuY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 304111,
+      "name": "Your Love",
+      "url": "https://open.spotify.com/track/249Bd6b1bGQr3okAuMrKgc"
     },
     {
       "album": {

@@ -1398,7 +1398,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 171200,
       "name": "ALPHA OMEGA",
       "url": "https://open.spotify.com/track/5YPscbKN2dnhwWBFc0CEfL"
@@ -2994,6 +2994,32 @@
       "duration_ms": 145640,
       "name": "Best Version of Me - Pt. 2",
       "url": "https://open.spotify.com/track/28zHBm2DbG4pJ0RcCsiIMg"
+    },
+    {
+      "album": {
+        "name": "Betha's Benediction",
+        "url": "https://open.spotify.com/album/6vgjzhN0Vfei0CDd1qLZUD"
+      },
+      "artists": [
+        {
+          "name": "Taelor Gray",
+          "url": "https://open.spotify.com/artist/581tKXVRFKxu6aSyhYMqan"
+        },
+        {
+          "name": "Moral One",
+          "url": "https://open.spotify.com/artist/2W9AGkNm7usxjSDfyvOj6g"
+        },
+        {
+          "name": "Armond Wakeup",
+          "url": "https://open.spotify.com/artist/5a962WiheMVPiXzpt1Vk9s"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255099,
+      "name": "Betha's Benediction",
+      "url": "https://open.spotify.com/track/7dPAGoPukOFHEaL7xMGFaO"
     },
     {
       "album": {
@@ -5270,7 +5296,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 139881,
       "name": "CHOSEN",
       "url": "https://open.spotify.com/track/4iIcEBdkPvbr17YttcTOAW"
@@ -18173,6 +18199,24 @@
     },
     {
       "album": {
+        "name": "Never Fails",
+        "url": "https://open.spotify.com/album/33pmPDGGVaEXKguHoln4k8"
+      },
+      "artists": [
+        {
+          "name": "Jay Prince",
+          "url": "https://open.spotify.com/artist/2TLYSzGyVYkxAgYSCqUnQj"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 96000,
+      "name": "Never Fails",
+      "url": "https://open.spotify.com/track/71mQiKxiYZ8FLMyJ2n5e0b"
+    },
+    {
+      "album": {
         "name": "Never Forget",
         "url": "https://open.spotify.com/album/3Ujum6XUWUCj2jfeO8mova"
       },
@@ -23418,6 +23462,24 @@
       "duration_ms": 186846,
       "name": "Rush",
       "url": "https://open.spotify.com/track/0VXoL3hWytIsKMvnIXOHyz"
+    },
+    {
+      "album": {
+        "name": "Rye",
+        "url": "https://open.spotify.com/album/1RPVRmHRcbsDdPzmU4BMOr"
+      },
+      "artists": [
+        {
+          "name": "Sondae",
+          "url": "https://open.spotify.com/artist/2PCl4hx9Qds8sjcnoWUdqp"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138240,
+      "name": "Rye",
+      "url": "https://open.spotify.com/track/5itc3SQJZzQehkIYzpqfgu"
     },
     {
       "album": {

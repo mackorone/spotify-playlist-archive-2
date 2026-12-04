@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "The hip-hop playlist that's a whole mood. Art By Laci Jordan; Cover: Cardi B",
+  "description": "The hip-hop playlist that's a whole mood. Art By Laci Jordan; Cover: Sexyy Red",
   "name": "Feelin' Myself",
   "tracks": [
     {
@@ -4321,6 +4321,24 @@
     },
     {
       "album": {
+        "name": "DOD (Versions)",
+        "url": "https://open.spotify.com/album/0GUB6hAS1gh767ood4yB3Q"
+      },
+      "artists": [
+        {
+          "name": "JT",
+          "url": "https://open.spotify.com/artist/39af15p0feaAOdL9DTRj3m"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166956,
+      "name": "DOD",
+      "url": "https://open.spotify.com/track/3a2amNx5sOnHK0Cyyq4sXm"
+    },
+    {
+      "album": {
         "name": "Dog Ass Nigga 2.0 (feat. Big Boogie)",
         "url": "https://open.spotify.com/album/4UNl2yhVUq82o52TMjfMRA"
       },
@@ -7234,7 +7252,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 141799,
       "name": "Hittin",
       "url": "https://open.spotify.com/track/6feMUnNusY2hSP1bPYOtbQ"
@@ -7314,6 +7332,24 @@
       "duration_ms": 147450,
       "name": "Hoochie Coochie",
       "url": "https://open.spotify.com/track/7ygjfxmmkgPN0nbyYOMD2T"
+    },
+    {
+      "album": {
+        "name": "Hood 'Yonce",
+        "url": "https://open.spotify.com/album/3soNZQQc6LKJ99cEZgrQo4"
+      },
+      "artists": [
+        {
+          "name": "Sexyy Red",
+          "url": "https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136923,
+      "name": "Hood 'Yonce",
+      "url": "https://open.spotify.com/track/0ZOGTaArF1qoTt7Q2qppco"
     },
     {
       "album": {
@@ -8439,7 +8475,7 @@
     },
     {
       "album": {
-        "name": "Jiggly Bow Bow (with Sexyy Red)",
+        "name": "Jiggly Bow Bow (feat. Sexyy Red)",
         "url": "https://open.spotify.com/album/3vrpg8PutX0VIXEtlNgRv6"
       },
       "artists": [
@@ -8456,7 +8492,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 164050,
-      "name": "Jiggly Bow Bow (with Sexyy Red)",
+      "name": "Jiggly Bow Bow (feat. Sexyy Red)",
       "url": "https://open.spotify.com/track/5WUaJ72FfYy1mQRWaLmOtn"
     },
     {
@@ -9532,7 +9568,7 @@
       ],
       "date_added": "2025-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 264669,
       "name": "LOVER GIRL",
       "url": "https://open.spotify.com/track/3t6kNqWEd1CPE2nPz6wcQg"
@@ -10334,7 +10370,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 144660,
       "name": "Munyun",
       "url": "https://open.spotify.com/track/76nPNtQqzXWeKUZuOLdtWJ"
@@ -12032,6 +12068,24 @@
       "duration_ms": 231750,
       "name": "Paint The Town Red",
       "url": "https://open.spotify.com/track/2IGMVunIBsBLtEQyoI1Mu7"
+    },
+    {
+      "album": {
+        "name": "Parking Lot Pimpin",
+        "url": "https://open.spotify.com/album/30KB2qHOIim0knWdQFxDT7"
+      },
+      "artists": [
+        {
+          "name": "Monaleo",
+          "url": "https://open.spotify.com/artist/2sflbTtCirog5VxD6jPAfb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163346,
+      "name": "Parking Lot Pimpin",
+      "url": "https://open.spotify.com/track/3N7sBkVEz4qcj9xRGjkM3r"
     },
     {
       "album": {

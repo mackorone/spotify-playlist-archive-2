@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "your cheat sheet for all that's on the rise in alt/rock. Cover: Appleseed",
+  "description": "your cheat sheet for all that's on the rise in alt/rock. Cover: Esmeralda Road",
   "name": "New Noise",
   "tracks": [
     {
@@ -1804,6 +1804,24 @@
       "duration_ms": 172274,
       "name": "adding up",
       "url": "https://open.spotify.com/track/4mI2zhNm5mhN7s4dYRWEkD"
+    },
+    {
+      "album": {
+        "name": "Adieu",
+        "url": "https://open.spotify.com/album/2zUCm9dOVOkxsadGa3IjPI"
+      },
+      "artists": [
+        {
+          "name": "Easy Honey",
+          "url": "https://open.spotify.com/artist/5fKAYiCIzDsV8OqQDl8Erj"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128129,
+      "name": "Adieu",
+      "url": "https://open.spotify.com/track/4LpIfTCeRwEN70pUo4oNdE"
     },
     {
       "album": {
@@ -8175,6 +8193,24 @@
     },
     {
       "album": {
+        "name": "Bleak",
+        "url": "https://open.spotify.com/album/7EvnQ1VZvELcRg2SRlAxiS"
+      },
+      "artists": [
+        {
+          "name": "Esmeralda Road",
+          "url": "https://open.spotify.com/artist/6S9cVNSaKsE2rdeVqban5w"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 267127,
+      "name": "Bleak",
+      "url": "https://open.spotify.com/track/3gaCqvDRnyYEMyUaifxLrf"
+    },
+    {
+      "album": {
         "name": "Bleak Sublime",
         "url": "https://open.spotify.com/album/2GJx1j54AfcuG0eG6ENdH2"
       },
@@ -9608,6 +9644,28 @@
       "duration_ms": 160626,
       "name": "Bottom of a Dirty Shoe",
       "url": "https://open.spotify.com/track/0oKEOYOgh2dtypShicMHh0"
+    },
+    {
+      "album": {
+        "name": "Bounce",
+        "url": "https://open.spotify.com/album/6jBwRTwCnTOYZwae4a5Mi4"
+      },
+      "artists": [
+        {
+          "name": "Ando San",
+          "url": "https://open.spotify.com/artist/77mOlU6tzevO0WDM8zywhH"
+        },
+        {
+          "name": "Fred Durst",
+          "url": "https://open.spotify.com/artist/6xs3t4VrfszbO3YJg2wLPa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228000,
+      "name": "Bounce",
+      "url": "https://open.spotify.com/track/3CB7llj7xCZVsYugsBNrba"
     },
     {
       "album": {
@@ -17912,7 +17970,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 126840,
       "name": "Democracy Manifest",
       "url": "https://open.spotify.com/track/1AlqXBu6Y8fTnyjBWDDibl"
@@ -19018,7 +19076,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 242279,
       "name": "Dizzy Sunday",
       "url": "https://open.spotify.com/track/3qmV2pfuO6izG1lHjmWcPj"
@@ -19946,7 +20004,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 167628,
       "name": "Don\u2019t Worry Dynamite",
       "url": "https://open.spotify.com/track/5U4ewHwID2c2113tSWCEOn"
@@ -20306,7 +20364,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 247648,
       "name": "Down To Nowhere",
       "url": "https://open.spotify.com/track/4OiXTso9XrCq0urDeW0jyP"
@@ -20974,7 +21032,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 193013,
       "name": "DSD",
       "url": "https://open.spotify.com/track/5Cxc5v4G9FzuVrvA3qYlsw"
@@ -22096,6 +22154,24 @@
       "duration_ms": 237480,
       "name": "ERROR",
       "url": "https://open.spotify.com/track/5On0z2PZjPf5x7eB2afLEf"
+    },
+    {
+      "album": {
+        "name": "I Built This Prison Myself",
+        "url": "https://open.spotify.com/album/6jaGkFUddAEMllBzYkzIY5"
+      },
+      "artists": [
+        {
+          "name": "Chastity",
+          "url": "https://open.spotify.com/artist/1Pb13vLDNqpaXI88U9t6JG"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123540,
+      "name": "Error of My Ways",
+      "url": "https://open.spotify.com/track/2AGkmPG6Duuww77NuvbdEk"
     },
     {
       "album": {
@@ -31640,7 +31716,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 218604,
       "name": "Here Honey",
       "url": "https://open.spotify.com/track/1uF0hzguOCWKw3ntEaH73u"
@@ -32516,7 +32592,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 194684,
       "name": "Home Run",
       "url": "https://open.spotify.com/track/21PET0e7XxVHMoH4d2FeQU"
@@ -36469,6 +36545,24 @@
     },
     {
       "album": {
+        "name": "IM DONE x28",
+        "url": "https://open.spotify.com/album/7nvwCUkH0gawDAFiQ7j9HI"
+      },
+      "artists": [
+        {
+          "name": "Alemeda",
+          "url": "https://open.spotify.com/artist/33Se8kMYeTPkeeM2LnsPF8"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132571,
+      "name": "IM DONE x28",
+      "url": "https://open.spotify.com/track/4ogK03sU8STkr1NcLRSvqm"
+    },
+    {
+      "album": {
         "name": "scales",
         "url": "https://open.spotify.com/album/1u6rGG6BDo8bvpcXfhkS8W"
       },
@@ -37936,7 +38030,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 135972,
       "name": "JACK MY SH*T",
       "url": "https://open.spotify.com/track/7nUQSBaDPGlRZ7NMRbWGL0"
@@ -41108,7 +41202,7 @@
       ],
       "date_added": "2026-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 216332,
       "name": "Let Me Go",
       "url": "https://open.spotify.com/track/0r0FwFqAJR4N564SRLFaOK"
@@ -44684,7 +44778,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 203026,
       "name": "Make It Out",
       "url": "https://open.spotify.com/track/6nTXjsAsjvfkSck0WxzMLr"
@@ -48094,6 +48188,24 @@
       "duration_ms": 158871,
       "name": "Mr. Bubbles",
       "url": "https://open.spotify.com/track/7A5x8fsxuIZhiTV3grJDYD"
+    },
+    {
+      "album": {
+        "name": "Songs About Hiding",
+        "url": "https://open.spotify.com/album/4H1OZ0V6W3BydKWb1REDRg"
+      },
+      "artists": [
+        {
+          "name": "Siouxie and the Skunks",
+          "url": "https://open.spotify.com/artist/687wBZ0bSTp7AaCf2UYcOR"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183820,
+      "name": "Mr. Cock o' Nut",
+      "url": "https://open.spotify.com/track/52zD50nZjAqNiUxndNAn8H"
     },
     {
       "album": {
@@ -54865,6 +54977,24 @@
     },
     {
       "album": {
+        "name": "Pin Monster",
+        "url": "https://open.spotify.com/album/5ELeRydlhduB0GHSXoMZMk"
+      },
+      "artists": [
+        {
+          "name": "Stone Sober",
+          "url": "https://open.spotify.com/artist/79clzb53FujKIXiiIZKtyX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216358,
+      "name": "Pin Monster",
+      "url": "https://open.spotify.com/track/1f5uYmx1RRM8LkIpqn2Q1B"
+    },
+    {
+      "album": {
         "name": "TRUST CEREMONY",
         "url": "https://open.spotify.com/album/0qlhHGeAVsdJNiKJbHFuEY"
       },
@@ -58760,7 +58890,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 255546,
       "name": "Rock N Roll Ruined My Life",
       "url": "https://open.spotify.com/track/0MQLLKlwIYl7WVkC2Uo6p2"
@@ -59526,6 +59656,24 @@
       "duration_ms": 132258,
       "name": "Run The World",
       "url": "https://open.spotify.com/track/5k5lnc4JZJ5WNGJTtnalfi"
+    },
+    {
+      "album": {
+        "name": "Run While You Can",
+        "url": "https://open.spotify.com/album/27PYBWUmZusmRkft2GZH7A"
+      },
+      "artists": [
+        {
+          "name": "Savings",
+          "url": "https://open.spotify.com/artist/0rwySd43RW6Pq9QDfaGeLb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173555,
+      "name": "Run While You Can",
+      "url": "https://open.spotify.com/track/4yhlkbupZTdh9LvaOgmVaU"
     },
     {
       "album": {
@@ -61433,6 +61581,24 @@
     },
     {
       "album": {
+        "name": "SELF AFFIRMATIONS",
+        "url": "https://open.spotify.com/album/5IIes1ikmfgx0PttqMpZ59"
+      },
+      "artists": [
+        {
+          "name": "Winona Fighter",
+          "url": "https://open.spotify.com/artist/1u5SWpU4mZSziEz2hdPSWQ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182674,
+      "name": "SELF AFFIRMATIONS",
+      "url": "https://open.spotify.com/track/2PK1AxjQ6huoCTqIo9GBzc"
+    },
+    {
+      "album": {
         "name": "appreciate the small things",
         "url": "https://open.spotify.com/album/0BGT9w1v1xJ6mRctPBzNG1"
       },
@@ -62812,6 +62978,24 @@
       "duration_ms": 145743,
       "name": "SHOUT",
       "url": "https://open.spotify.com/track/3H1wLbr078xfRrP2YJaZly"
+    },
+    {
+      "album": {
+        "name": "SHOW LUV",
+        "url": "https://open.spotify.com/album/66ozKvqVBY3KyLZx6HKdrk"
+      },
+      "artists": [
+        {
+          "name": "cleopatrick",
+          "url": "https://open.spotify.com/artist/6VTvaLJ9arNmKi8e1ekOwW"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144244,
+      "name": "SHOW LUV",
+      "url": "https://open.spotify.com/track/5QnN8xPK2VUxnejqNSaDyW"
     },
     {
       "album": {
@@ -71046,7 +71230,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 255880,
       "name": "THE GOLDEN RECORD",
       "url": "https://open.spotify.com/track/45pjyoIrCWOxambo6btVBf"
@@ -72258,7 +72442,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 146087,
       "name": "The Ugliest Girl On The Beach",
       "url": "https://open.spotify.com/track/7zULk1BRwUrMjgImBEe37D"
@@ -80165,6 +80349,24 @@
     },
     {
       "album": {
+        "name": "WICKED",
+        "url": "https://open.spotify.com/album/3TzGgllu6gkIPM3W6p2EEF"
+      },
+      "artists": [
+        {
+          "name": "NXCRE",
+          "url": "https://open.spotify.com/artist/4pEYvg65h3If6TKxwgzkQw"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262869,
+      "name": "WICKED",
+      "url": "https://open.spotify.com/track/6lWn5iI6oUdiIoCnMdwKm7"
+    },
+    {
+      "album": {
         "name": "Wicked Styley",
         "url": "https://open.spotify.com/album/1H5rc0kUITrP2PfdQyypUX"
       },
@@ -80386,6 +80588,28 @@
       "duration_ms": 193798,
       "name": "Will You Love Me When I\u2019m Dead",
       "url": "https://open.spotify.com/track/4z4JQxp5ddY3Z8ETnaPPAK"
+    },
+    {
+      "album": {
+        "name": "Willow Tree",
+        "url": "https://open.spotify.com/album/0hMM8yDndQKC1LpFpaIDg0"
+      },
+      "artists": [
+        {
+          "name": "Crossing i's Dotting t's",
+          "url": "https://open.spotify.com/artist/7eNA56CKDh8uHvdk3Dsdbc"
+        },
+        {
+          "name": "Present",
+          "url": "https://open.spotify.com/artist/4WWrQqTUJ5dp36k9mxDCDF"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223050,
+      "name": "Willow Tree",
+      "url": "https://open.spotify.com/track/321swjkxtPL1a8oxKGtn1N"
     },
     {
       "album": {

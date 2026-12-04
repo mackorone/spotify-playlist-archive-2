@@ -1,15 +1,31 @@
 {
-  "description": "O melhor do sertanejo em uma s\u00f3 playlist! Foto: Felipe e Rodrigo",
-  "num_followers": 8057501,
+  "description": "O melhor do sertanejo em uma s\u00f3 playlist! Foto: Luan Santana",
+  "num_followers": 8057013,
   "original_name": "Esquenta Sertanejo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABCjPF4KO08L+s1jt0hSX45mb5AU",
+  "snapshot_id": "AAAAAH+xjY8bjrx2VJGQzdHn9cWIqf7t",
   "tracks": [
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
+      "album": {
+        "name": "AL\u00c9M DO REGISTRO (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2ASWQHJFKO2fRk1mwHurwr"
+      },
+      "artists": [
+        {
+          "name": "Luan Santana",
+          "url": "https://open.spotify.com/artist/3qvcCP2J0fWi0m0uQDUf6r"
+        }
+      ],
+      "duration_ms": 159444,
+      "name": "OLHA A MORAL - Ao Vivo",
+      "url": "https://open.spotify.com/track/5pf1m4jd25Z23seuTewHv3"
+    },
+    {
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "P\u00f3s (Ao Vivo)",
         "url": "https://open.spotify.com/album/6fu2Vky35ZXLoGDzdUcHjv"
@@ -25,7 +41,7 @@
       "url": "https://open.spotify.com/track/1uDn0nbzeGPVw97jp7SvzR"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Postinho de Gasolina",
         "url": "https://open.spotify.com/album/5LEVnXg3usIhjeS7HAadfs"
@@ -45,7 +61,7 @@
       "url": "https://open.spotify.com/track/0xXYRMvxCUBKWVptybXSjB"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Deu Rolo No Barret\u00e3o (Ver\u00e3o) - Vol. 02 [Ao Vivo]",
         "url": "https://open.spotify.com/album/3XGGoKnrX9ic4xu44hrqyW"
@@ -65,7 +81,7 @@
       "url": "https://open.spotify.com/track/0qJQD081gspDHC6xCKwMlB"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "No Sentimento em Bras\u00edlia Vol. 1 (Ao Vivo)",
         "url": "https://open.spotify.com/album/2MFNkulSNsrtxRWwBBvFdj"
@@ -81,7 +97,7 @@
       "url": "https://open.spotify.com/track/2hxXNu9FBZwcGQ6FnECOVH"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Voc\u00eas & Deus, Vol. 1 (Ao Vivo no Rio de Janeiro)",
         "url": "https://open.spotify.com/album/1URfI21LdTBjIZoiVCV1rB"
@@ -97,7 +113,7 @@
       "url": "https://open.spotify.com/track/1Otolzb8QH4OnBc0zlbjjF"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Louca de Saudade",
         "url": "https://open.spotify.com/album/3F9jUoykqtz4OelTXFd2N5"
@@ -113,7 +129,7 @@
       "url": "https://open.spotify.com/track/34Kc1t0lNHHH0OYIvFCWFh"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Explodiuu BB - Vol.1 (Ao Vivo)",
         "url": "https://open.spotify.com/album/27PL0Yloi9GEmEPqWU1tzX"
@@ -129,7 +145,7 @@
       "url": "https://open.spotify.com/track/0gbC6996Bn22rZ6Fs1CsBS"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "S\u00f3 Com Ela (Ao Vivo)",
         "url": "https://open.spotify.com/album/10OaDrrBULIuRBRk35NAcD"
@@ -149,23 +165,7 @@
       "url": "https://open.spotify.com/track/7xWcfrgPKzAsksWYdiLpy3"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
-      "album": {
-        "name": "AL\u00c9M DO REGISTRO (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2ASWQHJFKO2fRk1mwHurwr"
-      },
-      "artists": [
-        {
-          "name": "Luan Santana",
-          "url": "https://open.spotify.com/artist/3qvcCP2J0fWi0m0uQDUf6r"
-        }
-      ],
-      "duration_ms": 159444,
-      "name": "OLHA A MORAL - Ao Vivo",
-      "url": "https://open.spotify.com/track/5pf1m4jd25Z23seuTewHv3"
-    },
-    {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Onde Tudo Come\u00e7a,",
         "url": "https://open.spotify.com/album/19xRmHjdqso76RByiG81me"
@@ -181,7 +181,7 @@
       "url": "https://open.spotify.com/track/47tqclPTpDulUapzDeuN3w"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Meu Sil\u00eancio (Ao Vivo)",
         "url": "https://open.spotify.com/album/086Jke99gK8bDLMFkgzGaj"
@@ -201,7 +201,7 @@
       "url": "https://open.spotify.com/track/0ycQtDnc4mOcefV6yyV6dm"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "No Sentimento em Bras\u00edlia Vol. 1 (Ao Vivo)",
         "url": "https://open.spotify.com/album/2MFNkulSNsrtxRWwBBvFdj"
@@ -217,7 +217,7 @@
       "url": "https://open.spotify.com/track/3DTAv7UcST4AdKr2U8uYsU"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Primavera",
         "url": "https://open.spotify.com/album/1rlJ0h1OLB2ebkeg00oUwe"
@@ -233,7 +233,7 @@
       "url": "https://open.spotify.com/track/3qe1l1SXlr1Vamkt0h3G9b"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Quarto 67 (Ao Vivo)",
         "url": "https://open.spotify.com/album/3APhFHDM0ZOkMaM08rN3qQ"
@@ -253,7 +253,7 @@
       "url": "https://open.spotify.com/track/22E5DzxkTROdxSmSz3kaIo"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "OS CARA MEXE",
         "url": "https://open.spotify.com/album/1CCeIkFtX3PQtfLiP1QjGx"
@@ -273,7 +273,7 @@
       "url": "https://open.spotify.com/track/7zDs8FbSIEdpy1rv13P6EP"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Voc\u00eas & Deus (Ao Vivo no Rio de Janeiro)",
         "url": "https://open.spotify.com/album/7fF43JKZ1MTkFiWRzrkzcn"
@@ -289,7 +289,7 @@
       "url": "https://open.spotify.com/track/6xQwzsTwW0GFeYfADodNsc"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Velhos H\u00e1bitos, Vol. 2 (Ao Vivo)",
         "url": "https://open.spotify.com/album/6Zvp9WWJTWzonuuAM9vA3L"
@@ -305,7 +305,7 @@
       "url": "https://open.spotify.com/track/7dNXSf4lS30n1lBfFavQK5"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Exigente",
         "url": "https://open.spotify.com/album/1uzvtWnZJsDV9gcUhQdRwx"
@@ -329,7 +329,7 @@
       "url": "https://open.spotify.com/track/3y1DTmkETpAhDePWF7Uiis"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Ao Vivo em Goi\u00e2nia - Ep.2",
         "url": "https://open.spotify.com/album/5cW3Mva0Gob5jJEbG157FF"
@@ -349,7 +349,7 @@
       "url": "https://open.spotify.com/track/05DdX8vwi9kiPbWr3fkeZp"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Pared\u00e3o do Nattan (Ao Vivo Em Fortaleza)",
         "url": "https://open.spotify.com/album/42CsFg3kxKccXG5YONxcaS"
@@ -369,7 +369,7 @@
       "url": "https://open.spotify.com/track/6bpIrlJ06Fb6amL5M9djmi"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Alian\u00e7a - Vol.2 (Ao Vivo)",
         "url": "https://open.spotify.com/album/1ejLnHri909csVlNncBvyD"
@@ -385,7 +385,7 @@
       "url": "https://open.spotify.com/track/43M2EwcFfSxthlO3E58Men"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Voc\u00eas & Deus, Vol. 1 (Ao Vivo no Rio de Janeiro)",
         "url": "https://open.spotify.com/album/1URfI21LdTBjIZoiVCV1rB"
@@ -401,7 +401,7 @@
       "url": "https://open.spotify.com/track/7gx504HCEsTgxmyPNov5Lh"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Um Pe\u00e3o Desse",
         "url": "https://open.spotify.com/album/43EVZuxIOSUXRtsffARn2X"
@@ -421,7 +421,7 @@
       "url": "https://open.spotify.com/track/1p2YiVHqQQB1ECpKiv9ZeN"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "O D\u00e9cimo Vol. 02 (Ao Vivo)",
         "url": "https://open.spotify.com/album/0AfnwegDE4N2E6l1Hiewfz"
@@ -437,7 +437,7 @@
       "url": "https://open.spotify.com/track/0MuzQYLoFUYqcy89hH8cDR"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Fora do Padr\u00e3o Vol. 01 (Ao Vivo)",
         "url": "https://open.spotify.com/album/2ePhRW37XiA1Fog7YsDZB4"
@@ -461,7 +461,7 @@
       "url": "https://open.spotify.com/track/332rqteO5O475UV5zgSKPQ"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Foi por Conveni\u00eancia",
         "url": "https://open.spotify.com/album/1xkOIj7siMBQZKzdFNwt0U"
@@ -477,7 +477,7 @@
       "url": "https://open.spotify.com/track/6niGCULksHzD0NHyX3zCuB"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Eu Te Seguro (Ao Vivo)",
         "url": "https://open.spotify.com/album/0BiJgzu0T1SJFR5ltwzsUg"
@@ -497,7 +497,7 @@
       "url": "https://open.spotify.com/track/587Lf3LyhC8smoFnNIQtn3"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "N\u00e3o \u00e9 Pressa, \u00e9 Press\u00e3o",
         "url": "https://open.spotify.com/album/0fkZZAJ0M0JvOqMZMHurWl"
@@ -521,7 +521,7 @@
       "url": "https://open.spotify.com/track/7DHAuCYRhuJVJPCwbFJA08"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "C\u00ea T\u00e1 Doido - Fortaleza (Ao Vivo)",
         "url": "https://open.spotify.com/album/0PsflSgbABRtt4obCObAJR"
@@ -549,7 +549,7 @@
       "url": "https://open.spotify.com/track/3zV5z415MPhWftZsBgN6uU"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Al\u00e9m Do Tempo",
         "url": "https://open.spotify.com/album/5wSMphnKqBeihlJzLaliuC"
@@ -569,7 +569,7 @@
       "url": "https://open.spotify.com/track/23AU70NKsQ4HfdSyd7lwZl"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Alian\u00e7a (Ao Vivo)",
         "url": "https://open.spotify.com/album/79cirjR79NfQdnMSWWepxF"
@@ -585,7 +585,7 @@
       "url": "https://open.spotify.com/track/60fJy1RTf7LaxcKbiX2oeq"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Role Perfeito (Ao Vivo)",
         "url": "https://open.spotify.com/album/5dRfhwO5qRFMld99PBrOvb"
@@ -605,7 +605,7 @@
       "url": "https://open.spotify.com/track/0EFt56Fw8g2KzsRQ8AcNcr"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Feito \u00c0 M\u00e3o",
         "url": "https://open.spotify.com/album/3ZqeqDoYXUEUvfdPkohMjl"
@@ -621,7 +621,7 @@
       "url": "https://open.spotify.com/track/0vKdIvvXWdvaQ2qPVchDWB"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "NATORA VOL. 2 (Ao Vivo)",
         "url": "https://open.spotify.com/album/5oOFQ0n4Mhdka97t8X91c2"
@@ -641,7 +641,7 @@
       "url": "https://open.spotify.com/track/7zDYXdkSlhHaPUBbXYsL3x"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Altas Modas (Ao Vivo)",
         "url": "https://open.spotify.com/album/59doVfwiWIHdhD7lKWpwGh"
@@ -661,7 +661,7 @@
       "url": "https://open.spotify.com/track/473DqaeIno75pBbp0bNrkT"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Saudade Estranha - Du Nada (Ao Vivo)",
         "url": "https://open.spotify.com/album/4oSSmxah3nxooXXpHiosbY"
@@ -677,7 +677,7 @@
       "url": "https://open.spotify.com/track/3LZcSnTOCRalXwMXvkZnLZ"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Cheiro De Culpado (Ao Vivo)",
         "url": "https://open.spotify.com/album/3hYI6LURMi5rdYRn9slfn6"
@@ -693,7 +693,7 @@
       "url": "https://open.spotify.com/track/6bor3RIvmpmz5c435liCs9"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Pe\u00e3o Todo Tatuado",
         "url": "https://open.spotify.com/album/1K4G4HwbkRTxwhlEOy9HWL"
@@ -713,7 +713,7 @@
       "url": "https://open.spotify.com/track/1wrA9K1P177mkPNt9BB2OZ"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Origens Vol. 1 (Ao Vivo)",
         "url": "https://open.spotify.com/album/3nqIQXOhx7hz2kCssaQ0OB"
@@ -729,7 +729,7 @@
       "url": "https://open.spotify.com/track/1rb6dLdRPapa0Br8RuBDoS"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Vai Cair \u00c1gua (Ao Vivo)",
         "url": "https://open.spotify.com/album/0Vesvt7F80ZEOkCluw6Op1"
@@ -749,7 +749,7 @@
       "url": "https://open.spotify.com/track/1Vsh9frTSsEwqwcbvZpItT"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Ele E Ela\u2764\ufe0f\u274c (Ao Vivo)",
         "url": "https://open.spotify.com/album/5lBt3UruEaHEnfLrIxr1sg"
@@ -769,7 +769,7 @@
       "url": "https://open.spotify.com/track/7rBBIdAFWC2m9mdCFrO42o"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Panda Sem Modera\u00e7\u00e3o (Ao Vivo)",
         "url": "https://open.spotify.com/album/5VVcZ4Ne2Tt9Bpj7QS7RrC"
@@ -793,7 +793,7 @@
       "url": "https://open.spotify.com/track/25CffgwZg6vlUdCsHJijZo"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Admita (Ao Vivo)",
         "url": "https://open.spotify.com/album/5LSlkNPGCk88r7UzXC33e2"
@@ -813,7 +813,7 @@
       "url": "https://open.spotify.com/track/2YKc5o2kQ6e1Pch1DwpjkO"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Caos De Algu\u00e9m (Ao Vivo)",
         "url": "https://open.spotify.com/album/1YUSSTubZOirrPOnGpt7gf"
@@ -829,7 +829,7 @@
       "url": "https://open.spotify.com/track/2zxgWjSwtiMOz5xx3m2rr4"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Velhos H\u00e1bitos, Vol. 2 (Ao Vivo)",
         "url": "https://open.spotify.com/album/6Zvp9WWJTWzonuuAM9vA3L"
@@ -845,7 +845,7 @@
       "url": "https://open.spotify.com/track/6Exec6nPRIwvAEu3N8pVnT"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Raiz BH (Ao Vivo / Deluxe)",
         "url": "https://open.spotify.com/album/5hQtrOJAUKLV1VmdoVv455"
@@ -865,7 +865,7 @@
       "url": "https://open.spotify.com/track/79nMK3bCPAzKd70WiHCv5S"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Ac\u00fastico (Ao Vivo)",
         "url": "https://open.spotify.com/album/2lmUmRXPsds8n2YU68dalX"
@@ -881,7 +881,7 @@
       "url": "https://open.spotify.com/track/2Hw0LzrD6ic8AckKBxJhiO"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Cru e sem frescura 5",
         "url": "https://open.spotify.com/album/1l09e4w0iZy4pWhow6EBvH"
@@ -897,7 +897,7 @@
       "url": "https://open.spotify.com/track/7Kto77d1szAiNXuYDRS6BS"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Quem Que T\u00e1",
         "url": "https://open.spotify.com/album/6AOYra2DSu2cs5tBUhpEbS"
@@ -917,7 +917,7 @@
       "url": "https://open.spotify.com/track/2kd04YGxY6v8t4HYztOHn7"
     },
     {
-      "added_at": "2026-11-20 01:36:28",
+      "added_at": "2026-12-04 03:00:41",
       "album": {
         "name": "Impulso (Ao Vivo)",
         "url": "https://open.spotify.com/album/7HIETAJyLMywY7JBGnlTYS"

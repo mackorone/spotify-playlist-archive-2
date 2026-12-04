@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-02-11",
-  "description": "L\u2019alternatif qu\u00e9b\u00e9cois \u00e0 plein volume. Photo: DVTR",
+  "description": "L\u2019alternatif qu\u00e9b\u00e9cois \u00e0 plein volume. Photo: Kamilou",
   "name": "ALT_QC",
   "tracks": [
     {
@@ -96,7 +96,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 210731,
       "name": "1 MILLION DE GENS",
       "url": "https://open.spotify.com/track/7uFuWGa55gb5o45QxFRLFM"
@@ -324,6 +324,24 @@
       "duration_ms": 177053,
       "name": "[USE ME] then [RE-USE ME]",
       "url": "https://open.spotify.com/track/2XbIOWSU6cnphMkBRBsU1P"
+    },
+    {
+      "album": {
+        "name": "A Song For You",
+        "url": "https://open.spotify.com/album/2WDNRUoBStk1zJigv71wGE"
+      },
+      "artists": [
+        {
+          "name": "Crystal Gazer",
+          "url": "https://open.spotify.com/artist/4W0qP8hN3Egp2J9lAKlQ0n"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 300029,
+      "name": "A Song For You",
+      "url": "https://open.spotify.com/track/7sWkqLo3R2QxtN6GSEBN1O"
     },
     {
       "album": {
@@ -3608,7 +3626,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 367386,
       "name": "Doldrums, Doldrums, Eviler Than the Devil",
       "url": "https://open.spotify.com/track/21B5u01vKRfYXg8jQqrO2g"
@@ -6598,7 +6616,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 205161,
       "name": "La fin du monde",
       "url": "https://open.spotify.com/track/6mWaPThaMStSYeh9Yp9RmR"
@@ -7056,6 +7074,24 @@
       "duration_ms": 228249,
       "name": "Le pendule",
       "url": "https://open.spotify.com/track/0EQcEzwL2UdewWsvBpR27u"
+    },
+    {
+      "album": {
+        "name": "Pour le peu qu'il nous reste",
+        "url": "https://open.spotify.com/album/46ssqXO2PAJ5GuEGhalyiU"
+      },
+      "artists": [
+        {
+          "name": "Zachary Tremblay",
+          "url": "https://open.spotify.com/artist/1KUpDe0SuJ0KVxyfVJaXUN"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173565,
+      "name": "Le peu qu'il nous reste",
+      "url": "https://open.spotify.com/track/1H7BM3h3ltZ41gb4W1tSBv"
     },
     {
       "album": {
@@ -8869,6 +8905,24 @@
     },
     {
       "album": {
+        "name": "All Over Creation",
+        "url": "https://open.spotify.com/album/4tJOajRL94PlACvfv9FesM"
+      },
+      "artists": [
+        {
+          "name": "Blinker The Star",
+          "url": "https://open.spotify.com/artist/62gHdE4F7Oh9tusku3vf9c"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 332280,
+      "name": "One More Candied Nut",
+      "url": "https://open.spotify.com/track/0TJ8U50K49BG7v6o91x86w"
+    },
+    {
+      "album": {
         "name": "Oolong tea",
         "url": "https://open.spotify.com/album/49HeQRAlR4a5f6JmMXcYab"
       },
@@ -8888,6 +8942,24 @@
       "duration_ms": 110240,
       "name": "Oolong tea",
       "url": "https://open.spotify.com/track/6PxaQxyfet4qf89FkeWqZg"
+    },
+    {
+      "album": {
+        "name": "Orange Crush",
+        "url": "https://open.spotify.com/album/7zEJ9OhZJLkuz6RgTanGHt"
+      },
+      "artists": [
+        {
+          "name": "Kamilou",
+          "url": "https://open.spotify.com/artist/2AGWEzhXzD8JhIYQdYRtr5"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157123,
+      "name": "Orange Crush",
+      "url": "https://open.spotify.com/track/08CLcGECKIgusDlkfEzExG"
     },
     {
       "album": {
@@ -11184,7 +11256,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 191008,
       "name": "si la vie",
       "url": "https://open.spotify.com/track/1MiuISad1YZsu4iWGcm44m"
@@ -12247,6 +12319,24 @@
     },
     {
       "album": {
+        "name": "toi",
+        "url": "https://open.spotify.com/album/5LeYwpOR3ksg5q9ptyhvcL"
+      },
+      "artists": [
+        {
+          "name": "110%",
+          "url": "https://open.spotify.com/artist/4e7fZNYDyxnVTtPq0NTP9t"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216000,
+      "name": "toi",
+      "url": "https://open.spotify.com/track/2RDma14EsSGFh9E4HfGLzV"
+    },
+    {
+      "album": {
         "name": "Toi mon unique d\u00e9sir",
         "url": "https://open.spotify.com/album/6mJ3JqXLDRVjGUkRj4BMzX"
       },
@@ -12832,7 +12922,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 201573,
       "name": "Une image en couleur",
       "url": "https://open.spotify.com/track/2qpbwbA9gpCEQjtetypHrg"

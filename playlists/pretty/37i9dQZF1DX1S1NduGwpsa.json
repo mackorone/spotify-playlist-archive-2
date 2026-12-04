@@ -1,13 +1,29 @@
 {
-  "description": "The best jazz new releases. Cover: Joshua Redman",
-  "num_followers": 170807,
+  "description": "The best jazz new releases. Cover: Jasmine Myra",
+  "num_followers": 170818,
   "original_name": "Jazz Club",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA9TEeAhgVhuOQ0NAi1H51AE5Ysw",
+  "snapshot_id": "AAAAAARCrnqJfD+u6+ad3A2vuHZLml7x",
   "tracks": [
+    {
+      "added_at": "2026-12-04 04:00:48",
+      "album": {
+        "name": "tide/turn",
+        "url": "https://open.spotify.com/album/3ApnXJcA96nweBeGq5xOfa"
+      },
+      "artists": [
+        {
+          "name": "Jasmine Myra",
+          "url": "https://open.spotify.com/artist/3OOAxdMJCLi7iAurDghYyK"
+        }
+      ],
+      "duration_ms": 360333,
+      "name": "tide/turn",
+      "url": "https://open.spotify.com/track/5jrMuimPWNwsedPROG21ld"
+    },
     {
       "added_at": "2026-11-27 04:00:37",
       "album": {
@@ -57,6 +73,22 @@
       "url": "https://open.spotify.com/track/2Tnvf01c6SPKWaLxTsHcFa"
     },
     {
+      "added_at": "2026-12-04 04:00:48",
+      "album": {
+        "name": "Casa",
+        "url": "https://open.spotify.com/album/1OV2xNlv5xgzjbEQT2F3iS"
+      },
+      "artists": [
+        {
+          "name": "Thomas Naim",
+          "url": "https://open.spotify.com/artist/7a1kUVqfVog6WvCtb65X6W"
+        }
+      ],
+      "duration_ms": 155880,
+      "name": "Casa",
+      "url": "https://open.spotify.com/track/1y0lJW2HeeRYQpm69OYumc"
+    },
+    {
       "added_at": "2026-11-27 04:00:37",
       "album": {
         "name": "Lord of Lords",
@@ -71,22 +103,6 @@
       "duration_ms": 268333,
       "name": "Lord of Lords",
       "url": "https://open.spotify.com/track/3AcvOxzSi4lcL5DJIg0VcX"
-    },
-    {
-      "added_at": "2026-11-27 04:00:37",
-      "album": {
-        "name": "reverie",
-        "url": "https://open.spotify.com/album/5bco4xpKFuybfx6JmbVDvj"
-      },
-      "artists": [
-        {
-          "name": "Jasmine Myra",
-          "url": "https://open.spotify.com/artist/3OOAxdMJCLi7iAurDghYyK"
-        }
-      ],
-      "duration_ms": 273653,
-      "name": "reverie",
-      "url": "https://open.spotify.com/track/6odzoNsTI3mBcjKnmNaoRJ"
     },
     {
       "added_at": "2026-11-27 04:00:37",
@@ -135,6 +151,38 @@
       "duration_ms": 262374,
       "name": "Childhood 277",
       "url": "https://open.spotify.com/track/6yKAbF1P3ELYRnIQjHmHEa"
+    },
+    {
+      "added_at": "2026-12-04 04:00:48",
+      "album": {
+        "name": "We Three Kings",
+        "url": "https://open.spotify.com/album/5DFS7zI66QKzyeVv9TMIcW"
+      },
+      "artists": [
+        {
+          "name": "Ezra Collective",
+          "url": "https://open.spotify.com/artist/5BRAUN0yN8557PLRZIr02W"
+        }
+      ],
+      "duration_ms": 321767,
+      "name": "We Three Kings",
+      "url": "https://open.spotify.com/track/36jJ9jgqLStz1S7nwRbWoV"
+    },
+    {
+      "added_at": "2026-12-04 04:00:48",
+      "album": {
+        "name": "Winter Weather",
+        "url": "https://open.spotify.com/album/7hSVprIp89MbL9fDFBivap"
+      },
+      "artists": [
+        {
+          "name": "Emilie-Claire Barlow",
+          "url": "https://open.spotify.com/artist/4doI7TR51c6DTaveTwpIkg"
+        }
+      ],
+      "duration_ms": 195587,
+      "name": "Winter Weather",
+      "url": "https://open.spotify.com/track/0hgyAxDTwlzWfrZvGmex2i"
     },
     {
       "added_at": "2026-11-27 04:00:37",
@@ -203,50 +251,6 @@
     {
       "added_at": "2026-11-27 04:00:37",
       "album": {
-        "name": "the Sound of Art",
-        "url": "https://open.spotify.com/album/7Mit6sJO0PT3XtICMqtTko"
-      },
-      "artists": [
-        {
-          "name": "Ferdi",
-          "url": "https://open.spotify.com/artist/1aX9ohWGCXmVvXNCKiRXpd"
-        },
-        {
-          "name": "disiz",
-          "url": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g"
-        }
-      ],
-      "duration_ms": 345685,
-      "name": "Surya",
-      "url": "https://open.spotify.com/track/2IQZJUcLTe6CcTZ4Ek6YI5"
-    },
-    {
-      "added_at": "2026-11-27 04:00:37",
-      "album": {
-        "name": "Kicks",
-        "url": "https://open.spotify.com/album/6r1iGGR9nHIdGJItNdAK8K"
-      },
-      "artists": [
-        {
-          "name": "Clothing Club",
-          "url": "https://open.spotify.com/artist/2Pk5ezzsGVBfmR0bH4gxBJ"
-        },
-        {
-          "name": "9ICK",
-          "url": "https://open.spotify.com/artist/6kHG4q4IIYCw3ijwWZs6Zx"
-        },
-        {
-          "name": "Mauricesax",
-          "url": "https://open.spotify.com/artist/4YvnZ5cfeBuJeIHB0U3hJf"
-        }
-      ],
-      "duration_ms": 134831,
-      "name": "Kicks",
-      "url": "https://open.spotify.com/track/6WR4wTQm5UPPhG1dtn3MCC"
-    },
-    {
-      "added_at": "2026-11-27 04:00:37",
-      "album": {
         "name": "Wainui Beach",
         "url": "https://open.spotify.com/album/6lg71RQM8jO1DfDIE6EKpo"
       },
@@ -259,6 +263,22 @@
       "duration_ms": 244487,
       "name": "Wainui Beach",
       "url": "https://open.spotify.com/track/4uaD45cvop4sT5DmtVN6c9"
+    },
+    {
+      "added_at": "2026-11-27 04:00:37",
+      "album": {
+        "name": "reverie",
+        "url": "https://open.spotify.com/album/5bco4xpKFuybfx6JmbVDvj"
+      },
+      "artists": [
+        {
+          "name": "Jasmine Myra",
+          "url": "https://open.spotify.com/artist/3OOAxdMJCLi7iAurDghYyK"
+        }
+      ],
+      "duration_ms": 273653,
+      "name": "reverie",
+      "url": "https://open.spotify.com/track/6odzoNsTI3mBcjKnmNaoRJ"
     },
     {
       "added_at": "2026-11-27 04:00:37",
@@ -363,26 +383,6 @@
     {
       "added_at": "2026-11-27 04:00:37",
       "album": {
-        "name": "Yekwini",
-        "url": "https://open.spotify.com/album/6fbrUU0GsxpZT5EZghfOWM"
-      },
-      "artists": [
-        {
-          "name": "Thomas Naim",
-          "url": "https://open.spotify.com/artist/7a1kUVqfVog6WvCtb65X6W"
-        },
-        {
-          "name": "Sch\u00e9razade",
-          "url": "https://open.spotify.com/artist/3ma9rtafrCvASmUy7WHsUh"
-        }
-      ],
-      "duration_ms": 228866,
-      "name": "Yekwini",
-      "url": "https://open.spotify.com/track/39lb8ajAZM5EOCmSRY4kc1"
-    },
-    {
-      "added_at": "2026-11-27 04:00:37",
-      "album": {
         "name": "Elene's Song",
         "url": "https://open.spotify.com/album/6NfCNtv2UyO0Cvw4WQCygX"
       },
@@ -435,6 +435,50 @@
       "duration_ms": 243200,
       "name": "As Time Goes By",
       "url": "https://open.spotify.com/track/0R5j6ygRWhHhArjrsokvgW"
+    },
+    {
+      "added_at": "2026-11-27 04:00:37",
+      "album": {
+        "name": "Kicks",
+        "url": "https://open.spotify.com/album/6r1iGGR9nHIdGJItNdAK8K"
+      },
+      "artists": [
+        {
+          "name": "Clothing Club",
+          "url": "https://open.spotify.com/artist/2Pk5ezzsGVBfmR0bH4gxBJ"
+        },
+        {
+          "name": "9ICK",
+          "url": "https://open.spotify.com/artist/6kHG4q4IIYCw3ijwWZs6Zx"
+        },
+        {
+          "name": "Mauricesax",
+          "url": "https://open.spotify.com/artist/4YvnZ5cfeBuJeIHB0U3hJf"
+        }
+      ],
+      "duration_ms": 134831,
+      "name": "Kicks",
+      "url": "https://open.spotify.com/track/6WR4wTQm5UPPhG1dtn3MCC"
+    },
+    {
+      "added_at": "2026-11-27 04:00:37",
+      "album": {
+        "name": "the Sound of Art",
+        "url": "https://open.spotify.com/album/7Mit6sJO0PT3XtICMqtTko"
+      },
+      "artists": [
+        {
+          "name": "Ferdi",
+          "url": "https://open.spotify.com/artist/1aX9ohWGCXmVvXNCKiRXpd"
+        },
+        {
+          "name": "disiz",
+          "url": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g"
+        }
+      ],
+      "duration_ms": 345685,
+      "name": "Surya",
+      "url": "https://open.spotify.com/track/2IQZJUcLTe6CcTZ4Ek6YI5"
     },
     {
       "added_at": "2026-11-27 04:00:37",
@@ -511,6 +555,26 @@
       "duration_ms": 310973,
       "name": "But Not For Me",
       "url": "https://open.spotify.com/track/0Ls0HlOqQtCpoPwUu5yLzc"
+    },
+    {
+      "added_at": "2026-11-27 04:00:37",
+      "album": {
+        "name": "Yekwini",
+        "url": "https://open.spotify.com/album/6fbrUU0GsxpZT5EZghfOWM"
+      },
+      "artists": [
+        {
+          "name": "Thomas Naim",
+          "url": "https://open.spotify.com/artist/7a1kUVqfVog6WvCtb65X6W"
+        },
+        {
+          "name": "Sch\u00e9razade",
+          "url": "https://open.spotify.com/artist/3ma9rtafrCvASmUy7WHsUh"
+        }
+      ],
+      "duration_ms": 228866,
+      "name": "Yekwini",
+      "url": "https://open.spotify.com/track/39lb8ajAZM5EOCmSRY4kc1"
     },
     {
       "added_at": "2026-11-27 04:00:37",
@@ -691,26 +755,6 @@
     {
       "added_at": "2026-11-27 04:00:37",
       "album": {
-        "name": "Sax Track",
-        "url": "https://open.spotify.com/album/05OI5HSR5RtKe4N0s1vDXE"
-      },
-      "artists": [
-        {
-          "name": "Tour-Maubourg",
-          "url": "https://open.spotify.com/artist/7sbDfGq4RVRz6cEt5PH4Su"
-        },
-        {
-          "name": "Cyan Lu",
-          "url": "https://open.spotify.com/artist/7iEZxg7glVG3AzqMIkpEYg"
-        }
-      ],
-      "duration_ms": 314892,
-      "name": "Sax Track",
-      "url": "https://open.spotify.com/track/7qhVqs4kdA7CBHiurhd6Mk"
-    },
-    {
-      "added_at": "2026-11-27 04:00:37",
-      "album": {
         "name": "Forgiveness",
         "url": "https://open.spotify.com/album/09xy1Zk3SuaGaH5sRkggCT"
       },
@@ -723,22 +767,6 @@
       "duration_ms": 362476,
       "name": "Forgiveness",
       "url": "https://open.spotify.com/track/4qJnaCEOhxBz6kiMHerXDE"
-    },
-    {
-      "added_at": "2026-11-27 04:00:37",
-      "album": {
-        "name": "christmas dream",
-        "url": "https://open.spotify.com/album/2JWdOmygDfiRzazzfGGomt"
-      },
-      "artists": [
-        {
-          "name": "aron!",
-          "url": "https://open.spotify.com/artist/5rCTkyHZUIUcPwKwIz8YOg"
-        }
-      ],
-      "duration_ms": 182549,
-      "name": "it's the most wonderful time of the year",
-      "url": "https://open.spotify.com/track/6ozYsjpGOTCgsQg77xvHaX"
     },
     {
       "added_at": "2026-11-27 04:00:37",
@@ -943,6 +971,22 @@
     {
       "added_at": "2026-11-27 04:00:37",
       "album": {
+        "name": "christmas dream",
+        "url": "https://open.spotify.com/album/2JWdOmygDfiRzazzfGGomt"
+      },
+      "artists": [
+        {
+          "name": "aron!",
+          "url": "https://open.spotify.com/artist/5rCTkyHZUIUcPwKwIz8YOg"
+        }
+      ],
+      "duration_ms": 182549,
+      "name": "it's the most wonderful time of the year",
+      "url": "https://open.spotify.com/track/6ozYsjpGOTCgsQg77xvHaX"
+    },
+    {
+      "added_at": "2026-11-27 04:00:37",
+      "album": {
         "name": "I Guess That\u2019s What Love Can Do",
         "url": "https://open.spotify.com/album/5u4hdsG3MgD11Qw4XXVlfY"
       },
@@ -987,34 +1031,6 @@
     {
       "added_at": "2026-11-27 04:00:37",
       "album": {
-        "name": "Sextan Bucket",
-        "url": "https://open.spotify.com/album/31JfQ2JfmnjID4AmmErkA8"
-      },
-      "artists": [
-        {
-          "name": "Monty Alexander",
-          "url": "https://open.spotify.com/artist/30V1rKijENF5MFcGidInfh"
-        },
-        {
-          "name": "Luke Sellick",
-          "url": "https://open.spotify.com/artist/4JmBOPedbbGZPb4hwcQy1S"
-        },
-        {
-          "name": "Jason Brown",
-          "url": "https://open.spotify.com/artist/0WSt6xUyHBsceCqUgcZTiv"
-        },
-        {
-          "name": "Bobby Thomas Jr.",
-          "url": "https://open.spotify.com/artist/1LBIHUhctWa6uNPFRdxPkt"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "Sextan Bucket",
-      "url": "https://open.spotify.com/track/5WKEoxwAqPPSQvkttcvjOx"
-    },
-    {
-      "added_at": "2026-11-27 04:00:37",
-      "album": {
         "name": "At Last",
         "url": "https://open.spotify.com/album/4JmunSVZjllauUkJO9abyi"
       },
@@ -1043,26 +1059,6 @@
       "duration_ms": 289670,
       "name": "Just a Little Lovin\u2019",
       "url": "https://open.spotify.com/track/6CSgYGyNf2JQpnx1K4DFzw"
-    },
-    {
-      "added_at": "2026-11-27 04:00:37",
-      "album": {
-        "name": "Days Begin To Sing",
-        "url": "https://open.spotify.com/album/02Wod8VLumZiz6Qlr1vynH"
-      },
-      "artists": [
-        {
-          "name": "Linda Sikhakhane",
-          "url": "https://open.spotify.com/artist/21Vw6haIClrf19wKkA68on"
-        },
-        {
-          "name": "Omagugu",
-          "url": "https://open.spotify.com/artist/3fOgc0hcEUZjOuhvGEise4"
-        }
-      ],
-      "duration_ms": 284066,
-      "name": "Days Begin To Sing",
-      "url": "https://open.spotify.com/track/28UYnzAaPLrglxCtr1tGrg"
     },
     {
       "added_at": "2026-11-27 04:00:37",
@@ -1119,22 +1115,6 @@
       "duration_ms": 104320,
       "name": "Make it happen.",
       "url": "https://open.spotify.com/track/3hJPYF19ISp9ct7I2fiU5j"
-    },
-    {
-      "added_at": "2026-11-27 04:00:37",
-      "album": {
-        "name": "Where moments wait",
-        "url": "https://open.spotify.com/album/4YHht6wVxHw5xXgN5yIc4f"
-      },
-      "artists": [
-        {
-          "name": "Okvsho",
-          "url": "https://open.spotify.com/artist/30b8dNhkUcfPVsDbwyXlC9"
-        }
-      ],
-      "duration_ms": 204198,
-      "name": "Where moments wait",
-      "url": "https://open.spotify.com/track/2iCLQ0ijBjOSWGx4uUEUh4"
     },
     {
       "added_at": "2026-11-27 04:00:37",

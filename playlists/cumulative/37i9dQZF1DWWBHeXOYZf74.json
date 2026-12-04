@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2019-07-30",
-  "description": "Genre-less. Quality first always. Cover: Erika de Casier",
+  "description": "Genre-less. Quality first always. Cover: Junior Mesa",
   "name": "POLLEN",
   "tracks": [
     {
@@ -1352,7 +1352,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 239993,
       "name": "4510",
       "url": "https://open.spotify.com/track/6Jbjy3y0nH2c4E739q6TmC"
@@ -1656,6 +1656,28 @@
       "duration_ms": 181639,
       "name": "50/50",
       "url": "https://open.spotify.com/track/3ANR48a5B76FjAWpmsHwrF"
+    },
+    {
+      "album": {
+        "name": "5432! (feat. Erick the Architect)",
+        "url": "https://open.spotify.com/album/2kAo2wQPd2ACQiOf9XSQts"
+      },
+      "artists": [
+        {
+          "name": "Barry Can't Swim",
+          "url": "https://open.spotify.com/artist/0vTVU0KH0CVzijsoKGsTPl"
+        },
+        {
+          "name": "Erick the Architect",
+          "url": "https://open.spotify.com/artist/2mQLwfvZtvtTbipKn3xHmK"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203693,
+      "name": "5432! (feat. Erick the Architect)",
+      "url": "https://open.spotify.com/track/6ognsNkoRGcvG1qD5wkzWx"
     },
     {
       "album": {
@@ -2233,6 +2255,24 @@
     },
     {
       "album": {
+        "name": "eye/spy/skinwalker",
+        "url": "https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK"
+      },
+      "artists": [
+        {
+          "name": "Junior Mesa",
+          "url": "https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 112818,
+      "name": "a toast with the enemy",
+      "url": "https://open.spotify.com/track/1il5nl40SpFhQx1x10A8z9"
+    },
+    {
+      "album": {
         "name": "A1",
         "url": "https://open.spotify.com/album/4kRHyTMRGhBcDDRHUxQz7p"
       },
@@ -2744,7 +2784,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 116756,
       "name": "AHHHH***",
       "url": "https://open.spotify.com/track/09ovKflFL3KRcFvNMnM7aj"
@@ -4568,7 +4608,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 173804,
       "name": "Another State",
       "url": "https://open.spotify.com/track/5OqtHvor33lxu7eqVWy8lZ"
@@ -6700,6 +6740,24 @@
       "duration_ms": 237026,
       "name": "Be Honest",
       "url": "https://open.spotify.com/track/1GDe2pacTrpqTvJANhWRXy"
+    },
+    {
+      "album": {
+        "name": "Be There",
+        "url": "https://open.spotify.com/album/4hHcPkJNlBQhNAmnYKNVbf"
+      },
+      "artists": [
+        {
+          "name": "sometimes jah",
+          "url": "https://open.spotify.com/artist/2zFpubfv126GUSy7IvKoxQ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 280403,
+      "name": "Be There",
+      "url": "https://open.spotify.com/track/3ZK4hlB2Hfhf60nYssbJ1X"
     },
     {
       "album": {
@@ -12704,7 +12762,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 286378,
       "name": "Clarice My Dear",
       "url": "https://open.spotify.com/track/0ii5661sR1V6PVSTE8OyFJ"
@@ -25492,7 +25550,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 187709,
       "name": "Girlfriend",
       "url": "https://open.spotify.com/track/1TL63QISHYXzqPPBESPzQf"
@@ -32888,7 +32946,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 277714,
       "name": "IF ONLY",
       "url": "https://open.spotify.com/track/6OqosV4EUfxY0mOF8aKk9W"
@@ -34084,6 +34142,24 @@
       "duration_ms": 191225,
       "name": "Irresponsible",
       "url": "https://open.spotify.com/track/0SYpRF77aDTsKEaVfPyfwg"
+    },
+    {
+      "album": {
+        "name": "iRRidescent",
+        "url": "https://open.spotify.com/album/2xBdSroJxE8gDqVtkiaN0C"
+      },
+      "artists": [
+        {
+          "name": "Smino",
+          "url": "https://open.spotify.com/artist/1ybINI1qPiFbwDXamRtwxD"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "iRRidescent",
+      "url": "https://open.spotify.com/track/3J6JZ1qM7roOnjhDK835va"
     },
     {
       "album": {
@@ -37688,7 +37764,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 170786,
       "name": "Lichen Trip",
       "url": "https://open.spotify.com/track/3nyh5bHX5ZaOI0IOi9hAtF"
@@ -41460,7 +41536,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 317480,
       "name": "Maybe",
       "url": "https://open.spotify.com/track/0Od0JSjrcDmahzUiB5QepD"
@@ -41656,6 +41732,32 @@
       "duration_ms": 178266,
       "name": "Meagan Good",
       "url": "https://open.spotify.com/track/59LmAQrsS5O64n90EaTQUf"
+    },
+    {
+      "album": {
+        "name": "Meant 2 Be",
+        "url": "https://open.spotify.com/album/6FXcH6VZlOoSQZhtg0HtqO"
+      },
+      "artists": [
+        {
+          "name": "Starker",
+          "url": "https://open.spotify.com/artist/1wILzP7hd3uYuYZhMce7kI"
+        },
+        {
+          "name": "YL",
+          "url": "https://open.spotify.com/artist/6wnMFZFfsoJCOH4lVl5hGr"
+        },
+        {
+          "name": "DJ Skizz",
+          "url": "https://open.spotify.com/artist/1uD648fAShu4AT1hO43EFf"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 100253,
+      "name": "Meant 2 Be",
+      "url": "https://open.spotify.com/track/3Wov4ttdEA7PsqjbG8kJWe"
     },
     {
       "album": {
@@ -44256,6 +44358,32 @@
       "duration_ms": 177782,
       "name": "my way (w/ Rico Nasty & Kanii)",
       "url": "https://open.spotify.com/track/0MIJyhl23TYo8HBVcLxx0Y"
+    },
+    {
+      "album": {
+        "name": "Babylon",
+        "url": "https://open.spotify.com/album/4L3rNOGiNwXAVy7q1drV8s"
+      },
+      "artists": [
+        {
+          "name": "Rockie Rode",
+          "url": "https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE"
+        },
+        {
+          "name": "Samba Jean-Baptiste",
+          "url": "https://open.spotify.com/artist/7nfBxjb99prCqaT3wk87u5"
+        },
+        {
+          "name": "Izzy Goldbow",
+          "url": "https://open.spotify.com/artist/1hdpTtLAyASD4EhAumECbj"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176506,
+      "name": "My Way Or The Highway",
+      "url": "https://open.spotify.com/track/44kaVfH682pZGMJau7RMnu"
     },
     {
       "album": {
@@ -47935,6 +48063,24 @@
     },
     {
       "album": {
+        "name": "The Perfect Place",
+        "url": "https://open.spotify.com/album/0bTI3svv8RcMTzdjbGj1QL"
+      },
+      "artists": [
+        {
+          "name": "Zukovstheworld",
+          "url": "https://open.spotify.com/artist/0ybwRrGnCsrDOglPdosrqV"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150925,
+      "name": "Ordinary Voices",
+      "url": "https://open.spotify.com/track/3JlwwfSO6HJRM0VWTIygFF"
+    },
+    {
+      "album": {
         "name": "Spilligion",
         "url": "https://open.spotify.com/album/2L13Kv0sx6GPAHo7QTZLAy"
       },
@@ -48156,6 +48302,32 @@
       "duration_ms": 152999,
       "name": "Out of Time",
       "url": "https://open.spotify.com/track/6n7U8NLltXUqn7fhQ1q3Dj"
+    },
+    {
+      "album": {
+        "name": "Out Of Time (#SaveSoil)",
+        "url": "https://open.spotify.com/album/2GvrD1JJnzWCK62RUiLkbb"
+      },
+      "artists": [
+        {
+          "name": "Sid Sriram",
+          "url": "https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN"
+        },
+        {
+          "name": "Baby Rose",
+          "url": "https://open.spotify.com/artist/6Z4JcgqrqgysyHIPRtDIHo"
+        },
+        {
+          "name": "WondaGurl",
+          "url": "https://open.spotify.com/artist/43Pidv3EujM1Q6woVw4Jy0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147938,
+      "name": "Out Of Time (#SaveSoil)",
+      "url": "https://open.spotify.com/track/5zu8g394hxQMV61bpbRU7g"
     },
     {
       "album": {
@@ -55402,7 +55574,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 161529,
       "name": "Savior",
       "url": "https://open.spotify.com/track/5A6FYlGCZUl8G8twvSdUZP"
@@ -68057,6 +68229,24 @@
     },
     {
       "album": {
+        "name": "eye/spy/skinwalker",
+        "url": "https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK"
+      },
+      "artists": [
+        {
+          "name": "Junior Mesa",
+          "url": "https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166000,
+      "name": "ur over reactin",
+      "url": "https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7"
+    },
+    {
+      "album": {
         "name": "ULTRAVIOLET",
         "url": "https://open.spotify.com/album/1Q4BFGy2pejAKq29Z13ZRT"
       },
@@ -68642,6 +68832,24 @@
       "duration_ms": 262335,
       "name": "Vivid Light",
       "url": "https://open.spotify.com/track/5AvrkGFKSu7Hj66y7BPiBE"
+    },
+    {
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187906,
+      "name": "VOGUE",
+      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
     },
     {
       "album": {
@@ -69900,7 +70108,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 141622,
       "name": "We'll Never Be This Young Again",
       "url": "https://open.spotify.com/track/0cCyMQoRm3ofgJVb26APSn"

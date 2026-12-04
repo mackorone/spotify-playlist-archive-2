@@ -4,7 +4,7 @@
 
 > Le R&B français, nouvelle ère\. Photo : DAKEEZ
 
-843 songs - 1 day 15 hr 27 min
+843 songs - 1 day 15 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -795,8 +795,8 @@
 | [Tout se sait](https://open.spotify.com/track/3AwtCxUXJfQqy2mwWVRzTl) | [Lyna Mahyem](https://open.spotify.com/artist/0Yj3N31EWXHc6e3eDyJPLP), [Imen Es](https://open.spotify.com/artist/7CW7QdOgRStOg7JktRuZ3E) | [Tout se sait](https://open.spotify.com/album/4HopVoWJplseTouNu1qJnU) | 3:32 | 2026-01-15 | 2026-02-27 |
 | [Toxic](https://open.spotify.com/track/69YKkqBo1RGZzW6z3cBfiQ) | [Djeneva](https://open.spotify.com/artist/74Bk9HuRAbkzv775XaTS2E) | [Djene's Room](https://open.spotify.com/album/2Cw6MkVoG0jxOfywMc9zyE) | 2:48 | 2024-12-05 | 2025-01-17 |
 | [TPMP](https://open.spotify.com/track/5c99frMDxk1WXXhyd9jdHb) | [Lyna Mahyem](https://open.spotify.com/artist/0Yj3N31EWXHc6e3eDyJPLP) | [TPMP](https://open.spotify.com/album/4Z2k0UlODEiPW49gbqL7AT) | 2:42 | 2024-01-11 | 2024-05-17 |
-| [Track 12](https://open.spotify.com/track/269DbrTGcrViFXKbNw7per) | [SenSey'](https://open.spotify.com/artist/23u2dvae3e0f3caJSqdlN5) | [De retour à Konoha](https://open.spotify.com/album/06EMw6WnmOqIuiFufY7eYg) | 0:00 | 2026-12-03 |  |
 | [Trahison](https://open.spotify.com/track/4KlcmzQslGv5RDpGLEykG9) | [Maïssa](https://open.spotify.com/artist/2E1HBeu5oSprLnGtpuEv1Y) | [Pièce Maîtresse](https://open.spotify.com/album/3ZAiBEiCKVYwdeiWHEYIU3) | 2:56 | 2023-10-26 | 2023-12-08 |
+| [TRAHISON](https://open.spotify.com/track/269DbrTGcrViFXKbNw7per) | [SenSey'](https://open.spotify.com/artist/23u2dvae3e0f3caJSqdlN5) | [De retour à Konoha](https://open.spotify.com/album/06EMw6WnmOqIuiFufY7eYg) | 3:03 | 2026-12-03 |  |
 | [TRASH](https://open.spotify.com/track/1hxmWeKn0vU5Re70KXEUhy) | [Sassy](https://open.spotify.com/artist/7xctvxd7HiY2nLko37YEx2), [Mkz03](https://open.spotify.com/artist/74v95iW9MSTppigeI0g5Fi) | [TRASH](https://open.spotify.com/album/4ZDOGNZRO5uWmSXiFLwTn8) | 3:30 | 2023-12-21 | 2024-03-01 |
 | [Trop tard](https://open.spotify.com/track/01OI74TG0wEOVmdYrrnNfW) | [Maïssa](https://open.spotify.com/artist/2E1HBeu5oSprLnGtpuEv1Y) | [Trop tard](https://open.spotify.com/album/2kuJP4EdXHAB8avJAQFkVH) | 3:48 | 2022-11-24 | 2023-02-03 |
 | [Tsunami](https://open.spotify.com/track/2wA8FxoYNLqnxEBUDNmbsD) | [RnBoi](https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc) | [Tsunami](https://open.spotify.com/album/2j2iLEhv90kjq66vEnOZVV) | 2:07 | 2025-02-27 | 2025-04-11 |

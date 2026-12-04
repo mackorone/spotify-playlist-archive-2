@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUUPO0Sbx2CM.md) - [plain]
 
 > You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now\. 🪩🕺🏽
 
-[Spotify](https://open.spotify.com/user/spotify) - 242,325 likes - 100 songs - 5 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 242,328 likes - 100 songs - 5 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -90,8 +90,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUUPO0Sbx2CM.md) - [plain]
 | 80 | [Correré \- Remix](https://open.spotify.com/track/740Uk4GQZxX8sLPmSeuQ5H) | [KA2SH](https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT), [Lairos](https://open.spotify.com/artist/527mUtlGTEtRGRXXoF1EGF) | [S150](https://open.spotify.com/album/5whPA51SEtnmoHEfCe82sb) | 3:14 |
 | 81 | [GRACE OF GOD \- GOSPEL AMAPIANO](https://open.spotify.com/track/6wWkqH634OUM6Hm2bwDtli) | [Hkmk](https://open.spotify.com/artist/0Tze8Gw1ML0ApNSPytouXg), [GOSPEL DRILL](https://open.spotify.com/artist/6yAw8fwJ63yyaCQMBz3W8n), [LOGDRUM.MP3](https://open.spotify.com/artist/5210wpbS1RfkGrYyylRTgj) | [GRACE OF GOD](https://open.spotify.com/album/49ckozfEQnoxWzqcYvZMKc) | 2:44 |
 | 82 | [FOREVER](https://open.spotify.com/track/4513QEtGKMQ2OYnJEa1jlG) | [Nathan G](https://open.spotify.com/artist/5sY89xuf8fkENxCnGT3d6P) | [FOREVER](https://open.spotify.com/album/4S80CkwQ8lpwX69leEAHat) | 3:07 |
-| 83 | [Better Off \(Ok Evan Remix\)](https://open.spotify.com/track/1ybhxQzinBAIKAVKMeLDUG) | [Rachel Jane](https://open.spotify.com/artist/42LKoMQUXBn37kdDeXarFJ), [Ok Evan](https://open.spotify.com/artist/5iJUXaFSPL6usNmx30GNuP) | [Better Off \(Ok Evan Remix\)](https://open.spotify.com/album/0b9m6JPv4MEJGMoeis9TDA) | 2:54 |
-| 84 | [HOLY](https://open.spotify.com/track/5h4hjkImb5c9ewpOiZIkU6) | [Ki Alexis](https://open.spotify.com/artist/5qQlhqqrbs8kTsaq7yBOch) | [HOLY](https://open.spotify.com/album/4f4tqDPM23OYNrYO0sUBuR) | 3:01 |
+| 83 | [HOLY](https://open.spotify.com/track/5h4hjkImb5c9ewpOiZIkU6) | [Ki Alexis](https://open.spotify.com/artist/5qQlhqqrbs8kTsaq7yBOch) | [HOLY](https://open.spotify.com/album/4f4tqDPM23OYNrYO0sUBuR) | 3:01 |
+| 84 | [Better Off \(Ok Evan Remix\)](https://open.spotify.com/track/1ybhxQzinBAIKAVKMeLDUG) | [Rachel Jane](https://open.spotify.com/artist/42LKoMQUXBn37kdDeXarFJ), [Ok Evan](https://open.spotify.com/artist/5iJUXaFSPL6usNmx30GNuP) | [Better Off \(Ok Evan Remix\)](https://open.spotify.com/album/0b9m6JPv4MEJGMoeis9TDA) | 2:54 |
 | 85 | [Medicine](https://open.spotify.com/track/55kS26xTTdBhQyMVbIlOHW) | [Civilized Creature](https://open.spotify.com/artist/3EVrJVoKTnzDkXhjtHC907), [Christian Singleton](https://open.spotify.com/artist/5KGTTFuyg5XfMMep5hTokE) | [Medicine](https://open.spotify.com/album/1N1WyvdhOBKsKgqwPGBMRk) | 2:58 |
 | 86 | [Seen](https://open.spotify.com/track/389KvTzmyE1B7lSQfzva9n) | [WE ARE ONE](https://open.spotify.com/artist/3c45wqHSEIsm43MNvb5Ifd) | [Seen](https://open.spotify.com/album/10wcPx1WEMKA7ch9MY1cxn) | 3:36 |
 | 87 | [Worship You](https://open.spotify.com/track/5ycozZUhfqJ7hAkPTg8LKC) | [Grace George](https://open.spotify.com/artist/5twhJoJJtAOsHl6KQjji8Z) | [Worship You](https://open.spotify.com/album/1KIa8LWo1nxxx8MO21tzQi) | 3:03 |

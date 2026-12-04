@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,551 songs - 12 day 22 hr 36 min
+5,552 songs - 12 day 22 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -479,6 +479,7 @@
 | [Best Music Ever Edited](https://open.spotify.com/track/4xixLfWDornzt1eKfcIKCi) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Best Music](https://open.spotify.com/album/7MTHw4nXXx8QfsaKXJZSVp) | 2:34 | 2025-09-19 |  |
 | [Best Music Ever Edited \(another\)](https://open.spotify.com/track/2bp0gnwoqEQwUKGu958DjQ) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Best Music](https://open.spotify.com/album/7MTHw4nXXx8QfsaKXJZSVp) | 2:44 | 2025-09-19 |  |
 | [Bet](https://open.spotify.com/track/5o6HbzXzzVgZFGD3CP9jaX) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Le 20 Parole in Slang Più Virali del 2025 \(Se Non Le Usi, Sei Fuori!\)](https://open.spotify.com/album/69RjNyMSGbTMcHDf8psNgs) | 2:04 | 2025-09-17 |  |
+| [Betrayer](https://open.spotify.com/track/6W16hXY77kRPe3PKZ2eZkE) | [DJAR3K](https://open.spotify.com/artist/5ALUe1gls6ACDZjlmpFRo8) | [Betrayer](https://open.spotify.com/album/2Og3i4xp6eSGHCpEe20KSU) | 5:56 | 2026-12-04 |  |
 | [Bette Davis Eyes](https://open.spotify.com/track/0odIT9B9BvOCnXfS0e4lB5) | [Kim Carnes](https://open.spotify.com/artist/5PN2aHIvLEM98XIorsPMhE) | [Mistaken Identity](https://open.spotify.com/album/3iMwQk5yE0UDDKbLCdcxZA) | 3:48 | 2026-11-03 |  |
 | [Better Day](https://open.spotify.com/track/6noFVkavNOXKDrLGDY8TwZ) | [Guilherme Resende](https://open.spotify.com/artist/3WTCGIL67DASnxYb76coyw) | [Better Day](https://open.spotify.com/album/01zk0chCLxGkzycreINElD) | 5:12 | 2025-12-17 |  |
 | [Better Man](https://open.spotify.com/track/1VV4L1gBfvLWJKc0aw5s2t) | [Big Honey](https://open.spotify.com/artist/0lOuO0LNPQEvNLfMzfkCd5) | [Better Man](https://open.spotify.com/album/5LRVJjqaojPvub3GNmHZRU) | 3:26 | 2025-11-19 |  |

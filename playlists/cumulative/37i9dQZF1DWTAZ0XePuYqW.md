@@ -2,9 +2,9 @@
 
 ### [Bounce](https://open.spotify.com/playlist/37i9dQZF1DWTAZ0XePuYqW)
 
-> DijahSB's got that big energy.
+> Don Toliver's got that big energy.
 
-710 songs - 1 day 11 hr 34 min
+711 songs - 1 day 11 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -668,6 +668,7 @@
 | [Vent](https://open.spotify.com/track/4yMXKeuRDOIzrh3fBiJYds) | [NOIT](https://open.spotify.com/artist/7tP7gxk3jhX8DWrl3thctC) | [Vent](https://open.spotify.com/album/5wr0mILtj1RIw3ig141YpU) | 2:56 | 2024-04-19 | 2025-07-26 |
 | [Village Ram](https://open.spotify.com/track/3Qr9NEEeMSac6uCUm8H1WL) | [Charly Black](https://open.spotify.com/artist/5sK8BsvyDl4TFA6KaBf8or), [Lady Lava](https://open.spotify.com/artist/3WJps7HNM1yNBed5t6ptQJ) | [Village Ram](https://open.spotify.com/album/4gJEaLS5yTPYvvT5sCzKJd) | 2:36 | 2023-09-15 | 2024-01-13 |
 | [Vir@l](https://open.spotify.com/track/13TU2ShSBhT6WBoNRCksUT) | [Lou Val](https://open.spotify.com/artist/6u3PN3PCsWLGsw1OffKQ2F) | [Vir@l](https://open.spotify.com/album/4rJO7tbYJbcD67nghMw4sI) | 3:01 | 2025-10-04 | 2026-07-11 |
+| [VOGUE](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 | 2026-12-04 |  |
 | [VOU PRO BAILE](https://open.spotify.com/track/5vUVtAC7yRjDVSEFUZsrXH) | [4Korners](https://open.spotify.com/artist/3OkT1SRceq0PfwGWmTvFab), [Bia](https://open.spotify.com/artist/1hh8ITRHu6SO6Zgyqmvkj1) | [VOU PRO BAILE](https://open.spotify.com/album/4r9suOtnZ62lSOEwUhtHhN) | 2:09 | 2026-02-27 | 2026-07-11 |
 | [Vuki Vuki](https://open.spotify.com/track/44NsSvtQGQHGNxVcckgO1J) | [Tiagz](https://open.spotify.com/artist/4DMkrFIqGXLycc4YLYTn1i) | [Vuki Vuki](https://open.spotify.com/album/2cnVmcXFf3a2jzclTjn9MI) | 1:58 | 2023-09-02 | 2024-02-17 |
 | [Wagashi](https://open.spotify.com/track/5ifi0DNboZVQjOgZrZyDpB) | [BXKS](https://open.spotify.com/artist/2YEOMpI5fq8pz4BeJjoAsQ) | [Wagashi](https://open.spotify.com/album/3Izy2Hdi68EcgQScKajavq) | 1:56 | 2024-11-08 | 2025-05-17 |

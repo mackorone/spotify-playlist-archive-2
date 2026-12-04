@@ -4,7 +4,7 @@
 
 > Uplifting scores and soundtracks to make your heart happy.
 
-97 songs - 5 hr 32 min
+98 songs - 5 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -72,6 +72,7 @@
 | [Raiders March](https://open.spotify.com/track/5duZVZ4m1TaJDTCbeHG8TG) | [John Williams](https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb) | [Indiana Jones and the Kingdom of the Crystal Skull \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/0oLE7gLc5TVEsJzuY6Dxf5) | 5:05 | 2022-07-13 | 2024-04-19 |
 | [Rey's Theme](https://open.spotify.com/track/5wsHtmFHWntJzcN6n8ivjd) | [John Williams](https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb) | [Star Wars: The Force Awakens \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3fUKGTsiYL1kSroBWBLmmR) | 3:11 | 2021-01-29 |  |
 | [Score Suite \(From "A Beautiful Day in the Neighborhood" Soundtrack\)](https://open.spotify.com/track/4jVaVybiUiKHPd0SxfU3ZK) | [Nate Heller](https://open.spotify.com/artist/1upi0p1RPmbUDRvbDjxNKn) | [A Beautiful Day in the Neighborhood \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6ivFRy56HgNNiwYeeTdIIa) | 4:46 | 2021-01-29 |  |
+| [Season of Glass \- Dallas Waltz](https://open.spotify.com/track/1Vaj5RdX8mJa8nYr8eJdGZ) | [The Behemoth! Collective](https://open.spotify.com/artist/6HTXMXDCWGCb67hXXdRyFb), [Emily Bear](https://open.spotify.com/artist/0K1ilFOGrYhSKNZaDCYRvk) | [Behemoth! \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6T8pvVcwmkguMHYOM1Prxx) | 1:52 | 2026-12-04 |  |
 | [SPARKLES](https://open.spotify.com/track/4BKlkeL9YseSNfmMBw4n26) | [Yojiro Noda](https://open.spotify.com/artist/1HAuPdrX1EKL7rtAdb1ZQY), [Esther Abrami](https://open.spotify.com/artist/5zCkKfOMcIx8ISU53JBPng), [Tim Allhoff](https://open.spotify.com/artist/7qnobTqHT8IGF1DjMtEMDY), [NDR Radiophilharmonie](https://open.spotify.com/artist/6i9KFEJuHq78nMsQxeB1vR), [Michael England](https://open.spotify.com/artist/0hi3goRhw04R2VLGjvNrd6) | [SPARKLES](https://open.spotify.com/album/0XR2sP6y7KWHfZGo2JPyCq) | 3:30 | 2025-10-06 |  |
 | [Stationary Cycle](https://open.spotify.com/track/3MZwaRLlfyvPSIP7qHpBO8) | [Theodore Shapiro](https://open.spotify.com/artist/6N1Kaz3CvRa9VLll5ahk9T), [Mark Graham](https://open.spotify.com/artist/2n2ZWyoCn0jr3I5rhDoFAw), [José González](https://open.spotify.com/artist/6xrCU6zdcSTsG2hLrojpmI) | [The Secret Life of Walter Mitty \(Original Motion Picture Score\)](https://open.spotify.com/album/2pLC40gyEsQljWWBV3zA1T) | 2:43 | 2021-01-29 |  |
 | [The Bell Tower](https://open.spotify.com/track/5xlq7bxuhPDUEI5GQFS4zQ) | [Alan Menken](https://open.spotify.com/artist/5sy77gt4bfsLcSQ8GIe4ZZ) | [The Hunchback of Notre Dame \(Original Motion Picture Soundtrack/International Version\)](https://open.spotify.com/album/4oO2rv8QInfX4jVrCdLzlp) | 3:04 | 2021-01-29 |  |

@@ -4,7 +4,7 @@
 
 > solo le tracce con l'aura migliore 👾 Madame & The 🐐 in cover \(geniali\)
 
-1,378 songs - 2 day 16 hr 17 min
+1,379 songs - 2 day 16 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1123,6 +1123,7 @@
 | [Si è spenta anche la luna \- LUNA](https://open.spotify.com/track/2nWVJWO9bQRH6OsvG5bWIO) | [Emanuele Aloia](https://open.spotify.com/artist/3vkFU3DBYyYBSUt323pj76) | [Si è spenta anche la luna \- LUNA](https://open.spotify.com/album/0XMf0lGQAJmxdo2r9x1ob0) | 3:23 | 2023-12-15 | 2024-03-22 |
 | [Signorina](https://open.spotify.com/track/3TGQMgdGYS4xeKxaZv9A8b) | [Angie](https://open.spotify.com/artist/7vFaBCvPdgAsrWJiv5NI3Z) | [Signorina](https://open.spotify.com/album/2rR4Aoym5eqv3WFOVRJK3O) | 2:36 | 2026-04-30 | 2026-07-10 |
 | [Singapore \- PLUTONE](https://open.spotify.com/track/6wX7bkmq8pe9w6g2ZSMhbs) | [Emanuele Aloia](https://open.spotify.com/artist/3vkFU3DBYyYBSUt323pj76) | [Singapore \- PLUTONE](https://open.spotify.com/album/16qvTf0x36VYD0ZkYfa2JP) | 2:55 | 2025-08-12 | 2026-01-16 |
+| [SINTOMI FEAT TONY BOY](https://open.spotify.com/track/2dfbKRulZsi6sgbPFnuSre) | [Madame](https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3), [Tony Boy](https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk) | [SINTOMI FEAT TONY BOY](https://open.spotify.com/album/7JRnC0mQkPkRTuACTMdF36) | 2:50 | 2026-12-03 |  |
 | [SISSI](https://open.spotify.com/track/64Rux1qrtoeSTrRxa0mzcI) | [EDN](https://open.spotify.com/artist/2FfgO1FC4Bp1snTrGYZz9u) | [SISSI](https://open.spotify.com/album/2g0DfpvEt5BOEUb7aCl4Vo) | 2:17 | 2023-06-29 | 2023-07-21 |
 | [SLALOM](https://open.spotify.com/track/0REvVOiJOWCZZjRsg4aiBk) | [Luk3](https://open.spotify.com/artist/0whO28HUyJLt9F0bLNzqU1) | [SLALOM](https://open.spotify.com/album/79zraUALZhF0Y3mbfHTOli) | 2:42 | 2025-12-11 | 2026-01-30 |
 | [SLOWMO](https://open.spotify.com/track/529bB6UwVaHjMJpQNFljdp) | [Jacopo Sol](https://open.spotify.com/artist/5aKF7BwuAUUSdteoSkq5ng), [Cripo](https://open.spotify.com/artist/4gStQ4qUXS6NLN8N7GThb0) | [SLOWMO](https://open.spotify.com/album/2epcYFPYHrcOcYZuiKMFSN) | 2:51 | 2024-06-27 | 2024-09-06 |

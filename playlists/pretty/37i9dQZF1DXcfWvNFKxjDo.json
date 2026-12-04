@@ -1,6 +1,6 @@
 {
   "description": "Die hei\u00dfesten neuen Dance Tracks in einer Playlist. Cover: Ely Oaks x LAVINIA",
-  "num_followers": 351939,
+  "num_followers": 351988,
   "original_name": "Dance Brandneu",
   "owner": {
     "name": "Spotify",
@@ -422,10 +422,18 @@
         {
           "name": "oskar med k",
           "url": "https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ"
+        },
+        {
+          "name": "Killen.",
+          "url": "https://open.spotify.com/artist/0faVSLrVTvEXkpSVBUQ3Wt"
+        },
+        {
+          "name": "KURT.",
+          "url": "https://open.spotify.com/artist/3fuEM4uMji5Jt4aLtabj3F"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 4",
+      "duration_ms": 266118,
+      "name": "We Shouldn't Party",
       "url": "https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6"
     },
     {
@@ -606,10 +614,14 @@
         {
           "name": "Wave Wave",
           "url": "https://open.spotify.com/artist/2jeqYJH4s0yEiqBpfer8s9"
+        },
+        {
+          "name": "Humans Musik",
+          "url": "https://open.spotify.com/artist/3huzrC7mZ7tINmFf1g1hO0"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 1",
+      "duration_ms": 200982,
+      "name": "The Best",
       "url": "https://open.spotify.com/track/6OAqFX9eP52zz35KC2ZNVP"
     },
     {
@@ -651,6 +663,26 @@
       "duration_ms": 134000,
       "name": "LOVE ME JEJE",
       "url": "https://open.spotify.com/track/5FxuHf6YiFdP8IbU4j7Pei"
+    },
+    {
+      "added_at": "2026-12-03 23:00:31",
+      "album": {
+        "name": "Midnight Drill",
+        "url": "https://open.spotify.com/album/5e4z3RkVZoSYKqglYpEhQD"
+      },
+      "artists": [
+        {
+          "name": "The Martinez Brothers",
+          "url": "https://open.spotify.com/artist/7B1LLuCQk13H4Mb6CFBftU"
+        },
+        {
+          "name": "Baby Keem",
+          "url": "https://open.spotify.com/artist/5SXuuuRpukkTvsLuUknva1"
+        }
+      ],
+      "duration_ms": 258358,
+      "name": "Midnight Drill",
+      "url": "https://open.spotify.com/track/0HIEQLL20vklSusGgzw4nL"
     },
     {
       "added_at": "2026-12-03 23:00:31",
@@ -1240,8 +1272,8 @@
           "url": "https://open.spotify.com/artist/1aQwKFn00nswXRDUDipm0K"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 1",
+      "duration_ms": 155714,
+      "name": "Was It Me",
       "url": "https://open.spotify.com/track/4RN5Db96YhFonvxW0YDG6a"
     },
     {
@@ -1550,6 +1582,10 @@
         {
           "name": "Bovskey",
           "url": "https://open.spotify.com/artist/2z5MSIstgHtruYoMdI0eKu"
+        },
+        {
+          "name": "Carlo Coke",
+          "url": "https://open.spotify.com/artist/2xDuXeRuwZPII9KmrSaPQD"
         }
       ],
       "duration_ms": 150499,

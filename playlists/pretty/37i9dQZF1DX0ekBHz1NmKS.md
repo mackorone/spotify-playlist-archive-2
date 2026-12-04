@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0ekBHz1NmKS.md) - [plain]
 
 > En samling av de bästa svenska låtarna just nu.
 
-[Spotify](https://open.spotify.com/user/spotify) - 194,228 likes - 109 songs - 5 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 194,224 likes - 109 songs - 5 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [04046](https://open.spotify.com/track/1nsdKj6ksxojKOHkIzUOLC) | [Timbuktu](https://open.spotify.com/artist/4bOG1sx3QHFbOUVLNmMpPe), [Knut€](https://open.spotify.com/artist/7n3qgKSD6IGnbzODQWnGTa), [Viggo Nobis](https://open.spotify.com/artist/3vE3OY3LIv4cbKmTVmCXxJ) | [04046](https://open.spotify.com/album/57uloIBYWxhan0hNkNgXe0) | 4:13 |
 | 2 | [Blood In Your Eyes \(from GTAVI: The Album\)](https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj) | [Tove Lo](https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Blood In Your Eyes \(from GTAVI: The Album\)](https://open.spotify.com/album/2J5ttiLhgBPxcLyHlhQVKO) | 2:41 |
-| 3 | [Track 3](https://open.spotify.com/track/5MAa4suys2YASzXidVgImO) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Big Believer](https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq) | 0:00 |
+| 3 | [Remote Control](https://open.spotify.com/track/5MAa4suys2YASzXidVgImO) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Big Believer](https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq) | 3:19 |
 | 4 | [Happiness Is So Sad](https://open.spotify.com/track/5Vz9XUiw2emOIRLobTMEkD) | [Swedish House Mafia](https://open.spotify.com/artist/1h6Cn3P4NGzXbaXidqURXs), [Lykke Li](https://open.spotify.com/artist/6oBm8HB0yfrIc9IHbxs6in) | [Happiness Is So Sad](https://open.spotify.com/album/4WLLacwBaBRtV0qOzpFPMW) | 3:52 |
 | 5 | [DNA](https://open.spotify.com/track/5OfWdmHN9Rw8FHbP9154XO) | [Edvin Törnblom](https://open.spotify.com/artist/1DA1Zox6VID0zJWCeLY3n2) | [DNA](https://open.spotify.com/album/1vpDukrtIkrrd42SCrdS4a) | 3:22 |
 | 6 | [Fast Emotion \(from GTAVI: The Album\)](https://open.spotify.com/track/5ywRLhRi5JhoOoRurIyk5f) | [Zara Larsson](https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Fast Emotion \(from GTAVI: The Album\)](https://open.spotify.com/album/6NL0OEV68wSPHAxQiGsuO5) | 2:53 |

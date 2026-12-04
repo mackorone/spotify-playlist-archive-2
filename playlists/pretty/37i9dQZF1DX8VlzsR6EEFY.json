@@ -1,15 +1,119 @@
 {
-  "description": "Los videos m\u00e1s frescos de la <a href=\"spotify:genre:0JQ5DAqbMKFDTEtSaS4R92\"> M\u00fasica Mexicana</a>, las que van pegar. Palomazo Norte\u00f1o en portada \ud83c\udf39",
-  "num_followers": 178253,
-  "original_name": "La Miscel\u00e1nea",
+  "description": "Los videos m\u00e1s frescos de la <a href=\"spotify:genre:0JQ5DAqbMKFDTEtSaS4R92\"> M\u00fasica Mexicana</a>. Marco Marroquin en portada \ud83c\udf39",
+  "num_followers": 178268,
+  "original_name": "Videos de Norte\u00f1o Banda y Corridos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEtdcmb7zKTqq0vNQQ1P3JGtPlsW",
+  "snapshot_id": "AAAAACUspOnLS3gPzz10Tp4wBHACTIbj",
   "tracks": [
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
+      "album": {
+        "name": "Curitas (Pretty)",
+        "url": "https://open.spotify.com/album/2Dwa3dlmMrmPVCBoxD4igw"
+      },
+      "artists": [
+        {
+          "name": "Marco Marroquin",
+          "url": "https://open.spotify.com/artist/1HvIYWtS5X45onioOfaSCB"
+        }
+      ],
+      "duration_ms": 141312,
+      "name": "Curitas (Pretty)",
+      "url": "https://open.spotify.com/track/7iviencQT1qNrb4eDERmZd"
+    },
+    {
+      "added_at": "2026-12-04 06:00:20",
+      "album": {
+        "name": "Nueva Era (Edici\u00f3n Deluxe)",
+        "url": "https://open.spotify.com/album/2HvAKgbSwdtaaUfkfGNi5V"
+      },
+      "artists": [
+        {
+          "name": "Los Rojos",
+          "url": "https://open.spotify.com/artist/4N76v8ETS7Q5sod9W0dgIo"
+        }
+      ],
+      "duration_ms": 277346,
+      "name": "Caraluna / Mi Primer Mill\u00f3n - Medley Bacilos",
+      "url": "https://open.spotify.com/track/16ToQwY7VTZSRW3yObXrBv"
+    },
+    {
+      "added_at": "2026-12-04 06:00:20",
+      "album": {
+        "name": "El M\u00e1s Poderoso (En Vivo)",
+        "url": "https://open.spotify.com/album/5mKuD0OUALwucmN53wDaY2"
+      },
+      "artists": [
+        {
+          "name": "Grupo 3 Mandos",
+          "url": "https://open.spotify.com/artist/30NWCe5fNf3m9yC6wbPltS"
+        },
+        {
+          "name": "Airam Paez",
+          "url": "https://open.spotify.com/artist/4CpBebr8ODROqjgGVmiF7X"
+        }
+      ],
+      "duration_ms": 196500,
+      "name": "El M\u00e1s Poderoso - En Vivo",
+      "url": "https://open.spotify.com/track/5gyITw65WglasUOeFXZs4a"
+    },
+    {
+      "added_at": "2026-12-04 06:00:20",
+      "album": {
+        "name": "Homenaje A Juan Gabriel (En Vivo)",
+        "url": "https://open.spotify.com/album/4scFvYa89NipA8w99Pgpse"
+      },
+      "artists": [
+        {
+          "name": "Banda Los Sebastianes De Sa\u00fal Plata",
+          "url": "https://open.spotify.com/artist/2XTrqe2RU5niqO0RNA6Zct"
+        }
+      ],
+      "duration_ms": 316914,
+      "name": "Homenaje A Juan Gabriel - En Vivo",
+      "url": "https://open.spotify.com/track/1OrisoErIrNhgMrSQj5lm3"
+    },
+    {
+      "added_at": "2026-12-04 06:00:20",
+      "album": {
+        "name": "Ya P\u00e1rale",
+        "url": "https://open.spotify.com/album/3rMMddZg1hyn2LXhNsVGFS"
+      },
+      "artists": [
+        {
+          "name": "Pancho Barraza",
+          "url": "https://open.spotify.com/artist/5dmU7FrmtbQaSzIvGsE4Jp"
+        },
+        {
+          "name": "Miguel Martinez",
+          "url": "https://open.spotify.com/artist/2Uh4Ct7WnBkQRiQHD5pYDl"
+        }
+      ],
+      "duration_ms": 207192,
+      "name": "Ya P\u00e1rale",
+      "url": "https://open.spotify.com/track/1JB5vIxyCqQJrHnPDX7c3Q"
+    },
+    {
+      "added_at": "2026-12-04 06:00:20",
+      "album": {
+        "name": "Desde La Oficina Vol.2 (Con Banda)",
+        "url": "https://open.spotify.com/album/2IFzo2BG7F3WKkyt32tgLu"
+      },
+      "artists": [
+        {
+          "name": "El Rabbanito",
+          "url": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
+        }
+      ],
+      "duration_ms": 154186,
+      "name": "Camaron con Pulpo",
+      "url": "https://open.spotify.com/track/3a2P62PfCsYqxzkBizCHu1"
+    },
+    {
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Desde La M\u00e9xico Cap\u00edtulo 5 (Boleros De Siempre) (En Vivo)",
         "url": "https://open.spotify.com/album/6aDllX40LCZvO7h2cOUgTz"
@@ -25,7 +129,7 @@
       "url": "https://open.spotify.com/track/286EoKQcq20cI6iWkac09s"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Desde La M\u00e9xico Cap\u00edtulo 5 (Boleros De Siempre) (En Vivo)",
         "url": "https://open.spotify.com/album/6aDllX40LCZvO7h2cOUgTz"
@@ -41,7 +145,7 @@
       "url": "https://open.spotify.com/track/1o6JfJASLnd1hDZ4jTgKTW"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Desde La M\u00e9xico Cap\u00edtulo 5 (Boleros De Siempre) (En Vivo)",
         "url": "https://open.spotify.com/album/6aDllX40LCZvO7h2cOUgTz"
@@ -57,7 +161,7 @@
       "url": "https://open.spotify.com/track/2mGi6DYHITqZ7z0Opx0RnC"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Mirar La Luna",
         "url": "https://open.spotify.com/album/5LyIL8ZVFNfJMReUfVgCNS"
@@ -73,7 +177,7 @@
       "url": "https://open.spotify.com/track/09fQPypTWpF3lsNj6zp74o"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "All\u00e1 En Sonora",
         "url": "https://open.spotify.com/album/08AO5vA6G0vmLQPZ2t3O72"
@@ -93,7 +197,7 @@
       "url": "https://open.spotify.com/track/6YVjpUkK6U0pTLYNGZ44uw"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Par De Anillos",
         "url": "https://open.spotify.com/album/3gJDF6tJujCCnwoCwYuAXA"
@@ -109,7 +213,7 @@
       "url": "https://open.spotify.com/track/2WF1ok74LRJqUkrdBmrUBF"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Perd\u00f3n, Perd\u00f3n",
         "url": "https://open.spotify.com/album/7cns8h9N88CZmD9JyLTDmE"
@@ -125,7 +229,7 @@
       "url": "https://open.spotify.com/track/6LJakDnOC0db74PGOS21hY"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Recuerdos en Com\u00fan",
         "url": "https://open.spotify.com/album/7AQjCCvBckdQQ1OJ3zv9iT"
@@ -145,7 +249,7 @@
       "url": "https://open.spotify.com/track/1OTu4EnkuDeqXc737rTPkf"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Volteando Al Pasado",
         "url": "https://open.spotify.com/album/4zQjpRS8EW15R8dHCUR1DF"
@@ -161,7 +265,7 @@
       "url": "https://open.spotify.com/track/746MTR5qF4EJs3p3ugWkHT"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "La Balanza",
         "url": "https://open.spotify.com/album/4K1VSqcm50RDM6Obxd7fbJ"
@@ -181,7 +285,7 @@
       "url": "https://open.spotify.com/track/2PjbzbZdotu5HmgwpK7eTH"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Sin Ti",
         "url": "https://open.spotify.com/album/44u0YqrJSVXucB6qs5hdkP"
@@ -197,7 +301,7 @@
       "url": "https://open.spotify.com/track/4LPNlYouyfk0R2kvIiVWgB"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Baj\u00f3n Emocional",
         "url": "https://open.spotify.com/album/0DFSDliY3G4lBL76rwipGm"
@@ -213,7 +317,7 @@
       "url": "https://open.spotify.com/track/19X9Y3l16W6wPUKJwiwHdC"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Luna",
         "url": "https://open.spotify.com/album/5OCJpWrIVCl2CFYdt8UnVX"
@@ -229,7 +333,7 @@
       "url": "https://open.spotify.com/track/4rE5Z1PsByka7Qg4FQmvbe"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "No Soy Uno Del Mont\u00f3n",
         "url": "https://open.spotify.com/album/41KVsQCa849p0cTKDKSE1S"
@@ -245,7 +349,7 @@
       "url": "https://open.spotify.com/track/5u0wRInvwwaKP5wLDNCitv"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Amor Factura",
         "url": "https://open.spotify.com/album/3tyAXoOG4Q2nAs705ujxsy"
@@ -265,7 +369,7 @@
       "url": "https://open.spotify.com/track/3cZgBPSMbcbpfLfpmv54Nq"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Una Historia Mal Contada",
         "url": "https://open.spotify.com/album/1c5s1qPvOzfr7juhnrpL1x"
@@ -281,7 +385,7 @@
       "url": "https://open.spotify.com/track/4QwUdBfJPWi3Dmxa3axA0G"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "De Sobremanera",
         "url": "https://open.spotify.com/album/5sjihtd6cTAsVJlHNhGRI4"
@@ -297,7 +401,7 @@
       "url": "https://open.spotify.com/track/3cVKbHNzwHOqsqJB70H63R"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Mi Morena",
         "url": "https://open.spotify.com/album/7gAnJPwG7mHk6OFpO4Ppfc"
@@ -313,7 +417,7 @@
       "url": "https://open.spotify.com/track/2iw2ZHKD2QRerzWvn3D2jm"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "La Pelea De Mi Vida",
         "url": "https://open.spotify.com/album/2F1giYx2i71R3AYOdVVZom"
@@ -329,7 +433,7 @@
       "url": "https://open.spotify.com/track/4wFdorG5cMrkTAghmuFYH6"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Renacer",
         "url": "https://open.spotify.com/album/0opXTeDZShv3Si2I2XWJsi"
@@ -345,7 +449,7 @@
       "url": "https://open.spotify.com/track/5ikzjvLe1zsAJkgimIz1ev"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Yo y La Luna",
         "url": "https://open.spotify.com/album/3qXzZAgoFihs94yboDzhn9"
@@ -361,7 +465,7 @@
       "url": "https://open.spotify.com/track/4FiYVoZVwofrD5sAPm19kl"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "STAR (Deluxe Version)",
         "url": "https://open.spotify.com/album/3ulpgz1vE0A0Mw8wrUbdnn"
@@ -377,7 +481,7 @@
       "url": "https://open.spotify.com/track/5MULsNlAMhxUPvDFznwZfo"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Todo Pasa Por Algo",
         "url": "https://open.spotify.com/album/2Ci0O6Uf86Mj0fNwDuygCl"
@@ -393,7 +497,7 @@
       "url": "https://open.spotify.com/track/2LuBsc272oGEUiQ9hqEL53"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Donde Sea",
         "url": "https://open.spotify.com/album/6qgLUZsNNRY17fCv5UfKWf"
@@ -409,7 +513,7 @@
       "url": "https://open.spotify.com/track/6IWVwQM3O3Htvn2KQSbVzA"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "D\u00e9jame Extra\u00f1arte",
         "url": "https://open.spotify.com/album/3n2HAqzcZFSbXxdwJ9TnmW"
@@ -425,7 +529,7 @@
       "url": "https://open.spotify.com/track/22hExGukXWPqaIIin7GI9q"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Mientes Tan Bien",
         "url": "https://open.spotify.com/album/4RmA8iUyKUwRmrRddEP8pF"
@@ -441,7 +545,7 @@
       "url": "https://open.spotify.com/track/4WZOq6k02nLjeTFztwChZD"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "San Lucas",
         "url": "https://open.spotify.com/album/5Yskk2DcFtwcUo0C1XHRcU"
@@ -457,7 +561,7 @@
       "url": "https://open.spotify.com/track/0tY1AQYjy5sucb4LoZjWtP"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Pikyss",
         "url": "https://open.spotify.com/album/3R456iWWLWotOsUN7tasme"
@@ -473,7 +577,7 @@
       "url": "https://open.spotify.com/track/4RjL1WYx8ziiYo92gw58fB"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Una Historia Mal Contada",
         "url": "https://open.spotify.com/album/5lYcalORluIjuBEKJflc88"
@@ -493,7 +597,7 @@
       "url": "https://open.spotify.com/track/4CB7M0J9NNubspCy0WDlNL"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "25 Aniversario (Deluxe)",
         "url": "https://open.spotify.com/album/1pvvRT6e67vejIScHlVOvx"
@@ -513,7 +617,7 @@
       "url": "https://open.spotify.com/track/6SKZZqITbvyscYGgDNfVCQ"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Evoluci\u00f3n",
         "url": "https://open.spotify.com/album/5bdv6THb6wb7DyCpDBv7be"
@@ -533,7 +637,7 @@
       "url": "https://open.spotify.com/track/06jscxwNwqueJ5NAmBsSwt"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Desde Que Llegaste (con Eden Mu\u00f1oz)",
         "url": "https://open.spotify.com/album/6CDrZFBVkrxaaYOoiP3iLW"
@@ -553,7 +657,7 @@
       "url": "https://open.spotify.com/track/5A90OxfOMIGXM2jocXmASG"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "La Que Me Bateaba",
         "url": "https://open.spotify.com/album/64nt5dhPAUPQUqwNBXaRTn"
@@ -569,7 +673,7 @@
       "url": "https://open.spotify.com/track/3MMBQrXTIo8wsJt8PkEcaR"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Ay Dieguito",
         "url": "https://open.spotify.com/album/3SYYvFKrvzAbsLhxrH4goD"
@@ -585,7 +689,7 @@
       "url": "https://open.spotify.com/track/57jY51VJ9iyZBP5DGFwQpP"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Para Que Ya No Duela",
         "url": "https://open.spotify.com/album/3w1jOpPuhpmHIb5pd1C7Aw"
@@ -601,7 +705,7 @@
       "url": "https://open.spotify.com/track/3CukRzz5yx3Ey6E9DNdeSI"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Cumbia Popular",
         "url": "https://open.spotify.com/album/17FiN1tVCiwO5DBFomXpVn"
@@ -625,7 +729,7 @@
       "url": "https://open.spotify.com/track/5UQBAbemzTyD3LNB3ealHe"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "La Vida Es As\u00ed",
         "url": "https://open.spotify.com/album/6lqyfU9G5QpallxLMEEFl6"
@@ -645,7 +749,7 @@
       "url": "https://open.spotify.com/track/45bJeOgpjE4fizusyt7XWg"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "OSAD\u00cdA",
         "url": "https://open.spotify.com/album/3YURBd6TmCxXu5K6lOYWvT"
@@ -665,7 +769,7 @@
       "url": "https://open.spotify.com/track/0cCKN8doEIZ3mk7pXN0nW5"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Ibas De Salida",
         "url": "https://open.spotify.com/album/2peeWMWXIRp5R6vpyriJl4"
@@ -685,7 +789,7 @@
       "url": "https://open.spotify.com/track/369qTpwZBsjQ4LLakE5nRj"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Solo Dime",
         "url": "https://open.spotify.com/album/6tldepI1FU5AIFq1694HuA"
@@ -701,7 +805,7 @@
       "url": "https://open.spotify.com/track/5ooZIi4JvSffDO1LfxKGd0"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Alexa",
         "url": "https://open.spotify.com/album/44D5Vzj9VlATgAfZCzrzmA"
@@ -717,7 +821,7 @@
       "url": "https://open.spotify.com/track/6Mz5D2cKxAihRvxJpIojcV"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Recuerdos de un Ayer",
         "url": "https://open.spotify.com/album/4GgZphApTiN2CTO24oUyjQ"
@@ -733,7 +837,7 @@
       "url": "https://open.spotify.com/track/3cklOLNls1aOdvFmRsOyoo"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Perderte",
         "url": "https://open.spotify.com/album/3xVRT1vm3BOvaQp6JNMLiL"
@@ -753,7 +857,7 @@
       "url": "https://open.spotify.com/track/38NzNYXJblGKRWlytlSgXQ"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "The Gemeliza",
         "url": "https://open.spotify.com/album/2UTATs0QPurLuoLmbqOFlM"
@@ -777,7 +881,7 @@
       "url": "https://open.spotify.com/track/0cDHz3YH3Rb4IlcYc1Jgi7"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "ETERNO",
         "url": "https://open.spotify.com/album/6yNzRHzjoxFZ4rpgvCudT7"
@@ -797,7 +901,7 @@
       "url": "https://open.spotify.com/track/3DEPnIQZWIcpRUwH5O0J6O"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Amor De Antes",
         "url": "https://open.spotify.com/album/6QvRIL67RYsbP5ZOsED6rD"
@@ -817,7 +921,7 @@
       "url": "https://open.spotify.com/track/2YyYPBsc4aBgtTTWZka90i"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Qu\u00e9 Show",
         "url": "https://open.spotify.com/album/7cyzIV3psbJtHnCRojkZW1"
@@ -837,7 +941,7 @@
       "url": "https://open.spotify.com/track/6IyXRF2ZE8QTMpwzyWl2DX"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "holanda (Remix)",
         "url": "https://open.spotify.com/album/1WJ07xKsqJgU9TDkKSBkMQ"
@@ -857,7 +961,7 @@
       "url": "https://open.spotify.com/track/5ZZT0sywNVtrYhpbVER8lO"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "No Manches",
         "url": "https://open.spotify.com/album/2fyDi75HoCA5JM9VdArNhw"
@@ -873,7 +977,7 @@
       "url": "https://open.spotify.com/track/6K8F823kDw3DxCmKJA1bDN"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Juanita Flor de Walamo",
         "url": "https://open.spotify.com/album/2kw3F4FlZIRUTRuPLYTGiR"
@@ -893,7 +997,7 @@
       "url": "https://open.spotify.com/track/0tCiR8wXSWgLzsOme4Zos4"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "MAYDAY",
         "url": "https://open.spotify.com/album/3CzFEoSPC9MDTwaQZR2ap3"
@@ -909,7 +1013,7 @@
       "url": "https://open.spotify.com/track/5tpoc6yo7yjxQEnAOPbs0B"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Yo Era Poes\u00eda",
         "url": "https://open.spotify.com/album/18ssoZ7EPMn7mLqV0bW2j5"
@@ -929,7 +1033,7 @@
       "url": "https://open.spotify.com/track/75icZs6N7GzEAY7FNL8fZV"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "El Terco",
         "url": "https://open.spotify.com/album/1NqMUNU9QxwLQNFKxeca1g"
@@ -945,7 +1049,7 @@
       "url": "https://open.spotify.com/track/5lSFtOj0QXN9OFrOhssiAl"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Entre Copas y Verdades",
         "url": "https://open.spotify.com/album/6uar0qbeXsYa5uCgMMQ6ze"
@@ -961,7 +1065,7 @@
       "url": "https://open.spotify.com/track/7z0W6WQMPJx5qQ7P91JdLq"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Don Julio",
         "url": "https://open.spotify.com/album/62IpRGB3quY1GXT2kjt3fF"
@@ -981,7 +1085,7 @@
       "url": "https://open.spotify.com/track/0peBqx4JfplNavU6rmDH7s"
     },
     {
-      "added_at": "2026-11-13 06:00:43",
+      "added_at": "2026-12-04 06:00:20",
       "album": {
         "name": "Raymix X",
         "url": "https://open.spotify.com/album/4YBHbLRO6mrkG4QC3p9cfD"
@@ -997,6 +1101,6 @@
       "url": "https://open.spotify.com/track/5CKScf4f1WFhzhiHw6v3ND"
     }
   ],
-  "unique_name": "La Miscel\u00e1nea",
+  "unique_name": "Videos de Norte\u00f1o Banda y Corridos",
   "url": "https://open.spotify.com/playlist/37i9dQZF1DX8VlzsR6EEFY"
 }

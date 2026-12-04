@@ -241,6 +241,32 @@
     },
     {
       "album": {
+        "name": "All Night Long",
+        "url": "https://open.spotify.com/album/4sr6MG1QNLOSGKniEG5Vi0"
+      },
+      "artists": [
+        {
+          "name": "Glovibes",
+          "url": "https://open.spotify.com/artist/4AQjaKIF0u9BtJo999LBbF"
+        },
+        {
+          "name": "Alex Ramos",
+          "url": "https://open.spotify.com/artist/7pk5uHATc3jS48Nue9yO38"
+        },
+        {
+          "name": "James Hurr",
+          "url": "https://open.spotify.com/artist/2g9i2kA0jUr6sfAT28l2vL"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149047,
+      "name": "All Night Long",
+      "url": "https://open.spotify.com/track/7fM7uIPm6CDXDldV4waPwi"
+    },
+    {
+      "album": {
         "name": "All That I Need",
         "url": "https://open.spotify.com/album/634qXtFl1IRphkwrd4zlg2"
       },
@@ -3386,6 +3412,24 @@
       "duration_ms": 184850,
       "name": "I Rhyme Quick",
       "url": "https://open.spotify.com/track/6w9IOQBGiQOjv1J1YWhM3i"
+    },
+    {
+      "album": {
+        "name": "I Wanna Be",
+        "url": "https://open.spotify.com/album/5Rvo8P01iilxB2RaDpfNwJ"
+      },
+      "artists": [
+        {
+          "name": "Kelly Cappuccio",
+          "url": "https://open.spotify.com/artist/2T0LzgdjiIHse4LRSLyveX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176777,
+      "name": "I Wanna Be",
+      "url": "https://open.spotify.com/track/66DfvTNBZb3xRJzsDKC8Qf"
     },
     {
       "album": {

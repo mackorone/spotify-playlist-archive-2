@@ -6,8 +6,24 @@
     "name": "awesomeplaylists",
     "url": "https://open.spotify.com/user/awesomeplaylists"
   },
-  "snapshot_id": "AAAI34bhzAscqROWdDl4SfT1TZ0F54lB",
+  "snapshot_id": "AAAI4XmcREf7G/8Ojq+SKFWE9HjyTJl3",
   "tracks": [
+    {
+      "added_at": "2026-12-04 00:15:44",
+      "album": {
+        "name": "Quiet Snow",
+        "url": "https://open.spotify.com/album/1O9idwcH6PilpIaH0d5FEK"
+      },
+      "artists": [
+        {
+          "name": "Vidio Music",
+          "url": "https://open.spotify.com/artist/4YpKM7itRNcUekuV9hBua3"
+        }
+      ],
+      "duration_ms": 212000,
+      "name": "Quiet Snow",
+      "url": "https://open.spotify.com/track/3xgjRLcSESBmrYWpWdPVm5"
+    },
     {
       "added_at": "2026-12-03 07:49:41",
       "album": {

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "De la musique qu\u00e9b\u00e9coise pour tous les go\u00fbts.  Photo: \u00c9tienne Dufresne",
+  "description": "De la musique qu\u00e9b\u00e9coise pour tous les go\u00fbts.  Photo: Avril Jensen",
   "name": "Qu\u00e9b\u00e9cois Contemporain",
   "tracks": [
     {
@@ -1022,7 +1022,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 128634,
       "name": "BURN LIKE FYA",
       "url": "https://open.spotify.com/track/6LBAvxT2JG8sz0MchIyx13"
@@ -5434,7 +5434,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 168306,
       "name": "La neige tombe",
       "url": "https://open.spotify.com/track/02xQnJns1Hl6zgEcDc2YHH"
@@ -6030,6 +6030,24 @@
       "duration_ms": 248055,
       "name": "Le nom d'un chien",
       "url": "https://open.spotify.com/track/7ismMqSHoT0ARvSKO7e8sc"
+    },
+    {
+      "album": {
+        "name": "Pour le peu qu'il nous reste",
+        "url": "https://open.spotify.com/album/46ssqXO2PAJ5GuEGhalyiU"
+      },
+      "artists": [
+        {
+          "name": "Zachary Tremblay",
+          "url": "https://open.spotify.com/artist/1KUpDe0SuJ0KVxyfVJaXUN"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173565,
+      "name": "Le peu qu'il nous reste",
+      "url": "https://open.spotify.com/track/1H7BM3h3ltZ41gb4W1tSBv"
     },
     {
       "album": {
@@ -6835,6 +6853,24 @@
     },
     {
       "album": {
+        "name": "Is Any of This Real? : Happy Now",
+        "url": "https://open.spotify.com/album/3Z3aK0prdlJsrFfd6ou4uT"
+      },
+      "artists": [
+        {
+          "name": "Avril Jensen",
+          "url": "https://open.spotify.com/artist/5V9RpFO4rgqQ1P5ZLbMVqA"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187141,
+      "name": "Ma maison est parfaite",
+      "url": "https://open.spotify.com/track/6KVBphS4Wa4RQopASKpspJ"
+    },
+    {
+      "album": {
         "name": "Ma valise",
         "url": "https://open.spotify.com/album/31MSAm9Psr25dleLsw0uof"
       },
@@ -6990,7 +7026,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 170863,
       "name": "Marjo",
       "url": "https://open.spotify.com/track/3KanXxphNvIHpN34uaksmS"
@@ -7536,7 +7572,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 229481,
       "name": "M\u00eames habitudes",
       "url": "https://open.spotify.com/track/3cFVT6MhGbiaK89AcVKquo"
@@ -8311,6 +8347,24 @@
     },
     {
       "album": {
+        "name": "Panzo",
+        "url": "https://open.spotify.com/album/1GBfS5CyNdCxoIsPiwe4Ov"
+      },
+      "artists": [
+        {
+          "name": "Les Trois Accords",
+          "url": "https://open.spotify.com/artist/2Xoi1HPP0Wa6nyNSYyHxgI"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203001,
+      "name": "Panzo",
+      "url": "https://open.spotify.com/track/1P7lrG0fywV5nKXROOL9q9"
+    },
+    {
+      "album": {
         "name": "Paradis",
         "url": "https://open.spotify.com/album/6d4EHgbuvkVNNEHWLKPf8w"
       },
@@ -8474,6 +8528,24 @@
       "duration_ms": 184360,
       "name": "pas de vagues",
       "url": "https://open.spotify.com/track/0y1pVhmNGGcg9UmuFOEPwq"
+    },
+    {
+      "album": {
+        "name": "Passer l'hiver",
+        "url": "https://open.spotify.com/album/0kPm4Ra8PSC6XNZHJzQxqs"
+      },
+      "artists": [
+        {
+          "name": "Luan Larobina",
+          "url": "https://open.spotify.com/artist/37q74NMKjVZ4fwH0OZhk6h"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221820,
+      "name": "Passer l'hiver",
+      "url": "https://open.spotify.com/track/6OGeOCv594hNDCH55j1c16"
     },
     {
       "album": {
@@ -10778,7 +10850,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 185280,
       "name": "Tante Didi",
       "url": "https://open.spotify.com/track/4YFoRKGUpU65S72Vc429xy"
@@ -11006,6 +11078,24 @@
       "duration_ms": 238015,
       "name": "There's A Fire",
       "url": "https://open.spotify.com/track/3H9oqxaMJYeGzfRgfq6Y1C"
+    },
+    {
+      "album": {
+        "name": "Th\u00e9rapie familiale",
+        "url": "https://open.spotify.com/album/6Zyk9bFpLUpN1jStniPbyx"
+      },
+      "artists": [
+        {
+          "name": "Philippe Tremblay",
+          "url": "https://open.spotify.com/artist/1nqrEgQ7FWkBe0WqdJxrZ0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171000,
+      "name": "Th\u00e9rapie familiale",
+      "url": "https://open.spotify.com/track/5HEhWmYNC8gojywaZSc8S9"
     },
     {
       "album": {

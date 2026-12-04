@@ -6,7 +6,7 @@
     "name": "Nuvora",
     "url": "https://open.spotify.com/user/11141650175"
   },
-  "snapshot_id": "AAADAKm5+spB7KL/X6lb2qniiLquRy7P",
+  "snapshot_id": "AAADA3HvfdRwGDk0MeVp23aZOIrX7dC0",
   "tracks": [
     {
       "added_at": "2026-10-07 15:07:55",
@@ -2627,6 +2627,54 @@
       "duration_ms": 183747,
       "name": "Do U?",
       "url": "https://open.spotify.com/track/6fmbiafun3V0Wrm8vbecUg"
+    },
+    {
+      "added_at": "2026-12-04 13:27:33",
+      "album": {
+        "name": "Passionately",
+        "url": "https://open.spotify.com/album/4lCtAnIbkCYDY57BgQOEQJ"
+      },
+      "artists": [
+        {
+          "name": "Mohit Arora",
+          "url": "https://open.spotify.com/artist/4pbNuyFgaMfsrHtrSn3jVY"
+        }
+      ],
+      "duration_ms": 199616,
+      "name": "Senorita",
+      "url": "https://open.spotify.com/track/1TkShO53icYZzcLqjda7rs"
+    },
+    {
+      "added_at": "2026-12-04 13:29:04",
+      "album": {
+        "name": "YAAD (Instrumentals)",
+        "url": "https://open.spotify.com/album/182rfpbjV7NSRXGOOsC0LG"
+      },
+      "artists": [
+        {
+          "name": "kigs",
+          "url": "https://open.spotify.com/artist/3H69rFwaY1UHkLBee3F0m6"
+        }
+      ],
+      "duration_ms": 154547,
+      "name": "YAAD - 2026 Instrumental",
+      "url": "https://open.spotify.com/track/0ARPBMJ0ZX2XXLAbpNDmvO"
+    },
+    {
+      "added_at": "2026-12-04 13:33:38",
+      "album": {
+        "name": "For the Ghetto",
+        "url": "https://open.spotify.com/album/3IAkBaRGq2TSVtein0ag6O"
+      },
+      "artists": [
+        {
+          "name": "Kee Flow",
+          "url": "https://open.spotify.com/artist/1usrlVCuKvvSE0cNdGFhPA"
+        }
+      ],
+      "duration_ms": 158188,
+      "name": "For the Ghetto",
+      "url": "https://open.spotify.com/track/3uzrJMF4xWaYnNrwLC6VIy"
     }
   ],
   "unique_name": "Top Hits 2026 \ud83d\udd25 Best Songs Right Now, Chart Hits, Pop & R&B Hits",

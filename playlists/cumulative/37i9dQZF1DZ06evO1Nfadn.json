@@ -322,7 +322,7 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 194666,
       "name": "Brinca Brita",
       "url": "https://open.spotify.com/track/0PLFV9ddyrQ7josGKivRTi"
@@ -1892,6 +1892,24 @@
       "duration_ms": 160306,
       "name": "Madrecita Querida",
       "url": "https://open.spotify.com/track/6IaC9i9Oic4FkjjFoOpSTj"
+    },
+    {
+      "album": {
+        "name": "Mil Gracias",
+        "url": "https://open.spotify.com/album/0RE8GBPjlZBTx9RXHC0LGO"
+      },
+      "artists": [
+        {
+          "name": "Banda Maguey",
+          "url": "https://open.spotify.com/artist/36jRzJQUvAeKRukEMtm44w"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172560,
+      "name": "Maldito Destino",
+      "url": "https://open.spotify.com/track/0zd2HCrqh0tmzHq01scpQW"
     },
     {
       "album": {

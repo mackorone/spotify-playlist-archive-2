@@ -1,13 +1,37 @@
 {
-  "description": "Check out the latest hits from Sandalwood!\nCover : Mahaan",
-  "num_followers": 77307,
+  "description": "Check out the latest hits from Sandalwood!\nCover : Anna from Mexico",
+  "num_followers": 77321,
   "original_name": "Latest Kannada",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA9QuM4JYFSQIxLRCeESBGG1jf5X",
+  "snapshot_id": "AAAAANPIXOWxoU6WhYiIVVe0JX75Ydwz",
   "tracks": [
+    {
+      "added_at": "2026-12-04 10:50:32",
+      "album": {
+        "name": "Nanna Doreye Doori (From \"Anna From Mexico\")",
+        "url": "https://open.spotify.com/album/11mLLwps0j7gIFCbLyM36E"
+      },
+      "artists": [
+        {
+          "name": "Vasuki Vaibhav",
+          "url": "https://open.spotify.com/artist/5vdQaS4RKtL7t7n6Php6A5"
+        },
+        {
+          "name": "V Nagendra Prasad",
+          "url": "https://open.spotify.com/artist/0BLgMgfFCQWmye32Yrt6UU"
+        },
+        {
+          "name": "Shubha Mudgal",
+          "url": "https://open.spotify.com/artist/1cXjeY6DeuvHqOLioXcHZk"
+        }
+      ],
+      "duration_ms": 224607,
+      "name": "Nanna Doreye Doori (From \"Anna From Mexico\")",
+      "url": "https://open.spotify.com/track/1tg5FDfJl68eQ5vbUrNcBX"
+    },
     {
       "added_at": "2026-11-02 03:30:39",
       "album": {
@@ -123,6 +147,30 @@
       "duration_ms": 75284,
       "name": "Edeyolageye Edebidadeye (From \"Premada Oorali\")",
       "url": "https://open.spotify.com/track/7MZUWD3R59QJbWLYpcqakA"
+    },
+    {
+      "added_at": "2026-12-04 07:27:19",
+      "album": {
+        "name": "Suduva Nenapu (From \"Mr Jack\")",
+        "url": "https://open.spotify.com/album/06b5R5xgozm1j257ZRl25U"
+      },
+      "artists": [
+        {
+          "name": "Kiran Ravindranath",
+          "url": "https://open.spotify.com/artist/6DaLMiOobc3J5d4K82owip"
+        },
+        {
+          "name": "Hrudaya Shiva",
+          "url": "https://open.spotify.com/artist/2BKQzpgC3HMsKf3A72yTGK"
+        },
+        {
+          "name": "Dr.Devamshi",
+          "url": "https://open.spotify.com/artist/1BnQLcJ2pgIStNsJwt8GNU"
+        }
+      ],
+      "duration_ms": 150338,
+      "name": "Suduva Nenapu (From \"Mr Jack\")",
+      "url": "https://open.spotify.com/track/70QD1sw4dnUukSQqFZUuoC"
     },
     {
       "added_at": "2026-11-30 03:30:12",
@@ -251,6 +299,34 @@
       "duration_ms": 98000,
       "name": "Sagari - From \"Corporate Love Story\"",
       "url": "https://open.spotify.com/track/2B4OITyUTr3bVHV1xvVM0U"
+    },
+    {
+      "added_at": "2026-12-04 07:27:19",
+      "album": {
+        "name": "O Sakhiye (From \"Dildar'')",
+        "url": "https://open.spotify.com/album/4iRN5fuYJ70itloFCsaBYx"
+      },
+      "artists": [
+        {
+          "name": "Arjun Janya",
+          "url": "https://open.spotify.com/artist/3IX32wm6CoEIYovZ0VcjBJ"
+        },
+        {
+          "name": "Chethan Kumar",
+          "url": "https://open.spotify.com/artist/3DsGNNhEpv3RwfFPkcEEfY"
+        },
+        {
+          "name": "Jaskaran Singh",
+          "url": "https://open.spotify.com/artist/20Xvd4mO28iHfkdL3a5MRL"
+        },
+        {
+          "name": "Aishwarya Rangarajan",
+          "url": "https://open.spotify.com/artist/3qVTevOjwQnsH1AcCsp0jO"
+        }
+      ],
+      "duration_ms": 230666,
+      "name": "O Sakhiye (From \"Dildar'')",
+      "url": "https://open.spotify.com/track/1HHBIUPI83JSoI52UrKWMi"
     },
     {
       "added_at": "2026-11-30 03:30:12",
@@ -2137,22 +2213,6 @@
       "url": "https://open.spotify.com/track/4CZc7VSMPyivMFHee6h8yy"
     },
     {
-      "added_at": "2026-09-16 08:44:14",
-      "album": {
-        "name": "Kanasalu",
-        "url": "https://open.spotify.com/album/5RWvjb9D622CqGjRE2aS3G"
-      },
-      "artists": [
-        {
-          "name": "Sriram Gandharva",
-          "url": "https://open.spotify.com/artist/3JQWky21OHpNQPAkBX23j0"
-        }
-      ],
-      "duration_ms": 214379,
-      "name": "Kanasalu",
-      "url": "https://open.spotify.com/track/0quNrvYt0PTPMXiZJH9x86"
-    },
-    {
       "added_at": "2026-09-23 07:54:47",
       "album": {
         "name": "Nan Hesaru Saniya (From \"Common Man\")",
@@ -2257,46 +2317,6 @@
       "url": "https://open.spotify.com/track/2WEGZF77EAl5UaifButQXh"
     },
     {
-      "added_at": "2026-09-11 07:16:07",
-      "album": {
-        "name": "Jigi Jikka Jikka (From \"Nee Nange Allava\")",
-        "url": "https://open.spotify.com/album/2oI3SOplU57DaAa89y8Xy2"
-      },
-      "artists": [
-        {
-          "name": "Suraj Jois",
-          "url": "https://open.spotify.com/artist/27GwuwHp0LlzXjAyZYniSp"
-        },
-        {
-          "name": "Sharan",
-          "url": "https://open.spotify.com/artist/3gwJl06k82NzSnDZrE89Nq"
-        },
-        {
-          "name": "Manoj P Nadalumane",
-          "url": "https://open.spotify.com/artist/5guG7xIgBHbhscdOlYuX1d"
-        },
-        {
-          "name": "Dr. Rajkumar",
-          "url": "https://open.spotify.com/artist/335Vd3L0eWKgX1Fl409K7D"
-        },
-        {
-          "name": "S. P. Balasubramaniam",
-          "url": "https://open.spotify.com/artist/0C9Z8NjzVERLqkhUoihPsd"
-        },
-        {
-          "name": "L. R. Eswari",
-          "url": "https://open.spotify.com/artist/4tGWdSKKqKmaVQogfAFnlx"
-        },
-        {
-          "name": "Ghantasala",
-          "url": "https://open.spotify.com/artist/2spmKkD1aaIwksnFrAghRL"
-        }
-      ],
-      "duration_ms": 239919,
-      "name": "Jigi Jikka Jikka (From \"Nee Nange Allava\")",
-      "url": "https://open.spotify.com/track/3i3GKpCqOyw6Fdi8Tko0cJ"
-    },
-    {
       "added_at": "2026-09-23 07:54:47",
       "album": {
         "name": "Hey Navile (From \"Love Towards Family\")",
@@ -2347,30 +2367,6 @@
       "duration_ms": 205189,
       "name": "Nan Amma (From \"KHELA\")",
       "url": "https://open.spotify.com/track/3iMSrinyp1aSAEgP3lzOki"
-    },
-    {
-      "added_at": "2026-09-21 06:31:22",
-      "album": {
-        "name": "Amma Na Haadu (From \"Lakshmi Puthra\")",
-        "url": "https://open.spotify.com/album/7yV9bZLlNGLZcKqQtsdLju"
-      },
-      "artists": [
-        {
-          "name": "Arjun Janya",
-          "url": "https://open.spotify.com/artist/3IX32wm6CoEIYovZ0VcjBJ"
-        },
-        {
-          "name": "A.P. Arjun",
-          "url": "https://open.spotify.com/artist/1WmSed4rURzSyxwiETfssP"
-        },
-        {
-          "name": "Sid Sriram",
-          "url": "https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN"
-        }
-      ],
-      "duration_ms": 262500,
-      "name": "Amma Na Haadu (From \"Lakshmi Puthra\")",
-      "url": "https://open.spotify.com/track/6ARQEMYAyDyh3zG4unC0Ak"
     },
     {
       "added_at": "2026-09-28 11:30:28",

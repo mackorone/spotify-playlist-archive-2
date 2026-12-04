@@ -1009,6 +1009,32 @@
     },
     {
       "album": {
+        "name": "Air Tag",
+        "url": "https://open.spotify.com/album/2PzObAEs0nUhWGkmSzGcI5"
+      },
+      "artists": [
+        {
+          "name": "Tony Trampa",
+          "url": "https://open.spotify.com/artist/6Vr3k8kDA4fINICtY4tcb7"
+        },
+        {
+          "name": "Yung Sarria",
+          "url": "https://open.spotify.com/artist/3vxYNXtM9uOMdRAXTXgtmf"
+        },
+        {
+          "name": "Kidd Keo",
+          "url": "https://open.spotify.com/artist/0VZrPa7mWAYXH4CwmYk8Km"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216000,
+      "name": "Air Tag",
+      "url": "https://open.spotify.com/track/1GvI9JuwLevfTqooy3Iasr"
+    },
+    {
+      "album": {
         "name": "511",
         "url": "https://open.spotify.com/album/10vvdzSUQmL6hYsoPDhG3X"
       },
@@ -2252,7 +2278,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 194536,
       "name": "BREEZY",
       "url": "https://open.spotify.com/track/6BVsBobW3WmhS0GFC4KpOU"
@@ -3362,7 +3388,7 @@
       ],
       "date_added": "2025-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 230425,
       "name": "DALE NINO",
       "url": "https://open.spotify.com/track/4bBU0rQFzMxhn6Y7zZCCaH"
@@ -7676,6 +7702,24 @@
       "duration_ms": 207573,
       "name": "Llegar\u00e1",
       "url": "https://open.spotify.com/track/52zHq60TmFob7fBVx3BQSo"
+    },
+    {
+      "album": {
+        "name": "LNMLDM",
+        "url": "https://open.spotify.com/album/1nEcDPHutEtjsWpvjHuPhR"
+      },
+      "artists": [
+        {
+          "name": "Hades66",
+          "url": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164642,
+      "name": "LNMLDM",
+      "url": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq"
     },
     {
       "album": {
@@ -13011,6 +13055,28 @@
     },
     {
       "album": {
+        "name": "Sirio",
+        "url": "https://open.spotify.com/album/6Y5y9YPCUTrEA9d6zhA5gS"
+      },
+      "artists": [
+        {
+          "name": "23 Grams",
+          "url": "https://open.spotify.com/artist/2EXkG7mJdYZvxsBPr8SiuX"
+        },
+        {
+          "name": "Renn",
+          "url": "https://open.spotify.com/artist/25HXdVQcRMRgDKWbk5cn0G"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206000,
+      "name": "Sirio",
+      "url": "https://open.spotify.com/track/5uE2Hd62snjS5AmQXKCAIc"
+    },
+    {
+      "album": {
         "name": "Ski Mask",
         "url": "https://open.spotify.com/album/1LwWMKZWCsI04Y9vCsp9ba"
       },
@@ -14110,7 +14176,7 @@
       ],
       "date_added": "2025-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 184773,
       "name": "TRAPIMELO",
       "url": "https://open.spotify.com/track/3XTBcMOjLHxKaiMYI0UoS3"
@@ -15690,7 +15756,7 @@
       ],
       "date_added": "2025-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 169026,
       "name": "\u2060En el Ritz",
       "url": "https://open.spotify.com/track/1Ul0TcIqDRguYzr0A8Vz75"

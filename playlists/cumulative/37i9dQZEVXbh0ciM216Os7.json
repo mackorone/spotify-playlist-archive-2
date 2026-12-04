@@ -93,6 +93,24 @@
     },
     {
       "album": {
+        "name": "'99 Gemini",
+        "url": "https://open.spotify.com/album/6c4RHlXYk6hQCLGvZtJbaO"
+      },
+      "artists": [
+        {
+          "name": "GoldLink",
+          "url": "https://open.spotify.com/artist/5XenQ7XfcvQdfIbpLEFaKQ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130639,
+      "name": "'99 Gemini",
+      "url": "https://open.spotify.com/track/1qxMnSXoxfF4leLoXKqdVe"
+    },
+    {
+      "album": {
         "name": "'N Da West(Re-Up)",
         "url": "https://open.spotify.com/album/1NrPgRGSsGQjwKkUapYCLY"
       },
@@ -3482,7 +3500,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 293760,
       "name": "Alone In A Crowd - Remastered 2021",
       "url": "https://open.spotify.com/track/3EvP0TJmgGWrn10OUmUOM1"
@@ -9762,7 +9780,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 120424,
       "name": "Boom & Shot",
       "url": "https://open.spotify.com/track/5YwiMywjGzdRbjqaLRnDZZ"
@@ -17162,7 +17180,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 174679,
       "name": "Delores",
       "url": "https://open.spotify.com/track/569ezKa7YP6G0N1sqArYre"
@@ -18934,6 +18952,24 @@
       "duration_ms": 188181,
       "name": "Dog Rose",
       "url": "https://open.spotify.com/track/3P8iOIbPbdC8PaLVj2vbyB"
+    },
+    {
+      "album": {
+        "name": "Dogs (Early Version Rough Mix)",
+        "url": "https://open.spotify.com/album/0LaYe9UJVyNo8d3TbgObD3"
+      },
+      "artists": [
+        {
+          "name": "Pink Floyd",
+          "url": "https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 1068533,
+      "name": "Dogs - Early Version Rough Mix",
+      "url": "https://open.spotify.com/track/1O0tkixbLXDgz21QTMVhM9"
     },
     {
       "album": {
@@ -22790,6 +22826,50 @@
       "duration_ms": 271371,
       "name": "Evening Song No.3 for Solo Violin",
       "url": "https://open.spotify.com/track/58JaKRhM1DnaK1vLGT3Oy9"
+    },
+    {
+      "album": {
+        "name": "Everlasting (W&W Out-A-Space Remix)",
+        "url": "https://open.spotify.com/album/1Z78HHwXjoWrcvFHX2dHUZ"
+      },
+      "artists": [
+        {
+          "name": "Armin van Buuren",
+          "url": "https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5"
+        },
+        {
+          "name": "SACHA",
+          "url": "https://open.spotify.com/artist/1VP5hxNzge9bfbtDvCJwFG"
+        },
+        {
+          "name": "W&W",
+          "url": "https://open.spotify.com/artist/2rTo8KIkBTFjQS7VvaKYQ4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169285,
+      "name": "Everlasting - W&W Out-A-Space Remix",
+      "url": "https://open.spotify.com/track/6NOA7Dv6AHkXfxFFkc8y4Z"
+    },
+    {
+      "album": {
+        "name": "Every Conservative in America Right Now",
+        "url": "https://open.spotify.com/album/4LD6U50WiBejZUzlMQSFMU"
+      },
+      "artists": [
+        {
+          "name": "2Krispii",
+          "url": "https://open.spotify.com/artist/7nzqkJvUdxAqR4tRP6yLH5"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 105542,
+      "name": "Every Conservative in America Right Now",
+      "url": "https://open.spotify.com/track/3txTp1uY3dH484j0AATj19"
     },
     {
       "album": {
@@ -33442,7 +33522,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 264553,
       "name": "Holy Night (feat. Cory Henry)",
       "url": "https://open.spotify.com/track/40McJP3LJ6sSHKkR4g2AiV"
@@ -34941,6 +35021,24 @@
     },
     {
       "album": {
+        "name": "Affects",
+        "url": "https://open.spotify.com/album/7lJw3PhtaCssdtnEBQZJtf"
+      },
+      "artists": [
+        {
+          "name": "aisagasu eye shadow",
+          "url": "https://open.spotify.com/artist/1BseB8FWPg1Zmgxs7HGeon"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154253,
+      "name": "I hate you",
+      "url": "https://open.spotify.com/track/1MUEHdHhGQCXrIuZonJTYo"
+    },
+    {
+      "album": {
         "name": "CHROMAKOPIA",
         "url": "https://open.spotify.com/album/0U28P0QVB1QRxpqp5IHOlH"
       },
@@ -35650,7 +35748,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 282668,
       "name": "I Want A Rocket - From \"Club Kid\"",
       "url": "https://open.spotify.com/track/3kFATEng5hQUjUxlx4WJIT"
@@ -51468,7 +51566,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 123472,
       "name": "Next Time, Believe Me",
       "url": "https://open.spotify.com/track/0RDqgzJOIyDblSzcQprisc"
@@ -52913,6 +53011,32 @@
     },
     {
       "album": {
+        "name": "Notorious Thugs (Solomun Remix)",
+        "url": "https://open.spotify.com/album/278H2vPwRurZocliiFluqy"
+      },
+      "artists": [
+        {
+          "name": "The Notorious B.I.G.",
+          "url": "https://open.spotify.com/artist/5me0Irg2ANcsgc93uaYrpb"
+        },
+        {
+          "name": "Bone Thugs-N-Harmony",
+          "url": "https://open.spotify.com/artist/5spEJXLwD1sKUdC2bnOHPg"
+        },
+        {
+          "name": "Solomun",
+          "url": "https://open.spotify.com/artist/5wJK4kQAkVGjqM9x46KQOC"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236271,
+      "name": "Notorious Thugs (Solomun Remix)",
+      "url": "https://open.spotify.com/track/3MbTgMRqMf7vHMvegoyAjy"
+    },
+    {
+      "album": {
         "name": "Nourish a Thug",
         "url": "https://open.spotify.com/album/0pWoAGpfVZgxORd9lsCmeI"
       },
@@ -53492,6 +53616,24 @@
       "duration_ms": 67764,
       "name": "Oh, You Crazy Moon - Ornithology Remix",
       "url": "https://open.spotify.com/track/2p4S9TzGVVo6ABhlLGjGl5"
+    },
+    {
+      "album": {
+        "name": "Ohne Sex",
+        "url": "https://open.spotify.com/album/2icyl7yIAzCtfCYN7cWkMh"
+      },
+      "artists": [
+        {
+          "name": "Till Lindemann",
+          "url": "https://open.spotify.com/artist/2a5G7JLmVJNjfFNg8rwLcP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220600,
+      "name": "Ohne Sex",
+      "url": "https://open.spotify.com/track/39QIz0MuIPsldNAgkDgkK6"
     },
     {
       "album": {
@@ -55694,6 +55836,32 @@
       "duration_ms": 210619,
       "name": "P.O.W.",
       "url": "https://open.spotify.com/track/03BHehJeTFvjkIHBx5tks8"
+    },
+    {
+      "album": {
+        "name": "LOCO",
+        "url": "https://open.spotify.com/album/0BnP7Mzi0qM3Xdui5V2RgN"
+      },
+      "artists": [
+        {
+          "name": "Jon Z",
+          "url": "https://open.spotify.com/artist/5bWUlnPx9OYKsLiUJrhCA1"
+        },
+        {
+          "name": "El Alfa",
+          "url": "https://open.spotify.com/artist/2oQX8QiMXOyuqbcZEFsZfm"
+        },
+        {
+          "name": "Myke Towers",
+          "url": "https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227176,
+      "name": "Pa Que Te Diviertas",
+      "url": "https://open.spotify.com/track/6sq21QQqZokptDkGorHcXX"
     },
     {
       "album": {
@@ -63313,6 +63481,44 @@
     },
     {
       "album": {
+        "name": "Tiny Harris Presents: A Harris Family Christmas",
+        "url": "https://open.spotify.com/album/1vm2Ehx9dFRHwkx3SYTBoJ"
+      },
+      "artists": [
+        {
+          "name": "T.I.",
+          "url": "https://open.spotify.com/artist/4OBJLual30L7gRl5UkeRcT"
+        },
+        {
+          "name": "Young Dro",
+          "url": "https://open.spotify.com/artist/3ZooCJzNMTLpmJaIRUEorI"
+        },
+        {
+          "name": "Zonnique",
+          "url": "https://open.spotify.com/artist/2pWk5BYgN6HXwIHrZsA1YZ"
+        },
+        {
+          "name": "Hunter",
+          "url": "https://open.spotify.com/artist/0dDROISqcdPNCkQ4i8b0z3"
+        },
+        {
+          "name": "Deyjah",
+          "url": "https://open.spotify.com/artist/63HbSH2qf2y69uEYs8dU1a"
+        },
+        {
+          "name": "Buddy Red",
+          "url": "https://open.spotify.com/artist/3rpx3cpG9YFQxEgbYjK2JX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152502,
+      "name": "Santa In The Ghetto (feat. Zonnique, Hunter, Deyjah & Buddy Red)",
+      "url": "https://open.spotify.com/track/7pUJAcSHN553YHQNwpNGyy"
+    },
+    {
+      "album": {
         "name": "SANTORIA",
         "url": "https://open.spotify.com/album/31XhO64NaktfTeLm8Rlke3"
       },
@@ -64350,7 +64556,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 305719,
       "name": "Seidh",
       "url": "https://open.spotify.com/track/1thXUA4u2yyIDgdNjcsQSe"
@@ -66118,7 +66324,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 158879,
       "name": "Situation (feat. Big Sean, Erykah Badu & Aasher Saintt)",
       "url": "https://open.spotify.com/track/54AVUcddMaglxfEuXcYoXa"
@@ -66260,6 +66466,24 @@
       "duration_ms": 287446,
       "name": "Skyfall (Metal Version)",
       "url": "https://open.spotify.com/track/3Nd1FM5i5aBIXqyVyD4BOT"
+    },
+    {
+      "album": {
+        "name": "Slagt",
+        "url": "https://open.spotify.com/album/1jysIPHiZsj3zL71RCqJRc"
+      },
+      "artists": [
+        {
+          "name": "Heilung",
+          "url": "https://open.spotify.com/artist/7sTKZr30LqC928DZ5P9mNQ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233452,
+      "name": "Slagt",
+      "url": "https://open.spotify.com/track/4BYkjLZwnWsaxAEyrityaw"
     },
     {
       "album": {
@@ -66846,7 +67070,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 271230,
       "name": "So What - Arlo Parks Summer Was Ecstasy Version",
       "url": "https://open.spotify.com/track/1WYRF7RM8hsBe4edlS4Lze"
@@ -68406,7 +68630,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 223280,
       "name": "Sprawl II (Mountains Beyond Mountains)",
       "url": "https://open.spotify.com/track/1JfsSohgD4mhLufNhjKuKE"
@@ -72558,7 +72782,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 171330,
       "name": "Tesra for Piano",
       "url": "https://open.spotify.com/track/3NG22KKplOm5AjObTLluIW"
@@ -75991,6 +76215,24 @@
     },
     {
       "album": {
+        "name": "The Vacation Song",
+        "url": "https://open.spotify.com/album/5hitACdfYcvfAKu1uZqiCK"
+      },
+      "artists": [
+        {
+          "name": "Kacey Musgraves",
+          "url": "https://open.spotify.com/artist/70kkdajctXSbqSMJbQO424"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207442,
+      "name": "The Vacation Song",
+      "url": "https://open.spotify.com/track/65m7niEXFiqqUB7spmOPGX"
+    },
+    {
+      "album": {
         "name": "The Fall-Off",
         "url": "https://open.spotify.com/album/4jI9SU1GmpIVhHMuYZuvX7"
       },
@@ -76962,6 +77204,24 @@
       "duration_ms": 190443,
       "name": "Thousand Lifetimes (feat. Corey Glover of Living Colour)",
       "url": "https://open.spotify.com/track/0sRAH3UW1W7jUo3CZq0OAH"
+    },
+    {
+      "album": {
+        "name": "Through The White",
+        "url": "https://open.spotify.com/album/5ZvEeopm9Hq3tR4GhL5Wnv"
+      },
+      "artists": [
+        {
+          "name": "Breaking Benjamin",
+          "url": "https://open.spotify.com/artist/5BtHciL0e0zOP7prIHn3pP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168169,
+      "name": "Through The White",
+      "url": "https://open.spotify.com/track/5EKuG9mCDOetoJMeARUI4u"
     },
     {
       "album": {
@@ -78684,7 +78944,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 251800,
       "name": "Trouble Shooter - Live: O2 Arena, London \u2013 October 29, 2016",
       "url": "https://open.spotify.com/track/7B1mClEw0rgL6kzaAaxKUy"
@@ -82998,7 +83258,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 467275,
       "name": "West 42nd Street - Remastered 2026",
       "url": "https://open.spotify.com/track/2BnpqIvwukEn3fB5wgSYap"
@@ -84042,7 +84302,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 288388,
       "name": "Where There's A Will",
       "url": "https://open.spotify.com/track/2wiqk6v8eR8P0bTNTprgvY"
@@ -84150,6 +84410,44 @@
       "duration_ms": 173861,
       "name": "Where They At",
       "url": "https://open.spotify.com/track/3MJEOuplsH2AnEXzQe02eL"
+    },
+    {
+      "album": {
+        "name": "At The Table Again",
+        "url": "https://open.spotify.com/album/2SL4MlMkQWoBM4TEkUnteh"
+      },
+      "artists": [
+        {
+          "name": "Pivot Gang",
+          "url": "https://open.spotify.com/artist/0kDgxQlVYVecF6MCNWJTYE"
+        },
+        {
+          "name": "Saba",
+          "url": "https://open.spotify.com/artist/7Hjbimq43OgxaBRpFXic4x"
+        },
+        {
+          "name": "MFnMelo",
+          "url": "https://open.spotify.com/artist/7auVoAwdrloWdyKULVOauu"
+        },
+        {
+          "name": "Joseph Chilliams",
+          "url": "https://open.spotify.com/artist/6lirZ0ouvh4l3fz3HSnIwi"
+        },
+        {
+          "name": "Frsh Waters",
+          "url": "https://open.spotify.com/artist/14hFXWA8giW96HpYkTxywX"
+        },
+        {
+          "name": "daedaePIVOT",
+          "url": "https://open.spotify.com/artist/1H78Q8wCK3PAvs1G3ocexx"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218873,
+      "name": "Where Yo Drive At",
+      "url": "https://open.spotify.com/track/1V9SOA1wGtab8nHlyH0Z7w"
     },
     {
       "album": {
@@ -87588,7 +87886,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 306631,
       "name": "\u00c1r var alda | Dawn of Time",
       "url": "https://open.spotify.com/track/72RW4SKS9thBgbDaYJGbgD"

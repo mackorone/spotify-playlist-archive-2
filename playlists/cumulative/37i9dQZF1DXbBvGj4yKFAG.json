@@ -113,6 +113,24 @@
     },
     {
       "album": {
+        "name": "nowhere else to be",
+        "url": "https://open.spotify.com/album/0i6eir1WVbcTXYq5TfbpPy"
+      },
+      "artists": [
+        {
+          "name": "nowhere else to be",
+          "url": "https://open.spotify.com/artist/5NfvuQIqXTZotSdszPEpHw"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215552,
+      "name": "4 it burns you",
+      "url": "https://open.spotify.com/track/1oLtcxX0JjF4DoFAjk2z6J"
+    },
+    {
+      "album": {
         "name": "GIZMO",
         "url": "https://open.spotify.com/album/269FeWvV32RFMhsmfNg1yd"
       },
@@ -178,7 +196,7 @@
       ],
       "date_added": "2026-06-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 213740,
       "name": "across the line",
       "url": "https://open.spotify.com/track/1HAcWxQUHS5iKhAjW41XH6"
@@ -4504,6 +4522,28 @@
       "duration_ms": 200750,
       "name": "Time",
       "url": "https://open.spotify.com/track/4DD7pNR3Q3wGCck3N58LbN"
+    },
+    {
+      "album": {
+        "name": "time",
+        "url": "https://open.spotify.com/album/0O7m0TuMLOa64bd4UyMMO1"
+      },
+      "artists": [
+        {
+          "name": "Montell Fish",
+          "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
+        },
+        {
+          "name": "dj gummy bear",
+          "url": "https://open.spotify.com/artist/78ECvrY5jP8mbGU52iyNSw"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147000,
+      "name": "time",
+      "url": "https://open.spotify.com/track/1tvzkMNNlUSlhjhymg6ULG"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-10-28",
-  "description": "Proudly Kenyan gems made for the entire family. Cover: The Babaz",
+  "description": "Proudly Kenyan gems made for the entire family. Cover: H_art the Band",
   "name": "Made In Kenya",
   "tracks": [
     {
@@ -1135,6 +1135,32 @@
     },
     {
       "album": {
+        "name": "Chuki Pt. 2",
+        "url": "https://open.spotify.com/album/6ooIrkZ7uWhmkoBiruAQTM"
+      },
+      "artists": [
+        {
+          "name": "Wyre",
+          "url": "https://open.spotify.com/artist/4wnZwHdj9Axyr8ND1Vu8EH"
+        },
+        {
+          "name": "Bensoul",
+          "url": "https://open.spotify.com/artist/09vo12hHajgG2cZzq0rGmE"
+        },
+        {
+          "name": "Aslay",
+          "url": "https://open.spotify.com/artist/2dAy5LichEXHjCkpzgcKJr"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 285852,
+      "name": "Chuki Pt. 2",
+      "url": "https://open.spotify.com/track/0MIVpOCP3fsJ9DZFwrpABH"
+    },
+    {
+      "album": {
         "name": "Closer",
         "url": "https://open.spotify.com/album/0n38FRZY0LI1cgI4nAychR"
       },
@@ -2263,6 +2289,28 @@
     },
     {
       "album": {
+        "name": "HAKUNA MATATA",
+        "url": "https://open.spotify.com/album/2fd6Ffu9mSEN8sqDWmag9a"
+      },
+      "artists": [
+        {
+          "name": "H_art the Band",
+          "url": "https://open.spotify.com/artist/0m6SCIzf7kP9iylizWmIp1"
+        },
+        {
+          "name": "Watendawili",
+          "url": "https://open.spotify.com/artist/0q5lwUUiJEjoNVtHQv1jdn"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217058,
+      "name": "HAKUNA MATATA (feat. Watendawili)",
+      "url": "https://open.spotify.com/track/2m4XIGTMe5vmUtr1PxDMt5"
+    },
+    {
+      "album": {
         "name": "Hallelujah (Washwash)",
         "url": "https://open.spotify.com/album/6Q9LLJEQ2HRWbyzJO73MER"
       },
@@ -2468,7 +2516,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 199164,
       "name": "Hotuhoru (Thay\u00fb)",
       "url": "https://open.spotify.com/track/0xFnVu67ccRcoxaM9nNBZg"
@@ -4744,7 +4792,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 253019,
       "name": "Ni Noma",
       "url": "https://open.spotify.com/track/3gGy6hd7JqIJAYR1F8sAmR"
@@ -5884,6 +5932,28 @@
       "duration_ms": 219924,
       "name": "Sambo Party",
       "url": "https://open.spotify.com/track/073WSviNyXfAaETHxkHl4m"
+    },
+    {
+      "album": {
+        "name": "Satisfy",
+        "url": "https://open.spotify.com/album/3OnV1UHvjHxMyZxkaWA4iH"
+      },
+      "artists": [
+        {
+          "name": "Njerae",
+          "url": "https://open.spotify.com/artist/74HCIpcjuBFnsd7PoYSglQ"
+        },
+        {
+          "name": "Nyashinski",
+          "url": "https://open.spotify.com/artist/7KY9NaOVRmptl8vlpVomi6"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166829,
+      "name": "Satisfy",
+      "url": "https://open.spotify.com/track/1INNOFYDzDamrOqC2lfEGq"
     },
     {
       "album": {
@@ -7412,7 +7482,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 225900,
       "name": "Vaibu",
       "url": "https://open.spotify.com/track/7Fn0QaSVwL2CsA8yqFvhEw"

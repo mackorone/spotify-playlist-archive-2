@@ -4,7 +4,7 @@
 
 > have yourself a chill and lofi xmas
 
-340 songs - 13 hr 7 min
+341 songs - 13 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -33,6 +33,7 @@
 | [Blanca Navidad](https://open.spotify.com/track/559cbvnNsfuT55dLmPDFSF) | [Moon Portal](https://open.spotify.com/artist/5LfDgl8lMSLTkDdPxR2Eeo) | [Blanca Navidad](https://open.spotify.com/album/00v4fmoJekO4cfz7PxfOgu) | 2:56 | 2022-12-16 | 2025-10-04 |
 | [Blue Christmas](https://open.spotify.com/track/0KymGk50aOs0M2qjXqhnX1) | [Banco Swiss](https://open.spotify.com/artist/13lknPOa6VwjkuWzHcrg4J) | [Blue Christmas](https://open.spotify.com/album/63IJQmWKwqgmEwHJWz5B7J) | 2:27 | 2022-11-11 | 2024-12-21 |
 | [Blue Christmas](https://open.spotify.com/track/2OFVwMiH725wXcsTJUQ2fK) | [JeMeNeZ](https://open.spotify.com/artist/6VKOJ18yv76jy2D3Kjw4nG) | [Blue Christmas](https://open.spotify.com/album/4f0zmlGGxhpinwTBUbybxX) | 2:39 | 2021-12-20 | 2022-11-12 |
+| [By The Fire Place](https://open.spotify.com/track/4Fxm0vooG4rvGSpbYzAaJK) | [xander.](https://open.spotify.com/artist/6ysKfYgiKUTMCuq2fSTLK3), [Lazlow](https://open.spotify.com/artist/4HDIsEQVKPkey4XVbvgUcT) | [By The Fire Place](https://open.spotify.com/album/4G4Ae71wE0XN4zJ8mA7cF7) | 1:33 | 2026-12-04 |  |
 | [By the Fireplace](https://open.spotify.com/track/1VgSgsePPWhxuLvA2gMZGp) | [iasilma](https://open.spotify.com/artist/3pDdMkuOaBgEfSrzpFmWcu) | [By the Fireplace](https://open.spotify.com/album/408CjI5JW9BFytEgLlWskb) | 2:01 | 2024-12-06 |  |
 | [candles and xmas](https://open.spotify.com/track/3uK6ktiYn9pLdoV5FQDnsw) | [TAX VRKT](https://open.spotify.com/artist/5LfSaYsGTL3HkaV5a2qHBD) | [candles and xmas](https://open.spotify.com/album/3SuobeLAn8dQST6bg1eg0J) | 2:20 | 2022-11-11 |  |
 | [carol of the bells](https://open.spotify.com/track/2Qk6XCRxgAiUPi5iLMEOHt) | [Cereal Party](https://open.spotify.com/artist/07gVPoL1llq9t2lKj9QAeX) | [carol of the bells](https://open.spotify.com/album/2GLefZu4UYWYJLVdz0euaG) | 2:26 | 2022-11-11 | 2025-11-22 |
@@ -63,7 +64,7 @@
 | [Christmas Time Is Here Charlie Brown](https://open.spotify.com/track/23fgwoJu8lsdK8cecZIeZF) | [Akira The Don](https://open.spotify.com/artist/14ep6TM2JzapH5nk7vaora) | [Lofi Christmas 2](https://open.spotify.com/album/5zpL1adaFeRNPjgf6SkEei) | 4:30 | 2022-09-30 | 2022-11-12 |
 | [Christmas Time Is Here Charlie Brown](https://open.spotify.com/track/5QggOGFS41W6f055d6YzBw) | [Akira The Don](https://open.spotify.com/artist/14ep6TM2JzapH5nk7vaora) | [Lofi Christmas 2](https://open.spotify.com/album/1D8rDE8V5nBdQClAWZRv4X) | 4:30 | 2021-12-20 | 2022-07-29 |
 | [Christmas Time Is Here Charlie Brown](https://open.spotify.com/track/7pJ2lypbozkrCExoJPhgYG) | [Akira The Don](https://open.spotify.com/artist/14ep6TM2JzapH5nk7vaora) | [Lofi Christmas 2](https://open.spotify.com/album/4qxnUYP1NIaeyYY3L758lW) | 4:30 | 2021-12-20 | 2022-10-15 |
-| [Christmas Tree](https://open.spotify.com/track/1NPzhEJX7xvJ9Xpzbw2Ur1) | [Cruel Buddhist](https://open.spotify.com/artist/54lvPJJ966M1TPYz0ccBdX) | [A Lofi Christmas](https://open.spotify.com/album/1M60uCrecXQMYGH6iJPiwb) | 1:40 | 2021-12-20 |  |
+| [Christmas Tree](https://open.spotify.com/track/1NPzhEJX7xvJ9Xpzbw2Ur1) | [Cruel Buddhist](https://open.spotify.com/artist/54lvPJJ966M1TPYz0ccBdX) | [A Lofi Christmas](https://open.spotify.com/album/1M60uCrecXQMYGH6iJPiwb) | 1:40 | 2021-12-20 | 2026-12-04 |
 | [Christmas Vibe](https://open.spotify.com/track/2CAqEeuZLy0HMoOjKaFXug) | [LoCraft](https://open.spotify.com/artist/4RftachrjrKoRHUWPElfUJ) | [Christmas Vibe](https://open.spotify.com/album/0bc6Hl8lgMpw7aFYp1S9tG) | 3:10 | 2022-11-25 | 2023-12-07 |
 | [Christmas Walks](https://open.spotify.com/track/2u4DpjgyAe62MKV4YTmHxZ) | [420am](https://open.spotify.com/artist/2KPFkiMzNAp6jiKak35U6m) | [Christmas Walks](https://open.spotify.com/album/7vOFaycBV0GnVg13pcqomp) | 1:44 | 2022-11-11 | 2025-09-05 |
 | [Christmas Wrapping](https://open.spotify.com/track/0HRq0BMJ9mDA5pcJRDfpJo) | [bateeq](https://open.spotify.com/artist/4Cra93myOPSZ2Z4DvgMXW0) | [Christmas Wrapping](https://open.spotify.com/album/6AjyOyDNxcEx59wwv3roaM) | 1:39 | 2022-11-11 | 2025-09-05 |
@@ -94,7 +95,7 @@
 | [Do You Hear What I Hear](https://open.spotify.com/track/1G8tBRmHzFloc6KzvDoQpE) | [Rosa Mahoney](https://open.spotify.com/artist/28SJ1LuRJWcILK2Mz0uZmn) | [Do You Hear What I Hear](https://open.spotify.com/album/2ZYQ3Xez3PDeeWfeSidR15) | 2:58 | 2022-11-11 | 2025-09-05 |
 | [drive home 4 xmas](https://open.spotify.com/track/1V5xeOfjiIJFhDbaIBCwgL) | [inthedark](https://open.spotify.com/artist/3VODOokOAtBPtnB1aAWtf6) | [drive home 4 xmas](https://open.spotify.com/album/4q0qteSRoYw6T4nihpFerF) | 2:00 | 2022-12-09 |  |
 | [Driving Home For Christmas](https://open.spotify.com/track/7mWwxSmE7c48vBi7prMn0t) | [AUIIRA](https://open.spotify.com/artist/3qmmaE4hDMkylgYQC5VrKU) | [Driving Home For Christmas](https://open.spotify.com/album/6XKOjoYnhSCY3WdJYcd19X) | 2:30 | 2022-12-05 |  |
-| [El Tamborillero](https://open.spotify.com/track/5FhKEzzYnquRmc6yoMfZLq) | [Floating Bits](https://open.spotify.com/artist/4CmfscPBgrYJQuZP1nTQbs) | [El Tamborillero](https://open.spotify.com/album/3BFtMfVWEq5rdN2GUIPGEu) | 2:46 | 2022-12-16 |  |
+| [El Tamborillero](https://open.spotify.com/track/5FhKEzzYnquRmc6yoMfZLq) | [Floating Bits](https://open.spotify.com/artist/4CmfscPBgrYJQuZP1nTQbs) | [El Tamborillero](https://open.spotify.com/album/3BFtMfVWEq5rdN2GUIPGEu) | 2:46 | 2022-12-16 | 2026-12-04 |
 | [Feliz Navidad](https://open.spotify.com/track/1hjd4JDtHN18xXKKevrxB6) | [Anatomy Park](https://open.spotify.com/artist/3XuDZrvJBvhTEGb8uXubgN) | [The Lofi Xmas Tape](https://open.spotify.com/album/68blApWYmZVuExE0JxSgpH) | 1:44 | 2021-12-20 |  |
 | [First Nöel](https://open.spotify.com/track/2jhZSpJB0dtrw3LeOE9NWt) | [High Low Row](https://open.spotify.com/artist/2ExRfiZkCF0b2AR8vdCqk8) | [Christmas\-hop](https://open.spotify.com/album/30BnyFUc8Q4L9S9RqAunHe) | 2:09 | 2022-11-11 | 2025-09-05 |
 | [First Snow](https://open.spotify.com/track/2NN1RUw9N2OM3oU8fGj51e) | [Slowday](https://open.spotify.com/artist/4twRiTv6fnJpXOReoe8bmz) | [First Snow](https://open.spotify.com/album/1xEYMYrgxS1jBSaPBovcvu) | 2:31 | 2025-10-03 |  |
@@ -345,7 +346,7 @@
 | [Xmas Treez](https://open.spotify.com/track/4qdC5XlXPUbuqPVa1gCp7U) | [Ghost Beatz](https://open.spotify.com/artist/7rujfAuyUlahQdyeyQ2c3s) | [Sounds of the Season, Vol\. III](https://open.spotify.com/album/3Wg4Twg8f1XOtjVlbnEanZ) | 3:23 | 2021-12-20 | 2025-11-22 |
 | [Xmas Treez](https://open.spotify.com/track/6Ouj0h3zO7dHV9Ok5yU8gv) | [Ghost Beatz](https://open.spotify.com/artist/5KdCsUhbJtRff3kRxUl51q) | [Sounds of the Season, Vol\. III](https://open.spotify.com/album/6pNBMJoKqAD3odcjncp75k) | 3:23 | 2021-12-20 | 2024-04-19 |
 | [Yule Tide](https://open.spotify.com/track/4wFco5b2VsRaPD0XbqYsv9) | [iluvu](https://open.spotify.com/artist/0A5IvugTETbHDLHsM5Ro3j), [Lazy Tree Records](https://open.spotify.com/artist/5Qvy6aHj0WZS8fwt7Z5WUf) | [A Lofi Christmas](https://open.spotify.com/album/06HI45dJEHqNVyTkJMB7OJ) | 2:11 | 2021-12-20 | 2024-04-19 |
-| [Yule Tide](https://open.spotify.com/track/0WRloctZv2KVQDA3NvVSHq) | [iluvu, Lazy Tree Records](https://open.spotify.com/artist/2K3jQRQLEyB3AzhBAOyvYe) | [A Lofi Christmas](https://open.spotify.com/album/6TRZqtG48tlSbwat2dzg3J) | 2:11 | 2021-12-20 |  |
+| [Yule Tide](https://open.spotify.com/track/0WRloctZv2KVQDA3NvVSHq) | [iluvu, Lazy Tree Records](https://open.spotify.com/artist/2K3jQRQLEyB3AzhBAOyvYe) | [A Lofi Christmas](https://open.spotify.com/album/6TRZqtG48tlSbwat2dzg3J) | 2:11 | 2021-12-20 | 2026-12-04 |
 | [Yuletide](https://open.spotify.com/track/4SqfEcfHRqR522BleRT5Rr) | [Eye Tide](https://open.spotify.com/artist/1jEP1ZVf7FIRHLof2S0j48) | [Lo\-fi Christmas](https://open.spotify.com/album/5a4JddrBEJGsKbMzzunBIH) | 1:43 | 2022-11-11 | 2025-09-05 |
 | [Yuletide Kisses](https://open.spotify.com/track/2hvZZK9ayvtcTxwEX1ZJJZ) | [Uneven Cream](https://open.spotify.com/artist/3q4YekQy6KxztUAacnsqLf) | [Yuletide Kisses](https://open.spotify.com/album/0n6EpwfcTkId1k2yckAywJ) | 1:56 | 2024-11-14 | 2025-09-05 |
 

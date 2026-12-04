@@ -2653,6 +2653,28 @@
     },
     {
       "album": {
+        "name": "Gulda: Play Piano Play: I. Moderato",
+        "url": "https://open.spotify.com/album/5LmecIJ2dv6moZhfD45hN7"
+      },
+      "artists": [
+        {
+          "name": "Friedrich Gulda",
+          "url": "https://open.spotify.com/artist/2sjOsPGCavFqNIgpCoy2hJ"
+        },
+        {
+          "name": "Yeol Eum Son",
+          "url": "https://open.spotify.com/artist/2QBjNinkTc5i8PLOYYlHsl"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 109186,
+      "name": "Play Piano Play: No. 1, Moderato",
+      "url": "https://open.spotify.com/track/0KqBJouWB5Kuzaed4QKSC0"
+    },
+    {
+      "album": {
         "name": "Gershwin: Porgy & Bess: Oh, I can't sit down (Arr. for 4 Pianos by B. Engeli & S. Wirth)",
         "url": "https://open.spotify.com/album/1wLywKmINws48nUClTMgDQ"
       },

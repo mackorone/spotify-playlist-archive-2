@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 16787,
+  "num_followers": 16788,
   "original_name": "This Is Ludwig G\u00f6ransson",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw4OAAAAAACOMsGLMfxBhMTwHCrCLf9E",
+  "snapshot_id": "aw9fgAAAAADQ142PvyCvXgnRkQzNScOZ",
   "tracks": [
     {
       "added_at": null,
@@ -419,22 +419,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Creed (Original Motion Picture Score)",
-        "url": "https://open.spotify.com/album/03vOJD9TKf7hjwrakeYb8n"
-      },
-      "artists": [
-        {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
-        }
-      ],
-      "duration_ms": 80818,
-      "name": "Caught in the Shadow",
-      "url": "https://open.spotify.com/track/1fu14M9rg8sDOlbJ7OAFaI"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Tenet (Original Motion Picture Soundtrack) [Deluxe Edition]",
         "url": "https://open.spotify.com/album/3XVZnD9SKNPcN3YJvho9Y7"
       },
@@ -495,8 +479,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Creed II (Score & Music from the Original Motion Picture)",
-        "url": "https://open.spotify.com/album/4VODNHZZp8qxuMLJQK2G4u"
+        "name": "Creed (Original Motion Picture Score)",
+        "url": "https://open.spotify.com/album/03vOJD9TKf7hjwrakeYb8n"
       },
       "artists": [
         {
@@ -504,9 +488,9 @@
           "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
         }
       ],
-      "duration_ms": 121426,
-      "name": "Under Water (From \"Creed II\" Soundtrack)",
-      "url": "https://open.spotify.com/track/1bLvzQn4FfejNtceBOyyov"
+      "duration_ms": 80818,
+      "name": "Caught in the Shadow",
+      "url": "https://open.spotify.com/track/1fu14M9rg8sDOlbJ7OAFaI"
     },
     {
       "added_at": null,
@@ -527,8 +511,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Star Wars: The Mandalorian and Grogu (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/2LrB8jQ7d0OEdHOmEZWfJn"
+        "name": "Creed II (Score & Music from the Original Motion Picture)",
+        "url": "https://open.spotify.com/album/4VODNHZZp8qxuMLJQK2G4u"
       },
       "artists": [
         {
@@ -536,9 +520,9 @@
           "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
         }
       ],
-      "duration_ms": 93603,
-      "name": "Rotta",
-      "url": "https://open.spotify.com/track/0N2vpZbs6kgXM5BZuYFkw2"
+      "duration_ms": 121426,
+      "name": "Under Water (From \"Creed II\" Soundtrack)",
+      "url": "https://open.spotify.com/track/1bLvzQn4FfejNtceBOyyov"
     },
     {
       "added_at": null,
@@ -563,6 +547,38 @@
       "duration_ms": 248253,
       "name": "S\u00e9ance",
       "url": "https://open.spotify.com/track/5uonyTM56HgMpHnqMNuZzK"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Star Wars: The Mandalorian and Grogu (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/2LrB8jQ7d0OEdHOmEZWfJn"
+      },
+      "artists": [
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        }
+      ],
+      "duration_ms": 93603,
+      "name": "Rotta",
+      "url": "https://open.spotify.com/track/0N2vpZbs6kgXM5BZuYFkw2"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Tenet (Original Motion Picture Soundtrack) [Deluxe Edition]",
+        "url": "https://open.spotify.com/album/3XVZnD9SKNPcN3YJvho9Y7"
+      },
+      "artists": [
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        }
+      ],
+      "duration_ms": 135646,
+      "name": "MEETING NEIL",
+      "url": "https://open.spotify.com/track/4GZnjZKMYhG1CCBfjI3nN4"
     },
     {
       "added_at": null,
@@ -596,29 +612,9 @@
           "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
         }
       ],
-      "duration_ms": 135646,
-      "name": "MEETING NEIL",
-      "url": "https://open.spotify.com/track/4GZnjZKMYhG1CCBfjI3nN4"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Book of Boba Fett: Vol. 2 (Chapters 5-7) [Original Soundtrack]",
-        "url": "https://open.spotify.com/album/1qC4chTx1ZdqWZHJHS48yC"
-      },
-      "artists": [
-        {
-          "name": "Joseph Shirley",
-          "url": "https://open.spotify.com/artist/6QeQA8W6WZNwHfDU1mOA2e"
-        },
-        {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
-        }
-      ],
-      "duration_ms": 170598,
-      "name": "Two Paths Diverged",
-      "url": "https://open.spotify.com/track/60lUxQu8QRSfeU458DG2rw"
+      "duration_ms": 480945,
+      "name": "RAINY NIGHT IN TALLINN",
+      "url": "https://open.spotify.com/track/5r6l0sPvfeAPjQ67fCgOwG"
     },
     {
       "added_at": null,
@@ -635,22 +631,6 @@
       "duration_ms": 218993,
       "name": "FREEPORT",
       "url": "https://open.spotify.com/track/0ASvZIiB2Ml32DlUhfaOhx"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Tenet (Original Motion Picture Soundtrack) [Deluxe Edition]",
-        "url": "https://open.spotify.com/album/3XVZnD9SKNPcN3YJvho9Y7"
-      },
-      "artists": [
-        {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
-        }
-      ],
-      "duration_ms": 480945,
-      "name": "RAINY NIGHT IN TALLINN",
-      "url": "https://open.spotify.com/track/5r6l0sPvfeAPjQ67fCgOwG"
     }
   ],
   "unique_name": "This Is Ludwig G\u00f6ransson",

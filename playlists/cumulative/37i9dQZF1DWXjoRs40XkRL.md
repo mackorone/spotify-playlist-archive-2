@@ -4,7 +4,7 @@
 
 > Unwind to the best Indian classical sounds out there.
 
-443 songs - 1 day 15 hr 59 min
+444 songs - 1 day 16 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -64,6 +64,7 @@
 | [Barkha](https://open.spotify.com/track/1bkU3lIlioHhMGQoeZASbv) | [Sunidhi Chauhan](https://open.spotify.com/artist/3eDT9fwXKuHWFvgZaaYC5v) | [Barkha](https://open.spotify.com/album/0t8oQvb7XfGFYWX0Biu8eP) | 4:21 | 2023-07-24 | 2024-04-19 |
 | [Barkha Bahaar](https://open.spotify.com/track/1TDL5PY1CO05RRmxepSF0v) | [Devika](https://open.spotify.com/artist/6H3vcjNh7U6YKyuMuzSWAv) | [Saari Raat](https://open.spotify.com/album/2TbC3ffg6NqCvYtbRZ3bVE) | 6:19 | 2022-07-12 | 2023-04-01 |
 | [Barkha Bahar](https://open.spotify.com/track/4zMh0HDWkXubHj43dwjXuJ) | [Devika](https://open.spotify.com/artist/6H3vcjNh7U6YKyuMuzSWAv) | [Saari Raat](https://open.spotify.com/album/0EtApMEmLEz21D8Ia4L2Jo) | 6:19 | 2022-05-17 | 2022-07-29 |
+| [Barsan Laagi](https://open.spotify.com/track/2uCnci02FgIHWvs4GFOoOc) | [Keshav Tyohar](https://open.spotify.com/artist/4K2l6pikW66DDwViUWSUpS) | [Barsan Laagi](https://open.spotify.com/album/6R3xUk2vxyZVtQAcamq7kA) | 2:56 | 2026-12-04 |  |
 | [Barsan Lagi](https://open.spotify.com/track/2DolnMsowdoeGwD9f1P9iJ) | [Abhay Jodhpurkar](https://open.spotify.com/artist/27rK4pP0VMqWiRe7pamKe5) | [Barsan Lagi](https://open.spotify.com/album/24Ro5vvqnf9ElJX9ZgdhL4) | 3:39 | 2022-12-22 | 2024-08-22 |
 | [Barsan Lagi](https://open.spotify.com/track/0S1m5seht5GY0q0gZTrGMG) | [Leena Bose](https://open.spotify.com/artist/0b0W2yD1KHcihQiJSltxY0), [Raahi](https://open.spotify.com/artist/7ohyp9mPElIYE1N1atYCr2) | [Barsan Lagi](https://open.spotify.com/album/1uUIFeRbckFnYC1V0MnB4X) | 2:52 | 2023-09-14 | 2023-10-28 |
 | [Barsan Lagi](https://open.spotify.com/track/2bAQFyRpTjpCaTPp7G7F55) | [Leena Bose](https://open.spotify.com/artist/0b0W2yD1KHcihQiJSltxY0), [Raahi](https://open.spotify.com/artist/7ohyp9mPElIYE1N1atYCr2) | [Barsan Lagi](https://open.spotify.com/album/22UIMIvTAKwgEdCi3axHu0) | 2:52 | 2023-09-05 | 2023-09-15 |
@@ -334,7 +335,7 @@
 | [Raas Rachat](https://open.spotify.com/track/3PYDl0Ukv3lVDMLamewPEP) | [The Anirudh Varma Collective](https://open.spotify.com/artist/3bD7WaIwFeJMNv8smNGODB), [Saptak Chatterjee](https://open.spotify.com/artist/7rcHjaw38oHqxTjwQUnlRc) | [Sabr](https://open.spotify.com/album/3WC4sGcmSsfIfHHwgFfskQ) | 5:29 | 2025-04-25 |  |
 | [Rag Bhairavi](https://open.spotify.com/track/4kEx4J2we86jjCUWIQRI7E) | [Ustad Sultan Khan](https://open.spotify.com/artist/2eOZNXw0A4cQKmsVPpIcMY), [Zakir Hussain](https://open.spotify.com/artist/6DDCjHWtL6jTl1B5wG8tF6) | [Saptrang](https://open.spotify.com/album/4kk6vnU9ULoi5LxdwUohQJ) | 11:54 | 2025-01-06 |  |
 | [Rag Manj Khammaj](https://open.spotify.com/track/6wkuzkjsWM1Gk9zmRXiS7g) | [Ustad Ali Akbar Khan / Pandit Nikhil Banerjee](https://open.spotify.com/artist/1jelB3sYBf9MGpcd0GUlns), [Mahapurush Misra](https://open.spotify.com/artist/29kLzsMucI6Ao40Yk7jT5B) | [AMMP Signature Series Volume 4 \- Rag Manj Khammaj / Rag Misra Mand](https://open.spotify.com/album/1Td23rJHTglRiuGmiGO6W2) | 21:27 | 2025-01-06 |  |
-| [Rag Marwa, Part 2](https://open.spotify.com/track/6827uN6sw0pHEQe9R2Jzcm) | [Ali Akbar Khan](https://open.spotify.com/artist/2GUxWjR8cNgljddVLEp72u) | [Signature Series, Vol\. 3](https://open.spotify.com/album/0xOx85Xa1RQn5XuEmGFLVH) | 21:13 | 2025-01-06 |  |
+| [Rag Marwa, Part 2](https://open.spotify.com/track/6827uN6sw0pHEQe9R2Jzcm) | [Ali Akbar Khan](https://open.spotify.com/artist/2GUxWjR8cNgljddVLEp72u) | [Signature Series, Vol\. 3](https://open.spotify.com/album/0xOx85Xa1RQn5XuEmGFLVH) | 21:13 | 2025-01-06 | 2026-12-04 |
 | [Rag Misra Mand](https://open.spotify.com/track/0ppq8cAPs91MBoUb4vMiCw) | [Ustad Ali Akbar Khan / Pandit Nikhil Banerjee](https://open.spotify.com/artist/1jelB3sYBf9MGpcd0GUlns), [Mahapurush Misra](https://open.spotify.com/artist/29kLzsMucI6Ao40Yk7jT5B) | [AMMP Signature Series Volume 4 \- Rag Manj Khammaj / Rag Misra Mand](https://open.spotify.com/album/1Td23rJHTglRiuGmiGO6W2) | 21:30 | 2025-01-06 |  |
 | [Raga Bageshri \(Feat\. Keerthan Holla, Madhusoodan Bhat, Kaushik Bhat\)](https://open.spotify.com/track/3FhO834t9RwdticljtYJJG) | [Keerthan Holla](https://open.spotify.com/artist/0JUE21KiqvbX8TMujY92Re), [Madhusoodan Bhat](https://open.spotify.com/artist/2jNFfClZQVti5q4mJD0CLP), [Kaushik Bhat](https://open.spotify.com/artist/3wZb1u73qOW2jUcatWkt8f) | [Namma Classical Vol 3](https://open.spotify.com/album/00pIdWlZU4yzutxo4CPU10) | 38:31 | 2023-04-24 | 2023-11-04 |
 | [Raga Bageshri \(Feat\. Keerthan Holla, Madhusoodan Bhat, Kaushik Bhat\)](https://open.spotify.com/track/76VdHPvjGgWEj3xEMdTsWn) | [Keerthan Holla](https://open.spotify.com/artist/0JUE21KiqvbX8TMujY92Re), [Madhusoodan Bhat](https://open.spotify.com/artist/2jNFfClZQVti5q4mJD0CLP), [Kaushik Bhat](https://open.spotify.com/artist/3wZb1u73qOW2jUcatWkt8f) | [Namma Classical Vol 3](https://open.spotify.com/album/7y6F9TOumHwynqFGhh6CP6) | 38:31 | 2022-12-30 | 2023-05-14 |

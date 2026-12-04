@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLwpL8TjsxOG.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Hong Kong.
 
-[Spotify](https://open.spotify.com/user/spotify) - 117,199 likes - 50 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 117,221 likes - 50 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLwpL8TjsxOG.md) - [plain]
 | 34 | [到此為止](https://open.spotify.com/track/0hKkGlDhaef5OPrXfc8Idx) | [Shiga Lin](https://open.spotify.com/artist/5Uw3hCC51pNjdsD2MOs72K) | [Movin' On](https://open.spotify.com/album/7nHF8Dnh6gK9vnwXvpNcnp) | 4:21 |
 | 35 | [未深入但了解](https://open.spotify.com/track/2jwZSQNCPZtIsYEfi9oZaB) | [MC 張天賦](https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC) | [E=MCz](https://open.spotify.com/album/619h3B55m4hP5upVIQfVjs) | 3:01 |
 | 36 | [心亂如麻](https://open.spotify.com/track/6Ntvb49Mctg777yOvGwsNc) | [Janice Vidal](https://open.spotify.com/artist/68gYAqni9tSrACmLCp4qoM) | [My Love](https://open.spotify.com/album/0Rab0XcfiU6XntjxR5gzKL) | 4:06 |
-| 37 | [체포하겠어](https://open.spotify.com/track/30T1Q5lsYzCEKzifUWwFWM) | [ILLIT](https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN) | [BREAK EVEN](https://open.spotify.com/album/2EJO4FEiAURoALN7urL3yF) | 3:01 |
+| 37 | [You're Under Arrest](https://open.spotify.com/track/7IY0j2xsQqaWtVqb17xpJG) | [ILLIT](https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN) | [You're Under Arrest \(Remixes\)](https://open.spotify.com/album/1IZrGMJn3CEUr9N3DoewFd) | 3:01 |
 | 38 | [也許撐不下去](https://open.spotify.com/track/7pSGhR2e6CXADeh8G29aCV) | [Mike 曾比特](https://open.spotify.com/artist/33oY0RTyXAMYBM6QSImuo7) | [也許撐不下去](https://open.spotify.com/album/2mQVGYtQXa8v8FejkekgMg) | 3:41 |
 | 39 | [世一](https://open.spotify.com/track/3IxGmKdOkv7tgMCzyKF2Xm) | [MC 張天賦](https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC) | [This is MC](https://open.spotify.com/album/34BPcfbDQkYaJLrCgrEwYx) | 4:23 |
 | 40 | [無名氏](https://open.spotify.com/track/22MqHAzAK1waKzmnALffzI) | [MC 張天賦](https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC) | [E=MCz](https://open.spotify.com/album/619h3B55m4hP5upVIQfVjs) | 3:46 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLwpL8TjsxOG.md) - [plain]
 | 49 | [命硬](https://open.spotify.com/track/331aol4yMUVA93MsVBZV9R) | [Justin Lo](https://open.spotify.com/artist/3lva01D3HtmlEKjuxAZ7bC) | [側田](https://open.spotify.com/album/5Hk2Nep8JUWkvk1cPX9qC8) | 3:37 |
 | 50 | [美麗之最](https://open.spotify.com/track/0Iz6uTneQ9aVAAEveG3ORL) | [Justin Lo](https://open.spotify.com/artist/3lva01D3HtmlEKjuxAZ7bC) | [No Protection](https://open.spotify.com/album/4U2vBvv8vEqVb8MG1s9tON) | 4:09 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

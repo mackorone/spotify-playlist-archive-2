@@ -798,7 +798,7 @@
       ],
       "date_added": "2026-05-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 362366,
       "name": "Arp Angels",
       "url": "https://open.spotify.com/track/0yHU14vhz98spCJzaKHdK7"
@@ -3662,6 +3662,24 @@
       "duration_ms": 285662,
       "name": "Fade",
       "url": "https://open.spotify.com/track/027QQV3rywenJC1rEhaTIa"
+    },
+    {
+      "album": {
+        "name": "Fading to Flicker",
+        "url": "https://open.spotify.com/album/2h9TZPmYUx1Du1rlnfmcp4"
+      },
+      "artists": [
+        {
+          "name": "Nuage",
+          "url": "https://open.spotify.com/artist/40aC0ICH8LjuNvZrh30WtD"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215040,
+      "name": "Fading to Flicker",
+      "url": "https://open.spotify.com/track/7KalqqQNBxVpMsO0KYoa7X"
     },
     {
       "album": {
@@ -8621,6 +8639,28 @@
     },
     {
       "album": {
+        "name": "Storm Runner",
+        "url": "https://open.spotify.com/album/1lnfc82cPREZ3EvZVJHoOU"
+      },
+      "artists": [
+        {
+          "name": "Donato Dozzy",
+          "url": "https://open.spotify.com/artist/2LmP2eHIAmprDBQfi4jiBC"
+        },
+        {
+          "name": "Mike Parker",
+          "url": "https://open.spotify.com/artist/09CEhdsMmOdtetLfiqxFlh"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 268004,
+      "name": "Satellite Tornado",
+      "url": "https://open.spotify.com/track/65jLmr17VHI74mhAhKwISr"
+    },
+    {
+      "album": {
         "name": "Scanners",
         "url": "https://open.spotify.com/album/6UoOcnOdy6hnb6p63inGC0"
       },
@@ -11028,7 +11068,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 281479,
       "name": "Vali",
       "url": "https://open.spotify.com/track/37bzxhJjcx7OO0D1nBhoma"

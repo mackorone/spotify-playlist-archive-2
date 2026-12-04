@@ -1,13 +1,45 @@
 {
-  "description": "R&B of the moment by the artists of the future. Cover: Gabriel Jacoby",
-  "num_followers": 60664,
+  "description": "R&B of the moment by the artists of the future. Cover: Amaria",
+  "num_followers": 60665,
   "original_name": "R&B Rising",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPLQxXG5sslz5oUknL5s1YWGOtQS",
+  "snapshot_id": "AAAAAKFAtYGfz1zf5gPF2GQ1ESrrwXO1",
   "tracks": [
+    {
+      "added_at": "2026-12-04 06:43:08",
+      "album": {
+        "name": "Undercover Lover",
+        "url": "https://open.spotify.com/album/7lLOoZmOxHZCPTGCJbCp4e"
+      },
+      "artists": [
+        {
+          "name": "Amaria",
+          "url": "https://open.spotify.com/artist/2clS9uX2uOrHHqkyDMkzA1"
+        }
+      ],
+      "duration_ms": 228760,
+      "name": "Undercover Lover",
+      "url": "https://open.spotify.com/track/27U1hNlO19kSbWx3PZP3de"
+    },
+    {
+      "added_at": "2026-11-13 08:11:32",
+      "album": {
+        "name": "Maggie",
+        "url": "https://open.spotify.com/album/21E7pXh1vBqkTOIJIsbKoR"
+      },
+      "artists": [
+        {
+          "name": "Isaia Huron",
+          "url": "https://open.spotify.com/artist/1hJx89kEIcAmlZzUWat9w6"
+        }
+      ],
+      "duration_ms": 202666,
+      "name": "Maggie",
+      "url": "https://open.spotify.com/track/2b6o3jzIhpH5sWFxrsa0x5"
+    },
     {
       "added_at": "2026-11-20 06:27:18",
       "album": {
@@ -25,20 +57,20 @@
       "url": "https://open.spotify.com/track/3terdrsJOxPmBb8n3pyGdR"
     },
     {
-      "added_at": "2026-11-13 08:11:32",
+      "added_at": "2026-12-04 06:43:08",
       "album": {
-        "name": "Maggie",
-        "url": "https://open.spotify.com/album/21E7pXh1vBqkTOIJIsbKoR"
+        "name": "Stay (Don't Go Far)",
+        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
       },
       "artists": [
         {
-          "name": "Isaia Huron",
-          "url": "https://open.spotify.com/artist/1hJx89kEIcAmlZzUWat9w6"
+          "name": "Lekan",
+          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
         }
       ],
-      "duration_ms": 202666,
-      "name": "Maggie",
-      "url": "https://open.spotify.com/track/2b6o3jzIhpH5sWFxrsa0x5"
+      "duration_ms": 189176,
+      "name": "Stay (Don't Go Far)",
+      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
     },
     {
       "added_at": "2026-11-06 18:12:42",
@@ -75,6 +107,26 @@
       "duration_ms": 171333,
       "name": "HONEYMOON Remix (with Craig David)",
       "url": "https://open.spotify.com/track/5GpN4aH67xZ28HvpvmD1LI"
+    },
+    {
+      "added_at": "2026-12-04 06:43:08",
+      "album": {
+        "name": "Favor - A COLORS SHOW",
+        "url": "https://open.spotify.com/album/4mREjOdB3ZD4T8ANTeTSxi"
+      },
+      "artists": [
+        {
+          "name": "BOY SODA",
+          "url": "https://open.spotify.com/artist/2gorlgsMUJH6TSfTPhaCdW"
+        },
+        {
+          "name": "COLORS",
+          "url": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+        }
+      ],
+      "duration_ms": 192500,
+      "name": "Favor - A COLORS SHOW",
+      "url": "https://open.spotify.com/track/6Yct225MsfIp2Poi1WmWwq"
     },
     {
       "added_at": "2026-11-13 08:11:32",
@@ -117,6 +169,22 @@
       "url": "https://open.spotify.com/track/6LelmrJwN9peV60f3KNI6N"
     },
     {
+      "added_at": "2026-12-04 06:43:08",
+      "album": {
+        "name": "WHAT I DO",
+        "url": "https://open.spotify.com/album/7mdKikROwLh4DrZz0DAn6B"
+      },
+      "artists": [
+        {
+          "name": "F3miii",
+          "url": "https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "WHAT I DO",
+      "url": "https://open.spotify.com/track/3m6Jmlj2z9LUKaloDv8vrT"
+    },
+    {
       "added_at": "2026-10-30 04:36:33",
       "album": {
         "name": "MACHIKO",
@@ -153,20 +221,40 @@
       "url": "https://open.spotify.com/track/4xkGzIrly6tzBB2ScBDlet"
     },
     {
-      "added_at": "2026-11-20 06:27:18",
+      "added_at": "2026-12-04 06:43:08",
       "album": {
-        "name": "Don't",
-        "url": "https://open.spotify.com/album/4YkeLdX8Bh4XCXz7AksGt6"
+        "name": "atlanta",
+        "url": "https://open.spotify.com/album/7blOfzilRC0Ll7KSatrtNc"
       },
       "artists": [
         {
-          "name": "Pimmie",
-          "url": "https://open.spotify.com/artist/30AbYddXmSkDXhnW6lB0ll"
+          "name": "Jastin Martin",
+          "url": "https://open.spotify.com/artist/44JW18XzNr86kKNWJq8eg1"
         }
       ],
-      "duration_ms": 166000,
-      "name": "Don't",
-      "url": "https://open.spotify.com/track/0xJErtvPm1ThhucOMyuaBt"
+      "duration_ms": 113250,
+      "name": "atlanta",
+      "url": "https://open.spotify.com/track/0ohmHUetffCk0SmuLX6FPT"
+    },
+    {
+      "added_at": "2026-12-04 06:43:08",
+      "album": {
+        "name": "Fat Ma (Remix)",
+        "url": "https://open.spotify.com/album/6irRWgF6CbiFI12hggJnzU"
+      },
+      "artists": [
+        {
+          "name": "Qui",
+          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
+        },
+        {
+          "name": "Zae France",
+          "url": "https://open.spotify.com/artist/7jun6jJ4LOAQfx5gSs6mJX"
+        }
+      ],
+      "duration_ms": 157017,
+      "name": "Fat Ma (Remix)",
+      "url": "https://open.spotify.com/track/5YuPeLFw6aOT7FTSrLvlRW"
     },
     {
       "added_at": "2026-11-13 18:11:06",
@@ -183,6 +271,38 @@
       "duration_ms": 194667,
       "name": "SUNRISE & SUNSETS",
       "url": "https://open.spotify.com/track/6J5p839wuK7HVilHTmbpMO"
+    },
+    {
+      "added_at": "2026-12-04 06:43:08",
+      "album": {
+        "name": "Breaking It In - EP",
+        "url": "https://open.spotify.com/album/2AcwBJarILEDE1NE54xbCG"
+      },
+      "artists": [
+        {
+          "name": "Kennyflowers",
+          "url": "https://open.spotify.com/artist/7eC8Ihn4DtTy9tFK0S3Gdp"
+        }
+      ],
+      "duration_ms": 165000,
+      "name": "Stable",
+      "url": "https://open.spotify.com/track/1zEDeRPamaaSn4gT1njW7z"
+    },
+    {
+      "added_at": "2026-11-20 06:27:18",
+      "album": {
+        "name": "Don't",
+        "url": "https://open.spotify.com/album/4YkeLdX8Bh4XCXz7AksGt6"
+      },
+      "artists": [
+        {
+          "name": "Pimmie",
+          "url": "https://open.spotify.com/artist/30AbYddXmSkDXhnW6lB0ll"
+        }
+      ],
+      "duration_ms": 166000,
+      "name": "Don't",
+      "url": "https://open.spotify.com/track/0xJErtvPm1ThhucOMyuaBt"
     },
     {
       "added_at": "2026-11-13 08:11:32",
@@ -3163,22 +3283,6 @@
     {
       "added_at": "2026-05-29 04:02:53",
       "album": {
-        "name": "Make It Make Sense",
-        "url": "https://open.spotify.com/album/1XiUEcOilmHXGhaVH91cyw"
-      },
-      "artists": [
-        {
-          "name": "Tiara Thomas",
-          "url": "https://open.spotify.com/artist/69FykkhiqpzqeSNYRxc8BI"
-        }
-      ],
-      "duration_ms": 228000,
-      "name": "Distractions",
-      "url": "https://open.spotify.com/track/786vHPC8tgisnEKHCCLBXt"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
         "name": "The Perfect One",
         "url": "https://open.spotify.com/album/0FMOM9uORDUmqqRbGJqw0u"
       },
@@ -3215,142 +3319,6 @@
       "duration_ms": 146738,
       "name": "Oops",
       "url": "https://open.spotify.com/track/5HUqlNEKgLwBiPfpK9wBaX"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "Block Party",
-        "url": "https://open.spotify.com/album/2YUSE19lgw3BftKj9skiW3"
-      },
-      "artists": [
-        {
-          "name": "Sofia Ly",
-          "url": "https://open.spotify.com/artist/7iET9fffY6L2FC9vojK9a4"
-        }
-      ],
-      "duration_ms": 150539,
-      "name": "Block Party",
-      "url": "https://open.spotify.com/track/0fbuQaeopuxt45m8a3OBsQ"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "LUber",
-        "url": "https://open.spotify.com/album/5S6j5rGzzXNZDiXViRQcEE"
-      },
-      "artists": [
-        {
-          "name": "LAYA",
-          "url": "https://open.spotify.com/artist/7JNff2HS8nrk3x0VZ5pT2X"
-        }
-      ],
-      "duration_ms": 233320,
-      "name": "LUber",
-      "url": "https://open.spotify.com/track/08xEJQb6PB0vxxEpdlhT0o"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "The One That Got Away",
-        "url": "https://open.spotify.com/album/5qe53xZhWuWx2b7Zi0xYol"
-      },
-      "artists": [
-        {
-          "name": "CHOSZN",
-          "url": "https://open.spotify.com/artist/2B9U7mQ6lCD1a7nycReVUK"
-        }
-      ],
-      "duration_ms": 200378,
-      "name": "The One That Got Away",
-      "url": "https://open.spotify.com/track/3E3COGPE9pEbBAa2YnQsRX"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "Getaway Driver",
-        "url": "https://open.spotify.com/album/5cXaO4eP64kTqYm4AQd7st"
-      },
-      "artists": [
-        {
-          "name": "MALIA",
-          "url": "https://open.spotify.com/artist/5o6oaYrumOkkzsOmwZXJv6"
-        }
-      ],
-      "duration_ms": 198493,
-      "name": "Getaway Driver",
-      "url": "https://open.spotify.com/track/0n4RvRmDQ88NLjhesbbDSx"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "Dangerous Lover",
-        "url": "https://open.spotify.com/album/2EIRNYg9YwfZt0iRuuUFCh"
-      },
-      "artists": [
-        {
-          "name": "Sekou",
-          "url": "https://open.spotify.com/artist/1mYgKcXdbklH5RwjU6XA8c"
-        }
-      ],
-      "duration_ms": 204323,
-      "name": "Dangerous Lover",
-      "url": "https://open.spotify.com/track/6k5MFxx07WH3p0cC6DK9PD"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "still in LOVE",
-        "url": "https://open.spotify.com/album/26dVndCK5qvU8vcJlzjxm1"
-      },
-      "artists": [
-        {
-          "name": "AD\u00c9",
-          "url": "https://open.spotify.com/artist/5pDY9dgZO8O1yNZDARb62q"
-        },
-        {
-          "name": "The Amours",
-          "url": "https://open.spotify.com/artist/6UAXW2y6wQUxDGNFJuA5cE"
-        }
-      ],
-      "duration_ms": 259308,
-      "name": "still in LOVE",
-      "url": "https://open.spotify.com/track/3piPhyj4T46DjZTKocWcSO"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "July",
-        "url": "https://open.spotify.com/album/3sbAIbwlBjdUt1GD1iteHO"
-      },
-      "artists": [
-        {
-          "name": "Wesley Joseph",
-          "url": "https://open.spotify.com/artist/1uf6plWcu7QbKiASVlTUPa"
-        },
-        {
-          "name": "Jorja Smith",
-          "url": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
-        }
-      ],
-      "duration_ms": 152493,
-      "name": "July",
-      "url": "https://open.spotify.com/track/6LzxjnLFFlk639Xw43MDB9"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "State Of Emergency Vol 1.",
-        "url": "https://open.spotify.com/album/4jtVxQTmYdjIHLrOog4gmG"
-      },
-      "artists": [
-        {
-          "name": "Bellah",
-          "url": "https://open.spotify.com/artist/6UZk0TOb0uZ1JWa3BW81FQ"
-        }
-      ],
-      "duration_ms": 152727,
-      "name": "Critical Condition",
-      "url": "https://open.spotify.com/track/0R0jqZFMmcJfx7NBaY96Rh"
     },
     {
       "added_at": "2026-05-29 04:02:53",
@@ -3443,22 +3411,6 @@
     {
       "added_at": "2026-05-29 04:02:53",
       "album": {
-        "name": "Love Games",
-        "url": "https://open.spotify.com/album/3EW9montqzJB3SE77Btgtc"
-      },
-      "artists": [
-        {
-          "name": "Larrenwong",
-          "url": "https://open.spotify.com/artist/640usVTv5HrcuHVw2WCXQz"
-        }
-      ],
-      "duration_ms": 148815,
-      "name": "580",
-      "url": "https://open.spotify.com/track/5c6UnUvN5JUaCQRPxweoDS"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
         "name": "Deposit",
         "url": "https://open.spotify.com/album/6Q3hvYLQBNK5vsq2ZXFjBU"
       },
@@ -3475,22 +3427,6 @@
     {
       "added_at": "2026-05-29 04:02:53",
       "album": {
-        "name": "Gemini Eyes",
-        "url": "https://open.spotify.com/album/6v9iRVS2E9epoj2xr1c2tL"
-      },
-      "artists": [
-        {
-          "name": "Arima Ederra",
-          "url": "https://open.spotify.com/artist/0wJIP9Wlhn3aSLLaB31IK3"
-        }
-      ],
-      "duration_ms": 299520,
-      "name": "Gemini Eyes",
-      "url": "https://open.spotify.com/track/0iAj8Y4ZSdezYNsqDjiFpd"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
         "name": "PRAY FOR ME",
         "url": "https://open.spotify.com/album/3yZEEszzCOqgfBvehBC2Zs"
       },
@@ -3503,82 +3439,6 @@
       "duration_ms": 195687,
       "name": "96 Camry",
       "url": "https://open.spotify.com/track/6a40yy8ldfwr4YbO7DkfbF"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "Tough",
-        "url": "https://open.spotify.com/album/7kAuTCG3RtuNsILTvuMGms"
-      },
-      "artists": [
-        {
-          "name": "Nia Smith",
-          "url": "https://open.spotify.com/artist/50MUpOKyCZMtBcYlBQP260"
-        },
-        {
-          "name": "DESTIN CONRAD",
-          "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
-        }
-      ],
-      "duration_ms": 195325,
-      "name": "Tough",
-      "url": "https://open.spotify.com/track/5TmpaPaxP6DjvoGyets9sO"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "The Pleasure Is Yours",
-        "url": "https://open.spotify.com/album/2PW3hhgsQRGgJbPIhHCYrS"
-      },
-      "artists": [
-        {
-          "name": "GENA",
-          "url": "https://open.spotify.com/artist/1ptSYluUqpp93ZRQEYJ4bE"
-        },
-        {
-          "name": "Liv.e",
-          "url": "https://open.spotify.com/artist/0YCL71Clky5els6NireSBP"
-        },
-        {
-          "name": "Karriem Riggins",
-          "url": "https://open.spotify.com/artist/6e7BQ0gM6o8ecMXRZkXxlZ"
-        }
-      ],
-      "duration_ms": 165081,
-      "name": "Douwannabwitastar!?",
-      "url": "https://open.spotify.com/track/3de4w5RMotY7NBXG7vtP4O"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "Ordinary Feelings",
-        "url": "https://open.spotify.com/album/19KnKBS2L6tdrzpQB4z5Gb"
-      },
-      "artists": [
-        {
-          "name": "Mack Keane",
-          "url": "https://open.spotify.com/artist/7fNI5DhplKeFCErRvzRCVO"
-        }
-      ],
-      "duration_ms": 234293,
-      "name": "Ordinary Feelings",
-      "url": "https://open.spotify.com/track/5cZ7ZEmioyfaB5PcpZ6dba"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "Heaven Ain't Sold",
-        "url": "https://open.spotify.com/album/6zCMXqMsxHjn534g67bxVK"
-      },
-      "artists": [
-        {
-          "name": "Choker",
-          "url": "https://open.spotify.com/artist/5XQRfs0gXs30aWUn1Umves"
-        }
-      ],
-      "duration_ms": 243306,
-      "name": "Good",
-      "url": "https://open.spotify.com/track/7wfRcPx22jam0dNz8Sw5Ld"
     },
     {
       "added_at": "2026-05-29 04:02:53",
@@ -3611,38 +3471,6 @@
       "duration_ms": 163516,
       "name": "D'ANGELO'S JOINT",
       "url": "https://open.spotify.com/track/5nuNdm8A47fAfUPoN9AMJQ"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "SAFE",
-        "url": "https://open.spotify.com/album/0Xg7mjikHBTIdeaH8Te4OV"
-      },
-      "artists": [
-        {
-          "name": "Ojerime",
-          "url": "https://open.spotify.com/artist/2kVmW0EZG23dqsqeRZ4Jg0"
-        }
-      ],
-      "duration_ms": 213689,
-      "name": "SAFE",
-      "url": "https://open.spotify.com/track/5tuybwcFuemk8qpnQGCFko"
-    },
-    {
-      "added_at": "2026-05-29 04:02:53",
-      "album": {
-        "name": "gutta child",
-        "url": "https://open.spotify.com/album/5bGEq0KEtEwQfgpnimNG7c"
-      },
-      "artists": [
-        {
-          "name": "Gabriel Jacoby",
-          "url": "https://open.spotify.com/artist/05pLxSVIyZiQTqQnR4QQ9H"
-        }
-      ],
-      "duration_ms": 108609,
-      "name": "gutta child",
-      "url": "https://open.spotify.com/track/1104jrxwuzye3TWcSxzd4k"
     },
     {
       "added_at": "2026-05-29 04:02:53",

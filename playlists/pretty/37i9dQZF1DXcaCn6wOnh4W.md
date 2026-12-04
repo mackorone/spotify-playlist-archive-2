@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 
 > Your personalized GTA Vice City radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 6,487 likes - 102 songs - 7 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 6,641 likes - 102 songs - 7 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -86,10 +86,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 76 | [Dance Hall Days](https://open.spotify.com/track/3OM0cHwmJv6ZpsCgrEzXPh) | [Wang Chung](https://open.spotify.com/artist/6Zh3xrWlA0SA9Fsfj9AVwm) | [Points On The Curve](https://open.spotify.com/album/6wQeGifpm00UoeHmI8uSB1) | 4:00 |
 | 77 | [Love Missile F1\-11](https://open.spotify.com/track/4MUNIBQHE5y6DuR6qJmmoR) | [Sigue Sigue Sputnik](https://open.spotify.com/artist/6GKVXdXGEOPzpilArcqBun) | [21st Century Boys \- The Best Of](https://open.spotify.com/album/2NNBmrcif63TBTxLkbWP30) | 3:44 |
 | 78 | [Yankee Rose](https://open.spotify.com/track/1whhjVuf71BeMzVuWeJkGZ) | [David Lee Roth](https://open.spotify.com/artist/0KyCXNSa7ZMb5LydfKbLG3) | [Rhino Hi\-Five: David Lee Roth](https://open.spotify.com/album/5AlzNFQSRMs3iAnjfSQvi0) | 3:54 |
-| 79 | [Run To You](https://open.spotify.com/track/1WR1ulnniI6u3hlrSsa4DF) | [Bryan Adams](https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc) | [So Far So Good](https://open.spotify.com/album/6zhLaH1Yu5T1eQzD9S2icq) | 3:53 |
-| 80 | [Hyperactive!](https://open.spotify.com/track/4saaODYMt6sFe5ErHGX7rk) | [Thomas Dolby](https://open.spotify.com/artist/2Uz58cSxlJgefDaSikxYQ7) | [Retrospectacle \- The Best Of Thomas Dolby](https://open.spotify.com/album/3ajWsun4JhB2GmKXWzVVj9) | 4:09 |
-| 81 | [Behind The Groove](https://open.spotify.com/track/40HZQ2AKfJUiCoUjljYuBQ) | [Teena Marie](https://open.spotify.com/artist/61UT1Zj9dFgPAjZfwnsqsb) | [20th Century Masters: The Millennium Collection: Best of Teena Marie](https://open.spotify.com/album/7rBP3Z4FX95gFPTXgs4MMo) | 6:02 |
-| 82 | [Cars](https://open.spotify.com/track/3CKLPDN1AIOYa7QPpy6oDH) | [Gary Numan](https://open.spotify.com/artist/5KQMtyPE8DCQNUzoNqlEsE) | [Premier Hits](https://open.spotify.com/album/26Q132EhFDzrSjpYhmMQph) | 3:55 |
+| 79 | [Hyperactive!](https://open.spotify.com/track/4saaODYMt6sFe5ErHGX7rk) | [Thomas Dolby](https://open.spotify.com/artist/2Uz58cSxlJgefDaSikxYQ7) | [Retrospectacle \- The Best Of Thomas Dolby](https://open.spotify.com/album/3ajWsun4JhB2GmKXWzVVj9) | 4:09 |
+| 80 | [Run To You](https://open.spotify.com/track/1WR1ulnniI6u3hlrSsa4DF) | [Bryan Adams](https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc) | [So Far So Good](https://open.spotify.com/album/6zhLaH1Yu5T1eQzD9S2icq) | 3:53 |
+| 81 | [Cars](https://open.spotify.com/track/3CKLPDN1AIOYa7QPpy6oDH) | [Gary Numan](https://open.spotify.com/artist/5KQMtyPE8DCQNUzoNqlEsE) | [Premier Hits](https://open.spotify.com/album/26Q132EhFDzrSjpYhmMQph) | 3:55 |
+| 82 | [Behind The Groove](https://open.spotify.com/track/40HZQ2AKfJUiCoUjljYuBQ) | [Teena Marie](https://open.spotify.com/artist/61UT1Zj9dFgPAjZfwnsqsb) | [20th Century Masters: The Millennium Collection: Best of Teena Marie](https://open.spotify.com/album/7rBP3Z4FX95gFPTXgs4MMo) | 6:02 |
 | 83 | [Crockett's Theme](https://open.spotify.com/track/60CuOm5ftcPLJ6fwK44o9a) | [Jan Hammer](https://open.spotify.com/artist/50zRydJXfkLzGIOj9mITfy) | [Escape From Television](https://open.spotify.com/album/4VXfAG3xDFDkt6OEuBHLqK) | 3:31 |
 | 84 | [Mambo Gozon](https://open.spotify.com/track/4Iiy5doxetdLITBUyxTXsi) | [Tito Puente](https://open.spotify.com/artist/6SPpCqM8gOzrtICAxN5NuX) | [Hoy y Ayer](https://open.spotify.com/album/0zyHpVdNmKhIuPUCrRacc0) | 2:48 |
 | 85 | [Expansions](https://open.spotify.com/track/6z3QIVgjIAMpuPB8x1Hg3H) | [Lonnie Liston Smith](https://open.spotify.com/artist/2hdpXvaQJHBCZIVUd6cLvK) | [Cosmic Funk & Spiritual Sounds: The Flying Dutchman Masters](https://open.spotify.com/album/5U1p9q7onpURKSfFSi8BFs) | 6:05 |
@@ -99,8 +99,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 89 | [Dangerous Bastard](https://open.spotify.com/track/65lKVwKPHakSbvmbifjpx2) | [Love Fist](https://open.spotify.com/artist/749kiwEvfncbSQ5Gy93vTK) | [Love Fist EP](https://open.spotify.com/album/7dYNqmZZC57ZpVkrRhJ9ew) | 4:08 |
 | 90 | [All Night Long](https://open.spotify.com/track/3y0WcZjvgK1t8GdMtuNfOk) | [Mary Jane Girls](https://open.spotify.com/artist/7vRMMs8yrKf4PKUpUllMkr) | [20th Century Masters: The Millennium Collection: Best of The Mary Jane Girls](https://open.spotify.com/album/4NY7KMkMByCuqQLJ05Tkrv) | 5:48 |
 | 91 | [Ghetto Life](https://open.spotify.com/track/3o0UsPWxBvY4gwwLaFEhFe) | [Rick James](https://open.spotify.com/artist/0FrpdcVlJQqibaz5HfBUrL) | [The Ultimate Collection: Rick James](https://open.spotify.com/album/6x0jfRMzkqtHctONFDnOwI) | 4:19 |
-| 92 | [Too Young to Fall In Love](https://open.spotify.com/track/3ThWSzPTickutaLnM2JLiK) | [Mötley Crüe](https://open.spotify.com/artist/0cc6vw3VN8YlIcvr1v7tBL) | [The Greatest Hits](https://open.spotify.com/album/2YNdfTJBaK7pdS3BkKsCeL) | 3:32 |
-| 93 | [Steppin' Out](https://open.spotify.com/track/0rc3dRA2ZuMqSq2vltHNCV) | [Joe Jackson](https://open.spotify.com/artist/6KOqPxwfNAmZPkiCnDE9yT) | [20th Century Masters: The Millennium Collection: Best Of Joe Jackson](https://open.spotify.com/album/2mu2F2w0uLyvniYL9lNKUH) | 4:21 |
+| 92 | [Steppin' Out](https://open.spotify.com/track/0rc3dRA2ZuMqSq2vltHNCV) | [Joe Jackson](https://open.spotify.com/artist/6KOqPxwfNAmZPkiCnDE9yT) | [20th Century Masters: The Millennium Collection: Best Of Joe Jackson](https://open.spotify.com/album/2mu2F2w0uLyvniYL9lNKUH) | 4:21 |
+| 93 | [Too Young to Fall In Love](https://open.spotify.com/track/3ThWSzPTickutaLnM2JLiK) | [Mötley Crüe](https://open.spotify.com/artist/0cc6vw3VN8YlIcvr1v7tBL) | [The Greatest Hits](https://open.spotify.com/album/2YNdfTJBaK7pdS3BkKsCeL) | 3:32 |
 | 94 | [Two Tribes](https://open.spotify.com/track/7LoYetkzNkYMY9P6nB3POn) | [Frankie Goes To Hollywood](https://open.spotify.com/artist/1mZu3rO7qSD09GdDpePHhY) | [Welcome To The Pleasuredome](https://open.spotify.com/album/1MCV75JceAADVkn5oMhr2i) | 3:28 |
 | 95 | [Get It Girl](https://open.spotify.com/track/25r4UlV3tgDm2THEADmVz2) | [2 LIVE CREW](https://open.spotify.com/artist/58Dx4HPzeOO3dbpD9YYEes) | [2 Live Is What We Are](https://open.spotify.com/album/4xg0oeZUQ2s16xfc3UoYV2) | 3:54 |
 | 96 | [2 Minutes To Midnight](https://open.spotify.com/track/4fEhYC3SxSyMuRCF7Q74Bh) | [Iron Maiden](https://open.spotify.com/artist/6mdiAmATAx73kdxrNrnlao) | [Powerslave](https://open.spotify.com/album/6fCrI1VSvmjt5ncxsQUjzb) | 5:59 |

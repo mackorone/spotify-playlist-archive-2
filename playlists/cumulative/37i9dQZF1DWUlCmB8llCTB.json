@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-02",
-  "description": "Perreando toda la noche con Ryan Castro.",
+  "description": "Perreando toda la noche con Kidd Voodoo y Maluma.",
   "name": "Perreo City",
   "tracks": [
     {
@@ -1154,6 +1154,28 @@
       "duration_ms": 174527,
       "name": "ALOHA",
       "url": "https://open.spotify.com/track/5WwBpc6NYJ4wN8IPDP6laT"
+    },
+    {
+      "album": {
+        "name": "altafarra_remix",
+        "url": "https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX"
+      },
+      "artists": [
+        {
+          "name": "KAROL G",
+          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+        },
+        {
+          "name": "La Obsesion",
+          "url": "https://open.spotify.com/artist/16xTQXyj7LORVb9kupiE1y"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158264,
+      "name": "altafarra_remix",
+      "url": "https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb"
     },
     {
       "album": {
@@ -4192,6 +4214,32 @@
       "duration_ms": 157597,
       "name": "Chimbiando",
       "url": "https://open.spotify.com/track/2JuzL1lCVol7VJaKn8WnCn"
+    },
+    {
+      "album": {
+        "name": "CHIMBIAR",
+        "url": "https://open.spotify.com/album/1IrxyNc8Gl6YblSQ8l542c"
+      },
+      "artists": [
+        {
+          "name": "Kidd Voodoo",
+          "url": "https://open.spotify.com/artist/10VBp06W8NIgMW4JruLCC4"
+        },
+        {
+          "name": "Maluma",
+          "url": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
+        },
+        {
+          "name": "Los Money Makers",
+          "url": "https://open.spotify.com/artist/3xqON5f18PRtZ7jqPIXOHx"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195866,
+      "name": "CHIMBIAR",
+      "url": "https://open.spotify.com/track/2lIXeV7rgzDaOoXTHfDtI1"
     },
     {
       "album": {

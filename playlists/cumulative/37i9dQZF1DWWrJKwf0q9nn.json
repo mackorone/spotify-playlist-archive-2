@@ -548,6 +548,10 @@
         {
           "name": "Larry Latenight",
           "url": "https://open.spotify.com/artist/23wFOj7b7mywwkpPOAUjZf"
+        },
+        {
+          "name": "CircoLoco Records",
+          "url": "https://open.spotify.com/artist/473Lb5bIpzUsXMsHKhZGDf"
         }
       ],
       "date_added": "2026-12-03",
@@ -8135,7 +8139,7 @@
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 105428,
+      "duration_ms": 106666,
       "name": "Do Or Die",
       "url": "https://open.spotify.com/track/7kH32UyMbwVz6IY6BZLB6S"
     },
@@ -20250,12 +20254,12 @@
           "url": "https://open.spotify.com/artist/50Lr1puweM1hFsF1LpIZLM"
         },
         {
-          "name": "LAMPETEE",
-          "url": "https://open.spotify.com/artist/1TcSU2JWmiIxrJbii3m3E7"
-        },
-        {
           "name": "UVITA",
           "url": "https://open.spotify.com/artist/4lAkDxZ9sgjZD3mDPRgM4B"
+        },
+        {
+          "name": "LAMPETEE",
+          "url": "https://open.spotify.com/artist/1TcSU2JWmiIxrJbii3m3E7"
         }
       ],
       "date_added": "2026-12-03",
@@ -23798,6 +23802,24 @@
       "duration_ms": 156487,
       "name": "Nothing Lasts Forever",
       "url": "https://open.spotify.com/track/5eGSOtR7j0LuzmM8F0dCAW"
+    },
+    {
+      "album": {
+        "name": "Now Its Time EP",
+        "url": "https://open.spotify.com/album/1v1aS4SusXnTV5BBKHdvEo"
+      },
+      "artists": [
+        {
+          "name": "Leyo",
+          "url": "https://open.spotify.com/artist/4AF8mOroQTHChfzH7GJ94p"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183065,
+      "name": "Now Its Time",
+      "url": "https://open.spotify.com/track/2Zd7qrFXq3hhSEELRXDTzK"
     },
     {
       "album": {
@@ -34075,42 +34097,6 @@
     },
     {
       "album": {
-        "name": "Now Its Time EP",
-        "url": "https://open.spotify.com/album/1v1aS4SusXnTV5BBKHdvEo"
-      },
-      "artists": [
-        {
-          "name": "Leyo",
-          "url": "https://open.spotify.com/artist/4AF8mOroQTHChfzH7GJ94p"
-        }
-      ],
-      "date_added": "2026-12-03",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 1",
-      "url": "https://open.spotify.com/track/2Zd7qrFXq3hhSEELRXDTzK"
-    },
-    {
-      "album": {
-        "name": "We Shouldn\u2019t Party",
-        "url": "https://open.spotify.com/album/5q0zmMcXEaixkcrcwmlIuE"
-      },
-      "artists": [
-        {
-          "name": "oskar med k",
-          "url": "https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ"
-        }
-      ],
-      "date_added": "2026-12-03",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 4",
-      "url": "https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6"
-    },
-    {
-      "album": {
         "name": "Traffic Jam (Code Rood Remix)",
         "url": "https://open.spotify.com/album/3Ig9S3c7Hur5IlOdL2O3LN"
       },
@@ -36028,6 +36014,32 @@
       "duration_ms": 91535,
       "name": "We Rave - Part Two",
       "url": "https://open.spotify.com/track/4CObYsJjb5YStYPcfOI5Nt"
+    },
+    {
+      "album": {
+        "name": "We Shouldn\u2019t Party",
+        "url": "https://open.spotify.com/album/5q0zmMcXEaixkcrcwmlIuE"
+      },
+      "artists": [
+        {
+          "name": "oskar med k",
+          "url": "https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ"
+        },
+        {
+          "name": "Killen.",
+          "url": "https://open.spotify.com/artist/0faVSLrVTvEXkpSVBUQ3Wt"
+        },
+        {
+          "name": "KURT.",
+          "url": "https://open.spotify.com/artist/3fuEM4uMji5Jt4aLtabj3F"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266118,
+      "name": "We Shouldn't Party",
+      "url": "https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6"
     },
     {
       "album": {

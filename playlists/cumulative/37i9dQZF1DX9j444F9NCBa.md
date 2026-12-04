@@ -2,9 +2,9 @@
 
 ### [Calming Instrumental Covers](https://open.spotify.com/playlist/37i9dQZF1DX9j444F9NCBa)
 
-> Gentle instrumental covers of known songs.
+> Soft instrumental piano covers of hit songs to relax and unwind.
 
-708 songs - 1 day 11 hr 57 min
+709 songs - 1 day 12 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -125,6 +125,7 @@
 | [Chasing Cars](https://open.spotify.com/track/1L6AJIHq3ZQEBVGGvlltTp) | [Payton Howard](https://open.spotify.com/artist/46FYL5s6ojrHCMVeOCMq53) | [Chasing Cars](https://open.spotify.com/album/43yyM9q71QSiFRV2ZriGcq) | 2:40 | 2023-04-14 | 2026-03-05 |
 | [Children](https://open.spotify.com/track/1HK3acWRuxitbvqiHuzDeB) | [Caio Ghisi](https://open.spotify.com/artist/2nPDE1Hn3O6VYxJAjHLcsp) | [Children](https://open.spotify.com/album/14SHD5kzW5k7DHfHYmbN24) | 3:06 | 2022-09-30 |  |
 | [Children Will Listen](https://open.spotify.com/track/3gHsoFsPd1VJgd25F7H9vT) | [Belinda Myers](https://open.spotify.com/artist/2mSWNZB816deXedBK3rIG8) | [Defying Gravity](https://open.spotify.com/album/0r4vtNHBSL4ksyonK1Itbb) | 2:23 | 2022-01-21 | 2023-04-14 |
+| [Choosin’ Texas](https://open.spotify.com/track/3FMQtrIbHGse3ZG62x9sNO) | [Elias Vennberg](https://open.spotify.com/artist/3miBDeJljfO3UV4CDc1q8B) | [Choosin’ Texas](https://open.spotify.com/album/5rUu7FnOwENIoiLpJOiZNa) | 4:46 | 2026-12-04 |  |
 | [Clocks](https://open.spotify.com/track/2bVMZxVFHsK2DvYNQQzosE) | [Della Valle](https://open.spotify.com/artist/0QsQ7aCgsuTSOib9lt6NGm) | [Clocks](https://open.spotify.com/album/6Z5qampvku5E0MKX3cuGAC) | 2:44 | 2023-04-14 |  |
 | [Closing Time](https://open.spotify.com/track/7IoK9oPMLUumpyJdWKxBX8) | [Francis Nola](https://open.spotify.com/artist/6a1RYumukMXDLES7imW2Ah) | [Closing Time](https://open.spotify.com/album/2AL1JpefubgHaKg0nxZEb6) | 2:33 | 2022-01-21 | 2023-04-29 |
 | [Closing Time](https://open.spotify.com/track/2BOzWf1U7qAcmwbaIrF3C5) | [Rex Miller](https://open.spotify.com/artist/2p9DbVZjPWxDe9o716M43d) | [Closing Time](https://open.spotify.com/album/4rnlhKwN5mPlUanqfmAfag) | 2:05 | 2023-06-15 |  |

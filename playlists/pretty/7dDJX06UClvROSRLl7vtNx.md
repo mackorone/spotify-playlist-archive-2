@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/7dDJX06UClvROSRLl7vtNx.md) - [plain]
 
 > Summer 2026 Beach Lounge Music, Ibiza, sunset vibes, Background Music, Pool Lounge, Hotel Lounge, Tropical chill house,Beach Party\. For submissions: j\-dosch@freenet.de
 
-[j\-dosch](https://open.spotify.com/user/j-dosch) - 139,790 likes - 244 songs - 10 hr 32 min
+[j\-dosch](https://open.spotify.com/user/j-dosch) - 139,792 likes - 246 songs - 10 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -252,5 +252,7 @@ pretty - [cumulative](/playlists/cumulative/7dDJX06UClvROSRLl7vtNx.md) - [plain]
 | 242 | [Endless Beach](https://open.spotify.com/track/0zU11XHZAcNsVNYthX9eZO) | [Fex](https://open.spotify.com/artist/5R6neU5Q3eyHGXwDT6ZlMM), [Spijk](https://open.spotify.com/artist/3KXJ7gaMIWeUQb3gY24idX), [outset island](https://open.spotify.com/artist/1Yq11FlV5GeYdKzHutWv3X) | [Endless Beach](https://open.spotify.com/album/0KOyPPY7SJTmU4p7J9FEAK) | 2:37 |
 | 243 | [Home](https://open.spotify.com/track/5HWCxkwA5qLLrBscW5HhFD) | [Le Jardin Secret](https://open.spotify.com/artist/0Hzo0ny2O7V0MK5HbttDi5) | [Home](https://open.spotify.com/album/76mbt0RzaX7fKqXIBP0KvW) | 3:01 |
 | 244 | [Vertigo](https://open.spotify.com/track/7Beh2TUnja03EuKnHatkJ8) | [Nova Sol](https://open.spotify.com/artist/7BJp4lQ3gUtMLkUFgcmLLs) | [Vertigo](https://open.spotify.com/album/2bFQ86DKDZk7Qvp3w4v32P) | 2:07 |
+| 245 | [Waiting For Love](https://open.spotify.com/track/2NAxj0kJqrYswoMPLWcnwt) | [Steam Phunk](https://open.spotify.com/artist/4cRXBNKXZ5vfw2IidDobcZ), [Idun Nicoline](https://open.spotify.com/artist/72QjpaY1mSltWRHfWXGmMr) | [Waiting For Love](https://open.spotify.com/album/4rmXQjXfK8CyPtAcYxO8VJ) | 2:15 |
+| 246 | [back to u](https://open.spotify.com/track/0FmuQSfoc0cGmGbnNi77OQ) | [jünn](https://open.spotify.com/artist/1CLWdsKEaYZAiQAf8iv0vU) | [back to u](https://open.spotify.com/album/2bNoAgoDzPmFPmdha2fI7g) | 2:25 |
 
-Snapshot ID: `AABXoIQn79ZAPv9zewC00FRuBIEeCw6T`
+Snapshot ID: `AABXouMWJZOno0yWtqjKXsxOVBpn+5TC`

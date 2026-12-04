@@ -4,7 +4,7 @@
 
 > Magical film scores and instrumental soundtracks for the festive season🎄
 
-147 songs - 6 hr 51 min
+148 songs - 6 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -79,6 +79,7 @@
 | [It's Romance \- from "Little Women" Soundtrack](https://open.spotify.com/track/35dPjzQtPpGtUA2TV5dPtH) | [Alexandre Desplat](https://open.spotify.com/artist/71jzN72g8qWMCMkWC5p1Z0) | [Little Women \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2y8d4zbifvkrpASJeTMDnE) | 1:23 | 2024-10-11 |  |
 | [It's Starting to Snow](https://open.spotify.com/track/1KFetJqRHddjxr7C1xW1Rv) | [Carter Burwell](https://open.spotify.com/artist/0SbSDzM4X41hnlURed0fcV) | [The Finest Hours \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2PSikRccSFmQ9psarw2X6V) | 2:22 | 2024-10-11 |  |
 | [Jaunty Kitchen](https://open.spotify.com/track/06y4OiSEdQEYpthUHddG9B) | [Danny Elfman](https://open.spotify.com/artist/5qBZETtyzfYnXOobDXbmcD) | [Dr\. Seuss' The Grinch \(Original Motion Picture Score\)](https://open.spotify.com/album/4dTqlg83iAdk5IG7TD9uc6) | 1:37 | 2024-10-11 |  |
+| [Jingle Bell Waltz](https://open.spotify.com/track/646BEguOFgx6XrI35nw5n2) | [Jordan Seigel](https://open.spotify.com/artist/1s6Tpkmcu82ZnLoRjESUbI) | [The Baltimorons \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2L9HCup0OGKjMe9xGUuGag) | 1:02 | 2026-12-04 |  |
 | [Kissed By A Snowflake](https://open.spotify.com/track/2nIs6TZ79ongx74z1W9RCI) | [Randy Edelman](https://open.spotify.com/artist/3shMd6Vll0mOcviQ3hrk8m) | [Surviving Christmas \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/0bDXd7IS80PviZzTNUvZyz) | 2:28 | 2024-10-11 |  |
 | [Klaus Family](https://open.spotify.com/track/4ysKCk3CCjYQg1rxjqtPsP) | [Alfonso G\. Aguilar](https://open.spotify.com/artist/0zPsPfHcjbQzlb6gVAa0QM) | [Klaus \(Music from the Netflix film\)](https://open.spotify.com/album/3pxQp1SCC1fUggunoo2Kb5) | 0:58 | 2024-10-11 |  |
 | [Krampus Karol Of The Bells \- Bonus Track](https://open.spotify.com/track/1Yckaz86fM5kXmnTbPZOUR) | [Douglas Pipes](https://open.spotify.com/artist/0ueus0zrV3n5lRvj4zvbLZ), [Brea Olinda High School Singers](https://open.spotify.com/artist/25JBkqzZXMPqvF8ypCZbKS) | [Krampus \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/76vVHIQCL8UUj2EQW9HZpA) | 3:01 | 2024-10-11 |  |

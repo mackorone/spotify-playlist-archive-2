@@ -1269,6 +1269,28 @@
     },
     {
       "album": {
+        "name": "As Time Slips Slowly",
+        "url": "https://open.spotify.com/album/1TT1QH0t1XH1x7QmP6scvn"
+      },
+      "artists": [
+        {
+          "name": "how2fly",
+          "url": "https://open.spotify.com/artist/6pFQJsHFGonpyeIbXOYwkE"
+        },
+        {
+          "name": "Aaron Reddick",
+          "url": "https://open.spotify.com/artist/6fdWV7fr797eRgK44Mlvmk"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175376,
+      "name": "As Time Slips Slowly",
+      "url": "https://open.spotify.com/track/0fWTPx22kMwGfxncEAQ1aF"
+    },
+    {
+      "album": {
         "name": "As We Know",
         "url": "https://open.spotify.com/album/2AqZ8hm6V7mdi87e86OA0i"
       },
@@ -4148,6 +4170,24 @@
       "duration_ms": 255737,
       "name": "Colors Turn To Gray",
       "url": "https://open.spotify.com/track/3e8gIv71jSgr6sjS2SB3Hx"
+    },
+    {
+      "album": {
+        "name": "Come To Me",
+        "url": "https://open.spotify.com/album/4qPAV6hYNb9spEbAIvsWPq"
+      },
+      "artists": [
+        {
+          "name": "Michael Phillip",
+          "url": "https://open.spotify.com/artist/3xwa2Lz7e0R0wU0cNJUqji"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234418,
+      "name": "Come To Me",
+      "url": "https://open.spotify.com/track/4898Zp4NxcjKZ5903PnFaw"
     },
     {
       "album": {

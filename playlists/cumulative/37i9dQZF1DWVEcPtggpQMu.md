@@ -4,7 +4,7 @@
 
 > Only the hottest South African rap\. <br/>Cover: Thato Saul
 
-1,188 songs - 2 day 14 hr 37 min
+1,189 songs - 2 day 14 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -385,6 +385,7 @@
 | [Get It and Go](https://open.spotify.com/track/0X3A6lEN3e47GKrWFHjXvY) | [Priestdebeast](https://open.spotify.com/artist/5ePkwR8emD9thPqr9jFuvN), [Blxckie](https://open.spotify.com/artist/4pQcWzOMSmmz5DK6TqO2FL), [Blikkyy2drill](https://open.spotify.com/artist/1DDjtdDkM8iJ1bFY5f5MCB) | [Get It and Go](https://open.spotify.com/album/4YPqA3ncCIgdTt53HG6pXp) | 2:20 | 2021-11-18 | 2022-02-18 |
 | [Get This Bag \(feat\. Shouldbeyuang\)](https://open.spotify.com/track/1xoyJhjSZdgmHeZHuHmpQ8) | [Kashcpt](https://open.spotify.com/artist/2QRB0fbCA9ZCwe67h96PNs), [Ziggy4x](https://open.spotify.com/artist/6cDQqRa7O0E6f5PaPQTP27), [Shouldbeyuang](https://open.spotify.com/artist/4gkUC9MvwxJMHopT7BFmx4) | [Get This Bag \(feat\. Shouldbeyuang\)](https://open.spotify.com/album/4trfwLm2ZaXX0hVuXWi1hH) | 2:52 | 2024-09-26 | 2025-04-11 |
 | [Get To The Money](https://open.spotify.com/track/7rix6axyZueyZwKsXVpnBK) | [Robbie Coupe III](https://open.spotify.com/artist/3mdX79oFaDTzmrQ3YNlglp), [Don Q](https://open.spotify.com/artist/5TM9R6dNoJSMq23yZQD6Ee), [Chris Travis](https://open.spotify.com/artist/6TxY5T8v9RjF7Ry4XQvWT5), [Eddy Baker](https://open.spotify.com/artist/26HvjJ7ni9UWX4p7QhrXV6), [Yung Simmie](https://open.spotify.com/artist/44mzV1KxYq8i2S4LHZxQAp) | [Get To The Money](https://open.spotify.com/album/3mwBtQwXnL7IeHsbrzWfsr) | 1:51 | 2022-02-17 | 2022-03-25 |
+| [GET TO THE MONEY](https://open.spotify.com/track/5vgYRxkrcsh3kbOw7VqiaY) | [Thato Saul](https://open.spotify.com/artist/0R6GDPZ2Hrn2lF4svYJRkn) | [BODESE](https://open.spotify.com/album/3Q20GRZ4HMwboQAMMjbd4H) | 3:11 | 2026-12-04 |  |
 | [Get To Working](https://open.spotify.com/track/07r5M0b65Y688Jk87ijURh) | [Roiii](https://open.spotify.com/artist/0DdgjYMzRw7t9TVwFuBI0V) | [Good City Bad Roads](https://open.spotify.com/album/0XpayLAe6wtWcI8A1mxoQb) | 2:52 | 2022-12-12 | 2023-05-27 |
 | [Get To Working](https://open.spotify.com/track/0IUM796sKtZbrI1mnt5OV9) | [Roiii](https://open.spotify.com/artist/0DdgjYMzRw7t9TVwFuBI0V) | [Get To Working](https://open.spotify.com/album/5oKDUz7mzmSREm0wrkU4ys) | 2:52 | 2022-09-09 | 2022-12-13 |
 | [GET YOURS](https://open.spotify.com/track/2crPcf8YmHJIvY6AL3WQqG) | [Ginger Trill](https://open.spotify.com/artist/6RBOLfqkI4jKZxRw2X89rI), [ZuluMecca](https://open.spotify.com/artist/0NP68X3OIbbv98djUruUKU) | [THE FINE PRINT](https://open.spotify.com/album/4wbKnP4u4UCLFrDUSENDUp) | 2:22 | 2026-11-26 |  |

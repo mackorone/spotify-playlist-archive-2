@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUveMfbHTH6A.md) - [plain]
 
 > Our editors' picks of the best <a href="spotify:genre:0JQ5DAqbMKFImHYGo3eTSg">Fresh Finds</a>  tracks around the world this year\. Cover: Stevie Bill
 
-[Spotify](https://open.spotify.com/user/spotify) - 15,910 likes - 100 songs - 5 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,003 likes - 100 songs - 5 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -78,7 +78,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUveMfbHTH6A.md) - [plain]
 | 68 | [Hi, hello](https://open.spotify.com/track/5iliAc75L4vJ3gyUD1EwvK) | [Chiara Savasta](https://open.spotify.com/artist/5TVI6uAbPFru1azAVIaVZR) | [Hi, hello](https://open.spotify.com/album/2YVagahVXK1W7Jk4Cfjvje) | 2:36 |
 | 69 | [Levitate](https://open.spotify.com/track/29hj9Ze0nshW909b8eNaPE) | [Sidney Phillips](https://open.spotify.com/artist/0S3fNZXYsaHufrQq3GsO2T) | [C\*\*T](https://open.spotify.com/album/6UoD51KZ6eh0fJFpHqrw5v) | 3:31 |
 | 70 | [GAIA](https://open.spotify.com/track/3Nv2FmkTX4GNMQdm4ofmyj) | [SYNC.EXE](https://open.spotify.com/artist/2SvBRTr0oEXAaTzqw7p4rx), [SERAPHINE NOIR](https://open.spotify.com/artist/2KD9QZ3u2oLgdRKsKVSW4I) | [Dragonfly](https://open.spotify.com/album/5d5fNx6SQAN0o3OhQGnvgH) | 4:14 |
-| 71 | [medicine man](https://open.spotify.com/track/3wzGiDzgZnWWiWnV4iLYUN) | [yuni](https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql) | [medicine man](https://open.spotify.com/album/2P2mppmmBgsu6ryUIhoG1l) | 2:33 |
+| 71 | [medicineman](https://open.spotify.com/track/3wzGiDzgZnWWiWnV4iLYUN) | [yuni](https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql) | [medicineman](https://open.spotify.com/album/2P2mppmmBgsu6ryUIhoG1l) | 2:33 |
 | 72 | [TAKIN PICTURES](https://open.spotify.com/track/2Z0VrKLEa761B4pKJJFgJW) | [MAYV](https://open.spotify.com/artist/2YIJohIuJuZhepoKOaO0yt) | [TAKIN PICTURES](https://open.spotify.com/album/3mWmTY0nqpjXBsOtemOAVC) | 2:51 |
 | 73 | [can we just forget?](https://open.spotify.com/track/6sbDwoTxXJ2AdIE2UIZHye) | [Baileyrp](https://open.spotify.com/artist/7Lbj5S2sccMdn7yDzFn5oz) | [can we just forget?](https://open.spotify.com/album/6olTVmgvSuZeUleCYAtayG) | 4:43 |
 | 74 | [Guilty](https://open.spotify.com/track/6SEE7iA69AF9N8fqUYRdQr) | [Sammi Heaney](https://open.spotify.com/artist/6ooPINF78eV5CFLBPAaVZq) | [Guilty](https://open.spotify.com/album/52axGYJ0PQQiTOtFnJMo6F) | 3:46 |

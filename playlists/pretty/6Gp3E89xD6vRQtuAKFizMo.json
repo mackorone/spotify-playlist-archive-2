@@ -1,13 +1,49 @@
 {
   "description": "Brand new music from Steve Aoki\u2019s Dim Mak Records, updated every week!",
-  "num_followers": 43160,
+  "num_followers": 43156,
   "original_name": "DIM MAK: IN ROTATION",
   "owner": {
     "name": "Dim Mak Records",
     "url": "https://open.spotify.com/user/dimmakrecords"
   },
-  "snapshot_id": "AAAa8K6gLBRiN8R7Crn+Nr9gpv65+5ST",
+  "snapshot_id": "AAAa8zupFDIxItX3mSU5xK92IHHVtSBd",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:29:51",
+      "album": {
+        "name": "Nightwave",
+        "url": "https://open.spotify.com/album/1ksNst594fhjov6Ux0yGbx"
+      },
+      "artists": [
+        {
+          "name": "Borgeous",
+          "url": "https://open.spotify.com/artist/4uiMn2g0pgTrhN096QJhbp"
+        },
+        {
+          "name": "IAN VII",
+          "url": "https://open.spotify.com/artist/50PiwMEg93MS8LN2mAyBK4"
+        }
+      ],
+      "duration_ms": 169846,
+      "name": "Nightwave",
+      "url": "https://open.spotify.com/track/114YBAZZJMDNNX1b7YAzsv"
+    },
+    {
+      "added_at": "2026-12-04 05:30:11",
+      "album": {
+        "name": "Dance",
+        "url": "https://open.spotify.com/album/6QgAGmD51wQ0vAP6zC5w2r"
+      },
+      "artists": [
+        {
+          "name": "Ghost Jr",
+          "url": "https://open.spotify.com/artist/4eFVDYhMMfEXPMJEPMooeQ"
+        }
+      ],
+      "duration_ms": 148333,
+      "name": "Dance",
+      "url": "https://open.spotify.com/track/20eljoeP56DIFrOfpV3N40"
+    },
     {
       "added_at": "2026-11-20 06:34:06",
       "album": {

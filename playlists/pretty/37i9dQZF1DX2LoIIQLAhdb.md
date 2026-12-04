@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2LoIIQLAhdb.md) - [plain]
 
 > Le R&B français, nouvelle ère\. Photo : DAKEEZ
 
-[Spotify](https://open.spotify.com/user/spotify) - 203,877 likes - 40 songs - 1 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 203,893 likes - 40 songs - 1 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2LoIIQLAhdb.md) - [plain]
 | 10 | [Carré](https://open.spotify.com/track/3U7MklBUwUwxNpl15iDYkd) | [ \(D\)Juno](https://open.spotify.com/artist/47NPZW7ZtxGEY1P8Pa4AzY) | [\(D\)](https://open.spotify.com/album/6oVggGFJDNDH4rVED1hgbf) | 2:24 |
 | 11 | [NOUVELLE GADJI](https://open.spotify.com/track/1VJ1LsugSmNnNN2W6B5lAk) | [Still Fresh](https://open.spotify.com/artist/3AGggQTwJaSofLcpDlYhV4) | [NOUVELLE GADJI](https://open.spotify.com/album/6gtqPw9RabXQkTdCXuoYt6) | 2:54 |
 | 12 | [Mistakes](https://open.spotify.com/track/4f4jkb9MYqeuwWvazzyOdd) | [Blynk](https://open.spotify.com/artist/5QudGDXQi1yGCjENRjMNeQ) | [Mistakes](https://open.spotify.com/album/0Z08bUOG6QXnGWnamsjtTA) | 2:35 |
-| 13 | [Track 12](https://open.spotify.com/track/269DbrTGcrViFXKbNw7per) | [SenSey'](https://open.spotify.com/artist/23u2dvae3e0f3caJSqdlN5) | [De retour à Konoha](https://open.spotify.com/album/06EMw6WnmOqIuiFufY7eYg) | 0:00 |
+| 13 | [TRAHISON](https://open.spotify.com/track/269DbrTGcrViFXKbNw7per) | [SenSey'](https://open.spotify.com/artist/23u2dvae3e0f3caJSqdlN5) | [De retour à Konoha](https://open.spotify.com/album/06EMw6WnmOqIuiFufY7eYg) | 3:03 |
 | 14 | [Merci](https://open.spotify.com/track/0w0INM1KnJXEcyFvFw6LzY) | [Tayc](https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60) | [Merci](https://open.spotify.com/album/6EA7192nG5dzrraJ2ohXDU) | 3:15 |
 | 15 | [Replay](https://open.spotify.com/track/38bfxRHZXxdIgikV4xFYuP) | [Ronisia](https://open.spotify.com/artist/4krMq8pXkLVTGplpYgHlnV) | [Sensation](https://open.spotify.com/album/7ssHO3Sljdx8vlZQGT4TRM) | 2:33 |
 | 16 | [Le Deal](https://open.spotify.com/track/74BWydeH0rlWAjM9BLxcl1) | [Lestin](https://open.spotify.com/artist/3dARbB5oGnzJMklK69pwxh), [Jewel Usain](https://open.spotify.com/artist/24lRU7Y7ZWpVa3v23FZqS6) | [Le Deal](https://open.spotify.com/album/2WwAXT0esfsDWsNUjrGWvi) | 3:01 |

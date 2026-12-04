@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU5hC93Ey99S.md) - [plain]
 
 > all the stutter, all the feels.
 
-[Spotify](https://open.spotify.com/user/spotify) - 268,488 likes - 200 songs - 10 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 268,542 likes - 200 songs - 10 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [miss me](https://open.spotify.com/track/3qsry220mKje1BtVYT1fd2) | [abelon](https://open.spotify.com/artist/6RknJW6TTU6TQfTZDptOui) | [miss me](https://open.spotify.com/album/6FzRanTSOtjQJaPEZybaKF) | 2:53 |
-| 2 | [Track 4](https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6) | [oskar med k](https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ) | [We Shouldn’t Party](https://open.spotify.com/album/5q0zmMcXEaixkcrcwmlIuE) | 0:00 |
+| 2 | [We Shouldn't Party](https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6) | [oskar med k](https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ), [Killen.](https://open.spotify.com/artist/0faVSLrVTvEXkpSVBUQ3Wt), [KURT.](https://open.spotify.com/artist/3fuEM4uMji5Jt4aLtabj3F) | [We Shouldn’t Party](https://open.spotify.com/album/5q0zmMcXEaixkcrcwmlIuE) | 4:26 |
 | 3 | [Belong to You](https://open.spotify.com/track/5K2CT4AScq9faK9NWdxzUd) | [Eros for you](https://open.spotify.com/artist/6hFvN0YDYv2sbSn7aY9AOa) | [Belong to You](https://open.spotify.com/album/7BbD5LjGwT19pgBh2KOLWe) | 2:43 |
 | 4 | [In My Dreams](https://open.spotify.com/track/4Oj57oTJWMJ8A3BEGE2ZGD) | [Loods](https://open.spotify.com/artist/1uF7AFfGahplhiaHEy9NNl), [Hayden James](https://open.spotify.com/artist/4csQIMQm6vI2A2SCVDuM2z) | [In My Dreams](https://open.spotify.com/album/46oBCvaG8O3tAZc9V9vWdH) | 2:53 |
 | 5 | [My Life Got Better](https://open.spotify.com/track/0ZKbwnTxHT6k5XykIwsUs1) | [Luca Schreiner](https://open.spotify.com/artist/5fiYAV2DWASxAUKDq7Gbe9) | [My Life Got Better](https://open.spotify.com/album/1g8Cj6JNp8dG6tZTkbgQbZ) | 2:51 |

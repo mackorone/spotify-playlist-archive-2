@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-44 songs - 4 hr 6 min
+45 songs - 4 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -36,9 +36,10 @@
 | [Piano 1](https://open.spotify.com/track/5lSEJkubu5mdi1NnYkEiLC) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Mount Vision](https://open.spotify.com/album/5Er0d89UQnCYtTBoQLZsSr) | 7:23 | 2026-03-27 |  |
 | [Piano 2 \(Mount Vision\)](https://open.spotify.com/track/3EVe6aUZJOeLDNSVYv60pS) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Mount Vision](https://open.spotify.com/album/5Er0d89UQnCYtTBoQLZsSr) | 3:41 | 2026-03-27 |  |
 | [Rain](https://open.spotify.com/track/04ZsK2jPzneYHxkFWeu667) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Hill, Flower, Fog](https://open.spotify.com/album/4kUoHjxVlyhhTnmSwM47ol) | 6:09 | 2026-03-27 |  |
-| [Rising](https://open.spotify.com/track/4HYX9F5lh33yKbIc5Ie42G) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Cyano](https://open.spotify.com/album/3Pj62N3JtqsSgYs6ejCHYu) | 3:43 | 2026-10-04 |  |
+| [Rising](https://open.spotify.com/track/4HYX9F5lh33yKbIc5Ie42G) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Cyano](https://open.spotify.com/album/3Pj62N3JtqsSgYs6ejCHYu) | 3:43 | 2026-10-04 | 2026-12-04 |
 | [Silken Pt\. 2.1](https://open.spotify.com/track/72xpnBpM8UEJtCAiURvM3R) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Silken Pt\. 2.1](https://open.spotify.com/album/2M4guG3tSS7txcqjx8oiHT) | 3:52 | 2026-03-27 |  |
 | [Sing To](https://open.spotify.com/track/5X6zwyutwK7uSj0uFOSpad) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Sing To](https://open.spotify.com/album/0Mk8L0gOTZ0h880gaG43M4) | 3:29 | 2026-06-25 | 2026-07-23 |
+| [Sing To](https://open.spotify.com/track/7ayv8G1IIkKt1oOuKns0Yq) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Cyano](https://open.spotify.com/album/3Pj62N3JtqsSgYs6ejCHYu) | 3:29 | 2026-12-04 |  |
 | [Sing To \- Khotin Remix](https://open.spotify.com/track/2on9Qx0i7XjUicfxPca2ha) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9), [Khotin](https://open.spotify.com/artist/0q2WkTHTEczNf8wNq6MBRk) | [Sing To \(Khotin Remix\)](https://open.spotify.com/album/0g2LS4DdFS1SKPVBirPG2E) | 3:37 | 2026-07-23 | 2026-10-12 |
 | [Star Gazing](https://open.spotify.com/track/06DeoRfplLugqP2Soi6No2) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Hill, Flower, Fog](https://open.spotify.com/album/4kUoHjxVlyhhTnmSwM47ol) | 6:53 | 2026-03-27 |  |
 | [Synth 1](https://open.spotify.com/track/3UEvagUTpKhD1BSSNHWkj9) | [Emily A\. Sprague](https://open.spotify.com/artist/3GeWutjuNRg9uRqiIejRT9) | [Mount Vision](https://open.spotify.com/album/5Er0d89UQnCYtTBoQLZsSr) | 7:21 | 2026-03-27 |  |

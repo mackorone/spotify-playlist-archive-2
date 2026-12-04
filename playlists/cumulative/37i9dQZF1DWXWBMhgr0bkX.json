@@ -4581,6 +4581,24 @@
     },
     {
       "album": {
+        "name": "All the Reasons Why",
+        "url": "https://open.spotify.com/album/4MbeBopLTHgrDwNapW1Etx"
+      },
+      "artists": [
+        {
+          "name": "Delilah Montagu",
+          "url": "https://open.spotify.com/artist/3WtrH1zNpzoPSz6XpwCh6y"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183459,
+      "name": "Changed but Nothing's Different",
+      "url": "https://open.spotify.com/track/3o7rBfNvvehnMXo9cZFCwD"
+    },
+    {
+      "album": {
         "name": "Changing Times",
         "url": "https://open.spotify.com/album/5ktczUr70zlsrwPYOaoa1Z"
       },
@@ -13154,7 +13172,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 176165,
       "name": "Ireland",
       "url": "https://open.spotify.com/track/5iXvUuow4NySBMCtWiGz9m"
@@ -13413,6 +13431,24 @@
     },
     {
       "album": {
+        "name": "It's You",
+        "url": "https://open.spotify.com/album/6ZJdHFy72sz1PEb9Xtqt1B"
+      },
+      "artists": [
+        {
+          "name": "Jack Savoretti",
+          "url": "https://open.spotify.com/artist/7nC05zmJukRGYObQeRgg3x"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192466,
+      "name": "It's You",
+      "url": "https://open.spotify.com/track/1ZXgdMRfkVw2jIX1YnGpKf"
+    },
+    {
+      "album": {
         "name": "it\u2019s a real Cruel World",
         "url": "https://open.spotify.com/album/1my50kfCWILSC6UKkEgn9q"
       },
@@ -13550,7 +13586,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 156864,
       "name": "Jennifer",
       "url": "https://open.spotify.com/track/4oF46suNctrzdFKGw4CQAv"
@@ -15016,7 +15052,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 173245,
       "name": "Looking for You",
       "url": "https://open.spotify.com/track/0DC66w1mim0UhUQF9uL6Fx"
@@ -23002,7 +23038,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 174026,
       "name": "Stay Into Me",
       "url": "https://open.spotify.com/track/499ACCgcPtN0QE91au8wfI"
@@ -24504,6 +24540,24 @@
       "duration_ms": 121025,
       "name": "THE END",
       "url": "https://open.spotify.com/track/61GGDNxkwqW0QLc3kvKbbb"
+    },
+    {
+      "album": {
+        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
+      },
+      "artists": [
+        {
+          "name": "SIENNA SPIRO",
+          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170718,
+      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
     },
     {
       "album": {
@@ -27106,6 +27160,24 @@
       "duration_ms": 203446,
       "name": "Wonder",
       "url": "https://open.spotify.com/track/1aWaSDGHjvcV3OQcupT7mq"
+    },
+    {
+      "album": {
+        "name": "decembers",
+        "url": "https://open.spotify.com/album/0MDDTaC2fPo3GLY82z1VV9"
+      },
+      "artists": [
+        {
+          "name": "SOAK",
+          "url": "https://open.spotify.com/artist/4PLsMEk2DCRVlVL2a9aZAv"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242640,
+      "name": "woodstock",
+      "url": "https://open.spotify.com/track/5ifA7LTQJ4c8FOqLk1xNYr"
     },
     {
       "album": {

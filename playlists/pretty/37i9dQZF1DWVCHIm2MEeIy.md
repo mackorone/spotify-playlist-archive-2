@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVCHIm2MEeIy.md) - [plain]
 
 > The party has arrived! 🪩  Cover: Solomun
 
-[Spotify](https://open.spotify.com/user/spotify) - 969,713 likes - 200 songs - 13 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 969,726 likes - 200 songs - 13 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

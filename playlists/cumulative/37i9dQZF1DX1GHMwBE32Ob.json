@@ -301,6 +301,28 @@
     },
     {
       "album": {
+        "name": "ABIKU",
+        "url": "https://open.spotify.com/album/5fnKl1cxIHMmEhTv2RpxF0"
+      },
+      "artists": [
+        {
+          "name": "ODUMODUBLVCK",
+          "url": "https://open.spotify.com/artist/3LOm0AZjpwVQebvkyanjDy"
+        },
+        {
+          "name": "mgk",
+          "url": "https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152733,
+      "name": "ABIKU",
+      "url": "https://open.spotify.com/track/3Fm2esc2BryN2a6hs5Liby"
+    },
+    {
+      "album": {
         "name": "Able God",
         "url": "https://open.spotify.com/album/7xr5X8oRWh4vbFJZ0zMtn8"
       },
@@ -1356,7 +1378,7 @@
       ],
       "date_added": "2024-09-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-21",
+      "date_removed": null,
       "duration_ms": 146129,
       "name": "Back to Back",
       "url": "https://open.spotify.com/track/2qdwZPTNCHb8DXfQin53WK"
@@ -1714,7 +1736,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 201250,
       "name": "Big Professor",
       "url": "https://open.spotify.com/track/103azulimYPiBy9lyfqbdS"
@@ -3518,7 +3540,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 153620,
       "name": "Emi L'okan",
       "url": "https://open.spotify.com/track/5Y8EGe3Q4kl8zYlEzRcQRy"
@@ -4162,6 +4184,32 @@
       "duration_ms": 215222,
       "name": "FotiFoyin",
       "url": "https://open.spotify.com/track/2tuUgpT6L9av9kVH2Yhj9I"
+    },
+    {
+      "album": {
+        "name": "Freak",
+        "url": "https://open.spotify.com/album/16pAfo4lOXlLtmcj4PZsnC"
+      },
+      "artists": [
+        {
+          "name": "BabyDaiz",
+          "url": "https://open.spotify.com/artist/75ffkjzl2yQm2wRvP5QL4s"
+        },
+        {
+          "name": "Ayo Maff",
+          "url": "https://open.spotify.com/artist/4kuHnKdDObYPKYPcyJC4f6"
+        },
+        {
+          "name": "LeoStayTrill",
+          "url": "https://open.spotify.com/artist/3Ut1IKlpXHBQwxklMxBsPX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128673,
+      "name": "Freak",
+      "url": "https://open.spotify.com/track/7nyPBkEztBeLVcTJchEZvi"
     },
     {
       "album": {
@@ -5406,7 +5454,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 150967,
       "name": "Idankidan",
       "url": "https://open.spotify.com/track/6i4iofET7ARqxC6YnuJuTL"

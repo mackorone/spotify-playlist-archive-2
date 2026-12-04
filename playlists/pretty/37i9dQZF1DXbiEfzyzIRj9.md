@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbiEfzyzIRj9.md) - [plain]
 
 > 国内外のオルタナティブダンスミュージック  Cover: ATRIP \*金曜更新。マイライブラリに保存して毎週チェックしよう
 
-[Spotify](https://open.spotify.com/user/spotify) - 92,054 likes - 100 songs - 7 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 92,051 likes - 100 songs - 7 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbiEfzyzIRj9.md) - [plain]
 | 13 | [Push The Button \- Jacotanu Remix](https://open.spotify.com/track/1AV1mudZK1qVsRvavTYxFN) | [rom&BAAWLA](https://open.spotify.com/artist/7dZtqcWfXuGDTyi1WLModI), [rom](https://open.spotify.com/artist/75ybiVnYYHgBNx08VrIyLM), [BAAWLA](https://open.spotify.com/artist/0jaVYitpvZqkDSpDXScIu2), [Jacotanu](https://open.spotify.com/artist/0eWrRwbeLfOkcmIYwbA09T) | [All The People Remixes](https://open.spotify.com/album/6bYOZW1sZtYcspzhxPKk2C) | 4:16 |
 | 14 | [CUFFED](https://open.spotify.com/track/4fqctbKcM83npRGqiIwOgY) | [p\-rallel](https://open.spotify.com/artist/0YSI1Vwzd1u7wO7p3md4qD), [Cottam](https://open.spotify.com/artist/2OOMGTDZgdIonlcgy52JxO), [TAET](https://open.spotify.com/artist/5hQmpI9StixOlzdd5ogQ3f) | [CUFFED](https://open.spotify.com/album/0jrmKOWJ9CXr62MDfOf6t2) | 3:19 |
 | 15 | [Sweat](https://open.spotify.com/track/06YIrynk6OgBvwZ9zNirCF) | [Desmond](https://open.spotify.com/artist/28Zwkol38hAQJpW6YKetuY), [Pollena](https://open.spotify.com/artist/6jLF65ZDRDiQCnTvs7O7CF) | [Sweat](https://open.spotify.com/album/0mn3GiLSY9odWo7dicBQJP) | 2:53 |
-| 16 | [Track 4](https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6) | [oskar med k](https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ) | [We Shouldn’t Party](https://open.spotify.com/album/5q0zmMcXEaixkcrcwmlIuE) | 0:00 |
+| 16 | [We Shouldn't Party](https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6) | [oskar med k](https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ), [Killen.](https://open.spotify.com/artist/0faVSLrVTvEXkpSVBUQ3Wt), [KURT.](https://open.spotify.com/artist/3fuEM4uMji5Jt4aLtabj3F) | [We Shouldn’t Party](https://open.spotify.com/album/5q0zmMcXEaixkcrcwmlIuE) | 4:26 |
 | 17 | [Pull Up](https://open.spotify.com/track/4amfsqPK386Q8oyUEeTw4U) | [DJ ADHD](https://open.spotify.com/artist/7hOtK8fa4BkYO3CvLMpZCo), [Carpainter](https://open.spotify.com/artist/5ac1qjsr4dSDWsfYY6YvBa) | [A SERIOUS DISCUSSION](https://open.spotify.com/album/4a5ZhQL8Wrje4bnBt6KDFH) | 4:12 |
 | 18 | [People Of Music](https://open.spotify.com/track/4Wh8fM21K8uCrwIyPJoJ6T) | [Girls Don't Sync](https://open.spotify.com/artist/4SluGaQhJuMDsRRMf1PWKT) | [People Of Music](https://open.spotify.com/album/3cXbiLn79JEvTA59kEToUE) | 2:34 |
 | 19 | [You](https://open.spotify.com/track/3jBWaOXVzu0ri9Lp42AI3V) | [Kassian](https://open.spotify.com/artist/4w6VhlUuzrUoJ5NbCpefXx) | [Still Moving](https://open.spotify.com/album/0V7WIH71JkvEJFxFCfaWJf) | 4:54 |

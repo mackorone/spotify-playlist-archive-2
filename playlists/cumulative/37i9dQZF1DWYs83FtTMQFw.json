@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2020-09-30",
-  "description": "The hottest tracks of today ft. Don Toliver, Lil Baby, Drake and more.",
+  "description": "The hottest tracks of today ft. Don Toliver, Travis Scott, Drake and more.",
   "name": "Hot Rhythmic",
   "tracks": [
     {
@@ -1672,7 +1672,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 120865,
       "name": "AHH YEA",
       "url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
@@ -9319,6 +9319,24 @@
     },
     {
       "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172472,
+      "name": "DONCHELLA",
+      "url": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4"
+    },
+    {
+      "album": {
         "name": "Kiss 6 (Deluxe)",
         "url": "https://open.spotify.com/album/6h3q2vVzE26fqU9EU12tzF"
       },
@@ -10768,7 +10786,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 186379,
       "name": "Face Card (with Chris Brown, Bryson Tiller & Summer Walker) - Remix",
       "url": "https://open.spotify.com/track/5iNMN3dgHtEwixszbq6fBC"
@@ -21971,6 +21989,24 @@
     },
     {
       "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "MSG",
+      "url": "https://open.spotify.com/track/11f2eYD4HbhibztNRczhEH"
+    },
+    {
+      "album": {
         "name": "Mulholland Drive (feat. Ebenezer)",
         "url": "https://open.spotify.com/album/3kpKLgSomuX2cBOTH2sf7R"
       },
@@ -25458,7 +25494,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 155492,
       "name": "Party With The Boys",
       "url": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu"
@@ -33860,7 +33896,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 162742,
       "name": "TF? (from GTAVI: The Album)",
       "url": "https://open.spotify.com/track/5W73OtEOh5QPw3GpUwZ4mI"
@@ -36452,6 +36488,24 @@
       "duration_ms": 220708,
       "name": "vice city",
       "url": "https://open.spotify.com/track/6MOst484piqXpzPPRRe8i5"
+    },
+    {
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187906,
+      "name": "VOGUE",
+      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
     },
     {
       "album": {

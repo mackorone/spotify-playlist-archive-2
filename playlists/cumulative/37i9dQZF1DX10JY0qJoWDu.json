@@ -139,6 +139,24 @@
     },
     {
       "album": {
+        "name": "Back Together At Christmas",
+        "url": "https://open.spotify.com/album/48SKB5y25k9Yqz9TriUoYi"
+      },
+      "artists": [
+        {
+          "name": "Kyra Belle Johnson",
+          "url": "https://open.spotify.com/artist/4w5UW8NorvDK5wESJ7H7Jp"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206421,
+      "name": "Back Together At Christmas",
+      "url": "https://open.spotify.com/track/2ghqFzbPZnz8HiYYusmSco"
+    },
+    {
+      "album": {
         "name": "Bring on Christmas Day",
         "url": "https://open.spotify.com/album/40jWI7gm77i5F32eXQiIwK"
       },
@@ -642,6 +660,28 @@
       "duration_ms": 206506,
       "name": "Do You Want to Build a Snowman? - From \"Frozen\"/Soundtrack Version",
       "url": "https://open.spotify.com/track/2yi7HZrBOC4bMUSTcs4VK6"
+    },
+    {
+      "album": {
+        "name": "Diary of a Wimpy Kid Christmas: The Getaway (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/7B8oVgyrBNfRkFuWF9djGh"
+      },
+      "artists": [
+        {
+          "name": "John Paesano",
+          "url": "https://open.spotify.com/artist/3MhnTc9AODdRGMrtntEqIz"
+        },
+        {
+          "name": "Adam Hochstatter",
+          "url": "https://open.spotify.com/artist/1M0pBQvtrY9TYvr2aGZRCh"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121395,
+      "name": "East Casitas",
+      "url": "https://open.spotify.com/track/3SfKvgHc4yoosN3ePoXROT"
     },
     {
       "album": {
@@ -1524,6 +1564,32 @@
       "duration_ms": 186080,
       "name": "Jolly to the Core",
       "url": "https://open.spotify.com/track/0Jkt3yFTzOpwOAUFbaHEMG"
+    },
+    {
+      "album": {
+        "name": "Alien Swirling Saucers: Lilypad's Jolly Jams (From \"Toy Story Land\")",
+        "url": "https://open.spotify.com/album/75punLnOJElD9gOmXGfUwW"
+      },
+      "artists": [
+        {
+          "name": "Christoph Andersson",
+          "url": "https://open.spotify.com/artist/2dTGHCFyCD8uj6tAM9q8ED"
+        },
+        {
+          "name": "Alvin Ford Jr.",
+          "url": "https://open.spotify.com/artist/4UqWg8fZccLaGWcNQN7T9T"
+        },
+        {
+          "name": "John Michael Rouchell",
+          "url": "https://open.spotify.com/artist/4GSscYtVzmGRP2jbWhdaV1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 90182,
+      "name": "Joy to the Swirl",
+      "url": "https://open.spotify.com/track/4FCN84MKmfRaG27KbrzF4c"
     },
     {
       "album": {
@@ -3096,7 +3162,7 @@
       ],
       "date_added": "2025-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-17",
+      "date_removed": null,
       "duration_ms": 214109,
       "name": "What the Holidays Mean",
       "url": "https://open.spotify.com/track/6292YCl1JakpcgG7vKJRy2"

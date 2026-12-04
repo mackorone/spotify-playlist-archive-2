@@ -4,7 +4,7 @@
 
 > New and local indie noise\. Cover: West Thebarton
 
-1,245 songs - 2 day 21 hr 56 min
+1,245 songs - 2 day 21 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -330,6 +330,7 @@
 | [Easy Way Out](https://open.spotify.com/track/4mR52uZ6043ZtJBVpmbDmN) | [CHEEKY LEASH](https://open.spotify.com/artist/0GYFiPuwjW4xyTfodxKEOL) | [Easy Way Out](https://open.spotify.com/album/4lMMxYMDsCm5Hry9oC76xs) | 3:42 | 2026-05-07 | 2026-08-07 |
 | [Eat Me Alive](https://open.spotify.com/track/5wiBlYSPdv5QR10IeKSPYp) | [Pacific Avenue](https://open.spotify.com/artist/0I31FkQFn7gxEVAsWGNjvZ) | [Eat Me Alive](https://open.spotify.com/album/3bA5CDhzT8XJQtyWM9CMoM) | 4:00 | 2026-02-19 | 2026-05-08 |
 | [Echo](https://open.spotify.com/track/4hfDYojXgzAYIR8NePfhKR) | [DICE](https://open.spotify.com/artist/5E5dw9k43AX9GGGEA606KC) | [I Thought The Altitude Would Make It Worth The View](https://open.spotify.com/album/7HskzN4Xxj6jQmWkkFty1F) | 4:03 | 2026-07-30 | 2026-10-09 |
+| [echo chamber](https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA) | [DIVEBAR YOUTH](https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT) | [Echo Chamber \(Deluxe\)](https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK) | 3:09 | 2026-12-03 |  |
 | [EDGE OF VEGAS](https://open.spotify.com/track/0pBqWYVX7xbxIRdcI2RxW5) | [Stand Atlantic](https://open.spotify.com/artist/1W2Fv4YUnjC8hx2qQd6fGh) | [EDGE OF VEGAS](https://open.spotify.com/album/3KpH2DBCKo1lF8wNZxo4NU) | 3:40 | 2026-08-20 | 2026-10-23 |
 | [Effie's Song](https://open.spotify.com/track/5pMxCZjsdHMPBsXQI5hajM) | [Pretty Uglys](https://open.spotify.com/artist/3cquBoepXVGq5SchQmDsz9) | [Effie's Song](https://open.spotify.com/album/5xD8j5GoY9di0y44fWu6su) | 2:58 | 2025-02-20 | 2025-03-21 |
 | [Eighteen](https://open.spotify.com/track/6AYJj0174f801Mz0Yk18wQ) | [Hayley Mary](https://open.spotify.com/artist/0jVHJ8I9hODEGcXruenrdH) | [Eighteen](https://open.spotify.com/album/5OVoPSjhixqtzZYgjlFHMh) | 5:15 | 2024-09-12 | 2024-10-11 |
@@ -1150,7 +1151,6 @@
 | [Torn to Shreds](https://open.spotify.com/track/12sDyBT4yMSYmfDvB77k8l) | [Mac The Knife](https://open.spotify.com/artist/3EH6Un3g3K7KwvfOVygIMb) | [Torn to Shreds](https://open.spotify.com/album/7hUuaCaHXmmZuoPui5WLmN) | 3:38 | 2025-05-01 | 2025-06-27 |
 | [Tough Love](https://open.spotify.com/track/69ySxELQeIw557VWfbAwq9) | [Bugs](https://open.spotify.com/artist/6kjbCSFaHOo2deId1wSaeL) | [Tough Love](https://open.spotify.com/album/3cGv3kPBB8ye4hKAra1MSL) | 3:25 | 2026-07-30 | 2026-10-02 |
 | [Toyota Camry](https://open.spotify.com/track/7xAgpLgXL0Hi1q2pW48zNa) | [Radio Free Alice](https://open.spotify.com/artist/4cCA6V2DRIDqeYDyGIcEoj) | [Toyota Camry](https://open.spotify.com/album/1iabNMrVo9EZjQdWvJkwHB) | 3:10 | 2025-08-07 | 2025-10-17 |
-| [Track 1](https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA) | [DIVEBAR YOUTH](https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT) | [Echo Chamber \(Deluxe\)](https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK) | 0:00 | 2026-12-03 |  |
 | [Train Of Thought](https://open.spotify.com/track/6GaPDdfzlU3xgOvqkXGs4H) | [Camino Gold](https://open.spotify.com/artist/4VbbF8VGwTH0Erx5PYg3Hi) | [Train Of Thought](https://open.spotify.com/album/0N4ORxBPHET947R4bRXa00) | 3:29 | 2024-07-25 | 2024-09-20 |
 | [Trapezoid](https://open.spotify.com/track/58no1ulZZDdRcXm2oPTVM3) | [total tommy](https://open.spotify.com/artist/2dbSR7CwWSGsMkuKVITKRc) | [Trapezoid](https://open.spotify.com/album/1ZXxB14E1TYIESUR6Dvxsb) | 2:30 | 2026-07-30 | 2026-10-02 |
 | [Trauma Bond](https://open.spotify.com/track/6u8KHTynZcgcRC5SmfrSs1) | [The Tambourine Girls](https://open.spotify.com/artist/42Vt2XvYs1IMX8kxEVI474) | [Hold Your Horses](https://open.spotify.com/album/1wG9jnJOKIckWjbmALHfXX) | 3:58 | 2026-09-10 | 2026-11-20 |

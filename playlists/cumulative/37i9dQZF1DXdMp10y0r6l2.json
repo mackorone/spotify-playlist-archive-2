@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-10-03",
-  "description": "AAAAAAAAHHHHHHHHHHHHHHHHHHHHHHHHHH. We Came As Romans en portada",
+  "description": "AAAAAAAAHHHHHHHHHHHHHHHHHHHHHHHHHH. I Prevail en portada",
   "name": "Dark and Furious",
   "tracks": [
     {
@@ -160,7 +160,7 @@
       ],
       "date_added": "2025-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 267800,
       "name": "A forest",
       "url": "https://open.spotify.com/track/4yFtOel6HX7GVelWa3nMgj"
@@ -702,6 +702,24 @@
       "duration_ms": 55327,
       "name": "Arch\u00e6an Gateway",
       "url": "https://open.spotify.com/track/0CTldIRfeRHjEBCKQV6D5b"
+    },
+    {
+      "album": {
+        "name": "Arsenal",
+        "url": "https://open.spotify.com/album/7rbRBzaKbxyp4HnJOSgBvP"
+      },
+      "artists": [
+        {
+          "name": "Slipknot",
+          "url": "https://open.spotify.com/artist/05fG473iIaoy82BF1aGhL8"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221489,
+      "name": "Arsenal",
+      "url": "https://open.spotify.com/track/3QEglzrnBHZg2yVGlo3G5j"
     },
     {
       "album": {
@@ -1572,7 +1590,7 @@
       ],
       "date_added": "2025-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 259042,
       "name": "Can You See It?",
       "url": "https://open.spotify.com/track/26haQh7H28301Z7petISZ4"
@@ -2052,7 +2070,7 @@
       ],
       "date_added": "2025-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 189090,
       "name": "Cry All Month",
       "url": "https://open.spotify.com/track/6JucJVJofpzjawz7Ey0deY"
@@ -2092,7 +2110,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 221730,
       "name": "culture wound \u25cb",
       "url": "https://open.spotify.com/track/60LbkzJmhDch2z6Ksc3Xxh"
@@ -3765,6 +3783,24 @@
     },
     {
       "album": {
+        "name": "Ghosts",
+        "url": "https://open.spotify.com/album/3ZhTfeef3Y6AkC7PEaGmRJ"
+      },
+      "artists": [
+        {
+          "name": "Staind",
+          "url": "https://open.spotify.com/artist/5KDIH2gF0VpelTqyQS7udb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192662,
+      "name": "Ghosts",
+      "url": "https://open.spotify.com/track/1z8A0pBSko5gfFlCY2cflK"
+    },
+    {
+      "album": {
         "name": "Highway to Hell",
         "url": "https://open.spotify.com/album/10v912xgTZbjAtYfyKWJCS"
       },
@@ -3938,7 +3974,7 @@
       ],
       "date_added": "2025-07-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 247013,
       "name": "Greenthumb",
       "url": "https://open.spotify.com/track/1RZahRrClZREl9d2xtGnUf"
@@ -4046,7 +4082,7 @@
       ],
       "date_added": "2025-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 151637,
       "name": "Halloween II",
       "url": "https://open.spotify.com/track/0ygAzclwMfvkQeqcdY0jD7"
@@ -4417,6 +4453,32 @@
     },
     {
       "album": {
+        "name": "I Don't Trust Tomorrow",
+        "url": "https://open.spotify.com/album/3A9RwIkOqmTjxTTKKCOrzw"
+      },
+      "artists": [
+        {
+          "name": "Bullet For My Valentine",
+          "url": "https://open.spotify.com/artist/7iWiAD5LLKyiox2grgfmUT"
+        },
+        {
+          "name": "Will Ramos",
+          "url": "https://open.spotify.com/artist/0LQyNolD82BRJeXoEr4bwa"
+        },
+        {
+          "name": "Lorna Shore",
+          "url": "https://open.spotify.com/artist/6vXYoy8ouRVib302zxaxFF"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219819,
+      "name": "I Don't Trust Tomorrow",
+      "url": "https://open.spotify.com/track/3fJ7bg6WdnWEPfkmdFqqxk"
+    },
+    {
+      "album": {
         "name": "Longing",
         "url": "https://open.spotify.com/album/1Hep51NbgwbPeyjt2X7hEj"
       },
@@ -4486,6 +4548,24 @@
       "duration_ms": 220415,
       "name": "If Looks Could Kill",
       "url": "https://open.spotify.com/track/1mr9ZUNWfCUClBDhYbCErx"
+    },
+    {
+      "album": {
+        "name": "If You Don't Mind",
+        "url": "https://open.spotify.com/album/0IkfkV0DpPjjVMqWsg3DM5"
+      },
+      "artists": [
+        {
+          "name": "Unlike Pluto",
+          "url": "https://open.spotify.com/artist/4zjO8Jhi2pciJJzd8Q6rga"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205000,
+      "name": "If You Don't Mind",
+      "url": "https://open.spotify.com/track/4bO3n55GAEkNOXQMwZkTlN"
     },
     {
       "album": {
@@ -4975,6 +5055,24 @@
     },
     {
       "album": {
+        "name": "Jolene",
+        "url": "https://open.spotify.com/album/3wx7cjtpbUwFYliNoX01qa"
+      },
+      "artists": [
+        {
+          "name": "Our Last Night",
+          "url": "https://open.spotify.com/artist/00YTqRClk82aMchQQpYMd5"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148500,
+      "name": "Jolene",
+      "url": "https://open.spotify.com/track/3V7UTNI1qqtPXYFhXfeoZx"
+    },
+    {
+      "album": {
         "name": "Old Old Death",
         "url": "https://open.spotify.com/album/6fAPKuFtgCwzS1sVhD1pqy"
       },
@@ -4990,6 +5088,32 @@
       "duration_ms": 150941,
       "name": "Jord",
       "url": "https://open.spotify.com/track/0aqXOA0nQovpTowXIjC7r9"
+    },
+    {
+      "album": {
+        "name": "Joseph",
+        "url": "https://open.spotify.com/album/3KIlhMEiSYNn8VD7e6yglU"
+      },
+      "artists": [
+        {
+          "name": "Falling In Reverse",
+          "url": "https://open.spotify.com/artist/2CmaKO2zEGJ1NWpS1yfVGz"
+        },
+        {
+          "name": "Corey Taylor",
+          "url": "https://open.spotify.com/artist/0nhDd1RWjZ6SDV1Vg1Ku2Q"
+        },
+        {
+          "name": "Serj Tankian",
+          "url": "https://open.spotify.com/artist/0BEI7i5sgUuivcfwXLzFmM"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249359,
+      "name": "Joseph",
+      "url": "https://open.spotify.com/track/1BdI8NEvZx61tnkbuAxC5x"
     },
     {
       "album": {
@@ -5173,6 +5297,42 @@
     },
     {
       "album": {
+        "name": "Landfall",
+        "url": "https://open.spotify.com/album/4m7ho0oxRsgEnqMFPBIHdE"
+      },
+      "artists": [
+        {
+          "name": "Wage War",
+          "url": "https://open.spotify.com/artist/6bu7CtcOMWcS0BMq7snHW6"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222418,
+      "name": "Landfall",
+      "url": "https://open.spotify.com/track/4mMItGEzQyEX7kZ6q2uUYd"
+    },
+    {
+      "album": {
+        "name": "The Last Goodbye",
+        "url": "https://open.spotify.com/album/5E0xPi1MB9PbeHj66Ybtax"
+      },
+      "artists": [
+        {
+          "name": "Escape the Fate",
+          "url": "https://open.spotify.com/artist/5ojhEavq6altxW8fWIlLum"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190924,
+      "name": "Last Goodbye",
+      "url": "https://open.spotify.com/track/485W3c7ZXf1R7xREhImrmx"
+    },
+    {
+      "album": {
         "name": "LATINOAMERICA",
         "url": "https://open.spotify.com/album/6YYU6TLJr0rz4HC5jooHmM"
       },
@@ -5328,7 +5488,7 @@
       ],
       "date_added": "2025-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 181344,
       "name": "Lil Crush",
       "url": "https://open.spotify.com/track/6CBZ7e4CQyPucgTfxveg7x"
@@ -5602,7 +5762,7 @@
       ],
       "date_added": "2025-07-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 254500,
       "name": "Magnolia",
       "url": "https://open.spotify.com/track/5zITiikxJP51591PPTd0pU"
@@ -6580,6 +6740,28 @@
       "duration_ms": 211135,
       "name": "Our Crimson Madness",
       "url": "https://open.spotify.com/track/5Xdhxg7Kkp9x1naxEAEQWH"
+    },
+    {
+      "album": {
+        "name": "OUTBREAK (feat. Cory Brandan)",
+        "url": "https://open.spotify.com/album/0tlb1VwunVtvuMtt4eeB4x"
+      },
+      "artists": [
+        {
+          "name": "P.O.D.",
+          "url": "https://open.spotify.com/artist/6KO6G41BBLTDNYOLefWTMU"
+        },
+        {
+          "name": "Norma Jean",
+          "url": "https://open.spotify.com/artist/55b0Gfm53udtGBs8mmNXrH"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292549,
+      "name": "OUTBREAK (feat. Cory Brandan)",
+      "url": "https://open.spotify.com/track/7gfd1REaf35dS1e37SqaYj"
     },
     {
       "album": {
@@ -7816,7 +7998,7 @@
       ],
       "date_added": "2025-07-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 484532,
       "name": "Screen Shot",
       "url": "https://open.spotify.com/track/2wPJFjghtjN5PBqQOXutiv"
@@ -8652,7 +8834,7 @@
       ],
       "date_added": "2025-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 317174,
       "name": "Struck Dead",
       "url": "https://open.spotify.com/track/3b8yFZD80QgsltsbrYjJXQ"
@@ -8714,6 +8896,24 @@
       "duration_ms": 164695,
       "name": "Suffocate (feat. Poppy)",
       "url": "https://open.spotify.com/track/1f9GowTtuwSkdJfKBk3VeU"
+    },
+    {
+      "album": {
+        "name": "Supernaut",
+        "url": "https://open.spotify.com/album/5LXxx6mqbKfwoSKeTSbjJE"
+      },
+      "artists": [
+        {
+          "name": "Mastodon",
+          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 304782,
+      "name": "Supernaut",
+      "url": "https://open.spotify.com/track/4tXjg3KjFNONVMg6NACfgC"
     },
     {
       "album": {
@@ -8854,7 +9054,7 @@
       ],
       "date_added": "2025-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 396848,
       "name": "tear the wings from an angel's spine",
       "url": "https://open.spotify.com/track/5EKRZvPmjbUq3Oix3dZ5HR"
@@ -9751,6 +9951,24 @@
     },
     {
       "album": {
+        "name": "Violent Nature (Deluxe)",
+        "url": "https://open.spotify.com/album/1pbiGHDY8rU95tOYAhxK2I"
+      },
+      "artists": [
+        {
+          "name": "I Prevail",
+          "url": "https://open.spotify.com/artist/3Uobr6LgQpBbk6k4QGAb3V"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152154,
+      "name": "Them Bones",
+      "url": "https://open.spotify.com/track/2xK7PVTc2uM5HspE4DL2MQ"
+    },
+    {
+      "album": {
         "name": "Power from Hell",
         "url": "https://open.spotify.com/album/5HF361yRizBaO5yE3OkBh6"
       },
@@ -9820,6 +10038,24 @@
       "duration_ms": 153800,
       "name": "Thrashaholic",
       "url": "https://open.spotify.com/track/0aGTuC4rqhTtMX9k4SZQ5h"
+    },
+    {
+      "album": {
+        "name": "Through The White",
+        "url": "https://open.spotify.com/album/5ZvEeopm9Hq3tR4GhL5Wnv"
+      },
+      "artists": [
+        {
+          "name": "Breaking Benjamin",
+          "url": "https://open.spotify.com/artist/5BtHciL0e0zOP7prIHn3pP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168169,
+      "name": "Through The White",
+      "url": "https://open.spotify.com/track/5EKuG9mCDOetoJMeARUI4u"
     },
     {
       "album": {
@@ -10958,7 +11194,7 @@
       ],
       "date_added": "2025-07-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 138640,
       "name": "Wizard Fight",
       "url": "https://open.spotify.com/track/06xc9MfcfQkJHKIWkJnSuj"

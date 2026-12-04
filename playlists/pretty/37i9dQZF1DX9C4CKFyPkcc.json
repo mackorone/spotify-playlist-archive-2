@@ -1,6 +1,6 @@
 {
   "description": "Enjoy the holidays with this fresh mix of new and classic Christmas songs!",
-  "num_followers": 89650,
+  "num_followers": 89665,
   "original_name": "Merry & Bright",
   "owner": {
     "name": "Spotify",
@@ -3223,6 +3223,22 @@
     {
       "added_at": "2026-11-27 05:01:59",
       "album": {
+        "name": "White Christmas",
+        "url": "https://open.spotify.com/album/04aGsBa97RVaDM1eZC7jiL"
+      },
+      "artists": [
+        {
+          "name": "Sandra McCracken",
+          "url": "https://open.spotify.com/artist/435UmkDo0uchwmDeHdKWGN"
+        }
+      ],
+      "duration_ms": 168226,
+      "name": "White Christmas",
+      "url": "https://open.spotify.com/track/6T2E02qxoHNPlX0r3E9ZvE"
+    },
+    {
+      "added_at": "2026-11-27 05:01:59",
+      "album": {
         "name": "A Soulful Holiday",
         "url": "https://open.spotify.com/album/79IL2APoL7tNBZqrT9dZpT"
       },
@@ -3259,54 +3275,22 @@
     {
       "added_at": "2026-11-27 05:01:59",
       "album": {
-        "name": "Christmas Time (feat. Brittney Wright-Hall)",
-        "url": "https://open.spotify.com/album/3Ma8i5R0uKoTZgMgDvSOWN"
+        "name": "Buon Natale",
+        "url": "https://open.spotify.com/album/5Uvk1vworTJDh3zGRjalHC"
       },
       "artists": [
         {
-          "name": "Maryland Children Of Hope",
-          "url": "https://open.spotify.com/artist/4kfPXDnkrQk55Gnb2gEM8Z"
+          "name": "Ri-An",
+          "url": "https://open.spotify.com/artist/0q8s2UD3GPKFfYuXWbvRVo"
         },
         {
-          "name": "Brittney Wright-Hall",
-          "url": "https://open.spotify.com/artist/2wMVcjnPwD5Aw5lGkyC6ut"
+          "name": "Circa83",
+          "url": "https://open.spotify.com/artist/3ZvKUoOkDLGSaQxmeB1YLu"
         }
       ],
-      "duration_ms": 236612,
-      "name": "Christmas Time (feat. Brittney Wright-Hall)",
-      "url": "https://open.spotify.com/track/640mz8IxGrpQ7mn5Ke3rnO"
-    },
-    {
-      "added_at": "2026-11-27 05:01:59",
-      "album": {
-        "name": "White Christmas",
-        "url": "https://open.spotify.com/album/04aGsBa97RVaDM1eZC7jiL"
-      },
-      "artists": [
-        {
-          "name": "Sandra McCracken",
-          "url": "https://open.spotify.com/artist/435UmkDo0uchwmDeHdKWGN"
-        }
-      ],
-      "duration_ms": 168226,
-      "name": "White Christmas",
-      "url": "https://open.spotify.com/track/6T2E02qxoHNPlX0r3E9ZvE"
-    },
-    {
-      "added_at": "2026-11-27 05:01:59",
-      "album": {
-        "name": "It Must Be Christmas Time",
-        "url": "https://open.spotify.com/album/5fzIfGruxmxdfn69fbYN8Q"
-      },
-      "artists": [
-        {
-          "name": "Chris August",
-          "url": "https://open.spotify.com/artist/5ThfTvfTCfzJAEvtEI2Jf8"
-        }
-      ],
-      "duration_ms": 139477,
-      "name": "It Must Be Christmas Time",
-      "url": "https://open.spotify.com/track/2kWAXjc3Teae3dMxaRl8QA"
+      "duration_ms": 163809,
+      "name": "Buon Natale",
+      "url": "https://open.spotify.com/track/3t90qgPFSqMWIRLtgVg2EE"
     },
     {
       "added_at": "2026-11-27 05:01:59",
@@ -3327,34 +3311,38 @@
     {
       "added_at": "2026-11-27 05:01:59",
       "album": {
-        "name": "My Holiday (Radio Edit)",
-        "url": "https://open.spotify.com/album/7BNyLMDviAjuBdTrJVPMZk"
+        "name": "Christmas Time (feat. Brittney Wright-Hall)",
+        "url": "https://open.spotify.com/album/3Ma8i5R0uKoTZgMgDvSOWN"
       },
       "artists": [
         {
-          "name": "Anthony Evans",
-          "url": "https://open.spotify.com/artist/6qL5lCa1VbCzWiVgnj6QIV"
+          "name": "Maryland Children Of Hope",
+          "url": "https://open.spotify.com/artist/4kfPXDnkrQk55Gnb2gEM8Z"
+        },
+        {
+          "name": "Brittney Wright-Hall",
+          "url": "https://open.spotify.com/artist/2wMVcjnPwD5Aw5lGkyC6ut"
         }
       ],
-      "duration_ms": 194966,
-      "name": "My Holiday (Radio Edit)",
-      "url": "https://open.spotify.com/track/6xwmHmD49RDUibZI0YcQA2"
+      "duration_ms": 236612,
+      "name": "Christmas Time (feat. Brittney Wright-Hall)",
+      "url": "https://open.spotify.com/track/640mz8IxGrpQ7mn5Ke3rnO"
     },
     {
       "added_at": "2026-11-27 05:01:59",
       "album": {
-        "name": "Joy (Reason) [Live Performance]",
-        "url": "https://open.spotify.com/album/1rUeVA4CBS7nB7YYvujwRv"
+        "name": "It Must Be Christmas Time",
+        "url": "https://open.spotify.com/album/5fzIfGruxmxdfn69fbYN8Q"
       },
       "artists": [
         {
-          "name": "Rehmahz",
-          "url": "https://open.spotify.com/artist/2n4Cjxgsst568zKdsmsEnY"
+          "name": "Chris August",
+          "url": "https://open.spotify.com/artist/5ThfTvfTCfzJAEvtEI2Jf8"
         }
       ],
-      "duration_ms": 154105,
-      "name": "Joy (Reason) - Live Performance",
-      "url": "https://open.spotify.com/track/4sm47w4dxRX4FlIu1f8m8L"
+      "duration_ms": 139477,
+      "name": "It Must Be Christmas Time",
+      "url": "https://open.spotify.com/track/2kWAXjc3Teae3dMxaRl8QA"
     },
     {
       "added_at": "2026-11-27 05:01:59",
@@ -3379,6 +3367,22 @@
     {
       "added_at": "2026-11-27 05:01:59",
       "album": {
+        "name": "My Holiday (Radio Edit)",
+        "url": "https://open.spotify.com/album/7BNyLMDviAjuBdTrJVPMZk"
+      },
+      "artists": [
+        {
+          "name": "Anthony Evans",
+          "url": "https://open.spotify.com/artist/6qL5lCa1VbCzWiVgnj6QIV"
+        }
+      ],
+      "duration_ms": 194966,
+      "name": "My Holiday (Radio Edit)",
+      "url": "https://open.spotify.com/track/6xwmHmD49RDUibZI0YcQA2"
+    },
+    {
+      "added_at": "2026-11-27 05:01:59",
+      "album": {
         "name": "The Savior Has Come",
         "url": "https://open.spotify.com/album/5eA6HtNJjujr5yJP79u8Jq"
       },
@@ -3399,6 +3403,22 @@
     {
       "added_at": "2026-11-27 05:01:59",
       "album": {
+        "name": "Joy (Reason) [Live Performance]",
+        "url": "https://open.spotify.com/album/1rUeVA4CBS7nB7YYvujwRv"
+      },
+      "artists": [
+        {
+          "name": "Rehmahz",
+          "url": "https://open.spotify.com/artist/2n4Cjxgsst568zKdsmsEnY"
+        }
+      ],
+      "duration_ms": 154105,
+      "name": "Joy (Reason) - Live Performance",
+      "url": "https://open.spotify.com/track/4sm47w4dxRX4FlIu1f8m8L"
+    },
+    {
+      "added_at": "2026-11-27 05:01:59",
+      "album": {
         "name": "Silent Night",
         "url": "https://open.spotify.com/album/7ehdqyxzTgNSKxeK4b3apD"
       },
@@ -3411,26 +3431,6 @@
       "duration_ms": 209021,
       "name": "Silent Night",
       "url": "https://open.spotify.com/track/0ksx7umz6Hz2g0OhYUPXGk"
-    },
-    {
-      "added_at": "2026-11-27 05:01:59",
-      "album": {
-        "name": "Buon Natale",
-        "url": "https://open.spotify.com/album/5Uvk1vworTJDh3zGRjalHC"
-      },
-      "artists": [
-        {
-          "name": "Ri-An",
-          "url": "https://open.spotify.com/artist/0q8s2UD3GPKFfYuXWbvRVo"
-        },
-        {
-          "name": "Circa83",
-          "url": "https://open.spotify.com/artist/3ZvKUoOkDLGSaQxmeB1YLu"
-        }
-      ],
-      "duration_ms": 163809,
-      "name": "Buon Natale",
-      "url": "https://open.spotify.com/track/3t90qgPFSqMWIRLtgVg2EE"
     },
     {
       "added_at": "2026-11-27 05:01:59",

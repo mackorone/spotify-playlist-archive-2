@@ -1,13 +1,205 @@
 {
-  "description": "The best rock songs of the moment. Cover: Lambrini Girls",
-  "num_followers": 191677,
+  "description": "The best rock songs of the moment. Cover: Death From Above 1979",
+  "num_followers": 191664,
   "original_name": "Rock Now",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMqK5tjRvZmfXYGdtrQat7y5dbKw",
+  "snapshot_id": "AAAAACV0/+DPF3T3L9X6oU9V9EphIvB9",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "Escape From Steeltown",
+        "url": "https://open.spotify.com/album/0JdW4roTABNbLnVvlnuXec"
+      },
+      "artists": [
+        {
+          "name": "Death From Above 1979",
+          "url": "https://open.spotify.com/artist/18H0sAptzdwid08XGg1Lcj"
+        }
+      ],
+      "duration_ms": 217734,
+      "name": "Escape From Steeltown",
+      "url": "https://open.spotify.com/track/06Neqz0bl0tKqYrTL7xUSr"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "Black Daffodils",
+        "url": "https://open.spotify.com/album/1TbbTJt9ozSeA4B2ePSwXy"
+      },
+      "artists": [
+        {
+          "name": "The Distillers",
+          "url": "https://open.spotify.com/artist/7MlyHuGRHi31yYlrttDqgT"
+        }
+      ],
+      "duration_ms": 280278,
+      "name": "Black Daffodils",
+      "url": "https://open.spotify.com/track/6SAu05v3TW5Hbnv9lnxC6N"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "SHOW LUV",
+        "url": "https://open.spotify.com/album/66ozKvqVBY3KyLZx6HKdrk"
+      },
+      "artists": [
+        {
+          "name": "cleopatrick",
+          "url": "https://open.spotify.com/artist/6VTvaLJ9arNmKi8e1ekOwW"
+        }
+      ],
+      "duration_ms": 144244,
+      "name": "SHOW LUV",
+      "url": "https://open.spotify.com/track/5QnN8xPK2VUxnejqNSaDyW"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "Portal (The Otherside)",
+        "url": "https://open.spotify.com/album/0ZFDP9AMruebDwTTP3Qxzc"
+      },
+      "artists": [
+        {
+          "name": "Balu Brigada",
+          "url": "https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2"
+        }
+      ],
+      "duration_ms": 128000,
+      "name": "But I Do",
+      "url": "https://open.spotify.com/track/4pcWpybtfsl6aHjpQdLW4N"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "Chin Up, Beautiful (Deluxe)",
+        "url": "https://open.spotify.com/album/2E8btlbn7YdyQVXV5EM6sy"
+      },
+      "artists": [
+        {
+          "name": "Jutes",
+          "url": "https://open.spotify.com/artist/53fzjsJnjEKkA6TdncuIM4"
+        }
+      ],
+      "duration_ms": 214905,
+      "name": "Rose Water",
+      "url": "https://open.spotify.com/track/4VhRW77WcMjw16TG5eTEUj"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "Through The White",
+        "url": "https://open.spotify.com/album/5ZvEeopm9Hq3tR4GhL5Wnv"
+      },
+      "artists": [
+        {
+          "name": "Breaking Benjamin",
+          "url": "https://open.spotify.com/artist/5BtHciL0e0zOP7prIHn3pP"
+        }
+      ],
+      "duration_ms": 168169,
+      "name": "Through The White",
+      "url": "https://open.spotify.com/track/5EKuG9mCDOetoJMeARUI4u"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "SELF AFFIRMATIONS",
+        "url": "https://open.spotify.com/album/5IIes1ikmfgx0PttqMpZ59"
+      },
+      "artists": [
+        {
+          "name": "Winona Fighter",
+          "url": "https://open.spotify.com/artist/1u5SWpU4mZSziEz2hdPSWQ"
+        }
+      ],
+      "duration_ms": 182674,
+      "name": "SELF AFFIRMATIONS",
+      "url": "https://open.spotify.com/track/2PK1AxjQ6huoCTqIo9GBzc"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "r e v e l a t 1 0 n s",
+        "url": "https://open.spotify.com/album/2NoOSCLUMXeodNjFM2Ilnu"
+      },
+      "artists": [
+        {
+          "name": "STARSET",
+          "url": "https://open.spotify.com/artist/0kD8IT1CzF7js2XKM9lLLa"
+        }
+      ],
+      "duration_ms": 205818,
+      "name": "e n 1 g m a",
+      "url": "https://open.spotify.com/track/7vE9jTLb2BX4YNtYil5dph"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "IM DONE x28",
+        "url": "https://open.spotify.com/album/7nvwCUkH0gawDAFiQ7j9HI"
+      },
+      "artists": [
+        {
+          "name": "Alemeda",
+          "url": "https://open.spotify.com/artist/33Se8kMYeTPkeeM2LnsPF8"
+        }
+      ],
+      "duration_ms": 132571,
+      "name": "IM DONE x28",
+      "url": "https://open.spotify.com/track/4ogK03sU8STkr1NcLRSvqm"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "Sweet, Sad, Sugar (Deluxe)",
+        "url": "https://open.spotify.com/album/7uUJ4SuxGYptLGi4Sy9axD"
+      },
+      "artists": [
+        {
+          "name": "Mayday Parade",
+          "url": "https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy"
+        }
+      ],
+      "duration_ms": 191960,
+      "name": "High & Paranoid",
+      "url": "https://open.spotify.com/track/2jN468YCiCwdG3fjCItMCb"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "Bleak",
+        "url": "https://open.spotify.com/album/7EvnQ1VZvELcRg2SRlAxiS"
+      },
+      "artists": [
+        {
+          "name": "Esmeralda Road",
+          "url": "https://open.spotify.com/artist/6S9cVNSaKsE2rdeVqban5w"
+        }
+      ],
+      "duration_ms": 267127,
+      "name": "Bleak",
+      "url": "https://open.spotify.com/track/3gaCqvDRnyYEMyUaifxLrf"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "What's For You Won't Go By You",
+        "url": "https://open.spotify.com/album/3bXgPHdLSJd7hNb9Qxmywa"
+      },
+      "artists": [
+        {
+          "name": "Westridge",
+          "url": "https://open.spotify.com/artist/22dpK4nodYTf2lBo8QeZwz"
+        }
+      ],
+      "duration_ms": 142297,
+      "name": "What's For You Won't Go By You",
+      "url": "https://open.spotify.com/track/38q4bupL0YDuNvqpVYyGRc"
+    },
     {
       "added_at": "2026-11-27 05:03:02",
       "album": {
@@ -2295,198 +2487,6 @@
       "duration_ms": 279576,
       "name": "Heya",
       "url": "https://open.spotify.com/track/1phV9t2iyMfjXxGygcQ75k"
-    },
-    {
-      "added_at": "2026-11-06 05:02:51",
-      "album": {
-        "name": "Casting Stones",
-        "url": "https://open.spotify.com/album/70JF1sWoxQL0tWmV4aaP8b"
-      },
-      "artists": [
-        {
-          "name": "Crown Lands",
-          "url": "https://open.spotify.com/artist/0MnazDWzh4tAnT5y4vWZFr"
-        }
-      ],
-      "duration_ms": 218588,
-      "name": "Casting Stones",
-      "url": "https://open.spotify.com/track/0TdLswA4ceFkyrUkNlidY1"
-    },
-    {
-      "added_at": "2026-11-06 05:02:51",
-      "album": {
-        "name": "So Alive I Cry",
-        "url": "https://open.spotify.com/album/1lVofLCCAXhAl1VdUOjETg"
-      },
-      "artists": [
-        {
-          "name": "Chastity",
-          "url": "https://open.spotify.com/artist/1Pb13vLDNqpaXI88U9t6JG"
-        }
-      ],
-      "duration_ms": 189585,
-      "name": "So Alive I Cry",
-      "url": "https://open.spotify.com/track/3E894ZHsg1VEAZPg3kyj5R"
-    },
-    {
-      "added_at": "2026-11-06 05:02:51",
-      "album": {
-        "name": "Dead Company",
-        "url": "https://open.spotify.com/album/76Ef0MsA8Z7bhBlCQsowir"
-      },
-      "artists": [
-        {
-          "name": "Royal Blood",
-          "url": "https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15"
-        }
-      ],
-      "duration_ms": 199555,
-      "name": "Dead Company",
-      "url": "https://open.spotify.com/track/01oyX4Sq1w6ZpgeOUHdqsJ"
-    },
-    {
-      "added_at": "2026-11-06 05:02:51",
-      "album": {
-        "name": "Private Lives",
-        "url": "https://open.spotify.com/album/4c2z5M8fhqX4PpS85aEltq"
-      },
-      "artists": [
-        {
-          "name": "Death From Above 1979",
-          "url": "https://open.spotify.com/artist/18H0sAptzdwid08XGg1Lcj"
-        }
-      ],
-      "duration_ms": 185117,
-      "name": "Private Lives",
-      "url": "https://open.spotify.com/track/1FuKAmuSC09b2xBlyVA1Ks"
-    },
-    {
-      "added_at": "2026-11-06 05:02:51",
-      "album": {
-        "name": "Lost & Found (The Say Us Archives)",
-        "url": "https://open.spotify.com/album/0HCadAXp36GwvuL3b2pVvV"
-      },
-      "artists": [
-        {
-          "name": "Zeus",
-          "url": "https://open.spotify.com/artist/6OOX62x4mMRT9d4leHQmV6"
-        }
-      ],
-      "duration_ms": 182031,
-      "name": "Light Get Through",
-      "url": "https://open.spotify.com/track/78NmaFHzpaWsyH6GpOwm3M"
-    },
-    {
-      "added_at": "2026-11-06 05:02:51",
-      "album": {
-        "name": "The Boys of Dungeon Lane (Special Edition)",
-        "url": "https://open.spotify.com/album/6MZekMcxDFuqd1yXXzliwu"
-      },
-      "artists": [
-        {
-          "name": "Paul McCartney",
-          "url": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
-        }
-      ],
-      "duration_ms": 177650,
-      "name": "Chelsea Boots - (Bonus Track)",
-      "url": "https://open.spotify.com/track/4bvgMMJ5J2lo0zANPc1SFS"
-    },
-    {
-      "added_at": "2026-11-06 05:02:51",
-      "album": {
-        "name": "Last Night On Earth",
-        "url": "https://open.spotify.com/album/0NthdR3gc1SWcKfX9v7clC"
-      },
-      "artists": [
-        {
-          "name": "Finger Eleven",
-          "url": "https://open.spotify.com/artist/0niJkG4tKkne3zwr7I8n9n"
-        }
-      ],
-      "duration_ms": 182758,
-      "name": "Last Night On Earth - DEMO 7",
-      "url": "https://open.spotify.com/track/6vll9TAX2IFW8VsRRZPkh6"
-    },
-    {
-      "added_at": "2026-11-06 05:02:51",
-      "album": {
-        "name": "Under My Skin",
-        "url": "https://open.spotify.com/album/4pWycWFvzwdIjbt7SbQCdZ"
-      },
-      "artists": [
-        {
-          "name": "Babyteeth",
-          "url": "https://open.spotify.com/artist/5G4r8ljlfEd8oFcI2Fneax"
-        }
-      ],
-      "duration_ms": 181213,
-      "name": "Under My Skin",
-      "url": "https://open.spotify.com/track/1BxFKwW4OSD5pBYw1MxRIk"
-    },
-    {
-      "added_at": "2026-11-06 05:02:51",
-      "album": {
-        "name": "How Real is Real?",
-        "url": "https://open.spotify.com/album/5UA0pHXJVPow6uiCkNjhmb"
-      },
-      "artists": [
-        {
-          "name": "Art d'Ecco",
-          "url": "https://open.spotify.com/artist/3P3quzbMWdn5kalJUa6W5J"
-        }
-      ],
-      "duration_ms": 255036,
-      "name": "How Real is Real?",
-      "url": "https://open.spotify.com/track/0PdstAsksGuTJjb3OKS5uI"
-    },
-    {
-      "added_at": "2026-11-06 05:02:51",
-      "album": {
-        "name": "Trillions",
-        "url": "https://open.spotify.com/album/3kiUaXYBALEztZZ6ujxKGw"
-      },
-      "artists": [
-        {
-          "name": "DIIV",
-          "url": "https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd"
-        }
-      ],
-      "duration_ms": 180964,
-      "name": "Trillions",
-      "url": "https://open.spotify.com/track/4FZA8C75s6Zm1Tqj71ej3M"
-    },
-    {
-      "added_at": "2026-11-06 05:02:51",
-      "album": {
-        "name": "Cold Blue Dawn",
-        "url": "https://open.spotify.com/album/0qySPcD4CsgE4ilIDAtKF1"
-      },
-      "artists": [
-        {
-          "name": "Kings of Leon",
-          "url": "https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx"
-        }
-      ],
-      "duration_ms": 275113,
-      "name": "Cold Blue Dawn",
-      "url": "https://open.spotify.com/track/08EqJFDJCaBkDIMLO6Mrw2"
-    },
-    {
-      "added_at": "2026-11-06 05:02:51",
-      "album": {
-        "name": "Heart of Darkness",
-        "url": "https://open.spotify.com/album/3x9DfNi4Tmn81AI2Db7buQ"
-      },
-      "artists": [
-        {
-          "name": "Fat Dog",
-          "url": "https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe"
-        }
-      ],
-      "duration_ms": 206910,
-      "name": "Heart of Darkness",
-      "url": "https://open.spotify.com/track/24zbHhoxY7EKcijv98EWL7"
     }
   ],
   "unique_name": "Rock Now",

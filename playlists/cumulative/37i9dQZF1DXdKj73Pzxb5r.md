@@ -2,12 +2,13 @@
 
 ### [Skena Gres](https://open.spotify.com/playlist/37i9dQZF1DXdKj73Pzxb5r)
 
-> Rilisan mutakhir dari para musisi arus pinggir tanah air\. Cover: CHI
+> Rilisan mutakhir dari para musisi arus pinggir tanah air\. Cover: Havva
 
-598 songs - 1 day 14 hr 9 min
+599 songs - 1 day 14 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
+| [\#1 or Don’t](https://open.spotify.com/track/1FueuCNI0eWAyIWhiA4dBW) | [Havva](https://open.spotify.com/artist/7eawPAKLgohJE8qtLGP014) | [ARE WE STILL IN LOVE](https://open.spotify.com/album/53EXvJOyBFL6L0x0aYhirh) | 3:24 | 2026-12-04 |  |
 | [+B\-3\-X+ \(Perunggu ver.\)](https://open.spotify.com/track/4L6oqjoKS0IlEOwrVjvMAD) | [eleventwelfth](https://open.spotify.com/artist/2obLLc4blv37GYbFwqyE3t), [Perunggu](https://open.spotify.com/artist/0NbKRRBuiIUwS9irPvi7wD) | [DIFFERENT](https://open.spotify.com/album/0h7BShQP66wqF0tGgTXl4T) | 3:41 | 2025-03-21 | 2025-10-24 |
 | [20 Tahun](https://open.spotify.com/track/2IWpyADDSrmNvSCpWOBh5t) | [Nona Sepatu Kaca](https://open.spotify.com/artist/1dl0ubPoe0cD2Du6nujVJE) | [20 Tahun](https://open.spotify.com/album/3wNUDgGjBaWKHM1s23qGLw) | 5:01 | 2024-11-28 | 2025-10-24 |
 | [6 Years](https://open.spotify.com/track/6092TzQMKn8WgJuHHsy84h) | [Thee Marloes](https://open.spotify.com/artist/0rTTgwJUHLQWqQV9sNvcbE) | [6 Years](https://open.spotify.com/album/1pArqrd5AP2MuNvxAj6jDM) | 2:42 | 2026-05-15 |  |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6O5gXioqvYB.md) - [plain]
 
 > tutte le migliori novità indie 🇮🇹 FARES in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 35,977 likes - 100 songs - 5 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,977 likes - 100 songs - 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6O5gXioqvYB.md) - [plain]
 | 25 | [sono IO!](https://open.spotify.com/track/3HvGP28Oy5NyACfnWQs6aF) | [@gabriele](https://open.spotify.com/artist/6RyYnt3Q1ebcbLxYOtE9bb) | [sono IO!](https://open.spotify.com/album/1Spw6vGuMLQMy9WpN3ra07) | 1:59 |
 | 26 | [senza retorica](https://open.spotify.com/track/6iZ2XgaftjDbnHJBH77005) | [Julie Ant](https://open.spotify.com/artist/2ecKh1gxMGEkFqC18Q0njR) | [SPIRITO ALTO!](https://open.spotify.com/album/2lJV64J9CrFJvNkn25zYWS) | 3:13 |
 | 27 | [Radio Emilia Zona Autonoma](https://open.spotify.com/track/5BeEwu4DlNvF78VZq01Y45) | [pianura](https://open.spotify.com/artist/0cOIqH4yt6byMJXKlTlTee) | [Agitazione Sintetica](https://open.spotify.com/album/52Eg9yWgdk8b2kaUShhBNA) | 3:27 |
-| 28 | [Track 1](https://open.spotify.com/track/6LuNAWNG03GtPxv1k5jmdP) | [DADE](https://open.spotify.com/artist/4a4Z6T50vqK7J1kjrYm2Uq) | [Il Capo Perfetto: Stagione 1 \(Colonna sonora della serie Netflix\)](https://open.spotify.com/album/47PEttzIxy8vTrh8sOCaQH) | 0:00 |
+| 28 | [Kill Your Father](https://open.spotify.com/track/6LuNAWNG03GtPxv1k5jmdP) | [DADE](https://open.spotify.com/artist/4a4Z6T50vqK7J1kjrYm2Uq), [Davide Toffolo](https://open.spotify.com/artist/5Or6NSwkamM2NsaHp9VMc2) | [Il Capo Perfetto: Stagione 1 \(Colonna sonora della serie Netflix\)](https://open.spotify.com/album/47PEttzIxy8vTrh8sOCaQH) | 3:00 |
 | 29 | [vou](https://open.spotify.com/track/7lyvCKr8ABKYPJ0nwZItD8) | [Lembrete](https://open.spotify.com/artist/6IfnY1i1ReRAZD3Spl7JCm) | [soneca](https://open.spotify.com/album/3IVLhipOtLBNDziVU8l6CI) | 2:51 |
 | 30 | [Il mondo orizzontale](https://open.spotify.com/track/33J3NNojEyGeMF69VnbPmX) | [Assurditè](https://open.spotify.com/artist/2vDluwryVXelZfng6DxjnC) | [Il mondo orizzontale](https://open.spotify.com/album/6AOeZNkXE8Fu9Oiwyqgl8D) | 2:52 |
 | 31 | [Scivoli](https://open.spotify.com/track/0EDdvUUGMVah70HPQm2Has) | [ggiovanni](https://open.spotify.com/artist/1oT8K7RFmacAPafRlcdnw9) | [Scivoli](https://open.spotify.com/album/6soJsYXi5F83OLgOVaWczb) | 2:35 |

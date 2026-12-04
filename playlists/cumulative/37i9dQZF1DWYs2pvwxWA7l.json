@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-06",
-  "description": "The hottest Afropop records on the planet.  Cover: Nandy",
+  "description": "The hottest Afropop records on the planet.  Cover: Njerae & Nyashinski",
   "name": "Afropop",
   "tracks": [
     {
@@ -1998,7 +1998,7 @@
       ],
       "date_added": "2025-10-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 168679,
       "name": "Believe",
       "url": "https://open.spotify.com/track/16ilarx3v35s8fwqrIp01v"
@@ -5361,6 +5361,28 @@
     },
     {
       "album": {
+        "name": "Euphoria",
+        "url": "https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW"
+      },
+      "artists": [
+        {
+          "name": "Zinoleesky",
+          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
+        },
+        {
+          "name": "Adekunle Gold",
+          "url": "https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146000,
+      "name": "Fast Fast (feat. Adekunle Gold)",
+      "url": "https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW"
+    },
+    {
+      "album": {
         "name": "Fate",
         "url": "https://open.spotify.com/album/4ReLbue8ShBMjIGbJjGGAw"
       },
@@ -8164,7 +8186,7 @@
       ],
       "date_added": "2025-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 149786,
       "name": "Intentions (feat. Urban Chords)",
       "url": "https://open.spotify.com/track/4wOu789QwIa8c860A3Dklw"
@@ -8190,6 +8212,28 @@
       "duration_ms": 108832,
       "name": "Intentions - A COLORS SHOW",
       "url": "https://open.spotify.com/track/2WjrHkkWin6RphSIQEGKLn"
+    },
+    {
+      "album": {
+        "name": "Comfort Zone Vol 1",
+        "url": "https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8"
+      },
+      "artists": [
+        {
+          "name": "Boj",
+          "url": "https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW"
+        },
+        {
+          "name": "Kunmie",
+          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161632,
+      "name": "Into You",
+      "url": "https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH"
     },
     {
       "album": {
@@ -14936,7 +14980,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 174642,
       "name": "Santorini",
       "url": "https://open.spotify.com/track/4OJwKQgovsiqlhAxLMMpFH"
@@ -14958,6 +15002,28 @@
       "duration_ms": 172363,
       "name": "Sapio-Medula",
       "url": "https://open.spotify.com/track/4O5EL0Ih7QTWDfU51XUGvB"
+    },
+    {
+      "album": {
+        "name": "Satisfy",
+        "url": "https://open.spotify.com/album/3OnV1UHvjHxMyZxkaWA4iH"
+      },
+      "artists": [
+        {
+          "name": "Njerae",
+          "url": "https://open.spotify.com/artist/74HCIpcjuBFnsd7PoYSglQ"
+        },
+        {
+          "name": "Nyashinski",
+          "url": "https://open.spotify.com/artist/7KY9NaOVRmptl8vlpVomi6"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166829,
+      "name": "Satisfy",
+      "url": "https://open.spotify.com/track/1INNOFYDzDamrOqC2lfEGq"
     },
     {
       "album": {
@@ -15274,6 +15340,24 @@
       "duration_ms": 213241,
       "name": "SHE DID IT AGAIN (feat. Zara Larsson)",
       "url": "https://open.spotify.com/track/3jucj0h0tajme6rUEadmWN"
+    },
+    {
+      "album": {
+        "name": "Shonba",
+        "url": "https://open.spotify.com/album/0oURm63MASKd1R3TJpK1es"
+      },
+      "artists": [
+        {
+          "name": "Bella Shmurda",
+          "url": "https://open.spotify.com/artist/7kK5badbqOjd8WlT2XWMeM"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "Shonba",
+      "url": "https://open.spotify.com/track/4V0GPGZRxpoJ3rvbG7bhlp"
     },
     {
       "album": {
@@ -17456,7 +17540,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 148269,
       "name": "Uche Jumbo",
       "url": "https://open.spotify.com/track/7bRUMiDGOuaVamLrq52rSW"

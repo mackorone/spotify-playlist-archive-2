@@ -4,7 +4,7 @@
 
 > Dip your feet in the pool and enjoy this perfect summer house mix ☀️
 
-542 songs - 1 day 4 hr 46 min
+543 songs - 1 day 4 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -117,6 +117,7 @@
 | [Dirty Cash \(Money Talks\)](https://open.spotify.com/track/2VyvDGdcVY04cNYou9MFVX) | [PAWSA](https://open.spotify.com/artist/4E0HD2PMY8kQJIjlShrLUS), [The Adventures Of Stevie V](https://open.spotify.com/artist/7HOmuShc6sajk74rYV7zR2) | [Dirty Cash \(Money Talks\)](https://open.spotify.com/album/2d9NxyCSygtJcvsAmBtXOj) | 3:41 | 2024-11-22 |  |
 | [Disco Cherry](https://open.spotify.com/track/0C0kbvI8BJEWejMb3b2d4t) | [Purple Disco Machine](https://open.spotify.com/artist/2WBJQGf1bT1kxuoqziH5g4) | [Disco Cherry](https://open.spotify.com/album/1JjnXqHpL8JDSzqgAw94ce) | 3:20 | 2026-05-15 | 2026-05-24 |
 | [Disco Tetris \- Edit](https://open.spotify.com/track/2gVJTQbla9i7bxnKdLiu45) | [Luuk Van Dijk](https://open.spotify.com/artist/1KFfk3NtblIJtGEqyiR31t) | [Disco Tetris \(Edit\)](https://open.spotify.com/album/6qv9cgmk8pQ8Lu6xkAHBg2) | 3:18 | 2025-02-14 | 2025-05-05 |
+| [Don't Call Me \(feat\. EVALINA\)](https://open.spotify.com/track/2T8WhPKsCxZeylhcxL5z3Y) | [CID](https://open.spotify.com/artist/4FCzCS0KEgb0rgySWINItO), [EVALINA](https://open.spotify.com/artist/2EOdORJgTiT4w2eLQk1IWE) | [Don't Call Me \(feat\. EVALINA\)](https://open.spotify.com/album/3NX89CyKXrb3lhJXnbMbbt) | 2:34 | 2026-12-04 |  |
 | [Don't Forget My Love](https://open.spotify.com/track/22pjmqZq2oTZtEThEt66Zn) | [Diplo](https://open.spotify.com/artist/5fMUXHkw8R8eOP2RNVYEZX), [Miguel](https://open.spotify.com/artist/360IAlyVv4PCEVjgyMZrxK) | [Diplo](https://open.spotify.com/album/5pdR4YX2zWMXotdF034UYY) | 3:19 | 2022-07-08 | 2024-04-19 |
 | [Don't Stop](https://open.spotify.com/track/13cX2o4cASGLYXNaQyXWxt) | [Prospa](https://open.spotify.com/artist/6HabM2PUM519iIxervGWSb) | [Don't Stop](https://open.spotify.com/album/0rSgVoJE8fncqD9bJU0Ltq) | 2:27 | 2025-04-25 |  |
 | [Don't Stop Lovin'](https://open.spotify.com/track/62Bd3M4RpuJ6zR2KCW1LGX) | [Mr\. Belt & Wezol](https://open.spotify.com/artist/19VDJ9IKyBSUMDJxLsasP6) | [Don't Stop Lovin'](https://open.spotify.com/album/75v2SGfaNYOISwpbxsEvSN) | 2:13 | 2025-03-21 | 2025-04-05 |
@@ -537,7 +538,7 @@
 | [When the Sun Goes Down](https://open.spotify.com/track/1OEbaiPMlMDCPMM4ReCIIH) | [HAYM](https://open.spotify.com/artist/6QQD5qFg4hsxqks5NGZEel), [Tom Polo](https://open.spotify.com/artist/3QSfc9ujwQnb254isTp4VK), [Mars Twins](https://open.spotify.com/artist/2255cIvJST7JWNyUizO1py) | [When the Sun Goes Down](https://open.spotify.com/album/2cWBcF4eIjTTJGBaAb7xXr) | 2:04 | 2023-08-25 | 2023-09-02 |
 | [When We're Gone](https://open.spotify.com/track/7KxFCQHFflx0ZlY9SPT5nW) | [Mesto](https://open.spotify.com/artist/0RViEWnZO2VhmY4oI0PhF9), [Justin Mylo](https://open.spotify.com/artist/7MFJyevu6jq0shwDuVLymu) | [When We're Gone](https://open.spotify.com/album/6O0gCTrNRxw5rpoVkbSHnF) | 3:26 | 2021-10-29 | 2022-04-21 |
 | [Where I Find My Mind](https://open.spotify.com/track/1RuXenlriyybOv1ra0zeSQ) | [Eli & Fur](https://open.spotify.com/artist/5CkVLGKUJkIc1pmSk10QP4) | [Where I Find My Mind](https://open.spotify.com/album/0sJ4br8FWqrOwoGcxTwJOM) | 3:32 | 2023-03-31 | 2024-02-26 |
-| [Whisper To Me](https://open.spotify.com/track/4fJj5d2sms5UUsFyvrNjwr) | [Jimi Jules](https://open.spotify.com/artist/6RsLLSkSTcL4YrvgRcBTQd), [Modern Tales](https://open.spotify.com/artist/5j34pD51tkc8KtqqYiBe8k) | [Whisper To Me](https://open.spotify.com/album/45wZrMoCQ7BF8UhdedUwNv) | 3:46 | 2026-08-14 |  |
+| [Whisper To Me](https://open.spotify.com/track/4fJj5d2sms5UUsFyvrNjwr) | [Jimi Jules](https://open.spotify.com/artist/6RsLLSkSTcL4YrvgRcBTQd), [Modern Tales](https://open.spotify.com/artist/5j34pD51tkc8KtqqYiBe8k) | [Whisper To Me](https://open.spotify.com/album/45wZrMoCQ7BF8UhdedUwNv) | 3:46 | 2026-08-14 | 2026-12-04 |
 | [Who You Talking To ? \- Radio\-Edit](https://open.spotify.com/track/44MUfjvDTzTHnosJSORMa1) | [Kolter](https://open.spotify.com/artist/2Invsp3HSrAeJy4u7Retry) | [Who You Talking To ?](https://open.spotify.com/album/3jaXPHRq3JEZa4hzfYGhFc) | 2:47 | 2025-05-30 | 2025-06-03 |
 | [Without Your Love \- sunsets & sandals Remix](https://open.spotify.com/track/78KQ0GVdHsDbv2ilNYSIBf) | [Marcus Brodowski](https://open.spotify.com/artist/3U5sS2ernX7nUjFZ9GSxWh), [sunsets & sandals](https://open.spotify.com/artist/4dbwDH0FSS0OhdQkkhUZtA) | [Without Your Love \(sunsets & sandals Remix\)](https://open.spotify.com/album/67UQdAeEFHe18ANGfQ62ZP) | 2:50 | 2022-01-21 | 2022-07-29 |
 | [Wo, man \- Edit](https://open.spotify.com/track/1SF8DK4wmqKcxehSfheLPS) | [Peggy Gou](https://open.spotify.com/artist/2mLA48B366zkELXYx7hcDN), [Ayra Starr](https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq) | [Wo, man \(Edit\)](https://open.spotify.com/album/2QTswa6ASdPGZ6DXfQWrax) | 3:20 | 2026-06-26 |  |

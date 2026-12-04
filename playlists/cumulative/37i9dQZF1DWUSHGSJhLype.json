@@ -1877,6 +1877,28 @@
     },
     {
       "album": {
+        "name": "S\u00f3 A Galera Mesmo, Vol. 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4E8wrXihHCovtT83b3qtce"
+      },
+      "artists": [
+        {
+          "name": "Matheus Fernandes",
+          "url": "https://open.spotify.com/artist/37mqXU98U5GmH5ZDtlHM1c"
+        },
+        {
+          "name": "NATTAN",
+          "url": "https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142026,
+      "name": "Biquini de Croch\u00ea - Ao Vivo",
+      "url": "https://open.spotify.com/track/4MssRKwgZr40K0E7lcLCnb"
+    },
+    {
+      "album": {
         "name": "BOA NOITE (CHEGUEI)",
         "url": "https://open.spotify.com/album/5lV41TU5XhMIQHa2aCViUR"
       },
@@ -6046,7 +6068,7 @@
       ],
       "date_added": "2025-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 148645,
       "name": "JETSKI",
       "url": "https://open.spotify.com/track/3jhyw60F61gc7nC4dblqtC"
@@ -10566,7 +10588,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 341722,
       "name": "Pra N\u00e3o Pensar em Voc\u00ea / Algu\u00e9m / S\u00f3 Pro Meu Prazer",
       "url": "https://open.spotify.com/track/6vf8QLIPZMULA3SZvDlw1l"
@@ -13654,6 +13676,28 @@
       "duration_ms": 178170,
       "name": "Triplex - Ao Vivo",
       "url": "https://open.spotify.com/track/1NcqLEg2r2LXqMVbam2BJD"
+    },
+    {
+      "album": {
+        "name": "Tasquinho do Passado (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6iA1wqAXW33XM082iHYdbt"
+      },
+      "artists": [
+        {
+          "name": "O GAROTO DA RP",
+          "url": "https://open.spotify.com/artist/0naOwt9yLi5sg9zNz49h7V"
+        },
+        {
+          "name": "Hitstar",
+          "url": "https://open.spotify.com/artist/42eIB6VfunEI8Y1XxLK3Zv"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 280593,
+      "name": "Tropicana (Morena Tropicana) / Girassol / La Belle De Jour - Ao Vivo",
+      "url": "https://open.spotify.com/track/7qQPoVGbxYSkRZxnG5WROL"
     },
     {
       "album": {

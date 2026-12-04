@@ -4,7 +4,7 @@
 
 > PTN in cover  + le migliori nuove uscite 🇮🇹 e 🌎!
 
-4,147 songs - 8 day 22 hr 29 min
+4,148 songs - 8 day 22 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -570,6 +570,7 @@
 | [can't be nothing but what i am](https://open.spotify.com/track/1VmbQReOH8U2zkxtZnOqae) | [jigitz](https://open.spotify.com/artist/7sfn5Z6ItzDkOF9cYzxWPZ), [glaive](https://open.spotify.com/artist/4cJKDGSv4Dz9QycXYmo565) | [can't be nothing but what i am](https://open.spotify.com/album/0GbmGm7MiBMuvDmj1sv4Os) | 2:48 | 2026-07-30 | 2026-09-04 |
 | [Can't Even Hate You](https://open.spotify.com/track/0NEUahGKmsRwHQLN9YeIOL) | [Cian Ducrot](https://open.spotify.com/artist/49jTY62Cpw3RYo4dLuG43W) | [Can’t Even Hate You](https://open.spotify.com/album/1t0tUAlK4qQC71NiwwjFOf) | 3:57 | 2024-08-29 | 2024-09-26 |
 | [CANADA \(ancora e ancora\)](https://open.spotify.com/track/6Xk5S21NFPkYTFXtVvyMYv) | [ORLVNDO](https://open.spotify.com/artist/3Bmu3aOG2LZCHs0Isd3w5v) | [CANADA](https://open.spotify.com/album/36fA36W9ExyvHxVhXqLer0) | 3:19 | 2025-04-17 | 2025-05-16 |
+| [CANDELA](https://open.spotify.com/track/3Ax3SHv0xfaaB2pcwDxiVD) | [YOVNGCHIMI](https://open.spotify.com/artist/4aSlfXDn9R60UlbZEboBUy), [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq) | [CANDELA](https://open.spotify.com/album/1ydx8dgUaHteMYSrQbZbvR) | 3:34 | 2026-12-03 |  |
 | [Candlelight Fades](https://open.spotify.com/track/7lzfKjsqIEyuVlTVwveYhG) | [Blue](https://open.spotify.com/artist/2yEkZBBjhzKzt6LF5XMaFi) | [Candlelight Fades](https://open.spotify.com/album/4rMgGRwAAjtU9z4n593rJv) | 3:14 | 2025-12-18 | 2026-01-30 |
 | [CANDY GUM](https://open.spotify.com/track/4JWPHzfChXRSPMbo0s4ZPl) | [Emotional Oranges](https://open.spotify.com/artist/12trz2INGglrKMzLmg0y2C), [Jessie Reyez](https://open.spotify.com/artist/3KedxarmBCyFBevnqQHy3P), [Becky G](https://open.spotify.com/artist/4obzFoKoKRHIphyHzJ35G3) | [CANDY GUM](https://open.spotify.com/album/5Fq5BisVEmrXUH8C0BZOpP) | 2:49 | 2025-02-13 | 2025-03-07 |
 | [CANI RANDAGI](https://open.spotify.com/track/2m3Xb1dRie5ub8L2x1A6BL) | [Il Tre](https://open.spotify.com/artist/4p5IspnsqtILeRtckOxumu) | [CANI RANDAGI](https://open.spotify.com/album/6nbm2pPp2oO6G5TB8rGewU) | 2:54 | 2025-04-10 | 2025-05-09 |
@@ -2216,6 +2217,7 @@
 | [MARIPOSA TECKNICOLOR](https://open.spotify.com/track/6ZlQ4IpYvyUzfry3TdbSiA) | [Laura Pausini](https://open.spotify.com/artist/2e4nwiX8ZCU09LGLOpeqTH) | [MARIPOSA TECKNICOLOR](https://open.spotify.com/album/61goUJQEQm9DNsRUNfmOU6) | 3:00 | 2026-02-19 | 2026-03-06 |
 | [Marziani](https://open.spotify.com/track/333snPErLohYVTHPI5BT3k) | [Negramaro](https://open.spotify.com/artist/1X9iZlQXfAAx4Vvmlqeao7) | [Marziani](https://open.spotify.com/album/7K9JAOo3NYuRep8omW7rM6) | 3:11 | 2024-11-07 | 2024-11-22 |
 | [Maschio](https://open.spotify.com/track/1gIahX2xZu1ir2qLmALtUc) | [Annalisa](https://open.spotify.com/artist/0EqkKYDK9EkKY5N7zU3FPv) | [Maschio](https://open.spotify.com/album/226WGnFxk9frinhGY4Uhwy) | 3:24 | 2025-05-07 | 2025-06-06 |
+| [Massoneria musicale](https://open.spotify.com/track/6q7RdlXFM5jevY6E5TwfoA) | [Nino D'Angelo](https://open.spotify.com/artist/4xhEhRE75hHgXMeNeeTTsx) | [Direzione Napoli](https://open.spotify.com/album/2l67yWH157Rq8WaPaYRzLW) | 3:45 | 2026-12-03 |  |
 | [MATADORA](https://open.spotify.com/track/6cWxlpfHEcNXojMyCKcIpx) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla) | [MATADORA](https://open.spotify.com/album/0fjs4nBJ9w4qk1A9mg90HW) | 2:24 | 2026-07-30 | 2026-09-04 |
 | [Mature](https://open.spotify.com/track/1BeyjPUWYbHcthHjusrejv) | [Hilary Duff](https://open.spotify.com/artist/2S9W9aSAd7e5mp8WqWxN2h) | [Mature](https://open.spotify.com/album/5zv7DvRotH8BII1MpJjr8O) | 3:37 | 2025-11-06 | 2025-11-28 |
 | [MAYBE WE'RE STILL IN LOVE](https://open.spotify.com/track/6MmHMPaRQxFISeidu98ynF) | [Vanegas](https://open.spotify.com/artist/5PbGXiwDFSQSMmzQ3pP5Jj), [GIOIA](https://open.spotify.com/artist/6s9Kx6zOJ0jcVrmotijTuB) | [16\-26](https://open.spotify.com/album/2j5epmm5td3Vjp37cij0OE) | 4:19 | 2026-05-28 | 2026-06-19 |
@@ -3752,7 +3754,6 @@
 | [TRA LE LUNE E LE DUNE](https://open.spotify.com/track/1SjWttp0uxEZFDjfVpTdN0) | [Giorgia](https://open.spotify.com/artist/0gm1lHoOXAdy5OB4AwFYRr) | [G](https://open.spotify.com/album/5gvYcdf39vRCCPGBuh72VG) | 3:06 | 2025-11-06 | 2025-11-28 |
 | [Tra le mani un cuore](https://open.spotify.com/track/1Xx6THZu4z3IoKFZhLHz1y) | [Massimo Ranieri](https://open.spotify.com/artist/1VZvpyWFZWk1GitulKUo3d) | [Tra le mani un cuore](https://open.spotify.com/album/5kBEwe5XOm8c3wP8voJltU) | 3:15 | 2025-02-12 | 2025-03-07 |
 | [Tra le onde](https://open.spotify.com/track/4TfxicRtSNQwfdWPSZ7JQc) | [Il Volo](https://open.spotify.com/artist/0dE9ooTNz8iEKIKItRI66t) | [Tra le onde](https://open.spotify.com/album/3lAn7sXbnuxqnjzaUTU1w1) | 3:06 | 2024-12-05 | 2025-01-10 |
-| [Track 4](https://open.spotify.com/track/6q7RdlXFM5jevY6E5TwfoA) | [Nino D'Angelo](https://open.spotify.com/artist/4xhEhRE75hHgXMeNeeTTsx) | [Direzione Napoli](https://open.spotify.com/album/2l67yWH157Rq8WaPaYRzLW) | 0:00 | 2026-12-03 |  |
 | [Track and Field](https://open.spotify.com/track/49pUZuG2dMJATu4Hc82QyE) | [JJerome87](https://open.spotify.com/artist/2UzQILybhlgKlKSiBikOio), [alt\-J](https://open.spotify.com/artist/3XHO7cRUPCLOr6jwp8vsx5) | [Track and Field](https://open.spotify.com/album/7lJIJZp0dR8I5dfLACSYKA) | 3:15 | 2026-04-16 | 2026-05-15 |
 | [Trade Places](https://open.spotify.com/track/3yBI1IVune0k7Tsmcy8BVh) | [Jack Harlow](https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ) | [Monica](https://open.spotify.com/album/4TcxLc5EAuqIgYxXMD3ZES) | 3:02 | 2026-03-12 | 2026-04-03 |
 | [Traitor](https://open.spotify.com/track/6RJUH9V6OBskrZlKhudD7p) | [Zoe Wees](https://open.spotify.com/artist/03d2mJXSMtuPI0nIvLnhoS) | [MegaHits 2025 \- Die Erste](https://open.spotify.com/album/5tuEP1oRBPT1A3hsrsSkdw) | 2:28 | 2025-01-16 | 2025-02-12 |

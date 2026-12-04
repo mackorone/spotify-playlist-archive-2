@@ -2251,6 +2251,36 @@
     },
     {
       "album": {
+        "name": "Monteverdi: S\u00ec dolce \u00e8'l tormento, SV 332 (Version for Cello, Theorbo and Basso Continuo by Christian-Pierre La Marca)",
+        "url": "https://open.spotify.com/album/450Ro4B0TduOCNFnQt7rwO"
+      },
+      "artists": [
+        {
+          "name": "Claudio Monteverdi",
+          "url": "https://open.spotify.com/artist/5iAhVgz6P8Nylxijb0C65v"
+        },
+        {
+          "name": "Christian-Pierre La Marca",
+          "url": "https://open.spotify.com/artist/5nRDtK82lHmYRXnKjAzI9j"
+        },
+        {
+          "name": "Thibault Roussel",
+          "url": "https://open.spotify.com/artist/7JxA06allM7VFr44gvzCH4"
+        },
+        {
+          "name": "Robin de Talhou\u00ebt",
+          "url": "https://open.spotify.com/artist/5GF4XxuyURpv9SfT2yXbTm"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186493,
+      "name": "S\u00ec dolce \u00e8'l tormento, SV 332 - Theorbo and Basso Continuo by Christian-Pierre La Marca",
+      "url": "https://open.spotify.com/track/0oGjgeaLGUuxxTbAaxAM5j"
+    },
+    {
+      "album": {
         "name": "Telemann: Banquet Music in three Parts",
         "url": "https://open.spotify.com/album/6d48XBWoeqga60rlrxbYwJ"
       },

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT8bff1BCeZx.md) - [plain]
 
 > African Praise music taking you all the way up!
 
-[Spotify](https://open.spotify.com/user/spotify) - 27,542 likes - 80 songs - 6 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 27,545 likes - 80 songs - 6 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT8bff1BCeZx.md) - [plain]
 | 79 | [GAZE](https://open.spotify.com/track/0QgqVa3pOh6HGKHHUXK0Xk) | [TheTEMI](https://open.spotify.com/artist/2gSMFJJk80K1AXJJup6Ace), [Lois Onyamedea](https://open.spotify.com/artist/6ynxkvN4t3or4RtcuQRnsY) | [GAZE](https://open.spotify.com/album/33JN4Luwa29wqD4OFWXtzf) | 2:53 |
 | 80 | [O’ZA](https://open.spotify.com/track/1FBMdIausLGvaXp5munFks) | [Gerald Bishung](https://open.spotify.com/artist/7yAihRRmPVVKmZ6xvFCV7I), [Masterkraft](https://open.spotify.com/artist/0lEUtJddtvvDlxtEmF9j0m) | [CALLED OUT: The Showing Forth](https://open.spotify.com/album/0te5Opk3g9TtlrjsDQiiQa) | 2:35 |
 
-Snapshot ID: `AAAAAIuQ5p6N/AT+1C8EJIXa78bV2AoE`
+Snapshot ID: `AAAAAHRG3o0LUxFIoV+85WWfWAeS2MHe`

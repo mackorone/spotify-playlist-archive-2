@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "Songs that are 100% written, produced, and performed by Women! Co-Curated this month by: <a href=\"spotify:playlist:37i9dQZF1EFEAVqyX3rcdx\">Chantal Kreviazuk</a>",
+  "description": "Songs that are 100% written, produced, and performed by Women! Co-Curated this month by: <a href=\"spotify:playlist:37i9dQZF1EFSyXZvS3iCwT\">Sarah Blanchard</a>",
   "name": "Created by Women",
   "tracks": [
     {
@@ -1524,7 +1524,7 @@
       ],
       "date_added": "2022-08-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 238560,
       "name": "Beautiful",
       "url": "https://open.spotify.com/track/3TCauNPqFiniaYHBvEVoHG"
@@ -2737,6 +2737,24 @@
     },
     {
       "album": {
+        "name": "Art Angels",
+        "url": "https://open.spotify.com/album/7J84ixPVFehy6FcLk8rhk3"
+      },
+      "artists": [
+        {
+          "name": "Grimes",
+          "url": "https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198337,
+      "name": "California",
+      "url": "https://open.spotify.com/track/6PY49R5SjxYDiOMFQj7Gsq"
+    },
+    {
+      "album": {
         "name": "Pandora",
         "url": "https://open.spotify.com/album/3TbZrsYVkYq5UgE20sHITX"
       },
@@ -3120,6 +3138,24 @@
       "duration_ms": 150000,
       "name": "Citrine",
       "url": "https://open.spotify.com/track/6c75l5YqH6zvcfz5wu0Ra7"
+    },
+    {
+      "album": {
+        "name": "f u jonathan",
+        "url": "https://open.spotify.com/album/4UfLUjmzhktVosXIUKmB9l"
+      },
+      "artists": [
+        {
+          "name": "panicbaby",
+          "url": "https://open.spotify.com/artist/2na7I8tiC5cQ1TxJlXlrRA"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155528,
+      "name": "Claw Marks",
+      "url": "https://open.spotify.com/track/2mjfLjGoNdlvWIEdUANfTS"
     },
     {
       "album": {
@@ -4040,7 +4076,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 184626,
       "name": "Deceptacon",
       "url": "https://open.spotify.com/track/5773KSWFzg9kCc8yazjbSt"
@@ -5122,7 +5158,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 138846,
       "name": "Excuse Me, I'm Speaking",
       "url": "https://open.spotify.com/track/46l6HTqqNBysg4IokCKET9"
@@ -5332,6 +5368,28 @@
       "duration_ms": 194395,
       "name": "Fantasy",
       "url": "https://open.spotify.com/track/4JSOtJJkeR7A33cAG85CyV"
+    },
+    {
+      "album": {
+        "name": "Fast Emotion (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/6NL0OEV68wSPHAxQiGsuO5"
+      },
+      "artists": [
+        {
+          "name": "Zara Larsson",
+          "url": "https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173952,
+      "name": "Fast Emotion (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/5ywRLhRi5JhoOoRurIyk5f"
     },
     {
       "album": {
@@ -6435,6 +6493,24 @@
     },
     {
       "album": {
+        "name": "god only knows",
+        "url": "https://open.spotify.com/album/21OEcCdNvNe0XJlsFKQNLc"
+      },
+      "artists": [
+        {
+          "name": "BABY B",
+          "url": "https://open.spotify.com/artist/4zYjNfiqFyPOpoQg7m83Fc"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194026,
+      "name": "god only knows",
+      "url": "https://open.spotify.com/track/68zP3wIL3KC7frhl0vGDkW"
+    },
+    {
+      "album": {
         "name": "Don't Sleep",
         "url": "https://open.spotify.com/album/71vXspFj2kT6IQn1IuNpEd"
       },
@@ -6558,7 +6634,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 222106,
       "name": "Good Boy",
       "url": "https://open.spotify.com/track/0zGedcOInQVyGKVPShTn2s"
@@ -7093,6 +7169,24 @@
     },
     {
       "album": {
+        "name": "Hey, I'm Just like You",
+        "url": "https://open.spotify.com/album/4farScFq0Yao8aEYOIAHtM"
+      },
+      "artists": [
+        {
+          "name": "Tegan and Sara",
+          "url": "https://open.spotify.com/artist/5e1BZulIiYWPRm8yogwUYH"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187706,
+      "name": "Hello, I'm Right Here",
+      "url": "https://open.spotify.com/track/0G2U7ym0tfDwzubRm0ziqa"
+    },
+    {
+      "album": {
         "name": "Court and Spark",
         "url": "https://open.spotify.com/album/2akjxkzFolkeV72Yyv5KrM"
       },
@@ -7104,7 +7198,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 204186,
       "name": "Help Me",
       "url": "https://open.spotify.com/track/0tVzXGFyNPusa1VkHmYDLd"
@@ -7306,7 +7400,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 256881,
       "name": "High Standards",
       "url": "https://open.spotify.com/track/66A7J1dZ2mKWXB6EODRZaH"
@@ -9342,7 +9436,7 @@
       ],
       "date_added": "2022-10-05",
       "date_added_asterisk": false,
-      "date_removed": "2022-11-10",
+      "date_removed": null,
       "duration_ms": 212213,
       "name": "Is It Cold In The Water?",
       "url": "https://open.spotify.com/track/292h0AOEEmddv9wIWnrDl4"
@@ -11384,7 +11478,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 201613,
       "name": "Mess of Me",
       "url": "https://open.spotify.com/track/3u4DrwbtucduFIMaUZtgwk"
@@ -12304,7 +12398,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 152495,
       "name": "New York",
       "url": "https://open.spotify.com/track/0Q9kIg9o8w1XKepXWmDUmT"
@@ -12701,6 +12795,24 @@
     },
     {
       "album": {
+        "name": "liminal space",
+        "url": "https://open.spotify.com/album/3EapUfMlvb3BG5OuPAPI3h"
+      },
+      "artists": [
+        {
+          "name": "mxmtoon",
+          "url": "https://open.spotify.com/artist/0HthCchcL0kVLHTr113Vk1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230178,
+      "name": "number one boy",
+      "url": "https://open.spotify.com/track/3Oc5KQsiJlwEFtMvDeIvl1"
+    },
+    {
+      "album": {
         "name": "O Menino e a Cidade",
         "url": "https://open.spotify.com/album/7i2CCBBYBvtJoF6rBC3ubf"
       },
@@ -12734,6 +12846,24 @@
       "duration_ms": 505146,
       "name": "O Superman",
       "url": "https://open.spotify.com/track/421Gp1eSmOIcD6alTWowFR"
+    },
+    {
+      "album": {
+        "name": "Pirouette",
+        "url": "https://open.spotify.com/album/7zzHe18bd1ilvmhdcSMd20"
+      },
+      "artists": [
+        {
+          "name": "Jay Som",
+          "url": "https://open.spotify.com/artist/1wmiQ6ytATiGnJs6uFluKO"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180162,
+      "name": "O.K., Meet Me Underwater",
+      "url": "https://open.spotify.com/track/57GHcWW3gBNP4ZYeu7UJaM"
     },
     {
       "album": {
@@ -14084,7 +14214,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 254230,
       "name": "rain",
       "url": "https://open.spotify.com/track/3X7bED3gYbZlSPDWOFphnp"
@@ -14218,6 +14348,24 @@
       "duration_ms": 238277,
       "name": "Renter's Anthem",
       "url": "https://open.spotify.com/track/1xqUV7b5I7gdaINGhSO8CM"
+    },
+    {
+      "album": {
+        "name": "repeat it aloud",
+        "url": "https://open.spotify.com/album/6BDQNNWm1JbPiJsEge6d8h"
+      },
+      "artists": [
+        {
+          "name": "Luz",
+          "url": "https://open.spotify.com/artist/3cdI6SvJ24KsOcvYyBwH9c"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281103,
+      "name": "repeat it aloud",
+      "url": "https://open.spotify.com/track/3vtrsh2EtUDyYqYAqW1m6H"
     },
     {
       "album": {
@@ -16152,7 +16300,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 245854,
       "name": "Taken",
       "url": "https://open.spotify.com/track/1DCf4TQUJdWWXLM8LOIWA7"
@@ -17008,6 +17156,24 @@
       "duration_ms": 220253,
       "name": "Thirty",
       "url": "https://open.spotify.com/track/2TQXJmPwCgmIXpAtz9dyCI"
+    },
+    {
+      "album": {
+        "name": "This Is Goodbye",
+        "url": "https://open.spotify.com/album/5YH6ZQxgzSYlZvZdaGo7vb"
+      },
+      "artists": [
+        {
+          "name": "Dead 17",
+          "url": "https://open.spotify.com/artist/4ZvGlMGah7oISffPHNBFdE"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195797,
+      "name": "This Is Goodbye",
+      "url": "https://open.spotify.com/track/4v43bnoRxHblJ7PpayGTfw"
     },
     {
       "album": {

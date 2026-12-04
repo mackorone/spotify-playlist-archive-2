@@ -2392,7 +2392,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 113493,
       "name": "Bicicleta",
       "url": "https://open.spotify.com/track/5R6QiRpQDGoWsdjj1Q0pfs"
@@ -5134,7 +5134,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 207102,
       "name": "Desculpa",
       "url": "https://open.spotify.com/track/0eYhsqk8WYzwjI5EEiKHL8"
@@ -14829,6 +14829,24 @@
     },
     {
       "album": {
+        "name": "Free Abya Yala, Vol. 2",
+        "url": "https://open.spotify.com/album/3aHuLp3RAAUmBerlBiQLMp"
+      },
+      "artists": [
+        {
+          "name": "Brisa Flow",
+          "url": "https://open.spotify.com/artist/78XNtbcRuW435NYDYV0rWO"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154681,
+      "name": "Radio Free Abya Yala",
+      "url": "https://open.spotify.com/track/05oM5sKd74kynRhEJzal8Y"
+    },
+    {
+      "album": {
         "name": "S\u00e3o Crist\u00f3v\u00e3o",
         "url": "https://open.spotify.com/album/6xZT6qAx7O2AWwcl8U00fb"
       },
@@ -16711,6 +16729,28 @@
     },
     {
       "album": {
+        "name": "Quest\u00e3o de Tempo",
+        "url": "https://open.spotify.com/album/2I7FYAe0BfLgjCAt70Wmqc"
+      },
+      "artists": [
+        {
+          "name": "Dopalina",
+          "url": "https://open.spotify.com/artist/77DkoAdjH5o6LtkT9SLqZk"
+        },
+        {
+          "name": "Cora Raposo",
+          "url": "https://open.spotify.com/artist/3tcnY0EAz94FqlPOIckxSE"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169411,
+      "name": "S\u00f3 Seu",
+      "url": "https://open.spotify.com/track/1FeuplIDxKt2tKAtBDaIdu"
+    },
+    {
+      "album": {
         "name": "Talvez",
         "url": "https://open.spotify.com/album/5qe4GakbSgVhkGhLcsbFFF"
       },
@@ -17842,6 +17882,28 @@
       "duration_ms": 214557,
       "name": "Tudo",
       "url": "https://open.spotify.com/track/46XgW83pYCfzTbtDNqczDn"
+    },
+    {
+      "album": {
+        "name": "MAGICLEOMIXTAPE REMIXES",
+        "url": "https://open.spotify.com/album/2rCOBwAtkKWGSL2RXt4YLy"
+      },
+      "artists": [
+        {
+          "name": "batata boy",
+          "url": "https://open.spotify.com/artist/5NslOaAzwiiyBpEASSUzkA"
+        },
+        {
+          "name": "Luiza De Alexandre",
+          "url": "https://open.spotify.com/artist/1LIAMLWV3frQDDLETfApOS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248000,
+      "name": "TUDO ISSO TUDO (REMIX)",
+      "url": "https://open.spotify.com/track/3gTui4cguWy4SNuvRRSWh9"
     },
     {
       "album": {

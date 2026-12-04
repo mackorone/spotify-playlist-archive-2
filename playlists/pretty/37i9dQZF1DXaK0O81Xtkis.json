@@ -1,13 +1,45 @@
 {
   "description": "a little indie, a little pop, soda featuring OK MICKEY",
-  "num_followers": 227584,
+  "num_followers": 227568,
   "original_name": "soda",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANTiF0J7N8tFjX+gMVswKoFbh9EK",
+  "snapshot_id": "AAAAAFnAMJGFAuO6DRye+MmF1MBBKUkz",
   "tracks": [
+    {
+      "added_at": "2026-10-23 04:01:26",
+      "album": {
+        "name": "gay allegations ft. my girlfriend",
+        "url": "https://open.spotify.com/album/25Tz6DIP1gvJwmYoou46g3"
+      },
+      "artists": [
+        {
+          "name": "OK MICKEY",
+          "url": "https://open.spotify.com/artist/5wqzQ2vZdhoZRAnvT463PC"
+        }
+      ],
+      "duration_ms": 119999,
+      "name": "gay allegations ft. my girlfriend",
+      "url": "https://open.spotify.com/track/4NDpamy9vSpyRjVRf8D6ld"
+    },
+    {
+      "added_at": "2026-12-04 05:46:16",
+      "album": {
+        "name": "Rendezvous",
+        "url": "https://open.spotify.com/album/3lKYICIwp170QvrQvzHBqC"
+      },
+      "artists": [
+        {
+          "name": "SUM SUN",
+          "url": "https://open.spotify.com/artist/3Rkl3UpmEVgW3vEoISzJUT"
+        }
+      ],
+      "duration_ms": 172095,
+      "name": "Shook",
+      "url": "https://open.spotify.com/track/1yUuCRozEiOHZzoObFMKRw"
+    },
     {
       "added_at": "2026-11-13 05:00:17",
       "album": {
@@ -23,6 +55,38 @@
       "duration_ms": 203243,
       "name": "POS",
       "url": "https://open.spotify.com/track/4JZN0ox5209m96xs5Awbet"
+    },
+    {
+      "added_at": "2026-12-04 05:46:16",
+      "album": {
+        "name": "Worse Not Better",
+        "url": "https://open.spotify.com/album/2nlKF1A5HmgJMZTZ3q73na"
+      },
+      "artists": [
+        {
+          "name": "Beeson",
+          "url": "https://open.spotify.com/artist/2x2B1ZRBmx1TTzvPuKj0I8"
+        }
+      ],
+      "duration_ms": 188135,
+      "name": "Worse Not Better",
+      "url": "https://open.spotify.com/track/0UDI6eEnA1fB31FuxTC5T9"
+    },
+    {
+      "added_at": "2026-12-04 05:46:16",
+      "album": {
+        "name": "Fever",
+        "url": "https://open.spotify.com/album/2HjWXCHnrMap8EcMyqlpJj"
+      },
+      "artists": [
+        {
+          "name": "Melt",
+          "url": "https://open.spotify.com/artist/0G7KI9I5BApiXc5Sqpyil9"
+        }
+      ],
+      "duration_ms": 226309,
+      "name": "Fever",
+      "url": "https://open.spotify.com/track/00XziWtmrlqvC2i3U7iiW3"
     },
     {
       "added_at": "2026-11-13 05:00:17",
@@ -71,22 +135,6 @@
       "duration_ms": 183803,
       "name": "Stuck",
       "url": "https://open.spotify.com/track/0GfWxo8gFJKgQ96tBrq3qo"
-    },
-    {
-      "added_at": "2026-10-23 04:01:26",
-      "album": {
-        "name": "gay allegations ft. my girlfriend",
-        "url": "https://open.spotify.com/album/25Tz6DIP1gvJwmYoou46g3"
-      },
-      "artists": [
-        {
-          "name": "OK MICKEY",
-          "url": "https://open.spotify.com/artist/5wqzQ2vZdhoZRAnvT463PC"
-        }
-      ],
-      "duration_ms": 119999,
-      "name": "gay allegations ft. my girlfriend",
-      "url": "https://open.spotify.com/track/4NDpamy9vSpyRjVRf8D6ld"
     },
     {
       "added_at": "2026-11-24 19:32:43",
@@ -167,22 +215,6 @@
       "duration_ms": 193538,
       "name": "Hands On Me (from the Netflix Series \"Nobody Wants This\" Season 3)",
       "url": "https://open.spotify.com/track/3qzc3xyTxHCvsT55a7xPGw"
-    },
-    {
-      "added_at": "2026-11-06 05:01:53",
-      "album": {
-        "name": "Worth The Wait",
-        "url": "https://open.spotify.com/album/6DfbnghYgqoOJ4mx0Ib6M1"
-      },
-      "artists": [
-        {
-          "name": "SUM SUN",
-          "url": "https://open.spotify.com/artist/3Rkl3UpmEVgW3vEoISzJUT"
-        }
-      ],
-      "duration_ms": 134146,
-      "name": "Worth The Wait",
-      "url": "https://open.spotify.com/track/1g1lOyn9cocWqokdNBFEMM"
     },
     {
       "added_at": "2026-11-06 05:01:53",
@@ -787,130 +819,6 @@
       "duration_ms": 178334,
       "name": "WALLFLOWER",
       "url": "https://open.spotify.com/track/0IeBxP5BlIH2BDhQYVsRq3"
-    },
-    {
-      "added_at": "2026-08-21 04:00:21",
-      "album": {
-        "name": "Wet Cement",
-        "url": "https://open.spotify.com/album/15Ui4kmZ2qZSseuoAqfmgn"
-      },
-      "artists": [
-        {
-          "name": "The Aces",
-          "url": "https://open.spotify.com/artist/2AmfMGi3WZMxqFDHissIAe"
-        }
-      ],
-      "duration_ms": 167206,
-      "name": "Wet Cement",
-      "url": "https://open.spotify.com/track/4oCI3xehRbCppofgCyDjPD"
-    },
-    {
-      "added_at": "2026-08-28 04:25:47",
-      "album": {
-        "name": "Listen When Sad",
-        "url": "https://open.spotify.com/album/7DnLLXl3u6tEP5OacdKZO9"
-      },
-      "artists": [
-        {
-          "name": "Jonas Brothers",
-          "url": "https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD"
-        },
-        {
-          "name": "Nick Jonas",
-          "url": "https://open.spotify.com/artist/4Rxn7Im3LGfyRkY2FlHhWi"
-        },
-        {
-          "name": "Joe Jonas",
-          "url": "https://open.spotify.com/artist/7gbmX8SsfjEjxDMzBi1ZOL"
-        },
-        {
-          "name": "Kevin Jonas",
-          "url": "https://open.spotify.com/artist/11bdWrCwHE2gCdVARdASuu"
-        }
-      ],
-      "duration_ms": 228221,
-      "name": "Listen When Sad",
-      "url": "https://open.spotify.com/track/3mhqgCtsv3BkWXWHBKR3b0"
-    },
-    {
-      "added_at": "2026-08-22 01:37:58",
-      "album": {
-        "name": "Trust Issues",
-        "url": "https://open.spotify.com/album/5wCMKrwR9fDu0zlrxyxy3v"
-      },
-      "artists": [
-        {
-          "name": "Honey Revenge",
-          "url": "https://open.spotify.com/artist/1DHMgO3IIYSYPJ6CFyDYnK"
-        }
-      ],
-      "duration_ms": 170880,
-      "name": "Trust Issues",
-      "url": "https://open.spotify.com/track/3x1skiBubyZ3qVZkmfKm0S"
-    },
-    {
-      "added_at": "2026-08-21 16:59:21",
-      "album": {
-        "name": "i wanna be your girl",
-        "url": "https://open.spotify.com/album/5iydIH1mBG1llsm8dH4E3E"
-      },
-      "artists": [
-        {
-          "name": "Haiden Henderson",
-          "url": "https://open.spotify.com/artist/79xvSUqngetd6CbJ1bgb4p"
-        }
-      ],
-      "duration_ms": 147894,
-      "name": "i wanna be your girl",
-      "url": "https://open.spotify.com/track/1KATxDmHw5rFg1REMU8wDM"
-    },
-    {
-      "added_at": "2026-08-14 04:00:14",
-      "album": {
-        "name": "RODEO QUEEN",
-        "url": "https://open.spotify.com/album/7ChaWBtT0UoRv0okJFl8J1"
-      },
-      "artists": [
-        {
-          "name": "Nightly",
-          "url": "https://open.spotify.com/artist/3qDMrpZHtZEtVl5i1l7hP3"
-        }
-      ],
-      "duration_ms": 204030,
-      "name": "RODEO QUEEN",
-      "url": "https://open.spotify.com/track/2BBoXHM1H5ZYuZlYxJVxq9"
-    },
-    {
-      "added_at": "2026-08-14 04:00:14",
-      "album": {
-        "name": "hit and run",
-        "url": "https://open.spotify.com/album/7mpDkhXwbn2l7lZCu7rN7w"
-      },
-      "artists": [
-        {
-          "name": "Kevian Kraemer",
-          "url": "https://open.spotify.com/artist/4YuuDwJsOgciB2sYUvmo4a"
-        }
-      ],
-      "duration_ms": 177924,
-      "name": "hit and run",
-      "url": "https://open.spotify.com/track/3xlzKZ81ldMzbVIXIrnR4H"
-    },
-    {
-      "added_at": "2026-08-07 04:24:23",
-      "album": {
-        "name": "Who We Are",
-        "url": "https://open.spotify.com/album/6gIX1GpqaD5UMqrgmXqxXV"
-      },
-      "artists": [
-        {
-          "name": "thebandfriday",
-          "url": "https://open.spotify.com/artist/4GYuunIaiS9R8sPS6hzhFs"
-        }
-      ],
-      "duration_ms": 175200,
-      "name": "Who We Are",
-      "url": "https://open.spotify.com/track/1jKBuqvBVcKaJWZOLqWyVF"
     }
   ],
   "unique_name": "soda",

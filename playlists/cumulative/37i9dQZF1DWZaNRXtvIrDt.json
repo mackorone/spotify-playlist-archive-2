@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-12-10",
-  "description": "A new world of alternative electronic music. Cover: William Kiss",
+  "description": "A new world of alternative electronic music. Cover: Larry Latenight",
   "name": "Portal",
   "tracks": [
     {
@@ -663,6 +663,28 @@
     },
     {
       "album": {
+        "name": "Addicted",
+        "url": "https://open.spotify.com/album/5opZ5dcLlvWw4HL8rUlQnf"
+      },
+      "artists": [
+        {
+          "name": "Larry Latenight",
+          "url": "https://open.spotify.com/artist/23wFOj7b7mywwkpPOAUjZf"
+        },
+        {
+          "name": "CircoLoco Records",
+          "url": "https://open.spotify.com/artist/473Lb5bIpzUsXMsHKhZGDf"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218798,
+      "name": "Addicted",
+      "url": "https://open.spotify.com/track/2q4ihvgDdJp7TxS5cNipao"
+    },
+    {
+      "album": {
         "name": "adore u",
         "url": "https://open.spotify.com/album/7K3BWpksmH4L7BoqUdhZrL"
       },
@@ -1154,6 +1176,24 @@
       "duration_ms": 329443,
       "name": "All The Girls",
       "url": "https://open.spotify.com/track/4TFA9q63U0eq06lDBAaO6r"
+    },
+    {
+      "album": {
+        "name": "All The Lovers",
+        "url": "https://open.spotify.com/album/2kPj8GdjBxBC1ijs9dTHcQ"
+      },
+      "artists": [
+        {
+          "name": "Luke Alessi",
+          "url": "https://open.spotify.com/artist/3Foat3c8Ui3HkvZghZAzQp"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246229,
+      "name": "All The Lovers",
+      "url": "https://open.spotify.com/track/4X7LmWHI0QTgZVj2y9rLvN"
     },
     {
       "album": {
@@ -1764,7 +1804,7 @@
       ],
       "date_added": "2025-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 187411,
       "name": "Back 2 Back",
       "url": "https://open.spotify.com/track/13DIg33b655IuPHHdnlimm"
@@ -1834,7 +1874,7 @@
       ],
       "date_added": "2025-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 229107,
       "name": "Back to Basics (feat. Skepta) (Floating Points Remix)",
       "url": "https://open.spotify.com/track/7JvuiP16UTKCnieS9E2Bg3"
@@ -3728,7 +3768,7 @@
       ],
       "date_added": "2026-04-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 190080,
       "name": "C'est Toi",
       "url": "https://open.spotify.com/track/2Sr4AtddCOnpPcyJR1pKEW"
@@ -5114,6 +5154,24 @@
       "duration_ms": 133714,
       "name": "d(-_-)b dreaming of your latte art d(-_-)b",
       "url": "https://open.spotify.com/track/4rPBYZsRRv5s40nqrrffj3"
+    },
+    {
+      "album": {
+        "name": "Huge Tracks, Man ...",
+        "url": "https://open.spotify.com/album/0vYiIManGBFwiVZKa4h7Aa"
+      },
+      "artists": [
+        {
+          "name": "Huge Jackman",
+          "url": "https://open.spotify.com/artist/2LVF8LD8H41awURSVA527Z"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 329718,
+      "name": "D-D-D",
+      "url": "https://open.spotify.com/track/44af2l0BupTLENHzWyfIMy"
     },
     {
       "album": {
@@ -9180,7 +9238,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 274702,
       "name": "Hadron",
       "url": "https://open.spotify.com/track/7ohztHH0Mv5UOT5CIw2Bv5"
@@ -9362,7 +9420,7 @@
       ],
       "date_added": "2025-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 286285,
       "name": "HARDSTYLE 2",
       "url": "https://open.spotify.com/track/25E8dNd1xwaMRINstUPy1r"
@@ -10090,7 +10148,7 @@
       ],
       "date_added": "2026-08-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 396363,
       "name": "Human Voice",
       "url": "https://open.spotify.com/track/5Lh2zmWu8BecY2l9Upggm9"
@@ -10384,7 +10442,7 @@
       ],
       "date_added": "2025-03-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 190302,
       "name": "I Want You To Know",
       "url": "https://open.spotify.com/track/3lXC7mTOd15oE6nmrG0HLW"
@@ -11596,7 +11654,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 322285,
       "name": "La Verit\u00e0",
       "url": "https://open.spotify.com/track/2bDpDQzvShknCkH6GxhFx3"
@@ -11778,6 +11836,24 @@
       "duration_ms": 189403,
       "name": "left u",
       "url": "https://open.spotify.com/track/19yihq4raZGhYZlDEUI75a"
+    },
+    {
+      "album": {
+        "name": "Sticky",
+        "url": "https://open.spotify.com/album/1TX84IvKeDWyHlNyhQBJSr"
+      },
+      "artists": [
+        {
+          "name": "William Kiss",
+          "url": "https://open.spotify.com/artist/2AI2RMWWeOAhkMhrQgxyNx"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 314920,
+      "name": "Lemme Hear Ya!",
+      "url": "https://open.spotify.com/track/1T9RQxr7aonfqzeWPRUl5n"
     },
     {
       "album": {
@@ -12140,6 +12216,24 @@
       "duration_ms": 347324,
       "name": "Like This",
       "url": "https://open.spotify.com/track/2pyjLd7Eyzk9bOzjDvjMw7"
+    },
+    {
+      "album": {
+        "name": "Metro Music",
+        "url": "https://open.spotify.com/album/2k70au98M2HAMg9sGcC7NO"
+      },
+      "artists": [
+        {
+          "name": "Amal",
+          "url": "https://open.spotify.com/artist/1Ep2wFh7xhFG1qhAa5AyJ8"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 284458,
+      "name": "LIKE WATER",
+      "url": "https://open.spotify.com/track/4OBX7PoL9Oe7mNIT9ktbXs"
     },
     {
       "album": {
@@ -13019,6 +13113,24 @@
     },
     {
       "album": {
+        "name": "Incarnate",
+        "url": "https://open.spotify.com/album/2peSupjwizD9rJ3aBjWLAW"
+      },
+      "artists": [
+        {
+          "name": "Pugilist",
+          "url": "https://open.spotify.com/artist/5PXa57bB4y0vrQqeZX7A2S"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 364304,
+      "name": "Malice",
+      "url": "https://open.spotify.com/track/45tV6REXs2RXe4eidp76Gl"
+    },
+    {
+      "album": {
         "name": "Archangel",
         "url": "https://open.spotify.com/album/2EEBcfRDbyyZQDESqiT48d"
       },
@@ -13496,7 +13608,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 257473,
       "name": "Miniskrrrt",
       "url": "https://open.spotify.com/track/2nus1r7FfuRJ3upn95Jia3"
@@ -14297,6 +14409,28 @@
     },
     {
       "album": {
+        "name": "Ngayunya Kungkangku Wangkapayi",
+        "url": "https://open.spotify.com/album/5H0DYXIQJPy0FnUXR4vkwD"
+      },
+      "artists": [
+        {
+          "name": "Keanu Nelson",
+          "url": "https://open.spotify.com/artist/0TUcASMdcppH9mH0PzCpKG"
+        },
+        {
+          "name": "Mad Professor",
+          "url": "https://open.spotify.com/artist/3hbnUwHvxyFxeJ9veCzOE7"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223053,
+      "name": "Ngayunya Kungkangku Wangkapayi - Mad Professor Dub 2",
+      "url": "https://open.spotify.com/track/6QOR6y0auheWA5DNn9V8Tq"
+    },
+    {
+      "album": {
         "name": "Nice To See You",
         "url": "https://open.spotify.com/album/0kCB7D2VKmhnlAEdTo0ixc"
       },
@@ -14414,7 +14548,7 @@
       ],
       "date_added": "2026-08-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 233382,
       "name": "No More",
       "url": "https://open.spotify.com/track/56US40GllguPaCuhGcgeUj"
@@ -15633,6 +15767,24 @@
     },
     {
       "album": {
+        "name": "Vulcanica",
+        "url": "https://open.spotify.com/album/5EvXwB42YWVNKfj7Xo5R7E"
+      },
+      "artists": [
+        {
+          "name": "Anfisa Letyago",
+          "url": "https://open.spotify.com/artist/7icoOm5fKKPo49jVxoj1Cq"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 407837,
+      "name": "Pesci - Original Mix",
+      "url": "https://open.spotify.com/track/0xccQ1PxUq2LvsugfaytSw"
+    },
+    {
+      "album": {
         "name": "Phantom Fibre",
         "url": "https://open.spotify.com/album/6zM3Cniazo75HBwMqhq8G7"
       },
@@ -15982,6 +16134,24 @@
       "duration_ms": 218666,
       "name": "Plot Twist - Edit",
       "url": "https://open.spotify.com/track/0I48OElZW89XwA45tYtoYf"
+    },
+    {
+      "album": {
+        "name": "Pnch It",
+        "url": "https://open.spotify.com/album/30hNoTxjnadnndLuuKzGMR"
+      },
+      "artists": [
+        {
+          "name": "Manuel Darquart",
+          "url": "https://open.spotify.com/artist/0mumYdYeqKkr99t3iDEHGS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 339747,
+      "name": "Pnch It",
+      "url": "https://open.spotify.com/track/55p4u5ZUzpIDRuMqEfY7OX"
     },
     {
       "album": {
@@ -16366,7 +16536,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 527610,
       "name": "qu\u00e9 les pas\u00f3 a mis amigos? - Loidis Reconfiguration",
       "url": "https://open.spotify.com/track/74CHGhbouRpYXHMzCGUQ5t"
@@ -16388,6 +16558,36 @@
       "duration_ms": 413658,
       "name": "Radiant - Mixed",
       "url": "https://open.spotify.com/track/6ylG0n9HatmW8nNCHyt8Xj"
+    },
+    {
+      "album": {
+        "name": "Radio Nacional Remixes",
+        "url": "https://open.spotify.com/album/21619NXvqk13J1za1Xg1Hp"
+      },
+      "artists": [
+        {
+          "name": "Anish Kumar",
+          "url": "https://open.spotify.com/artist/4pSMnAlD8JVEW3eZDuaQH8"
+        },
+        {
+          "name": "DJ GTi",
+          "url": "https://open.spotify.com/artist/6mPCyDhyxqefBQbhKcm9Ms"
+        },
+        {
+          "name": "Sofia Kourtesis",
+          "url": "https://open.spotify.com/artist/7wXTWO45lqpUejDkike0Gf"
+        },
+        {
+          "name": "Harmon",
+          "url": "https://open.spotify.com/artist/4RJc9e8nwIVYzh0q9ejJDS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 354301,
+      "name": "Radio Nacional - Harmon Remix",
+      "url": "https://open.spotify.com/track/7rnmFdnrcNMd0t77NM6C96"
     },
     {
       "album": {
@@ -17456,6 +17656,24 @@
       "duration_ms": 178746,
       "name": "Scars",
       "url": "https://open.spotify.com/track/6cu2L8ghmlsDpRtyHCHAm4"
+    },
+    {
+      "album": {
+        "name": "Sea Thrift in Boscastle",
+        "url": "https://open.spotify.com/album/4pYJeF0dugmRIuu11WPiJB"
+      },
+      "artists": [
+        {
+          "name": "Jeigo",
+          "url": "https://open.spotify.com/artist/0kRZEV6XLNRXpxxY5pgQfa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230000,
+      "name": "Sea Thrift in Boscastle",
+      "url": "https://open.spotify.com/track/4yGPrzkQUfDC1KBA0SW9s6"
     },
     {
       "album": {
@@ -18876,7 +19094,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 355533,
       "name": "Sticky",
       "url": "https://open.spotify.com/track/2P6ghWEBLjN7B9x1AfEdNO"
@@ -19784,7 +20002,7 @@
       ],
       "date_added": "2024-11-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 232984,
       "name": "Talk To Me",
       "url": "https://open.spotify.com/track/6PpeV9uHMHbY2pYPvMwCDv"
@@ -20205,6 +20423,24 @@
     },
     {
       "album": {
+        "name": "The Blue Highway",
+        "url": "https://open.spotify.com/album/7FKGDOhuwZdAJKweSkehPT"
+      },
+      "artists": [
+        {
+          "name": "Palms Trax",
+          "url": "https://open.spotify.com/artist/52XSRQqTAfZ8ZrIqkQvQyA"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 350435,
+      "name": "The Blue Highway",
+      "url": "https://open.spotify.com/track/5fwT2YcWm37nr1x4DbKir2"
+    },
+    {
+      "album": {
         "name": "The City Never Felt So Good",
         "url": "https://open.spotify.com/album/6vZMJqI9s1DFf6tMCLPvKi"
       },
@@ -20355,6 +20591,36 @@
     },
     {
       "album": {
+        "name": "The Portal EP",
+        "url": "https://open.spotify.com/album/1I1YX0pkJIFLYUF5JcEmph"
+      },
+      "artists": [
+        {
+          "name": "Charlotte de Witte",
+          "url": "https://open.spotify.com/artist/1lJhME1ZpzsEa5M0wW6Mso"
+        },
+        {
+          "name": "Avalon",
+          "url": "https://open.spotify.com/artist/0SFwBkGokPRtTX212zO7xo"
+        },
+        {
+          "name": "GMS",
+          "url": "https://open.spotify.com/artist/1jLsr1sNO2WshuzmSibSIt"
+        },
+        {
+          "name": "Age of Acid",
+          "url": "https://open.spotify.com/artist/0YogsXKqBux48FK5lqYY9F"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 642253,
+      "name": "The Portal",
+      "url": "https://open.spotify.com/track/5jQJndGHgUi5HcbTi3gOjs"
+    },
+    {
+      "album": {
         "name": "The Right",
         "url": "https://open.spotify.com/album/4CyulwPn7kwxzAuVfKIGIE"
       },
@@ -20370,7 +20636,7 @@
       ],
       "date_added": "2025-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 234753,
       "name": "The Right",
       "url": "https://open.spotify.com/track/6Rs9a5wCEYHviyHVIMa0Eb"
@@ -21595,6 +21861,24 @@
     },
     {
       "album": {
+        "name": "Ordem Micelial",
+        "url": "https://open.spotify.com/album/25GEExl4xWZBmg14JCgLh1"
+      },
+      "artists": [
+        {
+          "name": "Ninos Du Brasil",
+          "url": "https://open.spotify.com/artist/2ALx5yXpSTe5aPEF2vLeGa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266786,
+      "name": "Vermelho e Branco",
+      "url": "https://open.spotify.com/track/3GMqif4ot4yzagMA4jiBFN"
+    },
+    {
+      "album": {
         "name": "Viagra",
         "url": "https://open.spotify.com/album/49JW9xFUTXqr58ZBnLjFZ1"
       },
@@ -21740,7 +22024,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 250299,
       "name": "volc5",
       "url": "https://open.spotify.com/track/1DfZAGuuHvsBTSQ85jKRiE"
@@ -21886,6 +22170,32 @@
       "duration_ms": 236885,
       "name": "Waiting - ft S\u00f8lv",
       "url": "https://open.spotify.com/track/1dUMQ5YyJfxd7wYzmtXb0o"
+    },
+    {
+      "album": {
+        "name": "Wake (Special Guest DJ Remix)",
+        "url": "https://open.spotify.com/album/5hkLVu2LEtd4uXBiEmJGnn"
+      },
+      "artists": [
+        {
+          "name": "Priori",
+          "url": "https://open.spotify.com/artist/76UMzIcqhjgf2Xr8gPdKO1"
+        },
+        {
+          "name": "james K",
+          "url": "https://open.spotify.com/artist/25BObiRSDCMwVrBGIVaLIf"
+        },
+        {
+          "name": "Special Guest DJ",
+          "url": "https://open.spotify.com/artist/4qbgLDIqPqGvyEznOUGWAD"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 366000,
+      "name": "Wake - Special Guest DJ Remix",
+      "url": "https://open.spotify.com/track/5PaAYHyVhKLdZHCAgZk5Xi"
     },
     {
       "album": {

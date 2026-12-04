@@ -4,7 +4,7 @@
 
 > Get revived with some of the best Deep House South Africa has to offer\. Cover: Lady Deep SA
 
-400 songs - 1 day 21 hr 19 min
+400 songs - 1 day 21 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -100,6 +100,7 @@
 | [Feeling & Attitude \(feat\. Vhuvii\) \- \(Original Mix\)](https://open.spotify.com/track/4KVfv0GzILJBI6BysxKewf) | [MacZito](https://open.spotify.com/artist/2thqWGNDvNBDTetSDqquhC), [Vhuvii](https://open.spotify.com/artist/3ruGhPtayzm5rLj9wGlMIn) | [MEMORIES](https://open.spotify.com/album/33hQ1jsLvMsr4M2onJr6eI) | 7:24 | 2025-05-01 | 2025-05-16 |
 | [Feeling Good](https://open.spotify.com/track/6NOZaJxa4w69hAvMUBmocD) | [Ntsakosoul](https://open.spotify.com/artist/5XEH0Z6myaNjuoCgkMQROb) | [Feeling Good](https://open.spotify.com/album/1vMfQbUN92sc09fSf9MQ8d) | 8:23 | 2025-02-27 | 2025-03-08 |
 | [Feeling.](https://open.spotify.com/track/0KIXHtySBkxDB3sNYIVjCj) | [Tebza De SouL](https://open.spotify.com/artist/32vL21CG5wHt2GTj0flFyG) | [Over Loved](https://open.spotify.com/album/2oHEj8GTLy3onemgwEWekf) | 6:14 | 2025-03-07 | 2025-03-18 |
+| [Fill My Life](https://open.spotify.com/track/6x0c0f31mGHyeHxNKDuTd1) | [Lady Deep SA](https://open.spotify.com/artist/6oEWSQ9TPuCEp8IvlWU8bm), [Solo Thato](https://open.spotify.com/artist/0XSVSgptGal1HdijoQl5H4) | [Umnombo](https://open.spotify.com/album/5Xv04cfqblScO5TTdqANXd) | 5:58 | 2026-12-03 |  |
 | [Find Me](https://open.spotify.com/track/4TJxdcNGff56v8qyBGk1A6) | [Garth Brown](https://open.spotify.com/artist/77Cs84lBhoUxp6OenSCJKR) | [Find Me](https://open.spotify.com/album/1wrANPOPMF0II7wBvPTcqj) | 5:30 | 2026-02-27 |  |
 | [Find Yourself](https://open.spotify.com/track/18fz5xmAjCAmvjyEdrIwfJ) | [!Sooks](https://open.spotify.com/artist/4JbbqXJHtza12SQPxlzuVI), [Ralf Gum](https://open.spotify.com/artist/2XE7Kskh4TLEcxIyNSoCwN), [Ayanda Jiya](https://open.spotify.com/artist/3fHajGrVzPPPfrsY6OJ3Nl) | [ALPHA](https://open.spotify.com/album/6PuFJ5jpPkZ7jPono8Vrwi) | 8:22 | 2026-11-13 |  |
 | [Flute Activation \- Original Mix](https://open.spotify.com/track/1NZPhhTvwYalEzospkigPU) | [Kek'star](https://open.spotify.com/artist/7lgauJ5ZMIIwrJwvUvrWC4) | [Artform](https://open.spotify.com/album/0rLy843gi8BhO75dqJvIq5) | 7:39 | 2022-09-14 | 2024-07-19 |
@@ -362,7 +363,6 @@
 | [Time \(DeeperClubmix\)](https://open.spotify.com/track/1BUNFzk2Epe8Mugx6YiDeI) | [Pando G](https://open.spotify.com/artist/4nbklwOZ5lnv1otsaaDJZg), [Rhyan Hendricks](https://open.spotify.com/artist/59xN4XuNYGFX4broQC7LDE) | [Time \(DeeperClubmix\)](https://open.spotify.com/album/2TDwEpz7hdaknSBhvkMdwo) | 8:00 | 2025-05-15 | 2025-05-23 |
 | [Time To Dance](https://open.spotify.com/track/29ycplqUCPpRNEevsdpEQ7) | [DJ Cleo](https://open.spotify.com/artist/25DGxfawvVBrqZNBzWQj9y) | [Time to Dance](https://open.spotify.com/album/0zP0o4TYEjt3vM9u3SNEXV) | 7:50 | 2023-12-08 | 2024-06-01 |
 | [To The World](https://open.spotify.com/track/6xR2ZU8JUPrSZIKspHYH7A) | [Brazo Wa Afrika](https://open.spotify.com/artist/6uGuuIkpLIWdUYVJit1dvP), [Chymamusique](https://open.spotify.com/artist/0nzV2U3TuoZhNqZFW564NI) | [To The World](https://open.spotify.com/album/4pQzAwYAdmIKo7xDoKQ35v) | 6:27 | 2022-09-14 | 2024-07-19 |
-| [Track 1](https://open.spotify.com/track/6x0c0f31mGHyeHxNKDuTd1) | [Lady Deep SA](https://open.spotify.com/artist/6oEWSQ9TPuCEp8IvlWU8bm) | [Umnombo](https://open.spotify.com/album/5Xv04cfqblScO5TTdqANXd) | 0:00 | 2026-12-03 |  |
 | [Traveling To Pluto](https://open.spotify.com/track/66u3aazALT5fmstO4btvlz) | [C\-Blak](https://open.spotify.com/artist/4ipkannhwnGj4uU4q5UUS5) | [Wish You Were Mine](https://open.spotify.com/album/00PJd2ro1zXNoYuMhlPxls) | 6:30 | 2025-02-27 | 2025-03-08 |
 | [Trend Setter](https://open.spotify.com/track/2ydLak6j30HnQZcHXVTKa2) | [Smagsoul \(SA\)](https://open.spotify.com/artist/4Px8sG6gOwEF8MIKgO5NQf), [Mega BT](https://open.spotify.com/artist/3MfzVTk6dH9KKe459heRZo), [KingTouch](https://open.spotify.com/artist/19mB8PdWAm23SETJac3rOG) | [Trend Setter](https://open.spotify.com/album/2R1SKY57U4lDHT8aH8D5W7) | 7:22 | 2025-05-01 | 2025-06-20 |
 | [Trick Me \- Extended](https://open.spotify.com/track/09oEsJQraqsAIPM1VsmPNH) | [beatsbyhand](https://open.spotify.com/artist/133w581YYo0NNLrK5pHAuZ), [Sio](https://open.spotify.com/artist/4jLhrV95ZIrW5KFIM5SCsv) | [Trick Me](https://open.spotify.com/album/4wBN9DMEXCGbfrS0cou5yl) | 6:36 | 2025-09-12 |  |

@@ -433,6 +433,24 @@
     },
     {
       "album": {
+        "name": "Terceiro C\u00e9u",
+        "url": "https://open.spotify.com/album/1JigGg92iRz3mBFXe3Weyb"
+      },
+      "artists": [
+        {
+          "name": "Damares",
+          "url": "https://open.spotify.com/artist/1jJo9A3hVYQztRTHaIFJka"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 299342,
+      "name": "Deus de Detalhes",
+      "url": "https://open.spotify.com/track/273KP9RaTIWzMAMbw6e8b6"
+    },
+    {
+      "album": {
         "name": "Mega Hits - Damares",
         "url": "https://open.spotify.com/album/4f79ee5SBaI30R1oyl6P9J"
       },

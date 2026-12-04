@@ -1149,6 +1149,24 @@
     },
     {
       "album": {
+        "name": "El Coste\u00f1o",
+        "url": "https://open.spotify.com/album/5sFMgyQD9C1XTlQD6gAyIS"
+      },
+      "artists": [
+        {
+          "name": "Piko Frank",
+          "url": "https://open.spotify.com/artist/3mI58DYVnkz2fYOtmogyOi"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186575,
+      "name": "El Coste\u00f1o",
+      "url": "https://open.spotify.com/track/6S0tL0SLrFAhupfnZZ5Q89"
+    },
+    {
+      "album": {
         "name": "Carnavalito",
         "url": "https://open.spotify.com/album/4fTZtP2wJgcdvLlyKFofoH"
       },

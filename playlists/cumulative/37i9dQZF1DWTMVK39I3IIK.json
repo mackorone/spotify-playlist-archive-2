@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "unge kniv \ud83d\udd2a @AstridMatthesen ",
+  "description": "unge kniv \ud83d\udd2a @Fri\u00f0a Saiya",
   "name": "ung kniv ",
   "tracks": [
     {
@@ -7969,6 +7969,28 @@
     },
     {
       "album": {
+        "name": "De N\u00e6ste fortolker Rasmus Seebach",
+        "url": "https://open.spotify.com/album/4JnIZWeCdQHhtEYBK1VfAi"
+      },
+      "artists": [
+        {
+          "name": "Fri\u00f0a Saiya",
+          "url": "https://open.spotify.com/artist/6IiXrasPoQjldn8FF3N7Mm"
+        },
+        {
+          "name": "De N\u00e6ste",
+          "url": "https://open.spotify.com/artist/3MV8IRGHykvPSECmpfxQ9f"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164000,
+      "name": "Tusind Farver (fra DRs \"De N\u00e6ste\")",
+      "url": "https://open.spotify.com/track/5niIIDJX6qf1pdIIfiZfrZ"
+    },
+    {
+      "album": {
         "name": "Tusind Tanker",
         "url": "https://open.spotify.com/album/2I9GACZraIN6yUEkjwo3rD"
       },
@@ -8124,7 +8146,7 @@
       ],
       "date_added": "2025-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 173442,
       "name": "Uendelighed",
       "url": "https://open.spotify.com/track/21O5X4CcPTXfeD5CYZJJ7Q"

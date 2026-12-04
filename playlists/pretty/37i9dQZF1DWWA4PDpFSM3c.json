@@ -1,12 +1,12 @@
 {
   "description": "Mellow down the mood with these Telugu tracks\nCover: Dear Comrade",
-  "num_followers": 114203,
+  "num_followers": 114218,
   "original_name": "Mellow Telugu",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAN44FHaIRlGhrwMlx6RY30/MR70A",
+  "snapshot_id": "AAAAAJloLtSdZcrFAkA4XupMGspDuQ2r",
   "tracks": [
     {
       "added_at": "2026-08-27 10:33:18",
@@ -909,6 +909,30 @@
       "url": "https://open.spotify.com/track/6kRdNhQkZHy2H9XIHdqxup"
     },
     {
+      "added_at": "2026-12-04 06:35:28",
+      "album": {
+        "name": "Aakasamlo Oka Tara",
+        "url": "https://open.spotify.com/album/56HtGtZ8s9A9AwEYqvYYyp"
+      },
+      "artists": [
+        {
+          "name": "G. V. Prakash",
+          "url": "https://open.spotify.com/artist/5VVN3xZw1i2qihfITZlvCZ"
+        },
+        {
+          "name": "Aavani Malhar",
+          "url": "https://open.spotify.com/artist/2UhFPsbFyTC38N0EAv7cRG"
+        },
+        {
+          "name": "Sreemani",
+          "url": "https://open.spotify.com/artist/4FMXVUiqvq8093FT0KBRza"
+        }
+      ],
+      "duration_ms": 122165,
+      "name": "Merise Merise",
+      "url": "https://open.spotify.com/track/4LapLt8CZwhevUBNyOHJWr"
+    },
+    {
       "added_at": "2026-08-27 10:33:18",
       "album": {
         "name": "Donga Donga (Original Motion Picture Soundtrack)",
@@ -1019,22 +1043,6 @@
     {
       "added_at": "2026-08-27 10:33:18",
       "album": {
-        "name": "Pelli Choopulu (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/28IIZL1NzZXe8XiUnAEkdN"
-      },
-      "artists": [
-        {
-          "name": "Amritavarshini KC",
-          "url": "https://open.spotify.com/artist/2PFEzYX50XbriutPxZa9QZ"
-        }
-      ],
-      "duration_ms": 291500,
-      "name": "Chinuku Taake..",
-      "url": "https://open.spotify.com/track/4ewe55AoVtNZQZMihVmp9u"
-    },
-    {
-      "added_at": "2026-08-27 10:33:18",
-      "album": {
         "name": "Premam",
         "url": "https://open.spotify.com/album/5qmlAvprLWH32VE6oi2Wpe"
       },
@@ -1051,18 +1059,18 @@
     {
       "added_at": "2026-08-27 10:33:18",
       "album": {
-        "name": "Mahanati",
-        "url": "https://open.spotify.com/album/0Inb1EOqKno7hCcv9q5tP1"
+        "name": "Pelli Choopulu (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/28IIZL1NzZXe8XiUnAEkdN"
       },
       "artists": [
         {
-          "name": "Charulatha Mani",
-          "url": "https://open.spotify.com/artist/5ttI5DDy5AJ8AQb35a9LKm"
+          "name": "Amritavarshini KC",
+          "url": "https://open.spotify.com/artist/2PFEzYX50XbriutPxZa9QZ"
         }
       ],
-      "duration_ms": 197589,
-      "name": "Sada Nannu",
-      "url": "https://open.spotify.com/track/2vhQo1YVhZVFTohJIlHg3v"
+      "duration_ms": 291500,
+      "name": "Chinuku Taake..",
+      "url": "https://open.spotify.com/track/4ewe55AoVtNZQZMihVmp9u"
     }
   ],
   "unique_name": "Mellow Telugu",

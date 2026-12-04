@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,050 likes - 103 songs - 6 hr 32 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,052 likes - 105 songs - 6 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -111,5 +111,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 101 | [Glücksgefühle](https://open.spotify.com/track/5dj9XChx45S4mgwSqpF9HE) | [Der Mika](https://open.spotify.com/artist/5RDMMbJKlOMHQPjvmbN9w0) | [Glücksgefühle](https://open.spotify.com/album/26zHpgEG1CGJ3lzZDJHOmz) | 3:01 |
 | 102 | [Dulce Coraza](https://open.spotify.com/track/17QTWbGxbesTLCjcfNRVhm) | [La Comanche](https://open.spotify.com/artist/3ZU45hZrcYZ3g5geokQQmg) | [Dulce Coraza](https://open.spotify.com/album/3rcS4BWrCdNmZMfTnmXUEp) | 4:02 |
 | 103 | [Non sono la tua bambola](https://open.spotify.com/track/3MigGr0K9NsWp9v9SBN3nQ) | [Klaudia DG](https://open.spotify.com/artist/0WyWixivFk2XT2nn8WTJRZ) | [Non sono la tua bambola](https://open.spotify.com/album/2MLgasDNDJyWMghnTaTwPk) | 2:43 |
+| 104 | [No Le Tengas Compasión](https://open.spotify.com/track/7n8vwSXp2Y0PYSnUBNnBQu) | [Misstura](https://open.spotify.com/artist/1dqRzvr8qs4hidvm2HSJak) | [No Le Tengas Compasión](https://open.spotify.com/album/163Q020SJwtNCqDUEgOlN4) | 3:02 |
+| 105 | [State of Leonida](https://open.spotify.com/track/3MhbG1sOeCERYbjBpias4L) | [Adriaan van Willigen](https://open.spotify.com/artist/5B8NKMTyx9Dbnt6LQbnni5) | [State of Leonida](https://open.spotify.com/album/1TAxeQmTI0R3Sy79gEfDbL) | 3:25 |
 
-Snapshot ID: `AAANhtB5gOuzHqBXhzSx6w4jjsw8iIKg`
+Snapshot ID: `AAANiPJ2ztxjWRgq3c2aWIg3Aweppnka`

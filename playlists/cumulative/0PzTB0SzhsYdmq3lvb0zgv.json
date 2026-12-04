@@ -5039,6 +5039,24 @@
     },
     {
       "album": {
+        "name": "In Another Life",
+        "url": "https://open.spotify.com/album/68H15GAwWDQzNhKLvehBzJ"
+      },
+      "artists": [
+        {
+          "name": "Jean Seizure",
+          "url": "https://open.spotify.com/artist/2XI2CpdL1MtHXIt0rxa7mS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182142,
+      "name": "In Another Life",
+      "url": "https://open.spotify.com/track/0IyWv0M8gadGquCDfoy2nM"
+    },
+    {
+      "album": {
         "name": "Talker",
         "url": "https://open.spotify.com/album/1CPOzsnaDG487fMP34wKW3"
       },

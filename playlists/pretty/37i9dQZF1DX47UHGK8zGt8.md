@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX47UHGK8zGt8.md) - [plain]
 
 > Aquelas pra começar o dia de alma leve
 
-[Spotify](https://open.spotify.com/user/spotify) - 622,641 likes - 100 songs - 5 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 622,667 likes - 100 songs - 5 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX47UHGK8zGt8.md) - [plain]
 | 99 | [Pra Ter Fim](https://open.spotify.com/track/5aOcYyEFQJzLxwIunTjGyA) | [Stefano](https://open.spotify.com/artist/2Bao7Lz3ywa0lvgpwRmAVT) | [Pra Ter Fim](https://open.spotify.com/album/4PzEiRBXgj2D5hSEW4ZaL5) | 3:24 |
 | 100 | [Quem dirá?](https://open.spotify.com/track/099mGrokbzQj9lr88cfFAE) | [Filipe Toca](https://open.spotify.com/artist/0jODqzGbGbc5yl0nfnGhVZ), [ÀVUÀ](https://open.spotify.com/artist/7EDkQ6to7SSWWJto0gbdik) | [Quem dirá?](https://open.spotify.com/album/1d3T6dE5JcdL8jSlMOwA6K) | 2:52 |
 
-Snapshot ID: `AAAAAA8qZHM2atSyXqjJsFmpbVKJ2nBo`
+Snapshot ID: `AAAAALgcTUEJ4qwpKZ9Dt7Ul6bsVVtQR`

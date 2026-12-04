@@ -4,7 +4,7 @@
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-472 songs - 1 day 3 hr 25 min
+475 songs - 1 day 3 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -161,6 +161,7 @@
 | [Figurants](https://open.spotify.com/track/3MQo5z8gR29SWanoe2wIzr) | [32 Ohm](https://open.spotify.com/artist/1vgzRUPEZ8l3fszpEET43S) | [Figurants](https://open.spotify.com/album/1pBaDaGqnlfF1aIGwvjJBA) | 3:08 | 2025-01-26 | 2026-06-12 |
 | [Filet désert](https://open.spotify.com/track/0lp0nf4uq1Fsl824l9QecT) | [Marcus Quirion](https://open.spotify.com/artist/2xIER8pmfQLhsrxXkzJ8jd) | [Filet désert](https://open.spotify.com/album/6CLjI4bdopoGSTnJVCtSfE) | 2:53 | 2025-01-25 | 2026-06-12 |
 | [Focus](https://open.spotify.com/track/5qjKnnMT6wIJzKTAUjJIq1) | [Ruleboy Jmc](https://open.spotify.com/artist/1rQGnAPeE4CSAJxErTjUwG), [Melodic Jigger](https://open.spotify.com/artist/2gw7NBdQapezgmKhgKahuw), [King Doublestar](https://open.spotify.com/artist/3d4w0k8GdUeyLJwkCinhWv) | [Focus](https://open.spotify.com/album/3ijdS47DZZ19QNwOpBxuIb) | 2:02 | 2026-11-17 |  |
+| [For the Ghetto](https://open.spotify.com/track/3uzrJMF4xWaYnNrwLC6VIy) | [Kee Flow](https://open.spotify.com/artist/1usrlVCuKvvSE0cNdGFhPA) | [For the Ghetto](https://open.spotify.com/album/3IAkBaRGq2TSVtein0ag6O) | 2:38 | 2026-12-04 |  |
 | [Forever On](https://open.spotify.com/track/5OVNRc3X5SiSkeE78aFrrV) | [Martin Zeidner](https://open.spotify.com/artist/4kS92sKZXEchAsMWeD30Nx), [BELAURA](https://open.spotify.com/artist/1ddTb0R7qgr6Z7tN1qsOvS) | [Forever On](https://open.spotify.com/album/409y1SPVAEU8KKBdKDIled) | 3:23 | 2026-11-18 |  |
 | [Fortnight \(feat\. Post Malone\)](https://open.spotify.com/track/2OzhQlSqBEmt7hmkYxfT6m) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02), [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60) | [THE TORTURED POETS DEPARTMENT](https://open.spotify.com/album/1Mo4aZ8pdj6L1jx8zSwJnt) | 3:48 | 2025-01-24 | 2026-06-12 |
 | [Fortuna](https://open.spotify.com/track/5FvUg3e3O0Bzw3p1toKinS) | [Xiara 2X](https://open.spotify.com/artist/6oSjy7I9qIzShcBE4I4xG7) | [Fortuna](https://open.spotify.com/album/3DLEVXuo9rPQ9K4ftA2RxR) | 2:36 | 2025-01-26 | 2026-06-12 |
@@ -364,6 +365,7 @@
 | [Sandra](https://open.spotify.com/track/0tIxpOPNHe1CF3HenT6xEd) | [La Condesa Music](https://open.spotify.com/artist/2UY6efxQBqVHUk3te3Gv1p) | [Brindemos](https://open.spotify.com/album/1zGtMUE5QcI38k7MR5gJvi) | 2:54 | 2025-03-27 | 2026-04-06 |
 | [SASHA](https://open.spotify.com/track/75NbzBH1OMDVJN9q1HWUZ5) | [Nevenka Siberia](https://open.spotify.com/artist/0HWsF7Qh4xm5F3xBjnn97P) | [FROM THE COAST OF YESTERDAY](https://open.spotify.com/album/3wltYf0WxR196MFAykpUZS) | 4:01 | 2025-03-21 | 2026-04-06 |
 | [SE FUE MI AMOR](https://open.spotify.com/track/4htuCOADb3fTXCIpDQYiUx) | [Afd](https://open.spotify.com/artist/790m3H8XONRYeX6S5iMDgu), [Jay C Urban](https://open.spotify.com/artist/3wzTBym3y8SfzBQYYznqYU), [Kevin Henao](https://open.spotify.com/artist/3vIKhkRqD3rtGOwDqWdo4D) | [SE FUE MI AMOR](https://open.spotify.com/album/3jqrqfoGYu3fP7PCtx9ZjT) | 3:35 | 2025-04-14 | 2026-04-06 |
+| [Senorita](https://open.spotify.com/track/1TkShO53icYZzcLqjda7rs) | [Mohit Arora](https://open.spotify.com/artist/4pbNuyFgaMfsrHtrSn3jVY) | [Passionately](https://open.spotify.com/album/4lCtAnIbkCYDY57BgQOEQJ) | 3:19 | 2026-12-04 |  |
 | [SER UM](https://open.spotify.com/track/195ZE1zgSibqjD8q7kjFMs) | [AKYZA](https://open.spotify.com/artist/1hSzfFKmnqs0ng0VU16lGM) | [SER UM](https://open.spotify.com/album/25mjVgjwujbx0Owk5hl3lr) | 2:37 | 2025-04-01 | 2026-04-06 |
 | [Seraph](https://open.spotify.com/track/6KeFhnzyB58wSdStYWyk51) | [23inchwings](https://open.spotify.com/artist/0EcjtkMcH84LyXBlkNIRa5) | [Seraph](https://open.spotify.com/album/0XNhrqhmIbReAnEA4OfuZr) | 3:15 | 2025-01-26 | 2026-06-12 |
 | [Sex Buddies](https://open.spotify.com/track/0EXUQU9XPEpLkcOWuj9ixq) | [SUS](https://open.spotify.com/artist/53ouCiAkhaZin8Jygfikbr) | [Sex Buddies](https://open.spotify.com/album/0gNW6tsgwtOJ5bbqprY9HI) | 3:51 | 2025-01-26 | 2026-06-12 |
@@ -473,6 +475,7 @@
 | [Wor$e Ca$e \(Highs and Lows\)](https://open.spotify.com/track/5tbGR6UYNpcxbv1703Xxwm) | [Headkrack](https://open.spotify.com/artist/0IB0hCCHwwj5vbLcYk8WbQ), [LOREN RICHÉ](https://open.spotify.com/artist/6Jcd6z5c1Bz7EyVq9fq2MV) | [MiKroDose+](https://open.spotify.com/album/6BuSbrj6rEinuMEgc11WDE) | 2:42 | 2026-11-19 |  |
 | [Written In The Starlight](https://open.spotify.com/track/3Ep7iNTQbnnCmkytwzDl2h) | [ELYRIA](https://open.spotify.com/artist/2i2B40TahkDpJYM4J7PHHb) | [Written In The Starlight](https://open.spotify.com/album/25rivZ9oVq31HBRNNLzraS) | 4:38 | 2026-05-06 | 2026-06-12 |
 | [Ya me conocen todos los gatos](https://open.spotify.com/track/2fbe1PmUkOpT4LJPXsOduX) | [El Trastero](https://open.spotify.com/artist/3Uny2BsFQbuW1o5mZPQbCx) | [Un poquito de Rock](https://open.spotify.com/album/1zIinmF7ye2fCTGs3l33Fo) | 3:00 | 2025-03-18 | 2026-04-06 |
+| [YAAD \- 2026 Instrumental](https://open.spotify.com/track/0ARPBMJ0ZX2XXLAbpNDmvO) | [kigs](https://open.spotify.com/artist/3H69rFwaY1UHkLBee3F0m6) | [YAAD \(Instrumentals\)](https://open.spotify.com/album/182rfpbjV7NSRXGOOsC0LG) | 2:34 | 2026-12-04 |  |
 | [Yo quiero ser rico](https://open.spotify.com/track/30PpjvLUzJHpovp9Na4Z5H) | [draco boss](https://open.spotify.com/artist/08GHLzYQVYYf0ayA4u3cGp) | [Yo quiero ser rico](https://open.spotify.com/album/3IG1jsGSSYanpypTwngNod) | 3:07 | 2026-11-19 |  |
 | [You!](https://open.spotify.com/track/4oML8lorhFW4cyuB0Pn5Fo) | [Fjellmann](https://open.spotify.com/artist/3Frdld5Xv6S0vIsZ5hCMiC) | [You!](https://open.spotify.com/album/6UBY7W6TyE7kiZX2skaLWQ) | 3:48 | 2026-11-29 |  |
 | [You're Better Than Yesterday](https://open.spotify.com/track/5q3P9CaSNIYaPJOGWGJjne) | [The Last Nation](https://open.spotify.com/artist/2VfivUm19U6rmx8GwzUFtD) | [You're Better Than Yesterday](https://open.spotify.com/album/04ETpY7jVyjCm2jQrPSOQ6) | 3:18 | 2025-01-28 | 2026-06-12 |

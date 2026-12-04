@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7LKmJoYL4Nn.md) - [plain]
 
 > Songs from “ENSEMBLE STARS!!” © 2014\-2019 Happy Elements K.K
 
-[Spotify](https://open.spotify.com/user/spotify) - 63,520 likes - 75 songs - 4 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 63,526 likes - 75 songs - 4 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -80,8 +80,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7LKmJoYL4Nn.md) - [plain]
 | 70 | [UNFADING](https://open.spotify.com/track/0bcTIX7FtcAuzMSdq7cQcG) | [Jin & Akiomi](https://open.spotify.com/artist/3ZF3KhNQq8uXuQul8EJVC6), [あんさんぶるスターズ！！](https://open.spotify.com/artist/1mWiumgVzg1qWJKIU42Evx) | [Jin & Akiomi「UNFADING」あんさんぶるスターズ！！ ESアイドルソング Extra](https://open.spotify.com/album/2NfTUmx82sIijUlM05pe9V) | 3:42 |
 | 71 | [Love∞Scramble「両片思いの交差点で、君にまた逢いたくて」あんさんぶるスターズ！！ ESアイドルソング Extra \- Instrumental](https://open.spotify.com/track/2peA1KdBw3pmDqrnXwfI3n) | [Love∞Scramble](https://open.spotify.com/artist/530vyrjeFLJU163awYCLU7), [あんさんぶるスターズ！！](https://open.spotify.com/artist/1mWiumgVzg1qWJKIU42Evx) | [Love∞Scramble「両片思いの交差点で、君にまた逢いたくて」あんさんぶるスターズ！！ ESアイドルソング Extra \(Instrumental\)](https://open.spotify.com/album/6HCQeCSQSz8tkubFWK5VQt) | 4:45 |
 | 72 | [Noir Neige](https://open.spotify.com/track/1vbPlABBS2aegeAEI5X68e) | [La Mort/朔間 零\(CV.増田 俊樹\)、朔間 凛月\(CV.山下 大輝\)、桜河 こはく\(CV.海渡 翼\)、乱 凪砂\(CV.諏訪部 順一\)、礼瀬 マヨイ\(CV.重松 千晴\)](https://open.spotify.com/artist/5xqD2ghxWZj83s7a5o74UF) | [あんさんぶるスターズ！！ シャッフルユニットソング コレクション \(vol.02\)](https://open.spotify.com/album/4nBfk9YeeWQpCBJl83GU2k) | 3:07 |
-| 73 | [迷宮電子回廊](https://open.spotify.com/track/7D064QKFIyKUiL0cENcbmo) | [Valkyrie/斎宮 宗\(CV.高橋広樹\)、影片みか\(CV.大須賀 純\)](https://open.spotify.com/artist/0ji9EuoClUyb8331TfkBCA) | [あんさんぶるスターズ！！アルバムシリーズ 『TRIP』 Valkyrie](https://open.spotify.com/album/3mb1ZiGpzS3snBjMKjFNgF) | 4:42 |
-| 74 | [Bloody Moon Vampire](https://open.spotify.com/track/3ZFGKbJOhkT07Mfm2Zpv8e) | [朔間零\(CV.増田俊樹\)](https://open.spotify.com/artist/3SlO73GGvq5EZVngxosiYS) | [あんさんぶるスターズ！ アルバムシリーズ UNDEAD](https://open.spotify.com/album/43lqUwR27wqSsy84ZFoySR) | 4:13 |
-| 75 | [聖少年遊戯](https://open.spotify.com/track/4iiMii9sMiAJSqxCeU4NsY) | [Valkyrie/斎宮 宗\(CV.高橋広樹\)、影片みか\(CV.大須賀 純\)、仁兎なずな\(CV.米内佑希\)](https://open.spotify.com/artist/4HzGqYlLXDoEFKbsQWEoPR) | [あんさんぶるスターズ！アルバムシリーズ Valkyrie](https://open.spotify.com/album/12klK02DpZrlngD2fG9Joa) | 4:08 |
+| 73 | [聖少年遊戯](https://open.spotify.com/track/4iiMii9sMiAJSqxCeU4NsY) | [Valkyrie/斎宮 宗\(CV.高橋広樹\)、影片みか\(CV.大須賀 純\)、仁兎なずな\(CV.米内佑希\)](https://open.spotify.com/artist/4HzGqYlLXDoEFKbsQWEoPR) | [あんさんぶるスターズ！アルバムシリーズ Valkyrie](https://open.spotify.com/album/12klK02DpZrlngD2fG9Joa) | 4:08 |
+| 74 | [迷宮電子回廊](https://open.spotify.com/track/7D064QKFIyKUiL0cENcbmo) | [Valkyrie/斎宮 宗\(CV.高橋広樹\)、影片みか\(CV.大須賀 純\)](https://open.spotify.com/artist/0ji9EuoClUyb8331TfkBCA) | [あんさんぶるスターズ！！アルバムシリーズ 『TRIP』 Valkyrie](https://open.spotify.com/album/3mb1ZiGpzS3snBjMKjFNgF) | 4:42 |
+| 75 | [Bloody Moon Vampire](https://open.spotify.com/track/3ZFGKbJOhkT07Mfm2Zpv8e) | [朔間零\(CV.増田俊樹\)](https://open.spotify.com/artist/3SlO73GGvq5EZVngxosiYS) | [あんさんぶるスターズ！ アルバムシリーズ UNDEAD](https://open.spotify.com/album/43lqUwR27wqSsy84ZFoySR) | 4:13 |
 
 Snapshot ID: `AAAAADivOriupfLVGeLpRqB4pMi9+DEu`

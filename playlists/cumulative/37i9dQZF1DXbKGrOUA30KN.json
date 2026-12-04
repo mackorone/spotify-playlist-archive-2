@@ -5729,6 +5729,24 @@
     },
     {
       "album": {
+        "name": "3 Balladen",
+        "url": "https://open.spotify.com/album/4NNRQVpyym3aLOXANWCgrz"
+      },
+      "artists": [
+        {
+          "name": "IUMA",
+          "url": "https://open.spotify.com/artist/3sQkqWv3GPcfimQ2bobl2a"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164000,
+      "name": "Gottverdammtes Dorf",
+      "url": "https://open.spotify.com/track/7avjaM23RbxtNTxhRQtBzw"
+    },
+    {
+      "album": {
         "name": "GPS",
         "url": "https://open.spotify.com/album/0B9SPMHI4EuenFj2U6ZDA9"
       },
@@ -12501,6 +12519,24 @@
     },
     {
       "album": {
+        "name": "NEMESIS",
+        "url": "https://open.spotify.com/album/5OpC16IY0fMFtMwag2b961"
+      },
+      "artists": [
+        {
+          "name": "ENNI",
+          "url": "https://open.spotify.com/artist/1xfDtBGP0PhXYiFJXbfudW"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125941,
+      "name": "PORZELLAN",
+      "url": "https://open.spotify.com/track/4IWVDlGPZAMeeG3Qi9OUiw"
+    },
+    {
+      "album": {
         "name": "Porzellan",
         "url": "https://open.spotify.com/album/7gvPJDMYou0XnDGcOmqqO9"
       },
@@ -14301,42 +14337,6 @@
     },
     {
       "album": {
-        "name": "3 Balladen",
-        "url": "https://open.spotify.com/album/4NNRQVpyym3aLOXANWCgrz"
-      },
-      "artists": [
-        {
-          "name": "IUMA",
-          "url": "https://open.spotify.com/artist/3sQkqWv3GPcfimQ2bobl2a"
-        }
-      ],
-      "date_added": "2026-12-03",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 3",
-      "url": "https://open.spotify.com/track/7avjaM23RbxtNTxhRQtBzw"
-    },
-    {
-      "album": {
-        "name": "NEMESIS",
-        "url": "https://open.spotify.com/album/5OpC16IY0fMFtMwag2b961"
-      },
-      "artists": [
-        {
-          "name": "ENNI",
-          "url": "https://open.spotify.com/artist/1xfDtBGP0PhXYiFJXbfudW"
-        }
-      ],
-      "date_added": "2026-12-03",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 5",
-      "url": "https://open.spotify.com/track/4IWVDlGPZAMeeG3Qi9OUiw"
-    },
-    {
-      "album": {
         "name": "Traumfrau",
         "url": "https://open.spotify.com/album/4eDGUfOsDno1JYQ7lOzoj9"
       },
@@ -15455,7 +15455,7 @@
     },
     {
       "album": {
-        "name": "Was ich je gesucht habe",
+        "name": "Was ich je gesucht hab",
         "url": "https://open.spotify.com/album/2f3APhGV380rOtrQWRd2dp"
       },
       "artists": [
@@ -15468,7 +15468,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 152483,
-      "name": "Was ich je gesucht habe",
+      "name": "Was ich je gesucht hab",
       "url": "https://open.spotify.com/track/47YBBcql5qbYdhlDsCyKRs"
     },
     {

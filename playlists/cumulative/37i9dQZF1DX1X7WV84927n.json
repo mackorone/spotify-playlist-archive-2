@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "For full-volume lovers. Cover: P.O.D.",
+  "description": "For full-volume lovers. Cover: Breaking Benjamin",
   "name": "Hard Rock",
   "tracks": [
     {
@@ -3505,6 +3505,24 @@
     },
     {
       "album": {
+        "name": "Black Daffodils",
+        "url": "https://open.spotify.com/album/1TbbTJt9ozSeA4B2ePSwXy"
+      },
+      "artists": [
+        {
+          "name": "The Distillers",
+          "url": "https://open.spotify.com/artist/7MlyHuGRHi31yYlrttDqgT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 280278,
+      "name": "Black Daffodils",
+      "url": "https://open.spotify.com/track/6SAu05v3TW5Hbnv9lnxC6N"
+    },
+    {
+      "album": {
         "name": "Black Heart",
         "url": "https://open.spotify.com/album/08HRdajbOfZQfoVsDmy9vj"
       },
@@ -4283,6 +4301,28 @@
     },
     {
       "album": {
+        "name": "Bounce",
+        "url": "https://open.spotify.com/album/6jBwRTwCnTOYZwae4a5Mi4"
+      },
+      "artists": [
+        {
+          "name": "Ando San",
+          "url": "https://open.spotify.com/artist/77mOlU6tzevO0WDM8zywhH"
+        },
+        {
+          "name": "Fred Durst",
+          "url": "https://open.spotify.com/artist/6xs3t4VrfszbO3YJg2wLPa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228000,
+      "name": "Bounce",
+      "url": "https://open.spotify.com/track/3CB7llj7xCZVsYugsBNrba"
+    },
+    {
+      "album": {
         "name": "Boys Who Play with Matches",
         "url": "https://open.spotify.com/album/4GTaMEALviawsNQJKRqIBP"
       },
@@ -4652,7 +4692,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 238634,
       "name": "Burial",
       "url": "https://open.spotify.com/track/0srXVRA9eR7Md4iIbWQkrB"
@@ -5154,7 +5194,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 218588,
       "name": "Casting Stones",
       "url": "https://open.spotify.com/track/0TdLswA4ceFkyrUkNlidY1"
@@ -5274,6 +5314,24 @@
       "duration_ms": 207895,
       "name": "Certainty",
       "url": "https://open.spotify.com/track/6tD1edAh8hdf5rwtuk6160"
+    },
+    {
+      "album": {
+        "name": "Chains",
+        "url": "https://open.spotify.com/album/7FdXeueXsu47NaZknnsejM"
+      },
+      "artists": [
+        {
+          "name": "Calva Louise",
+          "url": "https://open.spotify.com/artist/02nZLQtQ4vL5iHyp6atBrh"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205631,
+      "name": "Chains",
+      "url": "https://open.spotify.com/track/1qFi06ZrPaxGQm5NIqEIh7"
     },
     {
       "album": {
@@ -9259,6 +9317,24 @@
     },
     {
       "album": {
+        "name": "r e v e l a t 1 0 n s",
+        "url": "https://open.spotify.com/album/2NoOSCLUMXeodNjFM2Ilnu"
+      },
+      "artists": [
+        {
+          "name": "STARSET",
+          "url": "https://open.spotify.com/artist/0kD8IT1CzF7js2XKM9lLLa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205818,
+      "name": "e n 1 g m a",
+      "url": "https://open.spotify.com/track/7vE9jTLb2BX4YNtYil5dph"
+    },
+    {
+      "album": {
         "name": "E.V.I.L.",
         "url": "https://open.spotify.com/album/2axYCY96RLFOZS7v2zOzHz"
       },
@@ -12676,7 +12752,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 283280,
       "name": "Glad You Came",
       "url": "https://open.spotify.com/track/0LJ5OaAjSs15LvRZaL9v7J"
@@ -14728,7 +14804,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 220173,
       "name": "HITS LIKE HOME",
       "url": "https://open.spotify.com/track/3MP2SIAGU40iIBOD0I6jVG"
@@ -14840,6 +14916,24 @@
       "duration_ms": 176066,
       "name": "Hollow",
       "url": "https://open.spotify.com/track/29zuhsQWT2Ik7sPC2K1gPM"
+    },
+    {
+      "album": {
+        "name": "Hollywood",
+        "url": "https://open.spotify.com/album/4bkQz479CQTSXvgcVhkVD2"
+      },
+      "artists": [
+        {
+          "name": "Ayron Jones",
+          "url": "https://open.spotify.com/artist/1iEaqWaYpKo9x0OrEq7Q7z"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233573,
+      "name": "Hollywood",
+      "url": "https://open.spotify.com/track/3VstUirmGrQ4vQVjiNu7T1"
     },
     {
       "album": {
@@ -17950,7 +18044,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 191543,
       "name": "La Promesa",
       "url": "https://open.spotify.com/track/5anCJxgVfQLzlHJ53tXOXm"
@@ -20589,6 +20683,24 @@
     },
     {
       "album": {
+        "name": "Medicine",
+        "url": "https://open.spotify.com/album/5e9QQL0ruUA24MaVHUoXFt"
+      },
+      "artists": [
+        {
+          "name": "OUT IN FRONT",
+          "url": "https://open.spotify.com/artist/7s6QINQAMIPJtlAK4lrKdx"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232500,
+      "name": "Medicine",
+      "url": "https://open.spotify.com/track/3r8aVZkRiUrAwXK3aGsqy1"
+    },
+    {
+      "album": {
         "name": "MEDZ",
         "url": "https://open.spotify.com/album/6Xwq41gv27p5DPAqnoZmxQ"
       },
@@ -22054,7 +22166,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 220413,
       "name": "NEON (feat. Maz Univerze)",
       "url": "https://open.spotify.com/track/6UezUtp6jxSrkMLKPMU3WL"
@@ -25110,6 +25222,24 @@
       "duration_ms": 185346,
       "name": "Pretend",
       "url": "https://open.spotify.com/track/3pTCy3GDllLC0wHXtMSVZh"
+    },
+    {
+      "album": {
+        "name": "Pretending Today",
+        "url": "https://open.spotify.com/album/3L0vYa1gP1bdqxrfiDIcbn"
+      },
+      "artists": [
+        {
+          "name": "Starcrawler",
+          "url": "https://open.spotify.com/artist/0ZhtrY2Lt1s9klwm03lu8i"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173758,
+      "name": "Pretending Today",
+      "url": "https://open.spotify.com/track/3wBsEBO6WtjAcdaYHl6UQz"
     },
     {
       "album": {
@@ -28434,7 +28564,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 150093,
       "name": "Shedding Season (feat. Courtney LaPlante)",
       "url": "https://open.spotify.com/track/2RO6D7molMZBEdGrnhCK0J"
@@ -29766,7 +29896,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 221815,
       "name": "start again",
       "url": "https://open.spotify.com/track/5p4EUAL1iIj2KXAv8WD6SW"
@@ -32302,7 +32432,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 317000,
       "name": "The Myth",
       "url": "https://open.spotify.com/track/3K8XMRAhQnl4VWsaYpNwDu"
@@ -32943,6 +33073,24 @@
     },
     {
       "album": {
+        "name": "Violent Nature (Deluxe)",
+        "url": "https://open.spotify.com/album/1pbiGHDY8rU95tOYAhxK2I"
+      },
+      "artists": [
+        {
+          "name": "I Prevail",
+          "url": "https://open.spotify.com/artist/3Uobr6LgQpBbk6k4QGAb3V"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152154,
+      "name": "Them Bones",
+      "url": "https://open.spotify.com/track/2xK7PVTc2uM5HspE4DL2MQ"
+    },
+    {
+      "album": {
         "name": "The Therapy Sessions",
         "url": "https://open.spotify.com/album/4Ree7F8kKBluzkGcKcFo0P"
       },
@@ -33403,6 +33551,24 @@
     },
     {
       "album": {
+        "name": "Through The White",
+        "url": "https://open.spotify.com/album/5ZvEeopm9Hq3tR4GhL5Wnv"
+      },
+      "artists": [
+        {
+          "name": "Breaking Benjamin",
+          "url": "https://open.spotify.com/artist/5BtHciL0e0zOP7prIHn3pP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168169,
+      "name": "Through The White",
+      "url": "https://open.spotify.com/track/5EKuG9mCDOetoJMeARUI4u"
+    },
+    {
+      "album": {
         "name": "Through You",
         "url": "https://open.spotify.com/album/1BUwYGduoLVMaTuzODyUj5"
       },
@@ -33440,6 +33606,24 @@
       "duration_ms": 236267,
       "name": "Tidal Waves",
       "url": "https://open.spotify.com/track/2r1cTtP3G475umVwDsesri"
+    },
+    {
+      "album": {
+        "name": "Till Midnight",
+        "url": "https://open.spotify.com/album/0g5AaF8HTFaCNKPPs93IuM"
+      },
+      "artists": [
+        {
+          "name": "Rain City Drive",
+          "url": "https://open.spotify.com/artist/4rMxZovfLSDjEL9eI2pKo7"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230132,
+      "name": "Till Midnight",
+      "url": "https://open.spotify.com/track/1xj0fuiN7a0A2TW9bHKk20"
     },
     {
       "album": {
@@ -36498,7 +36682,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 218709,
       "name": "What's He Got",
       "url": "https://open.spotify.com/track/1gqGyVX22EucEfNHmqJ4zj"

@@ -114,7 +114,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 128413,
       "name": "3AM",
       "url": "https://open.spotify.com/track/1QIDtnhMQ7DTP4fRBkM7kk"
@@ -4220,7 +4220,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 280000,
       "name": "BLUE SNOWFLAKE",
       "url": "https://open.spotify.com/track/3xpQUaS5brtdLQIJLnQRZi"
@@ -16077,6 +16077,28 @@
     },
     {
       "album": {
+        "name": "High Hopes",
+        "url": "https://open.spotify.com/album/15xPlCbB8U5zbBwkNoBy3B"
+      },
+      "artists": [
+        {
+          "name": "Her Eyes And\u2026",
+          "url": "https://open.spotify.com/artist/0IBJzF51lVn0n8cve8EPiX"
+        },
+        {
+          "name": "Francis Skyes",
+          "url": "https://open.spotify.com/artist/0eDNDJ6p75kQRD2dYx6qL5"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148000,
+      "name": "High Hopes",
+      "url": "https://open.spotify.com/track/3giSxIB7YfeZgQzDcCKj3O"
+    },
+    {
+      "album": {
         "name": "High Tides",
         "url": "https://open.spotify.com/album/01smmyphLTfr5gFzaichmJ"
       },
@@ -17994,7 +18016,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 147533,
       "name": "I Need A Miracle",
       "url": "https://open.spotify.com/track/2KebkRZM0Hg6UOCT9cWPur"
@@ -18612,6 +18634,24 @@
       "duration_ms": 136552,
       "name": "If this is love",
       "url": "https://open.spotify.com/track/1j8kHpHosKJJ2YeqLnyQ05"
+    },
+    {
+      "album": {
+        "name": "If You Believe",
+        "url": "https://open.spotify.com/album/6iSooyiv6as56yBziPOQ5N"
+      },
+      "artists": [
+        {
+          "name": "Addal",
+          "url": "https://open.spotify.com/artist/4KvEeVTVVyMlEhr5ovZBOT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132336,
+      "name": "If You Believe",
+      "url": "https://open.spotify.com/track/1HVIyKnxpxdtKCByBE0mAd"
     },
     {
       "album": {
@@ -19934,6 +19974,24 @@
     {
       "album": {
         "name": "Just Let Go",
+        "url": "https://open.spotify.com/album/3DGGbGH26AkyKBJS6ZTIrK"
+      },
+      "artists": [
+        {
+          "name": "SITHEA",
+          "url": "https://open.spotify.com/artist/3GfjLgEICYvQCBdjVmZZdu"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128200,
+      "name": "Just Let Go",
+      "url": "https://open.spotify.com/track/7EO8mdj2Sj0JJhvYRrGazM"
+    },
+    {
+      "album": {
+        "name": "Just Let Go",
         "url": "https://open.spotify.com/album/4bchuimjnR9IeoeNZMAQoq"
       },
       "artists": [
@@ -20774,7 +20832,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 224493,
       "name": "Leaving",
       "url": "https://open.spotify.com/track/2iCwHoubG0BKUJIyWJKM9R"
@@ -21350,6 +21408,24 @@
       "duration_ms": 128225,
       "name": "Lifetime",
       "url": "https://open.spotify.com/track/0kQ4IoRD7iLZ7ykm9SFgsb"
+    },
+    {
+      "album": {
+        "name": "Light",
+        "url": "https://open.spotify.com/album/79mJQzapRYvrS42kjBbqh0"
+      },
+      "artists": [
+        {
+          "name": "Jake and the colors",
+          "url": "https://open.spotify.com/artist/34kFVk5BmD7S3KGGiOnCvJ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169746,
+      "name": "Light",
+      "url": "https://open.spotify.com/track/6N5NKXcy277WWozZqiCA5j"
     },
     {
       "album": {
@@ -25808,7 +25884,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 200596,
       "name": "Never be the same",
       "url": "https://open.spotify.com/track/6T4DIBC2qubc3PzzT9VCEx"
@@ -26440,6 +26516,28 @@
       "duration_ms": 210272,
       "name": "No One Else Like Me",
       "url": "https://open.spotify.com/track/4cddMTZi9x0vtZMmhvgmCa"
+    },
+    {
+      "album": {
+        "name": "The Indifferents",
+        "url": "https://open.spotify.com/album/0c2pPXTpkolYjFSbwj9p0A"
+      },
+      "artists": [
+        {
+          "name": "Seth David Mitchell",
+          "url": "https://open.spotify.com/artist/1Y6d8bLfcUbiOxD4cILniO"
+        },
+        {
+          "name": "Invoke",
+          "url": "https://open.spotify.com/artist/3nzxPi2GfGyqfwrg3TQ8eF"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207646,
+      "name": "No One is Alone",
+      "url": "https://open.spotify.com/track/0CHOTeQnN4nPEbWrTRoCCo"
     },
     {
       "album": {
@@ -27205,6 +27303,24 @@
     },
     {
       "album": {
+        "name": "Portraits of December",
+        "url": "https://open.spotify.com/album/2dkRLALqSKDUxd8MG603NI"
+      },
+      "artists": [
+        {
+          "name": "Jack Franklin Wise",
+          "url": "https://open.spotify.com/artist/62WPzbRlHuNDt1a7EpJESb"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217482,
+      "name": "O Come, O Come Emmanuel",
+      "url": "https://open.spotify.com/track/2btw8X2TslakE64D6s3QJ3"
+    },
+    {
+      "album": {
         "name": "Obsession",
         "url": "https://open.spotify.com/album/4sLn7l3YLpwxfTpAB6wvBF"
       },
@@ -27828,7 +27944,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 139263,
       "name": "ON PLANE",
       "url": "https://open.spotify.com/track/5ZozgdDkw7vHAB6Ra3vyED"
@@ -29436,7 +29552,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 204412,
       "name": "Pour Out My Love",
       "url": "https://open.spotify.com/track/25PP2LB8cs0AaMdK8Ymskt"
@@ -31069,6 +31185,24 @@
     },
     {
       "album": {
+        "name": "Eternal Embrace",
+        "url": "https://open.spotify.com/album/3E5YOTm9Kkizaq6YdvlHN8"
+      },
+      "artists": [
+        {
+          "name": "Marcurious",
+          "url": "https://open.spotify.com/artist/4Yp9hfF7fYZfEWAkapbs7L"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253200,
+      "name": "Rose",
+      "url": "https://open.spotify.com/track/4MXQdGef5V6lG1G218VA4k"
+    },
+    {
+      "album": {
         "name": "Sumatra",
         "url": "https://open.spotify.com/album/0y8FzLgavu2dLRgTL8L0IO"
       },
@@ -31824,6 +31958,28 @@
       "duration_ms": 154918,
       "name": "Sawa Le",
       "url": "https://open.spotify.com/track/7qmlTNZAt0lhuZl5Oc7Sh8"
+    },
+    {
+      "album": {
+        "name": "Sawa Sawa",
+        "url": "https://open.spotify.com/album/003AOJQcuKC0ZVq9lGw32v"
+      },
+      "artists": [
+        {
+          "name": "Keen Champ",
+          "url": "https://open.spotify.com/artist/7t2zhoxHv0k3ddI01x4TS1"
+        },
+        {
+          "name": "Afro Queen",
+          "url": "https://open.spotify.com/artist/0iQaClnw8ysyL24QKIeFuT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147541,
+      "name": "Sawa Sawa",
+      "url": "https://open.spotify.com/track/5x1K1ceNYvoQDxDOW1W4Zk"
     },
     {
       "album": {
@@ -34537,6 +34693,28 @@
     },
     {
       "album": {
+        "name": "Stay Together",
+        "url": "https://open.spotify.com/album/1CJl6kRclFKbHZXI3dHtPf"
+      },
+      "artists": [
+        {
+          "name": "Rolipso",
+          "url": "https://open.spotify.com/artist/1EtBmvqGOtWnjDgCUFQRqI"
+        },
+        {
+          "name": "Hobes",
+          "url": "https://open.spotify.com/artist/4oJwnrOedR0fQkD9NlbrMl"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133500,
+      "name": "Stay Together",
+      "url": "https://open.spotify.com/track/112dTDZtnJBPkVjU7FtgoP"
+    },
+    {
+      "album": {
         "name": "Stay With Me",
         "url": "https://open.spotify.com/album/1SL1alWSJ6nw35EWnkH6OP"
       },
@@ -35212,6 +35390,32 @@
       "duration_ms": 144000,
       "name": "Summer Dream",
       "url": "https://open.spotify.com/track/6lmFmtxcyLJv9f3rsuX6ll"
+    },
+    {
+      "album": {
+        "name": "Summer Fades",
+        "url": "https://open.spotify.com/album/62ZFENs7hfAhjZbh1lrYcE"
+      },
+      "artists": [
+        {
+          "name": "Summer Martin",
+          "url": "https://open.spotify.com/artist/3ofHJOpy368pHMZB5QeCS9"
+        },
+        {
+          "name": "Nico Anuch",
+          "url": "https://open.spotify.com/artist/2xnuN6GhMmX9CPdklfuYQj"
+        },
+        {
+          "name": "Ash Blu",
+          "url": "https://open.spotify.com/artist/1cnh3Eair4ofgYfFDhwiw0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147806,
+      "name": "Summer Fades",
+      "url": "https://open.spotify.com/track/5JCfunUAk7bBsbYzknhtYL"
     },
     {
       "album": {
@@ -36608,7 +36812,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 272745,
       "name": "Tears for Hind",
       "url": "https://open.spotify.com/track/3DTDwrko3L4sTgcnoMJv6R"

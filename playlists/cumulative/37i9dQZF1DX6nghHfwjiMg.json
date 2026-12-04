@@ -6327,6 +6327,32 @@
     },
     {
       "album": {
+        "name": "Naturaleza Nuestra",
+        "url": "https://open.spotify.com/album/6t4fsxc5oHmL0HtG3hjbWl"
+      },
+      "artists": [
+        {
+          "name": "Veeyam",
+          "url": "https://open.spotify.com/artist/0mUKZR7k8cOSewS6faryVf"
+        },
+        {
+          "name": "Veeyam & Los Gauchos",
+          "url": "https://open.spotify.com/artist/2T62lS5PKNjBgZgrMEKtSH"
+        },
+        {
+          "name": "jjjuli\u00e1n",
+          "url": "https://open.spotify.com/artist/1QQyeUqjjqvo9CNTIkzTAE"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187564,
+      "name": "Sin Rumbo",
+      "url": "https://open.spotify.com/track/3yaAX8Wp1ZsnJXg2vTg6vz"
+    },
+    {
+      "album": {
         "name": "SITDOWN",
         "url": "https://open.spotify.com/album/2p4lSSlmfH4mhLn6LC53mI"
       },
@@ -6820,7 +6846,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 230882,
       "name": "Tu Sello",
       "url": "https://open.spotify.com/track/2cmVPHeF2T6kdToJPGpV4w"
@@ -7324,6 +7350,28 @@
       "duration_ms": 165256,
       "name": "\u00c1ngel",
       "url": "https://open.spotify.com/track/3kkwI7KE3MMo5GVDqJuuyp"
+    },
+    {
+      "album": {
+        "name": "\u00daltima foto",
+        "url": "https://open.spotify.com/album/530eSUqXhg1c1UF5tZ3kKb"
+      },
+      "artists": [
+        {
+          "name": "jjjuli\u00e1n",
+          "url": "https://open.spotify.com/artist/1QQyeUqjjqvo9CNTIkzTAE"
+        },
+        {
+          "name": "Giu Azul",
+          "url": "https://open.spotify.com/artist/2WeIvQUrTkrmwhB3ZmQwXf"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187550,
+      "name": "\u00daltima foto",
+      "url": "https://open.spotify.com/track/2t2sGnJsjZjlmpXejQuSDX"
     },
     {
       "album": {

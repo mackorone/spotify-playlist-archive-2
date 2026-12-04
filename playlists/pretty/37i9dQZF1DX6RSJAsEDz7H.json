@@ -1,15 +1,15 @@
 {
   "description": "Listen to all the music from <a href=\"spotify:webview:editorial-gta-vi\">Grand Theft Auto VI</a> and more, out NOW! ",
-  "num_followers": 1093434,
+  "num_followers": 1102380,
   "original_name": "Grand Theft Auto Official Playlist",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACMeznYDnojFhTuz3cddM3NXQBhF",
+  "snapshot_id": "AAAAAO7bGILZdIy8505wsXpGqOFNOrG/",
   "tracks": [
     {
-      "added_at": "2026-11-30 20:11:24",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "url": "https://open.spotify.com/album/1V8Qu6CwkBfYucnCWxynq8"
@@ -41,7 +41,63 @@
       "url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "Travis Scott",
+          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+        }
+      ],
+      "duration_ms": 260000,
+      "name": "Burn This Shit Down",
+      "url": "https://open.spotify.com/track/53pabicUMt71nzAQ8kw7uF"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
+        "url": "https://open.spotify.com/album/5TZmF4xF98fss6CqT3oCSh"
+      },
+      "artists": [
+        {
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "Michael McDonald",
+          "url": "https://open.spotify.com/artist/24hJWbo98sH84tb0nkeaqy"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "duration_ms": 190538,
+      "name": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
+      "url": "https://open.spotify.com/track/1akuT1qSIAoOhpPhUxGpyR"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Emotion (10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/1iFZcNmUvhWq5uXYmlKlKb"
+      },
+      "artists": [
+        {
+          "name": "Carly Rae Jepsen",
+          "url": "https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju"
+        }
+      ],
+      "duration_ms": 251327,
+      "name": "Run Away With Me",
+      "url": "https://open.spotify.com/track/3rLLDjCJ9JllYvwUKfd3vW"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
@@ -57,7 +113,7 @@
       "url": "https://open.spotify.com/track/3SLoSFMLOb9jcMsdgyQnOJ"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
@@ -73,23 +129,23 @@
       "url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
       "artists": [
         {
-          "name": "Travis Scott",
-          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+          "name": "Tove Lo",
+          "url": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK"
         }
       ],
-      "duration_ms": 180000,
-      "name": "RHYNO",
-      "url": "https://open.spotify.com/track/2NliF6CtlWolNA0Jzkw4ba"
+      "duration_ms": 161219,
+      "name": "Blood In Your Eyes",
+      "url": "https://open.spotify.com/track/606u5IuPr3lDZR5LnzgxxW"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
@@ -117,7 +173,95 @@
       "url": "https://open.spotify.com/track/5AIwo9vC79ce0A7u3DgB1N"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Morgan Wallen",
+          "url": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+        }
+      ],
+      "duration_ms": 196000,
+      "name": "Last Thing You Need",
+      "url": "https://open.spotify.com/track/1KVvsmAWUhd3Xyex4IS3DD"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Lana Del Rey",
+          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        }
+      ],
+      "duration_ms": 223683,
+      "name": "Crazy For You",
+      "url": "https://open.spotify.com/track/7atOpwxr1aIeRlyGEPNn0C"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Ambulance Ride | Speedboat Sunset [From GTAVI: Original Score]",
+        "url": "https://open.spotify.com/album/1mLK1urHtYqoLtGTIbXV7y"
+      },
+      "artists": [
+        {
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "duration_ms": 230954,
+      "name": "Speedboat Sunset [From GTAVI: Original Score]",
+      "url": "https://open.spotify.com/track/3xoM5oSmwRO4VjLgGstJxh"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "There Is Only Us (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/2WemGPQ5LvYtCA5w7kj47t"
+      },
+      "artists": [
+        {
+          "name": "Favored Nations",
+          "url": "https://open.spotify.com/artist/2kwaccOo07oL6joEC5Kc2X"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "duration_ms": 274761,
+      "name": "There Is Only Us (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/02K6Pv2HRLiqABxz2BgtCO"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Travis Scott",
+          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "RHYNO",
+      "url": "https://open.spotify.com/track/2NliF6CtlWolNA0Jzkw4ba"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
@@ -141,131 +285,63 @@
       "url": "https://open.spotify.com/track/6dUXpM7mnGr7cSpCUQewCs"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
-        "url": "https://open.spotify.com/album/5TZmF4xF98fss6CqT3oCSh"
+        "name": "Sensimilla (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/6i8BDhK5Gw8VFBXOzDjh5U"
       },
       "artists": [
         {
-          "name": "Justice",
-          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-        },
-        {
-          "name": "Michael McDonald",
-          "url": "https://open.spotify.com/artist/24hJWbo98sH84tb0nkeaqy"
+          "name": "100 gecs",
+          "url": "https://open.spotify.com/artist/6PfSUFtkMVoDkx4MQkzOi3"
         },
         {
           "name": "Grand Theft Auto VI",
           "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
         }
       ],
-      "duration_ms": 190538,
-      "name": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
-      "url": "https://open.spotify.com/track/1akuT1qSIAoOhpPhUxGpyR"
+      "duration_ms": 226230,
+      "name": "Sensimilla (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/06YAcjQVoARrZ8VtLtQSeG"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+        "name": "Full Moon Fever",
+        "url": "https://open.spotify.com/album/5d71Imt5CIb7LpQwDMQ093"
       },
       "artists": [
         {
-          "name": "Morgan Wallen",
-          "url": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+          "name": "Tom Petty",
+          "url": "https://open.spotify.com/artist/2UZMlIwnkgAEDBsw1Rejkn"
         }
       ],
-      "duration_ms": 196000,
-      "name": "Last Thing You Need",
-      "url": "https://open.spotify.com/track/1KVvsmAWUhd3Xyex4IS3DD"
+      "duration_ms": 247600,
+      "name": "Love Is A Long Road",
+      "url": "https://open.spotify.com/track/4PJEK76V3A1S0XzZJuTWh7"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+        "name": "Inner Light",
+        "url": "https://open.spotify.com/album/4lwHXYfthE95rn7z1B3dWD"
       },
       "artists": [
         {
-          "name": "JHAYCO",
-          "url": "https://open.spotify.com/artist/6nVcHLIgY5pE2YCl8ubca1"
-        }
-      ],
-      "duration_ms": 191314,
-      "name": "X",
-      "url": "https://open.spotify.com/track/2jxAeWwgNBd4XgYPn1POoX"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Fuerza Regida",
-          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-        }
-      ],
-      "duration_ms": 113561,
-      "name": "Suzuki",
-      "url": "https://open.spotify.com/track/4DuL1odbViQNnk9o1nol5J"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Rauw Alejandro",
-          "url": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
-        }
-      ],
-      "duration_ms": 173881,
-      "name": "Macacoa 2000",
-      "url": "https://open.spotify.com/track/2oOtzWzQrHPmvtMAzoms7Q"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "A Boogie Wit da Hoodie",
-          "url": "https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I"
+          "name": "Elderbrook",
+          "url": "https://open.spotify.com/artist/2vf4pRsEY6LpL5tKmqWb64"
         },
         {
-          "name": "elkan",
-          "url": "https://open.spotify.com/artist/3WSjliq6LXGZZRYwJd5Jbe"
+          "name": "Bob Moses",
+          "url": "https://open.spotify.com/artist/6LHsnRBUYhFyt01PdKXAF5"
         }
       ],
-      "duration_ms": 148246,
-      "name": "Dance With Me (feat. elkan)",
-      "url": "https://open.spotify.com/track/2gKi3NbZSf7aFjaQ3C94Yj"
+      "duration_ms": 257985,
+      "name": "Inner Light",
+      "url": "https://open.spotify.com/track/40tPP3K10yMZxwnT65REKj"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Burna Boy",
-          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
-        }
-      ],
-      "duration_ms": 169262,
-      "name": "Bigger",
-      "url": "https://open.spotify.com/track/0wK8ZH0T9lvGiM3AaQDoah"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
@@ -281,139 +357,111 @@
       "url": "https://open.spotify.com/track/77er9Mx3nLca8RcfpGrgvv"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+        "name": "Playa Rosa (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/1NuMqd1Ze6e2XhUJGosECI"
       },
       "artists": [
         {
-          "name": "Kodak Black",
-          "url": "https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7"
+          "name": "Alex Frankel",
+          "url": "https://open.spotify.com/artist/7jBVVnSTb10YfTjrw1SjbL"
         },
         {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
         }
       ],
-      "duration_ms": 151446,
-      "name": "Let's Rock",
-      "url": "https://open.spotify.com/track/3MHXtz0Qu0ksVGcvlp7Mfu"
+      "duration_ms": 237690,
+      "name": "Playa Rosa (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/0Qakv3PAcXH9xurfbJzaJR"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
       "artists": [
         {
-          "name": "Young Thug",
-          "url": "https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn"
+          "name": "JHAYCO",
+          "url": "https://open.spotify.com/artist/6nVcHLIgY5pE2YCl8ubca1"
         }
       ],
-      "duration_ms": 116251,
-      "name": "WAKIN UP FLEX",
-      "url": "https://open.spotify.com/track/6OX2yNczMDou6xvQCBmjjl"
+      "duration_ms": 191314,
+      "name": "X",
+      "url": "https://open.spotify.com/track/2jxAeWwgNBd4XgYPn1POoX"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
       "artists": [
         {
-          "name": "Tee Grizzley",
-          "url": "https://open.spotify.com/artist/6AUl0ykLLpvTktob97x9hO"
+          "name": "Fuerza Regida",
+          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
         }
       ],
-      "duration_ms": 148438,
-      "name": "IKYFL",
-      "url": "https://open.spotify.com/track/3ZxGI5giGDjAT2CL2V9p8f"
+      "duration_ms": 113561,
+      "name": "Suzuki",
+      "url": "https://open.spotify.com/track/4DuL1odbViQNnk9o1nol5J"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
       "artists": [
         {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+          "name": "Rauw Alejandro",
+          "url": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
         }
       ],
-      "duration_ms": 162742,
-      "name": "TF?",
-      "url": "https://open.spotify.com/track/4AUAOxJflfzmblig7NrqGN"
+      "duration_ms": 173881,
+      "name": "Macacoa 2000",
+      "url": "https://open.spotify.com/track/2oOtzWzQrHPmvtMAzoms7Q"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+        "name": "Ambulance Ride | Speedboat Sunset [From GTAVI: Original Score]",
+        "url": "https://open.spotify.com/album/1mLK1urHtYqoLtGTIbXV7y"
       },
       "artists": [
         {
-          "name": "Cardi B",
-          "url": "https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB"
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
         }
       ],
-      "duration_ms": 164580,
-      "name": "Don\u2019t Chart",
-      "url": "https://open.spotify.com/track/5ES7lNls3ZjYuSfTIdKOvr"
+      "duration_ms": 301109,
+      "name": "Ambulance Ride [From GTAVI: Original Score]",
+      "url": "https://open.spotify.com/track/6SmqVjW5fQmC4m2T25gjSM"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+        "name": "Hotel Alphonso (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/3hiHNzJKbirKDEOkPvh06y"
       },
       "artists": [
         {
-          "name": "JT",
-          "url": "https://open.spotify.com/artist/39af15p0feaAOdL9DTRj3m"
+          "name": "Joe Armon-Jones",
+          "url": "https://open.spotify.com/artist/5mUcc8OOP4RuzrupeGYwW5"
         }
       ],
-      "duration_ms": 136037,
-      "name": "GMA",
-      "url": "https://open.spotify.com/track/0wcHjDyKbllhDc7PpvdtU9"
+      "duration_ms": 313266,
+      "name": "Hotel Alphonso (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/7a1n0Ywe4SpXdpF84Jsa0T"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "JENNIE",
-          "url": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
-        }
-      ],
-      "duration_ms": 196739,
-      "name": "Power Trip",
-      "url": "https://open.spotify.com/track/66owIEhGwAjAi2yPmwa2dU"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Tove Lo",
-          "url": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK"
-        }
-      ],
-      "duration_ms": 161219,
-      "name": "Blood In Your Eyes",
-      "url": "https://open.spotify.com/track/606u5IuPr3lDZR5LnzgxxW"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
@@ -429,199 +477,7 @@
       "url": "https://open.spotify.com/track/68GADd4qLCU16tgCn2W0F5"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Camila Cabello",
-          "url": "https://open.spotify.com/artist/4nDoRrQiYLoBzwC5BhVJzF"
-        }
-      ],
-      "duration_ms": 184875,
-      "name": "Sweet Like Candy",
-      "url": "https://open.spotify.com/track/1QusS0DZ2KK8ukxsAoFZPK"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Fcukers",
-          "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO"
-        }
-      ],
-      "duration_ms": 145380,
-      "name": "Only One",
-      "url": "https://open.spotify.com/track/2Df1qZun61Mrj4xo6ndtTy"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Arca",
-          "url": "https://open.spotify.com/artist/4SQdUpG4f7UbkJG3cJ2Iyj"
-        }
-      ],
-      "duration_ms": 162793,
-      "name": "Sandunguea",
-      "url": "https://open.spotify.com/track/1Q8z154tjq6WMJALCOM7gE"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Rina Sawayama",
-          "url": "https://open.spotify.com/artist/2KEqzdPS7M5YwGmiuPTdr5"
-        }
-      ],
-      "duration_ms": 156830,
-      "name": "TRDWFE",
-      "url": "https://open.spotify.com/track/4XikHdgDDgZT0jDxJXjz9F"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Rose Gray",
-          "url": "https://open.spotify.com/artist/5YYrWH3w4JYijU4JZrOXWA"
-        }
-      ],
-      "duration_ms": 239568,
-      "name": "All Again",
-      "url": "https://open.spotify.com/track/4Fv459S7bhBGbDHJhICbUy"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Lana Del Rey",
-          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
-        }
-      ],
-      "duration_ms": 223683,
-      "name": "Crazy For You",
-      "url": "https://open.spotify.com/track/7atOpwxr1aIeRlyGEPNn0C"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Kali Uchis",
-          "url": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM"
-        },
-        {
-          "name": "Helado Negro",
-          "url": "https://open.spotify.com/artist/69qhRLDvsWJOhWGXXQ0lQQ"
-        }
-      ],
-      "duration_ms": 200571,
-      "name": "Largate",
-      "url": "https://open.spotify.com/track/3g9MD1bGGHDCCB1CbWBhTM"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Omar Apollo",
-          "url": "https://open.spotify.com/artist/5FxD8fkQZ6KcsSYupDVoSO"
-        }
-      ],
-      "duration_ms": 131825,
-      "name": "NO ME BUSQUES",
-      "url": "https://open.spotify.com/track/4uJTuWY1iJmyXWUtBPEKKt"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Keith Richards",
-          "url": "https://open.spotify.com/artist/08avsqaGIlK2x3i2Cu7rKH"
-        }
-      ],
-      "duration_ms": 210910,
-      "name": "Bright Lights, Big City",
-      "url": "https://open.spotify.com/track/3A9VSHhgR4XuYF60HvVWWr"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Jesse Johnson",
-          "url": "https://open.spotify.com/artist/31h3nKJjsutodtNKRj6Joy"
-        },
-        {
-          "name": "D\u0101M-FunK",
-          "url": "https://open.spotify.com/artist/1AEcpjnSCmm53IBZQo3g9z"
-        }
-      ],
-      "duration_ms": 189088,
-      "name": "Stone Kold Krazy Luuv",
-      "url": "https://open.spotify.com/track/2mLHtW9nUOtZPvYcW1iqFo"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Stanley Clarke",
-          "url": "https://open.spotify.com/artist/1lGt9WgdYGpMnmwGkcCm05"
-        },
-        {
-          "name": "Yussef Dayes",
-          "url": "https://open.spotify.com/artist/2rspptKP0lPBdlJJAJHqht"
-        },
-        {
-          "name": "Robert Glasper",
-          "url": "https://open.spotify.com/artist/5cM1PvItlR21WUyBnsdMcn"
-        }
-      ],
-      "duration_ms": 181493,
-      "name": "Overtown Lights",
-      "url": "https://open.spotify.com/track/2fGCjJeXtoeqEDML2RFhVf"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Pusher (feat. Gesaffelstein) [From GTAVI: Original Score]",
         "url": "https://open.spotify.com/album/6T1v6phBadT4WrAHWaybkZ"
@@ -645,39 +501,107 @@
       "url": "https://open.spotify.com/track/6pxjskMHpE4QBmxoOX6O5H"
     },
     {
-      "added_at": "2026-11-23 22:11:36",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Emotion (10th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/1iFZcNmUvhWq5uXYmlKlKb"
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
       "artists": [
         {
-          "name": "Carly Rae Jepsen",
-          "url": "https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju"
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
         }
       ],
-      "duration_ms": 251327,
-      "name": "Run Away With Me",
-      "url": "https://open.spotify.com/track/3rLLDjCJ9JllYvwUKfd3vW"
+      "duration_ms": 162742,
+      "name": "TF?",
+      "url": "https://open.spotify.com/track/4AUAOxJflfzmblig7NrqGN"
     },
     {
-      "added_at": "2026-11-23 22:04:36",
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Cardi B",
+          "url": "https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB"
+        }
+      ],
+      "duration_ms": 164580,
+      "name": "Don\u2019t Chart",
+      "url": "https://open.spotify.com/track/5ES7lNls3ZjYuSfTIdKOvr"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "A Boogie Wit da Hoodie",
+          "url": "https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I"
+        },
+        {
+          "name": "elkan",
+          "url": "https://open.spotify.com/artist/3WSjliq6LXGZZRYwJd5Jbe"
+        }
+      ],
+      "duration_ms": 148246,
+      "name": "Dance With Me (feat. elkan)",
+      "url": "https://open.spotify.com/track/2gKi3NbZSf7aFjaQ3C94Yj"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Hot Together (Expanded Edition)",
+        "url": "https://open.spotify.com/album/3zqXEoZHyNuY83hlQa201O"
+      },
+      "artists": [
+        {
+          "name": "The Pointer Sisters",
+          "url": "https://open.spotify.com/artist/2kreKea2n96dXjcyAU9j5N"
+        }
+      ],
+      "duration_ms": 253480,
+      "name": "Hot Together",
+      "url": "https://open.spotify.com/track/2KWhl75cqqKWEqTIHv1Zsd"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "I'm Nearly Famous",
+        "url": "https://open.spotify.com/album/3zNPtljTj1NPNfs1H4hEqn"
+      },
+      "artists": [
+        {
+          "name": "Cliff Richard",
+          "url": "https://open.spotify.com/artist/2nvKpWcP8etYTq4JrRiUiy"
+        }
+      ],
+      "duration_ms": 217373,
+      "name": "Devil Woman - 2001 Remaster",
+      "url": "https://open.spotify.com/track/29YcYtqUNLWaYvGVGdYtZy"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
       },
       "artists": [
         {
-          "name": "Travis Scott",
-          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+          "name": "21 Savage",
+          "url": "https://open.spotify.com/artist/1URnnhqYAYcrqrcwql10ft"
         }
       ],
-      "duration_ms": 260000,
-      "name": "Burn This Shit Down",
-      "url": "https://open.spotify.com/track/53pabicUMt71nzAQ8kw7uF"
+      "duration_ms": 162894,
+      "name": "Cookin",
+      "url": "https://open.spotify.com/track/41WGn4e7p8WXv9LqlljJhJ"
     },
     {
-      "added_at": "2026-11-23 22:04:36",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
@@ -693,39 +617,95 @@
       "url": "https://open.spotify.com/track/3damZUbfnwGhQKQYtukVyL"
     },
     {
-      "added_at": "2026-11-23 22:04:36",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
       "artists": [
         {
-          "name": "The Dare",
-          "url": "https://open.spotify.com/artist/2mqiqsaX4LzFnUP7PmHGAb"
+          "name": "JENNIE",
+          "url": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
         }
       ],
-      "duration_ms": 200975,
-      "name": "Interesting",
-      "url": "https://open.spotify.com/track/5YcAUUm3SSsA9nqBWtjM8V"
+      "duration_ms": 196739,
+      "name": "Power Trip",
+      "url": "https://open.spotify.com/track/66owIEhGwAjAi2yPmwa2dU"
     },
     {
-      "added_at": "2026-11-23 22:04:36",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
       "artists": [
         {
-          "name": "Anitta",
-          "url": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
+          "name": "Fcukers",
+          "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO"
         }
       ],
-      "duration_ms": 145777,
-      "name": "Touch & Go",
-      "url": "https://open.spotify.com/track/7CC40hXBkDF6mby3RU1ADc"
+      "duration_ms": 145380,
+      "name": "Only One",
+      "url": "https://open.spotify.com/track/2Df1qZun61Mrj4xo6ndtTy"
     },
     {
-      "added_at": "2026-11-23 22:04:36",
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Kodak Black",
+          "url": "https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7"
+        },
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "duration_ms": 151446,
+      "name": "Let's Rock",
+      "url": "https://open.spotify.com/track/3MHXtz0Qu0ksVGcvlp7Mfu"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Se Me Nota (Agarrame)",
+        "url": "https://open.spotify.com/album/00mQxAKvOHizdj5yoK6iMj"
+      },
+      "artists": [
+        {
+          "name": "Chimbala",
+          "url": "https://open.spotify.com/artist/4VVEpEhC8NcR7AqNEds42U"
+        },
+        {
+          "name": "Omega",
+          "url": "https://open.spotify.com/artist/1UjxAZqzphB1tsMb1aWBj0"
+        }
+      ],
+      "duration_ms": 175999,
+      "name": "Se Me Nota (Agarrame) - Prod by B-One",
+      "url": "https://open.spotify.com/track/17skcqaIwMeidP4Q70Weiu"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Camila Cabello",
+          "url": "https://open.spotify.com/artist/4nDoRrQiYLoBzwC5BhVJzF"
+        }
+      ],
+      "duration_ms": 184875,
+      "name": "Sweet Like Candy",
+      "url": "https://open.spotify.com/track/1QusS0DZ2KK8ukxsAoFZPK"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
@@ -741,7 +721,451 @@
       "url": "https://open.spotify.com/track/3K3xoxSgLVRuMTigVJOUD6"
     },
     {
-      "added_at": "2026-11-23 22:04:36",
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Bellamy Brothers",
+        "url": "https://open.spotify.com/album/77EM0wkGevYQcBo1AJt7B0"
+      },
+      "artists": [
+        {
+          "name": "The Bellamy Brothers",
+          "url": "https://open.spotify.com/artist/5iB5AWIa7qreioi0AF3Bxa"
+        }
+      ],
+      "duration_ms": 196826,
+      "name": "Let Your Love Flow",
+      "url": "https://open.spotify.com/track/064SVQsmWl5EF0zahmzkQk"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Rose Gray",
+          "url": "https://open.spotify.com/artist/5YYrWH3w4JYijU4JZrOXWA"
+        }
+      ],
+      "duration_ms": 239568,
+      "name": "All Again",
+      "url": "https://open.spotify.com/track/4Fv459S7bhBGbDHJhICbUy"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Kali Uchis",
+          "url": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM"
+        },
+        {
+          "name": "Helado Negro",
+          "url": "https://open.spotify.com/artist/69qhRLDvsWJOhWGXXQ0lQQ"
+        }
+      ],
+      "duration_ms": 200571,
+      "name": "Largate",
+      "url": "https://open.spotify.com/track/3g9MD1bGGHDCCB1CbWBhTM"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Tee Grizzley",
+          "url": "https://open.spotify.com/artist/6AUl0ykLLpvTktob97x9hO"
+        }
+      ],
+      "duration_ms": 148438,
+      "name": "IKYFL",
+      "url": "https://open.spotify.com/track/3ZxGI5giGDjAT2CL2V9p8f"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Skrilla",
+        "url": "https://open.spotify.com/album/6AzBF6pF1Vtr1muijJ9Nlv"
+      },
+      "artists": [
+        {
+          "name": "Kodak Black",
+          "url": "https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7"
+        }
+      ],
+      "duration_ms": 216189,
+      "name": "Skrilla",
+      "url": "https://open.spotify.com/track/5PyhIVD3WFiEQQTG36Tfch"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "Denzel Curry",
+          "url": "https://open.spotify.com/artist/6fxyWrfmjcbj5d12gXeiNV"
+        },
+        {
+          "name": "454",
+          "url": "https://open.spotify.com/artist/29fUSOyH1ufr9HZbErHpc4"
+        }
+      ],
+      "duration_ms": 181877,
+      "name": "FLA Flow (feat. 454)",
+      "url": "https://open.spotify.com/track/63nJ5fUc7Qr01o7EDEKnpn"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Burna Boy",
+          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "duration_ms": 169262,
+      "name": "Bigger",
+      "url": "https://open.spotify.com/track/0wK8ZH0T9lvGiM3AaQDoah"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "Overmono",
+          "url": "https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3"
+        }
+      ],
+      "duration_ms": 470386,
+      "name": "Welcome to Leonida",
+      "url": "https://open.spotify.com/track/21YgHDxeSRBFnVwt2nkDML"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "Anitta",
+          "url": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
+        }
+      ],
+      "duration_ms": 145777,
+      "name": "Touch & Go",
+      "url": "https://open.spotify.com/track/7CC40hXBkDF6mby3RU1ADc"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Young Thug",
+          "url": "https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn"
+        }
+      ],
+      "duration_ms": 116251,
+      "name": "WAKIN UP FLEX",
+      "url": "https://open.spotify.com/track/6OX2yNczMDou6xvQCBmjjl"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Some Great Reward (Deluxe)",
+        "url": "https://open.spotify.com/album/5wfikaEZXnQTXWBZ5osw9A"
+      },
+      "artists": [
+        {
+          "name": "Depeche Mode",
+          "url": "https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX"
+        }
+      ],
+      "duration_ms": 231973,
+      "name": "People Are People",
+      "url": "https://open.spotify.com/track/4WoKuMjwJXuy9IqX6AH5JE"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Keeping Our Love Warm",
+        "url": "https://open.spotify.com/album/2gmNIveGdMhCIRDvQ3wFiO"
+      },
+      "artists": [
+        {
+          "name": "Captain & Tennille",
+          "url": "https://open.spotify.com/artist/7BEfMxbaqx6dOpbtlEqScm"
+        }
+      ],
+      "duration_ms": 253106,
+      "name": "But I Think It's A Dream",
+      "url": "https://open.spotify.com/track/6mM4FYEtBWaosh60vaJTgh"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "The Singles (Expanded)",
+        "url": "https://open.spotify.com/album/7yZHLfxqiGPbSQLrVJljah"
+      },
+      "artists": [
+        {
+          "name": "Phil Collins",
+          "url": "https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp"
+        }
+      ],
+      "duration_ms": 206360,
+      "name": "Against All Odds (Take a Look at Me Now) - 2016 Remaster",
+      "url": "https://open.spotify.com/track/63CHa6rmamv9OsehkRD8oz"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Hysteria",
+        "url": "https://open.spotify.com/album/1ja2qzCrh6bZykcojbZs82"
+      },
+      "artists": [
+        {
+          "name": "Def Leppard",
+          "url": "https://open.spotify.com/artist/6H1RjVyNruCmrBEWRbD0VZ"
+        }
+      ],
+      "duration_ms": 346960,
+      "name": "Love Bites",
+      "url": "https://open.spotify.com/track/4qWizh4UB8BuSypZ3T1zAz"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Rina Sawayama",
+          "url": "https://open.spotify.com/artist/2KEqzdPS7M5YwGmiuPTdr5"
+        }
+      ],
+      "duration_ms": 156830,
+      "name": "TRDWFE",
+      "url": "https://open.spotify.com/track/4XikHdgDDgZT0jDxJXjz9F"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "Pooh Shiesty",
+          "url": "https://open.spotify.com/artist/5F1aAS1duwlzExnPs3l2Xe"
+        }
+      ],
+      "duration_ms": 190523,
+      "name": "Got Dat",
+      "url": "https://open.spotify.com/track/0pmlmHFiZ7UkjYNka3St79"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "JT",
+          "url": "https://open.spotify.com/artist/39af15p0feaAOdL9DTRj3m"
+        }
+      ],
+      "duration_ms": 136037,
+      "name": "GMA",
+      "url": "https://open.spotify.com/track/0wcHjDyKbllhDc7PpvdtU9"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Mosaic",
+        "url": "https://open.spotify.com/album/741fWPbQLcaYT0uVL32KCS"
+      },
+      "artists": [
+        {
+          "name": "Wang Chung",
+          "url": "https://open.spotify.com/artist/6Zh3xrWlA0SA9Fsfj9AVwm"
+        }
+      ],
+      "duration_ms": 287360,
+      "name": "Everybody Have Fun Tonight",
+      "url": "https://open.spotify.com/track/6qBSGvyUzqNQv8XtnzCr9n"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "CHRIS STASSY",
+          "url": "https://open.spotify.com/artist/3BxjasMelf9pKaE4f7Y0So"
+        },
+        {
+          "name": "KETTAMA",
+          "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
+        }
+      ],
+      "duration_ms": 323402,
+      "name": "Don't Play Around",
+      "url": "https://open.spotify.com/track/1bbd9LM41gNxros8rrOJQz"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "Latto",
+          "url": "https://open.spotify.com/artist/3MdXrJWsbVzdn6fe5JYkSQ"
+        },
+        {
+          "name": "Flo Milli",
+          "url": "https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd"
+        }
+      ],
+      "duration_ms": 147400,
+      "name": "50 Bands (feat. Flo Milli)",
+      "url": "https://open.spotify.com/track/5nPhdydAsaYyTRvOUrUdDD"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "Real Dimez",
+          "url": "https://open.spotify.com/artist/4vBgQ1r8qLZ1mWaceTy58o"
+        },
+        {
+          "name": "Sexyy Red",
+          "url": "https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A"
+        }
+      ],
+      "duration_ms": 164392,
+      "name": "Cooties (Remix)",
+      "url": "https://open.spotify.com/track/3Q5nO0zCq8Mao1KgCCl9wk"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "Young Nudy",
+          "url": "https://open.spotify.com/artist/5yPzzu25VzEk8qrGTLIrE1"
+        }
+      ],
+      "duration_ms": 210666,
+      "name": "Don Da Da",
+      "url": "https://open.spotify.com/track/1Fx0mOOuhIh0GkpejG2nlP"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Omar Apollo",
+          "url": "https://open.spotify.com/artist/5FxD8fkQZ6KcsSYupDVoSO"
+        }
+      ],
+      "duration_ms": 131825,
+      "name": "NO ME BUSQUES",
+      "url": "https://open.spotify.com/track/4uJTuWY1iJmyXWUtBPEKKt"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "The Dare",
+          "url": "https://open.spotify.com/artist/2mqiqsaX4LzFnUP7PmHGAb"
+        }
+      ],
+      "duration_ms": 200975,
+      "name": "Interesting",
+      "url": "https://open.spotify.com/track/5YcAUUm3SSsA9nqBWtjM8V"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "5 * Stunna",
+        "url": "https://open.spotify.com/album/6oJupyIaAOMlJHxVn05mBH"
+      },
+      "artists": [
+        {
+          "name": "Birdman",
+          "url": "https://open.spotify.com/artist/35sCXuy5gN6Or69rZ9vqBs"
+        },
+        {
+          "name": "Lil Wayne",
+          "url": "https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865"
+        }
+      ],
+      "duration_ms": 205133,
+      "name": "Pop Bottles - Main",
+      "url": "https://open.spotify.com/track/1kEp3Po9RUPm11N5ITOUWx"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "MYCELiUM",
+        "url": "https://open.spotify.com/album/70EGm440rh8lEHNCj4NZdX"
+      },
+      "artists": [
+        {
+          "name": "Aluna",
+          "url": "https://open.spotify.com/artist/5ITI6SEoUZMIXXkzCfr4oE"
+        },
+        {
+          "name": "Jayda G",
+          "url": "https://open.spotify.com/artist/3NKVm2Jedcf6ibJr6pMUVx"
+        }
+      ],
+      "duration_ms": 193938,
+      "name": "Mine O Mine",
+      "url": "https://open.spotify.com/track/5ZPqHW450bjKLNqSBT9YlA"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
@@ -765,187 +1189,7 @@
       "url": "https://open.spotify.com/track/660YGbl9i5d9A8XIKnJ7Ww"
     },
     {
-      "added_at": "2026-11-23 22:04:36",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
-      },
-      "artists": [
-        {
-          "name": "21 Savage",
-          "url": "https://open.spotify.com/artist/1URnnhqYAYcrqrcwql10ft"
-        }
-      ],
-      "duration_ms": 162894,
-      "name": "Cookin",
-      "url": "https://open.spotify.com/track/41WGn4e7p8WXv9LqlljJhJ"
-    },
-    {
-      "added_at": "2026-11-23 22:04:36",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
-      },
-      "artists": [
-        {
-          "name": "Pooh Shiesty",
-          "url": "https://open.spotify.com/artist/5F1aAS1duwlzExnPs3l2Xe"
-        }
-      ],
-      "duration_ms": 190523,
-      "name": "Got Dat",
-      "url": "https://open.spotify.com/track/0pmlmHFiZ7UkjYNka3St79"
-    },
-    {
-      "added_at": "2026-11-23 22:04:36",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
-      },
-      "artists": [
-        {
-          "name": "Young Nudy",
-          "url": "https://open.spotify.com/artist/5yPzzu25VzEk8qrGTLIrE1"
-        }
-      ],
-      "duration_ms": 210666,
-      "name": "Don Da Da",
-      "url": "https://open.spotify.com/track/1Fx0mOOuhIh0GkpejG2nlP"
-    },
-    {
-      "added_at": "2026-11-23 22:04:36",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
-      },
-      "artists": [
-        {
-          "name": "SoFaygo",
-          "url": "https://open.spotify.com/artist/2SJhf6rTOU53g8yBdAjPby"
-        }
-      ],
-      "duration_ms": 114863,
-      "name": "CASHOUT",
-      "url": "https://open.spotify.com/track/5mJj0zA5OudajHgvWmm2Jm"
-    },
-    {
-      "added_at": "2026-11-23 22:04:36",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
-      },
-      "artists": [
-        {
-          "name": "Real Dimez",
-          "url": "https://open.spotify.com/artist/4vBgQ1r8qLZ1mWaceTy58o"
-        },
-        {
-          "name": "Sexyy Red",
-          "url": "https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A"
-        }
-      ],
-      "duration_ms": 164392,
-      "name": "Cooties (Remix)",
-      "url": "https://open.spotify.com/track/3Q5nO0zCq8Mao1KgCCl9wk"
-    },
-    {
-      "added_at": "2026-11-23 22:04:36",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
-      },
-      "artists": [
-        {
-          "name": "Latto",
-          "url": "https://open.spotify.com/artist/3MdXrJWsbVzdn6fe5JYkSQ"
-        },
-        {
-          "name": "Flo Milli",
-          "url": "https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd"
-        }
-      ],
-      "duration_ms": 147400,
-      "name": "50 Bands (feat. Flo Milli)",
-      "url": "https://open.spotify.com/track/5nPhdydAsaYyTRvOUrUdDD"
-    },
-    {
-      "added_at": "2026-11-23 22:04:36",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
-      },
-      "artists": [
-        {
-          "name": "Kodak Black",
-          "url": "https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7"
-        },
-        {
-          "name": "Micha\u00ebl Brun",
-          "url": "https://open.spotify.com/artist/1HcAkAeL4xf02wzAnl7mIV"
-        }
-      ],
-      "duration_ms": 207533,
-      "name": "T\u00e8t Kale Bobis",
-      "url": "https://open.spotify.com/track/4ABAhsJ5JpOE1IpfjNZjyt"
-    },
-    {
-      "added_at": "2026-11-23 22:04:36",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
-      },
-      "artists": [
-        {
-          "name": "Denzel Curry",
-          "url": "https://open.spotify.com/artist/6fxyWrfmjcbj5d12gXeiNV"
-        },
-        {
-          "name": "454",
-          "url": "https://open.spotify.com/artist/29fUSOyH1ufr9HZbErHpc4"
-        }
-      ],
-      "duration_ms": 181877,
-      "name": "FLA Flow (feat. 454)",
-      "url": "https://open.spotify.com/track/63nJ5fUc7Qr01o7EDEKnpn"
-    },
-    {
-      "added_at": "2026-11-23 22:04:36",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
-      },
-      "artists": [
-        {
-          "name": "NEIL FRANCES",
-          "url": "https://open.spotify.com/artist/587PA35pRGL1JwQr6idJbb"
-        }
-      ],
-      "duration_ms": 266307,
-      "name": "You Move Me",
-      "url": "https://open.spotify.com/track/5OC9zEtbRPSD4KmZVm3XZp"
-    },
-    {
-      "added_at": "2026-11-23 22:04:36",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
-      },
-      "artists": [
-        {
-          "name": "CHRIS STASSY",
-          "url": "https://open.spotify.com/artist/3BxjasMelf9pKaE4f7Y0So"
-        },
-        {
-          "name": "KETTAMA",
-          "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
-        }
-      ],
-      "duration_ms": 323402,
-      "name": "Don't Play Around",
-      "url": "https://open.spotify.com/track/1bbd9LM41gNxros8rrOJQz"
-    },
-    {
-      "added_at": "2026-11-23 22:04:36",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
@@ -961,179 +1205,147 @@
       "url": "https://open.spotify.com/track/3sz7nEH1eweg88MElOXHoa"
     },
     {
-      "added_at": "2026-11-23 22:04:36",
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "From Langley Park To Memphis",
+        "url": "https://open.spotify.com/album/4yhZQGEEogCoJ0SZ9RTUrv"
+      },
+      "artists": [
+        {
+          "name": "Prefab Sprout",
+          "url": "https://open.spotify.com/artist/4w3QqrcmBv8dasemwBXmxf"
+        }
+      ],
+      "duration_ms": 265466,
+      "name": "Cars and Girls",
+      "url": "https://open.spotify.com/track/755cKP6z9tywIgQpAc3cVV"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Thunder Island",
+        "url": "https://open.spotify.com/album/2ICj5EvbtucP1EeMID4zBj"
+      },
+      "artists": [
+        {
+          "name": "Jay Ferguson",
+          "url": "https://open.spotify.com/artist/3aahGWIXwvG1fxduXjimtl"
+        }
+      ],
+      "duration_ms": 240693,
+      "name": "Thunder Island",
+      "url": "https://open.spotify.com/track/3FkQN4NyCFlfn7fWzBkWCj"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
       },
       "artists": [
         {
-          "name": "Power Trip",
-          "url": "https://open.spotify.com/artist/3TmaQHOfq1olDKHtE38zYT"
+          "name": "NEIL FRANCES",
+          "url": "https://open.spotify.com/artist/587PA35pRGL1JwQr6idJbb"
         }
       ],
-      "duration_ms": 227253,
-      "name": "Mutual Death Warrant",
-      "url": "https://open.spotify.com/track/6n4qL92ucu2veRX9AcfK80"
+      "duration_ms": 266307,
+      "name": "You Move Me",
+      "url": "https://open.spotify.com/track/5OC9zEtbRPSD4KmZVm3XZp"
     },
     {
-      "added_at": "2026-11-23 22:04:36",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
       },
       "artists": [
         {
-          "name": "Overmono",
-          "url": "https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3"
+          "name": "SoFaygo",
+          "url": "https://open.spotify.com/artist/2SJhf6rTOU53g8yBdAjPby"
         }
       ],
-      "duration_ms": 130000,
-      "name": "Granforma",
-      "url": "https://open.spotify.com/track/59RZALeMFV4BryjznfJQYs"
+      "duration_ms": 114863,
+      "name": "CASHOUT",
+      "url": "https://open.spotify.com/track/5mJj0zA5OudajHgvWmm2Jm"
     },
     {
-      "added_at": "2026-11-23 22:04:36",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
       "artists": [
         {
-          "name": "Overmono",
-          "url": "https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3"
+          "name": "Keith Richards",
+          "url": "https://open.spotify.com/artist/08avsqaGIlK2x3i2Cu7rKH"
         }
       ],
-      "duration_ms": 181874,
-      "name": "Windsor Drop",
-      "url": "https://open.spotify.com/track/5tsGS0HBAa8S2UYhzm2lPK"
+      "duration_ms": 210910,
+      "name": "Bright Lights, Big City",
+      "url": "https://open.spotify.com/track/3A9VSHhgR4XuYF60HvVWWr"
     },
     {
-      "added_at": "2026-11-23 22:04:36",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
       "artists": [
         {
-          "name": "Overmono",
-          "url": "https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3"
-        }
-      ],
-      "duration_ms": 166000,
-      "name": "Eighty Eight Comet",
-      "url": "https://open.spotify.com/track/5z0gGwiNYKISAHquuSPvgM"
-    },
-    {
-      "added_at": "2026-11-23 22:04:36",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
-      },
-      "artists": [
-        {
-          "name": "Overmono",
-          "url": "https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3"
-        }
-      ],
-      "duration_ms": 150240,
-      "name": "Banshee",
-      "url": "https://open.spotify.com/track/6EnDr4PZwYb8B81rjmTyJh"
-    },
-    {
-      "added_at": "2026-11-23 22:04:36",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
-      },
-      "artists": [
-        {
-          "name": "Overmono",
-          "url": "https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3"
-        }
-      ],
-      "duration_ms": 470386,
-      "name": "Welcome to Leonida",
-      "url": "https://open.spotify.com/track/21YgHDxeSRBFnVwt2nkDML"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Inner Light",
-        "url": "https://open.spotify.com/album/4lwHXYfthE95rn7z1B3dWD"
-      },
-      "artists": [
-        {
-          "name": "Elderbrook",
-          "url": "https://open.spotify.com/artist/2vf4pRsEY6LpL5tKmqWb64"
+          "name": "Jesse Johnson",
+          "url": "https://open.spotify.com/artist/31h3nKJjsutodtNKRj6Joy"
         },
         {
-          "name": "Bob Moses",
-          "url": "https://open.spotify.com/artist/6LHsnRBUYhFyt01PdKXAF5"
+          "name": "D\u0101M-FunK",
+          "url": "https://open.spotify.com/artist/1AEcpjnSCmm53IBZQo3g9z"
         }
       ],
-      "duration_ms": 257985,
-      "name": "Inner Light",
-      "url": "https://open.spotify.com/track/40tPP3K10yMZxwnT65REKj"
+      "duration_ms": 189088,
+      "name": "Stone Kold Krazy Luuv",
+      "url": "https://open.spotify.com/track/2mLHtW9nUOtZPvYcW1iqFo"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Se Me Nota (Agarrame)",
-        "url": "https://open.spotify.com/album/00mQxAKvOHizdj5yoK6iMj"
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
       "artists": [
         {
-          "name": "Chimbala",
-          "url": "https://open.spotify.com/artist/4VVEpEhC8NcR7AqNEds42U"
+          "name": "Arca",
+          "url": "https://open.spotify.com/artist/4SQdUpG4f7UbkJG3cJ2Iyj"
+        }
+      ],
+      "duration_ms": 162793,
+      "name": "Sandunguea",
+      "url": "https://open.spotify.com/track/1Q8z154tjq6WMJALCOM7gE"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Stanley Clarke",
+          "url": "https://open.spotify.com/artist/1lGt9WgdYGpMnmwGkcCm05"
         },
         {
-          "name": "Omega",
-          "url": "https://open.spotify.com/artist/1UjxAZqzphB1tsMb1aWBj0"
-        }
-      ],
-      "duration_ms": 175999,
-      "name": "Se Me Nota (Agarrame) - Prod by B-One",
-      "url": "https://open.spotify.com/track/17skcqaIwMeidP4Q70Weiu"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Keeping Our Love Warm",
-        "url": "https://open.spotify.com/album/2gmNIveGdMhCIRDvQ3wFiO"
-      },
-      "artists": [
-        {
-          "name": "Captain & Tennille",
-          "url": "https://open.spotify.com/artist/7BEfMxbaqx6dOpbtlEqScm"
-        }
-      ],
-      "duration_ms": 253106,
-      "name": "But I Think It's A Dream",
-      "url": "https://open.spotify.com/track/6mM4FYEtBWaosh60vaJTgh"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "5 * Stunna",
-        "url": "https://open.spotify.com/album/6oJupyIaAOMlJHxVn05mBH"
-      },
-      "artists": [
-        {
-          "name": "Birdman",
-          "url": "https://open.spotify.com/artist/35sCXuy5gN6Or69rZ9vqBs"
+          "name": "Yussef Dayes",
+          "url": "https://open.spotify.com/artist/2rspptKP0lPBdlJJAJHqht"
         },
         {
-          "name": "Lil Wayne",
-          "url": "https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865"
+          "name": "Robert Glasper",
+          "url": "https://open.spotify.com/artist/5cM1PvItlR21WUyBnsdMcn"
         }
       ],
-      "duration_ms": 205133,
-      "name": "Pop Bottles - Main",
-      "url": "https://open.spotify.com/track/1kEp3Po9RUPm11N5ITOUWx"
+      "duration_ms": 181493,
+      "name": "Overtown Lights",
+      "url": "https://open.spotify.com/track/2fGCjJeXtoeqEDML2RFhVf"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Wallop",
         "url": "https://open.spotify.com/album/30vJA5TN3zRdN5bfngNfLj"
@@ -1153,143 +1365,23 @@
       "url": "https://open.spotify.com/track/4y2OemUjvs15S4oHui3Rv7"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Bellamy Brothers",
-        "url": "https://open.spotify.com/album/77EM0wkGevYQcBo1AJt7B0"
+        "name": "Higher Ground",
+        "url": "https://open.spotify.com/album/0dRIEwA0oz2M9MnlWrNkHa"
       },
       "artists": [
         {
-          "name": "The Bellamy Brothers",
-          "url": "https://open.spotify.com/artist/5iB5AWIa7qreioi0AF3Bxa"
+          "name": "Tammy Wynette",
+          "url": "https://open.spotify.com/artist/1LFKKuzn302wp15dYH28id"
         }
       ],
-      "duration_ms": 196826,
-      "name": "Let Your Love Flow",
-      "url": "https://open.spotify.com/track/064SVQsmWl5EF0zahmzkQk"
+      "duration_ms": 205133,
+      "name": "Talkin' to Myself Again",
+      "url": "https://open.spotify.com/track/5whNhiIyzbPFz11Vq1kfFj"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Hysteria",
-        "url": "https://open.spotify.com/album/1ja2qzCrh6bZykcojbZs82"
-      },
-      "artists": [
-        {
-          "name": "Def Leppard",
-          "url": "https://open.spotify.com/artist/6H1RjVyNruCmrBEWRbD0VZ"
-        }
-      ],
-      "duration_ms": 346960,
-      "name": "Love Bites",
-      "url": "https://open.spotify.com/track/4qWizh4UB8BuSypZ3T1zAz"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "I'm Nearly Famous",
-        "url": "https://open.spotify.com/album/3zNPtljTj1NPNfs1H4hEqn"
-      },
-      "artists": [
-        {
-          "name": "Cliff Richard",
-          "url": "https://open.spotify.com/artist/2nvKpWcP8etYTq4JrRiUiy"
-        }
-      ],
-      "duration_ms": 217373,
-      "name": "Devil Woman - 2001 Remaster",
-      "url": "https://open.spotify.com/track/29YcYtqUNLWaYvGVGdYtZy"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "From Langley Park To Memphis",
-        "url": "https://open.spotify.com/album/4yhZQGEEogCoJ0SZ9RTUrv"
-      },
-      "artists": [
-        {
-          "name": "Prefab Sprout",
-          "url": "https://open.spotify.com/artist/4w3QqrcmBv8dasemwBXmxf"
-        }
-      ],
-      "duration_ms": 265466,
-      "name": "Cars and Girls",
-      "url": "https://open.spotify.com/track/755cKP6z9tywIgQpAc3cVV"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Pound Town - EP",
-        "url": "https://open.spotify.com/album/5aHCR84N5N62EPKhxQh1Bi"
-      },
-      "artists": [
-        {
-          "name": "Sexyy Red",
-          "url": "https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A"
-        },
-        {
-          "name": "Tay Keith",
-          "url": "https://open.spotify.com/artist/5xkFVS6IwwgHEAaRzXc9U3"
-        }
-      ],
-      "duration_ms": 129429,
-      "name": "Pound Town",
-      "url": "https://open.spotify.com/track/26cQkxTmCeXaKoOLnIMR26"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Skrilla",
-        "url": "https://open.spotify.com/album/6AzBF6pF1Vtr1muijJ9Nlv"
-      },
-      "artists": [
-        {
-          "name": "Kodak Black",
-          "url": "https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7"
-        }
-      ],
-      "duration_ms": 216189,
-      "name": "Skrilla",
-      "url": "https://open.spotify.com/track/5PyhIVD3WFiEQQTG36Tfch"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "The Singles (Expanded)",
-        "url": "https://open.spotify.com/album/7yZHLfxqiGPbSQLrVJljah"
-      },
-      "artists": [
-        {
-          "name": "Phil Collins",
-          "url": "https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp"
-        }
-      ],
-      "duration_ms": 206360,
-      "name": "Against All Odds (Take a Look at Me Now) - 2016 Remaster",
-      "url": "https://open.spotify.com/track/63CHa6rmamv9OsehkRD8oz"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "MYCELiUM",
-        "url": "https://open.spotify.com/album/70EGm440rh8lEHNCj4NZdX"
-      },
-      "artists": [
-        {
-          "name": "Aluna",
-          "url": "https://open.spotify.com/artist/5ITI6SEoUZMIXXkzCfr4oE"
-        },
-        {
-          "name": "Jayda G",
-          "url": "https://open.spotify.com/artist/3NKVm2Jedcf6ibJr6pMUVx"
-        }
-      ],
-      "duration_ms": 193938,
-      "name": "Mine O Mine",
-      "url": "https://open.spotify.com/track/5ZPqHW450bjKLNqSBT9YlA"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "Greatest Hits",
         "url": "https://open.spotify.com/album/3zHl7v8SJjqKoHZWCszzzn"
@@ -1317,71 +1409,127 @@
       "url": "https://open.spotify.com/track/0dk38kFCydem9YA2NP1RPO"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Some Great Reward (Deluxe)",
-        "url": "https://open.spotify.com/album/5wfikaEZXnQTXWBZ5osw9A"
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
       },
       "artists": [
         {
-          "name": "Depeche Mode",
-          "url": "https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX"
+          "name": "Power Trip",
+          "url": "https://open.spotify.com/artist/3TmaQHOfq1olDKHtE38zYT"
         }
       ],
-      "duration_ms": 231973,
-      "name": "People Are People",
-      "url": "https://open.spotify.com/track/4WoKuMjwJXuy9IqX6AH5JE"
+      "duration_ms": 227253,
+      "name": "Mutual Death Warrant",
+      "url": "https://open.spotify.com/track/6n4qL92ucu2veRX9AcfK80"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Full Moon Fever",
-        "url": "https://open.spotify.com/album/5d71Imt5CIb7LpQwDMQ093"
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
       },
       "artists": [
         {
-          "name": "Tom Petty",
-          "url": "https://open.spotify.com/artist/2UZMlIwnkgAEDBsw1Rejkn"
+          "name": "Overmono",
+          "url": "https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3"
         }
       ],
-      "duration_ms": 247600,
-      "name": "Love Is A Long Road",
-      "url": "https://open.spotify.com/track/4PJEK76V3A1S0XzZJuTWh7"
+      "duration_ms": 181874,
+      "name": "Windsor Drop",
+      "url": "https://open.spotify.com/track/5tsGS0HBAa8S2UYhzm2lPK"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Higher Ground",
-        "url": "https://open.spotify.com/album/0dRIEwA0oz2M9MnlWrNkHa"
+        "name": "Pound Town - EP",
+        "url": "https://open.spotify.com/album/5aHCR84N5N62EPKhxQh1Bi"
       },
       "artists": [
         {
-          "name": "Tammy Wynette",
-          "url": "https://open.spotify.com/artist/1LFKKuzn302wp15dYH28id"
+          "name": "Sexyy Red",
+          "url": "https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A"
+        },
+        {
+          "name": "Tay Keith",
+          "url": "https://open.spotify.com/artist/5xkFVS6IwwgHEAaRzXc9U3"
         }
       ],
-      "duration_ms": 205133,
-      "name": "Talkin' to Myself Again",
-      "url": "https://open.spotify.com/track/5whNhiIyzbPFz11Vq1kfFj"
+      "duration_ms": 129429,
+      "name": "Pound Town",
+      "url": "https://open.spotify.com/track/26cQkxTmCeXaKoOLnIMR26"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Mosaic",
-        "url": "https://open.spotify.com/album/741fWPbQLcaYT0uVL32KCS"
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
       },
       "artists": [
         {
-          "name": "Wang Chung",
-          "url": "https://open.spotify.com/artist/6Zh3xrWlA0SA9Fsfj9AVwm"
+          "name": "Kodak Black",
+          "url": "https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7"
+        },
+        {
+          "name": "Micha\u00ebl Brun",
+          "url": "https://open.spotify.com/artist/1HcAkAeL4xf02wzAnl7mIV"
         }
       ],
-      "duration_ms": 287360,
-      "name": "Everybody Have Fun Tonight",
-      "url": "https://open.spotify.com/track/6qBSGvyUzqNQv8XtnzCr9n"
+      "duration_ms": 207533,
+      "name": "T\u00e8t Kale Bobis",
+      "url": "https://open.spotify.com/track/4ABAhsJ5JpOE1IpfjNZjyt"
     },
     {
-      "added_at": "2026-11-23 14:39:28",
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "Overmono",
+          "url": "https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3"
+        }
+      ],
+      "duration_ms": 130000,
+      "name": "Granforma",
+      "url": "https://open.spotify.com/track/59RZALeMFV4BryjznfJQYs"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "Overmono",
+          "url": "https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3"
+        }
+      ],
+      "duration_ms": 150240,
+      "name": "Banshee",
+      "url": "https://open.spotify.com/track/6EnDr4PZwYb8B81rjmTyJh"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs"
+      },
+      "artists": [
+        {
+          "name": "Overmono",
+          "url": "https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3"
+        }
+      ],
+      "duration_ms": 166000,
+      "name": "Eighty Eight Comet",
+      "url": "https://open.spotify.com/track/5z0gGwiNYKISAHquuSPvgM"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
       "album": {
         "name": "5 Etwal",
         "url": "https://open.spotify.com/album/6oi3dqGLurce5Cl1vL6rwV"
@@ -1395,38 +1543,6 @@
       "duration_ms": 303576,
       "name": "Child Support",
       "url": "https://open.spotify.com/track/1i4AdS3vkcL1qfWP51RHFu"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Thunder Island",
-        "url": "https://open.spotify.com/album/2ICj5EvbtucP1EeMID4zBj"
-      },
-      "artists": [
-        {
-          "name": "Jay Ferguson",
-          "url": "https://open.spotify.com/artist/3aahGWIXwvG1fxduXjimtl"
-        }
-      ],
-      "duration_ms": 240693,
-      "name": "Thunder Island",
-      "url": "https://open.spotify.com/track/3FkQN4NyCFlfn7fWzBkWCj"
-    },
-    {
-      "added_at": "2026-11-23 14:39:28",
-      "album": {
-        "name": "Hot Together (Expanded Edition)",
-        "url": "https://open.spotify.com/album/3zqXEoZHyNuY83hlQa201O"
-      },
-      "artists": [
-        {
-          "name": "The Pointer Sisters",
-          "url": "https://open.spotify.com/artist/2kreKea2n96dXjcyAU9j5N"
-        }
-      ],
-      "duration_ms": 253480,
-      "name": "Hot Together",
-      "url": "https://open.spotify.com/track/2KWhl75cqqKWEqTIHv1Zsd"
     }
   ],
   "unique_name": "Grand Theft Auto Official Playlist",

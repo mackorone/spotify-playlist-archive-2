@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 25995,
+  "num_followers": 25998,
   "original_name": "This Is Zendaya",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw4OAAAAAADCFq4gfmtwwNexLB5a98FT",
+  "snapshot_id": "aw9fgAAAAABrWlYbpVJ/W749jsSK4zIj",
   "tracks": [
     {
       "added_at": null,
@@ -396,9 +396,9 @@
           "url": "https://open.spotify.com/artist/6sCbFbEjbYepqswM1vWjjs"
         }
       ],
-      "duration_ms": 253346,
-      "name": "Fireflies",
-      "url": "https://open.spotify.com/track/6GjGwc7oCLRSo6pcTCjGab"
+      "duration_ms": 177586,
+      "name": "Scared",
+      "url": "https://open.spotify.com/track/4zKqkvPSeOa2918BlJJkKH"
     },
     {
       "added_at": null,
@@ -472,9 +472,9 @@
           "url": "https://open.spotify.com/artist/6sCbFbEjbYepqswM1vWjjs"
         }
       ],
-      "duration_ms": 177586,
-      "name": "Scared",
-      "url": "https://open.spotify.com/track/4zKqkvPSeOa2918BlJJkKH"
+      "duration_ms": 253346,
+      "name": "Fireflies",
+      "url": "https://open.spotify.com/track/6GjGwc7oCLRSo6pcTCjGab"
     },
     {
       "added_at": null,
@@ -556,13 +556,17 @@
       },
       "artists": [
         {
+          "name": "Bella Thorne",
+          "url": "https://open.spotify.com/artist/58AqJv0sDFPFnnBcLT8eeX"
+        },
+        {
           "name": "Zendaya",
           "url": "https://open.spotify.com/artist/6sCbFbEjbYepqswM1vWjjs"
         }
       ],
-      "duration_ms": 196026,
-      "name": "Beat Of My Drum",
-      "url": "https://open.spotify.com/track/3kQof6BTRSz9eo0e8E0mSU"
+      "duration_ms": 187813,
+      "name": "This is My Dance Floor",
+      "url": "https://open.spotify.com/track/6A4t0Qss5Azkt2D7n0XbFJ"
     },
     {
       "added_at": null,
@@ -628,17 +632,13 @@
       },
       "artists": [
         {
-          "name": "Bella Thorne",
-          "url": "https://open.spotify.com/artist/58AqJv0sDFPFnnBcLT8eeX"
-        },
-        {
           "name": "Zendaya",
           "url": "https://open.spotify.com/artist/6sCbFbEjbYepqswM1vWjjs"
         }
       ],
-      "duration_ms": 187813,
-      "name": "This is My Dance Floor",
-      "url": "https://open.spotify.com/track/6A4t0Qss5Azkt2D7n0XbFJ"
+      "duration_ms": 196026,
+      "name": "Beat Of My Drum",
+      "url": "https://open.spotify.com/track/3kQof6BTRSz9eo0e8E0mSU"
     }
   ],
   "unique_name": "This Is Zendaya",

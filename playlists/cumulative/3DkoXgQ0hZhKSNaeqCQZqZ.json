@@ -8619,6 +8619,24 @@
     },
     {
       "album": {
+        "name": "Play",
+        "url": "https://open.spotify.com/album/3tav90QrTPlCbSxddlkOOz"
+      },
+      "artists": [
+        {
+          "name": "Zenny",
+          "url": "https://open.spotify.com/artist/5SMFP03GsMF9j28hEzbdQM"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126973,
+      "name": "Play",
+      "url": "https://open.spotify.com/track/55TXO58el98epYoNBXcydl"
+    },
+    {
+      "album": {
         "name": "Playwright Metro",
         "url": "https://open.spotify.com/album/0cKSiLGcZv6c1SO4qKpdel"
       },

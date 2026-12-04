@@ -2,9 +2,9 @@
 
 ### [R&Beats](https://open.spotify.com/playlist/37i9dQZF1DX8DvacitluwF)
 
-> The best in South African and international R&B\. Cover: siinaye
+> The best in South African and international R&B\. Cover: Becca Hatch
 
-708 songs - 1 day 14 hr 15 min
+710 songs - 1 day 14 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -198,7 +198,7 @@
 | [Falling For You](https://open.spotify.com/track/1KgqMmNUqRdXqZhR4PXtg8) | [Ashanti](https://open.spotify.com/artist/5rkVyNGXEgeUqKkB5ccK83) | [Falling For You](https://open.spotify.com/album/74LaE3Z8eYdY9KlHjTXCVm) | 3:19 | 2023-10-12 | 2023-10-20 |
 | [FALLING FOR YOU](https://open.spotify.com/track/6DmwKKCAlA8aKoaB4O7vFd) | [Kashcpt](https://open.spotify.com/artist/2QRB0fbCA9ZCwe67h96PNs) | [LOVE LETTERS](https://open.spotify.com/album/0MDMXbXsB0P15a8piifP7W) | 2:47 | 2024-09-02 | 2024-09-12 |
 | [Falling or flying](https://open.spotify.com/track/4CNZbr3dSioXNk5bJE46XQ) | [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [falling or flying](https://open.spotify.com/album/3cCpJc6LhvskN7i9w3WkaA) | 3:24 | 2023-10-12 | 2024-01-26 |
-| [Fantasy](https://open.spotify.com/track/1YJEJBI6bt4v29CeN9f9Pd) | [KLA](https://open.spotify.com/artist/1LUV99kWKMrRaP1bViUquo) | [Here I Go Again](https://open.spotify.com/album/1plTKl8NLgovl2mrFAlrCO) | 3:04 | 2026-11-05 |  |
+| [Fantasy](https://open.spotify.com/track/1YJEJBI6bt4v29CeN9f9Pd) | [KLA](https://open.spotify.com/artist/1LUV99kWKMrRaP1bViUquo) | [Here I Go Again](https://open.spotify.com/album/1plTKl8NLgovl2mrFAlrCO) | 3:04 | 2026-11-05 | 2026-12-04 |
 | [Far Away](https://open.spotify.com/track/6SZremAYMTpoOpdMTWZXUC) | [Asaiowé](https://open.spotify.com/artist/6S2sQGQVsc7BzhaRzCrN4W) | [Far Away](https://open.spotify.com/album/3AYsgCOHt0Gv7nVYQBH2zD) | 3:06 | 2025-04-03 | 2025-04-25 |
 | [Far Away](https://open.spotify.com/track/0mgGRppM3zT42tslWmduUU) | [RUVA](https://open.spotify.com/artist/1WsTxIReCRobQIcvlFDul3) | [from RUVA to El Roi](https://open.spotify.com/album/4GuSLW3DJtppiGMUQq5Pz7) | 3:53 | 2024-05-09 | 2024-08-31 |
 | [Fashion](https://open.spotify.com/track/6Qo7qjGij0dOtoyVN9c3UK) | [Mannywellz](https://open.spotify.com/artist/3fP3g1UvspOUHoeT4QUoLL) | [Mr Oúlala](https://open.spotify.com/album/2uFpZj1OcVRJlnSMs0Zlby) | 2:29 | 2023-11-16 | 2024-03-15 |
@@ -388,7 +388,7 @@
 | [Made For Me \(with Mariah Carey\)](https://open.spotify.com/track/7A237bWglHPhH3nKGgBsRr) | [Muni Long](https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6), [Mariah Carey](https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ) | [Made For Me \(with Mariah Carey\)](https://open.spotify.com/album/7kLt47kt9E31gqRepjHIn7) | 3:09 | 2024-05-23 | 2024-09-03 |
 | [Makazana](https://open.spotify.com/track/4gLkYD4KVDd88vuqfZiAyu) | [Maglera Doe Boy](https://open.spotify.com/artist/1UXX0jyiEJK15VdkmzYD9L) | [Diaspora](https://open.spotify.com/album/3ka1FUfKS7x0Nw2YFd6Pdf) | 4:43 | 2025-06-13 | 2025-06-20 |
 | [Make it Dance](https://open.spotify.com/track/6aRy4VrwPBPieVKhaVCg5A) | [Nanette](https://open.spotify.com/artist/3A0q16ucjDcK0IhftrLYA8) | [Painfully Happy](https://open.spotify.com/album/6VLAPA4OpFBrPoLZp46FGH) | 3:04 | 2026-02-13 | 2026-02-20 |
-| [Make It Right](https://open.spotify.com/track/3uWZInj0LhM1SKBcL25HE2) | [Lekan](https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv) | [Make It Right](https://open.spotify.com/album/0G261JpPvWe41UOUsIUyZJ) | 3:14 | 2025-08-08 |  |
+| [Make It Right](https://open.spotify.com/track/3uWZInj0LhM1SKBcL25HE2) | [Lekan](https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv) | [Make It Right](https://open.spotify.com/album/0G261JpPvWe41UOUsIUyZJ) | 3:14 | 2025-08-08 | 2026-12-04 |
 | [Make It Up To You \(feat\. Ayra Starr\)](https://open.spotify.com/track/2Ujhdpqhj6MnXELN0GAx0x) | [Khalid](https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny), [Ayra Starr](https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq) | [Sincere \(Deluxe\)](https://open.spotify.com/album/1E8QXt1GZK0g2SC2JDK4ZE) | 2:31 | 2024-12-06 | 2025-06-28 |
 | [Make Me Forget](https://open.spotify.com/track/7pY0MF6y9pNpzxv7uTCJzD) | [Muni Long](https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6) | [Make Me Forget](https://open.spotify.com/album/59CeMWslDVrFULYoxotqRl) | 3:58 | 2024-05-31 | 2024-09-03 |
 | [Malachite & Melanin](https://open.spotify.com/track/33xk4xuYcwQMveDF8izXGM) | [Nalu](https://open.spotify.com/artist/591xpLmcojVwIHCiMVQ3dq) | [Malachite & Melanin](https://open.spotify.com/album/5DlsJvgrLnpND9qwJdbszM) | 3:42 | 2024-09-02 | 2024-09-12 |
@@ -415,6 +415,7 @@
 | [Miss Hot July](https://open.spotify.com/track/5G0D3brLRJ0dJLceAZwlfD) | [Elmiene](https://open.spotify.com/artist/2CLclpIC43fLzsYq6LQvlL) | [Heat The Streets](https://open.spotify.com/album/3NVOdBALj1yRrX73ctK2FB) | 3:21 | 2025-09-18 |  |
 | [Misscomplicationship \- Yolophonik Remix](https://open.spotify.com/track/1ik3F9WhLYRnFroYW3pzyJ) | [Retro Vibe](https://open.spotify.com/artist/6YwTq9An1a91MBtsBMVC4d), [Gemma Fassie](https://open.spotify.com/artist/19dvqSl1KGxLWkMSfJgZSS), [Yolophonik](https://open.spotify.com/artist/3LwIKF4bPDZylPWbHlNeOf) | [Misscomplicationship \(Yolophonik Remix\)](https://open.spotify.com/album/21BfqyBwOTN8auNDYdIFRq) | 3:34 | 2024-08-30 | 2024-09-03 |
 | [Mistaken](https://open.spotify.com/track/46oTVNwE53JTMCfydvCEo3) | [Libianca](https://open.spotify.com/artist/7kjSuFGKhLm8b5qXoMhRkJ), [Oxlade](https://open.spotify.com/artist/3WTrdbZU99dgTtt3ZkyamT), [Chlöe](https://open.spotify.com/artist/1FtBEIWAwvw5ymBen5GICR) | [Walk Away](https://open.spotify.com/album/43KVGBDB2ZcuLZy8ousRcc) | 3:41 | 2024-02-08 | 2024-04-26 |
+| [Monaco \(feat\. Ashley Walters\)](https://open.spotify.com/track/3O1hiL1MsZ3JinPJgMpqHT) | [Hunter Rose](https://open.spotify.com/artist/2G6bNldbTZU1viUkX5Myuq), [Ashley Walters](https://open.spotify.com/artist/6YHM1vRoDQZuS7GLVx7qVO) | [Monaco \(feat\. Ashley Walters\)](https://open.spotify.com/album/4k8s4ggFJW6ugg8iK97hLz) | 3:26 | 2026-12-04 |  |
 | [MOOD SWINGS](https://open.spotify.com/track/5U5O7intqiRyiTX8exgicn) | [FLVME](https://open.spotify.com/artist/6WYEyvdqJYDfptrY1ePU7r), [Ben September](https://open.spotify.com/artist/1wAVD7w8mfrKNxpfe8dGEq) | [THE LOST PACK:, Vol\. 1](https://open.spotify.com/album/5SfFh6PssLFqOWJL5Ws54Q) | 2:56 | 2025-06-13 | 2025-06-20 |
 | [MORE](https://open.spotify.com/track/56Oe9EY7yofIzej5nin0qa) | [Hunter Rose](https://open.spotify.com/artist/2G6bNldbTZU1viUkX5Myuq), [Maloon TheBoom](https://open.spotify.com/artist/66xnl7wTIoeKdJV2YblQp4) | [MORE](https://open.spotify.com/album/2OUisYCs0NRCPFbbPCI7qX) | 2:20 | 2024-02-22 | 2024-07-27 |
 | [MORNING DEW \(DONK\)](https://open.spotify.com/track/4ZYlzwjjAJrflwWg4DJTlT) | [Beyoncé](https://open.spotify.com/artist/6vWDO969PvNqNYHIOW5v0m) | [MORNING DEW \(DONK\)](https://open.spotify.com/album/5RfHUCfMuzunNhUZslZfjJ) | 4:03 | 2026-07-10 |  |
@@ -609,6 +610,7 @@
 | [Sweetness \(feat\. Leon Thomas\)](https://open.spotify.com/track/0YEN61J5AvIRxRalXKQqBM) | [Elmiene](https://open.spotify.com/artist/2CLclpIC43fLzsYq6LQvlL), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Sweetness \(feat\. Leon Thomas\)](https://open.spotify.com/album/4gUzNgnWO30XubUBBsLxLE) | 4:11 | 2024-05-16 | 2024-08-31 |
 | [Sycamore Tree](https://open.spotify.com/track/1qHDg5ObxDpRZjoqPQGIyK) | [Khamari](https://open.spotify.com/artist/6kmDosYCYjFQtywDq0DLPZ) | [Sycamore Tree](https://open.spotify.com/album/43aG2nFhrrTXHXjJR2KoFR) | 3:35 | 2025-06-20 | 2025-12-05 |
 | [SYMPHONY](https://open.spotify.com/track/3Zbn9QI4ErtDqBrhQGudMy) | [Oxii Moron](https://open.spotify.com/artist/1eMXbPuLhjzGuW8I2p2XXX) | [The Decompress \(Solace Edition\)](https://open.spotify.com/album/2sc5qvyUNxiAIqtc6sqy6w) | 2:48 | 2024-11-11 | 2025-04-25 |
+| [T\-Shirt](https://open.spotify.com/track/7j0VmIMmeVAiwON43u5ReL) | [Becca Hatch](https://open.spotify.com/artist/1ypgMpyZkcMwXMkWuNFwyg) | [T\-Shirt](https://open.spotify.com/album/6rS3N5pgHTpUwf5PA6gCor) | 3:05 | 2026-12-04 |  |
 | [TABOO](https://open.spotify.com/track/17NLXL91ilTSQWEBRVbBGY) | [Isaiah Falls](https://open.spotify.com/artist/0ocxWXtgr9tJW60xV5ZufT) | [TABOO](https://open.spotify.com/album/68ug4QKhy15hepdgMMRo10) | 2:45 | 2026-04-09 |  |
 | [TAI CHI](https://open.spotify.com/track/6sVUbgavTwgtgWZCOlMBU0) | [Sasha Keable](https://open.spotify.com/artist/7MxGWmiAbqjNOGmj23wbWf) | [TAI CHI](https://open.spotify.com/album/1ZRziooGZ1d7PIa7QIE5Hd) | 3:14 | 2025-12-11 |  |
 | [Take It](https://open.spotify.com/track/60BmYE0G5451D7LwIqO7md) | [Maya Amolo](https://open.spotify.com/artist/6e6TdjEmxMCM5CFNrEfX3H) | [Take It](https://open.spotify.com/album/3WF1FIQKr2vlPcxoPc6zgn) | 2:30 | 2024-06-13 | 2024-09-03 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXby9Yl80gEWW.md) - [plain]
 
 > No words, just chops\. Cover: Bryan Sutton
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,636 likes - 75 songs - 4 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,635 likes - 75 songs - 4 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -80,8 +80,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXby9Yl80gEWW.md) - [plain]
 | 70 | [Airish](https://open.spotify.com/track/5EKdXtNDjqg03nXf8H5IUr) | [Alison Brown](https://open.spotify.com/artist/01ts5a7R3WkeE2oKIouXEK) | [The Song of the Banjo](https://open.spotify.com/album/0DZIOJ6PXVnNQANiA7VJaJ) | 4:17 |
 | 71 | [Bon Aqua Blues](https://open.spotify.com/track/0SE1Y1MCWtKm88IeqjnDoL) | [Tony Trischka](https://open.spotify.com/artist/1NjpWti9GnUtjjC2XV7UJK) | [Double Banjo Bluegrass Spectacular](https://open.spotify.com/album/4tIGzvCcfoHTYI8nlzPwch) | 3:00 |
 | 72 | [Stoney Lonesome](https://open.spotify.com/track/6wmLGKJaPON9dZW0o4QuuG) | [Noam Pikelny](https://open.spotify.com/artist/33bp8SqQpV7SzeYxSj714C) | [Noam Pikelny Plays Kenny Baker Plays Bill Monroe](https://open.spotify.com/album/0KjAr1ZXTIKoxcto5e51jP) | 3:41 |
-| 73 | [Concrete and Steel](https://open.spotify.com/track/4py2tahEW31c0KfKIZFVE1) | [Off the Rails](https://open.spotify.com/artist/5IQJ1whqwZ6KxBfEhTwAQn) | [Concrete and Steel](https://open.spotify.com/album/0T9mLuAz73gyFfAiyEBfCD) | 4:11 |
-| 74 | [It's A String Thing](https://open.spotify.com/track/4c26BHbxtSuWTYdiRvyQ15) | [The Grascals](https://open.spotify.com/artist/7si9bAnJcqPoR30spNu9tm) | [Up All Night](https://open.spotify.com/album/1MKqppAnggvYNrKE2HGILZ) | 3:53 |
+| 73 | [It's A String Thing](https://open.spotify.com/track/4c26BHbxtSuWTYdiRvyQ15) | [The Grascals](https://open.spotify.com/artist/7si9bAnJcqPoR30spNu9tm) | [Up All Night](https://open.spotify.com/album/1MKqppAnggvYNrKE2HGILZ) | 3:53 |
+| 74 | [Concrete and Steel](https://open.spotify.com/track/4py2tahEW31c0KfKIZFVE1) | [Off the Rails](https://open.spotify.com/artist/5IQJ1whqwZ6KxBfEhTwAQn) | [Concrete and Steel](https://open.spotify.com/album/0T9mLuAz73gyFfAiyEBfCD) | 4:11 |
 | 75 | [Donner Pass](https://open.spotify.com/track/1gavgGR6CXhtXbeJMLxWnQ) | [Benson](https://open.spotify.com/artist/6bPV28MZGhKrAelauCkYto), [Wayne Benson](https://open.spotify.com/artist/64RUphSmKMjOuGBDbTs3Ac), [Kristin Scott Benson](https://open.spotify.com/artist/7GmvUtieBmMajFTqGY7WVD) | [Donner Pass](https://open.spotify.com/album/1pUHvl6AWvntcSdQ7Bfdpx) | 4:43 |
 
 Snapshot ID: `AAAAAG5kolYBSoI6pxLyDaG3bUyQ3Mid`

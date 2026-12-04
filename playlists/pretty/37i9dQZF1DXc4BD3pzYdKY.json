@@ -1,47 +1,31 @@
 {
   "description": "The best of Christian Rap & Hip Hop today.  Cover: Jackie Hill Perry",
-  "num_followers": 304689,
+  "num_followers": 304700,
   "original_name": "Verse for Verse",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFg4s6xjFpildLiSlRHXybjX3Z+x",
+  "snapshot_id": "AAAAAHzaEbkOy86vQLdfaerfdeASIcQU",
   "tracks": [
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
-        "name": "Still Blameless",
-        "url": "https://open.spotify.com/album/6C8AJpmnVUfCsgYfeox0VJ"
+        "name": "Never Fails",
+        "url": "https://open.spotify.com/album/33pmPDGGVaEXKguHoln4k8"
       },
       "artists": [
         {
-          "name": "Jackie Hill Perry",
-          "url": "https://open.spotify.com/artist/0Lf9qKpKwy6fJtfM7UWLV0"
+          "name": "Jay Prince",
+          "url": "https://open.spotify.com/artist/2TLYSzGyVYkxAgYSCqUnQj"
         }
       ],
-      "duration_ms": 176152,
-      "name": "Ascension",
-      "url": "https://open.spotify.com/track/2gubKNHaXGoyIMNC7X3dBI"
+      "duration_ms": 96000,
+      "name": "Never Fails",
+      "url": "https://open.spotify.com/track/71mQiKxiYZ8FLMyJ2n5e0b"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
-      "album": {
-        "name": "Name On It",
-        "url": "https://open.spotify.com/album/3T0welJCKHKtt36RqCe8jW"
-      },
-      "artists": [
-        {
-          "name": "Th3 Saga",
-          "url": "https://open.spotify.com/artist/7jLwldFATvydUsOIiJV2Lp"
-        }
-      ],
-      "duration_ms": 153617,
-      "name": "Name On It",
-      "url": "https://open.spotify.com/track/29fXwxcKMaR8orYL23KZX6"
-    },
-    {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "MARTY PRESENTS: APOLLO RECORDS - NOT 4 $ALE",
         "url": "https://open.spotify.com/album/44TPL87PTCwdxEtCxzJh6v"
@@ -69,7 +53,79 @@
       "url": "https://open.spotify.com/track/2bL5niytXoWnGZIcu3wIjj"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
+      "album": {
+        "name": "Rye",
+        "url": "https://open.spotify.com/album/1RPVRmHRcbsDdPzmU4BMOr"
+      },
+      "artists": [
+        {
+          "name": "Sondae",
+          "url": "https://open.spotify.com/artist/2PCl4hx9Qds8sjcnoWUdqp"
+        }
+      ],
+      "duration_ms": 138240,
+      "name": "Rye",
+      "url": "https://open.spotify.com/track/5itc3SQJZzQehkIYzpqfgu"
+    },
+    {
+      "added_at": "2026-12-04 05:01:50",
+      "album": {
+        "name": "Still Blameless",
+        "url": "https://open.spotify.com/album/6C8AJpmnVUfCsgYfeox0VJ"
+      },
+      "artists": [
+        {
+          "name": "Jackie Hill Perry",
+          "url": "https://open.spotify.com/artist/0Lf9qKpKwy6fJtfM7UWLV0"
+        }
+      ],
+      "duration_ms": 176152,
+      "name": "Ascension",
+      "url": "https://open.spotify.com/track/2gubKNHaXGoyIMNC7X3dBI"
+    },
+    {
+      "added_at": "2026-12-04 05:01:50",
+      "album": {
+        "name": "Betha's Benediction",
+        "url": "https://open.spotify.com/album/6vgjzhN0Vfei0CDd1qLZUD"
+      },
+      "artists": [
+        {
+          "name": "Taelor Gray",
+          "url": "https://open.spotify.com/artist/581tKXVRFKxu6aSyhYMqan"
+        },
+        {
+          "name": "Moral One",
+          "url": "https://open.spotify.com/artist/2W9AGkNm7usxjSDfyvOj6g"
+        },
+        {
+          "name": "Armond Wakeup",
+          "url": "https://open.spotify.com/artist/5a962WiheMVPiXzpt1Vk9s"
+        }
+      ],
+      "duration_ms": 255099,
+      "name": "Betha's Benediction",
+      "url": "https://open.spotify.com/track/7dPAGoPukOFHEaL7xMGFaO"
+    },
+    {
+      "added_at": "2026-12-04 05:01:50",
+      "album": {
+        "name": "Name On It",
+        "url": "https://open.spotify.com/album/3T0welJCKHKtt36RqCe8jW"
+      },
+      "artists": [
+        {
+          "name": "Th3 Saga",
+          "url": "https://open.spotify.com/artist/7jLwldFATvydUsOIiJV2Lp"
+        }
+      ],
+      "duration_ms": 153617,
+      "name": "Name On It",
+      "url": "https://open.spotify.com/track/29fXwxcKMaR8orYL23KZX6"
+    },
+    {
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Life 4 Us",
         "url": "https://open.spotify.com/album/5YHKCQfbmhuYLuUY7mGEB7"
@@ -89,7 +145,7 @@
       "url": "https://open.spotify.com/track/0tQ09MYmUoZH3T3sXCU9Iv"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Prey On Me",
         "url": "https://open.spotify.com/album/2QSRblYd2JeTpBqFJoVSxY"
@@ -105,7 +161,7 @@
       "url": "https://open.spotify.com/track/36qs2G0pM1W7u9cMU7sGt5"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Shall Ever Prosper",
         "url": "https://open.spotify.com/album/4RDEmPRBh1yJLsC8BkYee8"
@@ -121,7 +177,7 @@
       "url": "https://open.spotify.com/track/4Z6utGx3LlrkcD0uRj2B2T"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "5: Who Knows How High?",
         "url": "https://open.spotify.com/album/5jEwDm9MNr00AuomBFz2Ek"
@@ -141,7 +197,7 @@
       "url": "https://open.spotify.com/track/675buGiZqLkuw1dcKOOrK3"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "HOLY!",
         "url": "https://open.spotify.com/album/1oXkc6lq53jVfUi6QMiIIM"
@@ -161,7 +217,7 @@
       "url": "https://open.spotify.com/track/5z76tgBJ6SfnVtjPhZNQ0G"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Christlike University",
         "url": "https://open.spotify.com/album/3kT1WbqtWYdHwaxVF99drM"
@@ -185,7 +241,7 @@
       "url": "https://open.spotify.com/track/3v48H5BPp5eA15XldyfVzw"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "I See God In All",
         "url": "https://open.spotify.com/album/4iHqvH4X6oYfZpZDWJqfJx"
@@ -209,7 +265,7 @@
       "url": "https://open.spotify.com/track/678a9hQpKBEblM6rN3Rcry"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "SEVEN TRUMPETS",
         "url": "https://open.spotify.com/album/3u7jThyNYHSpzijEwahB7U"
@@ -233,7 +289,7 @@
       "url": "https://open.spotify.com/track/0tfXcHME27daKjcHe6qtST"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "HUSTLER",
         "url": "https://open.spotify.com/album/6gD23NP5l6kwQEZ1E4EYNa"
@@ -253,7 +309,7 @@
       "url": "https://open.spotify.com/track/2iLj925d6Wk99MO4Ks7Awt"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "MAD HOUSE II",
         "url": "https://open.spotify.com/album/0rjA4PvLIVR0sFW0cxnOmk"
@@ -273,7 +329,7 @@
       "url": "https://open.spotify.com/track/4dnHhGEfdmPDIrkImja3WG"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "UNDER GOD",
         "url": "https://open.spotify.com/album/0MFs4V0MZWBHWtgqKqHVGr"
@@ -289,7 +345,7 @@
       "url": "https://open.spotify.com/track/5TIU0IXTigWjeBGqsBUnOa"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "RESPECT",
         "url": "https://open.spotify.com/album/08LHHIevBqWo886cpnlp3o"
@@ -305,7 +361,7 @@
       "url": "https://open.spotify.com/track/1SkIYhU12hvP2uzCZoyjAf"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "MAGIC",
         "url": "https://open.spotify.com/album/3eK7zhbnIYFwWbFx92QAEt"
@@ -321,7 +377,7 @@
       "url": "https://open.spotify.com/track/66IPQnicOtJakXgyspQhb0"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Conway Baby",
         "url": "https://open.spotify.com/album/5R3MYPxCwe2XfXPbuDZr31"
@@ -337,7 +393,7 @@
       "url": "https://open.spotify.com/track/4XoTzQx9sd2iWF1PsiNglz"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "He Coming Back",
         "url": "https://open.spotify.com/album/1Z8tV0zKdHZPBhVh7DJDsm"
@@ -353,7 +409,7 @@
       "url": "https://open.spotify.com/track/5TroTsO6UZ3nNVAnrPNsld"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "r n r",
         "url": "https://open.spotify.com/album/43o1Mz3m9QPpytIHrDWb6D"
@@ -369,7 +425,7 @@
       "url": "https://open.spotify.com/track/1I9BMMgS8972CutO5bpL1A"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "OUTSIDE",
         "url": "https://open.spotify.com/album/6aJtzgi55sxdP2g3FH9xEm"
@@ -389,7 +445,7 @@
       "url": "https://open.spotify.com/track/5wYwpgONknz8QpVnY4NHT0"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Birds",
         "url": "https://open.spotify.com/album/4PNf3syXqIrQG4tiUb1yFp"
@@ -409,7 +465,7 @@
       "url": "https://open.spotify.com/track/2Vdx4ZEQE91f2twcVooRTH"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "PROMISE LAND",
         "url": "https://open.spotify.com/album/4UWuBJmG3eAaH9rzS6idl3"
@@ -433,7 +489,7 @@
       "url": "https://open.spotify.com/track/0tkoGzoixZ2tKs7Qh1p5wT"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "George Foreman",
         "url": "https://open.spotify.com/album/7k7WQRQrSU2q7d2QjVtKii"
@@ -449,7 +505,7 @@
       "url": "https://open.spotify.com/track/52S4gaiS6l7ALqFylVLAHg"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "GET LOST",
         "url": "https://open.spotify.com/album/79gaio3WGi8a6HYCxjQfTP"
@@ -465,7 +521,7 @@
       "url": "https://open.spotify.com/track/3SD9g1XzBgvZIqLTIzvuht"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "YEAH YEAH",
         "url": "https://open.spotify.com/album/5pKCqRogkGjiV0sY9XC6Sy"
@@ -489,7 +545,7 @@
       "url": "https://open.spotify.com/track/4eN1ChRskzmDrd6oxlrWUv"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Rap Like A Girl",
         "url": "https://open.spotify.com/album/1IKErIZIef73ccqKw2Qi2p"
@@ -517,7 +573,7 @@
       "url": "https://open.spotify.com/track/2VYlRh24iPOF43M8iCq8of"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "GOD REMEMBERS",
         "url": "https://open.spotify.com/album/3LfF8iTHuM24FU7eFe345p"
@@ -533,7 +589,7 @@
       "url": "https://open.spotify.com/track/1cPGZTXaqLFj6nveTU26T1"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Super Power II Pack",
         "url": "https://open.spotify.com/album/3Aw2bB8g0D80ysihK9G68K"
@@ -553,7 +609,7 @@
       "url": "https://open.spotify.com/track/06GKUmEBjcUAeM0FfbSphf"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "ANGEL ARMIES",
         "url": "https://open.spotify.com/album/4Oz3HNbR1036fe7ErFLcy4"
@@ -577,7 +633,7 @@
       "url": "https://open.spotify.com/track/3dJZ5Mhu7gMMbwBnWNQ7p6"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "SOLDIER",
         "url": "https://open.spotify.com/album/44jOWpwxDWslB23CljxCEv"
@@ -597,7 +653,7 @@
       "url": "https://open.spotify.com/track/2NmD5Hr101CZC5e7fqS7Fn"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "LA VIDA LATINO",
         "url": "https://open.spotify.com/album/6EDvjAqx47Z549Gz8SDNe0"
@@ -613,7 +669,7 @@
       "url": "https://open.spotify.com/track/2PAp65qQraA54M0DvEbSdV"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Lift Me Up",
         "url": "https://open.spotify.com/album/2RzG2BG61ABdIJ8KpezKsX"
@@ -629,7 +685,7 @@
       "url": "https://open.spotify.com/track/2Ggz2AJ3CumtXGZADTFWm3"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Bend Til It Break",
         "url": "https://open.spotify.com/album/6oYIL1ybiYQd0AuBWPJi4c"
@@ -645,7 +701,7 @@
       "url": "https://open.spotify.com/track/4fbQxo7v9HPSxYjcuG3UMv"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "WHAT YOU STANDIN' ON?",
         "url": "https://open.spotify.com/album/1p9fGTAQhndCMetdfelmHI"
@@ -661,7 +717,7 @@
       "url": "https://open.spotify.com/track/4YOGDxOYMP9E8TX8Bt9NGe"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "LIFE AT THE RODEO",
         "url": "https://open.spotify.com/album/5lxuXdi2lohjJ0r86LdUAn"
@@ -677,7 +733,7 @@
       "url": "https://open.spotify.com/track/7BaFPoFBuuP2ZJ7IB7SwrX"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Go",
         "url": "https://open.spotify.com/album/1IZeXqxdZi4M9ivheJUA02"
@@ -693,7 +749,7 @@
       "url": "https://open.spotify.com/track/5qCRn4hcWOnorkTpCvCPem"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "CHILD OF GOD",
         "url": "https://open.spotify.com/album/6XfyZIhSORh5ygv2p7PB18"
@@ -717,7 +773,7 @@
       "url": "https://open.spotify.com/track/2j6TRBOkwFZ3Bm45XllMwp"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "CHUMS!, Vol. 1",
         "url": "https://open.spotify.com/album/2FLgAHtpLNkRUPdjyZDWls"
@@ -741,7 +797,7 @@
       "url": "https://open.spotify.com/track/5Elb2gTXYwBP6QbA18k3kV"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Don't Rob That Man",
         "url": "https://open.spotify.com/album/6XA9clEkBvuBrfXnLaLef5"
@@ -765,7 +821,7 @@
       "url": "https://open.spotify.com/track/4UXe3gT5cmd8otr2pSeL6O"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Loose Canon, Vol. 4",
         "url": "https://open.spotify.com/album/6OkZLiR0MBkYS8qaFNUIRc"
@@ -781,7 +837,7 @@
       "url": "https://open.spotify.com/track/7htAALx5r7yclVr3u5JhXx"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Checking In",
         "url": "https://open.spotify.com/album/0dp2ECJa0bhJQ884rPHlgv"
@@ -797,7 +853,7 @@
       "url": "https://open.spotify.com/track/50MW24b6EAvpY1f8sdp8lt"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Homecoming",
         "url": "https://open.spotify.com/album/0E2ZHqN3Dki8r5aLcZZ94i"
@@ -817,7 +873,7 @@
       "url": "https://open.spotify.com/track/50JnTvGLHvFByTTSQj9Ltp"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "ROTATION",
         "url": "https://open.spotify.com/album/1Wc3tjBRNMCcTuahdL5qJA"
@@ -837,7 +893,7 @@
       "url": "https://open.spotify.com/track/69UjTlu9uahSExZZ4bFwOC"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "CULT CLASSIC VOL.2 (DELUXE)",
         "url": "https://open.spotify.com/album/4ZFezsJ9oFXemsEFqGnb9X"
@@ -857,7 +913,7 @@
       "url": "https://open.spotify.com/track/3t0xE9W17KCKX0R6Ha0gh5"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Everything New!",
         "url": "https://open.spotify.com/album/6ZN8gMlt5JkJ0gH3i8A1PJ"
@@ -873,7 +929,7 @@
       "url": "https://open.spotify.com/track/5OjaxPok6yizxx08OnHGPV"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "YOU CAN ALWAYS COME BACK HOME",
         "url": "https://open.spotify.com/album/2ZKYQ4pgjZ87oMJBhdDV1Q"
@@ -893,7 +949,7 @@
       "url": "https://open.spotify.com/track/1XCWAofU9kAmdHda2dJpbj"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "I WANNNA GO TO HEAVENNN!",
         "url": "https://open.spotify.com/album/2EY1G7Lwig53oYUsPkvHbd"
@@ -913,7 +969,7 @@
       "url": "https://open.spotify.com/track/3ArHlAu2bcGnri2SMbbGDE"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "praise forever.",
         "url": "https://open.spotify.com/album/5GQm3dPBhZXRgyTkeS7uCo"
@@ -933,7 +989,7 @@
       "url": "https://open.spotify.com/track/77l9hPdrWcZpGnM10Whm38"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "116 Summer Twenty-Six",
         "url": "https://open.spotify.com/album/0R2gP7inqX1P9quWNdgmjg"
@@ -953,7 +1009,7 @@
       "url": "https://open.spotify.com/track/5gu6qHSYTQtTFNSxFj9Yrl"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "ALL MY FANS BECAME RAPPERS (DELUXE)",
         "url": "https://open.spotify.com/album/6fm3I2g5gLTKBdlTgmAkPJ"
@@ -973,7 +1029,7 @@
       "url": "https://open.spotify.com/track/6FShfEfRzmXp6eW1dINy1F"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "S2F3",
         "url": "https://open.spotify.com/album/2ZUz5Rr9gRQJoV4NXyjptD"
@@ -989,7 +1045,7 @@
       "url": "https://open.spotify.com/track/6k0HM17E8od9n0LYFqEGlI"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "GODS TIMING",
         "url": "https://open.spotify.com/album/1RcxSF4mUZ9B3tWDbeYE8i"
@@ -1009,7 +1065,7 @@
       "url": "https://open.spotify.com/track/2mULZvDIzuKUyadBj96o0w"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "THIS CANNOT BE SOLD",
         "url": "https://open.spotify.com/album/6FctfrwI7lrtCssXAvqdrC"
@@ -1025,7 +1081,7 @@
       "url": "https://open.spotify.com/track/6MPfLZFTmkhtRsEkPtrkWq"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "THE WORLD IS WATCHING",
         "url": "https://open.spotify.com/album/1kRFMO0oo6kkxjRf5h5IW9"
@@ -1041,7 +1097,7 @@
       "url": "https://open.spotify.com/track/393ncncV4p6He9Rcadoxvk"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "PRAISES",
         "url": "https://open.spotify.com/album/3ptV9Yg8clueXDRPg9UbJi"
@@ -1057,7 +1113,7 @@
       "url": "https://open.spotify.com/track/34t0ep5VWvXuXr3NhqHXQC"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "LA COPA: WORLDWIDE",
         "url": "https://open.spotify.com/album/19YDHa58IeMOVe3OGpopFu"
@@ -1081,7 +1137,7 @@
       "url": "https://open.spotify.com/track/6X1OGo63etHGZXhlC2HzHH"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Swag",
         "url": "https://open.spotify.com/album/0sbdaDWuHIVrp2ietacoyg"
@@ -1101,7 +1157,7 @@
       "url": "https://open.spotify.com/track/2nO9Cn93hBPjQ40zdpwHGa"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Dance Like David",
         "url": "https://open.spotify.com/album/0SE7b5oxuWuVu99tQYMi0Z"
@@ -1117,7 +1173,7 @@
       "url": "https://open.spotify.com/track/7C57mf9RevN9zFLwh9GhLa"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "11:59",
         "url": "https://open.spotify.com/album/4BfOfVIwfiBBjRj5SqJiqk"
@@ -1149,7 +1205,7 @@
       "url": "https://open.spotify.com/track/5SCFTCw6k5NQLwZTeNBhpF"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "400 Down",
         "url": "https://open.spotify.com/album/6PXoM9qRW5BiS3WpEGKasf"
@@ -1165,7 +1221,7 @@
       "url": "https://open.spotify.com/track/1g4IKIdKCx12iox1JPD6bR"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "PASS THE BLESSINGS",
         "url": "https://open.spotify.com/album/15Z1azNj9eUvdEUx4tEP80"
@@ -1185,7 +1241,7 @@
       "url": "https://open.spotify.com/track/4po7k2hurPAWWDqtNUSdii"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "N.L.L.Y",
         "url": "https://open.spotify.com/album/0yNYzNavsai2Rj0p0Y9R3e"
@@ -1201,7 +1257,7 @@
       "url": "https://open.spotify.com/track/6GkSuVt98hzriYQgyyUSeB"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "COULD BE TONIGHT",
         "url": "https://open.spotify.com/album/0Ujfh65wzIk5dRJQ4pIiLf"
@@ -1217,7 +1273,7 @@
       "url": "https://open.spotify.com/track/7oTqtx0H1pivN32cEqMBNQ"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "WOW",
         "url": "https://open.spotify.com/album/7n8eQqwrJOVISqECjVV6do"
@@ -1237,7 +1293,7 @@
       "url": "https://open.spotify.com/track/3d373YpARRmF7kQ3fN9o4z"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "NEED YOU (feat. Lecrae)",
         "url": "https://open.spotify.com/album/0Tbu8F2IMjm6QRtns8ONqp"
@@ -1257,7 +1313,7 @@
       "url": "https://open.spotify.com/track/0rsHiyVj4Jo919pZ4nYaYy"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "CONTAGIOUS",
         "url": "https://open.spotify.com/album/2CSHie0AwgLENxL03AoPtF"
@@ -1273,7 +1329,7 @@
       "url": "https://open.spotify.com/track/3R7VE3XT5UKbvppwN1jKqp"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "How Much I Score",
         "url": "https://open.spotify.com/album/6QelEV3rPQnxOhL66RXcAD"
@@ -1293,7 +1349,7 @@
       "url": "https://open.spotify.com/track/2XkD2ONDjNXuzhyMDSijRJ"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Sober Society Remix 2",
         "url": "https://open.spotify.com/album/3mfFdPOIHokg9du3BJLmB3"
@@ -1329,7 +1385,7 @@
       "url": "https://open.spotify.com/track/2PoOBa2sSujuUCoOxKSHXo"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Keep Ya Head Up",
         "url": "https://open.spotify.com/album/7JQCfiJ4JK9ibIf674Ntqj"
@@ -1349,7 +1405,7 @@
       "url": "https://open.spotify.com/track/2nSHEOD88Yv4WyaFF3p9sq"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "GET THE TABLES",
         "url": "https://open.spotify.com/album/3q69IgBIYsu95OxhepUi40"
@@ -1373,7 +1429,7 @@
       "url": "https://open.spotify.com/track/6zlPHn6wW5yxffhUIs6Xio"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Big Brother (Remix)",
         "url": "https://open.spotify.com/album/7k5oIQc1ZTtpL1Y5v03UJC"
@@ -1393,7 +1449,7 @@
       "url": "https://open.spotify.com/track/2EVJ3XFbgJUYpr6EHGuDaG"
     },
     {
-      "added_at": "2026-11-20 13:38:48",
+      "added_at": "2026-12-04 05:01:50",
       "album": {
         "name": "Come to me",
         "url": "https://open.spotify.com/album/2Il5I8aJW4zTbirPM1eItB"
@@ -1407,38 +1463,6 @@
       "duration_ms": 148615,
       "name": "Come To Me",
       "url": "https://open.spotify.com/track/3FOnm1j0dQGaJcVRWdLePE"
-    },
-    {
-      "added_at": "2026-11-20 13:38:48",
-      "album": {
-        "name": "CHOSEN",
-        "url": "https://open.spotify.com/album/0afpI85zO7cNvtzDPf79mB"
-      },
-      "artists": [
-        {
-          "name": "Ryan Trey",
-          "url": "https://open.spotify.com/artist/5YHM0i7v5TqqibZhS0YiuX"
-        }
-      ],
-      "duration_ms": 139881,
-      "name": "CHOSEN",
-      "url": "https://open.spotify.com/track/4iIcEBdkPvbr17YttcTOAW"
-    },
-    {
-      "added_at": "2026-11-20 13:38:48",
-      "album": {
-        "name": "MAC",
-        "url": "https://open.spotify.com/album/2bOFrOLf6CMDWHYOJ5tLC9"
-      },
-      "artists": [
-        {
-          "name": "Dell Mac",
-          "url": "https://open.spotify.com/artist/1EswPCHgI3tydeJlDVMEFl"
-        }
-      ],
-      "duration_ms": 171200,
-      "name": "ALPHA OMEGA",
-      "url": "https://open.spotify.com/track/5YPscbKN2dnhwWBFc0CEfL"
     }
   ],
   "unique_name": "Verse for Verse",

@@ -4,7 +4,7 @@
 
 > Die besten Neuheiten von Alt\-Pop bis Indie\-Rock\. Cover: Balu Brigada
 
-3,652 songs - 8 day 18 hr 15 min
+3,653 songs - 8 day 18 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -659,6 +659,7 @@
 | [confession](https://open.spotify.com/track/41mNpjh7C4mAzAHXOiA0fn) | [girl in red](https://open.spotify.com/artist/3uwAm6vQy7kWPS2bciKWx9) | [confession](https://open.spotify.com/album/20leNPAVftANfsWCY2hCfJ) | 1:24 | 2025-02-27 | 2025-03-21 |
 | [Confession](https://open.spotify.com/track/17L0KdnNNbo0NJidlZCIRy) | [Jacob Alon](https://open.spotify.com/artist/6wef18QJfuh9f0C4v3TEVH) | [Confession](https://open.spotify.com/album/1Uy1ll941yX4mbbqW7Kyn8) | 4:32 | 2024-11-14 | 2024-12-13 |
 | [Confidence](https://open.spotify.com/track/6nvG4xm7xrTFeHOQkbOEj1) | [My Ugly Clementine](https://open.spotify.com/artist/5PLynKfQumQiB3ihXcG28Y) | [Confidence](https://open.spotify.com/album/6Wi1VvGkKgSuZLD5cXVBpK) | 3:08 | 2026-04-23 | 2026-05-22 |
+| [Contra Guns](https://open.spotify.com/track/0DITZCsjVP4T87pmfwJ8BZ) | [Jamie T](https://open.spotify.com/artist/3Rsr4Z96O6U3lToOiV3zBh) | [Ghosts \(100 Days of Morning\) \[Deluxe Edition\]](https://open.spotify.com/album/2NsR3uAIVE0dzyd6EMsY4J) | 2:33 | 2026-12-04 |  |
 | [Control](https://open.spotify.com/track/674JYSvMnOFtky6ZQSfeJC) | [Coach Party](https://open.spotify.com/artist/4trP4C2bZ0TqMUxw0tLRAZ) | [Caramel](https://open.spotify.com/album/4MPKYvLAMqP8NoKIVdjrcR) | 2:55 | 2025-09-25 | 2025-10-10 |
 | [Control](https://open.spotify.com/track/0akKL1hulKVS09ExZAZg41) | [JAWNY](https://open.spotify.com/artist/25pd339V2rRJo84USlcSRP) | [Control](https://open.spotify.com/album/4vLb4rjKhWOcrW4xFKm4iK) | 3:48 | 2025-03-27 | 2025-04-25 |
 | [Control](https://open.spotify.com/track/0pdoZhLBiQccQ4Lbd8yGzO) | [Nick Ward](https://open.spotify.com/artist/1JjlFdZ1LKxyQ8moqDOmS9) | [Control](https://open.spotify.com/album/55LPwJ8TYpTkKqFDgDRaOT) | 3:08 | 2024-08-22 | 2024-09-13 |

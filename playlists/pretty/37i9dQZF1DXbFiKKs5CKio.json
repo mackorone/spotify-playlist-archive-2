@@ -1,12 +1,12 @@
 {
   "description": "Muito romance, groove suave e R&B feitos no Brasil. ",
-  "num_followers": 73762,
+  "num_followers": 73761,
   "original_name": "su\u00edte.",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHgkscMoDjWb54y39hn0XhoYZfdk",
+  "snapshot_id": "AAAAAFT/sbtykxe2t56jBFe2LMr7X5qM",
   "tracks": [
     {
       "added_at": "2026-11-27 03:01:43",
@@ -671,6 +671,22 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
+        "name": "Esse \u00c9 Meu Mundo Deluxe (DELUXE)",
+        "url": "https://open.spotify.com/album/5WcwM4mohIDlkFdcRwsHfJ"
+      },
+      "artists": [
+        {
+          "name": "Paige",
+          "url": "https://open.spotify.com/artist/1XqfMFbATKSRu5nDy2AZO9"
+        }
+      ],
+      "duration_ms": 183750,
+      "name": "Azul",
+      "url": "https://open.spotify.com/track/1nsjzuCsNlpx2fk0rkcr87"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
         "name": "V\u00edcios q eu gosto",
         "url": "https://open.spotify.com/album/5VabHZWJ63oMysUQC7ULsN"
       },
@@ -723,18 +739,22 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "Esse \u00c9 Meu Mundo Deluxe (DELUXE)",
-        "url": "https://open.spotify.com/album/5WcwM4mohIDlkFdcRwsHfJ"
+        "name": "(Des)conectar",
+        "url": "https://open.spotify.com/album/57phCII157BEvM0camoMvd"
       },
       "artists": [
         {
-          "name": "Paige",
-          "url": "https://open.spotify.com/artist/1XqfMFbATKSRu5nDy2AZO9"
+          "name": "LAN",
+          "url": "https://open.spotify.com/artist/0ASWGhrmkvvEO5dOj0Cj5o"
+        },
+        {
+          "name": "Beb\u00e9",
+          "url": "https://open.spotify.com/artist/3u7JauDo3fDN6HBNtRTAFu"
         }
       ],
-      "duration_ms": 183750,
-      "name": "Azul",
-      "url": "https://open.spotify.com/track/1nsjzuCsNlpx2fk0rkcr87"
+      "duration_ms": 200217,
+      "name": "(Des)conectar",
+      "url": "https://open.spotify.com/track/5TxpANIiDUqlJamIHZcO31"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -755,26 +775,6 @@
       "duration_ms": 172653,
       "name": "Tudo o Que Sou",
       "url": "https://open.spotify.com/track/0pc7uFEfMbjbU8KIQdTfU0"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
-        "name": "(Des)conectar",
-        "url": "https://open.spotify.com/album/57phCII157BEvM0camoMvd"
-      },
-      "artists": [
-        {
-          "name": "LAN",
-          "url": "https://open.spotify.com/artist/0ASWGhrmkvvEO5dOj0Cj5o"
-        },
-        {
-          "name": "Beb\u00e9",
-          "url": "https://open.spotify.com/artist/3u7JauDo3fDN6HBNtRTAFu"
-        }
-      ],
-      "duration_ms": 200217,
-      "name": "(Des)conectar",
-      "url": "https://open.spotify.com/track/5TxpANIiDUqlJamIHZcO31"
     },
     {
       "added_at": "2026-11-27 03:01:43",

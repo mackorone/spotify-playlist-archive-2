@@ -11958,10 +11958,6 @@
         {
           "name": "NAZZZ",
           "url": "https://open.spotify.com/artist/6wTmJT0q2BgbcGTYRxEI9j"
-        },
-        {
-          "name": "Marcelo Oquendo",
-          "url": "https://open.spotify.com/artist/7reoMoPFieTkZgSztB0fzt"
         }
       ],
       "date_added": "2026-12-03",
@@ -17707,6 +17703,24 @@
     },
     {
       "album": {
+        "name": "ARKITEKTURA",
+        "url": "https://open.spotify.com/album/5S8Z2vDYWQxlNwokhs5VKR"
+      },
+      "artists": [
+        {
+          "name": "IZARO",
+          "url": "https://open.spotify.com/artist/2brDaxeIxhXevIcKDrGMAb"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186866,
+      "name": "Sol en la piel",
+      "url": "https://open.spotify.com/track/1oRdObZKB1L2G5mlliIxdk"
+    },
+    {
+      "album": {
         "name": "Soldado Herido",
         "url": "https://open.spotify.com/album/2ufrduUFGxNZqrXlt2bXrY"
       },
@@ -19346,24 +19360,6 @@
       "duration_ms": 160124,
       "name": "TRABAJAR EN VERANO",
       "url": "https://open.spotify.com/track/6lTJGk4VIeMViR74OiCzsT"
-    },
-    {
-      "album": {
-        "name": "ARKITEKTURA",
-        "url": "https://open.spotify.com/album/5S8Z2vDYWQxlNwokhs5VKR"
-      },
-      "artists": [
-        {
-          "name": "IZARO",
-          "url": "https://open.spotify.com/artist/2brDaxeIxhXevIcKDrGMAb"
-        }
-      ],
-      "date_added": "2026-12-03",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 12",
-      "url": "https://open.spotify.com/track/1oRdObZKB1L2G5mlliIxdk"
     },
     {
       "album": {

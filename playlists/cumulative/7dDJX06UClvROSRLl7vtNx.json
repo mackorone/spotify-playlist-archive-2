@@ -2143,6 +2143,24 @@
     },
     {
       "album": {
+        "name": "back to u",
+        "url": "https://open.spotify.com/album/2bNoAgoDzPmFPmdha2fI7g"
+      },
+      "artists": [
+        {
+          "name": "j\u00fcnn",
+          "url": "https://open.spotify.com/artist/1CLWdsKEaYZAiQAf8iv0vU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145714,
+      "name": "back to u",
+      "url": "https://open.spotify.com/track/0FmuQSfoc0cGmGbnNi77OQ"
+    },
+    {
+      "album": {
         "name": "Back Together",
         "url": "https://open.spotify.com/album/5cNPNZNIGwg3Zm00CcnB8h"
       },
@@ -32188,7 +32206,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-05",
+      "date_removed": null,
       "duration_ms": 135737,
       "name": "Waiting For Love",
       "url": "https://open.spotify.com/track/2NAxj0kJqrYswoMPLWcnwt"

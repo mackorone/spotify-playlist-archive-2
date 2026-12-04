@@ -785,6 +785,28 @@
     },
     {
       "album": {
+        "name": "Area 51",
+        "url": "https://open.spotify.com/album/0xbUJSj0z43fgIUCEr3cmJ"
+      },
+      "artists": [
+        {
+          "name": "Cheema Y",
+          "url": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt"
+        },
+        {
+          "name": "Gur Sidhu",
+          "url": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147581,
+      "name": "Ghost",
+      "url": "https://open.spotify.com/track/2XGq7b9C2P2eErFfJbS3Xt"
+    },
+    {
+      "album": {
         "name": "GIVE IT BACK",
         "url": "https://open.spotify.com/album/5xWHmiobO7M4dtfLPu8KVu"
       },
@@ -1573,6 +1595,24 @@
     },
     {
       "album": {
+        "name": "Only Dose",
+        "url": "https://open.spotify.com/album/7anm9MHd8AthJXSYPGobLj"
+      },
+      "artists": [
+        {
+          "name": "Jind Universe",
+          "url": "https://open.spotify.com/artist/5KmFbbptaZhEtmMibvibUE"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177961,
+      "name": "Only Dose",
+      "url": "https://open.spotify.com/track/1hOfoNUeYGSZLnORSks4Sn"
+    },
+    {
+      "album": {
         "name": "HOME RULE",
         "url": "https://open.spotify.com/album/7rfuzG3gpHNpvWRY5H40ct"
       },
@@ -1766,7 +1806,7 @@
       ],
       "date_added": "2025-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 181578,
       "name": "Rumal Reshmi",
       "url": "https://open.spotify.com/track/6cFwgWimXnQGdGrvgmrouA"
@@ -2308,7 +2348,7 @@
       ],
       "date_added": "2025-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 118561,
       "name": "WEEKEND",
       "url": "https://open.spotify.com/track/48etPdlHxXdmOEVB7xf334"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbMH2jvi6jvjk.md) - [plain]
 
 > Your daily update of the most played tracks right now \- South Africa.
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,967 likes - 50 songs - 4 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,972 likes - 50 songs - 4 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbMH2jvi6jvjk.md) - [plain]
 | 49 | [Macheleni](https://open.spotify.com/track/1OxylTR62SMRiHI3zsWRD8) | [PLG Chanty](https://open.spotify.com/artist/0iy6SpAZnBvSYpBw2bFoUQ), [Gusba Banana](https://open.spotify.com/artist/0JQngxUcKlWPmUklxDidWb), [Primo ZA](https://open.spotify.com/artist/1bdFOgbMj88P4JSQURSjlT) | [Macheleni](https://open.spotify.com/album/0SbBAoofs5o6x6TVzGAhil) | 4:26 |
 | 50 | [Ngithathiwe](https://open.spotify.com/track/7nFewePsCT0FJpIfKkVZsP) | [Zee Nxumalo](https://open.spotify.com/artist/5m5lgddffBHA2pv0m5E2Ro), [Funky Qla](https://open.spotify.com/artist/1raznef8uIDK0SAlPabb86), [Dlala Thukzin](https://open.spotify.com/artist/5kmceQl1Y7lveTVbcy5ycD) | [Izinja Zam: Vol\. I](https://open.spotify.com/album/0HQLuYklJlPPnAH4Fk3IsH) | 5:41 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

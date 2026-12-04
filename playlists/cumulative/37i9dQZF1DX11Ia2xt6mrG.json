@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-13",
-  "description": "Descubre lo m\u00e1s fresco de la electr\u00f3nica mexicana. Andruss en portada.",
+  "description": "Descubre lo m\u00e1s fresco de la electr\u00f3nica mexicana. Sussie 4 en portada.",
   "name": "electro mx ",
   "tracks": [
     {
@@ -532,7 +532,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 158400,
       "name": "Anestesia",
       "url": "https://open.spotify.com/track/1mjapXQHm6DapzTlGNKdBi"
@@ -2766,6 +2766,28 @@
       "duration_ms": 285663,
       "name": "Du\u00e9rmete Clavel - Mzclbr Remix",
       "url": "https://open.spotify.com/track/2BeiDGmAUqpF18Y5ufTAxw"
+    },
+    {
+      "album": {
+        "name": "D\u00e9jame Verte",
+        "url": "https://open.spotify.com/album/0Sc70e4YI3D0yxPIQJD5kj"
+      },
+      "artists": [
+        {
+          "name": "Sussie 4",
+          "url": "https://open.spotify.com/artist/62r23J4b195KwCZIpRB2Jb"
+        },
+        {
+          "name": "Ghost Lat1No",
+          "url": "https://open.spotify.com/artist/4opLmSGPdgBa0ZAhcLXyV5"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191220,
+      "name": "D\u00e9jame Verte",
+      "url": "https://open.spotify.com/track/1XvEd1HRqMVDn4liukwLIm"
     },
     {
       "album": {
@@ -5286,7 +5308,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 205714,
       "name": "Let's Go Baby",
       "url": "https://open.spotify.com/track/7BJDiHdcaLP3coxS1X0qwX"
@@ -5584,7 +5606,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 411428,
       "name": "Loca",
       "url": "https://open.spotify.com/track/3w9wX79Ge3WTtxub4mwAlb"
@@ -6641,6 +6663,28 @@
     },
     {
       "album": {
+        "name": "No Me Va a Bajar !",
+        "url": "https://open.spotify.com/album/7brzFMNxDe2BAPHaTXlO5d"
+      },
+      "artists": [
+        {
+          "name": "Nulkra!",
+          "url": "https://open.spotify.com/artist/6XNXxN63Q4sZjHUz8pPBlL"
+        },
+        {
+          "name": "Vyrum Foster",
+          "url": "https://open.spotify.com/artist/5iwmcMJpbQuNFucPavs0bU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224015,
+      "name": "No Me Va a Bajar !",
+      "url": "https://open.spotify.com/track/6uniEpRg479rHWQ5UwDDgI"
+    },
+    {
+      "album": {
         "name": "No Quiero Ser",
         "url": "https://open.spotify.com/album/1CuQVVHLLaq1jwttcXnhYk"
       },
@@ -7006,6 +7050,32 @@
       "duration_ms": 179393,
       "name": "Otro D\u00eda M\u00e1s Sin Verte",
       "url": "https://open.spotify.com/track/56mAedN59bwu682vv75u7y"
+    },
+    {
+      "album": {
+        "name": "Ouro Preto",
+        "url": "https://open.spotify.com/album/1IY80pwKXf5AutK0ozlcdL"
+      },
+      "artists": [
+        {
+          "name": "Pato Shoucair",
+          "url": "https://open.spotify.com/artist/5PBJkBd4ipAxK7D36jkJNC"
+        },
+        {
+          "name": "BELCAST",
+          "url": "https://open.spotify.com/artist/4fSRUQ3o9t33hv8MFyGo7Z"
+        },
+        {
+          "name": "Velabeats",
+          "url": "https://open.spotify.com/artist/7JY2JDS3flgpRm8rrpss5W"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174146,
+      "name": "Ouro Preto",
+      "url": "https://open.spotify.com/track/4wW1fTjC897Y4t9awm45FF"
     },
     {
       "album": {
@@ -8148,7 +8218,7 @@
       ],
       "date_added": "2024-02-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 142677,
       "name": "RAYBEN CAP 6: EL DANZ\u00d3N",
       "url": "https://open.spotify.com/track/4n6JiKIrQ6ORMMYurmU2mr"
@@ -11154,7 +11224,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 89076,
       "name": "Zara Funk",
       "url": "https://open.spotify.com/track/79YW9j7NRgoRs5DsJGhz0M"

@@ -2,7 +2,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EIduFnvvSSrDi.md) - [plain]
 
 ### [Pirate Mix](https://open.spotify.com/playlist/37i9dQZF1EIduFnvvSSrDi)
 
-> Pirate music for you\. Also try <a href="spotify:playlist:37i9dQZF1EIgLvVMhbEg5g">sea shanties</a>, <a href="spotify:playlist:37i9dQZF1EQkX7iYiWyxlk">folk</a>, <a href="spotify:playlist:37i9dQZF1EIhia6L7054jp">medieval</a>, <a href="spotify:playlist:37i9dQZF1EIfCbCpwLkfVz">renaissance</a>, <a href="spotify:playlist:37i9dQZF1EQcAnxYY2ZXzJ">soundtrack</a>
+> Pirate music for you\. Also try <a href="spotify:playlist:37i9dQZF1EIgLvVMhbEg5g">sea shanties</a>, <a href="spotify:playlist:37i9dQZF1EQkX7iYiWyxlk">folk</a>, <a href="spotify:playlist:37i9dQZF1EIfCbCpwLkfVz">renaissance</a>, <a href="spotify:playlist:37i9dQZF1EIhia6L7054jp">medieval</a>, <a href="spotify:playlist:37i9dQZF1EQcAnxYY2ZXzJ">soundtrack</a>
 
 [Spotify](https://open.spotify.com/user/spotify) - 0 likes - 50 songs - 2 hr 39 min
 

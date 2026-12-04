@@ -1,6 +1,6 @@
 {
   "description": "Martin Garrix & Aitana, Karol G & La Obsesi\u00f3n, Ozuna & De La Rose, Morad y m\u00e1s novedades de la semana.",
-  "num_followers": 419944,
+  "num_followers": 420141,
   "original_name": "Novedades Viernes Espa\u00f1a",
   "owner": {
     "name": "Spotify",
@@ -327,6 +327,26 @@
     {
       "added_at": "2026-12-03 23:02:41",
       "album": {
+        "name": "CANDELA",
+        "url": "https://open.spotify.com/album/1ydx8dgUaHteMYSrQbZbvR"
+      },
+      "artists": [
+        {
+          "name": "YOVNGCHIMI",
+          "url": "https://open.spotify.com/artist/4aSlfXDn9R60UlbZEboBUy"
+        },
+        {
+          "name": "Rauw Alejandro",
+          "url": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
+        }
+      ],
+      "duration_ms": 214716,
+      "name": "CANDELA",
+      "url": "https://open.spotify.com/track/3Ax3SHv0xfaaB2pcwDxiVD"
+    },
+    {
+      "added_at": "2026-12-03 23:02:41",
+      "album": {
         "name": "\u00bfQu\u00e9 Es La Felicidad?",
         "url": "https://open.spotify.com/album/5dCOna86dbqIk8YDWfNFU7"
       },
@@ -408,8 +428,8 @@
           "url": "https://open.spotify.com/artist/0OzDyhPnwvUVGRNWrVILlg"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 16",
+      "duration_ms": 208788,
+      "name": "FLAMENC\u00daRAME",
       "url": "https://open.spotify.com/track/2x0D8i150nlK16YDtIj6c5"
     },
     {
@@ -676,8 +696,8 @@
           "url": "https://open.spotify.com/artist/2brDaxeIxhXevIcKDrGMAb"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 12",
+      "duration_ms": 186866,
+      "name": "Sol en la piel",
       "url": "https://open.spotify.com/track/1oRdObZKB1L2G5mlliIxdk"
     },
     {
@@ -779,6 +799,26 @@
       "duration_ms": 148151,
       "name": "PA LA RACHA",
       "url": "https://open.spotify.com/track/4sFQqyquK64ZK0FjxjVsh2"
+    },
+    {
+      "added_at": "2026-12-03 23:02:41",
+      "album": {
+        "name": "SEXTO SENTIDO",
+        "url": "https://open.spotify.com/album/16bLEquATjiEIMglXXUDwj"
+      },
+      "artists": [
+        {
+          "name": "Ela Taubert",
+          "url": "https://open.spotify.com/artist/5xS8cfsAaFyy188dNJGDbM"
+        },
+        {
+          "name": "Zhamira ",
+          "url": "https://open.spotify.com/artist/2IdDxiUkjLI0WfypRO1Rh3"
+        }
+      ],
+      "duration_ms": 149175,
+      "name": "ME GUSTAS",
+      "url": "https://open.spotify.com/track/3Ti6jMv7fOX8eW3F97tn8o"
     },
     {
       "added_at": "2026-12-03 23:02:41",
@@ -1488,8 +1528,8 @@
           "url": "https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 4",
+      "duration_ms": 166000,
+      "name": "ur over reactin",
       "url": "https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7"
     },
     {
@@ -1502,10 +1542,6 @@
         {
           "name": "NAZZZ",
           "url": "https://open.spotify.com/artist/6wTmJT0q2BgbcGTYRxEI9j"
-        },
-        {
-          "name": "Marcelo Oquendo",
-          "url": "https://open.spotify.com/artist/7reoMoPFieTkZgSztB0fzt"
         }
       ],
       "duration_ms": 160057,

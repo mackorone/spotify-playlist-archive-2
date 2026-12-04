@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-03-20",
-  "description": "Dale play y que la m\u00fasica te acompa\u00f1e  \ud83d\udcf8 Morat",
+  "description": "Dale play y que la m\u00fasica te acompa\u00f1e  \ud83d\udcf8 Rusherking",
   "name": "Radio Pop",
   "tracks": [
     {
@@ -1536,7 +1536,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 198634,
       "name": "cafe",
       "url": "https://open.spotify.com/track/2IUa9mMpG9ihnVM9V5vvpy"
@@ -3658,6 +3658,24 @@
       "duration_ms": 203666,
       "name": "Forget Me",
       "url": "https://open.spotify.com/track/3iHzKA9HlXf5wsGdsrsnSA"
+    },
+    {
+      "album": {
+        "name": "Friends and Lovers",
+        "url": "https://open.spotify.com/album/4heYMcNSKGlBmnm6kYLhyx"
+      },
+      "artists": [
+        {
+          "name": "Rusherking",
+          "url": "https://open.spotify.com/artist/3Apb2lGmGJaBmr0TTBJvIZ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158029,
+      "name": "Friends and Lovers",
+      "url": "https://open.spotify.com/track/0QRbb9XrIYZECU7mutfpV0"
     },
     {
       "album": {

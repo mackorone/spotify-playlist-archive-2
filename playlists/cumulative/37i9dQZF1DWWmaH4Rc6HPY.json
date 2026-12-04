@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-10-15",
-  "description": "\u00a1Rock para cantar en todos lados! Plastilina Mosh en portada.",
+  "description": "\u00a1Rock para cantar en todos lados! Sabino en portada.",
   "name": "Pop Rock Latino",
   "tracks": [
     {
@@ -624,7 +624,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 242898,
       "name": "Arjona ten\u00eda raz\u00f3n",
       "url": "https://open.spotify.com/track/1VQhliz9HXeM9dS0rz0wHX"
@@ -2097,6 +2097,24 @@
     },
     {
       "album": {
+        "name": "El Fin del Mundo",
+        "url": "https://open.spotify.com/album/1bCtPN3IQzBheW7XoPOW5n"
+      },
+      "artists": [
+        {
+          "name": "Sabino",
+          "url": "https://open.spotify.com/artist/0zgFL90nGTrH2iOMD8Vysy"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215342,
+      "name": "El Fin del Mundo",
+      "url": "https://open.spotify.com/track/59qRZF8bauRtXDjKWh0Rof"
+    },
+    {
+      "album": {
         "name": "El Retorno",
         "url": "https://open.spotify.com/album/3wLN5TGDfK414XeVjrfvEm"
       },
@@ -2559,6 +2577,28 @@
     },
     {
       "album": {
+        "name": "Atemporal",
+        "url": "https://open.spotify.com/album/6yLjV4O3zWnrPBHsseQqMq"
+      },
+      "artists": [
+        {
+          "name": "Motel",
+          "url": "https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU"
+        },
+        {
+          "name": "Ana Sofi W.",
+          "url": "https://open.spotify.com/artist/2lyO70w7by5Ekhac2H6zS0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201532,
+      "name": "Fr\u00e1gil",
+      "url": "https://open.spotify.com/track/0GHQNyuCOEQfzu5y8u4KYT"
+    },
+    {
+      "album": {
         "name": "Fr\u00e1gil (Ac\u00fastico)",
         "url": "https://open.spotify.com/album/5pSWTmKOjHKFAI4DI4OydD"
       },
@@ -2838,7 +2878,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 230944,
       "name": "Invierno",
       "url": "https://open.spotify.com/track/73kXFm32hBAmAGRodgXull"
@@ -2990,6 +3030,24 @@
       "duration_ms": 225480,
       "name": "La Herida",
       "url": "https://open.spotify.com/track/1TmGgQDLKQHm2GzGDjsnFd"
+    },
+    {
+      "album": {
+        "name": "Y PARA VOS TAMBI\u00c9N AMOR - Vol.1 #poprock",
+        "url": "https://open.spotify.com/album/7EpX5jx19KaJbOGdgk2l8U"
+      },
+      "artists": [
+        {
+          "name": "Ian Lucas",
+          "url": "https://open.spotify.com/artist/4Y5ngKq3InS4UveL0Sp7Ik"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156000,
+      "name": "LA LUZ",
+      "url": "https://open.spotify.com/track/5FzyD5GM0dSHs3usDiqJOq"
     },
     {
       "album": {
@@ -3852,7 +3910,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 240191,
       "name": "Miau Miau No. 4",
       "url": "https://open.spotify.com/track/49VmS4Lr9lwsYgHGqu9CIi"
@@ -4086,6 +4144,24 @@
       "duration_ms": 158155,
       "name": "M\u00e9xico",
       "url": "https://open.spotify.com/track/1aByOuYpAC4LQtdn1Az3ky"
+    },
+    {
+      "album": {
+        "name": "Nada es para siempre",
+        "url": "https://open.spotify.com/album/3FLSIk9lLlNd8mtiDiGtEi"
+      },
+      "artists": [
+        {
+          "name": "Macario Mart\u00ednez",
+          "url": "https://open.spotify.com/artist/228pVneav5qwbCGQrrqQo4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207476,
+      "name": "Nada es para siempre",
+      "url": "https://open.spotify.com/track/33CX8uIjgt88svbJjbPS8T"
     },
     {
       "album": {
@@ -5358,7 +5434,7 @@
       ],
       "date_added": "2025-05-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 267238,
       "name": "Quiero saber si es amor (feat. Joy)",
       "url": "https://open.spotify.com/track/7eCEgiZZkQXtLtfZWaOBOv"
@@ -5380,7 +5456,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 241904,
       "name": "Quiero un Camino (feat. Coti)",
       "url": "https://open.spotify.com/track/4J8S9x6Iz5i75HFz2EH7la"
@@ -6258,6 +6334,28 @@
       "duration_ms": 235360,
       "name": "S\u00f3lo Qu\u00e9date En Silencio",
       "url": "https://open.spotify.com/track/2yqqGDKsgqw27XvnBCgXwD"
+    },
+    {
+      "album": {
+        "name": "Tal Para Cual",
+        "url": "https://open.spotify.com/album/1ItataI0UwsJRVF4ojXarM"
+      },
+      "artists": [
+        {
+          "name": "Elefante",
+          "url": "https://open.spotify.com/artist/5oYHL2SijkMY52gKIhYJNb"
+        },
+        {
+          "name": "Reyli Barba",
+          "url": "https://open.spotify.com/artist/69BUYvpG9MbjCyIZfsFdhJ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214986,
+      "name": "Tal Para Cual",
+      "url": "https://open.spotify.com/track/5KezpWrhtkuy32i9QrNldH"
     },
     {
       "album": {

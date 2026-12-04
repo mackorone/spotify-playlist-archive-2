@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbL3J0k32lWnN.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Denmark.
 
-[Spotify](https://open.spotify.com/user/spotify) - 247,952 likes - 50 songs - 2 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 247,950 likes - 50 songs - 2 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,9 +54,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbL3J0k32lWnN.md) - [plain]
 | 44 | [Jul i Angora](https://open.spotify.com/track/4LTUBsLeIn8qcopkFwhwK9) | [Drengene Fra Angora](https://open.spotify.com/artist/14Yvg4O01WlpP3Jm2AP6oI) | [Drengene fra Angora](https://open.spotify.com/album/3j5ZmMOvu5P8YmWLCST4fk) | 3:59 |
 | 45 | [Thank God It's Christmas](https://open.spotify.com/track/2AEjZQblAZwdbcYA1qiexM) | [Queen](https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d) | [The Works \(Deluxe Edition\)](https://open.spotify.com/album/3AAxdMZmzwyUyzoTO1iKiV) | 4:22 |
 | 46 | [Housewife](https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0) | [Tate McRae](https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym) | [Housewife](https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl) | 3:28 |
-| 47 | [HERE \(For Christmas\)](https://open.spotify.com/track/1Cth2nNUYYfCiSoIei6rCi) | [Lukas Graham](https://open.spotify.com/artist/25u4wHJWxCA9vO0CzxAbK7) | [HERE \(For Christmas\)](https://open.spotify.com/album/1a8Dr6FUUhI7Z6dqSxS8hA) | 4:00 |
-| 48 | [Julefeber](https://open.spotify.com/track/07q8J1HMwIfSO6TrPaZHWd) | [Oh Land](https://open.spotify.com/artist/46CuxapoPjUfIOiXdNq7qM) | [Julefeber](https://open.spotify.com/album/6MDY6h8rVoFbOwaFNvaLeq) | 3:26 |
+| 47 | [HERE \(For Christmas\)](https://open.spotify.com/track/13S94fbOuw2M66UchaCz2k) | [Lukas Graham](https://open.spotify.com/artist/25u4wHJWxCA9vO0CzxAbK7) | [HERE \(For Christmas\)](https://open.spotify.com/album/0i2Nwoa1gnjMmD6s6TLPiT) | 4:00 |
+| 48 | [Julefeber](https://open.spotify.com/track/0Q7nzEj102gwTkql3azU8p) | [Oh Land](https://open.spotify.com/artist/46CuxapoPjUfIOiXdNq7qM) | [Julefeber](https://open.spotify.com/album/5E2eGqW0ehrhvxFAqEtu0o) | 3:26 |
 | 49 | [Tidsrejsen 2 \(Fra DRs Julekalender\)](https://open.spotify.com/track/6GYyME16S63CNvpx75DkTu) | [Caroline Castell](https://open.spotify.com/artist/4vRpu2xRHEtlmBoI5nsK7P), [Jonah Blacksmith](https://open.spotify.com/artist/3oM2douHxNqMYMbRNkT1tr), [DR1](https://open.spotify.com/artist/4msQIJ6QzKD5XFMM4xmWnz) | [Tidsrejsen 2 \(Fra DRs Julekalender\)](https://open.spotify.com/album/7JZ4LVXVknd0tevLeQiBGf) | 3:33 |
 | 50 | [Music All Over Her Body](https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8) | [Finn Askew](https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X) | [Music All Over Her Body](https://open.spotify.com/album/4JFxbRpXOCpwTX17AVL9qP) | 2:33 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

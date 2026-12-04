@@ -4,7 +4,7 @@
 
 > Summer 2026 Beach Lounge Music, Ibiza, sunset vibes, Background Music, Pool Lounge, Hotel Lounge, Tropical chill house,Beach Party\. For submissions: j\-dosch@freenet.de
 
-1,567 songs - 2 day 19 hr 24 min
+1,568 songs - 2 day 19 hr 27 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -103,6 +103,7 @@
 | [Back To Her](https://open.spotify.com/track/0Q4uYxQsR4UwtGeD0RwE3I) | [Calm Springs](https://open.spotify.com/artist/1pd4wbq23IikAfw2CYSRTb), [Mallou](https://open.spotify.com/artist/0shRX1S8qo6p32ErP9OWwP) | [Back To Her](https://open.spotify.com/album/0zioG5RWfiauUDKd7vnzsW) | 2:41 | 2026-06-19 |  |
 | [Back to Summer](https://open.spotify.com/track/4YdF8yF2eKomyElIdMD4Vr) | [Batu Onat](https://open.spotify.com/artist/7aOWtkVztALwRvuLWDPC0p) | [Back to Summer](https://open.spotify.com/album/585JNE5aaruJLObK5M6Srj) | 2:51 | 2023-09-22 | 2024-01-03 |
 | [Back To The Sun](https://open.spotify.com/track/1cd3tQ5tB7V81PQhDOWUfY) | [Mellowdy](https://open.spotify.com/artist/2qcHi6YzCJYvbHIs0jvHGc) | [Back To The Sun](https://open.spotify.com/album/7yQluEMVJbUbve5i1TT0RM) | 2:15 | 2024-07-05 | 2024-10-09 |
+| [back to u](https://open.spotify.com/track/0FmuQSfoc0cGmGbnNi77OQ) | [jünn](https://open.spotify.com/artist/1CLWdsKEaYZAiQAf8iv0vU) | [back to u](https://open.spotify.com/album/2bNoAgoDzPmFPmdha2fI7g) | 2:25 | 2026-12-04 |  |
 | [Back Together](https://open.spotify.com/track/4keNkIArCVOlbvjd6uwvTm) | [EFA](https://open.spotify.com/artist/1Xg5tMFTyvI9QTMVltBcjy), [Lacey](https://open.spotify.com/artist/0jrXDZPbZ53MWEkAR5Gghz) | [Back Together](https://open.spotify.com/album/5cNPNZNIGwg3Zm00CcnB8h) | 2:14 | 2025-03-01 | 2025-08-25 |
 | [Bad Decisions](https://open.spotify.com/track/3ZcVGhvL3aBpi1xOEXQOCf) | [The kid in blue](https://open.spotify.com/artist/0RMiVWe4b7wnzAFwgFBUfD), [Alberto Ciccarini](https://open.spotify.com/artist/3zw2PGpf4w7YefHvDAdcyS) | [Bad Decisions](https://open.spotify.com/album/7BE7KNkXja4YdvMFxibaBa) | 2:07 | 2026-01-29 | 2026-08-17 |
 | [Bad Luck](https://open.spotify.com/track/0rxPGcTaSNgrlcqkLekb5l) | [Toby Rose](https://open.spotify.com/artist/0j6SFwrb6jmolrDLHRugcJ), [One Trick Pony](https://open.spotify.com/artist/4xxlgFFZpjIrQr9FiFttBG) | [Bad Luck](https://open.spotify.com/album/5CtkqFUtwlGydki6X4mlUX) | 2:19 | 2026-04-05 | 2026-05-25 |
@@ -1440,7 +1441,7 @@
 | [Waiting](https://open.spotify.com/track/5k3RMe4baRts3LhPnPvMw6) | [Lucien](https://open.spotify.com/artist/5qmHB3aI1CfoYudcfOdgod) | [Waiting](https://open.spotify.com/album/1iUHEqjU8i2nKxyxLVGGLl) | 2:34 | 2026-01-30 | 2026-03-11 |
 | [Waiting For](https://open.spotify.com/track/6WqVq2NOScKWQVlSwkPVj5) | [Eijk](https://open.spotify.com/artist/3xpqgW506tvkpYpP57a1IM), [CLOVER](https://open.spotify.com/artist/0RUPz70lvFw5gQ6Yye9nSC) | [Waiting For](https://open.spotify.com/album/4bs49fjwyDPQDYsPn5Qvji) | 2:24 | 2024-07-19 | 2024-09-16 |
 | [Waiting For A Better Day](https://open.spotify.com/track/7FYeUV7zqjm7nFNC32g6BY) | [SITHEA](https://open.spotify.com/artist/3GfjLgEICYvQCBdjVmZZdu) | [Waiting For A Better Day](https://open.spotify.com/album/0ulaHvKhk79OWZ12gmZDtO) | 2:37 | 2023-09-22 | 2025-01-06 |
-| [Waiting For Love](https://open.spotify.com/track/2NAxj0kJqrYswoMPLWcnwt) | [Steam Phunk](https://open.spotify.com/artist/4cRXBNKXZ5vfw2IidDobcZ), [Idun Nicoline](https://open.spotify.com/artist/72QjpaY1mSltWRHfWXGmMr) | [Waiting For Love](https://open.spotify.com/album/4rmXQjXfK8CyPtAcYxO8VJ) | 2:15 | 2026-05-15 | 2026-07-05 |
+| [Waiting For Love](https://open.spotify.com/track/2NAxj0kJqrYswoMPLWcnwt) | [Steam Phunk](https://open.spotify.com/artist/4cRXBNKXZ5vfw2IidDobcZ), [Idun Nicoline](https://open.spotify.com/artist/72QjpaY1mSltWRHfWXGmMr) | [Waiting For Love](https://open.spotify.com/album/4rmXQjXfK8CyPtAcYxO8VJ) | 2:15 | 2026-05-15 |  |
 | [Waiting For The Sunshine](https://open.spotify.com/track/5h2qSYxnAvuks0uSxYwqdO) | [DeejaVu](https://open.spotify.com/artist/3mvjFFkdgBRCeaSu51XM30) | [Waiting For The Sunshine](https://open.spotify.com/album/0fvkFKhbHkTMLXiABhAGBN) | 2:36 | 2025-05-11 | 2026-10-12 |
 | [Waiting For The Sunshine](https://open.spotify.com/track/0HG5g1sSgJwTnmNqiZ0VRc) | [Nico Sol](https://open.spotify.com/artist/2YCUMKtJeXKE4mseMN8tVJ) | [Waiting For The Sunshine](https://open.spotify.com/album/6kuRT71E2I1JKa1p9mGriy) | 2:05 | 2026-11-05 |  |
 | [Waiting For Tonight](https://open.spotify.com/track/6eKxQoGNNxvHy8R2W0Pmlg) | [TWOPILOTS](https://open.spotify.com/artist/6tV2P2SciHytsSDufKr57B) | [Waiting For Tonight](https://open.spotify.com/album/0FIsdHoYo4lGHTJwvz5y67) | 2:33 | 2024-09-29 | 2026-07-06 |

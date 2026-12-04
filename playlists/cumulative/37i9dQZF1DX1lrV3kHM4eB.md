@@ -4,11 +4,12 @@
 
 > Heroes assemble\. Ignite the Battle\. The official music from Marvel Rivals.
 
-51 songs - 1 hr 56 min
+52 songs - 1 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [Birnin T'Challa](https://open.spotify.com/track/3cUyDiZQRhe5x4FyKGQIPM) | [Budapest Symphony Orchestra](https://open.spotify.com/artist/4yrzlxPNm4ulLRpn5wmEAX), [Masahiro Aoki](https://open.spotify.com/artist/2OGeK7XBy4ObBkOjc1k5j5), [Mohau Moahloli](https://open.spotify.com/artist/5T6QfZwTVa3PsLeKtVcFkc), [Fancy Galada](https://open.spotify.com/artist/4PTtLcQ9MHO55WpWXH08V6), [MoNceba Gongxeka](https://open.spotify.com/artist/7rJ8rFiQu0zfCEOFtG6KbV), [Sky Dladla](https://open.spotify.com/artist/5fVFNboenCkqXUJZVIg5kh) | [MARVEL Rivals: Galactic Tunes \(Original Video Game Soundtrack\)](https://open.spotify.com/album/0ePNu2alh0TEiA8rQifAy1) | 1:57 | 2026-02-13 |  |
+| [Doomsday](https://open.spotify.com/track/6acrekYEzNAcMnf6zF42we) | [ATEEZ](https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L) | [Doomsday \(From "MARVEL Rivals: Galactic Tunes Vol\. 3"\)](https://open.spotify.com/album/4Jwhfk6wfFj48ceVxSlj0M) | 3:15 | 2026-12-04 |  |
 | [Essence of Evil](https://open.spotify.com/track/4fbAavbiMSF1JMLp8Ek9Qp) | [Budapest Symphony Orchestra](https://open.spotify.com/artist/4yrzlxPNm4ulLRpn5wmEAX), [Masahiro Aoki](https://open.spotify.com/artist/2OGeK7XBy4ObBkOjc1k5j5) | [MARVEL Rivals: Galactic Tunes \(Original Video Game Soundtrack\)](https://open.spotify.com/album/0ePNu2alh0TEiA8rQifAy1) | 2:04 | 2026-02-13 |  |
 | [Eternal Night Falls](https://open.spotify.com/track/0qgPBoKbpKqx8dHiI1ntT6) | [Budapest Symphony Orchestra](https://open.spotify.com/artist/4yrzlxPNm4ulLRpn5wmEAX), [Sofia Session Orchestra & Choir](https://open.spotify.com/artist/0NjDCY24Iq0uyFnv2ngP7k), [Amanda Achen](https://open.spotify.com/artist/3O5CsKfeQzMKYqbQVqHa9Y), [Masahiro Aoki](https://open.spotify.com/artist/2OGeK7XBy4ObBkOjc1k5j5) | [MARVEL Rivals: Galactic Tunes Vol\. 2 \(Original Video Game Soundtrack\)](https://open.spotify.com/album/5NbExStJilMIhbL3gfiE7M) | 2:34 | 2026-02-13 |  |
 | [Fate of Both Worlds](https://open.spotify.com/track/5j25ptO6RabkHagGT5vNjp) | [Lemon](https://open.spotify.com/artist/41IlsPSepdWSyCG6inOjqQ) | [MARVEL Rivals: Galactic Tunes \(Original Video Game Soundtrack\)](https://open.spotify.com/album/0ePNu2alh0TEiA8rQifAy1) | 3:46 | 2026-02-13 |  |

@@ -547,6 +547,32 @@
     },
     {
       "album": {
+        "name": "Arturo M\u00e1rquez: Danz\u00f3n No. 2 (Arr. for Violin and Piano by Arturo M\u00e1rquez)",
+        "url": "https://open.spotify.com/album/7woHgOHzXEN2nFWOeKmE0T"
+      },
+      "artists": [
+        {
+          "name": "Arturo M\u00e1rquez",
+          "url": "https://open.spotify.com/artist/6R2JGjQ4DM6iCPUAbhjnKZ"
+        },
+        {
+          "name": "Anne Akiko Meyers",
+          "url": "https://open.spotify.com/artist/3zwc3op5xOGjJSRjlALDlK"
+        },
+        {
+          "name": "Max Levinson",
+          "url": "https://open.spotify.com/artist/1L8ofoma4P0psv9M0ANzbP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 617333,
+      "name": "Danz\u00f3n No. 2 (Arr. for Violin and Piano by Arturo M\u00e1rquez)",
+      "url": "https://open.spotify.com/track/16GfHuXDcY1j3a0oD0V9in"
+    },
+    {
+      "album": {
         "name": "Mirages",
         "url": "https://open.spotify.com/album/2PbunvB8s3yhSWd868cYZ2"
       },

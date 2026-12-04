@@ -4,7 +4,7 @@
 
 > Celebrate the Holiday Season with your favorite country artists\. Cover: Dan + Shay
 
-367 songs - 19 hr 55 min
+370 songs - 20 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -20,6 +20,7 @@
 | [All I Want for Christmas is You](https://open.spotify.com/track/5a6Nppm9XECvayvkbMDUlU) | [Morgan Evans](https://open.spotify.com/artist/6fzQ81ouajOEFqCIB9VwrS) | [All I Want for Christmas is You](https://open.spotify.com/album/2WXAEtkrhikD1eDUP1sXFP) | 2:58 | 2021-12-16 | 2024-10-19 |
 | [All I Want for Christmas Is You](https://open.spotify.com/track/44O3D94n5RY3IIoFOQJiM7) | [Rayne Johnson](https://open.spotify.com/artist/3Zo19GTbgk9V6yCLrIfsxt) | [All I Want for Christmas Is You](https://open.spotify.com/album/2muM2SG8L96OezrDHElVxf) | 3:41 | 2022-12-02 | 2023-12-09 |
 | [All I Want For Christmas Is You](https://open.spotify.com/track/5QcbWukYFHHV3RIAPsuyLb) | [Shy Carter](https://open.spotify.com/artist/7JZafQsN8syJ9agEtcyP4V) | [All I Want For Christmas Is You](https://open.spotify.com/album/44HCaKv7VjLx0lHjMLegD3) | 4:15 | 2021-12-16 | 2023-10-28 |
+| [All I Want For Christmas Is You](https://open.spotify.com/track/5vBkp0GUvnw4inNer9c8KL) | [The Band Perry](https://open.spotify.com/artist/75FnCoo4FBxH5K1Rrx0k5A) | [A Very Band Perry Christmas](https://open.spotify.com/album/6V4KNcyBVMMSDvPPHLxGxS) | 3:57 | 2026-12-04 |  |
 | [All I Want for Christmas Is You](https://open.spotify.com/track/5doDIuDiarczhIkbudNuUC) | [Tim & The Glory Boys](https://open.spotify.com/artist/2TWquaofWA67mGmfN72csX) | [All I Want for Christmas Is You](https://open.spotify.com/album/7itCtZEW4ZIPgFGIGQ0Doo) | 3:35 | 2023-12-08 | 2025-10-16 |
 | [All We Need](https://open.spotify.com/track/2rtOMcw98nnUfs0DzGgZLn) | [Andrew Hyatt](https://open.spotify.com/artist/6L1jfL0BaxCDXCcy51CEcg) | [All We Need](https://open.spotify.com/album/4SugSFhdGVz61zW0WGOUM5) | 3:02 | 2022-11-18 | 2024-08-22 |
 | [Auld Lang Syne](https://open.spotify.com/track/3OAE0z5KHrealoytPNRyKp) | [Pistol Annies](https://open.spotify.com/artist/2wSgVsgLUZeDJwoLcPO7ny) | [Hell of a Holiday](https://open.spotify.com/album/0xsa9tFddApdX5wlHtKROP) | 1:30 | 2021-12-16 | 2022-10-08 |
@@ -219,6 +220,7 @@
 | [Mary Had A Little Lamb](https://open.spotify.com/track/7mdaecge9hB8VZyrqQMDBM) | [Rod + Rose](https://open.spotify.com/artist/6xWrMsqTNDV7Pi10GWUhuZ), [Rodney Atkins](https://open.spotify.com/artist/2qgvmDsc4jrqbAbjq1HGM2), [Rose Falcon](https://open.spotify.com/artist/3M2ei8oRgZ3TwTo6F6votj) | [Mary Had A Little Lamb](https://open.spotify.com/album/7hSSwV7RWL4slYauUvt3BW) | 2:48 | 2021-12-16 | 2022-11-05 |
 | [Mary, Did You Know?](https://open.spotify.com/track/7ymcpXgVeTPd9W2desgjdZ) | [Carly Pearce](https://open.spotify.com/artist/4sIl4BTo9l9KqEi0Y3RE72) | [Mary, Did You Know?](https://open.spotify.com/album/2jtvfB4GlsYu2TjyoSmEzs) | 4:04 | 2021-12-16 | 2023-12-19 |
 | [Mary, Did You Know?](https://open.spotify.com/track/1DG5LFER6WKmn4M9IJYGB5) | [Presley & Taylor](https://open.spotify.com/artist/5H6ZPpGKLbtB3O8idjxIZy) | [Mary, Did You Know?](https://open.spotify.com/album/3WPLvYnk10f1I3IglBfklZ) | 3:49 | 2021-12-16 | 2022-10-08 |
+| [Mary, Did You Know?](https://open.spotify.com/track/51g3B7QraMeZoSQnOxBZZt) | [The Creekers](https://open.spotify.com/artist/2Ee2dvrxHJvnpWgaqC5T0i), [The Band Loula](https://open.spotify.com/artist/3BkvqhICmG3IyD4z9xGu7i) | [Mary, Did You Know?](https://open.spotify.com/album/5g27oMpku2qrueMxkG85gB) | 3:14 | 2026-12-04 |  |
 | [Maybe This Christmas](https://open.spotify.com/track/3oef7EIlHHOXYIM1OMQAaH) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3), [Carly Pearce](https://open.spotify.com/artist/4sIl4BTo9l9KqEi0Y3RE72) | [Maybe This Christmas](https://open.spotify.com/album/1qf65cYlsoY4AcGXW5a2k6) | 3:28 | 2024-11-27 |  |
 | [Meet Me Under the Mistletoe](https://open.spotify.com/track/2P5G4Z0LEaZeuKyAIdoab0) | [Hailey Whitters](https://open.spotify.com/artist/4e9TBaTlI3LVQz3tkTYC0I) | [Meet Me Under the Mistletoe](https://open.spotify.com/album/2EGPFLNRc3M1IJX1q2sqdE) | 2:53 | 2022-11-11 | 2023-12-09 |
 | [Merry Christmas Baby](https://open.spotify.com/track/6Ldujffd4je4ReO6PxcQ5O) | [Brett Eldredge](https://open.spotify.com/artist/0qSX3s5pJnAlSsgsCne8Cz) | [Mr\. Christmas](https://open.spotify.com/album/5ZsuWI1KwuIIjlhjEjpVri) | 3:45 | 2021-12-16 |  |
@@ -283,6 +285,7 @@
 | [Run Run Rudolph](https://open.spotify.com/track/6UkK7G5fFg8DgMMDwFDCUr) | [Luke Bryan](https://open.spotify.com/artist/0BvkDsjIUla7X0k6CSWh1I) | [Country Christmas Music](https://open.spotify.com/album/0DbmDcT35L2T2DETHavaES) | 2:54 | 2022-11-11 | 2022-11-13 |
 | [Run Run Rudolph](https://open.spotify.com/track/6WRIP6XrrU7haqCuo1aw5i) | [Luke Bryan](https://open.spotify.com/artist/0BvkDsjIUla7X0k6CSWh1I) | [Run Run Rudolph](https://open.spotify.com/album/0nmKLkVAR3pua1BwHWVU0S) | 2:54 | 2021-12-16 | 2024-12-07 |
 | [Run Run Rudolph](https://open.spotify.com/track/6jSGVIEjnRhOl2c8JNx5cS) | [Luke Bryan](https://open.spotify.com/artist/0BvkDsjIUla7X0k6CSWh1I) | [Country For Christmas](https://open.spotify.com/album/62W6L6VNLP7V2zaG8k4vYE) | 2:54 | 2021-12-16 | 2024-04-19 |
+| [Run Run Rudolph](https://open.spotify.com/track/0KdRbQf8jmAUyWswnI50Ek) | [Russell Dickerson](https://open.spotify.com/artist/1E2AEtxaFaJtH0lO7kgNKw) | [Run Run Rudolph](https://open.spotify.com/album/2zY7eN2JttpaRmulu4f36W) | 2:34 | 2026-12-04 |  |
 | [Santa Ain't A Cowboy](https://open.spotify.com/track/0vNT0zGXZIXnEmSCeEzjvA) | [Ian Munsick](https://open.spotify.com/artist/7HjGPPtdNuHcK8crc7iNkn) | [Santa Ain't A Cowboy](https://open.spotify.com/album/3ZtWWM1Qj0tk2vA76oWwUl) | 3:40 | 2022-11-04 | 2023-12-09 |
 | [Santa Baby](https://open.spotify.com/track/5ajQCyeRSRwqxByzJDsQg0) | [Harper Grace](https://open.spotify.com/artist/0iFBiDNiS0JpYjIrj2lsA5) | [Santa Baby](https://open.spotify.com/album/4iQUCVTTNj7oBflckNBBq3) | 3:22 | 2023-10-27 | 2026-11-06 |
 | [Santa Baby](https://open.spotify.com/track/1k8aOPSd54EREmgEGhCMtP) | [Kellie Pickler](https://open.spotify.com/artist/021hNAnkFIbyFyL97br6NB) | [Santa Baby](https://open.spotify.com/album/5wvtr4cCvZ1dszXHS5ZjNh) | 3:27 | 2021-12-16 | 2024-08-22 |

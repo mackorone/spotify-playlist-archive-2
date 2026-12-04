@@ -1688,7 +1688,7 @@
       ],
       "date_added": "2025-05-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 128571,
       "name": "Always Waiting",
       "url": "https://open.spotify.com/track/2galeUSHnt7SisOIDUpXzV"
@@ -2550,6 +2550,24 @@
       "duration_ms": 97124,
       "name": "Au revoir",
       "url": "https://open.spotify.com/track/7tGDAcdGqdeac9dSsqGeye"
+    },
+    {
+      "album": {
+        "name": "Auburn",
+        "url": "https://open.spotify.com/album/23ZJuQDHG8oP7X6L9tQdGO"
+      },
+      "artists": [
+        {
+          "name": "Juli\u00e0n",
+          "url": "https://open.spotify.com/artist/2SJLGPoAJhy9Id6N8oAftk"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141176,
+      "name": "Auburn",
+      "url": "https://open.spotify.com/track/0WCvhfP7tMdwoHRjMt2H8v"
     },
     {
       "album": {
@@ -11660,7 +11678,7 @@
       ],
       "date_added": "2025-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 150857,
       "name": "Evenings",
       "url": "https://open.spotify.com/track/3L6REEaOHHguItfa4RgYfx"
@@ -17916,7 +17934,7 @@
       ],
       "date_added": "2024-07-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 142222,
       "name": "in the pines",
       "url": "https://open.spotify.com/track/1r8icnNvDtJktIocc0pXOb"
@@ -21389,6 +21407,24 @@
     },
     {
       "album": {
+        "name": "Long Flights",
+        "url": "https://open.spotify.com/album/0agsfIPRJMUBY02TBlXgr8"
+      },
+      "artists": [
+        {
+          "name": "so.tired",
+          "url": "https://open.spotify.com/artist/4ordIijwezMyR8fJkOaVNy"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159545,
+      "name": "Long Flights",
+      "url": "https://open.spotify.com/track/6RFulPLqct0PkGfcsCJpuT"
+    },
+    {
+      "album": {
         "name": "long goodbyes",
         "url": "https://open.spotify.com/album/7Aa4jEsVK9G3aYNJz30Cp5"
       },
@@ -24839,6 +24875,24 @@
     },
     {
       "album": {
+        "name": "moontide",
+        "url": "https://open.spotify.com/album/1tj1NdwZUncUGGAvWnLV4A"
+      },
+      "artists": [
+        {
+          "name": "new vibe",
+          "url": "https://open.spotify.com/artist/4opkbCiRUcXTOudZGFZAeo"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144288,
+      "name": "moontide",
+      "url": "https://open.spotify.com/track/1v1wLL8fLSKZfGtepL2CYL"
+    },
+    {
+      "album": {
         "name": "More Context",
         "url": "https://open.spotify.com/album/0ZJuEB16xP7hQwkpTI8WpC"
       },
@@ -25198,7 +25252,7 @@
       ],
       "date_added": "2024-02-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 120990,
       "name": "mumbling",
       "url": "https://open.spotify.com/track/5Rcl118NjsWCa1PIQSnztI"
@@ -26216,6 +26270,28 @@
       "duration_ms": 123275,
       "name": "no wonder",
       "url": "https://open.spotify.com/track/74myAvdFD0nNp9ffNoqOkv"
+    },
+    {
+      "album": {
+        "name": "Nocturnal",
+        "url": "https://open.spotify.com/album/0XjJXhzyVWLkLa81bZHGEf"
+      },
+      "artists": [
+        {
+          "name": "Ptr.",
+          "url": "https://open.spotify.com/artist/6NjVgE12RKrH5MjW9Tgd0o"
+        },
+        {
+          "name": "Hazue",
+          "url": "https://open.spotify.com/artist/3YnVojTjzOoV0xMr7Am0EU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 98000,
+      "name": "Nocturnal",
+      "url": "https://open.spotify.com/track/10vGfBlHWVEsajP8CqdV0O"
     },
     {
       "album": {
@@ -30279,6 +30355,24 @@
     },
     {
       "album": {
+        "name": "rooftop nap",
+        "url": "https://open.spotify.com/album/23lbBJtRKJ0Y6ybe0WmcYr"
+      },
+      "artists": [
+        {
+          "name": "Breezonic",
+          "url": "https://open.spotify.com/artist/6dcAuzmzyzfUfwRyT2CIXb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131000,
+      "name": "rooftop nap",
+      "url": "https://open.spotify.com/track/7wF4eo25RD1Exl9VTuBBB0"
+    },
+    {
+      "album": {
         "name": "Summer Nights",
         "url": "https://open.spotify.com/album/7jOXsfYafv4kkdhbEUEJBr"
       },
@@ -33104,7 +33198,7 @@
       ],
       "date_added": "2025-03-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 145331,
       "name": "solace",
       "url": "https://open.spotify.com/track/4XGhMOaPEVQYmhZbI4LxYG"
@@ -39360,7 +39454,7 @@
       ],
       "date_added": "2025-05-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 125045,
       "name": "Vegetate",
       "url": "https://open.spotify.com/track/5m6OGO3gvsMrGc0pH8zy5K"
@@ -40652,7 +40746,7 @@
       ],
       "date_added": "2025-04-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 126943,
       "name": "wetlands",
       "url": "https://open.spotify.com/track/0RMhdbMSfq33b3rdaRPa30"

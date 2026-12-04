@@ -1,15 +1,163 @@
 {
-  "description": "Todas las semanas los nuevos lanzamientos de rock en espa\u00f1ol \ud83d\udcf8 Meme del Real ",
-  "num_followers": 462661,
+  "description": "Todas las semanas los nuevos lanzamientos de rock en espa\u00f1ol \ud83d\udcf8 kor! ",
+  "num_followers": 462637,
   "original_name": "el nuevo rock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA7uK/KOzfKkpbJDoE+e3/Ccsyjc",
+  "snapshot_id": "AAAAAJpCnad1LgcAAsU/0ZfqS1ooU67U",
   "tracks": [
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
+      "album": {
+        "name": "DICIEMBRE + [fin de a\u00f1o]",
+        "url": "https://open.spotify.com/album/6HBRlw3Ji16VdLdveJoe71"
+      },
+      "artists": [
+        {
+          "name": "kor!",
+          "url": "https://open.spotify.com/artist/1I20nipdKCbAY4mrnI78xK"
+        }
+      ],
+      "duration_ms": 224586,
+      "name": "HONESTO",
+      "url": "https://open.spotify.com/track/2NUiquoO7mTFX3RxmAW9xb"
+    },
+    {
+      "added_at": "2026-12-04 06:00:34",
+      "album": {
+        "name": "OBAMA HOPE",
+        "url": "https://open.spotify.com/album/4bERb7aZ57jfqv5Z4HWnuV"
+      },
+      "artists": [
+        {
+          "name": "Las Petunias",
+          "url": "https://open.spotify.com/artist/5ahvDss0AH60cd2AWqoU1r"
+        }
+      ],
+      "duration_ms": 234777,
+      "name": "OBAMA HOPE",
+      "url": "https://open.spotify.com/track/2ACymUqk6vRhU7mCcn6Buj"
+    },
+    {
+      "added_at": "2026-12-04 06:00:34",
+      "album": {
+        "name": "Hombre estaci\u00f3n mosc\u00fa",
+        "url": "https://open.spotify.com/album/56g1myK9l8vDdMqyO0ICv7"
+      },
+      "artists": [
+        {
+          "name": "Maria Nastenka",
+          "url": "https://open.spotify.com/artist/3lBHS637GuNHZBVR3GIv1t"
+        },
+        {
+          "name": "Z\u00f6elle",
+          "url": "https://open.spotify.com/artist/4ejqWoCUdomzmXtgNJvXbl"
+        }
+      ],
+      "duration_ms": 215626,
+      "name": "Hombre estaci\u00f3n mosc\u00fa",
+      "url": "https://open.spotify.com/track/7mBUfRkb4vZDcwSTOd7qRX"
+    },
+    {
+      "added_at": "2026-12-04 06:00:34",
+      "album": {
+        "name": "Piel con piel",
+        "url": "https://open.spotify.com/album/2mkCX2Kx8jitVxNNjZathC"
+      },
+      "artists": [
+        {
+          "name": "Rulo y la contrabanda",
+          "url": "https://open.spotify.com/artist/0ewtf5KcA50GVkF6FBXOcs"
+        }
+      ],
+      "duration_ms": 225509,
+      "name": "Piel con piel",
+      "url": "https://open.spotify.com/track/7JMo9NFn9bsoMQ70qUTjHi"
+    },
+    {
+      "added_at": "2026-12-04 06:00:34",
+      "album": {
+        "name": "DESTRUIR",
+        "url": "https://open.spotify.com/album/1umiNgVGjU0st4ie40u3kX"
+      },
+      "artists": [
+        {
+          "name": "Los Concorde",
+          "url": "https://open.spotify.com/artist/3jkWOLEB1SNniW6394QnXA"
+        }
+      ],
+      "duration_ms": 214425,
+      "name": "DESTRUIR",
+      "url": "https://open.spotify.com/track/31H8wmHET4D3Fueh2WzVDF"
+    },
+    {
+      "added_at": "2026-12-04 06:00:34",
+      "album": {
+        "name": "Santa Claus del centro comercial",
+        "url": "https://open.spotify.com/album/29Flf0tShVNj8bOV0ARAia"
+      },
+      "artists": [
+        {
+          "name": "siempre no",
+          "url": "https://open.spotify.com/artist/0r69jcuNHyFaBZGZl74LNW"
+        }
+      ],
+      "duration_ms": 156000,
+      "name": "Santa Claus del centro comercial",
+      "url": "https://open.spotify.com/track/4AUf91Qt7BE6aQPh4npE2d"
+    },
+    {
+      "added_at": "2026-12-04 06:00:34",
+      "album": {
+        "name": "inopia",
+        "url": "https://open.spotify.com/album/3Khu4L3MUNt8gGEFI40RxS"
+      },
+      "artists": [
+        {
+          "name": "vestigio",
+          "url": "https://open.spotify.com/artist/3aYtF0V0wYXBwmZ6aY3YWf"
+        }
+      ],
+      "duration_ms": 224000,
+      "name": "inopia",
+      "url": "https://open.spotify.com/track/6BQvZ6QrlhGm7Dx90n6Ng0"
+    },
+    {
+      "added_at": "2026-12-04 06:00:34",
+      "album": {
+        "name": "Dangerous",
+        "url": "https://open.spotify.com/album/59D3Ey6K6BLAdtxU2DVe0g"
+      },
+      "artists": [
+        {
+          "name": "Valmaiin",
+          "url": "https://open.spotify.com/artist/0kIRpcMI9KSmKIXKb4qdYH"
+        }
+      ],
+      "duration_ms": 238457,
+      "name": "Dangerous",
+      "url": "https://open.spotify.com/track/4yeGDoagDZmIn9sRJtEvXf"
+    },
+    {
+      "added_at": "2026-12-04 06:00:34",
+      "album": {
+        "name": "El Club de la Pelea II",
+        "url": "https://open.spotify.com/album/3JeFRhfOV16FxhPE1qxnhJ"
+      },
+      "artists": [
+        {
+          "name": "Airbag",
+          "url": "https://open.spotify.com/artist/1wKDGglKV4FsFS85r2Dmpr"
+        }
+      ],
+      "duration_ms": 218013,
+      "name": "Ocarina",
+      "url": "https://open.spotify.com/track/0slydxHid2Gcbx0NuhPOXB"
+    },
+    {
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Memo Rex Commander y el Coraz\u00f3n At\u00f3mico de la V\u00eda L\u00e1ctea (Revisitado)",
         "url": "https://open.spotify.com/album/1xZPF0L6AxIxnsoemmOYTy"
@@ -29,7 +177,7 @@
       "url": "https://open.spotify.com/track/41EOetzK0ssh44TvGGWV21"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "LA UNION HIP.GNOSIS V.3",
         "url": "https://open.spotify.com/album/4541RiZ5yg9GCYqPf7tpax"
@@ -45,7 +193,7 @@
       "url": "https://open.spotify.com/track/6u2ksFNvTztL9d6A1XDNRH"
     },
     {
-      "added_at": "2026-11-27 10:00:05",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Noche de P\u00e1nico",
         "url": "https://open.spotify.com/album/04jTOosKmeeBpvEDtsD4wW"
@@ -61,7 +209,7 @@
       "url": "https://open.spotify.com/track/4RQAQpLaQDjYDG2xXyJU7q"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Muerte Al Tallo De Una Flor",
         "url": "https://open.spotify.com/album/1EkXROll80PHxH4XR0hzlg"
@@ -77,7 +225,7 @@
       "url": "https://open.spotify.com/track/7hVT4HuCXp9Oz2grBWJM44"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Dogs",
         "url": "https://open.spotify.com/album/2f40cItbtPULC3rQmabvz6"
@@ -93,7 +241,7 @@
       "url": "https://open.spotify.com/track/6Z2ThlOakgCVax62DxgcO5"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Featuring Hot Mulligan",
         "url": "https://open.spotify.com/album/7c1zXEuBhqdmF1d6zbfRM7"
@@ -109,7 +257,7 @@
       "url": "https://open.spotify.com/track/2JTeHbLo9m5qnR7ph9WfIa"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "LAPSUS",
         "url": "https://open.spotify.com/album/0CuX5fFA0Pebt18mfRmQFy"
@@ -125,7 +273,7 @@
       "url": "https://open.spotify.com/track/7gXhtx6aO5yO4XjsAeOFlF"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "MI\u00c9NTEME",
         "url": "https://open.spotify.com/album/4cQCYkik52MQeneXgxwBgY"
@@ -141,7 +289,7 @@
       "url": "https://open.spotify.com/track/4zGOHj1f8RubVyFvETrQkZ"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Esta Vez No 2.0",
         "url": "https://open.spotify.com/album/3CZWUzwKg10ityFQJCakti"
@@ -165,7 +313,7 @@
       "url": "https://open.spotify.com/track/56UwoyV0IuvbnCXA1yTmdE"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Siempre Hay Una Melod\u00eda",
         "url": "https://open.spotify.com/album/4OUFzMcZQXeweI8QhEgiKb"
@@ -181,7 +329,7 @@
       "url": "https://open.spotify.com/track/2mAhaXTSh8zLC7PamT6PK1"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Tu Voz",
         "url": "https://open.spotify.com/album/7o9EMnxEx0M6QVB5zzdPKw"
@@ -197,7 +345,7 @@
       "url": "https://open.spotify.com/track/6c0izuLI8Kv3EwazTdGLC5"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Naturaleza Nuestra",
         "url": "https://open.spotify.com/album/6t4fsxc5oHmL0HtG3hjbWl"
@@ -221,7 +369,7 @@
       "url": "https://open.spotify.com/track/0NxKnZWOIIZhl6m74FHS9p"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Exilio",
         "url": "https://open.spotify.com/album/65aJsTVMkh87gXBhxgiYTZ"
@@ -237,7 +385,7 @@
       "url": "https://open.spotify.com/track/3mRUbNFGSqtCI946GQpEhf"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Escenarios Posibles",
         "url": "https://open.spotify.com/album/6Q1x0kQaMT7hUwQNKBtWca"
@@ -253,7 +401,7 @@
       "url": "https://open.spotify.com/track/7nURmG27tbj7bosWmQuCLJ"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "TRES",
         "url": "https://open.spotify.com/album/4KBkJSbqnPC3iRhvB10AVa"
@@ -269,7 +417,7 @@
       "url": "https://open.spotify.com/track/0qhXC4ljBFLMrclEOF9Mip"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "M\u00daSICAM\u00c1GICA (Deluxe)",
         "url": "https://open.spotify.com/album/232S8DmsHRhtntb5YmpSv0"
@@ -289,7 +437,7 @@
       "url": "https://open.spotify.com/track/5DGthgC3mr7wjY9dD7EtN4"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Te Entiendo",
         "url": "https://open.spotify.com/album/7lamjMCLRXVWX8ZknOIqyN"
@@ -309,7 +457,7 @@
       "url": "https://open.spotify.com/track/71ZJUlXLUZMhQX7s9dk8IU"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Telenovela",
         "url": "https://open.spotify.com/album/2toBykqTtYHUcPCgIOOPN3"
@@ -325,7 +473,7 @@
       "url": "https://open.spotify.com/track/03ysATy4ng50Zejh8WEhkU"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Al Cielo, Devil May Cry",
         "url": "https://open.spotify.com/album/0GUrz1oEzqPc9lE8syo4Vn"
@@ -341,7 +489,7 @@
       "url": "https://open.spotify.com/track/1Bv1PPTy7DGRqw9JU17EiE"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Mi Sufrir",
         "url": "https://open.spotify.com/album/7iVWzCtEy32Kde4baZMPFP"
@@ -357,7 +505,7 @@
       "url": "https://open.spotify.com/track/3s87zG7p8Yof719C8caswq"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "NI DE AQUI NI DE ALLA",
         "url": "https://open.spotify.com/album/5QHV6xtCY1jDBG7XQXaJyR"
@@ -373,7 +521,7 @@
       "url": "https://open.spotify.com/track/4PNQ2qNsNlbKFT6DdHxoP7"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Diploma de persona de oro",
         "url": "https://open.spotify.com/album/59WPYkI17eE07XhcV7mPpC"
@@ -389,7 +537,7 @@
       "url": "https://open.spotify.com/track/2HuQeNP11pOnG20xjJYGN5"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "LA MAKETA",
         "url": "https://open.spotify.com/album/6SizBXsFVCpMDtEjWn23S1"
@@ -405,7 +553,7 @@
       "url": "https://open.spotify.com/track/4boIMzQU74cM5R59i9aNxe"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Apego",
         "url": "https://open.spotify.com/album/43WMaoytA2Vs0R6eMw0rPp"
@@ -421,7 +569,7 @@
       "url": "https://open.spotify.com/track/5UsKYJipQEpD0STxzR7z0v"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Meridiana",
         "url": "https://open.spotify.com/album/4hxf3WcwtBMWK15j8J5b97"
@@ -437,7 +585,7 @@
       "url": "https://open.spotify.com/track/50RlAOUR8cdFy2Eosc24NB"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "PUEDO Y NO QUIERO",
         "url": "https://open.spotify.com/album/6SgzIM6APyYhiTsBYuGkXR"
@@ -453,7 +601,7 @@
       "url": "https://open.spotify.com/track/5aXhUBYIo4CnfXSmlSgBtK"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Ahora Mismo",
         "url": "https://open.spotify.com/album/3C1N4eXOzzCYsxVdnnN2MJ"
@@ -473,7 +621,7 @@
       "url": "https://open.spotify.com/track/2CXvgzpMex8WcH8cLctbfd"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Mis Grietas",
         "url": "https://open.spotify.com/album/1fUMtnT60oBuXzZhevNacP"
@@ -489,7 +637,7 @@
       "url": "https://open.spotify.com/track/4UmyJZ21bUoCvd2eM2YfjS"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Mis cr\u00edmenes",
         "url": "https://open.spotify.com/album/3UippZsVfwTpsFHljXqkOw"
@@ -505,7 +653,7 @@
       "url": "https://open.spotify.com/track/6q3gTtSDe43RDWOIc30LeR"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "PEAKYFLAITE",
         "url": "https://open.spotify.com/album/5o26NC8DWJpsNaSeX2n61S"
@@ -521,75 +669,7 @@
       "url": "https://open.spotify.com/track/5rJasdNnEFxs1LR5RGsUGG"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
-      "album": {
-        "name": "Noche de Guerra",
-        "url": "https://open.spotify.com/album/0bAvf4pjosR9qzHMbUA1kK"
-      },
-      "artists": [
-        {
-          "name": "Prayers",
-          "url": "https://open.spotify.com/artist/7a0G4CC3dZdKAAzVRnaRGu"
-        }
-      ],
-      "duration_ms": 267976,
-      "name": "Noche de Guerra",
-      "url": "https://open.spotify.com/track/1P1WwXRbOPF8e99Fd3K4bd"
-    },
-    {
-      "added_at": "2026-11-27 06:00:30",
-      "album": {
-        "name": "Dulce condena (feat. Dani Mart\u00edn)",
-        "url": "https://open.spotify.com/album/774YSTpwYJdLJ8FN1EMuFN"
-      },
-      "artists": [
-        {
-          "name": "Ariel Rot",
-          "url": "https://open.spotify.com/artist/5kXK8waG1JeBQ8b5leWNSu"
-        },
-        {
-          "name": "Dani Mart\u00edn",
-          "url": "https://open.spotify.com/artist/3AIPhNgeF9S1Kyg9Yy3UQW"
-        }
-      ],
-      "duration_ms": 276387,
-      "name": "Dulce condena (feat. Dani Mart\u00edn)",
-      "url": "https://open.spotify.com/track/3hH9kOk7CEIC2dUBHs4K68"
-    },
-    {
-      "added_at": "2026-11-27 06:00:30",
-      "album": {
-        "name": "Arjona ten\u00eda raz\u00f3n",
-        "url": "https://open.spotify.com/album/41L3ZOUorI2Yp56MNSZiic"
-      },
-      "artists": [
-        {
-          "name": "Pol",
-          "url": "https://open.spotify.com/artist/0di3IdbM04Sd886p1steuf"
-        }
-      ],
-      "duration_ms": 242898,
-      "name": "Arjona ten\u00eda raz\u00f3n",
-      "url": "https://open.spotify.com/track/1VQhliz9HXeM9dS0rz0wHX"
-    },
-    {
-      "added_at": "2026-11-27 06:00:30",
-      "album": {
-        "name": "Renunciar",
-        "url": "https://open.spotify.com/album/2hF7iz84Be0PQTQGjzeGUv"
-      },
-      "artists": [
-        {
-          "name": "La Tremenda Korte",
-          "url": "https://open.spotify.com/artist/0052sLPmKyG6ou86BEhYjt"
-        }
-      ],
-      "duration_ms": 198678,
-      "name": "Renunciar",
-      "url": "https://open.spotify.com/track/1gfFhZMbDhGRW41AZXDx9j"
-    },
-    {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Ansiedad",
         "url": "https://open.spotify.com/album/1WwO7enQ6OvLqucTkzsJJV"
@@ -605,7 +685,7 @@
       "url": "https://open.spotify.com/track/5brAkFvqxarFc0Rl7JDjlS"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Robar de recuerdo",
         "url": "https://open.spotify.com/album/2WFMyZXgRDWdEF9yBizRy4"
@@ -621,7 +701,7 @@
       "url": "https://open.spotify.com/track/5l4XKPfUP2I2qrVwybOoDS"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Mala Prensa (Con M-Clan)",
         "url": "https://open.spotify.com/album/7kuKuCEXlXyh1dgpLBtvuv"
@@ -641,7 +721,7 @@
       "url": "https://open.spotify.com/track/15wn8XLTP35SqoSRkGrxAa"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Quererte Es Involuntario",
         "url": "https://open.spotify.com/album/2dwKNTMA27EJzdxPM38Fsh"
@@ -657,7 +737,7 @@
       "url": "https://open.spotify.com/track/7BBatKAueCHF534WNUs51k"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "OBSESI\u00d3N",
         "url": "https://open.spotify.com/album/4z86ZLyb6cPxIenegcXnjk"
@@ -677,7 +757,7 @@
       "url": "https://open.spotify.com/track/3cA0UZuUYtQuRs9SSWd65R"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Loco",
         "url": "https://open.spotify.com/album/07ANRyfMiLzZEtvqhjxsPZ"
@@ -697,7 +777,7 @@
       "url": "https://open.spotify.com/track/3ozEDl1OWdHe08eGoHS8xB"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "ENTVAQ",
         "url": "https://open.spotify.com/album/1lLvepVqnkwygzroXGHbTv"
@@ -713,7 +793,7 @@
       "url": "https://open.spotify.com/track/6vtYB98hLRqDqCQEqfUBa0"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "AMAPOLA",
         "url": "https://open.spotify.com/album/3ucLkukA4FzCHbGqYjhclC"
@@ -729,7 +809,7 @@
       "url": "https://open.spotify.com/track/1Q2nWEe0jYOeqC5runWIL5"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Un espejo",
         "url": "https://open.spotify.com/album/3B0NgrEgkPD31ipqHEj5Ob"
@@ -749,7 +829,7 @@
       "url": "https://open.spotify.com/track/4r0QGwkkp39xswFfb39Wek"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "Yo no era nadie",
         "url": "https://open.spotify.com/album/6MiHKljPs4S6AJn3Ths9al"
@@ -765,7 +845,7 @@
       "url": "https://open.spotify.com/track/2KdWGLNkbAeNqTfLf45V5V"
     },
     {
-      "added_at": "2026-11-27 06:00:30",
+      "added_at": "2026-12-04 06:00:34",
       "album": {
         "name": "UN R\u00cdO DE ANGUSTIA DESBOCADA",
         "url": "https://open.spotify.com/album/3QZXNy7iiMvbyAEHPbKPpg"
@@ -779,90 +859,6 @@
       "duration_ms": 187826,
       "name": "EST\u00c1N LAS TUMBAS LLENAS",
       "url": "https://open.spotify.com/track/706v22CxkbY5ygxHolUN8b"
-    },
-    {
-      "added_at": "2026-11-27 06:00:30",
-      "album": {
-        "name": "Un Precioso Misterio",
-        "url": "https://open.spotify.com/album/20hBB2istbaMKJbs5DrvUP"
-      },
-      "artists": [
-        {
-          "name": "Narciso",
-          "url": "https://open.spotify.com/artist/2O9FsbjC4Fq1BSwyl1rkru"
-        }
-      ],
-      "duration_ms": 181721,
-      "name": "Vamos a Volver",
-      "url": "https://open.spotify.com/track/7HwfzFnUz6GvQSAykCBVYL"
-    },
-    {
-      "added_at": "2026-11-27 06:00:30",
-      "album": {
-        "name": "Ha vuelto a llover",
-        "url": "https://open.spotify.com/album/2CNMioex9rzfDAlAAf5D3a"
-      },
-      "artists": [
-        {
-          "name": "Walls",
-          "url": "https://open.spotify.com/artist/6tvDaHOPNWfkc9Q8IghqSR"
-        }
-      ],
-      "duration_ms": 219870,
-      "name": "Ha vuelto a llover",
-      "url": "https://open.spotify.com/track/1O3p4K5uKes2BZNssS21UA"
-    },
-    {
-      "added_at": "2026-11-27 06:00:30",
-      "album": {
-        "name": "\u00c9l te puede esperar (yo te puedo esperar)",
-        "url": "https://open.spotify.com/album/5TklKyatdDtoJxK8v9zXse"
-      },
-      "artists": [
-        {
-          "name": "Cometa a la Deriva",
-          "url": "https://open.spotify.com/artist/66zzXcMMv6ivjCSSkBn8Uq"
-        },
-        {
-          "name": "Micaela Salaverry",
-          "url": "https://open.spotify.com/artist/2kihOo2Sxwt99sOHc7KFeo"
-        }
-      ],
-      "duration_ms": 223250,
-      "name": "\u00c9l te puede esperar (yo te puedo esperar)",
-      "url": "https://open.spotify.com/track/1jOuW9d5vaKoOSiB6DkswQ"
-    },
-    {
-      "added_at": "2026-11-27 06:00:30",
-      "album": {
-        "name": "Refugio",
-        "url": "https://open.spotify.com/album/4pbtawMzdmHKmaVg85Dgzv"
-      },
-      "artists": [
-        {
-          "name": "Margarita Siempre Viva",
-          "url": "https://open.spotify.com/artist/2XNJ1dXD5AjaHZTSM7qPlH"
-        }
-      ],
-      "duration_ms": 178000,
-      "name": "Refugio",
-      "url": "https://open.spotify.com/track/442wIqwy0fd1yRkOA28QL0"
-    },
-    {
-      "added_at": "2026-11-27 06:00:30",
-      "album": {
-        "name": "Loba",
-        "url": "https://open.spotify.com/album/6UQz9dVDv2jt6qWkmYdyvI"
-      },
-      "artists": [
-        {
-          "name": "Tu Otra Bonita",
-          "url": "https://open.spotify.com/artist/4dGKPIQgs3bhGLPaPXLl3a"
-        }
-      ],
-      "duration_ms": 1069260,
-      "name": "Loba",
-      "url": "https://open.spotify.com/track/2z6IkKOVT8iCfrJDKHxckB"
     }
   ],
   "unique_name": "el nuevo rock",

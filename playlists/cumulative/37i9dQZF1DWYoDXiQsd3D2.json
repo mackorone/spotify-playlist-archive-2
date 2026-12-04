@@ -655,6 +655,28 @@
     },
     {
       "album": {
+        "name": "BEAUTY",
+        "url": "https://open.spotify.com/album/0fiZ2Xco7Xj7ghO0Ts1wwS"
+      },
+      "artists": [
+        {
+          "name": "Takiaya Reed",
+          "url": "https://open.spotify.com/artist/7kWvvSsMTfTdSpZxBSMcbE"
+        },
+        {
+          "name": "Divide And Dissolve",
+          "url": "https://open.spotify.com/artist/4YmPo9Zke9OYNmV5WW7CMS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 324520,
+      "name": "BEAUTY",
+      "url": "https://open.spotify.com/track/5z9XktYwxAuwvFlMGDSoSO"
+    },
+    {
+      "album": {
         "name": "When You Are",
         "url": "https://open.spotify.com/album/01SGUGJhKMj0Brn5S9mOYa"
       },

@@ -1,6 +1,6 @@
 {
   "description": "New music from Pommelien Thijs, Axelle Red & Peet, Dressed Like Boys, Slayyyter, Bart Peeters, Jul & more  ...",
-  "num_followers": 55119,
+  "num_followers": 55147,
   "original_name": "New Music Friday BE",
   "owner": {
     "name": "Spotify",
@@ -11,7 +11,7 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Wachten op Gedoe",
+        "name": "Wachten op Gedoe (DELUXE)",
         "url": "https://open.spotify.com/album/4HKYb5q687dzsPVXmPZR79"
       },
       "artists": [
@@ -1096,8 +1096,8 @@
           "url": "https://open.spotify.com/artist/4AF8mOroQTHChfzH7GJ94p"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 1",
+      "duration_ms": 183065,
+      "name": "Now Its Time",
       "url": "https://open.spotify.com/track/2Zd7qrFXq3hhSEELRXDTzK"
     },
     {
@@ -1508,7 +1508,7 @@
           "url": "https://open.spotify.com/artist/0uAUrmEQbwcDFzg0v7VicO"
         }
       ],
-      "duration_ms": 254772,
+      "duration_ms": 217695,
       "name": "Simple",
       "url": "https://open.spotify.com/track/46ahaxHK0EOfAUKSuur423"
     },
@@ -1551,6 +1551,22 @@
       "duration_ms": 115000,
       "name": "left/right",
       "url": "https://open.spotify.com/track/2RoT7cCsrJXD61qE5VWzLV"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "FRESH (Deluxe)",
+        "url": "https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP"
+      },
+      "artists": [
+        {
+          "name": "Lil Baby",
+          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+        }
+      ],
+      "duration_ms": 210054,
+      "name": "Most Highest",
+      "url": "https://open.spotify.com/track/6gjEK2dfUFIEmq1rrQEmO8"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -1674,10 +1690,14 @@
         {
           "name": "2 Chainz",
           "url": "https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp"
+        },
+        {
+          "name": "Leon Thomas",
+          "url": "https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 6",
+      "duration_ms": 153444,
+      "name": "Mirror",
       "url": "https://open.spotify.com/track/6tuvdL0tWxUC9NezFRsqID"
     },
     {

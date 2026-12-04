@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-14",
-  "description": "A laid-back trip in the folk scene. Cover: Devon Gilfillian, Allison Russell",
+  "description": "A laid-back trip in the folk scene. Cover: Waxahatchee, Kevin Morby",
   "name": "Folk & Friends",
   "tracks": [
     {
@@ -1346,7 +1346,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 194961,
       "name": "Alma Mia",
       "url": "https://open.spotify.com/track/0UbHQ7wLwqGetrn2dOVBVc"
@@ -2832,7 +2832,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 195319,
       "name": "Bear in the Woods",
       "url": "https://open.spotify.com/track/3HydxYmNCcAdkdkmURq7OP"
@@ -3402,7 +3402,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 179429,
       "name": "Better Than You",
       "url": "https://open.spotify.com/track/4ypW7zYSGtLpS3AcAKNWi7"
@@ -5512,7 +5512,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 240000,
       "name": "Cecilia Jeffrey",
       "url": "https://open.spotify.com/track/7iFANAnKbAUMuB72IekOOl"
@@ -6372,7 +6372,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 180021,
       "name": "Comedy Show",
       "url": "https://open.spotify.com/track/48LltIDW6feAer3te5Wp7v"
@@ -7864,6 +7864,24 @@
       "duration_ms": 182733,
       "name": "doing my best",
       "url": "https://open.spotify.com/track/2jEK6rkAJ82GjVSoIkxxyr"
+    },
+    {
+      "album": {
+        "name": "Doing the Limbo",
+        "url": "https://open.spotify.com/album/2PHbHA8Fo6OUQCVAUmDDqH"
+      },
+      "artists": [
+        {
+          "name": "Alesun Vale",
+          "url": "https://open.spotify.com/artist/3uxOGeGZpZTznvkbZNdFTM"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264667,
+      "name": "Doing the Limbo",
+      "url": "https://open.spotify.com/track/3PQqxS6QwLf28J3a5zdw1q"
     },
     {
       "album": {
@@ -10615,6 +10633,24 @@
     },
     {
       "album": {
+        "name": "Feeling In The Dark",
+        "url": "https://open.spotify.com/album/46TguMYQ3Mg798HnGIhyKq"
+      },
+      "artists": [
+        {
+          "name": "Sameer Cash",
+          "url": "https://open.spotify.com/artist/6nkcQo6oOUOUk9DtHUsDFj"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206367,
+      "name": "Feeling In The Dark",
+      "url": "https://open.spotify.com/track/4EvCGEI9lLdS91iDifertB"
+    },
+    {
+      "album": {
         "name": "Fell Ass Backwards",
         "url": "https://open.spotify.com/album/3W7i1zFzkka3bAWCNbI3GH"
       },
@@ -11160,7 +11196,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 248733,
       "name": "Flower Pots",
       "url": "https://open.spotify.com/track/0tlx2lYg3Dfl2Ha8MICkEN"
@@ -11432,6 +11468,24 @@
       "duration_ms": 251725,
       "name": "For",
       "url": "https://open.spotify.com/track/2ftKiA9Le9hAvxtli5LZQr"
+    },
+    {
+      "album": {
+        "name": "For (Rework)",
+        "url": "https://open.spotify.com/album/0nHxPBNFFpAPyVLtWuXVeM"
+      },
+      "artists": [
+        {
+          "name": "Luca Fogale",
+          "url": "https://open.spotify.com/artist/3GKdEPHUSBp3iNT4SG2Med"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 274633,
+      "name": "For - Rework",
+      "url": "https://open.spotify.com/track/6G5RE9quJNX9Lh6qZvMcVj"
     },
     {
       "album": {
@@ -12139,6 +12193,24 @@
     },
     {
       "album": {
+        "name": "Olivia Ridgely",
+        "url": "https://open.spotify.com/album/0GWuGPZu40u02uvHqdfee9"
+      },
+      "artists": [
+        {
+          "name": "Olivia Ridgely",
+          "url": "https://open.spotify.com/artist/0OE65qjIKHqSyU7YWpOQrv"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129204,
+      "name": "Georgia",
+      "url": "https://open.spotify.com/track/1PE8sJ48ihb3JvOl4gfqF4"
+    },
+    {
+      "album": {
         "name": "Georgia",
         "url": "https://open.spotify.com/album/2YCNpGkDmPxTGLAlTM9oJx"
       },
@@ -12258,7 +12330,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 226813,
       "name": "Ghosts",
       "url": "https://open.spotify.com/track/0KBaCuTluuswEN4ZQs30Gn"
@@ -12544,6 +12616,24 @@
       "duration_ms": 138532,
       "name": "Good Enough",
       "url": "https://open.spotify.com/track/46CcxJGa71r6b7Kso0zCo5"
+    },
+    {
+      "album": {
+        "name": "Good Morning America",
+        "url": "https://open.spotify.com/album/7MiRgkUP4mvc3N9ffMYWb4"
+      },
+      "artists": [
+        {
+          "name": "Jesse Welles",
+          "url": "https://open.spotify.com/artist/366xgdzfRGQoiDRGidGlDJ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212926,
+      "name": "Good Morning America",
+      "url": "https://open.spotify.com/track/0FTlf5MFPiZQqaZcb3Xm5t"
     },
     {
       "album": {
@@ -15198,7 +15288,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 210018,
       "name": "I DON'T WANNA DIE",
       "url": "https://open.spotify.com/track/33cLNmnocBt4AZ1yPeZOxG"
@@ -18270,7 +18360,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 282949,
       "name": "Lemon Tree",
       "url": "https://open.spotify.com/track/0X8eGhubqm8t6376TCZB61"
@@ -18288,7 +18378,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 203506,
       "name": "Les yeux couleur bois",
       "url": "https://open.spotify.com/track/5NufL7vF2yWOgBZJPngR7l"
@@ -19590,7 +19680,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 211253,
       "name": "Love You into Loving Me",
       "url": "https://open.spotify.com/track/5IfeVZSi9Tr1EQ8g7pPZOw"
@@ -23049,6 +23139,24 @@
     },
     {
       "album": {
+        "name": "Nothing That I Am",
+        "url": "https://open.spotify.com/album/4VXWXuMscjnLKnVCWEXuSF"
+      },
+      "artists": [
+        {
+          "name": "Ryan Harris",
+          "url": "https://open.spotify.com/artist/38Cj253ij4uQ7Rce6tArIG"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177444,
+      "name": "Nothing That I Am",
+      "url": "https://open.spotify.com/track/3ugKc0QjN988lbSVrXeAP7"
+    },
+    {
+      "album": {
         "name": "Nothing to Lose",
         "url": "https://open.spotify.com/album/3MLs9OSTBURXZ87o8ItJSp"
       },
@@ -24542,6 +24650,24 @@
       "duration_ms": 210261,
       "name": "Paper Moth Flame",
       "url": "https://open.spotify.com/track/7Hi5HKcidYR1EdqIKLnVq1"
+    },
+    {
+      "album": {
+        "name": "scarlet",
+        "url": "https://open.spotify.com/album/68XQx6YtfjOIJ0WAxxuEQV"
+      },
+      "artists": [
+        {
+          "name": "isobel",
+          "url": "https://open.spotify.com/artist/2qWWux0rPt1TL9UsygIpCA"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209799,
+      "name": "paracord",
+      "url": "https://open.spotify.com/track/2tJnp77fxt4garKA5XT1R6"
     },
     {
       "album": {
@@ -26936,7 +27062,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 229546,
       "name": "Running On Empty",
       "url": "https://open.spotify.com/track/6qrVFk05e7Yj1GRnbV4kKP"
@@ -27622,6 +27748,24 @@
       "duration_ms": 126590,
       "name": "Sea Jasmine",
       "url": "https://open.spotify.com/track/4lQDW82BfkJFd77rACinRh"
+    },
+    {
+      "album": {
+        "name": "Sea salt",
+        "url": "https://open.spotify.com/album/6CJ5GVkj1pEO2Z972coSMq"
+      },
+      "artists": [
+        {
+          "name": "Mila Bea",
+          "url": "https://open.spotify.com/artist/2zNoOjMtnHPRWgZKqEhxXm"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 332185,
+      "name": "Sea salt",
+      "url": "https://open.spotify.com/track/5y9XZg2stiFDc3RhnESDU4"
     },
     {
       "album": {
@@ -28813,6 +28957,24 @@
     },
     {
       "album": {
+        "name": "SOFT BELLY // BEST FRIEND",
+        "url": "https://open.spotify.com/album/1wyzRtcNPmJILlM14Z0I0R"
+      },
+      "artists": [
+        {
+          "name": "Pompey",
+          "url": "https://open.spotify.com/artist/2nWS0foFZts25bZ6sxfP9x"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121890,
+      "name": "SOFT BELLY",
+      "url": "https://open.spotify.com/track/38K0WObLlPK7eIpKpD29xG"
+    },
+    {
+      "album": {
         "name": "Soft Eyes",
         "url": "https://open.spotify.com/album/7hxlEQ9BaxpORRqoHpoiEu"
       },
@@ -28900,6 +29062,24 @@
       "duration_ms": 173187,
       "name": "Soldier",
       "url": "https://open.spotify.com/track/3oye3VyqKTfffB8D3KdkGb"
+    },
+    {
+      "album": {
+        "name": "Chinese Translation / Soldier\u2019s Beach",
+        "url": "https://open.spotify.com/album/3WU30fGLItIY9RbxKQU5cO"
+      },
+      "artists": [
+        {
+          "name": "M. Ward",
+          "url": "https://open.spotify.com/artist/6nXSnNEdLuKTzAQozRtqiI"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117200,
+      "name": "Soldier's Beach",
+      "url": "https://open.spotify.com/track/5HYIoc6EwW7i9mcXQbt9xJ"
     },
     {
       "album": {
@@ -29420,6 +29600,28 @@
       "duration_ms": 278968,
       "name": "South",
       "url": "https://open.spotify.com/track/15A8XRAdmrCLQ1narFNFeO"
+    },
+    {
+      "album": {
+        "name": "South On 35",
+        "url": "https://open.spotify.com/album/2wjzxKuov0Pp86kcaka23l"
+      },
+      "artists": [
+        {
+          "name": "Waxahatchee",
+          "url": "https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF"
+        },
+        {
+          "name": "Kevin Morby",
+          "url": "https://open.spotify.com/artist/6fxk3UXHTFYET8qCT9WlBF"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219123,
+      "name": "South On 35",
+      "url": "https://open.spotify.com/track/6is9aaGhntwg9dJFADbojE"
     },
     {
       "album": {
@@ -34463,6 +34665,24 @@
     },
     {
       "album": {
+        "name": "Utopian Impulse",
+        "url": "https://open.spotify.com/album/3GXR7iUdLOFsJWPT7ZQq1m"
+      },
+      "artists": [
+        {
+          "name": "Hurray For The Riff Raff",
+          "url": "https://open.spotify.com/artist/2xLEV2jDreAOcpJXFNoXyt"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 338629,
+      "name": "Utopian Impulse",
+      "url": "https://open.spotify.com/track/2a1Y2muT8OvS4xFxhDiS39"
+    },
+    {
+      "album": {
         "name": "Uummati Attanarsimat (Heart of Glass)",
         "url": "https://open.spotify.com/album/4qQYh3Udg39IwdwBPM8TZZ"
       },
@@ -36592,7 +36812,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 283723,
       "name": "Wilson Silverstar 402 Blues",
       "url": "https://open.spotify.com/track/73ZTpFDEMU8wRmj4KXv0J2"
@@ -36834,6 +37054,24 @@
       "duration_ms": 182440,
       "name": "Woman of the Hour",
       "url": "https://open.spotify.com/track/7dueFJQSm2gjWZ8etx024G"
+    },
+    {
+      "album": {
+        "name": "decembers",
+        "url": "https://open.spotify.com/album/0MDDTaC2fPo3GLY82z1VV9"
+      },
+      "artists": [
+        {
+          "name": "SOAK",
+          "url": "https://open.spotify.com/artist/4PLsMEk2DCRVlVL2a9aZAv"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242640,
+      "name": "woodstock",
+      "url": "https://open.spotify.com/track/5ifA7LTQJ4c8FOqLk1xNYr"
     },
     {
       "album": {

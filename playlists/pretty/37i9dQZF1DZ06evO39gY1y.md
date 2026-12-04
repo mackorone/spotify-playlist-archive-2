@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO39gY1y.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 264,398 likes - 50 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 264,416 likes - 50 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO39gY1y.md) - [plain]
 | 49 | [Adicto](https://open.spotify.com/track/765bOJivTgxtkE2kDcLPOx) | [Charles Ans](https://open.spotify.com/artist/5lYeiQxUTcGKVgAuTqbTeL), [Sabino](https://open.spotify.com/artist/0zgFL90nGTrH2iOMD8Vysy) | [Camastro al Fallo](https://open.spotify.com/album/4aGcv1O8NDS04LCXVugqmB) | 2:58 |
 | 50 | [Nombre y Apellido](https://open.spotify.com/track/5T3GPd0C19r3y4ahADtiXH) | [Charles Ans](https://open.spotify.com/artist/5lYeiQxUTcGKVgAuTqbTeL), [Yubeili](https://open.spotify.com/artist/4Fsv1gBjfqSyhzAPbhInXV), [DAAZ](https://open.spotify.com/artist/3EmNguRllf32GJRqIKnD0C), [Caztro](https://open.spotify.com/artist/1YvkzmaJLVRHSJ8J5YzoaW) | [Nombre y Apellido](https://open.spotify.com/album/1w2Yqtcb9tTGRx93hKSawe) | 4:31 |
 
-Snapshot ID: `aw4OAAAAAABwhjKp+LJIdILv1CWTkF6v`
+Snapshot ID: `aw9fgAAAAABY2k2I1mZCSMyifLXHFDqL`

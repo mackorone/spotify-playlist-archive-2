@@ -2,7 +2,7 @@
 
 ### [ny dansk rap](https://open.spotify.com/playlist/37i9dQZF1DXdhDukKQ88Cc)
 
-> kun det nyeste danske rap øverst 👀  ICEKIID på cover!!
+> kun det nyeste danske rap øverst 👀  ICEKIID & Cizzo på cover!!
 
 695 songs - 1 day 5 hr 40 min
 

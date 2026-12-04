@@ -4,7 +4,7 @@
 
 > Atmospheric and emotional piano pieces.
 
-368 songs - 19 hr 37 min
+369 songs - 19 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@
 | [Andito](https://open.spotify.com/track/4sdtpnmqPJtAF5og3zPz5X) | [Olivia Belli](https://open.spotify.com/artist/3JU9NLB27wyGhbwbApR9uy) | [Andito](https://open.spotify.com/album/5qJ0Kscv5uPmNTX771eTIk) | 2:23 | 2026-06-26 |  |
 | [Apartment Song \#5](https://open.spotify.com/track/0GG1KOVmUeZfipy9MB9m4e) | [Bruno Bavota](https://open.spotify.com/artist/22kkuXdiuYd7ISzXU5o7eH) | [Apartment Song \#5](https://open.spotify.com/album/3c5jf7GTivqPWw5bGLvtT5) | 3:11 | 2021-12-10 | 2026-06-20 |
 | [As Wind Echoes Over Snow](https://open.spotify.com/track/31sFVhpsghiYz85q6pdxao) | [Jackson Love](https://open.spotify.com/artist/1UgWMZAdp3B83W5kgT6QEC) | [Winter Poetry](https://open.spotify.com/album/3UAMIANsQQemUfXOyTe5TU) | 3:41 | 2021-12-10 | 2025-03-27 |
+| [Ascending](https://open.spotify.com/track/389lt7CuAQ2xmoGA6nc4vU) | [Felix Hans Vermeirsch](https://open.spotify.com/artist/5Y12d2L1e1Rlk4AtJiTgFt), [Dominik Wagner](https://open.spotify.com/artist/2ammHSL7orFukDZ9J78coP), [Lauma Skride](https://open.spotify.com/artist/2li0Ad2EyB2oyqCMtuBdvz) | [Ascending](https://open.spotify.com/album/7x53b23Ed7lPygKFfEgQmb) | 3:56 | 2026-12-04 |  |
 | [Ascent \- Day 1](https://open.spotify.com/track/1Bdgn4nmMlADRQ6DPJh7UM) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Seven Days Walking \(Day 1\)](https://open.spotify.com/album/1m4GKm4lVNZdA4dHwcr8of) | 5:37 | 2021-12-10 | 2023-01-04 |
 | [At Dawn](https://open.spotify.com/track/55H4GT7iLma7fJyBhS7o4R) | [Hania Rani](https://open.spotify.com/artist/14YzutUdMwS9yTnI0IFBaD) | [Venice \- Infinitely Avantgarde \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/45RJUxxh0wvVRUyd1sTjI9) | 3:00 | 2022-07-22 | 2024-04-19 |
 | [At Dawn](https://open.spotify.com/track/6JOoavIQalujOEbpyN7ofg) | [Hania Rani](https://open.spotify.com/artist/14YzutUdMwS9yTnI0IFBaD) | [At Dawn](https://open.spotify.com/album/6FIqEmWuczU1JgLbbIVJBv) | 3:00 | 2021-12-10 | 2026-06-20 |

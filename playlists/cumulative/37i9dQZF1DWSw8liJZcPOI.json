@@ -1457,6 +1457,28 @@
     },
     {
       "album": {
+        "name": "BEAUTY",
+        "url": "https://open.spotify.com/album/0fiZ2Xco7Xj7ghO0Ts1wwS"
+      },
+      "artists": [
+        {
+          "name": "Takiaya Reed",
+          "url": "https://open.spotify.com/artist/7kWvvSsMTfTdSpZxBSMcbE"
+        },
+        {
+          "name": "Divide And Dissolve",
+          "url": "https://open.spotify.com/artist/4YmPo9Zke9OYNmV5WW7CMS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 324520,
+      "name": "BEAUTY",
+      "url": "https://open.spotify.com/track/5z9XktYwxAuwvFlMGDSoSO"
+    },
+    {
+      "album": {
         "name": "Because This Must Be",
         "url": "https://open.spotify.com/album/12mmaBuLAsvZ8j5j3r89vK"
       },
@@ -5657,6 +5679,28 @@
     },
     {
       "album": {
+        "name": "I Tried (After Cello Suite No. 2 in D Minor, BWV 1008: I. Pr\u00e9lude)",
+        "url": "https://open.spotify.com/album/5q7SZidCFru1eS8dkwGgeg"
+      },
+      "artists": [
+        {
+          "name": "Anastasia Kobekina",
+          "url": "https://open.spotify.com/artist/3gyMSbylsDuJor2dpGQ96m"
+        },
+        {
+          "name": "Ringdown",
+          "url": "https://open.spotify.com/artist/6vR1u0IOYcK4Iz028kw5Q1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 346181,
+      "name": "I Tried (After Cello Suite No. 2 in D Minor, BWV 1008: I. Pr\u00e9lude)",
+      "url": "https://open.spotify.com/track/6OccbB8hMKWSnEDHpnOz3K"
+    },
+    {
+      "album": {
         "name": "I'll see you in 21 days",
         "url": "https://open.spotify.com/album/6JQWU4rb25aKO5HuKsWdXi"
       },
@@ -6386,7 +6430,7 @@
       ],
       "date_added": "2020-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 239188,
       "name": "L'etoile",
       "url": "https://open.spotify.com/track/7IvdJ01TBvQHtD5inw52lG"
@@ -8830,7 +8874,7 @@
       ],
       "date_added": "2021-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 258053,
       "name": "Pause",
       "url": "https://open.spotify.com/track/6rUSYRNKQG15LBs24DxH5p"

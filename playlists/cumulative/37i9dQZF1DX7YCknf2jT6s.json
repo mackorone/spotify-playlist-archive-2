@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-01",
-  "description": "New jazz for open minds. Cover: Tyreek McDole",
+  "description": "New jazz for open minds. Cover: Robert Glasper",
   "name": "State of Jazz",
   "tracks": [
     {
@@ -9896,7 +9896,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 420630,
       "name": "Dawn Patrol",
       "url": "https://open.spotify.com/track/0k0iArgkcuCIbug49dhrzR"
@@ -11166,6 +11166,28 @@
       "duration_ms": 239613,
       "name": "DOXOLOGY (Hope)",
       "url": "https://open.spotify.com/track/1sesgJFnwH4nZ2Hn2Whr8C"
+    },
+    {
+      "album": {
+        "name": "If Ever You Would Leave Us (we play for Rollins)",
+        "url": "https://open.spotify.com/album/5PmMSDVFehJgsXszJBnwes"
+      },
+      "artists": [
+        {
+          "name": "Joshua Redman",
+          "url": "https://open.spotify.com/artist/3uaHfXYx9Fh4HjqMbrWn5S"
+        },
+        {
+          "name": "Christian McBride",
+          "url": "https://open.spotify.com/artist/5ACxPOI9gR3l0cyy2dvkHv"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243320,
+      "name": "Doxy",
+      "url": "https://open.spotify.com/track/3xoIQRVsIH9Iwon7XEPayc"
     },
     {
       "album": {
@@ -29345,6 +29367,36 @@
     },
     {
       "album": {
+        "name": "Overtown Lights (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/16lcH1dcOj1tb33WRXoRYW"
+      },
+      "artists": [
+        {
+          "name": "Stanley Clarke",
+          "url": "https://open.spotify.com/artist/1lGt9WgdYGpMnmwGkcCm05"
+        },
+        {
+          "name": "Yussef Dayes",
+          "url": "https://open.spotify.com/artist/2rspptKP0lPBdlJJAJHqht"
+        },
+        {
+          "name": "Robert Glasper",
+          "url": "https://open.spotify.com/artist/5cM1PvItlR21WUyBnsdMcn"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181493,
+      "name": "Overtown Lights (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/2Tnvf01c6SPKWaLxTsHcFa"
+    },
+    {
+      "album": {
         "name": "Memory Bomb",
         "url": "https://open.spotify.com/album/4LyevrLzvyquVTex1GSjuB"
       },
@@ -36282,7 +36334,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 250633,
       "name": "Spook",
       "url": "https://open.spotify.com/track/4XPC8S3jNd7m54H9tAgBwq"
@@ -41678,6 +41730,24 @@
       "duration_ms": 340480,
       "name": "Thus Sayeth The Lorde",
       "url": "https://open.spotify.com/track/0kdcmJEooaMWWtkYhX6hLP"
+    },
+    {
+      "album": {
+        "name": "tide/turn",
+        "url": "https://open.spotify.com/album/3ApnXJcA96nweBeGq5xOfa"
+      },
+      "artists": [
+        {
+          "name": "Jasmine Myra",
+          "url": "https://open.spotify.com/artist/3OOAxdMJCLi7iAurDghYyK"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 360333,
+      "name": "tide/turn",
+      "url": "https://open.spotify.com/track/5jrMuimPWNwsedPROG21ld"
     },
     {
       "album": {

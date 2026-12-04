@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-10-01",
-  "description": "Hip hop and rap music from Nigeria. Cover: Show Dem Camp & ODUMODUBLVCK",
+  "description": "Hip hop and rap music from Nigeria. Cover: Zaylevelten",
   "name": "Naija Bars ",
   "tracks": [
     {
@@ -530,6 +530,28 @@
       "duration_ms": 169142,
       "name": "ABDZ",
       "url": "https://open.spotify.com/track/2OfFoA6XkrNEh446a0Fotc"
+    },
+    {
+      "album": {
+        "name": "ABIKU",
+        "url": "https://open.spotify.com/album/5fnKl1cxIHMmEhTv2RpxF0"
+      },
+      "artists": [
+        {
+          "name": "ODUMODUBLVCK",
+          "url": "https://open.spotify.com/artist/3LOm0AZjpwVQebvkyanjDy"
+        },
+        {
+          "name": "mgk",
+          "url": "https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152733,
+      "name": "ABIKU",
+      "url": "https://open.spotify.com/track/3Fm2esc2BryN2a6hs5Liby"
     },
     {
       "album": {
@@ -8092,7 +8114,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 139285,
       "name": "Ijoba",
       "url": "https://open.spotify.com/track/3Hjc3DbOgSqBw1kWtHeRXG"
@@ -10116,6 +10138,24 @@
       "duration_ms": 163996,
       "name": "Make It Out",
       "url": "https://open.spotify.com/track/2ToJcDtJ4DDUhIN0rvsZ6O"
+    },
+    {
+      "album": {
+        "name": "BBL #Leaks",
+        "url": "https://open.spotify.com/album/3kBjWUTNEbLy6gEcZjkWA6"
+      },
+      "artists": [
+        {
+          "name": "Zaylevelten",
+          "url": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135929,
+      "name": "Make Sense",
+      "url": "https://open.spotify.com/track/0ehCyTUkzZcJ4gnKqDUBy6"
     },
     {
       "album": {
@@ -14592,7 +14632,7 @@
       ],
       "date_added": "2025-02-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 140527,
       "name": "SHAOLIN",
       "url": "https://open.spotify.com/track/2hODYSmDyWMu2C2XN4bgOV"

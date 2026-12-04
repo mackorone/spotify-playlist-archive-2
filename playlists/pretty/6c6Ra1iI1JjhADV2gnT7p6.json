@@ -1,12 +1,12 @@
 {
   "description": "A weekly rotation of new indie,  alternative, dreampop, electronic, postpunk and lofi music \ud83d\udc9c",
-  "num_followers": 60742,
+  "num_followers": 60743,
   "original_name": "Compact Cassette",
   "owner": {
     "name": "David Dean Burkhart",
     "url": "https://open.spotify.com/user/0z4xefp3blhykemskd7ymri3j"
   },
-  "snapshot_id": "AABr1tyf1rVSXmKmal8sTLgYQnQrFsWX",
+  "snapshot_id": "AABr2mhKEv++zO1DAJ7kjtUj/bHjtu+A",
   "tracks": [
     {
       "added_at": "2026-11-28 06:56:27",
@@ -403,6 +403,22 @@
     {
       "added_at": "2026-11-28 06:56:27",
       "album": {
+        "name": "Endless Cup",
+        "url": "https://open.spotify.com/album/3wsANJgDcMfuDSZKMBJ2mI"
+      },
+      "artists": [
+        {
+          "name": "Casey Wells",
+          "url": "https://open.spotify.com/artist/4cyCbBq7o628A5NX4mEcD5"
+        }
+      ],
+      "duration_ms": 159452,
+      "name": "Endless Cup",
+      "url": "https://open.spotify.com/track/1WEmNLEP8bum4T1XXfJsWb"
+    },
+    {
+      "added_at": "2026-11-28 06:56:27",
+      "album": {
         "name": "All Salt",
         "url": "https://open.spotify.com/album/1AbcWx2HxA0t92uMKG3vI2"
       },
@@ -479,22 +495,6 @@
       "duration_ms": 147000,
       "name": "Passersby",
       "url": "https://open.spotify.com/track/7zXBDsqJtDANvuNDG6fJg2"
-    },
-    {
-      "added_at": "2026-11-28 06:56:27",
-      "album": {
-        "name": "...And The Band Plays On",
-        "url": "https://open.spotify.com/album/4RktlIKIyrUydoDUNSxawh"
-      },
-      "artists": [
-        {
-          "name": "Baby Nova",
-          "url": "https://open.spotify.com/artist/2dvThKiNFqpd5CVFCtJuFf"
-        }
-      ],
-      "duration_ms": 238080,
-      "name": "...And The Band Plays On",
-      "url": "https://open.spotify.com/track/71iKv8tOzcyVSRbeYAeepM"
     },
     {
       "added_at": "2026-11-28 06:56:27",
@@ -775,6 +775,22 @@
       "duration_ms": 174097,
       "name": "For Andy",
       "url": "https://open.spotify.com/track/2dg6oicpByLXnrWbCAtYO1"
+    },
+    {
+      "added_at": "2026-11-28 06:56:27",
+      "album": {
+        "name": "...And The Band Plays On",
+        "url": "https://open.spotify.com/album/4RktlIKIyrUydoDUNSxawh"
+      },
+      "artists": [
+        {
+          "name": "Baby Nova",
+          "url": "https://open.spotify.com/artist/2dvThKiNFqpd5CVFCtJuFf"
+        }
+      ],
+      "duration_ms": 238080,
+      "name": "...And The Band Plays On",
+      "url": "https://open.spotify.com/track/71iKv8tOzcyVSRbeYAeepM"
     },
     {
       "added_at": "2026-11-28 06:56:27",
@@ -2699,22 +2715,6 @@
       "duration_ms": 189103,
       "name": "Bellboy",
       "url": "https://open.spotify.com/track/7A2mCOj1TyoF82ACVqEy69"
-    },
-    {
-      "added_at": "2026-11-28 06:56:27",
-      "album": {
-        "name": "Endless Cup",
-        "url": "https://open.spotify.com/album/3wsANJgDcMfuDSZKMBJ2mI"
-      },
-      "artists": [
-        {
-          "name": "Casey Wells",
-          "url": "https://open.spotify.com/artist/4cyCbBq7o628A5NX4mEcD5"
-        }
-      ],
-      "duration_ms": 159452,
-      "name": "Endless Cup",
-      "url": "https://open.spotify.com/track/1WEmNLEP8bum4T1XXfJsWb"
     },
     {
       "added_at": "2026-11-28 06:56:27",
@@ -16611,30 +16611,6 @@
       "duration_ms": 169786,
       "name": "Dance Square",
       "url": "https://open.spotify.com/track/3XWAAExWe0xwejAfPNeEyi"
-    },
-    {
-      "added_at": "2026-10-25 06:33:10",
-      "album": {
-        "name": "molly picture",
-        "url": "https://open.spotify.com/album/5FBhw9VmY1xqmSXEW7sbzs"
-      },
-      "artists": [
-        {
-          "name": "god of war",
-          "url": "https://open.spotify.com/artist/7o3wJo5yKVGHHkTojIZ7Xp"
-        },
-        {
-          "name": "They Are Gutting a Body of Water",
-          "url": "https://open.spotify.com/artist/2VhTBaV2Io9AJe661MUTEj"
-        },
-        {
-          "name": "Hooky",
-          "url": "https://open.spotify.com/artist/17eGQ5SRFwIv2c8FsrQf8f"
-        }
-      ],
-      "duration_ms": 139827,
-      "name": "new deal",
-      "url": "https://open.spotify.com/track/6a5QSopRE9ZP4C6LZd91QW"
     },
     {
       "added_at": "2026-10-25 06:33:10",

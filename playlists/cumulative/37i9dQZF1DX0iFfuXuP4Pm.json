@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-01-30",
-  "description": "Mga nangunguna sa mundo ng OPM. Cover: GEHLEE",
+  "description": "Mga nangunguna sa mundo ng OPM. Cover: Dionela, John Roa",
   "name": "Tatak Pinoy",
   "tracks": [
     {
@@ -386,6 +386,24 @@
       "duration_ms": 237176,
       "name": "Alanganin",
       "url": "https://open.spotify.com/track/10PRIQDXTzY4uK8X5UD348"
+    },
+    {
+      "album": {
+        "name": "Alice",
+        "url": "https://open.spotify.com/album/5ILL97a3SShg3yVwkYN3Wt"
+      },
+      "artists": [
+        {
+          "name": "GDEE",
+          "url": "https://open.spotify.com/artist/2VHxdmlEtPaC9BIWOSTeon"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199028,
+      "name": "Alice",
+      "url": "https://open.spotify.com/track/4VnWT9DFcirLS1w90neMmM"
     },
     {
       "album": {
@@ -1162,7 +1180,7 @@
       ],
       "date_added": "2026-06-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 237979,
       "name": "Baka Tayo",
       "url": "https://open.spotify.com/track/2zbkKNEGHrrPTNwMJhlbqK"
@@ -1956,7 +1974,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 218313,
       "name": "Daanan",
       "url": "https://open.spotify.com/track/6hPssOAhr7D9MGOoi7XJ8a"
@@ -2322,6 +2340,24 @@
       "duration_ms": 279524,
       "name": "Distansya",
       "url": "https://open.spotify.com/track/5ckv9XlKXJN6JccRJFjfyv"
+    },
+    {
+      "album": {
+        "name": "Dito Ang Tingin",
+        "url": "https://open.spotify.com/album/5EeCXk17cEknDJKrvIXSg3"
+      },
+      "artists": [
+        {
+          "name": "Grizzy Bub",
+          "url": "https://open.spotify.com/artist/3njMQgBGgW0pl1QEOnnuvw"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218953,
+      "name": "Dito Ang Tingin",
+      "url": "https://open.spotify.com/track/2KebdacoSV1MaE8QvkiL9o"
     },
     {
       "album": {
@@ -4124,7 +4160,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 148141,
       "name": "ikaw",
       "url": "https://open.spotify.com/track/58b443Cif2xysQK1WoH2RE"
@@ -12464,6 +12500,24 @@
       "duration_ms": 213506,
       "name": "Yakal",
       "url": "https://open.spotify.com/track/4JzqhgznaKNn1NK0qbE9Mp"
+    },
+    {
+      "album": {
+        "name": "For Keeps",
+        "url": "https://open.spotify.com/album/0tNgCNPYCC4mOmngCrCOK4"
+      },
+      "artists": [
+        {
+          "name": "Panty Droppaz League",
+          "url": "https://open.spotify.com/artist/0EESVFKGC94mi53r6Y4IQD"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 310000,
+      "name": "Yakap 2018",
+      "url": "https://open.spotify.com/track/78tNDVuqPJAr2e3uNaNCqJ"
     },
     {
       "album": {

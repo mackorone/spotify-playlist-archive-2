@@ -4,7 +4,7 @@
 
 > explore the alt\-sounds of Copenhagen and beyond 🌀 Cover: Erika de Casier
 
-386 songs - 21 hr 52 min
+389 songs - 22 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [2Tru](https://open.spotify.com/track/3FNqzfajzraT8aP5TuwL8N) | [CCFX](https://open.spotify.com/artist/28tPuyqMVd3L51JmH9RpGZ) | [CCFX EP](https://open.spotify.com/album/0XV4H8McfOxCVsx145tRkd) | 3:51 | 2025-03-13 | 2026-01-24 |
 | [4th of July](https://open.spotify.com/track/68ZkOZydnQY3ROFXM5PRZC) | [Mia Joy](https://open.spotify.com/artist/5a3lFI5IJGQbpMTdjrehHl) | [4th of July](https://open.spotify.com/album/1j5yIefEe1FhrxdJ6PI3EU) | 2:59 | 2025-03-13 | 2025-10-18 |
 | [5](https://open.spotify.com/track/7CK4bpTIiYWYp478jgSlgp) | [Dean Blunt](https://open.spotify.com/artist/5CFSYjc0PAiQvndFjafabk), [Elias Rønnenfelt](https://open.spotify.com/artist/1sMYEFib6APIW3JjkY8pYS) | [lucre](https://open.spotify.com/album/76qQt7n5SKtIa38BmZxvl4) | 2:00 | 2025-03-13 | 2026-10-24 |
+| [73](https://open.spotify.com/track/2pUrT0mgcZEuT6sZckQgke) | [Crystal Murray](https://open.spotify.com/artist/2lRXAjsNoYGqyYkgHxk5OH) | [73](https://open.spotify.com/album/6l0LsXakqHU8peFQ084TpK) | 3:30 | 2026-12-04 |  |
 | [A Girl Who Needs A Brain](https://open.spotify.com/track/4SNeJ2ZfT0KWbwbWXK3VjT) | [Toxe](https://open.spotify.com/artist/30peMqLlbR5jf0qe1MmLlk) | [A Girl Who Needs A Brain](https://open.spotify.com/album/4maZBd1IYBvfCCY1cjsqlP) | 2:02 | 2026-09-03 |  |
 | [a little too late](https://open.spotify.com/track/4PEvteEE1h2J3QlSygiaMU) | [mikey](https://open.spotify.com/artist/2ftTkWEgbZL8ziKDBRI9nr) | [first notes](https://open.spotify.com/album/1NEnCOAIgijOWsaiEojZXe) | 3:39 | 2026-03-12 | 2026-04-24 |
 | [A thousand lies \- Fine EDIT](https://open.spotify.com/track/4xC4LCqxvstJbM68VQl7GS) | [Smerz](https://open.spotify.com/artist/1f8PlfSHEW6fHnILSzm8dI), [Fine](https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5) | [Big city life EDITS](https://open.spotify.com/album/3ggimNXIMUP70F50ZGgPMy) | 3:37 | 2025-11-07 | 2025-11-22 |
@@ -59,6 +60,7 @@
 | [Butterfly Knives](https://open.spotify.com/track/7kSrQbne9ovuITpTocNc4i) | [Ydegirl](https://open.spotify.com/artist/3YAUbceL2MyJfajlikdn1V) | [Butterfly Knives](https://open.spotify.com/album/4zkWLFaNafYsgjBggpjMF6) | 3:35 | 2026-02-26 |  |
 | [Bygones](https://open.spotify.com/track/7hMlmQzbBWwj0rAjELr6I0) | [Mother Soki](https://open.spotify.com/artist/08W3G3y83p0TLqqjiyKXBk) | [Fantasy](https://open.spotify.com/album/0JzyMf9Nj4j4j3akwg4fMG) | 4:00 | 2025-12-05 |  |
 | [C'mon Caroline](https://open.spotify.com/track/04KeNT4krk7FCBoGV1j1jh) | [Grant](https://open.spotify.com/artist/6SkVKlAmIWVD0LQvCGQqSj) | [C'mon Caroline](https://open.spotify.com/album/7ocOBer43mULvqsTrET2Ng) | 3:15 | 2026-10-09 |  |
+| [Can I Learn](https://open.spotify.com/track/2FN3wL34cNobx3DZjiyDUm) | [nikocorlin](https://open.spotify.com/artist/4eIb8b7I3OGJGnEacJgtXm) | [Can I Learn](https://open.spotify.com/album/4NXkfAiI0jh1Nx3FEuxar5) | 2:35 | 2026-12-04 |  |
 | [Can I Smoke In Here?](https://open.spotify.com/track/5No1sIcO5UJmQk8U3StIrG) | [A/S/L](https://open.spotify.com/artist/2BX74Qt23X4mO6oAK28KBh) | [Can I Smoke In Here?](https://open.spotify.com/album/0DjdZdFumFL4aFCOhHr3lu) | 2:42 | 2026-10-09 |  |
 | [Candy Says](https://open.spotify.com/track/3kqBmvGhDR5TpwWci9vMHn) | [ABY iO](https://open.spotify.com/artist/5iqh7Mzaz75Gw2BqOYCYkP) | [Candy says](https://open.spotify.com/album/5PKcI4pE9f3m5JFHZ1ztfM) | 3:36 | 2025-03-13 | 2025-08-09 |
 | [Carry\-On Bag](https://open.spotify.com/track/2ljmp1g7ytAuiTGFBFsKs0) | [Elias Rønnenfelt](https://open.spotify.com/artist/1sMYEFib6APIW3JjkY8pYS) | [Carry\-On Bag](https://open.spotify.com/album/3k7DigGwe8jF4hXpWujNhm) | 3:38 | 2025-05-15 | 2025-08-20 |
@@ -194,6 +196,7 @@
 | [Intentions](https://open.spotify.com/track/4wqfSOT2MTlVwfrDvXyXWP) | [Acopia](https://open.spotify.com/artist/276EHqxzrJ8QJKoluzYjFr) | [Acopia](https://open.spotify.com/album/4GPuQErhhqHW8xVgOVyhjb) | 2:47 | 2025-03-13 | 2025-08-09 |
 | [Isolation Tank](https://open.spotify.com/track/3G5m8R3WJDpsSGzDYs4SSk) | [ABY iO](https://open.spotify.com/artist/5iqh7Mzaz75Gw2BqOYCYkP) | [Isolation Tank](https://open.spotify.com/album/6M397yrObeJtlQKsA9H4uG) | 2:17 | 2025-03-13 | 2025-11-15 |
 | [it was then that i](https://open.spotify.com/track/72B17CydCsTvYGPUKas0Jb) | [feeo](https://open.spotify.com/artist/03aiitie1Nvoq2vvHF3kLR) | [it was then that i](https://open.spotify.com/album/25fXVyzDNeTcamLuAABhvq) | 3:44 | 2025-05-15 | 2026-10-03 |
+| [It's An Easy Way To Find](https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx) | [Soccer Committee](https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX), [Fergus Jones](https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO) | [belongs](https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx) | 4:14 | 2026-12-04 |  |
 | [Keep Driving, Son](https://open.spotify.com/track/0QYnWGcqu0ZYdaMW6f16aK) | [Jura](https://open.spotify.com/artist/7o47tXCHgjbz4cGuYgg7AM), [ML Buch](https://open.spotify.com/artist/3NsSv8HchEwfa7bGkjb4ZC), [Helene Norup Due](https://open.spotify.com/artist/0o1fgVWvRNSPuuurEKVRWb), [Clarissa Connelly](https://open.spotify.com/artist/5YTJVNTfb9qDXATTlzuR5S), [Ydegirl](https://open.spotify.com/artist/3YAUbceL2MyJfajlikdn1V) | [Keep Driving, Son](https://open.spotify.com/album/5bef1WEsUPEGmlAv4GPrwQ) | 4:20 | 2026-11-20 |  |
 | [KILLING GOD WITH COMPUTERS](https://open.spotify.com/track/45wasIhGDIplDfMXXAaiEJ) | [Grimes](https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab) | [爱](https://open.spotify.com/album/2Y8q8UKpgrmPGV8mFchvIj) | 3:17 | 2026-11-20 |  |
 | [King Jester](https://open.spotify.com/track/2vJm5QcDnbQCUnvoT8472L) | [Clara Kimera](https://open.spotify.com/artist/4sQzCc8XZTTmnuSH770IBr) | [Strangers on screen](https://open.spotify.com/album/1pBdWZDRHKYxp2NDOFY6wX) | 2:53 | 2025-03-13 | 2026-01-31 |

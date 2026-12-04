@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "The newest in Ambient music and the sounds it explores beyond. \nOn the cover: ANNA Z",
+  "description": "The newest in Ambient music and the sounds it explores beyond. \nOn the cover: Blue Lake",
   "name": "New Ambient",
   "tracks": [
     {
@@ -641,6 +641,24 @@
     },
     {
       "album": {
+        "name": "46\u00b047:00.31\"N 71'21'32.57'W",
+        "url": "https://open.spotify.com/album/2lRK5A4bkoTNZg7mUxzLtg"
+      },
+      "artists": [
+        {
+          "name": "November Jones",
+          "url": "https://open.spotify.com/artist/5VJV80Twfj1yrncNmCiYEQ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190217,
+      "name": "46\u00b047:00.31\"N 71'21'32.57'W",
+      "url": "https://open.spotify.com/track/5weVziY0jtxN4hvVGB9gDp"
+    },
+    {
+      "album": {
         "name": "5.17 / That's How Horses Are",
         "url": "https://open.spotify.com/album/4zZGOQCObrrQfGazMLy0Q7"
       },
@@ -844,6 +862,24 @@
       "duration_ms": 157144,
       "name": "< .. [v.2 evnslower]",
       "url": "https://open.spotify.com/track/4HXgXZTATdpj6gtIMNNG8P"
+    },
+    {
+      "album": {
+        "name": "Photo Music",
+        "url": "https://open.spotify.com/album/6Q0o8kJwEmyHhV9UYc8AIj"
+      },
+      "artists": [
+        {
+          "name": "Dionisaf",
+          "url": "https://open.spotify.com/artist/3zFUEHHP9XQur1SYA65VJW"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 285500,
+      "name": "[01000100_y_idx]",
+      "url": "https://open.spotify.com/track/10a2SxFNP4gbF3Y6J611R5"
     },
     {
       "album": {
@@ -1297,6 +1333,24 @@
     },
     {
       "album": {
+        "name": "a room at right angles",
+        "url": "https://open.spotify.com/album/6zstVgk2E88gnQdU3J61TB"
+      },
+      "artists": [
+        {
+          "name": "Alaskan Tapes",
+          "url": "https://open.spotify.com/artist/5GHBk4xcO1UqlbyrUXv5dq"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247526,
+      "name": "a room at right angles",
+      "url": "https://open.spotify.com/track/0YdSOT4jmuPPeKdfm0wKrt"
+    },
+    {
+      "album": {
         "name": "A Second is a Choir",
         "url": "https://open.spotify.com/album/3tock7ZWYnbWqpUPoKCQwV"
       },
@@ -1544,7 +1598,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 270759,
       "name": "a99",
       "url": "https://open.spotify.com/track/2U2kcvgnU40L9WhyzOf6PW"
@@ -4093,6 +4147,24 @@
     },
     {
       "album": {
+        "name": "It Takes Time to Get Places",
+        "url": "https://open.spotify.com/album/2nZ44swrfzPVOFzsSjLJyJ"
+      },
+      "artists": [
+        {
+          "name": "Kilometre Club",
+          "url": "https://open.spotify.com/artist/0gEyux9kfm4eISIsEtLu4w"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194393,
+      "name": "August",
+      "url": "https://open.spotify.com/track/5IUr3b8i45kW2DMfyrlDtK"
+    },
+    {
+      "album": {
         "name": "Aura",
         "url": "https://open.spotify.com/album/2r4orzmEEdgPkFISG1wmtD"
       },
@@ -5038,6 +5110,32 @@
       "duration_ms": 77346,
       "name": "Beneath the Earth",
       "url": "https://open.spotify.com/track/5gsWcO2bxkTpJBKhRntova"
+    },
+    {
+      "album": {
+        "name": "Berlin (M. Sage Reframe)",
+        "url": "https://open.spotify.com/album/0DhWsU773QJQfq5XpkHLJk"
+      },
+      "artists": [
+        {
+          "name": "Blue Lake",
+          "url": "https://open.spotify.com/artist/6I1HySHVBxauGTpv00Gohc"
+        },
+        {
+          "name": "M. Sage",
+          "url": "https://open.spotify.com/artist/7Hu7HZdK9fwYiMyqtCICVR"
+        },
+        {
+          "name": "Jason Dungan",
+          "url": "https://open.spotify.com/artist/3m0siFRqCZq1PeZ3iRmXnT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 282000,
+      "name": "Berlin - M. Sage Reframe",
+      "url": "https://open.spotify.com/track/3GCHqge3woABga8iv6ueOZ"
     },
     {
       "album": {
@@ -7231,6 +7329,24 @@
     },
     {
       "album": {
+        "name": "Chasing The Light",
+        "url": "https://open.spotify.com/album/1Z5pmAbnZXu2hMYdFdWwe0"
+      },
+      "artists": [
+        {
+          "name": "toast",
+          "url": "https://open.spotify.com/artist/3Nz5FVEfruc2XuwrGdeHeC"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157714,
+      "name": "Chasing The Light",
+      "url": "https://open.spotify.com/track/7gTyNMsV0X48FhrvZMtQXu"
+    },
+    {
+      "album": {
         "name": "Legends",
         "url": "https://open.spotify.com/album/0Hy3urqOl5IArDdoycKlJP"
       },
@@ -7390,7 +7506,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 178666,
       "name": "Choque de naranjas",
       "url": "https://open.spotify.com/track/0x248ADZMcKhb5tTw2Hxb9"
@@ -7438,6 +7554,28 @@
       "duration_ms": 307826,
       "name": "CHOREA DUPLEX",
       "url": "https://open.spotify.com/track/4yxbe1sfI9QdPIUihlvCwc"
+    },
+    {
+      "album": {
+        "name": "Choreography of Wonder",
+        "url": "https://open.spotify.com/album/4p2AoSoC8p4lNw9Xbu212V"
+      },
+      "artists": [
+        {
+          "name": "Suso Saiz",
+          "url": "https://open.spotify.com/artist/5gdvIKIFREcJmy3LV6yhBh"
+        },
+        {
+          "name": "Perila",
+          "url": "https://open.spotify.com/artist/5tWRKxz6TY4YfkdrMPGPPi"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 900000,
+      "name": "Choreography of Wonder",
+      "url": "https://open.spotify.com/track/6ziVvRHN55vgUDDLNTC7DS"
     },
     {
       "album": {
@@ -11546,7 +11684,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 157373,
       "name": "early breeze",
       "url": "https://open.spotify.com/track/47FVfQDkpaSZe3DWdOE69d"
@@ -12522,7 +12660,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 195000,
       "name": "Equilibrio",
       "url": "https://open.spotify.com/track/5xGxfQkBAEPKVlswLc1BPN"
@@ -12792,7 +12930,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 445706,
       "name": "Eternity in an Hour: V. Hold Infinity",
       "url": "https://open.spotify.com/track/2ZvTSsaPoNj1E3E7TA1g1H"
@@ -14021,6 +14159,28 @@
     },
     {
       "album": {
+        "name": "First Snow",
+        "url": "https://open.spotify.com/album/7nAftqJoPPhaXwvAyEM0tO"
+      },
+      "artists": [
+        {
+          "name": "David Cordero",
+          "url": "https://open.spotify.com/artist/5yE5AG06GxRrh6Hw9qSJOQ"
+        },
+        {
+          "name": "Arbee",
+          "url": "https://open.spotify.com/artist/4jO3BZbmJcXOlIrIsWPSqo"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193000,
+      "name": "First Snow",
+      "url": "https://open.spotify.com/track/0Es5IFlc0dGaq1qpN9wLrx"
+    },
+    {
+      "album": {
         "name": "fixing myself",
         "url": "https://open.spotify.com/album/3KsB7afBvcDfMu6PFoupxZ"
       },
@@ -14343,6 +14503,28 @@
     },
     {
       "album": {
+        "name": "Flush / Then Sonny played drums",
+        "url": "https://open.spotify.com/album/5ZHAa11tCK3Ncko212rvH5"
+      },
+      "artists": [
+        {
+          "name": "Zerolex",
+          "url": "https://open.spotify.com/artist/4T5oYJeywfyP4neAyNxSwh"
+        },
+        {
+          "name": "Etienne Jaumet",
+          "url": "https://open.spotify.com/artist/5oS3sKucjgtoCPccj5NtyN"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199825,
+      "name": "Flush",
+      "url": "https://open.spotify.com/track/6wupvG5dpI2kWkarWCtuRJ"
+    },
+    {
+      "album": {
         "name": "Flux",
         "url": "https://open.spotify.com/album/47OhENaoLcx2paWK9GgzUR"
       },
@@ -14650,7 +14832,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 317056,
       "name": "Forest of Tranquility",
       "url": "https://open.spotify.com/track/4i5GezHuqc1Kl3rLNz2qNd"
@@ -15876,7 +16058,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 317800,
       "name": "Glint",
       "url": "https://open.spotify.com/track/7DpS6R3V7w7Os2zu4giOjn"
@@ -17274,7 +17456,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 219250,
       "name": "Highway Ninety-Five",
       "url": "https://open.spotify.com/track/4xGo3lcx61QIbR6mheCZTf"
@@ -24402,7 +24584,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 322000,
       "name": "Moon's Adrift",
       "url": "https://open.spotify.com/track/6bijASW0ZtUJVpLdJ3dha2"
@@ -24656,7 +24838,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 165166,
       "name": "Motion",
       "url": "https://open.spotify.com/track/1HKbqF2FvEDGmLCCsPDIOs"
@@ -26797,6 +26979,28 @@
     },
     {
       "album": {
+        "name": "ocean room",
+        "url": "https://open.spotify.com/album/4atdgP2fNk16LuWmRnlsXz"
+      },
+      "artists": [
+        {
+          "name": "since 1993",
+          "url": "https://open.spotify.com/artist/4wlPCsRxw2NDDcpNZYKiv2"
+        },
+        {
+          "name": "Nailah Hunter",
+          "url": "https://open.spotify.com/artist/6j9xL4IBj8sZNjRiQhx8oF"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256500,
+      "name": "ocean room",
+      "url": "https://open.spotify.com/track/1LRKkPqEK4oqzjvAsGyKq1"
+    },
+    {
+      "album": {
         "name": "Oceano Efervescente",
         "url": "https://open.spotify.com/album/6luHfKVr7cbXwJwFlnnI9v"
       },
@@ -27316,6 +27520,28 @@
       "duration_ms": 805200,
       "name": "One, Now",
       "url": "https://open.spotify.com/track/0reKdwCNzP02BpGKHR0Ebu"
+    },
+    {
+      "album": {
+        "name": "in pausa",
+        "url": "https://open.spotify.com/album/6xaCCJ6POOBSn9BKu5sxaG"
+      },
+      "artists": [
+        {
+          "name": "Passa Tempo",
+          "url": "https://open.spotify.com/artist/6Qpnrt9GMCBN54ec9eTsAu"
+        },
+        {
+          "name": "Euan Dalgarno",
+          "url": "https://open.spotify.com/artist/6GOLDCwwSXikefMKiGz0Ry"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 320000,
+      "name": "onira",
+      "url": "https://open.spotify.com/track/5TEctzrbFkP656Itvzi9lA"
     },
     {
       "album": {
@@ -28584,6 +28810,24 @@
       "duration_ms": 219600,
       "name": "Particles Stream - Frank Pels Remix",
       "url": "https://open.spotify.com/track/14LHI4sDbpFdz8hmFSKNG4"
+    },
+    {
+      "album": {
+        "name": "Torn Edges / Parting",
+        "url": "https://open.spotify.com/album/7p7glRYjNHmB4px6uPMIN1"
+      },
+      "artists": [
+        {
+          "name": "milesbluue",
+          "url": "https://open.spotify.com/artist/2TZ3aDlAzZlu0OZTQGig37"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183000,
+      "name": "Parting",
+      "url": "https://open.spotify.com/track/6yG31ZO3f4BWf8TmZgyn80"
     },
     {
       "album": {
@@ -30284,7 +30528,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 333853,
       "name": "Proof",
       "url": "https://open.spotify.com/track/48zEPitS2TVKU3MOZLj67Y"
@@ -30820,7 +31064,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 83306,
       "name": "Randalls Island",
       "url": "https://open.spotify.com/track/4TinB8NEywJGPODvHezdve"
@@ -32747,6 +32991,24 @@
     },
     {
       "album": {
+        "name": "Saxrooms",
+        "url": "https://open.spotify.com/album/6imefNsKZsn4uKNbYAnpFJ"
+      },
+      "artists": [
+        {
+          "name": "Nick Zoulek",
+          "url": "https://open.spotify.com/artist/6I72EiVWMYmbE7PDuBI8XT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152500,
+      "name": "Saxrooms",
+      "url": "https://open.spotify.com/track/1j1Elvzlm2XjYjxlq9ID2n"
+    },
+    {
+      "album": {
         "name": "Home Stories",
         "url": "https://open.spotify.com/album/3TuDpNfwEGpVr666kvj4uW"
       },
@@ -32868,6 +33130,28 @@
       "duration_ms": 178153,
       "name": "Sea Shell",
       "url": "https://open.spotify.com/track/1YrZzuhEzsuQBWlsJWF4Kf"
+    },
+    {
+      "album": {
+        "name": "Seagazer",
+        "url": "https://open.spotify.com/album/44ky1rt9vXsqAn8Osi5JXP"
+      },
+      "artists": [
+        {
+          "name": "Pass Into Silence",
+          "url": "https://open.spotify.com/artist/5I2Upsicrkkkmr1ECiISq4"
+        },
+        {
+          "name": "Sch\u00e4fer",
+          "url": "https://open.spotify.com/artist/71fAkvs4RjjLcykeDN734y"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 316849,
+      "name": "Seagazer",
+      "url": "https://open.spotify.com/track/1nMvKNhUTywKvCUEslzvVv"
     },
     {
       "album": {
@@ -34816,7 +35100,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 160709,
       "name": "Sock",
       "url": "https://open.spotify.com/track/3DSN9oFNay1cRPaYTJC2oW"
@@ -39909,6 +40193,24 @@
     },
     {
       "album": {
+        "name": "TONE",
+        "url": "https://open.spotify.com/album/6opBFW9809NqdydeBGQQkd"
+      },
+      "artists": [
+        {
+          "name": "KENJI KIHARA",
+          "url": "https://open.spotify.com/artist/4JsGTBZYjVz58foTVKslRi"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255160,
+      "name": "TONE \u2160",
+      "url": "https://open.spotify.com/track/4OmbI8uvCGm4fjjnBgGiWS"
+    },
+    {
+      "album": {
         "name": "Too far",
         "url": "https://open.spotify.com/album/6faR5BMQxwfGxF84O0fDX9"
       },
@@ -43942,7 +44244,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 178584,
       "name": "Works No. 8",
       "url": "https://open.spotify.com/track/7jmDuGPtLhWNVo8wgIsL1V"
@@ -44054,7 +44356,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 398602,
       "name": "Wraith",
       "url": "https://open.spotify.com/track/5E3VA2EJb1FBNAwQVRSd4H"

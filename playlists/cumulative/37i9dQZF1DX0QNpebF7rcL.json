@@ -6831,6 +6831,28 @@
     },
     {
       "album": {
+        "name": "Neighbor, Neighbor",
+        "url": "https://open.spotify.com/album/6bRcYFIkVa7XIHG9O60V4L"
+      },
+      "artists": [
+        {
+          "name": "Robert Cray",
+          "url": "https://open.spotify.com/artist/6eMlKSBFAoXVJLoeHmwKEj"
+        },
+        {
+          "name": "The Robert Cray Band",
+          "url": "https://open.spotify.com/artist/6cAtGdArQhrU7tTBoeWY3P"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 267859,
+      "name": "Neighbor, Neighbor",
+      "url": "https://open.spotify.com/track/2IFVxNgNwARNbqHjQLVFyF"
+    },
+    {
+      "album": {
         "name": "Never Get out of These Blues Alive",
         "url": "https://open.spotify.com/album/1u0vvSVEFQhWll188GmMFY"
       },
@@ -7596,7 +7618,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 332068,
       "name": "Push Through",
       "url": "https://open.spotify.com/track/1WHswKK7hmiSS0O3AWF3w4"
@@ -7636,7 +7658,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 191326,
       "name": "Reborn",
       "url": "https://open.spotify.com/track/0qBR7JwZ4IephpMpU7KcwS"
@@ -8030,6 +8052,24 @@
       "duration_ms": 294960,
       "name": "Running Away",
       "url": "https://open.spotify.com/track/6hGu0MWwR53eJbHCAZgWii"
+    },
+    {
+      "album": {
+        "name": "Running My Mind",
+        "url": "https://open.spotify.com/album/4knZO8gwSW549y9RPxn6Hz"
+      },
+      "artists": [
+        {
+          "name": "Ash Grunwald",
+          "url": "https://open.spotify.com/artist/04HjibunL2jGRLEqVEMfZY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165413,
+      "name": "Running My Mind",
+      "url": "https://open.spotify.com/track/3llcge6upmhoSzMaMkr8qB"
     },
     {
       "album": {
@@ -8808,7 +8848,7 @@
       ],
       "date_added": "2024-10-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 298029,
       "name": "Son of a Broken Man",
       "url": "https://open.spotify.com/track/6sTKa8DhJcS7X53hBi3lrN"
@@ -9366,6 +9406,28 @@
       "duration_ms": 212386,
       "name": "Tenere Den",
       "url": "https://open.spotify.com/track/7ytOQ3MLqno1gpctggPRTU"
+    },
+    {
+      "album": {
+        "name": "Texas Party (radio edit)",
+        "url": "https://open.spotify.com/album/39pXy1XrWzymL2fan5OW3P"
+      },
+      "artists": [
+        {
+          "name": "Mike Merritt",
+          "url": "https://open.spotify.com/artist/3E5z6zMvcq8yju4liwavL2"
+        },
+        {
+          "name": "Joe Louis Walker",
+          "url": "https://open.spotify.com/artist/5MPJKwuEzyWgfueKrogllD"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237657,
+      "name": "Texas Party - radio edit",
+      "url": "https://open.spotify.com/track/5l7nbLY9AREd4RjP0MkqIk"
     },
     {
       "album": {

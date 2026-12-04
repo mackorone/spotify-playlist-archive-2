@@ -6,8 +6,68 @@
     "name": "Spinnin\u2019 Records",
     "url": "https://open.spotify.com/user/spinninrecordsofficial"
   },
-  "snapshot_id": "AAAxd/CcDdh2jcEqH3emZU2ZxVJzUhY8",
+  "snapshot_id": "AAAxgiO20DLGzjmVs/JYh7IJzvEnsygf",
   "tracks": [
+    {
+      "added_at": "2026-12-04 09:21:57",
+      "album": {
+        "name": "Kick The Nation",
+        "url": "https://open.spotify.com/album/6CNN38c4j2fitzXDNuwGGt"
+      },
+      "artists": [
+        {
+          "name": "ARGOT",
+          "url": "https://open.spotify.com/artist/58ciUamqo0YzPMS63pPiyU"
+        },
+        {
+          "name": "Ragel Mood",
+          "url": "https://open.spotify.com/artist/0iaxpN2ImZjHgBzoj2yU1t"
+        }
+      ],
+      "duration_ms": 155224,
+      "name": "Kick The Nation",
+      "url": "https://open.spotify.com/track/4mU9PdzIKf6uqninydknms"
+    },
+    {
+      "added_at": "2026-12-04 09:25:12",
+      "album": {
+        "name": "Go With The Flow",
+        "url": "https://open.spotify.com/album/1awbOpkYmJcS9sjObunTYL"
+      },
+      "artists": [
+        {
+          "name": "Gusta",
+          "url": "https://open.spotify.com/artist/1fNsy2CqJXAA2kA0dIPGFS"
+        },
+        {
+          "name": "Ocean",
+          "url": "https://open.spotify.com/artist/0WRpHrzIKi44X6ARRQKeGg"
+        }
+      ],
+      "duration_ms": 193718,
+      "name": "Go With The Flow",
+      "url": "https://open.spotify.com/track/6N8mpKVWKRVRGIBMwfEcHJ"
+    },
+    {
+      "added_at": "2026-12-04 09:27:42",
+      "album": {
+        "name": "Ya Got 2",
+        "url": "https://open.spotify.com/album/1wRtKOz58BdtXNwSqSr55u"
+      },
+      "artists": [
+        {
+          "name": "ELOQ",
+          "url": "https://open.spotify.com/artist/36mHwYa65L0WZbAXY2iSGw"
+        },
+        {
+          "name": "n4tee",
+          "url": "https://open.spotify.com/artist/4OclpJDJ7diQCzutoOdkvj"
+        }
+      ],
+      "duration_ms": 178260,
+      "name": "Ya Got 2",
+      "url": "https://open.spotify.com/track/30klCB33vc50zcsU8jnYMD"
+    },
     {
       "added_at": "2026-11-26 23:00:57",
       "album": {
@@ -31,6 +91,46 @@
       "duration_ms": 158798,
       "name": "London (feat. Tinie Tempah)",
       "url": "https://open.spotify.com/track/5PblcXpyjy3NDBYYZ5ynln"
+    },
+    {
+      "added_at": "2026-12-04 09:32:37",
+      "album": {
+        "name": "As Time Slips Slowly",
+        "url": "https://open.spotify.com/album/1TT1QH0t1XH1x7QmP6scvn"
+      },
+      "artists": [
+        {
+          "name": "how2fly",
+          "url": "https://open.spotify.com/artist/6pFQJsHFGonpyeIbXOYwkE"
+        },
+        {
+          "name": "Aaron Reddick",
+          "url": "https://open.spotify.com/artist/6fdWV7fr797eRgK44Mlvmk"
+        }
+      ],
+      "duration_ms": 175376,
+      "name": "As Time Slips Slowly",
+      "url": "https://open.spotify.com/track/0fWTPx22kMwGfxncEAQ1aF"
+    },
+    {
+      "added_at": "2026-12-04 09:35:46",
+      "album": {
+        "name": "My Baby's Gone (feat. Sarah Herz)",
+        "url": "https://open.spotify.com/album/2hfdC0audmJZFoVzRFi7YH"
+      },
+      "artists": [
+        {
+          "name": "KSHMR",
+          "url": "https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe"
+        },
+        {
+          "name": "Sarah Herz",
+          "url": "https://open.spotify.com/artist/003YLW0xcEPffwlgLfnsft"
+        }
+      ],
+      "duration_ms": 229400,
+      "name": "My Baby's Gone (feat. Sarah Herz)",
+      "url": "https://open.spotify.com/track/6qruCHTzL4tF9XMPNBU42M"
     },
     {
       "added_at": "2026-11-26 23:00:59",

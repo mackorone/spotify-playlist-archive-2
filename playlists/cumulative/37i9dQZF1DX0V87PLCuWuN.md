@@ -4,7 +4,7 @@
 
 > Powerful Classical 💅
 
-104 songs - 8 hr 22 min
+105 songs - 8 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -29,6 +29,7 @@
 | [Contentious Environment \- From "The Invite"](https://open.spotify.com/track/6zLvibKh8GmZnzEAH9z6FY) | [Devonté Hynes](https://open.spotify.com/artist/0M1ImWN3uInxUCZVIE9uxa) | [Contentious Environment \(From "The Invite"\)](https://open.spotify.com/album/5gC7Jy2lyadGwSI9voznHH) | 3:04 | 2026-06-19 |  |
 | [Coup de foudre](https://open.spotify.com/track/4vduFfEaYoliRwdpDY4dss) | [Esther Abrami](https://open.spotify.com/artist/5zCkKfOMcIx8ISU53JBPng), [Claudio Capéo](https://open.spotify.com/artist/5KBbs98MK59UNMF1VTwMmz), [The City of Prague Philharmonic Orchestra](https://open.spotify.com/artist/2oQJQUIpJFFnfKvHJA0xBu), [Irene Delgado\-Jiménez](https://open.spotify.com/artist/5KKt9lmn8yY9NX2jiSecr9) | [Amour](https://open.spotify.com/album/3Cg1pz0u8H0iXoIkC5Jg5u) | 4:07 | 2026-10-09 |  |
 | [Csárdás](https://open.spotify.com/track/6lo128WdLt7xP5Ejvsq1ym) | [Vittorio Monti](https://open.spotify.com/artist/05ZN3Mgw6026ilsQzehDxC), [Sarah Nemtanu](https://open.spotify.com/artist/2DsnoeVEn5WOWbCDkhnz7o), [Chilly Gonzales](https://open.spotify.com/artist/0qudezVgvl4Chd9BgNFB83) | [Gypsic](https://open.spotify.com/album/3aRv9E3W3MGX525P21SwbR) | 5:33 | 2026-06-12 |  |
+| [Danzón No\. 2 \(Arr\. for Violin and Piano by Arturo Márquez\)](https://open.spotify.com/track/16GfHuXDcY1j3a0oD0V9in) | [Arturo Márquez](https://open.spotify.com/artist/6R2JGjQ4DM6iCPUAbhjnKZ), [Anne Akiko Meyers](https://open.spotify.com/artist/3zwc3op5xOGjJSRjlALDlK), [Max Levinson](https://open.spotify.com/artist/1L8ofoma4P0psv9M0ANzbP) | [Arturo Márquez: Danzón No\. 2 \(Arr\. for Violin and Piano by Arturo Márquez\)](https://open.spotify.com/album/7woHgOHzXEN2nFWOeKmE0T) | 10:17 | 2026-12-04 |  |
 | [Delibes: Lakmé, Act 1: Duo des fleurs\. "Viens, Mallika" \(Lakmé, Mallika\)](https://open.spotify.com/track/2QRL3aEqAyKCc88yfoEq3g) | [Léo Delibes](https://open.spotify.com/artist/1M9AXZkNPdOd1IPEsQsXnT), [Sabine Devieilhe](https://open.spotify.com/artist/4f0pCOjszoLjd2Tr4SmUjH), [Marianne Crebassa](https://open.spotify.com/artist/4asOb5ev8RSnUcvl7kFNlW), [Les Siècles](https://open.spotify.com/artist/1ncGbUNumu1kLQDLfI5Hds), [François\-Xavier Roth](https://open.spotify.com/artist/01MlLLNqc0Dp9jS04Rm6gp) | [Mirages](https://open.spotify.com/album/2PbunvB8s3yhSWd868cYZ2) | 5:40 | 2026-06-12 |  |
 | [Deuxième Chance](https://open.spotify.com/track/0cxSoyOh1KPKERPiqzETT3) | [Esther Abrami](https://open.spotify.com/artist/5zCkKfOMcIx8ISU53JBPng), [The City of Prague Philharmonic Orchestra](https://open.spotify.com/artist/2oQJQUIpJFFnfKvHJA0xBu), [Irene Delgado\-Jiménez](https://open.spotify.com/artist/5KKt9lmn8yY9NX2jiSecr9) | [Deuxième Chance](https://open.spotify.com/album/0ymomQz35l2OIyMmVTDcGR) | 4:20 | 2026-09-25 |  |
 | [Die Kunst der Fingerfertigkeit, Op\. 740: No\. 14 in G Minor \(Arr\. Eichhorn\)](https://open.spotify.com/track/5HszBoJBPwzxkX0sfuuBhF) | [Carl Czerny](https://open.spotify.com/artist/3gOIm6ckbGpE2x2Cl0XnsW), [Justus Eichhorn](https://open.spotify.com/artist/6qiCMD9orWGdxUkJXP7hqY) | [Czerny: Die Kunst der Fingerfertigkeit, Op\. 740: No\. 14 in G Minor \(Arr\. Eichhorn\)](https://open.spotify.com/album/3Rakfo6MzOJsb7mzwRS0lv) | 1:19 | 2026-08-21 |  |

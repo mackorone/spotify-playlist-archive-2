@@ -1205,6 +1205,24 @@
     },
     {
       "album": {
+        "name": "Barsan Laagi",
+        "url": "https://open.spotify.com/album/6R3xUk2vxyZVtQAcamq7kA"
+      },
+      "artists": [
+        {
+          "name": "Keshav Tyohar",
+          "url": "https://open.spotify.com/artist/4K2l6pikW66DDwViUWSUpS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176923,
+      "name": "Barsan Laagi",
+      "url": "https://open.spotify.com/track/2uCnci02FgIHWvs4GFOoOc"
+    },
+    {
+      "album": {
         "name": "Barsan Lagi",
         "url": "https://open.spotify.com/album/24Ro5vvqnf9ElJX9ZgdhL4"
       },
@@ -7276,7 +7294,7 @@
       ],
       "date_added": "2025-01-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 1273906,
       "name": "Rag Marwa, Part 2",
       "url": "https://open.spotify.com/track/6827uN6sw0pHEQe9R2Jzcm"

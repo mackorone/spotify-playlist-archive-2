@@ -4,7 +4,7 @@
 
 > Secrets will be spilled\. Listen to the music from Yellowjackets, now streaming on Paramount+.
 
-146 songs - 9 hr 34 min
+148 songs - 9 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -117,6 +117,7 @@
 | [Sad But True](https://open.spotify.com/track/4HP8PWR9iXY62ZB0oijpoK) | [St\. Vincent](https://open.spotify.com/artist/7bcbShaqKdcyjnmv4Ix8j6) | [Sad But True](https://open.spotify.com/album/5I2lH99d5gMyqKRobgW47K) | 4:12 | 2023-05-26 |  |
 | [Santeria](https://open.spotify.com/track/2hnMS47jN0etwvFPzYk11f) | [Sublime](https://open.spotify.com/artist/0EdvGhlC1FkGItLOWQzG4J) | [Sublime](https://open.spotify.com/album/14eK347GdWO4mBBx78tsut) | 3:02 | 2026-11-20 |  |
 | [Sat Nam Mantra](https://open.spotify.com/track/6yeDjKXTPBiJpi1mc2mZtm) | [Jan Pham Huu Tri](https://open.spotify.com/artist/5BslBBDdQDye77LfVMMevX) | [Zen & Meditation](https://open.spotify.com/album/2774ePBv8YezCUaErbCkHx) | 5:32 | 2023-05-26 |  |
+| [Save Me](https://open.spotify.com/track/0EqtsCvcDjEz6svFsaV5HN) | [Aimee Mann](https://open.spotify.com/artist/3UpIbyXfGzmHG6TMH4dJEk) | [Magnolia \(Music from the Motion Picture\)](https://open.spotify.com/album/6jbjx0LGKl11H6UtrgS2nV) | 4:34 | 2026-12-04 |  |
 | [Seether](https://open.spotify.com/track/1SY2vughwKmVPm1Lmf5Nl7) | [Veruca Salt](https://open.spotify.com/artist/2QwJQuBekTA4qF7N7uLHDP) | [American Thighs](https://open.spotify.com/album/5Mjt2iha5C99JBqTjJijg9) | 3:16 | 2023-05-26 |  |
 | [Seventeen](https://open.spotify.com/track/5jZoYp0P8ML7AxkS3tQz3j) | [Sharon Van Etten](https://open.spotify.com/artist/2wJ4vsxWd7df7dRU4KcoDe) | [Remind Me Tomorrow](https://open.spotify.com/album/4bfvR9TMwCm2tzXpboLH3t) | 4:25 | 2023-05-26 |  |
 | [Shoop](https://open.spotify.com/track/0Pu71wxadDlB8fJXfjIjeJ) | [Salt\-N\-Pepa](https://open.spotify.com/artist/7wqtxqI3eo7Gn1P7SpP6cQ) | [Very Necessary](https://open.spotify.com/album/2W2EmEpud13QHlhCFS9P8g) | 4:08 | 2023-05-26 |  |
@@ -148,6 +149,7 @@
 | [What's Up?](https://open.spotify.com/track/0jWgAnTrNZmOGmqgvHhZEm) | [4 Non Blondes](https://open.spotify.com/artist/0Je74SitssvJg1w4Ra2EK7) | [Bigger, Better, Faster, More !](https://open.spotify.com/album/2P8M5eo4zWFD0JJtH4D0iA) | 4:55 | 2023-05-26 |  |
 | [When I Go Walking](https://open.spotify.com/track/598xDgAdZrcgGl8enCL9Qi) | [Popecoke](https://open.spotify.com/artist/7eymBgyW6fYpsZbDWonk2k) | [Popecoke](https://open.spotify.com/album/1Gnb0IRbTRUVVTL2ybfucV) | 2:03 | 2023-05-26 |  |
 | [Where Did You Sleep Last Night \- Live](https://open.spotify.com/track/551qy5vUgrUfEUc4dCNfht) | [Nirvana](https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh) | [MTV Unplugged In New York](https://open.spotify.com/album/1To7kv722A8SpZF789MZy7) | 5:06 | 2026-11-20 |  |
+| [Wind Beneath My Wings](https://open.spotify.com/track/6DhKGbbZfwPJMLw5maH8vU) | [Bette Midler](https://open.spotify.com/artist/13y0kncDD4J9wxCyfKr10W) | [the 100 greatest love songs](https://open.spotify.com/album/0yj8CEr0csSnOmDeBHyxbK) | 4:53 | 2026-12-04 |  |
 | [Wonderwall](https://open.spotify.com/track/1qPbGZqppFwLwcBC1JQ6Vr) | [Oasis](https://open.spotify.com/artist/2DaxqgrOhkeH0fpeiQq2f4) | [\(What's The Story\) Morning Glory?](https://open.spotify.com/album/2u30gztZTylY4RG7IvfXs8) | 4:18 | 2025-04-14 |  |
 | [Won’t Waste a Day](https://open.spotify.com/track/3dUo2qhuZx03K02Jnv3SKV) | [James Donald Davies](https://open.spotify.com/artist/1VbN7BZ3ZZgjrANSvVvTmE), [Martin Jackson](https://open.spotify.com/artist/6mi6nkoO97luQdYIoRYzf0) | [Psychedelic Pop 2](https://open.spotify.com/album/3zLkJUCVZR7bvEBkmextsF) | 2:52 | 2023-05-26 |  |
 | [Your Good Girl's Gonna Go Bad](https://open.spotify.com/track/4pWTSkhzqCGHycPO51SBDY) | [Tammy Wynette](https://open.spotify.com/artist/1LFKKuzn302wp15dYH28id) | [Tears Of Fire: The 25th Anniversary Collection](https://open.spotify.com/album/4yyvXQaZrk45jH6tzvGPwg) | 2:01 | 2025-04-14 |  |

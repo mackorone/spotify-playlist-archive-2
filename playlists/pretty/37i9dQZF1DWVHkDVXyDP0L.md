@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVHkDVXyDP0L.md) - [plain]
 
 > New and local indie noise\. Cover: West Thebarton
 
-[Spotify](https://open.spotify.com/user/spotify) - 60,788 likes - 100 songs - 5 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 60,788 likes - 100 songs - 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Glory](https://open.spotify.com/track/70k3lWvXRNUwFEAc6nUEj9) | [West Thebarton](https://open.spotify.com/artist/6ZQNx5JnPy6CmVur8jRPrv) | [Glory](https://open.spotify.com/album/62q3Spgk1zhpyi3xFxuu0r) | 1:44 |
-| 2 | [Track 1](https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA) | [DIVEBAR YOUTH](https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT) | [Echo Chamber \(Deluxe\)](https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK) | 0:00 |
+| 2 | [echo chamber](https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA) | [DIVEBAR YOUTH](https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT) | [Echo Chamber \(Deluxe\)](https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK) | 3:09 |
 | 3 | [Itsy Bitsy](https://open.spotify.com/track/2rlzp4LgFSePAHPYhSLQqR) | [jade yee\-smith](https://open.spotify.com/artist/2JffhI0mbTb7flHpwPgq3a) | [Itsy Bitsy](https://open.spotify.com/album/44V5OVOQ0zmbh1T1UYL6Bt) | 3:25 |
 | 4 | [I Need Your Connection](https://open.spotify.com/track/59qourBUJmUNiG7n4YLfyG) | [EGOISM](https://open.spotify.com/artist/6bTkIQfvR8nlRCHLAvbfOD) | [I Need Your Connection](https://open.spotify.com/album/6EXUFuDnlopKyDk1vfkvQ5) | 3:57 |
 | 5 | [AYO \(Let Me Go Home\)](https://open.spotify.com/track/3sAv6ZAYD9eMWzcQndu2Xz) | [COTERIE](https://open.spotify.com/artist/0152lAerTxFtfqXBnJi8TY) | [Orange Skies](https://open.spotify.com/album/3ah3bsac2VwBxuxUKhidnp) | 3:19 |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 48994,
+  "num_followers": 48997,
   "original_name": "This Is Big Thief",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw4OAAAAAADW/JOEa8oBKDsOWgtbD46G",
+  "snapshot_id": "aw9fgAAAAABY0tufMuE6Bhk+MzvYvrcH",
   "tracks": [
     {
       "added_at": null,
@@ -187,8 +187,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Shark Smile (Edit)",
-        "url": "https://open.spotify.com/album/6I4gdKmXKdh6SP1yRlrQGD"
+        "name": "Capacity",
+        "url": "https://open.spotify.com/album/0ttVHlYJDFPoy54J3uziQd"
       },
       "artists": [
         {
@@ -196,9 +196,57 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 194760,
-      "name": "Shark Smile - Edit",
-      "url": "https://open.spotify.com/track/53O9ZYOISVUKtNt2jR79kx"
+      "duration_ms": 238893,
+      "name": "Shark Smile",
+      "url": "https://open.spotify.com/track/6OZ550Rtz3nCNmYRpjpnjp"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Double Infinity",
+        "url": "https://open.spotify.com/album/1yEo1ZJE5ZgIF7LYrDTbMK"
+      },
+      "artists": [
+        {
+          "name": "Big Thief",
+          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
+        }
+      ],
+      "duration_ms": 227070,
+      "name": "Words",
+      "url": "https://open.spotify.com/track/2Cxs2cLG7HoXfcAlw67yIy"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Vampire Empire / Born For Loving You",
+        "url": "https://open.spotify.com/album/1JLHhSfD3K4gc3pSIyrvsf"
+      },
+      "artists": [
+        {
+          "name": "Big Thief",
+          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
+        }
+      ],
+      "duration_ms": 214073,
+      "name": "Born For Loving You",
+      "url": "https://open.spotify.com/track/1kcwEVl9hYYg1JU0BFbzmc"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Dragon New Warm Mountain I Believe In You",
+        "url": "https://open.spotify.com/album/7Ln81p86r5cCsesd3KBWIY"
+      },
+      "artists": [
+        {
+          "name": "Big Thief",
+          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
+        }
+      ],
+      "duration_ms": 283763,
+      "name": "Dragon New Warm Mountain I Believe in You",
+      "url": "https://open.spotify.com/track/3UN7R1teOKhmB8SnxtwiPK"
     },
     {
       "added_at": null,
@@ -228,9 +276,25 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 227070,
-      "name": "Words",
-      "url": "https://open.spotify.com/track/2Cxs2cLG7HoXfcAlw67yIy"
+      "duration_ms": 288890,
+      "name": "How Could I Have Known",
+      "url": "https://open.spotify.com/track/17tN4TOGM562ach3uvZZUi"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "U.F.O.F.",
+        "url": "https://open.spotify.com/album/0sLnNGW4PzCYFQ4Pn7aVCP"
+      },
+      "artists": [
+        {
+          "name": "Big Thief",
+          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
+        }
+      ],
+      "duration_ms": 245640,
+      "name": "Cattails",
+      "url": "https://open.spotify.com/track/1zNLILPGGfMdEnifTrnY3z"
     },
     {
       "added_at": null,
@@ -244,25 +308,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 283763,
-      "name": "Dragon New Warm Mountain I Believe in You",
-      "url": "https://open.spotify.com/track/3UN7R1teOKhmB8SnxtwiPK"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Vampire Empire / Born For Loving You",
-        "url": "https://open.spotify.com/album/1JLHhSfD3K4gc3pSIyrvsf"
-      },
-      "artists": [
-        {
-          "name": "Big Thief",
-          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
-        }
-      ],
-      "duration_ms": 214073,
-      "name": "Born For Loving You",
-      "url": "https://open.spotify.com/track/1kcwEVl9hYYg1JU0BFbzmc"
+      "duration_ms": 334802,
+      "name": "Spud Infinity",
+      "url": "https://open.spotify.com/track/3Q6VfeIZ1bTjWiNe2Or4LQ"
     },
     {
       "added_at": null,
@@ -292,9 +340,25 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 288890,
-      "name": "How Could I Have Known",
-      "url": "https://open.spotify.com/track/17tN4TOGM562ach3uvZZUi"
+      "duration_ms": 288818,
+      "name": "All Night All Day",
+      "url": "https://open.spotify.com/track/3gVrDEjo68KtplLuZuATTI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Masterpiece (2023 Remaster)",
+        "url": "https://open.spotify.com/album/3dtiO2Vs4YZQOFCOCDgtxL"
+      },
+      "artists": [
+        {
+          "name": "Big Thief",
+          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
+        }
+      ],
+      "duration_ms": 139256,
+      "name": "Vegas - 2023 Remaster",
+      "url": "https://open.spotify.com/track/2KgWGc5KgyNS0scSS6KLmJ"
     },
     {
       "added_at": null,
@@ -308,25 +372,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 334802,
-      "name": "Spud Infinity",
-      "url": "https://open.spotify.com/track/3Q6VfeIZ1bTjWiNe2Or4LQ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "U.F.O.F.",
-        "url": "https://open.spotify.com/album/0sLnNGW4PzCYFQ4Pn7aVCP"
-      },
-      "artists": [
-        {
-          "name": "Big Thief",
-          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
-        }
-      ],
-      "duration_ms": 245640,
-      "name": "Cattails",
-      "url": "https://open.spotify.com/track/1zNLILPGGfMdEnifTrnY3z"
+      "duration_ms": 96553,
+      "name": "Heavy Bend",
+      "url": "https://open.spotify.com/track/6qopJBPesEVIrIT0qMtbNs"
     },
     {
       "added_at": null,
@@ -359,70 +407,6 @@
       "duration_ms": 252823,
       "name": "Double Infinity",
       "url": "https://open.spotify.com/track/4jdNbCXGGciAOLwAShbJ9Z"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Dragon New Warm Mountain I Believe In You",
-        "url": "https://open.spotify.com/album/7Ln81p86r5cCsesd3KBWIY"
-      },
-      "artists": [
-        {
-          "name": "Big Thief",
-          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
-        }
-      ],
-      "duration_ms": 96553,
-      "name": "Heavy Bend",
-      "url": "https://open.spotify.com/track/6qopJBPesEVIrIT0qMtbNs"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Masterpiece (2023 Remaster)",
-        "url": "https://open.spotify.com/album/3dtiO2Vs4YZQOFCOCDgtxL"
-      },
-      "artists": [
-        {
-          "name": "Big Thief",
-          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
-        }
-      ],
-      "duration_ms": 139256,
-      "name": "Vegas - 2023 Remaster",
-      "url": "https://open.spotify.com/track/2KgWGc5KgyNS0scSS6KLmJ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Capacity",
-        "url": "https://open.spotify.com/album/0ttVHlYJDFPoy54J3uziQd"
-      },
-      "artists": [
-        {
-          "name": "Big Thief",
-          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
-        }
-      ],
-      "duration_ms": 212680,
-      "name": "Haley",
-      "url": "https://open.spotify.com/track/7933H8AtrJHG5afYmlQlTX"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Double Infinity",
-        "url": "https://open.spotify.com/album/1yEo1ZJE5ZgIF7LYrDTbMK"
-      },
-      "artists": [
-        {
-          "name": "Big Thief",
-          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
-        }
-      ],
-      "duration_ms": 288818,
-      "name": "All Night All Day",
-      "url": "https://open.spotify.com/track/3gVrDEjo68KtplLuZuATTI"
     },
     {
       "added_at": null,
@@ -468,9 +452,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 330106,
-      "name": "Mary",
-      "url": "https://open.spotify.com/track/67bAFRTpTgZU00FUUEhvKE"
+      "duration_ms": 212680,
+      "name": "Haley",
+      "url": "https://open.spotify.com/track/7933H8AtrJHG5afYmlQlTX"
     },
     {
       "added_at": null,
@@ -491,8 +475,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Two Hands",
-        "url": "https://open.spotify.com/album/5pp7px9MITK2MqeFVbRWGo"
+        "name": "Mythological Beauty",
+        "url": "https://open.spotify.com/album/407CZIQW4o1sEzxA4NFoph"
       },
       "artists": [
         {
@@ -500,9 +484,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 123320,
-      "name": "Rock and Sing",
-      "url": "https://open.spotify.com/track/5kfH55pli3gCkprV3OJerd"
+      "duration_ms": 172484,
+      "name": "Breathe in My Lungs",
+      "url": "https://open.spotify.com/track/6sSlJJp9lHRL1tPY1QEUmB"
     },
     {
       "added_at": null,
@@ -532,9 +516,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 184600,
-      "name": "Pretty Things",
-      "url": "https://open.spotify.com/track/31AqPCVn9DPDiq4IfBU6WG"
+      "duration_ms": 330106,
+      "name": "Mary",
+      "url": "https://open.spotify.com/track/67bAFRTpTgZU00FUUEhvKE"
     },
     {
       "added_at": null,
@@ -555,22 +539,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mythological Beauty",
-        "url": "https://open.spotify.com/album/407CZIQW4o1sEzxA4NFoph"
-      },
-      "artists": [
-        {
-          "name": "Big Thief",
-          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
-        }
-      ],
-      "duration_ms": 172484,
-      "name": "Breathe in My Lungs",
-      "url": "https://open.spotify.com/track/6sSlJJp9lHRL1tPY1QEUmB"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Two Hands",
         "url": "https://open.spotify.com/album/5pp7px9MITK2MqeFVbRWGo"
       },
@@ -580,9 +548,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 232466,
-      "name": "Two Hands",
-      "url": "https://open.spotify.com/track/75Y8OgF0HypPrCKcbYu3no"
+      "duration_ms": 123320,
+      "name": "Rock and Sing",
+      "url": "https://open.spotify.com/track/5kfH55pli3gCkprV3OJerd"
     },
     {
       "added_at": null,
@@ -607,22 +575,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "U.F.O.F.",
-        "url": "https://open.spotify.com/album/0sLnNGW4PzCYFQ4Pn7aVCP"
-      },
-      "artists": [
-        {
-          "name": "Big Thief",
-          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
-        }
-      ],
-      "duration_ms": 227533,
-      "name": "Open Desert",
-      "url": "https://open.spotify.com/track/79GNPyz34aVNeAZXXVlrLv"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Love In Mine",
         "url": "https://open.spotify.com/album/2JKJErveQLxl3DMN6L34fB"
       },
@@ -639,6 +591,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "U.F.O.F.",
+        "url": "https://open.spotify.com/album/0sLnNGW4PzCYFQ4Pn7aVCP"
+      },
+      "artists": [
+        {
+          "name": "Big Thief",
+          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
+        }
+      ],
+      "duration_ms": 227533,
+      "name": "Open Desert",
+      "url": "https://open.spotify.com/track/79GNPyz34aVNeAZXXVlrLv"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Two Hands",
         "url": "https://open.spotify.com/album/5pp7px9MITK2MqeFVbRWGo"
       },
@@ -648,9 +616,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 282320,
-      "name": "Wolf",
-      "url": "https://open.spotify.com/track/5dW8gOPZsZRQOzjdmcOREc"
+      "duration_ms": 232466,
+      "name": "Two Hands",
+      "url": "https://open.spotify.com/track/75Y8OgF0HypPrCKcbYu3no"
     },
     {
       "added_at": null,
@@ -695,6 +663,22 @@
       "duration_ms": 221466,
       "name": "Strange",
       "url": "https://open.spotify.com/track/0y8c74ezNCYou4FrX4xI8v"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Two Hands",
+        "url": "https://open.spotify.com/album/5pp7px9MITK2MqeFVbRWGo"
+      },
+      "artists": [
+        {
+          "name": "Big Thief",
+          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
+        }
+      ],
+      "duration_ms": 282320,
+      "name": "Wolf",
+      "url": "https://open.spotify.com/track/5dW8gOPZsZRQOzjdmcOREc"
     },
     {
       "added_at": null,

@@ -95,6 +95,24 @@
     },
     {
       "album": {
+        "name": "A time for reflection",
+        "url": "https://open.spotify.com/album/40o6yjhCCQc4sTbizLXDKQ"
+      },
+      "artists": [
+        {
+          "name": "Allard Sidonia",
+          "url": "https://open.spotify.com/artist/75Qjml4Q7xX9oYUxLlfkAY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158377,
+      "name": "A time for reflection",
+      "url": "https://open.spotify.com/track/3cXEpiu23aVhc38L78Rlii"
+    },
+    {
+      "album": {
         "name": "A Winter's Elegy",
         "url": "https://open.spotify.com/album/2eFmV9yZC88CNwG72C5pWS"
       },
@@ -3083,6 +3101,24 @@
     },
     {
       "album": {
+        "name": "Holding on to Light",
+        "url": "https://open.spotify.com/album/1IoN5lL4MSAuNyR0GS18xG"
+      },
+      "artists": [
+        {
+          "name": "Eldrin",
+          "url": "https://open.spotify.com/artist/25AdefU7uAKNThxAZPuJ1i"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146657,
+      "name": "Holding on to Light",
+      "url": "https://open.spotify.com/track/3r3mLDik1os6PKBX8xg5Pe"
+    },
+    {
+      "album": {
         "name": "Home",
         "url": "https://open.spotify.com/album/0v8ArMlSc9QCkB9rTfKPOs"
       },
@@ -3652,7 +3688,7 @@
       ],
       "date_added": "2024-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 178000,
       "name": "L'\u00e9treinte Des Souvenirs",
       "url": "https://open.spotify.com/track/69tQyiHrHf1wAVL6hZJ73r"
@@ -4298,6 +4334,24 @@
       "duration_ms": 186352,
       "name": "Mar De Ardora",
       "url": "https://open.spotify.com/track/5H6H2pYhX8tYGQ2DG4QeB0"
+    },
+    {
+      "album": {
+        "name": "Margaret's Melody",
+        "url": "https://open.spotify.com/album/4ZAQGcSqvfryzUwoS7iqei"
+      },
+      "artists": [
+        {
+          "name": "Sigrid Norrman",
+          "url": "https://open.spotify.com/artist/1Peng0mboFNSv5ADqvYMUI"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151155,
+      "name": "Margaret's Melody",
+      "url": "https://open.spotify.com/track/2nbXaC3EdGtNdkkZ5HQUAQ"
     },
     {
       "album": {
@@ -7512,6 +7566,24 @@
       "duration_ms": 122343,
       "name": "The Destination",
       "url": "https://open.spotify.com/track/2ntaF4Q9b2yePJ3NICBnVs"
+    },
+    {
+      "album": {
+        "name": "The Farthest View",
+        "url": "https://open.spotify.com/album/1Is5LikRf4bzWkjI0zpVLI"
+      },
+      "artists": [
+        {
+          "name": "SG Hilltwig",
+          "url": "https://open.spotify.com/artist/756zvVCs2NGZiI0HVWfrKS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132908,
+      "name": "The Farthest View",
+      "url": "https://open.spotify.com/track/4aWt1E952Jo4G0ff1TUEf8"
     },
     {
       "album": {

@@ -979,6 +979,24 @@
     },
     {
       "album": {
+        "name": "Seasons",
+        "url": "https://open.spotify.com/album/7F5w16m7qM3fWCH3gSA9db"
+      },
+      "artists": [
+        {
+          "name": "Tolu Adeagbo",
+          "url": "https://open.spotify.com/artist/79LpvL2Wj8VGoTIaoWdAzz"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191905,
+      "name": "Baba (I owe it all to you)",
+      "url": "https://open.spotify.com/track/10uj2POqOl5Q4ChMs1LB8c"
+    },
+    {
+      "album": {
         "name": "Baba O",
         "url": "https://open.spotify.com/album/3VFZNkKuxUWT7SvRxDetQK"
       },
@@ -5338,6 +5356,24 @@
       "duration_ms": 190270,
       "name": "Heartbeat",
       "url": "https://open.spotify.com/track/379e7xFZMpNG4JIpZhKwFq"
+    },
+    {
+      "album": {
+        "name": "Heaven",
+        "url": "https://open.spotify.com/album/4J59ph3wYXm80sxkC2jC3P"
+      },
+      "artists": [
+        {
+          "name": "Itohan",
+          "url": "https://open.spotify.com/artist/20fyD4LblbtXAouj5h8IT1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180799,
+      "name": "Heaven",
+      "url": "https://open.spotify.com/track/0bfUeaNE5MX8DfzZJeJke1"
     },
     {
       "album": {

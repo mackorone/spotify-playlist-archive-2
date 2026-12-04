@@ -4,7 +4,7 @@
 
 > Your daily update of the most played tracks right now \- Saudi Arabia.
 
-2,063 songs - 4 day 23 hr 23 min
+2,064 songs - 4 day 23 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -66,6 +66,7 @@
 | [Ain't In LA](https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9) | [ADÉLA](https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP) | [PRIMA](https://open.spotify.com/album/2yDFVH9CeOHt0sc9eI0aBs) | 3:04 | 2026-09-07 |  |
 | [Ain't Shit](https://open.spotify.com/track/5lAnYvAIkSDNXqfo7DyFUm) | [Doja Cat](https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5) | [Planet Her](https://open.spotify.com/album/1nAQbHeOWTfQzbOoFrvndW) | 2:54 | 2021-07-24 | 2021-08-02 |
 | [Ainsi Bas Laa Vidaa](https://open.spotify.com/track/4ocofxNnEsXWAGtPgy6f83) | [Voxxerd](https://open.spotify.com/artist/2Pc8og0aMfRE9HvDyHk6J4) | [Ainsi Bas Laa Vidaa](https://open.spotify.com/album/5YJRJI1HAx4VI7hyu2ig1z) | 2:07 | 2021-12-31 | 2022-01-08 |
+| [Akendni Maak](https://open.spotify.com/track/0yVxXWnrrQz0g8vrH7jcIj) | [Fadel Chaker](https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs) | [Allah We'Allam](https://open.spotify.com/album/6muIpUNhNmf5wF2kxKuBXt) | 5:13 | 2026-12-03 |  |
 | [Akhsamna Tandas \- Remix](https://open.spotify.com/track/7mE7qSqqq7Bv5lm7r7ObMf) | [Shela](https://open.spotify.com/artist/5XX0kc57VhO7VSWcWXAFM9) | [Akhsamna Tandas \(Remix\)](https://open.spotify.com/album/23DhpQ1gxjJzeLsOGc5fty) | 2:49 | 2022-08-11 | 2024-07-20 |
 | [AL ADEEB FE FAN ATTA'DEEB](https://open.spotify.com/track/3zBmOxmTNgDppTO55zlXZf) | [Klash](https://open.spotify.com/artist/576Qg5nTQ5fVCFaSYrvKdw) | [AL ADEEB FE FAN ATTA'DEEB](https://open.spotify.com/album/6KfnvxWCcxJ44AYepZy9wQ) | 3:50 | 2021-03-30 | 2021-03-31 |
 | [Al Mafrood](https://open.spotify.com/track/5Aigt44wICHJ2BDshPZqvh) | [Aseel Hameem](https://open.spotify.com/artist/10bqdRYq6Ha83UeU77iXAo) | [Al Mafrood](https://open.spotify.com/album/24zolSnYFkZFAgGuHGQRSo) | 4:02 | 2026-07-30 |  |
@@ -1483,8 +1484,8 @@
 | [Superman](https://open.spotify.com/track/4woTEX1wYOTGDqNXuavlRC) | [Eminem](https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR), [Dina Rae](https://open.spotify.com/artist/5jNmxPYz8QE5rYp4GDil8t) | [The Eminem Show](https://open.spotify.com/album/2cWBwpqMsDJC1ZUwz813lo) | 5:50 | 2022-10-21 | 2023-02-25 |
 | [supernatural](https://open.spotify.com/track/142PiXzA84lmEw2RstFHFa) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [eternal sunshine](https://open.spotify.com/album/5EYKrEDnKhhcNxGedaRQeK) | 2:43 | 2024-03-09 | 2024-03-16 |
 | [Sure Thing](https://open.spotify.com/track/0JXXNGljqupsJaZsgSbMZV) | [Miguel](https://open.spotify.com/artist/360IAlyVv4PCEVjgyMZrxK) | [All I Want Is You](https://open.spotify.com/album/493HYe7N5pleudEZRyhE7R) | 3:15 | 2023-01-03 | 2023-04-23 |
-| [Sweater Weather](https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6) | [The Neighbourhood](https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh) | [I Love You.](https://open.spotify.com/album/4xkM0BwLM9H2IUcbYzpcBI) | 4:00 | 2021-07-24 | 2026-12-03 |
-| [Sweater Weather](https://open.spotify.com/track/0cQVqPuHQP4KEwc7ZUQmj6) | [The Neighbourhood](https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh) | [I Love You.](https://open.spotify.com/album/6iu2XwoDlKg0VYte9qAbnr) | 4:00 | 2024-09-17 |  |
+| [Sweater Weather](https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6) | [The Neighbourhood](https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh) | [I Love You.](https://open.spotify.com/album/4xkM0BwLM9H2IUcbYzpcBI) | 4:00 | 2021-07-24 |  |
+| [Sweater Weather](https://open.spotify.com/track/0cQVqPuHQP4KEwc7ZUQmj6) | [The Neighbourhood](https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh) | [I Love You.](https://open.spotify.com/album/6iu2XwoDlKg0VYte9qAbnr) | 4:00 | 2024-09-17 | 2026-12-04 |
 | [Sweet Dreams \(feat\. Miguel\)](https://open.spotify.com/track/1yX9gy5fK02j6nBnGJ1S3k) | [j\-hope](https://open.spotify.com/artist/0b1sIQumIAsNbqAoIClSpy), [Miguel](https://open.spotify.com/artist/360IAlyVv4PCEVjgyMZrxK) | [Sweet Dreams \(feat\. Miguel\)](https://open.spotify.com/album/4H4x8kTfCCb9SOZJfzUeNI) | 2:52 | 2025-03-08 | 2025-03-25 |
 | [Sweet Night](https://open.spotify.com/track/39EXZNMxb4RBHlRjnRaOKp) | [V](https://open.spotify.com/artist/3JsHnjpbhX4SnySpvpa9DK) | [ITAEWON CLASS \(Original Television Soundtrack\) Pt\. 12](https://open.spotify.com/album/1q3j12Y1sp2eqqffSnyA93) | 3:34 | 2021-12-25 | 2021-12-29 |
 | [Sweet Night](https://open.spotify.com/track/3Wno87vVBVbSVS2vUUFuKC) | [V](https://open.spotify.com/artist/3JsHnjpbhX4SnySpvpa9DK) | [ITAEWON CLASS \(Original Television Soundtrack\) Pt\. 12](https://open.spotify.com/album/3Y0g1Cgg3DPMvNoaOgfeT7) | 3:34 | 2023-08-12 | 2023-09-11 |
@@ -1770,7 +1771,7 @@
 | [ابتسم لي](https://open.spotify.com/track/2URSYgEsnXj4NfOFUL4xN7) | [عبدالله ال فروان](https://open.spotify.com/artist/7e64FWu6WV3LEno23HDFvL) | [ابتسم لي](https://open.spotify.com/album/1DEfGSIf7FmHiu6QWpgGQD) | 3:24 | 2021-08-30 | 2021-09-18 |
 | [ابوس ايدك](https://open.spotify.com/track/50ZKfaD2FGJrZsVAp2wBt8) | [Qaed Helmy](https://open.spotify.com/artist/44eguFvAUWt2jsI2ZYWDYj) | [ابوس ايدك](https://open.spotify.com/album/5iceaCiLdG8OUwYpopYnqW) | 6:17 | 2026-07-17 | 2026-09-18 |
 | [اختياراتي \- من فيلم مستر إكس](https://open.spotify.com/track/3ilp9U50Ak4CKkS7jdCY4L) | [Ahmed Saad](https://open.spotify.com/artist/5D2ui1KD49TfyCDb35zf5V) | [اختياراتي \(من فيلم مستر إكس\)](https://open.spotify.com/album/1RJUtPJMzR9NYADVQwStNT) | 2:50 | 2023-08-10 | 2023-09-10 |
-| [اخدني معك](https://open.spotify.com/track/2OG1u9eX4Zjsi7fGQB9T8t) | [Fadel Chaker](https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs) | [حبك علمني](https://open.spotify.com/album/41wGZLOe4uhn6VS40VjG9A) | 5:13 | 2026-12-03 |  |
+| [اخدني معك](https://open.spotify.com/track/2OG1u9eX4Zjsi7fGQB9T8t) | [Fadel Chaker](https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs) | [حبك علمني](https://open.spotify.com/album/41wGZLOe4uhn6VS40VjG9A) | 5:13 | 2026-12-03 | 2026-12-04 |
 | [ارجع علينا](https://open.spotify.com/track/20IgyjZCkaLFXqXERnN5tq) | [علي حاتم](https://open.spotify.com/artist/4MlczWxXyrZvwEP7W2nOin) | [ارجع علينا](https://open.spotify.com/album/0VUDEMAiaWZMowQASWSktF) | 4:47 | 2026-03-16 |  |
 | [ارشيف خليجي \| لا دم ولا تك ولا الثنتين ، عادي حسن ولد عم حسين](https://open.spotify.com/track/68uexU6VzeVkmVTerccoTW) | [SRAG FM](https://open.spotify.com/artist/6ABl2w57Uy3xxIb7XOXycd) | [ارشيف خليجي \| لا دم ولا تك ولا الثنتين ، عادي حسن ولد عم حسين](https://open.spotify.com/album/4lwiVC9urd33crnafF3Bu8) | 2:46 | 2023-09-19 | 2023-09-23 |
 | [ارشيف عراقي , خالتك مو زينه , خاف هاي الدنيا فرت راسك .](https://open.spotify.com/track/12Egeb7Yn2UGWNe6DgREWa) | [سلو اف ام](https://open.spotify.com/artist/7vzYMnKb4TkYc5VIHyTZOJ) | [ارشيف عراقي , خالتك مو زينه , خاف هاي الدنيا فرت راسك .](https://open.spotify.com/album/25EqFjTVOej6qDnzN7S3ho) | 4:35 | 2026-03-05 | 2026-03-12 |

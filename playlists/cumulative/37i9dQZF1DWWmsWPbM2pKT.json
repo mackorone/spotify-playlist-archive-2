@@ -828,7 +828,7 @@
       ],
       "date_added": "2023-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-18",
+      "date_removed": null,
       "duration_ms": 180000,
       "name": "Common Coffin",
       "url": "https://open.spotify.com/track/5eOMtsu5okb1yFtlBqAIn7"
@@ -936,7 +936,7 @@
       ],
       "date_added": "2026-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 209205,
       "name": "Courtroom Drama",
       "url": "https://open.spotify.com/track/3KKMDL3bSgEecSvEGXX70O"
@@ -1034,6 +1034,24 @@
       "duration_ms": 169302,
       "name": "dance away tonight",
       "url": "https://open.spotify.com/track/10rQtOwXrmW8008vFEknVm"
+    },
+    {
+      "album": {
+        "name": "Dangerous",
+        "url": "https://open.spotify.com/album/59D3Ey6K6BLAdtxU2DVe0g"
+      },
+      "artists": [
+        {
+          "name": "Valmaiin",
+          "url": "https://open.spotify.com/artist/0kIRpcMI9KSmKIXKb4qdYH"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238457,
+      "name": "Dangerous",
+      "url": "https://open.spotify.com/track/4yeGDoagDZmIn9sRJtEvXf"
     },
     {
       "album": {
@@ -1336,7 +1354,7 @@
       ],
       "date_added": "2024-02-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 289694,
       "name": "Durdu Dunya",
       "url": "https://open.spotify.com/track/2OzRao3wILud6BTrsT2cnI"
@@ -1419,6 +1437,24 @@
     },
     {
       "album": {
+        "name": "Echo Chamber (Deluxe)",
+        "url": "https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK"
+      },
+      "artists": [
+        {
+          "name": "DIVEBAR YOUTH",
+          "url": "https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189405,
+      "name": "echo chamber",
+      "url": "https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA"
+    },
+    {
+      "album": {
         "name": "Fate",
         "url": "https://open.spotify.com/album/03ti9fj1guEvPZdYTAQ05D"
       },
@@ -1448,7 +1484,7 @@
       ],
       "date_added": "2023-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-14",
+      "date_removed": null,
       "duration_ms": 170340,
       "name": "Eighties Goth Suicide Note",
       "url": "https://open.spotify.com/track/3qfzF9GbDPPOigPr19Vzo5"
@@ -1542,7 +1578,7 @@
       ],
       "date_added": "2026-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 237583,
       "name": "Entropy",
       "url": "https://open.spotify.com/track/6gvrPobbaMrvWywWq7SLmj"
@@ -1813,6 +1849,28 @@
     },
     {
       "album": {
+        "name": "Final Kiss",
+        "url": "https://open.spotify.com/album/3ObTbIAfPncE7OIg1IiVcS"
+      },
+      "artists": [
+        {
+          "name": "Navjaxx",
+          "url": "https://open.spotify.com/artist/2TULVw2MOCScHpvEomVP4s"
+        },
+        {
+          "name": "Jah PHNX",
+          "url": "https://open.spotify.com/artist/4FAtkJD7fCoiw7nECuemAG"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169142,
+      "name": "Final Kiss",
+      "url": "https://open.spotify.com/track/7m3Pzw32O4UIynf3LG2bDH"
+    },
+    {
+      "album": {
         "name": "Dark Angel",
         "url": "https://open.spotify.com/album/2l4vEBCHhW804i5xo1rj4g"
       },
@@ -2062,7 +2120,7 @@
       ],
       "date_added": "2023-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-14",
+      "date_removed": null,
       "duration_ms": 319750,
       "name": "Glory",
       "url": "https://open.spotify.com/track/2wyJJdRfduBBlajANLriZX"
@@ -2476,7 +2534,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 259333,
       "name": "I SYNC",
       "url": "https://open.spotify.com/track/51aSWkFg6MHg2ciLjcnFRw"
@@ -2606,7 +2664,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 263529,
       "name": "Ignore The Static",
       "url": "https://open.spotify.com/track/2Rf1VKlFjf0oXgVkoeC2hZ"
@@ -2646,7 +2704,7 @@
       ],
       "date_added": "2026-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 221187,
       "name": "In My Arms",
       "url": "https://open.spotify.com/track/4y2sxvKpViUac3VXi02wki"
@@ -3000,7 +3058,7 @@
       ],
       "date_added": "2023-11-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-14",
+      "date_removed": null,
       "duration_ms": 203442,
       "name": "LAST WISH",
       "url": "https://open.spotify.com/track/7ImDK6cahdEFf5A70IaHOE"
@@ -3072,7 +3130,7 @@
       ],
       "date_added": "2024-03-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-14",
+      "date_removed": null,
       "duration_ms": 91136,
       "name": "level7 (demo)",
       "url": "https://open.spotify.com/track/4MANod8oMUPPAm4wokn5AV"
@@ -3144,7 +3202,7 @@
       ],
       "date_added": "2026-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 220499,
       "name": "Lost",
       "url": "https://open.spotify.com/track/44cuIdT06T3f5mIIDldv6z"
@@ -3346,7 +3404,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 199435,
       "name": "MEAN",
       "url": "https://open.spotify.com/track/2chUwJ0OfRFtOLbKuIUpTZ"
@@ -3775,6 +3833,24 @@
     },
     {
       "album": {
+        "name": "Desagradablemente Sentimental",
+        "url": "https://open.spotify.com/album/7w0ebqm49W5oQLK3TTEAaw"
+      },
+      "artists": [
+        {
+          "name": "p o e t i t s",
+          "url": "https://open.spotify.com/artist/6ACA48VDC8Z22vJy2EG36f"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179635,
+      "name": "No Quiero Bailar",
+      "url": "https://open.spotify.com/track/7g9Vc4ypi9ZCAN62zaggjX"
+    },
+    {
+      "album": {
         "name": "Nochnoe Randevu",
         "url": "https://open.spotify.com/album/5bVGp87NmKBmZ7qtubjiKV"
       },
@@ -3840,7 +3916,7 @@
       ],
       "date_added": "2026-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 237469,
       "name": "Not All Are Real",
       "url": "https://open.spotify.com/track/4XtR1RgLRyY6WJmbH1nyRK"
@@ -3984,7 +4060,7 @@
       ],
       "date_added": "2023-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-14",
+      "date_removed": null,
       "duration_ms": 145366,
       "name": "Paralyzed",
       "url": "https://open.spotify.com/track/0ECf6YrheBrgqZpnFpuE1r"
@@ -4442,7 +4518,7 @@
       ],
       "date_added": "2026-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 265836,
       "name": "Seven Fictions",
       "url": "https://open.spotify.com/track/6GJgGuAdln6Uvhra8cHUUG"
@@ -4590,7 +4666,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 256333,
       "name": "Sometimes He Comes Back",
       "url": "https://open.spotify.com/track/7fLygrHW5mxwwo06x0ArjW"
@@ -5008,7 +5084,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 224381,
       "name": "This Love",
       "url": "https://open.spotify.com/track/11WExd5tfFgg31WPNHNQnm"

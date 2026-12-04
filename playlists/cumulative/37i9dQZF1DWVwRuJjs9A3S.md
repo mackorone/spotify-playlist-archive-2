@@ -4,7 +4,7 @@
 
 > Det senaste och bästa från världen av indie\. Cover: Girl Scout
 
-1,499 songs - 3 day 14 hr 10 min
+1,499 songs - 3 day 14 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1058,6 +1058,7 @@
 | [Relief](https://open.spotify.com/track/3F1GqUJ5lVJGl3j1CKSEqc) | [Baba Stiltz](https://open.spotify.com/artist/1xaQSClXcsc1JvxZ2qnwBF) | [Relief](https://open.spotify.com/album/3x7DruPONfvi5lVuQ68TG7) | 2:32 | 2026-07-16 |  |
 | [Remember My Name](https://open.spotify.com/track/4XLImmACHztCOIWzrpEq06) | [Sam Fender](https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc) | [Remember My Name](https://open.spotify.com/album/1xpCAr42SS6UH4aI6dOOGE) | 3:02 | 2025-02-13 | 2025-04-04 |
 | [Reminds Me of Us](https://open.spotify.com/track/6CsCSKTczSZPLvryoKpoLT) | [Violet Days](https://open.spotify.com/artist/4uNv6RD2YXwoaKgHfJZkkL), [Davis Naish](https://open.spotify.com/artist/1rcqpe7jZB4NdUpyRq8im9) | [Reminds Me of Us](https://open.spotify.com/album/5Gjdbi4VdIb3IcctyUAPPD) | 4:20 | 2024-06-27 | 2024-08-02 |
+| [Remote Control](https://open.spotify.com/track/5MAa4suys2YASzXidVgImO) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Big Believer](https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq) | 3:19 | 2026-12-03 |  |
 | [Respawn](https://open.spotify.com/track/0JqIiFQR0qkoYRcunwKgjw) | [Spawner](https://open.spotify.com/artist/7hZffu4iOY88iCnkRKDcrK) | [Air Is Getting Stranger](https://open.spotify.com/album/6HySVgcKpNxWPO4gNeGIy6) | 3:09 | 2025-10-09 | 2026-05-29 |
 | [Ride It Out](https://open.spotify.com/track/02ha48YfyAgAOrg50ZcDNh) | [LEISURE](https://open.spotify.com/artist/7b04D0yLktCUpvxQBhmG7R) | [Ride It Out](https://open.spotify.com/album/6vMuk0DhZDM1wClWe6ZjIA) | 3:29 | 2026-04-23 | 2026-10-09 |
 | [Riff Before Work](https://open.spotify.com/track/0wFpbcKr0QhZjmobFZMBNz) | [HONEYMOAN](https://open.spotify.com/artist/5J9s2Y6roGagMAipTa5XqV) | [Riff Before Work](https://open.spotify.com/album/47aFetVSgGTuupxJi49bNP) | 2:46 | 2024-08-01 | 2024-09-19 |
@@ -1354,7 +1355,6 @@
 | [Too Sweet](https://open.spotify.com/track/3HMY0r2BAdpasXMY8rseR0) | [Hozier](https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS) | [Unheard](https://open.spotify.com/album/6rjpYHZwFktbc0RCiTfEG6) | 4:11 | 2024-06-27 | 2024-08-16 |
 | [Took the Train 'til the End](https://open.spotify.com/track/0JhqyLHTwuFbl34Z2nQZWL) | [Arny Margret](https://open.spotify.com/artist/0is0GJzcvwz5jg1qVZyOwW) | [I Miss You, I Do](https://open.spotify.com/album/0T0s1ct3KmVkQg5dAd8ILU) | 3:59 | 2025-03-07 | 2025-05-16 |
 | [Totally](https://open.spotify.com/track/5xoo7xfolFQGmRyDYtzXNp) | [Baba Stiltz](https://open.spotify.com/artist/1xaQSClXcsc1JvxZ2qnwBF) | [Totally](https://open.spotify.com/album/68bAvtCNnayCdY7cQbz1Mh) | 2:42 | 2026-08-20 |  |
-| [Track 3](https://open.spotify.com/track/5MAa4suys2YASzXidVgImO) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Big Believer](https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq) | 0:00 | 2026-12-03 |  |
 | [Track and Field](https://open.spotify.com/track/49pUZuG2dMJATu4Hc82QyE) | [JJerome87](https://open.spotify.com/artist/2UzQILybhlgKlKSiBikOio), [alt\-J](https://open.spotify.com/artist/3XHO7cRUPCLOr6jwp8vsx5) | [Track and Field](https://open.spotify.com/album/7lJIJZp0dR8I5dfLACSYKA) | 3:15 | 2026-04-16 | 2026-09-11 |
 | [Trailers after dark](https://open.spotify.com/track/2Tr7s79xvkh70uA1pW2z1a) | [Finn Wolfhard](https://open.spotify.com/artist/2nmWcAqQtfgNp8Kpixa2CG) | [Trailers after dark](https://open.spotify.com/album/46s1sq3nEJiTRq3okup3N4) | 3:18 | 2025-04-10 | 2025-07-04 |
 | [Trappa till himlen](https://open.spotify.com/track/140hfWLjtZQyRlYY7j2auV) | [Terra ](https://open.spotify.com/artist/38KJOj7CCAHBDSLkjczak1), [Girl Scout](https://open.spotify.com/artist/4CbghtwTo6bvxk5QacvRrE) | [Trappa till himlen](https://open.spotify.com/album/1VNQheQ9ALB6PU7Y3cr6M8) | 3:56 | 2025-04-24 | 2025-10-10 |

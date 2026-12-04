@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-13",
-  "description": "Representando la cultura con orgullo. Representing with pride! Foto: Zulia ",
+  "description": "Representando la cultura con orgullo. Representing with pride! Foto: Mau y Ricky ",
   "name": "Made In Venezuela",
   "tracks": [
     {
@@ -1207,6 +1207,24 @@
     },
     {
       "album": {
+        "name": "De Donde Soy - Regreso a Casa Original Soundtrack",
+        "url": "https://open.spotify.com/album/4aMJZ0FhJBpr9Kb9OxvduV"
+      },
+      "artists": [
+        {
+          "name": "Mau y Ricky",
+          "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220705,
+      "name": "De Donde Soy - Regreso a Casa Original Soundtrack",
+      "url": "https://open.spotify.com/track/107P8IzypsPalYGx7Mq1xF"
+    },
+    {
+      "album": {
         "name": "La Voz Favorita",
         "url": "https://open.spotify.com/album/1g4gOThJ1Go0FCkj8gLgWQ"
       },
@@ -2274,7 +2292,7 @@
       ],
       "date_added": "2025-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 165120,
       "name": "la culpa (track 11)",
       "url": "https://open.spotify.com/track/70LTdbe3zYvsY5c1Gw9Gxv"
@@ -2976,6 +2994,24 @@
       "duration_ms": 189333,
       "name": "Minotauros",
       "url": "https://open.spotify.com/track/1Q496s61Y6lEbFmGiost0a"
+    },
+    {
+      "album": {
+        "name": "CUANDO SEA GRANDE",
+        "url": "https://open.spotify.com/album/6bE9tPrOzoWDfLt6A9JLtK"
+      },
+      "artists": [
+        {
+          "name": "Alleh",
+          "url": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155972,
+      "name": "Monalisa",
+      "url": "https://open.spotify.com/track/6v2DAJjJHUZzpMRyweCS6W"
     },
     {
       "album": {
@@ -3792,7 +3828,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 161352,
       "name": "So no va",
       "url": "https://open.spotify.com/track/2eW1rnObrBLEpsPXFYiiOZ"
@@ -4448,7 +4484,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 170083,
       "name": "uno+1",
       "url": "https://open.spotify.com/track/2e7mniXzvypKTn9e0jaeVs"
@@ -4640,6 +4676,32 @@
       "duration_ms": 147598,
       "name": "Volare",
       "url": "https://open.spotify.com/track/6TCnhziFkBPhOTqvh8zVDU"
+    },
+    {
+      "album": {
+        "name": "Volver",
+        "url": "https://open.spotify.com/album/69AuL2CJ6feyG0hhFIPYrf"
+      },
+      "artists": [
+        {
+          "name": "Neomai",
+          "url": "https://open.spotify.com/artist/0EMCLd5tzoPP35uUw23Pxz"
+        },
+        {
+          "name": "Guaco",
+          "url": "https://open.spotify.com/artist/5v3TYN6Mmi5vxV2uSOfXot"
+        },
+        {
+          "name": "Ronny Leon",
+          "url": "https://open.spotify.com/artist/4FQSEnVHV8Vuf8t943PDBt"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208103,
+      "name": "Volver",
+      "url": "https://open.spotify.com/track/6llNA3pZoh0D5etD1bk1en"
     },
     {
       "album": {

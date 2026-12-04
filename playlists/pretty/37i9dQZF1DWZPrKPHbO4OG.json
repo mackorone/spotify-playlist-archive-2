@@ -1,6 +1,6 @@
 {
   "description": "Your ultimate gym playlist featuring upbeat Marathi tracks.",
-  "num_followers": 40189,
+  "num_followers": 40199,
   "original_name": "Marathi Workout",
   "owner": {
     "name": "Spotify",
@@ -707,6 +707,22 @@
     {
       "added_at": "2026-09-24 07:16:44",
       "album": {
+        "name": "Zenda (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3oCYJ9yh2VfLl5lBVfGeIq"
+      },
+      "artists": [
+        {
+          "name": "Vaishali Samant",
+          "url": "https://open.spotify.com/artist/2zGP2SUtwsDhdyYzf0kKp8"
+        }
+      ],
+      "duration_ms": 237026,
+      "name": "Patil Aala",
+      "url": "https://open.spotify.com/track/6EdZ7a4LCQhKgiFLG0lzMu"
+    },
+    {
+      "added_at": "2026-09-24 07:16:44",
+      "album": {
         "name": "Lai Bhari (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/63X8oYDqhvjJyfVDy4SiSX"
       },
@@ -783,22 +799,6 @@
     {
       "added_at": "2026-09-24 07:16:44",
       "album": {
-        "name": "Zenda (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3oCYJ9yh2VfLl5lBVfGeIq"
-      },
-      "artists": [
-        {
-          "name": "Vaishali Samant",
-          "url": "https://open.spotify.com/artist/2zGP2SUtwsDhdyYzf0kKp8"
-        }
-      ],
-      "duration_ms": 237026,
-      "name": "Patil Aala",
-      "url": "https://open.spotify.com/track/6EdZ7a4LCQhKgiFLG0lzMu"
-    },
-    {
-      "added_at": "2026-09-24 07:16:44",
-      "album": {
         "name": "Majhi Navri",
         "url": "https://open.spotify.com/album/37mQ476fRfiAiBl2cW1LbT"
       },
@@ -843,18 +843,18 @@
     {
       "added_at": "2026-09-24 07:16:44",
       "album": {
-        "name": "Mauli (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/7mZGc0WvyyQznsSo2L7Rwg"
+        "name": "Marathi Dance Hits",
+        "url": "https://open.spotify.com/album/6R7H1X3c3mBXv5CnRvKASA"
       },
       "artists": [
         {
-          "name": "Ajay Gogavale",
-          "url": "https://open.spotify.com/artist/0vkpFzbSTmwPuGGnhsblFI"
+          "name": "Vaishali Samant",
+          "url": "https://open.spotify.com/artist/2zGP2SUtwsDhdyYzf0kKp8"
         }
       ],
-      "duration_ms": 214669,
-      "name": "Dhuvun Taak",
-      "url": "https://open.spotify.com/track/6GWKXINigx4Pf7yuqRHgq3"
+      "duration_ms": 296328,
+      "name": "Mast Challay Amcha",
+      "url": "https://open.spotify.com/track/6ldbYO3x98OBBePPUITiid"
     }
   ],
   "unique_name": "Marathi Workout",

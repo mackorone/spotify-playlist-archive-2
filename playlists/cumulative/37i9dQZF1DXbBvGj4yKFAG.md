@@ -4,7 +4,7 @@
 
 > may include sad indie rock songs.
 
-283 songs - 14 hr 53 min
+285 songs - 14 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -14,10 +14,11 @@
 | [...do you want me?](https://open.spotify.com/track/4MhUNi5bmNfvejnuJaDGk5) | [Field Medic](https://open.spotify.com/artist/4wMfqR1EZagrSlYndItxGQ) | [plunge deep golden knife](https://open.spotify.com/album/5IkfsCgOxmviOp3cKXlHiL) | 2:36 | 2023-04-11 | 2024-04-19 |
 | [17](https://open.spotify.com/track/5UVBumEwdUnzvqxrXOYLFA) | [Youth Lagoon](https://open.spotify.com/artist/1Z2KInfSmPOzAIYyiaXeti) | [The Year of Hibernation](https://open.spotify.com/album/7jG32gfkuo10qarPgmWC7q) | 3:56 | 2023-02-09 | 2026-03-14 |
 | [1st2LeaveDaFunction](https://open.spotify.com/track/2zKGU7t1EE5Npxgf3Zo4qm) | [Marigold](https://open.spotify.com/artist/1qxMrN7GOPfiFkC8H0rKh6) | [1st2LeaveDaFunction](https://open.spotify.com/album/1fSRmThh79T2yumpSXQbRS) | 1:18 | 2023-04-11 | 2023-07-01 |
+| [4 it burns you](https://open.spotify.com/track/1oLtcxX0JjF4DoFAjk2z6J) | [nowhere else to be](https://open.spotify.com/artist/5NfvuQIqXTZotSdszPEpHw) | [nowhere else to be](https://open.spotify.com/album/0i6eir1WVbcTXYq5TfbpPy) | 3:35 | 2026-12-04 |  |
 | [A Bad Dream](https://open.spotify.com/track/2Ndw2Tymti3kyhvtcAvJQX) | [Tanukichan](https://open.spotify.com/artist/7d0wUlQ0ZXIGFa0YzuBiR6) | [GIZMO](https://open.spotify.com/album/269FeWvV32RFMhsmfNg1yd) | 2:33 | 2023-04-11 | 2023-05-01 |
 | [A Bad Dream](https://open.spotify.com/track/2Y6f8XwwUyPYn1VLpjMFkN) | [Tanukichan](https://open.spotify.com/artist/7d0wUlQ0ZXIGFa0YzuBiR6) | [GIZMO](https://open.spotify.com/album/7mUxu7byX5w4tdgKuUWuX1) | 2:33 | 2023-04-11 | 2023-06-03 |
 | [A Hopeful Ending](https://open.spotify.com/track/6G3Rl9I1mqrok2EyPeQ0PX) | [Elliott Fullam](https://open.spotify.com/artist/2Qxud5LpPRMREqYpOX3DQw) | [A Hopeful Ending](https://open.spotify.com/album/6AO2WCT8r2bYtdralBbzsq) | 3:22 | 2023-02-17 | 2026-03-14 |
-| [across the line](https://open.spotify.com/track/1HAcWxQUHS5iKhAjW41XH6) | [nowhere else to be](https://open.spotify.com/artist/5NfvuQIqXTZotSdszPEpHw) | [across the line](https://open.spotify.com/album/5BYIa7vnIZKaBPeP63VyDH) | 3:33 | 2026-06-05 |  |
+| [across the line](https://open.spotify.com/track/1HAcWxQUHS5iKhAjW41XH6) | [nowhere else to be](https://open.spotify.com/artist/5NfvuQIqXTZotSdszPEpHw) | [across the line](https://open.spotify.com/album/5BYIa7vnIZKaBPeP63VyDH) | 3:33 | 2026-06-05 | 2026-12-04 |
 | [Adderall \(End of the Line\)](https://open.spotify.com/track/1BY6CdiV86LveMK7Z5NtVE) | [shame](https://open.spotify.com/artist/4IeWU3NYBI9mISFVhzXG8f) | [Food for Worms](https://open.spotify.com/album/6A3JJrCJO2TXZ9Vfy3tIbW) | 4:25 | 2023-04-11 | 2023-07-01 |
 | [Adderall \(End of the Line\)](https://open.spotify.com/track/2zJDq0UXhz3mUvmncn4GA1) | [shame](https://open.spotify.com/artist/4IeWU3NYBI9mISFVhzXG8f) | [Adderall \(End of the Line\)](https://open.spotify.com/album/2RzQZs8tIVQEBEfAwagNm3) | 4:25 | 2023-02-23 | 2023-04-20 |
 | [Advice](https://open.spotify.com/track/2XwcKJW9Q0gaDIZzg0dKQt) | [Alex G](https://open.spotify.com/artist/6lcwlkAjBPSKnFBZjjZFJs) | [Trick](https://open.spotify.com/album/3mUhfkEikAJjuvSDC1NEE4) | 2:37 | 2023-02-09 | 2023-05-01 |
@@ -253,6 +254,7 @@
 | [This Feeling Will Pass](https://open.spotify.com/track/6pLGnO6JyJdtp4WlX5ixkI) | [Take Care](https://open.spotify.com/artist/2HpfqDQ8DBQlnrbAsdIh7s) | [Reject](https://open.spotify.com/album/7IllZzTGFyEisKATxVvE4Z) | 2:04 | 2023-06-30 |  |
 | [throw the dog a bone](https://open.spotify.com/track/49BFzJxLF0ehyo1hbQGjOK) | [George Draper](https://open.spotify.com/artist/1fuMbB1y5qNcL6mZqHrRPC) | [throw the dog a bone](https://open.spotify.com/album/3uDrpFeaRvob5EYSDmSch7) | 2:53 | 2024-05-17 |  |
 | [Time](https://open.spotify.com/track/4DD7pNR3Q3wGCck3N58LbN) | [Brandon](https://open.spotify.com/artist/08HpiyWkp2Z7gFTkVae265) | [Time](https://open.spotify.com/album/4JIqSYtTrU9W0p92QrjHrd) | 3:20 | 2023-05-16 | 2026-03-14 |
+| [time](https://open.spotify.com/track/1tvzkMNNlUSlhjhymg6ULG) | [Montell Fish](https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2), [dj gummy bear](https://open.spotify.com/artist/78ECvrY5jP8mbGU52iyNSw) | [time](https://open.spotify.com/album/0O7m0TuMLOa64bd4UyMMO1) | 2:27 | 2026-12-04 |  |
 | [time and space](https://open.spotify.com/track/6ASZIbWiYI84peOV3kFlAh) | [Orchid Mantis](https://open.spotify.com/artist/6Yt4jPVBqhLFQcNM0dSZtq), [surfgoth](https://open.spotify.com/artist/5bOnGY1cTwZxkhK4JFLtKK) | [time and space](https://open.spotify.com/album/4cHY0W0XPI7gNInlQJOees) | 3:00 | 2023-04-11 |  |
 | [To Death](https://open.spotify.com/track/1cGM4KM6XcQnq3vSnf5VjE) | [EXES](https://open.spotify.com/artist/39R87tT1qaTxHwu5m87USa) | [To Death](https://open.spotify.com/album/2DxtdOUQLlGZF0HTlwtTo9) | 3:14 | 2023-05-16 | 2026-03-14 |
 | [Tomorrow is Perfect](https://open.spotify.com/track/5wbrVIxqyoW16dxyqa9ZLQ) | [mark william lewis](https://open.spotify.com/artist/2r5elgyPQ19vDG3xSQn39k) | [Mark William Lewis](https://open.spotify.com/album/1vbTtLdHvOUjv3rfVRr45Y) | 6:21 | 2026-03-26 |  |

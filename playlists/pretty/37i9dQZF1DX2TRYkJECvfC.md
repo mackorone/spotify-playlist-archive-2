@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2TRYkJECvfC.md) - [plain]
 
 > Forget it and disappear with deep & melodic <a href="spotify:genre:edm\_dance">house</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,462,615 likes - 200 songs - 14 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,462,570 likes - 200 songs - 14 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2TRYkJECvfC.md) - [plain]
 | 199 | [A P H R O D I S I A C](https://open.spotify.com/track/3gmKsrAHyPPQ2b6YFZdkuP) | [Byron the Aquarius](https://open.spotify.com/artist/6kOYTwdWQF73PXP7WyRsNJ) | [A P H R O D I S I A C](https://open.spotify.com/album/6UpJuTXWS7C6mVhTSFnpNj) | 5:25 |
 | 200 | [Many Faces](https://open.spotify.com/track/79GGufpaLpwRPNkcGVNs1s) | [Beat Soul](https://open.spotify.com/artist/3bVRDtwde3d7VBUM2rwEoV) | [A Million Dreams](https://open.spotify.com/album/5v0usD8Am87oCQjETKzirI) | 7:22 |
 
-Snapshot ID: `AAAAADW7RyejmxAT88D4MboMFqZorsVI`
+Snapshot ID: `AAAAAIkKWJ2jUx9KL0VuUKIBwZcP1wVD`

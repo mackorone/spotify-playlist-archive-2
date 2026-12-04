@@ -6471,6 +6471,24 @@
     },
     {
       "album": {
+        "name": "Tether",
+        "url": "https://open.spotify.com/album/4PULwAi3Ee3s6mRgjaT3BL"
+      },
+      "artists": [
+        {
+          "name": "Ankur Sinha",
+          "url": "https://open.spotify.com/artist/7mjhgSwusziNyc30mt5fYV"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161621,
+      "name": "Crumble",
+      "url": "https://open.spotify.com/track/1bRQGfMJG7ZDKpEWyK3Cs3"
+    },
+    {
+      "album": {
         "name": "Crush",
         "url": "https://open.spotify.com/album/5o89yAWJisGXbpRHVZSQ9M"
       },
@@ -28561,6 +28579,24 @@
     },
     {
       "album": {
+        "name": "Taste In Music",
+        "url": "https://open.spotify.com/album/4YUNGENRZvxORi7fjDJyxU"
+      },
+      "artists": [
+        {
+          "name": "Holly Hebe",
+          "url": "https://open.spotify.com/artist/3K511ClkYJM2a9tcaf2R3t"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181193,
+      "name": "Taste In Music",
+      "url": "https://open.spotify.com/track/0oSowW30tNC6r8o0ZEFOtm"
+    },
+    {
+      "album": {
         "name": "taxi",
         "url": "https://open.spotify.com/album/7uvIEzp4BtkQZxkmRBrnmD"
       },
@@ -30212,6 +30248,24 @@
       "duration_ms": 228786,
       "name": "Todas mis amigas",
       "url": "https://open.spotify.com/track/0JoOGk5R9Sa9ISqQJamDeq"
+    },
+    {
+      "album": {
+        "name": "toi",
+        "url": "https://open.spotify.com/album/5LeYwpOR3ksg5q9ptyhvcL"
+      },
+      "artists": [
+        {
+          "name": "110%",
+          "url": "https://open.spotify.com/artist/4e7fZNYDyxnVTtPq0NTP9t"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216000,
+      "name": "toi",
+      "url": "https://open.spotify.com/track/2RDma14EsSGFh9E4HfGLzV"
     },
     {
       "album": {

@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXuD9SwnM4ac.md) - [plain]
 
 > All the new indie tracks worth knowing about\. Cover: Balu Brigada
 
-[Spotify](https://open.spotify.com/user/spotify) - 77,277 likes - 100 songs - 5 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 77,284 likes - 100 songs - 5 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [But I Do](https://open.spotify.com/track/4pcWpybtfsl6aHjpQdLW4N) | [Balu Brigada](https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2) | [Portal \(The Otherside\)](https://open.spotify.com/album/0ZFDP9AMruebDwTTP3Qxzc) | 2:08 |
 | 2 | [Did You Get The Memo?](https://open.spotify.com/track/0d3CY0Bj5pTvPabzMHWldb) | [Lime Cordiale](https://open.spotify.com/artist/6yrtCy4XJHXM6tczo4RlTs) | [Did You Get The Memo?](https://open.spotify.com/album/0eV6gD8EG9Ajmjr7tPISjb) | 3:26 |
 | 3 | [semper fi](https://open.spotify.com/track/32DsW0jeqmEOLxCxrp5mDO) | [The Healing Power of Horses](https://open.spotify.com/artist/4ps9FIxIQatbBhudrWSK3J) | [8725](https://open.spotify.com/album/5AHHHuVqcK69ZySI8cW04K) | 2:32 |
-| 4 | [Track 4](https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 0:00 |
+| 4 | [ur over reactin](https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 2:46 |
 | 5 | [Punish II](https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42) | [Ethel Cain](https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2) | [Punish II](https://open.spotify.com/album/1WgtwZ7ImVXSVa5F7fo8es) | 8:35 |
 | 6 | [Lavender Buds](https://open.spotify.com/track/3755f0ihUO09qh3dg7AH5A) | [El Michels Affair](https://open.spotify.com/artist/0cLrgpG3pW4MX4nD8h6qCc) | [Lavender Buds b/w Nettle Leaves](https://open.spotify.com/album/5iTPrPucPUw4QwEM8rCV5M) | 3:28 |
 | 7 | [I Need Your Connection](https://open.spotify.com/track/59qourBUJmUNiG7n4YLfyG) | [EGOISM](https://open.spotify.com/artist/6bTkIQfvR8nlRCHLAvbfOD) | [I Need Your Connection](https://open.spotify.com/album/6EXUFuDnlopKyDk1vfkvQ5) | 3:57 |

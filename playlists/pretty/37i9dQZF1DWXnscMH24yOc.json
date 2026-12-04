@@ -1,6 +1,6 @@
 {
   "description": "Kick back and relax with a collection of eclectic and unexpected reimaginings. Cover:  Joy Oladokun",
-  "num_followers": 527005,
+  "num_followers": 527006,
   "original_name": "Chill Covers",
   "owner": {
     "name": "Spotify",
@@ -1611,6 +1611,22 @@
     {
       "added_at": "2022-03-22 14:40:29",
       "album": {
+        "name": "In My Life",
+        "url": "https://open.spotify.com/album/2bW3haSRmwMkq1UBXArTuX"
+      },
+      "artists": [
+        {
+          "name": "Imaginary Future",
+          "url": "https://open.spotify.com/artist/470WlqN9HSRDGNaMufeHHF"
+        }
+      ],
+      "duration_ms": 154290,
+      "name": "In My Life",
+      "url": "https://open.spotify.com/track/3P5PjBDgbYzumxnbuahZqn"
+    },
+    {
+      "added_at": "2022-03-22 14:40:29",
+      "album": {
         "name": "Torn",
         "url": "https://open.spotify.com/album/00loS4Xy7s2oRHhisLGLXm"
       },
@@ -1627,38 +1643,22 @@
     {
       "added_at": "2022-03-22 14:40:29",
       "album": {
-        "name": "Passionfruit",
-        "url": "https://open.spotify.com/album/5rYadVB4DMGwxJTKDH0Gdd"
+        "name": "Say My Name (feat. Arn\u00f3r Dan)",
+        "url": "https://open.spotify.com/album/665bpIL3mpQDe7oMylbcuH"
       },
       "artists": [
         {
-          "name": "Wyvern Lingo",
-          "url": "https://open.spotify.com/artist/7etzKNDxaZ1LefgbGrexsN"
+          "name": "\u00d3lafur Arnalds",
+          "url": "https://open.spotify.com/artist/7E3BRXV9ZbCt5lQTCXMTia"
         },
         {
-          "name": "Mahogany",
-          "url": "https://open.spotify.com/artist/4Kp21tQEUB0PHgNV3B86ah"
+          "name": "Arn\u00f3r Dan",
+          "url": "https://open.spotify.com/artist/6LnEuWyi5kVOZ4aLqnD1Qo"
         }
       ],
-      "duration_ms": 212306,
-      "name": "Passionfruit",
-      "url": "https://open.spotify.com/track/5HUjt6psQWx08b3Nag7Jd2"
-    },
-    {
-      "added_at": "2022-03-22 14:40:29",
-      "album": {
-        "name": "Electric Feel",
-        "url": "https://open.spotify.com/album/1pflTWb4cfFoRhHAI4RDM3"
-      },
-      "artists": [
-        {
-          "name": "Henry Green",
-          "url": "https://open.spotify.com/artist/0VbDAlm2KUlKI5UhXRBKWp"
-        }
-      ],
-      "duration_ms": 199653,
-      "name": "Electric Feel",
-      "url": "https://open.spotify.com/track/05FqZMpneCoWc3FUxMLCLG"
+      "duration_ms": 341015,
+      "name": "Say My Name",
+      "url": "https://open.spotify.com/track/4jp3tGNBAm1UxpDz3crS6T"
     }
   ],
   "unique_name": "Chill Covers",

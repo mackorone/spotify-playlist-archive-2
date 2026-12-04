@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-10-18",
-  "description": "The best in South African and international R&B. Cover: siinaye",
+  "description": "The best in South African and international R&B. Cover: Becca Hatch",
   "name": "R&Beats",
   "tracks": [
     {
@@ -3780,7 +3780,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 184158,
       "name": "Fantasy",
       "url": "https://open.spotify.com/track/1YJEJBI6bt4v29CeN9f9Pd"
@@ -7564,7 +7564,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 194000,
       "name": "Make It Right",
       "url": "https://open.spotify.com/track/3uWZInj0LhM1SKBcL25HE2"
@@ -8092,6 +8092,28 @@
       "duration_ms": 221242,
       "name": "Mistaken",
       "url": "https://open.spotify.com/track/46oTVNwE53JTMCfydvCEo3"
+    },
+    {
+      "album": {
+        "name": "Monaco (feat. Ashley Walters)",
+        "url": "https://open.spotify.com/album/4k8s4ggFJW6ugg8iK97hLz"
+      },
+      "artists": [
+        {
+          "name": "Hunter Rose",
+          "url": "https://open.spotify.com/artist/2G6bNldbTZU1viUkX5Myuq"
+        },
+        {
+          "name": "Ashley Walters",
+          "url": "https://open.spotify.com/artist/6YHM1vRoDQZuS7GLVx7qVO"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206234,
+      "name": "Monaco (feat. Ashley Walters)",
+      "url": "https://open.spotify.com/track/3O1hiL1MsZ3JinPJgMpqHT"
     },
     {
       "album": {
@@ -11960,6 +11982,24 @@
       "duration_ms": 168595,
       "name": "SYMPHONY",
       "url": "https://open.spotify.com/track/3Zbn9QI4ErtDqBrhQGudMy"
+    },
+    {
+      "album": {
+        "name": "T-Shirt",
+        "url": "https://open.spotify.com/album/6rS3N5pgHTpUwf5PA6gCor"
+      },
+      "artists": [
+        {
+          "name": "Becca Hatch",
+          "url": "https://open.spotify.com/artist/1ypgMpyZkcMwXMkWuNFwyg"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185238,
+      "name": "T-Shirt",
+      "url": "https://open.spotify.com/track/7j0VmIMmeVAiwON43u5ReL"
     },
     {
       "album": {

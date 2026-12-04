@@ -1,12 +1,12 @@
 {
   "description": "Lagu-lagu terkini yang sedang beranjak menjadi hit. Cover: kira",
-  "num_followers": 153683,
+  "num_followers": 153717,
   "original_name": "Naik Daun",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACPordLhX1gm5xATkhPW5Yxd2X4F",
+  "snapshot_id": "AAAAAGigssLQvvi6n0ne2Fps1DqO0wER",
   "tracks": [
     {
       "added_at": "2026-12-03 17:00:22",
@@ -115,6 +115,22 @@
       "duration_ms": 266805,
       "name": "Percuma",
       "url": "https://open.spotify.com/track/5DvWURTD6NDpr1xT9PA2jk"
+    },
+    {
+      "added_at": "2026-12-04 04:57:54",
+      "album": {
+        "name": "J.A.P",
+        "url": "https://open.spotify.com/album/7knBogdlrMBSoenc6F464d"
+      },
+      "artists": [
+        {
+          "name": "Harra.",
+          "url": "https://open.spotify.com/artist/0bPHN5TpcAXxpuPjgNbh7O"
+        }
+      ],
+      "duration_ms": 190851,
+      "name": "J.A.P",
+      "url": "https://open.spotify.com/track/3BxRgORucPJNKgGJ01C50z"
     },
     {
       "added_at": "2026-12-03 17:00:22",

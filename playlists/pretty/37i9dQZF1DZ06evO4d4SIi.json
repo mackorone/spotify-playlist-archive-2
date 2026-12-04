@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 61464,
+  "num_followers": 61470,
   "original_name": "This Is Jordan Davis",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw4OAAAAAADJNRI7l1NgKQjdsDNpLKGG",
+  "snapshot_id": "aw9fgAAAAACzgZRnEXu/NXopBL20HCRw",
   "tracks": [
     {
       "added_at": null,
@@ -300,25 +300,29 @@
           "url": "https://open.spotify.com/artist/77kULmXAQ6vWer7IIHdGzI"
         }
       ],
-      "duration_ms": 176453,
-      "name": "Know You Like That",
-      "url": "https://open.spotify.com/track/3J13eOBVaFS1ltmQ4i0yGW"
+      "duration_ms": 175386,
+      "name": "Son Of A Gun",
+      "url": "https://open.spotify.com/track/2QM5kNCm26szq86xVJoauS"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Like God Intended",
-        "url": "https://open.spotify.com/album/3M5QPvH82Rj2aMxe5dlvp1"
+        "name": "Among Friends",
+        "url": "https://open.spotify.com/album/0hxfUE2sJIElmXKdihbpnT"
       },
       "artists": [
         {
           "name": "Jordan Davis",
           "url": "https://open.spotify.com/artist/77kULmXAQ6vWer7IIHdGzI"
+        },
+        {
+          "name": "NEEDTOBREATHE",
+          "url": "https://open.spotify.com/artist/610EjgFatGvVPtib97jQ8G"
         }
       ],
-      "duration_ms": 176837,
-      "name": "Like God Intended",
-      "url": "https://open.spotify.com/track/1dPKGWxMILRedoNtjUa8mh"
+      "duration_ms": 221760,
+      "name": "Banks",
+      "url": "https://open.spotify.com/track/3ye6QIIvOq5doDr0HRgWUC"
     },
     {
       "added_at": null,
@@ -364,29 +368,25 @@
           "url": "https://open.spotify.com/artist/77kULmXAQ6vWer7IIHdGzI"
         }
       ],
-      "duration_ms": 175386,
-      "name": "Son Of A Gun",
-      "url": "https://open.spotify.com/track/2QM5kNCm26szq86xVJoauS"
+      "duration_ms": 176453,
+      "name": "Know You Like That",
+      "url": "https://open.spotify.com/track/3J13eOBVaFS1ltmQ4i0yGW"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Among Friends",
-        "url": "https://open.spotify.com/album/0hxfUE2sJIElmXKdihbpnT"
+        "name": "Like God Intended",
+        "url": "https://open.spotify.com/album/3M5QPvH82Rj2aMxe5dlvp1"
       },
       "artists": [
         {
           "name": "Jordan Davis",
           "url": "https://open.spotify.com/artist/77kULmXAQ6vWer7IIHdGzI"
-        },
-        {
-          "name": "NEEDTOBREATHE",
-          "url": "https://open.spotify.com/artist/610EjgFatGvVPtib97jQ8G"
         }
       ],
-      "duration_ms": 221760,
-      "name": "Banks",
-      "url": "https://open.spotify.com/track/3ye6QIIvOq5doDr0HRgWUC"
+      "duration_ms": 176837,
+      "name": "Like God Intended",
+      "url": "https://open.spotify.com/track/1dPKGWxMILRedoNtjUa8mh"
     },
     {
       "added_at": null,

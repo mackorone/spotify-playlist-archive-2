@@ -158,7 +158,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 178042,
       "name": "A Tiempo",
       "url": "https://open.spotify.com/track/2nTIb5p3weMB7xtoPH6D8h"
@@ -1824,6 +1824,28 @@
       "duration_ms": 171439,
       "name": "D\u00e9jame Entrar",
       "url": "https://open.spotify.com/track/3U0v6ZLymzqPNgPP8jwaF1"
+    },
+    {
+      "album": {
+        "name": "Mano a Mano Padre e Hija (En Vivo)",
+        "url": "https://open.spotify.com/album/2byYqDScqegt3xCYEk1fXk"
+      },
+      "artists": [
+        {
+          "name": "Luis Alberto Posada",
+          "url": "https://open.spotify.com/artist/70OAdYggwWl6EApsgp1jNX"
+        },
+        {
+          "name": "Nathaly Posada",
+          "url": "https://open.spotify.com/artist/6AHrxLECiYl6OdPuy9HNVI"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208600,
+      "name": "D\u00e9monos Amor - En Vivo",
+      "url": "https://open.spotify.com/track/22oyTnLH4uuA93SDbNY10M"
     },
     {
       "album": {
@@ -4170,6 +4192,24 @@
       "duration_ms": 200375,
       "name": "Mi Decisi\u00f3n - Remix",
       "url": "https://open.spotify.com/track/1l8VIDA3SN6UyfSAnr2ytZ"
+    },
+    {
+      "album": {
+        "name": "Mi Mejor Momento",
+        "url": "https://open.spotify.com/album/3hfC68qgtW1zspG4HeKPHU"
+      },
+      "artists": [
+        {
+          "name": "Nico Hern\u00e1ndez",
+          "url": "https://open.spotify.com/artist/3aiVpKhE6bg52ZvxMDmlip"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202454,
+      "name": "Mi Mejor Momento",
+      "url": "https://open.spotify.com/track/3gcXg7aasGMkzDzp6u62l0"
     },
     {
       "album": {

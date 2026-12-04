@@ -1,6 +1,6 @@
 {
   "description": "Explore the essential works of Handel, including his Messiah, dozens of operas, oratorios, anthems, and instrumental favourites.",
-  "num_followers": 151938,
+  "num_followers": 151945,
   "original_name": "This Is Handel",
   "owner": {
     "name": "Spotify",
@@ -139,30 +139,6 @@
       "duration_ms": 135160,
       "name": "Music for the Royal Fireworks: Suite HWV 351: 4. La r\u00e9jouissance",
       "url": "https://open.spotify.com/track/2H8nKAoMk1B7yKrd0uppGb"
-    },
-    {
-      "added_at": "2025-12-23 12:24:26",
-      "album": {
-        "name": "Cinema Classics, Vol. 8",
-        "url": "https://open.spotify.com/album/7HF7vMPkHLyENkHbFpuPqV"
-      },
-      "artists": [
-        {
-          "name": "George Frideric Handel",
-          "url": "https://open.spotify.com/artist/1QL7yTHrdahRMpvNtn6rI2"
-        },
-        {
-          "name": "Capella Istropolitana",
-          "url": "https://open.spotify.com/artist/3COykW4UPvB0DqwnzlnfWt"
-        },
-        {
-          "name": "Richard Edlinger",
-          "url": "https://open.spotify.com/artist/09Ruas7vF7YHnor4to4Eyo"
-        }
-      ],
-      "duration_ms": 227000,
-      "name": "Serse (Xerxes), HWV 40: Largo [Dangerous Liasons]",
-      "url": "https://open.spotify.com/track/3y9R4KrgxP5fXcbxMOEGlV"
     },
     {
       "added_at": "2025-12-23 12:24:26",
@@ -1743,6 +1719,30 @@
       "duration_ms": 181626,
       "name": "Keyboard Suite No. 2 (Set I) in F Major, HWV 427: I. Adagio",
       "url": "https://open.spotify.com/track/1BtdzzDdHDLoCuMlzO6KNO"
+    },
+    {
+      "added_at": "2025-12-23 12:24:26",
+      "album": {
+        "name": "Cinema Classics, Vol. 8",
+        "url": "https://open.spotify.com/album/7HF7vMPkHLyENkHbFpuPqV"
+      },
+      "artists": [
+        {
+          "name": "George Frideric Handel",
+          "url": "https://open.spotify.com/artist/1QL7yTHrdahRMpvNtn6rI2"
+        },
+        {
+          "name": "Capella Istropolitana",
+          "url": "https://open.spotify.com/artist/3COykW4UPvB0DqwnzlnfWt"
+        },
+        {
+          "name": "Richard Edlinger",
+          "url": "https://open.spotify.com/artist/09Ruas7vF7YHnor4to4Eyo"
+        }
+      ],
+      "duration_ms": 227000,
+      "name": "Serse (Xerxes), HWV 40: Largo [Dangerous Liasons]",
+      "url": "https://open.spotify.com/track/3y9R4KrgxP5fXcbxMOEGlV"
     },
     {
       "added_at": "2025-12-23 12:24:26",

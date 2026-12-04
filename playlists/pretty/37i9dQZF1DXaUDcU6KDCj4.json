@@ -1,13 +1,317 @@
 {
-  "description": "Hear what's new in folk, roots & indie singer-songwriter. Cover: Helena Deland",
-  "num_followers": 886702,
+  "description": "Hear what's new in folk, roots & indie singer-songwriter. Cover: Kevin Morby & Waxahatchee <3",
+  "num_followers": 886771,
   "original_name": "Fresh Folk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALFci6U0lR5f6pDekMJWtILaz4wL",
+  "snapshot_id": "AAAAAN918qZE26/2P1TCNp4HwbbdAAmR",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "South On 35",
+        "url": "https://open.spotify.com/album/2wjzxKuov0Pp86kcaka23l"
+      },
+      "artists": [
+        {
+          "name": "Waxahatchee",
+          "url": "https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF"
+        },
+        {
+          "name": "Kevin Morby",
+          "url": "https://open.spotify.com/artist/6fxk3UXHTFYET8qCT9WlBF"
+        }
+      ],
+      "duration_ms": 219123,
+      "name": "South On 35",
+      "url": "https://open.spotify.com/track/6is9aaGhntwg9dJFADbojE"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Chinese Translation / Soldier\u2019s Beach",
+        "url": "https://open.spotify.com/album/3WU30fGLItIY9RbxKQU5cO"
+      },
+      "artists": [
+        {
+          "name": "M. Ward",
+          "url": "https://open.spotify.com/artist/6nXSnNEdLuKTzAQozRtqiI"
+        }
+      ],
+      "duration_ms": 117200,
+      "name": "Soldier's Beach",
+      "url": "https://open.spotify.com/track/5HYIoc6EwW7i9mcXQbt9xJ"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Matinee",
+        "url": "https://open.spotify.com/album/4PotRYnj1Sj1OSYpUS4F4Y"
+      },
+      "artists": [
+        {
+          "name": "Deer park",
+          "url": "https://open.spotify.com/artist/6Lq0JPdh83AUSeMfuMPCjy"
+        },
+        {
+          "name": "Ivy Knight",
+          "url": "https://open.spotify.com/artist/2k3Q5efL6SiHfAsGqdXk4z"
+        }
+      ],
+      "duration_ms": 183765,
+      "name": "Matinee",
+      "url": "https://open.spotify.com/track/3rVHDysMZxcXRpjJuXmfRr"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Sea salt",
+        "url": "https://open.spotify.com/album/6CJ5GVkj1pEO2Z972coSMq"
+      },
+      "artists": [
+        {
+          "name": "Mila Bea",
+          "url": "https://open.spotify.com/artist/2zNoOjMtnHPRWgZKqEhxXm"
+        }
+      ],
+      "duration_ms": 332185,
+      "name": "Sea salt",
+      "url": "https://open.spotify.com/track/5y9XZg2stiFDc3RhnESDU4"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Whiplash",
+        "url": "https://open.spotify.com/album/4i1PbRC3VhmqiQbAbfoMaa"
+      },
+      "artists": [
+        {
+          "name": "Thelma & James",
+          "url": "https://open.spotify.com/artist/60WW5HfHRijpxoTRlaU8BE"
+        }
+      ],
+      "duration_ms": 187054,
+      "name": "Whiplash",
+      "url": "https://open.spotify.com/track/7o4boEkeyoQWvBQrJwMl04"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Utopian Impulse",
+        "url": "https://open.spotify.com/album/3GXR7iUdLOFsJWPT7ZQq1m"
+      },
+      "artists": [
+        {
+          "name": "Hurray For The Riff Raff",
+          "url": "https://open.spotify.com/artist/2xLEV2jDreAOcpJXFNoXyt"
+        }
+      ],
+      "duration_ms": 338629,
+      "name": "Utopian Impulse",
+      "url": "https://open.spotify.com/track/2a1Y2muT8OvS4xFxhDiS39"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Nothing That I Am",
+        "url": "https://open.spotify.com/album/4VXWXuMscjnLKnVCWEXuSF"
+      },
+      "artists": [
+        {
+          "name": "Ryan Harris",
+          "url": "https://open.spotify.com/artist/38Cj253ij4uQ7Rce6tArIG"
+        }
+      ],
+      "duration_ms": 177444,
+      "name": "Nothing That I Am",
+      "url": "https://open.spotify.com/track/3ugKc0QjN988lbSVrXeAP7"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Good Morning America",
+        "url": "https://open.spotify.com/album/7MiRgkUP4mvc3N9ffMYWb4"
+      },
+      "artists": [
+        {
+          "name": "Jesse Welles",
+          "url": "https://open.spotify.com/artist/366xgdzfRGQoiDRGidGlDJ"
+        }
+      ],
+      "duration_ms": 212926,
+      "name": "Good Morning America",
+      "url": "https://open.spotify.com/track/0FTlf5MFPiZQqaZcb3Xm5t"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "One In A Million",
+        "url": "https://open.spotify.com/album/0OJSKFWndc2QIoIFj38V8y"
+      },
+      "artists": [
+        {
+          "name": "Shakey Graves",
+          "url": "https://open.spotify.com/artist/1fZpYWNWdL5Z3wrDtISFUH"
+        },
+        {
+          "name": "Midlake",
+          "url": "https://open.spotify.com/artist/4YsP5zmteLQ7etNjHAOu30"
+        }
+      ],
+      "duration_ms": 247909,
+      "name": "One In A Million",
+      "url": "https://open.spotify.com/track/6hql8xpArtocTKdgypOKRg"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Some Sweet Day",
+        "url": "https://open.spotify.com/album/6EFimp4scbf4V9rFRkeCs0"
+      },
+      "artists": [
+        {
+          "name": "The Felice Brothers",
+          "url": "https://open.spotify.com/artist/4Ajgo7nAsTzjSFymIfBjZ1"
+        }
+      ],
+      "duration_ms": 210080,
+      "name": "Some Sweet Day",
+      "url": "https://open.spotify.com/track/0Fs1a9tXgyKScvNWqou1aG"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "decembers",
+        "url": "https://open.spotify.com/album/0MDDTaC2fPo3GLY82z1VV9"
+      },
+      "artists": [
+        {
+          "name": "SOAK",
+          "url": "https://open.spotify.com/artist/4PLsMEk2DCRVlVL2a9aZAv"
+        }
+      ],
+      "duration_ms": 242640,
+      "name": "woodstock",
+      "url": "https://open.spotify.com/track/5ifA7LTQJ4c8FOqLk1xNYr"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Clay Pigeons",
+        "url": "https://open.spotify.com/album/4R6rGUKYNXzDupWPUulxDK"
+      },
+      "artists": [
+        {
+          "name": "Angie McMahon",
+          "url": "https://open.spotify.com/artist/574ERIqzZ5yZU9JhIf3Ysf"
+        }
+      ],
+      "duration_ms": 277561,
+      "name": "Clay Pigeons",
+      "url": "https://open.spotify.com/track/4903L3CuqkcjRFAsQmkJOg"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Under The Stars",
+        "url": "https://open.spotify.com/album/45qOszWoyXp2uB4eYAkf3h"
+      },
+      "artists": [
+        {
+          "name": "Lum\u00ef",
+          "url": "https://open.spotify.com/artist/4YVmec1RYeLcalC4yvHv2T"
+        }
+      ],
+      "duration_ms": 240500,
+      "name": "Under The Stars",
+      "url": "https://open.spotify.com/track/27nWNqsvnbItv2jvlfCFDz"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Lately",
+        "url": "https://open.spotify.com/album/6exJR0csoFRScEqZh0MWnv"
+      },
+      "artists": [
+        {
+          "name": "Sons of Habit",
+          "url": "https://open.spotify.com/artist/6EsM0fBuu5p6VelTICKGcp"
+        }
+      ],
+      "duration_ms": 224600,
+      "name": "Lately",
+      "url": "https://open.spotify.com/track/1x1l9qZ8e9Or1Rg25LvLEv"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Leaving Train (The Hickory Show)",
+        "url": "https://open.spotify.com/album/3lcApXQSBK3n1SMb4mtNbg"
+      },
+      "artists": [
+        {
+          "name": "Gillian Welch",
+          "url": "https://open.spotify.com/artist/2H5elA2mJKrHmqkN9GSfkz"
+        },
+        {
+          "name": "David Rawlings",
+          "url": "https://open.spotify.com/artist/01XgbvLicKQELx7NqHgi5G"
+        }
+      ],
+      "duration_ms": 228189,
+      "name": "Leaving Train - The Hickory Show",
+      "url": "https://open.spotify.com/track/5BM5gHzFEgA1D72AtXdM6S"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "Eye To Eye",
+        "url": "https://open.spotify.com/album/5mFCrJXuAhRDgPuZyhrehm"
+      },
+      "artists": [
+        {
+          "name": "Lewis Love",
+          "url": "https://open.spotify.com/artist/3JcEn85fRAXUyBsIpSWCiC"
+        }
+      ],
+      "duration_ms": 229000,
+      "name": "Eye To Eye",
+      "url": "https://open.spotify.com/track/24evwPKiMsjUP2YKluo2bW"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "14",
+        "url": "https://open.spotify.com/album/2rpzemfLJXK8i7aWCS0M0E"
+      },
+      "artists": [
+        {
+          "name": "East of Indigo",
+          "url": "https://open.spotify.com/artist/3FFF05AP4ymKxFgQCLlvIg"
+        }
+      ],
+      "duration_ms": 281314,
+      "name": "14",
+      "url": "https://open.spotify.com/track/5oNkrOlKWX8Of9odqCVhrz"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
+        "name": "scarlet",
+        "url": "https://open.spotify.com/album/68XQx6YtfjOIJ0WAxxuEQV"
+      },
+      "artists": [
+        {
+          "name": "isobel",
+          "url": "https://open.spotify.com/artist/2qWWux0rPt1TL9UsygIpCA"
+        }
+      ],
+      "duration_ms": 209799,
+      "name": "paracord",
+      "url": "https://open.spotify.com/track/2tJnp77fxt4garKA5XT1R6"
+    },
     {
       "added_at": "2026-11-27 05:00:31",
       "album": {
@@ -3003,118 +3307,6 @@
       "duration_ms": 287323,
       "name": "Grace Notes - Acoustic",
       "url": "https://open.spotify.com/track/3eErerl3mq1grqPsgr1CPK"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "Bless the Telephone - Spotify Singles",
-        "url": "https://open.spotify.com/album/4xBa5tQ9IJNWVoq482z3c2"
-      },
-      "artists": [
-        {
-          "name": "Winnie Raeder",
-          "url": "https://open.spotify.com/artist/1QnifH4HAt0yWP9A9IcoMK"
-        }
-      ],
-      "duration_ms": 138242,
-      "name": "Bless the Telephone - Spotify Singles",
-      "url": "https://open.spotify.com/track/61OLbx1bhsaYJAlkpxb2Xj"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "Lookout Pond",
-        "url": "https://open.spotify.com/album/1hQt4wKQ0BZSBOaR3eiKqM"
-      },
-      "artists": [
-        {
-          "name": "The Brook & The Bluff",
-          "url": "https://open.spotify.com/artist/4dWtsQvuME6tCWFycaTvO7"
-        }
-      ],
-      "duration_ms": 235218,
-      "name": "Lookout Pond",
-      "url": "https://open.spotify.com/track/2CsttM0xPovyduAMAqnwaX"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "Morning When it Comes",
-        "url": "https://open.spotify.com/album/0A4FaKWZ7j6umN53gn7WzV"
-      },
-      "artists": [
-        {
-          "name": "Humbird",
-          "url": "https://open.spotify.com/artist/0RLSq3hJOLcEezH3rTpnsB"
-        }
-      ],
-      "duration_ms": 206600,
-      "name": "Moonlight and Tobacco",
-      "url": "https://open.spotify.com/track/3VH6jBni83e1mYwRM3RKep"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "Jane",
-        "url": "https://open.spotify.com/album/37jYqngzHIRHmAef9SWsFr"
-      },
-      "artists": [
-        {
-          "name": "mary in the junkyard",
-          "url": "https://open.spotify.com/artist/48Kc3HRodbvm5ropMf9B6M"
-        }
-      ],
-      "duration_ms": 208219,
-      "name": "Jane",
-      "url": "https://open.spotify.com/track/4szoLrDN83yNMMBPGh4nCo"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "Bolly Plateau",
-        "url": "https://open.spotify.com/album/3kBEpOc3xVprZVX45ZGPXp"
-      },
-      "artists": [
-        {
-          "name": "Rayland Baxter",
-          "url": "https://open.spotify.com/artist/251UrhgNbMr15NLzQ2KyKq"
-        }
-      ],
-      "duration_ms": 282535,
-      "name": "Bolly Plateau",
-      "url": "https://open.spotify.com/track/61ItJzSvzlQG9fNKS8LENb"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "My First Time",
-        "url": "https://open.spotify.com/album/7CjKtY2iqbhFHpfE993MxP"
-      },
-      "artists": [
-        {
-          "name": "Sydney Rose",
-          "url": "https://open.spotify.com/artist/5vx4pDmiFDyKMhuOIgpiRv"
-        }
-      ],
-      "duration_ms": 222191,
-      "name": "My First Time",
-      "url": "https://open.spotify.com/track/41eSXYnHiAkD7PKCprJDsa"
-    },
-    {
-      "added_at": "2026-09-25 04:01:47",
-      "album": {
-        "name": "Even Flowers Can Bruise",
-        "url": "https://open.spotify.com/album/3Cs3qMsNAhXCjrc7laYKqs"
-      },
-      "artists": [
-        {
-          "name": "Azure Ryder",
-          "url": "https://open.spotify.com/artist/5RTpt7F1M8N8w1JlnDBeH8"
-        }
-      ],
-      "duration_ms": 232421,
-      "name": "Josefine",
-      "url": "https://open.spotify.com/track/605aCrKqtIRcpsW04ULHiZ"
     }
   ],
   "unique_name": "Fresh Folk",

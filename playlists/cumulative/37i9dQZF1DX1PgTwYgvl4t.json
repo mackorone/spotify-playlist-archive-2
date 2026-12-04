@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-05-10",
-  "description": "Get served with the best Nigerian worship songs. Cover: Minister GUC",
+  "description": "Get served with the best Nigerian worship songs. Cover: Kaestrings",
   "name": "Naija Worship",
   "tracks": [
     {
@@ -2600,6 +2600,28 @@
       "duration_ms": 639137,
       "name": "Fire on my Altar",
       "url": "https://open.spotify.com/track/3weOyLmKQGAEwEyhMYUxsz"
+    },
+    {
+      "album": {
+        "name": "Forever Yours (Live)",
+        "url": "https://open.spotify.com/album/09VmDNg5jwxYkPr8FXLJA9"
+      },
+      "artists": [
+        {
+          "name": "kaestrings",
+          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
+        },
+        {
+          "name": "Rhema Onuoha",
+          "url": "https://open.spotify.com/artist/5nsPtwNBlugfTFBzgSzgVX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 907962,
+      "name": "Forever Yours - Live",
+      "url": "https://open.spotify.com/track/1cpsi2Mo8O1zeQYsz6QY9k"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-04-03",
-  "description": "Desde la Sierra hasta el mar, Per\u00fa es una tierra de rimas y rap. Foto: A.C.O",
+  "description": "Desde la Sierra hasta el mar, Per\u00fa es una tierra de rimas y rap. Foto: Norick, Penyair & Afromak",
   "name": "RAP\u00fablica Inca",
   "tracks": [
     {
@@ -523,6 +523,32 @@
     },
     {
       "album": {
+        "name": "Candela",
+        "url": "https://open.spotify.com/album/3QdrcUhC61yyFZ8KN7YuYS"
+      },
+      "artists": [
+        {
+          "name": "Norick",
+          "url": "https://open.spotify.com/artist/6QpEp4wXCGHehb8OeyqUDo"
+        },
+        {
+          "name": "Penyair",
+          "url": "https://open.spotify.com/artist/0hKJVChUaok3RN4noo7G3c"
+        },
+        {
+          "name": "Afromak",
+          "url": "https://open.spotify.com/artist/00QZMNWkHo1k4dFLQVpqHK"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205823,
+      "name": "Dime que viste",
+      "url": "https://open.spotify.com/track/3FdKNp8xj2KCJJ3Ih8Zu3W"
+    },
+    {
+      "album": {
         "name": "Mixtape, Vol. 1: Inca Music",
         "url": "https://open.spotify.com/album/6GU4yF1zVfjko8z38SKkFv"
       },
@@ -744,7 +770,7 @@
       ],
       "date_added": "2022-08-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 168791,
       "name": "Familia, risas, amor",
       "url": "https://open.spotify.com/track/4HectIi9YhLtC8U0HBtTLH"

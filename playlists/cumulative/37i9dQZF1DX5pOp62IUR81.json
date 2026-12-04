@@ -983,6 +983,24 @@
     },
     {
       "album": {
+        "name": "Doomsday (From \"MARVEL Rivals: Galactic Tunes Vol. 3\")",
+        "url": "https://open.spotify.com/album/4Jwhfk6wfFj48ceVxSlj0M"
+      },
+      "artists": [
+        {
+          "name": "ATEEZ",
+          "url": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195000,
+      "name": "Doomsday",
+      "url": "https://open.spotify.com/track/6acrekYEzNAcMnf6zF42we"
+    },
+    {
+      "album": {
         "name": "Thor",
         "url": "https://open.spotify.com/album/6rGh1F77U9kZuXsjuCOEDw"
       },

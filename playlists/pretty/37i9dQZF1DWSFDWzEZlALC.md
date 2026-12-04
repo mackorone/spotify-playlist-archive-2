@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSFDWzEZlALC.md) - [plain]
 
 > Indie, Pop und Rap mit deutschen Texten\. Cover: Hank
 
-[Spotify](https://open.spotify.com/user/spotify) - 459,199 likes - 75 songs - 3 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 459,209 likes - 75 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSFDWzEZlALC.md) - [plain]
 | 7 | [Bringst du mir das bei](https://open.spotify.com/track/7l3t41HQhAGVZ28ccONm5t) | [fiora](https://open.spotify.com/artist/757EH7oogI3l10jrOicVzE), [Jonny Mahoro](https://open.spotify.com/artist/6yo5P4iDSOU6JnCRGJfU98) | [Bringst du mir das bei](https://open.spotify.com/album/5JPZIOiVCwX0zrfAqUEm7O) | 2:22 |
 | 8 | [Bunter Hund](https://open.spotify.com/track/2J02OnWRnWP9y9EXa9HDUT) | [FINJA](https://open.spotify.com/artist/6FZKD8kAyVIHpXkdhzxUvk) | [Bunter Hund](https://open.spotify.com/album/6nJJbLFZH8APl8QmekBIVA) | 2:48 |
 | 9 | [arm um mich](https://open.spotify.com/track/5jRvFqocteQ2pgwdbST4AN) | [CEDDO](https://open.spotify.com/artist/42trS2y9sQiZ14tTr2ghvG) | [arm um mich](https://open.spotify.com/album/7GnsoCfRL0XLIe1HcdzpQr) | 2:30 |
-| 10 | [Track 5](https://open.spotify.com/track/4IWVDlGPZAMeeG3Qi9OUiw) | [ENNI](https://open.spotify.com/artist/1xfDtBGP0PhXYiFJXbfudW) | [NEMESIS](https://open.spotify.com/album/5OpC16IY0fMFtMwag2b961) | 0:00 |
+| 10 | [PORZELLAN](https://open.spotify.com/track/4IWVDlGPZAMeeG3Qi9OUiw) | [ENNI](https://open.spotify.com/artist/1xfDtBGP0PhXYiFJXbfudW) | [NEMESIS](https://open.spotify.com/album/5OpC16IY0fMFtMwag2b961) | 2:05 |
 | 11 | [so kühl](https://open.spotify.com/track/18chZ85CvMAQP1cXTrNjvO) | [BIBIZA](https://open.spotify.com/artist/4cohcn6lAkdQIAt3q5C4e2) | [so kühl](https://open.spotify.com/album/4gqe8YWvQViubLoaJTkWem) | 2:51 |
 | 12 | [ich hab genauso angst wie du](https://open.spotify.com/track/0OvDEcF9I7mpInyMrKvvrR) | [verifiziert](https://open.spotify.com/artist/1SF4jakSq8kI38MYjFdaJG) | [ich hab genauso angst wie du](https://open.spotify.com/album/0gdwNHikW88NQCgi2fcm24) | 2:46 |
 | 13 | [vergiss uns nicht](https://open.spotify.com/track/0YI9kkHzOOLr01JU8GzePi) | [rosmarin](https://open.spotify.com/artist/1uvUgsd70vqSzaF4bl3kZK) | [BRANCHENÜBLICHE QUALITÄT EP](https://open.spotify.com/album/4LW0XW1KF3Oeao8LAwfSfk) | 2:54 |

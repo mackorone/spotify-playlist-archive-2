@@ -4,7 +4,7 @@
 
 > Lagu\-lagu terkini yang sedang beranjak menjadi hit\. Cover: kira
 
-1,926 songs - 5 day 1 hr 40 min
+1,927 songs - 5 day 1 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -695,6 +695,7 @@
 | [Iya Lagi \(feat\. Hanin Dhiya\)](https://open.spotify.com/track/1MO8kEfrODh7soAlShoYbo) | [Stevan Pasaribu](https://open.spotify.com/artist/4sbcrENSiVe3Yn9ftToC4b), [Hanin Dhiya](https://open.spotify.com/artist/3Fw8q9sZ1t7diLxoQFS8hW) | [Acoustic Live Version](https://open.spotify.com/album/0vfJKaDujCZr7CZtSBQWj7) | 2:51 | 2025-06-19 | 2025-07-18 |
 | [IYAIYA](https://open.spotify.com/track/6blQTbv4YDf6CqbgVxkGnN) | [Whisnu Santika](https://open.spotify.com/artist/6gvsmDZKW5wRvjKCPnbHDh), [Dipha Barus](https://open.spotify.com/artist/0UtZ0DRiE8usRg9GyjCPCr), [Ramengvrl](https://open.spotify.com/artist/0AsbBukUWcA4lJT5ARtlgQ) | [IYAIYA](https://open.spotify.com/album/2v1Qor28TnZ4UrATo8aJpq) | 2:25 | 2025-08-28 | 2025-09-26 |
 | [Izinkan Hatimu Bicara](https://open.spotify.com/track/5ZxoU3xRM3bx55bb3VZTT8) | [Segara](https://open.spotify.com/artist/0WjyOvIkQBnivAPEMLRMIC) | [Izinkan Hatimu Bicara](https://open.spotify.com/album/1UhNjlBNxHOdUY9euNqyVj) | 4:29 | 2025-09-11 | 2025-10-10 |
+| [J.A.P](https://open.spotify.com/track/3BxRgORucPJNKgGJ01C50z) | [Harra.](https://open.spotify.com/artist/0bPHN5TpcAXxpuPjgNbh7O) | [J.A.P](https://open.spotify.com/album/7knBogdlrMBSoenc6F464d) | 3:10 | 2026-12-04 |  |
 | [Jadi Tuan Putri](https://open.spotify.com/track/0Gm4kBHqEQjRfZdxyQE34L) | [Asila Maisa](https://open.spotify.com/artist/0RdcUOv3TaCqZYuzOY8gRd) | [Jadi Tuan Putri](https://open.spotify.com/album/707IGnRDU5iD3sNGnz6DXU) | 4:03 | 2025-06-26 | 2025-08-01 |
 | [Jadi Udara](https://open.spotify.com/track/6yJhH3vYp2W5zuJjAtixsq) | [Dee Lestari](https://open.spotify.com/artist/1mCcTwpEABnSVB4D8rXfRN) | [\(Jangan\) Jatuh Cinta](https://open.spotify.com/album/1l1ET8aN8W78ajd5RJ9lpc) | 3:21 | 2026-06-11 | 2026-07-17 |
 | [Jadikan Aku Yang Kedua](https://open.spotify.com/track/3sDrAxYdVtrduFmTEu6K0n) | [Alessa](https://open.spotify.com/artist/6KPOKd7taNna1xLsfpalli) | [Jadikan Aku Yang Kedua](https://open.spotify.com/album/2QXZh0ONgicCZHSloy6t2M) | 4:04 | 2024-07-19 | 2024-09-06 |

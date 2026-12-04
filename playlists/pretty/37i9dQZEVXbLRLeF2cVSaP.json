@@ -1,12 +1,12 @@
 {
   "description": "Your weekly update of the most played tracks right now - Belarus.",
-  "num_followers": 15192,
+  "num_followers": 15196,
   "original_name": "Top Songs - Belarus",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
       "added_at": "2026-11-27 14:41:05",
@@ -236,17 +236,21 @@
       "added_at": "2026-11-27 14:41:05",
       "album": {
         "name": "\u0442\u044b \u0432 \u043c\u043e\u0438\u0445 \u043c\u044b\u0441\u043b\u044f\u0445 \u043d\u0430\u0432\u0441\u0435\u0433\u0434\u0430",
-        "url": "https://open.spotify.com/album/2gJd1unSqeqTVV6njc7wr5"
+        "url": "https://open.spotify.com/album/2SoeUHKa7AJYohBOyjkDha"
       },
       "artists": [
         {
           "name": "\u0443\u0440\u0430\u043b \u0433\u0430\u0439\u0441\u0438\u043d",
           "url": "https://open.spotify.com/artist/6CGetCSvhKrqmeKnsaI4Bm"
+        },
+        {
+          "name": "\u0441\u043d\u044f\u043b\u0446\u0435\u043f\u0438",
+          "url": "https://open.spotify.com/artist/2U8WjSfWrXusGaZXinLUtl"
         }
       ],
-      "duration_ms": 117712,
+      "duration_ms": 117708,
       "name": "\u0442\u044b \u0432 \u043c\u043e\u0438\u0445 \u043c\u044b\u0441\u043b\u044f\u0445 \u043d\u0430\u0432\u0441\u0435\u0433\u0434\u0430",
-      "url": "https://open.spotify.com/track/2U8v7jVPLiA3SgBdZ60wsH"
+      "url": "https://open.spotify.com/track/3wOM6MY3KmA5470mfYbH6K"
     },
     {
       "added_at": "2026-11-27 14:41:05",

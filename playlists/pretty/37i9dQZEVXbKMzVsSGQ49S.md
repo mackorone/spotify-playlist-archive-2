@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKMzVsSGQ49S.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Iceland.
 
-[Spotify](https://open.spotify.com/user/spotify) - 43,769 likes - 50 songs - 2 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 43,768 likes - 50 songs - 2 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKMzVsSGQ49S.md) - [plain]
 | 8 | [Snæfinnur snjókarl](https://open.spotify.com/track/0VIiCofkLOS1DRxkmlLT8J) | [Björgvin Halldórsson](https://open.spotify.com/artist/0bPOOMpOPbgBrsOrt1Sfvi) | [Bestu jólalög Björgvins](https://open.spotify.com/album/6v9O6NfLVSzGo8QvX1jXi4) | 2:05 |
 | 9 | [Þegar Þú Blikkar \(feat\. Björgvin Halldórsson\)](https://open.spotify.com/track/07d7gcSd3Jja0W7S1jDYKh) | [Herra Hnetusmjör](https://open.spotify.com/artist/6MBiPjSFsYijvVDtKDwVs4), [Björgvin Halldórsson](https://open.spotify.com/artist/0bPOOMpOPbgBrsOrt1Sfvi) | [Þegar Þú Blikkar \(feat\. Björgvin Halldórsson\)](https://open.spotify.com/album/2fd1rSY3AKpXIaKnob5uDh) | 3:17 |
 | 10 | [Snowman](https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq) | [Sia](https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN) | [Everyday Is Christmas \(Deluxe Edition\)](https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg) | 2:45 |
-| 11 | [It's Beginning to Look a Lot like Christmas](https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas \(Deluxe Special Edition\)](https://open.spotify.com/album/53fJVD9LpBKEMqdAF7PW5K) | 3:27 |
+| 11 | [It's Beginning to Look a Lot like Christmas](https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3) | [Christmas \(Deluxe 10th Anniversary Edition\)](https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt) | 3:27 |
 | 12 | [Þegar Vetur](https://open.spotify.com/track/2oBgo1udjEp72pDo4u5O3P) | [ICEGUYS](https://open.spotify.com/artist/0OCQtSY66ZM9xUUsuvjDXw) | [Þessi Týpísku Jól](https://open.spotify.com/album/6ParLmmTIwyPsVlDRITR39) | 2:36 |
 | 13 | [Það snjóar](https://open.spotify.com/track/6ysi2LwFuBCgdfQgUDxU63) | [Sigurður Guðmundsson](https://open.spotify.com/artist/0j0YjzQLf57Dc9tpehBDdU), [Memfismafían](https://open.spotify.com/artist/4WYUozUi0ap1WyOyIsOAJ7), [Guðmundur Pálsson](https://open.spotify.com/artist/3y84jBJAuK2tjUlrcoPOhW) | [Nú stendur mikið til](https://open.spotify.com/album/5fvBYDDFuMOfToaI1lqFnb) | 2:46 |
 | 14 | [Nei, nei ekki um jólin](https://open.spotify.com/track/0Opkn3i4fDWfs6PedK661t) | [Björgvin Halldórsson](https://open.spotify.com/artist/0bPOOMpOPbgBrsOrt1Sfvi), [HLH flokkurinn](https://open.spotify.com/artist/2YJAktxfmSVrAOnNr24EgP), [Sigga Beinteins](https://open.spotify.com/artist/7BbTAP29jeeO2PZsxm5kXP) | [Ég kem með jólin til þín](https://open.spotify.com/album/7q7HKsORUxIJiOtOPAvfAw) | 3:35 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKMzVsSGQ49S.md) - [plain]
 | 49 | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & the Lizard Wizard\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1), [King Gizzard & The Lizard Wizard](https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn) | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & the Lizard Wizard\) \[From GTAVI: Original Score\]](https://open.spotify.com/album/1V8Qu6CwkBfYucnCWxynq8) | 3:44 |
 | 50 | [Nóttin læðist inn](https://open.spotify.com/track/5TBNZCGMR1NJtJrrg606m0) | [Hafdís Huld](https://open.spotify.com/artist/1tNJibl39hvCIVSnGaiwx5) | [Vögguvísur](https://open.spotify.com/album/2YfZ5os3DmJV9HMNX1TO6l) | 3:02 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

@@ -1,13 +1,77 @@
 {
-  "description": "New jazz for open minds. Cover: Tyreek McDole",
-  "num_followers": 1050402,
+  "description": "New jazz for open minds. Cover: Robert Glasper",
+  "num_followers": 1050388,
   "original_name": "State of Jazz",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADX3JGgCd5Y7auxxJ/sJ45dzZpwM",
+  "snapshot_id": "AAAAALtZVgGfNB/b0BD/7/Nicod3XwM+",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:01:59",
+      "album": {
+        "name": "Overtown Lights (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/16lcH1dcOj1tb33WRXoRYW"
+      },
+      "artists": [
+        {
+          "name": "Stanley Clarke",
+          "url": "https://open.spotify.com/artist/1lGt9WgdYGpMnmwGkcCm05"
+        },
+        {
+          "name": "Yussef Dayes",
+          "url": "https://open.spotify.com/artist/2rspptKP0lPBdlJJAJHqht"
+        },
+        {
+          "name": "Robert Glasper",
+          "url": "https://open.spotify.com/artist/5cM1PvItlR21WUyBnsdMcn"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "duration_ms": 181493,
+      "name": "Overtown Lights (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/2Tnvf01c6SPKWaLxTsHcFa"
+    },
+    {
+      "added_at": "2026-12-04 05:01:59",
+      "album": {
+        "name": "If Ever You Would Leave Us (we play for Rollins)",
+        "url": "https://open.spotify.com/album/5PmMSDVFehJgsXszJBnwes"
+      },
+      "artists": [
+        {
+          "name": "Joshua Redman",
+          "url": "https://open.spotify.com/artist/3uaHfXYx9Fh4HjqMbrWn5S"
+        },
+        {
+          "name": "Christian McBride",
+          "url": "https://open.spotify.com/artist/5ACxPOI9gR3l0cyy2dvkHv"
+        }
+      ],
+      "duration_ms": 243320,
+      "name": "Doxy",
+      "url": "https://open.spotify.com/track/3xoIQRVsIH9Iwon7XEPayc"
+    },
+    {
+      "added_at": "2026-12-04 05:01:59",
+      "album": {
+        "name": "tide/turn",
+        "url": "https://open.spotify.com/album/3ApnXJcA96nweBeGq5xOfa"
+      },
+      "artists": [
+        {
+          "name": "Jasmine Myra",
+          "url": "https://open.spotify.com/artist/3OOAxdMJCLi7iAurDghYyK"
+        }
+      ],
+      "duration_ms": 360333,
+      "name": "tide/turn",
+      "url": "https://open.spotify.com/track/5jrMuimPWNwsedPROG21ld"
+    },
     {
       "added_at": "2026-11-06 05:00:59",
       "album": {
@@ -1369,22 +1433,6 @@
       "url": "https://open.spotify.com/track/2PZWcfquopNgSaOSQBRd2x"
     },
     {
-      "added_at": "2026-05-01 04:11:09",
-      "album": {
-        "name": "Dawn Patrol",
-        "url": "https://open.spotify.com/album/5BPZwwJTfD90jBlE9I8Wic"
-      },
-      "artists": [
-        {
-          "name": "Yazz Ahmed",
-          "url": "https://open.spotify.com/artist/1srvW9AP2k4GLhS3hlC3IN"
-        }
-      ],
-      "duration_ms": 420630,
-      "name": "Dawn Patrol",
-      "url": "https://open.spotify.com/track/0k0iArgkcuCIbug49dhrzR"
-    },
-    {
       "added_at": "2026-05-29 04:02:48",
       "album": {
         "name": "Paramount Quartet",
@@ -1883,26 +1931,6 @@
       "duration_ms": 279396,
       "name": "So You Want to Be A Woman",
       "url": "https://open.spotify.com/track/3N1wQ3ZV7dgNWQRIuNBtEE"
-    },
-    {
-      "added_at": "2026-04-24 04:01:10",
-      "album": {
-        "name": "Spook",
-        "url": "https://open.spotify.com/album/51O0cUmiOsgEuhopxBuMqb"
-      },
-      "artists": [
-        {
-          "name": "Rachel Kitchlew",
-          "url": "https://open.spotify.com/artist/5EkOHfxgVoxfKQu1b89W7C"
-        },
-        {
-          "name": "DOUGH",
-          "url": "https://open.spotify.com/artist/29l60CMZ72WWdWz75rQXby"
-        }
-      ],
-      "duration_ms": 250633,
-      "name": "Spook",
-      "url": "https://open.spotify.com/track/4XPC8S3jNd7m54H9tAgBwq"
     },
     {
       "added_at": "2026-05-08 04:26:21",

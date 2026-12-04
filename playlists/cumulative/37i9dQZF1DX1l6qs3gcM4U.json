@@ -914,7 +914,7 @@
       ],
       "date_added": "2025-02-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 150000,
       "name": "AROMA INSANO",
       "url": "https://open.spotify.com/track/4wqgi5TMPJrb5XiqlaNS6A"
@@ -2416,7 +2416,7 @@
       ],
       "date_added": "2021-12-10",
       "date_added_asterisk": false,
-      "date_removed": "2023-09-20",
+      "date_removed": null,
       "duration_ms": 183092,
       "name": "Chouchou",
       "url": "https://open.spotify.com/track/4FSz7bPu2Otha5yvFZk1UQ"
@@ -3962,7 +3962,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 193043,
       "name": "DODNABO",
       "url": "https://open.spotify.com/track/5VSk3DSCKkr7XZYY5qCcD5"
@@ -4076,7 +4076,7 @@
       ],
       "date_added": "2026-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 191489,
       "name": "Dorama",
       "url": "https://open.spotify.com/track/3w2cKQhYkSVk6a5p2vtSZY"
@@ -4754,7 +4754,7 @@
       ],
       "date_added": "2025-06-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 241475,
       "name": "Evo\u00e9",
       "url": "https://open.spotify.com/track/3wEPQktMJVlkhSs5nrqh0J"
@@ -4798,6 +4798,32 @@
       "duration_ms": 214500,
       "name": "Exagerar",
       "url": "https://open.spotify.com/track/6WZuamKbhEv7uJnSPWtzAv"
+    },
+    {
+      "album": {
+        "name": "Eyes of Love",
+        "url": "https://open.spotify.com/album/64gtrs8eA1XHFcfeBVlmfL"
+      },
+      "artists": [
+        {
+          "name": "Nice Life",
+          "url": "https://open.spotify.com/artist/3aItXxnatnsBD8y7r80GuZ"
+        },
+        {
+          "name": "Tony Z",
+          "url": "https://open.spotify.com/artist/1LQV4iAHmqsgD14kDSm3Pt"
+        },
+        {
+          "name": "Skuco",
+          "url": "https://open.spotify.com/artist/4nLc6AQhRPQKGWc615P1B6"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208635,
+      "name": "Eyes of Love",
+      "url": "https://open.spotify.com/track/0N5rU2oZkDgbSrX4j6PGCx"
     },
     {
       "album": {
@@ -5636,7 +5662,7 @@
       ],
       "date_added": "2024-05-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 167180,
       "name": "Hey Odja",
       "url": "https://open.spotify.com/track/1QhtXQu9c9HJsGUmuJf4yd"
@@ -5841,6 +5867,24 @@
     },
     {
       "album": {
+        "name": "IMAGINA",
+        "url": "https://open.spotify.com/album/41wXLT8pf6gXVJY5R2yzlA"
+      },
+      "artists": [
+        {
+          "name": "SUZANNA",
+          "url": "https://open.spotify.com/artist/4h3qWSBKYD9pUMA8AFKBlD"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164672,
+      "name": "IMAGINA",
+      "url": "https://open.spotify.com/track/2x3GtZU0yWreFxrqBDD43E"
+    },
+    {
+      "album": {
         "name": "INFINITO",
         "url": "https://open.spotify.com/album/3LHg9Q9UzF2Ak9CvIqLzj3"
       },
@@ -5950,7 +5994,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 319999,
       "name": "Isso \u00c9 Que Importa",
       "url": "https://open.spotify.com/track/4nbTOJaGw1PxousBL60QQM"
@@ -6066,7 +6110,7 @@
       ],
       "date_added": "2025-02-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-06",
+      "date_removed": null,
       "duration_ms": 195350,
       "name": "Jungle Fever",
       "url": "https://open.spotify.com/track/4GLJD3Rgy9Dmzy2Ies61Ca"
@@ -6676,7 +6720,7 @@
       ],
       "date_added": "2026-02-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 208468,
       "name": "Lebam",
       "url": "https://open.spotify.com/track/7523lVFOPO3JfiKX6u9ni7"
@@ -9706,7 +9750,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 193697,
       "name": "O Plano Dela",
       "url": "https://open.spotify.com/track/3PcRy6tTYur7uqryvuHYQ9"
@@ -9818,7 +9862,7 @@
       ],
       "date_added": "2025-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 166736,
       "name": "On\u00e7a",
       "url": "https://open.spotify.com/track/4m1dcL5CQJKgXmiEJZho4o"
@@ -9840,7 +9884,7 @@
       ],
       "date_added": "2025-03-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 195714,
       "name": "OQA?",
       "url": "https://open.spotify.com/track/5DgTqQRjIQMsXlmRV3i967"
@@ -10258,7 +10302,7 @@
       ],
       "date_added": "2026-07-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 154000,
       "name": "Pegou",
       "url": "https://open.spotify.com/track/3X44bKurIArYAgcXMiOk0V"
@@ -12994,7 +13038,7 @@
       ],
       "date_added": "2021-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 255690,
       "name": "Te Amo",
       "url": "https://open.spotify.com/track/1pcARA1iBjvjnHgrMeo9c9"
@@ -13339,6 +13383,24 @@
     },
     {
       "album": {
+        "name": "Teu Marido",
+        "url": "https://open.spotify.com/album/3AMoGRtkoF7L6Kvrf4l95J"
+      },
+      "artists": [
+        {
+          "name": "Gerilson Insrael",
+          "url": "https://open.spotify.com/artist/4VnA54lsQnc9ImvrEY34fO"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 343062,
+      "name": "Teu Marido",
+      "url": "https://open.spotify.com/track/3pCRcC39d4kzgQrngFyHri"
+    },
+    {
+      "album": {
         "name": "That's Love",
         "url": "https://open.spotify.com/album/4THhRnYWyTjnbCzzxYNAb3"
       },
@@ -13354,7 +13416,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 216058,
       "name": "That's Love",
       "url": "https://open.spotify.com/track/78suOSqzKzv7TDGUzqygyS"
@@ -13394,7 +13456,7 @@
       ],
       "date_added": "2025-06-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-06",
+      "date_removed": null,
       "duration_ms": 164636,
       "name": "The Best",
       "url": "https://open.spotify.com/track/0iSoRQn44pm6j5JOM1LKww"
@@ -14846,7 +14908,7 @@
       ],
       "date_added": "2025-06-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 244702,
       "name": "Ver\u00e3o",
       "url": "https://open.spotify.com/track/0emu6J77PCmzWNG6ScLtmA"

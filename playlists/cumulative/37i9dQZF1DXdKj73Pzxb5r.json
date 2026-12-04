@@ -1,8 +1,26 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Rilisan mutakhir dari para musisi arus pinggir tanah air. Cover: CHI",
+  "description": "Rilisan mutakhir dari para musisi arus pinggir tanah air. Cover: Havva",
   "name": "Skena Gres",
   "tracks": [
+    {
+      "album": {
+        "name": "ARE WE STILL IN LOVE",
+        "url": "https://open.spotify.com/album/53EXvJOyBFL6L0x0aYhirh"
+      },
+      "artists": [
+        {
+          "name": "Havva",
+          "url": "https://open.spotify.com/artist/7eawPAKLgohJE8qtLGP014"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204130,
+      "name": "#1 or Don\u2019t",
+      "url": "https://open.spotify.com/track/1FueuCNI0eWAyIWhiA4dBW"
+    },
     {
       "album": {
         "name": "DIFFERENT",

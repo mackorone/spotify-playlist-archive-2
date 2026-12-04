@@ -3473,6 +3473,36 @@
     },
     {
       "album": {
+        "name": "LA \u00daLTIMA PARADA",
+        "url": "https://open.spotify.com/album/0PYnrbWKLplX2dPjsCod1A"
+      },
+      "artists": [
+        {
+          "name": "DobleP",
+          "url": "https://open.spotify.com/artist/2eXWodjj5K1vVq2CSjl036"
+        },
+        {
+          "name": "Ventu",
+          "url": "https://open.spotify.com/artist/3yi6WvXQcDeVjqHRSMi9D6"
+        },
+        {
+          "name": "Matt Sebastian",
+          "url": "https://open.spotify.com/artist/47LeSViBakxCTkCjQ1NYdt"
+        },
+        {
+          "name": "VERNAZ",
+          "url": "https://open.spotify.com/artist/1CbPE1OSRQZheK22pe5T57"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 110918,
+      "name": "MAYONESA",
+      "url": "https://open.spotify.com/track/3WQUldTRSMLO5mIElhHzb8"
+    },
+    {
+      "album": {
         "name": "MDQ (REMIX OFICIAL)",
         "url": "https://open.spotify.com/album/40Lldn1SgXPKNXM2JeaQCV"
       },

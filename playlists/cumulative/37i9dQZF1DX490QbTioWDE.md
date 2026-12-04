@@ -4,7 +4,7 @@
 
 > Fuego y Pasión\. Pasión Cordobesa, pasión Argentina\. <br/>Foto: Luck Ra & DesaKTa2
 
-656 songs - 1 day 15 hr 27 min
+657 songs - 1 day 15 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -257,6 +257,7 @@
 | [Intro Homenaje al Cuarteto \- La Gaita de la Cenicienta \- En Vivo](https://open.spotify.com/track/1kG62Xjjq58dogEgqswXw6) | [Banda Mix](https://open.spotify.com/artist/6D5yvbvtW8ogLKkNWFsDDv) | [Homenaje al Cuarteto](https://open.spotify.com/album/29RuJlDcvFA5ED86ktO9wN) | 2:36 | 2023-06-21 | 2023-08-03 |
 | [Ji Ji Ji](https://open.spotify.com/track/2716BxBC12mBVOH9uNNsHR) | [THE PALMERS](https://open.spotify.com/artist/4ACQyAX2r9xt9k1y1t7jXN) | [Ji Ji Ji](https://open.spotify.com/album/2RXtIUWgZ3CynngFotIDUF) | 3:13 | 2023-06-09 | 2023-07-31 |
 | [JULIETA & ROMEO \(En Vivo\)](https://open.spotify.com/track/6e37baiPTAaS5J5UZexFzG) | [Ian Lucas](https://open.spotify.com/artist/4Y5ngKq3InS4UveL0Sp7Ik), [Q' Lokura](https://open.spotify.com/artist/7dlkBH23ERFXxuNoMHq94Y) | [JULIETA & ROMEO \(En Vivo\)](https://open.spotify.com/album/4j657q1CkL6b2KudaL5qS4) | 2:43 | 2025-04-11 | 2026-07-24 |
+| [Khe \(Arena Buenos Aires 2026\)](https://open.spotify.com/track/1I5WV0s8oNPxud2WFmkoaa) | [La K'onga](https://open.spotify.com/artist/3ghRXw2nUEH2THaL82hw8R), [Candu DomÍnguez](https://open.spotify.com/artist/5m9vITkrXG8sov2qittAfI) | [Khe \(Arena Buenos Aires 2026\)](https://open.spotify.com/album/4rLz9rZ1JKfY7lqolkPSnn) | 2:59 | 2026-12-04 |  |
 | [La Bachata \- En Vivo](https://open.spotify.com/track/2BTlIPUB2qpfkR8UIulnaa) | [Dale Q' Va](https://open.spotify.com/artist/6jlVAg80czVPRFnLp05N0V) | [La Bachata \(En Vivo\)](https://open.spotify.com/album/2QJIJQriH01UyYkD21Fuds) | 2:14 | 2022-09-05 | 2023-11-04 |
 | [La Balada](https://open.spotify.com/track/3GtohcmJ8rbaHNfk8yPQAL) | [Monada](https://open.spotify.com/artist/5ts3iw277wUG2DUKnqktAD) | [La Balada](https://open.spotify.com/album/23kJnWPFErpRCcwelMb7nu) | 3:29 | 2022-04-11 | 2022-04-23 |
 | [La Bella y la Bestia](https://open.spotify.com/track/71BayRBmRYO3UPK2PxoMvy) | [La Fiesta](https://open.spotify.com/artist/5WJWxdQGsrF1G1iX0ixLfb), [La K'onga](https://open.spotify.com/artist/3ghRXw2nUEH2THaL82hw8R) | [La Bella y la Bestia](https://open.spotify.com/album/6yatQdjakC2F3cQm6359CG) | 3:20 | 2022-01-07 | 2025-03-22 |
@@ -619,7 +620,7 @@
 | [Una Foto](https://open.spotify.com/track/0OJS0FnYU9rjzZ1Y5H76PK) | [DesaKTa2](https://open.spotify.com/artist/3UdkBrbQWdMoMPI4XATTC0) | [Una Foto](https://open.spotify.com/album/0xnnOveVwG3zP8NyojTvsS) | 2:23 | 2024-03-22 | 2025-05-12 |
 | [Una Noche](https://open.spotify.com/track/2DV0uRNE0tJPekHH2MK63C) | [La K'onga](https://open.spotify.com/artist/3ghRXw2nUEH2THaL82hw8R), [DesaKTa2](https://open.spotify.com/artist/3UdkBrbQWdMoMPI4XATTC0) | [Una Noche](https://open.spotify.com/album/5TGdD0LC9hnbWvEbazhcAs) | 2:38 | 2025-03-21 |  |
 | [Una Noche Más \- En Vivo](https://open.spotify.com/track/0K98X0Ukp19z5GkyhzLYJd) | [Tru La La](https://open.spotify.com/artist/1EsaxlwSz9CLqVRjZYnP3H) | [Una Noche Más \(En Vivo\)](https://open.spotify.com/album/44kDzJqQOXc93EnplmXmv7) | 3:11 | 2022-08-05 | 2022-08-13 |
-| [Universo Paralelo](https://open.spotify.com/track/6LBpjWMfy1NUfyxAJbcMRs) | [La K'onga](https://open.spotify.com/artist/3ghRXw2nUEH2THaL82hw8R), [Nahuel Pennisi](https://open.spotify.com/artist/4IjHltwoSKbUeZLPeULyDe) | [Universo Paralelo](https://open.spotify.com/album/5gHGEuYNsRd8xSVW1Si2E2) | 3:37 | 2022-01-10 |  |
+| [Universo Paralelo](https://open.spotify.com/track/6LBpjWMfy1NUfyxAJbcMRs) | [La K'onga](https://open.spotify.com/artist/3ghRXw2nUEH2THaL82hw8R), [Nahuel Pennisi](https://open.spotify.com/artist/4IjHltwoSKbUeZLPeULyDe) | [Universo Paralelo](https://open.spotify.com/album/5gHGEuYNsRd8xSVW1Si2E2) | 3:37 | 2022-01-10 | 2026-12-04 |
 | [Uno los Dos Cuarteto Sessions \#1](https://open.spotify.com/track/3GJtk3noiskSGHCc9EcxAm) | [Q' Lokura](https://open.spotify.com/artist/7dlkBH23ERFXxuNoMHq94Y) | [Uno los Dos Cuarteto Sessions \#1](https://open.spotify.com/album/3pByc8VZkttOs8mq3Lw2Kd) | 3:55 | 2023-06-09 | 2023-08-19 |
 | [Usted Se Me Llevo la Vida](https://open.spotify.com/track/3ajlYGiNWnpEEybhpylwrz) | [Banda Registrada](https://open.spotify.com/artist/5b8ySdgbXw0H8TPKUse1QA) | [Ni Lo Pienses](https://open.spotify.com/album/2sgpaLhrBRMD7k404Hcz3Y) | 4:14 | 2021-12-24 |  |
 | [Usted Se Me Llevó La Vida \- En Vivo](https://open.spotify.com/track/1rCsThCbAoSOYd6RRz0KX7) | [Simon Aguirre](https://open.spotify.com/artist/3tkCQ0W9ITi32E2ddBdU0M) | [Usted Se Me Llevó La Vida \(En Vivo\)](https://open.spotify.com/album/5DqrX6BdgseTH9WlaAhp2p) | 3:10 | 2026-10-09 |  |

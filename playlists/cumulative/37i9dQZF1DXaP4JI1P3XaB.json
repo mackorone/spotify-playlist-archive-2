@@ -81,6 +81,28 @@
     },
     {
       "album": {
+        "name": "a flow of new light",
+        "url": "https://open.spotify.com/album/5Hmh3RxuyEY8TUTT4OkBTD"
+      },
+      "artists": [
+        {
+          "name": "Zeb Samuels",
+          "url": "https://open.spotify.com/artist/4tNpitVfhjvN9Jov2ruIjS"
+        },
+        {
+          "name": "Byron Wallen",
+          "url": "https://open.spotify.com/artist/2EwuERRHLRNhsvh3ka1Rp4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182423,
+      "name": "a flow of new light",
+      "url": "https://open.spotify.com/track/6qvqrkRXqV6rDlvUDuSDdp"
+    },
+    {
+      "album": {
         "name": "Of The Earth",
         "url": "https://open.spotify.com/album/1WLCmU6lTy0OqC1ALX4wfJ"
       },
@@ -1336,7 +1358,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 318026,
       "name": "Mirage No.5",
       "url": "https://open.spotify.com/track/6yNoraLnrCJbUMZVVSZncT"
@@ -1675,6 +1697,42 @@
     },
     {
       "album": {
+        "name": "Possible Utopias For Jazz Quintet",
+        "url": "https://open.spotify.com/album/64xmBm0wnL4rrdIgZs85ad"
+      },
+      "artists": [
+        {
+          "name": "Laurence Pike",
+          "url": "https://open.spotify.com/artist/0NGvgky9AxEoD5TQ0QKrAx"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 366240,
+      "name": "Possible Utopias",
+      "url": "https://open.spotify.com/track/4B8jHF4b3H5AhpmYQFl9lH"
+    },
+    {
+      "album": {
+        "name": "Dolmen",
+        "url": "https://open.spotify.com/album/3BMJ9pZCS5GHVL6RP5Pjgn"
+      },
+      "artists": [
+        {
+          "name": "Natalia Spiner",
+          "url": "https://open.spotify.com/artist/1sZOtmJhnHfBgjvkuW7sK6"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 365962,
+      "name": "Primera altura",
+      "url": "https://open.spotify.com/track/3LYCejhSQtIBUAihmE5hSo"
+    },
+    {
+      "album": {
         "name": "Mode for Titan",
         "url": "https://open.spotify.com/album/0z3CNJzO983wSHplpAzhqU"
       },
@@ -1916,7 +1974,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 159322,
       "name": "SUONOVAC",
       "url": "https://open.spotify.com/track/6cYnmmipTMEuN3EJZ7pdd8"
@@ -2342,7 +2400,7 @@
       ],
       "date_added": "2026-04-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 419541,
       "name": "Worn with Iris",
       "url": "https://open.spotify.com/track/2xwA64MRKicypevxUNzWT3"

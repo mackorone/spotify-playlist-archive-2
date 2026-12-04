@@ -2,9 +2,9 @@
 
 ### [Naija Worship](https://open.spotify.com/playlist/37i9dQZF1DX1PgTwYgvl4t)
 
-> Get served with the best Nigerian worship songs\. Cover: Minister GUC
+> Get served with the best Nigerian worship songs\. Cover: Kaestrings
 
-488 songs - 2 day 14 hr 11 min
+489 songs - 2 day 14 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -141,6 +141,7 @@
 | [Favour](https://open.spotify.com/track/0mxvkw5NNGXugvh5qVORjx) | [Lawrence Oyor](https://open.spotify.com/artist/5VjrwmzHaE5YI54qdzIoiI) | [Favour](https://open.spotify.com/album/6MRFqruKFqEQlSl6P4Ge1k) | 5:57 | 2025-02-28 |  |
 | [Fear Of God \- Live](https://open.spotify.com/track/4QtxQDR3S5AyJ4iXMwateA) | [kaestrings](https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC) | [Rahama \(Live\)](https://open.spotify.com/album/4kQttyy3r4QbpxPwL3ImZl) | 9:55 | 2026-06-12 | 2026-07-17 |
 | [Fire on my Altar](https://open.spotify.com/track/3weOyLmKQGAEwEyhMYUxsz) | [Mr M & Revelation](https://open.spotify.com/artist/7Cj72Nr0p08Jibt7ADcEDa) | [Fire on my Altar](https://open.spotify.com/album/2sNGMK8jCbywP4dUAZpBbU) | 10:39 | 2024-05-09 | 2026-04-24 |
+| [Forever Yours \- Live](https://open.spotify.com/track/1cpsi2Mo8O1zeQYsz6QY9k) | [kaestrings](https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC), [Rhema Onuoha](https://open.spotify.com/artist/5nsPtwNBlugfTFBzgSzgVX) | [Forever Yours \(Live\)](https://open.spotify.com/album/09VmDNg5jwxYkPr8FXLJA9) | 15:07 | 2026-12-04 |  |
 | [Fragrance \(feat\. GGTQ All Stars\)](https://open.spotify.com/track/3BbGiJH0O5U1E9hJaFJuPO) | [Esther Oji](https://open.spotify.com/artist/5Hd4U5JFovPR2yNcXa3Pm4), [GGTQ All Stars](https://open.spotify.com/artist/2lvxliTzqHNjv7hOulrHCS) | [Fragrance \(feat\. GGTQ All Stars\)](https://open.spotify.com/album/4taa6a2TeF7uSOS6280L0p) | 4:27 | 2024-05-09 |  |
 | [From The Rising](https://open.spotify.com/track/5ds4VdSTfXXXFifcCGWYZe) | [Mercy Chinwo](https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp) | [Overwhelming Victory](https://open.spotify.com/album/1RPUyIlbmnswrtnUidC7jV) | 4:15 | 2026-04-01 | 2026-04-07 |
 | [Ga Ni Na Zo](https://open.spotify.com/track/1vrDrmqACxRts4ePlfrZqy) | [Jakes Hinjari](https://open.spotify.com/artist/0vHke5zDphp49XceKxztGu), [Worshippers' Circle](https://open.spotify.com/artist/0ifftjfVRe5U2xnyKXVUpd) | [Unstoppable Love](https://open.spotify.com/album/6yzrcAgdL8ffO1qvUYVnvg) | 5:40 | 2025-02-14 | 2025-03-28 |

@@ -4,7 +4,7 @@
 
 > Playlist
 
-670 songs - 1 day 15 hr 39 min
+671 songs - 1 day 15 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -446,6 +446,7 @@
 | [Party Punisher](https://open.spotify.com/track/44iPoPJSrtD50F81vUWUk0) | [Cool Sounds](https://open.spotify.com/artist/0soSU9eC31tES3VthvCLtU) | [Party Punisher](https://open.spotify.com/album/3UfySeTIspsj2DFSZsKWx3) | 3:23 | 2025-04-25 |  |
 | [Passion Flower](https://open.spotify.com/track/2u4qyAl8Mhvz023yU4XEKG) | [Pasiflorez](https://open.spotify.com/artist/1AoUutm6HXbWfMIvdF9QIm) | [Passion Flower](https://open.spotify.com/album/7zOE5ULHKnMUP3DaPaSd16) | 3:25 | 2023-10-25 |  |
 | [Past Life](https://open.spotify.com/track/4cRffBYU4iYJ7DCSGiDZK3) | [Coral Pink](https://open.spotify.com/artist/4tBONWiDXvYt42kbXueDdY) | [Past Life](https://open.spotify.com/album/42uK9yhMRHcoYvktX43p5y) | 3:56 | 2023-10-25 |  |
+| [Past Made Summer](https://open.spotify.com/track/62LTpexhGVNQptWlfrp7Sv) | [BROTHER SUN SISTER MOON](https://open.spotify.com/artist/4jYamjqQ1wmOLS41qNiZ0i) | [Past Made Summer](https://open.spotify.com/album/2DqJRSoBRXrzC1rlY5vzfy) | 3:13 | 2026-12-04 |  |
 | [Pawns](https://open.spotify.com/track/4gjt4fvbif0RIu3ifEbXbe) | [John Moods](https://open.spotify.com/artist/49H7TP0j57PzefFWfHZGJb) | [The Essential John Moods](https://open.spotify.com/album/6yluHZ4EXwXBrjecaBcgwP) | 2:47 | 2023-10-25 |  |
 | [Peach Ice](https://open.spotify.com/track/1ci8uhGSCWrVvUO9UzXZNn) | [RALPH TV](https://open.spotify.com/artist/4ClXiGv8w47iekyGEmtAyy), [Nice Guys](https://open.spotify.com/artist/3FPxmqqMdZu3QiIhfyZhyN) | [Cabin Fever Dreams](https://open.spotify.com/album/7yc9we9YwgeuOBlyclDxMn) | 3:51 | 2023-10-25 |  |
 | [People I've Known](https://open.spotify.com/track/5rDSb3XbfXrBbNouCSRuxX) | [Coral Pink](https://open.spotify.com/artist/4tBONWiDXvYt42kbXueDdY) | [People I've Known](https://open.spotify.com/album/12Z6TM3Z2b2RnnzFjATsrH) | 3:23 | 2023-10-25 |  |

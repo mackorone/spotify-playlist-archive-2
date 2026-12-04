@@ -459,6 +459,24 @@
     },
     {
       "album": {
+        "name": "Bar\u00fa",
+        "url": "https://open.spotify.com/album/1YkJi2xJmuBVJ7rzlcyhC0"
+      },
+      "artists": [
+        {
+          "name": "Lil Silvio",
+          "url": "https://open.spotify.com/artist/0iEsMMMvNaDBX3l61sRkok"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166956,
+      "name": "Bar\u00fa",
+      "url": "https://open.spotify.com/track/0tFYP5TZGWElsxiSLHDKg4"
+    },
+    {
+      "album": {
         "name": "BCN",
         "url": "https://open.spotify.com/album/0Ao8K0FieTNrsTJO3Npdpl"
       },
@@ -1337,6 +1355,28 @@
     },
     {
       "album": {
+        "name": "AURA",
+        "url": "https://open.spotify.com/album/0xDAR4nDF29Q7Wohr9Uzw3"
+      },
+      "artists": [
+        {
+          "name": "Hector Nazza",
+          "url": "https://open.spotify.com/artist/1WGxt0iUo8qfQlzwIAlxQB"
+        },
+        {
+          "name": "Maisak",
+          "url": "https://open.spotify.com/artist/6B1hSmaLdOvChinK2Z7gfi"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204782,
+      "name": "Dile Que Tu",
+      "url": "https://open.spotify.com/track/5CTwsWjCWvkwKDo4AJp1Xk"
+    },
+    {
+      "album": {
         "name": "El AchanTAdo",
         "url": "https://open.spotify.com/album/1T8WIYEepKDl4j27kdZIox"
       },
@@ -1850,7 +1890,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 166736,
       "name": "I Like",
       "url": "https://open.spotify.com/track/52SfHOhe7ipBcNryfocmye"

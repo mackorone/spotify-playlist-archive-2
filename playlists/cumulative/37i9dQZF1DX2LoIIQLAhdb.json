@@ -15159,24 +15159,6 @@
     },
     {
       "album": {
-        "name": "De retour \u00e0 Konoha",
-        "url": "https://open.spotify.com/album/06EMw6WnmOqIuiFufY7eYg"
-      },
-      "artists": [
-        {
-          "name": "SenSey'",
-          "url": "https://open.spotify.com/artist/23u2dvae3e0f3caJSqdlN5"
-        }
-      ],
-      "date_added": "2026-12-03",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 12",
-      "url": "https://open.spotify.com/track/269DbrTGcrViFXKbNw7per"
-    },
-    {
-      "album": {
         "name": "Pi\u00e8ce Ma\u00eetresse",
         "url": "https://open.spotify.com/album/3ZAiBEiCKVYwdeiWHEYIU3"
       },
@@ -15192,6 +15174,24 @@
       "duration_ms": 176423,
       "name": "Trahison",
       "url": "https://open.spotify.com/track/4KlcmzQslGv5RDpGLEykG9"
+    },
+    {
+      "album": {
+        "name": "De retour \u00e0 Konoha",
+        "url": "https://open.spotify.com/album/06EMw6WnmOqIuiFufY7eYg"
+      },
+      "artists": [
+        {
+          "name": "SenSey'",
+          "url": "https://open.spotify.com/artist/23u2dvae3e0f3caJSqdlN5"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183838,
+      "name": "TRAHISON",
+      "url": "https://open.spotify.com/track/269DbrTGcrViFXKbNw7per"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "All <a href=\"spotify:genre:0JQ5DAqbMKFCuT8GwyTHgN\">wobble</a> \ud83d\udca5  featuring LEVEL UP",
+  "description": "All <a href=\"spotify:genre:0JQ5DAqbMKFCuT8GwyTHgN\">wobble</a> \ud83d\udca5  featuring Subtronics",
   "name": "Dubstep Don",
   "tracks": [
     {
@@ -3602,7 +3602,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 199183,
       "name": "BLOODBATH (FEAT. SULLIVAN KING)",
       "url": "https://open.spotify.com/track/5IcLJYnvNOckI8tWD2befT"
@@ -5263,6 +5263,24 @@
     },
     {
       "album": {
+        "name": "CANT STOP",
+        "url": "https://open.spotify.com/album/4ZdhvtAacV0JLdjnFOYiHs"
+      },
+      "artists": [
+        {
+          "name": "Asper",
+          "url": "https://open.spotify.com/artist/2AzND8PuroJtDBQ3S2OiJI"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122482,
+      "name": "CANT STOP",
+      "url": "https://open.spotify.com/track/2KqUBMpzB2njELfGZgPApK"
+    },
+    {
+      "album": {
         "name": "Capoz Web",
         "url": "https://open.spotify.com/album/0Iz73MwTurBTebzLb9Fppu"
       },
@@ -6586,6 +6604,24 @@
       "duration_ms": 159646,
       "name": "Containment",
       "url": "https://open.spotify.com/track/6yDvf1280m7lwAlDBhcclQ"
+    },
+    {
+      "album": {
+        "name": "CONTROL",
+        "url": "https://open.spotify.com/album/56VAzJSrgp7bxZETe8HKwh"
+      },
+      "artists": [
+        {
+          "name": "Black Tiger Sex Machine",
+          "url": "https://open.spotify.com/artist/0o9qzOHuHkGZ3xMFKpMFkC"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153934,
+      "name": "CONTROL",
+      "url": "https://open.spotify.com/track/3eREyvAYPg9CnyRLVaHBYg"
     },
     {
       "album": {
@@ -7944,7 +7980,7 @@
       ],
       "date_added": "2024-05-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 178285,
       "name": "Delusional",
       "url": "https://open.spotify.com/track/4f2a45202MGqyp7ZkC1Qu8"
@@ -8420,7 +8456,7 @@
       ],
       "date_added": "2025-09-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 218482,
       "name": "Dingus",
       "url": "https://open.spotify.com/track/4xWXrhg0Vwc29lbeyHZsYt"
@@ -9984,7 +10020,7 @@
       ],
       "date_added": "2024-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 175448,
       "name": "Echo",
       "url": "https://open.spotify.com/track/5MTVFDootgaqUVyUourtIf"
@@ -10728,7 +10764,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 193655,
       "name": "Exquisite",
       "url": "https://open.spotify.com/track/4Hoy9BwOI9p6YabnYBss0R"
@@ -11328,6 +11364,28 @@
       "duration_ms": 181846,
       "name": "FEEL THIS",
       "url": "https://open.spotify.com/track/3YKVO9jYj0hcadXjcUrb0Y"
+    },
+    {
+      "album": {
+        "name": "FELLOWSHIP",
+        "url": "https://open.spotify.com/album/6kwveV2koxtfIbbtz9uq93"
+      },
+      "artists": [
+        {
+          "name": "MAD DUBZ",
+          "url": "https://open.spotify.com/artist/4TQ72C7aaARXGuHB7qBPk7"
+        },
+        {
+          "name": "Automhate",
+          "url": "https://open.spotify.com/artist/6bWRCpJ69GQnmrL7gE4WHf"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264827,
+      "name": "FELLOWSHIP",
+      "url": "https://open.spotify.com/track/3dutp07hD0Mv6j1Dnyo0IX"
     },
     {
       "album": {
@@ -20038,7 +20096,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 192000,
       "name": "Move Your Body",
       "url": "https://open.spotify.com/track/0MMiSyWQmucI2fVAof9Tgg"
@@ -22461,6 +22519,28 @@
     },
     {
       "album": {
+        "name": "Overdose",
+        "url": "https://open.spotify.com/album/3dIvFyGyMUSfbshxBLDZpL"
+      },
+      "artists": [
+        {
+          "name": "Cyclops",
+          "url": "https://open.spotify.com/artist/1vOTVnnyLvVTeuwrZLghCN"
+        },
+        {
+          "name": "Gabriel Eli",
+          "url": "https://open.spotify.com/artist/6Ro6AlBLndB1ttsLAOZP6h"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199862,
+      "name": "Overdose",
+      "url": "https://open.spotify.com/track/5HMeIf8vdAJrEu8DHTZzlI"
+    },
+    {
+      "album": {
         "name": "OVERDRIVE",
         "url": "https://open.spotify.com/album/1ZHtmHzf0tkecVFCYC2hBQ"
       },
@@ -24323,6 +24403,24 @@
     },
     {
       "album": {
+        "name": "RAT CITY",
+        "url": "https://open.spotify.com/album/13SxB3hsfUi93KNBrm5edm"
+      },
+      "artists": [
+        {
+          "name": "Dack Janiels",
+          "url": "https://open.spotify.com/artist/4F8JGeO6bJO7Z309mxHlP0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195428,
+      "name": "RAT CITY",
+      "url": "https://open.spotify.com/track/1baoTa02dGrQE33DdlBlNz"
+    },
+    {
+      "album": {
         "name": "RATS",
         "url": "https://open.spotify.com/album/05ICsCw7Q4bjHsxhekDb3V"
       },
@@ -24490,7 +24588,7 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 158082,
       "name": "Real Shit",
       "url": "https://open.spotify.com/track/6mdTEdRhJAvzBcGPsVdLfe"
@@ -25520,7 +25618,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 174400,
       "name": "Risk It All",
       "url": "https://open.spotify.com/track/5fGMOroOKHxMQNpTBmvlp1"
@@ -26348,6 +26446,28 @@
       "duration_ms": 185142,
       "name": "Scary Monsters & Nice Sprites (PhaseOne Remake)",
       "url": "https://open.spotify.com/track/7e2zNm90ULXbzAm1NXfbac"
+    },
+    {
+      "album": {
+        "name": "SCHEME",
+        "url": "https://open.spotify.com/album/6ACAipX9DwCmXLJa0mS34L"
+      },
+      "artists": [
+        {
+          "name": "IVORY",
+          "url": "https://open.spotify.com/artist/4820AP0lvBGJjSK0PXgZgo"
+        },
+        {
+          "name": "VRG",
+          "url": "https://open.spotify.com/artist/56hXYTbEGYdTwI2zjMMcVh"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186000,
+      "name": "SCHEME",
+      "url": "https://open.spotify.com/track/0j37GeBcaPihGTdjilwURJ"
     },
     {
       "album": {
@@ -28506,6 +28626,24 @@
       "duration_ms": 211862,
       "name": "Special Guest",
       "url": "https://open.spotify.com/track/36ULZ4UnKmYje4E74xNd9p"
+    },
+    {
+      "album": {
+        "name": "Spectacula",
+        "url": "https://open.spotify.com/album/0wRzTzb285YaRUCf2EIQ3X"
+      },
+      "artists": [
+        {
+          "name": "Boogie T",
+          "url": "https://open.spotify.com/artist/4zlw0jXUzd4dRcqI3Y1OiY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171428,
+      "name": "Spectacula",
+      "url": "https://open.spotify.com/track/7oBMCYgPuKjCG9oYLNVyf2"
     },
     {
       "album": {
@@ -30790,7 +30928,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 173793,
       "name": "THE GIRLS ARE MAKING RIDDIM - TYNAN Remix",
       "url": "https://open.spotify.com/track/2hXcwuogVeLo4LOoGe1627"
@@ -32939,6 +33077,24 @@
     },
     {
       "album": {
+        "name": "Unnatural",
+        "url": "https://open.spotify.com/album/2csHNpiy5Wdd2PUplNca2j"
+      },
+      "artists": [
+        {
+          "name": "Modal Nodes",
+          "url": "https://open.spotify.com/artist/7IiQzwRO9HsEcSzTDT6OSS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196285,
+      "name": "Unnatural",
+      "url": "https://open.spotify.com/track/3OY4Szte074fXqNMmffM94"
+    },
+    {
+      "album": {
         "name": "UNORTHODOX",
         "url": "https://open.spotify.com/album/1Ha5fSIKEBsfjXgF4dWiMU"
       },
@@ -34290,6 +34446,28 @@
       "duration_ms": 188689,
       "name": "Whoa Fire!",
       "url": "https://open.spotify.com/track/1m3PihD00HUc3eNeabNCEg"
+    },
+    {
+      "album": {
+        "name": "Trail Mix EP",
+        "url": "https://open.spotify.com/album/1uUmSMYIoI30uFIuVl5ky2"
+      },
+      "artists": [
+        {
+          "name": "Subtronics",
+          "url": "https://open.spotify.com/artist/3NJ94iuAmmMjbszODYT6pO"
+        },
+        {
+          "name": "HOL!",
+          "url": "https://open.spotify.com/artist/75YeSAKC6xPhgkjnltCmGB"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154285,
+      "name": "Whoopsie!",
+      "url": "https://open.spotify.com/track/24iIYvZu3j2ww66ox9edUt"
     },
     {
       "album": {

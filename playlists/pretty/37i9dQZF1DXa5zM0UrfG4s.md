@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa5zM0UrfG4s.md) - [plain]
 
 > rølp og sånt
 
-[Spotify](https://open.spotify.com/user/spotify) - 118,446 likes - 70 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 118,439 likes - 70 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa5zM0UrfG4s.md) - [plain]
 | 69 | [Kjør mæ te døra](https://open.spotify.com/track/2RT24c9As9ldoRawlx4Gjn) | [MinTrio](https://open.spotify.com/artist/59tKOkhJrclGzrKPygAHiV) | [Kjør mæ te døra](https://open.spotify.com/album/4INxxTAgU923HvFc4Go2rJ) | 3:25 |
 | 70 | [Når solå går ned](https://open.spotify.com/track/4AqDTmKxJMMAOsNhhKVI5V) | [Stavangerkameratene](https://open.spotify.com/artist/4tJ6n38cpgqKuzjSX24BJA) | [Når solå går ned](https://open.spotify.com/album/6Fnzvn4reiS3UJVrYOaqQo) | 3:19 |
 
-Snapshot ID: `AAAAABRnlYkZTmsYMIDaj0oJvTwB3N1K`
+Snapshot ID: `AAAAAN22MGqMH4rAXw0TRJ2l3iXyndBQ`

@@ -4,7 +4,7 @@
 
 > गाँव\-घर की शादियों का असली संगीत 'भोजपुरी विवाह गीत'.
 
-93 songs - 7 hr 1 min
+94 songs - 7 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -36,10 +36,11 @@
 | [Far Gaile Nembua](https://open.spotify.com/track/5dS1QpIQNwYBb1UQEGwuND) | [Srishty Shandilya](https://open.spotify.com/artist/4Q5lbT1axsaPWwkbq36iIe) | [Far Gaile Nembua](https://open.spotify.com/album/5GlJ4gu9CXPm0Z7MQ4qPDU) | 2:35 | 2025-09-15 | 2026-03-07 |
 | [FULAURI BINA CHATNI](https://open.spotify.com/track/6o6I0y3nCi6suPvXCBQeUq) | [Adarsh Aadee](https://open.spotify.com/artist/0vZTfW7WeDGzgeim5bDJKt), [Shagun Srivastava](https://open.spotify.com/artist/6lndd8QIQWss9ro5cE1wb7) | [FULAURI BINA CHATNI](https://open.spotify.com/album/59eVrJFq82tVu7YQpMPUOH) | 2:56 | 2025-09-15 | 2026-03-07 |
 | [Gauwan Ke Batiya](https://open.spotify.com/track/7EbkL9Dk8zETlSOW6eFVrA) | [Anupam Mukherjee](https://open.spotify.com/artist/7DbP9FIaNPK3TFYaG2HrLX) | [Gauwan Ke Batiya](https://open.spotify.com/album/7HaPljcOyqsVcvRD24JbmF) | 5:50 | 2025-09-15 | 2025-11-28 |
+| [Gawanawa Na Jaib Re](https://open.spotify.com/track/0Tk7DgHNpS89cqhmHw2KnR) | [Shilpi Raj](https://open.spotify.com/artist/12HVwm3qt6gOkKhDoj00m4) | [Gawanawa Na Jaib Re](https://open.spotify.com/album/2MhcXaXbWE9kpumWeQx8xg) | 3:19 | 2026-12-04 |  |
 | [Hardi Chumawan Hota Ho \- From "Shubh Vivah"](https://open.spotify.com/track/4JL0IuQxU2QigBnLXKCjD8) | [Indu Sonali](https://open.spotify.com/artist/0PTzUYVfb8g1RhML4H0sho), [Pyare Lal Yadav](https://open.spotify.com/artist/0CbLemfR93bOkJbl4hRj19), [Om Jha](https://open.spotify.com/artist/2jsc0wG26OwmCKHEhHxLfi) | [Hardi Chumawan Hota Ho \(From "Shubh Vivah"\)](https://open.spotify.com/album/1frKKhRfy3mA3OpyrFYryC) | 4:02 | 2026-03-06 |  |
 | [HARDI Haradiya](https://open.spotify.com/track/7Ealn3Ao3veKdMEbB3AaCM) | [KUMARI SONAL](https://open.spotify.com/artist/06TPwrMe1ZOjyYBeuPD3o1) | [HARDI Haradiya](https://open.spotify.com/album/4ZMPY4CB0mgO2ustutbx2n) | 2:48 | 2025-09-15 |  |
 | [Hardi Hardiya \(Haldi\)](https://open.spotify.com/track/67pYYX5V8SpyaaGRjSRY6u) | [Sharda Sinha](https://open.spotify.com/artist/0us5gjkn3JwkrYuvCK6gJ2) | [Shubh Vivah](https://open.spotify.com/album/06jcgv8eOu0PzIwJhUOJJe) | 6:07 | 2026-03-06 |  |
-| [Hare\-Hare Hare Dada](https://open.spotify.com/track/1atl5wZPYRVqYotOzmiWiL) | [Devi](https://open.spotify.com/artist/5w9vr3Fiv8Up0KCOz6fgAk) | [Mangal Geet](https://open.spotify.com/album/5LRXr1pKz4moRJ8bH6afmh) | 6:44 | 2026-03-06 |  |
+| [Hare\-Hare Hare Dada](https://open.spotify.com/track/1atl5wZPYRVqYotOzmiWiL) | [Devi](https://open.spotify.com/artist/5w9vr3Fiv8Up0KCOz6fgAk) | [Mangal Geet](https://open.spotify.com/album/5LRXr1pKz4moRJ8bH6afmh) | 6:44 | 2026-03-06 | 2026-12-04 |
 | [Hathi Lebe Ghoda Lebe](https://open.spotify.com/track/4yHlWqQQtYrCoWmiE793Gm) | [Priya Mallick](https://open.spotify.com/artist/7sRTObHviBKE6HTIHV9nUw) | [Hathi Lebe Ghoda Lebe](https://open.spotify.com/album/1xBRVmGAlYRFJbgd1vbqb3) | 3:36 | 2025-09-15 | 2025-10-28 |
 | [Holi Khele Raghuveera](https://open.spotify.com/track/6lgbG3DfmZvJ7r1iJYbrN8) | [Surabhi Kashyap](https://open.spotify.com/artist/225iy0vV4QNRhPFVhiMCDm), [Soni Choudhary Jha](https://open.spotify.com/artist/2j2fBasWl9E4SRsvAWbT8d), [Sugam Singh](https://open.spotify.com/artist/1OBZ7mHS6j53GMTt0nFA57) | [Holi Khele Raghuveera](https://open.spotify.com/album/4qtI6ApG6I8gOHHr3FLLOG) | 3:40 | 2025-09-15 | 2026-03-07 |
 | [Janghiya Baithawal Ae Papa](https://open.spotify.com/track/3rItI3pw4qd21dUfpQgoDI) | [Kalpana Patowary](https://open.spotify.com/artist/1RMmK2dEtVEbhSV7qvSXJ1) | [Ailein Dulha Raja](https://open.spotify.com/album/6OKyFlMxEdBcoEJozVgbiI) | 4:13 | 2026-03-06 |  |

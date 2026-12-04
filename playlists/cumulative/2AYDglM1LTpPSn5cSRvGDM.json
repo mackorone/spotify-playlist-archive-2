@@ -5469,6 +5469,24 @@
     },
     {
       "album": {
+        "name": "Somewhere Deep In My Heart",
+        "url": "https://open.spotify.com/album/2JIxzh4Zhd2BzAVYBDRZRD"
+      },
+      "artists": [
+        {
+          "name": "M.O.S.",
+          "url": "https://open.spotify.com/artist/14S8eJJkmkNw4SaiXI8fwR"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224578,
+      "name": "Somewhere Deep In My Heart",
+      "url": "https://open.spotify.com/track/4AaOYu8gXzE2YbO5vFzUma"
+    },
+    {
+      "album": {
         "name": "Empathy / Soul Seek",
         "url": "https://open.spotify.com/album/5rzGhqtP1WYyMny8OuoGhR"
       },

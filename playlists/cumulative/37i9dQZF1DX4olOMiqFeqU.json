@@ -2394,7 +2394,7 @@
       ],
       "date_added": "2022-04-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 291506,
       "name": "Nobela",
       "url": "https://open.spotify.com/track/3vGkyQlCw8LklNip0ZUELC"
@@ -2884,6 +2884,28 @@
       "duration_ms": 203019,
       "name": "Rosas",
       "url": "https://open.spotify.com/track/3kedvnPWaRcrshtiV6e6Z3"
+    },
+    {
+      "album": {
+        "name": "Rosas",
+        "url": "https://open.spotify.com/album/2dWmk1bspTUprZWi1ybGf7"
+      },
+      "artists": [
+        {
+          "name": "Yuridope",
+          "url": "https://open.spotify.com/artist/5xOvrnVpLjzfGi69GDlzQY"
+        },
+        {
+          "name": "Skusta Clee",
+          "url": "https://open.spotify.com/artist/117XFtbZPnCI1EYKjYZWJc"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250058,
+      "name": "Rosas",
+      "url": "https://open.spotify.com/track/7o1BMqnl3zLTd7RrF4oVTg"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4wG1zZBw7hm.md) - [plain]
 
 > techno you can relax/study to
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,194 likes - 100 songs - 11 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,202 likes - 100 songs - 11 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -97,16 +97,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4wG1zZBw7hm.md) - [plain]
 | 87 | [Nova](https://open.spotify.com/track/0iGz5ZGVwlpE02BM1oCSjn) | [Leftover](https://open.spotify.com/artist/2Fsi18jBmBaSxBTYGiDLSt) | [Der Kirschbaum EP](https://open.spotify.com/album/13LquI8N4khxKLRwoByVEu) | 6:19 |
 | 88 | [Outpost](https://open.spotify.com/track/6pkVbLNQkMHijQFhRwlScm) | [Pablo Bolivar](https://open.spotify.com/artist/13NhdveBzN2Yh2elbf1rLs), [Nacho Sanchez](https://open.spotify.com/artist/4YEgaKhOIrhCE9QYrSpzjf), [Ercos Blanka](https://open.spotify.com/artist/0Vox2K7dpTsHq004KMQiuJ) | [Distances](https://open.spotify.com/album/5tukJUioJ8GmhIpJW9ZccB) | 5:37 |
 | 89 | [Draught](https://open.spotify.com/track/4MQZjU6uaFobbj5MaxtAGe) | [Moritz Von Oswald](https://open.spotify.com/artist/33GGoMV3iYpV5tlsh32N7q), [Ordo Sakhna](https://open.spotify.com/artist/3SnKKOKMywsI29DK4qoIIe) | [Moritz Von Oswald & Ordo Sakhna](https://open.spotify.com/album/0GWKJ6ct7XkaD7KwDYPJk4) | 4:44 |
-| 90 | [Never Give Up \- Vril Remix](https://open.spotify.com/track/7EAHb7b3ZlEUmthme75PwN) | [Mathame](https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS), [Vril](https://open.spotify.com/artist/1nOi03kPUAMbOCl4lX9Avp) | [Never Give Up \(Vril Remix\)](https://open.spotify.com/album/0zN0nsDnNCiaP2YpfxbAlY) | 5:48 |
-| 91 | [Sands of Rainbow](https://open.spotify.com/track/0n8gv3n5Do8SvY14NUt0Es) | [Insect O.](https://open.spotify.com/artist/3DvAgRmwCrUUlnvqASCdDB) | [Bondi Dub](https://open.spotify.com/album/2FPGWeGodZYh0CDrbSmHoO) | 7:36 |
+| 90 | [Sands of Rainbow](https://open.spotify.com/track/0n8gv3n5Do8SvY14NUt0Es) | [Insect O.](https://open.spotify.com/artist/3DvAgRmwCrUUlnvqASCdDB) | [Bondi Dub](https://open.spotify.com/album/2FPGWeGodZYh0CDrbSmHoO) | 7:36 |
+| 91 | [Never Give Up \- Vril Remix](https://open.spotify.com/track/7EAHb7b3ZlEUmthme75PwN) | [Mathame](https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS), [Vril](https://open.spotify.com/artist/1nOi03kPUAMbOCl4lX9Avp) | [Never Give Up \(Vril Remix\)](https://open.spotify.com/album/0zN0nsDnNCiaP2YpfxbAlY) | 5:48 |
 | 92 | [Jazz Da Bazz](https://open.spotify.com/track/2crt4Lq4DTkAHdThJiWU7r) | [Recoil \[ZA\]](https://open.spotify.com/artist/0GzKP9rOJeR7mkw0kfqjJa), [Secret Cinema](https://open.spotify.com/artist/6TrT2n9RVox8c9xpffVKyW) | [Jazz Da Bazz](https://open.spotify.com/album/24MqTjPyjWFrCFdPpxx8wt) | 6:54 |
-| 93 | [Asymmetric Lifeform](https://open.spotify.com/track/310zGCnjb9mpXpI5Hcgl0T) | [Kangding Ray](https://open.spotify.com/artist/20UWNE4rEU7YMO0GHq4F26) | [Polar EP](https://open.spotify.com/album/39sJr4ODaxsa9LrmL5XeJQ) | 5:03 |
+| 93 | [Solid State Rain](https://open.spotify.com/track/1ZOsVzvEQxbId9cGSagZdx) | [Kangding Ray](https://open.spotify.com/artist/20UWNE4rEU7YMO0GHq4F26) | [Polar EP](https://open.spotify.com/album/39sJr4ODaxsa9LrmL5XeJQ) | 4:52 |
 | 94 | [Autumn \- Original Mix](https://open.spotify.com/track/3c2jXCxdXZLY3HXzdzrmES) | [Izzat Man](https://open.spotify.com/artist/2TJqlwyMRNWecsnAaI7Mes) | [Third Dive](https://open.spotify.com/album/1CMGPzaXavvbjRi4k1ILG2) | 5:10 |
 | 95 | [City Centre](https://open.spotify.com/track/1TMdcMofJBGCvP8fSLaEE0) | [Deepchord](https://open.spotify.com/artist/45g23Apmqo2x4obM7LjmpW) | [Hash\-Bar Loops](https://open.spotify.com/album/74NLq4PVXYySHginT0pcOb) | 6:27 |
-| 96 | [Becoming](https://open.spotify.com/track/6ph9UH93G5BfN7VdgVXGjm) | [Eusebeia](https://open.spotify.com/artist/6Vya9cujyDikgMmgOo1DRD) | [Becoming](https://open.spotify.com/album/5tT6tt9lzkn205BbqstafQ) | 5:44 |
-| 97 | [Longing For U \- Priori Remix](https://open.spotify.com/track/1JAtFMjeinlNwgq4kWixQD) | [Tour\-Maubourg](https://open.spotify.com/artist/7sbDfGq4RVRz6cEt5PH4Su), [Priori](https://open.spotify.com/artist/76UMzIcqhjgf2Xr8gPdKO1) | [Longing For U \(Priori Remix\)](https://open.spotify.com/album/3R8vyXTOjgjcqMBEHi1sFm) | 5:39 |
-| 98 | [Solid State Rain](https://open.spotify.com/track/1ZOsVzvEQxbId9cGSagZdx) | [Kangding Ray](https://open.spotify.com/artist/20UWNE4rEU7YMO0GHq4F26) | [Polar EP](https://open.spotify.com/album/39sJr4ODaxsa9LrmL5XeJQ) | 4:52 |
-| 99 | [Redundance 5](https://open.spotify.com/track/3eGmfcsnYLlEbuAPDPCzLh) | [Porter Ricks](https://open.spotify.com/artist/47yoe54A38qmHti0GlTPXR) | [Porter Ricks](https://open.spotify.com/album/2umF7rpmFdCRJIYFF3vUiy) | 7:02 |
+| 96 | [Longing For U \- Priori Remix](https://open.spotify.com/track/1JAtFMjeinlNwgq4kWixQD) | [Tour\-Maubourg](https://open.spotify.com/artist/7sbDfGq4RVRz6cEt5PH4Su), [Priori](https://open.spotify.com/artist/76UMzIcqhjgf2Xr8gPdKO1) | [Longing For U \(Priori Remix\)](https://open.spotify.com/album/3R8vyXTOjgjcqMBEHi1sFm) | 5:39 |
+| 97 | [Redundance 5](https://open.spotify.com/track/3eGmfcsnYLlEbuAPDPCzLh) | [Porter Ricks](https://open.spotify.com/artist/47yoe54A38qmHti0GlTPXR) | [Porter Ricks](https://open.spotify.com/album/2umF7rpmFdCRJIYFF3vUiy) | 7:02 |
+| 98 | [Asymmetric Lifeform](https://open.spotify.com/track/310zGCnjb9mpXpI5Hcgl0T) | [Kangding Ray](https://open.spotify.com/artist/20UWNE4rEU7YMO0GHq4F26) | [Polar EP](https://open.spotify.com/album/39sJr4ODaxsa9LrmL5XeJQ) | 5:03 |
+| 99 | [Becoming](https://open.spotify.com/track/6ph9UH93G5BfN7VdgVXGjm) | [Eusebeia](https://open.spotify.com/artist/6Vya9cujyDikgMmgOo1DRD) | [Becoming](https://open.spotify.com/album/5tT6tt9lzkn205BbqstafQ) | 5:44 |
 | 100 | [Tramuntana \- Efdemin Remix](https://open.spotify.com/track/6yUIf4MeZhA2tvq42EHaFT) | [Ben Kaczor](https://open.spotify.com/artist/4F3AofUDB3Vb0dHSSFP4aL), [efdemin](https://open.spotify.com/artist/6hjRjVNLWTCPYci9nxhI1G) | [Petrovo Uho Remixes Part I/III](https://open.spotify.com/album/6V5xhUwDfS2z2zHo608b84) | 7:00 |
 
 Snapshot ID: `AAAAAPIhq/itiA7q5EXuywm7qydllY+i`

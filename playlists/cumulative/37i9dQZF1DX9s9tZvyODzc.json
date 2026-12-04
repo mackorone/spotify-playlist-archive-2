@@ -49,6 +49,28 @@
     },
     {
       "album": {
+        "name": "10.000km",
+        "url": "https://open.spotify.com/album/1VXb2e5HNCJyBQqrti5WPx"
+      },
+      "artists": [
+        {
+          "name": "Facundo Mottes",
+          "url": "https://open.spotify.com/artist/4W7PDkvv1uL2n05lzAbI29"
+        },
+        {
+          "name": "\u00bfJuan Julian?",
+          "url": "https://open.spotify.com/artist/2ZWvepdJUT489wth5EJdO7"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170396,
+      "name": "10.000km",
+      "url": "https://open.spotify.com/track/5iNRLxgjOpSExI2Btxgm5a"
+    },
+    {
+      "album": {
         "name": "Giros",
         "url": "https://open.spotify.com/album/2bUpIi2WqqXxrLjwxqmURm"
       },
@@ -360,7 +382,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 244666,
       "name": "Ansiedad Nacional",
       "url": "https://open.spotify.com/track/2OKwEEIHKDKEE1HOh1ROST"
@@ -1374,6 +1396,28 @@
       "duration_ms": 193264,
       "name": "Decilo",
       "url": "https://open.spotify.com/track/1VwdEHTP3qy6bNlEtmqaJq"
+    },
+    {
+      "album": {
+        "name": "Decirnos Nada",
+        "url": "https://open.spotify.com/album/5kwRMrGc456zLmzc1Ofyy0"
+      },
+      "artists": [
+        {
+          "name": "Mocchi",
+          "url": "https://open.spotify.com/artist/2PIR7IOatY3R48U74ypBez"
+        },
+        {
+          "name": "Lucy Patan\u00e9",
+          "url": "https://open.spotify.com/artist/0ocA2OjaXb4KyFX7zJE2Ld"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247236,
+      "name": "Decirnos Nada",
+      "url": "https://open.spotify.com/track/0cuQ2ReJCv2MhHKwY3QqHe"
     },
     {
       "album": {
@@ -3028,7 +3072,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 209412,
       "name": "Las Nieves",
       "url": "https://open.spotify.com/track/0liwnBAblIu1qtPg9MzccA"
@@ -3368,7 +3412,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 211440,
       "name": "Los Dos",
       "url": "https://open.spotify.com/track/39m0KJWhZUojRFi9k1m21E"
@@ -3916,7 +3960,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 220310,
       "name": "M\u00e9ritos Y Merecimientos",
       "url": "https://open.spotify.com/track/5Q8ZcIv6mysLIuTr2c43HT"
@@ -4031,6 +4075,28 @@
     },
     {
       "album": {
+        "name": "El origen de la suerte",
+        "url": "https://open.spotify.com/album/2oRkft2H94hmfAqnSrYtCj"
+      },
+      "artists": [
+        {
+          "name": "Loch Ness",
+          "url": "https://open.spotify.com/artist/6Lph86klZ03ejYv6Z5Kmm8"
+        },
+        {
+          "name": "Juanchi Baleiron",
+          "url": "https://open.spotify.com/artist/4CivXQqYkJ5ur1gzzQ9jx0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138835,
+      "name": "No lo hago m\u00e1s",
+      "url": "https://open.spotify.com/track/0l02o64qVkR3cjoHGmqpOv"
+    },
+    {
+      "album": {
         "name": "No Me Animo",
         "url": "https://open.spotify.com/album/7eZTswCGyLROOMrfcLHobQ"
       },
@@ -4126,6 +4192,24 @@
       "duration_ms": 239760,
       "name": "No Te Creas Tan Importante - En Vivo",
       "url": "https://open.spotify.com/track/3trowLiYwwOoiwapLISNyk"
+    },
+    {
+      "album": {
+        "name": "No te enamores de m\u00ed",
+        "url": "https://open.spotify.com/album/1bbt7XCDj3HJh7QvpVo5M1"
+      },
+      "artists": [
+        {
+          "name": "Tango Astral",
+          "url": "https://open.spotify.com/artist/3omZQ6YjfgYdViKE9mvm7j"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214686,
+      "name": "No te enamores de m\u00ed",
+      "url": "https://open.spotify.com/track/38MFSqg1YhLG6edSsCK8X1"
     },
     {
       "album": {
@@ -4586,7 +4670,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 235520,
       "name": "Prisionero",
       "url": "https://open.spotify.com/track/6BvLxVbjHqWgDqjhVRbTaZ"
@@ -5136,6 +5220,32 @@
       "duration_ms": 285093,
       "name": "Sin documentos",
       "url": "https://open.spotify.com/track/4BzQlAd7QUdqRydbEnO5R5"
+    },
+    {
+      "album": {
+        "name": "Naturaleza Nuestra",
+        "url": "https://open.spotify.com/album/6t4fsxc5oHmL0HtG3hjbWl"
+      },
+      "artists": [
+        {
+          "name": "Veeyam",
+          "url": "https://open.spotify.com/artist/0mUKZR7k8cOSewS6faryVf"
+        },
+        {
+          "name": "Veeyam & Los Gauchos",
+          "url": "https://open.spotify.com/artist/2T62lS5PKNjBgZgrMEKtSH"
+        },
+        {
+          "name": "jjjuli\u00e1n",
+          "url": "https://open.spotify.com/artist/1QQyeUqjjqvo9CNTIkzTAE"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187564,
+      "name": "Sin Rumbo",
+      "url": "https://open.spotify.com/track/3yaAX8Wp1ZsnJXg2vTg6vz"
     },
     {
       "album": {
@@ -5702,7 +5812,7 @@
       ],
       "date_added": "2026-06-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 274908,
       "name": "Toda la vida",
       "url": "https://open.spotify.com/track/34M4ir211IC4o1oF4WkgzZ"
@@ -5728,6 +5838,24 @@
       "duration_ms": 199588,
       "name": "Todo est\u00e1 por verse",
       "url": "https://open.spotify.com/track/7kY5iFQgfTJmBmzxMIkRya"
+    },
+    {
+      "album": {
+        "name": "Todo todo el tiempo",
+        "url": "https://open.spotify.com/album/6O4q4BwUULKrEEOkn5yGxd"
+      },
+      "artists": [
+        {
+          "name": "Kevin Johansen",
+          "url": "https://open.spotify.com/artist/7qjoG7bwhAjSd7nJTcjgAk"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181582,
+      "name": "Todo todo el tiempo",
+      "url": "https://open.spotify.com/track/0GxkZUyZ7kISTZbBf6Svlu"
     },
     {
       "album": {
@@ -5910,7 +6038,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 263045,
       "name": "T\u00fanel de la Vida",
       "url": "https://open.spotify.com/track/6Qjw8mPkcTw7P7sqQtSZp5"
@@ -6084,6 +6212,24 @@
       "duration_ms": 167825,
       "name": "Voy a Ser, Vas a Estar",
       "url": "https://open.spotify.com/track/4YXuItMCGmJBLVhuBB1k3p"
+    },
+    {
+      "album": {
+        "name": "Revoluci\u00f3n Francesa",
+        "url": "https://open.spotify.com/album/6S7kdy0sjMH5E5XvpIAAGh"
+      },
+      "artists": [
+        {
+          "name": "Francia 98",
+          "url": "https://open.spotify.com/artist/6me7j5R08ARYKASHiqhvcu"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160929,
+      "name": "Vuelta al Ruedo",
+      "url": "https://open.spotify.com/track/4xehiPl6pnNfkiQRgsff2k"
     },
     {
       "album": {

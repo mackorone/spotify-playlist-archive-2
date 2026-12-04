@@ -1,13 +1,29 @@
 {
-  "description": "A sprinkle of bass, warm vocal drizzle, and dreamy <a href=\"spotify:genre:edm_dance\">dance music</a> \ud83e\ude77 with Mura Masa",
-  "num_followers": 843048,
+  "description": "A sprinkle of bass, warm vocal drizzle, and dreamy <a href=\"spotify:genre:edm_dance\">dance music</a> \ud83d\udd4a\ufe0f feat. Pauline Herr",
+  "num_followers": 843019,
   "original_name": "creamy",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOyXES//Xka/6udSSggU59G7k1GW",
+  "snapshot_id": "AAAAAE7gYOJzFFu+KccU9W99UQR/As6P",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:01:12",
+      "album": {
+        "name": "BACK2U",
+        "url": "https://open.spotify.com/album/5YKgkMzHtMQ4U8neZFkZxC"
+      },
+      "artists": [
+        {
+          "name": "Pauline Herr",
+          "url": "https://open.spotify.com/artist/66VgJGpaRMwrNaS2MPqIDf"
+        }
+      ],
+      "duration_ms": 164307,
+      "name": "BACK2U",
+      "url": "https://open.spotify.com/track/4HPc1CIgDpFo7gcat6YciB"
+    },
     {
       "added_at": "2026-11-13 05:02:03",
       "album": {
@@ -27,22 +43,6 @@
       "duration_ms": 269538,
       "name": "I Should Say It More",
       "url": "https://open.spotify.com/track/0xm1wgBPTMGXLUZklPLnXH"
-    },
-    {
-      "added_at": "2026-11-20 05:01:26",
-      "album": {
-        "name": "Nobody Can Know Me Like You Do",
-        "url": "https://open.spotify.com/album/2yEwVF5gabrSZFZ473Syr6"
-      },
-      "artists": [
-        {
-          "name": "Mura Masa",
-          "url": "https://open.spotify.com/artist/5Q81rlcTFh3k6DQJXPdsot"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "Nobody Can Know Me Like You Do",
-      "url": "https://open.spotify.com/track/0drT8Zlv5uzrQMAKNzDq2u"
     },
     {
       "added_at": "2026-05-01 04:02:39",
@@ -67,26 +67,6 @@
     {
       "added_at": "2026-11-20 05:01:26",
       "album": {
-        "name": "Here, Forever",
-        "url": "https://open.spotify.com/album/2Ulg9K7ts7BP2nApQQrJf6"
-      },
-      "artists": [
-        {
-          "name": "MPH",
-          "url": "https://open.spotify.com/artist/62SCu33InHVq97VaWw3eof"
-        },
-        {
-          "name": "IRAH",
-          "url": "https://open.spotify.com/artist/17fY0VRyqRgmqI3dHlE1UU"
-        }
-      ],
-      "duration_ms": 184897,
-      "name": "Break Ya Neck",
-      "url": "https://open.spotify.com/track/65f7oyUrmKCKtb9cErD0Bp"
-    },
-    {
-      "added_at": "2026-11-20 05:01:26",
-      "album": {
         "name": "Cooking",
         "url": "https://open.spotify.com/album/44c4zGhcUoaCxoZhUzQVuA"
       },
@@ -103,6 +83,38 @@
       "duration_ms": 131738,
       "name": "Cooking",
       "url": "https://open.spotify.com/track/54wKnW4HAa3G5T0XA80M7D"
+    },
+    {
+      "added_at": "2026-10-30 04:01:24",
+      "album": {
+        "name": "Open Late",
+        "url": "https://open.spotify.com/album/6SrOv99B12ZeggHewdjp56"
+      },
+      "artists": [
+        {
+          "name": "Sammy Virji",
+          "url": "https://open.spotify.com/artist/1GuqTQbuixFHD6eBkFwVcb"
+        }
+      ],
+      "duration_ms": 236927,
+      "name": "Repeaty",
+      "url": "https://open.spotify.com/track/4PgcKyByDFEXm5RQA07WD2"
+    },
+    {
+      "added_at": "2026-12-04 05:01:12",
+      "album": {
+        "name": "CHANGING : RAVERMOD",
+        "url": "https://open.spotify.com/album/4O0Vrg0sNo9Fr6ylyEb9IO"
+      },
+      "artists": [
+        {
+          "name": "Montell2099",
+          "url": "https://open.spotify.com/artist/47MGg5VHBSS5yHRuMGt6b0"
+        }
+      ],
+      "duration_ms": 250285,
+      "name": "CHANGING",
+      "url": "https://open.spotify.com/track/7zz745dKtRwu9SUwawMNBu"
     },
     {
       "added_at": "2026-11-06 22:26:07",
@@ -125,56 +137,92 @@
       "url": "https://open.spotify.com/track/3bhGt6n1v1htyY1pXDA4cz"
     },
     {
-      "added_at": "2026-11-13 05:02:03",
+      "added_at": "2026-11-20 05:01:26",
       "album": {
-        "name": "moreNOISE",
-        "url": "https://open.spotify.com/album/0jLbzXR8BoYatCE0eqCtYh"
+        "name": "Here, Forever",
+        "url": "https://open.spotify.com/album/2Ulg9K7ts7BP2nApQQrJf6"
       },
       "artists": [
         {
-          "name": "hjud",
-          "url": "https://open.spotify.com/artist/2XuRU9n4z1J1iQIZO4QEk9"
+          "name": "MPH",
+          "url": "https://open.spotify.com/artist/62SCu33InHVq97VaWw3eof"
+        },
+        {
+          "name": "IRAH",
+          "url": "https://open.spotify.com/artist/17fY0VRyqRgmqI3dHlE1UU"
         }
       ],
-      "duration_ms": 154709,
-      "name": "moreNOISE",
-      "url": "https://open.spotify.com/track/6au96E7RGxNjCVLUO7F6Ql"
+      "duration_ms": 184897,
+      "name": "Break Ya Neck",
+      "url": "https://open.spotify.com/track/65f7oyUrmKCKtb9cErD0Bp"
+    },
+    {
+      "added_at": "2026-12-04 05:01:12",
+      "album": {
+        "name": "SHOW TRACKS",
+        "url": "https://open.spotify.com/album/1uuFuMWqiL73zrY9DBhc8U"
+      },
+      "artists": [
+        {
+          "name": "Atura",
+          "url": "https://open.spotify.com/artist/5nn0cIrXfm1pZ7jKFFexei"
+        }
+      ],
+      "duration_ms": 197647,
+      "name": "Just Dance",
+      "url": "https://open.spotify.com/track/71bf5gNpcwKtYVHIm6Vnoz"
     },
     {
       "added_at": "2026-11-20 05:01:26",
       "album": {
-        "name": "YOUR SPACE",
-        "url": "https://open.spotify.com/album/2u6Iboyg9POu7rTybEdUGm"
+        "name": "Nobody Can Know Me Like You Do",
+        "url": "https://open.spotify.com/album/2yEwVF5gabrSZFZ473Syr6"
       },
       "artists": [
         {
-          "name": "Eyezic",
-          "url": "https://open.spotify.com/artist/1mUQNkBHUAOOesB3vc9p97"
-        },
-        {
-          "name": "Laxcity",
-          "url": "https://open.spotify.com/artist/4YUBqnGDhH4JphZIhi9cdB"
+          "name": "Mura Masa",
+          "url": "https://open.spotify.com/artist/5Q81rlcTFh3k6DQJXPdsot"
         }
       ],
-      "duration_ms": 188571,
-      "name": "YOUR SPACE",
-      "url": "https://open.spotify.com/track/4qgNzZn2afVSvd2uHTeg3Q"
+      "duration_ms": 180000,
+      "name": "Nobody Can Know Me Like You Do",
+      "url": "https://open.spotify.com/track/0drT8Zlv5uzrQMAKNzDq2u"
     },
     {
-      "added_at": "2026-10-30 04:01:24",
+      "added_at": "2026-12-04 05:01:12",
       "album": {
-        "name": "Open Late",
-        "url": "https://open.spotify.com/album/6SrOv99B12ZeggHewdjp56"
+        "name": "whenisawu",
+        "url": "https://open.spotify.com/album/3JboD29b8p2WWQ7tFZgitJ"
       },
       "artists": [
         {
-          "name": "Sammy Virji",
-          "url": "https://open.spotify.com/artist/1GuqTQbuixFHD6eBkFwVcb"
+          "name": "whoisinnocent",
+          "url": "https://open.spotify.com/artist/62lDhUwGW8UrLKmvnUpTHZ"
+        },
+        {
+          "name": "ATKT",
+          "url": "https://open.spotify.com/artist/78Q2CQMM40syawvTDvShtf"
         }
       ],
-      "duration_ms": 236927,
-      "name": "Repeaty",
-      "url": "https://open.spotify.com/track/4PgcKyByDFEXm5RQA07WD2"
+      "duration_ms": 200888,
+      "name": "whenisawu",
+      "url": "https://open.spotify.com/track/4n7TYPB7tilLHWTghqFVwn"
+    },
+    {
+      "added_at": "2026-12-04 05:01:12",
+      "album": {
+        "name": "WALK INTO MY MEMORIES",
+        "url": "https://open.spotify.com/album/7cIzYj2YwGYrl9K77dYzSb"
+      },
+      "artists": [
+        {
+          "name": "Angrybaby",
+          "url": "https://open.spotify.com/artist/5TAU3fcCF32FqKMrdbXfRr"
+        }
+      ],
+      "duration_ms": 151043,
+      "name": "WALK INTO MY MEMORIES",
+      "url": "https://open.spotify.com/track/6QX8e7WTuV5XKvjkogOZWP"
     },
     {
       "added_at": "2026-11-13 05:02:03",
@@ -209,44 +257,24 @@
       "url": "https://open.spotify.com/track/56Q8ZGzpFWjoO0XMSPxfe9"
     },
     {
-      "added_at": "2026-10-16 04:01:58",
+      "added_at": "2026-12-04 05:01:12",
       "album": {
-        "name": "Never",
-        "url": "https://open.spotify.com/album/6N52uQkEp8b7m4V86ZaLrq"
+        "name": "DISTRACTED",
+        "url": "https://open.spotify.com/album/47Kh9BuKoD31EbuEuug23L"
       },
       "artists": [
         {
-          "name": "zero point",
-          "url": "https://open.spotify.com/artist/01FrY7ADQlorpdhqH1j7qr"
+          "name": "Bishu",
+          "url": "https://open.spotify.com/artist/1DzQInbDVhE9Lh5s6T0DUL"
         },
         {
-          "name": "Nyrus",
-          "url": "https://open.spotify.com/artist/4K129VU520mAbin25QcKfH"
+          "name": "rouri404",
+          "url": "https://open.spotify.com/artist/6lQsMKSDG7XdirlE6YImHa"
         }
       ],
-      "duration_ms": 193714,
-      "name": "Never",
-      "url": "https://open.spotify.com/track/0K6BjzzhUqBmOvHvxqpRpG"
-    },
-    {
-      "added_at": "2026-11-20 05:01:26",
-      "album": {
-        "name": "Rico Rica",
-        "url": "https://open.spotify.com/album/6AiQK1c7QpffRw7hriRxds"
-      },
-      "artists": [
-        {
-          "name": "Memblem",
-          "url": "https://open.spotify.com/artist/4oXVlZhnXyku2WkQjziDVI"
-        },
-        {
-          "name": "Jelani Blackman",
-          "url": "https://open.spotify.com/artist/0fjaIHFhiW9vWX8bncZCOo"
-        }
-      ],
-      "duration_ms": 126000,
-      "name": "Rico Rica",
-      "url": "https://open.spotify.com/track/0aUyiitxXRfsccgU5uNyNY"
+      "duration_ms": 217846,
+      "name": "DISTRACTED",
+      "url": "https://open.spotify.com/track/5zQXCGwspjcRJN2oQRhj23"
     },
     {
       "added_at": "2026-11-13 05:02:03",
@@ -269,6 +297,22 @@
       "url": "https://open.spotify.com/track/0MqMIbvNROMkR7EHx9t8Al"
     },
     {
+      "added_at": "2026-12-04 05:01:12",
+      "album": {
+        "name": "Room Go Silent",
+        "url": "https://open.spotify.com/album/3vSxyU2kzzf5xUolsCGY7O"
+      },
+      "artists": [
+        {
+          "name": "Holmesick",
+          "url": "https://open.spotify.com/artist/4En4BomBCqFZvogPLcyT7v"
+        }
+      ],
+      "duration_ms": 284574,
+      "name": "Room Go Silent",
+      "url": "https://open.spotify.com/track/43LHMEPuGSds4deUcF9pYF"
+    },
+    {
       "added_at": "2026-11-20 05:01:26",
       "album": {
         "name": "STANCE",
@@ -283,6 +327,114 @@
       "duration_ms": 150857,
       "name": "STANCE",
       "url": "https://open.spotify.com/track/07N20TkgjjdE9swKUVFX6d"
+    },
+    {
+      "added_at": "2026-11-20 05:01:26",
+      "album": {
+        "name": "YOUR SPACE",
+        "url": "https://open.spotify.com/album/2u6Iboyg9POu7rTybEdUGm"
+      },
+      "artists": [
+        {
+          "name": "Eyezic",
+          "url": "https://open.spotify.com/artist/1mUQNkBHUAOOesB3vc9p97"
+        },
+        {
+          "name": "Laxcity",
+          "url": "https://open.spotify.com/artist/4YUBqnGDhH4JphZIhi9cdB"
+        }
+      ],
+      "duration_ms": 188571,
+      "name": "YOUR SPACE",
+      "url": "https://open.spotify.com/track/4qgNzZn2afVSvd2uHTeg3Q"
+    },
+    {
+      "added_at": "2026-11-13 05:02:03",
+      "album": {
+        "name": "moreNOISE",
+        "url": "https://open.spotify.com/album/0jLbzXR8BoYatCE0eqCtYh"
+      },
+      "artists": [
+        {
+          "name": "hjud",
+          "url": "https://open.spotify.com/artist/2XuRU9n4z1J1iQIZO4QEk9"
+        }
+      ],
+      "duration_ms": 154709,
+      "name": "moreNOISE",
+      "url": "https://open.spotify.com/track/6au96E7RGxNjCVLUO7F6Ql"
+    },
+    {
+      "added_at": "2026-12-04 05:01:12",
+      "album": {
+        "name": "Cross The Line",
+        "url": "https://open.spotify.com/album/3T0Elit1jHJ0IuiMBUs4Tf"
+      },
+      "artists": [
+        {
+          "name": "Charlie Shell",
+          "url": "https://open.spotify.com/artist/1hxWpdJKpsP6vKbnwhSlwk"
+        }
+      ],
+      "duration_ms": 165238,
+      "name": "Cross The Line",
+      "url": "https://open.spotify.com/track/7dxtHhkIoqQOihiVkAhOVj"
+    },
+    {
+      "added_at": "2026-10-16 04:01:58",
+      "album": {
+        "name": "Never",
+        "url": "https://open.spotify.com/album/6N52uQkEp8b7m4V86ZaLrq"
+      },
+      "artists": [
+        {
+          "name": "zero point",
+          "url": "https://open.spotify.com/artist/01FrY7ADQlorpdhqH1j7qr"
+        },
+        {
+          "name": "Nyrus",
+          "url": "https://open.spotify.com/artist/4K129VU520mAbin25QcKfH"
+        }
+      ],
+      "duration_ms": 193714,
+      "name": "Never",
+      "url": "https://open.spotify.com/track/0K6BjzzhUqBmOvHvxqpRpG"
+    },
+    {
+      "added_at": "2026-12-04 05:01:12",
+      "album": {
+        "name": "Me and You",
+        "url": "https://open.spotify.com/album/3cKZtC75b4NDcroAKqUTZt"
+      },
+      "artists": [
+        {
+          "name": "From Dave",
+          "url": "https://open.spotify.com/artist/0mZidOoBt44GjnhNMUr9F6"
+        }
+      ],
+      "duration_ms": 151621,
+      "name": "Me and You",
+      "url": "https://open.spotify.com/track/6kPCK3ntobb6AFE1KiieqB"
+    },
+    {
+      "added_at": "2026-11-20 05:01:26",
+      "album": {
+        "name": "Rico Rica",
+        "url": "https://open.spotify.com/album/6AiQK1c7QpffRw7hriRxds"
+      },
+      "artists": [
+        {
+          "name": "Memblem",
+          "url": "https://open.spotify.com/artist/4oXVlZhnXyku2WkQjziDVI"
+        },
+        {
+          "name": "Jelani Blackman",
+          "url": "https://open.spotify.com/artist/0fjaIHFhiW9vWX8bncZCOo"
+        }
+      ],
+      "duration_ms": 126000,
+      "name": "Rico Rica",
+      "url": "https://open.spotify.com/track/0aUyiitxXRfsccgU5uNyNY"
     },
     {
       "added_at": "2026-09-25 04:02:54",
@@ -315,6 +467,26 @@
       "duration_ms": 178935,
       "name": "all night long",
       "url": "https://open.spotify.com/track/7dGSSiW77aMXCXLpNvzqTI"
+    },
+    {
+      "added_at": "2026-12-04 05:01:12",
+      "album": {
+        "name": "Too Late",
+        "url": "https://open.spotify.com/album/5KTjZTPKYSoW6P7jWlEMlb"
+      },
+      "artists": [
+        {
+          "name": "Lhasa",
+          "url": "https://open.spotify.com/artist/4F6d5pVnChKy8CcMBaZ1Ja"
+        },
+        {
+          "name": "Blookah",
+          "url": "https://open.spotify.com/artist/3ekno9ZGX4ccxPQbAbMfeR"
+        }
+      ],
+      "duration_ms": 167812,
+      "name": "Too Late",
+      "url": "https://open.spotify.com/track/2Oi1hlJwsaUiexrxR84Sw4"
     },
     {
       "added_at": "2026-11-13 20:24:29",
@@ -351,6 +523,26 @@
       "duration_ms": 104571,
       "name": "CAVITIES",
       "url": "https://open.spotify.com/track/2Bbpq1foFri3qn8KkQSPq2"
+    },
+    {
+      "added_at": "2026-12-04 05:01:12",
+      "album": {
+        "name": "GOT ME LIKE",
+        "url": "https://open.spotify.com/album/5EPVZFsJSzEHMsMdHL8gkt"
+      },
+      "artists": [
+        {
+          "name": "SVDKO",
+          "url": "https://open.spotify.com/artist/0bhDbXEM9xuKfuQWXmUHHt"
+        },
+        {
+          "name": "Alie",
+          "url": "https://open.spotify.com/artist/3bCkEIi2vdARsr7beTVvoe"
+        }
+      ],
+      "duration_ms": 183428,
+      "name": "GOT ME LIKE",
+      "url": "https://open.spotify.com/track/3X0q9d3r30EfdXdsySHj0u"
     },
     {
       "added_at": "2026-11-20 05:01:26",
@@ -741,22 +933,6 @@
       "url": "https://open.spotify.com/track/4bvBabUxo2KCSxkjjzEPk0"
     },
     {
-      "added_at": "2026-10-30 04:01:24",
-      "album": {
-        "name": "Pick Me Up",
-        "url": "https://open.spotify.com/album/1ML1zb321tUWtD3aS94Pcc"
-      },
-      "artists": [
-        {
-          "name": "Keys N Krates",
-          "url": "https://open.spotify.com/artist/6c1pBXHYjFcGQQNO5MMsdd"
-        }
-      ],
-      "duration_ms": 178604,
-      "name": "Pick Me Up",
-      "url": "https://open.spotify.com/track/7Ef9RMLEm51Xs0c66RgyXM"
-    },
-    {
       "added_at": "2026-10-09 04:01:57",
       "album": {
         "name": "Lights Out",
@@ -775,46 +951,6 @@
       "duration_ms": 105529,
       "name": "Lights Out",
       "url": "https://open.spotify.com/track/2rZTC37sROpuUvMM3oEZKr"
-    },
-    {
-      "added_at": "2026-10-30 04:01:24",
-      "album": {
-        "name": "Inside Out",
-        "url": "https://open.spotify.com/album/3xhkhrZemmELS48FU1eeG2"
-      },
-      "artists": [
-        {
-          "name": "canary yellow",
-          "url": "https://open.spotify.com/artist/6dGWL8hxc3I833xMD6ycBv"
-        },
-        {
-          "name": "Teal Teal",
-          "url": "https://open.spotify.com/artist/7jG4HV4KgY0a4KAg02BEbu"
-        }
-      ],
-      "duration_ms": 268235,
-      "name": "Inside Out",
-      "url": "https://open.spotify.com/track/7uhJI0jkKfq58hA7vjm0y3"
-    },
-    {
-      "added_at": "2026-09-25 04:02:54",
-      "album": {
-        "name": "Indian Summer (San Holo Remix)",
-        "url": "https://open.spotify.com/album/7d4JiubflwZTm6GZfCV4fn"
-      },
-      "artists": [
-        {
-          "name": "Jai Wolf",
-          "url": "https://open.spotify.com/artist/24V5UY0nChKpnb1TBPJhCw"
-        },
-        {
-          "name": "San Holo",
-          "url": "https://open.spotify.com/artist/0jNDKefhfSbLR9sFvcPLHo"
-        }
-      ],
-      "duration_ms": 212024,
-      "name": "Indian Summer (San Holo Remix)",
-      "url": "https://open.spotify.com/track/5vbQ7NAm2AjOa1e8PXiwLO"
     },
     {
       "added_at": "2026-10-30 04:01:24",
@@ -955,26 +1091,6 @@
       "duration_ms": 179076,
       "name": "Talk Is Boring",
       "url": "https://open.spotify.com/track/7ml5FWDyEkYjiqFkyn7rhn"
-    },
-    {
-      "added_at": "2026-10-30 04:01:24",
-      "album": {
-        "name": "when i had you",
-        "url": "https://open.spotify.com/album/0W4gID3cb3nVy4tEDT0rum"
-      },
-      "artists": [
-        {
-          "name": "Ookay",
-          "url": "https://open.spotify.com/artist/1HQGhla3VNj1dBmKTtVT2t"
-        },
-        {
-          "name": "Notelle",
-          "url": "https://open.spotify.com/artist/2QH237xSFhmfZJHrRulT7U"
-        }
-      ],
-      "duration_ms": 228000,
-      "name": "when i had you",
-      "url": "https://open.spotify.com/track/5jPmaFKrZgaxfdRXa0E3dO"
     },
     {
       "added_at": "2026-09-25 04:02:54",
@@ -1181,26 +1297,6 @@
       "url": "https://open.spotify.com/track/4ErJ2mnFmvQIWdsL6KNDnq"
     },
     {
-      "added_at": "2026-09-18 14:58:12",
-      "album": {
-        "name": "14ZERO V2",
-        "url": "https://open.spotify.com/album/2IRS9qLBd27Wp824FxnZqw"
-      },
-      "artists": [
-        {
-          "name": "Zero",
-          "url": "https://open.spotify.com/artist/6ocDQwCTkVro3cmejcF1DH"
-        },
-        {
-          "name": "Killa P",
-          "url": "https://open.spotify.com/artist/0yZqTQF0ULKX2gFE6fBHXZ"
-        }
-      ],
-      "duration_ms": 252002,
-      "name": "Get Dark",
-      "url": "https://open.spotify.com/track/0iWMV1PjHlhClsvdGyuQvS"
-    },
-    {
       "added_at": "2026-08-21 15:18:15",
       "album": {
         "name": "Eat Me Better",
@@ -1321,26 +1417,6 @@
       "url": "https://open.spotify.com/track/450o2Q2eGFkjIPZCx7oU28"
     },
     {
-      "added_at": "2026-08-14 04:01:52",
-      "album": {
-        "name": "FADE AWAY",
-        "url": "https://open.spotify.com/album/6rzxWi6JhrrGJ0KIsPKmm6"
-      },
-      "artists": [
-        {
-          "name": "San Holo",
-          "url": "https://open.spotify.com/artist/0jNDKefhfSbLR9sFvcPLHo"
-        },
-        {
-          "name": "Tisoki",
-          "url": "https://open.spotify.com/artist/0XW7mqhbaQnRtHmwfAVg64"
-        }
-      ],
-      "duration_ms": 153608,
-      "name": "FADE AWAY",
-      "url": "https://open.spotify.com/track/6INR2J3rF5DiuTod3wCZjG"
-    },
-    {
       "added_at": "2026-06-19 04:02:07",
       "album": {
         "name": "prima",
@@ -1371,22 +1447,6 @@
       "duration_ms": 98102,
       "name": "Take It Higher",
       "url": "https://open.spotify.com/track/6j4zsjRf4jCfhyh6p6boxl"
-    },
-    {
-      "added_at": "2026-08-14 04:01:52",
-      "album": {
-        "name": "I Know U",
-        "url": "https://open.spotify.com/album/5OdKpVCU0dYUu5KMrAPZbF"
-      },
-      "artists": [
-        {
-          "name": "Badjokes",
-          "url": "https://open.spotify.com/artist/4zE0NW3CyaxTBIulekUFMD"
-        }
-      ],
-      "duration_ms": 171678,
-      "name": "I Know U",
-      "url": "https://open.spotify.com/track/1QeGLcSxMvsocrRvLrcgTY"
     },
     {
       "added_at": "2026-07-10 04:02:04",
@@ -1431,26 +1491,6 @@
       "duration_ms": 161857,
       "name": "PULL ME",
       "url": "https://open.spotify.com/track/4R9W4428JLsyPKU0T642Hs"
-    },
-    {
-      "added_at": "2026-07-31 04:02:28",
-      "album": {
-        "name": "can't take this",
-        "url": "https://open.spotify.com/album/4d3jcVA5RA8fMd28nRsIJK"
-      },
-      "artists": [
-        {
-          "name": "MAPLO",
-          "url": "https://open.spotify.com/artist/4ReKvZvnXDdrRuMSMeiThI"
-        },
-        {
-          "name": "Ben Thrasher",
-          "url": "https://open.spotify.com/artist/6nN4uX9HV5ZNWwskrUHOM3"
-        }
-      ],
-      "duration_ms": 206294,
-      "name": "can't take this",
-      "url": "https://open.spotify.com/track/2Mr5R7A9KR1b5HRZIEBunZ"
     },
     {
       "added_at": "2026-06-19 04:02:07",
@@ -1771,58 +1811,6 @@
     {
       "added_at": "2026-01-16 19:10:38",
       "album": {
-        "name": "The Days (NOTION Remix)",
-        "url": "https://open.spotify.com/album/15gT6ikjvzrlIxQ5eTpqLJ"
-      },
-      "artists": [
-        {
-          "name": "Chrystal",
-          "url": "https://open.spotify.com/artist/5bQ3wFgekuIMIcWJuxkqLK"
-        },
-        {
-          "name": "NOTION",
-          "url": "https://open.spotify.com/artist/1uRVM0wBdtyEuU582EeKJM"
-        }
-      ],
-      "duration_ms": 233229,
-      "name": "The Days - NOTION Remix",
-      "url": "https://open.spotify.com/track/2FAZskT9yRjp2Oow9szJD8"
-    },
-    {
-      "added_at": "2026-01-16 19:10:38",
-      "album": {
-        "name": "Answer All My Prayers (feat. Nick Smith)",
-        "url": "https://open.spotify.com/album/5rkojuBYuhooxWINJM5gXZ"
-      },
-      "artists": [
-        {
-          "name": "PEEKABOO",
-          "url": "https://open.spotify.com/artist/4Ok1Cm5YX5StCQZgH0r2xF"
-        },
-        {
-          "name": "Nitepunk",
-          "url": "https://open.spotify.com/artist/6iPbI11utXY9CVhX6SPXEg"
-        },
-        {
-          "name": "LYNY",
-          "url": "https://open.spotify.com/artist/7xqIp1044Z2vd9v9ZphjLa"
-        },
-        {
-          "name": "SAYAK DAS",
-          "url": "https://open.spotify.com/artist/03AJD6Gg6ZfEus17Dhhu1A"
-        },
-        {
-          "name": "Nick Smith",
-          "url": "https://open.spotify.com/artist/5W5JelsLmCytPXmzN5w8fc"
-        }
-      ],
-      "duration_ms": 208181,
-      "name": "Answer All My Prayers (feat. Nick Smith)",
-      "url": "https://open.spotify.com/track/5X45P7eCFuyC0Z1OVtRDwB"
-    },
-    {
-      "added_at": "2026-01-16 19:10:38",
-      "album": {
         "name": "Always",
         "url": "https://open.spotify.com/album/37DvMhizwU7W3piaMMNB9j"
       },
@@ -1855,22 +1843,6 @@
       "duration_ms": 239119,
       "name": "Heart",
       "url": "https://open.spotify.com/track/2woJDJD5c1smpFdkWa4kpu"
-    },
-    {
-      "added_at": "2026-02-13 05:00:47",
-      "album": {
-        "name": "HOLD ON",
-        "url": "https://open.spotify.com/album/31LgGgmQPWJXXhNN64L59H"
-      },
-      "artists": [
-        {
-          "name": "OLIIVER",
-          "url": "https://open.spotify.com/artist/0Juw9IhCvPF0zNy0Ev6W4p"
-        }
-      ],
-      "duration_ms": 143038,
-      "name": "HOLD ON",
-      "url": "https://open.spotify.com/track/2zRHL8LMAENGLez8HoJzrU"
     },
     {
       "added_at": "2026-01-16 19:10:38",

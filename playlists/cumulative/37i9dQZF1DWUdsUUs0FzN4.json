@@ -515,6 +515,28 @@
     },
     {
       "album": {
+        "name": "altafarra_remix",
+        "url": "https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX"
+      },
+      "artists": [
+        {
+          "name": "KAROL G",
+          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+        },
+        {
+          "name": "La Obsesion",
+          "url": "https://open.spotify.com/artist/16xTQXyj7LORVb9kupiE1y"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158264,
+      "name": "altafarra_remix",
+      "url": "https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb"
+    },
+    {
+      "album": {
         "name": "Amigo",
         "url": "https://open.spotify.com/album/5pC8uxD34hlMaIopwUSjzf"
       },
@@ -1114,7 +1136,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 161797,
       "name": "Bby pretty<3",
       "url": "https://open.spotify.com/track/5WXclrDJHt0gu8KmxNIA9G"
@@ -2061,6 +2083,28 @@
     },
     {
       "album": {
+        "name": "CANDELA",
+        "url": "https://open.spotify.com/album/1ydx8dgUaHteMYSrQbZbvR"
+      },
+      "artists": [
+        {
+          "name": "YOVNGCHIMI",
+          "url": "https://open.spotify.com/artist/4aSlfXDn9R60UlbZEboBUy"
+        },
+        {
+          "name": "Rauw Alejandro",
+          "url": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214716,
+      "name": "CANDELA",
+      "url": "https://open.spotify.com/track/3Ax3SHv0xfaaB2pcwDxiVD"
+    },
+    {
+      "album": {
         "name": "Candy (Hyper-Techno)",
         "url": "https://open.spotify.com/album/72FuHLimnP0AIlHLtmZpS0"
       },
@@ -2912,6 +2956,24 @@
       "duration_ms": 293166,
       "name": "CORA DE HIELO (feat. Natt Calma) \u2013 Spotify Sessions",
       "url": "https://open.spotify.com/track/75AL7s9h64TNHPNhfficbw"
+    },
+    {
+      "album": {
+        "name": "yahacefalta\u00e1lbum",
+        "url": "https://open.spotify.com/album/3yF9BJzmB0PwqJjdRWkxRS"
+      },
+      "artists": [
+        {
+          "name": "Riosse",
+          "url": "https://open.spotify.com/artist/2j5iC8hR6INKeqJ2D1Zjiv"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164000,
+      "name": "credo",
+      "url": "https://open.spotify.com/track/4KF3DZhlrnDCqcpvEz65yi"
     },
     {
       "album": {
@@ -3936,7 +3998,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 159961,
       "name": "Ella y YO",
       "url": "https://open.spotify.com/track/6IdamvWaWf1bhMcL2hPCng"
@@ -8732,7 +8794,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 106755,
       "name": "paris hilton",
       "url": "https://open.spotify.com/track/19uMsRocDlh5tgkzSXd31f"

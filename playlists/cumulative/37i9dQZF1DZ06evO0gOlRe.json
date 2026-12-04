@@ -23,6 +23,24 @@
     },
     {
       "album": {
+        "name": "A Little More In December",
+        "url": "https://open.spotify.com/album/4dSVozG1xOZHZIpwh410Yk"
+      },
+      "artists": [
+        {
+          "name": "Alexander Stewart",
+          "url": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232672,
+      "name": "A Little More In December",
+      "url": "https://open.spotify.com/track/3LRK5kdFxvmVJJpB8JoviI"
+    },
+    {
+      "album": {
         "name": "Aftermath",
         "url": "https://open.spotify.com/album/4vgRDVOUwJNYN5fbWsvka3"
       },

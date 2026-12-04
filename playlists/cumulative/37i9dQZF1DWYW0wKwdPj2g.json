@@ -246,6 +246,24 @@
     {
       "album": {
         "name": "Amen (Live)",
+        "url": "https://open.spotify.com/album/2TJ9siRItVDVBve6PpuxjE"
+      },
+      "artists": [
+        {
+          "name": "Apostle Joshua Selman Niemnak",
+          "url": "https://open.spotify.com/artist/47g1paufbJM2YHBRd0gdo0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 1325991,
+      "name": "Amen - Live",
+      "url": "https://open.spotify.com/track/3gcQanI215bf0s6WSiGq3K"
+    },
+    {
+      "album": {
+        "name": "Amen (Live)",
         "url": "https://open.spotify.com/album/543dGL7ntD305dtK6Jx8JB"
       },
       "artists": [
@@ -394,7 +412,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 717264,
       "name": "Angels All Around - Live",
       "url": "https://open.spotify.com/track/0crG2b4KbApq6m5xIZBYTP"
@@ -586,7 +604,7 @@
       ],
       "date_added": "2024-02-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 650499,
       "name": "B'ola (Live)",
       "url": "https://open.spotify.com/track/6ooOrOuruo2lZdcOAl5tbe"
@@ -1291,6 +1309,24 @@
     },
     {
       "album": {
+        "name": "Done Me Well Jesus (Live)",
+        "url": "https://open.spotify.com/album/0FiQdcrJ8XYBlRB0u3z0OQ"
+      },
+      "artists": [
+        {
+          "name": "Richy Okechukwu",
+          "url": "https://open.spotify.com/artist/1xx5Qcso7kYFgcZgnfoqGW"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 324942,
+      "name": "Done Me Well Jesus (Live)",
+      "url": "https://open.spotify.com/track/4L31raj8jHW37m478p4hxh"
+    },
+    {
+      "album": {
         "name": "Done so Much",
         "url": "https://open.spotify.com/album/5eehtoGboiXAaJEHZgbtN4"
       },
@@ -1895,6 +1931,28 @@
     },
     {
       "album": {
+        "name": "Forever Yours (Live)",
+        "url": "https://open.spotify.com/album/09VmDNg5jwxYkPr8FXLJA9"
+      },
+      "artists": [
+        {
+          "name": "kaestrings",
+          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
+        },
+        {
+          "name": "Rhema Onuoha",
+          "url": "https://open.spotify.com/artist/5nsPtwNBlugfTFBzgSzgVX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 907962,
+      "name": "Forever Yours - Live",
+      "url": "https://open.spotify.com/track/1cpsi2Mo8O1zeQYsz6QY9k"
+    },
+    {
+      "album": {
         "name": "The Gospel of the Kingdom",
         "url": "https://open.spotify.com/album/25YIWvGm47WqKctz8k76r5"
       },
@@ -2286,6 +2344,24 @@
       "duration_ms": 496695,
       "name": "Hallelujah - Live",
       "url": "https://open.spotify.com/track/53Vs8PsI3FEGr08i3f23mM"
+    },
+    {
+      "album": {
+        "name": "Hallelujah Forever II",
+        "url": "https://open.spotify.com/album/1w37tB4dsYznHEraavsM8T"
+      },
+      "artists": [
+        {
+          "name": "Olamiji Rasheed",
+          "url": "https://open.spotify.com/artist/797ilaBFnTzTvavwB225LX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 394000,
+      "name": "Hallelujah Forever II",
+      "url": "https://open.spotify.com/track/6EvVoIoVcau7a9XdcpBrA6"
     },
     {
       "album": {
@@ -3298,6 +3374,24 @@
       "duration_ms": 520293,
       "name": "Jesus, Lamb Of God - Live",
       "url": "https://open.spotify.com/track/08nS6fLDRnrMH9k5JxT6hr"
+    },
+    {
+      "album": {
+        "name": "Jesus, You\u2019re My Peace (Live)",
+        "url": "https://open.spotify.com/album/0HAE9paL9pORgietnD2laN"
+      },
+      "artists": [
+        {
+          "name": "Prospa Ochimana",
+          "url": "https://open.spotify.com/artist/4tFkCYyWjDUXCHKqBpqw4g"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 541920,
+      "name": "Jesus, You\u2019re My Peace - Live",
+      "url": "https://open.spotify.com/track/5v9S0OiiHYh8AuBON7wXVQ"
     },
     {
       "album": {
@@ -5536,7 +5630,7 @@
       ],
       "date_added": "2026-03-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 756198,
       "name": "Revelations 7 - Live",
       "url": "https://open.spotify.com/track/2MiUaD8WJxxCWt30Q2FPYa"
@@ -5986,7 +6080,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 414041,
       "name": "Stands Forever - Live",
       "url": "https://open.spotify.com/track/4Xi2LclZmoo8RyKwy8f15Y"
@@ -6322,6 +6416,24 @@
       "duration_ms": 254328,
       "name": "The River of God (Spontaneous Worship)",
       "url": "https://open.spotify.com/track/6Su3RQXSE6EM0Y7yjP2ZdB"
+    },
+    {
+      "album": {
+        "name": "The Same Man (Live)",
+        "url": "https://open.spotify.com/album/74V3oX1Gk3WWtbJz53FzHC"
+      },
+      "artists": [
+        {
+          "name": "Busi Sibiya",
+          "url": "https://open.spotify.com/artist/4Socq1uqmPOvJoneN5NiFe"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 388000,
+      "name": "The Same Man - Live",
+      "url": "https://open.spotify.com/track/2eqHg80eRRnow7dSSWQkUX"
     },
     {
       "album": {
@@ -7500,6 +7612,24 @@
       "duration_ms": 442566,
       "name": "You I Live For - Live at Bliss Experience",
       "url": "https://open.spotify.com/track/2lgTUPSsNM3okBb4mZ7Nx1"
+    },
+    {
+      "album": {
+        "name": "You Never Change (Live)",
+        "url": "https://open.spotify.com/album/2e2ohLMDETEoAhLs9WT4Lu"
+      },
+      "artists": [
+        {
+          "name": "Elijah Oyelade",
+          "url": "https://open.spotify.com/artist/2oRaSHeT9xVpXFvon3U4ak"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 449293,
+      "name": "You Never Change - Live",
+      "url": "https://open.spotify.com/track/5SQVEENqTJge9XHpBk3LXL"
     },
     {
       "album": {

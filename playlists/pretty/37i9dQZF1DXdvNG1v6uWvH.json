@@ -43,22 +43,22 @@
     {
       "added_at": "2026-12-04 00:00:08",
       "album": {
-        "name": "industry plant",
-        "url": "https://open.spotify.com/album/15Qu3q9yaElkp9GkmrdZyY"
+        "name": "I Am What I Am (Expanded Version)",
+        "url": "https://open.spotify.com/album/1ofSfL2Ifob1ykg2H2AuxK"
       },
       "artists": [
         {
-          "name": "miki",
-          "url": "https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6"
+          "name": "Kirk Franklin",
+          "url": "https://open.spotify.com/artist/4akybxRTGHJZ1DXjLhJ1qu"
         },
         {
-          "name": "Milky",
-          "url": "https://open.spotify.com/artist/5AvCP5qzxTmk4cQmh0SUEw"
+          "name": "GloRilla",
+          "url": "https://open.spotify.com/artist/2qoQgPAilErOKCwE2Y8wOG"
         }
       ],
-      "duration_ms": 120819,
-      "name": "tu d\u00e9gages (JTWYA)",
-      "url": "https://open.spotify.com/track/0aZo8TuwB16RgW698iyGsx"
+      "duration_ms": 166633,
+      "name": "This Time (with GloRilla)",
+      "url": "https://open.spotify.com/track/5dTUMT4fXNTHS8U7Dux7Pw"
     },
     {
       "added_at": "2026-12-04 00:00:08",
@@ -75,6 +75,26 @@
       "duration_ms": 237840,
       "name": "DON'T LET ME",
       "url": "https://open.spotify.com/track/0E74mDWPO574lGyLY4RYjN"
+    },
+    {
+      "added_at": "2026-12-04 00:00:08",
+      "album": {
+        "name": "industry plant",
+        "url": "https://open.spotify.com/album/15Qu3q9yaElkp9GkmrdZyY"
+      },
+      "artists": [
+        {
+          "name": "miki",
+          "url": "https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6"
+        },
+        {
+          "name": "Milky",
+          "url": "https://open.spotify.com/artist/5AvCP5qzxTmk4cQmh0SUEw"
+        }
+      ],
+      "duration_ms": 120819,
+      "name": "tu d\u00e9gages (JTWYA)",
+      "url": "https://open.spotify.com/track/0aZo8TuwB16RgW698iyGsx"
     },
     {
       "added_at": "2026-12-04 00:00:08",
@@ -131,22 +151,6 @@
     {
       "added_at": "2026-12-04 00:00:08",
       "album": {
-        "name": "B-Sides & Rarities",
-        "url": "https://open.spotify.com/album/42aoHA0WkOfyNovdpy3HMs"
-      },
-      "artists": [
-        {
-          "name": "5 Seconds of Summer",
-          "url": "https://open.spotify.com/artist/5Rl15oVamLq7FbSb0NNBNy"
-        }
-      ],
-      "duration_ms": 221107,
-      "name": "Try Hard",
-      "url": "https://open.spotify.com/track/6YDJ0rTJ2IsZIOElq7I5BQ"
-    },
-    {
-      "added_at": "2026-12-04 00:00:08",
-      "album": {
         "name": "Blue Lotus",
         "url": "https://open.spotify.com/album/1j0BncCxsiSE1HUlE4TKKa"
       },
@@ -167,18 +171,18 @@
     {
       "added_at": "2026-12-04 00:00:08",
       "album": {
-        "name": "Portal (The Otherside)",
-        "url": "https://open.spotify.com/album/0ZFDP9AMruebDwTTP3Qxzc"
+        "name": "B-Sides & Rarities",
+        "url": "https://open.spotify.com/album/42aoHA0WkOfyNovdpy3HMs"
       },
       "artists": [
         {
-          "name": "Balu Brigada",
-          "url": "https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2"
+          "name": "5 Seconds of Summer",
+          "url": "https://open.spotify.com/artist/5Rl15oVamLq7FbSb0NNBNy"
         }
       ],
-      "duration_ms": 128000,
-      "name": "But I Do",
-      "url": "https://open.spotify.com/track/4pcWpybtfsl6aHjpQdLW4N"
+      "duration_ms": 221107,
+      "name": "Try Hard",
+      "url": "https://open.spotify.com/track/6YDJ0rTJ2IsZIOElq7I5BQ"
     },
     {
       "added_at": "2026-12-04 00:00:08",
@@ -199,6 +203,22 @@
     {
       "added_at": "2026-12-04 00:00:08",
       "album": {
+        "name": "Portal (The Otherside)",
+        "url": "https://open.spotify.com/album/0ZFDP9AMruebDwTTP3Qxzc"
+      },
+      "artists": [
+        {
+          "name": "Balu Brigada",
+          "url": "https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2"
+        }
+      ],
+      "duration_ms": 128000,
+      "name": "But I Do",
+      "url": "https://open.spotify.com/track/4pcWpybtfsl6aHjpQdLW4N"
+    },
+    {
+      "added_at": "2026-12-04 00:00:08",
+      "album": {
         "name": "Big Believer",
         "url": "https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq"
       },
@@ -208,9 +228,33 @@
           "url": "https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 3",
+      "duration_ms": 199862,
+      "name": "Remote Control",
       "url": "https://open.spotify.com/track/5MAa4suys2YASzXidVgImO"
+    },
+    {
+      "added_at": "2026-12-04 00:00:08",
+      "album": {
+        "name": "Out Of Time (#SaveSoil)",
+        "url": "https://open.spotify.com/album/2GvrD1JJnzWCK62RUiLkbb"
+      },
+      "artists": [
+        {
+          "name": "Sid Sriram",
+          "url": "https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN"
+        },
+        {
+          "name": "Baby Rose",
+          "url": "https://open.spotify.com/artist/6Z4JcgqrqgysyHIPRtDIHo"
+        },
+        {
+          "name": "WondaGurl",
+          "url": "https://open.spotify.com/artist/43Pidv3EujM1Q6woVw4Jy0"
+        }
+      ],
+      "duration_ms": 147938,
+      "name": "Out Of Time (#SaveSoil)",
+      "url": "https://open.spotify.com/track/5zu8g394hxQMV61bpbRU7g"
     },
     {
       "added_at": "2026-12-04 00:00:08",
@@ -227,6 +271,26 @@
       "duration_ms": 189868,
       "name": "When I'm With You I Fade Away",
       "url": "https://open.spotify.com/track/3zrbSXhP1rMT3Q1VFORBwK"
+    },
+    {
+      "added_at": "2026-12-04 00:00:08",
+      "album": {
+        "name": "CANDELA",
+        "url": "https://open.spotify.com/album/1ydx8dgUaHteMYSrQbZbvR"
+      },
+      "artists": [
+        {
+          "name": "YOVNGCHIMI",
+          "url": "https://open.spotify.com/artist/4aSlfXDn9R60UlbZEboBUy"
+        },
+        {
+          "name": "Rauw Alejandro",
+          "url": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
+        }
+      ],
+      "duration_ms": 214716,
+      "name": "CANDELA",
+      "url": "https://open.spotify.com/track/3Ax3SHv0xfaaB2pcwDxiVD"
     },
     {
       "added_at": "2026-12-04 00:00:08",
@@ -263,22 +327,18 @@
     {
       "added_at": "2026-12-04 00:00:08",
       "album": {
-        "name": "I Am What I Am (Expanded Version)",
-        "url": "https://open.spotify.com/album/1ofSfL2Ifob1ykg2H2AuxK"
+        "name": "FRESH (Deluxe)",
+        "url": "https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP"
       },
       "artists": [
         {
-          "name": "Kirk Franklin",
-          "url": "https://open.spotify.com/artist/4akybxRTGHJZ1DXjLhJ1qu"
-        },
-        {
-          "name": "GloRilla",
-          "url": "https://open.spotify.com/artist/2qoQgPAilErOKCwE2Y8wOG"
+          "name": "Lil Baby",
+          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
         }
       ],
-      "duration_ms": 166633,
-      "name": "This Time (with GloRilla)",
-      "url": "https://open.spotify.com/track/5dTUMT4fXNTHS8U7Dux7Pw"
+      "duration_ms": 170666,
+      "name": "Mr. Do Something",
+      "url": "https://open.spotify.com/track/2c8pFKqUwECpdUCdiSDOwq"
     },
     {
       "added_at": "2026-12-04 00:00:08",
@@ -472,8 +532,8 @@
           "url": "https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 4",
+      "duration_ms": 166000,
+      "name": "ur over reactin",
       "url": "https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7"
     },
     {

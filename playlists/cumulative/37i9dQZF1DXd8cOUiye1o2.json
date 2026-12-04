@@ -3209,6 +3209,24 @@
     },
     {
       "album": {
+        "name": "Barsan Laagi",
+        "url": "https://open.spotify.com/album/6R3xUk2vxyZVtQAcamq7kA"
+      },
+      "artists": [
+        {
+          "name": "Keshav Tyohar",
+          "url": "https://open.spotify.com/artist/4K2l6pikW66DDwViUWSUpS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176923,
+      "name": "Barsan Laagi",
+      "url": "https://open.spotify.com/track/2uCnci02FgIHWvs4GFOoOc"
+    },
+    {
+      "album": {
         "name": "Bas Ek Dhadak (From \"Dhadak 2\")",
         "url": "https://open.spotify.com/album/3cDh6q8DISkIjX7sahQU8T"
       },
@@ -4267,6 +4285,36 @@
     },
     {
       "album": {
+        "name": "Bindaasiyaan",
+        "url": "https://open.spotify.com/album/14xK4gucpguLaU4oqLI2zG"
+      },
+      "artists": [
+        {
+          "name": "Siddharth Mahadevan",
+          "url": "https://open.spotify.com/artist/7hwEGO7U6JwQ7M1teoO8GW"
+        },
+        {
+          "name": "Souumil",
+          "url": "https://open.spotify.com/artist/2PZfVEEMQs0qMtk8fQodwz"
+        },
+        {
+          "name": "Tanishk Nabar",
+          "url": "https://open.spotify.com/artist/0yiwqCdJwvCHjlTuZ7OilT"
+        },
+        {
+          "name": "Anusha Mani",
+          "url": "https://open.spotify.com/artist/03yzClwzHK7M7wiQMQixry"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204832,
+      "name": "Bindaasiyaan",
+      "url": "https://open.spotify.com/track/4HgPsH7SNR0IC1f1gwPfaS"
+    },
+    {
+      "album": {
         "name": "Birha",
         "url": "https://open.spotify.com/album/0kAAQTEEYsQ162uDSs0ncv"
       },
@@ -4552,7 +4600,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 369743,
       "name": "Bulaye Chhathi Maa - From \"Yeh Prem Mol Liya\"",
       "url": "https://open.spotify.com/track/7CKyzLr5rGzuAbpQVx0OPC"
@@ -9616,7 +9664,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 148666,
       "name": "Gunmaaster G9 (Title Track) (From \"Gunmaaster G9\")",
       "url": "https://open.spotify.com/track/550QdSdlVfMrptQQ7h7t58"
@@ -9780,7 +9828,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 202921,
       "name": "Haan Kardi - From \"Suryaa\"",
       "url": "https://open.spotify.com/track/2iuSt4lccc1PRd391lYuPz"
@@ -13580,6 +13628,28 @@
     {
       "album": {
         "name": "Jiyara",
+        "url": "https://open.spotify.com/album/4f0siNX58YNzkp3AvLF6qu"
+      },
+      "artists": [
+        {
+          "name": "Alesso",
+          "url": "https://open.spotify.com/artist/4AVFqumd2ogHFlRbKIjp1t"
+        },
+        {
+          "name": "Shreya Ghoshal",
+          "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212307,
+      "name": "Jiyara",
+      "url": "https://open.spotify.com/track/486BV3q4IqkBkPhaJO7Uwc"
+    },
+    {
+      "album": {
+        "name": "Jiyara",
         "url": "https://open.spotify.com/album/2a3XGuHHVE4XszjFI7Qxgw"
       },
       "artists": [
@@ -14232,6 +14302,36 @@
       "duration_ms": 327500,
       "name": "Kahaan Jaayenge?",
       "url": "https://open.spotify.com/track/4YB7MeEEup4qFS6cclgnPd"
+    },
+    {
+      "album": {
+        "name": "Kahaani",
+        "url": "https://open.spotify.com/album/5HCOAYyUzOcunXjssWTuj7"
+      },
+      "artists": [
+        {
+          "name": "Krish Mondal",
+          "url": "https://open.spotify.com/artist/3JGOBJUPbwIb3fri0dcqbt"
+        },
+        {
+          "name": "Kishore Mondal",
+          "url": "https://open.spotify.com/artist/6RHkm1pS4aeURu2w9jDaPX"
+        },
+        {
+          "name": "Shafaat Ali",
+          "url": "https://open.spotify.com/artist/0yo4hq252dnqbVxVU7RGrT"
+        },
+        {
+          "name": "A.M. Turaz",
+          "url": "https://open.spotify.com/artist/7uvFUOwVvse3izyeVufnl9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200571,
+      "name": "Kahaani",
+      "url": "https://open.spotify.com/track/53sL61CrawtWlEMuf51Yrk"
     },
     {
       "album": {
@@ -20162,6 +20262,24 @@
       "duration_ms": 163892,
       "name": "Nindiya",
       "url": "https://open.spotify.com/track/6Zr12i0fWk3HvhDH3NS2jn"
+    },
+    {
+      "album": {
+        "name": "Nisaar",
+        "url": "https://open.spotify.com/album/0aw9nQ4IgsDsqwYznP8hjn"
+      },
+      "artists": [
+        {
+          "name": "Sanjana Devarajan",
+          "url": "https://open.spotify.com/artist/3kWyp6jo8u9mSrg4q5dxRr"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138927,
+      "name": "Nisaar",
+      "url": "https://open.spotify.com/track/5A0IqpHRnvFkxwnJMGrd1l"
     },
     {
       "album": {
@@ -30480,7 +30598,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 214444,
       "name": "Yaad Tu Aaya - From \"Parivarik ManuRanjan\"",
       "url": "https://open.spotify.com/track/6U1tEtqsyIrGUlHskzNqzZ"
@@ -30970,7 +31088,7 @@
       ],
       "date_added": "2026-09-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 306818,
       "name": "Yeh Prem Mol Liya Title Track - From \"Yeh Prem Mol Liya\"",
       "url": "https://open.spotify.com/track/3JvD4HC5eiJXG7xK15ARw5"

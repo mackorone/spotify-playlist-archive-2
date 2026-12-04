@@ -25190,6 +25190,24 @@
     {
       "album": {
         "name": "Everybody",
+        "url": "https://open.spotify.com/album/17rMXvQYiPF6Rx3JXTuxkl"
+      },
+      "artists": [
+        {
+          "name": "Mell Hall",
+          "url": "https://open.spotify.com/artist/1EzMBKiEO3rQbvnNxLK6HZ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151267,
+      "name": "Everybody",
+      "url": "https://open.spotify.com/track/31OdA0Ga9KhG31Fvzzoxkw"
+    },
+    {
+      "album": {
+        "name": "Everybody",
         "url": "https://open.spotify.com/album/4ZCj0fAQM8WbSuqvnHT4J7"
       },
       "artists": [
@@ -31232,7 +31250,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 198607,
       "name": "Gabriel",
       "url": "https://open.spotify.com/track/4K4Otf7lnNE8udfSY13srA"
@@ -82535,6 +82553,28 @@
     },
     {
       "album": {
+        "name": "This Boy's In Love (GURPAAL\u2019S Foreverafter Remix)",
+        "url": "https://open.spotify.com/album/6OLPXrthofQiuXAXy3DMW4"
+      },
+      "artists": [
+        {
+          "name": "The Presets",
+          "url": "https://open.spotify.com/artist/1zTAQ6zkGz2L2i6lfR30EX"
+        },
+        {
+          "name": "GURPAAL",
+          "url": "https://open.spotify.com/artist/5cSb2xI75Xj5x2dsyzkoGD"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236363,
+      "name": "This Boy's In Love - GURPAAL\u2019S Foreverafter Remix",
+      "url": "https://open.spotify.com/track/3o2DefQe17bJxQ0CwYddxr"
+    },
+    {
+      "album": {
         "name": "Acopia",
         "url": "https://open.spotify.com/album/4GPuQErhhqHW8xVgOVyhjb"
       },
@@ -84266,24 +84306,6 @@
       "duration_ms": 260194,
       "name": "Toys",
       "url": "https://open.spotify.com/track/4kvlc8CUlIxiqZP3Z2TSUG"
-    },
-    {
-      "album": {
-        "name": "We Shouldn\u2019t Party",
-        "url": "https://open.spotify.com/album/5q0zmMcXEaixkcrcwmlIuE"
-      },
-      "artists": [
-        {
-          "name": "oskar med k",
-          "url": "https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ"
-        }
-      ],
-      "date_added": "2026-12-03",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 4",
-      "url": "https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6"
     },
     {
       "album": {
@@ -88564,6 +88586,32 @@
       "duration_ms": 128437,
       "name": "We Should Get Lost",
       "url": "https://open.spotify.com/track/6i2dcVvDPfHp8EkrPf21bD"
+    },
+    {
+      "album": {
+        "name": "We Shouldn\u2019t Party",
+        "url": "https://open.spotify.com/album/5q0zmMcXEaixkcrcwmlIuE"
+      },
+      "artists": [
+        {
+          "name": "oskar med k",
+          "url": "https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ"
+        },
+        {
+          "name": "Killen.",
+          "url": "https://open.spotify.com/artist/0faVSLrVTvEXkpSVBUQ3Wt"
+        },
+        {
+          "name": "KURT.",
+          "url": "https://open.spotify.com/artist/3fuEM4uMji5Jt4aLtabj3F"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266118,
+      "name": "We Shouldn't Party",
+      "url": "https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6"
     },
     {
       "album": {

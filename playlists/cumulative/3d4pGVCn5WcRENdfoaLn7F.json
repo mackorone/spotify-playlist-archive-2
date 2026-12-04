@@ -8445,6 +8445,24 @@
     },
     {
       "album": {
+        "name": "You Have To Know",
+        "url": "https://open.spotify.com/album/1U5AF1nIfxDw87PUIqsdyg"
+      },
+      "artists": [
+        {
+          "name": "Mike Power",
+          "url": "https://open.spotify.com/artist/6o38TL7BKpRI2FF4ohlo6b"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164782,
+      "name": "You Have To Know",
+      "url": "https://open.spotify.com/track/1lPyg53yaQ0jtjIMPgwUUo"
+    },
+    {
+      "album": {
         "name": "You See Me as an Artist",
         "url": "https://open.spotify.com/album/0PjyoYmAqYGlL26PcijTeK"
       },

@@ -11713,6 +11713,24 @@
     },
     {
       "album": {
+        "name": "Now Its Time EP",
+        "url": "https://open.spotify.com/album/1v1aS4SusXnTV5BBKHdvEo"
+      },
+      "artists": [
+        {
+          "name": "Leyo",
+          "url": "https://open.spotify.com/artist/4AF8mOroQTHChfzH7GJ94p"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183065,
+      "name": "Now Its Time",
+      "url": "https://open.spotify.com/track/2Zd7qrFXq3hhSEELRXDTzK"
+    },
+    {
+      "album": {
         "name": "Now Or Never (Gregor Salto Remixes)",
         "url": "https://open.spotify.com/album/3Gx4XYnvDECJEMRfEi0n2p"
       },
@@ -16920,24 +16938,6 @@
       "duration_ms": 174735,
       "name": "Tracey in My Room",
       "url": "https://open.spotify.com/track/7B6qq76lHzyaVAuUOyN0tn"
-    },
-    {
-      "album": {
-        "name": "Now Its Time EP",
-        "url": "https://open.spotify.com/album/1v1aS4SusXnTV5BBKHdvEo"
-      },
-      "artists": [
-        {
-          "name": "Leyo",
-          "url": "https://open.spotify.com/artist/4AF8mOroQTHChfzH7GJ94p"
-        }
-      ],
-      "date_added": "2026-12-03",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 1",
-      "url": "https://open.spotify.com/track/2Zd7qrFXq3hhSEELRXDTzK"
     },
     {
       "album": {

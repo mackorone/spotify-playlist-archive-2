@@ -2815,6 +2815,28 @@
     },
     {
       "album": {
+        "name": "ABIKU",
+        "url": "https://open.spotify.com/album/5fnKl1cxIHMmEhTv2RpxF0"
+      },
+      "artists": [
+        {
+          "name": "ODUMODUBLVCK",
+          "url": "https://open.spotify.com/artist/3LOm0AZjpwVQebvkyanjDy"
+        },
+        {
+          "name": "mgk",
+          "url": "https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152733,
+      "name": "ABIKU",
+      "url": "https://open.spotify.com/track/3Fm2esc2BryN2a6hs5Liby"
+    },
+    {
+      "album": {
         "name": "ABILITY (with Medikal & beatzvampire)",
         "url": "https://open.spotify.com/album/2JFCHtwOJ6WkiUtV2i4AiP"
       },
@@ -33918,7 +33940,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 147539,
       "name": "detty decemba",
       "url": "https://open.spotify.com/track/2xemUae3IA0SlPUqIdawjv"
@@ -44100,6 +44122,28 @@
       "duration_ms": 135549,
       "name": "Fast and Furious",
       "url": "https://open.spotify.com/track/6sQFO5Gh7MTJkBhuhrLab0"
+    },
+    {
+      "album": {
+        "name": "Euphoria",
+        "url": "https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW"
+      },
+      "artists": [
+        {
+          "name": "Zinoleesky",
+          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
+        },
+        {
+          "name": "Adekunle Gold",
+          "url": "https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146000,
+      "name": "Fast Fast (feat. Adekunle Gold)",
+      "url": "https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW"
     },
     {
       "album": {
@@ -74035,6 +74079,44 @@
     },
     {
       "album": {
+        "name": "Back Like Umqolo",
+        "url": "https://open.spotify.com/album/2eDBGL1oAMLCHbV1xx2M3k"
+      },
+      "artists": [
+        {
+          "name": "Lady Du",
+          "url": "https://open.spotify.com/artist/1eQJUHJRurFXGd3j8i8W4x"
+        },
+        {
+          "name": "LeeMcKrazy",
+          "url": "https://open.spotify.com/artist/5vFGtc23dtvt3f7FSK7vtg"
+        },
+        {
+          "name": "Mthetho The Law",
+          "url": "https://open.spotify.com/artist/2tM44Z00h7cyd3NkHfUmqz"
+        },
+        {
+          "name": "El.Stephano",
+          "url": "https://open.spotify.com/artist/0tY7AbZffD5QWpNNRy2XT4"
+        },
+        {
+          "name": "Smillz",
+          "url": "https://open.spotify.com/artist/6fVGXBeRfl43oOicVZaMJ7"
+        },
+        {
+          "name": "Reign Racks",
+          "url": "https://open.spotify.com/artist/1zptEeXxvqoIGjily6wUgI"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 417422,
+      "name": "Khuphuka Wena",
+      "url": "https://open.spotify.com/track/03wawoLeJcLICWhh1HN0RH"
+    },
+    {
+      "album": {
         "name": "Kick Weh",
         "url": "https://open.spotify.com/album/6NUcD00VzMs6R25dWQOHMJ"
       },
@@ -86182,7 +86264,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 169431,
       "name": "MAMACOSA II.",
       "url": "https://open.spotify.com/track/4AynNdeuuz57gMQrIK2pCJ"
@@ -92006,6 +92088,24 @@
       "duration_ms": 204486,
       "name": "Most High (Koko Jabele)",
       "url": "https://open.spotify.com/track/6mLIN5ou0oIZdvcmPeBJoo"
+    },
+    {
+      "album": {
+        "name": "FRESH (Deluxe)",
+        "url": "https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP"
+      },
+      "artists": [
+        {
+          "name": "Lil Baby",
+          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210054,
+      "name": "Most Highest",
+      "url": "https://open.spotify.com/track/6gjEK2dfUFIEmq1rrQEmO8"
     },
     {
       "album": {
@@ -144816,42 +144916,6 @@
       "duration_ms": 0,
       "name": "Track 1",
       "url": "https://open.spotify.com/track/61j282lTW0Q2F2Zl7MDQZ9"
-    },
-    {
-      "album": {
-        "name": "Back Like Umqolo",
-        "url": "https://open.spotify.com/album/2eDBGL1oAMLCHbV1xx2M3k"
-      },
-      "artists": [
-        {
-          "name": "Lady Du",
-          "url": "https://open.spotify.com/artist/1eQJUHJRurFXGd3j8i8W4x"
-        }
-      ],
-      "date_added": "2026-12-04",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 3",
-      "url": "https://open.spotify.com/track/03wawoLeJcLICWhh1HN0RH"
-    },
-    {
-      "album": {
-        "name": "Euphoria",
-        "url": "https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW"
-      },
-      "artists": [
-        {
-          "name": "Zinoleesky",
-          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
-        }
-      ],
-      "date_added": "2026-12-04",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 7",
-      "url": "https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW"
     },
     {
       "album": {

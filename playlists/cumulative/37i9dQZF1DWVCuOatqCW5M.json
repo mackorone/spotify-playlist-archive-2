@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "Latest music from Dhvani Bhanushali, Banjaare, Faheem Abdullah and more.",
+  "description": "Latest music from Arjun Kanungo, Shreya Ghoshal, Alesso and more.",
   "name": "New Music Friday I-Pop ",
   "tracks": [
     {
@@ -918,7 +918,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 315125,
       "name": "Aankhein",
       "url": "https://open.spotify.com/track/0Y0qi12uVrC1aTvZ0edihf"
@@ -4194,7 +4194,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 236146,
       "name": "Bairi Piya",
       "url": "https://open.spotify.com/track/7J3gWwFF84eXhB6Ek4ry4N"
@@ -6346,6 +6346,36 @@
       "duration_ms": 206729,
       "name": "Bin Tere",
       "url": "https://open.spotify.com/track/3HmkI0yLP6fE6wPrjjTnWJ"
+    },
+    {
+      "album": {
+        "name": "Bindaasiyaan",
+        "url": "https://open.spotify.com/album/14xK4gucpguLaU4oqLI2zG"
+      },
+      "artists": [
+        {
+          "name": "Siddharth Mahadevan",
+          "url": "https://open.spotify.com/artist/7hwEGO7U6JwQ7M1teoO8GW"
+        },
+        {
+          "name": "Souumil",
+          "url": "https://open.spotify.com/artist/2PZfVEEMQs0qMtk8fQodwz"
+        },
+        {
+          "name": "Tanishk Nabar",
+          "url": "https://open.spotify.com/artist/0yiwqCdJwvCHjlTuZ7OilT"
+        },
+        {
+          "name": "Anusha Mani",
+          "url": "https://open.spotify.com/artist/03yzClwzHK7M7wiQMQixry"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204832,
+      "name": "Bindaasiyaan",
+      "url": "https://open.spotify.com/track/4HgPsH7SNR0IC1f1gwPfaS"
     },
     {
       "album": {
@@ -9786,7 +9816,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 201818,
       "name": "Dhoond",
       "url": "https://open.spotify.com/track/7fGPb53JPKWVYtofXWK3p2"
@@ -12604,7 +12634,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 191137,
       "name": "Fidaa",
       "url": "https://open.spotify.com/track/5aOqR3rARrphu3psXX5rfo"
@@ -13278,7 +13308,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 137823,
       "name": "Ghoomariya",
       "url": "https://open.spotify.com/track/1kWxIW2RDWs2bIaYINJ3TW"
@@ -16059,6 +16089,28 @@
     },
     {
       "album": {
+        "name": "Husna",
+        "url": "https://open.spotify.com/album/4NYkzz9vtMoXKMAJQDU9Ro"
+      },
+      "artists": [
+        {
+          "name": "Manan Bhardwaj",
+          "url": "https://open.spotify.com/artist/3pQ4aA7dkolyjUAMrVScgh"
+        },
+        {
+          "name": "Ismail Langa Group",
+          "url": "https://open.spotify.com/artist/7GQcLAy9ktR1kwQMCUz9vB"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190033,
+      "name": "Husna",
+      "url": "https://open.spotify.com/track/67I4Wotmfl5oFEJ62Z9Puw"
+    },
+    {
+      "album": {
         "name": "Huzoor Mera",
         "url": "https://open.spotify.com/album/0M3lL4ubd1jYI9fiAF7B3X"
       },
@@ -16434,6 +16486,36 @@
       "duration_ms": 153068,
       "name": "Inni Soni",
       "url": "https://open.spotify.com/track/1Q3XjrxCIFg5CRjsCeRjn8"
+    },
+    {
+      "album": {
+        "name": "Insaaniyat (From \"Bhoomi 2026\")",
+        "url": "https://open.spotify.com/album/5dUdA6128yNrl19XhDHCby"
+      },
+      "artists": [
+        {
+          "name": "Prithvi Gandharv",
+          "url": "https://open.spotify.com/artist/5mXxFxVsphnPepnqhgBBhs"
+        },
+        {
+          "name": "Sonu Nigam",
+          "url": "https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2"
+        },
+        {
+          "name": "Salim\u2013Sulaiman",
+          "url": "https://open.spotify.com/artist/6ohaQzKaXrobAL8paLSaxq"
+        },
+        {
+          "name": "Shraddha Pandit",
+          "url": "https://open.spotify.com/artist/4rhk6lDh2srdV1a1qmIqGa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 392520,
+      "name": "Insaaniyat (From \"Bhoomi 2026\")",
+      "url": "https://open.spotify.com/track/46pYKnPhlmPKRW8Bh8FMls"
     },
     {
       "album": {
@@ -19382,6 +19464,28 @@
     {
       "album": {
         "name": "Jiyara",
+        "url": "https://open.spotify.com/album/4f0siNX58YNzkp3AvLF6qu"
+      },
+      "artists": [
+        {
+          "name": "Alesso",
+          "url": "https://open.spotify.com/artist/4AVFqumd2ogHFlRbKIjp1t"
+        },
+        {
+          "name": "Shreya Ghoshal",
+          "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212307,
+      "name": "Jiyara",
+      "url": "https://open.spotify.com/track/486BV3q4IqkBkPhaJO7Uwc"
+    },
+    {
+      "album": {
+        "name": "Jiyara",
         "url": "https://open.spotify.com/album/2a3XGuHHVE4XszjFI7Qxgw"
       },
       "artists": [
@@ -20330,6 +20434,36 @@
       "duration_ms": 121143,
       "name": "Kahaan Jaana Hai",
       "url": "https://open.spotify.com/track/6Wz13vEIm95L36H4cmwoRM"
+    },
+    {
+      "album": {
+        "name": "Kahaani",
+        "url": "https://open.spotify.com/album/5HCOAYyUzOcunXjssWTuj7"
+      },
+      "artists": [
+        {
+          "name": "Krish Mondal",
+          "url": "https://open.spotify.com/artist/3JGOBJUPbwIb3fri0dcqbt"
+        },
+        {
+          "name": "Kishore Mondal",
+          "url": "https://open.spotify.com/artist/6RHkm1pS4aeURu2w9jDaPX"
+        },
+        {
+          "name": "Shafaat Ali",
+          "url": "https://open.spotify.com/artist/0yo4hq252dnqbVxVU7RGrT"
+        },
+        {
+          "name": "A.M. Turaz",
+          "url": "https://open.spotify.com/artist/7uvFUOwVvse3izyeVufnl9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200571,
+      "name": "Kahaani",
+      "url": "https://open.spotify.com/track/53sL61CrawtWlEMuf51Yrk"
     },
     {
       "album": {
@@ -25968,7 +26102,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 164745,
       "name": "Mastiyaan",
       "url": "https://open.spotify.com/track/6xsx7YNjn1um2UHGMw9Yn7"
@@ -28920,6 +29054,28 @@
       "duration_ms": 149433,
       "name": "Naughty Balam",
       "url": "https://open.spotify.com/track/5T7NbWjbUyofEtGY3sL5eI"
+    },
+    {
+      "album": {
+        "name": "Naughty Gyal",
+        "url": "https://open.spotify.com/album/7tzRLK4YC6G59YIRjmG2as"
+      },
+      "artists": [
+        {
+          "name": "Arjun Kanungo",
+          "url": "https://open.spotify.com/artist/3bAFvRjPZrpRz9Ox1sElQa"
+        },
+        {
+          "name": "Banx & Ranx",
+          "url": "https://open.spotify.com/artist/2uFC1dAj5b0YU7vulKNZ0p"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151200,
+      "name": "Naughty Gyal",
+      "url": "https://open.spotify.com/track/27oNDjvT0d9wYsHq1eG5Ym"
     },
     {
       "album": {

@@ -9162,7 +9162,7 @@
       ],
       "date_added": "2023-01-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 138000,
       "name": "It's just a phase",
       "url": "https://open.spotify.com/track/1lbU8i2RPO0DKGWCzkjdDP"
@@ -12068,6 +12068,24 @@
       "duration_ms": 138657,
       "name": "moonmilk",
       "url": "https://open.spotify.com/track/1hse9zteQhsyMnASrJWXJr"
+    },
+    {
+      "album": {
+        "name": "moontide",
+        "url": "https://open.spotify.com/album/1tj1NdwZUncUGGAvWnLV4A"
+      },
+      "artists": [
+        {
+          "name": "new vibe",
+          "url": "https://open.spotify.com/artist/4opkbCiRUcXTOudZGFZAeo"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144288,
+      "name": "moontide",
+      "url": "https://open.spotify.com/track/1v1wLL8fLSKZfGtepL2CYL"
     },
     {
       "album": {
@@ -21370,7 +21388,7 @@
       ],
       "date_added": "2026-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 134121,
       "name": "Trying",
       "url": "https://open.spotify.com/track/2qJFQSEsquzkTsfoD0RHcz"
@@ -22954,7 +22972,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-23",
+      "date_removed": null,
       "duration_ms": 130660,
       "name": "Winter Postcards",
       "url": "https://open.spotify.com/track/3iQWv46fN8B5R9vwckT6SA"

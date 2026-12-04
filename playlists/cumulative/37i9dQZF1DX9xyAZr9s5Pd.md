@@ -2,9 +2,9 @@
 
 ### [Indie Andinos](https://open.spotify.com/playlist/37i9dQZF1DX9xyAZr9s5Pd)
 
-> ¡Estos son los nombres que amplifican el sonido indie de los Andes! Foto: Greccia y Sotomonte
+> ¡Estos son los nombres que amplifican el sonido indie de los Andes! Foto: Irepelusa
 
-174 songs - 9 hr 48 min
+175 songs - 9 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -156,6 +156,7 @@
 | [Siempre Hago Lo Que Quiero](https://open.spotify.com/track/1vplR8zbm1rQWYskepMvtb) | [Clara Yolks](https://open.spotify.com/artist/7EGQpkwkyAgaJSgnRGHJ59), [Duplat](https://open.spotify.com/artist/74Bgwc5zD9KyNHiMqy2QJO) | [Siempre Hago Lo Que Quiero](https://open.spotify.com/album/0FOVQGRKiBAXNRc0nPg2Tt) | 3:44 | 2023-09-22 | 2024-03-02 |
 | [Sigo](https://open.spotify.com/track/55zNzKBlbbSBMKmeDAuq3I) | [Ana Sanz](https://open.spotify.com/artist/1wFieEqzZtcjkSIHtVk2YD) | [Sigo](https://open.spotify.com/album/3Zrd8cJji2EZsKcO4loQ6K) | 3:19 | 2026-03-18 | 2026-03-27 |
 | [Sin Ver Atrás](https://open.spotify.com/track/2oYKAFupDHhwwapxL1cpRP) | [Ana Sanz](https://open.spotify.com/artist/1wFieEqzZtcjkSIHtVk2YD) | [Sin Ver Atrás](https://open.spotify.com/album/6Y1W7lugESNbYiLuqOSQK9) | 4:04 | 2026-03-18 | 2026-03-27 |
+| [SOLO QUIERO TUS BESOS](https://open.spotify.com/track/5cpDHKlrXTG4ROfR985X7H) | [Irepelusa](https://open.spotify.com/artist/3KaNWDYObY73SDpcZBRzuw) | [SOLO QUIERO TUS BESOS](https://open.spotify.com/album/5a8dcV1nmTI3g3TlD2dxBM) | 3:06 | 2026-12-04 |  |
 | [Souvenir, Pt\. 1](https://open.spotify.com/track/3D7rpYcDzVVTu6bN7is1Ga) | [Piel Camaleón](https://open.spotify.com/artist/1cfJThcgMhg9IU5kYVhUbq) | [Souvenir](https://open.spotify.com/album/4Gs5BxNDabBlz281OcxFYO) | 2:10 | 2024-03-01 | 2025-03-08 |
 | [Suficiente](https://open.spotify.com/track/1tHIfjP3YPkoTLLTmW0BUP) | [Gran Radio Riviera](https://open.spotify.com/artist/3RUegLawnCVTlcsbFk6fUq), [YIYI](https://open.spotify.com/artist/7AN8elJtTMhsDuKjTZOYKZ) | [0\-800 HOY](https://open.spotify.com/album/6GzCj4kV2236LdiDBg6VHP) | 4:05 | 2023-09-22 | 2023-09-30 |
 | [Sumercé](https://open.spotify.com/track/6FC7JJMILl7EsRTSz9VgBH) | [Laura Pérez](https://open.spotify.com/artist/6qkgKoO4G9KfVQZAUs3Q58) | [La Chinita](https://open.spotify.com/album/3nwQRr8iXfZlXdszesno3v) | 3:55 | 2026-03-18 | 2026-03-27 |

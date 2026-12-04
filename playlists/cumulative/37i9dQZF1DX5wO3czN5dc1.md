@@ -4,7 +4,7 @@
 
 > The heartbeat of Afro House from Africa and around the globe\. Cover: JAZZWRLD & Thukuthela
 
-429 songs - 1 day 12 hr 6 min
+430 songs - 1 day 12 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -223,6 +223,7 @@
 | [Magic In The Air](https://open.spotify.com/track/29CvrDmscTVF9tD5Pyd8hQ) | [Francis Mercier](https://open.spotify.com/artist/44qAhQu52dYKcHOFQd3esf), [Magic System](https://open.spotify.com/artist/6MvRVq0CtpQQlwnIiszV8F), [Chawki](https://open.spotify.com/artist/79b2ipSR68Uf9EzA438KZt) | [Magic In The Air](https://open.spotify.com/album/6xqtYll27YUCy4amaLlByu) | 2:47 | 2025-06-19 | 2025-07-18 |
 | [Maisha \(feat\. Makadem\)](https://open.spotify.com/track/4qEnI06GT3Y7BVMnGKegIl) | [Kronan](https://open.spotify.com/artist/6AC7fqQQgNwXXpBa5bqyBr), [Makadem](https://open.spotify.com/artist/0mbhGA9S4pADQEqouZqqgL) | [Moves](https://open.spotify.com/album/6A3pqKVomKhcySqeOtaPSd) | 2:36 | 2025-06-19 | 2025-07-18 |
 | [Maithori](https://open.spotify.com/track/5FMsc3sFLmZKxgo73GqOq7) | [Nitefreak](https://open.spotify.com/artist/6lbUCWVW3hgQgrJwB8wadJ), [Frigid Armadillo](https://open.spotify.com/artist/6IWmSzycuN6VEXbSE2r83i), [IDRIS](https://open.spotify.com/artist/0Dc2rdPzleezxhvQhQbXuS), [Nes Mburu](https://open.spotify.com/artist/4eSWV55CmWTtNPVsNEp9dd) | [Maithori](https://open.spotify.com/album/1BuOAjhPeakuaULbB4sWL9) | 3:02 | 2025-07-17 | 2026-03-20 |
+| [Make Me Just \- Argento Dust Remix](https://open.spotify.com/track/42RuesVVPyNWrZPedjHZVu) | [El Mukuka](https://open.spotify.com/artist/3z0l518027gIZvLtoXQCkd), [Mario da Ragnio](https://open.spotify.com/artist/2TEtisHKagl3CYm9DGEK99), [Rion S](https://open.spotify.com/artist/1sZpZv5Da0fzYvrbdXnXU7), [Argento Dust](https://open.spotify.com/artist/4k5ekCq3lqokDeY3JifNjt) | [Make Me Just \(Argento Dust Remix\)](https://open.spotify.com/album/5sBpmsamRjyiO3SNrJguXi) | 3:57 | 2026-12-04 |  |
 | [Makuhia](https://open.spotify.com/track/2Wk9nzP4CIZI8Z0OdHRoGw) | [Skyla Tylaa](https://open.spotify.com/artist/65nasTOHBmMP0qoo6Xa245), [Sofiya Nzau](https://open.spotify.com/artist/5Y2FS5YbGf7yRDumzD5nY3), [Chlöe](https://open.spotify.com/artist/1FtBEIWAwvw5ymBen5GICR) | [Makuhia](https://open.spotify.com/album/2sr4rRlKlSxFTHGF44gKRB) | 3:08 | 2026-08-28 |  |
 | [Malaika](https://open.spotify.com/track/6OLsNF93NAkdaWJXQev6Xi) | [joki](https://open.spotify.com/artist/1jk1F3dSUQFcHCfbXpuQ5D), [Ruger](https://open.spotify.com/artist/0a1SidMjD8D6EHvJph4n2H), [Mugisho](https://open.spotify.com/artist/3KRCoMtReqUVKI38p5aWHw) | [Malaika](https://open.spotify.com/album/7lL6Y1meW33YLH60oSaaoN) | 2:33 | 2025-06-26 | 2025-07-11 |
 | [Mali](https://open.spotify.com/track/5WCesNVbAqddpkCMa4HHuG) | [SikzoNator](https://open.spotify.com/artist/2Dg3aCzWLUYbHzvfDhYfXk), [Lierah Mpasi](https://open.spotify.com/artist/04elBluMUoBqrL8QDvwWe9), [Fabiano](https://open.spotify.com/artist/7BdIIgJH5SZUuIv1AtuJlR), [Tebza Tee](https://open.spotify.com/artist/0KD5dna7KrIXLcuHr9DxoF), [Javi Boy](https://open.spotify.com/artist/1NHBXD3ylnRHBpCekWpvrF) | [Mali](https://open.spotify.com/album/2PquQrqyNzTJg3Abpe3QNZ) | 6:16 | 2025-07-03 | 2025-07-11 |

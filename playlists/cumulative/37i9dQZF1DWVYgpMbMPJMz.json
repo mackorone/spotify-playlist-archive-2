@@ -1473,6 +1473,24 @@
     },
     {
       "album": {
+        "name": "Design District Sessions",
+        "url": "https://open.spotify.com/album/6ZBOgGQrI13ihvChCCQsBO"
+      },
+      "artists": [
+        {
+          "name": "VOUS Worship",
+          "url": "https://open.spotify.com/artist/3LoDhoZo5Mkue9sAuj1KHb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 277253,
+      "name": "Awestruck",
+      "url": "https://open.spotify.com/track/0k682X0T6qmbMHuAIB3U2E"
+    },
+    {
+      "album": {
         "name": "Awestruck",
         "url": "https://open.spotify.com/album/2ErJp07SbdzPYxZHxGnXAc"
       },
@@ -12352,7 +12370,7 @@
       ],
       "date_added": "2026-06-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 304174,
       "name": "Living Proof - Live",
       "url": "https://open.spotify.com/track/1K9C56Gp01WnHo1Pvt1Ipa"
@@ -18556,7 +18574,7 @@
       ],
       "date_added": "2026-02-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 191092,
       "name": "Tabernacle",
       "url": "https://open.spotify.com/track/3pJYaxwBpcL5qVGZzlOpEZ"
@@ -20268,6 +20286,24 @@
       "duration_ms": 184883,
       "name": "The Love Of Jesus",
       "url": "https://open.spotify.com/track/4k8bSAKFhD0yatglhMe83j"
+    },
+    {
+      "album": {
+        "name": "The Love Of Jesus (Studio Version)",
+        "url": "https://open.spotify.com/album/3p7HeTMm6ZgWcw4GssRMXa"
+      },
+      "artists": [
+        {
+          "name": "Life.Church Worship",
+          "url": "https://open.spotify.com/artist/4txutWV4bAiqr9ZIyZH8zS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 355000,
+      "name": "The Love Of Jesus - Studio Version",
+      "url": "https://open.spotify.com/track/2RMW2lO3PZI2hot305Ak0w"
     },
     {
       "album": {

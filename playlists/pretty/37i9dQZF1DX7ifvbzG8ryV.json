@@ -1,13 +1,109 @@
 {
-  "description": "From the LGBTQIA+ songwriters that make the music happen. This month's cover: <a href=\"spotify:playlist:37i9dQZF1EFHr9lqIT58J2\">Abi Flynn</a>",
+  "description": "From the LGBTQIA+ songwriters that make the music happen. This month's cover: <a href=\"spotify:artist:6kpQQUxQqxZEXaaWEoFdhY\">Chris Housman</a>",
   "num_followers": 6183,
   "original_name": "GLOW Songwriters",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIKDNX0HaukKZwLw6FWxr6i81TWh",
+  "snapshot_id": "AAAAAFxN4C6fFK0SSE9U9etLO7lGIj5O",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:00:17",
+      "album": {
+        "name": "Cowman",
+        "url": "https://open.spotify.com/album/1RRMOLIVdN5en3sadFz5mM"
+      },
+      "artists": [
+        {
+          "name": "Chris Housman",
+          "url": "https://open.spotify.com/artist/6kpQQUxQqxZEXaaWEoFdhY"
+        }
+      ],
+      "duration_ms": 179433,
+      "name": "Cowman",
+      "url": "https://open.spotify.com/track/4iNQeobcuvZByMXOOhHd4H"
+    },
+    {
+      "added_at": "2026-12-04 05:00:17",
+      "album": {
+        "name": "Southern Spectacle",
+        "url": "https://open.spotify.com/album/0CzmacDcTZNUXnrIQsjGvV"
+      },
+      "artists": [
+        {
+          "name": "Adam Mac",
+          "url": "https://open.spotify.com/artist/5bZmOxBzONPjrWwoAG8PuL"
+        },
+        {
+          "name": "Chris Housman",
+          "url": "https://open.spotify.com/artist/6kpQQUxQqxZEXaaWEoFdhY"
+        }
+      ],
+      "duration_ms": 192933,
+      "name": "The Outside",
+      "url": "https://open.spotify.com/track/2zCzycJ0ZG1vloguq4Oyl8"
+    },
+    {
+      "added_at": "2026-12-04 05:00:17",
+      "album": {
+        "name": "Been Done Did That",
+        "url": "https://open.spotify.com/album/46I4Pf4vJ1edSASJUiE5p9"
+      },
+      "artists": [
+        {
+          "name": "The Cowgays",
+          "url": "https://open.spotify.com/artist/2rG9ESI499Me0pp96Tg1H7"
+        },
+        {
+          "name": "Adam Mac",
+          "url": "https://open.spotify.com/artist/5bZmOxBzONPjrWwoAG8PuL"
+        },
+        {
+          "name": "Brooke Eden",
+          "url": "https://open.spotify.com/artist/6TFhESBLRTi95wmI1dRFVt"
+        },
+        {
+          "name": "Chris Housman",
+          "url": "https://open.spotify.com/artist/6kpQQUxQqxZEXaaWEoFdhY"
+        }
+      ],
+      "duration_ms": 187377,
+      "name": "Been Done Did That",
+      "url": "https://open.spotify.com/track/66Gh0R8OVqgyJxyfRSGCdz"
+    },
+    {
+      "added_at": "2026-12-04 05:00:17",
+      "album": {
+        "name": "Manic Pixie Dream Girl",
+        "url": "https://open.spotify.com/album/0k1Vpxn2v8PdDX0cu0jvMi"
+      },
+      "artists": [
+        {
+          "name": "EASHA",
+          "url": "https://open.spotify.com/artist/1lYNHBChDDWC233o6ribbt"
+        }
+      ],
+      "duration_ms": 160870,
+      "name": "Manic Pixie Dream Girl",
+      "url": "https://open.spotify.com/track/6z9zXftDgpnyZYL2KiRTHZ"
+    },
+    {
+      "added_at": "2026-12-04 05:00:17",
+      "album": {
+        "name": "Dodge City",
+        "url": "https://open.spotify.com/album/4fDL9eOFbZEnOAq19YQDlD"
+      },
+      "artists": [
+        {
+          "name": "Chris Housman",
+          "url": "https://open.spotify.com/artist/6kpQQUxQqxZEXaaWEoFdhY"
+        }
+      ],
+      "duration_ms": 168491,
+      "name": "Up and Down",
+      "url": "https://open.spotify.com/track/0Y1pPEtngRtxARlKhpbJDq"
+    },
     {
       "added_at": "2026-11-06 05:00:46",
       "album": {
@@ -875,86 +971,6 @@
       "duration_ms": 206842,
       "name": "Salt Water Taffy",
       "url": "https://open.spotify.com/track/2MuY7Djj8hqZeQFic3dY9a"
-    },
-    {
-      "added_at": "2026-04-03 17:39:53",
-      "album": {
-        "name": "Mary + I",
-        "url": "https://open.spotify.com/album/0hlueOwqC87qbzjuzNSblE"
-      },
-      "artists": [
-        {
-          "name": "MARIS",
-          "url": "https://open.spotify.com/artist/4s4sHVaj6CRcClZ7SFSKzE"
-        }
-      ],
-      "duration_ms": 180022,
-      "name": "Mary + I",
-      "url": "https://open.spotify.com/track/0GfCIDAZiehD1YmAYfgAZK"
-    },
-    {
-      "added_at": "2026-04-03 17:39:53",
-      "album": {
-        "name": "IT'S HARD (to be a Man)",
-        "url": "https://open.spotify.com/album/1wtUOQUVs3ij7NEJCWDuhw"
-      },
-      "artists": [
-        {
-          "name": "MARIS",
-          "url": "https://open.spotify.com/artist/4s4sHVaj6CRcClZ7SFSKzE"
-        }
-      ],
-      "duration_ms": 180267,
-      "name": "IT'S HARD (to be a Man)",
-      "url": "https://open.spotify.com/track/5G6ZCA94A0DBcBSDlacRss"
-    },
-    {
-      "added_at": "2026-04-03 17:39:53",
-      "album": {
-        "name": "The Village",
-        "url": "https://open.spotify.com/album/1tVsOrPK4fwQB6kN7jIZxy"
-      },
-      "artists": [
-        {
-          "name": "WRABEL",
-          "url": "https://open.spotify.com/artist/7r2uG6BlFXKcwmh9ItqlII"
-        }
-      ],
-      "duration_ms": 230293,
-      "name": "The Village",
-      "url": "https://open.spotify.com/track/6epvwUINain4iSHCTWA0sj"
-    },
-    {
-      "added_at": "2026-04-03 17:39:53",
-      "album": {
-        "name": "11 Blocks",
-        "url": "https://open.spotify.com/album/57rHDJLhLfj9IrMxzaj8UX"
-      },
-      "artists": [
-        {
-          "name": "WRABEL",
-          "url": "https://open.spotify.com/artist/7r2uG6BlFXKcwmh9ItqlII"
-        }
-      ],
-      "duration_ms": 222213,
-      "name": "11 Blocks",
-      "url": "https://open.spotify.com/track/7nZBRPj89rgeZ5eBLp2J7P"
-    },
-    {
-      "added_at": "2026-04-03 17:39:53",
-      "album": {
-        "name": "surrender",
-        "url": "https://open.spotify.com/album/5CCSNp3sHWjiVVkdHQJlQs"
-      },
-      "artists": [
-        {
-          "name": "WRABEL",
-          "url": "https://open.spotify.com/artist/7r2uG6BlFXKcwmh9ItqlII"
-        }
-      ],
-      "duration_ms": 219680,
-      "name": "surrender",
-      "url": "https://open.spotify.com/track/6Iw8RkhQMg0CWBXsOGy1Ls"
     }
   ],
   "unique_name": "GLOW Songwriters",

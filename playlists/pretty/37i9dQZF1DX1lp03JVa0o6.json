@@ -1,13 +1,29 @@
 {
   "description": "Today's biggest dance hits! Cover: PNAU\n",
-  "num_followers": 448368,
+  "num_followers": 448362,
   "original_name": "Dance Generation",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMJ4TjRXY9++bXt9EFlMNTCKYjSl",
+  "snapshot_id": "AAAAAALF7dljB7EXVPNsR3f7XRUqHWpo",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "duration_ms": 187906,
+      "name": "VOGUE",
+      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
+    },
     {
       "added_at": "2026-12-03 13:00:37",
       "album": {
@@ -18,10 +34,14 @@
         {
           "name": "PNAU",
           "url": "https://open.spotify.com/artist/6n28c9qs9hNGriNa72b26u"
+        },
+        {
+          "name": "LATASH\u00c1",
+          "url": "https://open.spotify.com/artist/2lW1SPnxy7JqGV84TcSINi"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 12",
+      "duration_ms": 194168,
+      "name": "So Alive",
       "url": "https://open.spotify.com/track/5YjHN8CF0FFjBTrMJ3okj9"
     },
     {
@@ -131,6 +151,26 @@
       "duration_ms": 164885,
       "name": "Shine",
       "url": "https://open.spotify.com/track/5XjlelkkyKiuBMX0m8SzK5"
+    },
+    {
+      "added_at": "2026-12-03 13:00:37",
+      "album": {
+        "name": "Midnight Drill",
+        "url": "https://open.spotify.com/album/5e4z3RkVZoSYKqglYpEhQD"
+      },
+      "artists": [
+        {
+          "name": "The Martinez Brothers",
+          "url": "https://open.spotify.com/artist/7B1LLuCQk13H4Mb6CFBftU"
+        },
+        {
+          "name": "Baby Keem",
+          "url": "https://open.spotify.com/artist/5SXuuuRpukkTvsLuUknva1"
+        }
+      ],
+      "duration_ms": 258358,
+      "name": "Midnight Drill",
+      "url": "https://open.spotify.com/track/0HIEQLL20vklSusGgzw4nL"
     },
     {
       "added_at": "2026-10-15 13:00:26",
@@ -1655,26 +1695,6 @@
       "duration_ms": 155624,
       "name": "BAD BEHAVIOUR",
       "url": "https://open.spotify.com/track/0dTmdNvehhnQKXtafbGmbm"
-    },
-    {
-      "added_at": "2026-10-15 13:00:26",
-      "album": {
-        "name": "HYPE",
-        "url": "https://open.spotify.com/album/0rekevcYYxTEEgoAxYlNrd"
-      },
-      "artists": [
-        {
-          "name": "Darude",
-          "url": "https://open.spotify.com/artist/0LhHRmSd1EYM5QdNeNnCoQ"
-        },
-        {
-          "name": "Mashd N Kutcher",
-          "url": "https://open.spotify.com/artist/0G5lZVxoMwoY8oV6zR8E7k"
-        }
-      ],
-      "duration_ms": 185454,
-      "name": "HYPE",
-      "url": "https://open.spotify.com/track/6k7QsqmyWc9Y2G2VXB6fTw"
     }
   ],
   "unique_name": "Dance Generation",

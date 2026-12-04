@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVbu3wLXA48X.md) - [plain]
 
 > Current indie tunes from Asia and around the world\. Cover: yeule
 
-[Spotify](https://open.spotify.com/user/spotify) - 124,356 likes - 99 songs - 5 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 124,394 likes - 99 songs - 5 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVbu3wLXA48X.md) - [plain]
 | 7 | [Lowkey](https://open.spotify.com/track/5P7LMsQ1c3zMO5GhPBKzJn) | [PLAVE](https://open.spotify.com/artist/0k2zyzGq6HX383VlMBOvRG), [RIIZE](https://open.spotify.com/artist/2jOm3cYujQx6o1dxuiuqaX) | [Lowkey](https://open.spotify.com/album/14r2h9a9T8Fl2Uvnp6tgIm) | 3:08 |
 | 8 | [Punish II](https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42) | [Ethel Cain](https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2) | [Punish II](https://open.spotify.com/album/1WgtwZ7ImVXSVa5F7fo8es) | 8:35 |
 | 9 | [Weight of Denial](https://open.spotify.com/track/3Od5yTdwQiQQMTbMVBd9nG) | [HYUKOH](https://open.spotify.com/artist/57okaLdCtv3nVBSn5otJkp) | [33](https://open.spotify.com/album/0cUaE4tfNSCtDpYLvmwjwx) | 4:38 |
-| 10 | [Track 4](https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 0:00 |
+| 10 | [ur over reactin](https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 2:46 |
 | 11 | [Come Back Home](https://open.spotify.com/track/3hDIyRkk42heKhWGHtnxXI) | [Blondie](https://open.spotify.com/artist/4tpUmLEVLCGFr93o8hFFIB) | [Come Back Home](https://open.spotify.com/album/0AkkMJxxOA8xN02QfhIriD) | 3:44 |
 | 12 | [Evil](https://open.spotify.com/track/33fdsT0aOPGhHe3YUaWQz4) | [CHVRCHES](https://open.spotify.com/artist/3CjlHNtplJyTf9npxaPl5w) | [Evil](https://open.spotify.com/album/2kd3EO629nFKikFxc7MpH4) | 3:00 |
 | 13 | [daytripper](https://open.spotify.com/track/1GIpl74aKJJfaMlxvvlBCh) | [Ruru](https://open.spotify.com/artist/4G8qsHO0ipAGtyto79fWjo) | [daytripper](https://open.spotify.com/album/5y3uqZP9EDAclrq6EYAnGK) | 3:10 |

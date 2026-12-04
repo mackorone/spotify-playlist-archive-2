@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWViUlcvfltyZ.md) - [plain]
 
 > Rock, indie e punk dall'Italia 🎸 ALLERTA! in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 83,064 likes - 100 songs - 5 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 83,058 likes - 100 songs - 5 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWViUlcvfltyZ.md) - [plain]
 | 11 | [Matador](https://open.spotify.com/track/7sC6znYWJHJkWLFkvIZTCX) | [Tamango](https://open.spotify.com/artist/79JhRQjYrn1UA8GY3SWVwI) | [t’ amango](https://open.spotify.com/album/5cAT5HRLD002iI3fpffv2j) | 3:54 |
 | 12 | [Abitudini](https://open.spotify.com/track/7asR4ToYYfndk0b8csnNh4) | [Gaia Morelli](https://open.spotify.com/artist/3tgCaL6JQGlCnLmNyjs84B) | [Abitudini](https://open.spotify.com/album/6DKpOcTwP2WTLevxEfJ1jY) | 3:14 |
 | 13 | [Piangi](https://open.spotify.com/track/2jSY2ET23pL5y28WMoIM6y) | [SANTI FRANCESI](https://open.spotify.com/artist/3VsF47TUmv6WPsWjICe8VR) | [I nostri muri le montagne](https://open.spotify.com/album/4YOwk1c3V4HnlrcuN3Lx41) | 2:48 |
-| 14 | [Track 1](https://open.spotify.com/track/6LuNAWNG03GtPxv1k5jmdP) | [DADE](https://open.spotify.com/artist/4a4Z6T50vqK7J1kjrYm2Uq) | [Il Capo Perfetto: Stagione 1 \(Colonna sonora della serie Netflix\)](https://open.spotify.com/album/47PEttzIxy8vTrh8sOCaQH) | 0:00 |
+| 14 | [Kill Your Father](https://open.spotify.com/track/6LuNAWNG03GtPxv1k5jmdP) | [DADE](https://open.spotify.com/artist/4a4Z6T50vqK7J1kjrYm2Uq), [Davide Toffolo](https://open.spotify.com/artist/5Or6NSwkamM2NsaHp9VMc2) | [Il Capo Perfetto: Stagione 1 \(Colonna sonora della serie Netflix\)](https://open.spotify.com/album/47PEttzIxy8vTrh8sOCaQH) | 3:00 |
 | 15 | [niente](https://open.spotify.com/track/6NZ4ICnCWzubi62bL4awvn) | [fortunaaa](https://open.spotify.com/artist/3JPiaeqoHIQ20v2YFUb4v1) | [una fatica](https://open.spotify.com/album/4t8xmZPvX6YzI7Qm5wxDri) | 2:17 |
 | 16 | [same old blur](https://open.spotify.com/track/2HbPLijgI0svDOuUGHwpCL) | [CASX](https://open.spotify.com/artist/2J1ivtTZT4Trce2QNrgnUU) | [bad movie line / same old blur](https://open.spotify.com/album/0RPOgN7bUwq7KnAjAPaliM) | 2:28 |
 | 17 | [Guardami](https://open.spotify.com/track/3DQiZPCHXrJgRc7P5C1N4G) | [GIIN](https://open.spotify.com/artist/5FqDKPJK3RSwGTW4rlBJFM) | [La persona peggiore del mondo](https://open.spotify.com/album/4CdhuCmpUFGmzBw0gVqbDj) | 6:42 |

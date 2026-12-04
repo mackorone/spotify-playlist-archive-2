@@ -6,7 +6,7 @@
     "name": "Evan",
     "url": "https://open.spotify.com/user/sn313e4ludhgj8lelf5kmxk1l"
   },
-  "snapshot_id": "AAABOsg/dRq4xLWP2PwhRLvHFr4rPtK5",
+  "snapshot_id": "AAABO7W4UCeH3zX1L5QqLc+SsWTvpSFw",
   "tracks": [
     {
       "added_at": "2023-02-27 21:53:34",
@@ -3115,6 +3115,26 @@
       "duration_ms": 314186,
       "name": "Moonlight and Gold",
       "url": "https://open.spotify.com/track/6YfOANtk9IgH9wg0we5Jcn"
+    },
+    {
+      "added_at": "2026-12-04 02:05:33",
+      "album": {
+        "name": "My Beautiful Dark Twisted Fantasy",
+        "url": "https://open.spotify.com/album/20r762YmB5HeofjMCiPMLv"
+      },
+      "artists": [
+        {
+          "name": "Kanye West",
+          "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+        },
+        {
+          "name": "John Legend",
+          "url": "https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t"
+        }
+      ],
+      "duration_ms": 469866,
+      "name": "Blame Game",
+      "url": "https://open.spotify.com/track/4EndPA8b6FDWYp1RgsnLEB"
     }
   ],
   "unique_name": "20QheuAYbSRnj6SaIbjPWA",

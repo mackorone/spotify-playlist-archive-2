@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-99 songs - 8 hr 55 min
+100 songs - 8 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@
 | [Crazy You](https://open.spotify.com/track/2LPqiasQ4eNQe5xsefvkew) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Rewind, Vol\. 5](https://open.spotify.com/album/2FrNJjEGwkJV8Z32ZMuKo9) | 3:58 | 2025-06-28 | 2026-03-18 |
 | [Crazy You](https://open.spotify.com/track/6rnJ7OaRmyLR0UjrRxB0Ul) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Rewind, Vol\. 5](https://open.spotify.com/album/2tojNsBrVyIrbujdDHnJZR) | 3:58 | 2026-03-18 |  |
 | [Cucumber Sweat](https://open.spotify.com/track/33NSI1z6i0aIIzHSDy9Cat) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Cucumber Sweat](https://open.spotify.com/album/6jfI5la9YYjyyRxatJMo0H) | 3:32 | 2025-06-28 | 2025-12-17 |
-| [Dance Circle](https://open.spotify.com/track/04R8GPa3nH28LIDTVSL7bA) | [Mr\. Flip](https://open.spotify.com/artist/1yODnwYRnOM87gsZKi31Xl), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Osunlade Presents Mr\. Flip](https://open.spotify.com/album/3bSqGNEv3hgYePAtBPdukQ) | 5:07 | 2025-10-19 |  |
+| [Dance Circle](https://open.spotify.com/track/04R8GPa3nH28LIDTVSL7bA) | [Mr\. Flip](https://open.spotify.com/artist/1yODnwYRnOM87gsZKi31Xl), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Osunlade Presents Mr\. Flip](https://open.spotify.com/album/3bSqGNEv3hgYePAtBPdukQ) | 5:07 | 2025-10-19 | 2026-12-04 |
 | [Dating Game](https://open.spotify.com/track/4gorL6Fj07RhhB5utjNkB0) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [The Dating Game](https://open.spotify.com/album/4orENSlBaaazYeV7RY7yHI) | 6:06 | 2026-02-15 | 2026-07-08 |
 | [Deep Musique \- Rampa Remix](https://open.spotify.com/track/2TPymcTIlvJKpPWnqAiqxL) | [Pastaboys](https://open.spotify.com/artist/3e2yTUnzQ3S3lITAt0Er1l), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY), [Rampa](https://open.spotify.com/artist/08jywfUS0hp8XYlYs0cvz8) | [Rebirth 10 Remixed, Vol\. 1](https://open.spotify.com/album/1bfVFEQMolOYkQhPj5uaNE) | 8:00 | 2025-06-28 |  |
 | [Deepw!de \- Yoruba Soul Mix](https://open.spotify.com/track/0HuMG0HpFz0yV0dDcQyERV) | [Karizma](https://open.spotify.com/artist/0HPOumWRIYOhcJ8FRraEsb), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Call !t A Rem!x](https://open.spotify.com/album/40bSdbr3GIfFkmJS9E8yre) | 7:00 | 2026-11-15 |  |
@@ -90,6 +90,7 @@
 | [Same, Same \- Borrowed Identity Remix](https://open.spotify.com/track/7yAz5s6E7xuP1vQBcwV0FT) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY), [Borrowed Identity](https://open.spotify.com/artist/1tZG3UAJijrpZXViAfSIWu) | [Same Same Remixes, Pt\. 2](https://open.spotify.com/album/2SKlMCe3sIu4iMX8trqdtm) | 6:08 | 2025-11-17 | 2025-11-25 |
 | [Serenade](https://open.spotify.com/track/3fLAGPeqjcJxGayQtkdElM) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [INvite ONly](https://open.spotify.com/album/7ILkptkE77YgKwCq7Gkhxa) | 4:18 | 2025-06-28 | 2026-08-11 |
 | [Sistagurl](https://open.spotify.com/track/6Uj6lckV30styenVEpFRmM) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Prism EP](https://open.spotify.com/album/4g4EPRLPyJClFMfvWf8Kby) | 5:40 | 2025-06-28 |  |
+| [Stl6](https://open.spotify.com/track/4jho4A39bdnRwO1cWaIqZa) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [The Quieter You Become, the More You Hear](https://open.spotify.com/album/4wbEw7e3nKisTnmXUaVGEO) | 3:13 | 2026-12-04 |  |
 | [Sympathetic Reasoning](https://open.spotify.com/track/0H4dMetXuBOrRWghW78gCe) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Iamone](https://open.spotify.com/album/0aT3Nsxp2VzA8vCGaSOhU1) | 3:46 | 2025-08-08 | 2026-05-05 |
 | [Syrundipetty](https://open.spotify.com/track/1TCadeu1dkZ4kEnrHY2Ndn) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [The Quieter You Become, the More You Hear](https://open.spotify.com/album/4wbEw7e3nKisTnmXUaVGEO) | 3:42 | 2025-07-03 |  |
 | [Tailor Made \(feat\. Ziyon\) \- Yoruba Soul Mix](https://open.spotify.com/track/7LHRfkAwPA03d3szjedeIj) | [El Payo](https://open.spotify.com/artist/4Exebvi8UCoxfdApC9vVKU), [Ziyon](https://open.spotify.com/artist/01mTTTNz6NssRDxgyJhJwy), [Oupa Joseph Makwela](https://open.spotify.com/artist/7woR57CQwbHK44u90T6Cfv), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Tailor Made \(feat\. Ziyon\) \[Yoruba Soul Mix\]](https://open.spotify.com/album/39lvxaQs2ThEN927h7Xars) | 5:14 | 2025-07-08 | 2026-11-01 |

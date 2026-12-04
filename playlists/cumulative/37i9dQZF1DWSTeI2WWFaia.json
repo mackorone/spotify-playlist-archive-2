@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "Lyrical, lo-fi, and lowlife raps. Cover: Anderson .Paak & Cordae",
+  "description": "Lyrical, lo-fi, and lowlife raps. Cover: Westside Gunn",
   "name": "Spilled Ink",
   "tracks": [
     {
@@ -665,6 +665,24 @@
     },
     {
       "album": {
+        "name": "A Week In Paris",
+        "url": "https://open.spotify.com/album/0luklO7b6tf6OgF63LMnK9"
+      },
+      "artists": [
+        {
+          "name": "2 Chainz",
+          "url": "https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184206,
+      "name": "A Week In Paris",
+      "url": "https://open.spotify.com/track/5AaPqbsV9RXAD6I8vTyXeq"
+    },
+    {
+      "album": {
         "name": "Achilles",
         "url": "https://open.spotify.com/album/5dDRRZEaHoPvpft1PjP7zc"
       },
@@ -834,7 +852,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 190083,
       "name": "Ain't So Far",
       "url": "https://open.spotify.com/track/3bZ3VVv3VvdzNI0hsYTJNH"
@@ -5394,7 +5412,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 182718,
       "name": "DO I LOOK HIGH?",
       "url": "https://open.spotify.com/track/0sSkIRZuqZWigJvUnPMdKL"
@@ -10430,7 +10448,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 225845,
       "name": "KNOCK",
       "url": "https://open.spotify.com/track/0idGJz40xztZf3amTmEKax"
@@ -11330,6 +11348,44 @@
       "duration_ms": 160774,
       "name": "Lobster Omelette (feat. Rick Ross)",
       "url": "https://open.spotify.com/track/47lSZVLBTQz5rilIsZR7M2"
+    },
+    {
+      "album": {
+        "name": "At The Table Again",
+        "url": "https://open.spotify.com/album/2SL4MlMkQWoBM4TEkUnteh"
+      },
+      "artists": [
+        {
+          "name": "Pivot Gang",
+          "url": "https://open.spotify.com/artist/0kDgxQlVYVecF6MCNWJTYE"
+        },
+        {
+          "name": "Saba",
+          "url": "https://open.spotify.com/artist/7Hjbimq43OgxaBRpFXic4x"
+        },
+        {
+          "name": "MFnMelo",
+          "url": "https://open.spotify.com/artist/7auVoAwdrloWdyKULVOauu"
+        },
+        {
+          "name": "Joseph Chilliams",
+          "url": "https://open.spotify.com/artist/6lirZ0ouvh4l3fz3HSnIwi"
+        },
+        {
+          "name": "Frsh Waters",
+          "url": "https://open.spotify.com/artist/14hFXWA8giW96HpYkTxywX"
+        },
+        {
+          "name": "daedaePIVOT",
+          "url": "https://open.spotify.com/artist/1H78Q8wCK3PAvs1G3ocexx"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210845,
+      "name": "Location",
+      "url": "https://open.spotify.com/track/1fEeKQ94RSkNzYLDx5pMCE"
     },
     {
       "album": {
@@ -21120,6 +21176,28 @@
       "duration_ms": 178181,
       "name": "Wake Up (feat. Lucy Rose)",
       "url": "https://open.spotify.com/track/1wea451SlpJfqRy4YVK867"
+    },
+    {
+      "album": {
+        "name": "Playaz Only Live Once",
+        "url": "https://open.spotify.com/album/0Z6S9SYtNCpgj3FQPfPZIZ"
+      },
+      "artists": [
+        {
+          "name": "2 Chainz",
+          "url": "https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp"
+        },
+        {
+          "name": "T.I.",
+          "url": "https://open.spotify.com/artist/4OBJLual30L7gRl5UkeRcT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163829,
+      "name": "Walk",
+      "url": "https://open.spotify.com/track/4EJyfHf0jECmAYpbK6Vezv"
     },
     {
       "album": {

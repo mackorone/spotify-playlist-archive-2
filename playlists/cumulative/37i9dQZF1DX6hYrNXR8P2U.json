@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-10-15",
-  "description": "LISA SCHA en portada. ",
+  "description": "Sunlid en portada. ",
   "name": "ALT/AR",
   "tracks": [
     {
@@ -332,7 +332,7 @@
       ],
       "date_added": "2026-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 198750,
       "name": "A veces",
       "url": "https://open.spotify.com/track/3lV27oEi63UpLuCuH4xVAu"
@@ -826,6 +826,28 @@
       "duration_ms": 245652,
       "name": "Amantes de Verano",
       "url": "https://open.spotify.com/track/0BMhACYj9pzKMITFkoiWNu"
+    },
+    {
+      "album": {
+        "name": "amarillo",
+        "url": "https://open.spotify.com/album/3eeDe2ejEjgQ1WXsm3xzxk"
+      },
+      "artists": [
+        {
+          "name": "Josearmen",
+          "url": "https://open.spotify.com/artist/2RB7pU0xCVApiluKSjpwyf"
+        },
+        {
+          "name": "Paula Prieto",
+          "url": "https://open.spotify.com/artist/03ZdCrkA0RaY3tslOLbSTl"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117500,
+      "name": "amarillo",
+      "url": "https://open.spotify.com/track/3PuId3DrRn8IcXEaBDSbJx"
     },
     {
       "album": {
@@ -1410,7 +1432,7 @@
       ],
       "date_added": "2026-08-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 137926,
       "name": "ayuda divina",
       "url": "https://open.spotify.com/track/1spqZ6oJxIGm5zknbTl20p"
@@ -1928,7 +1950,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 251904,
       "name": "BUENOS AIRES TROPICAL",
       "url": "https://open.spotify.com/track/09NqVinXIRTTwYcNsIVDNU"
@@ -3070,7 +3092,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 215256,
       "name": "Crecer",
       "url": "https://open.spotify.com/track/7GR2RzUYQr2ZK2IB67ktaA"
@@ -3437,6 +3459,24 @@
     },
     {
       "album": {
+        "name": "puta coraz\u00f3n",
+        "url": "https://open.spotify.com/album/2yfbaf6IGUSoB4QEdhh6lJ"
+      },
+      "artists": [
+        {
+          "name": "cata rec",
+          "url": "https://open.spotify.com/artist/6FuVz60JBS0jAVEpDzdY2A"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185562,
+      "name": "Decime",
+      "url": "https://open.spotify.com/track/2mR3IzoI8UN5CPwuhEn1AT"
+    },
+    {
+      "album": {
         "name": "Deep",
         "url": "https://open.spotify.com/album/4hJg9U3I9aMKz6dxDDJyZN"
       },
@@ -3484,7 +3524,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 134000,
       "name": "Dejar, Dejar, Dejar",
       "url": "https://open.spotify.com/track/732UWILeOsihWPQwRUh2Aq"
@@ -5706,7 +5746,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 254130,
       "name": "Gotas",
       "url": "https://open.spotify.com/track/0W0OFZz6e36Srp2Lz5wo3W"
@@ -5808,7 +5848,7 @@
       ],
       "date_added": "2026-10-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 185386,
       "name": "Hablo Dormido",
       "url": "https://open.spotify.com/track/2LRreAAhX5DXlVclZml142"
@@ -6070,7 +6110,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 124078,
       "name": "HONDO AL MAR - 202X version",
       "url": "https://open.spotify.com/track/6gLZdYsSjZmkaxnwcy1Ej6"
@@ -6212,6 +6252,24 @@
       "duration_ms": 161727,
       "name": "Idealizar",
       "url": "https://open.spotify.com/track/5StAfgJRRAOiOvkys7qgBs"
+    },
+    {
+      "album": {
+        "name": "iluminada y eterna",
+        "url": "https://open.spotify.com/album/2RGLz34rWbFKEHhUffZ9iE"
+      },
+      "artists": [
+        {
+          "name": "Plastilina",
+          "url": "https://open.spotify.com/artist/0NAzHtE2ceqgTPJZfrhzG9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187384,
+      "name": "iluminada y eterna",
+      "url": "https://open.spotify.com/track/7cl9PJZNIADmXSgOU6mmJ5"
     },
     {
       "album": {
@@ -6860,7 +6918,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 191015,
       "name": "La Noche",
       "url": "https://open.spotify.com/track/4eBA8wah1TmOzGopQ9noDD"
@@ -6878,7 +6936,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 154915,
       "name": "La Novia del Vecino",
       "url": "https://open.spotify.com/track/0YfO8U9mS0xawI6CwNIFVZ"
@@ -8388,7 +8446,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 169135,
       "name": "Mechero",
       "url": "https://open.spotify.com/track/0P0EUtIzRuu8xrbb1k4EQW"
@@ -12102,7 +12160,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 136000,
       "name": "Raros Pensamientos",
       "url": "https://open.spotify.com/track/2ObapW0rgtX4Ef6hgWYpiQ"
@@ -13147,6 +13205,24 @@
     },
     {
       "album": {
+        "name": "soy yo!",
+        "url": "https://open.spotify.com/album/5l0RDSvJzjNNy2DECwsBBS"
+      },
+      "artists": [
+        {
+          "name": "sunlid",
+          "url": "https://open.spotify.com/artist/2hC9i9ExbMJICVFHLRV1hF"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224793,
+      "name": "soy yo!",
+      "url": "https://open.spotify.com/track/51sqUIFB3w4yWUySbxRS5T"
+    },
+    {
+      "album": {
         "name": "So\u00f1ar Despierto",
         "url": "https://open.spotify.com/album/7vGeGnorMKBWaoFH0vPB21"
       },
@@ -13792,7 +13868,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 211040,
       "name": "Testigos",
       "url": "https://open.spotify.com/track/7AKh9n2ntcD9qw5zf2Sjgy"
@@ -15418,7 +15494,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 184090,
       "name": "Voy A Estar Bien",
       "url": "https://open.spotify.com/track/2Ue0ENvYUExp226UWUNXaR"
@@ -15444,6 +15520,24 @@
       "duration_ms": 172502,
       "name": "Voy a Olvidarme de M\u00ed (feat. Bomba Est\u00e9reo)",
       "url": "https://open.spotify.com/track/7zc23D6yOAEHhqGRMC8AbB"
+    },
+    {
+      "album": {
+        "name": "VUELO",
+        "url": "https://open.spotify.com/album/0RkT2Um5w7VYvcB5rz2Zbs"
+      },
+      "artists": [
+        {
+          "name": "SUA",
+          "url": "https://open.spotify.com/artist/0OZqJ1PE4eMJ5rqz5TPMaJ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 127763,
+      "name": "VUELO",
+      "url": "https://open.spotify.com/track/4Mvjjrm6a9f1M12mossZFF"
     },
     {
       "album": {
@@ -16016,7 +16110,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 165256,
       "name": "\u00c1ngel",
       "url": "https://open.spotify.com/track/3kkwI7KE3MMo5GVDqJuuyp"

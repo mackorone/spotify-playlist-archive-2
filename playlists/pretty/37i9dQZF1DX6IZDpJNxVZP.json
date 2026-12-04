@@ -1,13 +1,37 @@
 {
   "description": "Celebrate the season with these fun tracks",
-  "num_followers": 69092,
+  "num_followers": 69097,
   "original_name": "Kids Christmas",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKlL3MsbUV1nov+OaSRxOq9E+dVh",
+  "snapshot_id": "AAAAAITPKZreAInx095JMtPpv3tLQdqb",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:00:27",
+      "album": {
+        "name": "12 Days of Christmas (with Dr. Seuss' The Grinch)",
+        "url": "https://open.spotify.com/album/37QFMpEMbSEQWgxK2KafAR"
+      },
+      "artists": [
+        {
+          "name": "Sesame Street",
+          "url": "https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT"
+        },
+        {
+          "name": "Dr. Seuss",
+          "url": "https://open.spotify.com/artist/4mi47OiK1uIz0TygMvYgW2"
+        },
+        {
+          "name": "Dr. Seuss' The Grinch",
+          "url": "https://open.spotify.com/artist/4q05wtPY6EvBQfK903ITdy"
+        }
+      ],
+      "duration_ms": 126733,
+      "name": "12 Days of Christmas (with Dr. Seuss' The Grinch)",
+      "url": "https://open.spotify.com/track/0deq9cFXJkKFdIegqMaOih"
+    },
     {
       "added_at": "2026-11-27 05:00:24",
       "album": {
@@ -61,6 +85,22 @@
       "url": "https://open.spotify.com/track/2SpDJYesIcA2xQQQ8OBrEQ"
     },
     {
+      "added_at": "2026-12-04 05:00:27",
+      "album": {
+        "name": "Five Little Reindeer Jumping On The Bed",
+        "url": "https://open.spotify.com/album/51WazgZ2uQqo2QvxZPowb4"
+      },
+      "artists": [
+        {
+          "name": "Lah-Lah",
+          "url": "https://open.spotify.com/artist/6Cmgy0JwJP82zSFZkiCNmm"
+        }
+      ],
+      "duration_ms": 177538,
+      "name": "Five Little Reindeer Jumping On The Bed",
+      "url": "https://open.spotify.com/track/6y81AcuyJtIOjV1Z26gN6Q"
+    },
+    {
       "added_at": "2026-11-13 05:01:27",
       "album": {
         "name": "Festive Fun with Peppa",
@@ -77,6 +117,26 @@
       "url": "https://open.spotify.com/track/3Fe6IIfWRTdizILiKE0Rxw"
     },
     {
+      "added_at": "2026-12-04 05:00:27",
+      "album": {
+        "name": "Merry Christmas",
+        "url": "https://open.spotify.com/album/7wuqm0i22OMICn5FcVU4GF"
+      },
+      "artists": [
+        {
+          "name": "PAW Patrol",
+          "url": "https://open.spotify.com/artist/1JPhbKU3boL67fftU3U1ED"
+        },
+        {
+          "name": "Nick Jr.",
+          "url": "https://open.spotify.com/artist/2hMLlEmFVPTsBh803qCfoC"
+        }
+      ],
+      "duration_ms": 45712,
+      "name": "Merry Christmas",
+      "url": "https://open.spotify.com/track/0Mv5lz80OKrKDeO4u4eEN5"
+    },
+    {
       "added_at": "2026-11-27 05:00:24",
       "album": {
         "name": "Jingle Bell Jams: Christmas Hits & Classic Carols",
@@ -91,6 +151,22 @@
       "duration_ms": 163999,
       "name": "What Christmas Means to Me",
       "url": "https://open.spotify.com/track/5x1nk7oPAMnSa0tGshtwpD"
+    },
+    {
+      "added_at": "2026-12-04 05:00:27",
+      "album": {
+        "name": "Jingle Bells",
+        "url": "https://open.spotify.com/album/2Ib6Iug5Oov9Qsw1oyEuR9"
+      },
+      "artists": [
+        {
+          "name": "Mother Goose Club",
+          "url": "https://open.spotify.com/artist/6h76MLMaPUoWVPC7VnEw86"
+        }
+      ],
+      "duration_ms": 141734,
+      "name": "Jingle Bells",
+      "url": "https://open.spotify.com/track/2khRbjgr93CAYJQUmXym8f"
     },
     {
       "added_at": "2026-11-06 05:00:41",
@@ -723,22 +799,6 @@
     {
       "added_at": "2026-11-05 16:56:42",
       "album": {
-        "name": "A Paw Patrol Christmas (Skye's Music Party)",
-        "url": "https://open.spotify.com/album/5XgVXT9TopKlQQEZZwuaso"
-      },
-      "artists": [
-        {
-          "name": "PAW Patrol",
-          "url": "https://open.spotify.com/artist/1JPhbKU3boL67fftU3U1ED"
-        }
-      ],
-      "duration_ms": 129269,
-      "name": "A Paw Patrol Christmas - Skye's Music Party",
-      "url": "https://open.spotify.com/track/1yA9WqlNziPTwYmOjsDOis"
-    },
-    {
-      "added_at": "2026-11-05 16:56:42",
-      "album": {
         "name": "KIDZ BOP Christmas - 2024",
         "url": "https://open.spotify.com/album/2vJ7QIv3w2gLJMREBzVjeD"
       },
@@ -931,26 +991,6 @@
       "duration_ms": 127304,
       "name": "Joy to the World",
       "url": "https://open.spotify.com/track/3cFuSTypYJO8LF2TYz8Ass"
-    },
-    {
-      "added_at": "2026-11-05 16:56:42",
-      "album": {
-        "name": "Jingle Bells",
-        "url": "https://open.spotify.com/album/24QblNX1JE7KUBFrVhVvIQ"
-      },
-      "artists": [
-        {
-          "name": "Super Simple Songs",
-          "url": "https://open.spotify.com/artist/7CdGfkCRgPhElnqy3HPJ4a"
-        },
-        {
-          "name": "Noodle & Pals",
-          "url": "https://open.spotify.com/artist/5r4Bnflqc1rt8z3UIhwwKf"
-        }
-      ],
-      "duration_ms": 146196,
-      "name": "Jingle Bells",
-      "url": "https://open.spotify.com/track/3GbvyzhCVaQq0grfcD9Y7O"
     },
     {
       "added_at": "2026-11-05 16:56:42",
@@ -1619,22 +1659,6 @@
     {
       "added_at": "2026-11-05 16:56:42",
       "album": {
-        "name": "HOLIDAYS ROCK!",
-        "url": "https://open.spotify.com/album/0tEMmsMMWCsPNosJanxsbV"
-      },
-      "artists": [
-        {
-          "name": "The Rock & Roll Playhouse",
-          "url": "https://open.spotify.com/artist/22gB5FsgmeZI79hG1E5wal"
-        }
-      ],
-      "duration_ms": 110201,
-      "name": "Jingle Bell Rock",
-      "url": "https://open.spotify.com/track/4UUA9qltzLq1nCMXioOQTH"
-    },
-    {
-      "added_at": "2026-11-05 16:56:42",
-      "album": {
         "name": "Holiday Songs",
         "url": "https://open.spotify.com/album/6y7JyluWt7LUZ87vpwwhPq"
       },
@@ -1743,22 +1767,6 @@
       "duration_ms": 156560,
       "name": "LOCA NAVIDAD",
       "url": "https://open.spotify.com/track/2dVg3aNxEyDqHaj4VL7uTY"
-    },
-    {
-      "added_at": "2026-11-05 16:56:42",
-      "album": {
-        "name": "Christmas Time",
-        "url": "https://open.spotify.com/album/51RNxuaLwgCQ4dY1zTh9TC"
-      },
-      "artists": [
-        {
-          "name": "The Fixies",
-          "url": "https://open.spotify.com/artist/1GmIrV9vwP3OqwrvUI64nm"
-        }
-      ],
-      "duration_ms": 125048,
-      "name": "Christmas Time",
-      "url": "https://open.spotify.com/track/6IDvTrlkrfNjbT5K8KDpIg"
     }
   ],
   "unique_name": "Kids Christmas",

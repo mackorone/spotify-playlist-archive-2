@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcZVKo4DZT9G.md) - [plain]
 
 > Theme songs from TV/ movie series of "Crayon Shinchan"! ©臼井儀人／双葉社・シンエイ・テレビ朝日・ADK 2026
 
-[Spotify](https://open.spotify.com/user/spotify) - 66,216 likes - 33 songs - 2 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 66,226 likes - 33 songs - 2 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcZVKo4DZT9G.md) - [plain]
 | 15 | [友よ 〜 この先もずっと・・・](https://open.spotify.com/track/3A0VFRUxhqpJeOxo0rklqC) | [Ketsumeishi](https://open.spotify.com/artist/4FyAgiZa3q0eeljDvcOXFh) | [KETSUNOPOLIS 10](https://open.spotify.com/album/3VTcoQOyIlYaxVI7gVg8uP) | 5:15 |
 | 16 | [ロードムービー](https://open.spotify.com/track/2Yzrge2w8tRF8dFhDaV8jZ) | [Yu Takahashi](https://open.spotify.com/artist/4aDG4r8Fb7lNdMtETDIB4t) | [STARTING OVER](https://open.spotify.com/album/1eZeTTMA1g3cm79l0yYAwG) | 5:23 |
 | 17 | [笑一笑　～シャオイーシャオ！～](https://open.spotify.com/track/5MxjNwjjBW9PtYreT0bV2B) | [Momoiro Clover Z](https://open.spotify.com/artist/3Zl0EsuYV23OgNw6WqGelN) | [笑一笑 ～シャオイーシャオ!～](https://open.spotify.com/album/6vseW0alPTH35JsSsY0CdQ) | 4:39 |
-| 18 | [希望山脈](https://open.spotify.com/track/4qznC3GkC2Tr1VBXKPg0lz) | [渡り廊下走り隊7](https://open.spotify.com/artist/5gauvPoxEs5GOAcs0tdW6K) | [希望山脈](https://open.spotify.com/album/2oZzO3qIV95g6SHzOuFl5I) | 3:55 |
+| 18 | [希望山脈](https://open.spotify.com/track/4qznC3GkC2Tr1VBXKPg0lz) | [渡り廊下走り隊7](https://open.spotify.com/artist/5gauvPoxEs5GOAcs0tdW6K) | [希望山脈 \(通常盤\)](https://open.spotify.com/album/2oZzO3qIV95g6SHzOuFl5I) | 3:55 |
 | 19 | [OLA!!](https://open.spotify.com/track/5P9oB7xExAKtIlXd7eIfvF) | [YUZU](https://open.spotify.com/artist/7lNFzeAXmSIKexINNgO6bu) | [ゆずイロハ1997\-2017](https://open.spotify.com/album/62RkaypIofhMaSsd96mWxR) | 3:25 |
 | 20 | [しんちゃん音頭～オラといっしょにおどろうよ！～](https://open.spotify.com/track/795IfuypNbgIGyiVLo3o62) | [Haruo Minami](https://open.spotify.com/artist/7sNPjkkxGTUvMWqrlgztni), [のはらしんのすけ](https://open.spotify.com/artist/6llUTHSSYBAyRZtZiwj0bm) | [～歌芸の軌跡～ザッツ・エンターテインメント三波春夫ワールド全曲集](https://open.spotify.com/album/4OerlhTt40VYginvxSClDZ) | 3:58 |
 | 21 | [人気者で行こう!](https://open.spotify.com/track/4auG25VA18Aj5oFawzoek8) | [DJ OZMA](https://open.spotify.com/artist/20WW027E2lIhdDHif2m05y) | [人気者で行こう！](https://open.spotify.com/album/3zmks0kJsoElgRugdgeLK9) | 4:02 |

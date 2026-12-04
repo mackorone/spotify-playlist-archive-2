@@ -593,6 +593,32 @@
     },
     {
       "album": {
+        "name": "Ascending",
+        "url": "https://open.spotify.com/album/7x53b23Ed7lPygKFfEgQmb"
+      },
+      "artists": [
+        {
+          "name": "Felix Hans Vermeirsch",
+          "url": "https://open.spotify.com/artist/5Y12d2L1e1Rlk4AtJiTgFt"
+        },
+        {
+          "name": "Dominik Wagner",
+          "url": "https://open.spotify.com/artist/2ammHSL7orFukDZ9J78coP"
+        },
+        {
+          "name": "Lauma Skride",
+          "url": "https://open.spotify.com/artist/2li0Ad2EyB2oyqCMtuBdvz"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236953,
+      "name": "Ascending",
+      "url": "https://open.spotify.com/track/389lt7CuAQ2xmoGA6nc4vU"
+    },
+    {
+      "album": {
         "name": "Seven Days Walking (Day 1)",
         "url": "https://open.spotify.com/album/1m4GKm4lVNZdA4dHwcr8of"
       },

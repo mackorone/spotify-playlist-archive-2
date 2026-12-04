@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "'Tis the season! All new holiday releases. Cover: Olivia Rodrigo",
+  "description": "'Tis the season! All new holiday releases. Cover: LISA",
   "name": "New Music Holiday",
   "tracks": [
     {
@@ -146,6 +146,28 @@
       "duration_ms": 214498,
       "name": "(Christmas) Time",
       "url": "https://open.spotify.com/track/4v1wmXjnoEo26dQtgeyWpO"
+    },
+    {
+      "album": {
+        "name": "Making Spirits Bright",
+        "url": "https://open.spotify.com/album/2HnhORNPxE928xi4BtDkZK"
+      },
+      "artists": [
+        {
+          "name": "Straight No Chaser",
+          "url": "https://open.spotify.com/artist/1yQ8S4xdGOGbUcpaPR6hCM"
+        },
+        {
+          "name": "Rachel Platten",
+          "url": "https://open.spotify.com/artist/3QLIkT4rD2FMusaqmkepbq"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171000,
+      "name": "(Everybody's Waiting For) The Man With The Bag",
+      "url": "https://open.spotify.com/track/0H302go8SJTb5Tx7nz2ofC"
     },
     {
       "album": {
@@ -355,6 +377,24 @@
     },
     {
       "album": {
+        "name": "A Better Christmas",
+        "url": "https://open.spotify.com/album/5cZfgmpugZh5bZ9VrWRHEC"
+      },
+      "artists": [
+        {
+          "name": "Kirk Franklin",
+          "url": "https://open.spotify.com/artist/4akybxRTGHJZ1DXjLhJ1qu"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242199,
+      "name": "A Better Christmas",
+      "url": "https://open.spotify.com/track/3XxrxvpUoW47rTWzk2llym"
+    },
+    {
+      "album": {
         "name": "A Brand New Christmas (From the Roku Original \"Jingle Bell Love\")",
         "url": "https://open.spotify.com/album/2UCPpJaHjs9QQnt5Fj9ab2"
       },
@@ -480,6 +520,24 @@
       "duration_ms": 210882,
       "name": "A Christmas To Remember",
       "url": "https://open.spotify.com/track/6hvBmhDifLf4D2c7un98hi"
+    },
+    {
+      "album": {
+        "name": "A Little More In December",
+        "url": "https://open.spotify.com/album/4dSVozG1xOZHZIpwh410Yk"
+      },
+      "artists": [
+        {
+          "name": "Alexander Stewart",
+          "url": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232672,
+      "name": "A Little More In December",
+      "url": "https://open.spotify.com/track/3LRK5kdFxvmVJJpB8JoviI"
     },
     {
       "album": {
@@ -2361,6 +2419,24 @@
     },
     {
       "album": {
+        "name": "Calico Christmas",
+        "url": "https://open.spotify.com/album/2f7JhEmEf2GbjY4DFHYz04"
+      },
+      "artists": [
+        {
+          "name": "Lana Del Rey",
+          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 257896,
+      "name": "Calico Christmas",
+      "url": "https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO"
+    },
+    {
+      "album": {
         "name": "California Christmas",
         "url": "https://open.spotify.com/album/2wCTHnAFOdHBTUphoBXcb8"
       },
@@ -2851,6 +2927,24 @@
     },
     {
       "album": {
+        "name": "Christmas Actually",
+        "url": "https://open.spotify.com/album/4LKyzKuSyr9EY2o8y6Onwh"
+      },
+      "artists": [
+        {
+          "name": "Walk off the Earth",
+          "url": "https://open.spotify.com/artist/6jEiUoyyJNPHzSR0Nib6HX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147049,
+      "name": "Christmas (Baby Please Come Home)",
+      "url": "https://open.spotify.com/track/3dRtz8VeOzvL7nyPCfYD4W"
+    },
+    {
+      "album": {
         "name": "merry christmas, merry christmas to you",
         "url": "https://open.spotify.com/album/7vQqhPBC5yTwK8rNHChhEA"
       },
@@ -3236,6 +3330,24 @@
       "duration_ms": 245023,
       "name": "Christmas Calling Me Home",
       "url": "https://open.spotify.com/track/0qH3yeHivc6d2zKQLRZJeD"
+    },
+    {
+      "album": {
+        "name": "Christmas Came Early",
+        "url": "https://open.spotify.com/album/5Cp8pA9m4lapsiK4F06vPZ"
+      },
+      "artists": [
+        {
+          "name": "LISA",
+          "url": "https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175047,
+      "name": "Christmas Came Early",
+      "url": "https://open.spotify.com/track/391cyQGBom3dN2oCqE5r62"
     },
     {
       "album": {
@@ -8271,6 +8383,24 @@
     },
     {
       "album": {
+        "name": "CHRISTMAS: SAN FRANCISCO 98",
+        "url": "https://open.spotify.com/album/3RWK1v30S4dhQtzbzzLuwL"
+      },
+      "artists": [
+        {
+          "name": "Betty Who",
+          "url": "https://open.spotify.com/artist/0t3QQl52F463sxGXb1ckhB"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140400,
+      "name": "Have Yourself A Merry Little Christmas",
+      "url": "https://open.spotify.com/track/0qCiLaUtHyFJJVl2PJoVdt"
+    },
+    {
+      "album": {
         "name": "Have Yourself A Merry Little Christmas",
         "url": "https://open.spotify.com/album/4qNDpOGdEumXESG1pdh38A"
       },
@@ -9208,6 +9338,28 @@
       "duration_ms": 205720,
       "name": "Holiday for Two",
       "url": "https://open.spotify.com/track/15XOeWVtYsTbCkqAc9G7ZP"
+    },
+    {
+      "album": {
+        "name": "Holiday Forever",
+        "url": "https://open.spotify.com/album/5F0HX2cmP8mMRI3y7IxXtX"
+      },
+      "artists": [
+        {
+          "name": "UNSECRET",
+          "url": "https://open.spotify.com/artist/721Thvnq29Or9LXUyfF75c"
+        },
+        {
+          "name": "GREYLEE",
+          "url": "https://open.spotify.com/artist/2Jphi8NzWnXSePDSLqJ6V5"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179142,
+      "name": "Holiday Forever",
+      "url": "https://open.spotify.com/track/5s4bPwCY51S4jmvmdShbC3"
     },
     {
       "album": {
@@ -10911,6 +11063,24 @@
     },
     {
       "album": {
+        "name": "It's Christmas Time with The Drake Bell Orchestra (Stack-O-Vocals)",
+        "url": "https://open.spotify.com/album/3xAnua4BTkgi2X5sfinbMt"
+      },
+      "artists": [
+        {
+          "name": "Drake Bell",
+          "url": "https://open.spotify.com/artist/03ilIKH0i08IxmjKcn63ne"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 70388,
+      "name": "It's Christmas Time - Stack-O-Vocals",
+      "url": "https://open.spotify.com/track/2ZCDVPsHKXR1oBjB6ydTyt"
+    },
+    {
+      "album": {
         "name": "It's Christmas Time Again",
         "url": "https://open.spotify.com/album/2Ygs6TBLmVIvA1b5MnIUPN"
       },
@@ -11997,6 +12167,24 @@
     },
     {
       "album": {
+        "name": "Keeps On Giving",
+        "url": "https://open.spotify.com/album/3tFo4rlVpj8yduc9p2bWh3"
+      },
+      "artists": [
+        {
+          "name": "Sam DeRosa",
+          "url": "https://open.spotify.com/artist/4xOi6SOP1jUoAeSfuPsfx0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 97931,
+      "name": "Keeps On Giving",
+      "url": "https://open.spotify.com/track/4IEiwXh8k4x5VOlimVpmIk"
+    },
+    {
+      "album": {
         "name": "A Tori Kelly Christmas (Deluxe)",
         "url": "https://open.spotify.com/album/5rUtKnfNHc77VrCwCjLA9K"
       },
@@ -12474,6 +12662,28 @@
       "duration_ms": 183552,
       "name": "Last Christmas",
       "url": "https://open.spotify.com/track/413j7Lxjuei7RCl1dZknxy"
+    },
+    {
+      "album": {
+        "name": "A Very Pickin' On Christmas",
+        "url": "https://open.spotify.com/album/2uCkVonebe3pAE6cHHVhrB"
+      },
+      "artists": [
+        {
+          "name": "Pickin' On Series",
+          "url": "https://open.spotify.com/artist/6AEIKVwB27miPI3uJxM4Dw"
+        },
+        {
+          "name": "JD Casper",
+          "url": "https://open.spotify.com/artist/5Q0G3Qz3SZiB9OvGwaPMRL"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 322866,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/7HiLcI6PwzNAWVcqzDN0Jm"
     },
     {
       "album": {
@@ -13355,6 +13565,24 @@
     },
     {
       "album": {
+        "name": "Love This Christmas",
+        "url": "https://open.spotify.com/album/3xmr3tCMG8zeekVMJDlope"
+      },
+      "artists": [
+        {
+          "name": "Rick Astley",
+          "url": "https://open.spotify.com/artist/0gxyHStUsqpMadRV0Di1Qt"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191653,
+      "name": "Love This Christmas",
+      "url": "https://open.spotify.com/track/0ERg5xaThxXPbdurWF1x2o"
+    },
+    {
+      "album": {
         "name": "lowest of lows",
         "url": "https://open.spotify.com/album/4bgp6NgtB9aXIIe5xKHyl3"
       },
@@ -13406,6 +13634,24 @@
       "duration_ms": 196058,
       "name": "Made It To Christmas",
       "url": "https://open.spotify.com/track/5zWDz6COO8kdNjG2PfTkew"
+    },
+    {
+      "album": {
+        "name": "Made My Night (Holiday Remix)",
+        "url": "https://open.spotify.com/album/7IiehbeFMdgi1QPxBuS6Yv"
+      },
+      "artists": [
+        {
+          "name": "LE SSERAFIM",
+          "url": "https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 100664,
+      "name": "Made My Night - Holiday Remix",
+      "url": "https://open.spotify.com/track/32TEHWUAoImaBAQ4sAa3Fn"
     },
     {
       "album": {
@@ -13660,6 +13906,46 @@
       "duration_ms": 223424,
       "name": "Mary, Did You Know?",
       "url": "https://open.spotify.com/track/4zp9Qh3HoED30pcl9bVIOI"
+    },
+    {
+      "album": {
+        "name": "Mary, Did You Know?",
+        "url": "https://open.spotify.com/album/5g27oMpku2qrueMxkG85gB"
+      },
+      "artists": [
+        {
+          "name": "The Creekers",
+          "url": "https://open.spotify.com/artist/2Ee2dvrxHJvnpWgaqC5T0i"
+        },
+        {
+          "name": "The Band Loula",
+          "url": "https://open.spotify.com/artist/3BkvqhICmG3IyD4z9xGu7i"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194262,
+      "name": "Mary, Did You Know?",
+      "url": "https://open.spotify.com/track/51g3B7QraMeZoSQnOxBZZt"
+    },
+    {
+      "album": {
+        "name": "Maybe This Christmas",
+        "url": "https://open.spotify.com/album/2FaVArOJ1Ip1Bh3bx6e9l6"
+      },
+      "artists": [
+        {
+          "name": "Appleton",
+          "url": "https://open.spotify.com/artist/7DfLZTzpQJl5Ni7WhTtAIY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219133,
+      "name": "Maybe This Christmas",
+      "url": "https://open.spotify.com/track/009byrI27sP1tWKdW9j7p1"
     },
     {
       "album": {
@@ -14617,6 +14903,28 @@
     },
     {
       "album": {
+        "name": "mistletoe",
+        "url": "https://open.spotify.com/album/2atSzEkwOPJD0YIuMxfdg0"
+      },
+      "artists": [
+        {
+          "name": "Ni/Co",
+          "url": "https://open.spotify.com/artist/2IR0GSCHsTo7gSw8HHLBnr"
+        },
+        {
+          "name": "Ni/Co's Covers",
+          "url": "https://open.spotify.com/artist/14nRu7BBWmBVENgfwi1YjY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186666,
+      "name": "mistletoe",
+      "url": "https://open.spotify.com/track/2xFZDPGvBeeM9DMiM5CA3u"
+    },
+    {
+      "album": {
         "name": "Mistletoe",
         "url": "https://open.spotify.com/album/3iElV1aXLlk9k26SHtzUco"
       },
@@ -15112,6 +15420,24 @@
       "duration_ms": 216373,
       "name": "Nights In December",
       "url": "https://open.spotify.com/track/4gzI4ztYkEmfKeAbtfwoOw"
+    },
+    {
+      "album": {
+        "name": "No Time (For Christmas)",
+        "url": "https://open.spotify.com/album/36v2ond9wCTCk4OPmorQcg"
+      },
+      "artists": [
+        {
+          "name": "Declan McKenna",
+          "url": "https://open.spotify.com/artist/2D4FOOOtWycb3Aw9nY5n3c"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237190,
+      "name": "No Time (For Christmas)",
+      "url": "https://open.spotify.com/track/1ylayol0d2m0UWdZXb2u6d"
     },
     {
       "album": {
@@ -15675,6 +16001,24 @@
     },
     {
       "album": {
+        "name": "O Holy Night",
+        "url": "https://open.spotify.com/album/6k6S5NrHcJSjUKGctk6VR2"
+      },
+      "artists": [
+        {
+          "name": "Wyn Starks",
+          "url": "https://open.spotify.com/artist/3rXMN9AbcZXln8vo79ufNQ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238200,
+      "name": "O Holy Night",
+      "url": "https://open.spotify.com/track/3ZLJFSeASVstYGRqtWqcUz"
+    },
+    {
+      "album": {
         "name": "A Sentimental Christmas With Nat King Cole And Friends: Cole Classics Reimagined",
         "url": "https://open.spotify.com/album/0rXnrMJWA2eVoKaEyXQare"
       },
@@ -16088,6 +16432,24 @@
       "duration_ms": 217299,
       "name": "Our King Has Come",
       "url": "https://open.spotify.com/track/55qWotxqUod4d6T4SjatSk"
+    },
+    {
+      "album": {
+        "name": "Peace On Earth (I Heard The Bells On Christmas Day)",
+        "url": "https://open.spotify.com/album/5GmpNlOYLn0vrZSNojzaUw"
+      },
+      "artists": [
+        {
+          "name": "Boyz II Men",
+          "url": "https://open.spotify.com/artist/6O74knDqdv3XaWtkII7Xjp"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 109045,
+      "name": "Peace On Earth (I Heard The Bells On Christmas Day)",
+      "url": "https://open.spotify.com/track/327yzvdePoFHJ5irFb7FPa"
     },
     {
       "album": {
@@ -16818,6 +17180,24 @@
       "duration_ms": 185243,
       "name": "Run Run Rudolph",
       "url": "https://open.spotify.com/track/0mRkfbQWgC4IJPzYXKuYmn"
+    },
+    {
+      "album": {
+        "name": "Run Run Rudolph",
+        "url": "https://open.spotify.com/album/2zY7eN2JttpaRmulu4f36W"
+      },
+      "artists": [
+        {
+          "name": "Russell Dickerson",
+          "url": "https://open.spotify.com/artist/1E2AEtxaFaJtH0lO7kgNKw"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154325,
+      "name": "Run Run Rudolph",
+      "url": "https://open.spotify.com/track/0KdRbQf8jmAUyWswnI50Ek"
     },
     {
       "album": {
@@ -17897,6 +18277,24 @@
     },
     {
       "album": {
+        "name": "December",
+        "url": "https://open.spotify.com/album/77dLoPkAW4EQJvU9mDbr0P"
+      },
+      "artists": [
+        {
+          "name": "JP Saxe",
+          "url": "https://open.spotify.com/artist/66W9LaWS0DPdL7Sz8iYGYe"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232162,
+      "name": "Silent Enough",
+      "url": "https://open.spotify.com/track/1wINz38SuCCO8zvWA9eh50"
+    },
+    {
+      "album": {
         "name": "Christmas In My Dreams",
         "url": "https://open.spotify.com/album/3miqJPDNGwBBzCdFyPzmdK"
       },
@@ -18830,6 +19228,24 @@
       "duration_ms": 386920,
       "name": "So Good (Forever)",
       "url": "https://open.spotify.com/track/0MJRgbiMNNdiF1StDI6s6H"
+    },
+    {
+      "album": {
+        "name": "So Merry & Bright",
+        "url": "https://open.spotify.com/album/6czsw3ijfJJQsxrYp601k3"
+      },
+      "artists": [
+        {
+          "name": "Peytan Porter",
+          "url": "https://open.spotify.com/artist/6uB0wKbu8WGThZDsRmDBkT"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175024,
+      "name": "So Merry & Bright",
+      "url": "https://open.spotify.com/track/3CbV1ruAH32JUEmRcW5hLq"
     },
     {
       "album": {
@@ -21654,6 +22070,24 @@
     {
       "album": {
         "name": "We Three Kings",
+        "url": "https://open.spotify.com/album/5DFS7zI66QKzyeVv9TMIcW"
+      },
+      "artists": [
+        {
+          "name": "Ezra Collective",
+          "url": "https://open.spotify.com/artist/5BRAUN0yN8557PLRZIr02W"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 321767,
+      "name": "We Three Kings",
+      "url": "https://open.spotify.com/track/36jJ9jgqLStz1S7nwRbWoV"
+    },
+    {
+      "album": {
+        "name": "We Three Kings",
         "url": "https://open.spotify.com/album/0qO46uL8GslPfSj1aZwvPD"
       },
       "artists": [
@@ -21716,6 +22150,28 @@
       "duration_ms": 146191,
       "name": "We Wish You The Merriest",
       "url": "https://open.spotify.com/track/6ImuFqEAZf9dkpuYahSr0K"
+    },
+    {
+      "album": {
+        "name": "weird Christmas (with friends)",
+        "url": "https://open.spotify.com/album/2Kpz3FzLJqH4XUwB5mGVxu"
+      },
+      "artists": [
+        {
+          "name": "Lucy Sugerman",
+          "url": "https://open.spotify.com/artist/5nLGkslzP5G1oqwxhUPj2N"
+        },
+        {
+          "name": "Jamey Foxton",
+          "url": "https://open.spotify.com/artist/0swip5lr306FsGEu04RKQy"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243130,
+      "name": "weird Christmas (with friends)",
+      "url": "https://open.spotify.com/track/7EWrcDy2HCKuBVJmQqyzSJ"
     },
     {
       "album": {
@@ -21828,6 +22284,28 @@
       "duration_ms": 187470,
       "name": "What Christmas Means To Me",
       "url": "https://open.spotify.com/track/0ufy63dUak8qVtsSWIiedZ"
+    },
+    {
+      "album": {
+        "name": "What Christmas Means To Me",
+        "url": "https://open.spotify.com/album/0h7xGj1CtlKbN64QjfarKw"
+      },
+      "artists": [
+        {
+          "name": "Jeff Goldblum & The Mildred Snitzer Orchestra",
+          "url": "https://open.spotify.com/artist/7lbrnX0ng1Il12RdEU1Ohu"
+        },
+        {
+          "name": "Brooke Combe",
+          "url": "https://open.spotify.com/artist/0JXwYf8x27ZfMO2gGuh6HO"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198129,
+      "name": "What Christmas Means To Me",
+      "url": "https://open.spotify.com/track/4gkuk5E9O1b3JcV37eRjpM"
     },
     {
       "album": {
@@ -22560,6 +23038,24 @@
     {
       "album": {
         "name": "Winter Weather",
+        "url": "https://open.spotify.com/album/7hSVprIp89MbL9fDFBivap"
+      },
+      "artists": [
+        {
+          "name": "Emilie-Claire Barlow",
+          "url": "https://open.spotify.com/artist/4doI7TR51c6DTaveTwpIkg"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195587,
+      "name": "Winter Weather",
+      "url": "https://open.spotify.com/track/0hgyAxDTwlzWfrZvGmex2i"
+    },
+    {
+      "album": {
+        "name": "Winter Weather",
         "url": "https://open.spotify.com/album/4AAm2TQduP9lGUjpHp5jDo"
       },
       "artists": [
@@ -22976,6 +23472,28 @@
       "duration_ms": 282264,
       "name": "Winter's Not Ours Anymore",
       "url": "https://open.spotify.com/track/7bkEU2RD74Hoxh8h9HQsMo"
+    },
+    {
+      "album": {
+        "name": "Warm Christmas",
+        "url": "https://open.spotify.com/album/4o8tECvuCGD0vHH4R9vkgB"
+      },
+      "artists": [
+        {
+          "name": "Alain Clark",
+          "url": "https://open.spotify.com/artist/68tIJ2KGC2bUs1cmIhJ9mW"
+        },
+        {
+          "name": "Dane Clark",
+          "url": "https://open.spotify.com/artist/7bLtTfJtLQjnY17B2iJT2A"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151243,
+      "name": "Winters Are Warm In New York",
+      "url": "https://open.spotify.com/track/0VmdK8Hp0sUDCGqo1OfnSD"
     },
     {
       "album": {

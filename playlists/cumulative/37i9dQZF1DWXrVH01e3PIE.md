@@ -4,7 +4,7 @@
 
 > Knak & YSY Aen la casa del Trap Argentino
 
-592 songs - 1 day 4 hr 47 min
+594 songs - 1 day 4 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -56,6 +56,7 @@
 | [Amor de Rola](https://open.spotify.com/track/6EbwRtuD4kjwvYbz40TPJr) | [Midel](https://open.spotify.com/artist/4EcIU574ksr6mC1GMEOe0p), [Elixir](https://open.spotify.com/artist/7ENXmnggvN0RX86PIdIfji) | [Amor de Rola](https://open.spotify.com/album/75PRnhJgB0T97jgUp5gn4I) | 3:43 | 2023-02-17 | 2023-06-24 |
 | [ANGELITO \(feat\. Duki\)](https://open.spotify.com/track/3ZBVYxy3XK4IVUlcoq3suZ) | [Obie Wanshot](https://open.spotify.com/artist/48vP5SxlTO6yOI7SLKIOQV), [Duki](https://open.spotify.com/artist/1bAftSH8umNcGZ0uyV7LMg) | [HÍBRIDO](https://open.spotify.com/album/7uJq7ArZ8F9RLehwiooxlo) | 2:49 | 2022-01-21 | 2024-05-11 |
 | [Ansiedad](https://open.spotify.com/track/7iPnvTc3otHAoQ3gIcHuJS) | [Asan](https://open.spotify.com/artist/6Nl4VXcX86fBMO4YE6oYfN) | [Almamáter \(Lado A\)](https://open.spotify.com/album/6FXIZM29Oeg9J7Is9LNR1v) | 3:03 | 2022-01-21 | 2022-06-18 |
+| [ANTI FOLLOWERS \(intro\)](https://open.spotify.com/track/12ROgHytNT5pydsd2CJs5w) | [Piku](https://open.spotify.com/artist/1f8zx2kFDxy1K8yr0aLKQz), [spita21](https://open.spotify.com/artist/26aY8jZlrUfxOIRxdhnGDT) | [ANTI FOLLOWERS](https://open.spotify.com/album/2t04DEFEfqgxmc0i741Hji) | 2:56 | 2026-12-04 |  |
 | [Anti Ley](https://open.spotify.com/track/5niaOOamUPsh23emArQECE) | [MECHAYRXMEO](https://open.spotify.com/artist/7B3Heyhw6s5y9XrxnP8TOx) | [Anti Ley](https://open.spotify.com/album/1ZlkfxcbMjLQAyV46laYtd) | 2:46 | 2025-03-21 | 2025-06-07 |
 | [AP](https://open.spotify.com/track/17A03LcYFHCv33vZrzhwYy) | [Lucho SSJ](https://open.spotify.com/artist/1OBizG9nrnHJkrL9NjnWYN), [Neo Pistea](https://open.spotify.com/artist/01m2XZ7m7rAz6KY3scTdaV), [Salastkbron](https://open.spotify.com/artist/3WMlRpW5JWuDI95TcEWt3r) | [AP](https://open.spotify.com/album/27RicP90anwH8Z1etRrB1n) | 3:01 | 2024-06-21 |  |
 | [aPoLLo13](https://open.spotify.com/track/0DxzhQolKK8fd3y0BAAbf4) | [Duki](https://open.spotify.com/artist/1bAftSH8umNcGZ0uyV7LMg) | [aPoLLo13](https://open.spotify.com/album/5L3TaonVe9Z6ZF2HtoKcvE) | 2:40 | 2023-05-04 | 2025-06-07 |
@@ -442,6 +443,7 @@
 | [QUIEN MAS](https://open.spotify.com/track/4F9MC0MFJoKXRIjV3mPhzO) | [Mike Southside](https://open.spotify.com/artist/4jIPjVHNkAKmqfWjfwg960), [Corona](https://open.spotify.com/artist/61HN3ENIM36CPLXzPTvfxJ) | [QUIEN MAS](https://open.spotify.com/album/73qSBPnDBntB2ovkPtrbi9) | 3:08 | 2026-02-06 | 2026-04-25 |
 | [QUIERO MÁS](https://open.spotify.com/track/77oK1B1teTupWqIHREmIJT) | [Mike Southside](https://open.spotify.com/artist/4jIPjVHNkAKmqfWjfwg960), [Neo Pistea](https://open.spotify.com/artist/01m2XZ7m7rAz6KY3scTdaV) | [QUIERO MÁS](https://open.spotify.com/album/7hm3WShb5tEzMXTDbrwcdH) | 2:43 | 2025-07-25 | 2025-09-13 |
 | [QUÉ LOCO](https://open.spotify.com/track/5gvKZfC4fZ4P4B8qvqCeRo) | [Bhavi](https://open.spotify.com/artist/7fT2Me47PQ8T7954PKrcwR), [Lara91k](https://open.spotify.com/artist/2zPvDg6LI6NHPQVQIESjfW) | [POCHOCLOS](https://open.spotify.com/album/6nL86gkh34yZ2vXjRXmHVP) | 2:31 | 2022-06-17 | 2023-01-28 |
+| [R.I.P\. Kurt Cobain](https://open.spotify.com/track/1sYPnwtu0ak1LA5hRwMMYx) | [TRAPMALOY](https://open.spotify.com/artist/2XDtNhmtCGeQb2JHM6VZH0), [Mir Nicolas](https://open.spotify.com/artist/0wTR1DXxJ3Ok60O4K4U9WT) | [R.I.P\. Kurt Cobain](https://open.spotify.com/album/76ssWhe0KHtSFrYzJ7pSyB) | 2:09 | 2026-12-04 |  |
 | [RELOJES REVENTADOS](https://open.spotify.com/track/3WHBTuOibN5pPTiz9eyUpA) | [YSY A](https://open.spotify.com/artist/2qWK8K2Jfh67UqtwY8tCW6), [SPONSOR DIOS](https://open.spotify.com/artist/5PYNYuJvINkkQZV6ncScjf), [ONIRIA](https://open.spotify.com/artist/6mkRgafSHF30Dr2wEch4YU) | [YSYSMO](https://open.spotify.com/album/2Vo0I6ocNBz16QklB1zVc3) | 2:40 | 2022-11-11 | 2023-12-09 |
 | [RETIRADA](https://open.spotify.com/track/2m7Ev5rPlckRrn6HT2coGI) | [Milo j](https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3) | [166 \(DELUXE\) retirada](https://open.spotify.com/album/2nDhATJ9VM5VucmhlSdPpm) | 2:51 | 2025-02-14 |  |
 | [RETRO 90](https://open.spotify.com/track/0ibNwd67Emyl0GU1wwjghq) | [almeja](https://open.spotify.com/artist/71gzy96nNKcRdymNSLp5Rh), [Ramma](https://open.spotify.com/artist/7b0pdDyPV9f9hyDXAhk4Sg), [ARA](https://open.spotify.com/artist/5wkxQh0fD5bsqxKm6Ajv7o) | [RETRO 90](https://open.spotify.com/album/2ktIsjGjaKfiU23mABNY4O) | 3:15 | 2025-03-21 |  |

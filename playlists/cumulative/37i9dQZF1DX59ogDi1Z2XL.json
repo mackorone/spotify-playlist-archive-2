@@ -4539,6 +4539,24 @@
     },
     {
       "album": {
+        "name": "Bang Out",
+        "url": "https://open.spotify.com/album/4nVuzIfR01ifh3ZApsdJFX"
+      },
+      "artists": [
+        {
+          "name": "SonReal",
+          "url": "https://open.spotify.com/artist/2OlZK0VIzr7wQYSrj9bOvF"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155294,
+      "name": "Bang Out",
+      "url": "https://open.spotify.com/track/6cCIqNjA6TMGMDHPSBpY6L"
+    },
+    {
+      "album": {
         "name": "Bankai",
         "url": "https://open.spotify.com/album/0g31dMhnJxAFZUlslbTjG0"
       },
@@ -6794,6 +6812,28 @@
       "duration_ms": 120029,
       "name": "BREAK BREAD",
       "url": "https://open.spotify.com/track/1BEMiV33Zy3htKqppm6pKU"
+    },
+    {
+      "album": {
+        "name": "ELDORADOPAMINE DELUXE",
+        "url": "https://open.spotify.com/album/0uaFv7TNY6jMxRZ06oLCWb"
+      },
+      "artists": [
+        {
+          "name": "E MADE IT",
+          "url": "https://open.spotify.com/artist/18vwo8WT73HLw7tdAOjJDZ"
+        },
+        {
+          "name": "SeinsSucrer",
+          "url": "https://open.spotify.com/artist/6AFFCSzexIvA2fBeEpe0nP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164580,
+      "name": "BRICK ROSS",
+      "url": "https://open.spotify.com/track/6hmBf2BI7Uzjl92R3MR0Iq"
     },
     {
       "album": {
@@ -16000,7 +16040,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 157557,
       "name": "FRESHWHITETOES",
       "url": "https://open.spotify.com/track/31uPt6y5cQzPwRUO4dibye"
@@ -19980,7 +20020,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 114746,
       "name": "I Don't Follow Trends",
       "url": "https://open.spotify.com/track/5vRUu653uTQzLyNgpceE2d"
@@ -20006,7 +20046,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 118230,
       "name": "I Don't Know",
       "url": "https://open.spotify.com/track/0tUyn1HDAZON5ekYvacIqS"
@@ -21117,6 +21157,24 @@
     },
     {
       "album": {
+        "name": "Intrinsic",
+        "url": "https://open.spotify.com/album/2lcdI0t2PXYnzc3H4PbjAC"
+      },
+      "artists": [
+        {
+          "name": "Quincy Owns",
+          "url": "https://open.spotify.com/artist/1l9uhs5adXAKNIJijf7yTJ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143360,
+      "name": "Intrinsic",
+      "url": "https://open.spotify.com/track/2AMcLaIcZXP3HVLyZ59nUb"
+    },
+    {
+      "album": {
         "name": "Until Further Notice",
         "url": "https://open.spotify.com/album/4rcfeurlypzyZfY8ZQt710"
       },
@@ -22018,7 +22076,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 168046,
       "name": "Just Us In The Room",
       "url": "https://open.spotify.com/track/5VIyXmWvIgi5QPJ8CKqgKg"
@@ -22200,7 +22258,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 156226,
       "name": "Keep Going",
       "url": "https://open.spotify.com/track/0VKPCcFFVx4SAoHlTcq7Cf"
@@ -22582,7 +22640,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 185454,
       "name": "Kill Switch",
       "url": "https://open.spotify.com/track/5XDBMXfi2iNrokMO4Skahj"
@@ -26897,6 +26955,28 @@
     },
     {
       "album": {
+        "name": "Been A Min",
+        "url": "https://open.spotify.com/album/3mFqtCU92cQ6qtXdlrPRbB"
+      },
+      "artists": [
+        {
+          "name": "3MFrench",
+          "url": "https://open.spotify.com/artist/7MPnGqTzCsarDScihWka1x"
+        },
+        {
+          "name": "Pengz",
+          "url": "https://open.spotify.com/artist/6MtptleIGJ3C7lOpGf9Hxc"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117073,
+      "name": "Mood",
+      "url": "https://open.spotify.com/track/6N2cIisvl3MabCyEXbMfkG"
+    },
+    {
+      "album": {
         "name": "Moose World",
         "url": "https://open.spotify.com/album/2uayEY53hrnAj9bK6cxhoW"
       },
@@ -29034,7 +29114,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 169803,
       "name": "No Love Lost",
       "url": "https://open.spotify.com/track/6uKcwZAUBYHWN9nDORsFLx"
@@ -33424,7 +33504,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 123951,
       "name": "Power",
       "url": "https://open.spotify.com/track/119zpfFnIgWfmrDcH0Tn9H"
@@ -43823,6 +43903,24 @@
     },
     {
       "album": {
+        "name": "Tree Of Life",
+        "url": "https://open.spotify.com/album/5Rooou0pXTm3ZLtAqxJzYK"
+      },
+      "artists": [
+        {
+          "name": "TOBi",
+          "url": "https://open.spotify.com/artist/0P54cVemq1DCHUfUMlWAoN"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139981,
+      "name": "Tree Of Life",
+      "url": "https://open.spotify.com/track/3zs7Z9IqzO2N8if1oFxqvu"
+    },
+    {
+      "album": {
         "name": "Trending",
         "url": "https://open.spotify.com/album/04PINoPIvnCdtghN3vQ1fA"
       },
@@ -44671,6 +44769,28 @@
     },
     {
       "album": {
+        "name": "YASSIN / \u064a\u0627\u0633\u064a\u0646",
+        "url": "https://open.spotify.com/album/1cSec3pu0wLqGY3J4Usio4"
+      },
+      "artists": [
+        {
+          "name": "NARCY",
+          "url": "https://open.spotify.com/artist/0dkcQCK8GjDBCGrjlUJhlg"
+        },
+        {
+          "name": "Thanks Joey",
+          "url": "https://open.spotify.com/artist/4fOizZJsCaT3RYpqNdeGKk"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160600,
+      "name": "UNC / \u0639\u0645\u0648",
+      "url": "https://open.spotify.com/track/6TEq8WrL1SXV3l3niU8WQZ"
+    },
+    {
+      "album": {
         "name": "Under the Rug",
         "url": "https://open.spotify.com/album/525F6fCEMOmeziECAN0ldZ"
       },
@@ -45424,6 +45544,24 @@
       "duration_ms": 139784,
       "name": "Voila",
       "url": "https://open.spotify.com/track/2AnusW8gNPJWE6OZ3TNlOu"
+    },
+    {
+      "album": {
+        "name": "THERE'S A TIME FOR EVERYTHING",
+        "url": "https://open.spotify.com/album/01sPr2U3ycwIZAWDubeEJq"
+      },
+      "artists": [
+        {
+          "name": "Everything OShauN",
+          "url": "https://open.spotify.com/artist/5OTdYlGM1r6HuTFAonqq03"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167619,
+      "name": "VOLVO",
+      "url": "https://open.spotify.com/track/0F2d3jEddf8UQhUoVc7nwB"
     },
     {
       "album": {
@@ -47192,6 +47330,28 @@
       "duration_ms": 137142,
       "name": "WINDOW 2 WALL",
       "url": "https://open.spotify.com/track/59RT7PUdlni1jIu64ypqfL"
+    },
+    {
+      "album": {
+        "name": "Windows",
+        "url": "https://open.spotify.com/album/2cmrHrgSOUos1et9W6Euil"
+      },
+      "artists": [
+        {
+          "name": "Tona",
+          "url": "https://open.spotify.com/artist/6q8LiFdCehhaItyNf5yHSN"
+        },
+        {
+          "name": "The Legend Adam Bomb",
+          "url": "https://open.spotify.com/artist/68JHSowx4ruM9EOTnaKjei"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195297,
+      "name": "Windows",
+      "url": "https://open.spotify.com/track/0HJFaQK2vTsOuTs4qwtZ1I"
     },
     {
       "album": {

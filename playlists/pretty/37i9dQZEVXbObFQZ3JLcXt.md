@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbObFQZ3JLcXt.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Indonesia.
 
-[Spotify](https://open.spotify.com/user/spotify) - 991,759 likes - 50 songs - 3 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 991,818 likes - 50 songs - 3 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbObFQZ3JLcXt.md) - [plain]
 | 49 | [Sekian, Terima Kasih](https://open.spotify.com/track/41jLKrK1nJisuz8JJ2t09Y) | [Lealona](https://open.spotify.com/artist/2x1DNuXSksxjEjQK8UE3WD), [The Jeblogs](https://open.spotify.com/artist/2uGEBoKHco8L9Pbq99iXmv) | [Sekian, Terima Kasih](https://open.spotify.com/album/6xqtDhaQjqdAT9W3hYfXbI) | 4:57 |
 | 50 | [Aku Milikmu](https://open.spotify.com/track/5JESuE80fvausWHjcT9QVh) | [Dewa 19](https://open.spotify.com/artist/48bKH1ugFBhERC1rdojP9d) | [Format Masa Depan](https://open.spotify.com/album/4eEU7HKuOnfbovQM9mISBy) | 5:32 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

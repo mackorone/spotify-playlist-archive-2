@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXacX3REVaOqV.md) - [plain]
 
 > The best in house music
 
-[Spotify](https://open.spotify.com/user/spotify) - 499,244 likes - 100 songs - 5 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 499,232 likes - 100 songs - 5 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXacX3REVaOqV.md) - [plain]
 | 6 | [There's No Way](https://open.spotify.com/track/3HHrlUV03Alai96nCWQtid) | [Makèz](https://open.spotify.com/artist/0jJ2FmezizVLUIll3rbXmE), [Javonntte](https://open.spotify.com/artist/2qBuzbYgrjGhnf79c60kxi) | [DJ\-Kicks: Dam Swindle](https://open.spotify.com/album/7oF01FA14u4pTaWzqEk0UI) | 5:47 |
 | 7 | [No Trouble](https://open.spotify.com/track/2rsUCYFI4MhZqVYL1b61vy) | [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6), [Mella Dee](https://open.spotify.com/artist/2iT8KIetokMHRjhj8dJuNn) | [No Trouble](https://open.spotify.com/album/61rDSQTjNPJmUYpZp95qio) | 2:33 |
 | 8 | [Fuk Dat](https://open.spotify.com/track/5W330zvP9Tg1q4IiR8kod6) | [Bob Sinclar](https://open.spotify.com/artist/5YFS41yoX0YuFY39fq21oN), [Diva Avari](https://open.spotify.com/artist/5OvtsjnJjRmgi2t8YNOQw5) | [Fuk Dat](https://open.spotify.com/album/462TEHCvzlXim0NXNCdDtO) | 2:52 |
-| 9 | [Track 1](https://open.spotify.com/track/2Zd7qrFXq3hhSEELRXDTzK) | [Leyo](https://open.spotify.com/artist/4AF8mOroQTHChfzH7GJ94p) | [Now Its Time EP](https://open.spotify.com/album/1v1aS4SusXnTV5BBKHdvEo) | 0:00 |
+| 9 | [Now Its Time](https://open.spotify.com/track/2Zd7qrFXq3hhSEELRXDTzK) | [Leyo](https://open.spotify.com/artist/4AF8mOroQTHChfzH7GJ94p) | [Now Its Time EP](https://open.spotify.com/album/1v1aS4SusXnTV5BBKHdvEo) | 3:03 |
 | 10 | [Out of My Head](https://open.spotify.com/track/1lJy3U8YfZFW7nIYGe7jLR) | [ANOTR](https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf) | [Out of My Head](https://open.spotify.com/album/2butoupcYhsMrCOWpM54nw) | 3:18 |
 | 11 | [Love In Recife \(feat\. KAMAE\)](https://open.spotify.com/track/4cLcHgZoBtjBFhIASn3lLh) | [Menesix](https://open.spotify.com/artist/4g6OmxrDFvrYD0PS9Ki0fQ), [KAMAE](https://open.spotify.com/artist/3OZ93p3KH47vZorLi7mVvk) | [Love In Recife \(feat\. KAMAE\)](https://open.spotify.com/album/3ZE0oYjHDXT4ekwJ5N7R4P) | 4:30 |
 | 12 | [Soul Makossa](https://open.spotify.com/track/1SJ9nR9SOJGii00yV6AJaC) | [Bob Sinclar](https://open.spotify.com/artist/5YFS41yoX0YuFY39fq21oN), [Manu Dibango](https://open.spotify.com/artist/30UIjoCGuL3Fa5BOc3ayNW) | [Soul Makossa](https://open.spotify.com/album/5nChqt5GfGxKcFnSlYSDcy) | 3:07 |

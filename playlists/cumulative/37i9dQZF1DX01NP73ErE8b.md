@@ -4,7 +4,7 @@
 
 > le canzoni di cui siamo ossessionati 💛 sangio in cover
 
-796 songs - 1 day 16 hr 58 min
+797 songs - 1 day 17 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -659,6 +659,7 @@
 | [SIAMO IN TANTI](https://open.spotify.com/track/364ibCiSbnQT8qUfUf1zI4) | [Emma Nolde](https://open.spotify.com/artist/5Ti3nqsUZsSrsk3qcOADjK) | [SIAMO IN TANTI](https://open.spotify.com/album/3CJKiitPJKBKnqTUVGAt1M) | 3:14 | 2026-09-24 |  |
 | [Sigarette](https://open.spotify.com/track/6rnQ5HHy4OrjSsM0xlEI4u) | [Lucio Corsi](https://open.spotify.com/artist/1rGpYQGiwKelukgqpI6xKx) | [Volevo essere un duro](https://open.spotify.com/album/4ezcDzdWP6orRlN3ft2eCs) | 2:59 | 2025-03-20 | 2025-04-04 |
 | [SINCERO](https://open.spotify.com/track/33Ll0tKMKNLwuUapU5UvKk) | [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW) | [RANCH](https://open.spotify.com/album/4Yaw3xvAIJicXibGvmatbs) | 3:17 | 2025-05-08 | 2025-06-13 |
+| [SINTOMI FEAT TONY BOY](https://open.spotify.com/track/2dfbKRulZsi6sgbPFnuSre) | [Madame](https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3), [Tony Boy](https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk) | [SINTOMI FEAT TONY BOY](https://open.spotify.com/album/7JRnC0mQkPkRTuACTMdF36) | 2:50 | 2026-12-03 |  |
 | [Sirene sulla Luna](https://open.spotify.com/track/1b6a73kDPEKLZxw5YfMerN) | [Francamente](https://open.spotify.com/artist/6bqtHMM52XRivHoewxC5Ts) | [Sirene sulla Luna](https://open.spotify.com/album/6Z9H1XZzTIq9HPFVBo6rBV) | 3:03 | 2026-03-26 | 2026-04-10 |
 | [SISTEMARSI](https://open.spotify.com/track/3fLzgb9uGcb1hJTkNFnwrc) | [Mecna](https://open.spotify.com/artist/4yUvIAm9mSJyLt1WLrOxAZ) | [INTROSPEZIONE](https://open.spotify.com/album/0j6Fj7S8xJ2yab0paEHRPI) | 2:44 | 2025-07-10 | 2025-08-08 |
 | [smetto quando voglio](https://open.spotify.com/track/694An7ujUB5QBYKSysXw8H) | [Sethu](https://open.spotify.com/artist/5N9yiZXsLClmcg1KHZuJf5), [Jiz](https://open.spotify.com/artist/38CThoTDmXugNnfonW466d) | [smetto quando voglio](https://open.spotify.com/album/4PEpoNGuKNJ2a0rSNP6Jbb) | 3:17 | 2026-06-25 | 2026-07-31 |

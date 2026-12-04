@@ -4,7 +4,7 @@
 
 > LZ entra NZ.
 
-1,125 songs - 2 day 11 hr 9 min
+1,126 songs - 2 day 11 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -626,6 +626,7 @@
 | [Mesmo Assim](https://open.spotify.com/track/2FgZ8sm114fRxW88yMKw2p) | [Van Zee](https://open.spotify.com/artist/2Rjx4IV5w0P4JOv17xCWMS) | [do.mar](https://open.spotify.com/album/4chPUBJXFpxBagtuD5l0rq) | 3:13 | 2023-12-08 | 2024-01-26 |
 | [Mesmo Lugar](https://open.spotify.com/track/5WzNOAQd3wjwwnWMAPnvpY) | [Gama WNTD](https://open.spotify.com/artist/0T49oz78JYl4FkVJPGlJiD) | [Mesmo Lugar](https://open.spotify.com/album/0fB64sC0z6R9MW8hj0GVCp) | 3:45 | 2024-03-29 | 2024-07-27 |
 | [Messi](https://open.spotify.com/track/0s4o6kKyL4CqQnJQa4Sp5V) | [Topboy Blk](https://open.spotify.com/artist/5wQNFcDVCxuiePhZzryw6h), [Progvid](https://open.spotify.com/artist/53yPvcTuQToqXFtROPF11W) | [Messi](https://open.spotify.com/album/6RCTYBuph7hWcvUQBfQVAi) | 2:19 | 2023-01-13 | 2023-02-03 |
+| [Meta \(feat\. MeLodee & Ljayy\)](https://open.spotify.com/track/0ub0KSWCVakF285aNTqYL7) | [Mizzy Miles](https://open.spotify.com/artist/0QoKkMC6uy7fUng96fab1I), [MeLodee](https://open.spotify.com/artist/20NGAx3Juv4HaGjwBM9bpj), [Ljayy](https://open.spotify.com/artist/1oQCAqfWmaWGvpqsmgiBrO) | [Meta \(feat\. MeLodee & Ljayy\)](https://open.spotify.com/album/69z5wyKJXOwStvfJuj4SHT) | 3:16 | 2026-12-04 |  |
 | [META \(SHWAY\)](https://open.spotify.com/track/1ywaAmGNVF06QNvRAeh8em) | [Lhast](https://open.spotify.com/artist/46uaNKR4GSjmDEK732EeVw), [Chaylan](https://open.spotify.com/artist/4eoWvEa1Lac4l4HzPSBre8) | [Cold Summers & Warm Winters](https://open.spotify.com/album/7fb2oMxjdcSVTK2G5v6OqM) | 3:12 | 2024-03-22 | 2024-11-22 |
 | [Metamorfose](https://open.spotify.com/track/1eaJlerutVc6qyl5Q857Y5) | [Mirai](https://open.spotify.com/artist/343oeu5WwCY3D2d4OLN5FC) | [Metamorfose](https://open.spotify.com/album/5337rIquzsN1rjSAaFcoi0) | 4:08 | 2023-06-22 | 2023-07-14 |
 | [METE1LIKE](https://open.spotify.com/track/2w6x13VWPqhAKHjmX5kMbj) | [LEO2745](https://open.spotify.com/artist/1MBezd5OaoWoOTQVs16FOx), [Wine TKK](https://open.spotify.com/artist/4z82basJVVCSjAoZVkb7Rx) | [METE1LIKE](https://open.spotify.com/album/4J4OCfvHHWAMZ6unYRvBOd) | 3:30 | 2022-10-27 | 2023-02-10 |
@@ -990,7 +991,7 @@
 | [Só Eu Sei](https://open.spotify.com/track/3ylDoihcRi3UFQ7XqGh7g4) | [EMMVR](https://open.spotify.com/artist/4NRTBluAEQVhhSOA5yinWI), [Denilson L.A](https://open.spotify.com/artist/1gPqaBqCV53biXorBTjsTx) | [Só Eu Sei](https://open.spotify.com/album/48UGOg41eM2QT1GJPMCbHn) | 2:54 | 2023-12-22 | 2024-01-26 |
 | [Só Nós Os Dois](https://open.spotify.com/track/35XIgRzlwtMsfF8wVAKG8i) | [Waze](https://open.spotify.com/artist/0CHentDviLeOrlfyu96uVm) | [Só Nós Os Dois](https://open.spotify.com/album/0PBeGaks9i9J7Ho4uqQx8W) | 3:18 | 2023-02-10 | 2023-03-25 |
 | [Só Pra Mim](https://open.spotify.com/track/086BFApQhJolDewBka9jit) | [Lhast](https://open.spotify.com/artist/46uaNKR4GSjmDEK732EeVw) | [Só Pra Mim](https://open.spotify.com/album/4dc0uwZofhKRr0zfVHWXl4) | 3:06 | 2025-02-28 | 2025-08-15 |
-| [Só Queria](https://open.spotify.com/track/7lDpsG8Z7ElOqgeNPoHy3D) | [EMMVR](https://open.spotify.com/artist/4NRTBluAEQVhhSOA5yinWI) | [Só Queria](https://open.spotify.com/album/3IQREn7b79PWtxxGOpMCjy) | 3:56 | 2026-08-27 |  |
+| [Só Queria](https://open.spotify.com/track/7lDpsG8Z7ElOqgeNPoHy3D) | [EMMVR](https://open.spotify.com/artist/4NRTBluAEQVhhSOA5yinWI) | [Só Queria](https://open.spotify.com/album/3IQREn7b79PWtxxGOpMCjy) | 3:56 | 2026-08-27 | 2026-12-04 |
 | [Só Resta Relembrar](https://open.spotify.com/track/7jkzAiPnWY7Jc5CtekrbRo) | [Trista](https://open.spotify.com/artist/1hsrQJC4A7sVS6wOwTxRxw) | [Só Resta Relembrar](https://open.spotify.com/album/1LibJAFoIqjobZKLiStKw9) | 3:36 | 2025-03-28 | 2025-10-24 |
 | [Só Se Não Quiseres](https://open.spotify.com/track/0dTFrJx3UeD54dZhGXBeNb) | [Breyth](https://open.spotify.com/artist/1ASRVb6tSo0Pdb6yEKZhmx), [Vado Más Ki Ás](https://open.spotify.com/artist/6HmLPYedWhpFhiF8BonrMG) | [Só Se Não Quiseres](https://open.spotify.com/album/2A53Atg8lJ5gSe2oEMb4Gn) | 2:52 | 2022-10-06 | 2022-12-16 |
 | [TA TUDO BEM](https://open.spotify.com/track/15ERxM3x0D2HzqdhPxsbd2) | [T\-Rex](https://open.spotify.com/artist/6QHREBOQktWsYBfrxW93rk) | [COR D'ÁGUA](https://open.spotify.com/album/7G4pMhZajkeOLWgvQyGhta) | 4:32 | 2023-02-10 | 2025-01-10 |

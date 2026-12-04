@@ -6,7 +6,7 @@
     "name": "deet",
     "url": "https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh"
   },
-  "snapshot_id": "AAAOSFbZ75GwHhUbeepXcdRcY0iMzOyi",
+  "snapshot_id": "AAAOStvfHQteu37GG8QBgXeHnowIICft",
   "tracks": [
     {
       "added_at": "2024-12-05 07:59:22",
@@ -150551,6 +150551,50 @@
       "duration_ms": 308693,
       "name": "Etude Of Memoirs",
       "url": "https://open.spotify.com/track/70MpbU4MxraaC9n0Z0QdNA"
+    },
+    {
+      "added_at": "2026-12-04 03:14:24",
+      "album": {
+        "name": "Infinity Repeating (2013 Demo) [feat. Julian Casablancas+The Voidz]",
+        "url": "https://open.spotify.com/album/3YcIVKVDqiVvPobsotuhgx"
+      },
+      "artists": [
+        {
+          "name": "Daft Punk",
+          "url": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+        },
+        {
+          "name": "Julian Casablancas",
+          "url": "https://open.spotify.com/artist/1rAv1GhTQ2rmG94p9lU3rB"
+        },
+        {
+          "name": "The Voidz",
+          "url": "https://open.spotify.com/artist/4nUBBtLtzqZGpdiynTJbYJ"
+        }
+      ],
+      "duration_ms": 239213,
+      "name": "Infinity Repeating (2013 Demo) [feat. Julian Casablancas+The Voidz]",
+      "url": "https://open.spotify.com/track/6rMuHJjLnEQpBuc0TSkeFv"
+    },
+    {
+      "added_at": "2026-12-04 06:19:16",
+      "album": {
+        "name": "We don\u2019t talk together",
+        "url": "https://open.spotify.com/album/0s8dKFltKr9FiUoG1QNKaN"
+      },
+      "artists": [
+        {
+          "name": "Heize",
+          "url": "https://open.spotify.com/artist/5dCvSnVduaFleCnyy98JMo"
+        },
+        {
+          "name": "GIRIBOY",
+          "url": "https://open.spotify.com/artist/2MtHuR0W2idZdF7x4wddqq"
+        }
+      ],
+      "duration_ms": 199215,
+      "name": "We don't talk together (Prod. by SUGA)",
+      "url": "https://open.spotify.com/track/6SG8lh7fWQ2bahP5WBYePn"
     }
   ],
   "unique_name": "Purge",

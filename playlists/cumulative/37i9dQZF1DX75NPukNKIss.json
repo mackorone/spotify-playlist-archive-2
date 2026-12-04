@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-10-26",
-  "description": "Way 2 Slizzy. Cover: Jacquees",
+  "description": "Way 2 Slizzy. Cover: Don Toliver",
   "name": "Sexy Drill",
   "tracks": [
     {
@@ -1496,7 +1496,7 @@
       ],
       "date_added": "2026-08-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 150152,
       "name": "He Kant",
       "url": "https://open.spotify.com/track/3ZI6TCQiXdzVEUp7QcZVuY"
@@ -2156,6 +2156,24 @@
       "duration_ms": 132469,
       "name": "ms.beautiful V",
       "url": "https://open.spotify.com/track/2u0I3ZqpAoj59pfYAfFyTs"
+    },
+    {
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "MSG",
+      "url": "https://open.spotify.com/track/11f2eYD4HbhibztNRczhEH"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbMnz8KIWsvf9.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Thailand.
 
-[Spotify](https://open.spotify.com/user/spotify) - 188,379 likes - 50 songs - 3 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 188,405 likes - 50 songs - 3 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbMnz8KIWsvf9.md) - [plain]
 | 49 | [ใจลอย \(Join a line\)](https://open.spotify.com/track/7gEbFk8tNECKN2ioXrcEQS) | [NONT TANONT](https://open.spotify.com/artist/6chmC6o0wvACYVGTITw3Pz) | [ใจลอย \(Join a line\)](https://open.spotify.com/album/0krMujtk1IHKmwbd9AZbUM) | 4:00 |
 | 50 | [ทางของฝุ่น \(Dust\)](https://open.spotify.com/track/0jxzVn8rr59knZFALDokLy) | [atom chanakan](https://open.spotify.com/artist/2iLCiSxdwUMDEfqyfkuLEw) | [CYANTIST](https://open.spotify.com/album/5bN3mBhK6SmCvYzWo83ar6) | 4:24 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

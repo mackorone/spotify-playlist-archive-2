@@ -1,6 +1,6 @@
 {
   "description": "\u0639\u064a\u0634 \u0623\u062c\u0645\u0644 \u062d\u0627\u0644\u0629 \u062d\u0628 \ud83e\udef6\u2764\ufe0f\n ",
-  "num_followers": 207605,
+  "num_followers": 207597,
   "original_name": "\u062d\u0628 \u0648\u063a\u0631\u0627\u0645",
   "owner": {
     "name": "Spotify",
@@ -1379,22 +1379,6 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "\u0637\u0645\u0646\u0647\u0627",
-        "url": "https://open.spotify.com/album/2cobDXrnAMcK7XZ0xA8Hqh"
-      },
-      "artists": [
-        {
-          "name": "Nedaa Shrara",
-          "url": "https://open.spotify.com/artist/73GigUB11JrOl85L4ma1AI"
-        }
-      ],
-      "duration_ms": 244428,
-      "name": "\u0637\u0645\u0646\u0647\u0627",
-      "url": "https://open.spotify.com/track/1HpyCfUXBqFvUteRkz4eId"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
         "name": "\u0623\u0648\u0644 \u0645\u0627 \u0634\u0648\u0641\u062a\u0643",
         "url": "https://open.spotify.com/album/1rj42ELyRLZysuVxm5YPhT"
       },
@@ -1407,6 +1391,22 @@
       "duration_ms": 296005,
       "name": "\u0623\u0648\u0644 \u0645\u0627 \u0634\u0648\u0641\u062a\u0643",
       "url": "https://open.spotify.com/track/5WM5jLkz702UO40ptzIbpQ"
+    },
+    {
+      "added_at": "2026-11-11 11:17:07",
+      "album": {
+        "name": "\u0637\u0645\u0646\u0647\u0627",
+        "url": "https://open.spotify.com/album/2cobDXrnAMcK7XZ0xA8Hqh"
+      },
+      "artists": [
+        {
+          "name": "Nedaa Shrara",
+          "url": "https://open.spotify.com/artist/73GigUB11JrOl85L4ma1AI"
+        }
+      ],
+      "duration_ms": 244428,
+      "name": "\u0637\u0645\u0646\u0647\u0627",
+      "url": "https://open.spotify.com/track/1HpyCfUXBqFvUteRkz4eId"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -1531,22 +1531,6 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "7elm B3eed",
-        "url": "https://open.spotify.com/album/5itc02N01J4NlNf6NNxzSH"
-      },
-      "artists": [
-        {
-          "name": "Mahmoud El Esseily",
-          "url": "https://open.spotify.com/artist/7MGFOSQK8O3im8YslR3DLB"
-        }
-      ],
-      "duration_ms": 316264,
-      "name": "7elm B3eed",
-      "url": "https://open.spotify.com/track/4t3BgID893bIAXxcCdux4y"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
         "name": "Awel Mara Etabelna",
         "url": "https://open.spotify.com/album/67TRGAtN2Sh2F6DuAeknju"
       },
@@ -1563,6 +1547,22 @@
       "duration_ms": 218827,
       "name": "Awel Mara Etabelna",
       "url": "https://open.spotify.com/track/1ifVT3ZS6GZEmOhJI050Sq"
+    },
+    {
+      "added_at": "2026-11-11 11:17:07",
+      "album": {
+        "name": "7elm B3eed",
+        "url": "https://open.spotify.com/album/5itc02N01J4NlNf6NNxzSH"
+      },
+      "artists": [
+        {
+          "name": "Mahmoud El Esseily",
+          "url": "https://open.spotify.com/artist/7MGFOSQK8O3im8YslR3DLB"
+        }
+      ],
+      "duration_ms": 316264,
+      "name": "7elm B3eed",
+      "url": "https://open.spotify.com/track/4t3BgID893bIAXxcCdux4y"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -1615,18 +1615,18 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "Ya Nas",
-        "url": "https://open.spotify.com/album/6OKavRiNQqvDCvOm9KSu1b"
+        "name": "Beiny we Beinak",
+        "url": "https://open.spotify.com/album/4PpzhwjYyUeAWhmZMA96Le"
       },
       "artists": [
         {
-          "name": "Mahmoud El Esseily",
-          "url": "https://open.spotify.com/artist/7MGFOSQK8O3im8YslR3DLB"
+          "name": "Ahmed Batshan",
+          "url": "https://open.spotify.com/artist/3mw4hDoLzTBOieeN9XZBIz"
         }
       ],
-      "duration_ms": 280566,
-      "name": "Ya Nas",
-      "url": "https://open.spotify.com/track/3MDT6ZQtjHzeV0C1oZXoqZ"
+      "duration_ms": 206015,
+      "name": "Beiny we Beinak",
+      "url": "https://open.spotify.com/track/6QF6pUccUrZTj3PXeubsZa"
     }
   ],
   "unique_name": "\u062d\u0628 \u0648\u063a\u0631\u0627\u0645",

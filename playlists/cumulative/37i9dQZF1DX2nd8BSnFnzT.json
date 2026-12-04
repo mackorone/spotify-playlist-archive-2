@@ -825,6 +825,28 @@
     },
     {
       "album": {
+        "name": "Amor e \u00d3dio",
+        "url": "https://open.spotify.com/album/7DlBkLhKR6kgJ8sWTJcIA8"
+      },
+      "artists": [
+        {
+          "name": "El Efecto",
+          "url": "https://open.spotify.com/artist/10lJO3KzBtZNUDhasj1BKx"
+        },
+        {
+          "name": "Lu Barata",
+          "url": "https://open.spotify.com/artist/0QncajTiLXE9YpqY6SqWA6"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132380,
+      "name": "Amor e \u00d3dio",
+      "url": "https://open.spotify.com/track/4aeGNsF5k9oYXI4e04XmYQ"
+    },
+    {
+      "album": {
         "name": "Amor Incondicional",
         "url": "https://open.spotify.com/album/3uv17SLDy9qkRV7uS5RxSG"
       },
@@ -4204,7 +4226,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 272158,
       "name": "eternamente",
       "url": "https://open.spotify.com/track/4e8viVM9hXPasMMxCPXCuV"
@@ -10989,6 +11011,28 @@
     },
     {
       "album": {
+        "name": "Ros\u00e9",
+        "url": "https://open.spotify.com/album/4b9ghGTIEVxxVgaBc9o8gl"
+      },
+      "artists": [
+        {
+          "name": "Siamese",
+          "url": "https://open.spotify.com/artist/2OLLRxyUx1qVXo3t8lTZed"
+        },
+        {
+          "name": "Cuper",
+          "url": "https://open.spotify.com/artist/5nxSXjNaqM5nInGmULlfpG"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175922,
+      "name": "Ros\u00e9",
+      "url": "https://open.spotify.com/track/6ELDlGsLI5mjQzXTtZ0BDE"
+    },
+    {
+      "album": {
         "name": "Babil\u00f4nia",
         "url": "https://open.spotify.com/album/5wwCWwHPueo7qgbVZMF8Ri"
       },
@@ -13322,7 +13366,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 196051,
       "name": "Vigarice",
       "url": "https://open.spotify.com/track/05Rrz3QyKMKwn8RleR5cvw"

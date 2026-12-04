@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-02",
-  "description": "Shawty lo que necesitas es darle flow.  Mario Bautista y El Bogueto  en portada",
+  "description": "Shawty lo que necesitas es darle flow.  YOVNGCHIMI y Rauw Alejandro en portada",
   "name": "Dale Flow",
   "tracks": [
     {
@@ -290,7 +290,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 260210,
       "name": "3 Motivos",
       "url": "https://open.spotify.com/track/5Izb8UbQjoY0MlDSwonx6o"
@@ -1422,7 +1422,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 141112,
       "name": "Aunque Digan",
       "url": "https://open.spotify.com/track/6eFAHAO2SCdssipP2xrMYC"
@@ -3219,6 +3219,28 @@
     },
     {
       "album": {
+        "name": "CANDELA",
+        "url": "https://open.spotify.com/album/1ydx8dgUaHteMYSrQbZbvR"
+      },
+      "artists": [
+        {
+          "name": "YOVNGCHIMI",
+          "url": "https://open.spotify.com/artist/4aSlfXDn9R60UlbZEboBUy"
+        },
+        {
+          "name": "Rauw Alejandro",
+          "url": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214716,
+      "name": "CANDELA",
+      "url": "https://open.spotify.com/track/3Ax3SHv0xfaaB2pcwDxiVD"
+    },
+    {
+      "album": {
         "name": "MOTOMAMI",
         "url": "https://open.spotify.com/album/6jbtHi5R0jMXoliU2OS0lo"
       },
@@ -3592,6 +3614,32 @@
       "duration_ms": 122226,
       "name": "CHICKEN TERIYAKI",
       "url": "https://open.spotify.com/track/3jHYDEB0YUNJCSEMF2um60"
+    },
+    {
+      "album": {
+        "name": "CHIMBIAR",
+        "url": "https://open.spotify.com/album/1IrxyNc8Gl6YblSQ8l542c"
+      },
+      "artists": [
+        {
+          "name": "Kidd Voodoo",
+          "url": "https://open.spotify.com/artist/10VBp06W8NIgMW4JruLCC4"
+        },
+        {
+          "name": "Maluma",
+          "url": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
+        },
+        {
+          "name": "Los Money Makers",
+          "url": "https://open.spotify.com/artist/3xqON5f18PRtZ7jqPIXOHx"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195866,
+      "name": "CHIMBIAR",
+      "url": "https://open.spotify.com/track/2lIXeV7rgzDaOoXTHfDtI1"
     },
     {
       "album": {
@@ -6894,7 +6942,7 @@
       ],
       "date_added": "2025-01-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 204768,
       "name": "EoO",
       "url": "https://open.spotify.com/track/6J5kc12BW5HuP3d7C3vvx8"
@@ -9809,6 +9857,24 @@
     },
     {
       "album": {
+        "name": "La Cura",
+        "url": "https://open.spotify.com/album/2aLqyWSqJt4A1XAfD64KSp"
+      },
+      "artists": [
+        {
+          "name": "Jhay P",
+          "url": "https://open.spotify.com/artist/4NGOJedxkGWwkbB5QiSJd1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202471,
+      "name": "La Cura",
+      "url": "https://open.spotify.com/track/5P0fL5yn6KE9hLJMVtGPuA"
+    },
+    {
+      "album": {
         "name": "LA DEA",
         "url": "https://open.spotify.com/album/6Quj2M2JueLw3mWXV0J2vM"
       },
@@ -11792,6 +11858,28 @@
       "duration_ms": 158550,
       "name": "Mala",
       "url": "https://open.spotify.com/track/2kOrD0fVJlYoV7rzvSz1ZY"
+    },
+    {
+      "album": {
+        "name": "Malas Ideas (feat. De La Rose)",
+        "url": "https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v"
+      },
+      "artists": [
+        {
+          "name": "Ozuna",
+          "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+        },
+        {
+          "name": "De La Rose",
+          "url": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217374,
+      "name": "Malas Ideas (feat. De La Rose)",
+      "url": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv"
     },
     {
       "album": {
@@ -14718,7 +14806,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 192272,
       "name": "Nostalgia .0019 Yo no soy pa ti",
       "url": "https://open.spotify.com/track/252or778KDs3TBuJQiR1Uh"
@@ -17060,6 +17148,36 @@
       "duration_ms": 173793,
       "name": "Prende y Fuma",
       "url": "https://open.spotify.com/track/2l1gClWNT7axdvdHiHCBy1"
+    },
+    {
+      "album": {
+        "name": "Prender",
+        "url": "https://open.spotify.com/album/4ML9jRoZKX8Q366TrXOj7b"
+      },
+      "artists": [
+        {
+          "name": "J Alvarez",
+          "url": "https://open.spotify.com/artist/6XFITTl7cFTdopDY3lUdlY"
+        },
+        {
+          "name": "Franco \"El Gorilla\"",
+          "url": "https://open.spotify.com/artist/2biH2I1TvZlIIIc5W14oIJ"
+        },
+        {
+          "name": "Indica Nay",
+          "url": "https://open.spotify.com/artist/4aRpYjS05v1PqYIMYfVGKB"
+        },
+        {
+          "name": "Zerimar",
+          "url": "https://open.spotify.com/artist/7s775XotagYHSjtiEsb6P9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211041,
+      "name": "Prender",
+      "url": "https://open.spotify.com/track/5r1aakeirRVNmo2RxAnFcP"
     },
     {
       "album": {
@@ -20992,7 +21110,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 220992,
       "name": "Te Pill\u00e9",
       "url": "https://open.spotify.com/track/0TMjAOcT5HXu83slPosFfd"

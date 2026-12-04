@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVUxkQFrGCkK.md) - [plain]
 
 > IBZ szn\. Cover: Rampa
 
-[Spotify](https://open.spotify.com/user/spotify) - 421,926 likes - 100 songs - 6 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 421,937 likes - 100 songs - 6 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Flexion](https://open.spotify.com/track/0jAw9jqDRPjnOuhTxMZAB5) | [Rampa](https://open.spotify.com/artist/08jywfUS0hp8XYlYs0cvz8), [Samm](https://open.spotify.com/artist/2IDtMW47SEAptw9RwNREm0), [AN21](https://open.spotify.com/artist/3wPBMtzFP84b7UN786Sxhn) | [Flexion](https://open.spotify.com/album/4CI9vOqg6i7PXi7XvHdwpi) | 4:43 |
 | 2 | [Password](https://open.spotify.com/track/468W5Xam03SaZ7AEjvtGzG) | [Mita Gami](https://open.spotify.com/artist/6Y9N9gdo5jpzGsExWDymS8), [Genish](https://open.spotify.com/artist/12rfpY7qPWCqM5kN8q1Ry1), [Alon Aboutboul](https://open.spotify.com/artist/4gPrtFqjAIU9dqcGlJ3HN2) | [Password](https://open.spotify.com/album/3Z5WB0hymx6X1at5tI9gws) | 3:41 |
 | 3 | [Low Effort](https://open.spotify.com/track/1wea00ieN9teG7W91s9bau) | [Steve N](https://open.spotify.com/artist/0he1A3HWxtr44Ifk21DNKH), [Mert Erkan](https://open.spotify.com/artist/3aRIQ7ZH2Z4p5GO2IImSfn) | [Low Effort](https://open.spotify.com/album/6WkCtbdfhajq1uMd3ATa6S) | 3:28 |
-| 4 | [Lovers](https://open.spotify.com/track/2uvaT1XcYghqv7nuwzYn0G) | [WhoMadeWho](https://open.spotify.com/artist/50Lr1puweM1hFsF1LpIZLM), [LAMPETEE](https://open.spotify.com/artist/1TcSU2JWmiIxrJbii3m3E7), [UVITA](https://open.spotify.com/artist/4lAkDxZ9sgjZD3mDPRgM4B) | [Lovers](https://open.spotify.com/album/3MjRE5eFyHhuw6VMwKRtzl) | 4:17 |
+| 4 | [Lovers](https://open.spotify.com/track/2uvaT1XcYghqv7nuwzYn0G) | [WhoMadeWho](https://open.spotify.com/artist/50Lr1puweM1hFsF1LpIZLM), [UVITA](https://open.spotify.com/artist/4lAkDxZ9sgjZD3mDPRgM4B), [LAMPETEE](https://open.spotify.com/artist/1TcSU2JWmiIxrJbii3m3E7) | [Lovers](https://open.spotify.com/album/3MjRE5eFyHhuw6VMwKRtzl) | 4:17 |
 | 5 | [Clown Shoes](https://open.spotify.com/track/3PfdD5fDE4tIF1qU6y60a9) | [Brunello](https://open.spotify.com/artist/7FZIk8RSha4GBa4ZEPuytU) | [Clown Shoes](https://open.spotify.com/album/4PSgcmIAvZn0x642mqrXPi) | 6:21 |
 | 6 | [Rave Candy](https://open.spotify.com/track/1RPk7PumABp4EiJIqdzY5n) | [In Between](https://open.spotify.com/artist/7BOM4zQXr3mfLt7Z2qQoip) | [New World](https://open.spotify.com/album/7HFnH5LXzDzAcunvUce9qB) | 6:31 |
 | 7 | [Can't Trust](https://open.spotify.com/track/1yiY5TDDwhaoMo9fxQZWEL) | [Peace Control](https://open.spotify.com/artist/3rzbheJbLKamFWE8v9fPRh), [Nick Tew](https://open.spotify.com/artist/6kAltUK8dRKYEec1oMHSpG), [Samson](https://open.spotify.com/artist/2qVxcqQOKs71tTbtmLWabN) | [Can't Trust](https://open.spotify.com/album/18ZtbVrKS0ujkYn6JVFidf) | 4:04 |

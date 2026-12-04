@@ -4,7 +4,7 @@
 
 > Indie, Pop und Rap mit deutschen Texten\. Cover: Hank
 
-2,104 songs - 4 day 2 hr 57 min
+2,104 songs - 4 day 2 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1448,6 +1448,7 @@
 | [poly](https://open.spotify.com/track/51tSxmzv9ihPf4G9ExE3YQ) | [Leon Wiesmann](https://open.spotify.com/artist/47oTRxFflOZVvB5ze1SjT8) | [poly](https://open.spotify.com/album/3sjkeYKldsVyjX30BBe7o2) | 3:20 | 2025-12-04 | 2026-01-15 |
 | [Pornos im Bett](https://open.spotify.com/track/178BthjruJHLNQ5CxIrThx) | [MELE](https://open.spotify.com/artist/6Lk699bosWcOqCMFLJFrPp) | [Pornos im Bett](https://open.spotify.com/album/2weTrhDqRtdQODZ6z4bDVd) | 3:47 | 2023-02-02 | 2023-03-18 |
 | [Porzellan](https://open.spotify.com/track/7JaQ5mKkqxCH6TCzNPUQqU) | [Akryl](https://open.spotify.com/artist/37LWnyoq7uaCMLsnbbducU) | [Porzellan](https://open.spotify.com/album/3iNGXTLSv67TOfXqEc5Hfl) | 3:24 | 2026-11-19 |  |
+| [PORZELLAN](https://open.spotify.com/track/4IWVDlGPZAMeeG3Qi9OUiw) | [ENNI](https://open.spotify.com/artist/1xfDtBGP0PhXYiFJXbfudW) | [NEMESIS](https://open.spotify.com/album/5OpC16IY0fMFtMwag2b961) | 2:05 | 2026-12-03 |  |
 | [Positive Vibes](https://open.spotify.com/track/2RNaKhaYCeYJSqtLpxndeg) | [error](https://open.spotify.com/artist/3CiuMe6mZlqH8TnuzA3AYp) | [Positive Vibes](https://open.spotify.com/album/01gVO3S6Sker3QBtUvwQMs) | 3:06 | 2024-03-28 | 2024-06-01 |
 | [Pretty Boys](https://open.spotify.com/track/1z9rJxTL0tQX3XyCY9xNDf) | [Kayla Shyx](https://open.spotify.com/artist/37NnQM5PCvTKYI1MIWiNx8) | [Pretty Boys](https://open.spotify.com/album/4Srash43o3uZAC0y9q4kwe) | 2:20 | 2026-07-23 | 2026-08-28 |
 | [primetime](https://open.spotify.com/track/2gsaXMADNny0n6eHFeBryZ) | [Alli Neumann](https://open.spotify.com/artist/2fUZ5QodNiQntWefUy6Jfh) | [PRIMETIME](https://open.spotify.com/album/3RK4pNM1XeJ0ZxhKHdSuKr) | 2:51 | 2023-10-26 | 2024-01-26 |
@@ -1781,7 +1782,6 @@
 | [Tommy Coconut](https://open.spotify.com/track/1KvOCjy58FvriaXSiksZt8) | [Kobrakasino](https://open.spotify.com/artist/2MG7B6nkAdghlcsmSs5DNb) | [Tommy Coconut](https://open.spotify.com/album/6C05tWBeO5QXisbDXuRD0e) | 3:30 | 2024-06-20 | 2024-06-28 |
 | [Toskana](https://open.spotify.com/track/5NOoDGg7oeM9MS7nTyM4Yf) | [Ottolien](https://open.spotify.com/artist/6tzzvlOZtxLiD4OkowLXDA) | [Toskana](https://open.spotify.com/album/0BmFwlbQWwHuW8E3w2sXCj) | 3:32 | 2023-05-04 | 2023-06-16 |
 | [Tourrettes](https://open.spotify.com/track/5jADtrXb3KgF9zqt4tuZqO) | [Berq](https://open.spotify.com/artist/0eVixEZVW2PB1UogwTWXc1) | [Tourrettes](https://open.spotify.com/album/1idtQekpXjddMFkPnjKyhk) | 2:48 | 2023-09-14 | 2023-11-03 |
-| [Track 5](https://open.spotify.com/track/4IWVDlGPZAMeeG3Qi9OUiw) | [ENNI](https://open.spotify.com/artist/1xfDtBGP0PhXYiFJXbfudW) | [NEMESIS](https://open.spotify.com/album/5OpC16IY0fMFtMwag2b961) | 0:00 | 2026-12-03 |  |
 | [trauen](https://open.spotify.com/track/15v71BkQIpxgW5vY2ernwh) | [Levin Liam](https://open.spotify.com/artist/7qMDCTsnaGWM9h8rqTnk0q) | [trauen](https://open.spotify.com/album/1chQKL06AdfzCwZBCX68Po) | 2:44 | 2024-08-08 | 2024-09-27 |
 | [traum](https://open.spotify.com/track/4rJ7Mu1pTf7XGyvX08VBmM) | [Hank](https://open.spotify.com/artist/1OZz0inGRhM1MojienwKeN) | [traum](https://open.spotify.com/album/510TUxmx6oG5bd3MUwN4an) | 2:10 | 2026-09-24 |  |
 | [Traum ist aus](https://open.spotify.com/track/71ZsOjTSC8MK9pitl0qIxC) | [Soeckers](https://open.spotify.com/artist/4j0b9F7NBQoDhqmJ39Se12) | [Bis nach Tokio](https://open.spotify.com/album/7D06xfmZigrbyaCKQOq56v) | 2:48 | 2024-05-23 | 2024-06-07 |

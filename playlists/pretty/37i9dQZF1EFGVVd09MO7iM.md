@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFGVVd09MO7iM.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/4wmgHQAAzg3gbnQWSyoMZp">Pharrell Williams</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,217 likes - 634 songs - 1 day 16 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,220 likes - 634 songs - 1 day 16 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -643,4 +643,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFGVVd09MO7iM.md) - [plain]
 | 633 | [Ladies Choice](https://open.spotify.com/track/4e62W9rFx6TyjQD75RFqnN) | [Philly's Most Wanted](https://open.spotify.com/artist/2nmNj8czpBZkCVZSbx5W2i) | [Get Down Or Lay Down \(U.S\. Explicit\)](https://open.spotify.com/album/1jrJslDyJ6t59uGaEUChw0) | 4:39 |
 | 634 | [Good Gracious Abbey](https://open.spotify.com/track/1H6DBN0BfXfTEmIs4hD2uO) | [The Madden Brothers](https://open.spotify.com/artist/4Bpnj2DwK3G8hugE1rxZeY) | [Greetings From California](https://open.spotify.com/album/4E8FYdC6ekOozf1eQLkrFI) | 4:02 |
 
-Snapshot ID: `AcjVfgAAAABkh8HXStOz44DB/r6U93U4`
+Snapshot ID: `AcjYigAAAADFxDLKLW3YF/uXBnTUpaxR`

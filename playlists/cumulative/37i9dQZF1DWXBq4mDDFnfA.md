@@ -4,7 +4,7 @@
 
 > Relax to the sound of classical guitar.
 
-73 songs - 4 hr 53 min
+74 songs - 4 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -74,6 +74,7 @@
 | [The Well\-Tempered Clavier, Book 1, BWV 846\-869 / Prelude & Fugue in C Major, BWV 846: I\. Prelude \(Transcr\. for Guitar\)](https://open.spotify.com/track/79TcGoLB19MBED0O2YZLtn) | [Johann Sebastian Bach](https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408), [Raphaël Feuillâtre](https://open.spotify.com/artist/7vaRQaj7oIVMzraSzbtSBa) | [J.S\. Bach: The Well\-Tempered Clavier / Book 1, BWV 846\-869 / Prelude & Fugue in C Major, BWV 846: I\. Prelude \(Transcr\. for Guitar\)](https://open.spotify.com/album/5NZeobdPF0gjjynPpSLf3d) | 1:55 | 2023-01-27 |  |
 | [The Yellow Cake Review, Farewell to Stromness \(Excerpt\)](https://open.spotify.com/track/4rFxf3jRHH8YoOEh7opTli) | [Peter Maxwell Davies](https://open.spotify.com/artist/0IUwZRBFdts7QgNElmqsWR), [Los Angeles Guitar Quartet](https://open.spotify.com/artist/6HNEnXVjt13cvaZ9HN4tu5), [Jim Walker](https://open.spotify.com/artist/6smVDGOdX1vySleLfcVDXR) | [LAGQ](https://open.spotify.com/album/0I5t5uzRPaDKjYdj2dowcO) | 4:18 | 2021-06-28 |  |
 | [Trois Gymnopédies: No\. 1, Lent et douloureux \(Arr\. for Lute by Toby Carr\)](https://open.spotify.com/track/2X1XKEjg51ASNDqtxeWLn2) | [Erik Satie](https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK), [Toby Carr](https://open.spotify.com/artist/5zNhfoSYfBlwIffqIExoB3) | [Trois Gymnopédies: No\. 1, Lent et douloureux \(Arr\. for Lute by Toby Carr\)](https://open.spotify.com/album/2xJAVK71aHkD3dZTx3RHja) | 3:26 | 2026-08-07 |  |
+| [Tárrega: Capricho árabe](https://open.spotify.com/track/2aOPiPdZ1fLXvENJDR1jzF) | [Francisco Tárrega](https://open.spotify.com/artist/3cYz1jb3gzmFv2R0Dj3U2t), [Thibaut García](https://open.spotify.com/artist/6ZgXLDSjEsWxgYP8MeLS1t) | [Tárrega: Caprice arabe \(Volubilis\)](https://open.spotify.com/album/70wL4AeLrDRggH94f1DBb5) | 5:19 | 2026-12-04 |  |
 | [Un Dia de Noviembre](https://open.spotify.com/track/4Cpv0VEkedN82bUfShsifl) | [Leo Brouwer](https://open.spotify.com/artist/4PdumqEAuo2EQzukVWnxa0), [Thibault Cauvin](https://open.spotify.com/artist/6d81rjlV6r9u8qPMAjavRV) | [Thibault Cauvin](https://open.spotify.com/album/3xh9nAAn1jntzf6phXqYcG) | 4:29 | 2021-06-28 |  |
 | [Variations on a Theme by Handel, Op\. 107](https://open.spotify.com/track/5AGKNyF81mGvIvzR66Rpko) | [Mauro Giuliani](https://open.spotify.com/artist/4qXtGiJP51BsAIi4bJNeir), [Roland Dyens](https://open.spotify.com/artist/004s3WVecP2IQy7Hw8gfoi) | [Sor & Giuliani: Works for Guitar](https://open.spotify.com/album/45jaogtlNFDDF9kkwNdA1w) | 9:26 | 2021-06-28 |  |
 | [Variazioni su un tema di Handel, Op\. 107](https://open.spotify.com/track/2U8txmAISucM2Q52xo8Ldq) | [Mauro Giuliani](https://open.spotify.com/artist/4qXtGiJP51BsAIi4bJNeir), [Roland Dyens](https://open.spotify.com/artist/004s3WVecP2IQy7Hw8gfoi) | [Sor & Giuliani: Works for Guitar](https://open.spotify.com/album/3SIyzWpwfd34roLBguutqB) | 9:26 | 2022-01-26 | 2024-04-19 |

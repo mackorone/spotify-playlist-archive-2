@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1WhyP6stXXl.md) - [plain]
 
 > Neues aus der Welt des Pop\. Cover: Cloudy June
 
-[Spotify](https://open.spotify.com/user/spotify) - 510,752 likes - 90 songs - 4 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 510,726 likes - 90 songs - 4 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1WhyP6stXXl.md) - [plain]
 | 4 | [Go Easy \(from GTAVI: The Album\)](https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4) | [Dua Lipa](https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Go Easy \(from GTAVI: The Album\)](https://open.spotify.com/album/7o1zyOQAQwAcseaLOHRpHe) | 3:11 |
 | 5 | [crushed](https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS) | [Freya Skye](https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn) | [crushed](https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN) | 3:07 |
 | 6 | [The End Of The World \- From “Avengers: Doomsday”](https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [The End Of The World \(From “Avengers: Doomsday”\)](https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs) | 2:50 |
-| 7 | [Track 3](https://open.spotify.com/track/5MAa4suys2YASzXidVgImO) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Big Believer](https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq) | 0:00 |
+| 7 | [Remote Control](https://open.spotify.com/track/5MAa4suys2YASzXidVgImO) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Big Believer](https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq) | 3:19 |
 | 8 | [Crazy For You](https://open.spotify.com/track/7atOpwxr1aIeRlyGEPNn0C) | [Lana Del Rey](https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa) | [Grand Theft Auto VI: The Album](https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4) | 3:43 |
 | 9 | [For Tonight](https://open.spotify.com/track/1ccOXpKAqO0c85IYexlTbg) | [Chanin](https://open.spotify.com/artist/4FRgokXij5IuiufM05094s) | [For Tonight](https://open.spotify.com/album/6JVTLUgrsCfrRshi7sqTPJ) | 2:31 |
 | 10 | [WHAT I DO](https://open.spotify.com/track/3m6Jmlj2z9LUKaloDv8vrT) | [F3miii](https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s) | [WHAT I DO](https://open.spotify.com/album/7mdKikROwLh4DrZz0DAn6B) | 2:40 |
@@ -24,7 +24,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1WhyP6stXXl.md) - [plain]
 | 14 | [Sad Anymore](https://open.spotify.com/track/5bxBqb4udXcO8fce391eoJ) | [Muryel](https://open.spotify.com/artist/4Ha661RJU3Gd2Rsd6mVmYn) | [Sad Anymore](https://open.spotify.com/album/22HFerA4nYBg4R5zqSegQi) | 3:03 |
 | 15 | [Incomplete](https://open.spotify.com/track/7pWjEJfIKmNk6r8yb9WSD3) | [X Ambassadors](https://open.spotify.com/artist/3NPpFNZtSTHheNBaWC82rB) | [Incomplete](https://open.spotify.com/album/3x1aUg6IbKODzqWRfAu4qc) | 3:07 |
 | 16 | [Happy Ever After](https://open.spotify.com/track/3IGW67uP6BSK7XnCyd6Og2) | [VERNIER](https://open.spotify.com/artist/0y80wjp0iuR020GTfOlbo4) | [Happy Ever After](https://open.spotify.com/album/5DlEBnidYqAtM5Dx6EKS3m) | 2:55 |
-| 17 | [Track 6](https://open.spotify.com/track/3o7rBfNvvehnMXo9cZFCwD) | [Delilah Montagu](https://open.spotify.com/artist/3WtrH1zNpzoPSz6XpwCh6y) | [All the Reasons Why](https://open.spotify.com/album/4MbeBopLTHgrDwNapW1Etx) | 0:00 |
+| 17 | [Changed but Nothing's Different](https://open.spotify.com/track/3o7rBfNvvehnMXo9cZFCwD) | [Delilah Montagu](https://open.spotify.com/artist/3WtrH1zNpzoPSz6XpwCh6y) | [All the Reasons Why](https://open.spotify.com/album/4MbeBopLTHgrDwNapW1Etx) | 3:03 |
 | 18 | [A PLACE TO GO](https://open.spotify.com/track/1sCi4rGpZTqajyJufnrbhb) | [The Kid LAROI](https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J) | [A PLACE TO GO](https://open.spotify.com/album/5DievKzmlCMzHlE2mqB68S) | 3:32 |
 | 19 | [Life's So Boring](https://open.spotify.com/track/7cNToesvrSA2i5D7rg9vAw) | [Flower Face](https://open.spotify.com/artist/0sYlth2PW1zWJMEU2vCukz) | [Life's So Boring](https://open.spotify.com/album/2I2jRUGaVFhQ1u21Vqh80T) | 3:41 |
 | 20 | [Beautifully Broken](https://open.spotify.com/track/6YgN8k5LvScvhgvW6JE6Kd) | [Myle](https://open.spotify.com/artist/1EhPRkK8hf1SzrDhzPlaMw) | [Beautifully Broken](https://open.spotify.com/album/63f3CfoLb5YbnCSLnrM4Ie) | 2:43 |

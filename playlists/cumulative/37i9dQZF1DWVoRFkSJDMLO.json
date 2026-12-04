@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-06-01",
-  "description": "The latest in African & Caribbean music. From the continent, to the islands with Rema.",
+  "description": "The latest in African & Caribbean music. From the continent, to the islands with Everything OShauN.",
   "name": "Crxss Current",
   "tracks": [
     {
@@ -1372,6 +1372,28 @@
       "duration_ms": 163685,
       "name": "All Ova",
       "url": "https://open.spotify.com/track/2bWbdWDaMidmc5HH1CVK26"
+    },
+    {
+      "album": {
+        "name": "All Over Me",
+        "url": "https://open.spotify.com/album/00LxxfL5tc7pZ1ZvmAAUzZ"
+      },
+      "artists": [
+        {
+          "name": "Lil Kesh",
+          "url": "https://open.spotify.com/artist/38XiDu0kK3Z5jdHUDqBzNT"
+        },
+        {
+          "name": "Young Jonn",
+          "url": "https://open.spotify.com/artist/4JM1zsVj1pt38Q8mhv5teI"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164788,
+      "name": "All Over Me",
+      "url": "https://open.spotify.com/track/4SEaNUI2xC4iBqvs5fA1yT"
     },
     {
       "album": {
@@ -3835,6 +3857,24 @@
     },
     {
       "album": {
+        "name": "BHAD GRL",
+        "url": "https://open.spotify.com/album/77FsZFh4KADrFDAf5fyELc"
+      },
+      "artists": [
+        {
+          "name": "Moyann",
+          "url": "https://open.spotify.com/artist/5XV9d7Ee7IuJrday4LIpKc"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132722,
+      "name": "BHAD GRL",
+      "url": "https://open.spotify.com/track/5WwTGU2oqd13AbKnu5kzmR"
+    },
+    {
+      "album": {
         "name": "Big 7",
         "url": "https://open.spotify.com/album/75AHV3X6Pcy1aHJZabAwib"
       },
@@ -4318,7 +4358,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 109714,
       "name": "BIZA X2",
       "url": "https://open.spotify.com/track/0S9z1ThJHWXE4nIjXSsvF1"
@@ -10412,7 +10452,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 195253,
       "name": "Energy Up",
       "url": "https://open.spotify.com/track/0iBa72wWCw4BJBBULuB2tm"
@@ -34442,7 +34482,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 173989,
       "name": "Turn It Up",
       "url": "https://open.spotify.com/track/3kihf5wWzLdE0xwmVDtPSU"
@@ -35174,6 +35214,24 @@
       "duration_ms": 166000,
       "name": "Vision Remix (feat. Chl\u00f6e)",
       "url": "https://open.spotify.com/track/43ZEiGYEJ5vcmjlBwanwyW"
+    },
+    {
+      "album": {
+        "name": "THERE'S A TIME FOR EVERYTHING",
+        "url": "https://open.spotify.com/album/01sPr2U3ycwIZAWDubeEJq"
+      },
+      "artists": [
+        {
+          "name": "Everything OShauN",
+          "url": "https://open.spotify.com/artist/5OTdYlGM1r6HuTFAonqq03"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167619,
+      "name": "VOLVO",
+      "url": "https://open.spotify.com/track/0F2d3jEddf8UQhUoVc7nwB"
     },
     {
       "album": {

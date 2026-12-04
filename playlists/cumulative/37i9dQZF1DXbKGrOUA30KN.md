@@ -4,7 +4,7 @@
 
 > Deutschpop, der jetzt passiert\. Cover: Luca Noel
 
-917 songs - 1 day 17 hr 26 min
+917 songs - 1 day 17 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -314,6 +314,7 @@
 | [Glück](https://open.spotify.com/track/7j1OD1NADcP0m05LpZvBrl) | [Montez](https://open.spotify.com/artist/5ZY4M2aGiTaZQEP6HfqeJc), [Sido](https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq) | [Glück](https://open.spotify.com/album/4Mgv8693VB0RY2REV6jnOO) | 2:44 | 2026-04-16 | 2026-06-19 |
 | [glücklich](https://open.spotify.com/track/1H5F1aqOOboClv43xKY8Sz) | [IL CIVETTO](https://open.spotify.com/artist/337iYuRKw6oyOfxsxRuR0o), [Juli Gilde](https://open.spotify.com/artist/4s1eFPN3Rvn8F56Rzs8UWS) | [glücklich](https://open.spotify.com/album/1JKmzuHjUnuLPrH0G7Br5g) | 3:00 | 2026-07-30 | 2026-09-11 |
 | [Glücklich](https://open.spotify.com/track/1QCtEF7Gq6JwvyQp4sibdM) | [Nico Gomez](https://open.spotify.com/artist/0gQm7HDLwdjFHpDwiBMV8c) | [Glücklich](https://open.spotify.com/album/2Ur8s1MKlthmU3PC2r4Tgd) | 2:28 | 2025-10-24 | 2025-10-31 |
+| [Gottverdammtes Dorf](https://open.spotify.com/track/7avjaM23RbxtNTxhRQtBzw) | [IUMA](https://open.spotify.com/artist/3sQkqWv3GPcfimQ2bobl2a) | [3 Balladen](https://open.spotify.com/album/4NNRQVpyym3aLOXANWCgrz) | 2:44 | 2026-12-03 |  |
 | [GPS](https://open.spotify.com/track/5eYChxZMYjv9DXkVCbIzo9) | [benno!](https://open.spotify.com/artist/1EZIni3W4CmC2bTy75Q053), [badmómzjay](https://open.spotify.com/artist/7oWrEQO1d3klp0Qrfh7a5h) | [GPS](https://open.spotify.com/album/0B9SPMHI4EuenFj2U6ZDA9) | 2:47 | 2026-11-26 |  |
 | [Graue Maus](https://open.spotify.com/track/0SNCPg6abgPeHecGzUIHp5) | [Thelma Malar](https://open.spotify.com/artist/7bJLeTkRR8doK2Y59z6A7H) | [Graue Maus](https://open.spotify.com/album/3Prrtkokc6O9F9rAxxSlPV) | 2:29 | 2026-09-10 | 2026-10-02 |
 | [GROSSE WORTE](https://open.spotify.com/track/5MluGZSQSkblJesI4CnqDE) | [KAYEF](https://open.spotify.com/artist/4hXT6A14n901v8DU5Of337) | [GROSSE WORTE](https://open.spotify.com/album/5DlO8YR0dwLXOI8upesqVY) | 2:07 | 2026-02-05 | 2026-03-06 |
@@ -674,6 +675,7 @@
 | [Pokerface](https://open.spotify.com/track/76OGISxLlx9JXYFhhJnokV) | [Julia Meladin](https://open.spotify.com/artist/26N7IKzjFJ57y84GdXBd4A) | [Pokerface](https://open.spotify.com/album/78cQ6h2iTGeW9P3HWTSzvs) | 3:25 | 2025-10-24 | 2025-10-31 |
 | [poltergeist](https://open.spotify.com/track/2zEsuKoe2JKoi15SMWJLiX) | [georgustav](https://open.spotify.com/artist/5axauV52djUUY4BJcnxdZo), [Emma Josephine](https://open.spotify.com/artist/2Erk3x0bvGdyvu1q7bvkWr) | [poltergeist](https://open.spotify.com/album/6eQFiz8uffTixXA2rH1u4H) | 2:44 | 2026-04-09 | 2026-04-24 |
 | [Popkorn](https://open.spotify.com/track/6U0h1sVP05ZadxLgYDvraQ) | [Johannes Oerding](https://open.spotify.com/artist/4I7D65YMlr6ZxVEGPb7q2K) | [Hotel \(Premium Edition\)](https://open.spotify.com/album/710GKYlQJuDAPM5qQoYIdC) | 3:07 | 2026-06-11 | 2026-07-10 |
+| [PORZELLAN](https://open.spotify.com/track/4IWVDlGPZAMeeG3Qi9OUiw) | [ENNI](https://open.spotify.com/artist/1xfDtBGP0PhXYiFJXbfudW) | [NEMESIS](https://open.spotify.com/album/5OpC16IY0fMFtMwag2b961) | 2:05 | 2026-12-03 |  |
 | [Porzellan](https://open.spotify.com/track/5bDWgqubENQqlPoORYNtIQ) | [Kontra K](https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK), [NESS](https://open.spotify.com/artist/0860MVRZC3Llgf1mFvnd1R) | [Porzellan](https://open.spotify.com/album/7gvPJDMYou0XnDGcOmqqO9) | 3:15 | 2026-10-01 |  |
 | [Postkarte](https://open.spotify.com/track/5CjYz5MYgmKX7jgEJn6jSv) | [Philipp Poisel](https://open.spotify.com/artist/7HkIxdAV13bOrkOhh6H3Dg) | [Postkarte](https://open.spotify.com/album/4et9kWMjhK8ILEs5YlupBj) | 2:57 | 2026-01-15 | 2026-02-27 |
 | [Pretty Girl](https://open.spotify.com/track/4TXeZhDInJT7osQTazk7Tt) | [Queen Mahoro](https://open.spotify.com/artist/4hxPH9nqIhqRQVaXwNeevB) | [Pretty Girl](https://open.spotify.com/album/08k611hM5Bgd1GVb6SVgey) | 2:43 | 2026-10-15 | 2026-11-06 |
@@ -770,8 +772,6 @@
 | [time flies](https://open.spotify.com/track/4V6dMONwHVfw8QfpSucNrt) | [PAMO](https://open.spotify.com/artist/7qf2XcdJFubvVknccluf2r) | [time flies](https://open.spotify.com/album/77qQwRE8towWv5I7T619Ib) | 2:21 | 2026-09-10 | 2026-09-25 |
 | [TIPICO!](https://open.spotify.com/track/2SC0tWaxDDTZn1N3HNG1K1) | [Elias](https://open.spotify.com/artist/16YzSnyXMElA8gW0unulku) | [TIPICO!](https://open.spotify.com/album/7ydHkHaaiC8ZiryhzfegbV) | 2:11 | 2026-08-20 | 2026-09-04 |
 | [Tot](https://open.spotify.com/track/73ZDBpbxuy8CP45FKLrhPd) | [LYZA](https://open.spotify.com/artist/1GkuVWjCoLLzR2KwEp0zB4) | [Tot](https://open.spotify.com/album/1RJcxdAywbdvIpIvFFpySv) | 2:34 | 2026-01-29 | 2026-03-06 |
-| [Track 3](https://open.spotify.com/track/7avjaM23RbxtNTxhRQtBzw) | [IUMA](https://open.spotify.com/artist/3sQkqWv3GPcfimQ2bobl2a) | [3 Balladen](https://open.spotify.com/album/4NNRQVpyym3aLOXANWCgrz) | 0:00 | 2026-12-03 |  |
-| [Track 5](https://open.spotify.com/track/4IWVDlGPZAMeeG3Qi9OUiw) | [ENNI](https://open.spotify.com/artist/1xfDtBGP0PhXYiFJXbfudW) | [NEMESIS](https://open.spotify.com/album/5OpC16IY0fMFtMwag2b961) | 0:00 | 2026-12-03 |  |
 | [Traumfrau](https://open.spotify.com/track/2BKYVK54OCkOJW1FFP1gej) | [Sandra Hesch](https://open.spotify.com/artist/4Kmi9gtWqvt7AJU2m1SNsh) | [Traumfrau](https://open.spotify.com/album/4eDGUfOsDno1JYQ7lOzoj9) | 2:10 | 2026-02-26 | 2026-05-15 |
 | [Trust Issues](https://open.spotify.com/track/2OaqsMStA93iZPddnZuSHQ) | [ROTE MÜTZE RAPHI](https://open.spotify.com/artist/0jxy7TWRoSFqe4eucObq6L) | [Trust Issues](https://open.spotify.com/album/2yODdsTI20zYnM7QAHT7bh) | 2:36 | 2025-11-20 | 2025-12-12 |
 | [Träum weiter](https://open.spotify.com/track/0BZym7oJYCUx2782HG6VDF) | [SOPHIA](https://open.spotify.com/artist/45wdSLZd70phdDkxlA5D3v), [KAYEF](https://open.spotify.com/artist/4hXT6A14n901v8DU5Of337) | [Träum weiter](https://open.spotify.com/album/3cmL72jU4x8R1CU2jqtIpe) | 2:15 | 2025-10-24 | 2026-01-15 |
@@ -831,7 +831,7 @@
 | [Was hat die Zeit mit uns gemacht](https://open.spotify.com/track/2KD5MAC3g4zP5fGhR7IAo0) | [Lara Hulo](https://open.spotify.com/artist/7uIuNffVj9hfFYnh8r27P0) | [Was hat die Zeit mit uns gemacht](https://open.spotify.com/album/1HMA25GBqLBlnhy5dJEim7) | 3:06 | 2026-04-16 | 2026-05-01 |
 | [WAS ICH BIN](https://open.spotify.com/track/7syy0KIJDEXson69rGXK35) | [FAYAN](https://open.spotify.com/artist/3YTQuQvO2DwiO3AId4yjCF), [Dalton](https://open.spotify.com/artist/4ccC3e6gKs6Yp7rZ9oKQMk) | [WAS ICH BIN](https://open.spotify.com/album/2eqpPfHpit3GmkMsbUHujt) | 2:09 | 2026-02-26 | 2026-04-17 |
 | [was ich fühl](https://open.spotify.com/track/450Msk6LSW4yhRdtcedx03) | [Esther Graf](https://open.spotify.com/artist/1FXdfOOisB3d3hfZOjhjID) | [was ich fühl](https://open.spotify.com/album/30dMPlHrOzT58edpPsKpUJ) | 2:51 | 2025-10-24 | 2026-01-23 |
-| [Was ich je gesucht habe](https://open.spotify.com/track/47YBBcql5qbYdhlDsCyKRs) | [Alexander Eder](https://open.spotify.com/artist/4AlPM4fME9Zlju99rXyaQE) | [Was ich je gesucht habe](https://open.spotify.com/album/2f3APhGV380rOtrQWRd2dp) | 2:32 | 2026-12-03 |  |
+| [Was ich je gesucht hab](https://open.spotify.com/track/47YBBcql5qbYdhlDsCyKRs) | [Alexander Eder](https://open.spotify.com/artist/4AlPM4fME9Zlju99rXyaQE) | [Was ich je gesucht hab](https://open.spotify.com/album/2f3APhGV380rOtrQWRd2dp) | 2:32 | 2026-12-03 |  |
 | [Was immer du willst!](https://open.spotify.com/track/185cvCZ59Gv7CYa23IBRTo) | [Mo\-Torres](https://open.spotify.com/artist/0A8ObGbFDJOFc7SLwBqO3o) | [Was immer du willst!](https://open.spotify.com/album/7tC85wpSMHOmPmMkvJInv9) | 2:59 | 2025-12-05 | 2026-11-13 |
 | [Was in der Welt](https://open.spotify.com/track/7dQA57kfO11YkHe2AGU0Q7) | [COSIE](https://open.spotify.com/artist/38avRTtNnh5J7jNRgEsLhF) | [Was in der Welt](https://open.spotify.com/album/0UNWXfSyHKKkPTJMvVzriX) | 2:36 | 2026-04-23 | 2026-05-08 |
 | [wasdubrauchst](https://open.spotify.com/track/31z1ElG7maZkXcsdY3zURZ) | [LUIS](https://open.spotify.com/artist/1GdFniPzxbAmIGIn89RwoI) | [wasdubrauchst](https://open.spotify.com/album/4NOxb0r8oTlbXVgISY62yb) | 1:46 | 2025-10-24 | 2025-11-07 |

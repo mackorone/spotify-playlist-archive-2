@@ -554,7 +554,7 @@
       ],
       "date_added": "2026-05-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 184600,
       "name": "Pretty Things",
       "url": "https://open.spotify.com/track/31AqPCVn9DPDiq4IfBU6WG"
@@ -597,6 +597,24 @@
     },
     {
       "album": {
+        "name": "Capacity",
+        "url": "https://open.spotify.com/album/0ttVHlYJDFPoy54J3uziQd"
+      },
+      "artists": [
+        {
+          "name": "Big Thief",
+          "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238893,
+      "name": "Shark Smile",
+      "url": "https://open.spotify.com/track/6OZ550Rtz3nCNmYRpjpnjp"
+    },
+    {
+      "album": {
         "name": "Shark Smile (Edit)",
         "url": "https://open.spotify.com/album/6I4gdKmXKdh6SP1yRlrQGD"
       },
@@ -608,7 +626,7 @@
       ],
       "date_added": "2026-05-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 194760,
       "name": "Shark Smile - Edit",
       "url": "https://open.spotify.com/track/53O9ZYOISVUKtNt2jR79kx"

@@ -1,13 +1,29 @@
 {
   "description": "Heroes assemble. Ignite the Battle. The official music from Marvel Rivals.",
-  "num_followers": 9621,
+  "num_followers": 9626,
   "original_name": "Marvel Rivals Official Playlist",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPd3mzkH1tY/nNXA9QtQDosVuLQf",
+  "snapshot_id": "AAAAACETzTUjWAIENJsND6mi1iVc9nEb",
   "tracks": [
+    {
+      "added_at": "2026-12-04 08:00:18",
+      "album": {
+        "name": "Doomsday (From \"MARVEL Rivals: Galactic Tunes Vol. 3\")",
+        "url": "https://open.spotify.com/album/4Jwhfk6wfFj48ceVxSlj0M"
+      },
+      "artists": [
+        {
+          "name": "ATEEZ",
+          "url": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
+        }
+      ],
+      "duration_ms": 195000,
+      "name": "Doomsday",
+      "url": "https://open.spotify.com/track/6acrekYEzNAcMnf6zF42we"
+    },
     {
       "added_at": "2026-07-24 07:30:01",
       "album": {

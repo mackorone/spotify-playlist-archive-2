@@ -1,6 +1,6 @@
 {
   "description": "Apaga a luz e deixa rolar.",
-  "num_followers": 319567,
+  "num_followers": 319560,
   "original_name": "Rala e Rola",
   "owner": {
     "name": "Spotify",
@@ -536,7 +536,7 @@
       },
       "artists": [
         {
-          "name": "Maria",
+          "name": "Maria Bomani",
           "url": "https://open.spotify.com/artist/1fcS44jH4wr0qwxSVdxWyX"
         }
       ],
@@ -871,22 +871,6 @@
     {
       "added_at": "2026-09-10 03:01:30",
       "album": {
-        "name": "Nenhuma Outra Mulher",
-        "url": "https://open.spotify.com/album/0CNqE0OVWuB1Bsk4KT7l7n"
-      },
-      "artists": [
-        {
-          "name": "Mar\u00f4",
-          "url": "https://open.spotify.com/artist/7EFHe9IRYS8gKgtrGCV14u"
-        }
-      ],
-      "duration_ms": 147025,
-      "name": "Nenhuma Outra Mulher",
-      "url": "https://open.spotify.com/track/1lFeq37jm49qbR95O2pbGt"
-    },
-    {
-      "added_at": "2026-09-10 03:01:30",
-      "album": {
         "name": "INOCENTE",
         "url": "https://open.spotify.com/album/7jTFuAWHhPQqRXIZdljYEn"
       },
@@ -915,6 +899,22 @@
       "duration_ms": 139605,
       "name": "INOCENTE",
       "url": "https://open.spotify.com/track/0oIl9QzWrp7ccEhcyRGArw"
+    },
+    {
+      "added_at": "2026-09-10 03:01:30",
+      "album": {
+        "name": "Nenhuma Outra Mulher",
+        "url": "https://open.spotify.com/album/0CNqE0OVWuB1Bsk4KT7l7n"
+      },
+      "artists": [
+        {
+          "name": "Mar\u00f4",
+          "url": "https://open.spotify.com/artist/7EFHe9IRYS8gKgtrGCV14u"
+        }
+      ],
+      "duration_ms": 147025,
+      "name": "Nenhuma Outra Mulher",
+      "url": "https://open.spotify.com/track/1lFeq37jm49qbR95O2pbGt"
     },
     {
       "added_at": "2026-09-10 03:01:30",
@@ -1135,22 +1135,6 @@
     {
       "added_at": "2026-09-10 03:01:30",
       "album": {
-        "name": "A Noite Toda",
-        "url": "https://open.spotify.com/album/317va0OlQTikMVJeEBLLPn"
-      },
-      "artists": [
-        {
-          "name": "NoyaNoBeat",
-          "url": "https://open.spotify.com/artist/1ZglvfavmB4dk9EqUgcUXU"
-        }
-      ],
-      "duration_ms": 158419,
-      "name": "A Noite Toda",
-      "url": "https://open.spotify.com/track/6rHhSqNwSOs7H9efSlRVad"
-    },
-    {
-      "added_at": "2026-09-10 03:01:30",
-      "album": {
         "name": "Na Sua Rua",
         "url": "https://open.spotify.com/album/5S2ASVd2equrcB5chU1nzn"
       },
@@ -1163,6 +1147,22 @@
       "duration_ms": 208000,
       "name": "Na Sua Rua",
       "url": "https://open.spotify.com/track/22X7ZHpJOkAE60DkAclHQa"
+    },
+    {
+      "added_at": "2026-09-10 03:01:30",
+      "album": {
+        "name": "A Noite Toda",
+        "url": "https://open.spotify.com/album/317va0OlQTikMVJeEBLLPn"
+      },
+      "artists": [
+        {
+          "name": "NoyaNoBeat",
+          "url": "https://open.spotify.com/artist/1ZglvfavmB4dk9EqUgcUXU"
+        }
+      ],
+      "duration_ms": 158419,
+      "name": "A Noite Toda",
+      "url": "https://open.spotify.com/track/6rHhSqNwSOs7H9efSlRVad"
     },
     {
       "added_at": "2026-09-10 03:01:30",

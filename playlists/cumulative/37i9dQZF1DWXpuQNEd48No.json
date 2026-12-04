@@ -416,7 +416,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 117551,
       "name": "35 TAJ",
       "url": "https://open.spotify.com/track/5lARA4KaSyZGRSxsGsE9SK"
@@ -10017,6 +10017,24 @@
     },
     {
       "album": {
+        "name": "Mexico",
+        "url": "https://open.spotify.com/album/7lnNXck99O0LLZFhTlRLE3"
+      },
+      "artists": [
+        {
+          "name": "Krish Rao",
+          "url": "https://open.spotify.com/artist/0iwEynjG3vgrTK0dj5QHxl"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179551,
+      "name": "Mexico",
+      "url": "https://open.spotify.com/track/5pzGvt6YcoWBhQzzBdFqv1"
+    },
+    {
+      "album": {
         "name": "Mia Cara",
         "url": "https://open.spotify.com/album/1M60um0RRcgUeM4WAQG1hO"
       },
@@ -14237,6 +14255,28 @@
     },
     {
       "album": {
+        "name": "Tansen Kaithal Ka",
+        "url": "https://open.spotify.com/album/3VTNbLHwLOBroVcVI5X4h3"
+      },
+      "artists": [
+        {
+          "name": "D SANYAM",
+          "url": "https://open.spotify.com/artist/4NBYsyrYcqWXFN14lMoGnX"
+        },
+        {
+          "name": "Miracle Beatz",
+          "url": "https://open.spotify.com/artist/0y0tob0VrU4gXLXHBQ5bIg"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143802,
+      "name": "Tansen Kaithal Ka",
+      "url": "https://open.spotify.com/track/5Yt3jAVqrAoWj0Uc7DoY6I"
+    },
+    {
+      "album": {
         "name": "Taur",
         "url": "https://open.spotify.com/album/237VqKKL942g0rDsUkSbVg"
       },
@@ -14248,7 +14288,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 175280,
       "name": "Taur",
       "url": "https://open.spotify.com/track/4kC6k72akXY6TUlGRCRUG1"
@@ -14796,7 +14836,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 164635,
       "name": "TOP GEAR",
       "url": "https://open.spotify.com/track/77sFKthfltrkJHIBBLxpDi"
@@ -15560,6 +15600,28 @@
       "duration_ms": 196500,
       "name": "We Don't Give A Fuck",
       "url": "https://open.spotify.com/track/64qyrOswLqNtiOJwQe8Jz6"
+    },
+    {
+      "album": {
+        "name": "Well Known",
+        "url": "https://open.spotify.com/album/7C9oj0GCDJVra2FcFFolvz"
+      },
+      "artists": [
+        {
+          "name": "Vin WRLD",
+          "url": "https://open.spotify.com/artist/37D897y6HIsPZva78utb0q"
+        },
+        {
+          "name": "Harshit Rao",
+          "url": "https://open.spotify.com/artist/4hG9gLSrqA4I4ZHTlh1KB4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142297,
+      "name": "Well Known",
+      "url": "https://open.spotify.com/track/79liPjaGTdznv8Iy9y1hRF"
     },
     {
       "album": {

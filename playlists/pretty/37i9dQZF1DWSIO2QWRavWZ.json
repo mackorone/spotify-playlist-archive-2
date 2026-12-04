@@ -1,13 +1,77 @@
 {
-  "description": "New music from your favorite women.  Cover: Taner\u00e9lle",
-  "num_followers": 234182,
+  "description": "New music from your favorite women.  Cover: Jastin Martin",
+  "num_followers": 234187,
   "original_name": "Queen",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKM3b9kWkUQVlBpPgMfgeGDXaHDU",
+  "snapshot_id": "AAAAADEP+9uBI/+h22qCZ0V/MUqdpBZe",
   "tracks": [
+    {
+      "added_at": "2026-12-04 06:53:31",
+      "album": {
+        "name": "atlanta",
+        "url": "https://open.spotify.com/album/7blOfzilRC0Ll7KSatrtNc"
+      },
+      "artists": [
+        {
+          "name": "Jastin Martin",
+          "url": "https://open.spotify.com/artist/44JW18XzNr86kKNWJq8eg1"
+        }
+      ],
+      "duration_ms": 113250,
+      "name": "atlanta",
+      "url": "https://open.spotify.com/track/0ohmHUetffCk0SmuLX6FPT"
+    },
+    {
+      "added_at": "2026-12-04 06:53:31",
+      "album": {
+        "name": "At Last I Am Free",
+        "url": "https://open.spotify.com/album/3YBupoKw1SYMPt7AXggD4Z"
+      },
+      "artists": [
+        {
+          "name": "Lianne La Havas",
+          "url": "https://open.spotify.com/artist/2RP4pPHTXlQpDnO9LvR7Yt"
+        }
+      ],
+      "duration_ms": 242500,
+      "name": "At Last I Am Free",
+      "url": "https://open.spotify.com/track/6AmiXOSYmfM9di5gVnRe9i"
+    },
+    {
+      "added_at": "2026-12-04 06:53:31",
+      "album": {
+        "name": "Undercover Lover",
+        "url": "https://open.spotify.com/album/7lLOoZmOxHZCPTGCJbCp4e"
+      },
+      "artists": [
+        {
+          "name": "Amaria",
+          "url": "https://open.spotify.com/artist/2clS9uX2uOrHHqkyDMkzA1"
+        }
+      ],
+      "duration_ms": 228760,
+      "name": "Undercover Lover",
+      "url": "https://open.spotify.com/track/27U1hNlO19kSbWx3PZP3de"
+    },
+    {
+      "added_at": "2026-12-04 06:53:31",
+      "album": {
+        "name": "Tender Is The Fall",
+        "url": "https://open.spotify.com/album/6IyBBhhhwu0jSJdywVofgc"
+      },
+      "artists": [
+        {
+          "name": "Lizzie Berchie",
+          "url": "https://open.spotify.com/artist/4ZdG27oG6K31RhN9XKHt7m"
+        }
+      ],
+      "duration_ms": 187913,
+      "name": "For Life",
+      "url": "https://open.spotify.com/track/592W4aPrbdFz6ed7PxRKn4"
+    },
     {
       "added_at": "2026-11-13 08:25:36",
       "album": {
@@ -2561,58 +2625,6 @@
       "url": "https://open.spotify.com/track/68icwERFCZaV107eHjqt77"
     },
     {
-      "added_at": "2026-07-24 05:11:08",
-      "album": {
-        "name": "Enemies Cry",
-        "url": "https://open.spotify.com/album/3C83IGMIxHuI0p2LADPncs"
-      },
-      "artists": [
-        {
-          "name": "Kali Claire",
-          "url": "https://open.spotify.com/artist/21S3j7WjnZmXyhXrNif84x"
-        },
-        {
-          "name": "Boj",
-          "url": "https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW"
-        }
-      ],
-      "duration_ms": 167031,
-      "name": "Enemies Cry",
-      "url": "https://open.spotify.com/track/0KBNrZg9LLaE92YpuTDMXV"
-    },
-    {
-      "added_at": "2026-07-24 05:11:08",
-      "album": {
-        "name": "Bullseye (Nice Shot)",
-        "url": "https://open.spotify.com/album/4fmn8OegoqLXX7YtS1Jsi4"
-      },
-      "artists": [
-        {
-          "name": "Sy'Rai",
-          "url": "https://open.spotify.com/artist/77UHD0ajx6cBSHHfpjiUsQ"
-        }
-      ],
-      "duration_ms": 183062,
-      "name": "Bullseye - Nice Shot",
-      "url": "https://open.spotify.com/track/4zL1U5KpM1hHbINN2wouBF"
-    },
-    {
-      "added_at": "2026-07-31 05:36:39",
-      "album": {
-        "name": "Mama Says",
-        "url": "https://open.spotify.com/album/5uUenKjXnMMiALmpHHTGp7"
-      },
-      "artists": [
-        {
-          "name": "jael",
-          "url": "https://open.spotify.com/artist/1fa5Cs0FLFymlUMabvWTtw"
-        }
-      ],
-      "duration_ms": 195815,
-      "name": "Mama Says",
-      "url": "https://open.spotify.com/track/1zkuFUDkdyI3OHfVEqncWt"
-    },
-    {
       "added_at": "2026-06-26 06:21:40",
       "album": {
         "name": "Another Heartbreak",
@@ -2937,22 +2949,6 @@
       "url": "https://open.spotify.com/track/5lyLBXZXjHNX0wi5zy2Wrt"
     },
     {
-      "added_at": "2026-07-10 06:24:32",
-      "album": {
-        "name": "Sunshine / P4P",
-        "url": "https://open.spotify.com/album/4eg0VWHDfihjCNunMqW1PT"
-      },
-      "artists": [
-        {
-          "name": "anaiis",
-          "url": "https://open.spotify.com/artist/0OtS8ueEJDd0RZnHdHOJDl"
-        }
-      ],
-      "duration_ms": 220044,
-      "name": "Sunshine",
-      "url": "https://open.spotify.com/track/561OEU7Zw4rHfDTzoUyJWa"
-    },
-    {
       "added_at": "2026-05-01 07:00:07",
       "album": {
         "name": "Bottles & Lights",
@@ -3003,70 +2999,6 @@
       "duration_ms": 183423,
       "name": "Marmalade",
       "url": "https://open.spotify.com/track/2Ph4qrjAKjD3qDu7z5znjF"
-    },
-    {
-      "added_at": "2026-06-12 08:13:38",
-      "album": {
-        "name": "God Must Really Love Me",
-        "url": "https://open.spotify.com/album/2PgYxXmW7geBRncBAgpzNL"
-      },
-      "artists": [
-        {
-          "name": "Tori Kelly",
-          "url": "https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr"
-        }
-      ],
-      "duration_ms": 198866,
-      "name": "Hurts So Good",
-      "url": "https://open.spotify.com/track/5EQFlXjVAQEv39DKvHSmdv"
-    },
-    {
-      "added_at": "2026-06-26 06:21:40",
-      "album": {
-        "name": "Crybaby",
-        "url": "https://open.spotify.com/album/6hVYZ3eFbKXN9Yc93ap6NJ"
-      },
-      "artists": [
-        {
-          "name": "Payton Moore",
-          "url": "https://open.spotify.com/artist/0fpvePRZytTAtkNCIFasva"
-        }
-      ],
-      "duration_ms": 134270,
-      "name": "Crybaby",
-      "url": "https://open.spotify.com/track/03eOL1S2H6o6gG71XiY0us"
-    },
-    {
-      "added_at": "2026-06-19 08:20:06",
-      "album": {
-        "name": "Slowly Burning",
-        "url": "https://open.spotify.com/album/2gtPAOr3emVRJprUuXbgsA"
-      },
-      "artists": [
-        {
-          "name": "NNAVY",
-          "url": "https://open.spotify.com/artist/3X9xtTCJtryAoqsSMKCzXu"
-        }
-      ],
-      "duration_ms": 160244,
-      "name": "Slowly Burning",
-      "url": "https://open.spotify.com/track/4jaB32QgvmVG2VOh9dUBtc"
-    },
-    {
-      "added_at": "2026-06-12 08:13:38",
-      "album": {
-        "name": "Baby Blue",
-        "url": "https://open.spotify.com/album/7uSGajdgpb9gFIbrZD5kMd"
-      },
-      "artists": [
-        {
-          "name": "Mai Anna",
-          "url": "https://open.spotify.com/artist/2fTXlJF6M8NKBXu5FBWdDT"
-        }
-      ],
-      "duration_ms": 262941,
-      "name": "Baby Blue",
-      "url": "https://open.spotify.com/track/4qMTQM4BzpXCUUZnI9rUnG"
     },
     {
       "added_at": "2026-05-22 04:01:55",
@@ -3369,90 +3301,6 @@
       "url": "https://open.spotify.com/track/6iuThyBRFa7jNctNj9DL8b"
     },
     {
-      "added_at": "2026-05-22 04:01:55",
-      "album": {
-        "name": "what did you think love would be?",
-        "url": "https://open.spotify.com/album/50K3AQ94ZoG7aDi2rzXYVJ"
-      },
-      "artists": [
-        {
-          "name": "Avara",
-          "url": "https://open.spotify.com/artist/63PeJBCkvzMDtyfc0krQyd"
-        }
-      ],
-      "duration_ms": 200727,
-      "name": "what did you think love would be?",
-      "url": "https://open.spotify.com/track/7cJGicwTADorJ8GfR2hxIB"
-    },
-    {
-      "added_at": "2026-05-29 04:00:16",
-      "album": {
-        "name": "GET RIGHT!",
-        "url": "https://open.spotify.com/album/6NZu7xrzevZ62alH9IpD1e"
-      },
-      "artists": [
-        {
-          "name": "Olivia Escuyos",
-          "url": "https://open.spotify.com/artist/3PCJrL2hXcXraI9EXA2mYM"
-        }
-      ],
-      "duration_ms": 170769,
-      "name": "GET RIGHT!",
-      "url": "https://open.spotify.com/track/0T1VdaTxOLZFmpTrMfbZAT"
-    },
-    {
-      "added_at": "2026-04-24 04:03:02",
-      "album": {
-        "name": "Beautiful Tragedy",
-        "url": "https://open.spotify.com/album/6ngm8ZaLfhxy5HEZAqqLQb"
-      },
-      "artists": [
-        {
-          "name": "Ebony Riley",
-          "url": "https://open.spotify.com/artist/44uizbRKRAdJglzWQKBReo"
-        },
-        {
-          "name": "Skilla Baby",
-          "url": "https://open.spotify.com/artist/1GVenmuuAtusi17LY6FvgI"
-        }
-      ],
-      "duration_ms": 193379,
-      "name": "You Better Know (feat. Skilla Baby)",
-      "url": "https://open.spotify.com/track/4ozEPYKJne0z9DS0MUSMpY"
-    },
-    {
-      "added_at": "2026-05-22 04:01:55",
-      "album": {
-        "name": "Cold Summer",
-        "url": "https://open.spotify.com/album/2LUxcIEqoNcuQlfhJQLRyd"
-      },
-      "artists": [
-        {
-          "name": "Qui",
-          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
-        }
-      ],
-      "duration_ms": 192956,
-      "name": "If I Was You",
-      "url": "https://open.spotify.com/track/0TSNYgNN06hEKIKce2jlxW"
-    },
-    {
-      "added_at": "2026-05-15 06:21:37",
-      "album": {
-        "name": "This Feels Like Home",
-        "url": "https://open.spotify.com/album/7l82loEHQnCq3r8ALghTkS"
-      },
-      "artists": [
-        {
-          "name": "Adria Kain",
-          "url": "https://open.spotify.com/artist/2egizXtrbzmhjs0SgViG8y"
-        }
-      ],
-      "duration_ms": 259540,
-      "name": "Driving Miss Daisy",
-      "url": "https://open.spotify.com/track/5Pw1JjIwTA5pG2M9B8sGOB"
-    },
-    {
       "added_at": "2026-04-10 04:48:28",
       "album": {
         "name": "Miss Michigan",
@@ -3537,22 +3385,6 @@
       "url": "https://open.spotify.com/track/0agEB0xxyWYZFkXptUcOQI"
     },
     {
-      "added_at": "2026-05-01 07:00:07",
-      "album": {
-        "name": "existential thottie",
-        "url": "https://open.spotify.com/album/2Z3JKcsyiRdZFMZ3KUgegC"
-      },
-      "artists": [
-        {
-          "name": "duendita",
-          "url": "https://open.spotify.com/artist/4vZBqD3QXrKiE3mZ6zHr22"
-        }
-      ],
-      "duration_ms": 116941,
-      "name": "super sad!",
-      "url": "https://open.spotify.com/track/0cM1hzRu8K27s9lTdT0BvZ"
-    },
-    {
       "added_at": "2026-04-24 04:03:02",
       "album": {
         "name": "Kehlani",
@@ -3617,22 +3449,6 @@
       "url": "https://open.spotify.com/track/0nD4peo8xBWxCkiL21ymlO"
     },
     {
-      "added_at": "2026-03-20 06:19:37",
-      "album": {
-        "name": "Love or a Lesson",
-        "url": "https://open.spotify.com/album/4bGWHsVCpGicKsEGqlrnqH"
-      },
-      "artists": [
-        {
-          "name": "Mary Ann Alexander",
-          "url": "https://open.spotify.com/artist/5Nd0pl530GmwyCK1lRGQqd"
-        }
-      ],
-      "duration_ms": 165714,
-      "name": "Too Much?",
-      "url": "https://open.spotify.com/track/3paF4msOUqJzGjSthSHkmE"
-    },
-    {
       "added_at": "2026-03-06 05:18:12",
       "album": {
         "name": "Gemini Eyes",
@@ -3667,118 +3483,6 @@
       "duration_ms": 243950,
       "name": "Moonlight",
       "url": "https://open.spotify.com/track/2Ah2KBbhZt3PEgFX599G0l"
-    },
-    {
-      "added_at": "2026-03-06 05:18:12",
-      "album": {
-        "name": "Deposit",
-        "url": "https://open.spotify.com/album/6Q3hvYLQBNK5vsq2ZXFjBU"
-      },
-      "artists": [
-        {
-          "name": "Storm Ford",
-          "url": "https://open.spotify.com/artist/0On2yf7ZQXFJJ4CbZoYty2"
-        }
-      ],
-      "duration_ms": 142229,
-      "name": "F.O.O.L",
-      "url": "https://open.spotify.com/track/4nphN02N23z4bYvDlLbAYC"
-    },
-    {
-      "added_at": "2026-02-13 05:40:53",
-      "album": {
-        "name": "D'ANGELO'S JOINT",
-        "url": "https://open.spotify.com/album/4nVw55ajuxDvJ7EKBgpNqN"
-      },
-      "artists": [
-        {
-          "name": "Shae Universe",
-          "url": "https://open.spotify.com/artist/5gaElx30yTGGiOCVnml29N"
-        }
-      ],
-      "duration_ms": 163516,
-      "name": "D'ANGELO'S JOINT",
-      "url": "https://open.spotify.com/track/5nuNdm8A47fAfUPoN9AMJQ"
-    },
-    {
-      "added_at": "2026-01-23 05:42:11",
-      "album": {
-        "name": "Pressha",
-        "url": "https://open.spotify.com/album/3iwMGcNrnJggwXlv3SNiGB"
-      },
-      "artists": [
-        {
-          "name": "Jill Scott",
-          "url": "https://open.spotify.com/artist/6AVLthptCPhfrxlHadOBJD"
-        }
-      ],
-      "duration_ms": 256855,
-      "name": "Pressha",
-      "url": "https://open.spotify.com/track/7KNcY52YH6VFnYYabMgxLM"
-    },
-    {
-      "added_at": "2026-02-06 08:03:21",
-      "album": {
-        "name": "Do You Still Love Me?",
-        "url": "https://open.spotify.com/album/6wx0e6hnO0RGVaa5CgfNEX"
-      },
-      "artists": [
-        {
-          "name": "Ella Mai",
-          "url": "https://open.spotify.com/artist/7HkdQ0gt53LP4zmHsL0nap"
-        }
-      ],
-      "duration_ms": 223509,
-      "name": "Might Just",
-      "url": "https://open.spotify.com/track/16qnkRmdN75LgttNSXIxAa"
-    },
-    {
-      "added_at": "2025-11-21 11:20:02",
-      "album": {
-        "name": "Come Home",
-        "url": "https://open.spotify.com/album/3coobmbIsiyA7O8K3PIEYQ"
-      },
-      "artists": [
-        {
-          "name": "Marzz",
-          "url": "https://open.spotify.com/artist/21ZpqFOa1Viho0YiuEB8lG"
-        }
-      ],
-      "duration_ms": 192000,
-      "name": "Come Home",
-      "url": "https://open.spotify.com/track/3s1s0R29XccW507Vjxoqlu"
-    },
-    {
-      "added_at": "2025-11-21 11:20:02",
-      "album": {
-        "name": "Options",
-        "url": "https://open.spotify.com/album/2Q6KtlgZCwbUjvhLyylLs9"
-      },
-      "artists": [
-        {
-          "name": "Nali",
-          "url": "https://open.spotify.com/artist/3CMbroLqMKEfk0BMcfz5h9"
-        }
-      ],
-      "duration_ms": 155530,
-      "name": "Options",
-      "url": "https://open.spotify.com/track/0DW2oDjvCpHYWAGPboo3jr"
-    },
-    {
-      "added_at": "2025-11-14 09:13:01",
-      "album": {
-        "name": "Finally Over It",
-        "url": "https://open.spotify.com/album/5X1Y5kGtPQyu4UhjSuTRhx"
-      },
-      "artists": [
-        {
-          "name": "Summer Walker",
-          "url": "https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS"
-        }
-      ],
-      "duration_ms": 146015,
-      "name": "No",
-      "url": "https://open.spotify.com/track/6vtYF1GqtBJvfvDLAkKuid"
     },
     {
       "added_at": "2025-10-10 07:33:06",

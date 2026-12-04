@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLdGSmz6xilI.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Vietnam.
 
-[Spotify](https://open.spotify.com/user/spotify) - 119,707 likes - 50 songs - 3 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 119,743 likes - 50 songs - 3 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLdGSmz6xilI.md) - [plain]
 | 49 | [SECRET \(feat\. Quang Hùng MasterD, CODYNAMVO, CONGB & Wren Evans\)](https://open.spotify.com/track/4TmcmTzr88j02kCDh19VNt) | [TINH HÀ "SAY HI"](https://open.spotify.com/artist/2dLayz7AThHVFmsIbsvTKh), [Quang Hùng MasterD](https://open.spotify.com/artist/0slOzRzTQb1RBBVJbvRITP), [CODYNAMVO](https://open.spotify.com/artist/7MtgS1BXZAtslgSSTpdikk), [CONGB](https://open.spotify.com/artist/0n5wPsNoNc7w1bElyNzY4Z), [Wren Evans](https://open.spotify.com/artist/5M3ffmRiOX9Q8Y4jNeR5wu) | [TINH HÀ "SAY HI", TẬP 6 \(TRẠM ĐẾN EM\)](https://open.spotify.com/album/5cyk2uXAfA6KFtxW9Fw7TO) | 4:40 |
 | 50 | [CỨ THẾ](https://open.spotify.com/track/2dtQ4b3KRBJBFNZHc59QHf) | [Orange](https://open.spotify.com/artist/5lAfakPZgxFKgiJD6xAF1G), [Hoàng Dũng](https://open.spotify.com/artist/6OzE2OdvV2tGAxSBsBuZ74) | [DADOI](https://open.spotify.com/album/5uH96y4S64P66nT9UDcstg) | 3:51 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

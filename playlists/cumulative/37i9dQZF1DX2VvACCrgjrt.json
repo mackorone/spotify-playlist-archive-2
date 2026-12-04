@@ -4564,7 +4564,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 143394,
       "name": "Brisa",
       "url": "https://open.spotify.com/track/4qy3Euenb4ywZLCAQYdveC"
@@ -7862,7 +7862,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 181500,
       "name": "Do It",
       "url": "https://open.spotify.com/track/6T2WypdR5DaUFruMrXiYAE"
@@ -9216,6 +9216,24 @@
       "duration_ms": 196721,
       "name": "Eyes Closed",
       "url": "https://open.spotify.com/track/2ypgH76n4e8TR6IFAv8Z88"
+    },
+    {
+      "album": {
+        "name": "F#ck it",
+        "url": "https://open.spotify.com/album/76G1hpJejGfRmTvSAJtaMb"
+      },
+      "artists": [
+        {
+          "name": "Malaa",
+          "url": "https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179527,
+      "name": "F#ck it",
+      "url": "https://open.spotify.com/track/5ke7cXQU3hHBAc24TOL2CI"
     },
     {
       "album": {
@@ -11414,7 +11432,7 @@
       ],
       "date_added": "2025-02-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 197842,
       "name": "gImmE gImmE",
       "url": "https://open.spotify.com/track/4z9QQWXBmY9ARRmqWeAbjX"
@@ -12240,6 +12258,28 @@
       "duration_ms": 183750,
       "name": "Greedy",
       "url": "https://open.spotify.com/track/5Lud9rYTBNnTkt4FMoNYPG"
+    },
+    {
+      "album": {
+        "name": "Grime",
+        "url": "https://open.spotify.com/album/7cMxE5ozlgG0m0E2IQe6ZI"
+      },
+      "artists": [
+        {
+          "name": "Matt Sassari",
+          "url": "https://open.spotify.com/artist/21dVknSLCsK37cWozWDZZS"
+        },
+        {
+          "name": "Blake Light",
+          "url": "https://open.spotify.com/artist/3Eg3uKwUyxwvM57CW2skbr"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145074,
+      "name": "Grime",
+      "url": "https://open.spotify.com/track/3pxB4IONUahnhgOF7wgctg"
     },
     {
       "album": {
@@ -13609,6 +13649,24 @@
     },
     {
       "album": {
+        "name": "I Don't Care",
+        "url": "https://open.spotify.com/album/5XVytCRajSNq3IAKhg05K0"
+      },
+      "artists": [
+        {
+          "name": "Wuki",
+          "url": "https://open.spotify.com/artist/6Se1y4vDcu9fVHLqdj1N3q"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156473,
+      "name": "I Don't Care",
+      "url": "https://open.spotify.com/track/2TjJT1qvshtMuuiIdMxPjA"
+    },
+    {
+      "album": {
         "name": "I DON'T KNOW",
         "url": "https://open.spotify.com/album/117TpFRsOx0lQK6oqamSmv"
       },
@@ -13876,6 +13934,28 @@
       "duration_ms": 188739,
       "name": "I see your fire",
       "url": "https://open.spotify.com/track/54MXw0U5wahTgzPE9M7cuG"
+    },
+    {
+      "album": {
+        "name": "I Wanna",
+        "url": "https://open.spotify.com/album/12azlQqr9GVOJsnXbtsIIp"
+      },
+      "artists": [
+        {
+          "name": "bradeazy",
+          "url": "https://open.spotify.com/artist/1dESZUZevzhd5dzq9ZsMLI"
+        },
+        {
+          "name": "Jayelle",
+          "url": "https://open.spotify.com/artist/4tViCgS269vVyQdVPcmKwV"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203859,
+      "name": "I Wanna",
+      "url": "https://open.spotify.com/track/0b01JkLPbdXTpnVylhrmz5"
     },
     {
       "album": {
@@ -14627,6 +14707,32 @@
     },
     {
       "album": {
+        "name": "It's Like That",
+        "url": "https://open.spotify.com/album/2GPHZ6FJennECcAt9DaA3b"
+      },
+      "artists": [
+        {
+          "name": "Alok",
+          "url": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W"
+        },
+        {
+          "name": "Volkoder",
+          "url": "https://open.spotify.com/artist/5SwGFGfUlV6Dan4ygjF5CU"
+        },
+        {
+          "name": "Run\u2013D.M.C.",
+          "url": "https://open.spotify.com/artist/3CQIn7N5CuRDP8wEI7FiDA"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167076,
+      "name": "It's Like That",
+      "url": "https://open.spotify.com/track/0QDCbIRupW0CY2qs7EghzQ"
+    },
+    {
+      "album": {
         "name": "It\u2019s My Turn",
         "url": "https://open.spotify.com/album/4hu6NGQcZWrTDTNHhSArVS"
       },
@@ -14726,7 +14832,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 220800,
       "name": "Jealousy",
       "url": "https://open.spotify.com/track/1bB7AhwELoi0gQuWqc17Zw"
@@ -20137,6 +20243,28 @@
     },
     {
       "album": {
+        "name": "Obsessed",
+        "url": "https://open.spotify.com/album/5R7K9bzRhlcZcQzZ2K4cqP"
+      },
+      "artists": [
+        {
+          "name": "John Dahlb\u00e4ck",
+          "url": "https://open.spotify.com/artist/15xvsJMf8phaNa1LYvL9Qv"
+        },
+        {
+          "name": "Gino Ingrosso",
+          "url": "https://open.spotify.com/artist/4hXieI14EhBCUy3h4y4hNu"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147000,
+      "name": "Obsessed",
+      "url": "https://open.spotify.com/track/1WRwHAY3cMizqIXdLox058"
+    },
+    {
+      "album": {
         "name": "ODB",
         "url": "https://open.spotify.com/album/2HimJyamgfaF8hw3anO6Zg"
       },
@@ -22039,6 +22167,28 @@
     },
     {
       "album": {
+        "name": "Pull Up & Bounce (Don Diablo Edit)",
+        "url": "https://open.spotify.com/album/51syPEXHJlV3XbsPB8xKrG"
+      },
+      "artists": [
+        {
+          "name": "BRANDON",
+          "url": "https://open.spotify.com/artist/7HHxWuXHsKdcTbWDqqYbsY"
+        },
+        {
+          "name": "Don Diablo",
+          "url": "https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126028,
+      "name": "Pull Up & Bounce - Don Diablo Edit",
+      "url": "https://open.spotify.com/track/5panfjboplK2ouHXhkVjhM"
+    },
+    {
+      "album": {
         "name": "Pump (AC Slater Remix)",
         "url": "https://open.spotify.com/album/2lHuSOPxXJQ38afCptC9A2"
       },
@@ -22930,7 +23080,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 179076,
       "name": "Rhythm Has Control",
       "url": "https://open.spotify.com/track/0RwWAkqInG2e4zDO1lJc99"
@@ -23602,6 +23752,28 @@
       "duration_ms": 186666,
       "name": "Run That",
       "url": "https://open.spotify.com/track/7KPoHaS8qz0YdufXAEdpVv"
+    },
+    {
+      "album": {
+        "name": "Run That Back",
+        "url": "https://open.spotify.com/album/4Y17VTnUa3HZ1s7aqQV8hV"
+      },
+      "artists": [
+        {
+          "name": "Alex Martin",
+          "url": "https://open.spotify.com/artist/04DZVy8gTWcLSGZOPqPp2c"
+        },
+        {
+          "name": "Danth",
+          "url": "https://open.spotify.com/artist/5zhWyMNKjohaucLj4sNlax"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166015,
+      "name": "Run That Back",
+      "url": "https://open.spotify.com/track/6GVHVZN2gk7cceiEixE413"
     },
     {
       "album": {
@@ -24704,6 +24876,36 @@
       "duration_ms": 190498,
       "name": "Silent",
       "url": "https://open.spotify.com/track/5MvvEKnfgMVLLBkzsgStpD"
+    },
+    {
+      "album": {
+        "name": "Siren",
+        "url": "https://open.spotify.com/album/71fDaFbElI0SJsE7OYIc0X"
+      },
+      "artists": [
+        {
+          "name": "Kat Krazy",
+          "url": "https://open.spotify.com/artist/60PKQFvtGXaQWYfVixrrDk"
+        },
+        {
+          "name": "Zack Martino",
+          "url": "https://open.spotify.com/artist/2US2mjK9hW7QGSBNpprlbu"
+        },
+        {
+          "name": "ALEOS",
+          "url": "https://open.spotify.com/artist/6SyQXYRGYdtev8UfHHMXFI"
+        },
+        {
+          "name": "Elkka",
+          "url": "https://open.spotify.com/artist/5Ly0z60jjgsY4rkmjRFtPS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183230,
+      "name": "Siren",
+      "url": "https://open.spotify.com/track/5ewdV0qaivP23rqk6jjX1h"
     },
     {
       "album": {
@@ -26794,7 +26996,7 @@
       ],
       "date_added": "2025-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 183500,
       "name": "Tease",
       "url": "https://open.spotify.com/track/6uyPxNh9jZSdwQkfaOF9FF"
@@ -27406,7 +27608,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 160615,
       "name": "The Baddest",
       "url": "https://open.spotify.com/track/0tipSn2hgzsWKHqUCK29tw"
@@ -28780,7 +28982,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 191818,
       "name": "Trippin",
       "url": "https://open.spotify.com/track/2yRkOH3pZCCRucPaDrOrBc"
@@ -30074,7 +30276,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 137503,
       "name": "What Is It",
       "url": "https://open.spotify.com/track/2UQHvEr6agNnQ73oDmkQfs"

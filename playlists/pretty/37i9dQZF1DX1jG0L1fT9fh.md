@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1jG0L1fT9fh.md) - [plain]
 
 > Enjoy music from "KENGAN ASHURA"!
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,422 likes - 44 songs - 2 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,423 likes - 44 songs - 2 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,9 +16,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1jG0L1fT9fh.md) - [plain]
 | 6 | [ASHURA](https://open.spotify.com/track/7si2ZcBmYdAuxqv5kDrRtR) | [TAEYO](https://open.spotify.com/artist/2nZaGgjgDDlxleFV47azlV) | [ASHURA](https://open.spotify.com/album/6mcWbpjvnWWyaVdjFa16oy) | 2:24 |
 | 7 | [KING & ASHLEY](https://open.spotify.com/track/46J5qTlMBFAaZCIvXk3loa) | [MY FIRST STORY](https://open.spotify.com/artist/6cutt8thPFUICMfxaYerWd) | [KING & ASHLEY](https://open.spotify.com/album/5ddFAELd3H8dmTnGfeA6nT) | 3:23 |
 | 8 | [Born This Way](https://open.spotify.com/track/2TroRkr0reIpzNtJGoie71) | [BAD HOP](https://open.spotify.com/artist/3FCZbxRcaSgYfklG2HCFh2), [YZERR](https://open.spotify.com/artist/7z8eFxohsIg2Tu5evbNXXo), [Vingo](https://open.spotify.com/artist/7s0XITv7PpvCkdr0rKWQqH), [Bark](https://open.spotify.com/artist/2Bcv6wxg5utKznPPCiOxvm) | [Born This Way](https://open.spotify.com/album/1Ji4b2DOpNAi5wJKX6WDeD) | 2:47 |
-| 9 | [拳願](https://open.spotify.com/track/77mM4jwDtgSTRBWAGenMOB) | [Yasuharu Takanashi](https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o) | [ケンガンアシュラ オリジナル・サウンドトラック](https://open.spotify.com/album/6TX05waIEC6vIKHe51I7vV) | 1:58 |
-| 10 | [激突](https://open.spotify.com/track/2zAhHCi6loo4uelSpT2rWl) | [Yasuharu Takanashi](https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o) | [ケンガンアシュラ オリジナル・サウンドトラック](https://open.spotify.com/album/6TX05waIEC6vIKHe51I7vV) | 2:13 |
-| 11 | [強敵](https://open.spotify.com/track/1br436V0Gt9tvIv01i6PbA) | [Yasuharu Takanashi](https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o) | [ケンガンアシュラ オリジナル・サウンドトラック](https://open.spotify.com/album/6TX05waIEC6vIKHe51I7vV) | 2:01 |
+| 9 | [拳願](https://open.spotify.com/track/77mM4jwDtgSTRBWAGenMOB) | [Yasuharu Takanashi](https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o) | [ケンガンアシュラオリジナル・サウンドトラック](https://open.spotify.com/album/6TX05waIEC6vIKHe51I7vV) | 1:58 |
+| 10 | [激突](https://open.spotify.com/track/2zAhHCi6loo4uelSpT2rWl) | [Yasuharu Takanashi](https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o) | [ケンガンアシュラオリジナル・サウンドトラック](https://open.spotify.com/album/6TX05waIEC6vIKHe51I7vV) | 2:13 |
+| 11 | [強敵](https://open.spotify.com/track/1br436V0Gt9tvIv01i6PbA) | [Yasuharu Takanashi](https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o) | [ケンガンアシュラオリジナル・サウンドトラック](https://open.spotify.com/album/6TX05waIEC6vIKHe51I7vV) | 2:01 |
 | 12 | [Falling Down](https://open.spotify.com/track/4PY97Kx3Y5DPH45Ea0kw3M) | [Sho from MY FIRST STORY](https://open.spotify.com/artist/1jKNfjAbRBcv3zF7IzMLs5) | [The Anthems](https://open.spotify.com/album/6tklBDKO8DLtbRGwpZ2tqO) | 1:40 |
 | 13 | [Make Me Crazy](https://open.spotify.com/track/2W4XFnq3V54juGy9ZW8rP7) | [UNDEAD CORPORATION](https://open.spotify.com/artist/6fKT4n1tGdjiH5RwNRQuTf) | [The Anthems](https://open.spotify.com/album/6tklBDKO8DLtbRGwpZ2tqO) | 4:14 |
 | 14 | [Behavior observation](https://open.spotify.com/track/4aIMIi8StNfC2F1FayOBbK) | [高山 淳](https://open.spotify.com/artist/5yu7hEp6UnYSOWnUkg4OSg) | [The Anthems](https://open.spotify.com/album/6tklBDKO8DLtbRGwpZ2tqO) | 3:03 |
@@ -49,8 +49,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1jG0L1fT9fh.md) - [plain]
 | 39 | [Cyber Moon](https://open.spotify.com/track/09EdQ9nRH0VjpcJEA1xxZg) | [Rie a.k.a\. Suzaku](https://open.spotify.com/artist/4fK9DBwFEOUlBeAGpsf317) | [The Anthems](https://open.spotify.com/album/6tklBDKO8DLtbRGwpZ2tqO) | 3:38 |
 | 40 | [The Fall](https://open.spotify.com/track/2YLPg60kCUC7qOlNu6z0vU) | [Alice In Hell](https://open.spotify.com/artist/7mHNLf3TP7WwIkNXuw3050) | [The Anthems](https://open.spotify.com/album/6tklBDKO8DLtbRGwpZ2tqO) | 3:21 |
 | 41 | [The Emperor](https://open.spotify.com/track/4TLc0DLS2i0QTdIbpCVl5m) | [ZiNG](https://open.spotify.com/artist/1ytxX7NSpgmIKgBuTUrurp), [Rapbit](https://open.spotify.com/artist/7qtLoCkVxJO9Kykqnpngi1), [濱 健人](https://open.spotify.com/artist/0oWJZpCLadq5y1Ke5E1p6F) | [The Anthems](https://open.spotify.com/album/6tklBDKO8DLtbRGwpZ2tqO) | 3:59 |
-| 42 | [開戦](https://open.spotify.com/track/3e3AGf8kQJgYG4O6yxmHda) | [Yasuharu Takanashi](https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o) | [ケンガンアシュラ オリジナル・サウンドトラック](https://open.spotify.com/album/6TX05waIEC6vIKHe51I7vV) | 3:21 |
-| 43 | [死闘](https://open.spotify.com/track/3VLswtkkz6KthJVuMW6Qt5) | [Yasuharu Takanashi](https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o) | [ケンガンアシュラ オリジナル・サウンドトラック](https://open.spotify.com/album/6TX05waIEC6vIKHe51I7vV) | 2:32 |
-| 44 | [Eccentric Parade](https://open.spotify.com/track/6KSvtbmrUA5gYiFfvgP1Ve) | [Akinari Suzuki](https://open.spotify.com/artist/1KwSxMK9zQzeJD8j8ugFyG) | [ケンガンアシュラ オリジナル・サウンドトラック](https://open.spotify.com/album/6TX05waIEC6vIKHe51I7vV) | 3:37 |
+| 42 | [開戦](https://open.spotify.com/track/3e3AGf8kQJgYG4O6yxmHda) | [Yasuharu Takanashi](https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o) | [ケンガンアシュラオリジナル・サウンドトラック](https://open.spotify.com/album/6TX05waIEC6vIKHe51I7vV) | 3:21 |
+| 43 | [死闘](https://open.spotify.com/track/3VLswtkkz6KthJVuMW6Qt5) | [Yasuharu Takanashi](https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o) | [ケンガンアシュラオリジナル・サウンドトラック](https://open.spotify.com/album/6TX05waIEC6vIKHe51I7vV) | 2:32 |
+| 44 | [Eccentric Parade](https://open.spotify.com/track/6KSvtbmrUA5gYiFfvgP1Ve) | [Akinari Suzuki](https://open.spotify.com/artist/1KwSxMK9zQzeJD8j8ugFyG) | [ケンガンアシュラオリジナル・サウンドトラック](https://open.spotify.com/album/6TX05waIEC6vIKHe51I7vV) | 3:37 |
 
 Snapshot ID: `AAAAAFTQaXKno3Da493XlrzXDvmXN8DV`

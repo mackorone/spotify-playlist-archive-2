@@ -4,15 +4,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWnzeQw5ZMfu.md) - [plain]
 
 > Some of the biggest artists, recorded live\. It’s \(almost\) like you were there\.  Cover: ADÉLA
 
-[Spotify](https://open.spotify.com/user/spotify) - 73,730 likes - 50 songs - 3 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 73,731 likes - 50 songs - 3 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Ain’t In LA \(Live\) \| Spotify RADAR](https://open.spotify.com/track/2ssudX8IFcoWVqRTKbaeTY) | [ADÉLA](https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP) | [Ain’t In LA \(Live\) \| Spotify RADAR](https://open.spotify.com/album/13h1CO85SGwetCJI9CgL5U) | 3:02 |
 | 2 | [My Body Isn't Ready \- Orchestral Version from Sound City](https://open.spotify.com/track/5wA2qmCu9hcu6KAqNE4FOC) | [sombr](https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S) | [My Body Isn't Ready \(Orchestral Version from Sound City\)](https://open.spotify.com/album/7kjFKbcW8aAOXPLgZgjscS) | 3:45 |
 | 3 | [petal \- angry live version](https://open.spotify.com/track/2u9Fh3hOKD4JPWyb8JvHeM) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [petal](https://open.spotify.com/album/48tSS2GzMqDhKYajqQUlcw) | 3:25 |
-| 4 | [High Hopes 3000 \(Live\) \- Spotify Live Room](https://open.spotify.com/track/3RV62T9FpRkWbea3eCS5g3) | [ROLE MODEL](https://open.spotify.com/artist/1dy5WNgIKQU6ezkpZs4y8z) | [ROLE MODEL \- Spotify Live Room](https://open.spotify.com/album/1Q3Gt1mOEnsSZTxyARBj93) | 4:10 |
-| 5 | [Mr\. Know It All \- Live](https://open.spotify.com/track/0cwHaIBAlI4J3DwSVZU3CO) | [Teddy Swims](https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump), [Freak Freely](https://open.spotify.com/artist/7hRxXRvEY8a47x6j5j6bUy) | [Mr\. Know It All \(Live\)](https://open.spotify.com/album/0ZH2hONdITXSoReKeUIcth) | 3:22 |
+| 4 | [Mr\. Know It All \- From Preservation Hall](https://open.spotify.com/track/1RjB8M0VSqQqwz5ahzpEMf) | [Teddy Swims](https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump), [Preservation Hall Jazz Band](https://open.spotify.com/artist/2S0rCVs10P1Q0v51wmOrM5) | [Mr\. Know It All \(From Preservation Hall\)](https://open.spotify.com/album/2zne7ZyXbrUS1Va9Y57l2v) | 5:12 |
+| 5 | [High Hopes 3000 \(Live\) \- Spotify Live Room](https://open.spotify.com/track/3RV62T9FpRkWbea3eCS5g3) | [ROLE MODEL](https://open.spotify.com/artist/1dy5WNgIKQU6ezkpZs4y8z) | [ROLE MODEL \- Spotify Live Room](https://open.spotify.com/album/1Q3Gt1mOEnsSZTxyARBj93) | 4:10 |
 | 6 | [SPEED DEMON](https://open.spotify.com/track/5ct38jIA1t8lDvrj8Oy2xY) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | [SWAG LIVE FROM COACHELLA \(Weekend II\)](https://open.spotify.com/album/4Wa07ZTBEshnd57JomGmij) | 3:30 |
 | 7 | [hate that i made you love me \- live from rehearsal](https://open.spotify.com/track/2pNbrMKqDaUwmCzmPr5upM) | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | [hate that i made you love me](https://open.spotify.com/album/0Brr98bxYskKOnVVhCur6v) | 3:17 |
 | 8 | [Great Expectation \(Live\) \- Spotify Live Room](https://open.spotify.com/track/4cywNXmDElcemNFZRcbpPW) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [Great Expectation \(Live\) \- Spotify Live Room](https://open.spotify.com/album/4SwLLwnz1xlfwoor3Hg9OJ) | 3:01 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWnzeQw5ZMfu.md) - [plain]
 | 49 | [Slow Dancing in a Burning Room \- Live at the Nokia Theatre, Los Angeles, CA \- December 2007](https://open.spotify.com/track/4OT8GH9u9Gx7ydJ49ULunN) | [John Mayer](https://open.spotify.com/artist/0hEurMDQu99nJRq8pTxO14) | [Where the Light Is: John Mayer Live In Los Angeles](https://open.spotify.com/album/4Dgxy95K9BWkDUvQPTaYBb) | 5:19 |
 | 50 | [Make You Feel My Love \(Live at Hotel Cafe\)](https://open.spotify.com/track/16nQF9mLw4qMKnz9cJ2cpn) | [Adele](https://open.spotify.com/artist/4dpARuHxo51G3z768sgnrY) | [19](https://open.spotify.com/album/2YO1F9DHVEzXPriA1JHoOQ) | 3:52 |
 
-Snapshot ID: `AAAAAEcg6SBOkHb2zIZMNWYbtwDPYswV`
+Snapshot ID: `AAAAAIDGgnzx0O65xBiwB9941zLJAXDd`

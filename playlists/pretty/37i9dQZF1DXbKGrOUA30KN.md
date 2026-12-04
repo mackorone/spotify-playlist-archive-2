@@ -4,21 +4,21 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKGrOUA30KN.md) - [plain]
 
 > Deutschpop, der jetzt passiert\. Cover: Luca Noel
 
-[Spotify](https://open.spotify.com/user/spotify) - 640,435 likes - 90 songs - 4 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 640,373 likes - 90 songs - 4 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [stundenlang betrunken tanzen.](https://open.spotify.com/track/4plMFwvqGo6feiW0YOuGEg) | [Luca Noel](https://open.spotify.com/artist/2fgVPd8uD6O3GdNbJqp7Kw) | [stundenlang betrunken tanzen.](https://open.spotify.com/album/7LVlicXGAVCyvHtz3b3xeH) | 2:49 |
 | 2 | [Familie](https://open.spotify.com/track/7mu4ORqed12rIuhloWUtlY) | [Herbert Grönemeyer](https://open.spotify.com/artist/5tG5dl5mS2wB5w72YBpsyg) | [Familie](https://open.spotify.com/album/61zyP8dkVXsxI1mjWAJdBB) | 3:13 |
 | 3 | [Mit dir alleine sein](https://open.spotify.com/track/0SsOZMWEgk4knht8bI3QHa) | [LEA](https://open.spotify.com/artist/5Yo5iU2nf4H41waPl4ZnS1) | [Mit dir alleine sein](https://open.spotify.com/album/45jh2PReaKcDIKKlYgNRfM) | 2:28 |
-| 4 | [Track 3](https://open.spotify.com/track/7avjaM23RbxtNTxhRQtBzw) | [IUMA](https://open.spotify.com/artist/3sQkqWv3GPcfimQ2bobl2a) | [3 Balladen](https://open.spotify.com/album/4NNRQVpyym3aLOXANWCgrz) | 0:00 |
+| 4 | [Gottverdammtes Dorf](https://open.spotify.com/track/7avjaM23RbxtNTxhRQtBzw) | [IUMA](https://open.spotify.com/artist/3sQkqWv3GPcfimQ2bobl2a) | [3 Balladen](https://open.spotify.com/album/4NNRQVpyym3aLOXANWCgrz) | 2:44 |
 | 5 | [Alles muss man selber lieben](https://open.spotify.com/track/1FfTn4ojCBMTJdqyUEHsfV) | [Jennifer Rostock](https://open.spotify.com/artist/6Sh3owUrsFjZ4qCjtpPV7G) | [Alles muss man selber lieben](https://open.spotify.com/album/4bwwVfhaphbaI3Rk3LVYjU) | 3:20 |
 | 6 | [Lieben wir uns genug](https://open.spotify.com/track/565Xq4DJ5kXwzhL6dDov2J) | [LEA](https://open.spotify.com/artist/5Yo5iU2nf4H41waPl4ZnS1), [Zsá Zsá](https://open.spotify.com/artist/2tV5iP4TyDyLFU9WmfXMLZ) | [Lieben wir uns genug](https://open.spotify.com/album/3M1wsswjmMykyTiNrcjX0H) | 2:35 |
 | 7 | [Turm](https://open.spotify.com/track/3h2ePCFeuQ48JroDpFfR9f) | [Baumgart](https://open.spotify.com/artist/0246ulS40LyInkc84zSYcO) | [Turm](https://open.spotify.com/album/6Ts6DShtwFQu8GYXXkFSFJ) | 3:56 |
-| 8 | [Was ich je gesucht habe](https://open.spotify.com/track/47YBBcql5qbYdhlDsCyKRs) | [Alexander Eder](https://open.spotify.com/artist/4AlPM4fME9Zlju99rXyaQE) | [Was ich je gesucht habe](https://open.spotify.com/album/2f3APhGV380rOtrQWRd2dp) | 2:32 |
+| 8 | [Was ich je gesucht hab](https://open.spotify.com/track/47YBBcql5qbYdhlDsCyKRs) | [Alexander Eder](https://open.spotify.com/artist/4AlPM4fME9Zlju99rXyaQE) | [Was ich je gesucht hab](https://open.spotify.com/album/2f3APhGV380rOtrQWRd2dp) | 2:32 |
 | 9 | [ich wünschte ich könnte](https://open.spotify.com/track/6PEFwplB8TZ2vo6wrkSHYL) | [Maiva](https://open.spotify.com/artist/5DluYS6gq7pRws9o6EgVd5) | [ich wünschte ich könnte](https://open.spotify.com/album/7ev97ecCQWr15exeOzB0sm) | 2:26 |
 | 10 | [Still](https://open.spotify.com/track/1wxkQryou5TOheLJR9D0ps) | [YouNotUs](https://open.spotify.com/artist/67ghKnycRX6VM1xfqJSMlH), [Bekkaa](https://open.spotify.com/artist/7k37c7AypimVqHqmAUR1aZ) | [Still](https://open.spotify.com/album/0hoXkn68zxIdYkIGQthvte) | 2:36 |
-| 11 | [Track 5](https://open.spotify.com/track/4IWVDlGPZAMeeG3Qi9OUiw) | [ENNI](https://open.spotify.com/artist/1xfDtBGP0PhXYiFJXbfudW) | [NEMESIS](https://open.spotify.com/album/5OpC16IY0fMFtMwag2b961) | 0:00 |
+| 11 | [PORZELLAN](https://open.spotify.com/track/4IWVDlGPZAMeeG3Qi9OUiw) | [ENNI](https://open.spotify.com/artist/1xfDtBGP0PhXYiFJXbfudW) | [NEMESIS](https://open.spotify.com/album/5OpC16IY0fMFtMwag2b961) | 2:05 |
 | 12 | [an die hand nehmen](https://open.spotify.com/track/1qNofgfY5scqOq1NqvTuc4) | [Lilli](https://open.spotify.com/artist/0EdqMUSITvHwlyAc5SwPcK) | [an die hand nehmen](https://open.spotify.com/album/5YhyFTDngpTKNQY5SQL1LB) | 2:55 |
 | 13 | [Heartbreak Song](https://open.spotify.com/track/6SV6D8L2Ae046f7voQA1G7) | [Patwah](https://open.spotify.com/artist/5I6Hd0R3MaBEvxOtGkA6Jw) | [Kleinstadtromantik EP](https://open.spotify.com/album/0eYe0ChBtwajk5d913Bjub) | 2:52 |
 | 14 | [Bunter Hund](https://open.spotify.com/track/2J02OnWRnWP9y9EXa9HDUT) | [FINJA](https://open.spotify.com/artist/6FZKD8kAyVIHpXkdhzxUvk) | [Bunter Hund](https://open.spotify.com/album/6nJJbLFZH8APl8QmekBIVA) | 2:48 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-[Nuvora](https://open.spotify.com/user/11141650175) - 555 likes - 157 songs - 8 hr 53 min
+[Nuvora](https://open.spotify.com/user/11141650175) - 555 likes - 160 songs - 9 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -165,5 +165,8 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 | 155 | [DANGATA](https://open.spotify.com/track/4WQB95AKx7xcjCkB0BPV1j) | [PI Almighty](https://open.spotify.com/artist/0gqZoG2KEo7cCtEQzlseMs) | [\#Z2ROW](https://open.spotify.com/album/0d4gMNkyEfZOgd99jLfOnL) | 2:24 |
 | 156 | [Mimi Na Yesu](https://open.spotify.com/track/0Ww7EKEPRlin8x1bP6ABmA) | [Blessed Paul](https://open.spotify.com/artist/5ozKR62HLzf2ytTNhYqhG8) | [Kali](https://open.spotify.com/album/5mLz7Ep711UKExhQPUiJuf) | 4:10 |
 | 157 | [Do U?](https://open.spotify.com/track/6fmbiafun3V0Wrm8vbecUg) | [Niad](https://open.spotify.com/artist/5v6YLlJcZQIg8E5FINaK0b) | [Do U?](https://open.spotify.com/album/0ijAixfu4OlepRV81ZNXPO) | 3:03 |
+| 158 | [Senorita](https://open.spotify.com/track/1TkShO53icYZzcLqjda7rs) | [Mohit Arora](https://open.spotify.com/artist/4pbNuyFgaMfsrHtrSn3jVY) | [Passionately](https://open.spotify.com/album/4lCtAnIbkCYDY57BgQOEQJ) | 3:19 |
+| 159 | [YAAD \- 2026 Instrumental](https://open.spotify.com/track/0ARPBMJ0ZX2XXLAbpNDmvO) | [kigs](https://open.spotify.com/artist/3H69rFwaY1UHkLBee3F0m6) | [YAAD \(Instrumentals\)](https://open.spotify.com/album/182rfpbjV7NSRXGOOsC0LG) | 2:34 |
+| 160 | [For the Ghetto](https://open.spotify.com/track/3uzrJMF4xWaYnNrwLC6VIy) | [Kee Flow](https://open.spotify.com/artist/1usrlVCuKvvSE0cNdGFhPA) | [For the Ghetto](https://open.spotify.com/album/3IAkBaRGq2TSVtein0ag6O) | 2:38 |
 
-Snapshot ID: `AAADAKm5+spB7KL/X6lb2qniiLquRy7P`
+Snapshot ID: `AAADA3HvfdRwGDk0MeVp23aZOIrX7dC0`

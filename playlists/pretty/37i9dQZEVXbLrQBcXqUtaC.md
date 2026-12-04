@@ -35,7 +35,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLrQBcXqUtaC.md) - [plain]
 | 25 | [Kelma](https://open.spotify.com/track/7pJ1Dgg2PS2LChBgGFJv7Z) | [Ramy Sabry](https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc) | [Ghammadt Einy](https://open.spotify.com/album/1K7OvOjEAYfg0zoWXXImVO) | 4:10 |
 | 26 | [لماح](https://open.spotify.com/track/3Ojh6exk7ODqOowjKlhSYt) | [Ayed](https://open.spotify.com/artist/6U4hHMBYGDF1f98bGjxC8U) | [لماح](https://open.spotify.com/album/2XZhCvQuYSrDQwRQuZN8aU) | 3:41 |
 | 27 | [WILDFLOWER](https://open.spotify.com/track/3QaPy1KgI7nu9FJEQUgn6h) | [Billie Eilish](https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH) | [HIT ME HARD AND SOFT](https://open.spotify.com/album/7aJuG4TFXa2hmE4z1yxc3n) | 4:21 |
-| 28 | [Sweater Weather](https://open.spotify.com/track/0cQVqPuHQP4KEwc7ZUQmj6) | [The Neighbourhood](https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh) | [I Love You.](https://open.spotify.com/album/6iu2XwoDlKg0VYte9qAbnr) | 4:00 |
+| 28 | [Sweater Weather](https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6) | [The Neighbourhood](https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh) | [I Love You.](https://open.spotify.com/album/4xkM0BwLM9H2IUcbYzpcBI) | 4:00 |
 | 29 | [the cure](https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H) | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG) | [you seem pretty sad for a girl so in love](https://open.spotify.com/album/3WZZF72ihlKPZBS4zSsNHl) | 4:57 |
 | 30 | [اريدك](https://open.spotify.com/track/2VWhRxRYJzlWzUXuniC01a) | [Louay Adnan](https://open.spotify.com/artist/25KexOOkjeW9KBFu2jorUD) | [اريدك](https://open.spotify.com/album/3tZ2twM4OcubjdN745NNYO) | 4:11 |
 | 31 | [Heather](https://open.spotify.com/track/4xqrdfXkTW4T0RauPLv3WA) | [Conan Gray](https://open.spotify.com/artist/4Uc8Dsxct0oMqx0P6i60ea) | [Kid Krow](https://open.spotify.com/album/2CMlkzFI2oDAy5MbyV7OV5) | 3:18 |
@@ -55,8 +55,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbLrQBcXqUtaC.md) - [plain]
 | 45 | [تعال الروح](https://open.spotify.com/track/0lBbtCxFGATP3dIizXCDXp) | [بسام الامير](https://open.spotify.com/artist/02xm8nMQR5MCOOX0mUeOWT) | [تعال الروح](https://open.spotify.com/album/0sev9vJWZ2XBeo6NKpWsPG) | 5:31 |
 | 46 | [Join Me \- Razorblade Mix](https://open.spotify.com/track/0d510tdfPL5wEdjUDe9CjH) | [HIM](https://open.spotify.com/artist/74aLweE8FHHf4yN5TWv1GM) | [Razorblade Romance](https://open.spotify.com/album/36tz5XLSdscEvXvzWQwSXv) | 3:36 |
 | 47 | [Balqlb Ytaebk](https://open.spotify.com/track/4n3MUsP1zpjUAT991KKxNy) | [Ahmad Jawad](https://open.spotify.com/artist/1faLmBxCI9XL0IN7QjNxvG) | [Balqlb Ytaebk](https://open.spotify.com/album/0HbQWsJWgJmL3SjddM1fY0) | 7:07 |
-| 48 | [اخدني معك](https://open.spotify.com/track/2OG1u9eX4Zjsi7fGQB9T8t) | [Fadel Chaker](https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs) | [حبك علمني](https://open.spotify.com/album/41wGZLOe4uhn6VS40VjG9A) | 5:13 |
+| 48 | [Akendni Maak](https://open.spotify.com/track/0yVxXWnrrQz0g8vrH7jcIj) | [Fadel Chaker](https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs) | [Allah We'Allam](https://open.spotify.com/album/6muIpUNhNmf5wF2kxKuBXt) | 5:13 |
 | 49 | [Stop The Wedding!](https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8) | [Ashe](https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM) | [The Girl Of Your Dreams](https://open.spotify.com/album/03HD0ohJOvejRoesXWKZFl) | 3:19 |
 | 50 | [No One Noticed](https://open.spotify.com/track/3siwsiaEoU4Kuuc9WKMUy5) | [The Marías](https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx) | [Submarine](https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG) | 3:56 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

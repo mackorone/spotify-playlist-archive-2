@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3SHrJsyCVuc.md) - [plain]
 
 > A new world of alternative noise\. Cover: Snõõper
 
-[Spotify](https://open.spotify.com/user/spotify) - 21,875 likes - 75 songs - 3 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 21,875 likes - 75 songs - 4 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3SHrJsyCVuc.md) - [plain]
 | 11 | [Rites Private](https://open.spotify.com/track/7BnQxmKerr56Q2qSmWVukz) | [Bitumen](https://open.spotify.com/artist/1RGasOUCBKHhLrFWn10M7y) | [Reality Red](https://open.spotify.com/album/2fFmZ5oWdi3IXBln04Y8Az) | 5:21 |
 | 12 | [I Am Desire](https://open.spotify.com/track/33KLGhGYPyCcN8wKRkSXBl) | [Deafcult](https://open.spotify.com/artist/6AX5hnjYSvcjZd9IyqYPsp) | [Collapsing Empires](https://open.spotify.com/album/5D5bSYQvrixRpTA2PrHS9h) | 2:52 |
 | 13 | [KhudaHafiz](https://open.spotify.com/track/0haFJadkCGGwSlzqUcEa3s) | [Aurat](https://open.spotify.com/artist/4ZiXmGjXlAVQNvqXq5VXx0) | [Cobra](https://open.spotify.com/album/7tVAme8MhGv7E8aWPnYSWJ) | 1:57 |
-| 14 | [Track 1](https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA) | [DIVEBAR YOUTH](https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT) | [Echo Chamber \(Deluxe\)](https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK) | 0:00 |
+| 14 | [echo chamber](https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA) | [DIVEBAR YOUTH](https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT) | [Echo Chamber \(Deluxe\)](https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK) | 3:09 |
 | 15 | [The Basement](https://open.spotify.com/track/6b1M7lKBrXFUp2kimbTmRu) | [Lambrini Girls](https://open.spotify.com/artist/6VR4TJ20WGiho2xZWMuuWb) | [The Basement / Spilt](https://open.spotify.com/album/6LQR9ywQxcxq992e9h2mU5) | 3:33 |
 | 16 | [Control](https://open.spotify.com/track/6jfPF5iIyQKmT1Rm4pVExi) | [Big Modern](https://open.spotify.com/artist/6YqLPGpAOXTBVndsTaQXxp) | [Control](https://open.spotify.com/album/0WfCH05tgUy1EPufdOjym0) | 2:52 |
 | 17 | [Hot Sun](https://open.spotify.com/track/6RbmZvJ44OicXR70PLFT8D) | [A\. Swayze & The Ghosts](https://open.spotify.com/artist/6rbA09kzdZICoLg7sWbkGd) | [Hot Sun](https://open.spotify.com/album/2PqOAbJJzfsLIEAOK6Ccim) | 3:51 |

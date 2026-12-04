@@ -1381,6 +1381,24 @@
     },
     {
       "album": {
+        "name": "Acqua Santa",
+        "url": "https://open.spotify.com/album/1Blphk1hGTfQR2jqT5xoO2"
+      },
+      "artists": [
+        {
+          "name": "Shiva",
+          "url": "https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199530,
+      "name": "Acqua Santa",
+      "url": "https://open.spotify.com/track/6HsjIddCDjQHW9GwIFLz22"
+    },
+    {
+      "album": {
         "name": "IO NON HO PAURA",
         "url": "https://open.spotify.com/album/0kfy23QZO9KebgwxJvXzJI"
       },
@@ -23158,6 +23176,28 @@
       "duration_ms": 151579,
       "name": "Sintetico (feat. Tony Boy)",
       "url": "https://open.spotify.com/track/4ASEODqcUCLIOY1owcgl45"
+    },
+    {
+      "album": {
+        "name": "SINTOMI FEAT TONY BOY",
+        "url": "https://open.spotify.com/album/7JRnC0mQkPkRTuACTMdF36"
+      },
+      "artists": [
+        {
+          "name": "Madame",
+          "url": "https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3"
+        },
+        {
+          "name": "Tony Boy",
+          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170117,
+      "name": "SINTOMI FEAT TONY BOY",
+      "url": "https://open.spotify.com/track/2dfbKRulZsi6sgbPFnuSre"
     },
     {
       "album": {

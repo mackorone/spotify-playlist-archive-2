@@ -1,12 +1,12 @@
 {
   "description": "This is Singeli. High energy dance music echoing throughout the streets of Tanzania. Cover: Dayoo",
-  "num_followers": 13277,
+  "num_followers": 13284,
   "original_name": "Singeli Sounds",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALVqOliQ/Hjkn3t0mM9pUfNvNmK7",
+  "snapshot_id": "AAAAAFKFNguQC0vxjtUbHAonDJcVAqkY",
   "tracks": [
     {
       "added_at": "2026-11-27 00:49:19",
@@ -1155,38 +1155,6 @@
     {
       "added_at": "2026-11-27 00:49:19",
       "album": {
-        "name": "Singeli Icon",
-        "url": "https://open.spotify.com/album/0Wp4zaVQ2ldZ37HIJRK7jX"
-      },
-      "artists": [
-        {
-          "name": "Dogo Elisha",
-          "url": "https://open.spotify.com/artist/5CG6UhfNKkswvBkUwQ5P13"
-        }
-      ],
-      "duration_ms": 177386,
-      "name": "Ilikua Kidogo",
-      "url": "https://open.spotify.com/track/0Pf5sXX0CAZfKtFd69S9a5"
-    },
-    {
-      "added_at": "2026-11-27 00:49:19",
-      "album": {
-        "name": "Singeli Funk",
-        "url": "https://open.spotify.com/album/5stFPTtiCk2KmMHQxtbGYD"
-      },
-      "artists": [
-        {
-          "name": "DJ Travella",
-          "url": "https://open.spotify.com/artist/0PD7wCo7ybcKXouWDCWgfW"
-        }
-      ],
-      "duration_ms": 147204,
-      "name": "Singeli Funk",
-      "url": "https://open.spotify.com/track/2haTkqqkP8dtKRXsRQ8Rk4"
-    },
-    {
-      "added_at": "2026-11-27 00:49:19",
-      "album": {
         "name": "Sina",
         "url": "https://open.spotify.com/album/4Mbf8XSzcpQCck4Qzu2Awu"
       },
@@ -1207,18 +1175,34 @@
     {
       "added_at": "2026-11-27 00:49:19",
       "album": {
-        "name": "Dakika Mbili",
-        "url": "https://open.spotify.com/album/3u6gf9HOgyaYT72o3e3QQw"
+        "name": "Singeli Funk",
+        "url": "https://open.spotify.com/album/5stFPTtiCk2KmMHQxtbGYD"
       },
       "artists": [
         {
-          "name": "Tiffah Devoice",
-          "url": "https://open.spotify.com/artist/4llRmRImGPBPjayxu2mEAD"
+          "name": "DJ Travella",
+          "url": "https://open.spotify.com/artist/0PD7wCo7ybcKXouWDCWgfW"
         }
       ],
-      "duration_ms": 198035,
-      "name": "Dakika Mbili",
-      "url": "https://open.spotify.com/track/6iO8u0nErVcarnZrPHoYji"
+      "duration_ms": 147204,
+      "name": "Singeli Funk",
+      "url": "https://open.spotify.com/track/2haTkqqkP8dtKRXsRQ8Rk4"
+    },
+    {
+      "added_at": "2026-11-27 00:49:19",
+      "album": {
+        "name": "Singeli Icon",
+        "url": "https://open.spotify.com/album/0Wp4zaVQ2ldZ37HIJRK7jX"
+      },
+      "artists": [
+        {
+          "name": "Dogo Elisha",
+          "url": "https://open.spotify.com/artist/5CG6UhfNKkswvBkUwQ5P13"
+        }
+      ],
+      "duration_ms": 177386,
+      "name": "Ilikua Kidogo",
+      "url": "https://open.spotify.com/track/0Pf5sXX0CAZfKtFd69S9a5"
     },
     {
       "added_at": "2026-11-27 00:49:19",
@@ -1239,6 +1223,22 @@
       "duration_ms": 221666,
       "name": "Tumeuona",
       "url": "https://open.spotify.com/track/3JK53Y1G5pQiv3Boxyew0Q"
+    },
+    {
+      "added_at": "2026-11-27 00:49:19",
+      "album": {
+        "name": "Dakika Mbili",
+        "url": "https://open.spotify.com/album/3u6gf9HOgyaYT72o3e3QQw"
+      },
+      "artists": [
+        {
+          "name": "Tiffah Devoice",
+          "url": "https://open.spotify.com/artist/4llRmRImGPBPjayxu2mEAD"
+        }
+      ],
+      "duration_ms": 198035,
+      "name": "Dakika Mbili",
+      "url": "https://open.spotify.com/track/6iO8u0nErVcarnZrPHoYji"
     },
     {
       "added_at": "2026-11-27 00:49:19",
@@ -1319,6 +1319,22 @@
     {
       "added_at": "2026-11-27 00:49:19",
       "album": {
+        "name": "Chura",
+        "url": "https://open.spotify.com/album/42IUnXUa8lue5w3cMQn4Zm"
+      },
+      "artists": [
+        {
+          "name": "Snura",
+          "url": "https://open.spotify.com/artist/7BameHT63FkDAmYuzxPkM9"
+        }
+      ],
+      "duration_ms": 272933,
+      "name": "Chura",
+      "url": "https://open.spotify.com/track/5NsYl2TsHcS8C68i9hiO7g"
+    },
+    {
+      "added_at": "2026-11-27 00:49:19",
+      "album": {
         "name": "Natafuta Hela",
         "url": "https://open.spotify.com/album/1R7nqRuAyCeoox1AAo7zAp"
       },
@@ -1339,38 +1355,6 @@
       "duration_ms": 224545,
       "name": "Natafuta Hela",
       "url": "https://open.spotify.com/track/3kKrn6c9edbzPVXnReWadK"
-    },
-    {
-      "added_at": "2026-11-27 00:49:19",
-      "album": {
-        "name": "Chura",
-        "url": "https://open.spotify.com/album/42IUnXUa8lue5w3cMQn4Zm"
-      },
-      "artists": [
-        {
-          "name": "Snura",
-          "url": "https://open.spotify.com/artist/7BameHT63FkDAmYuzxPkM9"
-        }
-      ],
-      "duration_ms": 272933,
-      "name": "Chura",
-      "url": "https://open.spotify.com/track/5NsYl2TsHcS8C68i9hiO7g"
-    },
-    {
-      "added_at": "2026-11-27 00:49:19",
-      "album": {
-        "name": "Dar Es Salaam",
-        "url": "https://open.spotify.com/album/1zbJ41YdrJ9WuOjxcgH4hJ"
-      },
-      "artists": [
-        {
-          "name": "Harmonize",
-          "url": "https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL"
-        }
-      ],
-      "duration_ms": 153281,
-      "name": "Dar Es Salaam",
-      "url": "https://open.spotify.com/track/5ilkB8b305bzKh3zzgs5cB"
     },
     {
       "added_at": "2026-11-27 00:49:19",
@@ -1399,6 +1383,22 @@
       "duration_ms": 226208,
       "name": "Rudi Tena",
       "url": "https://open.spotify.com/track/1DPac0fiYlY493E9QCdwY1"
+    },
+    {
+      "added_at": "2026-11-27 00:49:19",
+      "album": {
+        "name": "Dar Es Salaam",
+        "url": "https://open.spotify.com/album/1zbJ41YdrJ9WuOjxcgH4hJ"
+      },
+      "artists": [
+        {
+          "name": "Harmonize",
+          "url": "https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL"
+        }
+      ],
+      "duration_ms": 153281,
+      "name": "Dar Es Salaam",
+      "url": "https://open.spotify.com/track/5ilkB8b305bzKh3zzgs5cB"
     },
     {
       "added_at": "2026-11-27 00:49:19",
@@ -1435,22 +1435,22 @@
     {
       "added_at": "2026-11-27 00:49:19",
       "album": {
-        "name": "Cheusi Cheupe (feat. Meja Kunta)",
-        "url": "https://open.spotify.com/album/7AVAEgdwX6CcoqzWksPPeR"
+        "name": "Niite Mbwa",
+        "url": "https://open.spotify.com/album/1uxo0zn1wEVsPGxXX1htQ9"
       },
       "artists": [
         {
-          "name": "Ommy Dimpoz",
-          "url": "https://open.spotify.com/artist/3xf0XXmoiUgVVyZBYYjpt6"
+          "name": "Shilole",
+          "url": "https://open.spotify.com/artist/5Kupo3eu25cR6dIkrmGof6"
         },
         {
-          "name": "Meja Kunta",
-          "url": "https://open.spotify.com/artist/3yvoOWoxvT5Pq5OHc2Mjku"
+          "name": "Mchina Mweusi",
+          "url": "https://open.spotify.com/artist/6wqKfNDWH5xwAuwOnoGPQe"
         }
       ],
-      "duration_ms": 279000,
-      "name": "Cheusi Cheupe (feat. Meja Kunta)",
-      "url": "https://open.spotify.com/track/6tyNhUeTa66PcE5Mn7HjTu"
+      "duration_ms": 228146,
+      "name": "Niite Mbwa",
+      "url": "https://open.spotify.com/track/4QQ4T0JTPZo9r3oLKH519H"
     }
   ],
   "unique_name": "Singeli Sounds",

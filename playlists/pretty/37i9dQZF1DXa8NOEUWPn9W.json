@@ -1,13 +1,33 @@
 {
-  "description": "House music lives here. United under one roof, featuring IDEMI",
-  "num_followers": 2040730,
+  "description": "House music lives here. United under one roof, featuring Jackie Hollander",
+  "num_followers": 2040945,
   "original_name": "Housewerk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMXTqAnlGmdv6eN12sqG8jjSWF/X",
+  "snapshot_id": "AAAAANnA404OMLFwtlFgNRtHsGfYNXzJ",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:00:18",
+      "album": {
+        "name": "fine lil shiii",
+        "url": "https://open.spotify.com/album/6iUn6OSpXFFGSQxb1RSdC1"
+      },
+      "artists": [
+        {
+          "name": "Jackie Hollander",
+          "url": "https://open.spotify.com/artist/5ykY9Uweo3gl5VFpb6z6pQ"
+        },
+        {
+          "name": "coop",
+          "url": "https://open.spotify.com/artist/39Fgy3DGHvOP32RcQ8U4bv"
+        }
+      ],
+      "duration_ms": 158898,
+      "name": "fine lil shiii",
+      "url": "https://open.spotify.com/track/106q4adDEY7C6uuthKmx1d"
+    },
     {
       "added_at": "2026-11-20 05:01:21",
       "album": {
@@ -23,6 +43,26 @@
       "duration_ms": 170909,
       "name": "Feel The Power",
       "url": "https://open.spotify.com/track/15H4AkVcMFNG5CFTjxwIB2"
+    },
+    {
+      "added_at": "2026-12-04 05:00:18",
+      "album": {
+        "name": "Addicted",
+        "url": "https://open.spotify.com/album/5opZ5dcLlvWw4HL8rUlQnf"
+      },
+      "artists": [
+        {
+          "name": "Larry Latenight",
+          "url": "https://open.spotify.com/artist/23wFOj7b7mywwkpPOAUjZf"
+        },
+        {
+          "name": "CircoLoco Records",
+          "url": "https://open.spotify.com/artist/473Lb5bIpzUsXMsHKhZGDf"
+        }
+      ],
+      "duration_ms": 218798,
+      "name": "Addicted",
+      "url": "https://open.spotify.com/track/2q4ihvgDdJp7TxS5cNipao"
     },
     {
       "added_at": "2026-10-16 04:00:40",
@@ -47,22 +87,6 @@
     {
       "added_at": "2026-11-27 05:00:39",
       "album": {
-        "name": "WORLDWIDE",
-        "url": "https://open.spotify.com/album/5ITTQkaQnJi4RmukFOtAup"
-      },
-      "artists": [
-        {
-          "name": "PAWSA",
-          "url": "https://open.spotify.com/artist/4E0HD2PMY8kQJIjlShrLUS"
-        }
-      ],
-      "duration_ms": 237151,
-      "name": "WORLDWIDE",
-      "url": "https://open.spotify.com/track/1KM2SquQT02mMqDKNwVieX"
-    },
-    {
-      "added_at": "2026-11-27 05:00:39",
-      "album": {
         "name": "BEAT THE STREET",
         "url": "https://open.spotify.com/album/4XCeyIJeIOU79LewjX6LKK"
       },
@@ -79,6 +103,22 @@
       "duration_ms": 176363,
       "name": "BEAT THE STREET",
       "url": "https://open.spotify.com/track/0oNFElL1WTNy1mDxYGrFBf"
+    },
+    {
+      "added_at": "2026-11-27 05:00:39",
+      "album": {
+        "name": "WORLDWIDE",
+        "url": "https://open.spotify.com/album/5ITTQkaQnJi4RmukFOtAup"
+      },
+      "artists": [
+        {
+          "name": "PAWSA",
+          "url": "https://open.spotify.com/artist/4E0HD2PMY8kQJIjlShrLUS"
+        }
+      ],
+      "duration_ms": 237151,
+      "name": "WORLDWIDE",
+      "url": "https://open.spotify.com/track/1KM2SquQT02mMqDKNwVieX"
     },
     {
       "added_at": "2026-11-20 05:01:21",
@@ -173,6 +213,30 @@
       "url": "https://open.spotify.com/track/6Gyvj5TrftjOaNO0x8Y6Zy"
     },
     {
+      "added_at": "2026-12-04 05:00:18",
+      "album": {
+        "name": "Justice",
+        "url": "https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D"
+      },
+      "artists": [
+        {
+          "name": "Adam Ten",
+          "url": "https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S"
+        },
+        {
+          "name": "Kino Todo",
+          "url": "https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol"
+        },
+        {
+          "name": "Tair Haim",
+          "url": "https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN"
+        }
+      ],
+      "duration_ms": 225468,
+      "name": "Justice",
+      "url": "https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9"
+    },
+    {
       "added_at": "2026-11-27 05:00:39",
       "album": {
         "name": "4 THA STREETS",
@@ -265,6 +329,42 @@
       "url": "https://open.spotify.com/track/0ZWDl9EP8IgrzA22xdhgNn"
     },
     {
+      "added_at": "2026-12-04 05:00:18",
+      "album": {
+        "name": "F.D.A.U.",
+        "url": "https://open.spotify.com/album/3sNS3y8lkKnpkgtOnQ1otp"
+      },
+      "artists": [
+        {
+          "name": "NO STATIC",
+          "url": "https://open.spotify.com/artist/0L0qL52Z7atqrLIw4nOR29"
+        }
+      ],
+      "duration_ms": 188534,
+      "name": "F.D.A.U.",
+      "url": "https://open.spotify.com/track/5sY6CA4GjcJrxnWctkE5Ls"
+    },
+    {
+      "added_at": "2026-11-13 05:01:08",
+      "album": {
+        "name": "Last All Night",
+        "url": "https://open.spotify.com/album/7D9gg9eLqCOGCvsyvo4kLA"
+      },
+      "artists": [
+        {
+          "name": "Juicy Romance",
+          "url": "https://open.spotify.com/artist/55RZaB7LJnx3sXeyVJXB2e"
+        },
+        {
+          "name": "Azzecca",
+          "url": "https://open.spotify.com/artist/2k5DY2QDU3kBi5DX7OQlWj"
+        }
+      ],
+      "duration_ms": 209885,
+      "name": "Last All Night",
+      "url": "https://open.spotify.com/track/1iUNHk3lN8EZMIhcB68uAc"
+    },
+    {
       "added_at": "2026-11-27 05:00:39",
       "album": {
         "name": "It's Party Time",
@@ -281,44 +381,24 @@
       "url": "https://open.spotify.com/track/4ZdblLSO4Bny0JbLHxdDDU"
     },
     {
-      "added_at": "2026-11-27 05:00:39",
+      "added_at": "2026-12-04 05:00:18",
       "album": {
-        "name": "Energy EP",
-        "url": "https://open.spotify.com/album/3B38ik7ZUfeQp4kNd9tl1E"
+        "name": "TOOLS 4 HARDWORKS 010",
+        "url": "https://open.spotify.com/album/3HvUe0WT21hHApDxHHZVgV"
       },
       "artists": [
         {
-          "name": "Marsolo",
-          "url": "https://open.spotify.com/artist/19KqOfazpv8bU6RrVJpLcV"
-        }
-      ],
-      "duration_ms": 205781,
-      "name": "Energy",
-      "url": "https://open.spotify.com/track/2eAIjLSqXgpM6bZoSKNxUv"
-    },
-    {
-      "added_at": "2026-11-20 05:01:21",
-      "album": {
-        "name": "Personal",
-        "url": "https://open.spotify.com/album/08UUNBzSbmrxH6m4FuEeGu"
-      },
-      "artists": [
-        {
-          "name": "Jaden Thompson",
-          "url": "https://open.spotify.com/artist/0mdzsyApmam6OqNr4Z3vKQ"
+          "name": "Beltran",
+          "url": "https://open.spotify.com/artist/1jgSqmZTBltb5O2L7ErmEP"
         },
         {
-          "name": "Rampa",
-          "url": "https://open.spotify.com/artist/08jywfUS0hp8XYlYs0cvz8"
-        },
-        {
-          "name": "Nafe Smallz",
-          "url": "https://open.spotify.com/artist/3dKjmeRZcSUw617CoMzEA0"
+          "name": "Simas",
+          "url": "https://open.spotify.com/artist/6oSvQR9kDo5qO1BNGQ4PeS"
         }
       ],
-      "duration_ms": 202559,
-      "name": "Personal",
-      "url": "https://open.spotify.com/track/624l2EfYCGPJzV6Kn3oWKH"
+      "duration_ms": 275018,
+      "name": "Campo Belo",
+      "url": "https://open.spotify.com/track/4ByEBNYNkpg8ZfdmAgEE2q"
     },
     {
       "added_at": "2026-11-06 10:45:35",
@@ -393,24 +473,20 @@
       "url": "https://open.spotify.com/track/4TCzyYDyqYbLlNC1Z8Ewiu"
     },
     {
-      "added_at": "2026-11-13 05:01:08",
+      "added_at": "2026-11-27 05:00:39",
       "album": {
-        "name": "Last All Night",
-        "url": "https://open.spotify.com/album/7D9gg9eLqCOGCvsyvo4kLA"
+        "name": "Energy EP",
+        "url": "https://open.spotify.com/album/3B38ik7ZUfeQp4kNd9tl1E"
       },
       "artists": [
         {
-          "name": "Juicy Romance",
-          "url": "https://open.spotify.com/artist/55RZaB7LJnx3sXeyVJXB2e"
-        },
-        {
-          "name": "Azzecca",
-          "url": "https://open.spotify.com/artist/2k5DY2QDU3kBi5DX7OQlWj"
+          "name": "Marsolo",
+          "url": "https://open.spotify.com/artist/19KqOfazpv8bU6RrVJpLcV"
         }
       ],
-      "duration_ms": 209885,
-      "name": "Last All Night",
-      "url": "https://open.spotify.com/track/1iUNHk3lN8EZMIhcB68uAc"
+      "duration_ms": 205781,
+      "name": "Energy",
+      "url": "https://open.spotify.com/track/2eAIjLSqXgpM6bZoSKNxUv"
     },
     {
       "added_at": "2026-10-16 04:00:40",
@@ -507,6 +583,22 @@
       "duration_ms": 187500,
       "name": "Trippin' In The 16th",
       "url": "https://open.spotify.com/track/0PT6lC09Xyte5Ljp8sNhyR"
+    },
+    {
+      "added_at": "2026-12-04 05:00:18",
+      "album": {
+        "name": "Kinda Like That",
+        "url": "https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX"
+      },
+      "artists": [
+        {
+          "name": "Emily Nash",
+          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "Move",
+      "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
     },
     {
       "added_at": "2026-10-16 04:00:40",
@@ -615,6 +707,30 @@
       "duration_ms": 191025,
       "name": "Keep On",
       "url": "https://open.spotify.com/track/0q51UzsjGbXC33tKugzA1Q"
+    },
+    {
+      "added_at": "2026-11-20 05:01:21",
+      "album": {
+        "name": "Personal",
+        "url": "https://open.spotify.com/album/08UUNBzSbmrxH6m4FuEeGu"
+      },
+      "artists": [
+        {
+          "name": "Jaden Thompson",
+          "url": "https://open.spotify.com/artist/0mdzsyApmam6OqNr4Z3vKQ"
+        },
+        {
+          "name": "Rampa",
+          "url": "https://open.spotify.com/artist/08jywfUS0hp8XYlYs0cvz8"
+        },
+        {
+          "name": "Nafe Smallz",
+          "url": "https://open.spotify.com/artist/3dKjmeRZcSUw617CoMzEA0"
+        }
+      ],
+      "duration_ms": 202559,
+      "name": "Personal",
+      "url": "https://open.spotify.com/track/624l2EfYCGPJzV6Kn3oWKH"
     },
     {
       "added_at": "2026-11-13 05:01:08",
@@ -859,22 +975,6 @@
       "duration_ms": 205190,
       "name": "Funk Formula",
       "url": "https://open.spotify.com/track/6AgF8wTKxNfq5dgbkmmgtY"
-    },
-    {
-      "added_at": "2026-11-06 10:45:35",
-      "album": {
-        "name": "Fall In Love",
-        "url": "https://open.spotify.com/album/3MRa4WJuwYOPdUEwPunFI2"
-      },
-      "artists": [
-        {
-          "name": "Emily Nash",
-          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
-        }
-      ],
-      "duration_ms": 210692,
-      "name": "Fall In Love",
-      "url": "https://open.spotify.com/track/3eCZVp9RZChgSLzC5aYiJL"
     },
     {
       "added_at": "2026-11-13 05:01:08",
@@ -1459,22 +1559,6 @@
     {
       "added_at": "2026-10-16 04:00:40",
       "album": {
-        "name": "Together",
-        "url": "https://open.spotify.com/album/6tcN6c8uhrzzlqdLeyn5nt"
-      },
-      "artists": [
-        {
-          "name": "Julian Fijma",
-          "url": "https://open.spotify.com/artist/3KEvY1XBn7ZqQcHhUoGeqy"
-        }
-      ],
-      "duration_ms": 186301,
-      "name": "Broken Love",
-      "url": "https://open.spotify.com/track/7dDyrOyL1NBPE8uUi217NO"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
         "name": "Ask Me Tomorrow",
         "url": "https://open.spotify.com/album/70MHD4LFrK6yOsniB1OSsz"
       },
@@ -1507,26 +1591,6 @@
       "duration_ms": 192180,
       "name": "In The Zone",
       "url": "https://open.spotify.com/track/4wPqBn3DqDyWN5hznwTRlm"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
-        "name": "Lost In Music",
-        "url": "https://open.spotify.com/album/1mevpy036HSDdm5oJydjKt"
-      },
-      "artists": [
-        {
-          "name": "Oliver Heldens",
-          "url": "https://open.spotify.com/artist/5nki7yRhxgM509M5ADlN1p"
-        },
-        {
-          "name": "Will Clarke",
-          "url": "https://open.spotify.com/artist/1OmOdgwIzub8DYPxQYbbbi"
-        }
-      ],
-      "duration_ms": 155624,
-      "name": "Lost In Music - Edit",
-      "url": "https://open.spotify.com/track/1uuqdYGOuPfBqQA5YhxT76"
     },
     {
       "added_at": "2026-10-23 04:00:55",
@@ -1567,26 +1631,6 @@
     {
       "added_at": "2026-10-16 04:00:40",
       "album": {
-        "name": "Reverse Things",
-        "url": "https://open.spotify.com/album/7q1DLTrmoVloIO0yKTnKDH"
-      },
-      "artists": [
-        {
-          "name": "Mak\u00e8z",
-          "url": "https://open.spotify.com/artist/0jJ2FmezizVLUIll3rbXmE"
-        },
-        {
-          "name": "Toman",
-          "url": "https://open.spotify.com/artist/7A0eeETj5gjPjvXLnskbfG"
-        }
-      ],
-      "duration_ms": 212461,
-      "name": "Reverse Things",
-      "url": "https://open.spotify.com/track/13iU419aX4eb5BlWdTawnQ"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
         "name": "Good Measure (I Like It)",
         "url": "https://open.spotify.com/album/0LwuDADxTSzt0ZGx8VYv9e"
       },
@@ -1607,26 +1651,6 @@
       "duration_ms": 188976,
       "name": "Good Measure (I Like It)",
       "url": "https://open.spotify.com/track/54TBRKz1k1CfGTYvxCREWw"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
-        "name": "Footprints LP",
-        "url": "https://open.spotify.com/album/2bzP70FXhXU3zZ7EepteN9"
-      },
-      "artists": [
-        {
-          "name": "Prunk",
-          "url": "https://open.spotify.com/artist/6FJfLfGO9X2AVNz0sFscrG"
-        },
-        {
-          "name": "Retrouve",
-          "url": "https://open.spotify.com/artist/7ImgGmI8gKoPYCmtvBjghb"
-        }
-      ],
-      "duration_ms": 160213,
-      "name": "Tell You",
-      "url": "https://open.spotify.com/track/6NNPkxt8BuE0e9RAGeVYhL"
     },
     {
       "added_at": "2026-10-16 04:00:40",
@@ -1767,22 +1791,6 @@
       "duration_ms": 156792,
       "name": "How Ya Feelin\u2019",
       "url": "https://open.spotify.com/track/6HTDX4qgjY6usYjtx18eWf"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
-        "name": "MEDIA DOME",
-        "url": "https://open.spotify.com/album/7HGZy1gbvxdzCwLs3kKTc2"
-      },
-      "artists": [
-        {
-          "name": "D\u00d6NTELLA",
-          "url": "https://open.spotify.com/artist/1bym5kferA62KjXFXGQTQd"
-        }
-      ],
-      "duration_ms": 218436,
-      "name": "MEDIA DOME",
-      "url": "https://open.spotify.com/track/6D6aaXb7cWGXvSuTcUZ38S"
     },
     {
       "added_at": "2026-10-16 04:00:40",

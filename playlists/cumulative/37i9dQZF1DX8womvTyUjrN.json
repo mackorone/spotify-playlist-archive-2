@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-03-22",
-  "description": "The new wave of Latin pop \ud83c\udf0a Cover: Alleh",
+  "description": "The new wave of Latin pop \ud83c\udf0a Cover: Ela Taubert & Zhamira",
   "name": "el nuevo pop",
   "tracks": [
     {
@@ -2971,6 +2971,24 @@
     },
     {
       "album": {
+        "name": "bfb<3",
+        "url": "https://open.spotify.com/album/24QDaPUlyDBMbpyEuf9sWI"
+      },
+      "artists": [
+        {
+          "name": "Ingratax",
+          "url": "https://open.spotify.com/artist/62YF0FglEltB3CnVIjoko8"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180223,
+      "name": "bfb<3",
+      "url": "https://open.spotify.com/track/4LujaTED2qaeF0b58qdO9Y"
+    },
+    {
+      "album": {
         "name": "bien hecho",
         "url": "https://open.spotify.com/album/5MNb2jx4ncbpNMimeEUczU"
       },
@@ -3986,7 +4004,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 177215,
       "name": "CARI\u00d1O",
       "url": "https://open.spotify.com/track/6GR5SpN5QMumyDgmaGjecM"
@@ -4894,7 +4912,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 200653,
       "name": "COMPA COLETO (uy_como)",
       "url": "https://open.spotify.com/track/5bZBRfGoUy5rizZGyjj6NR"
@@ -6256,7 +6274,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 205233,
       "name": "deditos cruzados",
       "url": "https://open.spotify.com/track/45EtLh8CJUOG4GBOVeX4Fx"
@@ -6982,6 +7000,28 @@
       "duration_ms": 167994,
       "name": "Dol\u00eda (feat. Las Villa)",
       "url": "https://open.spotify.com/track/6tgn0I6tgzX9n38whF5Xc8"
+    },
+    {
+      "album": {
+        "name": "dondenoquedanada",
+        "url": "https://open.spotify.com/album/5TSnTnimnT52TXVheC8rgn"
+      },
+      "artists": [
+        {
+          "name": "Lua Lacruz",
+          "url": "https://open.spotify.com/artist/6UwX82C61vmictoQeSRozK"
+        },
+        {
+          "name": "Abrildefresa",
+          "url": "https://open.spotify.com/artist/1LcrE5dBGGhQpJszNw75xk"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213226,
+      "name": "dondenoquedanada",
+      "url": "https://open.spotify.com/track/4RqlSyTxXJUHLbHGrAVynk"
     },
     {
       "album": {
@@ -8536,6 +8576,24 @@
       "duration_ms": 228533,
       "name": "escapar de m\u00ed",
       "url": "https://open.spotify.com/track/6OdGNXcMemuWdEJIuIoQQV"
+    },
+    {
+      "album": {
+        "name": "Escape",
+        "url": "https://open.spotify.com/album/5q9YXahnDTibgOr4dAIqd7"
+      },
+      "artists": [
+        {
+          "name": "Leanys",
+          "url": "https://open.spotify.com/artist/0e1Zih19iuVEnhZPOuqL9V"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163428,
+      "name": "Escape",
+      "url": "https://open.spotify.com/track/0OjpKgvK8Z6ChtoyTs6cP0"
     },
     {
       "album": {
@@ -12616,7 +12674,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 195436,
       "name": "LEJOS",
       "url": "https://open.spotify.com/track/4gssyYgB9EegQ8Klp46Bvs"
@@ -13687,6 +13745,24 @@
     },
     {
       "album": {
+        "name": "l\u00f3gico",
+        "url": "https://open.spotify.com/album/1YNR5t6RmaB2nNslOjUcTb"
+      },
+      "artists": [
+        {
+          "name": "SHEISA",
+          "url": "https://open.spotify.com/artist/6VQ16ALjrbpX923Nif5wW8"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146400,
+      "name": "l\u00f3gico",
+      "url": "https://open.spotify.com/track/0cr1wGiee8RHt5Cnh2QLRF"
+    },
+    {
+      "album": {
         "name": "Mabel",
         "url": "https://open.spotify.com/album/6EK9vgCCQNa7yhODD1K6Dn"
       },
@@ -14396,6 +14472,28 @@
       "duration_ms": 153603,
       "name": "Me Gusta",
       "url": "https://open.spotify.com/track/4wpsSCIc7zyjdyUt6wfSqc"
+    },
+    {
+      "album": {
+        "name": "SEXTO SENTIDO",
+        "url": "https://open.spotify.com/album/16bLEquATjiEIMglXXUDwj"
+      },
+      "artists": [
+        {
+          "name": "Ela Taubert",
+          "url": "https://open.spotify.com/artist/5xS8cfsAaFyy188dNJGDbM"
+        },
+        {
+          "name": "Zhamira ",
+          "url": "https://open.spotify.com/artist/2IdDxiUkjLI0WfypRO1Rh3"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149175,
+      "name": "ME GUSTAS",
+      "url": "https://open.spotify.com/track/3Ti6jMv7fOX8eW3F97tn8o"
     },
     {
       "album": {
@@ -15416,6 +15514,24 @@
       "duration_ms": 187702,
       "name": "Moka",
       "url": "https://open.spotify.com/track/0YWNYdhTHfWkXw4fiWRbJH"
+    },
+    {
+      "album": {
+        "name": "CUANDO SEA GRANDE",
+        "url": "https://open.spotify.com/album/6bE9tPrOzoWDfLt6A9JLtK"
+      },
+      "artists": [
+        {
+          "name": "Alleh",
+          "url": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155972,
+      "name": "Monalisa",
+      "url": "https://open.spotify.com/track/6v2DAJjJHUZzpMRyweCS6W"
     },
     {
       "album": {
@@ -16479,6 +16595,24 @@
     },
     {
       "album": {
+        "name": "No Lo Vas A Entender",
+        "url": "https://open.spotify.com/album/2BeGHGiioMV8G3ONTcalUL"
+      },
+      "artists": [
+        {
+          "name": "Los Mesoneros",
+          "url": "https://open.spotify.com/artist/0OluGbRuQQEcYyttGww517"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186088,
+      "name": "No Lo Vas A Entender",
+      "url": "https://open.spotify.com/track/5v2JpjdsuxyjLE2mFkPAnh"
+    },
+    {
+      "album": {
         "name": "No Matter",
         "url": "https://open.spotify.com/album/62MYpmYWPVlPzVNBLvYeHm"
       },
@@ -16838,7 +16972,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 189101,
       "name": "No Tengo Remedio",
       "url": "https://open.spotify.com/track/2R6VN8srZYSecU20Un9Nni"
@@ -24038,7 +24172,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 173793,
       "name": "TRAINING DAYS - Pro League",
       "url": "https://open.spotify.com/track/7zoqjqNdYGYB2dwxlo2Y6R"
@@ -25720,7 +25854,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 136640,
       "name": "WAU",
       "url": "https://open.spotify.com/track/7ylwaRu3FobcYFxnvaLV94"

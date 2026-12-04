@@ -4,7 +4,7 @@
 
 > Club tracks and dancefloor essentials\. The best floor fillers\. Change your living room to a nightclub with these tracks!
 
-1,245 songs - 2 day 16 hr 6 min
+1,247 songs - 2 day 16 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -68,6 +68,7 @@
 | [Army](https://open.spotify.com/track/75386mOXWOPoHCjNRc3rgj) | [Qobra](https://open.spotify.com/artist/1bjS3iRdJCgf410FMDVKGE) | [Army](https://open.spotify.com/album/2G3yUfX12UEtZ33VTwkRm4) | 2:32 | 2026-04-17 |  |
 | [Around We Go](https://open.spotify.com/track/1t7Mbqw7mrtX4S4bYPPPGc) | [Ben Remember](https://open.spotify.com/artist/4QDXiDOwAxmzwZOaqP2ePc) | [Around We Go](https://open.spotify.com/album/4tmaK94UxQtJSiuvG6J1QF) | 3:34 | 2023-07-14 | 2023-12-14 |
 | [Arrival \(DAMEN Remix\)](https://open.spotify.com/track/6L1HsaAFYQFBVAGxYHJnk8) | [KREAM](https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5), [DAMEN](https://open.spotify.com/artist/6aW9vCCdBYNKQiXAztvGwQ) | [Arrival \(DAMEN Remix\)](https://open.spotify.com/album/6gPgqjAk7ak2Py8kDaTJ9Y) | 2:35 | 2026-04-30 |  |
+| [As Time Slips Slowly](https://open.spotify.com/track/0fWTPx22kMwGfxncEAQ1aF) | [how2fly](https://open.spotify.com/artist/6pFQJsHFGonpyeIbXOYwkE), [Aaron Reddick](https://open.spotify.com/artist/6fdWV7fr797eRgK44Mlvmk) | [As Time Slips Slowly](https://open.spotify.com/album/1TT1QH0t1XH1x7QmP6scvn) | 2:55 | 2026-12-04 |  |
 | [As We Know](https://open.spotify.com/track/4zwH8Clzrn4AuYnBI30M4r) | [Buitano](https://open.spotify.com/artist/2nPE9PSeu64Rpzqr8ZjjUY) | [As We Know](https://open.spotify.com/album/2AqZ8hm6V7mdi87e86OA0i) | 3:54 | 2023-06-23 | 2023-07-14 |
 | [Asara \(feat\. Bambo Cissokho\)](https://open.spotify.com/track/7jZXymh2SwJUGD4juPNVVH) | [Nitefreak](https://open.spotify.com/artist/6lbUCWVW3hgQgrJwB8wadJ), [Laureano](https://open.spotify.com/artist/4Hu88bgyAjHvZZpfBK9ncX), [Bambo Cissokho](https://open.spotify.com/artist/2qjWUEZjsTxLUYI6MNk3Yq) | [Asara \(feat\. Bambo Cissokho\)](https://open.spotify.com/album/39YxZgJhoL9YQfc4lmKwhN) | 2:42 | 2024-12-05 |  |
 | [Ascend](https://open.spotify.com/track/0KnoZARszd7dcic61claEn) | [Vluarr](https://open.spotify.com/artist/0ClkclGbzsEY0aBtqq8MrB), [Arcando](https://open.spotify.com/artist/0ycvq8upLhNmddPdQXhLOy), [Felix Samuel](https://open.spotify.com/artist/2FMdAViOScZVhMjAunoYNK) | [Ascend](https://open.spotify.com/album/3IGKNxB664yDCJUpVj7gp0) | 2:46 | 2024-09-23 | 2025-01-09 |
@@ -205,6 +206,7 @@
 | [Club Bizarre](https://open.spotify.com/track/0CSV3CbzC0tlIINQMRhfHw) | [U96](https://open.spotify.com/artist/0RhnKJThw36HFitqY6dYgd), [Sunlike Brothers](https://open.spotify.com/artist/6ag0HxAKmKQFDXVdt6FUVx), [ToneNation](https://open.spotify.com/artist/6vOhTSLHpmIlGK8IeS2caU) | [Club Bizarre](https://open.spotify.com/album/7a006nzCmUu6ZfaqKQqQd4) | 2:11 | 2024-01-19 | 2025-01-09 |
 | [Colores](https://open.spotify.com/track/2B2A5SEmDiJZvga5i8encQ) | [Seb Todd](https://open.spotify.com/artist/0xEjjjF3bMMnMDmOropIrv), [Amalia Strigas](https://open.spotify.com/artist/5UkYsLOWi12iQWWpTKtzIq) | [Colores](https://open.spotify.com/album/1gKoDV7nJ0M2DVwLxaMABf) | 4:00 | 2024-12-06 |  |
 | [Colors Turn To Gray](https://open.spotify.com/track/3e8gIv71jSgr6sjS2SB3Hx) | [Robby East](https://open.spotify.com/artist/4PVHdWG0LtOCDDXo3Vh2yW), [Vanessa Arnolds](https://open.spotify.com/artist/2UPcqx6TGEp7GiSEF1ipxd) | [Colors Turn To Gray](https://open.spotify.com/album/7eeQglTd7txhtQgheYNdip) | 4:15 | 2024-12-05 |  |
+| [Come To Me](https://open.spotify.com/track/4898Zp4NxcjKZ5903PnFaw) | [Michael Phillip](https://open.spotify.com/artist/3xwa2Lz7e0R0wU0cNJUqji) | [Come To Me](https://open.spotify.com/album/4qPAV6hYNb9spEbAIvsWPq) | 3:54 | 2026-12-04 |  |
 | [Comin' Back](https://open.spotify.com/track/3u672pLueDfjhsLBvERzKh) | [Titus1](https://open.spotify.com/artist/4dCWLsP4fsgMjs3zcNq3TU) | [Comin' Back](https://open.spotify.com/album/3HtrSJhzonB7WNfy22Dkbf) | 3:25 | 2023-04-14 | 2023-04-28 |
 | [Concentrate](https://open.spotify.com/track/5r95IdimXwAdL3jN33BjVB) | [Paul Oakenfold](https://open.spotify.com/artist/5MO2kbaGGA2a8kL4c9qqHq), [Carl Cox](https://open.spotify.com/artist/19SmlbABtI4bXz864MLqOS) | [Concentrate](https://open.spotify.com/album/5EhPHzAp8qZMtdB1Y2EuHP) | 2:43 | 2024-04-12 | 2024-04-26 |
 | [Concrete Jungle](https://open.spotify.com/track/71cjuvx4ylaoLZJHSyHew2) | [Cave Studio](https://open.spotify.com/artist/0kSX3QNjUAn4USb074y9GE) | [Concrete Jungle](https://open.spotify.com/album/3amdSKG2ydGodVwnWUx9OZ) | 2:36 | 2023-05-01 | 2023-05-24 |

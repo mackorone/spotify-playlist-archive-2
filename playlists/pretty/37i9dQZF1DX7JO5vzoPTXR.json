@@ -1,13 +1,177 @@
 {
-  "description": "Songs that are 100% written, produced, and performed by Women! Co-Curated this month by: <a href=\"spotify:playlist:37i9dQZF1EFEAVqyX3rcdx\">Chantal Kreviazuk</a>",
-  "num_followers": 93096,
+  "description": "Songs that are 100% written, produced, and performed by Women! Co-Curated this month by: <a href=\"spotify:playlist:37i9dQZF1EFSyXZvS3iCwT\">Sarah Blanchard</a>",
+  "num_followers": 93104,
   "original_name": "Created by Women",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPgeNcWyHYnalPfYLS9XQPaR7Ue0",
+  "snapshot_id": "AAAAAJfyFwfbYpbzZ+6hPy2fRqvHZeqw",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:00:16",
+      "album": {
+        "name": "god only knows",
+        "url": "https://open.spotify.com/album/21OEcCdNvNe0XJlsFKQNLc"
+      },
+      "artists": [
+        {
+          "name": "BABY B",
+          "url": "https://open.spotify.com/artist/4zYjNfiqFyPOpoQg7m83Fc"
+        }
+      ],
+      "duration_ms": 194026,
+      "name": "god only knows",
+      "url": "https://open.spotify.com/track/68zP3wIL3KC7frhl0vGDkW"
+    },
+    {
+      "added_at": "2026-12-04 05:00:16",
+      "album": {
+        "name": "Pirouette",
+        "url": "https://open.spotify.com/album/7zzHe18bd1ilvmhdcSMd20"
+      },
+      "artists": [
+        {
+          "name": "Jay Som",
+          "url": "https://open.spotify.com/artist/1wmiQ6ytATiGnJs6uFluKO"
+        }
+      ],
+      "duration_ms": 180162,
+      "name": "O.K., Meet Me Underwater",
+      "url": "https://open.spotify.com/track/57GHcWW3gBNP4ZYeu7UJaM"
+    },
+    {
+      "added_at": "2026-12-04 05:00:16",
+      "album": {
+        "name": "Hey, I'm Just like You",
+        "url": "https://open.spotify.com/album/4farScFq0Yao8aEYOIAHtM"
+      },
+      "artists": [
+        {
+          "name": "Tegan and Sara",
+          "url": "https://open.spotify.com/artist/5e1BZulIiYWPRm8yogwUYH"
+        }
+      ],
+      "duration_ms": 187706,
+      "name": "Hello, I'm Right Here",
+      "url": "https://open.spotify.com/track/0G2U7ym0tfDwzubRm0ziqa"
+    },
+    {
+      "added_at": "2026-12-04 05:00:16",
+      "album": {
+        "name": "repeat it aloud",
+        "url": "https://open.spotify.com/album/6BDQNNWm1JbPiJsEge6d8h"
+      },
+      "artists": [
+        {
+          "name": "Luz",
+          "url": "https://open.spotify.com/artist/3cdI6SvJ24KsOcvYyBwH9c"
+        }
+      ],
+      "duration_ms": 281103,
+      "name": "repeat it aloud",
+      "url": "https://open.spotify.com/track/3vtrsh2EtUDyYqYAqW1m6H"
+    },
+    {
+      "added_at": "2026-12-04 05:00:16",
+      "album": {
+        "name": "Art Angels",
+        "url": "https://open.spotify.com/album/7J84ixPVFehy6FcLk8rhk3"
+      },
+      "artists": [
+        {
+          "name": "Grimes",
+          "url": "https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab"
+        }
+      ],
+      "duration_ms": 198337,
+      "name": "California",
+      "url": "https://open.spotify.com/track/6PY49R5SjxYDiOMFQj7Gsq"
+    },
+    {
+      "added_at": "2026-12-04 05:00:16",
+      "album": {
+        "name": "OIL OF EVERY PEARL'S UN-INSIDES",
+        "url": "https://open.spotify.com/album/4z3YbEkKWwiIMSJTWUQbTH"
+      },
+      "artists": [
+        {
+          "name": "SOPHIE",
+          "url": "https://open.spotify.com/artist/5a2w2tgpLwv26BYJf2qYwu"
+        }
+      ],
+      "duration_ms": 212213,
+      "name": "Is It Cold In The Water?",
+      "url": "https://open.spotify.com/track/292h0AOEEmddv9wIWnrDl4"
+    },
+    {
+      "added_at": "2026-12-04 05:00:16",
+      "album": {
+        "name": "f u jonathan",
+        "url": "https://open.spotify.com/album/4UfLUjmzhktVosXIUKmB9l"
+      },
+      "artists": [
+        {
+          "name": "panicbaby",
+          "url": "https://open.spotify.com/artist/2na7I8tiC5cQ1TxJlXlrRA"
+        }
+      ],
+      "duration_ms": 155528,
+      "name": "Claw Marks",
+      "url": "https://open.spotify.com/track/2mjfLjGoNdlvWIEdUANfTS"
+    },
+    {
+      "added_at": "2026-12-04 05:00:16",
+      "album": {
+        "name": "This Is Goodbye",
+        "url": "https://open.spotify.com/album/5YH6ZQxgzSYlZvZdaGo7vb"
+      },
+      "artists": [
+        {
+          "name": "Dead 17",
+          "url": "https://open.spotify.com/artist/4ZvGlMGah7oISffPHNBFdE"
+        }
+      ],
+      "duration_ms": 195797,
+      "name": "This Is Goodbye",
+      "url": "https://open.spotify.com/track/4v43bnoRxHblJ7PpayGTfw"
+    },
+    {
+      "added_at": "2026-12-04 05:00:16",
+      "album": {
+        "name": "liminal space",
+        "url": "https://open.spotify.com/album/3EapUfMlvb3BG5OuPAPI3h"
+      },
+      "artists": [
+        {
+          "name": "mxmtoon",
+          "url": "https://open.spotify.com/artist/0HthCchcL0kVLHTr113Vk1"
+        }
+      ],
+      "duration_ms": 230178,
+      "name": "number one boy",
+      "url": "https://open.spotify.com/track/3Oc5KQsiJlwEFtMvDeIvl1"
+    },
+    {
+      "added_at": "2026-12-04 05:00:16",
+      "album": {
+        "name": "Fast Emotion (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/6NL0OEV68wSPHAxQiGsuO5"
+      },
+      "artists": [
+        {
+          "name": "Zara Larsson",
+          "url": "https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "duration_ms": 173952,
+      "name": "Fast Emotion (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/5ywRLhRi5JhoOoRurIyk5f"
+    },
     {
       "added_at": "2026-11-06 05:00:45",
       "album": {
@@ -675,166 +839,6 @@
       "duration_ms": 196173,
       "name": "I BELIEVE",
       "url": "https://open.spotify.com/track/65wnRdFa9Hjl3Qw46zijJy"
-    },
-    {
-      "added_at": "2026-07-03 04:23:31",
-      "album": {
-        "name": "Court and Spark",
-        "url": "https://open.spotify.com/album/2akjxkzFolkeV72Yyv5KrM"
-      },
-      "artists": [
-        {
-          "name": "Joni Mitchell",
-          "url": "https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve"
-        }
-      ],
-      "duration_ms": 204186,
-      "name": "Help Me",
-      "url": "https://open.spotify.com/track/0tVzXGFyNPusa1VkHmYDLd"
-    },
-    {
-      "added_at": "2026-07-03 04:23:31",
-      "album": {
-        "name": "Addison",
-        "url": "https://open.spotify.com/album/2ffVa2UhHUDwMHnr685zJ4"
-      },
-      "artists": [
-        {
-          "name": "Addison Rae",
-          "url": "https://open.spotify.com/artist/4gvjmrtzydbMpyJaXUtwvP"
-        }
-      ],
-      "duration_ms": 152495,
-      "name": "New York",
-      "url": "https://open.spotify.com/track/0Q9kIg9o8w1XKepXWmDUmT"
-    },
-    {
-      "added_at": "2026-07-03 04:23:31",
-      "album": {
-        "name": "Rhinestoned",
-        "url": "https://open.spotify.com/album/5XEFMMgAByAZq8rYn6hE6t"
-      },
-      "artists": [
-        {
-          "name": "Maggie Antone",
-          "url": "https://open.spotify.com/artist/6mEP6006jfAcrzLbxyEZxp"
-        }
-      ],
-      "duration_ms": 256881,
-      "name": "High Standards",
-      "url": "https://open.spotify.com/track/66A7J1dZ2mKWXB6EODRZaH"
-    },
-    {
-      "added_at": "2026-07-03 04:23:31",
-      "album": {
-        "name": "Mess of Me",
-        "url": "https://open.spotify.com/album/46JFJGCzC0dQorrEOHlyU2"
-      },
-      "artists": [
-        {
-          "name": "Lily Fitts",
-          "url": "https://open.spotify.com/artist/1mY66135CEOJg0KTwDIk4N"
-        }
-      ],
-      "duration_ms": 201613,
-      "name": "Mess of Me",
-      "url": "https://open.spotify.com/track/3u4DrwbtucduFIMaUZtgwk"
-    },
-    {
-      "added_at": "2026-07-03 04:23:31",
-      "album": {
-        "name": "Saves The World",
-        "url": "https://open.spotify.com/album/5ZpSRd3GwvEGrD7kWn0fHz"
-      },
-      "artists": [
-        {
-          "name": "MUNA",
-          "url": "https://open.spotify.com/artist/6xdRb2GypJ7DqnWAI2mHGn"
-        }
-      ],
-      "duration_ms": 245854,
-      "name": "Taken",
-      "url": "https://open.spotify.com/track/1DCf4TQUJdWWXLM8LOIWA7"
-    },
-    {
-      "added_at": "2026-07-03 04:23:31",
-      "album": {
-        "name": "Good Boy",
-        "url": "https://open.spotify.com/album/58lXi5oqRNfrDXK2xi1NEF"
-      },
-      "artists": [
-        {
-          "name": "Paris Paloma",
-          "url": "https://open.spotify.com/artist/2EXpthNgSeTDeX8nGwxppp"
-        }
-      ],
-      "duration_ms": 222106,
-      "name": "Good Boy",
-      "url": "https://open.spotify.com/track/0zGedcOInQVyGKVPShTn2s"
-    },
-    {
-      "added_at": "2026-07-03 04:23:31",
-      "album": {
-        "name": "rain",
-        "url": "https://open.spotify.com/album/2yxznO5r7m2ut3HjKvgyNA"
-      },
-      "artists": [
-        {
-          "name": "mxmtoon",
-          "url": "https://open.spotify.com/artist/0HthCchcL0kVLHTr113Vk1"
-        }
-      ],
-      "duration_ms": 254230,
-      "name": "rain",
-      "url": "https://open.spotify.com/track/3X7bED3gYbZlSPDWOFphnp"
-    },
-    {
-      "added_at": "2026-07-03 04:23:31",
-      "album": {
-        "name": "Le Tigre",
-        "url": "https://open.spotify.com/album/0dSSZGzoukzrFBnG07J45i"
-      },
-      "artists": [
-        {
-          "name": "Le Tigre",
-          "url": "https://open.spotify.com/artist/2n6FviARgtjjimZXu18uRM"
-        }
-      ],
-      "duration_ms": 184626,
-      "name": "Deceptacon",
-      "url": "https://open.spotify.com/track/5773KSWFzg9kCc8yazjbSt"
-    },
-    {
-      "added_at": "2026-04-03 17:14:05",
-      "album": {
-        "name": "Stripped",
-        "url": "https://open.spotify.com/album/2USigX9DhGuAini71XZEEK"
-      },
-      "artists": [
-        {
-          "name": "Christina Aguilera",
-          "url": "https://open.spotify.com/artist/1l7ZsJRRS8wlW3WfJfPfNS"
-        }
-      ],
-      "duration_ms": 238560,
-      "name": "Beautiful",
-      "url": "https://open.spotify.com/track/3TCauNPqFiniaYHBvEVoHG"
-    },
-    {
-      "added_at": "2026-07-03 04:23:31",
-      "album": {
-        "name": "All Good Men",
-        "url": "https://open.spotify.com/album/43cC6Wx7CTKWC25ByXQJXl"
-      },
-      "artists": [
-        {
-          "name": "Kathryn Gallagher",
-          "url": "https://open.spotify.com/artist/3ih5Zv6GiMsezuTQy6zflD"
-        }
-      ],
-      "duration_ms": 138846,
-      "name": "Excuse Me, I'm Speaking",
-      "url": "https://open.spotify.com/track/46l6HTqqNBysg4IokCKET9"
     }
   ],
   "unique_name": "Created by Women",

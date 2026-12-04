@@ -1,18 +1,54 @@
 {
-  "description": "A new world of alternative electronic music. Cover: William Kiss",
-  "num_followers": 128258,
+  "description": "A new world of alternative electronic music. Cover: Larry Latenight",
+  "num_followers": 128247,
   "original_name": "Portal",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFp+SGiltC7IlVLTCil4ADercflL",
+  "snapshot_id": "AAAAAG15zwQxZ8KY/2nTmEci/iSeZtVe",
   "tracks": [
     {
-      "added_at": "2026-11-20 02:02:00",
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "Addicted",
+        "url": "https://open.spotify.com/album/5opZ5dcLlvWw4HL8rUlQnf"
+      },
+      "artists": [
+        {
+          "name": "Larry Latenight",
+          "url": "https://open.spotify.com/artist/23wFOj7b7mywwkpPOAUjZf"
+        },
+        {
+          "name": "CircoLoco Records",
+          "url": "https://open.spotify.com/artist/473Lb5bIpzUsXMsHKhZGDf"
+        }
+      ],
+      "duration_ms": 218798,
+      "name": "Addicted",
+      "url": "https://open.spotify.com/track/2q4ihvgDdJp7TxS5cNipao"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "Huge Tracks, Man ...",
+        "url": "https://open.spotify.com/album/0vYiIManGBFwiVZKa4h7Aa"
+      },
+      "artists": [
+        {
+          "name": "Huge Jackman",
+          "url": "https://open.spotify.com/artist/2LVF8LD8H41awURSVA527Z"
+        }
+      ],
+      "duration_ms": 329718,
+      "name": "D-D-D",
+      "url": "https://open.spotify.com/track/44af2l0BupTLENHzWyfIMy"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
       "album": {
         "name": "Sticky",
-        "url": "https://open.spotify.com/album/5vy9xoWx6WES5lPeKodKRs"
+        "url": "https://open.spotify.com/album/1TX84IvKeDWyHlNyhQBJSr"
       },
       "artists": [
         {
@@ -20,125 +56,177 @@
           "url": "https://open.spotify.com/artist/2AI2RMWWeOAhkMhrQgxyNx"
         }
       ],
-      "duration_ms": 355533,
-      "name": "Sticky",
-      "url": "https://open.spotify.com/track/2P6ghWEBLjN7B9x1AfEdNO"
+      "duration_ms": 314920,
+      "name": "Lemme Hear Ya!",
+      "url": "https://open.spotify.com/track/1T9RQxr7aonfqzeWPRUl5n"
     },
     {
-      "added_at": "2026-11-20 02:02:00",
+      "added_at": "2026-12-04 00:00:35",
       "album": {
-        "name": "Miniskrrrt",
-        "url": "https://open.spotify.com/album/3czlMLU2nETzjhjYyeT5oG"
+        "name": "Pnch It",
+        "url": "https://open.spotify.com/album/30hNoTxjnadnndLuuKzGMR"
       },
       "artists": [
         {
-          "name": "Facta",
-          "url": "https://open.spotify.com/artist/5qdAJ2QyXRasXUmyesONEn"
+          "name": "Manuel Darquart",
+          "url": "https://open.spotify.com/artist/0mumYdYeqKkr99t3iDEHGS"
+        }
+      ],
+      "duration_ms": 339747,
+      "name": "Pnch It",
+      "url": "https://open.spotify.com/track/55p4u5ZUzpIDRuMqEfY7OX"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "All The Lovers",
+        "url": "https://open.spotify.com/album/2kPj8GdjBxBC1ijs9dTHcQ"
+      },
+      "artists": [
+        {
+          "name": "Luke Alessi",
+          "url": "https://open.spotify.com/artist/3Foat3c8Ui3HkvZghZAzQp"
+        }
+      ],
+      "duration_ms": 246229,
+      "name": "All The Lovers",
+      "url": "https://open.spotify.com/track/4X7LmWHI0QTgZVj2y9rLvN"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "Sea Thrift in Boscastle",
+        "url": "https://open.spotify.com/album/4pYJeF0dugmRIuu11WPiJB"
+      },
+      "artists": [
+        {
+          "name": "Jeigo",
+          "url": "https://open.spotify.com/artist/0kRZEV6XLNRXpxxY5pgQfa"
+        }
+      ],
+      "duration_ms": 230000,
+      "name": "Sea Thrift in Boscastle",
+      "url": "https://open.spotify.com/track/4yGPrzkQUfDC1KBA0SW9s6"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "Vulcanica",
+        "url": "https://open.spotify.com/album/5EvXwB42YWVNKfj7Xo5R7E"
+      },
+      "artists": [
+        {
+          "name": "Anfisa Letyago",
+          "url": "https://open.spotify.com/artist/7icoOm5fKKPo49jVxoj1Cq"
+        }
+      ],
+      "duration_ms": 407837,
+      "name": "Pesci - Original Mix",
+      "url": "https://open.spotify.com/track/0xccQ1PxUq2LvsugfaytSw"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "Radio Nacional Remixes",
+        "url": "https://open.spotify.com/album/21619NXvqk13J1za1Xg1Hp"
+      },
+      "artists": [
+        {
+          "name": "Anish Kumar",
+          "url": "https://open.spotify.com/artist/4pSMnAlD8JVEW3eZDuaQH8"
         },
         {
-          "name": "K-Lone",
-          "url": "https://open.spotify.com/artist/6VC4hWnnMMmOxpH6KsAXBU"
-        }
-      ],
-      "duration_ms": 257473,
-      "name": "Miniskrrrt",
-      "url": "https://open.spotify.com/track/2nus1r7FfuRJ3upn95Jia3"
-    },
-    {
-      "added_at": "2026-11-20 02:02:00",
-      "album": {
-        "name": "FENIAN (Kelly Lee Owens Remix)",
-        "url": "https://open.spotify.com/album/60grdchXScXK66zWuIOKZl"
-      },
-      "artists": [
-        {
-          "name": "KNEECAP",
-          "url": "https://open.spotify.com/artist/1ZVACPeq7ccGCoUXwtafUU"
+          "name": "DJ GTi",
+          "url": "https://open.spotify.com/artist/6mPCyDhyxqefBQbhKcm9Ms"
         },
         {
-          "name": "Kelly Lee Owens",
-          "url": "https://open.spotify.com/artist/5eitAUlYmlha3LLWg7aBn5"
-        }
-      ],
-      "duration_ms": 263767,
-      "name": "FENIAN - Kelly Lee Owens Remix",
-      "url": "https://open.spotify.com/track/3tluYXdw0zK3VAaXXH1jwD"
-    },
-    {
-      "added_at": "2026-11-20 02:02:00",
-      "album": {
-        "name": "volc5",
-        "url": "https://open.spotify.com/album/2yqPRWnIDJJnOyhmDaEvTx"
-      },
-      "artists": [
-        {
-          "name": "George Daniel",
-          "url": "https://open.spotify.com/artist/52pQ22DziZVOOeL1mCmccT"
+          "name": "Sofia Kourtesis",
+          "url": "https://open.spotify.com/artist/7wXTWO45lqpUejDkike0Gf"
         },
         {
-          "name": "Oscar Farrell",
-          "url": "https://open.spotify.com/artist/1bbz0UKJHqHXnZEqZi5uMX"
+          "name": "Harmon",
+          "url": "https://open.spotify.com/artist/4RJc9e8nwIVYzh0q9ejJDS"
         }
       ],
-      "duration_ms": 250299,
-      "name": "volc5",
-      "url": "https://open.spotify.com/track/1DfZAGuuHvsBTSQ85jKRiE"
+      "duration_ms": 354301,
+      "name": "Radio Nacional - Harmon Remix",
+      "url": "https://open.spotify.com/track/7rnmFdnrcNMd0t77NM6C96"
     },
     {
-      "added_at": "2026-11-20 02:02:00",
+      "added_at": "2026-12-04 00:00:35",
       "album": {
-        "name": "qu\u00e9 les pas\u00f3 a mis amigos?",
-        "url": "https://open.spotify.com/album/68gsAe1eEPk4qKeqdHXp8U"
+        "name": "Ordem Micelial",
+        "url": "https://open.spotify.com/album/25GEExl4xWZBmg14JCgLh1"
       },
       "artists": [
         {
-          "name": "Ela Minus",
-          "url": "https://open.spotify.com/artist/4rdJkXHNrMgowlwUdQAg8T"
+          "name": "Ninos Du Brasil",
+          "url": "https://open.spotify.com/artist/2ALx5yXpSTe5aPEF2vLeGa"
+        }
+      ],
+      "duration_ms": 266786,
+      "name": "Vermelho e Branco",
+      "url": "https://open.spotify.com/track/3GMqif4ot4yzagMA4jiBFN"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "Ngayunya Kungkangku Wangkapayi",
+        "url": "https://open.spotify.com/album/5H0DYXIQJPy0FnUXR4vkwD"
+      },
+      "artists": [
+        {
+          "name": "Keanu Nelson",
+          "url": "https://open.spotify.com/artist/0TUcASMdcppH9mH0PzCpKG"
         },
         {
-          "name": "Nick Le\u00f3n",
-          "url": "https://open.spotify.com/artist/3qOGTt4eTeEkCn3efhAGu2"
+          "name": "Mad Professor",
+          "url": "https://open.spotify.com/artist/3hbnUwHvxyFxeJ9veCzOE7"
+        }
+      ],
+      "duration_ms": 223053,
+      "name": "Ngayunya Kungkangku Wangkapayi - Mad Professor Dub 2",
+      "url": "https://open.spotify.com/track/6QOR6y0auheWA5DNn9V8Tq"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "Wake (Special Guest DJ Remix)",
+        "url": "https://open.spotify.com/album/5hkLVu2LEtd4uXBiEmJGnn"
+      },
+      "artists": [
+        {
+          "name": "Priori",
+          "url": "https://open.spotify.com/artist/76UMzIcqhjgf2Xr8gPdKO1"
         },
         {
-          "name": "Loidis",
-          "url": "https://open.spotify.com/artist/2TDYu0uxVowgHaYN6P14k2"
+          "name": "james K",
+          "url": "https://open.spotify.com/artist/25BObiRSDCMwVrBGIVaLIf"
+        },
+        {
+          "name": "Special Guest DJ",
+          "url": "https://open.spotify.com/artist/4qbgLDIqPqGvyEznOUGWAD"
         }
       ],
-      "duration_ms": 527610,
-      "name": "qu\u00e9 les pas\u00f3 a mis amigos? - Loidis Reconfiguration",
-      "url": "https://open.spotify.com/track/74CHGhbouRpYXHMzCGUQ5t"
+      "duration_ms": 366000,
+      "name": "Wake - Special Guest DJ Remix",
+      "url": "https://open.spotify.com/track/5PaAYHyVhKLdZHCAgZk5Xi"
     },
     {
-      "added_at": "2026-11-20 02:02:00",
+      "added_at": "2026-12-04 00:00:35",
       "album": {
-        "name": "La Verit\u00e0",
-        "url": "https://open.spotify.com/album/01JO46MqQMmIJaicogF4KO"
+        "name": "Metro Music",
+        "url": "https://open.spotify.com/album/2k70au98M2HAMg9sGcC7NO"
       },
       "artists": [
         {
-          "name": "GiGi FM",
-          "url": "https://open.spotify.com/artist/2I64l1qh83iqkQ3cLRGcPi"
+          "name": "Amal",
+          "url": "https://open.spotify.com/artist/1Ep2wFh7xhFG1qhAa5AyJ8"
         }
       ],
-      "duration_ms": 322285,
-      "name": "La Verit\u00e0",
-      "url": "https://open.spotify.com/track/2bDpDQzvShknCkH6GxhFx3"
-    },
-    {
-      "added_at": "2026-11-20 02:02:00",
-      "album": {
-        "name": "Hadron",
-        "url": "https://open.spotify.com/album/29NbHLN1TXrKo0JncQHvqq"
-      },
-      "artists": [
-        {
-          "name": "Pugilist",
-          "url": "https://open.spotify.com/artist/5PXa57bB4y0vrQqeZX7A2S"
-        }
-      ],
-      "duration_ms": 274702,
-      "name": "Hadron",
-      "url": "https://open.spotify.com/track/7ohztHH0Mv5UOT5CIw2Bv5"
+      "duration_ms": 284458,
+      "name": "LIKE WATER",
+      "url": "https://open.spotify.com/track/4OBX7PoL9Oe7mNIT9ktbXs"
     },
     {
       "added_at": "2026-05-06 00:22:41",
@@ -171,6 +259,22 @@
       "duration_ms": 136406,
       "name": "Devotion",
       "url": "https://open.spotify.com/track/3BM5hoJ168Kh4hYEhiNxwK"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "Incarnate",
+        "url": "https://open.spotify.com/album/2peSupjwizD9rJ3aBjWLAW"
+      },
+      "artists": [
+        {
+          "name": "Pugilist",
+          "url": "https://open.spotify.com/artist/5PXa57bB4y0vrQqeZX7A2S"
+        }
+      ],
+      "duration_ms": 364304,
+      "name": "Malice",
+      "url": "https://open.spotify.com/track/45tV6REXs2RXe4eidp76Gl"
     },
     {
       "added_at": "2026-05-06 00:22:41",
@@ -239,6 +343,22 @@
       "duration_ms": 418594,
       "name": "Around - Solomun Vox",
       "url": "https://open.spotify.com/track/1FqCIlKJRNqpuQOAO7HCGd"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "The Blue Highway",
+        "url": "https://open.spotify.com/album/7FKGDOhuwZdAJKweSkehPT"
+      },
+      "artists": [
+        {
+          "name": "Palms Trax",
+          "url": "https://open.spotify.com/artist/52XSRQqTAfZ8ZrIqkQvQyA"
+        }
+      ],
+      "duration_ms": 350435,
+      "name": "The Blue Highway",
+      "url": "https://open.spotify.com/track/5fwT2YcWm37nr1x4DbKir2"
     },
     {
       "added_at": "2026-05-06 00:22:41",
@@ -401,6 +521,34 @@
       "url": "https://open.spotify.com/track/4NX1TmWyGuTCTPguqd4KAK"
     },
     {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "The Portal EP",
+        "url": "https://open.spotify.com/album/1I1YX0pkJIFLYUF5JcEmph"
+      },
+      "artists": [
+        {
+          "name": "Charlotte de Witte",
+          "url": "https://open.spotify.com/artist/1lJhME1ZpzsEa5M0wW6Mso"
+        },
+        {
+          "name": "Avalon",
+          "url": "https://open.spotify.com/artist/0SFwBkGokPRtTX212zO7xo"
+        },
+        {
+          "name": "GMS",
+          "url": "https://open.spotify.com/artist/1jLsr1sNO2WshuzmSibSIt"
+        },
+        {
+          "name": "Age of Acid",
+          "url": "https://open.spotify.com/artist/0YogsXKqBux48FK5lqYY9F"
+        }
+      ],
+      "duration_ms": 642253,
+      "name": "The Portal",
+      "url": "https://open.spotify.com/track/5jQJndGHgUi5HcbTi3gOjs"
+    },
+    {
       "added_at": "2026-05-06 00:22:41",
       "album": {
         "name": "Tastes Like The 90s",
@@ -451,6 +599,26 @@
       "duration_ms": 185330,
       "name": "Mantra",
       "url": "https://open.spotify.com/track/6FRKbLeBePLS0KTZqhVMgR"
+    },
+    {
+      "added_at": "2026-11-20 02:02:00",
+      "album": {
+        "name": "FENIAN (Kelly Lee Owens Remix)",
+        "url": "https://open.spotify.com/album/60grdchXScXK66zWuIOKZl"
+      },
+      "artists": [
+        {
+          "name": "KNEECAP",
+          "url": "https://open.spotify.com/artist/1ZVACPeq7ccGCoUXwtafUU"
+        },
+        {
+          "name": "Kelly Lee Owens",
+          "url": "https://open.spotify.com/artist/5eitAUlYmlha3LLWg7aBn5"
+        }
+      ],
+      "duration_ms": 263767,
+      "name": "FENIAN - Kelly Lee Owens Remix",
+      "url": "https://open.spotify.com/track/3tluYXdw0zK3VAaXXH1jwD"
     },
     {
       "added_at": "2026-11-05 13:00:15",
@@ -763,190 +931,6 @@
       "duration_ms": 262285,
       "name": "Deja Vu",
       "url": "https://open.spotify.com/track/6pRl3q116U4k2xv2dR03r1"
-    },
-    {
-      "added_at": "2026-08-03 03:01:30",
-      "album": {
-        "name": "No More",
-        "url": "https://open.spotify.com/album/0TknEB1buXXJWCDutEIHtB"
-      },
-      "artists": [
-        {
-          "name": "Sam Alfred",
-          "url": "https://open.spotify.com/artist/4PVzoVUDxey3mxGdkf4HgR"
-        }
-      ],
-      "duration_ms": 233382,
-      "name": "No More",
-      "url": "https://open.spotify.com/track/56US40GllguPaCuhGcgeUj"
-    },
-    {
-      "added_at": "2026-05-06 00:22:41",
-      "album": {
-        "name": "HARDSTYLE 2",
-        "url": "https://open.spotify.com/album/4K3sHV7n2hdD8JtkMHCd9U"
-      },
-      "artists": [
-        {
-          "name": "Fred again..",
-          "url": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
-        },
-        {
-          "name": "KETTAMA",
-          "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
-        },
-        {
-          "name": "Shady Nasty",
-          "url": "https://open.spotify.com/artist/5fEdUhbIAf9JlPhlc3swPx"
-        }
-      ],
-      "duration_ms": 286285,
-      "name": "HARDSTYLE 2",
-      "url": "https://open.spotify.com/track/25E8dNd1xwaMRINstUPy1r"
-    },
-    {
-      "added_at": "2026-05-06 00:22:41",
-      "album": {
-        "name": "Talk To Me",
-        "url": "https://open.spotify.com/album/5p5NImBlYoLIQDdI0wKzb7"
-      },
-      "artists": [
-        {
-          "name": "Champion",
-          "url": "https://open.spotify.com/artist/3cHya45cxGzLYIPg2LRCCR"
-        },
-        {
-          "name": "Four Tet",
-          "url": "https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh"
-        },
-        {
-          "name": "Skrillex",
-          "url": "https://open.spotify.com/artist/5he5w2lnU9x7JFhnwcekXX"
-        },
-        {
-          "name": "Naisha",
-          "url": "https://open.spotify.com/artist/4t4tIl2hE43qSpYeYnUxuI"
-        }
-      ],
-      "duration_ms": 232984,
-      "name": "Talk To Me",
-      "url": "https://open.spotify.com/track/6PpeV9uHMHbY2pYPvMwCDv"
-    },
-    {
-      "added_at": "2026-05-06 00:22:41",
-      "album": {
-        "name": "Back 2 Back",
-        "url": "https://open.spotify.com/album/4lnsaWcuoXUzDINVbyG9ak"
-      },
-      "artists": [
-        {
-          "name": "Skepta",
-          "url": "https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN"
-        },
-        {
-          "name": "Fred again..",
-          "url": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
-        }
-      ],
-      "duration_ms": 187411,
-      "name": "Back 2 Back",
-      "url": "https://open.spotify.com/track/13DIg33b655IuPHHdnlimm"
-    },
-    {
-      "added_at": "2026-05-06 00:22:41",
-      "album": {
-        "name": "C'est Toi",
-        "url": "https://open.spotify.com/album/4q8j2pBnzDSR1wuKUPaqoF"
-      },
-      "artists": [
-        {
-          "name": "LNRT",
-          "url": "https://open.spotify.com/artist/3K6wMz8wZO3G0ffTAQeqgC"
-        }
-      ],
-      "duration_ms": 190080,
-      "name": "C'est Toi",
-      "url": "https://open.spotify.com/track/2Sr4AtddCOnpPcyJR1pKEW"
-    },
-    {
-      "added_at": "2026-05-06 00:22:41",
-      "album": {
-        "name": "I Want You To Know",
-        "url": "https://open.spotify.com/album/2zAwgvpAckW8rG7vgiDCZS"
-      },
-      "artists": [
-        {
-          "name": "Sam Alfred",
-          "url": "https://open.spotify.com/artist/4PVzoVUDxey3mxGdkf4HgR"
-        },
-        {
-          "name": "Kyle Starkey",
-          "url": "https://open.spotify.com/artist/1crvHImsszKXTJr4wsOPhe"
-        }
-      ],
-      "duration_ms": 190302,
-      "name": "I Want You To Know",
-      "url": "https://open.spotify.com/track/3lXC7mTOd15oE6nmrG0HLW"
-    },
-    {
-      "added_at": "2026-05-06 00:22:41",
-      "album": {
-        "name": "The Right",
-        "url": "https://open.spotify.com/album/4CyulwPn7kwxzAuVfKIGIE"
-      },
-      "artists": [
-        {
-          "name": "DJ Seinfeld",
-          "url": "https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q"
-        },
-        {
-          "name": "Confidence Man",
-          "url": "https://open.spotify.com/artist/0RwXnFrEoI8tltFvYpJgP6"
-        }
-      ],
-      "duration_ms": 234753,
-      "name": "The Right",
-      "url": "https://open.spotify.com/track/6Rs9a5wCEYHviyHVIMa0Eb"
-    },
-    {
-      "added_at": "2026-08-03 03:01:30",
-      "album": {
-        "name": "Human Voice",
-        "url": "https://open.spotify.com/album/4t8mDhBKm2HGNXXDNJVujs"
-      },
-      "artists": [
-        {
-          "name": "Four Tet",
-          "url": "https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh"
-        }
-      ],
-      "duration_ms": 396363,
-      "name": "Human Voice",
-      "url": "https://open.spotify.com/track/5Lh2zmWu8BecY2l9Upggm9"
-    },
-    {
-      "added_at": "2026-05-06 00:22:41",
-      "album": {
-        "name": "Back to Basics (feat. Skepta) (Floating Points Remix)",
-        "url": "https://open.spotify.com/album/5AqA9sP5nWY0Q4ysvpJOdo"
-      },
-      "artists": [
-        {
-          "name": "Headie One",
-          "url": "https://open.spotify.com/artist/6UCQYrcJ6wab6gnQ89OJFh"
-        },
-        {
-          "name": "Skepta",
-          "url": "https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN"
-        },
-        {
-          "name": "Floating Points",
-          "url": "https://open.spotify.com/artist/2AR42Ur9PcchQDtEdwkv4L"
-        }
-      ],
-      "duration_ms": 229107,
-      "name": "Back to Basics (feat. Skepta) (Floating Points Remix)",
-      "url": "https://open.spotify.com/track/7JvuiP16UTKCnieS9E2Bg3"
     }
   ],
   "unique_name": "Portal",

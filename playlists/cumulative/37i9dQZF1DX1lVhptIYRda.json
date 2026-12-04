@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2019-05-26",
-  "description": "Today's top country hits. Cover: Cody Johnson",
+  "description": "Today's top country hits. Cover: Lainey Wilson",
   "name": "Hot Country",
   "tracks": [
     {
@@ -6384,7 +6384,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 184613,
       "name": "Good Girls & Cowgirls",
       "url": "https://open.spotify.com/track/34teaZ6EaOdPDmfbxfNVtP"
@@ -11700,6 +11700,24 @@
       "duration_ms": 220133,
       "name": "Money's All Gone",
       "url": "https://open.spotify.com/track/3m7eTcwnN3b11A2AkOj6kb"
+    },
+    {
+      "album": {
+        "name": "Moonshine",
+        "url": "https://open.spotify.com/album/1LLHDptETZR8lRR5wkFS8n"
+      },
+      "artists": [
+        {
+          "name": "Zach Top",
+          "url": "https://open.spotify.com/artist/4FGPzWzgjURDNT7JQ8pYgH"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188120,
+      "name": "Moonshine",
+      "url": "https://open.spotify.com/track/3inqjrjGhwqq77Kq1wI0zf"
     },
     {
       "album": {

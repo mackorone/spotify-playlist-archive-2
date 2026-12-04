@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-10-28",
-  "description": "For the new generation of trendsetters coming through, we move. Cover: KTmelodies",
+  "description": "For the new generation of trendsetters coming through, we move. Cover: deathtoricky",
   "name": "We Move",
   "tracks": [
     {
@@ -178,10 +178,28 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 154800,
       "name": "ACE!",
       "url": "https://open.spotify.com/track/3oHrVxPWSNEHXbKcOUIaV6"
+    },
+    {
+      "album": {
+        "name": "activate.",
+        "url": "https://open.spotify.com/album/1WDxdv3e9N4p3R1LPuO2hN"
+      },
+      "artists": [
+        {
+          "name": "Saiming",
+          "url": "https://open.spotify.com/artist/7iIrU7sHGT5yo0TOKIe6D9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203636,
+      "name": "activate.",
+      "url": "https://open.spotify.com/track/2h26QtIguGtsJtQrS9RQ4J"
     },
     {
       "album": {
@@ -562,7 +580,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 125294,
       "name": "broken vase",
       "url": "https://open.spotify.com/track/4bDetS185jvSXnqSDo4IhC"
@@ -602,7 +620,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 160000,
       "name": "Burn It",
       "url": "https://open.spotify.com/track/3VeE0m2gkSJNg039yK4S1a"
@@ -754,7 +772,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 158816,
       "name": "Champagne & Lace",
       "url": "https://open.spotify.com/track/2W0H4oyJVipX3jd0c1YThn"
@@ -1120,7 +1138,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 155094,
       "name": "DND",
       "url": "https://open.spotify.com/track/0pETRZNX3YCizw4egCAY4M"
@@ -1298,7 +1316,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 169436,
       "name": "Dripkid",
       "url": "https://open.spotify.com/track/1QmRkbvG3b4DNhzKiET5EV"
@@ -1726,7 +1744,7 @@
       ],
       "date_added": "2026-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 113956,
       "name": "future millionaire (couldn't care less)",
       "url": "https://open.spotify.com/track/3tu97lTFhy5Xz2ZiUqN4zQ"
@@ -2048,7 +2066,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 176259,
       "name": "Hot Stunna",
       "url": "https://open.spotify.com/track/2w5bjA39r61Zytbm2DNM6X"
@@ -2433,6 +2451,28 @@
     },
     {
       "album": {
+        "name": "joe n the juice",
+        "url": "https://open.spotify.com/album/2xYdS1uez6sudimVpDN9Df"
+      },
+      "artists": [
+        {
+          "name": "kwes e",
+          "url": "https://open.spotify.com/artist/6bfEL2kyoh9XtiYtpVNozy"
+        },
+        {
+          "name": "umru",
+          "url": "https://open.spotify.com/artist/2Ub06wAIR1hERODcCkKhzx"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134450,
+      "name": "joe n the juice",
+      "url": "https://open.spotify.com/track/6efQxAthHUsiLaUvNUaqbe"
+    },
+    {
+      "album": {
         "name": "Jump Shot",
         "url": "https://open.spotify.com/album/4C0Eo4wzTSL8PJwo3mLFnS"
       },
@@ -2502,7 +2542,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 154711,
       "name": "Kacey (feat. Jordan Ward)",
       "url": "https://open.spotify.com/track/2x98vnp1K0wgGgMmoBqYbG"
@@ -2630,7 +2670,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 233151,
       "name": "levels",
       "url": "https://open.spotify.com/track/5WnAF1Vh2byZgn0KwOT5in"
@@ -2652,6 +2692,28 @@
       "duration_ms": 136511,
       "name": "Lights",
       "url": "https://open.spotify.com/track/1Va3leaBTjd9HUGNbuI97i"
+    },
+    {
+      "album": {
+        "name": "lifetoricky",
+        "url": "https://open.spotify.com/album/450HUKV27VrW7Ow7BWnykT"
+      },
+      "artists": [
+        {
+          "name": "deathtoricky",
+          "url": "https://open.spotify.com/artist/2dj6hqelYanB2vqOgf1O4T"
+        },
+        {
+          "name": "YT",
+          "url": "https://open.spotify.com/artist/0YsYhESxyHC1kuMm9Mbm3C"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153947,
+      "name": "like this like that",
+      "url": "https://open.spotify.com/track/6t8V4vcSAkmLpoVlgAfPYp"
     },
     {
       "album": {
@@ -2758,6 +2820,24 @@
       "duration_ms": 144562,
       "name": "MAKE IT HOME",
       "url": "https://open.spotify.com/track/01RMH5GzzR6FzWyEnAmCAK"
+    },
+    {
+      "album": {
+        "name": "malcolm",
+        "url": "https://open.spotify.com/album/54zt3hEIvKh588GtpL6NXY"
+      },
+      "artists": [
+        {
+          "name": "Lex Amarni",
+          "url": "https://open.spotify.com/artist/1GJLP5vEHWn08VOlzfR8ID"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 90879,
+      "name": "malcolm",
+      "url": "https://open.spotify.com/track/0tTyLnn4IMQwlozratab7p"
     },
     {
       "album": {
@@ -3094,7 +3174,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 168000,
       "name": "National Trust",
       "url": "https://open.spotify.com/track/7ugZGH8Sbcq5oDDu8SkQG0"
@@ -3170,7 +3250,7 @@
       ],
       "date_added": "2026-01-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 185806,
       "name": "NOBLE",
       "url": "https://open.spotify.com/track/36jgline0lR83kGP9YFXcE"
@@ -3264,7 +3344,7 @@
       ],
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 144857,
       "name": "Oiii DJ",
       "url": "https://open.spotify.com/track/4PnPLsW50W3AoX8gYf3e7i"
@@ -3608,7 +3688,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 158240,
       "name": "Random Yutes",
       "url": "https://open.spotify.com/track/372zFtfJxHdZgYxHuxtGK0"
@@ -3738,7 +3818,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 97642,
       "name": "SADAM",
       "url": "https://open.spotify.com/track/2kUnhPF2WzafNnXxKy925t"
@@ -3786,7 +3866,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 173793,
       "name": "Same Old Story",
       "url": "https://open.spotify.com/track/4ohYnWl912l2yKZ46EDStE"
@@ -4769,6 +4849,24 @@
     },
     {
       "album": {
+        "name": "The Feeling",
+        "url": "https://open.spotify.com/album/5pPVMYybLGpJIEsEKRTHlI"
+      },
+      "artists": [
+        {
+          "name": "Debbie",
+          "url": "https://open.spotify.com/artist/36qFUmqGdV8FYYhXIDhc17"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219962,
+      "name": "The Feeling",
+      "url": "https://open.spotify.com/track/7nHAVAuIu4JsXuCZzEtq2B"
+    },
+    {
+      "album": {
         "name": "blair babies",
         "url": "https://open.spotify.com/album/5o7UOnKJFoPn38FPH4HNZL"
       },
@@ -5034,7 +5132,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 120522,
       "name": "TREASON",
       "url": "https://open.spotify.com/track/2mGMvxq2oVALHZHPGgMi1e"
@@ -5353,6 +5451,24 @@
     },
     {
       "album": {
+        "name": "WHAT I DO",
+        "url": "https://open.spotify.com/album/7mdKikROwLh4DrZz0DAn6B"
+      },
+      "artists": [
+        {
+          "name": "F3miii",
+          "url": "https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "WHAT I DO",
+      "url": "https://open.spotify.com/track/3m6Jmlj2z9LUKaloDv8vrT"
+    },
+    {
+      "album": {
         "name": "LONG RIDE HOME",
         "url": "https://open.spotify.com/album/0KGV4vvwZRqMtZ5gmTSzR8"
       },
@@ -5372,6 +5488,24 @@
       "duration_ms": 133903,
       "name": "What I Need",
       "url": "https://open.spotify.com/track/08G9Y4M8omdMuULBRhCU6G"
+    },
+    {
+      "album": {
+        "name": "What Now ?",
+        "url": "https://open.spotify.com/album/5LkWlnabGtHMArFuot30wo"
+      },
+      "artists": [
+        {
+          "name": "fakemink",
+          "url": "https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176938,
+      "name": "What Now ?",
+      "url": "https://open.spotify.com/track/2cQljIHojHcH6jgTFwXVqq"
     },
     {
       "album": {

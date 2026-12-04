@@ -4,7 +4,7 @@
 
 > A collection of R&B, Soul and Gospel flavored Christmas songs for the holidays.
 
-200 songs - 12 hr 38 min
+201 songs - 12 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@
 | [Give Love On Christmas Day](https://open.spotify.com/track/43nFa4io3pDfeWEc1NBPel) | [SWV](https://open.spotify.com/artist/2NmK5FyrQ18HOPXq1UBzqa) | [A Special Christmas](https://open.spotify.com/album/2TEbtyEoKR7pwouo6q2ppC) | 3:49 | 2022-11-25 |  |
 | [Give Love on Christmas Day \(feat\. Undecided Future\)](https://open.spotify.com/track/5Npvm8MgQLhYYuaXCJcUbj) | [Keedron Bryant](https://open.spotify.com/artist/2l5DDUyyMSmNBLCSa0BIIX), [Undecided Future](https://open.spotify.com/artist/1sBCqmBIRFzk6RdVeSIhbl) | [The Best Time of Year](https://open.spotify.com/album/18LUOo28gPoTcexH8ojZFQ) | 3:10 | 2021-12-15 | 2022-07-29 |
 | [Give Love on Christmas Day \- Recorded at Spotify Studios NYC \- Spotify Singles \- Christmas](https://open.spotify.com/track/2bhUuihxnwHia4kXN0Tx6m) | [John Legend](https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t) | [Give Love on Christmas Day \- Recorded at Spotify Studios NYC \(Spotify Singles \- Christmas\)](https://open.spotify.com/album/3oRUIETu6Lclw9xQdif183) | 3:45 | 2021-12-15 | 2022-11-26 |
-| [Glory To The King \- His Gift Version](https://open.spotify.com/track/6e4u9vjkE1qpd9sZiXSVWc) | [CeCe Winans](https://open.spotify.com/artist/3qfrrrSO7utFdJkM2tvMRb) | [His Gift](https://open.spotify.com/album/5Pb7QphQDuUK7racwIN8fd) | 4:10 | 2021-12-15 |  |
+| [Glory To The King \- His Gift Version](https://open.spotify.com/track/6e4u9vjkE1qpd9sZiXSVWc) | [CeCe Winans](https://open.spotify.com/artist/3qfrrrSO7utFdJkM2tvMRb) | [His Gift](https://open.spotify.com/album/5Pb7QphQDuUK7racwIN8fd) | 4:10 | 2021-12-15 | 2026-12-04 |
 | [God Rest Ye Merry Gentlemen](https://open.spotify.com/track/5ou7qxprOCJkbNgxJLygwo) | [Take 6](https://open.spotify.com/artist/31zQEL3ARiYe63jn3jtM18), [Yellowjackets](https://open.spotify.com/artist/1zHPRenzLeI2vhT7nlR6Mq) | [He Is Christmas](https://open.spotify.com/album/7vW35sxN7K0ZxTscxFpCDR) | 4:35 | 2021-12-15 | 2023-11-05 |
 | [God Rest Ye Merry Gentlemen](https://open.spotify.com/track/1kcfpDoWRn5KuUm3yY6YqO) | [Take 6 \(And The Yellowjackets\)](https://open.spotify.com/artist/7rtSBCKNNo8LuYRQltB4zv) | [He Is Christmas](https://open.spotify.com/album/28eYVgtYLaaaolAP5yThPX) | 4:35 | 2021-12-15 | 2022-07-29 |
 | [Greatest Gift](https://open.spotify.com/track/3NbSZ8YBpCpnDEdLMeEOtv) | [Adam Blackstone](https://open.spotify.com/artist/01qe6O86TULkQwNofn1zgs), [Boyz II Men](https://open.spotify.com/artist/6O74knDqdv3XaWtkII7Xjp) | [A Legacy Christmas](https://open.spotify.com/album/1YxEqMNJy5J9kZiMzG5iLA) | 4:25 | 2023-12-08 | 2026-06-09 |
@@ -136,6 +136,7 @@
 | [Santa Baby \(with Summer Walker\)](https://open.spotify.com/track/20u1JM0k85WDXSYfmy92Km) | [Love Renaissance \(LVRN\)](https://open.spotify.com/artist/5f3peNznKH0RaAYeJtDWnf), [Summer Walker](https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS) | [Home For The Holidays](https://open.spotify.com/album/36FCfBWbs9gwznVCWC4gg4) | 2:20 | 2021-12-15 |  |
 | [Santa Claus Is Coming To Town](https://open.spotify.com/track/2QpN1ZVw8eJO5f7WcvUA1k) | [The Jackson 5](https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW) | [Christmas Album](https://open.spotify.com/album/5M8U1qYKvRQHJJVHmPY7QD) | 2:24 | 2022-11-25 |  |
 | [Santa Is Me](https://open.spotify.com/track/20to0dedvjOlBchbCvfBQD) | [Coco Jones](https://open.spotify.com/artist/4DHLoiIqFYYFjH09WduvFd) | [Coco By The Fireplace](https://open.spotify.com/album/6R4q2iVfJ66EUKIBxiKvZL) | 2:41 | 2024-11-22 |  |
+| [Seasons Come and Go](https://open.spotify.com/track/72r4iFtCYNJXnC2cQyhIpK) | [LÉA THE LEOX](https://open.spotify.com/artist/76yn7CZJcpG479LvqWHh8O) | [Seasons Come and Go](https://open.spotify.com/album/7ueHTXzEDtgWWSi9KN4sSL) | 3:22 | 2026-12-04 |  |
 | [Secret Santa](https://open.spotify.com/track/47V1W4jo5cKR0bLEY3f9ET) | [Jeremih](https://open.spotify.com/artist/3KV3p5EY4AvKxOlhGHORLg) | [Secret Santa](https://open.spotify.com/album/1fJejxgB7258DWBWlqXCNk) | 2:59 | 2024-12-20 |  |
 | [Silent Night](https://open.spotify.com/track/2Zd76A2BuP2CIufE63RkdA) | [Love Renaissance \(LVRN\)](https://open.spotify.com/artist/5f3peNznKH0RaAYeJtDWnf), [Äyanna](https://open.spotify.com/artist/61SZdJffkiHvhHX2nnkymD) | [Silent Night](https://open.spotify.com/album/6SP5GiU7Sl9ATWsNPr9Pwg) | 3:10 | 2022-12-02 | 2023-10-03 |
 | [Silent Night](https://open.spotify.com/track/36NhKGzYlB5kWuZ87WdOBV) | [The Temptations](https://open.spotify.com/artist/3RwQ26hR2tJtA8F9p2n7jG) | [Give Love At Christmas](https://open.spotify.com/album/1EVbBd8S7bwmogZX3y6GVp) | 6:04 | 2021-12-15 |  |

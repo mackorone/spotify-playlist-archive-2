@@ -4,7 +4,7 @@
 
 > look up, dream on, drift off...
 
-286 songs - 18 hr 12 min
+287 songs - 18 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -41,6 +41,7 @@
 | [Ave María \(Arr\. Víkingur Ólafsson\) \- Upright Piano](https://open.spotify.com/track/6MzbO6YS0M6tjwT93hjAl0) | [Sigvaldi Kaldalóns](https://open.spotify.com/artist/315KRsFj1cPJewYIbaH978), [Víkingur Ólafsson](https://open.spotify.com/artist/0iqgjl0OG3z53PZVIB7ZyD) | [Kaldalóns: Ave María \(Arr\. Víkingur Ólafsson\)](https://open.spotify.com/album/3h3aFGCPGBTHNrA1Fa6tfA) | 3:36 | 2022-07-29 | 2022-12-07 |
 | [Awakening \(Piano and Strings\)](https://open.spotify.com/track/12x83XKUdnT5nXXo9bn7LT) | [Luke Faulkner](https://open.spotify.com/artist/2KTBCTcRbjSO03qPsUeqq3) | [Awakening \(Piano and Strings\)](https://open.spotify.com/album/41hc3CYrNqplZqeo4FA0pj) | 4:03 | 2026-08-21 |  |
 | [Ballongen](https://open.spotify.com/track/7t6y7KQoyTlxo3yXqAwSU3) | [Henrik Meierkord](https://open.spotify.com/artist/1P3kpCPt72YWzJDjJ1Ii8D), [Sole Gipp Ossler](https://open.spotify.com/artist/4W6WFc9Q6Zx4SkrfO94D9W) | [Ballongen](https://open.spotify.com/album/3IdofACTDhIZLRqeAT9rxe) | 3:24 | 2022-07-29 |  |
+| [BEAUTY](https://open.spotify.com/track/5z9XktYwxAuwvFlMGDSoSO) | [Takiaya Reed](https://open.spotify.com/artist/7kWvvSsMTfTdSpZxBSMcbE), [Divide And Dissolve](https://open.spotify.com/artist/4YmPo9Zke9OYNmV5WW7CMS) | [BEAUTY](https://open.spotify.com/album/0fiZ2Xco7Xj7ghO0Ts1wwS) | 5:24 | 2026-12-04 |  |
 | [Being Outside Being](https://open.spotify.com/track/25beiV68ChccJgdJkb7b42) | [Mike Lazarev](https://open.spotify.com/artist/5GHe2wbHyPb5RZbES8coHc) | [When You Are](https://open.spotify.com/album/01SGUGJhKMj0Brn5S9mOYa) | 2:55 | 2023-04-27 | 2024-04-19 |
 | [Being Outside Being](https://open.spotify.com/track/4Vxs0CpT7C5ENZ9DxQZtb5) | [Mike Lazarev](https://open.spotify.com/artist/5GHe2wbHyPb5RZbES8coHc) | [When You Are](https://open.spotify.com/album/0foarjbOjwt6MHqKi3wJMH) | 2:55 | 2022-07-27 |  |
 | [Beyond Breath \- Alexandra Hamilton\-Ayres Rework](https://open.spotify.com/track/3juW67GUopzqRZegUIHq7I) | [Balladeste](https://open.spotify.com/artist/5Yhilpigcsjcfgryd62l50), [Alexandra Hamilton\-Ayres](https://open.spotify.com/artist/6o0pKKljrn7GYEZTQPFwKp) | [Beyond Breath \(Alexandra Hamiton\-Ayres Rework\)](https://open.spotify.com/album/4bj8Pczx5TtSBRqMolcaZe) | 4:13 | 2022-09-14 | 2022-11-09 |

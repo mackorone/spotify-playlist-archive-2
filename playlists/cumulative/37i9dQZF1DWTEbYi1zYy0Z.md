@@ -4,7 +4,7 @@
 
 > So fresh, so smooth\. Cover: Boney James
 
-572 songs - 1 day 16 hr 29 min
+573 songs - 1 day 16 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -275,6 +275,7 @@
 | [Key West](https://open.spotify.com/track/2QwKksQCIZkt4iaTLD61m2) | [Sean U](https://open.spotify.com/artist/0z87sJVJOzK2uqJ4lsxUdE) | [Key West](https://open.spotify.com/album/1p8KkemoJTihAJ1mz1a2yG) | 3:48 | 2021-05-21 | 2022-03-14 |
 | [Keys to Paradise](https://open.spotify.com/track/4frWFPntyFrkNYD6C0q1wT) | [Jonathan Fritzén](https://open.spotify.com/artist/5CYmlWkTi0RV4UxgREp6fM) | [Keys to Paradise](https://open.spotify.com/album/4yTUD1XGbpvJErt6IyioeO) | 4:01 | 2021-05-21 | 2022-03-17 |
 | [Kings & Queens](https://open.spotify.com/track/4pt7tAam7H8ysQgxWXCNta) | [Dean James](https://open.spotify.com/artist/31xSrTUCyFSh7BaN6eZIgu) | [Kings & Queens](https://open.spotify.com/album/1yUsYV2ytolZCl8Lc46WjD) | 4:18 | 2025-07-04 |  |
+| [Kisses In The Night](https://open.spotify.com/track/2xiDm6JMRIxdEnfLIU4O3r) | [Nathan Mitchell](https://open.spotify.com/artist/3MFEZHs5sogmFDMISdJ5BX), [Saxl Rose](https://open.spotify.com/artist/28VuUrhLvudCiA9zYn0FMq) | [Kisses In The Night](https://open.spotify.com/album/1RxBVzB4hzJ1QKTEGezK8n) | 3:50 | 2026-12-04 |  |
 | [Knock Out](https://open.spotify.com/track/4lvSXlzf2fmTlhOLZFsOg4) | [Steve Cole](https://open.spotify.com/artist/6rpOQ4XZKUz0ayWSMgvmWb) | [Knock Out](https://open.spotify.com/album/6byxMiZfKh37vdUBMPfGuB) | 5:06 | 2026-05-01 | 2026-06-06 |
 | [Labyrinth](https://open.spotify.com/track/0aQoZUFmZmOb29LMqsRoz5) | [Skinny Hightower](https://open.spotify.com/artist/0rfUpMmPFYv5s0dF6hyYrx) | [Mind Over Matter](https://open.spotify.com/album/4bSKVc62lHSybDeCG4wmOJ) | 5:08 | 2023-07-28 | 2024-04-19 |
 | [Labyrinth](https://open.spotify.com/track/5bMem6seFRTk6amdhRA2Z4) | [Skinny Hightower](https://open.spotify.com/artist/0rfUpMmPFYv5s0dF6hyYrx) | [Mind Over Matter](https://open.spotify.com/album/0Nyi7tRAwpdr0viwQwx0Fq) | 5:08 | 2023-07-28 | 2026-08-15 |
@@ -370,7 +371,7 @@
 | [Ocean Breeze](https://open.spotify.com/track/4Le65jSJtaXIPNDG9RE5wK) | [Tim Bowman](https://open.spotify.com/artist/0lVHG6dLy7suf4FaubTzF5) | [Ocean Breeze](https://open.spotify.com/album/2nE1n1tx0levn1VJmS7VMe) | 4:12 | 2024-02-23 | 2026-05-02 |
 | [Ocean Eyes](https://open.spotify.com/track/7uqirrAiIIibEKrFO20YYi) | [Streetwize](https://open.spotify.com/artist/2gYeRpwQQlTWbqBiAxvkej) | [Ocean Eyes](https://open.spotify.com/album/55obs98uEB9ub1E8wE7kGX) | 4:42 | 2021-01-22 | 2022-03-18 |
 | [Ocean Of Love](https://open.spotify.com/track/53i32tmdLAdHRFreWJUfsJ) | [The Groove Project](https://open.spotify.com/artist/0CR2LOBZJI8NrzYZykxQe5), [Adam Holzman](https://open.spotify.com/artist/1Q4wpwTWP02Nxfa4oTJDlO) | [Ocean Of Love](https://open.spotify.com/album/3PAQowcQirHSZhyyrLtyoY) | 4:08 | 2021-05-07 | 2022-03-09 |
-| [October Nights](https://open.spotify.com/track/33iFfeY7WZ37MVgvaOwp97) | [Nathan Mitchell](https://open.spotify.com/artist/3MFEZHs5sogmFDMISdJ5BX) | [October Nights](https://open.spotify.com/album/3Kpop9c8APS7fy7skeV7Ty) | 3:36 | 2026-10-09 |  |
+| [October Nights](https://open.spotify.com/track/33iFfeY7WZ37MVgvaOwp97) | [Nathan Mitchell](https://open.spotify.com/artist/3MFEZHs5sogmFDMISdJ5BX) | [October Nights](https://open.spotify.com/album/3Kpop9c8APS7fy7skeV7Ty) | 3:36 | 2026-10-09 | 2026-12-04 |
 | [Off the Cuff](https://open.spotify.com/track/5Rfe42z4hAZae1jrQaogem) | [Ragan Whiteside](https://open.spotify.com/artist/4cvyvGmavtDowPmJMHMlUq) | [Off the Cuff](https://open.spotify.com/album/52X8pH95UmbAMg9OnVjUMF) | 4:07 | 2021-05-28 | 2022-03-18 |
 | [Off The Top \- radio single](https://open.spotify.com/track/6kp0EMPhVaxY4HSo9vjSVV) | [Kim Scott](https://open.spotify.com/artist/68nDtoCQKhf7AxQP0q3wSP) | [Off The Top](https://open.spotify.com/album/5BjKIGb4H5EVxaIhLgaR4a) | 4:19 | 2022-09-23 | 2023-07-22 |
 | [On Cue](https://open.spotify.com/track/7h6eJosC9GG9AfsnGFJWMc) | [Rick Habana](https://open.spotify.com/artist/1auijsxorLLC20UDzLG7ds), [Ragan Whiteside](https://open.spotify.com/artist/4cvyvGmavtDowPmJMHMlUq) | [On Cue](https://open.spotify.com/album/79jVgrYIs5r3IaSSW6k1uI) | 3:49 | 2023-05-05 | 2025-06-14 |

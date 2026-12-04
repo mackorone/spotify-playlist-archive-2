@@ -2,9 +2,9 @@
 
 ### [Made In South Africa](https://open.spotify.com/playlist/37i9dQZF1DX9wXOYagay8L)
 
-> Proudly Southern African Afropop gems\. Cover: Simmy
+> Proudly Southern African Afropop gems\. Cover: Zuko SA
 
-792 songs - 2 day 8 hr 9 min
+793 songs - 2 day 8 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -595,7 +595,7 @@
 | [Se Mphuralele](https://open.spotify.com/track/5ESamHUv2s6d7xhF9UqRe1) | [John Lundun](https://open.spotify.com/artist/0yZ5REAJnSQ71pr9yC9CVk), [Filipo](https://open.spotify.com/artist/3NhTyn2Veg6o9yaolJzv0t) | [Se Mphuralele](https://open.spotify.com/album/0Lk116yd9cfG7xhI2Vincx) | 4:51 | 2022-02-03 | 2022-02-18 |
 | [Seasons](https://open.spotify.com/track/3gmKj3ulv2GGeW4JkmphHE) | [Lloyiso](https://open.spotify.com/artist/3CrKgAMSBXsnTugbUqpu6g) | [Seasons](https://open.spotify.com/album/2gzo5OG9jbP3f6K6iF0vp5) | 3:47 | 2021-09-09 | 2022-09-30 |
 | [Seasons](https://open.spotify.com/track/5Dsuz6UsZyoWM3HOaRgQeC) | [Lloyiso](https://open.spotify.com/artist/3CrKgAMSBXsnTugbUqpu6g) | [Seasons](https://open.spotify.com/album/7K4KWIiH8u4q319jECEwAZ) | 3:47 | 2023-04-06 | 2023-07-01 |
-| [Sehlulekile](https://open.spotify.com/track/5wqjgb9z49csqnqeBEC5Mz) | [Mthandazo Gatya](https://open.spotify.com/artist/3jxs3XKuz7KUmjBMN5Yees), [Nomfundo Moh](https://open.spotify.com/artist/6brKi6i5SusNnoKcSlKAan) | [Sehlulekile](https://open.spotify.com/album/6wqbo49pgx4ktNiBBahhfY) | 3:29 | 2025-05-29 |  |
+| [Sehlulekile](https://open.spotify.com/track/5wqjgb9z49csqnqeBEC5Mz) | [Mthandazo Gatya](https://open.spotify.com/artist/3jxs3XKuz7KUmjBMN5Yees), [Nomfundo Moh](https://open.spotify.com/artist/6brKi6i5SusNnoKcSlKAan) | [Sehlulekile](https://open.spotify.com/album/6wqbo49pgx4ktNiBBahhfY) | 3:29 | 2025-05-29 | 2026-12-04 |
 | [Selfish](https://open.spotify.com/track/0BanfnmhAdJdrnVGlNcJST) | [Danya Devs](https://open.spotify.com/artist/351dtAN3qmvZNfNrYP2gEs), [Mzukulu](https://open.spotify.com/artist/2cvAWNKeSNVAfSZqAQIIS3), [Kinglee Beats](https://open.spotify.com/artist/0vbMPEuWEuSaetTmp50LZP) | [Selfish](https://open.spotify.com/album/7dW4a3EzeFAHqwIQCShVsu) | 5:22 | 2026-07-23 |  |
 | [Seloku](https://open.spotify.com/track/0MhOlrfkPfjnmavuqzMp0p) | [Inkabi Nation](https://open.spotify.com/artist/4yjXa0a7KagWS3l677Eo8e) | [Seloku](https://open.spotify.com/album/3G2MF42tXsBERzFKQlbpsH) | 4:47 | 2025-06-20 |  |
 | [Senatla](https://open.spotify.com/track/4RyrENkwf8yYHYoPZD7ZqJ) | [Malome Vector](https://open.spotify.com/artist/6AeHcNxdFsYI8WQE1f0YVw) | [Senatla](https://open.spotify.com/album/0fnc3yAtMbL3WHBDAnFC2W) | 2:41 | 2023-01-19 | 2023-08-18 |
@@ -728,6 +728,7 @@
 | [Unobubele](https://open.spotify.com/track/2J5l2xiZ9vJz9XOAURTIt6) | [Lolli Native](https://open.spotify.com/artist/5k9uolaMC3PXHGrHSUiqz0), [Brian Temba](https://open.spotify.com/artist/4AZ1cwMMACbUJCp0gNiplV) | [Unobubele](https://open.spotify.com/album/055MfShFsEJ6bfXh2vPVkM) | 4:15 | 2022-06-16 | 2022-06-24 |
 | [UQAMATA](https://open.spotify.com/track/2KxBJZ94z3GedK2817Zcg2) | [Ringo Madlingozi](https://open.spotify.com/artist/3CR7n4hexD7pE3BRnLEDUJ) | [IKHWELO](https://open.spotify.com/album/0fKL8GIzcfKPldJwDzptNP) | 5:09 | 2025-04-24 | 2025-05-23 |
 | [Usbahle](https://open.spotify.com/track/0pfwOFhLc36Nlc0MBLYNIY) | [Mlindo The Vocalist](https://open.spotify.com/artist/09CY8fzqhZHR7rQAULoreI) | [Emakhaya](https://open.spotify.com/album/3YPT8bW8XTiZIjMEhryLEU) | 4:02 | 2025-04-24 | 2026-05-29 |
+| [Usikhusele](https://open.spotify.com/track/2szexq7uVddwPTsnResd16) | [Zuko SA](https://open.spotify.com/artist/0LHMSltleAi3zHyRU8gYSt) | [Usikhusele](https://open.spotify.com/album/3uiTFrp6smf1jXVXw9ktzx) | 2:44 | 2026-12-04 |  |
 | [Usisthandwa Sami \(feat\. Cnethemba Gonelo\)](https://open.spotify.com/track/48dRoLcBWnagYHROIK7Ehe) | [A\-Toidd](https://open.spotify.com/artist/37QUtAv3IYjCQVGHh2UxnA), [Maas](https://open.spotify.com/artist/02qc1eBD7en3cxVAl5AXbk), [Thando Simelane](https://open.spotify.com/artist/6QNGMCBlnd90WjDhYX5aog), [Cnethemba Gonelo](https://open.spotify.com/artist/7sLmMT6etbYy4ypf5pVxwg) | [Usisthandwa Sami \(feat\. Cnethemba Gonelo\)](https://open.spotify.com/album/2QLLIxooWubamhqnWZPt9d) | 3:44 | 2022-10-20 | 2022-11-18 |
 | [UThando](https://open.spotify.com/track/42p0qkwmfv4YfP6QO6wP5f) | [Soul Kulture](https://open.spotify.com/artist/1LZkUMy70sBaxwNWLr22ah), [UManamathela](https://open.spotify.com/artist/7qgiPTbqwr5avpxs8HpX1z), [Msesh](https://open.spotify.com/artist/7bpRB0dBPQWbtVypLc5BS9) | [UThando](https://open.spotify.com/album/1dWtPlN3jo8cuVLw13CWvl) | 4:11 | 2024-04-25 | 2024-05-17 |
 | [Uthando](https://open.spotify.com/track/2Kk61edkcZ8Zu73qmcWxZl) | [Thenjie](https://open.spotify.com/artist/3lgnTwzRyXYDPmPbvP4y0s) | [Uthando](https://open.spotify.com/album/5Mqo6dk2XY09ipd6qz74JT) | 3:09 | 2024-06-13 | 2025-01-31 |

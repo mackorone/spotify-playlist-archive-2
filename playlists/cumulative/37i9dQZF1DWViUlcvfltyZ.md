@@ -4,7 +4,7 @@
 
 > Rock, indie e punk dall'Italia 🎸 ALLERTA! in cover
 
-2,175 songs - 5 day 1 hr 47 min
+2,175 songs - 5 day 1 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -968,6 +968,7 @@
 | [Kidnapping](https://open.spotify.com/track/6UGDcBzn1wCs0JVxodKGUW) | [Lasael](https://open.spotify.com/artist/2zS67qAnOQTSFCiG6cDOZH) | [Kidnapping](https://open.spotify.com/album/2irQKDS5Jr4rq4JGu5v85F) | 4:37 | 2026-11-05 |  |
 | [Kids](https://open.spotify.com/track/4u8gdATR26AY9kIJ2hQ9OD) | [Forty Winks](https://open.spotify.com/artist/3CYhQGDlNto80C0SM6snJD) | [Kids](https://open.spotify.com/album/5x5SLbDOVv2HMBmillgSdV) | 2:04 | 2023-01-19 | 2023-02-17 |
 | [Kill me](https://open.spotify.com/track/61NuA3h0Sci2DzqMKJuQRj) | [Decrow](https://open.spotify.com/artist/5FlK8QftyFsvopniOcLdch), [yuks](https://open.spotify.com/artist/5S1ajwH3erCE1RDfGiAESd), [Uale](https://open.spotify.com/artist/65DfdXpvkdrTY49gfs3LAC), [Rich Meyer](https://open.spotify.com/artist/0gf7WPq62Kdo41WVmYQmMV) | [Kill me](https://open.spotify.com/album/2mERqCNjJa8xQ8AmGwxvTv) | 1:58 | 2022-05-09 | 2022-05-20 |
+| [Kill Your Father](https://open.spotify.com/track/6LuNAWNG03GtPxv1k5jmdP) | [DADE](https://open.spotify.com/artist/4a4Z6T50vqK7J1kjrYm2Uq), [Davide Toffolo](https://open.spotify.com/artist/5Or6NSwkamM2NsaHp9VMc2) | [Il Capo Perfetto: Stagione 1 \(Colonna sonora della serie Netflix\)](https://open.spotify.com/album/47PEttzIxy8vTrh8sOCaQH) | 3:00 | 2026-12-03 |  |
 | [KILLER \(feat\. Rose Villain\)](https://open.spotify.com/track/33DOYNnargf2vYuMEfDd6E) | [Finley](https://open.spotify.com/artist/7JOervne0BnU0raxSI5Ooc), [Rose Villain](https://open.spotify.com/artist/2aya6KuqjXEhHBqYKsTPLs) | [POGO MIXTAPE VOL.1](https://open.spotify.com/album/6XmCk9ofF63wwmhE0b3PIS) | 2:37 | 2024-05-16 | 2024-08-16 |
 | [Killer's Kiss](https://open.spotify.com/track/4BxrY1OQppoKIB6eU8hHi3) | [The Devils](https://open.spotify.com/artist/4dr588YumnHS2BIa7QOZI8) | [Killer's Kiss](https://open.spotify.com/album/7wio3SvT1ocHajBBexFD3Z) | 3:17 | 2024-01-25 | 2024-04-05 |
 | [KILLING PUNK](https://open.spotify.com/track/0nkHMl73bHoxONRpMivn1a) | [The Bloody Beetroots](https://open.spotify.com/artist/0QJKELJZZuLAjqLOOixJm5), [Bob Vylan](https://open.spotify.com/artist/6XgIk9Y6qy6JCMZVime6DQ) | [KILLING PUNK](https://open.spotify.com/album/0QnuHoQem275kzxS7g3ftl) | 2:44 | 2025-02-27 | 2025-03-28 |
@@ -1958,7 +1959,6 @@
 | [Tra chi fugge e chi resta](https://open.spotify.com/track/5YmJTaXU588pytZNYxVWew) | [Giorgieness](https://open.spotify.com/artist/4QYFjNac8XiU828KjV1oWA) | [Tra chi fugge e chi resta](https://open.spotify.com/album/6hm4YB2ZEfO02LFQX1rx31) | 2:56 | 2022-05-09 | 2022-06-10 |
 | [TRACCIA](https://open.spotify.com/track/7kYc1qVVzaQU9biiYaMzMY) | [Kalpa](https://open.spotify.com/artist/3lAxLzUBGWRBxuek5rd0F9) | [TRACCIA](https://open.spotify.com/album/65vl4mvwYTCSV8QiTpQZrK) | 3:38 | 2023-10-12 | 2023-11-03 |
 | [TRACCIA 0](https://open.spotify.com/track/70zx9awg1jUxyIRFaCbkXA) | [ANSIAH](https://open.spotify.com/artist/0TxLShiUYY5YzcUI6t5QdB) | [TRACCIA 0](https://open.spotify.com/album/58p4TduSmi2fRb3YUyaaea) | 2:08 | 2022-11-24 | 2022-12-24 |
-| [Track 1](https://open.spotify.com/track/6LuNAWNG03GtPxv1k5jmdP) | [DADE](https://open.spotify.com/artist/4a4Z6T50vqK7J1kjrYm2Uq) | [Il Capo Perfetto: Stagione 1 \(Colonna sonora della serie Netflix\)](https://open.spotify.com/album/47PEttzIxy8vTrh8sOCaQH) | 0:00 | 2026-12-03 |  |
 | [traffico](https://open.spotify.com/track/0AW1XiRq7CN6KZtwM51v9q) | [Nostalgia/Futuro](https://open.spotify.com/artist/2EZCeDSNYLij8SVtTsji3n) | [traffico](https://open.spotify.com/album/4DhmacndeoSITFKELZ5JG8) | 3:21 | 2026-01-15 | 2026-02-20 |
 | [TRAGEDIA MODERNA](https://open.spotify.com/track/3GpDoprJLVqvoEo7mnBGYu) | [ROS](https://open.spotify.com/artist/15kGQ75uyHlhEeK4ZK40YB) | [TRAGEDIA MODERNA](https://open.spotify.com/album/2syk13vkvcOaq37g60JGGS) | 2:39 | 2023-01-26 | 2023-05-12 |
 | [Tragedy](https://open.spotify.com/track/2VFEjS42V3FvfLaBTDWKKP) | [WEL](https://open.spotify.com/artist/23iYgEmMtShtCyd0S29K3v), [Why Everyone Left](https://open.spotify.com/artist/3ygHyLDzZuoXW6nPeUNRhQ) | [Tragedy](https://open.spotify.com/album/3qUuPrWf5NjWR29GdcpJnt) | 2:40 | 2025-12-04 | 2026-04-03 |

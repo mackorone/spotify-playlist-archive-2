@@ -1387,6 +1387,24 @@
     },
     {
       "album": {
+        "name": "The Baltimorons (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/2L9HCup0OGKjMe9xGUuGag"
+      },
+      "artists": [
+        {
+          "name": "Jordan Seigel",
+          "url": "https://open.spotify.com/artist/1s6Tpkmcu82ZnLoRjESUbI"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 62255,
+      "name": "Jingle Bell Waltz",
+      "url": "https://open.spotify.com/track/646BEguOFgx6XrI35nw5n2"
+    },
+    {
+      "album": {
         "name": "Surviving Christmas (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/0bDXd7IS80PviZzTNUvZyz"
       },

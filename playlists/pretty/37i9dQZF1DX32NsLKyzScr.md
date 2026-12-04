@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX32NsLKyzScr.md) - [plain]
 
 > Tap it back or go for a spin with these uptempo tracks!
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,580,854 likes - 125 songs - 6 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,580,744 likes - 125 songs - 6 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -134,4 +134,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX32NsLKyzScr.md) - [plain]
 | 124 | [Picasso](https://open.spotify.com/track/6TDPOUm5o55JHiS3hkfkcN) | [Kölsch](https://open.spotify.com/artist/2D9Oe8R9UhbMvFAsMJpXj0) | [Picasso](https://open.spotify.com/album/17sXTcdXX62DCZDuuQptIi) | 4:20 |
 | 125 | [It's Chemical](https://open.spotify.com/track/6httD7xB1MLxBcSw7q4fVD) | [Kasablanca](https://open.spotify.com/artist/297Z0teiCkp5s9eneWROpI), [Township Rebellion](https://open.spotify.com/artist/4gGD7nrLZRnnCSz3KGEu4R) | [It's Chemical](https://open.spotify.com/album/0VSsuCtELOjWFCMPK119DL) | 5:06 |
 
-Snapshot ID: `AAAAAKYoVz0LjxC0t9tpLgLaxk5DTrGF`
+Snapshot ID: `AAAAAA92XhjyC5UDPYBYJ87J4kRBi/2v`

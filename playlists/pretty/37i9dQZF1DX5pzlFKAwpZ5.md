@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5pzlFKAwpZ5.md) - [plain]
 
 > The calming space of Japanese Ambient and Environmental music.
 
-[Spotify](https://open.spotify.com/user/spotify) - 180,965 likes - 150 songs - 11 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 181,007 likes - 150 songs - 11 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -150,13 +150,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5pzlFKAwpZ5.md) - [plain]
 | 140 | [blue hour](https://open.spotify.com/track/6R1IuXVaMVytfMQz4bY0DQ) | [Friday Night Plans](https://open.spotify.com/artist/71YfYiTx6KAZFJfKaNYueQ) | [blue hour](https://open.spotify.com/album/61c0a4Nr3QEbY2Gw1EJlEt) | 2:46 |
 | 141 | [beyond the dunes](https://open.spotify.com/track/5d6dRRuxKldNHO2vbPzgME) | [Seizan Ishigaki](https://open.spotify.com/artist/2YVKRBTfIy4rKoqpwzkbO0) | [beyond the dunes](https://open.spotify.com/album/3keWVIaJXXrmXpzJY7kzhv) | 3:01 |
 | 142 | [YASE](https://open.spotify.com/track/7gXZTMjQDyn6jNEBxMTKsV) | [HIMI](https://open.spotify.com/artist/4EJMnz9nmmkBVlZcQjauTy) | [YASE](https://open.spotify.com/album/4nNF4QVWfKHNYv3tFyjPV8) | 4:15 |
-| 143 | [MAHORO : Trace01](https://open.spotify.com/track/5CnierXmZGDEgmubgeWVMI) | [Exportion](https://open.spotify.com/artist/0brCtEXtI0eniWvODW8s2q) | [MAHORO : Trace01](https://open.spotify.com/album/7l8M0HCATolN3IdhTv1yD0) | 8:19 |
-| 144 | [splashes of ink](https://open.spotify.com/track/7CH9rwUG0SOkgIHpNNzjKX) | [Nathan Kawanishi](https://open.spotify.com/artist/2Jo4Zz3YTkRH5hq65BFMqe) | [splashes of ink / yours to give](https://open.spotify.com/album/5CnrS3T44HOFOF98wfncUj) | 1:51 |
+| 143 | [splashes of ink](https://open.spotify.com/track/7CH9rwUG0SOkgIHpNNzjKX) | [Nathan Kawanishi](https://open.spotify.com/artist/2Jo4Zz3YTkRH5hq65BFMqe) | [splashes of ink / yours to give](https://open.spotify.com/album/5CnrS3T44HOFOF98wfncUj) | 1:51 |
+| 144 | [MAHORO : Trace01](https://open.spotify.com/track/5CnierXmZGDEgmubgeWVMI) | [Exportion](https://open.spotify.com/artist/0brCtEXtI0eniWvODW8s2q) | [MAHORO : Trace01](https://open.spotify.com/album/7l8M0HCATolN3IdhTv1yD0) | 8:19 |
 | 145 | [Placement Of The Drops](https://open.spotify.com/track/6QzDNQr4ao4OOBC1qES0CC) | [Tomoyoshi Date](https://open.spotify.com/artist/4eacRnyNxlt0crHyunpgjR) | [Tribute to Ryuichi Sakamoto "Micro Ambient Music" Vol\. 5](https://open.spotify.com/album/7wuCniFaJn59eglfVdqdZo) | 6:02 |
 | 146 | [Respiro, Life and Fallen Leaves](https://open.spotify.com/track/4hQdPxjmJh4WA1iUMcOQ3j) | [ワールドスタンダード](https://open.spotify.com/artist/5RptDaZ5MAjH5IYykyt3DI) | [KOMOREVIA](https://open.spotify.com/album/2W0deqWRQnSdvfJOccMtSw) | 4:52 |
-| 147 | [Brilliant 2.0](https://open.spotify.com/track/59HdINjnHVrnyUPoPzfgzP) | [Haruhisa Tanaka](https://open.spotify.com/artist/4ZTlbJ3KHGs7wuvdtouuIw) | [Brilliant 2.0](https://open.spotify.com/album/2d0UpDlqEib3e93cQF4l7R) | 2:40 |
-| 148 | [spiral energy](https://open.spotify.com/track/2pzqw1FKgDn5TkU7H4eSZI) | [invisible design](https://open.spotify.com/artist/0PGLAS23Jf5WcA4xaCmxLM) | [spiral energy](https://open.spotify.com/album/727np887ncP1RuxuHNtLK8) | 2:57 |
-| 149 | [Chrysalis](https://open.spotify.com/track/3SddRglzW0fY58zTAcuKI8) | [maharishi yogo](https://open.spotify.com/artist/6PUmcQDCFA2Hhl1EgFW6ja), [Doc No](https://open.spotify.com/artist/0RTNTHxxhRz2BQbPYHY7SC) | [Chrysalis](https://open.spotify.com/album/5ZVoNRe4oj6vVaxmBspnfG) | 6:13 |
+| 147 | [spiral energy](https://open.spotify.com/track/2pzqw1FKgDn5TkU7H4eSZI) | [invisible design](https://open.spotify.com/artist/0PGLAS23Jf5WcA4xaCmxLM) | [spiral energy](https://open.spotify.com/album/727np887ncP1RuxuHNtLK8) | 2:57 |
+| 148 | [Chrysalis](https://open.spotify.com/track/3SddRglzW0fY58zTAcuKI8) | [maharishi yogo](https://open.spotify.com/artist/6PUmcQDCFA2Hhl1EgFW6ja), [Doc No](https://open.spotify.com/artist/0RTNTHxxhRz2BQbPYHY7SC) | [Chrysalis](https://open.spotify.com/album/5ZVoNRe4oj6vVaxmBspnfG) | 6:13 |
+| 149 | [Brilliant 2.0](https://open.spotify.com/track/59HdINjnHVrnyUPoPzfgzP) | [Haruhisa Tanaka](https://open.spotify.com/artist/4ZTlbJ3KHGs7wuvdtouuIw) | [Brilliant 2.0](https://open.spotify.com/album/2d0UpDlqEib3e93cQF4l7R) | 2:40 |
 | 150 | [Central Park](https://open.spotify.com/track/18KUtO1EEiOZ5ckovwf1hg) | [Hirotaka Shirotsubaki](https://open.spotify.com/artist/5ujHOCDCgJcR25vPFKlQ9N) | [Music for Artificial Island 1989](https://open.spotify.com/album/2UyhZ8DAj7pqTwJ3x13lnX) | 7:27 |
 
 Snapshot ID: `AAAAAMCJHLE/2zXlqNB4u8/Cw0iJEz1c`

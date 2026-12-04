@@ -8675,6 +8675,24 @@
     },
     {
       "album": {
+        "name": "Betrayer",
+        "url": "https://open.spotify.com/album/2Og3i4xp6eSGHCpEe20KSU"
+      },
+      "artists": [
+        {
+          "name": "DJAR3K",
+          "url": "https://open.spotify.com/artist/5ALUe1gls6ACDZjlmpFRo8"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 356400,
+      "name": "Betrayer",
+      "url": "https://open.spotify.com/track/6W16hXY77kRPe3PKZ2eZkE"
+    },
+    {
+      "album": {
         "name": "Mistaken Identity",
         "url": "https://open.spotify.com/album/3iMwQk5yE0UDDKbLCdcxZA"
       },

@@ -4,7 +4,7 @@
 
 > A new world of alternative noise\. Cover: Snõõper
 
-323 songs - 17 hr 50 min
+323 songs - 17 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -81,6 +81,7 @@
 | [Dream Bigger](https://open.spotify.com/track/6ubLkNovtzOSFKvG9e02pE) | [Bob Vylan](https://open.spotify.com/artist/6XgIk9Y6qy6JCMZVime6DQ), [Amy Taylor](https://open.spotify.com/artist/40PFUFiyNzfhg8U0IhCybp) | [Dream Bigger](https://open.spotify.com/album/4kIvdcIBu9AymMzJUsgyI1) | 3:05 | 2025-10-23 | 2026-02-13 |
 | [Drive](https://open.spotify.com/track/6zARylhJ2oHDw0x7V6W32N) | [Fousheé](https://open.spotify.com/artist/6trIghKwHRUyxwvm66HLHH) | [Drive](https://open.spotify.com/album/1EQK6Ve1W9b4bEKK3QAYtj) | 2:59 | 2026-06-11 | 2026-10-30 |
 | [Easy Now](https://open.spotify.com/track/116Q6WPhxJhZZCkjlzXiaE) | [Fan Girl](https://open.spotify.com/artist/5T6xZyiyC7t9IChfUHu4zt) | [Easy Now](https://open.spotify.com/album/6EWtwbgoSPagWHzNc3lS5r) | 4:20 | 2026-02-19 | 2026-04-03 |
+| [echo chamber](https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA) | [DIVEBAR YOUTH](https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT) | [Echo Chamber \(Deluxe\)](https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK) | 3:09 | 2026-12-03 |  |
 | [Echo Grey](https://open.spotify.com/track/5mnxFNPyk5W2iv1DTK3ghe) | [Fan Girl](https://open.spotify.com/artist/5T6xZyiyC7t9IChfUHu4zt) | [Echo Grey](https://open.spotify.com/album/6kjHn8mzu8cAdOE69Kx5Io) | 4:25 | 2026-03-26 | 2026-09-11 |
 | [Echoes](https://open.spotify.com/track/1mVOpAtz7FjGNHvAYYqkVi) | [Sorry](https://open.spotify.com/artist/5eUda4BaWhUQWWJiP1ml5v) | [Echoes](https://open.spotify.com/album/0IB09v85OkHqvsjKABzKwt) | 3:41 | 2025-10-23 | 2026-05-22 |
 | [Ecstatic Strife](https://open.spotify.com/track/01FYlCtSVcddMczKnmI5dW) | [R.M.F.C.](https://open.spotify.com/artist/7bpsiElrldRZYB3CbwFZlx) | [Ecstatic Strife](https://open.spotify.com/album/4x98bw8VXp4pNJoEwrquID) | 3:17 | 2025-10-23 | 2026-03-13 |
@@ -306,7 +307,6 @@
 | [Tongue](https://open.spotify.com/track/1XzQ57ONjIpRYB878VuGnF) | [Fontaines D.C.](https://open.spotify.com/artist/3SXwqSqAoBz9WCI9PDQzY6) | [Tongue](https://open.spotify.com/album/1jX87XzSqfV3GJVA2v8csw) | 3:13 | 2026-10-01 |  |
 | [tough luck](https://open.spotify.com/track/2tzM3oS9IyfDzSCIgzT31M) | [Faerybabyy](https://open.spotify.com/artist/2jp9e4qVPGoS2X2fyNy9id) | [tough luck](https://open.spotify.com/album/6AfNejrkObB7aCHssKIM0j) | 1:31 | 2026-07-16 |  |
 | [Toyota Camry](https://open.spotify.com/track/7xAgpLgXL0Hi1q2pW48zNa) | [Radio Free Alice](https://open.spotify.com/artist/4cCA6V2DRIDqeYDyGIcEoj) | [Toyota Camry](https://open.spotify.com/album/1iabNMrVo9EZjQdWvJkwHB) | 3:10 | 2025-10-23 | 2025-11-14 |
-| [Track 1](https://open.spotify.com/track/0bHNXNgqF5bIvVl41vS6OA) | [DIVEBAR YOUTH](https://open.spotify.com/artist/3KtqczwOaFO6xJUEZ0UvYT) | [Echo Chamber \(Deluxe\)](https://open.spotify.com/album/4FJ43Xi2WcNUonDXOC3sbK) | 0:00 | 2026-12-03 |  |
 | [Trickle Down](https://open.spotify.com/track/371ba2eszCmnxTSzAbkyg4) | [SPRINTS](https://open.spotify.com/artist/27nD8P491xX8UzG3j01eIY) | [Trickle Down](https://open.spotify.com/album/2dQKcjHdSTqW7lN9oM45yr) | 2:47 | 2026-03-05 | 2026-09-04 |
 | [Trillions](https://open.spotify.com/track/4FZA8C75s6Zm1Tqj71ej3M) | [DIIV](https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd) | [Trillions](https://open.spotify.com/album/3kiUaXYBALEztZZ6ujxKGw) | 3:00 | 2026-10-01 |  |
 | [u should'nt b here](https://open.spotify.com/track/1bU7v5kGBrFWSlrJxmbJIP) | [The world is against you](https://open.spotify.com/artist/5jsUB6RwIhNXHZMUGskMpz), [king hit](https://open.spotify.com/artist/0DmOFLuNPdYcTFMsbcontO) | [u shouldn't b here](https://open.spotify.com/album/2yxQObV1Ou9Ypt5iLpB79y) | 4:12 | 2026-11-26 |  |

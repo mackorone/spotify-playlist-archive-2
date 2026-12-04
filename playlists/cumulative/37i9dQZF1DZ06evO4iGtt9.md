@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-134 songs - 7 hr 21 min
+135 songs - 7 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -74,7 +74,8 @@
 | [I Concur](https://open.spotify.com/track/4g5RaTse6o02yFfRbd5hR1) | [Timaya](https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC), [Don Jazzy](https://open.spotify.com/artist/3orxvFDFViCLknRO2O2m8a) | [I Concur](https://open.spotify.com/album/1pmLmpGmFyTsVQY7EyaE44) | 4:05 | 2026-03-24 | 2026-04-04 |
 | [I Concur](https://open.spotify.com/track/1WSw2HVuMNzcGWEHvC0pk3) | [Timaya](https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC), [Don Jazzy](https://open.spotify.com/artist/3orxvFDFViCLknRO2O2m8a) | [I Concur](https://open.spotify.com/album/6Mk1LUNK8jrQUaws9pDYvg) | 4:06 | 2026-04-04 |  |
 | [I Don Blow](https://open.spotify.com/track/0Mp8jkvCKwn0kR6YGt38wy) | [Timaya](https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC), [Shayo Pisanta](https://open.spotify.com/artist/5ZuUI0UIaNU4Cglic3NbDa) | [Gift And Grace](https://open.spotify.com/album/51PvKjkkUQ7IPjVprJxcsb) | 4:39 | 2022-02-15 | 2022-02-18 |
-| [I Like The Way](https://open.spotify.com/track/1fDMlFjBdb1A2fPDBN5Wcg) | [Timaya](https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC) | [I Like The Way](https://open.spotify.com/album/6pz5j7RjVS7YDwiELGVSWz) | 3:19 | 2021-12-28 |  |
+| [I Like The Way](https://open.spotify.com/track/1fDMlFjBdb1A2fPDBN5Wcg) | [Timaya](https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC) | [I Like The Way](https://open.spotify.com/album/6pz5j7RjVS7YDwiELGVSWz) | 3:19 | 2021-12-28 | 2026-12-04 |
+| [I Like the Way](https://open.spotify.com/track/1RMbiOLhwy1P5hTK2PgId6) | [Timaya](https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC) | [I Like the Way](https://open.spotify.com/album/6y1vEiL2Qww7XyELVDF80Z) | 3:19 | 2026-12-04 |  |
 | [Iberibe](https://open.spotify.com/track/4QycO3sEwoF0VjIqVggc1R) | [Timaya](https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC) | [Gratitude](https://open.spotify.com/album/0vwe1g87WzbjWTNBPFZiNj) | 3:19 | 2021-12-28 |  |
 | [Igbalode](https://open.spotify.com/track/1owUBARhG8dGPFRy1WwzwP) | [CDQ](https://open.spotify.com/artist/1VsvlBp2dqKk2g9EVFvxXg), [D'banj](https://open.spotify.com/artist/5RCdjio4ASMQ8CFaSuAl6C), [Timaya](https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC) | [Mood and Ecstasy](https://open.spotify.com/album/2UHF1nV4IqK6mkMr04NB6f) | 2:28 | 2024-03-30 | 2024-07-03 |
 | [Igbalode](https://open.spotify.com/track/7gywnmiiHFGaGadY27UJ8X) | [CDQ](https://open.spotify.com/artist/1VsvlBp2dqKk2g9EVFvxXg), [D'banj](https://open.spotify.com/artist/5RCdjio4ASMQ8CFaSuAl6C), [Timaya](https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC) | [Igbalode](https://open.spotify.com/album/5D1kgcGV5HEs2OiC8IKLIj) | 2:28 | 2023-03-26 | 2024-03-31 |

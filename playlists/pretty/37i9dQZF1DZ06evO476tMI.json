@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 646007,
+  "num_followers": 646006,
   "original_name": "This Is Whitney Houston",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw4OAAAAAADJG9JVDAsl8Y5ta09l049n",
+  "snapshot_id": "aw9fgAAAAAA+fIIVb3mIQ52tl65jS5uC",
   "tracks": [
     {
       "added_at": null,
@@ -127,22 +127,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "WH1TNEY (Expanded Edition)",
-        "url": "https://open.spotify.com/album/5oZSy2zZib2jGqJ8mQuzrv"
-      },
-      "artists": [
-        {
-          "name": "Whitney Houston",
-          "url": "https://open.spotify.com/artist/6XpaIBNiVzIetEPCWDvAFP"
-        }
-      ],
-      "duration_ms": 285068,
-      "name": "One Moment in Time",
-      "url": "https://open.spotify.com/track/6d30d0YLOCD36t9Jrdcy0S"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "My Love Is Your Love",
         "url": "https://open.spotify.com/album/00NABajpGsPCObfcl4LJsM"
       },
@@ -159,6 +143,22 @@
       "duration_ms": 272893,
       "name": "When You Believe - from The Prince of Egypt",
       "url": "https://open.spotify.com/track/0JN7vUgUolHGHFrOR8xk7S"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "WH1TNEY (Expanded Edition)",
+        "url": "https://open.spotify.com/album/5oZSy2zZib2jGqJ8mQuzrv"
+      },
+      "artists": [
+        {
+          "name": "Whitney Houston",
+          "url": "https://open.spotify.com/artist/6XpaIBNiVzIetEPCWDvAFP"
+        }
+      ],
+      "duration_ms": 285068,
+      "name": "One Moment in Time",
+      "url": "https://open.spotify.com/track/6d30d0YLOCD36t9Jrdcy0S"
     },
     {
       "added_at": null,

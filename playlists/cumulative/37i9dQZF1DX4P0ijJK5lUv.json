@@ -6571,6 +6571,32 @@
     },
     {
       "album": {
+        "name": "The Violin Dances \u2013 The Nutcracker",
+        "url": "https://open.spotify.com/album/3JvxDd6UdGThA8hdmsr5AC"
+      },
+      "artists": [
+        {
+          "name": "Pyotr Ilyich Tchaikovsky",
+          "url": "https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA"
+        },
+        {
+          "name": "Maya Magub",
+          "url": "https://open.spotify.com/artist/1oGX73DWQVzJ5BcNDd9hG2"
+        },
+        {
+          "name": "Matthew Schellhorn",
+          "url": "https://open.spotify.com/artist/7IsuoO5SQiZu9GsGLv1QaP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224000,
+      "name": "The Nutcracker Suite, Op. 71a: IId. Arabian Dance \"Coffee\" (Arr. for Violin and Piano by Maya Magub)",
+      "url": "https://open.spotify.com/track/1kEGbdez1p1vGK9SkMVdxO"
+    },
+    {
+      "album": {
         "name": "Tchaikovsky: The Nutcracker",
         "url": "https://open.spotify.com/album/6g8mVkQHQOEczebvw6egrR"
       },

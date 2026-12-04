@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 
 > 
 
-[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,487 songs - 21 day 13 hr 43 min
+[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,489 songs - 21 day 13 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -8495,5 +8495,7 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 | 8485 | [Scars deeper than love](https://open.spotify.com/track/3OMzc6hZzgtQcbdLDqCgDe) | [Lim Jae Beum](https://open.spotify.com/artist/7cYFopPCh8aSpBHANLgLaV) | [The Flight](https://open.spotify.com/album/0JXDA3RLdMYiMsnXg4bRzq) | 4:29 |
 | 8486 | [Thanks](https://open.spotify.com/track/7GxBtv9yvpWnzG4GkfQtKo) | [Kim Dong Ryul](https://open.spotify.com/artist/3zYyfrb4r6ZHI5Di0rB9bV) | [Thanks](https://open.spotify.com/album/6bdiYDyLOONaoYFGgJ1KFy) | 4:45 |
 | 8487 | [Etude Of Memoirs](https://open.spotify.com/track/70MpbU4MxraaC9n0Z0QdNA) | [Kim Dong Ryul](https://open.spotify.com/artist/3zYyfrb4r6ZHI5Di0rB9bV) | [Thanks](https://open.spotify.com/album/6bdiYDyLOONaoYFGgJ1KFy) | 5:08 |
+| 8488 | [Infinity Repeating \(2013 Demo\) \[feat\. Julian Casablancas+The Voidz\]](https://open.spotify.com/track/6rMuHJjLnEQpBuc0TSkeFv) | [Daft Punk](https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi), [Julian Casablancas](https://open.spotify.com/artist/1rAv1GhTQ2rmG94p9lU3rB), [The Voidz](https://open.spotify.com/artist/4nUBBtLtzqZGpdiynTJbYJ) | [Infinity Repeating \(2013 Demo\) \[feat\. Julian Casablancas+The Voidz\]](https://open.spotify.com/album/3YcIVKVDqiVvPobsotuhgx) | 3:59 |
+| 8489 | [We don't talk together \(Prod\. by SUGA\)](https://open.spotify.com/track/6SG8lh7fWQ2bahP5WBYePn) | [Heize](https://open.spotify.com/artist/5dCvSnVduaFleCnyy98JMo), [GIRIBOY](https://open.spotify.com/artist/2MtHuR0W2idZdF7x4wddqq) | [We don’t talk together](https://open.spotify.com/album/0s8dKFltKr9FiUoG1QNKaN) | 3:19 |
 
-Snapshot ID: `AAAOSFbZ75GwHhUbeepXcdRcY0iMzOyi`
+Snapshot ID: `AAAOStvfHQteu37GG8QBgXeHnowIICft`

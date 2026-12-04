@@ -1,32 +1,28 @@
 {
   "description": "Marous, Massin, Blacka, 247Loosey en meer..",
-  "num_followers": 158098,
+  "num_followers": 158090,
   "original_name": "Fresh Flows",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACmmeUxNSHF/V6WCO54ezoDiDlCW",
+  "snapshot_id": "AAAAAAO2NBh1jexjJuaf1wTeoARpUK+7",
   "tracks": [
     {
       "added_at": "2026-12-03 23:01:32",
       "album": {
-        "name": "Alles Op Mij",
-        "url": "https://open.spotify.com/album/2YwzvLhZPRYNmHX9bKdGvI"
+        "name": "Martin & Gina",
+        "url": "https://open.spotify.com/album/2gL3GGEWv4jH8g3Kti3SR5"
       },
       "artists": [
         {
-          "name": "Marou",
-          "url": "https://open.spotify.com/artist/787K0Q2xGqiAL0jcoo5kb5"
-        },
-        {
-          "name": "Massin",
-          "url": "https://open.spotify.com/artist/7g8HFGXym7WNVPMsuAINQE"
+          "name": "247Loosey",
+          "url": "https://open.spotify.com/artist/6uaH5YMYW84lVDWbBFWk2x"
         }
       ],
-      "duration_ms": 160000,
-      "name": "Alles Op Mij",
-      "url": "https://open.spotify.com/track/4gJWdoFGZjYPCf566MzKRG"
+      "duration_ms": 145714,
+      "name": "Martin & Gina",
+      "url": "https://open.spotify.com/track/35vFoxgHpaHegdcH314bwp"
     },
     {
       "added_at": "2026-12-03 23:01:32",
@@ -47,18 +43,22 @@
     {
       "added_at": "2026-12-03 23:01:32",
       "album": {
-        "name": "Martin & Gina",
-        "url": "https://open.spotify.com/album/2gL3GGEWv4jH8g3Kti3SR5"
+        "name": "Alles Op Mij",
+        "url": "https://open.spotify.com/album/2YwzvLhZPRYNmHX9bKdGvI"
       },
       "artists": [
         {
-          "name": "247Loosey",
-          "url": "https://open.spotify.com/artist/6uaH5YMYW84lVDWbBFWk2x"
+          "name": "Marou",
+          "url": "https://open.spotify.com/artist/787K0Q2xGqiAL0jcoo5kb5"
+        },
+        {
+          "name": "Massin",
+          "url": "https://open.spotify.com/artist/7g8HFGXym7WNVPMsuAINQE"
         }
       ],
-      "duration_ms": 145714,
-      "name": "Martin & Gina",
-      "url": "https://open.spotify.com/track/35vFoxgHpaHegdcH314bwp"
+      "duration_ms": 160000,
+      "name": "Alles Op Mij",
+      "url": "https://open.spotify.com/track/4gJWdoFGZjYPCf566MzKRG"
     },
     {
       "added_at": "2026-12-03 23:01:32",

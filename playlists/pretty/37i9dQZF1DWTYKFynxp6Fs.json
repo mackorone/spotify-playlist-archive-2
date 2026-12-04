@@ -1,12 +1,12 @@
 {
   "description": "Every song that's Trending NOW from Malayalam! \nCover: ARJN, KDS, FIFTY4, Shreya Ghoshal",
-  "num_followers": 755326,
+  "num_followers": 755431,
   "original_name": "Trending Now Malayalam",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAN+mHSyxWtSDjAy9GHK2/XOQR4dk",
+  "snapshot_id": "AAAAAEgj79Pjq34PLPvhcEKKpUhkzT4A",
   "tracks": [
     {
       "added_at": "2026-11-26 07:58:05",
@@ -123,6 +123,34 @@
       "duration_ms": 180148,
       "name": "Ada Bommale",
       "url": "https://open.spotify.com/track/4vq7KUT7qvqw9owOCtEyKx"
+    },
+    {
+      "added_at": "2026-12-04 05:38:05",
+      "album": {
+        "name": "Kollipraakk (From \"Mayan - Chapter 1\")",
+        "url": "https://open.spotify.com/album/7ETate2yc4KjEVCTbez1QY"
+      },
+      "artists": [
+        {
+          "name": "Mujeeb Majeed",
+          "url": "https://open.spotify.com/artist/6Y4L2ghGK0aJVE8Ac1C3IC"
+        },
+        {
+          "name": "Johns Roy",
+          "url": "https://open.spotify.com/artist/3OLdlvEUhvBSM9iiJ8bXIA"
+        },
+        {
+          "name": "Echoes Choir Ensemble",
+          "url": "https://open.spotify.com/artist/1XONtq8rZBs7bSRyLrqBcg"
+        },
+        {
+          "name": "Rajeev Govindan",
+          "url": "https://open.spotify.com/artist/0MobQPgxL9Il45RvjMNxAp"
+        }
+      ],
+      "duration_ms": 178000,
+      "name": "Kollipraakk - From \"Mayan - Chapter 1\"",
+      "url": "https://open.spotify.com/track/2B8UjRiASqrE1E5liVO8CP"
     },
     {
       "added_at": "2026-11-26 07:58:05",
@@ -323,34 +351,6 @@
       "duration_ms": 176826,
       "name": "Flesh & Blood - From \"I'M Game - Malayalam\"",
       "url": "https://open.spotify.com/track/32iCvhPtSAkg3UQQFNrF57"
-    },
-    {
-      "added_at": "2026-11-26 07:58:05",
-      "album": {
-        "name": "Anna (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/1WD1N0OMijDGXpZumUHop5"
-      },
-      "artists": [
-        {
-          "name": "Ouseppachan",
-          "url": "https://open.spotify.com/artist/5wq0asvXF4jyJs8ydPPFzR"
-        },
-        {
-          "name": "K. J. Yesudas",
-          "url": "https://open.spotify.com/artist/2wPsNCwhEGb0KvChZ5DD52"
-        },
-        {
-          "name": "K. S. Chithra",
-          "url": "https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH"
-        },
-        {
-          "name": "Shibu Chakravarthy",
-          "url": "https://open.spotify.com/artist/28sVxtkpwy30qZUfoAYehu"
-        }
-      ],
-      "duration_ms": 265573,
-      "name": "Yavanakathayil",
-      "url": "https://open.spotify.com/track/2ra5zHrfFliQ649DPGN2V1"
     },
     {
       "added_at": "2026-11-26 07:58:05",

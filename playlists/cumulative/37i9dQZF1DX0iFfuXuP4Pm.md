@@ -2,9 +2,9 @@
 
 ### [Tatak Pinoy](https://open.spotify.com/playlist/37i9dQZF1DX0iFfuXuP4Pm)
 
-> Mga nangunguna sa mundo ng OPM\. Cover: GEHLEE
+> Mga nangunguna sa mundo ng OPM\. Cover: Dionela, John Roa
 
-654 songs - 1 day 16 hr 49 min
+657 songs - 1 day 17 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [Alabang](https://open.spotify.com/track/3TCKsNjab1MhAJvCAmNEEd) | [RAPROJECT SIX](https://open.spotify.com/artist/02QBz6b5fpeADDbuTE1C59) | [Alabang](https://open.spotify.com/album/5vpv5UyG63jmMWoxOUZ5KH) | 4:35 | 2026-09-04 |  |
 | [Alam Mo Ba Girl](https://open.spotify.com/track/57Z7lSnhwx82laEb6rdZPB) | [Hev Abi](https://open.spotify.com/artist/4zpGxqF6oI1h3f6Md2v42T) | [Kung Alam Mo Lang](https://open.spotify.com/album/36OmXvGRKAY2zICbVtItoa) | 3:43 | 2024-01-24 | 2024-04-04 |
 | [Alanganin](https://open.spotify.com/track/10PRIQDXTzY4uK8X5UD348) | [Le John](https://open.spotify.com/artist/2SKZZzdGrOcdb8q3IguugV) | [Alanganin](https://open.spotify.com/album/2FnFVTIOU8qDIMxyEvaWyp) | 3:57 | 2026-02-18 | 2026-06-11 |
+| [Alice](https://open.spotify.com/track/4VnWT9DFcirLS1w90neMmM) | [GDEE](https://open.spotify.com/artist/2VHxdmlEtPaC9BIWOSTeon) | [Alice](https://open.spotify.com/album/5ILL97a3SShg3yVwkYN3Wt) | 3:19 | 2026-12-04 |  |
 | [Alipin](https://open.spotify.com/track/4m9p3fGGkutMcvjgVTu1QN) | [Khel Pangilinan](https://open.spotify.com/artist/30DIeQNV9s1HEXyuCpGF4l) | [BANDROOM SESSIONS EPISODE 1](https://open.spotify.com/album/5yGhuPl0wpNaZQDOaFGda2) | 3:54 | 2025-08-20 | 2025-10-07 |
 | [All These Ladies](https://open.spotify.com/track/4IziPWd0KztwFIRzPw1Ahy) | [BGYO](https://open.spotify.com/artist/10bk3EHVC30yi6F10nmvL8) | [All These Ladies](https://open.spotify.com/album/0ZJrY2IPQAJdqPDaTPsEpQ) | 3:47 | 2025-08-13 | 2025-10-16 |
 | [alon](https://open.spotify.com/track/1we7ejeeUYN2E3bau8DMkj) | [Kevin Montillano](https://open.spotify.com/artist/7Ef2aO3yFTcUnkv3Se81Ju) | [alon](https://open.spotify.com/album/1lp9u4tz7NfolKsKR2HvOU) | 3:31 | 2026-04-29 | 2026-06-19 |
@@ -69,7 +70,7 @@
 | [Bahagya](https://open.spotify.com/track/526rzqbY2yTDMcnkF60iwC) | [Mariah Deborah](https://open.spotify.com/artist/37Wy0h3oMjblxPn4bLXqyv) | [Bahagya](https://open.spotify.com/album/4xHpN7YcAzmbmHZnUJlERm) | 4:05 | 2026-10-09 |  |
 | [Bahala Na Sila](https://open.spotify.com/track/3Yj7S8OdTdmTk4SYFxRbKC) | [Trisha Macapagal](https://open.spotify.com/artist/6oF9fOWX7L88hNPKqWzB0O) | [Bahala Na Sila](https://open.spotify.com/album/5mZeVTKDwnXcNj0TZBHPGx) | 4:08 | 2025-11-27 | 2026-01-22 |
 | [baka bukas](https://open.spotify.com/track/7nmndzEZg0Gq8VfrO3W32X) | [Angela Ken](https://open.spotify.com/artist/7yaaxrkMOWJZXpIYHkppDH) | [baka bukas](https://open.spotify.com/album/2JjcFcQ6qosK8MIRpceFgn) | 3:27 | 2026-03-18 | 2026-06-26 |
-| [Baka Tayo](https://open.spotify.com/track/2zbkKNEGHrrPTNwMJhlbqK) | [Earl Agustin](https://open.spotify.com/artist/48veLPCIJh5NVQxhyNRKCm) | [Baka Tayo](https://open.spotify.com/album/5yAqHOhAyHqulzlnBMoCwj) | 3:57 | 2026-06-10 |  |
+| [Baka Tayo](https://open.spotify.com/track/2zbkKNEGHrrPTNwMJhlbqK) | [Earl Agustin](https://open.spotify.com/artist/48veLPCIJh5NVQxhyNRKCm) | [Baka Tayo](https://open.spotify.com/album/5yAqHOhAyHqulzlnBMoCwj) | 3:57 | 2026-06-10 | 2026-12-04 |
 | [Bampira](https://open.spotify.com/track/3Ah10IzaPO4Sz4afpKqXe5) | [fitterkarma](https://open.spotify.com/artist/3tWAXoP37qDPvpAOnj7Zmr) | [kung tayo’y nasa isang horror na pelikula, tiyak ako ang una mong papatayin](https://open.spotify.com/album/6Z2NovhasdQJTeR7DjzoHu) | 4:43 | 2026-09-18 | 2026-11-06 |
 | [Bandaid \(feat\. Johnoy Danao\)](https://open.spotify.com/track/7zZ4ZjBpdeVqBY12DDb5RO) | [Moira Dela Torre](https://open.spotify.com/artist/0rZRTXEmmPmx6gt92tBqIc), [Johnoy Danao](https://open.spotify.com/artist/2zFBNsALb4M2FhKl98wcvd) | [Bandaid \(feat\. Johnoy Danao\)](https://open.spotify.com/album/3LYZsMhLEpjUaAA1wFceUS) | 4:03 | 2025-08-20 | 2025-10-07 |
 | [Basta't Kasama Ka](https://open.spotify.com/track/3IHFveMyXASMzZeyyfcM9U) | [NOBITA](https://open.spotify.com/artist/5GVk1KCKa1tdHRev4bMw7V) | [Basta't Kasama Ka](https://open.spotify.com/album/3AdVxlvpAhoJI9uoXfsqEF) | 4:44 | 2026-06-26 | 2026-09-05 |
@@ -110,7 +111,7 @@
 | [Crazy](https://open.spotify.com/track/42dPVlqbsRmQCtGzm2N606) | [Stell](https://open.spotify.com/artist/4bpUKZGsImgabgDABbThr0) | [Crazy](https://open.spotify.com/album/6fWc51QIkVlqhVjMRQn4rb) | 3:13 | 2026-08-28 | 2026-10-17 |
 | [D.T.M.G \(Don’t Touch My Girl\)](https://open.spotify.com/track/3ggDjMxsy3m3GLDDjrcM3I) | [Fern.](https://open.spotify.com/artist/7KoTRIhjkIQy2L8RjWDpfF), [Because](https://open.spotify.com/artist/0n4a5imdLBN24fIrBWoqrv), [Al James](https://open.spotify.com/artist/2G7VQ1kVhVfNagytlousgm), [dot.jaime](https://open.spotify.com/artist/0ULME3YyOHybyb8oQCo7Kc), [O SIDE MAFIA](https://open.spotify.com/artist/4O19i2jHEjPyz17BeiwbDp) | [D.T.M.G \(Don’t Touch My Girl\)](https://open.spotify.com/album/6062kTEHbdxuq6NdFg6jXW) | 3:37 | 2026-03-18 | 2026-05-14 |
 | [D14U](https://open.spotify.com/track/2xz3eYcAkoZDWhcNKQLZ94) | [HELLMERRY](https://open.spotify.com/artist/4NsbfTEC3nOcc0vOpZ1rRc), [KV](https://open.spotify.com/artist/4ZPvMY3YPMZbVZn5WIjzvB) | [D14U](https://open.spotify.com/album/1WmtSzhHXMdIbHxpSGe7nL) | 3:15 | 2025-10-08 | 2025-10-29 |
-| [Daanan](https://open.spotify.com/track/6hPssOAhr7D9MGOoi7XJ8a) | [Jolianne](https://open.spotify.com/artist/0GuaoBVOFuVXuhbrmSD1je) | [Daanan](https://open.spotify.com/album/6CrWwo9KuGuAjhaGKnyEnJ) | 3:38 | 2026-08-21 |  |
+| [Daanan](https://open.spotify.com/track/6hPssOAhr7D9MGOoi7XJ8a) | [Jolianne](https://open.spotify.com/artist/0GuaoBVOFuVXuhbrmSD1je) | [Daanan](https://open.spotify.com/album/6CrWwo9KuGuAjhaGKnyEnJ) | 3:38 | 2026-08-21 | 2026-12-04 |
 | [Dahan](https://open.spotify.com/track/4l6wJay9VIyQYaMOWecj6N) | [Over October](https://open.spotify.com/artist/1hMAGfvamVXuSWBFQRFMeq) | [Dahan](https://open.spotify.com/album/7CW5E4wuSXw01vBKkSZ9Gh) | 3:10 | 2025-10-01 | 2026-02-19 |
 | [dahon](https://open.spotify.com/track/6DElmrdn8ZlCuTfI3lFQ6l) | [justin](https://open.spotify.com/artist/20XuMlpFudMP9rDHMTkyar) | [dahon](https://open.spotify.com/album/6eS6ugqniJe0jYXz3bcHTL) | 4:21 | 2026-06-26 | 2026-08-28 |
 | [Dalangin](https://open.spotify.com/track/2cIxxsxXNvOXNFVvDJpF3x) | [Earl Agustin](https://open.spotify.com/artist/48veLPCIJh5NVQxhyNRKCm) | [Dalangin](https://open.spotify.com/album/5HEC19abEhLQQ7IuNuKixV) | 4:12 | 2025-04-16 | 2025-10-07 |
@@ -130,6 +131,7 @@
 | [Diba Wala](https://open.spotify.com/track/0TcSVGN8ROdyBe4fxvMYfT) | [Crakky](https://open.spotify.com/artist/3t80c7XZFuKcSUVyvpI6d3), [ALLMO$T](https://open.spotify.com/artist/0WleeEe3UurwlNbDGhb5Yz) | [Diba Wala](https://open.spotify.com/album/62hqwbFoxB9TTpnVnmvXTw) | 2:41 | 2024-07-17 | 2024-08-08 |
 | [Dilaw](https://open.spotify.com/track/2ADSh3Mp744n2586tpUtIW) | [Maki](https://open.spotify.com/artist/6AvnL2gWjNYs1hRVJx4huK) | [Dilaw](https://open.spotify.com/album/1gbgbQj9mCxtp3IPybhMzp) | 3:12 | 2024-05-29 | 2024-11-28 |
 | [Distansya](https://open.spotify.com/track/5ckv9XlKXJN6JccRJFjfyv) | [Rob Deniel](https://open.spotify.com/artist/7dFzqx2qyelGPiBKmdSEOT), [Janine](https://open.spotify.com/artist/09Xydf4dlkr29dH99DmsvQ) | [Distansya](https://open.spotify.com/album/56sM1iZVmSWGnorKZzCzgz) | 4:39 | 2024-06-12 | 2024-11-07 |
+| [Dito Ang Tingin](https://open.spotify.com/track/2KebdacoSV1MaE8QvkiL9o) | [Grizzy Bub](https://open.spotify.com/artist/3njMQgBGgW0pl1QEOnnuvw) | [Dito Ang Tingin](https://open.spotify.com/album/5EeCXk17cEknDJKrvIXSg3) | 3:38 | 2026-12-04 |  |
 | [Dito Ka Lang](https://open.spotify.com/track/43wDE87JHrWJ3KZKGk61tH) | [NOBITA](https://open.spotify.com/artist/5GVk1KCKa1tdHRev4bMw7V) | [Dito Ka Lang](https://open.spotify.com/album/1LDzCTNFhzfn9TjghCuQV3) | 3:29 | 2025-12-03 | 2026-03-12 |
 | [Dito Ka Lang](https://open.spotify.com/track/5zjIStKOUrY4wlMdh1O1l0) | [Oh Stella!](https://open.spotify.com/artist/6dY6VNiVi63oVv7oPvk9w5) | [Dito Ka Lang](https://open.spotify.com/album/31jw2Wwl2dDvXbLPr2jMtw) | 3:14 | 2025-12-24 | 2026-01-30 |
 | [dito muna tayo](https://open.spotify.com/track/3s276KIhP12iPWoQRWXvxX) | [syd hartha](https://open.spotify.com/artist/3BQ7MYNeB0wMPtHYPWvu1C), [TONEEJAY](https://open.spotify.com/artist/2KdFoq4IBXMzfia4ZCLDIs) | [dito muna tayo](https://open.spotify.com/album/7FxiLNDHJDAZ7ZQmtOoba3) | 3:55 | 2026-05-20 | 2026-08-15 |
@@ -222,7 +224,7 @@
 | [I Need You](https://open.spotify.com/track/5zJzTzLFoU78NHB83ixiXL) | [Sam Mangubat](https://open.spotify.com/artist/73dgrlUNeTLiZFL1BpNVlw) | [I Need You](https://open.spotify.com/album/3czIPEVrxzNqOsFcQYNAOf) | 3:09 | 2024-01-24 | 2024-02-22 |
 | [I'll Be Somebody You Want](https://open.spotify.com/track/7xCg44FlaaWMkyfAWhoSL1) | [Jolianne](https://open.spotify.com/artist/0GuaoBVOFuVXuhbrmSD1je) | [I'll Be Somebody You Want](https://open.spotify.com/album/5J0PdxyEV1WClHdHpm2PEV) | 3:14 | 2024-07-03 | 2024-08-01 |
 | [IISA \(feat\. Jrldm\)](https://open.spotify.com/track/1o4qTccTZLT2NVPhRfBVQ8) | [jikamarie](https://open.spotify.com/artist/2M1iyuNJojQoNdyfIMr54j), [Jrldm](https://open.spotify.com/artist/10JE9C1e9BzcilPHOV57wB) | [IISA \(feat\. Jrldm\)](https://open.spotify.com/album/5sjbPKdR120Gq5OZpvi6HS) | 3:11 | 2024-04-24 | 2024-08-01 |
-| [ikaw](https://open.spotify.com/track/58b443Cif2xysQK1WoH2RE) | [3AM](https://open.spotify.com/artist/1h5eRSFTxtcqvv04uKU2kz) | [ikaw](https://open.spotify.com/album/7i9liawBNYlGcRh1B1Ywsd) | 2:28 | 2026-10-02 |  |
+| [ikaw](https://open.spotify.com/track/58b443Cif2xysQK1WoH2RE) | [3AM](https://open.spotify.com/artist/1h5eRSFTxtcqvv04uKU2kz) | [ikaw](https://open.spotify.com/album/7i9liawBNYlGcRh1B1Ywsd) | 2:28 | 2026-10-02 | 2026-12-04 |
 | [IKAW NA PALA](https://open.spotify.com/track/1EsVDGzgMtuCea8TJOYIbu) | [The Juans](https://open.spotify.com/artist/1YlibpAvhJBbMZMBwN1KGv) | [IKAW NA PALA](https://open.spotify.com/album/1Vn3jjy3XFso8HQyfJpCgb) | 3:17 | 2026-10-23 |  |
 | [Ikaw na yan eh](https://open.spotify.com/track/5R7JUpJZBY4rfSZgqbt6ex) | [Liel](https://open.spotify.com/artist/1jrYfEdTDqMZBPQpXzEBlG) | [Ikaw na yan eh](https://open.spotify.com/album/6Aubp9CmoVXbxTXzs90NxH) | 3:28 | 2025-10-15 | 2025-11-27 |
 | [Ikaw Naman Nauna](https://open.spotify.com/track/1fvcVOLdC8iduBMhqOxjQe) | [ambo dolores](https://open.spotify.com/artist/6dUNqeoYwqEtpuCTSwrNbO) | [Ikaw Naman Nauna](https://open.spotify.com/album/2sCz57T5nXgTD5h2yMB15H) | 3:15 | 2025-12-24 | 2026-01-30 |
@@ -653,6 +655,7 @@
 | [What If Tayo?](https://open.spotify.com/track/3fok7DSUF71op9uyyJU8a0) | [Mika Salamanca](https://open.spotify.com/artist/6UIpuyoQ2fpg3b1Go8RyUH), [Brent Manalo](https://open.spotify.com/artist/4oRDsHd797Vkpgb5MNjoGc) | [What If Tayo?](https://open.spotify.com/album/7eB4AN4gx9tpoyI9rzf56o) | 3:36 | 2025-09-17 | 2025-11-06 |
 | [With You](https://open.spotify.com/track/5nyFhl7uOBzQ7cY2AMCwzt) | [Lola Amour](https://open.spotify.com/artist/29zSTMejPhY0m7kwNQ9SPI) | [Love On Loop](https://open.spotify.com/album/6D1CV5N3rAlFTVqR5WEVlN) | 3:33 | 2025-08-20 | 2025-09-25 |
 | [Yakal](https://open.spotify.com/track/4JzqhgznaKNn1NK0qbE9Mp) | [SUD](https://open.spotify.com/artist/0jKQrxK2zHqxyOAyIMrUQt) | [Yakal](https://open.spotify.com/album/6BkJQ8DocYPbJDSWZscCwv) | 3:33 | 2024-08-07 | 2024-09-05 |
+| [Yakap 2018](https://open.spotify.com/track/78tNDVuqPJAr2e3uNaNCqJ) | [Panty Droppaz League](https://open.spotify.com/artist/0EESVFKGC94mi53r6Y4IQD) | [For Keeps](https://open.spotify.com/album/0tNgCNPYCC4mOmngCrCOK4) | 5:10 | 2026-12-04 |  |
 | [YIEE](https://open.spotify.com/track/3Jt1u39DvQbrXJ1FfARklr) | [Dilaw](https://open.spotify.com/artist/6Dp4LInLyMVA2qhRqQ6AGL) | [YIEE](https://open.spotify.com/album/4SrvxGNf0rOViuxIdpfmBa) | 3:53 | 2024-10-02 | 2025-02-28 |
 | [YK](https://open.spotify.com/track/3kdDccXEVz0snh6mcL4eFj) | [Cean Jr.](https://open.spotify.com/artist/4LT250S0fAe4cYqPbRk56m) | [YK](https://open.spotify.com/album/0vJ2H4ZG19Enzadvy7xHIS) | 2:50 | 2024-01-24 | 2024-02-08 |
 | [Yoko Na](https://open.spotify.com/track/6SIaYQUPOJpO8XFWeTl5dC) | [JOSH CULLEN](https://open.spotify.com/artist/3xn2W0ziGURPYJj372a6jQ), [Al James](https://open.spotify.com/artist/2G7VQ1kVhVfNagytlousgm) | [Yoko Na](https://open.spotify.com/album/3Gj12JsaJaFtbfBOroD8gN) | 3:32 | 2024-04-03 | 2024-06-06 |

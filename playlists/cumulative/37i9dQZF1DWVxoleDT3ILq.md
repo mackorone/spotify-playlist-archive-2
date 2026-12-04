@@ -4,7 +4,7 @@
 
 > Humboldt en portada.
 
-628 songs - 1 day 13 hr 44 min
+631 songs - 1 day 13 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -66,7 +66,7 @@
 | [BB](https://open.spotify.com/track/7EK0zxNhtgm9RXt5kGFJ5a) | [ZEBRA 93](https://open.spotify.com/artist/3cr7KiInVBOX6gCKYQvIoC) | [Paisajes](https://open.spotify.com/album/7iK07OpJA0CQZu8sLfJrwf) | 3:09 | 2024-03-08 | 2024-05-15 |
 | [Besar](https://open.spotify.com/track/6h4TezY1CEQGGJPYyT7RzV) | [Fármacos](https://open.spotify.com/artist/1FJENlxciHSXzfHlYMgB2M) | [Besar](https://open.spotify.com/album/4yi3wXhft1ZSKwjtcPBBn2) | 3:25 | 2024-04-05 | 2026-07-25 |
 | [Besitos Ricos](https://open.spotify.com/track/2xszQFLHyFgVKDFobxCjRG) | [Broken Pupil](https://open.spotify.com/artist/5JAaAOkiGzGNIKi53DlGKE), [Ignacia Pez](https://open.spotify.com/artist/7xpqrJntvkNTlOwayCHgho), [Gato Seco](https://open.spotify.com/artist/2NLUJSt3guR3neAYbIkoeN), [Walki](https://open.spotify.com/artist/0Z62JhOUGFNa5cFs1Fr4O0) | [Besitos Ricos](https://open.spotify.com/album/6yWANGpHTE5T3w6aOnoTBw) | 2:47 | 2022-08-12 | 2023-01-28 |
-| [beso de miel](https://open.spotify.com/track/5lS7OWxBIbaEo7gkgzFbwK) | [PUERTO DOMINGO](https://open.spotify.com/artist/4ghptDak0jWQSCNSUDrzCk) | [beso de miel](https://open.spotify.com/album/343ExYBb7y7jN7Akn7IVsj) | 2:53 | 2026-07-31 |  |
+| [beso de miel](https://open.spotify.com/track/5lS7OWxBIbaEo7gkgzFbwK) | [PUERTO DOMINGO](https://open.spotify.com/artist/4ghptDak0jWQSCNSUDrzCk) | [beso de miel](https://open.spotify.com/album/343ExYBb7y7jN7Akn7IVsj) | 2:53 | 2026-07-31 | 2026-12-04 |
 | [Bien Mal](https://open.spotify.com/track/5QZryHp1EN0lCEZWqY0c0V) | [FrioLento](https://open.spotify.com/artist/7tNvegbTVfxN3p9q39ixcn) | [Bien Mal](https://open.spotify.com/album/0QvML2YRQIjwvDWDHSfNIB) | 3:00 | 2023-04-28 | 2024-06-08 |
 | [Bien Tu Mal](https://open.spotify.com/track/7DlKhwNQSHCguTGPfGF2m6) | [Dënver](https://open.spotify.com/artist/0KPHupxNcc9XMQ0SSn3LKo) | [Bien Tu Mal](https://open.spotify.com/album/3U3gR4mLrRJuO4E48qanFA) | 3:35 | 2025-07-18 | 2026-07-25 |
 | [Brillas en la Pista](https://open.spotify.com/track/07VHlK0Hmov13F7b6cEKMt) | [Mecánico](https://open.spotify.com/artist/2oUsBhAi9Mac4BjHxt55ct), [1915](https://open.spotify.com/artist/4jwnlVc9Lj5vMkL32978d1) | [Dos Cordilleras](https://open.spotify.com/album/5sqTnSZ1d0SOyoWbR1YjKA) | 2:44 | 2023-12-01 | 2024-06-08 |
@@ -271,6 +271,7 @@
 | [Inventar](https://open.spotify.com/track/77puljFXglT7MBdWQbNIZQ) | [José Vicentes](https://open.spotify.com/artist/1IjFBSOVrbTedyO0yIJg39) | [Inventar](https://open.spotify.com/album/1plfdtztYYMJbP8doxVywr) | 3:42 | 2023-03-24 | 2023-08-26 |
 | [Invierno](https://open.spotify.com/track/53Pcbz7MYvm4JX0cKXeMzn) | [Rubio](https://open.spotify.com/artist/79YjWaAoD88XGLETIsnnQV) | [Invierno](https://open.spotify.com/album/1owF920lLxiiTuV7sdGrLk) | 4:15 | 2022-04-15 | 2022-12-10 |
 | [invierno fue](https://open.spotify.com/track/0x3LMFHKEzNkw5DNRGaKqS) | [Maria y los Templos](https://open.spotify.com/artist/0AuV5O3Wvfqzxnd1uhzudb) | [invierno fue](https://open.spotify.com/album/6xy7pIe7wVYzHMLhElIHdE) | 4:44 | 2026-07-24 |  |
+| [Irreversible](https://open.spotify.com/track/6bx77XAVWaw4enVBfezWXD) | [FrioLento](https://open.spotify.com/artist/7tNvegbTVfxN3p9q39ixcn) | [Irreversible](https://open.spotify.com/album/2IYPGW3mZPFSp3emHWrSDP) | 3:24 | 2026-12-04 |  |
 | [Juliana](https://open.spotify.com/track/4ofA2Txy2wWZdHwc4O8gO5) | [Hausi Kuta](https://open.spotify.com/artist/5iVb4hi1IDpP6NKIKdEwpF), [Natisú](https://open.spotify.com/artist/7BzSI3dTllADHzoJ2crQov) | [Juliana](https://open.spotify.com/album/2DwYhEkb9K1hixzLbQ1T40) | 4:39 | 2022-04-15 | 2022-07-29 |
 | [Junio](https://open.spotify.com/track/45pOC2Od71kyeZpWu9Do5o) | [Antonia Navarro](https://open.spotify.com/artist/1xmUtLnSPwuJOVGB5kZwSt) | [Insana y Salva](https://open.spotify.com/album/5TR2BOJGqJATv53IlerpdY) | 4:16 | 2023-07-14 | 2023-09-15 |
 | [Juntos](https://open.spotify.com/track/2arqRzisztcxm4EhjESG3D) | [L!mbus](https://open.spotify.com/artist/4DOAYcnLuG4D09awGDzAGS), [Entrópica](https://open.spotify.com/artist/2IunebW5WpbBHwXU5BBv08) | [Juntos](https://open.spotify.com/album/6PIXHkkkEtSNtPfkELn6SM) | 4:04 | 2024-04-26 | 2025-01-18 |
@@ -398,6 +399,7 @@
 | [Oler A Ti](https://open.spotify.com/track/77aF6rwctQaadtAXQOrpjr) | [Fármacos](https://open.spotify.com/artist/1FJENlxciHSXzfHlYMgB2M) | [Oler A Ti](https://open.spotify.com/album/0dgD8Uj4j7dPMFoRFX6cZ5) | 3:45 | 2023-09-08 | 2026-07-25 |
 | [Once](https://open.spotify.com/track/1y526sUKDGQNlxTHaNS1Qn) | [Fármacos](https://open.spotify.com/artist/1FJENlxciHSXzfHlYMgB2M) | [Once](https://open.spotify.com/album/3gEo1R7IlW4A6q5S7UKzM8) | 4:58 | 2024-05-17 | 2026-07-25 |
 | [otr\(a v\)ez](https://open.spotify.com/track/5uvy0VMwIV3tYAw14LxDIs) | [LARÓ](https://open.spotify.com/artist/30BfEIsC9RFTPJDIVy43ri) | [\(re\)definiciones](https://open.spotify.com/album/6Sy57CxEueZpSgLi69ea3b) | 2:46 | 2024-05-17 | 2025-08-02 |
+| [Otro puerto](https://open.spotify.com/track/3FmcorHs4e9CcdnKeG9NM6) | [él se quemará](https://open.spotify.com/artist/17wNGBGhudpQyclQ0DZzN6) | [Mis brazos insisten en abrazar al mundo](https://open.spotify.com/album/1jgc4q4jXSWDSFupWMngxy) | 3:53 | 2026-12-04 |  |
 | [Pajarito](https://open.spotify.com/track/5fXT9T9jLZgQkLKs0qwwhT) | [Amapola](https://open.spotify.com/artist/6KbbMdTNtlT7RRM81IvLr5) | [Pajarito](https://open.spotify.com/album/24g6fF66JD00LheckA50yw) | 3:29 | 2022-09-23 | 2023-01-28 |
 | [Palpitar](https://open.spotify.com/track/6s5dZcWKi81oGSRgxii14a) | [Reina Luisa](https://open.spotify.com/artist/2IVtNowtuHyVIqx0mwPuR3), [Yorka](https://open.spotify.com/artist/71bG6LIwKMYALxV8WuIezn) | [Palpitar](https://open.spotify.com/album/5B6QXKGSHcLCvz870d0xCp) | 3:19 | 2024-04-26 | 2026-07-25 |
 | [Pangal](https://open.spotify.com/track/3E739758DB9IJ1dBoRDX2Z) | [Arranquemos del Invierno](https://open.spotify.com/artist/6TohVx7C5O24NqelCsIdfs) | [Pangal](https://open.spotify.com/album/7Jvhy8k5mSE9hiMXCp89Lp) | 2:54 | 2024-05-17 | 2025-02-22 |
@@ -532,6 +534,7 @@
 | [Sulamita](https://open.spotify.com/track/6GeDdnTBZmZzu9luTKndJs) | [Niños Del Cerro](https://open.spotify.com/artist/1RpIuXeUsxfYBdQIg19QSy) | [Suave Pendiente](https://open.spotify.com/album/33H62Vxr3nX4jQCvbfHP54) | 4:26 | 2022-10-14 | 2024-04-19 |
 | [Supernova](https://open.spotify.com/track/54iljSq1Sdn7ujYKiN4sal) | [André Ubilla](https://open.spotify.com/artist/0rkTDLyLbTS8kdXdV9ivdN) | [Supernova](https://open.spotify.com/album/6ujuBLcCHGjvpD6CxEqmy4) | 3:54 | 2022-07-01 | 2022-08-20 |
 | [Sur](https://open.spotify.com/track/5BwlT1edT7xfggKjqPtGSx) | [Paz Court](https://open.spotify.com/artist/4iYtGmJwcET4ym55GMp4Zm) | [Sur](https://open.spotify.com/album/4ArRtHvrgk61qRlE3YdSX5) | 3:40 | 2023-05-26 | 2023-09-30 |
+| [sé lo k hiciste](https://open.spotify.com/track/6fm8PWsBCk3V5X3Z4Uc8K3) | [manuela](https://open.spotify.com/artist/6pjKz71NV8LcoiToIfngFO) | [sé lo k hiciste](https://open.spotify.com/album/0D6x1ZKwzjnffo3Y7ozDXq) | 2:00 | 2026-12-04 |  |
 | [Sólo Vine a Bailar](https://open.spotify.com/track/6FA2rRogpLIOZ0ffho4uPL) | [Mariana Montenegro](https://open.spotify.com/artist/5ukVsGwdu2xaIWF4ytxBtm) | [La Mar](https://open.spotify.com/album/6fLfcUkSJF8aWGQ3p8rfKZ) | 4:09 | 2022-04-15 | 2022-07-28 |
 | [TAMAGOTCHI](https://open.spotify.com/track/61aTMnVnI5nFbxkTiQGL1p) | [Heartgaze](https://open.spotify.com/artist/6r5C5m57jRSpf2xE16ofxH), [Martín Berríos](https://open.spotify.com/artist/3EQz0AUS2CMV6lOu3Zplm2) | [TAMAGOTCHI](https://open.spotify.com/album/4gFpQGuz0jukWbZo8O2BTn) | 3:19 | 2023-03-24 | 2024-07-19 |
 | [Tan Bien](https://open.spotify.com/track/6rRgQaZo1v4gBRB2wo9Btl) | [Catalina Navarro](https://open.spotify.com/artist/6xch6zph3Lgfj4EeEMwjeu) | [Universando](https://open.spotify.com/album/3StI1ax0T9EllHaRek7pzI) | 3:25 | 2022-04-15 | 2022-07-28 |

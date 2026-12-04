@@ -4,7 +4,7 @@
 
 > Lançamentos 100% rock brasileiro\. Foto: IORIGUN
 
-715 songs - 1 day 15 hr 54 min
+717 songs - 1 day 15 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -50,6 +50,7 @@
 | [Alívio Imediato](https://open.spotify.com/track/1GF4riVRxRKiurhO1S7NvF) | [CPM 22](https://open.spotify.com/artist/2Jw4Lrfjnyv2QsDoBgnrAP) | [Enfrente](https://open.spotify.com/album/67rjiIJmUuG6WbCIBvEqQG) | 3:14 | 2024-04-19 | 2024-08-10 |
 | [Amor Crazy](https://open.spotify.com/track/1IrycH2mqyBvpLKBRYpaBw) | [Maria do Relento](https://open.spotify.com/artist/2ZJAUr36IZp6pSiegYWRJP) | [Amor Crazy](https://open.spotify.com/album/6y6xzCuGIaUglvlKWeuVw7) | 3:01 | 2022-01-14 | 2022-07-02 |
 | [Amor de Aplicativo \- Ao Vivo na Serra Gaúcha](https://open.spotify.com/track/7FY9bRfnggfO6zmNrhLwt6) | [Vera Loca](https://open.spotify.com/artist/463Hk05MjkBYUyuB00luqt), [Carlinhos Carneiro](https://open.spotify.com/artist/1GdLxGsCiuIbhLh7JwIq7l) | [Amor de Aplicativo \- Ao Vivo na Serra Gaúcha](https://open.spotify.com/album/4MxUt1eAB8nRmglSyi0RIN) | 3:44 | 2026-07-24 |  |
+| [Amor e Ódio](https://open.spotify.com/track/4aeGNsF5k9oYXI4e04XmYQ) | [El Efecto](https://open.spotify.com/artist/10lJO3KzBtZNUDhasj1BKx), [Lu Barata](https://open.spotify.com/artist/0QncajTiLXE9YpqY6SqWA6) | [Amor e Ódio](https://open.spotify.com/album/7DlBkLhKR6kgJ8sWTJcIA8) | 2:12 | 2026-12-04 |  |
 | [Amor Incondicional \- Charlie Mix](https://open.spotify.com/track/6Zydg3hj9nNtaHTkXviV4F) | [Edgard Scandurra](https://open.spotify.com/artist/3vtWRZWIVKm71NMsOudVaF), [Benzina aka Scandurra](https://open.spotify.com/artist/3Graw2y2nCA7hFdwMdoSLc), [Charlie Crooijmans](https://open.spotify.com/artist/1pU0rInm1Tgn4QLyqR6RTv) | [Amor Incondicional](https://open.spotify.com/album/3uv17SLDy9qkRV7uS5RxSG) | 4:22 | 2025-05-09 | 2025-10-04 |
 | [Andando de SK8](https://open.spotify.com/track/2J8hc2jstcvn7yH3fbvOEb) | [Tchello](https://open.spotify.com/artist/7m7zHLfw3T0SAZxYVRrE5h) | [Andando de SK8](https://open.spotify.com/album/5xHLWqJjt6svcBPyvvXfl1) | 2:40 | 2022-04-08 | 2022-09-03 |
 | [Anedonia](https://open.spotify.com/track/7I0L7nWg533yzThpuNnMkd) | [Hellbenders](https://open.spotify.com/artist/0V8ho5TS0MIhzlchtBuv7N) | [Anedonia](https://open.spotify.com/album/7y1buR3p6Hr9aK2NszCNN9) | 2:24 | 2026-05-15 | 2026-06-12 |
@@ -224,7 +225,7 @@
 | [Estaremos Lá](https://open.spotify.com/track/7dconKFCaOUIKJhiQ5dsqL) | [Dead Fish](https://open.spotify.com/artist/7Lvg39k5XgXevGR767ikYI) | [Estaremos Lá](https://open.spotify.com/album/701LjWJkxof72pjCJh0q2C) | 2:41 | 2023-12-08 | 2025-03-15 |
 | [Estilhaço](https://open.spotify.com/track/4yWWKYMnxHZQJEPh7RPcLQ) | [Procurando Kalu](https://open.spotify.com/artist/36jrB7eq6KlOLWJQ7Lp0Yx), [BUHR](https://open.spotify.com/artist/02aXPl7xsSoWlV77cUXtbm) | [Estilhaço](https://open.spotify.com/album/6XTzJFIffJxyzmDATDHx1K) | 5:02 | 2026-04-24 | 2026-07-04 |
 | [Estranhos](https://open.spotify.com/track/5AMucykYEW1qZ7A3ET8qVy) | [Tuany](https://open.spotify.com/artist/2Duysb9mqQW8ds4D0F6Knb), [A Olívia](https://open.spotify.com/artist/5KF8ApJq5Uf20Ids67TQDg) | [Estranhos](https://open.spotify.com/album/3ySkIzAHnw9X78DD1RA8Am) | 3:33 | 2026-11-27 |  |
-| [eternamente](https://open.spotify.com/track/4e8viVM9hXPasMMxCPXCuV) | [Lua Dultra](https://open.spotify.com/artist/3PXrEr1gN3jwfi315YsKCU) | [eternamente](https://open.spotify.com/album/4dRv2T66HvBySs37ciShUi) | 4:32 | 2026-10-16 |  |
+| [eternamente](https://open.spotify.com/track/4e8viVM9hXPasMMxCPXCuV) | [Lua Dultra](https://open.spotify.com/artist/3PXrEr1gN3jwfi315YsKCU) | [eternamente](https://open.spotify.com/album/4dRv2T66HvBySs37ciShUi) | 4:32 | 2026-10-16 | 2026-12-04 |
 | [Etéreo](https://open.spotify.com/track/5GN0aHPMWtoIVM8yqisEie) | [Carvel](https://open.spotify.com/artist/1EkD4MU0DeLqWp7kBWaxDI) | [Etéreo](https://open.spotify.com/album/4cC2ZLjqDWU4MFI1vP9ca5) | 3:24 | 2026-03-13 | 2026-04-25 |
 | [EU E MINHAS PARANOIAS](https://open.spotify.com/track/53ylj8tXCrgUMeaYH1Pqwb) | [Lagum](https://open.spotify.com/artist/5D56dZmhE9DgT01XixdHiD) | [EU E MINHAS PARANOIAS](https://open.spotify.com/album/6whjB8ocTRso6tuTNdhDtc) | 2:54 | 2022-01-14 | 2022-02-19 |
 | [Eu Faria Tudo Outra Vez](https://open.spotify.com/track/1qdKNLMA0gXKLlwnxYLia9) | [Betto Zanchi](https://open.spotify.com/artist/0lmuib0DqIGQjRKZYlUgKg) | [Eu Faria Tudo Outra Vez](https://open.spotify.com/album/1DE06AGFxzs8XlvvgFRX4c) | 3:00 | 2022-09-23 | 2023-04-15 |
@@ -576,6 +577,7 @@
 | [Roda\-Gigante](https://open.spotify.com/track/7sf5EbnQmdnquPK4QHgWBB) | [Apogeu](https://open.spotify.com/artist/3gIiQTWpVsPjN9eDH87McO) | [Roda\-Gigante](https://open.spotify.com/album/6ogZiN0RomEbtPyzdqKCHG) | 2:36 | 2022-11-11 | 2023-01-14 |
 | [Rooster](https://open.spotify.com/track/7ijmX7o4MB06LDVVcuohlI) | [M E R O S](https://open.spotify.com/artist/0R3t9mt5muhJ7qz1GYCI8V), [Mary More](https://open.spotify.com/artist/3dgU4WsBT8vFw7cXp7bJ8j), [Gui Caiaffa](https://open.spotify.com/artist/4daN2VfmiAdcN1qPH29ad3) | [ROOSTER](https://open.spotify.com/album/5G7RZtH50aoKXWrzx8TvPL) | 4:57 | 2022-11-11 | 2023-04-09 |
 | [Roqueiro Reaça](https://open.spotify.com/track/2hFtbTCu2KfmqEb6UQl3Cn) | [Detonautas Roque Clube](https://open.spotify.com/artist/5AlUDdksfPP7l4Qm22MJA9) | [Roqueiro Reaça](https://open.spotify.com/album/1Dn3XMgCSJM8gVuUCxrj9b) | 3:06 | 2022-01-14 | 2022-02-19 |
+| [Rosé](https://open.spotify.com/track/6ELDlGsLI5mjQzXTtZ0BDE) | [Siamese](https://open.spotify.com/artist/2OLLRxyUx1qVXo3t8lTZed), [Cuper](https://open.spotify.com/artist/5nxSXjNaqM5nInGmULlfpG) | [Rosé](https://open.spotify.com/album/4b9ghGTIEVxxVgaBc9o8gl) | 2:55 | 2026-12-04 |  |
 | [Rouca](https://open.spotify.com/track/59Fp36OwfUVP7y2iqhUIHV) | [Deb and The Mentals](https://open.spotify.com/artist/3adFOhZcvNnHWUSe7YwYvf) | [Babilônia](https://open.spotify.com/album/5wwCWwHPueo7qgbVZMF8Ri) | 3:52 | 2022-04-22 | 2022-05-20 |
 | [Rádio Love Nacional](https://open.spotify.com/track/4FvLxCjHYdTUKlCPRtXhrc) | [Detonautas](https://open.spotify.com/artist/5AlUDdksfPP7l4Qm22MJA9) | [Rádio Love Nacional](https://open.spotify.com/album/1xkaz4CYpvhnsHAHBlmqRv) | 2:59 | 2026-03-13 | 2026-09-12 |
 | [Saliva](https://open.spotify.com/track/4xwkJDaKGgaztPXhFyKIKM) | [Estação Zero Grau](https://open.spotify.com/artist/2bjH8IyekLPxn7zR7WDwGO) | [Saliva](https://open.spotify.com/album/5vEkuDru6v0kBVQXtDWRYu) | 3:05 | 2022-01-14 | 2022-01-22 |
@@ -699,7 +701,7 @@
 | [Veneno](https://open.spotify.com/track/48gX3Cw6NvtD354SeCfIYl) | [Malvada](https://open.spotify.com/artist/59HYfYu4sULVe4DL14kdsJ) | [Veneno](https://open.spotify.com/album/57JDsqONjerDf3iRVBCgOq) | 3:29 | 2024-04-26 | 2024-06-22 |
 | [VERMELHO FAROL](https://open.spotify.com/track/2gbLj4m0UZTFGlUvIBecAo) | [DAY LIMNS](https://open.spotify.com/artist/1x1qM3ZqHhJOn11m42svnc) | [VERMELHO FAROL](https://open.spotify.com/album/7Ab6Y2gxEck4TTtFhATBns) | 2:30 | 2023-04-14 | 2023-07-22 |
 | [VIA DUPLA](https://open.spotify.com/track/1dRZRio5j7ETsizX0CMDqM) | [Ciça Moreira](https://open.spotify.com/artist/6d4FihzI3byHpea2O2SCJt) | [SÍNDRØME](https://open.spotify.com/album/2qkhEKZ53vhwuA2bZSZU04) | 3:03 | 2024-09-06 | 2025-09-20 |
-| [Vigarice](https://open.spotify.com/track/05Rrz3QyKMKwn8RleR5cvw) | [Vitroles](https://open.spotify.com/artist/4xhEOz8sNMC2kkXsgyThuG) | [Vigarice](https://open.spotify.com/album/4a74ozBPRyp0JNNQn0KxSw) | 3:16 | 2026-10-09 |  |
+| [Vigarice](https://open.spotify.com/track/05Rrz3QyKMKwn8RleR5cvw) | [Vitroles](https://open.spotify.com/artist/4xhEOz8sNMC2kkXsgyThuG) | [Vigarice](https://open.spotify.com/album/4a74ozBPRyp0JNNQn0KxSw) | 3:16 | 2026-10-09 | 2026-12-04 |
 | [Virar O Jogo](https://open.spotify.com/track/40yDQNMltSs9LJjbmuzXR8) | [LA GANG](https://open.spotify.com/artist/5RreoTuWQBJSW7pHhl3yjR) | [Virar O Jogo](https://open.spotify.com/album/2dP4vn2pC3S90ogOcw4HMT) | 2:20 | 2024-05-10 | 2024-11-23 |
 | [Vital E Sua Moto 2024](https://open.spotify.com/track/24JnBtwF07WzODgJtTYyKN) | [Os Paralamas Do Sucesso](https://open.spotify.com/artist/7EM9m7HOXxVgP9oEpDDv70) | [Vital E Sua Moto 2024](https://open.spotify.com/album/1ivFEPEPpN10pc2JQlMZay) | 3:25 | 2024-06-21 | 2026-01-31 |
 | [Vitória](https://open.spotify.com/track/2uRlVcj6AjZKAMP2Gc1xpj) | [Dead Fish](https://open.spotify.com/artist/7Lvg39k5XgXevGR767ikYI) | [30 + 1, Pt.3](https://open.spotify.com/album/13x5PRkYrO2vLrTntH0Jkh) | 3:20 | 2022-08-12 | 2023-03-11 |

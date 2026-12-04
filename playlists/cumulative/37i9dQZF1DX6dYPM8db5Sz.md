@@ -4,7 +4,7 @@
 
 > The best Indie sounds from South Africa and beyond\. Cover: HONEYMOAN
 
-1,404 songs - 3 day 8 hr 13 min
+1,404 songs - 3 day 8 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1254,7 +1254,6 @@
 | [Torrential](https://open.spotify.com/track/4hFGBfQoyjk1FhvZ8HZqlJ) | [Cara Knox](https://open.spotify.com/artist/6LcWpV7gWFKYXfwyAWV8MR) | [Torrential](https://open.spotify.com/album/1laoB6Ha6YDaBVdg3gk8kD) | 3:16 | 2025-01-24 | 2025-04-19 |
 | [Touching Yourself](https://open.spotify.com/track/1HfsmNlg8xxhOr9N2i4Q0n) | [The Japanese House](https://open.spotify.com/artist/3IunaFjvNKj98JW89JYv9u) | [In the End It Always Does](https://open.spotify.com/album/1pflleeGIJGEAillSnSetf) | 3:01 | 2023-07-06 | 2023-08-25 |
 | [Toxic](https://open.spotify.com/track/6JdUt6DtsCUxzhA3W7Iq0J) | [Mila Smith](https://open.spotify.com/artist/7DI5lMybujziYTvkwJajab) | [You Need Therapy](https://open.spotify.com/album/0NYQYblEYAOVZBogSiQUrk) | 2:54 | 2023-11-09 | 2023-12-22 |
-| [Track 4](https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 0:00 | 2026-12-03 |  |
 | [Treffers vir Tannies](https://open.spotify.com/track/7BlZyyyaCjZeuRNRdb98ig) | [Mymymy](https://open.spotify.com/artist/0CxAWHVlogP8cmw9Earfwf), [SAMPAULE](https://open.spotify.com/artist/09zTDGYwMPw6EVHJa04NM8) | [Treffers vir Tannies](https://open.spotify.com/album/0NbLj5sQbqOqQEyLVoCbhp) | 3:42 | 2023-09-21 | 2023-12-22 |
 | [Triomf](https://open.spotify.com/track/4MkmJO67ijoBafCtE7Fh8a) | [The Great Yawn](https://open.spotify.com/artist/0XDmWLziGhwLRSkkSBUNZ6) | [Triomf](https://open.spotify.com/album/4KtfSPfZHnrRquL9dg13r5) | 4:49 | 2022-12-01 | 2024-03-30 |
 | [Trouble](https://open.spotify.com/track/1UMg5pAqwaQBSIdNDYtrUx) | [Face and the Features](https://open.spotify.com/artist/16vvbLv35opMOVyRC8x5c9) | [Trouble](https://open.spotify.com/album/5Us3KHibxiX2oInA8IN0Qm) | 3:41 | 2024-11-29 | 2025-02-28 |
@@ -1284,6 +1283,7 @@
 | [Untitled](https://open.spotify.com/track/3JIyX72qvZaQG6ZUZRYzlA) | [From East](https://open.spotify.com/artist/5WPRnxQehw3OGUBUiSegT0) | [Untitled](https://open.spotify.com/album/67EkGON97rQstf3pGJJdvG) | 6:24 | 2024-02-01 | 2024-03-30 |
 | [Unyazi](https://open.spotify.com/track/3q64y3UA9yT4FvlfEz8bYQ) | [Yoav](https://open.spotify.com/artist/2TUFDVa7aZJ4O9U0qjrSJH), [Jabulile Majola](https://open.spotify.com/artist/7hGWdecNt4fPrcIEAVf3AF) | [Unyazi](https://open.spotify.com/album/3M0x7lvNMYGVF23btUcZZx) | 3:48 | 2024-06-27 | 2024-08-16 |
 | [Upper Hand](https://open.spotify.com/track/6mrlYOLC0FO5bpQhnG4MKq) | [Hannah Morris](https://open.spotify.com/artist/5i6JGGcavgqg3JKFZ62kak) | [Upper Hand](https://open.spotify.com/album/5H8NsKqCmi5dVbJbgMZXL4) | 4:52 | 2025-05-29 | 2025-06-20 |
+| [ur over reactin](https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 2:46 | 2026-12-03 |  |
 | [ur so beautiful](https://open.spotify.com/track/0ASAyuTHB3TAxtJujVu0t9) | [an00k](https://open.spotify.com/artist/5Hz9QzUFgsTi3kuOzaoEUB), [adis.](https://open.spotify.com/artist/44EIiaDS5dA1xFse9TmbfW) | [ur so beautiful](https://open.spotify.com/album/6hnYGFbVJlFJjfT8roJeCm) | 3:07 | 2025-01-16 | 2025-04-19 |
 | [Vampire Bat](https://open.spotify.com/track/4rLyT7uQtWQRtGShwTaUju) | [Glass Animals](https://open.spotify.com/artist/4yvcSjfu4PC0CYQyLy4wSq) | [Vampire Bat](https://open.spotify.com/album/0Dfpaar3pZDMBM4xwZhCfC) | 3:26 | 2025-08-08 | 2025-08-22 |
 | [Vanishing Point](https://open.spotify.com/track/2x99yY56oIokc7Wi6969mI) | [Sunbeam Sound Machine](https://open.spotify.com/artist/5rGnc6zmQSjWGJ8KEAvGFq) | [Vanishing Point](https://open.spotify.com/album/6ecsDCvIi7BsZmyUHEYHyV) | 4:58 | 2025-08-14 | 2026-11-27 |

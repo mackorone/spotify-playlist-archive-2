@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 
 > 今週も話題の新曲を最速で。 Cover: Official髭男dism \*👉 <a href="https://spice.eplus.jp/articles/350871">連動記事</a>をSPICEでチェック!
 
-[Spotify](https://open.spotify.com/user/spotify) - 257,015 likes - 71 songs - 4 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 257,008 likes - 71 songs - 4 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 | 4 | [セーブポイント](https://open.spotify.com/track/3lo82h2LgE7MvJbbVJmTBK) | [muque](https://open.spotify.com/artist/3SfOqz3ae0KRhTQzeR4m3t) | [セーブポイント](https://open.spotify.com/album/1l3PFfQgyQPPHSgOfvtznI) | 3:05 |
 | 5 | [時が止まった日](https://open.spotify.com/track/4oOkLIEPoBYlCWk9P1T4uI) | [Lilas](https://open.spotify.com/artist/1qM11R4ylJyQiPJ0DffE9z) | [時が止まった日](https://open.spotify.com/album/1rcXwMSIv9TBarherm5vMX) | 4:07 |
 | 6 | [踏跡](https://open.spotify.com/track/1bpvQfLRDVMFGjvLrP2IMQ) | [スーパー登山部](https://open.spotify.com/artist/5evTVfgO40erEFI5qBxtQ9) | [踏跡](https://open.spotify.com/album/27KkbZ0YIJ3SMQq0BFF6fe) | 3:21 |
-| 7 | [One \- feat\. eill](https://open.spotify.com/track/0lQQUrH4rOEwOVHuWbQjJ1) | [SIRUP](https://open.spotify.com/artist/1HzcHe0WFm4koBalCEOkVh), [eill](https://open.spotify.com/artist/3AiES4wyTOfJvNgqz9baDn), [uin](https://open.spotify.com/artist/4QeHs1eoKjxJLPFOkgsNjw) | [Whereabouts?](https://open.spotify.com/album/4JicSvSDXId2undBIr2rGq) | 3:09 |
+| 7 | [One \- feat\. eill](https://open.spotify.com/track/0lQQUrH4rOEwOVHuWbQjJ1) | [SIRUP](https://open.spotify.com/artist/1HzcHe0WFm4koBalCEOkVh), [eill](https://open.spotify.com/artist/3AiES4wyTOfJvNgqz9baDn) | [Whereabouts?](https://open.spotify.com/album/4JicSvSDXId2undBIr2rGq) | 3:09 |
 | 8 | [おかえり](https://open.spotify.com/track/0GuBOCqUMUj3McwN3buStC) | [Furui Riho](https://open.spotify.com/artist/6OgsusVzVrkzCvbXpv6GWh) | [おかえり](https://open.spotify.com/album/6arLY2Jrh33TN8pgiXuywb) | 4:01 |
 | 9 | [Dance on Christmas](https://open.spotify.com/track/70kkcyjSpxTaS9pnOE5Jlk) | [BE:FIRST](https://open.spotify.com/artist/4wCW8kZ8LL7QIdcE8EOKPP) | [Dance on Christmas](https://open.spotify.com/album/3kuCdAVVbat7O8B3s9Lgdy) | 3:43 |
 | 10 | [Jolly Jolly](https://open.spotify.com/track/5C3OJhlC659A24jzd0yH42) | [NiziU](https://open.spotify.com/artist/3z8diLlUCkN1j9N9ZdnfBJ) | [Jolly Jolly](https://open.spotify.com/album/1BCsnVSn1spfEdYxmxiiBN) | 3:46 |

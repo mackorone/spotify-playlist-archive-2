@@ -1277,6 +1277,24 @@
     },
     {
       "album": {
+        "name": "Doo-Wops & Hooligans (Deluxe)",
+        "url": "https://open.spotify.com/album/6i0YN36lXSSBWOzLE7Na6c"
+      },
+      "artists": [
+        {
+          "name": "Bruno Mars",
+          "url": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181691,
+      "name": "Somewhere in Brooklyn",
+      "url": "https://open.spotify.com/track/0Rc1b9WaRlXWFINXlsrHf1"
+    },
+    {
+      "album": {
         "name": "Doo-Wops & Hooligans",
         "url": "https://open.spotify.com/album/6J84szYCnMfzEcvIcfWMFL"
       },

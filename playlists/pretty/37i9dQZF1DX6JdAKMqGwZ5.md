@@ -4,15 +4,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6JdAKMqGwZ5.md) - [plain]
 
 > Las mejores novedades emergentes del mundo indie, cada viernes\. Foto: Teo Planell, Azuleja.
 
-[Spotify](https://open.spotify.com/user/spotify) - 199,921 likes - 120 songs - 6 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 199,910 likes - 120 songs - 6 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Lo Que Haría Un Hombre](https://open.spotify.com/track/2ESMY0IkrqZS1usNOx5Dl1) | [Teo Planell](https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4), [Azuleja](https://open.spotify.com/artist/4HUGSxQ2lu31jm5BsQjksX) | [Lo Que Haría Un Hombre](https://open.spotify.com/album/634b5w35SGrpjR7rjDND4w) | 6:00 |
-| 2 | [Track 12](https://open.spotify.com/track/1oRdObZKB1L2G5mlliIxdk) | [IZARO](https://open.spotify.com/artist/2brDaxeIxhXevIcKDrGMAb) | [ARKITEKTURA](https://open.spotify.com/album/5S8Z2vDYWQxlNwokhs5VKR) | 0:00 |
+| 2 | [Sol en la piel](https://open.spotify.com/track/1oRdObZKB1L2G5mlliIxdk) | [IZARO](https://open.spotify.com/artist/2brDaxeIxhXevIcKDrGMAb) | [ARKITEKTURA](https://open.spotify.com/album/5S8Z2vDYWQxlNwokhs5VKR) | 3:06 |
 | 3 | [TÚ, TÚ, TÚ!](https://open.spotify.com/track/4muEZeugZOctaHPcufkPIx) | [Dianka](https://open.spotify.com/artist/1wEtCoZtRJARnoN74e5Seh) | [Cabriola](https://open.spotify.com/album/4HCmN3v47zJ48uvYCl7OZl) | 3:04 |
 | 4 | [Entre Los 2](https://open.spotify.com/track/0cIJjhHEy7boCo2FRiVTxH) | [Espíritu System](https://open.spotify.com/artist/2CIIwhaBDB1a3ipJJc40r0) | [Entre Los 2](https://open.spotify.com/album/4B1xrkdpuhftvUt0f40t5a) | 2:45 |
-| 5 | [Me Imagino](https://open.spotify.com/track/2A2RJoq8VLWcQSxqhtEAqD) | [NAZZZ](https://open.spotify.com/artist/6wTmJT0q2BgbcGTYRxEI9j), [Marcelo Oquendo](https://open.spotify.com/artist/7reoMoPFieTkZgSztB0fzt) | [Me Imagino](https://open.spotify.com/album/5daBAyanQoM4kpQukCDxI1) | 2:40 |
+| 5 | [Me Imagino](https://open.spotify.com/track/2A2RJoq8VLWcQSxqhtEAqD) | [NAZZZ](https://open.spotify.com/artist/6wTmJT0q2BgbcGTYRxEI9j) | [Me Imagino](https://open.spotify.com/album/5daBAyanQoM4kpQukCDxI1) | 2:40 |
 | 6 | [Bendición \- 1.0](https://open.spotify.com/track/2J5iefuoraT2mvO6GCceKp) | [Valiente Bosque](https://open.spotify.com/artist/7nCfWqlSX48iksOiwmWjoo) | [Bendición \(1.0\)](https://open.spotify.com/album/4LhX7kQ5ssv6XjsATMUt9s) | 3:24 |
 | 7 | [flores para ti](https://open.spotify.com/track/5gYHcUQAPiA1ZAo876AMzz) | [Azel](https://open.spotify.com/artist/7jJ3YJxEOavjy2lvcHyPPa) | [flores para ti](https://open.spotify.com/album/3FRZOlziJJYwMn8hRg4Upr) | 2:41 |
 | 8 | [LA CREACIÓN](https://open.spotify.com/track/5Jho5x4ZuHYx4qWLdvo2RD) | [ALIS](https://open.spotify.com/artist/3yVOHNWnsCHuaaOCnflSRD) | [LA CREACIÓN](https://open.spotify.com/album/0DzFKurWO12se08jCzR5R4) | 3:28 |

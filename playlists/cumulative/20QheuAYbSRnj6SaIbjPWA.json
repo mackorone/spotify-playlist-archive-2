@@ -225,6 +225,28 @@
     },
     {
       "album": {
+        "name": "My Beautiful Dark Twisted Fantasy",
+        "url": "https://open.spotify.com/album/20r762YmB5HeofjMCiPMLv"
+      },
+      "artists": [
+        {
+          "name": "Kanye West",
+          "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+        },
+        {
+          "name": "John Legend",
+          "url": "https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 469866,
+      "name": "Blame Game",
+      "url": "https://open.spotify.com/track/4EndPA8b6FDWYp1RgsnLEB"
+    },
+    {
+      "album": {
         "name": "W.L. (Deluxe)",
         "url": "https://open.spotify.com/album/6dakS3ouiZyccOIdrBBKcu"
       },

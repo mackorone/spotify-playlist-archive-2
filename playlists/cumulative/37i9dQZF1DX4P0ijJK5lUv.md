@@ -4,7 +4,7 @@
 
 > Heartwarming carols and classical Christmas favourites, guaranteed to make any festive occasion merry and bright.
 
-276 songs - 15 hr 5 min
+277 songs - 15 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -249,6 +249,7 @@
 | [The Little Road To Bethlehem](https://open.spotify.com/track/2azK2vUEHhSZNHVglgn9Me) | [Michael Head](https://open.spotify.com/artist/4FwUpgfZP7zrwTQAcwOvUt), [Tewkesbury Abbey Choir](https://open.spotify.com/artist/4NOFolaAMP4kBDVq8GwEfQ), [Andrew Sackett](https://open.spotify.com/artist/2Q4Ge9DEARr3PU0lCHb6kz) | [Christmas Carols From Tewkesbury Abbey](https://open.spotify.com/album/1BCTTrLVeS68wGHvkj3zag) | 3:21 | 2021-11-29 | 2024-04-19 |
 | [The Little Road to Bethlehem](https://open.spotify.com/track/4FXZZvOB2EIrp2zh3W7Y6t) | [Michael Head](https://open.spotify.com/artist/4FwUpgfZP7zrwTQAcwOvUt), [Tewkesbury Abbey Choir](https://open.spotify.com/artist/4NOFolaAMP4kBDVq8GwEfQ), [Andrew Sackett](https://open.spotify.com/artist/2Q4Ge9DEARr3PU0lCHb6kz) | [Christmas Carols From Tewkesbury Abbey](https://open.spotify.com/album/31uwWoSYGLBuRh9kWdmn4K) | 3:21 | 2021-11-29 |  |
 | [The Nutcracker Suite, Op\. 71a, TH 35: IIc\. Danse russe\. Trépak \(Arr\. for Organ by Alexander Ffinch\)](https://open.spotify.com/track/6uNAuIm2bWnsIvAlop27LA) | [Pyotr Ilyich Tchaikovsky](https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA), [Alexander Ffinch](https://open.spotify.com/artist/4myaeUvJZGmFsCQGq5Soy6) | [Tchaikovsky: The Nutcracker Suite, Op\. 71a, TH 35](https://open.spotify.com/album/3EpQdEvvPBZesVCh2gfief) | 1:18 | 2025-12-03 |  |
+| [The Nutcracker Suite, Op\. 71a: IId\. Arabian Dance "Coffee" \(Arr\. for Violin and Piano by Maya Magub\)](https://open.spotify.com/track/1kEGbdez1p1vGK9SkMVdxO) | [Pyotr Ilyich Tchaikovsky](https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA), [Maya Magub](https://open.spotify.com/artist/1oGX73DWQVzJ5BcNDd9hG2), [Matthew Schellhorn](https://open.spotify.com/artist/7IsuoO5SQiZu9GsGLv1QaP) | [The Violin Dances – The Nutcracker](https://open.spotify.com/album/3JvxDd6UdGThA8hdmsr5AC) | 3:44 | 2026-12-04 |  |
 | [The Nutcracker, Op\. 71: Act II Tableau 3: Variation 2: Dance of the Sugar\-Plum Fairy](https://open.spotify.com/track/3C4JNyv2NAT72xm0cDKl0v) | [Pyotr Ilyich Tchaikovsky](https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA), [Russian National Orchestra](https://open.spotify.com/artist/1W3sZMluDmealiI6B5awE9), [Mikhail Pletnev](https://open.spotify.com/artist/2YdRnOqBXCl9g8xCLcGh8C) | [Tchaikovsky: The Nutcracker](https://open.spotify.com/album/6g8mVkQHQOEczebvw6egrR) | 2:21 | 2021-11-29 | 2024-12-24 |
 | [The Seasons, Op\. 37a: XII\. December \- Christmas](https://open.spotify.com/track/6zCMG5twYkd0V1wAqeH3cE) | [Pyotr Ilyich Tchaikovsky](https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Lang Lang in Paris](https://open.spotify.com/album/5TaMMe4fBj8jLp4xcYvKYW) | 3:40 | 2021-11-29 | 2022-11-10 |
 | [The Secret of Christmas \(Arr\. Lawson\)](https://open.spotify.com/track/4Ai7FiGuHFuRXM56sd10IS) | [Jess Gillam](https://open.spotify.com/artist/41OHse5xHr1E6wceODGrPB) | [The Secret of Christmas \(Arr\. Lawson\)](https://open.spotify.com/album/5GIs4SH4yuVvsBguie78Bz) | 3:07 | 2026-11-20 |  |

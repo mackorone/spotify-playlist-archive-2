@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9qNs32fujYe.md) - [plain]
 
 > Heavy Metal forever\. Classics to brand new tracks across heavy, power, doom, thrash, and sludge\. Cover: Machine Head
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,422,140 likes - 200 songs - 14 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,422,164 likes - 200 songs - 14 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

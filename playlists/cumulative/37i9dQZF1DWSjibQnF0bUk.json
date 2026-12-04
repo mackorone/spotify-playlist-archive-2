@@ -916,7 +916,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 196192,
       "name": "Antigua",
       "url": "https://open.spotify.com/track/5ZCRfow7u1txLEVETJFvMk"
@@ -2052,7 +2052,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 142439,
       "name": "Better Than Ever",
       "url": "https://open.spotify.com/track/6Hajw1GZYeKFwGuXU9nSUZ"
@@ -3550,7 +3550,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 180462,
       "name": "D GA",
       "url": "https://open.spotify.com/track/2TxXO0GXIOCHkwRR35q4vP"
@@ -4534,6 +4534,28 @@
       "duration_ms": 175714,
       "name": "ENJOYMENT",
       "url": "https://open.spotify.com/track/54ZS9DcCVy0jcsTqHSFLyi"
+    },
+    {
+      "album": {
+        "name": "BRONYA",
+        "url": "https://open.spotify.com/album/54Kv09t8ujgdKyXP7mONCt"
+      },
+      "artists": [
+        {
+          "name": "Quamina Mp",
+          "url": "https://open.spotify.com/artist/7lv12RUXorFKjX5hKtNwUw"
+        },
+        {
+          "name": "Kofi Mole",
+          "url": "https://open.spotify.com/artist/7zB3I7PBh39rcwg2haB5Ac"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120000,
+      "name": "ESHISHI",
+      "url": "https://open.spotify.com/track/6BxX40j5YZO0MJ4fci72Nq"
     },
     {
       "album": {
@@ -6606,6 +6628,40 @@
       "duration_ms": 197288,
       "name": "IKEBE 3000",
       "url": "https://open.spotify.com/track/6MFuUHqRLqMoZ1cQf3s6bY"
+    },
+    {
+      "album": {
+        "name": "Ikebe Supa",
+        "url": "https://open.spotify.com/album/0xiGTItw45KsnOqZRr3vua"
+      },
+      "artists": [
+        {
+          "name": "Choke Boi",
+          "url": "https://open.spotify.com/artist/2XQhD5SUQGYr8TRYWWChGp"
+        },
+        {
+          "name": "EF Moon",
+          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
+        },
+        {
+          "name": "Ashidapo",
+          "url": "https://open.spotify.com/artist/4btl0VpVHJdsT5PlyNhmKg"
+        },
+        {
+          "name": "Millamix Sound",
+          "url": "https://open.spotify.com/artist/4sXIQgc0nj2cXkWPbtKoPG"
+        },
+        {
+          "name": "Billirano",
+          "url": "https://open.spotify.com/artist/6Sb1ugPkZ8pwimM3wb378v"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156106,
+      "name": "Ikebe Supa",
+      "url": "https://open.spotify.com/track/3n1Be6YWSQsSxWggGc0V4l"
     },
     {
       "album": {

@@ -4,7 +4,7 @@
 
 > FurryRadio.com, furry music for furs, by furs.
 
-652 songs - 1 day 10 hr 28 min
+653 songs - 1 day 10 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -447,6 +447,7 @@
 | [Picture Day](https://open.spotify.com/track/5yfcSmeUqKwDbEoCdQI4tU) | [The Fencesitters](https://open.spotify.com/artist/0gI9RERWedVfOj0IDIce9G) | [Picture Day](https://open.spotify.com/album/0PfPzhKKQxQnfPXPuWURyz) | 4:40 | 2026-11-22 |  |
 | [PINK N BLUE](https://open.spotify.com/track/53XS33jnUZi1JOi2xEHTe4) | [Mawstar](https://open.spotify.com/artist/2Jz7LoIGV3HsMuKXZ8PI2a), [snazzyvaka](https://open.spotify.com/artist/3hHniqLXSqhRZeR3xUvlr2) | [PINK N BLUE](https://open.spotify.com/album/31kF1trWzpsoWQIvx5YQ5C) | 2:13 | 2025-07-03 |  |
 | [pink rose fragrance](https://open.spotify.com/track/4hmywvrzIDN66jXlV5Iyqc) | [Can of Bliss](https://open.spotify.com/artist/7aU24qpooQbJgquWphpTdT) | [MYRTLE BROADWAY & THE BIG BANG THEORY](https://open.spotify.com/album/5pmFfSXbaShZPSwgUxkfGJ) | 2:16 | 2025-01-06 |  |
+| [Play](https://open.spotify.com/track/55TXO58el98epYoNBXcydl) | [Zenny](https://open.spotify.com/artist/5SMFP03GsMF9j28hEzbdQM) | [Play](https://open.spotify.com/album/3tav90QrTPlCbSxddlkOOz) | 2:06 | 2026-12-04 |  |
 | [Playwright Metro](https://open.spotify.com/track/6DfrzmR72Cid9nS2Rr2Fcv) | [fearozzles](https://open.spotify.com/artist/4XgmepqLvHMHSFgHbTKWns), [fauxx](https://open.spotify.com/artist/4smmSBpafc7gjOz5qIB8mU), [Pent Up Pup](https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy), [GABUISLOST](https://open.spotify.com/artist/1gVZVEcZQvNwe6hEdRlugH) | [Playwright Metro](https://open.spotify.com/album/0cKSiLGcZv6c1SO4qKpdel) | 3:21 | 2024-11-09 | 2026-03-01 |
 | [Plea for a Dogman](https://open.spotify.com/track/5G7Y14QDFGuIukUPiAtX2l) | [mammalfriend](https://open.spotify.com/artist/1soXXPru4RPo5CvGbvQeA5) | [Eleven Eleven](https://open.spotify.com/album/2F0KDRRVJWc4SOASRj2oKP) | 3:45 | 2024-08-15 |  |
 | [POLLY POCKET](https://open.spotify.com/track/4GE1D72H9NvtQrrovIINeF) | [lizzy's personal army](https://open.spotify.com/artist/6cakL54DPLwi90i79FrKal) | [POM\-POM GUILLOTINE](https://open.spotify.com/album/5sPglyjvgeRbUqP4HdkYXJ) | 2:24 | 2025-08-12 |  |

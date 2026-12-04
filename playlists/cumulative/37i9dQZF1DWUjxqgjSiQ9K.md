@@ -2,9 +2,9 @@
 
 ### [Éxitos Cristianos](https://open.spotify.com/playlist/37i9dQZF1DWUjxqgjSiQ9K)
 
-> Las canciones de fe que más se escuchan en Latinoamérica\. Foto: Johan y Sofi & Grupo Grace
+> Las canciones de fe que más se escuchan en Latinoamérica\. Foto: Averly Morillo
 
-1,013 songs - 3 day 9 hr 14 min
+1,014 songs - 3 day 9 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -431,6 +431,7 @@
 | [Hay Fiesta](https://open.spotify.com/track/0O5JZMB8BntvrzyMlHY7UW) | [Su Presencia](https://open.spotify.com/artist/2gaFnEQydJdWNkT17NLZm3) | [Hay Fiesta](https://open.spotify.com/album/6JOTjn48bOftueLqjFaFOp) | 3:12 | 2022-09-02 | 2022-10-22 |
 | [Hay Libertad \(Reimagined\)](https://open.spotify.com/track/0Z5bqtzjelFK9Z4wuIngim) | [Art Aguilera](https://open.spotify.com/artist/6pQ4IIxtXkJpN1wwuYZjTn), [KA2SH](https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT) | [Hay Libertad \(Reimagined\)](https://open.spotify.com/album/1JF2s8tuSmv8QfcLF9xeDb) | 3:13 | 2024-07-05 | 2025-01-11 |
 | [Hay Otra Salida](https://open.spotify.com/track/3mknhe55utC4ZZWyVuyT8T) | [Hillsong en Español](https://open.spotify.com/artist/3phVKYqeq84Ai91CHTQfNq), [Hillsong Young & Free](https://open.spotify.com/artist/7m4gF38CPATtHrk5HS42WZ) | [Todos Mis Mejores Amigos](https://open.spotify.com/album/6yFD9a0CkXz8tY75nyN9wo) | 3:03 | 2022-02-25 | 2022-03-18 |
+| [Hay Poder \(YESHUA\) \- Live](https://open.spotify.com/track/1jo50vx1lwREBCoCKzzMvG) | [Averly Morillo](https://open.spotify.com/artist/40oCnQkoBkpfTohVnTf40S) | [Presencia \(Live\)](https://open.spotify.com/album/7DrfZUMfsO93ZEkkDUcst9) | 9:50 | 2026-12-04 |  |
 | [Hay Poder \(YESHUA\) \- Live](https://open.spotify.com/track/3n12kCtTF0CpHtgHnJHKfT) | [Averly Morillo](https://open.spotify.com/artist/40oCnQkoBkpfTohVnTf40S) | [Hay Poder \(YESHUA\) \[Live\]](https://open.spotify.com/album/3cZoGPZmi8ogTAbSlzU3E8) | 9:50 | 2026-06-05 | 2026-10-31 |
 | [Hay un hombre](https://open.spotify.com/track/4S4w1RDWqecEm9STvOHBPU) | [Majo y Dan](https://open.spotify.com/artist/0cEa9u1e3cDLXCZxxiuEmi) | [Hay un hombre](https://open.spotify.com/album/4lp2PkekD2lN4POM1RGCHd) | 4:20 | 2023-06-16 | 2023-07-15 |
 | [Hay Un Nombre](https://open.spotify.com/track/6FshvZr5yr9W4kybpGSV27) | [Marcos Witt](https://open.spotify.com/artist/4x7kxyIgzgtrHYDQ8SCzo2) | [Tu Iglesia](https://open.spotify.com/album/3lb9AFreeW6mc0jx5NKcxP) | 4:58 | 2023-07-28 | 2025-05-03 |
@@ -598,7 +599,7 @@
 | [Muevete en Mi](https://open.spotify.com/track/5UrU3cQn6PNDhUzrIjnkMC) | [Unción Central](https://open.spotify.com/artist/21gVgVclITHmVtT5lrfvHU), [Roberto Orellana](https://open.spotify.com/artist/16sasuXQSiHh5kEpSGiQJN) | [Muevete en Mi](https://open.spotify.com/album/49jnqvXuRHcz85MJeXmlwl) | 5:41 | 2025-10-24 | 2026-03-07 |
 | [Mundo Al Revés](https://open.spotify.com/track/1n5rK7ajF1GnegDI8Ly55r) | [Jaydan](https://open.spotify.com/artist/7h9VV4VCZdFXVh3FsUxus5) | [Mundo Al Revés](https://open.spotify.com/album/1HH9dZRqeDlvDbePpsoAb7) | 2:54 | 2023-01-27 | 2023-08-12 |
 | [Mundo Interior](https://open.spotify.com/track/035xvh5YkERQCTqSBUFM96) | [Jesús Adrián Romero](https://open.spotify.com/artist/29SeiO68HQHBs7pDdWOvvX) | [Mundo Interior](https://open.spotify.com/album/3ySb7ekom2U9avRYoVWDla) | 3:18 | 2022-02-25 | 2022-05-20 |
-| [Muéstrame \- Live](https://open.spotify.com/track/1eMdusSd1IkcIClhhlpiVc) | [Averly Morillo](https://open.spotify.com/artist/40oCnQkoBkpfTohVnTf40S) | [Muéstrame \(Live\)](https://open.spotify.com/album/5w1yJMGnWGN54gO9PlNvRN) | 8:56 | 2026-10-30 |  |
+| [Muéstrame \- Live](https://open.spotify.com/track/1eMdusSd1IkcIClhhlpiVc) | [Averly Morillo](https://open.spotify.com/artist/40oCnQkoBkpfTohVnTf40S) | [Muéstrame \(Live\)](https://open.spotify.com/album/5w1yJMGnWGN54gO9PlNvRN) | 8:56 | 2026-10-30 | 2026-12-04 |
 | [Más](https://open.spotify.com/track/2V9xkTwbPIsQnv0bScwlt2) | [Miel San Marcos](https://open.spotify.com/artist/7zpvy5B9gb5KprNUzNCOEE), [Matthew Morales](https://open.spotify.com/artist/7hRLiC2CsmaKDjcIxNyFMj), [Waleska Morales](https://open.spotify.com/artist/6C0t2XuoPExvGxcVfo7aHc) | [Más](https://open.spotify.com/album/6wban43aPX7A26oJ4Rf4zj) | 7:50 | 2024-12-06 | 2025-03-29 |
 | [Más De Ti \- En Vivo](https://open.spotify.com/track/4uwio9wbH4WLzB1UvFMnks) | [Su Presencia](https://open.spotify.com/artist/2gaFnEQydJdWNkT17NLZm3), [Alex Campos](https://open.spotify.com/artist/6slyJwua5e5GuhuP82sTHR) | [Más De Ti \(En Vivo\)](https://open.spotify.com/album/5m3q4lnbfxqOaMRMa6Rv0v) | 3:09 | 2023-10-13 | 2024-01-20 |
 | [Más Que Ayer](https://open.spotify.com/track/2PUqm44YdZFxDvFEM04xyH) | [CRYS](https://open.spotify.com/artist/7uZO1ri6Y9Wlv7cDoOOUDI), [Musiko](https://open.spotify.com/artist/4A03xFVufDpEqOY9fQlFue) | [Más Que Ayer](https://open.spotify.com/album/49E7AN21BhiUQ1t366FqYH) | 3:30 | 2025-05-09 | 2025-06-21 |

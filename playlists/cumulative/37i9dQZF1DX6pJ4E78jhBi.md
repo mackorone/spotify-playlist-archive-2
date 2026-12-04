@@ -4,11 +4,12 @@
 
 > Relax to these chilled instrumental Christmas tunes.
 
-132 songs - 7 hr 1 min
+133 songs - 7 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [A Christmas Meditation No\. 1](https://open.spotify.com/track/5hoXpF74ygTOffh6vPy6D8) | [Goldbæk](https://open.spotify.com/artist/2CxGH13O1qZqOnfxsvF4qO) | [A Christmas Meditation No\. 1](https://open.spotify.com/album/7l8xhea4uEZi7FpUa9CW5v) | 3:30 | 2026-11-27 |  |
+| [A Christmas Meditation No\. 2](https://open.spotify.com/track/0WqJWdIUM8XIHkyIjOnhG1) | [Goldbæk](https://open.spotify.com/artist/2CxGH13O1qZqOnfxsvF4qO) | [A Christmas Meditation No\. 2](https://open.spotify.com/album/02yB1rptn4ToDwTRmw5xpw) | 3:31 | 2026-12-04 |  |
 | [A Christmas Prelude No\. 1](https://open.spotify.com/track/0ngu4Q8cY5cvHHLVMbE9Nc) | [Goldbæk](https://open.spotify.com/artist/2CxGH13O1qZqOnfxsvF4qO) | [A Christmas Prelude No\. 1](https://open.spotify.com/album/4zcCzsCkRZFlEBGNLPoGGW) | 2:41 | 2024-11-15 |  |
 | [A Christmas Sonata No\. 2](https://open.spotify.com/track/1Y6bLMZZcqtKtLk4CYbsIv) | [Goldbæk](https://open.spotify.com/artist/2CxGH13O1qZqOnfxsvF4qO) | [A Christmas Sonata No\. 2](https://open.spotify.com/album/0E4B962qhzZfYVXDU7beA9) | 2:55 | 2025-12-05 |  |
 | [All I Want For Christmas Is You \- Instrumental](https://open.spotify.com/track/4FrdCx26BQaktGdIkkbthy) | [Piano Man Sam](https://open.spotify.com/artist/7JJqk0ASV8zGJiBnrQUSbI) | [The Christmas Collection](https://open.spotify.com/album/0IlX79HsNRwWdpRgtZ0qlS) | 2:52 | 2021-12-16 |  |

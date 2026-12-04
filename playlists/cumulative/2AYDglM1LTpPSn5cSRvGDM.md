@@ -4,7 +4,7 @@
 
 > The best Progressive House in the scene\. <a href="https://ffm.link/9o81evb/">Instagram</a>, <a href="https://ffm.link/xjgmb7">Website, </a><a href="https://ffm.link/bknqm1j">Merch</a>
 
-324 songs - 18 hr 43 min
+325 songs - 18 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -266,6 +266,7 @@
 | [So Hï \(VIP Mix\)](https://open.spotify.com/track/2E4ducuUkzT3utPrfElnUc) | [KREAM](https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5) | [So Hï \(VIP Mix\)](https://open.spotify.com/album/2BgEBlTxbBl7H1sgqRH5Ae) | 4:20 | 2025-10-09 | 2025-11-15 |
 | [Somebody](https://open.spotify.com/track/3lehbHRUHJjChwIkLZgj2T) | [Lørean](https://open.spotify.com/artist/6MfPYmW3PWEPMKAdsffex4) | [Playa / Somebody](https://open.spotify.com/album/2YXr8pnbDjQWz8gEpwLypG) | 3:29 | 2026-08-07 |  |
 | [Something Real](https://open.spotify.com/track/2678BoumxAEUu69yEcu4bR) | [Craig Connelly](https://open.spotify.com/artist/78UUH1buA0gDtDnkX2dPgL), [Dani Sylvia](https://open.spotify.com/artist/4loap7SYpi11OpsZKnynZj) | [Something Real](https://open.spotify.com/album/0fXscY5gJPEtpKxGl22P1i) | 3:54 | 2026-07-03 |  |
+| [Somewhere Deep In My Heart](https://open.spotify.com/track/4AaOYu8gXzE2YbO5vFzUma) | [M.O.S.](https://open.spotify.com/artist/14S8eJJkmkNw4SaiXI8fwR) | [Somewhere Deep In My Heart](https://open.spotify.com/album/2JIxzh4Zhd2BzAVYBDRZRD) | 3:44 | 2026-12-04 |  |
 | [Soul Seek](https://open.spotify.com/track/4DuBluNs4Chcht9fuARW3O) | [Emi Galvan](https://open.spotify.com/artist/5A4rzeZ3KXx7VYvcna6awj) | [Empathy / Soul Seek](https://open.spotify.com/album/5rzGhqtP1WYyMny8OuoGhR) | 4:02 | 2026-12-02 |  |
 | [Starry Eyed Surprise](https://open.spotify.com/track/3aWmrNmz5vn2qj864CpFkm) | [Paul Oakenfold](https://open.spotify.com/artist/5MO2kbaGGA2a8kL4c9qqHq), [Mr\. Belt & Wezol](https://open.spotify.com/artist/19VDJ9IKyBSUMDJxLsasP6), [Shifty Shellshock](https://open.spotify.com/artist/0uw3mzuWJ55YOdKZNi7YJO) | [Starry Eyed Surprise](https://open.spotify.com/album/6LxeSyeNHN43FcXrI2P0P1) | 2:19 | 2025-10-10 | 2026-10-10 |
 | [State Of Mind](https://open.spotify.com/track/769a3KrWIeyqIeAsKSyq2Y) | [Kaskade](https://open.spotify.com/artist/6TQj5BFPooTa08A7pk8AQ1), [Lipless](https://open.spotify.com/artist/0XmmX4fE4SiRMu3ICsP5sA) | [State Of Mind](https://open.spotify.com/album/3l1Cs2OVHkj5aLiFHyOlDg) | 4:39 | 2025-12-19 | 2026-02-28 |

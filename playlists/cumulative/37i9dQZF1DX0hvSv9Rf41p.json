@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "All things <a href=\"spotify:genre:0JQ5DAqbMKFCuT8GwyTHgN\">bass</a> \ud83d\ude80\ud83d\ude80 featuring Subtronics & Crankdat",
+  "description": "All things <a href=\"spotify:genre:0JQ5DAqbMKFCuT8GwyTHgN\">bass</a> \ud83d\ude80\ud83d\ude80 featuring NGHTMRE + Arcando",
   "name": "Bass Arcade",
   "tracks": [
     {
@@ -148,6 +148,28 @@
       "duration_ms": 196713,
       "name": "24/7",
       "url": "https://open.spotify.com/track/252xDqb6Td8BCFqvX3QmM7"
+    },
+    {
+      "album": {
+        "name": "BELOW*GROUND",
+        "url": "https://open.spotify.com/album/0raSbWZbWMZrqMu7mszRxB"
+      },
+      "artists": [
+        {
+          "name": "MEMBA",
+          "url": "https://open.spotify.com/artist/7nJNuftnqwrFGFs3ZRRe0u"
+        },
+        {
+          "name": "Tucker Kreway",
+          "url": "https://open.spotify.com/artist/1H2sQcxrSaufbwZfOJCENB"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134117,
+      "name": "26 MURK",
+      "url": "https://open.spotify.com/track/6J820Ntxl8Hov3uayap8Kg"
     },
     {
       "album": {
@@ -342,7 +364,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 122000,
       "name": "808",
       "url": "https://open.spotify.com/track/0r8iGm1w5lPfQsYJ1xwEq6"
@@ -404,7 +426,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 202608,
       "name": "A Long Time",
       "url": "https://open.spotify.com/track/4NJLBbS2NFDgbwBAHHpOXa"
@@ -2901,6 +2923,24 @@
     },
     {
       "album": {
+        "name": "BACK2U",
+        "url": "https://open.spotify.com/album/5YKgkMzHtMQ4U8neZFkZxC"
+      },
+      "artists": [
+        {
+          "name": "Pauline Herr",
+          "url": "https://open.spotify.com/artist/66VgJGpaRMwrNaS2MPqIDf"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164307,
+      "name": "BACK2U",
+      "url": "https://open.spotify.com/track/4HPc1CIgDpFo7gcat6YciB"
+    },
+    {
+      "album": {
         "name": "BACKBONE",
         "url": "https://open.spotify.com/album/364RGa8yL2ZsIWlLoNSzIY"
       },
@@ -3536,7 +3576,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 190801,
       "name": "Bass Cannon (Flux's Version) - Crankdat Remix",
       "url": "https://open.spotify.com/track/3b7doVly0rz4na3rqZUasE"
@@ -9548,7 +9588,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 212413,
       "name": "Deeper",
       "url": "https://open.spotify.com/track/784sVvyBnMvsrwHQy1QLQX"
@@ -9982,6 +10022,28 @@
       "duration_ms": 132000,
       "name": "Die Young",
       "url": "https://open.spotify.com/track/09qze0BFdLERhcw0058gNv"
+    },
+    {
+      "album": {
+        "name": "die4u",
+        "url": "https://open.spotify.com/album/3pExxrjpFI8BdNjXJWENTJ"
+      },
+      "artists": [
+        {
+          "name": "Dabin",
+          "url": "https://open.spotify.com/artist/7lZauDnRoAC3kmaYae2opv"
+        },
+        {
+          "name": "Ray Volpe",
+          "url": "https://open.spotify.com/artist/2K9qsrYnsu1EWt7ZQkkuXb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152571,
+      "name": "die4u",
+      "url": "https://open.spotify.com/track/67mvZnIexRlcJCHXuxPWgc"
     },
     {
       "album": {
@@ -14278,7 +14340,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 188571,
       "name": "Final Bonk",
       "url": "https://open.spotify.com/track/73NKwK7CHB0GXovxk24aOu"
@@ -15324,6 +15386,24 @@
       "duration_ms": 191836,
       "name": "Frequency Knife",
       "url": "https://open.spotify.com/track/1V2gN3aisB9mQRH8hWEbwY"
+    },
+    {
+      "album": {
+        "name": "FRESH (BALLS)",
+        "url": "https://open.spotify.com/album/3LtC82tTIUy80HSgtzuW6C"
+      },
+      "artists": [
+        {
+          "name": "Tokyo Machine",
+          "url": "https://open.spotify.com/artist/3bwENxqj9nhaAI3fsAwmv9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183281,
+      "name": "FRESH (BALLS)",
+      "url": "https://open.spotify.com/track/56kZWabmrZFJV0G4oWo4BE"
     },
     {
       "album": {
@@ -20218,7 +20298,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 248275,
       "name": "ILFTR",
       "url": "https://open.spotify.com/track/5V7y6mLUW3Gyu8IE3v2X3T"
@@ -20714,6 +20794,32 @@
       "duration_ms": 167533,
       "name": "INFERNO",
       "url": "https://open.spotify.com/track/0qGWp7DlpMBeD1ol9uTHfV"
+    },
+    {
+      "album": {
+        "name": "Inhale",
+        "url": "https://open.spotify.com/album/5wD4YmHQryJbNnyLaZfQlE"
+      },
+      "artists": [
+        {
+          "name": "NGHTMRE",
+          "url": "https://open.spotify.com/artist/76M2Ekj8bG8W7X2nbx2CpF"
+        },
+        {
+          "name": "Arcando",
+          "url": "https://open.spotify.com/artist/0ycvq8upLhNmddPdQXhLOy"
+        },
+        {
+          "name": "Mougleta",
+          "url": "https://open.spotify.com/artist/4gmndqcVVyxmzgOunTiuAD"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215172,
+      "name": "Inhale",
+      "url": "https://open.spotify.com/track/6ioHfQTyEW4qrzH8vxJmch"
     },
     {
       "album": {
@@ -23838,7 +23944,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 204137,
       "name": "Lose It All",
       "url": "https://open.spotify.com/track/0Zq2IfabhVry15laf5Irtk"
@@ -24062,7 +24168,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 195428,
       "name": "LOUDER",
       "url": "https://open.spotify.com/track/3brvssSESxEX10VwiPWpB3"
@@ -25248,6 +25354,24 @@
       "duration_ms": 270000,
       "name": "Microworlds",
       "url": "https://open.spotify.com/track/5sDu7SdtfxXRcqWQd40eoi"
+    },
+    {
+      "album": {
+        "name": "Middle Of The Night",
+        "url": "https://open.spotify.com/album/30FOh1SlIKeVwPspYxDATm"
+      },
+      "artists": [
+        {
+          "name": "Z3LLA",
+          "url": "https://open.spotify.com/artist/5GsXRkwr74MAPYBjrgUT02"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161142,
+      "name": "MIDDLE OF THE NIGHT",
+      "url": "https://open.spotify.com/track/6bJ4UI9N9An4XJgPw8TRw3"
     },
     {
       "album": {
@@ -29232,6 +29356,28 @@
       "duration_ms": 238401,
       "name": "Over My Head",
       "url": "https://open.spotify.com/track/01ft7EehsvcgF5sjwG7LrH"
+    },
+    {
+      "album": {
+        "name": "Overdose",
+        "url": "https://open.spotify.com/album/3dIvFyGyMUSfbshxBLDZpL"
+      },
+      "artists": [
+        {
+          "name": "Cyclops",
+          "url": "https://open.spotify.com/artist/1vOTVnnyLvVTeuwrZLghCN"
+        },
+        {
+          "name": "Gabriel Eli",
+          "url": "https://open.spotify.com/artist/6Ro6AlBLndB1ttsLAOZP6h"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199862,
+      "name": "Overdose",
+      "url": "https://open.spotify.com/track/5HMeIf8vdAJrEu8DHTZzlI"
     },
     {
       "album": {
@@ -35851,6 +35997,36 @@
     },
     {
       "album": {
+        "name": "Slip Away",
+        "url": "https://open.spotify.com/album/2XW4C0ZrK8fwPjcK0TYqvo"
+      },
+      "artists": [
+        {
+          "name": "Shades",
+          "url": "https://open.spotify.com/artist/3hZYcnuncZYCJzqO9pwpAK"
+        },
+        {
+          "name": "G Jones",
+          "url": "https://open.spotify.com/artist/0gXx2aQ2mfovDfqCw10MQC"
+        },
+        {
+          "name": "Eprom",
+          "url": "https://open.spotify.com/artist/2c2X6dr1PHctH24BxNOjHi"
+        },
+        {
+          "name": "Alix Perez",
+          "url": "https://open.spotify.com/artist/4e6pQ61gYReORJoXcrQH1Z"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 280113,
+      "name": "Slip Away",
+      "url": "https://open.spotify.com/track/7wvsuB9yY41K2ntgkgC6KT"
+    },
+    {
+      "album": {
         "name": "Slipping Away",
         "url": "https://open.spotify.com/album/7EXVGfPuGsVuqkEjVIdZak"
       },
@@ -37742,7 +37918,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 165517,
       "name": "SUFFOCATING (with Adalaide Adams)",
       "url": "https://open.spotify.com/track/48Uh86xRi2vWHwh47e5hOn"
@@ -42314,6 +42490,28 @@
     {
       "album": {
         "name": "Waiting",
+        "url": "https://open.spotify.com/album/7dnMc4khkuhZsc5sE10iAZ"
+      },
+      "artists": [
+        {
+          "name": "GRiZ",
+          "url": "https://open.spotify.com/artist/25oLRSUjJk4YHNUsQXk7Ut"
+        },
+        {
+          "name": "A Little Sound",
+          "url": "https://open.spotify.com/artist/1Jv2F8VFJsSr2XKte0vpbQ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195348,
+      "name": "Waiting",
+      "url": "https://open.spotify.com/track/4i0zhaZWHfXBFkVqWNCzCT"
+    },
+    {
+      "album": {
+        "name": "Waiting",
         "url": "https://open.spotify.com/album/3b8zqouJM1exZabdPAs3gf"
       },
       "artists": [
@@ -44058,7 +44256,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 181497,
       "name": "Wonky",
       "url": "https://open.spotify.com/track/0M6v8qTwT7wfiEsAmLQKdd"
@@ -44338,6 +44536,28 @@
       "duration_ms": 254117,
       "name": "Wreck It",
       "url": "https://open.spotify.com/track/2waFCELdaCc13CnQX591wz"
+    },
+    {
+      "album": {
+        "name": "HEAR2MOVE, Vol. 1",
+        "url": "https://open.spotify.com/album/37ayPPDNcaMkiGy9l8EgUS"
+      },
+      "artists": [
+        {
+          "name": "TroyBoi",
+          "url": "https://open.spotify.com/artist/0tvpihdAsKiNnP6sWS3jUI"
+        },
+        {
+          "name": "Jon Casey",
+          "url": "https://open.spotify.com/artist/5ttBnysifryX99bjzeFPGr"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137742,
+      "name": "WTF? (What the Funk?)",
+      "url": "https://open.spotify.com/track/1ktEblZsU673oiLFXhY2rd"
     },
     {
       "album": {

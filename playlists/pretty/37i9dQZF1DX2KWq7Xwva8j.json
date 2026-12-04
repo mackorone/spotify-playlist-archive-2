@@ -1,15 +1,35 @@
 {
-  "description": "El futuro ya est\u00e1 aqu\u00ed, con nuestra nueva promoci\u00f3n. Foto: Alcal\u00e1 Norte.",
-  "num_followers": 30225,
+  "description": "El futuro ya est\u00e1 aqu\u00ed, con nuestra nueva promoci\u00f3n. Foto: Teo Planell.",
+  "num_followers": 30227,
   "original_name": "RADAR Espa\u00f1a",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEWQr7H6mpWqCJLVi6FZn4KLdfZ8",
+  "snapshot_id": "AAAAABsV4mvbn8k0XPUuugD8e8hWCy/S",
   "tracks": [
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
+      "album": {
+        "name": "Lo Que Har\u00eda Un Hombre",
+        "url": "https://open.spotify.com/album/634b5w35SGrpjR7rjDND4w"
+      },
+      "artists": [
+        {
+          "name": "Teo Planell",
+          "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
+        },
+        {
+          "name": "Azuleja",
+          "url": "https://open.spotify.com/artist/4HUGSxQ2lu31jm5BsQjksX"
+        }
+      ],
+      "duration_ms": 360791,
+      "name": "Lo Que Har\u00eda Un Hombre",
+      "url": "https://open.spotify.com/track/2ESMY0IkrqZS1usNOx5Dl1"
+    },
+    {
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Dej\u00e9moslo Como Estaba",
         "url": "https://open.spotify.com/album/5DdqS1tEM2HzExhj0fXK1G"
@@ -25,7 +45,7 @@
       "url": "https://open.spotify.com/track/2POzBe7i64yZF0ngCST3MG"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "GARA",
         "url": "https://open.spotify.com/album/1VMl3DyqsgovHzaZX6k41h"
@@ -41,23 +61,7 @@
       "url": "https://open.spotify.com/track/6Rn5RH9UK1Vcg0b3wKAdGQ"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
-      "album": {
-        "name": "Camila / Qu\u00e9 Hay M\u00e1s Grande Que Este Amor",
-        "url": "https://open.spotify.com/album/28bcIOav5nLxZln1mZxPTG"
-      },
-      "artists": [
-        {
-          "name": "Teo Planell",
-          "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
-        }
-      ],
-      "duration_ms": 358625,
-      "name": "Qu\u00e9 Hay M\u00e1s Grande Que Este Amor",
-      "url": "https://open.spotify.com/track/2PTJGyZ11tvpfDUUp2enxD"
-    },
-    {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Volviendo a Nacer",
         "url": "https://open.spotify.com/album/4Yq59p8hTg1AEitTPp2za1"
@@ -73,7 +77,7 @@
       "url": "https://open.spotify.com/track/7cUOiUPXAYAL0S0O3lL9QY"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "P0RN0",
         "url": "https://open.spotify.com/album/6B0R5o69CqabFAfU3rIeeL"
@@ -93,7 +97,7 @@
       "url": "https://open.spotify.com/track/5LMy35rxqq4OG4VTWRMtz3"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "CHATO",
         "url": "https://open.spotify.com/album/4SLaAVMySWOlZXIKsnIZWM"
@@ -113,7 +117,23 @@
       "url": "https://open.spotify.com/track/2O9Dv1K2zHwF4j6jSApQLr"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
+      "album": {
+        "name": "Alcal\u00e1 Norte",
+        "url": "https://open.spotify.com/album/5WYizmVWxmqAlfL4FXmqKR"
+      },
+      "artists": [
+        {
+          "name": "Alcal\u00e1 Norte",
+          "url": "https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR"
+        }
+      ],
+      "duration_ms": 152762,
+      "name": "La Vida Ca\u00f1\u00f3n",
+      "url": "https://open.spotify.com/track/3ktWmFzt95zM8b4kLjvM4V"
+    },
+    {
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Una casa en el Teide",
         "url": "https://open.spotify.com/album/604M2cC6V6Idy4Lnt4b63I"
@@ -133,23 +153,7 @@
       "url": "https://open.spotify.com/track/72aG1rLcFRT8IPpkp2Hxpd"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
-      "album": {
-        "name": "Alcal\u00e1 Norte",
-        "url": "https://open.spotify.com/album/5WYizmVWxmqAlfL4FXmqKR"
-      },
-      "artists": [
-        {
-          "name": "Alcal\u00e1 Norte",
-          "url": "https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR"
-        }
-      ],
-      "duration_ms": 152762,
-      "name": "La Vida Ca\u00f1\u00f3n",
-      "url": "https://open.spotify.com/track/3ktWmFzt95zM8b4kLjvM4V"
-    },
-    {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Que no seas de nadie",
         "url": "https://open.spotify.com/album/3aReeY5pwXOg0cb533n6NU"
@@ -165,7 +169,7 @@
       "url": "https://open.spotify.com/track/07Gs0ryBZ4iU0pkzGbmuYN"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Lip Combo",
         "url": "https://open.spotify.com/album/277TqVAcStMNXa1Tta9cXT"
@@ -189,10 +193,10 @@
       "url": "https://open.spotify.com/track/2XBPRlrllcXr790bNLJwjS"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
-        "name": "Camila",
-        "url": "https://open.spotify.com/album/2tQFs7w7GqTfGFS8uT1Ev8"
+        "name": "Camila / Qu\u00e9 Hay M\u00e1s Grande Que Este Amor",
+        "url": "https://open.spotify.com/album/28bcIOav5nLxZln1mZxPTG"
       },
       "artists": [
         {
@@ -200,28 +204,12 @@
           "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
         }
       ],
-      "duration_ms": 123375,
-      "name": "Camila",
-      "url": "https://open.spotify.com/track/2C4GuNW7SzpQth4I17xUgY"
+      "duration_ms": 358625,
+      "name": "Qu\u00e9 Hay M\u00e1s Grande Que Este Amor",
+      "url": "https://open.spotify.com/track/2PTJGyZ11tvpfDUUp2enxD"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
-      "album": {
-        "name": "Mi loco cowboy",
-        "url": "https://open.spotify.com/album/55FFc3Qs71UsBrKSaA5PQj"
-      },
-      "artists": [
-        {
-          "name": "Gara Dur\u00e1n",
-          "url": "https://open.spotify.com/artist/1va3Zo4O6kJSYZ40c8D0Ag"
-        }
-      ],
-      "duration_ms": 188256,
-      "name": "Mi loco cowboy",
-      "url": "https://open.spotify.com/track/5XiFK0lqhOUlGPXFyfrIbc"
-    },
-    {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Alcal\u00e1 Norte",
         "url": "https://open.spotify.com/album/5WYizmVWxmqAlfL4FXmqKR"
@@ -237,7 +225,23 @@
       "url": "https://open.spotify.com/track/0lxSWjuNF9jLkL41wgpTZy"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
+      "album": {
+        "name": "Mi loco cowboy",
+        "url": "https://open.spotify.com/album/55FFc3Qs71UsBrKSaA5PQj"
+      },
+      "artists": [
+        {
+          "name": "Gara Dur\u00e1n",
+          "url": "https://open.spotify.com/artist/1va3Zo4O6kJSYZ40c8D0Ag"
+        }
+      ],
+      "duration_ms": 188256,
+      "name": "Mi loco cowboy",
+      "url": "https://open.spotify.com/track/5XiFK0lqhOUlGPXFyfrIbc"
+    },
+    {
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Tu no est\u00e1s sola",
         "url": "https://open.spotify.com/album/769d4Of1bYO5Pt3m1YLkpp"
@@ -257,7 +261,7 @@
       "url": "https://open.spotify.com/track/5kJJUScriQ6h6k3yIQfCgR"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Neofita",
         "url": "https://open.spotify.com/album/711kCEcjlE8DucV3Z7b2fp"
@@ -273,43 +277,23 @@
       "url": "https://open.spotify.com/track/1BHscyZF6ZHx534gxTsjPe"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
-        "name": "Demian",
-        "url": "https://open.spotify.com/album/6FRwKu5JqXnUCQRcbfENI8"
+        "name": "Camila",
+        "url": "https://open.spotify.com/album/2tQFs7w7GqTfGFS8uT1Ev8"
       },
       "artists": [
         {
           "name": "Teo Planell",
           "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
-        },
-        {
-          "name": "TRIST\u00c1N!",
-          "url": "https://open.spotify.com/artist/4XWTmdheb3gjg0P3tNQwT0"
         }
       ],
-      "duration_ms": 307000,
-      "name": "El Mundo Delante De Ti",
-      "url": "https://open.spotify.com/track/2Pk8xhJde8ueiR6OymzIov"
+      "duration_ms": 123375,
+      "name": "Camila",
+      "url": "https://open.spotify.com/track/2C4GuNW7SzpQth4I17xUgY"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
-      "album": {
-        "name": "Perderte",
-        "url": "https://open.spotify.com/album/0yE4QsghHbOQZfhkRch9nF"
-      },
-      "artists": [
-        {
-          "name": "Gara Dur\u00e1n",
-          "url": "https://open.spotify.com/artist/1va3Zo4O6kJSYZ40c8D0Ag"
-        }
-      ],
-      "duration_ms": 184300,
-      "name": "Perderte",
-      "url": "https://open.spotify.com/track/7FXn0TLF8sxLG6l9kUtJij"
-    },
-    {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Alcal\u00e1 Norte",
         "url": "https://open.spotify.com/album/5WYizmVWxmqAlfL4FXmqKR"
@@ -325,7 +309,23 @@
       "url": "https://open.spotify.com/track/7K7Qu4nsIF5YN14M4zElp2"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
+      "album": {
+        "name": "Perderte",
+        "url": "https://open.spotify.com/album/0yE4QsghHbOQZfhkRch9nF"
+      },
+      "artists": [
+        {
+          "name": "Gara Dur\u00e1n",
+          "url": "https://open.spotify.com/artist/1va3Zo4O6kJSYZ40c8D0Ag"
+        }
+      ],
+      "duration_ms": 184300,
+      "name": "Perderte",
+      "url": "https://open.spotify.com/track/7FXn0TLF8sxLG6l9kUtJij"
+    },
+    {
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Haci\u00e9ndome ilusiones",
         "url": "https://open.spotify.com/album/4N653iEm1amXAAtPL3QFuc"
@@ -341,7 +341,7 @@
       "url": "https://open.spotify.com/track/2iJwU9xQ3zYUCTfTYa2pcB"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "DEMONIAS MU\u00d1ECAS",
         "url": "https://open.spotify.com/album/6hTlEVdpr7QRWBICFZR88z"
@@ -361,7 +361,7 @@
       "url": "https://open.spotify.com/track/1F22SGMpR8KQMijk1ihj4r"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Demian",
         "url": "https://open.spotify.com/album/6FRwKu5JqXnUCQRcbfENI8"
@@ -370,14 +370,34 @@
         {
           "name": "Teo Planell",
           "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
+        },
+        {
+          "name": "TRIST\u00c1N!",
+          "url": "https://open.spotify.com/artist/4XWTmdheb3gjg0P3tNQwT0"
         }
       ],
-      "duration_ms": 188013,
-      "name": "Me Vas A Matar",
-      "url": "https://open.spotify.com/track/1vCsE1kvMsPLUk4WJ1ELaa"
+      "duration_ms": 307000,
+      "name": "El Mundo Delante De Ti",
+      "url": "https://open.spotify.com/track/2Pk8xhJde8ueiR6OymzIov"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
+      "album": {
+        "name": "El Hombre Planeta",
+        "url": "https://open.spotify.com/album/75WJJbM7cHUVEKBE9ofNx8"
+      },
+      "artists": [
+        {
+          "name": "Alcal\u00e1 Norte",
+          "url": "https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR"
+        }
+      ],
+      "duration_ms": 232255,
+      "name": "El Hombre Planeta",
+      "url": "https://open.spotify.com/track/6lAFH3RZ8ksjDrT2tITV4d"
+    },
+    {
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Placer de vivir",
         "url": "https://open.spotify.com/album/2GjY9NfZdA8glT6Mzd26C3"
@@ -397,23 +417,7 @@
       "url": "https://open.spotify.com/track/148LN4dJOFg4Y6G2Ezqnpu"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
-      "album": {
-        "name": "El Hombre Planeta",
-        "url": "https://open.spotify.com/album/75WJJbM7cHUVEKBE9ofNx8"
-      },
-      "artists": [
-        {
-          "name": "Alcal\u00e1 Norte",
-          "url": "https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR"
-        }
-      ],
-      "duration_ms": 232255,
-      "name": "El Hombre Planeta",
-      "url": "https://open.spotify.com/track/6lAFH3RZ8ksjDrT2tITV4d"
-    },
-    {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Solo Ama",
         "url": "https://open.spotify.com/album/0gUiuxsTkqRXZE6IUywRjh"
@@ -429,7 +433,7 @@
       "url": "https://open.spotify.com/track/7BToyjlXuJEPWhSdqQSC05"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "JANE DOE IN THE DREAM HOUSE",
         "url": "https://open.spotify.com/album/0cJtrnTkhdinnjnScKVLF2"
@@ -449,10 +453,10 @@
       "url": "https://open.spotify.com/track/6ccAIVGiwh5DsVMEdc14oS"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
-        "name": "Canci\u00f3n En Murcia",
-        "url": "https://open.spotify.com/album/4qHVRCKwAWVsBQpzwmaN7C"
+        "name": "Demian",
+        "url": "https://open.spotify.com/album/6FRwKu5JqXnUCQRcbfENI8"
       },
       "artists": [
         {
@@ -460,12 +464,12 @@
           "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
         }
       ],
-      "duration_ms": 118099,
-      "name": "Canci\u00f3n En Murcia",
-      "url": "https://open.spotify.com/track/02VdWA500FdKdurZf5Y3hv"
+      "duration_ms": 188013,
+      "name": "Me Vas A Matar",
+      "url": "https://open.spotify.com/track/1vCsE1kvMsPLUk4WJ1ELaa"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "TROYA",
         "url": "https://open.spotify.com/album/7f9VUTJqqXjMWJl8Sa8xQI"
@@ -485,7 +489,7 @@
       "url": "https://open.spotify.com/track/5Lb0zm6G95Ckud7xi7CObX"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Alcal\u00e1 Norte",
         "url": "https://open.spotify.com/album/5WYizmVWxmqAlfL4FXmqKR"
@@ -501,7 +505,7 @@
       "url": "https://open.spotify.com/track/3dm8ExUF8GZa6EXN7kKAZR"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "El Mundo Nadie",
         "url": "https://open.spotify.com/album/2ebXa37CytU1fUkMucOhWN"
@@ -517,7 +521,7 @@
       "url": "https://open.spotify.com/track/2drLIPJ3A7yJgsUnbJc1UI"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "CONTACTO CONTACTO",
         "url": "https://open.spotify.com/album/3CWv28U3V5aGzuTt43nmF9"
@@ -541,7 +545,7 @@
       "url": "https://open.spotify.com/track/5QJy18IleL2NVnI9Kfhj5h"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "ALKIMIA",
         "url": "https://open.spotify.com/album/4no0LJWNTlcykcQPWMKDtd"
@@ -557,10 +561,10 @@
       "url": "https://open.spotify.com/track/5vPJFif5AA5whBJvhPvHGM"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
-        "name": "Beatrice",
-        "url": "https://open.spotify.com/album/1eLk3Z1aBVgPaIMH3JhqDr"
+        "name": "Canci\u00f3n En Murcia",
+        "url": "https://open.spotify.com/album/4qHVRCKwAWVsBQpzwmaN7C"
       },
       "artists": [
         {
@@ -568,12 +572,12 @@
           "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
         }
       ],
-      "duration_ms": 138150,
-      "name": "Beatrice",
-      "url": "https://open.spotify.com/track/60soEK2W8RM0Yo4mg9Arbm"
+      "duration_ms": 118099,
+      "name": "Canci\u00f3n En Murcia",
+      "url": "https://open.spotify.com/track/02VdWA500FdKdurZf5Y3hv"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "El Endemoniao",
         "url": "https://open.spotify.com/album/0ynF4FlizK18ZSlSuLvjOo"
@@ -589,7 +593,7 @@
       "url": "https://open.spotify.com/track/6MGPdKnqiyEqDzEIxoEsvT"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "La Ruleta",
         "url": "https://open.spotify.com/album/1EOtjk5NtQAAFWayhbCB2a"
@@ -605,7 +609,7 @@
       "url": "https://open.spotify.com/track/6Bmtn6pCBjK8jea8HoouQg"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "EL TASER DE MAM\u00c1 (REMIX)",
         "url": "https://open.spotify.com/album/4I7qJNZaCBSR6mGKU4HxD1"
@@ -645,7 +649,7 @@
       "url": "https://open.spotify.com/track/2SINilxUbNWB55Tcl6UFK5"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "ALKIMIA",
         "url": "https://open.spotify.com/album/4no0LJWNTlcykcQPWMKDtd"
@@ -661,10 +665,10 @@
       "url": "https://open.spotify.com/track/18zzzdkP3Ns1JNR0764nNY"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
-        "name": "Demian",
-        "url": "https://open.spotify.com/album/6FRwKu5JqXnUCQRcbfENI8"
+        "name": "Beatrice",
+        "url": "https://open.spotify.com/album/1eLk3Z1aBVgPaIMH3JhqDr"
       },
       "artists": [
         {
@@ -672,12 +676,12 @@
           "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
         }
       ],
-      "duration_ms": 145625,
-      "name": "C\u00f3mo Pensarte Mal",
-      "url": "https://open.spotify.com/track/5N8fN1KXVJ4py0xKeeKr0D"
+      "duration_ms": 138150,
+      "name": "Beatrice",
+      "url": "https://open.spotify.com/track/60soEK2W8RM0Yo4mg9Arbm"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Alcal\u00e1 Norte",
         "url": "https://open.spotify.com/album/5WYizmVWxmqAlfL4FXmqKR"
@@ -693,7 +697,7 @@
       "url": "https://open.spotify.com/track/0rpWNeRBXnHPIaHBplGJW3"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Sea como Sea",
         "url": "https://open.spotify.com/album/4XxPjsotbbdjY4T4iDG5pP"
@@ -709,7 +713,7 @@
       "url": "https://open.spotify.com/track/0P4VuDVzqrZMXGpgl8T20C"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "T\u00da Y YO",
         "url": "https://open.spotify.com/album/0kh1590sccSWKaAD5KeQcm"
@@ -733,7 +737,7 @@
       "url": "https://open.spotify.com/track/28DaYAyVnQwCIszMqi5FCV"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "ALKIMIA",
         "url": "https://open.spotify.com/album/4no0LJWNTlcykcQPWMKDtd"
@@ -749,10 +753,10 @@
       "url": "https://open.spotify.com/track/6PlRV8KcMYSuS4p3tkSlow"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
-        "name": "Abraxas!",
-        "url": "https://open.spotify.com/album/4N4sRpZtxchJKh9X7M203i"
+        "name": "Demian",
+        "url": "https://open.spotify.com/album/6FRwKu5JqXnUCQRcbfENI8"
       },
       "artists": [
         {
@@ -760,12 +764,12 @@
           "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
         }
       ],
-      "duration_ms": 249124,
-      "name": "Abraxas!",
-      "url": "https://open.spotify.com/track/1nqMR425oUyX80sqK0oBZs"
+      "duration_ms": 145625,
+      "name": "C\u00f3mo Pensarte Mal",
+      "url": "https://open.spotify.com/track/5N8fN1KXVJ4py0xKeeKr0D"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Los Llamados Pitag\u00f3ricos",
         "url": "https://open.spotify.com/album/6FsxcuAF5nouopLZ5ZE6Kz"
@@ -781,7 +785,7 @@
       "url": "https://open.spotify.com/track/7ydaxAURHTlX3JGOo7JEsW"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "Esto del Amor Nada",
         "url": "https://open.spotify.com/album/4eTy6HIxG2V7hE70TgVjTh"
@@ -797,7 +801,7 @@
       "url": "https://open.spotify.com/track/2BvsXvXXWMxnCYNG8CwgTP"
     },
     {
-      "added_at": "2026-11-06 09:29:27",
+      "added_at": "2026-12-04 09:31:17",
       "album": {
         "name": "JANE DOE IN THE DREAM HOUSE",
         "url": "https://open.spotify.com/album/0cJtrnTkhdinnjnScKVLF2"
@@ -815,6 +819,22 @@
       "duration_ms": 138352,
       "name": "CONEJITA PLAYBOY",
       "url": "https://open.spotify.com/track/7i1FtYA6fHykC4CiHY1Ift"
+    },
+    {
+      "added_at": "2026-12-04 09:31:17",
+      "album": {
+        "name": "Abraxas!",
+        "url": "https://open.spotify.com/album/4N4sRpZtxchJKh9X7M203i"
+      },
+      "artists": [
+        {
+          "name": "Teo Planell",
+          "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
+        }
+      ],
+      "duration_ms": 249124,
+      "name": "Abraxas!",
+      "url": "https://open.spotify.com/track/1nqMR425oUyX80sqK0oBZs"
     }
   ],
   "unique_name": "RADAR Espa\u00f1a",

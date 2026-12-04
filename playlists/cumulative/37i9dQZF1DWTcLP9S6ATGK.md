@@ -4,7 +4,7 @@
 
 > Menemani akhir pekanmu dengan lagu\-lagu terbaru\. Cover: Ardhito Pramono, Bemby Gusti
 
-1,254 songs - 3 day 9 hr 8 min
+1,255 songs - 3 day 9 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -106,7 +106,7 @@
 | [Ayah](https://open.spotify.com/track/1PWxYFLoRym2VMPGn4bXpm) | [Hezky Jo](https://open.spotify.com/artist/1FO1Zgj1ozLtN503tCsRtJ) | [Ayah](https://open.spotify.com/album/3yeNDTjzmmaFnEPh7FemIq) | 3:46 | 2026-11-26 |  |
 | [Ayah](https://open.spotify.com/track/4uf4iaPMldbGNu85Zq7Jc9) | [Karnamereka](https://open.spotify.com/artist/7ihcdlIbI4nuavBwOA5QXq) | [Ayah](https://open.spotify.com/album/4XO3xVelLNSDQNxoajB00Y) | 4:02 | 2024-12-12 | 2025-09-26 |
 | [Ayo Kita Puasa](https://open.spotify.com/track/0V6zvdFKTahQ4XS8WtpI4J) | [Fajar Sadboy](https://open.spotify.com/artist/24l1ZWsEGThOEp6ATWyHvI), [Mahesya Pratama](https://open.spotify.com/artist/3URxGBRXr1lMVtVjm4oGyI), [Dorrein Latuputty](https://open.spotify.com/artist/1y2slwpNoGCqQHfcLevjO1), [Kobam](https://open.spotify.com/artist/39YqtihM7qxWlqvXK3vwe4) | [Ayo Kita Puasa](https://open.spotify.com/album/2NJoWRAaLUWrN9p6ggk0Qv) | 3:27 | 2025-02-20 | 2025-03-21 |
-| [Ayo Senyumlah](https://open.spotify.com/track/6jGZMHV5ONeZZmITCTe34V) | [JKT48](https://open.spotify.com/artist/2l8I5pWUnfF7bMK1z6EJRk) | [Ayo Senyumlah](https://open.spotify.com/album/1cIQrZqp65UrwJsIAAAHqg) | 4:36 | 2026-10-29 |  |
+| [Ayo Senyumlah](https://open.spotify.com/track/6jGZMHV5ONeZZmITCTe34V) | [JKT48](https://open.spotify.com/artist/2l8I5pWUnfF7bMK1z6EJRk) | [Ayo Senyumlah](https://open.spotify.com/album/1cIQrZqp65UrwJsIAAAHqg) | 4:36 | 2026-10-29 | 2026-12-04 |
 | [Baby I'm Sorry](https://open.spotify.com/track/7N3fCuTW73IhphZ1Ms2One) | [Tiket](https://open.spotify.com/artist/1vhz9FJUh57QhAiRsB6fAM), [Rifqi FTR](https://open.spotify.com/artist/0E7e9JsNEXjJ608E1MJnvh) | [Baby I'm Sorry](https://open.spotify.com/album/6kkz2w7oFfQ0nefIrF8FQo) | 3:47 | 2026-11-20 |  |
 | [Badut](https://open.spotify.com/track/7o12WO9nt0euUwWxFmF0JR) | [Meiska](https://open.spotify.com/artist/1ZT1OfVAO3kpOEHVejBxV8) | [Badut](https://open.spotify.com/album/6YNeGarkB0E3QtPOUa8Vmi) | 4:18 | 2024-06-27 | 2024-07-12 |
 | [Bagai Cinta Pertama](https://open.spotify.com/track/3Q0E55yrI5HKmsNGgH5RPp) | [JKT48](https://open.spotify.com/artist/2l8I5pWUnfF7bMK1z6EJRk) | [Bagai Cinta Pertama](https://open.spotify.com/album/4hBpR8Y7lcu4fejhM3VtO0) | 4:05 | 2026-09-10 | 2026-10-09 |
@@ -392,6 +392,7 @@
 | [Hai, Halo](https://open.spotify.com/track/5Mk7UWSiUaO71cuTvTfPkE) | [KIM](https://open.spotify.com/artist/1ltPgn4r3rgK3NcpJZScIp) | [Hai, Halo](https://open.spotify.com/album/5mAJ0GkVVGw0vlxjIvQpUj) | 3:45 | 2026-11-20 |  |
 | [Halal Selamanya](https://open.spotify.com/track/0Lk9VNcKBcmPEhjlC7fo5K) | [Dikta Wicaksono](https://open.spotify.com/artist/0zUPDmk0fO1r3OdJWZxGKj) | [Halal Selamanya](https://open.spotify.com/album/6AkRaIeU2rjDAsIL3S0T7E) | 3:52 | 2025-05-08 | 2025-08-09 |
 | [Half of Me](https://open.spotify.com/track/0pikTAPluHBFvaNhJ5LvQe) | [Dinda Ghania](https://open.spotify.com/artist/2nPIQ6GuHJQEqDRkZvDJn4) | [Half of Me](https://open.spotify.com/album/15eJ15Nmn2VkqHlHy0t5UN) | 3:04 | 2026-07-09 | 2026-08-07 |
+| [Hampir Jadi Selamanya](https://open.spotify.com/track/1j4gtADO0KU9ZTQOxvd5xj) | [Fadhilah Intan](https://open.spotify.com/artist/452u7UZFOhNTdO5dQwbhzL) | [Hampir Jadi Selamanya](https://open.spotify.com/album/71KjxFsLiz57sralLavFDn) | 4:19 | 2026-12-04 |  |
 | [Hancur Dulu](https://open.spotify.com/track/0jGCEBg6USVRBs1qAuAHdy) | [Ashilla](https://open.spotify.com/artist/7jA9x4lrBn3tnvJxhCQnlf) | [Hancur Dulu](https://open.spotify.com/album/790er6QBeEAHY6MLYNbU5l) | 3:46 | 2026-02-26 | 2026-04-24 |
 | [Hanya Lolongan](https://open.spotify.com/track/3gedUqUJEgNoDqDaQZwTUo) | [Nabila Taqiyyah](https://open.spotify.com/artist/0sLoVTeBT6akDY7ecDxKYe) | [Hanya Lolongan](https://open.spotify.com/album/7nYVMupxePZbCAczopKbWr) | 3:49 | 2024-06-27 | 2024-07-27 |
 | [Hanya Sementara](https://open.spotify.com/track/2Vw6bJNZJ4tlfqtGHDa6Ip) | [Ardhito Pramono](https://open.spotify.com/artist/3TkSKriI4EZmTxSFyzs0fd) | [Hanya Sementara](https://open.spotify.com/album/2VIIKPBAprILtqXYD99RaA) | 5:04 | 2025-03-13 | 2025-04-25 |

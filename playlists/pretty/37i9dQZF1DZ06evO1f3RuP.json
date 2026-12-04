@@ -1,6 +1,6 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 358,
+  "num_followers": 359,
   "original_name": "This Is BAYLI",
   "owner": {
     "name": "Spotify",
@@ -67,8 +67,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "sushi for breakfast",
-        "url": "https://open.spotify.com/album/6UedFShxAuOMdhcdnLNyt8"
+        "name": "stories from new york",
+        "url": "https://open.spotify.com/album/2qk0vagquh5WnBcF54E8oI"
       },
       "artists": [
         {
@@ -76,9 +76,9 @@
           "url": "https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9"
         }
       ],
-      "duration_ms": 127037,
-      "name": "sushi for breakfast",
-      "url": "https://open.spotify.com/track/1tXi8DZG7q0eg9idatC5Zv"
+      "duration_ms": 157802,
+      "name": "foreigner",
+      "url": "https://open.spotify.com/track/47WQxbmq9SEe7BC5ksgVJ0"
     },
     {
       "added_at": null,
@@ -99,8 +99,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "stories from new york",
-        "url": "https://open.spotify.com/album/2qk0vagquh5WnBcF54E8oI"
+        "name": "sushi for breakfast",
+        "url": "https://open.spotify.com/album/6UedFShxAuOMdhcdnLNyt8"
       },
       "artists": [
         {
@@ -108,9 +108,9 @@
           "url": "https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9"
         }
       ],
-      "duration_ms": 157802,
-      "name": "foreigner",
-      "url": "https://open.spotify.com/track/47WQxbmq9SEe7BC5ksgVJ0"
+      "duration_ms": 127037,
+      "name": "sushi for breakfast",
+      "url": "https://open.spotify.com/track/1tXi8DZG7q0eg9idatC5Zv"
     },
     {
       "added_at": null,
@@ -139,38 +139,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "16",
-        "url": "https://open.spotify.com/album/1BDcSQxnRjIqba01dpoHbg"
-      },
-      "artists": [
-        {
-          "name": "BAYLI",
-          "url": "https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9"
-        }
-      ],
-      "duration_ms": 144637,
-      "name": "16",
-      "url": "https://open.spotify.com/track/0l4KQtyqJVPrbE5xJeYhwG"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "NO RE-ENTRY",
-        "url": "https://open.spotify.com/album/3gUwFjbvPiO4i5vseJHg5G"
-      },
-      "artists": [
-        {
-          "name": "BAYLI",
-          "url": "https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9"
-        }
-      ],
-      "duration_ms": 121423,
-      "name": "SUGARCOAT",
-      "url": "https://open.spotify.com/track/0OUDA18X0UoB1VJRXZiI9Z"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Float (feat. BAYLI)",
         "url": "https://open.spotify.com/album/7oGQVPQR0LNdBcGpFaDag5"
       },
@@ -191,6 +159,38 @@
       "duration_ms": 174193,
       "name": "Float (feat. BAYLI)",
       "url": "https://open.spotify.com/track/20fWv7580PvwdmWnVqHPDc"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "NO RE-ENTRY",
+        "url": "https://open.spotify.com/album/3gUwFjbvPiO4i5vseJHg5G"
+      },
+      "artists": [
+        {
+          "name": "BAYLI",
+          "url": "https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9"
+        }
+      ],
+      "duration_ms": 121423,
+      "name": "SUGARCOAT",
+      "url": "https://open.spotify.com/track/0OUDA18X0UoB1VJRXZiI9Z"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "16",
+        "url": "https://open.spotify.com/album/1BDcSQxnRjIqba01dpoHbg"
+      },
+      "artists": [
+        {
+          "name": "BAYLI",
+          "url": "https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9"
+        }
+      ],
+      "duration_ms": 144637,
+      "name": "16",
+      "url": "https://open.spotify.com/track/0l4KQtyqJVPrbE5xJeYhwG"
     },
     {
       "added_at": null,

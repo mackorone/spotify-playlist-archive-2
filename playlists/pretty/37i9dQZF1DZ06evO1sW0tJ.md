@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1sW0tJ.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,424 likes - 49 songs - 3 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,426 likes - 49 songs - 3 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1sW0tJ.md) - [plain]
 | 48 | [Gemischte Chöre No\. 1\-3: Abendfeier in Venedig](https://open.spotify.com/track/1uTHMY23M3klco85tgFusK) | [Clara Schumann](https://open.spotify.com/artist/2yzaWNFV3cxmcRZtwtr5WC), [Kammerchor Berlin](https://open.spotify.com/artist/1uesMANco9KJcrpgX4hguq), [Stefan Rauh](https://open.spotify.com/artist/5zlVRhJRnmSbWkyLKlQE9o) | [Brahms and His Friends \(Kammerchor Berlin\)](https://open.spotify.com/album/3gDVieNOePzO8N1SrWzvUl) | 4:04 |
 | 49 | [6 Lieder, Op\. 13: No\. 5, Ich hab in deinem Auge \(Arr\. Rouger for Choir and Piano\)](https://open.spotify.com/track/6hjYDuDibRYOzz9BJhrV59) | [Clara Schumann](https://open.spotify.com/artist/2yzaWNFV3cxmcRZtwtr5WC), [Katharina Schlenker](https://open.spotify.com/artist/0ZDZKQRzh91SL1sYg5PL5q), [figure humaine kammerchor](https://open.spotify.com/artist/5ZtUa4EuIz9bISCR11GY6w), [Denis Rouger](https://open.spotify.com/artist/3NaHR027J5FIWwvaRWAMXF) | [...wo die Zitronen blühn](https://open.spotify.com/album/7aJHFPy7ULfY3prEatAK3t) | 1:47 |
 
-Snapshot ID: `aw4OAAAAAAD3mijWrzoFJP0gtjkk/RBh`
+Snapshot ID: `aw9fgAAAAAAd/DTCluvcCFYdVf68vfka`

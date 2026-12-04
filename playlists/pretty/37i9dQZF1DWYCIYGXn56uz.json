@@ -1,6 +1,6 @@
 {
   "description": "solo le tracce con l'aura migliore \ud83d\udc7e Madame & The \ud83d\udc10 in cover (geniali)",
-  "num_followers": 455358,
+  "num_followers": 455342,
   "original_name": "GENERAZIONE Z",
   "owner": {
     "name": "Spotify",
@@ -8,6 +8,26 @@
   },
   "snapshot_id": "AAAAAP3/LnobdB4fT+VmsfboxFeNYbjf",
   "tracks": [
+    {
+      "added_at": "2026-12-03 23:02:43",
+      "album": {
+        "name": "SINTOMI FEAT TONY BOY",
+        "url": "https://open.spotify.com/album/7JRnC0mQkPkRTuACTMdF36"
+      },
+      "artists": [
+        {
+          "name": "Madame",
+          "url": "https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3"
+        },
+        {
+          "name": "Tony Boy",
+          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
+        }
+      ],
+      "duration_ms": 170117,
+      "name": "SINTOMI FEAT TONY BOY",
+      "url": "https://open.spotify.com/track/2dfbKRulZsi6sgbPFnuSre"
+    },
     {
       "added_at": "2026-12-03 23:02:43",
       "album": {

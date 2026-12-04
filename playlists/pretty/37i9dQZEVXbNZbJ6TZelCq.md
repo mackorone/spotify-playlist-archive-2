@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbNZbJ6TZelCq.md) - [plain]
 
 > Your daily update of the most played tracks right now \- Romania.
 
-[Spotify](https://open.spotify.com/user/spotify) - 39,339 likes - 50 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 39,341 likes - 50 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbNZbJ6TZelCq.md) - [plain]
 | 49 | [Ce Intrari Avem](https://open.spotify.com/track/0zrVEuNAcZFPvVw6uIQO0g) | [Tussin](https://open.spotify.com/artist/5DcOHhTZVih46OXGXHeSGb), [DaDon](https://open.spotify.com/artist/4dPVjczzpR0wTcIfEfqteT), [Kivu](https://open.spotify.com/artist/5lhiLwG0vAnsdj5HerruM6) | [Capitanu'](https://open.spotify.com/album/70V0TTNWiq2eKw19EorR03) | 3:38 |
 | 50 | [Mă sună nebunele](https://open.spotify.com/track/14WRFJcCJpyQnPAj4hv7O7) | [Lazy Ed](https://open.spotify.com/artist/23l5vFzRRC5iUKVCH2eb4T) | [Mă sună nebunele](https://open.spotify.com/album/4N4PLJa3NezmNCZugWYRqN) | 3:09 |
 
-Snapshot ID: `MqSzSAAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu`

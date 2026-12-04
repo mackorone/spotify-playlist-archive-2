@@ -1,13 +1,29 @@
 {
-  "description": "\u00a1Estos son los nombres que amplifican el sonido indie de los Andes! Foto: Greccia y Sotomonte",
-  "num_followers": 27766,
+  "description": "\u00a1Estos son los nombres que amplifican el sonido indie de los Andes! Foto: Irepelusa",
+  "num_followers": 27769,
   "original_name": "Indie Andinos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABsGqXH6Ho80UEub9BeCMsy7VsGy",
+  "snapshot_id": "AAAAAC2+DCD9AFDlpOUfi0FXPth8+323",
   "tracks": [
+    {
+      "added_at": "2026-12-04 04:59:20",
+      "album": {
+        "name": "SOLO QUIERO TUS BESOS",
+        "url": "https://open.spotify.com/album/5a8dcV1nmTI3g3TlD2dxBM"
+      },
+      "artists": [
+        {
+          "name": "Irepelusa",
+          "url": "https://open.spotify.com/artist/3KaNWDYObY73SDpcZBRzuw"
+        }
+      ],
+      "duration_ms": 186706,
+      "name": "SOLO QUIERO TUS BESOS",
+      "url": "https://open.spotify.com/track/5cpDHKlrXTG4ROfR985X7H"
+    },
     {
       "added_at": "2026-10-23 04:59:32",
       "album": {

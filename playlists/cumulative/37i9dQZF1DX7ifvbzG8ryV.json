@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-03-28",
-  "description": "From the LGBTQIA+ songwriters that make the music happen. This month's cover: <a href=\"spotify:playlist:37i9dQZF1EFHr9lqIT58J2\">Abi Flynn</a>",
+  "description": "From the LGBTQIA+ songwriters that make the music happen. This month's cover: <a href=\"spotify:artist:6kpQQUxQqxZEXaaWEoFdhY\">Chris Housman</a>",
   "name": "GLOW Songwriters",
   "tracks": [
     {
@@ -56,7 +56,7 @@
       ],
       "date_added": "2026-02-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 222213,
       "name": "11 Blocks",
       "url": "https://open.spotify.com/track/7nZBRPj89rgeZ5eBLp2J7P"
@@ -589,6 +589,36 @@
     },
     {
       "album": {
+        "name": "Been Done Did That",
+        "url": "https://open.spotify.com/album/46I4Pf4vJ1edSASJUiE5p9"
+      },
+      "artists": [
+        {
+          "name": "The Cowgays",
+          "url": "https://open.spotify.com/artist/2rG9ESI499Me0pp96Tg1H7"
+        },
+        {
+          "name": "Adam Mac",
+          "url": "https://open.spotify.com/artist/5bZmOxBzONPjrWwoAG8PuL"
+        },
+        {
+          "name": "Brooke Eden",
+          "url": "https://open.spotify.com/artist/6TFhESBLRTi95wmI1dRFVt"
+        },
+        {
+          "name": "Chris Housman",
+          "url": "https://open.spotify.com/artist/6kpQQUxQqxZEXaaWEoFdhY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187377,
+      "name": "Been Done Did That",
+      "url": "https://open.spotify.com/track/66Gh0R8OVqgyJxyfRSGCdz"
+    },
+    {
+      "album": {
         "name": "Believe Me",
         "url": "https://open.spotify.com/album/7GJVQX2wiktNMP4QV20Y3E"
       },
@@ -1046,6 +1076,24 @@
       "duration_ms": 280680,
       "name": "Contaminated",
       "url": "https://open.spotify.com/track/4tJi4dodnpJ0MSKj2w6OkP"
+    },
+    {
+      "album": {
+        "name": "Cowman",
+        "url": "https://open.spotify.com/album/1RRMOLIVdN5en3sadFz5mM"
+      },
+      "artists": [
+        {
+          "name": "Chris Housman",
+          "url": "https://open.spotify.com/artist/6kpQQUxQqxZEXaaWEoFdhY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179433,
+      "name": "Cowman",
+      "url": "https://open.spotify.com/track/4iNQeobcuvZByMXOOhHd4H"
     },
     {
       "album": {
@@ -2252,7 +2300,7 @@
       ],
       "date_added": "2026-03-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 180267,
       "name": "IT'S HARD (to be a Man)",
       "url": "https://open.spotify.com/track/5G6ZCA94A0DBcBSDlacRss"
@@ -2541,6 +2589,24 @@
     },
     {
       "album": {
+        "name": "Manic Pixie Dream Girl",
+        "url": "https://open.spotify.com/album/0k1Vpxn2v8PdDX0cu0jvMi"
+      },
+      "artists": [
+        {
+          "name": "EASHA",
+          "url": "https://open.spotify.com/artist/1lYNHBChDDWC233o6ribbt"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160870,
+      "name": "Manic Pixie Dream Girl",
+      "url": "https://open.spotify.com/track/6z9zXftDgpnyZYL2KiRTHZ"
+    },
+    {
+      "album": {
         "name": "Mary + I",
         "url": "https://open.spotify.com/album/0hlueOwqC87qbzjuzNSblE"
       },
@@ -2552,7 +2618,7 @@
       ],
       "date_added": "2026-03-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 180022,
       "name": "Mary + I",
       "url": "https://open.spotify.com/track/0GfCIDAZiehD1YmAYfgAZK"
@@ -3720,7 +3786,7 @@
       ],
       "date_added": "2026-02-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 219680,
       "name": "surrender",
       "url": "https://open.spotify.com/track/6Iw8RkhQMg0CWBXsOGy1Ls"
@@ -3989,6 +4055,28 @@
     },
     {
       "album": {
+        "name": "Southern Spectacle",
+        "url": "https://open.spotify.com/album/0CzmacDcTZNUXnrIQsjGvV"
+      },
+      "artists": [
+        {
+          "name": "Adam Mac",
+          "url": "https://open.spotify.com/artist/5bZmOxBzONPjrWwoAG8PuL"
+        },
+        {
+          "name": "Chris Housman",
+          "url": "https://open.spotify.com/artist/6kpQQUxQqxZEXaaWEoFdhY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192933,
+      "name": "The Outside",
+      "url": "https://open.spotify.com/track/2zCzycJ0ZG1vloguq4Oyl8"
+    },
+    {
+      "album": {
         "name": "The Village",
         "url": "https://open.spotify.com/album/1tVsOrPK4fwQB6kN7jIZxy"
       },
@@ -4000,7 +4088,7 @@
       ],
       "date_added": "2024-03-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 230293,
       "name": "The Village",
       "url": "https://open.spotify.com/track/6epvwUINain4iSHCTWA0sj"
@@ -4376,6 +4464,24 @@
       "duration_ms": 224070,
       "name": "Until I Met You (feat. Nas)",
       "url": "https://open.spotify.com/track/60jtoaCWRcD3P97rbCrTLB"
+    },
+    {
+      "album": {
+        "name": "Dodge City",
+        "url": "https://open.spotify.com/album/4fDL9eOFbZEnOAq19YQDlD"
+      },
+      "artists": [
+        {
+          "name": "Chris Housman",
+          "url": "https://open.spotify.com/artist/6kpQQUxQqxZEXaaWEoFdhY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168491,
+      "name": "Up and Down",
+      "url": "https://open.spotify.com/track/0Y1pPEtngRtxARlKhpbJDq"
     },
     {
       "album": {

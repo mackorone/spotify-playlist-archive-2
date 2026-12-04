@@ -139,6 +139,24 @@
     },
     {
       "album": {
+        "name": "73",
+        "url": "https://open.spotify.com/album/6l0LsXakqHU8peFQ084TpK"
+      },
+      "artists": [
+        {
+          "name": "Crystal Murray",
+          "url": "https://open.spotify.com/artist/2lRXAjsNoYGqyYkgHxk5OH"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210146,
+      "name": "73",
+      "url": "https://open.spotify.com/track/2pUrT0mgcZEuT6sZckQgke"
+    },
+    {
+      "album": {
         "name": "A Girl Who Needs A Brain",
         "url": "https://open.spotify.com/album/4maZBd1IYBvfCCY1cjsqlP"
       },
@@ -996,6 +1014,24 @@
       "duration_ms": 195018,
       "name": "C'mon Caroline",
       "url": "https://open.spotify.com/track/04KeNT4krk7FCBoGV1j1jh"
+    },
+    {
+      "album": {
+        "name": "Can I Learn",
+        "url": "https://open.spotify.com/album/4NXkfAiI0jh1Nx3FEuxar5"
+      },
+      "artists": [
+        {
+          "name": "nikocorlin",
+          "url": "https://open.spotify.com/artist/4eIb8b7I3OGJGnEacJgtXm"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155117,
+      "name": "Can I Learn",
+      "url": "https://open.spotify.com/track/2FN3wL34cNobx3DZjiyDUm"
     },
     {
       "album": {
@@ -3546,6 +3582,28 @@
       "duration_ms": 224264,
       "name": "it was then that i",
       "url": "https://open.spotify.com/track/72B17CydCsTvYGPUKas0Jb"
+    },
+    {
+      "album": {
+        "name": "belongs",
+        "url": "https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx"
+      },
+      "artists": [
+        {
+          "name": "Soccer Committee",
+          "url": "https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX"
+        },
+        {
+          "name": "Fergus Jones",
+          "url": "https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254005,
+      "name": "It's An Easy Way To Find",
+      "url": "https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx"
     },
     {
       "album": {

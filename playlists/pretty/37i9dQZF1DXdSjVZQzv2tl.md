@@ -2,21 +2,21 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdSjVZQzv2tl.md) - [plain]
 
 ### [Esquenta Sertanejo](https://open.spotify.com/playlist/37i9dQZF1DXdSjVZQzv2tl)
 
-> O melhor do sertanejo em uma só playlist! Foto: Felipe e Rodrigo
+> O melhor do sertanejo em uma só playlist! Foto: Luan Santana
 
-[Spotify](https://open.spotify.com/user/spotify) - 8,057,501 likes - 50 songs - 2 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 8,057,013 likes - 50 songs - 2 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Pós \- Ao Vivo](https://open.spotify.com/track/1uDn0nbzeGPVw97jp7SvzR) | [Felipe e Rodrigo](https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F) | [Pós \(Ao Vivo\)](https://open.spotify.com/album/6fu2Vky35ZXLoGDzdUcHjv) | 2:55 |
-| 2 | [Postinho de Gasolina](https://open.spotify.com/track/0xXYRMvxCUBKWVptybXSjB) | [João Gustavo e Murilo](https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl), [Grelo](https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt) | [Postinho de Gasolina](https://open.spotify.com/album/5LEVnXg3usIhjeS7HAadfs) | 2:23 |
-| 3 | [Eu Duvido \- Ao Vivo](https://open.spotify.com/track/0qJQD081gspDHC6xCKwMlB) | [Guilherme & Benuto](https://open.spotify.com/artist/6m6e7D2TnV0aYMllFFwMxu), [Panda](https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz) | [Deu Rolo No Barretão \(Verão\) \- Vol\. 02 \[Ao Vivo\]](https://open.spotify.com/album/3XGGoKnrX9ic4xu44hrqyW) | 2:50 |
-| 4 | [Eu Me Rendo \- Ao Vivo](https://open.spotify.com/track/2hxXNu9FBZwcGQ6FnECOVH) | [Felipe e Rodrigo](https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F) | [No Sentimento em Brasília Vol\. 1 \(Ao Vivo\)](https://open.spotify.com/album/2MFNkulSNsrtxRWwBBvFdj) | 2:48 |
-| 5 | [Oi, Tudo Bem? \- Ao Vivo](https://open.spotify.com/track/1Otolzb8QH4OnBc0zlbjjF) | [Zé Neto & Cristiano](https://open.spotify.com/artist/487N2T9nIPEHrlTZLL3SQs) | [Vocês & Deus, Vol\. 1 \(Ao Vivo no Rio de Janeiro\)](https://open.spotify.com/album/1URfI21LdTBjIZoiVCV1rB) | 3:07 |
-| 6 | [Lembrança Boa](https://open.spotify.com/track/34Kc1t0lNHHH0OYIvFCWFh) | [Pedro e Benicio](https://open.spotify.com/artist/6fh11OgZMuzObXNUf4AEOr) | [Louca de Saudade](https://open.spotify.com/album/3F9jUoykqtz4OelTXFd2N5) | 2:13 |
-| 7 | [Flash \- Ao Vivo](https://open.spotify.com/track/0gbC6996Bn22rZ6Fs1CsBS) | [Lucas & Higor](https://open.spotify.com/artist/5VZd327ttMeMCOBfNHged8) | [Explodiuu BB \- Vol.1 \(Ao Vivo\)](https://open.spotify.com/album/27PL0Yloi9GEmEPqWU1tzX) | 2:37 |
-| 8 | [Só Com Ela \- Ao Vivo](https://open.spotify.com/track/7xWcfrgPKzAsksWYdiLpy3) | [Murilo Huff](https://open.spotify.com/artist/3hq7WoPJsrRP0KMSLhUgRz), [Matheus Fernandes](https://open.spotify.com/artist/37mqXU98U5GmH5ZDtlHM1c) | [Só Com Ela \(Ao Vivo\)](https://open.spotify.com/album/10OaDrrBULIuRBRk35NAcD) | 2:48 |
-| 9 | [OLHA A MORAL \- Ao Vivo](https://open.spotify.com/track/5pf1m4jd25Z23seuTewHv3) | [Luan Santana](https://open.spotify.com/artist/3qvcCP2J0fWi0m0uQDUf6r) | [ALÉM DO REGISTRO \(Ao Vivo\)](https://open.spotify.com/album/2ASWQHJFKO2fRk1mwHurwr) | 2:39 |
+| 1 | [OLHA A MORAL \- Ao Vivo](https://open.spotify.com/track/5pf1m4jd25Z23seuTewHv3) | [Luan Santana](https://open.spotify.com/artist/3qvcCP2J0fWi0m0uQDUf6r) | [ALÉM DO REGISTRO \(Ao Vivo\)](https://open.spotify.com/album/2ASWQHJFKO2fRk1mwHurwr) | 2:39 |
+| 2 | [Pós \- Ao Vivo](https://open.spotify.com/track/1uDn0nbzeGPVw97jp7SvzR) | [Felipe e Rodrigo](https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F) | [Pós \(Ao Vivo\)](https://open.spotify.com/album/6fu2Vky35ZXLoGDzdUcHjv) | 2:55 |
+| 3 | [Postinho de Gasolina](https://open.spotify.com/track/0xXYRMvxCUBKWVptybXSjB) | [João Gustavo e Murilo](https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl), [Grelo](https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt) | [Postinho de Gasolina](https://open.spotify.com/album/5LEVnXg3usIhjeS7HAadfs) | 2:23 |
+| 4 | [Eu Duvido \- Ao Vivo](https://open.spotify.com/track/0qJQD081gspDHC6xCKwMlB) | [Guilherme & Benuto](https://open.spotify.com/artist/6m6e7D2TnV0aYMllFFwMxu), [Panda](https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz) | [Deu Rolo No Barretão \(Verão\) \- Vol\. 02 \[Ao Vivo\]](https://open.spotify.com/album/3XGGoKnrX9ic4xu44hrqyW) | 2:50 |
+| 5 | [Eu Me Rendo \- Ao Vivo](https://open.spotify.com/track/2hxXNu9FBZwcGQ6FnECOVH) | [Felipe e Rodrigo](https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F) | [No Sentimento em Brasília Vol\. 1 \(Ao Vivo\)](https://open.spotify.com/album/2MFNkulSNsrtxRWwBBvFdj) | 2:48 |
+| 6 | [Oi, Tudo Bem? \- Ao Vivo](https://open.spotify.com/track/1Otolzb8QH4OnBc0zlbjjF) | [Zé Neto & Cristiano](https://open.spotify.com/artist/487N2T9nIPEHrlTZLL3SQs) | [Vocês & Deus, Vol\. 1 \(Ao Vivo no Rio de Janeiro\)](https://open.spotify.com/album/1URfI21LdTBjIZoiVCV1rB) | 3:07 |
+| 7 | [Lembrança Boa](https://open.spotify.com/track/34Kc1t0lNHHH0OYIvFCWFh) | [Pedro e Benicio](https://open.spotify.com/artist/6fh11OgZMuzObXNUf4AEOr) | [Louca de Saudade](https://open.spotify.com/album/3F9jUoykqtz4OelTXFd2N5) | 2:13 |
+| 8 | [Flash \- Ao Vivo](https://open.spotify.com/track/0gbC6996Bn22rZ6Fs1CsBS) | [Lucas & Higor](https://open.spotify.com/artist/5VZd327ttMeMCOBfNHged8) | [Explodiuu BB \- Vol.1 \(Ao Vivo\)](https://open.spotify.com/album/27PL0Yloi9GEmEPqWU1tzX) | 2:37 |
+| 9 | [Só Com Ela \- Ao Vivo](https://open.spotify.com/track/7xWcfrgPKzAsksWYdiLpy3) | [Murilo Huff](https://open.spotify.com/artist/3hq7WoPJsrRP0KMSLhUgRz), [Matheus Fernandes](https://open.spotify.com/artist/37mqXU98U5GmH5ZDtlHM1c) | [Só Com Ela \(Ao Vivo\)](https://open.spotify.com/album/10OaDrrBULIuRBRk35NAcD) | 2:48 |
 | 10 | [Imagina Você,](https://open.spotify.com/track/47tqclPTpDulUapzDeuN3w) | [Ícaro e Gilmar](https://open.spotify.com/artist/6Wlvsn3IPHiZwAv02lB5eC) | [Onde Tudo Começa,](https://open.spotify.com/album/19xRmHjdqso76RByiG81me) | 3:18 |
 | 11 | [Meu Silêncio \- Ao Vivo](https://open.spotify.com/track/0ycQtDnc4mOcefV6yyV6dm) | [Matheus & Kauan](https://open.spotify.com/artist/2Z0lRIqr997lIUiPtrpKCr), [Simone Mendes](https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3) | [Meu Silêncio \(Ao Vivo\)](https://open.spotify.com/album/086Jke99gK8bDLMFkgzGaj) | 2:59 |
 | 12 | [Fala Pra Sua Saudade \- Ao Vivo](https://open.spotify.com/track/3DTAv7UcST4AdKr2U8uYsU) | [Felipe e Rodrigo](https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F) | [No Sentimento em Brasília Vol\. 1 \(Ao Vivo\)](https://open.spotify.com/album/2MFNkulSNsrtxRWwBBvFdj) | 2:48 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdSjVZQzv2tl.md) - [plain]
 | 49 | [Quem Que Tá](https://open.spotify.com/track/2kd04YGxY6v8t4HYztOHn7) | [CountryBeat](https://open.spotify.com/artist/5IREutgMnyQqRcc8r15gWk), [Ana Castela](https://open.spotify.com/artist/2CKOmarVWvWqkNWUatHCex) | [Quem Que Tá](https://open.spotify.com/album/6AOYra2DSu2cs5tBUhpEbS) | 2:32 |
 | 50 | [Amnésia \- Ao Vivo](https://open.spotify.com/track/1DYbj7SoFq9VKe83d1JIZt) | [Israel & Rodolffo](https://open.spotify.com/artist/41QLxRXlc2NwfJZkHGHKid) | [Impulso \(Ao Vivo\)](https://open.spotify.com/album/7HIETAJyLMywY7JBGnlTYS) | 2:46 |
 
-Snapshot ID: `AAAAABCjPF4KO08L+s1jt0hSX45mb5AU`
+Snapshot ID: `AAAAAH+xjY8bjrx2VJGQzdHn9cWIqf7t`

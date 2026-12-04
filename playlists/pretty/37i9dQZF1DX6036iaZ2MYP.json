@@ -1,6 +1,6 @@
 {
   "description": "Tracks popping off in the Afro scene. Cover: Lil Kesh",
-  "num_followers": 201215,
+  "num_followers": 201344,
   "original_name": "Afro Station",
   "owner": {
     "name": "Spotify",
@@ -206,10 +206,14 @@
         {
           "name": "Zinoleesky",
           "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
+        },
+        {
+          "name": "Adekunle Gold",
+          "url": "https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s"
         }
       ],
-      "duration_ms": 0,
-      "name": "Track 7",
+      "duration_ms": 146000,
+      "name": "Fast Fast (feat. Adekunle Gold)",
       "url": "https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW"
     },
     {
@@ -375,22 +379,6 @@
       "duration_ms": 128391,
       "name": "SEPHORA",
       "url": "https://open.spotify.com/track/06XvfZtvE0ZMjodXteivH5"
-    },
-    {
-      "added_at": "2026-12-03 23:00:21",
-      "album": {
-        "name": "LO$",
-        "url": "https://open.spotify.com/album/5RwrsID65LZpVuIhYv6lsm"
-      },
-      "artists": [
-        {
-          "name": "Minz",
-          "url": "https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT"
-        }
-      ],
-      "duration_ms": 158181,
-      "name": "0pay",
-      "url": "https://open.spotify.com/track/3jiDWRbHgavViEFVHTBF9A"
     },
     {
       "added_at": "2026-12-03 23:00:21",

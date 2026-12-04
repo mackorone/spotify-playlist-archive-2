@@ -683,6 +683,28 @@
     },
     {
       "album": {
+        "name": "By Heart",
+        "url": "https://open.spotify.com/album/5BoOWsLl3IJTbiYIwKhqXf"
+      },
+      "artists": [
+        {
+          "name": "DJ Shaan",
+          "url": "https://open.spotify.com/artist/274JojhV4zGJX0Z6WPgg5x"
+        },
+        {
+          "name": "Londin Thompson",
+          "url": "https://open.spotify.com/artist/2Sh4jX7pEUGGccmg4f7oKw"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212210,
+      "name": "By Heart (with Londin Thompson)",
+      "url": "https://open.spotify.com/track/1pOlNMGgYPfXbp6sWphTPo"
+    },
+    {
+      "album": {
         "name": "Trigga",
         "url": "https://open.spotify.com/album/6MUwfeWeo93ZO0WhDFmt6T"
       },
@@ -2558,7 +2580,7 @@
       ],
       "date_added": "2025-01-09",
       "date_added_asterisk": false,
-      "date_removed": "2025-04-12",
+      "date_removed": null,
       "duration_ms": 169887,
       "name": "Million Ways",
       "url": "https://open.spotify.com/track/3wuR0YSNdT9rgWfFi1lctv"

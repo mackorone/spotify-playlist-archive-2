@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX50KNyX4Fc9O.md) - [plain]
 
 > Keep your finger on the pulse of pop\. Cover: Kita Alexander
 
-[Spotify](https://open.spotify.com/user/spotify) - 129,771 likes - 100 songs - 5 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 129,763 likes - 100 songs - 5 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,9 +22,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX50KNyX4Fc9O.md) - [plain]
 | 12 | [internet $tar \(from GTAVI: The Album\)](https://open.spotify.com/track/6ya0K744orwEHLdgA64rZl) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [internet $tar \(from GTAVI: The Album\)](https://open.spotify.com/album/6AHqGQazScOxa2AcjFNjKL) | 3:25 |
 | 13 | [signs of the season](https://open.spotify.com/track/160BqDZ5WZdv65J1MSH7SO) | [This New Light](https://open.spotify.com/artist/6A6Iy2NAlSomrHjx13YumR) | [signs of the season](https://open.spotify.com/album/4XSgCTUm6qKfaX4YfSKnvN) | 3:51 |
 | 14 | [Places](https://open.spotify.com/track/7G8raDAV9johjDlXtoNlFj) | [Eliza Hull](https://open.spotify.com/artist/1zccMq9Jsy1X4Cs6uQ1T4M) | [You'd Think We'd Be Used To Change By Now](https://open.spotify.com/album/7AcfJntxyPMyWnLBfi91n6) | 3:47 |
-| 15 | [Track 6](https://open.spotify.com/track/3o7rBfNvvehnMXo9cZFCwD) | [Delilah Montagu](https://open.spotify.com/artist/3WtrH1zNpzoPSz6XpwCh6y) | [All the Reasons Why](https://open.spotify.com/album/4MbeBopLTHgrDwNapW1Etx) | 0:00 |
+| 15 | [Changed but Nothing's Different](https://open.spotify.com/track/3o7rBfNvvehnMXo9cZFCwD) | [Delilah Montagu](https://open.spotify.com/artist/3WtrH1zNpzoPSz6XpwCh6y) | [All the Reasons Why](https://open.spotify.com/album/4MbeBopLTHgrDwNapW1Etx) | 3:03 |
 | 16 | [A PLACE TO GO](https://open.spotify.com/track/1sCi4rGpZTqajyJufnrbhb) | [The Kid LAROI](https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J) | [A PLACE TO GO](https://open.spotify.com/album/5DievKzmlCMzHlE2mqB68S) | 3:32 |
-| 17 | [Track 3](https://open.spotify.com/track/5MAa4suys2YASzXidVgImO) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Big Believer](https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq) | 0:00 |
+| 17 | [Remote Control](https://open.spotify.com/track/5MAa4suys2YASzXidVgImO) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Big Believer](https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq) | 3:19 |
 | 18 | [can we leave it here?](https://open.spotify.com/track/7bQlGoD7ZYOQTVs5LWUTfo) | [Sidney](https://open.spotify.com/artist/4nlincxLK6HxbApSH1MCR8) | [can we leave it here?](https://open.spotify.com/album/1gVKaz57cjrNesnRz8mtYo) | 2:53 |
 | 19 | [Dream On](https://open.spotify.com/track/6GhnwTzG1lgbqi69AmBRKf) | [Meg Washington](https://open.spotify.com/artist/5AHMfr68CzfjKxMU7MQAeZ) | [Dream On](https://open.spotify.com/album/102EWdeGLGmqUWYg9UmLz6) | 4:10 |
 | 20 | [tell me what u came here for](https://open.spotify.com/track/7HUTlR9mMvMzsUaC6DGpSH) | [CLAUDIA](https://open.spotify.com/artist/2kUBwtoPkA9ZoJxcQUtL2P) | [Appetite](https://open.spotify.com/album/2FZovpMkbG4tUa03NphvGc) | 2:53 |

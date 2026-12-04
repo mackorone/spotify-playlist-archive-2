@@ -2,9 +2,9 @@
 
 ### [RAPública Inca](https://open.spotify.com/playlist/37i9dQZF1DX70Gho9vXY44)
 
-> Desde la Sierra hasta el mar, Perú es una tierra de rimas y rap\. Foto: A.C.O
+> Desde la Sierra hasta el mar, Perú es una tierra de rimas y rap\. Foto: Norick, Penyair & Afromak
 
-109 songs - 6 hr 27 min
+110 songs - 6 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -31,6 +31,7 @@
 | [Deja Que el Tiempo Cure las Heridas](https://open.spotify.com/track/4qE6RE4iEFGVvY2S6DxdwJ) | [M2H](https://open.spotify.com/artist/7bWN0FHvLppK8ozEH6exdi) | [Deja Que el Tiempo Cure las Heridas](https://open.spotify.com/album/4TvIbC2rJXZU9WHaClVx9o) | 3:02 | 2022-08-26 |  |
 | [Descarga](https://open.spotify.com/track/3nro2uKUcU08zHBiYJ4Ah7) | [Dj Deportado](https://open.spotify.com/artist/1mQKVFOK2SnXWTouBSs9Ul), [Norick](https://open.spotify.com/artist/6QpEp4wXCGHehb8OeyqUDo) | [Descarga](https://open.spotify.com/album/4zk0jpwfhT2495NViI1rId) | 3:05 | 2022-08-26 |  |
 | [Despegando](https://open.spotify.com/track/7DqdTBBJ1NzGjY5uLcMEqQ) | [A.C.O](https://open.spotify.com/artist/0x2z4hugJaiGdTP0lzhxvO), [K.maleon](https://open.spotify.com/artist/7qSIoViDD3w7XlqnDjJZ1h) | [Despegando](https://open.spotify.com/album/1IKt8YjN9dRkDpTdfOKp3q) | 3:26 | 2022-08-26 |  |
+| [Dime que viste](https://open.spotify.com/track/3FdKNp8xj2KCJJ3Ih8Zu3W) | [Norick](https://open.spotify.com/artist/6QpEp4wXCGHehb8OeyqUDo), [Penyair](https://open.spotify.com/artist/0hKJVChUaok3RN4noo7G3c), [Afromak](https://open.spotify.com/artist/00QZMNWkHo1k4dFLQVpqHK) | [Candela](https://open.spotify.com/album/3QdrcUhC61yyFZ8KN7YuYS) | 3:25 | 2026-12-04 |  |
 | [El Sonido de la Calle](https://open.spotify.com/track/7zfNW06BiZzXSPS8KdgM5u) | [Hip Hop Peruano Mas Na](https://open.spotify.com/artist/2Tr0mJ3E4bL4CqVb4lHoUH) | [Mixtape, Vol\. 1: Inca Music](https://open.spotify.com/album/6GU4yF1zVfjko8z38SKkFv) | 3:43 | 2022-08-26 |  |
 | [El Sonido de la Calle](https://open.spotify.com/track/2eqXh2ldu5pBXE6frpjOvB) | [Hip Hop Peruano Mas Na](https://open.spotify.com/artist/2Tr0mJ3E4bL4CqVb4lHoUH) | [Hip Hop Peruano Mas Na: Mixtape, Vol\. 1](https://open.spotify.com/album/5IHB1Z4X0usji9yXplMSgA) | 3:43 | 2023-11-24 | 2024-04-19 |
 | [El Último Vaso](https://open.spotify.com/track/6ApF353zceYhfRbztOcJ12) | [Miguel Guerrero](https://open.spotify.com/artist/0oLKZhIMEbx19AiEz2hTA6), [Reies](https://open.spotify.com/artist/3IHXeq6SrmgnAc2T8NPhJx), [Deep Nao](https://open.spotify.com/artist/16GiHoSL7jWfcJwI3lo0pW) | [El Último Vaso](https://open.spotify.com/album/5YHBvgRgvMYVRtvAVLWGL5) | 2:42 | 2022-08-26 |  |
@@ -42,7 +43,7 @@
 | [Escribelo Con P](https://open.spotify.com/track/7jOLacITzspvOXNiKjnR8E) | [Comité Pokoflo](https://open.spotify.com/artist/4t4xDku2wJQAgCBAEaJtV6) | [Comité Pokofló](https://open.spotify.com/album/5D1Rh24Hbv8LpNfA7jKwQZ) | 3:23 | 2022-08-26 |  |
 | [Estoy Bien](https://open.spotify.com/track/42e8NZUQvgxiirRcVEjbOz) | [Miguel Guerrero](https://open.spotify.com/artist/0oLKZhIMEbx19AiEz2hTA6) | [A Veces Es Bueno Estar Triste](https://open.spotify.com/album/2AGlNJbOjLzn0o7wSEWegz) | 3:14 | 2022-08-26 | 2024-04-19 |
 | [Estoy Bien](https://open.spotify.com/track/6sVkcxtbmibIyphiQ2tvv9) | [Miguel Guerrero](https://open.spotify.com/artist/0oLKZhIMEbx19AiEz2hTA6) | [Estoy Bien](https://open.spotify.com/album/33ZiGzFhSsAJj5UJQgNl5i) | 3:14 | 2023-11-24 |  |
-| [Familia, risas, amor](https://open.spotify.com/track/4HectIi9YhLtC8U0HBtTLH) | [Maraví](https://open.spotify.com/artist/7ywfcCHkPBdIZub9j62NBj) | [Familia, risas, amor](https://open.spotify.com/album/58v2AWLbuGNEUtCk0zjrjr) | 2:48 | 2022-08-26 |  |
+| [Familia, risas, amor](https://open.spotify.com/track/4HectIi9YhLtC8U0HBtTLH) | [Maraví](https://open.spotify.com/artist/7ywfcCHkPBdIZub9j62NBj) | [Familia, risas, amor](https://open.spotify.com/album/58v2AWLbuGNEUtCk0zjrjr) | 2:48 | 2022-08-26 | 2026-12-04 |
 | [Felicidad](https://open.spotify.com/track/0mFTxc2cynulWEqV0Z7W7n) | [Terco92](https://open.spotify.com/artist/2KUtIRV7tG4q4uyzHSkOqT) | [Seriedad](https://open.spotify.com/album/5EZted154LBAvMVoPK6jqy) | 4:51 | 2022-08-26 | 2024-04-19 |
 | [Felicidad](https://open.spotify.com/track/2SJAJrgRR34z2f6pLp2R8v) | [Terco92](https://open.spotify.com/artist/2KUtIRV7tG4q4uyzHSkOqT) | [Seriedad](https://open.spotify.com/album/3ovynym8uNcbGdp9X5fSzB) | 4:51 | 2023-11-24 |  |
 | [High](https://open.spotify.com/track/4zPNQ2SbdyFK1aGoKJw3BM) | [Nero Lvigi](https://open.spotify.com/artist/0qzSMS5kmApxk4mB8k1UBx), [M2H](https://open.spotify.com/artist/7bWN0FHvLppK8ozEH6exdi) | [High](https://open.spotify.com/album/1mmp0mqbtpmPqo5qKRTDJX) | 3:26 | 2022-08-26 | 2023-11-25 |

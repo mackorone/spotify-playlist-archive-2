@@ -2,9 +2,9 @@
 
 ### [RADAR España](https://open.spotify.com/playlist/37i9dQZF1DX2KWq7Xwva8j)
 
-> El futuro ya está aquí, con nuestra nueva promoción\. Foto: Alcalá Norte.
+> El futuro ya está aquí, con nuestra nueva promoción\. Foto: Teo Planell.
 
-352 songs - 17 hr 17 min
+353 songs - 17 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -179,6 +179,7 @@
 | [limón y sal](https://open.spotify.com/track/34V5r1MyrcqpjCx97PI13x) | [daniel sabater](https://open.spotify.com/artist/5yTNm3JFNfBa79zLIRKVwN), [Maria Blaya](https://open.spotify.com/artist/0Ln3BisQiL0t2w7bsmju75) | [limón y sal](https://open.spotify.com/album/4JN94nMRgfzhvdvJFTTIdh) | 3:26 | 2022-02-03 | 2022-07-15 |
 | [Lip Combo](https://open.spotify.com/track/2XBPRlrllcXr790bNLJwjS) | [Metrika](https://open.spotify.com/artist/51WwqSqhXeyz3q9Q105Kjy), [D.Basto](https://open.spotify.com/artist/3Nn5v8JJyCp7CnNMXVXHlF), [l0rna](https://open.spotify.com/artist/2kFBKRwutklbaGSKBpc6TS) | [Lip Combo](https://open.spotify.com/album/277TqVAcStMNXa1Tta9cXT) | 2:51 | 2026-03-18 |  |
 | [Lloraré por Ti](https://open.spotify.com/track/1fdRQRnVhW0To5a6dekPZr) | [Colectivo Da Silva](https://open.spotify.com/artist/7h2HIXXVcZ6UPkqlCa2QZY) | [Lloraré por Ti](https://open.spotify.com/album/79X7EqEj7YlMMZDJm6Ug5a) | 3:30 | 2021-12-31 | 2022-02-25 |
+| [Lo Que Haría Un Hombre](https://open.spotify.com/track/2ESMY0IkrqZS1usNOx5Dl1) | [Teo Planell](https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4), [Azuleja](https://open.spotify.com/artist/4HUGSxQ2lu31jm5BsQjksX) | [Lo Que Haría Un Hombre](https://open.spotify.com/album/634b5w35SGrpjR7rjDND4w) | 6:00 | 2026-12-04 |  |
 | [Lo que nunca te dije](https://open.spotify.com/track/2usK8iQmaHhP8xK4MDEiGY) | [Charlie USG](https://open.spotify.com/artist/6SQxxV1mB4oLifst53eQpw) | [Lo que nunca te dije](https://open.spotify.com/album/4DeVzia799oFvKCOLdwKID) | 2:40 | 2024-02-06 | 2025-03-04 |
 | [loco x ti](https://open.spotify.com/track/4QrwmVAXlhQpNcKuzTXTXo) | [tommy 3 balas](https://open.spotify.com/artist/2toYLRPVyQ0VTBzja0WBBL) | [loco x ti](https://open.spotify.com/album/2kKVW6aAIkNelsKx10gwhW) | 2:27 | 2022-01-27 | 2022-06-07 |
 | [LOEWE](https://open.spotify.com/track/01ZvvafMDxlqMYbX0j14Wh) | [Mushkaa](https://open.spotify.com/artist/3jU5LKRsimuyZjA0lSkdPp), [Raul Clyde](https://open.spotify.com/artist/2PAyYzUdafG4mFFp6Rynsk), [roots](https://open.spotify.com/artist/25rfSQptHe18iy1f4TYR7A) | [LOEWE](https://open.spotify.com/album/1T2Kjbx42YRxuKFukJYACe) | 3:14 | 2024-05-31 | 2025-03-04 |

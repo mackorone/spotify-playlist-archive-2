@@ -4,7 +4,7 @@
 
 > Stank face activated\. Cover: Wraz\. + Hypho
 
-1,083 songs - 2 day 10 hr 5 min
+1,084 songs - 2 day 10 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -204,6 +204,7 @@
 | [Confutatis](https://open.spotify.com/track/236LPBhqAW5yLPQsnmQT8v) | [HUMANSION](https://open.spotify.com/artist/6VN0cbu6VBJn4RMPNDWsma), [Nat James](https://open.spotify.com/artist/3OyUmeS7InBZFjCduVVhGa) | [Confutatis](https://open.spotify.com/album/67h4xo4lncLs001oKEErC4) | 3:12 | 2025-08-29 | 2025-09-27 |
 | [Contact](https://open.spotify.com/track/2BVyRnQTr2by4dvTdhP6LI) | [Gorgon City](https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx), [Interplanetary Criminal](https://open.spotify.com/artist/6uJ51uV5rYzu1MJkC4CceI) | [Contact](https://open.spotify.com/album/1sCsiqGXef6RuggffHQKSS) | 3:07 | 2026-01-09 | 2026-09-19 |
 | [Contorted](https://open.spotify.com/track/21XpgQiTcs2oeWimVY5f84) | [Rezz](https://open.spotify.com/artist/4aKdmOXdUKX07HVd3sGgzw) | [Contorted](https://open.spotify.com/album/4F1kwA5jCOMjf4ew9IOOzv) | 3:19 | 2025-04-25 | 2025-09-13 |
+| [CONTROL](https://open.spotify.com/track/3eREyvAYPg9CnyRLVaHBYg) | [Black Tiger Sex Machine](https://open.spotify.com/artist/0o9qzOHuHkGZ3xMFKpMFkC) | [CONTROL](https://open.spotify.com/album/56VAzJSrgp7bxZETe8HKwh) | 2:33 | 2026-12-04 |  |
 | [Control Myself](https://open.spotify.com/track/0bvLAKIxesW6datVfezQ1Z) | [Black Tiger Sex Machine](https://open.spotify.com/artist/0o9qzOHuHkGZ3xMFKpMFkC), [Grabbitz](https://open.spotify.com/artist/4fv1OFJywZ7DHCz3mVQQ45) | [Control Myself](https://open.spotify.com/album/62UY4BFIpHaJuikn68pd9U) | 4:09 | 2025-08-01 | 2026-05-02 |
 | [COOK](https://open.spotify.com/track/4H2rI43vuXJuUrRIMxknzA) | [SOFI TUKKER](https://open.spotify.com/artist/586uxXMyD5ObPuzjtrzO1Q), [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5) | [COOK](https://open.spotify.com/album/1mgSGruu0KTcdCW9eY3ikP) | 2:50 | 2026-02-06 |  |
 | [Counting](https://open.spotify.com/track/0jozSNmRCcQvIzuae6xQ78) | [Hamdi](https://open.spotify.com/artist/7vvicoei9BbKpZix8qSeLg), [Princess Superstar](https://open.spotify.com/artist/7JQn9DfFTtsFTg2dFc75jM) | [Counting](https://open.spotify.com/album/7l7BXWrlLLKfOBo8YQZoQi) | 3:52 | 2023-05-26 | 2024-12-07 |

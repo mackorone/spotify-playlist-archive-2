@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-05-09",
-  "description": "What pops out!? Roll the gacha and find your Neo J-Pop treasure. cover: YOASOBI",
+  "description": "What pops out!? Roll the gacha and find your Neo J-Pop treasure. cover: Daoko",
   "name": "Gacha Pop",
   "tracks": [
     {
@@ -7355,6 +7355,24 @@
     },
     {
       "album": {
+        "name": "BIRTH IN BLUE",
+        "url": "https://open.spotify.com/album/5wwRjqby4CCuGMhcljHpbE"
+      },
+      "artists": [
+        {
+          "name": "Daoko",
+          "url": "https://open.spotify.com/artist/5Qeyh2XKoITt1mlEVtzazC"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244560,
+      "name": "Magic Compact",
+      "url": "https://open.spotify.com/track/1cayaRutrjyLyszz6jbsnp"
+    },
+    {
+      "album": {
         "name": "Magic sword",
         "url": "https://open.spotify.com/album/4CZuzm3N2YLi8m7RM4Ek0A"
       },
@@ -9388,7 +9406,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 165280,
       "name": "Pang Pang Pang",
       "url": "https://open.spotify.com/track/17upXStU80To2HOMpCdn8t"
@@ -11970,7 +11988,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 186468,
       "name": "SYNC",
       "url": "https://open.spotify.com/track/5BCgyZMQyzIFmr5OPRTtit"
@@ -16108,7 +16126,7 @@
       ],
       "date_added": "2026-04-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 133651,
       "name": "\u30a2\u30f3\u30bf\u306b\u8a00\u3063\u3066\u3093\u306e\uff01",
       "url": "https://open.spotify.com/track/3KaZDoUNLRzLgVIfJKTxrH"
@@ -19809,6 +19827,24 @@
     },
     {
       "album": {
+        "name": "Clockwork Journey",
+        "url": "https://open.spotify.com/album/6V8TLEb8IGrGlIRt5xkd19"
+      },
+      "artists": [
+        {
+          "name": "Empty old City",
+          "url": "https://open.spotify.com/artist/3RvUqTyR1WwQzNaGuBKnCY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154728,
+      "name": "\u4eba\u5f62\u305f\u3061\u306e\u30ad\u30e3\u30ed\u30eb",
+      "url": "https://open.spotify.com/track/6102Gu3mXFV6AxnqOJcVuU"
+    },
+    {
+      "album": {
         "name": "\u4eba\u751f\u30b2\u30fc\u30e0",
         "url": "https://open.spotify.com/album/2Epq2aPkp64buMO6gJRiKy"
       },
@@ -19832,6 +19868,24 @@
       "duration_ms": 198100,
       "name": "\u4eba\u751f\u30b2\u30fc\u30e0",
       "url": "https://open.spotify.com/track/2vKQgdBc9UZ1LN7lUjeLZb"
+    },
+    {
+      "album": {
+        "name": "Hey",
+        "url": "https://open.spotify.com/album/6OI9upSXMBk0pHg3jAzIEt"
+      },
+      "artists": [
+        {
+          "name": "Iga Nana",
+          "url": "https://open.spotify.com/artist/5QcVz3aLRolOwZCVc3IpCu"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188936,
+      "name": "\u4eca\u3060\u3051",
+      "url": "https://open.spotify.com/track/6AC8rsMeA0vDEJon4einCs"
     },
     {
       "album": {

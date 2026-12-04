@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "The home of Canadian country music. Cover: Bradley Hale, Sully Burrows",
+  "description": "The home of Canadian country music. Cover: Thelma & James",
   "name": "North Country",
   "tracks": [
     {
@@ -346,6 +346,24 @@
       "duration_ms": 159517,
       "name": "Alabama Way",
       "url": "https://open.spotify.com/track/3oYBQOjoXySfvg6ftSfzoq"
+    },
+    {
+      "album": {
+        "name": "Alchemy",
+        "url": "https://open.spotify.com/album/5jUYMfKzSbfgHDq3ZkFHWN"
+      },
+      "artists": [
+        {
+          "name": "Annabel Gutherz",
+          "url": "https://open.spotify.com/artist/3MLa092b4U8ttE7NnbfGED"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158773,
+      "name": "Alchemy",
+      "url": "https://open.spotify.com/track/5vkx9e5Gv3KNYy2bAfIpGd"
     },
     {
       "album": {
@@ -2472,7 +2490,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 153042,
       "name": "Coffee and Sleeping Pills",
       "url": "https://open.spotify.com/track/6hGICwvDQylZO2cTr04Kzu"
@@ -5930,7 +5948,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 236000,
       "name": "Hell If I Know",
       "url": "https://open.spotify.com/track/15dkTfTBwtG4tpz3hVbMYu"
@@ -6110,7 +6128,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 153998,
       "name": "Hold Me",
       "url": "https://open.spotify.com/track/3LAPsp68xanrLI05uK1n6B"
@@ -8028,7 +8046,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 153692,
       "name": "King Size Trouble",
       "url": "https://open.spotify.com/track/4C1sJovydhaZOGpqs2gcHm"
@@ -9226,6 +9244,24 @@
       "duration_ms": 235523,
       "name": "Make It Out Alive",
       "url": "https://open.spotify.com/track/6eE8YiBqmKK96UnlNYOP8d"
+    },
+    {
+      "album": {
+        "name": "Make You Miss Me",
+        "url": "https://open.spotify.com/album/3H4UZSnopX90dbguqFXvn8"
+      },
+      "artists": [
+        {
+          "name": "Robyn Ottolini",
+          "url": "https://open.spotify.com/artist/2mAb9JDF63azaglqA7c9bb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221422,
+      "name": "Make You Miss Me",
+      "url": "https://open.spotify.com/track/3lTGPXrN7ym12kYt0WWqPc"
     },
     {
       "album": {
@@ -11689,6 +11725,40 @@
     },
     {
       "album": {
+        "name": "Je reviens \u00e0 la maison (feat. Rick Pagano)",
+        "url": "https://open.spotify.com/album/2YLmk3NoTmf3BFBgjOalxs"
+      },
+      "artists": [
+        {
+          "name": "Classe Moyenne",
+          "url": "https://open.spotify.com/artist/4MStgkjCDOLFVmyMMmUo9v"
+        },
+        {
+          "name": "Gabriel Fredette",
+          "url": "https://open.spotify.com/artist/11PwmjAI0MyeST8BA7ipB4"
+        },
+        {
+          "name": "Zach Chico",
+          "url": "https://open.spotify.com/artist/3vBQx85S7A8c09r9FATr37"
+        },
+        {
+          "name": "Justin Roy",
+          "url": "https://open.spotify.com/artist/0fQlhpsdr8Qg3w1PDQ7xIc"
+        },
+        {
+          "name": "Phil Rxcket",
+          "url": "https://open.spotify.com/artist/6WvhHcxi6ddlrEoaeYrRVt"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "Quand on aura 100 ans",
+      "url": "https://open.spotify.com/track/6uVmpMqurx9SSWVyOB37Ol"
+    },
+    {
+      "album": {
         "name": "Quits",
         "url": "https://open.spotify.com/album/2NXMaPZwgGAzx8IKumHbwt"
       },
@@ -13905,6 +13975,24 @@
     },
     {
       "album": {
+        "name": "Sun Don't Shine",
+        "url": "https://open.spotify.com/album/1v5a3CjVhYDCOaSz5SEwKK"
+      },
+      "artists": [
+        {
+          "name": "Zayne Zemoroz",
+          "url": "https://open.spotify.com/artist/5n4oKb1NvxrdaaTXihMsVp"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164129,
+      "name": "Sun Don't Shine",
+      "url": "https://open.spotify.com/track/5OWJmdgL5BrM0iWPxSk5mQ"
+    },
+    {
+      "album": {
         "name": "Sunglasses",
         "url": "https://open.spotify.com/album/6OgaztwHZyNolPc9PwBwlS"
       },
@@ -14100,7 +14188,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 165663,
       "name": "TEAR IN THE RAIN",
       "url": "https://open.spotify.com/track/1wXChPdwhAjZG5sq4posVi"
@@ -14472,6 +14560,24 @@
       "duration_ms": 203550,
       "name": "The Devil I've Seen",
       "url": "https://open.spotify.com/track/4MLomKQI0oeXO1DeJBiRp2"
+    },
+    {
+      "album": {
+        "name": "The Greatest Showman",
+        "url": "https://open.spotify.com/album/6LatPg2Bge6vcJ2vBmi3g4"
+      },
+      "artists": [
+        {
+          "name": "Jake Vaadeland",
+          "url": "https://open.spotify.com/artist/3xQzfgIw2TLiFUfvlrKgH3"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147080,
+      "name": "The Greatest Showman",
+      "url": "https://open.spotify.com/track/1sG3X8mJksIiyLbj9h3siJ"
     },
     {
       "album": {
@@ -15280,7 +15386,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 172725,
       "name": "Too Little, Too Late",
       "url": "https://open.spotify.com/track/5wbN8wztvxqI5jsgrFDuM2"
@@ -15626,7 +15732,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 190806,
       "name": "Use Somebody",
       "url": "https://open.spotify.com/track/5ErDbyx09sTi9WPXBgtaUT"
@@ -16329,6 +16435,24 @@
     },
     {
       "album": {
+        "name": "When You're Kissing Him",
+        "url": "https://open.spotify.com/album/2hVZbIrNebEhRK1IhMi7E8"
+      },
+      "artists": [
+        {
+          "name": "Dylan Burk",
+          "url": "https://open.spotify.com/artist/4gey8MMHoIbHz7edJBq1Wx"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246655,
+      "name": "When You're Kissing Him",
+      "url": "https://open.spotify.com/track/4NmcWEdvSB3nm3uCuNyxKM"
+    },
+    {
+      "album": {
         "name": "Where the Lost Get Found",
         "url": "https://open.spotify.com/album/3H9kaGrPLYE5oQ1G2aYcM7"
       },
@@ -16380,6 +16504,24 @@
       "duration_ms": 208420,
       "name": "Whether You Love Me or Not",
       "url": "https://open.spotify.com/track/32s0NIIpzep0lQkcIKGyXR"
+    },
+    {
+      "album": {
+        "name": "Whiplash",
+        "url": "https://open.spotify.com/album/4i1PbRC3VhmqiQbAbfoMaa"
+      },
+      "artists": [
+        {
+          "name": "Thelma & James",
+          "url": "https://open.spotify.com/artist/60WW5HfHRijpxoTRlaU8BE"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187054,
+      "name": "Whiplash",
+      "url": "https://open.spotify.com/track/7o4boEkeyoQWvBQrJwMl04"
     },
     {
       "album": {

@@ -1,12 +1,12 @@
 {
   "description": "Some of the biggest artists, recorded live. It\u2019s (almost) like you were there.  Cover: AD\u00c9LA",
-  "num_followers": 73730,
+  "num_followers": 73731,
   "original_name": "Pop Live",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEcg6SBOkHb2zIZMNWYbtwDPYswV",
+  "snapshot_id": "AAAAAIDGgnzx0O65xBiwB9941zLJAXDd",
   "tracks": [
     {
       "added_at": "2026-09-18 04:49:51",
@@ -57,6 +57,26 @@
       "url": "https://open.spotify.com/track/2u9Fh3hOKD4JPWyb8JvHeM"
     },
     {
+      "added_at": "2026-12-04 05:00:12",
+      "album": {
+        "name": "Mr. Know It All (From Preservation Hall)",
+        "url": "https://open.spotify.com/album/2zne7ZyXbrUS1Va9Y57l2v"
+      },
+      "artists": [
+        {
+          "name": "Teddy Swims",
+          "url": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
+        },
+        {
+          "name": "Preservation Hall Jazz Band",
+          "url": "https://open.spotify.com/artist/2S0rCVs10P1Q0v51wmOrM5"
+        }
+      ],
+      "duration_ms": 312833,
+      "name": "Mr. Know It All - From Preservation Hall",
+      "url": "https://open.spotify.com/track/1RjB8M0VSqQqwz5ahzpEMf"
+    },
+    {
       "added_at": "2026-08-05 14:35:29",
       "album": {
         "name": "ROLE MODEL - Spotify Live Room",
@@ -71,26 +91,6 @@
       "duration_ms": 250601,
       "name": "High Hopes 3000 (Live) - Spotify Live Room",
       "url": "https://open.spotify.com/track/3RV62T9FpRkWbea3eCS5g3"
-    },
-    {
-      "added_at": "2026-10-16 04:00:10",
-      "album": {
-        "name": "Mr. Know It All (Live)",
-        "url": "https://open.spotify.com/album/0ZH2hONdITXSoReKeUIcth"
-      },
-      "artists": [
-        {
-          "name": "Teddy Swims",
-          "url": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
-        },
-        {
-          "name": "Freak Freely",
-          "url": "https://open.spotify.com/artist/7hRxXRvEY8a47x6j5j6bUy"
-        }
-      ],
-      "duration_ms": 202857,
-      "name": "Mr. Know It All - Live",
-      "url": "https://open.spotify.com/track/0cwHaIBAlI4J3DwSVZU3CO"
     },
     {
       "added_at": "2026-08-05 14:35:29",

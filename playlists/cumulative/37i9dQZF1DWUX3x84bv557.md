@@ -4,7 +4,7 @@
 
 > Frisse Nederlandse pop\. Cover: Zoë Tauran
 
-1,563 songs - 3 day 2 hr 48 min
+1,564 songs - 3 day 2 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -210,9 +210,10 @@
 | [Birkin](https://open.spotify.com/track/3290xz17jucVOEtGhgEHyi) | [Bilal Wahib](https://open.spotify.com/artist/5wV3FoaNbDB6X9INuQvs1K), [KATNUF](https://open.spotify.com/artist/4xDh11zptvPADSQxvbiClo) | [Birkin](https://open.spotify.com/album/6JBwSQvRHF3HEmifjSWG3W) | 2:06 | 2023-11-16 | 2024-02-16 |
 | [Bitterzoet](https://open.spotify.com/track/6PbDcr3zfITA3j3MO4OIOu) | [Marc Floor](https://open.spotify.com/artist/68Y9QV4i004HBLR6AI5TBc), [Young Dylan](https://open.spotify.com/artist/6qqRfVXPotai8VXd2Umpyc) | [Bitterzoet](https://open.spotify.com/album/5Y2YwJG3v0WISIGLxoAbbR) | 2:35 | 2025-06-05 | 2025-09-12 |
 | [Bla Bla](https://open.spotify.com/track/4EIk9fc7iPf5FO8LFL0uph) | [Piet Junior](https://open.spotify.com/artist/5FFXksa2XnPdQ6ImtCZstd) | [Bla Bla](https://open.spotify.com/album/59jXHqXPFGBCmcA1zcXLj7) | 3:02 | 2023-07-27 | 2023-09-08 |
-| [Blauwdruk](https://open.spotify.com/track/1rsoDbDMs5xmTYEPSSj8lO) | [Pommelien Thijs](https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b) | [Wachten op Gedoe](https://open.spotify.com/album/4HKYb5q687dzsPVXmPZR79) | 3:39 | 2026-12-03 |  |
+| [Blauwdruk](https://open.spotify.com/track/1rsoDbDMs5xmTYEPSSj8lO) | [Pommelien Thijs](https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b) | [Wachten op Gedoe \(DELUXE\)](https://open.spotify.com/album/4HKYb5q687dzsPVXmPZR79) | 3:39 | 2026-12-03 |  |
 | [Blauwe Maandag](https://open.spotify.com/track/6LflKewsKYkZ3ylzfSwHKF) | [Turfy Gang](https://open.spotify.com/artist/7DOOGHZ6CXsF8bvNrnDE6W) | [Blauwe Maandag](https://open.spotify.com/album/6Un53AaCAlWAcBl8olQlQK) | 2:19 | 2024-01-18 | 2024-04-12 |
 | [Blauwe Vlinder](https://open.spotify.com/track/7eRBj566M7ypmzaHurJCfG) | [Puck](https://open.spotify.com/artist/25Z7oVgSb38ts7pl4c8O4V) | [Blauwe Vlinder](https://open.spotify.com/album/13EG9VKbRB7m3AuI7jPHUg) | 3:28 | 2025-11-03 | 2026-01-23 |
+| [BLAUWTJESLOPER](https://open.spotify.com/track/4jiQxsvm79gPQCxh1F1Oy8) | [stay away from dante!](https://open.spotify.com/artist/5y47Otq6VIrBjaLR7Zl8nd), [Louis Pedro](https://open.spotify.com/artist/665UlaIvmBZMaVdl3mcMpt), [Mila Maria](https://open.spotify.com/artist/3qDG6SZGjt1bnUqOcWCkPt) | [BLAUWTJESLOPER](https://open.spotify.com/album/6jhR2S1wErb99v1SeyN3ed) | 3:22 | 2026-12-04 |  |
 | [Blijf Bij Mij](https://open.spotify.com/track/3eXXBkkrs33qvJXwUHhWxS) | [Gio](https://open.spotify.com/artist/6EYEbuEhF2WMVU47iUJNBS) | [Blijf Bij Mij](https://open.spotify.com/album/3JkJkk6APasjry357DLx7V) | 2:32 | 2025-10-28 | 2026-02-06 |
 | [Blijf Bij Mij](https://open.spotify.com/track/5c9AHfLZ3E7d4F5j3YvXOP) | [Glen Fontein](https://open.spotify.com/artist/7oeQm1xiTWTKyq2DY42Hpq) | [Blijf Bij Mij](https://open.spotify.com/album/6QKPp2frLAnkdPmS5Vj7ub) | 2:26 | 2024-09-19 | 2024-11-05 |
 | [Blijf Daar](https://open.spotify.com/track/6Zmy3HMWmkSHybHJxdaNq3) | [Merle](https://open.spotify.com/artist/6y2VqVMyiZAAQpA4lSCBu0), [Riën](https://open.spotify.com/artist/4PjmObvz1MJuPZQ5HmgTid), [Jean Jacques](https://open.spotify.com/artist/3U02wTIYzwf7JA2zD2SDSR) | [Blijf Daar](https://open.spotify.com/album/1uEoO2EDYVGXZdh0LxxXth) | 2:19 | 2025-08-14 | 2025-09-05 |
@@ -1511,7 +1512,7 @@
 | [Zeg Hem Dat Het Goed Gaat](https://open.spotify.com/track/291F9nIoCvpnDLjXCpOXbk) | [André Hazes Jr.](https://open.spotify.com/artist/5l2Xy4aUoJDRSpsYHyOumD) | [Zeg Hem Dat Het Goed Gaat](https://open.spotify.com/album/4g1R7DADArViw4J1ZERU7f) | 3:42 | 2023-07-13 | 2023-08-30 |
 | [Zeg maar niets](https://open.spotify.com/track/5ayQm9rr6dzb4wiTp6Kwib) | [Bibi van Ansem](https://open.spotify.com/artist/0MpQgnQ7AAiqpvXLq5cXVF) | [Zeg maar niets](https://open.spotify.com/album/4wZq7Q7JNZp6oCocTyUQY6) | 2:33 | 2025-11-20 | 2026-01-06 |
 | [Zeg Me / Dime](https://open.spotify.com/track/6L5bROkrSJaTmy1bbv18YY) | [Paul de Leeuw](https://open.spotify.com/artist/2UWFwMXUXbEs79qbI4NdTT), [Jan Smit](https://open.spotify.com/artist/7iR5h6yGnTiswjsmj624Rq), [Beste Zangers](https://open.spotify.com/artist/5tOJq6eS9TQEya6rxFvfEa) | [Zeg Me / Dime](https://open.spotify.com/album/1u5uvEXJEhGQWYsiqT6QAp) | 3:25 | 2025-12-04 | 2026-03-20 |
-| [Zeg me dat je blijft](https://open.spotify.com/track/4CvRVxngWceqtBSnTiNRB8) | [Gers Pardoel](https://open.spotify.com/artist/5AvkVClT6JuPL4LFy7liYN) | [Zeg me dat je blijft](https://open.spotify.com/album/6Rb1b32VAXog0q4LAdY1Jw) | 2:12 | 2026-09-03 |  |
+| [Zeg me dat je blijft](https://open.spotify.com/track/4CvRVxngWceqtBSnTiNRB8) | [Gers Pardoel](https://open.spotify.com/artist/5AvkVClT6JuPL4LFy7liYN) | [Zeg me dat je blijft](https://open.spotify.com/album/6Rb1b32VAXog0q4LAdY1Jw) | 2:12 | 2026-09-03 | 2026-12-04 |
 | [Zeg Niks](https://open.spotify.com/track/5dBGZaXPyxlAZoGqbshZLb) | [Glennis Grace](https://open.spotify.com/artist/3J85lWF7GZWWWLyBPMMX7h) | [Zeg Niks](https://open.spotify.com/album/7tI2nI10T5KYcE11Nt76n3) | 3:13 | 2024-03-28 | 2024-06-14 |
 | [Zie Haar Gaan](https://open.spotify.com/track/1Y04IOxtfXx9J3vyy1dEGo) | [Lisa Michels](https://open.spotify.com/artist/79CPotbn7wd5Iu7dF9tY7e) | [Zie Haar Gaan](https://open.spotify.com/album/46QGaDM02l1OOJptgLFZ1P) | 2:29 | 2023-08-10 | 2023-09-01 |
 | [Zie Je Mij?](https://open.spotify.com/track/2wpcbUpCmyjNzSfKXuB8qK) | [WIES](https://open.spotify.com/artist/4kswme1Kl2NXRCJ326f14n) | [AAAAAH!](https://open.spotify.com/album/2p0B6TBaZNJdX1KiGyBjTD) | 2:50 | 2026-10-29 | 2026-12-03 |

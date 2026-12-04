@@ -1,6 +1,6 @@
 {
   "description": "Songs from \u201cENSEMBLE STARS!!\u201d \u00a9 2014-2019 Happy Elements K.K\n",
-  "num_followers": 63520,
+  "num_followers": 63526,
   "original_name": "ENSEMBLE STARS!!",
   "owner": {
     "name": "Spotify",
@@ -1591,6 +1591,22 @@
     {
       "added_at": "2026-10-09 16:26:26",
       "album": {
+        "name": "\u3042\u3093\u3055\u3093\u3076\u308b\u30b9\u30bf\u30fc\u30ba\uff01\u30a2\u30eb\u30d0\u30e0\u30b7\u30ea\u30fc\u30ba Valkyrie",
+        "url": "https://open.spotify.com/album/12klK02DpZrlngD2fG9Joa"
+      },
+      "artists": [
+        {
+          "name": "Valkyrie/\u658e\u5bae \u5b97(CV.\u9ad8\u6a4b\u5e83\u6a39)\u3001\u5f71\u7247\u307f\u304b(CV.\u5927\u9808\u8cc0 \u7d14)\u3001\u4ec1\u514e\u306a\u305a\u306a(CV.\u7c73\u5185\u4f51\u5e0c)",
+          "url": "https://open.spotify.com/artist/4HzGqYlLXDoEFKbsQWEoPR"
+        }
+      ],
+      "duration_ms": 248053,
+      "name": "\u8056\u5c11\u5e74\u904a\u622f",
+      "url": "https://open.spotify.com/track/4iiMii9sMiAJSqxCeU4NsY"
+    },
+    {
+      "added_at": "2026-10-09 16:26:26",
+      "album": {
         "name": "\u3042\u3093\u3055\u3093\u3076\u308b\u30b9\u30bf\u30fc\u30ba\uff01\uff01\u30a2\u30eb\u30d0\u30e0\u30b7\u30ea\u30fc\u30ba \u300eTRIP\u300f Valkyrie",
         "url": "https://open.spotify.com/album/3mb1ZiGpzS3snBjMKjFNgF"
       },
@@ -1619,22 +1635,6 @@
       "duration_ms": 253880,
       "name": "Bloody Moon Vampire",
       "url": "https://open.spotify.com/track/3ZFGKbJOhkT07Mfm2Zpv8e"
-    },
-    {
-      "added_at": "2026-10-09 16:26:26",
-      "album": {
-        "name": "\u3042\u3093\u3055\u3093\u3076\u308b\u30b9\u30bf\u30fc\u30ba\uff01\u30a2\u30eb\u30d0\u30e0\u30b7\u30ea\u30fc\u30ba Valkyrie",
-        "url": "https://open.spotify.com/album/12klK02DpZrlngD2fG9Joa"
-      },
-      "artists": [
-        {
-          "name": "Valkyrie/\u658e\u5bae \u5b97(CV.\u9ad8\u6a4b\u5e83\u6a39)\u3001\u5f71\u7247\u307f\u304b(CV.\u5927\u9808\u8cc0 \u7d14)\u3001\u4ec1\u514e\u306a\u305a\u306a(CV.\u7c73\u5185\u4f51\u5e0c)",
-          "url": "https://open.spotify.com/artist/4HzGqYlLXDoEFKbsQWEoPR"
-        }
-      ],
-      "duration_ms": 248053,
-      "name": "\u8056\u5c11\u5e74\u904a\u622f",
-      "url": "https://open.spotify.com/track/4iiMii9sMiAJSqxCeU4NsY"
     }
   ],
   "unique_name": "ENSEMBLE STARS!!",

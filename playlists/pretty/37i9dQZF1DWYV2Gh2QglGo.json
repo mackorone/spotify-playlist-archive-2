@@ -1,13 +1,77 @@
 {
-  "description": "The home of Canadian country music. Cover: Bradley Hale, Sully Burrows",
-  "num_followers": 84590,
+  "description": "The home of Canadian country music. Cover: Thelma & James",
+  "num_followers": 84587,
   "original_name": "North Country",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIpDqiM+1z8XwzZHaw/3dcjLYwaC",
+  "snapshot_id": "AAAAAFR5fcJjJEchn+JzrJI3dUGOXvhe",
   "tracks": [
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "Whiplash",
+        "url": "https://open.spotify.com/album/4i1PbRC3VhmqiQbAbfoMaa"
+      },
+      "artists": [
+        {
+          "name": "Thelma & James",
+          "url": "https://open.spotify.com/artist/60WW5HfHRijpxoTRlaU8BE"
+        }
+      ],
+      "duration_ms": 187054,
+      "name": "Whiplash",
+      "url": "https://open.spotify.com/track/7o4boEkeyoQWvBQrJwMl04"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "The Greatest Showman",
+        "url": "https://open.spotify.com/album/6LatPg2Bge6vcJ2vBmi3g4"
+      },
+      "artists": [
+        {
+          "name": "Jake Vaadeland",
+          "url": "https://open.spotify.com/artist/3xQzfgIw2TLiFUfvlrKgH3"
+        }
+      ],
+      "duration_ms": 147080,
+      "name": "The Greatest Showman",
+      "url": "https://open.spotify.com/track/1sG3X8mJksIiyLbj9h3siJ"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "Make You Miss Me",
+        "url": "https://open.spotify.com/album/3H4UZSnopX90dbguqFXvn8"
+      },
+      "artists": [
+        {
+          "name": "Robyn Ottolini",
+          "url": "https://open.spotify.com/artist/2mAb9JDF63azaglqA7c9bb"
+        }
+      ],
+      "duration_ms": 221422,
+      "name": "Make You Miss Me",
+      "url": "https://open.spotify.com/track/3lTGPXrN7ym12kYt0WWqPc"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "When You're Kissing Him",
+        "url": "https://open.spotify.com/album/2hVZbIrNebEhRK1IhMi7E8"
+      },
+      "artists": [
+        {
+          "name": "Dylan Burk",
+          "url": "https://open.spotify.com/artist/4gey8MMHoIbHz7edJBq1Wx"
+        }
+      ],
+      "duration_ms": 246655,
+      "name": "When You're Kissing Him",
+      "url": "https://open.spotify.com/track/4NmcWEdvSB3nm3uCuNyxKM"
+    },
     {
       "added_at": "2026-11-27 05:02:58",
       "album": {
@@ -45,6 +109,134 @@
       "url": "https://open.spotify.com/track/1gR8iPbYTp8Gzpa7ScMALI"
     },
     {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "Sun Don't Shine",
+        "url": "https://open.spotify.com/album/1v5a3CjVhYDCOaSz5SEwKK"
+      },
+      "artists": [
+        {
+          "name": "Zayne Zemoroz",
+          "url": "https://open.spotify.com/artist/5n4oKb1NvxrdaaTXihMsVp"
+        }
+      ],
+      "duration_ms": 164129,
+      "name": "Sun Don't Shine",
+      "url": "https://open.spotify.com/track/5OWJmdgL5BrM0iWPxSk5mQ"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "Alchemy",
+        "url": "https://open.spotify.com/album/5jUYMfKzSbfgHDq3ZkFHWN"
+      },
+      "artists": [
+        {
+          "name": "Annabel Gutherz",
+          "url": "https://open.spotify.com/artist/3MLa092b4U8ttE7NnbfGED"
+        }
+      ],
+      "duration_ms": 158773,
+      "name": "Alchemy",
+      "url": "https://open.spotify.com/track/5vkx9e5Gv3KNYy2bAfIpGd"
+    },
+    {
+      "added_at": "2026-11-20 05:03:14",
+      "album": {
+        "name": "Good Lord",
+        "url": "https://open.spotify.com/album/20bzdjZZyvuHwoj9zY1xsI"
+      },
+      "artists": [
+        {
+          "name": "Steven Lee Olsen",
+          "url": "https://open.spotify.com/artist/5MW08rvyz59mdceF4urxXO"
+        }
+      ],
+      "duration_ms": 168693,
+      "name": "Good Lord",
+      "url": "https://open.spotify.com/track/7v6GQMlq3Vejxue251OKvc"
+    },
+    {
+      "added_at": "2026-12-04 05:02:55",
+      "album": {
+        "name": "Je reviens \u00e0 la maison (feat. Rick Pagano)",
+        "url": "https://open.spotify.com/album/2YLmk3NoTmf3BFBgjOalxs"
+      },
+      "artists": [
+        {
+          "name": "Classe Moyenne",
+          "url": "https://open.spotify.com/artist/4MStgkjCDOLFVmyMMmUo9v"
+        },
+        {
+          "name": "Gabriel Fredette",
+          "url": "https://open.spotify.com/artist/11PwmjAI0MyeST8BA7ipB4"
+        },
+        {
+          "name": "Zach Chico",
+          "url": "https://open.spotify.com/artist/3vBQx85S7A8c09r9FATr37"
+        },
+        {
+          "name": "Justin Roy",
+          "url": "https://open.spotify.com/artist/0fQlhpsdr8Qg3w1PDQ7xIc"
+        },
+        {
+          "name": "Phil Rxcket",
+          "url": "https://open.spotify.com/artist/6WvhHcxi6ddlrEoaeYrRVt"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "Quand on aura 100 ans",
+      "url": "https://open.spotify.com/track/6uVmpMqurx9SSWVyOB37Ol"
+    },
+    {
+      "added_at": "2026-11-06 05:02:36",
+      "album": {
+        "name": "Sometimes It Don't",
+        "url": "https://open.spotify.com/album/6hTVVP47njiroQawvdLczW"
+      },
+      "artists": [
+        {
+          "name": "Andrew Hyatt",
+          "url": "https://open.spotify.com/artist/6L1jfL0BaxCDXCcy51CEcg"
+        }
+      ],
+      "duration_ms": 210182,
+      "name": "Sometimes It Don't",
+      "url": "https://open.spotify.com/track/20NzXDoFIIbGnvtdLLoziY"
+    },
+    {
+      "added_at": "2026-11-06 05:02:36",
+      "album": {
+        "name": "Picture Perfect",
+        "url": "https://open.spotify.com/album/4jJ97zwZkWNnF7tFKysYg0"
+      },
+      "artists": [
+        {
+          "name": "Tony Stevens",
+          "url": "https://open.spotify.com/artist/0YwklV2iGY9kq03JYJMtKN"
+        }
+      ],
+      "duration_ms": 156754,
+      "name": "Nothing On Me",
+      "url": "https://open.spotify.com/track/6KgrubJgF9FvBgs4uLeRC4"
+    },
+    {
+      "added_at": "2026-11-27 05:02:58",
+      "album": {
+        "name": "I Ain\u2019t Free",
+        "url": "https://open.spotify.com/album/0aIzftIxmAjtPV48Lrnq7u"
+      },
+      "artists": [
+        {
+          "name": "Catie St.Germain",
+          "url": "https://open.spotify.com/artist/5CNov9zScAO79WvNww2tdv"
+        }
+      ],
+      "duration_ms": 188462,
+      "name": "I Ain\u2019t Free",
+      "url": "https://open.spotify.com/track/4UtlnwM0lRBDicD1FQ3Tgx"
+    },
+    {
       "added_at": "2026-11-27 05:02:58",
       "album": {
         "name": "Origine",
@@ -65,6 +257,22 @@
       "url": "https://open.spotify.com/track/6CuhMhEsK1Z4ZwfyROjtpk"
     },
     {
+      "added_at": "2026-11-27 05:02:58",
+      "album": {
+        "name": "Breakeven",
+        "url": "https://open.spotify.com/album/4CVGk46IMoRaGeD285VmEl"
+      },
+      "artists": [
+        {
+          "name": "Brodie Bell",
+          "url": "https://open.spotify.com/artist/0J4vcSIFoR7ZEdynudGl9X"
+        }
+      ],
+      "duration_ms": 159351,
+      "name": "Breakeven",
+      "url": "https://open.spotify.com/track/4jJ3WhlMYXSX8jO13faOfy"
+    },
+    {
       "added_at": "2026-11-13 05:03:24",
       "album": {
         "name": "Lucas Mason",
@@ -79,38 +287,6 @@
       "duration_ms": 196944,
       "name": "In The Pines",
       "url": "https://open.spotify.com/track/2z9mTx96kxeplaxkkgkhSw"
-    },
-    {
-      "added_at": "2026-11-20 05:03:14",
-      "album": {
-        "name": "Good Lord",
-        "url": "https://open.spotify.com/album/20bzdjZZyvuHwoj9zY1xsI"
-      },
-      "artists": [
-        {
-          "name": "Steven Lee Olsen",
-          "url": "https://open.spotify.com/artist/5MW08rvyz59mdceF4urxXO"
-        }
-      ],
-      "duration_ms": 168693,
-      "name": "Good Lord",
-      "url": "https://open.spotify.com/track/7v6GQMlq3Vejxue251OKvc"
-    },
-    {
-      "added_at": "2026-11-27 05:02:58",
-      "album": {
-        "name": "I Ain\u2019t Free",
-        "url": "https://open.spotify.com/album/0aIzftIxmAjtPV48Lrnq7u"
-      },
-      "artists": [
-        {
-          "name": "Catie St.Germain",
-          "url": "https://open.spotify.com/artist/5CNov9zScAO79WvNww2tdv"
-        }
-      ],
-      "duration_ms": 188462,
-      "name": "I Ain\u2019t Free",
-      "url": "https://open.spotify.com/track/4UtlnwM0lRBDicD1FQ3Tgx"
     },
     {
       "added_at": "2026-11-20 05:03:14",
@@ -131,38 +307,6 @@
     {
       "added_at": "2026-11-06 05:02:36",
       "album": {
-        "name": "Sometimes It Don't",
-        "url": "https://open.spotify.com/album/6hTVVP47njiroQawvdLczW"
-      },
-      "artists": [
-        {
-          "name": "Andrew Hyatt",
-          "url": "https://open.spotify.com/artist/6L1jfL0BaxCDXCcy51CEcg"
-        }
-      ],
-      "duration_ms": 210182,
-      "name": "Sometimes It Don't",
-      "url": "https://open.spotify.com/track/20NzXDoFIIbGnvtdLLoziY"
-    },
-    {
-      "added_at": "2026-11-27 05:02:58",
-      "album": {
-        "name": "Breakeven",
-        "url": "https://open.spotify.com/album/4CVGk46IMoRaGeD285VmEl"
-      },
-      "artists": [
-        {
-          "name": "Brodie Bell",
-          "url": "https://open.spotify.com/artist/0J4vcSIFoR7ZEdynudGl9X"
-        }
-      ],
-      "duration_ms": 159351,
-      "name": "Breakeven",
-      "url": "https://open.spotify.com/track/4jJ3WhlMYXSX8jO13faOfy"
-    },
-    {
-      "added_at": "2026-11-06 05:02:36",
-      "album": {
         "name": "Lovers",
         "url": "https://open.spotify.com/album/3WilUQCyrwSCmiZ0mLZ9yi"
       },
@@ -175,22 +319,6 @@
       "duration_ms": 262401,
       "name": "Lovers",
       "url": "https://open.spotify.com/track/1RNQC5wa8N94Go2DUcOzvx"
-    },
-    {
-      "added_at": "2026-11-06 05:02:36",
-      "album": {
-        "name": "Picture Perfect",
-        "url": "https://open.spotify.com/album/4jJ97zwZkWNnF7tFKysYg0"
-      },
-      "artists": [
-        {
-          "name": "Tony Stevens",
-          "url": "https://open.spotify.com/artist/0YwklV2iGY9kq03JYJMtKN"
-        }
-      ],
-      "duration_ms": 156754,
-      "name": "Nothing On Me",
-      "url": "https://open.spotify.com/track/6KgrubJgF9FvBgs4uLeRC4"
     },
     {
       "added_at": "2026-10-23 04:03:27",
@@ -3211,118 +3339,6 @@
       "duration_ms": 166236,
       "name": "Sunglasses",
       "url": "https://open.spotify.com/track/0PJltXf36bt5BrE18BH7mk"
-    },
-    {
-      "added_at": "2026-07-24 04:03:36",
-      "album": {
-        "name": "Use Somebody",
-        "url": "https://open.spotify.com/album/5Qj5cxKct49whzhPBjWOkY"
-      },
-      "artists": [
-        {
-          "name": "Sully Burrows",
-          "url": "https://open.spotify.com/artist/5lCc0O15jryv68uC4A8McT"
-        }
-      ],
-      "duration_ms": 190806,
-      "name": "Use Somebody",
-      "url": "https://open.spotify.com/track/5ErDbyx09sTi9WPXBgtaUT"
-    },
-    {
-      "added_at": "2026-07-31 04:03:45",
-      "album": {
-        "name": "TEAR IN THE RAIN",
-        "url": "https://open.spotify.com/album/2UYPAbyFiJ5Dwk8kXwakyM"
-      },
-      "artists": [
-        {
-          "name": "Sean Michael Ryan",
-          "url": "https://open.spotify.com/artist/6HRmf5pui2Mcqi3URD8Uvk"
-        }
-      ],
-      "duration_ms": 165663,
-      "name": "TEAR IN THE RAIN",
-      "url": "https://open.spotify.com/track/1wXChPdwhAjZG5sq4posVi"
-    },
-    {
-      "added_at": "2026-07-10 04:03:19",
-      "album": {
-        "name": "Chevy Beaulieu",
-        "url": "https://open.spotify.com/album/0FQiGrFyiSDAWo0XEjHXDu"
-      },
-      "artists": [
-        {
-          "name": "Chevy Beaulieu",
-          "url": "https://open.spotify.com/artist/1v9yVXQyQHJ4K0CQkT0rDC"
-        }
-      ],
-      "duration_ms": 236000,
-      "name": "Hell If I Know",
-      "url": "https://open.spotify.com/track/15dkTfTBwtG4tpz3hVbMYu"
-    },
-    {
-      "added_at": "2026-07-24 04:03:36",
-      "album": {
-        "name": "Too Little, Too Late",
-        "url": "https://open.spotify.com/album/0o8K4r2kU6Jv6XUJiX5r3P"
-      },
-      "artists": [
-        {
-          "name": "Orville Peck",
-          "url": "https://open.spotify.com/artist/46auOkH1pk28rWrSoUNhLo"
-        }
-      ],
-      "duration_ms": 172725,
-      "name": "Too Little, Too Late",
-      "url": "https://open.spotify.com/track/5wbN8wztvxqI5jsgrFDuM2"
-    },
-    {
-      "added_at": "2026-07-17 04:03:05",
-      "album": {
-        "name": "Hold Me",
-        "url": "https://open.spotify.com/album/6fcjeLOJxPSGBRBz0QzFwk"
-      },
-      "artists": [
-        {
-          "name": "Shawnee Kish",
-          "url": "https://open.spotify.com/artist/67KtTWjRTAU9ZkjRFnaffZ"
-        }
-      ],
-      "duration_ms": 153998,
-      "name": "Hold Me",
-      "url": "https://open.spotify.com/track/3LAPsp68xanrLI05uK1n6B"
-    },
-    {
-      "added_at": "2026-07-24 04:03:36",
-      "album": {
-        "name": "Coffee and Sleeping Pills",
-        "url": "https://open.spotify.com/album/04updCr8hscofd5QXfUtNc"
-      },
-      "artists": [
-        {
-          "name": "Cameron Nickerson",
-          "url": "https://open.spotify.com/artist/6GrNz0Cuzpd36vJflYPfIr"
-        }
-      ],
-      "duration_ms": 153042,
-      "name": "Coffee and Sleeping Pills",
-      "url": "https://open.spotify.com/track/6hGICwvDQylZO2cTr04Kzu"
-    },
-    {
-      "added_at": "2026-07-17 04:03:05",
-      "album": {
-        "name": "King Size Trouble",
-        "url": "https://open.spotify.com/album/1gvgDEXRuM8VztzLVgZ0pr"
-      },
-      "artists": [
-        {
-          "name": "Dawson Gray",
-          "url": "https://open.spotify.com/artist/5ZvAlu11UW8s9EpUDlE5DA"
-        }
-      ],
-      "duration_ms": 153692,
-      "name": "King Size Trouble",
-      "url": "https://open.spotify.com/track/4C1sJovydhaZOGpqs2gcHm"
     }
   ],
   "unique_name": "North Country",

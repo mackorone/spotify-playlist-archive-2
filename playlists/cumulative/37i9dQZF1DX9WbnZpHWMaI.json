@@ -301,6 +301,24 @@
     },
     {
       "album": {
+        "name": "5432",
+        "url": "https://open.spotify.com/album/6OJMyMGqqYC7EMN4Ysef6F"
+      },
+      "artists": [
+        {
+          "name": "Sasha GiGi",
+          "url": "https://open.spotify.com/artist/49Gce8amMAHaw4B0Jfb8i5"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148507,
+      "name": "5432",
+      "url": "https://open.spotify.com/track/3LLUfZMrbA7sTxGaZXUpVE"
+    },
+    {
+      "album": {
         "name": "5AM",
         "url": "https://open.spotify.com/album/1H4LHLHLLckvd7VAgInxwP"
       },
@@ -938,6 +956,24 @@
       "duration_ms": 187062,
       "name": "Are U Ready? - Radio Edit",
       "url": "https://open.spotify.com/track/4hbRLhnARpNwxAmZZPGQ7d"
+    },
+    {
+      "album": {
+        "name": "are you ready",
+        "url": "https://open.spotify.com/album/699jYabqhNjgQYrYtP9Ogx"
+      },
+      "artists": [
+        {
+          "name": "VTSS",
+          "url": "https://open.spotify.com/artist/0zo109NM3S7CqHpvlXwqEN"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238378,
+      "name": "are you ready",
+      "url": "https://open.spotify.com/track/7JgdRceKUi34mhH4snc1Iv"
     },
     {
       "album": {
@@ -3834,7 +3870,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 273207,
       "name": "DOVE",
       "url": "https://open.spotify.com/track/6oJZecdLiadeMKLqxCRdUj"
@@ -10130,7 +10166,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 137538,
       "name": "midnight moon",
       "url": "https://open.spotify.com/track/5fu8pfEsXXA9mY0F9grAce"
@@ -10503,6 +10539,24 @@
     },
     {
       "album": {
+        "name": "Kinda Like That",
+        "url": "https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX"
+      },
+      "artists": [
+        {
+          "name": "Emily Nash",
+          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186000,
+      "name": "Move",
+      "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
+    },
+    {
+      "album": {
         "name": "Move & Flow",
         "url": "https://open.spotify.com/album/2ZsVDjE6FeHur0KCQLvIUK"
       },
@@ -10850,7 +10904,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 181000,
       "name": "Nevermind",
       "url": "https://open.spotify.com/track/6gW7QZfXLHfwcuw9hZvzkB"

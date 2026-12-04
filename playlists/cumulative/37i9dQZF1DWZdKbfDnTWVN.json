@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-10-01",
-  "description": "The best of bars, beats & rhymes from the 254. Cover: <a href=\"https://open.spotify.com/artist/0zEKVcCCknQwijBu3JIfSy?si=c6c08a1679b04ab9\"> Kapitani</a> ",
+  "description": "The best of bars, beats & rhymes from the 254. Cover: <a href=\"https://open.spotify.com/artist/6nTXL0DkmSqjvcKjn6hCUz?si=9b80dddea60a4d73\"> Khaligraph Jones</a> ",
   "name": "254 Flow",
   "tracks": [
     {
@@ -4545,6 +4545,24 @@
     },
     {
       "album": {
+        "name": "Kamati",
+        "url": "https://open.spotify.com/album/6sO280vKgmeHJDVNggOd7s"
+      },
+      "artists": [
+        {
+          "name": "Khaligraph Jones",
+          "url": "https://open.spotify.com/artist/1xxXRVpuEm3X3p1QEm61Az"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164728,
+      "name": "Kamati",
+      "url": "https://open.spotify.com/track/1S6osWIDFF5IhcAsUnEDwQ"
+    },
+    {
+      "album": {
         "name": "Kangethe",
         "url": "https://open.spotify.com/album/6lYpUNIAWqi9bzTkyiKoyS"
       },
@@ -6618,7 +6636,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 192537,
       "name": "Mwachie",
       "url": "https://open.spotify.com/track/7gf8MywNXvFGRPeloXPUgY"
@@ -6842,6 +6860,32 @@
       "duration_ms": 190751,
       "name": "NAME",
       "url": "https://open.spotify.com/track/6OHxrZ3exEutAI4QG6CNop"
+    },
+    {
+      "album": {
+        "name": "Nani",
+        "url": "https://open.spotify.com/album/5RhywpCPRl0VN5GMl0Yge0"
+      },
+      "artists": [
+        {
+          "name": "Khaligraph Jones",
+          "url": "https://open.spotify.com/artist/1xxXRVpuEm3X3p1QEm61Az"
+        },
+        {
+          "name": "G Nako",
+          "url": "https://open.spotify.com/artist/0ywwwX8jcXj6HW4l0xOzMC"
+        },
+        {
+          "name": "S2kizzy",
+          "url": "https://open.spotify.com/artist/3qnWVd92pqdPqRk7GGnuMc"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212735,
+      "name": "Nani",
+      "url": "https://open.spotify.com/track/3yhharv4wP2m76tfIGaYPW"
     },
     {
       "album": {
@@ -7678,7 +7722,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-04",
       "duration_ms": 109333,
       "name": "Paprika",
       "url": "https://open.spotify.com/track/2WxR4bUdObSr5IAorixbQL"

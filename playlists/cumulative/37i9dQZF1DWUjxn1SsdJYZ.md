@@ -4,7 +4,7 @@
 
 > The best new AUS & NZ Rap\. Cover: Yung Milla
 
-1,749 songs - 3 day 9 hr 30 min
+1,750 songs - 3 day 9 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -534,12 +534,13 @@
 | [Forever G's](https://open.spotify.com/track/2ljjHs5pt6XVzhHaFoBAPH) | [The 046](https://open.spotify.com/artist/0rJUZobNG4r8bsot6DiF8g) | [Forever G's](https://open.spotify.com/album/4hJr5d86Uqdg6MgAIettq5) | 3:19 | 2025-05-22 | 2025-09-12 |
 | [Forever Trill](https://open.spotify.com/track/6cS87AaSJOFMUCRBagct8N) | [Lil Spacely](https://open.spotify.com/artist/1CAaxKxpPMiWEUX2bG7S7n) | [Forever Trill](https://open.spotify.com/album/64oIzOgd0ExiMUjGxIV8Qd) | 2:40 | 2025-10-23 | 2025-12-12 |
 | [Forget You](https://open.spotify.com/track/2fShsVCCvgpELEJpbrz007) | [BALLY BOY](https://open.spotify.com/artist/3MCpCeJATfWO5bOy5nf2F9), [KAHUKX](https://open.spotify.com/artist/3OkbxDtag6zvVnAaa9YLLC) | [Forget You](https://open.spotify.com/album/2QwgK5BvLgBEiBVG4gfucG) | 2:32 | 2022-03-24 | 2022-08-12 |
+| [Fortitude Gully](https://open.spotify.com/track/1NRCRncLNmFb38JTBGtbbj) | [the browns](https://open.spotify.com/artist/5R9WQFD2wG71yiC7lhKzmb), [aywy](https://open.spotify.com/artist/6r38VaW3wElzmIlJ69Cz2L), [L\-FRESH The LION](https://open.spotify.com/artist/1pWigxBjUwEk9xH0Ks1r8L) | [Fortitude Gully](https://open.spotify.com/album/4jYNXCrLVTNwkUbhr6Dl3m) | 2:43 | 2026-12-04 |  |
 | [FRANCE](https://open.spotify.com/track/4rqOmzys0vD2To6XSz2I22) | [KAHUKX](https://open.spotify.com/artist/3OkbxDtag6zvVnAaa9YLLC), [LeoStayTrill](https://open.spotify.com/artist/3Ut1IKlpXHBQwxklMxBsPX) | [FRANCE](https://open.spotify.com/album/0SixzSORHukZctQXQ3QfHl) | 2:00 | 2024-10-17 | 2025-02-14 |
 | [Frauds](https://open.spotify.com/track/799Ncecckau7r7gtrrmCNj) | [Vv Pete](https://open.spotify.com/artist/66IkoRt5JAg88LCnPuyxXr), [UTILITY](https://open.spotify.com/artist/07SL7uPXhqtBGz0Pqljjgi), [Cassius Select](https://open.spotify.com/artist/3ANxMohX86hAwLMGhIJd7B) | [Frauds](https://open.spotify.com/album/22dnlw8roFeohZwFf56prr) | 2:50 | 2022-11-17 | 2023-03-31 |
 | [Frauds \(Mall Grab Remix\)](https://open.spotify.com/track/6scCpOSEfY7FfDRjkHnUwL) | [Vv Pete](https://open.spotify.com/artist/66IkoRt5JAg88LCnPuyxXr), [Mall Grab](https://open.spotify.com/artist/7yF6JnFPDzgml2Ytkyl5D7) | [Frauds \(Mall Grab Remix\)](https://open.spotify.com/album/1JsPxT71G12JueIEVP0UR1) | 3:36 | 2023-03-16 | 2023-05-19 |
 | [FREAK OUT \(feat\. Briggs & Haiku Hands\)](https://open.spotify.com/track/1VkoXh4yQVCQ00BSlQPuqB) | [Baker Boy](https://open.spotify.com/artist/6Qpa8xhGsGitz4WBf4BkpK), [Briggs](https://open.spotify.com/artist/7w4WTXFJlYzm8Zv90ilzfu), [Haiku Hands](https://open.spotify.com/artist/3QX8CTn1znpY0HF3hbnNye) | [FREAK OUT \(feat\. Briggs & Haiku Hands\)](https://open.spotify.com/album/2v9hqD3cBHWRUAb4PuZYzv) | 4:02 | 2025-05-22 | 2025-08-01 |
 | [Freak\($\)](https://open.spotify.com/track/1S9JXyNrWjICD3Q9P1TMZp) | [Sacredd](https://open.spotify.com/artist/257Xio2GbqOqjSC7n3Iw5s) | [Freak\($\)](https://open.spotify.com/album/57sYpVoEAiXSAkTFBmO9JD) | 2:23 | 2022-03-21 | 2022-05-13 |
-| [FREE AT LAST](https://open.spotify.com/track/0mQN6moZZUUZz0N3MheGtu) | [Chandler Jewels](https://open.spotify.com/artist/3Jd7z115OQPFsb8W96yPjv) | [FREE AT LAST](https://open.spotify.com/album/0nokDqIaXChWyg7naH2C1b) | 3:29 | 2026-07-23 |  |
+| [FREE AT LAST](https://open.spotify.com/track/0mQN6moZZUUZz0N3MheGtu) | [Chandler Jewels](https://open.spotify.com/artist/3Jd7z115OQPFsb8W96yPjv) | [FREE AT LAST](https://open.spotify.com/album/0nokDqIaXChWyg7naH2C1b) | 3:29 | 2026-07-23 | 2026-12-04 |
 | [Free Hand](https://open.spotify.com/track/0ZCUDdxZ0vM5UEx2BceRQc) | [Illy](https://open.spotify.com/artist/6NFyaN9PMCDZ3LKxGwHAXt) | [Good Life \(Deluxe\)](https://open.spotify.com/album/2fSqu9b5nYPSERzZbp7hPS) | 3:03 | 2025-03-28 | 2025-06-13 |
 | [Free Promotion](https://open.spotify.com/track/1rbv0WiULofKWZRDNcPSCK) | [AMARNI](https://open.spotify.com/artist/6HxQEau8zFYzY8fJ7pKEco) | [Free Promotion](https://open.spotify.com/album/6grvETmkBJ7Q2GtVqqCHJw) | 1:52 | 2023-02-16 | 2023-05-26 |
 | [Free Throws](https://open.spotify.com/track/7iZbAqwAB01aW2t3HJ8DCL) | [Hp Boyz](https://open.spotify.com/artist/0JlQaGJZfrqYeZG1AQICxp) | [AFTERPARTY](https://open.spotify.com/album/2kQlpPlBMk65AQgCquhaDR) | 3:37 | 2022-03-21 | 2022-07-01 |
