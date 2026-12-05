@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0Tkc6ltcBfU.md) - [plain]
 
 > The hottest out the South\. Cover: 2 Chainz
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,264,416 likes - 100 songs - 4 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,264,314 likes - 100 songs - 4 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Crème Brûlée](https://open.spotify.com/track/3KlXQiQMbAnGz3cXADWMed) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 2:25 |
+| 1 | [Crème Brûlée \(feat\. YoungBoy Never Broke Again\)](https://open.spotify.com/track/3KlXQiQMbAnGz3cXADWMed) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [YoungBoy Never Broke Again](https://open.spotify.com/artist/7wlFDEWiM5OoIAt8RSli8b) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 2:25 |
 | 2 | [Burn This Shit Down \(from GTAVI: The Album\)](https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb) | [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Burn This Shit Down \(from GTAVI: The Album\)](https://open.spotify.com/album/0jgRjaxbK29djrWFc8qcTN) | 4:20 |
 | 3 | [Verified](https://open.spotify.com/track/6sN3ciK5LdnwUjb15gYuVC) | [BossMan Dlow](https://open.spotify.com/artist/23xFbA9rYgRX8mreqysWPc) | [Verified](https://open.spotify.com/album/33dBmscPZ7qLWT5tPeJF4M) | 2:05 |
 | 4 | [Ain’t Goin](https://open.spotify.com/track/3pRSJlJultkLi6vxD4VxE7) | [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [FRESH](https://open.spotify.com/album/1RijzUXg1jg93ghalGG7TP) | 2:40 |
@@ -31,7 +31,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0Tkc6ltcBfU.md) - [plain]
 | 21 | [Games of War](https://open.spotify.com/track/6GKRIG19B8OHtgQUfkz2XL) | [Tay\-K](https://open.spotify.com/artist/2ODbg2404zUzTi02qIPEjB) | [\#MonstersUnderMyBed](https://open.spotify.com/album/53YpwVmf6BLb9zYrGobi5M) | 2:01 |
 | 22 | [Chow Time](https://open.spotify.com/track/081VCB0f8mFOYZ10fTsJVt) | [BabyDrill](https://open.spotify.com/artist/4Q7FV4mw6Q3va79JwftGRv) | [Chow Time](https://open.spotify.com/album/1rzN1bC1MePNyVg3YPkYkY) | 2:11 |
 | 23 | [Konnichiwa](https://open.spotify.com/track/2d0UrqT7OYP0gcntGV2rsp) | [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i) | [The Real Me](https://open.spotify.com/album/0pFlE0rc68RS8f3UHzioQY) | 2:33 |
-| 24 | [Dollas](https://open.spotify.com/track/08f4HX6GMyaHmwojGRZh8L) | [Belly Gang Kushington](https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI), [YKNIECE](https://open.spotify.com/artist/0W1zQBUWnDofTkc0APdaog) | [Collect & Praise \(Original Series Soundtrack\)](https://open.spotify.com/album/7Ky7v5YYRs5cpmbWV90XvD) | 2:25 |
+| 24 | [Dollas](https://open.spotify.com/track/08f4HX6GMyaHmwojGRZh8L) | [Druski](https://open.spotify.com/artist/4QXUDhKn7oIyfnaNEBkrkY), [Belly Gang Kushington](https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI), [YKNIECE](https://open.spotify.com/artist/0W1zQBUWnDofTkc0APdaog) | [Collect & Praise \(Original Series Soundtrack\)](https://open.spotify.com/album/7Ky7v5YYRs5cpmbWV90XvD) | 2:25 |
 | 25 | [A.M.](https://open.spotify.com/track/0iFv4nje4GcbY4arr1AO7X) | [ApolloRed1](https://open.spotify.com/artist/6woKompAdi85uFZpAcqPhP) | [AR1 vs The World 2.0](https://open.spotify.com/album/2ZeAaMmSdggdUwiGK1tDXj) | 2:16 |
 | 26 | [MICHELIN](https://open.spotify.com/track/71F2hpX1B69RcRsvox6gox) | [Cochise](https://open.spotify.com/artist/46HzS7yz0c9udVwtbHk1sx) | [MICHELIN](https://open.spotify.com/album/4opqkb3SWYTxIIYgMkzQ48) | 2:45 |
 | 27 | [Wadup Wadup](https://open.spotify.com/track/0XnPxNGx6IwIP7ohagjtN2) | [Real Boston Richey](https://open.spotify.com/artist/1iwUuIOKYjV7SKIg27v4zi) | [Wadup Wadup](https://open.spotify.com/album/2mAdatqGcHJBeIwt1A7OqQ) | 2:22 |

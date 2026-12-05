@@ -4,7 +4,7 @@
 
 > Todos tus éxitos favoritos de Disney\. Lilo & Stitch, Moana 2, Encanto y mucho más!
 
-164 songs - 8 hr 20 min
+166 songs - 8 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@
 | [Colores en el Viento](https://open.spotify.com/track/7AsZ5WyFcF0vGRdkPl0F87) | [Susana Zavaleta](https://open.spotify.com/artist/5XOuR06r1s83I1YgX0BWDE) | [Pocahontas \(Banda Sonora Original en Español\)](https://open.spotify.com/album/1g8v8yll56NuzDysJYsxpS) | 3:33 | 2023-09-15 |  |
 | [Con La Brisa](https://open.spotify.com/track/2LSsSV7V33wM9EKQA2xjGS) | [Foudeqush](https://open.spotify.com/artist/0XFgM33h3Ls5tj1M9IKUWd), [Ludwig Göransson](https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL) | [Black Panther: Wakanda Forever \- Music From and Inspired By](https://open.spotify.com/album/06RK0wX4GqHcxBtHlVoGH5) | 2:47 | 2024-09-11 | 2025-11-08 |
 | [Con Toda Libertad](https://open.spotify.com/track/2J2PshVOxoKEk8XZzmVnwc) | [Yuridia](https://open.spotify.com/artist/5B8ApeENp4bE4EE3LI8jK2) | [Valiente](https://open.spotify.com/album/4M25KZhSDUMpXklhN3X199) | 2:41 | 2023-09-15 |  |
+| [Cuando Sea Mayor](https://open.spotify.com/track/7uxcdhHjB9gYhFi73pCujl) | [David Filio](https://open.spotify.com/artist/5jVIKY4wYJj5fRqrbVWs9y) | [Frozen 2 \(Banda Sonora Original en Español/Edición Deluxe\)](https://open.spotify.com/album/1ltVI90usp38HOd7QmSSD2) | 1:51 | 2026-12-04 |  |
 | [Cuán lejos voy](https://open.spotify.com/track/2mkl0RWJn36fe0cX0oLahS) | [Sara Paula Gómez Arias](https://open.spotify.com/artist/2eR6JJZdUg8R3TB8LLdaxT) | [Moana: un mar de aventuras \(Sonora Original en Español\)](https://open.spotify.com/album/0QwMi39rp88SdJk1YLM2TX) | 2:44 | 2023-09-15 |  |
 | [Cuándo empezaré a vivir](https://open.spotify.com/track/6IBEOcSiUZUhVlQeQgcUJC) | [DANNA](https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc) | [Enredados](https://open.spotify.com/album/22WkSpR8xE9VIwYutklC6Q) | 2:28 | 2023-09-15 |  |
 | [De nada](https://open.spotify.com/track/6mHFhk4i8hhQbVnW1yleq2) | [Beto Castillo](https://open.spotify.com/artist/7zpbcFMqrJCTQDuasYKXCC) | [Moana: un mar de aventuras \(Sonora Original en Español\)](https://open.spotify.com/album/0QwMi39rp88SdJk1YLM2TX) | 2:45 | 2023-09-15 |  |
@@ -151,6 +152,7 @@
 | [Vanessa's Trick](https://open.spotify.com/track/3tMQKPLplBCDdOgdsZn0SZ) | [Alan Menken](https://open.spotify.com/artist/5sy77gt4bfsLcSQ8GIe4ZZ) | [The Little Mermaid \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/40tsP3taBOC9HqNaLCZZKP) | 1:03 | 2023-09-15 | 2023-12-07 |
 | [Vayamos Juntos](https://open.spotify.com/track/3eklyeTobOstmhf6zaX7D4) | [Alejandro Orozco Antúnez](https://open.spotify.com/artist/7GR0I5OnqMIpBKLtc14aLC), [Luis Fernando Orozco](https://open.spotify.com/artist/0Wphw1HXWZZQ7tPEGir2Vn), [María Elisa Gallegos](https://open.spotify.com/artist/18olaTWV9bJtSv2XgjHFYh), [Fer Soberanes](https://open.spotify.com/artist/3hk5wq1mca4QaThIeF3fwg), [Polo Rojas](https://open.spotify.com/artist/7HpQlOfZvGcHyQsFGtOt55) | [Mufasa: El Rey León \(Banda Sonora Original\)](https://open.spotify.com/album/6j9toIIF8bqjKm9kEPPzdE) | 2:44 | 2024-12-13 | 2025-11-08 |
 | [Veo en ti la luz](https://open.spotify.com/track/199LDzwbUTc2wEroyRxhBM) | [Chayanne](https://open.spotify.com/artist/1JbemQ1fPt2YmSLjAFhPBv), [DANNA](https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc) | [Enredados](https://open.spotify.com/album/22WkSpR8xE9VIwYutklC6Q) | 3:37 | 2023-09-15 |  |
+| [Verano](https://open.spotify.com/track/5IyUuRDWle7XfwOTd4WBM6) | [David Filio](https://open.spotify.com/artist/5jVIKY4wYJj5fRqrbVWs9y) | [Frozen: Una Aventura Congelada \(Banda Sonora Original\)](https://open.spotify.com/album/5lTQwTqH8ItAw7zhuQiNvO) | 1:51 | 2026-12-04 |  |
 | [Viento y Cielo Alcanzar](https://open.spotify.com/track/7xP1PzRNG24qpTWdtin1Gb) | [Yuridia](https://open.spotify.com/artist/5B8ApeENp4bE4EE3LI8jK2) | [Valiente](https://open.spotify.com/album/4M25KZhSDUMpXklhN3X199) | 2:33 | 2023-09-15 |  |
 | [Vive tu historia](https://open.spotify.com/track/6wDIVxNFMKCeSNgV8A3S8z) | [Sara Paula Gómez Arias](https://open.spotify.com/artist/2eR6JJZdUg8R3TB8LLdaxT) | [Vive tu historia](https://open.spotify.com/album/5j6KdKkUHbV1T7RLLhfGny) | 3:25 | 2023-09-15 | 2023-12-07 |
 | [We're All In This Together](https://open.spotify.com/track/0cqNGWvuukhCiKvEX7utys) | [High School Musical Cast](https://open.spotify.com/artist/2gUMs9PE8XZVQyzCDqaYmW), [Disney](https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO) | [High School Musical](https://open.spotify.com/album/4dOvFkIgrb6b9zCcGfCcci) | 3:51 | 2023-09-15 |  |

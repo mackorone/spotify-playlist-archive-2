@@ -4,7 +4,7 @@
 
 > the deep & minimal side of house & tech ⛏️⛏️  <br/>featuring IDEMI
 
-1,352 songs - 3 day 19 hr 24 min
+1,354 songs - 3 day 19 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -179,7 +179,7 @@
 | [Bring The Beat Back](https://open.spotify.com/track/1xTrhGzjQXcWZOT4Xq4tZC) | [Beltran](https://open.spotify.com/artist/1jgSqmZTBltb5O2L7ErmEP), [Mr\. V](https://open.spotify.com/artist/659qXyHaiMTKxFjBMMDpo8) | [Bring The Beat Back](https://open.spotify.com/album/3lgwAztqNRf5uupPe88kOR) | 4:35 | 2026-07-31 | 2026-09-19 |
 | [Broke Man](https://open.spotify.com/track/3WyFv142ucafFuRqJAcogS) | [Thomas Newson](https://open.spotify.com/artist/66MrdPDHTjnnMOTBmC81q5) | [Broke Man](https://open.spotify.com/album/1jp9pH3J4AD661hsZXudd7) | 5:42 | 2024-01-05 | 2024-03-02 |
 | [BROKEN](https://open.spotify.com/track/64p3YVkVBhXEjuxu5NJdoT) | [SLAMM](https://open.spotify.com/artist/1MXqVY3BMc0RaQYu05MVpn) | [BROKEN](https://open.spotify.com/album/4s5wV1ZJVFj2bZBjfkgS3P) | 4:45 | 2025-03-21 | 2025-05-03 |
-| [Broken Love](https://open.spotify.com/track/7dDyrOyL1NBPE8uUi217NO) | [Julian Fijma](https://open.spotify.com/artist/3KEvY1XBn7ZqQcHhUoGeqy) | [Together](https://open.spotify.com/album/6tcN6c8uhrzzlqdLeyn5nt) | 3:06 | 2026-09-11 |  |
+| [Broken Love](https://open.spotify.com/track/7dDyrOyL1NBPE8uUi217NO) | [Julian Fijma](https://open.spotify.com/artist/3KEvY1XBn7ZqQcHhUoGeqy) | [Together](https://open.spotify.com/album/6tcN6c8uhrzzlqdLeyn5nt) | 3:06 | 2026-09-11 | 2026-12-05 |
 | [Bubbling](https://open.spotify.com/track/6GvfH6m9biXR8bL6WW8YX7) | [Dennis Cruz](https://open.spotify.com/artist/27mWOSZjlpmtoqsRjRwQyu), [Patrick Luna](https://open.spotify.com/artist/7KEMfmb4M0f0H9vOwqzgAy) | [Bubbling](https://open.spotify.com/album/7oFs9LZzoW0DD3eaitu1Jz) | 3:29 | 2026-06-05 | 2026-08-22 |
 | [Buckle Up](https://open.spotify.com/track/1G8RSDzmUhEO3ZUh5X4ELe) | [Dennis Quin](https://open.spotify.com/artist/1iaGffGcjxdzSFkwfCN2Ul) | [Imagination](https://open.spotify.com/album/7pOqWV9vhsQ1wfALILX6ls) | 3:07 | 2025-02-07 | 2025-03-22 |
 | [Built For This](https://open.spotify.com/track/1PpHwZ75m6xGKdjXpaxUua) | [AAT](https://open.spotify.com/artist/02B08CAGsMQ0y87xmg07M9) | [Femme House Vol\. 3](https://open.spotify.com/album/5xWDjgBAUzVZ4bYfYp5Lwu) | 3:15 | 2026-03-06 |  |
@@ -583,7 +583,7 @@
 | [Impulses](https://open.spotify.com/track/5hBK3SddrzzFWxsLyT1Rw2) | [Jacob Matthews](https://open.spotify.com/artist/6OLFLlG1W9ihgTCDQt5jaz) | [Impulses EP](https://open.spotify.com/album/38mWTjv6haB5dTi9pYzy8y) | 3:53 | 2026-05-29 | 2026-08-22 |
 | [In Love With My 909](https://open.spotify.com/track/17uV2PyLB4lRGIMnsI3WHy) | [Blaise Bracic](https://open.spotify.com/artist/4r61NJYpoMYek97nrUPfvN) | [In Love With My 909](https://open.spotify.com/album/12gHWhgeVPkESG8PlGm98Q) | 2:49 | 2026-04-03 | 2026-07-18 |
 | [In My House](https://open.spotify.com/track/4U9MelHQX5qL2w5NjcQ1M9) | [Jamie Fielding](https://open.spotify.com/artist/4vGZvBKumnAgz82tNuAnlh) | [In My House](https://open.spotify.com/album/4CilHKnrT0g2Nasf3W8KfQ) | 3:39 | 2026-03-13 | 2026-05-02 |
-| [In My House](https://open.spotify.com/track/0TEppNd7RwCZ6gGKzYExPQ) | [Lewis Taylor](https://open.spotify.com/artist/6jthzPkuxcw4rYbkg6XnoR) | [In My House EP](https://open.spotify.com/album/18EvC2198KCX5yO1xEL8jU) | 3:00 | 2026-09-11 |  |
+| [In My House](https://open.spotify.com/track/0TEppNd7RwCZ6gGKzYExPQ) | [Lewis Taylor](https://open.spotify.com/artist/6jthzPkuxcw4rYbkg6XnoR) | [In My House EP](https://open.spotify.com/album/18EvC2198KCX5yO1xEL8jU) | 3:00 | 2026-09-11 | 2026-12-05 |
 | [In Tha Club](https://open.spotify.com/track/59j5yzNkQicfTmayf80bQi) | [Secret Floor](https://open.spotify.com/artist/3mA8kikSvA1bdFS84nB2lm) | [In Tha Club](https://open.spotify.com/album/4pjoPbZFwdGTUeVsDDFA7E) | 2:30 | 2026-02-13 | 2026-03-21 |
 | [In The Morning](https://open.spotify.com/track/56DubDZA7epXUuR6dNVLt9) | [Mason Talbot](https://open.spotify.com/artist/0impnXOKSt86UnIYtZ1hFA) | [In The Morning](https://open.spotify.com/album/3u48XfPrgYIbcYAGgLSaSc) | 3:24 | 2025-05-16 | 2025-07-19 |
 | [In The Zone](https://open.spotify.com/track/4wPqBn3DqDyWN5hznwTRlm) | [Ellia Jaya](https://open.spotify.com/artist/1TFsdiO28p3pTXN1iwvAAO) | [In The Zone](https://open.spotify.com/album/0okpe8lwtGjEk7RMjm0dZE) | 3:12 | 2026-10-02 |  |
@@ -778,6 +778,7 @@
 | [Moovin n Groovin](https://open.spotify.com/track/5yiRgZxx6qA4Qz9bFaOtgK) | [Joluca](https://open.spotify.com/artist/3giycuiv9FsMjaSEsJ8i1E) | [Moovin n Groovin](https://open.spotify.com/album/07VAsa4hu0LWn4qmyzR42h) | 2:48 | 2025-09-26 | 2025-11-22 |
 | [Morning Light \(feat\. Mizbee\)](https://open.spotify.com/track/0evpQOzmGKPoZo5LYFfKRt) | [Gaskin](https://open.spotify.com/artist/17uIxPZilMlZt3g31mL4sm), [Ellia Jaya](https://open.spotify.com/artist/1TFsdiO28p3pTXN1iwvAAO), [Mizbee](https://open.spotify.com/artist/2gqyi88Qa4bZ2AGYbFCPIh) | [Energy Crew Pt\. 1](https://open.spotify.com/album/3pDBOAKDjXCYjLswTu6vMe) | 3:06 | 2026-06-19 | 2026-08-15 |
 | [Moth To A Flame](https://open.spotify.com/track/78EK9fx47IpXsp0wqtONjK) | [Jazzy](https://open.spotify.com/artist/7zAAwgV5Wqmvpb4GzvlRkP), [Luuk Van Dijk](https://open.spotify.com/artist/1KFfk3NtblIJtGEqyiR31t) | [GEWAH Selects](https://open.spotify.com/album/4dFQIf3DnBh6UhWSoGZOPU) | 3:10 | 2025-10-03 | 2026-04-04 |
+| [Move](https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z) | [Emily Nash](https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup) | [Kinda Like That](https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX) | 3:06 | 2026-12-04 |  |
 | [Move](https://open.spotify.com/track/2AADxZdCvvxfiBeaQq4DOV) | [FLETCH](https://open.spotify.com/artist/5HkPQOedMse24M2meekew4) | [So Fly LP](https://open.spotify.com/album/3hUkm4rrKI7C8ukQPhdFuY) | 3:39 | 2025-03-28 | 2025-05-17 |
 | [Move](https://open.spotify.com/track/0yqsV9NZytn8U6HmwrVVBH) | [Job De Jong](https://open.spotify.com/artist/0XbTWVRVTghfm7SBPI6hpI) | [Move](https://open.spotify.com/album/3NYXKYSAO7WwAv2gnIlm7H) | 3:11 | 2024-11-20 | 2025-03-01 |
 | [Move & Groove](https://open.spotify.com/track/1poxjTo5B52kb3ImfnCRig) | [Murphy's Law \(UK\)](https://open.spotify.com/artist/1q85MRE0aEF6NfZQdlMrl1) | [Move & Groove](https://open.spotify.com/album/20b6uGsHv6yGpjytq3BWCV) | 2:42 | 2025-01-31 | 2025-04-12 |
@@ -1056,6 +1057,7 @@
 | [Slim Shady](https://open.spotify.com/track/4SWHIURgjr6c3B7J7TxorD) | [Reblok](https://open.spotify.com/artist/42MgQRvz2CdYiI9u46YJNn) | [Sublime Tech House, Vol\. 20](https://open.spotify.com/album/1JftMTvxojkM6pe9C1yFAk) | 2:56 | 2023-08-18 | 2024-04-19 |
 | [Slow \- Original Mix](https://open.spotify.com/track/2Uj8rWAGpmqPkd14Mek6jC) | [White Off](https://open.spotify.com/artist/3YYih7Xf8yIMm6nm6r1j7N), [Micah Baxter](https://open.spotify.com/artist/1IHY1bbjZvKR7QSjUAjCje) | [Slow](https://open.spotify.com/album/1Fm4IlMqOKLTWRd5h86Vf5) | 5:51 | 2025-01-17 | 2025-03-08 |
 | [Slow Down](https://open.spotify.com/track/4bkWOqrai47OHFVTxySEmk) | [George Smeddles](https://open.spotify.com/artist/5HT6hDqzq0B7EFlokN0hK2) | [Slow Down](https://open.spotify.com/album/1h3zFNKaSeTEMfFUkrB3pS) | 2:40 | 2024-11-15 | 2025-04-19 |
+| [Slow It Down](https://open.spotify.com/track/5nt9exMqNOXzIXh4094HfQ) | [Sasha GiGi](https://open.spotify.com/artist/49Gce8amMAHaw4B0Jfb8i5) | [Slow It Down](https://open.spotify.com/album/16Lf6CxQ97waEHs2eeCfri) | 3:19 | 2026-12-04 |  |
 | [SMACK EM](https://open.spotify.com/track/2tspEyb9ykdXgXIXpRcZfb) | [Luke Andy](https://open.spotify.com/artist/4FxJtBwCaADws2F7xmpZQS) | [SMACK EM](https://open.spotify.com/album/0iK8e4G31HNiIznfv9xvK8) | 3:00 | 2025-04-11 | 2025-05-24 |
 | [Smack Yo'](https://open.spotify.com/track/2UdCQIDwFvGhslUYZH5tRR) | [Beltran](https://open.spotify.com/artist/1jgSqmZTBltb5O2L7ErmEP) | [Smack Yo'](https://open.spotify.com/album/22zxJTlAohxTyPwxjrfwqm) | 4:05 | 2024-11-13 | 2025-04-19 |
 | [Small Things](https://open.spotify.com/track/11fsAfyLE6m6j1Zay5hpvF) | [Steve Darko](https://open.spotify.com/artist/7h9yW5sJS4vddfJ8nBSpxP), [Nik Thrine](https://open.spotify.com/artist/0CCV0w2pytcnTSGanKFJxB) | [Small Things](https://open.spotify.com/album/69kWU5hSeKRyZkhsh5snWS) | 4:49 | 2022-06-03 | 2023-05-27 |

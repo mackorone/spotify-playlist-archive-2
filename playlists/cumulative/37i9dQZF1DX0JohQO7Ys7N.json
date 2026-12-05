@@ -790,7 +790,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 202886,
       "name": "Closer",
       "url": "https://open.spotify.com/track/1GcVWnkn97MRFPfn2MdzVm"
@@ -4336,6 +4336,24 @@
       "duration_ms": 205000,
       "name": "Nakupenda Bado",
       "url": "https://open.spotify.com/track/3T2HZ4MqS2AVxtuCTXJZ3B"
+    },
+    {
+      "album": {
+        "name": "Naughty",
+        "url": "https://open.spotify.com/album/2jiX7HKgluDYVCRuidzlUm"
+      },
+      "artists": [
+        {
+          "name": "X.O",
+          "url": "https://open.spotify.com/artist/2zu7sut23i4vR8OZPAxWyJ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152967,
+      "name": "Naughty",
+      "url": "https://open.spotify.com/track/6k64decxDsEq0tWdauTX0i"
     },
     {
       "album": {

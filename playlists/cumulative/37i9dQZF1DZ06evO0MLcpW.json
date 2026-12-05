@@ -650,6 +650,24 @@
           "url": "https://open.spotify.com/artist/1qto4hHid1P71emI6Fd8xi"
         }
       ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 278373,
+      "name": "Peligro",
+      "url": "https://open.spotify.com/track/6EErUzFfx0ZoxjXoq8ud8J"
+    },
+    {
+      "album": {
+        "name": "The Last",
+        "url": "https://open.spotify.com/album/57tmzh0hsnWU8znnvEWJbe"
+      },
+      "artists": [
+        {
+          "name": "Aventura",
+          "url": "https://open.spotify.com/artist/1qto4hHid1P71emI6Fd8xi"
+        }
+      ],
       "date_added": "2024-03-01",
       "date_added_asterisk": false,
       "date_removed": null,
@@ -818,7 +836,7 @@
       ],
       "date_added": "2024-03-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 306333,
       "name": "Yo Quisiera Amarla",
       "url": "https://open.spotify.com/track/7Ln0OEpEiFDMwxHfEMP5aM"

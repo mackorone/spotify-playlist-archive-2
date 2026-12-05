@@ -4,7 +4,7 @@
 
 > Neue Musik von Helene Fischer, Paula Hartmann, Sosa La M, Tokio Hotel, LACAZETTE, Luciano & vielen mehr!
 
-11,540 songs - 23 day 13 hr 5 min
+11,540 songs - 23 day 13 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -10038,7 +10038,7 @@
 | [TILL L4TE \(feat\. Pozer\)](https://open.spotify.com/track/3wZwJmK48mHwruBIK24oP2) | [Aitch](https://open.spotify.com/artist/2PJEagPIxaBugeMjIyKVXF), [Pozer](https://open.spotify.com/artist/438fi8qqvXNEPoUrYLIO7J) | [TILL L4TE \(feat\. Pozer\)](https://open.spotify.com/album/3N7NAEQA0RxUxJSq0JOmd5) | 2:08 | 2025-05-22 | 2025-05-30 |
 | [Till The End](https://open.spotify.com/track/3q6ukSqULG76fWLw0aUByP) | [Daecolm](https://open.spotify.com/artist/1IFAU4mznUcfPVP9z2c24N) | [Till The End](https://open.spotify.com/album/5HlpevzllLaknAGqlanr92) | 3:33 | 2026-04-30 | 2026-05-08 |
 | [Till the Morning Comes](https://open.spotify.com/track/0eHv3gOF9eslSleU89ZadE) | [Blaze U](https://open.spotify.com/artist/2qY02HUpBMVIy3oGX8URf1), [feva.](https://open.spotify.com/artist/17jt0BZZK9k3gonW1osVSH), [MVNA](https://open.spotify.com/artist/0XzmYRFJxC3OdOY27QkYkH), [Chris Crone](https://open.spotify.com/artist/4GrH6djlMelZDucxke8WAk) | [Till the Morning Comes](https://open.spotify.com/album/6AfrdOE9wmMALGO6b7TInF) | 2:41 | 2025-01-02 | 2025-01-10 |
-| [Tilt !](https://open.spotify.com/track/2MG43BjnZcOxPGmMq2W58C) | [Peter Fox](https://open.spotify.com/artist/6rqlONGmPuP2wJVSfliLBI), [2nd Movement](https://open.spotify.com/artist/5DCgpyMu3ZltrfnFEvSqcL) | [Tilt !](https://open.spotify.com/album/23JX2gKkp8WFbAz3ZVtEoq) | 3:26 | 2026-12-03 |  |
+| [Tilt !](https://open.spotify.com/track/2MG43BjnZcOxPGmMq2W58C) | [Peter Fox](https://open.spotify.com/artist/6rqlONGmPuP2wJVSfliLBI), [2nd Movement](https://open.spotify.com/artist/5DCgpyMu3ZltrfnFEvSqcL) | [Tilt !](https://open.spotify.com/album/23JX2gKkp8WFbAz3ZVtEoq) | 3:19 | 2026-12-03 |  |
 | [time](https://open.spotify.com/track/1tvzkMNNlUSlhjhymg6ULG) | [Montell Fish](https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2), [dj gummy bear](https://open.spotify.com/artist/78ECvrY5jP8mbGU52iyNSw) | [time](https://open.spotify.com/album/0O7m0TuMLOa64bd4UyMMO1) | 2:27 | 2026-12-03 |  |
 | [Time](https://open.spotify.com/track/78Uo6eJIPkVo4Xw848NCN7) | [Olivia Dean](https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW) | [Time](https://open.spotify.com/album/2PThgfv0kJYU5VxmOmbQjF) | 3:44 | 2024-06-27 | 2024-07-05 |
 | [Time After Time](https://open.spotify.com/track/2PT1VwYndxOPXE1qhiib0x) | [EJAE](https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY) | [Time After Time](https://open.spotify.com/album/24KhrK7jpSwwNDWvKr04NO) | 2:48 | 2026-02-06 | 2026-02-13 |
@@ -10572,8 +10572,8 @@
 | [Vllazni](https://open.spotify.com/track/38TY1HT8ZJEXJi9rEr4XNv) | [Noizy](https://open.spotify.com/artist/2SabhGDiBSyaM6QSuBUVqB) | [Vllazni](https://open.spotify.com/album/6DiCoVnOnDLT3SfgYyoeV4) | 3:22 | 2024-11-28 | 2024-12-06 |
 | [Vodka Cranberry](https://open.spotify.com/track/6Ql76QUTIXajTh9cVjrAZl) | [Conan Gray](https://open.spotify.com/artist/4Uc8Dsxct0oMqx0P6i60ea) | [Vodka Cranberry](https://open.spotify.com/album/0Z5FaBjNQ1sZ2Udunf17Jt) | 4:05 | 2025-07-10 | 2025-07-18 |
 | [Vogue](https://open.spotify.com/track/4VUU80G0426vyvmcFdaWRm) | [c4rl](https://open.spotify.com/artist/72UhalaIOck67xEkd5G07c) | [Vogue](https://open.spotify.com/album/4W8fHNLoUxAEooYPUTrSGa) | 1:49 | 2026-03-05 | 2026-03-13 |
-| [VOGUE](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 | 2026-12-04 |  |
 | [Vogue](https://open.spotify.com/track/7gLPKqoXJue0AJeNVRaDXj) | [Wasia Project](https://open.spotify.com/artist/7poQNrOwZoUcoqihg4Xex0) | [Vogue](https://open.spotify.com/album/0XVavxGRrEjxPYDShtvTD0) | 3:59 | 2026-08-13 | 2026-08-21 |
+| [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 | 2026-12-04 |  |
 | [Voice or Noise](https://open.spotify.com/track/3UkkEKDjuC18VPhlMuN8Lr) | [Oliver Koletzki](https://open.spotify.com/artist/1WjBIvYAnZTkTh5UiZNwlR), [Frida Darko](https://open.spotify.com/artist/5nvhpnFpC7rsQ0mWDNx4bn) | [Voice or Noise](https://open.spotify.com/album/5R6afQ4wc0MNFHpVZeOyGv) | 2:49 | 2026-03-26 | 2026-04-03 |
 | [Voicemail \(feat\. Rod Wave\)](https://open.spotify.com/track/4ROfJ7JAeConXVWe6S3Iyv) | [Tee Grizzley](https://open.spotify.com/artist/6AUl0ykLLpvTktob97x9hO), [Rod Wave](https://open.spotify.com/artist/45TgXXqMDdF8BkjA83OM7z) | [Voicemail \(feat\. Rod Wave\)](https://open.spotify.com/album/1lxBTSaU3PS7NqFuN5cIA6) | 4:32 | 2025-10-24 | 2025-10-31 |
 | [Voices](https://open.spotify.com/track/2qMDLvoWC6qZMjNhGc9V8j) | [Damiano David](https://open.spotify.com/artist/7AaGbSgUxJFuZ49VvclNH6) | [Voices](https://open.spotify.com/album/52Dzsy8FeJLPEsT3lqPZ2r) | 3:32 | 2025-05-01 | 2025-05-10 |

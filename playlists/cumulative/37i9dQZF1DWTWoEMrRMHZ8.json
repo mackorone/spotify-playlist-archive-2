@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-18",
-  "description": "As belas novidades da MPB. Foto: Ala\u00edde Costa, Emicida",
+  "description": "As belas novidades da MPB. Foto: Anelis Assump\u00e7\u00e3o",
   "name": "Divina MPB",
   "tracks": [
     {
@@ -3595,6 +3595,24 @@
     },
     {
       "album": {
+        "name": "Anelis e o Favo Favorito",
+        "url": "https://open.spotify.com/album/0in0EGFCsiKm03tBnA6IPJ"
+      },
+      "artists": [
+        {
+          "name": "Anelis Assump\u00e7\u00e3o",
+          "url": "https://open.spotify.com/artist/18XQILNxVCcvcU1VhwNJJv"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165600,
+      "name": "bia e o rio guam\u00e1",
+      "url": "https://open.spotify.com/track/4d8OtNno90iCmfuc344U8V"
+    },
+    {
+      "album": {
         "name": "big bang",
         "url": "https://open.spotify.com/album/1CyjLL12GVAhClA6MWJoOe"
       },
@@ -4076,6 +4094,24 @@
       "duration_ms": 275750,
       "name": "B\u00e9di Beat (Ac\u00fastico)",
       "url": "https://open.spotify.com/track/2T8p68OOvJJ5IL0zaHKF9P"
+    },
+    {
+      "album": {
+        "name": "Cabelo Molhado",
+        "url": "https://open.spotify.com/album/0WXbfYp2B1teHWuEoEVEDg"
+      },
+      "artists": [
+        {
+          "name": "Santino",
+          "url": "https://open.spotify.com/artist/3uOdcexXWraBw0SYLSHxBa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158672,
+      "name": "Cabelo Molhado",
+      "url": "https://open.spotify.com/track/3hu95EQmu9uiYCrR5Q1aZb"
     },
     {
       "album": {
@@ -6194,7 +6230,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 194281,
       "name": "C\u00ea T\u00e1 pensando Que Eu Sou Loki?",
       "url": "https://open.spotify.com/track/1UFqBkfCFZUMKIaF2wSAy9"
@@ -7591,6 +7627,36 @@
     },
     {
       "album": {
+        "name": "Doze",
+        "url": "https://open.spotify.com/album/0hZsbNHAWF1J5OOXZaDFwb"
+      },
+      "artists": [
+        {
+          "name": "Z\u00e9lia Duncan",
+          "url": "https://open.spotify.com/artist/2zDJszdrISx9K4L5hvWT33"
+        },
+        {
+          "name": "Marina Melo",
+          "url": "https://open.spotify.com/artist/3yBeFa7H4pU39Mti6B7oqX"
+        },
+        {
+          "name": "Marcelo Segreto",
+          "url": "https://open.spotify.com/artist/28pxSg0WMlowA3haXnDmli"
+        },
+        {
+          "name": "Luiz Tatit",
+          "url": "https://open.spotify.com/artist/09AMOcvTuiwxkukhE9wMma"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147443,
+      "name": "Doze",
+      "url": "https://open.spotify.com/track/46wp1TSaBQrJfqPMyUko2r"
+    },
+    {
+      "album": {
         "name": "Dr\u00e3o",
         "url": "https://open.spotify.com/album/4TGsSN1w7Pgm888HMSW4mq"
       },
@@ -8698,7 +8764,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 237580,
       "name": "eu mandei meu amor pro espa\u00e7o",
       "url": "https://open.spotify.com/track/3Yaaohz7X5t5kMG9rhCzvg"
@@ -11202,7 +11268,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 214831,
       "name": "Jo\u00e3o",
       "url": "https://open.spotify.com/track/4rfBy8eeyvMaaXbuWjIkBe"
@@ -15574,7 +15640,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 179029,
       "name": "N\u00e3o Sento \u00e0 Mesa",
       "url": "https://open.spotify.com/track/0vxOkyxPdPvz376YDuBcHZ"
@@ -16592,7 +16658,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 186938,
       "name": "O Tempo Leva",
       "url": "https://open.spotify.com/track/6vljTD3BamQ2TFWxm26cnz"
@@ -16772,7 +16838,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 220500,
       "name": "OLHO NO OLHO",
       "url": "https://open.spotify.com/track/657LqO6QrB6TJm6ZYZzVLg"
@@ -17910,7 +17976,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 250880,
       "name": "Perfei\u00e7\u00e3o",
       "url": "https://open.spotify.com/track/5cLOM4fndyuCxIMBanqgcp"
@@ -20648,7 +20714,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 217666,
       "name": "Relevuras",
       "url": "https://open.spotify.com/track/08qckn16nhCWxNGFOihPFD"
@@ -20822,7 +20888,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 204208,
       "name": "Reza Braba",
       "url": "https://open.spotify.com/track/05IQB3ByghBrhl1U0hYA6a"
@@ -21672,7 +21738,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 139250,
       "name": "Sa\u00ed pra Ver Se a Saudade Fica em Casa",
       "url": "https://open.spotify.com/track/2baE0gIKX4cDBjDifNuw1O"
@@ -22590,6 +22656,28 @@
       "duration_ms": 207291,
       "name": "sinais",
       "url": "https://open.spotify.com/track/6AwT3gyouzIk988tFFnhG5"
+    },
+    {
+      "album": {
+        "name": "Sino de Ouro",
+        "url": "https://open.spotify.com/album/2EXGkbdGxjFmI3zYTvzKV0"
+      },
+      "artists": [
+        {
+          "name": "Alceu Valen\u00e7a",
+          "url": "https://open.spotify.com/artist/559vxOLTzlAv0zB77JMcdG"
+        },
+        {
+          "name": "Orquestra Ouro Preto",
+          "url": "https://open.spotify.com/artist/2GXvjD5DHFtLk1vOMZ3JMt"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204600,
+      "name": "Sino de Ouro",
+      "url": "https://open.spotify.com/track/0Q2Vh0yXy6u2GpbUFOzFGf"
     },
     {
       "album": {
@@ -26408,6 +26496,28 @@
       "duration_ms": 207294,
       "name": "Viva Escultura",
       "url": "https://open.spotify.com/track/0RX9c9PLHNmGQux8nC6O7w"
+    },
+    {
+      "album": {
+        "name": "Viver At\u00e9 os 100",
+        "url": "https://open.spotify.com/album/6LSWKrMYSXtzeeunXVCpaV"
+      },
+      "artists": [
+        {
+          "name": "J\u00daLIA SANCHEZ",
+          "url": "https://open.spotify.com/artist/0uXZFY8neWZ0GLdozRbZoT"
+        },
+        {
+          "name": "Curumin",
+          "url": "https://open.spotify.com/artist/1W1k6LUPDR0l4zwvKR4YLI"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201501,
+      "name": "Viver At\u00e9 os 100",
+      "url": "https://open.spotify.com/track/4qu5ZZDGgOhcnz3DdUwdVs"
     },
     {
       "album": {

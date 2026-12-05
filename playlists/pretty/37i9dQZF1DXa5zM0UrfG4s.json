@@ -1,6 +1,6 @@
 {
   "description": "r\u00f8lp og s\u00e5nt",
-  "num_followers": 118439,
+  "num_followers": 118434,
   "original_name": "Livet p\u00e5 B\u00f8gda!",
   "owner": {
     "name": "Spotify",
@@ -475,18 +475,26 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Staut",
-        "url": "https://open.spotify.com/album/7rdWNBNXVcwfko6Yj9BCpD"
+        "name": "Elektrisk",
+        "url": "https://open.spotify.com/album/40IR6P8ox7OUd6MK1uciEE"
       },
       "artists": [
         {
-          "name": "Staut",
-          "url": "https://open.spotify.com/artist/3Gm11qlnZpq0J9ee9rUJ3P"
+          "name": "Hagle",
+          "url": "https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW"
+        },
+        {
+          "name": "Staysman",
+          "url": "https://open.spotify.com/artist/5J10DHSs5nFktP4DNYncwj"
+        },
+        {
+          "name": "Hver gang vi m\u00f8tes",
+          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
         }
       ],
-      "duration_ms": 206053,
-      "name": "Sj\u00e5 sole",
-      "url": "https://open.spotify.com/track/2JlwcKF4s6GGZpC37FBNbQ"
+      "duration_ms": 143541,
+      "name": "Elektrisk",
+      "url": "https://open.spotify.com/track/0mQOTQHZ64Xojgf7ypkrKh"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -527,26 +535,18 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Elektrisk",
-        "url": "https://open.spotify.com/album/40IR6P8ox7OUd6MK1uciEE"
+        "name": "Staut",
+        "url": "https://open.spotify.com/album/7rdWNBNXVcwfko6Yj9BCpD"
       },
       "artists": [
         {
-          "name": "Hagle",
-          "url": "https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW"
-        },
-        {
-          "name": "Staysman",
-          "url": "https://open.spotify.com/artist/5J10DHSs5nFktP4DNYncwj"
-        },
-        {
-          "name": "Hver gang vi m\u00f8tes",
-          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+          "name": "Staut",
+          "url": "https://open.spotify.com/artist/3Gm11qlnZpq0J9ee9rUJ3P"
         }
       ],
-      "duration_ms": 143541,
-      "name": "Elektrisk",
-      "url": "https://open.spotify.com/track/0mQOTQHZ64Xojgf7ypkrKh"
+      "duration_ms": 206053,
+      "name": "Sj\u00e5 sole",
+      "url": "https://open.spotify.com/track/2JlwcKF4s6GGZpC37FBNbQ"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -571,6 +571,26 @@
       "duration_ms": 172272,
       "name": "Muggene Er Megasv\u00e6re (Elsker \u00d8l)",
       "url": "https://open.spotify.com/track/2WGnDmEVAhElhPH9WGtmGK"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "Naboen",
+        "url": "https://open.spotify.com/album/0V83AYZQaHZLyc8Ej57Den"
+      },
+      "artists": [
+        {
+          "name": "Hagle",
+          "url": "https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW"
+        },
+        {
+          "name": "Hver gang vi m\u00f8tes",
+          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+        }
+      ],
+      "duration_ms": 142295,
+      "name": "Naboen",
+      "url": "https://open.spotify.com/track/43Fe7HmRD4htXBxcRfBMzS"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -627,26 +647,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Naboen",
-        "url": "https://open.spotify.com/album/0V83AYZQaHZLyc8Ej57Den"
-      },
-      "artists": [
-        {
-          "name": "Hagle",
-          "url": "https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW"
-        },
-        {
-          "name": "Hver gang vi m\u00f8tes",
-          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
-        }
-      ],
-      "duration_ms": 142295,
-      "name": "Naboen",
-      "url": "https://open.spotify.com/track/43Fe7HmRD4htXBxcRfBMzS"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "En d\u00e5rlig id\u00e9",
         "url": "https://open.spotify.com/album/4Y2TYeSlK4dEM89Yece7dy"
       },
@@ -683,22 +683,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Korr ska du g\u00e5",
-        "url": "https://open.spotify.com/album/3y9LzxIyZNrsTmdUgR7l89"
-      },
-      "artists": [
-        {
-          "name": "Harlekin",
-          "url": "https://open.spotify.com/artist/0GGmZz0VoDEve3it63Rtw1"
-        }
-      ],
-      "duration_ms": 265121,
-      "name": "Korr ska du g\u00e5",
-      "url": "https://open.spotify.com/track/3HyN6W5BvRHxvs9DRAmo6C"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "Pakk m\u00e6 opp",
         "url": "https://open.spotify.com/album/2HhpzupuKkeUbaLo5XhqGr"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 164285,
       "name": "Pakk m\u00e6 opp",
       "url": "https://open.spotify.com/track/1ePTWidqjlndes66DLurmn"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "Korr ska du g\u00e5",
+        "url": "https://open.spotify.com/album/3y9LzxIyZNrsTmdUgR7l89"
+      },
+      "artists": [
+        {
+          "name": "Harlekin",
+          "url": "https://open.spotify.com/artist/0GGmZz0VoDEve3it63Rtw1"
+        }
+      ],
+      "duration_ms": 265121,
+      "name": "Korr ska du g\u00e5",
+      "url": "https://open.spotify.com/track/3HyN6W5BvRHxvs9DRAmo6C"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -839,18 +839,22 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Konge p\u00e5 b\u00f8gda",
-        "url": "https://open.spotify.com/album/5usqJIXSD19j31MtHaBQlb"
+        "name": "Vi trenger ikke preke om det",
+        "url": "https://open.spotify.com/album/3qQRUvBOhiJbCl5bbMYa0u"
       },
       "artists": [
         {
-          "name": "Halva Priset",
-          "url": "https://open.spotify.com/artist/05XcYmdt6oIP0URKWYnyWk"
+          "name": "Hagle",
+          "url": "https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW"
+        },
+        {
+          "name": "Hver gang vi m\u00f8tes",
+          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
         }
       ],
-      "duration_ms": 180393,
-      "name": "Konge p\u00e5 b\u00f8gda",
-      "url": "https://open.spotify.com/track/1UJAtQo720sOej8mfEjck3"
+      "duration_ms": 140240,
+      "name": "Vi trenger ikke preke om det",
+      "url": "https://open.spotify.com/track/6iRNwzuscGYPlTlmUoeFbp"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -875,22 +879,18 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Vi trenger ikke preke om det",
-        "url": "https://open.spotify.com/album/3qQRUvBOhiJbCl5bbMYa0u"
+        "name": "Konge p\u00e5 b\u00f8gda",
+        "url": "https://open.spotify.com/album/5usqJIXSD19j31MtHaBQlb"
       },
       "artists": [
         {
-          "name": "Hagle",
-          "url": "https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW"
-        },
-        {
-          "name": "Hver gang vi m\u00f8tes",
-          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+          "name": "Halva Priset",
+          "url": "https://open.spotify.com/artist/05XcYmdt6oIP0URKWYnyWk"
         }
       ],
-      "duration_ms": 140240,
-      "name": "Vi trenger ikke preke om det",
-      "url": "https://open.spotify.com/track/6iRNwzuscGYPlTlmUoeFbp"
+      "duration_ms": 180393,
+      "name": "Konge p\u00e5 b\u00f8gda",
+      "url": "https://open.spotify.com/track/1UJAtQo720sOej8mfEjck3"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -939,22 +939,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Gamlehjem",
-        "url": "https://open.spotify.com/album/7bwo9g7xMxlVYYxZIsNBCU"
-      },
-      "artists": [
-        {
-          "name": "Halva Priset",
-          "url": "https://open.spotify.com/artist/05XcYmdt6oIP0URKWYnyWk"
-        }
-      ],
-      "duration_ms": 181648,
-      "name": "Gamlehjem",
-      "url": "https://open.spotify.com/track/2GY30sRduLyBQQHkTDDpK9"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "Dans med meg",
         "url": "https://open.spotify.com/album/7muCKlH36eZGABYNxTy3vl"
       },
@@ -983,6 +967,22 @@
       "duration_ms": 180797,
       "name": "Villmark",
       "url": "https://open.spotify.com/track/6oTaJU4JIQZC3zEtjNCejS"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "Gamlehjem",
+        "url": "https://open.spotify.com/album/7bwo9g7xMxlVYYxZIsNBCU"
+      },
+      "artists": [
+        {
+          "name": "Halva Priset",
+          "url": "https://open.spotify.com/artist/05XcYmdt6oIP0URKWYnyWk"
+        }
+      ],
+      "duration_ms": 181648,
+      "name": "Gamlehjem",
+      "url": "https://open.spotify.com/track/2GY30sRduLyBQQHkTDDpK9"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1023,22 +1023,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Besseggen",
-        "url": "https://open.spotify.com/album/3hXvPMpfoGRSTb9DSoYQhw"
-      },
-      "artists": [
-        {
-          "name": "Halva Priset",
-          "url": "https://open.spotify.com/artist/05XcYmdt6oIP0URKWYnyWk"
-        }
-      ],
-      "duration_ms": 165612,
-      "name": "Besseggen",
-      "url": "https://open.spotify.com/track/3evPFHyagVIQqNDKi6jkp8"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "Varmt",
         "url": "https://open.spotify.com/album/48N7GYYLw9yU3PwdJeMVUW"
       },
@@ -1051,22 +1035,6 @@
       "duration_ms": 127950,
       "name": "Varmt",
       "url": "https://open.spotify.com/track/2inXtsjX3V451FOIYUL6UQ"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
-        "name": "Bara vara med dig",
-        "url": "https://open.spotify.com/album/19crRDKzeSR2trs3X5DBXY"
-      },
-      "artists": [
-        {
-          "name": "Kevin Boine",
-          "url": "https://open.spotify.com/artist/7vjysb7HY9cLyDyHCMEtZu"
-        }
-      ],
-      "duration_ms": 161267,
-      "name": "Bara vara med dig",
-      "url": "https://open.spotify.com/track/6XyttiDC9XtzILqteIADau"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1087,18 +1055,34 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Der Jeg H\u00f8rer Te (Bygda)",
-        "url": "https://open.spotify.com/album/6tqJgkJ5ap9ooOxd0TsTW3"
+        "name": "Besseggen",
+        "url": "https://open.spotify.com/album/3hXvPMpfoGRSTb9DSoYQhw"
       },
       "artists": [
         {
-          "name": "Ole Hartz",
-          "url": "https://open.spotify.com/artist/7J8OsnJjGfG1uHd348LZPI"
+          "name": "Halva Priset",
+          "url": "https://open.spotify.com/artist/05XcYmdt6oIP0URKWYnyWk"
         }
       ],
-      "duration_ms": 137106,
-      "name": "Der Jeg H\u00f8rer Te (Bygda)",
-      "url": "https://open.spotify.com/track/3ZtqqLjlfr5GOPxezSaFwX"
+      "duration_ms": 165612,
+      "name": "Besseggen",
+      "url": "https://open.spotify.com/track/3evPFHyagVIQqNDKi6jkp8"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "Bara vara med dig",
+        "url": "https://open.spotify.com/album/19crRDKzeSR2trs3X5DBXY"
+      },
+      "artists": [
+        {
+          "name": "Kevin Boine",
+          "url": "https://open.spotify.com/artist/7vjysb7HY9cLyDyHCMEtZu"
+        }
+      ],
+      "duration_ms": 161267,
+      "name": "Bara vara med dig",
+      "url": "https://open.spotify.com/track/6XyttiDC9XtzILqteIADau"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1119,6 +1103,22 @@
       "duration_ms": 149651,
       "name": "Rypejakt",
       "url": "https://open.spotify.com/track/6OmvqBoQlEG3rpEgIC7HIW"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "Der Jeg H\u00f8rer Te (Bygda)",
+        "url": "https://open.spotify.com/album/6tqJgkJ5ap9ooOxd0TsTW3"
+      },
+      "artists": [
+        {
+          "name": "Ole Hartz",
+          "url": "https://open.spotify.com/artist/7J8OsnJjGfG1uHd348LZPI"
+        }
+      ],
+      "duration_ms": 137106,
+      "name": "Der Jeg H\u00f8rer Te (Bygda)",
+      "url": "https://open.spotify.com/track/3ZtqqLjlfr5GOPxezSaFwX"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1155,22 +1155,6 @@
       "duration_ms": 128653,
       "name": "De g\u00e6rne har det godt",
       "url": "https://open.spotify.com/track/2uWzRb60LK37cremgoTxJd"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
-        "name": "Rompa bar",
-        "url": "https://open.spotify.com/album/38qAOQVGCD6rHCP3cjm0WK"
-      },
-      "artists": [
-        {
-          "name": "Karen Moe",
-          "url": "https://open.spotify.com/artist/7HVTiq4sDE8CnO0jCHldZ0"
-        }
-      ],
-      "duration_ms": 177500,
-      "name": "Rompa bar",
-      "url": "https://open.spotify.com/track/3xzz52FlDLmHTY7bBwTEU5"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1227,6 +1211,22 @@
       "duration_ms": 205536,
       "name": "Kj\u00f8r m\u00e6 te d\u00f8ra",
       "url": "https://open.spotify.com/track/2RT24c9As9ldoRawlx4Gjn"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "Rompa bar",
+        "url": "https://open.spotify.com/album/38qAOQVGCD6rHCP3cjm0WK"
+      },
+      "artists": [
+        {
+          "name": "Karen Moe",
+          "url": "https://open.spotify.com/artist/7HVTiq4sDE8CnO0jCHldZ0"
+        }
+      ],
+      "duration_ms": 177500,
+      "name": "Rompa bar",
+      "url": "https://open.spotify.com/track/3xzz52FlDLmHTY7bBwTEU5"
     },
     {
       "added_at": "2026-11-26 23:01:38",

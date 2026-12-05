@@ -4,10 +4,11 @@
 
 > An ambient + rain playlist\. Blurred city lights, empty sidewalks, and windowpane reflections 🌧️
 
-169 songs - 7 hr 38 min
+172 songs - 7 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
+| [2.01 am](https://open.spotify.com/track/5rJCbuiYIaorDiKAKCgSay) | [rain on 95](https://open.spotify.com/artist/62EMoi3nEzgdJ5Bd5LdN8S) | [2.01 am](https://open.spotify.com/album/1d6K1N0nVSSdd76V9gQxbU) | 2:02 | 2026-12-04 |  |
 | [A Summer Night](https://open.spotify.com/track/3iB96efutjsU1HKxnDYFhC) | [Koji Ishikura](https://open.spotify.com/artist/53sLrXzxyCQ8ODetySQpzV) | [A Summer Night](https://open.spotify.com/album/7pUWlnWSXZf48crVXCc8xp) | 2:41 | 2025-09-09 |  |
 | [Active Mind](https://open.spotify.com/track/7klOnG0cONo7xYWLzIcbzj) | [Brainy](https://open.spotify.com/artist/2GPLowDuIzf10Ju8mFunge) | [Gamma Waves](https://open.spotify.com/album/2Bw1CUn8uJQUd9C1giqwLV) | 2:18 | 2025-05-20 |  |
 | [AESTHETICS INDEX](https://open.spotify.com/track/52lN8fjXBz2LIz74lfkhai) | [Mattia Cupelli](https://open.spotify.com/artist/7aMMDRtoKETQscQlRZ7IFp) | [AESTHETIC INDEX](https://open.spotify.com/album/1DPSOQy9HegbZxb51LQb7r) | 1:56 | 2026-05-15 |  |
@@ -43,7 +44,7 @@
 | [dreamers together](https://open.spotify.com/track/4TjG0MHNOmTLStaMWKFVcx) | [Lost Fables](https://open.spotify.com/artist/1uTJ77nWT4cR9Ur5HtdHPo) | [dreamers together](https://open.spotify.com/album/0rhVJQDtAFvg0kt27A6mgU) | 1:58 | 2025-06-12 |  |
 | [dreampool](https://open.spotify.com/track/2EU6IVbSOcj7YD5fsvj4Qf) | [allbelow](https://open.spotify.com/artist/7KbyoaBgM7uMBITNzfHFi4) | [dreampool](https://open.spotify.com/album/0tdK8eY3U7sjLZ5tAPluPa) | 1:59 | 2025-09-09 |  |
 | [Dreamweaver](https://open.spotify.com/track/2SoUkJsCScTQ9GTumON8YS) | [Eclectic Elements](https://open.spotify.com/artist/3xlagJKvA0REqZkIGa2sBr) | [Dreamweaver](https://open.spotify.com/album/2fqq9FrFEhCDJKCBG3oeiX) | 4:17 | 2025-05-28 |  |
-| [Drifteria](https://open.spotify.com/track/6F6KurVkboRJYQ1OjmEPzk) | [Primary Sense](https://open.spotify.com/artist/16CzPXUcmQbZA6Nq8LJuYV) | [Drifteria](https://open.spotify.com/album/1uAjiC6ZbYUEj8SrAg6GRd) | 2:52 | 2025-05-20 |  |
+| [Drifteria](https://open.spotify.com/track/6F6KurVkboRJYQ1OjmEPzk) | [Primary Sense](https://open.spotify.com/artist/16CzPXUcmQbZA6Nq8LJuYV) | [Drifteria](https://open.spotify.com/album/1uAjiC6ZbYUEj8SrAg6GRd) | 2:52 | 2025-05-20 | 2026-12-05 |
 | [Elmrest](https://open.spotify.com/track/6DBMR93qboDmw8c7QjjKxA) | [Elysian Woods](https://open.spotify.com/artist/2a9nGgopYoBxxQMwXO7bvi) | [Elmrest](https://open.spotify.com/album/6arVhnWwnrV4Gml1to48ml) | 3:07 | 2026-03-20 |  |
 | [End Of Day LA](https://open.spotify.com/track/7mQ9IPAzeUPumxluQQaUnE) | [places we go](https://open.spotify.com/artist/3N8G853hWNIHmfw6MunA3X) | [End Of Day LA](https://open.spotify.com/album/4ntQu2mHq00VMMP1zOODhc) | 2:40 | 2026-09-30 | 2026-11-24 |
 | [Entering](https://open.spotify.com/track/12adZZBVeeSDKWp54wQVwr) | [Harbours & Oceans](https://open.spotify.com/artist/0k8elyDgYdovh5k0yn9fDX) | [Entering](https://open.spotify.com/album/3mxgspEMYHtoFtOEO6gSJi) | 2:17 | 2025-05-20 |  |
@@ -59,7 +60,7 @@
 | [Flare Of Dawn](https://open.spotify.com/track/4Z1mHYESieMXgwc5h245YM) | [Felix Dekker](https://open.spotify.com/artist/0mUCh5H0yIr67MM7lPq3kL) | [Flare Of Dawn](https://open.spotify.com/album/4yX7PwdlXbhniMnP6HJJC1) | 2:38 | 2025-12-18 | 2026-03-21 |
 | [Fluidity](https://open.spotify.com/track/6kLTau4KL6Sy7DUvDZkhgY) | [formless cascade](https://open.spotify.com/artist/18tc2zBN94cjKYRDUa5ogZ), [Little Symphony](https://open.spotify.com/artist/4SCWiQbJCMTHK737aNUqBJ) | [Fluidity](https://open.spotify.com/album/4xR9MRNqVlCWqSmMp9xOEX) | 2:38 | 2025-05-20 | 2025-10-25 |
 | [Flyby](https://open.spotify.com/track/405P9q8Fp8OIlKFEYhutNE) | [By Lotus](https://open.spotify.com/artist/2abf5MCGiDUvtFfBU3tHw8) | [Flyby](https://open.spotify.com/album/5fJ8HiIbfq4dVmpaW2vgi4) | 3:35 | 2025-07-15 |  |
-| [Forest Mist](https://open.spotify.com/track/1WR99pSP2PMOOENLWs7dk2) | [sdhrta](https://open.spotify.com/artist/14TpPUIibKhlWAtdtxhG8w) | [Forest Mist](https://open.spotify.com/album/4yrqUAYhUysA139waYJ3kd) | 2:56 | 2026-11-23 |  |
+| [Forest Mist](https://open.spotify.com/track/1WR99pSP2PMOOENLWs7dk2) | [sdhrta](https://open.spotify.com/artist/14TpPUIibKhlWAtdtxhG8w) | [Forest Mist](https://open.spotify.com/album/4yrqUAYhUysA139waYJ3kd) | 2:56 | 2026-11-23 | 2026-12-05 |
 | [Forgotten](https://open.spotify.com/track/7InfRtYq11RfZXyNKEZTc5) | [Ramses Ravi](https://open.spotify.com/artist/0y0JV9mFY0qSk7Ka9zQAbs) | [Forgotten](https://open.spotify.com/album/4Eu9syBdjipatN7mWX1Ypw) | 2:40 | 2026-09-30 |  |
 | [four walls](https://open.spotify.com/track/47CuKxF91sAclurDwKkIQM) | [fragmnts](https://open.spotify.com/artist/0sr2x2un7goOqJBmtiEKZP) | [four walls](https://open.spotify.com/album/6eoPOVDUPNbOULFfC0hS8B) | 1:41 | 2026-01-28 | 2026-03-21 |
 | [Full Circle](https://open.spotify.com/track/5wkNnT3YWRtBO7zvm1rdZr) | [single pulse](https://open.spotify.com/artist/0K5YIUMm8TsPYjJdAevf2I) | [Full Circle](https://open.spotify.com/album/56mY7Tcbka1y2dCLVCJvEZ) | 1:49 | 2026-05-15 |  |
@@ -68,6 +69,7 @@
 | [Garibaldi](https://open.spotify.com/track/5qcjQGV24vzWs0RPuVjDFw) | [MULVEY](https://open.spotify.com/artist/2ekourkFZvlsBnDApaXeaf) | [Awakening](https://open.spotify.com/album/0Htib76NUB6HFqEuJnqPw5) | 2:19 | 2025-05-20 |  |
 | [Grain](https://open.spotify.com/track/43btMXyMZj3tTDKb0LeiPF) | [Wispel](https://open.spotify.com/artist/7yKCcRvzwgiv3OBGxi9Kqt) | [Grain](https://open.spotify.com/album/3fSrEMPTVeRW0fkUbAsy81) | 3:04 | 2026-08-18 | 2026-11-24 |
 | [grateful to be alive](https://open.spotify.com/track/7AMsR31TDolio2hsV6LfK5) | [nœm.](https://open.spotify.com/artist/04nJ7yf5t9iE3QMW5APTwE) | [grateful to be alive](https://open.spotify.com/album/6sStHTnkfaNsusmRa2hsfy) | 1:57 | 2026-05-15 |  |
+| [gray north](https://open.spotify.com/track/282obPkoMhYZ634hEmskNE) | [Eglerion](https://open.spotify.com/artist/6obnTqlTyEDfgh9jDGMAxO), [The Goodnight Project](https://open.spotify.com/artist/6H7lEc71KMSTsgjcERO0B9) | [gray north / silent night](https://open.spotify.com/album/2Ho9ZG67bisLYIFb26ZT6M) | 2:18 | 2026-12-04 |  |
 | [Guttae](https://open.spotify.com/track/41p1imLnYf9sIfHR31yyTN) | [Calmisi](https://open.spotify.com/artist/70ES1wACbZKHnLEeysUGMy) | [Guttae](https://open.spotify.com/album/4qsbMph0VsNyHCrDAC1Q9q) | 2:56 | 2025-05-20 |  |
 | [Healing Rainfall](https://open.spotify.com/track/4k8FFR9kuxAcbwvfAOzLIt) | [Liam Armstrong](https://open.spotify.com/artist/3DsYgBfA8QoZTZohcLf1jy) | [Healing Rainfall](https://open.spotify.com/album/2XNHhaPrELtd4R15i17YGZ) | 3:45 | 2025-05-20 |  |
 | [Heart of the Wild \- Soothing Creek](https://open.spotify.com/track/5datskj1gKoJOm53ieynwL) | [Center of Attention](https://open.spotify.com/artist/4xp0qN8C2Og0QbD3GxxfCs), [LUNIQ.](https://open.spotify.com/artist/7A8w7cPUZgGsW7quCMezNx) | [Heart of the Wild](https://open.spotify.com/album/2cptWDoF4SJZL66hkSWDTp) | 3:04 | 2025-05-20 | 2026-03-21 |
@@ -136,6 +138,7 @@
 | [she's gone](https://open.spotify.com/track/4Nbq9ErhfCjObHTgzwlzSV) | [sasa.mp3](https://open.spotify.com/artist/6kkUSbZyCWq8fx0Kx46lDS) | [she's gone](https://open.spotify.com/album/2AqxyS4A4oNWXD6W0MXAMp) | 3:39 | 2026-09-30 |  |
 | [Singing Stream](https://open.spotify.com/track/2iHVKekOKEZBDA0WECORoI) | [Stapleton Grass](https://open.spotify.com/artist/50QpGqvE5PlmXrcJBSM9sM) | [Singing Stream](https://open.spotify.com/album/3dkfpktTr2cCBKnPl18YqW) | 2:37 | 2025-05-20 | 2026-04-11 |
 | [sleepwalk](https://open.spotify.com/track/4vmwaAExDiqJoSu3zsbJuq) | [Unnholy](https://open.spotify.com/artist/5um0tGaoeKhLVjLjPFG0UX), [énouement](https://open.spotify.com/artist/4Si65uDCzmOuXSLocLHiaU) | [sleepwalk](https://open.spotify.com/album/6AlqAnKx5LeMo7EqKXqGFF) | 1:31 | 2026-11-23 |  |
+| [slow burn](https://open.spotify.com/track/0bGAewlAZBRjtmqG44Km65) | [running empty](https://open.spotify.com/artist/7tQHzcaeYGTCy8T6qrnIa4), [Blu Velvet](https://open.spotify.com/artist/4GhQUESEKnWAUS4d9pcSS8) | [slow burn](https://open.spotify.com/album/0sMwnmY2EWB2V8ZrZxYzll) | 1:48 | 2026-12-04 |  |
 | [slowly fading](https://open.spotify.com/track/4t6PAEENzHopljpB8vkCgI) | [moongaze](https://open.spotify.com/artist/0vhfXHrftTAqEVCNbgXJ6d) | [slowly fading](https://open.spotify.com/album/4ijrMyrkvwIKAKAugnJwBj) | 1:50 | 2026-05-15 |  |
 | [Soft Descent](https://open.spotify.com/track/3YAHjXdtr3TEl7O5APB9Ax) | [John Ocean](https://open.spotify.com/artist/0UWgEdhywZEON8EtIBYGoL) | [Soft Descent](https://open.spotify.com/album/5vgiRkO88snE6vCW1dozdm) | 2:54 | 2025-05-20 |  |
 | [Solitary Soul](https://open.spotify.com/track/6mvo3R7f5MG5juH4gvzl64) | [Geonose](https://open.spotify.com/artist/4HMimTAIfAny7O6iToeY3J) | [Solitary Soul](https://open.spotify.com/album/3JezCQCaEwjkuaW5WFRh6y) | 3:20 | 2025-05-20 |  |
@@ -150,7 +153,7 @@
 | [take a moment to breathe\. \- Instrumental](https://open.spotify.com/track/3lQmOV3OBO7O9FR7oCC8v1) | [normal the kid](https://open.spotify.com/artist/3qPVBAEhS0Rc09oB4O065V) | [take a moment to breathe.](https://open.spotify.com/album/22V9tEtQVgB85xG24ozhS3) | 3:38 | 2025-07-15 |  |
 | [Ten](https://open.spotify.com/track/29d0kQyo21aWDZlqCeE4oQ) | [Ophra](https://open.spotify.com/artist/61PdyH832LtMa1POEJ0K1U) | [Ten](https://open.spotify.com/album/3AbAP422kCam0FgqqfnGwj) | 2:46 | 2026-03-20 |  |
 | [Terra](https://open.spotify.com/track/32QKp0l6BrFpkm3buDTCtM) | [Sol Reya](https://open.spotify.com/artist/1WOC51A3fmT0ONyhUtH1G8) | [Terra](https://open.spotify.com/album/0DK9torSg2321R5CNHtKWG) | 2:58 | 2025-07-15 |  |
-| [the winter we never had](https://open.spotify.com/track/4soYkR4euUKI3OIfSykei9) | [Luann Wandler](https://open.spotify.com/artist/6ZieumEJITrapITgSXOQC1) | [the winter we never had](https://open.spotify.com/album/1npEKG8B8hsAWRKKF9BEwh) | 2:18 | 2026-08-18 |  |
+| [the winter we never had](https://open.spotify.com/track/4soYkR4euUKI3OIfSykei9) | [Luann Wandler](https://open.spotify.com/artist/6ZieumEJITrapITgSXOQC1) | [the winter we never had](https://open.spotify.com/album/1npEKG8B8hsAWRKKF9BEwh) | 2:18 | 2026-08-18 | 2026-12-05 |
 | [thoughts](https://open.spotify.com/track/72mRvY4UR5IszoPLtFHnKD) | [Lorien Sky](https://open.spotify.com/artist/5CDWDRWvOD7LppgccIL5mC) | [thoughts](https://open.spotify.com/album/5rDJ8emRdp5673ZB1ZHpJ7) | 2:50 | 2025-09-09 |  |
 | [Thunder Heads](https://open.spotify.com/track/1WMZaVXPsIypTZY3wTOrel) | [places we go](https://open.spotify.com/artist/3N8G853hWNIHmfw6MunA3X) | [Thunder Heads](https://open.spotify.com/album/02JB1b4pgW22yVwIw5ZpeW) | 2:58 | 2025-05-20 |  |
 | [Time Away](https://open.spotify.com/track/1Jf8DaO1UvfU2fKhr5EJbm) | [Halune](https://open.spotify.com/artist/4KnjWOt271mXcYMTgxeITj) | [Time Away](https://open.spotify.com/album/1GTZNK2lF6AfV9FwSjhBhZ) | 2:52 | 2025-12-18 | 2026-03-21 |

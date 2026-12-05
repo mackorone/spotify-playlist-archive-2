@@ -4,7 +4,7 @@
 
 > Your ears on the ground in Music City\. Cover: KC Bruner
 
-4,649 songs - 10 day 10 hr 5 min
+4,650 songs - 10 day 10 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1368,6 +1368,7 @@
 | [Get Away With It](https://open.spotify.com/track/1nEsrpCsudRtG9zN8lrqzS) | [Teddy Robb](https://open.spotify.com/artist/64IzKvcuvD2Q06UGawFiuO) | [Get Away With It](https://open.spotify.com/album/2XNlSznDbqo7ynw0u8MZhO) | 2:53 | 2022-02-25 | 2022-05-28 |
 | [GET COUNTRY](https://open.spotify.com/track/4GqkginTOstJnvJL1Hxwhi) | [Niko Moon](https://open.spotify.com/artist/6Rw7DRa1dzChBvxGPCpOxU) | [GET COUNTRY](https://open.spotify.com/album/6vR7MW9RMKL9nV8po5sU9L) | 2:41 | 2026-06-12 | 2026-07-18 |
 | [Get Enough](https://open.spotify.com/track/49pf9JTHQJBJbftD0q8jqN) | [Noah Hicks](https://open.spotify.com/artist/32KwPw06eWXhBWBYFE2BvO) | [Get Enough](https://open.spotify.com/album/7yuOzPexjmDctMhYQcXXv4) | 3:22 | 2025-08-08 | 2025-09-14 |
+| [Get It Over With](https://open.spotify.com/track/3QW8RIikPsBNLxQM6Ju3ta) | [Presley Barker](https://open.spotify.com/artist/4lRmDdzpJFR7owIlJIKFXi) | [Get It Over With](https://open.spotify.com/album/2M5466ILlU1nMf7gRp7hOk) | 3:02 | 2026-12-04 |  |
 | [Get On Your Way](https://open.spotify.com/track/1FueAbZoYUsRrJmZWjOXac) | [Ashes & Arrows](https://open.spotify.com/artist/0BgQc0rTXtdBRO3oVGDkjf) | [Get On Your Way](https://open.spotify.com/album/3QbGohIhyOvtr99IPfZ6By) | 3:42 | 2026-03-06 | 2026-06-13 |
 | [Get Out Of This Town](https://open.spotify.com/track/6yym7jsr03QfG9HBtzKcRO) | [Troy Cartwright](https://open.spotify.com/artist/24I45QsPZf5Gr7aVlVmTfr) | [Get Out Of This Town](https://open.spotify.com/album/5obLGbk80QFlAvJ7rYEOaN) | 3:25 | 2024-05-10 | 2024-06-22 |
 | [Get The Hell Out Of This Town](https://open.spotify.com/track/3wk3qPlDWa8gYNEtqPeosg) | [Brett Kissel](https://open.spotify.com/artist/6VOaUBrKfzd49nIAzjVKmm), [Don Louis](https://open.spotify.com/artist/5LICWu7uFLkdJVcEiTnRBX) | [Get The Hell Out Of This Town](https://open.spotify.com/album/5niesz0tsaHb9YIaJs6Lv3) | 3:01 | 2025-01-31 | 2025-03-01 |

@@ -1,6 +1,6 @@
 {
   "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Jan Marczewski, Hugo Tarres",
-  "num_followers": 26846,
+  "num_followers": 26868,
   "original_name": "up next",
   "owner": {
     "name": "Spotify",
@@ -287,6 +287,22 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "DECOUPAGE",
+        "url": "https://open.spotify.com/album/0nvI9aOunkqNbrFQP2bTrS"
+      },
+      "artists": [
+        {
+          "name": "Piotr Odoszewski",
+          "url": "https://open.spotify.com/artist/46nannj2VJWVBAgoh7EvSk"
+        }
+      ],
+      "duration_ms": 211890,
+      "name": "Ile od Ciebie mog\u0119 dosta\u0107",
+      "url": "https://open.spotify.com/track/6SvahwkQA71sUYcYHN0PnP"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "Ksi\u0119ga \u017bywio\u0142\u00f3w",
         "url": "https://open.spotify.com/album/4S1xRdbttN4GYwgJSfEhD2"
       },
@@ -323,22 +339,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "DECOUPAGE",
-        "url": "https://open.spotify.com/album/0nvI9aOunkqNbrFQP2bTrS"
-      },
-      "artists": [
-        {
-          "name": "Piotr Odoszewski",
-          "url": "https://open.spotify.com/artist/46nannj2VJWVBAgoh7EvSk"
-        }
-      ],
-      "duration_ms": 211890,
-      "name": "Ile od Ciebie mog\u0119 dosta\u0107",
-      "url": "https://open.spotify.com/track/6SvahwkQA71sUYcYHN0PnP"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "Penelope",
         "url": "https://open.spotify.com/album/10X4hOBNy3A7Be9greQvQG"
       },
@@ -371,22 +371,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "Homme Fatale",
-        "url": "https://open.spotify.com/album/0mrFcfa9ulq0KWpfQYv9i3"
-      },
-      "artists": [
-        {
-          "name": "AG",
-          "url": "https://open.spotify.com/artist/1UdoAayhUvqEp90sGJSb5I"
-        }
-      ],
-      "duration_ms": 210867,
-      "name": "BY\u0141BYM W STANIE ZABI\u0106",
-      "url": "https://open.spotify.com/track/6QlugLgOfTY2hX8nmXAGZo"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "Jak z gwiazd",
         "url": "https://open.spotify.com/album/1w9O9JUJ2yUfJEV631wVB9"
       },
@@ -399,6 +383,22 @@
       "duration_ms": 186923,
       "name": "Jak z gwiazd",
       "url": "https://open.spotify.com/track/36t70DEVEIoJbtghud7dMI"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "Homme Fatale",
+        "url": "https://open.spotify.com/album/0mrFcfa9ulq0KWpfQYv9i3"
+      },
+      "artists": [
+        {
+          "name": "AG",
+          "url": "https://open.spotify.com/artist/1UdoAayhUvqEp90sGJSb5I"
+        }
+      ],
+      "duration_ms": 210867,
+      "name": "BY\u0141BYM W STANIE ZABI\u0106",
+      "url": "https://open.spotify.com/track/6QlugLgOfTY2hX8nmXAGZo"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -603,6 +603,26 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "K\u0141Y",
+        "url": "https://open.spotify.com/album/0gBfQxg1G3fgAs72KGlD0w"
+      },
+      "artists": [
+        {
+          "name": "Szaran",
+          "url": "https://open.spotify.com/artist/46O01Gw9HMk3vQtS9VvyGG"
+        },
+        {
+          "name": "emi",
+          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
+        }
+      ],
+      "duration_ms": 210333,
+      "name": "JA TE\u017b T\u0118SKNI\u0118",
+      "url": "https://open.spotify.com/track/05VydZjroCOfEm3KYUDn3z"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "MAM TO",
         "url": "https://open.spotify.com/album/4bJQIeloOH45HRwjWvn7xn"
       },
@@ -655,22 +675,18 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "K\u0141Y",
-        "url": "https://open.spotify.com/album/0gBfQxg1G3fgAs72KGlD0w"
+        "name": "WRACAM",
+        "url": "https://open.spotify.com/album/6TFgaFmp2zH7Fi63BwTJca"
       },
       "artists": [
         {
-          "name": "Szaran",
-          "url": "https://open.spotify.com/artist/46O01Gw9HMk3vQtS9VvyGG"
-        },
-        {
-          "name": "emi",
-          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
+          "name": "Jeremi Sikorski",
+          "url": "https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw"
         }
       ],
-      "duration_ms": 210333,
-      "name": "JA TE\u017b T\u0118SKNI\u0118",
-      "url": "https://open.spotify.com/track/05VydZjroCOfEm3KYUDn3z"
+      "duration_ms": 222959,
+      "name": "Ona",
+      "url": "https://open.spotify.com/track/6RwyGj5J4WH4MQtZXOevbL"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -691,22 +707,6 @@
       "duration_ms": 133333,
       "name": "Away",
       "url": "https://open.spotify.com/track/2v3Xu59V4lqBZvYvL5a8fb"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "WRACAM",
-        "url": "https://open.spotify.com/album/6TFgaFmp2zH7Fi63BwTJca"
-      },
-      "artists": [
-        {
-          "name": "Jeremi Sikorski",
-          "url": "https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw"
-        }
-      ],
-      "duration_ms": 222959,
-      "name": "Ona",
-      "url": "https://open.spotify.com/track/6RwyGj5J4WH4MQtZXOevbL"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -779,22 +779,18 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "sad, alone?",
-        "url": "https://open.spotify.com/album/2xWTvIrhyf2SZg3hAIyh0q"
+        "name": "Mo\u017cemy to przespa\u0107",
+        "url": "https://open.spotify.com/album/1PgDkYUVvg8nMZMhPxRMo2"
       },
       "artists": [
         {
-          "name": "bartek turski",
-          "url": "https://open.spotify.com/artist/5HArWtrcYhpxplTtZ848wR"
-        },
-        {
-          "name": "kurtis baker",
-          "url": "https://open.spotify.com/artist/3r9YAOUaPgQV22zcFmHMXv"
+          "name": "Martyna Baranowska",
+          "url": "https://open.spotify.com/artist/5qMLMV4Czbb9puv6O8Rd9b"
         }
       ],
-      "duration_ms": 161904,
-      "name": "sad, alone?",
-      "url": "https://open.spotify.com/track/6FTZamgX8SUlpTL9xKgMtZ"
+      "duration_ms": 152210,
+      "name": "Mo\u017cemy to przespa\u0107",
+      "url": "https://open.spotify.com/track/4K2cge69YD9mkpqqqn0Z5W"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -815,6 +811,26 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "sad, alone?",
+        "url": "https://open.spotify.com/album/2xWTvIrhyf2SZg3hAIyh0q"
+      },
+      "artists": [
+        {
+          "name": "bartek turski",
+          "url": "https://open.spotify.com/artist/5HArWtrcYhpxplTtZ848wR"
+        },
+        {
+          "name": "kurtis baker",
+          "url": "https://open.spotify.com/artist/3r9YAOUaPgQV22zcFmHMXv"
+        }
+      ],
+      "duration_ms": 161904,
+      "name": "sad, alone?",
+      "url": "https://open.spotify.com/track/6FTZamgX8SUlpTL9xKgMtZ"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "To nie koniec",
         "url": "https://open.spotify.com/album/6IZLvM2ka8uyD2IeZTmytD"
       },
@@ -827,22 +843,6 @@
       "duration_ms": 181547,
       "name": "To nie koniec",
       "url": "https://open.spotify.com/track/6ZDloO00D9Ir8p8nU90y8Y"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "Mo\u017cemy to przespa\u0107",
-        "url": "https://open.spotify.com/album/1PgDkYUVvg8nMZMhPxRMo2"
-      },
-      "artists": [
-        {
-          "name": "Martyna Baranowska",
-          "url": "https://open.spotify.com/artist/5qMLMV4Czbb9puv6O8Rd9b"
-        }
-      ],
-      "duration_ms": 152210,
-      "name": "Mo\u017cemy to przespa\u0107",
-      "url": "https://open.spotify.com/track/4K2cge69YD9mkpqqqn0Z5W"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -879,6 +879,30 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "cisza",
+        "url": "https://open.spotify.com/album/7Ftb9pgEDjmwd4fJ1XDlyj"
+      },
+      "artists": [
+        {
+          "name": "emi",
+          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
+        },
+        {
+          "name": "obi",
+          "url": "https://open.spotify.com/artist/6Gh0YoujtVlBjRqHG2i7Pk"
+        },
+        {
+          "name": "Urmi",
+          "url": "https://open.spotify.com/artist/1I0a9OFpfIRCFZwe7yz1TX"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "cisza",
+      "url": "https://open.spotify.com/track/4C0HV53u6x8EeDBvSN1JKt"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "Kr\u0119ci si\u0119 ziemia",
         "url": "https://open.spotify.com/album/6GCVq8w7OneerzKxZnx69b"
       },
@@ -895,22 +919,22 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "B\u0142ysk",
-        "url": "https://open.spotify.com/album/2mX1zqOMzPsCvaY0n6UoXo"
+        "name": "brzydkie rzeczy ona robi tak \u0142adnie",
+        "url": "https://open.spotify.com/album/71ESUuoaJavYY3I3xyy91A"
       },
       "artists": [
         {
-          "name": "Kasia Krzy\u017caniak",
-          "url": "https://open.spotify.com/artist/2kLHwEGS9prOyM4qvqjolg"
+          "name": "wi\u015bniosz",
+          "url": "https://open.spotify.com/artist/4UcIjZwZDS7epHIoNUtwzu"
         },
         {
-          "name": "Moo Latte",
-          "url": "https://open.spotify.com/artist/3gNjxcKLkMfZYKlLxn0O9F"
+          "name": "Felivers",
+          "url": "https://open.spotify.com/artist/0jEJGHxA3gkLdjviT1H0wk"
         }
       ],
-      "duration_ms": 191718,
-      "name": "B\u0142ysk",
-      "url": "https://open.spotify.com/track/4PJCgoSFXXdEMgXVhoHcma"
+      "duration_ms": 183972,
+      "name": "brzydkie rzeczy ona robi tak \u0142adnie",
+      "url": "https://open.spotify.com/track/7Evok5pbVd2Faym16Upb0V"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -939,22 +963,38 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "W OGIE\u0143",
-        "url": "https://open.spotify.com/album/5pJpOqNz1wzHbMeq7DggJd"
+        "name": "A co je\u015bli",
+        "url": "https://open.spotify.com/album/4YvuRqa9HwEMJOpZaqV3lD"
       },
       "artists": [
         {
-          "name": "J\u0119drek Wo\u0142odko",
-          "url": "https://open.spotify.com/artist/7rt0rSs6YpqXyysiIeKVYC"
-        },
-        {
-          "name": "FANT\u00d8M",
-          "url": "https://open.spotify.com/artist/3txITmpi5Y5yUnangRGPn5"
+          "name": "Natalia Zast\u0119pa",
+          "url": "https://open.spotify.com/artist/7bXYYWnAtHMVj0lSOHryno"
         }
       ],
-      "duration_ms": 143157,
-      "name": "W OGIE\u0143",
-      "url": "https://open.spotify.com/track/7h5JNX0yR8wriqEGmmxJ3Z"
+      "duration_ms": 218096,
+      "name": "A co je\u015bli",
+      "url": "https://open.spotify.com/track/0bgUWNUzCMj9PTo2OgQjjm"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "Jestem Dla Ciebie",
+        "url": "https://open.spotify.com/album/73N7avhK4kNLUbSUH1uKQp"
+      },
+      "artists": [
+        {
+          "name": "Anastazja",
+          "url": "https://open.spotify.com/artist/7FUSTVgPrNPjB3I3QYPby3"
+        },
+        {
+          "name": "Dizzma",
+          "url": "https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1"
+        }
+      ],
+      "duration_ms": 150000,
+      "name": "Jestem Dla Ciebie",
+      "url": "https://open.spotify.com/track/2EPTAU9o1H0YCWSzTGXUPw"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -983,66 +1023,42 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "brzydkie rzeczy ona robi tak \u0142adnie",
-        "url": "https://open.spotify.com/album/71ESUuoaJavYY3I3xyy91A"
+        "name": "B\u0142ysk",
+        "url": "https://open.spotify.com/album/2mX1zqOMzPsCvaY0n6UoXo"
       },
       "artists": [
         {
-          "name": "wi\u015bniosz",
-          "url": "https://open.spotify.com/artist/4UcIjZwZDS7epHIoNUtwzu"
+          "name": "Kasia Krzy\u017caniak",
+          "url": "https://open.spotify.com/artist/2kLHwEGS9prOyM4qvqjolg"
         },
         {
-          "name": "Felivers",
-          "url": "https://open.spotify.com/artist/0jEJGHxA3gkLdjviT1H0wk"
+          "name": "Moo Latte",
+          "url": "https://open.spotify.com/artist/3gNjxcKLkMfZYKlLxn0O9F"
         }
       ],
-      "duration_ms": 183972,
-      "name": "brzydkie rzeczy ona robi tak \u0142adnie",
-      "url": "https://open.spotify.com/track/7Evok5pbVd2Faym16Upb0V"
+      "duration_ms": 191718,
+      "name": "B\u0142ysk",
+      "url": "https://open.spotify.com/track/4PJCgoSFXXdEMgXVhoHcma"
     },
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "Jestem Dla Ciebie",
-        "url": "https://open.spotify.com/album/73N7avhK4kNLUbSUH1uKQp"
+        "name": "W OGIE\u0143",
+        "url": "https://open.spotify.com/album/5pJpOqNz1wzHbMeq7DggJd"
       },
       "artists": [
         {
-          "name": "Anastazja",
-          "url": "https://open.spotify.com/artist/7FUSTVgPrNPjB3I3QYPby3"
+          "name": "J\u0119drek Wo\u0142odko",
+          "url": "https://open.spotify.com/artist/7rt0rSs6YpqXyysiIeKVYC"
         },
         {
-          "name": "Dizzma",
-          "url": "https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1"
+          "name": "FANT\u00d8M",
+          "url": "https://open.spotify.com/artist/3txITmpi5Y5yUnangRGPn5"
         }
       ],
-      "duration_ms": 150000,
-      "name": "Jestem Dla Ciebie",
-      "url": "https://open.spotify.com/track/2EPTAU9o1H0YCWSzTGXUPw"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "cisza",
-        "url": "https://open.spotify.com/album/7Ftb9pgEDjmwd4fJ1XDlyj"
-      },
-      "artists": [
-        {
-          "name": "emi",
-          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
-        },
-        {
-          "name": "obi",
-          "url": "https://open.spotify.com/artist/6Gh0YoujtVlBjRqHG2i7Pk"
-        },
-        {
-          "name": "Urmi",
-          "url": "https://open.spotify.com/artist/1I0a9OFpfIRCFZwe7yz1TX"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "cisza",
-      "url": "https://open.spotify.com/track/4C0HV53u6x8EeDBvSN1JKt"
+      "duration_ms": 143157,
+      "name": "W OGIE\u0143",
+      "url": "https://open.spotify.com/track/7h5JNX0yR8wriqEGmmxJ3Z"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1115,22 +1131,6 @@
       "duration_ms": 159529,
       "name": "mo\u017cemorze",
       "url": "https://open.spotify.com/track/0IE7cjqYVMWRliklJuU0nn"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "A co je\u015bli",
-        "url": "https://open.spotify.com/album/4YvuRqa9HwEMJOpZaqV3lD"
-      },
-      "artists": [
-        {
-          "name": "Natalia Zast\u0119pa",
-          "url": "https://open.spotify.com/artist/7bXYYWnAtHMVj0lSOHryno"
-        }
-      ],
-      "duration_ms": 218096,
-      "name": "A co je\u015bli",
-      "url": "https://open.spotify.com/track/0bgUWNUzCMj9PTo2OgQjjm"
     },
     {
       "added_at": "2026-12-03 23:01:51",

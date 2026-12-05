@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 
 > 
 
-[CerVon Campbell](https://open.spotify.com/user/1275620579) - 522 likes - 323 songs - 17 hr 2 min
+[CerVon Campbell](https://open.spotify.com/user/1275620579) - 522 likes - 324 songs - 17 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -331,5 +331,6 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 | 321 | [Dancing Shadows](https://open.spotify.com/track/4PBjW6rOC7YpMLNg0ghfXS) | [Kaspar Bakken](https://open.spotify.com/artist/73aB9IUwHBom7J4GdONOky), [Bjun](https://open.spotify.com/artist/0iR66PzQEU9JFsnGycCwze) | [Dancing Shadows](https://open.spotify.com/album/7mA6S1Pjn34Dm4YlyCGV3Q) | 2:55 |
 | 322 | [Good Feeling](https://open.spotify.com/track/6N2xNs1V1jU2j1K2stuDiW) | [Nicole Gi](https://open.spotify.com/artist/0tgBoKNlruzIxaE0CwNhhr), [Thundason](https://open.spotify.com/artist/2rI1l3PrvcjkXU4JbwTTp8), [1depth](https://open.spotify.com/artist/6WCG6NUWO7AegpQN8asWwq) | [Good Feeling](https://open.spotify.com/album/2bWNDUFJZwdBLOsVT1LXnJ) | 2:11 |
 | 323 | [Ghosts](https://open.spotify.com/track/3GS6UX0jdS8CvfI8lJ1Puq) | [This Broken Beat](https://open.spotify.com/artist/7z9BL0k0dDNBP86OLwXVUr) | [Ghosts](https://open.spotify.com/album/7DPBuhmGxIiKsMzuwAIxiS) | 4:32 |
+| 324 | [Noho](https://open.spotify.com/track/3OrVXipHOvpL9fAFLTzkLS) | [Viivë](https://open.spotify.com/artist/6lx4UCUtmw94Q94Orf6N7P) | [F.O.O.L.S \(Falling out of Love Songs\)](https://open.spotify.com/album/3TkJfi4EicscYu8CvkTfSE) | 3:33 |
 
-Snapshot ID: `AAAWStEP3lieDVJNlhdjoBlrXUQxFADQ`
+Snapshot ID: `AAAWS1+Nhk2mV18kSy+innRLcRICKHcs`

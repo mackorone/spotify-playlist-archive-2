@@ -1,6 +1,6 @@
 {
   "description": "Tu lista favorita de Bachata \u2764\ufe0f Cover: Romeo Santos & Prince Royce",
-  "num_followers": 1783442,
+  "num_followers": 1783203,
   "original_name": "Bachata Lovers",
   "owner": {
     "name": "Spotify",
@@ -379,6 +379,22 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
+        "name": "Natti Natasha en Amargue",
+        "url": "https://open.spotify.com/album/2JMAAMlcZEg2wOl7b0fRA9"
+      },
+      "artists": [
+        {
+          "name": "NATTI NATASHA",
+          "url": "https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7"
+        }
+      ],
+      "duration_ms": 203563,
+      "name": "Desde Hoy",
+      "url": "https://open.spotify.com/track/4ob6ms155NnDHo3NcNqeue"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
         "name": "No Vas a Encontrar",
         "url": "https://open.spotify.com/album/7LEOqYU7W9dFTLwq7xoBd0"
       },
@@ -395,22 +411,6 @@
       "duration_ms": 192253,
       "name": "No Vas a Encontrar",
       "url": "https://open.spotify.com/track/1GGpgUDxD5bjEq0OSEDTvc"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
-        "name": "Natti Natasha en Amargue",
-        "url": "https://open.spotify.com/album/2JMAAMlcZEg2wOl7b0fRA9"
-      },
-      "artists": [
-        {
-          "name": "NATTI NATASHA",
-          "url": "https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7"
-        }
-      ],
-      "duration_ms": 203563,
-      "name": "Desde Hoy",
-      "url": "https://open.spotify.com/track/4ob6ms155NnDHo3NcNqeue"
     },
     {
       "added_at": "2026-11-20 05:01:19",
@@ -627,22 +627,6 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
-        "name": "Escasez de Besos",
-        "url": "https://open.spotify.com/album/7hu8S7ZNiakxzrN3K1sljS"
-      },
-      "artists": [
-        {
-          "name": "NATTI NATASHA",
-          "url": "https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7"
-        }
-      ],
-      "duration_ms": 200827,
-      "name": "Escasez de Besos",
-      "url": "https://open.spotify.com/track/2kEC8t2FoGrN5H9FxnNBJn"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
         "name": "Qu\u00edmica",
         "url": "https://open.spotify.com/album/4pt3YzSijT0QJBowxRd7Jm"
       },
@@ -655,6 +639,22 @@
       "duration_ms": 188677,
       "name": "Qu\u00edmica",
       "url": "https://open.spotify.com/track/3Gq7jBOYcn2SsbTdfEFWtU"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
+        "name": "Escasez de Besos",
+        "url": "https://open.spotify.com/album/7hu8S7ZNiakxzrN3K1sljS"
+      },
+      "artists": [
+        {
+          "name": "NATTI NATASHA",
+          "url": "https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7"
+        }
+      ],
+      "duration_ms": 200827,
+      "name": "Escasez de Besos",
+      "url": "https://open.spotify.com/track/2kEC8t2FoGrN5H9FxnNBJn"
     },
     {
       "added_at": "2026-11-20 05:01:19",
@@ -715,22 +715,6 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
-        "name": "Tu Loca",
-        "url": "https://open.spotify.com/album/2azunHTrQxU6hJ4qPFDQoP"
-      },
-      "artists": [
-        {
-          "name": "NATTI NATASHA",
-          "url": "https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7"
-        }
-      ],
-      "duration_ms": 190928,
-      "name": "Tu Loca",
-      "url": "https://open.spotify.com/track/3rNjg96AJMRTsRZ6GKRICw"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
         "name": "Desconocidos",
         "url": "https://open.spotify.com/album/624xcZVXB6YCcaHHmdAGL9"
       },
@@ -747,6 +731,22 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
+        "name": "Tu Loca",
+        "url": "https://open.spotify.com/album/2azunHTrQxU6hJ4qPFDQoP"
+      },
+      "artists": [
+        {
+          "name": "NATTI NATASHA",
+          "url": "https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7"
+        }
+      ],
+      "duration_ms": 190928,
+      "name": "Tu Loca",
+      "url": "https://open.spotify.com/track/3rNjg96AJMRTsRZ6GKRICw"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
         "name": "Midnight Confessions",
         "url": "https://open.spotify.com/album/6BEAJJ5WC70dfDIoqBHurP"
       },
@@ -759,22 +759,6 @@
       "duration_ms": 234431,
       "name": "El Amante",
       "url": "https://open.spotify.com/track/75o9TCfKzMTpNJ5QrHvrdj"
-    },
-    {
-      "added_at": "2026-11-20 05:01:19",
-      "album": {
-        "name": "1ra. Cita",
-        "url": "https://open.spotify.com/album/0YlPvYXJhtn2a74qgG5zQ3"
-      },
-      "artists": [
-        {
-          "name": "Henry Santos",
-          "url": "https://open.spotify.com/artist/1cUfMJtWJXfhTQvYGJQtaF"
-        }
-      ],
-      "duration_ms": 234000,
-      "name": "1ra. Cita",
-      "url": "https://open.spotify.com/track/6BOUinUGu3mTwcRgrh22Ia"
     },
     {
       "added_at": "2026-11-20 05:01:19",
@@ -803,22 +787,18 @@
     {
       "added_at": "2026-11-20 05:01:19",
       "album": {
-        "name": "Natti Natasha en Amargue",
-        "url": "https://open.spotify.com/album/2JMAAMlcZEg2wOl7b0fRA9"
+        "name": "1ra. Cita",
+        "url": "https://open.spotify.com/album/0YlPvYXJhtn2a74qgG5zQ3"
       },
       "artists": [
         {
-          "name": "NATTI NATASHA",
-          "url": "https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7"
-        },
-        {
-          "name": "Ozuna",
-          "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+          "name": "Henry Santos",
+          "url": "https://open.spotify.com/artist/1cUfMJtWJXfhTQvYGJQtaF"
         }
       ],
-      "duration_ms": 199227,
-      "name": "Ya No Comparto",
-      "url": "https://open.spotify.com/track/0099ZFXDXNi4DuRhoOiEaV"
+      "duration_ms": 234000,
+      "name": "1ra. Cita",
+      "url": "https://open.spotify.com/track/6BOUinUGu3mTwcRgrh22Ia"
     },
     {
       "added_at": "2026-11-20 05:01:19",
@@ -835,6 +815,26 @@
       "duration_ms": 221338,
       "name": "Ruta 66",
       "url": "https://open.spotify.com/track/3uMZGqWOjFQTPhgls6ZVSj"
+    },
+    {
+      "added_at": "2026-11-20 05:01:19",
+      "album": {
+        "name": "Natti Natasha en Amargue",
+        "url": "https://open.spotify.com/album/2JMAAMlcZEg2wOl7b0fRA9"
+      },
+      "artists": [
+        {
+          "name": "NATTI NATASHA",
+          "url": "https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7"
+        },
+        {
+          "name": "Ozuna",
+          "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+        }
+      ],
+      "duration_ms": 199227,
+      "name": "Ya No Comparto",
+      "url": "https://open.spotify.com/track/0099ZFXDXNi4DuRhoOiEaV"
     },
     {
       "added_at": "2026-11-20 05:01:19",

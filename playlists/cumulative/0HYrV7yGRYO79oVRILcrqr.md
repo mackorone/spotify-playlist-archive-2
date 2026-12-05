@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-953 songs - 2 day 11 hr 13 min
+955 songs - 2 day 11 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -368,6 +368,7 @@
 | [Hours after midnight](https://open.spotify.com/track/2KXMKguLfPaOBmMHHGQArX) | [Suraj Synthesist](https://open.spotify.com/artist/6kEAlt8l3zvFrxfHhRJfaK) | [Consume this album...\(Before the ban\)](https://open.spotify.com/album/6CabXiXT7t5cqCekHJabzY) | 5:44 | 2026-02-24 | 2026-03-18 |
 | [House Of Mirrors](https://open.spotify.com/track/68HVJiPKmFJerXLPLFkzfr) | [Seamless Hope](https://open.spotify.com/artist/1eUNJIV8T4pGj1mbvxVTZn) | [Illuminating Darkness](https://open.spotify.com/album/3cELUplGLGQgHiflkgR5qz) | 4:04 | 2026-10-20 | 2026-12-02 |
 | [How I Roll](https://open.spotify.com/track/32paNGShaeE7O5USN1pC4M) | [Static Revolver](https://open.spotify.com/artist/6eTSkEyLMFwPXksXdUmwVi) | [How I Roll](https://open.spotify.com/album/03LIKVBmtQtxm2u0wxO35n) | 3:41 | 2026-09-19 | 2026-12-02 |
+| [Hurricane](https://open.spotify.com/track/6VNJ3lVUQe1fxE0Xj0KHGq) | [Groove Vultures](https://open.spotify.com/artist/4mxU5Dnd342CsqAS6viJuj) | [Hurricane](https://open.spotify.com/album/1PJK4bgT3KLWU3Knc1EiCz) | 5:13 | 2026-12-04 |  |
 | [I Been Gone](https://open.spotify.com/track/4FJ4AHtBaQngZ45BqdYI56) | [TJ Rosenthal](https://open.spotify.com/artist/4S9D53DYaVrV7hwiubaS9s) | [I Been Gone](https://open.spotify.com/album/0LJuoEfEWvakYgZ6OAOWwi) | 3:11 | 2026-01-19 | 2026-03-18 |
 | [I byens katakomber](https://open.spotify.com/track/5OiFsAf4d72GxHwDiu4Z01) | [Bjørn\-Ivar Davidsen](https://open.spotify.com/artist/0hAIC7oOoD5Z3OTP8x7OS9) | [Noen er der ute](https://open.spotify.com/album/3JmUt3Cg7D6zyYgWSdLSK5) | 4:58 | 2026-01-02 | 2026-03-18 |
 | [I Can't Find a Way](https://open.spotify.com/track/47XI0FoVyWu5SQsTaKBjSF) | [Raised by Clowns](https://open.spotify.com/artist/4VT6GVYiJ0EiXL3QY8vReC) | [I Can't Find a Way](https://open.spotify.com/album/0TUynZPzeAZq2s2nnpDQ7y) | 3:38 | 2025-10-14 | 2025-11-28 |
@@ -885,6 +886,7 @@
 | [Vanilla](https://open.spotify.com/track/5Pu4UAEiJgQHcWyp7yB1uC) | [The K.I.J Experience](https://open.spotify.com/artist/67HdfJ5atBe2crSt6ohfWB) | [12 from 24](https://open.spotify.com/album/5aydgqRqJlLmmSchdQC66g) | 3:41 | 2026-06-09 | 2026-12-02 |
 | [Velvet Sky](https://open.spotify.com/track/0xIgta9Q5wBNZAr4adiyo6) | [Becker](https://open.spotify.com/artist/1JBAK5V2WNlY6lFqztPcbh) | [Velvet Sky](https://open.spotify.com/album/68IJnapBanCWmdMcGIVESn) | 3:33 | 2026-10-18 | 2026-12-02 |
 | [Verso de ilusión](https://open.spotify.com/track/3pdYFEuje4eYU5HGaDqjqQ) | [The Leggins](https://open.spotify.com/artist/4jXFZ6JRHGubqmLubkA2G6) | [La Oportunidad](https://open.spotify.com/album/6yWMiqRtAzV8qsgw9xR0nk) | 4:08 | 2026-04-02 | 2026-04-21 |
+| [Vidas Pasadas](https://open.spotify.com/track/6Rvpe5Db2ZzZeIHOH5TciE) | [Deserts](https://open.spotify.com/artist/40ABL58vej8tTW6juCoWds) | [Vidas Pasadas](https://open.spotify.com/album/1zMRPVPf1vMEV6PRShCXNR) | 4:05 | 2026-12-04 |  |
 | [Videostore](https://open.spotify.com/track/25Hd0SKfEpitNtfkL9mPZY) | [Broken By Rock](https://open.spotify.com/artist/2Pv54hEhvj12wVQXNASatg) | [Videostore](https://open.spotify.com/album/6AidSqOYPo5C6N1uu6GkHG) | 2:54 | 2025-10-18 | 2025-11-28 |
 | [Voices \- New Mix 26](https://open.spotify.com/track/6aRqIzJ8JtvKZF5lzIMeKM) | [The Insomnia Night](https://open.spotify.com/artist/1kf6je9RrHLLxg5ocFLVbD) | [Voices \(New Mix 26\)](https://open.spotify.com/album/52IN9ISauopRrOJv5SRUCl) | 3:20 | 2026-09-07 | 2026-09-20 |
 | [Waiting For You](https://open.spotify.com/track/7IETeuFra2eUmJXdiCDpeC) | [Liam Foody](https://open.spotify.com/artist/3hqUl78HVYwgXrdF6RIN29) | [Waiting For You](https://open.spotify.com/album/1yg1bdZni0pnaSbiKFhMNJ) | 3:25 | 2025-10-28 | 2025-12-17 |

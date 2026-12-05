@@ -130,15 +130,11 @@
         {
           "name": "DEAN",
           "url": "https://open.spotify.com/artist/3eCd0TZrBPm2n9cDG6yWfF"
-        },
-        {
-          "name": "ZICO",
-          "url": "https://open.spotify.com/artist/4XpUIb8uuNlIWVKmgKZXC0"
         }
       ],
-      "duration_ms": 211972,
-      "name": "\ud480\uc5b4",
-      "url": "https://open.spotify.com/track/2p980qlVXYLh3HdHusbhfa"
+      "duration_ms": 207129,
+      "name": "21",
+      "url": "https://open.spotify.com/track/2jiI8bNSDu7UxTtDCOqh3L"
     },
     {
       "added_at": "2026-09-03 07:18:48",
@@ -218,11 +214,15 @@
         {
           "name": "DEAN",
           "url": "https://open.spotify.com/artist/3eCd0TZrBPm2n9cDG6yWfF"
+        },
+        {
+          "name": "ZICO",
+          "url": "https://open.spotify.com/artist/4XpUIb8uuNlIWVKmgKZXC0"
         }
       ],
-      "duration_ms": 207129,
-      "name": "21",
-      "url": "https://open.spotify.com/track/2jiI8bNSDu7UxTtDCOqh3L"
+      "duration_ms": 211972,
+      "name": "\ud480\uc5b4",
+      "url": "https://open.spotify.com/track/2p980qlVXYLh3HdHusbhfa"
     },
     {
       "added_at": "2026-09-03 07:18:48",
@@ -883,26 +883,6 @@
     {
       "added_at": "2026-09-03 07:18:48",
       "album": {
-        "name": "B side",
-        "url": "https://open.spotify.com/album/7sEUUITszL8AQptgMEUrkz"
-      },
-      "artists": [
-        {
-          "name": "youra",
-          "url": "https://open.spotify.com/artist/5q9adPv91NFr8q2ZcKmX0V"
-        },
-        {
-          "name": "Car, the garden",
-          "url": "https://open.spotify.com/artist/7c1HgFDe8ogy5NOZ1ANCJQ"
-        }
-      ],
-      "duration_ms": 197750,
-      "name": "Flicker (Feat. Car, the garden)",
-      "url": "https://open.spotify.com/track/1llrs3s4loOC4eMaV1yc1x"
-    },
-    {
-      "added_at": "2026-09-03 07:18:48",
-      "album": {
         "name": "ROOM SERVICE",
         "url": "https://open.spotify.com/album/1GbGtBHI4yiKprKQq81El0"
       },
@@ -923,6 +903,26 @@
       "duration_ms": 185729,
       "name": "Pick up your phone (Feat. MOON)",
       "url": "https://open.spotify.com/track/5FMPLl79EfOnRZ4xn2Mck0"
+    },
+    {
+      "added_at": "2026-09-03 07:18:48",
+      "album": {
+        "name": "B side",
+        "url": "https://open.spotify.com/album/7sEUUITszL8AQptgMEUrkz"
+      },
+      "artists": [
+        {
+          "name": "youra",
+          "url": "https://open.spotify.com/artist/5q9adPv91NFr8q2ZcKmX0V"
+        },
+        {
+          "name": "Car, the garden",
+          "url": "https://open.spotify.com/artist/7c1HgFDe8ogy5NOZ1ANCJQ"
+        }
+      ],
+      "duration_ms": 197750,
+      "name": "Flicker (Feat. Car, the garden)",
+      "url": "https://open.spotify.com/track/1llrs3s4loOC4eMaV1yc1x"
     },
     {
       "added_at": "2026-09-03 07:18:48",
@@ -1071,18 +1071,22 @@
     {
       "added_at": "2026-09-03 07:18:48",
       "album": {
-        "name": "i said it",
-        "url": "https://open.spotify.com/album/4Bwf79TKUV0FYcc9e9A3GN"
+        "name": "SignHere episode 6",
+        "url": "https://open.spotify.com/album/785X4KofIFSHpjD4aD6ewB"
       },
       "artists": [
         {
-          "name": "Jiselle",
-          "url": "https://open.spotify.com/artist/6tjbcCaexKI8esvvEZPVnt"
+          "name": "MELOH",
+          "url": "https://open.spotify.com/artist/5Qb6QmI6WUeGFaJeGB5fdg"
+        },
+        {
+          "name": "GRAY",
+          "url": "https://open.spotify.com/artist/3kPEBSt7qgVoRZSbIXMr7W"
         }
       ],
-      "duration_ms": 147000,
-      "name": "i said it",
-      "url": "https://open.spotify.com/track/26a0JIitgz3Ut1CNnf2HgW"
+      "duration_ms": 237106,
+      "name": "Droppa (Feat. GRAY)",
+      "url": "https://open.spotify.com/track/25knVBbk3p6iW3sQan9TaK"
     }
   ],
   "unique_name": "\uc139\uc2dc & \ub85c\ub9e8\ud2f1 (K-Sexy & Romantic Songs)",

@@ -1,6 +1,6 @@
 {
   "description": "puras canciones desenchufadas. Cover: Man\u00e1",
-  "num_followers": 1051404,
+  "num_followers": 1051337,
   "original_name": "Videos Unplugged",
   "owner": {
     "name": "Spotify",
@@ -567,18 +567,22 @@
     {
       "added_at": "2026-02-12 19:18:10",
       "album": {
-        "name": "Tr3s Presents Juanes MTV Unplugged",
-        "url": "https://open.spotify.com/album/6Zy2wrvOOW0sxTWy7nF9BH"
+        "name": "MTV Unplugged: El Desconecte",
+        "url": "https://open.spotify.com/album/5ceBnTwI1hUewZEwYnTc7z"
       },
       "artists": [
         {
-          "name": "Juanes",
-          "url": "https://open.spotify.com/artist/0UWZUmn7sybxMCqrw9tGa7"
+          "name": "Molotov",
+          "url": "https://open.spotify.com/artist/27Owkm4TGlMqb0BqaEt3PW"
+        },
+        {
+          "name": "Ana Tijoux",
+          "url": "https://open.spotify.com/artist/40JMTpVRUw90SrN4pFA6Mz"
         }
       ],
-      "duration_ms": 234360,
-      "name": "Para Tu Amor - MTV Unplugged",
-      "url": "https://open.spotify.com/track/4K54wlF7EyEK6zotNEHI2i"
+      "duration_ms": 313400,
+      "name": "Hit Me - MTV Unplugged",
+      "url": "https://open.spotify.com/track/3vKCtmzGnf87XsILKozKVX"
     },
     {
       "added_at": "2026-02-12 19:18:10",
@@ -599,22 +603,18 @@
     {
       "added_at": "2026-02-12 19:18:10",
       "album": {
-        "name": "MTV Unplugged: El Desconecte",
-        "url": "https://open.spotify.com/album/5ceBnTwI1hUewZEwYnTc7z"
+        "name": "Tr3s Presents Juanes MTV Unplugged",
+        "url": "https://open.spotify.com/album/6Zy2wrvOOW0sxTWy7nF9BH"
       },
       "artists": [
         {
-          "name": "Molotov",
-          "url": "https://open.spotify.com/artist/27Owkm4TGlMqb0BqaEt3PW"
-        },
-        {
-          "name": "Ana Tijoux",
-          "url": "https://open.spotify.com/artist/40JMTpVRUw90SrN4pFA6Mz"
+          "name": "Juanes",
+          "url": "https://open.spotify.com/artist/0UWZUmn7sybxMCqrw9tGa7"
         }
       ],
-      "duration_ms": 313400,
-      "name": "Hit Me - MTV Unplugged",
-      "url": "https://open.spotify.com/track/3vKCtmzGnf87XsILKozKVX"
+      "duration_ms": 234360,
+      "name": "Para Tu Amor - MTV Unplugged",
+      "url": "https://open.spotify.com/track/4K54wlF7EyEK6zotNEHI2i"
     },
     {
       "added_at": "2026-02-12 19:18:10",

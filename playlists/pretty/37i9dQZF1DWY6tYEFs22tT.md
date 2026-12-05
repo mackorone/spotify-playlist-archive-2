@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY6tYEFs22tT.md) - [plain]
 
 > Today's Hip\-Hop with Travis Scott, Don Toliver, 2 Chainz, Kanye West, and Drake.
 
-[Spotify](https://open.spotify.com/user/spotify) - 782,422 likes - 59 songs - 2 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 782,284 likes - 59 songs - 2 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY6tYEFs22tT.md) - [plain]
 | 4 | [Hell Nah](https://open.spotify.com/track/1sXTN7bM5vhe4u0noDS0ib) | [Mez](https://open.spotify.com/artist/30C5wgn4celhRP3Tytv7R6), [J\. Cole](https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5), [Anderson .Paak](https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa) | [Hell Nah](https://open.spotify.com/album/2G6yaIv1IteUQCgQk4gZPC) | 4:32 |
 | 5 | [Mirror](https://open.spotify.com/track/6tuvdL0tWxUC9NezFRsqID) | [2 Chainz](https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Playaz Only Live Once](https://open.spotify.com/album/0Z6S9SYtNCpgj3FQPfPZIZ) | 2:33 |
 | 6 | [OUT OF MY MIND](https://open.spotify.com/track/4MXFcXnEb4JzG6h4vpiUWB) | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x), [Ye](https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq) | [OUT OF MY MIND](https://open.spotify.com/album/2AGYicRLaEgTE3eoe8CztA) | 1:46 |
-| 7 | [VOGUE](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
+| 7 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
 | 8 | [Why Not? \(feat\. Quavo & Loe Shimmy\)](https://open.spotify.com/track/3ag3REuwHRHF8kYQffQ8pn) | [Offset](https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW), [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5), [Loe Shimmy](https://open.spotify.com/artist/6UIpxj5ggLdOebFVCOxVax) | [GMFU](https://open.spotify.com/album/0sjhU3kzHU2dfd6SVrzLIp) | 2:49 |
 | 9 | [Ya Hit \(feat\. Drake, Travis Scott & Loe Shimmy\)](https://open.spotify.com/track/76jR5C9oKb1DJR3rab6dGV) | [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i), [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4), [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY), [Loe Shimmy](https://open.spotify.com/artist/6UIpxj5ggLdOebFVCOxVax) | [Ya Hit \(feat\. Drake, Travis Scott & Loe Shimmy\)](https://open.spotify.com/album/5KXRJdjRBZMPrmvt4EgXAd) | 3:34 |
 | 10 | [Most Highest](https://open.spotify.com/track/6gjEK2dfUFIEmq1rrQEmO8) | [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [FRESH \(Deluxe\)](https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP) | 3:30 |

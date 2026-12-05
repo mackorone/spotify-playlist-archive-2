@@ -4,7 +4,7 @@
 
 > 
 
-8,978 songs - 22 day 20 hr 20 min
+8,980 songs - 22 day 20 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -7883,6 +7883,7 @@
 | [また逢う日まで](https://open.spotify.com/track/3awymLmIrvn9lkJeFpmRSf) | [HIRAIDAI](https://open.spotify.com/artist/7JthQ6zwNzfxRfIEjp6wUs) | [Slow & Easy](https://open.spotify.com/album/0LLMweYMQL9FSdHortnpx8) | 4:15 | 2025-01-03 |  |
 | [まちがいさがし](https://open.spotify.com/track/1YykWT9Ry8SNMp4Y1tUhKJ) | [SUDA MASAKI](https://open.spotify.com/artist/6n4SsAp5VjvIBg3s9QCcPX) | [LOVE](https://open.spotify.com/album/0iSNkxOcMtCmuOb59ityJG) | 3:43 | 2025-01-15 |  |
 | [まちがいさがし](https://open.spotify.com/track/55Ww4Pa1iIQMhh0MLMetjo) | [SUDA MASAKI](https://open.spotify.com/artist/6n4SsAp5VjvIBg3s9QCcPX) | [LOVE](https://open.spotify.com/album/6P7vdw5AEZECkX8dwZAt6B) | 3:43 | 2026-03-21 |  |
+| [まちぼうけ](https://open.spotify.com/track/5gC05nKXqYfl1caS4TyUaA) | [Rokudenashi](https://open.spotify.com/artist/4kpQdAU7yPjqtiJsFcBTBb) | [まちぼうけ](https://open.spotify.com/album/4Bvh3x89Fpb5GU3KhWEZxI) | 4:14 | 2026-12-05 |  |
 | [まつり](https://open.spotify.com/track/3OdkC5pG8vc26S26qHyBo8) | [Fujii Kaze](https://open.spotify.com/artist/6bDWAcdtVR3WHz2xtiIPUi) | [LOVE ALL SERVE ALL](https://open.spotify.com/album/6VJwkUQXD3DnqqUUaxqDzH) | 3:45 | 2025-01-03 |  |
 | [みんなで初詣](https://open.spotify.com/track/6E9fxGGBVwf74CRb0VaI44) | [アトラスサウンドチーム](https://open.spotify.com/artist/4hFBhdNVZZuVk5FYThUwaN) | [ペルソナ4 ザ・ゴールデン オリジナル・サウンドトラック](https://open.spotify.com/album/7qEqyrW2t0r5dE2KFaYiiV) | 0:53 | 2024-12-10 |  |
 | [めにしゅき♡ラッシュっしゅ！](https://open.spotify.com/track/6VlS13fWMZ1i3LSh7jczs8) | [カレンチャン \(CV\. 篠原 侑\)](https://open.spotify.com/artist/08sk9MedQdXW2VdKQudWN5), [スティルインラブ \(CV\. 宮下早紀\)](https://open.spotify.com/artist/7GGUQ2SYhGeEyHmmpE7Ke0), [フサイチパンドラ \(CV\. 佳原萌枝\)](https://open.spotify.com/artist/70lCiexGldBFP1n5Y0SyeK), [アドマイヤグルーヴ \(CV\. 鈴木日菜\)](https://open.spotify.com/artist/7ABHGwOjnyUSA4HJweyBqU), [ラッキーライラック \(CV\. 中島由貴\)](https://open.spotify.com/artist/2dZ9wJnskzGHIuRqiLwmZ5), [ラヴズオンリーユー \(CV\. 久保田未夢\)](https://open.spotify.com/artist/26OO93RbesL5b0MWWhn38K), [ステイゴールド \(CV\. 松田颯水\)](https://open.spotify.com/artist/1Sxd0rOFUWr9bXtiBNFEVe) | [めにしゅき♡ラッシュっしゅ！](https://open.spotify.com/album/099PC9ZNX7cy7P2kPuQLSx) | 3:57 | 2026-03-04 |  |
@@ -8071,6 +8072,7 @@
 | [ハルカ](https://open.spotify.com/track/6wKmxUeMJAoz2GpMrw95z5) | [YOASOBI](https://open.spotify.com/artist/64tJ2EAv1R6UaZqc4iOCyj) | [ハルカ](https://open.spotify.com/album/6uq5X6zI466fOyPkzwVYTH) | 4:03 | 2025-01-15 |  |
 | [ハルジオン](https://open.spotify.com/track/7HneEBTvTra2CRYsxgMOAi) | [YOASOBI](https://open.spotify.com/artist/64tJ2EAv1R6UaZqc4iOCyj) | [ハルジオン](https://open.spotify.com/album/4sKqN5y5RydUVgSSccH13q) | 3:18 | 2025-01-15 |  |
 | [ハレ晴レユカイ](https://open.spotify.com/track/2LjozKhOvVNAsir4E4WnKK) | [Aya Hirano](https://open.spotify.com/artist/3i2cfgYBlN8krGOtCqEYHj), [茅原実里](https://open.spotify.com/artist/2BVUhHYQGZDr1YOQuySRuZ), [後藤邑子](https://open.spotify.com/artist/125fR1G9GJOC9YD8ZQ7a0Q) | [涼宮ハルヒの記憶](https://open.spotify.com/album/2EFbQ9zEh7J4urd5UblpPZ) | 3:37 | 2026-11-07 |  |
+| [ハロ／ハワユ](https://open.spotify.com/track/1npVzniOYCzfFRRgcowqRj) | [Kano](https://open.spotify.com/artist/24HASvYQG1OvEFRWVWmOfx) | [rye](https://open.spotify.com/album/4NquD35lwzPcHlQ13rA0Jp) | 4:58 | 2026-12-05 |  |
 | [ハート](https://open.spotify.com/track/6cvKfEw8rDcmXBslqSEC9G) | [Aimyon](https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6) | [ハート](https://open.spotify.com/album/2TMrGnNWnF1GgUwRY427zk) | 4:31 | 2026-02-25 |  |
 | [バイバイ YESTERDAY](https://open.spotify.com/track/66lF1QWtLZXJofJ3x388RV) | [3年E組うた担\(渚&茅野&業&磯貝&前原\)](https://open.spotify.com/artist/3ZZhxEl0lkwP7QwB8Vi1rf) | [バイバイ YESTERDAY](https://open.spotify.com/album/5nnuB9aYtocIU9aESp6di9) | 4:08 | 2026-02-20 |  |
 | [バイマイサイド](https://open.spotify.com/track/39zRDK54BJJQqcIYydsfSy) | [Hemenway](https://open.spotify.com/artist/1aelbjRiScFc639v34vNsv) | [バイマイサイド](https://open.spotify.com/album/4oTSOH7gH3wMqngbs05Zww) | 3:27 | 2025-05-25 |  |

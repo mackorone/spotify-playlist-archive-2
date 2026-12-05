@@ -1,29 +1,13 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 30020,
+  "num_followers": 30026,
   "original_name": "This Is Boards of Canada",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAABrZkZjbZ2Y5uLGzubQb/l1",
+  "snapshot_id": "axCxAAAAAADMuR+x/NF8Yn69lL/Il1SE",
   "tracks": [
-    {
-      "added_at": null,
-      "album": {
-        "name": "Music Has The Right To Children",
-        "url": "https://open.spotify.com/album/6LZiNXaDvhzvnXUubVOmNU"
-      },
-      "artists": [
-        {
-          "name": "Boards of Canada",
-          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
-        }
-      ],
-      "duration_ms": 91706,
-      "name": "Olson",
-      "url": "https://open.spotify.com/track/5DZ4M3yMat79ok25rZHuA9"
-    },
     {
       "added_at": null,
       "album": {
@@ -39,6 +23,22 @@
       "duration_ms": 35999,
       "name": "Introit",
       "url": "https://open.spotify.com/track/237EDlkjHoVAfG1FEtV0R2"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Music Has The Right To Children",
+        "url": "https://open.spotify.com/album/6LZiNXaDvhzvnXUubVOmNU"
+      },
+      "artists": [
+        {
+          "name": "Boards of Canada",
+          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+        }
+      ],
+      "duration_ms": 91706,
+      "name": "Olson",
+      "url": "https://open.spotify.com/track/5DZ4M3yMat79ok25rZHuA9"
     },
     {
       "added_at": null,
@@ -75,22 +75,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Music Has The Right To Children",
-        "url": "https://open.spotify.com/album/6LZiNXaDvhzvnXUubVOmNU"
-      },
-      "artists": [
-        {
-          "name": "Boards of Canada",
-          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
-        }
-      ],
-      "duration_ms": 149080,
-      "name": "Roygbiv",
-      "url": "https://open.spotify.com/track/5Hf2h59YLInKlic7ooWZVd"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Inferno",
         "url": "https://open.spotify.com/album/0mu3EvWYfNwBfISSg0q03p"
       },
@@ -103,6 +87,22 @@
       "duration_ms": 78187,
       "name": "Acts Of Magic",
       "url": "https://open.spotify.com/track/6kJpSq9nH4AdBJjQ4iNViA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Music Has The Right To Children",
+        "url": "https://open.spotify.com/album/6LZiNXaDvhzvnXUubVOmNU"
+      },
+      "artists": [
+        {
+          "name": "Boards of Canada",
+          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+        }
+      ],
+      "duration_ms": 149080,
+      "name": "Roygbiv",
+      "url": "https://open.spotify.com/track/5Hf2h59YLInKlic7ooWZVd"
     },
     {
       "added_at": null,
@@ -139,22 +139,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Music Has The Right To Children",
-        "url": "https://open.spotify.com/album/6LZiNXaDvhzvnXUubVOmNU"
-      },
-      "artists": [
-        {
-          "name": "Boards of Canada",
-          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
-        }
-      ],
-      "duration_ms": 75626,
-      "name": "Wildlife Analysis",
-      "url": "https://open.spotify.com/track/1XZdwzd8DTDvkjVc0eJ9BI"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Inferno",
         "url": "https://open.spotify.com/album/0mu3EvWYfNwBfISSg0q03p"
       },
@@ -167,6 +151,22 @@
       "duration_ms": 301237,
       "name": "Naraka",
       "url": "https://open.spotify.com/track/6IuquJdJVxdSEgsJv5YU6Z"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Music Has The Right To Children",
+        "url": "https://open.spotify.com/album/6LZiNXaDvhzvnXUubVOmNU"
+      },
+      "artists": [
+        {
+          "name": "Boards of Canada",
+          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+        }
+      ],
+      "duration_ms": 75626,
+      "name": "Wildlife Analysis",
+      "url": "https://open.spotify.com/track/1XZdwzd8DTDvkjVc0eJ9BI"
     },
     {
       "added_at": null,
@@ -203,22 +203,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Music Has The Right To Children",
-        "url": "https://open.spotify.com/album/6LZiNXaDvhzvnXUubVOmNU"
-      },
-      "artists": [
-        {
-          "name": "Boards of Canada",
-          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
-        }
-      ],
-      "duration_ms": 59293,
-      "name": "Kaini Industries",
-      "url": "https://open.spotify.com/track/3FJ4suZo6FuW0xmARmE0R4"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Inferno",
         "url": "https://open.spotify.com/album/0mu3EvWYfNwBfISSg0q03p"
       },
@@ -235,38 +219,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Campfire Headphase",
-        "url": "https://open.spotify.com/album/6uO5B6km2Dco28tOBmZtSU"
-      },
-      "artists": [
-        {
-          "name": "Boards of Canada",
-          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
-        }
-      ],
-      "duration_ms": 102053,
-      "name": "Constants Are Changing",
-      "url": "https://open.spotify.com/track/5ivVLMrixj6Qtw9HgX8EuD"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Geogaddi",
-        "url": "https://open.spotify.com/album/4T7JGfRryhw5POaXalkApE"
-      },
-      "artists": [
-        {
-          "name": "Boards of Canada",
-          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
-        }
-      ],
-      "duration_ms": 321453,
-      "name": "Music Is Math",
-      "url": "https://open.spotify.com/track/3MF9cjIlg3R9osw3SgRmEb"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Music Has The Right To Children",
         "url": "https://open.spotify.com/album/6LZiNXaDvhzvnXUubVOmNU"
       },
@@ -276,25 +228,9 @@
           "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
         }
       ],
-      "duration_ms": 95973,
-      "name": "Bocuma",
-      "url": "https://open.spotify.com/track/7keJ7uDxNNp2RFx91ZgWpc"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Inferno",
-        "url": "https://open.spotify.com/album/0mu3EvWYfNwBfISSg0q03p"
-      },
-      "artists": [
-        {
-          "name": "Boards of Canada",
-          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
-        }
-      ],
-      "duration_ms": 284850,
-      "name": "Hydrogen Helium Lithium Leviathan",
-      "url": "https://open.spotify.com/track/1NnBADacrHxF7oSprSFoWn"
+      "duration_ms": 59293,
+      "name": "Kaini Industries",
+      "url": "https://open.spotify.com/track/3FJ4suZo6FuW0xmARmE0R4"
     },
     {
       "added_at": null,
@@ -315,8 +251,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Tomorrow's Harvest",
-        "url": "https://open.spotify.com/album/07Ckd8KDDxcbY5iUXjhuex"
+        "name": "Geogaddi",
+        "url": "https://open.spotify.com/album/4T7JGfRryhw5POaXalkApE"
       },
       "artists": [
         {
@@ -324,25 +260,9 @@
           "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
         }
       ],
-      "duration_ms": 136047,
-      "name": "Sundown",
-      "url": "https://open.spotify.com/track/2wJWTSdRT4wgKAyrWtwiqA"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Music Has The Right To Children",
-        "url": "https://open.spotify.com/album/6LZiNXaDvhzvnXUubVOmNU"
-      },
-      "artists": [
-        {
-          "name": "Boards of Canada",
-          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
-        }
-      ],
-      "duration_ms": 307880,
-      "name": "Turquoise Hexagon Sun",
-      "url": "https://open.spotify.com/track/7F3MjS1b1xHeaeXyBTvCE0"
+      "duration_ms": 321453,
+      "name": "Music Is Math",
+      "url": "https://open.spotify.com/track/3MF9cjIlg3R9osw3SgRmEb"
     },
     {
       "added_at": null,
@@ -356,9 +276,25 @@
           "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
         }
       ],
-      "duration_ms": 204834,
-      "name": "Father And Son",
-      "url": "https://open.spotify.com/track/2jS1VIUPJnepG7sIU5nJUR"
+      "duration_ms": 284850,
+      "name": "Hydrogen Helium Lithium Leviathan",
+      "url": "https://open.spotify.com/track/1NnBADacrHxF7oSprSFoWn"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Music Has The Right To Children",
+        "url": "https://open.spotify.com/album/6LZiNXaDvhzvnXUubVOmNU"
+      },
+      "artists": [
+        {
+          "name": "Boards of Canada",
+          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+        }
+      ],
+      "duration_ms": 95973,
+      "name": "Bocuma",
+      "url": "https://open.spotify.com/track/7keJ7uDxNNp2RFx91ZgWpc"
     },
     {
       "added_at": null,
@@ -372,41 +308,9 @@
           "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
         }
       ],
-      "duration_ms": 364533,
-      "name": "Satellite Anthem Icarus",
-      "url": "https://open.spotify.com/track/4b3i2rXFZx9JqQQq9KuVAj"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Geogaddi",
-        "url": "https://open.spotify.com/album/4T7JGfRryhw5POaXalkApE"
-      },
-      "artists": [
-        {
-          "name": "Boards of Canada",
-          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
-        }
-      ],
-      "duration_ms": 35280,
-      "name": "Energy Warning",
-      "url": "https://open.spotify.com/track/1xR9H230902WMiJwH0d8X9"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Tomorrow's Harvest",
-        "url": "https://open.spotify.com/album/07Ckd8KDDxcbY5iUXjhuex"
-      },
-      "artists": [
-        {
-          "name": "Boards of Canada",
-          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
-        }
-      ],
-      "duration_ms": 287403,
-      "name": "Reach For The Dead",
-      "url": "https://open.spotify.com/track/6ngx6PjG5Gy2y1WJl3epZQ"
+      "duration_ms": 102053,
+      "name": "Constants Are Changing",
+      "url": "https://open.spotify.com/track/5ivVLMrixj6Qtw9HgX8EuD"
     },
     {
       "added_at": null,
@@ -427,8 +331,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Trans Canada Highway",
-        "url": "https://open.spotify.com/album/7DcHbfXY5HpmU2ltqCxc8c"
+        "name": "Inferno",
+        "url": "https://open.spotify.com/album/0mu3EvWYfNwBfISSg0q03p"
       },
       "artists": [
         {
@@ -436,15 +340,15 @@
           "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
         }
       ],
-      "duration_ms": 320733,
-      "name": "Left Side Drive",
-      "url": "https://open.spotify.com/track/3NrNukjXkShrtZSrA89Gc4"
+      "duration_ms": 204834,
+      "name": "Father And Son",
+      "url": "https://open.spotify.com/track/2jS1VIUPJnepG7sIU5nJUR"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Geogaddi",
-        "url": "https://open.spotify.com/album/4T7JGfRryhw5POaXalkApE"
+        "name": "Music Has The Right To Children",
+        "url": "https://open.spotify.com/album/6LZiNXaDvhzvnXUubVOmNU"
       },
       "artists": [
         {
@@ -452,9 +356,25 @@
           "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
         }
       ],
-      "duration_ms": 59026,
-      "name": "Ready Lets Go",
-      "url": "https://open.spotify.com/track/6vM82JxGkOuGPuxg4GShI9"
+      "duration_ms": 307880,
+      "name": "Turquoise Hexagon Sun",
+      "url": "https://open.spotify.com/track/7F3MjS1b1xHeaeXyBTvCE0"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Campfire Headphase",
+        "url": "https://open.spotify.com/album/6uO5B6km2Dco28tOBmZtSU"
+      },
+      "artists": [
+        {
+          "name": "Boards of Canada",
+          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+        }
+      ],
+      "duration_ms": 364533,
+      "name": "Satellite Anthem Icarus",
+      "url": "https://open.spotify.com/track/4b3i2rXFZx9JqQQq9KuVAj"
     },
     {
       "added_at": null,
@@ -468,9 +388,25 @@
           "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
         }
       ],
-      "duration_ms": 232886,
-      "name": "Nothing Is Real",
-      "url": "https://open.spotify.com/track/1rmXfdk4DFRuw6LLKoUTb0"
+      "duration_ms": 136047,
+      "name": "Sundown",
+      "url": "https://open.spotify.com/track/2wJWTSdRT4wgKAyrWtwiqA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Geogaddi",
+        "url": "https://open.spotify.com/album/4T7JGfRryhw5POaXalkApE"
+      },
+      "artists": [
+        {
+          "name": "Boards of Canada",
+          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+        }
+      ],
+      "duration_ms": 35280,
+      "name": "Energy Warning",
+      "url": "https://open.spotify.com/track/1xR9H230902WMiJwH0d8X9"
     },
     {
       "added_at": null,
@@ -500,9 +436,89 @@
           "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
         }
       ],
+      "duration_ms": 320733,
+      "name": "Left Side Drive",
+      "url": "https://open.spotify.com/track/3NrNukjXkShrtZSrA89Gc4"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Tomorrow's Harvest",
+        "url": "https://open.spotify.com/album/07Ckd8KDDxcbY5iUXjhuex"
+      },
+      "artists": [
+        {
+          "name": "Boards of Canada",
+          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+        }
+      ],
+      "duration_ms": 287403,
+      "name": "Reach For The Dead",
+      "url": "https://open.spotify.com/track/6ngx6PjG5Gy2y1WJl3epZQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Geogaddi",
+        "url": "https://open.spotify.com/album/4T7JGfRryhw5POaXalkApE"
+      },
+      "artists": [
+        {
+          "name": "Boards of Canada",
+          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+        }
+      ],
+      "duration_ms": 59026,
+      "name": "Ready Lets Go",
+      "url": "https://open.spotify.com/track/6vM82JxGkOuGPuxg4GShI9"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "In A Beautiful Place Out In The Country",
+        "url": "https://open.spotify.com/album/2U2WNneO3RdYEASjRI2OZx"
+      },
+      "artists": [
+        {
+          "name": "Boards of Canada",
+          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+        }
+      ],
+      "duration_ms": 373080,
+      "name": "Amo Bishop Roden [Chosen by Warp co-founder Steve Beckett]",
+      "url": "https://open.spotify.com/track/7rthWzg7LMuXANxC0gaVKL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Trans Canada Highway",
+        "url": "https://open.spotify.com/album/7DcHbfXY5HpmU2ltqCxc8c"
+      },
+      "artists": [
+        {
+          "name": "Boards of Canada",
+          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+        }
+      ],
       "duration_ms": 91146,
       "name": "Under The Coke Sign",
       "url": "https://open.spotify.com/track/67CP6JsS9XiK67JrhLg2ch"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Tomorrow's Harvest",
+        "url": "https://open.spotify.com/album/07Ckd8KDDxcbY5iUXjhuex"
+      },
+      "artists": [
+        {
+          "name": "Boards of Canada",
+          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
+        }
+      ],
+      "duration_ms": 232886,
+      "name": "Nothing Is Real",
+      "url": "https://open.spotify.com/track/1rmXfdk4DFRuw6LLKoUTb0"
     },
     {
       "added_at": null,
@@ -535,22 +551,6 @@
       "duration_ms": 222136,
       "name": "Cold Earth",
       "url": "https://open.spotify.com/track/3D37FsVAqvQFAddR3JcJ3e"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "In A Beautiful Place Out In The Country",
-        "url": "https://open.spotify.com/album/2U2WNneO3RdYEASjRI2OZx"
-      },
-      "artists": [
-        {
-          "name": "Boards of Canada",
-          "url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1"
-        }
-      ],
-      "duration_ms": 373080,
-      "name": "Amo Bishop Roden [Chosen by Warp co-founder Steve Beckett]",
-      "url": "https://open.spotify.com/track/7rthWzg7LMuXANxC0gaVKL"
     },
     {
       "added_at": null,

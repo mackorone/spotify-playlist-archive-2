@@ -2292,7 +2292,7 @@
       ],
       "date_added": "2026-11-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 247066,
       "name": "Aprender\u00e1s A Llorar",
       "url": "https://open.spotify.com/track/2q2SbkXTZRoPojPXa3JF8Y"
@@ -3878,6 +3878,28 @@
       "duration_ms": 79621,
       "name": "BIGOTAZO",
       "url": "https://open.spotify.com/track/06lvZD7D36hKmmzxYHH5Ve"
+    },
+    {
+      "album": {
+        "name": "MEGA CALLEJERO FINO RKT 5",
+        "url": "https://open.spotify.com/album/01qYD7dkV921lb5sNcqaeU"
+      },
+      "artists": [
+        {
+          "name": "Callejero Fino",
+          "url": "https://open.spotify.com/artist/6GRwwWAtmusrgAL5JF9Dfr"
+        },
+        {
+          "name": "Lea in the Mix",
+          "url": "https://open.spotify.com/artist/1r9N4yRWfeyTu4VEWU1yoP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 79621,
+      "name": "BiGOTAZO",
+      "url": "https://open.spotify.com/track/0PjgMYH2gUExosQEpz9DsY"
     },
     {
       "album": {
@@ -6386,7 +6408,7 @@
       ],
       "date_added": "2026-01-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 289760,
       "name": "Creo",
       "url": "https://open.spotify.com/track/5Bi9Cq5oVFy1OtUgecbegZ"
@@ -10664,7 +10686,7 @@
       ],
       "date_added": "2026-08-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 190702,
       "name": "Estoy Pa' Ti",
       "url": "https://open.spotify.com/track/4KYEVjuYfB2qaA5paEB4kn"
@@ -16436,6 +16458,28 @@
       "duration_ms": 210688,
       "name": "Lose Control",
       "url": "https://open.spotify.com/track/17phhZDn6oGtzMe56NuWvj"
+    },
+    {
+      "album": {
+        "name": "Prankstar",
+        "url": "https://open.spotify.com/album/2I2DbkSLXDCCo097uevmah"
+      },
+      "artists": [
+        {
+          "name": "CODE KUNST",
+          "url": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ"
+        },
+        {
+          "name": "Jung Kook",
+          "url": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198000,
+      "name": "Love is Blind (Feat. Jung Kook of BTS)",
+      "url": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7"
     },
     {
       "album": {
@@ -22658,7 +22702,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 187142,
       "name": "Perdio La Fe",
       "url": "https://open.spotify.com/track/5AXlq2dSwp0KEOg3oEQYiD"
@@ -28418,7 +28462,7 @@
       ],
       "date_added": "2026-11-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 160620,
       "name": "TAPA LA CARA",
       "url": "https://open.spotify.com/track/5RFLmBGJbcD5nFHFYA3FXo"
@@ -33164,7 +33208,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 237073,
       "name": "Y Que?",
       "url": "https://open.spotify.com/track/4Uyjx4Vnjx6Mqd4QyZnX7T"

@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 
 > Rilisan baru pekan ini dari  Lafa Pratomo, Hindia, Banda Neira, SIENNA SPIRO dan masih banyak lagi dari dalam dan mancanegara.
 
-[Spotify](https://open.spotify.com/user/spotify) - 255,207 likes - 78 songs - 4 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 255,228 likes - 78 songs - 4 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Sampaikan Ke Kawan](https://open.spotify.com/track/2RQ543hjDZbA9ZxoGUGPQz) | [Lafa Pratomo](https://open.spotify.com/artist/7Dvs3xSjt5dSftGq0Onkud), [Hindia](https://open.spotify.com/artist/51kyrUsAVqUBcoDEMFkX12), [Banda Neira](https://open.spotify.com/artist/3f49JTIdjQTVVx2Y6ifVLc) | [Sampaikan Ke Kawan](https://open.spotify.com/album/51LmLJc17WDzCTs5F9uv18) | 4:41 |
 | 2 | [Wajah Mimpi](https://open.spotify.com/track/6BFL3aVuXiwOORbAw1vbID) | [Paul Aro](https://open.spotify.com/artist/1ZRLddMCJmTZ6pUb9h8czB) | [Wajah Mimpi](https://open.spotify.com/album/36Ps1q5gEQKY0YpNDuL3DE) | 3:45 |
 | 3 | [Samudra Cahaya \(From "5 cm: Revolusi Hati" Movie\)](https://open.spotify.com/track/0zevFze6oBBpNGMknOQBgD) | [For Revenge](https://open.spotify.com/artist/0f6TyESD8E1mD2oLJ4TGv1), [Bounty Ramdhan](https://open.spotify.com/artist/0d9XXYtBL6BnmaPKpkZphU) | [Samudra Cahaya \(From "5 cm: Revolusi Hati" Movie\)](https://open.spotify.com/album/1rkDvW1vgnl0DcRJFOcNMF) | 4:03 |
-| 4 | [VOGUE](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
+| 4 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
 | 5 | [The End Of The World \- From “Avengers: Doomsday”](https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [The End Of The World \(From “Avengers: Doomsday”\)](https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs) | 2:50 |
 | 6 | [pelet](https://open.spotify.com/track/29nZBMow5xcCEU5yKM0FvY) | [kira](https://open.spotify.com/artist/18nKUAfNnowoqfqDhwI3X3) | [MAKHLUK TUHAN PALING SASSY](https://open.spotify.com/album/4HNsENfY56eyeMYxb80dRO) | 3:07 |
 | 7 | [Unspecial](https://open.spotify.com/track/7dvxFnqujilfkzyHkfht5b) | [TAEYEON](https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu) | [Unspecial \- The 4th Album](https://open.spotify.com/album/74DzVwNZTd7U8g15V71tNQ) | 3:18 |

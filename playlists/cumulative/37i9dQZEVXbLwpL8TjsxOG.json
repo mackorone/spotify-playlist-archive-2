@@ -2090,7 +2090,7 @@
       ],
       "date_added": "2026-04-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 227986,
       "name": "Beauty And A Beat",
       "url": "https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7"
@@ -7248,7 +7248,7 @@
       ],
       "date_added": "2025-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 231535,
       "name": "Gimme Gimme",
       "url": "https://open.spotify.com/track/39ExV9Bb9I07obU2GEvebh"
@@ -8066,7 +8066,7 @@
       ],
       "date_added": "2026-08-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-26",
+      "date_removed": null,
       "duration_ms": 197949,
       "name": "hate that i made you love me",
       "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
@@ -11086,7 +11086,7 @@
       ],
       "date_added": "2024-07-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 230581,
       "name": "Let go",
       "url": "https://open.spotify.com/track/0VKdwugDTY088b1J84QH3e"
@@ -11836,6 +11836,28 @@
       "duration_ms": 180129,
       "name": "Love Hangover (feat. Dominic Fike)",
       "url": "https://open.spotify.com/track/2P6YMsU9jt22CXfizfudi3"
+    },
+    {
+      "album": {
+        "name": "Prankstar",
+        "url": "https://open.spotify.com/album/2I2DbkSLXDCCo097uevmah"
+      },
+      "artists": [
+        {
+          "name": "CODE KUNST",
+          "url": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ"
+        },
+        {
+          "name": "Jung Kook",
+          "url": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198000,
+      "name": "Love is Blind (Feat. Jung Kook of BTS)",
+      "url": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7"
     },
     {
       "album": {
@@ -15912,7 +15934,7 @@
       ],
       "date_added": "2024-11-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 151646,
       "name": "Running Wild",
       "url": "https://open.spotify.com/track/50zAEIE4B1QqhPjRMK2Xmh"
@@ -16288,7 +16310,7 @@
       ],
       "date_added": "2023-11-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-18",
+      "date_removed": null,
       "duration_ms": 183550,
       "name": "Seven (feat. Latto) (Explicit Ver.)",
       "url": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN"
@@ -24582,7 +24604,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 240000,
       "name": "\u56db",
       "url": "https://open.spotify.com/track/2yWKNeIjL75U9ZduOCCbE0"
@@ -25126,7 +25148,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 267853,
       "name": "\u5929\u4e0b\u7121\u6575",
       "url": "https://open.spotify.com/track/39yyam54USSgCeXZeYF8Hk"
@@ -26750,7 +26772,7 @@
       ],
       "date_added": "2024-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 242778,
       "name": "\u62bd",
       "url": "https://open.spotify.com/track/0gR31WqpwQyB1312AO9wxl"
@@ -27024,7 +27046,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 299040,
       "name": "\u6562\u611b\u6562\u505a",
       "url": "https://open.spotify.com/track/5k72u9OHqyTDMylqpG0izJ"
@@ -28936,7 +28958,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 226719,
       "name": "\u7121\u540d\u6c0f",
       "url": "https://open.spotify.com/track/22MqHAzAK1waKzmnALffzI"
@@ -30852,7 +30874,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 232839,
       "name": "\u81f3\u5c11\u505a\u4e00\u4ef6\u96e2\u8b5c\u7684\u4e8b",
       "url": "https://open.spotify.com/track/3qFJpsQaOGkea5MLxbk9Jc"
@@ -31242,7 +31264,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 221281,
       "name": "\u8a18\u5f97\u4e0d\u8a18\u5f97",
       "url": "https://open.spotify.com/track/4T3CyJrncE0w7vIUH7QMct"

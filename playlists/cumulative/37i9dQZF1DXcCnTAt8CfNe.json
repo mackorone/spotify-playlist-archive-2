@@ -2411,6 +2411,24 @@
     },
     {
       "album": {
+        "name": "Night Works I",
+        "url": "https://open.spotify.com/album/4wP2G88bapXC6HinhPzpw7"
+      },
+      "artists": [
+        {
+          "name": "Fima",
+          "url": "https://open.spotify.com/artist/29Vu42XvXrpPxhBVLQvEaM"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145288,
+      "name": "Dream State - pt. VIII",
+      "url": "https://open.spotify.com/track/2Ra2DYGyOkrl7KtCyzzfS6"
+    },
+    {
+      "album": {
         "name": "Dream Voucher",
         "url": "https://open.spotify.com/album/2okoZfiEKs54ajikpoc9WZ"
       },

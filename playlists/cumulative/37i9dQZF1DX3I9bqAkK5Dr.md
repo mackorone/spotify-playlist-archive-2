@@ -4,7 +4,7 @@
 
 > Check out the emerging independent tracks from these Telugu Artists!<br/>Cover : Krishna Tejasvi
 
-614 songs - 1 day 12 hr 25 min
+615 songs - 1 day 12 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -525,6 +525,7 @@
 | [Sitakokaciluka](https://open.spotify.com/track/78qGxoitQzG6JnamlP1bjN) | [Harsha Gannoji](https://open.spotify.com/artist/1218jZiNiuZTNiAnQ5c5hR) | [Sitakokaciluka](https://open.spotify.com/album/1535QxiyC32YhsagUl8Wkm) | 3:57 | 2023-09-11 | 2024-07-02 |
 | [SMILE](https://open.spotify.com/track/0EBWSWotjdbyB719e4wXaT) | [Hemachandra Vedala](https://open.spotify.com/artist/26R3WRFIf6FbbNAQuMIjkN) | [SMILE](https://open.spotify.com/album/7baTThbApOZvuoLI7D7fYh) | 2:52 | 2024-11-06 | 2024-12-21 |
 | [Smitas Bhimavaram Beat](https://open.spotify.com/track/7mXzY17QD7sHky5hi5p1OZ) | [Smita](https://open.spotify.com/artist/4qCRlu0jozfPsnmnxuWPve), [Noel Sean](https://open.spotify.com/artist/0zdnUAZHhPa4ZgxEhovTSN) | [Smitas Bhimavaram Beat](https://open.spotify.com/album/5Nch2RSLWHJnWObpGXfRTk) | 3:28 | 2026-01-07 | 2026-07-11 |
+| [Soul of Payanam](https://open.spotify.com/track/69PBsWgCZBpF34cwFUCeRo) | [Navyan Vaayuputhra](https://open.spotify.com/artist/1tSUETJhbpd4W5ycJFl2OI), [Dacha Vaishnavi](https://open.spotify.com/artist/4rWMgG3bEGaFjc7rc1HWCf) | [Soul of Payanam](https://open.spotify.com/album/6IDw05SzhRQCMsT5kOpevU) | 2:56 | 2026-12-04 |  |
 | [Soul Saga](https://open.spotify.com/track/6K1q7Q70tHMSREEDd76DUR) | [Hymath Mohammed](https://open.spotify.com/artist/3J1GpjoKtKt2jMkQJAeiRV) | [Soul Saga](https://open.spotify.com/album/18b6W0d45fexeM3G2ilGy1) | 3:43 | 2024-08-19 | 2025-02-04 |
 | [Soundarya Lahari](https://open.spotify.com/track/6UF17wbA3lGZnmtC5SQzZX) | [Anirudh Joshi](https://open.spotify.com/artist/6AqbTkpCtH1Tb8hwGgIC7l) | [Soundarya Lahari](https://open.spotify.com/album/2GqhuwmW6iptfgG0p2Zvuy) | 2:58 | 2024-11-25 | 2025-01-31 |
 | [SPICYGANG](https://open.spotify.com/track/5hjOo3JUkew4wosrTIkGa1) | [DRUGMNKY](https://open.spotify.com/artist/4RXpE2bory1fuh8X3xkrOo), [Avz](https://open.spotify.com/artist/3163PWVpDu4G2ItJhauoLb) | [SPICYGANG](https://open.spotify.com/album/434BNjErUFORKbT2kT0hcR) | 2:24 | 2026-04-24 |  |

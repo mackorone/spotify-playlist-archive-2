@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 199403,
+  "num_followers": 199411,
   "original_name": "This Is Louis Armstrong",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAADqFT84fpQIVMbu+qnaO6F+",
+  "snapshot_id": "axCxAAAAAADIDTIfFF7NIig4S9Hw0+G+",
   "tracks": [
     {
       "added_at": null,
@@ -23,6 +23,50 @@
       "duration_ms": 139226,
       "name": "What A Wonderful World",
       "url": "https://open.spotify.com/track/29U7stRjqHU6rMiS8BfaI9"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Santa Claus Blues",
+        "url": "https://open.spotify.com/album/5K3gykrNrdHkfAgvdbxRyd"
+      },
+      "artists": [
+        {
+          "name": "Louis Armstrong",
+          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        },
+        {
+          "name": "Eva Taylor",
+          "url": "https://open.spotify.com/artist/4tcdCfYOTLmHkjzfIIHocL"
+        },
+        {
+          "name": "Clarence Williams' Blue Five",
+          "url": "https://open.spotify.com/artist/6RuQvIr0t0otZHnAxXTGkm"
+        },
+        {
+          "name": "Buster Bailey",
+          "url": "https://open.spotify.com/artist/5WYWug13vXKOCdxwnGoTQr"
+        },
+        {
+          "name": "Don Redman",
+          "url": "https://open.spotify.com/artist/4xgDy82aqLHAG2Is3ELRWv"
+        },
+        {
+          "name": "Charlie Irvis",
+          "url": "https://open.spotify.com/artist/3Ai75PBQQ6pEvtYRIGyOYM"
+        },
+        {
+          "name": "Buddy Christian",
+          "url": "https://open.spotify.com/artist/4yvxjyGg208P65q9lLiC3f"
+        },
+        {
+          "name": "Clarence Williams",
+          "url": "https://open.spotify.com/artist/5zjKpiCCiuKiT6uhSt7aFe"
+        }
+      ],
+      "duration_ms": 159642,
+      "name": "Santa Claus Blues - Remastered 2026 in Super Stereo",
+      "url": "https://open.spotify.com/track/1q7veug2FhikqGiXLoQEIS"
     },
     {
       "added_at": null,
@@ -99,6 +143,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "BD Music Presents Louis Armstrong",
+        "url": "https://open.spotify.com/album/4cbPKbOL44gO5thTS0Tm7H"
+      },
+      "artists": [
+        {
+          "name": "Louis Armstrong",
+          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        }
+      ],
+      "duration_ms": 212026,
+      "name": "La vie en rose",
+      "url": "https://open.spotify.com/track/1dEpbFXDk6sm3vhBQzAgdR"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Porgy And Bess",
         "url": "https://open.spotify.com/album/1vvnTmmNWnGmqvVFjVIINf"
       },
@@ -115,22 +175,6 @@
       "duration_ms": 298133,
       "name": "Summertime",
       "url": "https://open.spotify.com/track/2gNjmvuQiEd2z9SqyYi8HH"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "BD Music Presents Louis Armstrong",
-        "url": "https://open.spotify.com/album/4cbPKbOL44gO5thTS0Tm7H"
-      },
-      "artists": [
-        {
-          "name": "Louis Armstrong",
-          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
-        }
-      ],
-      "duration_ms": 212026,
-      "name": "La vie en rose",
-      "url": "https://open.spotify.com/track/1dEpbFXDk6sm3vhBQzAgdR"
     },
     {
       "added_at": null,
@@ -411,22 +455,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Great Reunion",
-        "url": "https://open.spotify.com/album/6wzvXoJA93qyTqjf4Ebeoz"
+        "name": "Highlights From His Decca Years",
+        "url": "https://open.spotify.com/album/0OdoPgKwi6l3paYTSFAWkS"
       },
       "artists": [
         {
           "name": "Louis Armstrong",
           "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
-        },
-        {
-          "name": "Duke Ellington",
-          "url": "https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A"
         }
       ],
-      "duration_ms": 303173,
-      "name": "Azalea",
-      "url": "https://open.spotify.com/track/02Z7LG6DNTuVTJiGdvTwDu"
+      "duration_ms": 244373,
+      "name": "When You're Smiling (The Whole World Smiles With You) - Without Intro",
+      "url": "https://open.spotify.com/track/0aAdPAlrBJqqqkkhttZIKU"
     },
     {
       "added_at": null,
@@ -471,18 +511,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Highlights From His Decca Years",
-        "url": "https://open.spotify.com/album/0OdoPgKwi6l3paYTSFAWkS"
+        "name": "The Great Reunion",
+        "url": "https://open.spotify.com/album/6wzvXoJA93qyTqjf4Ebeoz"
       },
       "artists": [
         {
           "name": "Louis Armstrong",
           "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        },
+        {
+          "name": "Duke Ellington",
+          "url": "https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A"
         }
       ],
-      "duration_ms": 244373,
-      "name": "When You're Smiling (The Whole World Smiles With You) - Without Intro",
-      "url": "https://open.spotify.com/track/0aAdPAlrBJqqqkkhttZIKU"
+      "duration_ms": 303173,
+      "name": "Azalea",
+      "url": "https://open.spotify.com/track/02Z7LG6DNTuVTJiGdvTwDu"
     },
     {
       "added_at": null,
@@ -631,26 +675,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Best Of The Decca Years Volume One: The Singer",
-        "url": "https://open.spotify.com/album/1z3T9KhIbOb7k2sBVCsn6p"
-      },
-      "artists": [
-        {
-          "name": "Louis Armstrong",
-          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
-        },
-        {
-          "name": "Sy Oliver's Orchestra",
-          "url": "https://open.spotify.com/artist/3gXg2za1fqp8wAPZr4jSeY"
-        }
-      ],
-      "duration_ms": 350493,
-      "name": "On The Sunny Side Of The Street",
-      "url": "https://open.spotify.com/track/138Kyvy2Zuafe3gt7fyaD4"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Great Reunion",
         "url": "https://open.spotify.com/album/6wzvXoJA93qyTqjf4Ebeoz"
       },
@@ -671,6 +695,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Best Of The Decca Years Volume One: The Singer",
+        "url": "https://open.spotify.com/album/1z3T9KhIbOb7k2sBVCsn6p"
+      },
+      "artists": [
+        {
+          "name": "Louis Armstrong",
+          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        },
+        {
+          "name": "Sy Oliver's Orchestra",
+          "url": "https://open.spotify.com/artist/3gXg2za1fqp8wAPZr4jSeY"
+        }
+      ],
+      "duration_ms": 350493,
+      "name": "On The Sunny Side Of The Street",
+      "url": "https://open.spotify.com/track/138Kyvy2Zuafe3gt7fyaD4"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "What A Wonderful World",
         "url": "https://open.spotify.com/album/6mmv0gwumlFGWDGJXF4yEv"
       },
@@ -683,26 +727,6 @@
       "duration_ms": 211306,
       "name": "Hello Brother - Single Version",
       "url": "https://open.spotify.com/track/0bhczlo67Yc6LqMWYqDHyo"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Very Best Of Louis Armstrong",
-        "url": "https://open.spotify.com/album/4s62VcqCCYckLiPnBU1ZkC"
-      },
-      "artists": [
-        {
-          "name": "Louis Armstrong",
-          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
-        },
-        {
-          "name": "Benny Carter",
-          "url": "https://open.spotify.com/artist/5dlCVmfRbWVGOJYHzGyk32"
-        }
-      ],
-      "duration_ms": 190640,
-      "name": "Only You",
-      "url": "https://open.spotify.com/track/6ekrqvy9b9HROq5xX7lwWw"
     },
     {
       "added_at": null,
@@ -723,6 +747,26 @@
       "duration_ms": 234986,
       "name": "A Fine Romance",
       "url": "https://open.spotify.com/track/0s0AGaTAOfQnvmGKq54oUR"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Very Best Of Louis Armstrong",
+        "url": "https://open.spotify.com/album/4s62VcqCCYckLiPnBU1ZkC"
+      },
+      "artists": [
+        {
+          "name": "Louis Armstrong",
+          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        },
+        {
+          "name": "Benny Carter",
+          "url": "https://open.spotify.com/artist/5dlCVmfRbWVGOJYHzGyk32"
+        }
+      ],
+      "duration_ms": 190640,
+      "name": "Only You",
+      "url": "https://open.spotify.com/track/6ekrqvy9b9HROq5xX7lwWw"
     },
     {
       "added_at": null,
@@ -763,22 +807,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Volume 2: Heart Full Of Rhythm (1936-38)",
-        "url": "https://open.spotify.com/album/6YlPSTWp7bq3Q01L9EcaGG"
-      },
-      "artists": [
-        {
-          "name": "Louis Armstrong",
-          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
-        }
-      ],
-      "duration_ms": 191200,
-      "name": "The Skeleton In The Closet - Single Version",
-      "url": "https://open.spotify.com/track/16VhRXGPiqsHgnw4KgKkuU"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "I've Got The World On A String",
         "url": "https://open.spotify.com/album/0RBcFzJZaV8N40scKLyIpU"
       },
@@ -791,6 +819,22 @@
       "duration_ms": 172306,
       "name": "I've Got The World On A String",
       "url": "https://open.spotify.com/track/4MSfbddZH4qfzwbubH4GED"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Volume 2: Heart Full Of Rhythm (1936-38)",
+        "url": "https://open.spotify.com/album/6YlPSTWp7bq3Q01L9EcaGG"
+      },
+      "artists": [
+        {
+          "name": "Louis Armstrong",
+          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
+        }
+      ],
+      "duration_ms": 191200,
+      "name": "The Skeleton In The Closet - Single Version",
+      "url": "https://open.spotify.com/track/16VhRXGPiqsHgnw4KgKkuU"
     },
     {
       "added_at": null,
@@ -899,26 +943,6 @@
       "duration_ms": 119026,
       "name": "Give Me Your Kisses",
       "url": "https://open.spotify.com/track/4yUtq7b6NX0zDGKUsgQIzG"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Decca Singles 1935-1946",
-        "url": "https://open.spotify.com/album/7FGPCE2hkcKrlGIpfnOSdW"
-      },
-      "artists": [
-        {
-          "name": "Louis Armstrong",
-          "url": "https://open.spotify.com/artist/19eLuQmk9aCobbVDHc6eek"
-        },
-        {
-          "name": "Ella Fitzgerald",
-          "url": "https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz"
-        }
-      ],
-      "duration_ms": 190976,
-      "name": "The Frim Fram Sauce",
-      "url": "https://open.spotify.com/track/0uWKUvPVyxWT6NOmRoDyzf"
     }
   ],
   "unique_name": "This Is Louis Armstrong",

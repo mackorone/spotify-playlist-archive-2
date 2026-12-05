@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/4wmgHQAAzg3gbnQWSyoMZp">Pharrell Williams</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-1,052 songs - 2 day 18 hr 36 min
+1,053 songs - 2 day 18 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@
 | [Angel](https://open.spotify.com/track/4WHQH9TRMCtR7nqnTjKaty) | [Pharrell Williams](https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8) | [In My Mind](https://open.spotify.com/album/2AYyw0FbE1GXlNHnx2Gj4a) | 2:44 | 2024-01-29 |  |
 | [Announcement \- Sped Up](https://open.spotify.com/track/37yxlMfYaoAAI1dY2axJZU) | [Common](https://open.spotify.com/artist/2GHclqNVjqGuiE5mA7BEoc), [Pharrell Williams](https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8) | [Universal Mind Control](https://open.spotify.com/album/6wl2laSmw3sucFUwRlqAP2) | 3:45 | 2024-09-12 |  |
 | [Anti Matter](https://open.spotify.com/track/1LMsm1VLbyuLI95fNihyOG) | [N.E.R.D](https://open.spotify.com/artist/5wPoxI5si3eJsYYwyXV4Wi) | [Seeing Sounds](https://open.spotify.com/album/20jWmZIMmIaclvShj8KSrB) | 4:01 | 2024-09-12 |  |
-| [Anything](https://open.spotify.com/track/5kiD3qnsuhV2YwH4bq93Yc) | [Hedley](https://open.spotify.com/artist/6Shas1ACrMl25XHgTrzxeo) | [Wild Life](https://open.spotify.com/album/6ixtp901UtxzxN81ErCYbO) | 3:11 | 2024-01-29 | 2026-12-03 |
+| [Anything](https://open.spotify.com/track/5kiD3qnsuhV2YwH4bq93Yc) | [Hedley](https://open.spotify.com/artist/6Shas1ACrMl25XHgTrzxeo) | [Wild Life](https://open.spotify.com/album/6ixtp901UtxzxN81ErCYbO) | 3:11 | 2024-01-29 |  |
 | [Anything](https://open.spotify.com/track/20HaMaNES3lw0EWJXS1Fb6) | [JAŸ\-Z](https://open.spotify.com/artist/3nFkdlSjzX9mRTtwJOzDYB), [USHER](https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj), [Pharrell Williams](https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8) | [Kingdom Come](https://open.spotify.com/album/3A29Ss77LjRZ3sKuauWieY) | 4:21 | 2024-09-12 |  |
 | [APESHIT](https://open.spotify.com/track/0E6PsO3ymCfUh7pJQjBgkj) | [The Carters](https://open.spotify.com/artist/4fpTMHe34LC5t3h5ztK8qu) | [EVERYTHING IS LOVE](https://open.spotify.com/album/3hCiP4V5Mu3Y0Z8lb70iDp) | 4:24 | 2024-01-31 |  |
 | [APESHIT](https://open.spotify.com/track/4YPkPJWP26WuwMnOOtzPJN) | [The Carters](https://open.spotify.com/artist/4fpTMHe34LC5t3h5ztK8qu) | [APESHIT \(Official Video\)](https://open.spotify.com/album/2NEQBoiYhgkGdGufGFwG0C) | 6:05 | 2024-01-29 | 2024-02-01 |
@@ -329,7 +329,8 @@
 | [Game Show](https://open.spotify.com/track/5MWUqdWaQQFM8jD8Vuzger) | [Kelis](https://open.spotify.com/artist/0IF46mUS8NXjgHabxk2MCM) | [Kaleidoscope](https://open.spotify.com/album/33viW1sFm3sCCmzs7FZ9MI) | 5:04 | 2024-06-20 |  |
 | [Gangsta Boogie](https://open.spotify.com/track/1Qy4L9Vz7rsVuhoQw9mQWX) | [Mano Brown](https://open.spotify.com/artist/0fMjaafeNhHPA6mJ5ZglAJ), [Lino Krizz](https://open.spotify.com/artist/6vA4znwvrwhCSYfcrkC2Hg) | [Boogie Naipe](https://open.spotify.com/album/6HsKHQGO3oineHD04cm17X) | 3:21 | 2024-01-29 | 2025-06-28 |
 | [Gangsta Lean](https://open.spotify.com/track/7fhxlqe6RvHhAsQOcJPTIv) | [Clipse](https://open.spotify.com/artist/2J257euzcjnDLipsyJH3F2) | [Lord Willin'](https://open.spotify.com/album/1Q83nQO2QG81TVa10hW7LX) | 5:20 | 2024-06-20 |  |
-| [Gangster Boogie](https://open.spotify.com/track/7mnGfooMSPfir1VcFnjqpk) | [Chicago Gangsters](https://open.spotify.com/artist/0cB7AM7IbQjRpZQQbTKZZF) | [I Choose You \(formerly Blind Over You\)](https://open.spotify.com/album/5wBWAyctOB7SMSiF9s3Dio) | 5:14 | 2025-06-27 |  |
+| [Gangster Boogie](https://open.spotify.com/track/7mnGfooMSPfir1VcFnjqpk) | [Chicago Gangsters](https://open.spotify.com/artist/0cB7AM7IbQjRpZQQbTKZZF) | [I Choose You \(formerly Blind Over You\)](https://open.spotify.com/album/5wBWAyctOB7SMSiF9s3Dio) | 5:14 | 2025-06-27 | 2026-12-05 |
+| [Gangster Boogie](https://open.spotify.com/track/5hstPqP2mnUU8FdgIonGnl) | [Chicago Gangsters](https://open.spotify.com/artist/0cB7AM7IbQjRpZQQbTKZZF) | [I Choose You \(formerly Blind Over You\)](https://open.spotify.com/album/46kuj75KxlR9ixpJNUp1nS) | 5:14 | 2026-12-04 |  |
 | [Get Along With You](https://open.spotify.com/track/70qllCazx8h51zrl4QWNmo) | [Kelis](https://open.spotify.com/artist/0IF46mUS8NXjgHabxk2MCM) | [Kaleidoscope](https://open.spotify.com/album/33viW1sFm3sCCmzs7FZ9MI) | 4:27 | 2024-02-03 |  |
 | [Get Back Up](https://open.spotify.com/track/0yJpq0T48tKm6YPfSx2qnu) | [T.I.](https://open.spotify.com/artist/4OBJLual30L7gRl5UkeRcT), [Chris Brown](https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z) | [No Mercy](https://open.spotify.com/album/6LGR2plk2Yk4A33CAktJN3) | 4:24 | 2024-01-29 |  |
 | [Get It \(DT\)](https://open.spotify.com/track/3mePeLKszLpXgHg3DmkfEd) | [Big Sean](https://open.spotify.com/artist/0c173mlxpT3dSFRgMO8XPh) | [Finally Famous \(Deluxe\)](https://open.spotify.com/album/19DGkH750PrQMMnKqBAxfY) | 3:27 | 2024-09-12 | 2024-11-24 |

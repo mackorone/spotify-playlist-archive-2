@@ -1,6 +1,6 @@
 {
   "description": "A salute to all of the women who open up the pit. Cover: Amy Lee of Evanescence, Poppy & Courtney LaPlante of Spiritbox",
-  "num_followers": 801521,
+  "num_followers": 801587,
   "original_name": "Women of Metal",
   "owner": {
     "name": "Spotify",
@@ -1363,22 +1363,6 @@
     {
       "added_at": "2026-04-27 18:28:08",
       "album": {
-        "name": "Blood Dynasty",
-        "url": "https://open.spotify.com/album/31wydmj2g8I7IcLDYSknfQ"
-      },
-      "artists": [
-        {
-          "name": "Arch Enemy",
-          "url": "https://open.spotify.com/artist/0DCw6lHkzh9t7f8Hb4Z0Sx"
-        }
-      ],
-      "duration_ms": 231186,
-      "name": "Blood Dynasty",
-      "url": "https://open.spotify.com/track/6n976ZUAIzsbxpKTK8KZLA"
-    },
-    {
-      "added_at": "2026-04-27 18:28:08",
-      "album": {
         "name": "World Domination",
         "url": "https://open.spotify.com/album/1PMmd57x3WmnxAbns3ptpy"
       },
@@ -1391,6 +1375,22 @@
       "duration_ms": 238226,
       "name": "The Plague On Both Your Houses",
       "url": "https://open.spotify.com/track/3VauFwfAiJ4wm3EWc8P3iY"
+    },
+    {
+      "added_at": "2026-04-27 18:28:08",
+      "album": {
+        "name": "Blood Dynasty",
+        "url": "https://open.spotify.com/album/31wydmj2g8I7IcLDYSknfQ"
+      },
+      "artists": [
+        {
+          "name": "Arch Enemy",
+          "url": "https://open.spotify.com/artist/0DCw6lHkzh9t7f8Hb4Z0Sx"
+        }
+      ],
+      "duration_ms": 231186,
+      "name": "Blood Dynasty",
+      "url": "https://open.spotify.com/track/6n976ZUAIzsbxpKTK8KZLA"
     },
     {
       "added_at": "2026-04-27 18:28:08",
@@ -1427,22 +1427,6 @@
     {
       "added_at": "2026-04-27 18:28:08",
       "album": {
-        "name": "Pitch Black Sunset",
-        "url": "https://open.spotify.com/album/7gnr6a0QR9Cq8HQtENW1MB"
-      },
-      "artists": [
-        {
-          "name": "The Hellfreaks",
-          "url": "https://open.spotify.com/artist/2gwo7JN0Ug8xOQZKevs5Pr"
-        }
-      ],
-      "duration_ms": 268039,
-      "name": "Weeping Willow",
-      "url": "https://open.spotify.com/track/3d0l1isydFqQz7TNWx9wtR"
-    },
-    {
-      "added_at": "2026-04-27 18:28:08",
-      "album": {
         "name": "Cross The Divide",
         "url": "https://open.spotify.com/album/58fCrpLJa3BwBmGKcTthV2"
       },
@@ -1459,22 +1443,6 @@
     {
       "added_at": "2026-04-27 18:28:08",
       "album": {
-        "name": "Murder Scene",
-        "url": "https://open.spotify.com/album/69xdy6jTcmgmCrZbd4ilob"
-      },
-      "artists": [
-        {
-          "name": "Eva Under Fire",
-          "url": "https://open.spotify.com/artist/4CqPd0j1VupcPYQRTMBn1c"
-        }
-      ],
-      "duration_ms": 167600,
-      "name": "Murder Scene",
-      "url": "https://open.spotify.com/track/6YXwxIPFt3R340CnoFxjf9"
-    },
-    {
-      "added_at": "2026-04-27 18:28:08",
-      "album": {
         "name": "Ceremony",
         "url": "https://open.spotify.com/album/7gcIgsU1vw9E2GwZDMaIcp"
       },
@@ -1487,6 +1455,38 @@
       "duration_ms": 199819,
       "name": "Ceremony",
       "url": "https://open.spotify.com/track/67gqSywShfhuuYwDbcJ2hG"
+    },
+    {
+      "added_at": "2026-04-27 18:28:08",
+      "album": {
+        "name": "Pitch Black Sunset",
+        "url": "https://open.spotify.com/album/7gnr6a0QR9Cq8HQtENW1MB"
+      },
+      "artists": [
+        {
+          "name": "The Hellfreaks",
+          "url": "https://open.spotify.com/artist/2gwo7JN0Ug8xOQZKevs5Pr"
+        }
+      ],
+      "duration_ms": 268039,
+      "name": "Weeping Willow",
+      "url": "https://open.spotify.com/track/3d0l1isydFqQz7TNWx9wtR"
+    },
+    {
+      "added_at": "2026-04-27 18:28:08",
+      "album": {
+        "name": "Murder Scene",
+        "url": "https://open.spotify.com/album/69xdy6jTcmgmCrZbd4ilob"
+      },
+      "artists": [
+        {
+          "name": "Eva Under Fire",
+          "url": "https://open.spotify.com/artist/4CqPd0j1VupcPYQRTMBn1c"
+        }
+      ],
+      "duration_ms": 167600,
+      "name": "Murder Scene",
+      "url": "https://open.spotify.com/track/6YXwxIPFt3R340CnoFxjf9"
     },
     {
       "added_at": "2026-04-27 18:28:08",

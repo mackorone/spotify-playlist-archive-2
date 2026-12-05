@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYV2Gh2QglGo.md) - [plain]
 
 > The home of Canadian country music\. Cover: Thelma & James
 
-[Spotify](https://open.spotify.com/user/spotify) - 84,587 likes - 200 songs - 10 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 84,584 likes - 200 songs - 10 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYV2Gh2QglGo.md) - [plain]
 | 7 | [Sun Don't Shine](https://open.spotify.com/track/5OWJmdgL5BrM0iWPxSk5mQ) | [Zayne Zemoroz](https://open.spotify.com/artist/5n4oKb1NvxrdaaTXihMsVp) | [Sun Don't Shine](https://open.spotify.com/album/1v5a3CjVhYDCOaSz5SEwKK) | 2:44 |
 | 8 | [Alchemy](https://open.spotify.com/track/5vkx9e5Gv3KNYy2bAfIpGd) | [Annabel Gutherz](https://open.spotify.com/artist/3MLa092b4U8ttE7NnbfGED) | [Alchemy](https://open.spotify.com/album/5jUYMfKzSbfgHDq3ZkFHWN) | 2:38 |
 | 9 | [Good Lord](https://open.spotify.com/track/7v6GQMlq3Vejxue251OKvc) | [Steven Lee Olsen](https://open.spotify.com/artist/5MW08rvyz59mdceF4urxXO) | [Good Lord](https://open.spotify.com/album/20bzdjZZyvuHwoj9zY1xsI) | 2:48 |
-| 10 | [Quand on aura 100 ans](https://open.spotify.com/track/6uVmpMqurx9SSWVyOB37Ol) | [Classe Moyenne](https://open.spotify.com/artist/4MStgkjCDOLFVmyMMmUo9v), [Gabriel Fredette](https://open.spotify.com/artist/11PwmjAI0MyeST8BA7ipB4), [Zach Chico](https://open.spotify.com/artist/3vBQx85S7A8c09r9FATr37), [Justin Roy](https://open.spotify.com/artist/0fQlhpsdr8Qg3w1PDQ7xIc), [Phil Rxcket](https://open.spotify.com/artist/6WvhHcxi6ddlrEoaeYrRVt) | [Je reviens à la maison \(feat\. Rick Pagano\)](https://open.spotify.com/album/2YLmk3NoTmf3BFBgjOalxs) | 3:00 |
+| 10 | [Quand on aura 100 ans](https://open.spotify.com/track/6uVmpMqurx9SSWVyOB37Ol) | [Classe Moyenne](https://open.spotify.com/artist/4MStgkjCDOLFVmyMMmUo9v), [Gabriel Fredette](https://open.spotify.com/artist/11PwmjAI0MyeST8BA7ipB4), [Zach Chico](https://open.spotify.com/artist/3vBQx85S7A8c09r9FATr37), [Justin Roy](https://open.spotify.com/artist/0fQlhpsdr8Qg3w1PDQ7xIc), [Phil Rxcket](https://open.spotify.com/artist/6WvhHcxi6ddlrEoaeYrRVt) | [Je reviens à la maison](https://open.spotify.com/album/2YLmk3NoTmf3BFBgjOalxs) | 3:00 |
 | 11 | [Sometimes It Don't](https://open.spotify.com/track/20NzXDoFIIbGnvtdLLoziY) | [Andrew Hyatt](https://open.spotify.com/artist/6L1jfL0BaxCDXCcy51CEcg) | [Sometimes It Don't](https://open.spotify.com/album/6hTVVP47njiroQawvdLczW) | 3:30 |
 | 12 | [Nothing On Me](https://open.spotify.com/track/6KgrubJgF9FvBgs4uLeRC4) | [Tony Stevens](https://open.spotify.com/artist/0YwklV2iGY9kq03JYJMtKN) | [Picture Perfect](https://open.spotify.com/album/4jJ97zwZkWNnF7tFKysYg0) | 2:36 |
 | 13 | [I Ain’t Free](https://open.spotify.com/track/4UtlnwM0lRBDicD1FQ3Tgx) | [Catie St.Germain](https://open.spotify.com/artist/5CNov9zScAO79WvNww2tdv) | [I Ain’t Free](https://open.spotify.com/album/0aIzftIxmAjtPV48Lrnq7u) | 3:08 |

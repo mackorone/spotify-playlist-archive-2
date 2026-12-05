@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Lvxss1qTW2.md) - [plain]
 
 > The future hits of today\. Up Next: EF Moon
 
-[Spotify](https://open.spotify.com/user/spotify) - 125,806 likes - 80 songs - 3 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 125,858 likes - 80 songs - 3 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Ore Agbako II](https://open.spotify.com/track/7dqst6GBi9Br4Rd4b8Wi62) | [Double Gee2x](https://open.spotify.com/artist/1rHgBi9laQFZlR4hhjeU4C), [Zlatan](https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep) | [Ore Agbako II](https://open.spotify.com/album/3UJRBT8RynZiRYXK3rTUQL) | 2:45 |
+| 1 | [Ore Agbako II \(feat\. Zlatan\)](https://open.spotify.com/track/7dqst6GBi9Br4Rd4b8Wi62) | [Double Gee2x](https://open.spotify.com/artist/1rHgBi9laQFZlR4hhjeU4C), [Zlatan](https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep) | [Ore Agbako II \(feat\. Zlatan\)](https://open.spotify.com/album/3UJRBT8RynZiRYXK3rTUQL) | 2:45 |
 | 2 | [Me Gan Gan](https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ) | [EF Moon](https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9) | [Me Gan Gan](https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0) | 2:21 |
 | 3 | [63](https://open.spotify.com/track/6Toccoku3ugDA7e0JcKWuz) | [Evado](https://open.spotify.com/artist/3Fxgn8HF9tsKFtHaOVBqIt) | [63](https://open.spotify.com/album/061mecSKU6Z31nZujYUQaO) | 3:45 |
 | 4 | [AMIRI](https://open.spotify.com/track/0rr63wJFZJNILXcdpHTrD0) | [Tiphe](https://open.spotify.com/artist/42qOy9uBsoFpQQgawI8dIZ), [Rybeena](https://open.spotify.com/artist/37boLTfLUXAgVkSyzah72X), [Priesst](https://open.spotify.com/artist/4Z3LLYwCpB9OKKaSttnapP) | [AMIRI](https://open.spotify.com/album/1ZdrMSPDz6nhzMtm7jxdmu) | 2:46 |

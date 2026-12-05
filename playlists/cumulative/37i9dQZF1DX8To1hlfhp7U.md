@@ -4,7 +4,7 @@
 
 > Get ready for a full\-body workout
 
-161 songs - 8 hr 6 min
+162 songs - 8 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -126,7 +126,7 @@
 | [Putt Jam Te Lau](https://open.spotify.com/track/5Cri5X3u4On71cGDGeNNiD) | [Prem Dhillon](https://open.spotify.com/artist/6IP4VnqS1pOiQcPVP4zx0H), [The Kidd](https://open.spotify.com/artist/1yLUeehqCm7X7QLRuUfZ1A), [Jenny Johal](https://open.spotify.com/artist/7wM3DMc1NCh9sjDrUf3QOd) | [Majhaestic](https://open.spotify.com/album/0Rfydlvsbf9JRARoPfaj3v) | 3:46 | 2026-06-19 |  |
 | [Pyaar Tenu Karda Gabru \(From "Shubh Mangal Zyada Saavdhan"\)](https://open.spotify.com/track/0OcVZqIer0LLu3K8sdU5Yb) | [Romy](https://open.spotify.com/artist/0bRPtPZQkWHeG7MGk9eWlh), [Tanishk Bagchi](https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt), [Yo Yo Honey Singh](https://open.spotify.com/artist/7uIbLdzzSEqnX0Pkrb56cR) | [Pyaar Tenu Karda Gabru \(From "Shubh Mangal Zyada Saavdhan"\)](https://open.spotify.com/album/4FSDkGEXFPKgmrnxHNvp2Y) | 2:45 | 2025-01-08 |  |
 | [Rafale Warga](https://open.spotify.com/track/5YxbzhuTwFZLvUBG0rHrEq) | [Pavitar Lassoi](https://open.spotify.com/artist/3fn50P81Whm1meTnMmS8zX), [Desi Trap Music](https://open.spotify.com/artist/7uZQ7O3hu5Z90Wg09ZB1ge) | [Rafale Warga](https://open.spotify.com/album/1zYnZIP8V2xHUEmqHcOhHn) | 2:25 | 2025-07-21 | 2025-11-07 |
-| [Redbone](https://open.spotify.com/track/0CQeqWJO1OSand5O3LGWA3) | [Chinna](https://open.spotify.com/artist/33saytE0qGBD96vkPj4ALw), [Manni Sandhu](https://open.spotify.com/artist/3IzepIGEFUSFFnuIVGwZDS) | [No Turning Back](https://open.spotify.com/album/20PfKi2qclF4raQzLjkz9i) | 2:49 | 2025-07-25 |  |
+| [Redbone](https://open.spotify.com/track/0CQeqWJO1OSand5O3LGWA3) | [Chinna](https://open.spotify.com/artist/33saytE0qGBD96vkPj4ALw), [Manni Sandhu](https://open.spotify.com/artist/3IzepIGEFUSFFnuIVGwZDS) | [No Turning Back](https://open.spotify.com/album/20PfKi2qclF4raQzLjkz9i) | 2:49 | 2025-07-25 | 2026-12-05 |
 | [Rokda](https://open.spotify.com/track/4kmxcytcuMaPXFPrrJ3HaI) | [Mani Longia](https://open.spotify.com/artist/4T8KtF2YGesSSw3jgAVura), [Geet](https://open.spotify.com/artist/3jWuXbAR2GuuGrY0WgDA7W) | [Unbound](https://open.spotify.com/album/04nyGLZtlk3c2C3P964QDu) | 2:16 | 2026-04-10 | 2026-05-26 |
 | [RR](https://open.spotify.com/track/0NIyZKeWOvCzgjiEwdL5ZM) | [Amrit Maan](https://open.spotify.com/artist/7GgAwYJnBBFT1WogNWf0oj), [Deep Jandu](https://open.spotify.com/artist/2RJawMqX9ESxws2KMtHyP3) | [Maan Made](https://open.spotify.com/album/4f6X5dcoh29T7f8FGuXoO1) | 2:49 | 2026-05-25 | 2026-07-22 |
 | [Rumours](https://open.spotify.com/track/72dpLcvlQNZdDecynf9t7Y) | [Chinna](https://open.spotify.com/artist/33saytE0qGBD96vkPj4ALw), [Manni Sandhu](https://open.spotify.com/artist/3IzepIGEFUSFFnuIVGwZDS), [Gurlez Akhtar](https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ) | [Rumours](https://open.spotify.com/album/0vgsIj6NEPotka3GEd4aOi) | 2:20 | 2025-02-07 | 2025-05-01 |
@@ -159,6 +159,7 @@
 | [Top Notch Gabru](https://open.spotify.com/track/5ACacHdqtOjENeTgh4qfmy) | [Vicky Dhillon](https://open.spotify.com/artist/7zCChitz4Xn1O7OqXjOhhR) | [Top Notch Gabru](https://open.spotify.com/album/00ZQAJAlj1QPNEm8hfHJDG) | 2:38 | 2023-06-22 | 2026-01-20 |
 | [Trending Nakhra](https://open.spotify.com/track/42NUrjx6cy23vTp2JyUawT) | [Amrit Maan](https://open.spotify.com/artist/7GgAwYJnBBFT1WogNWf0oj) | [Trending Nakhra](https://open.spotify.com/album/3Dhlyk7vUAE1FYbak0Xa4O) | 3:54 | 2025-01-08 |  |
 | [Unbound](https://open.spotify.com/track/18935F4vHOp5tE19qhijCI) | [Veer Sandhu](https://open.spotify.com/artist/2X1Bu6jg2Se8OclSxn4byQ) | [Unbound](https://open.spotify.com/album/7gMXxTwci6ZbBPrF2eaftn) | 2:27 | 2025-07-25 | 2026-01-06 |
+| [Unbreakable](https://open.spotify.com/track/48B8Qp7WDA3w7ZqNnGYu30) | [Dilpreet Dhillon](https://open.spotify.com/artist/5CGQa62CAweD76eHlDmp1m), [Desi Crew](https://open.spotify.com/artist/6lMIhndzcevFkVWSJnXPt2), [Gagan Ratti](https://open.spotify.com/artist/29lxZqlBq5izH0NlQWEAvx) | [Unbreakable](https://open.spotify.com/album/3RRWUzF8HbquqVSaHFvQwG) | 2:55 | 2026-12-04 |  |
 | [VAIR](https://open.spotify.com/track/4tsCZInJJLrVntamKkhdZf) | [Amrit Maan](https://open.spotify.com/artist/7GgAwYJnBBFT1WogNWf0oj), [thiarajxtt](https://open.spotify.com/artist/54BjV0qctcWp8xOip7uaJD) | [Farmacy](https://open.spotify.com/album/4UWnWnW2B6kE8Ufqxuy7tJ) | 3:18 | 2026-09-30 |  |
 | [Vancouver](https://open.spotify.com/track/1QKIZctspbifzxSJr6i7JX) | [Cheema Y](https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt), [Gur Sidhu](https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5) | [Young G.O.A.T](https://open.spotify.com/album/4Qhs9M8b7MafoxTPhfG6Hq) | 2:43 | 2025-02-19 |  |
 | [Veham](https://open.spotify.com/track/6ib99vHzUNKYLOvdsz45t0) | [Lakhi Ghuman](https://open.spotify.com/artist/2PCivTfTiXqggCr9Folam6) | [Veham](https://open.spotify.com/album/5WKujJU1USgCVXbS1TPvnK) | 2:38 | 2024-04-05 | 2025-01-09 |

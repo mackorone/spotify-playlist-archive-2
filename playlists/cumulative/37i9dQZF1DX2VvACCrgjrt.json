@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "Real nasty house \ud83d\udd25\ud83d\udd25 featuring Matroda + San Pacho",
+  "description": "Real nasty house \ud83d\udd25\ud83d\udd25 featuring VENGA",
   "name": "Nasty Bits",
   "tracks": [
     {
@@ -22799,6 +22799,24 @@
     },
     {
       "album": {
+        "name": "Really?",
+        "url": "https://open.spotify.com/album/4eOkHFICObkzpTPirsb4pA"
+      },
+      "artists": [
+        {
+          "name": "VENGA",
+          "url": "https://open.spotify.com/artist/4SHOU5SKwu9LVOwGPHUotS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172361,
+      "name": "Really?",
+      "url": "https://open.spotify.com/track/5QRfa8Y6ZIDBn68EWT3U5j"
+    },
+    {
+      "album": {
         "name": "Reckless",
         "url": "https://open.spotify.com/album/2comQ96pDfUCwDlTqFV8WC"
       },
@@ -31184,7 +31202,7 @@
       ],
       "date_added": "2024-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 155000,
       "name": "Wrong Feels Right",
       "url": "https://open.spotify.com/track/6CVr6Fv98XSdryPTRNxvDy"

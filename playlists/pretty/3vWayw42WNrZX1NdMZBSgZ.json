@@ -1,12 +1,12 @@
 {
   "description": "The perfect mix of current Latin Pop hits! Enjoy Shakira, TINI, Camilo, Milo J, Emilia, ROSALIA, Manuel Turizo, Maluma, Rauw Alejandro, Mon Laferte and more!!! Cover: Emilia",
-  "num_followers": 50040,
+  "num_followers": 50030,
   "original_name": "LATIN POP HITS 2026 - Pop Latino, \u00c9xitos, Pop en Espa\u00f1ol, Spanish Pop",
   "owner": {
     "name": "Filtr Latino",
     "url": "https://open.spotify.com/user/toplatino"
   },
-  "snapshot_id": "AAAWS9dIynV5++jn/kUeFSE70mprZmsV",
+  "snapshot_id": "AAAWVwYqhpexBo9t3mywYsQe1R/TPyoi",
   "tracks": [
     {
       "added_at": "2026-10-30 10:47:23",
@@ -145,6 +145,42 @@
       "url": "https://open.spotify.com/track/7e1PsfiJBmPIkQnmSmtxkS"
     },
     {
+      "added_at": "2026-12-04 15:36:10",
+      "album": {
+        "name": "CUANDO SEA GRANDE",
+        "url": "https://open.spotify.com/album/6bE9tPrOzoWDfLt6A9JLtK"
+      },
+      "artists": [
+        {
+          "name": "Alleh",
+          "url": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
+        }
+      ],
+      "duration_ms": 155972,
+      "name": "Monalisa",
+      "url": "https://open.spotify.com/track/6v2DAJjJHUZzpMRyweCS6W"
+    },
+    {
+      "added_at": "2026-12-04 15:32:59",
+      "album": {
+        "name": "Malas Ideas (feat. De La Rose)",
+        "url": "https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v"
+      },
+      "artists": [
+        {
+          "name": "Ozuna",
+          "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+        },
+        {
+          "name": "De La Rose",
+          "url": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
+        }
+      ],
+      "duration_ms": 217374,
+      "name": "Malas Ideas (feat. De La Rose)",
+      "url": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv"
+    },
+    {
       "added_at": "2026-09-18 13:58:11",
       "album": {
         "name": "Para Cuando Sean Mayores",
@@ -215,30 +251,6 @@
       "duration_ms": 137281,
       "name": "PA' BESARTE",
       "url": "https://open.spotify.com/track/3JEKS1haDkkrb8EJ2ZpNSn"
-    },
-    {
-      "added_at": "2026-10-23 14:33:02",
-      "album": {
-        "name": "Vulnerable",
-        "url": "https://open.spotify.com/album/4lJFHzrwI3bVojNcltDf9i"
-      },
-      "artists": [
-        {
-          "name": "Ozuna",
-          "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
-        },
-        {
-          "name": "\u00d1engo Flow",
-          "url": "https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz"
-        },
-        {
-          "name": "Jory Boy",
-          "url": "https://open.spotify.com/artist/5lFhCi03HDneWzvCxGctrT"
-        }
-      ],
-      "duration_ms": 243000,
-      "name": "Vulnerable",
-      "url": "https://open.spotify.com/track/7yRjUvz7l9z88Ln4RLaVTt"
     },
     {
       "added_at": "2026-11-10 16:25:51",
@@ -697,6 +709,26 @@
       "url": "https://open.spotify.com/track/3874rpMswVsn6UZkPy5Azr"
     },
     {
+      "added_at": "2026-12-04 15:53:16",
+      "album": {
+        "name": "Moster Inc.",
+        "url": "https://open.spotify.com/album/50xxB2pic5SGoIuz7ytPMW"
+      },
+      "artists": [
+        {
+          "name": "Carlos Vives",
+          "url": "https://open.spotify.com/artist/4vhNDa5ycK0ST968ek7kRr"
+        },
+        {
+          "name": "Juanes",
+          "url": "https://open.spotify.com/artist/0UWZUmn7sybxMCqrw9tGa7"
+        }
+      ],
+      "duration_ms": 217570,
+      "name": "Moster Inc.",
+      "url": "https://open.spotify.com/track/6m9s0UcNccuLB270vibYVF"
+    },
+    {
       "added_at": "2026-08-14 14:35:21",
       "album": {
         "name": "90s",
@@ -715,6 +747,30 @@
       "duration_ms": 169597,
       "name": "90s",
       "url": "https://open.spotify.com/track/0722nt9nR0eOuSEll5WtgK"
+    },
+    {
+      "added_at": "2026-10-23 14:33:02",
+      "album": {
+        "name": "Vulnerable",
+        "url": "https://open.spotify.com/album/4lJFHzrwI3bVojNcltDf9i"
+      },
+      "artists": [
+        {
+          "name": "Ozuna",
+          "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+        },
+        {
+          "name": "\u00d1engo Flow",
+          "url": "https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz"
+        },
+        {
+          "name": "Jory Boy",
+          "url": "https://open.spotify.com/artist/5lFhCi03HDneWzvCxGctrT"
+        }
+      ],
+      "duration_ms": 243000,
+      "name": "Vulnerable",
+      "url": "https://open.spotify.com/track/7yRjUvz7l9z88Ln4RLaVTt"
     },
     {
       "added_at": "2026-09-10 16:06:26",
@@ -1027,26 +1083,6 @@
       "duration_ms": 182993,
       "name": "Me Gustas Tanto!",
       "url": "https://open.spotify.com/track/0RoG38prSYjBGsRyWtoue3"
-    },
-    {
-      "added_at": "2026-08-07 01:44:31",
-      "album": {
-        "name": "ZIZI",
-        "url": "https://open.spotify.com/album/4f0YTBqSbvM1iJpuY9r3yQ"
-      },
-      "artists": [
-        {
-          "name": "Ozuna",
-          "url": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
-        },
-        {
-          "name": "Omar Courtz",
-          "url": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
-        }
-      ],
-      "duration_ms": 242840,
-      "name": "ZIZI",
-      "url": "https://open.spotify.com/track/5BsvzSvw98mLqpZznMjuLX"
     },
     {
       "added_at": "2026-08-07 13:55:52",
@@ -1997,22 +2033,6 @@
       "url": "https://open.spotify.com/track/0bZzyFUzIiqoTH744vtauR"
     },
     {
-      "added_at": "2025-11-21 12:14:40",
-      "album": {
-        "name": "Carita Linda",
-        "url": "https://open.spotify.com/album/7qULx9UqZbMt1jggUMYaWD"
-      },
-      "artists": [
-        {
-          "name": "Rauw Alejandro",
-          "url": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
-        }
-      ],
-      "duration_ms": 203463,
-      "name": "Carita Linda",
-      "url": "https://open.spotify.com/track/5u5gkOBTv48cpXVMqkPkpK"
-    },
-    {
       "added_at": "2026-05-01 16:23:39",
       "album": {
         "name": "El \u00daltimo Disco Vol. 1",
@@ -2175,22 +2195,6 @@
       "duration_ms": 241704,
       "name": "(ENAMORADA)",
       "url": "https://open.spotify.com/track/2KUW8OQ0zoE6zTCXx2bYpk"
-    },
-    {
-      "added_at": "2025-11-21 12:14:40",
-      "album": {
-        "name": "D\u00e9jame Entrar",
-        "url": "https://open.spotify.com/album/4pCMKyLuqd20WbpISwfmVe"
-      },
-      "artists": [
-        {
-          "name": "Rauw Alejandro",
-          "url": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
-        }
-      ],
-      "duration_ms": 254705,
-      "name": "D\u00e9jame Entrar",
-      "url": "https://open.spotify.com/track/3TlghSCu53YEUigL9RuqnU"
     },
     {
       "added_at": "2025-11-21 12:14:40",

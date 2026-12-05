@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2Ilh3G.md) - [plain]
 | 49 | [Met Gala \(feat\. Offset\)](https://open.spotify.com/track/2XaInsPPUkZRkY4uFJ3AHK) | [Gucci Mane](https://open.spotify.com/artist/13y7CgLHjMVRMDqxdx0Xdo), [Offset](https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW) | [Droptopwop](https://open.spotify.com/album/0smWYh2nQsaZNonBGZpZMn) | 3:29 |
 | 50 | [Who Want The Smoke?](https://open.spotify.com/track/3LR0t8XqZ1FUj6nj01sXN0) | [Lil Yachty](https://open.spotify.com/artist/6icQOAFXDZKsumw3YXyusw), [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB), [Offset](https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW) | [Who Want The Smoke?](https://open.spotify.com/album/56jF03rEi6shj9lKH0Y2Wc) | 3:18 |
 
-Snapshot ID: `aw9fgAAAAADMMpl803DcYrGNfaZOxt/h`
+Snapshot ID: `axCxAAAAAAB27BgdMuPABMYcsnLUNiyN`

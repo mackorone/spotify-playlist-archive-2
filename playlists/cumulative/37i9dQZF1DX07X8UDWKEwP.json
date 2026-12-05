@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-10",
-  "description": "Lo nuevo del mundo tropical. Cover: Los Fibios",
+  "description": "Lo nuevo del mundo tropical. Cover: Ryan Castro",
   "name": "el nuevo tropical",
   "tracks": [
     {
@@ -843,6 +843,24 @@
     },
     {
       "album": {
+        "name": "Amar",
+        "url": "https://open.spotify.com/album/1iy786xnPqEsrmxljhcgQA"
+      },
+      "artists": [
+        {
+          "name": "Lucho dBi",
+          "url": "https://open.spotify.com/artist/3Ae0PipA4RzGPPd6iRWcWZ"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187405,
+      "name": "Amar",
+      "url": "https://open.spotify.com/track/41CPW17aPnZ0y8MeBj94ep"
+    },
+    {
+      "album": {
         "name": "Amar a Dos",
         "url": "https://open.spotify.com/album/7m4pjc27JQbTHLoO30agYh"
       },
@@ -862,6 +880,24 @@
       "duration_ms": 209807,
       "name": "Amar a Dos",
       "url": "https://open.spotify.com/track/70lmdbI0oHGj6De7aEqG7o"
+    },
+    {
+      "album": {
+        "name": "Amarga Navidad",
+        "url": "https://open.spotify.com/album/5Jn1bFmwXrvYRiFcApQo5R"
+      },
+      "artists": [
+        {
+          "name": "Sonora Tropicana",
+          "url": "https://open.spotify.com/artist/0XKgjkHamDZy6obrO52fIs"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200210,
+      "name": "Amarga Navidad",
+      "url": "https://open.spotify.com/track/1t5cHXk9lq75792XNkH5xI"
     },
     {
       "album": {
@@ -3634,6 +3670,24 @@
       "duration_ms": 185874,
       "name": "Como Yo",
       "url": "https://open.spotify.com/track/4r92GfYvKjePrQmHYYG8CN"
+    },
+    {
+      "album": {
+        "name": "JOYAS",
+        "url": "https://open.spotify.com/album/3x3IIyRg0CoAHFlfOOiBat"
+      },
+      "artists": [
+        {
+          "name": "Nacho",
+          "url": "https://open.spotify.com/artist/2ayNSoKPCRAfjp6hQ76hRu"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259846,
+      "name": "COMO YO NADIE TE HA AMADO",
+      "url": "https://open.spotify.com/track/1AxMmxjmCyuxEAKyTb6tE4"
     },
     {
       "album": {
@@ -6429,6 +6483,28 @@
     },
     {
       "album": {
+        "name": "MIXANTROP\u00cdA (Remix)",
+        "url": "https://open.spotify.com/album/2hLWITNWh4Hit2PjrBcFS8"
+      },
+      "artists": [
+        {
+          "name": "Se\u00f1or Marrano",
+          "url": "https://open.spotify.com/artist/4TGavohrECqpfWpLz6QhkG"
+        },
+        {
+          "name": "Ese O",
+          "url": "https://open.spotify.com/artist/1xUAA18wZbJHRHhSOIJgyU"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209655,
+      "name": "Ella se llamaba Gina - Remix",
+      "url": "https://open.spotify.com/track/2AnF0gH3J287UKdlqLelVl"
+    },
+    {
+      "album": {
         "name": "ELLA TIENE",
         "url": "https://open.spotify.com/album/0VSnZVbjbufIZYKwy3Rafu"
       },
@@ -7590,6 +7666,28 @@
       "duration_ms": 237959,
       "name": "Fantas\u00eda Herida",
       "url": "https://open.spotify.com/track/0cDjvGDVLmsmlN0vwvBoDO"
+    },
+    {
+      "album": {
+        "name": "Farandulero",
+        "url": "https://open.spotify.com/album/5piqnzNgsINr5ThJCADNws"
+      },
+      "artists": [
+        {
+          "name": "Jimmy Rodriguez",
+          "url": "https://open.spotify.com/artist/4M355xYeWAVoaecF6LL2av"
+        },
+        {
+          "name": "Gilberto Santa Rosa",
+          "url": "https://open.spotify.com/artist/27vNK840zYq6IfDijHPsv1"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237794,
+      "name": "Farandulero",
+      "url": "https://open.spotify.com/track/4jto08fXHBtZqwEf02Nhsd"
     },
     {
       "album": {
@@ -9300,6 +9398,24 @@
       "duration_ms": 217500,
       "name": "La Fragancia",
       "url": "https://open.spotify.com/track/7GtsjJN40nj4adhHmnRQQg"
+    },
+    {
+      "album": {
+        "name": "LA FRUTA",
+        "url": "https://open.spotify.com/album/5pWs9ZL54Gylm1N2joVa2i"
+      },
+      "artists": [
+        {
+          "name": "Twister el Rey",
+          "url": "https://open.spotify.com/artist/3iekLDuN7jHoZh3t5dxfpx"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229216,
+      "name": "LA FRUTA",
+      "url": "https://open.spotify.com/track/7krsOYGBvMMn2vX2cKSjQH"
     },
     {
       "album": {
@@ -12433,6 +12549,28 @@
     },
     {
       "album": {
+        "name": "Modita Antigua",
+        "url": "https://open.spotify.com/album/5YbfMA0xnWlvU0pw6Liim2"
+      },
+      "artists": [
+        {
+          "name": "Ryan Castro",
+          "url": "https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz"
+        },
+        {
+          "name": "SOG",
+          "url": "https://open.spotify.com/artist/18dspUI6gqabm5XCC2RcUD"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175428,
+      "name": "Modita Antigua",
+      "url": "https://open.spotify.com/track/1eyNaXZnDLAahd3HdR0XgP"
+    },
+    {
+      "album": {
         "name": "Monedita",
         "url": "https://open.spotify.com/album/5Y3WVzzLA0II8bmccD6wcT"
       },
@@ -12518,6 +12656,28 @@
       "duration_ms": 229474,
       "name": "Morfina (feat. Paloma Mami)",
       "url": "https://open.spotify.com/track/4PFTO7EacpZMyuTa5dZGml"
+    },
+    {
+      "album": {
+        "name": "Moster Inc.",
+        "url": "https://open.spotify.com/album/50xxB2pic5SGoIuz7ytPMW"
+      },
+      "artists": [
+        {
+          "name": "Carlos Vives",
+          "url": "https://open.spotify.com/artist/4vhNDa5ycK0ST968ek7kRr"
+        },
+        {
+          "name": "Juanes",
+          "url": "https://open.spotify.com/artist/0UWZUmn7sybxMCqrw9tGa7"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217570,
+      "name": "Moster Inc.",
+      "url": "https://open.spotify.com/track/6m9s0UcNccuLB270vibYVF"
     },
     {
       "album": {
@@ -14253,6 +14413,44 @@
     },
     {
       "album": {
+        "name": "Pa' Todo El Mundo (SALWA) [feat. Mr Black El Presidente y Shadia Maraby]",
+        "url": "https://open.spotify.com/album/7os6WNEFXc7h4KsWsXyt0Q"
+      },
+      "artists": [
+        {
+          "name": "Eddy Herrera",
+          "url": "https://open.spotify.com/artist/4yNdrUaF54csrLixVTnqzC"
+        },
+        {
+          "name": "Yera",
+          "url": "https://open.spotify.com/artist/1vrahybrKylgwkjhbmOz94"
+        },
+        {
+          "name": "Komadre Bullerengue",
+          "url": "https://open.spotify.com/artist/7jbaxd7Tws7sew21pe7aqs"
+        },
+        {
+          "name": "Giselle Lacouture",
+          "url": "https://open.spotify.com/artist/1Xni0osy8EkjOcS5JU9fd6"
+        },
+        {
+          "name": "Mr Black El Presidente",
+          "url": "https://open.spotify.com/artist/19vCtDMDfX2wjU5vULq6FG"
+        },
+        {
+          "name": "Shadia Maraby",
+          "url": "https://open.spotify.com/artist/7sZZP1GyxDl5SHahBdDO0G"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197571,
+      "name": "Pa' Todo El Mundo (SALWA) [feat. Mr Black El Presidente y Shadia Maraby]",
+      "url": "https://open.spotify.com/track/1tWbxtAaZoM7HOKdxfi2XN"
+    },
+    {
+      "album": {
         "name": "Pa' \u00c9l",
         "url": "https://open.spotify.com/album/5BlhVCj1nOt9XxwjAV4XDo"
       },
@@ -15131,6 +15329,24 @@
     },
     {
       "album": {
+        "name": "Por Ti",
+        "url": "https://open.spotify.com/album/0p3XOgwf08MkEapTLD0gYP"
+      },
+      "artists": [
+        {
+          "name": "Ivan Villazon",
+          "url": "https://open.spotify.com/artist/0gudLEFCyMFIBCt1EQaMh7"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207616,
+      "name": "Por Ti",
+      "url": "https://open.spotify.com/track/0xFAOINgaRHUTtWCOd7I8M"
+    },
+    {
+      "album": {
         "name": "Por Tu Amor",
         "url": "https://open.spotify.com/album/6b8YyC1kCHQ2LjvhsUd8eD"
       },
@@ -15334,6 +15550,24 @@
       "duration_ms": 185120,
       "name": "Punta Cana",
       "url": "https://open.spotify.com/track/6tFXzOTZCTZ8t62NiLjC5z"
+    },
+    {
+      "album": {
+        "name": "Radio Mamba Internacional",
+        "url": "https://open.spotify.com/album/610jEt6mgO1MoZ2HJ5vQw6"
+      },
+      "artists": [
+        {
+          "name": "La Mambanegra",
+          "url": "https://open.spotify.com/artist/1TCrJDPaqtcTkAEcSl0kBZ"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228396,
+      "name": "Punta Tal\u00f3n",
+      "url": "https://open.spotify.com/track/0VXb7bJ5VPSHcV1b3j1puY"
     },
     {
       "album": {

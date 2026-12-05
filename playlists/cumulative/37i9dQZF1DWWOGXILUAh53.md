@@ -4,7 +4,7 @@
 
 > The hottest new pop with all the drops\. Cover: Martin Garrix & Aitana
 
-2,337 songs - 4 day 18 hr 43 min
+2,338 songs - 4 day 18 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@
 | [Abracadabra](https://open.spotify.com/track/5ZLUm9eab8y3tqQ1OhQSHI) | [Lady Gaga](https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms) | [Abracadabra](https://open.spotify.com/album/2I6LyArz82waG94e9V5B9d) | 3:43 | 2025-02-05 | 2025-05-24 |
 | [Acapulco \- MOTi Remix](https://open.spotify.com/track/0x85W4yMq53ZrHdhlcBPax) | [Jason Derulo](https://open.spotify.com/artist/07YZf4WDAMNwqr4jfgOZ8y), [MOTi](https://open.spotify.com/artist/1vo8zHmO1KzkuU9Xxh6J7W) | [Acapulco \(MOTi Remix\)](https://open.spotify.com/album/4Qs4pO5ktrpgabWJyPL9eX) | 2:14 | 2021-11-05 | 2022-02-19 |
 | [Accelerator](https://open.spotify.com/track/4O8KIGH2v0z5yR20nzFrWv) | [Blusher](https://open.spotify.com/artist/7AZm56bjPk0tYl6LTyJu9N) | [Accelerator](https://open.spotify.com/album/59s90G0tc3u2Vg9FBWuObS) | 2:51 | 2024-03-29 | 2024-05-18 |
+| [Acid Rain](https://open.spotify.com/track/4qo1yxGDudDBrECVhBtXOs) | [Ladyhawke](https://open.spotify.com/artist/5TfnQ0Ai1cEbKY5katFK14) | [Acid Rain](https://open.spotify.com/album/26Jm1XsK4th0N7LYdOVHwu) | 2:37 | 2026-12-04 |  |
 | [Addicted](https://open.spotify.com/track/5ZUIPLoTLJZrPQh2kFZEUM) | [Zerb](https://open.spotify.com/artist/6mDl7lQiLxT0iQ8LYhAlWy), [The Chainsmokers](https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp), [Ink](https://open.spotify.com/artist/4ZhFCxPekpmV12n2xMeF2z) | [Addicted](https://open.spotify.com/album/7yO1vbedliKtwQ65jAjBQr) | 2:32 | 2024-03-29 | 2024-06-29 |
 | [Afraid of Love](https://open.spotify.com/track/36bE2OPOL9wwxAuFEjigbZ) | [Cheat Codes](https://open.spotify.com/artist/7DMveApC7UnC2NPfPvlHSU), [Stondon Massey](https://open.spotify.com/artist/0f5OmOrnXOokDq55o3osxg) | [Afraid of Love](https://open.spotify.com/album/26rQDtJrRtWzA5L0dg0sJF) | 2:31 | 2022-03-25 | 2022-05-07 |
 | [After All](https://open.spotify.com/track/3y5k4YAFvknch51j0UtMIA) | [Jessie James Decker](https://open.spotify.com/artist/0GzIauSfKRc5BlNXpTWAGz), [MOTi](https://open.spotify.com/artist/1vo8zHmO1KzkuU9Xxh6J7W) | [After All](https://open.spotify.com/album/3jAzhfivp48sZJRnB1P87z) | 3:12 | 2024-05-17 | 2024-06-22 |
@@ -1304,7 +1305,7 @@
 | [Message In A Bottle \(Fat Max G Remix\) \(Taylor’s Version\)](https://open.spotify.com/track/1yYkset0nTuUteJQMl5Tx0) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02), [Fat Max Gsus](https://open.spotify.com/artist/4FJvChnzwDxBkD1jzSjNPq) | [Message In A Bottle \(Fat Max G Remix\) \(Taylor’s Version\)](https://open.spotify.com/album/6XwuAKBpEvtsJAWs3J3DJe) | 3:44 | 2022-01-21 | 2022-04-29 |
 | [Messed Up World](https://open.spotify.com/track/7gWU6r2xDhD8u8a8H2MNvc) | [Benson](https://open.spotify.com/artist/1b4hTx0gHm3uA0AkZ3GdtY), [Vetta Borne](https://open.spotify.com/artist/1abBE3BrkgQYrBpcgqrAws) | [Messed Up World](https://open.spotify.com/album/01jW7n0rYsdXO93CkmAEeg) | 2:56 | 2025-09-27 | 2025-11-22 |
 | [Messing With My Heart](https://open.spotify.com/track/4cQvJW6spSZth2hFx73FUC) | [Gamuel Sori](https://open.spotify.com/artist/4lNfGpoJrHMGdxV4KoRsoi), [Izzy Bizu](https://open.spotify.com/artist/6b5YOgXIliAozdo49vUCJQ) | [Messing With My Heart](https://open.spotify.com/album/48tjiTGh58IbHNVSdiXrJP) | 2:16 | 2024-08-23 | 2024-09-21 |
-| [Met my match](https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf) | [Say Now](https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn) | [Met my match](https://open.spotify.com/album/4i2wPc2Q3tnFNzHrxz3XkO) | 2:45 | 2026-09-18 |  |
+| [Met my match](https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf) | [Say Now](https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn) | [Met my match](https://open.spotify.com/album/4i2wPc2Q3tnFNzHrxz3XkO) | 2:45 | 2026-09-18 | 2026-12-05 |
 | [Mi Amor \(with JVKE & Anitta\)](https://open.spotify.com/track/5u2EjRHBYRLFvfMXpBAewy) | [Sam Feldt](https://open.spotify.com/artist/20gsENnposVs2I4rQ5kvrf), [JVKE](https://open.spotify.com/artist/164Uj4eKjl6zTBKfJLFKKK), [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb) | [Mi Amor \(with JVKE & Anitta\)](https://open.spotify.com/album/5cSRo7t8wqzwSiEc5hBDUz) | 2:19 | 2024-06-14 | 2024-09-07 |
 | [MI Amore](https://open.spotify.com/track/5b9ihAyQK4OGEhAgLf9Bj0) | [Edward Maya](https://open.spotify.com/artist/6XwwFnewNgWp81MYMK8zLq), [One Trick Pony](https://open.spotify.com/artist/4xxlgFFZpjIrQr9FiFttBG), [Amber Boss](https://open.spotify.com/artist/1kSykHfShGrKK0xqrHRb8K) | [MI Amore](https://open.spotify.com/album/3K39z9xqLYYdycfQ3q0VTe) | 3:02 | 2025-09-26 | 2025-11-15 |
 | [Miami](https://open.spotify.com/track/5kCUm46t6OusvH9YHrEdOl) | [Gabi Sklar](https://open.spotify.com/artist/72K82D7yyKc8TZ45IZvPrj) | [Miami](https://open.spotify.com/album/4TbUV1l63pIIxeiOA06vnA) | 2:55 | 2025-03-10 | 2025-05-03 |

@@ -276,7 +276,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 179866,
       "name": "Can't Hold Out Much Longer - Alternate Take",
       "url": "https://open.spotify.com/track/2kTWGHgaJYsNpCyADIcigd"
@@ -852,7 +852,7 @@
       ],
       "date_added": "2022-10-21",
       "date_added_asterisk": false,
-      "date_removed": "2024-07-17",
+      "date_removed": null,
       "duration_ms": 161796,
       "name": "It's Too Late Brother",
       "url": "https://open.spotify.com/track/09lVxsdpiqJGvin895AwPC"
@@ -892,10 +892,28 @@
       ],
       "date_added": "2022-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 164893,
       "name": "Juke",
       "url": "https://open.spotify.com/track/57W5o6ojTFtydDMZ0mDDB3"
+    },
+    {
+      "album": {
+        "name": "The Best Of Little Walter",
+        "url": "https://open.spotify.com/album/2yIkYQJevVxZADVieZX1Bx"
+      },
+      "artists": [
+        {
+          "name": "Little Walter",
+          "url": "https://open.spotify.com/artist/22JuR9OeENcP54XN5TlNWS"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165093,
+      "name": "Juke",
+      "url": "https://open.spotify.com/track/5PMA4C77wtcfjYLcl4xD3M"
     },
     {
       "album": {

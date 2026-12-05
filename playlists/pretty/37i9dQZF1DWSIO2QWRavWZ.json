@@ -1,12 +1,12 @@
 {
   "description": "New music from your favorite women.  Cover: Jastin Martin",
-  "num_followers": 234187,
+  "num_followers": 234186,
   "original_name": "Queen",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADEP+9uBI/+h22qCZ0V/MUqdpBZe",
+  "snapshot_id": "AAAAAENJyMT4zXHu94M4jA3YhP10P7hL",
   "tracks": [
     {
       "added_at": "2026-12-04 06:53:31",
@@ -55,6 +55,26 @@
       "duration_ms": 228760,
       "name": "Undercover Lover",
       "url": "https://open.spotify.com/track/27U1hNlO19kSbWx3PZP3de"
+    },
+    {
+      "added_at": "2026-12-04 19:17:36",
+      "album": {
+        "name": "Fat Ma (Remix)",
+        "url": "https://open.spotify.com/album/6irRWgF6CbiFI12hggJnzU"
+      },
+      "artists": [
+        {
+          "name": "Qui",
+          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
+        },
+        {
+          "name": "Zae France",
+          "url": "https://open.spotify.com/artist/7jun6jJ4LOAQfx5gSs6mJX"
+        }
+      ],
+      "duration_ms": 157017,
+      "name": "Fat Ma (Remix)",
+      "url": "https://open.spotify.com/track/5YuPeLFw6aOT7FTSrLvlRW"
     },
     {
       "added_at": "2026-12-04 06:53:31",

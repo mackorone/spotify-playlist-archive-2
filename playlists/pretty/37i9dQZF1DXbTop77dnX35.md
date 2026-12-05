@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 
 > New Music from  Zinoleesky  and more
 
-[Spotify](https://open.spotify.com/user/spotify) - 233,240 likes - 64 songs - 3 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 233,609 likes - 64 songs - 3 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 | 10 | [Streets](https://open.spotify.com/track/0tstERDWBAEap6x1jxPxj8) | [Gabzy](https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62) | [Streets](https://open.spotify.com/album/16Mon1MOi3S0oHV0vY2sso) | 2:31 |
 | 11 | [Stay \(Don't Go Far\)](https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR) | [Lekan](https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv) | [Stay \(Don't Go Far\)](https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup) | 3:09 |
 | 12 | [Khuphuka Wena](https://open.spotify.com/track/03wawoLeJcLICWhh1HN0RH) | [Lady Du](https://open.spotify.com/artist/1eQJUHJRurFXGd3j8i8W4x), [LeeMcKrazy](https://open.spotify.com/artist/5vFGtc23dtvt3f7FSK7vtg), [Mthetho The Law](https://open.spotify.com/artist/2tM44Z00h7cyd3NkHfUmqz), [El.Stephano](https://open.spotify.com/artist/0tY7AbZffD5QWpNNRy2XT4), [Smillz](https://open.spotify.com/artist/6fVGXBeRfl43oOicVZaMJ7), [Reign Racks](https://open.spotify.com/artist/1zptEeXxvqoIGjily6wUgI) | [Back Like Umqolo](https://open.spotify.com/album/2eDBGL1oAMLCHbV1xx2M3k) | 6:57 |
-| 13 | [Ore Agbako II](https://open.spotify.com/track/7dqst6GBi9Br4Rd4b8Wi62) | [Double Gee2x](https://open.spotify.com/artist/1rHgBi9laQFZlR4hhjeU4C), [Zlatan](https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep) | [Ore Agbako II](https://open.spotify.com/album/3UJRBT8RynZiRYXK3rTUQL) | 2:45 |
+| 13 | [Ore Agbako II \(feat\. Zlatan\)](https://open.spotify.com/track/7dqst6GBi9Br4Rd4b8Wi62) | [Double Gee2x](https://open.spotify.com/artist/1rHgBi9laQFZlR4hhjeU4C), [Zlatan](https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep) | [Ore Agbako II \(feat\. Zlatan\)](https://open.spotify.com/album/3UJRBT8RynZiRYXK3rTUQL) | 2:45 |
 | 14 | [OGBA II](https://open.spotify.com/track/0eQO09wwx0e5r46luN813H) | [Jamie Black](https://open.spotify.com/artist/4bwQ3Q006BkMrImg3JPWr9), [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9) | [OGBA II](https://open.spotify.com/album/0GKenA5TKaHCHHfZmIAyoG) | 3:49 |
 | 15 | [MMỤỌ](https://open.spotify.com/track/5whnm9Yvg5OT4NyJGb3RE4) | [Flavour](https://open.spotify.com/artist/0oKNR4ahj1CPnK2kQmbOfo) | [MMỤỌ](https://open.spotify.com/album/36ygHO3yW6Sq1Ac4vYJakm) | 2:11 |
 | 16 | [See Money](https://open.spotify.com/track/1EKQklJxa1RRqpZa84dPBg) | [Kuami Eugene](https://open.spotify.com/artist/0GGKrcPOlBkmBzQDf2Ogkl), [AlorG](https://open.spotify.com/artist/3XVsxJ7cSnDnHtssbKiIPb) | [See Money](https://open.spotify.com/album/5I9d8yszYAyniwGUdrFCIo) | 2:40 |

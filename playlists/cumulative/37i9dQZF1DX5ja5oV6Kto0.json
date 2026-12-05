@@ -5600,7 +5600,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 152142,
       "name": "Daddy, I'm Going Out",
       "url": "https://open.spotify.com/track/3PkU0NhQmbeh1lIsDi8tyr"
@@ -24022,6 +24022,28 @@
       "duration_ms": 178775,
       "name": "Wait",
       "url": "https://open.spotify.com/track/2jbGtizHpszkUJnMJOAj64"
+    },
+    {
+      "album": {
+        "name": "Waiting",
+        "url": "https://open.spotify.com/album/3gG0NgVYtVK6IBhEw8Lw3W"
+      },
+      "artists": [
+        {
+          "name": "TillDayBreak",
+          "url": "https://open.spotify.com/artist/0YK53jXwHUVKcqv3airlZj"
+        },
+        {
+          "name": "Dwin, The Stoic",
+          "url": "https://open.spotify.com/artist/4G4MrV1YIxHLGXRlhrIPmC"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178181,
+      "name": "Waiting",
+      "url": "https://open.spotify.com/track/48oiXoLzNSf7pvOax2jbr7"
     },
     {
       "album": {

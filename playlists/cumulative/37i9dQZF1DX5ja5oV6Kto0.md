@@ -4,7 +4,7 @@
 
 > The new wave of alternative, genre\-bending and creative afro fusion music: Zaylevelten
 
-1,217 songs - 2 day 10 hr 2 min
+1,218 songs - 2 day 10 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -274,7 +274,7 @@
 | [D\-RIDE \(feat\. SadBoi\)](https://open.spotify.com/track/7GP9LIMNDuHcQ3WhTSbExX) | [DETO BLACK](https://open.spotify.com/artist/2Hgj50QKDLwDTRjb42hRIT), [SadBoi](https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd) | [D\-RIDE \(feat\. SadBoi\)](https://open.spotify.com/album/0wbkFz9Zkl9ihLqJQS28cl) | 2:00 | 2024-07-19 | 2024-10-19 |
 | [D.N.D](https://open.spotify.com/track/6kdYEpC7B7I76yz6ETGwgr) | [Marince Omario](https://open.spotify.com/artist/3yqJ0i7h5llZuEgkcrgu7M), [The ART](https://open.spotify.com/artist/5NZIIfoevjWHc2TLS9CRqT) | [Dilemma](https://open.spotify.com/album/7tNLNZJgihBpbi17j2aVrO) | 2:18 | 2023-11-17 | 2023-11-24 |
 | [Daddy](https://open.spotify.com/track/4bahlJIInsjIUKXrod6RqO) | [brazy](https://open.spotify.com/artist/5qdXUxsjbP0UAig0CtqO5b) | [Daddy](https://open.spotify.com/album/7lL7z2Kbqj7gCjRlAKENmb) | 2:12 | 2023-12-15 | 2024-03-22 |
-| [Daddy, I'm Going Out](https://open.spotify.com/track/3PkU0NhQmbeh1lIsDi8tyr) | [DETO BLACK](https://open.spotify.com/artist/2Hgj50QKDLwDTRjb42hRIT), [Bree Runway](https://open.spotify.com/artist/58hqTaCiqGrMsNmmm3qL7w) | [Daddy, I'm Going Out](https://open.spotify.com/album/26l5EcfY8MUwU0W86Eo3Qy) | 2:32 | 2026-10-09 |  |
+| [Daddy, I'm Going Out](https://open.spotify.com/track/3PkU0NhQmbeh1lIsDi8tyr) | [DETO BLACK](https://open.spotify.com/artist/2Hgj50QKDLwDTRjb42hRIT), [Bree Runway](https://open.spotify.com/artist/58hqTaCiqGrMsNmmm3qL7w) | [Daddy, I'm Going Out](https://open.spotify.com/album/26l5EcfY8MUwU0W86Eo3Qy) | 2:32 | 2026-10-09 | 2026-12-05 |
 | [Dagger](https://open.spotify.com/track/7BO9zcAuosnSwmSsXrgiw5) | [Senth](https://open.spotify.com/artist/0ZMEdbOY3ADh3qbia7kH2b) | [Dagger](https://open.spotify.com/album/5V3eRSdrs84Usrd1XAy39p) | 2:17 | 2023-02-10 | 2023-03-31 |
 | [Dami Duro \- Spotify Singles](https://open.spotify.com/track/3OsXnXDO9gIb0L8t4nHhGy) | [Victony](https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG) | [Dami Duro \- Spotify Singles](https://open.spotify.com/album/4cr6Z3CYq1o0r9hsKKNNtE) | 3:20 | 2022-10-28 | 2023-04-15 |
 | [Dance](https://open.spotify.com/track/3JA0kbj6KphgPEEUbA0oCK) | [Yartti](https://open.spotify.com/artist/0LIv7IHdHv0BDOmwSJvHa1) | [Dance](https://open.spotify.com/album/0kBF3qqZJXTShw1ciBy2nz) | 2:29 | 2024-09-27 | 2024-11-08 |
@@ -1162,6 +1162,7 @@
 | [Vitamin D](https://open.spotify.com/track/38wwH8rLOM07KQ2iYscUiY) | [3rty](https://open.spotify.com/artist/1tf6tPWbSTGpFgNo9IAP8U), [WeTalkSound](https://open.spotify.com/artist/5kPbvgX78vvZPQLrHHhf1w) | [Vitamin D / Dey Play](https://open.spotify.com/album/5ZR8Ae56tRPjiEB2fOGt4h) | 3:07 | 2024-03-29 | 2024-04-05 |
 | [Wa Ba Milo](https://open.spotify.com/track/7enpwC4JCOV84YREv5XZnC) | [X1N0](https://open.spotify.com/artist/5WmSHsUDaF0rdgixO9wL05) | [INGENIOUS](https://open.spotify.com/album/5vrk8X7e8p1JAu6HPWZDU0) | 2:29 | 2023-11-24 | 2023-12-02 |
 | [Wait](https://open.spotify.com/track/2jbGtizHpszkUJnMJOAj64) | [Genio Bambino](https://open.spotify.com/artist/3KwukNCo4MbjbgbvrVqLP0), [Cruel Santino](https://open.spotify.com/artist/15GgEOJiFyjQm4tZ4D7qih) | [Wait](https://open.spotify.com/album/6uHC38yfv6s3RI8Lv0Vm2Z) | 2:58 | 2025-11-14 | 2026-08-03 |
+| [Waiting](https://open.spotify.com/track/48oiXoLzNSf7pvOax2jbr7) | [TillDayBreak](https://open.spotify.com/artist/0YK53jXwHUVKcqv3airlZj), [Dwin, The Stoic](https://open.spotify.com/artist/4G4MrV1YIxHLGXRlhrIPmC) | [Waiting](https://open.spotify.com/album/3gG0NgVYtVK6IBhEw8Lw3W) | 2:58 | 2026-12-04 |  |
 | [Wake Up](https://open.spotify.com/track/6lymDMoeOs8GHutXElZTSn) | [Nu Fvnk](https://open.spotify.com/artist/30XGohmPXRz344ZBt74x2R) | [Wake Up](https://open.spotify.com/album/6tThUvsa9NTLfdkFV2S7I3) | 1:26 | 2022-09-09 | 2022-09-30 |
 | [Wanna Dance](https://open.spotify.com/track/0aRnRPkcyjqw3IeKiZlSFG) | [Kida Kudz](https://open.spotify.com/artist/4wrFUdBKN4RBMtC3ZoLVdw) | [Wanna Dance](https://open.spotify.com/album/6FxgQ6RHEDhRhHNR899ddv) | 3:11 | 2023-12-08 | 2024-06-21 |
 | [Wassup!](https://open.spotify.com/track/0B6YlVI0TBMsh3iSfikWLo) | [Sinachi](https://open.spotify.com/artist/3Oo9PudiVUZjuCdJBBn4si), [Oshunda](https://open.spotify.com/artist/3EcVhJ5cGXTuufus6nko8C) | [Wassup!](https://open.spotify.com/album/6pKion8as4IjwIEE3xXOGn) | 1:59 | 2025-01-31 | 2025-08-27 |

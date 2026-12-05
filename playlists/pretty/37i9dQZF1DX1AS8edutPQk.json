@@ -1,12 +1,12 @@
 {
   "description": "Sit back and relax by listening to piano renditions of your favorite Disney songs.",
-  "num_followers": 171374,
+  "num_followers": 171381,
   "original_name": "Disney Piano",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACdpHSaSkcALiIppL0NdIeglq84s",
+  "snapshot_id": "AAAAANJ12OHXylfmFljNirC+0pO7V5VJ",
   "tracks": [
     {
       "added_at": "2026-06-18 19:02:08",
@@ -143,6 +143,26 @@
       "duration_ms": 292826,
       "name": "I See the Light",
       "url": "https://open.spotify.com/track/6IpiDT8fjPfNshau0f9KiY"
+    },
+    {
+      "added_at": "2026-12-04 23:00:29",
+      "album": {
+        "name": "Disney Peaceful Piano: Holiday",
+        "url": "https://open.spotify.com/album/4lI72R566Md6rfdPAOtRFJ"
+      },
+      "artists": [
+        {
+          "name": "Disney Peaceful Piano",
+          "url": "https://open.spotify.com/artist/5lmSBamD6zMcpHPqPpwmwN"
+        },
+        {
+          "name": "Disney",
+          "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO"
+        }
+      ],
+      "duration_ms": 164211,
+      "name": "Do You Want to Build a Snowman?",
+      "url": "https://open.spotify.com/track/2dYsV2pYrEcnrhpGPtJz4H"
     },
     {
       "added_at": "2026-06-18 19:02:08",
@@ -335,6 +355,26 @@
       "duration_ms": 241673,
       "name": "Let It Go",
       "url": "https://open.spotify.com/track/1rn2BdSE3eMh5UagUT91Ia"
+    },
+    {
+      "added_at": "2026-12-04 23:00:29",
+      "album": {
+        "name": "Disney Peaceful Piano: Holiday",
+        "url": "https://open.spotify.com/album/4lI72R566Md6rfdPAOtRFJ"
+      },
+      "artists": [
+        {
+          "name": "Disney Peaceful Piano",
+          "url": "https://open.spotify.com/artist/5lmSBamD6zMcpHPqPpwmwN"
+        },
+        {
+          "name": "Disney",
+          "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO"
+        }
+      ],
+      "duration_ms": 179444,
+      "name": "Ring in the Season",
+      "url": "https://open.spotify.com/track/4EPhn7t0rwqUe6JHjBasmp"
     },
     {
       "added_at": "2026-06-18 19:02:08",
@@ -925,6 +965,26 @@
       "url": "https://open.spotify.com/track/3PaDJuJpMegwoZXFyQEt6C"
     },
     {
+      "added_at": "2026-12-04 23:00:29",
+      "album": {
+        "name": "Disney Peaceful Piano: Holiday",
+        "url": "https://open.spotify.com/album/4lI72R566Md6rfdPAOtRFJ"
+      },
+      "artists": [
+        {
+          "name": "Disney Peaceful Piano",
+          "url": "https://open.spotify.com/artist/5lmSBamD6zMcpHPqPpwmwN"
+        },
+        {
+          "name": "Disney",
+          "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO"
+        }
+      ],
+      "duration_ms": 169677,
+      "name": "Rockin' Around the Christmas Tree",
+      "url": "https://open.spotify.com/track/13B0mgNEHhZSJkTxaKBTPG"
+    },
+    {
       "added_at": "2026-06-18 19:02:08",
       "album": {
         "name": "Disney Peaceful Piano: Blissful",
@@ -1159,6 +1219,26 @@
       "duration_ms": 200218,
       "name": "Someday",
       "url": "https://open.spotify.com/track/2Gp4snGHYn6rx4ivMrsvPy"
+    },
+    {
+      "added_at": "2026-12-04 23:00:29",
+      "album": {
+        "name": "Disney Peaceful Piano: Holiday",
+        "url": "https://open.spotify.com/album/4lI72R566Md6rfdPAOtRFJ"
+      },
+      "artists": [
+        {
+          "name": "Disney Peaceful Piano",
+          "url": "https://open.spotify.com/artist/5lmSBamD6zMcpHPqPpwmwN"
+        },
+        {
+          "name": "Disney",
+          "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO"
+        }
+      ],
+      "duration_ms": 240462,
+      "name": "As Long As There's Christmas",
+      "url": "https://open.spotify.com/track/5JmULhQZ4LEWGhK5Y6BTFG"
     },
     {
       "added_at": "2026-06-18 19:02:08",
@@ -1551,6 +1631,26 @@
       "duration_ms": 158806,
       "name": "All Is Found",
       "url": "https://open.spotify.com/track/7q3qsU8mNnr1pANByJoQWK"
+    },
+    {
+      "added_at": "2026-12-04 23:00:29",
+      "album": {
+        "name": "Disney Peaceful Piano: Holiday",
+        "url": "https://open.spotify.com/album/4lI72R566Md6rfdPAOtRFJ"
+      },
+      "artists": [
+        {
+          "name": "Disney Peaceful Piano",
+          "url": "https://open.spotify.com/artist/5lmSBamD6zMcpHPqPpwmwN"
+        },
+        {
+          "name": "Disney",
+          "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO"
+        }
+      ],
+      "duration_ms": 242636,
+      "name": "What's This?",
+      "url": "https://open.spotify.com/track/5Nw2nIx6YF38GCfRuDk8IO"
     },
     {
       "added_at": "2026-08-21 04:00:28",

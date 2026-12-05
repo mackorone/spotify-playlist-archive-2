@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 
 > This week's top new releases, including Jul, Helene Fischer, GIMS, Mike Candys, Dardan, Paula Hartmann & many more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,568 likes - 91 songs - 4 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,587 likes - 91 songs - 4 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 | 7 | [Back Again](https://open.spotify.com/track/3fs7jjd1vPFdWg1AW8gacu) | [Mike Candys](https://open.spotify.com/artist/24Sxfn1uAoJmuR9N72drt9) | [Back Again](https://open.spotify.com/album/3LPE78WQjT8uMO7tohA7Zg) | 2:15 |
 | 8 | [GTA](https://open.spotify.com/track/5wjqQKpt2dCj5bEKn5zZJn) | [LACAZETTE](https://open.spotify.com/artist/7rBed6Ya7Hwa2fXbh5btJE), [Ski Aggu](https://open.spotify.com/artist/6CP5wWvO8oIxedESJNCN4H) | [GTA](https://open.spotify.com/album/4hQRvv27JwMJIS82WnczDm) | 1:52 |
 | 9 | [Don't You Know](https://open.spotify.com/track/4yZ3GHht8KiN6MBjJJDW3Q) | [Shindy](https://open.spotify.com/artist/5j21TGkrNEAJe3gG9VlS34), [Dardan](https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp) | [Blüte 2](https://open.spotify.com/album/0p8ffjfUhti3FSuXSMKmyb) | 1:54 |
-| 10 | [VOGUE](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
+| 10 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
 | 11 | [die 4 u](https://open.spotify.com/track/1vDMIImTRiclzKGljF9Upk) | [Cloudy June](https://open.spotify.com/artist/5sBBS3CQNPDzmuTJjYwnpa) | [die 4 u](https://open.spotify.com/album/2pDMvihM2WBprDmx4kkHQa) | 3:06 |
 | 12 | [left/right](https://open.spotify.com/track/2RoT7cCsrJXD61qE5VWzLV) | [LAVINIA](https://open.spotify.com/artist/3VASiWHuSkZzujob6UXob6), [Ely Oaks](https://open.spotify.com/artist/2MdFJmUQf3ckA99IhFF9my) | [left/right](https://open.spotify.com/album/1k05g2mdEz0kqr7n0gSKD4) | 1:55 |
 | 13 | [nekromantik!](https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [WOR$T GIRL IN AMERICA / wor$t man in america](https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA) | 3:12 |
@@ -26,7 +26,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 | 16 | [Du & ig Bebe](https://open.spotify.com/track/73svQspg05WJgQ8tcfdIu5) | [Jule X](https://open.spotify.com/artist/1TSeKOGQXY1ERc745kFTJ0) | [Du & ig Bebe](https://open.spotify.com/album/5lfv32L6iT8Xyhzan0DlNc) | 2:43 |
 | 17 | [SOLITAIRE](https://open.spotify.com/track/6XZXo92Y3QWKjIESnOttel) | [Alan Walker](https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN), [Khalid](https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny), [ERA](https://open.spotify.com/artist/4D0CepDROoLM09ht1sM5cu) | [SOLITAIRE](https://open.spotify.com/album/09yrgJhGBvAVdkblU1GuzJ) | 3:29 |
 | 18 | [NO LOVE](https://open.spotify.com/track/6yhGsx1ET7fUex2i0eskcM) | [RK](https://open.spotify.com/artist/2s7fZ34RK8RUJQ2ewsh6I5), [Gazo](https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I) | [NO LOVE](https://open.spotify.com/album/3elCd6u6CV3bC1kvgiokmT) | 3:15 |
-| 19 | [Tilt !](https://open.spotify.com/track/2MG43BjnZcOxPGmMq2W58C) | [Peter Fox](https://open.spotify.com/artist/6rqlONGmPuP2wJVSfliLBI), [2nd Movement](https://open.spotify.com/artist/5DCgpyMu3ZltrfnFEvSqcL) | [Tilt !](https://open.spotify.com/album/23JX2gKkp8WFbAz3ZVtEoq) | 3:26 |
+| 19 | [Tilt !](https://open.spotify.com/track/2MG43BjnZcOxPGmMq2W58C) | [Peter Fox](https://open.spotify.com/artist/6rqlONGmPuP2wJVSfliLBI), [2nd Movement](https://open.spotify.com/artist/5DCgpyMu3ZltrfnFEvSqcL) | [Tilt !](https://open.spotify.com/album/23JX2gKkp8WFbAz3ZVtEoq) | 3:19 |
 | 20 | [TAPER POTO](https://open.spotify.com/track/5CLdYQozg5y1GFPnC7vaNc) | [MAGIC SYSTEM](https://open.spotify.com/artist/6MvRVq0CtpQQlwnIiszV8F), [Tayc](https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60) | [TAPER POTO](https://open.spotify.com/album/3Fn4cFnKup5vNFRNyif87c) | 2:41 |
 | 21 | [Not Giving Up On Us](https://open.spotify.com/track/0qGaIVgJ1dzxyu03EEHv2a) | [Martin Garrix](https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ), [Aitana](https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25) | [Not Giving Up On Us](https://open.spotify.com/album/72HWLg50GDyo1xEBYxYajK) | 3:45 |
 | 22 | [crushed](https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS) | [Freya Skye](https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn) | [crushed](https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN) | 3:07 |

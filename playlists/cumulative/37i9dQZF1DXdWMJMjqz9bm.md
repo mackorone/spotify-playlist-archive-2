@@ -4,7 +4,7 @@
 
 > a little rap, a little pop, a little country..\. sometimes\. BLACKBEAR on the cover.
 
-896 songs - 1 day 16 hr 51 min
+899 songs - 1 day 16 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -119,6 +119,7 @@
 | [Broccoli](https://open.spotify.com/track/3rZhRBdVQ2fTEM2ULOAwUL) | [Shelley FKA DRAM](https://open.spotify.com/artist/5M0lbkGluOPXLeFjApw8r8), [Lil Yachty](https://open.spotify.com/artist/6icQOAFXDZKsumw3YXyusw) | [Big Baby DRAM](https://open.spotify.com/album/7CHEC1kVstFUDPTxB3Hz2V) | 3:45 | 2022-04-04 | 2022-05-20 |
 | [Brokenhearted](https://open.spotify.com/track/3dsdUkF3ms4ORWKtEvNLEp) | [KAIRO](https://open.spotify.com/artist/74fcIBekHLf4hucCT3My0v) | [Return To Sender](https://open.spotify.com/album/3jOzdF8WPsqwUp9OznStfw) | 3:16 | 2022-10-21 | 2022-11-30 |
 | [Brokenhearted](https://open.spotify.com/track/48CPdX34zpCEvlJoALYvhO) | [KAIRO](https://open.spotify.com/artist/74fcIBekHLf4hucCT3My0v) | [Brokenhearted / Ready](https://open.spotify.com/album/2UUiCulADu8RPldHHm6icj) | 3:16 | 2022-10-21 | 2022-11-12 |
+| [brother](https://open.spotify.com/track/2wpvRL91B0ieEBO9h2lzsO) | [dempsey hope](https://open.spotify.com/artist/6ZzYOQMKYTj2lJeAitjSl7) | [brother](https://open.spotify.com/album/4ukWYnvDTep8myaZ1fO09a) | 2:05 | 2026-12-04 |  |
 | [BUCKLE UP](https://open.spotify.com/track/1O7cBHLXgkhH81A5Jax0mk) | [CROOK](https://open.spotify.com/artist/2MQIOKK2Z1vaRmtnFUyyUv) | [BUCKLE UP](https://open.spotify.com/album/38xoZjwstC5LlgHLTpoBQN) | 2:24 | 2022-07-22 | 2022-10-15 |
 | [Buggin](https://open.spotify.com/track/1wjHKZGLuZarl2lY16CQ1H) | [goodboy noah](https://open.spotify.com/artist/021wqpA4geq0mtJlARXjon) | [Buggin](https://open.spotify.com/album/3Vd2F2hoxhMSsEW0MlUZIP) | 2:11 | 2021-11-16 | 2022-02-26 |
 | [BULL IN A CHINA SHOP](https://open.spotify.com/track/75sJj5dLx4He3eS7EPPbId) | [Quinn XCII](https://open.spotify.com/artist/3ApUX1o6oSz321MMECyIYd) | [BULL IN A CHINA SHOP](https://open.spotify.com/album/5F7uSuXVoLqL4dzppS1NMA) | 2:19 | 2026-06-26 |  |
@@ -157,7 +158,7 @@
 | [clean my mess up](https://open.spotify.com/track/6LqQZF2TkWVMYFq7JovaNO) | [Astrus\*](https://open.spotify.com/artist/1CyAtnOmpHpo7OcTqkLMnR) | [clean my mess up](https://open.spotify.com/album/0XYR8nrUZRXVJ3ccsrnjPw) | 2:49 | 2022-06-03 | 2022-07-23 |
 | [Cliché](https://open.spotify.com/track/5qXhW0Eg8cUOHJo4e4zJUU) | [jvstblake](https://open.spotify.com/artist/5SxRN6YmVzqVecObct98Zj) | [Cliché](https://open.spotify.com/album/70stJrgmEDWyj2nzzbzLpR) | 2:33 | 2022-01-28 | 2022-03-26 |
 | [cliché](https://open.spotify.com/track/3aD33slymVwdEcdbKUBnDu) | [mgk](https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX) | [cliché](https://open.spotify.com/album/2zCyRKoQozz3iTdTi3o8mi) | 2:56 | 2025-05-27 | 2025-08-09 |
-| [Close Wasn't Close Enough](https://open.spotify.com/track/44es9ZVFGCVUdso6r89sWx) | [Faust](https://open.spotify.com/artist/6x9BPRtEh2kyfmotf4cSvZ) | [Close Wasn't Close Enough](https://open.spotify.com/album/0KtLOwACHoMcq48JYG6VC8) | 2:54 | 2026-11-20 |  |
+| [Close Wasn't Close Enough](https://open.spotify.com/track/44es9ZVFGCVUdso6r89sWx) | [Faust](https://open.spotify.com/artist/6x9BPRtEh2kyfmotf4cSvZ) | [Close Wasn't Close Enough](https://open.spotify.com/album/0KtLOwACHoMcq48JYG6VC8) | 2:54 | 2026-11-20 | 2026-12-05 |
 | [Cloudwatching](https://open.spotify.com/track/0hcfyhhz2zM0SnnZ6ISoCc) | [Belak](https://open.spotify.com/artist/2y83yKCgoia21m1ot4WxPL), [Powfu](https://open.spotify.com/artist/6bmlMHgSheBauioMgKv2tn) | [Cloudwatching](https://open.spotify.com/album/72mSCScfEkZYUfpKPHmGp1) | 2:55 | 2021-11-16 | 2022-02-26 |
 | [Clyde & Bonnie](https://open.spotify.com/track/3WtYZCuYuJ2COat7UhLbD3) | [Tai Verdes](https://open.spotify.com/artist/2kCO8LXN1usaOPL3iEE28I) | [HDTV](https://open.spotify.com/album/6TIzz9Z4n03E5USTDzBweS) | 2:04 | 2023-04-04 | 2024-06-01 |
 | [Cocoa Butter Kisses](https://open.spotify.com/track/0aMHIW1lqrulVCx0LLlr6a) | [Chance the Rapper](https://open.spotify.com/artist/1anyVhU62p31KFi8MEzkbf), [VIC MENSA](https://open.spotify.com/artist/27w1NoOLMX7tJMYqcetPyG), [Twista](https://open.spotify.com/artist/6vbY3hOaCAhC7VjucswgdS) | [Acid Rap](https://open.spotify.com/album/2VBcztE58pBKjIDS5oEgFh) | 5:07 | 2022-04-04 | 2022-05-20 |
@@ -181,6 +182,7 @@
 | [Crazy](https://open.spotify.com/track/6L23YXw4FINdMDgtvfgyL7) | [RMR](https://open.spotify.com/artist/0j1Pwmd6nuk0BXD1RqoHDw), [Ryan Lewis](https://open.spotify.com/artist/4myTppRgh0rojLxx8RycOp) | [Crazy](https://open.spotify.com/album/2UTVJGVZtWKYHBbor2lp6x) | 2:02 | 2023-03-03 | 2024-06-01 |
 | [Crazy](https://open.spotify.com/track/601m47xXoC3TFJuyEQ80VZ) | [Russ](https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS) | [Crazy](https://open.spotify.com/album/6jrUbwWMJR8APSS7D1iHq9) | 2:41 | 2025-05-16 | 2025-10-06 |
 | [crazy](https://open.spotify.com/track/7eapS72LGn58Bx6cQaj0h4) | [Zac Greer](https://open.spotify.com/artist/26Hx3p02bxJ4cLfua31zmz) | [crazy](https://open.spotify.com/album/7nRlK5EFYouK3XAMdKr5wi) | 2:37 | 2021-12-03 | 2022-02-26 |
+| [Crestfallen](https://open.spotify.com/track/3vMcTuNoWErMAaigXL5S1j) | [Bladee](https://open.spotify.com/artist/2xvtxDNInKDV4AvGmjw6d1) | [Sulfur Surfer 3Dlux](https://open.spotify.com/album/28HtcpuYr9fScRrchuy6tO) | 2:51 | 2026-12-04 |  |
 | [CRY](https://open.spotify.com/track/3MVCR2UGxXtvdhqFFEzmGX) | [Parker Jack](https://open.spotify.com/artist/5COD136qwj9wtuea78EGbF) | [CRY](https://open.spotify.com/album/5OKFXrFjt1N8adFAWpp3NZ) | 2:15 | 2025-08-18 | 2026-02-28 |
 | [Crying In Sunshine \(feat\. Arden Jones\)](https://open.spotify.com/track/5i2oYP9tEfmBjULYH1rM7u) | [Felly](https://open.spotify.com/artist/2848adRcxvgWNRcz1g1tQD), [Arden Jones](https://open.spotify.com/artist/3mMogqf2JyBUQZxFZlC79w) | [Crying In Sunshine \(feat\. Arden Jones\)](https://open.spotify.com/album/1gebTTFEpyP6zKhXhG60QI) | 3:16 | 2023-03-24 | 2024-06-01 |
 | [Cutlass \(ft\. ScHoolboy Q\)](https://open.spotify.com/track/6vBczVPPas3vqNDFX9u7q0) | [AUGUST 08](https://open.spotify.com/artist/2iB8eFB6flwQculkUrRssi), [ScHoolboy Q](https://open.spotify.com/artist/5IcR3N7QB1j6KBL8eImZ8m) | [Towards The Sun](https://open.spotify.com/album/57XXE3V0P60nJkG68roJiH) | 3:20 | 2022-05-20 | 2022-07-23 |
@@ -490,6 +492,7 @@
 | [Making Love to Morgan Wallen](https://open.spotify.com/track/7Ki2fTfTdDhqY2AY8muY5z) | [Limp Bizkit](https://open.spotify.com/artist/165ZgPlLkK7bf5bDoFc6Sb) | [Making Love to Morgan Wallen](https://open.spotify.com/album/5gnSTqbBS89Ekjl6urNeyM) | 4:09 | 2025-09-15 | 2026-05-23 |
 | [Man On The Moon](https://open.spotify.com/track/78T9DulqSBWqkaxczcGBfk) | [Kid Cudi](https://open.spotify.com/artist/0fA0VVWsXO9YnASrzqfmYu) | [Man On The Moon: The End Of Day \(Deluxe\)](https://open.spotify.com/album/2S8AWAM0nxyFy66YnUfIs3) | 3:30 | 2022-07-15 | 2022-08-06 |
 | [Manners](https://open.spotify.com/track/4YnKb0qfI6j56S0UiaewIC) | [Austin George](https://open.spotify.com/artist/5SVHLhz1Vv5m4xmkT4Pk6D) | [Manners](https://open.spotify.com/album/2C4Q3GT9PHp3UYIgSNJSVq) | 3:06 | 2022-09-09 | 2023-02-28 |
+| [mariposa](https://open.spotify.com/track/2fiYdcFEejUEyMowo3RBxs) | [juno](https://open.spotify.com/artist/5YfZjShz51htJsfQP0YceU) | [mariposa](https://open.spotify.com/album/1N5hizhLOPXCyE8wedqAEL) | 2:11 | 2026-12-04 |  |
 | [mary poppins](https://open.spotify.com/track/6lpkJzkIEYccYRLkbbVtLi) | [bbno$](https://open.spotify.com/artist/41X1TR6hrK8Q2ZCpp2EqCz) | [mary poppins](https://open.spotify.com/album/6vIDNFjqQIWuP7gxQ2OdKR) | 2:38 | 2025-06-06 | 2025-08-06 |
 | [Matador](https://open.spotify.com/track/58hnYlg8wf15n85yzeG7YK) | [brother sundance](https://open.spotify.com/artist/1AbcKIsIR4SV7pPdm0GRsd) | [Matador](https://open.spotify.com/album/40ulnbYUwlXLzlgV6wDYyE) | 2:50 | 2021-11-16 | 2022-02-19 |
 | [mathematics](https://open.spotify.com/track/14wlnbFSJj5VTK5c1cDQMQ) | [bbno$](https://open.spotify.com/artist/41X1TR6hrK8Q2ZCpp2EqCz) | [mathematics](https://open.spotify.com/album/0YoJg9rGP5vZI7sMC3vwhm) | 2:27 | 2022-04-08 | 2022-05-20 |

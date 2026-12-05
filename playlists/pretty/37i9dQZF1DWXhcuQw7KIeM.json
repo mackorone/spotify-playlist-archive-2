@@ -1,6 +1,6 @@
 {
   "description": "From the very deep spirit of the almighty North. ",
-  "num_followers": 603741,
+  "num_followers": 603817,
   "original_name": "Northern Spirits",
   "owner": {
     "name": "Spotify",
@@ -359,18 +359,18 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "The Path to Valhalla",
-        "url": "https://open.spotify.com/album/5sqkryWnUZtlOCWbE5h5CB"
+        "name": "Jaun Zuria",
+        "url": "https://open.spotify.com/album/6SgXHrTQdZSwkVg31WH409"
       },
       "artists": [
         {
-          "name": "Zergananda",
-          "url": "https://open.spotify.com/artist/17l0IpeSiUshT3GEQjbJKb"
+          "name": "Tartalo Music",
+          "url": "https://open.spotify.com/artist/7bKo8Jgp76YNToFednF7kT"
         }
       ],
-      "duration_ms": 290795,
-      "name": "The Path to Valhalla",
-      "url": "https://open.spotify.com/track/5Y0890ieCPQ7InnCOMbpYm"
+      "duration_ms": 149387,
+      "name": "Jaun Zuria",
+      "url": "https://open.spotify.com/track/1L1Dm4HuSKhWzxnqbXHW7Z"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -391,18 +391,18 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Jaun Zuria",
-        "url": "https://open.spotify.com/album/6SgXHrTQdZSwkVg31WH409"
+        "name": "The Path to Valhalla",
+        "url": "https://open.spotify.com/album/5sqkryWnUZtlOCWbE5h5CB"
       },
       "artists": [
         {
-          "name": "Tartalo Music",
-          "url": "https://open.spotify.com/artist/7bKo8Jgp76YNToFednF7kT"
+          "name": "Zergananda",
+          "url": "https://open.spotify.com/artist/17l0IpeSiUshT3GEQjbJKb"
         }
       ],
-      "duration_ms": 149387,
-      "name": "Jaun Zuria",
-      "url": "https://open.spotify.com/track/1L1Dm4HuSKhWzxnqbXHW7Z"
+      "duration_ms": 290795,
+      "name": "The Path to Valhalla",
+      "url": "https://open.spotify.com/track/5Y0890ieCPQ7InnCOMbpYm"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -667,22 +667,6 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Seidfylgjur",
-        "url": "https://open.spotify.com/album/6gFf0gVsTsA1gB3d1Whj8e"
-      },
-      "artists": [
-        {
-          "name": "R\u00fanahild",
-          "url": "https://open.spotify.com/artist/6B28AjXpmQglsDG2hHAwg3"
-        }
-      ],
-      "duration_ms": 260916,
-      "name": "Seidfylgjur",
-      "url": "https://open.spotify.com/track/0kyH6SWNBMNnBiK8R15dwl"
-    },
-    {
-      "added_at": "2026-10-19 15:51:47",
-      "album": {
         "name": "Galdr",
         "url": "https://open.spotify.com/album/5EIujAPdoMNJepCWvKA6Tn"
       },
@@ -699,6 +683,22 @@
       "duration_ms": 318213,
       "name": "Vindr",
       "url": "https://open.spotify.com/track/6zcPcvIJ1pf9eAdrWFHdgR"
+    },
+    {
+      "added_at": "2026-10-19 15:51:47",
+      "album": {
+        "name": "Seidfylgjur",
+        "url": "https://open.spotify.com/album/6gFf0gVsTsA1gB3d1Whj8e"
+      },
+      "artists": [
+        {
+          "name": "R\u00fanahild",
+          "url": "https://open.spotify.com/artist/6B28AjXpmQglsDG2hHAwg3"
+        }
+      ],
+      "duration_ms": 260916,
+      "name": "Seidfylgjur",
+      "url": "https://open.spotify.com/track/0kyH6SWNBMNnBiK8R15dwl"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -815,6 +815,22 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
+        "name": "Heimferd",
+        "url": "https://open.spotify.com/album/5dAyptaUEbbguT3AdoJ0nK"
+      },
+      "artists": [
+        {
+          "name": "Danheim",
+          "url": "https://open.spotify.com/artist/1J1DiyVfll4d0cos64VSZb"
+        }
+      ],
+      "duration_ms": 251513,
+      "name": "Heimferd",
+      "url": "https://open.spotify.com/track/3oXOQV8tTV9kxhRu1iQQOQ"
+    },
+    {
+      "added_at": "2026-10-19 15:51:47",
+      "album": {
         "name": "Shieldmaiden",
         "url": "https://open.spotify.com/album/2pEGtKClaD7eYWnzQgyWo2"
       },
@@ -835,22 +851,6 @@
       "duration_ms": 195514,
       "name": "Shieldmaiden",
       "url": "https://open.spotify.com/track/3GMwtVxonfUVbd9DnAUqFP"
-    },
-    {
-      "added_at": "2026-10-19 15:51:47",
-      "album": {
-        "name": "Heimferd",
-        "url": "https://open.spotify.com/album/5dAyptaUEbbguT3AdoJ0nK"
-      },
-      "artists": [
-        {
-          "name": "Danheim",
-          "url": "https://open.spotify.com/artist/1J1DiyVfll4d0cos64VSZb"
-        }
-      ],
-      "duration_ms": 251513,
-      "name": "Heimferd",
-      "url": "https://open.spotify.com/track/3oXOQV8tTV9kxhRu1iQQOQ"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -931,22 +931,6 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "The Loom",
-        "url": "https://open.spotify.com/album/1qFY5y13Go221ctiBh9yfj"
-      },
-      "artists": [
-        {
-          "name": "Anilah",
-          "url": "https://open.spotify.com/artist/3NLzz9ITW7kJHd5OZIeysW"
-        }
-      ],
-      "duration_ms": 433858,
-      "name": "The Loom",
-      "url": "https://open.spotify.com/track/0RXlC9M8kO5AMFdjUOYNgA"
-    },
-    {
-      "added_at": "2026-10-19 15:51:47",
-      "album": {
         "name": "Cyning",
         "url": "https://open.spotify.com/album/7rovqzFc7Vtb0XQBJiEgbo"
       },
@@ -959,6 +943,22 @@
       "duration_ms": 209536,
       "name": "The Green Knight",
       "url": "https://open.spotify.com/track/3a6eoJDZAEW7TtH5KsVljC"
+    },
+    {
+      "added_at": "2026-10-19 15:51:47",
+      "album": {
+        "name": "The Loom",
+        "url": "https://open.spotify.com/album/1qFY5y13Go221ctiBh9yfj"
+      },
+      "artists": [
+        {
+          "name": "Anilah",
+          "url": "https://open.spotify.com/artist/3NLzz9ITW7kJHd5OZIeysW"
+        }
+      ],
+      "duration_ms": 433858,
+      "name": "The Loom",
+      "url": "https://open.spotify.com/track/0RXlC9M8kO5AMFdjUOYNgA"
     },
     {
       "added_at": "2026-10-19 15:51:47",

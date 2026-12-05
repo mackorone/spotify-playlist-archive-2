@@ -771,6 +771,32 @@
     },
     {
       "album": {
+        "name": "Richmond Hill",
+        "url": "https://open.spotify.com/album/05lHqOdXJpB4WcFORuEUU8"
+      },
+      "artists": [
+        {
+          "name": "Masta Ace & Marco Polo",
+          "url": "https://open.spotify.com/artist/1qSvRXIiuE4WuRUhZtsFXA"
+        },
+        {
+          "name": "Masta Ace",
+          "url": "https://open.spotify.com/artist/1wo9h8DP7M0M1orKuGZgWv"
+        },
+        {
+          "name": "Marco Polo",
+          "url": "https://open.spotify.com/artist/3FQVWA8Owd6lje2nMg1qcl"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 34066,
+      "name": "Cartunes (Skit)",
+      "url": "https://open.spotify.com/track/74Hz8QxstpdJt8LKBXdL99"
+    },
+    {
+      "album": {
         "name": "Certified",
         "url": "https://open.spotify.com/album/22uaTFEEg8Orsei0457A6i"
       },
@@ -1002,7 +1028,7 @@
       ],
       "date_added": "2026-06-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 229230,
       "name": "Count Em Up",
       "url": "https://open.spotify.com/track/1iPKQjL5AgCF7lYxWhi0xC"
@@ -1372,7 +1398,7 @@
       ],
       "date_added": "2024-01-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 234466,
       "name": "Don't Touch That Phone",
       "url": "https://open.spotify.com/track/5XweTODWq5Fp93bcXVLYMq"
@@ -2426,7 +2452,7 @@
       ],
       "date_added": "2023-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 187800,
       "name": "Hold Up",
       "url": "https://open.spotify.com/track/31OZegULDzG3uE33Nl8iSw"
@@ -2676,7 +2702,7 @@
       ],
       "date_added": "2024-09-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 315369,
       "name": "Kartagina",
       "url": "https://open.spotify.com/track/1jzwJF5fHMx6TJMc9QTvYF"
@@ -2720,7 +2746,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 102000,
       "name": "Keep It Moving - Sprite Anthem",
       "url": "https://open.spotify.com/track/4f6MpUEFDQL3zteExKKDx1"
@@ -3236,7 +3262,7 @@
       ],
       "date_added": "2023-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 162951,
       "name": "Makin' Up",
       "url": "https://open.spotify.com/track/2WUUwYV7SmKgFXgKlgGPYJ"
@@ -4570,7 +4596,7 @@
       ],
       "date_added": "2026-04-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 275902,
       "name": "Still Love Her",
       "url": "https://open.spotify.com/track/2lCy6pDCwkIjJmpbbTAuss"

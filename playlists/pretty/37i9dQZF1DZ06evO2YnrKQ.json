@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 26822,
+  "num_followers": 26835,
   "original_name": "This Is Alexisonfire",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAABBmm4RlpDoQGZ2XYMJCrO4",
+  "snapshot_id": "axCxAAAAAAAyObC9QZH9m0uZFqHiUGBf",
   "tracks": [
     {
       "added_at": null,
@@ -276,9 +276,9 @@
           "url": "https://open.spotify.com/artist/53RsXctnNmj9oKXvcbvzI2"
         }
       ],
-      "duration_ms": 262093,
-      "name": "Side Walk When She Walks",
-      "url": "https://open.spotify.com/track/0ZQtCXF4oA6vz4W7A9iDT0"
+      "duration_ms": 311973,
+      "name": "Happiness by the Kilowatt",
+      "url": "https://open.spotify.com/track/1WkBlSjsAy200erfndrRU5"
     },
     {
       "added_at": null,
@@ -340,9 +340,9 @@
           "url": "https://open.spotify.com/artist/53RsXctnNmj9oKXvcbvzI2"
         }
       ],
-      "duration_ms": 311973,
-      "name": "Happiness by the Kilowatt",
-      "url": "https://open.spotify.com/track/1WkBlSjsAy200erfndrRU5"
+      "duration_ms": 262093,
+      "name": "Side Walk When She Walks",
+      "url": "https://open.spotify.com/track/0ZQtCXF4oA6vz4W7A9iDT0"
     },
     {
       "added_at": null,
@@ -443,8 +443,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Old Crows / Young Cardinals",
-        "url": "https://open.spotify.com/album/3vpl6HmqxL7hrwTRUv5zon"
+        "name": "Crisis (Bonus Tracks)",
+        "url": "https://open.spotify.com/album/2nNVfMFWChevVdrt8HYuuT"
       },
       "artists": [
         {
@@ -452,9 +452,9 @@
           "url": "https://open.spotify.com/artist/53RsXctnNmj9oKXvcbvzI2"
         }
       ],
-      "duration_ms": 201373,
-      "name": "Sons of Privilege",
-      "url": "https://open.spotify.com/track/5EjRUfxJXIj7jKGcbIymQ6"
+      "duration_ms": 255293,
+      "name": "Thrones",
+      "url": "https://open.spotify.com/track/5K7prEZuUXRJFJoecoOmuk"
     },
     {
       "added_at": null,
@@ -475,8 +475,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Crisis (Bonus Tracks)",
-        "url": "https://open.spotify.com/album/2nNVfMFWChevVdrt8HYuuT"
+        "name": "Old Crows / Young Cardinals",
+        "url": "https://open.spotify.com/album/3vpl6HmqxL7hrwTRUv5zon"
       },
       "artists": [
         {
@@ -484,9 +484,9 @@
           "url": "https://open.spotify.com/artist/53RsXctnNmj9oKXvcbvzI2"
         }
       ],
-      "duration_ms": 255293,
-      "name": "Thrones",
-      "url": "https://open.spotify.com/track/5K7prEZuUXRJFJoecoOmuk"
+      "duration_ms": 201373,
+      "name": "Sons of Privilege",
+      "url": "https://open.spotify.com/track/5EjRUfxJXIj7jKGcbIymQ6"
     },
     {
       "added_at": null,

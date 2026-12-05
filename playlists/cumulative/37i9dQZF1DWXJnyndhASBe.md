@@ -2,7 +2,7 @@
 
 ### [RAP GENERACJA](https://open.spotify.com/playlist/37i9dQZF1DWXJnyndhASBe)
 
-> Największe rapowe kawałki w tej chwili\. Cover: SVM!R
+> Największe rapowe kawałki w tej chwili\. Cover: SVM!R, Offset
 
 1,238 songs - 2 day 9 hr 54 min
 

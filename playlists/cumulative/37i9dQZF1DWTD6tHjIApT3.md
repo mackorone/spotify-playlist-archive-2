@@ -4,7 +4,7 @@
 
 > 日本の女性アーティストの歌を特集。A Collection of Songs by Japanese Women Vocalists\.  cover: スーパー登山部
 
-3,956 songs - 10 day 11 hr 32 min
+3,957 songs - 10 day 11 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1591,6 +1591,7 @@
 | [READY](https://open.spotify.com/track/5oXVRN6QDQCXRnKeR1NAXm) | [MONONKVL](https://open.spotify.com/artist/74wEL751mFGO8riAZadLmM) | [READY](https://open.spotify.com/album/00uQzIjKyIV5GEzBXIb5Os) | 3:47 | 2022-10-06 | 2022-10-19 |
 | [Ready To Say Goodbye \- feat\. Misi Ke](https://open.spotify.com/track/7kx2HMEHrRyi3nhlhnDGot) | [Fake Creators](https://open.spotify.com/artist/61QSgy6VGii6CLMcAGJ685), [LITE](https://open.spotify.com/artist/0TF6B1cp2QZXLE0NjhTMT9), [DE DE MOUSE](https://open.spotify.com/artist/1mZtAFuxFAgqmTCqfKLWoj), [Misi Ke](https://open.spotify.com/artist/4rH8xGMB4dEATlRJVzPCvl) | [Ready To Say Goodbye \(feat\. Misi Ke\)](https://open.spotify.com/album/2wSTNJxMq78DSnNemgrk2D) | 3:23 | 2023-04-04 | 2023-04-12 |
 | [Ready Yeah feat\. テークエム](https://open.spotify.com/track/200a9bXTSXdmGsuTVFo3lC) | [CHAMELEON LIME WHOOPIEPIE](https://open.spotify.com/artist/1uP5mPkWII7Tcxp7xtqPmj), [TAKE\-M](https://open.spotify.com/artist/2MyIIGdQqHZBcKt9PoG0QL) | [Whoop It Up](https://open.spotify.com/album/6KPOtMaqhWwI6nSKxeNghZ) | 3:46 | 2025-04-29 | 2025-05-07 |
+| [ReaL](https://open.spotify.com/track/5hvQhc2B5q5OH58Ps2TmWu) | [Soala](https://open.spotify.com/artist/5MBWJMHvKch5TJxUPNOVer) | [ReaL](https://open.spotify.com/album/2PaRNud0EEyGuM6lxGFExI) | 4:37 | 2026-12-01 |  |
 | [Real](https://open.spotify.com/track/12PjcI8oFB5aWb2Hi31HlR) | [まおた](https://open.spotify.com/artist/6IhcIUsBfU3iBMB87ShNTT) | [Real](https://open.spotify.com/album/0NQoJ7vkPzXFJMR2m9KwfL) | 3:37 | 2025-03-25 | 2025-04-02 |
 | [Reality](https://open.spotify.com/track/6NmXOBqYN96jb8qGubot2Z) | [Living Rita](https://open.spotify.com/artist/0ekt0GY3EGCsVugNHfBkHJ) | [Reality](https://open.spotify.com/album/4eEfNctnzXQ0lqKNgjnrw0) | 3:45 | 2022-07-14 | 2022-07-20 |
 | [Reaper](https://open.spotify.com/track/2KKa0QOBvPUlLxYh2xSTBZ) | [SennaRin](https://open.spotify.com/artist/05Thl0cxDfoKilfQ5Hwo7D) | [Reaper](https://open.spotify.com/album/6xRgl7P9n5KmNgNV70YaE8) | 3:08 | 2024-03-26 | 2024-05-07 |
@@ -3621,7 +3622,7 @@
 | [点灯](https://open.spotify.com/track/1x66l1vEQ7gl0I5zZWlKku) | [Toko Miura](https://open.spotify.com/artist/5nyjJRg5OdmKDdG2s9qljE) | [点灯](https://open.spotify.com/album/2E5Pq4Abnn7pBSotdqREqV) | 4:58 | 2022-07-21 | 2022-10-07 |
 | [無い!!!](https://open.spotify.com/track/2qJ9vKGkhTgLRwyTbGsR6V) | [P.G Good Taste](https://open.spotify.com/artist/3l0iEE7LO3AxNnHgnHHIrE), [864](https://open.spotify.com/artist/3koSLcLSVOcyZ2qElHpCNE) | [無い!!!](https://open.spotify.com/album/0GCaBrHqiLmoU3Us28ph1A) | 3:50 | 2022-10-11 | 2022-10-19 |
 | [無添加](https://open.spotify.com/track/6XjFPsbkATcM5XQP13WPMv) | [エルスウェア紀行](https://open.spotify.com/artist/6lWxoCU3pEVd1k3QuP2HVb) | [無添加](https://open.spotify.com/album/0BHc0krSxXLBO1LDLvuPs0) | 5:20 | 2023-05-16 | 2023-05-24 |
-| [煌めき](https://open.spotify.com/track/4f5Y1HJ7rigPnCDJSonwzS) | [Haku.](https://open.spotify.com/artist/5qJEtz7aC2nwA9LsjfkGVM) | [煌めき](https://open.spotify.com/album/1SMHURDMjPyDAn1IsvSvp0) | 3:29 | 2026-10-14 |  |
+| [煌めき](https://open.spotify.com/track/4f5Y1HJ7rigPnCDJSonwzS) | [Haku.](https://open.spotify.com/artist/5qJEtz7aC2nwA9LsjfkGVM) | [煌めき](https://open.spotify.com/album/1SMHURDMjPyDAn1IsvSvp0) | 3:29 | 2026-10-14 | 2026-12-05 |
 | [煌めく \- feat.AAAMYYY](https://open.spotify.com/track/7k5YjdvUH1siAzc7GEODy2) | [象眠舎](https://open.spotify.com/artist/7KSV9OZfpTakHP1o9uPFG6), [AAAMYYY](https://open.spotify.com/artist/5YCsKCBbhMHBKBh2MllF5d) | [煌めく \(feat.AAAMYYY\)](https://open.spotify.com/album/1EMYW5EJkkVOwfVtYHunJL) | 5:11 | 2023-09-12 | 2023-09-20 |
 | [煙たがられて feat\. 細野晴臣](https://open.spotify.com/track/2L48NZsLCdJUZDiqNMIwaK) | [Tomita Lab.](https://open.spotify.com/artist/0nmnnGl422TngJtYeEj5vD), [Haruomi Hosono](https://open.spotify.com/artist/370nbSkMB9kDWyTypwWYak) | [7+](https://open.spotify.com/album/6zqCDu9CpRqAgR8J9ZFmHc) | 3:49 | 2022-06-28 | 2022-07-06 |
 | [煙のジャンクション](https://open.spotify.com/track/1lZU2PKOokAeKaKnM6Bq6o) | [フレンズ](https://open.spotify.com/artist/7I045Ct8xfI1QlSYq4XuBh) | [煙のジャンクション](https://open.spotify.com/album/3cP0SOZpq6yfAXskh6itoK) | 3:25 | 2023-10-17 | 2023-10-25 |

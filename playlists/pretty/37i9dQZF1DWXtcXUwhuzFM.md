@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 
 > Uutta musaa tarjoilevat Averagekidluke & Vesala, NOTO, Lilja Lundén..\. ja moni muu  🎶
 
-[Spotify](https://open.spotify.com/user/spotify) - 109,312 likes - 52 songs - 2 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 109,328 likes - 52 songs - 2 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Yksin et oo](https://open.spotify.com/track/1Emv4UD667jfQnk4qrqndU) | [Averagekidluke](https://open.spotify.com/artist/6lFrRAoT64zvrLiL1edMhk), [Vesala](https://open.spotify.com/artist/5fyBhURKALJ81CC9X4DvZP) | [Yksin et oo](https://open.spotify.com/album/4YEoB9NEF8fQmaNQc3ANaG) | 2:59 |
 | 2 | [Suolaa ja tequilaa](https://open.spotify.com/track/1y7bEdgTbbcrneR4TGswMJ) | [NOTO](https://open.spotify.com/artist/3aXzx5ES0capjaDyvYsdRI) | [Suolaa ja tequilaa](https://open.spotify.com/album/53pllkHZBQUsRihsg37O01) | 2:25 |
-| 3 | [VOGUE](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
+| 3 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
 | 4 | [C8 \(feat\. Yrjänä\)](https://open.spotify.com/track/2UaSGi69ElpFBWE9FV3QQV) | [Ina](https://open.spotify.com/artist/6U0qpV1jByBImJl8oRFnlQ), [Yrjänä](https://open.spotify.com/artist/4CmFTG3y5YXHlV7vQ3jvH7) | [C8 \(feat\. Yrjänä\)](https://open.spotify.com/album/6FU3XYnj2fYVPGEP5lMWl4) | 2:39 |
 | 5 | [nekromantik!](https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [WOR$T GIRL IN AMERICA / wor$t man in america](https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA) | 3:12 |
 | 6 | [Sydänsuruvirasto](https://open.spotify.com/track/2PPRIvkiBPdaTnVesastZW) | [Lilja Lundén](https://open.spotify.com/artist/0wNcJZGfhunx6ws14pNya1) | [Epäluotettava kertoja](https://open.spotify.com/album/1tp3f07KieBQX2xPnn9ztW) | 2:58 |

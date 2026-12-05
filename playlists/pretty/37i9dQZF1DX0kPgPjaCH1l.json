@@ -1,6 +1,6 @@
 {
   "description": "Baba God, run am \ud83d\ude4f. \nCover: Pheelz",
-  "num_followers": 107786,
+  "num_followers": 107813,
   "original_name": "afro adura ",
   "owner": {
     "name": "Spotify",
@@ -335,22 +335,6 @@
     {
       "added_at": "2026-12-04 00:01:46",
       "album": {
-        "name": "ZUKO!",
-        "url": "https://open.spotify.com/album/7ALh95O2ioQV7a3sW4L2CG"
-      },
-      "artists": [
-        {
-          "name": "Fireboy DML",
-          "url": "https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY"
-        }
-      ],
-      "duration_ms": 193939,
-      "name": "ONE MAN REGIMENT",
-      "url": "https://open.spotify.com/track/5iPcWi1tJ4zes1bRlZP5Dj"
-    },
-    {
-      "added_at": "2026-12-04 00:01:46",
-      "album": {
         "name": "Instagram",
         "url": "https://open.spotify.com/album/0GyUBLiSgnRIMnV0H6bP8S"
       },
@@ -367,6 +351,22 @@
       "duration_ms": 140606,
       "name": "Instagram",
       "url": "https://open.spotify.com/track/1Ss5QjczHsdYkvNsiBmoqS"
+    },
+    {
+      "added_at": "2026-12-04 00:01:46",
+      "album": {
+        "name": "ZUKO!",
+        "url": "https://open.spotify.com/album/7ALh95O2ioQV7a3sW4L2CG"
+      },
+      "artists": [
+        {
+          "name": "Fireboy DML",
+          "url": "https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY"
+        }
+      ],
+      "duration_ms": 193939,
+      "name": "ONE MAN REGIMENT",
+      "url": "https://open.spotify.com/track/5iPcWi1tJ4zes1bRlZP5Dj"
     },
     {
       "added_at": "2026-12-04 00:01:46",
@@ -499,22 +499,6 @@
     {
       "added_at": "2026-12-04 00:01:46",
       "album": {
-        "name": "Many Things",
-        "url": "https://open.spotify.com/album/1yS7tbUsMdT1D1tcwGKNIe"
-      },
-      "artists": [
-        {
-          "name": "Zinoleesky",
-          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
-        }
-      ],
-      "duration_ms": 167881,
-      "name": "Many Things",
-      "url": "https://open.spotify.com/track/7rIHP8C7oHYONnJpLjVnAc"
-    },
-    {
-      "added_at": "2026-12-04 00:01:46",
-      "album": {
         "name": "CAPTAIN",
         "url": "https://open.spotify.com/album/5jqvO2VFTZ4n5MlE393wwT"
       },
@@ -527,6 +511,22 @@
       "duration_ms": 207123,
       "name": "I Alone",
       "url": "https://open.spotify.com/track/6D09vfVjCFlRxOGdmja0yp"
+    },
+    {
+      "added_at": "2026-12-04 00:01:46",
+      "album": {
+        "name": "Many Things",
+        "url": "https://open.spotify.com/album/1yS7tbUsMdT1D1tcwGKNIe"
+      },
+      "artists": [
+        {
+          "name": "Zinoleesky",
+          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
+        }
+      ],
+      "duration_ms": 167881,
+      "name": "Many Things",
+      "url": "https://open.spotify.com/track/7rIHP8C7oHYONnJpLjVnAc"
     },
     {
       "added_at": "2026-12-04 00:01:46",
@@ -627,18 +627,22 @@
     {
       "added_at": "2026-12-04 00:01:46",
       "album": {
-        "name": "MAFFIAN",
-        "url": "https://open.spotify.com/album/34MCeC9R3RzTxf3vzEJmWi"
+        "name": "Dealer",
+        "url": "https://open.spotify.com/album/3RShBBcnQmqfmBJgmfz3or"
       },
       "artists": [
         {
           "name": "Ayo Maff",
           "url": "https://open.spotify.com/artist/4kuHnKdDObYPKYPcyJC4f6"
+        },
+        {
+          "name": "Fireboy DML",
+          "url": "https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY"
         }
       ],
-      "duration_ms": 156428,
-      "name": "Are you there?",
-      "url": "https://open.spotify.com/track/10y7iW3rc8bzGbhAC3mNPA"
+      "duration_ms": 180594,
+      "name": "Dealer",
+      "url": "https://open.spotify.com/track/5Wxkvvb6pLky16pwq4gBI3"
     },
     {
       "added_at": "2026-12-04 00:01:46",
@@ -715,22 +719,18 @@
     {
       "added_at": "2026-12-04 00:01:46",
       "album": {
-        "name": "Dealer",
-        "url": "https://open.spotify.com/album/3RShBBcnQmqfmBJgmfz3or"
+        "name": "MAFFIAN",
+        "url": "https://open.spotify.com/album/34MCeC9R3RzTxf3vzEJmWi"
       },
       "artists": [
         {
           "name": "Ayo Maff",
           "url": "https://open.spotify.com/artist/4kuHnKdDObYPKYPcyJC4f6"
-        },
-        {
-          "name": "Fireboy DML",
-          "url": "https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY"
         }
       ],
-      "duration_ms": 180594,
-      "name": "Dealer",
-      "url": "https://open.spotify.com/track/5Wxkvvb6pLky16pwq4gBI3"
+      "duration_ms": 156428,
+      "name": "Are you there?",
+      "url": "https://open.spotify.com/track/10y7iW3rc8bzGbhAC3mNPA"
     },
     {
       "added_at": "2026-12-04 00:01:46",
@@ -1143,22 +1143,6 @@
     {
       "added_at": "2026-12-04 00:01:46",
       "album": {
-        "name": "Light",
-        "url": "https://open.spotify.com/album/6iHR6cIn5tlLFVIGOB3pH2"
-      },
-      "artists": [
-        {
-          "name": "Mohbad",
-          "url": "https://open.spotify.com/artist/0a8YNI8VHVPYKIPvCiJDxa"
-        }
-      ],
-      "duration_ms": 144100,
-      "name": "Sorry",
-      "url": "https://open.spotify.com/track/3a9mvqQDZxhahR05qaBlmJ"
-    },
-    {
-      "added_at": "2026-12-04 00:01:46",
-      "album": {
         "name": "High Tension",
         "url": "https://open.spotify.com/album/2tHeMvMbLAJnUWanq02jUV"
       },
@@ -1171,6 +1155,22 @@
       "duration_ms": 179080,
       "name": "Upgrade",
       "url": "https://open.spotify.com/track/4B8slHZUcFHu8ikY7EIvDt"
+    },
+    {
+      "added_at": "2026-12-04 00:01:46",
+      "album": {
+        "name": "Light",
+        "url": "https://open.spotify.com/album/6iHR6cIn5tlLFVIGOB3pH2"
+      },
+      "artists": [
+        {
+          "name": "Mohbad",
+          "url": "https://open.spotify.com/artist/0a8YNI8VHVPYKIPvCiJDxa"
+        }
+      ],
+      "duration_ms": 144100,
+      "name": "Sorry",
+      "url": "https://open.spotify.com/track/3a9mvqQDZxhahR05qaBlmJ"
     },
     {
       "added_at": "2026-12-04 00:01:46",
@@ -1227,22 +1227,6 @@
     {
       "added_at": "2026-12-04 00:01:46",
       "album": {
-        "name": "Peace",
-        "url": "https://open.spotify.com/album/1GGfruBunSIXTQgArMbzX9"
-      },
-      "artists": [
-        {
-          "name": "Mohbad",
-          "url": "https://open.spotify.com/artist/0a8YNI8VHVPYKIPvCiJDxa"
-        }
-      ],
-      "duration_ms": 206268,
-      "name": "Peace",
-      "url": "https://open.spotify.com/track/0ESoMa1oGHddkMeNodec7u"
-    },
-    {
-      "added_at": "2026-12-04 00:01:46",
-      "album": {
         "name": "On The Road",
         "url": "https://open.spotify.com/album/3Jf7CAW4GkcpfPpXfli4Oa"
       },
@@ -1255,6 +1239,22 @@
       "duration_ms": 170626,
       "name": "Pressure",
       "url": "https://open.spotify.com/track/5qXKP8mciCAtjLfr91LwVl"
+    },
+    {
+      "added_at": "2026-12-04 00:01:46",
+      "album": {
+        "name": "Peace",
+        "url": "https://open.spotify.com/album/1GGfruBunSIXTQgArMbzX9"
+      },
+      "artists": [
+        {
+          "name": "Mohbad",
+          "url": "https://open.spotify.com/artist/0a8YNI8VHVPYKIPvCiJDxa"
+        }
+      ],
+      "duration_ms": 206268,
+      "name": "Peace",
+      "url": "https://open.spotify.com/track/0ESoMa1oGHddkMeNodec7u"
     },
     {
       "added_at": "2026-12-04 00:01:46",
@@ -1307,26 +1307,6 @@
     {
       "added_at": "2026-12-04 00:01:46",
       "album": {
-        "name": "Adura",
-        "url": "https://open.spotify.com/album/0Q4hbbDXyxsSQz5wWUNMe1"
-      },
-      "artists": [
-        {
-          "name": "Mohbad",
-          "url": "https://open.spotify.com/artist/0a8YNI8VHVPYKIPvCiJDxa"
-        },
-        {
-          "name": "Bella Shmurda",
-          "url": "https://open.spotify.com/artist/7kK5badbqOjd8WlT2XWMeM"
-        }
-      ],
-      "duration_ms": 191193,
-      "name": "Adura",
-      "url": "https://open.spotify.com/track/1oK5IICHx1MLPdmvpA1V2j"
-    },
-    {
-      "added_at": "2026-12-04 00:01:46",
-      "album": {
         "name": "On The Road",
         "url": "https://open.spotify.com/album/3Jf7CAW4GkcpfPpXfli4Oa"
       },
@@ -1343,6 +1323,26 @@
       "duration_ms": 161920,
       "name": "Cry (with Black Sherif)",
       "url": "https://open.spotify.com/track/6Xec7VYM3Y98esBVd6VCPh"
+    },
+    {
+      "added_at": "2026-12-04 00:01:46",
+      "album": {
+        "name": "Adura",
+        "url": "https://open.spotify.com/album/0Q4hbbDXyxsSQz5wWUNMe1"
+      },
+      "artists": [
+        {
+          "name": "Mohbad",
+          "url": "https://open.spotify.com/artist/0a8YNI8VHVPYKIPvCiJDxa"
+        },
+        {
+          "name": "Bella Shmurda",
+          "url": "https://open.spotify.com/artist/7kK5badbqOjd8WlT2XWMeM"
+        }
+      ],
+      "duration_ms": 191193,
+      "name": "Adura",
+      "url": "https://open.spotify.com/track/1oK5IICHx1MLPdmvpA1V2j"
     },
     {
       "added_at": "2026-12-04 00:01:46",
@@ -1395,38 +1395,6 @@
     {
       "added_at": "2026-12-04 00:01:46",
       "album": {
-        "name": "Feel Good",
-        "url": "https://open.spotify.com/album/3SYYiw2TfVVlau3XAu5NHG"
-      },
-      "artists": [
-        {
-          "name": "Mohbad",
-          "url": "https://open.spotify.com/artist/0a8YNI8VHVPYKIPvCiJDxa"
-        }
-      ],
-      "duration_ms": 169813,
-      "name": "Feel Good",
-      "url": "https://open.spotify.com/track/0int0g8dikLn0uhd1b1iZu"
-    },
-    {
-      "added_at": "2026-12-04 00:01:46",
-      "album": {
-        "name": "Healing",
-        "url": "https://open.spotify.com/album/6NR3x6Epq5M7f07qkzaOMr"
-      },
-      "artists": [
-        {
-          "name": "Phyno",
-          "url": "https://open.spotify.com/artist/6acbdy69rtlv8m9EW31MYl"
-        }
-      ],
-      "duration_ms": 155454,
-      "name": "Healing",
-      "url": "https://open.spotify.com/track/4qp6UT9ZozI9JAtI5sAC13"
-    },
-    {
-      "added_at": "2026-12-04 00:01:46",
-      "album": {
         "name": "Intergalactic Dreams",
         "url": "https://open.spotify.com/album/3XlIAm2aT2MAfpmAuBjH5S"
       },
@@ -1443,6 +1411,46 @@
       "duration_ms": 124137,
       "name": "Imagine",
       "url": "https://open.spotify.com/track/6EtiudQ17HCJ0gLgrCo9Xi"
+    },
+    {
+      "added_at": "2026-12-04 00:01:46",
+      "album": {
+        "name": "Feel Good",
+        "url": "https://open.spotify.com/album/3SYYiw2TfVVlau3XAu5NHG"
+      },
+      "artists": [
+        {
+          "name": "Mohbad",
+          "url": "https://open.spotify.com/artist/0a8YNI8VHVPYKIPvCiJDxa"
+        }
+      ],
+      "duration_ms": 169813,
+      "name": "Feel Good",
+      "url": "https://open.spotify.com/track/0int0g8dikLn0uhd1b1iZu"
+    },
+    {
+      "added_at": "2026-12-04 00:01:46",
+      "album": {
+        "name": "Alafia (Peace)",
+        "url": "https://open.spotify.com/album/4CRMVk2PII9z2xZQcGLcMF"
+      },
+      "artists": [
+        {
+          "name": "Dapper",
+          "url": "https://open.spotify.com/artist/4IKVSEkZ9IT013SNvUaMlq"
+        },
+        {
+          "name": "L.A.X",
+          "url": "https://open.spotify.com/artist/6lNEt5LSOQRUFl43OnnHUL"
+        },
+        {
+          "name": "Balloranking",
+          "url": "https://open.spotify.com/artist/0GCgnG9YEbz5i9ASbvZNTP"
+        }
+      ],
+      "duration_ms": 155309,
+      "name": "Alafia (Peace)",
+      "url": "https://open.spotify.com/track/7uZoMqtZ5C7xDMVzF6QCIu"
     }
   ],
   "unique_name": "afro adura ",

@@ -12503,6 +12503,32 @@
     },
     {
       "album": {
+        "name": "Inhale",
+        "url": "https://open.spotify.com/album/5wD4YmHQryJbNnyLaZfQlE"
+      },
+      "artists": [
+        {
+          "name": "NGHTMRE",
+          "url": "https://open.spotify.com/artist/76M2Ekj8bG8W7X2nbx2CpF"
+        },
+        {
+          "name": "Arcando",
+          "url": "https://open.spotify.com/artist/0ycvq8upLhNmddPdQXhLOy"
+        },
+        {
+          "name": "Mougleta",
+          "url": "https://open.spotify.com/artist/4gmndqcVVyxmzgOunTiuAD"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215172,
+      "name": "Inhale",
+      "url": "https://open.spotify.com/track/6ioHfQTyEW4qrzH8vxJmch"
+    },
+    {
+      "album": {
         "name": "Bleach",
         "url": "https://open.spotify.com/album/3VXSmuGlhlCYmhA9mouesP"
       },

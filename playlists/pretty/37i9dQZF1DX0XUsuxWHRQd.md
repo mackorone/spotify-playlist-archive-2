@@ -4,18 +4,18 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0XUsuxWHRQd.md) - [plain]
 
 > New music from Don Toliver, Lil Baby and BossMan Dlow.
 
-[Spotify](https://open.spotify.com/user/spotify) - 15,436,727 likes - 50 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 15,435,215 likes - 50 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [VOGUE](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
+| 1 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
 | 2 | [Burn This Shit Down \(from GTAVI: The Album\)](https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb) | [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Burn This Shit Down \(from GTAVI: The Album\)](https://open.spotify.com/album/0jgRjaxbK29djrWFc8qcTN) | 4:20 |
 | 3 | [Ya Hit \(feat\. Drake, Travis Scott & Loe Shimmy\)](https://open.spotify.com/track/76jR5C9oKb1DJR3rab6dGV) | [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i), [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4), [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY), [Loe Shimmy](https://open.spotify.com/artist/6UIpxj5ggLdOebFVCOxVax) | [Ya Hit \(feat\. Drake, Travis Scott & Loe Shimmy\)](https://open.spotify.com/album/5KXRJdjRBZMPrmvt4EgXAd) | 3:34 |
 | 4 | [DONCHELLA](https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 2:52 |
 | 5 | [Most Highest](https://open.spotify.com/track/6gjEK2dfUFIEmq1rrQEmO8) | [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [FRESH \(Deluxe\)](https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP) | 3:30 |
 | 6 | [I Did](https://open.spotify.com/track/2LEMAgY1p14F1cwKu6mqaY) | [Offset](https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW) | [GMFU](https://open.spotify.com/album/0sjhU3kzHU2dfd6SVrzLIp) | 2:26 |
 | 7 | [COUNT UP](https://open.spotify.com/track/77er9Mx3nLca8RcfpGrgvv) | [Gunna](https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ) | [Grand Theft Auto VI: The Album](https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4) | 3:01 |
-| 8 | [NEW LIFE](https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:51 |
+| 8 | [NEW LIFE \(feat\. Ye\)](https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Ye](https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:51 |
 | 9 | [I LIKE IT \(feat\. Loe Shimmy\)](https://open.spotify.com/track/27OOVdqE1aZI6scIxeES0T) | [BigXthaPlug](https://open.spotify.com/artist/6qxpnaukVayrQn6ViNvu9I), [Loe Shimmy](https://open.spotify.com/artist/6UIpxj5ggLdOebFVCOxVax) | [BETTER OVER TIME](https://open.spotify.com/album/0Iccs76G7e4e403S9VRqiA) | 2:03 |
 | 10 | [Quebec](https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN) | [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4) | [HABIBTI \(FOMO\)](https://open.spotify.com/album/4gvyJRNQPBb1kOWqwZjUYI) | 2:10 |
 | 11 | [Mr\. Do Something](https://open.spotify.com/track/76NXZbJq6nsXOHR4iJDbZY) | [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [FRESH](https://open.spotify.com/album/1RijzUXg1jg93ghalGG7TP) | 2:50 |

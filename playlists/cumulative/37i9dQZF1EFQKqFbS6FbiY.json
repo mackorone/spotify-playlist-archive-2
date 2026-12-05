@@ -2711,6 +2711,24 @@
     },
     {
       "album": {
+        "name": "Sambax\u00e9 para o Brasil (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5LPDWp5C5U1dSdTwr1S88Y"
+      },
+      "artists": [
+        {
+          "name": "Sambax\u00e9",
+          "url": "https://open.spotify.com/artist/2Wxox3AX2F25unFIFFInDS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161175,
+      "name": "Casinha - Ao Vivo",
+      "url": "https://open.spotify.com/track/4A6YlAoOq2HgtPEXH5SjFQ"
+    },
+    {
+      "album": {
         "name": "Casinha (Ao Vivo)",
         "url": "https://open.spotify.com/album/4SqxPIr6CmZ62qzg0xXjzu"
       },
@@ -2722,7 +2740,7 @@
       ],
       "date_added": "2026-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 161175,
       "name": "Casinha - Ao Vivo",
       "url": "https://open.spotify.com/track/4SBbqL5L06Y4IMnBIVRjTI"

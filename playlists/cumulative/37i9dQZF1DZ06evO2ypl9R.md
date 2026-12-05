@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-100 songs - 8 hr 58 min
+101 songs - 9 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -78,7 +78,7 @@
 | [No Way](https://open.spotify.com/track/1munpHmR7jwdF2X7OJrZ9U) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Pyrography](https://open.spotify.com/album/0PHAAYBLx48pTXnYe5EsKH) | 6:01 | 2025-08-23 |  |
 | [Oia In Winter](https://open.spotify.com/track/6Rgn51oKJyCcjLQoPAAIrW) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Aquarian Moon](https://open.spotify.com/album/7L9DbyxlXNlTwrtsVBTYuy) | 4:21 | 2026-05-31 | 2026-06-03 |
 | [Plantation Earth](https://open.spotify.com/track/5ApNxXVJLVsCw6YFQmLJPm) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [INvite ONly](https://open.spotify.com/album/7ILkptkE77YgKwCq7Gkhxa) | 4:18 | 2025-06-28 |  |
-| [Poh's Devotion](https://open.spotify.com/track/5OcUpKX9VeYwbJp6i1e3aC) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Ache'](https://open.spotify.com/album/2lvRr5UqUBPPiDr80JFZP4) | 1:37 | 2026-03-08 |  |
+| [Poh's Devotion](https://open.spotify.com/track/5OcUpKX9VeYwbJp6i1e3aC) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Ache'](https://open.spotify.com/album/2lvRr5UqUBPPiDr80JFZP4) | 1:37 | 2026-03-08 | 2026-12-05 |
 | [Pride \- Main Mix](https://open.spotify.com/track/6g2O54hw97iNV0Y9kXdrAP) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY), [Nadirah Shakoor](https://open.spotify.com/artist/6NxIOj0bsCWjW5mJGDEFwy) | [Pride](https://open.spotify.com/album/6KV80D3ILcPYRKetKucQ68) | 6:28 | 2025-06-28 |  |
 | [Put It On \- Osunlade Club Mix](https://open.spotify.com/track/1SpdnBjTgVNmtjdmAHMR9K) | [Atjazz](https://open.spotify.com/artist/5E1HWPplEsztsh2zh1c9mH), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY), [Ernesto](https://open.spotify.com/artist/1whoHyyDCn7LqwFWdJjyqg) | [Osunlade vs Papa](https://open.spotify.com/album/5JwaDhx5S9k2pATGBgnbFv) | 7:52 | 2025-07-02 | 2025-07-06 |
 | [Recovery Music](https://open.spotify.com/track/6oDQIpokadWkrJk3t5V6zB) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY), [Mike Steva](https://open.spotify.com/artist/4hI9hUPsu9oDID6Sk9JFV6) | [The Quieter You Become, the More You Hear](https://open.spotify.com/album/4wbEw7e3nKisTnmXUaVGEO) | 4:47 | 2025-06-28 |  |
@@ -107,6 +107,7 @@
 | [We Can Change This World \- Yoruba Soul Mix](https://open.spotify.com/track/7peX22FQZymDyGq2a7e1ZR) | [Dj Spinna](https://open.spotify.com/artist/44E0JWHttieVoD6vUHWoa2), [Heavy](https://open.spotify.com/artist/4k504xMp2InbnaJP0qyFX0), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Osunlade vs Papa](https://open.spotify.com/album/5JwaDhx5S9k2pATGBgnbFv) | 7:06 | 2025-06-28 | 2025-07-08 |
 | [What Gets You High?](https://open.spotify.com/track/1fiXqAJ376nJ5rRfjDNW6c) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Dionne / What Gets You High?](https://open.spotify.com/album/1YZPa1oZN6tpuPCt26V15H) | 3:59 | 2025-06-28 |  |
 | [Wut IZ Style?](https://open.spotify.com/track/1mwMaWjLGCRehwM1f6FZdn) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [INvite ONly](https://open.spotify.com/album/7ILkptkE77YgKwCq7Gkhxa) | 9:27 | 2025-06-28 |  |
+| [You don't love me](https://open.spotify.com/track/0EGn0qaFRLG3uwToHFZ1nt) | [Gabriele Poso](https://open.spotify.com/artist/2yApCA4GzuGb9oDS5I5Fjp), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Roots Of Soul](https://open.spotify.com/album/3MQm9RexAcc6GiIMAYW8ej) | 3:15 | 2026-12-05 |  |
 | [YOUniversal Love](https://open.spotify.com/track/7fLfJbK21ZnYy5dzzSK9Jr) | [Atjazz](https://open.spotify.com/artist/5E1HWPplEsztsh2zh1c9mH), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Starbase 17](https://open.spotify.com/album/4aT3UTD8y8mFbDzONNlkHg) | 6:15 | 2026-01-20 |  |
 
 \*This playlist was first scraped on 2025-06-28. Prior content cannot be recovered.

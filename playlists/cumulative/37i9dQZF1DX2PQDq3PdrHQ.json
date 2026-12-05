@@ -422,7 +422,7 @@
       ],
       "date_added": "2022-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 120348,
       "name": "a soft storm",
       "url": "https://open.spotify.com/track/0DXnOFTqbfl1pfddteGhs8"
@@ -3139,6 +3139,24 @@
     },
     {
       "album": {
+        "name": "crimson",
+        "url": "https://open.spotify.com/album/64KfYQkFkqOhiNgdushgLX"
+      },
+      "artists": [
+        {
+          "name": "captain dreams",
+          "url": "https://open.spotify.com/artist/3RdPsxA98stLNIsTZlfywe"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "crimson",
+      "url": "https://open.spotify.com/track/0yFeNGokGtFt5QYgYBc4O0"
+    },
+    {
+      "album": {
         "name": "crinkled sheets",
         "url": "https://open.spotify.com/album/0CgSvSIIqWTkxcRXk3RJhG"
       },
@@ -5491,6 +5509,24 @@
     },
     {
       "album": {
+        "name": "floating down",
+        "url": "https://open.spotify.com/album/26aTCkMGrz9qd314QCsg66"
+      },
+      "artists": [
+        {
+          "name": "hushpapi",
+          "url": "https://open.spotify.com/artist/7wNCIjvREOe3XzXiykYwOU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141514,
+      "name": "floating down",
+      "url": "https://open.spotify.com/track/3gSynDjL3mmgJBf5TIlWal"
+    },
+    {
+      "album": {
         "name": "Floating Forest",
         "url": "https://open.spotify.com/album/4WYYiK654I2BPtYYXEIMpH"
       },
@@ -7414,6 +7450,24 @@
       "duration_ms": 135529,
       "name": "In Dreams",
       "url": "https://open.spotify.com/track/5yIWddfakTzZeObu2nrGhi"
+    },
+    {
+      "album": {
+        "name": "in my dreams",
+        "url": "https://open.spotify.com/album/1wguj0g9qFajGeuTrwbRxP"
+      },
+      "artists": [
+        {
+          "name": "afk",
+          "url": "https://open.spotify.com/artist/29Xl84PNW154iIVrdVe2mN"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128000,
+      "name": "in my dreams",
+      "url": "https://open.spotify.com/track/3aJ2MidfXQALcDS0g4UUBr"
     },
     {
       "album": {
@@ -11399,6 +11453,24 @@
     },
     {
       "album": {
+        "name": "nuit profonde",
+        "url": "https://open.spotify.com/album/6An0pPYxZkaqxD2D3jfhs7"
+      },
+      "artists": [
+        {
+          "name": "jean opal",
+          "url": "https://open.spotify.com/artist/4vSheQ1c3KW4v7MOrPE7ql"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151710,
+      "name": "nuit profonde",
+      "url": "https://open.spotify.com/track/3P3bxsFaZMW9craJ8vrzya"
+    },
+    {
+      "album": {
         "name": "Oasis",
         "url": "https://open.spotify.com/album/6jXeG48KoyMfPYDJ4AQ0wv"
       },
@@ -13100,6 +13172,24 @@
       "duration_ms": 186985,
       "name": "Restful",
       "url": "https://open.spotify.com/track/4XJQbfmfevObU4MHU6ldhv"
+    },
+    {
+      "album": {
+        "name": "Resurface",
+        "url": "https://open.spotify.com/album/3QwlasMV1qRh53n5g6ccaa"
+      },
+      "artists": [
+        {
+          "name": "NSW Kenny",
+          "url": "https://open.spotify.com/artist/7rAgjCQMN8VOaqHzdKESzr"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138000,
+      "name": "Resurface",
+      "url": "https://open.spotify.com/track/49pv1QLlj7Z4SJfpKH4gg6"
     },
     {
       "album": {
@@ -14903,6 +14993,24 @@
     },
     {
       "album": {
+        "name": "sosoon",
+        "url": "https://open.spotify.com/album/1JFiGTmY7byb7laTzG2fDG"
+      },
+      "artists": [
+        {
+          "name": "Prithvi",
+          "url": "https://open.spotify.com/artist/4GKyEHBQxZKcVESiIggVaU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176000,
+      "name": "sosoon",
+      "url": "https://open.spotify.com/track/7Kt87xwsDRkqj9KyI4CsaD"
+    },
+    {
+      "album": {
         "name": "Soul of Serenity",
         "url": "https://open.spotify.com/album/2RHRLJNULTY4nrxWdoleeT"
       },
@@ -14962,6 +15070,24 @@
       "duration_ms": 143923,
       "name": "space mission",
       "url": "https://open.spotify.com/track/4xocKxe84rTS64xo1E17CY"
+    },
+    {
+      "album": {
+        "name": "speak french",
+        "url": "https://open.spotify.com/album/1roZaip7ZqKkifm4n4Jqok"
+      },
+      "artists": [
+        {
+          "name": "filmy",
+          "url": "https://open.spotify.com/artist/0YysDEbyI5EtHplEjHsMI4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150000,
+      "name": "speak french",
+      "url": "https://open.spotify.com/track/2eiPQWIR8XGk2FtrhSJck4"
     },
     {
       "album": {
@@ -17080,6 +17206,24 @@
       "duration_ms": 126000,
       "name": "Under the Moon",
       "url": "https://open.spotify.com/track/2f1ksx2y6I207HVlilYBBZ"
+    },
+    {
+      "album": {
+        "name": "under the moonlight",
+        "url": "https://open.spotify.com/album/1INudUSxHRcQhCO0lLtGsF"
+      },
+      "artists": [
+        {
+          "name": "another night",
+          "url": "https://open.spotify.com/artist/4jnXjSSUawBRoBGYAFYyGH"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153488,
+      "name": "under the moonlight",
+      "url": "https://open.spotify.com/track/0yIaxc8bIHKQEBhRw2qzeB"
     },
     {
       "album": {

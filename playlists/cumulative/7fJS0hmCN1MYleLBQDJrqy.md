@@ -4,7 +4,7 @@
 
 > De beste Studenten Hits 2026 op één plek! 🍻 Dé ultieme playlist voor je huisfeest of de kroeg\. Vol met de beste Nederpop, kroegenhits, meezingers en de hardste tracks van Bankzitters, Antoon, Turfy Gang en Roxy Dekker\. 🎤🔥 Cover: Roxy Dekker
 
-277 songs - 12 hr 28 min
+278 songs - 12 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -119,6 +119,7 @@
 | [Hey DJ](https://open.spotify.com/track/5XpOirYCo6qMxAuC2LPs7x) | [Def](https://open.spotify.com/artist/7xSvzzpRGlGKyXVOI6IeWk), [brittneySGAT](https://open.spotify.com/artist/2Jn6vhCVYekLnLrDBXpfny) | [Hey DJ](https://open.spotify.com/album/2v9ZXJx8pxIcvDzSQSBM1v) | 1:48 | 2026-10-23 |  |
 | [Hier Mag Alles](https://open.spotify.com/track/45EKfvWwZMfBT0jnjgRo5S) | [Donnie](https://open.spotify.com/artist/2ylIKKdMukkuprCgY4ZDFE), [Marco Schuitmaker](https://open.spotify.com/artist/5kukvi4C18gvtXbDS1eKjQ) | [Hier Mag Alles](https://open.spotify.com/album/2ibr4XFCe3a6fdrTOeWogY) | 3:15 | 2026-05-19 |  |
 | [Hoe Het Is](https://open.spotify.com/track/7osE6MJVDWyX9XUVC7Q242) | [Roxy Dekker](https://open.spotify.com/artist/6YznhKZUZFVr418x7OUi3z), [Idaly](https://open.spotify.com/artist/1EYdbYpGAuJy6uZo4sVMoM), [Ronnie Flex](https://open.spotify.com/artist/5eir5zFJpES4j7gsymbVyl) | [Hoe Het Is](https://open.spotify.com/album/1Aws29gVZW0pvOZtx1aMlC) | 2:31 | 2025-07-18 |  |
+| [Hoe Ik Je Loev \(CRUSH\)](https://open.spotify.com/track/2qoa8BDGy8kiW2GsPiQcLU) | [Kris Kross Amsterdam](https://open.spotify.com/artist/4LcUpNlXFEleaLlelmkv2R), [Carel](https://open.spotify.com/artist/5qbldCiZAkn2KfwyUfithX), [Jonna Fraser](https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg) | [Hoe Ik Je Loev \(CRUSH\)](https://open.spotify.com/album/72OEaD0vFVuyOFrEk52kpN) | 2:04 | 2026-12-04 |  |
 | [Hondenpoep](https://open.spotify.com/track/4avasvst2z1Rp9JtDCdwJR) | [Luca St](https://open.spotify.com/artist/0UUJ3EwkYGvjoIaVlnF6CN) | [Hondenpoep](https://open.spotify.com/album/4XZ6LieqRsaCfDDCijgP5z) | 2:04 | 2025-07-18 | 2026-02-11 |
 | [Hoodini](https://open.spotify.com/track/4vNNkabzgxPmvUqaLd0RgB) | [Nachtdienst](https://open.spotify.com/artist/3064mDVay7KaKF8TyuD8kw), [Daaf](https://open.spotify.com/artist/04rlEGOdxYkuwXsjB9SlnZ) | [Hoodini](https://open.spotify.com/album/7uJCm0jgU41Vk92wj7QN1R) | 2:40 | 2025-07-18 |  |
 | [Hoog](https://open.spotify.com/track/60p06WUwnHKy4vB1QzVIog) | [Trobi](https://open.spotify.com/artist/0MBLQbpbPvJ4oXM0Cj4aKR), [KA](https://open.spotify.com/artist/7DpYMZzVNrjqw1geHziUEd), [Yade Lauren](https://open.spotify.com/artist/2YkP9pfIZ6hJKeuppuz8qT) | [Kameleon](https://open.spotify.com/album/0gA7TgT0bz0hBgsUOevoKz) | 2:38 | 2026-05-19 |  |

@@ -1,6 +1,6 @@
 {
   "description": "Club classics from the homeland of dance music.",
-  "num_followers": 392923,
+  "num_followers": 393007,
   "original_name": "Ibiza Classics",
   "owner": {
     "name": "Spotify",
@@ -1215,22 +1215,6 @@
     {
       "added_at": "2024-03-22 15:59:52",
       "album": {
-        "name": "Domino Remixes",
-        "url": "https://open.spotify.com/album/70AZz9g5tbnbURmbuAbCxI"
-      },
-      "artists": [
-        {
-          "name": "Oxia",
-          "url": "https://open.spotify.com/artist/2zgFYHwSEYOc1KnldGsBXK"
-        }
-      ],
-      "duration_ms": 435266,
-      "name": "Domino",
-      "url": "https://open.spotify.com/track/6VGNzYErt08Rai78mLkIzI"
-    },
-    {
-      "added_at": "2024-03-22 15:59:52",
-      "album": {
         "name": "Twenty",
         "url": "https://open.spotify.com/album/5S26j913nxRCYKyE4sZNCR"
       },
@@ -1247,6 +1231,22 @@
     {
       "added_at": "2024-03-22 15:59:52",
       "album": {
+        "name": "Domino Remixes",
+        "url": "https://open.spotify.com/album/70AZz9g5tbnbURmbuAbCxI"
+      },
+      "artists": [
+        {
+          "name": "Oxia",
+          "url": "https://open.spotify.com/artist/2zgFYHwSEYOc1KnldGsBXK"
+        }
+      ],
+      "duration_ms": 435266,
+      "name": "Domino",
+      "url": "https://open.spotify.com/track/6VGNzYErt08Rai78mLkIzI"
+    },
+    {
+      "added_at": "2024-03-22 15:59:52",
+      "album": {
         "name": "Play",
         "url": "https://open.spotify.com/album/1xB1tmm50ZhXwrNs89u7Jx"
       },
@@ -1256,9 +1256,9 @@
           "url": "https://open.spotify.com/artist/3OsRAKCvk37zwYcnzRf5XF"
         }
       ],
-      "duration_ms": 238920,
-      "name": "Porcelain",
-      "url": "https://open.spotify.com/track/1hEh8Hc9lBAFWUghHBsCel"
+      "duration_ms": 253773,
+      "name": "Natural Blues",
+      "url": "https://open.spotify.com/track/6hmtNel4OKlBpBcTO7ao3o"
     },
     {
       "added_at": "2024-03-22 15:59:52",
@@ -1336,9 +1336,9 @@
           "url": "https://open.spotify.com/artist/3OsRAKCvk37zwYcnzRf5XF"
         }
       ],
-      "duration_ms": 253773,
-      "name": "Natural Blues",
-      "url": "https://open.spotify.com/track/6hmtNel4OKlBpBcTO7ao3o"
+      "duration_ms": 238920,
+      "name": "Porcelain",
+      "url": "https://open.spotify.com/track/1hEh8Hc9lBAFWUghHBsCel"
     },
     {
       "added_at": "2024-03-22 15:59:52",
@@ -1375,18 +1375,18 @@
     {
       "added_at": "2024-03-22 15:59:52",
       "album": {
-        "name": "Night Works",
-        "url": "https://open.spotify.com/album/3P5IxDoyVaExcDP8IcGkK1"
+        "name": "Happiness",
+        "url": "https://open.spotify.com/album/3cGR7Z78GMRPXetD6cFGjG"
       },
       "artists": [
         {
-          "name": "Layo & Bushwacka!",
-          "url": "https://open.spotify.com/artist/4XO18kRHLT6F5RhomZGrpc"
+          "name": "The Beloved",
+          "url": "https://open.spotify.com/artist/46h3caIKtqPlEfRHuSdibg"
         }
       ],
-      "duration_ms": 312933,
-      "name": "Love Story",
-      "url": "https://open.spotify.com/track/6g99OTGhJ4BnXDHerdufGR"
+      "duration_ms": 305800,
+      "name": "The Sun Rising",
+      "url": "https://open.spotify.com/track/4pCvvYLj3N4kdz0jvR33Dw"
     }
   ],
   "unique_name": "Ibiza Classics",

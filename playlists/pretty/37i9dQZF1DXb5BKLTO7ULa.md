@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 
 > Nieuw: Slayyyter, Rene Froger & Tino Martin, Zoë Tauran, SIENNA SPIRO, Pommelien Thijs en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 302,974 likes - 80 songs - 4 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 303,003 likes - 80 songs - 4 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 | 2 | [We Gaan Nog Lang Niet Omhoog](https://open.spotify.com/track/26zVnL2cT2TCISVkT5HtqE) | [Rene Froger](https://open.spotify.com/artist/5MvyMusqNikgVgkKHLc3pb), [Tino Martin](https://open.spotify.com/artist/0iVHnv2bQN5iee8J6iCVO4) | [We Gaan Nog Lang Niet Omhoog](https://open.spotify.com/album/1Tsc6vID7wcmbwZqnTxvvw) | 3:00 |
 | 3 | [The End Of The World \- From “Avengers: Doomsday”](https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [The End Of The World \(From “Avengers: Doomsday”\)](https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs) | 2:50 |
 | 4 | [Mama’s Boy](https://open.spotify.com/track/1IvSecMshkWk1khhk0OTiH) | [Zoë Tauran](https://open.spotify.com/artist/5fg02ZNJViLdPyxJnRdcsi) | [Mama’s Boy](https://open.spotify.com/album/7en0My7lsVzWxdbNkfnYoP) | 2:41 |
-| 5 | [VOGUE](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
+| 5 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
 | 6 | [Blauwdruk](https://open.spotify.com/track/1rsoDbDMs5xmTYEPSSj8lO) | [Pommelien Thijs](https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b) | [Wachten op Gedoe \(DELUXE\)](https://open.spotify.com/album/4HKYb5q687dzsPVXmPZR79) | 3:39 |
 | 7 | [Een plekje voor jou](https://open.spotify.com/track/5XuqYG9dlFW5FibNXXOoLD) | [Paskal Jakobsen](https://open.spotify.com/artist/22shUi37uDfZmZQ8H6YuWr) | [Kleine onmacht](https://open.spotify.com/album/3wpc3KvXGEIr42rhBxMR5j) | 3:40 |
 | 8 | [Human Life](https://open.spotify.com/track/0nhAh4Fw6PtR4YzOi2MrNO) | [Dressed Like Boys](https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp) | [Human Life](https://open.spotify.com/album/5bDW6NCVwVLFtdRb2MQAQS) | 3:21 |

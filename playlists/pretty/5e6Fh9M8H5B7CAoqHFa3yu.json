@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAAMcwSft2JRpOGBdjmh1AsHrtr8rgMN",
+  "snapshot_id": "AAAMdh4bBR+xvcPzSM7LQ+S6dBHQ1nCA",
   "tracks": [
     {
       "added_at": "2022-08-16 09:32:19",
@@ -2403,22 +2403,6 @@
       "duration_ms": 158385,
       "name": "Moves Like Miyagi",
       "url": "https://open.spotify.com/track/76Iy59xBzt25zqAylQBNBB"
-    },
-    {
-      "added_at": "2025-06-21 23:58:18",
-      "album": {
-        "name": "When The Silence Breaks",
-        "url": "https://open.spotify.com/album/7z8pnATQNsRzemYcrpoWbD"
-      },
-      "artists": [
-        {
-          "name": "Fra",
-          "url": "https://open.spotify.com/artist/7bbemKBpCgvwVPn8dF4kct"
-        }
-      ],
-      "duration_ms": 218081,
-      "name": "When The Silence Breaks",
-      "url": "https://open.spotify.com/track/6ye1n2cRLhITHu5oI49aon"
     },
     {
       "added_at": "2025-06-14 09:21:16",
@@ -50707,6 +50691,38 @@
       "duration_ms": 99312,
       "name": "from the beginning please!",
       "url": "https://open.spotify.com/track/3vsIJOUkRxj3AifMpSTcoG"
+    },
+    {
+      "added_at": "2026-12-04 16:15:01",
+      "album": {
+        "name": "C'\u00e8 La Fortuna Fra Noi",
+        "url": "https://open.spotify.com/album/2U4w6kIFtEXOVk7CDZREML"
+      },
+      "artists": [
+        {
+          "name": "Fabrizio Urbani",
+          "url": "https://open.spotify.com/artist/2pQiqp2nTCDI4JnPgxGbIN"
+        }
+      ],
+      "duration_ms": 255633,
+      "name": "C'\u00e8 La Fortuna Fra Noi",
+      "url": "https://open.spotify.com/track/3XPbXEeBxdzkVivjqkIlfU"
+    },
+    {
+      "added_at": "2026-12-04 20:54:24",
+      "album": {
+        "name": "Wistful Winter",
+        "url": "https://open.spotify.com/album/5QYW7uJg05wg1uVYWvWvIj"
+      },
+      "artists": [
+        {
+          "name": "CozyCorner",
+          "url": "https://open.spotify.com/artist/6NbAmKbYssuR5149X0EtX4"
+        }
+      ],
+      "duration_ms": 172800,
+      "name": "Wistful Winter",
+      "url": "https://open.spotify.com/track/3ONAWsMQrr6u2CaNlIq43h"
     }
   ],
   "unique_name": "forever young Playlist Spotify",

@@ -11,6 +11,30 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+        }
+      ],
+      "duration_ms": 187906,
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
         "name": "Dogs (Early Version Rough Mix)",
         "url": "https://open.spotify.com/album/0LaYe9UJVyNo8d3TbgObD3"
       },
@@ -39,6 +63,26 @@
       "duration_ms": 233452,
       "name": "Slagt",
       "url": "https://open.spotify.com/track/4BYkjLZwnWsaxAEyrityaw"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "USHER",
+          "url": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
+        }
+      ],
+      "duration_ms": 151384,
+      "name": "Company Pt. 4 (feat. USHER)",
+      "url": "https://open.spotify.com/track/65srnB2PPBmh0Svi3SrPbL"
     },
     {
       "added_at": "2026-12-04 05:00:00",
@@ -79,42 +123,6 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "Tiny Harris Presents: A Harris Family Christmas",
-        "url": "https://open.spotify.com/album/1vm2Ehx9dFRHwkx3SYTBoJ"
-      },
-      "artists": [
-        {
-          "name": "T.I.",
-          "url": "https://open.spotify.com/artist/4OBJLual30L7gRl5UkeRcT"
-        },
-        {
-          "name": "Young Dro",
-          "url": "https://open.spotify.com/artist/3ZooCJzNMTLpmJaIRUEorI"
-        },
-        {
-          "name": "Zonnique",
-          "url": "https://open.spotify.com/artist/2pWk5BYgN6HXwIHrZsA1YZ"
-        },
-        {
-          "name": "Hunter",
-          "url": "https://open.spotify.com/artist/0dDROISqcdPNCkQ4i8b0z3"
-        },
-        {
-          "name": "Deyjah",
-          "url": "https://open.spotify.com/artist/63HbSH2qf2y69uEYs8dU1a"
-        },
-        {
-          "name": "Buddy Red",
-          "url": "https://open.spotify.com/artist/3rpx3cpG9YFQxEgbYjK2JX"
-        }
-      ],
-      "duration_ms": 152502,
-      "name": "Santa In The Ghetto (feat. Zonnique, Hunter, Deyjah & Buddy Red)",
-      "url": "https://open.spotify.com/track/7pUJAcSHN553YHQNwpNGyy"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
         "name": "'99 Gemini",
         "url": "https://open.spotify.com/album/6c4RHlXYk6hQCLGvZtJbaO"
       },
@@ -127,6 +135,26 @@
       "duration_ms": 130639,
       "name": "'99 Gemini",
       "url": "https://open.spotify.com/track/1qxMnSXoxfF4leLoXKqdVe"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
+        "name": "Playaz Only Live Once",
+        "url": "https://open.spotify.com/album/686Ifxn58wAfaKiXz1VEtr"
+      },
+      "artists": [
+        {
+          "name": "2 Chainz",
+          "url": "https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp"
+        },
+        {
+          "name": "T.I.",
+          "url": "https://open.spotify.com/artist/4OBJLual30L7gRl5UkeRcT"
+        }
+      ],
+      "duration_ms": 163829,
+      "name": "Walk",
+      "url": "https://open.spotify.com/track/7HwEYAlMzSareLa2imIcIl"
     },
     {
       "added_at": "2026-12-04 05:00:00",
@@ -211,26 +239,6 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "OUT OF MY MIND",
-        "url": "https://open.spotify.com/album/2AGYicRLaEgTE3eoe8CztA"
-      },
-      "artists": [
-        {
-          "name": "Kanye West",
-          "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
-        },
-        {
-          "name": "Ye",
-          "url": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq"
-        }
-      ],
-      "duration_ms": 106957,
-      "name": "OUT OF MY MIND",
-      "url": "https://open.spotify.com/track/4MXFcXnEb4JzG6h4vpiUWB"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
         "name": "Electric Future Gangster",
         "url": "https://open.spotify.com/album/1TQAwsDbmpDimK8nMyxZU7"
       },
@@ -251,6 +259,26 @@
       "duration_ms": 272292,
       "name": "Hell Nah",
       "url": "https://open.spotify.com/track/4hqYSmz7ZNXPJwhiNDV3hb"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
+        "name": "OUT OF MY MIND",
+        "url": "https://open.spotify.com/album/2AGYicRLaEgTE3eoe8CztA"
+      },
+      "artists": [
+        {
+          "name": "Kanye West",
+          "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+        },
+        {
+          "name": "Ye",
+          "url": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq"
+        }
+      ],
+      "duration_ms": 106957,
+      "name": "OUT OF MY MIND",
+      "url": "https://open.spotify.com/track/4MXFcXnEb4JzG6h4vpiUWB"
     },
     {
       "added_at": "2026-12-04 05:00:00",
@@ -287,22 +315,6 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "Every Conservative in America Right Now",
-        "url": "https://open.spotify.com/album/4LD6U50WiBejZUzlMQSFMU"
-      },
-      "artists": [
-        {
-          "name": "2Krispii",
-          "url": "https://open.spotify.com/artist/7nzqkJvUdxAqR4tRP6yLH5"
-        }
-      ],
-      "duration_ms": 105542,
-      "name": "Every Conservative in America Right Now",
-      "url": "https://open.spotify.com/track/3txTp1uY3dH484j0AATj19"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
         "name": "Infinite EP",
         "url": "https://open.spotify.com/album/5N8jnN7moaKottlIO3xmLZ"
       },
@@ -315,30 +327,6 @@
       "duration_ms": 251707,
       "name": "Infinite",
       "url": "https://open.spotify.com/track/4gmfWIk4cyu7jGHLUVoryg"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
-        "name": "Notorious Thugs (Solomun Remix)",
-        "url": "https://open.spotify.com/album/278H2vPwRurZocliiFluqy"
-      },
-      "artists": [
-        {
-          "name": "The Notorious B.I.G.",
-          "url": "https://open.spotify.com/artist/5me0Irg2ANcsgc93uaYrpb"
-        },
-        {
-          "name": "Bone Thugs-N-Harmony",
-          "url": "https://open.spotify.com/artist/5spEJXLwD1sKUdC2bnOHPg"
-        },
-        {
-          "name": "Solomun",
-          "url": "https://open.spotify.com/artist/5wJK4kQAkVGjqM9x46KQOC"
-        }
-      ],
-      "duration_ms": 236271,
-      "name": "Notorious Thugs (Solomun Remix)",
-      "url": "https://open.spotify.com/track/3MbTgMRqMf7vHMvegoyAjy"
     },
     {
       "added_at": "2026-12-04 05:00:00",
@@ -423,8 +411,8 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "No Gas",
-        "url": "https://open.spotify.com/album/5z9QdvSbQ5zZ59SFaM0Vbr"
+        "name": "Sounds Made Up 3",
+        "url": "https://open.spotify.com/album/1fpSF7QdmM8mCDIKeVEmdv"
       },
       "artists": [
         {
@@ -438,7 +426,7 @@
       ],
       "duration_ms": 170666,
       "name": "No Gas",
-      "url": "https://open.spotify.com/track/64OHtiwZoSclo8HoHr50R7"
+      "url": "https://open.spotify.com/track/5jSyNZTPSUul9KInCnyYlB"
     },
     {
       "added_at": "2026-12-04 05:00:00",

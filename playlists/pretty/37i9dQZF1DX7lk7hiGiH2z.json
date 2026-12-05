@@ -1,12 +1,12 @@
 {
   "description": "Zeit f\u00fcr Pl\u00e4tzchen backen, Schlittschuhlaufen und Schneemann bauen \ud83c\udf6a\u26f8\ufe0f\u2603\ufe0f",
-  "num_followers": 64173,
+  "num_followers": 64193,
   "original_name": "Familienzeit: Winter",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADaT4TGsmEET/hDfBNamA89Uyec/",
+  "snapshot_id": "AAAAAK5u8TaF86KWBrGs7r4O12b/eaU1",
   "tracks": [
     {
       "added_at": "2026-11-27 16:58:59",
@@ -295,6 +295,22 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
+        "name": "Weihnachts- und Winterlieder",
+        "url": "https://open.spotify.com/album/0pKBO2kSYKw8WBCLkfHOJn"
+      },
+      "artists": [
+        {
+          "name": "Lichterkinder",
+          "url": "https://open.spotify.com/artist/5poyNTy0YyDwAMSYBJ7zgv"
+        }
+      ],
+      "duration_ms": 211469,
+      "name": "Winterzeit",
+      "url": "https://open.spotify.com/track/1FMOeO9KbVRD6vlkGWB4Jn"
+    },
+    {
+      "added_at": "2026-11-27 16:58:59",
+      "album": {
         "name": "Alle im Haus",
         "url": "https://open.spotify.com/album/37CgNyd6JNrBDz4HPkh7GK"
       },
@@ -311,22 +327,6 @@
       "duration_ms": 185004,
       "name": "Alle im Haus",
       "url": "https://open.spotify.com/track/4j9ntpwPOfLB63RJuJGaQb"
-    },
-    {
-      "added_at": "2026-11-27 16:58:59",
-      "album": {
-        "name": "Weihnachts- und Winterlieder",
-        "url": "https://open.spotify.com/album/0pKBO2kSYKw8WBCLkfHOJn"
-      },
-      "artists": [
-        {
-          "name": "Lichterkinder",
-          "url": "https://open.spotify.com/artist/5poyNTy0YyDwAMSYBJ7zgv"
-        }
-      ],
-      "duration_ms": 211469,
-      "name": "Winterzeit",
-      "url": "https://open.spotify.com/track/1FMOeO9KbVRD6vlkGWB4Jn"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -947,8 +947,8 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Der M\u00f6hrennasen-Dieb (Das kleine Kaninchen)",
-        "url": "https://open.spotify.com/album/5c0mWyYiR5b4QYd3JJHNoE"
+        "name": "Es dauert nicht mehr lang",
+        "url": "https://open.spotify.com/album/254SdsCj6CyNi9wkABoonn"
       },
       "artists": [
         {
@@ -956,9 +956,9 @@
           "url": "https://open.spotify.com/artist/3NEU7lGgdawG62CVqUp7kX"
         }
       ],
-      "duration_ms": 158124,
-      "name": "Der M\u00f6hrennasen-Dieb (Das kleine Kaninchen)",
-      "url": "https://open.spotify.com/track/1FE1QAZadTxlzYznstQthF"
+      "duration_ms": 151512,
+      "name": "Es dauert nicht mehr lang",
+      "url": "https://open.spotify.com/track/7yy6vkKP5JogHDYEidLFaN"
     },
     {
       "added_at": "2026-11-27 16:58:59",
@@ -1027,8 +1027,8 @@
     {
       "added_at": "2026-11-27 16:58:59",
       "album": {
-        "name": "Es dauert nicht mehr lang",
-        "url": "https://open.spotify.com/album/254SdsCj6CyNi9wkABoonn"
+        "name": "Der M\u00f6hrennasen-Dieb (Das kleine Kaninchen)",
+        "url": "https://open.spotify.com/album/5c0mWyYiR5b4QYd3JJHNoE"
       },
       "artists": [
         {
@@ -1036,9 +1036,9 @@
           "url": "https://open.spotify.com/artist/3NEU7lGgdawG62CVqUp7kX"
         }
       ],
-      "duration_ms": 151512,
-      "name": "Es dauert nicht mehr lang",
-      "url": "https://open.spotify.com/track/7yy6vkKP5JogHDYEidLFaN"
+      "duration_ms": 158124,
+      "name": "Der M\u00f6hrennasen-Dieb (Das kleine Kaninchen)",
+      "url": "https://open.spotify.com/track/1FE1QAZadTxlzYznstQthF"
     },
     {
       "added_at": "2026-11-27 16:58:59",

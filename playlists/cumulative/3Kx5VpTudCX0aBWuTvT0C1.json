@@ -2529,6 +2529,24 @@
     },
     {
       "album": {
+        "name": "Pisces Sun",
+        "url": "https://open.spotify.com/album/20PUjvB5B0oJe8cnjvUD3d"
+      },
+      "artists": [
+        {
+          "name": "KOYOT",
+          "url": "https://open.spotify.com/artist/1LZfkhNuE0wMR3vVaWaXLC"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204969,
+      "name": "Pisces Sun",
+      "url": "https://open.spotify.com/track/5RxL4vamaGCrAlEcsoONdV"
+    },
+    {
+      "album": {
         "name": "Polaroid",
         "url": "https://open.spotify.com/album/0cAdWCQ0QQmj3dJy0jZH94"
       },

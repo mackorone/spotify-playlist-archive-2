@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7lk7hiGiH2z.md) - [plain]
 
 > Zeit für Plätzchen backen, Schlittschuhlaufen und Schneemann bauen 🍪⛸️☃️
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,173 likes - 75 songs - 3 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,193 likes - 75 songs - 3 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,8 +23,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7lk7hiGiH2z.md) - [plain]
 | 13 | [Have A Holly Jolly Christmas](https://open.spotify.com/track/7b0KnScryOgaV9uKTWpeUm) | [Kidz Bop Kids](https://open.spotify.com/artist/1Vvvx45Apu6dQqwuZQxtgW) | [KIDZ BOP Christmas](https://open.spotify.com/album/7GJVFlUmqCb71CJRDzm5E5) | 2:20 |
 | 14 | [Nikolaus, Nikolaus](https://open.spotify.com/track/5m2iD9ImK5TxjScasHLo9H) | [Volker Rosin](https://open.spotify.com/artist/4LDZtk1nfyhIx4bzDDHoBf) | [Weckt den Weihnachtsmann](https://open.spotify.com/album/5Q8D7jMstKaZrKh6xCc18H) | 2:24 |
 | 15 | [Rudolf, das kleine Rentier](https://open.spotify.com/track/6KOT5wByCmM7y9Y7r5PNwJ) | [Namika](https://open.spotify.com/artist/0HSc7yUdNSosxRb2UJnXlz), [Giraffenaffen](https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex) | [Giraffenaffen 4 \- Winterzeit](https://open.spotify.com/album/4NA5h5vfjAStxzWPqORxsl) | 3:05 |
-| 16 | [Alle im Haus](https://open.spotify.com/track/4j9ntpwPOfLB63RJuJGaQb) | [DIKKA](https://open.spotify.com/artist/79BUGg8I39oq0mSeIetvob), [Clüsi](https://open.spotify.com/artist/48PvJeAt2fvXzJaiZ7ha7Q) | [Alle im Haus](https://open.spotify.com/album/37CgNyd6JNrBDz4HPkh7GK) | 3:05 |
-| 17 | [Winterzeit](https://open.spotify.com/track/1FMOeO9KbVRD6vlkGWB4Jn) | [Lichterkinder](https://open.spotify.com/artist/5poyNTy0YyDwAMSYBJ7zgv) | [Weihnachts\- und Winterlieder](https://open.spotify.com/album/0pKBO2kSYKw8WBCLkfHOJn) | 3:31 |
+| 16 | [Winterzeit](https://open.spotify.com/track/1FMOeO9KbVRD6vlkGWB4Jn) | [Lichterkinder](https://open.spotify.com/artist/5poyNTy0YyDwAMSYBJ7zgv) | [Weihnachts\- und Winterlieder](https://open.spotify.com/album/0pKBO2kSYKw8WBCLkfHOJn) | 3:31 |
+| 17 | [Alle im Haus](https://open.spotify.com/track/4j9ntpwPOfLB63RJuJGaQb) | [DIKKA](https://open.spotify.com/artist/79BUGg8I39oq0mSeIetvob), [Clüsi](https://open.spotify.com/artist/48PvJeAt2fvXzJaiZ7ha7Q) | [Alle im Haus](https://open.spotify.com/album/37CgNyd6JNrBDz4HPkh7GK) | 3:05 |
 | 18 | [Rockin' Around The Christmas Tree](https://open.spotify.com/track/57XIECPD5LwZyRbQ16Vnnr) | [Kidz Bop Kids](https://open.spotify.com/artist/1Vvvx45Apu6dQqwuZQxtgW) | [KIDZ BOP Christmas](https://open.spotify.com/album/7GJVFlUmqCb71CJRDzm5E5) | 2:07 |
 | 19 | [Winter Wunderland](https://open.spotify.com/track/0QFXMMvONbv8W9XARH4Oxb) | [Yvonne Catterfeld](https://open.spotify.com/artist/5bKy7Tu2BNmfoFnDC5mncZ), [Giraffenaffen](https://open.spotify.com/artist/2iofOsu4vMRmrbjuqGR6ex) | [Giraffenaffen 4 \- Winterzeit](https://open.spotify.com/album/4NA5h5vfjAStxzWPqORxsl) | 2:48 |
 | 20 | [Morgen, Kinder, wirds was geben](https://open.spotify.com/track/42q2WHl4d9747HHiZJK2CC) | [herrH](https://open.spotify.com/artist/2weS8n5DrZpok2Wcf9TRsQ) | [Morgen, Kinder, wirds was geben](https://open.spotify.com/album/48fkwPVJyjpL92VHElxFSR) | 2:38 |
@@ -58,12 +58,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7lk7hiGiH2z.md) - [plain]
 | 48 | [In der Schlumpfenbäckerei](https://open.spotify.com/track/2sUEgIEUXVFTOvi74Ov916) | [Die Schlümpfe](https://open.spotify.com/artist/0ONNMDruuhqjpTB9uRhbYs) | [Oh Du Schlumpfige!](https://open.spotify.com/album/7GvN6zyNhoiM5u5UfOWRh5) | 2:57 |
 | 49 | [Klingelingeling \(feat\. Dominikus Weilede\)](https://open.spotify.com/track/2dWJjYiKDaXp6cae2bc0tE) | [Bibi und Tina](https://open.spotify.com/artist/2x8vG4f0HYXzMEo3xNsoiI), [Peter Plate](https://open.spotify.com/artist/1UEipeDjRtS1qnuhmKgmXg), [Ulf Leo Sommer](https://open.spotify.com/artist/4anaTI5qQtKKp5D6I5sgDp), [Dominikus Weilede](https://open.spotify.com/artist/3ejpPZV1ryLgzJDy5TTlXM) | [Das Weihnachtsalbum Deluxe](https://open.spotify.com/album/762Nb1p3l4wOFZln6B3ZTC) | 3:01 |
 | 50 | [Schwuppdiwupp \- Das Winter\-Mitmachlied](https://open.spotify.com/track/6kiGLj6PNP1y0Y2ZGS7GUY) | [LiederTiger](https://open.spotify.com/artist/0IONm6X452z32t8YECr2Zt) | [Meine Lieblingskinderlieder für den Winter und Weihnachten](https://open.spotify.com/album/4G2NqjwZmldv6JYeg7cy66) | 3:03 |
-| 51 | [Der Möhrennasen\-Dieb \(Das kleine Kaninchen\)](https://open.spotify.com/track/1FE1QAZadTxlzYznstQthF) | [Libatiba](https://open.spotify.com/artist/3NEU7lGgdawG62CVqUp7kX) | [Der Möhrennasen\-Dieb \(Das kleine Kaninchen\)](https://open.spotify.com/album/5c0mWyYiR5b4QYd3JJHNoE) | 2:38 |
+| 51 | [Es dauert nicht mehr lang](https://open.spotify.com/track/7yy6vkKP5JogHDYEidLFaN) | [Libatiba](https://open.spotify.com/artist/3NEU7lGgdawG62CVqUp7kX) | [Es dauert nicht mehr lang](https://open.spotify.com/album/254SdsCj6CyNi9wkABoonn) | 2:31 |
 | 52 | [Winterzeit \(Benjamins Version\)](https://open.spotify.com/track/508MExeDwgnFMRrBefLyve) | [Benjamin Blümchen](https://open.spotify.com/artist/1l6d0RIxTL3JytlLGvWzYe) | [Benjamin Blümchen Weihnachtslieder](https://open.spotify.com/album/4HkEFBWpnJbQXzIrbdNBFN) | 2:37 |
 | 53 | [Heut Nacht hat's geschneit](https://open.spotify.com/track/0SpVxx8P0b28qNDuNFmg1g) | [herrH](https://open.spotify.com/artist/2weS8n5DrZpok2Wcf9TRsQ) | [Endlich Winter!](https://open.spotify.com/album/09wNwzLZ3ahuBq3x0XyQ6o) | 2:48 |
 | 54 | [Die Schlittenfahrt](https://open.spotify.com/track/0Gy5ko2FkfuTlLHfXD6IhS) | [Pettersson und Findus](https://open.spotify.com/artist/3YZqnPKdtP5qP4LSvrgx9i) | [Winterzauberlieder](https://open.spotify.com/album/5Xhwclz0kD81yrmXZxOpFw) | 3:29 |
 | 55 | [Weihnachtskeksrakete](https://open.spotify.com/track/7hyisV0kr3uhzNcgJef3aO) | [LiederTiger](https://open.spotify.com/artist/0IONm6X452z32t8YECr2Zt) | [Weihnachtskeksrakete](https://open.spotify.com/album/34ra71Y7hPwBvbwe1kse7o) | 2:15 |
-| 56 | [Es dauert nicht mehr lang](https://open.spotify.com/track/7yy6vkKP5JogHDYEidLFaN) | [Libatiba](https://open.spotify.com/artist/3NEU7lGgdawG62CVqUp7kX) | [Es dauert nicht mehr lang](https://open.spotify.com/album/254SdsCj6CyNi9wkABoonn) | 2:31 |
+| 56 | [Der Möhrennasen\-Dieb \(Das kleine Kaninchen\)](https://open.spotify.com/track/1FE1QAZadTxlzYznstQthF) | [Libatiba](https://open.spotify.com/artist/3NEU7lGgdawG62CVqUp7kX) | [Der Möhrennasen\-Dieb \(Das kleine Kaninchen\)](https://open.spotify.com/album/5c0mWyYiR5b4QYd3JJHNoE) | 2:38 |
 | 57 | [Weihnachten im Zoo](https://open.spotify.com/track/3HELc2Q8PkHC4pwYZY8wYn) | [Benjamin Blümchen](https://open.spotify.com/artist/1l6d0RIxTL3JytlLGvWzYe) | [Folge 74 \- Benjamin Blümchen singt Weihnachtslieder](https://open.spotify.com/album/6AVz3QZh2M5qneXF3MyNua) | 3:15 |
 | 58 | [Kleiner Eisbär, wohin fährst du?](https://open.spotify.com/track/1AI8P6wAShygMS4cGNK7Y8) | [Kleiner Eisbär](https://open.spotify.com/artist/4Oym9ShOwhMXks25JifOv6) | [Kleiner Eisbär: Rettet die Rentiere](https://open.spotify.com/album/5l8eXvO70uONJiwfrCz20L) | 3:57 |
 | 59 | [Elf Emil](https://open.spotify.com/track/3bdXxEGeXdnAkJdvDXSUcU) | [Ena Kinderlieder](https://open.spotify.com/artist/7BWj0quGHpkdSx9HZnD3CN) | [Weihnachtslieder](https://open.spotify.com/album/7K3DgbJv0nAyB1zrP7yXY6) | 3:11 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7lk7hiGiH2z.md) - [plain]
 | 74 | [Der Weihnachtsbaum](https://open.spotify.com/track/5Fag7ck8PIj1fAF4jFzWkI) | [3Berlin](https://open.spotify.com/artist/7eUEQQxUaukrKyzVjeWk1V) | [Summ, Summ, Summ! \- Die beliebtesten Weihnachtslieder, Vol\. 2](https://open.spotify.com/album/52iNynDl0MewHssFZky8yX) | 3:30 |
 | 75 | [Schnee im Gefrierfach](https://open.spotify.com/track/3yBqtPvqa227XC2jFzPz17) | [Nicola Rost](https://open.spotify.com/artist/0HQJXd9AUJ138jDrlR3kVg), [Unter meinem Bett](https://open.spotify.com/artist/7y89sMv0ADqEMEOo2tOIM7) | [Unter meinem Bett\. Das Weihnachtsalbum](https://open.spotify.com/album/3AQbRqNj7LdKICSmwIrDQu) | 2:54 |
 
-Snapshot ID: `AAAAADaT4TGsmEET/hDfBNamA89Uyec/`
+Snapshot ID: `AAAAAK5u8TaF86KWBrGs7r4O12b/eaU1`

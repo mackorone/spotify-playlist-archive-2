@@ -140,6 +140,24 @@
     {
       "album": {
         "name": "Alone With You",
+        "url": "https://open.spotify.com/album/2Slu0oOH9xWWFXrZHZDHtj"
+      },
+      "artists": [
+        {
+          "name": "Alina Baraz",
+          "url": "https://open.spotify.com/artist/6hfwwpXqZPRC9CsKI7qtv1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222706,
+      "name": "Alone With You",
+      "url": "https://open.spotify.com/track/623QajhjPucyCQBh8MKr2y"
+    },
+    {
+      "album": {
+        "name": "Alone With You",
         "url": "https://open.spotify.com/album/0kHOukhQ8TT7IFNyzq2DZo"
       },
       "artists": [
@@ -150,7 +168,7 @@
       ],
       "date_added": "2025-08-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 226278,
       "name": "Alone With You",
       "url": "https://open.spotify.com/track/7D3AvJojWNdkEWoSIwFLiE"
@@ -266,6 +284,24 @@
     {
       "album": {
         "name": "Sunbeam",
+        "url": "https://open.spotify.com/album/6bDJy6gSImNqE5RkRiGAum"
+      },
+      "artists": [
+        {
+          "name": "Alina Baraz",
+          "url": "https://open.spotify.com/artist/6hfwwpXqZPRC9CsKI7qtv1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188026,
+      "name": "Between Us",
+      "url": "https://open.spotify.com/track/4B1l0fQzvPMRgWLUlibgJB"
+    },
+    {
+      "album": {
+        "name": "Sunbeam",
         "url": "https://open.spotify.com/album/5BRZHdsYHxgipEIy5Am2Ig"
       },
       "artists": [
@@ -276,7 +312,7 @@
       ],
       "date_added": "2025-08-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 188026,
       "name": "Between Us",
       "url": "https://open.spotify.com/track/5Jqp5YuySyuTOTfFBLkY6K"
@@ -424,10 +460,28 @@
       ],
       "date_added": "2025-08-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 174133,
       "name": "Change My Mind",
       "url": "https://open.spotify.com/track/1ClklkdqMsWNvC0YdjNb1X"
+    },
+    {
+      "album": {
+        "name": "Moongate",
+        "url": "https://open.spotify.com/album/6PvZQPj07zQjz4UaOzaQf6"
+      },
+      "artists": [
+        {
+          "name": "Alina Baraz",
+          "url": "https://open.spotify.com/artist/6hfwwpXqZPRC9CsKI7qtv1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174133,
+      "name": "Change My Mind",
+      "url": "https://open.spotify.com/track/61VIdY6gHsqTz5uI7138jC"
     },
     {
       "album": {
@@ -1560,6 +1614,24 @@
     {
       "album": {
         "name": "Sunbeam",
+        "url": "https://open.spotify.com/album/6bDJy6gSImNqE5RkRiGAum"
+      },
+      "artists": [
+        {
+          "name": "Alina Baraz",
+          "url": "https://open.spotify.com/artist/6hfwwpXqZPRC9CsKI7qtv1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159160,
+      "name": "I Could Imagine",
+      "url": "https://open.spotify.com/track/3VqkcDMpfWNvC7sumw4qAk"
+    },
+    {
+      "album": {
+        "name": "Sunbeam",
         "url": "https://open.spotify.com/album/5BRZHdsYHxgipEIy5Am2Ig"
       },
       "artists": [
@@ -1570,7 +1642,7 @@
       ],
       "date_added": "2025-08-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 159160,
       "name": "I Could Imagine",
       "url": "https://open.spotify.com/track/6goWg0ZCPHgDThVR8thWNX"
@@ -1646,10 +1718,28 @@
       ],
       "date_added": "2025-08-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 135346,
       "name": "If You Let Me",
       "url": "https://open.spotify.com/track/2BfxLAYgetcxiyXJA7ItoF"
+    },
+    {
+      "album": {
+        "name": "Sunbeam",
+        "url": "https://open.spotify.com/album/6bDJy6gSImNqE5RkRiGAum"
+      },
+      "artists": [
+        {
+          "name": "Alina Baraz",
+          "url": "https://open.spotify.com/artist/6hfwwpXqZPRC9CsKI7qtv1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135346,
+      "name": "If You Let Me",
+      "url": "https://open.spotify.com/track/5fOsFvjC1UCxKfaSXs257i"
     },
     {
       "album": {
@@ -1959,6 +2049,24 @@
     },
     {
       "album": {
+        "name": "A Matter of Time: The Final Hour",
+        "url": "https://open.spotify.com/album/6qX6N7Liv7oRC7FLMGr9Zw"
+      },
+      "artists": [
+        {
+          "name": "Laufey",
+          "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 239333,
+      "name": "Madwoman",
+      "url": "https://open.spotify.com/track/2UMtROJnUiXmB66uZkbG3d"
+    },
+    {
+      "album": {
         "name": "Wish Me Luck",
         "url": "https://open.spotify.com/album/57UGysEyFzO6F6PQLYKRjt"
       },
@@ -2014,6 +2122,24 @@
     {
       "album": {
         "name": "Moongate",
+        "url": "https://open.spotify.com/album/6PvZQPj07zQjz4UaOzaQf6"
+      },
+      "artists": [
+        {
+          "name": "Alina Baraz",
+          "url": "https://open.spotify.com/artist/6hfwwpXqZPRC9CsKI7qtv1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 269280,
+      "name": "Maze",
+      "url": "https://open.spotify.com/track/0BJWujxYdGHO2V7xlVdrMx"
+    },
+    {
+      "album": {
+        "name": "Moongate",
         "url": "https://open.spotify.com/album/0teV5HNso0WGi7EwyASosR"
       },
       "artists": [
@@ -2024,7 +2150,7 @@
       ],
       "date_added": "2025-08-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 269280,
       "name": "Maze",
       "url": "https://open.spotify.com/track/7AwVn68ejkolhndL6F4d8q"
@@ -2320,10 +2446,28 @@
       ],
       "date_added": "2025-08-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 227120,
       "name": "No Interference",
       "url": "https://open.spotify.com/track/2MKqF5RzJgIUDEFdVPFSuj"
+    },
+    {
+      "album": {
+        "name": "Moongate",
+        "url": "https://open.spotify.com/album/6PvZQPj07zQjz4UaOzaQf6"
+      },
+      "artists": [
+        {
+          "name": "Alina Baraz",
+          "url": "https://open.spotify.com/artist/6hfwwpXqZPRC9CsKI7qtv1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227120,
+      "name": "No Interference",
+      "url": "https://open.spotify.com/track/4lZhlrblk2GGaGWTBmFmAw"
     },
     {
       "album": {
@@ -2588,10 +2732,28 @@
       ],
       "date_added": "2025-08-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 162480,
       "name": "Right There",
       "url": "https://open.spotify.com/track/6ACABT7da0gny402DMm9vs"
+    },
+    {
+      "album": {
+        "name": "Moongate",
+        "url": "https://open.spotify.com/album/6PvZQPj07zQjz4UaOzaQf6"
+      },
+      "artists": [
+        {
+          "name": "Alina Baraz",
+          "url": "https://open.spotify.com/artist/6hfwwpXqZPRC9CsKI7qtv1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162480,
+      "name": "Right There",
+      "url": "https://open.spotify.com/track/7xzxNn8MZWp9V7L2HZbdmq"
     },
     {
       "album": {

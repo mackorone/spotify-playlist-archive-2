@@ -5528,7 +5528,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 192868,
       "name": "Sexta-Feira",
       "url": "https://open.spotify.com/track/6c7rDv4qUJ0nOSYm5m1gyv"
@@ -5830,6 +5830,28 @@
       "duration_ms": 170155,
       "name": "S\u00f3 Voc\u00ea",
       "url": "https://open.spotify.com/track/3OPtaoYm5WKIwzpZ5rJKwU"
+    },
+    {
+      "album": {
+        "name": "Dualidade",
+        "url": "https://open.spotify.com/album/3xkVXZoprh2qQrrzEPpLLW"
+      },
+      "artists": [
+        {
+          "name": "Bel4triz",
+          "url": "https://open.spotify.com/artist/0QmA5E0b0M6klwF9QYwzc4"
+        },
+        {
+          "name": "Ogmansha",
+          "url": "https://open.spotify.com/artist/1I6HzD3seEgSfDuXkwICaa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142702,
+      "name": "Talento",
+      "url": "https://open.spotify.com/track/45NblK9dT2CSBwouUeCEb1"
     },
     {
       "album": {

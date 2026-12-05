@@ -4927,6 +4927,24 @@
     },
     {
       "album": {
+        "name": "Oh My Dayz",
+        "url": "https://open.spotify.com/album/5393UcmZ0qQYy5zavjOTXy"
+      },
+      "artists": [
+        {
+          "name": "Creeds",
+          "url": "https://open.spotify.com/artist/2gW0M5fn2r7Lo4Hn1r8HZ5"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221854,
+      "name": "Oh My Dayz",
+      "url": "https://open.spotify.com/track/3xEmoermmCR2roaBSwNmfC"
+    },
+    {
+      "album": {
         "name": "On My Mind",
         "url": "https://open.spotify.com/album/1JsWPuCub4zigHwKxlGAxI"
       },

@@ -4,7 +4,7 @@
 
 > Ambient with the soothing sounds of water, rain and birds.
 
-555 songs - 1 day 2 hr 11 min
+556 songs - 1 day 2 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -316,7 +316,7 @@
 | [My Small River](https://open.spotify.com/track/5fN8PCKlavnzmBMXIO0tOA) | [Emma Hill](https://open.spotify.com/artist/1hGnGmcdjO6QvsPqWchLI1) | [My Small River](https://open.spotify.com/album/5CkowVwBbCxYp48CVxQ9ph) | 2:59 | 2023-06-09 | 2025-10-16 |
 | [Mystic Nature](https://open.spotify.com/track/1YBIHgT1xJHKStUYLhCeag) | [Dawe Natauk](https://open.spotify.com/artist/00NPHtzaWdG0VAOQjPi0ou) | [Mystic Nature](https://open.spotify.com/album/0usPS2WBOfWdn02mP1VAQP) | 3:22 | 2026-04-03 |  |
 | [Namah \(Nature\)](https://open.spotify.com/track/7o4049cAwsfXczrQeB9GOP) | [Eta Centauri](https://open.spotify.com/artist/3KadSziW0YI74KukJn9uwn) | [Namah](https://open.spotify.com/album/3djFQUnR2voGmw4ij4rCyU) | 3:19 | 2023-04-28 | 2025-12-18 |
-| [Nattskärra](https://open.spotify.com/track/066Uh3GE4k6K18PIooSScs) | [Nordan](https://open.spotify.com/artist/3TYnzUsJ9UUWSwmphRiqct) | [Nattskärra](https://open.spotify.com/album/1Y6yXs3DjMm3BkGfoZaNZf) | 2:29 | 2026-08-19 |  |
+| [Nattskärra](https://open.spotify.com/track/066Uh3GE4k6K18PIooSScs) | [Nordan](https://open.spotify.com/artist/3TYnzUsJ9UUWSwmphRiqct) | [Nattskärra](https://open.spotify.com/album/1Y6yXs3DjMm3BkGfoZaNZf) | 2:29 | 2026-08-19 | 2026-12-05 |
 | [Natura Deambulatio](https://open.spotify.com/track/2gaji8CCmGrYVh2Ccy69wy) | [Floating Portal](https://open.spotify.com/artist/1gxkloW3LpZ1pcP7iqdN5X) | [Natura Deambulatio](https://open.spotify.com/album/2bptLMr6eyfYPvQjQJqyn2) | 3:30 | 2024-04-01 | 2026-02-24 |
 | [Natural Healing](https://open.spotify.com/track/4xqHr91EEXm4qhnEeju02d) | [DreamDeeper](https://open.spotify.com/artist/5OyM0rVbelDv6mU0FEjdNL) | [Natural Healing](https://open.spotify.com/album/724HzfOLKOY1i1vx0f6ziy) | 3:33 | 2023-04-28 | 2024-11-05 |
 | [Nature Bathing Morning](https://open.spotify.com/track/7fb5u9YrsnmIBMG4BR5z2Q) | [TRANSQUILOSITY](https://open.spotify.com/artist/2OB4HTTsYnJZoCsjOEWNTw) | [Nature Bathing Morning](https://open.spotify.com/album/3TUzt0yTOdV6Hx6dXTUFpo) | 2:14 | 2026-02-17 |  |
@@ -430,6 +430,7 @@
 | [Skylit Plains](https://open.spotify.com/track/0OjJS4XbfIoinFh4s9VkQr) | [Gleework](https://open.spotify.com/artist/7mpVI32uln65a45ny7L1Pc) | [Skylit Plains](https://open.spotify.com/album/1eJKDiaX0plhT0hwhOEtTy) | 2:52 | 2026-04-03 | 2026-09-22 |
 | [Sleep Shine](https://open.spotify.com/track/1NSpVywHEnNOG53Nkz3jV5) | [Hwardo Ineso](https://open.spotify.com/artist/462RWWtGvZzX3dhgZmoXgg) | [Sleep Shine](https://open.spotify.com/album/3gwXQ7jSpRBFM5qO1fqCWT) | 2:34 | 2025-07-09 | 2026-07-09 |
 | [Sleeping River](https://open.spotify.com/track/0jUkeJJ0qLv80pu0LYH0uY) | [Richome](https://open.spotify.com/artist/7wT96tCUu2nwZ056pObwZS) | [Sleeping River](https://open.spotify.com/album/3k7PkSmV58VpBU560GKLpu) | 2:37 | 2026-08-19 |  |
+| [Slow Down](https://open.spotify.com/track/43aYTOwr969MvdR9fsp3tj) | [slowerlane](https://open.spotify.com/artist/5TCtVMGX05BJEZ3uSDGr9h) | [Slow Down](https://open.spotify.com/album/3qQGmYmXKFDH3wWRTgzwLA) | 2:34 | 2026-11-12 |  |
 | [Slow River](https://open.spotify.com/track/6Pepcvh8x9js9gD4Xq4Rh7) | [Elaifas](https://open.spotify.com/artist/4y8E0sPmztHzvNUnVIQVot) | [Slow River](https://open.spotify.com/album/774opILeSkptANsD6z00tS) | 2:51 | 2026-04-03 |  |
 | [Slowly Stream](https://open.spotify.com/track/3K5TE2OlvFLnXbRLarLlBd) | [Mystisse](https://open.spotify.com/artist/6IpbJpzWfnVDsdJG9fJHWp) | [Slowly](https://open.spotify.com/album/2zKxxUDZeLSpm6whXgcnGo) | 3:11 | 2023-11-24 | 2026-08-20 |
 | [Slumber](https://open.spotify.com/track/4zE3EZNDuoLabKLlvWcuBw) | [Nebuu](https://open.spotify.com/artist/4OHXOR1h0JhQBarufXpOtP) | [Slumber](https://open.spotify.com/album/6HwXGFUGqfDeaisYykNZGw) | 2:17 | 2024-08-23 | 2026-07-05 |

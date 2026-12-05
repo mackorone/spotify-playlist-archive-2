@@ -20681,6 +20681,28 @@
     },
     {
       "album": {
+        "name": "NOTHING BUT LOVE",
+        "url": "https://open.spotify.com/album/6FIyXCMwlSELkw6lLaT7rv"
+      },
+      "artists": [
+        {
+          "name": "Jamil",
+          "url": "https://open.spotify.com/artist/4JDmvmyrWfrOVik0WkuoSu"
+        },
+        {
+          "name": "Aaron Cole",
+          "url": "https://open.spotify.com/artist/0OQ8y7heASb1vEX5WXvjCr"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164571,
+      "name": "NOTHING BUT LOVE",
+      "url": "https://open.spotify.com/track/6s7Q4UBbQwnxf5TLoYeZdR"
+    },
+    {
+      "album": {
         "name": "Nothing Can Change Your Mind",
         "url": "https://open.spotify.com/album/4Rb3YN9ZIiNiSut96h7usu"
       },

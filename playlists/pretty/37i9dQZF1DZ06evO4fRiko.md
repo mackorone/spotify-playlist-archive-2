@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4fRiko.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 998,755 likes - 50 songs - 3 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 998,790 likes - 50 songs - 3 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4fRiko.md) - [plain]
 | 49 | [Obvious](https://open.spotify.com/track/3sssByeVMy15Vc2O6hbQmu) | [Chris Brown](https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z) | [BROWN](https://open.spotify.com/album/7GToxH8az0ztPfYCeOAqij) | 3:06 |
 | 50 | [I Luv This Shit \- Remix \(Bonus Track\)](https://open.spotify.com/track/294pxweq9pggAO32OQVgYw) | [August Alsina](https://open.spotify.com/artist/19Fi1Rj7kk8kyiwxpXy3yM), [Trey Songz](https://open.spotify.com/artist/2iojnBLj0qIMiKPvVhLnsH), [Chris Brown](https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z) | [Testimony \(Deluxe\)](https://open.spotify.com/album/3FHEN0yaab8BxVHXHyaYkk) | 4:26 |
 
-Snapshot ID: `aw9fgAAAAADywi1HB5i1ovzrsHQzifd3`
+Snapshot ID: `axCxAAAAAACvlAfcQzkvqvgC0KGOaRLc`

@@ -4,7 +4,7 @@
 
 > a little indie, a little pop, soda featuring OK MICKEY
 
-1,707 songs - 3 day 13 hr 21 min
+1,708 songs - 3 day 13 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1294,6 +1294,7 @@
 | [Sideways](https://open.spotify.com/track/5fLbVEHBkaGnK9jsVFpDLI) | [Balu Brigada](https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2) | [Sideways](https://open.spotify.com/album/4qmH3sNIPphfjrsruLfUiE) | 3:07 | 2025-08-29 | 2026-01-24 |
 | [Sideways](https://open.spotify.com/track/1lVYnUQjno6unaOAGSsJBS) | [MisterWives](https://open.spotify.com/artist/5ivCbtrcD5N4rD337xIb2z) | [Nosebleeds](https://open.spotify.com/album/7EQ6sixCqVYPCPqARdU1Ct) | 2:44 | 2023-07-14 | 2023-09-16 |
 | [signs of life](https://open.spotify.com/track/64NpFHuR72lUmwegiIxRjj) | [Harvey Brittain](https://open.spotify.com/artist/2xrhDfConcV9D7c1tUqueP) | [signs of life](https://open.spotify.com/album/6CRgFmHNtmk7JIcvMeGASm) | 2:55 | 2026-04-03 | 2026-05-23 |
+| [signs of the season](https://open.spotify.com/track/160BqDZ5WZdv65J1MSH7SO) | [This New Light](https://open.spotify.com/artist/6A6Iy2NAlSomrHjx13YumR) | [signs of the season](https://open.spotify.com/album/4XSgCTUm6qKfaX4YfSKnvN) | 3:51 | 2026-12-04 |  |
 | [Silk Chiffon](https://open.spotify.com/track/0BLY78hYpsH9NqP6X0N8CX) | [MUNA](https://open.spotify.com/artist/6xdRb2GypJ7DqnWAI2mHGn), [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [Silk Chiffon](https://open.spotify.com/album/0tVci75UxNB1H29bpj86tj) | 3:26 | 2022-02-04 | 2022-03-18 |
 | [Silver Tongues](https://open.spotify.com/track/1nMglHq7NFuRLmKizMQajB) | [Louis Tomlinson](https://open.spotify.com/artist/57WHJIHrjOE3iAxpihhMnp) | [Silver Tongues](https://open.spotify.com/album/1uGtR2fbkl45slG5OyUtPt) | 3:25 | 2022-11-11 | 2023-02-11 |
 | [Skeleton Man](https://open.spotify.com/track/7uZXeExokDVRMeSlR4Mquo) | [Capital Cities](https://open.spotify.com/artist/4gwpcMTbLWtBUlOijbVpuu) | [Skeleton Man](https://open.spotify.com/album/2yiWt4khTjAFcWIsCDvhhg) | 3:09 | 2023-10-20 | 2024-01-05 |
@@ -1590,7 +1591,7 @@
 | [Waiting For The Dawn](https://open.spotify.com/track/7ICTrKc2uZHhppHRygXf0b) | [SUM SUN](https://open.spotify.com/artist/3Rkl3UpmEVgW3vEoISzJUT) | [Waiting For The Dawn](https://open.spotify.com/album/2MfBbml4vlNl67SrvjEtQ7) | 3:55 | 2026-03-27 | 2026-05-23 |
 | [Wake Up](https://open.spotify.com/track/49t87UaGyvXM2CJVXNwOsQ) | [thebandfriday](https://open.spotify.com/artist/4GYuunIaiS9R8sPS6hzhFs) | [Wake Up](https://open.spotify.com/album/2WARgPafAX7Taehcpwmi0z) | 3:46 | 2026-02-06 | 2026-05-02 |
 | [Walk Walk Walk](https://open.spotify.com/track/38Uu9WTMaVKOGW6LXxt6rK) | [Good Neighbours](https://open.spotify.com/artist/52N3KGrTWDRhdQJrgBTofE) | [Blue Sky Mentality](https://open.spotify.com/album/0FOIHe5RLulAgBq3HMV4wd) | 2:56 | 2025-10-03 | 2026-02-14 |
-| [WALLFLOWER](https://open.spotify.com/track/0IeBxP5BlIH2BDhQYVsRq3) | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | [WALLFLOWER](https://open.spotify.com/album/2qTsxiYvMYv1uJIzcj29Ao) | 2:58 | 2026-08-28 |  |
+| [WALLFLOWER](https://open.spotify.com/track/0IeBxP5BlIH2BDhQYVsRq3) | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | [WALLFLOWER](https://open.spotify.com/album/2qTsxiYvMYv1uJIzcj29Ao) | 2:58 | 2026-08-28 | 2026-12-05 |
 | [wannabe!](https://open.spotify.com/track/1GRm70qZVH8GAjyPIZcpV4) | [Kevian Kraemer](https://open.spotify.com/artist/4YuuDwJsOgciB2sYUvmo4a) | [wannabe!](https://open.spotify.com/album/0oDjFPkkSXX2xRYvAiyZDN) | 2:12 | 2025-10-31 | 2026-02-14 |
 | [Want Want](https://open.spotify.com/track/5fmaigGNZqMUv3bW6FCs2L) | [Maggie Rogers](https://open.spotify.com/artist/4NZvixzsSefsNiIqXn0NDe) | [Want Want](https://open.spotify.com/album/4hHUyNuLV7kIyHh4pBQNCE) | 3:08 | 2022-06-03 | 2022-08-27 |
 | [Wanted?](https://open.spotify.com/track/2rYllInztQMtHyuVFUyci5) | [Jesse®](https://open.spotify.com/artist/4as3khXWaPjfkFdCA0JWMo) | [Wanted?](https://open.spotify.com/album/4Kd7ghDh5uUwfUCldPS6eN) | 3:51 | 2024-09-20 | 2025-01-11 |

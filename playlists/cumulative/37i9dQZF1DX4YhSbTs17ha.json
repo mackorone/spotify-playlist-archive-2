@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-09",
-  "description": "Las canciones de pop m\u00e1s exitosas en M\u00e9xico. Nicki Nicole en portada.\n",
+  "description": "Las canciones de pop m\u00e1s exitosas en M\u00e9xico. DANNA en portada.\n",
   "name": "S\u00f3lo Pop",
   "tracks": [
     {
@@ -1566,7 +1566,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 181000,
       "name": "angelical",
       "url": "https://open.spotify.com/track/0jKZSiuz4qjPpTSsKXNEOj"
@@ -1854,7 +1854,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 238659,
       "name": "Astra Nova",
       "url": "https://open.spotify.com/track/7mSbdP6w3jPZvxmzgqr02q"
@@ -4883,6 +4883,24 @@
     },
     {
       "album": {
+        "name": "De Donde Soy - Regreso a Casa Original Soundtrack",
+        "url": "https://open.spotify.com/album/4aMJZ0FhJBpr9Kb9OxvduV"
+      },
+      "artists": [
+        {
+          "name": "Mau y Ricky",
+          "url": "https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220705,
+      "name": "De Donde Soy - Regreso a Casa Original Soundtrack",
+      "url": "https://open.spotify.com/track/107P8IzypsPalYGx7Mq1xF"
+    },
+    {
+      "album": {
         "name": "DE LUNES A LUNES",
         "url": "https://open.spotify.com/album/2ESHmQZeKsZgnEA6HTCKt9"
       },
@@ -5894,7 +5912,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 184251,
       "name": "Dumb Boy (ojo de loca)",
       "url": "https://open.spotify.com/track/4TKBvVu4tHy7kX9ewht29n"
@@ -6576,7 +6594,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 167486,
       "name": "Ella es el Hechizo - De \"Hechizo: Bienvenidos a Hexe\"",
       "url": "https://open.spotify.com/track/1jiVKjIHGCgh2vcuP3onKI"
@@ -9018,7 +9036,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 212794,
       "name": "LA APUESTA",
       "url": "https://open.spotify.com/track/56GIxVbEkklSLH3ausSpqG"
@@ -9412,6 +9430,24 @@
       "duration_ms": 165300,
       "name": "LA FKN VIBRA",
       "url": "https://open.spotify.com/track/27jPEr2DWvpzcvEjW1OFPJ"
+    },
+    {
+      "album": {
+        "name": "La Gata Bajo La Lluvia",
+        "url": "https://open.spotify.com/album/4yeeFVuvhKfXjIqsIUJR3h"
+      },
+      "artists": [
+        {
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246325,
+      "name": "La Gata Bajo La Lluvia",
+      "url": "https://open.spotify.com/track/0Spzdlvmmd7ia0fFQiyOqQ"
     },
     {
       "album": {
@@ -10753,6 +10789,24 @@
     },
     {
       "album": {
+        "name": "Louis",
+        "url": "https://open.spotify.com/album/5lnZRVgLhlCTWwpk4Sjb0k"
+      },
+      "artists": [
+        {
+          "name": "Eden Mu\u00f1oz",
+          "url": "https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215650,
+      "name": "Louis",
+      "url": "https://open.spotify.com/track/2GKO054Qaf5Sq65wv7b7Kt"
+    },
+    {
+      "album": {
         "name": "Lovelove U",
         "url": "https://open.spotify.com/album/7K4D7qSpRkKY2WqIAJo9Dv"
       },
@@ -12003,6 +12057,24 @@
     },
     {
       "album": {
+        "name": "Mi Gran Amor",
+        "url": "https://open.spotify.com/album/1ytcEORAVmz4KcN5zrgncu"
+      },
+      "artists": [
+        {
+          "name": "Luis Miguel",
+          "url": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235000,
+      "name": "Mi Gran Amor",
+      "url": "https://open.spotify.com/track/7wwu8ZYoChhwrsyrUQMzoW"
+    },
+    {
+      "album": {
         "name": "Mi Pecadito",
         "url": "https://open.spotify.com/album/2YsZcOI0c1Eyo0JlDAGwXD"
       },
@@ -12222,7 +12294,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 155171,
       "name": "Migajas",
       "url": "https://open.spotify.com/track/6X0xjArooU3ErLHpJAhx7w"
@@ -13642,6 +13714,28 @@
       "duration_ms": 186613,
       "name": "Noches De Verano",
       "url": "https://open.spotify.com/track/5LgasjuMHee4NZ4LsoaOh0"
+    },
+    {
+      "album": {
+        "name": "Not Giving Up On Us",
+        "url": "https://open.spotify.com/album/72HWLg50GDyo1xEBYxYajK"
+      },
+      "artists": [
+        {
+          "name": "Martin Garrix",
+          "url": "https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ"
+        },
+        {
+          "name": "Aitana",
+          "url": "https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225458,
+      "name": "Not Giving Up On Us",
+      "url": "https://open.spotify.com/track/0qGaIVgJ1dzxyu03EEHv2a"
     },
     {
       "album": {
@@ -16344,7 +16438,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 180048,
       "name": "REPLAY",
       "url": "https://open.spotify.com/track/3HXmwQEAAtkGRWoC4yp3pD"
@@ -17376,6 +17470,24 @@
       "duration_ms": 153674,
       "name": "Siempre Que Lo Beso",
       "url": "https://open.spotify.com/track/7uxUSeO7fa3gVn0mNg2SyR"
+    },
+    {
+      "album": {
+        "name": "Pisteando Con La Regida, Vol. 4",
+        "url": "https://open.spotify.com/album/46usMaMchiqRsPqLEVrriB"
+      },
+      "artists": [
+        {
+          "name": "Fuerza Regida",
+          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205929,
+      "name": "Simplemente Amigos",
+      "url": "https://open.spotify.com/track/3KyxOrA8yoenoBtsIeCo3g"
     },
     {
       "album": {
@@ -19832,6 +19944,24 @@
       "duration_ms": 182129,
       "name": "Una y Otra Vez",
       "url": "https://open.spotify.com/track/01Jau2dvxahy6s00VFFB0n"
+    },
+    {
+      "album": {
+        "name": "CUANDO SEA GRANDE",
+        "url": "https://open.spotify.com/album/6bE9tPrOzoWDfLt6A9JLtK"
+      },
+      "artists": [
+        {
+          "name": "Alleh",
+          "url": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170083,
+      "name": "uno+1",
+      "url": "https://open.spotify.com/track/1KKzN6CcBtSSL480YmG76k"
     },
     {
       "album": {

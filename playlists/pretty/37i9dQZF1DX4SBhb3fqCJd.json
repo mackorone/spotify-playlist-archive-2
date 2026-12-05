@@ -1,6 +1,6 @@
 {
   "description": "Where R&B lives. Cover: Leon Thomas",
-  "num_followers": 5988678,
+  "num_followers": 5988049,
   "original_name": "RNB X",
   "owner": {
     "name": "Spotify",
@@ -70,10 +70,14 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "SZA",
+          "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
         }
       ],
       "duration_ms": 160000,
-      "name": "MSG",
+      "name": "MSG (feat. SZA)",
       "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy"
     },
     {

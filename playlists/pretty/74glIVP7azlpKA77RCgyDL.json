@@ -1,13 +1,113 @@
 {
   "description": "Every week badass heavy-music artists drop badass new cuts, and every week we&#x27;ll add those tracks to this evolving list for your headbanging pleasure.",
-  "num_followers": 9212,
+  "num_followers": 9213,
   "original_name": "Best New Songs Right Now",
   "owner": {
     "name": "revolvermagazine",
     "url": "https://open.spotify.com/user/revolvermagazine"
   },
-  "snapshot_id": "AAARjR85t7uoOa/EZWNEJz15BVBla8wg",
+  "snapshot_id": "AAARmHHA87Dr63yyLauqv69ExNoXfB1i",
   "tracks": [
+    {
+      "added_at": "2026-12-04 18:52:30",
+      "album": {
+        "name": "Through The White",
+        "url": "https://open.spotify.com/album/5ZvEeopm9Hq3tR4GhL5Wnv"
+      },
+      "artists": [
+        {
+          "name": "Breaking Benjamin",
+          "url": "https://open.spotify.com/artist/5BtHciL0e0zOP7prIHn3pP"
+        }
+      ],
+      "duration_ms": 168169,
+      "name": "Through The White",
+      "url": "https://open.spotify.com/track/5EKuG9mCDOetoJMeARUI4u"
+    },
+    {
+      "added_at": "2026-12-04 17:21:12",
+      "album": {
+        "name": "PAST THE POINT",
+        "url": "https://open.spotify.com/album/78mAto7mTtkrvxaT3IWY6b"
+      },
+      "artists": [
+        {
+          "name": "No Warning",
+          "url": "https://open.spotify.com/artist/0TfABr1qhx6v684iWSBdob"
+        },
+        {
+          "name": "Greg Willmott",
+          "url": "https://open.spotify.com/artist/6nsJaPwKYTGApVBpnIkK8Q"
+        }
+      ],
+      "duration_ms": 63853,
+      "name": "PAST THE POINT",
+      "url": "https://open.spotify.com/track/6ZOd3PmMPpvgC5D4r42YWZ"
+    },
+    {
+      "added_at": "2026-12-04 17:20:56",
+      "album": {
+        "name": "r e v e l a t 1 0 n s",
+        "url": "https://open.spotify.com/album/2NoOSCLUMXeodNjFM2Ilnu"
+      },
+      "artists": [
+        {
+          "name": "STARSET",
+          "url": "https://open.spotify.com/artist/0kD8IT1CzF7js2XKM9lLLa"
+        }
+      ],
+      "duration_ms": 205818,
+      "name": "e n 1 g m a",
+      "url": "https://open.spotify.com/track/7vE9jTLb2BX4YNtYil5dph"
+    },
+    {
+      "added_at": "2026-12-04 17:21:32",
+      "album": {
+        "name": "The Ache of Absorbing",
+        "url": "https://open.spotify.com/album/0CngKPE4UWp5pSNPQIb48e"
+      },
+      "artists": [
+        {
+          "name": "Bitter Breath",
+          "url": "https://open.spotify.com/artist/0VLqB4hfiXERxxCE2OaVLp"
+        }
+      ],
+      "duration_ms": 236000,
+      "name": "I Hope Your Light is Bleak",
+      "url": "https://open.spotify.com/track/34aiTBrHwTaBn9af0RVoxn"
+    },
+    {
+      "added_at": "2026-12-04 18:17:37",
+      "album": {
+        "name": "(MEGA) MEGATONS",
+        "url": "https://open.spotify.com/album/6GqekOp7neFZy9j9slvMdv"
+      },
+      "artists": [
+        {
+          "name": "The Barbarians of California",
+          "url": "https://open.spotify.com/artist/4ssLjypWLLQ2kP9aHRMraO"
+        }
+      ],
+      "duration_ms": 128786,
+      "name": "DING DONG DITCH (MEGA MEGATONS)",
+      "url": "https://open.spotify.com/track/2czubZPwxpp4OTqnEIghQA"
+    },
+    {
+      "added_at": "2026-12-04 17:59:23",
+      "album": {
+        "name": "Lost",
+        "url": "https://open.spotify.com/album/14TOjU2HixQgDoU1sovQPs"
+      },
+      "artists": [
+        {
+          "name": "Currents",
+          "url": "https://open.spotify.com/artist/5pqvAI85RMxL9K0xHvSwGu"
+        }
+      ],
+      "duration_ms": 236400,
+      "name": "Lost",
+      "url": "https://open.spotify.com/track/0HeqygXM6Ge1ZnV1JOGwVg"
+    },
     {
       "added_at": "2026-11-27 22:29:57",
       "album": {

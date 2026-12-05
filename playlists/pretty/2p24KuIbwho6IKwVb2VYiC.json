@@ -1,13 +1,29 @@
 {
   "description": "The best Dance, House, Bass and EDM tracks right now, curated by <a href=\"https://www.instagram.com/nightvision/\">NIGHTVISION</a>!  Cover: Loud Luxury",
-  "num_followers": 20918,
+  "num_followers": 20916,
   "original_name": "ALL ACCESS DANCE",
   "owner": {
     "name": "uDiscover Canada",
     "url": "https://open.spotify.com/user/digsterca"
   },
-  "snapshot_id": "AAAh4N6kEnEzuxUNyxvCGqwONr4TJaU/",
+  "snapshot_id": "AAAh4ro97I2UvMJ9gsIJZtcHLnvZ1Zsq",
   "tracks": [
+    {
+      "added_at": "2026-12-04 15:15:07",
+      "album": {
+        "name": "Fast Times",
+        "url": "https://open.spotify.com/album/6V0UtTLRmASYUTHzpt69Gm"
+      },
+      "artists": [
+        {
+          "name": "Felix Cartal",
+          "url": "https://open.spotify.com/artist/6roDXEmZ6AARdOUv6x5U2v"
+        }
+      ],
+      "duration_ms": 197192,
+      "name": "Fast Times",
+      "url": "https://open.spotify.com/track/1Ll0gE8FTYQQ5idew9u0VY"
+    },
     {
       "added_at": "2026-11-20 18:42:50",
       "album": {

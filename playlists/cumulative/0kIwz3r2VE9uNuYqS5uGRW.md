@@ -4,7 +4,7 @@
 
 > 
 
-310 songs - 16 hr 14 min
+311 songs - 16 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -196,6 +196,7 @@
 | [no evidence](https://open.spotify.com/track/3SbYA5SX1jA1sLpbume305) | [Jonas Feurle](https://open.spotify.com/artist/0wu3fN6dTlMop83dDnMwke), [scrutch](https://open.spotify.com/artist/5ZgbUIDHqbDpf149oTHsaC) | [anytime but now](https://open.spotify.com/album/3DHm8gapNXPAuy9RuRD6xc) | 2:52 | 2025-08-14 |  |
 | [No Hay Tiempo](https://open.spotify.com/track/2zLn9ZLLxBLJXfjo7kZwVv) | [Lu\-k Mc](https://open.spotify.com/artist/7eBvM4CyBRXoJK0l7dUTkq) | [No Hay Tiempo](https://open.spotify.com/album/6twp3uVTUMbnQGgo9iHiFJ) | 3:27 | 2026-04-02 |  |
 | [No Lover](https://open.spotify.com/track/37V9X9p9qwOarHwCjsCSRr) | [Haryx](https://open.spotify.com/artist/3KyoaBJkZoxcSSuFnuv9lA) | [No Lover](https://open.spotify.com/album/4TAfyJTinnMVPLUfnEz6gX) | 2:30 | 2025-11-03 |  |
+| [Noho](https://open.spotify.com/track/3OrVXipHOvpL9fAFLTzkLS) | [Viivë](https://open.spotify.com/artist/6lx4UCUtmw94Q94Orf6N7P) | [F.O.O.L.S \(Falling out of Love Songs\)](https://open.spotify.com/album/3TkJfi4EicscYu8CvkTfSE) | 3:33 | 2026-12-04 |  |
 | [Northwoods](https://open.spotify.com/track/3q9YV0kullF1IIEUoKTadq) | [Simon Alexander](https://open.spotify.com/artist/4i4s4cwfzGvsURbt6rzKTA) | [A Place to Call Home](https://open.spotify.com/album/5XnHiDa8vkJc95wnLw74mx) | 3:47 | 2026-01-07 |  |
 | [Not The Daddy](https://open.spotify.com/track/1PDVvDWwRCdKq2iRT6Y1fM) | [JTJ](https://open.spotify.com/artist/0PkAEfOeWDtQBlL4W0NsZv) | [Not The Daddy](https://open.spotify.com/album/4aLpx4ebbNid4AyS0C3Wj4) | 3:20 | 2025-08-14 |  |
 | [NOW THAT I’M UP](https://open.spotify.com/track/4fMExohtJgou8vc2nV9QSI) | [Swízzy](https://open.spotify.com/artist/0UECTvB4F2xASEH91yftgO) | [NOW THAT I’M UP](https://open.spotify.com/album/5E3haJjBqElPzW9nR5Q0i2) | 2:25 | 2026-05-09 |  |

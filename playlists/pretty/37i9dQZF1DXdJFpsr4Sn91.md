@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 
 > Nousussa olevat hitit\. 🌪️
 
-[Spotify](https://open.spotify.com/user/spotify) - 59,199 likes - 50 songs - 2 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 59,188 likes - 50 songs - 2 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -26,8 +26,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 | 16 | [PALOKUNTA](https://open.spotify.com/track/0xdOpyvLhP9uTgHFosrSN7) | [Dw](https://open.spotify.com/artist/15Z5mFdFBkUbtTZhI0DDVP) | [PALOKUNTA](https://open.spotify.com/album/4wOzqHtHcCoqSKMh3Bx4y8) | 2:19 |
 | 17 | [oikees](https://open.spotify.com/track/5PafEFpYfVg7SUNc8T8Bdq) | [louna0nline](https://open.spotify.com/artist/363l8KbAMnNgWeNfH9m6Jy), [keiju](https://open.spotify.com/artist/78Q5OnbgoyHMj5aHlGljK5) | [starseed](https://open.spotify.com/album/0VUd4XVqLzcLlp6rez60Eb) | 3:25 |
 | 18 | [10!](https://open.spotify.com/track/5wGpuoijb2FQHzk4AQeBw0) | [keiju](https://open.spotify.com/artist/78Q5OnbgoyHMj5aHlGljK5), [MOMO](https://open.spotify.com/artist/5rTVXZeHuD0wYlEfNU53Qq) | [PIIKA](https://open.spotify.com/album/7uQXB9fAq0FLImsAIjjuKH) | 2:28 |
-| 19 | [TOP TIER](https://open.spotify.com/track/6sEMr6wCHGQcXdEuy2O8yQ) | [OLGA](https://open.spotify.com/artist/5lrrAnWHek9LEQgB3MCfub) | [\#YOLO \(DELUXE\)](https://open.spotify.com/album/5qGkMcngv1e35X1leRj0Ht) | 3:07 |
-| 20 | [Voidaaks rikkoo hiljaisuus](https://open.spotify.com/track/2g1bCHeYTpcL9mEUJ2Nm5v) | [ELLIMEI](https://open.spotify.com/artist/6rPI72mU3VRYb9YCKGi3ra), [KAUKUA](https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ) | [Voidaaks rikkoo hiljaisuus](https://open.spotify.com/album/37AvpNQzvi0OuJcdEWpb4E) | 2:44 |
+| 19 | [Voidaaks rikkoo hiljaisuus](https://open.spotify.com/track/2g1bCHeYTpcL9mEUJ2Nm5v) | [ELLIMEI](https://open.spotify.com/artist/6rPI72mU3VRYb9YCKGi3ra), [KAUKUA](https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ) | [Voidaaks rikkoo hiljaisuus](https://open.spotify.com/album/37AvpNQzvi0OuJcdEWpb4E) | 2:44 |
+| 20 | [TOP TIER](https://open.spotify.com/track/6sEMr6wCHGQcXdEuy2O8yQ) | [OLGA](https://open.spotify.com/artist/5lrrAnWHek9LEQgB3MCfub) | [\#YOLO \(DELUXE\)](https://open.spotify.com/album/5qGkMcngv1e35X1leRj0Ht) | 3:07 |
 | 21 | [Helahoito](https://open.spotify.com/track/6uSuEu5nMDNlEZuZOcGxCQ) | [Benjamin](https://open.spotify.com/artist/5FgAhHocNrSCn7Ox87uyef) | [Helahoito](https://open.spotify.com/album/34zM5zslQ2AsWwAhP9rhqV) | 3:11 |
 | 22 | [kevät tulee kun sä palaat](https://open.spotify.com/track/66TVSQDoXHHW1P68EwTWcn) | [louna0nline](https://open.spotify.com/artist/363l8KbAMnNgWeNfH9m6Jy) | [kevät tulee kun sä palaat](https://open.spotify.com/album/248ZLnQmHtO0hIGS65UH5t) | 3:15 |
 | 23 | [Mä nautin](https://open.spotify.com/track/2aDIZo4JlcfE4xzrEUhEzw) | [Senya](https://open.spotify.com/artist/49OC47dLyKYSl2EPaZLUaO) | [Mä nautin](https://open.spotify.com/album/6NdaH9R08mFvjSMscSJA0C) | 3:15 |
@@ -48,9 +48,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 | 38 | [Joki](https://open.spotify.com/track/1UIQksFc0StKMDjaTiuNOi) | [Coevisto](https://open.spotify.com/artist/6ntNjeOd8U1y1cFSdp6isr), [Ella Salo](https://open.spotify.com/artist/2vUt7sDnHhUm8TMouc3o0I) | [Joki](https://open.spotify.com/album/5RhuVQHcGxvdBpsmeYwdtB) | 3:18 |
 | 39 | [Monumentti](https://open.spotify.com/track/0WCLWNGw1uABf2TbHbMjWF) | [Lyyti](https://open.spotify.com/artist/1thzcI6KSWuEdFD35WJTtE) | [Monumentti](https://open.spotify.com/album/3FGHPCX492BVAK7SKN2LSF) | 3:57 |
 | 40 | [Holtiton](https://open.spotify.com/track/3kcU4sBCrp7h5uk79TyNiH) | [Nenerchy](https://open.spotify.com/artist/1qQ61UfUcWzv32i0XfTfZy) | [Holtiton](https://open.spotify.com/album/0fVcDc4SNUKdwP6mKz0PUl) | 3:07 |
-| 41 | [Sä et tee hyvää](https://open.spotify.com/track/0vdMyN4EXP6MrisuNQSDNK) | [JAMIE](https://open.spotify.com/artist/3dnCKPxNARblPEoOW0Qn6a) | [Sä et tee hyvää](https://open.spotify.com/album/6Uys83AmKdHAoxxy6F0sUj) | 3:00 |
-| 42 | [BOUJEE](https://open.spotify.com/track/1h444FCFESqo0Uy9WI7iGg) | [Leyla](https://open.spotify.com/artist/6bge4X4r0wfWIDsAM1vcra) | [BOUJEE](https://open.spotify.com/album/2a9G4o3WlvzPpley7XFkcp) | 3:01 |
-| 43 | [Dancing Alone](https://open.spotify.com/track/7lcOwbhhqpVRqudzulstWt) | [Kiara Nelson](https://open.spotify.com/artist/1OtLLpkbo3xLGlPUQV4YHa) | [Dancing Alone](https://open.spotify.com/album/4iTpD1smBxizFvBs13HTzI) | 2:16 |
+| 41 | [Dancing Alone](https://open.spotify.com/track/7lcOwbhhqpVRqudzulstWt) | [Kiara Nelson](https://open.spotify.com/artist/1OtLLpkbo3xLGlPUQV4YHa) | [Dancing Alone](https://open.spotify.com/album/4iTpD1smBxizFvBs13HTzI) | 2:16 |
+| 42 | [Sä et tee hyvää](https://open.spotify.com/track/0vdMyN4EXP6MrisuNQSDNK) | [JAMIE](https://open.spotify.com/artist/3dnCKPxNARblPEoOW0Qn6a) | [Sä et tee hyvää](https://open.spotify.com/album/6Uys83AmKdHAoxxy6F0sUj) | 3:00 |
+| 43 | [BOUJEE](https://open.spotify.com/track/1h444FCFESqo0Uy9WI7iGg) | [Leyla](https://open.spotify.com/artist/6bge4X4r0wfWIDsAM1vcra) | [BOUJEE](https://open.spotify.com/album/2a9G4o3WlvzPpley7XFkcp) | 3:01 |
 | 44 | [Viimeinen kausi](https://open.spotify.com/track/3ZqhLmHpZVi4SVd2dvjL00) | [Edicti](https://open.spotify.com/artist/5sYAbWJ14L78hv98klUjqS) | [Toiveuusintoja](https://open.spotify.com/album/5KzDCx4IE2Sp6a8IrKg3vB) | 2:52 |
 | 45 | [Taistele, pakene](https://open.spotify.com/track/0YeK0NtP7eotOxz07eJaLX) | [Rosi](https://open.spotify.com/artist/5UBkH6rCwJph8r38ZKQug6) | [Pyhiä voimia](https://open.spotify.com/album/68hSkReiNuoSMtyanMKhQH) | 2:50 |
 | 46 | [Hei Supermario \(feat\. Samuell\)](https://open.spotify.com/track/3QWM72gaz0yoRobb9A014a) | [DOG HUSTLERS](https://open.spotify.com/artist/3BH7RY390iBJjKx696bIpb), [Samuell](https://open.spotify.com/artist/6McHq84vR6u1UNTdBiMKvV) | [Hei Supermario \(feat\. Samuell\)](https://open.spotify.com/album/3fyr79gc97RFsMlZnefk6Z) | 1:54 |

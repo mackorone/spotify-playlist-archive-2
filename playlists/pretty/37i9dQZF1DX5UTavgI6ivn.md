@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5UTavgI6ivn.md) - [plain]
 
 > Made pa' perrear, pa' cantar y pa' brindar\. Made pa' acá y pa' allá\. Made in Colombia\. Foto: Køddy G, Ryan Castro
 
-[Spotify](https://open.spotify.com/user/spotify) - 952,542 likes - 50 songs - 2 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 952,474 likes - 50 songs - 2 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5UTavgI6ivn.md) - [plain]
 | 18 | [WINDOW SHOPPER](https://open.spotify.com/track/39W7F5Ayk3AH8cS1IoT9zV) | [Blessd](https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX) | [WINDOW SHOPPER](https://open.spotify.com/album/35PiOjp1Z2AGxSbIh1fUGl) | 3:01 |
 | 19 | [Tengo Ganas 2.0](https://open.spotify.com/track/1M3VD516JAllFu09LLrbEn) | [Andrés Cepeda](https://open.spotify.com/artist/49Z1AvGeUaBSanPaOmplK6), [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau) | [Tengo Ganas 2.0](https://open.spotify.com/album/68Eo39p4QARbUXE7P7SYhk) | 2:39 |
 | 20 | [BRINCAITO](https://open.spotify.com/track/7aRQXMcNhRpyx7oxlkLL8C) | [Ryan Castro](https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz) | [BRINCAITO](https://open.spotify.com/album/0WwODZwr9nuFvSDBGNeMD4) | 2:04 |
-| 21 | [Ware \- Remix](https://open.spotify.com/track/7npnloHzWpHCfmduIITlis) | [Skinny TLW](https://open.spotify.com/artist/3ArCxywf9nzWOeQ24a6iSj), [Mr Plata](https://open.spotify.com/artist/0UWiPOyp26dwNCEKRwo7qO), [Topboy TGR](https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei), [Luis Brown](https://open.spotify.com/artist/1f7FtdbdaRjeeOr0gK9f3L), [DFZM](https://open.spotify.com/artist/6ndLrsgT3MV5CNxIrW71fw) | [Ware \(Remix\)](https://open.spotify.com/album/7rMSF8k1ZlRL0Gn2qId5Al) | 5:07 |
+| 21 | [Ware \- Remix](https://open.spotify.com/track/7npnloHzWpHCfmduIITlis) | [Skinny TLW](https://open.spotify.com/artist/3ArCxywf9nzWOeQ24a6iSj), [Mr Plata](https://open.spotify.com/artist/0UWiPOyp26dwNCEKRwo7qO), [Topboy TGR](https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei), [Luis Brown](https://open.spotify.com/artist/1f7FtdbdaRjeeOr0gK9f3L), [DFZM](https://open.spotify.com/artist/6ndLrsgT3MV5CNxIrW71fw), [Mr Jastin](https://open.spotify.com/artist/27WpZLTLfGwueF05GccNw6) | [Ware \(Remix\)](https://open.spotify.com/album/7rMSF8k1ZlRL0Gn2qId5Al) | 5:07 |
 | 22 | [Dejarte Ir](https://open.spotify.com/track/16vfIvWt0Gw8z2Kj3CE3qt) | [Maisak](https://open.spotify.com/artist/6B1hSmaLdOvChinK2Z7gfi) | [Vallenatico pa la Disco](https://open.spotify.com/album/2NIdcHU9Bs37j9a7WHtUMH) | 2:36 |
 | 23 | [La Medalla](https://open.spotify.com/track/3xXf2AMnx9a8ArfpsOW2Td) | [Camilo](https://open.spotify.com/artist/28gNT5KBp7IjEOQoevXf9N), [Evaluna Montaner](https://open.spotify.com/artist/52qzWdNUp6ebjcNsvgZSiC) | [Para Cuando Sean Mayores](https://open.spotify.com/album/4ObpOQskrI1sAUEysNy4FG) | 3:23 |
 | 24 | [Culpable](https://open.spotify.com/track/1f0qGRxYOXlNR3vXxiqGKd) | [Miguel Bueno](https://open.spotify.com/artist/3frx2nsVBAA3DvbKTE9JeT), [Luis Alfonso](https://open.spotify.com/artist/0GchaVw5KfSVEm0xl0OXEe) | [Culpable](https://open.spotify.com/album/39lco9qqscXeogniQu2Hsu) | 2:39 |

@@ -4,7 +4,7 @@
 
 > New music from your favorite women\.  Cover: Jastin Martin
 
-961 songs - 2 day 6 hr 14 min
+962 songs - 2 day 6 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -287,6 +287,7 @@
 | [Falling Star](https://open.spotify.com/track/3GVQ2ND6tAWHeQemkgpRPe) | [AKIA](https://open.spotify.com/artist/4TiHWoAwePhDOFuPpcls06) | [Falling Star](https://open.spotify.com/album/116nCdc2grKmlE7TWqzeK6) | 3:04 | 2026-11-20 |  |
 | [Family Affair](https://open.spotify.com/track/3aw9iWUQ3VrPQltgwvN9Xu) | [Mary J\. Blige](https://open.spotify.com/artist/1XkoF8ryArs86LZvFOkbyr) | [No More Drama](https://open.spotify.com/album/5QJmKwPveBV4IwLlo4OcG4) | 4:25 | 2024-02-09 | 2024-10-05 |
 | [Fantasy](https://open.spotify.com/track/6xkryXuiZU360Lngd4sx13) | [Mariah Carey](https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ) | [Daydream](https://open.spotify.com/album/1ibYM4abQtSVQFQWvDSo4J) | 4:03 | 2024-02-09 | 2024-10-05 |
+| [Fat Ma \(Remix\)](https://open.spotify.com/track/5YuPeLFw6aOT7FTSrLvlRW) | [Qui](https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396), [Zae France](https://open.spotify.com/artist/7jun6jJ4LOAQfx5gSs6mJX) | [Fat Ma \(Remix\)](https://open.spotify.com/album/6irRWgF6CbiFI12hggJnzU) | 2:37 | 2026-12-04 |  |
 | [Fatal](https://open.spotify.com/track/2UnBCuQtiwlV6oMuix8vi5) | [LÉA THE LEOX](https://open.spotify.com/artist/76yn7CZJcpG479LvqWHh8O) | [FatalAttraction](https://open.spotify.com/album/1wQzK1Wp22pzqyKQsMqYau) | 3:27 | 2026-04-24 | 2026-07-18 |
 | [Favourite Girl](https://open.spotify.com/track/4dzexuh5iUbzVDCfTGvpcz) | [Lizzie Berchie](https://open.spotify.com/artist/4ZdG27oG6K31RhN9XKHt7m) | [Favourite Girl](https://open.spotify.com/album/6lkFxfusm38ggcoTcbZIdZ) | 3:12 | 2026-09-25 |  |
 | [Fed Up](https://open.spotify.com/track/2FCQRQEttBSLBKSR2nh3bE) | [Miranda Rae](https://open.spotify.com/artist/04CM97hjzZvlzAOOHzh59o) | [Soul Food \(Deluxe\)](https://open.spotify.com/album/3SNfyHOdyhJ2upQQL8XGER) | 3:13 | 2026-11-06 |  |

@@ -3609,6 +3609,24 @@
     },
     {
       "album": {
+        "name": "F.O.O.L.S (Falling out of Love Songs)",
+        "url": "https://open.spotify.com/album/3TkJfi4EicscYu8CvkTfSE"
+      },
+      "artists": [
+        {
+          "name": "Viiv\u00eb",
+          "url": "https://open.spotify.com/artist/6lx4UCUtmw94Q94Orf6N7P"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213875,
+      "name": "Noho",
+      "url": "https://open.spotify.com/track/3OrVXipHOvpL9fAFLTzkLS"
+    },
+    {
+      "album": {
         "name": "A Place to Call Home",
         "url": "https://open.spotify.com/album/5XnHiDa8vkJc95wnLw74mx"
       },

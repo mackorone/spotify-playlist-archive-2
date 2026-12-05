@@ -4,7 +4,7 @@
 
 > All of your favourites, new favourites, live favourites and unearthed soon to be favourites\.  <a href="https://www.umusic.ca/collections/rediscover">here</a>
 
-542 songs - 1 day 12 hr 18 min
+543 songs - 1 day 12 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -297,6 +297,7 @@
 | [Make It Stop](https://open.spotify.com/track/1sXirPJQhjgo6BR0bPjAiv) | [Mike D](https://open.spotify.com/artist/1Um2jYfcrBnrDlqvW2KGw8) | [Thank You](https://open.spotify.com/album/4f2eRJXelRGjIu5i7Ow7Hz) | 2:55 | 2026-08-28 |  |
 | [Mama Kin \- 2024 Mix](https://open.spotify.com/track/6wFfvDWhdlrFjBchs1iidh) | [Aerosmith](https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH) | [Mama Kin \(2024 Mix\)](https://open.spotify.com/album/4tBXcje3f1YqjPIxq0yDfy) | 4:35 | 2026-01-30 |  |
 | [Mama Nature Said \- Acoustic Version / 2023 Master](https://open.spotify.com/track/1NzFAjp25uU4K90CfHGc8M) | [Thin Lizzy](https://open.spotify.com/artist/6biWAmrHyiMkX49LkycGqQ) | [Mama Nature Said](https://open.spotify.com/album/4a6gOqdfCo5z7eNL8shWxz) | 3:52 | 2025-05-02 |  |
+| [Mama, I'm Coming Home \- Live From Back To The Beginning](https://open.spotify.com/track/6DfnKV06yFMLP2x3r2DKq3) | [Ozzy Osbourne](https://open.spotify.com/artist/6ZLTlhejhndI4Rh53vYhrY) | [Mama, I'm Coming Home \(Live From Back To The Beginning\)](https://open.spotify.com/album/4rdLzzNIIWCOEXUqibEFBC) | 4:30 | 2026-12-04 |  |
 | [Maneater](https://open.spotify.com/track/4wH4dJgrsxONID6KS2tDQM) | [Nelly Furtado](https://open.spotify.com/artist/2jw70GZXlAI8QzWeY2bgRc) | [Loose](https://open.spotify.com/album/2yboV2QBcVGEhcRlYuPpDT) | 4:18 | 2024-05-23 |  |
 | [Maneater \- DIVINE FEM VERSION](https://open.spotify.com/track/1TfDu9uiS6aPbTwqpGVK9a) | [Nelly Furtado](https://open.spotify.com/artist/2jw70GZXlAI8QzWeY2bgRc), [Adam Tendler](https://open.spotify.com/artist/6vxBMBXy5hzAW7xO8kDTG5) | [The Shadow Sessions: Songs From Loose](https://open.spotify.com/album/7bRFMypZw6a9Ma1xlDgqcQ) | 4:58 | 2026-11-27 |  |
 | [Maps](https://open.spotify.com/track/0hDQV9X1Da5JrwhK8gu86p) | [Yeah Yeah Yeahs](https://open.spotify.com/artist/3TNt4aUIxgfy9aoaft5Jj2) | [Fever To Tell \(Deluxe Remastered\)](https://open.spotify.com/album/44ePwTuWK88vnalqutqJEG) | 3:39 | 2023-10-16 | 2024-05-24 |

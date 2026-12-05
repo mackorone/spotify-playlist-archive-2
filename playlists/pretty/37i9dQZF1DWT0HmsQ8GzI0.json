@@ -1,6 +1,6 @@
 {
   "description": "Zen\u00e9k, amik f\u00e9lreugranak a m\u0171faji hat\u00e1rok el\u0151l. Cover: girlhood, Indigo, laurie.",
-  "num_followers": 17218,
+  "num_followers": 17225,
   "original_name": "Nemazapop",
   "owner": {
     "name": "Spotify",
@@ -603,26 +603,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "\u00c9rted b\u00e1rmit",
-        "url": "https://open.spotify.com/album/1ooWMpU32rLXp8aLBVxOyy"
-      },
-      "artists": [
-        {
-          "name": "4ma",
-          "url": "https://open.spotify.com/artist/61NzhhZc18XgC6318Da9dX"
-        },
-        {
-          "name": "szolnoki",
-          "url": "https://open.spotify.com/artist/7xTpU206maLjUZtvl5xx4X"
-        }
-      ],
-      "duration_ms": 136605,
-      "name": "\u00c9rted b\u00e1rmit",
-      "url": "https://open.spotify.com/track/1bb9zeLZCFS20A5r36MQqg"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "Hirtelen m\u00e9ly\u00fcl",
         "url": "https://open.spotify.com/album/1JpVOO3Ncy4yNWk8yawm0R"
       },
@@ -635,6 +615,22 @@
       "duration_ms": 206000,
       "name": "S\u00d6RSEGG\u0170 L\u00c1NY",
       "url": "https://open.spotify.com/track/0WNJF2hXPt6XmPIYfWrf4s"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "\u00c9rkez\u0151s Indul\u00f3",
+        "url": "https://open.spotify.com/album/22wXi4UKNsLpG0EQX9enfZ"
+      },
+      "artists": [
+        {
+          "name": "Duckshell",
+          "url": "https://open.spotify.com/artist/0UwipkMBTtmv6dORNlafC9"
+        }
+      ],
+      "duration_ms": 247246,
+      "name": "\u00c9rkez\u0151s Indul\u00f3",
+      "url": "https://open.spotify.com/track/7n6PZ0ZFy3G7UDNWe7NcFP"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -655,18 +651,22 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "\u00c9rkez\u0151s Indul\u00f3",
-        "url": "https://open.spotify.com/album/22wXi4UKNsLpG0EQX9enfZ"
+        "name": "\u00c9rted b\u00e1rmit",
+        "url": "https://open.spotify.com/album/1ooWMpU32rLXp8aLBVxOyy"
       },
       "artists": [
         {
-          "name": "Duckshell",
-          "url": "https://open.spotify.com/artist/0UwipkMBTtmv6dORNlafC9"
+          "name": "4ma",
+          "url": "https://open.spotify.com/artist/61NzhhZc18XgC6318Da9dX"
+        },
+        {
+          "name": "szolnoki",
+          "url": "https://open.spotify.com/artist/7xTpU206maLjUZtvl5xx4X"
         }
       ],
-      "duration_ms": 247246,
-      "name": "\u00c9rkez\u0151s Indul\u00f3",
-      "url": "https://open.spotify.com/track/7n6PZ0ZFy3G7UDNWe7NcFP"
+      "duration_ms": 136605,
+      "name": "\u00c9rted b\u00e1rmit",
+      "url": "https://open.spotify.com/track/1bb9zeLZCFS20A5r36MQqg"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -771,6 +771,38 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
+        "name": "IM\u00c1G\u00d3",
+        "url": "https://open.spotify.com/album/6a7Dw3UNp2o57zyLn2vFeQ"
+      },
+      "artists": [
+        {
+          "name": "H\u0171v\u00f6s",
+          "url": "https://open.spotify.com/artist/3xUvGJC2dqdwZ63D801tmA"
+        }
+      ],
+      "duration_ms": 185142,
+      "name": "\u00dcDV A KLUBBAN",
+      "url": "https://open.spotify.com/track/6lqGo3OzCYhPGIX4IRZYDT"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "buligyilkos",
+        "url": "https://open.spotify.com/album/5yDcPJnMl1F01uAYXuT1ah"
+      },
+      "artists": [
+        {
+          "name": "girlhood",
+          "url": "https://open.spotify.com/artist/3fNcMexoD7MGbJ2rzqpk6U"
+        }
+      ],
+      "duration_ms": 178838,
+      "name": "buligyilkos",
+      "url": "https://open.spotify.com/track/1GeJtHPMPHRrYkA4jX3MDb"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
         "name": "Blicc",
         "url": "https://open.spotify.com/album/6XjzZGNmJh7cAfrxI5WiKS"
       },
@@ -803,22 +835,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "IM\u00c1G\u00d3",
-        "url": "https://open.spotify.com/album/6a7Dw3UNp2o57zyLn2vFeQ"
-      },
-      "artists": [
-        {
-          "name": "H\u0171v\u00f6s",
-          "url": "https://open.spotify.com/artist/3xUvGJC2dqdwZ63D801tmA"
-        }
-      ],
-      "duration_ms": 185142,
-      "name": "\u00dcDV A KLUBBAN",
-      "url": "https://open.spotify.com/track/6lqGo3OzCYhPGIX4IRZYDT"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "Gondolatok / Budapest Juke",
         "url": "https://open.spotify.com/album/54CwBk0xvXiVulVD16c0BT"
       },
@@ -839,22 +855,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "buligyilkos",
-        "url": "https://open.spotify.com/album/5yDcPJnMl1F01uAYXuT1ah"
-      },
-      "artists": [
-        {
-          "name": "girlhood",
-          "url": "https://open.spotify.com/artist/3fNcMexoD7MGbJ2rzqpk6U"
-        }
-      ],
-      "duration_ms": 178838,
-      "name": "buligyilkos",
-      "url": "https://open.spotify.com/track/1GeJtHPMPHRrYkA4jX3MDb"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "Az a szerelem",
         "url": "https://open.spotify.com/album/4Cm8J5Zn1umsJcHpUvYwnh"
       },
@@ -867,22 +867,6 @@
       "duration_ms": 293888,
       "name": "Az a szerelem",
       "url": "https://open.spotify.com/track/1NjWjcJmIL9QMXes0R1nWz"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
-        "name": "TRANSFORMANIA",
-        "url": "https://open.spotify.com/album/43q2bqCPhvFRjIC6p64VtO"
-      },
-      "artists": [
-        {
-          "name": "Csinszka",
-          "url": "https://open.spotify.com/artist/5Tnw6MRgzvpCp6iH0YHKJ6"
-        }
-      ],
-      "duration_ms": 231948,
-      "name": "\u00c9n vagyok az aki nem j\u00f3",
-      "url": "https://open.spotify.com/track/01P21N3rbuulKkskjgDXCI"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -907,18 +891,34 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "SZ\u00d3LNI KELL",
-        "url": "https://open.spotify.com/album/47JjFF1Xmb9vnGFSLbTV1l"
+        "name": "TRANSFORMANIA",
+        "url": "https://open.spotify.com/album/43q2bqCPhvFRjIC6p64VtO"
       },
       "artists": [
         {
-          "name": "HIPERKARMA",
-          "url": "https://open.spotify.com/artist/3I4YFS0OzOA9yDOu0hcGqs"
+          "name": "Csinszka",
+          "url": "https://open.spotify.com/artist/5Tnw6MRgzvpCp6iH0YHKJ6"
         }
       ],
-      "duration_ms": 223386,
-      "name": "KICSIKE F\u00c9NY",
-      "url": "https://open.spotify.com/track/0zSJD8hIVRARlAXr6zLnWb"
+      "duration_ms": 231948,
+      "name": "\u00c9n vagyok az aki nem j\u00f3",
+      "url": "https://open.spotify.com/track/01P21N3rbuulKkskjgDXCI"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "csendh\u00e1bor\u00edt\u00e1s?!",
+        "url": "https://open.spotify.com/album/1xjOE1GQmQQzq0OCae1XMl"
+      },
+      "artists": [
+        {
+          "name": "girlhood",
+          "url": "https://open.spotify.com/artist/3fNcMexoD7MGbJ2rzqpk6U"
+        }
+      ],
+      "duration_ms": 179636,
+      "name": "k\u00f6z\u00f6ny",
+      "url": "https://open.spotify.com/track/4eMZw6XRSLEXrVWLmXCgyq"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -935,6 +935,22 @@
       "duration_ms": 218675,
       "name": "1%",
       "url": "https://open.spotify.com/track/3nMdLmpwXWPE8JtJ8bQQVn"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "SZ\u00d3LNI KELL",
+        "url": "https://open.spotify.com/album/47JjFF1Xmb9vnGFSLbTV1l"
+      },
+      "artists": [
+        {
+          "name": "HIPERKARMA",
+          "url": "https://open.spotify.com/artist/3I4YFS0OzOA9yDOu0hcGqs"
+        }
+      ],
+      "duration_ms": 223386,
+      "name": "KICSIKE F\u00c9NY",
+      "url": "https://open.spotify.com/track/0zSJD8hIVRARlAXr6zLnWb"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -959,18 +975,18 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "csendh\u00e1bor\u00edt\u00e1s?!",
-        "url": "https://open.spotify.com/album/1xjOE1GQmQQzq0OCae1XMl"
+        "name": "NEM N\u00c9M\u00cdTHATTOK EL",
+        "url": "https://open.spotify.com/album/2R1Psv1ZPyF3FggKde4rfp"
       },
       "artists": [
         {
-          "name": "girlhood",
-          "url": "https://open.spotify.com/artist/3fNcMexoD7MGbJ2rzqpk6U"
+          "name": "Moln\u00e1r Tam\u00e1s",
+          "url": "https://open.spotify.com/artist/50ktSO1tNyaOAn7mC2lOWm"
         }
       ],
-      "duration_ms": 179636,
-      "name": "k\u00f6z\u00f6ny",
-      "url": "https://open.spotify.com/track/4eMZw6XRSLEXrVWLmXCgyq"
+      "duration_ms": 153747,
+      "name": "NEM N\u00c9M\u00cdTHATTOK EL",
+      "url": "https://open.spotify.com/track/7hiLmgxXlxzfpOQlfqeBU0"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -987,22 +1003,6 @@
       "duration_ms": 205688,
       "name": "Tell Me",
       "url": "https://open.spotify.com/track/6AzZIx5XOcopwhj08yavjk"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
-        "name": "NEM N\u00c9M\u00cdTHATTOK EL",
-        "url": "https://open.spotify.com/album/2R1Psv1ZPyF3FggKde4rfp"
-      },
-      "artists": [
-        {
-          "name": "Moln\u00e1r Tam\u00e1s",
-          "url": "https://open.spotify.com/artist/50ktSO1tNyaOAn7mC2lOWm"
-        }
-      ],
-      "duration_ms": 153747,
-      "name": "NEM N\u00c9M\u00cdTHATTOK EL",
-      "url": "https://open.spotify.com/track/7hiLmgxXlxzfpOQlfqeBU0"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1095,6 +1095,22 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
+        "name": "Gy\u00f6ny\u00f6r\u0171 Rendetlens\u00e9g",
+        "url": "https://open.spotify.com/album/3g6kFvFJ0eJdymybxhynlr"
+      },
+      "artists": [
+        {
+          "name": "Blahalouisiana",
+          "url": "https://open.spotify.com/artist/0W2LWS5PPbVl0f6prrMcoP"
+        }
+      ],
+      "duration_ms": 259624,
+      "name": "Gy\u00f6ny\u00f6r\u0171 Rendetlens\u00e9g",
+      "url": "https://open.spotify.com/track/7hA3VR2GHMbddFVTw2QJ5K"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
         "name": "Egy ezer\u00e9ves orsz\u00e1g hangjegyzetei",
         "url": "https://open.spotify.com/album/3RptKQTe5FcqjNuCPMJYb9"
       },
@@ -1115,22 +1131,6 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Gy\u00f6ny\u00f6r\u0171 Rendetlens\u00e9g",
-        "url": "https://open.spotify.com/album/3g6kFvFJ0eJdymybxhynlr"
-      },
-      "artists": [
-        {
-          "name": "Blahalouisiana",
-          "url": "https://open.spotify.com/artist/0W2LWS5PPbVl0f6prrMcoP"
-        }
-      ],
-      "duration_ms": 259624,
-      "name": "Gy\u00f6ny\u00f6r\u0171 Rendetlens\u00e9g",
-      "url": "https://open.spotify.com/track/7hA3VR2GHMbddFVTw2QJ5K"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
         "name": "z\u00fagj sz\u00e9l",
         "url": "https://open.spotify.com/album/053TgtTiFDCDCL9v3S3cDS"
       },
@@ -1143,22 +1143,6 @@
       "duration_ms": 201000,
       "name": "z\u00fagj sz\u00e9l",
       "url": "https://open.spotify.com/track/0R1J9WiI9xyMppsuLJKRYU"
-    },
-    {
-      "added_at": "2026-12-03 23:02:06",
-      "album": {
-        "name": "MEREDEK",
-        "url": "https://open.spotify.com/album/1MI1354mgUMkUVthQPX2of"
-      },
-      "artists": [
-        {
-          "name": "Lenkke_",
-          "url": "https://open.spotify.com/artist/4tX2dLblK9T1yJ9s6dYjZr"
-        }
-      ],
-      "duration_ms": 191250,
-      "name": "MEREDEK",
-      "url": "https://open.spotify.com/track/3I95UyZXJ3vEJBkyhv6JEu"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1183,6 +1167,22 @@
       "duration_ms": 179045,
       "name": "Groteszk",
       "url": "https://open.spotify.com/track/7DEz8GHB8LxhYNgamY9zXa"
+    },
+    {
+      "added_at": "2026-12-03 23:02:06",
+      "album": {
+        "name": "MEREDEK",
+        "url": "https://open.spotify.com/album/1MI1354mgUMkUVthQPX2of"
+      },
+      "artists": [
+        {
+          "name": "Lenkke_",
+          "url": "https://open.spotify.com/artist/4tX2dLblK9T1yJ9s6dYjZr"
+        }
+      ],
+      "duration_ms": 191250,
+      "name": "MEREDEK",
+      "url": "https://open.spotify.com/track/3I95UyZXJ3vEJBkyhv6JEu"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1247,18 +1247,18 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "TE HIB\u00c1D",
-        "url": "https://open.spotify.com/album/5Rvn8nHAah36fq0hfv2p9W"
+        "name": "kurvanagy ???",
+        "url": "https://open.spotify.com/album/5rtV49XeYdexhaF7uk0N5W"
       },
       "artists": [
         {
-          "name": "Szabikeyz",
-          "url": "https://open.spotify.com/artist/7cyFxt9SpkC7aQb8yULboZ"
+          "name": "girlhood",
+          "url": "https://open.spotify.com/artist/3fNcMexoD7MGbJ2rzqpk6U"
         }
       ],
-      "duration_ms": 175609,
-      "name": "TE HIB\u00c1D",
-      "url": "https://open.spotify.com/track/0fQnEumbJjq7Az4j3iIQ6l"
+      "duration_ms": 151500,
+      "name": "kurvanagy ???",
+      "url": "https://open.spotify.com/track/5BwHgUkJOPriDnrH5RNEwc"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1327,18 +1327,18 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "kurvanagy ???",
-        "url": "https://open.spotify.com/album/5rtV49XeYdexhaF7uk0N5W"
+        "name": "TE HIB\u00c1D",
+        "url": "https://open.spotify.com/album/5Rvn8nHAah36fq0hfv2p9W"
       },
       "artists": [
         {
-          "name": "girlhood",
-          "url": "https://open.spotify.com/artist/3fNcMexoD7MGbJ2rzqpk6U"
+          "name": "Szabikeyz",
+          "url": "https://open.spotify.com/artist/7cyFxt9SpkC7aQb8yULboZ"
         }
       ],
-      "duration_ms": 151500,
-      "name": "kurvanagy ???",
-      "url": "https://open.spotify.com/track/5BwHgUkJOPriDnrH5RNEwc"
+      "duration_ms": 175609,
+      "name": "TE HIB\u00c1D",
+      "url": "https://open.spotify.com/track/0fQnEumbJjq7Az4j3iIQ6l"
     },
     {
       "added_at": "2026-12-03 23:02:06",
@@ -1411,18 +1411,18 @@
     {
       "added_at": "2026-12-03 23:02:06",
       "album": {
-        "name": "Tekereg az \u00e9let",
-        "url": "https://open.spotify.com/album/7L8Ppy9sgDdwTK6sCr9NB0"
+        "name": "i was wrong",
+        "url": "https://open.spotify.com/album/7EXMGa3bhTuRvarlYcGI05"
       },
       "artists": [
         {
-          "name": "Intim Torna Illeg\u00e1l",
-          "url": "https://open.spotify.com/artist/5Eu0ZKYxPuLFCIEmtxzOGV"
+          "name": "The Anahit",
+          "url": "https://open.spotify.com/artist/1MaK1Vfc104UBALiVspffb"
         }
       ],
-      "duration_ms": 202000,
-      "name": "Tekereg az \u00e9let",
-      "url": "https://open.spotify.com/track/39QcXc8dDjemVeC4DetHuF"
+      "duration_ms": 178432,
+      "name": "i was wrong",
+      "url": "https://open.spotify.com/track/6YMgZe04qLOXyc84DCyTHN"
     }
   ],
   "unique_name": "Nemazapop",

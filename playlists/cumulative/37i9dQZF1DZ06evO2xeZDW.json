@@ -81,6 +81,24 @@
     },
     {
       "album": {
+        "name": "The Family Stone (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/4ybocMIbRyzjxd3dLFtStJ"
+      },
+      "artists": [
+        {
+          "name": "Michael Giacchino",
+          "url": "https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236466,
+      "name": "A Very Good Tree",
+      "url": "https://open.spotify.com/track/4bq8GGI9EvhuBoxQgluSDU"
+    },
+    {
+      "album": {
         "name": "The Batman (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/18nTX27XXEYARGmWMTgD19"
       },
@@ -1260,7 +1278,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 155053,
       "name": "There's No Place Like Home - From \"Lost: Season 4\"",
       "url": "https://open.spotify.com/track/6jkBKdSQYzO4ht3m1MHGNp"

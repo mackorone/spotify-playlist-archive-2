@@ -11035,6 +11035,28 @@
     },
     {
       "album": {
+        "name": "Soul of Payanam",
+        "url": "https://open.spotify.com/album/6IDw05SzhRQCMsT5kOpevU"
+      },
+      "artists": [
+        {
+          "name": "Navyan Vaayuputhra",
+          "url": "https://open.spotify.com/artist/1tSUETJhbpd4W5ycJFl2OI"
+        },
+        {
+          "name": "Dacha Vaishnavi",
+          "url": "https://open.spotify.com/artist/4rWMgG3bEGaFjc7rc1HWCf"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176993,
+      "name": "Soul of Payanam",
+      "url": "https://open.spotify.com/track/69PBsWgCZBpF34cwFUCeRo"
+    },
+    {
+      "album": {
         "name": "Soul Saga",
         "url": "https://open.spotify.com/album/18b6W0d45fexeM3G2ilGy1"
       },

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 
 > New music by Luis Miguel, KAROL G & La Obsesion, Alleh, Fuerza Regida and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 646,960 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 647,045 likes - 50 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,10 +35,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 | 25 | [No Lo Vas A Entender](https://open.spotify.com/track/5v2JpjdsuxyjLE2mFkPAnh) | [Los Mesoneros](https://open.spotify.com/artist/0OluGbRuQQEcYyttGww517) | [No Lo Vas A Entender](https://open.spotify.com/album/2BeGHGiioMV8G3ONTcalUL) | 3:06 |
 | 26 | [SOLA](https://open.spotify.com/track/1ESjyYMfswTA6YJ1wqvrfr) | [YOSHI](https://open.spotify.com/artist/399j7KzhXlNysKZvb55lxd), [KUINA](https://open.spotify.com/artist/2fjInVWSawW5FUnXd3QLqb) | [SOLA](https://open.spotify.com/album/0kKFdO3gQ06hlKRg7VqcpX) | 3:49 |
 | 27 | [Ni Se Le Ocurra](https://open.spotify.com/track/5JNOeGVg26ThqYmhsUKbAX) | [Maisak](https://open.spotify.com/artist/6B1hSmaLdOvChinK2Z7gfi) | [Ni Se Le Ocurra](https://open.spotify.com/album/4C5hUVcHUs8c4l3m2DATG9) | 2:28 |
-| 28 | [STARTED](https://open.spotify.com/track/7ERyeA6glRWG0C3vVX9Nel) | [Midnvght](https://open.spotify.com/artist/2f0j8IhXgOli2Ub2amAiUZ), [Eladio Carrión](https://open.spotify.com/artist/1BpDbytB12TDAvFmTEQY52) | [AMATERASU](https://open.spotify.com/album/1b6PrhZQmi5h3MvahNHTGu) | 3:29 |
+| 28 | [STARTED](https://open.spotify.com/track/7ERyeA6glRWG0C3vVX9Nel) | [Midnvght](https://open.spotify.com/artist/2f0j8IhXgOli2Ub2amAiUZ), [Eladio Carrion](https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e) | [AMATERASU](https://open.spotify.com/album/1b6PrhZQmi5h3MvahNHTGu) | 3:29 |
 | 29 | [Chicas Superpoderosas](https://open.spotify.com/track/64ut6dUBVdMtYJurIxydDz) | [Yeri Mua](https://open.spotify.com/artist/2Atk4SWx7daQtItQBa735M), [Emi Blue](https://open.spotify.com/artist/5PqJ1FTbrF7vML9bDQjZ6U) | [Las P\*tas Aman También \(Deluxe\)](https://open.spotify.com/album/1zbSfhn82TrbvvvxsNDTtg) | 2:29 |
 | 30 | [STO](https://open.spotify.com/track/1fx0IAOTH0sHUKtqgpuZ61) | [Jory Boy](https://open.spotify.com/artist/5lFhCi03HDneWzvCxGctrT), [Rome LMN](https://open.spotify.com/artist/0Q2SdTYqioFqrQTbawYHAS) | [STO](https://open.spotify.com/album/6bYNOre2QDk9Y90lZ5LKn7) | 3:11 |
-| 31 | [Camaron con Pulpo](https://open.spotify.com/track/3a2P62PfCsYqxzkBizCHu1) | [El Rabbanito](https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z) | [Desde La Oficina Vol.2 \(Con Banda\)](https://open.spotify.com/album/2IFzo2BG7F3WKkyt32tgLu) | 2:34 |
+| 31 | [Camaron con Pulpo](https://open.spotify.com/track/3a2P62PfCsYqxzkBizCHu1) | [El Rabbanito](https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z), [El Fantasma](https://open.spotify.com/artist/0my6Pg4I28dVcZLSpAkqhv) | [Desde La Oficina Vol.2 \(Con Banda\)](https://open.spotify.com/album/2IFzo2BG7F3WKkyt32tgLu) | 2:34 |
 | 32 | [Squirt Garden](https://open.spotify.com/track/1zFp2yMCQY2TRcOiDPFPmf) | [Tutu](https://open.spotify.com/artist/2oJG42nDNigJngS1nlWm2W), [Conep](https://open.spotify.com/artist/5kCv5opFav2P7nPl8FiEQx) | [Squirt Garden](https://open.spotify.com/album/3zZsg2GKUIbahE22e951Rp) | 2:53 |
 | 33 | [Farandulero](https://open.spotify.com/track/4jto08fXHBtZqwEf02Nhsd) | [Jimmy Rodriguez](https://open.spotify.com/artist/4M355xYeWAVoaecF6LL2av), [Gilberto Santa Rosa](https://open.spotify.com/artist/27vNK840zYq6IfDijHPsv1) | [Farandulero](https://open.spotify.com/album/5piqnzNgsINr5ThJCADNws) | 3:57 |
 | 34 | [LAS SANTAS HORAS](https://open.spotify.com/track/2pxpChX1mopGwasGBmRKJH) | [Eix](https://open.spotify.com/artist/384MqcXCGGFh9UcjI5Tpc5), [Dale Pututi & Nesty](https://open.spotify.com/artist/2RAbA5yism1Fw9Cl4bxDDP), [Dale Pututi](https://open.spotify.com/artist/0qgEwzU6TJsJF0L7iyYY8z), [Nesty](https://open.spotify.com/artist/5ea5Ly7r7aR3kaQQteUDmg) | [LAS SANTAS HORAS](https://open.spotify.com/album/5N7SKmQ3B03sxBXn4rWb2O) | 3:03 |

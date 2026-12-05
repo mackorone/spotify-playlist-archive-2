@@ -4,7 +4,7 @@
 
 > Dive into a diverse collection of recent releases from Christian and inspirational artists across all genres\. Cover: Jordan G\. Welch
 
-1,734 songs - 4 day 12 hr 26 min
+1,735 songs - 4 day 12 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1078,6 +1078,7 @@
 | [Not Giving Up](https://open.spotify.com/track/3OQs3SzAncJLETlqePdLAt) | [Kaelob Mecum](https://open.spotify.com/artist/0Mz8GEgLhb3heEDpRTtnr4) | [Not Giving Up](https://open.spotify.com/album/0rZBQTvlLAQXY3snxQDERA) | 3:41 | 2026-05-29 | 2026-07-04 |
 | [Not The End](https://open.spotify.com/track/4UxBbFETMwBIHhXtlAI0Po) | [Edward Rivera](https://open.spotify.com/artist/3N438PUTMEgLrL1n32VTxv) | [Not The End](https://open.spotify.com/album/1z9cu0bqNqoJ0YHZqzmMM8) | 2:41 | 2025-03-14 | 2025-06-07 |
 | [Nothin' Sweeter](https://open.spotify.com/track/2MCjqcZLDI9SCJ4MnsYFS1) | [TobyMac](https://open.spotify.com/artist/5VX8hxrcfJWwaTLiqGUHG3) | [Nothin' Sweeter](https://open.spotify.com/album/6oYpqdXHLXt9tKRpc7KVlU) | 2:56 | 2024-06-07 | 2024-08-10 |
+| [NOTHING BUT LOVE](https://open.spotify.com/track/6s7Q4UBbQwnxf5TLoYeZdR) | [Jamil](https://open.spotify.com/artist/4JDmvmyrWfrOVik0WkuoSu), [Aaron Cole](https://open.spotify.com/artist/0OQ8y7heASb1vEX5WXvjCr) | [NOTHING BUT LOVE](https://open.spotify.com/album/6FIyXCMwlSELkw6lLaT7rv) | 2:44 | 2026-12-04 |  |
 | [Nothing Can Change Your Mind](https://open.spotify.com/track/140DfC12u1IlCu3JIvjNmo) | [Jonathan Ogden](https://open.spotify.com/artist/2Q1d40J0u4IWGg4oZNPBZ7), [Taylor Armstrong](https://open.spotify.com/artist/3CVk2LzA3zH6FBAXuPbnhc) | [Nothing Can Change Your Mind](https://open.spotify.com/album/4Rb3YN9ZIiNiSut96h7usu) | 3:20 | 2025-08-04 | 2025-09-15 |
 | [NOTHING ELSE \(feat\. Thomas Rhett\)](https://open.spotify.com/track/7hfaKEkB7hZUtiDMQ99459) | [Forrest Frank](https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ), [Thomas Rhett](https://open.spotify.com/artist/6x2LnllRG5uGarZMsD4iO8) | [NOTHING ELSE \(feat\. Thomas Rhett\)](https://open.spotify.com/album/6pMp0bsoaZqGcFYAngdsJ3) | 1:58 | 2025-03-14 | 2025-04-19 |
 | [Nothing Impossible](https://open.spotify.com/track/5QxYahCQ0yc7AX7EQQc5d6) | [Young Oceans](https://open.spotify.com/artist/41crVXG3GeS8TmyWEaPZVr) | [Love Like Raindrops Made of Light](https://open.spotify.com/album/6EwSzxPcvgqlgHngQ0x2SU) | 5:20 | 2025-11-15 | 2026-01-18 |

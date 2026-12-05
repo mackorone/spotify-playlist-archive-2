@@ -1,6 +1,6 @@
 {
   "description": "Brighten your day with a mix of folksy mood boosters.",
-  "num_followers": 1861510,
+  "num_followers": 1861404,
   "original_name": "Happy Folk",
   "owner": {
     "name": "Spotify",
@@ -27,18 +27,18 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "My Head Is An Animal",
-        "url": "https://open.spotify.com/album/4p9dVvZDaZliSjTCbFRhJy"
+        "name": "Fool's Gold",
+        "url": "https://open.spotify.com/album/5v8FMiboqfjBxM7UgkIgtG"
       },
       "artists": [
         {
-          "name": "Of Monsters and Men",
-          "url": "https://open.spotify.com/artist/4dwdTW1Lfiq0cM8nBAqIIz"
+          "name": "Buffalo Traffic Jam",
+          "url": "https://open.spotify.com/artist/22LEPYRDhoThnbpShy6fV7"
         }
       ],
-      "duration_ms": 278373,
-      "name": "Dirty Paws",
-      "url": "https://open.spotify.com/track/5g7rJvWYVrloJZwKiShqlS"
+      "duration_ms": 197539,
+      "name": "Fool's Gold",
+      "url": "https://open.spotify.com/track/54uoj9Bb6k97wSQ9MezOYU"
     },
     {
       "added_at": "2026-10-09 04:02:12",
@@ -59,18 +59,18 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "Fool's Gold",
-        "url": "https://open.spotify.com/album/5v8FMiboqfjBxM7UgkIgtG"
+        "name": "My Head Is An Animal",
+        "url": "https://open.spotify.com/album/4p9dVvZDaZliSjTCbFRhJy"
       },
       "artists": [
         {
-          "name": "Buffalo Traffic Jam",
-          "url": "https://open.spotify.com/artist/22LEPYRDhoThnbpShy6fV7"
+          "name": "Of Monsters and Men",
+          "url": "https://open.spotify.com/artist/4dwdTW1Lfiq0cM8nBAqIIz"
         }
       ],
-      "duration_ms": 197539,
-      "name": "Fool's Gold",
-      "url": "https://open.spotify.com/track/54uoj9Bb6k97wSQ9MezOYU"
+      "duration_ms": 278373,
+      "name": "Dirty Paws",
+      "url": "https://open.spotify.com/track/5g7rJvWYVrloJZwKiShqlS"
     },
     {
       "added_at": "2026-10-09 04:02:12",
@@ -435,22 +435,6 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "Paradise Valley",
-        "url": "https://open.spotify.com/album/712VoD72K500yLhhgqCyVe"
-      },
-      "artists": [
-        {
-          "name": "John Mayer",
-          "url": "https://open.spotify.com/artist/0hEurMDQu99nJRq8pTxO14"
-        }
-      ],
-      "duration_ms": 254058,
-      "name": "Wildfire",
-      "url": "https://open.spotify.com/track/0QTCTu0CXv4X1JEE4gNpGv"
-    },
-    {
-      "added_at": "2026-10-09 04:02:12",
-      "album": {
         "name": "BRIGHTSIDE",
         "url": "https://open.spotify.com/album/5Vb119mjQekK46CfEWDQXW"
       },
@@ -467,18 +451,18 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "Free Wheeling",
-        "url": "https://open.spotify.com/album/2mRgxy62xHxJDtNMGB7mx3"
+        "name": "Paradise Valley",
+        "url": "https://open.spotify.com/album/712VoD72K500yLhhgqCyVe"
       },
       "artists": [
         {
-          "name": "Le Ren",
-          "url": "https://open.spotify.com/artist/338ANSuWEHPphBye1qDGvF"
+          "name": "John Mayer",
+          "url": "https://open.spotify.com/artist/0hEurMDQu99nJRq8pTxO14"
         }
       ],
-      "duration_ms": 229592,
-      "name": "Free Wheeling",
-      "url": "https://open.spotify.com/track/43DKVQnMysID1lXOaHqG9n"
+      "duration_ms": 254058,
+      "name": "Wildfire",
+      "url": "https://open.spotify.com/track/0QTCTu0CXv4X1JEE4gNpGv"
     },
     {
       "added_at": "2026-10-09 04:02:12",
@@ -499,6 +483,22 @@
       "duration_ms": 230098,
       "name": "You and Me On The Rock (feat. Lucius)",
       "url": "https://open.spotify.com/track/61X73CJcpwGIxgQgKEXbw0"
+    },
+    {
+      "added_at": "2026-10-09 04:02:12",
+      "album": {
+        "name": "Free Wheeling",
+        "url": "https://open.spotify.com/album/2mRgxy62xHxJDtNMGB7mx3"
+      },
+      "artists": [
+        {
+          "name": "Le Ren",
+          "url": "https://open.spotify.com/artist/338ANSuWEHPphBye1qDGvF"
+        }
+      ],
+      "duration_ms": 229592,
+      "name": "Free Wheeling",
+      "url": "https://open.spotify.com/track/43DKVQnMysID1lXOaHqG9n"
     },
     {
       "added_at": "2026-10-09 04:02:12",
@@ -871,22 +871,6 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "Bird Laugh",
-        "url": "https://open.spotify.com/album/2ROjv4DGu67ZcjANJORwK2"
-      },
-      "artists": [
-        {
-          "name": "mildred",
-          "url": "https://open.spotify.com/artist/3yKgN8NhQcYDi6CXDSYKM0"
-        }
-      ],
-      "duration_ms": 173775,
-      "name": "Bird Laugh",
-      "url": "https://open.spotify.com/track/3LzmhwcWjurhHSjcq8pWoY"
-    },
-    {
-      "added_at": "2026-10-09 04:02:12",
-      "album": {
         "name": "Gloria",
         "url": "https://open.spotify.com/album/65DRJr6ua9iSz4w1jsmann"
       },
@@ -899,6 +883,22 @@
       "duration_ms": 216120,
       "name": "Gloria",
       "url": "https://open.spotify.com/track/2ZR7DiAXXAOUr85ZBreWt4"
+    },
+    {
+      "added_at": "2026-10-09 04:02:12",
+      "album": {
+        "name": "Bird Laugh",
+        "url": "https://open.spotify.com/album/2ROjv4DGu67ZcjANJORwK2"
+      },
+      "artists": [
+        {
+          "name": "mildred",
+          "url": "https://open.spotify.com/artist/3yKgN8NhQcYDi6CXDSYKM0"
+        }
+      ],
+      "duration_ms": 173775,
+      "name": "Bird Laugh",
+      "url": "https://open.spotify.com/track/3LzmhwcWjurhHSjcq8pWoY"
     },
     {
       "added_at": "2026-10-09 04:02:12",
@@ -935,22 +935,6 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "Back In My Body",
-        "url": "https://open.spotify.com/album/650dwl8YqfDFTFJwAhoCO3"
-      },
-      "artists": [
-        {
-          "name": "Patrick Droney",
-          "url": "https://open.spotify.com/artist/78Rk1F0jGdipWWfrhyWwt3"
-        }
-      ],
-      "duration_ms": 195265,
-      "name": "Back In My Body",
-      "url": "https://open.spotify.com/track/6wjyoBBpG0GWZAZk0rIqPo"
-    },
-    {
-      "added_at": "2026-10-09 04:02:12",
-      "album": {
         "name": "In The Wind",
         "url": "https://open.spotify.com/album/7tSccVmXBn6RyHKoeKgKIv"
       },
@@ -963,6 +947,22 @@
       "duration_ms": 250786,
       "name": "Hideaway",
       "url": "https://open.spotify.com/track/3bAgQ4fNuTVf98RtiVgKRv"
+    },
+    {
+      "added_at": "2026-10-09 04:02:12",
+      "album": {
+        "name": "Back In My Body",
+        "url": "https://open.spotify.com/album/650dwl8YqfDFTFJwAhoCO3"
+      },
+      "artists": [
+        {
+          "name": "Patrick Droney",
+          "url": "https://open.spotify.com/artist/78Rk1F0jGdipWWfrhyWwt3"
+        }
+      ],
+      "duration_ms": 195265,
+      "name": "Back In My Body",
+      "url": "https://open.spotify.com/track/6wjyoBBpG0GWZAZk0rIqPo"
     },
     {
       "added_at": "2026-10-09 04:02:12",
@@ -1111,6 +1111,22 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
+        "name": "Where Love Goes",
+        "url": "https://open.spotify.com/album/0opuNXDys3y4G5Dw0pLk9c"
+      },
+      "artists": [
+        {
+          "name": "Kai Mata",
+          "url": "https://open.spotify.com/artist/0RlMEX4BhqLPcZFg1SHRny"
+        }
+      ],
+      "duration_ms": 253000,
+      "name": "Where Love Goes",
+      "url": "https://open.spotify.com/track/6e0TEaeQcwhS8ktu5q0AYX"
+    },
+    {
+      "added_at": "2026-10-09 04:02:12",
+      "album": {
         "name": "People Need a Melody",
         "url": "https://open.spotify.com/album/344VAXCsawRmlsrHtcc4pQ"
       },
@@ -1143,34 +1159,18 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "Where Love Goes",
-        "url": "https://open.spotify.com/album/0opuNXDys3y4G5Dw0pLk9c"
+        "name": "Down In The Dirt",
+        "url": "https://open.spotify.com/album/0q7qdiuMBPLB19eAJSDM25"
       },
       "artists": [
         {
-          "name": "Kai Mata",
-          "url": "https://open.spotify.com/artist/0RlMEX4BhqLPcZFg1SHRny"
+          "name": "The Revivalists",
+          "url": "https://open.spotify.com/artist/5kuJibJcwOC53s3OkoGMRA"
         }
       ],
-      "duration_ms": 253000,
-      "name": "Where Love Goes",
-      "url": "https://open.spotify.com/track/6e0TEaeQcwhS8ktu5q0AYX"
-    },
-    {
-      "added_at": "2026-10-09 04:02:12",
-      "album": {
-        "name": "Hearts Town",
-        "url": "https://open.spotify.com/album/7JpS1MkDWu1bRS4b9VWeoY"
-      },
-      "artists": [
-        {
-          "name": "The War And Treaty",
-          "url": "https://open.spotify.com/artist/6HhV0jtMMK5HYnYgG0xgtz"
-        }
-      ],
-      "duration_ms": 223880,
-      "name": "Five More Minutes",
-      "url": "https://open.spotify.com/track/5I9K1oVuO22OehDQZnxdr2"
+      "duration_ms": 215173,
+      "name": "Down In The Dirt",
+      "url": "https://open.spotify.com/track/7tOqak4EI2F6D1x6Qa1FnL"
     },
     {
       "added_at": "2026-10-09 04:02:12",
@@ -1191,18 +1191,18 @@
     {
       "added_at": "2026-10-09 04:02:12",
       "album": {
-        "name": "Down In The Dirt",
-        "url": "https://open.spotify.com/album/0q7qdiuMBPLB19eAJSDM25"
+        "name": "Hearts Town",
+        "url": "https://open.spotify.com/album/7JpS1MkDWu1bRS4b9VWeoY"
       },
       "artists": [
         {
-          "name": "The Revivalists",
-          "url": "https://open.spotify.com/artist/5kuJibJcwOC53s3OkoGMRA"
+          "name": "The War And Treaty",
+          "url": "https://open.spotify.com/artist/6HhV0jtMMK5HYnYgG0xgtz"
         }
       ],
-      "duration_ms": 215173,
-      "name": "Down In The Dirt",
-      "url": "https://open.spotify.com/track/7tOqak4EI2F6D1x6Qa1FnL"
+      "duration_ms": 223880,
+      "name": "Five More Minutes",
+      "url": "https://open.spotify.com/track/5I9K1oVuO22OehDQZnxdr2"
     },
     {
       "added_at": "2026-10-09 04:02:12",

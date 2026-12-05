@@ -2,9 +2,9 @@
 
 ### [Bongo Flava](https://open.spotify.com/playlist/37i9dQZF1DX3EbcelyrZPd)
 
-> Get your fill of vibes straight out of Tanzania\. Cover: Nandy
+> Get your fill of vibes straight out of Tanzania\. Cover: S2kizzy
 
-759 songs - 1 day 19 hr 3 min
+761 songs - 1 day 19 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -247,6 +247,7 @@
 | [Kama Unae](https://open.spotify.com/track/4nlevgaJwaJShkPGD36kYQ) | [Rapcha](https://open.spotify.com/artist/3AaJQYhvfd09pcBKzNwEaa), [Kid Golden](https://open.spotify.com/artist/1mVLIIOcE7lXrw47yFUxYU), [Paul Peter Matthysse](https://open.spotify.com/artist/25nD2JksQyjpZxchxgvgDK) | [Wanangu 99](https://open.spotify.com/album/5R6gnSXhq3hNUgeeaKBlZJ) | 3:24 | 2021-10-29 | 2022-03-25 |
 | [Kamata](https://open.spotify.com/track/2bLflnEjSux9pQT0WZRjFh) | [Diamond Platnumz](https://open.spotify.com/artist/3cAisWS37sGCCtRgWfvrod) | [Kamata](https://open.spotify.com/album/3Uy9ZwsRWYXUShlaP86vSm) | 2:19 | 2021-08-26 | 2022-01-14 |
 | [Kamata II](https://open.spotify.com/track/7JQ4K3MC21qfxTtYOsjt9n) | [Mbosso](https://open.spotify.com/artist/2aD5NzVGvpZmoMKu07M6Sa), [Harmonize](https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL) | [Kamata II](https://open.spotify.com/album/4HDgVlWJbYJZl8qpYeroyx) | 2:37 | 2026-10-23 |  |
+| [Kana Sifa](https://open.spotify.com/track/4D1mt236yUUYoXWrbTkl1z) | [Rayvanny](https://open.spotify.com/artist/7G9dCn1mqomAa0ucJoBm6J) | [Kana Sifa](https://open.spotify.com/album/3SjZHb8Jl1HVOVP29S8AFx) | 2:41 | 2026-12-04 |  |
 | [Kariakoo](https://open.spotify.com/track/1WYZXjds4yQhtpSjJheTCC) | [Lava Lava](https://open.spotify.com/artist/2cL2c9xC1XYPHP9HkToTkd) | [Kariakoo](https://open.spotify.com/album/1Vm0cTxzZDJYzL2wwbGn95) | 2:54 | 2024-10-31 | 2025-06-27 |
 | [Katam \(feat\. Bien\)](https://open.spotify.com/track/4MGtTXaggDrYal3andtYxP) | [Diamond Platnumz](https://open.spotify.com/artist/3cAisWS37sGCCtRgWfvrod), [Bien](https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X) | [Katam \(feat\. Bien\)](https://open.spotify.com/album/2yRuZcR1TDAY2oFyLs6vHf) | 4:05 | 2025-06-09 | 2026-02-13 |
 | [Katerina](https://open.spotify.com/track/0TPkhwb04r1IwigUlmnN8K) | [Bruce Melodie](https://open.spotify.com/artist/2esEiOAGqbIDlRwwUK2wnP) | [Katerina](https://open.spotify.com/album/205OcJThFPWLVFc19sGU3U) | 4:35 | 2021-09-09 | 2022-08-19 |
@@ -373,7 +374,7 @@
 | [Msumari](https://open.spotify.com/track/0LIWMtd93zoCGx2TdzMJCx) | [Diamond Platnumz](https://open.spotify.com/artist/3cAisWS37sGCCtRgWfvrod) | [Msumari](https://open.spotify.com/album/4zOv6utTtdWh8xx0Jb7R8C) | 3:42 | 2025-10-02 | 2026-05-08 |
 | [Mtima](https://open.spotify.com/track/6YswmXBwQNySnGWeFKH0WF) | [Platform](https://open.spotify.com/artist/6b4FmhYEMo14E648KMF8Md) | [Mtima](https://open.spotify.com/album/4Lnyw7ZJuIIxeSf1WhTM0K) | 3:44 | 2023-07-13 | 2023-11-10 |
 | [Mtoto](https://open.spotify.com/track/6bAE1iw1u8Anq9n5xZBATc) | [Jay Melody](https://open.spotify.com/artist/58JfjeSwt2vRDspRRp1b70) | [Mtoto](https://open.spotify.com/album/4f2P52GDpccJmGPVQBu4bW) | 3:19 | 2025-04-24 | 2025-08-08 |
-| [Mtu Fudenge](https://open.spotify.com/track/5z2OstvhgsGL8WJrYfudEN) | [Barnaba](https://open.spotify.com/artist/3ICwBdKVyEdVqFqZX0BAks), [D Voice](https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm) | [Mtu Fudenge](https://open.spotify.com/album/5dpE1mt5cedspnSdshXll7) | 2:17 | 2026-07-17 |  |
+| [Mtu Fudenge](https://open.spotify.com/track/5z2OstvhgsGL8WJrYfudEN) | [Barnaba](https://open.spotify.com/artist/3ICwBdKVyEdVqFqZX0BAks), [D Voice](https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm) | [Mtu Fudenge](https://open.spotify.com/album/5dpE1mt5cedspnSdshXll7) | 2:17 | 2026-07-17 | 2026-12-05 |
 | [Mtu Mzima](https://open.spotify.com/track/6nQyBIqqMRmKcdlkaCyWZ6) | [Marioo](https://open.spotify.com/artist/4ZTqTkO2kj1doQrbqQ5KEe) | [Mtu Mzima](https://open.spotify.com/album/25eVf8JxwJXoD0Vanog35u) | 3:20 | 2026-10-09 |  |
 | [Mubashara](https://open.spotify.com/track/0LJfViJHjkkqRmgo8cR5bs) | [DanZak](https://open.spotify.com/artist/3oNTjRNQ7IUHGKa5lF6Pbo), [Passo](https://open.spotify.com/artist/5LnngmOaUBviZk4qfJGNAr) | [Mubashara](https://open.spotify.com/album/3hvddaiwUCYM1VWMg15TY9) | 3:23 | 2022-09-22 | 2023-01-27 |
 | [Muhibu](https://open.spotify.com/track/5s8riorAHI0xfmgz6cTpM3) | [Abigail Chams](https://open.spotify.com/artist/3jFSzxz2HWuQ7fDishuCE8) | [Muhibu](https://open.spotify.com/album/20ZD3JWpTUb4VUPPVNkvvZ) | 3:13 | 2024-11-14 | 2025-08-16 |
@@ -687,6 +688,7 @@
 | [Usemi Sina \(feat\. Harmonize\)](https://open.spotify.com/track/62A4OmPLPI7xZQHtF4kfCQ) | [Nandy](https://open.spotify.com/artist/2YfO4GV7JrFSXyfEoa5id3), [Harmonize](https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL) | [Usemi Sina \(feat\. Harmonize\)](https://open.spotify.com/album/5KeeqL8MAeTyiRCodK8PQV) | 2:52 | 2024-10-24 | 2025-08-16 |
 | [Ushanitoka](https://open.spotify.com/track/0sSW395j2Mfyq8ojK914Q3) | [Platform](https://open.spotify.com/artist/6b4FmhYEMo14E648KMF8Md) | [Ushanitoka](https://open.spotify.com/album/6HjLx9wjOFERsZdxgKQL4y) | 2:45 | 2026-02-12 | 2026-05-29 |
 | [Usijichukulie Star](https://open.spotify.com/track/6hisHwCinS4fPRNAzYmrVk) | [B Gway](https://open.spotify.com/artist/2McpxRWbFB0yp0zsh38XOZ), [Lava Lava](https://open.spotify.com/artist/2cL2c9xC1XYPHP9HkToTkd) | [Usijichukulie Star](https://open.spotify.com/album/0Bp8t9wTlO14CgYfmXJsZY) | 3:07 | 2022-08-18 | 2022-10-28 |
+| [Usinywe](https://open.spotify.com/track/3M4dWdw2ppjiUNb3y9joKH) | [Jux](https://open.spotify.com/artist/2ZLAPSgdMTOcovno5mGBZW), [S2kizzy](https://open.spotify.com/artist/3qnWVd92pqdPqRk7GGnuMc) | [Usinywe](https://open.spotify.com/album/0rTKjNW904BuppC00APnzY) | 3:52 | 2026-12-04 |  |
 | [Uta Dead](https://open.spotify.com/track/2GcsQMIOXPNmPLQ13wotX8) | [Jux](https://open.spotify.com/artist/2ZLAPSgdMTOcovno5mGBZW), [DJ Tarico](https://open.spotify.com/artist/33CYyUywVRqTra6IdaQ35H), [G\-Nako](https://open.spotify.com/artist/74STgSPNlhxWGLIpA5P97P) | [Uta Dead](https://open.spotify.com/album/7bLeImcReLapmFaumNymb1) | 4:38 | 2024-01-25 | 2024-06-21 |
 | [Utanionea](https://open.spotify.com/track/03ew6T1bKkiC73ZpamiyI9) | [Alikiba](https://open.spotify.com/artist/2nGoKcLdXktxEXvMdTDsIT), [Harmonize](https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL) | [Utanionea](https://open.spotify.com/album/0RmWTSKVOyKwdkTevxFFv2) | 3:21 | 2026-06-05 |  |
 | [Utaniua](https://open.spotify.com/track/7DuHELJeETVPQsRfjHHJoh) | [Zuchu](https://open.spotify.com/artist/6LzSS8yBk2YQpAvQxzOu0M) | [Utaniua](https://open.spotify.com/album/5TyVLtfv0jEnQ1Y7D0lcSb) | 3:36 | 2023-02-09 | 2024-01-26 |
@@ -733,7 +735,7 @@
 | [Why](https://open.spotify.com/track/6TlZkvGTKWJXtYUx4XGCyv) | [The Ben](https://open.spotify.com/artist/71jxVM5UsQTnPa9DpkK21E), [Diamond Platnumz](https://open.spotify.com/artist/3cAisWS37sGCCtRgWfvrod) | [Why](https://open.spotify.com/album/4qdyzWegDBzlnPfl0FmBaB) | 3:26 | 2022-01-13 | 2023-01-27 |
 | [Wild Party](https://open.spotify.com/track/1MPE4zErPnH2kCF5oqUO0q) | [Krizbeatz](https://open.spotify.com/artist/5ecA37waug3nQ8hqfz6IlT), [Bella Shmurda](https://open.spotify.com/artist/7kK5badbqOjd8WlT2XWMeM), [Rayvanny](https://open.spotify.com/artist/7G9dCn1mqomAa0ucJoBm6J) | [Wild Party](https://open.spotify.com/album/6nSCa4VbVgAHdTrZee4vdQ) | 3:25 | 2022-06-23 | 2022-10-28 |
 | [Wivu](https://open.spotify.com/track/0u0RsS5jrlbXisoh4klGgb) | [Platform](https://open.spotify.com/artist/6b4FmhYEMo14E648KMF8Md) | [Wivu](https://open.spotify.com/album/0nDvPbjBXVkE2nzNs89mfG) | 3:01 | 2023-01-19 | 2023-11-10 |
-| [Wivu](https://open.spotify.com/track/14p6haa3m3b9WxUhDF93iy) | [Vanillah](https://open.spotify.com/artist/2KFj5D3aDGmnAyHrvLegtI), [Otile Brown](https://open.spotify.com/artist/25txWhgJAzekbAaHuDzmwj) | [Listen to Me Again](https://open.spotify.com/album/4xQ3Molayp9PvepgQsZqe4) | 3:32 | 2026-06-26 |  |
+| [Wivu](https://open.spotify.com/track/14p6haa3m3b9WxUhDF93iy) | [Vanillah](https://open.spotify.com/artist/2KFj5D3aDGmnAyHrvLegtI), [Otile Brown](https://open.spotify.com/artist/25txWhgJAzekbAaHuDzmwj) | [Listen to Me Again](https://open.spotify.com/album/4xQ3Molayp9PvepgQsZqe4) | 3:32 | 2026-06-26 | 2026-12-05 |
 | [Wololo](https://open.spotify.com/track/2T3VV5Z3JkWLQl9qEAvqXd) | [Platform](https://open.spotify.com/artist/6b4FmhYEMo14E648KMF8Md) | [Wololo](https://open.spotify.com/album/75wI90vteHYUkb6tP4bOSA) | 3:53 | 2024-04-18 | 2024-11-08 |
 | [Wote](https://open.spotify.com/track/7vYxNbbyISaUiZ3Q5wkGFG) | [Harmonize](https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL) | [Made For Us](https://open.spotify.com/album/2H5LMQ3oXWcd2lxP3nW8NR) | 3:31 | 2023-01-12 | 2023-09-15 |
 | [Wote](https://open.spotify.com/track/560WaxcCey7Ss0t4ii0Bm4) | [Ibraah](https://open.spotify.com/artist/0Dxcbz9hjyAdLULzwZcxWe) | [Love Season](https://open.spotify.com/album/3lmgIevac4UvNrj4K5I3hg) | 3:10 | 2025-02-06 | 2025-08-22 |

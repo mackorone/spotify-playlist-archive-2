@@ -631,6 +631,24 @@
     },
     {
       "album": {
+        "name": "Juno to Jupiter",
+        "url": "https://open.spotify.com/album/1W8RT4Mmz06AfR5UdJgqpl"
+      },
+      "artists": [
+        {
+          "name": "Vangelis",
+          "url": "https://open.spotify.com/artist/4P70aqttdpJ9vuYFDmf7f6"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 127106,
+      "name": "In the magic of Cosmos",
+      "url": "https://open.spotify.com/track/56Pfg3iEFoBwVIR8RymOFp"
+    },
+    {
+      "album": {
         "name": "In the magic of Cosmos",
         "url": "https://open.spotify.com/album/4TAdRpNFxDNE2Y36OfPXS1"
       },

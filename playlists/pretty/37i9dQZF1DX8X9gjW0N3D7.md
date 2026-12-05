@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8X9gjW0N3D7.md) - [plain]
 
 > De la musique québécoise pour tous les goûts\.  Photo: Avril Jensen
 
-[Spotify](https://open.spotify.com/user/spotify) - 70,808 likes - 75 songs - 4 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 70,818 likes - 75 songs - 4 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,10 +56,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8X9gjW0N3D7.md) - [plain]
 | 46 | [Ce soir](https://open.spotify.com/track/6ERxoACVyeHr3Y5yhSpcM3) | [Justin Roy](https://open.spotify.com/artist/0fQlhpsdr8Qg3w1PDQ7xIc) | [Ce soir](https://open.spotify.com/album/1NV4AgVoAjgKfWpQwhYA7S) | 1:53 |
 | 47 | [Un Deux Trois](https://open.spotify.com/track/3B9rkj19z4Hno7NdkN6cNe) | [MUNYA](https://open.spotify.com/artist/0JnhdXEQfVjoY1OgwTExwO) | [Jardin](https://open.spotify.com/album/3gLXNVaVPGv7TCmyRnVgky) | 3:30 |
 | 48 | [Le mauvais temps](https://open.spotify.com/track/2kTHBL6bH995EHEjBFuh3a) | [Marianne Beaulieu](https://open.spotify.com/artist/7dqQORpq3dlRfhgMIO58uV) | [Le mauvais temps](https://open.spotify.com/album/5UHSXhOFwu9rDBuQ1VbkuD) | 3:43 |
-| 49 | [pauvre pomme](https://open.spotify.com/track/4W5Ny48E1oUxnYDRqurBPX) | [Etienne Dufresne](https://open.spotify.com/artist/1wVdxcnaMBJy3MII8nZalv) | [pauvre pomme](https://open.spotify.com/album/3ZTHNhGuk2adX1dIEQVxNv) | 3:57 |
+| 49 | [Je fais confiance au temps](https://open.spotify.com/track/36u2u14w4ljjuuty5gZU80) | [Mahéja](https://open.spotify.com/artist/3OktdsskNPl1C0BhqZABKM) | [Je fais confiance au temps](https://open.spotify.com/album/4LJ89cRVfrAUPGDmNyVV6U) | 3:17 |
 | 50 | [LLL](https://open.spotify.com/track/0i8ApYhcfjA3Xm2l3Ki5UH) | [Julyan](https://open.spotify.com/artist/10ifu6MiIcrhdrUEWJsACG) | [LLL](https://open.spotify.com/album/26hxENh1EdzBUqa1Xw4kdj) | 3:33 |
-| 51 | [Black Cloud](https://open.spotify.com/track/7jta9IhHuBzggV5khD9o4v) | [Matt Holubowski](https://open.spotify.com/artist/384YLF1kNQk9Ccl8pn7BSO) | [Black Cloud](https://open.spotify.com/album/2D0ndfrBJoVA45FnDQC7cS) | 4:29 |
-| 52 | [Je fais confiance au temps](https://open.spotify.com/track/36u2u14w4ljjuuty5gZU80) | [Mahéja](https://open.spotify.com/artist/3OktdsskNPl1C0BhqZABKM) | [Je fais confiance au temps](https://open.spotify.com/album/4LJ89cRVfrAUPGDmNyVV6U) | 3:17 |
+| 51 | [pauvre pomme](https://open.spotify.com/track/4W5Ny48E1oUxnYDRqurBPX) | [Etienne Dufresne](https://open.spotify.com/artist/1wVdxcnaMBJy3MII8nZalv) | [pauvre pomme](https://open.spotify.com/album/3ZTHNhGuk2adX1dIEQVxNv) | 3:57 |
+| 52 | [Black Cloud](https://open.spotify.com/track/7jta9IhHuBzggV5khD9o4v) | [Matt Holubowski](https://open.spotify.com/artist/384YLF1kNQk9Ccl8pn7BSO) | [Black Cloud](https://open.spotify.com/album/2D0ndfrBJoVA45FnDQC7cS) | 4:29 |
 | 53 | [Your Name](https://open.spotify.com/track/4loIbVnRg7dZ7bOFEMrHk1) | [Marianne Beaulieu](https://open.spotify.com/artist/7dqQORpq3dlRfhgMIO58uV) | [Your Name](https://open.spotify.com/album/7c2k7DMQJAIYHjswxdkgsH) | 3:12 |
 | 54 | [reel talk](https://open.spotify.com/track/5EByJp6cwNCzueuovl04Am) | [Alphonse Bisaillon](https://open.spotify.com/artist/2D6FbkaHZ4AYvKzp2E2Plt) | [t.o.m\. ou la trajectoire des perséides](https://open.spotify.com/album/7Knxggbd3Q6zv5jzad9hLY) | 3:19 |
 | 55 | [Magané](https://open.spotify.com/track/4I5xQzIE8Bm2OJ9MOST2Gr) | [Orange Lessard](https://open.spotify.com/artist/4Y7Z6989C1MbKYFpCVtvC6) | [Magané](https://open.spotify.com/album/5PBlB7kpvAKPcyXPJ7uQvH) | 2:03 |
@@ -72,15 +72,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8X9gjW0N3D7.md) - [plain]
 | 62 | [Ça veut toute aouère](https://open.spotify.com/track/6b7hOe2dM38hy46WDGFVaw) | [Salebarbes](https://open.spotify.com/artist/2k67IAknAbf9ShxGNRU2wB) | [Ça veut rien saouère](https://open.spotify.com/album/3rbzg7lJGKjfszf8hbu5IL) | 2:39 |
 | 63 | [Cendres](https://open.spotify.com/track/4yLkTYwLbvvqm6p4stPKz1) | [Nicolas Gémus](https://open.spotify.com/artist/26G3zw1ksovIyzq8pYRjXj) | [Sous\-bois](https://open.spotify.com/album/53kSoH8auDnrL91XJsWXiC) | 4:02 |
 | 64 | [No One's Around](https://open.spotify.com/track/4dSRwB0X45UDREfoJyOJao) | [GreenWoodz](https://open.spotify.com/artist/4unjY2cWa4org4JmrS0GES) | [Malgré la tempête \(Deluxe\)](https://open.spotify.com/album/2Ohuhw6AZsxLD0PFiR2zfP) | 2:53 |
-| 65 | [Otherwise, I'm Fine](https://open.spotify.com/track/2OuNMpGtZ8xlFRIgykw9qh) | [Le Ren](https://open.spotify.com/artist/338ANSuWEHPphBye1qDGvF) | [Don't Be Funny Without Me](https://open.spotify.com/album/6sB6Bm2KkI8QjW0y7934ry) | 2:50 |
-| 66 | [Carolane](https://open.spotify.com/track/6CuhMhEsK1Z4ZwfyROjtpk) | [2Frères](https://open.spotify.com/artist/7hHwwhjG9V3HkHZoPsJB5Q), [Amay Laoni](https://open.spotify.com/artist/2d4upAuUXXLneWMHHloXSp) | [Origine](https://open.spotify.com/album/535GSp5DHaSo7EWWoj05j2) | 2:32 |
+| 65 | [Carolane](https://open.spotify.com/track/6CuhMhEsK1Z4ZwfyROjtpk) | [2Frères](https://open.spotify.com/artist/7hHwwhjG9V3HkHZoPsJB5Q), [Amay Laoni](https://open.spotify.com/artist/2d4upAuUXXLneWMHHloXSp) | [Origine](https://open.spotify.com/album/535GSp5DHaSo7EWWoj05j2) | 2:32 |
+| 66 | [Otherwise, I'm Fine](https://open.spotify.com/track/2OuNMpGtZ8xlFRIgykw9qh) | [Le Ren](https://open.spotify.com/artist/338ANSuWEHPphBye1qDGvF) | [Don't Be Funny Without Me](https://open.spotify.com/album/6sB6Bm2KkI8QjW0y7934ry) | 2:50 |
 | 67 | [Me doy cuenta](https://open.spotify.com/track/6TWVvpKrhxDsTV9jrQaZXy) | [Gabriella Olivo](https://open.spotify.com/artist/16TtQYVADdkb4Ay75wCVhO) | [Reflexiones](https://open.spotify.com/album/2oxeurp6jOwxCXGlNhTmeA) | 3:29 |
 | 68 | [On n'a pas changé](https://open.spotify.com/track/38USzMzQnz8nlM4VQq5Koh) | [Noir Silence](https://open.spotify.com/artist/4JNWNjB0AE0aLIuG5GNdiR), [David Pineau](https://open.spotify.com/artist/3n53aGeDfq4Vc3q7OpstmY) | [On n'a pas changé](https://open.spotify.com/album/0QKWsKwco2RCn7nnZ1yINo) | 2:56 |
 | 69 | [Stranger](https://open.spotify.com/track/1Vh31NsLrFSXN6QThbZ4T3) | [Fine Food Market](https://open.spotify.com/artist/5yLNDnaFmGzAQBjnWzdDET) | [Stranger](https://open.spotify.com/album/18QHIwoaV00kIcB3FEvr7U) | 3:55 |
 | 70 | [I don't know](https://open.spotify.com/track/6XWdaebxDMgRG7j1xcOOYK) | [Bye Parula](https://open.spotify.com/artist/3CokWxStGaVakZGwOmIZjm) | [I don't know](https://open.spotify.com/album/3Ybf5umAW3SsLNg96iHEqu) | 3:01 |
 | 71 | [Astronaute \- Deluxe](https://open.spotify.com/track/56DBXuNndPOxNfVYmX7mew) | [Simon Lachance](https://open.spotify.com/artist/63GdLJehnoZLOXOjw9ntim), [Émile Bourgault](https://open.spotify.com/artist/2TKKxcQSypO7QQK0A0a2Fi) | [Cycle délicat \(Deluxe\)](https://open.spotify.com/album/2Z4Dya3ETZefsipO0omfZy) | 2:50 |
-| 72 | [Au bout de la peur](https://open.spotify.com/track/5cfY60saiGhksHU7tzdcsa) | [Huriel](https://open.spotify.com/artist/6RDCp8jmo1UzN9Lqnm751K), [VALOIS](https://open.spotify.com/artist/5OwfDkHCBRa3PV35XnA3lk) | [Au bout de la peur](https://open.spotify.com/album/2yxVs7b883e0O0CohISiRp) | 3:49 |
-| 73 | [tout ce qui m'arrive](https://open.spotify.com/track/3j2RLn7aiBYVW6j5zXtG1l) | [Katrine Sansregret](https://open.spotify.com/artist/23l9JLbR4HKMyJLY2WuiNw) | [J’ÉCRIS LES PROBLÈMES QU’ON EST EN TRAIN DE LAISSER À NOS ENFANTS](https://open.spotify.com/album/3LL6RAPzfh8HwSYu8Xbgvv) | 2:18 |
+| 72 | [tout ce qui m'arrive](https://open.spotify.com/track/3j2RLn7aiBYVW6j5zXtG1l) | [Katrine Sansregret](https://open.spotify.com/artist/23l9JLbR4HKMyJLY2WuiNw) | [J’ÉCRIS LES PROBLÈMES QU’ON EST EN TRAIN DE LAISSER À NOS ENFANTS](https://open.spotify.com/album/3LL6RAPzfh8HwSYu8Xbgvv) | 2:18 |
+| 73 | [Au bout de la peur](https://open.spotify.com/track/5cfY60saiGhksHU7tzdcsa) | [Huriel](https://open.spotify.com/artist/6RDCp8jmo1UzN9Lqnm751K), [VALOIS](https://open.spotify.com/artist/5OwfDkHCBRa3PV35XnA3lk) | [Au bout de la peur](https://open.spotify.com/album/2yxVs7b883e0O0CohISiRp) | 3:49 |
 | 74 | [La course au plus beau jour de l'humanité](https://open.spotify.com/track/7fNdgHkCtxO0kWaZz0vklV) | [Luis Clavis](https://open.spotify.com/artist/1X1UnBTgjMjX16zmlavczO) | [La course au plus beau jour de l'humanité](https://open.spotify.com/album/1r6nAZEUsXAMZLXKwINocL) | 2:57 |
 | 75 | [Qu'est\-ce que je viens faire ici ?](https://open.spotify.com/track/12omaM1NjMB7wHz6RASo3R) | [Miro](https://open.spotify.com/artist/5j7ql2sFpKxWvZI6TIDfgj) | [xx](https://open.spotify.com/album/1kHCoobdUawPAZaiyll1N4) | 2:14 |
 

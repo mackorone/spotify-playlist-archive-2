@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 
 > Laylow x snuggle, Jul, Slayyyter, Alan Walker x Khalid x ERA & miki x Milky au top des nouveautés de la semaine !
 
-[Spotify](https://open.spotify.com/user/spotify) - 418,935 likes - 97 songs - 5 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 419,063 likes - 97 songs - 5 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 | 14 | [Cosmic Stardust Disco](https://open.spotify.com/track/03eV44kRA5QHwZqZe7IeHz) | [Purple Disco Machine](https://open.spotify.com/artist/2WBJQGf1bT1kxuoqziH5g4) | [Cosmic Stardust Disco](https://open.spotify.com/album/07n4ig9mIOKq6uct0RXS9J) | 4:05 |
 | 15 | [Take It Easy](https://open.spotify.com/track/0DWkE6ysnv9JDnpsWLyQFr) | [Pony Pony Run Run](https://open.spotify.com/artist/6RXZaVIbZfdngXJOSGrVH3) | [Take It Easy](https://open.spotify.com/album/0tS3wPLeNzjvjTrIpawd05) | 2:46 |
 | 16 | [TON PÈRE](https://open.spotify.com/track/4dPCai0UbSSKt5TXM6EUfM) | [Timar](https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D) | [NO SYSTEM](https://open.spotify.com/album/5gmNwxHFLiaDNawNIDOAvQ) | 2:24 |
-| 17 | [VOGUE](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
+| 17 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
 | 18 | [altafarra\_remix](https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla), [La Obsesion](https://open.spotify.com/artist/16xTQXyj7LORVb9kupiE1y) | [altafarra\_remix](https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX) | 2:38 |
 | 19 | [C'EST PAS UN JEU](https://open.spotify.com/track/0bRdi0cqdcC0Y0DDmOx1eE) | [Himra](https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS), [Mauvais djo](https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9) | [C'EST PAS UN JEU](https://open.spotify.com/album/0eoQiYeUFsYKgFmHy9wJEL) | 3:44 |
 | 20 | [Punish II](https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42) | [Ethel Cain](https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2) | [Punish II](https://open.spotify.com/album/1WgtwZ7ImVXSVa5F7fo8es) | 8:35 |

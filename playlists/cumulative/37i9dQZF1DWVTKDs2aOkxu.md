@@ -4,7 +4,7 @@
 
 > The best indie music of the moment\. Cover: The Healing Power of Horses
 
-1,305 songs - 3 day 5 hr 25 min
+1,306 songs - 3 day 5 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -289,6 +289,7 @@
 | [Defibrillator](https://open.spotify.com/track/71zdTsKVOPKvEQjUWRiHvO) | [The Snuts](https://open.spotify.com/artist/4AzAfQNuAyKOFG4DZMsdAo) | [Defibrillator](https://open.spotify.com/album/2BQMRPHCjPK4WN2ZtkJKTJ) | 2:41 | 2026-06-18 | 2026-07-17 |
 | [Delete Ya](https://open.spotify.com/track/03y6MsaseYEO7DfwqsgcAI) | [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm) | [Delete Ya](https://open.spotify.com/album/3UJpgWYwRE9ctZEBmHZeVK) | 3:23 | 2025-02-28 | 2025-06-06 |
 | [Delusional](https://open.spotify.com/track/6M5Y8sn5cXePK58bH1WKon) | [Erika de Casier](https://open.spotify.com/artist/1nIJEqPyIj5qutlgWNmQB0) | [Lifetime](https://open.spotify.com/album/5FheaW3Id8fdXnezRcgQ6Z) | 2:27 | 2025-05-08 | 2025-08-01 |
+| [denim & leather](https://open.spotify.com/track/7Hb3f5CxlDSJd6H8ODPS2g) | [Dean Blunt](https://open.spotify.com/artist/5CFSYjc0PAiQvndFjafabk), [Joanne Robertson](https://open.spotify.com/artist/4MdQ9btIlh6rzIMA19tu3L) | [denim & leather](https://open.spotify.com/album/4gtz1MHaqF3SZgOZzHnt0N) | 2:55 | 2026-12-04 |  |
 | [Diamond Ring](https://open.spotify.com/track/7x59f5TXOxDm5Kn1FUJdJ5) | [Kamran Khan](https://open.spotify.com/artist/4Kl1w2H0gNlDJ4JB1pL2EA) | [Diamond Ring](https://open.spotify.com/album/1ynwfs7HD97ar6EzT5CHjN) | 3:38 | 2026-07-29 | 2026-09-25 |
 | [Different Directions](https://open.spotify.com/track/1bEvoQH3OpVMohkh0Aq9Uq) | [The Flints](https://open.spotify.com/artist/4yJmzmjRodRbsqgOVpHD1v) | [Different Directions](https://open.spotify.com/album/7nPBvPzfMqTLP4bepqnjuc) | 3:15 | 2024-06-27 | 2024-08-02 |
 | [Dig feat\. Rhian Teasdale](https://open.spotify.com/track/4VE5B2N4TCHvK5ZZ3dSI6c) | [Orlando Weeks](https://open.spotify.com/artist/5K9Px0eeCuYatmBGFfhSOA), [Rhian Teasdale](https://open.spotify.com/artist/3ceorkSx0PQZbkvQvWpXIF) | [Dig feat\. Rhian Teasdale](https://open.spotify.com/album/3G4A8L6xxq7iGLRts9sTSw) | 2:47 | 2024-06-27 | 2024-08-02 |
@@ -298,7 +299,7 @@
 | [Dirt](https://open.spotify.com/track/2I0s3nebFwKQzFlhGT2mkD) | [Searows](https://open.spotify.com/artist/0nugNBwdWaptgIAsEtx1It) | [Dirt](https://open.spotify.com/album/4OeO7wZnfrvVRygI1FAlkK) | 5:09 | 2026-01-09 | 2026-01-23 |
 | [Dirty Laundry](https://open.spotify.com/track/3O0VDbjTaFDKQlSyE54xxf) | [Alfie Templeman](https://open.spotify.com/artist/6QzMY3tnu0m56eKUnr4uCF) | [Dirty Laundry](https://open.spotify.com/album/1toxicdmCTYNhoghfU51lT) | 2:21 | 2024-10-17 | 2025-02-07 |
 | [dirty wedding dress](https://open.spotify.com/track/75GyGLjB9yFLTVltUlDVKI) | [Bleachers](https://open.spotify.com/artist/2eam0iDomRHGBypaDQLwWI) | [dirty wedding dress](https://open.spotify.com/album/7BQpzzWLy9yszbY5k6790w) | 4:49 | 2026-03-13 | 2026-04-03 |
-| [ditto!](https://open.spotify.com/track/6QR3R7GfYkmgU8aDjvyC92) | [kamal.](https://open.spotify.com/artist/2gIHyzlzKxntjQWf8xAGaI) | [ditto!](https://open.spotify.com/album/06mSoF5qGhURZ6wPakADG3) | 3:34 | 2026-11-13 |  |
+| [ditto!](https://open.spotify.com/track/6QR3R7GfYkmgU8aDjvyC92) | [kamal.](https://open.spotify.com/artist/2gIHyzlzKxntjQWf8xAGaI) | [ditto!](https://open.spotify.com/album/06mSoF5qGhURZ6wPakADG3) | 3:34 | 2026-11-13 | 2026-12-05 |
 | [Do You Know Me](https://open.spotify.com/track/5XspTgdG4XVtMQuhrcWs2P) | [NECKBREAKERS](https://open.spotify.com/artist/1kjfLF0nj4tofaBOpjoHO2) | [Good Grace In Carnage](https://open.spotify.com/album/5FspJY5Hv7Rp0jmdPIAnPs) | 4:12 | 2026-10-30 | 2026-11-06 |
 | [Do You Really Love Her](https://open.spotify.com/track/0taitulsqplmFbqzO8GEqa) | [Spacey Jane](https://open.spotify.com/artist/6V70yeZQCoSR2M3fyW8qiA) | [Do You Really Love Her](https://open.spotify.com/album/574rsOAjtvMf9Y8DuYl0HN) | 3:48 | 2026-03-13 | 2026-05-08 |
 | [Dobro](https://open.spotify.com/track/3tL4ZLFEXLcjJTkbdOwcjW) | [Westside Cowboy](https://open.spotify.com/artist/5LfO4rbJarBvHjB34mU9m2) | [Dobro](https://open.spotify.com/album/1sI3ddpa7pZZvPfL0RHkTq) | 2:45 | 2026-08-06 | 2026-08-21 |

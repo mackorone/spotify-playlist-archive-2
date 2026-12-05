@@ -124389,7 +124389,7 @@
         },
         {
           "name": "Breakdown of Sanity",
-          "url": "https://open.spotify.com/artist/2Y3KOzIjr8Dt1eRdoOaitU"
+          "url": "https://open.spotify.com/artist/20reGZ0TQPGvwx5U4xx6D8"
         }
       ],
       "date_added": "2026-12-04",
@@ -130710,6 +130710,24 @@
       "duration_ms": 217985,
       "name": "Manifest",
       "url": "https://open.spotify.com/track/6cCOJ9wqhXqdtfJumc9n0P"
+    },
+    {
+      "album": {
+        "name": "Manifest Misery",
+        "url": "https://open.spotify.com/album/0tLhHZB1KL3SuvFQjiu14r"
+      },
+      "artists": [
+        {
+          "name": "Oceans Ate Alaska",
+          "url": "https://open.spotify.com/artist/48zUWAXpgEXfpttz23pCNQ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220240,
+      "name": "Manifest Misery",
+      "url": "https://open.spotify.com/track/2UCQojrDJocxdGohnUcx0m"
     },
     {
       "album": {

@@ -4,7 +4,7 @@
 
 > Soothe your mind with gentle instrumentals.
 
-562 songs - 1 day 2 hr 27 min
+563 songs - 1 day 2 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -141,6 +141,7 @@
 | [Doze](https://open.spotify.com/track/7B3JZiCROLf0isTxxTs2bL) | [Judithe Abelsen](https://open.spotify.com/artist/2n4kqHsrCGaOvVa90vBlXK) | [Doze](https://open.spotify.com/album/1n9u1YclM1RUj2qvFBlVbE) | 3:22 | 2021-12-09 | 2025-01-10 |
 | [Dragonfly](https://open.spotify.com/track/3QM5SPPuB35zKVbG3d1Pj8) | [Drömlandskap](https://open.spotify.com/artist/02S4ky4seZriPGxQ2JWQqe) | [Dragonfly](https://open.spotify.com/album/4bGgp7QmOlvxRK6VTXRREm) | 3:08 | 2024-02-15 | 2024-10-19 |
 | [Dream Anticipation](https://open.spotify.com/track/2lHwb2kjA8lVJEVjgoa3LH) | [Dawnveil](https://open.spotify.com/artist/6CYkhlH8BegFF1PSBGT4fm) | [Dream Anticipation](https://open.spotify.com/album/4fIDT3yvHGfUVRDSolUitW) | 2:31 | 2026-06-17 |  |
+| [Dream State \- pt\. VIII](https://open.spotify.com/track/2Ra2DYGyOkrl7KtCyzzfS6) | [Fima](https://open.spotify.com/artist/29Vu42XvXrpPxhBVLQvEaM) | [Night Works I](https://open.spotify.com/album/4wP2G88bapXC6HinhPzpw7) | 2:25 | 2026-12-04 |  |
 | [Dream Voucher](https://open.spotify.com/track/2T6wyxLBkQ4Y2ZjTbpuYfr) | [Rannar Sillard](https://open.spotify.com/artist/3WIjOR36QpKStT6hfxguh5) | [Dream Voucher](https://open.spotify.com/album/2okoZfiEKs54ajikpoc9WZ) | 2:35 | 2021-12-09 | 2024-07-20 |
 | [Dreams](https://open.spotify.com/track/0e5hI6tWwk5ntTtGa0OYNG) | [Light & Sound](https://open.spotify.com/artist/2PUPgKWq4JNwSVQE41PXrT) | [Dreams](https://open.spotify.com/album/75Zm6EmgaCMhiCmDfHpcxe) | 3:16 | 2021-12-09 | 2024-11-29 |
 | [Drifting Clouds](https://open.spotify.com/track/6hoPDZRDYnh2RSy5tfGwoi) | [Stella Aurao](https://open.spotify.com/artist/5H5AamxoCVgL2GCosgZcXt) | [Drifting Clouds](https://open.spotify.com/album/2A2yjK8olCf5dBRGKU9jlr) | 3:07 | 2024-03-07 |  |

@@ -1,6 +1,6 @@
 {
   "description": "You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now. \ud83e\udea9\ud83d\udd7a\ud83c\udffd",
-  "num_followers": 242328,
+  "num_followers": 242358,
   "original_name": "Christian Dance",
   "owner": {
     "name": "Spotify",
@@ -355,26 +355,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Covenant",
-        "url": "https://open.spotify.com/album/6GiboQ1HJHj05vBdjrcmuk"
-      },
-      "artists": [
-        {
-          "name": "BOUE",
-          "url": "https://open.spotify.com/artist/3FluCCMmkHvMQMCI4KwMAH"
-        },
-        {
-          "name": "Praise Lubangu",
-          "url": "https://open.spotify.com/artist/3EkrjQH6KyUDl0weOryOiq"
-        }
-      ],
-      "duration_ms": 162500,
-      "name": "Covenant",
-      "url": "https://open.spotify.com/track/1ygx5QNNXt5IYhnwy7xuH0"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "As The Deer",
         "url": "https://open.spotify.com/album/1erxvSSmDIURHDfUHEbjmD"
       },
@@ -391,6 +371,26 @@
       "duration_ms": 239040,
       "name": "As The Deer",
       "url": "https://open.spotify.com/track/2Fl6q69wWJZqPbenIPBJnh"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Covenant",
+        "url": "https://open.spotify.com/album/6GiboQ1HJHj05vBdjrcmuk"
+      },
+      "artists": [
+        {
+          "name": "BOUE",
+          "url": "https://open.spotify.com/artist/3FluCCMmkHvMQMCI4KwMAH"
+        },
+        {
+          "name": "Praise Lubangu",
+          "url": "https://open.spotify.com/artist/3EkrjQH6KyUDl0weOryOiq"
+        }
+      ],
+      "duration_ms": 162500,
+      "name": "Covenant",
+      "url": "https://open.spotify.com/track/1ygx5QNNXt5IYhnwy7xuH0"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -763,26 +763,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Your Love Never Fails",
-        "url": "https://open.spotify.com/album/3JjSVPr5nvJhIfQj6TF5TY"
-      },
-      "artists": [
-        {
-          "name": "Neon Feather",
-          "url": "https://open.spotify.com/artist/2gKOyAK7jvza3CP58EcLKD"
-        },
-        {
-          "name": "NEON Worship",
-          "url": "https://open.spotify.com/artist/2j8LVMBgv0dkPvGrkh2k7z"
-        }
-      ],
-      "duration_ms": 153000,
-      "name": "Your Love Never Fails",
-      "url": "https://open.spotify.com/track/0okgfcFPwNNDOWj3PTmnaI"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Everything (Progressive Remix)",
         "url": "https://open.spotify.com/album/4YYYMUckau0xrBQ7Jvgkv3"
       },
@@ -799,6 +779,26 @@
       "duration_ms": 134400,
       "name": "Everything - Progressive Remix",
       "url": "https://open.spotify.com/track/0LYt0oGLWLZTU0OFhmF4V5"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Your Love Never Fails",
+        "url": "https://open.spotify.com/album/3JjSVPr5nvJhIfQj6TF5TY"
+      },
+      "artists": [
+        {
+          "name": "Neon Feather",
+          "url": "https://open.spotify.com/artist/2gKOyAK7jvza3CP58EcLKD"
+        },
+        {
+          "name": "NEON Worship",
+          "url": "https://open.spotify.com/artist/2j8LVMBgv0dkPvGrkh2k7z"
+        }
+      ],
+      "duration_ms": 153000,
+      "name": "Your Love Never Fails",
+      "url": "https://open.spotify.com/track/0okgfcFPwNNDOWj3PTmnaI"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -975,8 +975,8 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "go back",
-        "url": "https://open.spotify.com/album/7FLrjtMHZgWVS0gA1xGOEU"
+        "name": "the Rock",
+        "url": "https://open.spotify.com/album/4fkiB2QuoNDnbM2Heubc3D"
       },
       "artists": [
         {
@@ -984,9 +984,9 @@
           "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
         }
       ],
-      "duration_ms": 126780,
-      "name": "go back",
-      "url": "https://open.spotify.com/track/4fhVo2oTvsbOvUDKhsYx1O"
+      "duration_ms": 133814,
+      "name": "the Rock",
+      "url": "https://open.spotify.com/track/27uYExfLTZn11OJFzwcAfD"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1067,8 +1067,8 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "the Rock",
-        "url": "https://open.spotify.com/album/4fkiB2QuoNDnbM2Heubc3D"
+        "name": "go back",
+        "url": "https://open.spotify.com/album/7FLrjtMHZgWVS0gA1xGOEU"
       },
       "artists": [
         {
@@ -1076,9 +1076,9 @@
           "url": "https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0"
         }
       ],
-      "duration_ms": 133814,
-      "name": "the Rock",
-      "url": "https://open.spotify.com/track/27uYExfLTZn11OJFzwcAfD"
+      "duration_ms": 126780,
+      "name": "go back",
+      "url": "https://open.spotify.com/track/4fhVo2oTvsbOvUDKhsYx1O"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1199,22 +1199,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Better Than My Life (Son Remix)",
-        "url": "https://open.spotify.com/album/6UUULf4mWFQUBkL1zx4HQC"
-      },
-      "artists": [
-        {
-          "name": "Sarah Juers",
-          "url": "https://open.spotify.com/artist/39mgk0y3gWDfKqHTAcc2LG"
-        }
-      ],
-      "duration_ms": 194388,
-      "name": "Better Than My Life - Son Remix",
-      "url": "https://open.spotify.com/track/2gVpnFafalanRH37ZttZSt"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Church",
         "url": "https://open.spotify.com/album/7CgPSroUgTFitxh8ZD6JvC"
       },
@@ -1231,6 +1215,22 @@
       "duration_ms": 149032,
       "name": "Church",
       "url": "https://open.spotify.com/track/1Lel98HKzZrMucIV1EdyA5"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Better Than My Life (Son Remix)",
+        "url": "https://open.spotify.com/album/6UUULf4mWFQUBkL1zx4HQC"
+      },
+      "artists": [
+        {
+          "name": "Sarah Juers",
+          "url": "https://open.spotify.com/artist/39mgk0y3gWDfKqHTAcc2LG"
+        }
+      ],
+      "duration_ms": 194388,
+      "name": "Better Than My Life - Son Remix",
+      "url": "https://open.spotify.com/track/2gVpnFafalanRH37ZttZSt"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1271,22 +1271,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "\u00bfQuien Podr\u00e1?",
-        "url": "https://open.spotify.com/album/5YSXjhH591I5WmZn9UdZmn"
-      },
-      "artists": [
-        {
-          "name": "Gerstronik",
-          "url": "https://open.spotify.com/artist/1s4smT9MY7n5RBoPz4jbQE"
-        }
-      ],
-      "duration_ms": 197451,
-      "name": "\u00bfQuien Podr\u00e1?",
-      "url": "https://open.spotify.com/track/0DAXO4UyxyLVvzTMNTGQgK"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "ELIJAH LEVEL EP",
         "url": "https://open.spotify.com/album/42HqbTzC7Rw2L05IBUnJPy"
       },
@@ -1303,6 +1287,22 @@
       "duration_ms": 175238,
       "name": "Elijah Level EDM",
       "url": "https://open.spotify.com/track/4ea0T3YrxaKA7q15n6JrCH"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "\u00bfQuien Podr\u00e1?",
+        "url": "https://open.spotify.com/album/5YSXjhH591I5WmZn9UdZmn"
+      },
+      "artists": [
+        {
+          "name": "Gerstronik",
+          "url": "https://open.spotify.com/artist/1s4smT9MY7n5RBoPz4jbQE"
+        }
+      ],
+      "duration_ms": 197451,
+      "name": "\u00bfQuien Podr\u00e1?",
+      "url": "https://open.spotify.com/track/0DAXO4UyxyLVvzTMNTGQgK"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1539,6 +1539,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "Lie To You",
+        "url": "https://open.spotify.com/album/3D7u8J5f08c83xp5c0x4ST"
+      },
+      "artists": [
+        {
+          "name": "Alphein",
+          "url": "https://open.spotify.com/artist/75P85rryVJ2yn4pGCUH6XL"
+        }
+      ],
+      "duration_ms": 200689,
+      "name": "Lie To You",
+      "url": "https://open.spotify.com/track/68Lsmc0bIN6d5a845hmUD9"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Fall on Me (House Remix)",
         "url": "https://open.spotify.com/album/2HQQLzKrlKy0T6Z9VGciS7"
       },
@@ -1559,22 +1575,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Lie To You",
-        "url": "https://open.spotify.com/album/3D7u8J5f08c83xp5c0x4ST"
-      },
-      "artists": [
-        {
-          "name": "Alphein",
-          "url": "https://open.spotify.com/artist/75P85rryVJ2yn4pGCUH6XL"
-        }
-      ],
-      "duration_ms": 200689,
-      "name": "Lie To You",
-      "url": "https://open.spotify.com/track/68Lsmc0bIN6d5a845hmUD9"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Deliver (Higher)",
         "url": "https://open.spotify.com/album/6dXTQotmX7LIGK1nzjLeFx"
       },
@@ -1587,26 +1587,6 @@
       "duration_ms": 200433,
       "name": "Deliver (Higher)",
       "url": "https://open.spotify.com/track/7rVqrRK4YqbDiiTFDexabq"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "S150",
-        "url": "https://open.spotify.com/album/5whPA51SEtnmoHEfCe82sb"
-      },
-      "artists": [
-        {
-          "name": "KA2SH",
-          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
-        },
-        {
-          "name": "Lairos",
-          "url": "https://open.spotify.com/artist/527mUtlGTEtRGRXXoF1EGF"
-        }
-      ],
-      "duration_ms": 194296,
-      "name": "Correr\u00e9 - Remix",
-      "url": "https://open.spotify.com/track/740Uk4GQZxX8sLPmSeuQ5H"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1631,6 +1611,26 @@
       "duration_ms": 164000,
       "name": "GRACE OF GOD - GOSPEL AMAPIANO",
       "url": "https://open.spotify.com/track/6wWkqH634OUM6Hm2bwDtli"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "S150",
+        "url": "https://open.spotify.com/album/5whPA51SEtnmoHEfCe82sb"
+      },
+      "artists": [
+        {
+          "name": "KA2SH",
+          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
+        },
+        {
+          "name": "Lairos",
+          "url": "https://open.spotify.com/artist/527mUtlGTEtRGRXXoF1EGF"
+        }
+      ],
+      "duration_ms": 194296,
+      "name": "Correr\u00e9 - Remix",
+      "url": "https://open.spotify.com/track/740Uk4GQZxX8sLPmSeuQ5H"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1739,22 +1739,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "You Ain't",
-        "url": "https://open.spotify.com/album/50RKfLjSqUmZ05XBRL7qvX"
-      },
-      "artists": [
-        {
-          "name": "Adia",
-          "url": "https://open.spotify.com/artist/1FzKCmWxE6QIfp23ikbuIt"
-        }
-      ],
-      "duration_ms": 201680,
-      "name": "You Ain't",
-      "url": "https://open.spotify.com/track/3btsLaYo86o2IrzaMmm5B3"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "How He Works",
         "url": "https://open.spotify.com/album/7yYKuNcA2a2NR87RaO8Yyp"
       },
@@ -1767,6 +1751,22 @@
       "duration_ms": 197000,
       "name": "How He Works",
       "url": "https://open.spotify.com/track/5JkuXQbw1gFrICo0lRBz2o"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "You Ain't",
+        "url": "https://open.spotify.com/album/50RKfLjSqUmZ05XBRL7qvX"
+      },
+      "artists": [
+        {
+          "name": "Adia",
+          "url": "https://open.spotify.com/artist/1FzKCmWxE6QIfp23ikbuIt"
+        }
+      ],
+      "duration_ms": 201680,
+      "name": "You Ain't",
+      "url": "https://open.spotify.com/track/3btsLaYo86o2IrzaMmm5B3"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1815,6 +1815,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "Miracles (Church Mix)",
+        "url": "https://open.spotify.com/album/6jwPGICefQUEFkJ9FdbrWT"
+      },
+      "artists": [
+        {
+          "name": "CeCe Rogers",
+          "url": "https://open.spotify.com/artist/2hNpOiBBvdArEJy7ACY4O1"
+        }
+      ],
+      "duration_ms": 334439,
+      "name": "Miracles - Church Mix",
+      "url": "https://open.spotify.com/track/5XROQQHpGmUBhTlvBxoWdE"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Stand In Peace",
         "url": "https://open.spotify.com/album/6uSI7VYmhYJx9VZr9L8uX0"
       },
@@ -1831,22 +1847,6 @@
       "duration_ms": 397076,
       "name": "Stand In Peace - Original Mix",
       "url": "https://open.spotify.com/track/4kDawQblKKlEQo0GL9ZQRz"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Miracles (Church Mix)",
-        "url": "https://open.spotify.com/album/6jwPGICefQUEFkJ9FdbrWT"
-      },
-      "artists": [
-        {
-          "name": "CeCe Rogers",
-          "url": "https://open.spotify.com/artist/2hNpOiBBvdArEJy7ACY4O1"
-        }
-      ],
-      "duration_ms": 334439,
-      "name": "Miracles - Church Mix",
-      "url": "https://open.spotify.com/track/5XROQQHpGmUBhTlvBxoWdE"
     },
     {
       "added_at": "2026-11-27 05:01:54",

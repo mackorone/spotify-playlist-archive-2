@@ -144,7 +144,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 184728,
       "name": "A mover las pompas",
       "url": "https://open.spotify.com/track/1WwVsNQla8kH2WMP6X4XE9"
@@ -712,7 +712,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 124052,
       "name": "Bota Y Tambor (Tribal)",
       "url": "https://open.spotify.com/track/1PtWNMkP2qoqZtLOqKulVu"
@@ -1359,6 +1359,24 @@
     },
     {
       "album": {
+        "name": "Do\u00f1a Juana (Huapango)",
+        "url": "https://open.spotify.com/album/6DurAAmduojuwozoW2CFMT"
+      },
+      "artists": [
+        {
+          "name": "Conjunto Bravo de Marcelo Vega",
+          "url": "https://open.spotify.com/artist/7i04Ys4Akid01XQIOzQTQU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192286,
+      "name": "Do\u00f1a Juana - Huapango",
+      "url": "https://open.spotify.com/track/7chXMhihh8QPthkDUOWmpQ"
+    },
+    {
+      "album": {
         "name": "Pisteando Con La Regida (Vol. 3)",
         "url": "https://open.spotify.com/album/43VJC0wCb2qkm1KrIdRYqc"
       },
@@ -1500,7 +1518,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 299233,
       "name": "El Bimbo",
       "url": "https://open.spotify.com/track/1ZejxckgHwWXU9ZGciXKzv"
@@ -1670,7 +1688,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 175498,
       "name": "El Jack (En Vivo)",
       "url": "https://open.spotify.com/track/7JGGbeHgGKHiGTKUkujLKE"
@@ -1764,6 +1782,28 @@
       "duration_ms": 454000,
       "name": "El Mere Mere, el Brinquito - En Vivo",
       "url": "https://open.spotify.com/track/5mNm2I4u8xENJghVHgk3cS"
+    },
+    {
+      "album": {
+        "name": "A Puro Sax (En Vivo)",
+        "url": "https://open.spotify.com/album/6vBQUtCtIieLBJKYb7fOd7"
+      },
+      "artists": [
+        {
+          "name": "Huapangos Norte\u00f1os",
+          "url": "https://open.spotify.com/artist/0XHTTSq3SmUuIiAb89aklQ"
+        },
+        {
+          "name": "Legitimo",
+          "url": "https://open.spotify.com/artist/7EGf5oFgsVvqfA9yNSaKtB"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162000,
+      "name": "El Merequetengue del Pantal\u00f3n - En Vivo",
+      "url": "https://open.spotify.com/track/06sI8rQId8hrkaVb8CCotb"
     },
     {
       "album": {
@@ -1872,7 +1912,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 154868,
       "name": "El Shot",
       "url": "https://open.spotify.com/track/0AfksUmHFUIwEGBJhbANwa"
@@ -1908,10 +1948,32 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 323573,
       "name": "El Son de los Enanos",
       "url": "https://open.spotify.com/track/3oDYQnzJkTK8E4TpXveb3R"
+    },
+    {
+      "album": {
+        "name": "EnerG\u00edtimo",
+        "url": "https://open.spotify.com/album/5GJ6cfGildyJHI9yP3DoYh"
+      },
+      "artists": [
+        {
+          "name": "La Energia Nortena",
+          "url": "https://open.spotify.com/artist/6uFxO15AG9aoz7MS4aQQvp"
+        },
+        {
+          "name": "Grupo Legitimo",
+          "url": "https://open.spotify.com/artist/1ovPxptMcDubQ0CgYsS5hm"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191211,
+      "name": "El Son Del Merequetengue",
+      "url": "https://open.spotify.com/track/7GCPx1YWMl8rOsMtDrSUYG"
     },
     {
       "album": {
@@ -2492,7 +2554,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 183232,
       "name": "Freseame",
       "url": "https://open.spotify.com/track/1xf0op0KXia1c8BjGmoz20"
@@ -2653,6 +2715,24 @@
     },
     {
       "album": {
+        "name": "Huapango El Hind\u00fa (En vivo)",
+        "url": "https://open.spotify.com/album/317HvoqhRhHDALoxc7w3eH"
+      },
+      "artists": [
+        {
+          "name": "La Potencia De La Musica Norte\u00f1a",
+          "url": "https://open.spotify.com/artist/2xotal8p4VxpscwCOgy354"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199176,
+      "name": "Huapango El Hind\u00fa - En vivo",
+      "url": "https://open.spotify.com/track/5A2DMP5hoHO7P1QbaZFxXd"
+    },
+    {
+      "album": {
         "name": "\u00a1Kadencia Live!",
         "url": "https://open.spotify.com/album/0wH7Cl8yZkDRHrP9RlJ4g6"
       },
@@ -2664,7 +2744,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 239256,
       "name": "Huapango El Jack (En Vivo) - Live",
       "url": "https://open.spotify.com/track/1tPIxaDAGBPc2P3dXj9lSU"
@@ -2682,7 +2762,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 172042,
       "name": "Huapango el Pluma Blanca",
       "url": "https://open.spotify.com/track/3SZ0MQwKjnQFgZqiucOqap"
@@ -2704,6 +2784,24 @@
       "duration_ms": 195014,
       "name": "Huapango El Zapatazo",
       "url": "https://open.spotify.com/track/3r9yoWtWv6GZI572zXyajC"
+    },
+    {
+      "album": {
+        "name": "Live 14 Aniversario",
+        "url": "https://open.spotify.com/album/3JTUQ6VeryKTTdwUYV6qEo"
+      },
+      "artists": [
+        {
+          "name": "La Potencia De La Musica Norte\u00f1a",
+          "url": "https://open.spotify.com/artist/2xotal8p4VxpscwCOgy354"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181942,
+      "name": "Huapango Lagunero - Live",
+      "url": "https://open.spotify.com/track/6q8MxTQTTUOcbsk6dEophN"
     },
     {
       "album": {
@@ -2754,7 +2852,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 309253,
       "name": "Huapangos Perros",
       "url": "https://open.spotify.com/track/6qJkNH7MqaMqNxmj5lVnRo"
@@ -2860,6 +2958,24 @@
       "duration_ms": 207306,
       "name": "Kumbia Chola",
       "url": "https://open.spotify.com/track/5D1fqFo3ClAhKoDWN2drev"
+    },
+    {
+      "album": {
+        "name": "A Bailar con Los Rugar",
+        "url": "https://open.spotify.com/album/2ZEHChW27BJ5ztB46gmgGY"
+      },
+      "artists": [
+        {
+          "name": "Los Rugar",
+          "url": "https://open.spotify.com/artist/7GwU9JkNrNzwUPP0Puswe9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211038,
+      "name": "Kumbia Chola",
+      "url": "https://open.spotify.com/track/5HXff4R42GXHXKiHuyiuaT"
     },
     {
       "album": {
@@ -3142,7 +3258,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 124124,
       "name": "La Marihuana",
       "url": "https://open.spotify.com/track/0tfhuVUzMoZP0Rz7Mz8V08"
@@ -3207,6 +3323,24 @@
     },
     {
       "album": {
+        "name": "P\u00eddeme",
+        "url": "https://open.spotify.com/album/07vFs41ALYwsiMVfWI64bN"
+      },
+      "artists": [
+        {
+          "name": "Grupo Legitimo",
+          "url": "https://open.spotify.com/artist/1ovPxptMcDubQ0CgYsS5hm"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203685,
+      "name": "La pata coja",
+      "url": "https://open.spotify.com/track/5B1FrH8yMQJHpOTp781veQ"
+    },
+    {
+      "album": {
         "name": "la pura gozadera",
         "url": "https://open.spotify.com/album/5ON8JLA47aC29ZKtNszNgW"
       },
@@ -3218,7 +3352,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 134025,
       "name": "La Picare - Versi\u00f3n Tribale\u00f1o (En vivo)",
       "url": "https://open.spotify.com/track/3ig17CjcFKuLZVKcXIMOvD"
@@ -3584,6 +3718,24 @@
       "duration_ms": 257186,
       "name": "Los Infieles",
       "url": "https://open.spotify.com/track/0HDHY6RSHHG2ZTE0cMT4GJ"
+    },
+    {
+      "album": {
+        "name": "Los Juniors",
+        "url": "https://open.spotify.com/album/6FrerDey1gjpZPRqheK1V7"
+      },
+      "artists": [
+        {
+          "name": "Caciques De San Luis Potosi",
+          "url": "https://open.spotify.com/artist/4VxeAG46k9xq4oqpjPis92"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203232,
+      "name": "Los Juniors",
+      "url": "https://open.spotify.com/track/4mj4fYRZhvgJHavsXOvxJr"
     },
     {
       "album": {
@@ -4216,7 +4368,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 229000,
       "name": "MuCHAcHA LOcA",
       "url": "https://open.spotify.com/track/11sC4CmCOrByQXKkijmCYl"
@@ -4662,7 +4814,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 210116,
       "name": "Pepas Tribal",
       "url": "https://open.spotify.com/track/4fQuKERbzDQm1CIUCoKYyN"
@@ -4810,7 +4962,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 165984,
       "name": "Plebitas",
       "url": "https://open.spotify.com/track/0zNxHtRXWpAlGz7nDoXB0g"
@@ -5474,7 +5626,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 186666,
       "name": "Sandwich",
       "url": "https://open.spotify.com/track/7DYNPmE7D1W6UIuxRs3l63"
@@ -5703,6 +5855,24 @@
     },
     {
       "album": {
+        "name": "Son De Amoltepec (Live)",
+        "url": "https://open.spotify.com/album/6LbgbwKbwYVK74L3d52TDI"
+      },
+      "artists": [
+        {
+          "name": "Conjunto Tempestad",
+          "url": "https://open.spotify.com/artist/7m1jfOxpHhKzzhFRJyfKAK"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213840,
+      "name": "Son De Amoltepec (Live)",
+      "url": "https://open.spotify.com/track/1aqkdBQ1gLZDMVR1fHPclr"
+    },
+    {
+      "album": {
         "name": "Starch Boyz",
         "url": "https://open.spotify.com/album/3MopT8wyA1OzeEAJn3lJEV"
       },
@@ -5905,6 +6075,24 @@
     },
     {
       "album": {
+        "name": "Tirando party",
+        "url": "https://open.spotify.com/album/1OrgRhSWNinCBlEWFNVWLt"
+      },
+      "artists": [
+        {
+          "name": "Grupo Bravoso",
+          "url": "https://open.spotify.com/artist/3bGVnGApRzQBIKwGwvpJNU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203458,
+      "name": "Tirando party",
+      "url": "https://open.spotify.com/track/6NbWGwxLVtyuln1s9z8ETa"
+    },
+    {
+      "album": {
         "name": "Todo Es Diferente",
         "url": "https://open.spotify.com/album/3l84HJsuRqXtmmXXPfYnP9"
       },
@@ -5956,7 +6144,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 132473,
       "name": "Tribal Belico",
       "url": "https://open.spotify.com/track/21EpRbGJRSfUO49uqBbGJq"

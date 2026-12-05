@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 
 > Brand new music from Slayyyter, Balu Brigada, BOY SODA, PNAU, LATASHÁ, SIENA SPIRO + more
 
-[Spotify](https://open.spotify.com/user/spotify) - 464,224 likes - 82 songs - 4 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 464,202 likes - 82 songs - 4 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [nekromantik!](https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [WOR$T GIRL IN AMERICA / wor$t man in america](https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA) | 3:12 |
-| 2 | [VOGUE](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
+| 2 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
 | 3 | [But I Do](https://open.spotify.com/track/4psXQLYA5iR4YyHZGAiswq) | [Balu Brigada](https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2) | [Portal \(The Otherside\)](https://open.spotify.com/album/4rUA8j4GmV9VfAmKsMOmHy) | 2:08 |
 | 4 | [Favor \- A COLORS SHOW](https://open.spotify.com/track/6Yct225MsfIp2Poi1WmWwq) | [BOY SODA](https://open.spotify.com/artist/2gorlgsMUJH6TSfTPhaCdW), [COLORS](https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM) | [Favor \- A COLORS SHOW](https://open.spotify.com/album/4mREjOdB3ZD4T8ANTeTSxi) | 3:12 |
 | 5 | [So Alive](https://open.spotify.com/track/5YjHN8CF0FFjBTrMJ3okj9) | [PNAU](https://open.spotify.com/artist/6n28c9qs9hNGriNa72b26u), [LATASHÁ](https://open.spotify.com/artist/2lW1SPnxy7JqGV84TcSINi) | [AHHCade \(Deluxe\)](https://open.spotify.com/album/4tHqU9WNHwD0eYCupMVbx9) | 3:14 |

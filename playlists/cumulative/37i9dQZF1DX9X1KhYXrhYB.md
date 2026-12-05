@@ -4,7 +4,7 @@
 
 > Secrets will be spilled\. Listen to the music from Yellowjackets, now streaming on Paramount+.
 
-148 songs - 9 hr 43 min
+149 songs - 9 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -148,6 +148,7 @@
 | [What If...](https://open.spotify.com/track/3qZgd4HWXOdAabUK4OCQTf) | [Dore Soul](https://open.spotify.com/artist/75MOaB7tN9qveuE1xtpqdm) | [The New Shit](https://open.spotify.com/album/4xPqDWxiHDO75FrTko7CIP) | 3:39 | 2023-05-26 |  |
 | [What's Up?](https://open.spotify.com/track/0jWgAnTrNZmOGmqgvHhZEm) | [4 Non Blondes](https://open.spotify.com/artist/0Je74SitssvJg1w4Ra2EK7) | [Bigger, Better, Faster, More !](https://open.spotify.com/album/2P8M5eo4zWFD0JJtH4D0iA) | 4:55 | 2023-05-26 |  |
 | [When I Go Walking](https://open.spotify.com/track/598xDgAdZrcgGl8enCL9Qi) | [Popecoke](https://open.spotify.com/artist/7eymBgyW6fYpsZbDWonk2k) | [Popecoke](https://open.spotify.com/album/1Gnb0IRbTRUVVTL2ybfucV) | 2:03 | 2023-05-26 |  |
+| [When The Lights Go Out \(Original Song From The TV Series Yellowjackets\)](https://open.spotify.com/track/5QaPtC9c5x4G99NLIYkaLE) | [Craig Wedren](https://open.spotify.com/artist/4GPehFTPUP3j8J8ULlpqWh), [Anna Waronker](https://open.spotify.com/artist/4TAV6oFZ5ARdlybbpFAFri) | [When The Lights Go Out \(Original Song From The TV Series Yellowjackets\)](https://open.spotify.com/album/0j4D8ag52rWX089qEtCNFE) | 3:58 | 2026-12-05 |  |
 | [Where Did You Sleep Last Night \- Live](https://open.spotify.com/track/551qy5vUgrUfEUc4dCNfht) | [Nirvana](https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh) | [MTV Unplugged In New York](https://open.spotify.com/album/1To7kv722A8SpZF789MZy7) | 5:06 | 2026-11-20 |  |
 | [Wind Beneath My Wings](https://open.spotify.com/track/6DhKGbbZfwPJMLw5maH8vU) | [Bette Midler](https://open.spotify.com/artist/13y0kncDD4J9wxCyfKr10W) | [the 100 greatest love songs](https://open.spotify.com/album/0yj8CEr0csSnOmDeBHyxbK) | 4:53 | 2026-12-04 |  |
 | [Wonderwall](https://open.spotify.com/track/1qPbGZqppFwLwcBC1JQ6Vr) | [Oasis](https://open.spotify.com/artist/2DaxqgrOhkeH0fpeiQq2f4) | [\(What's The Story\) Morning Glory?](https://open.spotify.com/album/2u30gztZTylY4RG7IvfXs8) | 4:18 | 2025-04-14 |  |

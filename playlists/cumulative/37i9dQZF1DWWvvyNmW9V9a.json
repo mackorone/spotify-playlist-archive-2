@@ -565,6 +565,24 @@
     },
     {
       "album": {
+        "name": "2000 Miles - Spotify Singles Holiday",
+        "url": "https://open.spotify.com/album/4dEwGrcucC4SyfXviDQSlf"
+      },
+      "artists": [
+        {
+          "name": "Freya Skye",
+          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208880,
+      "name": "2000 Miles - Spotify Singles Holiday",
+      "url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg"
+    },
+    {
+      "album": {
         "name": "21",
         "url": "https://open.spotify.com/album/3qGEtrVl6JgkZTlKh9tlPX"
       },
@@ -48932,7 +48950,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-24",
+      "date_removed": null,
       "duration_ms": 173506,
       "name": "Things I've Learned (So Far) - Tour Version",
       "url": "https://open.spotify.com/track/2ZOS3cr6Sx48av8h9YdAK8"

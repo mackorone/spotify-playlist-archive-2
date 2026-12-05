@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3ivSu20CWXjveS2h2qZ54K.md) - [plain]
 
 > Las mejores novedades de cada viernes, seleccionadas por la redacción de JENESAISPOP
 
-[Jenesaispop](https://open.spotify.com/user/jenesaispop) - 6,933 likes - 70 songs - 4 hr 5 min
+[Jenesaispop](https://open.spotify.com/user/jenesaispop) - 6,934 likes - 70 songs - 4 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ pretty - [cumulative](/playlists/cumulative/3ivSu20CWXjveS2h2qZ54K.md) - [plain]
 | 34 | [Wallah Wala Wallah](https://open.spotify.com/track/2u2nDDhUqmo5RNlgPRZTNM) | [Dudu Tassa](https://open.spotify.com/artist/3AoetF4LFZLRJjfuy071mz), [Jonny Greenwood](https://open.spotify.com/artist/0z9s3P5vCzKcUBSxgBDyLU), [Redwan El Asmar](https://open.spotify.com/artist/5kJicHbLA1ux3YecwSLv1s) | [Jarak Qaribak: Jalsa](https://open.spotify.com/album/4dwoYoeur6bwwIOMECdSvf) | 6:39 |
 | 35 | [Click](https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD) | [yeule](https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X) | [a+e](https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT) | 3:05 |
 | 36 | [A la babalá](https://open.spotify.com/track/1KiGk07vdabaeaKfgBK97g) | [Karmento](https://open.spotify.com/artist/5QcmgtNbUfqgAOgj7XRRZF), [Juliana Linhares](https://open.spotify.com/artist/06nnwdhfK1jBLXF9uwyDlN) | [A la babalá](https://open.spotify.com/album/5P0bxzDyTpfAJLFeBc8lMy) | 3:41 |
-| 37 | [VOGUE](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
+| 37 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
 | 38 | [The Grafton](https://open.spotify.com/track/2flq4J0IXitadTtv3OaGEn) | [Nat & Alex Wolff](https://open.spotify.com/artist/32fNbCzrzfsTbMHjznvm4S) | [The Grafton](https://open.spotify.com/album/6szGSB24XEl62uM1GqMCsq) | 3:31 |
 | 39 | [Punish II](https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42) | [Ethel Cain](https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2) | [Punish II](https://open.spotify.com/album/1WgtwZ7ImVXSVa5F7fo8es) | 8:35 |
 | 40 | [Speedboat Sunset \[From GTAVI: Original Score\]](https://open.spotify.com/track/3xoM5oSmwRO4VjLgGstJxh) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Ambulance Ride \| Speedboat Sunset \[From GTAVI: Original Score\]](https://open.spotify.com/album/1mLK1urHtYqoLtGTIbXV7y) | 3:50 |

@@ -4,7 +4,7 @@
 
 > we got you\. Cover: Post Malone
 
-207 songs - 10 hr 8 min
+212 songs - 10 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@
 | [Blow My Phone Up](https://open.spotify.com/track/4iPCKLD1yt00BeHOOV7Ica) | [SadBoyProlific](https://open.spotify.com/artist/0inkJpjAKDnQOv2VHBCU0Z), [Phlocalyst](https://open.spotify.com/artist/5xJ9q1lHwa8AShRof94oIt) | [Blow My Phone Up](https://open.spotify.com/album/2k5usN7A7aCd8yfTx0ly5a) | 2:25 | 2026-08-14 |  |
 | [Bluffin' \(with The Kid LAROI\)](https://open.spotify.com/track/0eh0TQK1S209s9kovG0EWf) | [Joji](https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq), [The Kid LAROI](https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J) | [Piss In The Wind \(Deluxe\)](https://open.spotify.com/album/5xiwCNC26RvgfwElNmIJoL) | 2:34 | 2026-06-05 |  |
 | [Bottle Go Down](https://open.spotify.com/track/349jUksHiirUFIUqOZ4pUX) | [charlieonnafriday](https://open.spotify.com/artist/1hmTCch4tWOJmdqkf8nSRA) | [Bottle Go Down](https://open.spotify.com/album/1MNfcfYPbHA955TYtA6ttP) | 2:17 | 2024-12-13 |  |
+| [brother](https://open.spotify.com/track/2wpvRL91B0ieEBO9h2lzsO) | [dempsey hope](https://open.spotify.com/artist/6ZzYOQMKYTj2lJeAitjSl7) | [brother](https://open.spotify.com/album/4ukWYnvDTep8myaZ1fO09a) | 2:05 | 2026-12-04 |  |
 | [Call Me](https://open.spotify.com/track/5Q5Ejr1O1FPgQ29QqY5LpG) | [Toosii](https://open.spotify.com/artist/6BH1xcDkwbbyrLMUKECsW1) | [Call Me](https://open.spotify.com/album/5lPxQ6iqaoXUpf1IZlI4Gu) | 3:11 | 2025-11-07 |  |
 | [Call Out My Name](https://open.spotify.com/track/09mEdoA6zrmBPgTEN5qXmN) | [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ) | [My Dear Melancholy,](https://open.spotify.com/album/4qZBW3f2Q8y0k1A84d4iAO) | 3:48 | 2023-08-07 | 2026-06-20 |
 | [Calling My Phone](https://open.spotify.com/track/3J8EOeKLTLXORtWPpOU5bE) | [Lil Tjay](https://open.spotify.com/artist/6jGMq4yGs7aQzuGsMgVgZR), [6LACK](https://open.spotify.com/artist/4IVAbR2w4JJNJDDRFP3E83) | [Destined 2 Win](https://open.spotify.com/album/3MEKpJ7wSSp6Z661ThjrUJ) | 3:25 | 2023-08-07 |  |
@@ -47,6 +48,7 @@
 | [Come Back To Me](https://open.spotify.com/track/0hi1Ih9flyXlfBxv9fwtSq) | [Russ](https://open.spotify.com/artist/1z7b1Pr1rSlvWRzsW3HOrS) | [Come Back To Me](https://open.spotify.com/album/3NwVixCirzTrl8ovF5zSxZ) | 3:06 | 2026-10-02 |  |
 | [Confessions](https://open.spotify.com/track/0t5Jg0F8pp7r5TUy6KW6Aa) | [Sugarhill Ddot](https://open.spotify.com/artist/63X7mnpy2kfkDtltarrWD1) | [Confessions](https://open.spotify.com/album/3x269q50OnduXRbyEHPxU5) | 2:33 | 2026-01-16 |  |
 | [control](https://open.spotify.com/track/08Dzq5yOCVQzGcsGp5egm5) | [44phantom](https://open.spotify.com/artist/1vwwjIPFeYoRfAUCqqO6cZ) | [all my bad feelings](https://open.spotify.com/album/2bEwaSsN7sejL5mHncKsBH) | 3:15 | 2024-02-23 |  |
+| [Crestfallen](https://open.spotify.com/track/3vMcTuNoWErMAaigXL5S1j) | [Bladee](https://open.spotify.com/artist/2xvtxDNInKDV4AvGmjw6d1) | [Sulfur Surfer 3Dlux](https://open.spotify.com/album/28HtcpuYr9fScRrchuy6tO) | 2:51 | 2026-12-04 |  |
 | [Cruel](https://open.spotify.com/track/4vMaUYpkdmOKPzqLnQsBx6) | [James Arthur](https://open.spotify.com/artist/4IWBUUAFIplrNtaOHcJPRM) | [PISCES](https://open.spotify.com/album/7nktQKQFOMkh40iOTOzzBS) | 3:00 | 2025-04-25 | 2025-05-10 |
 | [Daylight](https://open.spotify.com/track/1odExI7RdWc4BT515LTAwj) | [David Kushner](https://open.spotify.com/artist/33NVpKoXjItPwUJTMZIOiY) | [Daylight](https://open.spotify.com/album/6NcI39WPu4kY6Tul11nhSv) | 3:32 | 2023-08-07 |  |
 | [DEAD & GONE](https://open.spotify.com/track/65kpSQ8VwRcgHRH8Qyrigq) | [Sik World](https://open.spotify.com/artist/39G9Mcs99KhOEtVuthwztS) | [DEAD & GONE](https://open.spotify.com/album/0TtDwZpIy4msmkkSc8s7xx) | 2:56 | 2026-04-10 |  |
@@ -140,6 +142,7 @@
 | [Love Scars](https://open.spotify.com/track/0AICBlLzFCTpUqmAbtzB2z) | [Trippie Redd](https://open.spotify.com/artist/6Xgp2XMz1fhVYe7i6yNAax) | [A Love Letter To You](https://open.spotify.com/album/7ae73nWyKrrH9wwGm97RIA) | 2:23 | 2024-02-23 |  |
 | [M.I.A](https://open.spotify.com/track/1ZbqMOwnekdRTgN7HIN72l) | [HunnaV](https://open.spotify.com/artist/0l0gRnqPszmcf6NQKcyuWH), [Chyde](https://open.spotify.com/artist/5webehDlzqsSapoO8wmwNA) | [M.I.A](https://open.spotify.com/album/6zYX2mLmLR7ro7eEX4lKGU) | 2:08 | 2025-02-14 | 2025-04-12 |
 | [Make You Stay](https://open.spotify.com/track/27nrdUSV3A2FmnXUUvPnbM) | [Sik World](https://open.spotify.com/artist/39G9Mcs99KhOEtVuthwztS) | [Some Sad Songs](https://open.spotify.com/album/1ds7LPYGFxM5U8AUA62qp9) | 2:30 | 2025-11-07 | 2026-04-11 |
+| [mariposa](https://open.spotify.com/track/2fiYdcFEejUEyMowo3RBxs) | [juno](https://open.spotify.com/artist/5YfZjShz51htJsfQP0YceU) | [mariposa](https://open.spotify.com/album/1N5hizhLOPXCyE8wedqAEL) | 2:11 | 2026-12-04 |  |
 | [Martin & Gina](https://open.spotify.com/track/1VLtjHwRWOVJiE5Py7JxoQ) | [Polo G](https://open.spotify.com/artist/6AgTAQt8XS6jRWi4sX7w49) | [THE GOAT](https://open.spotify.com/album/39xhYyNNDatQtgKw2KdXMz) | 2:12 | 2023-08-07 | 2026-01-15 |
 | [Marvins Room](https://open.spotify.com/track/047fCsbO4NdmwCBn8pcUXl) | [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4) | [Take Care \(Deluxe\)](https://open.spotify.com/album/6X1x82kppWZmDzlXXK3y3q) | 5:47 | 2023-08-07 | 2026-05-16 |
 | [Me and My Guitar](https://open.spotify.com/track/6cZH4rX1KTt1aJ3Ql6Ynja) | [A Boogie Wit da Hoodie](https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I) | [Artist 2.0](https://open.spotify.com/album/0cZAE6guibfcYmTZD7hiae) | 2:41 | 2024-02-23 |  |
@@ -197,7 +200,9 @@
 | [times of my life](https://open.spotify.com/track/6uI9KsHHXkHmpHFC0imxjv) | [mgk](https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX) | [times of my life](https://open.spotify.com/album/7ho5lLjKCYZuVACE9hAPmu) | 2:49 | 2026-01-09 |  |
 | [Train Wreck](https://open.spotify.com/track/55Am8neGJkdj2ADaM3aw5H) | [James Arthur](https://open.spotify.com/artist/4IWBUUAFIplrNtaOHcJPRM) | [Back from the Edge](https://open.spotify.com/album/7oiJYvEJHsmYtrgviAVIBD) | 3:28 | 2023-08-07 | 2025-11-08 |
 | [treading water](https://open.spotify.com/track/4R4mceIGxEzPLhUArgAF7v) | [mgk](https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX) | [lost americana](https://open.spotify.com/album/30aIA1FrouOX9kHxP4dEr6) | 3:42 | 2025-08-15 |  |
+| [TRUST NO GIRLS](https://open.spotify.com/track/6qSPTgVVAsYADcHOoLk1Br) | [blackbear](https://open.spotify.com/artist/2cFrymmkijnjDg9SS92EPM) | [analogue\_OFF](https://open.spotify.com/album/3sdEIHxdYesbRynooCf42u) | 2:39 | 2026-12-04 |  |
 | [U GIRL](https://open.spotify.com/track/2znuxY5ZpfJaOP3xMKkg2s) | [Zzz.](https://open.spotify.com/artist/5ZdULxhIJLbR5bhCzcPTbu) | [U GIRL / WHEN U WRONG](https://open.spotify.com/album/01ZqXsoZ8oiB3lYUzURfxt) | 2:25 | 2024-02-23 |  |
+| [U KNOW IT](https://open.spotify.com/track/6fboc0pfNoQdwZuhMUge6C) | [Thekidszn](https://open.spotify.com/artist/138UAIyJocdHT5PpR0iTJE) | [U KNOW IT](https://open.spotify.com/album/0SS9lmK9KSRCQRgxyys8qP) | 2:25 | 2026-12-04 |  |
 | [Ugly](https://open.spotify.com/track/50vTXRm8DgeuSeFKggVXnG) | [Tom Odell](https://open.spotify.com/artist/2txHhyCwHjUEpJjWrEyqyX) | [Ugly](https://open.spotify.com/album/4vyDBDOm0TJbxvTfsMDT9D) | 4:30 | 2025-08-08 | 2025-08-23 |
 | [Unblock Me](https://open.spotify.com/track/6ZT674Cs5Q9xYBHXRnDrEU) | [Ali Gatie](https://open.spotify.com/artist/4rTv3Ejc7hKMtmoBOK1B4T) | [Unblock Me](https://open.spotify.com/album/3xSkCADlFm3G6ZkWZQt4hO) | 2:44 | 2024-02-23 |  |
 | [Used 2 Love](https://open.spotify.com/track/7iJSVUXKBTvtz7fFKuA6h9) | [Lil Tjay](https://open.spotify.com/artist/6jGMq4yGs7aQzuGsMgVgZR) | [Used 2 Love](https://open.spotify.com/album/0G2h2tIqA0rXtOjy49bSTu) | 3:07 | 2025-12-12 |  |

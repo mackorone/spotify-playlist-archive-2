@@ -1,6 +1,6 @@
 {
   "description": "Discover the music of Brahms.",
-  "num_followers": 132720,
+  "num_followers": 132730,
   "original_name": "This Is Brahms",
   "owner": {
     "name": "Spotify",
@@ -287,26 +287,6 @@
     {
       "added_at": "2025-12-23 12:26:25",
       "album": {
-        "name": "Brahms: Piano Trios Nos. 1 and 2",
-        "url": "https://open.spotify.com/album/7mxFv8omcT05c8k2CU6yQn"
-      },
-      "artists": [
-        {
-          "name": "Johannes Brahms",
-          "url": "https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq"
-        },
-        {
-          "name": "Vienna Piano Trio",
-          "url": "https://open.spotify.com/artist/4djoug6i6Z2jtif3jgxZOE"
-        }
-      ],
-      "duration_ms": 398533,
-      "name": "Piano Trio No. 1 in B Major, Op. 8: II. Scherzo - Allegro molto",
-      "url": "https://open.spotify.com/track/2WJKa6EhaPklraQRNhAVNL"
-    },
-    {
-      "added_at": "2025-12-23 12:26:25",
-      "album": {
         "name": "Brahms - The Genius Of",
         "url": "https://open.spotify.com/album/6feB72SOGeIgpp8i6Cuc8i"
       },
@@ -327,6 +307,26 @@
       "duration_ms": 468000,
       "name": "Clarinet Sonata No. 1 in F Minor, Op. 120: I. Allegro appassionato (Arr. for Viola and Piano)",
       "url": "https://open.spotify.com/track/7wZtpgqPJk2UYhOmLJDLMF"
+    },
+    {
+      "added_at": "2025-12-23 12:26:25",
+      "album": {
+        "name": "Brahms: Piano Trios Nos. 1 and 2",
+        "url": "https://open.spotify.com/album/7mxFv8omcT05c8k2CU6yQn"
+      },
+      "artists": [
+        {
+          "name": "Johannes Brahms",
+          "url": "https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq"
+        },
+        {
+          "name": "Vienna Piano Trio",
+          "url": "https://open.spotify.com/artist/4djoug6i6Z2jtif3jgxZOE"
+        }
+      ],
+      "duration_ms": 398533,
+      "name": "Piano Trio No. 1 in B Major, Op. 8: II. Scherzo - Allegro molto",
+      "url": "https://open.spotify.com/track/2WJKa6EhaPklraQRNhAVNL"
     },
     {
       "added_at": "2025-12-23 12:26:25",

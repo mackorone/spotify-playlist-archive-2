@@ -2,7 +2,7 @@
 
 ### [Reggaetón Mexa ](https://open.spotify.com/playlist/37i9dQZF1DX5hrSNdL1ktS)
 
-> Mi gusto, mi estilo mi flow, puro perreo Mexa, bebé 🍑 El Malilla, De La Ghetto y Jowell bufando
+> Mi gusto, mi estilo mi flow, puro perreo Mexa, bebé 🍑 Yeri Mua y Emi Blue bufando
 
 1,212 songs - 2 day 10 hr 22 min
 

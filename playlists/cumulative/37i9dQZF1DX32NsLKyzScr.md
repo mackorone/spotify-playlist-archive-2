@@ -4,7 +4,7 @@
 
 > Tap it back or go for a spin with these uptempo tracks!
 
-1,509 songs - 3 day 10 hr 16 min
+1,510 songs - 3 day 10 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -662,7 +662,7 @@
 | [It Isn't Me \(with KSHMR\)](https://open.spotify.com/track/0rwaGvuSd4rCKuCt9w82Nm) | [22Bullets](https://open.spotify.com/artist/18006kpQI473m1ICcpimQ9), [TIA RAY](https://open.spotify.com/artist/70paW48PtCtUjtndElrjrL), [KSHMR](https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe) | [It Isn't Me \(with KSHMR\)](https://open.spotify.com/album/5at4UMpAW5bTh8d4jLeUmz) | 3:36 | 2022-04-15 | 2022-07-29 |
 | [It's A Copy](https://open.spotify.com/track/3Gmb8nm0dJtlSB41PYEnrh) | [Tony Junior](https://open.spotify.com/artist/17esEoE9uEHFKuzkar2UL0) | [It's A Copy EP](https://open.spotify.com/album/2pALu0YZZYwik0DSWYfY7R) | 3:56 | 2020-09-21\* | 2021-01-23 |
 | [It's A Killa](https://open.spotify.com/track/2cAYjs1WvosMFadzTDmmzD) | [FISHER](https://open.spotify.com/artist/1VJ0briNOlXRtJUAzoUJdt), [Shermanology](https://open.spotify.com/artist/4Siyzg8kWayQfPQsPSl6JI) | [It's A Killa](https://open.spotify.com/album/1ogCIMBO0ju1EP18pir9Tt) | 3:20 | 2022-04-01 | 2022-04-23 |
-| [It's Chemical](https://open.spotify.com/track/6httD7xB1MLxBcSw7q4fVD) | [Kasablanca](https://open.spotify.com/artist/297Z0teiCkp5s9eneWROpI), [Township Rebellion](https://open.spotify.com/artist/4gGD7nrLZRnnCSz3KGEu4R) | [It's Chemical](https://open.spotify.com/album/0VSsuCtELOjWFCMPK119DL) | 5:06 | 2026-05-15 |  |
+| [It's Chemical](https://open.spotify.com/track/6httD7xB1MLxBcSw7q4fVD) | [Kasablanca](https://open.spotify.com/artist/297Z0teiCkp5s9eneWROpI), [Township Rebellion](https://open.spotify.com/artist/4gGD7nrLZRnnCSz3KGEu4R) | [It's Chemical](https://open.spotify.com/album/0VSsuCtELOjWFCMPK119DL) | 5:06 | 2026-05-15 | 2026-12-05 |
 | [It's Not Right But It's Okay](https://open.spotify.com/track/5OFVzqSeFxGpvDGyHvVeLj) | [Mr\. Belt & Wezol](https://open.spotify.com/artist/19VDJ9IKyBSUMDJxLsasP6) | [It's Not Right But It's Okay](https://open.spotify.com/album/116jZe8fEmfjKBh4d8ZcDO) | 2:32 | 2024-04-19 | 2025-11-04 |
 | [It's Okay](https://open.spotify.com/track/5i9vIka2dUar0CsRmANKeA) | [Audien](https://open.spotify.com/artist/4xnMDfgEmXZEEDdITKcGuE), [Mike Williams](https://open.spotify.com/artist/3IpvVrP3VLhruTmnququq7), [RYVM](https://open.spotify.com/artist/1WPEvpdkTpcT5R976cTAFJ) | [It's Okay](https://open.spotify.com/album/1l8LhEYHqO23fBaHyMJU8u) | 2:45 | 2025-08-29 | 2025-11-30 |
 | [It's Ours \- Short Mix](https://open.spotify.com/track/26RfGZj3z5Y25w6tQDcAyM) | [ARTBAT](https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1), [David Guetta](https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai), [Idris Elba](https://open.spotify.com/artist/0Dc2rdPzleezxhvQhQbXuS) | [It's Ours](https://open.spotify.com/album/11Z7v788eMOAVcWvsKAMG8) | 3:20 | 2022-10-14 | 2023-02-03 |
@@ -1174,6 +1174,7 @@
 | [Sofi Needs a Ladder](https://open.spotify.com/track/6Zw3tJS2U6GIUcq52ZtLQF) | [deadmau5](https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx) | [4x4=12](https://open.spotify.com/album/0tCLiTicEOdRuqFWJrHDcR) | 6:41 | 2020-09-21\* | 2020-12-18 |
 | [SOLANA](https://open.spotify.com/track/3xcf6DL9oc2botvStMUlnD) | [Alex LeMirage](https://open.spotify.com/artist/2fYtH8OoLTeDIicmFH9dNu) | [SOLANA](https://open.spotify.com/album/4MsGXqVu2XqkvLScKUZ9XT) | 3:10 | 2025-05-30 | 2026-05-09 |
 | [Solid Ground](https://open.spotify.com/track/1Uwvfrav6kkJUWHECeokme) | [Kaskade](https://open.spotify.com/artist/6TQj5BFPooTa08A7pk8AQ1) | [Solid Ground](https://open.spotify.com/album/58S7GjuFBS7tKz1YZ8ia0J) | 3:19 | 2020-12-18 | 2021-07-24 |
+| [SOLITAIRE](https://open.spotify.com/track/6XZXo92Y3QWKjIESnOttel) | [Alan Walker](https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN), [Khalid](https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny), [ERA](https://open.spotify.com/artist/4D0CepDROoLM09ht1sM5cu) | [SOLITAIRE](https://open.spotify.com/album/09yrgJhGBvAVdkblU1GuzJ) | 3:29 | 2026-12-04 |  |
 | [Some Chords \- Dillon Francis Remix](https://open.spotify.com/track/6StG2fHPF80TT7pjb31PLk) | [deadmau5](https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx), [Dillon Francis](https://open.spotify.com/artist/5R3Hr2cnCCjt220Jmt2xLf) | [5 Years of mau5](https://open.spotify.com/album/7BPS2kgyzObOvy07j0lk06) | 4:52 | 2020-09-21\* | 2020-10-10 |
 | [Somebody](https://open.spotify.com/track/6retCKqQNJfyTzUbd30MqK) | [Steve Brian](https://open.spotify.com/artist/4xSQ9zt3zGyyiCXazv4mhf), [Eric Lumiere](https://open.spotify.com/artist/4TSqSBlGY1wV5qhnX6vVwB) | [Somebody](https://open.spotify.com/album/1OJzBRbUlCm8pDkljaASLH) | 3:38 | 2020-11-03 | 2021-07-24 |
 | [Somebody Like U](https://open.spotify.com/track/2uDyv5rw4333xY5obTeByt) | [Alan Walker](https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN), [Au/Ra](https://open.spotify.com/artist/1eMmoIprPDWeFdB1FxU6ZV) | [Walkerverse, Pt\. I](https://open.spotify.com/album/22pMyI5Ra0xRPDpf21ZWNb) | 3:11 | 2022-07-01 | 2022-11-26 |

@@ -157211,6 +157211,24 @@
     },
     {
       "album": {
+        "name": "\u307e\u3061\u307c\u3046\u3051",
+        "url": "https://open.spotify.com/album/4Bvh3x89Fpb5GU3KhWEZxI"
+      },
+      "artists": [
+        {
+          "name": "Rokudenashi",
+          "url": "https://open.spotify.com/artist/4kpQdAU7yPjqtiJsFcBTBb"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254317,
+      "name": "\u307e\u3061\u307c\u3046\u3051",
+      "url": "https://open.spotify.com/track/5gC05nKXqYfl1caS4TyUaA"
+    },
+    {
+      "album": {
         "name": "LOVE ALL SERVE ALL",
         "url": "https://open.spotify.com/album/6VJwkUQXD3DnqqUUaxqDzH"
       },
@@ -160656,6 +160674,24 @@
       "duration_ms": 217866,
       "name": "\u30cf\u30ec\u6674\u30ec\u30e6\u30ab\u30a4",
       "url": "https://open.spotify.com/track/2LjozKhOvVNAsir4E4WnKK"
+    },
+    {
+      "album": {
+        "name": "rye",
+        "url": "https://open.spotify.com/album/4NquD35lwzPcHlQ13rA0Jp"
+      },
+      "artists": [
+        {
+          "name": "Kano",
+          "url": "https://open.spotify.com/artist/24HASvYQG1OvEFRWVWmOfx"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 298048,
+      "name": "\u30cf\u30ed\uff0f\u30cf\u30ef\u30e6",
+      "url": "https://open.spotify.com/track/1npVzniOYCzfFRRgcowqRj"
     },
     {
       "album": {

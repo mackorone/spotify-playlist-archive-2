@@ -1,13 +1,33 @@
 {
   "description": "Beyond titles, beyond genre. Cover: IFULKI",
-  "num_followers": 197196,
+  "num_followers": 197188,
   "original_name": "UNTITLED",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGPmpydosMamysZV+c759K8L2jvO",
+  "snapshot_id": "AAAAABCNQhnfthL9j0hYxtNHYy+nQ3AC",
   "tracks": [
+    {
+      "added_at": "2026-12-04 18:55:18",
+      "album": {
+        "name": "denim & leather",
+        "url": "https://open.spotify.com/album/4gtz1MHaqF3SZgOZzHnt0N"
+      },
+      "artists": [
+        {
+          "name": "Dean Blunt",
+          "url": "https://open.spotify.com/artist/5CFSYjc0PAiQvndFjafabk"
+        },
+        {
+          "name": "Joanne Robertson",
+          "url": "https://open.spotify.com/artist/4MdQ9btIlh6rzIMA19tu3L"
+        }
+      ],
+      "duration_ms": 175545,
+      "name": "denim & leather",
+      "url": "https://open.spotify.com/track/7Hb3f5CxlDSJd6H8ODPS2g"
+    },
     {
       "added_at": "2026-12-04 00:00:29",
       "album": {

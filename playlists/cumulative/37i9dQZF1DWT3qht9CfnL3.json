@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-09",
-  "description": "LA P*TA GAMA LA MAMI \ud83d\udcf8 El More",
+  "description": "LA P*TA GAMA LA MAMI \ud83d\udcf8 Nasty Vato ",
   "name": "El Diablo Viste a La Gama ",
   "tracks": [
     {
@@ -122,6 +122,32 @@
       "duration_ms": 154666,
       "name": "abu$adora",
       "url": "https://open.spotify.com/track/3AKEFvc2d6yiXCDYdFfdx5"
+    },
+    {
+      "album": {
+        "name": "FULL METAL NASTY",
+        "url": "https://open.spotify.com/album/3uKbzyEuaaXXSzebEFSCLF"
+      },
+      "artists": [
+        {
+          "name": "Nasty Vato",
+          "url": "https://open.spotify.com/artist/2euk6cwOEpdVumMD89x6qD"
+        },
+        {
+          "name": "Fuentes Prod",
+          "url": "https://open.spotify.com/artist/6nLUmIv3Hi88nYI0Xn67XV"
+        },
+        {
+          "name": "Ruzzo Doblezz",
+          "url": "https://open.spotify.com/artist/4GK4U1lkvejUHBFsqyv23D"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183529,
+      "name": "AL KOMANDO",
+      "url": "https://open.spotify.com/track/4cWIs4C6pGGgGJC9Ybi7g9"
     },
     {
       "album": {
@@ -1429,6 +1455,32 @@
     },
     {
       "album": {
+        "name": "Folleteo",
+        "url": "https://open.spotify.com/album/5Z8bI43xtTWxDVMSFZye94"
+      },
+      "artists": [
+        {
+          "name": "Ron Elegant",
+          "url": "https://open.spotify.com/artist/0ZxZcbQqsVBRZLrRcWZPM6"
+        },
+        {
+          "name": "Alan Dazmel",
+          "url": "https://open.spotify.com/artist/3C1SUHXW7THF8hkOP7Rekm"
+        },
+        {
+          "name": "Alexito Mix",
+          "url": "https://open.spotify.com/artist/1EJlMs9YAmWYkkZrQ01DK4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144466,
+      "name": "Folleteo",
+      "url": "https://open.spotify.com/track/3V1W881oZ1J7lCYnzphow2"
+    },
+    {
+      "album": {
         "name": "Frontea",
         "url": "https://open.spotify.com/album/2IRnUfaM1ekU5jNvMFjeJd"
       },
@@ -1452,7 +1504,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 159353,
       "name": "Frontea",
       "url": "https://open.spotify.com/track/2s7gqTv7AbGWefBPQudZX8"
@@ -2036,7 +2088,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 147906,
       "name": "Loquito",
       "url": "https://open.spotify.com/track/6SSOEUU8QvdsGnNsppZACb"
@@ -2709,6 +2761,28 @@
     },
     {
       "album": {
+        "name": "NeNe MaLo",
+        "url": "https://open.spotify.com/album/3Z5p5jUltJIMieO9WtzFaH"
+      },
+      "artists": [
+        {
+          "name": "Joss ML",
+          "url": "https://open.spotify.com/artist/1iwzxDCn3LikHvzTC3OFZA"
+        },
+        {
+          "name": "Dj Hate",
+          "url": "https://open.spotify.com/artist/0CE9Pp45uCrBkCsL4COjfS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166736,
+      "name": "NeNe MaLo",
+      "url": "https://open.spotify.com/track/2YtZwNCY5xhMcVZAeWj5Lv"
+    },
+    {
+      "album": {
         "name": "NO SE OLVIDA",
         "url": "https://open.spotify.com/album/0HVoLSZFWBp9F5JbiWrJqA"
       },
@@ -2938,7 +3012,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 151856,
       "name": "Ooe eO Eo A",
       "url": "https://open.spotify.com/track/4zbwJMvUtxPlQ7j7cl7gFg"
@@ -3475,6 +3549,28 @@
     },
     {
       "album": {
+        "name": "Rodolfo el \u00d1ero",
+        "url": "https://open.spotify.com/album/1W1BqbqFWwdFbWjbDU1S55"
+      },
+      "artists": [
+        {
+          "name": "Mr Sherok",
+          "url": "https://open.spotify.com/artist/0iqDkSDdBE9mNrErae9I66"
+        },
+        {
+          "name": "Tensec",
+          "url": "https://open.spotify.com/artist/02EGOrDhdvWL7nbN6psJaB"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147096,
+      "name": "Rodolfo el \u00d1ero",
+      "url": "https://open.spotify.com/track/2PjQiaCJSrwrjJZEUJBsC0"
+    },
+    {
+      "album": {
         "name": "Ronroneame (Remix)",
         "url": "https://open.spotify.com/album/3X1zZAbQqANWThAyGreonG"
       },
@@ -3612,6 +3708,36 @@
       "duration_ms": 155297,
       "name": "Sencilla",
       "url": "https://open.spotify.com/track/2Jtv8ouukqBtC5OB7Eh2Oj"
+    },
+    {
+      "album": {
+        "name": "Sesi\u00f3n Rkt 4",
+        "url": "https://open.spotify.com/album/3jdtEdtB2dJLjXvY2JPA9G"
+      },
+      "artists": [
+        {
+          "name": "Pablo Ele",
+          "url": "https://open.spotify.com/artist/4VwsL8EOWoYnppEL3riDBN"
+        },
+        {
+          "name": "Gelous",
+          "url": "https://open.spotify.com/artist/5kYCLpKf9xPzuAtGV0j7EO"
+        },
+        {
+          "name": "NOMADA",
+          "url": "https://open.spotify.com/artist/7ynAylbJR0GPNVoUl7aw0Z"
+        },
+        {
+          "name": "Gugo",
+          "url": "https://open.spotify.com/artist/1XZQAC9oYTua7zYTJ38nko"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231995,
+      "name": "Sesi\u00f3n Rkt 4",
+      "url": "https://open.spotify.com/track/3Tju8tHrIzjdWRhpVe611H"
     },
     {
       "album": {
@@ -3820,7 +3946,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 165600,
       "name": "Simon",
       "url": "https://open.spotify.com/track/3zH43uN4SPRwkOwsyfu5R9"
@@ -3976,7 +4102,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 148800,
       "name": "SOMOS DE LA CALLE",
       "url": "https://open.spotify.com/track/4mCgUF2uJq0ZBFH34sJKs1"

@@ -1,6 +1,6 @@
 {
   "description": "The hottest out the South. Cover: 2 Chainz",
-  "num_followers": 1264416,
+  "num_followers": 1264314,
   "original_name": "No Cap",
   "owner": {
     "name": "Spotify",
@@ -18,10 +18,14 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "YoungBoy Never Broke Again",
+          "url": "https://open.spotify.com/artist/7wlFDEWiM5OoIAt8RSli8b"
         }
       ],
       "duration_ms": 145822,
-      "name": "Cr\u00e8me Br\u00fbl\u00e9e",
+      "name": "Cr\u00e8me Br\u00fbl\u00e9e (feat. YoungBoy Never Broke Again)",
       "url": "https://open.spotify.com/track/3KlXQiQMbAnGz3cXADWMed"
     },
     {
@@ -431,6 +435,10 @@
         "url": "https://open.spotify.com/album/7Ky7v5YYRs5cpmbWV90XvD"
       },
       "artists": [
+        {
+          "name": "Druski",
+          "url": "https://open.spotify.com/artist/4QXUDhKn7oIyfnaNEBkrkY"
+        },
         {
           "name": "Belly Gang Kushington",
           "url": "https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI"

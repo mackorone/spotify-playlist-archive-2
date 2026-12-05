@@ -4,7 +4,7 @@
 
 > Get moving on the dancefloor with some big room beats with the biggest dance hits in 2025
 
-351 songs - 18 hr 47 min
+352 songs - 18 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -235,6 +235,7 @@
 | [Ocean](https://open.spotify.com/track/3gKRTlHyCDpttUD2FHEE6W) | [Calvin Harris](https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY), [Jessie Reyez](https://open.spotify.com/artist/3KedxarmBCyFBevnqQHy3P) | [Ocean](https://open.spotify.com/album/753wJ2eTLNNW7GswPY6DmF) | 3:39 | 2025-09-05 |  |
 | [Off The Hook](https://open.spotify.com/track/40XPEPjWBsZeicluU4yro2) | [JOA](https://open.spotify.com/artist/3rOSOkPQ5PHYOiR7mvLTMA) | [Off The Hook](https://open.spotify.com/album/6WdW8Amle4K5bCjRAmcJjZ) | 2:34 | 2025-11-14 |  |
 | [Often](https://open.spotify.com/track/44QZweE0DwqYkjyAySHY61) | [Takis](https://open.spotify.com/artist/2UP3E5PuFYs6mRpeuXJUq4) | [Often](https://open.spotify.com/album/5SFDE5073LzAsA0UmkpeKO) | 2:55 | 2024-11-08 | 2026-03-07 |
+| [Oh My Dayz](https://open.spotify.com/track/3xEmoermmCR2roaBSwNmfC) | [Creeds](https://open.spotify.com/artist/2gW0M5fn2r7Lo4Hn1r8HZ5) | [Oh My Dayz](https://open.spotify.com/album/5393UcmZ0qQYy5zavjOTXy) | 3:41 | 2026-12-04 |  |
 | [On My Mind](https://open.spotify.com/track/4OqCbJgaxx0VuL8Q7leohP) | [Bob Moses](https://open.spotify.com/artist/6LHsnRBUYhFyt01PdKXAF5), [Notre Dame](https://open.spotify.com/artist/6Q1Ps2F5LkdxLAM6S7KPpt) | [On My Mind](https://open.spotify.com/album/1JsWPuCub4zigHwKxlGAxI) | 4:19 | 2026-02-27 |  |
 | [On My Way](https://open.spotify.com/track/4DHMD8JzIBOoAXAqHOl3qd) | [Kaskade](https://open.spotify.com/artist/6TQj5BFPooTa08A7pk8AQ1) | [REDUX 006](https://open.spotify.com/album/4urA6v3u3Of4y0snurlHmE) | 4:15 | 2023-12-08 | 2024-02-24 |
 | [On The Way](https://open.spotify.com/track/6sYjJiyaE4thO62cLT8VWY) | [DRAMA](https://open.spotify.com/artist/7LvvNoUPwTZpgXDWBRrfHg) | [On The Way](https://open.spotify.com/album/3jjLfizSOLAfw4phk7n64W) | 3:59 | 2025-09-12 | 2025-09-20 |

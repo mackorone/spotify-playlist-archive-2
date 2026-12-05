@@ -4,7 +4,7 @@
 
 > best festival music \- summer festival \- best festivals \- festival summer \- mainstage music \- tomorrowland festival \- awakenings festival \- zomer festivals \- festival vibes
 
-524 songs - 1 day 2 hr 9 min
+525 songs - 1 day 2 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -203,6 +203,7 @@
 | [Give It To Me \- Full Vocal Mix](https://open.spotify.com/track/5ZduaRci3iNUiDfJbBfAaf) | [Matt Sassari](https://open.spotify.com/artist/21dVknSLCsK37cWozWDZZS) | [Give It To Me \(Full Vocal Mix\)](https://open.spotify.com/album/1jbRY71konakrKvDUiW7Rp) | 1:42 | 2024-09-25 | 2025-10-09 |
 | [Glorious](https://open.spotify.com/track/6DdkUAGaMcisWOsA4J4cUi) | [Olly James](https://open.spotify.com/artist/04Ze9i5w3NXno5DdMNpJZC), [Skylights](https://open.spotify.com/artist/0VPaO0vsoT2SrBFGTkvZOd), [Nino Lucarelli](https://open.spotify.com/artist/2Z6k8JBzhJPPRIAyKaUEJZ) | [Glorious](https://open.spotify.com/album/3DUSZj2NTr3M0J6DhTyjLw) | 2:51 | 2023-08-11 | 2024-07-27 |
 | [Go Undone](https://open.spotify.com/track/1pdscqL6HtexTdOBZmHQa6) | [Divasi](https://open.spotify.com/artist/5UuDK1Ur9PtuTelWdTGevY) | [Go Undone](https://open.spotify.com/album/65BBXBfGpDjQwsjwzXwxEL) | 2:55 | 2026-09-25 |  |
+| [Go With The Flow](https://open.spotify.com/track/6N8mpKVWKRVRGIBMwfEcHJ) | [Gusta](https://open.spotify.com/artist/1fNsy2CqJXAA2kA0dIPGFS), [Ocean](https://open.spotify.com/artist/0WRpHrzIKi44X6ARRQKeGg) | [Go With The Flow](https://open.spotify.com/album/1awbOpkYmJcS9sjObunTYL) | 3:13 | 2026-12-04 |  |
 | [Good Old Days](https://open.spotify.com/track/10JsmLVZb3LAW0G7i1iOeN) | [Pink Panda](https://open.spotify.com/artist/4DBNGKCWVHaxuDNBAgTiJH), [TBR](https://open.spotify.com/artist/5qpNUMXSRYc7FOLIjcYWzv), [Casino Stereo](https://open.spotify.com/artist/2i2CzDQp1hwba2JbTTwic7) | [Good Old Days](https://open.spotify.com/album/20cPSA70bwAh7XozjQsjve) | 2:19 | 2025-10-08 | 2026-08-07 |
 | [Good Time \(feat\. Møf\-Lo & Giin\)](https://open.spotify.com/track/3G7flRKWPtHsCiF133HjzV) | [STVW](https://open.spotify.com/artist/3yycPRFMwYENrpe3nw7L4k), [Tatsunoshin](https://open.spotify.com/artist/6dDL4IB1qW60paulrb2ZvP), [Møf\-Lo](https://open.spotify.com/artist/3yWi2r7BWyQU41iBLkk0UK), [Giin](https://open.spotify.com/artist/0sESxrO3UuQaknGbiuJ7tB) | [Good Time \(feat\. Møf\-Lo & Giin\)](https://open.spotify.com/album/6DHDCWga80PloPeSoBa6s3) | 2:52 | 2024-07-12 | 2025-03-13 |
 | [Good Times](https://open.spotify.com/track/4VGDTR5civVEXw9dCJj4kE) | [Magnus Riedel](https://open.spotify.com/artist/569MQWXrZ3W19PyUEupPJx) | [Good Times](https://open.spotify.com/album/5eu1alU97giffvb8ZBa5mt) | 2:33 | 2026-09-10 |  |

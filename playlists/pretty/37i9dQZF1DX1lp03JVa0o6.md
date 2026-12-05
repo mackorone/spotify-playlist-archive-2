@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lp03JVa0o6.md) - [plain]
 
 > Today's biggest dance hits! Cover: PNAU
 
-[Spotify](https://open.spotify.com/user/spotify) - 448,362 likes - 85 songs - 4 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 448,325 likes - 85 songs - 4 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [VOGUE](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
+| 1 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
 | 2 | [So Alive](https://open.spotify.com/track/5YjHN8CF0FFjBTrMJ3okj9) | [PNAU](https://open.spotify.com/artist/6n28c9qs9hNGriNa72b26u), [LATASHÁ](https://open.spotify.com/artist/2lW1SPnxy7JqGV84TcSINi) | [AHHCade \(Deluxe\)](https://open.spotify.com/album/4tHqU9WNHwD0eYCupMVbx9) | 3:14 |
 | 3 | [Go](https://open.spotify.com/track/0RvQI7WdtCqacWSm5nKWhr) | [CYRIL](https://open.spotify.com/artist/11kt6ggsdxvI8MhyeSMKom), [Baker Boy](https://open.spotify.com/artist/6Qpa8xhGsGitz4WBf4BkpK) | [Go](https://open.spotify.com/album/5aHq9ndiCPUNb0CVdI33xt) | 2:08 |
 | 4 | [Got To Do](https://open.spotify.com/track/3JGVhjbPvMdxKqDE7NDJEK) | [Disco Lines](https://open.spotify.com/artist/5Kmr0b3ip8g9P2i0dLTC3Z) | [Got To Do](https://open.spotify.com/album/20TS1WaOBsMkzH0zdOeevB) | 2:49 |

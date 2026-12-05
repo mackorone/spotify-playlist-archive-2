@@ -4,7 +4,7 @@
 
 > 🎧 Focus Pop Study Grooves 🧠\. Unlock peak focus &amp; mental clarity with Chill Pop\. Perfect for ADHD, studying, exams &amp; deep work, providing sustained concentration\. Feat\. Miley, Olivia Rodrigo, beabadoobee &amp; rising indie pop\. Updated weekly\. Follow for a steady stream of focus\-boosting tunes
 
-438 songs - 1 day 0 hr 8 min
+439 songs - 1 day 0 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -130,6 +130,7 @@
 | [False Perspectives](https://open.spotify.com/track/1cJonqwsfQM4ciVtNFyrAd) | [Dounia](https://open.spotify.com/artist/4fJsnm9CeDAPrwO4MAEToj) | [False Perspectives](https://open.spotify.com/album/52wbuXA4ebA6qfbzagkPly) | 2:32 | 2023-10-06 | 2024-06-15 |
 | [Fantasy](https://open.spotify.com/track/4rAYSa93NeffeWcCgKMhGJ) | [Aoife Nessa Frances](https://open.spotify.com/artist/53HMXaQpXt5m6cBJNO5OFX) | [Fantasy](https://open.spotify.com/album/5jIrySgqcujIymK4NxYoWU) | 4:58 | 2023-08-28 | 2024-06-15 |
 | [Feel Better](https://open.spotify.com/track/1AvD21gCNCSxF0Qxzj2Su6) | [Lulu Simon](https://open.spotify.com/artist/3Z5BbiIldlrLYBVVHKdhYa) | [Feel Better](https://open.spotify.com/album/0tUFOGJeITsBtvbIJZHhDn) | 3:49 | 2024-08-23 |  |
+| [Feeling Good](https://open.spotify.com/track/5oTMmtIiK6YxI9OXsIkSjq) | [Hailee Steinfeld](https://open.spotify.com/artist/5p7f24Rk5HkUZsaS3BLG5F) | [Feeling Good](https://open.spotify.com/album/7h4KzjOal0I4Sp0dh2mI5i) | 2:32 | 2026-12-04 |  |
 | [Feels Like](https://open.spotify.com/track/35IcAVSMsU9qzHfpPbvC8A) | [Gracie Abrams](https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5) | [This Is What It Feels Like](https://open.spotify.com/album/7l2g05NyprwonSFIs2y8at) | 2:32 | 2023-08-15 | 2023-08-29 |
 | [feels like i'm changing](https://open.spotify.com/track/61urfuiBZq0LfgfdZxFb05) | [Keni Titus](https://open.spotify.com/artist/3TCkIp7RQLM4MzP5q9iyzj) | [juliet](https://open.spotify.com/album/3bO8aWJrQzvUZE4kaAvaWh) | 2:49 | 2024-09-06 | 2025-02-18 |
 | [Field Guide for the Night Sky](https://open.spotify.com/track/4pEJJLiImZ3FVS7kn6uUHO) | [Oatmello](https://open.spotify.com/artist/0YAkOkbeAPiS35qyouiM4O), [Atlantic Chill](https://open.spotify.com/artist/0IgHIEE4S1p89l6xs28SlP) | [Field Guide for the Night Sky](https://open.spotify.com/album/23HLEZx1iwZEr7StbTAbsZ) | 2:34 | 2021-12-06 | 2023-08-16 |

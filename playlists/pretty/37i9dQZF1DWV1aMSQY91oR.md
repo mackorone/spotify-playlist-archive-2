@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV1aMSQY91oR.md) - [plain]
 
 > The latest in hip\-hop, refreshed weekly\. Cover: Lil Baby
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,467 likes - 49 songs - 2 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,488 likes - 49 songs - 2 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [VOGUE](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
+| 1 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
 | 2 | [Most Highest](https://open.spotify.com/track/6gjEK2dfUFIEmq1rrQEmO8) | [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [FRESH \(Deluxe\)](https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP) | 3:30 |
 | 3 | [ABIKU \(with MGK\)](https://open.spotify.com/track/7u1V1IGN4TBG246ivw9y2r) | [ODUMODUBLVCK](https://open.spotify.com/artist/3LOm0AZjpwVQebvkyanjDy), [mgk](https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX) | [INDUSTRY MACHINE \(RISE OF THE MACHINE\)](https://open.spotify.com/album/2Gu5ShqnvWhdlaGxVzrHa3) | 2:32 |
 | 4 | [Pop It](https://open.spotify.com/track/6QO09nz74dE1bVMwFFVp0W) | [YG](https://open.spotify.com/artist/0A0FS04o6zMoto8OKPsDwY), [Mike Sherm](https://open.spotify.com/artist/3tqosLbNFNekyZyO2KJ6qd) | [Pop It](https://open.spotify.com/album/3q5r99K4cX1VeSbw5roOp8) | 2:32 |

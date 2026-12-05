@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6mMk6QCzEgT3QGaCV1R4S5.md) - [plain]
 
 > Get moving on the dancefloor with some big room beats with the biggest dance hits in 2025
 
-[Filtr Canada	](https://open.spotify.com/user/filtr.ca) - 34,512 likes - 100 songs - 5 hr 30 min
+[Filtr Canada	](https://open.spotify.com/user/filtr.ca) - 34,507 likes - 101 songs - 5 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,5 +108,6 @@ pretty - [cumulative](/playlists/cumulative/6mMk6QCzEgT3QGaCV1R4S5.md) - [plain]
 | 98 | [Bonjour, Pardon, Merci \(Bon Entendeur Remix\)](https://open.spotify.com/track/0lVwceIL4ITv4wi4Hgm8fK) | [Céline Dion](https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK), [Bon Entendeur](https://open.spotify.com/artist/2lwjwKfYZCuPEJOo8t32CD) | [Bonjour, Pardon, Merci \(Bon Entendeur Remix\)](https://open.spotify.com/album/5IKxKYRH2WRehMSCBh8rn0) | 2:51 |
 | 99 | [To Be Someone](https://open.spotify.com/track/7rdUYGLaSiemFz7qCESfd7) | [Midnight Generation](https://open.spotify.com/artist/4CKIGHCZRzNoiNDSaW5eaq) | [Rooted](https://open.spotify.com/album/1vhEG3tznbXm0Gi8nvCr2k) | 5:25 |
 | 100 | [Conexiones](https://open.spotify.com/track/2qiD6f4p8ryxcCQ5PuJSlp) | [Peces Raros](https://open.spotify.com/artist/5UI7HXsBEfRSsf0T4t48Q9) | [Conexiones](https://open.spotify.com/album/6vtTnXHQbqwsVsfjzciO45) | 3:21 |
+| 101 | [Oh My Dayz](https://open.spotify.com/track/3xEmoermmCR2roaBSwNmfC) | [Creeds](https://open.spotify.com/artist/2gW0M5fn2r7Lo4Hn1r8HZ5) | [Oh My Dayz](https://open.spotify.com/album/5393UcmZ0qQYy5zavjOTXy) | 3:41 |
 
-Snapshot ID: `AAAjCJHBLeeLTvDNZqgCvfrjrlVkcEdJ`
+Snapshot ID: `AAAjCVOlD0txS98hIvE5PdjYVzjxm9r/`

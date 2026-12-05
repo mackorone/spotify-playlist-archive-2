@@ -4,7 +4,7 @@
 
 > Beyond titles, beyond genre\. Cover: IFULKI
 
-1,099 songs - 2 day 14 hr 44 min
+1,100 songs - 2 day 14 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -227,6 +227,7 @@
 | [DEEP HOLES](https://open.spotify.com/track/6OL3oeNSREzPpS0x0oCAM4) | [Rahim Redcar](https://open.spotify.com/artist/4fWWr45mgLHAV8DPJR3vdW) | [HOPECORE](https://open.spotify.com/album/7ipRsT2BVjkSXzZoljpRbw) | 4:46 | 2024-10-03 | 2024-10-18 |
 | [DEGENERATE](https://open.spotify.com/track/6yhRDR8pjoEIXJBOxsijW0) | [Niall Tarmey](https://open.spotify.com/artist/0mkGsPDIeYwlu3AphfXLmJ), [Oakruled](https://open.spotify.com/artist/1qRVS1GgGkNSbqfgOz1o3R) | [Far Away Grass](https://open.spotify.com/album/3ZwBGCPjYBtpyS6z55IWU3) | 3:14 | 2026-07-09 | 2026-10-09 |
 | [Delusional](https://open.spotify.com/track/6M5Y8sn5cXePK58bH1WKon) | [Erika de Casier](https://open.spotify.com/artist/1nIJEqPyIj5qutlgWNmQB0) | [Lifetime](https://open.spotify.com/album/5FheaW3Id8fdXnezRcgQ6Z) | 2:27 | 2025-05-08 | 2025-09-19 |
+| [denim & leather](https://open.spotify.com/track/7Hb3f5CxlDSJd6H8ODPS2g) | [Dean Blunt](https://open.spotify.com/artist/5CFSYjc0PAiQvndFjafabk), [Joanne Robertson](https://open.spotify.com/artist/4MdQ9btIlh6rzIMA19tu3L) | [denim & leather](https://open.spotify.com/album/4gtz1MHaqF3SZgOZzHnt0N) | 2:55 | 2026-12-04 |  |
 | [Desert Belly](https://open.spotify.com/track/5bDgbp9kKLsSAK5LsWGAmc) | [Oscar Jerome](https://open.spotify.com/artist/39cDMNnxwjrKJE1dyt47jh) | [Desert Belly](https://open.spotify.com/album/6cueH6MQc7tnnwdy1d16Ug) | 3:02 | 2024-12-06 | 2025-02-14 |
 | [devils](https://open.spotify.com/track/2CjTQ2Nn30GEoqHkWOYBFh) | [BAD WITH PHONES](https://open.spotify.com/artist/6pCduVf5CPK2i5C6FdWfaC) | [CRASH](https://open.spotify.com/album/4u4mLQ5FDOc77xCvFtCNXk) | 3:01 | 2024-07-11 | 2024-08-09 |
 | [DEVOTION](https://open.spotify.com/track/4uyBm26e7ElRigCH6vRbpc) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s), [Dijon](https://open.spotify.com/artist/0knGpCTbmG4ctl1wzYRZs4) | [SWAG](https://open.spotify.com/album/5vD5M5VW62LL78Ko8x0CVZ) | 3:54 | 2025-07-11 | 2025-10-24 |

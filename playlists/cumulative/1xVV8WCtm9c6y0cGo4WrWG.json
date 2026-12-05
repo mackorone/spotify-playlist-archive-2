@@ -401,6 +401,28 @@
     },
     {
       "album": {
+        "name": "INDUSTRY MACHINE (RISE OF THE MACHINE)",
+        "url": "https://open.spotify.com/album/2Gu5ShqnvWhdlaGxVzrHa3"
+      },
+      "artists": [
+        {
+          "name": "ODUMODUBLVCK",
+          "url": "https://open.spotify.com/artist/3LOm0AZjpwVQebvkyanjDy"
+        },
+        {
+          "name": "mgk",
+          "url": "https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152733,
+      "name": "ABIKU (with MGK)",
+      "url": "https://open.spotify.com/track/7u1V1IGN4TBG246ivw9y2r"
+    },
+    {
+      "album": {
         "name": "ABYSS",
         "url": "https://open.spotify.com/album/00PI9lD8u2PYXKfnAMxS3V"
       },
@@ -6563,6 +6585,24 @@
     },
     {
       "album": {
+        "name": "FRESH (Deluxe)",
+        "url": "https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP"
+      },
+      "artists": [
+        {
+          "name": "Lil Baby",
+          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210054,
+      "name": "Most Highest",
+      "url": "https://open.spotify.com/track/6gjEK2dfUFIEmq1rrQEmO8"
+    },
+    {
+      "album": {
         "name": "Motion God",
         "url": "https://open.spotify.com/album/1TwrnBDlShNlNIn20c5h31"
       },
@@ -7762,7 +7802,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 114390,
       "name": "PARANOIA!",
       "url": "https://open.spotify.com/track/1SWPkLl7snoH3578mpqaAC"

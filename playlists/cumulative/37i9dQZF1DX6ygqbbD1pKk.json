@@ -545,6 +545,24 @@
     },
     {
       "album": {
+        "name": "Frozen 2 (Banda Sonora Original en Espa\u00f1ol/Edici\u00f3n Deluxe)",
+        "url": "https://open.spotify.com/album/1ltVI90usp38HOd7QmSSD2"
+      },
+      "artists": [
+        {
+          "name": "David Filio",
+          "url": "https://open.spotify.com/artist/5jVIKY4wYJj5fRqrbVWs9y"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 111426,
+      "name": "Cuando Sea Mayor",
+      "url": "https://open.spotify.com/track/7uxcdhHjB9gYhFi73pCujl"
+    },
+    {
+      "album": {
         "name": "Moana: un mar de aventuras (Sonora Original en Espa\u00f1ol)",
         "url": "https://open.spotify.com/album/0QwMi39rp88SdJk1YLM2TX"
       },
@@ -3060,6 +3078,24 @@
       "duration_ms": 217226,
       "name": "Veo en ti la luz",
       "url": "https://open.spotify.com/track/199LDzwbUTc2wEroyRxhBM"
+    },
+    {
+      "album": {
+        "name": "Frozen: Una Aventura Congelada (Banda Sonora Original)",
+        "url": "https://open.spotify.com/album/5lTQwTqH8ItAw7zhuQiNvO"
+      },
+      "artists": [
+        {
+          "name": "David Filio",
+          "url": "https://open.spotify.com/artist/5jVIKY4wYJj5fRqrbVWs9y"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 111546,
+      "name": "Verano",
+      "url": "https://open.spotify.com/track/5IyUuRDWle7XfwOTd4WBM6"
     },
     {
       "album": {

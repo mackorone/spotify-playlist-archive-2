@@ -5,6 +5,24 @@
   "tracks": [
     {
       "album": {
+        "name": "2.01 am",
+        "url": "https://open.spotify.com/album/1d6K1N0nVSSdd76V9gQxbU"
+      },
+      "artists": [
+        {
+          "name": "rain on 95",
+          "url": "https://open.spotify.com/artist/62EMoi3nEzgdJ5Bd5LdN8S"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122857,
+      "name": "2.01 am",
+      "url": "https://open.spotify.com/track/5rJCbuiYIaorDiKAKCgSay"
+    },
+    {
+      "album": {
         "name": "A Summer Night",
         "url": "https://open.spotify.com/album/7pUWlnWSXZf48crVXCc8xp"
       },
@@ -658,7 +676,7 @@
       ],
       "date_added": "2025-05-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 172500,
       "name": "Drifteria",
       "url": "https://open.spotify.com/track/6F6KurVkboRJYQ1OjmEPzk"
@@ -950,7 +968,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 176000,
       "name": "Forest Mist",
       "url": "https://open.spotify.com/track/1WR99pSP2PMOOENLWs7dk2"
@@ -1098,6 +1116,28 @@
       "duration_ms": 117196,
       "name": "grateful to be alive",
       "url": "https://open.spotify.com/track/7AMsR31TDolio2hsV6LfK5"
+    },
+    {
+      "album": {
+        "name": "gray north / silent night",
+        "url": "https://open.spotify.com/album/2Ho9ZG67bisLYIFb26ZT6M"
+      },
+      "artists": [
+        {
+          "name": "Eglerion",
+          "url": "https://open.spotify.com/artist/6obnTqlTyEDfgh9jDGMAxO"
+        },
+        {
+          "name": "The Goodnight Project",
+          "url": "https://open.spotify.com/artist/6H7lEc71KMSTsgjcERO0B9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138773,
+      "name": "gray north",
+      "url": "https://open.spotify.com/track/282obPkoMhYZ634hEmskNE"
     },
     {
       "album": {
@@ -2361,6 +2401,28 @@
     },
     {
       "album": {
+        "name": "slow burn",
+        "url": "https://open.spotify.com/album/0sMwnmY2EWB2V8ZrZxYzll"
+      },
+      "artists": [
+        {
+          "name": "running empty",
+          "url": "https://open.spotify.com/artist/7tQHzcaeYGTCy8T6qrnIa4"
+        },
+        {
+          "name": "Blu Velvet",
+          "url": "https://open.spotify.com/artist/4GhQUESEKnWAUS4d9pcSS8"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108178,
+      "name": "slow burn",
+      "url": "https://open.spotify.com/track/0bGAewlAZBRjtmqG44Km65"
+    },
+    {
+      "album": {
         "name": "slowly fading",
         "url": "https://open.spotify.com/album/4ijrMyrkvwIKAKAugnJwBj"
       },
@@ -2624,7 +2686,7 @@
       ],
       "date_added": "2026-08-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 138000,
       "name": "the winter we never had",
       "url": "https://open.spotify.com/track/4soYkR4euUKI3OIfSykei9"

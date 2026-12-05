@@ -4,7 +4,7 @@
 
 > Naye Indie gaano ka khazana, featuring Viepsa Arora, Keshav Tyohar, Kushal Choksi and other exciting artists.
 
-1,692 songs - 3 day 21 hr 19 min
+1,693 songs - 3 day 21 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -649,6 +649,7 @@
 | [Jaane Bhi Do Na \- City Sessions \- Side A](https://open.spotify.com/track/1KmgWSrEji4H7iR0uLJJ2K) | [Airport](https://open.spotify.com/artist/7yg81HsqsHmS23O8eoCkbA), [Arijit Datta](https://open.spotify.com/artist/2jTgcbhkElI05eLyI2AWgV), [Raghu Ram](https://open.spotify.com/artist/4b5xBk2NYeK5kGKJKGhnJj) | [City Sessions](https://open.spotify.com/album/2KyLU4s7vHWS55nVMKwuE9) | 5:12 | 2025-05-09 | 2025-06-14 |
 | [Jaane De](https://open.spotify.com/track/0QUo8XYVHtlRc2ampJMGFj) | [Neyhal](https://open.spotify.com/artist/58nYUsnl5ST7wD1VY49b31), [Bongoland](https://open.spotify.com/artist/55OsvMBIhcIvhk2WFUiQgZ), [Samad Khan](https://open.spotify.com/artist/1eRjjSUHqx9F7yJQeahZOW) | [Jaane De](https://open.spotify.com/album/4dXTmZORktHeXw7V3euM1e) | 3:17 | 2026-04-03 | 2026-06-20 |
 | [Jaane De](https://open.spotify.com/track/38Va89wuubFfoAiD241gt8) | [Raghav Kaushik](https://open.spotify.com/artist/2NSBUoP14iO3vxm14Slc5H) | [Jaane De](https://open.spotify.com/album/4BpXFS85OoEfYOMMFRyJ1b) | 4:10 | 2024-06-21 | 2024-08-03 |
+| [Jaane De](https://open.spotify.com/track/2ni3PfgXjCtmBsZpYavMdn) | [Sabar](https://open.spotify.com/artist/32SYu3il2aqKjNyIN195lw), [Azadd](https://open.spotify.com/artist/03iLvvBbav8KGD0s6j8bPA), [THOUGHT](https://open.spotify.com/artist/5GZklBtmZD8WZsLGVbHQqC) | [Jaane De](https://open.spotify.com/album/63glWXnpIfzBSj6xHmeLR3) | 4:12 | 2026-12-04 |  |
 | [Jaane De](https://open.spotify.com/track/435ZpMDOMhgTovMiG7HW0y) | [Samahita Narang](https://open.spotify.com/artist/4EBQpbs8lhMmXp1ZLNAQl4), [Susmit Sen](https://open.spotify.com/artist/58LkfM2jJseHdp9Iz5hWxx) | [Jaane De](https://open.spotify.com/album/4wSMbb9803Lo5jNuhUjG9p) | 4:00 | 2024-05-31 | 2024-07-06 |
 | [Jaane Do](https://open.spotify.com/track/2HiXOHE3bXvon1olnpqiAz) | [Fiddlecraft](https://open.spotify.com/artist/0xhbB0DrR0MnaU1ynq4itU) | [Jaane Do](https://open.spotify.com/album/4z7AxUbqrElx1HsVTFGm6z) | 4:49 | 2026-11-27 |  |
 | [Jaane Do Mujhe](https://open.spotify.com/track/5ObqmgGmM3qcLr2Ke5FtT4) | [Ashu Shukla](https://open.spotify.com/artist/15iD55LPew2DyTQDqoV0F1) | [Jaane Do Mujhe](https://open.spotify.com/album/5hKv5HdcDLIvWnrAzLVelE) | 3:45 | 2025-07-18 | 2025-11-04 |
@@ -724,7 +725,7 @@
 | [Kab Aur Kaise](https://open.spotify.com/track/1deiRYIJxWtk7DMDNjjgJO) | [Bombay the Artist](https://open.spotify.com/artist/2Qa5HYyDrPrArARMDJfDbJ) | [Kab Aur Kaise](https://open.spotify.com/album/0J3FZsjW6sQh4URtfzaYYU) | 2:34 | 2025-03-14 | 2025-06-28 |
 | [Kab Se Baithe](https://open.spotify.com/track/3Sz8CDyUEvRMHxie8BAtwH) | [Dream Note](https://open.spotify.com/artist/4o0mCeiUIVdknPUMhpO0bd) | [Kab Se Baithe](https://open.spotify.com/album/2VxDG6ZXzlR34nxaF4oQUf) | 2:49 | 2026-10-02 |  |
 | [Kabhi Kabhi](https://open.spotify.com/track/3kAZuFJanuYz4qiNhR9BA9) | [THE 9TEEN](https://open.spotify.com/artist/4vLv0CXSxGB1PJijrfokwB) | [Kabhi Kabhi](https://open.spotify.com/album/00WKhN1cptNUJOwlig6k1A) | 2:35 | 2025-08-08 | 2025-10-21 |
-| [Kadam Kadam Pe](https://open.spotify.com/track/39fLfqyYugBMNblFCGV22M) | [Karneast](https://open.spotify.com/artist/12W8Yfi0XLf3MDTOqBCvK9) | [Kadam Kadam Pe](https://open.spotify.com/album/5Xy2B8aqNxUPx77pv0OYF0) | 3:50 | 2026-12-04 |  |
+| [Kadam Kadam Pe](https://open.spotify.com/track/39fLfqyYugBMNblFCGV22M) | [Karneast](https://open.spotify.com/artist/12W8Yfi0XLf3MDTOqBCvK9) | [Kadam Kadam Pe](https://open.spotify.com/album/5Xy2B8aqNxUPx77pv0OYF0) | 3:50 | 2026-12-04 | 2026-12-05 |
 | [Kagaz](https://open.spotify.com/track/7kF41c0FB7LJMs6ilrWqt2) | [Garvit \- Priyansh](https://open.spotify.com/artist/6pYc4P7IWYwWttTPzYkDV4), [Priyansh Srivastava](https://open.spotify.com/artist/1mmWHJzVXCNSQBlbeAMKFU), [Garvit Soni](https://open.spotify.com/artist/4MCoxHC5rvQP0I7o63RXSH) | [Kagaz](https://open.spotify.com/album/1kfXcMO0yTbkpHx8XO6VZZ) | 3:33 | 2024-02-09 | 2024-03-23 |
 | [Kaha Kuch](https://open.spotify.com/track/1C1HDkMpnIOPlPluHgWqPd) | [Himanshu Pareek](https://open.spotify.com/artist/0J6jTSteCba4UiHRRSqPC2), [Sid Paul](https://open.spotify.com/artist/0hA5srbpLWMvzdVbz4APZF), [Pratap Singh](https://open.spotify.com/artist/3UMGMuWd3GeqKxffCljs5c) | [Kaha Kuch](https://open.spotify.com/album/3r186Hdu1gvAWzp2DIsspx) | 2:51 | 2026-05-15 | 2026-08-01 |
 | [Kaha Mera](https://open.spotify.com/track/5Gaem0vsKpfOGKSr6ytTTC) | [Rajan Batra](https://open.spotify.com/artist/5rNkckFmIKVHEdke5cNx5c), [The Dirty\-Jays](https://open.spotify.com/artist/4Qi9tHCWxGHILQ7pgifMft) | [Kaha Mera](https://open.spotify.com/album/2Ypsn4ZvmcydxfWLMfR4sI) | 2:45 | 2024-09-20 | 2024-11-09 |

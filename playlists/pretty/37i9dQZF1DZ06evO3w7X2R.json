@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 380,
+  "num_followers": 381,
   "original_name": "This Is rjtheweirdo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAAAcarUq78vRwrvyIM71hhDB",
+  "snapshot_id": "axCxAAAAAAAHZo7nXF91mVSuFV6AoWQC",
   "tracks": [
     {
       "added_at": null,
@@ -151,22 +151,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Tricks Are For Kids - R&B ONLY SESSIONS",
-        "url": "https://open.spotify.com/album/4ZhCMvtcCk18y1BJHtM1kS"
+        "name": "ketchup",
+        "url": "https://open.spotify.com/album/2sMPQOC4wpJ27WTdh1hcDG"
       },
       "artists": [
-        {
-          "name": "R&B ONLY",
-          "url": "https://open.spotify.com/artist/48zrLqRRtFQ7jAeWNs1j7F"
-        },
         {
           "name": "rjtheweirdo",
           "url": "https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW"
         }
       ],
-      "duration_ms": 128866,
-      "name": "Tricks Are For Kids - R&B ONLY SESSIONS",
-      "url": "https://open.spotify.com/track/4qoevvvgdBvLY7BnK8BHqX"
+      "duration_ms": 208750,
+      "name": "ketchup",
+      "url": "https://open.spotify.com/track/5CClLYNxzroYGFERtiqPPX"
     },
     {
       "added_at": null,
@@ -187,18 +183,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "ketchup",
-        "url": "https://open.spotify.com/album/2sMPQOC4wpJ27WTdh1hcDG"
+        "name": "Tricks Are For Kids - R&B ONLY SESSIONS",
+        "url": "https://open.spotify.com/album/4ZhCMvtcCk18y1BJHtM1kS"
       },
       "artists": [
+        {
+          "name": "R&B ONLY",
+          "url": "https://open.spotify.com/artist/48zrLqRRtFQ7jAeWNs1j7F"
+        },
         {
           "name": "rjtheweirdo",
           "url": "https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW"
         }
       ],
-      "duration_ms": 208750,
-      "name": "ketchup",
-      "url": "https://open.spotify.com/track/5CClLYNxzroYGFERtiqPPX"
+      "duration_ms": 128866,
+      "name": "Tricks Are For Kids - R&B ONLY SESSIONS",
+      "url": "https://open.spotify.com/track/4qoevvvgdBvLY7BnK8BHqX"
     },
     {
       "added_at": null,

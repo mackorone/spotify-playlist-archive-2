@@ -1,12 +1,12 @@
 {
   "description": "Slayyyter is THE main pop girl emergency\u2728",
-  "num_followers": 247477,
+  "num_followers": 247565,
   "original_name": "OBSESSED",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADuEbIYHbed0Cp6GRPh2rMLvGJAh",
+  "snapshot_id": "AAAAAOtxSZuApfhKseWys1Nl3UXTxX1b",
   "tracks": [
     {
       "added_at": "2026-11-06 05:04:05",
@@ -25,20 +25,60 @@
       "url": "https://open.spotify.com/track/02q72hZq4Ds2pWiBrK8HZo"
     },
     {
-      "added_at": "2026-11-26 03:02:22",
+      "added_at": "2026-11-13 05:07:39",
       "album": {
-        "name": "Fever",
-        "url": "https://open.spotify.com/album/4WzTXHp8bVKkKNu3UQ2Fqu"
+        "name": "Blood In Your Eyes (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/2J5ttiLhgBPxcLyHlhQVKO"
       },
       "artists": [
         {
-          "name": "Kylie Minogue",
-          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+          "name": "Tove Lo",
+          "url": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
         }
       ],
-      "duration_ms": 258346,
-      "name": "Come into My World - Fischerspooner Mix",
-      "url": "https://open.spotify.com/track/2LwBlNmiiphrspoFoIZT0T"
+      "duration_ms": 161219,
+      "name": "Blood In Your Eyes (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj"
+    },
+    {
+      "added_at": "2026-12-04 21:56:20",
+      "album": {
+        "name": "Hurt Me One Time",
+        "url": "https://open.spotify.com/album/4YXfkqwaKcfXNzHU0nZw53"
+      },
+      "artists": [
+        {
+          "name": "Love Harder",
+          "url": "https://open.spotify.com/artist/09JJrjk6Mr5ZYwk1mk7aEb"
+        }
+      ],
+      "duration_ms": 101015,
+      "name": "Hurt Me One Time",
+      "url": "https://open.spotify.com/track/5Gd1OmXz4ec2VbtfydluvG"
+    },
+    {
+      "added_at": "2026-12-04 21:56:20",
+      "album": {
+        "name": "Anticipating (Remixes)",
+        "url": "https://open.spotify.com/album/2k2HsNkzgIelGlX2rO8b7j"
+      },
+      "artists": [
+        {
+          "name": "Britney Spears",
+          "url": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
+        },
+        {
+          "name": "Alan Braxe",
+          "url": "https://open.spotify.com/artist/24JRvbKfTcF2x7c2kCCJrW"
+        }
+      ],
+      "duration_ms": 233344,
+      "name": "Anticipating - Alan Braxe Remix #3",
+      "url": "https://open.spotify.com/track/6PQ5wbXVHk2zh1ACQNlEnW"
     },
     {
       "added_at": "2026-11-20 05:31:59",
@@ -55,6 +95,158 @@
       "duration_ms": 191500,
       "name": "Go Easy",
       "url": "https://open.spotify.com/track/3SLoSFMLOb9jcMsdgyQnOJ"
+    },
+    {
+      "added_at": "2026-12-04 21:56:20",
+      "album": {
+        "name": "Deceptacon",
+        "url": "https://open.spotify.com/album/4dWo5Gd3WQxp0UaBSEOOUu"
+      },
+      "artists": [
+        {
+          "name": "Girl Group",
+          "url": "https://open.spotify.com/artist/4v9htNDv5ZTWn8JiMZx7S4"
+        }
+      ],
+      "duration_ms": 185289,
+      "name": "Deceptacon",
+      "url": "https://open.spotify.com/track/6xB8EagkK3LUFe9w18xb80"
+    },
+    {
+      "added_at": "2026-12-04 21:56:20",
+      "album": {
+        "name": "Catch Me If You Can",
+        "url": "https://open.spotify.com/album/3XBvW5HZ2Oo3mhqO93mTnx"
+      },
+      "artists": [
+        {
+          "name": "Ma\u00efcee",
+          "url": "https://open.spotify.com/artist/7pyfZGDbwdsRidi4yjomoA"
+        }
+      ],
+      "duration_ms": 186591,
+      "name": "Catch Me If You Can",
+      "url": "https://open.spotify.com/track/14vodShPNmqfbp0xadRrLU"
+    },
+    {
+      "added_at": "2026-11-29 05:20:07",
+      "album": {
+        "name": "C'est comme \u00e7a la vie",
+        "url": "https://open.spotify.com/album/3SIVDlcLMZezfeODTj8tBO"
+      },
+      "artists": [
+        {
+          "name": "Jain",
+          "url": "https://open.spotify.com/artist/2HHmvvSQ44ePDH7IKVzgK0"
+        }
+      ],
+      "duration_ms": 176128,
+      "name": "C'est comme \u00e7a la vie",
+      "url": "https://open.spotify.com/track/10CfSvulac6UIrewTUlW0Y"
+    },
+    {
+      "added_at": "2026-12-04 21:56:20",
+      "album": {
+        "name": "Hello",
+        "url": "https://open.spotify.com/album/0NREbFYv17xHrGxXJK9LVU"
+      },
+      "artists": [
+        {
+          "name": "Brooke Candy",
+          "url": "https://open.spotify.com/artist/3amwMyDd1uxTBoUZlazZ9m"
+        }
+      ],
+      "duration_ms": 180869,
+      "name": "Hello",
+      "url": "https://open.spotify.com/track/04DyFN2gbrvZv9LY78X9sN"
+    },
+    {
+      "added_at": "2026-12-04 21:56:20",
+      "album": {
+        "name": "Echoes",
+        "url": "https://open.spotify.com/album/5hCk7mV2b69885zsa3emGz"
+      },
+      "artists": [
+        {
+          "name": "Lenii",
+          "url": "https://open.spotify.com/artist/63X5yxHWDkAl13ZIOWHV94"
+        }
+      ],
+      "duration_ms": 219555,
+      "name": "Changing Times",
+      "url": "https://open.spotify.com/track/1t6HA8OJwXQ4sKNflt6d0Z"
+    },
+    {
+      "added_at": "2026-11-26 03:02:22",
+      "album": {
+        "name": "Fever",
+        "url": "https://open.spotify.com/album/4WzTXHp8bVKkKNu3UQ2Fqu"
+      },
+      "artists": [
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "duration_ms": 258346,
+      "name": "Come into My World - Fischerspooner Mix",
+      "url": "https://open.spotify.com/track/2LwBlNmiiphrspoFoIZT0T"
+    },
+    {
+      "added_at": "2026-11-20 05:02:22",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Camila Cabello",
+          "url": "https://open.spotify.com/artist/4nDoRrQiYLoBzwC5BhVJzF"
+        }
+      ],
+      "duration_ms": 184875,
+      "name": "Sweet Like Candy",
+      "url": "https://open.spotify.com/track/1QusS0DZ2KK8ukxsAoFZPK"
+    },
+    {
+      "added_at": "2026-12-04 21:59:47",
+      "album": {
+        "name": "lucky2",
+        "url": "https://open.spotify.com/album/4TRz8ccRvu3wXia4wwgDUX"
+      },
+      "artists": [
+        {
+          "name": "Fcukers",
+          "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO"
+        },
+        {
+          "name": "Cassius",
+          "url": "https://open.spotify.com/artist/4sf3QZW8a3xZ14IGsOAzoy"
+        },
+        {
+          "name": "Uffie",
+          "url": "https://open.spotify.com/artist/2s6lxOYvvCvzpHtd3VyuMj"
+        }
+      ],
+      "duration_ms": 185586,
+      "name": "lucky2",
+      "url": "https://open.spotify.com/track/2zljh354j3qDj79AUyLa1t"
+    },
+    {
+      "added_at": "2026-12-04 21:56:20",
+      "album": {
+        "name": "Acid Rain",
+        "url": "https://open.spotify.com/album/26Jm1XsK4th0N7LYdOVHwu"
+      },
+      "artists": [
+        {
+          "name": "Ladyhawke",
+          "url": "https://open.spotify.com/artist/5TfnQ0Ai1cEbKY5katFK14"
+        }
+      ],
+      "duration_ms": 157615,
+      "name": "Acid Rain",
+      "url": "https://open.spotify.com/track/4qo1yxGDudDBrECVhBtXOs"
     },
     {
       "added_at": "2026-11-27 05:01:13",
@@ -121,26 +313,6 @@
       "url": "https://open.spotify.com/track/4BuyW9oEVj7oliRL4P2kcs"
     },
     {
-      "added_at": "2026-11-13 05:07:39",
-      "album": {
-        "name": "Blood In Your Eyes (from GTAVI: The Album)",
-        "url": "https://open.spotify.com/album/2J5ttiLhgBPxcLyHlhQVKO"
-      },
-      "artists": [
-        {
-          "name": "Tove Lo",
-          "url": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        }
-      ],
-      "duration_ms": 161219,
-      "name": "Blood In Your Eyes (from GTAVI: The Album)",
-      "url": "https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj"
-    },
-    {
       "added_at": "2026-11-27 05:01:13",
       "album": {
         "name": "Proof of Love",
@@ -155,22 +327,6 @@
       "duration_ms": 223541,
       "name": "Proof of Love",
       "url": "https://open.spotify.com/track/4reTscO3zE2lAu4HuirHlG"
-    },
-    {
-      "added_at": "2026-11-29 05:20:07",
-      "album": {
-        "name": "C'est comme \u00e7a la vie",
-        "url": "https://open.spotify.com/album/3SIVDlcLMZezfeODTj8tBO"
-      },
-      "artists": [
-        {
-          "name": "Jain",
-          "url": "https://open.spotify.com/artist/2HHmvvSQ44ePDH7IKVzgK0"
-        }
-      ],
-      "duration_ms": 176128,
-      "name": "C'est comme \u00e7a la vie",
-      "url": "https://open.spotify.com/track/10CfSvulac6UIrewTUlW0Y"
     },
     {
       "added_at": "2026-11-21 17:26:06",
@@ -237,22 +393,6 @@
       "url": "https://open.spotify.com/track/56Q8ZGzpFWjoO0XMSPxfe9"
     },
     {
-      "added_at": "2026-11-20 05:02:22",
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Camila Cabello",
-          "url": "https://open.spotify.com/artist/4nDoRrQiYLoBzwC5BhVJzF"
-        }
-      ],
-      "duration_ms": 184875,
-      "name": "Sweet Like Candy",
-      "url": "https://open.spotify.com/track/1QusS0DZ2KK8ukxsAoFZPK"
-    },
-    {
       "added_at": "2026-11-20 05:54:29",
       "album": {
         "name": "iD",
@@ -287,22 +427,6 @@
       "duration_ms": 169775,
       "name": "mrs brightside",
       "url": "https://open.spotify.com/track/0AkoqnejiMuGx0MzNNq53B"
-    },
-    {
-      "added_at": "2026-11-13 05:54:53",
-      "album": {
-        "name": "Lovepill",
-        "url": "https://open.spotify.com/album/1B0Zmve2Tbg6fJEcr6TtSy"
-      },
-      "artists": [
-        {
-          "name": "yeule",
-          "url": "https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X"
-        }
-      ],
-      "duration_ms": 190662,
-      "name": "Lovepill",
-      "url": "https://open.spotify.com/track/3g7vij2FqegH0CE1PAJvfo"
     },
     {
       "added_at": "2026-11-20 05:02:22",
@@ -647,22 +771,6 @@
     {
       "added_at": "2026-11-06 05:04:05",
       "album": {
-        "name": "Waiting for love",
-        "url": "https://open.spotify.com/album/5uXan79uluUOJ3PmTfnuqr"
-      },
-      "artists": [
-        {
-          "name": "My Marianne",
-          "url": "https://open.spotify.com/artist/26a4tbq9f4QZCHArsoQkWn"
-        }
-      ],
-      "duration_ms": 138000,
-      "name": "Waiting for love",
-      "url": "https://open.spotify.com/track/7Bd9L0NkPH6nJwhnNvq07X"
-    },
-    {
-      "added_at": "2026-11-06 05:04:05",
-      "album": {
         "name": "Hot & talking",
         "url": "https://open.spotify.com/album/20Y6q5ZPTUhiF4h3FogpbW"
       },
@@ -887,22 +995,6 @@
       "duration_ms": 165339,
       "name": "Met my match",
       "url": "https://open.spotify.com/track/6DgMjSTiKodctEfV68Azlf"
-    },
-    {
-      "added_at": "2026-11-06 05:04:05",
-      "album": {
-        "name": "Spell On The Night",
-        "url": "https://open.spotify.com/album/2NbK34uTlMkXlNaS8O513h"
-      },
-      "artists": [
-        {
-          "name": "Chloe Jane",
-          "url": "https://open.spotify.com/artist/37YnbbW3oQAg9L3qYho0rv"
-        }
-      ],
-      "duration_ms": 161213,
-      "name": "Spell On The Night",
-      "url": "https://open.spotify.com/track/6ABdCC2ENEXhTyBTZ3AIVY"
     },
     {
       "added_at": "2026-11-06 05:04:05",
@@ -1531,62 +1623,6 @@
     {
       "added_at": "2026-11-06 05:04:05",
       "album": {
-        "name": "HOW TO BE A LOVER",
-        "url": "https://open.spotify.com/album/0apMpMpEBEqdZj2X51ay62"
-      },
-      "artists": [
-        {
-          "name": "Goldie Boutilier",
-          "url": "https://open.spotify.com/artist/392WuM1Yb4QRI0GG4epyn5"
-        }
-      ],
-      "duration_ms": 266103,
-      "name": "HOW TO BE A LOVER",
-      "url": "https://open.spotify.com/track/1xbP92TbLVfUlS2BtkTidi"
-    },
-    {
-      "added_at": "2026-11-06 05:04:05",
-      "album": {
-        "name": "Malibu (Falling Over The Edge) [St. Lucia Remix]",
-        "url": "https://open.spotify.com/album/38G8SmbNhqJVttXGs5ITzc"
-      },
-      "artists": [
-        {
-          "name": "Florrie",
-          "url": "https://open.spotify.com/artist/2fkmfYw1KeOiDLA6MHDwU8"
-        },
-        {
-          "name": "St. Lucia",
-          "url": "https://open.spotify.com/artist/5WId4o5jdGVhptNU0uqKxu"
-        }
-      ],
-      "duration_ms": 264920,
-      "name": "Malibu (Falling Over The Edge) - St. Lucia Remix",
-      "url": "https://open.spotify.com/track/2669cpeFFL2ui6iDHcs6dd"
-    },
-    {
-      "added_at": "2026-11-06 05:04:05",
-      "album": {
-        "name": "POP GIRLS CLUB",
-        "url": "https://open.spotify.com/album/3rrHA39a9wiiwedaML0jvO"
-      },
-      "artists": [
-        {
-          "name": "Lexie Liu",
-          "url": "https://open.spotify.com/artist/6fs2or0cKLEM2xohWq8SoX"
-        },
-        {
-          "name": "Yves",
-          "url": "https://open.spotify.com/artist/6AkddQqEu75QRbsCo12zce"
-        }
-      ],
-      "duration_ms": 147908,
-      "name": "POP GIRL (with Yves)",
-      "url": "https://open.spotify.com/track/03ttvvZTWJnuVNFxd8Faap"
-    },
-    {
-      "added_at": "2026-11-06 05:04:05",
-      "album": {
         "name": "CONFESSIONS II",
         "url": "https://open.spotify.com/album/1CWY6mfnuLlF4BKRLFcUDQ"
       },
@@ -1615,42 +1651,6 @@
       "duration_ms": 191596,
       "name": "Club To Your Arms",
       "url": "https://open.spotify.com/track/2LZx0kkWq9wnxpFYBzhaIZ"
-    },
-    {
-      "added_at": "2026-11-06 05:04:05",
-      "album": {
-        "name": "Wo, man (Edit)",
-        "url": "https://open.spotify.com/album/2QTswa6ASdPGZ6DXfQWrax"
-      },
-      "artists": [
-        {
-          "name": "Peggy Gou",
-          "url": "https://open.spotify.com/artist/2mLA48B366zkELXYx7hcDN"
-        },
-        {
-          "name": "Ayra Starr",
-          "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
-        }
-      ],
-      "duration_ms": 200500,
-      "name": "Wo, man - Edit",
-      "url": "https://open.spotify.com/track/1SF8DK4wmqKcxehSfheLPS"
-    },
-    {
-      "added_at": "2026-11-06 05:04:05",
-      "album": {
-        "name": "Saturday Night",
-        "url": "https://open.spotify.com/album/7LtJ3HtPW9fPLqd9nraw6J"
-      },
-      "artists": [
-        {
-          "name": "Ravyn Lenae",
-          "url": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
-        }
-      ],
-      "duration_ms": 217440,
-      "name": "Saturday Night",
-      "url": "https://open.spotify.com/track/5kaXbTDNmB14gIqDrI0sVX"
     },
     {
       "added_at": "2026-11-06 05:04:05",

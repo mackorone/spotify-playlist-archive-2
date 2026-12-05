@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,912 songs - 7 day 0 hr 39 min
+2,913 songs - 7 day 0 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -374,6 +374,7 @@
 | [Bye Bye](https://open.spotify.com/track/2c0Br2XmtrDwC8YvG3I7KL) | [Mikey Dub](https://open.spotify.com/artist/7rRgU2EvtyQkvbywoymLUD), [Clotilde](https://open.spotify.com/artist/1uIRR9HxLJZjvwRPTOnihu) | [Triumphant Riddim](https://open.spotify.com/album/2aSJwBDyD7s2dExpXvNL1h) | 4:34 | 2024-03-10 |  |
 | [Bye Bye \- Dub](https://open.spotify.com/track/0fCgxRvAMW8wJdOjH7xvJa) | [Mikey Dub](https://open.spotify.com/artist/7rRgU2EvtyQkvbywoymLUD), [Clotilde](https://open.spotify.com/artist/1uIRR9HxLJZjvwRPTOnihu) | [Triumphant Riddim](https://open.spotify.com/album/2aSJwBDyD7s2dExpXvNL1h) | 4:20 | 2024-05-04 |  |
 | [Bye Bye My Little Mouse](https://open.spotify.com/track/1PNXhu60t5rIe4o1VfStfz) | [Helbert Di Maggio](https://open.spotify.com/artist/13HjZCGshgZoL0GCcVjktL) | [Bye Bye My Little Mouse](https://open.spotify.com/album/3F7dBtjMwyYPWiQTA8Hf9e) | 3:10 | 2026-11-26 |  |
+| [C'è La Fortuna Fra Noi](https://open.spotify.com/track/3XPbXEeBxdzkVivjqkIlfU) | [Fabrizio Urbani](https://open.spotify.com/artist/2pQiqp2nTCDI4JnPgxGbIN) | [C'è La Fortuna Fra Noi](https://open.spotify.com/album/2U4w6kIFtEXOVk7CDZREML) | 4:15 | 2026-12-04 |  |
 | [California](https://open.spotify.com/track/09OFR9iPwfmurnjRF9fdoK) | [Yellstone](https://open.spotify.com/artist/0ZKMOq56KamtscCLIl8Lah) | [California](https://open.spotify.com/album/0DOx3oinReFPZfQOGuSZGD) | 3:01 | 2026-08-30 |  |
 | [Call Out](https://open.spotify.com/track/2uisqrwhBZtQfypMrkYbj1) | [DJ One Up](https://open.spotify.com/artist/71pWEgEV7a0aQHJJHmGHtJ) | [HAND TALK \#1](https://open.spotify.com/album/6c2g6FcKP8oDJs0DhTkMP0) | 4:10 | 2026-02-07 |  |
 | [Call U Back](https://open.spotify.com/track/47HdXfgydiy53cEiD6lhU5) | [TTSSFU](https://open.spotify.com/artist/4u0g598Mtg9ch4HgEP2DFG) | [Call U Back](https://open.spotify.com/album/3Pbiv3ZCM6WWehbB0nj2It) | 3:04 | 2025-09-21 |  |
@@ -2757,7 +2758,7 @@
 | [What's Mines is Yours](https://open.spotify.com/track/0aFv3K0FqSpNi3D4ZatouM) | [2wIIn Kingz](https://open.spotify.com/artist/5tLea1GcVfYLYs0Ek6gTQm), [DaveOsBeatz](https://open.spotify.com/artist/3uo58q7ISjU2TlleC3rNqW) | [What's Mines is Yours](https://open.spotify.com/album/1PEusWoInGoHlZqbooA2po) | 3:06 | 2025-10-07 |  |
 | [When I was young](https://open.spotify.com/track/35riJwN8NFwOjB8Uagy0mr) | [Alex Boot](https://open.spotify.com/artist/70vnFprt4or1lsUpy7I2AL) | [When I was young](https://open.spotify.com/album/5fYmjIJRbJLUNmwlOZZjev) | 3:40 | 2025-11-14 |  |
 | [When the Locks Break](https://open.spotify.com/track/3567fY934M6ccN3LEV2k7j) | [Freddie](https://open.spotify.com/artist/6UMGZLkggp85i0INaTzwvT) | [When the Locks Break](https://open.spotify.com/album/6JFZmJb1QZ23pMn437fFP9) | 3:54 | 2026-05-18 |  |
-| [When The Silence Breaks](https://open.spotify.com/track/6ye1n2cRLhITHu5oI49aon) | [Fra](https://open.spotify.com/artist/7bbemKBpCgvwVPn8dF4kct) | [When The Silence Breaks](https://open.spotify.com/album/7z8pnATQNsRzemYcrpoWbD) | 3:38 | 2025-06-21 |  |
+| [When The Silence Breaks](https://open.spotify.com/track/6ye1n2cRLhITHu5oI49aon) | [Fra](https://open.spotify.com/artist/7bbemKBpCgvwVPn8dF4kct) | [When The Silence Breaks](https://open.spotify.com/album/7z8pnATQNsRzemYcrpoWbD) | 3:38 | 2025-06-21 | 2026-12-05 |
 | [When The Tornado Comes](https://open.spotify.com/track/7394SpkcD7WUtx3OWis2YV) | [Adam Aronson](https://open.spotify.com/artist/5lrLb0jXN8RE9HMFLtnN9X) | [When The Tornado Comes](https://open.spotify.com/album/7ncobca1PIxSqABQGQEP4Z) | 3:10 | 2026-05-13 |  |
 | [When You Left the Room \- Extrait de l'album 2026 PASSING THROUGH THE LIGHT](https://open.spotify.com/track/5gd9yNnfYFZXRvBEkQDcgZ) | [RIAN L](https://open.spotify.com/artist/7zuENAgeXHuL6ybjeTSK3u) | [When You Left the Room](https://open.spotify.com/album/45NrpppgY1x8nlXnLdq1cw) | 3:30 | 2026-11-25 |  |
 | [WHEN YOU'RE WITH ME](https://open.spotify.com/track/0U4TXxTVQot0Sbl5jpfZpF) | [Lilly North](https://open.spotify.com/artist/337s3UorAP0JF6jmoaR1eI) | [MEMORIES](https://open.spotify.com/album/0Ds2lI1MLphRYZ1yYyaYtb) | 7:19 | 2026-09-14 |  |

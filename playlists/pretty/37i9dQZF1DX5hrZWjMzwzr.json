@@ -1,6 +1,6 @@
 {
   "description": "Nagrody rozdane! Pos\u0142uchaj zwyci\u0119zc\u00f3w i  nominowanych utwor\u00f3w w kategorii singiel roku. ",
-  "num_followers": 11570,
+  "num_followers": 11568,
   "original_name": "Popkillery 2026: Singiel Roku",
   "owner": {
     "name": "Spotify",
@@ -855,6 +855,26 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
+        "name": "KTO MA STYL",
+        "url": "https://open.spotify.com/album/3jCqpBKAq0S52X0O2Bd0I4"
+      },
+      "artists": [
+        {
+          "name": "MODELKI",
+          "url": "https://open.spotify.com/artist/3cBLJizprytrMpuFbnRnaE"
+        },
+        {
+          "name": "V\u0142odarski",
+          "url": "https://open.spotify.com/artist/75wMNgYkzacOI08FN7BaG0"
+        }
+      ],
+      "duration_ms": 136250,
+      "name": "KTO MA STYL",
+      "url": "https://open.spotify.com/track/4LeiikqM8SP6y943JAvrqy"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
         "name": "GROTESKA",
         "url": "https://open.spotify.com/album/6F7itXykUJKRptW4JovfLX"
       },
@@ -879,26 +899,6 @@
       "duration_ms": 142978,
       "name": "NIEBO",
       "url": "https://open.spotify.com/track/1jAwReLgaaNxczO49Utjnn"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
-        "name": "KTO MA STYL",
-        "url": "https://open.spotify.com/album/3jCqpBKAq0S52X0O2Bd0I4"
-      },
-      "artists": [
-        {
-          "name": "MODELKI",
-          "url": "https://open.spotify.com/artist/3cBLJizprytrMpuFbnRnaE"
-        },
-        {
-          "name": "V\u0142odarski",
-          "url": "https://open.spotify.com/artist/75wMNgYkzacOI08FN7BaG0"
-        }
-      ],
-      "duration_ms": 136250,
-      "name": "KTO MA STYL",
-      "url": "https://open.spotify.com/track/4LeiikqM8SP6y943JAvrqy"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -963,26 +963,6 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
-        "name": "SOCCER KICK",
-        "url": "https://open.spotify.com/album/2uT4wnK0mgsOd15OEPWR2s"
-      },
-      "artists": [
-        {
-          "name": "S\u0142o\u0144",
-          "url": "https://open.spotify.com/artist/0wm6v5GU6VbR1wtsm0YiTV"
-        },
-        {
-          "name": "The Returners",
-          "url": "https://open.spotify.com/artist/4zO6WqG8mu49ek0ZDIptTk"
-        }
-      ],
-      "duration_ms": 184186,
-      "name": "SOCCER KICK",
-      "url": "https://open.spotify.com/track/0BfkntpqRHxU3fyue9m3rG"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
         "name": "Wo\u0142anie",
         "url": "https://open.spotify.com/album/6lDX7gUBeS1hU6yKpSNBP5"
       },
@@ -1003,6 +983,26 @@
       "duration_ms": 192814,
       "name": "Wo\u0142anie",
       "url": "https://open.spotify.com/track/2pYHClMIvzhDOyxGiON4q6"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
+        "name": "SOCCER KICK",
+        "url": "https://open.spotify.com/album/2uT4wnK0mgsOd15OEPWR2s"
+      },
+      "artists": [
+        {
+          "name": "S\u0142o\u0144",
+          "url": "https://open.spotify.com/artist/0wm6v5GU6VbR1wtsm0YiTV"
+        },
+        {
+          "name": "The Returners",
+          "url": "https://open.spotify.com/artist/4zO6WqG8mu49ek0ZDIptTk"
+        }
+      ],
+      "duration_ms": 184186,
+      "name": "SOCCER KICK",
+      "url": "https://open.spotify.com/track/0BfkntpqRHxU3fyue9m3rG"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -1575,26 +1575,6 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
-        "name": "Ca\u0142y Blok",
-        "url": "https://open.spotify.com/album/70ZjNOhf40mWJZiODibJBe"
-      },
-      "artists": [
-        {
-          "name": "Sitek",
-          "url": "https://open.spotify.com/artist/5F4kzxLTvnEhhxRhvUHW6o"
-        },
-        {
-          "name": "Sir Mich",
-          "url": "https://open.spotify.com/artist/77QIEno3j2L5WkrHkh2OnP"
-        }
-      ],
-      "duration_ms": 170685,
-      "name": "Ca\u0142y Blok",
-      "url": "https://open.spotify.com/track/5IZA5pBAArGLdlKw9Ary8X"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
         "name": "PATOPARTY",
         "url": "https://open.spotify.com/album/1KWozUxqSFnTwUPAa8lzqA"
       },
@@ -1631,6 +1611,26 @@
       "duration_ms": 285714,
       "name": "PATOPARTY",
       "url": "https://open.spotify.com/track/702Qa7dwKfXvIOGremdjSc"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
+        "name": "Ca\u0142y Blok",
+        "url": "https://open.spotify.com/album/70ZjNOhf40mWJZiODibJBe"
+      },
+      "artists": [
+        {
+          "name": "Sitek",
+          "url": "https://open.spotify.com/artist/5F4kzxLTvnEhhxRhvUHW6o"
+        },
+        {
+          "name": "Sir Mich",
+          "url": "https://open.spotify.com/artist/77QIEno3j2L5WkrHkh2OnP"
+        }
+      ],
+      "duration_ms": 170685,
+      "name": "Ca\u0142y Blok",
+      "url": "https://open.spotify.com/track/5IZA5pBAArGLdlKw9Ary8X"
     },
     {
       "added_at": "2026-04-09 22:12:46",

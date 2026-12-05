@@ -2151,6 +2151,24 @@
     },
     {
       "album": {
+        "name": "brother",
+        "url": "https://open.spotify.com/album/4ukWYnvDTep8myaZ1fO09a"
+      },
+      "artists": [
+        {
+          "name": "dempsey hope",
+          "url": "https://open.spotify.com/artist/6ZzYOQMKYTj2lJeAitjSl7"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125070,
+      "name": "brother",
+      "url": "https://open.spotify.com/track/2wpvRL91B0ieEBO9h2lzsO"
+    },
+    {
+      "album": {
         "name": "BUCKLE UP",
         "url": "https://open.spotify.com/album/38xoZjwstC5LlgHLTpoBQN"
       },
@@ -2886,7 +2904,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 174733,
       "name": "Close Wasn't Close Enough",
       "url": "https://open.spotify.com/track/44es9ZVFGCVUdso6r89sWx"
@@ -3356,6 +3374,24 @@
       "duration_ms": 157331,
       "name": "crazy",
       "url": "https://open.spotify.com/track/7eapS72LGn58Bx6cQaj0h4"
+    },
+    {
+      "album": {
+        "name": "Sulfur Surfer 3Dlux",
+        "url": "https://open.spotify.com/album/28HtcpuYr9fScRrchuy6tO"
+      },
+      "artists": [
+        {
+          "name": "Bladee",
+          "url": "https://open.spotify.com/artist/2xvtxDNInKDV4AvGmjw6d1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171531,
+      "name": "Crestfallen",
+      "url": "https://open.spotify.com/track/3vMcTuNoWErMAaigXL5S1j"
     },
     {
       "album": {
@@ -9314,6 +9350,24 @@
       "duration_ms": 186815,
       "name": "Manners",
       "url": "https://open.spotify.com/track/4YnKb0qfI6j56S0UiaewIC"
+    },
+    {
+      "album": {
+        "name": "mariposa",
+        "url": "https://open.spotify.com/album/1N5hizhLOPXCyE8wedqAEL"
+      },
+      "artists": [
+        {
+          "name": "juno",
+          "url": "https://open.spotify.com/artist/5YfZjShz51htJsfQP0YceU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131467,
+      "name": "mariposa",
+      "url": "https://open.spotify.com/track/2fiYdcFEejUEyMowo3RBxs"
     },
     {
       "album": {

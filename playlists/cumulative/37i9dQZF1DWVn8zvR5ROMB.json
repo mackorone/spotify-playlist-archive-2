@@ -80077,6 +80077,24 @@
     },
     {
       "album": {
+        "name": "Get It Over With",
+        "url": "https://open.spotify.com/album/2M5466ILlU1nMf7gRp7hOk"
+      },
+      "artists": [
+        {
+          "name": "Presley Barker",
+          "url": "https://open.spotify.com/artist/4lRmDdzpJFR7owIlJIKFXi"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182468,
+      "name": "Get It Over With",
+      "url": "https://open.spotify.com/track/3QW8RIikPsBNLxQM6Ju3ta"
+    },
+    {
+      "album": {
         "name": "Get It Right",
         "url": "https://open.spotify.com/album/7H91zvlpM5H9NekLnptwaa"
       },

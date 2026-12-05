@@ -4,7 +4,7 @@
 
 > 50% techno, 50% house 💃🏽 Tech house operators, featuring Joseph Capriati + Max Styler
 
-3,124 songs - 7 day 2 hr 25 min
+3,125 songs - 7 day 2 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2366,6 +2366,7 @@
 | [Se Va](https://open.spotify.com/track/6KSrK117BG0DfCdnKAnf1l) | [Tom & Collins](https://open.spotify.com/artist/1XU5MjR4kex9BGyY4UMtta), [Cumbiafrica](https://open.spotify.com/artist/72zmP13MQQhZHt4Kl0FOTs) | [Se Va](https://open.spotify.com/album/5KlTXz9q18qHaH9uOEIO6S) | 3:16 | 2022-10-14 | 2023-02-04 |
 | [Searching](https://open.spotify.com/track/5NWRdre3LrjUqu219gGspZ) | [Kelland](https://open.spotify.com/artist/7nZJ6x2Wj2suztg4H53GSf), [Sam Silver](https://open.spotify.com/artist/1hhCo32XBkw8H0iqTSnkx0) | [Searching](https://open.spotify.com/album/1oE0OceAJ497lJgVI6xsje) | 2:32 | 2025-10-10 | 2025-11-29 |
 | [Searching](https://open.spotify.com/track/1yLFszi3D4sq3ECcDxxPM6) | [Will Clarke](https://open.spotify.com/artist/1OmOdgwIzub8DYPxQYbbbi), [Shermanology](https://open.spotify.com/artist/4Siyzg8kWayQfPQsPSl6JI) | [Searching](https://open.spotify.com/album/1WN5g5MtXHMiyUdUcclJ2l) | 3:30 | 2021-12-03 | 2022-04-23 |
+| [Secret](https://open.spotify.com/track/1IZPswMuyYP3DXLhYLCP99) | [RAYZIR](https://open.spotify.com/artist/0SyO8xciHr7YgddHXRVJLQ) | [Secret EP](https://open.spotify.com/album/6JKGGRkWNv73xFolRpOQwj) | 3:11 | 2026-12-04 |  |
 | [Secrets](https://open.spotify.com/track/2nIuBwXvqTxdwM06jsNPYz) | [M\-High](https://open.spotify.com/artist/5lNjdR9GxHHF3twNE6ayJW) | [Secrets](https://open.spotify.com/album/3TIqSCsEqnxB617neMAEv8) | 3:51 | 2025-10-03 | 2025-11-01 |
 | [Seduction](https://open.spotify.com/track/7qmByNtmXOOSSCUTdUiVex) | [Paskman](https://open.spotify.com/artist/70s7RdFqr3UEBlooMGUQdO) | [Seduction](https://open.spotify.com/album/2Cwn5SU8ubw1CV9DSeGFrm) | 3:31 | 2025-02-21 | 2025-04-12 |
 | [SEE ME GIVE IT](https://open.spotify.com/track/69IORvhAh5xA3P2o9iI2NW) | [MISS DRE](https://open.spotify.com/artist/4EFAuQI8Ou0bmpf5Vh1P5P) | [SEE ME GIVE IT](https://open.spotify.com/album/61BmA7b5VBmT0CuEViZLrC) | 3:20 | 2023-02-10 | 2023-04-03 |
@@ -2489,7 +2490,7 @@
 | [Slide](https://open.spotify.com/track/1bfYuDstqfvDy0dN0Hbm8V) | [Jake Bleu](https://open.spotify.com/artist/46yegH77IvTiL6hRD3TOEN) | [Slide](https://open.spotify.com/album/7ujLAdE3iZJDVf5tZlpZ3c) | 3:42 | 2026-10-30 |  |
 | [Slim Shady](https://open.spotify.com/track/2ESfTwWgohnkLK1qdWcwrJ) | [Reblok](https://open.spotify.com/artist/42MgQRvz2CdYiI9u46YJNn) | [Slim Shady](https://open.spotify.com/album/4CveQO6BuqOXbUKJboDHaN) | 2:56 | 2023-03-17 | 2023-08-11 |
 | [Slimed In](https://open.spotify.com/track/0dhnviNDqGcXwAjrGoNSbS) | [Void](https://open.spotify.com/artist/3giDsMv0eBesae30PimJpx) | [Slimed In](https://open.spotify.com/album/0qsyAuCxNR0oH0j0kn5oI1) | 3:00 | 2024-07-05 | 2024-08-31 |
-| [Slinging Dope](https://open.spotify.com/track/05AjPD1RN8llBnQCEOlD92) | [AFTER MIDNIGHT](https://open.spotify.com/artist/3tRlAO3EJRthZAot4WbSe8), [Matroda](https://open.spotify.com/artist/45lcbTsX07JWzmTIjcdyBz), [San Pacho](https://open.spotify.com/artist/5jBerZvTAajwYvdxt3UhgU) | [AF:MN](https://open.spotify.com/album/5LhwJj7FxedylLoYocAoY9) | 3:09 | 2026-07-24 |  |
+| [Slinging Dope](https://open.spotify.com/track/05AjPD1RN8llBnQCEOlD92) | [AFTER MIDNIGHT](https://open.spotify.com/artist/3tRlAO3EJRthZAot4WbSe8), [Matroda](https://open.spotify.com/artist/45lcbTsX07JWzmTIjcdyBz), [San Pacho](https://open.spotify.com/artist/5jBerZvTAajwYvdxt3UhgU) | [AF:MN](https://open.spotify.com/album/5LhwJj7FxedylLoYocAoY9) | 3:09 | 2026-07-24 | 2026-12-05 |
 | [Slow Burn](https://open.spotify.com/track/6EW2uisjv6ch6rwaKnYqP5) | [Blank Sense](https://open.spotify.com/artist/1mNaFNd040ikmEIjqfuYpw) | [Slow Burn](https://open.spotify.com/album/0bgg6mmaIykD06hsnkOol4) | 2:47 | 2025-09-05 | 2025-10-11 |
 | [Slow Down](https://open.spotify.com/track/3GCMDBgYkmdNJvIWmyiFeg) | [Solardo](https://open.spotify.com/artist/0oO1IaDOBSeI96HbnCa5pZ), [Joshwa](https://open.spotify.com/artist/1PzAgFVk9v8cxn9flrqrv5) | [Slow Down / Pink Dave](https://open.spotify.com/album/7EFeoVZvu9en0AANT1PmER) | 2:58 | 2024-11-22 | 2025-02-08 |
 | [Slow Motion](https://open.spotify.com/track/6ZyMKpaBRpFVeAhmWy5Us9) | [KASIA](https://open.spotify.com/artist/7eHoBIirKPLD1FtgLZnjFV) | [Slow Motion](https://open.spotify.com/album/1TwJedA8OFeWDQhp6nV0xQ) | 2:58 | 2026-05-08 | 2026-08-08 |

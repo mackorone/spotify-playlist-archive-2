@@ -1,6 +1,6 @@
 {
   "description": "Hits e novidades do pop experimental no mesmo palco! Foto: Maya",
-  "num_followers": 352897,
+  "num_followers": 352854,
   "original_name": "Palco POP",
   "owner": {
     "name": "Spotify",
@@ -151,22 +151,6 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
-        "name": "Por Voc\u00ea - Spotify e J\u00e3o: Cada lembran\u00e7a nos trouxe at\u00e9 aqui (Ao Vivo)",
-        "url": "https://open.spotify.com/album/503Yuzx2P6ABKMhL6ZgFwa"
-      },
-      "artists": [
-        {
-          "name": "J\u00e3o",
-          "url": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
-        }
-      ],
-      "duration_ms": 216766,
-      "name": "Por Voc\u00ea - Spotify e J\u00e3o: Cada lembran\u00e7a nos trouxe at\u00e9 aqui - Ao Vivo",
-      "url": "https://open.spotify.com/track/2CDG739960vzk63xW376x2"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
         "name": "Ai, Que Ci\u00fame",
         "url": "https://open.spotify.com/album/6UMzCWpCuNe9vVJH48ZvG4"
       },
@@ -179,6 +163,22 @@
       "duration_ms": 160588,
       "name": "Ai, Que Ci\u00fame",
       "url": "https://open.spotify.com/track/715HUkc9npkx00kT8MsbCB"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
+        "name": "Por Voc\u00ea - Spotify e J\u00e3o: Cada lembran\u00e7a nos trouxe at\u00e9 aqui (Ao Vivo)",
+        "url": "https://open.spotify.com/album/503Yuzx2P6ABKMhL6ZgFwa"
+      },
+      "artists": [
+        {
+          "name": "J\u00e3o",
+          "url": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
+        }
+      ],
+      "duration_ms": 216766,
+      "name": "Por Voc\u00ea - Spotify e J\u00e3o: Cada lembran\u00e7a nos trouxe at\u00e9 aqui - Ao Vivo",
+      "url": "https://open.spotify.com/track/2CDG739960vzk63xW376x2"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -495,6 +495,22 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
+        "name": "Deixa Eu Te Amar",
+        "url": "https://open.spotify.com/album/4LK8RiByhQv0Jh8XEGbTwI"
+      },
+      "artists": [
+        {
+          "name": "Sofia Oliveira",
+          "url": "https://open.spotify.com/artist/5B4uV21S8qu6VkJ5diJsLC"
+        }
+      ],
+      "duration_ms": 153765,
+      "name": "Deixa Eu Te Amar",
+      "url": "https://open.spotify.com/track/3OgUROJuhlVT1Sa8KQAcMd"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
         "name": "Miragem",
         "url": "https://open.spotify.com/album/1Hu7oxpLBXFeJgz1epgEvH"
       },
@@ -523,22 +539,6 @@
       "duration_ms": 219047,
       "name": "Avoad\u00e3o",
       "url": "https://open.spotify.com/track/5VTztuUlu65pn0ekooLio6"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
-        "name": "Deixa Eu Te Amar",
-        "url": "https://open.spotify.com/album/4LK8RiByhQv0Jh8XEGbTwI"
-      },
-      "artists": [
-        {
-          "name": "Sofia Oliveira",
-          "url": "https://open.spotify.com/artist/5B4uV21S8qu6VkJ5diJsLC"
-        }
-      ],
-      "duration_ms": 153765,
-      "name": "Deixa Eu Te Amar",
-      "url": "https://open.spotify.com/track/3OgUROJuhlVT1Sa8KQAcMd"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -579,6 +579,22 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
+        "name": "Noturno",
+        "url": "https://open.spotify.com/album/4gXC0yDQK58P5Baj1C49PA"
+      },
+      "artists": [
+        {
+          "name": "Bryan Behr",
+          "url": "https://open.spotify.com/artist/1nbIxJpSdhe1dzImxd8WfF"
+        }
+      ],
+      "duration_ms": 148000,
+      "name": "Noturno",
+      "url": "https://open.spotify.com/track/1q5LFR4l4g5RhUI9sP1Zaj"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
         "name": "LCD (feat. kouth)",
         "url": "https://open.spotify.com/album/6kuLYNfd3FlBY5rTW9lfFq"
       },
@@ -599,22 +615,6 @@
       "duration_ms": 192241,
       "name": "LCD (feat. kouth)",
       "url": "https://open.spotify.com/track/1pcSp1ZZxInmzkFRKSfosW"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
-        "name": "Noturno",
-        "url": "https://open.spotify.com/album/4gXC0yDQK58P5Baj1C49PA"
-      },
-      "artists": [
-        {
-          "name": "Bryan Behr",
-          "url": "https://open.spotify.com/artist/1nbIxJpSdhe1dzImxd8WfF"
-        }
-      ],
-      "duration_ms": 148000,
-      "name": "Noturno",
-      "url": "https://open.spotify.com/track/1q5LFR4l4g5RhUI9sP1Zaj"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -723,22 +723,6 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
-        "name": "=P (Melissa Loss Remix)",
-        "url": "https://open.spotify.com/album/4EmNJgCQzBGjuWCwgTxC2g"
-      },
-      "artists": [
-        {
-          "name": "loopcinema",
-          "url": "https://open.spotify.com/artist/2aT35mZ8iiTlWtSXAv1p0h"
-        }
-      ],
-      "duration_ms": 193280,
-      "name": "DANCE!",
-      "url": "https://open.spotify.com/track/4q7cHdFobEd0QJh4VdwEIt"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
         "name": "QUASE",
         "url": "https://open.spotify.com/album/5i3ZFneZMIxAtBSpcQFyFZ"
       },
@@ -751,6 +735,22 @@
       "duration_ms": 158023,
       "name": "QUASE",
       "url": "https://open.spotify.com/track/5df0v8MZSS3Tp5f1dgVSjo"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
+        "name": "=P (Melissa Loss Remix)",
+        "url": "https://open.spotify.com/album/4EmNJgCQzBGjuWCwgTxC2g"
+      },
+      "artists": [
+        {
+          "name": "loopcinema",
+          "url": "https://open.spotify.com/artist/2aT35mZ8iiTlWtSXAv1p0h"
+        }
+      ],
+      "duration_ms": 193280,
+      "name": "DANCE!",
+      "url": "https://open.spotify.com/track/4q7cHdFobEd0QJh4VdwEIt"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -875,22 +875,22 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
-        "name": "Alfazema e Sal Grosso",
-        "url": "https://open.spotify.com/album/3T5vB0vosHgzAawwhwSI6B"
+        "name": "minhalma",
+        "url": "https://open.spotify.com/album/3aFS39fqooedR00y7AmIdi"
       },
       "artists": [
         {
-          "name": "Hiran",
-          "url": "https://open.spotify.com/artist/590jgrhOiQjSIASrY4mwPW"
+          "name": "UNNA X",
+          "url": "https://open.spotify.com/artist/0WNiUQbsRbS1Q5UXGAtN8V"
         },
         {
-          "name": "Los Brasileros",
-          "url": "https://open.spotify.com/artist/0j1Tuh5A6zWMI4nAjPjBsW"
+          "name": "Carla Sol",
+          "url": "https://open.spotify.com/artist/5fsVgeMY2QWGXbNW6rIjgN"
         }
       ],
-      "duration_ms": 178285,
-      "name": "Alfazema e Sal Grosso",
-      "url": "https://open.spotify.com/track/41y21qnAdrHhnWLRdd7O6U"
+      "duration_ms": 199500,
+      "name": "minhalma",
+      "url": "https://open.spotify.com/track/7hsW1GzSEcb2wkDY8cJogX"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -911,6 +911,26 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
+        "name": "Alfazema e Sal Grosso",
+        "url": "https://open.spotify.com/album/3T5vB0vosHgzAawwhwSI6B"
+      },
+      "artists": [
+        {
+          "name": "Hiran",
+          "url": "https://open.spotify.com/artist/590jgrhOiQjSIASrY4mwPW"
+        },
+        {
+          "name": "Los Brasileros",
+          "url": "https://open.spotify.com/artist/0j1Tuh5A6zWMI4nAjPjBsW"
+        }
+      ],
+      "duration_ms": 178285,
+      "name": "Alfazema e Sal Grosso",
+      "url": "https://open.spotify.com/track/41y21qnAdrHhnWLRdd7O6U"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
         "name": "Tudo Pelo Show",
         "url": "https://open.spotify.com/album/0urOGdgpK9kCBGkfgqNm8J"
       },
@@ -923,26 +943,6 @@
       "duration_ms": 152232,
       "name": "Os Mo\u00e7os da R\u00e1dio",
       "url": "https://open.spotify.com/track/0HqEAEoxKIR88HTUJVwBfy"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
-        "name": "minhalma",
-        "url": "https://open.spotify.com/album/3aFS39fqooedR00y7AmIdi"
-      },
-      "artists": [
-        {
-          "name": "UNNA X",
-          "url": "https://open.spotify.com/artist/0WNiUQbsRbS1Q5UXGAtN8V"
-        },
-        {
-          "name": "Carla Sol",
-          "url": "https://open.spotify.com/artist/5fsVgeMY2QWGXbNW6rIjgN"
-        }
-      ],
-      "duration_ms": 199500,
-      "name": "minhalma",
-      "url": "https://open.spotify.com/track/7hsW1GzSEcb2wkDY8cJogX"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -1023,6 +1023,22 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
+        "name": "iaiaia",
+        "url": "https://open.spotify.com/album/0mqp4oeBOnEkMjud4WywFI"
+      },
+      "artists": [
+        {
+          "name": "PECI",
+          "url": "https://open.spotify.com/artist/7aeHLKCANCJ2ATbtFdElsV"
+        }
+      ],
+      "duration_ms": 133814,
+      "name": "iaiaia",
+      "url": "https://open.spotify.com/track/3HUkh5Wunkm8GPMRQ4zc88"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
         "name": "acho que sou rom\u00e2ntica",
         "url": "https://open.spotify.com/album/7wuDPrpaqH1SSR2hbBqPbJ"
       },
@@ -1051,22 +1067,6 @@
       "duration_ms": 184303,
       "name": "Avenida",
       "url": "https://open.spotify.com/track/6u0BVelvhC0p80pKEtAHLG"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
-        "name": "iaiaia",
-        "url": "https://open.spotify.com/album/0mqp4oeBOnEkMjud4WywFI"
-      },
-      "artists": [
-        {
-          "name": "PECI",
-          "url": "https://open.spotify.com/artist/7aeHLKCANCJ2ATbtFdElsV"
-        }
-      ],
-      "duration_ms": 133814,
-      "name": "iaiaia",
-      "url": "https://open.spotify.com/track/3HUkh5Wunkm8GPMRQ4zc88"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -1387,22 +1387,6 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
-        "name": "Minha Confus\u00e3o",
-        "url": "https://open.spotify.com/album/0jbAXZXG32043EEsDBGypv"
-      },
-      "artists": [
-        {
-          "name": "Maria Maud",
-          "url": "https://open.spotify.com/artist/2cEDFopNYB1CRgT5P8t1bM"
-        }
-      ],
-      "duration_ms": 173973,
-      "name": "Doce, Sujo & Tropical",
-      "url": "https://open.spotify.com/track/0NW3EYb2UsVttjK02FKUNw"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
         "name": "crisop\u00e9ia",
         "url": "https://open.spotify.com/album/51Fdxfeg30etCgh9B4bnSg"
       },
@@ -1415,6 +1399,22 @@
       "duration_ms": 213333,
       "name": "outro n\u00edvel",
       "url": "https://open.spotify.com/track/6JcPVqA4VZvAT8117hICwi"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
+        "name": "Minha Confus\u00e3o",
+        "url": "https://open.spotify.com/album/0jbAXZXG32043EEsDBGypv"
+      },
+      "artists": [
+        {
+          "name": "Maria Maud",
+          "url": "https://open.spotify.com/artist/2cEDFopNYB1CRgT5P8t1bM"
+        }
+      ],
+      "duration_ms": 173973,
+      "name": "Doce, Sujo & Tropical",
+      "url": "https://open.spotify.com/track/0NW3EYb2UsVttjK02FKUNw"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -1439,6 +1439,22 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
+        "name": "MUCHO SEXY - ASTRO SESSIONS",
+        "url": "https://open.spotify.com/album/5U4BednDs0GNo5B0eYTcNC"
+      },
+      "artists": [
+        {
+          "name": "Mia Badgyal",
+          "url": "https://open.spotify.com/artist/4fEVOU30FExLu4AzdKtyqc"
+        }
+      ],
+      "duration_ms": 144427,
+      "name": "ATITUDE",
+      "url": "https://open.spotify.com/track/2ISptglwFfnB0x3x5c47fd"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
         "name": "Pura Poesia",
         "url": "https://open.spotify.com/album/6FuUAYQPklC2nDknB1JPXN"
       },
@@ -1455,22 +1471,6 @@
       "duration_ms": 180000,
       "name": "Pura Poesia",
       "url": "https://open.spotify.com/track/1ShgI2Qw5D1QeHGscqojEi"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
-        "name": "MUCHO SEXY - ASTRO SESSIONS",
-        "url": "https://open.spotify.com/album/5U4BednDs0GNo5B0eYTcNC"
-      },
-      "artists": [
-        {
-          "name": "Mia Badgyal",
-          "url": "https://open.spotify.com/artist/4fEVOU30FExLu4AzdKtyqc"
-        }
-      ],
-      "duration_ms": 144427,
-      "name": "ATITUDE",
-      "url": "https://open.spotify.com/track/2ISptglwFfnB0x3x5c47fd"
     },
     {
       "added_at": "2026-12-04 03:00:15",

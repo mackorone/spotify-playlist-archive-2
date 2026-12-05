@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2jCwrS.md) - [plain]
 | 49 | [Go Dumb \(feat\. H.E.R.\)](https://open.spotify.com/track/18sGGoM0OlrZNyMqVFIqP7) | [YG](https://open.spotify.com/artist/0A0FS04o6zMoto8OKPsDwY), [H.E.R.](https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os) | [I GOT ISSUES](https://open.spotify.com/album/4fu0jN1IzoaXgzCfqdjOjJ) | 4:24 |
 | 50 | [Thursday \(feat\. H.E.R.\)](https://open.spotify.com/track/1ymEwygMMg5JwVAnh3C7yY) | [Jess Glynne](https://open.spotify.com/artist/4ScCswdRlyA23odg9thgIO), [H.E.R.](https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os) | [Thursday \(feat\. H.E.R.\)](https://open.spotify.com/album/7mMYaKtE7tAZ1XXTkQGoZk) | 3:36 |
 
-Snapshot ID: `aw9fgAAAAADVrSXF2g+S4Asy25SWvytU`
+Snapshot ID: `axCxAAAAAADRtlnqKaQRuAjN74f/pg3c`

@@ -4,7 +4,7 @@
 
 > 
 
-2,314 songs - 5 day 14 hr 21 min
+2,315 songs - 5 day 14 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1963,6 +1963,7 @@
 | [The One Feather Tail Of Miss Gertrude McFuzz \- Original Broadway Cast Recording](https://open.spotify.com/track/5JU6tsbLXmaBlIWi47Q2aU) | [Janine LaManna](https://open.spotify.com/artist/6JR2RlXf1P7oALaIiHwJEm) | [Seussical](https://open.spotify.com/album/1O4Z2W8WXk6eoeAIQy67Ze) | 1:16 | 2025-11-05 |  |
 | [The One That Got Away](https://open.spotify.com/track/4uQY80TKE1u4ZQZQKHzVEi) | [Katy Perry](https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X) | [Teenage Dream](https://open.spotify.com/album/06SY6Ke6mXzZHhURLVU57R) | 3:47 | 2026-09-25 |  |
 | [The One That I Want \(But I Don’t Know Why\)](https://open.spotify.com/track/6lLEN29GhjXkTI6YUsFdMH) | [Sadie Jean](https://open.spotify.com/artist/0sMAHzxguan2KpnKFZPW2d) | [Early Twenties Torture](https://open.spotify.com/album/6HNDL6my8XFprSf8KRwaf8) | 2:35 | 2025-10-25 | 2026-06-28 |
+| [The Only Exception](https://open.spotify.com/track/3ZHfX6kbiY7JVsB63lLOLu) | [Paramore](https://open.spotify.com/artist/74XFHRwlV6OrjEM0A2NCMF) | [Brand New Eyes](https://open.spotify.com/album/3CaQTJU2Cpx7GXTgenmb2r) | 4:27 | 2026-12-04 |  |
 | [The Other Side Of The Door](https://open.spotify.com/track/1yDJcXc549N6AabNBzFAku) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | [Fearless \(Platinum Edition\)](https://open.spotify.com/album/2gP2LMVcIFgVczSJqn340t) | 3:57 | 2025-05-31 |  |
 | [The Outside](https://open.spotify.com/track/5Tj2MqcFMf60CaGsKbM1aq) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | [Taylor Swift \(Deluxe Edition\)](https://open.spotify.com/album/5eyZZoQEFQWRHkV2xgAeBw) | 3:27 | 2025-05-31 | 2026-10-23 |
 | [The Park At Night](https://open.spotify.com/track/1bDnqcV4bmvrCsC2mqwgHU) | [James Remar](https://open.spotify.com/artist/68jXjtIx9tksLf3bOxzR9r), [Kenita Miller](https://open.spotify.com/artist/5kOdYyojlc2aJDWIc6YfcF), [Julia Harriman](https://open.spotify.com/artist/4pBuF0Sfo9lU7fA3ToTQ2i), [Sasha Hutchings](https://open.spotify.com/artist/0Pg2rEmiZEnmxw4eQwtvsR), [Phillipa Soo](https://open.spotify.com/artist/2OEGI2wrCVmvavKEOMlccy), [Jasmine Cephas\-Jones](https://open.spotify.com/artist/4H3e5t5utgPvj6Nsuda5QF), [Amber Gray](https://open.spotify.com/artist/14i357yzHOFOHFma68eNJb), [Gizel Jiménez](https://open.spotify.com/artist/4OCa4835vmYQPqAL7xDKdc) | [Warriors](https://open.spotify.com/album/3KMnVj85laQ3mvCp0k82Zl) | 2:50 | 2024-11-09 |  |

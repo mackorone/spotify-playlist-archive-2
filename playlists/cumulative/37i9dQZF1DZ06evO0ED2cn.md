@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-62 songs - 4 hr 19 min
+63 songs - 4 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -61,7 +61,8 @@
 | [ふでペン ～ボールペン～](https://open.spotify.com/track/1oFpFvv8VOWAItOOj88yLu) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム](https://open.spotify.com/album/2sCj12vSaLgszgQqOAOpz7) | 3:57 | 2026-10-27 | 2026-12-04 |
 | [ふでペン ～ボールペン～\(ライブイベント ～レッツゴー！～Ver.\)](https://open.spotify.com/track/274uifg6rCmmg6gqtP9vj0) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん！ ライブイベント ～レッツゴー！～』LIVE！\(通常盤\)](https://open.spotify.com/album/0bVKgzWqiDlGUAmFNpZMkH) | 6:55 | 2026-12-04 |  |
 | [ふわふわ時間](https://open.spotify.com/track/0IqeCcW8L96JrGURHQbmcI) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム](https://open.spotify.com/album/2sCj12vSaLgszgQqOAOpz7) | 3:56 | 2025-05-30 | 2026-12-04 |
-| [ふわふわ時間\(ライブイベント ～レッツゴー！～Ver.\)](https://open.spotify.com/track/5sHSLRZxt2TLAMzgjZCqti) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん！ ライブイベント ～レッツゴー！～』LIVE！\(通常盤\)](https://open.spotify.com/album/0bVKgzWqiDlGUAmFNpZMkH) | 6:04 | 2026-12-04 |  |
+| [ふわふわ時間](https://open.spotify.com/track/0gi2oJwsf3oECSSc5vsTbw) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム](https://open.spotify.com/album/6i1kiWuIfcjnbVUDOlndos) | 3:56 | 2026-12-05 |  |
+| [ふわふわ時間\(ライブイベント ～レッツゴー！～Ver.\)](https://open.spotify.com/track/5sHSLRZxt2TLAMzgjZCqti) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん！ ライブイベント ～レッツゴー！～』LIVE！\(通常盤\)](https://open.spotify.com/album/0bVKgzWqiDlGUAmFNpZMkH) | 6:04 | 2026-12-04 | 2026-12-05 |
 | [わたしの恋はホッチキス](https://open.spotify.com/track/1VfdlwdOHsYkPIG2hGzYPA) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム](https://open.spotify.com/album/2sCj12vSaLgszgQqOAOpz7) | 4:23 | 2025-05-30 | 2026-12-04 |
 | [わたしの恋はホッチキス\(ライブイベント ～レッツゴー！～Ver.\)](https://open.spotify.com/track/5b0Z1v11BuoLfDq6OFgbuX) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん！ ライブイベント ～レッツゴー！～』LIVE！\(通常盤\)](https://open.spotify.com/album/0bVKgzWqiDlGUAmFNpZMkH) | 6:16 | 2026-12-04 |  |
 | [カレーのちライス](https://open.spotify.com/track/4soZ6pi2ZtLNHnXeXJRwh1) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム](https://open.spotify.com/album/2sCj12vSaLgszgQqOAOpz7) | 3:16 | 2025-05-30 | 2026-12-04 |

@@ -1086,10 +1086,32 @@
       ],
       "date_added": "2026-04-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 209676,
       "name": "Oiga",
       "url": "https://open.spotify.com/track/66X4n0kUTnozDpvpEHnOzV"
+    },
+    {
+      "album": {
+        "name": "Joan Sebastian (Remastered 2026)",
+        "url": "https://open.spotify.com/album/5szjQcOqruXOH4bp9WU8eJ"
+      },
+      "artists": [
+        {
+          "name": "Joan Sebastian",
+          "url": "https://open.spotify.com/artist/7FsRH5bw8iWpSbMX1G7xf1"
+        },
+        {
+          "name": "Prisma",
+          "url": "https://open.spotify.com/artist/1TyHjg9GOQ8b2oFSRAQhf3"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215219,
+      "name": "Oiga - Remastered 2026",
+      "url": "https://open.spotify.com/track/6D6OadzzM0klQCe46TPI5a"
     },
     {
       "album": {

@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX173KZtX43vV.md) - [plain]
 
 > The newest arrivals\. Cover: Lex Armani
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,641 likes - 49 songs - 2 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,647 likes - 49 songs - 2 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [malcolm](https://open.spotify.com/track/0tTyLnn4IMQwlozratab7p) | [Lex Amarni](https://open.spotify.com/artist/1GJLP5vEHWn08VOlzfR8ID) | [malcolm](https://open.spotify.com/album/54zt3hEIvKh588GtpL6NXY) | 1:30 |
 | 2 | [At Last I Am Free](https://open.spotify.com/track/6AmiXOSYmfM9di5gVnRe9i) | [Lianne La Havas](https://open.spotify.com/artist/2RP4pPHTXlQpDnO9LvR7Yt) | [At Last I Am Free](https://open.spotify.com/album/3YBupoKw1SYMPt7AXggD4Z) | 4:02 |
-| 3 | [VOGUE](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
+| 3 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
 | 4 | [WHAT I DO](https://open.spotify.com/track/3m6Jmlj2z9LUKaloDv8vrT) | [F3miii](https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s) | [WHAT I DO](https://open.spotify.com/album/7mdKikROwLh4DrZz0DAn6B) | 2:40 |
 | 5 | [G6](https://open.spotify.com/track/7lVlAJvTphJLINWmzEZdpX) | [Finessekid](https://open.spotify.com/artist/3V0BdWlUGoiNckM4Ivt8HL), [TR Gobrazy](https://open.spotify.com/artist/2bWovm0DNeEkCevemRHN0C) | [CRASHIN' OUT](https://open.spotify.com/album/3oWHMk3MZLQ9WyKj6PnTcC) | 2:03 |
 | 6 | [reason](https://open.spotify.com/track/1neqxbFBIwMOduPfbmWxZF) | [MOIO](https://open.spotify.com/artist/4D35LiRbeEHboAHa0bYUJb) | [reason](https://open.spotify.com/album/7d6TB8MQ5VaEgiytSpswdx) | 3:06 |

@@ -1,6 +1,6 @@
 {
   "description": "Conhe\u00e7a as novas vozes da m\u00fasica sertaneja! Foto: Heitor & Henrique, Israel & Rodolffo",
-  "num_followers": 482868,
+  "num_followers": 482856,
   "original_name": "Gera\u00e7\u00e3o Sertaneja",
   "owner": {
     "name": "Spotify",
@@ -175,26 +175,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Tudo Menos Eu (Ao Vivo)",
-        "url": "https://open.spotify.com/album/1dZDM4hUMAR9f3hxZE3gQS"
-      },
-      "artists": [
-        {
-          "name": "EMY",
-          "url": "https://open.spotify.com/artist/13fMx723suUQcpO78PPD8W"
-        },
-        {
-          "name": "Thaeme",
-          "url": "https://open.spotify.com/artist/14cCxRXG3sTMLp3rnCmNRX"
-        }
-      ],
-      "duration_ms": 155603,
-      "name": "Tudo Menos Eu - Ao Vivo",
-      "url": "https://open.spotify.com/track/4k9ybbJsHPOeE8cAQ62kov"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "S\u00f3 Porque Eu Bebi (Ao Vivo)",
         "url": "https://open.spotify.com/album/2S1BehXiJMwiHwx3Dofo3E"
       },
@@ -211,6 +191,26 @@
       "duration_ms": 160622,
       "name": "S\u00f3 Porque Eu Bebi - Ao Vivo",
       "url": "https://open.spotify.com/track/0jYYcWCv5MjZW6sisEvr7y"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Tudo Menos Eu (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1dZDM4hUMAR9f3hxZE3gQS"
+      },
+      "artists": [
+        {
+          "name": "EMY",
+          "url": "https://open.spotify.com/artist/13fMx723suUQcpO78PPD8W"
+        },
+        {
+          "name": "Thaeme",
+          "url": "https://open.spotify.com/artist/14cCxRXG3sTMLp3rnCmNRX"
+        }
+      ],
+      "duration_ms": 155603,
+      "name": "Tudo Menos Eu - Ao Vivo",
+      "url": "https://open.spotify.com/track/4k9ybbJsHPOeE8cAQ62kov"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -479,22 +479,18 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Perdid\u00e3o",
-        "url": "https://open.spotify.com/album/4iHT5kTIal0HSj7D00u1nR"
+        "name": "Hist\u00f3rico de Trai\u00e7\u00e3o",
+        "url": "https://open.spotify.com/album/1UQiTjTiE8pUWjyYtophZJ"
       },
       "artists": [
         {
-          "name": "Guilherme e Alessandro",
-          "url": "https://open.spotify.com/artist/6WiDwiopZPo2Fb5QgZiIC2"
-        },
-        {
-          "name": "Jo\u00e3o Gustavo e Murilo",
-          "url": "https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl"
+          "name": "Matheus e Turelli",
+          "url": "https://open.spotify.com/artist/5MPzeoZaH4CcqyHnGrTgjd"
         }
       ],
-      "duration_ms": 150396,
-      "name": "Perdid\u00e3o",
-      "url": "https://open.spotify.com/track/5SPXRFQaHlegG0Cqlitxax"
+      "duration_ms": 164746,
+      "name": "Hist\u00f3rico de Trai\u00e7\u00e3o",
+      "url": "https://open.spotify.com/track/78FtKsMjLYpliAWk6uoSGl"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -515,18 +511,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Hist\u00f3rico de Trai\u00e7\u00e3o",
-        "url": "https://open.spotify.com/album/1UQiTjTiE8pUWjyYtophZJ"
+        "name": "Perdid\u00e3o",
+        "url": "https://open.spotify.com/album/4iHT5kTIal0HSj7D00u1nR"
       },
       "artists": [
         {
-          "name": "Matheus e Turelli",
-          "url": "https://open.spotify.com/artist/5MPzeoZaH4CcqyHnGrTgjd"
+          "name": "Guilherme e Alessandro",
+          "url": "https://open.spotify.com/artist/6WiDwiopZPo2Fb5QgZiIC2"
+        },
+        {
+          "name": "Jo\u00e3o Gustavo e Murilo",
+          "url": "https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl"
         }
       ],
-      "duration_ms": 164746,
-      "name": "Hist\u00f3rico de Trai\u00e7\u00e3o",
-      "url": "https://open.spotify.com/track/78FtKsMjLYpliAWk6uoSGl"
+      "duration_ms": 150396,
+      "name": "Perdid\u00e3o",
+      "url": "https://open.spotify.com/track/5SPXRFQaHlegG0Cqlitxax"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -591,26 +591,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Desce \u00c1lcool",
-        "url": "https://open.spotify.com/album/3rcKvg4eioRnsf2x8ltth5"
-      },
-      "artists": [
-        {
-          "name": "Ricco Montana",
-          "url": "https://open.spotify.com/artist/4MBeBh9z2p0bpbD79Lrqu7"
-        },
-        {
-          "name": "Pedro Paulo & Alex",
-          "url": "https://open.spotify.com/artist/5zpNiDA9xLFWQfPCJOQNGN"
-        }
-      ],
-      "duration_ms": 132291,
-      "name": "Desce \u00c1lcool",
-      "url": "https://open.spotify.com/track/3nTHxfQNhlmCsWoR7TPJ2M"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Cora\u00e7\u00e3o do Bruto (Ao Vivo)",
         "url": "https://open.spotify.com/album/2sHIiUvzJf4QYCZl2BR22I"
       },
@@ -627,6 +607,26 @@
       "duration_ms": 182570,
       "name": "Cora\u00e7\u00e3o do Bruto - Ao Vivo",
       "url": "https://open.spotify.com/track/7tXRESqmBQk9kd5NeLWDuP"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Desce \u00c1lcool",
+        "url": "https://open.spotify.com/album/3rcKvg4eioRnsf2x8ltth5"
+      },
+      "artists": [
+        {
+          "name": "Ricco Montana",
+          "url": "https://open.spotify.com/artist/4MBeBh9z2p0bpbD79Lrqu7"
+        },
+        {
+          "name": "Pedro Paulo & Alex",
+          "url": "https://open.spotify.com/artist/5zpNiDA9xLFWQfPCJOQNGN"
+        }
+      ],
+      "duration_ms": 132291,
+      "name": "Desce \u00c1lcool",
+      "url": "https://open.spotify.com/track/3nTHxfQNhlmCsWoR7TPJ2M"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -771,26 +771,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Nem Tira A Roupa (Ao Vivo)",
-        "url": "https://open.spotify.com/album/78OXXfPFaQRNyBC24lsPN8"
-      },
-      "artists": [
-        {
-          "name": "Lorena Cristine",
-          "url": "https://open.spotify.com/artist/2QVNBzkqMGqtwHiLyobYln"
-        },
-        {
-          "name": "Mar\u00edlia Tavares",
-          "url": "https://open.spotify.com/artist/5B1BR71Q9cBvvoNocPSHiL"
-        }
-      ],
-      "duration_ms": 149026,
-      "name": "Nem Tira A Roupa - Ao Vivo",
-      "url": "https://open.spotify.com/track/12l2QeF4w8eNy6rwNvLsjH"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Brincadeira Gostosa (Ao Vivo)",
         "url": "https://open.spotify.com/album/3jnWJyosYXVTCHeX2hGg7j"
       },
@@ -807,6 +787,26 @@
       "duration_ms": 174698,
       "name": "Brincadeira Gostosa - Ao Vivo",
       "url": "https://open.spotify.com/track/5o1cSr6a6qhooelaFTXP05"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Nem Tira A Roupa (Ao Vivo)",
+        "url": "https://open.spotify.com/album/78OXXfPFaQRNyBC24lsPN8"
+      },
+      "artists": [
+        {
+          "name": "Lorena Cristine",
+          "url": "https://open.spotify.com/artist/2QVNBzkqMGqtwHiLyobYln"
+        },
+        {
+          "name": "Mar\u00edlia Tavares",
+          "url": "https://open.spotify.com/artist/5B1BR71Q9cBvvoNocPSHiL"
+        }
+      ],
+      "duration_ms": 149026,
+      "name": "Nem Tira A Roupa - Ao Vivo",
+      "url": "https://open.spotify.com/track/12l2QeF4w8eNy6rwNvLsjH"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -867,22 +867,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Ao Vivo em Campo Grande, EP. 1",
-        "url": "https://open.spotify.com/album/7o378e3AwijB3VGyZGQjUt"
-      },
-      "artists": [
-        {
-          "name": "Thiago & Graciano",
-          "url": "https://open.spotify.com/artist/0ECZ1gcdRnPXN4Bf1P8odD"
-        }
-      ],
-      "duration_ms": 145900,
-      "name": "Vivendo Errado - Ao Vivo",
-      "url": "https://open.spotify.com/track/5iTgiuRBUHkhqoNUcRxMOX"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Mais 18",
         "url": "https://open.spotify.com/album/5LSNuS83GtsRNFOYTsmb6h"
       },
@@ -915,6 +899,22 @@
       "duration_ms": 131277,
       "name": "Melhor Que Nada",
       "url": "https://open.spotify.com/track/3AO9yY4VXDs0lXkqjhUCVh"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Ao Vivo em Campo Grande, EP. 1",
+        "url": "https://open.spotify.com/album/7o378e3AwijB3VGyZGQjUt"
+      },
+      "artists": [
+        {
+          "name": "Thiago & Graciano",
+          "url": "https://open.spotify.com/artist/0ECZ1gcdRnPXN4Bf1P8odD"
+        }
+      ],
+      "duration_ms": 145900,
+      "name": "Vivendo Errado - Ao Vivo",
+      "url": "https://open.spotify.com/track/5iTgiuRBUHkhqoNUcRxMOX"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -1179,22 +1179,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Consequ\u00eancias",
-        "url": "https://open.spotify.com/album/0v0p949o5wXUJFPAZxMptv"
-      },
-      "artists": [
-        {
-          "name": "Felipe Nogueira",
-          "url": "https://open.spotify.com/artist/3nXVVxYcQnARWrEAFomuSl"
-        }
-      ],
-      "duration_ms": 183245,
-      "name": "Consequ\u00eancias",
-      "url": "https://open.spotify.com/track/1SHcSTa8zLPvKHcHDoPRDh"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Como Foi Que Eu Te Perdi (Que Que \u00c9 Isso?, Ao Vivo)",
         "url": "https://open.spotify.com/album/2aYcn6Wz3ARzACblcxenDF"
       },
@@ -1207,6 +1191,22 @@
       "duration_ms": 146613,
       "name": "Como Foi Que Eu Te Perdi - Que Que \u00c9 Isso?, Ao Vivo",
       "url": "https://open.spotify.com/track/5QYRjlFVwQqbOgliJehTV3"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Consequ\u00eancias",
+        "url": "https://open.spotify.com/album/0v0p949o5wXUJFPAZxMptv"
+      },
+      "artists": [
+        {
+          "name": "Felipe Nogueira",
+          "url": "https://open.spotify.com/artist/3nXVVxYcQnARWrEAFomuSl"
+        }
+      ],
+      "duration_ms": 183245,
+      "name": "Consequ\u00eancias",
+      "url": "https://open.spotify.com/track/1SHcSTa8zLPvKHcHDoPRDh"
     },
     {
       "added_at": "2026-11-20 03:01:05",

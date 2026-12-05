@@ -1,12 +1,12 @@
 {
   "description": "R&B of the moment by the artists of the future. Cover: Amaria",
-  "num_followers": 60665,
+  "num_followers": 60675,
   "original_name": "R&B Rising",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKFAtYGfz1zf5gPF2GQ1ESrrwXO1",
+  "snapshot_id": "AAAAAKX30ICJKSgtTf8HgYd+jlQP3kho",
   "tracks": [
     {
       "added_at": "2026-12-04 06:43:08",
@@ -73,6 +73,22 @@
       "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
     },
     {
+      "added_at": "2026-12-04 19:30:59",
+      "album": {
+        "name": "cityofthedamned",
+        "url": "https://open.spotify.com/album/1SkajINFw2bSUwMbL6uEnn"
+      },
+      "artists": [
+        {
+          "name": "yuni",
+          "url": "https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql"
+        }
+      ],
+      "duration_ms": 188583,
+      "name": "prison",
+      "url": "https://open.spotify.com/track/30VjnwEG3h8e503PULifeq"
+    },
+    {
       "added_at": "2026-11-06 18:12:42",
       "album": {
         "name": "Don't Stare At The Flame",
@@ -87,6 +103,26 @@
       "duration_ms": 159803,
       "name": "Somebody",
       "url": "https://open.spotify.com/track/156QdHdgJMAyy1B8oHzAcJ"
+    },
+    {
+      "added_at": "2026-12-04 06:43:08",
+      "album": {
+        "name": "Fat Ma (Remix)",
+        "url": "https://open.spotify.com/album/6irRWgF6CbiFI12hggJnzU"
+      },
+      "artists": [
+        {
+          "name": "Qui",
+          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
+        },
+        {
+          "name": "Zae France",
+          "url": "https://open.spotify.com/artist/7jun6jJ4LOAQfx5gSs6mJX"
+        }
+      ],
+      "duration_ms": 157017,
+      "name": "Fat Ma (Remix)",
+      "url": "https://open.spotify.com/track/5YuPeLFw6aOT7FTSrLvlRW"
     },
     {
       "added_at": "2026-11-13 08:11:32",
@@ -169,22 +205,6 @@
       "url": "https://open.spotify.com/track/6LelmrJwN9peV60f3KNI6N"
     },
     {
-      "added_at": "2026-12-04 06:43:08",
-      "album": {
-        "name": "WHAT I DO",
-        "url": "https://open.spotify.com/album/7mdKikROwLh4DrZz0DAn6B"
-      },
-      "artists": [
-        {
-          "name": "F3miii",
-          "url": "https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "WHAT I DO",
-      "url": "https://open.spotify.com/track/3m6Jmlj2z9LUKaloDv8vrT"
-    },
-    {
       "added_at": "2026-10-30 04:36:33",
       "album": {
         "name": "MACHIKO",
@@ -203,6 +223,38 @@
       "duration_ms": 197198,
       "name": "Catch Me If You Can - feat. JID",
       "url": "https://open.spotify.com/track/1NnuJJhYaiY5sRaanMyj7P"
+    },
+    {
+      "added_at": "2026-12-04 19:16:13",
+      "album": {
+        "name": "Let It Ride",
+        "url": "https://open.spotify.com/album/4DJma3nKCP3AtHXIj0oAOr"
+      },
+      "artists": [
+        {
+          "name": "Zacari",
+          "url": "https://open.spotify.com/artist/3qBKjEOanahMxlRojwCzhI"
+        }
+      ],
+      "duration_ms": 180490,
+      "name": "Let It Ride",
+      "url": "https://open.spotify.com/track/052bzDGW1H88r80w2qwOGo"
+    },
+    {
+      "added_at": "2026-12-04 06:43:08",
+      "album": {
+        "name": "WHAT I DO",
+        "url": "https://open.spotify.com/album/7mdKikROwLh4DrZz0DAn6B"
+      },
+      "artists": [
+        {
+          "name": "F3miii",
+          "url": "https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "WHAT I DO",
+      "url": "https://open.spotify.com/track/3m6Jmlj2z9LUKaloDv8vrT"
     },
     {
       "added_at": "2026-11-20 06:27:18",
@@ -235,26 +287,6 @@
       "duration_ms": 113250,
       "name": "atlanta",
       "url": "https://open.spotify.com/track/0ohmHUetffCk0SmuLX6FPT"
-    },
-    {
-      "added_at": "2026-12-04 06:43:08",
-      "album": {
-        "name": "Fat Ma (Remix)",
-        "url": "https://open.spotify.com/album/6irRWgF6CbiFI12hggJnzU"
-      },
-      "artists": [
-        {
-          "name": "Qui",
-          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
-        },
-        {
-          "name": "Zae France",
-          "url": "https://open.spotify.com/artist/7jun6jJ4LOAQfx5gSs6mJX"
-        }
-      ],
-      "duration_ms": 157017,
-      "name": "Fat Ma (Remix)",
-      "url": "https://open.spotify.com/track/5YuPeLFw6aOT7FTSrLvlRW"
     },
     {
       "added_at": "2026-11-13 18:11:06",

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-10-01",
-  "description": "Best blends of Electronic music across Africa. Cover: Mura",
+  "description": "Best blends of Electronic music across Africa. Cover: Oontz Collective",
   "name": "Oontz",
   "tracks": [
     {
@@ -1718,7 +1718,7 @@
       ],
       "date_added": "2026-02-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 171119,
       "name": "Evolution",
       "url": "https://open.spotify.com/track/6GJVDIb1KRS2GC0SsFiZDA"
@@ -3495,6 +3495,32 @@
     },
     {
       "album": {
+        "name": "Kilengeta (OneDown Remix)",
+        "url": "https://open.spotify.com/album/3oBbaVnrBIBBGPzUfawkMW"
+      },
+      "artists": [
+        {
+          "name": "Big Nyagz",
+          "url": "https://open.spotify.com/artist/4xukSlub7BM65K97FD4EAF"
+        },
+        {
+          "name": "Zippie Nyumu",
+          "url": "https://open.spotify.com/artist/5LGAJWLY5XCG3SXVElw8JW"
+        },
+        {
+          "name": "OneDown",
+          "url": "https://open.spotify.com/artist/0KPKANr8Lag2AzWfHYGdj0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 386726,
+      "name": "Kilengeta - OneDown Remix",
+      "url": "https://open.spotify.com/track/6zf2DYjQ9phT90lhk6OKTy"
+    },
+    {
+      "album": {
         "name": "Kingdom",
         "url": "https://open.spotify.com/album/4KXXfTMrICIeagJ1RgYsMy"
       },
@@ -3732,6 +3758,28 @@
       "duration_ms": 259000,
       "name": "Kumerera",
       "url": "https://open.spotify.com/track/7qBuTKBo4FIQfk8LNwda6G"
+    },
+    {
+      "album": {
+        "name": "Kumwona",
+        "url": "https://open.spotify.com/album/50mrQN6TMWMsCNRhvH4BH7"
+      },
+      "artists": [
+        {
+          "name": "Ercy Mirage",
+          "url": "https://open.spotify.com/artist/39HjlKcbuNtisT6yMpiyve"
+        },
+        {
+          "name": "Nes Mburu",
+          "url": "https://open.spotify.com/artist/4eSWV55CmWTtNPVsNEp9dd"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254413,
+      "name": "Kumwona",
+      "url": "https://open.spotify.com/track/6qULrGuLVn8QdpA2odyKjj"
     },
     {
       "album": {
@@ -4286,6 +4334,28 @@
       "duration_ms": 416015,
       "name": "M2Ki2",
       "url": "https://open.spotify.com/track/0gIFH2K59Ry9gQQ2avfnzh"
+    },
+    {
+      "album": {
+        "name": "Koko Mingi",
+        "url": "https://open.spotify.com/album/6dnhBEF668zXwvcIREETNj"
+      },
+      "artists": [
+        {
+          "name": "Turtuga Collective",
+          "url": "https://open.spotify.com/artist/3XdEeDkTUjW8Y9z9vwQED3"
+        },
+        {
+          "name": "Oduh Orlando",
+          "url": "https://open.spotify.com/artist/6Fq61ssDD8RBbBDSg6aHt9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156923,
+      "name": "Madongo",
+      "url": "https://open.spotify.com/track/3Rcj136kJQpctXGiF7mrh0"
     },
     {
       "album": {
@@ -5286,7 +5356,7 @@
       ],
       "date_added": "2026-02-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 192098,
       "name": "My Only",
       "url": "https://open.spotify.com/track/70gg2UNfyqsRMdCJe9EjdQ"
@@ -8712,7 +8782,7 @@
       ],
       "date_added": "2025-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 164000,
       "name": "Tsama (Radio)",
       "url": "https://open.spotify.com/track/0BSzX91ykyr6jlgOU3PHC6"
@@ -9140,7 +9210,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 164000,
       "name": "UNDER THE SKY",
       "url": "https://open.spotify.com/track/1vvYDWtHV44oTHufNKPhRU"
@@ -9254,6 +9324,36 @@
       "duration_ms": 325000,
       "name": "Vika La Vika",
       "url": "https://open.spotify.com/track/3xjsBZ53Pth6e37ughLZma"
+    },
+    {
+      "album": {
+        "name": "WACH MANE",
+        "url": "https://open.spotify.com/album/0ySUn1IfoNbobsL4luSfdL"
+      },
+      "artists": [
+        {
+          "name": "The Safari Oontz Collective",
+          "url": "https://open.spotify.com/artist/54yEitVj118MSzyvtHLk0A"
+        },
+        {
+          "name": "CheffK",
+          "url": "https://open.spotify.com/artist/38JrlbIJN2nq5z6b4eV3oe"
+        },
+        {
+          "name": "Jo Disko",
+          "url": "https://open.spotify.com/artist/1st3MGbI54SPT0GRDduH7N"
+        },
+        {
+          "name": "Tina Ardor",
+          "url": "https://open.spotify.com/artist/6PfUzWVHGENDyfBVEYNIZD"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 376271,
+      "name": "WACH MANE",
+      "url": "https://open.spotify.com/track/5uEtLQVuddbRY0vsz04jdy"
     },
     {
       "album": {

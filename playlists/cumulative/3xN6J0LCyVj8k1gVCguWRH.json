@@ -37654,7 +37654,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 173666,
       "name": "Feels Like",
       "url": "https://open.spotify.com/track/3SQcJylykG5wDqLL7TfD4r"
@@ -84379,6 +84379,24 @@
     },
     {
       "album": {
+        "name": "Paz",
+        "url": "https://open.spotify.com/album/07mRhlYYe8KRqz0vPexyXE"
+      },
+      "artists": [
+        {
+          "name": "Danny Garibay",
+          "url": "https://open.spotify.com/artist/2WwSi2SzJEoZEPeG2CnyQp"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219266,
+      "name": "Paz",
+      "url": "https://open.spotify.com/track/3XgP0CN0blD5YZDlBD6jMk"
+    },
+    {
+      "album": {
         "name": "Pa\u2019 besarte",
         "url": "https://open.spotify.com/album/2XnyGAjJrj5Wr5KoHqOCvv"
       },
@@ -86330,7 +86348,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 135000,
       "name": "poco a poco (martes)",
       "url": "https://open.spotify.com/track/0gwwUAP8ZtDGUC2KD6Cap1"
@@ -99786,7 +99804,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 194627,
       "name": "Solo G",
       "url": "https://open.spotify.com/track/1VqSB4T7dtBn107WbzkA24"
@@ -101848,7 +101866,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 259834,
       "name": "Stand Back",
       "url": "https://open.spotify.com/track/1Fma7lfAvTmzeU8Jeo3axj"
@@ -113264,6 +113282,24 @@
       "duration_ms": 136115,
       "name": "Timezones (feat. ELLES)",
       "url": "https://open.spotify.com/track/2RFsX3NwH5cEseX68hUN6P"
+    },
+    {
+      "album": {
+        "name": "Tinsel in a Tangle",
+        "url": "https://open.spotify.com/album/2RVkCGzmXTmqFv2ZALljsO"
+      },
+      "artists": [
+        {
+          "name": "Charlie George",
+          "url": "https://open.spotify.com/artist/3141DlmC0k4cxFrDNchOqc"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153440,
+      "name": "Tinsel in a Tangle",
+      "url": "https://open.spotify.com/track/5Vkhw7jLd9Idj5a6PbJAfs"
     },
     {
       "album": {
@@ -126470,6 +126506,28 @@
       "duration_ms": 106760,
       "name": "YO PAMI TE QUIERO",
       "url": "https://open.spotify.com/track/42PTkqNb9VBHBKMr76KCAr"
+    },
+    {
+      "album": {
+        "name": "audio c\u00e1mara flash (Deluuuuxe)",
+        "url": "https://open.spotify.com/album/756e3ACRKLdFVJHiBX55wg"
+      },
+      "artists": [
+        {
+          "name": "Piel Camale\u00f3n",
+          "url": "https://open.spotify.com/artist/1cfJThcgMhg9IU5kYVhUbq"
+        },
+        {
+          "name": "Plastical People",
+          "url": "https://open.spotify.com/artist/2CRgHQ611m9QPLCSN2G3k6"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187775,
+      "name": "Yo te llevo",
+      "url": "https://open.spotify.com/track/5Dnp6m0HaBJBEA70d1p8S6"
     },
     {
       "album": {

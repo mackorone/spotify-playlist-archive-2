@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,380 likes - 213 songs - 11 hr 18 min
+[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,378 likes - 215 songs - 11 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -221,5 +221,7 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 | 211 | [I Will Survive](https://open.spotify.com/track/40YORePUOSoLYjfeWcqTwz) | [Fola Kotun](https://open.spotify.com/artist/7obFZub7Cc0H41Xa2eq7aI) | [I Will Survive](https://open.spotify.com/album/2Mv5XsWPfzg9LECwdZAviB) | 3:56 |
 | 212 | [Suit and Tie \(hole in my head\)](https://open.spotify.com/track/45JyJmB7t89IUKUSPfCrvE) | [KISSING CONCRETE](https://open.spotify.com/artist/3p8IvizUfUh1kPWLNeiec0) | [Songs Nobody Asked For](https://open.spotify.com/album/0MZb2SZ4HK4x491Nc7WyY3) | 3:12 |
 | 213 | [Without you](https://open.spotify.com/track/7JagcfEYNEkVtpjZXfyNO4) | [The Last North](https://open.spotify.com/artist/32rZRpC22soXsW4tuNAzLs) | [Without you](https://open.spotify.com/album/4lG0oeUhKL0Ued8C0IVGUB) | 4:19 |
+| 214 | [the oracle](https://open.spotify.com/track/7manu9lBvsdDgcLfpEq9t9) | [Every Estate](https://open.spotify.com/artist/4kGC9zy0zwOwNs3lMvuGUI) | [the oracle](https://open.spotify.com/album/0ZNqDTOfAngbLpD6zLVUVu) | 2:59 |
+| 215 | [Push me](https://open.spotify.com/track/4GidIeRvVVdC2rRfHsjzUG) | [ilzworld](https://open.spotify.com/artist/2I9yuzxB5QtGRHA5TJl0wh) | [Push me](https://open.spotify.com/album/4r9ZFIPVKngV8judwRsLyZ) | 2:51 |
 
-Snapshot ID: `AAA+lMGw5CRQMjuAyFtYYh/zWsuybzUa`
+Snapshot ID: `AAA+llXQPQiJdDBzAXBg7NRIfK0cKePQ`

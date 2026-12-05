@@ -3065,6 +3065,24 @@
     },
     {
       "album": {
+        "name": "Natural",
+        "url": "https://open.spotify.com/album/24A6A9R4I5VRyUSxBVkr7D"
+      },
+      "artists": [
+        {
+          "name": "Florian Christl",
+          "url": "https://open.spotify.com/artist/4yanWaefFUJnIUV0aITdvV"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151411,
+      "name": "Natural",
+      "url": "https://open.spotify.com/track/4mYZ0tjiZbsFwJ1o0EeGJM"
+    },
+    {
+      "album": {
         "name": "Return to Titanic",
         "url": "https://open.spotify.com/album/1sooPZsGgiQgxSnrnji820"
       },

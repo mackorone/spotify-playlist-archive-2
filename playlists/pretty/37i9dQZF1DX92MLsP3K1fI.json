@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Sube el volumen y disfruta del pop m\u00e1s fresh! Nicole Horts en portada \u2728",
-  "num_followers": 96870,
+  "num_followers": 96875,
   "original_name": "Oye Pop",
   "owner": {
     "name": "Spotify",
@@ -427,6 +427,22 @@
     {
       "added_at": "2026-12-04 06:00:25",
       "album": {
+        "name": "Abr\u00e1zame",
+        "url": "https://open.spotify.com/album/2necl8JtJ9lUI3mXx1zv7L"
+      },
+      "artists": [
+        {
+          "name": "Siddhartha",
+          "url": "https://open.spotify.com/artist/2aqFBHOpM9uIgBpUsdq09x"
+        }
+      ],
+      "duration_ms": 184654,
+      "name": "Abr\u00e1zame",
+      "url": "https://open.spotify.com/track/3J8zlBElo97VLMiLfufyR8"
+    },
+    {
+      "added_at": "2026-12-04 06:00:25",
+      "album": {
         "name": "Soy Luna: Volver a rodar (Banda Sonora Original)",
         "url": "https://open.spotify.com/album/6glYGr5mPdY0m1vt9mzNuO"
       },
@@ -455,22 +471,6 @@
       "duration_ms": 165500,
       "name": "Jet",
       "url": "https://open.spotify.com/track/48k8Aqk90ytRKbhaRCPcc5"
-    },
-    {
-      "added_at": "2026-12-04 06:00:25",
-      "album": {
-        "name": "Abr\u00e1zame",
-        "url": "https://open.spotify.com/album/2necl8JtJ9lUI3mXx1zv7L"
-      },
-      "artists": [
-        {
-          "name": "Siddhartha",
-          "url": "https://open.spotify.com/artist/2aqFBHOpM9uIgBpUsdq09x"
-        }
-      ],
-      "duration_ms": 184654,
-      "name": "Abr\u00e1zame",
-      "url": "https://open.spotify.com/track/3J8zlBElo97VLMiLfufyR8"
     },
     {
       "added_at": "2026-12-04 06:00:25",
@@ -639,22 +639,6 @@
     {
       "added_at": "2026-12-04 06:00:25",
       "album": {
-        "name": "Palomitas en la muela",
-        "url": "https://open.spotify.com/album/7corFIHXwhyIBKHF8Co9RE"
-      },
-      "artists": [
-        {
-          "name": "ANASOF",
-          "url": "https://open.spotify.com/artist/3f8A9SF4KU1QISytS4jxDm"
-        }
-      ],
-      "duration_ms": 173547,
-      "name": "Palomitas en la muela",
-      "url": "https://open.spotify.com/track/7ItcYYRng70afXbYmypbPW"
-    },
-    {
-      "added_at": "2026-12-04 06:00:25",
-      "album": {
         "name": "fuimos felices",
         "url": "https://open.spotify.com/album/089brC1OhSSily0dlDlMVJ"
       },
@@ -671,22 +655,18 @@
     {
       "added_at": "2026-12-04 06:00:25",
       "album": {
-        "name": "La Limonada",
-        "url": "https://open.spotify.com/album/0ymOLrgHZ46f2REItckz7E"
+        "name": "Palomitas en la muela",
+        "url": "https://open.spotify.com/album/7corFIHXwhyIBKHF8Co9RE"
       },
       "artists": [
         {
-          "name": "Bacilos",
-          "url": "https://open.spotify.com/artist/1mux8L6xg2Cmrc7k0wQczl"
-        },
-        {
-          "name": "J\u00f3sean Log",
-          "url": "https://open.spotify.com/artist/1LMyTeRhjaitILs98h3MaF"
+          "name": "ANASOF",
+          "url": "https://open.spotify.com/artist/3f8A9SF4KU1QISytS4jxDm"
         }
       ],
-      "duration_ms": 217408,
-      "name": "La Limonada",
-      "url": "https://open.spotify.com/track/6puekSoUFCRJO3KXRb2o9f"
+      "duration_ms": 173547,
+      "name": "Palomitas en la muela",
+      "url": "https://open.spotify.com/track/7ItcYYRng70afXbYmypbPW"
     },
     {
       "added_at": "2026-12-04 06:00:25",
@@ -739,24 +719,8 @@
     {
       "added_at": "2026-12-04 06:00:25",
       "album": {
-        "name": "Limonar",
-        "url": "https://open.spotify.com/album/6JKiblGr9JWNYFQ5qmbuN3"
-      },
-      "artists": [
-        {
-          "name": "Greeicy",
-          "url": "https://open.spotify.com/artist/5dbaLmK5SHLLg8Z4CcTJpX"
-        }
-      ],
-      "duration_ms": 195892,
-      "name": "Limonar",
-      "url": "https://open.spotify.com/track/5A0BHKTVDwtO2X20EDiZlG"
-    },
-    {
-      "added_at": "2026-12-04 06:00:25",
-      "album": {
-        "name": "Criminal",
-        "url": "https://open.spotify.com/album/0flBtapIUqgzI4huY8BE5J"
+        "name": "La Limonada",
+        "url": "https://open.spotify.com/album/0ymOLrgHZ46f2REItckz7E"
       },
       "artists": [
         {
@@ -768,9 +732,25 @@
           "url": "https://open.spotify.com/artist/1LMyTeRhjaitILs98h3MaF"
         }
       ],
-      "duration_ms": 194511,
-      "name": "Criminal",
-      "url": "https://open.spotify.com/track/0fXICWku7upbu92G3KUURp"
+      "duration_ms": 217408,
+      "name": "La Limonada",
+      "url": "https://open.spotify.com/track/6puekSoUFCRJO3KXRb2o9f"
+    },
+    {
+      "added_at": "2026-12-04 06:00:25",
+      "album": {
+        "name": "Tal Vez",
+        "url": "https://open.spotify.com/album/6igCmPaAfJwJcoj2znkOcp"
+      },
+      "artists": [
+        {
+          "name": "Samura\u00ef",
+          "url": "https://open.spotify.com/artist/0BovidHLtM9n55WXWkApK9"
+        }
+      ],
+      "duration_ms": 238430,
+      "name": "Tal Vez",
+      "url": "https://open.spotify.com/track/2EgdZ3DJSkmonucYTgxKJO"
     },
     {
       "added_at": "2026-12-04 06:00:25",
@@ -791,6 +771,22 @@
     {
       "added_at": "2026-12-04 06:00:25",
       "album": {
+        "name": "Limonar",
+        "url": "https://open.spotify.com/album/6JKiblGr9JWNYFQ5qmbuN3"
+      },
+      "artists": [
+        {
+          "name": "Greeicy",
+          "url": "https://open.spotify.com/artist/5dbaLmK5SHLLg8Z4CcTJpX"
+        }
+      ],
+      "duration_ms": 195892,
+      "name": "Limonar",
+      "url": "https://open.spotify.com/track/5A0BHKTVDwtO2X20EDiZlG"
+    },
+    {
+      "added_at": "2026-12-04 06:00:25",
+      "album": {
         "name": "Panorama",
         "url": "https://open.spotify.com/album/4ktP2lR8aPjwFORYmyV1bD"
       },
@@ -803,6 +799,26 @@
       "duration_ms": 157007,
       "name": "No Molestar",
       "url": "https://open.spotify.com/track/2jnJDn6efkVJ99hCQUs1Ea"
+    },
+    {
+      "added_at": "2026-12-04 06:00:25",
+      "album": {
+        "name": "Criminal",
+        "url": "https://open.spotify.com/album/0flBtapIUqgzI4huY8BE5J"
+      },
+      "artists": [
+        {
+          "name": "Bacilos",
+          "url": "https://open.spotify.com/artist/1mux8L6xg2Cmrc7k0wQczl"
+        },
+        {
+          "name": "J\u00f3sean Log",
+          "url": "https://open.spotify.com/artist/1LMyTeRhjaitILs98h3MaF"
+        }
+      ],
+      "duration_ms": 194511,
+      "name": "Criminal",
+      "url": "https://open.spotify.com/track/0fXICWku7upbu92G3KUURp"
     },
     {
       "added_at": "2026-12-04 06:00:25",
@@ -835,22 +851,6 @@
       "duration_ms": 151016,
       "name": "ObsesionHada",
       "url": "https://open.spotify.com/track/5mwWrANiKqgLNf3fabdLz7"
-    },
-    {
-      "added_at": "2026-12-04 06:00:25",
-      "album": {
-        "name": "Tal Vez",
-        "url": "https://open.spotify.com/album/6igCmPaAfJwJcoj2znkOcp"
-      },
-      "artists": [
-        {
-          "name": "Samura\u00ef",
-          "url": "https://open.spotify.com/artist/0BovidHLtM9n55WXWkApK9"
-        }
-      ],
-      "duration_ms": 238430,
-      "name": "Tal Vez",
-      "url": "https://open.spotify.com/track/2EgdZ3DJSkmonucYTgxKJO"
     },
     {
       "added_at": "2026-12-04 06:00:25",
@@ -911,6 +911,26 @@
     {
       "added_at": "2026-12-04 06:00:25",
       "album": {
+        "name": "Rom\u00e1nticos An\u00f3nimos",
+        "url": "https://open.spotify.com/album/1lTc1CLdBuebYt9fojq06k"
+      },
+      "artists": [
+        {
+          "name": "DAAZ",
+          "url": "https://open.spotify.com/artist/3EmNguRllf32GJRqIKnD0C"
+        },
+        {
+          "name": "Sabino",
+          "url": "https://open.spotify.com/artist/0zgFL90nGTrH2iOMD8Vysy"
+        }
+      ],
+      "duration_ms": 218506,
+      "name": "Soy Tu Fan",
+      "url": "https://open.spotify.com/track/27BdDnKEyWDYKyEpAc86d0"
+    },
+    {
+      "added_at": "2026-12-04 06:00:25",
+      "album": {
         "name": "i Music Listen",
         "url": "https://open.spotify.com/album/01b2y2M76Q5i4iqC9Q5NtJ"
       },
@@ -943,42 +963,6 @@
     {
       "added_at": "2026-12-04 06:00:25",
       "album": {
-        "name": "la del proceso",
-        "url": "https://open.spotify.com/album/5yvkLxj4WOM7PmG8p3cArY"
-      },
-      "artists": [
-        {
-          "name": "c\u00e9ro",
-          "url": "https://open.spotify.com/artist/5AiFFE0KopBkOzEZeDbSaH"
-        }
-      ],
-      "duration_ms": 155454,
-      "name": "la del proceso",
-      "url": "https://open.spotify.com/track/2MgYu1rPCtpBvO4NRl0XuB"
-    },
-    {
-      "added_at": "2026-12-04 06:00:25",
-      "album": {
-        "name": "Rom\u00e1nticos An\u00f3nimos",
-        "url": "https://open.spotify.com/album/1lTc1CLdBuebYt9fojq06k"
-      },
-      "artists": [
-        {
-          "name": "DAAZ",
-          "url": "https://open.spotify.com/artist/3EmNguRllf32GJRqIKnD0C"
-        },
-        {
-          "name": "Sabino",
-          "url": "https://open.spotify.com/artist/0zgFL90nGTrH2iOMD8Vysy"
-        }
-      ],
-      "duration_ms": 218506,
-      "name": "Soy Tu Fan",
-      "url": "https://open.spotify.com/track/27BdDnKEyWDYKyEpAc86d0"
-    },
-    {
-      "added_at": "2026-12-04 06:00:25",
-      "album": {
         "name": "SUPERIOR",
         "url": "https://open.spotify.com/album/7Aa5Xb8P3l5DPYvn3drCCM"
       },
@@ -995,6 +979,42 @@
       "duration_ms": 191866,
       "name": "Juntos",
       "url": "https://open.spotify.com/track/6GdvsmiIeMEPnvhgrXIj7C"
+    },
+    {
+      "added_at": "2026-12-04 06:00:25",
+      "album": {
+        "name": "la del proceso",
+        "url": "https://open.spotify.com/album/5yvkLxj4WOM7PmG8p3cArY"
+      },
+      "artists": [
+        {
+          "name": "c\u00e9ro",
+          "url": "https://open.spotify.com/artist/5AiFFE0KopBkOzEZeDbSaH"
+        }
+      ],
+      "duration_ms": 155454,
+      "name": "la del proceso",
+      "url": "https://open.spotify.com/track/2MgYu1rPCtpBvO4NRl0XuB"
+    },
+    {
+      "added_at": "2026-12-04 06:00:25",
+      "album": {
+        "name": "Tal Para Cual",
+        "url": "https://open.spotify.com/album/1ItataI0UwsJRVF4ojXarM"
+      },
+      "artists": [
+        {
+          "name": "Elefante",
+          "url": "https://open.spotify.com/artist/5oYHL2SijkMY52gKIhYJNb"
+        },
+        {
+          "name": "Reyli Barba",
+          "url": "https://open.spotify.com/artist/69BUYvpG9MbjCyIZfsFdhJ"
+        }
+      ],
+      "duration_ms": 214986,
+      "name": "Tal Para Cual",
+      "url": "https://open.spotify.com/track/5KezpWrhtkuy32i9QrNldH"
     },
     {
       "added_at": "2026-12-04 06:00:25",
@@ -1043,26 +1063,6 @@
       "duration_ms": 180857,
       "name": "AMOR",
       "url": "https://open.spotify.com/track/6UUzG7YB1pmDBNbSRVzYSX"
-    },
-    {
-      "added_at": "2026-12-04 06:00:25",
-      "album": {
-        "name": "Tal Para Cual",
-        "url": "https://open.spotify.com/album/1ItataI0UwsJRVF4ojXarM"
-      },
-      "artists": [
-        {
-          "name": "Elefante",
-          "url": "https://open.spotify.com/artist/5oYHL2SijkMY52gKIhYJNb"
-        },
-        {
-          "name": "Reyli Barba",
-          "url": "https://open.spotify.com/artist/69BUYvpG9MbjCyIZfsFdhJ"
-        }
-      ],
-      "duration_ms": 214986,
-      "name": "Tal Para Cual",
-      "url": "https://open.spotify.com/track/5KezpWrhtkuy32i9QrNldH"
     },
     {
       "added_at": "2026-12-04 06:00:25",
@@ -1263,18 +1263,22 @@
     {
       "added_at": "2026-12-04 06:00:25",
       "album": {
-        "name": "Cuando Estamos Solas",
-        "url": "https://open.spotify.com/album/6yljdwX9QDrD97sdLnD5Rv"
+        "name": "Las Cosas Que Solo Se Hacen En La Noche",
+        "url": "https://open.spotify.com/album/0bThS1beZOzlV7HrfrmL4C"
       },
       "artists": [
         {
-          "name": "Jesse & Joy",
-          "url": "https://open.spotify.com/artist/1mX1TWKpNxDSAH16LgDfiR"
+          "name": "LAGOS",
+          "url": "https://open.spotify.com/artist/7uQ1D2NNHs5cUL3CLKRbia"
+        },
+        {
+          "name": "paopao",
+          "url": "https://open.spotify.com/artist/5AS4y4rlmbUYDCdg35qmI9"
         }
       ],
-      "duration_ms": 160322,
-      "name": "Cuando Estamos Solas",
-      "url": "https://open.spotify.com/track/36E5cnvLlDtNJTvfhDi5ZX"
+      "duration_ms": 181036,
+      "name": "Tulum Sin Ti",
+      "url": "https://open.spotify.com/track/4RuYga5Aoo1veuznTsrnxW"
     }
   ],
   "unique_name": "Oye Pop",

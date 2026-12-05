@@ -1,15 +1,39 @@
 {
   "description": "Your daily update of the most played tracks right now - Greece.",
-  "num_followers": 149823,
+  "num_followers": 149877,
   "original_name": "Top 50 - Greece",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MqVscAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MqZd2AAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "duration_ms": 171764,
+      "name": "MASSARI",
+      "url": "https://open.spotify.com/track/201UQwOad7OehawHN6wRr8"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "MPASTARD0S",
         "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
@@ -29,7 +53,23 @@
       "url": "https://open.spotify.com/track/4VE9u5CGKFqAcKUnXZGNMA"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "Baba Yaga",
+        "url": "https://open.spotify.com/album/0biPCWdyno3WC3wURTzZZB"
+      },
+      "artists": [
+        {
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        }
+      ],
+      "duration_ms": 150333,
+      "name": "Baba Yaga",
+      "url": "https://open.spotify.com/track/2okQ93Cd5SyqHI66rLdwDJ"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "MPASTARD0S",
         "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
@@ -49,50 +89,10 @@
       "url": "https://open.spotify.com/track/7I77ZgG8j2HforcRKrORvk"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
-        "name": "Baba Yaga",
-        "url": "https://open.spotify.com/album/0biPCWdyno3WC3wURTzZZB"
-      },
-      "artists": [
-        {
-          "name": "Light",
-          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
-        }
-      ],
-      "duration_ms": 150333,
-      "name": "Baba Yaga",
-      "url": "https://open.spotify.com/track/2okQ93Cd5SyqHI66rLdwDJ"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "Plata o Nada",
-        "url": "https://open.spotify.com/album/2WHOsHKpKToDRXuapNKCDA"
-      },
-      "artists": [
-        {
-          "name": "Bres",
-          "url": "https://open.spotify.com/artist/3KqadO00DMt4lSqyEE5CTr"
-        },
-        {
-          "name": "Light",
-          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
-        },
-        {
-          "name": "Ivan Greko",
-          "url": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
-        }
-      ],
-      "duration_ms": 196666,
-      "name": "Connect",
-      "url": "https://open.spotify.com/track/2jF7qWsCNW3sbUdYaCEJIo"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "10 (PART 2)",
-        "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
       },
       "artists": [
         {
@@ -100,40 +100,20 @@
           "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
         },
         {
-          "name": "Beyond",
-          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
-        }
-      ],
-      "duration_ms": 188000,
-      "name": "KAMIA",
-      "url": "https://open.spotify.com/track/7H1UWowk8Dd2DLu0oAQEX1"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "10 (PART 2)",
-        "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
-      },
-      "artists": [
-        {
-          "name": "TOQUEL",
-          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
-        },
-        {
-          "name": "Bloody Hawk",
-          "url": "https://open.spotify.com/artist/4NKSnDH3KS823DGnHDDDsy"
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
         },
         {
           "name": "Beyond",
           "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
         }
       ],
-      "duration_ms": 174315,
-      "name": "GEITONIA KAI TILEFONO",
-      "url": "https://open.spotify.com/track/3DqnrR1bD21LufNyXJLIsz"
+      "duration_ms": 193342,
+      "name": "AI",
+      "url": "https://open.spotify.com/track/4E8v6LbqsNOIZ55KX4elAz"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "10",
         "url": "https://open.spotify.com/album/2Gp2xWRr2pRQYGG6Zc91S0"
@@ -157,7 +137,51 @@
       "url": "https://open.spotify.com/track/1fVMxUXpzDQCBxmdn0GClq"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "Plata o Nada",
+        "url": "https://open.spotify.com/album/2WHOsHKpKToDRXuapNKCDA"
+      },
+      "artists": [
+        {
+          "name": "Bres",
+          "url": "https://open.spotify.com/artist/3KqadO00DMt4lSqyEE5CTr"
+        },
+        {
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        },
+        {
+          "name": "Ivan Greko",
+          "url": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
+        }
+      ],
+      "duration_ms": 196666,
+      "name": "Connect",
+      "url": "https://open.spotify.com/track/2jF7qWsCNW3sbUdYaCEJIo"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "10 (PART 2)",
+        "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "duration_ms": 188000,
+      "name": "KAMIA",
+      "url": "https://open.spotify.com/track/7H1UWowk8Dd2DLu0oAQEX1"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "Romeo II",
         "url": "https://open.spotify.com/album/2xKaXgSdyDa8ruGuPN0Y3e"
@@ -177,7 +201,95 @@
       "url": "https://open.spotify.com/track/7h1NvRW2thbYlh0esXXORO"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "10 (PART 2)",
+        "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "Bloody Hawk",
+          "url": "https://open.spotify.com/artist/4NKSnDH3KS823DGnHDDDsy"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "duration_ms": 174315,
+      "name": "GEITONIA KAI TILEFONO",
+      "url": "https://open.spotify.com/track/3DqnrR1bD21LufNyXJLIsz"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "duration_ms": 169384,
+      "name": "PARALLILOI DROMOI",
+      "url": "https://open.spotify.com/track/662JJnH3YRINCA8X9W7K74"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "duration_ms": 196649,
+      "name": "SIDERA",
+      "url": "https://open.spotify.com/track/4e2VswDNQxwTgDb1zxoTxc"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "I TRIED",
+        "url": "https://open.spotify.com/album/6QjDV61w6mj0M8qqQqOJfH"
+      },
+      "artists": [
+        {
+          "name": "Saske",
+          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
+        }
+      ],
+      "duration_ms": 206769,
+      "name": "ORES",
+      "url": "https://open.spotify.com/track/4rXI3GKWppbWrlBckmSkFR"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "ZORO",
         "url": "https://open.spotify.com/album/6t6bDv7wKWaO8bXnvZiNml"
@@ -197,103 +309,75 @@
       "url": "https://open.spotify.com/track/3dXIOrX6ixec2EcZsGcsjw"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
-        "name": "I TRIED",
-        "url": "https://open.spotify.com/album/6QjDV61w6mj0M8qqQqOJfH"
+        "name": "10 (PART 2)",
+        "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
       },
       "artists": [
         {
-          "name": "Saske",
-          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
-        }
-      ],
-      "duration_ms": 206769,
-      "name": "ORES",
-      "url": "https://open.spotify.com/track/4rXI3GKWppbWrlBckmSkFR"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "MPASTARD0S",
-        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
-      },
-      "artists": [
-        {
-          "name": "LEX",
-          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
         },
         {
-          "name": "Dof Twogee",
-          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
+          "name": "ObieDaz",
+          "url": "https://open.spotify.com/artist/08GTkgJXi9tedLqjbLDLCP"
         }
       ],
-      "duration_ms": 206400,
-      "name": "GENESIS",
-      "url": "https://open.spotify.com/track/7pYEw3SOZQvSxbGVzCUr45"
+      "duration_ms": 146400,
+      "name": "A$$AP",
+      "url": "https://open.spotify.com/track/7v1BQ1smP2OnG8HpaLzKkg"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
-        "name": "MPASTARD0S",
-        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
       },
       "artists": [
         {
-          "name": "LEX",
-          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
         },
         {
-          "name": "Dof Twogee",
-          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
         }
       ],
-      "duration_ms": 269375,
-      "name": "KITRINA FOTA",
-      "url": "https://open.spotify.com/track/58XNa4dIyriCfbgWiL7Trg"
+      "duration_ms": 177692,
+      "name": "TOUCHDOWN",
+      "url": "https://open.spotify.com/track/0Jy6d3qLsYR0TRcl8u04WA"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
-        "name": "Metallo",
-        "url": "https://open.spotify.com/album/3EvE2PyxJvpHnSkPx3DEQh"
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
       },
       "artists": [
         {
-          "name": "Sadam",
-          "url": "https://open.spotify.com/artist/5svarA8QyRUWetgH9ZouQq"
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
         },
         {
-          "name": "Dof Twogee",
-          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
-        }
-      ],
-      "duration_ms": 196250,
-      "name": "Metallo",
-      "url": "https://open.spotify.com/track/0BpWJbKD6OmAXO9tEpcJm0"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "MPASTARD0S",
-        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
-      },
-      "artists": [
-        {
-          "name": "LEX",
-          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
         },
         {
-          "name": "Ortiz",
-          "url": "https://open.spotify.com/artist/6nidPawoE1wPgAtFmeyXyR"
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
         }
       ],
-      "duration_ms": 206400,
-      "name": "K.F.T.N",
-      "url": "https://open.spotify.com/track/35bkJJqrUSW3Wb2GY3noGi"
+      "duration_ms": 166607,
+      "name": "MASHALLAH",
+      "url": "https://open.spotify.com/track/6APmdxSkn82DfxYPVppLNO"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "Jojo's Tapes",
         "url": "https://open.spotify.com/album/69Qw9Px7P0wKApdd8yrBo8"
@@ -317,47 +401,7 @@
       "url": "https://open.spotify.com/track/4tt8U814nIduFevXE2BfLK"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "MPASTARD0S",
-        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
-      },
-      "artists": [
-        {
-          "name": "LEX",
-          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
-        },
-        {
-          "name": "Dof Twogee",
-          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
-        }
-      ],
-      "duration_ms": 172839,
-      "name": "KAVATZODROMOI",
-      "url": "https://open.spotify.com/track/6KDixJhSfjS0C7PVUMbMj4"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "10 (PART 2)",
-        "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
-      },
-      "artists": [
-        {
-          "name": "TOQUEL",
-          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
-        },
-        {
-          "name": "ObieDaz",
-          "url": "https://open.spotify.com/artist/08GTkgJXi9tedLqjbLDLCP"
-        }
-      ],
-      "duration_ms": 146400,
-      "name": "A$$AP",
-      "url": "https://open.spotify.com/track/7v1BQ1smP2OnG8HpaLzKkg"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "Agapo Simeni",
         "url": "https://open.spotify.com/album/0pFh70IQ3015QiJ83vU49E"
@@ -373,67 +417,47 @@
       "url": "https://open.spotify.com/track/4URIs3gEDgakPiGq8bhe1G"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
-        "name": "VEGANZE",
-        "url": "https://open.spotify.com/album/3gCixeUQEUORowiAA5zVqp"
+        "name": "MPASTARD0S",
+        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
       },
       "artists": [
         {
-          "name": "FLY LO",
-          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+          "name": "LEX",
+          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
         },
         {
-          "name": "Trannos",
-          "url": "https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc"
-        },
-        {
-          "name": "BLVD",
-          "url": "https://open.spotify.com/artist/3XVSWUdVDon1RGgHdPuqzR"
+          "name": "Dof Twogee",
+          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
         }
       ],
-      "duration_ms": 191020,
-      "name": "BANANA",
-      "url": "https://open.spotify.com/track/1m79Th6iG6CQDEym2EZFOo"
+      "duration_ms": 206400,
+      "name": "GENESIS",
+      "url": "https://open.spotify.com/track/7pYEw3SOZQvSxbGVzCUr45"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
-        "name": "Romeo II",
-        "url": "https://open.spotify.com/album/2xKaXgSdyDa8ruGuPN0Y3e"
-      },
-      "artists": [
-        {
-          "name": "Light",
-          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
-        },
-        {
-          "name": "RACK",
-          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
-        }
-      ],
-      "duration_ms": 152100,
-      "name": "Katsiki",
-      "url": "https://open.spotify.com/track/1POfjcYxV9wQOErI1F8pkm"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "10 (PART 2)",
-        "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
+        "name": "10",
+        "url": "https://open.spotify.com/album/2Gp2xWRr2pRQYGG6Zc91S0"
       },
       "artists": [
         {
           "name": "TOQUEL",
           "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
         }
       ],
-      "duration_ms": 196540,
-      "name": "VACE ZELA",
-      "url": "https://open.spotify.com/track/5h9COSkzE50NuqfLlYOaWg"
+      "duration_ms": 181224,
+      "name": "KAKOS GIA SENA",
+      "url": "https://open.spotify.com/track/7kBrXPkGGmQMDmnz7Bi1Yh"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "10 (PART 2)",
         "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
@@ -457,7 +481,7 @@
       "url": "https://open.spotify.com/track/3VafqbZuWdp6W7UribBHyb"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "10",
         "url": "https://open.spotify.com/album/2Gp2xWRr2pRQYGG6Zc91S0"
@@ -468,16 +492,60 @@
           "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
         },
         {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
           "name": "Beyond",
           "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
         }
       ],
-      "duration_ms": 181224,
-      "name": "KAKOS GIA SENA",
-      "url": "https://open.spotify.com/track/7kBrXPkGGmQMDmnz7Bi1Yh"
+      "duration_ms": 174153,
+      "name": "\u20ac\u20ac\u20ac",
+      "url": "https://open.spotify.com/track/70sZnMz3WKjRW1KiiLElqG"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "MPASTARD0S",
+        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
+      },
+      "artists": [
+        {
+          "name": "LEX",
+          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
+        },
+        {
+          "name": "Dof Twogee",
+          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
+        }
+      ],
+      "duration_ms": 269375,
+      "name": "KITRINA FOTA",
+      "url": "https://open.spotify.com/track/58XNa4dIyriCfbgWiL7Trg"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "Metallo",
+        "url": "https://open.spotify.com/album/3EvE2PyxJvpHnSkPx3DEQh"
+      },
+      "artists": [
+        {
+          "name": "Sadam",
+          "url": "https://open.spotify.com/artist/5svarA8QyRUWetgH9ZouQq"
+        },
+        {
+          "name": "Dof Twogee",
+          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
+        }
+      ],
+      "duration_ms": 196250,
+      "name": "Metallo",
+      "url": "https://open.spotify.com/track/0BpWJbKD6OmAXO9tEpcJm0"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "FTES",
         "url": "https://open.spotify.com/album/1rGwjmU0OfJUdcxKti1Iy5"
@@ -497,7 +565,131 @@
       "url": "https://open.spotify.com/track/4kl42uzJjryHvWuVyptDTW"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "10 (PART 2)",
+        "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        }
+      ],
+      "duration_ms": 196540,
+      "name": "VACE ZELA",
+      "url": "https://open.spotify.com/track/5h9COSkzE50NuqfLlYOaWg"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "MPASTARD0S",
+        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
+      },
+      "artists": [
+        {
+          "name": "LEX",
+          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
+        },
+        {
+          "name": "Ortiz",
+          "url": "https://open.spotify.com/artist/6nidPawoE1wPgAtFmeyXyR"
+        }
+      ],
+      "duration_ms": 206400,
+      "name": "K.F.T.N",
+      "url": "https://open.spotify.com/track/35bkJJqrUSW3Wb2GY3noGi"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "Romeo II",
+        "url": "https://open.spotify.com/album/2xKaXgSdyDa8ruGuPN0Y3e"
+      },
+      "artists": [
+        {
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        },
+        {
+          "name": "RACK",
+          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
+        }
+      ],
+      "duration_ms": 152100,
+      "name": "Katsiki",
+      "url": "https://open.spotify.com/track/1POfjcYxV9wQOErI1F8pkm"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "duration_ms": 204999,
+      "name": "XANA",
+      "url": "https://open.spotify.com/track/0aAbIVXu83rsvVgElIj5cb"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "MPASTARD0S",
+        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
+      },
+      "artists": [
+        {
+          "name": "LEX",
+          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
+        },
+        {
+          "name": "Dof Twogee",
+          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
+        }
+      ],
+      "duration_ms": 172839,
+      "name": "KAVATZODROMOI",
+      "url": "https://open.spotify.com/track/6KDixJhSfjS0C7PVUMbMj4"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "VEGANZE",
+        "url": "https://open.spotify.com/album/3gCixeUQEUORowiAA5zVqp"
+      },
+      "artists": [
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Trannos",
+          "url": "https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc"
+        },
+        {
+          "name": "BLVD",
+          "url": "https://open.spotify.com/artist/3XVSWUdVDon1RGgHdPuqzR"
+        }
+      ],
+      "duration_ms": 191020,
+      "name": "BANANA",
+      "url": "https://open.spotify.com/track/1m79Th6iG6CQDEym2EZFOo"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "10 (PART 2)",
         "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
@@ -521,7 +713,31 @@
       "url": "https://open.spotify.com/track/63mi2Pc1CeDGjNWUn7Rn1h"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "duration_ms": 201290,
+      "name": "GIA MAS",
+      "url": "https://open.spotify.com/track/67ML09JtH9S8lsUTIW1fOq"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "BABALU",
         "url": "https://open.spotify.com/album/2T4aIbOhhyYCZThZCKkHPs"
@@ -557,51 +773,7 @@
       "url": "https://open.spotify.com/track/2XOxeGWwahnUGe8KyCBEii"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "10",
-        "url": "https://open.spotify.com/album/2Gp2xWRr2pRQYGG6Zc91S0"
-      },
-      "artists": [
-        {
-          "name": "TOQUEL",
-          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
-        },
-        {
-          "name": "FLY LO",
-          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
-        },
-        {
-          "name": "Beyond",
-          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
-        }
-      ],
-      "duration_ms": 174153,
-      "name": "\u20ac\u20ac\u20ac",
-      "url": "https://open.spotify.com/track/70sZnMz3WKjRW1KiiLElqG"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "I TRIED",
-        "url": "https://open.spotify.com/album/6QjDV61w6mj0M8qqQqOJfH"
-      },
-      "artists": [
-        {
-          "name": "Saske",
-          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
-        },
-        {
-          "name": "Eleni Foureira",
-          "url": "https://open.spotify.com/artist/39E15l8zeCDYpSZwFNX4G2"
-        }
-      ],
-      "duration_ms": 163422,
-      "name": "PARAPANO",
-      "url": "https://open.spotify.com/track/5pq1eF1UTIXzUHjDVbv32f"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "Romeo II",
         "url": "https://open.spotify.com/album/2xKaXgSdyDa8ruGuPN0Y3e"
@@ -621,75 +793,7 @@
       "url": "https://open.spotify.com/track/2lPnrDuvJUaMObjsISbGLz"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "MPASTARD0S",
-        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
-      },
-      "artists": [
-        {
-          "name": "LEX",
-          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
-        },
-        {
-          "name": "Dof Twogee",
-          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
-        }
-      ],
-      "duration_ms": 205715,
-      "name": "NERAIDA",
-      "url": "https://open.spotify.com/track/0F09tiafRD3NSCnAisUjg6"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "TO XEIS ME TA LOGIA",
-        "url": "https://open.spotify.com/album/4W0b4tMdqEXDLIoCruyvxD"
-      },
-      "artists": [
-        {
-          "name": "Kidd",
-          "url": "https://open.spotify.com/artist/1RqOmrtivmvKrfBO81j1ou"
-        },
-        {
-          "name": "Evangelia",
-          "url": "https://open.spotify.com/artist/3J7SI1JrZt43ZBlH24IqCK"
-        },
-        {
-          "name": "BLVD",
-          "url": "https://open.spotify.com/artist/3XVSWUdVDon1RGgHdPuqzR"
-        }
-      ],
-      "duration_ms": 156000,
-      "name": "TO XEIS ME TA LOGIA",
-      "url": "https://open.spotify.com/track/0cfPGas7ZMCwPv4syhadMj"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "Friday The 13th",
-        "url": "https://open.spotify.com/album/1hFAK2N8NrzGqBv73hcsDx"
-      },
-      "artists": [
-        {
-          "name": "Likeboss",
-          "url": "https://open.spotify.com/artist/5gw7flNXQt0oQ5taY1as73"
-        },
-        {
-          "name": "Kidd",
-          "url": "https://open.spotify.com/artist/1RqOmrtivmvKrfBO81j1ou"
-        },
-        {
-          "name": "Echo",
-          "url": "https://open.spotify.com/artist/0JfrxGQOdnHYZWBAtzPezD"
-        }
-      ],
-      "duration_ms": 153600,
-      "name": "APOPSE",
-      "url": "https://open.spotify.com/track/7amgtXC4JGkiUPiaDKqtY6"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "Love, Rack.",
         "url": "https://open.spotify.com/album/71OmR1jsVbmkUt0LGhZFdu"
@@ -713,27 +817,47 @@
       "url": "https://open.spotify.com/track/1Dw8iGfsiO1GhA3zMmLrkA"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
-        "name": "Ta Paidia Tis Skonis",
-        "url": "https://open.spotify.com/album/1ckk4AfCu0eToYn4HW96pX"
+        "name": "Pablona",
+        "url": "https://open.spotify.com/album/3ROXcwiopPy86F6moFhvvM"
       },
       "artists": [
         {
-          "name": "Ethismos",
-          "url": "https://open.spotify.com/artist/3us9fVKGxelK4OfEMng997"
-        },
-        {
-          "name": "Melow",
-          "url": "https://open.spotify.com/artist/6AIQTOOpTjnDu66SLPNN61"
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
         }
       ],
-      "duration_ms": 165017,
-      "name": "Ta Paidia Tis Skonis",
-      "url": "https://open.spotify.com/track/2TrY7JObDgtkXxsZbUuvHr"
+      "duration_ms": 171866,
+      "name": "Pablona",
+      "url": "https://open.spotify.com/track/1V01boZorT3QjQEa0xVUnT"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "Friday The 13th",
+        "url": "https://open.spotify.com/album/1hFAK2N8NrzGqBv73hcsDx"
+      },
+      "artists": [
+        {
+          "name": "Likeboss",
+          "url": "https://open.spotify.com/artist/5gw7flNXQt0oQ5taY1as73"
+        },
+        {
+          "name": "Kidd",
+          "url": "https://open.spotify.com/artist/1RqOmrtivmvKrfBO81j1ou"
+        },
+        {
+          "name": "Echo",
+          "url": "https://open.spotify.com/artist/0JfrxGQOdnHYZWBAtzPezD"
+        }
+      ],
+      "duration_ms": 153600,
+      "name": "APOPSE",
+      "url": "https://open.spotify.com/track/7amgtXC4JGkiUPiaDKqtY6"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "Love, Rack.",
         "url": "https://open.spotify.com/album/71OmR1jsVbmkUt0LGhZFdu"
@@ -757,7 +881,67 @@
       "url": "https://open.spotify.com/track/6tPJmvHpENCJTsp6zA13vT"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "I TRIED",
+        "url": "https://open.spotify.com/album/6QjDV61w6mj0M8qqQqOJfH"
+      },
+      "artists": [
+        {
+          "name": "Saske",
+          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
+        },
+        {
+          "name": "Eleni Foureira",
+          "url": "https://open.spotify.com/artist/39E15l8zeCDYpSZwFNX4G2"
+        }
+      ],
+      "duration_ms": 163422,
+      "name": "PARAPANO",
+      "url": "https://open.spotify.com/track/5pq1eF1UTIXzUHjDVbv32f"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "TO XEIS ME TA LOGIA",
+        "url": "https://open.spotify.com/album/4W0b4tMdqEXDLIoCruyvxD"
+      },
+      "artists": [
+        {
+          "name": "Kidd",
+          "url": "https://open.spotify.com/artist/1RqOmrtivmvKrfBO81j1ou"
+        },
+        {
+          "name": "Evangelia",
+          "url": "https://open.spotify.com/artist/3J7SI1JrZt43ZBlH24IqCK"
+        },
+        {
+          "name": "BLVD",
+          "url": "https://open.spotify.com/artist/3XVSWUdVDon1RGgHdPuqzR"
+        }
+      ],
+      "duration_ms": 156000,
+      "name": "TO XEIS ME TA LOGIA",
+      "url": "https://open.spotify.com/track/0cfPGas7ZMCwPv4syhadMj"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "Romeo II",
+        "url": "https://open.spotify.com/album/2xKaXgSdyDa8ruGuPN0Y3e"
+      },
+      "artists": [
+        {
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        }
+      ],
+      "duration_ms": 156000,
+      "name": "Idi Amin",
+      "url": "https://open.spotify.com/track/2HxQy2utAbJHfS5xBXBvsD"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "RICH BEFORE DEATH",
         "url": "https://open.spotify.com/album/3VA73ZIe1fZsf3CXyVIvdN"
@@ -785,127 +969,35 @@
       "url": "https://open.spotify.com/track/0yOqiWYx9xb1DY4cRrzPX9"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
-        "name": "LAST CHRISTMAS",
-        "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
+        "name": "WHY ALWAYS ME?",
+        "url": "https://open.spotify.com/album/0hkVhoK0vtaJhRoxBQ6Xca"
       },
       "artists": [
         {
-          "name": "Wham!",
-          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-        }
-      ],
-      "duration_ms": 262960,
-      "name": "Last Christmas",
-      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "MPASTARD0S",
-        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
-      },
-      "artists": [
-        {
-          "name": "LEX",
-          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
+          "name": "Trannos",
+          "url": "https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc"
         },
         {
-          "name": "Dof Twogee",
-          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
-        }
-      ],
-      "duration_ms": 216000,
-      "name": "GANGSTER",
-      "url": "https://open.spotify.com/track/0Sh1TEiN6I6MoqfNVZIOLw"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "Merry Christmas",
-        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
-      },
-      "artists": [
-        {
-          "name": "Mariah Carey",
-          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
-        }
-      ],
-      "duration_ms": 241562,
-      "name": "All I Want for Christmas Is You",
-      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "Pablona",
-        "url": "https://open.spotify.com/album/3ROXcwiopPy86F6moFhvvM"
-      },
-      "artists": [
-        {
-          "name": "Light",
-          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
-        }
-      ],
-      "duration_ms": 171866,
-      "name": "Pablona",
-      "url": "https://open.spotify.com/track/1V01boZorT3QjQEa0xVUnT"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "Romeo II",
-        "url": "https://open.spotify.com/album/2xKaXgSdyDa8ruGuPN0Y3e"
-      },
-      "artists": [
-        {
-          "name": "Light",
-          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
-        }
-      ],
-      "duration_ms": 156000,
-      "name": "Idi Amin",
-      "url": "https://open.spotify.com/track/2HxQy2utAbJHfS5xBXBvsD"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "MPASTARD0S",
-        "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
-      },
-      "artists": [
-        {
-          "name": "LEX",
-          "url": "https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1"
+          "name": "SKEZ",
+          "url": "https://open.spotify.com/artist/5ILWyExKu5I8poAuLyEvNH"
         },
         {
-          "name": "Dof Twogee",
-          "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "FIME",
-      "url": "https://open.spotify.com/track/2WHBuHRJwtUCmk5YJ7EG4x"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "Agapo Simeni",
-        "url": "https://open.spotify.com/album/0pFh70IQ3015QiJ83vU49E"
-      },
-      "artists": [
+          "name": "HermesHermes",
+          "url": "https://open.spotify.com/artist/5PeCMyf2BO8RlAujWP0erY"
+        },
         {
-          "name": "Giorgos Mazonakis",
-          "url": "https://open.spotify.com/artist/1gyBRbQACz4JJX2HRROigK"
+          "name": "LOSHA",
+          "url": "https://open.spotify.com/artist/5kZFsM5GvvDM9J8soKtyqB"
         }
       ],
-      "duration_ms": 211363,
-      "name": "Inopnevma Ftino",
-      "url": "https://open.spotify.com/track/62sRtKxGqaK0Nxy4LlWO47"
+      "duration_ms": 172000,
+      "name": "AGAINST ALL",
+      "url": "https://open.spotify.com/track/3klqwu80XOZBszq7TS214C"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "10 (PART 2)",
         "url": "https://open.spotify.com/album/0GBxMmpAJjIoOVc4KsSY7X"
@@ -925,91 +1017,7 @@
       "url": "https://open.spotify.com/track/1WXeoUtGzzfv22TOINnM8e"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "Love, Rack.",
-        "url": "https://open.spotify.com/album/71OmR1jsVbmkUt0LGhZFdu"
-      },
-      "artists": [
-        {
-          "name": "RACK",
-          "url": "https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe"
-        },
-        {
-          "name": "LILA",
-          "url": "https://open.spotify.com/artist/69EosSfMcqIxCMw7VeVPVC"
-        },
-        {
-          "name": "Beyond",
-          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
-        },
-        {
-          "name": "Sin Laurent",
-          "url": "https://open.spotify.com/artist/6OBgaDVTONTa4rkGpE7sVE"
-        }
-      ],
-      "duration_ms": 169485,
-      "name": "THALASSA AKRIVI",
-      "url": "https://open.spotify.com/track/4acmCWFp0K23UfX89ZqxR6"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-        "url": "https://open.spotify.com/album/1V8Qu6CwkBfYucnCWxynq8"
-      },
-      "artists": [
-        {
-          "name": "Justice",
-          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-        },
-        {
-          "name": "Tame Impala",
-          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-        },
-        {
-          "name": "SZA",
-          "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        },
-        {
-          "name": "King Gizzard & The Lizard Wizard",
-          "url": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
-        }
-      ],
-      "duration_ms": 224877,
-      "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-      "url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
-      "album": {
-        "name": "Plata o Nada",
-        "url": "https://open.spotify.com/album/2WHOsHKpKToDRXuapNKCDA"
-      },
-      "artists": [
-        {
-          "name": "Bres",
-          "url": "https://open.spotify.com/artist/3KqadO00DMt4lSqyEE5CTr"
-        },
-        {
-          "name": "Light",
-          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
-        },
-        {
-          "name": "Quervo",
-          "url": "https://open.spotify.com/artist/4SEFbvxDiWfU8ucxo1kymr"
-        }
-      ],
-      "duration_ms": 157500,
-      "name": "SUVS",
-      "url": "https://open.spotify.com/track/1ddZaWRV5VZr5JlFebNY64"
-    },
-    {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
         "name": "MPASTARD0S",
         "url": "https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h"
@@ -1024,49 +1032,57 @@
           "url": "https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX"
         }
       ],
-      "duration_ms": 172000,
-      "name": "SKIA",
-      "url": "https://open.spotify.com/track/1bzt27wgGXI8GAEgoQtupq"
+      "duration_ms": 205715,
+      "name": "NERAIDA",
+      "url": "https://open.spotify.com/track/0F09tiafRD3NSCnAisUjg6"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
-        "name": "Cocaina Marijuana",
-        "url": "https://open.spotify.com/album/4lJxvQPa5PmyZqmGvzJ5ip"
+        "name": "Agapo Simeni",
+        "url": "https://open.spotify.com/album/0pFh70IQ3015QiJ83vU49E"
       },
       "artists": [
         {
-          "name": "Roi 6/12",
-          "url": "https://open.spotify.com/artist/1yBH6dqnD6xzSeCjXp9pKm"
-        },
-        {
-          "name": "Lived",
-          "url": "https://open.spotify.com/artist/3IoxYnpv5Bkzms6liQrCLz"
+          "name": "Giorgos Mazonakis",
+          "url": "https://open.spotify.com/artist/1gyBRbQACz4JJX2HRROigK"
         }
       ],
-      "duration_ms": 210309,
-      "name": "Cocaina Marijuana",
-      "url": "https://open.spotify.com/track/7nsKK8k1I9f8mxpzg3wvYK"
+      "duration_ms": 211363,
+      "name": "Inopnevma Ftino",
+      "url": "https://open.spotify.com/track/62sRtKxGqaK0Nxy4LlWO47"
     },
     {
-      "added_at": "2026-12-03 17:13:56",
+      "added_at": "2026-12-04 14:16:57",
       "album": {
-        "name": "COUP DE GRACE",
-        "url": "https://open.spotify.com/album/6HA9Yo62lAQv2r52IbFzGX"
+        "name": "LAST CHRISTMAS",
+        "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
       },
       "artists": [
         {
-          "name": "DIFF",
-          "url": "https://open.spotify.com/artist/4rtNK25TiSGNcibilGWcQK"
-        },
-        {
-          "name": "Spize",
-          "url": "https://open.spotify.com/artist/35k7GJlhaFK7qHpOJ1JWbm"
+          "name": "Wham!",
+          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
         }
       ],
-      "duration_ms": 163831,
-      "name": "BACK",
-      "url": "https://open.spotify.com/track/2Pfy1OZP2yuCTzkKAxSbeS"
+      "duration_ms": 262960,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
+    },
+    {
+      "added_at": "2026-12-04 14:16:57",
+      "album": {
+        "name": "Merry Christmas",
+        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
+      },
+      "artists": [
+        {
+          "name": "Mariah Carey",
+          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+        }
+      ],
+      "duration_ms": 241562,
+      "name": "All I Want for Christmas Is You",
+      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
     }
   ],
   "unique_name": "Top 50 - Greece",

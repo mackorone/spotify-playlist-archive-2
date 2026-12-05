@@ -1436,7 +1436,7 @@
       ],
       "date_added": "2026-03-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 97141,
       "name": "Poh's Devotion",
       "url": "https://open.spotify.com/track/5OcUpKX9VeYwbJp6i1e3aC"
@@ -2044,6 +2044,28 @@
       "duration_ms": 567721,
       "name": "Wut IZ Style?",
       "url": "https://open.spotify.com/track/1mwMaWjLGCRehwM1f6FZdn"
+    },
+    {
+      "album": {
+        "name": "Roots Of Soul",
+        "url": "https://open.spotify.com/album/3MQm9RexAcc6GiIMAYW8ej"
+      },
+      "artists": [
+        {
+          "name": "Gabriele Poso",
+          "url": "https://open.spotify.com/artist/2yApCA4GzuGb9oDS5I5Fjp"
+        },
+        {
+          "name": "Osunlade",
+          "url": "https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195000,
+      "name": "You don't love me",
+      "url": "https://open.spotify.com/track/0EGn0qaFRLG3uwToHFZ1nt"
     },
     {
       "album": {

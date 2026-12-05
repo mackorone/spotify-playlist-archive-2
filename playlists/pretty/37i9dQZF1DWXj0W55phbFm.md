@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXj0W55phbFm.md) - [plain]
 
 > The classic trumpet players in Jazz\. Cover: Miles Davis
 
-[Spotify](https://open.spotify.com/user/spotify) - 93,262 likes - 100 songs - 10 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 93,288 likes - 100 songs - 10 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -42,8 +42,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXj0W55phbFm.md) - [plain]
 | 32 | [Work Song](https://open.spotify.com/track/03IIOmaxjRFVCunMf4SOgD) | [Nat Adderley](https://open.spotify.com/artist/7KjjSmSX5wCE1KYOerEf6D), [Bobby Timmons](https://open.spotify.com/artist/0xRqtLGIVSzXM9yg2wFMLC), [Percy Heath](https://open.spotify.com/artist/0vKbTTNdtagd8xiERj6Szb), [Sam Jones](https://open.spotify.com/artist/6ArVhrX5WE3fMuiR1D5kLV) | [Work Song](https://open.spotify.com/album/2HtCcOEDNsiPYBMiVUzEHa) | 4:15 |
 | 33 | [Blue room](https://open.spotify.com/track/7tIOwGFRTM08JdAeKOELGp) | [Chet Baker](https://open.spotify.com/artist/3rxeQlsv0Sc2nyYaZ5W71T) | [The Touch Of Your Lips](https://open.spotify.com/album/6c2YK2NhQfnN1eyVqxF5bm) | 8:40 |
 | 34 | [Rios Negroes](https://open.spotify.com/track/4oBHXN2elAXMAoFPAejMt4) | [Lester Bowie](https://open.spotify.com/artist/3r0t2sPG17gaUgXDJyJmHf) | [The Great Pretender](https://open.spotify.com/album/1oVcKNbKOPPJOixb4Wfl9Q) | 7:15 |
-| 35 | [Relaxin' with Nick](https://open.spotify.com/track/11QqXPoYDC1wLjBrVUJ6AU) | [Nicholas Payton](https://open.spotify.com/artist/3cwVFmQ6mcUoGR6ZvIPuZ4) | [Relaxin' with Nick](https://open.spotify.com/album/3FXM1Oj2O936SuRHSl6Oc6) | 7:39 |
-| 36 | [Autumn Leaves](https://open.spotify.com/track/7sCl2yfvZHChasvpuZ4muh) | [Wynton Marsalis](https://open.spotify.com/artist/375zxMmh2cSgUzFFnva0O7) | [Marsalis Standard Time \- Volume I](https://open.spotify.com/album/6tDA8wJvkFgz3UDVW0pXat) | 6:25 |
+| 35 | [Autumn Leaves](https://open.spotify.com/track/7sCl2yfvZHChasvpuZ4muh) | [Wynton Marsalis](https://open.spotify.com/artist/375zxMmh2cSgUzFFnva0O7) | [Marsalis Standard Time \- Volume I](https://open.spotify.com/album/6tDA8wJvkFgz3UDVW0pXat) | 6:25 |
+| 36 | [Relaxin' with Nick](https://open.spotify.com/track/11QqXPoYDC1wLjBrVUJ6AU) | [Nicholas Payton](https://open.spotify.com/artist/3cwVFmQ6mcUoGR6ZvIPuZ4) | [Relaxin' with Nick](https://open.spotify.com/album/3FXM1Oj2O936SuRHSl6Oc6) | 7:39 |
 | 37 | [I Should Care](https://open.spotify.com/track/4cbO7bZIfQPyHhzhe6S1c9) | [Nat Adderley](https://open.spotify.com/artist/7KjjSmSX5wCE1KYOerEf6D) | [Introducing Nat Adderley](https://open.spotify.com/album/43ZOof3094D6Uqvnj1tOUT) | 4:27 |
 | 38 | [Gilimanuk](https://open.spotify.com/track/330Ke2S95HMiuZwykzcFCW) | [Nils Petter Molvær](https://open.spotify.com/artist/2r1f1zkIjuQ7ETeJHsXpsc) | [Buoyancy](https://open.spotify.com/album/1INC2K6yyGoafXSqHrdAAv) | 3:48 |
 | 39 | [What Is This Thing Called Love](https://open.spotify.com/track/3zqVCujN4nNryzTCwLGO3G) | [Clifford Brown](https://open.spotify.com/artist/1HJHwWck1EY096ea2iPAHO), [Max Roach Quintet](https://open.spotify.com/artist/6ynifrh6ZrWXHAywnUlNV3) | [Clifford Brown And Max Roach At Basin Street \(Expanded Edition\)](https://open.spotify.com/album/6PuVuJwyxyBZXMz73teSoV) | 7:33 |

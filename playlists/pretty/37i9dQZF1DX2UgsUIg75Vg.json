@@ -1,6 +1,6 @@
 {
   "description": "Chill r&b. Cover: Don Toliver",
-  "num_followers": 2363237,
+  "num_followers": 2363200,
   "original_name": "Chilled R&B",
   "owner": {
     "name": "Spotify",
@@ -18,10 +18,14 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "USHER",
+          "url": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
         }
       ],
       "duration_ms": 151384,
-      "name": "Company Pt. 4",
+      "name": "Company Pt. 4 (feat. USHER)",
       "url": "https://open.spotify.com/track/4eUqjzjXV8qkk3rnwwE2mL"
     },
     {
@@ -510,10 +514,14 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "SZA",
+          "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
         }
       ],
       "duration_ms": 160000,
-      "name": "MSG",
+      "name": "MSG (feat. SZA)",
       "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy"
     },
     {

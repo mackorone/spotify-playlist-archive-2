@@ -1,6 +1,6 @@
 {
   "description": "Mit dieser Playlist h\u00f6rt die Party nie auf!",
-  "num_followers": 499477,
+  "num_followers": 499508,
   "original_name": "Apr\u00e8s Ski Party 2026",
   "owner": {
     "name": "Spotify",
@@ -271,22 +271,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "Atzen Musik Vol.1, 2 & 3",
-        "url": "https://open.spotify.com/album/2pP7zvSMGAWtfoPBp2tYeh"
-      },
-      "artists": [
-        {
-          "name": "Die Atzen",
-          "url": "https://open.spotify.com/artist/1huEHiP7LUQ8QJHXbzrtDu"
-        }
-      ],
-      "duration_ms": 209240,
-      "name": "Das geht ab - Wir feiern die ganze Nacht",
-      "url": "https://open.spotify.com/track/0TvcLuXOCVXQZwspgXPOZb"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Es ist Zeit",
         "url": "https://open.spotify.com/album/65fO2EMyqyJDgEiKaGfHzy"
       },
@@ -299,6 +283,22 @@
       "duration_ms": 173480,
       "name": "Tirol",
       "url": "https://open.spotify.com/track/520aS15JpyeEIPtgchSHyP"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "Atzen Musik Vol.1, 2 & 3",
+        "url": "https://open.spotify.com/album/2pP7zvSMGAWtfoPBp2tYeh"
+      },
+      "artists": [
+        {
+          "name": "Die Atzen",
+          "url": "https://open.spotify.com/artist/1huEHiP7LUQ8QJHXbzrtDu"
+        }
+      ],
+      "duration_ms": 209240,
+      "name": "Das geht ab - Wir feiern die ganze Nacht",
+      "url": "https://open.spotify.com/track/0TvcLuXOCVXQZwspgXPOZb"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -511,6 +511,22 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
+        "name": "Dachdecker",
+        "url": "https://open.spotify.com/album/6txza9JeDWBc1MhyXu5vRi"
+      },
+      "artists": [
+        {
+          "name": "Julian Sommer",
+          "url": "https://open.spotify.com/artist/77puYb4Nubacm3PAzkY1UQ"
+        }
+      ],
+      "duration_ms": 201103,
+      "name": "Dachdecker",
+      "url": "https://open.spotify.com/track/3cfI9iCdGgHTCxiZa6Q9AC"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
         "name": "WANNSEE",
         "url": "https://open.spotify.com/album/5Ha2UVoBSNGGXSD4826frF"
       },
@@ -527,22 +543,6 @@
       "duration_ms": 176470,
       "name": "WANNSEE",
       "url": "https://open.spotify.com/track/4SJf7Y079kqtWMoHYaZAyF"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
-        "name": "Dachdecker",
-        "url": "https://open.spotify.com/album/6txza9JeDWBc1MhyXu5vRi"
-      },
-      "artists": [
-        {
-          "name": "Julian Sommer",
-          "url": "https://open.spotify.com/artist/77puYb4Nubacm3PAzkY1UQ"
-        }
-      ],
-      "duration_ms": 201103,
-      "name": "Dachdecker",
-      "url": "https://open.spotify.com/track/3cfI9iCdGgHTCxiZa6Q9AC"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -599,22 +599,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "D\u00e9j\u00e0 Vu - Das Beste Von Matthias Reim",
-        "url": "https://open.spotify.com/album/7vK2CPL2kkQlpV58o1o96f"
-      },
-      "artists": [
-        {
-          "name": "Matthias Reim",
-          "url": "https://open.spotify.com/artist/3fgh28NoU2ArVdUdymvnf3"
-        }
-      ],
-      "duration_ms": 217680,
-      "name": "Verdammt Ich lieb' dich",
-      "url": "https://open.spotify.com/track/2XEwnFyQhDBHq6rFEaAOQj"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Peter Pan",
         "url": "https://open.spotify.com/album/6z3sGEQXxPO0lx5SOWGHgn"
       },
@@ -631,6 +615,22 @@
       "duration_ms": 210869,
       "name": "Peter Pan",
       "url": "https://open.spotify.com/track/5CvAzdenlzv3ImMcG7awJV"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "D\u00e9j\u00e0 Vu - Das Beste Von Matthias Reim",
+        "url": "https://open.spotify.com/album/7vK2CPL2kkQlpV58o1o96f"
+      },
+      "artists": [
+        {
+          "name": "Matthias Reim",
+          "url": "https://open.spotify.com/artist/3fgh28NoU2ArVdUdymvnf3"
+        }
+      ],
+      "duration_ms": 217680,
+      "name": "Verdammt Ich lieb' dich",
+      "url": "https://open.spotify.com/track/2XEwnFyQhDBHq6rFEaAOQj"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -695,6 +695,22 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
+        "name": "SOS",
+        "url": "https://open.spotify.com/album/21howx0bfKfbOYTNAx0yi6"
+      },
+      "artists": [
+        {
+          "name": "Julian Sommer",
+          "url": "https://open.spotify.com/artist/77puYb4Nubacm3PAzkY1UQ"
+        }
+      ],
+      "duration_ms": 205880,
+      "name": "SOS",
+      "url": "https://open.spotify.com/track/0eZ79jSIKo6SfpJ90iU3Nu"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
         "name": "OHNE DICH",
         "url": "https://open.spotify.com/album/4ojhahjUoeEdcbCaFVygXE"
       },
@@ -715,22 +731,6 @@
       "duration_ms": 181000,
       "name": "OHNE DICH",
       "url": "https://open.spotify.com/track/2zB3m7cucvTZQ7IwUtdnxM"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
-        "name": "SOS",
-        "url": "https://open.spotify.com/album/21howx0bfKfbOYTNAx0yi6"
-      },
-      "artists": [
-        {
-          "name": "Julian Sommer",
-          "url": "https://open.spotify.com/artist/77puYb4Nubacm3PAzkY1UQ"
-        }
-      ],
-      "duration_ms": 205880,
-      "name": "SOS",
-      "url": "https://open.spotify.com/track/0eZ79jSIKo6SfpJ90iU3Nu"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -791,26 +791,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "Major Tom (V\u00f6llig losgel\u00f6st)",
-        "url": "https://open.spotify.com/album/4HVGbKBUbuOFuDkhegltJC"
-      },
-      "artists": [
-        {
-          "name": "MXM",
-          "url": "https://open.spotify.com/artist/7djYTUc0FkT666VSphQci4"
-        },
-        {
-          "name": "Chris van Dutch",
-          "url": "https://open.spotify.com/artist/0BlIxK9OWzi4zordBw7tnY"
-        }
-      ],
-      "duration_ms": 240761,
-      "name": "Major Tom (V\u00f6llig losgel\u00f6st)",
-      "url": "https://open.spotify.com/track/0XPmdEHBu90jEJn2LdTGk7"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "3 x KO",
         "url": "https://open.spotify.com/album/4CWNkFagrZH9U5weIKxiuZ"
       },
@@ -831,6 +811,26 @@
       "duration_ms": 171780,
       "name": "3 x KO",
       "url": "https://open.spotify.com/track/5FzL0797FMOyNzjSE7n3lI"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "Major Tom (V\u00f6llig losgel\u00f6st)",
+        "url": "https://open.spotify.com/album/4HVGbKBUbuOFuDkhegltJC"
+      },
+      "artists": [
+        {
+          "name": "MXM",
+          "url": "https://open.spotify.com/artist/7djYTUc0FkT666VSphQci4"
+        },
+        {
+          "name": "Chris van Dutch",
+          "url": "https://open.spotify.com/artist/0BlIxK9OWzi4zordBw7tnY"
+        }
+      ],
+      "duration_ms": 240761,
+      "name": "Major Tom (V\u00f6llig losgel\u00f6st)",
+      "url": "https://open.spotify.com/track/0XPmdEHBu90jEJn2LdTGk7"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -867,22 +867,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "Karnevalsmaus",
-        "url": "https://open.spotify.com/album/3P7BTUakbhneeNQd7RLA1K"
-      },
-      "artists": [
-        {
-          "name": "Druckluft",
-          "url": "https://open.spotify.com/artist/0frz3O8M5bimsfjqGKcAL9"
-        }
-      ],
-      "duration_ms": 193884,
-      "name": "Karnevalsmaus",
-      "url": "https://open.spotify.com/track/1lIKCHfDSK5NRXtCatnsrx"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Die Nacht von Freitag auf Montag",
         "url": "https://open.spotify.com/album/7BxwSFUIIiDmHqZv6pdtt6"
       },
@@ -895,6 +879,22 @@
       "duration_ms": 178578,
       "name": "Die Nacht von Freitag auf Montag",
       "url": "https://open.spotify.com/track/0NjLgGCwHAE0KhVTALxdCb"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "Karnevalsmaus",
+        "url": "https://open.spotify.com/album/3P7BTUakbhneeNQd7RLA1K"
+      },
+      "artists": [
+        {
+          "name": "Druckluft",
+          "url": "https://open.spotify.com/artist/0frz3O8M5bimsfjqGKcAL9"
+        }
+      ],
+      "duration_ms": 193884,
+      "name": "Karnevalsmaus",
+      "url": "https://open.spotify.com/track/1lIKCHfDSK5NRXtCatnsrx"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1055,6 +1055,22 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
+        "name": "MDMA",
+        "url": "https://open.spotify.com/album/283DpmSSsjHAafXO5zfd4G"
+      },
+      "artists": [
+        {
+          "name": "Little Sis Nora",
+          "url": "https://open.spotify.com/artist/1KYt3TMGpa1LtVi0m2A0F9"
+        }
+      ],
+      "duration_ms": 128713,
+      "name": "MDMA",
+      "url": "https://open.spotify.com/track/4c1TXKNAh4yb5cb0zE3x1X"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
         "name": "Layla",
         "url": "https://open.spotify.com/album/6CL5pcCUiPeuKmI9U630l4"
       },
@@ -1071,22 +1087,6 @@
       "duration_ms": 185437,
       "name": "Layla",
       "url": "https://open.spotify.com/track/3ujiq7yK4Uan5z4876fHLK"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
-        "name": "MDMA",
-        "url": "https://open.spotify.com/album/283DpmSSsjHAafXO5zfd4G"
-      },
-      "artists": [
-        {
-          "name": "Little Sis Nora",
-          "url": "https://open.spotify.com/artist/1KYt3TMGpa1LtVi0m2A0F9"
-        }
-      ],
-      "duration_ms": 128713,
-      "name": "MDMA",
-      "url": "https://open.spotify.com/track/4c1TXKNAh4yb5cb0zE3x1X"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1143,22 +1143,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "Eine Woche wach",
-        "url": "https://open.spotify.com/album/0SrDdwbGTIpolnxcw4h3JA"
-      },
-      "artists": [
-        {
-          "name": "Mickie Krause",
-          "url": "https://open.spotify.com/artist/0cXE2SrE0M4Vn7F2NVzG6q"
-        }
-      ],
-      "duration_ms": 235899,
-      "name": "Eine Woche wach",
-      "url": "https://open.spotify.com/track/6aRlZoOO6dqXQtqq2wiQZ1"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Chaos im Kopf",
         "url": "https://open.spotify.com/album/0FIzghsHDMcpasJlE9VRdJ"
       },
@@ -1175,6 +1159,22 @@
       "duration_ms": 168750,
       "name": "Chaos im Kopf",
       "url": "https://open.spotify.com/track/1rrYKXHFlGuA9jBNoxok6C"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "Eine Woche wach",
+        "url": "https://open.spotify.com/album/0SrDdwbGTIpolnxcw4h3JA"
+      },
+      "artists": [
+        {
+          "name": "Mickie Krause",
+          "url": "https://open.spotify.com/artist/0cXE2SrE0M4Vn7F2NVzG6q"
+        }
+      ],
+      "duration_ms": 235899,
+      "name": "Eine Woche wach",
+      "url": "https://open.spotify.com/track/6aRlZoOO6dqXQtqq2wiQZ1"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1299,6 +1299,22 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
+        "name": "10 von 10",
+        "url": "https://open.spotify.com/album/51rg3umrp0IXNtrI77zEd9"
+      },
+      "artists": [
+        {
+          "name": "Julian Benz",
+          "url": "https://open.spotify.com/artist/3GiXBISwnKsyO5B37DYiMp"
+        }
+      ],
+      "duration_ms": 134924,
+      "name": "10 von 10",
+      "url": "https://open.spotify.com/track/37xCUommA4coyrL4d8Vylf"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
         "name": "WOW!",
         "url": "https://open.spotify.com/album/2M6KtlSMelRaIBneRuXeZg"
       },
@@ -1319,6 +1335,26 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
+        "name": "dersch\u00f6nstetaginmeinemleben (Harris & Ford Remix)",
+        "url": "https://open.spotify.com/album/14J700HFzzx1qgEYbWOrAY"
+      },
+      "artists": [
+        {
+          "name": "F\u00e4aschtB\u00e4nkler",
+          "url": "https://open.spotify.com/artist/5eLTULECbpoiNT8czpulxX"
+        },
+        {
+          "name": "Harris & Ford",
+          "url": "https://open.spotify.com/artist/4FDj6mh458K7m9Txwyj2rt"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "dersch\u00f6nstetaginmeinemleben - Harris & Ford Remix",
+      "url": "https://open.spotify.com/track/6mu3Fxs9NNOcaHy9vCei1h"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
         "name": "Das Album",
         "url": "https://open.spotify.com/album/3cOWgbuDqtPClEburOYqS1"
       },
@@ -1335,22 +1371,6 @@
       "duration_ms": 229733,
       "name": "Anton aus Tirol",
       "url": "https://open.spotify.com/track/2YuKyP77pidQlkxm8PuyJj"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
-        "name": "10 von 10",
-        "url": "https://open.spotify.com/album/51rg3umrp0IXNtrI77zEd9"
-      },
-      "artists": [
-        {
-          "name": "Julian Benz",
-          "url": "https://open.spotify.com/artist/3GiXBISwnKsyO5B37DYiMp"
-        }
-      ],
-      "duration_ms": 134924,
-      "name": "10 von 10",
-      "url": "https://open.spotify.com/track/37xCUommA4coyrL4d8Vylf"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1403,22 +1423,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "KALTE ZELLE POLIZEIREVIER",
-        "url": "https://open.spotify.com/album/4Sj6BLME1OVt7O0xVqUO2j"
-      },
-      "artists": [
-        {
-          "name": "Luca-Dante Spadafora",
-          "url": "https://open.spotify.com/artist/6k9e4mFFVtEAAhGdvJBtqB"
-        }
-      ],
-      "duration_ms": 144562,
-      "name": "KALTE ZELLE POLIZEIREVIER",
-      "url": "https://open.spotify.com/track/2m3pZTOBR6NeDUJYpB3pEH"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Wir eskalieren",
         "url": "https://open.spotify.com/album/2XgIdJXUCfdSJIbXAglyHA"
       },
@@ -1439,22 +1443,18 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "dersch\u00f6nstetaginmeinemleben (Harris & Ford Remix)",
-        "url": "https://open.spotify.com/album/14J700HFzzx1qgEYbWOrAY"
+        "name": "KALTE ZELLE POLIZEIREVIER",
+        "url": "https://open.spotify.com/album/4Sj6BLME1OVt7O0xVqUO2j"
       },
       "artists": [
         {
-          "name": "F\u00e4aschtB\u00e4nkler",
-          "url": "https://open.spotify.com/artist/5eLTULECbpoiNT8czpulxX"
-        },
-        {
-          "name": "Harris & Ford",
-          "url": "https://open.spotify.com/artist/4FDj6mh458K7m9Txwyj2rt"
+          "name": "Luca-Dante Spadafora",
+          "url": "https://open.spotify.com/artist/6k9e4mFFVtEAAhGdvJBtqB"
         }
       ],
-      "duration_ms": 180000,
-      "name": "dersch\u00f6nstetaginmeinemleben - Harris & Ford Remix",
-      "url": "https://open.spotify.com/track/6mu3Fxs9NNOcaHy9vCei1h"
+      "duration_ms": 144562,
+      "name": "KALTE ZELLE POLIZEIREVIER",
+      "url": "https://open.spotify.com/track/2m3pZTOBR6NeDUJYpB3pEH"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1479,26 +1479,22 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "ALDI",
-        "url": "https://open.spotify.com/album/2wwqzUmTfouQC2lw9lPvl3"
+        "name": "Erwischt",
+        "url": "https://open.spotify.com/album/2ciRsTLrxD9QfVEQ73Nj8m"
       },
       "artists": [
         {
-          "name": "Rumbombe",
-          "url": "https://open.spotify.com/artist/4sPOsh2DVuKAJWyWSQ3UyG"
+          "name": "KATI K",
+          "url": "https://open.spotify.com/artist/277dytbjtOXNnvRXf7Dyyv"
         },
         {
-          "name": "Marc Eggers",
-          "url": "https://open.spotify.com/artist/7jJXsd4MyYxs06qwrs5Wtf"
-        },
-        {
-          "name": "bozi",
-          "url": "https://open.spotify.com/artist/3qmdhCda5tK3CPIJDdblKU"
+          "name": "FiNCH",
+          "url": "https://open.spotify.com/artist/1ZyqnbV7Brg5LgyS4EZCUD"
         }
       ],
-      "duration_ms": 140818,
-      "name": "ALDI",
-      "url": "https://open.spotify.com/track/3eK5kbG3fY07qyNAgNBtv0"
+      "duration_ms": 121000,
+      "name": "Erwischt",
+      "url": "https://open.spotify.com/track/1usHG4kvIPmpuGwTGLIQaI"
     }
   ],
   "unique_name": "Apr\u00e8s Ski Party 2026",

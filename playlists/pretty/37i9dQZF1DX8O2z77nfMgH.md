@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 
 > Lo nuevo de toda Iberoamérica\. Foto: Luis Miguel.
 
-[Spotify](https://open.spotify.com/user/spotify) - 824,836 likes - 75 songs - 4 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 824,837 likes - 75 songs - 4 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 65 | [SOLA](https://open.spotify.com/track/1ESjyYMfswTA6YJ1wqvrfr) | [YOSHI](https://open.spotify.com/artist/399j7KzhXlNysKZvb55lxd), [KUINA](https://open.spotify.com/artist/2fjInVWSawW5FUnXd3QLqb) | [SOLA](https://open.spotify.com/album/0kKFdO3gQ06hlKRg7VqcpX) | 3:49 |
 | 66 | [EMBILLETAO](https://open.spotify.com/track/3jCdMAQrwmr6GHBweZYGdx) | [Esteban Rojas](https://open.spotify.com/artist/680tleL97NcpJiib89V6UU), [The Essence](https://open.spotify.com/artist/1pe9Q1b2o1PueqfqjkoT5C) | [EMBILLETAO](https://open.spotify.com/album/7Ewg0uswIocH2uOgADAUas) | 2:27 |
 | 67 | [Disfruto](https://open.spotify.com/track/1aJuSvILt0ASJ0HodzhAIs) | [Sergio Acosta](https://open.spotify.com/artist/76yOiYbsm9mQ9cPFUKWNFw), [Valka](https://open.spotify.com/artist/0nZi35gC9oUvfWsegp9VVr), [Harmoob](https://open.spotify.com/artist/67cn5quJBbSYgeeiUnOZts) | [Disfruto](https://open.spotify.com/album/63HGB07C3HVHcgmwS5gTBq) | 3:50 |
-| 68 | [This Is Colombia](https://open.spotify.com/track/31wRJHIAfUPo19icTPriCw) | [LEEB](https://open.spotify.com/artist/3OW9y2kM7N3BAEksWU2xZM), [Cimarron](https://open.spotify.com/artist/5j1NzKToU6ZSzCkuINpFbj), [Ana Veydó](https://open.spotify.com/artist/0yo6Q0SVkKKRhOjvZpaanC) | [This Is Colombia](https://open.spotify.com/album/78uFWmt0oa43XX0kXl5vLg) | 2:51 |
+| 68 | [THIS IS COLOMBIA](https://open.spotify.com/track/31wRJHIAfUPo19icTPriCw) | [LEEB](https://open.spotify.com/artist/3OW9y2kM7N3BAEksWU2xZM), [Cimarron](https://open.spotify.com/artist/5j1NzKToU6ZSzCkuINpFbj), [Ana Veydó](https://open.spotify.com/artist/0yo6Q0SVkKKRhOjvZpaanC) | [THIS IS COLOMBIA](https://open.spotify.com/album/78uFWmt0oa43XX0kXl5vLg) | 2:51 |
 | 69 | [Otro Capítulo](https://open.spotify.com/track/3BtKbbUJrlyoPDdoh1ndcZ) | [Maía](https://open.spotify.com/artist/1IKP8dm7pmlkZS4V4MzKkI), [Marbelle](https://open.spotify.com/artist/3UMc63PbdGvuOzUk0Gd1Fg) | [Otro Capítulo](https://open.spotify.com/album/2nsHqVQ6RkRcHBorIqok5d) | 3:15 |
 | 70 | [SOLO QUIERO TUS BESOS](https://open.spotify.com/track/5cpDHKlrXTG4ROfR985X7H) | [Irepelusa](https://open.spotify.com/artist/3KaNWDYObY73SDpcZBRzuw) | [SOLO QUIERO TUS BESOS](https://open.spotify.com/album/5a8dcV1nmTI3g3TlD2dxBM) | 3:06 |
 | 71 | [Barú](https://open.spotify.com/track/0tFYP5TZGWElsxiSLHDKg4) | [Lil Silvio](https://open.spotify.com/artist/0iEsMMMvNaDBX3l61sRkok) | [Barú](https://open.spotify.com/album/1YkJi2xJmuBVJ7rzlcyhC0) | 2:46 |

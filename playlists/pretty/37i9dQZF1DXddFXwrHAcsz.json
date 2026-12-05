@@ -1,6 +1,6 @@
 {
   "description": "Beste Nederlandstalige songs uit de 80's! Cover: Andr\u00e9 Hazes",
-  "num_followers": 77801,
+  "num_followers": 77821,
   "original_name": "80's Nederlandstalig",
   "owner": {
     "name": "Spotify",
@@ -331,22 +331,6 @@
     {
       "added_at": "2022-10-11 07:08:55",
       "album": {
-        "name": "Monsterhits",
-        "url": "https://open.spotify.com/album/5qmW8BY18VtDOBhYDSFwY5"
-      },
-      "artists": [
-        {
-          "name": "V.O.F. De Kunst",
-          "url": "https://open.spotify.com/artist/3iAS2g4qFW5aHDv4fOtXGl"
-        }
-      ],
-      "duration_ms": 246840,
-      "name": "Een Kopje Koffie",
-      "url": "https://open.spotify.com/track/7oIj1naWSVgDmruBrkT3Cw"
-    },
-    {
-      "added_at": "2022-10-11 07:08:55",
-      "album": {
         "name": "Nu En Dan - 30 Jaar Herman Van Veen",
         "url": "https://open.spotify.com/album/1UiyBdABOkEMxydH963pq5"
       },
@@ -359,6 +343,22 @@
       "duration_ms": 205813,
       "name": "Toveren",
       "url": "https://open.spotify.com/track/2NDJAS0IlvK0UswjMzsac5"
+    },
+    {
+      "added_at": "2022-10-11 07:08:55",
+      "album": {
+        "name": "Monsterhits",
+        "url": "https://open.spotify.com/album/5qmW8BY18VtDOBhYDSFwY5"
+      },
+      "artists": [
+        {
+          "name": "V.O.F. De Kunst",
+          "url": "https://open.spotify.com/artist/3iAS2g4qFW5aHDv4fOtXGl"
+        }
+      ],
+      "duration_ms": 246840,
+      "name": "Een Kopje Koffie",
+      "url": "https://open.spotify.com/track/7oIj1naWSVgDmruBrkT3Cw"
     },
     {
       "added_at": "2022-10-11 07:08:55",
@@ -655,6 +655,86 @@
     {
       "added_at": "2022-10-11 07:08:55",
       "album": {
+        "name": "Smartlappen Top 100 - Deel 2",
+        "url": "https://open.spotify.com/album/2vmDDtUfBv1HUS1RxeHgtv"
+      },
+      "artists": [
+        {
+          "name": "Angelique",
+          "url": "https://open.spotify.com/artist/5Wc9qBtVXUCDU44qtXDymm"
+        }
+      ],
+      "duration_ms": 183866,
+      "name": "Een Beetje Geld Voor Een Beetje Liefde",
+      "url": "https://open.spotify.com/track/5Qp9zzVMWSLfrPokMUa8Px"
+    },
+    {
+      "added_at": "2022-10-11 07:08:55",
+      "album": {
+        "name": "Het Beste Van Peter Koelewijn",
+        "url": "https://open.spotify.com/album/5wJr8xACqUiUhBQafHkGB2"
+      },
+      "artists": [
+        {
+          "name": "Peter Koelewijn",
+          "url": "https://open.spotify.com/artist/3oavnC2N25caTse16Gj8HR"
+        }
+      ],
+      "duration_ms": 309000,
+      "name": "Klap Maar In Je Handen",
+      "url": "https://open.spotify.com/track/6qjS0AfAhbVpW122MWHvaR"
+    },
+    {
+      "added_at": "2022-10-11 07:08:55",
+      "album": {
+        "name": "Hard Voor Weinig (20 singles)",
+        "url": "https://open.spotify.com/album/7wvQAqYh8vDvXRscEuxjVt"
+      },
+      "artists": [
+        {
+          "name": "The Amazing Stroopwafels",
+          "url": "https://open.spotify.com/artist/4j32y3UVJaypInH9lOKcZ4"
+        }
+      ],
+      "duration_ms": 208026,
+      "name": "Oude Maasweg",
+      "url": "https://open.spotify.com/track/02utYejOAb0Pw7r4tkbfOu"
+    },
+    {
+      "added_at": "2022-10-11 07:08:55",
+      "album": {
+        "name": "Hazes 100",
+        "url": "https://open.spotify.com/album/0gCT4Y1EUY4XrlWvCE462K"
+      },
+      "artists": [
+        {
+          "name": "Andre Hazes",
+          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+        }
+      ],
+      "duration_ms": 167533,
+      "name": "Zeg Maar Niets Meer",
+      "url": "https://open.spotify.com/track/1YEUqTuDGVNVt9d6eDMSF8"
+    },
+    {
+      "added_at": "2022-10-11 07:08:55",
+      "album": {
+        "name": "Alle 40 Goed",
+        "url": "https://open.spotify.com/album/1mUYDIiCsQwg6B7HgxRoIR"
+      },
+      "artists": [
+        {
+          "name": "De Dijk",
+          "url": "https://open.spotify.com/artist/4jFkB3Lzjku9SFKUTP33WV"
+        }
+      ],
+      "duration_ms": 268640,
+      "name": "Dansen Op De Vulkaan",
+      "url": "https://open.spotify.com/track/3ME8xqtIl1nHWJIUGP39l9"
+    },
+    {
+      "added_at": "2022-10-11 07:08:55",
+      "album": {
         "name": "Het Beste Van Rob de Nijs",
         "url": "https://open.spotify.com/album/58vsFzEznEkpo2aHRKRzZa"
       },
@@ -691,82 +771,18 @@
     {
       "added_at": "2022-10-11 07:08:55",
       "album": {
-        "name": "Hazes 100",
-        "url": "https://open.spotify.com/album/0gCT4Y1EUY4XrlWvCE462K"
+        "name": "De Beste Carnaval Hits Ooit",
+        "url": "https://open.spotify.com/album/4xKGHN5JhHuaKsEN77g25r"
       },
       "artists": [
         {
-          "name": "Andre Hazes",
-          "url": "https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY"
+          "name": "De Leidse Sleutelgaten",
+          "url": "https://open.spotify.com/artist/0EzfzcSiRKGHXSJIQFECEN"
         }
       ],
-      "duration_ms": 167533,
-      "name": "Zeg Maar Niets Meer",
-      "url": "https://open.spotify.com/track/1YEUqTuDGVNVt9d6eDMSF8"
-    },
-    {
-      "added_at": "2022-10-11 07:08:55",
-      "album": {
-        "name": "Het Beste Van Peter Koelewijn",
-        "url": "https://open.spotify.com/album/5wJr8xACqUiUhBQafHkGB2"
-      },
-      "artists": [
-        {
-          "name": "Peter Koelewijn",
-          "url": "https://open.spotify.com/artist/3oavnC2N25caTse16Gj8HR"
-        }
-      ],
-      "duration_ms": 309000,
-      "name": "Klap Maar In Je Handen",
-      "url": "https://open.spotify.com/track/6qjS0AfAhbVpW122MWHvaR"
-    },
-    {
-      "added_at": "2022-10-11 07:08:55",
-      "album": {
-        "name": "Alle 40 Goed",
-        "url": "https://open.spotify.com/album/1mUYDIiCsQwg6B7HgxRoIR"
-      },
-      "artists": [
-        {
-          "name": "De Dijk",
-          "url": "https://open.spotify.com/artist/4jFkB3Lzjku9SFKUTP33WV"
-        }
-      ],
-      "duration_ms": 268640,
-      "name": "Dansen Op De Vulkaan",
-      "url": "https://open.spotify.com/track/3ME8xqtIl1nHWJIUGP39l9"
-    },
-    {
-      "added_at": "2022-10-11 07:08:55",
-      "album": {
-        "name": "Smartlappen Top 100 - Deel 2",
-        "url": "https://open.spotify.com/album/2vmDDtUfBv1HUS1RxeHgtv"
-      },
-      "artists": [
-        {
-          "name": "Angelique",
-          "url": "https://open.spotify.com/artist/5Wc9qBtVXUCDU44qtXDymm"
-        }
-      ],
-      "duration_ms": 183866,
-      "name": "Een Beetje Geld Voor Een Beetje Liefde",
-      "url": "https://open.spotify.com/track/5Qp9zzVMWSLfrPokMUa8Px"
-    },
-    {
-      "added_at": "2022-10-11 07:08:55",
-      "album": {
-        "name": "Hard Voor Weinig (20 singles)",
-        "url": "https://open.spotify.com/album/7wvQAqYh8vDvXRscEuxjVt"
-      },
-      "artists": [
-        {
-          "name": "The Amazing Stroopwafels",
-          "url": "https://open.spotify.com/artist/4j32y3UVJaypInH9lOKcZ4"
-        }
-      ],
-      "duration_ms": 208026,
-      "name": "Oude Maasweg",
-      "url": "https://open.spotify.com/track/02utYejOAb0Pw7r4tkbfOu"
+      "duration_ms": 165128,
+      "name": "Joke Stop Toch Met Koken",
+      "url": "https://open.spotify.com/track/7DL2hb41CIMNyCsA51euTZ"
     },
     {
       "added_at": "2022-10-11 07:08:55",
@@ -783,22 +799,6 @@
       "duration_ms": 229706,
       "name": "Diep In Mijn Hart",
       "url": "https://open.spotify.com/track/4naWA5coCt4fpzD8K6dSuw"
-    },
-    {
-      "added_at": "2022-10-11 07:08:55",
-      "album": {
-        "name": "De Beste Carnaval Hits Ooit",
-        "url": "https://open.spotify.com/album/4xKGHN5JhHuaKsEN77g25r"
-      },
-      "artists": [
-        {
-          "name": "De Leidse Sleutelgaten",
-          "url": "https://open.spotify.com/artist/0EzfzcSiRKGHXSJIQFECEN"
-        }
-      ],
-      "duration_ms": 165128,
-      "name": "Joke Stop Toch Met Koken",
-      "url": "https://open.spotify.com/track/7DL2hb41CIMNyCsA51euTZ"
     },
     {
       "added_at": "2022-10-11 07:08:55",

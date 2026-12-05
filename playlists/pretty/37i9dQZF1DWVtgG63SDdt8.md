@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 
 > This week's best new tracks of all Christian, Gospel, Worship & Inspirational music genres! Cover: Ellie Holcomb
 
-[Spotify](https://open.spotify.com/user/spotify) - 376,962 likes - 100 songs - 7 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 377,043 likes - 100 songs - 7 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 | 19 | [Overcome](https://open.spotify.com/track/5jIC7QBLFjWzNqg9vai4Su) | [Myshaan](https://open.spotify.com/artist/0gVfAlaeZLxf89TRVWW3ZN), [Signature Choir](https://open.spotify.com/artist/5CVBpHa9V6xL4fGQiSrR5u) | [Overcome](https://open.spotify.com/album/3qYvPRTbs2HprkZxJzEkYB) | 2:58 |
 | 20 | [Superhero](https://open.spotify.com/track/11AYjKAEkdKGULvXwAZJeI) | [Justin Radford](https://open.spotify.com/artist/2yBPNNYq6kcnU1DZTlzinV) | [Superhero](https://open.spotify.com/album/5bZKoW6mjQwflR8Qkm6At9) | 2:42 |
 | 21 | [Giving It All](https://open.spotify.com/track/6RAgzLncTp2i0tnulfQGKo) | [Nieman](https://open.spotify.com/artist/4SwV4H2atecTIdXKyLfSfR), [May Angeles](https://open.spotify.com/artist/3QnnsnDjUGYX8cYQuub0eh), [Bishop](https://open.spotify.com/artist/6FEK2Dx9aGGEdrvqOf62fX) | [Giving It All](https://open.spotify.com/album/0VUDzDQHnfEN7lHzeX0F98) | 4:10 |
-| 22 | [All of Me](https://open.spotify.com/track/0gcrxo8Xr8uateq8T0DLUK) | [Fridayy](https://open.spotify.com/artist/7sP4SQ0WY6jfps1I19Ot7i) | [Collect & Praise \(Original Series Soundtrack\)](https://open.spotify.com/album/7Ky7v5YYRs5cpmbWV90XvD) | 2:40 |
+| 22 | [All of Me](https://open.spotify.com/track/0gcrxo8Xr8uateq8T0DLUK) | [Druski](https://open.spotify.com/artist/4QXUDhKn7oIyfnaNEBkrkY), [Fridayy](https://open.spotify.com/artist/7sP4SQ0WY6jfps1I19Ot7i) | [Collect & Praise \(Original Series Soundtrack\)](https://open.spotify.com/album/7Ky7v5YYRs5cpmbWV90XvD) | 2:40 |
 | 23 | [TOTAL PRAISE \- ATL MIX](https://open.spotify.com/track/3JhsaO4UnJzlAOHjK7McVc) | [Travis Malloy](https://open.spotify.com/artist/3ocM2ShYflYZN614gOEGbs) | [TOTAL PRAISE \(ATL MIX\)](https://open.spotify.com/album/58845Fkx13jorxI1HB3Jgj) | 3:12 |
 | 24 | [INVITATION ONLY](https://open.spotify.com/track/23qbFhnpzKihqOaYUVTOpo) | [IMRHAN](https://open.spotify.com/artist/1q4putin60VdRXfDSTl5f3) | [INVITATION ONLY](https://open.spotify.com/album/6RXgaQZ81Rs4CCGoeLETnu) | 3:12 |
 | 25 | [Bless The Lord](https://open.spotify.com/track/483CvM2t7oxQJgqI0bYuEG) | [Dj Penny](https://open.spotify.com/artist/0m8Pugts84dRwQV3sYSJuY), [Sammy Sas](https://open.spotify.com/artist/6Kz5VJW0MekzAD8lHckzEv), [De Stanley Brothers](https://open.spotify.com/artist/5QcpMCOrA4nVxileunNZD3) | [Bless The Lord](https://open.spotify.com/album/2z7FVRU7HNHfbxPozU7cjW) | 2:36 |

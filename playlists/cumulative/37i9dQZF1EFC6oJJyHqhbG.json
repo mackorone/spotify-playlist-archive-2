@@ -2136,10 +2136,32 @@
       ],
       "date_added": "2024-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 176162,
       "name": "Play With Fire",
       "url": "https://open.spotify.com/track/0hsKN2eNws8lHL7h3Pdof6"
+    },
+    {
+      "album": {
+        "name": "Play With Fire (feat. Frances Forever)",
+        "url": "https://open.spotify.com/album/75mqQgjafxqZIwypeugZwK"
+      },
+      "artists": [
+        {
+          "name": "Tessa Violet",
+          "url": "https://open.spotify.com/artist/5DD5GZd4ElmQTy9NleMvKJ"
+        },
+        {
+          "name": "Frances Forever",
+          "url": "https://open.spotify.com/artist/5uuqghaOBgtv92jDyDveQl"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236416,
+      "name": "Play With Fire (feat. Frances Forever)",
+      "url": "https://open.spotify.com/track/7LyGoh4umDLZgIlLYSzO1t"
     },
     {
       "album": {

@@ -1,12 +1,12 @@
 {
   "description": "Recent hits and new songs from your fave artists. Cover: Jamie Miller",
-  "num_followers": 957239,
+  "num_followers": 957297,
   "original_name": "Just Good Music",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMB2GjCuDeT/6oO0/G1zdFvLBug6",
+  "snapshot_id": "AAAAAMPmEnAfnHlbBYtFide3ZHJoFhh+",
   "tracks": [
     {
       "added_at": "2026-08-21 04:02:41",
@@ -169,6 +169,26 @@
       "url": "https://open.spotify.com/track/2haRBhKu8xM9fpV9CboS0w"
     },
     {
+      "added_at": "2026-10-02 04:00:57",
+      "album": {
+        "name": "Draw You Out",
+        "url": "https://open.spotify.com/album/6AAZV1VyL6Y6HC4hbPg3Cr"
+      },
+      "artists": [
+        {
+          "name": "Noah Kahan",
+          "url": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
+        },
+        {
+          "name": "The Hunger Games",
+          "url": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
+        }
+      ],
+      "duration_ms": 255984,
+      "name": "Draw You Out - From The Hunger Games: Sunrise on the Reaping - The Album",
+      "url": "https://open.spotify.com/track/5KTcGJKm4HgLhLt8Tc7EQ5"
+    },
+    {
       "added_at": "2026-10-16 04:01:43",
       "album": {
         "name": "Lies (feat. Lana Del Rey)",
@@ -221,6 +241,22 @@
       "url": "https://open.spotify.com/track/2EKRvcVCzYfamZCUWdYBJk"
     },
     {
+      "added_at": "2026-12-04 16:13:16",
+      "album": {
+        "name": "Lovesick Lounge",
+        "url": "https://open.spotify.com/album/0OqBFqUW3RgEcjyZTSmhyJ"
+      },
+      "artists": [
+        {
+          "name": "Spencer Sutherland",
+          "url": "https://open.spotify.com/artist/6mjz3NMhNE5SK7GsbJIg6C"
+        }
+      ],
+      "duration_ms": 192421,
+      "name": "Lovesick Lounge",
+      "url": "https://open.spotify.com/track/64sKMwZEfHSx79NeOSx5ES"
+    },
+    {
       "added_at": "2026-10-23 04:12:14",
       "album": {
         "name": "Tom and Jerry",
@@ -253,24 +289,20 @@
       "url": "https://open.spotify.com/track/23aN2ayUPGtpoox5n3eeyG"
     },
     {
-      "added_at": "2026-10-02 04:00:57",
+      "added_at": "2026-11-09 19:31:56",
       "album": {
-        "name": "Draw You Out",
-        "url": "https://open.spotify.com/album/6AAZV1VyL6Y6HC4hbPg3Cr"
+        "name": "Lonely Guy",
+        "url": "https://open.spotify.com/album/0RuMs1QX1Koe3oAGxmMLrT"
       },
       "artists": [
         {
-          "name": "Noah Kahan",
-          "url": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
-        },
-        {
-          "name": "The Hunger Games",
-          "url": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
+          "name": "Tiger Lewis",
+          "url": "https://open.spotify.com/artist/6NYQeyZWzbSRcNFwOStLoN"
         }
       ],
-      "duration_ms": 255984,
-      "name": "Draw You Out - From The Hunger Games: Sunrise on the Reaping - The Album",
-      "url": "https://open.spotify.com/track/5KTcGJKm4HgLhLt8Tc7EQ5"
+      "duration_ms": 169040,
+      "name": "Lonely Guy",
+      "url": "https://open.spotify.com/track/1sd7RBCgu3CbV8QiiB7jn0"
     },
     {
       "added_at": "2026-09-25 04:03:24",
@@ -321,20 +353,20 @@
       "url": "https://open.spotify.com/track/2uSgEGeb0j2xQiqj7wA2xm"
     },
     {
-      "added_at": "2026-11-09 19:31:56",
+      "added_at": "2026-12-04 18:18:05",
       "album": {
-        "name": "Lonely Guy",
-        "url": "https://open.spotify.com/album/0RuMs1QX1Koe3oAGxmMLrT"
+        "name": "signs of the season",
+        "url": "https://open.spotify.com/album/4XSgCTUm6qKfaX4YfSKnvN"
       },
       "artists": [
         {
-          "name": "Tiger Lewis",
-          "url": "https://open.spotify.com/artist/6NYQeyZWzbSRcNFwOStLoN"
+          "name": "This New Light",
+          "url": "https://open.spotify.com/artist/6A6Iy2NAlSomrHjx13YumR"
         }
       ],
-      "duration_ms": 169040,
-      "name": "Lonely Guy",
-      "url": "https://open.spotify.com/track/1sd7RBCgu3CbV8QiiB7jn0"
+      "duration_ms": 231000,
+      "name": "signs of the season",
+      "url": "https://open.spotify.com/track/160BqDZ5WZdv65J1MSH7SO"
     },
     {
       "added_at": "2026-11-25 05:04:19",
@@ -353,6 +385,22 @@
       "url": "https://open.spotify.com/track/4QtsEj52kEsbCn2SgyKzlK"
     },
     {
+      "added_at": "2026-11-13 05:02:16",
+      "album": {
+        "name": "Soft",
+        "url": "https://open.spotify.com/album/2gfh9js0PqxJnWctC4au5k"
+      },
+      "artists": [
+        {
+          "name": "LANY",
+          "url": "https://open.spotify.com/artist/49tQo2QULno7gxHutgccqF"
+        }
+      ],
+      "duration_ms": 183803,
+      "name": "Stuck",
+      "url": "https://open.spotify.com/track/0GfWxo8gFJKgQ96tBrq3qo"
+    },
+    {
       "added_at": "2026-07-24 04:02:42",
       "album": {
         "name": "Visitor",
@@ -369,20 +417,68 @@
       "url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe"
     },
     {
-      "added_at": "2026-11-13 05:02:16",
+      "added_at": "2026-12-04 15:17:37",
       "album": {
-        "name": "Guts",
-        "url": "https://open.spotify.com/album/5BVWDl6DMXN7IgbzTqnFud"
+        "name": "Scala",
+        "url": "https://open.spotify.com/album/1GkQOScwNqxj5Lhpt4iqgy"
       },
       "artists": [
         {
-          "name": "Lauv",
-          "url": "https://open.spotify.com/artist/5JZ7CnR6gTvEMKX4g70Amv"
+          "name": "Everything But The Girl",
+          "url": "https://open.spotify.com/artist/13ccXrK7AmXb4TddMkE7jy"
         }
       ],
-      "duration_ms": 172039,
-      "name": "Guts",
-      "url": "https://open.spotify.com/track/7CcsXTN6c7DOkF2JOmdC71"
+      "duration_ms": 201533,
+      "name": "Scala",
+      "url": "https://open.spotify.com/track/1U4lEylsCne4GKNndGv8d8"
+    },
+    {
+      "added_at": "2026-10-23 04:12:14",
+      "album": {
+        "name": "Waiting for love",
+        "url": "https://open.spotify.com/album/5uXan79uluUOJ3PmTfnuqr"
+      },
+      "artists": [
+        {
+          "name": "My Marianne",
+          "url": "https://open.spotify.com/artist/26a4tbq9f4QZCHArsoQkWn"
+        }
+      ],
+      "duration_ms": 138000,
+      "name": "Waiting for love",
+      "url": "https://open.spotify.com/track/7Bd9L0NkPH6nJwhnNvq07X"
+    },
+    {
+      "added_at": "2026-10-16 04:01:43",
+      "album": {
+        "name": "The Girl Of Your Dreams",
+        "url": "https://open.spotify.com/album/03HD0ohJOvejRoesXWKZFl"
+      },
+      "artists": [
+        {
+          "name": "Ashe",
+          "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
+        }
+      ],
+      "duration_ms": 220682,
+      "name": "Always September",
+      "url": "https://open.spotify.com/track/5U4HnKtAOz1M4Ummldonu7"
+    },
+    {
+      "added_at": "2026-11-13 05:02:16",
+      "album": {
+        "name": "Weight Of The Feather",
+        "url": "https://open.spotify.com/album/2Uu75DHRs4yiEleO5vt02o"
+      },
+      "artists": [
+        {
+          "name": "Kingfishr",
+          "url": "https://open.spotify.com/artist/6c2qQFq3xfxFJndX6wSe4f"
+        }
+      ],
+      "duration_ms": 153780,
+      "name": "Weight Of The Feather",
+      "url": "https://open.spotify.com/track/2uGTpK30J70bJWI69P5ddK"
     },
     {
       "added_at": "2026-11-09 19:31:56",
@@ -403,18 +499,18 @@
     {
       "added_at": "2026-11-13 05:02:16",
       "album": {
-        "name": "Soft",
-        "url": "https://open.spotify.com/album/2gfh9js0PqxJnWctC4au5k"
+        "name": "Guts",
+        "url": "https://open.spotify.com/album/5BVWDl6DMXN7IgbzTqnFud"
       },
       "artists": [
         {
-          "name": "LANY",
-          "url": "https://open.spotify.com/artist/49tQo2QULno7gxHutgccqF"
+          "name": "Lauv",
+          "url": "https://open.spotify.com/artist/5JZ7CnR6gTvEMKX4g70Amv"
         }
       ],
-      "duration_ms": 183803,
-      "name": "Stuck",
-      "url": "https://open.spotify.com/track/0GfWxo8gFJKgQ96tBrq3qo"
+      "duration_ms": 172039,
+      "name": "Guts",
+      "url": "https://open.spotify.com/track/7CcsXTN6c7DOkF2JOmdC71"
     },
     {
       "added_at": "2026-11-13 05:02:16",
@@ -465,22 +561,6 @@
       "url": "https://open.spotify.com/track/4JZN0ox5209m96xs5Awbet"
     },
     {
-      "added_at": "2026-10-23 04:12:14",
-      "album": {
-        "name": "Waiting for love",
-        "url": "https://open.spotify.com/album/5uXan79uluUOJ3PmTfnuqr"
-      },
-      "artists": [
-        {
-          "name": "My Marianne",
-          "url": "https://open.spotify.com/artist/26a4tbq9f4QZCHArsoQkWn"
-        }
-      ],
-      "duration_ms": 138000,
-      "name": "Waiting for love",
-      "url": "https://open.spotify.com/track/7Bd9L0NkPH6nJwhnNvq07X"
-    },
-    {
       "added_at": "2026-10-30 04:26:58",
       "album": {
         "name": "My Guy (with Jacob Lusk)",
@@ -515,22 +595,6 @@
       "duration_ms": 229025,
       "name": "Up and Down a Mountain",
       "url": "https://open.spotify.com/track/0FknOu4D8csA7MLxBE7L9K"
-    },
-    {
-      "added_at": "2026-10-16 04:01:43",
-      "album": {
-        "name": "The Girl Of Your Dreams",
-        "url": "https://open.spotify.com/album/03HD0ohJOvejRoesXWKZFl"
-      },
-      "artists": [
-        {
-          "name": "Ashe",
-          "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
-        }
-      ],
-      "duration_ms": 220682,
-      "name": "Always September",
-      "url": "https://open.spotify.com/track/5U4HnKtAOz1M4Ummldonu7"
     },
     {
       "added_at": "2026-09-25 04:03:24",
@@ -599,22 +663,6 @@
       "duration_ms": 213690,
       "name": "Perfect Man",
       "url": "https://open.spotify.com/track/6Gf8utzDFG6eImqetkF0Px"
-    },
-    {
-      "added_at": "2026-11-13 05:02:16",
-      "album": {
-        "name": "Weight Of The Feather",
-        "url": "https://open.spotify.com/album/2Uu75DHRs4yiEleO5vt02o"
-      },
-      "artists": [
-        {
-          "name": "Kingfishr",
-          "url": "https://open.spotify.com/artist/6c2qQFq3xfxFJndX6wSe4f"
-        }
-      ],
-      "duration_ms": 153780,
-      "name": "Weight Of The Feather",
-      "url": "https://open.spotify.com/track/2uGTpK30J70bJWI69P5ddK"
     },
     {
       "added_at": "2026-10-02 04:00:57",
@@ -749,22 +797,6 @@
       "url": "https://open.spotify.com/track/3Ln4JSpTO4Zc7oRinGsp4k"
     },
     {
-      "added_at": "2026-10-02 04:00:57",
-      "album": {
-        "name": "Spotlight",
-        "url": "https://open.spotify.com/album/7D3e5oMPiVHQIU2i9cJRpu"
-      },
-      "artists": [
-        {
-          "name": "Mergui",
-          "url": "https://open.spotify.com/artist/6grXi1oBW9ayoP4FTt4r2Z"
-        }
-      ],
-      "duration_ms": 153960,
-      "name": "Spotlight",
-      "url": "https://open.spotify.com/track/5OQkCJ8bwovqGddTM779iY"
-    },
-    {
       "added_at": "2026-10-16 04:01:43",
       "album": {
         "name": "Jamie MacDonald (Deluxe)",
@@ -799,22 +831,6 @@
       "duration_ms": 192200,
       "name": "Shipwrecked",
       "url": "https://open.spotify.com/track/5geDH5qB7P6lT5VJwkcJLa"
-    },
-    {
-      "added_at": "2026-10-09 04:00:53",
-      "album": {
-        "name": "Lucky Nights",
-        "url": "https://open.spotify.com/album/528nQJE99fdvkqjDjXM5iq"
-      },
-      "artists": [
-        {
-          "name": "Sydney Ross Mitchell",
-          "url": "https://open.spotify.com/artist/6ehbjKYJwaDdHpiw52vdGr"
-        }
-      ],
-      "duration_ms": 206482,
-      "name": "Lucky Nights",
-      "url": "https://open.spotify.com/track/0f20d7okXHtOvHSuQFZ31B"
     },
     {
       "added_at": "2026-09-25 04:03:24",
@@ -1195,22 +1211,6 @@
       "duration_ms": 263933,
       "name": "Joy.",
       "url": "https://open.spotify.com/track/5CKbUv7zkOdf8X2602qgei"
-    },
-    {
-      "added_at": "2026-09-18 04:00:21",
-      "album": {
-        "name": "Love Showed Up",
-        "url": "https://open.spotify.com/album/0qoRlXG3cKyQbYBgliIuNq"
-      },
-      "artists": [
-        {
-          "name": "Andy Grammer",
-          "url": "https://open.spotify.com/artist/2oX42qP5ineK3hrhBECLmj"
-        }
-      ],
-      "duration_ms": 170208,
-      "name": "Love Showed Up",
-      "url": "https://open.spotify.com/track/5EKzc1abEyGFbwDjrKuq7D"
     },
     {
       "added_at": "2026-05-22 05:03:16",

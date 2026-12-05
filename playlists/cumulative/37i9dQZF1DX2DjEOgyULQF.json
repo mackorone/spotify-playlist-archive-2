@@ -5584,7 +5584,7 @@
       ],
       "date_added": "2026-08-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 149388,
       "name": "Nattsk\u00e4rra",
       "url": "https://open.spotify.com/track/066Uh3GE4k6K18PIooSScs"
@@ -7622,6 +7622,24 @@
       "duration_ms": 157000,
       "name": "Sleeping River",
       "url": "https://open.spotify.com/track/0jUkeJJ0qLv80pu0LYH0uY"
+    },
+    {
+      "album": {
+        "name": "Slow Down",
+        "url": "https://open.spotify.com/album/3qQGmYmXKFDH3wWRTgzwLA"
+      },
+      "artists": [
+        {
+          "name": "slowerlane",
+          "url": "https://open.spotify.com/artist/5TCtVMGX05BJEZ3uSDGr9h"
+        }
+      ],
+      "date_added": "2026-11-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154117,
+      "name": "Slow Down",
+      "url": "https://open.spotify.com/track/43aYTOwr969MvdR9fsp3tj"
     },
     {
       "album": {

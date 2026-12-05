@@ -165,6 +165,28 @@
     },
     {
       "album": {
+        "name": "Getz Meets Mulligan In Hi-Fi",
+        "url": "https://open.spotify.com/album/1lKsKNldTf1Gq9LiWDm1gn"
+      },
+      "artists": [
+        {
+          "name": "Stan Getz",
+          "url": "https://open.spotify.com/artist/0FMucZsEnCxs5pqBjHjIc8"
+        },
+        {
+          "name": "Gerry Mulligan",
+          "url": "https://open.spotify.com/artist/6l40OFJhuTbHQ9V12evc9K"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 344665,
+      "name": "Ballad",
+      "url": "https://open.spotify.com/track/3sKK8SeEoUqt19pni43ydx"
+    },
+    {
+      "album": {
         "name": "Getz Meets Mulligan In Hi-Fi (Expanded Edition)",
         "url": "https://open.spotify.com/album/5Ft7Bg8tagTE77q6yOeQUX"
       },
@@ -808,7 +830,7 @@
       ],
       "date_added": "2026-09-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 347846,
       "name": "Manha De Carnaval (Morning of Carnaval)",
       "url": "https://open.spotify.com/track/54Qk897P1MR7fPh1hYzCKl"

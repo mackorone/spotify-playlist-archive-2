@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3v7h3h.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,655 likes - 50 songs - 3 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,653 likes - 50 songs - 3 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3v7h3h.md) - [plain]
 | 49 | [Na Vanguarda de Mim Mesmo](https://open.spotify.com/track/3FZoUCXOrmUQTELHPjc2Ia) | [Tayob J.](https://open.spotify.com/artist/5mWlE6LzefekauAa9AHThX), [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH), [Dino d'Santiago](https://open.spotify.com/artist/7qb2GMJaX4HeXqqPPyYdlr) | [A Beleza do Erro](https://open.spotify.com/album/4PJaUBnJbYOFyWJNkVFABb) | 3:25 |
 | 50 | [Eu Te Avisei](https://open.spotify.com/track/3dPygQx0ohogo6TwFCiJR3) | [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH) | [Que Assim Seja](https://open.spotify.com/album/4nj991HPkSVfoyNYqI5Sgu) | 4:00 |
 
-Snapshot ID: `aw9fgAAAAAAFtIC58Mo6ZXpz4pef3SPj`
+Snapshot ID: `axCxAAAAAABOuPo4z8VSuMlwniCd38Ct`

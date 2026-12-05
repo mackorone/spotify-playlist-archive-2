@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/2849WwDsNlt9FpSLivBw2v">Waleria Leão</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-783 songs - 1 day 14 hr 5 min
+784 songs - 1 day 14 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -151,7 +151,8 @@
 | [Carro Chefe \- Ao Vivo](https://open.spotify.com/track/3tG5PthLdj1gpw2DWqAoif) | [May & Karen](https://open.spotify.com/artist/2yAseb2cBbgnMELX4d3xUe), [Israel Novaes](https://open.spotify.com/artist/3hWuWrOOgSCDkP5iqEHxMy) | [Fragmentos \(ao Vivo\)](https://open.spotify.com/album/149AnX7PBt7XElzv4UMQFp) | 2:40 | 2025-01-09 | 2025-04-12 |
 | [Casa de Família](https://open.spotify.com/track/1ogWspH8JtisxtdNGnjs0G) | [Alex & Yvan](https://open.spotify.com/artist/4R831D36CaudkBI1YMTbKw) | [Ao Vivo Em Goiânia](https://open.spotify.com/album/7kVvK9jPOeqdhVTp0UVHYd) | 2:23 | 2023-12-30 |  |
 | [Casal Saideira \- Ao Vivo Em Goiânia / 2019](https://open.spotify.com/track/0jIUmGGT3XvwWpJBq5U2LT) | [PH e Michel](https://open.spotify.com/artist/2K4WKKLOh0k8NwbzDRgIqi), [Felipe Araújo](https://open.spotify.com/artist/47uyFQHOD02S0lj9ptRpoB) | [Rolê Diferente 2.0 \(Ao Vivo Em Goiânia / 2019 / Vol\. 1\)](https://open.spotify.com/album/5Ht4vnpUfmGzDdZCAtsq4T) | 2:45 | 2023-12-30 |  |
-| [Casinha \- Ao Vivo](https://open.spotify.com/track/4SBbqL5L06Y4IMnBIVRjTI) | [Sambaxé](https://open.spotify.com/artist/2Wxox3AX2F25unFIFFInDS) | [Casinha \(Ao Vivo\)](https://open.spotify.com/album/4SqxPIr6CmZ62qzg0xXjzu) | 2:41 | 2026-10-11 |  |
+| [Casinha \- Ao Vivo](https://open.spotify.com/track/4A6YlAoOq2HgtPEXH5SjFQ) | [Sambaxé](https://open.spotify.com/artist/2Wxox3AX2F25unFIFFInDS) | [Sambaxé para o Brasil \(Ao Vivo\)](https://open.spotify.com/album/5LPDWp5C5U1dSdTwr1S88Y) | 2:41 | 2026-12-04 |  |
+| [Casinha \- Ao Vivo](https://open.spotify.com/track/4SBbqL5L06Y4IMnBIVRjTI) | [Sambaxé](https://open.spotify.com/artist/2Wxox3AX2F25unFIFFInDS) | [Casinha \(Ao Vivo\)](https://open.spotify.com/album/4SqxPIr6CmZ62qzg0xXjzu) | 2:41 | 2026-10-11 | 2026-12-05 |
 | [Casinha \- Ao Vivo, Em Cuiabá](https://open.spotify.com/track/7ytEGsuaL6knJXwwGxepSa) | [Sambaxé](https://open.spotify.com/artist/2Wxox3AX2F25unFIFFInDS) | [Casinha \(Ao Vivo, Em Cuiabá\)](https://open.spotify.com/album/7Lq9scyGhoNDGI9cYtNHGc) | 2:41 | 2023-12-30 | 2026-07-23 |
 | [Casquinha da Ferida](https://open.spotify.com/track/5tDEE0xISZ8mCKCHDdZYxg) | [Rodrigo Freitas](https://open.spotify.com/artist/3wB9jAUYvJVcOHJLda8twf) | [Mentirosa](https://open.spotify.com/album/2nBG37oTmypMFRDO59TITw) | 3:27 | 2023-12-30 |  |
 | [Caí, Chapei, Não Te Liguei \- Ao Vivo](https://open.spotify.com/track/2xk8VmAc6d29jaGQSH96td) | [Neto e JR](https://open.spotify.com/artist/6g4wXTe4ysRslkpa3z6F7C), [Kadu Martins](https://open.spotify.com/artist/57VQCKnZ9nhS7bvoviXuZK) | [Caí, Chapei, Não Te Liguei \(Ao Vivo\)](https://open.spotify.com/album/6mxnQwJDLDtn3915Y4f1zX) | 2:24 | 2025-05-26 |  |

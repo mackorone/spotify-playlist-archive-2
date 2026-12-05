@@ -2525,6 +2525,24 @@
     },
     {
       "album": {
+        "name": "Determination",
+        "url": "https://open.spotify.com/album/0Qo8wpVJumvkJbJgIRc9tb"
+      },
+      "artists": [
+        {
+          "name": "Steve Stanton",
+          "url": "https://open.spotify.com/artist/5twRNI5wpRSlkGL3opeJYq"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155829,
+      "name": "Determination",
+      "url": "https://open.spotify.com/track/7BFmUZ4YLrbHKOnv6z4m32"
+    },
+    {
+      "album": {
         "name": "Dewdrops",
         "url": "https://open.spotify.com/album/1deqzuQ2WbvQW0Q4ti2uZi"
       },
@@ -5111,6 +5129,24 @@
     },
     {
       "album": {
+        "name": "Inigualable",
+        "url": "https://open.spotify.com/album/63YHQMzI7Gdsked0oAFmug"
+      },
+      "artists": [
+        {
+          "name": "Felix Lancaster",
+          "url": "https://open.spotify.com/artist/3pxSaNpvYaHJFLQt2PSJA4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145500,
+      "name": "Inigualable",
+      "url": "https://open.spotify.com/track/2ZsYoI26ilawbISKJ5FFQd"
+    },
+    {
+      "album": {
         "name": "Inner Peace",
         "url": "https://open.spotify.com/album/1UzLDrkqLbXxafCCog4pvF"
       },
@@ -5590,7 +5626,7 @@
       ],
       "date_added": "2025-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 146272,
       "name": "Leap of Faith",
       "url": "https://open.spotify.com/track/7ow7xhDGRCnz0k5AARGYWO"
@@ -5846,6 +5882,24 @@
       "duration_ms": 194500,
       "name": "Lucent Veil",
       "url": "https://open.spotify.com/track/3nhZsMtVi2Hyepju1PnZaW"
+    },
+    {
+      "album": {
+        "name": "Lumber",
+        "url": "https://open.spotify.com/album/7JsLjisNDFeJuioWdd8i2k"
+      },
+      "artists": [
+        {
+          "name": "Wanyes",
+          "url": "https://open.spotify.com/artist/7FiGGXixwRFNO4UHQ5GTlC"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161217,
+      "name": "Lumber",
+      "url": "https://open.spotify.com/track/1ra0cvEFKXuz8Mtqt0Pjky"
     },
     {
       "album": {
@@ -6148,7 +6202,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 144677,
       "name": "Measure",
       "url": "https://open.spotify.com/track/6meA5kdxjS9pBykWPSgyOs"
@@ -6170,6 +6224,24 @@
       "duration_ms": 136501,
       "name": "Mechanics",
       "url": "https://open.spotify.com/track/1UFKotwUGq3Ei0aWDr4OGs"
+    },
+    {
+      "album": {
+        "name": "Mellifluous Dewdrop",
+        "url": "https://open.spotify.com/album/64EL5ZUJ0yCFV0ClTbRV3t"
+      },
+      "artists": [
+        {
+          "name": "Revivo Wide",
+          "url": "https://open.spotify.com/artist/43IhMvQXxJBfmuxfYsVBCD"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156000,
+      "name": "Mellifluous Dewdrop",
+      "url": "https://open.spotify.com/track/45gRGIdrDrYa7mZAwiktgN"
     },
     {
       "album": {
@@ -6746,6 +6818,24 @@
       "duration_ms": 174000,
       "name": "Nattvila",
       "url": "https://open.spotify.com/track/5qYyaFNIfeZmtBAyOZx8HL"
+    },
+    {
+      "album": {
+        "name": "Nebula Dream",
+        "url": "https://open.spotify.com/album/1bCXXOykM47Zo6DFdJrgG7"
+      },
+      "artists": [
+        {
+          "name": "Lumenie",
+          "url": "https://open.spotify.com/artist/7jvw0eofbJ7EN1x8z4ZUpF"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132558,
+      "name": "Nebula Dream",
+      "url": "https://open.spotify.com/track/51XXtFc1fdEEw4LQ6pmfNN"
     },
     {
       "album": {
@@ -8280,7 +8370,7 @@
       ],
       "date_added": "2026-06-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 160000,
       "name": "Radiant Silence",
       "url": "https://open.spotify.com/track/6QNo0yq75ze6HlBrbdvf5I"
@@ -8720,6 +8810,24 @@
       "duration_ms": 149858,
       "name": "Samudaya",
       "url": "https://open.spotify.com/track/46DNp5QTdfghwXQRZiNoWA"
+    },
+    {
+      "album": {
+        "name": "Sana",
+        "url": "https://open.spotify.com/album/0Lh7BadQQffI1lgEKuCMt5"
+      },
+      "artists": [
+        {
+          "name": "Fhye",
+          "url": "https://open.spotify.com/artist/4OkwpFJVN2Zp05JhlkDnGb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192500,
+      "name": "Sana",
+      "url": "https://open.spotify.com/track/2sbgYKGzQb6mnKz2dTC5cp"
     },
     {
       "album": {
@@ -9652,7 +9760,7 @@
       ],
       "date_added": "2026-02-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 178767,
       "name": "Soothing Triangles",
       "url": "https://open.spotify.com/track/7LMr1Y0dEzX3Qatrnu2xqs"
@@ -9724,7 +9832,7 @@
       ],
       "date_added": "2024-07-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 176000,
       "name": "souve",
       "url": "https://open.spotify.com/track/0FcvxhzVE426no5g7HDIhY"
@@ -10768,7 +10876,7 @@
       ],
       "date_added": "2025-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 158396,
       "name": "Velvet Dusk",
       "url": "https://open.spotify.com/track/15SAU1PZeZXUnxUNVhLHH8"

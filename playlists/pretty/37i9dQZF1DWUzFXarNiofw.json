@@ -1,12 +1,12 @@
 {
   "description": "The newest r&b drops, every week. Cover: Lekan",
-  "num_followers": 1121926,
+  "num_followers": 1121951,
   "original_name": "R&B Weekly",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANvR4alcd/+EBeF/J/osFT2u36Eq",
+  "snapshot_id": "AAAAAOdhd7BxbsRr7KWG/254/joQvjUZ",
   "tracks": [
     {
       "added_at": "2026-12-04 05:22:01",
@@ -50,10 +50,14 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "SZA",
+          "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
         }
       ],
       "duration_ms": 160000,
-      "name": "MSG",
+      "name": "MSG (feat. SZA)",
       "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy"
     },
     {
@@ -199,6 +203,26 @@
     {
       "added_at": "2026-12-04 05:22:01",
       "album": {
+        "name": "Fat Ma (Remix)",
+        "url": "https://open.spotify.com/album/6irRWgF6CbiFI12hggJnzU"
+      },
+      "artists": [
+        {
+          "name": "Qui",
+          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
+        },
+        {
+          "name": "Zae France",
+          "url": "https://open.spotify.com/artist/7jun6jJ4LOAQfx5gSs6mJX"
+        }
+      ],
+      "duration_ms": 157017,
+      "name": "Fat Ma (Remix)",
+      "url": "https://open.spotify.com/track/5YuPeLFw6aOT7FTSrLvlRW"
+    },
+    {
+      "added_at": "2026-12-04 05:22:01",
+      "album": {
         "name": "You Do",
         "url": "https://open.spotify.com/album/5f9fTcAYH8M5yTDFq0eigw"
       },
@@ -277,6 +301,38 @@
       "url": "https://open.spotify.com/track/3O4YBDpTVlRpkF3Od0nrCm"
     },
     {
+      "added_at": "2026-12-04 19:14:55",
+      "album": {
+        "name": "Let It Ride",
+        "url": "https://open.spotify.com/album/4DJma3nKCP3AtHXIj0oAOr"
+      },
+      "artists": [
+        {
+          "name": "Zacari",
+          "url": "https://open.spotify.com/artist/3qBKjEOanahMxlRojwCzhI"
+        }
+      ],
+      "duration_ms": 180490,
+      "name": "Let It Ride",
+      "url": "https://open.spotify.com/track/052bzDGW1H88r80w2qwOGo"
+    },
+    {
+      "added_at": "2026-12-04 05:22:01",
+      "album": {
+        "name": "cityofthedamned",
+        "url": "https://open.spotify.com/album/1SkajINFw2bSUwMbL6uEnn"
+      },
+      "artists": [
+        {
+          "name": "yuni",
+          "url": "https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql"
+        }
+      ],
+      "duration_ms": 89722,
+      "name": "cityofthedamned",
+      "url": "https://open.spotify.com/track/0GNy09QlhCFeNzYJ03bKqD"
+    },
+    {
       "added_at": "2026-12-04 05:22:01",
       "album": {
         "name": "Breaking It In - EP",
@@ -343,26 +399,6 @@
     {
       "added_at": "2026-12-04 05:22:01",
       "album": {
-        "name": "Fat Ma (Remix)",
-        "url": "https://open.spotify.com/album/6irRWgF6CbiFI12hggJnzU"
-      },
-      "artists": [
-        {
-          "name": "Qui",
-          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
-        },
-        {
-          "name": "Zae France",
-          "url": "https://open.spotify.com/artist/7jun6jJ4LOAQfx5gSs6mJX"
-        }
-      ],
-      "duration_ms": 157017,
-      "name": "Fat Ma (Remix)",
-      "url": "https://open.spotify.com/track/5YuPeLFw6aOT7FTSrLvlRW"
-    },
-    {
-      "added_at": "2026-12-04 05:22:01",
-      "album": {
         "name": "SOUNDS LIKE A U PROBLEM",
         "url": "https://open.spotify.com/album/5Eix3HqMnPP8PmfzOM0TMN"
       },
@@ -391,22 +427,6 @@
       "duration_ms": 258813,
       "name": "What's Going On (Mama)",
       "url": "https://open.spotify.com/track/1SJY3BFIaugj1D6c5LeUne"
-    },
-    {
-      "added_at": "2026-12-04 05:22:01",
-      "album": {
-        "name": "cityofthedamned",
-        "url": "https://open.spotify.com/album/1SkajINFw2bSUwMbL6uEnn"
-      },
-      "artists": [
-        {
-          "name": "yuni",
-          "url": "https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql"
-        }
-      ],
-      "duration_ms": 89722,
-      "name": "cityofthedamned",
-      "url": "https://open.spotify.com/track/0GNy09QlhCFeNzYJ03bKqD"
     },
     {
       "added_at": "2026-12-04 05:22:01",
@@ -4215,26 +4235,6 @@
       "duration_ms": 183520,
       "name": "Wake Me Up",
       "url": "https://open.spotify.com/track/1PADgJaScdTMTCfjxVXfhZ"
-    },
-    {
-      "added_at": "2026-10-16 04:01:47",
-      "album": {
-        "name": "Work Dat (feat. G Herbo)",
-        "url": "https://open.spotify.com/album/3rbmUpP8N2y7PxdoOZb64e"
-      },
-      "artists": [
-        {
-          "name": "Papa Jay",
-          "url": "https://open.spotify.com/artist/18Q9sSUKyTM1CxVBn1s2Wg"
-        },
-        {
-          "name": "G Herbo",
-          "url": "https://open.spotify.com/artist/5QdEbQJ3ylBnc3gsIASAT5"
-        }
-      ],
-      "duration_ms": 226737,
-      "name": "Work Dat (feat. G Herbo)",
-      "url": "https://open.spotify.com/track/5ekojtAADNcF1KzRBBo0ER"
     },
     {
       "added_at": "2026-10-16 04:01:47",

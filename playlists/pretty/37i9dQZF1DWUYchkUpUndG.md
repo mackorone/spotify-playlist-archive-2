@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 
 > Discover new christian and gospel music\. Cover: Steve Crown
 
-[Spotify](https://open.spotify.com/user/spotify) - 68,984 likes - 102 songs - 9 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,045 likes - 102 songs - 9 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

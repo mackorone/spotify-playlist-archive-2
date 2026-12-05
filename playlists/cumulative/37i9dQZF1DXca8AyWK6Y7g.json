@@ -48951,6 +48951,24 @@
     },
     {
       "album": {
+        "name": "The Good in People",
+        "url": "https://open.spotify.com/album/1gUFL1QEDNCy7FvR8x3qk8"
+      },
+      "artists": [
+        {
+          "name": "Beth McKenzie",
+          "url": "https://open.spotify.com/artist/669WbGtA15Wjht27aBOQeq"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177423,
+      "name": "They Killed Themselves on the Internet",
+      "url": "https://open.spotify.com/track/2DXVwoFs5KxLbZMafvzOBW"
+    },
+    {
+      "album": {
         "name": "THEY!",
         "url": "https://open.spotify.com/album/7HYwDvUWJOrJH5eJzUmGv3"
       },

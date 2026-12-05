@@ -2140,7 +2140,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 320306,
       "name": "Beating Still",
       "url": "https://open.spotify.com/track/2oHA87PZ4nRb60nynlfvYc"
@@ -4426,7 +4426,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 349239,
       "name": "Clean",
       "url": "https://open.spotify.com/track/4wxuDT9p1wPnlIYMGnwU8b"
@@ -7488,7 +7488,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 228600,
       "name": "Embroidery",
       "url": "https://open.spotify.com/track/45k3H2DuvtlnP8ghPOB1wu"
@@ -8358,7 +8358,7 @@
       ],
       "date_added": "2026-03-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 276372,
       "name": "Family",
       "url": "https://open.spotify.com/track/23Sm5nJOPTD0uXvVE7xu0H"
@@ -9199,6 +9199,24 @@
     },
     {
       "album": {
+        "name": "Freelove",
+        "url": "https://open.spotify.com/album/0DFNsJBPs1ej3ApmVITf6Q"
+      },
+      "artists": [
+        {
+          "name": "Ehrenfeld",
+          "url": "https://open.spotify.com/artist/7E9Fr4AaxCRkZtHdbCe8nz"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 282382,
+      "name": "Freelove",
+      "url": "https://open.spotify.com/track/0iYkRgZUOwvafSLaBwv1KE"
+    },
+    {
+      "album": {
         "name": "Freeze Frame Solitude (Chilled Version)",
         "url": "https://open.spotify.com/album/6ZSmNen2aWHKSe2y6587kC"
       },
@@ -9254,7 +9272,7 @@
       ],
       "date_added": "2025-11-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 216032,
       "name": "Friday Escape",
       "url": "https://open.spotify.com/track/5OBnjLijavtXpnzEQKbYxL"
@@ -12296,7 +12314,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 358706,
       "name": "Instruments of Joy",
       "url": "https://open.spotify.com/track/2fy5EnCgPSMoZmdSMV3FG3"
@@ -13198,7 +13216,7 @@
       ],
       "date_added": "2025-11-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 216774,
       "name": "Keep The Light On",
       "url": "https://open.spotify.com/track/4PAMXOS9J5INQckpSZ8w4u"
@@ -13610,7 +13628,7 @@
       ],
       "date_added": "2026-07-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 173792,
       "name": "LBS",
       "url": "https://open.spotify.com/track/4Ml081k9JSdOfSPfzcwyS1"
@@ -14068,7 +14086,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 283784,
       "name": "Light the Match & Burn the World (And Burn It All Again)",
       "url": "https://open.spotify.com/track/5XoaADjwx8EBqQGRCPkcQh"
@@ -15152,7 +15170,7 @@
       ],
       "date_added": "2026-02-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 340409,
       "name": "Mental Health (MIK\u2019s Miasma)",
       "url": "https://open.spotify.com/track/1gNXkCxKqF3ZFveWOVpSX4"
@@ -17192,7 +17210,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 265803,
       "name": "One Dimension Girl",
       "url": "https://open.spotify.com/track/6yeJQ0TOhmNequNtzVXrs4"
@@ -17394,7 +17412,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 180525,
       "name": "Out",
       "url": "https://open.spotify.com/track/0t00e66ADl3w3W4EyCPE6M"
@@ -17744,7 +17762,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 187226,
       "name": "Passage",
       "url": "https://open.spotify.com/track/4X23YkiidxsnxSsbBNf1Ix"
@@ -18399,6 +18417,24 @@
     },
     {
       "album": {
+        "name": "Punching bag",
+        "url": "https://open.spotify.com/album/440iRlbMlQMvF5I2Yuju6p"
+      },
+      "artists": [
+        {
+          "name": "M@",
+          "url": "https://open.spotify.com/artist/6NiBMHnqw4VlZUQikcfUp6"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160471,
+      "name": "Punching bag",
+      "url": "https://open.spotify.com/track/2L42GZXDa496QgeXGDRizF"
+    },
+    {
+      "album": {
         "name": "Electronic Saviors: Industrial Music to Cure Cancer, Vol. 7 ReUnion",
         "url": "https://open.spotify.com/album/0Ljr0IB6gYI5tcoggCymGT"
       },
@@ -18850,7 +18886,7 @@
       ],
       "date_added": "2026-06-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 308189,
       "name": "Requiem for My Memories",
       "url": "https://open.spotify.com/track/3yFsLOkdfCpXRzMWH2NLsZ"
@@ -22394,7 +22430,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 209000,
       "name": "Suicidal",
       "url": "https://open.spotify.com/track/5e5OGAEmzaD4X3O4rnjqdp"
@@ -25056,7 +25092,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 108000,
       "name": "TMT",
       "url": "https://open.spotify.com/track/7Ei9ef2Ey6X3cf3t7oddke"
@@ -25604,7 +25640,7 @@
       ],
       "date_added": "2026-06-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 141473,
       "name": "Turning Of The Tide",
       "url": "https://open.spotify.com/track/02rAWyVWYXO04CJj4xxigU"
@@ -25640,7 +25676,7 @@
       ],
       "date_added": "2026-08-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 204904,
       "name": "Twin Flame",
       "url": "https://open.spotify.com/track/3XxBrO10PWfyHVR7AbaypL"
@@ -26084,7 +26120,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 185510,
       "name": "Vampire Desire",
       "url": "https://open.spotify.com/track/7G4G4Dmpok1ptnbXRGSMKq"
@@ -27498,7 +27534,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-23",
+      "date_removed": null,
       "duration_ms": 219840,
       "name": "Where The Bubbles Rise",
       "url": "https://open.spotify.com/track/1f51VHAE7BIiWy2oUlErCU"
@@ -27664,7 +27700,7 @@
       ],
       "date_added": "2026-01-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 196171,
       "name": "Whomever You Need",
       "url": "https://open.spotify.com/track/3CSv43GAVspGJ281rrkb0M"
@@ -28014,7 +28050,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 269812,
       "name": "X - Radio Edit",
       "url": "https://open.spotify.com/track/58x72MFGBmjWIydYLWrDMm"

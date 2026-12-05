@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTl4y3vgJOXW.md) - [plain]
 
 > Fourth quarter, two minutes left .\. get locked in\. Cover: LeBron James
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,965,757 likes - 100 songs - 4 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,965,873 likes - 100 songs - 4 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTl4y3vgJOXW.md) - [plain]
 | 3 | [Top Uh It](https://open.spotify.com/track/5oh5HKx8GKofYhhpvXY0e3) | [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [FRESH](https://open.spotify.com/album/1RijzUXg1jg93ghalGG7TP) | 2:26 |
 | 4 | [She Da Baddest](https://open.spotify.com/track/7n7iGAdVxjwFRbXG1Gv5b4) | [Offset](https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW) | [GMFU](https://open.spotify.com/album/0sjhU3kzHU2dfd6SVrzLIp) | 2:22 |
 | 5 | [How Bad \(Feat\. Camo!\)](https://open.spotify.com/track/6KbaWbiG6QlV4sDynWbCfc) | [Lil Yachty](https://open.spotify.com/artist/6icQOAFXDZKsumw3YXyusw), [Victor Victor Presents](https://open.spotify.com/artist/6qiKUAYtRUe7XBgIJC0dCs), [Camo!](https://open.spotify.com/artist/5A6mIOIg7290CgPHiDmq2b) | [Il Caos](https://open.spotify.com/album/63EVd2WEMC9GQXFbSksDwy) | 2:48 |
-| 6 | [Crème Brûlée](https://open.spotify.com/track/3KlXQiQMbAnGz3cXADWMed) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 2:25 |
+| 6 | [Crème Brûlée \(feat\. YoungBoy Never Broke Again\)](https://open.spotify.com/track/3KlXQiQMbAnGz3cXADWMed) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [YoungBoy Never Broke Again](https://open.spotify.com/artist/7wlFDEWiM5OoIAt8RSli8b) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 2:25 |
 | 7 | [I Did](https://open.spotify.com/track/2LEMAgY1p14F1cwKu6mqaY) | [Offset](https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW) | [GMFU](https://open.spotify.com/album/0sjhU3kzHU2dfd6SVrzLIp) | 2:26 |
 | 8 | [pop it](https://open.spotify.com/track/3LVkyYg0PSo8XInTPKKhZM) | [Gunna](https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ) | [pop it](https://open.spotify.com/album/5VRKZGvWEQZRRYooVjKQkv) | 2:18 |
 | 9 | [Spinnin \(feat\. 21 Savage\)](https://open.spotify.com/track/6u82jr3MnmUbG1th452h4u) | [Young Nudy](https://open.spotify.com/artist/5yPzzu25VzEk8qrGTLIrE1), [21 Savage](https://open.spotify.com/artist/1URnnhqYAYcrqrcwql10ft) | [Just Doin Me](https://open.spotify.com/album/7rrFGnr2bhrNu2Ns4Imhsf) | 3:44 |

@@ -4,7 +4,7 @@
 
 > Equal parts nostalgic synthwave sounds and modern production.
 
-497 songs - 1 day 11 hr 29 min
+498 songs - 1 day 11 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -131,7 +131,7 @@
 | [Drive\-by Stalking](https://open.spotify.com/track/2Vmbg2UweixrXClJeIE1xz) | [Nightstop](https://open.spotify.com/artist/291Vz2qC5SVLJSKA5mrYij) | [Drive\-by Stalking](https://open.spotify.com/album/2uM7nC8LLABOWiami4Ipw9) | 5:20 | 2022-07-22 | 2024-04-19 |
 | [Droid Rage](https://open.spotify.com/track/6BzXcsB6HhmO7yQ7qBjK48) | [OGRE Sound](https://open.spotify.com/artist/1cSXroP62yDewheYORCPoj) | [195](https://open.spotify.com/album/6rXwhbgEy5Kiss3ETnuxuC) | 1:51 | 2021-10-15 |  |
 | [Dust](https://open.spotify.com/track/5UFXAE1QXIGnmALcrQ4DgZ) | [M\|O\|O\|N](https://open.spotify.com/artist/0M2HHtY3OOQzIZxrHkbJLT) | [Particles](https://open.spotify.com/album/3RxVWDJQBliYc65AFr9IIq) | 5:02 | 2021-10-15 | 2022-04-02 |
-| [E.P.R.O.M.](https://open.spotify.com/track/7k1ULNLWrAyRJy0ZRbBILq) | [Waveshaper](https://open.spotify.com/artist/4N55TE3vFODMR4BX5B9fnM), [Oscillian](https://open.spotify.com/artist/6bNpZ2lr2qhlpEtDrimoI7) | [E.P.R.O.M.](https://open.spotify.com/album/5keuEvutmfqj8DNbcnoiZS) | 3:52 | 2022-11-04 |  |
+| [E.P.R.O.M.](https://open.spotify.com/track/7k1ULNLWrAyRJy0ZRbBILq) | [Waveshaper](https://open.spotify.com/artist/4N55TE3vFODMR4BX5B9fnM), [Oscillian](https://open.spotify.com/artist/6bNpZ2lr2qhlpEtDrimoI7) | [E.P.R.O.M.](https://open.spotify.com/album/5keuEvutmfqj8DNbcnoiZS) | 3:52 | 2022-11-04 | 2026-12-05 |
 | [Echoes Of The Past](https://open.spotify.com/track/25yFIb4x438niHV77uRU8p) | [Kalipo](https://open.spotify.com/artist/7ud6dY3K4gi4Q0uVlLd8Hi), [Local Suicide](https://open.spotify.com/artist/0oRegIGGmJDXVaVfgWuoz0), [Dina Summer](https://open.spotify.com/artist/0s4dIi02iAv3SiJfBrNhHo) | [WUT](https://open.spotify.com/album/0ooPfXfXVfkv8WjcMkOjnE) | 5:42 | 2023-10-23 |  |
 | [Electricity](https://open.spotify.com/track/1TWff8ZiKIf6cD52hxTwM7) | [World Complete](https://open.spotify.com/artist/7kmiMqEnJID3dyEfU3vdWq) | [Electricity](https://open.spotify.com/album/0PCg9PBozjRXfNkCyqT6Yx) | 4:44 | 2022-02-04 | 2022-07-27 |
 | [Eleos](https://open.spotify.com/track/0sW1K1i07EJfLn3FG4MG2k) | [Turbo Knight](https://open.spotify.com/artist/7hsyLArBqyxYqQF2ODoT3c), [Edictum](https://open.spotify.com/artist/11e1I6BUAcdUOAf7AJUXWd) | [Eleos](https://open.spotify.com/album/1Z9YCKYva9IFskRxQMlgug) | 6:34 | 2023-10-23 |  |
@@ -374,6 +374,7 @@
 | [Release](https://open.spotify.com/track/3XVJx3ZIHAhSsjapF263Ql) | [Adieu Aru](https://open.spotify.com/artist/2OLKbeDx8WAJfKvc4Wh3k3) | [Release](https://open.spotify.com/album/1PhJNrjqTDMcHPp7VBsla3) | 3:40 | 2022-05-06 | 2026-12-04 |
 | [Remember When](https://open.spotify.com/track/55rIKGbcna1oD0v3BdIo4B) | [Mitch Murder](https://open.spotify.com/artist/7eOzCiTklgHxfpf6Mb3D2e) | [This is Now](https://open.spotify.com/album/41KnTJpTeX2kyJp5qTzVDt) | 6:06 | 2022-04-01 | 2023-01-14 |
 | [Remoteness](https://open.spotify.com/track/5P2n0uDcFJdlWEXmT0JPgx) | [Donbor](https://open.spotify.com/artist/56mXBoiHYV9QEJxHS5TPk3) | [Remoteness](https://open.spotify.com/album/4e81Ii7x67nh2eqCkHPJZF) | 5:44 | 2022-04-01 | 2026-05-10 |
+| [Riders on the Storm](https://open.spotify.com/track/64ydRjK4AuPeY8BNttcfpG) | [The Midnight](https://open.spotify.com/artist/2NFrAuh8RQdQoS7iYFbckw) | [Riders on the Storm](https://open.spotify.com/album/4iKMDN7U6Ycne7pZ2y5lz9) | 3:37 | 2026-12-04 |  |
 | [Rivage](https://open.spotify.com/track/4BUEypiJwVnKbXPRwUnhAe) | [Krosia](https://open.spotify.com/artist/3DMRmCWZFPz3IX8LUgoLVb) | [Rivage](https://open.spotify.com/album/3wq9PoE6W9J8fcW4GLqWBu) | 4:04 | 2023-01-13 | 2023-07-01 |
 | [Rivage](https://open.spotify.com/track/4HjiB1iZpyPmKkK9vdbfOX) | [Krosia](https://open.spotify.com/artist/3DMRmCWZFPz3IX8LUgoLVb) | [Rivage](https://open.spotify.com/album/59FX4d5jTvq06npU90Umbk) | 4:04 | 2021-10-15 | 2022-12-31 |
 | [Run Away](https://open.spotify.com/track/4cMUbSP1Ihp3W3ngjQyHzn) | [BOP](https://open.spotify.com/artist/02ZCVD3nqfqNId8lvpvCBb), [Subwave](https://open.spotify.com/artist/19UDaks6aMVPdEp8qhO4T9), [Karina Ramage](https://open.spotify.com/artist/08lRbqt7evEbYvgUlbSgYb) | [Renaissance](https://open.spotify.com/album/0YsTLgX6gWgmJux1Sk97D8) | 3:17 | 2022-11-11 | 2026-12-03 |

@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2UgsUIg75Vg.md) - [plain]
 
 > Chill r&b\. Cover: Don Toliver
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,363,237 likes - 250 songs - 13 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,363,200 likes - 250 songs - 13 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Company Pt\. 4](https://open.spotify.com/track/4eUqjzjXV8qkk3rnwwE2mL) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 2:31 |
+| 1 | [Company Pt\. 4 \(feat\. USHER\)](https://open.spotify.com/track/4eUqjzjXV8qkk3rnwwE2mL) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [USHER](https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 2:31 |
 | 2 | [Trophy](https://open.spotify.com/track/1I2QdqvSz7AeMPVZJheUcj) | [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Trophy](https://open.spotify.com/album/3GKB75ijlo1b33UVr809hQ) | 4:05 |
 | 3 | [Fly U Out](https://open.spotify.com/track/0J6kLqNvkt4IYOmyvOBiWA) | [Lucky Daye](https://open.spotify.com/artist/5Vuvs6Py2JRU7WiFDVsI7J), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [ALOUD!](https://open.spotify.com/album/4FDFTveKB14lSEgYJePS8D) | 3:14 |
 | 4 | [Yeeha](https://open.spotify.com/track/1POaAJ2xIIxPJPbrN72LyW) | [LAYA](https://open.spotify.com/artist/7JNff2HS8nrk3x0VZ5pT2X) | [Yeeha](https://open.spotify.com/album/42jVIJiwgF0PxX0mcJAFgB) | 3:59 |
@@ -36,7 +36,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2UgsUIg75Vg.md) - [plain]
 | 26 | [options](https://open.spotify.com/track/7thqe7vYttYy5gY66AK1Ll) | [Sasha Keable](https://open.spotify.com/artist/7MxGWmiAbqjNOGmj23wbWf) | [options](https://open.spotify.com/album/3wOD00wiNi9ATlbCBR9Ugy) | 3:32 |
 | 27 | [New to Love](https://open.spotify.com/track/4tX7t9p8jMLMsou83f6FLm) | [EZMNY](https://open.spotify.com/artist/0HZkAiKdcDbVNHvsWsHudM), [rjtheweirdo](https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb), [Bizzy Crook](https://open.spotify.com/artist/3IE9OtMFMZFj8CEgflFlPw) | [New to Love](https://open.spotify.com/album/23dHlSzv3ymbgpbQjQ8zQU) | 3:34 |
 | 28 | [Shotta's.](https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3) | [Season 25](https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat) | [Shotta's.](https://open.spotify.com/album/1XUTYkp36yxfOmOaNlbxiE) | 2:22 |
-| 29 | [MSG](https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 2:40 |
+| 29 | [MSG \(feat\. SZA\)](https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 2:40 |
 | 30 | [The Way You Move](https://open.spotify.com/track/1mnuai6bn7yNwQ6IhxT4AC) | [JayDon](https://open.spotify.com/artist/2wrxoZjEVKfJZhxCiqK0ju) | [Me My Songs & I](https://open.spotify.com/album/2GziuyAce7KXng6HquCtJu) | 2:50 |
 | 31 | [Show Me Sumthin](https://open.spotify.com/track/1XUY3jJOJuNCmOlIzwRKgU) | [Flwr Chyld](https://open.spotify.com/artist/33luNNaeHIJ5KfjW56aleZ) | [Spellbound](https://open.spotify.com/album/6daW8qmopdmeb7eJkBSr3x) | 3:30 |
 | 32 | [HONEYMOON Remix \(with Craig David\)](https://open.spotify.com/track/5GpN4aH67xZ28HvpvmD1LI) | [Parisalexa](https://open.spotify.com/artist/7CZXfBcIhQ2dPEqk3N74vV), [Craig David](https://open.spotify.com/artist/2JyWXPbkqI5ZJa3gwqVa0c) | [HONEYMOON Remix \(with Craig David\)](https://open.spotify.com/album/737OIezy5ApYIKSsl9zlpA) | 2:51 |

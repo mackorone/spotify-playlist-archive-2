@@ -48441,6 +48441,24 @@
     },
     {
       "album": {
+        "name": "Secret EP",
+        "url": "https://open.spotify.com/album/6JKGGRkWNv73xFolRpOQwj"
+      },
+      "artists": [
+        {
+          "name": "RAYZIR",
+          "url": "https://open.spotify.com/artist/0SyO8xciHr7YgddHXRVJLQ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191875,
+      "name": "Secret",
+      "url": "https://open.spotify.com/track/1IZPswMuyYP3DXLhYLCP99"
+    },
+    {
+      "album": {
         "name": "Secrets",
         "url": "https://open.spotify.com/album/3TIqSCsEqnxB617neMAEv8"
       },
@@ -50950,7 +50968,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 189090,
       "name": "Slinging Dope",
       "url": "https://open.spotify.com/track/05AjPD1RN8llBnQCEOlD92"

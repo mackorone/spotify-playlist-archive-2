@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4aYNO8X5RpR.md) - [plain]
 
 > Hours of comforting sounds of thunder and rain.
 
-[Spotify](https://open.spotify.com/user/spotify) - 845,998 likes - 140 songs - 6 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 846,003 likes - 140 songs - 6 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -66,8 +66,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4aYNO8X5RpR.md) - [plain]
 | 56 | [Lake Rain With Thunder](https://open.spotify.com/track/4yuc0tswxfh6DgaPTGXnA0) | [Slumbertronica](https://open.spotify.com/artist/3UOooFmP4gSx8I5fnj7dni) | [The Wet Forest](https://open.spotify.com/album/3lK8bIdeNTajiIBuBW9NP6) | 2:20 |
 | 57 | [Big Storm, Rain and Close Lightnings](https://open.spotify.com/track/4egCKRMYciGmRMM4ze2Dkd) | [Vedhamn Sounds](https://open.spotify.com/artist/1frCifpQ2GtUMzlLcczFcb) | [Thunder Stories](https://open.spotify.com/album/4zHRIUbgKatKB8QhDPVK7c) | 2:18 |
 | 58 | [Lightning in the Rain](https://open.spotify.com/track/6d0kV5XiW515IZ0TFYeN7W) | [Tornadoez](https://open.spotify.com/artist/1LHgM6GHbIR1kw5P52J2GM) | [Rainy Day Reflections](https://open.spotify.com/album/7ie9f4EfydmH3rmTg049vx) | 2:51 |
-| 59 | [Blasting Thunder](https://open.spotify.com/track/3V7l4IXEdUvESINTy0tXOX) | [Noise Matters](https://open.spotify.com/artist/4NZCehSaIGVPKa1nGQZqJA) | [Blasting Thunder](https://open.spotify.com/album/5kW90l42beD1GM4qBfv6WL) | 3:11 |
-| 60 | [Almost Supernatural](https://open.spotify.com/track/5zvfHSjOJj3oWIV7CtUAe7) | [Shaman](https://open.spotify.com/artist/35P36DZtjEMEP2KOO9759M) | [Thundering Heights](https://open.spotify.com/album/7EEC9RmlpYgpftowu5TdQ4) | 3:08 |
+| 59 | [Almost Supernatural](https://open.spotify.com/track/5zvfHSjOJj3oWIV7CtUAe7) | [Shaman](https://open.spotify.com/artist/35P36DZtjEMEP2KOO9759M) | [Thundering Heights](https://open.spotify.com/album/7EEC9RmlpYgpftowu5TdQ4) | 3:08 |
+| 60 | [Blasting Thunder](https://open.spotify.com/track/3V7l4IXEdUvESINTy0tXOX) | [Noise Matters](https://open.spotify.com/artist/4NZCehSaIGVPKa1nGQZqJA) | [Blasting Thunder](https://open.spotify.com/album/5kW90l42beD1GM4qBfv6WL) | 3:11 |
 | 61 | [Tormenta lejana](https://open.spotify.com/track/4H26XrehY3uGaYjMSQ9ZIY) | [Ciclo del Agua](https://open.spotify.com/artist/7jvfAbf9xdkVSlJx8XBbpJ) | [Precipitación](https://open.spotify.com/album/6m0K7pr7P5o7yB4aLCxYj3) | 2:33 |
 | 62 | [Drizzling Down](https://open.spotify.com/track/4scLidW4WSD9JbaRc9CspV) | [The Rain Crew](https://open.spotify.com/artist/0YtEZ0PyTeyY3bit3tlhPG) | [Magic Sky](https://open.spotify.com/album/3NL617iuOV8yw2boaIDbLN) | 2:17 |
 | 63 | [Soft Rain, Thunder](https://open.spotify.com/track/3Gp2W5Po1dSh0oMTxA8LGX) | [Coquins](https://open.spotify.com/artist/2CQkYpYeaZujTc9QnB2Hc3) | [Climate Hive](https://open.spotify.com/album/5hzGqR8lmwzh3bnz21ZO8K) | 2:37 |
@@ -80,8 +80,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4aYNO8X5RpR.md) - [plain]
 | 70 | [Thunder In Spring](https://open.spotify.com/track/6Gs3SkXflNh1QrTcFVxjtz) | [Outside HD Samples](https://open.spotify.com/artist/0puqEYQUnviYjUyomzF5rJ) | [Thunder In Spring](https://open.spotify.com/album/19W4kCGzbmSQBfNmdmkUE8) | 2:33 |
 | 71 | [Sturm und Donner](https://open.spotify.com/track/0GdhZriQakFwHQZTrgoWKd) | [BioSounds](https://open.spotify.com/artist/714vmv7c7CRLZXkJG1xzPO) | [Wilder Regen](https://open.spotify.com/album/0cNgvFON65mdd39nfornb9) | 2:56 |
 | 72 | [Rain & Thunder Outside The Palace](https://open.spotify.com/track/5H6GwQZbsw9LSewKcfb57O) | [Royal Rain](https://open.spotify.com/artist/2C32BFATM0fyN4FFTl3fHe) | [Rain For The Queen](https://open.spotify.com/album/2q0IUlA89T4UMf4n4j2DMR) | 3:30 |
-| 73 | [Storms a Brewing](https://open.spotify.com/track/0VElp1F9YurCuIl6NhqZc5) | [Stardust Vibes](https://open.spotify.com/artist/1XcbmsczGDkYqrqIy8K89H) | [Storms a Brewing](https://open.spotify.com/album/0usFjvNIwzOiI56FDysgNj) | 3:23 |
-| 74 | [Tormenta De Lluvia](https://open.spotify.com/track/5sIj5SGyT0k2CsZYGoue5n) | [Siente El Clima](https://open.spotify.com/artist/3FGa3dQAwHwZI8MvIM1SLq) | [Tormenta De Lluvia](https://open.spotify.com/album/0I40IaVOc2YHvx6k5iPuYi) | 2:06 |
+| 73 | [Tormenta De Lluvia](https://open.spotify.com/track/5sIj5SGyT0k2CsZYGoue5n) | [Siente El Clima](https://open.spotify.com/artist/3FGa3dQAwHwZI8MvIM1SLq) | [Tormenta De Lluvia](https://open.spotify.com/album/0I40IaVOc2YHvx6k5iPuYi) | 2:06 |
+| 74 | [Storms a Brewing](https://open.spotify.com/track/0VElp1F9YurCuIl6NhqZc5) | [Stardust Vibes](https://open.spotify.com/artist/1XcbmsczGDkYqrqIy8K89H) | [Storms a Brewing](https://open.spotify.com/album/0usFjvNIwzOiI56FDysgNj) | 3:23 |
 | 75 | [Rain and Thunder beneath the Leaves](https://open.spotify.com/track/0Is4kNdtR9S3yRzK05Tp7g) | [Nebelune](https://open.spotify.com/artist/46Ul8d46Ke8xoZXRISCV3z) | [Rain and Thunder beneath the Leaves](https://open.spotify.com/album/0Yw92qEbVjki2qQjfQoXHN) | 2:38 |
 | 76 | [Meditation Thunder](https://open.spotify.com/track/3laBFjOEcZRgmlv2StZlDX) | [Water Effects Center](https://open.spotify.com/artist/4ElnPSfB20IpwQlP4UudVG) | [Cloud Force](https://open.spotify.com/album/4KK7mbuJzcbW8pHQSwtytc) | 2:39 |
 | 77 | [Road Rain](https://open.spotify.com/track/6sZbZ3d11aCDmHTyarOUOq) | [Bali Rain](https://open.spotify.com/artist/54tn0DvLnrBUmX1tthjwJS) | [Road Rain](https://open.spotify.com/album/6fVLmbXaxl6VSEN5A7KmZE) | 3:14 |
@@ -110,9 +110,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4aYNO8X5RpR.md) - [plain]
 | 100 | [Relaxing Forest Clappering](https://open.spotify.com/track/0EdfDTRdy5nMuy89Eiw4xp) | [Emotion Noise](https://open.spotify.com/artist/0XTezy73pxparkt03R0nWw) | [Soft Forest Clappering](https://open.spotify.com/album/5aPiqjkiZtlotd4egGRpxv) | 2:27 |
 | 101 | [Gentle Storm](https://open.spotify.com/track/1CEaySVOx18mttscveNNeJ) | [Willow Drift](https://open.spotify.com/artist/2HWEeg2dzDuXcK0tD8nBfI) | [Forest and Ocean Sounds](https://open.spotify.com/album/2dmWE60Sa5659UxfxDth4M) | 2:03 |
 | 102 | [Tormenta Del Bosque](https://open.spotify.com/track/5iZmYfTncJKyX97m4cGZ8p) | [Tormenta Jamaicana](https://open.spotify.com/artist/7Fod6Ykml8hrQjL3p9vxgx) | [Tormenta Secreta](https://open.spotify.com/album/38ClULiKoCQaNZPgImivZf) | 2:18 |
-| 103 | [Thunderstorm In the Forest](https://open.spotify.com/track/3D97oOZdpxItVqFoAwBfYC) | [Dieter Esther](https://open.spotify.com/artist/6z0YBDZwZIxUzf0rO3WMFB) | [Weather Watcher](https://open.spotify.com/album/2Xm7W3aJDAsQPYQD7eDcgC) | 2:34 |
-| 104 | [Walnut Tree Shelter With Distant Thunder](https://open.spotify.com/track/548O42lxACjjRQRWe2p3sR) | [In Natura](https://open.spotify.com/artist/4quHZr4xLK1tJvsLC1abm0) | [Waters of August](https://open.spotify.com/album/07JYo65YY0sFU0PDzFafab) | 3:56 |
-| 105 | [Raintrace](https://open.spotify.com/track/4I9R9f5i69LuWbF1n1cmEb) | [Nebelune](https://open.spotify.com/artist/46Ul8d46Ke8xoZXRISCV3z) | [Raintrace](https://open.spotify.com/album/2h1bHwub91CsTXN1hWq2OJ) | 3:00 |
+| 103 | [Raintrace](https://open.spotify.com/track/4I9R9f5i69LuWbF1n1cmEb) | [Nebelune](https://open.spotify.com/artist/46Ul8d46Ke8xoZXRISCV3z) | [Raintrace](https://open.spotify.com/album/2h1bHwub91CsTXN1hWq2OJ) | 3:00 |
+| 104 | [Thunderstorm In the Forest](https://open.spotify.com/track/3D97oOZdpxItVqFoAwBfYC) | [Dieter Esther](https://open.spotify.com/artist/6z0YBDZwZIxUzf0rO3WMFB) | [Weather Watcher](https://open.spotify.com/album/2Xm7W3aJDAsQPYQD7eDcgC) | 2:34 |
+| 105 | [Walnut Tree Shelter With Distant Thunder](https://open.spotify.com/track/548O42lxACjjRQRWe2p3sR) | [In Natura](https://open.spotify.com/artist/4quHZr4xLK1tJvsLC1abm0) | [Waters of August](https://open.spotify.com/album/07JYo65YY0sFU0PDzFafab) | 3:56 |
 | 106 | [Archipelago Rain & Thunder](https://open.spotify.com/track/6TxDMAKrOapQFF4MBsf4UV) | [Northerly Nature](https://open.spotify.com/artist/5jNKsTKXS0Ub5ng4c4XsL1) | [Stormy Seasons](https://open.spotify.com/album/3Ms2VW0VJri8JHjSuJKh9x) | 2:22 |
 | 107 | [Pouring Thunderstorm](https://open.spotify.com/track/3LlZ9ksKEHA60uyRQIOSL4) | [Water Effects Center](https://open.spotify.com/artist/4ElnPSfB20IpwQlP4UudVG) | [Rain & Thunder](https://open.spotify.com/album/6R3irvC35SviITh36UxCWr) | 2:43 |
 | 108 | [Hailstorm](https://open.spotify.com/track/5BhxpMkdfV4RrQWHrYoM5l) | [Pax Natura](https://open.spotify.com/artist/2HJzq0KBIm0RuSd42IVCjZ) | [Liquid Lullabies](https://open.spotify.com/album/4JVbVrmTHlChplgXkmNpvM) | 1:56 |
@@ -145,8 +145,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4aYNO8X5RpR.md) - [plain]
 | 135 | [Thunderstorm in Turku](https://open.spotify.com/track/3BWAf0FIy6sEQlJY9GEUTV) | [Pax Natura](https://open.spotify.com/artist/2HJzq0KBIm0RuSd42IVCjZ) | [Thunderstorm in Turku](https://open.spotify.com/album/53dX4BfKGG0fpbacPiG77v) | 2:46 |
 | 136 | [Thunder & Pouring Rain](https://open.spotify.com/track/4X5XEleEIET9w0rqmdhMoK) | [ABC Tonnerre](https://open.spotify.com/artist/135yPL4ruE1nq7mYgnhV48) | [ABC Tonnerre](https://open.spotify.com/album/3UAAsU1IrpqA6rt6PsfS0e) | 2:10 |
 | 137 | [Åskväder](https://open.spotify.com/track/0xBJh1FWXbt1KyJbVxVYLp) | [Regnmannen](https://open.spotify.com/artist/64tKbWpanYm2SDHGclvjSj) | [Åskljud](https://open.spotify.com/album/6Jd8SQAVeOWorxzNrbeqGX) | 3:46 |
-| 138 | [Under The Umbrella \- Seamless](https://open.spotify.com/track/4XtdcXBOp3tFW3mUtBvTCx) | [Tranquility Sound Machine](https://open.spotify.com/artist/7rdHn837SCQCIZ1HOQsJsj) | [Under The Umbrella](https://open.spotify.com/album/5JLXavSqFrPocNKfXVqmLy) | 2:55 |
-| 139 | [Fall asleep Storm](https://open.spotify.com/track/75yganfLLS5N0oeLFt9gW4) | [Rain Hive](https://open.spotify.com/artist/7926Y6ve9rJTFcjeCYTjqx) | [Rain Hive](https://open.spotify.com/album/5hAjWiqgkKLll4XWQ3n2Yx) | 2:30 |
+| 138 | [Fall asleep Storm](https://open.spotify.com/track/75yganfLLS5N0oeLFt9gW4) | [Rain Hive](https://open.spotify.com/artist/7926Y6ve9rJTFcjeCYTjqx) | [Rain Hive](https://open.spotify.com/album/5hAjWiqgkKLll4XWQ3n2Yx) | 2:30 |
+| 139 | [Under The Umbrella \- Seamless](https://open.spotify.com/track/4XtdcXBOp3tFW3mUtBvTCx) | [Tranquility Sound Machine](https://open.spotify.com/artist/7rdHn837SCQCIZ1HOQsJsj) | [Under The Umbrella](https://open.spotify.com/album/5JLXavSqFrPocNKfXVqmLy) | 2:55 |
 | 140 | [Le Tonnerre Claquant](https://open.spotify.com/track/4GHMe27LwEBBkIgqhi12cJ) | [Olivia Ange](https://open.spotify.com/artist/2TVCzUqzhVvdSIezkeY7Ok) | [Le Tonnerre Claquant](https://open.spotify.com/album/7iW8QcSoivasuL51LbO4Ri) | 2:38 |
 
 Snapshot ID: `AAAAAILHxPWL8SMvZXojE7TdxbvjvZBF`

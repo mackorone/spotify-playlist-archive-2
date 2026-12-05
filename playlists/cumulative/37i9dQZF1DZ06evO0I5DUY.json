@@ -1535,6 +1535,24 @@
     },
     {
       "album": {
+        "name": "El Hijo del Palenque",
+        "url": "https://open.spotify.com/album/6IdA7YtdG9xaB1ryP6uzrY"
+      },
+      "artists": [
+        {
+          "name": "Los Cadetes De Linares",
+          "url": "https://open.spotify.com/artist/1iIxNEvPPmdFIIP0tdpw6G"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172746,
+      "name": "Mi Unico Camino",
+      "url": "https://open.spotify.com/track/3tmRNebvpd9hAC6i7ZzfQG"
+    },
+    {
+      "album": {
         "name": "Las M\u00e1s Tocadas",
         "url": "https://open.spotify.com/album/20Bcfqp9GJ3UNL1mDlZepp"
       },
@@ -2194,7 +2212,7 @@
       ],
       "date_added": "2026-08-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 183813,
       "name": "Un Noble Enga\u00f1o",
       "url": "https://open.spotify.com/track/6xmQN57KeoivWxIah2OLPg"

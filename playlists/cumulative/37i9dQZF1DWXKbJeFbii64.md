@@ -4,7 +4,7 @@
 
 > Soothing rolling thunder sounds, all through the night...
 
-210 songs - 9 hr 56 min
+211 songs - 9 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -79,7 +79,7 @@
 | [Lightning in the Rain](https://open.spotify.com/track/6d0kV5XiW515IZ0TFYeN7W) | [Tornadoez](https://open.spotify.com/artist/1LHgM6GHbIR1kw5P52J2GM) | [Rainy Day Reflections](https://open.spotify.com/album/7ie9f4EfydmH3rmTg049vx) | 2:51 | 2023-09-20 |  |
 | [Lightning in the Rainstorm](https://open.spotify.com/track/4CmkMB6iijzP1caVtiKHJs) | [Stormy Zeus](https://open.spotify.com/artist/522DNMk6KKXTOZEqAbvl1r) | [Ocean Of Thunder Sound](https://open.spotify.com/album/2C6XUBZdsSfFoaX54IwymA) | 3:19 | 2023-09-20 | 2025-06-24 |
 | [Lightning in the Sunrise](https://open.spotify.com/track/2BHzD5rOBRUhtYiorjqndT) | [Superystorm](https://open.spotify.com/artist/6RDyztkcUvcpScyVo47ML4) | [Thunder in the Desert Night](https://open.spotify.com/album/6RToM8hYUswESrNvnCsDq0) | 2:33 | 2023-09-20 | 2025-12-15 |
-| [Lightning in the Thunderstorm](https://open.spotify.com/track/1iyLHA2sSdFi8jw0nrwLG4) | [Astrinity](https://open.spotify.com/artist/1w4jhXTFvr5k1Zk7GJ7Iyq) | [Lightning in the Afternoon](https://open.spotify.com/album/0Mu1JfxyBPhMs5o4c1wTKa) | 2:33 | 2023-09-20 |  |
+| [Lightning in the Thunderstorm](https://open.spotify.com/track/1iyLHA2sSdFi8jw0nrwLG4) | [Astrinity](https://open.spotify.com/artist/1w4jhXTFvr5k1Zk7GJ7Iyq) | [Lightning in the Afternoon](https://open.spotify.com/album/0Mu1JfxyBPhMs5o4c1wTKa) | 2:33 | 2023-09-20 | 2026-12-05 |
 | [Lit up Sky](https://open.spotify.com/track/7gqGg9Fax0OdHyOcpatuL3) | [Indra](https://open.spotify.com/artist/4mZVOEyscSE2MEbntY11c3) | [Lit up Sky](https://open.spotify.com/album/2vj6kHYyG1WYZl5Mk4N7aS) | 3:28 | 2022-10-28 | 2026-03-08 |
 | [Low Rumble](https://open.spotify.com/track/5EjrSMKqigSble8fnFpOBH) | [Lumo](https://open.spotify.com/artist/2T0jucohOQ58uTtQR66BhK) | [Low Rumble](https://open.spotify.com/album/2SEPUlqUkyWxgkeB3z2pEc) | 2:24 | 2026-04-01 |  |
 | [Low Rumble of Rain and Thunder](https://open.spotify.com/track/1xxD524mnciVxvx1xQK3bJ) | [Leonard Poole](https://open.spotify.com/artist/4GKxXMgOwnbnvJN797HsDO) | [Hard Patio Rain with Thunder](https://open.spotify.com/album/6InpReae8r9WVfr0Z1I4wY) | 2:35 | 2023-01-13 |  |
@@ -206,6 +206,7 @@
 | [Thunderstorms in the Pyrenees](https://open.spotify.com/track/2nmTcjhiym7iZl5PHMsRuD) | [NATURE](https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1), [Chill Palm](https://open.spotify.com/artist/5bUGPaWS2tccpbiid4MSNE) | [Thunderstorm Crescendo](https://open.spotify.com/album/2Bg6xzoXwnHskRczt5qDJX) | 3:03 | 2025-09-23 |  |
 | [Thunderstorms on Coma Pedrosa](https://open.spotify.com/track/7zep8cZB1YOfEjuT2hhnfs) | [NATURE](https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1), [Chill Palm](https://open.spotify.com/artist/5bUGPaWS2tccpbiid4MSNE) | [Thunderstorm Crescendo](https://open.spotify.com/album/2Bg6xzoXwnHskRczt5qDJX) | 3:11 | 2025-09-23 |  |
 | [Thunderstruck](https://open.spotify.com/track/1xNNHG4PheCFA1pNllWAQ7) | [Snore Patrol](https://open.spotify.com/artist/07csNjxjo7yYEOCdpNlIMu) | [Seek Shelter](https://open.spotify.com/album/67JYm6xm9Y0Dz0fuua4H8D) | 3:24 | 2023-02-13 |  |
+| [Thunderstruck](https://open.spotify.com/track/6MrzqoAYOYSomYdO7RQP3C) | [Thunder In Paradise](https://open.spotify.com/artist/2oWN3OXJUk1mh7CAhkJeqX) | [Thunderstruck](https://open.spotify.com/album/4cRIMyFHA30UsDmaUspb9Q) | 3:16 | 2026-04-01 |  |
 | [Tonnerre au printemps](https://open.spotify.com/track/2HrG87Rc7DgpjyI02rcMPS) | [Linata Ebow](https://open.spotify.com/artist/11gO4yNtiNZ8xajSwSjjWw) | [Tonnerre au printemps](https://open.spotify.com/album/6kZ83TrcHx2QQIL3pfNTAF) | 2:55 | 2022-11-15 |  |
 | [Tormenta lejana](https://open.spotify.com/track/4H26XrehY3uGaYjMSQ9ZIY) | [Ciclo del Agua](https://open.spotify.com/artist/7jvfAbf9xdkVSlJx8XBbpJ) | [Precipitación](https://open.spotify.com/album/6m0K7pr7P5o7yB4aLCxYj3) | 2:33 | 2025-07-23 |  |
 | [Tropical Queensland Storm](https://open.spotify.com/track/0x6PMqz9jSDPDPqKwRhUjj) | [NATURE](https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1), [The Listening Planet](https://open.spotify.com/artist/0ibpxyRfuKDpHxLbMzji2Y) | [Thunderstorm Symphony](https://open.spotify.com/album/4XekPC0v7XEE3i8JVZM6qk) | 3:25 | 2024-04-15 | 2026-04-02 |

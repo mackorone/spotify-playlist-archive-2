@@ -4,7 +4,7 @@
 
 > The best new tracks in metal, hard rock, and all things heavy\. Cover: Bitter Breath
 
-13,076 songs - 36 day 1 hr 51 min
+13,077 songs - 36 day 1 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -6645,7 +6645,7 @@
 | [Like a River](https://open.spotify.com/track/07WDVqfATRJtjvg5t2KCkg) | [Lost in Hollywood](https://open.spotify.com/artist/7r7mwbmR3LZeRdOOklCfWP), [Of Virtue](https://open.spotify.com/artist/4GnK2zRFtw1gBoiFORWHsA) | [Like a River](https://open.spotify.com/album/5P8LnGBHmkYzjMtScVvRRz) | 3:19 | 2025-12-05 | 2026-01-15 |
 | [Like a Sunken Ship](https://open.spotify.com/track/3x2ZT5BPPLCKX0ZuRD6Oaq) | [Leprous](https://open.spotify.com/artist/4lgrzShsg2FLA89UM2fdO5) | [Like a Sunken Ship](https://open.spotify.com/album/6YUOHmRM9RlwTqpsfbCZ1W) | 4:04 | 2024-08-16 | 2024-08-24 |
 | [Like A Villain](https://open.spotify.com/track/2yAfzkn1JFekLsqVDDualq) | [Bad Omens](https://open.spotify.com/artist/3Ri4H12KFyu98LMjSoij5V) | [Like A Villain](https://open.spotify.com/album/0MarSikaOlnWAKSfpDaC1g) | 3:30 | 2022-01-21 | 2022-02-18 |
-| [LIKE CANCER](https://open.spotify.com/track/3vZ8RtPQbxc00loqEftzR3) | [Defocus](https://open.spotify.com/artist/4lqszvqBsOjOq4MItmZlsU), [Breakdown of Sanity](https://open.spotify.com/artist/2Y3KOzIjr8Dt1eRdoOaitU) | [LIKE CANCER](https://open.spotify.com/album/4Be7l72x9xQxhXC4G98yxv) | 2:51 | 2026-12-04 |  |
+| [LIKE CANCER](https://open.spotify.com/track/3vZ8RtPQbxc00loqEftzR3) | [Defocus](https://open.spotify.com/artist/4lqszvqBsOjOq4MItmZlsU), [Breakdown of Sanity](https://open.spotify.com/artist/20reGZ0TQPGvwx5U4xx6D8) | [LIKE CANCER](https://open.spotify.com/album/4Be7l72x9xQxhXC4G98yxv) | 2:51 | 2026-12-04 |  |
 | [Like Crystal](https://open.spotify.com/track/7kYu6QeM0sO6LSS6vYimA0) | [Dream on Dreamer](https://open.spotify.com/artist/1dgKyJ17rujJe8wpFaX67v) | [Like Crystal](https://open.spotify.com/album/5Zvc8C0t4f70OsE66qpi1S) | 3:07 | 2026-02-13 | 2026-02-28 |
 | [Like Cyanide](https://open.spotify.com/track/6vt6GUn7EhpMn2i4tQmRtN) | [Veio](https://open.spotify.com/artist/3QY5DMEgg7H5EAttsSHSSg) | [Like Cyanide](https://open.spotify.com/album/3WopKs28iUn1YLK4Bnr8mo) | 3:38 | 2022-05-06 | 2022-05-13 |
 | [Like Dogs](https://open.spotify.com/track/4TiQxCDeZfeFuBZZiMzV1J) | [Earthburner](https://open.spotify.com/artist/7fqhfpH3XM8547KokH7tZm) | [Permanent Dawn](https://open.spotify.com/album/4O2r5qZAw7G4teyOsYcQmj) | 0:37 | 2024-11-08 | 2024-11-16 |
@@ -6978,6 +6978,7 @@
 | [manic](https://open.spotify.com/track/2VOFysDjyzatXxlbpjlM2v) | [st.sinner](https://open.spotify.com/artist/3OeX9lekdj5s9FByuNxW8G) | [manic](https://open.spotify.com/album/03yjm9RzMkGhEfIkmrkZuy) | 2:58 | 2025-06-20 | 2025-07-11 |
 | [Manicure](https://open.spotify.com/track/3mxV6itnOB6PSCLtIrYFY3) | [Scene Queen](https://open.spotify.com/artist/6WandyxeDxlcOTwxtnTKP4) | [Manicure](https://open.spotify.com/album/0E09rOqWHosiaaK0hFNBoT) | 2:01 | 2026-02-27 | 2026-03-14 |
 | [Manifest](https://open.spotify.com/track/6cCOJ9wqhXqdtfJumc9n0P) | [Fear Of Domination](https://open.spotify.com/artist/4KmUqzBGTHWlO46RpvMBUq) | [VI: Revelation](https://open.spotify.com/album/4AryUOUaQCrJJbEGLLM3Xa) | 3:37 | 2021-12-17 | 2022-01-21 |
+| [Manifest Misery](https://open.spotify.com/track/2UCQojrDJocxdGohnUcx0m) | [Oceans Ate Alaska](https://open.spotify.com/artist/48zUWAXpgEXfpttz23pCNQ) | [Manifest Misery](https://open.spotify.com/album/0tLhHZB1KL3SuvFQjiu14r) | 3:40 | 2026-12-04 |  |
 | [Manifesting Darkness](https://open.spotify.com/track/0mtpmHtCzk3Kb3zg5rZ9Fk) | [Bewitcher](https://open.spotify.com/artist/3uqoS4269hIwo4DzfT15Wi) | [Manifesting Darkness](https://open.spotify.com/album/2AsahoDnRrlXh7vWQahL3b) | 5:00 | 2023-09-29 | 2023-10-07 |
 | [Manipulating Sky](https://open.spotify.com/track/299XkEfGBO2KbPPQ9XGldM) | [Avalanche Effect](https://open.spotify.com/artist/1lhzMZn54qAGcj8hdoMCCb) | [Manipulating Sky](https://open.spotify.com/album/78Io1MlrzyIAuVq42Emou8) | 3:15 | 2023-05-19 | 2023-05-27 |
 | [Mann gegen Wand](https://open.spotify.com/track/2EkBifzeNWLwocCDLrZAiP) | [KORA WINTER](https://open.spotify.com/artist/3yrMI0nTunPO2waZSzP1wj), [Alex Kerski](https://open.spotify.com/artist/1OPfYAqH4WmCVQ4l428QSM), [vianova](https://open.spotify.com/artist/01DWiz55UPC4lQOGIo4z5n), [Gerrit Engel](https://open.spotify.com/artist/7lq1Y7QaBbGO3fOtRSG6IE) | [Mann gegen Wand](https://open.spotify.com/album/7K83CXrAbxgKYRLWTqw023) | 3:33 | 2023-11-10 | 2023-11-18 |

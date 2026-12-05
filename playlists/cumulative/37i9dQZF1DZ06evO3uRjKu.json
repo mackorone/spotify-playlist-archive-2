@@ -1452,10 +1452,28 @@
       ],
       "date_added": "2022-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 286800,
       "name": "Soy un loco",
       "url": "https://open.spotify.com/track/5UmXB0hPoKr9JJOp5MttAx"
+    },
+    {
+      "album": {
+        "name": "7",
+        "url": "https://open.spotify.com/album/6lJ7uJF8ILH5zqMx3NuPFA"
+      },
+      "artists": [
+        {
+          "name": "Vilma Palma e Vampiros",
+          "url": "https://open.spotify.com/artist/5VQCk9RiLwri99OgOT34kq"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288862,
+      "name": "Soy Un Loco",
+      "url": "https://open.spotify.com/track/4X440PukPt9r9BL0fx4O82"
     },
     {
       "album": {

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 29368,
+  "num_followers": 29371,
   "original_name": "This Is David Allan Coe",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAAB//Gm3tQPPwy0rd7XIcZ12",
+  "snapshot_id": "axCxAAAAAAARVVKpvVtFZfAJGhHoWU/4",
   "tracks": [
     {
       "added_at": null,
@@ -164,9 +164,9 @@
           "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
         }
       ],
-      "duration_ms": 166960,
-      "name": "Cocaine Carolina",
-      "url": "https://open.spotify.com/track/35kvOewUqIxHMf8Djyk4IC"
+      "duration_ms": 139733,
+      "name": "It's Great to Be Single Again",
+      "url": "https://open.spotify.com/track/3VX583L6pfYx5dPqK9654S"
     },
     {
       "added_at": null,
@@ -228,9 +228,9 @@
           "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
         }
       ],
-      "duration_ms": 139733,
-      "name": "It's Great to Be Single Again",
-      "url": "https://open.spotify.com/track/3VX583L6pfYx5dPqK9654S"
+      "duration_ms": 166960,
+      "name": "Cocaine Carolina",
+      "url": "https://open.spotify.com/track/35kvOewUqIxHMf8Djyk4IC"
     },
     {
       "added_at": null,
@@ -607,22 +607,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "A Million Reasons",
-        "url": "https://open.spotify.com/album/1bfjEyZsT3daZv9quo6XMo"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 185287,
-      "name": "Free My Mind",
-      "url": "https://open.spotify.com/track/1ZIhTmbEwfnMJN1qO0rlJk"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "I've Got Something to Say",
         "url": "https://open.spotify.com/album/0KjdMYe1vTK5Dz2jLfIrnN"
       },
@@ -639,8 +623,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "David Allan Coe - 16 Biggest Hits",
-        "url": "https://open.spotify.com/album/7oSNiyE3ZinACkLFKikw7l"
+        "name": "A Million Reasons",
+        "url": "https://open.spotify.com/album/1bfjEyZsT3daZv9quo6XMo"
       },
       "artists": [
         {
@@ -648,9 +632,25 @@
           "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
         }
       ],
-      "duration_ms": 219306,
-      "name": "Mona Lisa Lost Her Smile",
-      "url": "https://open.spotify.com/track/3FOlVDzrfBuVfIy93fqgDN"
+      "duration_ms": 185287,
+      "name": "Free My Mind",
+      "url": "https://open.spotify.com/track/1ZIhTmbEwfnMJN1qO0rlJk"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Unchained",
+        "url": "https://open.spotify.com/album/7bM9q0YGIFtXJ3lw159O8w"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 192773,
+      "name": "Ain't Worth the Powder",
+      "url": "https://open.spotify.com/track/009rOUFn58lSEt2wzcNON3"
     },
     {
       "added_at": null,
@@ -671,8 +671,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Unchained",
-        "url": "https://open.spotify.com/album/7bM9q0YGIFtXJ3lw159O8w"
+        "name": "David Allan Coe - 16 Biggest Hits",
+        "url": "https://open.spotify.com/album/7oSNiyE3ZinACkLFKikw7l"
       },
       "artists": [
         {
@@ -680,9 +680,25 @@
           "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
         }
       ],
-      "duration_ms": 192773,
-      "name": "Ain't Worth the Powder",
-      "url": "https://open.spotify.com/track/009rOUFn58lSEt2wzcNON3"
+      "duration_ms": 219306,
+      "name": "Mona Lisa Lost Her Smile",
+      "url": "https://open.spotify.com/track/3FOlVDzrfBuVfIy93fqgDN"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Live at Billy Bob's Texas",
+        "url": "https://open.spotify.com/album/6UovhwsrRIA072Ywx6KgpV"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 197826,
+      "name": "Drank My Wife Away",
+      "url": "https://open.spotify.com/track/4y9t3AJ7Hj4ceYpxKBqESf"
     },
     {
       "added_at": null,
@@ -719,8 +735,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Live at Billy Bob's Texas",
-        "url": "https://open.spotify.com/album/6UovhwsrRIA072Ywx6KgpV"
+        "name": "Compass Point",
+        "url": "https://open.spotify.com/album/1tEXpuNhfMIPwxOxPO59kr"
       },
       "artists": [
         {
@@ -728,9 +744,9 @@
           "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
         }
       ],
-      "duration_ms": 197826,
-      "name": "Drank My Wife Away",
-      "url": "https://open.spotify.com/track/4y9t3AJ7Hj4ceYpxKBqESf"
+      "duration_ms": 188160,
+      "name": "The Fish Aren't Bitin' Today",
+      "url": "https://open.spotify.com/track/1bYzoLz1GonUYnrqjMppKc"
     },
     {
       "added_at": null,
@@ -751,22 +767,6 @@
       "duration_ms": 170200,
       "name": "This Bottle (In My Hand)",
       "url": "https://open.spotify.com/track/2eeK8aAZy6o7iyQhvhg5n0"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Compass Point",
-        "url": "https://open.spotify.com/album/1tEXpuNhfMIPwxOxPO59kr"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 188160,
-      "name": "The Fish Aren't Bitin' Today",
-      "url": "https://open.spotify.com/track/1bYzoLz1GonUYnrqjMppKc"
     },
     {
       "added_at": null,

@@ -1,12 +1,12 @@
 {
   "description": "the deep & minimal side of house & tech \u26cf\ufe0f\u26cf\ufe0f  \nfeaturing IDEMI",
-  "num_followers": 95146,
+  "num_followers": 95165,
   "original_name": "Deep & Minimal",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAq/rJlguvzQ2WJCOpx6JwmbJrb+",
+  "snapshot_id": "AAAAACBvf4sIp0L8DCkImFzYnQHh66JM",
   "tracks": [
     {
       "added_at": "2026-11-20 05:00:51",
@@ -245,6 +245,22 @@
       "url": "https://open.spotify.com/track/6IQ6Ybxf0hzzcmGpmfhDS7"
     },
     {
+      "added_at": "2026-12-04 15:03:52",
+      "album": {
+        "name": "Slow It Down",
+        "url": "https://open.spotify.com/album/16Lf6CxQ97waEHs2eeCfri"
+      },
+      "artists": [
+        {
+          "name": "Sasha GiGi",
+          "url": "https://open.spotify.com/artist/49Gce8amMAHaw4B0Jfb8i5"
+        }
+      ],
+      "duration_ms": 199536,
+      "name": "Slow It Down",
+      "url": "https://open.spotify.com/track/5nt9exMqNOXzIXh4094HfQ"
+    },
+    {
       "added_at": "2026-11-06 05:00:58",
       "album": {
         "name": "Gimme A Beat",
@@ -339,6 +355,22 @@
       "duration_ms": 164874,
       "name": "Blow Ya Mind - Beave & TYGE Remix",
       "url": "https://open.spotify.com/track/6LcXweEte89SKhfleC7gN2"
+    },
+    {
+      "added_at": "2026-12-04 16:15:01",
+      "album": {
+        "name": "Kinda Like That",
+        "url": "https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX"
+      },
+      "artists": [
+        {
+          "name": "Emily Nash",
+          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "Move",
+      "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
     },
     {
       "added_at": "2026-11-20 05:00:51",
@@ -861,6 +893,30 @@
       "url": "https://open.spotify.com/track/0IydeyNqfmTB0rgXpbrzxE"
     },
     {
+      "added_at": "2026-06-19 04:01:17",
+      "album": {
+        "name": "Puff Puff Pass (Nafe Smallz & Luke Dean Remix)",
+        "url": "https://open.spotify.com/album/0KRv87FFURKGhb4i7PMMmP"
+      },
+      "artists": [
+        {
+          "name": "Kitty Hall",
+          "url": "https://open.spotify.com/artist/3bq7T2hgRWGSJa2HLoU6EQ"
+        },
+        {
+          "name": "Nafe Smallz",
+          "url": "https://open.spotify.com/artist/3dKjmeRZcSUw617CoMzEA0"
+        },
+        {
+          "name": "Luke Dean",
+          "url": "https://open.spotify.com/artist/2BhXOZ96YbOdXz8F6HVUw4"
+        }
+      ],
+      "duration_ms": 335831,
+      "name": "Puff Puff Pass - Nafe Smallz & Luke Dean Remix",
+      "url": "https://open.spotify.com/track/45gMbNPiHzrzEIezRwPmiB"
+    },
+    {
       "added_at": "2026-10-02 04:01:31",
       "album": {
         "name": "Superstylin' (Kepler Remix)",
@@ -931,30 +987,6 @@
       "duration_ms": 150343,
       "name": "Breakaway",
       "url": "https://open.spotify.com/track/3Jyy6rdv5KGlqXrXREnUbj"
-    },
-    {
-      "added_at": "2026-06-19 04:01:17",
-      "album": {
-        "name": "Puff Puff Pass (Nafe Smallz & Luke Dean Remix)",
-        "url": "https://open.spotify.com/album/0KRv87FFURKGhb4i7PMMmP"
-      },
-      "artists": [
-        {
-          "name": "Kitty Hall",
-          "url": "https://open.spotify.com/artist/3bq7T2hgRWGSJa2HLoU6EQ"
-        },
-        {
-          "name": "Nafe Smallz",
-          "url": "https://open.spotify.com/artist/3dKjmeRZcSUw617CoMzEA0"
-        },
-        {
-          "name": "Luke Dean",
-          "url": "https://open.spotify.com/artist/2BhXOZ96YbOdXz8F6HVUw4"
-        }
-      ],
-      "duration_ms": 335831,
-      "name": "Puff Puff Pass - Nafe Smallz & Luke Dean Remix",
-      "url": "https://open.spotify.com/track/45gMbNPiHzrzEIezRwPmiB"
     },
     {
       "added_at": "2026-09-18 04:02:15",
@@ -1035,22 +1067,6 @@
       "duration_ms": 192180,
       "name": "In The Zone",
       "url": "https://open.spotify.com/track/4wPqBn3DqDyWN5hznwTRlm"
-    },
-    {
-      "added_at": "2026-09-11 04:01:32",
-      "album": {
-        "name": "Together",
-        "url": "https://open.spotify.com/album/6tcN6c8uhrzzlqdLeyn5nt"
-      },
-      "artists": [
-        {
-          "name": "Julian Fijma",
-          "url": "https://open.spotify.com/artist/3KEvY1XBn7ZqQcHhUoGeqy"
-        }
-      ],
-      "duration_ms": 186301,
-      "name": "Broken Love",
-      "url": "https://open.spotify.com/track/7dDyrOyL1NBPE8uUi217NO"
     },
     {
       "added_at": "2026-09-25 04:02:00",
@@ -1335,22 +1351,6 @@
       "duration_ms": 209090,
       "name": "No Joke",
       "url": "https://open.spotify.com/track/0p1CghK2CZsvdTNXlOTuUX"
-    },
-    {
-      "added_at": "2026-09-11 04:01:32",
-      "album": {
-        "name": "In My House EP",
-        "url": "https://open.spotify.com/album/18EvC2198KCX5yO1xEL8jU"
-      },
-      "artists": [
-        {
-          "name": "Lewis Taylor",
-          "url": "https://open.spotify.com/artist/6jthzPkuxcw4rYbkg6XnoR"
-        }
-      ],
-      "duration_ms": 180396,
-      "name": "In My House",
-      "url": "https://open.spotify.com/track/0TEppNd7RwCZ6gGKzYExPQ"
     },
     {
       "added_at": "2026-08-28 04:01:45",

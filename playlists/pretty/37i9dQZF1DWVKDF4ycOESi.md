@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 
 > Nuovi brani dei Pinguini Tattici Nucleari, Madame con Tony Boy, Shiva, California e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 372,310 likes - 100 songs - 5 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 372,376 likes - 100 songs - 5 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 | 3 | [Acqua Santa](https://open.spotify.com/track/6HsjIddCDjQHW9GwIFLz22) | [Shiva](https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS) | [Acqua Santa](https://open.spotify.com/album/1Blphk1hGTfQR2jqT5xoO2) | 3:19 |
 | 4 | [Rivoluzione Francese](https://open.spotify.com/track/6nkT2vo8HGITSFxSk4DZGT) | [California](https://open.spotify.com/artist/0vu2JgfLkiin1h7nadCS5y) | [Rivoluzione Francese](https://open.spotify.com/album/0QV70VrZlEn3AZLDa9JI5R) | 2:47 |
 | 5 | [The End Of The World \- From “Avengers: Doomsday”](https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [The End Of The World \(From “Avengers: Doomsday”\)](https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs) | 2:50 |
-| 6 | [VOGUE](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
+| 6 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
 | 7 | [Cambierò il finale](https://open.spotify.com/track/5Wt0MC82FQNYlkPbSsumWy) | [Nicolò Filippucci](https://open.spotify.com/artist/5v11UeQ72AbrburRA8fkMi) | [Cambierò il finale](https://open.spotify.com/album/10OwlVfcwotphzEdcbQTzx) | 2:59 |
 | 8 | [Primo Giorno D'Inverno](https://open.spotify.com/track/5cX0hAwUEsDyZV6RJT9ezN) | [Silent Bob](https://open.spotify.com/artist/4oEO6Ud3efrjTNSR9SMleI), [Sick Budd](https://open.spotify.com/artist/5h8RF4h6OhX1zIssiLPndr), [22simba](https://open.spotify.com/artist/4Xsf5hhfIyhTgiVymlPLA7) | [Primo Giorno D'Inverno](https://open.spotify.com/album/5iLt1kCU0xvDFnEJ61Vm4A) | 3:22 |
 | 9 | [Una paglia in Due](https://open.spotify.com/track/2Y7IIK2uGE7vk0sMVfBiU7) | [Latrelle](https://open.spotify.com/artist/2mUoO8KgRQOOzR0VoUWoEV), [N'](https://open.spotify.com/artist/5r2RIg0giawu4KBxNK0KL8) | [Silenzio Assordante](https://open.spotify.com/album/5VX34okgsGyOyzIXwGaYFn) | 3:06 |

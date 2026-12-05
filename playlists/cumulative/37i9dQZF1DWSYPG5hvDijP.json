@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-03-30",
-  "description": "Naya Hindi Hip-Hop! Cover: Nazz",
+  "description": "Naya Hindi Hip-Hop! Cover: Fat Krrent ",
   "name": "New Rap Hindi",
   "tracks": [
     {
@@ -1434,6 +1434,32 @@
       "duration_ms": 204829,
       "name": "Aadat",
       "url": "https://open.spotify.com/track/1mE2wvxKwaiSnvS3uCWUPn"
+    },
+    {
+      "album": {
+        "name": "Aadha Kash",
+        "url": "https://open.spotify.com/album/60LLCrhUvhtwQbSabxO3Cr"
+      },
+      "artists": [
+        {
+          "name": "DHAAR",
+          "url": "https://open.spotify.com/artist/7hqZ5oMqGEE7yMv0XFv7XE"
+        },
+        {
+          "name": "Ansh Batra",
+          "url": "https://open.spotify.com/artist/6AAJUY8d4F4FSxdzHy6EcP"
+        },
+        {
+          "name": "Oyee Dehliwal",
+          "url": "https://open.spotify.com/artist/2AO7fMn1qXMnSLXoeCRDRc"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164206,
+      "name": "Aadha Kash",
+      "url": "https://open.spotify.com/track/5Gpnk7eZSPzK5CVLZwRNHm"
     },
     {
       "album": {
@@ -14624,7 +14650,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 199714,
       "name": "FILAM",
       "url": "https://open.spotify.com/track/0arfqn72aeA6jPgtWOJuk0"
@@ -15850,6 +15876,24 @@
       "duration_ms": 184071,
       "name": "GANG & HOODIES",
       "url": "https://open.spotify.com/track/0ThCEz3hZpBTftDPKh2XUp"
+    },
+    {
+      "album": {
+        "name": "GANG GANG (From \"Trap Aiba\")",
+        "url": "https://open.spotify.com/album/3G8hiULm4Muvmv0CCvbun8"
+      },
+      "artists": [
+        {
+          "name": "Emiway Bantai",
+          "url": "https://open.spotify.com/artist/008PpLcKUtVXle6JSwkq3I"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133333,
+      "name": "GANG GANG - From \"Trap Aiba\"",
+      "url": "https://open.spotify.com/track/4KskQCXNbAnOkFxmDqNW5y"
     },
     {
       "album": {
@@ -18778,7 +18822,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 184800,
       "name": "HOOD TALK",
       "url": "https://open.spotify.com/track/222cS0OLPvL49jaqS52z4l"

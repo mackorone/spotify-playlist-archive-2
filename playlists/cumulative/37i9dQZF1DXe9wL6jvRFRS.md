@@ -4,7 +4,7 @@
 
 > spun from south london’s windmill scene, a thread of community\-driven experimental guitar music and constant evolution worldwide\. Man/Woman/Chainsaw on the cover.
 
-107 songs - 7 hr 40 min
+110 songs - 7 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -45,6 +45,7 @@
 | [Gmaps](https://open.spotify.com/track/0lMhNqruBNotSF05zdntaC) | [cowboyy](https://open.spotify.com/artist/65TVwNWUoKyfvlaxLLJQGh) | [Epic The Movie](https://open.spotify.com/album/6u4N8jsC3u7IYr7esQPICq) | 2:16 | 2025-07-10 |  |
 | [Good morning \(red\)](https://open.spotify.com/track/5Hr3cBLE1Qe7zAw6n1iGHW) | [caroline](https://open.spotify.com/artist/0nwTtqff9SoWoTnTFeZ7YA) | [caroline](https://open.spotify.com/album/4X12VfRomM649eKXd1qKMf) | 5:47 | 2025-07-10 |  |
 | [goop](https://open.spotify.com/track/3Wgbbu9iHJ0kQtokHnCCfl) | [mary in the junkyard](https://open.spotify.com/artist/48Kc3HRodbvm5ropMf9B6M) | [this old house](https://open.spotify.com/album/1QWJ3ijFhCMroSOOAR61Qf) | 3:20 | 2025-07-10 | 2026-07-17 |
+| [Great Destroyer](https://open.spotify.com/track/37VSm7OkJYKnGszEqUQm6d) | [Racing Mount Pleasant](https://open.spotify.com/artist/5zaSiNpGxS2lOvZTIZiOQX) | [Great Destroyer](https://open.spotify.com/album/3ovb20hHInBOA8IQA6cSGr) | 4:09 | 2026-12-04 |  |
 | [Gretchen](https://open.spotify.com/track/255KD8LTcbK1sqJVqtYwpe) | [Saint Clair](https://open.spotify.com/artist/79T09chv3YznpSxUAaAiAw) | [Gretchen](https://open.spotify.com/album/0uB6srYMGEDsmgE4sMzZj0) | 2:51 | 2026-07-16 |  |
 | [Gymnopédie](https://open.spotify.com/track/2nG9BddUCV1MsPnmQ5U00f) | [Tapir!](https://open.spotify.com/artist/7dYpljfleToKnSmBFqjqkd) | [The Pilgrim, Their God and The King of My Decrepit Mountain](https://open.spotify.com/album/4btBSwAto3RPLs2o4VLQJb) | 3:50 | 2025-07-10 | 2026-07-17 |
 | [Harry and the Jets](https://open.spotify.com/track/6lSAHuOAfFC5DtSQrCsfE3) | [Mouseatouille](https://open.spotify.com/artist/1RCFAywt6h42PGjgTOBNfa) | [Harry and the Jets](https://open.spotify.com/album/6FQ9I0d2e7pvddqHb3UgIC) | 4:16 | 2025-07-18 |  |
@@ -92,6 +93,7 @@
 | [Stardoll](https://open.spotify.com/track/690xzecwSrfqj50GwMKwSQ) | [Ninush](https://open.spotify.com/artist/1p5RlGU6wB8WuQc024cWB0) | [Stardoll](https://open.spotify.com/album/7eA3G6rOB8cAaJL4v9M5kp) | 3:12 | 2025-07-10 | 2026-07-17 |
 | [Still](https://open.spotify.com/track/1WTYHbDGKGNE7ujGhXj5sD) | [black midi](https://open.spotify.com/artist/7Hvq85OU8T7Hsd63zNBwaL) | [Hellfire](https://open.spotify.com/album/68z6MWYYNmvTcru1QMcYId) | 5:46 | 2025-07-10 |  |
 | [Strangers](https://open.spotify.com/track/2cLjmhezy7CVKMTRAOcnEx) | [Black Country, New Road](https://open.spotify.com/artist/3PP6ghmOlDl2jaKaH0avUN), [War Child Records](https://open.spotify.com/artist/6LUTQHiyRTjNLKtt9Ypstg) | [HELP\(2\)](https://open.spotify.com/album/1Qh1lG1yAjP3f8MeOuriGa) | 4:29 | 2026-03-06 |  |
+| [Stupid Boy](https://open.spotify.com/track/0RfrWr1Ej0zVvJstp4MT68) | [1000 Rabbits](https://open.spotify.com/artist/6KouMFgMa5zEeyXaeg6fvA) | [Stupid Boy](https://open.spotify.com/album/4gbvK3aMdBM7UJFOBabnEP) | 4:12 | 2026-12-04 |  |
 | [Sweet Sweet Rot](https://open.spotify.com/track/1lgrFc5fYFOlTTRAYvFM3g) | [Mr Speed](https://open.spotify.com/artist/2XtVVvHlydQyZTXLTM1mtC) | [Sweet Sweet Rot](https://open.spotify.com/album/2VHAEh7xIlJlPjf4fGpYFL) | 3:29 | 2026-07-16 |  |
 | [Taflu Dŵr](https://open.spotify.com/track/4OgRIII5BvnFvS4HzLmi4S) | [Peiriant](https://open.spotify.com/artist/2PMWedg2LEETdzWHOB60KI) | [Dychwelyd](https://open.spotify.com/album/1andxDOpfZj8Jzk1uXLosq) | 4:39 | 2025-07-10 |  |
 | [Target Practice](https://open.spotify.com/track/6ViXXJ6TMKmHIbgm3Hgqm8) | [My New Band Believe](https://open.spotify.com/artist/5bPSCPf8wOY03ENKd6Aw9O) | [My New Band Believe](https://open.spotify.com/album/0FypCc1StF9mNiLemcuJ3J) | 2:05 | 2026-04-24 |  |
@@ -111,6 +113,7 @@
 | [Two Dogs](https://open.spotify.com/track/3uN9hWY4v6LRU59opAtvB6) | [dust](https://open.spotify.com/artist/1QcbaOVrpo91k6rHnzhMeA) | [Sky is Falling](https://open.spotify.com/album/2Ji3HEhRwkQiSNgDki2mY2) | 5:28 | 2026-04-24 |  |
 | [twothousandandtwo](https://open.spotify.com/track/7BLNcnh1NwIct2oIQuYwV2) | [War Room](https://open.spotify.com/artist/07capJSDwiqRZPkID32RpX) | [Please Don't Fight In Here](https://open.spotify.com/album/1Hd4A3gIU5ZiNnuQ3w3k8N) | 6:00 | 2025-07-10 |  |
 | [Virgin Soil](https://open.spotify.com/track/71JKBAuXDBu6A9IkkNO3SB) | [1000 Rabbits](https://open.spotify.com/artist/6KouMFgMa5zEeyXaeg6fvA) | [Virgin Soil](https://open.spotify.com/album/5I7mZdoalfmV0j3xeKvtix) | 3:30 | 2026-02-20 |  |
+| [Vocal Fry Academia](https://open.spotify.com/track/5XiepwlrUiLfXJgFgN2CrP) | [Blue Bendy](https://open.spotify.com/artist/7Fv9bX6Oy7AhbhKXh5dgIG) | [Vocal Fry Academia](https://open.spotify.com/album/3WM7I6464bBGU0cPTOdcao) | 3:26 | 2026-12-04 |  |
 | [We're Home Now](https://open.spotify.com/track/0wuOtAHsrFs7SW0PnS6Ikx) | [Cagefly](https://open.spotify.com/artist/0fIkgtLZMpqeF1OhjIQp0q) | [Cagefly](https://open.spotify.com/album/2dxfj5YVAPAVhbfkoMUprk) | 7:27 | 2025-07-10 |  |
 | [Where The Barrel Meets The Badger](https://open.spotify.com/track/4xCxX6gOcz2pEuvNcdJZWZ) | [Dog Race](https://open.spotify.com/artist/36Ar4uCS5iNCgQLMFrWKyA) | [Return The Day](https://open.spotify.com/album/5um2imkoEj1KJCcn0rmN8x) | 4:48 | 2025-07-10 |  |
 | [Will It Come For You?](https://open.spotify.com/track/2jyMrDkLEg7eYN7rd10Ogm) | [Opus Kink](https://open.spotify.com/artist/1qDKbZJLaLlsaI7e6mHqm3) | [Will It Come For You?](https://open.spotify.com/album/5O1UE02lyplb6zw0pGH6pA) | 4:17 | 2026-07-16 |  |

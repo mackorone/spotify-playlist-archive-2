@@ -1,6 +1,6 @@
 {
   "description": "aqui tem feijoada hot dog com pur\u00ea sushi moqueca a\u00e7a\u00ed cm peixe frito mta coisa / Foto: L\u00e9o Foguete",
-  "num_followers": 766476,
+  "num_followers": 766479,
   "original_name": "Puro Suco do Brasil",
   "owner": {
     "name": "Spotify",
@@ -295,22 +295,6 @@
     {
       "added_at": "2026-12-04 03:00:23",
       "album": {
-        "name": "5 Letras (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2n2rkUusoJrLQkawfBNs7G"
-      },
-      "artists": [
-        {
-          "name": "Kamisa 10",
-          "url": "https://open.spotify.com/artist/39VceBo0jXir85LCeAmAIs"
-        }
-      ],
-      "duration_ms": 149126,
-      "name": "5 Letras - Ao Vivo",
-      "url": "https://open.spotify.com/track/5dWKCieYjorGiDPrjIvTXv"
-    },
-    {
-      "added_at": "2026-12-04 03:00:23",
-      "album": {
         "name": "Traidor",
         "url": "https://open.spotify.com/album/5S4YtBmGC3LGBIYKMZJCEN"
       },
@@ -327,6 +311,22 @@
       "duration_ms": 199387,
       "name": "Traidor",
       "url": "https://open.spotify.com/track/6gjqPHut0PC4OS2VJWgDtB"
+    },
+    {
+      "added_at": "2026-12-04 03:00:23",
+      "album": {
+        "name": "5 Letras (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2n2rkUusoJrLQkawfBNs7G"
+      },
+      "artists": [
+        {
+          "name": "Kamisa 10",
+          "url": "https://open.spotify.com/artist/39VceBo0jXir85LCeAmAIs"
+        }
+      ],
+      "duration_ms": 149126,
+      "name": "5 Letras - Ao Vivo",
+      "url": "https://open.spotify.com/track/5dWKCieYjorGiDPrjIvTXv"
     },
     {
       "added_at": "2026-12-04 03:00:23",
@@ -375,30 +375,6 @@
     {
       "added_at": "2026-12-04 03:00:23",
       "album": {
-        "name": "Saudade do Carai",
-        "url": "https://open.spotify.com/album/3PWOSqpHDsgbSNFjnsDTLn"
-      },
-      "artists": [
-        {
-          "name": "Mari Fernandez",
-          "url": "https://open.spotify.com/artist/0BHm7qbh3ENxvXzkQAG7MP"
-        },
-        {
-          "name": "Grelo",
-          "url": "https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt"
-        },
-        {
-          "name": "Natanzinho Lima",
-          "url": "https://open.spotify.com/artist/0Il5vC8lqunSFNav4mMLxU"
-        }
-      ],
-      "duration_ms": 170777,
-      "name": "Saudade do Carai",
-      "url": "https://open.spotify.com/track/0HixceBFegrCY3GFBB7SlQ"
-    },
-    {
-      "added_at": "2026-12-04 03:00:23",
-      "album": {
         "name": "Resenha dos Amigos 2.0 ( Especial )",
         "url": "https://open.spotify.com/album/2C9dlY2KoeQhFNoaKCQoAi"
       },
@@ -439,6 +415,30 @@
       "duration_ms": 255758,
       "name": "Resenha dos Amigos 2.0 ( Especial )",
       "url": "https://open.spotify.com/track/7wW8HwFnKatnDBIFmbOLc5"
+    },
+    {
+      "added_at": "2026-12-04 03:00:23",
+      "album": {
+        "name": "Saudade do Carai",
+        "url": "https://open.spotify.com/album/3PWOSqpHDsgbSNFjnsDTLn"
+      },
+      "artists": [
+        {
+          "name": "Mari Fernandez",
+          "url": "https://open.spotify.com/artist/0BHm7qbh3ENxvXzkQAG7MP"
+        },
+        {
+          "name": "Grelo",
+          "url": "https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt"
+        },
+        {
+          "name": "Natanzinho Lima",
+          "url": "https://open.spotify.com/artist/0Il5vC8lqunSFNav4mMLxU"
+        }
+      ],
+      "duration_ms": 170777,
+      "name": "Saudade do Carai",
+      "url": "https://open.spotify.com/track/0HixceBFegrCY3GFBB7SlQ"
     },
     {
       "added_at": "2026-12-04 03:00:23",
@@ -499,6 +499,38 @@
     {
       "added_at": "2026-12-04 03:00:23",
       "album": {
+        "name": "SEQU\u00caNCIA FEITICEIRA",
+        "url": "https://open.spotify.com/album/1PUmgnEGrn78cJ6g0O6jry"
+      },
+      "artists": [
+        {
+          "name": "PEDRO SAMPAIO",
+          "url": "https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1"
+        },
+        {
+          "name": "Mc Gw",
+          "url": "https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2"
+        },
+        {
+          "name": "Mc Jhey",
+          "url": "https://open.spotify.com/artist/34giN3qeTOdgDSJIdtIMdm"
+        },
+        {
+          "name": "Mc Rodrigo do CN",
+          "url": "https://open.spotify.com/artist/54bV1pHNm5h5EcEgMis1RC"
+        },
+        {
+          "name": "MC Nito",
+          "url": "https://open.spotify.com/artist/0EOOwVUWdPElrXOJyKOiBw"
+        }
+      ],
+      "duration_ms": 129692,
+      "name": "SEQU\u00caNCIA FEITICEIRA",
+      "url": "https://open.spotify.com/track/4Lwm0XFseZ09OBdmUJlcYp"
+    },
+    {
+      "added_at": "2026-12-04 03:00:23",
+      "album": {
         "name": "Farra \u00c9 Comigo",
         "url": "https://open.spotify.com/album/05YET1uGss7qzt2oeV236O"
       },
@@ -539,38 +571,6 @@
       "duration_ms": 133396,
       "name": "Assunto",
       "url": "https://open.spotify.com/track/21KxzoufcNs3QeO325eVt2"
-    },
-    {
-      "added_at": "2026-12-04 03:00:23",
-      "album": {
-        "name": "SEQU\u00caNCIA FEITICEIRA",
-        "url": "https://open.spotify.com/album/1PUmgnEGrn78cJ6g0O6jry"
-      },
-      "artists": [
-        {
-          "name": "PEDRO SAMPAIO",
-          "url": "https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1"
-        },
-        {
-          "name": "Mc Gw",
-          "url": "https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2"
-        },
-        {
-          "name": "Mc Jhey",
-          "url": "https://open.spotify.com/artist/34giN3qeTOdgDSJIdtIMdm"
-        },
-        {
-          "name": "Mc Rodrigo do CN",
-          "url": "https://open.spotify.com/artist/54bV1pHNm5h5EcEgMis1RC"
-        },
-        {
-          "name": "MC Nito",
-          "url": "https://open.spotify.com/artist/0EOOwVUWdPElrXOJyKOiBw"
-        }
-      ],
-      "duration_ms": 129692,
-      "name": "SEQU\u00caNCIA FEITICEIRA",
-      "url": "https://open.spotify.com/track/4Lwm0XFseZ09OBdmUJlcYp"
     },
     {
       "added_at": "2026-12-04 03:00:23",
@@ -883,22 +883,6 @@
     {
       "added_at": "2026-12-04 03:00:23",
       "album": {
-        "name": "Bregu\u00edssimo",
-        "url": "https://open.spotify.com/album/0MvbkHT4M8vWtS5kS2C9Tt"
-      },
-      "artists": [
-        {
-          "name": "Grelo",
-          "url": "https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt"
-        }
-      ],
-      "duration_ms": 154165,
-      "name": "Baby Cad\u00ea Voc\u00ea",
-      "url": "https://open.spotify.com/track/7pJE5wSLgS6b1RwaMRuUTW"
-    },
-    {
-      "added_at": "2026-12-04 03:00:23",
-      "album": {
         "name": "Ilha do Arrocha (Ao Vivo)",
         "url": "https://open.spotify.com/album/4pwSZHx7ecBtj2vDuL9OuI"
       },
@@ -915,6 +899,22 @@
       "duration_ms": 142222,
       "name": "Quase Foi - Ao Vivo",
       "url": "https://open.spotify.com/track/5EibUIcUpw6CnkSk2sVFns"
+    },
+    {
+      "added_at": "2026-12-04 03:00:23",
+      "album": {
+        "name": "Bregu\u00edssimo",
+        "url": "https://open.spotify.com/album/0MvbkHT4M8vWtS5kS2C9Tt"
+      },
+      "artists": [
+        {
+          "name": "Grelo",
+          "url": "https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt"
+        }
+      ],
+      "duration_ms": 154165,
+      "name": "Baby Cad\u00ea Voc\u00ea",
+      "url": "https://open.spotify.com/track/7pJE5wSLgS6b1RwaMRuUTW"
     },
     {
       "added_at": "2026-12-04 03:00:23",
@@ -975,22 +975,6 @@
     {
       "added_at": "2026-12-04 03:00:23",
       "album": {
-        "name": "Bregu\u00edssimo (Vol.1)",
-        "url": "https://open.spotify.com/album/0Bqf7qn2GytcYPRZCghWiS"
-      },
-      "artists": [
-        {
-          "name": "Grelo",
-          "url": "https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt"
-        }
-      ],
-      "duration_ms": 166399,
-      "name": "O Rosto E O Resto",
-      "url": "https://open.spotify.com/track/4rxwbN8v8OebKEBQIZzOVY"
-    },
-    {
-      "added_at": "2026-12-04 03:00:23",
-      "album": {
         "name": "Biquini de Croch\u00ea (Ao Vivo)",
         "url": "https://open.spotify.com/album/2EK55FfUlkMsuYBFxEwV1x"
       },
@@ -1007,6 +991,38 @@
       "duration_ms": 142026,
       "name": "Biquini de Croch\u00ea - Ao Vivo",
       "url": "https://open.spotify.com/track/1eAlbcVnD9Eld8KOgccocD"
+    },
+    {
+      "added_at": "2026-12-04 03:00:23",
+      "album": {
+        "name": "Bregu\u00edssimo (Vol.1)",
+        "url": "https://open.spotify.com/album/0Bqf7qn2GytcYPRZCghWiS"
+      },
+      "artists": [
+        {
+          "name": "Grelo",
+          "url": "https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt"
+        }
+      ],
+      "duration_ms": 166399,
+      "name": "O Rosto E O Resto",
+      "url": "https://open.spotify.com/track/4rxwbN8v8OebKEBQIZzOVY"
+    },
+    {
+      "added_at": "2026-12-04 03:00:23",
+      "album": {
+        "name": "Viva WS no Modo Prime",
+        "url": "https://open.spotify.com/album/2q5RI4RDot4sVFFpVUuudZ"
+      },
+      "artists": [
+        {
+          "name": "Wesley Safad\u00e3o",
+          "url": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
+        }
+      ],
+      "duration_ms": 135226,
+      "name": "Devagarinho",
+      "url": "https://open.spotify.com/track/3ZvpLoyAxsL9wvlaeKi4qr"
     },
     {
       "added_at": "2026-12-04 03:00:23",
@@ -1335,26 +1351,6 @@
       "duration_ms": 142026,
       "name": "Biquini de Croch\u00ea - Ao Vivo",
       "url": "https://open.spotify.com/track/4MssRKwgZr40K0E7lcLCnb"
-    },
-    {
-      "added_at": "2026-12-04 03:00:23",
-      "album": {
-        "name": "Tasquinho do Passado (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6iA1wqAXW33XM082iHYdbt"
-      },
-      "artists": [
-        {
-          "name": "O GAROTO DA RP",
-          "url": "https://open.spotify.com/artist/0naOwt9yLi5sg9zNz49h7V"
-        },
-        {
-          "name": "Hitstar",
-          "url": "https://open.spotify.com/artist/42eIB6VfunEI8Y1XxLK3Zv"
-        }
-      ],
-      "duration_ms": 280593,
-      "name": "Tropicana (Morena Tropicana) / Girassol / La Belle De Jour - Ao Vivo",
-      "url": "https://open.spotify.com/track/7qQPoVGbxYSkRZxnG5WROL"
     }
   ],
   "unique_name": "Puro Suco do Brasil",

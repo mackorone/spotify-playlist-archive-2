@@ -4,7 +4,7 @@
 
 > The NEW radio! Huge playlist to brighten long days, from all genres\. Shuffle it! New music added daily :\) www.avondalerecords.com
 
-2,967 songs - 6 day 21 hr 7 min
+2,972 songs - 6 day 21 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@
 | [Abaddon](https://open.spotify.com/track/06sblMoAO7CaPcIAcamm9B) | [Peak Level](https://open.spotify.com/artist/3bM9OXS4SVUI0UW9DMw5ss) | [Abaddon](https://open.spotify.com/album/4qFzmjuuTKUKtsLfwlzli6) | 4:36 | 2026-04-04 | 2026-04-24 |
 | [About a Girl](https://open.spotify.com/track/6osg5L0yTjCa4ExGLYa9Tm) | [Kutas](https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq) | [About a Girl](https://open.spotify.com/album/3C6PoM9SZ4OwNjpZReQxNB) | 2:45 | 2026-07-10 | 2026-08-01 |
 | [About the stories](https://open.spotify.com/track/6odSngLSbKSSjqaMqcBqLJ) | [ZaxbysRevenge](https://open.spotify.com/artist/42551TZcVQtBW5bsn3lotC) | [ZaxbysRevenge](https://open.spotify.com/album/5wADxxng7DgM2yaDDZfpwn) | 4:19 | 2026-10-16 | 2026-11-16 |
-| [Absence Of Ligth](https://open.spotify.com/track/59y49qm2IHGDhTYyQrOrLq) | [RULE OF TWO](https://open.spotify.com/artist/3AwfRAzk2JeC9w5xyTGawX) | [Absence Of Ligth](https://open.spotify.com/album/4WvG9o8m5nNFxeINLZ9Ijo) | 4:02 | 2026-11-19 |  |
+| [Absence Of Ligth](https://open.spotify.com/track/59y49qm2IHGDhTYyQrOrLq) | [RULE OF TWO](https://open.spotify.com/artist/3AwfRAzk2JeC9w5xyTGawX) | [Absence Of Light](https://open.spotify.com/album/4WvG9o8m5nNFxeINLZ9Ijo) | 4:02 | 2026-11-19 |  |
 | [Abyss & Oblivion](https://open.spotify.com/track/1ICNHYNFH1M19BANTgfbY2) | [Hollow Youth](https://open.spotify.com/artist/6L3Xk2XPdu8ojM5ZSh9Uw6) | [Abyss & Oblivion](https://open.spotify.com/album/3J1HO6lC1DA2eX2Dp6fcqN) | 3:55 | 2026-01-05 | 2026-02-06 |
 | [Acid Bloom](https://open.spotify.com/track/2bDQNSWxuj3UGxq2w50Vtu) | [Lyric Noel](https://open.spotify.com/artist/77cvyQlM3ovknD2b0Kk6bI), [Stitched Up Heart](https://open.spotify.com/artist/4XG961Y3fzZF5k2gfpnaNt), [Judge & Jury](https://open.spotify.com/artist/2p1FiOhFr2sED9OxKVNRbB) | [Acid Bloom](https://open.spotify.com/album/6Rd8Ndwd7fLiyjoIoaZHKx) | 3:16 | 2026-07-23 | 2026-08-13 |
 | [ACT YOUR WAGE](https://open.spotify.com/track/6HcIr2p7VT5BrAdbManafE) | [Faisal Ryan](https://open.spotify.com/artist/1YqLPQqfuH43PCN5HhwBFP) | [ACT YOUR WAGE](https://open.spotify.com/album/21oePuj5IH2GlpGjJPfWnY) | 3:06 | 2025-11-19 | 2025-12-10 |
@@ -1149,6 +1149,7 @@
 | [High Waves](https://open.spotify.com/track/3EnpPXWnbkcOgb4VN3UZuk) | [Banner Of The Sun](https://open.spotify.com/artist/2mXehPu27jCUu7PuQgYoZq) | [High Waves](https://open.spotify.com/album/7yBWbfqK8KrB5SAofb4y2H) | 6:25 | 2026-01-16 | 2026-02-05 |
 | [higher](https://open.spotify.com/track/6qg7kcIeVMsGCBVFo9jMwb) | [hologramme](https://open.spotify.com/artist/1BGuYvloWzXEEDKzPoy7Kt) | [higher](https://open.spotify.com/album/0Hz6W8cEl7nwZEp8wKkKQd) | 4:38 | 2026-03-20 | 2026-04-17 |
 | [Highway Maintenance](https://open.spotify.com/track/0SlCUGQmeS4u1bnroVW08r) | [Julience](https://open.spotify.com/artist/4SlykBMGNk8EXDDFfphLvL) | [Highway Maintenance](https://open.spotify.com/album/0J1QQLCiEgAWgbHS1H5eiO) | 5:37 | 2025-12-15 | 2026-01-06 |
+| [Hiraeth](https://open.spotify.com/track/55z92b5vlccFcsKD7rPnW2) | [Heavy Temple](https://open.spotify.com/artist/2x9vjyUV8Q2Mlx7tqyeofq) | [Garden of Heathens](https://open.spotify.com/album/3NVX7g7gViejQP2iYOleFo) | 3:58 | 2026-12-04 |  |
 | [History Books](https://open.spotify.com/track/3SeAnAns6OJ8yhec84W9vB) | [What Did You Expect?](https://open.spotify.com/artist/1zOBosfEV4TPD89YHBKpFd) | [History Books](https://open.spotify.com/album/1OUfo35JxkyM39D6wr98AW) | 2:57 | 2026-11-02 | 2026-12-03 |
 | [Hits Hard](https://open.spotify.com/track/2fblQwOSFg4tacGq8DtO9B) | [Lady Owl](https://open.spotify.com/artist/0ecpr2cVYXUH5z3wSybqZO) | [Acid Viking](https://open.spotify.com/album/4JKHsT37qFoVdD5yYXYnPz) | 3:43 | 2026-03-28 | 2026-04-17 |
 | [Hold Me](https://open.spotify.com/track/3nkNF6lKHHUmJjfDOkRg8O) | [FRANZ](https://open.spotify.com/artist/5LoUudormLukQsMGi83Cev), [CONTROL BURN](https://open.spotify.com/artist/2PQa2icYRmNR5CUbva9MgB) | [Hold Me](https://open.spotify.com/album/5JD05C7f065Db5oliejiri) | 2:56 | 2026-07-20 | 2026-08-13 |
@@ -1768,6 +1769,7 @@
 | [Nobody's Fool](https://open.spotify.com/track/060lqtcHatQFDNW4V3v0sg) | [Fuzzysurf](https://open.spotify.com/artist/1bkA5fvhe6Xb3KNFiyEI2B) | [Black Licorice](https://open.spotify.com/album/1T7kY2tnXmFdiKmOjtljyz) | 3:33 | 2026-10-05 | 2026-11-05 |
 | [NOISE](https://open.spotify.com/track/4M0CRcTGRvGxqetJ1opJwH) | [The Carringtons](https://open.spotify.com/artist/1TzOrg50WZ2LTakBzrlRNy) | [NOISE](https://open.spotify.com/album/2dLWUUpOL8oXIAPWHZ1J1Y) | 2:00 | 2026-09-04 | 2026-10-05 |
 | [nomad](https://open.spotify.com/track/3qZpVtOkVmO5vTcAPhpf2l) | [Noorag](https://open.spotify.com/artist/00pawg55oM8J4PPbekB1IT) | [nomad](https://open.spotify.com/album/6PpcohKzSTc8n3UOOLYbBl) | 2:48 | 2026-06-11 | 2026-07-04 |
+| [NON CI SEI PIU'](https://open.spotify.com/track/1O7sSz0mUvl98Q3bUiPkJM) | [Jhonny Cannuccia](https://open.spotify.com/artist/38JrUTP1Vd26MyxJ9Gd4Tn) | [NON CI SEI PIU'](https://open.spotify.com/album/2B2K9KENRlfwLvdxtZNUeh) | 2:59 | 2026-12-04 |  |
 | [Non hai mai capito un cazzo](https://open.spotify.com/track/3ujVDluuhVb3Yej7wxJYv0) | [B\-erre](https://open.spotify.com/artist/5RoNocaWSwVXPlWzh61GbT) | [Profondo Rosso](https://open.spotify.com/album/2gEACwgO3Ai5NuSuxFjyRY) | 1:29 | 2026-01-17 | 2026-02-05 |
 | [Nonstop](https://open.spotify.com/track/1FBo9A315j7URLFVTao8XY) | [Prizecard](https://open.spotify.com/artist/1BcCMApD8OexJp7iyqjhv8) | [Nonstop](https://open.spotify.com/album/184kqhFDdnSWdUOnAgkjwV) | 3:22 | 2026-01-21 | 2026-02-12 |
 | [Normal](https://open.spotify.com/track/4vepTEp0O8iO0v6m1Je4p9) | [Titx Colletti](https://open.spotify.com/artist/1e77CCof6xxzniAC8VKPLs) | [Normal](https://open.spotify.com/album/4BvrUFAgcW2jjZk5vXh2HT) | 2:28 | 2026-07-19 | 2026-08-13 |
@@ -1881,6 +1883,7 @@
 | [Pale Face](https://open.spotify.com/track/0JhnzPFQMiU9rX6KF6b6B9) | [Katrina](https://open.spotify.com/artist/2hpCkArHzQ852NRLx6TG2o) | [Pale Face](https://open.spotify.com/album/46VywIGGdZzTVNta5HTcy5) | 4:22 | 2025-12-19 | 2026-01-15 |
 | [Palestina](https://open.spotify.com/track/3YorwdZxIXL0Q6ZeZ3sems) | [Lo Que Nunca Fuimos](https://open.spotify.com/artist/6fjRwIsTHVRTAELwXewKBI) | [Paloma](https://open.spotify.com/album/1D3LUKlCurWpO7LlWovGIL) | 1:48 | 2026-03-21 | 2026-04-17 |
 | [Palinuro](https://open.spotify.com/track/3GFtvziBK5oTDhIy6OMpEf) | [Distilleria Sonora](https://open.spotify.com/artist/26uy7vkjGfk0dwBhoiQRt9) | [La Finestra Sul Muro](https://open.spotify.com/album/6EYG4dVoyhnLDe8lzEBbO8) | 3:26 | 2026-11-20 |  |
+| [Palliative Care](https://open.spotify.com/track/6wjRnYImuk5kAqVh1ZDA4V) | [Revenant Sun](https://open.spotify.com/artist/6Q0ljtw7dxz6PCid0n8ZJA) | [Palliative Care](https://open.spotify.com/album/5LQZkiiSSlSBwFS55S8NbK) | 2:51 | 2026-12-04 |  |
 | [Paloma](https://open.spotify.com/track/2olsbUwBbE9MHbUjGoXNTu) | [Lo Que Nunca Fuimos](https://open.spotify.com/artist/6fjRwIsTHVRTAELwXewKBI) | [Paloma](https://open.spotify.com/album/1D3LUKlCurWpO7LlWovGIL) | 1:55 | 2026-03-30 | 2026-04-21 |
 | [Panic Juice](https://open.spotify.com/track/63q0ihfuEXYK8ioFsRPvyK) | [Pet Mammoth](https://open.spotify.com/artist/4UPI1SKg2J96H4vhZZhlXv) | [Panic Juice](https://open.spotify.com/album/6hdeJ1N3y06BE9KEskDHBH) | 2:05 | 2026-09-18 | 2026-10-20 |
 | [Pantallas de Plomo](https://open.spotify.com/track/5xoO3OZxCXLfqUg09fdU2q) | [PunkoniA](https://open.spotify.com/artist/3kr51tm8al5xAW5wTSBpnd) | [Pantallas de Plomo](https://open.spotify.com/album/10XyGf869NPJ1g53woxYW4) | 2:54 | 2025-12-23 | 2026-01-15 |
@@ -2395,6 +2398,7 @@
 | [Succumber](https://open.spotify.com/track/5SgoJiHnbT9NYv0HomVd0b) | [The Disorder Unit](https://open.spotify.com/artist/5odi17P7Ak4GmQ72xdg0F2) | [Echo Of A Shadow](https://open.spotify.com/album/0G5il9gzou2IGEidkERa6L) | 3:38 | 2026-07-26 | 2026-08-26 |
 | [Such a Burden](https://open.spotify.com/track/0AdM4ZxBcBbhwBArMGVkFy) | [BADSQUATCH](https://open.spotify.com/artist/4dh7Ueabu11duuGuITUWpx) | [Such a Burden](https://open.spotify.com/album/6Y9a5re3d3QMHmCH2w3efg) | 2:49 | 2026-03-11 | 2026-04-12 |
 | [Suffocate](https://open.spotify.com/track/1HKpxECheP56EpoEf2552h) | [Thryne](https://open.spotify.com/artist/1h0DVLrg1C8l3gUo0ZgFnT) | [Suffocate](https://open.spotify.com/album/2Lf5lv42euE8VEV1ypzDX3) | 4:16 | 2026-04-05 | 2026-04-24 |
+| [Suit and Tie \(hole in my head\)](https://open.spotify.com/track/45JyJmB7t89IUKUSPfCrvE) | [KISSING CONCRETE](https://open.spotify.com/artist/3p8IvizUfUh1kPWLNeiec0) | [Songs Nobody Asked For](https://open.spotify.com/album/0MZb2SZ4HK4x491Nc7WyY3) | 3:12 | 2026-12-04 |  |
 | [Suits & Ties](https://open.spotify.com/track/0xdGJHJZTsMiLPeOSdgw44) | [Arcane Bloom](https://open.spotify.com/artist/20ynOuSCxqxVr8Bp8NgUMy) | [ONE WAY TICKET](https://open.spotify.com/album/7273XFCUKmNqzJnU7h1d4V) | 4:12 | 2025-12-16 | 2026-01-06 |
 | [Suizid](https://open.spotify.com/track/0YbAycMvzRJKDQqW2keahX) | [Bierkenstock](https://open.spotify.com/artist/6EpNThKCVl7Fs0ebxfbQNJ) | [Alkoholisierung der Jugend](https://open.spotify.com/album/1RhQa9sSmmFNWbHgSI7EwO) | 1:53 | 2025-11-11 | 2025-12-10 |
 | [Sullen Freak](https://open.spotify.com/track/1X1XPu1wrVyeDv1sGqK0bL) | [Certain Things](https://open.spotify.com/artist/4H0knsbOya73QdC4lzxv7p) | [Sullen Freak](https://open.spotify.com/album/1WRommDffbgERpjcR73nIS) | 1:41 | 2026-06-11 | 2026-07-13 |
@@ -2435,6 +2439,7 @@
 | [Sweet Tooth](https://open.spotify.com/track/4Xg1L0uJ681WPzOCkKzDB9) | [Bollard](https://open.spotify.com/artist/3YpN5GsxudIC6EgsT2R7xG) | [HEAT](https://open.spotify.com/album/5QtcA8K8IhUJdgSpFAMvKN) | 3:53 | 2026-11-07 |  |
 | [Swept Away](https://open.spotify.com/track/0z344XByFFX3tIl6Rx7pbP) | [Curselife](https://open.spotify.com/artist/2QeESBmZ98ih47hCBoF5iz) | [Swept Away](https://open.spotify.com/album/72pgK92PFgFer4dIeuVAOt) | 3:04 | 2026-02-23 | 2026-03-27 |
 | [Swirl](https://open.spotify.com/track/4e0k4VecDdbaZbR6ckksMT) | [sharpened knives](https://open.spotify.com/artist/4CNxLphbFJg9tc9QXH7y2V) | [Angelbreath](https://open.spotify.com/album/23r4D5NACpDy8ksiGTzH0T) | 3:27 | 2026-07-31 | 2026-08-26 |
+| [SWITCHBLADE](https://open.spotify.com/track/0qlF97HyrxxNsk7PGj9ZZV) | [Sails of Serenity](https://open.spotify.com/artist/1vWZ2NhEkcwwXsucmQQ4xl) | [SWITCHBLADE](https://open.spotify.com/album/7gau9q388xv3cUfl60wFCG) | 3:12 | 2026-12-04 |  |
 | [Sword And Shield](https://open.spotify.com/track/2R71lylNwv67mmPBwjTCYS) | [Yürümeyen Merdiven](https://open.spotify.com/artist/5qxtKwjihWyBWuy7Tjs3ue) | [Sword And Shield](https://open.spotify.com/album/7GIM4hfDcnStwIdShQnNym) | 3:26 | 2025-11-19 | 2025-12-10 |
 | [Symbol of Absence](https://open.spotify.com/track/3aGQqnQXTlEASZuDh4d6C3) | [Déjà Young](https://open.spotify.com/artist/6FXPElF9E7z8LEe21uMzr7) | [Symbol of Absence](https://open.spotify.com/album/3GeTP3sWi4i4acX36zKfDo) | 4:06 | 2025-11-14 | 2026-04-24 |
 | [Symptoms of You](https://open.spotify.com/track/2JpOjYurMmAaEZGpM8SFnO) | [Rich Packman](https://open.spotify.com/artist/0QCcrb1f3NFZleDodMIMU7) | [Symptoms of You](https://open.spotify.com/album/3FzbJenoiPOrEzbpIWqNBP) | 3:17 | 2026-03-27 | 2026-08-26 |

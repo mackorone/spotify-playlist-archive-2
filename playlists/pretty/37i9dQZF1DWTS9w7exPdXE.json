@@ -1,6 +1,6 @@
 {
   "description": "Nederpop en Volkspop meezingers.",
-  "num_followers": 176616,
+  "num_followers": 176658,
   "original_name": "Hollandse Meezingers",
   "owner": {
     "name": "Spotify",
@@ -395,26 +395,6 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
-        "name": "Van Brabant naar Bordeaux",
-        "url": "https://open.spotify.com/album/3tAR71Sp3TMaRyksREFpl6"
-      },
-      "artists": [
-        {
-          "name": "Frans Bauer",
-          "url": "https://open.spotify.com/artist/0v4CvkMzWBQ1wZIMl2BqQW"
-        },
-        {
-          "name": "Kafke",
-          "url": "https://open.spotify.com/artist/0nC1zkioNJaPntz8XAeLx9"
-        }
-      ],
-      "duration_ms": 182382,
-      "name": "Van Brabant naar Bordeaux",
-      "url": "https://open.spotify.com/track/6jSvbOJNCvgeTBQS0LVlRk"
-    },
-    {
-      "added_at": "2026-09-24 22:08:52",
-      "album": {
         "name": "De Stad",
         "url": "https://open.spotify.com/album/74oRzSmRTs0BPr4rQSvywO"
       },
@@ -431,6 +411,26 @@
       "duration_ms": 158857,
       "name": "De Stad",
       "url": "https://open.spotify.com/track/2N0J2JFNDuRh4bEiaYWTHY"
+    },
+    {
+      "added_at": "2026-09-24 22:08:52",
+      "album": {
+        "name": "Van Brabant naar Bordeaux",
+        "url": "https://open.spotify.com/album/3tAR71Sp3TMaRyksREFpl6"
+      },
+      "artists": [
+        {
+          "name": "Frans Bauer",
+          "url": "https://open.spotify.com/artist/0v4CvkMzWBQ1wZIMl2BqQW"
+        },
+        {
+          "name": "Kafke",
+          "url": "https://open.spotify.com/artist/0nC1zkioNJaPntz8XAeLx9"
+        }
+      ],
+      "duration_ms": 182382,
+      "name": "Van Brabant naar Bordeaux",
+      "url": "https://open.spotify.com/track/6jSvbOJNCvgeTBQS0LVlRk"
     },
     {
       "added_at": "2026-09-24 22:08:52",
@@ -647,18 +647,18 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
-        "name": "Niemand Anders",
-        "url": "https://open.spotify.com/album/5nqY3O7eAIz1RpKmFr1zRB"
+        "name": "De nieuwe van....",
+        "url": "https://open.spotify.com/album/2x0327Ozc7ODk3LQCSk6tL"
       },
       "artists": [
         {
-          "name": "Wolter Kroes",
-          "url": "https://open.spotify.com/artist/3aERYLqcdKbyI7pjmOgIpU"
+          "name": "Jannes",
+          "url": "https://open.spotify.com/artist/02ydjJPvRKpejxRzZyHdaq"
         }
       ],
-      "duration_ms": 248093,
-      "name": "Ik Heb De Hele Nacht Liggen Dromen",
-      "url": "https://open.spotify.com/track/424Blek9ClYC97FV3muHqV"
+      "duration_ms": 218880,
+      "name": "Zwevend naar 't geluk",
+      "url": "https://open.spotify.com/track/0DBCfqAcsiQAonBXMD50cA"
     },
     {
       "added_at": "2026-09-24 22:08:52",
@@ -679,18 +679,18 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
-        "name": "De nieuwe van....",
-        "url": "https://open.spotify.com/album/2x0327Ozc7ODk3LQCSk6tL"
+        "name": "Niemand Anders",
+        "url": "https://open.spotify.com/album/5nqY3O7eAIz1RpKmFr1zRB"
       },
       "artists": [
         {
-          "name": "Jannes",
-          "url": "https://open.spotify.com/artist/02ydjJPvRKpejxRzZyHdaq"
+          "name": "Wolter Kroes",
+          "url": "https://open.spotify.com/artist/3aERYLqcdKbyI7pjmOgIpU"
         }
       ],
-      "duration_ms": 218880,
-      "name": "Zwevend naar 't geluk",
-      "url": "https://open.spotify.com/track/0DBCfqAcsiQAonBXMD50cA"
+      "duration_ms": 248093,
+      "name": "Ik Heb De Hele Nacht Liggen Dromen",
+      "url": "https://open.spotify.com/track/424Blek9ClYC97FV3muHqV"
     },
     {
       "added_at": "2026-09-24 22:08:52",
@@ -759,6 +759,22 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
+        "name": "Geen Twijfel",
+        "url": "https://open.spotify.com/album/2MrKhgLPY6hzP7sd45u2MS"
+      },
+      "artists": [
+        {
+          "name": "Sander Kwarten",
+          "url": "https://open.spotify.com/artist/3mF7KKbv6XN4QYjDOFFipn"
+        }
+      ],
+      "duration_ms": 200224,
+      "name": "Geen Twijfel",
+      "url": "https://open.spotify.com/track/1F7igQIIMxVanRy8PtpIFh"
+    },
+    {
+      "added_at": "2026-09-24 22:08:52",
+      "album": {
         "name": "Bon Gepakt",
         "url": "https://open.spotify.com/album/6XvZXJyMOhUtXapAJW7hiY"
       },
@@ -775,22 +791,6 @@
       "duration_ms": 173283,
       "name": "Bon Gepakt",
       "url": "https://open.spotify.com/track/5fWyEc2ER2kselpeWQ6Yc7"
-    },
-    {
-      "added_at": "2026-09-24 22:08:52",
-      "album": {
-        "name": "Geen Twijfel",
-        "url": "https://open.spotify.com/album/2MrKhgLPY6hzP7sd45u2MS"
-      },
-      "artists": [
-        {
-          "name": "Sander Kwarten",
-          "url": "https://open.spotify.com/artist/3mF7KKbv6XN4QYjDOFFipn"
-        }
-      ],
-      "duration_ms": 200224,
-      "name": "Geen Twijfel",
-      "url": "https://open.spotify.com/track/1F7igQIIMxVanRy8PtpIFh"
     },
     {
       "added_at": "2026-09-24 22:08:52",
@@ -1687,22 +1687,6 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
-        "name": "Met Of Zonder Jou",
-        "url": "https://open.spotify.com/album/7rq2FgyZZPsuSGvuptcwaq"
-      },
-      "artists": [
-        {
-          "name": "Tino Martin",
-          "url": "https://open.spotify.com/artist/0iVHnv2bQN5iee8J6iCVO4"
-        }
-      ],
-      "duration_ms": 182618,
-      "name": "Met Of Zonder Jou",
-      "url": "https://open.spotify.com/track/69RI9EeFuWmMtRWAuREUy1"
-    },
-    {
-      "added_at": "2026-09-24 22:08:52",
-      "album": {
         "name": "Hallo",
         "url": "https://open.spotify.com/album/4K6Rcm7dBmWNsHclnRWQO1"
       },
@@ -1719,18 +1703,18 @@
     {
       "added_at": "2026-09-24 22:08:52",
       "album": {
-        "name": "Droomwereld",
-        "url": "https://open.spotify.com/album/23kBLHQFMXTBQbsI4PZ9Kt"
+        "name": "Met Of Zonder Jou",
+        "url": "https://open.spotify.com/album/7rq2FgyZZPsuSGvuptcwaq"
       },
       "artists": [
         {
-          "name": "Vinzzent",
-          "url": "https://open.spotify.com/artist/3fUb97KMK2mirr4PQrYKVX"
+          "name": "Tino Martin",
+          "url": "https://open.spotify.com/artist/0iVHnv2bQN5iee8J6iCVO4"
         }
       ],
-      "duration_ms": 172880,
-      "name": "Dromendans",
-      "url": "https://open.spotify.com/track/7tqusWyIHeTmj5Zau5CYqj"
+      "duration_ms": 182618,
+      "name": "Met Of Zonder Jou",
+      "url": "https://open.spotify.com/track/69RI9EeFuWmMtRWAuREUy1"
     },
     {
       "added_at": "2026-09-24 22:08:52",
@@ -1759,6 +1743,22 @@
       "duration_ms": 152285,
       "name": "Zomer In M'n Bol (feat. Andr\u00e9 Hazes)",
       "url": "https://open.spotify.com/track/5VlY1Th1IgoNCLutkFfUVu"
+    },
+    {
+      "added_at": "2026-09-24 22:08:52",
+      "album": {
+        "name": "Droomwereld",
+        "url": "https://open.spotify.com/album/23kBLHQFMXTBQbsI4PZ9Kt"
+      },
+      "artists": [
+        {
+          "name": "Vinzzent",
+          "url": "https://open.spotify.com/artist/3fUb97KMK2mirr4PQrYKVX"
+        }
+      ],
+      "duration_ms": 172880,
+      "name": "Dromendans",
+      "url": "https://open.spotify.com/track/7tqusWyIHeTmj5Zau5CYqj"
     }
   ],
   "unique_name": "Hollandse Meezingers",

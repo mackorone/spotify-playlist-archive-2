@@ -477,6 +477,28 @@
     },
     {
       "album": {
+        "name": "Come On Over (Diamond Edition / Super Deluxe)",
+        "url": "https://open.spotify.com/album/2aU5BWirMOaV1OpsakTIbV"
+      },
+      "artists": [
+        {
+          "name": "Shania Twain",
+          "url": "https://open.spotify.com/artist/5e4Dhzv426EvQe3aDb64jL"
+        },
+        {
+          "name": "Bryan White",
+          "url": "https://open.spotify.com/artist/45kyLFJs5SIEqyzfVopuSc"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281261,
+      "name": "From This Moment On",
+      "url": "https://open.spotify.com/track/3iwrONBUleCyO5vr9xZKwj"
+    },
+    {
+      "album": {
         "name": "Greatest Hits (Remastered 2023)",
         "url": "https://open.spotify.com/album/7sGhX3TPiZuJRbYJRFBOsI"
       },
@@ -488,7 +510,7 @@
       ],
       "date_added": "2024-03-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 237939,
       "name": "From This Moment On - Pop On-Tour Version / Remastered 2023",
       "url": "https://open.spotify.com/track/6rsDkvbgiAkMWWudkR57IP"
@@ -1442,7 +1464,7 @@
       ],
       "date_added": "2025-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 218712,
       "name": "That Don't Impress Me Much - Edit",
       "url": "https://open.spotify.com/track/1wneerMXqozDjikFAKSUlw"
@@ -1898,7 +1920,7 @@
       ],
       "date_added": "2024-05-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-26",
+      "date_removed": null,
       "duration_ms": 168933,
       "name": "You Lay A Whole Lot Of Love On Me",
       "url": "https://open.spotify.com/track/0oGmDmlKPWiZbnuVed68Rs"

@@ -355,6 +355,24 @@
     },
     {
       "album": {
+        "name": "Beyond Words",
+        "url": "https://open.spotify.com/album/2DLkE1kEqwdvue1jclH64S"
+      },
+      "artists": [
+        {
+          "name": "Calm S\u016btra",
+          "url": "https://open.spotify.com/artist/17iuV6cWs8vvEHlD41aFu6"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147096,
+      "name": "Beyond Words",
+      "url": "https://open.spotify.com/track/152iqIVzNmYFwzXsJvV5v4"
+    },
+    {
+      "album": {
         "name": "Blissful Dream",
         "url": "https://open.spotify.com/album/7IKxNs1OlfJprRXySgvkF7"
       },
@@ -442,7 +460,7 @@
       ],
       "date_added": "2024-03-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 177406,
       "name": "Breath of Bliss",
       "url": "https://open.spotify.com/track/7qaG9fUxYl5gTqQgTfz50I"
@@ -1133,6 +1151,24 @@
     },
     {
       "album": {
+        "name": "Earth Bansuri Medi",
+        "url": "https://open.spotify.com/album/5Eq2UZ3pTK6NSZXpsx1vdy"
+      },
+      "artists": [
+        {
+          "name": "Nika Tibia",
+          "url": "https://open.spotify.com/artist/4QhNvRkthPpRIRdhsj6lTg"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240766,
+      "name": "Earth Bansuri Medi",
+      "url": "https://open.spotify.com/track/3sLlmcso6mHyj5iTs7uUmB"
+    },
+    {
+      "album": {
         "name": "Earthly Winds",
         "url": "https://open.spotify.com/album/75RbIvNSggP8fHEru2UsDg"
       },
@@ -1799,6 +1835,24 @@
     },
     {
       "album": {
+        "name": "Indra",
+        "url": "https://open.spotify.com/album/577197Cu9CxZg4wPih9VPI"
+      },
+      "artists": [
+        {
+          "name": "Natthiko",
+          "url": "https://open.spotify.com/artist/2WhAGlrlrhnSrEtFnahLmh"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168235,
+      "name": "Indra",
+      "url": "https://open.spotify.com/track/6ETAhDNMG2aygaGRGQ9nl7"
+    },
+    {
+      "album": {
         "name": "phir milenge",
         "url": "https://open.spotify.com/album/5cIVE1dbRd4usP53KZYABL"
       },
@@ -1882,7 +1936,7 @@
       ],
       "date_added": "2026-09-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 172000,
       "name": "Ivory",
       "url": "https://open.spotify.com/track/0NE8yA2SQWtyishxZ3lbRK"
@@ -2452,7 +2506,7 @@
       ],
       "date_added": "2026-09-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 138857,
       "name": "Moksha",
       "url": "https://open.spotify.com/track/6BRZ86ddQS16s4VVO4coGv"
@@ -2622,7 +2676,7 @@
       ],
       "date_added": "2024-03-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 134222,
       "name": "Mystical Flute Meditation",
       "url": "https://open.spotify.com/track/5L1pWVP4ZrtjYuqoLqhScu"
@@ -2694,10 +2748,28 @@
       ],
       "date_added": "2022-09-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 165818,
       "name": "Osceola",
       "url": "https://open.spotify.com/track/44c1Fee8CMkU7407C4eiqA"
+    },
+    {
+      "album": {
+        "name": "Pale Horizon",
+        "url": "https://open.spotify.com/album/4jXj8aPEElcb2gUOE8ioka"
+      },
+      "artists": [
+        {
+          "name": "Tone Fluency",
+          "url": "https://open.spotify.com/artist/2e5eHuSE4kABHp8Fw3WLsa"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147567,
+      "name": "Pale Horizon",
+      "url": "https://open.spotify.com/track/4Rw3irnsiMFzGCccqTte3Y"
     },
     {
       "album": {
@@ -3034,7 +3106,7 @@
       ],
       "date_added": "2022-05-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 271026,
       "name": "Raat Kee Khoj",
       "url": "https://open.spotify.com/track/6aRBPJ1TcZFPPcw07UUSd5"
@@ -3423,6 +3495,24 @@
     },
     {
       "album": {
+        "name": "Samaya",
+        "url": "https://open.spotify.com/album/28tHKEByUaqoasF5xLZbav"
+      },
+      "artists": [
+        {
+          "name": "Lounge Moon",
+          "url": "https://open.spotify.com/artist/3vHKR66rZC4Pekq9z68yQu"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191151,
+      "name": "Samaya",
+      "url": "https://open.spotify.com/track/0mVV82gWoybJxuVwYxyr1R"
+    },
+    {
+      "album": {
         "name": "Sapana",
         "url": "https://open.spotify.com/album/2jffMkVB0aQ7p0dZx3Xd3e"
       },
@@ -3604,6 +3694,24 @@
       "duration_ms": 178000,
       "name": "Serenity",
       "url": "https://open.spotify.com/track/4vp14Xqb6esBGgMYqjSUYS"
+    },
+    {
+      "album": {
+        "name": "Seven Skies Raga",
+        "url": "https://open.spotify.com/album/5Iqp7kC4xsHFFXlwK8df5l"
+      },
+      "artists": [
+        {
+          "name": "Liam Callahan",
+          "url": "https://open.spotify.com/artist/0S7H10WFzeRISS2m79iSCs"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174104,
+      "name": "Seven Skies Raga",
+      "url": "https://open.spotify.com/track/6HgTYvpCVXRuH8dMFPo7Be"
     },
     {
       "album": {
@@ -4141,6 +4249,24 @@
     },
     {
       "album": {
+        "name": "Sthairya",
+        "url": "https://open.spotify.com/album/1yywprfgKQscZI11oV8xi8"
+      },
+      "artists": [
+        {
+          "name": "World Whispers",
+          "url": "https://open.spotify.com/artist/2L6a2AZFDCDoNdxiR8SJzp"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144500,
+      "name": "Sthairya",
+      "url": "https://open.spotify.com/track/6EDzfLoiPz0D6u9H3oqwvd"
+    },
+    {
+      "album": {
         "name": "Still Waters",
         "url": "https://open.spotify.com/album/1apyRpkYsxtDXZkE8pF2tC"
       },
@@ -4156,6 +4282,24 @@
       "duration_ms": 159711,
       "name": "Still Waters",
       "url": "https://open.spotify.com/track/51I4rott30Xa540li76AWt"
+    },
+    {
+      "album": {
+        "name": "Stillwaters",
+        "url": "https://open.spotify.com/album/4eRIhZ8Nt2m2yhTjh7dPYi"
+      },
+      "artists": [
+        {
+          "name": "Aasha",
+          "url": "https://open.spotify.com/artist/3oZIhZPCUlo96KASIHluiC"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152812,
+      "name": "Stillwaters",
+      "url": "https://open.spotify.com/track/5WbcofHCsZcjOhebyqqhZU"
     },
     {
       "album": {
@@ -4253,6 +4397,24 @@
     },
     {
       "album": {
+        "name": "Sunrise Hills",
+        "url": "https://open.spotify.com/album/3mmtmIXwDAOBqZvfaFnDGh"
+      },
+      "artists": [
+        {
+          "name": "Vidisha Sira",
+          "url": "https://open.spotify.com/artist/5yPHyhOu41VKZG1M5vdT7R"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152340,
+      "name": "Sunrise Hills",
+      "url": "https://open.spotify.com/track/0K6h1JmLZ8dV6VvedEDm6T"
+    },
+    {
+      "album": {
         "name": "Sunset Sky",
         "url": "https://open.spotify.com/album/3m0sH9z0g1b2RGrvX0c6PI"
       },
@@ -4318,7 +4480,7 @@
       ],
       "date_added": "2024-07-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 159004,
       "name": "Tabla Journey",
       "url": "https://open.spotify.com/track/0yU7xhca2umDHpLpVuGKQX"
@@ -4616,7 +4778,7 @@
       ],
       "date_added": "2023-03-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 120044,
       "name": "Tranquil Moments",
       "url": "https://open.spotify.com/track/6B2ciPj4fYqyE1YMh6GIrA"
@@ -4760,7 +4922,7 @@
       ],
       "date_added": "2026-09-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 155294,
       "name": "Vishram",
       "url": "https://open.spotify.com/track/1Zcdqt17FNrMjtvCCohydT"

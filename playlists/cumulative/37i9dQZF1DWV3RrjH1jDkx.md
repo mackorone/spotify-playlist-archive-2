@@ -4,7 +4,7 @@
 
 > Endelig fredag og ny musikk fra bl.a\. Alan Walker, SIENNA SPIRO og mange flere 🔎
 
-13,448 songs - 29 day 5 hr 25 min
+13,450 songs - 29 day 5 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -7381,6 +7381,7 @@
 | [Love Somebody](https://open.spotify.com/track/7hR22TOX3RorxJPcsz5Wbo) | [Morgan Wallen](https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM) | [Love Somebody](https://open.spotify.com/album/0TxewlKVKdpP18dGg279ep) | 3:24 | 2024-10-17 | 2024-10-25 |
 | [LOVE SONG](https://open.spotify.com/track/1mEQbSq0PCNjyL6oMgHKFQ) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | [SWAG II](https://open.spotify.com/album/2KrREEyHxkdFGYAd1DmMdS) | 2:52 | 2025-09-05 | 2025-09-13 |
 | [Love That Hurts](https://open.spotify.com/track/0hNpDSUmh2NpDlAHHF9krX) | [Ruben](https://open.spotify.com/artist/0x3PXj1WnuW7YsBxQK57xM) | [So Long, Ruben](https://open.spotify.com/album/6nqDc8CPKCdWmaNysbYmfk) | 3:14 | 2025-03-13 | 2025-03-21 |
+| [Love Til Bægdad](https://open.spotify.com/track/0bA5KTD9cl7SHdbkuHIRPq) | [MIKEY](https://open.spotify.com/artist/5HdvbU9TmS1UHrSYHLi8vo), [Snøhvit](https://open.spotify.com/artist/42XaS8UcuiduRZW8nlpp0S) | [Love Til Bægdad](https://open.spotify.com/album/3NSIFkTHPVYDIjk6jOS2Z5) | 2:50 | 2026-12-03 |  |
 | [Love To The Universe](https://open.spotify.com/track/2gofj4dUV8JuZy630RJX1s) | [Matoma](https://open.spotify.com/artist/4YXycRbyyAE0wozTk7QMEq), [Nico & Vinz](https://open.spotify.com/artist/0awl5piYwO0CDTHEkCjUhn) | [Love To The Universe](https://open.spotify.com/album/4gloUd9Dg1xQyj84FJfymy) | 2:40 | 2025-04-10 | 2025-04-18 |
 | [Love Tonight](https://open.spotify.com/track/68jlqOAOllV9eGCkl1g2Rf) | [BUNT.](https://open.spotify.com/artist/2CpLIMBoE2ZzyY3ZBCRZ7j) | [Love Tonight](https://open.spotify.com/album/79vtgsdBED0GbYTgojKZvz) | 3:30 | 2026-05-28 | 2026-06-05 |
 | [Love Triangle](https://open.spotify.com/track/5AdL0XU6R5bN6RweaQsCHr) | [Angèle](https://open.spotify.com/artist/3QVolfxko2UyCOtexhVTli), [Caroline Polachek](https://open.spotify.com/artist/4Ge8xMJNwt6EEXOzVXju9a), [SebastiAn](https://open.spotify.com/artist/5tOWIviwLM1EIqGAbF8VSU) | [Love Triangle](https://open.spotify.com/album/2pMOWlF8r0xfUkrloQEO49) | 3:44 | 2026-10-01 | 2026-10-09 |
@@ -12648,6 +12649,7 @@
 | [Você](https://open.spotify.com/track/4ej8flc7BS5ODGxEZKKgN6) | [Candura](https://open.spotify.com/artist/70EAkqgYhmUNtxYVtJhQ51) | [Você](https://open.spotify.com/album/69J0tbb94oJxf7XADlVEk6) | 3:17 | 2026-09-10 | 2026-09-18 |
 | [Vodka Cranberry](https://open.spotify.com/track/6Ql76QUTIXajTh9cVjrAZl) | [Conan Gray](https://open.spotify.com/artist/4Uc8Dsxct0oMqx0P6i60ea) | [Vodka Cranberry](https://open.spotify.com/album/0Z5FaBjNQ1sZ2Udunf17Jt) | 4:05 | 2025-07-10 | 2025-07-18 |
 | [Vogue](https://open.spotify.com/track/7gLPKqoXJue0AJeNVRaDXj) | [Wasia Project](https://open.spotify.com/artist/7poQNrOwZoUcoqihg4Xex0) | [Vogue](https://open.spotify.com/album/0XVavxGRrEjxPYDShtvTD0) | 3:59 | 2026-08-13 | 2026-08-21 |
+| [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 | 2026-12-04 |  |
 | [Vogue 2025 \(Hjemmesnekk\)](https://open.spotify.com/track/6sfMsyzOBtpb0WhkkJ9DO1) | [Sportsalleen](https://open.spotify.com/artist/7fOtaGYi9Mrft9xjRXqRAA), [McAmy](https://open.spotify.com/artist/07QhDdHibrPDxRr3OSYsxF), [RØZZY](https://open.spotify.com/artist/6hw8WmyFdqKCvR8zrGOJuV), [Blissy](https://open.spotify.com/artist/3Ohb6Qqx9XoTxJlIZS8Whv), [PityBill](https://open.spotify.com/artist/1mqv041D9dvHgrMGIyijEk), [BenjG](https://open.spotify.com/artist/6VTsNKabMPQony2zTTtiX6) | [Vogue 2025 \(Hjemmesnekk\)](https://open.spotify.com/album/0lZCoBaV306JQRhjtLAKu5) | 2:52 | 2024-08-15 | 2024-08-23 |
 | [Voi Voi](https://open.spotify.com/track/4aKjwqQh7BgS3dWuUth0PY) | [CLMD](https://open.spotify.com/artist/7LiVklVR1325BIOqD9kykr), [OnklP](https://open.spotify.com/artist/7GUyb3aEJHskmBRrhckLa6), [Nora Brockstedt](https://open.spotify.com/artist/2qYLKeM0r1cFgpiFm4VtA1) | [Voi Voi](https://open.spotify.com/album/3xYkAZCLQvvOwCAtLpFf7X) | 2:24 | 2026-02-12 | 2026-02-20 |
 | [Voices](https://open.spotify.com/track/2qMDLvoWC6qZMjNhGc9V8j) | [Damiano David](https://open.spotify.com/artist/7AaGbSgUxJFuZ49VvclNH6) | [Voices](https://open.spotify.com/album/52Dzsy8FeJLPEsT3lqPZ2r) | 3:32 | 2025-05-01 | 2025-05-09 |

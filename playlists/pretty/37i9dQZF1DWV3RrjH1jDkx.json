@@ -1,12 +1,12 @@
 {
   "description": "Endelig fredag og ny musikk fra bl.a. Alan Walker, SIENNA SPIRO og mange flere \ud83d\udd0e",
-  "num_followers": 204801,
+  "num_followers": 204836,
   "original_name": "New Music Friday Norway",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANCXURYjTZ53adRhqntWc+yJVSlG",
+  "snapshot_id": "AAAAAHMd2QtcsFjPka05Jjg0S5t5UYlN",
   "tracks": [
     {
       "added_at": "2026-12-03 23:00:10",
@@ -175,6 +175,30 @@
       "duration_ms": 169894,
       "name": "200TRE",
       "url": "https://open.spotify.com/track/4gT1x97jVsNfGVWzwjAZKL"
+    },
+    {
+      "added_at": "2026-12-04 14:39:45",
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+        }
+      ],
+      "duration_ms": 187906,
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
     },
     {
       "added_at": "2026-12-03 23:00:10",
@@ -903,6 +927,26 @@
       "duration_ms": 167713,
       "name": "Follow You",
       "url": "https://open.spotify.com/track/5mr1rhT15oIYbHV27a7cHF"
+    },
+    {
+      "added_at": "2026-12-03 23:00:10",
+      "album": {
+        "name": "Love Til B\u00e6gdad",
+        "url": "https://open.spotify.com/album/3NSIFkTHPVYDIjk6jOS2Z5"
+      },
+      "artists": [
+        {
+          "name": "MIKEY",
+          "url": "https://open.spotify.com/artist/5HdvbU9TmS1UHrSYHLi8vo"
+        },
+        {
+          "name": "Sn\u00f8hvit",
+          "url": "https://open.spotify.com/artist/42XaS8UcuiduRZW8nlpp0S"
+        }
+      ],
+      "duration_ms": 170000,
+      "name": "Love Til B\u00e6gdad",
+      "url": "https://open.spotify.com/track/0bA5KTD9cl7SHdbkuHIRPq"
     },
     {
       "added_at": "2026-12-03 23:00:10",

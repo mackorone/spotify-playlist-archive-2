@@ -1510,7 +1510,7 @@
       ],
       "date_added": "2023-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 188414,
       "name": "Final Destination",
       "url": "https://open.spotify.com/track/4OAEMH3QS3o69ww6wKrNQS"
@@ -4076,6 +4076,32 @@
       "duration_ms": 122926,
       "name": "The Irishman",
       "url": "https://open.spotify.com/track/7M70IhOS0zNCXWCjPjwiPR"
+    },
+    {
+      "album": {
+        "name": "Ranthology",
+        "url": "https://open.spotify.com/album/1x1KvC7rFO1acy0BndxS5J"
+      },
+      "artists": [
+        {
+          "name": "Ransom",
+          "url": "https://open.spotify.com/artist/0wZbdAcNn6AjGlNUZek9j4"
+        },
+        {
+          "name": "Nicholas Craven",
+          "url": "https://open.spotify.com/artist/2RBojylM3CJMcaQzNoXOzB"
+        },
+        {
+          "name": "Black Chakra",
+          "url": "https://open.spotify.com/artist/5R8Ma8JCCppuT5smISGyRo"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233568,
+      "name": "The Last Of Us (feat. Black Chakra)",
+      "url": "https://open.spotify.com/track/1DyBXrhq7CSxjDgcwfd9LE"
     },
     {
       "album": {

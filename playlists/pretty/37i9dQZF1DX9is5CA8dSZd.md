@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9is5CA8dSZd.md) - [plain]
 
 > Iconic themes and epic scores from the year’s biggest games\. Listen to the music behind The Game Awards 2026 top nominees.
 
-[Spotify](https://open.spotify.com/user/spotify) - 5 likes - 24 songs - 1 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 10 likes - 24 songs - 1 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9is5CA8dSZd.md) - [plain]
 | 19 | [Obsessive Compulsive Order](https://open.spotify.com/track/68JsPOsZbp2nDCUpXW3gI4) | [Petri Alanko](https://open.spotify.com/artist/0KXjJXTWZsTVzswKWbb2Xp), [CONTROL Resonant](https://open.spotify.com/artist/3eBiwUiMiQWhOpm4z8356l) | [CONTROL Resonant \(Original Soundtrack\)](https://open.spotify.com/album/5LxLCAfp8l1USzUOSIbgHP) | 3:32 |
 | 20 | [Poem of Fire](https://open.spotify.com/track/4ETvMVOprdgxtCYjzfnuks) | [Adam Lastiwka](https://open.spotify.com/artist/1Trs4W3qUIpEqTonhytvTA), [Gears of War](https://open.spotify.com/artist/3maq9yaookRI1ikt32MBO1) | [Gears of War: E\-Day \(Original Soundtrack\)](https://open.spotify.com/album/6ntXsFBnKjwnFlvinbBq6B) | 3:54 |
 | 21 | [The Severed Lóng](https://open.spotify.com/track/3iF2yEO69mAtb5HKxTtUkM) | [Caisheng Bo](https://open.spotify.com/artist/7kg3KmU4yZII8jjFotXrvQ), [八点四十八](https://open.spotify.com/artist/3BqBJyORaNgFaFzhhmXfAw) | [Phantom Blade Zero \(Original Game Soundtrack\)](https://open.spotify.com/album/1d50ZbtuaE7UXoGln0woKQ) | 4:33 |
-| 22 | [The One I Once Knew \(feat\. Amelia Jones\)](https://open.spotify.com/track/3OUPVajFhRrNmQcTB8LeC1) | [Petri Alanko](https://open.spotify.com/artist/0KXjJXTWZsTVzswKWbb2Xp), [CONTROL Resonant](https://open.spotify.com/artist/3eBiwUiMiQWhOpm4z8356l), [Amelia Jones](https://open.spotify.com/artist/1S8s6zVDemTvwoVUs80IE4) | [CONTROL Resonant \(Original Soundtrack\)](https://open.spotify.com/album/5LxLCAfp8l1USzUOSIbgHP) | 3:02 |
+| 22 | [The One I Once Knew](https://open.spotify.com/track/3OUPVajFhRrNmQcTB8LeC1) | [Petri Alanko](https://open.spotify.com/artist/0KXjJXTWZsTVzswKWbb2Xp), [Amelia Jones](https://open.spotify.com/artist/1S8s6zVDemTvwoVUs80IE4), [CONTROL Resonant](https://open.spotify.com/artist/3eBiwUiMiQWhOpm4z8356l) | [CONTROL Resonant \(Original Soundtrack\)](https://open.spotify.com/album/5LxLCAfp8l1USzUOSIbgHP) | 3:02 |
 | 23 | [Through the Darkness](https://open.spotify.com/track/3TXeP5KpzDtQZ8ovTsa2Rm) | [佐藤奈央](https://open.spotify.com/artist/4t3bedbq0DLSITGvVQ7AdO), [Colin & Caroline](https://open.spotify.com/artist/2Y4125mDrgQyPD7dt76Rtm) | [Resident Evil Requiem Original Soundtrack](https://open.spotify.com/album/427eHPGnKBypTVQ5x1K1GA) | 4:30 |
 | 24 | [Times Are Changing](https://open.spotify.com/track/7qkFtMp0ni8ycKm3YGNFQe) | [PROJECT ACES](https://open.spotify.com/artist/1dhKyn9jcCoyrxGq4tI7Vc), [Bandai Namco Game Music](https://open.spotify.com/artist/79TdUM8JBfntiLVLJVTS98) | [ACE COMBAT 8: WINGS OF THEVE Selected Tracks](https://open.spotify.com/album/3UR9v0BAv6eTZP0NgjbaqB) | 5:01 |
 

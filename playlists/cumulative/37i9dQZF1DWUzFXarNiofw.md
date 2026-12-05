@@ -4,7 +4,7 @@
 
 > The newest r&b drops, every week\. Cover: Lekan
 
-6,544 songs - 14 day 5 hr 44 min
+6,545 songs - 14 day 5 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -3168,6 +3168,7 @@
 | [Let It Flow](https://open.spotify.com/track/0bUfQU4x6h1pkq7L1ztxi5) | [Maya Amolo](https://open.spotify.com/artist/6e6TdjEmxMCM5CFNrEfX3H) | [Let It Flow](https://open.spotify.com/album/009Hlm8szvOBi5HbUGiNvY) | 2:58 | 2024-08-30 | 2024-09-28 |
 | [Let it Go](https://open.spotify.com/track/3VRHouNm2rxSWm8IThc5YF) | [Reuben Aziz](https://open.spotify.com/artist/7si4D4nUA1Z9WKUV58hhnh) | [Let it Go](https://open.spotify.com/album/670MmC6oFMJXOzKPQyWR7p) | 2:36 | 2024-11-08 | 2024-11-23 |
 | [Let It Rain](https://open.spotify.com/track/2SHd3iSPeYj9epQUrYVmtX) | [No Guidnce](https://open.spotify.com/artist/4jE1yavE4c5IR1hhM4wHhY) | [Let It Rain](https://open.spotify.com/album/7l3lv5SWsUy7ehwvnMmsXJ) | 2:39 | 2023-08-04 | 2023-08-26 |
+| [Let It Ride](https://open.spotify.com/track/052bzDGW1H88r80w2qwOGo) | [Zacari](https://open.spotify.com/artist/3qBKjEOanahMxlRojwCzhI) | [Let It Ride](https://open.spotify.com/album/4DJma3nKCP3AtHXIj0oAOr) | 3:00 | 2026-12-04 |  |
 | [Let Me](https://open.spotify.com/track/7jbR0coXoqygIfc6OFW8ly) | [NNAVY](https://open.spotify.com/artist/3X9xtTCJtryAoqsSMKCzXu), [Karun](https://open.spotify.com/artist/50bljU0VZtp2E7nAFRy5pC), [Msaki](https://open.spotify.com/artist/5Oj5jQ98vsoHeIGqCS9Dfq), [Hendrick Sam](https://open.spotify.com/artist/3JCq2a0rntSwS9gtnhfNO9) | [CLOSER](https://open.spotify.com/album/4cSCZXFa68eNFY1pEeIzcW) | 3:48 | 2024-04-26 | 2024-06-22 |
 | [Let Me](https://open.spotify.com/track/27PPzQyuNkGn8YRNtuPx0X) | [Victoria Monét](https://open.spotify.com/artist/63XBtGSEZINSyXylZxEUbv) | [Let Me](https://open.spotify.com/album/7H0zJ2YjvitbNFGqwmTbgu) | 4:51 | 2026-02-13 | 2026-03-14 |
 | [Let Me \- Live Rendition](https://open.spotify.com/track/2Aca1Iw9a3tH9xYeX7E7zs) | [Victoria Monét](https://open.spotify.com/artist/63XBtGSEZINSyXylZxEUbv) | [Let Me](https://open.spotify.com/album/2sVYM7Tc0VWHcYQJE4O1Nd) | 4:51 | 2026-05-15 | 2026-06-27 |
@@ -3750,7 +3751,7 @@
 | [Ms\. Ebony Brown](https://open.spotify.com/track/4y4WjTFKiPDtFRCobVIC39) | [Flwr Chyld](https://open.spotify.com/artist/33luNNaeHIJ5KfjW56aleZ), [Grimm Lynn](https://open.spotify.com/artist/0JkfcKhoGCGKSBxSRGaRDh) | [Ms\. Ebony Brown](https://open.spotify.com/album/5ZPuVPB6ot1QCKasaxBeSz) | 3:18 | 2024-04-19 | 2024-06-15 |
 | [Ms\. Goody Two Shoes](https://open.spotify.com/track/7eiY7TxrwFgWEYPmbwnbTP) | [Alex Isley](https://open.spotify.com/artist/7E2ioKxoxI2J94tUkIx6As) | [Ms\. Goody Two Shoes](https://open.spotify.com/album/2wXE2aphd1Rah3fbrUIGfV) | 3:02 | 2025-04-04 | 2025-05-10 |
 | [Ms\. Tundra](https://open.spotify.com/track/07In5jCHBpsenzn9dB6ktS) | [Ne\-Yo](https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj) | [Ms\. Tundra](https://open.spotify.com/album/4n0zxIykuH6Wro23CrbIkS) | 3:12 | 2026-05-22 | 2026-06-13 |
-| [MSG](https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 2:40 | 2026-12-04 |  |
+| [MSG \(feat\. SZA\)](https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 2:40 | 2026-12-04 |  |
 | [Multiply](https://open.spotify.com/track/3rrClpW2TfOj6VY6nLtqBS) | [Adi Oasis](https://open.spotify.com/artist/5RRfTrwXUGYiBB0DMV4hyh) | [Multiply](https://open.spotify.com/album/7kqge5g8SnPqZtRoQyRMPz) | 3:56 | 2023-01-20 | 2023-03-04 |
 | [Multiply \- Feat\. Luedji Luna](https://open.spotify.com/track/5PaQRXicaR5efjg0Pl8Ev9) | [Adi Oasis](https://open.spotify.com/artist/5RRfTrwXUGYiBB0DMV4hyh), [Luedji Luna](https://open.spotify.com/artist/0sWTkzCrdEvuX7Du6MFLzc) | [Multiply \(Feat\. Luedji Luna\)](https://open.spotify.com/album/77uUexIkyFfbFNRqFNNpHG) | 4:00 | 2024-04-05 | 2024-06-01 |
 | [Muse](https://open.spotify.com/track/7jCqzvwMkTgQiA1Xt2crwn) | [Essosa](https://open.spotify.com/artist/6fn7JM8daBvCxpTkYyqtGY) | [Muse](https://open.spotify.com/album/2UXiL0cLQUmjkXucZAzZy7) | 2:23 | 2025-04-25 | 2025-06-28 |
@@ -6406,7 +6407,7 @@
 | [Woosah](https://open.spotify.com/track/18Ep4DYSAnOBDyXp2Ogfnf) | [Jaylon Ashaun](https://open.spotify.com/artist/5dhseP7KiICmkxT5waM1Md), [Jesse Leprotti](https://open.spotify.com/artist/0pfuszZtdxbN97v8FMeAsn) | [Woosah](https://open.spotify.com/album/36AvhomK8CBU4o1m4AnmuA) | 2:24 | 2025-10-10 | 2026-01-03 |
 | [Words of Affirmation](https://open.spotify.com/track/4TeklWa1VJeKwDThRho8vy) | [Queen Naija](https://open.spotify.com/artist/3nViOFa3kZW8OMSNOzwr98) | [Words of Affirmation](https://open.spotify.com/album/4A6aWWPzVnNEjqm29C93A7) | 3:06 | 2023-05-19 | 2023-06-17 |
 | [Work Dat](https://open.spotify.com/track/2upvzJHTGsNe9CaqMVAdUL) | [Papa Jay](https://open.spotify.com/artist/18Q9sSUKyTM1CxVBn1s2Wg) | [Work Dat](https://open.spotify.com/album/3gLdZvLMcFqTJrUVSwAL6I) | 2:47 | 2026-07-03 | 2026-09-19 |
-| [Work Dat \(feat\. G Herbo\)](https://open.spotify.com/track/5ekojtAADNcF1KzRBBo0ER) | [Papa Jay](https://open.spotify.com/artist/18Q9sSUKyTM1CxVBn1s2Wg), [G Herbo](https://open.spotify.com/artist/5QdEbQJ3ylBnc3gsIASAT5) | [Work Dat \(feat\. G Herbo\)](https://open.spotify.com/album/3rbmUpP8N2y7PxdoOZb64e) | 3:46 | 2026-10-16 |  |
+| [Work Dat \(feat\. G Herbo\)](https://open.spotify.com/track/5ekojtAADNcF1KzRBBo0ER) | [Papa Jay](https://open.spotify.com/artist/18Q9sSUKyTM1CxVBn1s2Wg), [G Herbo](https://open.spotify.com/artist/5QdEbQJ3ylBnc3gsIASAT5) | [Work Dat \(feat\. G Herbo\)](https://open.spotify.com/album/3rbmUpP8N2y7PxdoOZb64e) | 3:46 | 2026-10-16 | 2026-12-05 |
 | [Work It Out](https://open.spotify.com/track/79RaiKPQCTX6ZFWlCPscos) | [CVIRO](https://open.spotify.com/artist/5C5mVIHAEIbomEs6nsNWJ9), [GXNXVS](https://open.spotify.com/artist/6LuLHe6y5BHU0quiy0sMhL) | [Work It Out](https://open.spotify.com/album/6ofUcya8L5lXMatUpeuw9m) | 2:50 | 2026-09-11 | 2026-10-03 |
 | [Work it Out](https://open.spotify.com/track/0prfGgEUQBSdeZCuhaOswM) | [Elijah Blake](https://open.spotify.com/artist/65OtBLtkrifQrdTlKI90IR) | [Work it Out](https://open.spotify.com/album/46XVvIZNMuXdfaFvuC9GGH) | 2:59 | 2025-06-13 | 2025-10-04 |
 | [Work It Out](https://open.spotify.com/track/2VIxYgBcwa9LMWCXJDxO6n) | [LeVelle](https://open.spotify.com/artist/4n3eYLfPqAvWcorjUW3vyP) | [Work It Out](https://open.spotify.com/album/5HimD20jb2OBBIbgPz7XvZ) | 3:47 | 2023-05-26 | 2023-06-10 |

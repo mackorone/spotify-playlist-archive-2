@@ -10942,7 +10942,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-06",
+      "date_removed": null,
       "duration_ms": 180500,
       "name": "Every Car Crash",
       "url": "https://open.spotify.com/track/0hzjfxRDn3HiZQhgfQdFpp"
@@ -23988,7 +23988,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 244920,
       "name": "MALDITA SEA LA MEMORIA",
       "url": "https://open.spotify.com/track/2fqB8OZyTXwLx6uBi4k1JL"
@@ -29020,7 +29020,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 153400,
       "name": "Palaemon",
       "url": "https://open.spotify.com/track/3Fkw2qkOprdNj5qNnCwve2"
@@ -30922,6 +30922,24 @@
       "duration_ms": 132072,
       "name": "Right Here Tonight",
       "url": "https://open.spotify.com/track/7yYmUwVjqEOlmSsxF5PFfW"
+    },
+    {
+      "album": {
+        "name": "Right Now",
+        "url": "https://open.spotify.com/album/5pE20gHk7YC6wXsX2cyRF7"
+      },
+      "artists": [
+        {
+          "name": "BLANCE",
+          "url": "https://open.spotify.com/artist/6evlfkHSHNx1mUQwDuZFXW"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134634,
+      "name": "Right Now",
+      "url": "https://open.spotify.com/track/3mrcXXgTeJtqSvxbstWsSK"
     },
     {
       "album": {
@@ -38086,7 +38104,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 186720,
       "name": "This Feeling",
       "url": "https://open.spotify.com/track/2vbBFEhrJryYv3zAsjWx9t"

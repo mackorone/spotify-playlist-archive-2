@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAAD1FaA/9YVFy1jQywBJefk0",
+  "snapshot_id": "axCxAAAAAAAL9qtf/ZkkbSqZMl2ywfBC",
   "tracks": [
     {
       "added_at": null,
@@ -759,22 +759,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Eps- Lacuna Coil/halflife",
-        "url": "https://open.spotify.com/album/4pPjBhZFubAGdhIVTSj8VG"
-      },
-      "artists": [
-        {
-          "name": "Lacuna Coil",
-          "url": "https://open.spotify.com/artist/4OAddazJM576euUnFSvXSL"
-        }
-      ],
-      "duration_ms": 281826,
-      "name": "Stars",
-      "url": "https://open.spotify.com/track/3oi4Cdf6zfpxRtpGMr3Xie"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Shallow Life",
         "url": "https://open.spotify.com/album/7kitcTV4f9h0cvH6NaNqH0"
       },
@@ -787,6 +771,22 @@
       "duration_ms": 222466,
       "name": "I Like It",
       "url": "https://open.spotify.com/track/1CxtFFOZHWMR6oiG3GbIiq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Eps- Lacuna Coil/halflife",
+        "url": "https://open.spotify.com/album/4pPjBhZFubAGdhIVTSj8VG"
+      },
+      "artists": [
+        {
+          "name": "Lacuna Coil",
+          "url": "https://open.spotify.com/artist/4OAddazJM576euUnFSvXSL"
+        }
+      ],
+      "duration_ms": 281826,
+      "name": "Stars",
+      "url": "https://open.spotify.com/track/3oi4Cdf6zfpxRtpGMr3Xie"
     },
     {
       "added_at": null,
@@ -816,9 +816,9 @@
           "url": "https://open.spotify.com/artist/4OAddazJM576euUnFSvXSL"
         }
       ],
-      "duration_ms": 233440,
-      "name": "Senzafine",
-      "url": "https://open.spotify.com/track/0WZXtSE1w08YDvU0nA7nF7"
+      "duration_ms": 274626,
+      "name": "To Live Is To Hide",
+      "url": "https://open.spotify.com/track/3yWIPGvQ7QcOhKx2gNImQW"
     },
     {
       "added_at": null,
@@ -832,9 +832,9 @@
           "url": "https://open.spotify.com/artist/4OAddazJM576euUnFSvXSL"
         }
       ],
-      "duration_ms": 274626,
-      "name": "To Live Is To Hide",
-      "url": "https://open.spotify.com/track/3yWIPGvQ7QcOhKx2gNImQW"
+      "duration_ms": 233440,
+      "name": "Senzafine",
+      "url": "https://open.spotify.com/track/0WZXtSE1w08YDvU0nA7nF7"
     }
   ],
   "unique_name": "This Is Lacuna Coil",

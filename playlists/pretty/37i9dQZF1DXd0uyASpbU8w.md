@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 
 > New music from Sam Deep, Don Toliver, Lady Du, Thatohatsi & Sjava, Thato Saul and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 201,171 likes - 80 songs - 6 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 201,356 likes - 80 songs - 6 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 | 2 | [Siyabonga](https://open.spotify.com/track/6hEgodNDSTI0aKqxR4jYCV) | [Thatohatsi](https://open.spotify.com/artist/1g6DVpTS6w8meqwY8QGy1L), [Sjava](https://open.spotify.com/artist/4RfOLIFy2xEmlWzXEVmLJn), [Shaunmusiq](https://open.spotify.com/artist/1rz8BeoVHWRTcj2253dM85), [Dladla Mshunqisi](https://open.spotify.com/artist/5M9mFjVaPT2T1HFYFFSoCt) | [Amazwi](https://open.spotify.com/album/2SvyplGFdicTBMJvIGnlM1) | 8:05 |
 | 3 | [Magudzumela \(feat\. Jauza814 & Djy Kp\)](https://open.spotify.com/track/3Gtr86trLPdfz4uPy4UWMO) | [Optimist Music ZA](https://open.spotify.com/artist/69FMBSIEqfCYBg5xqWdDQV), [Focalistic](https://open.spotify.com/artist/2GJMSZ7M3D0KyyKRhYgWju), [Sleazy](https://open.spotify.com/artist/6PzSfB1y18O3Bmnq5jhPS9), [Jauza814](https://open.spotify.com/artist/2kfr2RQhet71X5DXL3bH2C), [Djy Kp](https://open.spotify.com/artist/4pfkNEEgkeBLsdR95NWjzE) | [Magudzumela \(feat\. Jauza814 & Djy Kp\)](https://open.spotify.com/album/21wqM9z2rKxXBZRkuR1M6G) | 6:05 |
 | 4 | [KANCANE](https://open.spotify.com/track/6m9zhQBASPU6UXGLRnwnb2) | [Benzoo](https://open.spotify.com/artist/4v7teU7vW1QTe4GPPCSLD3), [Al Xapo](https://open.spotify.com/artist/6dmpoGpCKPEdy7R3XSEA7y), [Mid9t](https://open.spotify.com/artist/2U2toft3GCToSozH4TfVV5) | [Sebam'thotsi](https://open.spotify.com/album/5DRSgw9jtzsNvd0RK18RrX) | 6:05 |
-| 5 | [VOGUE](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
+| 5 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
 | 6 | [Most Highest](https://open.spotify.com/track/6gjEK2dfUFIEmq1rrQEmO8) | [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [FRESH \(Deluxe\)](https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP) | 3:30 |
 | 7 | [Mirror](https://open.spotify.com/track/6tuvdL0tWxUC9NezFRsqID) | [2 Chainz](https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Playaz Only Live Once](https://open.spotify.com/album/0Z6S9SYtNCpgj3FQPfPZIZ) | 2:33 |
 | 8 | [GET TO THE MONEY](https://open.spotify.com/track/5vgYRxkrcsh3kbOw7VqiaY) | [Thato Saul](https://open.spotify.com/artist/0R6GDPZ2Hrn2lF4svYJRkn) | [BODESE](https://open.spotify.com/album/3Q20GRZ4HMwboQAMMjbd4H) | 3:11 |

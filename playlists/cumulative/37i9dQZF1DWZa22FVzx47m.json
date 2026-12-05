@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-21",
-  "description": "Canciones te inspiran a ti y a todas las mam\u00e1s.",
+  "description": "Canciones te inspiran a ti y a todas las mam\u00e1s. Luis Miguel en portada. ",
   "name": "Las Rom\u00e1nticas de Mam\u00e1",
   "tracks": [
     {
@@ -1498,7 +1498,7 @@
       ],
       "date_added": "2022-03-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-02",
+      "date_removed": null,
       "duration_ms": 241160,
       "name": "Est\u00e9s Donde Est\u00e9s",
       "url": "https://open.spotify.com/track/7pZzzxLTZepcPfHIHI7JlG"
@@ -1628,7 +1628,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 326797,
       "name": "Historias De Danz\u00f3n Y De Arrabal",
       "url": "https://open.spotify.com/track/0Qzkm9CSXwK2Fk3Gm0ioDA"
@@ -2591,6 +2591,24 @@
     },
     {
       "album": {
+        "name": "Mi Gran Amor",
+        "url": "https://open.spotify.com/album/1ytcEORAVmz4KcN5zrgncu"
+      },
+      "artists": [
+        {
+          "name": "Luis Miguel",
+          "url": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235000,
+      "name": "Mi Gran Amor",
+      "url": "https://open.spotify.com/track/7wwu8ZYoChhwrsyrUQMzoW"
+    },
+    {
+      "album": {
         "name": "Destino Paraiso",
         "url": "https://open.spotify.com/album/0QgxtU7sWjE1EnkG7w6AAQ"
       },
@@ -2898,7 +2916,7 @@
       ],
       "date_added": "2023-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 229853,
       "name": "No S\u00e9 T\u00fa",
       "url": "https://open.spotify.com/track/2DAsLftcRKP3iarCPmI1RY"

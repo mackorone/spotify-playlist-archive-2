@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-09",
-  "description": "The 75 best r&b songs from new, independent artists in 2026, as chosen by our editors. Featuring LAYA, REMI, rjtheweirdo and more.",
+  "description": "The best r&b songs from new, independent artists in 2026, as chosen by our editors. Featuring LAYA, REMI, rjtheweirdo and more.",
   "name": "Fresh Finds R&B Best of 2026",
   "tracks": [
     {
@@ -1792,6 +1792,24 @@
       "duration_ms": 145057,
       "name": "92 Degrees",
       "url": "https://open.spotify.com/track/5mxl9ioRUivetaglDoaMsm"
+    },
+    {
+      "album": {
+        "name": "PRAY FOR ME",
+        "url": "https://open.spotify.com/album/3yZEEszzCOqgfBvehBC2Zs"
+      },
+      "artists": [
+        {
+          "name": "RAAHiiM",
+          "url": "https://open.spotify.com/artist/5Bo5WRNdz8ZOSVA6nJs5M9"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195687,
+      "name": "96 Camry",
+      "url": "https://open.spotify.com/track/6a40yy8ldfwr4YbO7DkfbF"
     },
     {
       "album": {
@@ -25757,6 +25775,24 @@
     },
     {
       "album": {
+        "name": "Everything Has Changed",
+        "url": "https://open.spotify.com/album/4oYqwTbEodi9DVme0ngg18"
+      },
+      "artists": [
+        {
+          "name": "Danielle Ponder",
+          "url": "https://open.spotify.com/artist/5rZUNweztKBI1Xy3XhYHoJ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202046,
+      "name": "Garden",
+      "url": "https://open.spotify.com/track/03FIyG9FBrEjP5AzoNdwG4"
+    },
+    {
+      "album": {
         "name": "Garden",
         "url": "https://open.spotify.com/album/6HcibLQcsVd57FlPgrip4E"
       },
@@ -44026,10 +44062,28 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 156802,
       "name": "medicine man",
       "url": "https://open.spotify.com/track/5Ct1Ch3I5ztFMQmlssjdLi"
+    },
+    {
+      "album": {
+        "name": "cityofthedamned",
+        "url": "https://open.spotify.com/album/1SkajINFw2bSUwMbL6uEnn"
+      },
+      "artists": [
+        {
+          "name": "yuni",
+          "url": "https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153367,
+      "name": "medicineman",
+      "url": "https://open.spotify.com/track/72c1YmY6a5pX2yI8kflUJ2"
     },
     {
       "album": {

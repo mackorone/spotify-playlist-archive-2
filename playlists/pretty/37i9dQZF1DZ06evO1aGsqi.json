@@ -1,6 +1,6 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 16788,
+  "num_followers": 16789,
   "original_name": "This Is Ludwig G\u00f6ransson",
   "owner": {
     "name": "Spotify",
@@ -271,18 +271,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Book of Boba Fett: Vol. 1 (Chapters 1-4) [Original Soundtrack]",
-        "url": "https://open.spotify.com/album/36qgdmFn1KjBOSG55PB1Ju"
+        "name": "Creed II: The Album",
+        "url": "https://open.spotify.com/album/7kSa9AwcDQ6ZUScaXxp8zP"
       },
       "artists": [
+        {
+          "name": "Mike WiLL Made-It",
+          "url": "https://open.spotify.com/artist/0NWbwDZY1VkRqFafuQm6wk"
+        },
+        {
+          "name": "Vince Staples",
+          "url": "https://open.spotify.com/artist/68kEuyFKyqrdQQLLsmiatm"
+        },
         {
           "name": "Ludwig G\u00f6ransson",
           "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
         }
       ],
-      "duration_ms": 175699,
-      "name": "The Book of Boba Fett",
-      "url": "https://open.spotify.com/track/1XkRprkVY9ntVC7KzHrlaZ"
+      "duration_ms": 125082,
+      "name": "Ice Cold (Final Round) (with Vince Staples & Ludwig G\u00f6ransson)",
+      "url": "https://open.spotify.com/track/701RVIizxCUMCO92CfcPby"
     },
     {
       "added_at": null,
@@ -319,42 +327,38 @@
     {
       "added_at": null,
       "album": {
-        "name": "Creed II: The Album",
-        "url": "https://open.spotify.com/album/7kSa9AwcDQ6ZUScaXxp8zP"
+        "name": "The Book of Boba Fett: Vol. 1 (Chapters 1-4) [Original Soundtrack]",
+        "url": "https://open.spotify.com/album/36qgdmFn1KjBOSG55PB1Ju"
       },
       "artists": [
-        {
-          "name": "Mike WiLL Made-It",
-          "url": "https://open.spotify.com/artist/0NWbwDZY1VkRqFafuQm6wk"
-        },
-        {
-          "name": "Vince Staples",
-          "url": "https://open.spotify.com/artist/68kEuyFKyqrdQQLLsmiatm"
-        },
         {
           "name": "Ludwig G\u00f6ransson",
           "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
         }
       ],
-      "duration_ms": 125082,
-      "name": "Ice Cold (Final Round) (with Vince Staples & Ludwig G\u00f6ransson)",
-      "url": "https://open.spotify.com/track/701RVIizxCUMCO92CfcPby"
+      "duration_ms": 175699,
+      "name": "The Book of Boba Fett",
+      "url": "https://open.spotify.com/track/1XkRprkVY9ntVC7KzHrlaZ"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Everything, Everything (Original Motion Picture Score)",
-        "url": "https://open.spotify.com/album/4iH6tmjBXE7mHONZn9KylD"
+        "name": "Sinners (Original Motion Picture Score)",
+        "url": "https://open.spotify.com/album/6PQXsiHd4AjrAqhWLd5HyT"
       },
       "artists": [
         {
           "name": "Ludwig G\u00f6ransson",
           "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        },
+        {
+          "name": "Sinners Movie",
+          "url": "https://open.spotify.com/artist/0SBtkuQnoKrDFqsMNrFzhU"
         }
       ],
-      "duration_ms": 114600,
-      "name": "Truths (From \"Everything, Everything\" Score)",
-      "url": "https://open.spotify.com/track/4lGzvVyw3ETJPiBD5YR1w4"
+      "duration_ms": 208613,
+      "name": "Smokestack Twins",
+      "url": "https://open.spotify.com/track/7bC8wBzEbugsYjLDBkFnSO"
     },
     {
       "added_at": null,
@@ -399,22 +403,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sinners (Original Motion Picture Score)",
-        "url": "https://open.spotify.com/album/6PQXsiHd4AjrAqhWLd5HyT"
+        "name": "Everything, Everything (Original Motion Picture Score)",
+        "url": "https://open.spotify.com/album/4iH6tmjBXE7mHONZn9KylD"
       },
       "artists": [
         {
           "name": "Ludwig G\u00f6ransson",
           "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
-        },
-        {
-          "name": "Sinners Movie",
-          "url": "https://open.spotify.com/artist/0SBtkuQnoKrDFqsMNrFzhU"
         }
       ],
-      "duration_ms": 208613,
-      "name": "Smokestack Twins",
-      "url": "https://open.spotify.com/track/7bC8wBzEbugsYjLDBkFnSO"
+      "duration_ms": 114600,
+      "name": "Truths (From \"Everything, Everything\" Score)",
+      "url": "https://open.spotify.com/track/4lGzvVyw3ETJPiBD5YR1w4"
     },
     {
       "added_at": null,

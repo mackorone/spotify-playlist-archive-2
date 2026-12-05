@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-126 songs - 6 hr 7 min
+127 songs - 6 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -58,7 +58,8 @@
 | [Fine](https://open.spotify.com/track/1crxMZzlCfCFMcuBID0Exf) | [Izye](https://open.spotify.com/artist/73fhQEN7dIjU6svM8ez3yv), [Baby Tate](https://open.spotify.com/artist/3IJ21966TwNZI24MwZHMu4) | [Fine](https://open.spotify.com/album/73UsWRce52p5IBTy8gDf4M) | 2:51 | 2025-10-29 | 2026-02-14 |
 | [FINE](https://open.spotify.com/track/70YrYj7TOzfd00NX7Ynlrt) | [Izye](https://open.spotify.com/artist/73fhQEN7dIjU6svM8ez3yv), [Baby Tate](https://open.spotify.com/artist/3IJ21966TwNZI24MwZHMu4) | [FINE](https://open.spotify.com/album/3cXA1skgfeePscQgcLaw3P) | 2:51 | 2025-06-23 | 2025-10-14 |
 | [Flick! \(Stacey\) \(feat\. Yung Baby Tate\)](https://open.spotify.com/track/1I0etEWpAifqN3Ceq1ZMYt) | [Jean Deaux](https://open.spotify.com/artist/4JqpJeNOhP6bAkolNMLwFg), [Baby Tate](https://open.spotify.com/artist/3IJ21966TwNZI24MwZHMu4) | [Watch This!](https://open.spotify.com/album/4Vu0PtnR4eyViFmKZNpJqL) | 2:04 | 2022-10-28 | 2024-12-08 |
-| [Focused](https://open.spotify.com/track/0R86U2o1voaXPzvL5QrNWE) | [Baby Tate](https://open.spotify.com/artist/3IJ21966TwNZI24MwZHMu4) | [After The Rain: Deluxe](https://open.spotify.com/album/6GOBCr97vW3rl3Nea3H6Pe) | 2:46 | 2022-10-28 |  |
+| [Focused](https://open.spotify.com/track/0R86U2o1voaXPzvL5QrNWE) | [Baby Tate](https://open.spotify.com/artist/3IJ21966TwNZI24MwZHMu4) | [After The Rain: Deluxe](https://open.spotify.com/album/6GOBCr97vW3rl3Nea3H6Pe) | 2:46 | 2022-10-28 | 2026-12-05 |
+| [Focused](https://open.spotify.com/track/69gsV2RSthBSXbbLItIj6l) | [Baby Tate](https://open.spotify.com/artist/3IJ21966TwNZI24MwZHMu4) | [After The Rain: Deluxe](https://open.spotify.com/album/3oV8n0Qk8ZFOayWQsOqNoP) | 2:46 | 2026-12-05 |  |
 | [FTN! \(Ft\. Baby Tate\)](https://open.spotify.com/track/0dbIXdA90vhwVzV1uPfXwm) | [REASON](https://open.spotify.com/artist/6XpXnnKHIhCOUbOLOJGe6o), [Baby Tate](https://open.spotify.com/artist/3IJ21966TwNZI24MwZHMu4) | [Porches](https://open.spotify.com/album/1UtBNRQQjb2fszQd1IXACy) | 3:17 | 2023-08-13 | 2024-06-11 |
 | [Galopa](https://open.spotify.com/track/5aJ0RwVngFtfr6QI2siwms) | [Sam i](https://open.spotify.com/artist/5AUTN6tMncnOnYgJK1VM6K), [Baby Tate](https://open.spotify.com/artist/3IJ21966TwNZI24MwZHMu4), [Mc Rd](https://open.spotify.com/artist/6ugw7JCu0AG7txRcRAxU8d) | [Galopa](https://open.spotify.com/album/5Q6aCmWjpvdtAoErKlsFD5) | 2:29 | 2026-09-26 |  |
 | [Girl](https://open.spotify.com/track/6XeuoGtVkxBtPvQLjYEytW) | [Baby Tate](https://open.spotify.com/artist/3IJ21966TwNZI24MwZHMu4) | [GIRLS Deluxe](https://open.spotify.com/album/1Qj0GLSG3jwLnwDP36nDkZ) | 1:04 | 2023-05-12 | 2023-05-16 |

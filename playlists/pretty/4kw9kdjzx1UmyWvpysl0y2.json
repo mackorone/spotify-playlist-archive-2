@@ -1,13 +1,37 @@
 {
   "description": "Brand new music from Monstercat, all in one place.",
-  "num_followers": 121892,
+  "num_followers": 121876,
   "original_name": "New Music Weekly | Monstercat",
   "owner": {
     "name": "Monstercat",
     "url": "https://open.spotify.com/user/monstercatmedia"
   },
-  "snapshot_id": "AAAV9g0jtxnTnnTM0E1T1GUSew2BDYhP",
+  "snapshot_id": "AAAV90Ir9LFux/44lpDI/zJ6U2nCXStV",
   "tracks": [
+    {
+      "added_at": "2026-12-05 00:09:37",
+      "album": {
+        "name": "Inhale",
+        "url": "https://open.spotify.com/album/5wD4YmHQryJbNnyLaZfQlE"
+      },
+      "artists": [
+        {
+          "name": "NGHTMRE",
+          "url": "https://open.spotify.com/artist/76M2Ekj8bG8W7X2nbx2CpF"
+        },
+        {
+          "name": "Arcando",
+          "url": "https://open.spotify.com/artist/0ycvq8upLhNmddPdQXhLOy"
+        },
+        {
+          "name": "Mougleta",
+          "url": "https://open.spotify.com/artist/4gmndqcVVyxmzgOunTiuAD"
+        }
+      ],
+      "duration_ms": 215172,
+      "name": "Inhale",
+      "url": "https://open.spotify.com/track/6ioHfQTyEW4qrzH8vxJmch"
+    },
     {
       "added_at": "2026-12-03 17:50:39",
       "album": {

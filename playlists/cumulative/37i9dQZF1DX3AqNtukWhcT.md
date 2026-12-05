@@ -4,7 +4,7 @@
 
 > Soft and soothing beats for all your yoga practices.
 
-312 songs - 15 hr 2 min
+316 songs - 15 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -188,6 +188,7 @@
 | [Ning's Garden](https://open.spotify.com/track/7Bv6U3feaLTl2LRCEYMy6D) | [World Of Ning](https://open.spotify.com/artist/2S1WPnScXc94xexaArzFf9) | [Ning's Garden](https://open.spotify.com/album/6n677UbXTQfUGW6TKSYIKH) | 2:54 | 2023-06-21 | 2025-11-26 |
 | [Niva\-Trance Beat](https://open.spotify.com/track/45MhmdfNmO9EQSqDL0ccLe) | [P\. Kock](https://open.spotify.com/artist/2rgJcYeNUebBUrewWW2rMm) | [Niva\-Trance Beat](https://open.spotify.com/album/5lh4L1MJ2INnzd7LltXRjB) | 3:30 | 2022-09-02 | 2022-10-26 |
 | [not noise](https://open.spotify.com/track/1gT5Xf60TPfCwxMhTdqrfe) | [London Lighthouse](https://open.spotify.com/artist/7lwpTjhIayZY8VCuUJHZKt) | [not noise](https://open.spotify.com/album/0YKQ9sSjkyHFGgr8Pp1SDt) | 2:28 | 2025-11-25 |  |
+| [nuit profonde](https://open.spotify.com/track/3P3bxsFaZMW9craJ8vrzya) | [jean opal](https://open.spotify.com/artist/4vSheQ1c3KW4v7MOrPE7ql) | [nuit profonde](https://open.spotify.com/album/6An0pPYxZkaqxD2D3jfhs7) | 2:31 | 2026-12-04 |  |
 | [Nutshell](https://open.spotify.com/track/5buu11onotjmjgcxA0FaoV) | [Demurely](https://open.spotify.com/artist/69MgJebVr2yMrf8jlOXg9j) | [Nutshell](https://open.spotify.com/album/09WWnbCx6Ahe5yDcwRxPZW) | 3:11 | 2025-11-25 | 2026-01-15 |
 | [Oceans Anahata](https://open.spotify.com/track/7D3XzDFwR1BYnzcQ5Yl6P2) | [Surya](https://open.spotify.com/artist/35cfF1k6EkenA6CvqrhneD) | [Oceans Anahata](https://open.spotify.com/album/6geVgdN6Ik1nG3YF4Vex51) | 3:22 | 2022-10-25 | 2025-11-26 |
 | [Old Friend](https://open.spotify.com/track/6LpsDrcyVsFHETVxy1YHRc) | [Skywhirl](https://open.spotify.com/artist/6LPkTVpOzCscagDFBicM1S) | [Old Friend](https://open.spotify.com/album/6KViVdB4TILBoD31Fe6n89) | 1:45 | 2026-02-06 |  |
@@ -249,6 +250,7 @@
 | [slow down time](https://open.spotify.com/track/5Aq3RQPH6qfrhuoTrRHhHN) | [yellow sofa](https://open.spotify.com/artist/00zktRPsRiNCP7GWXXi9Jc) | [slow down time](https://open.spotify.com/album/4dtVbTvZb6GVX40nnMlQFw) | 2:24 | 2025-11-25 | 2026-01-15 |
 | [snoozed](https://open.spotify.com/track/6HroDUYsLg9I6qtcfwIkmn) | [lilibu](https://open.spotify.com/artist/2GAEdgtVHrKsjcHqwUFjpI) | [snoozed](https://open.spotify.com/album/0wViZvA7s19WrpKIMFxfos) | 2:50 | 2025-11-25 |  |
 | [Snow Angel](https://open.spotify.com/track/3vLEU0wZwsxICfp5vrdGZR) | [nalic](https://open.spotify.com/artist/5s4V2T57cftxtUaKKaxUrL) | [Snow Angel](https://open.spotify.com/album/1gyiqIsm8qOv52P0fuEnT1) | 3:10 | 2025-11-25 | 2026-06-30 |
+| [soften the ache](https://open.spotify.com/track/4mTXdEcnaKVp5nIYBvmnIO) | [filmy](https://open.spotify.com/artist/0YysDEbyI5EtHplEjHsMI4) | [decoy love](https://open.spotify.com/album/7GHO2DjnnLMTnEow0MRFK0) | 2:06 | 2026-12-04 |  |
 | [Solitude](https://open.spotify.com/track/4b9bN05qHHaRpwd60J0sN3) | [Soibú](https://open.spotify.com/artist/4HFaAaWRSjxvxyNB6RoUaI) | [Solitude](https://open.spotify.com/album/2qBou21EABjntC15p7h3cz) | 2:23 | 2025-11-25 | 2026-02-07 |
 | [Solitude Conscience](https://open.spotify.com/track/0pRtAfGhXjMop0RGbx4M2W) | [Mandala Dreams](https://open.spotify.com/artist/3i1TDsrVS40yt81IHvWkg1) | [Solitude Conscience](https://open.spotify.com/album/1mRnmAvDa3CqDMiAlwVdyP) | 2:37 | 2025-07-09 | 2025-11-26 |
 | [Something Peaceful](https://open.spotify.com/track/7vceZdDidUyqdRxOzaixvb) | [Mohimbra](https://open.spotify.com/artist/79wtlzo4TgrC8pTPzHhHfF) | [Something Peaceful](https://open.spotify.com/album/0QKUJ45lB2LHIDtE2LEl0f) | 2:50 | 2025-07-09 | 2025-11-26 |
@@ -288,6 +290,7 @@
 | [The Soul Of The River](https://open.spotify.com/track/6uQUHdOi2oVCXK1COOrfnA) | [World Of Ning](https://open.spotify.com/artist/2S1WPnScXc94xexaArzFf9) | [The Soul Of The River](https://open.spotify.com/album/7cmnDVld1JljGcOcQpVA5d) | 3:12 | 2022-09-02 | 2025-11-26 |
 | [The Sound Of Your Heart](https://open.spotify.com/track/3HxlrLorLqBF2sX45P5b5L) | [Joborja Perc](https://open.spotify.com/artist/11otmykUQiYuTfJcqVFiE8) | [The Sound Of Your Heart](https://open.spotify.com/album/127LMbRYsAmeVN495X58YE) | 2:58 | 2022-10-25 | 2023-06-22 |
 | [the warmth of a star](https://open.spotify.com/track/6YJbKb2XXmIoUqMM6rRLsA) | [Hevi](https://open.spotify.com/artist/4vv1FFVqxnHyQFLmWxjizb) | [the warmth of a star](https://open.spotify.com/album/1Q0wdeGzKH1dqzbiuYj2Ft) | 2:06 | 2025-11-25 |  |
+| [this](https://open.spotify.com/track/4MhvY2DUeJv5oWUCZh3I0V) | [Cmd q](https://open.spotify.com/artist/6XiXz5Vit02rmpr0M9SzMG) | [this](https://open.spotify.com/album/37LNKwSDzdzCdfCymrdFuE) | 2:12 | 2026-12-04 |  |
 | [Through the Door](https://open.spotify.com/track/2SYVJwfNdrrCTdPKbmWIAw) | [Ben Aum](https://open.spotify.com/artist/0n5q0SfkA7CSU2x4Ka0KDC) | [Through the Door](https://open.spotify.com/album/1BadH2j6HAciwqoCphPCDr) | 3:07 | 2023-06-21 | 2025-11-26 |
 | [Thunderbrand](https://open.spotify.com/track/33qhC5OfZdelrQgvARr2eB) | [Leafgolden](https://open.spotify.com/artist/0jiudEshVEEN5Uo6gmtrLP) | [Thunderbrand](https://open.spotify.com/album/3kBafXQoV4nipuxyBmYiYe) | 2:18 | 2022-09-02 | 2025-11-26 |
 | [Time Therapy](https://open.spotify.com/track/31YOZL7hOmlmXQpC6lZbxz) | [Uli Jons](https://open.spotify.com/artist/0K4PNBCw5wDm6lKZYil6cU) | [Time Therapy](https://open.spotify.com/album/0PZOWkKi5a775RjPlbKibF) | 2:34 | 2022-09-02 | 2024-09-07 |
@@ -308,6 +311,7 @@
 | [whisper me home](https://open.spotify.com/track/5Xf0awOgjwqBTyRd2PHtUw) | [alhivi](https://open.spotify.com/artist/7ulf45VD9Q3ZazcIG3v79P), [Lórien Loops](https://open.spotify.com/artist/4obNM3Q6nZn9zpmlzsSdCR), [forever dreaming](https://open.spotify.com/artist/7sFBr3PEjRa5qVSD75VAFZ) | [whisper me home](https://open.spotify.com/album/6uUj9ck0xb3D3IBn8ojlM7) | 1:43 | 2026-05-15 |  |
 | [Whispered Memories](https://open.spotify.com/track/0v24eWUZ2hh9nJjEcb938x) | [Jolene Cedar](https://open.spotify.com/artist/41pIg33NrVsSkXuvOcG9Vs) | [Whispered Memories](https://open.spotify.com/album/5kUUikE5OCvC2OwDTPEl2A) | 2:15 | 2023-06-21 | 2025-11-26 |
 | [Winds of Change \(feat\. myndstream\)](https://open.spotify.com/track/3bIDLdalTypKnBGYK7wsrG) | [Timbaland](https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ), [Malte Marten](https://open.spotify.com/artist/6gmfGQKmOr9z7GTYK7ecEj), [myndstream](https://open.spotify.com/artist/4XeAwrDuVTNPa9WzLAerm3) | [Yellow](https://open.spotify.com/album/1oL6jSjfCVu2ugtzFK7dYp) | 3:03 | 2025-02-13 | 2025-11-26 |
+| [wishes](https://open.spotify.com/track/1Y4VKz2OUveTSTYmarutLB) | [Peridot](https://open.spotify.com/artist/2D1Lz75OzPK1EyEUVmCpmT) | [wishes](https://open.spotify.com/album/1MNQ4JbqRlzLcIJOcmrXUL) | 2:24 | 2026-12-04 |  |
 | [Without You](https://open.spotify.com/track/5HGJq4nwo0kdAWrHMIkVww) | [Tah.](https://open.spotify.com/artist/5tbllvHfDoHsDZuTnrs9Pb), [Oso\-sa](https://open.spotify.com/artist/1SDLFni51QTye6GsxOv3hC) | [Without You](https://open.spotify.com/album/6HwdRMbpuHEQ2EhZsrVfLU) | 2:00 | 2025-11-25 | 2026-06-12 |
 | [Wolves](https://open.spotify.com/track/4M5e0WjzpTtQun2uRocx29) | [William Grey](https://open.spotify.com/artist/74g3hfOKsPo6pofm3sDA39) | [Wolves](https://open.spotify.com/album/0AUgSqGec9sk500JI2rqwD) | 2:53 | 2022-09-02 | 2023-01-21 |
 | [Wonders](https://open.spotify.com/track/640SE3hpcUgwdx8uyu2BRe) | [Moon Spirit](https://open.spotify.com/artist/5KQrXENL8zznzYw3r6zTlx) | [Wonders](https://open.spotify.com/album/46DTH0Yk7hMnVs0LKPaVAW) | 2:43 | 2025-11-25 |  |

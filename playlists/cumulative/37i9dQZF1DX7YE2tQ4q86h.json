@@ -765,6 +765,24 @@
     },
     {
       "album": {
+        "name": "Acid Rain",
+        "url": "https://open.spotify.com/album/26Jm1XsK4th0N7LYdOVHwu"
+      },
+      "artists": [
+        {
+          "name": "Ladyhawke",
+          "url": "https://open.spotify.com/artist/5TfnQ0Ai1cEbKY5katFK14"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157615,
+      "name": "Acid Rain",
+      "url": "https://open.spotify.com/track/4qo1yxGDudDBrECVhBtXOs"
+    },
+    {
+      "album": {
         "name": "Adam & Steve",
         "url": "https://open.spotify.com/album/4fZRW3osgW79uGrmvifqeA"
       },
@@ -1750,6 +1768,28 @@
       "duration_ms": 194612,
       "name": "Anti-Hero - Kungs Remix",
       "url": "https://open.spotify.com/track/2oWpe2L8ypC080BxpDVuTY"
+    },
+    {
+      "album": {
+        "name": "Anticipating (Remixes)",
+        "url": "https://open.spotify.com/album/2k2HsNkzgIelGlX2rO8b7j"
+      },
+      "artists": [
+        {
+          "name": "Britney Spears",
+          "url": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
+        },
+        {
+          "name": "Alan Braxe",
+          "url": "https://open.spotify.com/artist/24JRvbKfTcF2x7c2kCCJrW"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233344,
+      "name": "Anticipating - Alan Braxe Remix #3",
+      "url": "https://open.spotify.com/track/6PQ5wbXVHk2zh1ACQNlEnW"
     },
     {
       "album": {
@@ -5295,6 +5335,24 @@
     },
     {
       "album": {
+        "name": "Catch Me If You Can",
+        "url": "https://open.spotify.com/album/3XBvW5HZ2Oo3mhqO93mTnx"
+      },
+      "artists": [
+        {
+          "name": "Ma\u00efcee",
+          "url": "https://open.spotify.com/artist/7pyfZGDbwdsRidi4yjomoA"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186591,
+      "name": "Catch Me If You Can",
+      "url": "https://open.spotify.com/track/14vodShPNmqfbp0xadRrLU"
+    },
+    {
+      "album": {
         "name": "Catching feelings",
         "url": "https://open.spotify.com/album/2lUIfpdrW8OuEgpvPjMhWg"
       },
@@ -5408,6 +5466,24 @@
       "duration_ms": 172992,
       "name": "Champion",
       "url": "https://open.spotify.com/track/43BJVWcBzHRIDaQCg7abnX"
+    },
+    {
+      "album": {
+        "name": "Echoes",
+        "url": "https://open.spotify.com/album/5hCk7mV2b69885zsa3emGz"
+      },
+      "artists": [
+        {
+          "name": "Lenii",
+          "url": "https://open.spotify.com/artist/63X5yxHWDkAl13ZIOWHV94"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219555,
+      "name": "Changing Times",
+      "url": "https://open.spotify.com/track/1t6HA8OJwXQ4sKNflt6d0Z"
     },
     {
       "album": {
@@ -7250,6 +7326,24 @@
       "duration_ms": 196646,
       "name": "DeathByDevotion",
       "url": "https://open.spotify.com/track/79oIHHPKpgAWMSxGZU0lQa"
+    },
+    {
+      "album": {
+        "name": "Deceptacon",
+        "url": "https://open.spotify.com/album/4dWo5Gd3WQxp0UaBSEOOUu"
+      },
+      "artists": [
+        {
+          "name": "Girl Group",
+          "url": "https://open.spotify.com/artist/4v9htNDv5ZTWn8JiMZx7S4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185289,
+      "name": "Deceptacon",
+      "url": "https://open.spotify.com/track/6xB8EagkK3LUFe9w18xb80"
     },
     {
       "album": {
@@ -13334,6 +13428,24 @@
     {
       "album": {
         "name": "Hello",
+        "url": "https://open.spotify.com/album/0NREbFYv17xHrGxXJK9LVU"
+      },
+      "artists": [
+        {
+          "name": "Brooke Candy",
+          "url": "https://open.spotify.com/artist/3amwMyDd1uxTBoUZlazZ9m"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180869,
+      "name": "Hello",
+      "url": "https://open.spotify.com/track/04DyFN2gbrvZv9LY78X9sN"
+    },
+    {
+      "album": {
+        "name": "Hello",
         "url": "https://open.spotify.com/album/2PY1DxGDRf8s6a8rJMVQFK"
       },
       "artists": [
@@ -14440,7 +14552,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 266103,
       "name": "HOW TO BE A LOVER",
       "url": "https://open.spotify.com/track/1xbP92TbLVfUlS2BtkTidi"
@@ -14618,6 +14730,24 @@
       "duration_ms": 202856,
       "name": "Hurricanes",
       "url": "https://open.spotify.com/track/2vZJcCFqe455nGhID8zjao"
+    },
+    {
+      "album": {
+        "name": "Hurt Me One Time",
+        "url": "https://open.spotify.com/album/4YXfkqwaKcfXNzHU0nZw53"
+      },
+      "artists": [
+        {
+          "name": "Love Harder",
+          "url": "https://open.spotify.com/artist/09JJrjk6Mr5ZYwk1mk7aEb"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 101015,
+      "name": "Hurt Me One Time",
+      "url": "https://open.spotify.com/track/5Gd1OmXz4ec2VbtfydluvG"
     },
     {
       "album": {
@@ -19568,7 +19698,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 190662,
       "name": "Lovepill",
       "url": "https://open.spotify.com/track/3g7vij2FqegH0CE1PAJvfo"
@@ -19832,6 +19962,32 @@
       "duration_ms": 212075,
       "name": "Lucky You're A Star",
       "url": "https://open.spotify.com/track/5FZW41OweIMbQNMuYxyKAa"
+    },
+    {
+      "album": {
+        "name": "lucky2",
+        "url": "https://open.spotify.com/album/4TRz8ccRvu3wXia4wwgDUX"
+      },
+      "artists": [
+        {
+          "name": "Fcukers",
+          "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO"
+        },
+        {
+          "name": "Cassius",
+          "url": "https://open.spotify.com/artist/4sf3QZW8a3xZ14IGsOAzoy"
+        },
+        {
+          "name": "Uffie",
+          "url": "https://open.spotify.com/artist/2s6lxOYvvCvzpHtd3VyuMj"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185586,
+      "name": "lucky2",
+      "url": "https://open.spotify.com/track/2zljh354j3qDj79AUyLa1t"
     },
     {
       "album": {
@@ -20334,7 +20490,7 @@
       ],
       "date_added": "2026-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 264920,
       "name": "Malibu (Falling Over The Edge) - St. Lucia Remix",
       "url": "https://open.spotify.com/track/2669cpeFFL2ui6iDHcs6dd"
@@ -24942,7 +25098,7 @@
       ],
       "date_added": "2026-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 147908,
       "name": "POP GIRL (with Yves)",
       "url": "https://open.spotify.com/track/03ttvvZTWJnuVNFxd8Faap"
@@ -26834,7 +26990,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 217440,
       "name": "Saturday Night",
       "url": "https://open.spotify.com/track/5kaXbTDNmB14gIqDrI0sVX"
@@ -28556,7 +28712,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 161213,
       "name": "Spell On The Night",
       "url": "https://open.spotify.com/track/6ABdCC2ENEXhTyBTZ3AIVY"
@@ -33412,7 +33568,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 138000,
       "name": "Waiting for love",
       "url": "https://open.spotify.com/track/7Bd9L0NkPH6nJwhnNvq07X"
@@ -34580,7 +34736,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 200500,
       "name": "Wo, man - Edit",
       "url": "https://open.spotify.com/track/1SF8DK4wmqKcxehSfheLPS"

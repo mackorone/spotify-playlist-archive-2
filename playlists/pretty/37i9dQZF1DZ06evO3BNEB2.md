@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3BNEB2.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 41,450 likes - 50 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 41,454 likes - 50 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3BNEB2.md) - [plain]
 | 49 | [Fly Talk](https://open.spotify.com/track/3CVn8sNyOpTg9DUFw6UdOG) | [Young Chris](https://open.spotify.com/artist/5IYKSQZErXLpHp74EIIHp1), [Wale](https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE) | [Catch a Vibe \(Or a Bullet\)](https://open.spotify.com/album/3rrKnllNo8TCHVXXZ5DvvI) | 2:00 |
 | 50 | [You Got It \(feat\. Wale\)](https://open.spotify.com/track/1eG559Jhrn9cDBrZplGlcJ) | [J\. Cole](https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5), [Wale](https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE) | [Friday Night Lights](https://open.spotify.com/album/4ghGEhWzY5ffry2IqgrnRg) | 4:46 |
 
-Snapshot ID: `aw9fgAAAAABUNw0QqJK2oE93BKgvNkxu`
+Snapshot ID: `axCxAAAAAAClND822tggqJqwSZVEQDOm`

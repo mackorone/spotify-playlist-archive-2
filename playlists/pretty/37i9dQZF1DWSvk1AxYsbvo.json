@@ -1,6 +1,6 @@
 {
   "description": "\ud83d\udc39\uae40\ud584\ucc0c\uc640 \ud568\uaed8 \uc774\ubd88 \uc548 \uc18d\ucc98\ub7fc \ud3ec\uadfc\ud558\uace0 \ud3b8\uc548\ud55c \uc74c\uc545\ub4e4\uacfc \ud568\uaed8 \ud3ed\uc2e0\ud55c \uae30\ubd84\uc744 \ub9cc\ub07d\ud558\uc138\uc694. (Enjoy a cozy feeling, like inside a blanket, with music that is cozy and comfortable with Haemjji.)",
-  "num_followers": 26852,
+  "num_followers": 26858,
   "original_name": "\ud3ec\uadfc \ud3b8\uc548 \ud3ed\uc2e0 (Cozy K-Pop)",
   "owner": {
     "name": "Spotify",
@@ -207,22 +207,6 @@
     {
       "added_at": "2026-12-03 05:14:44",
       "album": {
-        "name": "Talk to me",
-        "url": "https://open.spotify.com/album/10CSsaecpvsXQ4rQPoNeL1"
-      },
-      "artists": [
-        {
-          "name": "ALPHA DRIVE ONE",
-          "url": "https://open.spotify.com/artist/1Sal7hVz3weo0mvYZPiWHT"
-        }
-      ],
-      "duration_ms": 171000,
-      "name": "Talk to me (Dance Break Ver.)",
-      "url": "https://open.spotify.com/track/2ilBu50UbR4VCdQAK5CGT6"
-    },
-    {
-      "added_at": "2026-12-03 05:14:44",
-      "album": {
         "name": "Morning Diaries EP 1",
         "url": "https://open.spotify.com/album/1Caan3Q8QWlPH81ZxuG1bz"
       },
@@ -235,6 +219,22 @@
       "duration_ms": 191873,
       "name": "Take A Nap",
       "url": "https://open.spotify.com/track/2swePREj3aFglLkOWQJCkn"
+    },
+    {
+      "added_at": "2026-12-03 05:14:44",
+      "album": {
+        "name": "Talk to me",
+        "url": "https://open.spotify.com/album/10CSsaecpvsXQ4rQPoNeL1"
+      },
+      "artists": [
+        {
+          "name": "ALPHA DRIVE ONE",
+          "url": "https://open.spotify.com/artist/1Sal7hVz3weo0mvYZPiWHT"
+        }
+      ],
+      "duration_ms": 171000,
+      "name": "Talk to me (Dance Break Ver.)",
+      "url": "https://open.spotify.com/track/2ilBu50UbR4VCdQAK5CGT6"
     },
     {
       "added_at": "2026-12-03 05:14:44",
@@ -335,22 +335,22 @@
     {
       "added_at": "2026-12-03 05:14:44",
       "album": {
-        "name": "zZ",
-        "url": "https://open.spotify.com/album/0jbRf93DOc5iQEI4UY7pze"
+        "name": "NOI MAS",
+        "url": "https://open.spotify.com/album/2lLUXuBMZZWb8NdSd3BIwm"
       },
       "artists": [
         {
-          "name": "\uc720\uc131\uc724",
-          "url": "https://open.spotify.com/artist/3IjLcqswR7fy61qEyvWssW"
+          "name": "Meenoi",
+          "url": "https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH"
         },
         {
-          "name": "Yebit",
-          "url": "https://open.spotify.com/artist/7zdCvtTQdMCj37CuQxkyQf"
+          "name": "pH-1",
+          "url": "https://open.spotify.com/artist/2u7CP5T30c8ctenzXgEV1W"
         }
       ],
-      "duration_ms": 227213,
-      "name": "zZ(Tired) (With Yebit)",
-      "url": "https://open.spotify.com/track/18UZECrGyokO4pevw7dh4r"
+      "duration_ms": 216601,
+      "name": "Never Leave Me (Feat. pH-1)",
+      "url": "https://open.spotify.com/track/3t0jz1RuFVgLHb0E5rG8TI"
     },
     {
       "added_at": "2026-12-03 05:14:44",
@@ -371,22 +371,22 @@
     {
       "added_at": "2026-12-03 05:14:44",
       "album": {
-        "name": "NOI MAS",
-        "url": "https://open.spotify.com/album/2lLUXuBMZZWb8NdSd3BIwm"
+        "name": "zZ",
+        "url": "https://open.spotify.com/album/0jbRf93DOc5iQEI4UY7pze"
       },
       "artists": [
         {
-          "name": "Meenoi",
-          "url": "https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH"
+          "name": "\uc720\uc131\uc724",
+          "url": "https://open.spotify.com/artist/3IjLcqswR7fy61qEyvWssW"
         },
         {
-          "name": "pH-1",
-          "url": "https://open.spotify.com/artist/2u7CP5T30c8ctenzXgEV1W"
+          "name": "Yebit",
+          "url": "https://open.spotify.com/artist/7zdCvtTQdMCj37CuQxkyQf"
         }
       ],
-      "duration_ms": 216601,
-      "name": "Never Leave Me (Feat. pH-1)",
-      "url": "https://open.spotify.com/track/3t0jz1RuFVgLHb0E5rG8TI"
+      "duration_ms": 227213,
+      "name": "zZ(Tired) (With Yebit)",
+      "url": "https://open.spotify.com/track/18UZECrGyokO4pevw7dh4r"
     },
     {
       "added_at": "2026-12-03 05:14:44",
@@ -515,22 +515,6 @@
     {
       "added_at": "2026-12-03 05:14:44",
       "album": {
-        "name": "Autumn",
-        "url": "https://open.spotify.com/album/1RSwpzDWOjzsrBCJAWco7r"
-      },
-      "artists": [
-        {
-          "name": "Darin",
-          "url": "https://open.spotify.com/artist/3NeWfnkjhDK8umjBipcf5W"
-        }
-      ],
-      "duration_ms": 211800,
-      "name": "Dawnlight",
-      "url": "https://open.spotify.com/track/1iaXPvoMPa2L9GYvAA7gHj"
-    },
-    {
-      "added_at": "2026-12-03 05:14:44",
-      "album": {
         "name": "The Dreamest",
         "url": "https://open.spotify.com/album/3WlZ4ckBpoZeZCTVGF7fXV"
       },
@@ -543,6 +527,22 @@
       "duration_ms": 256133,
       "name": "Dear My Childhood",
       "url": "https://open.spotify.com/track/6Vy7FsMTd1jc4Xk8o2GBps"
+    },
+    {
+      "added_at": "2026-12-03 05:14:44",
+      "album": {
+        "name": "Autumn",
+        "url": "https://open.spotify.com/album/1RSwpzDWOjzsrBCJAWco7r"
+      },
+      "artists": [
+        {
+          "name": "Darin",
+          "url": "https://open.spotify.com/artist/3NeWfnkjhDK8umjBipcf5W"
+        }
+      ],
+      "duration_ms": 211800,
+      "name": "Dawnlight",
+      "url": "https://open.spotify.com/track/1iaXPvoMPa2L9GYvAA7gHj"
     },
     {
       "added_at": "2026-12-03 05:14:44",
@@ -599,22 +599,6 @@
     {
       "added_at": "2026-12-03 05:14:44",
       "album": {
-        "name": "Mariposa",
-        "url": "https://open.spotify.com/album/2QB19HyUC6dU3uoaA7TMzT"
-      },
-      "artists": [
-        {
-          "name": "soye",
-          "url": "https://open.spotify.com/artist/5jG6m64ShKn6a3A8IzIAcx"
-        }
-      ],
-      "duration_ms": 170000,
-      "name": "Mariposa",
-      "url": "https://open.spotify.com/track/0ssJ1aWcx4cfe7PVbQ29fz"
-    },
-    {
-      "added_at": "2026-12-03 05:14:44",
-      "album": {
         "name": "summerless",
         "url": "https://open.spotify.com/album/15UTXE6WIeQZsKt1qJALsL"
       },
@@ -627,6 +611,22 @@
       "duration_ms": 186155,
       "name": "summerless",
       "url": "https://open.spotify.com/track/5mK4gz7F6zRv0cJP4HlWRl"
+    },
+    {
+      "added_at": "2026-12-03 05:14:44",
+      "album": {
+        "name": "Mariposa",
+        "url": "https://open.spotify.com/album/2QB19HyUC6dU3uoaA7TMzT"
+      },
+      "artists": [
+        {
+          "name": "soye",
+          "url": "https://open.spotify.com/artist/5jG6m64ShKn6a3A8IzIAcx"
+        }
+      ],
+      "duration_ms": 170000,
+      "name": "Mariposa",
+      "url": "https://open.spotify.com/track/0ssJ1aWcx4cfe7PVbQ29fz"
     },
     {
       "added_at": "2026-12-03 05:14:44",
@@ -715,22 +715,6 @@
     {
       "added_at": "2026-12-03 05:14:44",
       "album": {
-        "name": "\uc138\ub808\ub098\ub370 Serenade",
-        "url": "https://open.spotify.com/album/0HDFUM2tbky2lkTiLfT298"
-      },
-      "artists": [
-        {
-          "name": "parkjiyoon",
-          "url": "https://open.spotify.com/artist/2NVYd7nCno3gh2Bz9pWtfi"
-        }
-      ],
-      "duration_ms": 218000,
-      "name": "\uc138\ub808\ub098\ub370 Serenade",
-      "url": "https://open.spotify.com/track/3Hhe3S1wl9E5sTGjqqKBoV"
-    },
-    {
-      "added_at": "2026-12-03 05:14:44",
-      "album": {
         "name": "A Walk (The Last 10 Years X J_ust)",
         "url": "https://open.spotify.com/album/4KTwQFF9zCEAa4KXzVM0Iv"
       },
@@ -743,6 +727,22 @@
       "duration_ms": 203093,
       "name": "A Walk (The Last 10 Years X J_ust)",
       "url": "https://open.spotify.com/track/1jSNAa9R1LBiMeAp4uYVdU"
+    },
+    {
+      "added_at": "2026-12-03 05:14:44",
+      "album": {
+        "name": "\uc138\ub808\ub098\ub370 Serenade",
+        "url": "https://open.spotify.com/album/0HDFUM2tbky2lkTiLfT298"
+      },
+      "artists": [
+        {
+          "name": "parkjiyoon",
+          "url": "https://open.spotify.com/artist/2NVYd7nCno3gh2Bz9pWtfi"
+        }
+      ],
+      "duration_ms": 218000,
+      "name": "\uc138\ub808\ub098\ub370 Serenade",
+      "url": "https://open.spotify.com/track/3Hhe3S1wl9E5sTGjqqKBoV"
     },
     {
       "added_at": "2026-12-03 05:14:44",
@@ -819,22 +819,6 @@
     {
       "added_at": "2026-12-03 05:14:44",
       "album": {
-        "name": "All My Love",
-        "url": "https://open.spotify.com/album/0i4ymIcTfqV6virrQYNAat"
-      },
-      "artists": [
-        {
-          "name": "PARK BO GUM",
-          "url": "https://open.spotify.com/artist/3wkl0GrYTJjWoTmGAJRosv"
-        }
-      ],
-      "duration_ms": 203866,
-      "name": "All My Love - Korean Ver.",
-      "url": "https://open.spotify.com/track/7tBopxC7AwomZnU7KuKF9u"
-    },
-    {
-      "added_at": "2026-12-03 05:14:44",
-      "album": {
         "name": "A story that will turn into a poem",
         "url": "https://open.spotify.com/album/4pwFaLkL7sfjhD1O6IZPqF"
       },
@@ -847,6 +831,22 @@
       "duration_ms": 193667,
       "name": "moon river (2021)",
       "url": "https://open.spotify.com/track/3PdER8czrfvUUjtEbvynjp"
+    },
+    {
+      "added_at": "2026-12-03 05:14:44",
+      "album": {
+        "name": "Record of Youth (Original Television Soundtrack) Pt. 8",
+        "url": "https://open.spotify.com/album/447N7ppCfmPhtj9vULuQpt"
+      },
+      "artists": [
+        {
+          "name": "J Rabbit",
+          "url": "https://open.spotify.com/artist/4Imsd61cGosmAFBaMLtl4G"
+        }
+      ],
+      "duration_ms": 225080,
+      "name": "Just You",
+      "url": "https://open.spotify.com/track/0tZikH1DN7ozvJbObBbBu9"
     }
   ],
   "unique_name": "\ud3ec\uadfc \ud3b8\uc548 \ud3ed\uc2e0 (Cozy K-Pop)",

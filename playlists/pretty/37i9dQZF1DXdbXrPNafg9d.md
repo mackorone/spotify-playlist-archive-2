@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 
 > The BEST new music every Friday, by INDIE EDITORS Cover: Ethel Cain
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,286,616 likes - 190 songs - 11 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,286,636 likes - 190 songs - 11 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

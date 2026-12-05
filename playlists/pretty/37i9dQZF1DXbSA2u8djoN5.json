@@ -1,6 +1,6 @@
 {
   "description": "Las\u0103-te inspirat pe ritmuri de hip-hop & R'n'B. Cover: Mgk666, CERCEL",
-  "num_followers": 23787,
+  "num_followers": 23789,
   "original_name": "Suflet + Sunet",
   "owner": {
     "name": "Spotify",
@@ -499,6 +499,26 @@
     {
       "added_at": "2026-11-26 22:00:41",
       "album": {
+        "name": "\u00cemi pas\u0103 p\u00e2n\u0103 nu-mi mai pas\u0103",
+        "url": "https://open.spotify.com/album/5UR6KeCOEX1cZBegHCdw2Y"
+      },
+      "artists": [
+        {
+          "name": "Criss Blaziny",
+          "url": "https://open.spotify.com/artist/5FhmWWRpvTGJweL2wklh1e"
+        },
+        {
+          "name": "Olga Verbitchi",
+          "url": "https://open.spotify.com/artist/6ix59NE6NtKnRyZ45N5RV4"
+        }
+      ],
+      "duration_ms": 132858,
+      "name": "\u00cemi pas\u0103 p\u00e2n\u0103 nu-mi mai pas\u0103",
+      "url": "https://open.spotify.com/track/7G8lU0MR2PW7co59XRC5VB"
+    },
+    {
+      "added_at": "2026-11-26 22:00:41",
+      "album": {
         "name": "SCRISOARE DE CARTIER",
         "url": "https://open.spotify.com/album/5Oozk0jQPOXmIP309aDwgP"
       },
@@ -511,26 +531,6 @@
       "duration_ms": 101015,
       "name": "SCRISOARE DE CARTIER",
       "url": "https://open.spotify.com/track/2sU6IJD04FX2bWwH5MAH6c"
-    },
-    {
-      "added_at": "2026-11-26 22:00:41",
-      "album": {
-        "name": "ultima (noapte)",
-        "url": "https://open.spotify.com/album/6rlFAvwB2e8ye7JeQZkxZC"
-      },
-      "artists": [
-        {
-          "name": "IDK",
-          "url": "https://open.spotify.com/artist/6nyKhzPeKV9pzpYN0malXP"
-        },
-        {
-          "name": "Oscar",
-          "url": "https://open.spotify.com/artist/6dKPNkSEQOrRRvZz63Y47F"
-        }
-      ],
-      "duration_ms": 228750,
-      "name": "ultima (noapte)",
-      "url": "https://open.spotify.com/track/2CGaabfPeMsfEUpYN7gOti"
     },
     {
       "added_at": "2026-11-26 22:00:41",
@@ -551,22 +551,22 @@
     {
       "added_at": "2026-11-26 22:00:41",
       "album": {
-        "name": "\u00cemi pas\u0103 p\u00e2n\u0103 nu-mi mai pas\u0103",
-        "url": "https://open.spotify.com/album/5UR6KeCOEX1cZBegHCdw2Y"
+        "name": "ultima (noapte)",
+        "url": "https://open.spotify.com/album/6rlFAvwB2e8ye7JeQZkxZC"
       },
       "artists": [
         {
-          "name": "Criss Blaziny",
-          "url": "https://open.spotify.com/artist/5FhmWWRpvTGJweL2wklh1e"
+          "name": "IDK",
+          "url": "https://open.spotify.com/artist/6nyKhzPeKV9pzpYN0malXP"
         },
         {
-          "name": "Olga Verbitchi",
-          "url": "https://open.spotify.com/artist/6ix59NE6NtKnRyZ45N5RV4"
+          "name": "Oscar",
+          "url": "https://open.spotify.com/artist/6dKPNkSEQOrRRvZz63Y47F"
         }
       ],
-      "duration_ms": 132858,
-      "name": "\u00cemi pas\u0103 p\u00e2n\u0103 nu-mi mai pas\u0103",
-      "url": "https://open.spotify.com/track/7G8lU0MR2PW7co59XRC5VB"
+      "duration_ms": 228750,
+      "name": "ultima (noapte)",
+      "url": "https://open.spotify.com/track/2CGaabfPeMsfEUpYN7gOti"
     },
     {
       "added_at": "2026-11-26 22:00:41",

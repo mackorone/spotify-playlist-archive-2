@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-78 songs - 3 hr 28 min
+79 songs - 3 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -12,6 +12,7 @@
 | [A Game of Names](https://open.spotify.com/track/1bSeOLK9dg6UTFUMZ3dyBg) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Jojo Rabbit \(Original Score\)](https://open.spotify.com/album/24LihGaQcALI1GA51AXpPZ) | 0:30 | 2026-11-10 |  |
 | [A Good Day to Dive \- from "Spider\-Man: Brand New Day" Soundtrack](https://open.spotify.com/track/20qocJgu4FllPhaoDO3NiL) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Spider\-Man: Brand New Day \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3MnzMfSe5sSUh4Ha5EiXM6) | 4:10 | 2026-08-05 | 2026-11-18 |
 | [A New Deal](https://open.spotify.com/track/6ddWWAGUgZPBmi6Ezakha1) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Ratatouille \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7Dr08Oi3zxdCzmFulSXSs2) | 1:56 | 2026-07-08 |  |
+| [A Very Good Tree](https://open.spotify.com/track/4bq8GGI9EvhuBoxQgluSDU) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [The Family Stone \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/4ybocMIbRyzjxd3dLFtStJ) | 3:56 | 2026-12-05 |  |
 | [All's Well That Ends Farewell](https://open.spotify.com/track/3OUzsBpHB4fkdaRy14IcWx) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [The Batman \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/18nTX27XXEYARGmWMTgD19) | 2:41 | 2026-07-08 | 2026-08-03 |
 | [Anyone Can Cook](https://open.spotify.com/track/1XgQtMoo2drLvh0qRHMvJB) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Ratatouille \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7Dr08Oi3zxdCzmFulSXSs2) | 3:13 | 2026-07-08 |  |
 | [Better Off Ned \- from "Spider\-Man: Brand New Day" Soundtrack](https://open.spotify.com/track/3svE6OuqXXsQbKlwKzSNbn) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Spider\-Man: Brand New Day \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3MnzMfSe5sSUh4Ha5EiXM6) | 0:54 | 2026-09-23 | 2026-11-28 |
@@ -76,7 +77,7 @@
 | [The Suspension Is Killing Me](https://open.spotify.com/track/4pb4UbeCqZx6lkdIsgmds4) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Toy Story of Terror!](https://open.spotify.com/album/4L6pTViOcuDnXHhpOrq9yf) | 0:44 | 2026-10-11 | 2026-11-17 |
 | [The Turbomater \- From "Cars 2"/Score](https://open.spotify.com/track/6dtH3YqfLqPM3OIlYQ9CwE) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Cars 2 \(Original Soundtrack\)](https://open.spotify.com/album/3GJM6mv4riGX4gPM6goLk3) | 0:50 | 2026-07-08 |  |
 | [Theme \(from "Spider Man"\) \[Original Television Series\]](https://open.spotify.com/track/1tzj2vY4twkNmZ5K3DUOPp) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Spider\-Man: Homecoming \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3Aao9FYpxQXuNrAPjJnud1) | 0:39 | 2026-07-08 |  |
-| [There's No Place Like Home \- From "Lost: Season 4"](https://open.spotify.com/track/6jkBKdSQYzO4ht3m1MHGNp) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Lost: Season 4 \(Original Television Soundtrack\)](https://open.spotify.com/album/6Ugiwr1sIw5SHRy1pcGdLR) | 2:35 | 2026-12-04 |  |
+| [There's No Place Like Home \- From "Lost: Season 4"](https://open.spotify.com/track/6jkBKdSQYzO4ht3m1MHGNp) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Lost: Season 4 \(Original Television Soundtrack\)](https://open.spotify.com/album/6Ugiwr1sIw5SHRy1pcGdLR) | 2:35 | 2026-12-04 | 2026-12-05 |
 | [Turbo Transmission \- From "Cars 2"/Score](https://open.spotify.com/track/2XWfTQt91OXHKBotO9aBAl) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Cars 2 \(Original Soundtrack\)](https://open.spotify.com/album/3GJM6mv4riGX4gPM6goLk3) | 0:52 | 2026-07-15 | 2026-07-18 |
 | [Up With End Credits](https://open.spotify.com/track/5X0kkx0LFKtRyXYPSRjdc8) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Up \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5yN2LiMaA7nEXT35GW4hNu) | 7:38 | 2026-07-08 |  |
 | [Up With Titles](https://open.spotify.com/track/6sIZFWgScdBoCzEuo3H4pE) | [Michael Giacchino](https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr) | [Up \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5yN2LiMaA7nEXT35GW4hNu) | 0:52 | 2026-07-17 | 2026-12-04 |

@@ -1,6 +1,6 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 333,
+  "num_followers": 337,
   "original_name": "This Is Jai'Len Josey",
   "owner": {
     "name": "Spotify",
@@ -435,6 +435,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "SAVE!",
+        "url": "https://open.spotify.com/album/3ZhL5dmsbLOlYR7Kk15dpE"
+      },
+      "artists": [
+        {
+          "name": "Nahree",
+          "url": "https://open.spotify.com/artist/4lrP5UPxljRj14uzlXgZgv"
+        },
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 150393,
+      "name": "Rescue",
+      "url": "https://open.spotify.com/track/3OgfVYxNgEMcmrNUdrGGAZ"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "A Few Things",
         "url": "https://open.spotify.com/album/3WsKR6yPEDVmkB4auGVWwv"
       },
@@ -475,22 +495,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Remember Me: The Mahalia Jackson Story (Original Soundtrack)",
-        "url": "https://open.spotify.com/album/69SalyGJ7nBvOrex2NJTWN"
-      },
-      "artists": [
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 126146,
-      "name": "Welcome Home",
-      "url": "https://open.spotify.com/track/4d6v0CvPR7lnsE5P4djMYj"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Illustrations",
         "url": "https://open.spotify.com/album/00pFZrH0XRIXJGo86PQSYW"
       },
@@ -503,6 +507,22 @@
       "duration_ms": 400391,
       "name": "Fall",
       "url": "https://open.spotify.com/track/6INqijEvx76YGUVYYRCyPE"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Remember Me: The Mahalia Jackson Story (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/69SalyGJ7nBvOrex2NJTWN"
+      },
+      "artists": [
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 126146,
+      "name": "Welcome Home",
+      "url": "https://open.spotify.com/track/4d6v0CvPR7lnsE5P4djMYj"
     }
   ],
   "unique_name": "This Is Jai'Len Josey",

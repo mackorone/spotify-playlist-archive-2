@@ -1,12 +1,12 @@
 {
-  "description": "The 75 best r&b songs from new, independent artists in 2026, as chosen by our editors. Featuring LAYA, REMI, rjtheweirdo and more.",
-  "num_followers": 296773,
+  "description": "The best r&b songs from new, independent artists in 2026, as chosen by our editors. Featuring LAYA, REMI, rjtheweirdo and more.",
+  "num_followers": 296851,
   "original_name": "Fresh Finds R&B Best of 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOEsi2RIT1+dCM3hxdtcdA/SY96r",
+  "snapshot_id": "AAAAADgLgjgonqPHKQV/s4x23INHCWYi",
   "tracks": [
     {
       "added_at": "2026-12-02 12:18:40",
@@ -235,18 +235,18 @@
     {
       "added_at": "2026-12-02 12:18:40",
       "album": {
-        "name": "bad",
-        "url": "https://open.spotify.com/album/2bbtGmc7JDTHvbsubHacsO"
+        "name": "Wide Eyed",
+        "url": "https://open.spotify.com/album/2PxLh2WHZRf4JOmxr1MHYn"
       },
       "artists": [
         {
-          "name": "Saint Harison",
-          "url": "https://open.spotify.com/artist/16AILHA3N2C3ngRuR2FdfH"
+          "name": "Mack Keane",
+          "url": "https://open.spotify.com/artist/7fNI5DhplKeFCErRvzRCVO"
         }
       ],
-      "duration_ms": 164073,
-      "name": "bad",
-      "url": "https://open.spotify.com/track/3nHfrCYH0QTkH6AkWuuitJ"
+      "duration_ms": 232972,
+      "name": "Ordinary Feelings",
+      "url": "https://open.spotify.com/track/79rC6hgv09gnIRQGEqDNit"
     },
     {
       "added_at": "2026-12-02 12:18:40",
@@ -267,22 +267,6 @@
       "duration_ms": 218998,
       "name": "Come Get My Love",
       "url": "https://open.spotify.com/track/2XCcvfgiM3PtKWenEpCVEH"
-    },
-    {
-      "added_at": "2026-12-02 12:18:40",
-      "album": {
-        "name": "Wide Eyed",
-        "url": "https://open.spotify.com/album/2PxLh2WHZRf4JOmxr1MHYn"
-      },
-      "artists": [
-        {
-          "name": "Mack Keane",
-          "url": "https://open.spotify.com/artist/7fNI5DhplKeFCErRvzRCVO"
-        }
-      ],
-      "duration_ms": 232972,
-      "name": "Ordinary Feelings",
-      "url": "https://open.spotify.com/track/79rC6hgv09gnIRQGEqDNit"
     },
     {
       "added_at": "2026-12-02 12:18:40",
@@ -317,10 +301,10 @@
       "url": "https://open.spotify.com/track/6u8iKIcSoJsiYgtXQrlq2e"
     },
     {
-      "added_at": "2026-12-02 12:18:40",
+      "added_at": "2026-12-04 19:32:53",
       "album": {
-        "name": "medicine man",
-        "url": "https://open.spotify.com/album/7J2vfrSGurDUuHMu7SJXGK"
+        "name": "cityofthedamned",
+        "url": "https://open.spotify.com/album/1SkajINFw2bSUwMbL6uEnn"
       },
       "artists": [
         {
@@ -328,9 +312,25 @@
           "url": "https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql"
         }
       ],
-      "duration_ms": 156802,
-      "name": "medicine man",
-      "url": "https://open.spotify.com/track/5Ct1Ch3I5ztFMQmlssjdLi"
+      "duration_ms": 153367,
+      "name": "medicineman",
+      "url": "https://open.spotify.com/track/72c1YmY6a5pX2yI8kflUJ2"
+    },
+    {
+      "added_at": "2026-12-04 18:12:54",
+      "album": {
+        "name": "Everything Has Changed",
+        "url": "https://open.spotify.com/album/4oYqwTbEodi9DVme0ngg18"
+      },
+      "artists": [
+        {
+          "name": "Danielle Ponder",
+          "url": "https://open.spotify.com/artist/5rZUNweztKBI1Xy3XhYHoJ"
+        }
+      ],
+      "duration_ms": 202046,
+      "name": "Garden",
+      "url": "https://open.spotify.com/track/03FIyG9FBrEjP5AzoNdwG4"
     },
     {
       "added_at": "2026-12-02 12:18:40",
@@ -367,6 +367,22 @@
     {
       "added_at": "2026-12-02 12:18:40",
       "album": {
+        "name": "bad",
+        "url": "https://open.spotify.com/album/2bbtGmc7JDTHvbsubHacsO"
+      },
+      "artists": [
+        {
+          "name": "Saint Harison",
+          "url": "https://open.spotify.com/artist/16AILHA3N2C3ngRuR2FdfH"
+        }
+      ],
+      "duration_ms": 164073,
+      "name": "bad",
+      "url": "https://open.spotify.com/track/3nHfrCYH0QTkH6AkWuuitJ"
+    },
+    {
+      "added_at": "2026-12-02 12:18:40",
+      "album": {
         "name": "Unstoppable",
         "url": "https://open.spotify.com/album/0QkTFRB3Osbp0u1zfHcMY9"
       },
@@ -379,6 +395,22 @@
       "duration_ms": 235088,
       "name": "Not So Sweet",
       "url": "https://open.spotify.com/track/66vJAQwClGJXQsBzRUYPKE"
+    },
+    {
+      "added_at": "2026-12-04 18:12:54",
+      "album": {
+        "name": "PRAY FOR ME",
+        "url": "https://open.spotify.com/album/3yZEEszzCOqgfBvehBC2Zs"
+      },
+      "artists": [
+        {
+          "name": "RAAHiiM",
+          "url": "https://open.spotify.com/artist/5Bo5WRNdz8ZOSVA6nJs5M9"
+        }
+      ],
+      "duration_ms": 195687,
+      "name": "96 Camry",
+      "url": "https://open.spotify.com/track/6a40yy8ldfwr4YbO7DkfbF"
     },
     {
       "added_at": "2026-12-02 12:18:40",

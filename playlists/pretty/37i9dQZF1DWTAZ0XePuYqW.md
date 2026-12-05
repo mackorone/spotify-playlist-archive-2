@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTAZ0XePuYqW.md) - [plain]
 
 > Don Toliver's got that big energy.
 
-[Spotify](https://open.spotify.com/user/spotify) - 57,723 likes - 50 songs - 2 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 57,731 likes - 50 songs - 2 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [VOGUE](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
+| 1 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
 | 2 | [Why Die When You Can Dance?](https://open.spotify.com/track/0dpFFVul4ABmvEYR0hdWfJ) | [DijahSB](https://open.spotify.com/artist/4H9N7llvyhoddyD2oIrXWt) | [Why Die When You Can Dance?](https://open.spotify.com/album/2JGDUWYtSqJ7LISND4Eedh) | 2:12 |
 | 3 | [Amen](https://open.spotify.com/track/4BbYT91rlp5nfVJsFhaTe5) | [Kitty Ca$h](https://open.spotify.com/artist/1WcZXhILKBJktTKnqfjWMT) | [Amen](https://open.spotify.com/album/2JYPeLjZU8OSckGI3bmIlJ) | 4:40 |
 | 4 | [Lil Freak](https://open.spotify.com/track/0s5xdk6ueWF2BFhab7tBUn) | [B2K](https://open.spotify.com/artist/51d3rUlLuMh7EW09aMe7yj) | [Lil Freak](https://open.spotify.com/album/2mWcr2R2jFzgcBNjCl20dm) | 2:40 |

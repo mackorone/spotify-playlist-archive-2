@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8VlzsR6EEFY.md) - [plain]
 
 > Los videos más frescos de la <a href="spotify:genre:0JQ5DAqbMKFDTEtSaS4R92"> Música Mexicana</a>\. Marco Marroquin en portada 🌹
 
-[Spotify](https://open.spotify.com/user/spotify) - 178,268 likes - 62 songs - 3 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 178,273 likes - 62 songs - 3 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8VlzsR6EEFY.md) - [plain]
 | 3 | [El Más Poderoso \- En Vivo](https://open.spotify.com/track/5gyITw65WglasUOeFXZs4a) | [Grupo 3 Mandos](https://open.spotify.com/artist/30NWCe5fNf3m9yC6wbPltS), [Airam Paez](https://open.spotify.com/artist/4CpBebr8ODROqjgGVmiF7X) | [El Más Poderoso \(En Vivo\)](https://open.spotify.com/album/5mKuD0OUALwucmN53wDaY2) | 3:16 |
 | 4 | [Homenaje A Juan Gabriel \- En Vivo](https://open.spotify.com/track/1OrisoErIrNhgMrSQj5lm3) | [Banda Los Sebastianes De Saúl Plata](https://open.spotify.com/artist/2XTrqe2RU5niqO0RNA6Zct) | [Homenaje A Juan Gabriel \(En Vivo\)](https://open.spotify.com/album/4scFvYa89NipA8w99Pgpse) | 5:16 |
 | 5 | [Ya Párale](https://open.spotify.com/track/1JB5vIxyCqQJrHnPDX7c3Q) | [Pancho Barraza](https://open.spotify.com/artist/5dmU7FrmtbQaSzIvGsE4Jp), [Miguel Martinez](https://open.spotify.com/artist/2Uh4Ct7WnBkQRiQHD5pYDl) | [Ya Párale](https://open.spotify.com/album/3rMMddZg1hyn2LXhNsVGFS) | 3:27 |
-| 6 | [Camaron con Pulpo](https://open.spotify.com/track/3a2P62PfCsYqxzkBizCHu1) | [El Rabbanito](https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z) | [Desde La Oficina Vol.2 \(Con Banda\)](https://open.spotify.com/album/2IFzo2BG7F3WKkyt32tgLu) | 2:34 |
+| 6 | [Camaron con Pulpo](https://open.spotify.com/track/3a2P62PfCsYqxzkBizCHu1) | [El Rabbanito](https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z), [El Fantasma](https://open.spotify.com/artist/0my6Pg4I28dVcZLSpAkqhv) | [Desde La Oficina Vol.2 \(Con Banda\)](https://open.spotify.com/album/2IFzo2BG7F3WKkyt32tgLu) | 2:34 |
 | 7 | [Una Página Más \- Boleros De Siempre \(En Vivo\)](https://open.spotify.com/track/286EoKQcq20cI6iWkac09s) | [PALOMAZO NORTEÑO](https://open.spotify.com/artist/3Ok9uA7y10FoqTp6hC1ZkC) | [Desde La México Capítulo 5 \(Boleros De Siempre\) \(En Vivo\)](https://open.spotify.com/album/6aDllX40LCZvO7h2cOUgTz) | 2:33 |
 | 8 | [Un Viejo Amor \- Boleros De Siempre \(En Vivo\)](https://open.spotify.com/track/1o6JfJASLnd1hDZ4jTgKTW) | [PALOMAZO NORTEÑO](https://open.spotify.com/artist/3Ok9uA7y10FoqTp6hC1ZkC) | [Desde La México Capítulo 5 \(Boleros De Siempre\) \(En Vivo\)](https://open.spotify.com/album/6aDllX40LCZvO7h2cOUgTz) | 2:46 |
 | 9 | [Mi Tesoro \- Boleros De Siempre \(En Vivo\)](https://open.spotify.com/track/2mGi6DYHITqZ7z0Opx0RnC) | [PALOMAZO NORTEÑO](https://open.spotify.com/artist/3Ok9uA7y10FoqTp6hC1ZkC) | [Desde La México Capítulo 5 \(Boleros De Siempre\) \(En Vivo\)](https://open.spotify.com/album/6aDllX40LCZvO7h2cOUgTz) | 2:48 |

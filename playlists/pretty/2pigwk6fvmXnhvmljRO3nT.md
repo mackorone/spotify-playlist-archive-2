@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 
 > 
 
-[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,489 songs - 21 day 13 hr 50 min
+[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,491 songs - 21 day 14 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -8497,5 +8497,7 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 | 8487 | [Etude Of Memoirs](https://open.spotify.com/track/70MpbU4MxraaC9n0Z0QdNA) | [Kim Dong Ryul](https://open.spotify.com/artist/3zYyfrb4r6ZHI5Di0rB9bV) | [Thanks](https://open.spotify.com/album/6bdiYDyLOONaoYFGgJ1KFy) | 5:08 |
 | 8488 | [Infinity Repeating \(2013 Demo\) \[feat\. Julian Casablancas+The Voidz\]](https://open.spotify.com/track/6rMuHJjLnEQpBuc0TSkeFv) | [Daft Punk](https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi), [Julian Casablancas](https://open.spotify.com/artist/1rAv1GhTQ2rmG94p9lU3rB), [The Voidz](https://open.spotify.com/artist/4nUBBtLtzqZGpdiynTJbYJ) | [Infinity Repeating \(2013 Demo\) \[feat\. Julian Casablancas+The Voidz\]](https://open.spotify.com/album/3YcIVKVDqiVvPobsotuhgx) | 3:59 |
 | 8489 | [We don't talk together \(Prod\. by SUGA\)](https://open.spotify.com/track/6SG8lh7fWQ2bahP5WBYePn) | [Heize](https://open.spotify.com/artist/5dCvSnVduaFleCnyy98JMo), [GIRIBOY](https://open.spotify.com/artist/2MtHuR0W2idZdF7x4wddqq) | [We don’t talk together](https://open.spotify.com/album/0s8dKFltKr9FiUoG1QNKaN) | 3:19 |
+| 8490 | [ハロ／ハワユ](https://open.spotify.com/track/1npVzniOYCzfFRRgcowqRj) | [Kano](https://open.spotify.com/artist/24HASvYQG1OvEFRWVWmOfx) | [rye](https://open.spotify.com/album/4NquD35lwzPcHlQ13rA0Jp) | 4:58 |
+| 8491 | [まちぼうけ](https://open.spotify.com/track/5gC05nKXqYfl1caS4TyUaA) | [Rokudenashi](https://open.spotify.com/artist/4kpQdAU7yPjqtiJsFcBTBb) | [まちぼうけ](https://open.spotify.com/album/4Bvh3x89Fpb5GU3KhWEZxI) | 4:14 |
 
-Snapshot ID: `AAAOStvfHQteu37GG8QBgXeHnowIICft`
+Snapshot ID: `AAAOTMqGups4NAnpIU97813/dmy5wtwk`

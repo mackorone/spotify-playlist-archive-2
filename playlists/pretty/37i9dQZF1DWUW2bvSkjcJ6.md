@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 
 > Neue Musik von Helene Fischer, Paula Hartmann, Sosa La M, Tokio Hotel, LACAZETTE, Luciano & vielen mehr!
 
-[Spotify](https://open.spotify.com/user/spotify) - 940,314 likes - 72 songs - 3 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 940,607 likes - 72 songs - 3 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,11 +17,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 | 7 | [left/right](https://open.spotify.com/track/2RoT7cCsrJXD61qE5VWzLV) | [LAVINIA](https://open.spotify.com/artist/3VASiWHuSkZzujob6UXob6), [Ely Oaks](https://open.spotify.com/artist/2MdFJmUQf3ckA99IhFF9my) | [left/right](https://open.spotify.com/album/1k05g2mdEz0kqr7n0gSKD4) | 1:55 |
 | 8 | [nekromantik!](https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [WOR$T GIRL IN AMERICA / wor$t man in america](https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA) | 3:12 |
 | 9 | [Arrive](https://open.spotify.com/track/0ja2PuobBBwcA8tDX1TLI7) | [Luciano](https://open.spotify.com/artist/3CJKkU0XuElRT1z8rEtIYg), [La Mano 1.9](https://open.spotify.com/artist/78iJ2FMbYAFY3djO4PbWZi) | [Arrive](https://open.spotify.com/album/503h0ZwDLewifZ5HOiw1uY) | 2:13 |
-| 10 | [VOGUE](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
+| 10 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
 | 11 | [The End Of The World \- From “Avengers: Doomsday”](https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [The End Of The World \(From “Avengers: Doomsday”\)](https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs) | 2:50 |
 | 12 | [Familie](https://open.spotify.com/track/7mu4ORqed12rIuhloWUtlY) | [Herbert Grönemeyer](https://open.spotify.com/artist/5tG5dl5mS2wB5w72YBpsyg) | [Familie](https://open.spotify.com/album/61zyP8dkVXsxI1mjWAJdBB) | 3:13 |
 | 13 | [SOLITAIRE](https://open.spotify.com/track/6XZXo92Y3QWKjIESnOttel) | [Alan Walker](https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN), [Khalid](https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny), [ERA](https://open.spotify.com/artist/4D0CepDROoLM09ht1sM5cu) | [SOLITAIRE](https://open.spotify.com/album/09yrgJhGBvAVdkblU1GuzJ) | 3:29 |
-| 14 | [Tilt !](https://open.spotify.com/track/2MG43BjnZcOxPGmMq2W58C) | [Peter Fox](https://open.spotify.com/artist/6rqlONGmPuP2wJVSfliLBI), [2nd Movement](https://open.spotify.com/artist/5DCgpyMu3ZltrfnFEvSqcL) | [Tilt !](https://open.spotify.com/album/23JX2gKkp8WFbAz3ZVtEoq) | 3:26 |
+| 14 | [Tilt !](https://open.spotify.com/track/2MG43BjnZcOxPGmMq2W58C) | [Peter Fox](https://open.spotify.com/artist/6rqlONGmPuP2wJVSfliLBI), [2nd Movement](https://open.spotify.com/artist/5DCgpyMu3ZltrfnFEvSqcL) | [Tilt !](https://open.spotify.com/album/23JX2gKkp8WFbAz3ZVtEoq) | 3:19 |
 | 15 | [Not Giving Up On Us](https://open.spotify.com/track/0qGaIVgJ1dzxyu03EEHv2a) | [Martin Garrix](https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ), [Aitana](https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25) | [Not Giving Up On Us](https://open.spotify.com/album/72HWLg50GDyo1xEBYxYajK) | 3:45 |
 | 16 | [crushed](https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS) | [Freya Skye](https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn) | [crushed](https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN) | 3:07 |
 | 17 | [Schnee Engel](https://open.spotify.com/track/008b4ht7djFxqqZWUGZZ7D) | [KUKO](https://open.spotify.com/artist/4sCQPElBVBfJNFGydeWwnU), [panicbaby](https://open.spotify.com/artist/2na7I8tiC5cQ1TxJlXlrRA) | [Schnee Engel](https://open.spotify.com/album/0qulQcuUPzJfIIPCPhuhLL) | 4:19 |

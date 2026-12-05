@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3S03NWbWkrR1e7DPH9rf9Z.md) - [plain]
 
 > BIG ROOM NEVER DIES \- big room \- bigroom \- bigroom songs \- big room music \- festival music \- future rave songs \- big room dance \- party music \- mainstage songs \- mainstage music \- rave songs \- new edm \- edm songs
 
-[Revealed Recordings](https://open.spotify.com/user/revealedrec) - 211,020 likes - 207 songs - 9 hr 54 min
+[Revealed Recordings](https://open.spotify.com/user/revealedrec) - 211,013 likes - 200 songs - 9 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -208,12 +208,5 @@ pretty - [cumulative](/playlists/cumulative/3S03NWbWkrR1e7DPH9rf9Z.md) - [plain]
 | 198 | [Can You Hear Me](https://open.spotify.com/track/36sRkngMlQND4AhklENGzQ) | [Broken Frequency](https://open.spotify.com/artist/3gb38YdrsmCSEIQoDMnJqU), [MC Roga](https://open.spotify.com/artist/2ZghcB8YjDWv3KKQRB7pzy) | [Can You Hear Me](https://open.spotify.com/album/15U4ntA3zZQSfyjJT8EGbJ) | 2:51 |
 | 199 | [I Feel Whole](https://open.spotify.com/track/3JYeqQ9Gmruj26KRfp5PhH) | [Retrika](https://open.spotify.com/artist/6SLVPua1BJCUt85y4bug2Z), [Alvi](https://open.spotify.com/artist/5NiZEpj3XzblvgCLwxurbg) | [I Feel Whole](https://open.spotify.com/album/7zSt2XDCPGfvZyg4t7931W) | 2:34 |
 | 200 | [Beauty of Silence \- VIP Mix](https://open.spotify.com/track/3liSV859pCLM7WN1ZPqCOq) | [MR.BLACK](https://open.spotify.com/artist/7tGP2lCt2Xkoc3BCN13NWU), [Svenson & Gielen](https://open.spotify.com/artist/0u3QU5dRkT3Xeioo16EUtV), [Johan Gielen](https://open.spotify.com/artist/2eSSc4YqhlEw0e11E9oQhP) | [Beauty of Silence \(VIP Mix\)](https://open.spotify.com/album/74qJBuViaaymDTFxi0LfkH) | 3:15 |
-| 201 | [This Is What It Feels Like \- Armin van Buuren 2023 Remix](https://open.spotify.com/track/2PnJd0B9YdOPvo96av2xJK) | [Armin van Buuren](https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5), [Trevor Guthrie](https://open.spotify.com/artist/6NXk2pLFocS2OkNdT7ncBt) | [This Is What It Feels Like \(Armin van Buuren 2023 Remix\)](https://open.spotify.com/album/1PYA8Uh3CwoUSuXtMrHhBL) | 3:39 |
-| 202 | [Unobsidian](https://open.spotify.com/track/7hK5LzrcxkYFDrrWTL2La3) | [Kx5](https://open.spotify.com/artist/2avRYQUWQpIkzJOEkf0MdY), [deadmau5](https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx), [Kaskade](https://open.spotify.com/artist/6TQj5BFPooTa08A7pk8AQ1) | [Kx5](https://open.spotify.com/album/7krgzxFJr9YxsmyWlO5Ubg) | 6:11 |
-| 203 | [Hands Up](https://open.spotify.com/track/3WCxK21BE4ar25o8hYUsWn) | [Deorro](https://open.spotify.com/artist/6VD4UEUPvtsemqD3mmTqCR), [Dave Mak](https://open.spotify.com/artist/3L17EqHYfIfGDdsf9vc05U), [Scheffwell](https://open.spotify.com/artist/6jcN72tgLCU7POn5N2834e) | [Hands Up](https://open.spotify.com/album/0H0NrzTM22cyfL4jXEySzf) | 2:11 |
-| 204 | [Rock The House](https://open.spotify.com/track/3J57KX2pdbNW4SWoV1QYwR) | [AFROJACK](https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz) | [Rock The House](https://open.spotify.com/album/1fVLCIpkU2qt4ZTRrsPH6V) | 3:50 |
-| 205 | [At Night](https://open.spotify.com/track/2D9XsitJsf4ZpzLAeLDFVd) | [Cuebrick](https://open.spotify.com/artist/2ONoOunWxnWn1DikA6rjBM) | [At Night](https://open.spotify.com/album/6kImPQjtwRJAuPzZWu3mNT) | 3:09 |
-| 206 | [She Knows \(with Akon\) \- Jaxx & Vega Remix](https://open.spotify.com/track/44R5WbdFu3MVbawDK2PUbl) | [Dimitri Vegas & Like Mike](https://open.spotify.com/artist/73jBynjsVtofjRpdpRAJGk), [David Guetta](https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai), [Afro Bros](https://open.spotify.com/artist/3wtMPMvPtiFylbnNXF6CAj), [Akon](https://open.spotify.com/artist/0z4gvV4rjIZ9wHck67ucSV), [Jaxx & Vega](https://open.spotify.com/artist/7bdZVVcdyFjxVRj6vCVk9w) | [She Knows \(with Akon\) \[Jaxx & Vega Remix\]](https://open.spotify.com/album/6dW8rwjrI1BYpYam4HxwVP) | 4:33 |
-| 207 | [Electric Elephants](https://open.spotify.com/track/64zUNPNYxusLnW21zSZ6ZR) | [Jay Hardway](https://open.spotify.com/artist/12SPNXi0aDpFt0rMVbmLrr) | [Electric Elephants](https://open.spotify.com/album/7DLYU2xajqrqQFqZV8Rkwt) | 2:53 |
 
-Snapshot ID: `AAAWzObhkMUy946hzjboPhSjDcZYQ8sV`
+Snapshot ID: `AAAWz7+ECahVDLdsmZIbUouoYOzuqb3n`

@@ -1,6 +1,6 @@
 {
   "description": "Go hard or go home. Cover: SOTA",
-  "num_followers": 77424,
+  "num_followers": 77431,
   "original_name": "Jump Up!",
   "owner": {
     "name": "Spotify",
@@ -515,6 +515,26 @@
     {
       "added_at": "2026-10-22 23:00:31",
       "album": {
+        "name": "Here For You",
+        "url": "https://open.spotify.com/album/16rUalTYqLriazFBIgM6EE"
+      },
+      "artists": [
+        {
+          "name": "Macky Gee",
+          "url": "https://open.spotify.com/artist/5EDztvTkyoKtK0ZdEdhOFx"
+        },
+        {
+          "name": "KRITIKAL",
+          "url": "https://open.spotify.com/artist/10feVbXaLX6SFyu8sCMi5S"
+        }
+      ],
+      "duration_ms": 202971,
+      "name": "Here For You",
+      "url": "https://open.spotify.com/track/11OMHCCxjfjbdiP5EXRvsY"
+    },
+    {
+      "added_at": "2026-10-22 23:00:31",
+      "album": {
         "name": "USB",
         "url": "https://open.spotify.com/album/6p8Sc2FVKeIYUHUuEdp6cA"
       },
@@ -535,26 +555,6 @@
       "duration_ms": 215172,
       "name": "USB",
       "url": "https://open.spotify.com/track/3GfLEp6Cj3al4Zjk1t2EXN"
-    },
-    {
-      "added_at": "2026-10-22 23:00:31",
-      "album": {
-        "name": "Here For You",
-        "url": "https://open.spotify.com/album/16rUalTYqLriazFBIgM6EE"
-      },
-      "artists": [
-        {
-          "name": "Macky Gee",
-          "url": "https://open.spotify.com/artist/5EDztvTkyoKtK0ZdEdhOFx"
-        },
-        {
-          "name": "KRITIKAL",
-          "url": "https://open.spotify.com/artist/10feVbXaLX6SFyu8sCMi5S"
-        }
-      ],
-      "duration_ms": 202971,
-      "name": "Here For You",
-      "url": "https://open.spotify.com/track/11OMHCCxjfjbdiP5EXRvsY"
     },
     {
       "added_at": "2026-10-22 23:00:31",
@@ -723,6 +723,26 @@
     {
       "added_at": "2026-10-22 23:00:31",
       "album": {
+        "name": "Lose Your Shit",
+        "url": "https://open.spotify.com/album/5NpLx3dzzvrLblSu2N8ztd"
+      },
+      "artists": [
+        {
+          "name": "A.M.C",
+          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
+        },
+        {
+          "name": "Phantom",
+          "url": "https://open.spotify.com/artist/1LBNgntO0FfoRb4441kK6a"
+        }
+      ],
+      "duration_ms": 190094,
+      "name": "Lose Your Shit",
+      "url": "https://open.spotify.com/track/2EnqAS6Z6fwzbwrJbKp6sm"
+    },
+    {
+      "added_at": "2026-10-22 23:00:31",
+      "album": {
         "name": "Satellite (SOTA Remix)",
         "url": "https://open.spotify.com/album/3PHykqDZ7hobh7byOyh0HZ"
       },
@@ -743,26 +763,6 @@
       "duration_ms": 177931,
       "name": "Satellite - SOTA Remix",
       "url": "https://open.spotify.com/track/1whhLeg6WV3LiQne0adJW4"
-    },
-    {
-      "added_at": "2026-10-22 23:00:31",
-      "album": {
-        "name": "Lose Your Shit",
-        "url": "https://open.spotify.com/album/5NpLx3dzzvrLblSu2N8ztd"
-      },
-      "artists": [
-        {
-          "name": "A.M.C",
-          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
-        },
-        {
-          "name": "Phantom",
-          "url": "https://open.spotify.com/artist/1LBNgntO0FfoRb4441kK6a"
-        }
-      ],
-      "duration_ms": 190094,
-      "name": "Lose Your Shit",
-      "url": "https://open.spotify.com/track/2EnqAS6Z6fwzbwrJbKp6sm"
     },
     {
       "added_at": "2026-10-22 23:00:31",

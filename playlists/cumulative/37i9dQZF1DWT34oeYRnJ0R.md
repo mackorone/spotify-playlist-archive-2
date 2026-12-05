@@ -4,7 +4,7 @@
 
 > Just vibes\. Cover: Feid & Snoop Dogg
 
-826 songs - 1 day 18 hr 36 min
+827 songs - 1 day 18 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -187,6 +187,7 @@
 | [DAYDRMN](https://open.spotify.com/track/28RmOkcdFjj96dUKy5U9aP) | [day2k](https://open.spotify.com/artist/6pthLI3SnpAzmSsdky1iy3), [luvKMI](https://open.spotify.com/artist/0sGcc9qLxvEQtkw0BO4PNO) | [DAYDRMN / MOTION](https://open.spotify.com/album/7oFZh6cjdHo33sIXaIUjz9) | 2:19 | 2024-11-29 | 2025-01-06 |
 | [De 100 a 0](https://open.spotify.com/track/2WbC6wQYIAOVpnB8Xai63a) | [Manuel Turizo](https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B) | [De 100 a 0](https://open.spotify.com/album/11QTKoa3O2tD7Vz1AmSgSc) | 3:04 | 2022-03-21 | 2022-06-01 |
 | [DE CERO](https://open.spotify.com/track/48DBhH08j2vBXM5YHL9s2S) | [Yarge](https://open.spotify.com/artist/1K2Ti5gTHnn2w1MFUWAKK4) | [DE CERO](https://open.spotify.com/album/5XUSieNZT04zhhRktFqCvk) | 3:08 | 2025-01-31 | 2025-08-02 |
+| [De Donde Soy \- Regreso a Casa Original Soundtrack](https://open.spotify.com/track/107P8IzypsPalYGx7Mq1xF) | [Mau y Ricky](https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU) | [De Donde Soy \- Regreso a Casa Original Soundtrack](https://open.spotify.com/album/4aMJZ0FhJBpr9Kb9OxvduV) | 3:40 | 2026-12-04 |  |
 | [DE MARAVISHA](https://open.spotify.com/track/20Its0iJ6nvKoKw3cY4ydD) | [Tokischa](https://open.spotify.com/artist/2p4aN0Uxkk3iT3HK0cJ2cJ), [NATHY PELUSO](https://open.spotify.com/artist/3VHAySZQPlfGlNLslzXYpN) | [DE MARAVISHA](https://open.spotify.com/album/54ZdnLGAx6ifXg4xI3qvwI) | 3:23 | 2025-01-09 | 2025-03-22 |
 | [De Mi & De Ti](https://open.spotify.com/track/56ocJEytMVUTmX7asOQeuW) | [Yari M](https://open.spotify.com/artist/05NI8pRITNyOdNYQAG0Ogf) | [De Mi & De Ti](https://open.spotify.com/album/6Vd3Dpz5CguHUEpc28Z7vj) | 2:48 | 2024-11-29 | 2025-01-06 |
 | [De Na'](https://open.spotify.com/track/4BRHC01xlK80uTBdz0NGhD) | [María Isabel](https://open.spotify.com/artist/318bGJ7GOvMhYhkNOe5kZ5) | [i hope you're very unhappy without me](https://open.spotify.com/album/579UaafRX8pIuyEaFsupQN) | 2:05 | 2022-09-06 | 2023-05-13 |

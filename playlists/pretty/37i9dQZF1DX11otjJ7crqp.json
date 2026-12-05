@@ -1,12 +1,12 @@
 {
   "description": "All this week's best new pop releases. Cover: SIENNA SPIRO",
-  "num_followers": 360629,
+  "num_followers": 360794,
   "original_name": "All New Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAb2MgxLy0hAS6FTrJZqf+3WFfgg",
+  "snapshot_id": "AAAAAIBnFLF1oZxVo+hW4tJOAnU6tYIE",
   "tracks": [
     {
       "added_at": "2026-12-04 05:02:19",
@@ -130,10 +130,18 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
         }
       ],
       "duration_ms": 187906,
-      "name": "VOGUE",
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
       "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
     },
     {
@@ -231,6 +239,38 @@
       "duration_ms": 332185,
       "name": "Sea salt",
       "url": "https://open.spotify.com/track/5y9XZg2stiFDc3RhnESDU4"
+    },
+    {
+      "added_at": "2026-12-04 16:11:26",
+      "album": {
+        "name": "Like We Used To Dream",
+        "url": "https://open.spotify.com/album/7n3HT9d14OBPxMNntRsDWe"
+      },
+      "artists": [
+        {
+          "name": "PASH",
+          "url": "https://open.spotify.com/artist/3jEgbW70PXxv993symSK35"
+        }
+      ],
+      "duration_ms": 189886,
+      "name": "Like We Used To Dream",
+      "url": "https://open.spotify.com/track/0N0a6YcCtlRIwPkhbR7tzW"
+    },
+    {
+      "added_at": "2026-12-04 16:11:26",
+      "album": {
+        "name": "The Good in People",
+        "url": "https://open.spotify.com/album/1gUFL1QEDNCy7FvR8x3qk8"
+      },
+      "artists": [
+        {
+          "name": "Beth McKenzie",
+          "url": "https://open.spotify.com/artist/669WbGtA15Wjht27aBOQeq"
+        }
+      ],
+      "duration_ms": 177423,
+      "name": "They Killed Themselves on the Internet",
+      "url": "https://open.spotify.com/track/2DXVwoFs5KxLbZMafvzOBW"
     },
     {
       "added_at": "2026-12-04 05:44:59",
@@ -333,6 +373,22 @@
       "url": "https://open.spotify.com/track/3Ti6jMv7fOX8eW3F97tn8o"
     },
     {
+      "added_at": "2026-12-04 16:11:26",
+      "album": {
+        "name": "Echoes",
+        "url": "https://open.spotify.com/album/5hCk7mV2b69885zsa3emGz"
+      },
+      "artists": [
+        {
+          "name": "Lenii",
+          "url": "https://open.spotify.com/artist/63X5yxHWDkAl13ZIOWHV94"
+        }
+      ],
+      "duration_ms": 219555,
+      "name": "Changing Times",
+      "url": "https://open.spotify.com/track/1t6HA8OJwXQ4sKNflt6d0Z"
+    },
+    {
       "added_at": "2026-12-04 05:02:19",
       "album": {
         "name": "MEANT TO BE",
@@ -365,6 +421,22 @@
       "url": "https://open.spotify.com/track/3GbO5UACDdoFtIxFv2g970"
     },
     {
+      "added_at": "2026-12-04 16:11:26",
+      "album": {
+        "name": "Eurostar",
+        "url": "https://open.spotify.com/album/1XlzVJYdIl66wj2AKs8bus"
+      },
+      "artists": [
+        {
+          "name": "Winifred",
+          "url": "https://open.spotify.com/artist/0nrIAg6pctHbjP3FyKOvgM"
+        }
+      ],
+      "duration_ms": 169013,
+      "name": "Eurostar",
+      "url": "https://open.spotify.com/track/0g0rBGeuYQt3UiYRM6VA0N"
+    },
+    {
       "added_at": "2026-12-04 05:02:19",
       "album": {
         "name": "All the Reasons Why",
@@ -381,20 +453,20 @@
       "url": "https://open.spotify.com/track/3o7rBfNvvehnMXo9cZFCwD"
     },
     {
-      "added_at": "2026-12-04 05:02:19",
+      "added_at": "2026-12-04 16:11:26",
       "album": {
-        "name": "Repeat",
-        "url": "https://open.spotify.com/album/1O0ZZD6GYCzm6EVDtCW7J7"
+        "name": "Lovesick Lounge",
+        "url": "https://open.spotify.com/album/0OqBFqUW3RgEcjyZTSmhyJ"
       },
       "artists": [
         {
-          "name": "Soulidified",
-          "url": "https://open.spotify.com/artist/3nE9FhhwfDdyuObjky2v55"
+          "name": "Spencer Sutherland",
+          "url": "https://open.spotify.com/artist/6mjz3NMhNE5SK7GsbJIg6C"
         }
       ],
-      "duration_ms": 169343,
-      "name": "Repeat",
-      "url": "https://open.spotify.com/track/1C6QAbsL1cwwxqV20oD4w9"
+      "duration_ms": 192421,
+      "name": "Lovesick Lounge",
+      "url": "https://open.spotify.com/track/64sKMwZEfHSx79NeOSx5ES"
     },
     {
       "added_at": "2026-12-04 05:02:19",
@@ -411,6 +483,22 @@
       "duration_ms": 173714,
       "name": "tell me what u came here for",
       "url": "https://open.spotify.com/track/7HUTlR9mMvMzsUaC6DGpSH"
+    },
+    {
+      "added_at": "2026-12-04 16:47:16",
+      "album": {
+        "name": "Who's Been Loving You",
+        "url": "https://open.spotify.com/album/4LNoVtvDvjmj2zhSCyH7OL"
+      },
+      "artists": [
+        {
+          "name": "Celine Wanyi",
+          "url": "https://open.spotify.com/artist/6TDH7ncjLQmNKM1SdbggnZ"
+        }
+      ],
+      "duration_ms": 179718,
+      "name": "Who's Been Loving You",
+      "url": "https://open.spotify.com/track/0CSGGNzJMPJe8IgpcAvmqo"
     },
     {
       "added_at": "2026-12-04 05:02:19",
@@ -443,6 +531,38 @@
       "duration_ms": 185289,
       "name": "Deceptacon",
       "url": "https://open.spotify.com/track/6xB8EagkK3LUFe9w18xb80"
+    },
+    {
+      "added_at": "2026-12-04 16:11:26",
+      "album": {
+        "name": "Hello",
+        "url": "https://open.spotify.com/album/0NREbFYv17xHrGxXJK9LVU"
+      },
+      "artists": [
+        {
+          "name": "Brooke Candy",
+          "url": "https://open.spotify.com/artist/3amwMyDd1uxTBoUZlazZ9m"
+        }
+      ],
+      "duration_ms": 180869,
+      "name": "Hello",
+      "url": "https://open.spotify.com/track/04DyFN2gbrvZv9LY78X9sN"
+    },
+    {
+      "added_at": "2026-12-04 15:26:39",
+      "album": {
+        "name": "Hurt Me One Time",
+        "url": "https://open.spotify.com/album/4YXfkqwaKcfXNzHU0nZw53"
+      },
+      "artists": [
+        {
+          "name": "Love Harder",
+          "url": "https://open.spotify.com/artist/09JJrjk6Mr5ZYwk1mk7aEb"
+        }
+      ],
+      "duration_ms": 101015,
+      "name": "Hurt Me One Time",
+      "url": "https://open.spotify.com/track/5Gd1OmXz4ec2VbtfydluvG"
     },
     {
       "added_at": "2026-12-04 05:02:19",
@@ -487,6 +607,22 @@
     {
       "added_at": "2026-12-04 05:02:19",
       "album": {
+        "name": "Repeat",
+        "url": "https://open.spotify.com/album/1O0ZZD6GYCzm6EVDtCW7J7"
+      },
+      "artists": [
+        {
+          "name": "Soulidified",
+          "url": "https://open.spotify.com/artist/3nE9FhhwfDdyuObjky2v55"
+        }
+      ],
+      "duration_ms": 169343,
+      "name": "Repeat",
+      "url": "https://open.spotify.com/track/1C6QAbsL1cwwxqV20oD4w9"
+    },
+    {
+      "added_at": "2026-12-04 05:02:19",
+      "album": {
         "name": "Escape",
         "url": "https://open.spotify.com/album/5q9YXahnDTibgOr4dAIqd7"
       },
@@ -499,6 +635,22 @@
       "duration_ms": 163428,
       "name": "Escape",
       "url": "https://open.spotify.com/track/0OjpKgvK8Z6ChtoyTs6cP0"
+    },
+    {
+      "added_at": "2026-12-04 16:47:16",
+      "album": {
+        "name": "Body",
+        "url": "https://open.spotify.com/album/1PGtfKthPmhtCwyIO2QcLS"
+      },
+      "artists": [
+        {
+          "name": "Syamali",
+          "url": "https://open.spotify.com/artist/17kHwTPo7kOMb7DTEyySs4"
+        }
+      ],
+      "duration_ms": 169315,
+      "name": "Body",
+      "url": "https://open.spotify.com/track/0hsiTOLXZfdvZ4tha63yZ4"
     },
     {
       "added_at": "2026-12-04 05:02:19",
@@ -2307,150 +2459,6 @@
       "duration_ms": 225550,
       "name": "My Body Isn't Ready - Orchestral Version from Sound City",
       "url": "https://open.spotify.com/track/5wA2qmCu9hcu6KAqNE4FOC"
-    },
-    {
-      "added_at": "2026-11-06 05:01:55",
-      "album": {
-        "name": "take me home (4 christmas)",
-        "url": "https://open.spotify.com/album/50o3Wm98DQENFLiiX3zd5B"
-      },
-      "artists": [
-        {
-          "name": "Olivia Rodrigo",
-          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-        }
-      ],
-      "duration_ms": 177685,
-      "name": "take me home (4 christmas)",
-      "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu"
-    },
-    {
-      "added_at": "2026-11-06 05:01:55",
-      "album": {
-        "name": "FINAL GIRL",
-        "url": "https://open.spotify.com/album/4E6SlpgWPyvKmwYF9sM6x6"
-      },
-      "artists": [
-        {
-          "name": "Dove Cameron",
-          "url": "https://open.spotify.com/artist/2W8yFh0Ga6Yf3jiayVxwkE"
-        }
-      ],
-      "duration_ms": 225928,
-      "name": "breaks open",
-      "url": "https://open.spotify.com/track/4W71gGoFVlggStxF27m3nU"
-    },
-    {
-      "added_at": "2026-11-06 05:01:55",
-      "album": {
-        "name": "PROFUNDA",
-        "url": "https://open.spotify.com/album/1Qv9lTTgkmIsULoYmjkAyJ"
-      },
-      "artists": [
-        {
-          "name": "judith",
-          "url": "https://open.spotify.com/artist/6ea8jIWef4eoHXp34vCBkz"
-        }
-      ],
-      "duration_ms": 154449,
-      "name": "PROFUNDA",
-      "url": "https://open.spotify.com/track/3UKgWOKAZYro19H670Yt7T"
-    },
-    {
-      "added_at": "2026-11-06 05:01:55",
-      "album": {
-        "name": "Curse",
-        "url": "https://open.spotify.com/album/5zjmQnfdkjBMU0VIZCFisr"
-      },
-      "artists": [
-        {
-          "name": "Hannah Jadagu",
-          "url": "https://open.spotify.com/artist/523ty8zP7K5cPIdenUm4bj"
-        }
-      ],
-      "duration_ms": 203946,
-      "name": "Curse",
-      "url": "https://open.spotify.com/track/7pQId23MVVM18bOPZ7v9qH"
-    },
-    {
-      "added_at": "2026-11-06 05:01:55",
-      "album": {
-        "name": "Someone to Hold (from the Netflix Film \"Steps\")",
-        "url": "https://open.spotify.com/album/6vPqty50dtT0gZeB1oEUfX"
-      },
-      "artists": [
-        {
-          "name": "JENNIE",
-          "url": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
-        }
-      ],
-      "duration_ms": 212633,
-      "name": "Someone to Hold (from the Netflix Film \"Steps\")",
-      "url": "https://open.spotify.com/track/41GdHxKlxBzXZde4io6tbz"
-    },
-    {
-      "added_at": "2026-11-06 05:01:55",
-      "album": {
-        "name": "Britney (25th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/5OO1ICgEF6ZaVjLwXgtpIx"
-      },
-      "artists": [
-        {
-          "name": "Britney Spears",
-          "url": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
-        }
-      ],
-      "duration_ms": 271253,
-      "name": "My Big Secret",
-      "url": "https://open.spotify.com/track/4XOiu5FCyjz7TIjeJ9qKle"
-    },
-    {
-      "added_at": "2026-11-06 19:16:12",
-      "album": {
-        "name": "American Heroine",
-        "url": "https://open.spotify.com/album/4x9bMp8KgfQURQ7eG5hnzr"
-      },
-      "artists": [
-        {
-          "name": "Magdalene",
-          "url": "https://open.spotify.com/artist/3UYOQKTtbI8icWKAH8My1c"
-        }
-      ],
-      "duration_ms": 134430,
-      "name": "MAGDALENE",
-      "url": "https://open.spotify.com/track/6a15Ks2J4xCqtyhSJ2gIxK"
-    },
-    {
-      "added_at": "2026-11-06 05:01:55",
-      "album": {
-        "name": "I thought this story wasn't about me",
-        "url": "https://open.spotify.com/album/2vrhyLpkOHQXewh8NMbmL2"
-      },
-      "artists": [
-        {
-          "name": "Tove Styrke",
-          "url": "https://open.spotify.com/artist/2QSPrJfYeRXaltEEiriXN9"
-        }
-      ],
-      "duration_ms": 232625,
-      "name": "Look at me",
-      "url": "https://open.spotify.com/track/7K04ooT8CNK1ZPwiKa9XPo"
-    },
-    {
-      "added_at": "2026-11-06 05:01:55",
-      "album": {
-        "name": "Horny, Grieving",
-        "url": "https://open.spotify.com/album/5gTCLMGljymV7c9RXX4Jwn"
-      },
-      "artists": [
-        {
-          "name": "IDER",
-          "url": "https://open.spotify.com/artist/2LOwKJMjuv7VsprtYaFzl0"
-        }
-      ],
-      "duration_ms": 200714,
-      "name": "Horny, Grieving",
-      "url": "https://open.spotify.com/track/2uvTP27swxyANQSOp2L0DH"
     }
   ],
   "unique_name": "All New Pop",

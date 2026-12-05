@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2RxBh64BHjQ.md) - [plain]
 
 > The official voice of the next generation\. Cover: <a href="spotify:artist:1zEHBw7xQf0drXZagRkciU">Molly Santana</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,686,662 likes - 101 songs - 4 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,686,285 likes - 101 songs - 4 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2RxBh64BHjQ.md) - [plain]
 | 16 | [SUNSHINE](https://open.spotify.com/track/2AqCR6YDU2IDQfYkBm51EJ) | [Surf7](https://open.spotify.com/artist/1GqOAHeo3iMrmaisKTANNj) | [WHOVILLE: THE OTHER SIDE](https://open.spotify.com/album/2FZ3s9UZUNzkIHFWCcfMed) | 1:51 |
 | 17 | [Gangster Bxtch](https://open.spotify.com/track/5kiqLhPThot4gbNHq3dXUB) | [Additup](https://open.spotify.com/artist/5BDu190EjVP5kdjDQ34VMH) | [Gangster Bxtch](https://open.spotify.com/album/02qqX60FhAzmTrnZPkPoZt) | 1:38 |
 | 18 | [Bounce it](https://open.spotify.com/track/67equBMZP0lKaPAY0HivB4) | [Biggs money](https://open.spotify.com/artist/6iAx3tO9YgsPINp6rzPiTE) | [Bounce it](https://open.spotify.com/album/5qqgTOWxCeNMANibld7GJ0) | 3:07 |
-| 19 | [Dollas](https://open.spotify.com/track/08f4HX6GMyaHmwojGRZh8L) | [Belly Gang Kushington](https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI), [YKNIECE](https://open.spotify.com/artist/0W1zQBUWnDofTkc0APdaog) | [Collect & Praise \(Original Series Soundtrack\)](https://open.spotify.com/album/7Ky7v5YYRs5cpmbWV90XvD) | 2:25 |
+| 19 | [Dollas](https://open.spotify.com/track/08f4HX6GMyaHmwojGRZh8L) | [Druski](https://open.spotify.com/artist/4QXUDhKn7oIyfnaNEBkrkY), [Belly Gang Kushington](https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI), [YKNIECE](https://open.spotify.com/artist/0W1zQBUWnDofTkc0APdaog) | [Collect & Praise \(Original Series Soundtrack\)](https://open.spotify.com/album/7Ky7v5YYRs5cpmbWV90XvD) | 2:25 |
 | 20 | [LOCKED IN \(feat\. Nono La Grinta\)](https://open.spotify.com/track/2zEijNLi5hVvLXiHCgbsqu) | [Nemzzz](https://open.spotify.com/artist/3DHtfeD4PsmR9YGhCP4VF7), [Nono La Grinta](https://open.spotify.com/artist/4P2HohWBtvSxxwabNDdYXN) | [LOCKED IN \(EUROLUXE\)](https://open.spotify.com/album/2AaIiX1EeyiFR8ayOtVOfZ) | 2:19 |
 | 21 | [Go](https://open.spotify.com/track/2sejMb76SzSy4VVEbf63wZ) | [Merck](https://open.spotify.com/artist/3Cons1O5zLCcnXuq7SJdY7) | [Go](https://open.spotify.com/album/2c80ARFEDHVJn03MtEm7ML) | 2:41 |
 | 22 | [Vibin](https://open.spotify.com/track/6Rp80YI2AuBZUsQDk2Auti) | [Wxoda](https://open.spotify.com/artist/1GVJUl0F3rPxmQ4hi7MkwG) | [Vibin](https://open.spotify.com/album/08oXpJxPcYhgtDUk4i44CX) | 1:33 |

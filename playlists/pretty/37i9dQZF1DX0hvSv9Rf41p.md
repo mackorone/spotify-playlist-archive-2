@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0hvSv9Rf41p.md) - [plain]
 
 > All things <a href="spotify:genre:0JQ5DAqbMKFCuT8GwyTHgN">bass</a> 🚀🚀 featuring NGHTMRE + Arcando
 
-[Spotify](https://open.spotify.com/user/spotify) - 995,989 likes - 100 songs - 5 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 995,980 likes - 100 songs - 5 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0hvSv9Rf41p.md) - [plain]
 | 12 | [RITUAL](https://open.spotify.com/track/6YWDDf2iAmrQzzw9sNdfeA) | [LEVEL UP](https://open.spotify.com/artist/1ZpDxqXS6HAvoZyCzQfKRb) | [Ritual](https://open.spotify.com/album/6hJ3vkwUvZXODBzDSsT3XZ) | 2:48 |
 | 13 | [Overdose](https://open.spotify.com/track/5HMeIf8vdAJrEu8DHTZzlI) | [Cyclops](https://open.spotify.com/artist/1vOTVnnyLvVTeuwrZLghCN), [Gabriel Eli](https://open.spotify.com/artist/6Ro6AlBLndB1ttsLAOZP6h) | [Overdose](https://open.spotify.com/album/3dIvFyGyMUSfbshxBLDZpL) | 3:19 |
 | 14 | [Galactic Gas](https://open.spotify.com/track/4gR5Cn1UOr9wYX2VaRMy4z) | [AHEE](https://open.spotify.com/artist/1gbDc1TANALgP8lLvO5UEf) | [BassQuest Vol\. 3](https://open.spotify.com/album/6WJQhHQmGnpKOHsR5mothS) | 1:48 |
-| 15 | [MIDDLE OF THE NIGHT](https://open.spotify.com/track/6bJ4UI9N9An4XJgPw8TRw3) | [Z3LLA](https://open.spotify.com/artist/5GsXRkwr74MAPYBjrgUT02) | [Middle Of The Night](https://open.spotify.com/album/30FOh1SlIKeVwPspYxDATm) | 2:41 |
+| 15 | [Middle Of The Night](https://open.spotify.com/track/6bJ4UI9N9An4XJgPw8TRw3) | [Z3LLA](https://open.spotify.com/artist/5GsXRkwr74MAPYBjrgUT02) | [Middle Of The Night](https://open.spotify.com/album/30FOh1SlIKeVwPspYxDATm) | 2:41 |
 | 16 | [NOT ANOTHER LOVE SONG](https://open.spotify.com/track/2iuyhZ4LYo82yYHBE0fthZ) | [AVELLO](https://open.spotify.com/artist/1ZR5GnPw0Jkb5M4hnBwzuZ), [Darla Jade](https://open.spotify.com/artist/615ZycClQL8KQ8qzZiuP8T) | [NOT ANOTHER LOVE SONG](https://open.spotify.com/album/2ROgoSKr1XZzCzfsD2KCnw) | 3:06 |
 | 17 | [Euphoria](https://open.spotify.com/track/4KZaLTZmcJYeqIrRRuyuVn) | [Quackson](https://open.spotify.com/artist/1srU7GzSGHwG1ewjSv6ztq), [STAR SEED](https://open.spotify.com/artist/5xR2U3IJuuJP89isSMnxtd), [AKASHAH](https://open.spotify.com/artist/5DH0hUzAt90kqTvynnN1Sw) | [A Certain Ambiguity](https://open.spotify.com/album/41NfEYKtPZOXraAnYDaEhL) | 3:03 |
 | 18 | [Slip Away](https://open.spotify.com/track/7wvsuB9yY41K2ntgkgC6KT) | [Shades](https://open.spotify.com/artist/3hZYcnuncZYCJzqO9pwpAK), [G Jones](https://open.spotify.com/artist/0gXx2aQ2mfovDfqCw10MQC), [Eprom](https://open.spotify.com/artist/2c2X6dr1PHctH24BxNOjHi), [Alix Perez](https://open.spotify.com/artist/4e6pQ61gYReORJoXcrQH1Z) | [Slip Away](https://open.spotify.com/album/2XW4C0ZrK8fwPjcK0TYqvo) | 4:40 |

@@ -4,7 +4,7 @@
 
 > R&B of the moment by the artists of the future\. Cover: Amaria
 
-2,060 songs - 4 day 8 hr 17 min
+2,062 songs - 4 day 8 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1041,6 +1041,7 @@
 | [Left, Right, GO!](https://open.spotify.com/track/2GyoSq117wSGCeBcrGRlo4) | [LAYA](https://open.spotify.com/artist/7JNff2HS8nrk3x0VZ5pT2X) | [Bet That](https://open.spotify.com/album/7mmBqDdCZwqn4g30GAuteH) | 3:46 | 2023-09-01 | 2024-01-11 |
 | [LEMON TREES](https://open.spotify.com/track/3P4nm6VN7ZHA8Xbd4KGkIk) | [Dylan Sinclair](https://open.spotify.com/artist/45RZn1pAEvQYqkRnvFaIJx) | [LEMON TREES](https://open.spotify.com/album/5doYyd0IKAUbUtrYL6DGOV) | 2:31 | 2024-06-14 | 2024-08-17 |
 | [LEMONS](https://open.spotify.com/track/5bYHmQRNxLjFE3B735tATi) | [LÉA THE LEOX](https://open.spotify.com/artist/76yn7CZJcpG479LvqWHh8O) | [LEMONS](https://open.spotify.com/album/24md8bqKFzp15rKTafIDWQ) | 2:34 | 2026-07-17 | 2026-10-17 |
+| [Let It Ride](https://open.spotify.com/track/052bzDGW1H88r80w2qwOGo) | [Zacari](https://open.spotify.com/artist/3qBKjEOanahMxlRojwCzhI) | [Let It Ride](https://open.spotify.com/album/4DJma3nKCP3AtHXIj0oAOr) | 3:00 | 2026-12-04 |  |
 | [Let Me Go](https://open.spotify.com/track/5Y6sIdrIrCibU9YPKV86j9) | [Anuka](https://open.spotify.com/artist/4tp1pUIwgLWIIIIOo1yPYp) | [Let Me Go](https://open.spotify.com/album/6vMTCzDBJe8dP2D5rK1UbD) | 2:54 | 2022-05-13 | 2022-07-10 |
 | [Let Me Go](https://open.spotify.com/track/5fbiUB75zbrp6EY44IalDK) | [Ogi](https://open.spotify.com/artist/60nDKjd690Luygtd3Fm0Cu) | [Monologues](https://open.spotify.com/album/6DCJRFuE8JFtrOdSKSweaE) | 3:45 | 2023-01-20 | 2023-03-18 |
 | [LET ME GO](https://open.spotify.com/track/05Ez5xHnDhrvOvZr5BeKkj) | [THEHONESTGUY](https://open.spotify.com/artist/5Pqfj0BtkBBdvxrAhfOdIt) | [DON'T DISTURB THE GROOVE: AFROSOUL](https://open.spotify.com/album/4xyKhGraLeaPcYX9cQFAO5) | 3:21 | 2026-07-24 | 2026-09-26 |
@@ -1434,6 +1435,7 @@
 | [Pretty Girls Like R&B](https://open.spotify.com/track/4rYAFaC42GZuSM5PTv2ili) | [Aaron Page](https://open.spotify.com/artist/3VDL2INkcXTUD91WQ5qqEJ) | [Pretty Girls Like R&B](https://open.spotify.com/album/0Tij4YB5O8MByK4Ze0SnqF) | 2:24 | 2025-03-07 | 2025-06-21 |
 | [PRICE OF FAME](https://open.spotify.com/track/1RR29QADKP8ygptqTDdHSH) | [Brent Faiyaz](https://open.spotify.com/artist/3tlXnStJ1fFhdScmQeLpuG) | [PRICE OF FAME](https://open.spotify.com/album/0ZPaMBoUZhJhJnJQgShm8X) | 6:19 | 2022-06-24 | 2022-07-16 |
 | [Pride](https://open.spotify.com/track/3HiVqLksar2QNbgXOjDRYm) | [Nippa](https://open.spotify.com/artist/4EnRRIOfqBmNcsTj4tReXq) | [Pride](https://open.spotify.com/album/7trfAzxwXmdxFnZZT3TQ5y) | 2:23 | 2024-11-01 | 2024-12-14 |
+| [prison](https://open.spotify.com/track/30VjnwEG3h8e503PULifeq) | [yuni](https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql) | [cityofthedamned](https://open.spotify.com/album/1SkajINFw2bSUwMbL6uEnn) | 3:08 | 2026-12-04 |  |
 | [PROMISE](https://open.spotify.com/track/7Fs6E2JVl6LthzLgFcrx4r) | [DAMEDAME\*](https://open.spotify.com/artist/3X6c2uu6yXYP4XnprvDg11) | [PROMISE](https://open.spotify.com/album/7oWYUxwVjjoegzzbFGbLQV) | 3:43 | 2025-05-16 | 2026-04-11 |
 | [Promises](https://open.spotify.com/track/6aQ7nlAEOhhRnsHi6eY0zT) | [Cleo Sol](https://open.spotify.com/artist/3ETLPQkcEd7z4k3IbZmXMq) | [Mother](https://open.spotify.com/album/3cDl7l5FGQi93NgtqFR1gR) | 4:24 | 2023-01-20 | 2023-07-01 |
 | [Proof](https://open.spotify.com/track/7eT7KkcYXFwELw4nzAzUdJ) | [Choker](https://open.spotify.com/artist/5XQRfs0gXs30aWUn1Umves) | [Proof](https://open.spotify.com/album/5xLNXjrIKQsSl07l6WrWW1) | 2:43 | 2026-01-09 | 2026-02-21 |

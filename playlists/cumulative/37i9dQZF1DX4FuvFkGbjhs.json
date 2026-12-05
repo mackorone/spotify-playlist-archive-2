@@ -4191,6 +4191,28 @@
     },
     {
       "album": {
+        "name": "denim & leather",
+        "url": "https://open.spotify.com/album/4gtz1MHaqF3SZgOZzHnt0N"
+      },
+      "artists": [
+        {
+          "name": "Dean Blunt",
+          "url": "https://open.spotify.com/artist/5CFSYjc0PAiQvndFjafabk"
+        },
+        {
+          "name": "Joanne Robertson",
+          "url": "https://open.spotify.com/artist/4MdQ9btIlh6rzIMA19tu3L"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175545,
+      "name": "denim & leather",
+      "url": "https://open.spotify.com/track/7Hb3f5CxlDSJd6H8ODPS2g"
+    },
+    {
+      "album": {
         "name": "Desert Belly",
         "url": "https://open.spotify.com/album/6cueH6MQc7tnnwdy1d16Ug"
       },

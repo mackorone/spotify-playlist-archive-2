@@ -2597,6 +2597,28 @@
     },
     {
       "album": {
+        "name": "When The Lights Go Out (Original Song From The TV Series Yellowjackets)",
+        "url": "https://open.spotify.com/album/0j4D8ag52rWX089qEtCNFE"
+      },
+      "artists": [
+        {
+          "name": "Craig Wedren",
+          "url": "https://open.spotify.com/artist/4GPehFTPUP3j8J8ULlpqWh"
+        },
+        {
+          "name": "Anna Waronker",
+          "url": "https://open.spotify.com/artist/4TAV6oFZ5ARdlybbpFAFri"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238466,
+      "name": "When The Lights Go Out (Original Song From The TV Series Yellowjackets)",
+      "url": "https://open.spotify.com/track/5QaPtC9c5x4G99NLIYkaLE"
+    },
+    {
+      "album": {
         "name": "MTV Unplugged In New York",
         "url": "https://open.spotify.com/album/1To7kv722A8SpZF789MZy7"
       },

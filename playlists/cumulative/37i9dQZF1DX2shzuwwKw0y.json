@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-26",
-  "description": "Del rancho a la ciudad, las historias que pocos se atreven a contar. Cover: Bajo Perfil, Jorsshh",
+  "description": "Del rancho a la ciudad, las historias que pocos se atreven a contar. Cover: Codiciado, Christian Ortega, Clemente y su Elexion Privada",
   "name": "Corridos Perrones",
   "tracks": [
     {
@@ -122,6 +122,24 @@
       "duration_ms": 164403,
       "name": "19 por los Radios",
       "url": "https://open.spotify.com/track/6a8Hh1MmoFmXNKJ01ozxSU"
+    },
+    {
+      "album": {
+        "name": "La Linea Del Tiempo (Capitulo 1)",
+        "url": "https://open.spotify.com/album/21ftqsXTkOiw69cWiDouei"
+      },
+      "artists": [
+        {
+          "name": "Grupo Maximo Grado",
+          "url": "https://open.spotify.com/artist/0ssx5sZQzc1nZZF2Ks8qXZ"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167523,
+      "name": "23 De Diciembre",
+      "url": "https://open.spotify.com/track/4Q6fnjIIluhBsuNidfJt1c"
     },
     {
       "album": {
@@ -2053,6 +2071,32 @@
     },
     {
       "album": {
+        "name": "Cabezon (Remix)",
+        "url": "https://open.spotify.com/album/1FrfRdX79NDWNKChCgmMhH"
+      },
+      "artists": [
+        {
+          "name": "Christian Ortega",
+          "url": "https://open.spotify.com/artist/528MXn4CmZm4mLZ9vutc1b"
+        },
+        {
+          "name": "Clemente y su Elexion Privada",
+          "url": "https://open.spotify.com/artist/0SjOPw3wYrdgkBYivPTdV7"
+        },
+        {
+          "name": "Codiciado",
+          "url": "https://open.spotify.com/artist/0IoWUuXfqpkfpxBRzthHU4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166069,
+      "name": "Cabezon - Remix",
+      "url": "https://open.spotify.com/track/6RC6gCxYz2XL07b73vWjB3"
+    },
+    {
+      "album": {
         "name": "Cabez\u00f3n",
         "url": "https://open.spotify.com/album/0Nyco4fXjYeSGecS7eC4QB"
       },
@@ -2116,6 +2160,28 @@
       "duration_ms": 197781,
       "name": "Cada Quien",
       "url": "https://open.spotify.com/track/5BE9B2FiFWBbBdoIQ1m1UP"
+    },
+    {
+      "album": {
+        "name": "Desde La Oficina Vol.2 (Con Banda)",
+        "url": "https://open.spotify.com/album/2IFzo2BG7F3WKkyt32tgLu"
+      },
+      "artists": [
+        {
+          "name": "El Rabbanito",
+          "url": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
+        },
+        {
+          "name": "El Fantasma",
+          "url": "https://open.spotify.com/artist/0my6Pg4I28dVcZLSpAkqhv"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154186,
+      "name": "Camaron con Pulpo",
+      "url": "https://open.spotify.com/track/3a2P62PfCsYqxzkBizCHu1"
     },
     {
       "album": {
@@ -7661,6 +7727,24 @@
     },
     {
       "album": {
+        "name": "333",
+        "url": "https://open.spotify.com/album/4zO49p8mVxsEMfcgsG5Y4F"
+      },
+      "artists": [
+        {
+          "name": "Tombochio",
+          "url": "https://open.spotify.com/artist/76yamFWr2gZGn03EaAbX2r"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141388,
+      "name": "FINO",
+      "url": "https://open.spotify.com/track/3PDVzZPWNkBa0G7xwY0yHJ"
+    },
+    {
+      "album": {
         "name": "Flore$",
         "url": "https://open.spotify.com/album/1BjftBli83SYZBcvDEuSQH"
       },
@@ -9797,6 +9881,32 @@
     },
     {
       "album": {
+        "name": "La Pechera",
+        "url": "https://open.spotify.com/album/4zr7qtiW6iQp9NRm6g5a0s"
+      },
+      "artists": [
+        {
+          "name": "Victor Valverde",
+          "url": "https://open.spotify.com/artist/20nJFshDG1OYH7Qp9K0TXf"
+        },
+        {
+          "name": "Los Comandos",
+          "url": "https://open.spotify.com/artist/3RAAVsS7QjNsiLkRe083Ay"
+        },
+        {
+          "name": "Alejandrosoy",
+          "url": "https://open.spotify.com/artist/4ZTVKldtGZcSr3pz1sw5ja"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142081,
+      "name": "La Pechera",
+      "url": "https://open.spotify.com/track/6AcG8YOyh2lmAEuyUG9725"
+    },
+    {
+      "album": {
         "name": "La Pelinegra",
         "url": "https://open.spotify.com/album/2YwIrnPUIEDYtFgp99HNNO"
       },
@@ -11754,7 +11864,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-05",
       "duration_ms": 200096,
       "name": "Merino",
       "url": "https://open.spotify.com/track/3Vc3AYEnEtFFIq4V9hJ6sS"
@@ -16818,6 +16928,28 @@
       "duration_ms": 181611,
       "name": "Yo Ya Sabia Pa Donde Iba",
       "url": "https://open.spotify.com/track/68tFrY3RLTslRY3l5wFfKd"
+    },
+    {
+      "album": {
+        "name": "YTLS",
+        "url": "https://open.spotify.com/album/5f3kKubjMnGZpKeauRY05r"
+      },
+      "artists": [
+        {
+          "name": "Luis R Conriquez",
+          "url": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8"
+        },
+        {
+          "name": "Oswaldo_NR",
+          "url": "https://open.spotify.com/artist/1n3pTG4kkZiuepmOINVStx"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170702,
+      "name": "YTLS",
+      "url": "https://open.spotify.com/track/2OWgX4eVU974q9v27OyLko"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "description": "The very best in Scandifolk - from Icelandic blues rock to Norwegicana.",
-  "num_followers": 226321,
+  "num_followers": 226327,
   "original_name": "Nordic Folk",
   "owner": {
     "name": "Spotify",
@@ -339,22 +339,6 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
-        "name": "Helvegen II",
-        "url": "https://open.spotify.com/album/1O9IxsI7ucXMPkqSyLEMXu"
-      },
-      "artists": [
-        {
-          "name": "Wardruna",
-          "url": "https://open.spotify.com/artist/0NJ6wlOAsAJ1PN4VRdTPKA"
-        }
-      ],
-      "duration_ms": 403650,
-      "name": "Helvegen II",
-      "url": "https://open.spotify.com/track/77CxkNmZPE71BPeNtnhGhC"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
         "name": "H\u00e5nd i h\u00e5nd",
         "url": "https://open.spotify.com/album/6ecIxoN986DqqDyGR7TxjY"
       },
@@ -367,6 +351,22 @@
       "duration_ms": 258270,
       "name": "H\u00e5nd i h\u00e5nd",
       "url": "https://open.spotify.com/track/66AfUjHnIjqXqyeI9IRjtZ"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
+        "name": "Helvegen II",
+        "url": "https://open.spotify.com/album/1O9IxsI7ucXMPkqSyLEMXu"
+      },
+      "artists": [
+        {
+          "name": "Wardruna",
+          "url": "https://open.spotify.com/artist/0NJ6wlOAsAJ1PN4VRdTPKA"
+        }
+      ],
+      "duration_ms": 403650,
+      "name": "Helvegen II",
+      "url": "https://open.spotify.com/track/77CxkNmZPE71BPeNtnhGhC"
     },
     {
       "added_at": "2026-12-03 23:00:53",
@@ -723,22 +723,6 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
-        "name": "Evergreen In Your Mind",
-        "url": "https://open.spotify.com/album/2bwZckPIXlpLmPCrs83RK2"
-      },
-      "artists": [
-        {
-          "name": "Juni Habel",
-          "url": "https://open.spotify.com/artist/2Kn9TqqVY8YLi0ijUAAQqZ"
-        }
-      ],
-      "duration_ms": 258783,
-      "name": "I'd Like To See It",
-      "url": "https://open.spotify.com/track/6oiT5eBtHPQc3FeCMTJMzU"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
         "name": "UFO",
         "url": "https://open.spotify.com/album/21f17oQynU60lyfT0wjj8U"
       },
@@ -751,6 +735,22 @@
       "duration_ms": 180364,
       "name": "UFO",
       "url": "https://open.spotify.com/track/32scuBdePLY3o4ZwJDWLRR"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
+        "name": "Evergreen In Your Mind",
+        "url": "https://open.spotify.com/album/2bwZckPIXlpLmPCrs83RK2"
+      },
+      "artists": [
+        {
+          "name": "Juni Habel",
+          "url": "https://open.spotify.com/artist/2Kn9TqqVY8YLi0ijUAAQqZ"
+        }
+      ],
+      "duration_ms": 258783,
+      "name": "I'd Like To See It",
+      "url": "https://open.spotify.com/track/6oiT5eBtHPQc3FeCMTJMzU"
     },
     {
       "added_at": "2026-12-03 23:00:53",
@@ -803,6 +803,22 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
+        "name": "GUTWORK",
+        "url": "https://open.spotify.com/album/19jfPmJsR2KHzZF9Wq9k9F"
+      },
+      "artists": [
+        {
+          "name": "Winnie Raeder",
+          "url": "https://open.spotify.com/artist/1QnifH4HAt0yWP9A9IcoMK"
+        }
+      ],
+      "duration_ms": 203373,
+      "name": "Nights Like These",
+      "url": "https://open.spotify.com/track/1QCEVDKBXdnMniG3Aw1M98"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
         "name": "A Dangerous Thing",
         "url": "https://open.spotify.com/album/0JyKCwmc6Ye0J88dwkm8uj"
       },
@@ -831,22 +847,6 @@
       "duration_ms": 263880,
       "name": "fare thee well",
       "url": "https://open.spotify.com/track/5HOtLyqKZJElSpZQ9WsXax"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
-        "name": "GUTWORK",
-        "url": "https://open.spotify.com/album/19jfPmJsR2KHzZF9Wq9k9F"
-      },
-      "artists": [
-        {
-          "name": "Winnie Raeder",
-          "url": "https://open.spotify.com/artist/1QnifH4HAt0yWP9A9IcoMK"
-        }
-      ],
-      "duration_ms": 203373,
-      "name": "Nights Like These",
-      "url": "https://open.spotify.com/track/1QCEVDKBXdnMniG3Aw1M98"
     },
     {
       "added_at": "2026-12-03 23:00:53",
@@ -919,22 +919,6 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
-        "name": "Flocken",
-        "url": "https://open.spotify.com/album/4MyMfVZHF2k9Uh9UBmNmuK"
-      },
-      "artists": [
-        {
-          "name": "Sofia HK",
-          "url": "https://open.spotify.com/artist/4UH2w0k8p6S7FeWcYApB8Y"
-        }
-      ],
-      "duration_ms": 246573,
-      "name": "F\u00e5glarna",
-      "url": "https://open.spotify.com/track/718tXovEnKbCe9z4KymCMp"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
         "name": "Til hverdagen tar oss igjen",
         "url": "https://open.spotify.com/album/1QfiYSZcs3ezTBfv5KZn5U"
       },
@@ -947,6 +931,22 @@
       "duration_ms": 222053,
       "name": "Til hverdagen tar oss igjen",
       "url": "https://open.spotify.com/track/7sEtrKKZjXd3OgIeMi0e3w"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
+        "name": "Flocken",
+        "url": "https://open.spotify.com/album/4MyMfVZHF2k9Uh9UBmNmuK"
+      },
+      "artists": [
+        {
+          "name": "Sofia HK",
+          "url": "https://open.spotify.com/artist/4UH2w0k8p6S7FeWcYApB8Y"
+        }
+      ],
+      "duration_ms": 246573,
+      "name": "F\u00e5glarna",
+      "url": "https://open.spotify.com/track/718tXovEnKbCe9z4KymCMp"
     },
     {
       "added_at": "2026-12-03 23:00:53",
@@ -987,18 +987,18 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
-        "name": "v\u00e1r",
-        "url": "https://open.spotify.com/album/4Fy4CcZQ4WpfmRjfNmQMZF"
+        "name": "By The Morning",
+        "url": "https://open.spotify.com/album/2m7ZHEwziLuTtC0nBXujYe"
       },
       "artists": [
         {
-          "name": "Fay Wildhagen",
-          "url": "https://open.spotify.com/artist/7lu3ibFfJWrm1X1eLLRz2P"
+          "name": "Hannes Aitman",
+          "url": "https://open.spotify.com/artist/1c4LDWC8eotoBU95E0YJef"
         }
       ],
-      "duration_ms": 231586,
-      "name": "v\u00e1r",
-      "url": "https://open.spotify.com/track/34iSLP2Qs7dH4BZqP0Bj9U"
+      "duration_ms": 285375,
+      "name": "Closer Now With You",
+      "url": "https://open.spotify.com/track/6AYzCA6Amw49cbWOMp09k8"
     }
   ],
   "unique_name": "Nordic Folk",

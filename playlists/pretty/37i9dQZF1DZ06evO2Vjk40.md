@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2Vjk40.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 733,888 likes - 50 songs - 3 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 733,927 likes - 50 songs - 3 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2Vjk40.md) - [plain]
 | 49 | [Small Town Hypocrite](https://open.spotify.com/track/7Bpivl6q9y2FgSp1nr5MZ8) | [Caylee Hammack](https://open.spotify.com/artist/1ok6sI97SuTRNc7Hjj7Uj9), [Chris Stapleton](https://open.spotify.com/artist/4YLtscXsxbVgi031ovDDdh) | [Small Town Hypocrite](https://open.spotify.com/album/19Rq07L8SBNeIWRQqFLkiT) | 4:01 |
 | 50 | [Roll Me Up and Smoke Me When I Die \- Live](https://open.spotify.com/track/0wJN1HSPUpno8MXkVcIHdh) | [Willie Nelson](https://open.spotify.com/artist/5W5bDNCqJ1jbCgTxDD0Cb3), [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX), [The Avett Brothers](https://open.spotify.com/artist/196lKsA13K3keVXMDFK66q), [Bobby Bare](https://open.spotify.com/artist/69wzuykaVXlRS5KVygESvd), [Jack Johnson](https://open.spotify.com/artist/3GBPw9NK25X1Wt2OUvOwY3), [Jamey Johnson](https://open.spotify.com/artist/5yhxqYI0JBwUKfXpSEjiM8), [Lukas Nelson](https://open.spotify.com/artist/1oK57qVDixqM7no13U1mK9), [Lyle Lovett](https://open.spotify.com/artist/0zlJDQgqnr9AocrH9gs1Es), [Margo Price](https://open.spotify.com/artist/09yvLritEUxHrzx5TlFvbl), [Micah Nelson](https://open.spotify.com/artist/0J1uiTdcz2yFtYwfQVXYHg), [Jimmy Buffett](https://open.spotify.com/artist/28AyklUmMECPwdfo8NEsV0), [Nathaniel Rateliff](https://open.spotify.com/artist/4qKpLkR911SUlnd4HAtF79), [Norah Jones](https://open.spotify.com/artist/2Kx7MNY7cI1ENniW7vT30N), [The Little Willies](https://open.spotify.com/artist/4MWopTgyvixq0tNiFrVg0l), [Ray Benson](https://open.spotify.com/artist/2G6E8Q9UTzDIhoawhJm33M), [Steve Earle](https://open.spotify.com/artist/2UBTfUoLI07iRqGeUrwhZh), [Susan Tedeschi](https://open.spotify.com/artist/5Ws3s6lSP4Un8kQf8CrAta), [Vince Gill](https://open.spotify.com/artist/3IhWQSrLj8EJjdvjFTpCyo), [Emmylou Harris](https://open.spotify.com/artist/5s6TJEuHTr9GR894wc6VfP), [Sheryl Crow](https://open.spotify.com/artist/4TKTii6gnOnUXQHyuo9JaD) | [Willie Nelson American Outlaw \(Live\)](https://open.spotify.com/album/0l6RxEFi0Y02Ddwfzf8Bwd) | 2:14 |
 
-Snapshot ID: `aw9fgAAAAACE106GqA8e1i8dbpN/oVkk`
+Snapshot ID: `axCxAAAAAAAo65eSRrzhqUVYCs5XZgkx`

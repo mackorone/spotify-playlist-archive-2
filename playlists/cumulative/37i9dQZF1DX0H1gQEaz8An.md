@@ -4,7 +4,7 @@
 
 > Lo que diga el corazón ❤️💔 Cover: Estilo Real
 
-276 songs - 14 hr 18 min
+279 songs - 14 hr 27 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -246,9 +246,11 @@
 | [TATTOO](https://open.spotify.com/track/3KgHiAVuP88QoQs9CO4z1P) | [Tito Double P](https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG) | [TATTOO](https://open.spotify.com/album/5EHzsQEXpu7Q5UbBeFATnE) | 2:47 | 2025-02-28 |  |
 | [Ta’Cabrón](https://open.spotify.com/track/7DmiGQO54rLxsJhvkjCQWG) | [Abraham Vazquez](https://open.spotify.com/artist/063Vp9es6lLAbFUDtIAkFD) | [Los Bandidos También Lloran](https://open.spotify.com/album/4E0o1wYAgrpOUek84SemVQ) | 3:10 | 2025-08-08 | 2025-12-20 |
 | [Te Compre Unas Flores](https://open.spotify.com/track/5uBydlXbPK3ieL6lNrjTvt) | [Daniel Garcia](https://open.spotify.com/artist/5i2Jd6V3K4WdpXAqvQtCrE) | [Te Compre Unas Flores](https://open.spotify.com/album/1oqsJRayPCwGMsVvvxOASt) | 4:03 | 2025-08-22 | 2026-01-15 |
+| [Te Extraño </3](https://open.spotify.com/track/3xkUUjiq9GxuXSMHwRe6eF) | [Chino Pacas](https://open.spotify.com/artist/2rmkQLzj0k4nZdQehOUByO) | [QUE SIGA LLEGANDO LA NAVIDAD](https://open.spotify.com/album/50JOorEtphvuDpcD26xXzK) | 2:30 | 2026-12-04 |  |
 | [Te Juro Jamás](https://open.spotify.com/track/5L5AYy2Vh2QeWDbJm5Tm4I) | [Ilusion Eterno](https://open.spotify.com/artist/3GEugx6A35ghkZEGQhliaK) | [Te Juro Jamás](https://open.spotify.com/album/7qmbZJx55TMAJgQblzEa5x) | 3:00 | 2025-12-19 | 2026-09-05 |
 | [Te Quiero](https://open.spotify.com/track/3CLx7KyeDo3OLGKk87Pikp) | [Los Gemelos De Sinaloa](https://open.spotify.com/artist/1Zkxm1dM3HI3QkTmxUEVQA), [Los Del Cristo](https://open.spotify.com/artist/3BarTzhsrWCqdYdTuHaXiK) | [Te Quiero](https://open.spotify.com/album/0dWXN6tsNvIKTDVfhN3tkg) | 3:09 | 2025-01-17 | 2025-09-27 |
 | [Te Quiero Besar](https://open.spotify.com/track/3iwKWIaEZ5jafPYZZSCDLz) | [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt), [Becky G](https://open.spotify.com/artist/4obzFoKoKRHIphyHzJ35G3) | [Te Quiero Besar](https://open.spotify.com/album/3nzB6RJLeWrgaATXF5ZIkr) | 3:10 | 2024-03-15 | 2025-04-26 |
+| [Traficante de Besos](https://open.spotify.com/track/2pAGn0Q9k6eOgH1tTTAC4h) | [Kane Rodriguez](https://open.spotify.com/artist/163DQlpiiNqxgn2m4WsD3e) | [Traficante de Besos](https://open.spotify.com/album/3Dfzg6IepeDopnh51VLkWl) | 2:44 | 2026-12-04 |  |
 | [TRES BOTELLAS](https://open.spotify.com/track/2CshODtf7iwe3pKlPmEWF5) | [Junior H](https://open.spotify.com/artist/7Gi6gjaWy3DxyilpF1a8Is) | [$AD BOYZ 4 LIFE II](https://open.spotify.com/album/7Lv6VzSqIz1sAssK2JUskG) | 2:42 | 2024-03-15 | 2026-04-04 |
 | [Tu Belleza](https://open.spotify.com/track/7J9QvKA6f5BhZtRbWnL7tI) | [Christian Lara](https://open.spotify.com/artist/0eptefgBKrNB6UAZvrX9c5), [DannyLux](https://open.spotify.com/artist/6ElqtIfQsAkEYypgfJIjeK) | [Tu Belleza](https://open.spotify.com/album/3wzeBIxedazMhG0oiSryZ8) | 3:20 | 2024-03-15 | 2025-08-16 |
 | [Tu Boda](https://open.spotify.com/track/1cOboCuWYI2osTOfolMRS6) | [Oscar Maydon](https://open.spotify.com/artist/3l9G1G9MxH6DaRhwLklaf5), [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt) | [Tu Boda](https://open.spotify.com/album/60cQzWfmdg4hyDXrpW6kOA) | 3:45 | 2024-09-27 |  |
@@ -281,6 +283,7 @@
 | [ya yo sé \- Live](https://open.spotify.com/track/7iigWtzOmyTizRNmwOkKUh) | [Julio Caesar](https://open.spotify.com/artist/2Sr1WpVyOrlqgy294KkR6K) | [desconectado \(Live\)](https://open.spotify.com/album/2QLBsx0O3j6JFdG1pVB7jk) | 2:59 | 2025-12-19 | 2026-04-04 |
 | [Yo Era Atea](https://open.spotify.com/track/3NV0YhnuNzjnUuh6STABEC) | [Helen Ochoa](https://open.spotify.com/artist/7oFVQdInQWD7GQRgWxSiHD) | [Yo Era Atea](https://open.spotify.com/album/4wgMwN0diMssKu9PQxc4IA) | 2:29 | 2026-09-04 |  |
 | [YO NO TE OLVIDO](https://open.spotify.com/track/641M1deHD4Y0X74pt8csik) | [Armenta](https://open.spotify.com/artist/4TdMGChhzBYNXhADaEGUZX), [Tito Double P](https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG) | [YO NO TE OLVIDO](https://open.spotify.com/album/0KQ0bzSutmIK3yaVnGKsdP) | 3:20 | 2025-08-22 | 2026-01-15 |
+| [YO X PENDEJO](https://open.spotify.com/track/26ZYVf7Ar6XsjrlJZxG56g) | [Armenta](https://open.spotify.com/artist/4TdMGChhzBYNXhADaEGUZX) | [YO X PENDEJO](https://open.spotify.com/album/37KoW5qLuqIAMXhMu3mYrA) | 3:36 | 2026-12-04 |  |
 | [¿Qué Fue de Nosotros?](https://open.spotify.com/track/7LsEJ5mDNuiqMhtPQX71Qs) | [Antonin Padilla](https://open.spotify.com/artist/1wlt0D7y3meggHVgSwSqpk), [Mariana Millan](https://open.spotify.com/artist/3Ow6OTEKHqwNT0FwzgBlxf) | [¿Qué Fue de Nosotros?](https://open.spotify.com/album/68MBaeT89lI5ioc83G9XXr) | 3:13 | 2025-02-26 | 2025-04-26 |
 | [Ángel](https://open.spotify.com/track/6GcK0KjppUwOYYmSqygoug) | [Juanchito](https://open.spotify.com/artist/5dHeVV4GJVmQwEWqqOuB8v), [Oscar Maydon](https://open.spotify.com/artist/3l9G1G9MxH6DaRhwLklaf5) | [Ángel](https://open.spotify.com/album/6ODtkG0boPTJTSVPbhV9Cd) | 3:11 | 2026-10-23 |  |
 | [éramos perfectos \(with Eddy\)](https://open.spotify.com/track/2BDzHfd33PMXYWQk0zQzTN) | [Saul Villarreal](https://open.spotify.com/artist/2x8UcZmAbP008alg57hI3K), [Eddy](https://open.spotify.com/artist/3dhMDOAn4QhiSEerNabrnG) | [éramos perfectos \(with Eddy\)](https://open.spotify.com/album/2Y0UAZ7bHZvLGjBDO8rd5e) | 3:06 | 2026-04-03 |  |

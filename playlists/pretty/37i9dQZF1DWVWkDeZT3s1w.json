@@ -1,6 +1,6 @@
 {
   "description": "Grandes relatos de toque reflexivo y visi\u00f3n consciente.",
-  "num_followers": 125948,
+  "num_followers": 125957,
   "original_name": "Rap Conciencia",
   "owner": {
     "name": "Spotify",
@@ -1183,26 +1183,6 @@
     {
       "added_at": "2025-05-23 06:00:30",
       "album": {
-        "name": "Huerfano Emocional",
-        "url": "https://open.spotify.com/album/4e3G44I1RB4ziN03Ttn9aX"
-      },
-      "artists": [
-        {
-          "name": "Gayo Valdez",
-          "url": "https://open.spotify.com/artist/0uCVN0ZSViQ4xVwJsDqfVo"
-        },
-        {
-          "name": "Abu Barrett",
-          "url": "https://open.spotify.com/artist/3upuqvUR0PdgTBAnB1ehyj"
-        }
-      ],
-      "duration_ms": 166261,
-      "name": "Huerfano Emocional",
-      "url": "https://open.spotify.com/track/1eT312VZpgFX98XZJQ44J2"
-    },
-    {
-      "added_at": "2025-05-23 06:00:30",
-      "album": {
         "name": "Escorpi\u00f3n",
         "url": "https://open.spotify.com/album/3U0wjZVkZ7qtblFGLIzqpA"
       },
@@ -1223,6 +1203,26 @@
       "duration_ms": 172925,
       "name": "Escorpi\u00f3n",
       "url": "https://open.spotify.com/track/48djoywLHuEwUlOpZP1tMR"
+    },
+    {
+      "added_at": "2025-05-23 06:00:30",
+      "album": {
+        "name": "Huerfano Emocional",
+        "url": "https://open.spotify.com/album/4e3G44I1RB4ziN03Ttn9aX"
+      },
+      "artists": [
+        {
+          "name": "Gayo Valdez",
+          "url": "https://open.spotify.com/artist/0uCVN0ZSViQ4xVwJsDqfVo"
+        },
+        {
+          "name": "Abu Barrett",
+          "url": "https://open.spotify.com/artist/3upuqvUR0PdgTBAnB1ehyj"
+        }
+      ],
+      "duration_ms": 166261,
+      "name": "Huerfano Emocional",
+      "url": "https://open.spotify.com/track/1eT312VZpgFX98XZJQ44J2"
     },
     {
       "added_at": "2025-05-23 06:00:30",

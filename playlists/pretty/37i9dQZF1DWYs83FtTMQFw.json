@@ -1,6 +1,6 @@
 {
   "description": "The hottest tracks of today ft. Don Toliver, Travis Scott, Drake and more.",
-  "num_followers": 2344211,
+  "num_followers": 2344082,
   "original_name": "Hot Rhythmic",
   "owner": {
     "name": "Spotify",
@@ -18,10 +18,18 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
         }
       ],
       "duration_ms": 187906,
-      "name": "VOGUE",
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
       "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
     },
     {
@@ -90,10 +98,14 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "SZA",
+          "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
         }
       ],
       "duration_ms": 160000,
-      "name": "MSG",
+      "name": "MSG (feat. SZA)",
       "url": "https://open.spotify.com/track/11f2eYD4HbhibztNRczhEH"
     },
     {

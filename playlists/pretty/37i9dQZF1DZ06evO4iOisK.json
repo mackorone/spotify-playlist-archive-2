@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAADiR3lqEzfdEbbGfC87TDO/",
+  "snapshot_id": "axCxAAAAAAA7Sx220ohgtMGJ1zRzOz5J",
   "tracks": [
     {
       "added_at": null,
@@ -587,8 +587,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "BEST OF THE BEST",
-        "url": "https://open.spotify.com/album/68QoEUuuoo734ojnUufXJ3"
+        "name": "MILLION",
+        "url": "https://open.spotify.com/album/1gijAmde8RoTtzFIy4pa58"
       },
       "artists": [
         {
@@ -596,9 +596,9 @@
           "url": "https://open.spotify.com/artist/7gRg6C2qgQ1F01k3sgyEVt"
         }
       ],
-      "duration_ms": 234373,
-      "name": "Born To Be Loud",
-      "url": "https://open.spotify.com/track/7Fw38gA686VM1lgJUu4ViS"
+      "duration_ms": 280933,
+      "name": "Winding Road",
+      "url": "https://open.spotify.com/track/1kV6pij3pjXHbAbvhehnOY"
     },
     {
       "added_at": null,
@@ -628,15 +628,15 @@
           "url": "https://open.spotify.com/artist/7gRg6C2qgQ1F01k3sgyEVt"
         }
       ],
-      "duration_ms": 225173,
-      "name": "COME IN SUMMER",
-      "url": "https://open.spotify.com/track/1qmg9NdpEaRE70MgSjLath"
+      "duration_ms": 232426,
+      "name": "Stand by me",
+      "url": "https://open.spotify.com/track/1qXYlZxHMMoLyIG7nTHatU"
     },
     {
       "added_at": null,
       "album": {
-        "name": "MILLION",
-        "url": "https://open.spotify.com/album/1gijAmde8RoTtzFIy4pa58"
+        "name": "BEST OF THE BEST",
+        "url": "https://open.spotify.com/album/68QoEUuuoo734ojnUufXJ3"
       },
       "artists": [
         {
@@ -644,9 +644,9 @@
           "url": "https://open.spotify.com/artist/7gRg6C2qgQ1F01k3sgyEVt"
         }
       ],
-      "duration_ms": 280933,
-      "name": "Winding Road",
-      "url": "https://open.spotify.com/track/1kV6pij3pjXHbAbvhehnOY"
+      "duration_ms": 234373,
+      "name": "Born To Be Loud",
+      "url": "https://open.spotify.com/track/7Fw38gA686VM1lgJUu4ViS"
     },
     {
       "added_at": null,
@@ -692,9 +692,9 @@
           "url": "https://open.spotify.com/artist/7gRg6C2qgQ1F01k3sgyEVt"
         }
       ],
-      "duration_ms": 232426,
-      "name": "Stand by me",
-      "url": "https://open.spotify.com/track/1qXYlZxHMMoLyIG7nTHatU"
+      "duration_ms": 225173,
+      "name": "COME IN SUMMER",
+      "url": "https://open.spotify.com/track/1qmg9NdpEaRE70MgSjLath"
     },
     {
       "added_at": null,

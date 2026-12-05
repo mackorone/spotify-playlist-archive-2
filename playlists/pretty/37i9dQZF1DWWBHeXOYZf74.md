@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWBHeXOYZf74.md) - [plain]
 
 > Genre\-less\. Quality first always\. Cover: Junior Mesa
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,325,321 likes - 100 songs - 5 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,325,302 likes - 100 songs - 5 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWBHeXOYZf74.md) - [plain]
 | 7 | [Out Of Time \(\#SaveSoil\)](https://open.spotify.com/track/5zu8g394hxQMV61bpbRU7g) | [Sid Sriram](https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN), [Baby Rose](https://open.spotify.com/artist/6Z4JcgqrqgysyHIPRtDIHo), [WondaGurl](https://open.spotify.com/artist/43Pidv3EujM1Q6woVw4Jy0) | [Out Of Time \(\#SaveSoil\)](https://open.spotify.com/album/2GvrD1JJnzWCK62RUiLkbb) | 2:27 |
 | 8 | [Be There](https://open.spotify.com/track/3ZK4hlB2Hfhf60nYssbJ1X) | [sometimes jah](https://open.spotify.com/artist/2zFpubfv126GUSy7IvKoxQ) | [Be There](https://open.spotify.com/album/4hHcPkJNlBQhNAmnYKNVbf) | 4:40 |
 | 9 | [Broken Hearts \(feat\. Central Cee & Jorja Smith\)](https://open.spotify.com/track/2dk8LiJ7yViAjfvyzpfA9i) | [Skepta](https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN), [Central Cee](https://open.spotify.com/artist/5H4yInM5zmHqpKIoMNAx4r), [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [Broken Hearts \(feat\. Central Cee & Jorja Smith\)](https://open.spotify.com/album/1gfDPvCRXA6ZxH6h8AWSn2) | 4:20 |
-| 10 | [VOGUE](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
+| 10 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
 | 11 | [Whispers](https://open.spotify.com/track/4JQbBJYPjnQjqmTeuNb4VK) | [Erika de Casier](https://open.spotify.com/artist/1nIJEqPyIj5qutlgWNmQB0) | [Whispers](https://open.spotify.com/album/5Mo6eSAVWITxgvIjfAeLF7) | 3:44 |
 | 12 | [things I really meant \(feat\. Anatole Muster\)](https://open.spotify.com/track/17rkZ1AjZaFttErTVSy3Hn) | [SISTRA](https://open.spotify.com/artist/0Y1A0tTg1P1q6FKqhM7grU), [Anatole Muster](https://open.spotify.com/artist/3wfxadqnYdgo7M31acbDVK) | [things I really meant \(feat\. Anatole Muster\) \[Live\]](https://open.spotify.com/album/2L4Qvp58TqBNKesW4qQEqH) | 2:08 |
 | 13 | [My Way Or The Highway](https://open.spotify.com/track/44kaVfH682pZGMJau7RMnu) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE), [Samba Jean\-Baptiste](https://open.spotify.com/artist/7nfBxjb99prCqaT3wk87u5), [Izzy Goldbow](https://open.spotify.com/artist/1hdpTtLAyASD4EhAumECbj) | [Babylon](https://open.spotify.com/album/4L3rNOGiNwXAVy7q1drV8s) | 2:56 |

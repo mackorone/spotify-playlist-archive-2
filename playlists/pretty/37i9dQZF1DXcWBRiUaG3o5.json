@@ -1,6 +1,6 @@
 {
   "description": "Keep your night easy and light with this acoustic mix.",
-  "num_followers": 1100543,
+  "num_followers": 1100425,
   "original_name": "Evening Acoustic",
   "owner": {
     "name": "Spotify",
@@ -439,6 +439,22 @@
     {
       "added_at": "2024-08-23 15:12:14",
       "album": {
+        "name": "Lice",
+        "url": "https://open.spotify.com/album/5Vcf5ekQ91AngcNKkdMNvL"
+      },
+      "artists": [
+        {
+          "name": "beabadoobee",
+          "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB"
+        }
+      ],
+      "duration_ms": 203500,
+      "name": "Bobby",
+      "url": "https://open.spotify.com/track/4Zwaww34UGavdW9NSuleck"
+    },
+    {
+      "added_at": "2024-08-23 15:12:14",
+      "album": {
         "name": "All the Things That I Did and All the Things That I Didn't Do",
         "url": "https://open.spotify.com/album/1BpQ1yTs26aKJg0aWqnzEq"
       },
@@ -467,22 +483,6 @@
       "duration_ms": 229880,
       "name": "Still I Wait",
       "url": "https://open.spotify.com/track/2PxnTu2sRwHWEU40frBGCo"
-    },
-    {
-      "added_at": "2024-08-23 15:12:14",
-      "album": {
-        "name": "Lice",
-        "url": "https://open.spotify.com/album/5Vcf5ekQ91AngcNKkdMNvL"
-      },
-      "artists": [
-        {
-          "name": "beabadoobee",
-          "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB"
-        }
-      ],
-      "duration_ms": 203500,
-      "name": "Bobby",
-      "url": "https://open.spotify.com/track/4Zwaww34UGavdW9NSuleck"
     },
     {
       "added_at": "2024-08-23 15:12:14",
@@ -703,22 +703,6 @@
     {
       "added_at": "2024-08-23 15:12:14",
       "album": {
-        "name": "Wild Parts",
-        "url": "https://open.spotify.com/album/7kTYlYTFHfIrL9kplUnRam"
-      },
-      "artists": [
-        {
-          "name": "Maddie Medley",
-          "url": "https://open.spotify.com/artist/03JEWIBjHgE7jGqQZvG7k3"
-        }
-      ],
-      "duration_ms": 239979,
-      "name": "Wild Parts",
-      "url": "https://open.spotify.com/track/3RG5SUMbOTOEaQoOuCBSgG"
-    },
-    {
-      "added_at": "2024-08-23 15:12:14",
-      "album": {
         "name": "Hummingbird",
         "url": "https://open.spotify.com/album/3E5U6w1a0Zw9BDFAzo3giD"
       },
@@ -731,6 +715,22 @@
       "duration_ms": 317266,
       "name": "Hummingbird",
       "url": "https://open.spotify.com/track/2eZZZSbd7OQ6g2m9ww9MXH"
+    },
+    {
+      "added_at": "2024-08-23 15:12:14",
+      "album": {
+        "name": "Wild Parts",
+        "url": "https://open.spotify.com/album/7kTYlYTFHfIrL9kplUnRam"
+      },
+      "artists": [
+        {
+          "name": "Maddie Medley",
+          "url": "https://open.spotify.com/artist/03JEWIBjHgE7jGqQZvG7k3"
+        }
+      ],
+      "duration_ms": 239979,
+      "name": "Wild Parts",
+      "url": "https://open.spotify.com/track/3RG5SUMbOTOEaQoOuCBSgG"
     },
     {
       "added_at": "2024-08-23 15:12:14",
@@ -959,22 +959,6 @@
     {
       "added_at": "2024-08-23 15:12:14",
       "album": {
-        "name": "The Wilds",
-        "url": "https://open.spotify.com/album/6mG8sVZlEsKwNZeSq8sMpA"
-      },
-      "artists": [
-        {
-          "name": "Henry Jamison",
-          "url": "https://open.spotify.com/artist/2XdtmipGVPmA62ptDgX8QC"
-        }
-      ],
-      "duration_ms": 216750,
-      "name": "The Last Time I Saw Adrianne",
-      "url": "https://open.spotify.com/track/3wmyO7epB7HGP2HOsAWtPW"
-    },
-    {
-      "added_at": "2024-08-23 15:12:14",
-      "album": {
         "name": "Aldous Harding",
         "url": "https://open.spotify.com/album/2Kecdv9NPLSHoIjZvARyWz"
       },
@@ -987,6 +971,22 @@
       "duration_ms": 338639,
       "name": "Stop Your Tears",
       "url": "https://open.spotify.com/track/1ipOWUZFRUbHF0IVb00QAh"
+    },
+    {
+      "added_at": "2024-08-23 15:12:14",
+      "album": {
+        "name": "The Wilds",
+        "url": "https://open.spotify.com/album/6mG8sVZlEsKwNZeSq8sMpA"
+      },
+      "artists": [
+        {
+          "name": "Henry Jamison",
+          "url": "https://open.spotify.com/artist/2XdtmipGVPmA62ptDgX8QC"
+        }
+      ],
+      "duration_ms": 216750,
+      "name": "The Last Time I Saw Adrianne",
+      "url": "https://open.spotify.com/track/3wmyO7epB7HGP2HOsAWtPW"
     },
     {
       "added_at": "2024-08-23 15:12:14",
@@ -1351,6 +1351,22 @@
     {
       "added_at": "2024-08-23 15:12:14",
       "album": {
+        "name": "Acoustic Sessions",
+        "url": "https://open.spotify.com/album/3A3SmcC6PqwOyELYxwqUkK"
+      },
+      "artists": [
+        {
+          "name": "William Fitzsimmons",
+          "url": "https://open.spotify.com/artist/41FEVJCBGidsJwbjq0KfgM"
+        }
+      ],
+      "duration_ms": 228013,
+      "name": "Fortune - Acoustic",
+      "url": "https://open.spotify.com/track/5UcsxVPmXd974EkMtowmNV"
+    },
+    {
+      "added_at": "2024-08-23 15:12:14",
+      "album": {
         "name": "Spotify Sessions",
         "url": "https://open.spotify.com/album/378rFsWTa7DZ8nZVHSaA18"
       },
@@ -1619,22 +1635,6 @@
       "duration_ms": 212816,
       "name": "Call the Days",
       "url": "https://open.spotify.com/track/43zbl1HtPGmdXktjOzRFXX"
-    },
-    {
-      "added_at": "2024-08-23 15:12:14",
-      "album": {
-        "name": "Famous Men",
-        "url": "https://open.spotify.com/album/6KGnCDspnm0AQe4uHymeg6"
-      },
-      "artists": [
-        {
-          "name": "Magnolian",
-          "url": "https://open.spotify.com/artist/0Uj91EMXf9p6ha6pGl7XIp"
-        }
-      ],
-      "duration_ms": 250399,
-      "name": "The Bride & The Bachelor",
-      "url": "https://open.spotify.com/track/3toFxCag8BngPPZYm3p9kY"
     }
   ],
   "unique_name": "Evening Acoustic",

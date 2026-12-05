@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 
 > Adamlar ve haftanın en iyi çıkışları!
 
-[Spotify](https://open.spotify.com/user/spotify) - 331,672 likes - 123 songs - 6 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 331,749 likes - 123 songs - 6 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 | 5 | [Medcezir](https://open.spotify.com/track/7KPN3Z7QBRHuWPukEr9EsA) | [BEGE](https://open.spotify.com/artist/6q1sTU51oryTTcWTPTd0VC), [Aleina](https://open.spotify.com/artist/6P39eRuR054c5g7Ziavmb8) | [Medcezir](https://open.spotify.com/album/0LweKHF8oQbOcirInWdoLf) | 2:51 |
 | 6 | [Gönlümde Kalmadın](https://open.spotify.com/track/6AVCG1DvJEGusUZUjq54dF) | [Sena Şener](https://open.spotify.com/artist/7CW2eGwAuElNq09rVtZYsM) | [Gönlümde Kalmadın](https://open.spotify.com/album/7o6Z0JYxkhepMw12UQ44GQ) | 3:17 |
 | 7 | [nekromantik!](https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [WOR$T GIRL IN AMERICA / wor$t man in america](https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA) | 3:12 |
-| 8 | [VOGUE](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
+| 8 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
 | 9 | [øutro](https://open.spotify.com/track/4ZMsXLw4n9iS66gJX4SZPO) | [Mavi](https://open.spotify.com/artist/3BVPc9s4JXzM6O1InlLxED) | [øutro](https://open.spotify.com/album/5mKQmSisjEsJ8iheQxvj1o) | 2:08 |
 | 10 | [The End Of The World \- From “Avengers: Doomsday”](https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [The End Of The World \(From “Avengers: Doomsday”\)](https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs) | 2:50 |
 | 11 | [Yeryüzü Cehennemi](https://open.spotify.com/track/0roSk81AFKHawr15v97ppV) | [Ferhat Göçer](https://open.spotify.com/artist/13jj3uGldU7cSQLaFkf2Zm) | [Yeryüzü Cehennemi](https://open.spotify.com/album/7jkUM9SH1ZZDI3ydE9Nj94) | 2:22 |

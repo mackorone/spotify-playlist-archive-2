@@ -1,12 +1,12 @@
 {
   "description": "The best indie music of the moment. Cover: The Healing Power of Horses",
-  "num_followers": 1920622,
+  "num_followers": 1920484,
   "original_name": "The Indie List",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFS7t7m0wFu4S00cCRnfGz1VO6Hm",
+  "snapshot_id": "AAAAABfO68It3o4+AUz0yChuRHGjq37Y",
   "tracks": [
     {
       "added_at": "2026-12-04 00:00:27",
@@ -23,6 +23,26 @@
       "duration_ms": 515368,
       "name": "Punish II",
       "url": "https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42"
+    },
+    {
+      "added_at": "2026-12-04 18:54:37",
+      "album": {
+        "name": "denim & leather",
+        "url": "https://open.spotify.com/album/4gtz1MHaqF3SZgOZzHnt0N"
+      },
+      "artists": [
+        {
+          "name": "Dean Blunt",
+          "url": "https://open.spotify.com/artist/5CFSYjc0PAiQvndFjafabk"
+        },
+        {
+          "name": "Joanne Robertson",
+          "url": "https://open.spotify.com/artist/4MdQ9btIlh6rzIMA19tu3L"
+        }
+      ],
+      "duration_ms": 175545,
+      "name": "denim & leather",
+      "url": "https://open.spotify.com/track/7Hb3f5CxlDSJd6H8ODPS2g"
     },
     {
       "added_at": "2026-12-04 00:00:27",
@@ -1139,6 +1159,22 @@
     {
       "added_at": "2026-12-04 00:00:27",
       "album": {
+        "name": "I think I spoke too soon",
+        "url": "https://open.spotify.com/album/354hclDfb4GX3gIXwYknTL"
+      },
+      "artists": [
+        {
+          "name": "Rachel Chinouriri",
+          "url": "https://open.spotify.com/artist/4wrzxtBZw20ufDstKyTnnP"
+        }
+      ],
+      "duration_ms": 144905,
+      "name": "AAAHHH!!!",
+      "url": "https://open.spotify.com/track/58cZglCgzU6AswY0nEfqyd"
+    },
+    {
+      "added_at": "2026-12-04 00:00:27",
+      "album": {
         "name": "Forever",
         "url": "https://open.spotify.com/album/2Olo9hqVde8YRHF5KCp0pS"
       },
@@ -1167,22 +1203,6 @@
       "duration_ms": 146087,
       "name": "The Ugliest Girl On The Beach",
       "url": "https://open.spotify.com/track/7zULk1BRwUrMjgImBEe37D"
-    },
-    {
-      "added_at": "2026-12-04 00:00:27",
-      "album": {
-        "name": "ditto!",
-        "url": "https://open.spotify.com/album/06mSoF5qGhURZ6wPakADG3"
-      },
-      "artists": [
-        {
-          "name": "kamal.",
-          "url": "https://open.spotify.com/artist/2gIHyzlzKxntjQWf8xAGaI"
-        }
-      ],
-      "duration_ms": 214571,
-      "name": "ditto!",
-      "url": "https://open.spotify.com/track/6QR3R7GfYkmgU8aDjvyC92"
     },
     {
       "added_at": "2026-12-04 00:00:27",
@@ -1283,22 +1303,6 @@
       "duration_ms": 282919,
       "name": "Loser's Prize",
       "url": "https://open.spotify.com/track/4D0rf55hqEL8PjxHJuDCo2"
-    },
-    {
-      "added_at": "2026-12-04 00:00:27",
-      "album": {
-        "name": "I think I spoke too soon",
-        "url": "https://open.spotify.com/album/354hclDfb4GX3gIXwYknTL"
-      },
-      "artists": [
-        {
-          "name": "Rachel Chinouriri",
-          "url": "https://open.spotify.com/artist/4wrzxtBZw20ufDstKyTnnP"
-        }
-      ],
-      "duration_ms": 144905,
-      "name": "AAAHHH!!!",
-      "url": "https://open.spotify.com/track/58cZglCgzU6AswY0nEfqyd"
     }
   ],
   "unique_name": "The Indie List",

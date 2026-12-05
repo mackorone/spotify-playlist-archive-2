@@ -4,7 +4,7 @@
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-3,385 songs - 7 day 9 hr 48 min
+3,387 songs - 7 day 9 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2291,6 +2291,7 @@
 | [Puppeteer](https://open.spotify.com/track/2ZaKSOIwTTlXvxMtfLl2Gz) | [Skye Darling](https://open.spotify.com/artist/4QiKBkvRxNWJoCdpclehUu) | [Puppeteer](https://open.spotify.com/album/2ysAwF2HXhzel9H04xODaf) | 3:45 | 2025-11-20 | 2025-12-22 |
 | [Purple Car](https://open.spotify.com/track/29KbxS22yUM1Xk0daKA1b7) | [Cedric Saga](https://open.spotify.com/artist/0z2QGV6jeXk53Kxy2ofBNw) | [Purple Car](https://open.spotify.com/album/3ebI8wU0V6T967w8XaBVdi) | 3:07 | 2026-06-20 | 2026-07-22 |
 | [Pursuit of Happiness](https://open.spotify.com/track/60lx0cHHe8WQm3ZeOytUAJ) | [Electrekated](https://open.spotify.com/artist/1MnywL795Nz1Nxdf6Bsu8m) | [Pursuit of Happiness](https://open.spotify.com/album/7tInDasOjgmtuzWfrEY8Ke) | 3:40 | 2026-02-16 | 2026-03-20 |
+| [Push me](https://open.spotify.com/track/4GidIeRvVVdC2rRfHsjzUG) | [ilzworld](https://open.spotify.com/artist/2I9yuzxB5QtGRHA5TJl0wh) | [Push me](https://open.spotify.com/album/4r9ZFIPVKngV8judwRsLyZ) | 2:51 | 2026-12-04 |  |
 | [Push My Playlist](https://open.spotify.com/track/46QiOBSb0BQ09PS4tVYiVZ) | [Simone Supreme](https://open.spotify.com/artist/2XcW0gXCeae6hXIFX3eNd4) | [Push My Playlist](https://open.spotify.com/album/1ZmtNZ9NDq81UDj7wbmdHx) | 2:22 | 2025-11-01 | 2025-12-03 |
 | [Put Down That Damn Phone](https://open.spotify.com/track/5ehgvZDgHSB4IBBoClP5Lq) | [Giorvam](https://open.spotify.com/artist/3eiIPkcd4GQfKkVDYS7wPy) | [Put Down That Damn Phone](https://open.spotify.com/album/78cikUrgd7hoKMBY90u3E6) | 3:27 | 2026-11-27 |  |
 | [QPC](https://open.spotify.com/track/2UzgQ2qJ4U8LHVykxJm40U) | [Kirb0](https://open.spotify.com/artist/37TuIFMXcGmxd4298IvFAW) | [QPC](https://open.spotify.com/album/58iVkHkv3HEJKeoK5RBBmD) | 1:51 | 2026-04-06 | 2026-05-08 |
@@ -2867,6 +2868,7 @@
 | [The One I Want Beside Me](https://open.spotify.com/track/4EtCyjZQCF2fxV6eKYxXXH) | [Solo el Malo](https://open.spotify.com/artist/6zInnYXXcyniz3JBivUoX8) | [The One I Want Beside Me](https://open.spotify.com/album/6k3PoNmrxC5o2gYpjvFm6b) | 3:51 | 2025-10-27 | 2025-11-29 |
 | [The One I've Never Met Who I Long For](https://open.spotify.com/track/5gJiUz1Zvsdg3uxTSmfff2) | [Jont](https://open.spotify.com/artist/27PAZpDiy0LBXUVkQ7D2UY) | [The One I've Never Met Who I Long For](https://open.spotify.com/album/0wMwzqtR7WwKnTe9HJtRyH) | 2:59 | 2026-01-28 | 2026-03-02 |
 | [The Only One](https://open.spotify.com/track/4VjnPXOhpG3k9OOiIKrQ6G) | [So Anne\-So](https://open.spotify.com/artist/4BK5d9DkzDoLDHh2y31agc) | [The Only One](https://open.spotify.com/album/5jleXMcsHNaB8npqVyyaEq) | 2:24 | 2026-05-09 | 2026-06-10 |
+| [the oracle](https://open.spotify.com/track/7manu9lBvsdDgcLfpEq9t9) | [Every Estate](https://open.spotify.com/artist/4kGC9zy0zwOwNs3lMvuGUI) | [the oracle](https://open.spotify.com/album/0ZNqDTOfAngbLpD6zLVUVu) | 2:59 | 2026-12-04 |  |
 | [The Original Soundtrack](https://open.spotify.com/track/7ATeXj7NWzOtk6C0z6uNyu) | [NOAA CAIRŌ](https://open.spotify.com/artist/7BulwXcTiaSWLyWFieF5mq) | [The Original Soundtrack](https://open.spotify.com/album/4KtHPaxICyGUKO0hLPTdfO) | 2:41 | 2026-09-15 | 2026-10-16 |
 | [The Pain of Growing Up](https://open.spotify.com/track/2tmpAA8DO7oiNk0r9ZTIU7) | [Elijah Stultz](https://open.spotify.com/artist/1SXRSAwZC1EM4ts5nofhTR) | [The Pain of Growing Up](https://open.spotify.com/album/5mRBAqRBHiOV1UseueWOyc) | 3:13 | 2026-08-14 | 2026-09-15 |
 | [The Past Is Present](https://open.spotify.com/track/0vsQjuXEr9nZFzcFoHBKyT) | [TJ Jones](https://open.spotify.com/artist/3PEeM3BXrH0nqzy8luUw3F) | [The Past Is Present](https://open.spotify.com/album/6pEp4Z4yvGrZRQ9uHQoa3P) | 2:12 | 2026-03-12 | 2026-04-13 |

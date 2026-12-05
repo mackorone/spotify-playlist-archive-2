@@ -2,9 +2,9 @@
 
 ### [Fresh Finds R&B Best of 2026](https://open.spotify.com/playlist/37i9dQZF1DWUFAJPVM3HTX)
 
-> The 75 best r&b songs from new, independent artists in 2026, as chosen by our editors\. Featuring LAYA, REMI, rjtheweirdo and more.
+> The best r&b songs from new, independent artists in 2026, as chosen by our editors\. Featuring LAYA, REMI, rjtheweirdo and more.
 
-4,279 songs - 8 day 23 hr 24 min
+4,282 songs - 8 day 23 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -103,6 +103,7 @@
 | [90's Fine](https://open.spotify.com/track/3IQY8TDzHklCuTHLmDRewZ) | [Jade Novah](https://open.spotify.com/artist/7HvZ0wFF6TW2kxX8AVVY3K) | [90's Fine](https://open.spotify.com/album/5OIjIAfDqp7PywY0HgkUCl) | 3:23 | 2025-04-25 | 2025-10-26 |
 | [911](https://open.spotify.com/track/4VlioYoSh1fT16hnERNsfF) | [SuperJazzClub](https://open.spotify.com/artist/5CINjDZoikcuTmtw3wgPfp) | [911](https://open.spotify.com/album/0prR2MAykHTFdV5rBP6uBV) | 2:48 | 2024-05-03 | 2025-01-18 |
 | [92 Degrees](https://open.spotify.com/track/5mxl9ioRUivetaglDoaMsm) | [Upstrz](https://open.spotify.com/artist/36Jhnuvj1ZVWty7io450Fi) | [92 Degrees](https://open.spotify.com/album/5ssY93FWRDBqmawFe5tJ50) | 2:25 | 2023-07-14 | 2023-09-09 |
+| [96 Camry](https://open.spotify.com/track/6a40yy8ldfwr4YbO7DkfbF) | [RAAHiiM](https://open.spotify.com/artist/5Bo5WRNdz8ZOSVA6nJs5M9) | [PRAY FOR ME](https://open.spotify.com/album/3yZEEszzCOqgfBvehBC2Zs) | 3:15 | 2026-12-04 |  |
 | [: BOY U KNO](https://open.spotify.com/track/7FEsRPFsMhWuoijme9APOT) | [Talameshia](https://open.spotify.com/artist/4n3fpT6Uaodme60eQE0RoG) | [T : TIME](https://open.spotify.com/album/5tSDmE2Tb7BsrCu6HjvUx9) | 2:36 | 2024-07-19 | 2024-09-28 |
 | [A 1000 Flowers](https://open.spotify.com/track/3JSEt5GWDtIBaf4yk4y2r0) | [Jayson Echo](https://open.spotify.com/artist/5YXpSjw7z6F69V7A8cacdm) | [A 1000 Flowers](https://open.spotify.com/album/3jMJM12NIpZGBpTcAMNdap) | 2:38 | 2023-03-31 | 2023-08-04 |
 | [A Hug](https://open.spotify.com/track/4sdgwDlahmGAf1Sp6bf4hP) | [Tiara Thomas](https://open.spotify.com/artist/69FykkhiqpzqeSNYRxc8BI) | [A Hug](https://open.spotify.com/album/4TWfvrABjWhhpnxdnWJcCI) | 2:24 | 2025-09-07 | 2026-01-16 |
@@ -1368,6 +1369,7 @@
 | [Garden](https://open.spotify.com/track/2iV0tCviZeHE073WA8tB2Y) | [Bellah](https://open.spotify.com/artist/6UZk0TOb0uZ1JWa3BW81FQ) | [Adultsville](https://open.spotify.com/album/7mOkKWGrNLOeD32CdQIPQH) | 2:55 | 2022-11-30 | 2022-12-25 |
 | [Garden](https://open.spotify.com/track/3U4lJRdx9MgH42ThXr8GuP) | [Bellah](https://open.spotify.com/artist/6UZk0TOb0uZ1JWa3BW81FQ) | [Garden](https://open.spotify.com/album/3IPCddJutMPZCJHfVeClx5) | 2:55 | 2022-09-21 | 2022-12-01 |
 | [Garden](https://open.spotify.com/track/4nCQ22BkCrnLwNlJUUneTc) | [Bellah](https://open.spotify.com/artist/6UZk0TOb0uZ1JWa3BW81FQ) | [Adultsville](https://open.spotify.com/album/15qwevfPInT5d4Y0X2I1o0) | 2:55 | 2022-11-30 | 2023-02-11 |
+| [Garden](https://open.spotify.com/track/03FIyG9FBrEjP5AzoNdwG4) | [Danielle Ponder](https://open.spotify.com/artist/5rZUNweztKBI1Xy3XhYHoJ) | [Everything Has Changed](https://open.spotify.com/album/4oYqwTbEodi9DVme0ngg18) | 3:22 | 2026-12-04 |  |
 | [Garden](https://open.spotify.com/track/3XtWA4Qn0oNgG1MgzdZoOM) | [Dylan Guy](https://open.spotify.com/artist/6TlZX4lrvQ3LsHQz6h6mRL), [Edája](https://open.spotify.com/artist/6TTI4TbSp1raahsulxWqYe) | [Garden](https://open.spotify.com/album/6HcibLQcsVd57FlPgrip4E) | 2:21 | 2023-05-05 | 2023-08-04 |
 | [Garden](https://open.spotify.com/track/7tqncrBGsGJQqc24e5Ffiv) | [Jay Isaiah](https://open.spotify.com/artist/0oMty0VPLJbB8WAQ8otDAs) | [Garden](https://open.spotify.com/album/2AZjeSF9UHQkPhyjMXP9aa) | 2:28 | 2022-06-02 | 2022-09-03 |
 | [GARDEN](https://open.spotify.com/track/6YpiUebCTyUcLmV4X8W7Vq) | [Rayana Jay](https://open.spotify.com/artist/1kh0AypxF3CxMMzmQyif2S) | [GARDEN](https://open.spotify.com/album/3M0yFfkVWQnAmjMpe2TGlH) | 3:06 | 2024-07-19 | 2024-11-16 |
@@ -2329,7 +2331,8 @@
 | [Me + U](https://open.spotify.com/track/6SV9inUc34NpeOy1vmusde) | [LaBritney](https://open.spotify.com/artist/3W6bC6nH6HIJiwJMwyoIyJ) | [Me + U](https://open.spotify.com/album/5eDRkstFFI97RBgeq7lfuW) | 2:40 | 2025-01-17 | 2025-07-26 |
 | [means to an end.](https://open.spotify.com/track/1NclHHaX9gt09ifwgEQEXJ) | [Malaya](https://open.spotify.com/artist/0qeCnlpThKmwCQezKhnVQb) | [means to an end.](https://open.spotify.com/album/7jIVgHnUYr3UF9ldAS8wKb) | 1:52 | 2025-05-09 | 2025-10-26 |
 | [MEDICINE](https://open.spotify.com/track/4cLjHQAEZFNlUj4eAcG52I) | [Lyfe Harris](https://open.spotify.com/artist/3056tgVkQYtDN8yWwAFmU2) | [ENIGMA](https://open.spotify.com/album/2BQxVfivQM5CvZl2UoM9su) | 2:43 | 2022-02-23 | 2022-03-24 |
-| [medicine man](https://open.spotify.com/track/5Ct1Ch3I5ztFMQmlssjdLi) | [yuni](https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql) | [medicine man](https://open.spotify.com/album/7J2vfrSGurDUuHMu7SJXGK) | 2:36 | 2026-05-01 |  |
+| [medicine man](https://open.spotify.com/track/5Ct1Ch3I5ztFMQmlssjdLi) | [yuni](https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql) | [medicine man](https://open.spotify.com/album/7J2vfrSGurDUuHMu7SJXGK) | 2:36 | 2026-05-01 | 2026-12-05 |
+| [medicineman](https://open.spotify.com/track/72c1YmY6a5pX2yI8kflUJ2) | [yuni](https://open.spotify.com/artist/0pWQnpjgzFjVlSbmNlyTql) | [cityofthedamned](https://open.spotify.com/album/1SkajINFw2bSUwMbL6uEnn) | 2:33 | 2026-12-04 |  |
 | [MEDITATE](https://open.spotify.com/track/3luCfdUPwws6omTEmIUKXX) | [Suté Iwar](https://open.spotify.com/artist/7MDpxR0Wzmqg7Ty7aJ77lu), [Tay Iwar](https://open.spotify.com/artist/0iqznAW9pzZ7KOjx8aCMWo), [Lex Amor](https://open.spotify.com/artist/0IKVDL3N8vpYgeNOV6np14) | [ULTRALIGHT](https://open.spotify.com/album/555u9I3MowqYOghGFSAR7U) | 3:57 | 2023-04-26 | 2023-08-04 |
 | [Meet Me](https://open.spotify.com/track/3FrJCNsmxAlrZm20OgMf4x) | [Janine](https://open.spotify.com/artist/4k3yrCOPB5wp2ne8R9MQoM) | [Meet Me](https://open.spotify.com/album/1aTv29hsfv6RFSTgdiNARV) | 3:14 | 2024-03-01 | 2024-04-11 |
 | [Meet Me in the Garden](https://open.spotify.com/track/7wahRNi9QAInFQi5olLwPh) | [Rita Satch](https://open.spotify.com/artist/5t5wlydIrp9LiseqKggMJ9) | [Meet Me in the Garden](https://open.spotify.com/album/5gpl2SCSt4Swcty2Ip1ocZ) | 4:33 | 2025-01-31 | 2025-07-26 |

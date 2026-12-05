@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1boYpG5G2QkmQ7FRi2dRc1.md) - [plain]
 
 > A weekly selection of tracks that I love to listen to at home or play out at a party.
 
-[Martin Garrix](https://open.spotify.com/user/martingarrix) - 271,129 likes - 47 songs - 2 hr 54 min
+[Martin Garrix](https://open.spotify.com/user/martingarrix) - 271,100 likes - 47 songs - 2 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ pretty - [cumulative](/playlists/cumulative/1boYpG5G2QkmQ7FRi2dRc1.md) - [plain]
 | 15 | [Bizarre](https://open.spotify.com/track/6JOrRxs9yjvQkrE3Mg43SR) | [Madonna](https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW), [Martin Garrix](https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ) | [Bizarre](https://open.spotify.com/album/2i0voSjIwQHIPFK44NZ5K1) | 4:05 |
 | 16 | [Campo Belo](https://open.spotify.com/track/4ByEBNYNkpg8ZfdmAgEE2q) | [Beltran](https://open.spotify.com/artist/1jgSqmZTBltb5O2L7ErmEP), [Simas](https://open.spotify.com/artist/6oSvQR9kDo5qO1BNGQ4PeS) | [TOOLS 4 HARDWORKS 010](https://open.spotify.com/album/3HvUe0WT21hHApDxHHZVgV) | 4:35 |
 | 17 | [Love Forever \(feat\. Kuuda\) \- Joseph Capriati Remix](https://open.spotify.com/track/6AtGvpAXRFywRl9kEQkUAH) | [Max Styler](https://open.spotify.com/artist/3NKKngINK1tP6BFy0WOyWk), [Kuuda](https://open.spotify.com/artist/2aPOSo3CvB3a15zDorFBCh), [Joseph Capriati](https://open.spotify.com/artist/7onsqSWPufMm5ZnUCECDpf) | [Love Forever \(feat\. Kuuda\) \[Joseph Capriati Remix\]](https://open.spotify.com/album/51c5DQdrqnpo31rEsaevkq) | 2:57 |
-| 18 | [Never Too Much \(feat\. Austin Millz\) \- Austin Millz Remix](https://open.spotify.com/track/2fr9R1YkDWHDTOS9uY6OU3) | [Luther Vandross](https://open.spotify.com/artist/19y5MFBH7gohEdGwKM7QsP), [Austin Millz](https://open.spotify.com/artist/43UmVQp9qZILibJ5vHq21k) | [Never Too Much: Revisited](https://open.spotify.com/album/5D97IseLXjYM51XgmTbezh) | 2:50 |
+| 18 | [Never Too Much \- Austin Millz Remix](https://open.spotify.com/track/2fr9R1YkDWHDTOS9uY6OU3) | [Luther Vandross](https://open.spotify.com/artist/19y5MFBH7gohEdGwKM7QsP), [Austin Millz](https://open.spotify.com/artist/43UmVQp9qZILibJ5vHq21k) | [Never Too Much: Revisited](https://open.spotify.com/album/5D97IseLXjYM51XgmTbezh) | 2:50 |
 | 19 | [Everything Is Better With You \- Radio Edit](https://open.spotify.com/track/3KovJiXtwyvJSWlNDuZmzy) | [Carista](https://open.spotify.com/artist/7HbRQEEsvAKurr1v8YjwzZ) | [Everything Is Better With You](https://open.spotify.com/album/71KC75nNQIo00Tgh1kd7Zl) | 4:09 |
 | 20 | [lucky2](https://open.spotify.com/track/2zljh354j3qDj79AUyLa1t) | [Fcukers](https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO), [Cassius](https://open.spotify.com/artist/4sf3QZW8a3xZ14IGsOAzoy), [Uffie](https://open.spotify.com/artist/2s6lxOYvvCvzpHtd3VyuMj) | [lucky2](https://open.spotify.com/album/4TRz8ccRvu3wXia4wwgDUX) | 3:05 |
 | 21 | [Cosmic Stardust Disco](https://open.spotify.com/track/31X8qgmoxhJKbWSPr6kbg1) | [Purple Disco Machine](https://open.spotify.com/artist/2WBJQGf1bT1kxuoqziH5g4) | [Cosmic Stardust Disco](https://open.spotify.com/album/0lWWAKcsXbljgE3agQ8OoG) | 4:05 |

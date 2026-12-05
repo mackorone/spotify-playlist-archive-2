@@ -4,7 +4,7 @@
 
 > Fold time and space through sound to reach imaginary universes.
 
-452 songs - 1 day 16 hr 33 min
+453 songs - 1 day 16 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -99,6 +99,7 @@
 | [Crimes of the Future](https://open.spotify.com/track/4xumyW5ML8uOvZmDsc8rHL) | [Howard Shore](https://open.spotify.com/artist/0OcclcP5o8VKH2TRqSY2A7) | [Crimes of the Future \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1KKkhpn8G1lPj6bmb1qMhe) | 2:10 | 2023-01-04 |  |
 | [Cybernaut](https://open.spotify.com/track/5zYhAOp5es0F7P8P7XFGUb) | [Tonto's Expanding Head Band](https://open.spotify.com/artist/1EAuonSn6FGXejwZS6EU9Z) | [Zero Time](https://open.spotify.com/album/0MaUdz9RPBFN22IgC95cMk) | 4:31 | 2021-02-25 | 2021-03-22 |
 | [Dance of Seasons](https://open.spotify.com/track/7Ikb6ccHVKwhmafzmpQFSN) | [The Album Leaf](https://open.spotify.com/artist/02uPe16VFxPaiueQsPEDkE) | [Dance of Seasons](https://open.spotify.com/album/08Z5Fkweh6PZirP9LVfnbr) | 7:02 | 2025-06-19 |  |
+| [Day Books](https://open.spotify.com/track/4U7X9u909vksOtejOVsFA7) | [Olivier Alary](https://open.spotify.com/artist/7tg7utIvViIXxA4zi0vl2t) | [Measures for a Funeral \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7zW1fVZHUjYE4zhbg9rsGS) | 5:07 | 2026-12-04 |  |
 | [Dead Skin Cells](https://open.spotify.com/track/27W7GHUgfezHQ8krRZUfeX) | [The Future Sound Of London](https://open.spotify.com/artist/2qhmNI4ZHPpeDutdg473Z3) | [Lifeforms](https://open.spotify.com/album/0UcHfoo7KMso767JwePBMh) | 6:50 | 2020-07-07\* | 2025-09-06 |
 | [Debris](https://open.spotify.com/track/0Q7rAIKYY7wM0bxBuFJwGb) | [Steven Price](https://open.spotify.com/artist/3sw7CBftCnflJN8HQiUNmK) | [Gravity \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/74wV2lmFaeLdSny2CU7EQw) | 4:24 | 2021-02-27 | 2025-09-06 |
 | [Deep Distance](https://open.spotify.com/track/2cRQA17KKBy0pklGxGZ699) | [Ashra](https://open.spotify.com/artist/4qzIpmopZ2KVodpmw7uJKe) | [New Age Of Earth](https://open.spotify.com/album/5mzjUmksmRKYZ3WvzAGaA1) | 5:49 | 2020-08-23 |  |

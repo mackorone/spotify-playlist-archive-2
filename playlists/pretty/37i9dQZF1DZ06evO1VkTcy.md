@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1VkTcy.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 22,376 likes - 50 songs - 3 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 22,373 likes - 50 songs - 3 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1VkTcy.md) - [plain]
 | 49 | [Ele Me Falou](https://open.spotify.com/track/5OHyVyyjFInvuuBeupT7c5) | [BUDAH](https://open.spotify.com/artist/08zSkHjCY3ypH4gdBVHWgO), [Lourena](https://open.spotify.com/artist/3jLj1sAQaEpLpktyJmyGIh) | [Ele Me Falou](https://open.spotify.com/album/1ZcPayaQioWQ4DRcJUqJoh) | 3:29 |
 | 50 | [Poesia Acústica \#9: Melhor Forma \- LOCOS Remix](https://open.spotify.com/track/7z3OQBFYClg9rHbUX2o0yQ) | [LOCOS](https://open.spotify.com/artist/5hj8WfJMICGwPJlihxIpmE), [Salve Malak](https://open.spotify.com/artist/7zxFc10N9BP2lg73b8cwZ0), [Lourena](https://open.spotify.com/artist/3jLj1sAQaEpLpktyJmyGIh) | [Poesia Acústica \#9: Melhor Forma \(LOCOS Remix\)](https://open.spotify.com/album/0T25XNwakPTqyCio9TaeKJ) | 1:53 |
 
-Snapshot ID: `aw9fgAAAAADNxFQuMMdB84BjbczU3qhY`
+Snapshot ID: `axCxAAAAAABwUDXUmsqvKuJHYYEd1kQm`

@@ -2,16 +2,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5hrSNdL1ktS.md) - [plain]
 
 ### [Reggaetón Mexa ](https://open.spotify.com/playlist/37i9dQZF1DX5hrSNdL1ktS)
 
-> Mi gusto, mi estilo mi flow, puro perreo Mexa, bebé 🍑 El Malilla, De La Ghetto y Jowell bufando
+> Mi gusto, mi estilo mi flow, puro perreo Mexa, bebé 🍑 Yeri Mua y Emi Blue bufando
 
-[Spotify](https://open.spotify.com/user/spotify) - 503,941 likes - 69 songs - 3 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 504,116 likes - 69 songs - 3 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Maniática](https://open.spotify.com/track/49PGN1jRbJ2Qk2izoGzv5r) | [El Malilla](https://open.spotify.com/artist/6BV37tKh6pY97mnNdTCzly), [De La Ghetto](https://open.spotify.com/artist/3EiLUeyEcA6fbRPSHkG5kb), [Jowell](https://open.spotify.com/artist/6TASDj2ogOKQptnxgEvrcP), [Dj Hate](https://open.spotify.com/artist/0CE9Pp45uCrBkCsL4COjfS) | [Maniática](https://open.spotify.com/album/5x5ftt025tns3yVYImwuwI) | 3:20 |
-| 2 | [altafarra\_remix](https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla), [La Obsesion](https://open.spotify.com/artist/16xTQXyj7LORVb9kupiE1y) | [altafarra\_remix](https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX) | 2:38 |
-| 3 | [Suzuki \(from GTAVI: The Album\)](https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT) | [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Suzuki \(from GTAVI: The Album\)](https://open.spotify.com/album/3hKreIX64Q2003E8m74Plp) | 1:51 |
-| 4 | [Chicas Superpoderosas](https://open.spotify.com/track/64ut6dUBVdMtYJurIxydDz) | [Yeri Mua](https://open.spotify.com/artist/2Atk4SWx7daQtItQBa735M), [Emi Blue](https://open.spotify.com/artist/5PqJ1FTbrF7vML9bDQjZ6U) | [Las P\*tas Aman También \(Deluxe\)](https://open.spotify.com/album/1zbSfhn82TrbvvvxsNDTtg) | 2:29 |
+| 1 | [Chicas Superpoderosas](https://open.spotify.com/track/64ut6dUBVdMtYJurIxydDz) | [Yeri Mua](https://open.spotify.com/artist/2Atk4SWx7daQtItQBa735M), [Emi Blue](https://open.spotify.com/artist/5PqJ1FTbrF7vML9bDQjZ6U) | [Las P\*tas Aman También \(Deluxe\)](https://open.spotify.com/album/1zbSfhn82TrbvvvxsNDTtg) | 2:29 |
+| 2 | [Maniática](https://open.spotify.com/track/49PGN1jRbJ2Qk2izoGzv5r) | [El Malilla](https://open.spotify.com/artist/6BV37tKh6pY97mnNdTCzly), [De La Ghetto](https://open.spotify.com/artist/3EiLUeyEcA6fbRPSHkG5kb), [Jowell](https://open.spotify.com/artist/6TASDj2ogOKQptnxgEvrcP), [Dj Hate](https://open.spotify.com/artist/0CE9Pp45uCrBkCsL4COjfS) | [Maniática](https://open.spotify.com/album/5x5ftt025tns3yVYImwuwI) | 3:20 |
+| 3 | [altafarra\_remix](https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla), [La Obsesion](https://open.spotify.com/artist/16xTQXyj7LORVb9kupiE1y) | [altafarra\_remix](https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX) | 2:38 |
+| 4 | [Suzuki \(from GTAVI: The Album\)](https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT) | [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Suzuki \(from GTAVI: The Album\)](https://open.spotify.com/album/3hKreIX64Q2003E8m74Plp) | 1:51 |
 | 5 | [Olimpo](https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N) | [Neton Vega](https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa), [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt) | [Olimpo](https://open.spotify.com/album/4vIpcjWLlMwyEdZsC1BKv3) | 2:29 |
 | 6 | [credo](https://open.spotify.com/track/4KF3DZhlrnDCqcpvEz65yi) | [Riosse](https://open.spotify.com/artist/2j5iC8hR6INKeqJ2D1Zjiv) | [yahacefaltaálbum](https://open.spotify.com/album/3yF9BJzmB0PwqJjdRWkxRS) | 2:44 |
 | 7 | [BiRaU](https://open.spotify.com/track/0oUFOehpRW8ZUfwzQL1PDm) | [BLONDI](https://open.spotify.com/artist/64GIAsb5lyLCJlF5oouIMc), [xosa](https://open.spotify.com/artist/4qSk9MT1h4mKVB1cVLvGpK), [elakkka](https://open.spotify.com/artist/2ovQecRjUZ8mmjcj9hHRLJ) | [BiRaU](https://open.spotify.com/album/6jfP42l7SwSt5tBbmRTaiV) | 2:19 |
@@ -78,4 +78,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5hrSNdL1ktS.md) - [plain]
 | 68 | [Te Amo y Me Amas](https://open.spotify.com/track/1zcpINZGUYXn2dzO1QSlUo) | [Ian Cordova](https://open.spotify.com/artist/69DtJEq8LQ02KB06wynzuh) | [Linda Mujer](https://open.spotify.com/album/5T8dK0xt8rYynYjnKbPFAO) | 3:31 |
 | 69 | [Mami Tú](https://open.spotify.com/track/4jhDnHwl6llj46pzUuaON3) | [El Malilla](https://open.spotify.com/artist/6BV37tKh6pY97mnNdTCzly), [Maury](https://open.spotify.com/artist/7LRYPLE0QYC8JeRWmFnGyg) | [Mami Tú](https://open.spotify.com/album/3POL8ItQV6sUjrGBLbONMa) | 2:43 |
 
-Snapshot ID: `AAAAAAcJ7QoiBLqC9ZGVe5dkH8RwC3ju`
+Snapshot ID: `AAAAAFeIDZcxG3CPxDNBrhEPW4iVn2Fv`

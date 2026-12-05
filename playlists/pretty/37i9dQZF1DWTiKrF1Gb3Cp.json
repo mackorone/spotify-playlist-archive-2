@@ -1,6 +1,6 @@
 {
   "description": "Musicaliza tu sesi\u00f3n de videojuegos con estos versos de barrio.",
-  "num_followers": 259270,
+  "num_followers": 259298,
   "original_name": "Gaming Belic\u00f3n",
   "owner": {
     "name": "Spotify",
@@ -543,26 +543,6 @@
     {
       "added_at": "2026-12-04 06:00:29",
       "album": {
-        "name": "Romstar",
-        "url": "https://open.spotify.com/album/2nQ3FI7rCyPAKmwQIMMEu9"
-      },
-      "artists": [
-        {
-          "name": "Angel Almaguer",
-          "url": "https://open.spotify.com/artist/2jF8vkWrLA8GPPwMcnvhSr"
-        },
-        {
-          "name": "Omar Camacho",
-          "url": "https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ"
-        }
-      ],
-      "duration_ms": 184500,
-      "name": "Romstar",
-      "url": "https://open.spotify.com/track/6jgmFf28xTkAVBWzciMD8C"
-    },
-    {
-      "added_at": "2026-12-04 06:00:29",
-      "album": {
         "name": "Mi Vida Mi Muerte",
         "url": "https://open.spotify.com/album/338NDGMHtB4t5mp8RhMnh3"
       },
@@ -579,6 +559,26 @@
       "duration_ms": 171322,
       "name": "CDN",
       "url": "https://open.spotify.com/track/7bD15mHXz7Ws9pMzHOqtkp"
+    },
+    {
+      "added_at": "2026-12-04 06:00:29",
+      "album": {
+        "name": "Romstar",
+        "url": "https://open.spotify.com/album/2nQ3FI7rCyPAKmwQIMMEu9"
+      },
+      "artists": [
+        {
+          "name": "Angel Almaguer",
+          "url": "https://open.spotify.com/artist/2jF8vkWrLA8GPPwMcnvhSr"
+        },
+        {
+          "name": "Omar Camacho",
+          "url": "https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ"
+        }
+      ],
+      "duration_ms": 184500,
+      "name": "Romstar",
+      "url": "https://open.spotify.com/track/6jgmFf28xTkAVBWzciMD8C"
     },
     {
       "added_at": "2026-12-04 06:00:29",
