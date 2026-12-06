@@ -1,6 +1,6 @@
 {
   "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Jan Marczewski, Hugo Tarres",
-  "num_followers": 26868,
+  "num_followers": 26865,
   "original_name": "up next",
   "owner": {
     "name": "Spotify",
@@ -355,22 +355,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "DESZCZOWE DNI",
-        "url": "https://open.spotify.com/album/2pf5ReLVqOuttfhzAr4g4j"
-      },
-      "artists": [
-        {
-          "name": "FANKA",
-          "url": "https://open.spotify.com/artist/5wUmzMcZxXPMi2qpddL0wg"
-        }
-      ],
-      "duration_ms": 170769,
-      "name": "DESZCZOWE DNI",
-      "url": "https://open.spotify.com/track/0orsG9bSOEiG0EDB6ujAEU"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "Jak z gwiazd",
         "url": "https://open.spotify.com/album/1w9O9JUJ2yUfJEV631wVB9"
       },
@@ -383,6 +367,22 @@
       "duration_ms": 186923,
       "name": "Jak z gwiazd",
       "url": "https://open.spotify.com/track/36t70DEVEIoJbtghud7dMI"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "DESZCZOWE DNI",
+        "url": "https://open.spotify.com/album/2pf5ReLVqOuttfhzAr4g4j"
+      },
+      "artists": [
+        {
+          "name": "FANKA",
+          "url": "https://open.spotify.com/artist/5wUmzMcZxXPMi2qpddL0wg"
+        }
+      ],
+      "duration_ms": 170769,
+      "name": "DESZCZOWE DNI",
+      "url": "https://open.spotify.com/track/0orsG9bSOEiG0EDB6ujAEU"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -571,6 +571,26 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "K\u0141Y",
+        "url": "https://open.spotify.com/album/0gBfQxg1G3fgAs72KGlD0w"
+      },
+      "artists": [
+        {
+          "name": "Szaran",
+          "url": "https://open.spotify.com/artist/46O01Gw9HMk3vQtS9VvyGG"
+        },
+        {
+          "name": "emi",
+          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
+        }
+      ],
+      "duration_ms": 210333,
+      "name": "JA TE\u017b T\u0118SKNI\u0118",
+      "url": "https://open.spotify.com/track/05VydZjroCOfEm3KYUDn3z"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "To zabola\u0142o",
         "url": "https://open.spotify.com/album/0q568p4Sn8OPCA1J9Y8vnn"
       },
@@ -603,26 +623,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "K\u0141Y",
-        "url": "https://open.spotify.com/album/0gBfQxg1G3fgAs72KGlD0w"
-      },
-      "artists": [
-        {
-          "name": "Szaran",
-          "url": "https://open.spotify.com/artist/46O01Gw9HMk3vQtS9VvyGG"
-        },
-        {
-          "name": "emi",
-          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
-        }
-      ],
-      "duration_ms": 210333,
-      "name": "JA TE\u017b T\u0118SKNI\u0118",
-      "url": "https://open.spotify.com/track/05VydZjroCOfEm3KYUDn3z"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "MAM TO",
         "url": "https://open.spotify.com/album/4bJQIeloOH45HRwjWvn7xn"
       },
@@ -643,22 +643,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "A2",
-        "url": "https://open.spotify.com/album/1j4NyStUaoif2pPqvC7NYB"
-      },
-      "artists": [
-        {
-          "name": "Carla Fernandes",
-          "url": "https://open.spotify.com/artist/2PowY1osU1K9Qa8d1fn0PF"
-        }
-      ],
-      "duration_ms": 195000,
-      "name": "A2",
-      "url": "https://open.spotify.com/track/2Rp3DxWW6buNBK55yJGlDa"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "365 widok\u00f3w na przysz\u0142o\u015b\u0107",
         "url": "https://open.spotify.com/album/5Dxrh7sIALavUQhIyGHLjq"
       },
@@ -671,6 +655,22 @@
       "duration_ms": 215000,
       "name": "365 widok\u00f3w na przysz\u0142o\u015b\u0107",
       "url": "https://open.spotify.com/track/03ZOrxyNE9Bo9CVGCpNwDc"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "A2",
+        "url": "https://open.spotify.com/album/1j4NyStUaoif2pPqvC7NYB"
+      },
+      "artists": [
+        {
+          "name": "Carla Fernandes",
+          "url": "https://open.spotify.com/artist/2PowY1osU1K9Qa8d1fn0PF"
+        }
+      ],
+      "duration_ms": 195000,
+      "name": "A2",
+      "url": "https://open.spotify.com/track/2Rp3DxWW6buNBK55yJGlDa"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -831,18 +831,18 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "To nie koniec",
-        "url": "https://open.spotify.com/album/6IZLvM2ka8uyD2IeZTmytD"
+        "name": "__21__",
+        "url": "https://open.spotify.com/album/1b4qo22PIVnuxnD3BwjLQh"
       },
       "artists": [
         {
-          "name": "Marcin Maciejczak",
-          "url": "https://open.spotify.com/artist/36rjKqx3uW0369RwfIbGj2"
+          "name": "kubera",
+          "url": "https://open.spotify.com/artist/5VGm5Wvwd5NO7uoYvQcKGw"
         }
       ],
-      "duration_ms": 181547,
-      "name": "To nie koniec",
-      "url": "https://open.spotify.com/track/6ZDloO00D9Ir8p8nU90y8Y"
+      "duration_ms": 143200,
+      "name": "__21__",
+      "url": "https://open.spotify.com/track/6vP6lWqFnY2Mp6GqQKrddI"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -863,18 +863,18 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "__21__",
-        "url": "https://open.spotify.com/album/1b4qo22PIVnuxnD3BwjLQh"
+        "name": "To nie koniec",
+        "url": "https://open.spotify.com/album/6IZLvM2ka8uyD2IeZTmytD"
       },
       "artists": [
         {
-          "name": "kubera",
-          "url": "https://open.spotify.com/artist/5VGm5Wvwd5NO7uoYvQcKGw"
+          "name": "Marcin Maciejczak",
+          "url": "https://open.spotify.com/artist/36rjKqx3uW0369RwfIbGj2"
         }
       ],
-      "duration_ms": 143200,
-      "name": "__21__",
-      "url": "https://open.spotify.com/track/6vP6lWqFnY2Mp6GqQKrddI"
+      "duration_ms": 181547,
+      "name": "To nie koniec",
+      "url": "https://open.spotify.com/track/6ZDloO00D9Ir8p8nU90y8Y"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -899,6 +899,22 @@
       "duration_ms": 160000,
       "name": "cisza",
       "url": "https://open.spotify.com/track/4C0HV53u6x8EeDBvSN1JKt"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "A co je\u015bli",
+        "url": "https://open.spotify.com/album/4YvuRqa9HwEMJOpZaqV3lD"
+      },
+      "artists": [
+        {
+          "name": "Natalia Zast\u0119pa",
+          "url": "https://open.spotify.com/artist/7bXYYWnAtHMVj0lSOHryno"
+        }
+      ],
+      "duration_ms": 218096,
+      "name": "A co je\u015bli",
+      "url": "https://open.spotify.com/track/0bgUWNUzCMj9PTo2OgQjjm"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -959,22 +975,6 @@
       "duration_ms": 176500,
       "name": "Presja",
       "url": "https://open.spotify.com/track/2pmb9sfLcHPC0Eouk5zb6y"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "A co je\u015bli",
-        "url": "https://open.spotify.com/album/4YvuRqa9HwEMJOpZaqV3lD"
-      },
-      "artists": [
-        {
-          "name": "Natalia Zast\u0119pa",
-          "url": "https://open.spotify.com/artist/7bXYYWnAtHMVj0lSOHryno"
-        }
-      ],
-      "duration_ms": 218096,
-      "name": "A co je\u015bli",
-      "url": "https://open.spotify.com/track/0bgUWNUzCMj9PTo2OgQjjm"
     },
     {
       "added_at": "2026-12-03 23:01:51",

@@ -159706,7 +159706,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 229148,
       "name": "Perfect",
       "url": "https://open.spotify.com/track/3aLDkLDk8ef2va9Lpg23hD"
@@ -177282,6 +177282,24 @@
       "duration_ms": 125004,
       "name": "Season One",
       "url": "https://open.spotify.com/track/5RExNfLho0l9WtHNXpAiof"
+    },
+    {
+      "album": {
+        "name": "(I Should Probably Let You Go)",
+        "url": "https://open.spotify.com/album/0a8c4VfrrGl6RjfbXBlhe2"
+      },
+      "artists": [
+        {
+          "name": "salem ilese",
+          "url": "https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181395,
+      "name": "Seasonal Flavor",
+      "url": "https://open.spotify.com/track/4haKTXTBD8QxGIscNiHxN3"
     },
     {
       "album": {

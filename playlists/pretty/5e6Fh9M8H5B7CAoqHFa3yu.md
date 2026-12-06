@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 2,974 songs - 7 day 4 hr 21 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 2,986 songs - 7 day 4 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -2982,5 +2982,17 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 2972 | [from the beginning please!](https://open.spotify.com/track/3vsIJOUkRxj3AifMpSTcoG) | [Zapfhahnparty](https://open.spotify.com/artist/2oyb5tx0uO28TzbIFUh9Ak) | [CRAZYYYY](https://open.spotify.com/album/1tSMR83Ulydaac8YBomVS8) | 1:39 |
 | 2973 | [C'è La Fortuna Fra Noi](https://open.spotify.com/track/3XPbXEeBxdzkVivjqkIlfU) | [Fabrizio Urbani](https://open.spotify.com/artist/2pQiqp2nTCDI4JnPgxGbIN) | [C'è La Fortuna Fra Noi](https://open.spotify.com/album/2U4w6kIFtEXOVk7CDZREML) | 4:15 |
 | 2974 | [Wistful Winter](https://open.spotify.com/track/3ONAWsMQrr6u2CaNlIq43h) | [CozyCorner](https://open.spotify.com/artist/6NbAmKbYssuR5149X0EtX4) | [Wistful Winter](https://open.spotify.com/album/5QYW7uJg05wg1uVYWvWvIj) | 2:52 |
+| 2975 | [FIRST](https://open.spotify.com/track/0RIeOtdRsHRGEoJ6PjoGEX) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 3:49 |
+| 2976 | [55](https://open.spotify.com/track/0mlhDL6DIX5p5IennG2mRe) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 3:47 |
+| 2977 | [Cave Spring Hollow](https://open.spotify.com/track/3Bttf2Qfd4zP17u9juw5ts) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 2:49 |
+| 2978 | [In God We Trust](https://open.spotify.com/track/7dRuiBjT0mWylJglVZTjlc) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 2:54 |
+| 2979 | [Tomorrow](https://open.spotify.com/track/6VYOpLoMqvUjo1cXlUtVOs) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 2:39 |
+| 2980 | [Never Let It Loose](https://open.spotify.com/track/1sVg8wRnmqUaWOXWAAxgb5) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 2:57 |
+| 2981 | [Boots on Fire](https://open.spotify.com/track/0HN6ifIhLqddYKYYiE2qeI) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 3:02 |
+| 2982 | [SweetWater 420](https://open.spotify.com/track/1CjvaZDbojlPerLu6ye64D) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 3:08 |
+| 2983 | [I'm Gonna Stand all Night](https://open.spotify.com/track/5rYIKvGlEJzK5Xe2h40vQZ) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 3:39 |
+| 2984 | [Losing My Mind \(Beyond the whole world\)](https://open.spotify.com/track/02eydsRL4YgohYQ0yXoaGN) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 3:03 |
+| 2985 | [Tasunka Spirit](https://open.spotify.com/track/658tr6USfZU71vtIaPY4rt) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 3:12 |
+| 2986 | [Country Christmas Line Dance \(Jingle Bells\)](https://open.spotify.com/track/2KbCxJVRijjRZcR6WKvsK8) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 2:49 |
 
-Snapshot ID: `AAAMdh4bBR+xvcPzSM7LQ+S6dBHQ1nCA`
+Snapshot ID: `AAAMd/hgAJY+y1mxF8OMIztUCJ8/LsJt`

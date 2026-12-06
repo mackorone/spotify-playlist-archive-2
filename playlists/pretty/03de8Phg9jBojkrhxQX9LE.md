@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/03de8Phg9jBojkrhxQX9LE.md) - [plain]
 
 > New music picks every Friday from your friends at Brownies &amp; Lemonade
 
-[Brownies & Lemonade](https://open.spotify.com/user/browniesandlemonade) - 22,282 likes - 151 songs - 8 hr 47 min
+[Brownies & Lemonade](https://open.spotify.com/user/browniesandlemonade) - 22,281 likes - 151 songs - 8 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -107,7 +107,7 @@ pretty - [cumulative](/playlists/cumulative/03de8Phg9jBojkrhxQX9LE.md) - [plain]
 | 97 | [About To Go Down](https://open.spotify.com/track/5t8vXd0wAZJZAADeEsnki1) | [AC Slater](https://open.spotify.com/artist/6EqFMCnVGBRNmwPlk2f3Uc), [Lemtom](https://open.spotify.com/artist/2B9xp0rpwFz5TON2ZSSKEF) | [About To Go Down](https://open.spotify.com/album/38lTTPvjLiqOAteI6qiqdg) | 3:50 |
 | 98 | [STANCE](https://open.spotify.com/track/07N20TkgjjdE9swKUVFX6d) | [Fabian Mazur](https://open.spotify.com/artist/5BBBDm18Y0TCRXZggaOnZG) | [STANCE](https://open.spotify.com/album/3nNH2pS87D2vO4RQSW4oKt) | 2:30 |
 | 99 | [energy vampire](https://open.spotify.com/track/4f6dwIRBSpJfZ8T3TScunZ) | [Knoir](https://open.spotify.com/artist/7Knv331TlVGpUA1vRMZxZW) | [Receiver Effect EP](https://open.spotify.com/album/3DCviOvgSrKfBTqY3dx2aP) | 3:56 |
-| 100 | [robert](https://open.spotify.com/track/0S12ej0VG51svKWuDLaufO) | [TYNAN](https://open.spotify.com/artist/5oiSxivTCIoOk5UlMSwzWM), [SampliFire](https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa) | [robert](https://open.spotify.com/album/0s6J0SINRDqwtfEZXWZvV9) | 3:44 |
+| 100 | [robert](https://open.spotify.com/track/0S12ej0VG51svKWuDLaufO) | [TYNAN](https://open.spotify.com/artist/5oiSxivTCIoOk5UlMSwzWM), [Samplifire](https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa) | [robert](https://open.spotify.com/album/0s6J0SINRDqwtfEZXWZvV9) | 3:44 |
 | 101 | [DIESEL](https://open.spotify.com/track/3AMmDDuMl77vUgOvI4LNaS) | [Modeselektor](https://open.spotify.com/artist/2jYMYP2SVifgmzNRQJx3SJ), [Flowdan](https://open.spotify.com/artist/07CimrZi5vs9iEao47TNQ4) | [DIESEL](https://open.spotify.com/album/1njH1HOM7ktaY1H7jxbXTB) | 3:24 |
 | 102 | [BODYCHECK](https://open.spotify.com/track/4aHc14cAD8RSYKo72QbkXw) | [Afriqua](https://open.spotify.com/artist/4x9k6DMgS8vPNv48Yol5Kp), [A\-Trak](https://open.spotify.com/artist/3TaUSUXn41GixL7zbvrIDt) | [BODYCHECK](https://open.spotify.com/album/0w0FdpbjKd57gZHoXR05rG) | 3:28 |
 | 103 | [bymyside](https://open.spotify.com/track/7nWUQmrnIGAmrI18BrkR74) | [Ookay](https://open.spotify.com/artist/1HQGhla3VNj1dBmKTtVT2t), [Noël Tsoukalas](https://open.spotify.com/artist/0PvIcAWobQpFtDa8XwVlrA) | [bymyside](https://open.spotify.com/album/5tFbBdnpWUijbmAYWmU9sn) | 2:49 |

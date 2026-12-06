@@ -284,7 +284,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-23",
+      "date_removed": null,
       "duration_ms": 189964,
       "name": "All My Partnas (feat. Future, Young Thug & Rylo Rodriguez)",
       "url": "https://open.spotify.com/track/4bZoNVFloslp1MJSugAXdH"
@@ -1258,7 +1258,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 138326,
       "name": "From The Back",
       "url": "https://open.spotify.com/track/7etwQjxoa1drpEPn5UsGgG"
@@ -1780,6 +1780,24 @@
       "duration_ms": 225533,
       "name": "Me or Sum (feat. Future & Lil Baby)",
       "url": "https://open.spotify.com/track/2HHLfzE7PkljuqyYU4vwmh"
+    },
+    {
+      "album": {
+        "name": "FRESH (Deluxe)",
+        "url": "https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP"
+      },
+      "artists": [
+        {
+          "name": "Lil Baby",
+          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210054,
+      "name": "Most Highest",
+      "url": "https://open.spotify.com/track/6gjEK2dfUFIEmq1rrQEmO8"
     },
     {
       "album": {
@@ -2438,7 +2456,7 @@
       ],
       "date_added": "2026-08-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 224137,
       "name": "Promises (feat. Lil Baby)",
       "url": "https://open.spotify.com/track/4JfHLSkVCxcJOq0179Se7a"

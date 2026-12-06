@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 351383,
+  "num_followers": 351401,
   "original_name": "This Is Chalino Sanchez",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAADIeZpFPE1epc+Dwa4fsDyB",
+  "snapshot_id": "axICgAAAAAA4qjiKqkB83XLRDoL9vCEP",
   "tracks": [
     {
       "added_at": null,
@@ -275,26 +275,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Alma Enamorada",
-        "url": "https://open.spotify.com/album/0MKsMtUgIIJ0ITShmUqs8M"
-      },
-      "artists": [
-        {
-          "name": "Chalino Sanchez",
-          "url": "https://open.spotify.com/artist/7u9m43vPVTERaALXXOzrRq"
-        },
-        {
-          "name": "Los Amables Del Norte",
-          "url": "https://open.spotify.com/artist/7r1Ecc2TAxhyLeGac53N6K"
-        }
-      ],
-      "duration_ms": 180025,
-      "name": "Armando Aguirre",
-      "url": "https://open.spotify.com/track/1DKgGGbLAkBCOVDZZLFvSD"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Chalino S\u00e1nchez y Cornelio Reyna, Vol. 2",
         "url": "https://open.spotify.com/album/4pxNYjILuiD9ro6cwrfjT8"
       },
@@ -311,6 +291,26 @@
       "duration_ms": 142942,
       "name": "Ya Despu\u00e9s De Muerto",
       "url": "https://open.spotify.com/track/7tPNa5HXOyvTrE5Pp1wsmu"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Alma Enamorada",
+        "url": "https://open.spotify.com/album/0MKsMtUgIIJ0ITShmUqs8M"
+      },
+      "artists": [
+        {
+          "name": "Chalino Sanchez",
+          "url": "https://open.spotify.com/artist/7u9m43vPVTERaALXXOzrRq"
+        },
+        {
+          "name": "Los Amables Del Norte",
+          "url": "https://open.spotify.com/artist/7r1Ecc2TAxhyLeGac53N6K"
+        }
+      ],
+      "duration_ms": 180025,
+      "name": "Armando Aguirre",
+      "url": "https://open.spotify.com/track/1DKgGGbLAkBCOVDZZLFvSD"
     },
     {
       "added_at": null,
@@ -467,26 +467,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Adi\u00f3s A Chalino",
-        "url": "https://open.spotify.com/album/1bNgOfg4GnCmHoF52wdVVF"
-      },
-      "artists": [
-        {
-          "name": "Chalino Sanchez",
-          "url": "https://open.spotify.com/artist/7u9m43vPVTERaALXXOzrRq"
-        },
-        {
-          "name": "Los Amables Del Norte",
-          "url": "https://open.spotify.com/artist/7r1Ecc2TAxhyLeGac53N6K"
-        }
-      ],
-      "duration_ms": 190450,
-      "name": "Carta De Luto",
-      "url": "https://open.spotify.com/track/1Z3kGH4Gr3QHeEjloB4GHQ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Los Inmortales Con Banda Sinaloense la Coste\u00f1a",
         "url": "https://open.spotify.com/album/5xDumL5f2U4Ap03PT9abHm"
       },
@@ -503,6 +483,26 @@
       "duration_ms": 153260,
       "name": "La Ametralladora",
       "url": "https://open.spotify.com/track/3PxXYyuia1H33DOw7EMuWz"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Adi\u00f3s A Chalino",
+        "url": "https://open.spotify.com/album/1bNgOfg4GnCmHoF52wdVVF"
+      },
+      "artists": [
+        {
+          "name": "Chalino Sanchez",
+          "url": "https://open.spotify.com/artist/7u9m43vPVTERaALXXOzrRq"
+        },
+        {
+          "name": "Los Amables Del Norte",
+          "url": "https://open.spotify.com/artist/7r1Ecc2TAxhyLeGac53N6K"
+        }
+      ],
+      "duration_ms": 190450,
+      "name": "Carta De Luto",
+      "url": "https://open.spotify.com/track/1Z3kGH4Gr3QHeEjloB4GHQ"
     },
     {
       "added_at": null,
@@ -831,6 +831,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "El Pela Vacas (Remastered 2025)",
+        "url": "https://open.spotify.com/album/3kqaoP6prh0lMtb9VtPbVV"
+      },
+      "artists": [
+        {
+          "name": "Chalino Sanchez",
+          "url": "https://open.spotify.com/artist/7u9m43vPVTERaALXXOzrRq"
+        }
+      ],
+      "duration_ms": 191906,
+      "name": "Dinast\u00eda de los Ochoa - Remastered 2025",
+      "url": "https://open.spotify.com/track/72lurftDROYvnKSIzgQPwn"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Chalino S\u00e1nchez Con Banda Brava",
         "url": "https://open.spotify.com/album/3m1i4eksY9hyC35jgnuRiF"
       },
@@ -847,22 +863,6 @@
       "duration_ms": 212613,
       "name": "Rigo Coria",
       "url": "https://open.spotify.com/track/6j3HK6QW74vBoIYmzWYrQz"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "El Pela Vacas (Remastered 2025)",
-        "url": "https://open.spotify.com/album/3kqaoP6prh0lMtb9VtPbVV"
-      },
-      "artists": [
-        {
-          "name": "Chalino Sanchez",
-          "url": "https://open.spotify.com/artist/7u9m43vPVTERaALXXOzrRq"
-        }
-      ],
-      "duration_ms": 191906,
-      "name": "Dinast\u00eda de los Ochoa - Remastered 2025",
-      "url": "https://open.spotify.com/track/72lurftDROYvnKSIzgQPwn"
     },
     {
       "added_at": null,

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 1435,
+  "num_followers": 1436,
   "original_name": "This Is Danny Felix",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axCxAAAAAAACxkk2LagPkEB+/Q7ssU6g",
+  "snapshot_id": "axICgAAAAAD1iVXVGJxXfHzfyjgwTgW9",
   "tracks": [
     {
       "added_at": null,
@@ -147,22 +147,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "VIDA VIVIDA",
-        "url": "https://open.spotify.com/album/0d14JLjRXYMyhQZmohnKAH"
-      },
-      "artists": [
-        {
-          "name": "Danny Felix",
-          "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
-        }
-      ],
-      "duration_ms": 232659,
-      "name": "VIDA VIVIDA",
-      "url": "https://open.spotify.com/track/7u1o2hMzdGaH5Quj4eQsYf"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Fiesta Privada Desde El 602 (En Vivo)",
         "url": "https://open.spotify.com/album/2BMdhDB0AwzTxRoo8EQ2Te"
       },
@@ -175,6 +159,22 @@
       "duration_ms": 143813,
       "name": "Beretta (De Los Cerros La Escuela) - En Vivo",
       "url": "https://open.spotify.com/track/5ryP0nQEAl9uMrfmADVSgv"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "VIDA VIVIDA",
+        "url": "https://open.spotify.com/album/0d14JLjRXYMyhQZmohnKAH"
+      },
+      "artists": [
+        {
+          "name": "Danny Felix",
+          "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
+        }
+      ],
+      "duration_ms": 232659,
+      "name": "VIDA VIVIDA",
+      "url": "https://open.spotify.com/track/7u1o2hMzdGaH5Quj4eQsYf"
     },
     {
       "added_at": null,
@@ -215,22 +215,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "LUCES ROJAS",
-        "url": "https://open.spotify.com/album/3CI0ljFulRHYlDHBv4vV7O"
-      },
-      "artists": [
-        {
-          "name": "Danny Felix",
-          "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
-        }
-      ],
-      "duration_ms": 174089,
-      "name": "LUCES ROJAS",
-      "url": "https://open.spotify.com/track/32VUH1c2xPjccfAEM8VwtP"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Fiesta Privada Desde El 602 (En Vivo)",
         "url": "https://open.spotify.com/album/2BMdhDB0AwzTxRoo8EQ2Te"
       },
@@ -243,6 +227,22 @@
       "duration_ms": 202452,
       "name": "Disfruto Lo Malo - En Vivo",
       "url": "https://open.spotify.com/track/1geW1av0p8JpwONb9HVGPv"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "LUCES ROJAS",
+        "url": "https://open.spotify.com/album/3CI0ljFulRHYlDHBv4vV7O"
+      },
+      "artists": [
+        {
+          "name": "Danny Felix",
+          "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
+        }
+      ],
+      "duration_ms": 174089,
+      "name": "LUCES ROJAS",
+      "url": "https://open.spotify.com/track/32VUH1c2xPjccfAEM8VwtP"
     },
     {
       "added_at": null,
@@ -291,22 +291,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Chiclona",
-        "url": "https://open.spotify.com/album/3kZt0wob9pCSTNDVcNt5Ue"
-      },
-      "artists": [
-        {
-          "name": "Danny Felix",
-          "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
-        }
-      ],
-      "duration_ms": 152875,
-      "name": "Chiclona",
-      "url": "https://open.spotify.com/track/36tSNlKEoGe7Wwb6PKRgc9"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Fiesta Privada Desde El 602 (En Vivo)",
         "url": "https://open.spotify.com/album/2BMdhDB0AwzTxRoo8EQ2Te"
       },
@@ -319,6 +303,22 @@
       "duration_ms": 247229,
       "name": "30 Cartas - En Vivo",
       "url": "https://open.spotify.com/track/0GVN5krhhtWiyBmZaUZpD5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Chiclona",
+        "url": "https://open.spotify.com/album/3kZt0wob9pCSTNDVcNt5Ue"
+      },
+      "artists": [
+        {
+          "name": "Danny Felix",
+          "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
+        }
+      ],
+      "duration_ms": 152875,
+      "name": "Chiclona",
+      "url": "https://open.spotify.com/track/36tSNlKEoGe7Wwb6PKRgc9"
     },
     {
       "added_at": null,
@@ -563,18 +563,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "Fiesta Privada Desde El 602 (En Vivo)",
-        "url": "https://open.spotify.com/album/2BMdhDB0AwzTxRoo8EQ2Te"
+        "name": "El Lunar",
+        "url": "https://open.spotify.com/album/5D6JdOEKLfQNWSu4xBI1hK"
       },
       "artists": [
         {
           "name": "Danny Felix",
           "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
+        },
+        {
+          "name": "C\u00f3dice",
+          "url": "https://open.spotify.com/artist/20p8yriwsdlALnCz2xXLmZ"
+        },
+        {
+          "name": "Voces Del Rancho",
+          "url": "https://open.spotify.com/artist/1fGlKY2s0o51QUA9gScpWR"
         }
       ],
-      "duration_ms": 225109,
-      "name": "Haciendo Memoria - En Vivo",
-      "url": "https://open.spotify.com/track/7BgcOcyOPe2RanEUH4wJuT"
+      "duration_ms": 257655,
+      "name": "El Lunar",
+      "url": "https://open.spotify.com/track/5bQO212Zuy5C0dZetIB6BB"
     },
     {
       "added_at": null,
@@ -591,6 +599,22 @@
       "duration_ms": 220747,
       "name": "Cuando Te Acuerdes De Mi - En Vivo",
       "url": "https://open.spotify.com/track/1jB5ud2IaMBnUGuOzqpOH9"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Fiesta Privada Desde El 602 (En Vivo)",
+        "url": "https://open.spotify.com/album/2BMdhDB0AwzTxRoo8EQ2Te"
+      },
+      "artists": [
+        {
+          "name": "Danny Felix",
+          "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
+        }
+      ],
+      "duration_ms": 225109,
+      "name": "Haciendo Memoria - En Vivo",
+      "url": "https://open.spotify.com/track/7BgcOcyOPe2RanEUH4wJuT"
     },
     {
       "added_at": null,
@@ -619,30 +643,6 @@
       "duration_ms": 143189,
       "name": "Sue\u00f1os De La Calle: Sue\u00f1os De La Calle",
       "url": "https://open.spotify.com/track/0UFOcVbGpZw4Xl58wJoDZ9"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "El Lunar",
-        "url": "https://open.spotify.com/album/5D6JdOEKLfQNWSu4xBI1hK"
-      },
-      "artists": [
-        {
-          "name": "Danny Felix",
-          "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
-        },
-        {
-          "name": "C\u00f3dice",
-          "url": "https://open.spotify.com/artist/20p8yriwsdlALnCz2xXLmZ"
-        },
-        {
-          "name": "Voces Del Rancho",
-          "url": "https://open.spotify.com/artist/1fGlKY2s0o51QUA9gScpWR"
-        }
-      ],
-      "duration_ms": 257655,
-      "name": "El Lunar",
-      "url": "https://open.spotify.com/track/5bQO212Zuy5C0dZetIB6BB"
     },
     {
       "added_at": null,
@@ -703,22 +703,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Live, Rancho Style",
-        "url": "https://open.spotify.com/album/7qt84cnhuRfW5dbufqY2RA"
-      },
-      "artists": [
-        {
-          "name": "Danny Felix",
-          "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
-        }
-      ],
-      "duration_ms": 286032,
-      "name": "El Caballero (Live)",
-      "url": "https://open.spotify.com/track/5NW8DCHsFtv1BeV03FTAgT"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "CONFLEIS",
         "url": "https://open.spotify.com/album/7aS2h4Jbdpn6vVTafxRuu6"
       },
@@ -735,6 +719,22 @@
       "duration_ms": 186795,
       "name": "CONFLEIS",
       "url": "https://open.spotify.com/track/3D4pTiY8LcdB5WWnTdKwhC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Live, Rancho Style",
+        "url": "https://open.spotify.com/album/7qt84cnhuRfW5dbufqY2RA"
+      },
+      "artists": [
+        {
+          "name": "Danny Felix",
+          "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
+        }
+      ],
+      "duration_ms": 286032,
+      "name": "El Caballero (Live)",
+      "url": "https://open.spotify.com/track/5NW8DCHsFtv1BeV03FTAgT"
     },
     {
       "added_at": null,
@@ -939,18 +939,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Live, Rancho Style",
-        "url": "https://open.spotify.com/album/7qt84cnhuRfW5dbufqY2RA"
+        "name": "EN VIVO DESDE EL VALLE",
+        "url": "https://open.spotify.com/album/3aAkifKjqkWLM7Tw4Ndq4b"
       },
       "artists": [
         {
           "name": "Danny Felix",
           "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
+        },
+        {
+          "name": "Los Allegados",
+          "url": "https://open.spotify.com/artist/7MZBmhd6drb9VL0CLRntt8"
         }
       ],
-      "duration_ms": 258340,
-      "name": "Mujer Mujer (Live)",
-      "url": "https://open.spotify.com/track/2L7sRBdAp6d2W9rViQzZIg"
+      "duration_ms": 230592,
+      "name": "MORENITA DE OJOS NEGROS - En Vivo",
+      "url": "https://open.spotify.com/track/3HRyn76JxRbwrLi8CeBwVr"
     }
   ],
   "unique_name": "This Is Danny Felix",

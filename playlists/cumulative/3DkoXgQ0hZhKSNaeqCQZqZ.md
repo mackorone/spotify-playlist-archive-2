@@ -4,7 +4,7 @@
 
 > FurryRadio.com, furry music for furs, by furs.
 
-653 songs - 1 day 10 hr 30 min
+654 songs - 1 day 10 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -469,6 +469,7 @@
 | [PUNCTURE WOUND](https://open.spotify.com/track/1DzXQOUVglLBTHxr34qwUQ) | [GABUISLOST](https://open.spotify.com/artist/1gVZVEcZQvNwe6hEdRlugH) | [all these faces](https://open.spotify.com/album/4mbDXws5cJGdqkVDLcOM66) | 3:11 | 2025-02-03 |  |
 | [PUNCTURE WOUND](https://open.spotify.com/track/7j9CLBCltNLLWSkRkCnFm0) | [GABUISLOST](https://open.spotify.com/artist/1gVZVEcZQvNwe6hEdRlugH) | [PUNCTURE WOUND](https://open.spotify.com/album/6UB47krwdiR2eKER9X0e5j) | 3:11 | 2025-01-18 | 2026-11-09 |
 | [PUPPY 4EVER](https://open.spotify.com/track/6turQ9UMI2R0jsbLNjSOBw) | [passengerprincess](https://open.spotify.com/artist/1q6wY1iLFFyx75yoKiemZ3) | [PASSENGERPRINCESS](https://open.spotify.com/album/6Sm7ZO5A4G1gVWqUJXeut9) | 2:47 | 2025-11-15 | 2025-11-29 |
+| [PUPPY BRAINED](https://open.spotify.com/track/1QcvnLPa9rqQjsj9anTrzp) | [$leazy EZ](https://open.spotify.com/artist/1xZf497QbAPpJG32O4csnT) | [PUPPY BRAINED X3](https://open.spotify.com/album/4niRP7Toog3UhGzx47uLXj) | 3:37 | 2026-12-05 |  |
 | [Puppygirl Soju](https://open.spotify.com/track/1E2aPP5kbg3ZMNLY5qB95D) | [Mek\-9](https://open.spotify.com/artist/1hwHio6WU1HAhrevPbEqTQ) | [DVMVGX // CVNTRXL](https://open.spotify.com/album/4YaTlXVTaSsFgEJaKZDX9S) | 3:30 | 2026-08-27 |  |
 | [PUT A LANDLORD iN A LANDFiLL](https://open.spotify.com/track/3nCve9jcwSKEtTCtuqEgIg) | [DAMAG3](https://open.spotify.com/artist/0xIT8X4ltWYOTHXJ2hm6vn), [Rob Apollo](https://open.spotify.com/artist/6yKhvpwLXw23Iy6jFr192V), [$leazy EZ](https://open.spotify.com/artist/1xZf497QbAPpJG32O4csnT), [Chandler](https://open.spotify.com/artist/7hKEIXWtAS2LHVE8FK4kQx) | [PUT A LANDLORD iN A LANDFiLL](https://open.spotify.com/album/39z67rkvPBCmVmNrKqNWI4) | 3:06 | 2025-04-28 |  |
 | [Raised by Aliens](https://open.spotify.com/track/5ezyCaoc5XiVdkpRYWeyG5) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo), [Stephanafro](https://open.spotify.com/artist/3EKlD3ejEcFDsUe5ZvjzMf) | [Raised by Aliens](https://open.spotify.com/album/1mTM51rvOXPen3pVzekCf3) | 3:05 | 2024-12-06 |  |

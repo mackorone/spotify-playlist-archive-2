@@ -26022,7 +26022,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 185333,
       "name": "Vida N\u00e3o Termina",
       "url": "https://open.spotify.com/track/7rxzphWZZtbafKVESNRpbi"
@@ -26404,6 +26404,24 @@
       "duration_ms": 153600,
       "name": "Voc\u00ea pra mim \u00e9",
       "url": "https://open.spotify.com/track/744UBIuHXHzs6nciPFBMjG"
+    },
+    {
+      "album": {
+        "name": "Voc\u00ea Sabe Bem",
+        "url": "https://open.spotify.com/album/14LdU17Zc5dnlpvLgaac41"
+      },
+      "artists": [
+        {
+          "name": "Bruna Morganti",
+          "url": "https://open.spotify.com/artist/75DhzWd6QylmiMIYKc2PR0"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219500,
+      "name": "Voc\u00ea Sabe Bem",
+      "url": "https://open.spotify.com/track/0Z9I2CPL641zdPHZqBkTwk"
     },
     {
       "album": {

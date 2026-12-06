@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 243028,
+  "num_followers": 243358,
   "original_name": "This Is Don Toliver",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axCxAAAAAABh2/hWzPgqFVF8QjED0TQ8",
+  "snapshot_id": "axICgAAAAAA5ogXqMEIuDWQIfMJ/0azo",
   "tracks": [
     {
       "added_at": null,
@@ -419,6 +419,46 @@
     {
       "added_at": null,
       "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+        }
+      ],
+      "duration_ms": 187906,
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "OCTANE",
+        "url": "https://open.spotify.com/album/131x9G87mD0hP0hGZc9qYN"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "duration_ms": 211106,
+      "name": "Excavator",
+      "url": "https://open.spotify.com/track/2A5cwtDZpk7RvsPolrF4UL"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "B4 The Storm",
         "url": "https://open.spotify.com/album/4Y5lQYgpDrkyru90jltD5a"
       },
@@ -443,22 +483,6 @@
       "duration_ms": 195428,
       "name": "Lemonade (feat. NAV)",
       "url": "https://open.spotify.com/track/1p0rEzrK7YtdRZVtiyV7RN"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "OCTANE",
-        "url": "https://open.spotify.com/album/131x9G87mD0hP0hGZc9qYN"
-      },
-      "artists": [
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "duration_ms": 211106,
-      "name": "Excavator",
-      "url": "https://open.spotify.com/track/2A5cwtDZpk7RvsPolrF4UL"
     },
     {
       "added_at": null,
@@ -543,6 +567,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "duration_ms": 147153,
+      "name": "$100,000,000",
+      "url": "https://open.spotify.com/track/2dOVZMi5IdroToRUyyJFjl"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "ADL",
         "url": "https://open.spotify.com/album/6sKe2lWmQxRYhhUnN7dln3"
       },
@@ -579,6 +619,42 @@
     {
       "added_at": null,
       "album": {
+        "name": "Heaven Or Hell",
+        "url": "https://open.spotify.com/album/7z4GhRfLqfSkqrj5F3Yt2B"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "duration_ms": 167915,
+      "name": "After Party",
+      "url": "https://open.spotify.com/track/527k23H0A4Q0UJN3vGs0Da"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Roy Blair",
+          "url": "https://open.spotify.com/artist/6Sa4YbwEdGlfVSJMF1Lp67"
+        }
+      ],
+      "duration_ms": 135384,
+      "name": "CENTERSTAGE (feat. Roy Blair)",
+      "url": "https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Euphoria",
         "url": "https://open.spotify.com/album/1NATXlXj7ZUSJuAbLoQyIE"
       },
@@ -599,8 +675,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Heaven Or Hell",
-        "url": "https://open.spotify.com/album/7z4GhRfLqfSkqrj5F3Yt2B"
+        "name": "HARDSTONE PSYCHO",
+        "url": "https://open.spotify.com/album/0Kzb3u6kMnOJOZXYFSk33F"
       },
       "artists": [
         {
@@ -608,9 +684,9 @@
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
         }
       ],
-      "duration_ms": 167915,
-      "name": "After Party",
-      "url": "https://open.spotify.com/track/527k23H0A4Q0UJN3vGs0Da"
+      "duration_ms": 182320,
+      "name": "KRYPTONITE",
+      "url": "https://open.spotify.com/track/3mLDq0hbHkafZoy4GvF7EG"
     },
     {
       "added_at": null,
@@ -635,18 +711,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "HARDSTONE PSYCHO",
-        "url": "https://open.spotify.com/album/0Kzb3u6kMnOJOZXYFSk33F"
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
       },
       "artists": [
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "SZA",
+          "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
         }
       ],
-      "duration_ms": 182320,
-      "name": "KRYPTONITE",
-      "url": "https://open.spotify.com/track/3mLDq0hbHkafZoy4GvF7EG"
+      "duration_ms": 160000,
+      "name": "MSG (feat. SZA)",
+      "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy"
     },
     {
       "added_at": null,
@@ -707,6 +787,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Ye",
+          "url": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq"
+        }
+      ],
+      "duration_ms": 231940,
+      "name": "NEW LIFE (feat. Ye)",
+      "url": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Every Night (feat. Don Toliver)",
         "url": "https://open.spotify.com/album/7xE4Kautja5zGPN1GOwKQT"
       },
@@ -763,6 +863,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "YoungBoy Never Broke Again",
+          "url": "https://open.spotify.com/artist/7wlFDEWiM5OoIAt8RSli8b"
+        }
+      ],
+      "duration_ms": 145822,
+      "name": "Cr\u00e8me Br\u00fbl\u00e9e (feat. YoungBoy Never Broke Again)",
+      "url": "https://open.spotify.com/track/25xNxa7LkYxny76ilv1ap6"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Euphoria",
         "url": "https://open.spotify.com/album/1NATXlXj7ZUSJuAbLoQyIE"
       },
@@ -779,22 +899,6 @@
       "duration_ms": 138795,
       "name": "FaceTime (feat. Don Toliver)",
       "url": "https://open.spotify.com/track/7bxtXC2RHjmd7yNQPnbiZI"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Heaven Or Hell",
-        "url": "https://open.spotify.com/album/7z4GhRfLqfSkqrj5F3Yt2B"
-      },
-      "artists": [
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "duration_ms": 175296,
-      "name": "No Photos",
-      "url": "https://open.spotify.com/track/38HkYfvnhHLLB5Yaj2VpZg"
     },
     {
       "added_at": null,
@@ -827,146 +931,6 @@
       "duration_ms": 188066,
       "name": "LOVE IS A DRUG",
       "url": "https://open.spotify.com/track/2ZZMbEXXq9hPReD2alSNxD"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Kodak Black",
-          "url": "https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7"
-        },
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "duration_ms": 151446,
-      "name": "Let's Rock",
-      "url": "https://open.spotify.com/track/3MHXtz0Qu0ksVGcvlp7Mfu"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Subliminals",
-        "url": "https://open.spotify.com/album/1DqLBriOvyyDpCSLE9jRWd"
-      },
-      "artists": [
-        {
-          "name": "Pz'",
-          "url": "https://open.spotify.com/artist/1lLUEzsrrtS8LRMtg5xTGT"
-        },
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "duration_ms": 182535,
-      "name": "Subliminals",
-      "url": "https://open.spotify.com/track/2u3kLqyJuBpiKjeguKOskX"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Life of a DON",
-        "url": "https://open.spotify.com/album/2WmJ5wp5wKBlIJE6FDAIBJ"
-      },
-      "artists": [
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "duration_ms": 217609,
-      "name": "What You Need",
-      "url": "https://open.spotify.com/track/7iC56CDz8miPDKaH0OEIqS"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Love Sick (Deluxe)",
-        "url": "https://open.spotify.com/album/2Q2TRdT994vTzGE3Grmmht"
-      },
-      "artists": [
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "duration_ms": 123000,
-      "name": "Geronimo",
-      "url": "https://open.spotify.com/track/1g4DPOlfsDTIzq9fTU2SFE"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Heaven Or Hell",
-        "url": "https://open.spotify.com/album/7z4GhRfLqfSkqrj5F3Yt2B"
-      },
-      "artists": [
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        },
-        {
-          "name": "Offset",
-          "url": "https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW"
-        },
-        {
-          "name": "Quavo",
-          "url": "https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5"
-        }
-      ],
-      "duration_ms": 157133,
-      "name": "Had Enough (feat. Quavo & Offset)",
-      "url": "https://open.spotify.com/track/6SPgp2qK3fb4wPX1SldrNf"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "HEROES & VILLAINS",
-        "url": "https://open.spotify.com/album/7txGsnDSqVMoRl6RQ9XyZP"
-      },
-      "artists": [
-        {
-          "name": "Metro Boomin",
-          "url": "https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp"
-        },
-        {
-          "name": "Future",
-          "url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
-        },
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "duration_ms": 90720,
-      "name": "I Can't Save You (Interlude) [with Future & feat. Don Toliver]",
-      "url": "https://open.spotify.com/track/2N9LEu6Pf8nDcp3GjWJT1Z"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Life of a DON",
-        "url": "https://open.spotify.com/album/2WmJ5wp5wKBlIJE6FDAIBJ"
-      },
-      "artists": [
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        },
-        {
-          "name": "Travis Scott",
-          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
-        }
-      ],
-      "duration_ms": 183513,
-      "name": "Flocky Flocky (feat. Travis Scott)",
-      "url": "https://open.spotify.com/track/25r6MZ4Gtd76l43qnZI1DG"
     }
   ],
   "unique_name": "This Is Don Toliver",

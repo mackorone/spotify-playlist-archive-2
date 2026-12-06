@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 
 > New music from Pommelien Thijs, Axelle Red & Peet, Dressed Like Boys, Slayyyter, Bart Peeters, Jul & more  ...
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,188 likes - 96 songs - 5 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,191 likes - 96 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 | 26 | [Love Don’t Come For Free](https://open.spotify.com/track/65E8WX6GeWQtJM6kT4sbgG) | [Stevie Bill](https://open.spotify.com/artist/72TRHiF9vPzDe78D4PmHWv) | [Love Don’t Come For Free](https://open.spotify.com/album/2vhtlxhGL1jnS4NVBeAUnr) | 4:01 |
 | 27 | [Cambodia](https://open.spotify.com/track/6s3v90104yUxHclqS4GAOn) | [Mecdoux](https://open.spotify.com/artist/2LEcQU88INN9wulB59Xo0Q) | [Cambodia](https://open.spotify.com/album/5yM5rbSqFbeBoA2Z2CVGWs) | 2:31 |
 | 28 | [The End Of The World \- From “Avengers: Doomsday”](https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [The End Of The World \(From “Avengers: Doomsday”\)](https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs) | 2:50 |
-| 29 | [Fragility of Openess](https://open.spotify.com/track/1xPFFKjJf81DGFJCwEeK9b) | [Vhyce](https://open.spotify.com/artist/5rzLwPhUU0Fh8KEM021KHa), [FANNE](https://open.spotify.com/artist/5hdBgR9uy7atkKziazpNYM) | [Fragility of Openess](https://open.spotify.com/album/4DH7b3L8hNTTCTEuv2eoNH) | 3:17 |
+| 29 | [Fragility of Openess](https://open.spotify.com/track/1xPFFKjJf81DGFJCwEeK9b) | [Vhyce](https://open.spotify.com/artist/5rzLwPhUU0Fh8KEM021KHa), [Fanne](https://open.spotify.com/artist/4OTvqDPZT5bu1NYm67nBfA) | [Fragility of Openess](https://open.spotify.com/album/4DH7b3L8hNTTCTEuv2eoNH) | 3:17 |
 | 30 | [victoria](https://open.spotify.com/track/5qmiwa0OV398JpaRVADAId) | [Ambre](https://open.spotify.com/artist/28YPWin68aYoxfouVteGYQ) | [Victoria](https://open.spotify.com/album/2bzGYcOx57o3FLJVpA1E4a) | 3:18 |
 | 31 | [Loro Piana](https://open.spotify.com/track/3orkrOVGRy9mSKUOpc0vij) | [Russ Millions](https://open.spotify.com/artist/3FoFW2AoUGRHBacC6i4x4p), [Mensa](https://open.spotify.com/artist/70SvhGqakpocD7GxVYnnBC), [Zack Ink](https://open.spotify.com/artist/7uaikZmOtxXTNe5kPWv5t6) | [Loro Piana](https://open.spotify.com/album/0Opa0hIPY7Nfv1XF5IMuGv) | 1:51 |
 | 32 | [Speedboat Sunset \[From GTAVI: Original Score\]](https://open.spotify.com/track/3xoM5oSmwRO4VjLgGstJxh) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Ambulance Ride \| Speedboat Sunset \[From GTAVI: Original Score\]](https://open.spotify.com/album/1mLK1urHtYqoLtGTIbXV7y) | 3:50 |

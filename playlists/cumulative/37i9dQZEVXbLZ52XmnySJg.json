@@ -7998,7 +7998,7 @@
       ],
       "date_added": "2025-07-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-29",
+      "date_removed": null,
       "duration_ms": 233000,
       "name": "Ehsaas",
       "url": "https://open.spotify.com/track/5PetOhEX9N0oyBB0Keqobv"
@@ -10146,7 +10146,7 @@
       ],
       "date_added": "2025-12-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 346627,
       "name": "Hale Dil",
       "url": "https://open.spotify.com/track/6GQK4G5o60E8YA18DGpAzv"
@@ -11186,7 +11186,7 @@
       ],
       "date_added": "2025-08-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 260590,
       "name": "Humdard (From \"Ek Villain\")",
       "url": "https://open.spotify.com/track/5ZGtdGwdocDZDniXHkmnVA"
@@ -11990,7 +11990,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 177893,
       "name": "Ishq de Fanniyar - Female Version",
       "url": "https://open.spotify.com/track/0KpdEdrrlqV9X58YAbSsY9"
@@ -16618,7 +16618,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 149500,
       "name": "Louie V",
       "url": "https://open.spotify.com/track/4cyO4zpZcaphy6ozoq40Ao"
@@ -26553,7 +26553,7 @@
     },
     {
       "album": {
-        "name": "Sohnea - Single",
+        "name": "Sohnea",
         "url": "https://open.spotify.com/album/6G2LjFuKokzsNpJ85Zri61"
       },
       "artists": [
@@ -26568,7 +26568,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 269643,
       "name": "Sohnea",
       "url": "https://open.spotify.com/track/1oWUmMsn0znMYoXfRPCy3A"
@@ -26590,7 +26590,7 @@
       ],
       "date_added": "2026-10-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 269643,
       "name": "Sohnea",
       "url": "https://open.spotify.com/track/7xt1AuUbQBZC4yvxxm4nAI"
@@ -31148,7 +31148,7 @@
       ],
       "date_added": "2026-09-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 252400,
       "name": "Vaaroon Forever - From \u201cMirzapur The Movie\u201d",
       "url": "https://open.spotify.com/track/3dcSec3fFteTR6QlQ194aI"

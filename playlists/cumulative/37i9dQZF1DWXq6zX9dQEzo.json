@@ -1839,6 +1839,24 @@
     },
     {
       "album": {
+        "name": "BEST FRIEND",
+        "url": "https://open.spotify.com/album/64Ef32WlHhIbsUhYJnJA7i"
+      },
+      "artists": [
+        {
+          "name": "Skema Boy",
+          "url": "https://open.spotify.com/artist/1KTljUXZGt7HkAFFEnDBn1"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167388,
+      "name": "BEST FRIEND",
+      "url": "https://open.spotify.com/track/63rJatZ7GPhY1vY18vjNfD"
+    },
+    {
+      "album": {
         "name": "BETTER MADE",
         "url": "https://open.spotify.com/album/0SLom2SYQyQhVMvWoA9IO8"
       },
@@ -11526,7 +11544,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 165842,
       "name": "LIGHT 'EM UP",
       "url": "https://open.spotify.com/track/2t2ePgWmMJN5ShTQZEQr6L"

@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-955 songs - 2 day 11 hr 23 min
+956 songs - 2 day 11 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -635,6 +635,7 @@
 | [Port to Port \(The Lonesome Sailor\)](https://open.spotify.com/track/3GitXkbovHuRvwE9GR4INY) | [Julience](https://open.spotify.com/artist/4SlykBMGNk8EXDDFfphLvL) | [Julience](https://open.spotify.com/album/11NSFx2W1QyiHDQsJjm1lm) | 4:23 | 2026-10-18 |  |
 | [Possible](https://open.spotify.com/track/4mdD2qrnobannLKENWVMDU) | [The Sway](https://open.spotify.com/artist/6cabGpsisry0tJA3maWIo9) | [Songs for Then & Now](https://open.spotify.com/album/16w9zdNL64AwkIlGFo4FRj) | 3:29 | 2026-09-22 | 2026-12-02 |
 | [Pra quê](https://open.spotify.com/track/4pP1UsBuRGrQexQ3T1hmD0) | [David Lisboa](https://open.spotify.com/artist/6C1HHrKkNoObr8bS8IrgGG) | [Super\-Heriós](https://open.spotify.com/album/5kVLd6P222EsnzQMNz54bP) | 3:37 | 2026-04-15 | 2026-06-25 |
+| [Preguntas Encendidas](https://open.spotify.com/track/7mi9Iz5mgyhcDFieMt1y1V) | [The Tramp´s Dream](https://open.spotify.com/artist/4cfmG5lJlSVg4Powvjo45l) | [Preguntas Encendidas](https://open.spotify.com/album/4pbsJBZQMX65u2Cl3DwLrB) | 5:42 | 2026-12-05 |  |
 | [Prendo il treno](https://open.spotify.com/track/295IXwJm4eeSU0Ya58Wovd) | [dipe](https://open.spotify.com/artist/0XEYn4sxWm1ga9sXJQ4sWL) | [Prendo il treno](https://open.spotify.com/album/59l0dY5LeYjJo81h6eCIG3) | 4:09 | 2026-02-18 | 2026-03-18 |
 | [Princesa de Noche](https://open.spotify.com/track/7MIANoT9Z4Fen2OVxkUPHB) | [Salva Merino](https://open.spotify.com/artist/0yXBaiTj2LM4ZqAJKeHnDJ), [The Insomnia Night](https://open.spotify.com/artist/1kf6je9RrHLLxg5ocFLVbD) | [Princesa de Noche](https://open.spotify.com/album/1gc6uSi9f5jisAR41OGf5Y) | 4:06 | 2025-12-26 | 2026-03-18 |
 | [Prisoner Of My Fate](https://open.spotify.com/track/3OeuBRruLfv1PlOjjrOnz0) | [Vintage Paradise](https://open.spotify.com/artist/4aPEpe1W2otfbb8HX82LN9) | [Prisoner Of My Fate](https://open.spotify.com/album/4aDtoicAYNPQ9QLmZLU21z) | 6:00 | 2025-10-14 | 2025-11-28 |

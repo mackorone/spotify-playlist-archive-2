@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 
 > Äntligen fredag och ny musik från Slayyyter, Emelie Trahan och Bladee med flera\. Happy New Music Friday!
 
-[Spotify](https://open.spotify.com/user/spotify) - 237,201 likes - 50 songs - 2 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 237,174 likes - 50 songs - 2 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 | 3 | [Crestfallen](https://open.spotify.com/track/3vMcTuNoWErMAaigXL5S1j) | [Bladee](https://open.spotify.com/artist/2xvtxDNInKDV4AvGmjw6d1) | [Sulfur Surfer 3Dlux](https://open.spotify.com/album/28HtcpuYr9fScRrchuy6tO) | 2:51 |
 | 4 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 |
 | 5 | [We Shouldn't Party](https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6) | [oskar med k](https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ), [Killen.](https://open.spotify.com/artist/0faVSLrVTvEXkpSVBUQ3Wt), [KURT.](https://open.spotify.com/artist/3fuEM4uMji5Jt4aLtabj3F) | [We Shouldn’t Party](https://open.spotify.com/album/5q0zmMcXEaixkcrcwmlIuE) | 4:26 |
-| 6 | [Like A B\*tch](https://open.spotify.com/track/1GoYveYEIrVnXiJtRGqy59) | [NATHALIA](https://open.spotify.com/artist/5NTS78KR2R1X37eRqtuEDE) | [Miss 101 Mixtape](https://open.spotify.com/album/3nIIuDC7Zp6jMKT7Hps04N) | 3:20 |
+| 6 | [Like A B\*tch](https://open.spotify.com/track/1GoYveYEIrVnXiJtRGqy59) | [NATHALIA](https://open.spotify.com/artist/5NTS78KR2R1X37eRqtuEDE) | [Miss 101](https://open.spotify.com/album/3nIIuDC7Zp6jMKT7Hps04N) | 3:20 |
 | 7 | [The End Of The World \- From “Avengers: Doomsday”](https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [The End Of The World \(From “Avengers: Doomsday”\)](https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs) | 2:50 |
 | 8 | [04046](https://open.spotify.com/track/1nsdKj6ksxojKOHkIzUOLC) | [Timbuktu](https://open.spotify.com/artist/4bOG1sx3QHFbOUVLNmMpPe), [Knut€](https://open.spotify.com/artist/7n3qgKSD6IGnbzODQWnGTa), [Viggo Nobis](https://open.spotify.com/artist/3vE3OY3LIv4cbKmTVmCXxJ) | [04046](https://open.spotify.com/album/57uloIBYWxhan0hNkNgXe0) | 4:13 |
 | 9 | [Lilla Livet](https://open.spotify.com/track/7FysIHk3u9KY3hv55aTyqF) | [Bruno](https://open.spotify.com/artist/1Z5Q3hr2iNj6NHPKPVWtoL), [Diane Emerita](https://open.spotify.com/artist/3LhfJfuhr6OZLHrpCXIyuH) | [Lilla Livet](https://open.spotify.com/album/5rP2e8ttN8bbaUYT4Gf8RH) | 2:58 |
@@ -57,6 +57,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 | 47 | [Mechanism Of Loss](https://open.spotify.com/track/1IQd6k2Yr7nlOy9YL6bewY) | [The Halo Effect](https://open.spotify.com/artist/2qvK5iLLoDV5mJeAvh5uka) | [Mechanism Of Loss](https://open.spotify.com/album/2zRr5cv7idkCp1udqOrWq9) | 3:53 |
 | 48 | [Young Folks](https://open.spotify.com/track/2ppqlvCYp0dsO5DBhbSZxr) | [Fahlberg](https://open.spotify.com/artist/6lFGvLLUwT6MB6Fx0CkRwk), [Elliot Vast](https://open.spotify.com/artist/2hJtwaX9JEp7l8EjigYkaA) | [Young Folks](https://open.spotify.com/album/2fa4AWvsdAFNzXvXagG9kT) | 3:58 |
 | 49 | [Obsessed](https://open.spotify.com/track/1WRwHAY3cMizqIXdLox058) | [John Dahlbäck](https://open.spotify.com/artist/15xvsJMf8phaNa1LYvL9Qv), [Gino Ingrosso](https://open.spotify.com/artist/4hXieI14EhBCUy3h4y4hNu) | [Obsessed](https://open.spotify.com/album/5R7K9bzRhlcZcQzZ2K4cqP) | 2:27 |
-| 50 | [It's An Easy Way To Find](https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx) | [Soccer Committee](https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX), [Fergus Jones](https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO) | [belongs](https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx) | 4:14 |
+| 50 | [It's An Easy Way To Find](https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx) | [soccer Committee](https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX), [Fergus Jones](https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO) | [belongs](https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx) | 4:14 |
 
 Snapshot ID: `AAAAAO86UMy9wSrie+7ykT2QxvNpB6iD`

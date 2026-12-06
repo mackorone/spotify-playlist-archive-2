@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKzoK95AbRy9.md) - [plain]
 
 > Your weekly update of the most played tracks right now \- Brazil.
 
-[Spotify](https://open.spotify.com/user/spotify) - 249,685 likes - 50 songs - 2 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 249,715 likes - 50 songs - 2 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKzoK95AbRy9.md) - [plain]
 | 28 | [Dois Gumes \- Ao Vivo](https://open.spotify.com/track/6Exec6nPRIwvAEu3N8pVnT) | [Felipe e Rodrigo](https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F) | [Velhos Hábitos, Vol\. 2 \(Ao Vivo\)](https://open.spotify.com/album/6Zvp9WWJTWzonuuAM9vA3L) | 3:11 |
 | 29 | [Eu Duvido \- Ao Vivo](https://open.spotify.com/track/3YppiISUkHejCcxEF75Tql) | [Guilherme & Benuto](https://open.spotify.com/artist/6m6e7D2TnV0aYMllFFwMxu), [Panda](https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz) | [Deu Rolo No Barretão](https://open.spotify.com/album/2zRjb3y6rKfIQ5y7n2kwSl) | 2:50 |
 | 30 | [Mentira ou Verdade](https://open.spotify.com/track/71LFe32b7ne58NiL1jvwmp) | [DJ Biel do Furduncinho](https://open.spotify.com/artist/6Us5Zsn5MAHBk7SHBUsG5X), [$CAM](https://open.spotify.com/artist/4Jv7ETgeBkcRMkuK6x2eei), [DJ Dael](https://open.spotify.com/artist/2A3i7OnSUdZB3FXX5Qv3Wp), [MC Jvila](https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO), [Ian Durso](https://open.spotify.com/artist/6fSoEkQM8gF5YhRV5fIDj3), [Dj Cabelinho de Caxias](https://open.spotify.com/artist/0ztADIB4LxyvhWRiFVsEzm), [DJ GB do Dick](https://open.spotify.com/artist/6dWrS7Dgecyvff4LHvKXy1) | [Mentira ou Verdade](https://open.spotify.com/album/1GMrZpzfl1pReQkPYPuNX1) | 1:43 |
-| 31 | [Ritmo Era Uma Vez](https://open.spotify.com/track/3GZfGZMwHkXFGTvRjCSXNb) | [MC VN Cria](https://open.spotify.com/artist/40LeQEFO0XM6PI09sYowjn), [MC BF](https://open.spotify.com/artist/6D8B4iuwUVhFmYRcT1c6Tu), [DJ Oreia 074](https://open.spotify.com/artist/4FJcBY7bvXlzYambU6Ic80), [Fortuna Music Group](https://open.spotify.com/artist/3Vb4HjLqPjzIkbh3OCMHDJ) | [Ritmo Era Uma Vez](https://open.spotify.com/album/6M7i6VHiHGliZGCROBYyYn) | 2:35 |
+| 31 | [Ritmo Era Uma Vez](https://open.spotify.com/track/3GZfGZMwHkXFGTvRjCSXNb) | [MC VN Cria](https://open.spotify.com/artist/40LeQEFO0XM6PI09sYowjn), [MC BF](https://open.spotify.com/artist/6D8B4iuwUVhFmYRcT1c6Tu), [DJ Oreia 074](https://open.spotify.com/artist/4FJcBY7bvXlzYambU6Ic80), [Fortuna Music Group](https://open.spotify.com/artist/3Vb4HjLqPjzIkbh3OCMHDJ) | [Ritmo Era Uma Vez](https://open.spotify.com/album/6M7i6VHiHGliZGCROBYyYn) | 2:39 |
 | 32 | [Última Saudade \- Ao Vivo](https://open.spotify.com/track/1tmD4Xpd1YNSGCG5AYqHDk) | [Henrique & Juliano](https://open.spotify.com/artist/3p7PcrEHaaKLJnPUGOtRlT) | [Manifesto Musical 2, Vol\. 1 \(Ao Vivo\)](https://open.spotify.com/album/4Mq8pVxLgoSIUGVp6dgYF8) | 2:30 |
 | 33 | [Famoso Ímã \| O poderoso chatão](https://open.spotify.com/track/22bl3LPkCHQSBhCAdw8Jwk) | [Mc Lele JP](https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY), [Mc Poze do Rodo](https://open.spotify.com/artist/28ie4NNTa2VW2QV4Zray8M), [MC Leozinho ZS](https://open.spotify.com/artist/6VyttZwyEMGBl90oGdKCB8), [DJ GORDINHO DA VF](https://open.spotify.com/artist/2isWi9fP3idxCaGPPEelEQ) | [Famoso Ímã \| O poderoso chatão](https://open.spotify.com/album/1nJFHpaSmVAKbLMrzWOdwz) | 3:37 |
 | 34 | [Só Com Ela \- Ao Vivo](https://open.spotify.com/track/7az7NyQSqKGs3sXFlTCAr4) | [Murilo Huff](https://open.spotify.com/artist/3hq7WoPJsrRP0KMSLhUgRz), [Matheus Fernandes](https://open.spotify.com/artist/37mqXU98U5GmH5ZDtlHM1c) | [Du Nada \(Ao Vivo\)](https://open.spotify.com/album/3DZcguKrqF2GKsDBBfYvhi) | 2:48 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXbKzoK95AbRy9.md) - [plain]
 | 49 | [Baqueado \- Ao Vivo](https://open.spotify.com/track/25CffgwZg6vlUdCsHJijZo) | [Panda](https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz), [Ícaro e Gilmar](https://open.spotify.com/artist/6Wlvsn3IPHiZwAv02lB5eC), [MJ Records](https://open.spotify.com/artist/0oAZhL6hFrM3YRr6QzjlOf) | [Panda Sem Moderação \(Ao Vivo\)](https://open.spotify.com/album/5VVcZ4Ne2Tt9Bpj7QS7RrC) | 2:26 |
 | 50 | [Beatriz](https://open.spotify.com/track/3RDv5uDgHJS8wBdPkoCXUF) | [2ZDinizz](https://open.spotify.com/artist/13zmjclMwzz8kIxRrN7JOV), [Leborato](https://open.spotify.com/artist/22YKiuRdkpMJ0yKO550zIq), [HHR](https://open.spotify.com/artist/6KHnECmT9Nn73k1tKs62Wu) | [Beatriz](https://open.spotify.com/album/4ShDsc9HALU5W3i0l8rLup) | 4:07 |
 
-Snapshot ID: `MqZd2AAAAAAAAAAAAAAAAAAAAAAAAGVu`
+Snapshot ID: `MqeqqAAAAAAAAAAAAAAAAAAAAAAAAGVu`

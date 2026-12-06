@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0Eftsfm2dbT.md) - [plain]
 
 > ヒップホップの最新トレンドをここでチェック！ Cover: Only U / 水曜更新。マイライブラリに保存して毎週チェックしよう
 
-[Spotify](https://open.spotify.com/user/spotify) - 157,119 likes - 123 songs - 5 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 157,123 likes - 123 songs - 5 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0Eftsfm2dbT.md) - [plain]
 | 30 | [PUSSY ANYMORE](https://open.spotify.com/track/4rf6WzPOGOkIbb5CKNc7ZJ) | [Young Coco](https://open.spotify.com/artist/69392PoCHBv32GuUOrurm6) | [PUSSY ANYMORE](https://open.spotify.com/album/5GXK7Tbu2A2CPpTekBhWhv) | 1:54 |
 | 31 | [cash \(feat\. Ludio\)](https://open.spotify.com/track/6UeNriQLnxXqwobevRgecs) | [Kianna](https://open.spotify.com/artist/2wM6DAxlafPtmscHoisdUl), [Ludio](https://open.spotify.com/artist/41vIKiqDMTHk8ZFm442Vls) | [Kiannacore 5](https://open.spotify.com/album/4pzjrpJR1b3hxL8M1RCU6e) | 2:13 |
 | 32 | [Victory Royale](https://open.spotify.com/track/3b4DPCBfovUotRq4LgPCg4) | [will away](https://open.spotify.com/artist/3Eb0QAEpwk7AcvcJH51E36) | [Victory Royale](https://open.spotify.com/album/6qFAPUkC1SFwfkO2oEjtz0) | 1:56 |
-| 33 | [I BE LIKE \- MECHA KIMOCHI HOUSE edit](https://open.spotify.com/track/36jBYG42QsmAoiNhF6kxLU) | [gaspari](https://open.spotify.com/artist/5mJCaekyRybJclkYEitD4j), [MIKADO](https://open.spotify.com/artist/4VusyH2tzsl3IwI3sEVt96), [T.i.G skysea](https://open.spotify.com/artist/4b5PnccZ84c9FyG4JW43lT), [HARKA](https://open.spotify.com/artist/42NZhOu34lTRhc1AwjYF0F), [Lil\-G](https://open.spotify.com/artist/3Fv07lTLwkjvYHWW4dibXQ) | [I BE LIKE \(MECHA KIMOCHI HOUSE edit\)](https://open.spotify.com/album/5xpDMxXzXUowZGklUQZAbx) | 3:46 |
+| 33 | [I BE LIKE \- MECHA KIMOCHI HOUSE edit](https://open.spotify.com/track/36jBYG42QsmAoiNhF6kxLU) | [gaspari](https://open.spotify.com/artist/5mJCaekyRybJclkYEitD4j), [MIKADO](https://open.spotify.com/artist/4VusyH2tzsl3IwI3sEVt96), [T.i.G skysea](https://open.spotify.com/artist/4b5PnccZ84c9FyG4JW43lT), [HARKA](https://open.spotify.com/artist/42NZhOu34lTRhc1AwjYF0F), [LIL G](https://open.spotify.com/artist/3Fv07lTLwkjvYHWW4dibXQ) | [I BE LIKE \(MECHA KIMOCHI HOUSE edit\)](https://open.spotify.com/album/5xpDMxXzXUowZGklUQZAbx) | 3:46 |
 | 34 | [Regalia](https://open.spotify.com/track/6lg9Dpg5c12INjSEtoUpfu) | [Dumbperson](https://open.spotify.com/artist/1wE10VAKwnX23fLkN5AoqS) | [Regalia](https://open.spotify.com/album/1bPbKRSiDnNlrAHf1toVcE) | 1:52 |
 | 35 | [Stop That](https://open.spotify.com/track/0HHMRPW8lD1l7UIVaba70w) | [Esosa Vee](https://open.spotify.com/artist/5kPHeikKvfVPeoJ9n1BgfN) | [Stop That](https://open.spotify.com/album/0etXo12zanFSSSuussMYDf) | 2:53 |
 | 36 | [Paxton's Pearls \- Intro w/ Hydro](https://open.spotify.com/track/6wD0h4Pl0W4LYnYY2So0MZ) | [G PLANTS](https://open.spotify.com/artist/4iCVfqA83pTcu5Dngc2v6u) | [Paxton's Pearls \- Intro w/ Hydro](https://open.spotify.com/album/11kdYCIGyyEr8Q5yFsrObx) | 2:52 |

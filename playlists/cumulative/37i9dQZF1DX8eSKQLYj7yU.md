@@ -4,12 +4,12 @@
 
 > Take a walk through the holiday holler with your favorite pickers
 
-122 songs - 6 hr 30 min
+123 songs - 6 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [\(Everybody's Waiting for\) the Man With the Bag](https://open.spotify.com/track/5q2FHhGUIRSg5UmXqn4Le6) | [The Petersens](https://open.spotify.com/artist/4w24LztUUIkgw11zx3KrQx) | [We Don't Need Anything This Year](https://open.spotify.com/album/5lg3pk6wZv6G5nK2vIAf1W) | 2:56 | 2024-11-29 |  |
-| [A Song for Christmas](https://open.spotify.com/track/1FZx33RfudL6RpvQWr33jr) | [Jackson Hollow](https://open.spotify.com/artist/2WCHpMBjtoxlCWKb8gedHW) | [A Song for Christmas](https://open.spotify.com/album/5klS5U3VHjFYOBvN0eYS8g) | 3:20 | 2024-11-29 |  |
+| [A Song for Christmas](https://open.spotify.com/track/1FZx33RfudL6RpvQWr33jr) | [Jackson Hollow](https://open.spotify.com/artist/2WCHpMBjtoxlCWKb8gedHW) | [A Song for Christmas](https://open.spotify.com/album/5klS5U3VHjFYOBvN0eYS8g) | 3:20 | 2024-11-29 | 2026-12-06 |
 | [All Year Long](https://open.spotify.com/track/5sOjPhHLFPBQlroaARRE9I) | [Adam & Amy Pope](https://open.spotify.com/artist/1mDZ6edHYsVTzKz8VLYdQY) | [All Year Long](https://open.spotify.com/album/7wgzyLq8gCZ8jM6ylLaVLB) | 2:36 | 2025-12-18 |  |
 | [Auld Lang Syne](https://open.spotify.com/track/1Np9WAlV2L1vMYL6TRpihk) | [Andy Thorn](https://open.spotify.com/artist/5iWv1fphzUp9NGSNBDK713) | [High Country Holiday](https://open.spotify.com/album/261enzJqW3CSJslLyxTCLW) | 3:07 | 2024-11-29 |  |
 | [Auld Lang Syne](https://open.spotify.com/track/5TceVTcfSq23eNJfQizLFD) | [Palmyra](https://open.spotify.com/artist/088hvWlXHIipa6ZYe0N664) | [Auld Lang Syne](https://open.spotify.com/album/7FVRYiLhtZhDj7tQkmlvso) | 3:14 | 2025-12-18 |  |
@@ -67,6 +67,7 @@
 | [Jingle Bells](https://open.spotify.com/track/2aIjTLvNDKkzItwTeukKa5) | [Balsam Range](https://open.spotify.com/artist/18iUQdDfdsusFp9Qtt2NPU) | [It's Christmas Time](https://open.spotify.com/album/6Bi8HJcncuTh5YSSojLOGR) | 3:17 | 2024-11-29 |  |
 | [Jingle Bells](https://open.spotify.com/track/6FqAu4xbbvJOA6DUfoqQrl) | [The Infamous Stringdusters](https://open.spotify.com/artist/7yTltkMBvChBkA86Tz8WfW) | [Dust the Halls: An Acoustic Christmas Holiday!](https://open.spotify.com/album/0PJmG1KmYVX5I9lEtmFWTt) | 2:34 | 2024-11-29 |  |
 | [Joy To The World](https://open.spotify.com/track/3Wc6clK3BdmeW0Ce20Du2u) | [Emily Ann Roberts](https://open.spotify.com/artist/4ZuggB1YawAAZOBL4pI9J8) | [Joy To The World](https://open.spotify.com/album/1yhL0vfvEp2P5JX7UrMnva) | 3:05 | 2024-11-29 |  |
+| [Last Christmas](https://open.spotify.com/track/7HiLcI6PwzNAWVcqzDN0Jm) | [Pickin' On Series](https://open.spotify.com/artist/6AEIKVwB27miPI3uJxM4Dw), [JD Casper](https://open.spotify.com/artist/5Q0G3Qz3SZiB9OvGwaPMRL) | [A Very Pickin' On Christmas](https://open.spotify.com/album/2uCkVonebe3pAE6cHHVhrB) | 5:22 | 2026-12-04 |  |
 | [Let It Snow](https://open.spotify.com/track/5Iu1vgWhgK7qWemJMpoJNB) | [Authentic Unlimited](https://open.spotify.com/artist/5jZqMnM9mgPBcqLPx1tXqO) | [Christmas Time Is Here](https://open.spotify.com/album/3nGf4nBY4pk0w3OCebZMeC) | 2:26 | 2024-11-29 |  |
 | [Linus And Lucy](https://open.spotify.com/track/65oWAGpqA2ZkSLrNeCQuDl) | [Béla Fleck and the Flecktones](https://open.spotify.com/artist/5Zmur9D9gpr6tXyDrpnbOe) | [Jingle All the Way](https://open.spotify.com/album/5hqftgd3Y5ENR47T0JrshF) | 2:54 | 2024-11-29 | 2026-11-21 |
 | [Little Baby in a Manger](https://open.spotify.com/track/4WMTEHlcs2EwMihELdvHWE) | [Joe Newberry](https://open.spotify.com/artist/3oTPKULEE5H8AYCOCO9ayD), [April Verch](https://open.spotify.com/artist/2sWyhLJwYCBTziE9dhsew8) | [On This Christmas Day](https://open.spotify.com/album/3MblszCaqGv8GfiKbt61Lt) | 2:44 | 2024-11-29 | 2026-11-21 |

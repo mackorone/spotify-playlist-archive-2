@@ -1,6 +1,6 @@
 {
   "description": "Os padres e nomes que movem multid\u00f5es pelo pa\u00eds. Foto: Ramon e Rafael",
-  "num_followers": 384244,
+  "num_followers": 384253,
   "original_name": "M\u00fasica Cat\u00f3lica ",
   "owner": {
     "name": "Spotify",
@@ -47,26 +47,6 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
-        "name": "A Casa \u00e9 Sua",
-        "url": "https://open.spotify.com/album/52tDYBCzgTkXhwzuYZooAJ"
-      },
-      "artists": [
-        {
-          "name": "Padre Marcelo Rossi",
-          "url": "https://open.spotify.com/artist/0BLa22ZCJcTxW78hoNlFA9"
-        },
-        {
-          "name": "Simone Mendes",
-          "url": "https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3"
-        }
-      ],
-      "duration_ms": 272079,
-      "name": "A Casa \u00e9 Sua",
-      "url": "https://open.spotify.com/track/3vTzc50vz03dnmg9EC78FC"
-    },
-    {
-      "added_at": "2026-11-27 03:01:38",
-      "album": {
         "name": "Deus Est\u00e1 Aqui (Noites Trai\u00e7oeiras)",
         "url": "https://open.spotify.com/album/2IVSlMvLNPCUGCDiAAo2Iw"
       },
@@ -83,6 +63,26 @@
       "duration_ms": 225487,
       "name": "Deus Est\u00e1 Aqui (Noites Trai\u00e7oeiras)",
       "url": "https://open.spotify.com/track/2cnKUhnCJ0MSYsG3q2zQiC"
+    },
+    {
+      "added_at": "2026-11-27 03:01:38",
+      "album": {
+        "name": "A Casa \u00e9 Sua",
+        "url": "https://open.spotify.com/album/52tDYBCzgTkXhwzuYZooAJ"
+      },
+      "artists": [
+        {
+          "name": "Padre Marcelo Rossi",
+          "url": "https://open.spotify.com/artist/0BLa22ZCJcTxW78hoNlFA9"
+        },
+        {
+          "name": "Simone Mendes",
+          "url": "https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3"
+        }
+      ],
+      "duration_ms": 272079,
+      "name": "A Casa \u00e9 Sua",
+      "url": "https://open.spotify.com/track/3vTzc50vz03dnmg9EC78FC"
     },
     {
       "added_at": "2026-11-27 03:01:38",
@@ -287,18 +287,22 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
-        "name": "DNA de Maria",
-        "url": "https://open.spotify.com/album/2L2VoLA5hA5GX0lJAhry55"
+        "name": "Milagre de Amor",
+        "url": "https://open.spotify.com/album/7GMUQjOfVNZW38ewetR7Ew"
       },
       "artists": [
         {
-          "name": "Fernando Vinhote",
-          "url": "https://open.spotify.com/artist/4Dyw6COJR3B4yus3Z395CS"
+          "name": "GBA Stage",
+          "url": "https://open.spotify.com/artist/6s7YSVBs6f9Asf9UZydQ4s"
+        },
+        {
+          "name": "Davidson Silva",
+          "url": "https://open.spotify.com/artist/1sWAcwfPuIuEdS4dSTd3HR"
         }
       ],
-      "duration_ms": 218830,
-      "name": "DNA de Maria",
-      "url": "https://open.spotify.com/track/0FXx2WlgjVPOaFDPW4FScz"
+      "duration_ms": 256824,
+      "name": "Milagre de Amor",
+      "url": "https://open.spotify.com/track/5u162KDc5vVtLW8NVxvVgg"
     },
     {
       "added_at": "2026-11-27 03:01:38",
@@ -339,22 +343,18 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
-        "name": "Milagre de Amor",
-        "url": "https://open.spotify.com/album/7GMUQjOfVNZW38ewetR7Ew"
+        "name": "DNA de Maria",
+        "url": "https://open.spotify.com/album/2L2VoLA5hA5GX0lJAhry55"
       },
       "artists": [
         {
-          "name": "GBA Stage",
-          "url": "https://open.spotify.com/artist/6s7YSVBs6f9Asf9UZydQ4s"
-        },
-        {
-          "name": "Davidson Silva",
-          "url": "https://open.spotify.com/artist/1sWAcwfPuIuEdS4dSTd3HR"
+          "name": "Fernando Vinhote",
+          "url": "https://open.spotify.com/artist/4Dyw6COJR3B4yus3Z395CS"
         }
       ],
-      "duration_ms": 256824,
-      "name": "Milagre de Amor",
-      "url": "https://open.spotify.com/track/5u162KDc5vVtLW8NVxvVgg"
+      "duration_ms": 218830,
+      "name": "DNA de Maria",
+      "url": "https://open.spotify.com/track/0FXx2WlgjVPOaFDPW4FScz"
     },
     {
       "added_at": "2026-11-27 03:01:38",
@@ -371,6 +371,26 @@
       "duration_ms": 325483,
       "name": "General\u00edssima - Ao Vivo",
       "url": "https://open.spotify.com/track/4h1LQR2ZG1ekR3WswzQFgI"
+    },
+    {
+      "added_at": "2026-11-27 03:01:38",
+      "album": {
+        "name": "Gba Stage, Vol. 4",
+        "url": "https://open.spotify.com/album/65FKnbmtBigHdsqLZx9L4f"
+      },
+      "artists": [
+        {
+          "name": "GBA Stage",
+          "url": "https://open.spotify.com/artist/6s7YSVBs6f9Asf9UZydQ4s"
+        },
+        {
+          "name": "Davidson Silva",
+          "url": "https://open.spotify.com/artist/1sWAcwfPuIuEdS4dSTd3HR"
+        }
+      ],
+      "duration_ms": 235714,
+      "name": "S\u00f3 por Ti, Jesus",
+      "url": "https://open.spotify.com/track/258nDtlsgbuBNWuB1b9Sjy"
     },
     {
       "added_at": "2026-11-27 03:01:38",
@@ -431,26 +451,6 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
-        "name": "Gba Stage, Vol. 4",
-        "url": "https://open.spotify.com/album/65FKnbmtBigHdsqLZx9L4f"
-      },
-      "artists": [
-        {
-          "name": "GBA Stage",
-          "url": "https://open.spotify.com/artist/6s7YSVBs6f9Asf9UZydQ4s"
-        },
-        {
-          "name": "Davidson Silva",
-          "url": "https://open.spotify.com/artist/1sWAcwfPuIuEdS4dSTd3HR"
-        }
-      ],
-      "duration_ms": 235714,
-      "name": "S\u00f3 por Ti, Jesus",
-      "url": "https://open.spotify.com/track/258nDtlsgbuBNWuB1b9Sjy"
-    },
-    {
-      "added_at": "2026-11-27 03:01:38",
-      "album": {
         "name": "Ep 2 - O Som da Igreja 2",
         "url": "https://open.spotify.com/album/4QdvmSHaAD0eONPddZXaZp"
       },
@@ -499,6 +499,22 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
+        "name": "Aparecida",
+        "url": "https://open.spotify.com/album/1PwZ4VdOiutXpHW36p3Ix8"
+      },
+      "artists": [
+        {
+          "name": "Colo de Deus",
+          "url": "https://open.spotify.com/artist/1AY6YtpuVujP4Pa3ibD1M1"
+        }
+      ],
+      "duration_ms": 293248,
+      "name": "Aparecida",
+      "url": "https://open.spotify.com/track/7vOHQz29ONEhBzd4bid09H"
+    },
+    {
+      "added_at": "2026-11-27 03:01:38",
+      "album": {
         "name": "Cantai a Deus Com Alegria 2026",
         "url": "https://open.spotify.com/album/12i7vYVMXJEg2VkOAPWQka"
       },
@@ -515,22 +531,6 @@
       "duration_ms": 244400,
       "name": "Rios de \u00c1gua Viva",
       "url": "https://open.spotify.com/track/4dbpy5OjHBsLk2kMqs4vFa"
-    },
-    {
-      "added_at": "2026-11-27 03:01:38",
-      "album": {
-        "name": "Aparecida",
-        "url": "https://open.spotify.com/album/1PwZ4VdOiutXpHW36p3Ix8"
-      },
-      "artists": [
-        {
-          "name": "Colo de Deus",
-          "url": "https://open.spotify.com/artist/1AY6YtpuVujP4Pa3ibD1M1"
-        }
-      ],
-      "duration_ms": 293248,
-      "name": "Aparecida",
-      "url": "https://open.spotify.com/track/7vOHQz29ONEhBzd4bid09H"
     },
     {
       "added_at": "2026-11-27 03:01:38",
@@ -607,6 +607,22 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
+        "name": "Eu Amo Teu Fogo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/50aDOBi3i8BJjtj7P083fe"
+      },
+      "artists": [
+        {
+          "name": "Flavio Vitor Jr.",
+          "url": "https://open.spotify.com/artist/4TnxVt3dBBta2xVx2WWwPF"
+        }
+      ],
+      "duration_ms": 645518,
+      "name": "Eu Amo Teu Fogo - Ao Vivo",
+      "url": "https://open.spotify.com/track/7eSOw1wfGCCIdDMSSYcnM3"
+    },
+    {
+      "added_at": "2026-11-27 03:01:38",
+      "album": {
         "name": "Serei Tudo",
         "url": "https://open.spotify.com/album/2QnBj9TkGghi0M8ls9g2ms"
       },
@@ -623,22 +639,6 @@
       "duration_ms": 264566,
       "name": "Serei Tudo",
       "url": "https://open.spotify.com/track/7yUwb2VL5m2fhlZBCK0dOh"
-    },
-    {
-      "added_at": "2026-11-27 03:01:38",
-      "album": {
-        "name": "Eu Amo Teu Fogo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/50aDOBi3i8BJjtj7P083fe"
-      },
-      "artists": [
-        {
-          "name": "Flavio Vitor Jr.",
-          "url": "https://open.spotify.com/artist/4TnxVt3dBBta2xVx2WWwPF"
-        }
-      ],
-      "duration_ms": 645518,
-      "name": "Eu Amo Teu Fogo - Ao Vivo",
-      "url": "https://open.spotify.com/track/7eSOw1wfGCCIdDMSSYcnM3"
     },
     {
       "added_at": "2026-11-27 03:01:38",
@@ -699,22 +699,6 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
-        "name": "Adora\u00e7\u00e3o na Nossa Casa \u00c9 Assim (Ad10), Pt. 2",
-        "url": "https://open.spotify.com/album/60zIWipYRCsNWqWCBplUUj"
-      },
-      "artists": [
-        {
-          "name": "Colo de Deus",
-          "url": "https://open.spotify.com/artist/1AY6YtpuVujP4Pa3ibD1M1"
-        }
-      ],
-      "duration_ms": 455338,
-      "name": "Compromisso/ Jesus",
-      "url": "https://open.spotify.com/track/0XUjM9MGZp8Zbw9vA0LAm8"
-    },
-    {
-      "added_at": "2026-11-27 03:01:38",
-      "album": {
         "name": "Inflama-Me",
         "url": "https://open.spotify.com/album/2GeYgCm9jZQn2aHJVAwmXR"
       },
@@ -731,6 +715,22 @@
       "duration_ms": 401500,
       "name": "Inflama-Me",
       "url": "https://open.spotify.com/track/6wHZw0DKzottADN8MenvdQ"
+    },
+    {
+      "added_at": "2026-11-27 03:01:38",
+      "album": {
+        "name": "Adora\u00e7\u00e3o na Nossa Casa \u00c9 Assim (Ad10), Pt. 2",
+        "url": "https://open.spotify.com/album/60zIWipYRCsNWqWCBplUUj"
+      },
+      "artists": [
+        {
+          "name": "Colo de Deus",
+          "url": "https://open.spotify.com/artist/1AY6YtpuVujP4Pa3ibD1M1"
+        }
+      ],
+      "duration_ms": 455338,
+      "name": "Compromisso/ Jesus",
+      "url": "https://open.spotify.com/track/0XUjM9MGZp8Zbw9vA0LAm8"
     },
     {
       "added_at": "2026-11-27 03:01:38",
@@ -875,26 +875,6 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
-        "name": "M\u00e3e, Me Defende do Mal",
-        "url": "https://open.spotify.com/album/5B1AJ6eP1KI2BBy4qZLP2K"
-      },
-      "artists": [
-        {
-          "name": "Aline Brasil",
-          "url": "https://open.spotify.com/artist/5hf4bo5iH59sca7oXhxKpS"
-        },
-        {
-          "name": "Irm\u00e3 Kelly Patr\u00edcia",
-          "url": "https://open.spotify.com/artist/59QxXQdSzooggAKxCzWprV"
-        }
-      ],
-      "duration_ms": 300184,
-      "name": "M\u00e3e, Me Defende do Mal",
-      "url": "https://open.spotify.com/track/6rTctPkzfFketYUeht2DNl"
-    },
-    {
-      "added_at": "2026-11-27 03:01:38",
-      "album": {
         "name": "Todos os Minutos (Ao Vivo)",
         "url": "https://open.spotify.com/album/5QYwx3MBDKFPponl7UKH21"
       },
@@ -911,6 +891,26 @@
       "duration_ms": 371242,
       "name": "Todos os Minutos - Ao Vivo",
       "url": "https://open.spotify.com/track/6bxLtwqewzPeONN9tsaOae"
+    },
+    {
+      "added_at": "2026-11-27 03:01:38",
+      "album": {
+        "name": "M\u00e3e, Me Defende do Mal",
+        "url": "https://open.spotify.com/album/5B1AJ6eP1KI2BBy4qZLP2K"
+      },
+      "artists": [
+        {
+          "name": "Aline Brasil",
+          "url": "https://open.spotify.com/artist/5hf4bo5iH59sca7oXhxKpS"
+        },
+        {
+          "name": "Irm\u00e3 Kelly Patr\u00edcia",
+          "url": "https://open.spotify.com/artist/59QxXQdSzooggAKxCzWprV"
+        }
+      ],
+      "duration_ms": 300184,
+      "name": "M\u00e3e, Me Defende do Mal",
+      "url": "https://open.spotify.com/track/6rTctPkzfFketYUeht2DNl"
     },
     {
       "added_at": "2026-11-27 03:01:38",
@@ -979,6 +979,22 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
+        "name": "Santa Rita de C\u00e1ssia",
+        "url": "https://open.spotify.com/album/2csSlHzHFqDWMTTI6ZPSPy"
+      },
+      "artists": [
+        {
+          "name": "Eliana Ribeiro",
+          "url": "https://open.spotify.com/artist/7ffqgUujPJ2BxcFc8BmG5y"
+        }
+      ],
+      "duration_ms": 310772,
+      "name": "Santa Rita de C\u00e1ssia",
+      "url": "https://open.spotify.com/track/3JVlroKYf2nrOEL2bA6Jv8"
+    },
+    {
+      "added_at": "2026-11-27 03:01:38",
+      "album": {
         "name": "Quero Nascer de Novo",
         "url": "https://open.spotify.com/album/5m2smuppJg7pYpgVmNIFhO"
       },
@@ -995,22 +1011,6 @@
       "duration_ms": 370000,
       "name": "Quero Nascer de Novo",
       "url": "https://open.spotify.com/track/4PtTdxYMkEoOy67iRkOW1v"
-    },
-    {
-      "added_at": "2026-11-27 03:01:38",
-      "album": {
-        "name": "Santa Rita de C\u00e1ssia",
-        "url": "https://open.spotify.com/album/2csSlHzHFqDWMTTI6ZPSPy"
-      },
-      "artists": [
-        {
-          "name": "Eliana Ribeiro",
-          "url": "https://open.spotify.com/artist/7ffqgUujPJ2BxcFc8BmG5y"
-        }
-      ],
-      "duration_ms": 310772,
-      "name": "Santa Rita de C\u00e1ssia",
-      "url": "https://open.spotify.com/track/3JVlroKYf2nrOEL2bA6Jv8"
     },
     {
       "added_at": "2026-11-27 03:01:38",
@@ -1071,26 +1071,6 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
-        "name": "Acalma o Meu Cora\u00e7\u00e3o",
-        "url": "https://open.spotify.com/album/4znUClTL2uqwqfIZG1lVw9"
-      },
-      "artists": [
-        {
-          "name": "Aline Brasil",
-          "url": "https://open.spotify.com/artist/5hf4bo5iH59sca7oXhxKpS"
-        },
-        {
-          "name": "Adriana Arydes",
-          "url": "https://open.spotify.com/artist/2ioFpX89d2o7lA806GBITN"
-        }
-      ],
-      "duration_ms": 262000,
-      "name": "Acalma o Meu Cora\u00e7\u00e3o",
-      "url": "https://open.spotify.com/track/0bgYj6YkauDFia2BvgrL9M"
-    },
-    {
-      "added_at": "2026-11-27 03:01:38",
-      "album": {
         "name": "Quem Como Deus? (Ao Vivo)",
         "url": "https://open.spotify.com/album/4SekDo9Al4QLGhShnOmcye"
       },
@@ -1107,6 +1087,26 @@
       "duration_ms": 366386,
       "name": "Quem Como Deus? - Ao Vivo",
       "url": "https://open.spotify.com/track/5vtwzMIYiBoRqg0WLJOJFh"
+    },
+    {
+      "added_at": "2026-11-27 03:01:38",
+      "album": {
+        "name": "Acalma o Meu Cora\u00e7\u00e3o",
+        "url": "https://open.spotify.com/album/4znUClTL2uqwqfIZG1lVw9"
+      },
+      "artists": [
+        {
+          "name": "Aline Brasil",
+          "url": "https://open.spotify.com/artist/5hf4bo5iH59sca7oXhxKpS"
+        },
+        {
+          "name": "Adriana Arydes",
+          "url": "https://open.spotify.com/artist/2ioFpX89d2o7lA806GBITN"
+        }
+      ],
+      "duration_ms": 262000,
+      "name": "Acalma o Meu Cora\u00e7\u00e3o",
+      "url": "https://open.spotify.com/track/0bgYj6YkauDFia2BvgrL9M"
     },
     {
       "added_at": "2026-11-27 03:01:38",

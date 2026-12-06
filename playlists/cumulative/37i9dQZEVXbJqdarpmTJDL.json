@@ -3764,7 +3764,7 @@
       ],
       "date_added": "2021-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 241562,
       "name": "All I Want for Christmas Is You",
       "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
@@ -7140,7 +7140,7 @@
       ],
       "date_added": "2026-10-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 163831,
       "name": "BACK",
       "url": "https://open.spotify.com/track/2Pfy1OZP2yuCTzkKAxSbeS"
@@ -12800,7 +12800,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 210309,
       "name": "Cocaina Marijuana",
       "url": "https://open.spotify.com/track/7nsKK8k1I9f8mxpzg3wvYK"
@@ -23548,7 +23548,7 @@
       ],
       "date_added": "2026-03-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-06",
+      "date_removed": null,
       "duration_ms": 147368,
       "name": "GEITONIA",
       "url": "https://open.spotify.com/track/1b8LY3mEpQjXRvkyASrZOt"
@@ -29635,6 +29635,28 @@
     },
     {
       "album": {
+        "name": "KAKO DUO",
+        "url": "https://open.spotify.com/album/1f9Yk4F8aH1ahhhYGSgjqL"
+      },
+      "artists": [
+        {
+          "name": "Ivan Greko",
+          "url": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
+        },
+        {
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126000,
+      "name": "KAKO DUO",
+      "url": "https://open.spotify.com/track/3e4kpfR9sIvBcObRA4bIke"
+    },
+    {
+      "album": {
         "name": "Cruel Summer 2",
         "url": "https://open.spotify.com/album/2rZjwirB0VOMa7ycpcTiH2"
       },
@@ -32809,6 +32831,24 @@
     },
     {
       "album": {
+        "name": "H MASKA",
+        "url": "https://open.spotify.com/album/7s02hcY2INDMVrXSutvBCi"
+      },
+      "artists": [
+        {
+          "name": "Sicario",
+          "url": "https://open.spotify.com/artist/6x0pz3N2n51qG75kjMR4uV"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247346,
+      "name": "KSEHORISTO",
+      "url": "https://open.spotify.com/track/6r4ZAJs4CX42BgkePD3spY"
+    },
+    {
+      "album": {
         "name": "Dope Sport (Vol. 2)",
         "url": "https://open.spotify.com/album/73s3tfrxtsG4VoS2d0qDO1"
       },
@@ -33572,7 +33612,7 @@
       ],
       "date_added": "2021-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 262960,
       "name": "Last Christmas",
       "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
@@ -39170,7 +39210,7 @@
       ],
       "date_added": "2026-07-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 174750,
       "name": "MIA",
       "url": "https://open.spotify.com/track/6tPJmvHpENCJTsp6zA13vT"
@@ -40920,7 +40960,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 154705,
       "name": "MORE PUTA",
       "url": "https://open.spotify.com/track/63mi2Pc1CeDGjNWUn7Rn1h"
@@ -42430,7 +42470,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 205715,
       "name": "NERAIDA",
       "url": "https://open.spotify.com/track/0F09tiafRD3NSCnAisUjg6"
@@ -50026,7 +50066,7 @@
       ],
       "date_added": "2026-02-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-07",
+      "date_removed": null,
       "duration_ms": 235000,
       "name": "Primo",
       "url": "https://open.spotify.com/track/484mTE7ETTJk74VKjTTI5f"
@@ -61932,7 +61972,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 156000,
       "name": "TO XEIS ME TA LOGIA",
       "url": "https://open.spotify.com/track/0cfPGas7ZMCwPv4syhadMj"

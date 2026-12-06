@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2430,
+  "num_followers": 2436,
   "original_name": "This Is Gustavo Dudamel",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAADUSprebH4LsWpEAdYYnmQZ",
+  "snapshot_id": "axICgAAAAADQRs1u2j8ZPo3xKn6rd1ED",
   "tracks": [
     {
       "added_at": null,
@@ -759,6 +759,30 @@
       "duration_ms": 504733,
       "name": "Symphonie espagnole, Op. 21: I. Allegro non troppo",
       "url": "https://open.spotify.com/track/1iCkBg993KuHJXRBStcF28"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Tritsch-Tratsch-Polka, Op. 214 \"Triqui Traqui\"",
+        "url": "https://open.spotify.com/album/6bxVKiT5GkchJ8sb3xzRE6"
+      },
+      "artists": [
+        {
+          "name": "Johann Strauss II",
+          "url": "https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM"
+        },
+        {
+          "name": "Sim\u00f3n Bol\u00edvar Symphony Orchestra of Venezuela",
+          "url": "https://open.spotify.com/artist/5p6H6NoqsMesY9ZvMBg1tu"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        }
+      ],
+      "duration_ms": 274148,
+      "name": "Tritsch-Tratsch-Polka, Op. 214 \"Triqui Traqui\" - Arr. by Paul Desenne",
+      "url": "https://open.spotify.com/track/5Zn1qOBVyzL0DSD57sQ80G"
     },
     {
       "added_at": null,

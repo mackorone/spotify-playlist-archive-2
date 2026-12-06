@@ -2213,6 +2213,28 @@
     },
     {
       "album": {
+        "name": "altafarra_remix",
+        "url": "https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX"
+      },
+      "artists": [
+        {
+          "name": "KAROL G",
+          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+        },
+        {
+          "name": "La Obsesion",
+          "url": "https://open.spotify.com/artist/16xTQXyj7LORVb9kupiE1y"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158264,
+      "name": "altafarra_remix",
+      "url": "https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb"
+    },
+    {
+      "album": {
         "name": "AM",
         "url": "https://open.spotify.com/album/3dGUvydBX9qhg2YBMsVope"
       },
@@ -2298,7 +2320,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 190004,
       "name": "Amanece",
       "url": "https://open.spotify.com/track/3fV4G0Ane0m5VEBu75OrOK"
@@ -8236,7 +8258,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 124068,
       "name": "Dame Hombro",
       "url": "https://open.spotify.com/track/1FXksRH3lFxHPlBauolc3C"
@@ -12310,7 +12332,7 @@
       ],
       "date_added": "2025-05-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 190560,
       "name": "Es un Secreto",
       "url": "https://open.spotify.com/track/3Btqti3QpzZZr6uz5mlNzz"
@@ -19761,6 +19783,24 @@
     },
     {
       "album": {
+        "name": "LNMLDM",
+        "url": "https://open.spotify.com/album/1nEcDPHutEtjsWpvjHuPhR"
+      },
+      "artists": [
+        {
+          "name": "Hades66",
+          "url": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164642,
+      "name": "LNMLDM",
+      "url": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq"
+    },
+    {
+      "album": {
         "name": "LO MISMO DE SIEMPRE",
         "url": "https://open.spotify.com/album/3beZ5DRcWVTpXaU3ViLIF6"
       },
@@ -20464,7 +20504,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 198000,
       "name": "Love is Blind (Feat. Jung Kook of BTS)",
       "url": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7"
@@ -25900,7 +25940,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 155088,
       "name": "OWA",
       "url": "https://open.spotify.com/track/1iRyyVcMKJ5n7Dkw5bP7wq"
@@ -31364,7 +31404,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 261818,
       "name": "Se Toco El T#tito Con Mi Gl*ck",
       "url": "https://open.spotify.com/track/1LUCL6kxvKLeg5DHVJuOBJ"
@@ -31862,7 +31902,7 @@
       ],
       "date_added": "2025-06-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-29",
+      "date_removed": null,
       "duration_ms": 195824,
       "name": "Si Antes Te Hubiera Conocido",
       "url": "https://open.spotify.com/track/73scB4Q4fcOmnsBVZPmk32"
@@ -38352,7 +38392,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 181725,
       "name": "WINDOW SHOPPER",
       "url": "https://open.spotify.com/track/39W7F5Ayk3AH8cS1IoT9zV"

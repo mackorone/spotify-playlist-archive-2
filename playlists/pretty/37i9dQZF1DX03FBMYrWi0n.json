@@ -1,6 +1,6 @@
 {
   "description": "L\u2019alternatif qu\u00e9b\u00e9cois \u00e0 plein volume. Photo: Kamilou",
-  "num_followers": 10546,
+  "num_followers": 10552,
   "original_name": "ALT_QC",
   "owner": {
     "name": "Spotify",
@@ -467,18 +467,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Girls Like Us",
-        "url": "https://open.spotify.com/album/6QTOMTau9o8DUwu1EtnLt3"
+        "name": "Coming After Me",
+        "url": "https://open.spotify.com/album/6Ry0vGwEoh4yK8axw0HeRn"
       },
       "artists": [
         {
-          "name": "NOBRO",
-          "url": "https://open.spotify.com/artist/5Tomvwat8AxMGd2ewkDNPs"
+          "name": "Starcrusher",
+          "url": "https://open.spotify.com/artist/7oBx2L5mOGWX6mAqXgc6lJ"
         }
       ],
-      "duration_ms": 186219,
-      "name": "Girls Like Us",
-      "url": "https://open.spotify.com/track/0rm5ZOsXMSULEYSc97Mb8h"
+      "duration_ms": 239448,
+      "name": "Coming After Me",
+      "url": "https://open.spotify.com/track/7viap7qTgzOQMiV7vmNMCL"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -499,18 +499,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Coming After Me",
-        "url": "https://open.spotify.com/album/6Ry0vGwEoh4yK8axw0HeRn"
+        "name": "Girls Like Us",
+        "url": "https://open.spotify.com/album/6QTOMTau9o8DUwu1EtnLt3"
       },
       "artists": [
         {
-          "name": "Starcrusher",
-          "url": "https://open.spotify.com/artist/7oBx2L5mOGWX6mAqXgc6lJ"
+          "name": "NOBRO",
+          "url": "https://open.spotify.com/artist/5Tomvwat8AxMGd2ewkDNPs"
         }
       ],
-      "duration_ms": 239448,
-      "name": "Coming After Me",
-      "url": "https://open.spotify.com/track/7viap7qTgzOQMiV7vmNMCL"
+      "duration_ms": 186219,
+      "name": "Girls Like Us",
+      "url": "https://open.spotify.com/track/0rm5ZOsXMSULEYSc97Mb8h"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -691,22 +691,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Laughing at Noise",
-        "url": "https://open.spotify.com/album/4rDcTJ7vB9gddCzxPunPbY"
-      },
-      "artists": [
-        {
-          "name": "Bodywash",
-          "url": "https://open.spotify.com/artist/7mpsiMuz8gkLsEg8WVDQq7"
-        }
-      ],
-      "duration_ms": 208353,
-      "name": "Widow\u2019s Peak",
-      "url": "https://open.spotify.com/track/56dawAVvAkynQAuEyCtxeZ"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Le vice et le culte",
         "url": "https://open.spotify.com/album/4xh2GifjucHWM2RKWbQbQm"
       },
@@ -719,6 +703,22 @@
       "duration_ms": 177212,
       "name": "Le vice et le culte",
       "url": "https://open.spotify.com/track/3BM2r7uipntVCC8kLw6ghc"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Laughing at Noise",
+        "url": "https://open.spotify.com/album/4rDcTJ7vB9gddCzxPunPbY"
+      },
+      "artists": [
+        {
+          "name": "Bodywash",
+          "url": "https://open.spotify.com/artist/7mpsiMuz8gkLsEg8WVDQq7"
+        }
+      ],
+      "duration_ms": 208353,
+      "name": "Widow\u2019s Peak",
+      "url": "https://open.spotify.com/track/56dawAVvAkynQAuEyCtxeZ"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -819,22 +819,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Amaro",
-        "url": "https://open.spotify.com/album/2bq7mOidVQrgdhNq5ZveNq"
-      },
-      "artists": [
-        {
-          "name": "Bibi Club",
-          "url": "https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD"
-        }
-      ],
-      "duration_ms": 188111,
-      "name": "Amaro",
-      "url": "https://open.spotify.com/track/7ju5clDlfi2w1Busf1TjJT"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Le Roi de la montagne",
         "url": "https://open.spotify.com/album/4NdkaHhwYRFsMrk4HYEngI"
       },
@@ -847,6 +831,22 @@
       "duration_ms": 222375,
       "name": "Le Roi de la montagne",
       "url": "https://open.spotify.com/track/3Tj4NZCOKQXzG8FgZJ81fQ"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Amaro",
+        "url": "https://open.spotify.com/album/2bq7mOidVQrgdhNq5ZveNq"
+      },
+      "artists": [
+        {
+          "name": "Bibi Club",
+          "url": "https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD"
+        }
+      ],
+      "duration_ms": 188111,
+      "name": "Amaro",
+      "url": "https://open.spotify.com/track/7ju5clDlfi2w1Busf1TjJT"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -899,22 +899,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "J\u2019arrive \u00e0 la ville",
-        "url": "https://open.spotify.com/album/2lIpDsxuhuze0KH1a0Sech"
-      },
-      "artists": [
-        {
-          "name": "Bibi Club",
-          "url": "https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD"
-        }
-      ],
-      "duration_ms": 380670,
-      "name": "J\u2019arrive \u00e0 la ville",
-      "url": "https://open.spotify.com/track/5Sz7VCAOiYPhW1OGMJxQTq"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Living Light",
         "url": "https://open.spotify.com/album/3EPWOMRIcIkxkyUIKGFCjC"
       },
@@ -927,6 +911,22 @@
       "duration_ms": 213269,
       "name": "Living Light",
       "url": "https://open.spotify.com/track/0nzwzVPFrPRswVFYh5nGD6"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "J\u2019arrive \u00e0 la ville",
+        "url": "https://open.spotify.com/album/2lIpDsxuhuze0KH1a0Sech"
+      },
+      "artists": [
+        {
+          "name": "Bibi Club",
+          "url": "https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD"
+        }
+      ],
+      "duration_ms": 380670,
+      "name": "J\u2019arrive \u00e0 la ville",
+      "url": "https://open.spotify.com/track/5Sz7VCAOiYPhW1OGMJxQTq"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1095,22 +1095,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "The Flower Is Dying",
-        "url": "https://open.spotify.com/album/4C1AJtcBhRADqRriJhjqH3"
-      },
-      "artists": [
-        {
-          "name": "Grace of Arc",
-          "url": "https://open.spotify.com/artist/7k1Z0Z008CgLqUYMrdtt8t"
-        }
-      ],
-      "duration_ms": 205553,
-      "name": "The Flower Is Dying",
-      "url": "https://open.spotify.com/track/5GDeNuqlcovfVNoai7FtsN"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Dans la seconde",
         "url": "https://open.spotify.com/album/7HnrrSMdDJHGb3rlvLEqNx"
       },
@@ -1123,6 +1107,22 @@
       "duration_ms": 168853,
       "name": "Parfaite \u00e0 l'\u00e9cran",
       "url": "https://open.spotify.com/track/5pq3ofihmnROe8gCPrtCEA"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Tastes like Filth",
+        "url": "https://open.spotify.com/album/2T7AmwXtrQaIssOzS50HsC"
+      },
+      "artists": [
+        {
+          "name": "Beautiful Hotnes",
+          "url": "https://open.spotify.com/artist/3O7qHWRBG6Z6jlYMgYDXWD"
+        }
+      ],
+      "duration_ms": 139570,
+      "name": "Dah Bahs",
+      "url": "https://open.spotify.com/track/2LD4nLt5XuNcuvuEX3bmKz"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1143,18 +1143,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Tastes like Filth",
-        "url": "https://open.spotify.com/album/2T7AmwXtrQaIssOzS50HsC"
+        "name": "The Flower Is Dying",
+        "url": "https://open.spotify.com/album/4C1AJtcBhRADqRriJhjqH3"
       },
       "artists": [
         {
-          "name": "Beautiful Hotnes",
-          "url": "https://open.spotify.com/artist/3O7qHWRBG6Z6jlYMgYDXWD"
+          "name": "Grace of Arc",
+          "url": "https://open.spotify.com/artist/7k1Z0Z008CgLqUYMrdtt8t"
         }
       ],
-      "duration_ms": 139570,
-      "name": "Dah Bahs",
-      "url": "https://open.spotify.com/track/2LD4nLt5XuNcuvuEX3bmKz"
+      "duration_ms": 205553,
+      "name": "The Flower Is Dying",
+      "url": "https://open.spotify.com/track/5GDeNuqlcovfVNoai7FtsN"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1179,22 +1179,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "half smile",
-        "url": "https://open.spotify.com/album/5G1gVUZZilR2abtg15VI6A"
-      },
-      "artists": [
-        {
-          "name": "Hockitay",
-          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
-        }
-      ],
-      "duration_ms": 228240,
-      "name": "half smile",
-      "url": "https://open.spotify.com/track/0TpdlGxaVraIe1dDXdFehk"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "across the line",
         "url": "https://open.spotify.com/album/5BYIa7vnIZKaBPeP63VyDH"
       },
@@ -1207,6 +1191,22 @@
       "duration_ms": 213740,
       "name": "across the line",
       "url": "https://open.spotify.com/track/1HAcWxQUHS5iKhAjW41XH6"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Correct",
+        "url": "https://open.spotify.com/album/3FyxSOLf5zrWgC7Osw3peU"
+      },
+      "artists": [
+        {
+          "name": "Les Louanges",
+          "url": "https://open.spotify.com/artist/57GQLJX1O8guO5PVj46e6l"
+        }
+      ],
+      "duration_ms": 286128,
+      "name": "Correct",
+      "url": "https://open.spotify.com/track/3rePvNyj1VwHKnlMngBrUk"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1227,18 +1227,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Correct",
-        "url": "https://open.spotify.com/album/3FyxSOLf5zrWgC7Osw3peU"
+        "name": "half smile",
+        "url": "https://open.spotify.com/album/5G1gVUZZilR2abtg15VI6A"
       },
       "artists": [
         {
-          "name": "Les Louanges",
-          "url": "https://open.spotify.com/artist/57GQLJX1O8guO5PVj46e6l"
+          "name": "Hockitay",
+          "url": "https://open.spotify.com/artist/7bOmAhV9TyYNu90JKLiVGI"
         }
       ],
-      "duration_ms": 286128,
-      "name": "Correct",
-      "url": "https://open.spotify.com/track/3rePvNyj1VwHKnlMngBrUk"
+      "duration_ms": 228240,
+      "name": "half smile",
+      "url": "https://open.spotify.com/track/0TpdlGxaVraIe1dDXdFehk"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1319,6 +1319,22 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
+        "name": "Hail Mary",
+        "url": "https://open.spotify.com/album/1pBrdXujAE8sqU6R0JQnZ5"
+      },
+      "artists": [
+        {
+          "name": "Les Shirley",
+          "url": "https://open.spotify.com/artist/2ap4aQ8MTn4TizEKDUDEer"
+        }
+      ],
+      "duration_ms": 158986,
+      "name": "Hail Mary",
+      "url": "https://open.spotify.com/track/3RY2ZZ9CYeWh7spVMEABtZ"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
         "name": "WORST PARTY EVER",
         "url": "https://open.spotify.com/album/53MZyV26JLbusVBWkzTkbJ"
       },
@@ -1351,22 +1367,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Hail Mary",
-        "url": "https://open.spotify.com/album/1pBrdXujAE8sqU6R0JQnZ5"
-      },
-      "artists": [
-        {
-          "name": "Les Shirley",
-          "url": "https://open.spotify.com/artist/2ap4aQ8MTn4TizEKDUDEer"
-        }
-      ],
-      "duration_ms": 158986,
-      "name": "Hail Mary",
-      "url": "https://open.spotify.com/track/3RY2ZZ9CYeWh7spVMEABtZ"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Requiems",
         "url": "https://open.spotify.com/album/2BmmdZYovmaDjO6PbXrYsi"
       },
@@ -1379,6 +1379,22 @@
       "duration_ms": 269480,
       "name": "Requiem II",
       "url": "https://open.spotify.com/track/3on6lHEfvaSjmCAaMxQ1Fh"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Bingo!",
+        "url": "https://open.spotify.com/album/6TRNx1xO2gLDKHd85qtNOC"
+      },
+      "artists": [
+        {
+          "name": "La S\u00e9curit\u00e9",
+          "url": "https://open.spotify.com/artist/5ijO3JnnKpoAOTU4QaDgdW"
+        }
+      ],
+      "duration_ms": 127493,
+      "name": "Nah Nah",
+      "url": "https://open.spotify.com/track/0oIwCUL8r2XDNYcYZ2PuuD"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1399,18 +1415,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Bingo!",
-        "url": "https://open.spotify.com/album/6TRNx1xO2gLDKHd85qtNOC"
+        "name": "BASS WOMB ROOM: My \u201890s 4-Track Demos x Field Recordings",
+        "url": "https://open.spotify.com/album/6fjU91qQwCfo7tlQ2yQx8p"
       },
       "artists": [
         {
-          "name": "La S\u00e9curit\u00e9",
-          "url": "https://open.spotify.com/artist/5ijO3JnnKpoAOTU4QaDgdW"
+          "name": "Melissa Auf der Maur",
+          "url": "https://open.spotify.com/artist/1icaufOGQKlDwcb5vhYHkP"
         }
       ],
-      "duration_ms": 127493,
-      "name": "Nah Nah",
-      "url": "https://open.spotify.com/track/0oIwCUL8r2XDNYcYZ2PuuD"
+      "duration_ms": 221587,
+      "name": "... And The Next Day",
+      "url": "https://open.spotify.com/track/5InE9SicL7UXEdGeg92g9n"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1447,22 +1463,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "BASS WOMB ROOM: My \u201890s 4-Track Demos x Field Recordings",
-        "url": "https://open.spotify.com/album/6fjU91qQwCfo7tlQ2yQx8p"
-      },
-      "artists": [
-        {
-          "name": "Melissa Auf der Maur",
-          "url": "https://open.spotify.com/artist/1icaufOGQKlDwcb5vhYHkP"
-        }
-      ],
-      "duration_ms": 221587,
-      "name": "... And The Next Day",
-      "url": "https://open.spotify.com/track/5InE9SicL7UXEdGeg92g9n"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "AVALANCHE",
         "url": "https://open.spotify.com/album/1i3FlcMGOBhQN9jkgUdJ1t"
       },
@@ -1475,6 +1475,22 @@
       "duration_ms": 229355,
       "name": "AVALANCHE",
       "url": "https://open.spotify.com/track/29XWfrcAx8kuaQ8EiTOkad"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Where You Haunt Me: Part 2",
+        "url": "https://open.spotify.com/album/2LXonM7FX9YMTfSRASV2Rb"
+      },
+      "artists": [
+        {
+          "name": "Dear Youth",
+          "url": "https://open.spotify.com/artist/2agcmBxvoowsOAvwSbvLxG"
+        }
+      ],
+      "duration_ms": 199320,
+      "name": "I Can't Give You What You Want",
+      "url": "https://open.spotify.com/track/69vnX0jY8jLoTQ2fsJpoM9"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1495,22 +1511,6 @@
       "duration_ms": 172775,
       "name": "No\u00e9mie",
       "url": "https://open.spotify.com/track/4oCgp8ST7NPd94lE3q2Fv9"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "Where You Haunt Me: Part 2",
-        "url": "https://open.spotify.com/album/2LXonM7FX9YMTfSRASV2Rb"
-      },
-      "artists": [
-        {
-          "name": "Dear Youth",
-          "url": "https://open.spotify.com/artist/2agcmBxvoowsOAvwSbvLxG"
-        }
-      ],
-      "duration_ms": 199320,
-      "name": "I Can't Give You What You Want",
-      "url": "https://open.spotify.com/track/69vnX0jY8jLoTQ2fsJpoM9"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1579,18 +1579,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Moindre Mal",
-        "url": "https://open.spotify.com/album/0VxQ4mEKzj1WmMZmCYPyuL"
+        "name": "Seul",
+        "url": "https://open.spotify.com/album/3veZxdSOEopgxyOxouEvXj"
       },
       "artists": [
         {
-          "name": "Moindre Mal",
-          "url": "https://open.spotify.com/artist/30BtBeDtNxVUNJQtly9vFo"
+          "name": "Choses Sauvages",
+          "url": "https://open.spotify.com/artist/0V9SOqHRWOifVZQLFyDfG9"
         }
       ],
-      "duration_ms": 209838,
-      "name": "Effigie",
-      "url": "https://open.spotify.com/track/1R1r4Ki69qkng1gkXv46eR"
+      "duration_ms": 214618,
+      "name": "Seul",
+      "url": "https://open.spotify.com/track/5E68WhqLfnLPXEHJe9JH1I"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1611,18 +1611,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Seul",
-        "url": "https://open.spotify.com/album/3veZxdSOEopgxyOxouEvXj"
+        "name": "Moindre Mal",
+        "url": "https://open.spotify.com/album/0VxQ4mEKzj1WmMZmCYPyuL"
       },
       "artists": [
         {
-          "name": "Choses Sauvages",
-          "url": "https://open.spotify.com/artist/0V9SOqHRWOifVZQLFyDfG9"
+          "name": "Moindre Mal",
+          "url": "https://open.spotify.com/artist/30BtBeDtNxVUNJQtly9vFo"
         }
       ],
-      "duration_ms": 214618,
-      "name": "Seul",
-      "url": "https://open.spotify.com/track/5E68WhqLfnLPXEHJe9JH1I"
+      "duration_ms": 209838,
+      "name": "Effigie",
+      "url": "https://open.spotify.com/track/1R1r4Ki69qkng1gkXv46eR"
     },
     {
       "added_at": "2026-12-04 05:02:44",

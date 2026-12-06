@@ -1306,7 +1306,7 @@
       ],
       "date_added": "2024-08-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 216933,
       "name": "Beni Anla",
       "url": "https://open.spotify.com/track/4hDNZTqjqDrtM07DaOYAei"
@@ -2070,6 +2070,24 @@
       "duration_ms": 153533,
       "name": "B\u0131rakt\u0131\u011f\u0131n Gibi",
       "url": "https://open.spotify.com/track/6xbGuKshqxhGvECYXF2hD9"
+    },
+    {
+      "album": {
+        "name": "Can Veriyorum",
+        "url": "https://open.spotify.com/album/0smPSvUCFX30s6u1EgRmHP"
+      },
+      "artists": [
+        {
+          "name": "Ya\u011fmur Ta\u015f",
+          "url": "https://open.spotify.com/artist/1wImSviQ1RWjE4hcNqKBXu"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248371,
+      "name": "Can Veriyorum",
+      "url": "https://open.spotify.com/track/0CC3k0mAQBb0ssGz8Nsb23"
     },
     {
       "album": {
@@ -4424,7 +4442,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 153779,
       "name": "Kah\u0131r",
       "url": "https://open.spotify.com/track/0RXrIaNnCkUkrUGEvGJzRq"
@@ -7044,6 +7062,24 @@
       "duration_ms": 142319,
       "name": "s\u00f6z verdin",
       "url": "https://open.spotify.com/track/5y8DQ3n0EgupEfRrV6oWcU"
+    },
+    {
+      "album": {
+        "name": "S\u00f6z\u00fcm Var",
+        "url": "https://open.spotify.com/album/6lDXADcUspITwtB0clVskA"
+      },
+      "artists": [
+        {
+          "name": "\u0130sa \u00d6zkocaman",
+          "url": "https://open.spotify.com/artist/0U4jQs28By5TA9EzKTG6vZ"
+        }
+      ],
+      "date_added": "2026-12-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184166,
+      "name": "S\u00f6z\u00fcm Var",
+      "url": "https://open.spotify.com/track/5ZFxmhpRCM9HuOrx20Lgz9"
     },
     {
       "album": {

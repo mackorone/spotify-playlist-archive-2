@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,519 likes - 83 songs - 4 hr 54 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,523 likes - 84 songs - 4 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -91,5 +91,6 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 81 | [Hail Saturn](https://open.spotify.com/track/3Vzo4v0VEvcY8VigOjTC7u) | [Starikova](https://open.spotify.com/artist/7lVjvuDLeUaqOqsTAiw2oA) | [Hail Saturn / Damnation](https://open.spotify.com/album/2b2T6BtljYWoiPKhtfPEiD) | 3:11 |
 | 82 | [Numb](https://open.spotify.com/track/7HqIvd6PvGOw7pl5JQzu6w) | [Lone Tree](https://open.spotify.com/artist/0VAj0iiD96mFA60tqZrtUU) | [Numb](https://open.spotify.com/album/3EsDA8iLpBu1NIUAYCGTRR) | 4:26 |
 | 83 | [Social Sedative](https://open.spotify.com/track/1PvqB5uLTFw9H9HQOdVuGZ) | [One Dimensional Creatures](https://open.spotify.com/artist/7o6WniivmQftDih58zgQ8o) | [Social Sedative](https://open.spotify.com/album/6MVZOefj4NB2t6sPjxvIl2) | 2:04 |
+| 84 | [Be Right Here](https://open.spotify.com/track/5bb4mLHW4JaJjLB7z9Pu38) | [Dave Christen](https://open.spotify.com/artist/3pLpSZzfhqSloT7Cidly8l) | [Be Right Here](https://open.spotify.com/album/5jjjFyrWKTaATTx3P4UtHs) | 4:09 |
 
-Snapshot ID: `AAAHduGEhAA8vwDwSTXxys2FCxU01VQB`
+Snapshot ID: `AAAHd0z83ock0VL9hVtv9x1ZaHVJA2CH`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSSLTEOzJTCp.md) - [plain]
 
 > Spotify editors' picks for the best bass songs of 2025\. Featuring Skrillex 🤘
 
-[Spotify](https://open.spotify.com/user/spotify) - 40,627 likes - 80 songs - 4 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 40,637 likes - 80 songs - 4 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -72,7 +72,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSSLTEOzJTCp.md) - [plain]
 | 62 | [On Repeat](https://open.spotify.com/track/3omJaHrNFLXojdXfDiuZr3) | [DJ Zinc](https://open.spotify.com/artist/1cwlYsgHBYvLzT4C24AliQ), [Mila Falls](https://open.spotify.com/artist/5m1yocXnIqkhC8dyQQd6Ve) | [On Repeat](https://open.spotify.com/album/3I2lDwSVxoaXWo8FMtWjtR) | 2:01 |
 | 63 | [HOOLIGANS](https://open.spotify.com/track/0bcoPdat6SIiixawZvWNws) | [GHENGAR](https://open.spotify.com/artist/6g6OqIpMMbEkhhtEODZaGf), [Izzy Vadim](https://open.spotify.com/artist/3mEgLhTVxuUG4n1ezLNY5l) | [HOOLIGANS](https://open.spotify.com/album/4assuAhpOy71OEyYQqhIJT) | 2:07 |
 | 64 | [Healing](https://open.spotify.com/track/2eYQw2SkWD4tw4U5TUMnOI) | [Whales](https://open.spotify.com/artist/5zId1SmYy46E9v2KQsSTFR) | [Healing](https://open.spotify.com/album/3lt8HF91bthKnbiGO1uN83) | 2:50 |
-| 65 | [Around The World \(La La La\)](https://open.spotify.com/track/1Ob2xtKYCrDW8DAdW31BDV) | [Jessica Audiffred](https://open.spotify.com/artist/4odLDriBk6oEZotzLPTSnD), [SampliFire](https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa) | [Around The World \(La La La\)](https://open.spotify.com/album/4gG3KDbKZX4wHJvOM4z1WH) | 3:37 |
+| 65 | [Around The World \(La La La\)](https://open.spotify.com/track/1Ob2xtKYCrDW8DAdW31BDV) | [Jessica Audiffred](https://open.spotify.com/artist/4odLDriBk6oEZotzLPTSnD), [Samplifire](https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa) | [Around The World \(La La La\)](https://open.spotify.com/album/4gG3KDbKZX4wHJvOM4z1WH) | 3:37 |
 | 66 | [Innocence 2025](https://open.spotify.com/track/3dNDt0VLKc0xUcuTI20Q73) | [NERO](https://open.spotify.com/artist/4uRYpUQZrNrY5t8tAv3XrD), [Taiki Nulight](https://open.spotify.com/artist/4QWmN97HRZya55JvxN3I5a) | [Innocence 2025](https://open.spotify.com/album/5zumT6xPCZUHJnKR2ng3pY) | 2:48 |
 | 67 | [Save Me](https://open.spotify.com/track/4MgH7JjZQAPgIBf0lrdbie) | [Kai Wachi](https://open.spotify.com/artist/2fNr4ldujwq97v1jWeqs8K), [Black Tiger Sex Machine](https://open.spotify.com/artist/0o9qzOHuHkGZ3xMFKpMFkC) | [Save Me](https://open.spotify.com/album/0CynI5NfrzuzNT7JHnXddI) | 3:16 |
 | 68 | [aloneee](https://open.spotify.com/track/3VI18yUrJL8yCCiKZHDeNR) | [WINK](https://open.spotify.com/artist/0tmvLj5Sa3njrifpuruKBu) | [aloneee](https://open.spotify.com/album/0xMW8Nm6p4mEVnGOwbIHdw) | 3:32 |

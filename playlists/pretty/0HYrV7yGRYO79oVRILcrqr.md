@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,053 likes - 107 songs - 6 hr 48 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,054 likes - 108 songs - 6 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -115,5 +115,6 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 105 | [State of Leonida](https://open.spotify.com/track/3MhbG1sOeCERYbjBpias4L) | [Adriaan van Willigen](https://open.spotify.com/artist/5B8NKMTyx9Dbnt6LQbnni5) | [State of Leonida](https://open.spotify.com/album/1TAxeQmTI0R3Sy79gEfDbL) | 3:25 |
 | 106 | [Hurricane](https://open.spotify.com/track/6VNJ3lVUQe1fxE0Xj0KHGq) | [Groove Vultures](https://open.spotify.com/artist/4mxU5Dnd342CsqAS6viJuj) | [Hurricane](https://open.spotify.com/album/1PJK4bgT3KLWU3Knc1EiCz) | 5:13 |
 | 107 | [Vidas Pasadas](https://open.spotify.com/track/6Rvpe5Db2ZzZeIHOH5TciE) | [Deserts](https://open.spotify.com/artist/40ABL58vej8tTW6juCoWds) | [Vidas Pasadas](https://open.spotify.com/album/1zMRPVPf1vMEV6PRShCXNR) | 4:05 |
+| 108 | [Preguntas Encendidas](https://open.spotify.com/track/7mi9Iz5mgyhcDFieMt1y1V) | [The Tramp´s Dream](https://open.spotify.com/artist/4cfmG5lJlSVg4Powvjo45l) | [Preguntas Encendidas](https://open.spotify.com/album/4pbsJBZQMX65u2Cl3DwLrB) | 5:42 |
 
-Snapshot ID: `AAANig6ZhTdIUaX5owCs4pcI4QJXgpuJ`
+Snapshot ID: `AAANjftnVi1kpyMor9vzmZj+9HnNdV2Z`

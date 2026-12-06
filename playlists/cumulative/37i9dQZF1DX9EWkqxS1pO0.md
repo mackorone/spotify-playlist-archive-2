@@ -4,7 +4,7 @@
 
 > Yeni favori sanatçını keşfet ⚡ Kapak: ARDA
 
-512 songs - 1 day 2 hr 22 min
+514 songs - 1 day 2 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -79,7 +79,7 @@
 | [Ben Senden Vazgeçtim](https://open.spotify.com/track/4yIhqxUae3MRs01FcRsHKr) | [Venüs](https://open.spotify.com/artist/0Eww2KCVprS4Lj6qoLQlpf) | [Ben Senden Vazgeçtim](https://open.spotify.com/album/07EhNBkJe0umxMd4O9bsCF) | 3:43 | 2026-11-03 |  |
 | [Benden Öte](https://open.spotify.com/track/6JfgPAQw0QReNRefKBu13n) | [Kaan Ceylan](https://open.spotify.com/artist/3c78ilDTckX5klD0x6fHlj) | [Benden Öte](https://open.spotify.com/album/6Qq7CP7qhgqwW3bvrMpHnw) | 2:50 | 2025-12-11 |  |
 | [Beni Alıp Götürmüşler](https://open.spotify.com/track/33cFNf5A2VxX8pHjeC3Xam) | [2bin7](https://open.spotify.com/artist/2M3UxH9J4IsFHtY9OUNSlk) | [Beni Alıp Götürmüşler](https://open.spotify.com/album/36pTGIULIAIzLWLFLBY1AR) | 4:01 | 2026-02-27 | 2026-03-28 |
-| [Beni Anla](https://open.spotify.com/track/4hDNZTqjqDrtM07DaOYAei) | [Geceyi Kurtar](https://open.spotify.com/artist/1zIb6ucwFl2fiewnPQNE5f) | [Beni Anla](https://open.spotify.com/album/0168AFy8qdzlb6z5NddBxt) | 3:36 | 2024-08-15 |  |
+| [Beni Anla](https://open.spotify.com/track/4hDNZTqjqDrtM07DaOYAei) | [Geceyi Kurtar](https://open.spotify.com/artist/1zIb6ucwFl2fiewnPQNE5f) | [Beni Anla](https://open.spotify.com/album/0168AFy8qdzlb6z5NddBxt) | 3:36 | 2024-08-15 | 2026-12-06 |
 | [beni arama](https://open.spotify.com/track/6LM3yarovhF9jCQlw4mfhv) | [zei](https://open.spotify.com/artist/0EuuCfvKdq4FHDyXHoOspa) | [beni arama](https://open.spotify.com/album/6caVqc1z4VLFKXFpkEBvJB) | 2:08 | 2025-07-24 | 2026-03-28 |
 | [Beni de Kendine Benzettin](https://open.spotify.com/track/2ZbYaf7AzESGpVd3yjcKeD) | [üçkuruş](https://open.spotify.com/artist/52j3mRmOcAWQ5BfBAwkoqK) | [Beni de Kendine Benzettin](https://open.spotify.com/album/4FrcDo79Wu0sZkhPPnOw6F) | 2:58 | 2024-08-08 | 2024-10-10 |
 | [beni sen delirttin](https://open.spotify.com/track/3QUTdtNOBOgwvuFazxpyBN) | [Öykü Dörter](https://open.spotify.com/artist/610R56u4V2V2kVtyLenbFA) | [beni sen delirttin](https://open.spotify.com/album/70ETsLDEvUTlcYgJn2Pi4R) | 2:56 | 2024-06-20 | 2025-03-01 |
@@ -122,6 +122,7 @@
 | [Bırak Yağsın Üstümüze](https://open.spotify.com/track/5PNjTV9IaVXBwM62tnlvas) | [Soft Analog](https://open.spotify.com/artist/0FWmCLXYps2U14dmCsiK82) | [Bırak Yağsın Üstümüze](https://open.spotify.com/album/66b0VdRWG80fxAxkwYUysu) | 3:20 | 2025-09-25 | 2026-10-14 |
 | [Bıraktım Kendimi](https://open.spotify.com/track/7korBCTdbsKmVODaL0HZbe) | [Büşra Targan](https://open.spotify.com/artist/3B7KIZNV69En8cYOMQhGHg) | [Bıraktım Kendimi](https://open.spotify.com/album/13ej0ETDvXuyZb9yXGB18Y) | 3:02 | 2025-09-25 | 2025-11-07 |
 | [Bıraktığın Gibi](https://open.spotify.com/track/6xbGuKshqxhGvECYXF2hD9) | [Ege Sel](https://open.spotify.com/artist/3ppamONbm5lz6Ho7wSWzVy) | [Bıraktığın Gibi](https://open.spotify.com/album/5SmRlGzV4wXUFrVcEoyfFJ) | 2:33 | 2025-01-23 | 2025-02-08 |
+| [Can Veriyorum](https://open.spotify.com/track/0CC3k0mAQBb0ssGz8Nsb23) | [Yağmur Taş](https://open.spotify.com/artist/1wImSviQ1RWjE4hcNqKBXu) | [Can Veriyorum](https://open.spotify.com/album/0smPSvUCFX30s6u1EgRmHP) | 4:08 | 2026-12-01 |  |
 | [Canavar](https://open.spotify.com/track/4Gg49dc8s9lheUrHKo4Hsh) | [Tesadüfen Karşılaştık](https://open.spotify.com/artist/1Fm0unHNngf7VWVc0yR0H6) | [Canavar](https://open.spotify.com/album/2uRcOyoy4z52aIfA3tz8IG) | 3:49 | 2026-10-06 | 2026-11-18 |
 | [CEFA](https://open.spotify.com/track/2E353Ryk8kbFjQrhYqOKpY) | [Azalp](https://open.spotify.com/artist/7hfpzXndG6A2QaUeJJ985O) | [CEFA](https://open.spotify.com/album/6fdmo0O7mZdb7IV23M3FwQ) | 3:23 | 2026-12-01 |  |
 | [Cehennem](https://open.spotify.com/track/6ehRO2mp6xhudE2d9AnZZ5) | [Ozthewiz](https://open.spotify.com/artist/2ANKUXtknFmV4EKgoix3kC) | [Cehennem](https://open.spotify.com/album/6Iyv9RjR6T2OcEV2EK8Uu1) | 2:25 | 2024-06-20 | 2024-08-09 |
@@ -250,7 +251,7 @@
 | [İzlerim](https://open.spotify.com/track/60aYyHOqGlZIb4V8YzO77Y) | [OD Band](https://open.spotify.com/artist/4jT7a6Eq3mnAxfboEQLvzL) | [İzlerim](https://open.spotify.com/album/0Ytzk1Gaw628FXQR4tJOn1) | 4:04 | 2026-04-17 | 2026-05-09 |
 | [İçimdeki Yalnızlar Uyandı](https://open.spotify.com/track/6APkosKtqkaP79d5zsMyI2) | [Tuğçe Bürge](https://open.spotify.com/artist/7ki317glV5cmTMG8rvUlcF) | [İçimdeki Yalnızlar Uyandı](https://open.spotify.com/album/5Y06UqoD6w16yC710MulKV) | 4:29 | 2026-02-19 | 2026-02-28 |
 | [İşte De Böyle](https://open.spotify.com/track/7dX613EBq3NEULW2oHzHyO) | [Duru And](https://open.spotify.com/artist/79h9QbZLQ5w3lgDxDOanyQ) | [İşte De Böyle](https://open.spotify.com/album/4PMB0miN18Yl10OQIPo9X3) | 2:21 | 2025-08-28 | 2025-09-05 |
-| [Kahır](https://open.spotify.com/track/0RXrIaNnCkUkrUGEvGJzRq) | [Eytan](https://open.spotify.com/artist/3rtgZpxBTGp6NWtLMDvvEO) | [Kahır](https://open.spotify.com/album/0DZNCGeuOKUmcJNa6dHTZd) | 2:33 | 2026-12-01 |  |
+| [Kahır](https://open.spotify.com/track/0RXrIaNnCkUkrUGEvGJzRq) | [Eytan](https://open.spotify.com/artist/3rtgZpxBTGp6NWtLMDvvEO) | [Kahır](https://open.spotify.com/album/0DZNCGeuOKUmcJNa6dHTZd) | 2:33 | 2026-12-01 | 2026-12-06 |
 | [Kalbim Atmıyor Sana](https://open.spotify.com/track/6HEUqS6m0xBMm6gYQWttVg) | [Nil Dönmez](https://open.spotify.com/artist/1VVCToquAQNb7cFzQiShUv) | [Kalbim Atmıyor Sana](https://open.spotify.com/album/1efNMfOsupvALJeggz7shl) | 2:45 | 2026-11-17 |  |
 | [Kalbim Vazgeçer mi?](https://open.spotify.com/track/008H1sk94IpxHMBCKmFmGI) | [Pınar Çubukçu](https://open.spotify.com/artist/0KrM666qwols9GarWiIMCD) | [Kalbim Vazgeçer mi?](https://open.spotify.com/album/7gPUDvmlP1T8ZKxYylVgHA) | 2:58 | 2024-09-05 | 2024-10-04 |
 | [Kalbimdeki Yalan](https://open.spotify.com/track/0Md8mXvHgIH0CULDADlCNS) | [JÖN](https://open.spotify.com/artist/6WCFzb5nBUxM8n4PzAeFFl) | [Kalbimdeki Yalan](https://open.spotify.com/album/4Qyyc8oFggnxKG8nk9ieaL) | 4:00 | 2025-11-06 | 2025-12-12 |
@@ -393,6 +394,7 @@
 | [söyle](https://open.spotify.com/track/0FzsSOV5EykJCiENiwA7CC) | [Cem Pilevneli](https://open.spotify.com/artist/5cysAsZNRZfLtjqhGEqXtB), [Valntn](https://open.spotify.com/artist/1sdnOXw9epamqw5ERPK8T5) | [söyle](https://open.spotify.com/album/2FYQF7rXRJr2Fs6XH3UZUM) | 3:21 | 2024-10-03 |  |
 | [Söyle](https://open.spotify.com/track/3GJtSiuMC5cGk2d3tYKPEy) | [Umur Doma](https://open.spotify.com/artist/2kv6srmlOrk6584oHo4XGj) | [Söyle](https://open.spotify.com/album/3072jVrXZMpKPdHaNUyR3S) | 2:32 | 2024-08-29 | 2024-12-18 |
 | [söz verdin](https://open.spotify.com/track/5y8DQ3n0EgupEfRrV6oWcU) | [YİĞİT](https://open.spotify.com/artist/6l4kyVDSmq4s3VOo8Gmv7T) | [söz verdin](https://open.spotify.com/album/6PWPe4C28goixCnceup6GP) | 2:22 | 2025-11-14 | 2025-11-19 |
+| [Sözüm Var](https://open.spotify.com/track/5ZFxmhpRCM9HuOrx20Lgz9) | [İsa Özkocaman](https://open.spotify.com/artist/0U4jQs28By5TA9EzKTG6vZ) | [Sözüm Var](https://open.spotify.com/album/6lDXADcUspITwtB0clVskA) | 3:04 | 2026-12-01 |  |
 | [Sırf Seni Sevdim Diye](https://open.spotify.com/track/7o2d4vOKZ1dugIcvetBxEN) | [Batuhan Fırat](https://open.spotify.com/artist/3J46rgE1UN7Wih4cTlnJZA) | [Sırf Seni Sevdim Diye](https://open.spotify.com/album/0Ati2Xxis7AI2kTMM8cPpt) | 2:49 | 2025-07-15 | 2025-07-18 |
 | [takıntı](https://open.spotify.com/track/2wWPDdPeAI35eTzTwICe4G) | [Egemen Akkol](https://open.spotify.com/artist/0ElJABfA5B9H3gSqB6wf4l) | [takıntı](https://open.spotify.com/album/2XGZQo8GbyLmJQqGwJO3aQ) | 2:49 | 2024-08-22 | 2025-01-26 |
 | [Tamam](https://open.spotify.com/track/04bEcRfmY6N3rsfSlfuc7p) | [Sena Şahin](https://open.spotify.com/artist/40VwjQ6yxDV90bjbDU124W) | [Tamam](https://open.spotify.com/album/33H5Kl14pixalyKydBKoUF) | 2:55 | 2024-09-19 | 2024-09-22 |

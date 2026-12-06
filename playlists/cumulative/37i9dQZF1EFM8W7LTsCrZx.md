@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/5aLMfjiruumRxGGkZpYdTQ">Ben \(of Waterboutus\)</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-163 songs - 6 hr 48 min
+167 songs - 6 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -58,11 +58,13 @@
 | [gesagtgetan](https://open.spotify.com/track/5D2Zqr3n0uR8m17JNRwnAi) | [Lugatti & 9ine](https://open.spotify.com/artist/4eZg2h2Qez5XuD6PQAqGie) | [Gesagt Getan](https://open.spotify.com/album/0IeJq03H8GLnjmnQYX9CIB) | 1:59 | 2026-06-09 |  |
 | [GHETTO GOSPEL](https://open.spotify.com/track/5nMDsxrWNZsJ61qdTzm7OG) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [THIZZY52](https://open.spotify.com/artist/1dVKBw8iMPpS1almxwIVI3) | [KULT](https://open.spotify.com/album/7CIFDR37hKi31m5jfratbz) | 2:44 | 2026-06-09 |  |
 | [GIRLS NIGHT](https://open.spotify.com/track/3XGyzbloYVg9rWO2anCbeE) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 2:37 | 2026-10-03 |  |
+| [Gleis 13](https://open.spotify.com/track/03ipGn4Rf1qAPrXLeuGuSX) | [Trettmann](https://open.spotify.com/artist/6QzzeKV0VcnT2vJMYDPuL4) | [Smile](https://open.spotify.com/album/2WhLWXBBkkFqlyhHjREHyp) | 2:18 | 2026-12-05 |  |
 | [Glitch](https://open.spotify.com/track/1sMIJnKvXXp6SXB0Ko6vPM) | [Gzuz](https://open.spotify.com/artist/5eioJDe26lOqkAMbuhzZYs) | [SCHERBENHAUS](https://open.spotify.com/album/6NmkkyoVSFlXVCHEoT8I7M) | 2:49 | 2026-06-09 |  |
 | [Glock 17](https://open.spotify.com/track/0GtFRCbcK2PBoOMnB6jZS5) | [Gzuz](https://open.spotify.com/artist/5eioJDe26lOqkAMbuhzZYs) | [SCHERBENHAUS](https://open.spotify.com/album/6NmkkyoVSFlXVCHEoT8I7M) | 1:53 | 2026-06-09 |  |
 | [Gone](https://open.spotify.com/track/0nl3c2C0yvPpbYibIYYIEp) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [Say Less \(Bonus\)](https://open.spotify.com/album/6C9yE5GnQrsrHjXexRn1Cc) | 2:16 | 2026-06-09 | 2026-06-19 |
 | [Gone](https://open.spotify.com/track/5QUYv8Tr6EwFPuwgA4nk2R) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [Say Less \(Bonus\)](https://open.spotify.com/album/14S5zqF3K8R0XX15aKEXoV) | 2:16 | 2026-06-25 |  |
 | [Gone](https://open.spotify.com/track/6qVXnHdSd0sRih0Wd0AVst) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [Say Less](https://open.spotify.com/album/1IIUr3VeycdEm8O201gGBC) | 2:16 | 2026-06-24 | 2026-06-26 |
+| [grabstein](https://open.spotify.com/track/1OQqkQLV6RCq2FMJdbMkqk) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [reezy](https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q) | [grabstein](https://open.spotify.com/album/2E9G6LTul1R8tLNrRjql31) | 2:45 | 2026-12-05 |  |
 | [GRILL ROYAL](https://open.spotify.com/track/7jJR5j9jZd8ELDph3B26gT) | [t\-low](https://open.spotify.com/artist/3tQzzidoPfVifoURnDfgmD) | [EVERYTHINGS PURPLE 3](https://open.spotify.com/album/5rtzdLY5wUHxFoNscDt3Ih) | 2:15 | 2026-06-09 |  |
 | [Halleluja](https://open.spotify.com/track/4Fkx5o8Im6eS4IQ2P4scPb) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 3:17 | 2026-10-03 |  |
 | [Hart gehen ohne Grund](https://open.spotify.com/track/4zST3MYTa3Mj31aMyhLUel) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Bossbaby Tape](https://open.spotify.com/album/5GWhPUtYOpjZo28JNQaFzq) | 2:06 | 2026-06-09 |  |
@@ -94,6 +96,7 @@
 | [Marmorboden](https://open.spotify.com/track/0Af4QsTJeFF9Qn0UW4iHM3) | [Jano](https://open.spotify.com/artist/7L47OSdJj97aLcHuHVm6k3) | [Marmorboden](https://open.spotify.com/album/6KGh0Lg2MJhjIaSjXOt5Nj) | 2:14 | 2026-06-09 |  |
 | [Maske weg](https://open.spotify.com/track/3eVgCJOjrVgBa087nZ7jWE) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [traence](https://open.spotify.com/album/3Oxkc0e9D6eTJUL4e1yiEE) | 2:58 | 2026-06-09 |  |
 | [Mein Blut](https://open.spotify.com/track/0Gt2V17WTLAL4VdmueTfS7) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [traence](https://open.spotify.com/album/3Oxkc0e9D6eTJUL4e1yiEE) | 2:05 | 2026-06-09 |  |
+| [Mein Song](https://open.spotify.com/track/5nVTpAh53tpyXrrkmBoj0g) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Mein Song](https://open.spotify.com/album/7Ae3Yg5pLiQmrAMS9IQtvg) | 2:17 | 2026-12-05 |  |
 | [MILLIES](https://open.spotify.com/track/0L7pC2UBcxH0vQDvBeygMQ) | [Juju](https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF), [Ledbyher](https://open.spotify.com/artist/4UDkTxtdr3HpZrDRu9727s) | [44 ME](https://open.spotify.com/album/0zKLi0wo0t1F2jWJ3fgQsm) | 1:46 | 2026-10-03 |  |
 | [Moneyfeen](https://open.spotify.com/track/0AuQf2tbJaP5gNw6xVUtc0) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moneyfeen](https://open.spotify.com/album/2h0BSzn8CrAUCYENsGpbFI) | 2:39 | 2026-06-09 |  |
 | [Motte](https://open.spotify.com/track/2GMODpP7Gm5vI1upzdRnCz) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Moth Music](https://open.spotify.com/album/0LM5Rb2wxnsyPBKA6unakp) | 3:17 | 2026-10-03 |  |
@@ -149,6 +152,7 @@
 | [sum2prove](https://open.spotify.com/track/1q7IYCxubbwfV282bpcK9H) | [Joje](https://open.spotify.com/artist/2S6bNoFLN4xiDSoEHlPE3s) | [sum2prove](https://open.spotify.com/album/1qEOjUnBtxpxgcQHpRUGLT) | 1:31 | 2026-10-03 |  |
 | [Tage die uns brechen](https://open.spotify.com/track/4A6FX1XiK7tD48Omknk2Bs) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3) | [Bossbaby Tape](https://open.spotify.com/album/5GWhPUtYOpjZo28JNQaFzq) | 3:16 | 2026-06-09 |  |
 | [TAGTRAUM](https://open.spotify.com/track/5AP18jFPVYivF6m24upp8L) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [KULT](https://open.spotify.com/album/7CIFDR37hKi31m5jfratbz) | 2:35 | 2026-06-09 |  |
+| [Teilen](https://open.spotify.com/track/78xAmq6lUUDTZKwrOYVeus) | [Bambita](https://open.spotify.com/artist/5VRTu30WwBk1CacbGruYWT) | [Teilen](https://open.spotify.com/album/0BCUG738AB4bbJkL3AfuvI) | 2:32 | 2026-12-05 |  |
 | [Theorie und Praxis](https://open.spotify.com/track/3PTdT1lrROgSRZzHknt8x6) | [Souly](https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3), [makko](https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt) | [Bossbaby Tape](https://open.spotify.com/album/5GWhPUtYOpjZo28JNQaFzq) | 2:35 | 2026-06-09 |  |
 | [TONY STARK](https://open.spotify.com/track/3gke8lkcCbMv5D8ab3PMjx) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz) | [KULT](https://open.spotify.com/album/7CIFDR37hKi31m5jfratbz) | 2:04 | 2026-06-09 |  |
 | [Too Many](https://open.spotify.com/track/61u6ZzrgtkYGR54OrgCoEg) | [Boondawg](https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz), [LUIS](https://open.spotify.com/artist/1GdFniPzxbAmIGIn89RwoI) | [Say Less \(Bonus\)](https://open.spotify.com/album/6C9yE5GnQrsrHjXexRn1Cc) | 2:48 | 2026-06-09 | 2026-06-22 |

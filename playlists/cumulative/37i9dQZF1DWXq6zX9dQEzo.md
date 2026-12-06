@@ -4,7 +4,7 @@
 
 > Let the weights go up and the blessings come down!  Get your beast mode on!
 
-1,069 songs - 2 day 2 hr 15 min
+1,070 songs - 2 day 2 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -95,6 +95,7 @@
 | [BEG](https://open.spotify.com/track/1HRfKLtaX6TgJRWGt9TlSK) | [DC3](https://open.spotify.com/artist/2lrBGpN0NUi6w739TX7YZf) | [BEG](https://open.spotify.com/album/2yVIP489gtrWCmp3tSHxcp) | 2:14 | 2025-07-18 | 2025-08-08 |
 | [Believe \- Remix](https://open.spotify.com/track/5TcbpZTIBHZhuPPjjGAcvd) | [Luck](https://open.spotify.com/artist/7DYPs6H8VJGxvuGu0FaV3M), [Derek Minor](https://open.spotify.com/artist/3fn8lZLy7Q61AXCWWPYC4B), [Parris Chariz](https://open.spotify.com/artist/2Vt6gyhUH7Vj2cybfQWOqM), [Johan Lenox](https://open.spotify.com/artist/1KuV6xtFnLPsneN3yBrjFj) | [Believe \(Remix\)](https://open.spotify.com/album/2NF3sfJYTL9hIwuaNStqeZ) | 3:24 | 2025-07-18 | 2025-12-13 |
 | [Bend The Whip](https://open.spotify.com/track/3ABLULiimnqZkQFTb6QsZh) | [Canon](https://open.spotify.com/artist/1dIjbaW9JTTQQ7ufrQnGsq) | [Bend The Whip](https://open.spotify.com/album/5rwFEKB8GgdsEAbEaWvnWB) | 2:43 | 2023-11-02 | 2024-06-08 |
+| [BEST FRIEND](https://open.spotify.com/track/63rJatZ7GPhY1vY18vjNfD) | [Skema Boy](https://open.spotify.com/artist/1KTljUXZGt7HkAFFEnDBn1) | [BEST FRIEND](https://open.spotify.com/album/64Ef32WlHhIbsUhYJnJA7i) | 2:47 | 2026-12-04 |  |
 | [BETTER MADE](https://open.spotify.com/track/3e6uDZDfysq7MELneWyTpZ) | [Kelo](https://open.spotify.com/artist/1vqpLv0kaTCxTjWFhM7Mxv), [DreBeeze Da Godson](https://open.spotify.com/artist/2HVOHorbpCUYRkYjNuQS93), [LXGENDXRYREG](https://open.spotify.com/artist/7LizBmQROPtua1psvWTcji), [VVS Big Rock](https://open.spotify.com/artist/6it0bpgV8V5yuk2rnraE9M) | [BETTER MADE](https://open.spotify.com/album/0SLom2SYQyQhVMvWoA9IO8) | 2:00 | 2026-04-03 | 2026-05-30 |
 | [BETTER OFF DEAD](https://open.spotify.com/track/3GgMooO88BQca11ciZy1tU) | [Gavin the HotRod](https://open.spotify.com/artist/4PRtvcfM2vKDdLFAyGUMP7) | [BETTER OFF DEAD](https://open.spotify.com/album/4Gf9ThUN6OQ7qHcaFltDzL) | 2:42 | 2026-02-20 |  |
 | [Better Than Ever](https://open.spotify.com/track/6BEOAVWbGPGvKOAZNdBcnu) | [Just Joseph](https://open.spotify.com/artist/65W9xwH3Z3BqcDxcgW1UHg), [Rob Nor](https://open.spotify.com/artist/0U9HHUbYkMfs2jcuhFTdlo), [K Diamond](https://open.spotify.com/artist/3Z05XjRD1rwENNxCaJgvJL) | [Better Than Ever](https://open.spotify.com/album/52EH30kItcnw4akreSxoFF) | 2:35 | 2025-06-09 |  |
@@ -557,7 +558,7 @@
 | [Life I Chose \(feat\. 2J Mako & GQ Dasteppa\)](https://open.spotify.com/track/4Nz5ui2QPkUXo1BfFI0PJg) | [Zauntee](https://open.spotify.com/artist/7jyr9Co4MKL1iWML1G7vch), [2J Mako](https://open.spotify.com/artist/4PW8LhWM1NaETYEzlYTpqV), [GQ DASTEPPA](https://open.spotify.com/artist/6FJTRJCbi7oGB9n8CyLMNU) | [The Stonebrook Project](https://open.spotify.com/album/2JvdBs33vEFPanVsFawXeU) | 4:11 | 2022-11-04 | 2024-01-13 |
 | [LIFE IS GOOD](https://open.spotify.com/track/1MGJgerlsDFsQsUo7ITVop) | [Courtnie Ramirez](https://open.spotify.com/artist/2nWAWrpwIjcyfaGfeZ13qW), [Apollo LTD](https://open.spotify.com/artist/2H3EMYFS69dhMmrX9JTkZp) | [LIFE IS GOOD](https://open.spotify.com/album/04r5bM1EHVW6hlhuOzDv1N) | 3:07 | 2022-02-04 | 2022-05-29 |
 | [Light](https://open.spotify.com/track/2Tq2YRJGiVfgCDIJe1eAER) | [Starringo](https://open.spotify.com/artist/3az3UoKXQwxW9oI2Awbodj) | [Light](https://open.spotify.com/album/16V8Bb6tFw2bTYxeSpu3Dp) | 2:22 | 2025-08-07 |  |
-| [LIGHT 'EM UP](https://open.spotify.com/track/2t2ePgWmMJN5ShTQZEQr6L) | [Monster Tarver](https://open.spotify.com/artist/2jsFUZcvMqEU9ay3BWHgAg) | [LIGHT 'EM UP](https://open.spotify.com/album/0RLGV04BzBUPgqDdXigTYZ) | 2:45 | 2026-12-04 |  |
+| [LIGHT 'EM UP](https://open.spotify.com/track/2t2ePgWmMJN5ShTQZEQr6L) | [Monster Tarver](https://open.spotify.com/artist/2jsFUZcvMqEU9ay3BWHgAg) | [LIGHT 'EM UP](https://open.spotify.com/album/0RLGV04BzBUPgqDdXigTYZ) | 2:45 | 2026-12-04 | 2026-12-06 |
 | [Light Work](https://open.spotify.com/track/0ppuV2mVZbZNoGRr6a1nrk) | [Nu Tone](https://open.spotify.com/artist/4FWnJfV0P82pAx3nD0ZarA), [Jay Steezy](https://open.spotify.com/artist/1LrwpczrxW8QPltox0cMqp), [A\. Ruiz](https://open.spotify.com/artist/5chrjHIlDZQyVadLbWzgbO) | [Light Work](https://open.spotify.com/album/2wjBtuVjxaF1QXbhcyxC58) | 2:26 | 2022-02-04 | 2022-07-26 |
 | [LIGHTHOUSE](https://open.spotify.com/track/298kUZPvMcmBS9piV4fGOe) | [Kelo](https://open.spotify.com/artist/1vqpLv0kaTCxTjWFhM7Mxv) | [LIGHTHOUSE](https://open.spotify.com/album/28K5FbI0YB10Ur7Yu5IXlR) | 1:58 | 2023-12-01 | 2024-03-21 |
 | [Lights in the City](https://open.spotify.com/track/0Ungs1C2UKbCJabb94wity) | [Tedashii](https://open.spotify.com/artist/4c6lhwoOrmgNWvl0GxHlW1) | [Lights in the City](https://open.spotify.com/album/091mtWNAMv4xRkZbJ1TmSu) | 3:35 | 2022-02-04 | 2023-08-12 |

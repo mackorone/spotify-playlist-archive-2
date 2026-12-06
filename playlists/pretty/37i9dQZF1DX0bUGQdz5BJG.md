@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0bUGQdz5BJG.md) - [plain]
 
 > Your ears on the ground in Music City\. Cover: KC Bruner
 
-[Spotify](https://open.spotify.com/user/spotify) - 254,809 likes - 202 songs - 10 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 254,830 likes - 202 songs - 10 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0bUGQdz5BJG.md) - [plain]
 | 6 | [Lately](https://open.spotify.com/track/1x1l9qZ8e9Or1Rg25LvLEv) | [Sons of Habit](https://open.spotify.com/artist/6EsM0fBuu5p6VelTICKGcp) | [Lately](https://open.spotify.com/album/6exJR0csoFRScEqZh0MWnv) | 3:44 |
 | 7 | [This One's for You](https://open.spotify.com/track/5uVKeVgJ9EkxaXjrMls8OH) | [Georgia Ku](https://open.spotify.com/artist/5mYakBbBzPMQTfkVMIgiDM) | [This One's for You](https://open.spotify.com/album/6cnwNNPainkSTz3eaaxiNr) | 2:51 |
 | 8 | [Miss TN](https://open.spotify.com/track/16J2rpMCCXqxBw85T4qvJ9) | [Hunt Pipkin](https://open.spotify.com/artist/0y2OQCY9GJxldt99r8QuCu) | [Miss TN](https://open.spotify.com/album/3VXo3WC3obwFe5kscDwgKI) | 3:03 |
-| 9 | [Get It Over With](https://open.spotify.com/track/3QW8RIikPsBNLxQM6Ju3ta) | [Presley Barker](https://open.spotify.com/artist/4lRmDdzpJFR7owIlJIKFXi) | [Get It Over With](https://open.spotify.com/album/2M5466ILlU1nMf7gRp7hOk) | 3:02 |
+| 9 | [Get It Over With](https://open.spotify.com/track/3QW8RIikPsBNLxQM6Ju3ta) | [Presley Barker](https://open.spotify.com/artist/5KVAyzOTjUTVTmx5YwyTlV) | [Get It Over With](https://open.spotify.com/album/2M5466ILlU1nMf7gRp7hOk) | 3:02 |
 | 10 | [Woman in Boots](https://open.spotify.com/track/5h8rB9sGmcv5YrjyouGVyd) | [RaeLynn](https://open.spotify.com/artist/5dMnvpYEfXvSexjwnSRH5n) | [Woman in Boots](https://open.spotify.com/album/7C1bA0m6L8M12EMM1tq5me) | 2:45 |
 | 11 | [Hellfire](https://open.spotify.com/track/2gh63sc0eibhMTkI5xnmXe) | [The Kruse Brothers](https://open.spotify.com/artist/3R58gxx259GoGeRrenhest) | [Hellfire](https://open.spotify.com/album/3yoisBQd7LLxchu5BOgkcl) | 3:18 |
 | 12 | [Man In My Mind](https://open.spotify.com/track/7ts2gBIlir2iG6gUinF34D) | [Sam Donald](https://open.spotify.com/artist/33HvGTT4l89zxUyt5VTFJs) | [Man In My Mind](https://open.spotify.com/album/6ahcpKakKIPgwaKlJx2twV) | 3:11 |

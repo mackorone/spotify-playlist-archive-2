@@ -4,7 +4,7 @@
 
 > Your favorite artists, recorded live \- just like you were there! Cover: Treaty Oak Revival
 
-238 songs - 16 hr 55 min
+239 songs - 17 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -63,6 +63,7 @@
 | [Cue Country Roads \- Live From The Steel City](https://open.spotify.com/track/4Ujz3Y8BmoOo1FE0YbtuQc) | [Charles Wesley Godwin](https://open.spotify.com/artist/2ErsJAz6qJ5cqjoVAvfvaC) | [Live From The Steel City \(Sampler\)](https://open.spotify.com/album/06SeJ79Zgn0ZnOht8LyhoE) | 3:53 | 2025-09-12 | 2025-12-14 |
 | [D.I.V.O.R.C.E](https://open.spotify.com/track/6Rmg5joHkL2dRrXa8m1oGq) | [Tammy Wynette](https://open.spotify.com/artist/1LFKKuzn302wp15dYH28id) | [Live at Church Street Station](https://open.spotify.com/album/5a8bFC0IVYVRynEflPzlj9) | 2:29 | 2024-05-04 | 2025-02-23 |
 | [Dancing in the Sky \- Live](https://open.spotify.com/track/2J9gJOybt7LblzP7DOYtpL) | [Sam Barber](https://open.spotify.com/artist/08GfvCW09pv2QP4y9sle2a) | [Live EP 001](https://open.spotify.com/album/46Wz0JFGscUG5rbo5CEmZe) | 3:04 | 2024-01-05 |  |
+| [Designated Drinker \(with George Strait\) \- Live](https://open.spotify.com/track/2KTf97nRAIsvRkquxqrNqR) | [Alan Jackson](https://open.spotify.com/artist/4mxWe1mtYIYfP040G38yvS), [George Strait](https://open.spotify.com/artist/5vngPClqofybhPERIqQMYd) | [The Last Show: One More for the Road \- The Finale \(Live From Nashville\)](https://open.spotify.com/album/6411Cf5ebrIlU1qrcbBNgm) | 5:16 | 2026-12-04 |  |
 | [Desperate Man \- Live At The Pinnacle, Nashville, TN / May 24, 2025](https://open.spotify.com/track/1TjDu4qBQa4korUP1PK4eA) | [Eric Church](https://open.spotify.com/artist/2IvkS5MXK0vPGnwyJsrEyV) | [Desperate Man \(Live At The Pinnacle, Nashville, TN / May 24, 2025\)](https://open.spotify.com/album/0DCzjqVvLeioGvAcl4vjVW) | 4:52 | 2025-10-17 | 2026-02-07 |
 | [Different ‘Round Here \- Live](https://open.spotify.com/track/3ENzGRDiKCLnbWXuY8vibZ) | [Riley Green](https://open.spotify.com/artist/2QMsj4XJ7ne2hojxt6v5eb) | [We Out Here: Live](https://open.spotify.com/album/5cxqlKuwtwuJOxFmAL2SSB) | 3:36 | 2022-03-25 |  |
 | [Don't Come Lookin' \- Live](https://open.spotify.com/track/2A8qDQF7hWDZo8ueroFu52) | [Jackson Dean](https://open.spotify.com/artist/0VkWDV0Bfd0EkXvaKAXUTl) | [Don't Come Lookin' \(Live\)](https://open.spotify.com/album/7sM0nVCmKgUpaj8GyNxVMr) | 3:19 | 2022-09-30 | 2024-05-05 |
@@ -234,7 +235,7 @@
 | [Wild as Her \- Live From Cain's Ballroom](https://open.spotify.com/track/68fBkpb1vyU4s3c4DyWVOg) | [Corey Kent](https://open.spotify.com/artist/3sUpZrkehiGBaMzs2h9Mmc) | [Wild as Her \(Live From Cain's Ballroom\)](https://open.spotify.com/album/0Pkas0sUrZrEcGBtzGGNtl) | 5:22 | 2023-05-19 | 2024-10-05 |
 | [Wings \- Live at the Ryman](https://open.spotify.com/track/0vaCkZTsFBiWvjVHLFxuG2) | [Jackson Dean](https://open.spotify.com/artist/0VkWDV0Bfd0EkXvaKAXUTl) | [Wings \(Live at the Ryman\)](https://open.spotify.com/album/2gg3gSnirMHzSdZLvS1Fvs) | 6:03 | 2023-04-07 | 2026-10-19 |
 | [Wish for the World \- Live from Nashville](https://open.spotify.com/track/1DjHk2vOAppja7eA95orn0) | [Ryan Hurd](https://open.spotify.com/artist/7lDVEkjIURPMyUYwoQRrpw) | [EOM \- EP](https://open.spotify.com/album/4vCbBPa24ANSy0MD8BGA8d) | 3:39 | 2021-07-22 | 2024-05-05 |
-| [Woman, Amen \- Live](https://open.spotify.com/track/5BCuz73OvAxzOQp54vWo85) | [Dierks Bentley](https://open.spotify.com/artist/7x8nK0m0cP2ksQf0mjWdPS), [The War And Treaty](https://open.spotify.com/artist/6HhV0jtMMK5HYnYgG0xgtz) | [Live From Telluride](https://open.spotify.com/album/5kd8qvJn1qxuw6cUAuWa9Z) | 4:52 | 2021-07-22 |  |
+| [Woman, Amen \- Live](https://open.spotify.com/track/5BCuz73OvAxzOQp54vWo85) | [Dierks Bentley](https://open.spotify.com/artist/7x8nK0m0cP2ksQf0mjWdPS), [The War And Treaty](https://open.spotify.com/artist/6HhV0jtMMK5HYnYgG0xgtz) | [Live From Telluride](https://open.spotify.com/album/5kd8qvJn1qxuw6cUAuWa9Z) | 4:52 | 2021-07-22 | 2026-12-06 |
 | [Worth Your Wild \- Live From Red Rocks](https://open.spotify.com/track/3D45pin7QXTndFmG8wwoEu) | [Russell Dickerson](https://open.spotify.com/artist/1E2AEtxaFaJtH0lO7kgNKw) | [Worth Your Wild \(Live From Red Rocks\)](https://open.spotify.com/album/7zMTH451T4YfvecnCMNbft) | 3:42 | 2026-10-16 |  |
 | [Wreckage \- Live](https://open.spotify.com/track/5zHB9D7aOex9INWtPJt1Kb) | [Nate Smith](https://open.spotify.com/artist/4NYMUsIcUUsBHbV9DICa5x) | [Wreckage \(Live\)](https://open.spotify.com/album/0kfcUkCxICzTR7iO6owi9O) | 3:31 | 2023-03-31 | 2025-03-24 |
 | [Write This Down \- Live](https://open.spotify.com/track/5AP4NeswU941cNkFxeloME) | [George Strait](https://open.spotify.com/artist/5vngPClqofybhPERIqQMYd) | [For The Last Time](https://open.spotify.com/album/5fTdNsMGe7catekOvaDgZB) | 3:31 | 2021-07-22 |  |

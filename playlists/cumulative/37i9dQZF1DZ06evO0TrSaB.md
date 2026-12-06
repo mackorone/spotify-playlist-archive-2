@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-31 songs - 1 hr 48 min
+32 songs - 1 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@
 | [I Believe \(Selfish\)](https://open.spotify.com/track/7vpejOgd1PfPuBqFZ6Sw0y) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Serial Romantic](https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp) | 4:00 | 2026-11-04 |  |
 | [Insane \(Jai'Len's Interlude\)](https://open.spotify.com/track/1moNXhbgdlIicUqGFpeCRS) | [Josh Waters](https://open.spotify.com/artist/5jKjSpkbKc8CgNdrB4WEhZ), [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [BLISS](https://open.spotify.com/album/6nYuXUkFQTxkTZ1WT9kbz5) | 5:09 | 2026-11-15 | 2026-11-23 |
 | [Man In Your Bed](https://open.spotify.com/track/2NNJpaJ8DRYJy5IY35MQWE) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Southern Delicacy](https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2) | 2:03 | 2026-11-04 |  |
+| [Miss Thing](https://open.spotify.com/track/5P7inaogIQ2nU8CETcSHvr) | [Wynne](https://open.spotify.com/artist/3fhz0PcZrd3o3xB8APuoPX), [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Miss Thing](https://open.spotify.com/album/67wayTGw2oI3Bo0oZ3CYYh) | 3:19 | 2026-12-06 |  |
 | [Mixed Signals](https://open.spotify.com/track/37Ul8ruDPOdhMuCRYbSUn6) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr), [Matt McGhee](https://open.spotify.com/artist/40Viqfc5ZdF69hIKjktCZN) | [Conversations From A Payphone](https://open.spotify.com/album/0T4Z5y6addAX9snpSlDNr7) | 4:08 | 2026-11-04 |  |
 | [Out Of My Body](https://open.spotify.com/track/5nayW8BHKzHEOvNBqrzw5b) | [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [Serial Romantic](https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp) | 3:37 | 2026-11-04 |  |
 | [Painting The Stars \- feat\. Jai’Len Josey](https://open.spotify.com/track/1f3eqj3tjdUMi3JYyMEhMZ) | [Xavier Omär](https://open.spotify.com/artist/3UjPnt2nRmw10N58bBeNOg), [Jai'Len Josey](https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr) | [HunnyMoon Mountain](https://open.spotify.com/album/2rVpyULucip4FgLYR2rw26) | 4:36 | 2026-11-04 |  |

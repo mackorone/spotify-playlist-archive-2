@@ -1,6 +1,6 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as. Los Rojos en portada.",
-  "num_followers": 533050,
+  "num_followers": 533041,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
@@ -603,18 +603,22 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Ex de Verdad",
-        "url": "https://open.spotify.com/album/4hD0pkPksY2fzoBCWcQrG3"
+        "name": "Oveja Negra",
+        "url": "https://open.spotify.com/album/1v4zFBshC4YmJv1snxbxWC"
       },
       "artists": [
         {
-          "name": "La Receta",
-          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
+          "name": "Los Dos Carnales",
+          "url": "https://open.spotify.com/artist/25UNJbwGZSQKvz5cPLWlv3"
+        },
+        {
+          "name": "Luis R Conriquez",
+          "url": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8"
         }
       ],
-      "duration_ms": 187722,
-      "name": "Ex de Verdad",
-      "url": "https://open.spotify.com/track/1lumdrQ8SWVfnHwrWLaSHw"
+      "duration_ms": 143506,
+      "name": "Oveja Negra",
+      "url": "https://open.spotify.com/track/7LcDqOSX8tVQSAbDAdFUuk"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -635,22 +639,18 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Oveja Negra",
-        "url": "https://open.spotify.com/album/1v4zFBshC4YmJv1snxbxWC"
+        "name": "Ex de Verdad",
+        "url": "https://open.spotify.com/album/4hD0pkPksY2fzoBCWcQrG3"
       },
       "artists": [
         {
-          "name": "Los Dos Carnales",
-          "url": "https://open.spotify.com/artist/25UNJbwGZSQKvz5cPLWlv3"
-        },
-        {
-          "name": "Luis R Conriquez",
-          "url": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8"
+          "name": "La Receta",
+          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
         }
       ],
-      "duration_ms": 143506,
-      "name": "Oveja Negra",
-      "url": "https://open.spotify.com/track/7LcDqOSX8tVQSAbDAdFUuk"
+      "duration_ms": 187722,
+      "name": "Ex de Verdad",
+      "url": "https://open.spotify.com/track/1lumdrQ8SWVfnHwrWLaSHw"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -795,26 +795,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Caf\u00e9 de Talega",
-        "url": "https://open.spotify.com/album/5zvZtNxJfzOWPQlKocUgPp"
-      },
-      "artists": [
-        {
-          "name": "Superiores de Nuevo Leon",
-          "url": "https://open.spotify.com/artist/2SET3aaOFm3cLiDGw3xyPv"
-        },
-        {
-          "name": "El Fantasma",
-          "url": "https://open.spotify.com/artist/0my6Pg4I28dVcZLSpAkqhv"
-        }
-      ],
-      "duration_ms": 180052,
-      "name": "Caf\u00e9 de Talega",
-      "url": "https://open.spotify.com/track/4Z0AdTuipXmOGr3fTHeyOW"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "El Peor De Mi Mesa",
         "url": "https://open.spotify.com/album/5691IAIucRJE6c7jOTsHE4"
       },
@@ -831,6 +811,26 @@
       "duration_ms": 171392,
       "name": "El Peor De Mi Mesa",
       "url": "https://open.spotify.com/track/5qGUDJgppK6r5RlcupGEkL"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "Caf\u00e9 de Talega",
+        "url": "https://open.spotify.com/album/5zvZtNxJfzOWPQlKocUgPp"
+      },
+      "artists": [
+        {
+          "name": "Superiores de Nuevo Leon",
+          "url": "https://open.spotify.com/artist/2SET3aaOFm3cLiDGw3xyPv"
+        },
+        {
+          "name": "El Fantasma",
+          "url": "https://open.spotify.com/artist/0my6Pg4I28dVcZLSpAkqhv"
+        }
+      ],
+      "duration_ms": 180052,
+      "name": "Caf\u00e9 de Talega",
+      "url": "https://open.spotify.com/track/4Z0AdTuipXmOGr3fTHeyOW"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1019,22 +1019,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Par De Anillos",
-        "url": "https://open.spotify.com/album/3gJDF6tJujCCnwoCwYuAXA"
-      },
-      "artists": [
-        {
-          "name": "El De Las R's",
-          "url": "https://open.spotify.com/artist/6LRccuxVVYoqRQif85sG9j"
-        }
-      ],
-      "duration_ms": 261480,
-      "name": "Par De Anillos",
-      "url": "https://open.spotify.com/track/2WF1ok74LRJqUkrdBmrUBF"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "No Te Conformaste",
         "url": "https://open.spotify.com/album/7r5bX1vosW6xWD75VlaVZa"
       },
@@ -1047,6 +1031,22 @@
       "duration_ms": 167578,
       "name": "No Te Conformaste",
       "url": "https://open.spotify.com/track/3nbNQAfg9ADEgFrDrpcqjz"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "Par De Anillos",
+        "url": "https://open.spotify.com/album/3gJDF6tJujCCnwoCwYuAXA"
+      },
+      "artists": [
+        {
+          "name": "El De Las R's",
+          "url": "https://open.spotify.com/artist/6LRccuxVVYoqRQif85sG9j"
+        }
+      ],
+      "duration_ms": 261480,
+      "name": "Par De Anillos",
+      "url": "https://open.spotify.com/track/2WF1ok74LRJqUkrdBmrUBF"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1143,26 +1143,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "La Loteria",
-        "url": "https://open.spotify.com/album/66SMUDjiObL6694DcDwxDe"
-      },
-      "artists": [
-        {
-          "name": "Grupo Aktitud",
-          "url": "https://open.spotify.com/artist/66mY8ZqJGTJfcdqC6jeOEX"
-        },
-        {
-          "name": "Jes\u00fas Ojeda y Sus Parientes",
-          "url": "https://open.spotify.com/artist/3DVNivnmWy2nzzIneVr4Yk"
-        }
-      ],
-      "duration_ms": 229103,
-      "name": "La Loteria",
-      "url": "https://open.spotify.com/track/19O9uQaDRYRfdHO8tyv7CF"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "Rosas Blancas",
         "url": "https://open.spotify.com/album/4emygeQsd3AuXrws7SxZ4E"
       },
@@ -1199,6 +1179,26 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
+        "name": "La Loteria",
+        "url": "https://open.spotify.com/album/66SMUDjiObL6694DcDwxDe"
+      },
+      "artists": [
+        {
+          "name": "Grupo Aktitud",
+          "url": "https://open.spotify.com/artist/66mY8ZqJGTJfcdqC6jeOEX"
+        },
+        {
+          "name": "Jes\u00fas Ojeda y Sus Parientes",
+          "url": "https://open.spotify.com/artist/3DVNivnmWy2nzzIneVr4Yk"
+        }
+      ],
+      "duration_ms": 229103,
+      "name": "La Loteria",
+      "url": "https://open.spotify.com/track/19O9uQaDRYRfdHO8tyv7CF"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
         "name": "De M\u00e9xico Soy",
         "url": "https://open.spotify.com/album/3TlUK5ukcTDdHXan3QEIQp"
       },
@@ -1215,22 +1215,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Qui\u00e9n Ser\u00e1",
-        "url": "https://open.spotify.com/album/2wbUWdOCXxdxycsqRZId6f"
-      },
-      "artists": [
-        {
-          "name": "Los Desvelados",
-          "url": "https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9"
-        }
-      ],
-      "duration_ms": 242482,
-      "name": "Qui\u00e9n Ser\u00e1",
-      "url": "https://open.spotify.com/track/68SU3twVPfkMalr5jko3Yk"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "PELIBLACK",
         "url": "https://open.spotify.com/album/0Ytf6G19OsC3e8PQWtkRwN"
       },
@@ -1243,6 +1227,22 @@
       "duration_ms": 113824,
       "name": "PELIBLACK",
       "url": "https://open.spotify.com/track/3Sm7LzlMDOR19M9IH6zibS"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "Qui\u00e9n Ser\u00e1",
+        "url": "https://open.spotify.com/album/2wbUWdOCXxdxycsqRZId6f"
+      },
+      "artists": [
+        {
+          "name": "Los Desvelados",
+          "url": "https://open.spotify.com/artist/0JqtmoAuCmkDrdfpHzBBW9"
+        }
+      ],
+      "duration_ms": 242482,
+      "name": "Qui\u00e9n Ser\u00e1",
+      "url": "https://open.spotify.com/track/68SU3twVPfkMalr5jko3Yk"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1279,8 +1279,8 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "FLOW ROCKSTAR",
-        "url": "https://open.spotify.com/album/5yhV4kzTrPhJV4qV2UbOzr"
+        "name": "FAMA",
+        "url": "https://open.spotify.com/album/1KQ5wnsxehARC9rHIZOm0X"
       },
       "artists": [
         {
@@ -1288,9 +1288,9 @@
           "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
         }
       ],
-      "duration_ms": 176610,
-      "name": "FLOW ROCKSTAR",
-      "url": "https://open.spotify.com/track/03iYAVW5ACzBlLp7TcuIdi"
+      "duration_ms": 166230,
+      "name": "FAMA",
+      "url": "https://open.spotify.com/track/14dK1FZ9qjecW6ZLSlS0TZ"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1363,8 +1363,8 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "FAMA",
-        "url": "https://open.spotify.com/album/1KQ5wnsxehARC9rHIZOm0X"
+        "name": "FLOW ROCKSTAR",
+        "url": "https://open.spotify.com/album/5yhV4kzTrPhJV4qV2UbOzr"
       },
       "artists": [
         {
@@ -1372,9 +1372,9 @@
           "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
         }
       ],
-      "duration_ms": 166230,
-      "name": "FAMA",
-      "url": "https://open.spotify.com/track/14dK1FZ9qjecW6ZLSlS0TZ"
+      "duration_ms": 176610,
+      "name": "FLOW ROCKSTAR",
+      "url": "https://open.spotify.com/track/03iYAVW5ACzBlLp7TcuIdi"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1427,6 +1427,22 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
+        "name": "Todo Que Ver",
+        "url": "https://open.spotify.com/album/1KpxgjaggPGNYyqVhDJ58e"
+      },
+      "artists": [
+        {
+          "name": "Grupo Anexxado",
+          "url": "https://open.spotify.com/artist/5U4SQ3MLlKmphCGAcD1Ls9"
+        }
+      ],
+      "duration_ms": 174753,
+      "name": "Todo Que Ver",
+      "url": "https://open.spotify.com/track/1cM3NABxmtqxQWHA8N8d0S"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
         "name": "Noche Perfecta",
         "url": "https://open.spotify.com/album/2wzUhUA9r9XjioenmL9b2C"
       },
@@ -1443,22 +1459,6 @@
       "duration_ms": 204321,
       "name": "Noche Perfecta",
       "url": "https://open.spotify.com/track/66g9ZeqWCbpcFfv1B2W6of"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
-        "name": "Todo Que Ver",
-        "url": "https://open.spotify.com/album/1KpxgjaggPGNYyqVhDJ58e"
-      },
-      "artists": [
-        {
-          "name": "Grupo Anexxado",
-          "url": "https://open.spotify.com/artist/5U4SQ3MLlKmphCGAcD1Ls9"
-        }
-      ],
-      "duration_ms": 174753,
-      "name": "Todo Que Ver",
-      "url": "https://open.spotify.com/track/1cM3NABxmtqxQWHA8N8d0S"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1595,6 +1595,22 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
+        "name": "Desde El Patio Western Club Sesi\u00f3n 3",
+        "url": "https://open.spotify.com/album/1wUTw7zZx4sNQ12NfH7Dux"
+      },
+      "artists": [
+        {
+          "name": "Roberto Luna",
+          "url": "https://open.spotify.com/artist/6kZjHPAvakMaTGRK1w5pZP"
+        }
+      ],
+      "duration_ms": 170769,
+      "name": "Arrullo De Estrellas",
+      "url": "https://open.spotify.com/track/6Q7eJAf0kiOv1rVY7R5eI8"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
         "name": "Cuesti\u00f3n Que Quieras",
         "url": "https://open.spotify.com/album/5ufEErsLzCtHoSxFzyINTm"
       },
@@ -1623,22 +1639,6 @@
       "duration_ms": 207750,
       "name": "Mi Versi\u00f3n",
       "url": "https://open.spotify.com/track/5ktty7oDBrF6a6lZmeSmFv"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
-        "name": "Desde El Patio Western Club Sesi\u00f3n 3",
-        "url": "https://open.spotify.com/album/1wUTw7zZx4sNQ12NfH7Dux"
-      },
-      "artists": [
-        {
-          "name": "Roberto Luna",
-          "url": "https://open.spotify.com/artist/6kZjHPAvakMaTGRK1w5pZP"
-        }
-      ],
-      "duration_ms": 170769,
-      "name": "Arrullo De Estrellas",
-      "url": "https://open.spotify.com/track/6Q7eJAf0kiOv1rVY7R5eI8"
     },
     {
       "added_at": "2026-12-04 17:23:41",

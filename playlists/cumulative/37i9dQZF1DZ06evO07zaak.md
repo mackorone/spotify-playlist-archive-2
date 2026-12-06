@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-90 songs - 8 hr 22 min
+91 songs - 8 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -26,7 +26,8 @@
 | [Comfortably Numb \- Live](https://open.spotify.com/track/7ajPDMxJkj2UCCGE2tnC9u) | [Pink Floyd](https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9) | [Pulse \(Live\)](https://open.spotify.com/album/1uSpngQgBBgwRFYS5sOdqI) | 9:30 | 2026-08-26 | 2026-08-28 |
 | [Coming Back to Life](https://open.spotify.com/track/1bQ4zbP8Fo0qAePTSOfYji) | [Pink Floyd](https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9) | [The Division Bell](https://open.spotify.com/album/5F0IQXuHfTV7SBvZVnXERl) | 6:19 | 2022-09-17 |  |
 | [Coming Back to Life \- Live](https://open.spotify.com/track/6JTYg0H6jvDMtpnP11NpE0) | [Pink Floyd](https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9) | [Pulse \(Live\)](https://open.spotify.com/album/1uSpngQgBBgwRFYS5sOdqI) | 6:57 | 2026-08-26 | 2026-08-28 |
-| [Dogs](https://open.spotify.com/track/2jvuMDqBK04WvCYYz5qjvG) | [Pink Floyd](https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9) | [Animals](https://open.spotify.com/album/3b4E89rxzZQ9zkhgKpj8N4) | 17:04 | 2022-09-17 |  |
+| [Dogs](https://open.spotify.com/track/2jvuMDqBK04WvCYYz5qjvG) | [Pink Floyd](https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9) | [Animals](https://open.spotify.com/album/3b4E89rxzZQ9zkhgKpj8N4) | 17:04 | 2022-09-17 | 2026-12-06 |
+| [Dogs \- Early Version Rough Mix](https://open.spotify.com/track/1O0tkixbLXDgz21QTMVhM9) | [Pink Floyd](https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9) | [Dogs \(Early Version Rough Mix\)](https://open.spotify.com/album/0LaYe9UJVyNo8d3TbgObD3) | 17:48 | 2026-12-06 |  |
 | [Echoes](https://open.spotify.com/track/7kriFJLY2KOhw5en9iI2jb) | [Pink Floyd](https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9) | [Meddle](https://open.spotify.com/album/468ZwCchVtzEbt9BHmXopb) | 23:33 | 2022-09-17 |  |
 | [Echoes \- Part 1 \- Edit \- Live at Pompeii \- MCMLXXII \- 2025 Mix](https://open.spotify.com/track/4cneE6tz6nHEcX2ChM8ISO) | [Pink Floyd](https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9) | [Echoes \- Part 1 \- Edit \(Live at Pompeii \- MCMLXXII \- 2025 Mix\)](https://open.spotify.com/album/6RhYZ6GtyfKczfaGs8QAUj) | 5:50 | 2025-02-28 | 2025-03-28 |
 | [Empty Spaces](https://open.spotify.com/track/5yMyLZu4wPvWcbLFiRhYVM) | [Pink Floyd](https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9) | [The Wall](https://open.spotify.com/album/5Dbax7G8SWrP9xyzkOvy2F) | 2:07 | 2026-08-26 | 2026-08-28 |

@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-47 songs - 3 hr 23 min
+48 songs - 3 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -36,7 +36,8 @@
 | [Sisters \(Are Doing It For Themselves\) \- Live](https://open.spotify.com/track/0y2Zg6IkB3YhuA7ygudELZ) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Goodbye](https://open.spotify.com/album/2lm2EzzckeiF3TJAZ9czOG) | 4:23 | 2025-10-28 |  |
 | [Spice Chat 2 “Shall We Say ‘Goodbye’ Then?’](https://open.spotify.com/track/3BDGPPDaW1dwVjOoLO5uPl) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice \(25th Anniversary / Deluxe Edition\)](https://open.spotify.com/album/6VIvQiUIOBMxjme8LYiUlU) | 0:48 | 2025-10-28 |  |
 | [Spice Girls Club Megamix](https://open.spotify.com/track/7r0b11XqTdRaBebhfzHCod) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF), [Guy Garrett](https://open.spotify.com/artist/0C9uLXnKf8cmfIl1shKYWK) | [Headlines \(Friendship Never Ends\)](https://open.spotify.com/album/2r1Nrcescxx8g29Zm4I6nQ) | 7:06 | 2026-11-13 |  |
-| [Spice Girls Megamix \- Radio Edit](https://open.spotify.com/track/5BAwualyg64Sq6tW8AF0JP) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF), [Guy Garrett](https://open.spotify.com/artist/0C9uLXnKf8cmfIl1shKYWK) | [The Singles Collection](https://open.spotify.com/album/48Uhx4uht0zbMzLAV4PYif) | 4:24 | 2026-11-09 |  |
+| [Spice Girls Megamix \- Radio Edit](https://open.spotify.com/track/5BAwualyg64Sq6tW8AF0JP) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF), [Guy Garrett](https://open.spotify.com/artist/0C9uLXnKf8cmfIl1shKYWK) | [The Singles Collection](https://open.spotify.com/album/48Uhx4uht0zbMzLAV4PYif) | 4:24 | 2026-11-09 | 2026-12-06 |
+| [Spice Girls Megamix \- Radio Edit](https://open.spotify.com/track/5L4TD9TS0m3wMnjhMS8sqx) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF), [Guy Garrett](https://open.spotify.com/artist/0C9uLXnKf8cmfIl1shKYWK) | [Headlines \(Friendship Never Ends\)](https://open.spotify.com/album/2r1Nrcescxx8g29Zm4I6nQ) | 4:24 | 2026-12-06 |  |
 | [Spice Girls Party Mix](https://open.spotify.com/track/0b6QDY3DSV733KWYX6yWTU) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld \(25th Anniversary\)](https://open.spotify.com/album/3diiYWB32h7c7Eo2x8oxjK) | 14:44 | 2025-10-28 |  |
 | [Spice Invaders](https://open.spotify.com/track/08DJaUZjWzdRhr9EIdEgg0) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spice Up Your Life](https://open.spotify.com/album/4XIOBbf2ELRI4NHelbxRCq) | 3:38 | 2025-10-28 |  |
 | [Spice Up Your Life](https://open.spotify.com/track/5qGwqO0lkbBXw4xNfzT7SF) | [Spice Girls](https://open.spotify.com/artist/0uq5PttqEjj3IH1bzwcrXF) | [Spiceworld](https://open.spotify.com/album/3sr6lAuO3nmB1u8ZuQgpiX) | 2:53 | 2025-10-28 |  |

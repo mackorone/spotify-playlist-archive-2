@@ -4,7 +4,7 @@
 
 > Mulheres que marcaram o ano de 2026 na música \- pelas nossas editoras\. Ouça no volume máximo!
 
-1,676 songs - 3 day 14 hr 46 min
+1,677 songs - 3 day 14 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -903,6 +903,7 @@
 | [Me Chame de Fênix](https://open.spotify.com/track/07vWiSE1wnVRbwaNZFMGph) | [NaBrisa](https://open.spotify.com/artist/6hsjrcWvWqeIJaEUa9Fh3c), [CMK](https://open.spotify.com/artist/6QmnOxsr8M6iD5Zqpb2src) | [Me chame de fênix](https://open.spotify.com/album/03YX6q6tZ3iyXI6kso80no) | 3:45 | 2022-06-01 | 2022-07-07 |
 | [Me Come e Some](https://open.spotify.com/track/7Fp4SHrl8yqek0wSbWFYmo) | [Heavy Baile](https://open.spotify.com/artist/2E4sNJOOy9hae0J8DkT43M), [LARINHX](https://open.spotify.com/artist/0BZubN18kenflCcFQE4aJN), [Valesca Popozuda](https://open.spotify.com/artist/0IpLJsvZHA1op1pw8GAoPu), [Leo Justi](https://open.spotify.com/artist/1puzPcrOHKTMQ6KTuYfqU0) | [Me Come e Some](https://open.spotify.com/album/4Cz1XB6dk2X8RWL5GMwfIr) | 2:36 | 2022-07-06 | 2022-08-04 |
 | [Me Deixa Em Paz](https://open.spotify.com/track/2Pj7HeGeJTkka3l1m649YG) | [Milton Nascimento](https://open.spotify.com/artist/3Bnq7jiU506HcPjRgQ43TM), [Alaíde Costa](https://open.spotify.com/artist/2KkoeJkkFr802J5gPjlRGs) | [Clube Da Esquina](https://open.spotify.com/album/5risYG7klZCSLMNxB9dZhf) | 3:05 | 2024-05-06 | 2024-06-06 |
+| [Me Devora](https://open.spotify.com/track/1JCG7ZiDvgpIYvXn0ciuQ5) | [Sofia Pitta](https://open.spotify.com/artist/37VgvjyVydckXZJUFOuNY0) | [Pureza Selvagem](https://open.spotify.com/album/7FJGC9D4fsCaJOCRTDc1Ww) | 3:08 | 2026-12-02 |  |
 | [Me Dá Medo](https://open.spotify.com/track/5auanW6AqfUOcb0m3Jp3mQ) | [Amanda Amado](https://open.spotify.com/artist/5XxWSpbD4LTTKYnKxJVZPD) | [Amanda Amado](https://open.spotify.com/album/6R9hyoV5cGMA17yxlHFVWD) | 3:36 | 2022-09-01 | 2022-10-06 |
 | [Me Dá Medo](https://open.spotify.com/track/745KCv0RNKmBJw2nNG1J8v) | [Deborah Vasconcellos](https://open.spotify.com/artist/3BOl8wZTxAxIto7R58oGwe) | [Me Dá Medo](https://open.spotify.com/album/1QFKknV6C5szoTgvAMulPS) | 3:33 | 2022-09-01 | 2022-10-06 |
 | [Me Entreguei](https://open.spotify.com/track/2nHhoThdclYZkM19ClLB82) | [Grupo Entre Elas](https://open.spotify.com/artist/1uf5VoVElqaxoJ4dZ7EC9X), [Maria Rita](https://open.spotify.com/artist/1C8UBSZs5rOPfxuxTMS6OI) | [Me Entreguei](https://open.spotify.com/album/33yVVBMxiKZqw5ngQLgDod) | 3:15 | 2022-05-04 | 2022-10-06 |
@@ -1624,7 +1625,7 @@
 | [Você E Ela](https://open.spotify.com/track/1xDncRoHQHDwcEStiZbfjr) | [Alexia Reis](https://open.spotify.com/artist/6rYmVcx0TKASZU6Tn3MgA3), [Maiara & Maraisa](https://open.spotify.com/artist/59jlthNnbmim5l9tmNA7se) | [Você E Ela](https://open.spotify.com/album/7KtoLJ4WF3RcdgVZAKDCHv) | 2:41 | 2023-04-05 | 2023-05-04 |
 | [Você Humilha \- Ao Vivo](https://open.spotify.com/track/5kMKSkbbwi6VHiHDRegH7N) | [Lauana Prado](https://open.spotify.com/artist/6TYimByryGphZCtwYopH0y) | [Verdade \(Ao Vivo / Deluxe\)](https://open.spotify.com/album/1cZdFWvvyAKXlUDAZNMs1c) | 3:01 | 2024-06-05 | 2024-09-05 |
 | [Você Já Sabe](https://open.spotify.com/track/0kcS3YhPRQnpUOUSiHDW1R) | [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb), [Los Brasileros](https://open.spotify.com/artist/0j1Tuh5A6zWMI4nAjPjBsW) | [EQUILIBRIVM II](https://open.spotify.com/album/0SU1jLaS0QasvGqIT8XIVg) | 2:44 | 2026-12-02 |  |
-| [Você Marcou](https://open.spotify.com/track/3mq1Kd7PwTprLFHYNFWCcG) | [Noara Marques](https://open.spotify.com/artist/4eFqje2bI9eezAflyVBbIB), [Rainha da Farra](https://open.spotify.com/artist/0AEVIV7men6BB9fGD9qNd1) | [Você Marcou](https://open.spotify.com/album/1DXaDsZwRUTHYgN2ORtROt) | 2:52 | 2026-12-02 |  |
+| [Você Marcou](https://open.spotify.com/track/3mq1Kd7PwTprLFHYNFWCcG) | [Noara Marques](https://open.spotify.com/artist/4eFqje2bI9eezAflyVBbIB), [Rainha da Farra](https://open.spotify.com/artist/0AEVIV7men6BB9fGD9qNd1) | [Você Marcou](https://open.spotify.com/album/1DXaDsZwRUTHYgN2ORtROt) | 2:52 | 2026-12-02 | 2026-12-06 |
 | [Você Me Vira A Cabeça \(Me Tira Do Sério\)](https://open.spotify.com/track/4RGRfGjhTxsCkLaHFF90Bq) | [Alcione](https://open.spotify.com/artist/0hPar6ePAELiu9rYMdvMEo) | [A Paixão Tem Memória](https://open.spotify.com/album/0RHOy2yMiGSIctpV7ediQl) | 4:42 | 2022-09-01 | 2022-10-06 |
 | [Você Me Vira a Cabeça \- Ao Vivo](https://open.spotify.com/track/71mHqfgem3O49ZgAP8SIgF) | [Alcione](https://open.spotify.com/artist/0hPar6ePAELiu9rYMdvMEo) | [Você Me Vira a Cabeça \(Ao Vivo\)](https://open.spotify.com/album/553OggBSqzJm4yWgnxsvu3) | 2:56 | 2023-10-04 | 2023-11-09 |
 | [Você Mereceu \- Ao Vivo](https://open.spotify.com/track/2EvWcRC0FinZpx1jUfG4NB) | [Simone Mendes](https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3) | [Você Mereceu \(Ao Vivo\)](https://open.spotify.com/album/5O0b8H9GALodSyAhozlNNR) | 2:42 | 2024-09-04 | 2024-10-03 |

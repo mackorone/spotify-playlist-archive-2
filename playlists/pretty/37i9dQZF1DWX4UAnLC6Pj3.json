@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Los \u00e9xitos de banda que necesitas! Pancho Barraza \ud83d\udcf8",
-  "num_followers": 1296714,
+  "num_followers": 1296720,
   "original_name": "Banda 2026",
   "owner": {
     "name": "Spotify",
@@ -447,22 +447,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "El Terco",
-        "url": "https://open.spotify.com/album/1NqMUNU9QxwLQNFKxeca1g"
-      },
-      "artists": [
-        {
-          "name": "Pancho Barraza",
-          "url": "https://open.spotify.com/artist/5dmU7FrmtbQaSzIvGsE4Jp"
-        }
-      ],
-      "duration_ms": 222000,
-      "name": "El Terco",
-      "url": "https://open.spotify.com/track/5lSFtOj0QXN9OFrOhssiAl"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "Una de 1500",
         "url": "https://open.spotify.com/album/0TihxKcv6t62OvU7lENT3D"
       },
@@ -475,6 +459,22 @@
       "duration_ms": 189701,
       "name": "Una de 1500",
       "url": "https://open.spotify.com/track/6Ilsczlw22dSA0EcdNqZro"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "El Terco",
+        "url": "https://open.spotify.com/album/1NqMUNU9QxwLQNFKxeca1g"
+      },
+      "artists": [
+        {
+          "name": "Pancho Barraza",
+          "url": "https://open.spotify.com/artist/5dmU7FrmtbQaSzIvGsE4Jp"
+        }
+      ],
+      "duration_ms": 222000,
+      "name": "El Terco",
+      "url": "https://open.spotify.com/track/5lSFtOj0QXN9OFrOhssiAl"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -603,22 +603,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Galer\u00eda",
-        "url": "https://open.spotify.com/album/6SiDH7inMg7FqxsVVM9Grq"
-      },
-      "artists": [
-        {
-          "name": "Banda Tierra Sagrada",
-          "url": "https://open.spotify.com/artist/0v7JYEoQOQbzNNESKwxmzT"
-        }
-      ],
-      "duration_ms": 272544,
-      "name": "La Cosa No Es Por Ahi",
-      "url": "https://open.spotify.com/track/7g0JgF6XF6wfP4c0ZNl7g3"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "Mi Amor Y Mi Agon\u00eda",
         "url": "https://open.spotify.com/album/2JHN0HfZIzbrJfIWqp4TqJ"
       },
@@ -639,22 +623,18 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Mesa Llena",
-        "url": "https://open.spotify.com/album/68C0a3uLXHTiCnMjULxlBV"
+        "name": "Galer\u00eda",
+        "url": "https://open.spotify.com/album/6SiDH7inMg7FqxsVVM9Grq"
       },
       "artists": [
         {
-          "name": "Plan de Escape",
-          "url": "https://open.spotify.com/artist/4y4uRSNiwurNnkWn9I0z7R"
-        },
-        {
-          "name": "Los 2 de la S",
-          "url": "https://open.spotify.com/artist/4UqfXEVibVEPfoopm7Pduc"
+          "name": "Banda Tierra Sagrada",
+          "url": "https://open.spotify.com/artist/0v7JYEoQOQbzNNESKwxmzT"
         }
       ],
-      "duration_ms": 160800,
-      "name": "Mesa Llena",
-      "url": "https://open.spotify.com/track/2sH1sAJcZnsP0ckgu0Yeqv"
+      "duration_ms": 272544,
+      "name": "La Cosa No Es Por Ahi",
+      "url": "https://open.spotify.com/track/7g0JgF6XF6wfP4c0ZNl7g3"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -675,6 +655,26 @@
       "duration_ms": 230690,
       "name": "Vaciando Botellas",
       "url": "https://open.spotify.com/track/5WCN4H3M0ulEHxpZRQoY4y"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "Mesa Llena",
+        "url": "https://open.spotify.com/album/68C0a3uLXHTiCnMjULxlBV"
+      },
+      "artists": [
+        {
+          "name": "Plan de Escape",
+          "url": "https://open.spotify.com/artist/4y4uRSNiwurNnkWn9I0z7R"
+        },
+        {
+          "name": "Los 2 de la S",
+          "url": "https://open.spotify.com/artist/4UqfXEVibVEPfoopm7Pduc"
+        }
+      ],
+      "duration_ms": 160800,
+      "name": "Mesa Llena",
+      "url": "https://open.spotify.com/track/2sH1sAJcZnsP0ckgu0Yeqv"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -851,22 +851,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Eres Pasado",
-        "url": "https://open.spotify.com/album/4ITOsDeTwaLv6PNPKInVfZ"
-      },
-      "artists": [
-        {
-          "name": "Banda Carnaval",
-          "url": "https://open.spotify.com/artist/6LOvxDn71T0wWhCDNcXcUj"
-        }
-      ],
-      "duration_ms": 165160,
-      "name": "Eres Pasado",
-      "url": "https://open.spotify.com/track/7Hz6BDxLKCxmwJfTkGEpKf"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "Pa' Los Presentes",
         "url": "https://open.spotify.com/album/2NFftFb9VOyMGxyf5lvA2L"
       },
@@ -883,6 +867,22 @@
       "duration_ms": 171436,
       "name": "Pa' Los Presentes",
       "url": "https://open.spotify.com/track/28AlUBbp2WeSP1uwp2F2tV"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "Eres Pasado",
+        "url": "https://open.spotify.com/album/4ITOsDeTwaLv6PNPKInVfZ"
+      },
+      "artists": [
+        {
+          "name": "Banda Carnaval",
+          "url": "https://open.spotify.com/artist/6LOvxDn71T0wWhCDNcXcUj"
+        }
+      ],
+      "duration_ms": 165160,
+      "name": "Eres Pasado",
+      "url": "https://open.spotify.com/track/7Hz6BDxLKCxmwJfTkGEpKf"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1135,22 +1135,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "\u00bfY Qu\u00e9 Creen?",
-        "url": "https://open.spotify.com/album/77EGKu0NGf5aZOeWZoNLou"
-      },
-      "artists": [
-        {
-          "name": "El Bebeto",
-          "url": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W"
-        }
-      ],
-      "duration_ms": 179705,
-      "name": "\u00bfY Qu\u00e9 Creen?",
-      "url": "https://open.spotify.com/track/4Rh03mcGdtsRZxizPAYUGE"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "Ya Se Muri\u00f3",
         "url": "https://open.spotify.com/album/5llKBTyQq7WOAuqbEr2IAJ"
       },
@@ -1187,18 +1171,18 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Al Diablo Mi Orgullo",
-        "url": "https://open.spotify.com/album/4aIB5TQdP45dtNFjhw1leO"
+        "name": "\u00bfY Qu\u00e9 Creen?",
+        "url": "https://open.spotify.com/album/77EGKu0NGf5aZOeWZoNLou"
       },
       "artists": [
         {
-          "name": "Banda Machos",
-          "url": "https://open.spotify.com/artist/7MyUjj79oHy7I8RocrtzZ2"
+          "name": "El Bebeto",
+          "url": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W"
         }
       ],
-      "duration_ms": 176604,
-      "name": "Al Diablo Mi Orgullo",
-      "url": "https://open.spotify.com/track/7o5HPiI0uUeEoKBbqZAyn9"
+      "duration_ms": 179705,
+      "name": "\u00bfY Qu\u00e9 Creen?",
+      "url": "https://open.spotify.com/track/4Rh03mcGdtsRZxizPAYUGE"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1235,6 +1219,22 @@
       "duration_ms": 230965,
       "name": "Mil Heridas",
       "url": "https://open.spotify.com/track/50e5wLsBnFoeBNUMbM03FW"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "Al Diablo Mi Orgullo",
+        "url": "https://open.spotify.com/album/4aIB5TQdP45dtNFjhw1leO"
+      },
+      "artists": [
+        {
+          "name": "Banda Machos",
+          "url": "https://open.spotify.com/artist/7MyUjj79oHy7I8RocrtzZ2"
+        }
+      ],
+      "duration_ms": 176604,
+      "name": "Al Diablo Mi Orgullo",
+      "url": "https://open.spotify.com/track/7o5HPiI0uUeEoKBbqZAyn9"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1391,22 +1391,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "La Tendr\u00e9 Que Olvidar",
-        "url": "https://open.spotify.com/album/2gSjwvm8bv3dtuSjndOYec"
-      },
-      "artists": [
-        {
-          "name": "Banda Machos",
-          "url": "https://open.spotify.com/artist/7MyUjj79oHy7I8RocrtzZ2"
-        }
-      ],
-      "duration_ms": 241584,
-      "name": "La Tendr\u00e9 Que Olvidar",
-      "url": "https://open.spotify.com/track/3lvWyePXS1f6gCaWWr2S8m"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "Por Salud Mental",
         "url": "https://open.spotify.com/album/5daCtEvl4hwiozKbCQxc9h"
       },
@@ -1423,6 +1407,22 @@
       "duration_ms": 200346,
       "name": "Por Salud Mental",
       "url": "https://open.spotify.com/track/3scDoFYqOF2LxyN066Dp5s"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "La Tendr\u00e9 Que Olvidar",
+        "url": "https://open.spotify.com/album/2gSjwvm8bv3dtuSjndOYec"
+      },
+      "artists": [
+        {
+          "name": "Banda Machos",
+          "url": "https://open.spotify.com/artist/7MyUjj79oHy7I8RocrtzZ2"
+        }
+      ],
+      "duration_ms": 241584,
+      "name": "La Tendr\u00e9 Que Olvidar",
+      "url": "https://open.spotify.com/track/3lvWyePXS1f6gCaWWr2S8m"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1787,22 +1787,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Inolvidable",
-        "url": "https://open.spotify.com/album/5xND24q3iBRRPfKcMcW7P8"
-      },
-      "artists": [
-        {
-          "name": "Roberto Tapia",
-          "url": "https://open.spotify.com/artist/1TZXFnFYNzRTDrNFoH8YC0"
-        }
-      ],
-      "duration_ms": 176576,
-      "name": "Inolvidable",
-      "url": "https://open.spotify.com/track/6uPh0uR7u8Fsyy60YGp6RO"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "La Historia",
         "url": "https://open.spotify.com/album/627lsi0ts4XWNOO4DprjEL"
       },
@@ -1819,6 +1803,22 @@
       "duration_ms": 181082,
       "name": "A Que No Te Atreves",
       "url": "https://open.spotify.com/track/5KrIlZPtzJfnFpSZoxScIv"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "Inolvidable",
+        "url": "https://open.spotify.com/album/5xND24q3iBRRPfKcMcW7P8"
+      },
+      "artists": [
+        {
+          "name": "Roberto Tapia",
+          "url": "https://open.spotify.com/artist/1TZXFnFYNzRTDrNFoH8YC0"
+        }
+      ],
+      "duration_ms": 176576,
+      "name": "Inolvidable",
+      "url": "https://open.spotify.com/track/6uPh0uR7u8Fsyy60YGp6RO"
     },
     {
       "added_at": "2026-11-27 14:18:30",

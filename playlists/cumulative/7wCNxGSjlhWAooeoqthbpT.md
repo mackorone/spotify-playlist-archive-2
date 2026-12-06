@@ -1,8 +1,8 @@
 [pretty](/playlists/pretty/7wCNxGSjlhWAooeoqthbpT.md) - cumulative - [plain](/playlists/plain/7wCNxGSjlhWAooeoqthbpT) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/7wCNxGSjlhWAooeoqthbpT)
 
-### [ E \- LIST](https://open.spotify.com/playlist/7wCNxGSjlhWAooeoqthbpT)
+### [EPIC VIBES](https://open.spotify.com/playlist/7wCNxGSjlhWAooeoqthbpT)
 
-> Vibe out with Epic's latest releases here on the &quot;E\-LIST&quot; cover: Molly Santana
+> Vibe out with Epic's latest releases here\. Cover: Molly Santana
 
 317 songs - 15 hr 58 min
 

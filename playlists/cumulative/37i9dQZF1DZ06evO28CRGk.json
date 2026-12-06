@@ -790,7 +790,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 34066,
       "name": "Cartunes (Skit)",
       "url": "https://open.spotify.com/track/74Hz8QxstpdJt8LKBXdL99"
@@ -880,6 +880,36 @@
       "duration_ms": 228941,
       "name": "Certified",
       "url": "https://open.spotify.com/track/66IPN1gl52DYp4KpbxOcZ6"
+    },
+    {
+      "album": {
+        "name": "Richmond Hill",
+        "url": "https://open.spotify.com/album/05lHqOdXJpB4WcFORuEUU8"
+      },
+      "artists": [
+        {
+          "name": "Masta Ace & Marco Polo",
+          "url": "https://open.spotify.com/artist/1qSvRXIiuE4WuRUhZtsFXA"
+        },
+        {
+          "name": "Masta Ace",
+          "url": "https://open.spotify.com/artist/1wo9h8DP7M0M1orKuGZgWv"
+        },
+        {
+          "name": "Marco Polo",
+          "url": "https://open.spotify.com/artist/3FQVWA8Owd6lje2nMg1qcl"
+        },
+        {
+          "name": "Coast Contra",
+          "url": "https://open.spotify.com/artist/4xZTKft62AsF0SC3rAuYwJ"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228941,
+      "name": "Certified",
+      "url": "https://open.spotify.com/track/66uhZbZHUIeyfd8AUvqA1B"
     },
     {
       "album": {
@@ -2746,7 +2776,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 102000,
       "name": "Keep It Moving - Sprite Anthem",
       "url": "https://open.spotify.com/track/4f6MpUEFDQL3zteExKKDx1"
@@ -3262,7 +3292,7 @@
       ],
       "date_added": "2023-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 162951,
       "name": "Makin' Up",
       "url": "https://open.spotify.com/track/2WUUwYV7SmKgFXgKlgGPYJ"

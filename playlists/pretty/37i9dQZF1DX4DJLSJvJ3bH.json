@@ -1,6 +1,6 @@
 {
   "description": "All your favourite holiday jazz classics for your christmas dinner party.",
-  "num_followers": 143157,
+  "num_followers": 143240,
   "original_name": "Jazzy Christmas Dinner",
   "owner": {
     "name": "Spotify",
@@ -255,22 +255,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "O come all ye faithful",
-        "url": "https://open.spotify.com/album/5RYjwFs6SoHvS4XzobAAD1"
-      },
-      "artists": [
-        {
-          "name": "Jeff Laine & Co",
-          "url": "https://open.spotify.com/artist/4i2Ps9G6SHd16reEGA5xva"
-        }
-      ],
-      "duration_ms": 186590,
-      "name": "O come all ye faithful",
-      "url": "https://open.spotify.com/track/4UgEfUpPFhMAQKbH9ewEog"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "A Christmas Feeling",
         "url": "https://open.spotify.com/album/65h1sbXFjZCaVuTQMfkZeF"
       },
@@ -287,18 +271,34 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "The Christmas I Fell For You",
-        "url": "https://open.spotify.com/album/6sgyWLAhf8JAUT7nC7KquK"
+        "name": "O come all ye faithful",
+        "url": "https://open.spotify.com/album/5RYjwFs6SoHvS4XzobAAD1"
       },
       "artists": [
         {
-          "name": "Gail Cameron",
-          "url": "https://open.spotify.com/artist/3xmDjA6LY5tG4L7AmNPTXg"
+          "name": "Jeff Laine & Co",
+          "url": "https://open.spotify.com/artist/4i2Ps9G6SHd16reEGA5xva"
         }
       ],
-      "duration_ms": 184303,
-      "name": "The Christmas I Fell For You",
-      "url": "https://open.spotify.com/track/5lYCdABg8ji35l57OWyTej"
+      "duration_ms": 186590,
+      "name": "O come all ye faithful",
+      "url": "https://open.spotify.com/track/4UgEfUpPFhMAQKbH9ewEog"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "A December Dream",
+        "url": "https://open.spotify.com/album/7vr14mFSBoe0JEuKiKQdZH"
+      },
+      "artists": [
+        {
+          "name": "Eternal Time Trio",
+          "url": "https://open.spotify.com/artist/7Db24rMZl5sv7EQL5CP988"
+        }
+      ],
+      "duration_ms": 152424,
+      "name": "A December Dream",
+      "url": "https://open.spotify.com/track/3wWurMX9uyG7SA8mXkYx33"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -319,18 +319,18 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "A December Dream",
-        "url": "https://open.spotify.com/album/7vr14mFSBoe0JEuKiKQdZH"
+        "name": "The Christmas I Fell For You",
+        "url": "https://open.spotify.com/album/6sgyWLAhf8JAUT7nC7KquK"
       },
       "artists": [
         {
-          "name": "Eternal Time Trio",
-          "url": "https://open.spotify.com/artist/7Db24rMZl5sv7EQL5CP988"
+          "name": "Gail Cameron",
+          "url": "https://open.spotify.com/artist/3xmDjA6LY5tG4L7AmNPTXg"
         }
       ],
-      "duration_ms": 152424,
-      "name": "A December Dream",
-      "url": "https://open.spotify.com/track/3wWurMX9uyG7SA8mXkYx33"
+      "duration_ms": 184303,
+      "name": "The Christmas I Fell For You",
+      "url": "https://open.spotify.com/track/5lYCdABg8ji35l57OWyTej"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -447,22 +447,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Please come home for christmas",
-        "url": "https://open.spotify.com/album/5r2ZzaDZhyqzORtTWnbYPM"
-      },
-      "artists": [
-        {
-          "name": "Jeff Laine & Co",
-          "url": "https://open.spotify.com/artist/4i2Ps9G6SHd16reEGA5xva"
-        }
-      ],
-      "duration_ms": 153892,
-      "name": "Please come home for christmas",
-      "url": "https://open.spotify.com/track/4CjsInvWGmHOxxVQ2sS9F4"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "My Favourite Time of Year",
         "url": "https://open.spotify.com/album/5erwrkAgvvtsofeB64etXw"
       },
@@ -475,6 +459,22 @@
       "duration_ms": 242786,
       "name": "My Favourite Time of Year",
       "url": "https://open.spotify.com/track/61IXkIVYvfpKdjzEQeMU54"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "Please come home for christmas",
+        "url": "https://open.spotify.com/album/5r2ZzaDZhyqzORtTWnbYPM"
+      },
+      "artists": [
+        {
+          "name": "Jeff Laine & Co",
+          "url": "https://open.spotify.com/artist/4i2Ps9G6SHd16reEGA5xva"
+        }
+      ],
+      "duration_ms": 153892,
+      "name": "Please come home for christmas",
+      "url": "https://open.spotify.com/track/4CjsInvWGmHOxxVQ2sS9F4"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -527,18 +527,18 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Jingle Bell Rock",
-        "url": "https://open.spotify.com/album/7tgNFofwM5Vc81t3fF6m8r"
+        "name": "Once in Royal David's City",
+        "url": "https://open.spotify.com/album/5dDT9Nh3MCITsacmvIv6lp"
       },
       "artists": [
         {
-          "name": "The 52nd Street Club",
-          "url": "https://open.spotify.com/artist/43g6zwUUuWLCPXDidr6rfU"
+          "name": "Red Brick Lane",
+          "url": "https://open.spotify.com/artist/2zw8MpGMCASv0YfeAuUUzJ"
         }
       ],
-      "duration_ms": 154242,
-      "name": "Jingle Bell Rock",
-      "url": "https://open.spotify.com/track/6Ii4dVFX3MyZiroqSHQjJf"
+      "duration_ms": 165225,
+      "name": "Once in Royal David's City",
+      "url": "https://open.spotify.com/track/68ugUmH1wjIN0vCR98sC7G"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -559,18 +559,18 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Once in Royal David's City",
-        "url": "https://open.spotify.com/album/5dDT9Nh3MCITsacmvIv6lp"
+        "name": "Jingle Bell Rock",
+        "url": "https://open.spotify.com/album/7tgNFofwM5Vc81t3fF6m8r"
       },
       "artists": [
         {
-          "name": "Red Brick Lane",
-          "url": "https://open.spotify.com/artist/2zw8MpGMCASv0YfeAuUUzJ"
+          "name": "The 52nd Street Club",
+          "url": "https://open.spotify.com/artist/43g6zwUUuWLCPXDidr6rfU"
         }
       ],
-      "duration_ms": 165225,
-      "name": "Once in Royal David's City",
-      "url": "https://open.spotify.com/track/68ugUmH1wjIN0vCR98sC7G"
+      "duration_ms": 154242,
+      "name": "Jingle Bell Rock",
+      "url": "https://open.spotify.com/track/6Ii4dVFX3MyZiroqSHQjJf"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -591,6 +591,22 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
+        "name": "Candy Canes and Silver Lanes",
+        "url": "https://open.spotify.com/album/7bBNCGA5mKWVHVBqoJPPXC"
+      },
+      "artists": [
+        {
+          "name": "Brandon's Three",
+          "url": "https://open.spotify.com/artist/2YPncTc0Vj6Ofh2DDooAbM"
+        }
+      ],
+      "duration_ms": 223151,
+      "name": "Candy Canes and Silver Lanes",
+      "url": "https://open.spotify.com/track/2q9XGPnpBqtHd0JnKN3tH6"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
         "name": "A Swingin' Christmas (feat. Count Basie Big Band)",
         "url": "https://open.spotify.com/album/5XwXBRHD4t7yKAHY5Smb8j"
       },
@@ -607,22 +623,6 @@
       "duration_ms": 195106,
       "name": "Silver Bells (feat. Count Basie Big Band)",
       "url": "https://open.spotify.com/track/3IFdgovo2BeNChD2DWBh7H"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
-        "name": "Candy Canes and Silver Lanes",
-        "url": "https://open.spotify.com/album/7bBNCGA5mKWVHVBqoJPPXC"
-      },
-      "artists": [
-        {
-          "name": "Brandon's Three",
-          "url": "https://open.spotify.com/artist/2YPncTc0Vj6Ofh2DDooAbM"
-        }
-      ],
-      "duration_ms": 223151,
-      "name": "Candy Canes and Silver Lanes",
-      "url": "https://open.spotify.com/track/2q9XGPnpBqtHd0JnKN3tH6"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -999,22 +999,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "God Rest Ye, Merry Gentlemen",
-        "url": "https://open.spotify.com/album/4YL35s4guMbT7Sfn696Rny"
-      },
-      "artists": [
-        {
-          "name": "Rossdale Junction",
-          "url": "https://open.spotify.com/artist/07lLIhOAtuwjGaZ0goh3iO"
-        }
-      ],
-      "duration_ms": 120061,
-      "name": "God Rest Ye, Merry Gentlemen",
-      "url": "https://open.spotify.com/track/4uTqFlXMoLOn8qbc50Ib5d"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "Oh what a merry christmas day",
         "url": "https://open.spotify.com/album/68NZ8wGUvONWBNzaYoosN3"
       },
@@ -1027,6 +1011,22 @@
       "duration_ms": 96947,
       "name": "Oh what a merry christmas day",
       "url": "https://open.spotify.com/track/4lIPBRlA44zsLXpGzg3mS1"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "God Rest Ye, Merry Gentlemen",
+        "url": "https://open.spotify.com/album/4YL35s4guMbT7Sfn696Rny"
+      },
+      "artists": [
+        {
+          "name": "Rossdale Junction",
+          "url": "https://open.spotify.com/artist/07lLIhOAtuwjGaZ0goh3iO"
+        }
+      ],
+      "duration_ms": 120061,
+      "name": "God Rest Ye, Merry Gentlemen",
+      "url": "https://open.spotify.com/track/4uTqFlXMoLOn8qbc50Ib5d"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1175,38 +1175,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Silver Bells",
-        "url": "https://open.spotify.com/album/5hTWeCX4XFKNB34Ch6W6oq"
-      },
-      "artists": [
-        {
-          "name": "Luke Marantz Trio",
-          "url": "https://open.spotify.com/artist/6skWyJ0S6yQ2bKBQb1klxo"
-        }
-      ],
-      "duration_ms": 200124,
-      "name": "Grandma Got Run Over By A Reindeer",
-      "url": "https://open.spotify.com/track/6YlfwPv17X9gr6K22dR3QY"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
-        "name": "Winter Serenade",
-        "url": "https://open.spotify.com/album/6xvffKzCHUeklqySxTdK7V"
-      },
-      "artists": [
-        {
-          "name": "Andy Goodman",
-          "url": "https://open.spotify.com/artist/2zsZdG7rQdh5YDhxCSeVJi"
-        }
-      ],
-      "duration_ms": 187587,
-      "name": "Winter Serenade",
-      "url": "https://open.spotify.com/track/0RjianjAK0XaKKeKzFKDIJ"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "The Christmas Song",
         "url": "https://open.spotify.com/album/1nHulRk2NK7CFmJ4SZCH6I"
       },
@@ -1219,6 +1187,22 @@
       "duration_ms": 167178,
       "name": "The Christmas Song - Cheery & Bright",
       "url": "https://open.spotify.com/track/0hode0HJru0rWthIlCLSUK"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "Silver Bells",
+        "url": "https://open.spotify.com/album/5hTWeCX4XFKNB34Ch6W6oq"
+      },
+      "artists": [
+        {
+          "name": "Luke Marantz Trio",
+          "url": "https://open.spotify.com/artist/6skWyJ0S6yQ2bKBQb1klxo"
+        }
+      ],
+      "duration_ms": 200124,
+      "name": "Grandma Got Run Over By A Reindeer",
+      "url": "https://open.spotify.com/track/6YlfwPv17X9gr6K22dR3QY"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1239,6 +1223,22 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
+        "name": "Winter Serenade",
+        "url": "https://open.spotify.com/album/6xvffKzCHUeklqySxTdK7V"
+      },
+      "artists": [
+        {
+          "name": "Andy Goodman",
+          "url": "https://open.spotify.com/artist/2zsZdG7rQdh5YDhxCSeVJi"
+        }
+      ],
+      "duration_ms": 187587,
+      "name": "Winter Serenade",
+      "url": "https://open.spotify.com/track/0RjianjAK0XaKKeKzFKDIJ"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
         "name": "Little Drummer Boy",
         "url": "https://open.spotify.com/album/2LheEqGdlCtcbCTvPZOQtG"
       },
@@ -1251,38 +1251,6 @@
       "duration_ms": 180517,
       "name": "Little Drummer Boy",
       "url": "https://open.spotify.com/track/4YKOgDDwKW2lrbwrvqFcVI"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
-        "name": "O Holy Night",
-        "url": "https://open.spotify.com/album/47cnEsOj15N4yVqUg8xq2B"
-      },
-      "artists": [
-        {
-          "name": "Whitby Snell",
-          "url": "https://open.spotify.com/artist/3OTOWvIOtIuWDCLStPVCKi"
-        }
-      ],
-      "duration_ms": 257900,
-      "name": "O Holy Night",
-      "url": "https://open.spotify.com/track/7HuuaSBXERQWt396J4fxuC"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
-        "name": "Snow!",
-        "url": "https://open.spotify.com/album/0a805poEESIyC6G5KjrFDK"
-      },
-      "artists": [
-        {
-          "name": "Stella Cole",
-          "url": "https://open.spotify.com/artist/1JV6ZltofPUo3j5CTALYRR"
-        }
-      ],
-      "duration_ms": 249520,
-      "name": "That's What I Want for Christmas",
-      "url": "https://open.spotify.com/track/1FrlqxhKnDs0zj8IIdWqmx"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1319,6 +1287,38 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
+        "name": "Snow!",
+        "url": "https://open.spotify.com/album/0a805poEESIyC6G5KjrFDK"
+      },
+      "artists": [
+        {
+          "name": "Stella Cole",
+          "url": "https://open.spotify.com/artist/1JV6ZltofPUo3j5CTALYRR"
+        }
+      ],
+      "duration_ms": 249520,
+      "name": "That's What I Want for Christmas",
+      "url": "https://open.spotify.com/track/1FrlqxhKnDs0zj8IIdWqmx"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "O Holy Night",
+        "url": "https://open.spotify.com/album/47cnEsOj15N4yVqUg8xq2B"
+      },
+      "artists": [
+        {
+          "name": "Whitby Snell",
+          "url": "https://open.spotify.com/artist/3OTOWvIOtIuWDCLStPVCKi"
+        }
+      ],
+      "duration_ms": 257900,
+      "name": "O Holy Night",
+      "url": "https://open.spotify.com/track/7HuuaSBXERQWt396J4fxuC"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
         "name": "a cozy christmas",
         "url": "https://open.spotify.com/album/7rA2UGd6OBHpGkyNdMezhF"
       },
@@ -1351,22 +1351,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Winter Romance",
-        "url": "https://open.spotify.com/album/1szFel7JNQRqtY3oFeTltQ"
-      },
-      "artists": [
-        {
-          "name": "Stella Cole",
-          "url": "https://open.spotify.com/artist/1JV6ZltofPUo3j5CTALYRR"
-        }
-      ],
-      "duration_ms": 150574,
-      "name": "Winter Romance",
-      "url": "https://open.spotify.com/track/2ZZ4sobk5gWWHJgAMIXt7A"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "The Man With The Bag",
         "url": "https://open.spotify.com/album/21Xq5vgILkNpVZiGKjBgdd"
       },
@@ -1379,6 +1363,22 @@
       "duration_ms": 123241,
       "name": "The Man With The Bag",
       "url": "https://open.spotify.com/track/2R60AwEI6yNX8iJ0EEfKPD"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "Winter Romance",
+        "url": "https://open.spotify.com/album/1szFel7JNQRqtY3oFeTltQ"
+      },
+      "artists": [
+        {
+          "name": "Stella Cole",
+          "url": "https://open.spotify.com/artist/1JV6ZltofPUo3j5CTALYRR"
+        }
+      ],
+      "duration_ms": 150574,
+      "name": "Winter Romance",
+      "url": "https://open.spotify.com/track/2ZZ4sobk5gWWHJgAMIXt7A"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1571,22 +1571,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Busy Santa",
-        "url": "https://open.spotify.com/album/2Q8zMZnQ3GkbpTiqLleuQD"
-      },
-      "artists": [
-        {
-          "name": "Eddie Harper",
-          "url": "https://open.spotify.com/artist/7297VsEKnQhcbuXvB3GJ68"
-        }
-      ],
-      "duration_ms": 200872,
-      "name": "Busy Santa",
-      "url": "https://open.spotify.com/track/6mupcBc2lZIzSLhpaAzGtM"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "Rudolph, the Red-Nosed Reindeer",
         "url": "https://open.spotify.com/album/6lal9JhZK4ctetNcVb4OJK"
       },
@@ -1603,6 +1587,22 @@
       "duration_ms": 156200,
       "name": "Rudolph, the Red-Nosed Reindeer",
       "url": "https://open.spotify.com/track/0QnznO6imspkpxHFY1c34b"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "Busy Santa",
+        "url": "https://open.spotify.com/album/2Q8zMZnQ3GkbpTiqLleuQD"
+      },
+      "artists": [
+        {
+          "name": "Eddie Harper",
+          "url": "https://open.spotify.com/artist/7297VsEKnQhcbuXvB3GJ68"
+        }
+      ],
+      "duration_ms": 200872,
+      "name": "Busy Santa",
+      "url": "https://open.spotify.com/track/6mupcBc2lZIzSLhpaAzGtM"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1687,6 +1687,22 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
+        "name": "The Pianoman at Christmas",
+        "url": "https://open.spotify.com/album/6vWS3FRodKtNLbH25ZbNt5"
+      },
+      "artists": [
+        {
+          "name": "Jamie Cullum",
+          "url": "https://open.spotify.com/artist/3XxxEq6BREC57nCWXbQZ7o"
+        }
+      ],
+      "duration_ms": 210560,
+      "name": "Beautiful, Altogether",
+      "url": "https://open.spotify.com/track/7qsv2ZaehJN4uIkCDsubKQ"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
         "name": "Almost Like Being In Love",
         "url": "https://open.spotify.com/album/2XlNf2alkFJq3LD4Fumyqo"
       },
@@ -1707,22 +1723,6 @@
       "duration_ms": 192355,
       "name": "Blue Christmas",
       "url": "https://open.spotify.com/track/3210TdRMtF0hKNnUgiMTlS"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
-        "name": "The Pianoman at Christmas",
-        "url": "https://open.spotify.com/album/6vWS3FRodKtNLbH25ZbNt5"
-      },
-      "artists": [
-        {
-          "name": "Jamie Cullum",
-          "url": "https://open.spotify.com/artist/3XxxEq6BREC57nCWXbQZ7o"
-        }
-      ],
-      "duration_ms": 210560,
-      "name": "Beautiful, Altogether",
-      "url": "https://open.spotify.com/track/7qsv2ZaehJN4uIkCDsubKQ"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1803,6 +1803,22 @@
       "duration_ms": 152101,
       "name": "Happy Xmas",
       "url": "https://open.spotify.com/track/4Be9ytN4YwdiRwZMldKqzo"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "december",
+        "url": "https://open.spotify.com/album/2QWcwhCfH6igqaPlMwC20w"
+      },
+      "artists": [
+        {
+          "name": "Richard Cortez",
+          "url": "https://open.spotify.com/artist/1a2UhBSkoQW9aWceDP6RF4"
+        }
+      ],
+      "duration_ms": 145382,
+      "name": "december",
+      "url": "https://open.spotify.com/track/6NcaNK0G8vtXE9NM3TS3VI"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -2183,22 +2199,6 @@
       "duration_ms": 193586,
       "name": "Winter Wonderland",
       "url": "https://open.spotify.com/track/7cbaFyvM1Cbl8xr4YT0qWw"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
-        "name": "december",
-        "url": "https://open.spotify.com/album/2QWcwhCfH6igqaPlMwC20w"
-      },
-      "artists": [
-        {
-          "name": "Richard Cortez",
-          "url": "https://open.spotify.com/artist/1a2UhBSkoQW9aWceDP6RF4"
-        }
-      ],
-      "duration_ms": 145382,
-      "name": "december",
-      "url": "https://open.spotify.com/track/6NcaNK0G8vtXE9NM3TS3VI"
     },
     {
       "added_at": "2026-12-04 09:12:28",

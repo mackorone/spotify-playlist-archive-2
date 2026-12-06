@@ -4,7 +4,7 @@
 
 > Deutschrap für die emotions\. Cover: Mucco
 
-438 songs - 19 hr 47 min
+440 songs - 19 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -181,7 +181,7 @@
 | [Ich brauche dich](https://open.spotify.com/track/7qj80xIKTGfCS2JI0wzjtN) | [FANJI](https://open.spotify.com/artist/7cbNRxBnegas0Y6W4cDdhy) | [Ich brauche dich](https://open.spotify.com/album/4dAv7gO2ACUpUV43hxflTN) | 2:27 | 2024-09-09 | 2025-03-25 |
 | [Ich bring dir keine Blumen](https://open.spotify.com/track/4oevkKHMUdSJkCspP2ebAE) | [Dardan](https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp) | [Ich bring dir keine Blumen](https://open.spotify.com/album/1xQWMRbUYJjFtW90WLucia) | 2:30 | 2024-10-10 | 2025-01-17 |
 | [Ich fühl...](https://open.spotify.com/track/2FCLmJXQMQF3lEix03sfuz) | [Elias](https://open.spotify.com/artist/16YzSnyXMElA8gW0unulku) | [Ich fühl...](https://open.spotify.com/album/7MNNmS70SCJNDZUBAyPl2z) | 3:10 | 2025-11-06 | 2025-11-14 |
-| [Ich hass dich](https://open.spotify.com/track/5CGPOGyyF3XvyQwyqlJH0P) | [Nina Chuba](https://open.spotify.com/artist/2kS9NyuATpYwjeB93h24H5), [Chapo102](https://open.spotify.com/artist/36caCzfSrrL7a8Mvd1SuRr) | [Ich hass dich](https://open.spotify.com/album/5Jv2VE7PyyoDR8G1qUV5Uw) | 3:12 | 2024-06-28 |  |
+| [Ich hass dich](https://open.spotify.com/track/5CGPOGyyF3XvyQwyqlJH0P) | [Nina Chuba](https://open.spotify.com/artist/2kS9NyuATpYwjeB93h24H5), [Chapo102](https://open.spotify.com/artist/36caCzfSrrL7a8Mvd1SuRr) | [Ich hass dich](https://open.spotify.com/album/5Jv2VE7PyyoDR8G1qUV5Uw) | 3:12 | 2024-06-28 | 2026-12-06 |
 | [Ich hoff](https://open.spotify.com/track/1taMWidwpvYK54tseGqXcH) | [Kauta](https://open.spotify.com/artist/706cem551IzKiczuAQIEDw) | [Ich hoff](https://open.spotify.com/album/5AQKC9RMfb6b0KSI6GbhQy) | 2:26 | 2025-10-16 | 2026-03-28 |
 | [Ich Liebe Dich](https://open.spotify.com/track/2mVrSw1sSk3v8GanOZj9wF) | [Samra](https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0), [Sido](https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq) | [Ich Liebe Dich](https://open.spotify.com/album/5t6CZCpZTS2hOVZLVEuvGa) | 2:35 | 2024-06-28 | 2025-11-12 |
 | [Ich liebe...\. \(feat\. MAJAN\)](https://open.spotify.com/track/3ki3YXx0OtIjOZ0Plcj6KW) | [badchieff](https://open.spotify.com/artist/6GoNVmYCl0yUm4pEp80vn6), [Edo Saiya](https://open.spotify.com/artist/0PVPI2jOWDJtWpOxrXnT6F), [CRO](https://open.spotify.com/artist/3utZ2yeQk0Z3BCOBWP7Vlu), [MAJAN](https://open.spotify.com/artist/60pVmLS5zlt31OWk340O3U) | [Ich liebe...\. \(feat\. MAJAN\)](https://open.spotify.com/album/6AjZsOYjpu97IWWLJrXOzj) | 3:57 | 2024-06-28 |  |
@@ -202,6 +202,7 @@
 | [Junimond](https://open.spotify.com/track/1VVXleOdSTlRz9jrvPMLYh) | [Jamule](https://open.spotify.com/artist/4sVieJlKgpZ2k9ESNS5IdN) | [Junimond](https://open.spotify.com/album/5NsPGR69Y7ucREdsdmsrYs) | 2:30 | 2025-06-24 | 2025-10-10 |
 | [KAPUTTE NIKES](https://open.spotify.com/track/0PRn0wppJozInSVkjEpK8Z) | [Capital Bra](https://open.spotify.com/artist/4WZGDpNwrC0vNQyl9QzF7d), [1986zig](https://open.spotify.com/artist/21H6paZGGR6dQpVmAqbdzV) | [KAPUTTE NIKES](https://open.spotify.com/album/57tkUG6UbznOuHYz4GukL2) | 2:48 | 2024-06-28 | 2024-08-29 |
 | [Kein Auge zu](https://open.spotify.com/track/16J16IGdl3TJrIibIUdM91) | [Paves 16](https://open.spotify.com/artist/2gAXwURDNLBpiwlrgcl9HM) | [Kein Auge zu](https://open.spotify.com/album/72B7l6QPzUkbS5vRpks9Mg) | 2:31 | 2025-05-27 | 2025-07-04 |
+| [kein schlaf](https://open.spotify.com/track/0HVPRDJUIzB55GjvVzrwng) | [BOJAN](https://open.spotify.com/artist/0oxWjDXa2iXcVB11n8RY3U), [Jamule](https://open.spotify.com/artist/4sVieJlKgpZ2k9ESNS5IdN) | [kein schlaf](https://open.spotify.com/album/50B5EK0B2WfHZ7h0jVCGp7) | 2:33 | 2026-12-03 |  |
 | [Keine Helden](https://open.spotify.com/track/3hvT7LmndHeQ8dIPFXe4HU) | [Kontra K](https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK), [SDP](https://open.spotify.com/artist/1EfwyuCzDQpCslZc8C9gkG) | [Keine Helden](https://open.spotify.com/album/11AkC0fCpMYZ6Ef4NK0wHK) | 3:05 | 2025-06-09 | 2026-09-01 |
 | [Keine Homies](https://open.spotify.com/track/1ct7Hx3FQMfym8cHIk4hrd) | [CIVO](https://open.spotify.com/artist/3pOnFT5MHIqIe9kcFCznZ8), [Maxe](https://open.spotify.com/artist/6YTILOAf9umh7RMEJdigWm) | [Keine Homies](https://open.spotify.com/album/0zrF3gikDWhyetVFGqL8Du) | 2:02 | 2024-06-28 |  |
 | [Keiner weiß](https://open.spotify.com/track/1D5V4wJKfGBaWDOZBbhBX7) | [Kauta](https://open.spotify.com/artist/706cem551IzKiczuAQIEDw) | [Keiner weiß](https://open.spotify.com/album/4WD7NqPkS0lVnQ3kjbwkRi) | 2:21 | 2025-01-16 | 2025-03-21 |
@@ -216,7 +217,7 @@
 | [Larger than Life](https://open.spotify.com/track/5d1L98CM3w4ouxP9QQ4udD) | [Kollegah](https://open.spotify.com/artist/6gto7HVNhu4ARE3P3g8Y5Y) | [Larger than Life](https://open.spotify.com/album/54AnB7UXKB7RHR46Xs6xI3) | 3:31 | 2024-06-28 | 2024-08-13 |
 | [LASS MICH NICHT LOS](https://open.spotify.com/track/3JxhB5TRGsTI1a1mnnQvfH) | [t\-low](https://open.spotify.com/artist/3tQzzidoPfVifoURnDfgmD) | [LASS MICH NICHT LOS](https://open.spotify.com/album/0ZfaOo0ihI1eNdOLpiDbDT) | 2:58 | 2025-10-02 | 2025-12-20 |
 | [Lautlos](https://open.spotify.com/track/2Y0jnnVN1KDg8On65Rw2Hk) | [Morpheuz](https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf) | [Lautlos](https://open.spotify.com/album/1RufCOYft4nmhYXpYZQKmW) | 2:53 | 2024-06-28 |  |
-| [Leben](https://open.spotify.com/track/4vPdRUiMn1LpVGfpoa6TiH) | [Jazeek](https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J) | [MOST VALUABLE PLAYA](https://open.spotify.com/album/0zgrSUOZl6OdK4pwGBrY8v) | 2:29 | 2025-04-10 |  |
+| [Leben](https://open.spotify.com/track/4vPdRUiMn1LpVGfpoa6TiH) | [Jazeek](https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J) | [MOST VALUABLE PLAYA](https://open.spotify.com/album/0zgrSUOZl6OdK4pwGBrY8v) | 2:29 | 2025-04-10 | 2026-12-06 |
 | [LEERER MAGEN](https://open.spotify.com/track/00XmE56Q9wZ6ztUrCRYW4D) | [OMAR](https://open.spotify.com/artist/0h0Iypw4Zpe2pWEKIS9So3), [Jazeek](https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J) | [WINTERALBUM](https://open.spotify.com/album/0aCmXX2zKcQQ0JY6YBhvlh) | 2:25 | 2025-03-03 | 2025-12-04 |
 | [LEGACY](https://open.spotify.com/track/0tc5itiiqWbEPtyxtQcIBS) | [KASIMIR1441](https://open.spotify.com/artist/7ADRm1oT7VmhRRZrZqycV6) | [LEGACY](https://open.spotify.com/album/5Rp921jqxLHXblF3kieMqo) | 2:25 | 2026-03-19 | 2026-04-27 |
 | [Let me love you](https://open.spotify.com/track/5WtgFOXW3BOS8bwNcD72hw) | [EstA](https://open.spotify.com/artist/2H5RJPxjfOKonBVphYdRzG) | [Let me love you](https://open.spotify.com/album/7JzgE4gyrzuWpLKz9PBCJX) | 2:47 | 2024-06-28 | 2025-08-08 |
@@ -381,6 +382,7 @@
 | [Tinnitus](https://open.spotify.com/track/4SamJ1uIL2OzAFgDGdnhx0) | [Nina Chuba](https://open.spotify.com/artist/2kS9NyuATpYwjeB93h24H5) | [Glas](https://open.spotify.com/album/1oMWwWSqcGxpn2YhsYkNt6) | 3:02 | 2024-06-28 | 2024-12-10 |
 | [Titan](https://open.spotify.com/track/4Z2oZGSnpQaPOTnKkg8A6h) | [Apsilon](https://open.spotify.com/artist/6JqtADDgBVPjLBRFwqjuFm) | [Titan](https://open.spotify.com/album/4HBMG7zg1DA95a7mj7Wyzl) | 3:06 | 2026-02-27 | 2026-07-27 |
 | [Tochter](https://open.spotify.com/track/4FQ4jb3BC5ZieMSeOJGwMc) | [Disarstar](https://open.spotify.com/artist/7BSNHln0lSqyDHdQ3sv0Q5), [Jassin](https://open.spotify.com/artist/2hRKaY76bYHW5uCvHqbeMh) | [Tochter](https://open.spotify.com/album/0pf0lpX0VnYbL1aBgxEz1o) | 2:50 | 2025-08-14 | 2025-09-24 |
+| [Toxische Frauen](https://open.spotify.com/track/4Ejy6IsMu6l33ONB0HzkDx) | [Mucco](https://open.spotify.com/artist/0AfMiUTAbsDPQSCXmBva4y) | [Toxische Frauen](https://open.spotify.com/album/7nThA7EyCuESobybgG7pdN) | 2:51 | 2026-12-03 |  |
 | [trauen](https://open.spotify.com/track/15v71BkQIpxgW5vY2ernwh) | [Levin Liam](https://open.spotify.com/artist/7qMDCTsnaGWM9h8rqTnk0q) | [trauen](https://open.spotify.com/album/1chQKL06AdfzCwZBCX68Po) | 2:44 | 2024-08-12 | 2024-11-09 |
 | [Tut mir leid \(feat\. Mucco\)](https://open.spotify.com/track/7Lk3oCxmZ6afsxkMARZcdi) | [Kauta](https://open.spotify.com/artist/706cem551IzKiczuAQIEDw), [Mucco](https://open.spotify.com/artist/0AfMiUTAbsDPQSCXmBva4y) | [Tut mir leid \(feat\. Mucco\)](https://open.spotify.com/album/7aXihUybDaD030LOsS3NXD) | 2:39 | 2026-11-26 |  |
 | [ufos](https://open.spotify.com/track/2sR8MJNpZ2rucdoWlaAWK1) | [Montez](https://open.spotify.com/artist/5ZY4M2aGiTaZQEP6HfqeJc) | [ufos](https://open.spotify.com/album/40wI7xjZ9bsRDtewoLXpTH) | 2:14 | 2024-08-22 | 2024-11-23 |

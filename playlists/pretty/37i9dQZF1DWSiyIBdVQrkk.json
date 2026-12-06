@@ -1,6 +1,6 @@
 {
   "description": "The best in classic and contemporary Reggae. Cover: Original Koffee, for <a href=spotify:playlist:37i9dQZF1DX0rM1NjYKMJa> Carnival Sounds Live 2026.</a>",
-  "num_followers": 2104360,
+  "num_followers": 2104173,
   "original_name": "One Love",
   "owner": {
     "name": "Spotify",
@@ -1835,42 +1835,6 @@
     {
       "added_at": "2026-08-21 14:00:21",
       "album": {
-        "name": "Hebron Gate",
-        "url": "https://open.spotify.com/album/7G45S3yiopYRmqpmrpO7tX"
-      },
-      "artists": [
-        {
-          "name": "Groundation",
-          "url": "https://open.spotify.com/artist/5L59UhTBOeIRPxF5umwC9p"
-        },
-        {
-          "name": "Don Carlos & The Congos",
-          "url": "https://open.spotify.com/artist/0L266qgIHqMQKV7A76O95w"
-        }
-      ],
-      "duration_ms": 363866,
-      "name": "Jah Jah Know",
-      "url": "https://open.spotify.com/track/13lOjbr1RqCQ8EbzCWqUoJ"
-    },
-    {
-      "added_at": "2026-08-21 14:00:21",
-      "album": {
-        "name": "Jah Victory",
-        "url": "https://open.spotify.com/album/7CoH3Na9J73DUay9gLU4fk"
-      },
-      "artists": [
-        {
-          "name": "Alpha Blondy",
-          "url": "https://open.spotify.com/artist/41ekW4MXG59xJMXR8dX1OG"
-        }
-      ],
-      "duration_ms": 267120,
-      "name": "I Wish You Were Here",
-      "url": "https://open.spotify.com/track/4AVIdds2A4E4UsZcVU0Uso"
-    },
-    {
-      "added_at": "2026-08-21 14:00:21",
-      "album": {
         "name": "The Israelites",
         "url": "https://open.spotify.com/album/46BSjIgwm2NarXXFM8fEjX"
       },
@@ -1907,6 +1871,42 @@
     {
       "added_at": "2026-08-21 14:00:21",
       "album": {
+        "name": "Hebron Gate",
+        "url": "https://open.spotify.com/album/7G45S3yiopYRmqpmrpO7tX"
+      },
+      "artists": [
+        {
+          "name": "Groundation",
+          "url": "https://open.spotify.com/artist/5L59UhTBOeIRPxF5umwC9p"
+        },
+        {
+          "name": "Don Carlos & The Congos",
+          "url": "https://open.spotify.com/artist/0L266qgIHqMQKV7A76O95w"
+        }
+      ],
+      "duration_ms": 363866,
+      "name": "Jah Jah Know",
+      "url": "https://open.spotify.com/track/13lOjbr1RqCQ8EbzCWqUoJ"
+    },
+    {
+      "added_at": "2026-08-21 14:00:21",
+      "album": {
+        "name": "Jah Victory",
+        "url": "https://open.spotify.com/album/7CoH3Na9J73DUay9gLU4fk"
+      },
+      "artists": [
+        {
+          "name": "Alpha Blondy",
+          "url": "https://open.spotify.com/artist/41ekW4MXG59xJMXR8dX1OG"
+        }
+      ],
+      "duration_ms": 267120,
+      "name": "I Wish You Were Here",
+      "url": "https://open.spotify.com/track/4AVIdds2A4E4UsZcVU0Uso"
+    },
+    {
+      "added_at": "2026-08-21 14:00:21",
+      "album": {
         "name": "Legend (The Definitive Remasters)",
         "url": "https://open.spotify.com/album/4qsXcmAgPNSliu6oMQGOQ9"
       },
@@ -1923,6 +1923,22 @@
     {
       "added_at": "2026-08-21 14:00:21",
       "album": {
+        "name": "Blackheart Man",
+        "url": "https://open.spotify.com/album/0Z3LzsnqFDWU10sTu31Cfm"
+      },
+      "artists": [
+        {
+          "name": "Bunny Wailer",
+          "url": "https://open.spotify.com/artist/389zc5Rwe0MPcE6mSF4AjC"
+        }
+      ],
+      "duration_ms": 165893,
+      "name": "Dream Land",
+      "url": "https://open.spotify.com/track/1haHZa75ytryLGUOtHiGl5"
+    },
+    {
+      "added_at": "2026-08-21 14:00:21",
+      "album": {
         "name": "Perfect Key Riddim",
         "url": "https://open.spotify.com/album/2qC5eoyN4hPlrNFZaEmyCr"
       },
@@ -1935,26 +1951,6 @@
       "duration_ms": 205714,
       "name": "Mama",
       "url": "https://open.spotify.com/track/1dTCwGjVspJIpA318cquIy"
-    },
-    {
-      "added_at": "2026-08-21 14:00:21",
-      "album": {
-        "name": "Slow Down (with H.E.R.)",
-        "url": "https://open.spotify.com/album/2Z6sqSTQprW8el0lCqojKi"
-      },
-      "artists": [
-        {
-          "name": "Skip Marley",
-          "url": "https://open.spotify.com/artist/4ryoUS0W8qXokfMxrlJt6O"
-        },
-        {
-          "name": "H.E.R.",
-          "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
-        }
-      ],
-      "duration_ms": 195066,
-      "name": "Slow Down (with H.E.R.)",
-      "url": "https://open.spotify.com/track/73FDJgnjt6ZcxoiavN6XrS"
     }
   ],
   "unique_name": "One Love",

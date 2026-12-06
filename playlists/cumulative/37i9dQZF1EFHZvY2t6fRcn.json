@@ -143,6 +143,28 @@
     },
     {
       "album": {
+        "name": "Love Synonym #2 : Right for Us",
+        "url": "https://open.spotify.com/album/22hyTxJM7Yk8PdsgRtCEvl"
+      },
+      "artists": [
+        {
+          "name": "WONHO",
+          "url": "https://open.spotify.com/artist/6pC3vnUgNVITdYMMXefi6D"
+        },
+        {
+          "name": "Kiiara",
+          "url": "https://open.spotify.com/artist/4u5smJBskI6Adzv08PuiUP"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204333,
+      "name": "Ain't About You - feat. Kiiara",
+      "url": "https://open.spotify.com/track/1hrFtyabFmFVelM1SRPOnm"
+    },
+    {
+      "album": {
         "name": "DISC TWO",
         "url": "https://open.spotify.com/album/4oLifZ7YzWlekv5sfcqmPp"
       },

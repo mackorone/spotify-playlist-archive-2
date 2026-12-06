@@ -12197,6 +12197,28 @@
     },
     {
       "album": {
+        "name": "Honest Worship",
+        "url": "https://open.spotify.com/album/5dEzJM3vP6y0TrpLOV5kBE"
+      },
+      "artists": [
+        {
+          "name": "All Christ Worship",
+          "url": "https://open.spotify.com/artist/2BIQOl65HHFuZDtsr1lPSO"
+        },
+        {
+          "name": "Abby Rady",
+          "url": "https://open.spotify.com/artist/3UbU17hDuxudCn268ymJWi"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 412547,
+      "name": "Honest Worship",
+      "url": "https://open.spotify.com/track/4xueXO0ZKi6xwKbyxzDvPq"
+    },
+    {
+      "album": {
         "name": "honeydew (praise the Lord)",
         "url": "https://open.spotify.com/album/6ESF33a58FmO9nlaTLyOYz"
       },
@@ -30486,7 +30508,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 190289,
       "name": "Watchmen",
       "url": "https://open.spotify.com/track/59T1ebCtlyH2jrZYUOzNnd"

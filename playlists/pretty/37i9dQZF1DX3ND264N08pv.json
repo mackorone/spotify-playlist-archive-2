@@ -1,6 +1,6 @@
 {
   "description": "Hardcore, Frenchcore and uptempo to get you pumped",
-  "num_followers": 97975,
+  "num_followers": 97976,
   "original_name": "Hardcore Rage 2026",
   "owner": {
     "name": "Spotify",
@@ -415,6 +415,26 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
+        "name": "L.P.A.",
+        "url": "https://open.spotify.com/album/7apMNc1x0JwSdJyY6jTmeq"
+      },
+      "artists": [
+        {
+          "name": "Akimbo",
+          "url": "https://open.spotify.com/artist/3oBAqPTxVZexp9MrfwhD3e"
+        },
+        {
+          "name": "Missy",
+          "url": "https://open.spotify.com/artist/5SeJLGdhPUcgMJ6pOiPQT9"
+        }
+      ],
+      "duration_ms": 151058,
+      "name": "L.P.A.",
+      "url": "https://open.spotify.com/track/7MSOUwJDcG3IviJc9jqVNk"
+    },
+    {
+      "added_at": "2026-11-23 15:00:03",
+      "album": {
         "name": "Turbo (Satirized & Aalst Turbo Sat\u00e9 Remix)",
         "url": "https://open.spotify.com/album/5dE0ilPDZfTdJ8eXk7tRpq"
       },
@@ -439,26 +459,6 @@
       "duration_ms": 178015,
       "name": "Turbo (Satirized & Aalst Turbo Sat\u00e9 Remix)",
       "url": "https://open.spotify.com/track/5A3XI5pI1a6utykQVy7twn"
-    },
-    {
-      "added_at": "2026-11-23 15:00:03",
-      "album": {
-        "name": "L.P.A.",
-        "url": "https://open.spotify.com/album/7apMNc1x0JwSdJyY6jTmeq"
-      },
-      "artists": [
-        {
-          "name": "Akimbo",
-          "url": "https://open.spotify.com/artist/3oBAqPTxVZexp9MrfwhD3e"
-        },
-        {
-          "name": "Missy",
-          "url": "https://open.spotify.com/artist/5SeJLGdhPUcgMJ6pOiPQT9"
-        }
-      ],
-      "duration_ms": 151058,
-      "name": "L.P.A.",
-      "url": "https://open.spotify.com/track/7MSOUwJDcG3IviJc9jqVNk"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -523,26 +523,6 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "Voices In My Head",
-        "url": "https://open.spotify.com/album/7KpN5YOLMSR9L1BZEjTtD8"
-      },
-      "artists": [
-        {
-          "name": "Angerfist",
-          "url": "https://open.spotify.com/artist/4sQNUQjOYj9rV2sdfJ8laS"
-        },
-        {
-          "name": "N-Vitral",
-          "url": "https://open.spotify.com/artist/5yirHkilaq4YSjO9BY6oy3"
-        }
-      ],
-      "duration_ms": 188914,
-      "name": "Voices In My Head",
-      "url": "https://open.spotify.com/track/1Wh4d4pQj9LXkTb02OYbQA"
-    },
-    {
-      "added_at": "2026-11-23 15:00:03",
-      "album": {
         "name": "Dark Smile",
         "url": "https://open.spotify.com/album/7FUkQyx2A9SfDaBWpvbEFc"
       },
@@ -559,6 +539,26 @@
       "duration_ms": 216705,
       "name": "Dark Smile",
       "url": "https://open.spotify.com/track/73zL3n9NzWIXVtvhlUnsXB"
+    },
+    {
+      "added_at": "2026-11-23 15:00:03",
+      "album": {
+        "name": "Voices In My Head",
+        "url": "https://open.spotify.com/album/7KpN5YOLMSR9L1BZEjTtD8"
+      },
+      "artists": [
+        {
+          "name": "Angerfist",
+          "url": "https://open.spotify.com/artist/4sQNUQjOYj9rV2sdfJ8laS"
+        },
+        {
+          "name": "N-Vitral",
+          "url": "https://open.spotify.com/artist/5yirHkilaq4YSjO9BY6oy3"
+        }
+      ],
+      "duration_ms": 188914,
+      "name": "Voices In My Head",
+      "url": "https://open.spotify.com/track/1Wh4d4pQj9LXkTb02OYbQA"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -623,26 +623,6 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "EAT SLEEP NOISE REPEAT",
-        "url": "https://open.spotify.com/album/0z7tHHoZuhYoY48G9vOzo6"
-      },
-      "artists": [
-        {
-          "name": "TOZA",
-          "url": "https://open.spotify.com/artist/4EGv5uSV4xrFpAfrkvW71L"
-        },
-        {
-          "name": "The Dark Horror",
-          "url": "https://open.spotify.com/artist/3e7LfI39pUL22PeGn1mlFa"
-        }
-      ],
-      "duration_ms": 138628,
-      "name": "EAT SLEEP NOISE REPEAT",
-      "url": "https://open.spotify.com/track/7L5a90A4haEoeWnzmcRYAr"
-    },
-    {
-      "added_at": "2026-11-23 15:00:03",
-      "album": {
         "name": "Psycho Mode",
         "url": "https://open.spotify.com/album/3omr3yfYAv3k7h8vZJdPF3"
       },
@@ -663,18 +643,22 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "No Mercy",
-        "url": "https://open.spotify.com/album/2p5dKH6CI5On3gOUo4Czii"
+        "name": "EAT SLEEP NOISE REPEAT",
+        "url": "https://open.spotify.com/album/0z7tHHoZuhYoY48G9vOzo6"
       },
       "artists": [
         {
-          "name": "Dimitri K",
-          "url": "https://open.spotify.com/artist/1WXsfnqh2lT56nFMI5Pc0E"
+          "name": "TOZA",
+          "url": "https://open.spotify.com/artist/4EGv5uSV4xrFpAfrkvW71L"
+        },
+        {
+          "name": "The Dark Horror",
+          "url": "https://open.spotify.com/artist/3e7LfI39pUL22PeGn1mlFa"
         }
       ],
-      "duration_ms": 272628,
-      "name": "No Mercy",
-      "url": "https://open.spotify.com/track/7lwbUfP0iTVG9bZS3VQdU7"
+      "duration_ms": 138628,
+      "name": "EAT SLEEP NOISE REPEAT",
+      "url": "https://open.spotify.com/track/7L5a90A4haEoeWnzmcRYAr"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -699,6 +683,22 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
+        "name": "No Mercy",
+        "url": "https://open.spotify.com/album/2p5dKH6CI5On3gOUo4Czii"
+      },
+      "artists": [
+        {
+          "name": "Dimitri K",
+          "url": "https://open.spotify.com/artist/1WXsfnqh2lT56nFMI5Pc0E"
+        }
+      ],
+      "duration_ms": 272628,
+      "name": "No Mercy",
+      "url": "https://open.spotify.com/track/7lwbUfP0iTVG9bZS3VQdU7"
+    },
+    {
+      "added_at": "2026-11-23 15:00:03",
+      "album": {
         "name": "Uptempo Airlines",
         "url": "https://open.spotify.com/album/6odpg6tRWQ9ZzJA8jT1tuP"
       },
@@ -715,26 +715,6 @@
       "duration_ms": 164400,
       "name": "Uptempo Airlines",
       "url": "https://open.spotify.com/track/1nk67tv0nCtBkjYJ5Oa2km"
-    },
-    {
-      "added_at": "2026-11-23 15:00:03",
-      "album": {
-        "name": "RECKLESS",
-        "url": "https://open.spotify.com/album/2gWiPWgY15f84iCo3LP4CE"
-      },
-      "artists": [
-        {
-          "name": "TOZA",
-          "url": "https://open.spotify.com/artist/4EGv5uSV4xrFpAfrkvW71L"
-        },
-        {
-          "name": "Lil Texas",
-          "url": "https://open.spotify.com/artist/76raIy8boaM9sf9gMGXGJ5"
-        }
-      ],
-      "duration_ms": 160457,
-      "name": "RECKLESS",
-      "url": "https://open.spotify.com/track/5JeMxnOJoVRRCupHZTLXEw"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -759,26 +739,22 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "Una Hora M\u00e1s (Dimitri K & The Dark Horror Remix)",
-        "url": "https://open.spotify.com/album/5dCqGrC8C7PBSNHN7j3vxL"
+        "name": "RECKLESS",
+        "url": "https://open.spotify.com/album/2gWiPWgY15f84iCo3LP4CE"
       },
       "artists": [
         {
-          "name": "Dimitri K",
-          "url": "https://open.spotify.com/artist/1WXsfnqh2lT56nFMI5Pc0E"
+          "name": "TOZA",
+          "url": "https://open.spotify.com/artist/4EGv5uSV4xrFpAfrkvW71L"
         },
         {
-          "name": "The Dark Horror",
-          "url": "https://open.spotify.com/artist/3e7LfI39pUL22PeGn1mlFa"
-        },
-        {
-          "name": "The Rocketman",
-          "url": "https://open.spotify.com/artist/6ArtT03Hv9H55Y3EVa7d2V"
+          "name": "Lil Texas",
+          "url": "https://open.spotify.com/artist/76raIy8boaM9sf9gMGXGJ5"
         }
       ],
-      "duration_ms": 216000,
-      "name": "Una Hora M\u00e1s - Dimitri K & The Dark Horror Remix",
-      "url": "https://open.spotify.com/track/6l6z5YY5uJCjWenk71Fm7f"
+      "duration_ms": 160457,
+      "name": "RECKLESS",
+      "url": "https://open.spotify.com/track/5JeMxnOJoVRRCupHZTLXEw"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -803,6 +779,30 @@
       "duration_ms": 208800,
       "name": "The FOMO",
       "url": "https://open.spotify.com/track/5wfRtFvcoeRQh03fuXOd6q"
+    },
+    {
+      "added_at": "2026-11-23 15:00:03",
+      "album": {
+        "name": "Una Hora M\u00e1s (Dimitri K & The Dark Horror Remix)",
+        "url": "https://open.spotify.com/album/5dCqGrC8C7PBSNHN7j3vxL"
+      },
+      "artists": [
+        {
+          "name": "Dimitri K",
+          "url": "https://open.spotify.com/artist/1WXsfnqh2lT56nFMI5Pc0E"
+        },
+        {
+          "name": "The Dark Horror",
+          "url": "https://open.spotify.com/artist/3e7LfI39pUL22PeGn1mlFa"
+        },
+        {
+          "name": "The Rocketman",
+          "url": "https://open.spotify.com/artist/6ArtT03Hv9H55Y3EVa7d2V"
+        }
+      ],
+      "duration_ms": 216000,
+      "name": "Una Hora M\u00e1s - Dimitri K & The Dark Horror Remix",
+      "url": "https://open.spotify.com/track/6l6z5YY5uJCjWenk71Fm7f"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -867,22 +867,6 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "Goodnight",
-        "url": "https://open.spotify.com/album/16GveSDbJf9zvtmdlbSYUx"
-      },
-      "artists": [
-        {
-          "name": "Dimitri K",
-          "url": "https://open.spotify.com/artist/1WXsfnqh2lT56nFMI5Pc0E"
-        }
-      ],
-      "duration_ms": 205090,
-      "name": "Goodnight",
-      "url": "https://open.spotify.com/track/3so8QmY32Ww6y5kULcAbu3"
-    },
-    {
-      "added_at": "2026-11-23 15:00:03",
-      "album": {
         "name": "Funk Faker",
         "url": "https://open.spotify.com/album/2lGHsTPYHpS2SYJreSlxiv"
       },
@@ -899,22 +883,18 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "The Last Spartan (Dimitri K Remix)",
-        "url": "https://open.spotify.com/album/6Yf7Qnv7gUjUePCpQrUJbL"
+        "name": "Goodnight",
+        "url": "https://open.spotify.com/album/16GveSDbJf9zvtmdlbSYUx"
       },
       "artists": [
-        {
-          "name": "Miss K8",
-          "url": "https://open.spotify.com/artist/776uRsooWrGiVZkVWtvfgO"
-        },
         {
           "name": "Dimitri K",
           "url": "https://open.spotify.com/artist/1WXsfnqh2lT56nFMI5Pc0E"
         }
       ],
-      "duration_ms": 203384,
-      "name": "The Last Spartan - Dimitri K Remix",
-      "url": "https://open.spotify.com/track/1uBNCbJKYpnQ9goNFtEV4s"
+      "duration_ms": 205090,
+      "name": "Goodnight",
+      "url": "https://open.spotify.com/track/3so8QmY32Ww6y5kULcAbu3"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -935,6 +915,26 @@
       "duration_ms": 146666,
       "name": "Highs In My Dreams",
       "url": "https://open.spotify.com/track/3t2qOSDPQYkNrkdDpEIFFx"
+    },
+    {
+      "added_at": "2026-11-23 15:00:03",
+      "album": {
+        "name": "The Last Spartan (Dimitri K Remix)",
+        "url": "https://open.spotify.com/album/6Yf7Qnv7gUjUePCpQrUJbL"
+      },
+      "artists": [
+        {
+          "name": "Miss K8",
+          "url": "https://open.spotify.com/artist/776uRsooWrGiVZkVWtvfgO"
+        },
+        {
+          "name": "Dimitri K",
+          "url": "https://open.spotify.com/artist/1WXsfnqh2lT56nFMI5Pc0E"
+        }
+      ],
+      "duration_ms": 203384,
+      "name": "The Last Spartan - Dimitri K Remix",
+      "url": "https://open.spotify.com/track/1uBNCbJKYpnQ9goNFtEV4s"
     },
     {
       "added_at": "2026-11-23 15:00:03",
@@ -995,26 +995,26 @@
     {
       "added_at": "2026-11-23 15:00:03",
       "album": {
-        "name": "The Underground Network (Official REBELLiON Indoor 2025 Anthem) (Satirized & Noxiouz Remix)",
-        "url": "https://open.spotify.com/album/50oryOD4ObVOPc3xqpusC5"
+        "name": "Gabber Ship",
+        "url": "https://open.spotify.com/album/6DyBDJQIwGKykC0QCnz3xq"
       },
       "artists": [
         {
-          "name": "Bloodlust",
-          "url": "https://open.spotify.com/artist/1vDMUXdbIJHTSC8ZAf2Zqp"
+          "name": "Lil Texas",
+          "url": "https://open.spotify.com/artist/76raIy8boaM9sf9gMGXGJ5"
         },
         {
-          "name": "Satirized",
-          "url": "https://open.spotify.com/artist/6dVybI9eELKRKF3VilNGzh"
+          "name": "Never Surrender",
+          "url": "https://open.spotify.com/artist/0kyjNsbKXmVOtnaAMOVhW6"
         },
         {
-          "name": "Noxiouz",
-          "url": "https://open.spotify.com/artist/3a898qKIO2UeKsWMKH7R38"
+          "name": "Rave & Plunder",
+          "url": "https://open.spotify.com/artist/2hd38DvOnFUZtWDHrNt6n7"
         }
       ],
-      "duration_ms": 190666,
-      "name": "The Underground Network (Official REBELLiON Indoor 2025 Anthem) - Satirized & Noxiouz Remix",
-      "url": "https://open.spotify.com/track/1bDKr0yjvQIhEQFoIQEArK"
+      "duration_ms": 123789,
+      "name": "Gabber Ship",
+      "url": "https://open.spotify.com/track/7MAsnRKCi5wRKDkx7dQOeS"
     }
   ],
   "unique_name": "Hardcore Rage 2026",

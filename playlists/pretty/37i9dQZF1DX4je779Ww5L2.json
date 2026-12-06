@@ -1,6 +1,6 @@
 {
   "description": "de sfeer van 6 uur in de ochtend in de buitenlucht",
-  "num_followers": 189729,
+  "num_followers": 189718,
   "original_name": "rustig aan",
   "owner": {
     "name": "Spotify",
@@ -59,22 +59,18 @@
     {
       "added_at": "2026-11-30 14:00:41",
       "album": {
-        "name": "Sand Drawing / Shifting Places",
-        "url": "https://open.spotify.com/album/6pLHvVWpf4PZiPwbBuvOXn"
+        "name": "Silver Springs (Spotify Singles)",
+        "url": "https://open.spotify.com/album/0fW7syaAcr6p7MpMnyq49k"
       },
       "artists": [
         {
-          "name": "SYML",
-          "url": "https://open.spotify.com/artist/6AyATGg7mDgBlZ4N5uNog0"
-        },
-        {
-          "name": "Judah Earl",
-          "url": "https://open.spotify.com/artist/0lpe8GmqY2RVE54SdQRPmj"
+          "name": "Sarah Julia",
+          "url": "https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ"
         }
       ],
-      "duration_ms": 223543,
-      "name": "Sand Drawing / Shifting Places",
-      "url": "https://open.spotify.com/track/1BxEN3X6zkhtxjn6lK2qrl"
+      "duration_ms": 200399,
+      "name": "Silver Springs - Spotify Singles",
+      "url": "https://open.spotify.com/track/171L1i9B8JSR234FJbKDPi"
     },
     {
       "added_at": "2026-11-30 14:00:41",
@@ -95,18 +91,22 @@
     {
       "added_at": "2026-11-30 14:00:41",
       "album": {
-        "name": "Silver Springs (Spotify Singles)",
-        "url": "https://open.spotify.com/album/0fW7syaAcr6p7MpMnyq49k"
+        "name": "Sand Drawing / Shifting Places",
+        "url": "https://open.spotify.com/album/6pLHvVWpf4PZiPwbBuvOXn"
       },
       "artists": [
         {
-          "name": "Sarah Julia",
-          "url": "https://open.spotify.com/artist/2qVi7G7OjgVXyl9zxabzTQ"
+          "name": "SYML",
+          "url": "https://open.spotify.com/artist/6AyATGg7mDgBlZ4N5uNog0"
+        },
+        {
+          "name": "Judah Earl",
+          "url": "https://open.spotify.com/artist/0lpe8GmqY2RVE54SdQRPmj"
         }
       ],
-      "duration_ms": 200399,
-      "name": "Silver Springs - Spotify Singles",
-      "url": "https://open.spotify.com/track/171L1i9B8JSR234FJbKDPi"
+      "duration_ms": 223543,
+      "name": "Sand Drawing / Shifting Places",
+      "url": "https://open.spotify.com/track/1BxEN3X6zkhtxjn6lK2qrl"
     },
     {
       "added_at": "2026-11-30 14:00:41",
@@ -503,22 +503,6 @@
     {
       "added_at": "2026-11-30 14:00:41",
       "album": {
-        "name": "Opening Night",
-        "url": "https://open.spotify.com/album/0ukMJVPrCtdr6p3rctbSbr"
-      },
-      "artists": [
-        {
-          "name": "Ocie Elliott",
-          "url": "https://open.spotify.com/artist/5jbk18C7YXRcEZxUWPJCyT"
-        }
-      ],
-      "duration_ms": 211027,
-      "name": "Opening Night",
-      "url": "https://open.spotify.com/track/2p0d5L13tdRztbOySvqlY2"
-    },
-    {
-      "added_at": "2026-11-30 14:00:41",
-      "album": {
         "name": "Covers",
         "url": "https://open.spotify.com/album/6080Ueecr7AVcjohNEO8su"
       },
@@ -531,6 +515,22 @@
       "duration_ms": 275686,
       "name": "Into My Arms",
       "url": "https://open.spotify.com/track/4sA3EIk4BlutdVGJ7hY4Uk"
+    },
+    {
+      "added_at": "2026-11-30 14:00:41",
+      "album": {
+        "name": "Opening Night",
+        "url": "https://open.spotify.com/album/0ukMJVPrCtdr6p3rctbSbr"
+      },
+      "artists": [
+        {
+          "name": "Ocie Elliott",
+          "url": "https://open.spotify.com/artist/5jbk18C7YXRcEZxUWPJCyT"
+        }
+      ],
+      "duration_ms": 211027,
+      "name": "Opening Night",
+      "url": "https://open.spotify.com/track/2p0d5L13tdRztbOySvqlY2"
     },
     {
       "added_at": "2026-11-30 14:00:41",
@@ -615,22 +615,6 @@
     {
       "added_at": "2026-11-30 14:00:41",
       "album": {
-        "name": "Anakin",
-        "url": "https://open.spotify.com/album/1WXsBe871YYYzR1RmSlkrA"
-      },
-      "artists": [
-        {
-          "name": "flora cash",
-          "url": "https://open.spotify.com/artist/6GpcBKNmZDIrRzYkPJu7Wd"
-        }
-      ],
-      "duration_ms": 203727,
-      "name": "Anakin",
-      "url": "https://open.spotify.com/track/1X7HVxn4xYMv4nICmy8vR2"
-    },
-    {
-      "added_at": "2026-11-30 14:00:41",
-      "album": {
         "name": "Mr. Beckett",
         "url": "https://open.spotify.com/album/5GmgDdcsrcwxePMDYTebeh"
       },
@@ -643,6 +627,22 @@
       "duration_ms": 223973,
       "name": "Mr. Beckett",
       "url": "https://open.spotify.com/track/2PuT4rCzGU7CXGVNAEihTe"
+    },
+    {
+      "added_at": "2026-11-30 14:00:41",
+      "album": {
+        "name": "Anakin",
+        "url": "https://open.spotify.com/album/1WXsBe871YYYzR1RmSlkrA"
+      },
+      "artists": [
+        {
+          "name": "flora cash",
+          "url": "https://open.spotify.com/artist/6GpcBKNmZDIrRzYkPJu7Wd"
+        }
+      ],
+      "duration_ms": 203727,
+      "name": "Anakin",
+      "url": "https://open.spotify.com/track/1X7HVxn4xYMv4nICmy8vR2"
     },
     {
       "added_at": "2026-11-30 14:00:41",
@@ -703,22 +703,6 @@
     {
       "added_at": "2026-11-30 14:00:41",
       "album": {
-        "name": "Can",
-        "url": "https://open.spotify.com/album/0aWzHhNvUVfII5KkLsvLy9"
-      },
-      "artists": [
-        {
-          "name": "Soft Loft",
-          "url": "https://open.spotify.com/artist/2AeL43nXvfqW3WrV9sDh5t"
-        }
-      ],
-      "duration_ms": 201557,
-      "name": "Can",
-      "url": "https://open.spotify.com/track/5WgC4W0XtrOaUK63WqsDAy"
-    },
-    {
-      "added_at": "2026-11-30 14:00:41",
-      "album": {
         "name": "Guardian",
         "url": "https://open.spotify.com/album/7cd7roz7SRwSDhvS7Q3pwC"
       },
@@ -731,6 +715,22 @@
       "duration_ms": 216202,
       "name": "Guardian",
       "url": "https://open.spotify.com/track/7G5HqMfPuRLvoTVfBg6FPu"
+    },
+    {
+      "added_at": "2026-11-30 14:00:41",
+      "album": {
+        "name": "Can",
+        "url": "https://open.spotify.com/album/0aWzHhNvUVfII5KkLsvLy9"
+      },
+      "artists": [
+        {
+          "name": "Soft Loft",
+          "url": "https://open.spotify.com/artist/2AeL43nXvfqW3WrV9sDh5t"
+        }
+      ],
+      "duration_ms": 201557,
+      "name": "Can",
+      "url": "https://open.spotify.com/track/5WgC4W0XtrOaUK63WqsDAy"
     },
     {
       "added_at": "2026-11-30 14:00:41",
@@ -887,22 +887,6 @@
     {
       "added_at": "2026-11-30 14:00:41",
       "album": {
-        "name": "Pride",
-        "url": "https://open.spotify.com/album/4Os3IsGK41LllegCFKZhkb"
-      },
-      "artists": [
-        {
-          "name": "Dressed Like Boys",
-          "url": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
-        }
-      ],
-      "duration_ms": 244421,
-      "name": "Pride",
-      "url": "https://open.spotify.com/track/4cU0Giacvg9jQfrWGPNspL"
-    },
-    {
-      "added_at": "2026-11-30 14:00:41",
-      "album": {
         "name": "walk the line",
         "url": "https://open.spotify.com/album/3ix30TIxlRGD2wN5xUofq8"
       },
@@ -915,6 +899,22 @@
       "duration_ms": 215253,
       "name": "walk the line",
       "url": "https://open.spotify.com/track/7t7P4Qy8zyjmS8dPbhst9y"
+    },
+    {
+      "added_at": "2026-11-30 14:00:41",
+      "album": {
+        "name": "Pride",
+        "url": "https://open.spotify.com/album/4Os3IsGK41LllegCFKZhkb"
+      },
+      "artists": [
+        {
+          "name": "Dressed Like Boys",
+          "url": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
+        }
+      ],
+      "duration_ms": 244421,
+      "name": "Pride",
+      "url": "https://open.spotify.com/track/4cU0Giacvg9jQfrWGPNspL"
     },
     {
       "added_at": "2026-11-30 14:00:41",
@@ -1099,6 +1099,22 @@
     {
       "added_at": "2026-11-30 14:00:41",
       "album": {
+        "name": "Holes",
+        "url": "https://open.spotify.com/album/0MzBPDnz6TRkL6TqmD68QS"
+      },
+      "artists": [
+        {
+          "name": "FEMI",
+          "url": "https://open.spotify.com/artist/0d4PHPVdZaJylLDOJUd2Yw"
+        }
+      ],
+      "duration_ms": 231000,
+      "name": "Holes",
+      "url": "https://open.spotify.com/track/2uJr0wiHkkMYUkesFLkHFT"
+    },
+    {
+      "added_at": "2026-11-30 14:00:41",
+      "album": {
         "name": "A Soundtrack to a Never-Ending Story",
         "url": "https://open.spotify.com/album/2Ej1zX3c1wVBDIJnNk62Dp"
       },
@@ -1151,22 +1167,6 @@
     {
       "added_at": "2026-11-30 14:00:41",
       "album": {
-        "name": "Holes",
-        "url": "https://open.spotify.com/album/0MzBPDnz6TRkL6TqmD68QS"
-      },
-      "artists": [
-        {
-          "name": "FEMI",
-          "url": "https://open.spotify.com/artist/0d4PHPVdZaJylLDOJUd2Yw"
-        }
-      ],
-      "duration_ms": 231000,
-      "name": "Holes",
-      "url": "https://open.spotify.com/track/2uJr0wiHkkMYUkesFLkHFT"
-    },
-    {
-      "added_at": "2026-11-30 14:00:41",
-      "album": {
         "name": "The In-Between",
         "url": "https://open.spotify.com/album/1bYR3lQjYfIkLOxcs6m7Ok"
       },
@@ -1199,22 +1199,6 @@
     {
       "added_at": "2026-11-30 14:00:41",
       "album": {
-        "name": "At The Party",
-        "url": "https://open.spotify.com/album/5vnuxacWPnc7oQ1UZtNfSm"
-      },
-      "artists": [
-        {
-          "name": "CHARLOT",
-          "url": "https://open.spotify.com/artist/4jwyHfEELByxcUm6JEP5yC"
-        }
-      ],
-      "duration_ms": 215000,
-      "name": "At The Party",
-      "url": "https://open.spotify.com/track/0eD9nDx3ZdZt5wzLOOUtxy"
-    },
-    {
-      "added_at": "2026-11-30 14:00:41",
-      "album": {
         "name": "Leaving - Reminisce",
         "url": "https://open.spotify.com/album/2R1cDeLDQthyEMIlSZnPiZ"
       },
@@ -1227,6 +1211,22 @@
       "duration_ms": 324453,
       "name": "Leaving",
       "url": "https://open.spotify.com/track/2BlK3gDtP5pgK11lVk3MsE"
+    },
+    {
+      "added_at": "2026-11-30 14:00:41",
+      "album": {
+        "name": "At The Party",
+        "url": "https://open.spotify.com/album/5vnuxacWPnc7oQ1UZtNfSm"
+      },
+      "artists": [
+        {
+          "name": "CHARLOT",
+          "url": "https://open.spotify.com/artist/4jwyHfEELByxcUm6JEP5yC"
+        }
+      ],
+      "duration_ms": 215000,
+      "name": "At The Party",
+      "url": "https://open.spotify.com/track/0eD9nDx3ZdZt5wzLOOUtxy"
     },
     {
       "added_at": "2026-11-30 14:00:41",
@@ -1263,6 +1263,22 @@
     {
       "added_at": "2026-11-30 14:00:41",
       "album": {
+        "name": "Try Try Try (Acoustic Version)",
+        "url": "https://open.spotify.com/album/0hcMwG9nEiYXMlm5o15Rff"
+      },
+      "artists": [
+        {
+          "name": "No\u00e9mie Wolfs",
+          "url": "https://open.spotify.com/artist/5sJWIuRMqeiMooXNf6pavo"
+        }
+      ],
+      "duration_ms": 179981,
+      "name": "Try Try Try - Acoustic Version",
+      "url": "https://open.spotify.com/track/3tW8fWg7hHY62dPs8qxyjc"
+    },
+    {
+      "added_at": "2026-11-30 14:00:41",
+      "album": {
         "name": "The Farm",
         "url": "https://open.spotify.com/album/40J82quNYkW4TBE5ebbHPs"
       },
@@ -1279,22 +1295,6 @@
       "duration_ms": 302533,
       "name": "The End",
       "url": "https://open.spotify.com/track/408Y9eM7N3ZRodHyvxxHyM"
-    },
-    {
-      "added_at": "2026-11-30 14:00:41",
-      "album": {
-        "name": "Try Try Try (Acoustic Version)",
-        "url": "https://open.spotify.com/album/0hcMwG9nEiYXMlm5o15Rff"
-      },
-      "artists": [
-        {
-          "name": "No\u00e9mie Wolfs",
-          "url": "https://open.spotify.com/artist/5sJWIuRMqeiMooXNf6pavo"
-        }
-      ],
-      "duration_ms": 179981,
-      "name": "Try Try Try - Acoustic Version",
-      "url": "https://open.spotify.com/track/3tW8fWg7hHY62dPs8qxyjc"
     },
     {
       "added_at": "2026-11-30 14:00:41",
@@ -1331,22 +1331,6 @@
     {
       "added_at": "2026-11-30 14:00:41",
       "album": {
-        "name": "Paul",
-        "url": "https://open.spotify.com/album/4Rqzk5YGDOux3QZgs2HEN4"
-      },
-      "artists": [
-        {
-          "name": "BROCKHOFF",
-          "url": "https://open.spotify.com/artist/5ZeRq1tqf4t8fcdFdjmlQZ"
-        }
-      ],
-      "duration_ms": 192374,
-      "name": "Paul",
-      "url": "https://open.spotify.com/track/6m3q1zmQ9WMQbha9BH6gpn"
-    },
-    {
-      "added_at": "2026-11-30 14:00:41",
-      "album": {
         "name": "love so blind (night tapes)",
         "url": "https://open.spotify.com/album/5Y6nFYEEHfToj1cXpCd5VT"
       },
@@ -1359,6 +1343,22 @@
       "duration_ms": 245714,
       "name": "love so blind - night tapes",
       "url": "https://open.spotify.com/track/2Y1WTJudhihzTMydbK49jF"
+    },
+    {
+      "added_at": "2026-11-30 14:00:41",
+      "album": {
+        "name": "Paul",
+        "url": "https://open.spotify.com/album/4Rqzk5YGDOux3QZgs2HEN4"
+      },
+      "artists": [
+        {
+          "name": "BROCKHOFF",
+          "url": "https://open.spotify.com/artist/5ZeRq1tqf4t8fcdFdjmlQZ"
+        }
+      ],
+      "duration_ms": 192374,
+      "name": "Paul",
+      "url": "https://open.spotify.com/track/6m3q1zmQ9WMQbha9BH6gpn"
     },
     {
       "added_at": "2026-11-30 14:00:41",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30DGof92rQX.md) - [plain]
 
 > Latest Pakistani pop releases\. Like this? Listen to the Pop hits in <a href="https://open.spotify.com/playlist/37i9dQZF1DWZj47aylvVUN?si=3569b01a867d4b2b"> Pakistani Pop</a>\. Cover \- Hassan Sheikh
 
-[Spotify](https://open.spotify.com/user/spotify) - 22,890 likes - 99 songs - 5 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 22,917 likes - 99 songs - 5 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30DGof92rQX.md) - [plain]
 | 5 | [Alvida](https://open.spotify.com/track/4yRyiQKVFNq7HYiY7FNkGG) | [Zurarah](https://open.spotify.com/artist/4TfpvEsSeuWd1ukEAxJIN3) | [Alvida](https://open.spotify.com/album/4GrF1ksCKPCv4Oh6qbkviA) | 3:39 |
 | 6 | [Divine](https://open.spotify.com/track/13fATOVtMQFTpGaNBIVpcw) | [FARDEEN ZAFAR](https://open.spotify.com/artist/5x4CjuIi3T6b2IohtR9IxU) | [Divine](https://open.spotify.com/album/0XA8Wsqo77hVvUr9DAki7n) | 3:12 |
 | 7 | [No Worries](https://open.spotify.com/track/2Z41372G3XkAeHuoF1oZ7r) | [Hamzay](https://open.spotify.com/artist/3jZgv3hijK101spub7clyS), [HASEEB](https://open.spotify.com/artist/6VTBfUo6LQmVKxat82WXNA), [Stuffed Toys](https://open.spotify.com/artist/48WEqfXYEtw2vDj9e60tZv) | [No Worries](https://open.spotify.com/album/48Qy5ZzseD44ulnkCvEIg0) | 3:52 |
-| 8 | [Ankahi \( ان کہی \)](https://open.spotify.com/track/14JPf4nOpTcjd7f4EqGrvR) | [Parwan Khan](https://open.spotify.com/artist/21bpeYVt41rBnl5VJpj3oy) | [Ankahi \( ان کہی \)](https://open.spotify.com/album/0PojG9VrSHASr7nBN6HH9y) | 3:55 |
+| 8 | [Tere Liye \- Theme of love 1956](https://open.spotify.com/track/14JPf4nOpTcjd7f4EqGrvR) | [Parwan Khan](https://open.spotify.com/artist/21bpeYVt41rBnl5VJpj3oy) | [Tere Liye \(Theme of love 1956\)](https://open.spotify.com/album/0PojG9VrSHASr7nBN6HH9y) | 3:55 |
 | 9 | [Chad Fikran Nu](https://open.spotify.com/track/799cW2q0CxDAlAAddoMA7D) | [Umair Butt](https://open.spotify.com/artist/4E2wX4DFQFhlLyVzRw0C1P), [Belaal](https://open.spotify.com/artist/43yRI94YNMeWDCF0FLX8m2), [Sameen Khawaja](https://open.spotify.com/artist/3N3IttjqDCutknUWWA1q9B) | [Chad Fikran Nu](https://open.spotify.com/album/4A4tWTdI8T5vo5xEkg0yf3) | 3:56 |
 | 10 | [Raabta](https://open.spotify.com/track/23KKf2qQPRe1Hv7NnllHmk) | [Afusic](https://open.spotify.com/artist/1pS0qiLG23HMMLFwsQALKx), [AliSoomroMusic](https://open.spotify.com/artist/2hXbxDaLthfodvgEpP6Xpm) | [Raabta](https://open.spotify.com/album/2W7nTgQQkyuxUYk5apgZ4R) | 2:43 |
 | 11 | [Escape](https://open.spotify.com/track/1ahfUhmg5W9rTfNkDCovRK) | [Hamzay](https://open.spotify.com/artist/3jZgv3hijK101spub7clyS), [Mehmood J](https://open.spotify.com/artist/4dDplWRph6eniqpE1VIwYF) | [Escape](https://open.spotify.com/album/0dwdkmuYOxt1bXDTBU9tc3) | 2:05 |

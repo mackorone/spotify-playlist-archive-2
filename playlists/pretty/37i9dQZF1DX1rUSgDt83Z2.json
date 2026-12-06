@@ -1,6 +1,6 @@
 {
   "description": "Fijn voor thuis of op werk. Helemaal van eigen bodem \ud83c\uddf3\ud83c\uddf1",
-  "num_followers": 82238,
+  "num_followers": 82236,
   "original_name": "Helemaal NL",
   "owner": {
     "name": "Spotify",
@@ -139,22 +139,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Vrouw Van De Wereld",
-        "url": "https://open.spotify.com/album/5kOYsrWUtHR6QL0MzuyJFh"
-      },
-      "artists": [
-        {
-          "name": "Zo\u00eb Livay",
-          "url": "https://open.spotify.com/artist/2avtvk1ZeiEf3wZ8dE8JfE"
-        }
-      ],
-      "duration_ms": 173031,
-      "name": "Patronen",
-      "url": "https://open.spotify.com/track/1df6j97W2WPuIprZJQ9TxV"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Hoe hou ik dit vast",
         "url": "https://open.spotify.com/album/3qXuDOAngn1VBoXcPYf3jh"
       },
@@ -171,6 +155,22 @@
       "duration_ms": 218898,
       "name": "Hoe hou ik dit vast",
       "url": "https://open.spotify.com/track/4ELJFskubTyiQQJeWfFUvq"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Vrouw Van De Wereld",
+        "url": "https://open.spotify.com/album/5kOYsrWUtHR6QL0MzuyJFh"
+      },
+      "artists": [
+        {
+          "name": "Zo\u00eb Livay",
+          "url": "https://open.spotify.com/artist/2avtvk1ZeiEf3wZ8dE8JfE"
+        }
+      ],
+      "duration_ms": 173031,
+      "name": "Patronen",
+      "url": "https://open.spotify.com/track/1df6j97W2WPuIprZJQ9TxV"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -235,22 +235,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Huisje Aan De Zee",
-        "url": "https://open.spotify.com/album/3MirAdubTvdxVC77yoeDjc"
-      },
-      "artists": [
-        {
-          "name": "Zo\u00eb Livay",
-          "url": "https://open.spotify.com/artist/2avtvk1ZeiEf3wZ8dE8JfE"
-        }
-      ],
-      "duration_ms": 166815,
-      "name": "Huisje Aan De Zee",
-      "url": "https://open.spotify.com/track/2UZcGTX1HbBi74VZY7VJC9"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "DWARS",
         "url": "https://open.spotify.com/album/3D89VeRqTfJzaFXRxnNT3S"
       },
@@ -263,6 +247,22 @@
       "duration_ms": 239333,
       "name": "Helikopterpiloot",
       "url": "https://open.spotify.com/track/1ZZztoTXn9uU4fQyKSJ7kU"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Huisje Aan De Zee",
+        "url": "https://open.spotify.com/album/3MirAdubTvdxVC77yoeDjc"
+      },
+      "artists": [
+        {
+          "name": "Zo\u00eb Livay",
+          "url": "https://open.spotify.com/artist/2avtvk1ZeiEf3wZ8dE8JfE"
+        }
+      ],
+      "duration_ms": 166815,
+      "name": "Huisje Aan De Zee",
+      "url": "https://open.spotify.com/track/2UZcGTX1HbBi74VZY7VJC9"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -299,22 +299,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Je Hoort Nog Steeds Bij Mij",
-        "url": "https://open.spotify.com/album/3O6Fegs8MtjUGwVzXAlFMm"
-      },
-      "artists": [
-        {
-          "name": "FLEUR",
-          "url": "https://open.spotify.com/artist/5jE7YqOC3yRqDh0QsOmTV0"
-        }
-      ],
-      "duration_ms": 171940,
-      "name": "Je Hoort Nog Steeds Bij Mij",
-      "url": "https://open.spotify.com/track/7ijzPwiRgNqNqa65zHnRD2"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Voor Je \u2018t Weet",
         "url": "https://open.spotify.com/album/3azvOPrY1wCSaESVjQVAmc"
       },
@@ -331,6 +315,22 @@
       "duration_ms": 197204,
       "name": "Voor Je \u2018t Weet",
       "url": "https://open.spotify.com/track/0kQW438RAa27ixstP4bIhD"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Je Hoort Nog Steeds Bij Mij",
+        "url": "https://open.spotify.com/album/3O6Fegs8MtjUGwVzXAlFMm"
+      },
+      "artists": [
+        {
+          "name": "FLEUR",
+          "url": "https://open.spotify.com/artist/5jE7YqOC3yRqDh0QsOmTV0"
+        }
+      ],
+      "duration_ms": 171940,
+      "name": "Je Hoort Nog Steeds Bij Mij",
+      "url": "https://open.spotify.com/track/7ijzPwiRgNqNqa65zHnRD2"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -399,22 +399,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Wat Als Ik Wat Mis",
-        "url": "https://open.spotify.com/album/0LwwaLVVLn7hCXYoojVZwQ"
-      },
-      "artists": [
-        {
-          "name": "Danilo Kuiters",
-          "url": "https://open.spotify.com/artist/4kTi1Mu4eeie3aIRImqdyu"
-        }
-      ],
-      "duration_ms": 165001,
-      "name": "Wat Als Ik Wat Mis",
-      "url": "https://open.spotify.com/track/6M8VUoELSGXNSPDJrU3JNQ"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "1 Dag",
         "url": "https://open.spotify.com/album/1SIgkWVynAWhGZ1s5wyME6"
       },
@@ -431,6 +415,22 @@
       "duration_ms": 204474,
       "name": "1 Dag",
       "url": "https://open.spotify.com/track/4zQh8F0jxyUsKBdKjVvy2x"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Wat Als Ik Wat Mis",
+        "url": "https://open.spotify.com/album/0LwwaLVVLn7hCXYoojVZwQ"
+      },
+      "artists": [
+        {
+          "name": "Danilo Kuiters",
+          "url": "https://open.spotify.com/artist/4kTi1Mu4eeie3aIRImqdyu"
+        }
+      ],
+      "duration_ms": 165001,
+      "name": "Wat Als Ik Wat Mis",
+      "url": "https://open.spotify.com/track/6M8VUoELSGXNSPDJrU3JNQ"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -631,22 +631,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Wegwerpliefde",
-        "url": "https://open.spotify.com/album/4nF1DWMvzLvI8LIx3UUrdn"
-      },
-      "artists": [
-        {
-          "name": "Nienke Leone",
-          "url": "https://open.spotify.com/artist/1s26JLsXSP2wyCoywwPF46"
-        }
-      ],
-      "duration_ms": 181823,
-      "name": "Ik Heb Je Gemist",
-      "url": "https://open.spotify.com/track/3cHSCDCPYczMfKrSOLChKM"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Nu Jij Hier Niet Meer Bent",
         "url": "https://open.spotify.com/album/0IEqWsZp8XYUW8eqHxdLe6"
       },
@@ -663,18 +647,18 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Achterbank",
-        "url": "https://open.spotify.com/album/0dUbHeTKK4QUnzuwShg4y0"
+        "name": "Wegwerpliefde",
+        "url": "https://open.spotify.com/album/4nF1DWMvzLvI8LIx3UUrdn"
       },
       "artists": [
         {
-          "name": "Tessa June",
-          "url": "https://open.spotify.com/artist/67UrL3cZJQ2WhwqdikarKk"
+          "name": "Nienke Leone",
+          "url": "https://open.spotify.com/artist/1s26JLsXSP2wyCoywwPF46"
         }
       ],
-      "duration_ms": 168260,
-      "name": "Achterbank",
-      "url": "https://open.spotify.com/track/3BCCcJO19QKG54M2EAgGMT"
+      "duration_ms": 181823,
+      "name": "Ik Heb Je Gemist",
+      "url": "https://open.spotify.com/track/3cHSCDCPYczMfKrSOLChKM"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -691,6 +675,22 @@
       "duration_ms": 182312,
       "name": "Vergeef Me",
       "url": "https://open.spotify.com/track/3uWDhz3cIoWzN1944cUmq6"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Achterbank",
+        "url": "https://open.spotify.com/album/0dUbHeTKK4QUnzuwShg4y0"
+      },
+      "artists": [
+        {
+          "name": "Tessa June",
+          "url": "https://open.spotify.com/artist/67UrL3cZJQ2WhwqdikarKk"
+        }
+      ],
+      "duration_ms": 168260,
+      "name": "Achterbank",
+      "url": "https://open.spotify.com/track/3BCCcJO19QKG54M2EAgGMT"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -743,22 +743,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Weleens Aan Mij",
-        "url": "https://open.spotify.com/album/563EsY2m0i1OQsAsUiop1M"
-      },
-      "artists": [
-        {
-          "name": "Tessa June",
-          "url": "https://open.spotify.com/artist/67UrL3cZJQ2WhwqdikarKk"
-        }
-      ],
-      "duration_ms": 177850,
-      "name": "Weleens Aan Mij",
-      "url": "https://open.spotify.com/track/6BgepU5sWVW9cIDWACjt5O"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Niets Doen",
         "url": "https://open.spotify.com/album/2k2s5a6JlV2olXRitmux9S"
       },
@@ -771,6 +755,22 @@
       "duration_ms": 183041,
       "name": "File Lied",
       "url": "https://open.spotify.com/track/1Pzpr4nl7apUt2pXMSQr3E"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Weleens Aan Mij",
+        "url": "https://open.spotify.com/album/563EsY2m0i1OQsAsUiop1M"
+      },
+      "artists": [
+        {
+          "name": "Tessa June",
+          "url": "https://open.spotify.com/artist/67UrL3cZJQ2WhwqdikarKk"
+        }
+      ],
+      "duration_ms": 177850,
+      "name": "Weleens Aan Mij",
+      "url": "https://open.spotify.com/track/6BgepU5sWVW9cIDWACjt5O"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -807,22 +807,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Leven In De Leegte",
-        "url": "https://open.spotify.com/album/7aV7m6fQ6DW1Vka6TpVwWe"
-      },
-      "artists": [
-        {
-          "name": "Hiigo",
-          "url": "https://open.spotify.com/artist/49wmW9ZxLK5Fg0grFZl0iX"
-        }
-      ],
-      "duration_ms": 211343,
-      "name": "Niets Meer",
-      "url": "https://open.spotify.com/track/24dVAws8icjFeBnWfRJMuj"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Ik Voel Me Zo Verdomd Alleen",
         "url": "https://open.spotify.com/album/0oX41WkvPP4HxEVFJr6Y37"
       },
@@ -855,18 +839,18 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Met de tijd",
-        "url": "https://open.spotify.com/album/4LshNNq3ZIxCkzKDkjukyW"
+        "name": "Leven In De Leegte",
+        "url": "https://open.spotify.com/album/7aV7m6fQ6DW1Vka6TpVwWe"
       },
       "artists": [
         {
-          "name": "Anouk & Yora",
-          "url": "https://open.spotify.com/artist/5xBk20bBlcLJV5ZLS3EgfQ"
+          "name": "Hiigo",
+          "url": "https://open.spotify.com/artist/49wmW9ZxLK5Fg0grFZl0iX"
         }
       ],
-      "duration_ms": 211140,
-      "name": "Met de tijd",
-      "url": "https://open.spotify.com/track/5EHMrjRk0K07KSlz93XPNA"
+      "duration_ms": 211343,
+      "name": "Niets Meer",
+      "url": "https://open.spotify.com/track/24dVAws8icjFeBnWfRJMuj"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -899,6 +883,22 @@
       "duration_ms": 224221,
       "name": "Thuis",
       "url": "https://open.spotify.com/track/1d2ldCVZCydwJJcuYKIHET"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Met de tijd",
+        "url": "https://open.spotify.com/album/4LshNNq3ZIxCkzKDkjukyW"
+      },
+      "artists": [
+        {
+          "name": "Anouk & Yora",
+          "url": "https://open.spotify.com/artist/5xBk20bBlcLJV5ZLS3EgfQ"
+        }
+      ],
+      "duration_ms": 211140,
+      "name": "Met de tijd",
+      "url": "https://open.spotify.com/track/5EHMrjRk0K07KSlz93XPNA"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -1087,6 +1087,22 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
+        "name": "Ik neem jou mee",
+        "url": "https://open.spotify.com/album/5IRN8OAVrY8gm2vjhCpp18"
+      },
+      "artists": [
+        {
+          "name": "Leonie Meijer",
+          "url": "https://open.spotify.com/artist/2yAKMlQWwUyDSDly68F3ve"
+        }
+      ],
+      "duration_ms": 169456,
+      "name": "Ik neem jou mee",
+      "url": "https://open.spotify.com/track/1NEawk3FwC4DAte737OmtG"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
         "name": "Is Het Gek",
         "url": "https://open.spotify.com/album/1yJ0JSDA5BESShXio4fuT2"
       },
@@ -1103,22 +1119,6 @@
       "duration_ms": 153714,
       "name": "Is Het Gek",
       "url": "https://open.spotify.com/track/1imEuX1GPOSvGMlGbzJCD2"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
-        "name": "Ik neem jou mee",
-        "url": "https://open.spotify.com/album/5IRN8OAVrY8gm2vjhCpp18"
-      },
-      "artists": [
-        {
-          "name": "Leonie Meijer",
-          "url": "https://open.spotify.com/artist/2yAKMlQWwUyDSDly68F3ve"
-        }
-      ],
-      "duration_ms": 169456,
-      "name": "Ik neem jou mee",
-      "url": "https://open.spotify.com/track/1NEawk3FwC4DAte737OmtG"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -1319,6 +1319,22 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
+        "name": "Twee Stappen Voor",
+        "url": "https://open.spotify.com/album/75OG2bfTEgaBamluRUEbhS"
+      },
+      "artists": [
+        {
+          "name": "FLEMMING",
+          "url": "https://open.spotify.com/artist/0YLlTW9rW7ZCy2cA2u3RYk"
+        }
+      ],
+      "duration_ms": 178434,
+      "name": "Als Je Gaat",
+      "url": "https://open.spotify.com/track/7soDg3f7rFxxqyLus0KGYg"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
         "name": "Dag & Nacht",
         "url": "https://open.spotify.com/album/3WQw7yodCLHEGSeuMeRjau"
       },
@@ -1339,22 +1355,6 @@
       "duration_ms": 162400,
       "name": "Dag & Nacht",
       "url": "https://open.spotify.com/track/3By566RxwlcEG4yOxdSlE9"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
-        "name": "Twee Stappen Voor",
-        "url": "https://open.spotify.com/album/75OG2bfTEgaBamluRUEbhS"
-      },
-      "artists": [
-        {
-          "name": "FLEMMING",
-          "url": "https://open.spotify.com/artist/0YLlTW9rW7ZCy2cA2u3RYk"
-        }
-      ],
-      "duration_ms": 178434,
-      "name": "Als Je Gaat",
-      "url": "https://open.spotify.com/track/7soDg3f7rFxxqyLus0KGYg"
     },
     {
       "added_at": "2026-11-26 23:01:49",

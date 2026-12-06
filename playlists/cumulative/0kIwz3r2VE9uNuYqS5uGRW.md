@@ -4,7 +4,7 @@
 
 > 
 
-311 songs - 16 hr 18 min
+312 songs - 16 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -110,6 +110,7 @@
 | [Foolish](https://open.spotify.com/track/4Rx9hSHqsf7EnarIK4ogCq) | [Absorbingpersona](https://open.spotify.com/artist/19vhCix1RBZqXR9PqKZXAo) | [Foolish](https://open.spotify.com/album/0qu3zdChmXT5ByD9A9Y0Zw) | 3:22 | 2026-03-15 |  |
 | [Footsteps In The Snow](https://open.spotify.com/track/4rEIvYWAoxaJMQtn2Vxh22) | [TRUE VIOLENCE](https://open.spotify.com/artist/4Nd2abwG3lQaZFAOJkrKc5), [Semzo](https://open.spotify.com/artist/6B5ZIMPRas4DEOC5j9mGii) | [TRUE VIOLENCE II](https://open.spotify.com/album/675EWaERbVUkX532tpDywe) | 7:00 | 2026-06-24 |  |
 | [for the day \(my life doesn't seem so gray\)](https://open.spotify.com/track/5jEA3MfSYes1opYzW1A15B) | [jj!s](https://open.spotify.com/artist/2JashvlZeoFOiLpIy6dFE6) | [for the day \(my life doesn't seem so gray\)](https://open.spotify.com/album/54etYLc84CmETgjN65td9C) | 1:58 | 2026-03-05 |  |
+| [FOR YOUR LOVE](https://open.spotify.com/track/0DoHCd7lsNT4FTLjLmCPO4) | [Hotbwoy](https://open.spotify.com/artist/7GMz9gIuDQVXrUFPbC3W8P) | [FOR YOUR LOVE](https://open.spotify.com/album/1OWuoDnuHL57O621vP9GHb) | 3:25 | 2026-12-06 |  |
 | [FRESA](https://open.spotify.com/track/6MW4bg0ThytV9jELeTYkI2) | [Jack SS](https://open.spotify.com/artist/2oQMY35cF4L9Xvaksl8ifB) | [FRESA](https://open.spotify.com/album/4uqqB0p3BjugeFdIVzvdD1) | 1:54 | 2026-06-30 |  |
 | [Genuine](https://open.spotify.com/track/51mLBSASbfih09HkTViS8M) | [Pixiewolf](https://open.spotify.com/artist/2MjyIcU2BRGLYXtpW9aVa7) | [Genuine](https://open.spotify.com/album/1yhCbT665XRK4sbp19WRCQ) | 2:43 | 2025-04-07 |  |
 | [Ghosts](https://open.spotify.com/track/3GS6UX0jdS8CvfI8lJ1Puq) | [This Broken Beat](https://open.spotify.com/artist/7z9BL0k0dDNBP86OLwXVUr) | [Ghosts](https://open.spotify.com/album/7DPBuhmGxIiKsMzuwAIxiS) | 4:32 | 2026-12-03 |  |

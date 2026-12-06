@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 29371,
+  "num_followers": 29374,
   "original_name": "This Is David Allan Coe",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axCxAAAAAAARVVKpvVtFZfAJGhHoWU/4",
+  "snapshot_id": "axICgAAAAADLZfXfihg0Tz7Pic4s6CK1",
   "tracks": [
     {
       "added_at": null,
@@ -623,22 +623,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "A Million Reasons",
-        "url": "https://open.spotify.com/album/1bfjEyZsT3daZv9quo6XMo"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 185287,
-      "name": "Free My Mind",
-      "url": "https://open.spotify.com/track/1ZIhTmbEwfnMJN1qO0rlJk"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Unchained",
         "url": "https://open.spotify.com/album/7bM9q0YGIFtXJ3lw159O8w"
       },
@@ -651,6 +635,22 @@
       "duration_ms": 192773,
       "name": "Ain't Worth the Powder",
       "url": "https://open.spotify.com/track/009rOUFn58lSEt2wzcNON3"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "A Million Reasons",
+        "url": "https://open.spotify.com/album/1bfjEyZsT3daZv9quo6XMo"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 185287,
+      "name": "Free My Mind",
+      "url": "https://open.spotify.com/track/1ZIhTmbEwfnMJN1qO0rlJk"
     },
     {
       "added_at": null,
@@ -771,22 +771,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "A Million Reasons",
-        "url": "https://open.spotify.com/album/1bfjEyZsT3daZv9quo6XMo"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 229862,
-      "name": "A Million Reasons",
-      "url": "https://open.spotify.com/track/64BYhPaU7Tj5gFZ6sSAyUQ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "D.A.C.",
         "url": "https://open.spotify.com/album/60EBaGNNZ6CPedkImS61v1"
       },
@@ -799,6 +783,22 @@
       "duration_ms": 150173,
       "name": "Whiskey, Whiskey (Take My Mind)",
       "url": "https://open.spotify.com/track/1wF6guhoUL3dHyzHbUX1GB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "A Million Reasons",
+        "url": "https://open.spotify.com/album/1bfjEyZsT3daZv9quo6XMo"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 229862,
+      "name": "A Million Reasons",
+      "url": "https://open.spotify.com/track/64BYhPaU7Tj5gFZ6sSAyUQ"
     },
     {
       "added_at": null,

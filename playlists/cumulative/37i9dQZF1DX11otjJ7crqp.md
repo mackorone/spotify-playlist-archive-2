@@ -4,7 +4,7 @@
 
 > All this week's best new pop releases\. Cover: SIENNA SPIRO
 
-12,646 songs - 26 day 13 hr 32 min
+12,647 songs - 26 day 13 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -8571,7 +8571,7 @@
 | [perfect](https://open.spotify.com/track/2KiSzLT48y3RR9SXW0h1da) | [AMBRR](https://open.spotify.com/artist/5YEptScmtPToYK8qyT2Naa) | [perfect / ICE COLD](https://open.spotify.com/album/7gDyDbTj058fkWYBaU0uM7) | 1:50 | 2026-04-10 | 2026-04-25 |
 | [Perfect](https://open.spotify.com/track/2bAZx1704rpD2K0Uhtzei0) | [Bayonne](https://open.spotify.com/artist/6BbqU3r1G2mwkRIfIbkCek) | [Temporary Time](https://open.spotify.com/album/7MubkMOdmjOhRF36dpVQNM) | 3:19 | 2023-05-26 | 2023-06-03 |
 | [perfect](https://open.spotify.com/track/6NHm6RpK7Gsfhlpj2Jlzfz) | [Elvira Alfaro](https://open.spotify.com/artist/2X935u573aID4nnG97RwE9) | [perfect](https://open.spotify.com/album/3Iqw4tA4oihGOordB2w47H) | 4:03 | 2026-02-20 | 2026-03-07 |
-| [Perfect](https://open.spotify.com/track/3aLDkLDk8ef2va9Lpg23hD) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Perfect](https://open.spotify.com/album/1VB2M1pSePzXNR1qXPnLAs) | 3:49 | 2026-11-06 |  |
+| [Perfect](https://open.spotify.com/track/3aLDkLDk8ef2va9Lpg23hD) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Perfect](https://open.spotify.com/album/1VB2M1pSePzXNR1qXPnLAs) | 3:49 | 2026-11-06 | 2026-12-06 |
 | [Perfect](https://open.spotify.com/track/6WFw0Uu4yOL4FruGex6DKc) | [Freya Ridings](https://open.spotify.com/artist/5pDjmC5mRl7vDJhsjVwNfk) | [Perfect](https://open.spotify.com/album/2N5BaKNkorev8tqkLpojdp) | 3:06 | 2023-04-07 | 2023-04-22 |
 | [Perfect](https://open.spotify.com/track/6Y8D4vlHeTq0e35stQdMet) | [Ryan Mack](https://open.spotify.com/artist/5LGo1zHegJTWzqVXgeNplt) | [Perfect](https://open.spotify.com/album/2tHwpZn0MUmZzCGMrWOHRi) | 2:48 | 2024-05-10 | 2024-05-25 |
 | [perfect](https://open.spotify.com/track/1O2P4wYlTnQ44osWR5KABJ) | [Zevia](https://open.spotify.com/artist/6z9k3E8sR90LH0N4zyOxUu) | [perfect](https://open.spotify.com/album/0ua5B7cz95gaRzhasuBurK) | 3:03 | 2022-11-11 | 2022-11-26 |
@@ -9518,6 +9518,7 @@
 | [seaside living](https://open.spotify.com/track/7xMRKStW2Rznt022rR5ejP) | [sammy rash](https://open.spotify.com/artist/0yXuo2N8r6dzzGgnLNLGZm) | [seaside living](https://open.spotify.com/album/0DfOF3Ug758lJ5KWWeCeEI) | 2:13 | 2024-08-23 | 2024-09-07 |
 | [Season of Freaks](https://open.spotify.com/track/2zXMvhx7FN3KMumYFxkXaE) | [Eli](https://open.spotify.com/artist/0phkgcpVchB7IJFJ7KcSP1) | [Season of Freaks](https://open.spotify.com/album/4WGqGwUleATixVRxGRvKKd) | 3:50 | 2025-10-17 | 2025-10-25 |
 | [Season One](https://open.spotify.com/track/5RExNfLho0l9WtHNXpAiof) | [Jana Diab](https://open.spotify.com/artist/04U5nHCnl5ykOPWVrfHHZq) | [Season One](https://open.spotify.com/album/09DOEdhTpnzRcSpqLM3AI2) | 2:05 | 2024-09-20 | 2024-10-05 |
+| [Seasonal Flavor](https://open.spotify.com/track/4haKTXTBD8QxGIscNiHxN3) | [salem ilese](https://open.spotify.com/artist/3QJUFtGBGL05vo0kCJZsmT) | [\(I Should Probably Let You Go\)](https://open.spotify.com/album/0a8c4VfrrGl6RjfbXBlhe2) | 3:01 | 2026-12-05 |  |
 | [Seasonal Love](https://open.spotify.com/track/4XsIjNzaTd19Kuldexl3RA) | [Ali Gatie](https://open.spotify.com/artist/4rTv3Ejc7hKMtmoBOK1B4T) | [Seasonal Love](https://open.spotify.com/album/2KZ8y2pZtmF6MSUOwWrJoG) | 3:05 | 2023-03-17 | 2023-03-25 |
 | [Seasons](https://open.spotify.com/track/3HCPcK7bCPAczLUfRmZEUn) | [Bebe Rexha](https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb), [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Bebe](https://open.spotify.com/album/59zVzm5imosI0J0j1UpFEs) | 3:23 | 2023-04-28 | 2023-05-20 |
 | [SEASONS](https://open.spotify.com/track/0LewCveaX3x2WWdJr0OQVu) | [Britton](https://open.spotify.com/artist/2VjEhHV3KaZlYg2js0Mqr0) | [SEASONS](https://open.spotify.com/album/6SfEC8qfzS8BlRZhoKnLNw) | 2:40 | 2023-08-18 | 2023-09-02 |

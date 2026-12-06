@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-01-18",
-  "description": "The pop hits you play while riding through Leonida w/ Carly Rae Jepsen",
+  "description": "TALK makes history as Canada's first official Eurovision entry \ud83c\udde8\ud83c\udde6",
   "name": "Pop Favourites",
   "tracks": [
     {
@@ -370,7 +370,7 @@
       ],
       "date_added": "2024-01-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 230746,
       "name": "Bad Habits",
       "url": "https://open.spotify.com/track/3rmo8F54jFF8OgYsqTxm5d"
@@ -2126,6 +2126,24 @@
       "duration_ms": 129686,
       "name": "greedy",
       "url": "https://open.spotify.com/track/4kfSXPK13aXkLzuz02hCSC"
+    },
+    {
+      "album": {
+        "name": "GTFU",
+        "url": "https://open.spotify.com/album/0fwsoyJotVfSE0pEM7KFux"
+      },
+      "artists": [
+        {
+          "name": "TALK",
+          "url": "https://open.spotify.com/artist/6mx5dgNlLjrDDMyFsgrW87"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226670,
+      "name": "GTFU",
+      "url": "https://open.spotify.com/track/1avsqfjuBHTx56edENNVIL"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "description": "A m\u00fasica certa para o seu momento de adora\u00e7\u00e3o. Foto: Isadora Pompeo",
-  "num_followers": 1224351,
+  "num_followers": 1224376,
   "original_name": "Louvor & Adora\u00e7\u00e3o",
   "owner": {
     "name": "Spotify",
@@ -1203,26 +1203,6 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "No Secreto (Ao Vivo)",
-        "url": "https://open.spotify.com/album/4ImEIgbOdSt9wmtXyZUmkM"
-      },
-      "artists": [
-        {
-          "name": "Kailane Frauches",
-          "url": "https://open.spotify.com/artist/4Gbrv0tqC8CkFU639l5VjD"
-        },
-        {
-          "name": "Todah Music",
-          "url": "https://open.spotify.com/artist/1A5kGvmKIVtX7NhcbtTZJY"
-        }
-      ],
-      "duration_ms": 281273,
-      "name": "No Secreto - Ao Vivo",
-      "url": "https://open.spotify.com/track/3gCY5BvVER2S9SkhtYHctX"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
         "name": "Jesus te Amamos (Ao Vivo)",
         "url": "https://open.spotify.com/album/2LMOlA7SNUShLKkgJBrKdL"
       },
@@ -1243,6 +1223,26 @@
       "duration_ms": 415435,
       "name": "Jesus te Amamos - Ao Vivo",
       "url": "https://open.spotify.com/track/1lKhV7gDhuyiztoAQ6LDKv"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
+        "name": "No Secreto (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4ImEIgbOdSt9wmtXyZUmkM"
+      },
+      "artists": [
+        {
+          "name": "Kailane Frauches",
+          "url": "https://open.spotify.com/artist/4Gbrv0tqC8CkFU639l5VjD"
+        },
+        {
+          "name": "Todah Music",
+          "url": "https://open.spotify.com/artist/1A5kGvmKIVtX7NhcbtTZJY"
+        }
+      ],
+      "duration_ms": 281273,
+      "name": "No Secreto - Ao Vivo",
+      "url": "https://open.spotify.com/track/3gCY5BvVER2S9SkhtYHctX"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -1279,22 +1279,6 @@
       "duration_ms": 489442,
       "name": "Messias - Ao Vivo",
       "url": "https://open.spotify.com/track/4mIyeVe11htVAzz2gVNmJk"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
-        "name": "Toda Terra (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0xU9l010M4DiRiM0E8CWDt"
-      },
-      "artists": [
-        {
-          "name": "Gabriela Rocha",
-          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
-        }
-      ],
-      "duration_ms": 519302,
-      "name": "Toda Terra - Ao Vivo",
-      "url": "https://open.spotify.com/track/409bxok0eao5dfqJfL3Mot"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -1339,6 +1323,22 @@
       "duration_ms": 411976,
       "name": "Inflama - Ao Vivo",
       "url": "https://open.spotify.com/track/5FrSW8HWQjFWV6XADtwPLN"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
+        "name": "Toda Terra (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0xU9l010M4DiRiM0E8CWDt"
+      },
+      "artists": [
+        {
+          "name": "Gabriela Rocha",
+          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+        }
+      ],
+      "duration_ms": 519302,
+      "name": "Toda Terra - Ao Vivo",
+      "url": "https://open.spotify.com/track/409bxok0eao5dfqJfL3Mot"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -1419,6 +1419,22 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
+        "name": "Usa-me (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0ZUliI2PBb9JbzhvwcurZJ"
+      },
+      "artists": [
+        {
+          "name": "Sarah Farias",
+          "url": "https://open.spotify.com/artist/3YvHDhzmrkcYZuKN7A2KBK"
+        }
+      ],
+      "duration_ms": 312333,
+      "name": "Usa-me (Ao Vivo)",
+      "url": "https://open.spotify.com/track/33fdrDBFhY9Z4HtC2oTy5U"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
         "name": "Fiel \u00e9 Deus",
         "url": "https://open.spotify.com/album/2DxTfnkSxyNWz6PfsQUZKb"
       },
@@ -1439,22 +1455,6 @@
       "duration_ms": 503584,
       "name": "Fiel \u00e9 Deus",
       "url": "https://open.spotify.com/track/1EzlXvFPrQ8d7Ar4L9kOSx"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
-        "name": "Usa-me (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0ZUliI2PBb9JbzhvwcurZJ"
-      },
-      "artists": [
-        {
-          "name": "Sarah Farias",
-          "url": "https://open.spotify.com/artist/3YvHDhzmrkcYZuKN7A2KBK"
-        }
-      ],
-      "duration_ms": 312333,
-      "name": "Usa-me (Ao Vivo)",
-      "url": "https://open.spotify.com/track/33fdrDBFhY9Z4HtC2oTy5U"
     },
     {
       "added_at": "2026-11-27 03:01:43",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 
 > These are some independent alternative rock bands you need to hear\. Updated weekly.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 955 likes - 63 songs - 3 hr 31 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 960 likes - 67 songs - 3 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -71,5 +71,9 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 | 61 | [Lullaby](https://open.spotify.com/track/0FA9cvyi34mdfwsjEoWsUg) | [The Streetlights](https://open.spotify.com/artist/4wkbEfCePFwRy83imzOOuy) | [Lullaby](https://open.spotify.com/album/1kXCVoaXp2o3SLD5qbzk70) | 3:17 |
 | 62 | [Send the Chariot \(Tetsuo is Born\)](https://open.spotify.com/track/4cIf5kdFjQaQPukZavybb4) | [Resident Hero](https://open.spotify.com/artist/6ov0ZOdwUGfWOPPP1DhfzY) | [Send the Chariot \(Tetsuo is Born\)](https://open.spotify.com/album/7kYqPexPJbs0s47VZxoxFv) | 3:00 |
 | 63 | [You Have To Know](https://open.spotify.com/track/1lPyg53yaQ0jtjIMPgwUUo) | [Mike Power](https://open.spotify.com/artist/6o38TL7BKpRI2FF4ohlo6b) | [You Have To Know](https://open.spotify.com/album/1U5AF1nIfxDw87PUIqsdyg) | 2:44 |
+| 64 | [Travelodge](https://open.spotify.com/track/1X2ZccDDqnZICewb31H9Bm) | [Southern States](https://open.spotify.com/artist/2hpxrkZg9qkbadFtXnD0g2) | [Deep Cut EP](https://open.spotify.com/album/3KGDNN12K38UHMMK2Y9zRd) | 2:23 |
+| 65 | [Night Souls.](https://open.spotify.com/track/17ZiSP3MD7bGbjigAWDuuR) | [TURN BLUE.](https://open.spotify.com/artist/2UknGqLKQShkLJweCFYzjL) | [Unfinished Dreams.](https://open.spotify.com/album/5QJ89klD5afW3F1u0G5HQt) | 4:31 |
+| 66 | [Isolation](https://open.spotify.com/track/4lVunDYuBoGAfqhaa1IwXg) | [Loui Daniels](https://open.spotify.com/artist/6Uwm4rmMWByLZUTEMDi9Vf) | [Genesis](https://open.spotify.com/album/3xd0zTXVjCZO3HF2MyMSW9) | 4:21 |
+| 67 | [Gravity Bong Top](https://open.spotify.com/track/3jVJn58VpAOqVgrJefQtVL) | [Late Human Art](https://open.spotify.com/artist/79sWXjV67c37nfEmN0SK4X) | [Gravity Bong Top](https://open.spotify.com/album/4q2bVgGyk0azEeDrNoe8CX) | 3:40 |
 
-Snapshot ID: `AAAEMJmw830WKggb/6ZS+Ivmt4Nf4xMO`
+Snapshot ID: `AAAENEQXbLMdcNiLvnfGCwx/+f/CLFH2`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 
 > Endelig fredag og ny musikk fra bl.a\. Alan Walker, SIENNA SPIRO og mange flere 🔎
 
-[Spotify](https://open.spotify.com/user/spotify) - 204,836 likes - 75 songs - 3 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 204,829 likes - 75 songs - 3 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 | 34 | [When I'm With You I Fade Away](https://open.spotify.com/track/3zrbSXhP1rMT3Q1VFORBwK) | [Monolink](https://open.spotify.com/artist/2I4hRNCYkPKJQlkoEZKjYx) | [When I'm With You I Fade Away](https://open.spotify.com/album/66jdQEnLY7gMcpgekFGpxZ) | 3:09 |
 | 35 | [Burning](https://open.spotify.com/track/29f4KSa0uhJuFE9sf9uVJM) | [Edward Maya](https://open.spotify.com/artist/6XwwFnewNgWp81MYMK8zLq), [T3rminal](https://open.spotify.com/artist/4KoLExB7E6qmIVaMwJGoxw), [Sondrey](https://open.spotify.com/artist/5V1iUSECSyJ2PZjuye18lw), [SINE](https://open.spotify.com/artist/6wr2WxGsp6r1wnPjg0b3kL) | [Burning](https://open.spotify.com/album/1ObeoRxKl6RaNqnQ0Ryglw) | 4:56 |
 | 36 | [FYRER OPP \(Sepultura\)](https://open.spotify.com/track/6bj7ICi7SO2VHMnvJgM4Yv) | [PEKKA](https://open.spotify.com/artist/39omWsF9LyfMkf4PjBst7x), [CHANG](https://open.spotify.com/artist/1aca6dJf01c77wtvJWK6MX), [Marelius](https://open.spotify.com/artist/0NDNFBRbVHySPKfO9o1CEz), [St\. Hanstad](https://open.spotify.com/artist/480dqTGSRwc0Jdk0M9ARos) | [FYRER OPP \(Sepultura\)](https://open.spotify.com/album/3gijkklTTp0pH1JMH9xupZ) | 2:51 |
-| 37 | [Sepultura Apotek](https://open.spotify.com/track/7nMelWJ2W8vR5D4ntQpsXm) | [St\. Hanstad & Krag1](https://open.spotify.com/artist/6bXtHgLIrRX5DwcZbwV6Nc), [MIKEY](https://open.spotify.com/artist/5HdvbU9TmS1UHrSYHLi8vo), [Snobb](https://open.spotify.com/artist/4ucCbR0mMtxvpqx7HKcUDj), [Krag1](https://open.spotify.com/artist/7FAxCERaKEIhpVX04Ebsjl) | [Sepultura Apotek](https://open.spotify.com/album/32r5okvB1C8wghwHM1TVKH) | 2:22 |
+| 37 | [Sepultura Apotek](https://open.spotify.com/track/7nMelWJ2W8vR5D4ntQpsXm) | [St\. Hanstad](https://open.spotify.com/artist/480dqTGSRwc0Jdk0M9ARos), [MIKEY](https://open.spotify.com/artist/5HdvbU9TmS1UHrSYHLi8vo), [Snobb](https://open.spotify.com/artist/4ucCbR0mMtxvpqx7HKcUDj), [Krag1](https://open.spotify.com/artist/7FAxCERaKEIhpVX04Ebsjl), [St\. Hanstad & Mikey & Snobb & Krag1](https://open.spotify.com/artist/2abP5Cnj75Hk0HabjYGhhH) | [Sepultura Apotek](https://open.spotify.com/album/32r5okvB1C8wghwHM1TVKH) | 2:22 |
 | 38 | [Tungtvann](https://open.spotify.com/track/2WXX3O9qs9SCslUxUmjoCA) | [Tungtvann](https://open.spotify.com/artist/6FJ34pKFwXJc6zSHCpYplu) | [Hine Hårde: Remixer og Rariteter](https://open.spotify.com/album/30G9aUmKI4tUJwbN8HHXaQ) | 3:09 |
 | 39 | [Kill Bill](https://open.spotify.com/track/1TqoopegoWOv4EvI1t6TNu) | [Crib120](https://open.spotify.com/artist/06oxMho0wzBCfMO5WyU86c) | [Kill Bill](https://open.spotify.com/album/4Ho75j7FsD6EtTykRwJQ3A) | 2:58 |
 | 40 | [payday \(Claymore\)](https://open.spotify.com/track/1veJdst7ONatRR1oE9tL30) | [Melk](https://open.spotify.com/artist/6trbTXhhdtCmZGxnhy3tIz), [Mp](https://open.spotify.com/artist/6etJQCNYTLZVoRaB4fVvhB) | [payday \(Claymore\)](https://open.spotify.com/album/779KwLmnXmY8xHODEwLOOM) | 2:18 |
@@ -81,7 +81,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 | 71 | [blue eyes](https://open.spotify.com/track/2suFbFtRBTrs8imo7XsEPz) | [ATRIP](https://open.spotify.com/artist/4fu0Er7pG6kZZa7Awf3NMI), [Jessica Winter](https://open.spotify.com/artist/0gCYUYF1zfqZk5pG0e2ojy) | [PLASTERBOY](https://open.spotify.com/album/0cA8651b8WpTtatqBRXfQk) | 4:52 |
 | 72 | [tu dégages \(JTWYA\)](https://open.spotify.com/track/0aZo8TuwB16RgW698iyGsx) | [miki](https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6), [Milky](https://open.spotify.com/artist/5AvCP5qzxTmk4cQmh0SUEw) | [industry plant](https://open.spotify.com/album/15Qu3q9yaElkp9GkmrdZyY) | 2:00 |
 | 73 | [Can't You See](https://open.spotify.com/track/6FKI639ARM9k00d1T0f8Va) | [Prof\. Stranger](https://open.spotify.com/artist/10oCYNVAWe1XK0Ui8sgzgp) | [Can't You See](https://open.spotify.com/album/2N6XnufTMUMCe5SIhVpp2s) | 3:33 |
-| 74 | [Like A B\*tch](https://open.spotify.com/track/1GoYveYEIrVnXiJtRGqy59) | [NATHALIA](https://open.spotify.com/artist/5NTS78KR2R1X37eRqtuEDE) | [Miss 101 Mixtape](https://open.spotify.com/album/3nIIuDC7Zp6jMKT7Hps04N) | 3:20 |
+| 74 | [Like A B\*tch](https://open.spotify.com/track/1GoYveYEIrVnXiJtRGqy59) | [NATHALIA](https://open.spotify.com/artist/5NTS78KR2R1X37eRqtuEDE) | [Miss 101](https://open.spotify.com/album/3nIIuDC7Zp6jMKT7Hps04N) | 3:20 |
 | 75 | [Don't Change](https://open.spotify.com/track/2HFUwriy1D3DCU71uQFJVu) | [The Goo Goo Dolls](https://open.spotify.com/artist/2sil8z5kiy4r76CRTXxBCA) | [Borrowed](https://open.spotify.com/album/2KJIF2dSR2WmoNRQfkjLJI) | 3:38 |
 
 Snapshot ID: `AAAAAHMd2QtcsFjPka05Jjg0S5t5UYlN`

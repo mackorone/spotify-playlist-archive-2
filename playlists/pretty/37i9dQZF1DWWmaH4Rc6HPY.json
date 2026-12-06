@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Rock para cantar en todos lados! Sabino en portada.",
-  "num_followers": 40427,
+  "num_followers": 40437,
   "original_name": "Pop Rock Latino",
   "owner": {
     "name": "Spotify",
@@ -739,22 +739,6 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Gilipollas",
-        "url": "https://open.spotify.com/album/50drLygk6ym0QNIgKALnhS"
-      },
-      "artists": [
-        {
-          "name": "Hombres G",
-          "url": "https://open.spotify.com/artist/60uh2KYYSCqAgJNxcU4DA0"
-        }
-      ],
-      "duration_ms": 215663,
-      "name": "Gilipollas",
-      "url": "https://open.spotify.com/track/4y0A1ot2Vg2Sbvfa2PHSeO"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
         "name": "Los Paraca\u00eddas",
         "url": "https://open.spotify.com/album/0qmMtLIVz5a9l1PGAba0XF"
       },
@@ -767,6 +751,22 @@
       "duration_ms": 189429,
       "name": "Los Paraca\u00eddas",
       "url": "https://open.spotify.com/track/6UVEZ6gXAXkcUK5eKpLrHl"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
+        "name": "Gilipollas",
+        "url": "https://open.spotify.com/album/50drLygk6ym0QNIgKALnhS"
+      },
+      "artists": [
+        {
+          "name": "Hombres G",
+          "url": "https://open.spotify.com/artist/60uh2KYYSCqAgJNxcU4DA0"
+        }
+      ],
+      "duration_ms": 215663,
+      "name": "Gilipollas",
+      "url": "https://open.spotify.com/track/4y0A1ot2Vg2Sbvfa2PHSeO"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -879,22 +879,6 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "\u00bfY Todo Para Qu\u00e9?",
-        "url": "https://open.spotify.com/album/6qPRhJkzOQQhbro2qb43ML"
-      },
-      "artists": [
-        {
-          "name": "Motel",
-          "url": "https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU"
-        }
-      ],
-      "duration_ms": 198333,
-      "name": "\u00bfY Todo Para Qu\u00e9?",
-      "url": "https://open.spotify.com/track/2Md4AfbYI9viZmB6pXvFiT"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
         "name": "Poder Quererme",
         "url": "https://open.spotify.com/album/4o47GmQFZxJK2fcaTMu9gF"
       },
@@ -911,34 +895,18 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Sabor a Chocolate",
-        "url": "https://open.spotify.com/album/1DdGH31QzyzvClzx9U4Wtq"
+        "name": "\u00bfY Todo Para Qu\u00e9?",
+        "url": "https://open.spotify.com/album/6qPRhJkzOQQhbro2qb43ML"
       },
       "artists": [
         {
-          "name": "Elefante",
-          "url": "https://open.spotify.com/artist/5oYHL2SijkMY52gKIhYJNb"
+          "name": "Motel",
+          "url": "https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU"
         }
       ],
-      "duration_ms": 231027,
-      "name": "Sabor a Chocolate",
-      "url": "https://open.spotify.com/track/1SMVUXsly4CTjjOen5uTpq"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
-        "name": "D\u00edscolo",
-        "url": "https://open.spotify.com/album/22MYjYwCITSV9lJQfkPiJw"
-      },
-      "artists": [
-        {
-          "name": "El Kuelgue",
-          "url": "https://open.spotify.com/artist/6jRUKVZllu1wtgXHbqvUmT"
-        }
-      ],
-      "duration_ms": 183506,
-      "name": "Haditas",
-      "url": "https://open.spotify.com/track/6Rqc7r9cZ7IG8c8xvPyQvK"
+      "duration_ms": 198333,
+      "name": "\u00bfY Todo Para Qu\u00e9?",
+      "url": "https://open.spotify.com/track/2Md4AfbYI9viZmB6pXvFiT"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -959,6 +927,38 @@
       "duration_ms": 229247,
       "name": "La \u00daltima Noche - con Estopa",
       "url": "https://open.spotify.com/track/5mEaEudI2haVc63YfQsJxW"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
+        "name": "D\u00edscolo",
+        "url": "https://open.spotify.com/album/22MYjYwCITSV9lJQfkPiJw"
+      },
+      "artists": [
+        {
+          "name": "El Kuelgue",
+          "url": "https://open.spotify.com/artist/6jRUKVZllu1wtgXHbqvUmT"
+        }
+      ],
+      "duration_ms": 183506,
+      "name": "Haditas",
+      "url": "https://open.spotify.com/track/6Rqc7r9cZ7IG8c8xvPyQvK"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
+        "name": "Sabor a Chocolate",
+        "url": "https://open.spotify.com/album/1DdGH31QzyzvClzx9U4Wtq"
+      },
+      "artists": [
+        {
+          "name": "Elefante",
+          "url": "https://open.spotify.com/artist/5oYHL2SijkMY52gKIhYJNb"
+        }
+      ],
+      "duration_ms": 231027,
+      "name": "Sabor a Chocolate",
+      "url": "https://open.spotify.com/track/1SMVUXsly4CTjjOen5uTpq"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -1055,26 +1055,6 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Har\u00e9 lo que me pidas",
-        "url": "https://open.spotify.com/album/024FLAMfTOoPYGweO8Cjmt"
-      },
-      "artists": [
-        {
-          "name": "Indios",
-          "url": "https://open.spotify.com/artist/49ynGmq4dpplOn1Rsiejfp"
-        },
-        {
-          "name": "Juliana Gattas",
-          "url": "https://open.spotify.com/artist/4beHLf0L7m2eBwhyifF9Kn"
-        }
-      ],
-      "duration_ms": 230000,
-      "name": "Har\u00e9 lo que me pidas",
-      "url": "https://open.spotify.com/track/5XyfjGMnDT3qVrecOG0A1X"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
         "name": "No Volver\u00e9 </3",
         "url": "https://open.spotify.com/album/5AVhXiB1Bzn2317WedCMvL"
       },
@@ -1115,6 +1095,26 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
+        "name": "Har\u00e9 lo que me pidas",
+        "url": "https://open.spotify.com/album/024FLAMfTOoPYGweO8Cjmt"
+      },
+      "artists": [
+        {
+          "name": "Indios",
+          "url": "https://open.spotify.com/artist/49ynGmq4dpplOn1Rsiejfp"
+        },
+        {
+          "name": "Juliana Gattas",
+          "url": "https://open.spotify.com/artist/4beHLf0L7m2eBwhyifF9Kn"
+        }
+      ],
+      "duration_ms": 230000,
+      "name": "Har\u00e9 lo que me pidas",
+      "url": "https://open.spotify.com/track/5XyfjGMnDT3qVrecOG0A1X"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
         "name": "Perfecto Final",
         "url": "https://open.spotify.com/album/5u2Wo701mKXII7HGqiWhGx"
       },
@@ -1151,22 +1151,6 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "perd\u00f3n",
-        "url": "https://open.spotify.com/album/0sVrUlANtwp9aPhOKgDNly"
-      },
-      "artists": [
-        {
-          "name": "te vi en un planetario",
-          "url": "https://open.spotify.com/artist/1tLZIDlRNgWyQlu5qrqLvm"
-        }
-      ],
-      "duration_ms": 163567,
-      "name": "perd\u00f3n",
-      "url": "https://open.spotify.com/track/4mXWvB4yFB9K0nwITqiwjw"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
         "name": "Alta Fidelidad",
         "url": "https://open.spotify.com/album/7bhy6RPPMvCNgn2XAYRWbJ"
       },
@@ -1179,6 +1163,22 @@
       "duration_ms": 230097,
       "name": "Quisiera Ser Como T\u00fa",
       "url": "https://open.spotify.com/track/5Ik9AlzPoV7NPUnOczG58f"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
+        "name": "perd\u00f3n",
+        "url": "https://open.spotify.com/album/0sVrUlANtwp9aPhOKgDNly"
+      },
+      "artists": [
+        {
+          "name": "te vi en un planetario",
+          "url": "https://open.spotify.com/artist/1tLZIDlRNgWyQlu5qrqLvm"
+        }
+      ],
+      "duration_ms": 163567,
+      "name": "perd\u00f3n",
+      "url": "https://open.spotify.com/track/4mXWvB4yFB9K0nwITqiwjw"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -1267,22 +1267,6 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Nunca Quise",
-        "url": "https://open.spotify.com/album/6KoFjnSO09GemPs4l7KBOK"
-      },
-      "artists": [
-        {
-          "name": "KURT",
-          "url": "https://open.spotify.com/artist/4kcnsS1aAB40FMcLD01gmI"
-        }
-      ],
-      "duration_ms": 208615,
-      "name": "Nunca Quise",
-      "url": "https://open.spotify.com/track/2BhwCJbyd6CyEECopyCVrv"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
         "name": "Contradicci\u00f3n",
         "url": "https://open.spotify.com/album/6rtsrC8IQb9s0kbuL7lr7y"
       },
@@ -1299,6 +1283,22 @@
       "duration_ms": 296613,
       "name": "Contradicci\u00f3n",
       "url": "https://open.spotify.com/track/2vCQG5PSjoJnfFnij0TdAc"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
+        "name": "Nunca Quise",
+        "url": "https://open.spotify.com/album/6KoFjnSO09GemPs4l7KBOK"
+      },
+      "artists": [
+        {
+          "name": "KURT",
+          "url": "https://open.spotify.com/artist/4kcnsS1aAB40FMcLD01gmI"
+        }
+      ],
+      "duration_ms": 208615,
+      "name": "Nunca Quise",
+      "url": "https://open.spotify.com/track/2BhwCJbyd6CyEECopyCVrv"
     },
     {
       "added_at": "2026-12-04 06:00:17",

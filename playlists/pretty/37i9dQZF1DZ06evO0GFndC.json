@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 65441,
+  "num_followers": 65448,
   "original_name": "This Is Grupo Los de la O",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axCxAAAAAAChXwQEjM+wQUl5fS1T1+BE",
+  "snapshot_id": "axICgAAAAAB3R4UHbPN/2+fD9UyDcr9a",
   "tracks": [
     {
       "added_at": null,
@@ -344,9 +344,9 @@
           "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
         }
       ],
-      "duration_ms": 155200,
-      "name": "FULL LA CARTERA",
-      "url": "https://open.spotify.com/track/2dJrJX3D8FyF54HfUF0q1G"
+      "duration_ms": 194026,
+      "name": "CUIDAME DE LA ENVIDIA",
+      "url": "https://open.spotify.com/track/1FTmKrBe1yS9NhOaE291tm"
     },
     {
       "added_at": null,
@@ -408,9 +408,9 @@
           "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
         }
       ],
-      "duration_ms": 194026,
-      "name": "CUIDAME DE LA ENVIDIA",
-      "url": "https://open.spotify.com/track/1FTmKrBe1yS9NhOaE291tm"
+      "duration_ms": 155200,
+      "name": "FULL LA CARTERA",
+      "url": "https://open.spotify.com/track/2dJrJX3D8FyF54HfUF0q1G"
     },
     {
       "added_at": null,
@@ -823,22 +823,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mi C\u00edrculo Vicioso",
-        "url": "https://open.spotify.com/album/6IgXzPjWIIBWJHCjRqGBiw"
+        "name": "En la Ciudad",
+        "url": "https://open.spotify.com/album/6fK7NyDOCaORkcEV6ravOd"
       },
       "artists": [
         {
-          "name": "Los Minis de Caborca",
-          "url": "https://open.spotify.com/artist/09Hzsy5bgnADJzIVlYUoQ3"
+          "name": "C\u00f3digo FN",
+          "url": "https://open.spotify.com/artist/4A4qYy2jK9DDN1OHV0nLkH"
         },
         {
           "name": "Grupo Los de la O",
           "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
         }
       ],
-      "duration_ms": 219301,
-      "name": "Mi C\u00edrculo Vicioso",
-      "url": "https://open.spotify.com/track/5OAaWOy7nfXBCy4VRQ6tmS"
+      "duration_ms": 186589,
+      "name": "En la Ciudad",
+      "url": "https://open.spotify.com/track/0iDBiUWfjxXi3BAiAuxaeH"
     },
     {
       "added_at": null,
@@ -859,22 +859,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "En la Ciudad",
-        "url": "https://open.spotify.com/album/6fK7NyDOCaORkcEV6ravOd"
+        "name": "Mi C\u00edrculo Vicioso",
+        "url": "https://open.spotify.com/album/6IgXzPjWIIBWJHCjRqGBiw"
       },
       "artists": [
         {
-          "name": "C\u00f3digo FN",
-          "url": "https://open.spotify.com/artist/4A4qYy2jK9DDN1OHV0nLkH"
+          "name": "Los Minis de Caborca",
+          "url": "https://open.spotify.com/artist/09Hzsy5bgnADJzIVlYUoQ3"
         },
         {
           "name": "Grupo Los de la O",
           "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
         }
       ],
-      "duration_ms": 186589,
-      "name": "En la Ciudad",
-      "url": "https://open.spotify.com/track/0iDBiUWfjxXi3BAiAuxaeH"
+      "duration_ms": 219301,
+      "name": "Mi C\u00edrculo Vicioso",
+      "url": "https://open.spotify.com/track/5OAaWOy7nfXBCy4VRQ6tmS"
     }
   ],
   "unique_name": "This Is Grupo Los de la O",

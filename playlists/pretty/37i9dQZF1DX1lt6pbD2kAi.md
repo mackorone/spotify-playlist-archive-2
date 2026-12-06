@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lt6pbD2kAi.md) - [plain]
 
 > Henrique & Juliano e os artistas mais ouvidos no Brasil em 2026.
 
-[Spotify](https://open.spotify.com/user/spotify) - 228,228 likes - 50 songs - 2 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 228,311 likes - 50 songs - 2 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lt6pbD2kAi.md) - [plain]
 | 31 | [Amor de Fim de Noite](https://open.spotify.com/track/1Nmcs8zk7LfcvHRgLtTM5J) | [Orochi](https://open.spotify.com/artist/3rfM2cGqF6DB0kUyytMkXx), [Papatinho](https://open.spotify.com/artist/0iZz25uH5PLaShpqq84uYv) | [Celebridade](https://open.spotify.com/album/1O14i0prsw0PrQYgHQ19Pa) | 3:41 |
 | 32 | [Arrependidaço \(Onde Você Anda\)](https://open.spotify.com/track/4rvk9VCJDbB4oSQJATrces) | [Ferrugem](https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2) | [Sentimento](https://open.spotify.com/album/3q2x3jEOwVOL0BUU5F5k1E) | 3:00 |
 | 33 | [Talvez você precise de mim](https://open.spotify.com/track/2De1EHbIhepIVLHZ16bySE) | [Veigh](https://open.spotify.com/artist/4YqwRbMLqGHRHLS1w2ZKse), [Supernova Ent](https://open.spotify.com/artist/3prRKGJz16RRMRSIM97nHw) | [Eu Venci o Mundo](https://open.spotify.com/album/21FP96bn6KdYTSe5zCbhZT) | 2:06 |
-| 34 | [Ritmo Era Uma Vez](https://open.spotify.com/track/3GZfGZMwHkXFGTvRjCSXNb) | [MC VN Cria](https://open.spotify.com/artist/40LeQEFO0XM6PI09sYowjn), [MC BF](https://open.spotify.com/artist/6D8B4iuwUVhFmYRcT1c6Tu), [DJ Oreia 074](https://open.spotify.com/artist/4FJcBY7bvXlzYambU6Ic80), [Fortuna Music Group](https://open.spotify.com/artist/3Vb4HjLqPjzIkbh3OCMHDJ) | [Ritmo Era Uma Vez](https://open.spotify.com/album/6M7i6VHiHGliZGCROBYyYn) | 2:35 |
+| 34 | [Ritmo Era Uma Vez](https://open.spotify.com/track/3GZfGZMwHkXFGTvRjCSXNb) | [MC VN Cria](https://open.spotify.com/artist/40LeQEFO0XM6PI09sYowjn), [MC BF](https://open.spotify.com/artist/6D8B4iuwUVhFmYRcT1c6Tu), [DJ Oreia 074](https://open.spotify.com/artist/4FJcBY7bvXlzYambU6Ic80), [Fortuna Music Group](https://open.spotify.com/artist/3Vb4HjLqPjzIkbh3OCMHDJ) | [Ritmo Era Uma Vez](https://open.spotify.com/album/6M7i6VHiHGliZGCROBYyYn) | 2:39 |
 | 35 | [Só Os Loucos Sabem](https://open.spotify.com/track/3nI0piSOxAik2RCpHGloB7) | [Charlie Brown Jr.](https://open.spotify.com/artist/1on7ZQ2pvgeQF4vmIA09x5) | [Camisa 10 joga bola até na chuva](https://open.spotify.com/album/0tbiBipiOorOAnL7XWFbgt) | 3:30 |
 | 36 | [Amor e Fé \- Acústico](https://open.spotify.com/track/6ZEKE3RR5EMhAMTJzjGOB6) | [Hungria](https://open.spotify.com/artist/0vLuOi2k62sHujIfplInlK) | [Amor e Fé \(Acústico\)](https://open.spotify.com/album/4CIryXJJ3KvTalvh2JdPzB) | 5:22 |
 | 37 | [SEQUÊNCIA FEITICEIRA](https://open.spotify.com/track/1JUmsSEfVwhdJCVBG83XGU) | [PEDRO SAMPAIO](https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1), [Mc Gw](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2), [Mc Jhey](https://open.spotify.com/artist/34giN3qeTOdgDSJIdtIMdm), [Mc Rodrigo do CN](https://open.spotify.com/artist/54bV1pHNm5h5EcEgMis1RC), [MC Nito](https://open.spotify.com/artist/0EOOwVUWdPElrXOJyKOiBw) | [SEQUÊNCIAS \#1](https://open.spotify.com/album/55dQeTyxDtzrixKmRhhG02) | 2:09 |

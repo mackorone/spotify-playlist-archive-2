@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXj0W55phbFm.md) - [plain]
 
 > The classic trumpet players in Jazz\. Cover: Miles Davis
 
-[Spotify](https://open.spotify.com/user/spotify) - 93,288 likes - 100 songs - 10 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 93,333 likes - 100 songs - 10 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -60,8 +60,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXj0W55phbFm.md) - [plain]
 | 50 | [High Towers](https://open.spotify.com/track/0LU5Zh4KkdZBv0H2ehLBPc) | [Clark Terry](https://open.spotify.com/artist/62xdwGEOLoGQxKUqoJusyU) | [The Happy Horns Of Clark Terry](https://open.spotify.com/album/3Q5uSq6wabddPquHhufrUU) | 3:48 |
 | 51 | [Organ Grinder](https://open.spotify.com/track/5taZCF2wNGymtrOpx6VZsu) | [Woody Shaw](https://open.spotify.com/artist/0yvEf1tqWWPiZu4ZbjyKGs) | [Woody III](https://open.spotify.com/album/24H0lq7ZAAcPcK5aYRpQq7) | 5:31 |
 | 52 | [Die Weisheit von Le Comte Lautréamont](https://open.spotify.com/track/1Z9Lk2lp9YYX8wH00qvY03) | [Tomasz Stańko](https://open.spotify.com/artist/65WFsTQhFYVqbovrVZAOd7), [Bobo Stenson](https://open.spotify.com/artist/4K2Ys4NwPXEYomQrKwAeZc), [Anders Jormin](https://open.spotify.com/artist/4GyvHXnvKDjmMjMQJmsOTy), [Tony Oxley](https://open.spotify.com/artist/38hAXjCbg6MlaUqFpdNB03) | [Leosia](https://open.spotify.com/album/3MwR2imlhLJiXVk7FPXmY4) | 6:07 |
-| 53 | [Smile \- Live](https://open.spotify.com/track/1Wj6woJQqEheCjZUWLBQU0) | [Enrico Rava](https://open.spotify.com/artist/0NLlZlYs28ClkYXasvqmjy), [The PM Jazz Lab](https://open.spotify.com/artist/20UxTDyauW76avunhJfElB) | [On The Dance Floor](https://open.spotify.com/album/6mAJVe56utc3J2yd0rTd9B) | 3:29 |
-| 54 | [Let It Ride](https://open.spotify.com/track/1iBzsbnJTL3RoWrv3zAXkE) | [Nicholas Payton](https://open.spotify.com/artist/3cwVFmQ6mcUoGR6ZvIPuZ4) | [Into the Blue](https://open.spotify.com/album/3sKFT6DFw4kMA5DxvhmRjL) | 7:28 |
+| 53 | [Let It Ride](https://open.spotify.com/track/1iBzsbnJTL3RoWrv3zAXkE) | [Nicholas Payton](https://open.spotify.com/artist/3cwVFmQ6mcUoGR6ZvIPuZ4) | [Into the Blue](https://open.spotify.com/album/3sKFT6DFw4kMA5DxvhmRjL) | 7:28 |
+| 54 | [Smile \- Live](https://open.spotify.com/track/1Wj6woJQqEheCjZUWLBQU0) | [Enrico Rava](https://open.spotify.com/artist/0NLlZlYs28ClkYXasvqmjy), [The PM Jazz Lab](https://open.spotify.com/artist/20UxTDyauW76avunhJfElB) | [On The Dance Floor](https://open.spotify.com/album/6mAJVe56utc3J2yd0rTd9B) | 3:29 |
 | 55 | [Candy](https://open.spotify.com/track/3N4OSnqWmWyJzfDWMNMS3n) | [Clark Terry](https://open.spotify.com/artist/62xdwGEOLoGQxKUqoJusyU) | [Daylight Express](https://open.spotify.com/album/2tmWCWVCAbeS7KwbqTiMsN) | 2:25 |
 | 56 | [Response \- Live](https://open.spotify.com/track/6VDrgdsSZ5Z42KAko100a0) | [Ambrose Akinmusire](https://open.spotify.com/artist/4ai53dgSBGhQwcFtGyY1bF) | [A Rift In Decorum: Live At The Village Vanguard](https://open.spotify.com/album/7JSvfznch1vfoMOJxd7zPb) | 5:37 |
 | 57 | [You're the Cream in My Coffee](https://open.spotify.com/track/7qknVmDKIi9ml9qhyatq8g) | [Cat Anderson & His Orchestra](https://open.spotify.com/artist/4XurbHWJ8ybBqnz9dcYT2Z), [Jimmy Jones](https://open.spotify.com/artist/0VKW7nrPpyh3PDmMUiZv9P), [Jimmy Cleveland](https://open.spotify.com/artist/6O7VJ0WMXn3zPa5X59iimd) | [Cat's in the Alley](https://open.spotify.com/album/2s5MexPafZuOxmXJSJhsI0) | 3:12 |

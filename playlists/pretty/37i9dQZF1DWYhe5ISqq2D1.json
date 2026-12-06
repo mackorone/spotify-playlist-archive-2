@@ -1,6 +1,6 @@
 {
   "description": "\u65e5\u672c\u306e\u30b7\u30f3\u30ac\u30fc\u30bd\u30f3\u30b0\u30e9\u30a4\u30bf\u30fc\u3092\u7279\u96c6\u3002Featuring Japanese Singer-Songwriters. Cover: Iga Nana",
-  "num_followers": 65839,
+  "num_followers": 65836,
   "original_name": "\u30b7\u30f3\u30ac\u30fc\u30bd\u30f3\u30b0\u30e9\u30a4\u30bf\u30fc Singer-Songwriter Japan",
   "owner": {
     "name": "Spotify",
@@ -715,22 +715,6 @@
     {
       "added_at": "2026-12-01 15:00:45",
       "album": {
-        "name": "LEGEND",
-        "url": "https://open.spotify.com/album/1r5ImJYEt3SwLrXZjQ7sZU"
-      },
-      "artists": [
-        {
-          "name": "CHANMINA",
-          "url": "https://open.spotify.com/artist/2vjeuQwzSP5ErC1S41gONX"
-        }
-      ],
-      "duration_ms": 218837,
-      "name": "LEGEND",
-      "url": "https://open.spotify.com/track/0o4IPlZSolVuJnJF7cKSgT"
-    },
-    {
-      "added_at": "2026-12-01 15:00:45",
-      "album": {
         "name": "\u30d0\u30d6\u30eb - Bubble",
         "url": "https://open.spotify.com/album/6ndrC8VMLmXj8W5ORtUO1B"
       },
@@ -743,6 +727,22 @@
       "duration_ms": 198080,
       "name": "\u30d0\u30d6\u30eb - Bubble",
       "url": "https://open.spotify.com/track/0czwFOJ6lZAcV0FgZOyKpa"
+    },
+    {
+      "added_at": "2026-12-01 15:00:45",
+      "album": {
+        "name": "\u751f\u304d\u308b",
+        "url": "https://open.spotify.com/album/2sjNYJII6ihvIeF88Nlwnr"
+      },
+      "artists": [
+        {
+          "name": "LANA",
+          "url": "https://open.spotify.com/artist/4dEHIhldHT2U8CMQ6nNgDT"
+        }
+      ],
+      "duration_ms": 175777,
+      "name": "\u751f\u304d\u308b",
+      "url": "https://open.spotify.com/track/6zQmv0NOvfmlLs1PnHQGr0"
     },
     {
       "added_at": "2026-12-01 15:00:45",
@@ -763,18 +763,34 @@
     {
       "added_at": "2026-12-01 15:00:45",
       "album": {
-        "name": "\u751f\u304d\u308b",
-        "url": "https://open.spotify.com/album/2sjNYJII6ihvIeF88Nlwnr"
+        "name": "LEGEND",
+        "url": "https://open.spotify.com/album/1r5ImJYEt3SwLrXZjQ7sZU"
       },
       "artists": [
         {
-          "name": "LANA",
-          "url": "https://open.spotify.com/artist/4dEHIhldHT2U8CMQ6nNgDT"
+          "name": "CHANMINA",
+          "url": "https://open.spotify.com/artist/2vjeuQwzSP5ErC1S41gONX"
         }
       ],
-      "duration_ms": 175777,
-      "name": "\u751f\u304d\u308b",
-      "url": "https://open.spotify.com/track/6zQmv0NOvfmlLs1PnHQGr0"
+      "duration_ms": 218837,
+      "name": "LEGEND",
+      "url": "https://open.spotify.com/track/0o4IPlZSolVuJnJF7cKSgT"
+    },
+    {
+      "added_at": "2026-12-01 15:00:45",
+      "album": {
+        "name": "LOST",
+        "url": "https://open.spotify.com/album/0MzeVNFK9IxQkBsI6Pwmgz"
+      },
+      "artists": [
+        {
+          "name": "Maya",
+          "url": "https://open.spotify.com/artist/3hYoE1ytUckiWOUW0HHgm4"
+        }
+      ],
+      "duration_ms": 221930,
+      "name": "LOST",
+      "url": "https://open.spotify.com/track/3i73Krs2ss4MpLkiuo3jiw"
     },
     {
       "added_at": "2026-12-01 15:00:45",
@@ -811,22 +827,6 @@
     {
       "added_at": "2026-12-01 15:00:45",
       "album": {
-        "name": "LOST",
-        "url": "https://open.spotify.com/album/0MzeVNFK9IxQkBsI6Pwmgz"
-      },
-      "artists": [
-        {
-          "name": "Maya",
-          "url": "https://open.spotify.com/artist/3hYoE1ytUckiWOUW0HHgm4"
-        }
-      ],
-      "duration_ms": 221930,
-      "name": "LOST",
-      "url": "https://open.spotify.com/track/3i73Krs2ss4MpLkiuo3jiw"
-    },
-    {
-      "added_at": "2026-12-01 15:00:45",
-      "album": {
         "name": "\u3072\u3068\u3072\u3089",
         "url": "https://open.spotify.com/album/6bvqkbS0z1yQlpERbRoUVi"
       },
@@ -859,22 +859,6 @@
     {
       "added_at": "2026-12-01 15:00:45",
       "album": {
-        "name": "\u30b5\u30f3\u30c0\u30fc\u30dc\u30eb\u30c8",
-        "url": "https://open.spotify.com/album/43VFHCMHiaQM6Vk1JTkdtr"
-      },
-      "artists": [
-        {
-          "name": "Yuuri",
-          "url": "https://open.spotify.com/artist/0ixzjrK1wkN2zWBXt3VW3W"
-        }
-      ],
-      "duration_ms": 222747,
-      "name": "\u5e78\u305b\u306b\u3064\u3044\u3066\u3001\u50d5\u304c\u8003\u3048\u305f\u3053\u3068",
-      "url": "https://open.spotify.com/track/4f0swjS3zCqcaue7MpYyrN"
-    },
-    {
-      "added_at": "2026-12-01 15:00:45",
-      "album": {
         "name": "\u30c1\u30e7\u30b3\u6469\u8a36\u4e0d\u601d\u8b70",
         "url": "https://open.spotify.com/album/1q0DCZHUVnVYCjAjC09rKm"
       },
@@ -887,6 +871,22 @@
       "duration_ms": 145293,
       "name": "\u30c1\u30e7\u30b3\u6469\u8a36\u4e0d\u601d\u8b70",
       "url": "https://open.spotify.com/track/2QhcDHMTl3HjhwThOTdFUK"
+    },
+    {
+      "added_at": "2026-12-01 15:00:45",
+      "album": {
+        "name": "\u30b5\u30f3\u30c0\u30fc\u30dc\u30eb\u30c8",
+        "url": "https://open.spotify.com/album/43VFHCMHiaQM6Vk1JTkdtr"
+      },
+      "artists": [
+        {
+          "name": "Yuuri",
+          "url": "https://open.spotify.com/artist/0ixzjrK1wkN2zWBXt3VW3W"
+        }
+      ],
+      "duration_ms": 222747,
+      "name": "\u5e78\u305b\u306b\u3064\u3044\u3066\u3001\u50d5\u304c\u8003\u3048\u305f\u3053\u3068",
+      "url": "https://open.spotify.com/track/4f0swjS3zCqcaue7MpYyrN"
     },
     {
       "added_at": "2026-12-01 15:00:45",
@@ -943,22 +943,6 @@
     {
       "added_at": "2026-12-01 15:00:45",
       "album": {
-        "name": "ONE (not lonely)",
-        "url": "https://open.spotify.com/album/6WcBBzMbDLQJN01XTLNvuq"
-      },
-      "artists": [
-        {
-          "name": "HIRAIDAI",
-          "url": "https://open.spotify.com/artist/7JthQ6zwNzfxRfIEjp6wUs"
-        }
-      ],
-      "duration_ms": 193222,
-      "name": "ONE (not lonely)",
-      "url": "https://open.spotify.com/track/2P5IWgdG5u1VBiPnk1zauz"
-    },
-    {
-      "added_at": "2026-12-01 15:00:45",
-      "album": {
         "name": "\u30c8\u30f3\u30c1\u30f3\u30ab\u30f3",
         "url": "https://open.spotify.com/album/1sVNnZh50bIY2KXPpQRzxp"
       },
@@ -971,6 +955,22 @@
       "duration_ms": 210758,
       "name": "\u30c8\u30f3\u30c1\u30f3\u30ab\u30f3",
       "url": "https://open.spotify.com/track/5Qtm8HQJjMvVMYpZtvuo94"
+    },
+    {
+      "added_at": "2026-12-01 15:00:45",
+      "album": {
+        "name": "ONE (not lonely)",
+        "url": "https://open.spotify.com/album/6WcBBzMbDLQJN01XTLNvuq"
+      },
+      "artists": [
+        {
+          "name": "HIRAIDAI",
+          "url": "https://open.spotify.com/artist/7JthQ6zwNzfxRfIEjp6wUs"
+        }
+      ],
+      "duration_ms": 193222,
+      "name": "ONE (not lonely)",
+      "url": "https://open.spotify.com/track/2P5IWgdG5u1VBiPnk1zauz"
     },
     {
       "added_at": "2026-12-01 15:00:45",
@@ -1023,22 +1023,6 @@
     {
       "added_at": "2026-12-01 15:00:45",
       "album": {
-        "name": "abyss in the world",
-        "url": "https://open.spotify.com/album/6p5nuvaCsrspKOkDsn3yPw"
-      },
-      "artists": [
-        {
-          "name": "Eve",
-          "url": "https://open.spotify.com/artist/58oPVy7oihAEXE0Ott6JOf"
-        }
-      ],
-      "duration_ms": 235173,
-      "name": "abyss in the world",
-      "url": "https://open.spotify.com/track/7g0px70vi7BKiSyZcBre2Y"
-    },
-    {
-      "added_at": "2026-12-01 15:00:45",
-      "album": {
         "name": "last YOUNG",
         "url": "https://open.spotify.com/album/3RdiFpu4iqPdWoaLIp9seL"
       },
@@ -1051,6 +1035,22 @@
       "duration_ms": 180571,
       "name": "\u6c17\u5206",
       "url": "https://open.spotify.com/track/1893MbwDhWZibLxau0K1xq"
+    },
+    {
+      "added_at": "2026-12-01 15:00:45",
+      "album": {
+        "name": "abyss in the world",
+        "url": "https://open.spotify.com/album/6p5nuvaCsrspKOkDsn3yPw"
+      },
+      "artists": [
+        {
+          "name": "Eve",
+          "url": "https://open.spotify.com/artist/58oPVy7oihAEXE0Ott6JOf"
+        }
+      ],
+      "duration_ms": 235173,
+      "name": "abyss in the world",
+      "url": "https://open.spotify.com/track/7g0px70vi7BKiSyZcBre2Y"
     },
     {
       "added_at": "2026-12-01 15:00:45",
@@ -1311,22 +1311,6 @@
     {
       "added_at": "2026-12-01 15:00:45",
       "album": {
-        "name": "Mermaid",
-        "url": "https://open.spotify.com/album/0pyLvKAdx8f1z9e2jn6IZw"
-      },
-      "artists": [
-        {
-          "name": "Shota Shimizu",
-          "url": "https://open.spotify.com/artist/2ZjWbNQAjL74Pf4aqikIz2"
-        }
-      ],
-      "duration_ms": 225466,
-      "name": "Mermaid",
-      "url": "https://open.spotify.com/track/5cBCZnbiATTl73p2UEi3T8"
-    },
-    {
-      "added_at": "2026-12-01 15:00:45",
-      "album": {
         "name": "\u30c8\u30e9\u30a4\u30a2\u30f3\u30b0\u30eb",
         "url": "https://open.spotify.com/album/0SqbHQ3SlC2BggRyKhoBq7"
       },
@@ -1339,6 +1323,22 @@
       "duration_ms": 272746,
       "name": "\u30c8\u30e9\u30a4\u30a2\u30f3\u30b0\u30eb",
       "url": "https://open.spotify.com/track/2RLCkB2AVuZx6lOyIQqu9D"
+    },
+    {
+      "added_at": "2026-12-01 15:00:45",
+      "album": {
+        "name": "Mermaid",
+        "url": "https://open.spotify.com/album/0pyLvKAdx8f1z9e2jn6IZw"
+      },
+      "artists": [
+        {
+          "name": "Shota Shimizu",
+          "url": "https://open.spotify.com/artist/2ZjWbNQAjL74Pf4aqikIz2"
+        }
+      ],
+      "duration_ms": 225466,
+      "name": "Mermaid",
+      "url": "https://open.spotify.com/track/5cBCZnbiATTl73p2UEi3T8"
     },
     {
       "added_at": "2026-12-01 15:00:45",
@@ -1363,22 +1363,6 @@
     {
       "added_at": "2026-12-01 15:00:45",
       "album": {
-        "name": "\u308f\u305f\u3057\u306e\u5e78\u305b\u306a\u7d50\u5a5a EP",
-        "url": "https://open.spotify.com/album/2qAnlGmxRnXXwqiGXDYKtA"
-      },
-      "artists": [
-        {
-          "name": "Riria.",
-          "url": "https://open.spotify.com/artist/1J6OD7vLbjEuFVgVRlusmS"
-        }
-      ],
-      "duration_ms": 212705,
-      "name": "\u5e78\u305b\u3067\u6d99\u304c\u51fa\u308b\u306e\u306f\u3002",
-      "url": "https://open.spotify.com/track/5ejGLMzqvaK1diWirAoDeY"
-    },
-    {
-      "added_at": "2026-12-01 15:00:45",
-      "album": {
         "name": "\u60b2\u3057\u307f\u3055\u3048\u5927\u4eba\u3073\u3066",
         "url": "https://open.spotify.com/album/6798zg7VFRj5ElSQkoJTdj"
       },
@@ -1391,6 +1375,22 @@
       "duration_ms": 290960,
       "name": "\u9752\u5e74\u306e\u6c38\u9060",
       "url": "https://open.spotify.com/track/7tDbaIDHZmshVYF3ydW7zZ"
+    },
+    {
+      "added_at": "2026-12-01 15:00:45",
+      "album": {
+        "name": "\u308f\u305f\u3057\u306e\u5e78\u305b\u306a\u7d50\u5a5a EP",
+        "url": "https://open.spotify.com/album/2qAnlGmxRnXXwqiGXDYKtA"
+      },
+      "artists": [
+        {
+          "name": "Riria.",
+          "url": "https://open.spotify.com/artist/1J6OD7vLbjEuFVgVRlusmS"
+        }
+      ],
+      "duration_ms": 212705,
+      "name": "\u5e78\u305b\u3067\u6d99\u304c\u51fa\u308b\u306e\u306f\u3002",
+      "url": "https://open.spotify.com/track/5ejGLMzqvaK1diWirAoDeY"
     },
     {
       "added_at": "2026-12-01 15:00:45",
@@ -1539,18 +1539,22 @@
     {
       "added_at": "2026-12-01 15:00:45",
       "album": {
-        "name": "Made of Glass",
-        "url": "https://open.spotify.com/album/0uVgcnVehPQxQAEoxo5jXV"
+        "name": "My Home",
+        "url": "https://open.spotify.com/album/4EvV9giGx7TnBSKggCFKwE"
       },
       "artists": [
         {
-          "name": "milet",
-          "url": "https://open.spotify.com/artist/45ft4DyTCEJfQwTBHXpdhM"
+          "name": "\u8309\u3072\u308b",
+          "url": "https://open.spotify.com/artist/5bWP5BvE7omi0VcYqs2S5R"
+        },
+        {
+          "name": "Glenn Yong",
+          "url": "https://open.spotify.com/artist/30OV13xhfDuLD5dIMT3GNA"
         }
       ],
-      "duration_ms": 252680,
-      "name": "Christmas Eve",
-      "url": "https://open.spotify.com/track/2gFSwfK1smPgeXWiZ45p7C"
+      "duration_ms": 265519,
+      "name": "My Home",
+      "url": "https://open.spotify.com/track/6tVbSlML7j3fpbFEgRKQOx"
     },
     {
       "added_at": "2026-12-01 15:00:45",
@@ -1567,6 +1571,22 @@
       "duration_ms": 210842,
       "name": "\u30e9\u30c3\u30ad\u30fc",
       "url": "https://open.spotify.com/track/2nqgcGVlHKjCgVf7s2AD1d"
+    },
+    {
+      "added_at": "2026-12-01 15:00:45",
+      "album": {
+        "name": "Made of Glass",
+        "url": "https://open.spotify.com/album/0uVgcnVehPQxQAEoxo5jXV"
+      },
+      "artists": [
+        {
+          "name": "milet",
+          "url": "https://open.spotify.com/artist/45ft4DyTCEJfQwTBHXpdhM"
+        }
+      ],
+      "duration_ms": 252680,
+      "name": "Christmas Eve",
+      "url": "https://open.spotify.com/track/2gFSwfK1smPgeXWiZ45p7C"
     },
     {
       "added_at": "2026-12-01 15:00:45",
@@ -1599,22 +1619,6 @@
       "duration_ms": 216888,
       "name": "L\u3068R",
       "url": "https://open.spotify.com/track/6Ln2ObReA3U9sKd3ccikz7"
-    },
-    {
-      "added_at": "2026-12-01 15:00:45",
-      "album": {
-        "name": "\u604b\u306e\u3064\u3065\u304d",
-        "url": "https://open.spotify.com/album/6xFWcfVwaQYihZD6uT6lpr"
-      },
-      "artists": [
-        {
-          "name": "\u821f\u6d25\u771f\u7fd4",
-          "url": "https://open.spotify.com/artist/01O1K2of8wkNZJhWRlRFcT"
-        }
-      ],
-      "duration_ms": 232666,
-      "name": "\u604b\u306e\u3064\u3065\u304d",
-      "url": "https://open.spotify.com/track/3KCFS9OPt7r0u0vGdBZYHQ"
     }
   ],
   "unique_name": "\u30b7\u30f3\u30ac\u30fc\u30bd\u30f3\u30b0\u30e9\u30a4\u30bf\u30fc Singer-Songwriter Japan",

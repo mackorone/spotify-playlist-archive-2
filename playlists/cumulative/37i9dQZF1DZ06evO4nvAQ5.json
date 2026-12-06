@@ -114,7 +114,7 @@
       ],
       "date_added": "2025-06-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 199516,
       "name": "Beautiful Woman",
       "url": "https://open.spotify.com/track/1V9QhVxsxYG73V4At6Q0CB"
@@ -1656,6 +1656,24 @@
       "duration_ms": 248000,
       "name": "She Give Me Lovin' (feat. Tarrus Riley)",
       "url": "https://open.spotify.com/track/2AJstU80Ozz83FIWBYlNSr"
+    },
+    {
+      "album": {
+        "name": "Show Me",
+        "url": "https://open.spotify.com/album/0LiDkpcRolnxSvcrO0TiYb"
+      },
+      "artists": [
+        {
+          "name": "J Boog",
+          "url": "https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178225,
+      "name": "Show Me",
+      "url": "https://open.spotify.com/track/0LN3XZc0hVVNMhqaV1LpRo"
     },
     {
       "album": {

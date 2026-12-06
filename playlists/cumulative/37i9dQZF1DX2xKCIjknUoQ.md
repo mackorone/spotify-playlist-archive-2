@@ -8,7 +8,7 @@
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
-| ["Si" n'existe pas](https://open.spotify.com/track/2tQ04drYkyrj2l6GpsP11W) | [AqME](https://open.spotify.com/artist/37P7yznrsIGSfuGOzmmt26) | [Sombres efforts \(15ème anniversaire\)](https://open.spotify.com/album/7DYWcpEpNWDd3qXCoByhTt) | 4:16 | 2025-11-13 |  |
+| ["Si" n'existe pas](https://open.spotify.com/track/2tQ04drYkyrj2l6GpsP11W) | [AqME](https://open.spotify.com/artist/37P7yznrsIGSfuGOzmmt26) | [Sombres efforts \(15ème anniversaire\)](https://open.spotify.com/album/7DYWcpEpNWDd3qXCoByhTt) | 4:16 | 2025-11-13 | 2026-12-06 |
 | [1000 Moi\-même](https://open.spotify.com/track/78FoiGR1ca78sN0KeQvYvq) | [Deportivo](https://open.spotify.com/artist/7k8b9tyD9a0WEoPgidHrGK) | [Parmi Eux](https://open.spotify.com/album/4hTfu8ttvLuVzVaJ41EU4a) | 2:10 | 2022-10-14 | 2024-04-16 |
 | [100ème étage](https://open.spotify.com/track/3i6ihEM4WReGBgqWt37nC4) | [Vegastar](https://open.spotify.com/artist/6fSUhUQeYqS6VUFA3Pv8ox) | [Un nouvel orage](https://open.spotify.com/album/6o9M7uzvmnjiGiOzsDOKVE) | 3:36 | 2025-11-13 | 2026-11-23 |
 | [A Tout Moment La Rue](https://open.spotify.com/track/2JRM4lfA094lLCfv2cYcPP) | [Eiffel](https://open.spotify.com/artist/5IiWXFMbz2luGGkdzSBNhJ) | [A Tout Moment](https://open.spotify.com/album/4fZ1VIBKVbaAZNSI9uBhPi) | 4:29 | 2022-10-14 | 2024-06-25 |
@@ -24,7 +24,7 @@
 | [Ding Dang Dong \(Ringing at Your Bell\)](https://open.spotify.com/track/5SMv636dHIy8h1TXjoboue) | [Les Rita Mitsouko](https://open.spotify.com/artist/7CdlYgtOoxBtNjuDeIxSPM) | [Variéty](https://open.spotify.com/album/0tjC4Z1dqSoWZ22pA4zSZL) | 3:39 | 2022-10-14 |  |
 | [Dis\-moi](https://open.spotify.com/track/1J6BxOelSaHWKwW9GUvL8s) | [BB Brunes](https://open.spotify.com/artist/4tHeypFR25Cnx83nuHhrud) | [Blonde comme moi \(Edition Deluxe\)](https://open.spotify.com/album/5LDvJDi17Xryslp6pnBZIT) | 2:24 | 2022-10-14 | 2024-04-19 |
 | [Dis\-moi encore que tu m'aimes](https://open.spotify.com/track/7vyAq4J0ca56TYWQMN727O) | [Gaëtan Roussel](https://open.spotify.com/artist/2FDsdMev4pzIXwoJGXi9zf) | [Ginger](https://open.spotify.com/album/7vgcS252HYgC1kVxRJqUTp) | 3:08 | 2022-10-14 |  |
-| [Divine excuse](https://open.spotify.com/track/0e5gaFZGe4hYscBzPBlc80) | [Pleymo](https://open.spotify.com/artist/5prz4Rf3RVDOFpBWrtUfKC) | [Rock](https://open.spotify.com/album/0XIipB9fUUu9aQ9W3U8CHk) | 3:30 | 2025-11-13 | 2026-08-11 |
+| [Divine excuse](https://open.spotify.com/track/0e5gaFZGe4hYscBzPBlc80) | [Pleymo](https://open.spotify.com/artist/5prz4Rf3RVDOFpBWrtUfKC) | [Rock](https://open.spotify.com/album/0XIipB9fUUu9aQ9W3U8CHk) | 3:30 | 2025-11-13 |  |
 | [Droit Dans Le Soleil](https://open.spotify.com/track/4rpeOY4yFkKFcImfFxZqqu) | [Detroit](https://open.spotify.com/artist/4t5BWOtBj0BZwYlntlKKDj) | [Horizons](https://open.spotify.com/album/5NAlRXuJEAqDjuYlzuGewb) | 3:24 | 2022-10-14 | 2026-03-05 |
 | [Du courage](https://open.spotify.com/track/3hRk4KJ2m6Xy3PU2vAH4fz) | [La Grande Sophie](https://open.spotify.com/artist/76IqDKTydgWzyIuNpUD3Jg) | [Et Si C'Etait Moi](https://open.spotify.com/album/0ay1TfTJyalcp5AUUoEaAK) | 3:36 | 2022-10-14 | 2024-04-19 |
 | [Elle m'a dit](https://open.spotify.com/track/631aobaJggPYE0nIh3mo2t) | [Cali](https://open.spotify.com/artist/1ULXG4gd6YSvdjuFBJ6sAA) | [L'amour Parfait](https://open.spotify.com/album/1wDIEUmo5UDNuC7TkgCMCX) | 3:33 | 2022-10-14 |  |

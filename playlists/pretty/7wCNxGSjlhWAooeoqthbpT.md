@@ -1,10 +1,10 @@
 pretty - [cumulative](/playlists/cumulative/7wCNxGSjlhWAooeoqthbpT.md) - [plain](/playlists/plain/7wCNxGSjlhWAooeoqthbpT) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/7wCNxGSjlhWAooeoqthbpT)
 
-### [ E \- LIST](https://open.spotify.com/playlist/7wCNxGSjlhWAooeoqthbpT)
+### [EPIC VIBES](https://open.spotify.com/playlist/7wCNxGSjlhWAooeoqthbpT)
 
-> Vibe out with Epic's latest releases here on the &quot;E\-LIST&quot; cover: Molly Santana
+> Vibe out with Epic's latest releases here\. Cover: Molly Santana
 
-[Epic Records](https://open.spotify.com/user/epicrecords) - 7,665 likes - 55 songs - 2 hr 50 min
+[Epic Records](https://open.spotify.com/user/epicrecords) - 7,657 likes - 55 songs - 2 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -64,4 +64,4 @@ pretty - [cumulative](/playlists/cumulative/7wCNxGSjlhWAooeoqthbpT.md) - [plain]
 | 54 | [Buy What U Want](https://open.spotify.com/track/2DEIPMzcyKZ45YYYPZl4WC) | [Black Fortune](https://open.spotify.com/artist/5kEIoxHSPy9qHJqgR2Ng5Z), [BIA](https://open.spotify.com/artist/6veh5zbFpm31XsPdjBgPER) | [Buy What U Want](https://open.spotify.com/album/0vUKTBr1GMhIk96Ndhml1h) | 3:47 |
 | 55 | [OUT THE MUD](https://open.spotify.com/track/7kqOokXEFJ6DpdQVo4GGGN) | [Jamie Ray](https://open.spotify.com/artist/08sIoHx2vZUsqaWtoVHHo2) | [COUNTRY TRAP \(Deluxe\)](https://open.spotify.com/album/4D7i0c1SBoA57fyLmLhm8z) | 2:27 |
 
-Snapshot ID: `AAAKJ56PPqgz9CdjBziHmLlXkFKkaT0e`
+Snapshot ID: `AAAKKG4jyuEtvETJCt2qQo1Kms1Fzr14`

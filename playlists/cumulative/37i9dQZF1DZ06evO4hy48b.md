@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-93 songs - 4 hr 40 min
+94 songs - 4 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -75,6 +75,7 @@
 | [Ni Una Más](https://open.spotify.com/track/7aogFQAg0TrYKwGHurgNPg) | [Aitana](https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25) | [Ni Una Más](https://open.spotify.com/album/07qDUnbnhjLruMXRxa5PsU) | 3:28 | 2023-11-10 | 2025-06-01 |
 | [No Puedo Vivir Sin Ti \- Operación Triunfo 2017](https://open.spotify.com/track/4HlNDiuC5IPGLWmQ2CbWcr) | [Cepeda](https://open.spotify.com/artist/5AMBCoLbNgVCbA3XYMRlks), [Aitana](https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25) | [No Puedo Vivir Sin Ti \(Operación Triunfo 2017\)](https://open.spotify.com/album/655TqYA6KhV9Kj5wUYWLxW) | 2:53 | 2024-05-12 | 2024-07-17 |
 | [NO TE HAS IDO Y YA TE EXTRAÑO](https://open.spotify.com/track/5XJIXRAM4ivaOitRM4NuE4) | [Aitana](https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25) | [11 RAZONES](https://open.spotify.com/album/0e1CKKCDX94OvUk79Zlr9D) | 3:30 | 2023-12-14 |  |
+| [Not Giving Up On Us](https://open.spotify.com/track/0qGaIVgJ1dzxyu03EEHv2a) | [Martin Garrix](https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ), [Aitana](https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25) | [Not Giving Up On Us](https://open.spotify.com/album/72HWLg50GDyo1xEBYxYajK) | 3:45 | 2026-12-06 |  |
 | [Oasis](https://open.spotify.com/track/1bU795MH97xqMytiTzvHdI) | [Aitana](https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25) | [La Última \(Banda Sonora Original\)](https://open.spotify.com/album/2K8Jw6BgO5befV6LSdYXur) | 2:56 | 2023-11-10 | 2024-12-25 |
 | [Otra Noche Sin Ti](https://open.spotify.com/track/4BxhletWAW1R6ulhiCz3gw) | [Aitana](https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25) | [alpha](https://open.spotify.com/album/7itZH9cqWCweOqCGsjWlLx) | 1:34 | 2023-11-10 | 2023-12-14 |
 | [Otra Vez](https://open.spotify.com/track/23sXtu1mNhQwZCCSyvwZCc) | [Aitana](https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25) | [Otra Vez](https://open.spotify.com/album/1DfewrrMbOAybrEzqKalG4) | 2:35 | 2023-11-10 | 2025-06-01 |

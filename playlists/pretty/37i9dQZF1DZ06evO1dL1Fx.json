@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 5629,
+  "num_followers": 5632,
   "original_name": "This Is Ola Gjeilo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAADIySh/z4kjJLiGvFeW9KhY",
+  "snapshot_id": "axICgAAAAACtKDsskb8ylwLJlYpakX/j",
   "tracks": [
     {
       "added_at": null,
@@ -163,22 +163,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Seasons",
-        "url": "https://open.spotify.com/album/5wXv0fuobRh6ZzrJvuHveh"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 165026,
-      "name": "Summer",
-      "url": "https://open.spotify.com/track/0Yhq08cXMbcH7tm89EIB2P"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Winter Songs",
         "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
       },
@@ -203,8 +187,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Before Dawn",
-        "url": "https://open.spotify.com/album/2Xt4Nhtd0VA6J1bUanRVj6"
+        "name": "Seasons",
+        "url": "https://open.spotify.com/album/5wXv0fuobRh6ZzrJvuHveh"
       },
       "artists": [
         {
@@ -212,9 +196,9 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 251560,
-      "name": "Before Dawn",
-      "url": "https://open.spotify.com/track/5YZHOENY8KssNQObXoMPy3"
+      "duration_ms": 165026,
+      "name": "Summer",
+      "url": "https://open.spotify.com/track/0Yhq08cXMbcH7tm89EIB2P"
     },
     {
       "added_at": null,
@@ -243,8 +227,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Spring (Ambient Mix)",
-        "url": "https://open.spotify.com/album/4gkjKuW0ijEkJZhokQCTJs"
+        "name": "Before Dawn",
+        "url": "https://open.spotify.com/album/2Xt4Nhtd0VA6J1bUanRVj6"
       },
       "artists": [
         {
@@ -252,9 +236,9 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 163000,
-      "name": "Spring - Ambient Mix",
-      "url": "https://open.spotify.com/track/0dH7jBey84D2tcTtPfSq2b"
+      "duration_ms": 251560,
+      "name": "Before Dawn",
+      "url": "https://open.spotify.com/track/5YZHOENY8KssNQObXoMPy3"
     },
     {
       "added_at": null,
@@ -275,8 +259,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "4am feeling",
-        "url": "https://open.spotify.com/album/6URUq1pOo7FVUTCIO2xkSk"
+        "name": "Spring (Ambient Mix)",
+        "url": "https://open.spotify.com/album/4gkjKuW0ijEkJZhokQCTJs"
       },
       "artists": [
         {
@@ -284,9 +268,9 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 180813,
-      "name": "4am feeling",
-      "url": "https://open.spotify.com/track/0hYaiWcaYmFx6Blaa6tGwn"
+      "duration_ms": 163000,
+      "name": "Spring - Ambient Mix",
+      "url": "https://open.spotify.com/track/0dH7jBey84D2tcTtPfSq2b"
     },
     {
       "added_at": null,
@@ -311,6 +295,22 @@
       "duration_ms": 166000,
       "name": "Dawn",
       "url": "https://open.spotify.com/track/3IkF0kp8biS7hiURt6aqwL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "4am feeling",
+        "url": "https://open.spotify.com/album/6URUq1pOo7FVUTCIO2xkSk"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 180813,
+      "name": "4am feeling",
+      "url": "https://open.spotify.com/track/0hYaiWcaYmFx6Blaa6tGwn"
     },
     {
       "added_at": null,
@@ -367,22 +367,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "ordinary moments",
-        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 134080,
-      "name": "the eternal sky",
-      "url": "https://open.spotify.com/track/19jckEwX7daDz1LfBSGWhw"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Winter Songs",
         "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
       },
@@ -403,6 +387,22 @@
       "duration_ms": 278560,
       "name": "Across The Vast, Eternal Sky",
       "url": "https://open.spotify.com/track/3OUNB3V7H1XmiWqGoRHFwv"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "ordinary moments",
+        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 134080,
+      "name": "the eternal sky",
+      "url": "https://open.spotify.com/track/19jckEwX7daDz1LfBSGWhw"
     },
     {
       "added_at": null,
@@ -463,30 +463,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Spheres (Ambient Mix)",
-        "url": "https://open.spotify.com/album/1IzQgElbT1QJRjMI8KrMrV"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "Tenebrae",
-          "url": "https://open.spotify.com/artist/0vUnn6Eje2O5yxEj35touD"
-        },
-        {
-          "name": "The Chamber Orchestra Of London",
-          "url": "https://open.spotify.com/artist/2IS9rTtWwEfUEY4u3mecIT"
-        }
-      ],
-      "duration_ms": 198400,
-      "name": "The Spheres - Ambient Mix",
-      "url": "https://open.spotify.com/track/7hvW3ZVzAP47Lb1doqYRtD"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Winter Songs",
         "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
       },
@@ -507,6 +483,30 @@
       "duration_ms": 205973,
       "name": "The Rose II",
       "url": "https://open.spotify.com/track/2WZFATvI3w5MAO7bLg5uD4"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Spheres (Ambient Mix)",
+        "url": "https://open.spotify.com/album/1IzQgElbT1QJRjMI8KrMrV"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "Tenebrae",
+          "url": "https://open.spotify.com/artist/0vUnn6Eje2O5yxEj35touD"
+        },
+        {
+          "name": "The Chamber Orchestra Of London",
+          "url": "https://open.spotify.com/artist/2IS9rTtWwEfUEY4u3mecIT"
+        }
+      ],
+      "duration_ms": 198400,
+      "name": "The Spheres - Ambient Mix",
+      "url": "https://open.spotify.com/track/7hvW3ZVzAP47Lb1doqYRtD"
     },
     {
       "added_at": null,
@@ -563,22 +563,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Stone Rose",
-        "url": "https://open.spotify.com/album/4kqRhDdYurE1FlcTvgHl0j"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 180853,
-      "name": "Madison",
-      "url": "https://open.spotify.com/track/6bq8VAGmvWxpIjtYXjxofC"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "DAWN",
         "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
       },
@@ -591,6 +575,22 @@
       "duration_ms": 154040,
       "name": "Sun Prelude",
       "url": "https://open.spotify.com/track/5VJix7aMu82yXUNNXIu6Ov"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Stone Rose",
+        "url": "https://open.spotify.com/album/4kqRhDdYurE1FlcTvgHl0j"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 180853,
+      "name": "Madison",
+      "url": "https://open.spotify.com/track/6bq8VAGmvWxpIjtYXjxofC"
     },
     {
       "added_at": null,

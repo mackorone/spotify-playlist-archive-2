@@ -1,6 +1,6 @@
 {
   "description": "Throw your lighters in the air and wave them like you don't care. Cover: Guns N' Roses",
-  "num_followers": 1581224,
+  "num_followers": 1581361,
   "original_name": "Heavy Ballads",
   "owner": {
     "name": "Spotify",
@@ -1507,6 +1507,38 @@
     {
       "added_at": "2026-01-09 05:00:22",
       "album": {
+        "name": "The World Needs a Hero",
+        "url": "https://open.spotify.com/album/5YFrdrFUHGgAvK8iXFxULa"
+      },
+      "artists": [
+        {
+          "name": "Megadeth",
+          "url": "https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf"
+        }
+      ],
+      "duration_ms": 268706,
+      "name": "Promises",
+      "url": "https://open.spotify.com/track/0kAocIIQ0FP9NIKASAjVH5"
+    },
+    {
+      "added_at": "2026-01-09 05:00:22",
+      "album": {
+        "name": "The Great Radio Controversy",
+        "url": "https://open.spotify.com/album/5Y03sZXKSFliRU3S3jn3tW"
+      },
+      "artists": [
+        {
+          "name": "Tesla",
+          "url": "https://open.spotify.com/artist/0dgnITyIAN4NrmUVisvxHU"
+        }
+      ],
+      "duration_ms": 323360,
+      "name": "Love Song",
+      "url": "https://open.spotify.com/track/43Rqj6NQ8yaoptYcN66UT6"
+    },
+    {
+      "added_at": "2026-01-09 05:00:22",
+      "album": {
         "name": "Worlds Collide",
         "url": "https://open.spotify.com/album/0rr0bj60VA1iBM0T6s34mL"
       },
@@ -1575,22 +1607,6 @@
     {
       "added_at": "2026-01-09 05:00:22",
       "album": {
-        "name": "The World Needs a Hero",
-        "url": "https://open.spotify.com/album/5YFrdrFUHGgAvK8iXFxULa"
-      },
-      "artists": [
-        {
-          "name": "Megadeth",
-          "url": "https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf"
-        }
-      ],
-      "duration_ms": 268706,
-      "name": "Promises",
-      "url": "https://open.spotify.com/track/0kAocIIQ0FP9NIKASAjVH5"
-    },
-    {
-      "added_at": "2026-01-09 05:00:22",
-      "album": {
         "name": "The Time of the Oath",
         "url": "https://open.spotify.com/album/5hx4UkhFj4gaUA0mjNr9D4"
       },
@@ -1607,18 +1623,18 @@
     {
       "added_at": "2026-01-09 05:00:22",
       "album": {
-        "name": "The Great Radio Controversy",
-        "url": "https://open.spotify.com/album/5Y03sZXKSFliRU3S3jn3tW"
+        "name": "Apocalyptica",
+        "url": "https://open.spotify.com/album/6gWLb5vcuUzWzPli9ubIX4"
       },
       "artists": [
         {
-          "name": "Tesla",
-          "url": "https://open.spotify.com/artist/0dgnITyIAN4NrmUVisvxHU"
+          "name": "Apocalyptica",
+          "url": "https://open.spotify.com/artist/4Lm0pUvmisUHMdoky5ch2I"
         }
       ],
-      "duration_ms": 323360,
-      "name": "Love Song",
-      "url": "https://open.spotify.com/track/43Rqj6NQ8yaoptYcN66UT6"
+      "duration_ms": 333013,
+      "name": "Farewell",
+      "url": "https://open.spotify.com/track/7b71VGiqL6DdpzCyaaJEaD"
     },
     {
       "added_at": "2026-01-09 05:00:22",
@@ -1635,22 +1651,6 @@
       "duration_ms": 313693,
       "name": "Wind Of Change",
       "url": "https://open.spotify.com/track/4YJ4n7DsZhR5hrnsMfn6zV"
-    },
-    {
-      "added_at": "2026-01-09 05:00:22",
-      "album": {
-        "name": "Apocalyptica",
-        "url": "https://open.spotify.com/album/6gWLb5vcuUzWzPli9ubIX4"
-      },
-      "artists": [
-        {
-          "name": "Apocalyptica",
-          "url": "https://open.spotify.com/artist/4Lm0pUvmisUHMdoky5ch2I"
-        }
-      ],
-      "duration_ms": 333013,
-      "name": "Farewell",
-      "url": "https://open.spotify.com/track/7b71VGiqL6DdpzCyaaJEaD"
     }
   ],
   "unique_name": "Heavy Ballads",

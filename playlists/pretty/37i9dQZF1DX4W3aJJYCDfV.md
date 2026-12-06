@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 
 > Brand new music from Slayyyter, Don Toliver, F3miii, SIENNA SPIRO and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,041,344 likes - 88 songs - 4 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,041,266 likes - 88 songs - 4 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 5 | [Punish II](https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42) | [Ethel Cain](https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2) | [Punish II](https://open.spotify.com/album/1WgtwZ7ImVXSVa5F7fo8es) | 8:35 |
 | 6 | [crushed](https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS) | [Freya Skye](https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn) | [crushed](https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN) | 3:07 |
 | 7 | [What Now ?](https://open.spotify.com/track/2cQljIHojHcH6jgTFwXVqq) | [fakemink](https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi) | [What Now ?](https://open.spotify.com/album/5LkWlnabGtHMArFuot30wo) | 2:56 |
-| 8 | [Contra Guns](https://open.spotify.com/track/665taL0XBVi9k4KpOU83YU) | [Jamie T](https://open.spotify.com/artist/3Rsr4Z96O6U3lToOiV3zBh) | [Ghosts \(100 Days of Morning\)](https://open.spotify.com/album/7KU6XSSkVJ0qilLLZyjaNp) | 2:33 |
+| 8 | [Contra Guns](https://open.spotify.com/track/665taL0XBVi9k4KpOU83YU) | [Jamie T](https://open.spotify.com/artist/3Rsr4Z96O6U3lToOiV3zBh) | [Ghosts \(100 Days of Morning\) \[Deluxe Edition\]](https://open.spotify.com/album/7KU6XSSkVJ0qilLLZyjaNp) | 2:33 |
 | 9 | [blue eyes](https://open.spotify.com/track/2suFbFtRBTrs8imo7XsEPz) | [ATRIP](https://open.spotify.com/artist/4fu0Er7pG6kZZa7Awf3NMI), [Jessica Winter](https://open.spotify.com/artist/0gCYUYF1zfqZk5pG0e2ojy) | [PLASTERBOY](https://open.spotify.com/album/0cA8651b8WpTtatqBRXfQk) | 4:52 |
 | 10 | [Badi](https://open.spotify.com/track/1SpgV6roEMIxLNl5ls0KwD) | [Lojay](https://open.spotify.com/artist/3ONGmday8YN8AkbsRk01iL), [Ruger](https://open.spotify.com/artist/0a1SidMjD8D6EHvJph4n2H) | [Badi](https://open.spotify.com/album/6KNxamqlmd8ssOE08Wnzqq) | 2:39 |
 | 11 | [Click](https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD) | [yeule](https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X) | [a+e](https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT) | 3:05 |

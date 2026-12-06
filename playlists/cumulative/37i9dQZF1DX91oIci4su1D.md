@@ -4,7 +4,7 @@
 
 > 🫧 when everything lifts to a higher state 🫧 DJ HEARTSTRING in cover
 
-1,409 songs - 3 day 11 hr 55 min
+1,410 songs - 3 day 11 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -167,7 +167,7 @@
 | [Blade](https://open.spotify.com/track/7bTferX0fQLgLm7Sr85AIc) | [Roman Messer](https://open.spotify.com/artist/25DnzR3jtrD8StkyyRCvHR), [Prime Punk](https://open.spotify.com/artist/3hieXs8GqdGwv2X3jYsqlf), [Norberto Loco](https://open.spotify.com/artist/55cVmEuppOOdjbgF04iYYO) | [Blade](https://open.spotify.com/album/0pL3qjFj4oyZZdA4soUNJZ) | 2:43 | 2025-01-10 |  |
 | [Blast from the Past](https://open.spotify.com/track/3IqaRh5S6GctUfCv1Q9xIg) | [nilsix](https://open.spotify.com/artist/00S0dnexJEwjUFTEMTUC9I), [Orjan Nilsen](https://open.spotify.com/artist/1YuNQvsvOsMBm0ahbxB8qM), [Mark Sixma](https://open.spotify.com/artist/3ePCIHipMKD4n8IBXBYWSm) | [Blast from the Past](https://open.spotify.com/album/5wpVNSmzindMDwczKaMoGx) | 3:01 | 2025-10-10 | 2026-06-01 |
 | [Bliksem](https://open.spotify.com/track/3HgBLS2m9KZPUCnbQMMwIk) | [Ben Gold](https://open.spotify.com/artist/4DXcK8M3bJkCFfhHIkudyL), [Ruben de Ronde](https://open.spotify.com/artist/3q7BRw9D1DupXTONJdr94m) | [Bliksem](https://open.spotify.com/album/2Bm9zY3jkYnIdMyoxddZwN) | 3:17 | 2023-05-26 | 2023-12-09 |
-| [Blind](https://open.spotify.com/track/0HgCPFrL49BKiQv6WSJlMG) | [DJ Planet Express](https://open.spotify.com/artist/0nx9ai3o3Ba6bE3WHkEoQg), [DJ Traytex](https://open.spotify.com/artist/6mrd6VB8APeUr5ATWunRZX) | [Blind](https://open.spotify.com/album/7kUK8G239qBQV4rbdAwL8V) | 3:11 | 2026-09-10 |  |
+| [Blind](https://open.spotify.com/track/0HgCPFrL49BKiQv6WSJlMG) | [DJ Planet Express](https://open.spotify.com/artist/0nx9ai3o3Ba6bE3WHkEoQg), [DJ Traytex](https://open.spotify.com/artist/6mrd6VB8APeUr5ATWunRZX) | [Blind](https://open.spotify.com/album/7kUK8G239qBQV4rbdAwL8V) | 3:11 | 2026-09-10 | 2026-12-06 |
 | [Blood & Veins](https://open.spotify.com/track/4aKy5GponhzvOld797MOTm) | [Mark Norman](https://open.spotify.com/artist/3pPyG4NWGaEm3YJ9NShOET), [Neil Wharram](https://open.spotify.com/artist/3lG2usc47ZJWvWqga6Xfq9) | [Blood & Veins](https://open.spotify.com/album/5tjnLsshK82qMCdhKHsdhl) | 3:16 | 2023-04-07 | 2023-06-10 |
 | [Bloodstream \- Cubicore Remix](https://open.spotify.com/track/3X7iMERwkvDnKViiJ4jmWx) | [Ferry Corsten](https://open.spotify.com/artist/2ohlvFf9PBsDELdRstPtlP), [Ruben de Ronde](https://open.spotify.com/artist/3q7BRw9D1DupXTONJdr94m), [Cubicore](https://open.spotify.com/artist/44APJiQpJhK4CWuLC9gGrx) | [Bloodstream \(Cubicore Remix\)](https://open.spotify.com/album/58cwAgbQ55LriQGzlyWt9D) | 4:09 | 2022-10-28 | 2024-02-17 |
 | [Blue Eagle](https://open.spotify.com/track/14eNvJe1XCXkChd6PUYSTr) | [Ilan Bluestone](https://open.spotify.com/artist/1yoZuH2j43vVSWsOwYuQyn), [Oliver Smith](https://open.spotify.com/artist/2Npo4Cfm48M2uKlvxiXMic) | [Blue Eagle](https://open.spotify.com/album/7DA2Ytff45puKKfYaari9h) | 3:35 | 2023-08-11 | 2023-12-09 |
@@ -1345,6 +1345,7 @@
 | [WARRIOR](https://open.spotify.com/track/61MFpHrM3gL5VsL451XJUR) | [Emma Hewitt](https://open.spotify.com/artist/1t65YxEAtU3iii6bCzSGF8), [Orjan Nilsen](https://open.spotify.com/artist/1YuNQvsvOsMBm0ahbxB8qM) | [WARRIOR](https://open.spotify.com/album/6PbOFCxXMR13eXpEzuVnmL) | 3:17 | 2023-02-17 | 2024-02-17 |
 | [Wasted On Your Love](https://open.spotify.com/track/3xbpj9eJNkvtw6abm806ci) | [EGGSTA](https://open.spotify.com/artist/6DtlUeAwcib4uc0CfcgYBz) | [Wasted On Your Love](https://open.spotify.com/album/1YsYkrNIbqtCcFdSByVfdU) | 2:56 | 2025-06-06 | 2025-09-27 |
 | [Water](https://open.spotify.com/track/2rhmjUU57blXd38ket5gNE) | [Marlon Hoffstadt](https://open.spotify.com/artist/0HHa7ZJZxUQlg5l2mB0N0f), [Niko Rubio](https://open.spotify.com/artist/6XdCL1kwMFNqPim2JwXjKa) | [Water](https://open.spotify.com/album/6vRwDEY1SKVzvS4WkDhOYu) | 3:04 | 2026-11-06 |  |
+| [Waves](https://open.spotify.com/track/60mgr0uaG7gDfNKs08dg3j) | [Sander van Doorn](https://open.spotify.com/artist/22bukBZvUppuwQwmDz75Gz) | [Waves](https://open.spotify.com/album/0m1M4aBpIbahjoPkLcxBtb) | 3:00 | 2026-12-04 |  |
 | [Way Back](https://open.spotify.com/track/4tDBRO3QgtJ1bYbNBCsaoM) | [The Space Brothers](https://open.spotify.com/artist/4nb1tQbYZYqvr50cdTqek5), [Sue McLaren](https://open.spotify.com/artist/7AzAtQ0LFRXazvHMDx620D) | [Way Back](https://open.spotify.com/album/43F3e13lXhuggBb03fuf5c) | 3:19 | 2024-12-06 | 2025-09-27 |
 | [Way Home](https://open.spotify.com/track/0qL2CQdLzOUwoE6wm5oTBm) | [Eximinds](https://open.spotify.com/artist/2rDzllD1jSxxJCcRX2l55K), [Alexander Komarov](https://open.spotify.com/artist/2Fe09LGf8KZs1mBkFwxaEo) | [Way Home](https://open.spotify.com/album/2jE7pGssy2hOcqpC8cpCnL) | 3:19 | 2022-06-10 | 2022-06-29 |
 | [Way That You Look at Me](https://open.spotify.com/track/2SIs6QlFZQ3aBckuM66LWV) | [Amy Wiles](https://open.spotify.com/artist/4ztolv1NbTfNxSjS1EgtOX) | [Way That You Look at Me](https://open.spotify.com/album/6n6yVe3mMOY71A7PT7u5b1) | 3:03 | 2026-08-21 |  |

@@ -113,8 +113,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBM3EPpwQw4z.md) - [plain]
 | 103 | [Avalanche](https://open.spotify.com/track/4GavDWsnBIP0Q9GfQkhvyD) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Giver](https://open.spotify.com/album/01cbm7RUoB7Xs9A4lrzPyd) | 3:08 |
 | 104 | [Ghost](https://open.spotify.com/track/20gc52nPIfr9tuvTe2RukI) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Giver](https://open.spotify.com/album/01cbm7RUoB7Xs9A4lrzPyd) | 3:45 |
 | 105 | [Stranded](https://open.spotify.com/track/7dGc9PVajCX7ZEWt8Tu6qv) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Giver](https://open.spotify.com/album/01cbm7RUoB7Xs9A4lrzPyd) | 4:48 |
-| 106 | [Safe And Sound](https://open.spotify.com/track/6UHGXZ9uMBMCdUrbZuj591) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Giver](https://open.spotify.com/album/01cbm7RUoB7Xs9A4lrzPyd) | 5:00 |
-| 107 | [Another Place \(feat\. KLP\)](https://open.spotify.com/track/0lShoNr7ikcQVNCB5oncKr) | [VNSSA](https://open.spotify.com/artist/6fjbZ7zQBYEy3kvB5JL5PM), [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Emergency Loop](https://open.spotify.com/album/41xG3nkj5Lbb126IxngC4t) | 5:25 |
+| 106 | [Another Place \(feat\. KLP\)](https://open.spotify.com/track/0lShoNr7ikcQVNCB5oncKr) | [VNSSA](https://open.spotify.com/artist/6fjbZ7zQBYEy3kvB5JL5PM), [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Emergency Loop](https://open.spotify.com/album/41xG3nkj5Lbb126IxngC4t) | 5:25 |
+| 107 | [Safe And Sound](https://open.spotify.com/track/6UHGXZ9uMBMCdUrbZuj591) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Giver](https://open.spotify.com/album/01cbm7RUoB7Xs9A4lrzPyd) | 5:00 |
 | 108 | [Vision of Love](https://open.spotify.com/track/4Vq21syz7y2dTZYW2PVab9) | [Husky](https://open.spotify.com/artist/1BQ5NhlyhxAO1CdRYGHmQe) | [Break Free](https://open.spotify.com/album/0OOa1ua526wFSIdcVZz8X9) | 6:00 |
 | 109 | [What I Got](https://open.spotify.com/track/2dSwYx6yx7wBuQcQMyXFTQ) | [Paluma](https://open.spotify.com/artist/7vIAu0l7icbujUGaOK8HT4), [ATHANASIA](https://open.spotify.com/artist/56sUrWqaCdTyKmSs4glQ7N) | [Waiting \- EP](https://open.spotify.com/album/3amD749bBCslLZkXzOb9Ji) | 3:12 |
 | 110 | [I Know](https://open.spotify.com/track/5OdmwBCqwtOXfYpLXocxxP) | [KLP](https://open.spotify.com/artist/3cWOwptrfEuGMJ2cM7ipc3) | [Alter EP](https://open.spotify.com/album/1cNtoofX8TnCb3ExzRg86J) | 3:18 |
@@ -123,4 +123,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFBM3EPpwQw4z.md) - [plain]
 | 113 | [For Myself](https://open.spotify.com/track/7pZVOPDehm7pTj9LFsOH9s) | [Jjoska](https://open.spotify.com/artist/30jtQ4tZS8uBg285avUmBb) | [For Myself](https://open.spotify.com/album/1UA45mIsnhI4y021tUbhnw) | 4:50 |
 | 114 | [Bye from Diver City](https://open.spotify.com/track/6Xcqc0mPY3hTysRngiyMd1) | [Diver City](https://open.spotify.com/artist/7tlC25wkoaK9cCpTF6Ex8k) | [Dance Silly](https://open.spotify.com/album/2tAzTmRwDTTbaLUoO6A6Js) | 0:13 |
 
-Snapshot ID: `AcjccgAAAAAsG19IVywX4TbTvg5qwMDn`
+Snapshot ID: `AcjiEgAAAABFLFJP4YQgEG+5smusoaZB`

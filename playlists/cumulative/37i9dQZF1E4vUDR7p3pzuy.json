@@ -3946,7 +3946,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 322285,
       "name": "Catchphrase",
       "url": "https://open.spotify.com/track/6S8UZBUZc607oWvnVQEGmO"
@@ -4426,7 +4426,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 349239,
       "name": "Clean",
       "url": "https://open.spotify.com/track/4wxuDT9p1wPnlIYMGnwU8b"
@@ -6536,7 +6536,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 269793,
       "name": "Die Young",
       "url": "https://open.spotify.com/track/3gSNAba9cHJL3KoKfvOmxc"
@@ -7452,7 +7452,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 252461,
       "name": "Embers Are My Crown",
       "url": "https://open.spotify.com/track/21NMXyzPTTR5SQAMLzGqgL"
@@ -8268,7 +8268,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 217928,
       "name": "Falling Down",
       "url": "https://open.spotify.com/track/0EuyJyhhqqUBVVN3QUCt0p"
@@ -8924,6 +8924,24 @@
       "duration_ms": 282551,
       "name": "For Now",
       "url": "https://open.spotify.com/track/1oM2pOdX6TNoMeNcm5u1H5"
+    },
+    {
+      "album": {
+        "name": "For So Long",
+        "url": "https://open.spotify.com/album/0wecNuRNMQ4Zp2ukjvdyZA"
+      },
+      "artists": [
+        {
+          "name": "Eli & the Wanderers",
+          "url": "https://open.spotify.com/artist/3JqgY8km2kHAOj8IY4xCRE"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165178,
+      "name": "For So Long",
+      "url": "https://open.spotify.com/track/7J9h9JZLfKDgbVPhMJStnA"
     },
     {
       "album": {
@@ -13552,7 +13570,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 216973,
       "name": "Landfill",
       "url": "https://open.spotify.com/track/0t9JhAD6JPixxWKMVYdpYL"
@@ -14086,7 +14104,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 283784,
       "name": "Light the Match & Burn the World (And Burn It All Again)",
       "url": "https://open.spotify.com/track/5XoaADjwx8EBqQGRCPkcQh"
@@ -14288,7 +14306,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 259840,
       "name": "Living The Dream",
       "url": "https://open.spotify.com/track/3P9g9xPpj9KCFzNEGmjuet"
@@ -14486,7 +14504,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 187071,
       "name": "Love & Hate",
       "url": "https://open.spotify.com/track/1BWO0H2dWosBTTCmKEQW23"
@@ -15704,7 +15722,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 164311,
       "name": "Moonlight - Moonlight Sessions Version",
       "url": "https://open.spotify.com/track/0QXQN88irvUaUjHIvooRBT"
@@ -17412,7 +17430,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 180525,
       "name": "Out",
       "url": "https://open.spotify.com/track/0t00e66ADl3w3W4EyCPE6M"
@@ -17762,7 +17780,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 187226,
       "name": "Passage",
       "url": "https://open.spotify.com/track/4X23YkiidxsnxSsbBNf1Ix"
@@ -18428,7 +18446,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 160471,
       "name": "Punching bag",
       "url": "https://open.spotify.com/track/2L42GZXDa496QgeXGDRizF"
@@ -23591,6 +23609,24 @@
     },
     {
       "album": {
+        "name": "The Fisherman And The Sea",
+        "url": "https://open.spotify.com/album/1FUGTTM8cpjTu9NOgigK34"
+      },
+      "artists": [
+        {
+          "name": "Garrett Anthony Rice",
+          "url": "https://open.spotify.com/artist/2Kw1ZbSdRWH7SSSPb6PrnY"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 460152,
+      "name": "The Fisherman And The Sea",
+      "url": "https://open.spotify.com/track/6Xq552oCT7mEuI38NgYvTw"
+    },
+    {
+      "album": {
         "name": "The Fool",
         "url": "https://open.spotify.com/album/1GJuzASfrQDIyGtS4qzv0F"
       },
@@ -23638,7 +23674,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 271351,
       "name": "The Future Has A Silver Lining",
       "url": "https://open.spotify.com/track/0TMq9HOvHhGGjx39Oocbnj"
@@ -23728,7 +23764,7 @@
       ],
       "date_added": "2026-10-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 263054,
       "name": "The hand of doom",
       "url": "https://open.spotify.com/track/06qPUHQmfEAdyx2TppCopr"
@@ -25092,7 +25128,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 108000,
       "name": "TMT",
       "url": "https://open.spotify.com/track/7Ei9ef2Ey6X3cf3t7oddke"

@@ -6,7 +6,7 @@
     "name": "Anything's Possible Music",
     "url": "https://open.spotify.com/user/ashdown1981"
   },
-  "snapshot_id": "AAA+llXQPQiJdDBzAXBg7NRIfK0cKePQ",
+  "snapshot_id": "AAA+nRRJbKP00zenDza74XWbcfPjXeOv",
   "tracks": [
     {
       "added_at": "2026-10-10 05:54:07",
@@ -3519,6 +3519,118 @@
       "duration_ms": 171428,
       "name": "Push me",
       "url": "https://open.spotify.com/track/4GidIeRvVVdC2rRfHsjzUG"
+    },
+    {
+      "added_at": "2026-12-05 17:59:13",
+      "album": {
+        "name": "Masquerade",
+        "url": "https://open.spotify.com/album/2ZoIr5BGo3G4vA0V2uueyN"
+      },
+      "artists": [
+        {
+          "name": "MAXFLOOR",
+          "url": "https://open.spotify.com/artist/2p041YFplSVt4MDj21L6sK"
+        }
+      ],
+      "duration_ms": 145151,
+      "name": "Masquerade",
+      "url": "https://open.spotify.com/track/4ClIcJcKsXpS24zlVgkTWV"
+    },
+    {
+      "added_at": "2026-12-05 17:59:24",
+      "album": {
+        "name": "Running On Our Own Rules (Originale)",
+        "url": "https://open.spotify.com/album/12ylxQpXR3276nDdjTOr4w"
+      },
+      "artists": [
+        {
+          "name": "The Nova Blue Group",
+          "url": "https://open.spotify.com/artist/1HdZvmPacRS7N2XoZ1J9H8"
+        }
+      ],
+      "duration_ms": 183161,
+      "name": "Needle on the Vinyl",
+      "url": "https://open.spotify.com/track/49Q9oolkUQpI7D1v3Dxi7w"
+    },
+    {
+      "added_at": "2026-12-05 17:59:37",
+      "album": {
+        "name": "The Strive",
+        "url": "https://open.spotify.com/album/6Q72xGdnkCRJKgRjnrSQCe"
+      },
+      "artists": [
+        {
+          "name": "Kate Stanford",
+          "url": "https://open.spotify.com/artist/4BVwjeV33enWxFuRSwMNpk"
+        }
+      ],
+      "duration_ms": 203000,
+      "name": "The Strive",
+      "url": "https://open.spotify.com/track/173Ea4e2IyHKC7OaDov1k4"
+    },
+    {
+      "added_at": "2026-12-05 17:59:51",
+      "album": {
+        "name": "Stalk You Again",
+        "url": "https://open.spotify.com/album/3maLmNuzONWtzt36QLIkLy"
+      },
+      "artists": [
+        {
+          "name": "VrginVeinz",
+          "url": "https://open.spotify.com/artist/64fmTLGcnTv4hohdOUDE1z"
+        }
+      ],
+      "duration_ms": 162330,
+      "name": "Stalk You Again",
+      "url": "https://open.spotify.com/track/5oJNmVfhj1F3fscqbrbNUn"
+    },
+    {
+      "added_at": "2026-12-05 18:00:14",
+      "album": {
+        "name": "Christmas Moon",
+        "url": "https://open.spotify.com/album/5dDTdCC5C3pRLUqe0oCSXy"
+      },
+      "artists": [
+        {
+          "name": "Mare E Sheehan",
+          "url": "https://open.spotify.com/artist/7AoXGlS8YP1Kf2HtjAJmAW"
+        }
+      ],
+      "duration_ms": 197645,
+      "name": "Christmas Moon",
+      "url": "https://open.spotify.com/track/3XCymiof4DDvUeZccr5X4v"
+    },
+    {
+      "added_at": "2026-12-05 18:01:40",
+      "album": {
+        "name": "Dancing In Your Arms",
+        "url": "https://open.spotify.com/album/2qmZ4ppw67Q0ukAVsEEeue"
+      },
+      "artists": [
+        {
+          "name": "Daniel Fonseca",
+          "url": "https://open.spotify.com/artist/0NGqdkEHq24OS1OgZz8pNC"
+        }
+      ],
+      "duration_ms": 171360,
+      "name": "Dancing In Your Arms",
+      "url": "https://open.spotify.com/track/4CWj0e8i4M3zmgSTRPB6mJ"
+    },
+    {
+      "added_at": "2026-12-05 18:02:20",
+      "album": {
+        "name": "Everything Has Changed",
+        "url": "https://open.spotify.com/album/3Qu7cGqlKgstt0YxvEFt0L"
+      },
+      "artists": [
+        {
+          "name": "Sunil Sawani",
+          "url": "https://open.spotify.com/artist/4MG1ysH1HYu8ntW6U7M6rh"
+        }
+      ],
+      "duration_ms": 152625,
+      "name": "Everything Has Changed",
+      "url": "https://open.spotify.com/track/7kmYfWOSVbclTUTTB5QumL"
     }
   ],
   "unique_name": "All New Music",

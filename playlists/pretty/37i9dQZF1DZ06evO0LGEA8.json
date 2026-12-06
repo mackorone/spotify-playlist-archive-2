@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 335067,
+  "num_followers": 335120,
   "original_name": "This Is La Santa Grifa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAAAdMvsum3xMLC33YWyiCXvO",
+  "snapshot_id": "axICgAAAAAANhLC0jWfPEEJODOMPa4zf",
   "tracks": [
     {
       "added_at": null,
@@ -167,26 +167,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Nunca Voy a Morir",
-        "url": "https://open.spotify.com/album/4MsP9iWrITXsRXgW1ebsyy"
+        "name": "De Nube en Nube",
+        "url": "https://open.spotify.com/album/0QL23W1P1RARwrX55ywxWt"
       },
       "artists": [
         {
-          "name": "Omar Camacho",
-          "url": "https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ"
-        },
-        {
           "name": "La Santa Grifa",
           "url": "https://open.spotify.com/artist/1oH2B8tcHn4Gpl2bmmyd4A"
-        },
-        {
-          "name": "Poncho LKD",
-          "url": "https://open.spotify.com/artist/24tQAc1EtBcQGZn9lADF6R"
         }
       ],
-      "duration_ms": 215593,
-      "name": "F\u00famale",
-      "url": "https://open.spotify.com/track/3hGLX73IKzLla1OMNgh95F"
+      "duration_ms": 186710,
+      "name": "De Nube en Nube",
+      "url": "https://open.spotify.com/track/6uKxRqcYPJtBRZXfOJeSOZ"
     },
     {
       "added_at": null,
@@ -207,18 +199,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "De Nube en Nube",
-        "url": "https://open.spotify.com/album/0QL23W1P1RARwrX55ywxWt"
+        "name": "Nunca Voy a Morir",
+        "url": "https://open.spotify.com/album/4MsP9iWrITXsRXgW1ebsyy"
       },
       "artists": [
         {
+          "name": "Omar Camacho",
+          "url": "https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ"
+        },
+        {
           "name": "La Santa Grifa",
           "url": "https://open.spotify.com/artist/1oH2B8tcHn4Gpl2bmmyd4A"
+        },
+        {
+          "name": "Poncho LKD",
+          "url": "https://open.spotify.com/artist/24tQAc1EtBcQGZn9lADF6R"
         }
       ],
-      "duration_ms": 186710,
-      "name": "De Nube en Nube",
-      "url": "https://open.spotify.com/track/6uKxRqcYPJtBRZXfOJeSOZ"
+      "duration_ms": 215593,
+      "name": "F\u00famale",
+      "url": "https://open.spotify.com/track/3hGLX73IKzLla1OMNgh95F"
     },
     {
       "added_at": null,
@@ -287,6 +287,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Un Minuto",
+        "url": "https://open.spotify.com/album/0dbSRcAFzkMLHDu5WtQhZ9"
+      },
+      "artists": [
+        {
+          "name": "La Santa Grifa",
+          "url": "https://open.spotify.com/artist/1oH2B8tcHn4Gpl2bmmyd4A"
+        }
+      ],
+      "duration_ms": 60116,
+      "name": "Un Minuto",
+      "url": "https://open.spotify.com/track/1bteISG6lnlop62KsGT6CL"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "CRISTIAN",
         "url": "https://open.spotify.com/album/1g5DtpsRYh0UzdkxHEZY4F"
       },
@@ -303,22 +319,6 @@
       "duration_ms": 227911,
       "name": "LLEVARTE",
       "url": "https://open.spotify.com/track/7olLAAPSwNTbMes8uH8B5x"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Un Minuto",
-        "url": "https://open.spotify.com/album/0dbSRcAFzkMLHDu5WtQhZ9"
-      },
-      "artists": [
-        {
-          "name": "La Santa Grifa",
-          "url": "https://open.spotify.com/artist/1oH2B8tcHn4Gpl2bmmyd4A"
-        }
-      ],
-      "duration_ms": 60116,
-      "name": "Un Minuto",
-      "url": "https://open.spotify.com/track/1bteISG6lnlop62KsGT6CL"
     },
     {
       "added_at": null,
@@ -403,22 +403,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mundo Retorcido",
-        "url": "https://open.spotify.com/album/7chcWlvgHl2WPIyV9Du0ii"
-      },
-      "artists": [
-        {
-          "name": "La Santa Grifa",
-          "url": "https://open.spotify.com/artist/1oH2B8tcHn4Gpl2bmmyd4A"
-        }
-      ],
-      "duration_ms": 157363,
-      "name": "Tu Silueta",
-      "url": "https://open.spotify.com/track/1hSZGXzmVWAW8mywBUV44y"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Que Se Yo",
         "url": "https://open.spotify.com/album/29GPy18nuDwaIBrlwxZsGK"
       },
@@ -431,6 +415,22 @@
       "duration_ms": 205403,
       "name": "Que Se Yo",
       "url": "https://open.spotify.com/track/3rKZuDrVxEcHLcHwIp2I2z"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Mundo Retorcido",
+        "url": "https://open.spotify.com/album/7chcWlvgHl2WPIyV9Du0ii"
+      },
+      "artists": [
+        {
+          "name": "La Santa Grifa",
+          "url": "https://open.spotify.com/artist/1oH2B8tcHn4Gpl2bmmyd4A"
+        }
+      ],
+      "duration_ms": 157363,
+      "name": "Tu Silueta",
+      "url": "https://open.spotify.com/track/1hSZGXzmVWAW8mywBUV44y"
     },
     {
       "added_at": null,

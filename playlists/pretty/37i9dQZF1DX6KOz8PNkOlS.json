@@ -1,6 +1,6 @@
 {
   "description": "Transform your workspace into a cozy retreat with gentle tunes and warm vibes",
-  "num_followers": 595901,
+  "num_followers": 595912,
   "original_name": "Soft Office",
   "owner": {
     "name": "Spotify",
@@ -979,22 +979,6 @@
     {
       "added_at": "2026-11-06 06:00:07",
       "album": {
-        "name": "Eh\u00e9catl",
-        "url": "https://open.spotify.com/album/5Jo4BoOirjVRMhZbbBrC5e"
-      },
-      "artists": [
-        {
-          "name": "Liz Morir\u00e9",
-          "url": "https://open.spotify.com/artist/58hywzV0ya3keINey4KFqK"
-        }
-      ],
-      "duration_ms": 154624,
-      "name": "Eh\u00e9catl",
-      "url": "https://open.spotify.com/track/3Bhz0SUH1g1L4asukfCoVd"
-    },
-    {
-      "added_at": "2026-11-06 06:00:07",
-      "album": {
         "name": "Fuse",
         "url": "https://open.spotify.com/album/5FQMRfSunEA660c3dYU2Mx"
       },
@@ -1007,6 +991,22 @@
       "duration_ms": 219240,
       "name": "Run A Red Light",
       "url": "https://open.spotify.com/track/74ixyNYERpYysIIIjcYGBK"
+    },
+    {
+      "added_at": "2026-11-06 06:00:07",
+      "album": {
+        "name": "Eh\u00e9catl",
+        "url": "https://open.spotify.com/album/5Jo4BoOirjVRMhZbbBrC5e"
+      },
+      "artists": [
+        {
+          "name": "Liz Morir\u00e9",
+          "url": "https://open.spotify.com/artist/58hywzV0ya3keINey4KFqK"
+        }
+      ],
+      "duration_ms": 154624,
+      "name": "Eh\u00e9catl",
+      "url": "https://open.spotify.com/track/3Bhz0SUH1g1L4asukfCoVd"
     },
     {
       "added_at": "2026-11-06 06:00:07",
@@ -1183,22 +1183,6 @@
     {
       "added_at": "2026-11-06 06:00:07",
       "album": {
-        "name": "Santiago",
-        "url": "https://open.spotify.com/album/5CqEEjDulphHq8zgJcko21"
-      },
-      "artists": [
-        {
-          "name": "jame minogue",
-          "url": "https://open.spotify.com/artist/0zzKHfNZYWeOjJpHdhT1Ck"
-        }
-      ],
-      "duration_ms": 142516,
-      "name": "Santiago",
-      "url": "https://open.spotify.com/track/58r843NDpyDVVvd6In95g3"
-    },
-    {
-      "added_at": "2026-11-06 06:00:07",
-      "album": {
         "name": "SMT",
         "url": "https://open.spotify.com/album/03D2z5rFjWwL1menJGfcmQ"
       },
@@ -1211,6 +1195,22 @@
       "duration_ms": 197600,
       "name": "SMT",
       "url": "https://open.spotify.com/track/01j2SBoRQWzrcHmsycw415"
+    },
+    {
+      "added_at": "2026-11-06 06:00:07",
+      "album": {
+        "name": "Santiago",
+        "url": "https://open.spotify.com/album/5CqEEjDulphHq8zgJcko21"
+      },
+      "artists": [
+        {
+          "name": "jame minogue",
+          "url": "https://open.spotify.com/artist/0zzKHfNZYWeOjJpHdhT1Ck"
+        }
+      ],
+      "duration_ms": 142516,
+      "name": "Santiago",
+      "url": "https://open.spotify.com/track/58r843NDpyDVVvd6In95g3"
     },
     {
       "added_at": "2026-11-06 06:00:07",
@@ -1347,22 +1347,6 @@
     {
       "added_at": "2026-11-06 06:00:07",
       "album": {
-        "name": "Songs For Sinners",
-        "url": "https://open.spotify.com/album/6lwvh4m0R124kNxrjjVFem"
-      },
-      "artists": [
-        {
-          "name": "Moses Boyd",
-          "url": "https://open.spotify.com/artist/1otDUlTEBjcyDQg6CkHRaV"
-        }
-      ],
-      "duration_ms": 252396,
-      "name": "It Is Well",
-      "url": "https://open.spotify.com/track/7yoM45spE6zM95aLx5TOVe"
-    },
-    {
-      "added_at": "2026-11-06 06:00:07",
-      "album": {
         "name": "Japan",
         "url": "https://open.spotify.com/album/4d67HTW9hBwtTiVzsVa2Vh"
       },
@@ -1379,6 +1363,22 @@
       "duration_ms": 198842,
       "name": "Japan",
       "url": "https://open.spotify.com/track/5LJnDBkPBppoyS2fu6OUYW"
+    },
+    {
+      "added_at": "2026-11-06 06:00:07",
+      "album": {
+        "name": "Songs For Sinners",
+        "url": "https://open.spotify.com/album/6lwvh4m0R124kNxrjjVFem"
+      },
+      "artists": [
+        {
+          "name": "Moses Boyd",
+          "url": "https://open.spotify.com/artist/1otDUlTEBjcyDQg6CkHRaV"
+        }
+      ],
+      "duration_ms": 252396,
+      "name": "It Is Well",
+      "url": "https://open.spotify.com/track/7yoM45spE6zM95aLx5TOVe"
     },
     {
       "added_at": "2026-11-06 06:00:07",
@@ -1419,18 +1419,18 @@
     {
       "added_at": "2026-11-06 06:00:07",
       "album": {
-        "name": "Giver Taker",
-        "url": "https://open.spotify.com/album/5UWRaW0ui40kohTv4PyBEc"
+        "name": "Dallas",
+        "url": "https://open.spotify.com/album/2yd8sDDHD9Rzdefr3ZY8Nh"
       },
       "artists": [
         {
-          "name": "Anjimile",
-          "url": "https://open.spotify.com/artist/4CmXLOB2gQfewLf8iTbNVp"
+          "name": "L\u00e1zaro Crist\u00f3bal Comala",
+          "url": "https://open.spotify.com/artist/1EMhjuJCWlHrX2owpcwvTK"
         }
       ],
-      "duration_ms": 164613,
-      "name": "Baby No More",
-      "url": "https://open.spotify.com/track/50YFf2wxdUPioeqahWKCl1"
+      "duration_ms": 251583,
+      "name": "Dallas",
+      "url": "https://open.spotify.com/track/4DyV9fhLFynASWndwms2fz"
     },
     {
       "added_at": "2026-11-06 06:00:07",
@@ -1455,18 +1455,18 @@
     {
       "added_at": "2026-11-06 06:00:07",
       "album": {
-        "name": "Dallas",
-        "url": "https://open.spotify.com/album/2yd8sDDHD9Rzdefr3ZY8Nh"
+        "name": "Giver Taker",
+        "url": "https://open.spotify.com/album/5UWRaW0ui40kohTv4PyBEc"
       },
       "artists": [
         {
-          "name": "L\u00e1zaro Crist\u00f3bal Comala",
-          "url": "https://open.spotify.com/artist/1EMhjuJCWlHrX2owpcwvTK"
+          "name": "Anjimile",
+          "url": "https://open.spotify.com/artist/4CmXLOB2gQfewLf8iTbNVp"
         }
       ],
-      "duration_ms": 251583,
-      "name": "Dallas",
-      "url": "https://open.spotify.com/track/4DyV9fhLFynASWndwms2fz"
+      "duration_ms": 164613,
+      "name": "Baby No More",
+      "url": "https://open.spotify.com/track/50YFf2wxdUPioeqahWKCl1"
     },
     {
       "added_at": "2026-11-06 06:00:07",
@@ -1727,6 +1727,26 @@
     {
       "added_at": "2026-11-06 06:00:07",
       "album": {
+        "name": "Home Cooking",
+        "url": "https://open.spotify.com/album/3bsJNabvYWSqKhVgjmiaqc"
+      },
+      "artists": [
+        {
+          "name": "DJ Yoda",
+          "url": "https://open.spotify.com/artist/134rP599PLJMjrccfctkmX"
+        },
+        {
+          "name": "Omar",
+          "url": "https://open.spotify.com/artist/0BzTIDnFI4pvhy7vVNd41Z"
+        }
+      ],
+      "duration_ms": 207201,
+      "name": "Thornton Heath",
+      "url": "https://open.spotify.com/track/6mQHbBihOBli62026NJXje"
+    },
+    {
+      "added_at": "2026-11-06 06:00:07",
+      "album": {
         "name": "Decades",
         "url": "https://open.spotify.com/album/2xaLroc02dCsHu9VHVFsSq"
       },
@@ -1747,26 +1767,6 @@
       "duration_ms": 338306,
       "name": "Decades",
       "url": "https://open.spotify.com/track/5pkvcaSw5hDvccOLQKma4c"
-    },
-    {
-      "added_at": "2026-11-06 06:00:07",
-      "album": {
-        "name": "Home Cooking",
-        "url": "https://open.spotify.com/album/3bsJNabvYWSqKhVgjmiaqc"
-      },
-      "artists": [
-        {
-          "name": "DJ Yoda",
-          "url": "https://open.spotify.com/artist/134rP599PLJMjrccfctkmX"
-        },
-        {
-          "name": "Omar",
-          "url": "https://open.spotify.com/artist/0BzTIDnFI4pvhy7vVNd41Z"
-        }
-      ],
-      "duration_ms": 207201,
-      "name": "Thornton Heath",
-      "url": "https://open.spotify.com/track/6mQHbBihOBli62026NJXje"
     }
   ],
   "unique_name": "Soft Office",

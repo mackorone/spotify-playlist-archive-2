@@ -1053,24 +1053,6 @@
     },
     {
       "album": {
-        "name": "Ankahi ( \u0627\u0646 \u06a9\u06c1\u06cc )",
-        "url": "https://open.spotify.com/album/0PojG9VrSHASr7nBN6HH9y"
-      },
-      "artists": [
-        {
-          "name": "Parwan Khan",
-          "url": "https://open.spotify.com/artist/21bpeYVt41rBnl5VJpj3oy"
-        }
-      ],
-      "date_added": "2026-12-04",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 235337,
-      "name": "Ankahi ( \u0627\u0646 \u06a9\u06c1\u06cc )",
-      "url": "https://open.spotify.com/track/14JPf4nOpTcjd7f4EqGrvR"
-    },
-    {
-      "album": {
         "name": "Ao Na",
         "url": "https://open.spotify.com/album/16D0r5RD9sXGAkJ9OhRGED"
       },
@@ -15354,6 +15336,24 @@
       "duration_ms": 192142,
       "name": "Tere Laaray",
       "url": "https://open.spotify.com/track/7knzBI9ypBY2o01X0p49Y7"
+    },
+    {
+      "album": {
+        "name": "Tere Liye (Theme of love 1956)",
+        "url": "https://open.spotify.com/album/0PojG9VrSHASr7nBN6HH9y"
+      },
+      "artists": [
+        {
+          "name": "Parwan Khan",
+          "url": "https://open.spotify.com/artist/21bpeYVt41rBnl5VJpj3oy"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235337,
+      "name": "Tere Liye - Theme of love 1956",
+      "url": "https://open.spotify.com/track/14JPf4nOpTcjd7f4EqGrvR"
     },
     {
       "album": {

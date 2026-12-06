@@ -1,6 +1,6 @@
 {
   "description": "Soft jazz for slow mornings, first coffee, and the quiet before the day starts.",
-  "num_followers": 449295,
+  "num_followers": 449320,
   "original_name": "Good Morning Jazz",
   "owner": {
     "name": "Spotify",
@@ -791,30 +791,6 @@
     {
       "added_at": "2026-12-04 09:50:23",
       "album": {
-        "name": "The Velvet Blues",
-        "url": "https://open.spotify.com/album/3Td7ptaHioLJ3THpiRvZ4l"
-      },
-      "artists": [
-        {
-          "name": "Carsten Dahl",
-          "url": "https://open.spotify.com/artist/4CSBqdnCyXayFaZR10Pvda"
-        },
-        {
-          "name": "Lennart Ginman",
-          "url": "https://open.spotify.com/artist/2s2DJXB8q7ahN97T2gAeKX"
-        },
-        {
-          "name": "Thomas Blachman",
-          "url": "https://open.spotify.com/artist/2HJEk3ULU54nb5csZV35Aw"
-        }
-      ],
-      "duration_ms": 276040,
-      "name": "Somewhere over the Rainbow",
-      "url": "https://open.spotify.com/track/6WaLMmbnmG1T2HWm5hwKOU"
-    },
-    {
-      "added_at": "2026-12-04 09:50:23",
-      "album": {
         "name": "Our Songs",
         "url": "https://open.spotify.com/album/6cbxatO4U8vB68x9IZW2XF"
       },
@@ -883,6 +859,30 @@
       "duration_ms": 167906,
       "name": "Waltz for Hal Willner",
       "url": "https://open.spotify.com/track/5GiqJaoSZn8pMpYztkKeR1"
+    },
+    {
+      "added_at": "2026-12-04 09:50:23",
+      "album": {
+        "name": "The Velvet Blues",
+        "url": "https://open.spotify.com/album/3Td7ptaHioLJ3THpiRvZ4l"
+      },
+      "artists": [
+        {
+          "name": "Carsten Dahl",
+          "url": "https://open.spotify.com/artist/4CSBqdnCyXayFaZR10Pvda"
+        },
+        {
+          "name": "Lennart Ginman",
+          "url": "https://open.spotify.com/artist/2s2DJXB8q7ahN97T2gAeKX"
+        },
+        {
+          "name": "Thomas Blachman",
+          "url": "https://open.spotify.com/artist/2HJEk3ULU54nb5csZV35Aw"
+        }
+      ],
+      "duration_ms": 276040,
+      "name": "Somewhere over the Rainbow",
+      "url": "https://open.spotify.com/track/6WaLMmbnmG1T2HWm5hwKOU"
     },
     {
       "added_at": "2026-12-04 09:50:23",
@@ -1223,6 +1223,22 @@
     {
       "added_at": "2026-12-04 09:50:23",
       "album": {
+        "name": "Magnificent Obsessions",
+        "url": "https://open.spotify.com/album/5tVzhpeExCbo70TttE5lfC"
+      },
+      "artists": [
+        {
+          "name": "James Danderfer",
+          "url": "https://open.spotify.com/artist/44anuMB8yJSeJOqar2rohI"
+        }
+      ],
+      "duration_ms": 313080,
+      "name": "Magnificent Obsession",
+      "url": "https://open.spotify.com/track/4Gfnne1v2RGIP25l9iRoqA"
+    },
+    {
+      "added_at": "2026-12-04 09:50:23",
+      "album": {
         "name": "Love is Here to Stay",
         "url": "https://open.spotify.com/album/2efrZonDqIQIthIzmDzUJs"
       },
@@ -1359,22 +1375,6 @@
       "duration_ms": 182412,
       "name": "Lookin' Up",
       "url": "https://open.spotify.com/track/3wvWXBrtNOSjf3LOZhpfNX"
-    },
-    {
-      "added_at": "2026-12-04 09:50:23",
-      "album": {
-        "name": "Magnificent Obsessions",
-        "url": "https://open.spotify.com/album/5tVzhpeExCbo70TttE5lfC"
-      },
-      "artists": [
-        {
-          "name": "James Danderfer",
-          "url": "https://open.spotify.com/artist/44anuMB8yJSeJOqar2rohI"
-        }
-      ],
-      "duration_ms": 313080,
-      "name": "Magnificent Obsession",
-      "url": "https://open.spotify.com/track/4Gfnne1v2RGIP25l9iRoqA"
     },
     {
       "added_at": "2026-12-04 09:50:23",

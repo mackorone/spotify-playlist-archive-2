@@ -394,10 +394,28 @@
       ],
       "date_added": "2026-08-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 209533,
       "name": "Cool Cat",
       "url": "https://open.spotify.com/track/1IC79gic67NsxLC4Ddb14W"
+    },
+    {
+      "album": {
+        "name": "Hot Space",
+        "url": "https://open.spotify.com/album/4pFJdTvK6zNyWOO3W1hkGd"
+      },
+      "artists": [
+        {
+          "name": "Queen",
+          "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209533,
+      "name": "Cool Cat",
+      "url": "https://open.spotify.com/track/25nyC2gepKYtNJeJvUHbEf"
     },
     {
       "album": {
@@ -1950,10 +1968,28 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 211707,
       "name": "Play The Game",
       "url": "https://open.spotify.com/track/00h2sYTI0EIgvUVlicRDdx"
+    },
+    {
+      "album": {
+        "name": "The Game",
+        "url": "https://open.spotify.com/album/6l8tOdUItDC01Qmb91Lo8W"
+      },
+      "artists": [
+        {
+          "name": "Queen",
+          "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211707,
+      "name": "Play The Game",
+      "url": "https://open.spotify.com/track/2SyfGUhRyRUrKCQWn0ex9y"
     },
     {
       "album": {
@@ -2184,10 +2220,28 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 227735,
       "name": "Save Me",
       "url": "https://open.spotify.com/track/5PYTziNGPjz0HohZVm2coE"
+    },
+    {
+      "album": {
+        "name": "The Game",
+        "url": "https://open.spotify.com/album/6l8tOdUItDC01Qmb91Lo8W"
+      },
+      "artists": [
+        {
+          "name": "Queen",
+          "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227736,
+      "name": "Save Me",
+      "url": "https://open.spotify.com/track/7hviG01KKL3IMVWb6IlQbd"
     },
     {
       "album": {
@@ -2856,7 +2910,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 289353,
       "name": "Tie Your Mother Down",
       "url": "https://open.spotify.com/track/67diy3U3H033kNyox0Bt5x"
@@ -3174,7 +3228,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-08",
+      "date_removed": null,
       "duration_ms": 121234,
       "name": "We Will Rock You",
       "url": "https://open.spotify.com/track/2ELSVi4kwWOXgxiIC592tJ"

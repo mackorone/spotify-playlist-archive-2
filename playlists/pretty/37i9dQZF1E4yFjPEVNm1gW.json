@@ -27,22 +27,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ball Hog",
-        "url": "https://open.spotify.com/album/3OpzrTO9sSvUSxVd5zPhYp"
-      },
-      "artists": [
-        {
-          "name": "K3hree",
-          "url": "https://open.spotify.com/artist/0j6DZh33OoG6sDAgR78z3F"
-        }
-      ],
-      "duration_ms": 126024,
-      "name": "Ball Hog",
-      "url": "https://open.spotify.com/track/6u7JXmQ2WEM9nrJedKqzEi"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Sanity Evaded",
         "url": "https://open.spotify.com/album/5CkmOdUGDcPcdJvH3sVcIv"
       },
@@ -59,18 +43,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "#NeXt To Losers",
-        "url": "https://open.spotify.com/album/1cNbpNRHISRufk7yCobq8c"
+        "name": "Ball Hog",
+        "url": "https://open.spotify.com/album/3OpzrTO9sSvUSxVd5zPhYp"
       },
       "artists": [
         {
-          "name": "IDY bran",
-          "url": "https://open.spotify.com/artist/5rc3NuCtECQu3KfAN2kdE3"
+          "name": "K3hree",
+          "url": "https://open.spotify.com/artist/0j6DZh33OoG6sDAgR78z3F"
         }
       ],
-      "duration_ms": 126204,
-      "name": "#NeXt To Losers",
-      "url": "https://open.spotify.com/track/2RE8nQ3kBBBVFsAjuSDjZo"
+      "duration_ms": 126024,
+      "name": "Ball Hog",
+      "url": "https://open.spotify.com/track/6u7JXmQ2WEM9nrJedKqzEi"
     },
     {
       "added_at": null,
@@ -95,22 +79,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "not enn a diss",
-        "url": "https://open.spotify.com/album/5dtJIvqX2O1XBbH3kRSFQL"
-      },
-      "artists": [
-        {
-          "name": "Taewitdak",
-          "url": "https://open.spotify.com/artist/11hMddoHgub1AGz7APSTjF"
-        }
-      ],
-      "duration_ms": 81176,
-      "name": "not enn a diss",
-      "url": "https://open.spotify.com/track/3uqA4hsYPKP5uOWlHYBGBO"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Tape Talk 2",
         "url": "https://open.spotify.com/album/1XMZz853xRJX1gTPUiMadl"
       },
@@ -131,6 +99,46 @@
       "duration_ms": 125433,
       "name": "Nottaburden",
       "url": "https://open.spotify.com/track/10nUAMDyOWjwqnwVxTaRbJ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "not enn a diss",
+        "url": "https://open.spotify.com/album/5dtJIvqX2O1XBbH3kRSFQL"
+      },
+      "artists": [
+        {
+          "name": "Taewitdak",
+          "url": "https://open.spotify.com/artist/11hMddoHgub1AGz7APSTjF"
+        }
+      ],
+      "duration_ms": 81176,
+      "name": "not enn a diss",
+      "url": "https://open.spotify.com/track/3uqA4hsYPKP5uOWlHYBGBO"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Life's a Trip",
+        "url": "https://open.spotify.com/album/0RISsf9p0MOwri9QE48gzD"
+      },
+      "artists": [
+        {
+          "name": "Indie Space",
+          "url": "https://open.spotify.com/artist/0W1Rb8JlinMAExLtluwWxr"
+        },
+        {
+          "name": "Jsmoovefromda4",
+          "url": "https://open.spotify.com/artist/6ASBx6pTEK9Wuify0Zeq3S"
+        },
+        {
+          "name": "Sadnation",
+          "url": "https://open.spotify.com/artist/03eBztaT761cekpkMOZEDY"
+        }
+      ],
+      "duration_ms": 130500,
+      "name": "Life's a Trip",
+      "url": "https://open.spotify.com/track/0cM12GscOSVBHvMWQcivGw"
     },
     {
       "added_at": null,
@@ -167,26 +175,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Life's a Trip",
-        "url": "https://open.spotify.com/album/0RISsf9p0MOwri9QE48gzD"
+        "name": "#NeXt To Losers",
+        "url": "https://open.spotify.com/album/1cNbpNRHISRufk7yCobq8c"
       },
       "artists": [
         {
-          "name": "Indie Space",
-          "url": "https://open.spotify.com/artist/0W1Rb8JlinMAExLtluwWxr"
-        },
-        {
-          "name": "Jsmoovefromda4",
-          "url": "https://open.spotify.com/artist/6ASBx6pTEK9Wuify0Zeq3S"
-        },
-        {
-          "name": "Sadnation",
-          "url": "https://open.spotify.com/artist/03eBztaT761cekpkMOZEDY"
+          "name": "IDY bran",
+          "url": "https://open.spotify.com/artist/5rc3NuCtECQu3KfAN2kdE3"
         }
       ],
-      "duration_ms": 130500,
-      "name": "Life's a Trip",
-      "url": "https://open.spotify.com/track/0cM12GscOSVBHvMWQcivGw"
+      "duration_ms": 126204,
+      "name": "#NeXt To Losers",
+      "url": "https://open.spotify.com/track/2RE8nQ3kBBBVFsAjuSDjZo"
     },
     {
       "added_at": null,
@@ -235,6 +235,30 @@
       "duration_ms": 212088,
       "name": "Purple Moncler",
       "url": "https://open.spotify.com/track/1MJa2HpKbYeearRpypBFEB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "idm",
+        "url": "https://open.spotify.com/album/5bbtt3Fxv0lzNr7zG516Zx"
+      },
+      "artists": [
+        {
+          "name": "Corbwtf",
+          "url": "https://open.spotify.com/artist/2aJYZdIWiiM8ACcWi08hRp"
+        },
+        {
+          "name": "ayerp",
+          "url": "https://open.spotify.com/artist/2SZYtMPDP304h1y7fMlAkC"
+        },
+        {
+          "name": "kantstressk",
+          "url": "https://open.spotify.com/artist/6Ls6tuzIJ7325qcMcPRmxU"
+        }
+      ],
+      "duration_ms": 142718,
+      "name": "idm",
+      "url": "https://open.spotify.com/track/0idGfkfDjVtLwRv4mWDIgW"
     },
     {
       "added_at": null,
@@ -299,30 +323,6 @@
       "duration_ms": 205752,
       "name": "american idol",
       "url": "https://open.spotify.com/track/2aQAToAJxqCC8i1dcXSLcm"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "idm",
-        "url": "https://open.spotify.com/album/5bbtt3Fxv0lzNr7zG516Zx"
-      },
-      "artists": [
-        {
-          "name": "Corbwtf",
-          "url": "https://open.spotify.com/artist/2aJYZdIWiiM8ACcWi08hRp"
-        },
-        {
-          "name": "ayerp",
-          "url": "https://open.spotify.com/artist/2SZYtMPDP304h1y7fMlAkC"
-        },
-        {
-          "name": "kantstressk",
-          "url": "https://open.spotify.com/artist/6Ls6tuzIJ7325qcMcPRmxU"
-        }
-      ],
-      "duration_ms": 142718,
-      "name": "idm",
-      "url": "https://open.spotify.com/track/0idGfkfDjVtLwRv4mWDIgW"
     },
     {
       "added_at": null,
@@ -439,6 +439,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Leftovr Drugz",
+        "url": "https://open.spotify.com/album/3kEZUJgiCDTfEMHJBSyxzu"
+      },
+      "artists": [
+        {
+          "name": "sixsick",
+          "url": "https://open.spotify.com/artist/0BqEJxpM3FdO3zOQxfQIDG"
+        }
+      ],
+      "duration_ms": 165009,
+      "name": "Everytime",
+      "url": "https://open.spotify.com/track/7zxJ1u8enmhpPNEExmKSbZ"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "catastrophe",
         "url": "https://open.spotify.com/album/1JZmYxLAjD3XgMFnhuiPPd"
       },
@@ -519,46 +535,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "On Baby",
-        "url": "https://open.spotify.com/album/6Q3XxN0xlDdMZSEIkZz4EX"
-      },
-      "artists": [
-        {
-          "name": "Slash4L",
-          "url": "https://open.spotify.com/artist/3n6TbPQYtcx4F1w9Yg388N"
-        }
-      ],
-      "duration_ms": 137081,
-      "name": "On Baby",
-      "url": "https://open.spotify.com/track/3dwVJA0W0SNZ4eCDJiCsYV"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "POMPEII // UTILITY",
-        "url": "https://open.spotify.com/album/3RoyVaZOzBSTfo6jm4dvSR"
-      },
-      "artists": [
-        {
-          "name": "MIKE",
-          "url": "https://open.spotify.com/artist/1wlzPS1hSNrkriIIwLFTmU"
-        },
-        {
-          "name": "Niontay",
-          "url": "https://open.spotify.com/artist/3wkT6THiKqbXC0jJpfKL7t"
-        },
-        {
-          "name": "SURF GANG",
-          "url": "https://open.spotify.com/artist/0rTeZQSxEg1XzZ1dFz6Moz"
-        }
-      ],
-      "duration_ms": 133500,
-      "name": "F.E.A.R. - feat. Niontay",
-      "url": "https://open.spotify.com/track/2gNXxgXqZTZuSLBiSV6HKS"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Bad Boy (with Young Thug)",
         "url": "https://open.spotify.com/album/5hUFZjxtqYvxm9FGUhHCdE"
       },
@@ -595,6 +571,62 @@
     {
       "added_at": null,
       "album": {
+        "name": "POMPEII // UTILITY",
+        "url": "https://open.spotify.com/album/3RoyVaZOzBSTfo6jm4dvSR"
+      },
+      "artists": [
+        {
+          "name": "MIKE",
+          "url": "https://open.spotify.com/artist/1wlzPS1hSNrkriIIwLFTmU"
+        },
+        {
+          "name": "Niontay",
+          "url": "https://open.spotify.com/artist/3wkT6THiKqbXC0jJpfKL7t"
+        },
+        {
+          "name": "SURF GANG",
+          "url": "https://open.spotify.com/artist/0rTeZQSxEg1XzZ1dFz6Moz"
+        }
+      ],
+      "duration_ms": 133500,
+      "name": "F.E.A.R. - feat. Niontay",
+      "url": "https://open.spotify.com/track/2gNXxgXqZTZuSLBiSV6HKS"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "On Baby",
+        "url": "https://open.spotify.com/album/6Q3XxN0xlDdMZSEIkZz4EX"
+      },
+      "artists": [
+        {
+          "name": "Slash4L",
+          "url": "https://open.spotify.com/artist/3n6TbPQYtcx4F1w9Yg388N"
+        }
+      ],
+      "duration_ms": 137081,
+      "name": "On Baby",
+      "url": "https://open.spotify.com/track/3dwVJA0W0SNZ4eCDJiCsYV"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Winners Circle",
+        "url": "https://open.spotify.com/album/5vUSDrTKzuAmrW5fB8ZPy1"
+      },
+      "artists": [
+        {
+          "name": "rexv2",
+          "url": "https://open.spotify.com/artist/1zYtGI84oTXVPEuT39M1IC"
+        }
+      ],
+      "duration_ms": 123211,
+      "name": "YOUTUBE",
+      "url": "https://open.spotify.com/track/7JFZXCelZMzyjmnolSBv53"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Voices In My Head",
         "url": "https://open.spotify.com/album/7qGgYsuOOTVWPJgaDebx74"
       },
@@ -611,26 +643,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "thinking of you, wherever you are",
-        "url": "https://open.spotify.com/album/35gtPnzUu1SUfM5BvCtoYB"
-      },
-      "artists": [
-        {
-          "name": "Savage Ga$p",
-          "url": "https://open.spotify.com/artist/0x7qiZJaal6j8qS7yCydFk"
-        },
-        {
-          "name": "Lil Shadow",
-          "url": "https://open.spotify.com/artist/3Orvb4DLJrPOZpEfMwfsKf"
-        }
-      ],
-      "duration_ms": 189231,
-      "name": "king of the pumpkin patch",
-      "url": "https://open.spotify.com/track/7yXA3nKDn6fZSj8IWpukUv"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "A Great Chaos",
         "url": "https://open.spotify.com/album/0HS8aknH0JQdMIiBVhyOCW"
       },
@@ -643,22 +655,6 @@
       "duration_ms": 182791,
       "name": "Nightcore 2",
       "url": "https://open.spotify.com/track/6p1j9OP2IBdzR5tgtyJk10"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Leftovr Drugz",
-        "url": "https://open.spotify.com/album/3kEZUJgiCDTfEMHJBSyxzu"
-      },
-      "artists": [
-        {
-          "name": "sixsick",
-          "url": "https://open.spotify.com/artist/0BqEJxpM3FdO3zOQxfQIDG"
-        }
-      ],
-      "duration_ms": 165009,
-      "name": "Everytime",
-      "url": "https://open.spotify.com/track/7zxJ1u8enmhpPNEExmKSbZ"
     },
     {
       "added_at": null,
@@ -695,22 +691,6 @@
       "duration_ms": 180389,
       "name": "Porsches In The Rain",
       "url": "https://open.spotify.com/track/0WMgVB4OEm5JEj08lBtBgf"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Winners Circle",
-        "url": "https://open.spotify.com/album/5vUSDrTKzuAmrW5fB8ZPy1"
-      },
-      "artists": [
-        {
-          "name": "rexv2",
-          "url": "https://open.spotify.com/artist/1zYtGI84oTXVPEuT39M1IC"
-        }
-      ],
-      "duration_ms": 123211,
-      "name": "YOUTUBE",
-      "url": "https://open.spotify.com/track/7JFZXCelZMzyjmnolSBv53"
     },
     {
       "added_at": null,
@@ -771,22 +751,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "REST",
-        "url": "https://open.spotify.com/album/3YKGounU4dfyFonglKYYJa"
-      },
-      "artists": [
-        {
-          "name": "JR",
-          "url": "https://open.spotify.com/artist/7kimVItP8cnqaaZNXmBfAc"
-        }
-      ],
-      "duration_ms": 126735,
-      "name": "Rest",
-      "url": "https://open.spotify.com/track/4BImskzTxVoHmruNNGVekd"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Everybody Hates 10",
         "url": "https://open.spotify.com/album/2Ljs7S5f0oExfgdCPJKko1"
       },
@@ -799,38 +763,6 @@
       "duration_ms": 106728,
       "name": "Air Bender",
       "url": "https://open.spotify.com/track/0SC10wGF4YMLIdL1QMGlm8"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Bank Is Open",
-        "url": "https://open.spotify.com/album/2bcxjvR1K2TP7Gyz7Jbdim"
-      },
-      "artists": [
-        {
-          "name": "Nb Bankz",
-          "url": "https://open.spotify.com/artist/0HOwMQocoFYdahNLRUtPKb"
-        }
-      ],
-      "duration_ms": 138017,
-      "name": "P!NK GUN",
-      "url": "https://open.spotify.com/track/08BRHjbgydIasySvi2lTpg"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Jersey",
-        "url": "https://open.spotify.com/album/22VaD5pmMG9ZEmbEIfbXIH"
-      },
-      "artists": [
-        {
-          "name": "Cl4pers",
-          "url": "https://open.spotify.com/artist/7J2iS8AJGjC7om2vgBXdDJ"
-        }
-      ],
-      "duration_ms": 163062,
-      "name": "Jersey",
-      "url": "https://open.spotify.com/track/4fFG5J3kEBFQ0tL6YVKrdn"
     },
     {
       "added_at": null,
@@ -851,6 +783,54 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Bank Is Open",
+        "url": "https://open.spotify.com/album/2bcxjvR1K2TP7Gyz7Jbdim"
+      },
+      "artists": [
+        {
+          "name": "Nb Bankz",
+          "url": "https://open.spotify.com/artist/0HOwMQocoFYdahNLRUtPKb"
+        }
+      ],
+      "duration_ms": 138017,
+      "name": "P!NK GUN",
+      "url": "https://open.spotify.com/track/08BRHjbgydIasySvi2lTpg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": ">Music",
+        "url": "https://open.spotify.com/album/1qSTmkNLnqc42ysyt43cba"
+      },
+      "artists": [
+        {
+          "name": "Shordie Shordie",
+          "url": "https://open.spotify.com/artist/5fyvTyetDr7gvLafBsEEhU"
+        }
+      ],
+      "duration_ms": 156815,
+      "name": "Straight Forward",
+      "url": "https://open.spotify.com/track/5QFebQipvG6fMprVVWlmvo"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Jersey",
+        "url": "https://open.spotify.com/album/22VaD5pmMG9ZEmbEIfbXIH"
+      },
+      "artists": [
+        {
+          "name": "Cl4pers",
+          "url": "https://open.spotify.com/artist/7J2iS8AJGjC7om2vgBXdDJ"
+        }
+      ],
+      "duration_ms": 163062,
+      "name": "Jersey",
+      "url": "https://open.spotify.com/track/4fFG5J3kEBFQ0tL6YVKrdn"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "heartpacing",
         "url": "https://open.spotify.com/album/34bayAIMD6AuIEk98t9x2Z"
       },
@@ -863,6 +843,22 @@
       "duration_ms": 102738,
       "name": "drama queen",
       "url": "https://open.spotify.com/track/39Q83U8EJjNU90MIQA1Wgh"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Winners Circle",
+        "url": "https://open.spotify.com/album/5vUSDrTKzuAmrW5fB8ZPy1"
+      },
+      "artists": [
+        {
+          "name": "rexv2",
+          "url": "https://open.spotify.com/artist/1zYtGI84oTXVPEuT39M1IC"
+        }
+      ],
+      "duration_ms": 128026,
+      "name": "CURRY SLIDE",
+      "url": "https://open.spotify.com/track/3fwvaufxWAwdqCtiHlejPM"
     }
   ],
   "unique_name": "Taewitdak Radio",

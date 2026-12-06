@@ -1,28 +1,28 @@
 {
   "description": "FurryRadio.com, furry music for furs, by furs.",
-  "num_followers": 1285,
+  "num_followers": 1288,
   "original_name": "FURRY RADIO",
   "owner": {
     "name": "Zunkz",
     "url": "https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya"
   },
-  "snapshot_id": "AAAGVf6AV3GNJonGah+nwicY9Hhy5X0P",
+  "snapshot_id": "AAAGWKT4ZkQqSnqJANhcTwa7Bp9IIuGc",
   "tracks": [
     {
-      "added_at": "2026-12-04 09:13:43",
+      "added_at": "2026-03-05 04:42:47",
       "album": {
-        "name": "Play",
-        "url": "https://open.spotify.com/album/3tav90QrTPlCbSxddlkOOz"
+        "name": "OFF",
+        "url": "https://open.spotify.com/album/5M0sT2VvXSZ3PdDDPHfrV0"
       },
       "artists": [
         {
-          "name": "Zenny",
-          "url": "https://open.spotify.com/artist/5SMFP03GsMF9j28hEzbdQM"
+          "name": "alottadogs",
+          "url": "https://open.spotify.com/artist/1vuMbz8SdGeSE8UaOQiXuN"
         }
       ],
-      "duration_ms": 126973,
-      "name": "Play",
-      "url": "https://open.spotify.com/track/55TXO58el98epYoNBXcydl"
+      "duration_ms": 181888,
+      "name": "OFF",
+      "url": "https://open.spotify.com/track/29NH9mu53OawWsVxFNbPKP"
     },
     {
       "added_at": "2026-03-05 04:42:47",
@@ -43,6 +43,38 @@
       "duration_ms": 140076,
       "name": "RUDOLPH REINDEER BOY",
       "url": "https://open.spotify.com/track/77UiDteFZF5JDw5ZdSMiMZ"
+    },
+    {
+      "added_at": "2026-12-05 08:41:43",
+      "album": {
+        "name": "PUPPY BRAINED X3",
+        "url": "https://open.spotify.com/album/4niRP7Toog3UhGzx47uLXj"
+      },
+      "artists": [
+        {
+          "name": "$leazy EZ",
+          "url": "https://open.spotify.com/artist/1xZf497QbAPpJG32O4csnT"
+        }
+      ],
+      "duration_ms": 217600,
+      "name": "PUPPY BRAINED",
+      "url": "https://open.spotify.com/track/1QcvnLPa9rqQjsj9anTrzp"
+    },
+    {
+      "added_at": "2026-12-04 09:13:43",
+      "album": {
+        "name": "Play",
+        "url": "https://open.spotify.com/album/3tav90QrTPlCbSxddlkOOz"
+      },
+      "artists": [
+        {
+          "name": "Zenny",
+          "url": "https://open.spotify.com/artist/5SMFP03GsMF9j28hEzbdQM"
+        }
+      ],
+      "duration_ms": 126973,
+      "name": "Play",
+      "url": "https://open.spotify.com/track/55TXO58el98epYoNBXcydl"
     },
     {
       "added_at": "2026-11-26 01:33:44",
@@ -555,22 +587,6 @@
       "duration_ms": 126614,
       "name": "IDONTKNOW",
       "url": "https://open.spotify.com/track/29Edn2FCyusZAwskKU7CPI"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "OFF",
-        "url": "https://open.spotify.com/album/5M0sT2VvXSZ3PdDDPHfrV0"
-      },
-      "artists": [
-        {
-          "name": "alottadogs",
-          "url": "https://open.spotify.com/artist/1vuMbz8SdGeSE8UaOQiXuN"
-        }
-      ],
-      "duration_ms": 181888,
-      "name": "OFF",
-      "url": "https://open.spotify.com/track/29NH9mu53OawWsVxFNbPKP"
     },
     {
       "added_at": "2026-03-05 04:42:47",

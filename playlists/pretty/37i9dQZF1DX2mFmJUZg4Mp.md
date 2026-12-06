@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2mFmJUZg4Mp.md) - [plain]
 
 > Soothing sounds of gentle rain.
 
-[Spotify](https://open.spotify.com/user/spotify) - 405,130 likes - 178 songs - 8 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 405,156 likes - 178 songs - 8 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -75,8 +75,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2mFmJUZg4Mp.md) - [plain]
 | 65 | [Steady Rural Rain](https://open.spotify.com/track/2M9dMZm19VVwBpJyi2vbSl) | [NatuREM](https://open.spotify.com/artist/03eX3RX46RbMeY7FA8xF99) | [Mind Calming Rainstorms](https://open.spotify.com/album/3Qx3DrWXvBGpnzxHoJqH9k) | 3:01 |
 | 66 | [Evening Sleepy Rain](https://open.spotify.com/track/66AEXwDpLz9Uwz3DWvMnUa) | [Weather and Nature Recordings](https://open.spotify.com/artist/7zkEyvgDJYnVeTTsFaReKe) | [Rain in the Woods](https://open.spotify.com/album/5U0KcCOfsryTk6AQnkwu4x) | 3:01 |
 | 67 | [Spring Raindrops](https://open.spotify.com/track/4NKxOyXxlnFBZb63wc2dtO) | [Karma Ritual](https://open.spotify.com/artist/0RtLQNCWl5myEPRUmhYX4b) | [Spring Raindrops](https://open.spotify.com/album/3ShaQ3s1X5yc2C1SBQSnt8) | 2:45 |
-| 68 | [costa rica jungle downpour](https://open.spotify.com/track/2HvAiax6XQNCORkA6S1WoF) | [NATURE](https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1), [rainbolt](https://open.spotify.com/artist/7s5ur9sUuCW6O3fd5phcS1) | [costa rica rains](https://open.spotify.com/album/3oxEFOaQCjpQxlBHeOBAuV) | 2:14 |
-| 69 | [Soft Rain](https://open.spotify.com/track/7uhhqbiteyUoklYOyVnxQM) | [Rain Hive](https://open.spotify.com/artist/7926Y6ve9rJTFcjeCYTjqx) | [Soft Rain Yoga Rain](https://open.spotify.com/album/77ylajNLXTih9sHLxs9cGo) | 2:02 |
+| 68 | [Soft Rain](https://open.spotify.com/track/7uhhqbiteyUoklYOyVnxQM) | [Rain Hive](https://open.spotify.com/artist/7926Y6ve9rJTFcjeCYTjqx) | [Soft Rain Yoga Rain](https://open.spotify.com/album/77ylajNLXTih9sHLxs9cGo) | 2:02 |
+| 69 | [costa rica jungle downpour](https://open.spotify.com/track/2HvAiax6XQNCORkA6S1WoF) | [NATURE](https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1), [rainbolt](https://open.spotify.com/artist/7s5ur9sUuCW6O3fd5phcS1) | [costa rica rains](https://open.spotify.com/album/3oxEFOaQCjpQxlBHeOBAuV) | 2:14 |
 | 70 | [Forest Spirits \(Rain\)](https://open.spotify.com/track/3VeEplQsKzt4ls3tTJrtvO) | [NatuREM](https://open.spotify.com/artist/03eX3RX46RbMeY7FA8xF99) | [Gentle Waters](https://open.spotify.com/album/2JDyyTD89nIEtUddaUuawD) | 2:40 |
 | 71 | [Backyard Drops](https://open.spotify.com/track/7kLuFSEW5zwkIG3UJTv1Oz) | [Scientific Sleep](https://open.spotify.com/artist/02Mjmf0YHGLykH3ET3nJ37) | [Backyard Drops](https://open.spotify.com/album/04N16a2eIMoSJuVUTrnZtZ) | 2:24 |
 | 72 | [Clouds Dispersing](https://open.spotify.com/track/5bAkEjQbEIqZsuAcwNPBeP) | [Smoothe Sounds](https://open.spotify.com/artist/530BQdnWKWSFYjg8SKUGbN) | [Rain In The City](https://open.spotify.com/album/4c9wDQS5nG07YRVzUsKdEN) | 3:22 |
@@ -104,8 +104,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2mFmJUZg4Mp.md) - [plain]
 | 94 | [Rain by Marsh \(Nature\)](https://open.spotify.com/track/5HTFXeKnoLF9uqSHThRuyX) | [Shorenights](https://open.spotify.com/artist/5LG3LsvrCVe6h2BVrcaqc1) | [Tidal Marsh \(Nature\)](https://open.spotify.com/album/5Q50ibdcpK2F1qo6LLdpEc) | 2:44 |
 | 95 | [Cozy Calming Nocturnal Rain](https://open.spotify.com/track/7yfJG16maztJXFzCQ3RJEa) | [Drip\-Drop](https://open.spotify.com/artist/0iDx4sYtJ0FfXi5tdGGXTA) | [Nocturnal Cozy Rain](https://open.spotify.com/album/3C4JU2iVIEI5F8B59b7upA) | 2:40 |
 | 96 | [Rainy Nights](https://open.spotify.com/track/6NjY2QmltNePODQYrqPXYE) | [Digilake](https://open.spotify.com/artist/0036ceq10ETP3tGK3AHNcr) | [Rainy Nights](https://open.spotify.com/album/71hbKiEU2dYzoMxmw4BHYL) | 2:53 |
-| 97 | [Warm Summer Rain](https://open.spotify.com/track/4PYcFKKiVUp92libw3naT1) | [Criollo Clouds](https://open.spotify.com/artist/2oV0NR81ygDpyfMqZoC4Wz) | [Warm Summer Rain](https://open.spotify.com/album/6yZFQrqbtGNymHCzkczaux) | 3:02 |
-| 98 | [Lincoln Way Rain](https://open.spotify.com/track/1JWlvNpLfNzUADfdGxIWeV) | [Granular FX](https://open.spotify.com/artist/6SVaii2FdnEI4ssRydFvmu) | [San Fran Rain](https://open.spotify.com/album/6lYjuIVLa2ZpjUtNO6qwWR) | 2:35 |
+| 97 | [Lincoln Way Rain](https://open.spotify.com/track/1JWlvNpLfNzUADfdGxIWeV) | [Granular FX](https://open.spotify.com/artist/6SVaii2FdnEI4ssRydFvmu) | [San Fran Rain](https://open.spotify.com/album/6lYjuIVLa2ZpjUtNO6qwWR) | 2:35 |
+| 98 | [Warm Summer Rain](https://open.spotify.com/track/4PYcFKKiVUp92libw3naT1) | [Criollo Clouds](https://open.spotify.com/artist/2oV0NR81ygDpyfMqZoC4Wz) | [Warm Summer Rain](https://open.spotify.com/album/6yZFQrqbtGNymHCzkczaux) | 3:02 |
 | 99 | [Dragonflies](https://open.spotify.com/track/0rCLlfy2i0eMLmtVfiWXsd) | [Tom D\. Waters](https://open.spotify.com/artist/4zZDLZEKVgScOJcWnWXeOh) | [Dragonflies](https://open.spotify.com/album/3idhIrh3mt0jFMq4aegMIS) | 2:32 |
 | 100 | [Strawberry Rain](https://open.spotify.com/track/06EYu330c8GVTs3fDGJ0pD) | [DreamDrops](https://open.spotify.com/artist/0wv2UcMaagFUFqzqbBW7za) | [Strawberry Rain](https://open.spotify.com/album/2sQA6ju0ve2lCiPHJo4VC1) | 3:32 |
 | 101 | [Tonnerre au printemps](https://open.spotify.com/track/2HrG87Rc7DgpjyI02rcMPS) | [Linata Ebow](https://open.spotify.com/artist/11gO4yNtiNZ8xajSwSjjWw) | [Tonnerre au printemps](https://open.spotify.com/album/6kZ83TrcHx2QQIL3pfNTAF) | 2:55 |
@@ -156,9 +156,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2mFmJUZg4Mp.md) - [plain]
 | 146 | [Tranquil Paradise \(Rain\)](https://open.spotify.com/track/57NwiOoENYGkilePs3H9xY) | [Earth Alliance](https://open.spotify.com/artist/4u2F224Db72rESovXGKNGZ) | [Pieces of Paradise \(Nature\)](https://open.spotify.com/album/2DLSPTlBNC8o12gNrRN8mQ) | 3:00 |
 | 147 | [Mellow Rainy Ambience](https://open.spotify.com/track/5g81WmGEFIAfcvJoXrDFfG) | [Earth's Rain](https://open.spotify.com/artist/0ZLtBstrrgOcaDzUkGy9il) | [Mellow Rainy Ambience](https://open.spotify.com/album/71N34XlEktcVejzbArFRAw) | 3:01 |
 | 148 | [Rain For Relaxation](https://open.spotify.com/track/5WAqDgplhuoFBG4IUdEP4J) | [The Calm Factory](https://open.spotify.com/artist/2ZFshTMWFRTaeIuk7ryC4s) | [Rain For Relaxation](https://open.spotify.com/album/4tcF6ddU4hcwD78mHyuXFn) | 2:37 |
-| 149 | [Chuva do sono](https://open.spotify.com/track/5muT9BRTYgm6ItX3Pth2gt) | [Chuva Recordare](https://open.spotify.com/artist/4v0M5B3W74hdbwgBHZ5wEQ) | [Chuva suave calma](https://open.spotify.com/album/5pALCqXwTLfawDv2GsTa8r) | 2:00 |
+| 149 | [Sonidos de lluvia para dormir](https://open.spotify.com/track/2Gzu7T11dpKH9Vb7JwctOr) | [Biblioteca del Sueño](https://open.spotify.com/artist/5D1CXEnAotW2Hy3gdyWYEW) | [Chuva para relaxar](https://open.spotify.com/album/55xW5bMOYByBLld2Ccek0d) | 2:53 |
 | 150 | [Riviera \(Rain\)](https://open.spotify.com/track/518IdlKjd1Pv7gTaa1ig2v) | [Shorenights](https://open.spotify.com/artist/5LG3LsvrCVe6h2BVrcaqc1) | [Yugen \(Nature\)](https://open.spotify.com/album/1jcqwtMzGwHCGRD2BzfNXa) | 3:00 |
-| 151 | [Sonidos de lluvia para dormir](https://open.spotify.com/track/2Gzu7T11dpKH9Vb7JwctOr) | [Biblioteca del Sueño](https://open.spotify.com/artist/5D1CXEnAotW2Hy3gdyWYEW) | [Chuva para relaxar](https://open.spotify.com/album/55xW5bMOYByBLld2Ccek0d) | 2:53 |
+| 151 | [Chuva do sono](https://open.spotify.com/track/5muT9BRTYgm6ItX3Pth2gt) | [Chuva Recordare](https://open.spotify.com/artist/4v0M5B3W74hdbwgBHZ5wEQ) | [Chuva suave calma](https://open.spotify.com/album/5pALCqXwTLfawDv2GsTa8r) | 2:00 |
 | 152 | [Summer Night Rain](https://open.spotify.com/track/72ThseXCl98F5m9UD6wa2r) | [Drive In The Rain](https://open.spotify.com/artist/2LKvEzYDkO2IWlIEKXeVvo) | [Spring Time Rain Sounds](https://open.spotify.com/album/4PVHNt8EHuF3Y60Y886HYv) | 2:21 |
 | 153 | [Thailand Thunderstorm \(Nature\)](https://open.spotify.com/track/5RCT6cwxeRYNV4KbOh1taU) | [Earth Alliance](https://open.spotify.com/artist/4u2F224Db72rESovXGKNGZ) | [Pieces of Paradise \(Nature\)](https://open.spotify.com/album/2DLSPTlBNC8o12gNrRN8mQ) | 4:11 |
 | 154 | [Chuva soa para dormir](https://open.spotify.com/track/5sMzZKg6SLtG5lcudEpDLC) | [The Calm Factory](https://open.spotify.com/artist/2ZFshTMWFRTaeIuk7ryC4s) | [Rain For Relaxation](https://open.spotify.com/album/4tcF6ddU4hcwD78mHyuXFn) | 2:20 |

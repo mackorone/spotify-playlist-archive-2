@@ -1985,6 +1985,24 @@
     },
     {
       "album": {
+        "name": "FOR YOUR LOVE",
+        "url": "https://open.spotify.com/album/1OWuoDnuHL57O621vP9GHb"
+      },
+      "artists": [
+        {
+          "name": "Hotbwoy",
+          "url": "https://open.spotify.com/artist/7GMz9gIuDQVXrUFPbC3W8P"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205008,
+      "name": "FOR YOUR LOVE",
+      "url": "https://open.spotify.com/track/0DoHCd7lsNT4FTLjLmCPO4"
+    },
+    {
+      "album": {
         "name": "FRESA",
         "url": "https://open.spotify.com/album/4uqqB0p3BjugeFdIVzvdD1"
       },

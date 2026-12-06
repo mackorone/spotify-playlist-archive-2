@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXXRO8Hsxc4q.md) - [plain]
 
 > Create new habits in the new year with gentle Ambient meditations.
 
-[Spotify](https://open.spotify.com/user/spotify) - 103,531 likes - 150 songs - 6 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 103,599 likes - 150 songs - 6 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXXRO8Hsxc4q.md) - [plain]
 | 149 | [Distant Whispers](https://open.spotify.com/track/5FrbzSsNadUhax6XbSKNHW) | [Mathilda Skonare Karlsson](https://open.spotify.com/artist/3vX7jDlJLIsbGSLSVRHunP) | [Distant Whispers](https://open.spotify.com/album/19SYVKAzQUsFWiRYyxju5R) | 2:54 |
 | 150 | [Elfic Mantra](https://open.spotify.com/track/089t8knhOvdhOaMphM09Ch) | [Solstice Soundwave](https://open.spotify.com/artist/3Cd3adDx2xIATvRvypEoGG) | [Elfic Mantra](https://open.spotify.com/album/5YzrnkkE3mbDTmtYcXKusG) | 3:18 |
 
-Snapshot ID: `AAAAADz6hLQ0fdh4GY6rQp6kKXshrPW7`
+Snapshot ID: `AAAAAF4oT2wXtAIqm7XgDJ+YLLMMi4j/`

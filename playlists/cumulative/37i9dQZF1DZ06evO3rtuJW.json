@@ -953,6 +953,32 @@
     },
     {
       "album": {
+        "name": "25",
+        "url": "https://open.spotify.com/album/0n05EpnZ8QxkDW8zDJ8Lf2"
+      },
+      "artists": [
+        {
+          "name": "G Herbo",
+          "url": "https://open.spotify.com/artist/5QdEbQJ3ylBnc3gsIASAT5"
+        },
+        {
+          "name": "Polo G",
+          "url": "https://open.spotify.com/artist/6AgTAQt8XS6jRWi4sX7w49"
+        },
+        {
+          "name": "Lil Tjay",
+          "url": "https://open.spotify.com/artist/6jGMq4yGs7aQzuGsMgVgZR"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222238,
+      "name": "Cry No More",
+      "url": "https://open.spotify.com/track/6Aieet6BjILaVITqDYIdiL"
+    },
+    {
+      "album": {
         "name": "Gangsta Grillz: Mvrda Gvng",
         "url": "https://open.spotify.com/album/47SL6DJhs2qlFnP1CyCeos"
       },
@@ -3828,7 +3854,7 @@
       ],
       "date_added": "2022-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 198400,
       "name": "Ridin Wit It",
       "url": "https://open.spotify.com/track/4qgiNIcSGkBy2AQe6ueIRn"

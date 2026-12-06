@@ -1,6 +1,6 @@
 {
   "description": "Beste Nederlandstalige songs uit de 90's! Cover: Acda en de Munnik",
-  "num_followers": 86391,
+  "num_followers": 86408,
   "original_name": "90's Nederlandstalig",
   "owner": {
     "name": "Spotify",
@@ -467,22 +467,6 @@
     {
       "added_at": "2024-07-09 16:41:04",
       "album": {
-        "name": "Het Mooiste & Het Beste",
-        "url": "https://open.spotify.com/album/3XiJiFN96NyaWs728epe59"
-      },
-      "artists": [
-        {
-          "name": "Frank Boeijen",
-          "url": "https://open.spotify.com/artist/0e6dXSbAaFM0M9SlsgHIBj"
-        }
-      ],
-      "duration_ms": 161093,
-      "name": "Zeg Me Dat Het Niet Zo Is",
-      "url": "https://open.spotify.com/track/5SO1xQrOt9JfiLsNmp2Ha8"
-    },
-    {
-      "added_at": "2024-07-09 16:41:04",
-      "album": {
         "name": "Voltooid Verleden Tijd",
         "url": "https://open.spotify.com/album/7qYL5WgJIzwEYCZszBG5vO"
       },
@@ -495,6 +479,22 @@
       "duration_ms": 301506,
       "name": "De wedstrijd",
       "url": "https://open.spotify.com/track/5Dxa2mLRNttIlADdbUjY1e"
+    },
+    {
+      "added_at": "2024-07-09 16:41:04",
+      "album": {
+        "name": "Het Mooiste & Het Beste",
+        "url": "https://open.spotify.com/album/3XiJiFN96NyaWs728epe59"
+      },
+      "artists": [
+        {
+          "name": "Frank Boeijen",
+          "url": "https://open.spotify.com/artist/0e6dXSbAaFM0M9SlsgHIBj"
+        }
+      ],
+      "duration_ms": 161093,
+      "name": "Zeg Me Dat Het Niet Zo Is",
+      "url": "https://open.spotify.com/track/5SO1xQrOt9JfiLsNmp2Ha8"
     },
     {
       "added_at": "2024-07-09 16:41:04",

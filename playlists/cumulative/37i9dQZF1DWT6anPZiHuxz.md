@@ -4,7 +4,7 @@
 
 > Chasing that runner's high!
 
-496 songs - 1 day 2 hr 53 min
+497 songs - 1 day 2 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -20,6 +20,7 @@
 | [Abracadabra](https://open.spotify.com/track/5ZLUm9eab8y3tqQ1OhQSHI) | [Lady Gaga](https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms) | [Abracadabra](https://open.spotify.com/album/2I6LyArz82waG94e9V5B9d) | 3:43 | 2025-02-07 |  |
 | [Actin' Tough](https://open.spotify.com/track/507j66jaEEUU11uFSTOHFM) | [Dean Turnley](https://open.spotify.com/artist/3BcWcwYXVjvLWHMGKsuvsd) | [Actin' Tough](https://open.spotify.com/album/0lL98VdijOX8PAeg6sl8MZ) | 3:07 | 2026-04-03 |  |
 | [Addicted](https://open.spotify.com/track/14yugoFdkgO8ZUxLlX6fpJ) | [Jackie Hollander](https://open.spotify.com/artist/5ykY9Uweo3gl5VFpb6z6pQ) | [Addicted](https://open.spotify.com/album/3BxfwMC0HjWxk7muzxUqyk) | 2:43 | 2026-01-23 |  |
+| [Addicted](https://open.spotify.com/track/2q4ihvgDdJp7TxS5cNipao) | [Larry Latenight](https://open.spotify.com/artist/23wFOj7b7mywwkpPOAUjZf), [CircoLoco Records](https://open.spotify.com/artist/473Lb5bIpzUsXMsHKhZGDf) | [Addicted](https://open.spotify.com/album/5opZ5dcLlvWw4HL8rUlQnf) | 3:38 | 2026-12-04 |  |
 | [Ain't In LA \- Coachella 2016 Remix](https://open.spotify.com/track/4Ev2R78P8cMZcdmv3RCUlI) | [ADÉLA](https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP), [Dylan Brady](https://open.spotify.com/artist/2Cm6C9PNHioyjRKBfO7n9N) | [Ain't In LA \(Coachella 2016 Remix\)](https://open.spotify.com/album/6V4OIUUSIuf6Hfx9lbYVMG) | 2:50 | 2026-10-02 |  |
 | [All For Love \- Luca Schreiner Remix](https://open.spotify.com/track/6dzyIO2KpLofsypXbLGOWw) | [Tungevaag](https://open.spotify.com/artist/49CE2ffZ6Z3zeYSDauSKck), [Raaban](https://open.spotify.com/artist/4cSYNpczcvTUpnPMFDLsIc), [Richard Smitt](https://open.spotify.com/artist/1ZDET5tZjBIjNBb7WIqGTw), [Luca Schreiner](https://open.spotify.com/artist/5fiYAV2DWASxAUKDq7Gbe9) | [All For Love \(Luca Schreiner Remix\)](https://open.spotify.com/album/7rCrFGaA1i0t0czGdbb1S0) | 2:58 | 2022-08-12 | 2024-01-20 |
 | [ALL MY LOVE \- PNAU x Coldplay](https://open.spotify.com/track/0TwKov50GELgwuAW4I3oeN) | [Coldplay](https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU), [PNAU](https://open.spotify.com/artist/6n28c9qs9hNGriNa72b26u) | [ALL MY LOVE \(PNAU x Coldplay\)](https://open.spotify.com/album/5ndvwHbg1XuPobvdNIhguO) | 3:14 | 2024-11-29 | 2025-06-28 |
@@ -88,7 +89,7 @@
 | [Come Find Me \(with Clementine Douglas\)](https://open.spotify.com/track/71Zw15qOwDpmQTPbFVPp13) | [MK](https://open.spotify.com/artist/1yqxFtPHKcGcv6SXZNdyT9), [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6) | [Come Find Me](https://open.spotify.com/album/6N1oJNIThtU27PDGpo0Fnw) | 3:27 | 2025-10-31 | 2026-11-25 |
 | [Comes and Goes](https://open.spotify.com/track/3xQPerJjDVZrSFVE340D8r) | [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4) | [Comes and Goes](https://open.spotify.com/album/4hKZm0EEZeOi7tbUhXTeCs) | 4:22 | 2026-05-22 | 2026-07-18 |
 | [Comes and Goes \- Dom Dolla Remix](https://open.spotify.com/track/3vVapQ0417yRGO66kWT2V3) | [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4), [Dom Dolla](https://open.spotify.com/artist/205i7E8fNVfojowcQSfK9m) | [Comes and Goes \(Dom Dolla Remix\)](https://open.spotify.com/album/0P1a7qP5rKjk9tCdj8SAd5) | 4:27 | 2026-07-17 |  |
-| [COMING OF AGE](https://open.spotify.com/track/7nAguwk4MKZQL6dvQOEUdH) | [METTE](https://open.spotify.com/artist/6ukMeuNl2eHxb2z9mTFuKL) | [COMING OF AGE](https://open.spotify.com/album/44XxuIv80nwbm3TfqBXmek) | 4:08 | 2026-04-17 |  |
+| [COMING OF AGE](https://open.spotify.com/track/7nAguwk4MKZQL6dvQOEUdH) | [METTE](https://open.spotify.com/artist/6ukMeuNl2eHxb2z9mTFuKL) | [COMING OF AGE](https://open.spotify.com/album/44XxuIv80nwbm3TfqBXmek) | 4:08 | 2026-04-17 | 2026-12-06 |
 | [Complicated \(feat\. Kiiara\) \- Robin Schulz Remix](https://open.spotify.com/track/30jTflhN1ExdH9RCBTVlcl) | [Dimitri Vegas & Like Mike](https://open.spotify.com/artist/73jBynjsVtofjRpdpRAJGk), [David Guetta](https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai), [Kiiara](https://open.spotify.com/artist/4u5smJBskI6Adzv08PuiUP), [Robin Schulz](https://open.spotify.com/artist/3t5xRXzsuZmMDkQzgOX35S) | [Complicated \(feat\. Kiiara\) \[The Remixes part 2\]](https://open.spotify.com/album/3qZPfFEPFDfZUsS8NCyavr) | 4:49 | 2022-08-12 | 2023-01-04 |
 | [Contact](https://open.spotify.com/track/2BVyRnQTr2by4dvTdhP6LI) | [Gorgon City](https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx), [Interplanetary Criminal](https://open.spotify.com/artist/6uJ51uV5rYzu1MJkC4CceI) | [Contact](https://open.spotify.com/album/1sCsiqGXef6RuggffHQKSS) | 3:07 | 2026-01-09 | 2026-04-18 |
 | [Cops & Robbers](https://open.spotify.com/track/5pa2ZyJ3dIEmxRDW74msQi) | [Sammy Virji](https://open.spotify.com/artist/1GuqTQbuixFHD6eBkFwVcb), [Skepta](https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN) | [Cops & Robbers](https://open.spotify.com/album/6ISsvqjVEeShpIhZir687U) | 2:41 | 2025-05-30 | 2026-04-18 |

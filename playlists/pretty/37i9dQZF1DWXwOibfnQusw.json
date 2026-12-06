@@ -1,6 +1,6 @@
 {
   "description": "Music Cristiana para toda la familia!",
-  "num_followers": 2433,
+  "num_followers": 2437,
   "original_name": "Ni\u00f1os Cristianos",
   "owner": {
     "name": "Spotify",
@@ -123,18 +123,22 @@
     {
       "added_at": "2026-08-01 02:41:17",
       "album": {
-        "name": "Canta Y Rie",
-        "url": "https://open.spotify.com/album/6DVmSe200tVimu1cLGwUkG"
+        "name": "A Danzar",
+        "url": "https://open.spotify.com/album/5j00peGbFZlbph2dlQsZD1"
       },
       "artists": [
         {
-          "name": "Canta Y Rie",
-          "url": "https://open.spotify.com/artist/7LMW8Tb18FZ9btvEA4c3iH"
+          "name": "Canticuentos",
+          "url": "https://open.spotify.com/artist/4R4q5rN3KAEFfLvpC94T2j"
+        },
+        {
+          "name": "Coro Renacer",
+          "url": "https://open.spotify.com/artist/49mv8PdWS6nUjC7BZlRPSP"
         }
       ],
-      "duration_ms": 161390,
-      "name": "Dios Me Ama",
-      "url": "https://open.spotify.com/track/3wHJTYvg75zrP0iXYcxrVQ"
+      "duration_ms": 91666,
+      "name": "A Danzar",
+      "url": "https://open.spotify.com/track/5JJMWmzo2cWqHewyS8mnyp"
     },
     {
       "added_at": "2026-08-01 02:41:17",
@@ -171,22 +175,18 @@
     {
       "added_at": "2026-08-01 02:41:17",
       "album": {
-        "name": "A Danzar",
-        "url": "https://open.spotify.com/album/5j00peGbFZlbph2dlQsZD1"
+        "name": "Canta Y Rie",
+        "url": "https://open.spotify.com/album/6DVmSe200tVimu1cLGwUkG"
       },
       "artists": [
         {
-          "name": "Canticuentos",
-          "url": "https://open.spotify.com/artist/4R4q5rN3KAEFfLvpC94T2j"
-        },
-        {
-          "name": "Coro Renacer",
-          "url": "https://open.spotify.com/artist/49mv8PdWS6nUjC7BZlRPSP"
+          "name": "Canta Y Rie",
+          "url": "https://open.spotify.com/artist/7LMW8Tb18FZ9btvEA4c3iH"
         }
       ],
-      "duration_ms": 91666,
-      "name": "A Danzar",
-      "url": "https://open.spotify.com/track/5JJMWmzo2cWqHewyS8mnyp"
+      "duration_ms": 161390,
+      "name": "Dios Me Ama",
+      "url": "https://open.spotify.com/track/3wHJTYvg75zrP0iXYcxrVQ"
     },
     {
       "added_at": "2026-08-01 02:41:17",

@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Las canciones que pon\u00edan a bailar a todo M\u00e9xico! Alberto V\u00e1zquez en portada.",
-  "num_followers": 191263,
+  "num_followers": 191280,
   "original_name": "Los 60 M\u00e9xico",
   "owner": {
     "name": "Spotify",
@@ -251,22 +251,6 @@
     {
       "added_at": "2020-03-18 04:18:26",
       "album": {
-        "name": "Los Originales",
-        "url": "https://open.spotify.com/album/5UnYv67PEkeTWnlkBL1s5a"
-      },
-      "artists": [
-        {
-          "name": "Los Seven Days",
-          "url": "https://open.spotify.com/artist/76Zp92FdrV5z00lcCMcZNp"
-        }
-      ],
-      "duration_ms": 149813,
-      "name": "Sospecha",
-      "url": "https://open.spotify.com/track/0siRDrhbWLCoCdJt0Cv0dq"
-    },
-    {
-      "added_at": "2020-03-18 04:18:26",
-      "album": {
         "name": "Cuentame",
         "url": "https://open.spotify.com/album/7pHfAknqhkk00kN1H5pBqs"
       },
@@ -279,6 +263,22 @@
       "duration_ms": 224533,
       "name": "Rosas en el Mar",
       "url": "https://open.spotify.com/track/3I88eZa7wG0HrbOQeVRKMM"
+    },
+    {
+      "added_at": "2020-03-18 04:18:26",
+      "album": {
+        "name": "Los Originales",
+        "url": "https://open.spotify.com/album/5UnYv67PEkeTWnlkBL1s5a"
+      },
+      "artists": [
+        {
+          "name": "Los Seven Days",
+          "url": "https://open.spotify.com/artist/76Zp92FdrV5z00lcCMcZNp"
+        }
+      ],
+      "duration_ms": 149813,
+      "name": "Sospecha",
+      "url": "https://open.spotify.com/track/0siRDrhbWLCoCdJt0Cv0dq"
     },
     {
       "added_at": "2020-03-18 04:18:26",
@@ -665,22 +665,6 @@
       "url": "https://open.spotify.com/track/58sFSHe9jClg9giSmlG1rH"
     },
     {
-      "added_at": "2020-03-18 04:18:26",
-      "album": {
-        "name": "Los Originales",
-        "url": "https://open.spotify.com/album/1rRZ2R9pDKnULllvloJguy"
-      },
-      "artists": [
-        {
-          "name": "Los Digers",
-          "url": "https://open.spotify.com/artist/3VCEQh1kN4JWyyphBt1IMV"
-        }
-      ],
-      "duration_ms": 165154,
-      "name": "Si me quieres",
-      "url": "https://open.spotify.com/track/14LwPPMfMz0KHESFo2dUf4"
-    },
-    {
       "added_at": "2024-07-12 13:46:41",
       "album": {
         "name": "100% Mexican Groovy: Batalla Estelar",
@@ -695,6 +679,22 @@
       "duration_ms": 166603,
       "name": "Tumbaloflesicodelicomicoso",
       "url": "https://open.spotify.com/track/1Ae5yrpad97frKpGWjRVVD"
+    },
+    {
+      "added_at": "2020-03-18 04:18:26",
+      "album": {
+        "name": "Los Originales",
+        "url": "https://open.spotify.com/album/1rRZ2R9pDKnULllvloJguy"
+      },
+      "artists": [
+        {
+          "name": "Los Digers",
+          "url": "https://open.spotify.com/artist/3VCEQh1kN4JWyyphBt1IMV"
+        }
+      ],
+      "duration_ms": 165154,
+      "name": "Si me quieres",
+      "url": "https://open.spotify.com/track/14LwPPMfMz0KHESFo2dUf4"
     },
     {
       "added_at": "2020-03-18 04:18:26",

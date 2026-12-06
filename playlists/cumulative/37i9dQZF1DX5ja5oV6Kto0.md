@@ -4,7 +4,7 @@
 
 > The new wave of alternative, genre\-bending and creative afro fusion music: Zaylevelten
 
-1,218 songs - 2 day 10 hr 5 min
+1,219 songs - 2 day 10 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -416,7 +416,7 @@
 | [Genuine \(ft\. SOLIS\)](https://open.spotify.com/track/46siAqYfYeT5fWHStdXN28) | [SirBastien](https://open.spotify.com/artist/4J3AoVEbI3WEaR8LHVAwRC), [SOLIS](https://open.spotify.com/artist/6Yv9GLPMVN1okoETQXHUAh) | [Jellyfish](https://open.spotify.com/album/4kLxWUzWC2ljw7QLHeWAUg) | 2:39 | 2022-04-21 | 2022-10-29 |
 | [Get Down \(feat\. Azanti & Chrystel\)](https://open.spotify.com/track/6pvDq4tfrVMHpN1oYl6B6M) | [Jaylon](https://open.spotify.com/artist/0LPjWuF3g2DJwDODD5aGr4), [Azanti](https://open.spotify.com/artist/72JYdP98St11Hga6yN2PGl), [Chrystel](https://open.spotify.com/artist/256du56ykQ0aoQBdKFCDH0) | [Get Down](https://open.spotify.com/album/2LjsqVupASnDrP4ShBBotE) | 2:43 | 2022-04-21 | 2023-06-17 |
 | [Gettin' Hot](https://open.spotify.com/track/0IEaZK2lHVRaTBiyqQaaUQ) | [Azanti](https://open.spotify.com/artist/72JYdP98St11Hga6yN2PGl) | [Gettin' Hot](https://open.spotify.com/album/0otN5Uk42fJzAtyMmPrLc0) | 3:44 | 2022-07-28 | 2023-05-05 |
-| [ghanamu$tgo](https://open.spotify.com/track/0ZUHbz1wLbdOOnl0lVih23) | [ARTSALGHUL](https://open.spotify.com/artist/3hXlGRJuBMCg9xJ41BSWkf) | [ghanamu$tgo](https://open.spotify.com/album/0a085Ir8NI4ezgglf0Cs3L) | 1:57 | 2026-07-10 |  |
+| [ghanamu$tgo](https://open.spotify.com/track/0ZUHbz1wLbdOOnl0lVih23) | [ARTSALGHUL](https://open.spotify.com/artist/3hXlGRJuBMCg9xJ41BSWkf) | [ghanamu$tgo](https://open.spotify.com/album/0a085Ir8NI4ezgglf0Cs3L) | 1:57 | 2026-07-10 | 2026-12-06 |
 | [Ghost](https://open.spotify.com/track/1657TMy2s7p8ttQ6At4205) | [mau from nowhere](https://open.spotify.com/artist/7MZ8Hh17R6vfPDn9UCkvuf) | [Ghost](https://open.spotify.com/album/5M0tWFBo6ItzgyrCmf0Av6) | 3:28 | 2022-12-02 | 2023-02-11 |
 | [Gimme Ur Luv](https://open.spotify.com/track/41Y4HI6j3MO763wGudQtAP) | [Efe Oraka](https://open.spotify.com/artist/5Q53UO2TC6Nwbx0qVCmcxo) | [Gimme Ur Luv](https://open.spotify.com/album/1Yjr8ett0KVRZlM2IkaviJ) | 2:25 | 2026-02-27 | 2026-03-26 |
 | [gin and wine \(ginuwine\)](https://open.spotify.com/track/33u4lROskD2GSckbtsjCVI) | [tg.blk](https://open.spotify.com/artist/24ygMLBnr7isvmgvAx2Phm) | [gin and wine \(ginuwine\)](https://open.spotify.com/album/3JwhKO0Pw10XKRlgFC9PL0) | 2:09 | 2024-02-23 | 2024-06-14 |
@@ -535,6 +535,7 @@
 | [INTERMISSION](https://open.spotify.com/track/3Nn6h1A0DhGnfnMSWw73HQ) | [SGaWD](https://open.spotify.com/artist/4ufHiOJK9tL0y3QfNwGJ6l) | [INTERMISSION](https://open.spotify.com/album/2bIfTq7gNYqPUGR7YIhZW7) | 2:48 | 2023-03-30 | 2023-06-17 |
 | [International Collector](https://open.spotify.com/track/3loWkeEtVnG0RoJjkzm760) | [Cruel Santino](https://open.spotify.com/artist/15GgEOJiFyjQm4tZ4D7qih) | [International Collector / Oz.](https://open.spotify.com/album/3HEIDd1ULSIGXLySINdbaK) | 1:55 | 2026-08-07 |  |
 | [interplanetary](https://open.spotify.com/track/68RlQU5kqW6EZJPLx3e1ML) | [Raytheboffin](https://open.spotify.com/artist/0Z7d6NoIt6baFGelxJyy1r) | [you make me feel](https://open.spotify.com/album/4EdOUzybtrtPOKZgOdLKoa) | 2:03 | 2025-05-23 | 2025-08-27 |
+| [Into You](https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH) | [Boj](https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW), [Kunmie](https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF) | [Comfort Zone Vol 1](https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8) | 2:41 | 2026-12-04 |  |
 | [Intoxicated](https://open.spotify.com/track/4oFUe1dYVoxGijTx6Ybbz6) | [DOLV GVNG](https://open.spotify.com/artist/3MCYloql4KzM3HVyE8L39Z), [La Soülchyld](https://open.spotify.com/artist/22kR1CajfNQ3ZmPcjKATyV) | [Intoxicated](https://open.spotify.com/album/0eNSPV3zRvoPObxbIu0lrn) | 1:41 | 2025-11-07 | 2025-11-16 |
 | [Iris](https://open.spotify.com/track/0AbKXSvBYHF2KavOnTaNrU) | [Juma Mufasa](https://open.spotify.com/artist/1qqHchzlrR4QtN0HW0sDIs) | [Iris](https://open.spotify.com/album/3J3KNWVFFh6IBLyFuL0LCo) | 3:26 | 2025-04-04 | 2025-06-13 |
 | [iron sight \(feat\. Iver Rivers\)](https://open.spotify.com/track/324Buozu5QYGGRkzqNbdc9) | [Raytheboffin](https://open.spotify.com/artist/0Z7d6NoIt6baFGelxJyy1r), [DAP The Contract](https://open.spotify.com/artist/12OwAxjoznv1QOdIGR9R73), [Tim Lyre](https://open.spotify.com/artist/4iYJ88IcQS4GFqLqWGE5yx), [Iver Rivers](https://open.spotify.com/artist/2wlIW5379OPhXjPVdEl061) | [iron sight \(feat\. Iver Rivers\)](https://open.spotify.com/album/6JA4FCXa1w3ouNcEyiun8B) | 3:16 | 2025-02-14 | 2025-08-01 |

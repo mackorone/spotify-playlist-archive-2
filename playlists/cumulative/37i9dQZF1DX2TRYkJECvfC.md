@@ -4,7 +4,7 @@
 
 > Forget it and disappear with deep & melodic <a href="spotify:genre:edm\_dance">house</a>.
 
-723 songs - 2 day 11 hr 0 min
+724 songs - 2 day 11 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -16,10 +16,11 @@
 | [A Deeper Life](https://open.spotify.com/track/2BeFVOi5hh545rnHTmDmPF) | [Chaos In The CBD](https://open.spotify.com/artist/0QOQc6jEsPX5Y45TV0hXQy), [Isaac Aesili](https://open.spotify.com/artist/3zEfsUok55Gll9L0YN2YOE) | [A Deeper Life](https://open.spotify.com/album/5XyoQf6GrQHZgLkRMXfF5F) | 8:04 | 2025-05-09 |  |
 | [A Distance Inwards](https://open.spotify.com/track/3zPV4wjfvVAkBM1JMHOyFN) | [Fatima Njai](https://open.spotify.com/artist/2ZsFEqTaZHuETRbQfgBsQS), [Jerome Sydenham](https://open.spotify.com/artist/4e7xQaHgOjyFZtSic0Nk9B) | [Brooklyn Zoo](https://open.spotify.com/album/4ngyeGZoZZN0HGC2uwUHDM) | 5:28 | 2021-12-08 | 2022-07-16 |
 | [A Downpour Of Blessings](https://open.spotify.com/track/13ofhF3akKSze47em3ihua) | [Yone\-ko](https://open.spotify.com/artist/5lpbbYojKrSoU2FoNlah10) | [Dial 2020 \(II\)](https://open.spotify.com/album/2rwZVVj0gLRL7z1D09QmYE) | 6:59 | 2022-02-21 | 2022-07-25 |
-| [A P H R O D I S I A C](https://open.spotify.com/track/3gmKsrAHyPPQ2b6YFZdkuP) | [Byron the Aquarius](https://open.spotify.com/artist/6kOYTwdWQF73PXP7WyRsNJ) | [A P H R O D I S I A C](https://open.spotify.com/album/6UpJuTXWS7C6mVhTSFnpNj) | 5:25 | 2026-10-16 |  |
+| [A P H R O D I S I A C](https://open.spotify.com/track/3gmKsrAHyPPQ2b6YFZdkuP) | [Byron the Aquarius](https://open.spotify.com/artist/6kOYTwdWQF73PXP7WyRsNJ) | [A P H R O D I S I A C](https://open.spotify.com/album/6UpJuTXWS7C6mVhTSFnpNj) | 5:25 | 2026-10-16 | 2026-12-06 |
 | [A Power Over Me](https://open.spotify.com/track/3uPjbqezNTMIxRTaHYy5di) | [Joseph Ray](https://open.spotify.com/artist/4O2IFXgH0FqMSHU4pzpqQX), [Elliot Vast](https://open.spotify.com/artist/2hJtwaX9JEp7l8EjigYkaA) | [A Power Over Me EP](https://open.spotify.com/album/78uWTRjStnaxMpfeFj9MR1) | 5:34 | 2023-07-14 |  |
 | [A Sheltered Place \- Phaeleh Remix](https://open.spotify.com/track/38CngZw3TDi2XDCQPMKHJR) | [Way Out West](https://open.spotify.com/artist/3HghjRl8Mo6OJWG0WElY2z), [Phaeleh](https://open.spotify.com/artist/5NkUpXWkeXspvu7iQQOHhP) | [Tuesday Maybe \(Remixed\)](https://open.spotify.com/album/5hZJq3tQTNmLd7uZm3ljZw) | 3:48 | 2021-12-08 | 2023-01-06 |
 | [About U](https://open.spotify.com/track/2gKO4QzaDBhpprwD4XXZFW) | [Giorgio Gee](https://open.spotify.com/artist/2uNkbVQ2yfwLDR79cYe92R) | [About U](https://open.spotify.com/album/1w0c45yUou9pVM7qe2pvti) | 2:37 | 2025-10-10 |  |
+| [Above the Clouds](https://open.spotify.com/track/0OnKcjpcz1kpLMM2RFl5JU) | [French 79](https://open.spotify.com/artist/6MJKlN8ya42Agsw3iQZs6e) | [Close To The Giants](https://open.spotify.com/album/3i7rqmhDCwX0JBMODXGcOX) | 5:03 | 2026-12-04 |  |
 | [After](https://open.spotify.com/track/4Durwjt1E9NXXrpC29GPj6) | [Fractures](https://open.spotify.com/artist/7sjRnhONmeFL1tmlUvdq70), [Joe Hertz](https://open.spotify.com/artist/76QHVIjgqlkWB9LNGliman) | [After](https://open.spotify.com/album/0pHOZW4Q0dR7bexbUolLqk) | 4:01 | 2025-04-11 |  |
 | [After The Rain](https://open.spotify.com/track/59bxpViKiAgqDu1gkd2slW) | [Klur](https://open.spotify.com/artist/5Y1YwWzFX7BIxBbdAOXOEJ), [Ole\-Bjørn Talstad](https://open.spotify.com/artist/1RRY8KBuZYuhAAJRgdDlP9) | [After The Rain](https://open.spotify.com/album/0w1ldBaax7UOp17zdqUknF) | 4:30 | 2025-07-25 |  |
 | [Again](https://open.spotify.com/track/5FZHoGKTKpkWeIuGacBLgS) | [Saive](https://open.spotify.com/artist/66sSc9LMhJkUdiEu7LTytJ) | [Again](https://open.spotify.com/album/3iGyQOA9EcfQyEPNw65dsg) | 4:18 | 2023-12-15 | 2025-09-29 |

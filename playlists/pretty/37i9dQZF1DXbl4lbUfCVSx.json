@@ -1,6 +1,6 @@
 {
   "description": "Sa k'ap f\u00e8t! Enjoy Ha\u00efti\u2019s national music, a smooth modern m\u00e9ringue sound.",
-  "num_followers": 38176,
+  "num_followers": 38186,
   "original_name": "Kompas Dir\u00e8k",
   "owner": {
     "name": "Spotify",
@@ -411,38 +411,6 @@
     {
       "added_at": "2026-09-25 04:07:57",
       "album": {
-        "name": "Option",
-        "url": "https://open.spotify.com/album/277RwBDM8eq0dUZnbOaMYz"
-      },
-      "artists": [
-        {
-          "name": "Oswald",
-          "url": "https://open.spotify.com/artist/7ezufohumWc050JeTn0kqZ"
-        }
-      ],
-      "duration_ms": 274106,
-      "name": "Ti doudou",
-      "url": "https://open.spotify.com/track/2smDVXQFS3NNinZZO4i1TZ"
-    },
-    {
-      "added_at": "2026-09-25 04:07:57",
-      "album": {
-        "name": "Tout Sa K Pral Manke W",
-        "url": "https://open.spotify.com/album/5PoSRRATlKVrSbdzSifixz"
-      },
-      "artists": [
-        {
-          "name": "Durkheim",
-          "url": "https://open.spotify.com/artist/28GKrByz3DusRJbZY9dpn0"
-        }
-      ],
-      "duration_ms": 240187,
-      "name": "Tout Sa K Pral Manke W",
-      "url": "https://open.spotify.com/track/2nKiK90Dgcqi0HzAeZkya3"
-    },
-    {
-      "added_at": "2026-09-25 04:07:57",
-      "album": {
         "name": "Douce Tankou Sirop",
         "url": "https://open.spotify.com/album/6aciWh0PwWbGK0eijriQVm"
       },
@@ -463,6 +431,38 @@
       "duration_ms": 315924,
       "name": "Douce Tankou Sirop",
       "url": "https://open.spotify.com/track/3ovFI5AbptfOzODNeUsYE6"
+    },
+    {
+      "added_at": "2026-09-25 04:07:57",
+      "album": {
+        "name": "Tout Sa K Pral Manke W",
+        "url": "https://open.spotify.com/album/5PoSRRATlKVrSbdzSifixz"
+      },
+      "artists": [
+        {
+          "name": "Durkheim",
+          "url": "https://open.spotify.com/artist/28GKrByz3DusRJbZY9dpn0"
+        }
+      ],
+      "duration_ms": 240187,
+      "name": "Tout Sa K Pral Manke W",
+      "url": "https://open.spotify.com/track/2nKiK90Dgcqi0HzAeZkya3"
+    },
+    {
+      "added_at": "2026-09-25 04:07:57",
+      "album": {
+        "name": "Option",
+        "url": "https://open.spotify.com/album/277RwBDM8eq0dUZnbOaMYz"
+      },
+      "artists": [
+        {
+          "name": "Oswald",
+          "url": "https://open.spotify.com/artist/7ezufohumWc050JeTn0kqZ"
+        }
+      ],
+      "duration_ms": 274106,
+      "name": "Ti doudou",
+      "url": "https://open.spotify.com/track/2smDVXQFS3NNinZZO4i1TZ"
     },
     {
       "added_at": "2026-09-25 04:07:57",
@@ -699,22 +699,22 @@
     {
       "added_at": "2026-09-25 04:07:57",
       "album": {
-        "name": "JIJE'M",
-        "url": "https://open.spotify.com/album/19B2Rmxg5lxjvcPPDN24Yc"
+        "name": "Djazz La, Vol. 5",
+        "url": "https://open.spotify.com/album/7s5oafAKuw2A1uIEZTZq5B"
       },
       "artists": [
         {
-          "name": "KAI",
-          "url": "https://open.spotify.com/artist/1itlzSLzUxrgP9uQtxJFef"
+          "name": "Shedly Abraham",
+          "url": "https://open.spotify.com/artist/36wWSNLK03CpCmFZQc8qZP"
         },
         {
-          "name": "Bedjine",
-          "url": "https://open.spotify.com/artist/1Y35rh5OR2IEcRW2UmLBEv"
+          "name": "Nickenson Prud'Homme",
+          "url": "https://open.spotify.com/artist/4SvddHdKT4oZusj8nHnlTY"
         }
       ],
-      "duration_ms": 316998,
-      "name": "KOUPAB",
-      "url": "https://open.spotify.com/track/7fQLUCOYcafUT9ZppkUjCj"
+      "duration_ms": 347880,
+      "name": "Deception (feat. Nickenson Prudhomme)",
+      "url": "https://open.spotify.com/track/2RXGReHc7AXHuPpujS7m0v"
     }
   ],
   "unique_name": "Kompas Dir\u00e8k",

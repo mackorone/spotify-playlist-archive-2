@@ -11619,6 +11619,24 @@
     },
     {
       "album": {
+        "name": "Preguntas Encendidas",
+        "url": "https://open.spotify.com/album/4pbsJBZQMX65u2Cl3DwLrB"
+      },
+      "artists": [
+        {
+          "name": "The Tramp\u00b4s Dream",
+          "url": "https://open.spotify.com/artist/4cfmG5lJlSVg4Powvjo45l"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 342847,
+      "name": "Preguntas Encendidas",
+      "url": "https://open.spotify.com/track/7mi9Iz5mgyhcDFieMt1y1V"
+    },
+    {
+      "album": {
         "name": "Prendo il treno",
         "url": "https://open.spotify.com/album/59l0dY5LeYjJo81h6eCIG3"
       },

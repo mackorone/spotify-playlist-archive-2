@@ -1,13 +1,49 @@
 {
   "description": "updated with new <a href=\"https://youtube.com/c/dreamscapeyt\">youtube uploads</a>...",
-  "num_followers": 14868,
+  "num_followers": 14867,
   "original_name": "dreamscape uploads",
   "owner": {
     "name": "dreamscape",
     "url": "https://open.spotify.com/user/9rn7brfa1vc5yomz3r115w8kf"
   },
-  "snapshot_id": "AAACwGstjJVEgQr2AoMOg7ShcukimrpM",
+  "snapshot_id": "AAACway4HXtyjVsk+QJhKulzmEtuq9oa",
   "tracks": [
+    {
+      "added_at": "2026-12-06 00:15:44",
+      "album": {
+        "name": "tamriel (Slowed)",
+        "url": "https://open.spotify.com/album/0LkgCUg36H8doUxVjLxf3W"
+      },
+      "artists": [
+        {
+          "name": "hozuki",
+          "url": "https://open.spotify.com/artist/4ab2RakTQg0hekPR0m7UwN"
+        },
+        {
+          "name": "cornwave",
+          "url": "https://open.spotify.com/artist/6hfunlb5ANlOlC3CflqjrZ"
+        }
+      ],
+      "duration_ms": 257138,
+      "name": "tamriel (Slowed)",
+      "url": "https://open.spotify.com/track/5wXt77KFAYEEWHiBDMrfQA"
+    },
+    {
+      "added_at": "2026-12-06 00:15:44",
+      "album": {
+        "name": "tired",
+        "url": "https://open.spotify.com/album/0ULWbqj5r9Qo3USOzhMnSo"
+      },
+      "artists": [
+        {
+          "name": "c6d3",
+          "url": "https://open.spotify.com/artist/3X4E58GMS8hQJtBJOydFMe"
+        }
+      ],
+      "duration_ms": 99428,
+      "name": "tired",
+      "url": "https://open.spotify.com/track/4IjjKgpuqr3iWChgXSgeY9"
+    },
     {
       "added_at": "2026-12-02 22:46:27",
       "album": {

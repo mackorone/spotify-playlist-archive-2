@@ -4695,6 +4695,28 @@
     },
     {
       "album": {
+        "name": "NO COMPETITION",
+        "url": "https://open.spotify.com/album/1DYqZL9iHzjOHSew41vCnk"
+      },
+      "artists": [
+        {
+          "name": "SVM!R",
+          "url": "https://open.spotify.com/artist/4K8wRpyAE3Cwq4q5Jpgpdh"
+        },
+        {
+          "name": "Offset",
+          "url": "https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129000,
+      "name": "ATLANTA",
+      "url": "https://open.spotify.com/track/14UwnRa77ODWZdrTwHj3Rw"
+    },
+    {
+      "album": {
         "name": "AU",
         "url": "https://open.spotify.com/album/6x5PUGvxr0yI2jyrFpBTVj"
       },
@@ -7286,7 +7308,7 @@
       ],
       "date_added": "2026-09-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 270459,
       "name": "Bez Strachu",
       "url": "https://open.spotify.com/track/3z7q0YqcLNPFfjDP5gICfl"
@@ -16684,10 +16706,28 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 138000,
       "name": "DWIE BLONDYNKI",
       "url": "https://open.spotify.com/track/22Ajy0HO1peG94CE3KNDuj"
+    },
+    {
+      "album": {
+        "name": "NO COMPETITION",
+        "url": "https://open.spotify.com/album/1DYqZL9iHzjOHSew41vCnk"
+      },
+      "artists": [
+        {
+          "name": "SVM!R",
+          "url": "https://open.spotify.com/artist/4K8wRpyAE3Cwq4q5Jpgpdh"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138000,
+      "name": "DWIE BLONDYNKI",
+      "url": "https://open.spotify.com/track/2vhw8DrrCPBUya4In9wUzW"
     },
     {
       "album": {
@@ -20558,10 +20598,32 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 141333,
       "name": "GATSBY",
       "url": "https://open.spotify.com/track/65tPzQrFJ5evMlv274MXKU"
+    },
+    {
+      "album": {
+        "name": "NO COMPETITION",
+        "url": "https://open.spotify.com/album/1DYqZL9iHzjOHSew41vCnk"
+      },
+      "artists": [
+        {
+          "name": "SVM!R",
+          "url": "https://open.spotify.com/artist/4K8wRpyAE3Cwq4q5Jpgpdh"
+        },
+        {
+          "name": "OKI",
+          "url": "https://open.spotify.com/artist/1oxn6cQ37twQ7yGnlE3ETd"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141333,
+      "name": "GATSBY",
+      "url": "https://open.spotify.com/track/6QkDZwTxouyMXdcw9H6QO1"
     },
     {
       "album": {
@@ -25820,7 +25882,7 @@
       ],
       "date_added": "2021-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 206639,
       "name": "It's Beginning to Look a Lot like Christmas",
       "url": "https://open.spotify.com/track/0lLdorYw7lVrJydTINhWdI"
@@ -25838,7 +25900,7 @@
       ],
       "date_added": "2022-12-16",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-28",
+      "date_removed": null,
       "duration_ms": 207199,
       "name": "It's Beginning to Look a Lot like Christmas",
       "url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3"
@@ -32186,7 +32248,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 125538,
       "name": "LEJ MI BBY",
       "url": "https://open.spotify.com/track/4h1NQzRRPVfq4gbPoNIsFg"
@@ -33702,7 +33764,7 @@
       ],
       "date_added": "2025-02-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 157575,
       "name": "Luty",
       "url": "https://open.spotify.com/track/7ubcimU18HA4wojQd51M7a"
@@ -35928,7 +35990,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 237777,
       "name": "Mimo najlepszych ch\u0119ci",
       "url": "https://open.spotify.com/track/0qqOZcLqriEbeUPYWyIaRO"
@@ -38742,6 +38804,24 @@
       "duration_ms": 166250,
       "name": "Na ostatni\u0105 chwil\u0119",
       "url": "https://open.spotify.com/track/4anCiD3HMc1ZeD09IsnzlF"
+    },
+    {
+      "album": {
+        "name": "Kr\u00f3tka EPka na koniec roku, bo jeszcze ko\u0144cz\u0119 album, kt\u00f3ry wydam po ZORZY.",
+        "url": "https://open.spotify.com/album/6H7JQsqrGDcoJmYOlnwoYm"
+      },
+      "artists": [
+        {
+          "name": "Dawid Podsiad\u0142o",
+          "url": "https://open.spotify.com/artist/6EB8VE9f7Ut6NOgviN6gDW"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184300,
+      "name": "na pewno",
+      "url": "https://open.spotify.com/track/1F3WkcbMpfWaIwyrvHyk4j"
     },
     {
       "album": {
@@ -47658,7 +47738,7 @@
       ],
       "date_added": "2025-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 192134,
       "name": "Plan B",
       "url": "https://open.spotify.com/track/0TfBoSPyJlGOGYtFXeGQnH"
@@ -47926,6 +48006,24 @@
       "duration_ms": 183750,
       "name": "PO CO?",
       "url": "https://open.spotify.com/track/28hqNGfxgIuYTcdLi8LJwl"
+    },
+    {
+      "album": {
+        "name": "Kr\u00f3tka EPka na koniec roku, bo jeszcze ko\u0144cz\u0119 album, kt\u00f3ry wydam po ZORZY.",
+        "url": "https://open.spotify.com/album/6H7JQsqrGDcoJmYOlnwoYm"
+      },
+      "artists": [
+        {
+          "name": "Dawid Podsiad\u0142o",
+          "url": "https://open.spotify.com/artist/6EB8VE9f7Ut6NOgviN6gDW"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246755,
+      "name": "po horyzont!",
+      "url": "https://open.spotify.com/track/04Ind1iR0d2MwHrSJXRj3e"
     },
     {
       "album": {
@@ -51866,6 +51964,28 @@
       "duration_ms": 150000,
       "name": "RIOTT",
       "url": "https://open.spotify.com/track/3mdNniihoiWjYnbBELfrRE"
+    },
+    {
+      "album": {
+        "name": "RIP MACIAS",
+        "url": "https://open.spotify.com/album/4jTQ8v2SLXsfzOPgdqvY5X"
+      },
+      "artists": [
+        {
+          "name": "Macias",
+          "url": "https://open.spotify.com/artist/7zdVXqEouAJwLWJBVLxYho"
+        },
+        {
+          "name": "White Widow",
+          "url": "https://open.spotify.com/artist/1KyVviwmYP83FyOApt86K0"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166262,
+      "name": "RIP MACIAS",
+      "url": "https://open.spotify.com/track/0VpDb6gdokdRohEpMnzVrl"
     },
     {
       "album": {
@@ -62115,6 +62235,24 @@
     },
     {
       "album": {
+        "name": "Kr\u00f3tka EPka na koniec roku, bo jeszcze ko\u0144cz\u0119 album, kt\u00f3ry wydam po ZORZY.",
+        "url": "https://open.spotify.com/album/6H7JQsqrGDcoJmYOlnwoYm"
+      },
+      "artists": [
+        {
+          "name": "Dawid Podsiad\u0142o",
+          "url": "https://open.spotify.com/artist/6EB8VE9f7Ut6NOgviN6gDW"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200600,
+      "name": "tylko to, co znasz",
+      "url": "https://open.spotify.com/track/2Ib8mWRnIBGEKq6qVQS1Kz"
+    },
+    {
+      "album": {
         "name": "WE DON'T TRUST YOU",
         "url": "https://open.spotify.com/album/4iqbFIdGOTzXeDtt9owjQn"
       },
@@ -62414,7 +62552,7 @@
       ],
       "date_added": "2023-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 229638,
       "name": "Underneath the Tree",
       "url": "https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR"
@@ -62432,7 +62570,7 @@
       ],
       "date_added": "2021-12-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 229638,
       "name": "Underneath the Tree",
       "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
@@ -63190,6 +63328,32 @@
       "duration_ms": 167522,
       "name": "Vito Van",
       "url": "https://open.spotify.com/track/0UQyYkHeR1xv51ApdrNFKv"
+    },
+    {
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187906,
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
     },
     {
       "album": {
@@ -67672,7 +67836,7 @@
       ],
       "date_added": "2026-01-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 213189,
       "name": "Zabior\u0119 Ci\u0119 Tam",
       "url": "https://open.spotify.com/track/21TKG7eGZn53fAkF5ovTeo"

@@ -4,7 +4,7 @@
 
 > Hits e novidades do pop experimental no mesmo palco! Foto: Maya
 
-1,264 songs - 2 day 14 hr 40 min
+1,265 songs - 2 day 14 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1223,7 +1223,7 @@
 | [viciado em mim](https://open.spotify.com/track/7wEtrxQRf2BAWCCOuAPHVj) | [Mariana Nolasco](https://open.spotify.com/artist/2DMXwm5MCyjDIQ7W3Zh7EH), [Cynthia Luz](https://open.spotify.com/artist/0QHGCPmM4UgeNvrNPntSlu) | [viciado em mim](https://open.spotify.com/album/4qwKGWfcXm2kZDygtI8YOg) | 3:14 | 2025-06-13 | 2026-05-01 |
 | [Vida de Rei, Vida de Cão](https://open.spotify.com/track/21rnskbIOeyWKAfORPiHcT) | [Amanda Magalhães](https://open.spotify.com/artist/5wQwhxkFXV3FVQcK8Jc0sO) | [Vida de Rei, Vida de Cão](https://open.spotify.com/album/5sS3K5dt9ZImnBB0J2xAFf) | 2:44 | 2026-06-26 |  |
 | [Vida Melhor](https://open.spotify.com/track/5M7lhKC3A4k50x2cQMfzCt) | [Robson Sá](https://open.spotify.com/artist/1xtDLOFghpcmOKK9rW5lPh) | [Vida Melhor](https://open.spotify.com/album/5H9q5IocriQT6sVtDsWrQL) | 2:42 | 2023-08-04 | 2023-08-25 |
-| [Vida Não Termina](https://open.spotify.com/track/7rxzphWZZtbafKVESNRpbi) | [Pinotti](https://open.spotify.com/artist/1IHCpTo50InaIDRqX54B1x), [Helena Serena](https://open.spotify.com/artist/1pxvtinDP1BbdZGKSc7sE4) | [Vida Não Termina](https://open.spotify.com/album/6BL1tDNtD5KKwVazuYgbss) | 3:05 | 2026-03-20 |  |
+| [Vida Não Termina](https://open.spotify.com/track/7rxzphWZZtbafKVESNRpbi) | [Pinotti](https://open.spotify.com/artist/1IHCpTo50InaIDRqX54B1x), [Helena Serena](https://open.spotify.com/artist/1pxvtinDP1BbdZGKSc7sE4) | [Vida Não Termina](https://open.spotify.com/album/6BL1tDNtD5KKwVazuYgbss) | 3:05 | 2026-03-20 | 2026-12-06 |
 | [Vilã](https://open.spotify.com/track/6gHv2hEqyAgBvgnBr2DWs8) | [Isa Buzzi](https://open.spotify.com/artist/1upZO7ZfMNrTqqrjx4blBP) | [Vilã](https://open.spotify.com/album/2W6EWkkAkkmMxQyeePtMTE) | 2:28 | 2023-09-22 | 2023-11-07 |
 | [Vilão](https://open.spotify.com/track/0PMMHK0q093BkQ85YpS7dt) | [VILLA](https://open.spotify.com/artist/0YBvFbBw6zspOBX3t0PNGD), [CHAMELEO](https://open.spotify.com/artist/2ZteSwWooU45Mec1C2EdA0) | [Vilão](https://open.spotify.com/album/2jbBOf8fGp8btrQON5127d) | 2:32 | 2024-03-01 | 2024-04-20 |
 | [Vim de Longe](https://open.spotify.com/track/7ycoelWSebToQHOQScwFdv) | [SUPERALMA](https://open.spotify.com/artist/7f8jwHZAtx26tKaOWYmn3a) | [Vim de Longe](https://open.spotify.com/album/30Rtx6bJX8i9jPoYc48HJh) | 2:49 | 2025-08-22 | 2026-03-28 |
@@ -1241,6 +1241,7 @@
 | [Você Não Ama Ninguém 2](https://open.spotify.com/track/1luax01sYxCLiM5uVk0oBj) | [Pineapple StormTv](https://open.spotify.com/artist/09U6hmCerKcIJrixubiBjm), [Cesar Mc](https://open.spotify.com/artist/19JY4BpaJkAlSR4iDxB1MX), [Chris MC](https://open.spotify.com/artist/0obu7Om4zu9ahul5DI4JtY), [Luccas Carlos](https://open.spotify.com/artist/5WFFFHVqeVk5tLuYh2KjQy), [Xamã](https://open.spotify.com/artist/5YwzDz4RJfTiMHS4tdR5Lf), [Hunter](https://open.spotify.com/artist/20yao3GcKuVqdY7S6MAj0n) | [Você Não Ama Ninguém 2](https://open.spotify.com/album/3kyX8jVxbADyuFAZ6eU26T) | 5:00 | 2020-10-20 | 2022-07-28 |
 | [Você Não Sabe Amar](https://open.spotify.com/track/1oUksabtI48IdGhcBkzjHn) | [Cleo](https://open.spotify.com/artist/0Re3qA28AJh2eIITpbREtx), [CHAMELEO](https://open.spotify.com/artist/2ZteSwWooU45Mec1C2EdA0) | [DARK POP](https://open.spotify.com/album/34Cq3Hc8acmmyF4Np0Bs1a) | 2:26 | 2023-10-06 | 2023-10-28 |
 | [Você pra mim é](https://open.spotify.com/track/744UBIuHXHzs6nciPFBMjG) | [26:15](https://open.spotify.com/artist/7zyWAQgUX6rJprlFm6sqFv), [Breno Duarte](https://open.spotify.com/artist/33TltiqN8Nk5ve37wWS0QG), [Bia Siqueira](https://open.spotify.com/artist/5X5jyBjFtdl9vwBd6bEIqI) | [Você pra mim é](https://open.spotify.com/album/7JeH4i5AYvfiqRlnT9GUlE) | 2:33 | 2026-06-05 | 2026-08-28 |
+| [Você Sabe Bem](https://open.spotify.com/track/0Z9I2CPL641zdPHZqBkTwk) | [Bruna Morganti](https://open.spotify.com/artist/75DhzWd6QylmiMIYKc2PR0) | [Você Sabe Bem](https://open.spotify.com/album/14LdU17Zc5dnlpvLgaac41) | 3:39 | 2026-12-04 |  |
 | [Você se foi](https://open.spotify.com/track/7FApxGdL1suhFLn8YwBryf) | [Thalicia](https://open.spotify.com/artist/48GcDaOEfFSpjdQ9F7YjGz) | [Você se foi](https://open.spotify.com/album/2l7rPaP9LrW5toO0XJvncX) | 2:35 | 2023-02-14 | 2023-04-09 |
 | [Você É Um Perigo](https://open.spotify.com/track/1V9ON0iJZSpcmGPQUZ58Qd) | [Priscilla Alcantara](https://open.spotify.com/artist/4jkOEd7kQE6UyiXnuQy9pa) | [Você Aprendeu A Amar?](https://open.spotify.com/album/1Qr92jXvQmVjgO7qZAzWe4) | 3:05 | 2023-02-14 | 2023-06-24 |
 | [Volta](https://open.spotify.com/track/2M5BehhFtfmxQrW7vBTK5G) | [Jáder](https://open.spotify.com/artist/4kZNQjkGZ4VVovVaFvE1xa), [Jaloo](https://open.spotify.com/artist/1rdXEdH8SRIqbuTbzQzd93) | [Volta](https://open.spotify.com/album/1qmxhHvBzdreXhN5vyKzMk) | 2:07 | 2026-01-30 | 2026-06-19 |

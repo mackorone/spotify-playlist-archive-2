@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 63104,
+  "num_followers": 63118,
   "original_name": "This Is Nick Drake",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAAAR7qPP19my2Bnp/Wm31vx1",
+  "snapshot_id": "axICgAAAAADcPTNoQOinlN6zvt7aWfUQ",
   "tracks": [
     {
       "added_at": null,
@@ -244,9 +244,9 @@
           "url": "https://open.spotify.com/artist/5c3GLXai8YOMid29ZEuR9y"
         }
       ],
-      "duration_ms": 264613,
-      "name": "Time Has Told Me",
-      "url": "https://open.spotify.com/track/20FLGZPgMHXlU0VpQ0HpxN"
+      "duration_ms": 146026,
+      "name": "Day Is Done",
+      "url": "https://open.spotify.com/track/66790TBuwlIrGxWWTVc6yl"
     },
     {
       "added_at": null,
@@ -308,9 +308,9 @@
           "url": "https://open.spotify.com/artist/5c3GLXai8YOMid29ZEuR9y"
         }
       ],
-      "duration_ms": 146026,
-      "name": "Day Is Done",
-      "url": "https://open.spotify.com/track/66790TBuwlIrGxWWTVc6yl"
+      "duration_ms": 264613,
+      "name": "Time Has Told Me",
+      "url": "https://open.spotify.com/track/20FLGZPgMHXlU0VpQ0HpxN"
     },
     {
       "added_at": null,

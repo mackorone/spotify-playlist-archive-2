@@ -6438,7 +6438,7 @@
       ],
       "date_added": "2025-03-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 212241,
       "name": "Like Crazy",
       "url": "https://open.spotify.com/track/3Ua0m0YmEjrMi9XErKcNiR"
@@ -8942,7 +8942,7 @@
       ],
       "date_added": "2026-10-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 104000,
       "name": "red weather",
       "url": "https://open.spotify.com/track/5pSC8KhubUzhy7039HDUOX"
@@ -9386,7 +9386,7 @@
       ],
       "date_added": "2025-02-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 200929,
       "name": "Set Me Free Pt.2",
       "url": "https://open.spotify.com/track/59hBR0BCtJsfIbV9VzCVAp"
@@ -14483,6 +14483,24 @@
     },
     {
       "album": {
+        "name": "digital.castle",
+        "url": "https://open.spotify.com/album/0ytjjsTIWWxzEhqcz6Vll2"
+      },
+      "artists": [
+        {
+          "name": "nyan.mp3",
+          "url": "https://open.spotify.com/artist/7sEw8K65V52MWFCVVunhqb"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 105524,
+      "name": "\u0435\u0441\u043b\u0438 \u044f \u0431\u0443\u0434\u0443 \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u0432\u0435\u043a\u043e\u0432\u044c\u0435 \u0443 \u043c\u0435\u043d\u044f \u0431\u0443\u0434\u0435\u0442 \u043e\u0433\u0440\u043e\u043c\u043d\u044b\u0439 \u043c\u0435\u0447",
+      "url": "https://open.spotify.com/track/0BfCur2gicDr3YjbKdmIbn"
+    },
+    {
+      "album": {
         "name": "\u0435\u0441\u043b\u0438 \u044f \u0431\u0443\u0434\u0443 \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u0432\u0435\u043a\u043e\u0432\u044c\u0435 \u0443 \u043c\u0435\u043d\u044f \u0431\u0443\u0434\u0435\u0442 \u043e\u0433\u0440\u043e\u043c\u043d\u044b\u0439 \u043c\u0435\u0447",
         "url": "https://open.spotify.com/album/0Zv1lVmlDLr6ZvK9xaRQoT"
       },
@@ -16060,7 +16078,7 @@
       ],
       "date_added": "2025-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 255796,
       "name": "\u041c\u0435\u0436\u0434\u0443 \u043d\u0430\u043c\u0438",
       "url": "https://open.spotify.com/track/5DeaUQWxyUxRC9dRFWV1g1"
@@ -18874,7 +18892,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 219167,
       "name": "\u041f\u044c\u044f\u043d\u044b\u0439",
       "url": "https://open.spotify.com/track/4I1zHwedXs8RLfXs4nWSIK"
@@ -20390,7 +20408,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 195187,
       "name": "\u0421\u0443\u043f\u0435\u0440\u0444\u0440\u0435\u0448 2.0",
       "url": "https://open.spotify.com/track/7gDYjoFcI71rgR9u1BRvG5"
@@ -20900,6 +20918,28 @@
       "duration_ms": 142563,
       "name": "\u0422\u0440\u0438 \u0431\u0435\u043b\u044b\u0445 \u043a\u043e\u043d\u044f",
       "url": "https://open.spotify.com/track/1CcIf0n9E8IHq41nJIMr3d"
+    },
+    {
+      "album": {
+        "name": "\u0422\u0440\u0438\u043b\u043e\u0433\u0438\u044f",
+        "url": "https://open.spotify.com/album/0JOnNYnXb9NuiVNfjIrYn3"
+      },
+      "artists": [
+        {
+          "name": "\u0412\u0430\u043d\u044f \u0414\u043c\u0438\u0442\u0440\u0438\u0435\u043d\u043a\u043e",
+          "url": "https://open.spotify.com/artist/1kxqshyCqWuOQJNCTgHKzM"
+        },
+        {
+          "name": "BUSHIDO ZHO",
+          "url": "https://open.spotify.com/artist/27kGBCjiz5OXojkKX4xQ6R"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171851,
+      "name": "\u0422\u0440\u0438\u043b\u043e\u0433\u0438\u044f",
+      "url": "https://open.spotify.com/track/6b4NdsNd7eleMYrMZNmBNX"
     },
     {
       "album": {

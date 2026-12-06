@@ -1299,6 +1299,24 @@
     },
     {
       "album": {
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227012,
+      "name": "The Colour of Leaving - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/3kI2Zd9qLDmkuN9Gf9vNr0"
+    },
+    {
+      "album": {
         "name": "Darker Still",
         "url": "https://open.spotify.com/album/36McCMdCRYn5j6iSMiqdG4"
       },
@@ -1425,6 +1443,24 @@
     },
     {
       "album": {
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 245713,
+      "name": "The Void - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/5cmd3fsSO25rjIOFtTxbpL"
+    },
+    {
+      "album": {
         "name": "Deep Blue",
         "url": "https://open.spotify.com/album/3sj64vlMjeymCV05otr8FA"
       },
@@ -1458,6 +1494,28 @@
       "duration_ms": 263586,
       "name": "Vice Grip",
       "url": "https://open.spotify.com/track/0AHHDAHFRaT82UVw5fMr1R"
+    },
+    {
+      "album": {
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        },
+        {
+          "name": "Matthew Doyle",
+          "url": "https://open.spotify.com/artist/7oX1rgrnnSaX2aSRUiXyYG"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128453,
+      "name": "Welcome to Country - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/5h6QlUD9JT6V6tTwQ4gRhs"
     },
     {
       "album": {

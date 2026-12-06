@@ -1,6 +1,6 @@
 {
   "description": "Os grandes artistas da MPB. Foto: Maria Beth\u00e2nia",
-  "num_followers": 1474800,
+  "num_followers": 1474796,
   "original_name": "O Melhor da MPB",
   "owner": {
     "name": "Spotify",
@@ -107,26 +107,6 @@
     {
       "added_at": "2026-11-27 03:00:32",
       "album": {
-        "name": "Rita Hits",
-        "url": "https://open.spotify.com/album/7i4l4zXrbUuK3sL3K99J27"
-      },
-      "artists": [
-        {
-          "name": "Rita Lee",
-          "url": "https://open.spotify.com/artist/7dnT2FUXhjirperXaH22IJ"
-        },
-        {
-          "name": "Roberto De Carvalho",
-          "url": "https://open.spotify.com/artist/4w4ll81d0dR8gz989jjko1"
-        }
-      ],
-      "duration_ms": 127840,
-      "name": "Lan\u00e7a Perfume",
-      "url": "https://open.spotify.com/track/0rAX31FT5w3ZQbQMUSkxy8"
-    },
-    {
-      "added_at": "2026-11-27 03:00:32",
-      "album": {
         "name": "Ac\u00fastico (Ao Vivo)",
         "url": "https://open.spotify.com/album/7mgNhvsT5RpvIoq8q2DHFI"
       },
@@ -143,6 +123,26 @@
       "duration_ms": 246492,
       "name": "Relic\u00e1rio - Ao Vivo",
       "url": "https://open.spotify.com/track/6HhXiy5XZ81Pyv3yCZMtj1"
+    },
+    {
+      "added_at": "2026-11-27 03:00:32",
+      "album": {
+        "name": "Rita Hits",
+        "url": "https://open.spotify.com/album/7i4l4zXrbUuK3sL3K99J27"
+      },
+      "artists": [
+        {
+          "name": "Rita Lee",
+          "url": "https://open.spotify.com/artist/7dnT2FUXhjirperXaH22IJ"
+        },
+        {
+          "name": "Roberto De Carvalho",
+          "url": "https://open.spotify.com/artist/4w4ll81d0dR8gz989jjko1"
+        }
+      ],
+      "duration_ms": 127840,
+      "name": "Lan\u00e7a Perfume",
+      "url": "https://open.spotify.com/track/0rAX31FT5w3ZQbQMUSkxy8"
     },
     {
       "added_at": "2026-11-27 03:00:32",
@@ -763,18 +763,18 @@
     {
       "added_at": "2026-11-27 03:00:32",
       "album": {
-        "name": "Chico Buarque Essencial (Box)",
-        "url": "https://open.spotify.com/album/4gafiyqvGbedBLQku5vFQQ"
+        "name": "Tempo Rei (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4VeGd08QummukuDa5qlgyT"
       },
       "artists": [
         {
-          "name": "Chico Buarque",
-          "url": "https://open.spotify.com/artist/6tOsSffQQIXmK8TqsDck8t"
+          "name": "Gilberto Gil",
+          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
         }
       ],
-      "duration_ms": 210773,
-      "name": "Futuros Amantes",
-      "url": "https://open.spotify.com/track/6sbrjXKaQJWJvcnHCeEwcs"
+      "duration_ms": 268973,
+      "name": "A Novidade - Ao Vivo em Bras\u00edlia",
+      "url": "https://open.spotify.com/track/78mCAKjwLAkFnuoEF70lqO"
     },
     {
       "added_at": "2026-11-27 03:00:32",
@@ -795,18 +795,18 @@
     {
       "added_at": "2026-11-27 03:00:32",
       "album": {
-        "name": "Tempo Rei (Ao Vivo)",
-        "url": "https://open.spotify.com/album/4VeGd08QummukuDa5qlgyT"
+        "name": "Chico Buarque Essencial (Box)",
+        "url": "https://open.spotify.com/album/4gafiyqvGbedBLQku5vFQQ"
       },
       "artists": [
         {
-          "name": "Gilberto Gil",
-          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
+          "name": "Chico Buarque",
+          "url": "https://open.spotify.com/artist/6tOsSffQQIXmK8TqsDck8t"
         }
       ],
-      "duration_ms": 268973,
-      "name": "A Novidade - Ao Vivo em Bras\u00edlia",
-      "url": "https://open.spotify.com/track/78mCAKjwLAkFnuoEF70lqO"
+      "duration_ms": 210773,
+      "name": "Futuros Amantes",
+      "url": "https://open.spotify.com/track/6sbrjXKaQJWJvcnHCeEwcs"
     },
     {
       "added_at": "2026-11-27 03:00:32",
@@ -1263,6 +1263,22 @@
     {
       "added_at": "2026-11-27 03:00:32",
       "album": {
+        "name": "Andar Com F\u00e9",
+        "url": "https://open.spotify.com/album/7u1F0ffa1xp774Eyht8K7w"
+      },
+      "artists": [
+        {
+          "name": "Gilberto Gil",
+          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
+        }
+      ],
+      "duration_ms": 194175,
+      "name": "Andar Com F\u00e9",
+      "url": "https://open.spotify.com/track/5IRaXLiPevrMXjToXtD3Rm"
+    },
+    {
+      "added_at": "2026-11-27 03:00:32",
+      "album": {
         "name": "Antonio Carlos Jobim: Finest Hour",
         "url": "https://open.spotify.com/album/2iBlbJFXs5U3dY8G9UGyTB"
       },
@@ -1279,22 +1295,6 @@
       "duration_ms": 214866,
       "name": "\u00c1guas De Mar\u00e7o",
       "url": "https://open.spotify.com/track/1CFpxBiLtcnBVIbnmAJCBk"
-    },
-    {
-      "added_at": "2026-11-27 03:00:32",
-      "album": {
-        "name": "Andar Com F\u00e9",
-        "url": "https://open.spotify.com/album/7u1F0ffa1xp774Eyht8K7w"
-      },
-      "artists": [
-        {
-          "name": "Gilberto Gil",
-          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
-        }
-      ],
-      "duration_ms": 194175,
-      "name": "Andar Com F\u00e9",
-      "url": "https://open.spotify.com/track/5IRaXLiPevrMXjToXtD3Rm"
     },
     {
       "added_at": "2026-11-27 03:00:32",
@@ -1351,6 +1351,22 @@
     {
       "added_at": "2026-11-27 03:00:32",
       "album": {
+        "name": "Se Eu Quiser Falar Com Deus",
+        "url": "https://open.spotify.com/album/6IIhhDMiY6Abab01TmzLiV"
+      },
+      "artists": [
+        {
+          "name": "Gilberto Gil",
+          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
+        }
+      ],
+      "duration_ms": 275882,
+      "name": "Se Eu Quiser Falar Com Deus",
+      "url": "https://open.spotify.com/track/6j7cLMzPmnmlP5f6qQk9Cl"
+    },
+    {
+      "added_at": "2026-11-27 03:00:32",
+      "album": {
         "name": "Belchior Ac\u00fastico",
         "url": "https://open.spotify.com/album/0g6WyfeTF3xMgMjoYf2EZC"
       },
@@ -1367,22 +1383,6 @@
       "duration_ms": 155960,
       "name": "A Palo Seco",
       "url": "https://open.spotify.com/track/1rQ0viTAi8pxDy53iNvKNn"
-    },
-    {
-      "added_at": "2026-11-27 03:00:32",
-      "album": {
-        "name": "Se Eu Quiser Falar Com Deus",
-        "url": "https://open.spotify.com/album/6IIhhDMiY6Abab01TmzLiV"
-      },
-      "artists": [
-        {
-          "name": "Gilberto Gil",
-          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
-        }
-      ],
-      "duration_ms": 275882,
-      "name": "Se Eu Quiser Falar Com Deus",
-      "url": "https://open.spotify.com/track/6j7cLMzPmnmlP5f6qQk9Cl"
     },
     {
       "added_at": "2026-11-27 03:00:32",

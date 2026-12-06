@@ -3478,7 +3478,7 @@
       ],
       "date_added": "2024-06-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 192964,
       "name": "Ich hass dich",
       "url": "https://open.spotify.com/track/5CGPOGyyF3XvyQwyqlJH0P"
@@ -3901,6 +3901,28 @@
     },
     {
       "album": {
+        "name": "kein schlaf",
+        "url": "https://open.spotify.com/album/50B5EK0B2WfHZ7h0jVCGp7"
+      },
+      "artists": [
+        {
+          "name": "BOJAN",
+          "url": "https://open.spotify.com/artist/0oxWjDXa2iXcVB11n8RY3U"
+        },
+        {
+          "name": "Jamule",
+          "url": "https://open.spotify.com/artist/4sVieJlKgpZ2k9ESNS5IdN"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153962,
+      "name": "kein schlaf",
+      "url": "https://open.spotify.com/track/0HVPRDJUIzB55GjvVzrwng"
+    },
+    {
+      "album": {
         "name": "Keine Helden",
         "url": "https://open.spotify.com/album/11AkC0fCpMYZ6Ef4NK0wHK"
       },
@@ -4180,7 +4202,7 @@
       ],
       "date_added": "2025-04-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 149752,
       "name": "Leben",
       "url": "https://open.spotify.com/track/4vPdRUiMn1LpVGfpoa6TiH"
@@ -7460,6 +7482,24 @@
       "duration_ms": 170840,
       "name": "Tochter",
       "url": "https://open.spotify.com/track/4FQ4jb3BC5ZieMSeOJGwMc"
+    },
+    {
+      "album": {
+        "name": "Toxische Frauen",
+        "url": "https://open.spotify.com/album/7nThA7EyCuESobybgG7pdN"
+      },
+      "artists": [
+        {
+          "name": "Mucco",
+          "url": "https://open.spotify.com/artist/0AfMiUTAbsDPQSCXmBva4y"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171030,
+      "name": "Toxische Frauen",
+      "url": "https://open.spotify.com/track/4Ejy6IsMu6l33ONB0HzkDx"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "description": "The best Canadian songs of the year, handpicked by Spotify Canada editors. Cover: Angine de Poitrine",
-  "num_followers": 3254,
+  "num_followers": 3299,
   "original_name": "Editors' Picks: Best Canadian Songs of 2026",
   "owner": {
     "name": "Spotify",
@@ -543,22 +543,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Sleeping Lion",
-        "url": "https://open.spotify.com/album/1uDux5bGlSh9JUxMkQ05dE"
-      },
-      "artists": [
-        {
-          "name": "Lennon Stella",
-          "url": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot"
-        }
-      ],
-      "duration_ms": 202086,
-      "name": "Smartest Person in the Room",
-      "url": "https://open.spotify.com/track/6VDE9z9Ld25UhlC9SXnbRX"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "A LITTLE VENGEANCE",
         "url": "https://open.spotify.com/album/2Jue67msVNiM6BK6hnJG44"
       },
@@ -575,6 +559,22 @@
       "duration_ms": 221000,
       "name": "AIN\u2019T U TIRED? (with Muni Long)",
       "url": "https://open.spotify.com/track/1HXdeaCEYL3zOdHA3E8Xio"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Sleeping Lion",
+        "url": "https://open.spotify.com/album/1uDux5bGlSh9JUxMkQ05dE"
+      },
+      "artists": [
+        {
+          "name": "Lennon Stella",
+          "url": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot"
+        }
+      ],
+      "duration_ms": 202086,
+      "name": "Smartest Person in the Room",
+      "url": "https://open.spotify.com/track/6VDE9z9Ld25UhlC9SXnbRX"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -911,22 +911,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Across the Pond",
-        "url": "https://open.spotify.com/album/3jZ0wob2gDlB1NvxORTkbz"
-      },
-      "artists": [
-        {
-          "name": "Ghostly Kisses",
-          "url": "https://open.spotify.com/artist/7EkzQPP0cgt2qCnXUg6PHj"
-        }
-      ],
-      "duration_ms": 199933,
-      "name": "Strangers",
-      "url": "https://open.spotify.com/track/4jRm0irmq3KPFmyxVj4hw1"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "FromTheMud. (Northside Edition)",
         "url": "https://open.spotify.com/album/6KBOS8WbwmKkDq6tiI7ykq"
       },
@@ -963,6 +947,22 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
+        "name": "Across the Pond",
+        "url": "https://open.spotify.com/album/3jZ0wob2gDlB1NvxORTkbz"
+      },
+      "artists": [
+        {
+          "name": "Ghostly Kisses",
+          "url": "https://open.spotify.com/artist/7EkzQPP0cgt2qCnXUg6PHj"
+        }
+      ],
+      "duration_ms": 199933,
+      "name": "Strangers",
+      "url": "https://open.spotify.com/track/4jRm0irmq3KPFmyxVj4hw1"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
         "name": "Shhugar",
         "url": "https://open.spotify.com/album/52ktymYrZxeaE07TNU39yk"
       },
@@ -979,22 +979,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Angel So Bad",
-        "url": "https://open.spotify.com/album/2ZOVYwXcnjCm5WnI5JPy4u"
-      },
-      "artists": [
-        {
-          "name": "True Mountain Laurel",
-          "url": "https://open.spotify.com/artist/1D3Q3ri32nScwBTwlLtxXU"
-        }
-      ],
-      "duration_ms": 171460,
-      "name": "East of Anything",
-      "url": "https://open.spotify.com/track/0HS4WzoaC3k2Ets6rjjA0n"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Romanticize The Dive",
         "url": "https://open.spotify.com/album/75oefoG5Cn2MbBc32uNPnu"
       },
@@ -1007,6 +991,22 @@
       "duration_ms": 264586,
       "name": "Time Is A Bomb",
       "url": "https://open.spotify.com/track/2hrTEv28VPdDPnwbFMokyz"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Angel So Bad",
+        "url": "https://open.spotify.com/album/2ZOVYwXcnjCm5WnI5JPy4u"
+      },
+      "artists": [
+        {
+          "name": "True Mountain Laurel",
+          "url": "https://open.spotify.com/artist/1D3Q3ri32nScwBTwlLtxXU"
+        }
+      ],
+      "duration_ms": 171460,
+      "name": "East of Anything",
+      "url": "https://open.spotify.com/track/0HS4WzoaC3k2Ets6rjjA0n"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1171,6 +1171,22 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
+        "name": "you made me / skin on linen",
+        "url": "https://open.spotify.com/album/6PYUJiPj48Mgg9IWKk84pK"
+      },
+      "artists": [
+        {
+          "name": "PISS",
+          "url": "https://open.spotify.com/artist/1nGBerMI4y0SI6fZk97uYf"
+        }
+      ],
+      "duration_ms": 116783,
+      "name": "time loop at hot slit",
+      "url": "https://open.spotify.com/track/6yjpSlde3xhOKY7HantvGG"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
         "name": "In the Hour of Chaos",
         "url": "https://open.spotify.com/album/3kscpGV3VPWFFX7lPf0DuL"
       },
@@ -1191,22 +1207,6 @@
       "duration_ms": 200373,
       "name": "No Springtime (ft. Joy Oladokun & Julie Williams)",
       "url": "https://open.spotify.com/track/2rpLXFeQau14IYHqPDqGcw"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
-        "name": "you made me / skin on linen",
-        "url": "https://open.spotify.com/album/6PYUJiPj48Mgg9IWKk84pK"
-      },
-      "artists": [
-        {
-          "name": "PISS",
-          "url": "https://open.spotify.com/artist/1nGBerMI4y0SI6fZk97uYf"
-        }
-      ],
-      "duration_ms": 116783,
-      "name": "time loop at hot slit",
-      "url": "https://open.spotify.com/track/6yjpSlde3xhOKY7HantvGG"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1591,22 +1591,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "DON'T DISTURB THE GROOVE: AFROSOUL (DELUXE)",
-        "url": "https://open.spotify.com/album/6qVzB5GJrWScu2kZUkfVwn"
-      },
-      "artists": [
-        {
-          "name": "THEHONESTGUY",
-          "url": "https://open.spotify.com/artist/5Pqfj0BtkBBdvxrAhfOdIt"
-        }
-      ],
-      "duration_ms": 202010,
-      "name": "WAHALA RIDDIM",
-      "url": "https://open.spotify.com/track/7iWZZV4s3dbmvCrA01s8JT"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Same Life",
         "url": "https://open.spotify.com/album/1bFUMVDgxLwdzeLanCtqcW"
       },
@@ -1619,6 +1603,22 @@
       "duration_ms": 198532,
       "name": "Same Life",
       "url": "https://open.spotify.com/track/7v6vhBET8PwoFuvRBucGZz"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "God Forbid I Have Fun.",
+        "url": "https://open.spotify.com/album/1LIDJseieIyH7HkpuS4lsG"
+      },
+      "artists": [
+        {
+          "name": "SadBoi",
+          "url": "https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd"
+        }
+      ],
+      "duration_ms": 100444,
+      "name": "Pop Shit",
+      "url": "https://open.spotify.com/track/7IPWiZzjmrOMGn1Z6D1ogQ"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1639,18 +1639,18 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "God Forbid I Have Fun.",
-        "url": "https://open.spotify.com/album/1LIDJseieIyH7HkpuS4lsG"
+        "name": "DON'T DISTURB THE GROOVE: AFROSOUL (DELUXE)",
+        "url": "https://open.spotify.com/album/6qVzB5GJrWScu2kZUkfVwn"
       },
       "artists": [
         {
-          "name": "SadBoi",
-          "url": "https://open.spotify.com/artist/7kpAW7boBJFRFCMydZpjUd"
+          "name": "THEHONESTGUY",
+          "url": "https://open.spotify.com/artist/5Pqfj0BtkBBdvxrAhfOdIt"
         }
       ],
-      "duration_ms": 100444,
-      "name": "Pop Shit",
-      "url": "https://open.spotify.com/track/7IPWiZzjmrOMGn1Z6D1ogQ"
+      "duration_ms": 202010,
+      "name": "WAHALA RIDDIM",
+      "url": "https://open.spotify.com/track/7iWZZV4s3dbmvCrA01s8JT"
     },
     {
       "added_at": "2026-12-02 12:18:43",

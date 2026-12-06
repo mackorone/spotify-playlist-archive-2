@@ -4,7 +4,7 @@
 
 > Dive into a diverse collection of recent releases from Christian and inspirational artists across all genres\. Cover: Jordan G\. Welch
 
-1,735 songs - 4 day 12 hr 29 min
+1,736 songs - 4 day 12 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -644,6 +644,7 @@
 | [Homesick](https://open.spotify.com/track/2ePWUueFWvEzvwx9POhfOL) | [Nathan Wagner](https://open.spotify.com/artist/0XURMEB81vOurKFntVmbBV) | [Homesick](https://open.spotify.com/album/6mg5BO3fzxGwXvbV4KJYEN) | 5:37 | 2026-05-29 | 2026-06-20 |
 | [Homesick For Heaven](https://open.spotify.com/track/0B8uXQCQfylMViglSlIQP8) | [Phil Wickham](https://open.spotify.com/artist/5d1JhBfyb58upMXCZOdbQu) | [Homesick For Heaven](https://open.spotify.com/album/2ABcIei1dQmkArbFeunVqy) | 4:10 | 2025-06-06 | 2025-08-05 |
 | [Honest](https://open.spotify.com/track/38uLa2A1WbDjR10K0yxMTT) | [Leanna Crawford](https://open.spotify.com/artist/3dm6lDgdQh05XDHGhb9XQf) | [Still Waters](https://open.spotify.com/album/32qFN5Usk7h9t1AJLwXJ2p) | 3:52 | 2024-07-26 | 2024-10-12 |
+| [Honest Worship](https://open.spotify.com/track/4xueXO0ZKi6xwKbyxzDvPq) | [All Christ Worship](https://open.spotify.com/artist/2BIQOl65HHFuZDtsr1lPSO), [Abby Rady](https://open.spotify.com/artist/3UbU17hDuxudCn268ymJWi) | [Honest Worship](https://open.spotify.com/album/5dEzJM3vP6y0TrpLOV5kBE) | 6:52 | 2026-12-04 |  |
 | [honeydew \(praise the Lord\)](https://open.spotify.com/track/4jFxBBeTJtvQSKMcdrCDPV) | [Strings And Heart](https://open.spotify.com/artist/5lHDypXbNmHTDoFWpSTqXd) | [honeydew \(praise the Lord\)](https://open.spotify.com/album/6ESF33a58FmO9nlaTLyOYz) | 3:44 | 2025-04-04 | 2025-05-18 |
 | [Honor](https://open.spotify.com/track/5iLj2ir6Z3clklFiBygBYf) | [Kirby Kaple](https://open.spotify.com/artist/54P5WwDNRFfSzPEZ7p6Io1) | [Honor](https://open.spotify.com/album/1eT3NCH4ssUOanoJATE2DJ) | 4:42 | 2025-11-15 | 2026-02-08 |
 | [Hope In You \(with Davido\)](https://open.spotify.com/track/1jVbr4dzmLdS5jWzxz0BqL) | [Kirk Franklin](https://open.spotify.com/artist/4akybxRTGHJZ1DXjLhJ1qu), [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh) | [I Am What I Am](https://open.spotify.com/album/1x31MHy6JN73zg7jmtOjdc) | 3:27 | 2026-11-06 |  |
@@ -1583,7 +1584,7 @@
 | [WASTE SOME TIME](https://open.spotify.com/track/2ILaUBvEAGFGpEES1uHega) | [PARTY WAVE](https://open.spotify.com/artist/6iQ0SOfahRnTthPNGhgzkB), [Forrest Frank](https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ) | [WASTE SOME TIME](https://open.spotify.com/album/5BiS7WuOT5QbqmU5OKXgJY) | 3:26 | 2026-04-04 | 2026-05-02 |
 | [WATCH GOD WORK](https://open.spotify.com/track/61pqKNcRyAaobVPhQsAcfT) | [ZOE Music](https://open.spotify.com/artist/468p12FvjFTfWvyxLbIL3q) | [WATCH GOD WORK](https://open.spotify.com/album/5NGoYsZyrFGsCb06aoSYvW) | 1:46 | 2026-08-21 | 2026-09-19 |
 | [Watch What God Can Do](https://open.spotify.com/track/0082DGHpaawqnVyoOZklqz) | [Patrick Mayberry](https://open.spotify.com/artist/4ry1oelvTLzDwOKVxLpzwo) | [Watch What God Can Do](https://open.spotify.com/album/6XO8eRVCeK9XsnCuBE81MY) | 3:40 | 2024-08-09 | 2024-11-30 |
-| [Watchmen](https://open.spotify.com/track/59T1ebCtlyH2jrZYUOzNnd) | [Brooke Ligertwood](https://open.spotify.com/artist/7iETGaxJ4crz3qaljDPCKC), [The Choir Room](https://open.spotify.com/artist/6PykrTPtMnj4H6EETYYOgK) | [Watchmen](https://open.spotify.com/album/7Gzik6iQq16MhmNXJob5jW) | 3:10 | 2026-12-04 |  |
+| [Watchmen](https://open.spotify.com/track/59T1ebCtlyH2jrZYUOzNnd) | [Brooke Ligertwood](https://open.spotify.com/artist/7iETGaxJ4crz3qaljDPCKC), [The Choir Room](https://open.spotify.com/artist/6PykrTPtMnj4H6EETYYOgK) | [Watchmen](https://open.spotify.com/album/7Gzik6iQq16MhmNXJob5jW) | 3:10 | 2026-12-04 | 2026-12-06 |
 | [Water](https://open.spotify.com/track/5Knkjy1aPJ8jy9FtrTXHbd) | [Citizens](https://open.spotify.com/artist/3e7KVnSiZjsBkReSv0L6db) | [Water](https://open.spotify.com/album/1KRH1xhztA1pXh3WgneFRx) | 3:36 | 2026-02-20 | 2026-03-22 |
 | [Water Into Wine](https://open.spotify.com/track/3yVR7hc7HjtXFnalkgfiK6) | [Leanna Crawford](https://open.spotify.com/artist/3dm6lDgdQh05XDHGhb9XQf), [Seph Schlueter](https://open.spotify.com/artist/3rdJD72bitczKtW5yNgAA4) | [Water Into Wine](https://open.spotify.com/album/0mCLJi59sXFYUCyZnjT4ir) | 3:49 | 2026-03-21 | 2026-04-05 |
 | [Waterfalling](https://open.spotify.com/track/6sapyO8tTU8RmkzPgeVBkL) | [Ellie Holcomb](https://open.spotify.com/artist/5hNiAUVPCTgcpy8vljCxzs) | [Waterfalling](https://open.spotify.com/album/6XWad4HEBh0PBkMiiRjH0b) | 4:39 | 2026-11-06 |  |

@@ -1,6 +1,6 @@
 {
   "description": "Mit dieser Playlist h\u00f6rt die Party nie auf!",
-  "num_followers": 499508,
+  "num_followers": 499545,
   "original_name": "Apr\u00e8s Ski Party 2026",
   "owner": {
     "name": "Spotify",
@@ -251,6 +251,22 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
+        "name": "Es ist Zeit",
+        "url": "https://open.spotify.com/album/65fO2EMyqyJDgEiKaGfHzy"
+      },
+      "artists": [
+        {
+          "name": "DJ \u00d6tzi",
+          "url": "https://open.spotify.com/artist/0DR4z5jMA1eqx0CmHBUpkr"
+        }
+      ],
+      "duration_ms": 173480,
+      "name": "Tirol",
+      "url": "https://open.spotify.com/track/520aS15JpyeEIPtgchSHyP"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
         "name": "HURENSOHN",
         "url": "https://open.spotify.com/album/7e78fbs4oMuxSafCyyZNMO"
       },
@@ -267,22 +283,6 @@
       "duration_ms": 154493,
       "name": "HURENSOHN",
       "url": "https://open.spotify.com/track/1wsndzfARmcXLntwDwGAQu"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
-        "name": "Es ist Zeit",
-        "url": "https://open.spotify.com/album/65fO2EMyqyJDgEiKaGfHzy"
-      },
-      "artists": [
-        {
-          "name": "DJ \u00d6tzi",
-          "url": "https://open.spotify.com/artist/0DR4z5jMA1eqx0CmHBUpkr"
-        }
-      ],
-      "duration_ms": 173480,
-      "name": "Tirol",
-      "url": "https://open.spotify.com/track/520aS15JpyeEIPtgchSHyP"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -339,22 +339,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "Gute Laune",
-        "url": "https://open.spotify.com/album/2L23gI2D1leCUsyraaOmuj"
-      },
-      "artists": [
-        {
-          "name": "Gro\u00dfstadtEngel",
-          "url": "https://open.spotify.com/artist/5h2WkXswHLkZe60EEf3eiG"
-        }
-      ],
-      "duration_ms": 175790,
-      "name": "Gute Laune",
-      "url": "https://open.spotify.com/track/7fapAlfgJf6EzlviBqJb4f"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Tag X (Geiles Leben Edition)",
         "url": "https://open.spotify.com/album/1dK5iraBeq5qeMowd8Itsn"
       },
@@ -371,6 +355,22 @@
       "duration_ms": 211373,
       "name": "Geiles Leben - Madizin Single Mix",
       "url": "https://open.spotify.com/track/4GyG53nBdaEvSEn9o8roA2"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "Gute Laune",
+        "url": "https://open.spotify.com/album/2L23gI2D1leCUsyraaOmuj"
+      },
+      "artists": [
+        {
+          "name": "Gro\u00dfstadtEngel",
+          "url": "https://open.spotify.com/artist/5h2WkXswHLkZe60EEf3eiG"
+        }
+      ],
+      "duration_ms": 175790,
+      "name": "Gute Laune",
+      "url": "https://open.spotify.com/track/7fapAlfgJf6EzlviBqJb4f"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -563,22 +563,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "Helikopter 117 (Mach' den Hub Hub Hub)",
-        "url": "https://open.spotify.com/album/5RXeATnYMMGjUWoczsa4a3"
-      },
-      "artists": [
-        {
-          "name": "Tobee",
-          "url": "https://open.spotify.com/artist/5HvFk00KrkDIPJuzSLFd0r"
-        }
-      ],
-      "duration_ms": 246433,
-      "name": "Helikopter 117 (Mach' den Hub Hub Hub)",
-      "url": "https://open.spotify.com/track/1pMsWnQCaLQvL3O0vaMp5H"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Schaukelpferd",
         "url": "https://open.spotify.com/album/0W9x3dzwrx05nF5aqAzq4k"
       },
@@ -595,6 +579,22 @@
       "duration_ms": 181448,
       "name": "Schaukelpferd",
       "url": "https://open.spotify.com/track/7psH4sJy3YeNzTNnbQthjX"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "Helikopter 117 (Mach' den Hub Hub Hub)",
+        "url": "https://open.spotify.com/album/5RXeATnYMMGjUWoczsa4a3"
+      },
+      "artists": [
+        {
+          "name": "Tobee",
+          "url": "https://open.spotify.com/artist/5HvFk00KrkDIPJuzSLFd0r"
+        }
+      ],
+      "duration_ms": 246433,
+      "name": "Helikopter 117 (Mach' den Hub Hub Hub)",
+      "url": "https://open.spotify.com/track/1pMsWnQCaLQvL3O0vaMp5H"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -835,22 +835,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "Dieter (Der LKW Song)",
-        "url": "https://open.spotify.com/album/2Woo0eDfX5vKGrXfQzvnbN"
-      },
-      "artists": [
-        {
-          "name": "Malle Anja",
-          "url": "https://open.spotify.com/artist/7GgR71h3yQSxU4bwfX9gRd"
-        }
-      ],
-      "duration_ms": 190849,
-      "name": "Dieter (Der LKW Song)",
-      "url": "https://open.spotify.com/track/63OzX69ELvC0mFS4UiscII"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Von Herzen",
         "url": "https://open.spotify.com/album/6uSbJQBdGJrN4hhup5kdeC"
       },
@@ -863,6 +847,22 @@
       "duration_ms": 232053,
       "name": "A Mann f\u00fcr Amore - Single Mix",
       "url": "https://open.spotify.com/track/0m89E9zmNzOGuuZWEvZZGm"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "Dieter (Der LKW Song)",
+        "url": "https://open.spotify.com/album/2Woo0eDfX5vKGrXfQzvnbN"
+      },
+      "artists": [
+        {
+          "name": "Malle Anja",
+          "url": "https://open.spotify.com/artist/7GgR71h3yQSxU4bwfX9gRd"
+        }
+      ],
+      "duration_ms": 190849,
+      "name": "Dieter (Der LKW Song)",
+      "url": "https://open.spotify.com/track/63OzX69ELvC0mFS4UiscII"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -883,22 +883,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "Karnevalsmaus",
-        "url": "https://open.spotify.com/album/3P7BTUakbhneeNQd7RLA1K"
-      },
-      "artists": [
-        {
-          "name": "Druckluft",
-          "url": "https://open.spotify.com/artist/0frz3O8M5bimsfjqGKcAL9"
-        }
-      ],
-      "duration_ms": 193884,
-      "name": "Karnevalsmaus",
-      "url": "https://open.spotify.com/track/1lIKCHfDSK5NRXtCatnsrx"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Gianna",
         "url": "https://open.spotify.com/album/4Cy90atHNobLhtQICRjEaE"
       },
@@ -915,6 +899,22 @@
       "duration_ms": 155215,
       "name": "Gianna",
       "url": "https://open.spotify.com/track/5IZ5hLd98SyNFXRbYIiJgW"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "Karnevalsmaus",
+        "url": "https://open.spotify.com/album/3P7BTUakbhneeNQd7RLA1K"
+      },
+      "artists": [
+        {
+          "name": "Druckluft",
+          "url": "https://open.spotify.com/artist/0frz3O8M5bimsfjqGKcAL9"
+        }
+      ],
+      "duration_ms": 193884,
+      "name": "Karnevalsmaus",
+      "url": "https://open.spotify.com/track/1lIKCHfDSK5NRXtCatnsrx"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -983,22 +983,18 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "H\u00c4SSLICHEN",
-        "url": "https://open.spotify.com/album/4jNWp31ucEhpXAoCGloQS5"
+        "name": "Octopus (100.000 H\u00e4nde)",
+        "url": "https://open.spotify.com/album/3xMHz5MiKDT3wLFe6OQ8ii"
       },
       "artists": [
         {
-          "name": "Rumbombe",
-          "url": "https://open.spotify.com/artist/4sPOsh2DVuKAJWyWSQ3UyG"
-        },
-        {
-          "name": "bozi",
-          "url": "https://open.spotify.com/artist/3qmdhCda5tK3CPIJDdblKU"
+          "name": "Mountain Crew",
+          "url": "https://open.spotify.com/artist/6ZSaFzbVwdVeQIaiz4rv8Z"
         }
       ],
-      "duration_ms": 144160,
-      "name": "H\u00c4SSLICHEN",
-      "url": "https://open.spotify.com/track/1TT20iTu6FyQH2kGoDC1sh"
+      "duration_ms": 225787,
+      "name": "Octopus (100.000 H\u00e4nde)",
+      "url": "https://open.spotify.com/track/1FTHHYLGiFPujMx43PBcpm"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1019,18 +1015,22 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "Octopus (100.000 H\u00e4nde)",
-        "url": "https://open.spotify.com/album/3xMHz5MiKDT3wLFe6OQ8ii"
+        "name": "H\u00c4SSLICHEN",
+        "url": "https://open.spotify.com/album/4jNWp31ucEhpXAoCGloQS5"
       },
       "artists": [
         {
-          "name": "Mountain Crew",
-          "url": "https://open.spotify.com/artist/6ZSaFzbVwdVeQIaiz4rv8Z"
+          "name": "Rumbombe",
+          "url": "https://open.spotify.com/artist/4sPOsh2DVuKAJWyWSQ3UyG"
+        },
+        {
+          "name": "bozi",
+          "url": "https://open.spotify.com/artist/3qmdhCda5tK3CPIJDdblKU"
         }
       ],
-      "duration_ms": 225787,
-      "name": "Octopus (100.000 H\u00e4nde)",
-      "url": "https://open.spotify.com/track/1FTHHYLGiFPujMx43PBcpm"
+      "duration_ms": 144160,
+      "name": "H\u00c4SSLICHEN",
+      "url": "https://open.spotify.com/track/1TT20iTu6FyQH2kGoDC1sh"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1055,22 +1055,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "MDMA",
-        "url": "https://open.spotify.com/album/283DpmSSsjHAafXO5zfd4G"
-      },
-      "artists": [
-        {
-          "name": "Little Sis Nora",
-          "url": "https://open.spotify.com/artist/1KYt3TMGpa1LtVi0m2A0F9"
-        }
-      ],
-      "duration_ms": 128713,
-      "name": "MDMA",
-      "url": "https://open.spotify.com/track/4c1TXKNAh4yb5cb0zE3x1X"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Layla",
         "url": "https://open.spotify.com/album/6CL5pcCUiPeuKmI9U630l4"
       },
@@ -1087,6 +1071,22 @@
       "duration_ms": 185437,
       "name": "Layla",
       "url": "https://open.spotify.com/track/3ujiq7yK4Uan5z4876fHLK"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "MDMA",
+        "url": "https://open.spotify.com/album/283DpmSSsjHAafXO5zfd4G"
+      },
+      "artists": [
+        {
+          "name": "Little Sis Nora",
+          "url": "https://open.spotify.com/artist/1KYt3TMGpa1LtVi0m2A0F9"
+        }
+      ],
+      "duration_ms": 128713,
+      "name": "MDMA",
+      "url": "https://open.spotify.com/track/4c1TXKNAh4yb5cb0zE3x1X"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1299,42 +1299,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "10 von 10",
-        "url": "https://open.spotify.com/album/51rg3umrp0IXNtrI77zEd9"
-      },
-      "artists": [
-        {
-          "name": "Julian Benz",
-          "url": "https://open.spotify.com/artist/3GiXBISwnKsyO5B37DYiMp"
-        }
-      ],
-      "duration_ms": 134924,
-      "name": "10 von 10",
-      "url": "https://open.spotify.com/track/37xCUommA4coyrL4d8Vylf"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
-        "name": "WOW!",
-        "url": "https://open.spotify.com/album/2M6KtlSMelRaIBneRuXeZg"
-      },
-      "artists": [
-        {
-          "name": "Mia Julia",
-          "url": "https://open.spotify.com/artist/3tN4jv8IaO9UAKTWqpXaV4"
-        },
-        {
-          "name": "Marc Eggers",
-          "url": "https://open.spotify.com/artist/7jJXsd4MyYxs06qwrs5Wtf"
-        }
-      ],
-      "duration_ms": 119248,
-      "name": "WOW!",
-      "url": "https://open.spotify.com/track/4xfEcpw3EcHWX3IEEhG5ua"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "dersch\u00f6nstetaginmeinemleben (Harris & Ford Remix)",
         "url": "https://open.spotify.com/album/14J700HFzzx1qgEYbWOrAY"
       },
@@ -1355,6 +1319,22 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
+        "name": "10 von 10",
+        "url": "https://open.spotify.com/album/51rg3umrp0IXNtrI77zEd9"
+      },
+      "artists": [
+        {
+          "name": "Julian Benz",
+          "url": "https://open.spotify.com/artist/3GiXBISwnKsyO5B37DYiMp"
+        }
+      ],
+      "duration_ms": 134924,
+      "name": "10 von 10",
+      "url": "https://open.spotify.com/track/37xCUommA4coyrL4d8Vylf"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
         "name": "Das Album",
         "url": "https://open.spotify.com/album/3cOWgbuDqtPClEburOYqS1"
       },
@@ -1371,6 +1351,26 @@
       "duration_ms": 229733,
       "name": "Anton aus Tirol",
       "url": "https://open.spotify.com/track/2YuKyP77pidQlkxm8PuyJj"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "WOW!",
+        "url": "https://open.spotify.com/album/2M6KtlSMelRaIBneRuXeZg"
+      },
+      "artists": [
+        {
+          "name": "Mia Julia",
+          "url": "https://open.spotify.com/artist/3tN4jv8IaO9UAKTWqpXaV4"
+        },
+        {
+          "name": "Marc Eggers",
+          "url": "https://open.spotify.com/artist/7jJXsd4MyYxs06qwrs5Wtf"
+        }
+      ],
+      "duration_ms": 119248,
+      "name": "WOW!",
+      "url": "https://open.spotify.com/track/4xfEcpw3EcHWX3IEEhG5ua"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1407,22 +1407,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "Bring mich nach Hause",
-        "url": "https://open.spotify.com/album/4QtCdbQkB2un0KIJEeQkO4"
-      },
-      "artists": [
-        {
-          "name": "Mia Julia",
-          "url": "https://open.spotify.com/artist/3tN4jv8IaO9UAKTWqpXaV4"
-        }
-      ],
-      "duration_ms": 149160,
-      "name": "Bring mich nach Hause",
-      "url": "https://open.spotify.com/track/3qt2UEvdeQusoqNKhgYSAx"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Wir eskalieren",
         "url": "https://open.spotify.com/album/2XgIdJXUCfdSJIbXAglyHA"
       },
@@ -1455,6 +1439,22 @@
       "duration_ms": 144562,
       "name": "KALTE ZELLE POLIZEIREVIER",
       "url": "https://open.spotify.com/track/2m3pZTOBR6NeDUJYpB3pEH"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "Bring mich nach Hause",
+        "url": "https://open.spotify.com/album/4QtCdbQkB2un0KIJEeQkO4"
+      },
+      "artists": [
+        {
+          "name": "Mia Julia",
+          "url": "https://open.spotify.com/artist/3tN4jv8IaO9UAKTWqpXaV4"
+        }
+      ],
+      "duration_ms": 149160,
+      "name": "Bring mich nach Hause",
+      "url": "https://open.spotify.com/track/3qt2UEvdeQusoqNKhgYSAx"
     },
     {
       "added_at": "2026-12-03 23:01:25",

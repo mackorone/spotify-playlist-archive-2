@@ -1,6 +1,6 @@
 {
   "description": "Selections of North Indian classical music.",
-  "num_followers": 92872,
+  "num_followers": 92880,
   "original_name": "Hindustani Classical",
   "owner": {
     "name": "Spotify",
@@ -295,22 +295,6 @@
     {
       "added_at": "2026-07-29 09:24:36",
       "album": {
-        "name": "Hamri Atariya",
-        "url": "https://open.spotify.com/album/6KogqquOoLjlxLI9H8rBeg"
-      },
-      "artists": [
-        {
-          "name": "Rita Dev",
-          "url": "https://open.spotify.com/artist/1jnBR0jw8PVk11eOsjfm8E"
-        }
-      ],
-      "duration_ms": 636842,
-      "name": "Hamri Atariya",
-      "url": "https://open.spotify.com/track/2q7bd1N2zVbZClXJRffuEc"
-    },
-    {
-      "added_at": "2026-07-29 09:24:36",
-      "album": {
         "name": "Brij Narayan",
         "url": "https://open.spotify.com/album/72ZMJKTHsYFQRZBM0iL5kw"
       },
@@ -327,6 +311,22 @@
       "duration_ms": 613933,
       "name": "Raga Kirwani - Alap Gat - Teental",
       "url": "https://open.spotify.com/track/2Gq5kWJ1NRufo0QOfVyGTj"
+    },
+    {
+      "added_at": "2026-07-29 09:24:36",
+      "album": {
+        "name": "Hamri Atariya",
+        "url": "https://open.spotify.com/album/6KogqquOoLjlxLI9H8rBeg"
+      },
+      "artists": [
+        {
+          "name": "Rita Dev",
+          "url": "https://open.spotify.com/artist/1jnBR0jw8PVk11eOsjfm8E"
+        }
+      ],
+      "duration_ms": 636842,
+      "name": "Hamri Atariya",
+      "url": "https://open.spotify.com/track/2q7bd1N2zVbZClXJRffuEc"
     },
     {
       "added_at": "2026-07-29 09:24:36",
@@ -511,6 +511,22 @@
     {
       "added_at": "2026-07-29 09:24:36",
       "album": {
+        "name": "Sangeet Sartaj Vol. 1 & 2",
+        "url": "https://open.spotify.com/album/2HSvyuPBF5HSdz4zxS5SGO"
+      },
+      "artists": [
+        {
+          "name": "Pandit Bhimsen Joshi",
+          "url": "https://open.spotify.com/artist/5MHTQcUQIhxhZdB6Glwmmk"
+        }
+      ],
+      "duration_ms": 1947364,
+      "name": "Raga Asavari Todi",
+      "url": "https://open.spotify.com/track/6L8tXG8hFllYNNjnyrbuOF"
+    },
+    {
+      "added_at": "2026-07-29 09:24:36",
+      "album": {
         "name": "Synergy",
         "url": "https://open.spotify.com/album/4SnossBXBAwj2DtVPNH2jt"
       },
@@ -527,22 +543,6 @@
       "duration_ms": 835312,
       "name": "Komal Rishabh Asavari - Jhaptaal",
       "url": "https://open.spotify.com/track/3j01dFrZ4yHMlwBwXDbc7d"
-    },
-    {
-      "added_at": "2026-07-29 09:24:36",
-      "album": {
-        "name": "Sangeet Sartaj Vol. 1 & 2",
-        "url": "https://open.spotify.com/album/2HSvyuPBF5HSdz4zxS5SGO"
-      },
-      "artists": [
-        {
-          "name": "Pandit Bhimsen Joshi",
-          "url": "https://open.spotify.com/artist/5MHTQcUQIhxhZdB6Glwmmk"
-        }
-      ],
-      "duration_ms": 1947364,
-      "name": "Raga Asavari Todi",
-      "url": "https://open.spotify.com/track/6L8tXG8hFllYNNjnyrbuOF"
     },
     {
       "added_at": "2026-07-29 09:24:36",
@@ -667,22 +667,6 @@
     {
       "added_at": "2026-07-29 09:24:36",
       "album": {
-        "name": "Reflections Around Noon",
-        "url": "https://open.spotify.com/album/3bfkWGToZSFbFlGVmAJBjK"
-      },
-      "artists": [
-        {
-          "name": "Rajeev Taranath",
-          "url": "https://open.spotify.com/artist/14Bg6ooADk8tSstCJfnJc6"
-        }
-      ],
-      "duration_ms": 1140666,
-      "name": "Dhun Mishra Kafi",
-      "url": "https://open.spotify.com/track/1aOlzHtvRmpQaJqazySCPx"
-    },
-    {
-      "added_at": "2026-07-29 09:24:36",
-      "album": {
         "name": "The Best Of Girija Deva",
         "url": "https://open.spotify.com/album/1oe93SNJ9tdqrTpkrkz5dH"
       },
@@ -695,6 +679,22 @@
       "duration_ms": 542600,
       "name": "Jhama Jham - Thumri",
       "url": "https://open.spotify.com/track/2pxyb3CvMfCyvYZcnojMZW"
+    },
+    {
+      "added_at": "2026-07-29 09:24:36",
+      "album": {
+        "name": "Reflections Around Noon",
+        "url": "https://open.spotify.com/album/3bfkWGToZSFbFlGVmAJBjK"
+      },
+      "artists": [
+        {
+          "name": "Rajeev Taranath",
+          "url": "https://open.spotify.com/artist/14Bg6ooADk8tSstCJfnJc6"
+        }
+      ],
+      "duration_ms": 1140666,
+      "name": "Dhun Mishra Kafi",
+      "url": "https://open.spotify.com/track/1aOlzHtvRmpQaJqazySCPx"
     },
     {
       "added_at": "2026-07-29 09:24:36",
@@ -715,22 +715,6 @@
     {
       "added_at": "2026-07-29 09:24:36",
       "album": {
-        "name": "Pure",
-        "url": "https://open.spotify.com/album/0xqFR4roHbYLOtB3rvMnOl"
-      },
-      "artists": [
-        {
-          "name": "Kaushiki Chakraborty",
-          "url": "https://open.spotify.com/artist/4qWXi8Qj92dQOEJihdVqjI"
-        }
-      ],
-      "duration_ms": 1045427,
-      "name": "Thumri in Raga Misra Mand 'Morey Saiyan Bedardi' in Keherva (8 beats)",
-      "url": "https://open.spotify.com/track/7sPDjmoQ9GmERO4BQvpM8x"
-    },
-    {
-      "added_at": "2026-07-29 09:24:36",
-      "album": {
         "name": "Natyasangeet",
         "url": "https://open.spotify.com/album/6XI48xvEXJZ4djjqhmKWnj"
       },
@@ -747,6 +731,22 @@
       "duration_ms": 813666,
       "name": "Sur Sukh Khani, Natyageet",
       "url": "https://open.spotify.com/track/1GSYhLtmtU1hKqfk0GYf1U"
+    },
+    {
+      "added_at": "2026-07-29 09:24:36",
+      "album": {
+        "name": "Pure",
+        "url": "https://open.spotify.com/album/0xqFR4roHbYLOtB3rvMnOl"
+      },
+      "artists": [
+        {
+          "name": "Kaushiki Chakraborty",
+          "url": "https://open.spotify.com/artist/4qWXi8Qj92dQOEJihdVqjI"
+        }
+      ],
+      "duration_ms": 1045427,
+      "name": "Thumri in Raga Misra Mand 'Morey Saiyan Bedardi' in Keherva (8 beats)",
+      "url": "https://open.spotify.com/track/7sPDjmoQ9GmERO4BQvpM8x"
     },
     {
       "added_at": "2026-07-29 09:24:36",
@@ -891,22 +891,6 @@
     {
       "added_at": "2026-07-29 09:24:36",
       "album": {
-        "name": "Rag Shankara & Rag Mala in Jogia",
-        "url": "https://open.spotify.com/album/01gMfN05ikXSKLsWZmi2FM"
-      },
-      "artists": [
-        {
-          "name": "Ram Narayan",
-          "url": "https://open.spotify.com/artist/1PLrw4LgEWD2tFlAfnCWND"
-        }
-      ],
-      "duration_ms": 1910000,
-      "name": "Rag Mala in Jogia",
-      "url": "https://open.spotify.com/track/1N2VUjymXRYSZO66jlvKTu"
-    },
-    {
-      "added_at": "2026-07-29 09:24:36",
-      "album": {
         "name": "Rajan / Sajan Mishra",
         "url": "https://open.spotify.com/album/1PlXFYiSiIviftsPQ3S14m"
       },
@@ -923,6 +907,22 @@
       "duration_ms": 603173,
       "name": "Jin Ke Man Ram Biraaje - Raga Malkauns - Khayal Vilambit - Ektaal / Angan Aaye Balama - Raga Malakauns - Khayal Drut - Ektaal",
       "url": "https://open.spotify.com/track/0SHJokbf80YliyvxnEzlOO"
+    },
+    {
+      "added_at": "2026-07-29 09:24:36",
+      "album": {
+        "name": "Rag Shankara & Rag Mala in Jogia",
+        "url": "https://open.spotify.com/album/01gMfN05ikXSKLsWZmi2FM"
+      },
+      "artists": [
+        {
+          "name": "Ram Narayan",
+          "url": "https://open.spotify.com/artist/1PLrw4LgEWD2tFlAfnCWND"
+        }
+      ],
+      "duration_ms": 1910000,
+      "name": "Rag Mala in Jogia",
+      "url": "https://open.spotify.com/track/1N2VUjymXRYSZO66jlvKTu"
     },
     {
       "added_at": "2026-07-29 09:24:36",

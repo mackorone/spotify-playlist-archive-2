@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2073100,
+  "num_followers": 2073091,
   "original_name": "This Is Bob Marley & The Wailers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axCxAAAAAACKaaLjMenBL4VqeIC8UwO6",
+  "snapshot_id": "axICgAAAAAA5eLlHQRGEzMuCbGIdpHlT",
   "tracks": [
     {
       "added_at": null,
@@ -196,9 +196,9 @@
           "url": "https://open.spotify.com/artist/2QsynagSdAqZj3U9HgDzjD"
         }
       ],
-      "duration_ms": 240333,
-      "name": "So Much Trouble In The World",
-      "url": "https://open.spotify.com/track/209SbubR5uKaVzj5SeN42w"
+      "duration_ms": 175626,
+      "name": "Africa Unite",
+      "url": "https://open.spotify.com/track/2qmHhaOmlcKDeGfipGhF1j"
     },
     {
       "added_at": null,
@@ -260,9 +260,9 @@
           "url": "https://open.spotify.com/artist/2QsynagSdAqZj3U9HgDzjD"
         }
       ],
-      "duration_ms": 175626,
-      "name": "Africa Unite",
-      "url": "https://open.spotify.com/track/2qmHhaOmlcKDeGfipGhF1j"
+      "duration_ms": 240333,
+      "name": "So Much Trouble In The World",
+      "url": "https://open.spotify.com/track/209SbubR5uKaVzj5SeN42w"
     },
     {
       "added_at": null,

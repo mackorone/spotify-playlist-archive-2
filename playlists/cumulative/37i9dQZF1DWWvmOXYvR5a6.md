@@ -4,7 +4,7 @@
 
 > Trendy x Chill K\-Hip Hop\.  \(Cover: Kanto\) \(트렌디 x 칠! 세련되고 듣기 편한 힙합음악들을 즐겨보세요.\)
 
-869 songs - 1 day 22 hr 10 min
+870 songs - 1 day 22 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -373,7 +373,7 @@
 | [Infrared Camera](https://open.spotify.com/track/0YRuXgAFpfsIx8GgsJBJu3) | [Wonstein](https://open.spotify.com/artist/5o615XColiSVMPDWlslKSk) | [Show Me The Money 9 Episode 3](https://open.spotify.com/album/1FFLLpkDzRG59I1S6s7vGt) | 3:25 | 2022-04-01 |  |
 | [Insomnia](https://open.spotify.com/track/5CCvCaKl8xU8RhVdRzV9CP) | [PENOMECO](https://open.spotify.com/artist/1MAUqH0haKBYbjpknTfreY) | [Dry Flower](https://open.spotify.com/album/68Dq3HMqFPoTX1gNqSDDII) | 3:46 | 2022-04-01 | 2022-07-29 |
 | [Insta Crush](https://open.spotify.com/track/2l5FvesT4vjxSPNrBXQ2nE) | [Snacky Chan](https://open.spotify.com/artist/4UTKdKB32XqCsQGLjZEfmw), [NASON](https://open.spotify.com/artist/1vh78yjQeZmPN9a5qLlBpi) | [Insta Crush](https://open.spotify.com/album/2o0TAVFnEMUUHFlWHhPV83) | 3:43 | 2022-04-01 | 2022-04-21 |
-| [INSTAGRAM](https://open.spotify.com/track/7FLQ0h6DKO9s29WLzzHnVe) | [MilliMax](https://open.spotify.com/artist/0K0c0hoeO1VO7NnOcQnvYq) | [milli](https://open.spotify.com/album/3RZG9BV5a2GCxOe9OLjM8K) | 2:30 | 2026-05-06 |  |
+| [INSTAGRAM](https://open.spotify.com/track/7FLQ0h6DKO9s29WLzzHnVe) | [MilliMax](https://open.spotify.com/artist/0K0c0hoeO1VO7NnOcQnvYq) | [milli](https://open.spotify.com/album/3RZG9BV5a2GCxOe9OLjM8K) | 2:30 | 2026-05-06 | 2026-12-06 |
 | [INTRO \(Feat\. Jay Park\)](https://open.spotify.com/track/7tk4qEuY7cWeso5WyXgvqN) | [PARKHYUNJIN](https://open.spotify.com/artist/3xaGsC8Wew467UpEKhjXNZ), [Jay Park](https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI) | [School Rapper4 Final](https://open.spotify.com/album/6Zw6ERPKHSEKN8PQafruGR) | 3:33 | 2022-05-11 | 2022-07-19 |
 | [iPod NANO \(feat\. Ji Chanel\)](https://open.spotify.com/track/19RFI7k27iXe4Eitec1nX2) | [Sasha](https://open.spotify.com/artist/6avsZQ2pnMpzZimJAn5dFN), [Ji Chanel](https://open.spotify.com/artist/48iTyl4MallIyN0R89N8u3) | [iPod NANO \(feat\. Ji Chanel\)](https://open.spotify.com/album/4NSTsq0YEPuM0oA5HXSiiQ) | 2:51 | 2023-07-18 | 2023-08-17 |
 | [ishhogirl \(Feat\. Rei\)](https://open.spotify.com/track/74uJUCtMa4tRqhtI4PnQcn) | [Kim Mi Jeong](https://open.spotify.com/artist/62i8ukH7NagOk7lZE6B3xA), [Rei](https://open.spotify.com/artist/3pyrfwmUGt2MIRbhMY8iar) | [ishhogirl \(Feat\. Rei\)](https://open.spotify.com/album/0QVhGzc6zfAceKfVoBRrma) | 2:34 | 2022-05-05 | 2022-07-27 |
@@ -405,6 +405,7 @@
 | [Koalified](https://open.spotify.com/track/0ZsMOhMKDO0JDttwfPY7CM) | [코알라 KOALA](https://open.spotify.com/artist/57FiLkWeGzNVMLggMZLYiZ), [pH\-1](https://open.spotify.com/artist/2u7CP5T30c8ctenzXgEV1W) | [Koalified](https://open.spotify.com/album/4PFooguSM49DOGmqLQEadi) | 2:56 | 2023-02-24 | 2023-03-28 |
 | [KoreanDrugDealer \(Feat\. Dbo\)](https://open.spotify.com/track/3lkdQNWZHfqyDBediwX6S5) | [JAMBINO](https://open.spotify.com/artist/1lcuNfp7bo4LCAHWrjAR9K), [Dbo](https://open.spotify.com/artist/7pMFAOPNBL5beBLW4Pohst) | [^\_\_\_^](https://open.spotify.com/album/4Z3dLb2CwDM5VWvJXsVVsA) | 3:42 | 2022-07-04 | 2022-07-15 |
 | [Kryptonite \(feat\. Henni\)](https://open.spotify.com/track/50dcsUaL1DEzuh8QlNuEpF) | [Chloe Char](https://open.spotify.com/artist/3kP9joDEb8O36na2Gd6mFJ), [Benny Char](https://open.spotify.com/artist/0fP10sGDcpc0dcfe1QoNhS), [Henni](https://open.spotify.com/artist/6nt5cp1v7eC6VFSo00EIKz) | [Kryptonite](https://open.spotify.com/album/1OF8oRoz4dzUfBrGDghif4) | 3:01 | 2025-03-14 | 2025-06-07 |
+| [L@st Night Girl](https://open.spotify.com/track/7uTLSZFbxn1Z8l3JZRiQ9S) | [MilliMax](https://open.spotify.com/artist/0K0c0hoeO1VO7NnOcQnvYq) | [m@x](https://open.spotify.com/album/6rpbFaV2e1LFeeKkscARsv) | 2:11 | 2026-12-03 |  |
 | [Laputa](https://open.spotify.com/track/5WQC05Grv4VpCYYwKzJYzY) | [DPR LIVE](https://open.spotify.com/artist/0siBQaURCli5wn2lqv8WZg), [Crush](https://open.spotify.com/artist/6aLdhHUqgdKE86xbtNmY8g) | [Coming To You Live](https://open.spotify.com/album/23fwKUYyu1kvRnDR2imBnq) | 3:37 | 2022-04-21 | 2022-07-27 |
 | [LASER](https://open.spotify.com/track/4McBVqK2kEycuPsWeuDsRe) | [lIlBOI](https://open.spotify.com/artist/25wMXkplvEHJpJHX8A6Ved), [Wonstein](https://open.spotify.com/artist/5o615XColiSVMPDWlslKSk) | [FRIENDS](https://open.spotify.com/album/15qT5zhGXLx7Oz725k8aZV) | 3:32 | 2022-04-01 | 2022-07-24 |
 | [LASIK](https://open.spotify.com/track/4w25YM9GWBUPKVwxtM1x1d) | [GIRIBOY](https://open.spotify.com/artist/2MtHuR0W2idZdF7x4wddqq) | [Like A Film : 4 Songs](https://open.spotify.com/album/0fMEdEjJHaK4IAIZ7xM7pp) | 3:55 | 2022-04-21 | 2022-07-29 |

@@ -1,13 +1,33 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 337,
+  "num_followers": 340,
   "original_name": "This Is Jai'Len Josey",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAABCVCp/YjWP9ALqkN9S/wyD",
+  "snapshot_id": "axICgAAAAACGWD5tndb4JAUgDZyiDABu",
   "tracks": [
+    {
+      "added_at": null,
+      "album": {
+        "name": "Miss Thing",
+        "url": "https://open.spotify.com/album/67wayTGw2oI3Bo0oZ3CYYh"
+      },
+      "artists": [
+        {
+          "name": "Wynne",
+          "url": "https://open.spotify.com/artist/3fhz0PcZrd3o3xB8APuoPX"
+        },
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 199997,
+      "name": "Miss Thing",
+      "url": "https://open.spotify.com/track/5P7inaogIQ2nU8CETcSHvr"
+    },
     {
       "added_at": null,
       "album": {
@@ -256,9 +276,9 @@
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 123810,
-      "name": "Man In Your Bed",
-      "url": "https://open.spotify.com/track/2NNJpaJ8DRYJy5IY35MQWE"
+      "duration_ms": 230635,
+      "name": "Pay For My Drink",
+      "url": "https://open.spotify.com/track/50AACYCHYrN9v3r2NmZ1Am"
     },
     {
       "added_at": null,
@@ -319,6 +339,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Southern Delicacy",
+        "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
+      },
+      "artists": [
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 123810,
+      "name": "Man In Your Bed",
+      "url": "https://open.spotify.com/track/2NNJpaJ8DRYJy5IY35MQWE"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "As I Am",
         "url": "https://open.spotify.com/album/1M0VIXPymzW0uscfSIRHUr"
       },
@@ -339,8 +375,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Southern Delicacy",
-        "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
+        "name": "Serial Romantic",
+        "url": "https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp"
       },
       "artists": [
         {
@@ -348,9 +384,9 @@
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 230635,
-      "name": "Pay For My Drink",
-      "url": "https://open.spotify.com/track/50AACYCHYrN9v3r2NmZ1Am"
+      "duration_ms": 205942,
+      "name": "Freak",
+      "url": "https://open.spotify.com/track/0NkgPNxtAU3aryEc57NnWr"
     },
     {
       "added_at": null,
@@ -371,8 +407,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Serial Romantic",
-        "url": "https://open.spotify.com/album/18iDm8NbADcwee74fPEKyp"
+        "name": "Southern Delicacy",
+        "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
       },
       "artists": [
         {
@@ -380,9 +416,9 @@
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 205942,
-      "name": "Freak",
-      "url": "https://open.spotify.com/track/0NkgPNxtAU3aryEc57NnWr"
+      "duration_ms": 180795,
+      "name": "Take Me Higher",
+      "url": "https://open.spotify.com/track/20Qi5xqrPlQXAW7wzn72gG"
     },
     {
       "added_at": null,
@@ -403,22 +439,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Southern Delicacy",
-        "url": "https://open.spotify.com/album/2GqVdnApGsHmQrQWX0rVY2"
-      },
-      "artists": [
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 180795,
-      "name": "Take Me Higher",
-      "url": "https://open.spotify.com/track/20Qi5xqrPlQXAW7wzn72gG"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Illustrations",
         "url": "https://open.spotify.com/album/00pFZrH0XRIXJGo86PQSYW"
       },
@@ -431,26 +451,6 @@
       "duration_ms": 249733,
       "name": "You Ain't Gotta Worry",
       "url": "https://open.spotify.com/track/2FPutcjGpvreg2cAOw2X5f"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "SAVE!",
-        "url": "https://open.spotify.com/album/3ZhL5dmsbLOlYR7Kk15dpE"
-      },
-      "artists": [
-        {
-          "name": "Nahree",
-          "url": "https://open.spotify.com/artist/4lrP5UPxljRj14uzlXgZgv"
-        },
-        {
-          "name": "Jai'Len Josey",
-          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
-        }
-      ],
-      "duration_ms": 150393,
-      "name": "Rescue",
-      "url": "https://open.spotify.com/track/3OgfVYxNgEMcmrNUdrGGAZ"
     },
     {
       "added_at": null,
@@ -471,6 +471,26 @@
       "duration_ms": 201600,
       "name": "A Few Things",
       "url": "https://open.spotify.com/track/2OsQEM8BSFHky9SmDgmocL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "SAVE!",
+        "url": "https://open.spotify.com/album/3ZhL5dmsbLOlYR7Kk15dpE"
+      },
+      "artists": [
+        {
+          "name": "Nahree",
+          "url": "https://open.spotify.com/artist/4lrP5UPxljRj14uzlXgZgv"
+        },
+        {
+          "name": "Jai'Len Josey",
+          "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
+        }
+      ],
+      "duration_ms": 150393,
+      "name": "Rescue",
+      "url": "https://open.spotify.com/track/3OgfVYxNgEMcmrNUdrGGAZ"
     },
     {
       "added_at": null,

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 210561,
+  "num_followers": 210574,
   "original_name": "This Is Macklemore",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAABTAkz4RuegjsLRu0ZyCQnQ",
+  "snapshot_id": "axICgAAAAAA407LJqEj5X3hGLgPbbR5T",
   "tracks": [
     {
       "added_at": null,
@@ -507,8 +507,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "HIND'S HALL 2 (feat. anees, MC Abdul, & Amer Zahr)",
-        "url": "https://open.spotify.com/album/3hnZUQIXpDRh3o9IYhkmae"
+        "name": "GEMINI",
+        "url": "https://open.spotify.com/album/72qA6s4fjF8Y2VX1UDMfp2"
       },
       "artists": [
         {
@@ -516,21 +516,13 @@
           "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
         },
         {
-          "name": "anees",
-          "url": "https://open.spotify.com/artist/2HPqVfdPh9JkBSlFG5hK6h"
-        },
-        {
-          "name": "MC Abdul",
-          "url": "https://open.spotify.com/artist/2gr50NWFuNsweefgZzVb2E"
-        },
-        {
-          "name": "Amer Zahr",
-          "url": "https://open.spotify.com/artist/5jyiTzlbmqRiXrw9ueKJ3u"
+          "name": "Eric Nally",
+          "url": "https://open.spotify.com/artist/3NoeRIxHApi6qe4yan2Vnn"
         }
       ],
-      "duration_ms": 317725,
-      "name": "HIND'S HALL 2 (feat. anees, MC Abdul, & Amer Zahr)",
-      "url": "https://open.spotify.com/track/77BOEFqrLR4GorhMHwUYoG"
+      "duration_ms": 214720,
+      "name": "Ain't Gonna Die Tonight (feat. Eric Nally)",
+      "url": "https://open.spotify.com/track/1FgmP7AOTcn7MGYmImj0kn"
     },
     {
       "added_at": null,
@@ -555,8 +547,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "GEMINI",
-        "url": "https://open.spotify.com/album/72qA6s4fjF8Y2VX1UDMfp2"
+        "name": "HIND'S HALL 2 (feat. anees, MC Abdul, & Amer Zahr)",
+        "url": "https://open.spotify.com/album/3hnZUQIXpDRh3o9IYhkmae"
       },
       "artists": [
         {
@@ -564,65 +556,21 @@
           "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
         },
         {
-          "name": "Eric Nally",
-          "url": "https://open.spotify.com/artist/3NoeRIxHApi6qe4yan2Vnn"
-        }
-      ],
-      "duration_ms": 214720,
-      "name": "Ain't Gonna Die Tonight (feat. Eric Nally)",
-      "url": "https://open.spotify.com/track/1FgmP7AOTcn7MGYmImj0kn"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Shadow (feat. IRO) [From Songland]",
-        "url": "https://open.spotify.com/album/2TZgCoAnwX3YJmOfyC2SF3"
-      },
-      "artists": [
-        {
-          "name": "Macklemore",
-          "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
+          "name": "anees",
+          "url": "https://open.spotify.com/artist/2HPqVfdPh9JkBSlFG5hK6h"
         },
         {
-          "name": "iRO",
-          "url": "https://open.spotify.com/artist/3TNpNnN7Y8QhtJJnQ08YeF"
-        }
-      ],
-      "duration_ms": 177965,
-      "name": "Shadow (feat. IRO) - From Songland",
-      "url": "https://open.spotify.com/track/09Hjv8GEDhzPxqiJCw8dSB"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "fucked up",
-        "url": "https://open.spotify.com/album/7121xvYFDW2K9p6IhiUqxs"
-      },
-      "artists": [
+          "name": "MC Abdul",
+          "url": "https://open.spotify.com/artist/2gr50NWFuNsweefgZzVb2E"
+        },
         {
-          "name": "Macklemore",
-          "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
+          "name": "Amer Zahr",
+          "url": "https://open.spotify.com/artist/5jyiTzlbmqRiXrw9ueKJ3u"
         }
       ],
-      "duration_ms": 219357,
-      "name": "fucked up",
-      "url": "https://open.spotify.com/track/7iZwny5Hp9zUObbcDsGHzT"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "BEN",
-        "url": "https://open.spotify.com/album/6K5RX7xasf8WdeQjapsThS"
-      },
-      "artists": [
-        {
-          "name": "Macklemore",
-          "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
-        }
-      ],
-      "duration_ms": 204080,
-      "name": "1984",
-      "url": "https://open.spotify.com/track/3qlcuL2Bse822wDSXmg1YE"
+      "duration_ms": 317725,
+      "name": "HIND'S HALL 2 (feat. anees, MC Abdul, & Amer Zahr)",
+      "url": "https://open.spotify.com/track/77BOEFqrLR4GorhMHwUYoG"
     },
     {
       "added_at": null,
@@ -655,6 +603,58 @@
       "duration_ms": 229680,
       "name": "Dance Off (feat. Idris Elba & Anderson .Paak)",
       "url": "https://open.spotify.com/track/7pDxNYVQLKzrbkCe8OCag3"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Shadow (feat. IRO) [From Songland]",
+        "url": "https://open.spotify.com/album/2TZgCoAnwX3YJmOfyC2SF3"
+      },
+      "artists": [
+        {
+          "name": "Macklemore",
+          "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
+        },
+        {
+          "name": "iRO",
+          "url": "https://open.spotify.com/artist/3TNpNnN7Y8QhtJJnQ08YeF"
+        }
+      ],
+      "duration_ms": 177965,
+      "name": "Shadow (feat. IRO) - From Songland",
+      "url": "https://open.spotify.com/track/09Hjv8GEDhzPxqiJCw8dSB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "BEN",
+        "url": "https://open.spotify.com/album/6K5RX7xasf8WdeQjapsThS"
+      },
+      "artists": [
+        {
+          "name": "Macklemore",
+          "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
+        }
+      ],
+      "duration_ms": 204080,
+      "name": "1984",
+      "url": "https://open.spotify.com/track/3qlcuL2Bse822wDSXmg1YE"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "fucked up",
+        "url": "https://open.spotify.com/album/7121xvYFDW2K9p6IhiUqxs"
+      },
+      "artists": [
+        {
+          "name": "Macklemore",
+          "url": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
+        }
+      ],
+      "duration_ms": 219357,
+      "name": "fucked up",
+      "url": "https://open.spotify.com/track/7iZwny5Hp9zUObbcDsGHzT"
     },
     {
       "added_at": null,

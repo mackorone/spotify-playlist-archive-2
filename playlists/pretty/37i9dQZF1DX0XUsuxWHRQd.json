@@ -1,18 +1,18 @@
 {
   "description": "New music from Don Toliver, Lil Baby and BossMan Dlow. ",
-  "num_followers": 15435215,
+  "num_followers": 15433741,
   "original_name": "RapCaviar",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEdJIvOPh5Z1RjxvMcfXX2C3ZQGa",
+  "snapshot_id": "AAAAAHc5QVGyHEmMr1s7FL1Ao/oBsWMF",
   "tracks": [
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "NITROUS",
-        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
       },
       "artists": [
         {
@@ -20,20 +20,16 @@
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
         },
         {
-          "name": "Tame Impala",
-          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-        },
-        {
-          "name": "FKA twigs",
-          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+          "name": "Ye",
+          "url": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq"
         }
       ],
-      "duration_ms": 187906,
-      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
+      "duration_ms": 231940,
+      "name": "NEW LIFE (feat. Ye)",
+      "url": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Burn This Shit Down (from GTAVI: The Album)",
         "url": "https://open.spotify.com/album/0jgRjaxbK29djrWFc8qcTN"
@@ -53,7 +49,7 @@
       "url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Ya Hit (feat. Drake, Travis Scott & Loe Shimmy)",
         "url": "https://open.spotify.com/album/5KXRJdjRBZMPrmvt4EgXAd"
@@ -81,7 +77,7 @@
       "url": "https://open.spotify.com/track/76jR5C9oKb1DJR3rab6dGV"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "NITROUS",
         "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
@@ -90,14 +86,22 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
         }
       ],
-      "duration_ms": 172472,
-      "name": "DONCHELLA",
-      "url": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4"
+      "duration_ms": 187906,
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "FRESH (Deluxe)",
         "url": "https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP"
@@ -113,7 +117,7 @@
       "url": "https://open.spotify.com/track/6gjEK2dfUFIEmq1rrQEmO8"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "GMFU",
         "url": "https://open.spotify.com/album/0sjhU3kzHU2dfd6SVrzLIp"
@@ -129,7 +133,7 @@
       "url": "https://open.spotify.com/track/2LEMAgY1p14F1cwKu6mqaY"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
@@ -145,27 +149,7 @@
       "url": "https://open.spotify.com/track/77er9Mx3nLca8RcfpGrgvv"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
-      "album": {
-        "name": "NITROUS",
-        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
-      },
-      "artists": [
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        },
-        {
-          "name": "Ye",
-          "url": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq"
-        }
-      ],
-      "duration_ms": 231940,
-      "name": "NEW LIFE (feat. Ye)",
-      "url": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT"
-    },
-    {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "BETTER OVER TIME",
         "url": "https://open.spotify.com/album/0Iccs76G7e4e403S9VRqiA"
@@ -185,7 +169,23 @@
       "url": "https://open.spotify.com/track/27OOVdqE1aZI6scIxeES0T"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "duration_ms": 155492,
+      "name": "Party With The Boys",
+      "url": "https://open.spotify.com/track/6tNBKI8Bw6VQcraQ5x1Hcb"
+    },
+    {
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "HABIBTI (FOMO)",
         "url": "https://open.spotify.com/album/4gvyJRNQPBb1kOWqwZjUYI"
@@ -201,7 +201,7 @@
       "url": "https://open.spotify.com/track/67DgVQlvQ0qilSBN1hdkKN"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "FRESH",
         "url": "https://open.spotify.com/album/1RijzUXg1jg93ghalGG7TP"
@@ -217,7 +217,7 @@
       "url": "https://open.spotify.com/track/76NXZbJq6nsXOHR4iJDbZY"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "NITROUS",
         "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
@@ -233,7 +233,7 @@
       "url": "https://open.spotify.com/track/1MH9aXI1L3NewjNZo9Um5P"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "OUT OF MY MIND",
         "url": "https://open.spotify.com/album/2AGYicRLaEgTE3eoe8CztA"
@@ -253,7 +253,7 @@
       "url": "https://open.spotify.com/track/4MXFcXnEb4JzG6h4vpiUWB"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Just Doin Me",
         "url": "https://open.spotify.com/album/7rrFGnr2bhrNu2Ns4Imhsf"
@@ -273,7 +273,7 @@
       "url": "https://open.spotify.com/track/6u82jr3MnmUbG1th452h4u"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Verified",
         "url": "https://open.spotify.com/album/33dBmscPZ7qLWT5tPeJF4M"
@@ -289,7 +289,7 @@
       "url": "https://open.spotify.com/track/6sN3ciK5LdnwUjb15gYuVC"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Il Caos",
         "url": "https://open.spotify.com/album/63EVd2WEMC9GQXFbSksDwy"
@@ -313,7 +313,7 @@
       "url": "https://open.spotify.com/track/6KbaWbiG6QlV4sDynWbCfc"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Hood 'Yonce",
         "url": "https://open.spotify.com/album/3soNZQQc6LKJ99cEZgrQo4"
@@ -329,7 +329,7 @@
       "url": "https://open.spotify.com/track/0ZOGTaArF1qoTt7Q2qppco"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "pop it",
         "url": "https://open.spotify.com/album/5VRKZGvWEQZRRYooVjKQkv"
@@ -345,7 +345,7 @@
       "url": "https://open.spotify.com/track/3LVkyYg0PSo8XInTPKKhZM"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "LITE (feat. Belly Gang Kushington, Lil Wayne) (remix)",
         "url": "https://open.spotify.com/album/6ImMGeOTAHPr4sfhf5bUyN"
@@ -369,7 +369,7 @@
       "url": "https://open.spotify.com/track/1AUj4yrSMAGEqglfg3r5kK"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "OK",
         "url": "https://open.spotify.com/album/2bj93oOTQd7EZkbyA8DXyP"
@@ -385,7 +385,7 @@
       "url": "https://open.spotify.com/track/1h35GXVhetKtQU3JfntPpO"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Tina Tuesday Freestyles",
         "url": "https://open.spotify.com/album/7us0zl46Z7mkATIjbMuZop"
@@ -401,7 +401,7 @@
       "url": "https://open.spotify.com/track/30kdhH71QYFC1WBBz89chu"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Heavy Is The Crown",
         "url": "https://open.spotify.com/album/1pbMoqpMgCyjPefcJ9PKdq"
@@ -421,7 +421,7 @@
       "url": "https://open.spotify.com/track/4xBSR1MvDskoAGOwQERjX8"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "FRESH",
         "url": "https://open.spotify.com/album/1RijzUXg1jg93ghalGG7TP"
@@ -437,7 +437,7 @@
       "url": "https://open.spotify.com/track/0pM5aEb8C8DWYdtRl5SNyu"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
@@ -453,7 +453,7 @@
       "url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Every Night (feat. Don Toliver)",
         "url": "https://open.spotify.com/album/7xE4Kautja5zGPN1GOwKQT"
@@ -473,7 +473,7 @@
       "url": "https://open.spotify.com/track/3BDhcu7pO83YKd7W80498k"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Pop It",
         "url": "https://open.spotify.com/album/3q5r99K4cX1VeSbw5roOp8"
@@ -493,7 +493,7 @@
       "url": "https://open.spotify.com/track/6QO09nz74dE1bVMwFFVp0W"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Jiggly Bow Bow (feat. Sexyy Red)",
         "url": "https://open.spotify.com/album/3vrpg8PutX0VIXEtlNgRv6"
@@ -513,7 +513,7 @@
       "url": "https://open.spotify.com/track/5WUaJ72FfYy1mQRWaLmOtn"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Bandit",
         "url": "https://open.spotify.com/album/6AgkhCQME5wqQ2xqFgeMYK"
@@ -529,7 +529,7 @@
       "url": "https://open.spotify.com/track/5xqqwC86B6OHPdLMekNIm4"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Who Dat Is",
         "url": "https://open.spotify.com/album/5yAUL1xl9LN1RJavNG9U3K"
@@ -545,7 +545,7 @@
       "url": "https://open.spotify.com/track/5JfeDWN5DQTM0sWWt4fuQm"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "WELCOME (feat. Eminem)",
         "url": "https://open.spotify.com/album/0SIpXn5R4mqILiDJjWpbQd"
@@ -569,7 +569,7 @@
       "url": "https://open.spotify.com/track/5xYS6MQKWWdMYg63hrwIiM"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "HABIBTI (FOMO)",
         "url": "https://open.spotify.com/album/4gvyJRNQPBb1kOWqwZjUYI"
@@ -593,7 +593,7 @@
       "url": "https://open.spotify.com/track/50GVx8sCc1TDKHXumgYqEO"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "A Week In Paris",
         "url": "https://open.spotify.com/album/0luklO7b6tf6OgF63LMnK9"
@@ -609,7 +609,7 @@
       "url": "https://open.spotify.com/track/5AaPqbsV9RXAD6I8vTyXeq"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Left Wrist",
         "url": "https://open.spotify.com/album/02DjnlT6v8LKebsUUO88qS"
@@ -625,7 +625,7 @@
       "url": "https://open.spotify.com/track/0gcAyqZDuk9KzKHMYDibtj"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Watch Dis!",
         "url": "https://open.spotify.com/album/6vGsnz0EkIqv9zYPFKub3j"
@@ -645,7 +645,7 @@
       "url": "https://open.spotify.com/track/4b4XGnysKKSNZk2UqItJX1"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "WTF GOIN (feat. 21 Savage)",
         "url": "https://open.spotify.com/album/2YYyiKyqjnAawDCEwyECnb"
@@ -665,7 +665,7 @@
       "url": "https://open.spotify.com/track/0a5qYlqZgVqynD4lsGwvPT"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "QR\u00d6MELIFE",
         "url": "https://open.spotify.com/album/1wlMQzvQlRuf4zPpPBYoMT"
@@ -685,7 +685,7 @@
       "url": "https://open.spotify.com/track/4dcIixtgEW2bs2RapmQlQ3"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "COCOON",
         "url": "https://open.spotify.com/album/53KzNbmfx39uABoUZ3VGNL"
@@ -705,7 +705,7 @@
       "url": "https://open.spotify.com/track/0r1Az9a4ReL7dpBvtHjq5A"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "LOCKED IN",
         "url": "https://open.spotify.com/album/4yaN3XpOWa9P0oimUBQVpJ"
@@ -725,7 +725,7 @@
       "url": "https://open.spotify.com/track/4TtFvGGps7haO0XbmhVz2y"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Wanna Be Free (feat. G Herbo)",
         "url": "https://open.spotify.com/album/5IM3tOYcuK8pEiYpf2JuK7"
@@ -745,7 +745,7 @@
       "url": "https://open.spotify.com/track/52blwVMCkXvyyNAEW0JGv9"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Live and Die",
         "url": "https://open.spotify.com/album/07e5jzTwCwh1TvsDmLFxM6"
@@ -769,7 +769,7 @@
       "url": "https://open.spotify.com/track/6iwrQJKw5jXclaI9tEV6Sf"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Don\u2019t Chart (from GTAVI: The Album)",
         "url": "https://open.spotify.com/album/6bu9UAwyOykarcK9fJBjCz"
@@ -789,7 +789,7 @@
       "url": "https://open.spotify.com/track/4NaBitL0J4PBSODIL1sUg7"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "HABIBTI (FOMO)",
         "url": "https://open.spotify.com/album/4gvyJRNQPBb1kOWqwZjUYI"
@@ -809,7 +809,7 @@
       "url": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "The Divine Feminine (10th Anniversary)",
         "url": "https://open.spotify.com/album/1tH421ZieEz6IZ4WVD5OBI"
@@ -825,7 +825,7 @@
       "url": "https://open.spotify.com/track/5m7sf4hPlvHByTBbyRNrd1"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Something I Need",
         "url": "https://open.spotify.com/album/3fFbtQSZPuTZRTlghImWcQ"
@@ -841,7 +841,7 @@
       "url": "https://open.spotify.com/track/7CLcUDZNAIEJVmQOFqMON8"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Luh Leakyz Vol. 1",
         "url": "https://open.spotify.com/album/2AyMtdDF0mmc6bI4ljSIaN"
@@ -861,7 +861,7 @@
       "url": "https://open.spotify.com/track/3301sy6RP2XMn67qrjzY0y"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "HEELMATIC",
         "url": "https://open.spotify.com/album/6xpcVVjSc8kUuddtdJtiY0"
@@ -885,7 +885,7 @@
       "url": "https://open.spotify.com/track/00sREMzYzD6EUJ7HfF4EFP"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "BURN (feat. Ava Max)",
         "url": "https://open.spotify.com/album/6zNke11RgaMOoQDruAYELb"
@@ -905,7 +905,7 @@
       "url": "https://open.spotify.com/track/1alX84LuLflUU7n4ow0aSM"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Against All Odds",
         "url": "https://open.spotify.com/album/23jiSmKXfw5t0lRXk6QPB9"
@@ -921,7 +921,7 @@
       "url": "https://open.spotify.com/track/5KM54DJrVhVYvC1zZgnxik"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Backwards (feat. T.I.)",
         "url": "https://open.spotify.com/album/6g9K8LPPVZQKroz3sUTwtg"
@@ -941,7 +941,7 @@
       "url": "https://open.spotify.com/track/0p7ubMwKZaSE6RhIo8QN9J"
     },
     {
-      "added_at": "2026-12-04 05:31:09",
+      "added_at": "2026-12-05 20:03:29",
       "album": {
         "name": "Shroom Clouds (feat. reggie & Jeremih)",
         "url": "https://open.spotify.com/album/4bYKT4TR81oEeu5j8Je813"

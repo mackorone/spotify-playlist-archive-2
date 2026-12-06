@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 601897,
+  "num_followers": 601997,
   "original_name": "This Is George Michael",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAADoM2OymcVt5rK+Dqx6DChr",
+  "snapshot_id": "axICgAAAAABlVyv6togXS+dhSTBUZZlf",
   "tracks": [
     {
       "added_at": null,
@@ -531,6 +531,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Faith",
+        "url": "https://open.spotify.com/album/34K1Kvskt9arWy8E1Gz3Lw"
+      },
+      "artists": [
+        {
+          "name": "George Michael",
+          "url": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
+        }
+      ],
+      "duration_ms": 557293,
+      "name": "I Want Your Sex - Pts. 1 & 2 Remastered",
+      "url": "https://open.spotify.com/track/6QnFHieoch6U9J8zfv6hml"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Songs From The Last Century",
         "url": "https://open.spotify.com/album/3iMgLMyrIlw1AIRlLfUF7u"
       },
@@ -583,22 +599,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Listen Without Prejudice / MTV Unplugged (Deluxe)",
-        "url": "https://open.spotify.com/album/0ZeOyoJHPD6czbTPAT9Qaj"
-      },
-      "artists": [
-        {
-          "name": "George Michael",
-          "url": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
-        }
-      ],
-      "duration_ms": 313595,
-      "name": "Everything She Wants - Live",
-      "url": "https://open.spotify.com/track/2kaDIOcZx2WARb52smVMt4"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Faith",
         "url": "https://open.spotify.com/album/34K1Kvskt9arWy8E1Gz3Lw"
       },
@@ -611,6 +611,22 @@
       "duration_ms": 276200,
       "name": "Hand to Mouth - Remastered",
       "url": "https://open.spotify.com/track/4wLjiz87aGbmDhADeMQWwt"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Listen Without Prejudice / MTV Unplugged (Deluxe)",
+        "url": "https://open.spotify.com/album/0ZeOyoJHPD6czbTPAT9Qaj"
+      },
+      "artists": [
+        {
+          "name": "George Michael",
+          "url": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
+        }
+      ],
+      "duration_ms": 313595,
+      "name": "Everything She Wants - Live",
+      "url": "https://open.spotify.com/track/2kaDIOcZx2WARb52smVMt4"
     },
     {
       "added_at": null,
@@ -631,22 +647,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Faith Tour",
-        "url": "https://open.spotify.com/album/5mg5BcbOiMuIWdMGp9TsUu"
-      },
-      "artists": [
-        {
-          "name": "George Michael",
-          "url": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
-        }
-      ],
-      "duration_ms": 337622,
-      "name": "I'm Your Man - Live in Paris, 1988",
-      "url": "https://open.spotify.com/track/3DYfWiSzMq5NBTp59Q6fnc"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Patience",
         "url": "https://open.spotify.com/album/1Ys4joU6TESJ4eh00lvUoI"
       },
@@ -659,6 +659,22 @@
       "duration_ms": 355733,
       "name": "Round Here",
       "url": "https://open.spotify.com/track/0CXKSzlIQfmQI3I7oQj9kv"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Faith Tour",
+        "url": "https://open.spotify.com/album/5mg5BcbOiMuIWdMGp9TsUu"
+      },
+      "artists": [
+        {
+          "name": "George Michael",
+          "url": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
+        }
+      ],
+      "duration_ms": 337622,
+      "name": "I'm Your Man - Live in Paris, 1988",
+      "url": "https://open.spotify.com/track/3DYfWiSzMq5NBTp59Q6fnc"
     },
     {
       "added_at": null,
@@ -695,22 +711,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Faith Tour",
-        "url": "https://open.spotify.com/album/5mg5BcbOiMuIWdMGp9TsUu"
-      },
-      "artists": [
-        {
-          "name": "George Michael",
-          "url": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
-        }
-      ],
-      "duration_ms": 167632,
-      "name": "Freedom Opening - Live in Paris, 1988",
-      "url": "https://open.spotify.com/track/45ahIPl7ALwFoiw0Xw5IJH"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Songs From The Last Century",
         "url": "https://open.spotify.com/album/3iMgLMyrIlw1AIRlLfUF7u"
       },
@@ -723,6 +723,22 @@
       "duration_ms": 263506,
       "name": "Brother Can You Spare a Dime?",
       "url": "https://open.spotify.com/track/64FUuN6B1v8W3a1hZd0j5m"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Faith Tour",
+        "url": "https://open.spotify.com/album/5mg5BcbOiMuIWdMGp9TsUu"
+      },
+      "artists": [
+        {
+          "name": "George Michael",
+          "url": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
+        }
+      ],
+      "duration_ms": 317863,
+      "name": "Hard Day - Live in Paris, 1988",
+      "url": "https://open.spotify.com/track/0G0UkKPd9QtpC6DqGf8yYS"
     },
     {
       "added_at": null,
@@ -759,22 +775,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Faith Tour",
-        "url": "https://open.spotify.com/album/5mg5BcbOiMuIWdMGp9TsUu"
-      },
-      "artists": [
-        {
-          "name": "George Michael",
-          "url": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
-        }
-      ],
-      "duration_ms": 317863,
-      "name": "Hard Day - Live in Paris, 1988",
-      "url": "https://open.spotify.com/track/0G0UkKPd9QtpC6DqGf8yYS"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Patience",
         "url": "https://open.spotify.com/album/1Ys4joU6TESJ4eh00lvUoI"
       },
@@ -787,6 +787,22 @@
       "duration_ms": 263573,
       "name": "John and Elvis Are Dead",
       "url": "https://open.spotify.com/track/0pavieu1tjZZvUkUDevy7k"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Faith Tour",
+        "url": "https://open.spotify.com/album/5mg5BcbOiMuIWdMGp9TsUu"
+      },
+      "artists": [
+        {
+          "name": "George Michael",
+          "url": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
+        }
+      ],
+      "duration_ms": 167632,
+      "name": "Freedom Opening - Live in Paris, 1988",
+      "url": "https://open.spotify.com/track/45ahIPl7ALwFoiw0Xw5IJH"
     },
     {
       "added_at": null,
@@ -819,22 +835,6 @@
       "duration_ms": 198234,
       "name": "Something to Save - Remastered",
       "url": "https://open.spotify.com/track/0reIhlNWbYxMc2AAyKHzFX"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Faith Tour",
-        "url": "https://open.spotify.com/album/5mg5BcbOiMuIWdMGp9TsUu"
-      },
-      "artists": [
-        {
-          "name": "George Michael",
-          "url": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
-        }
-      ],
-      "duration_ms": 297282,
-      "name": "Love's In Need Of Love Today - Live in Paris, 1988",
-      "url": "https://open.spotify.com/track/0iCfcjiGQMYpIofZWLJqHs"
     }
   ],
   "unique_name": "This Is George Michael",

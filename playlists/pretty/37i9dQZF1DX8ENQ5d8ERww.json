@@ -1,6 +1,6 @@
 {
   "description": "Die Klassiker des Schweizer Hip-Hop.",
-  "num_followers": 13840,
+  "num_followers": 13839,
   "original_name": "Alte Schule",
   "owner": {
     "name": "Spotify",
@@ -463,22 +463,6 @@
     {
       "added_at": "2026-11-30 12:49:57",
       "album": {
-        "name": "Fresh Stuff 3",
-        "url": "https://open.spotify.com/album/1tKRkMvEIbImAElUAEVGWF"
-      },
-      "artists": [
-        {
-          "name": "EKR",
-          "url": "https://open.spotify.com/artist/7zuDLo0n0dSSeGWtT2xPVL"
-        }
-      ],
-      "duration_ms": 299520,
-      "name": "Ein Koenig Regiert",
-      "url": "https://open.spotify.com/track/0cqPlbcY2DUsusJyO59zV0"
-    },
-    {
-      "added_at": "2026-11-30 12:49:57",
-      "album": {
         "name": "Bar",
         "url": "https://open.spotify.com/album/6qpKhE3dGE8rFVAssczdHG"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 252440,
       "name": "Mini Homeboys",
       "url": "https://open.spotify.com/track/2YoBQUtCsAtvPiG7XrY3S5"
+    },
+    {
+      "added_at": "2026-11-30 12:49:57",
+      "album": {
+        "name": "Fresh Stuff 3",
+        "url": "https://open.spotify.com/album/1tKRkMvEIbImAElUAEVGWF"
+      },
+      "artists": [
+        {
+          "name": "EKR",
+          "url": "https://open.spotify.com/artist/7zuDLo0n0dSSeGWtT2xPVL"
+        }
+      ],
+      "duration_ms": 299520,
+      "name": "Ein Koenig Regiert",
+      "url": "https://open.spotify.com/track/0cqPlbcY2DUsusJyO59zV0"
     },
     {
       "added_at": "2026-11-30 12:49:57",

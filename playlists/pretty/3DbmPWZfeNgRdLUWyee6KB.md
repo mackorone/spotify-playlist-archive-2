@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,341 likes - 105 songs - 6 hr 20 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,341 likes - 111 songs - 6 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -113,5 +113,11 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 103 | [Last Cigarette](https://open.spotify.com/track/4WoFa8K6gyEU5LupgdSIqh) | [fawcett & the peregrine](https://open.spotify.com/artist/3IgkoOeAVfJsHyW8Z4Srgd) | [Prayers to Reach the Porch in the Summer Night](https://open.spotify.com/album/4l45JknbF2u0N6vyvvAreg) | 3:47 |
 | 104 | [Inner Compass](https://open.spotify.com/track/6NLZcaeGlZzZ5Ac23TTkqd) | [Robi G.](https://open.spotify.com/artist/4olP2GXfE143MhZyyDi8uw) | [Inner Compass](https://open.spotify.com/album/63I5HeHdWIP6DUNtK7ySgB) | 3:08 |
 | 105 | [Lana's lullaby](https://open.spotify.com/track/39VNmv2SF7J2ZpVlgyFkvo) | [Ann King](https://open.spotify.com/artist/5UmI3pf3FYbVS6VLdQvrQa) | [At this moment in time](https://open.spotify.com/album/5UsWEF3Wv5exh31dQzTHml) | 3:27 |
+| 106 | [Without you](https://open.spotify.com/track/7JagcfEYNEkVtpjZXfyNO4) | [The Last North](https://open.spotify.com/artist/32rZRpC22soXsW4tuNAzLs) | [Without you](https://open.spotify.com/album/4lG0oeUhKL0Ued8C0IVGUB) | 4:19 |
+| 107 | [You Are the One](https://open.spotify.com/track/29wCLvidhU5yeUBIic2LAR) | [EAUPALE](https://open.spotify.com/artist/0Z5wtijvnNkvPNg9sf2wPq) | [Know Better](https://open.spotify.com/album/6k5Q0dzK7DylQtpG82fT8T) | 4:11 |
+| 108 | [Parfum de nous](https://open.spotify.com/track/2MoYxBnSkLeaPIpwzmI7tq) | [Belledame](https://open.spotify.com/artist/0cVr4xy6rOt1cxhu4K3Znf) | [Parfum de nous](https://open.spotify.com/album/63naHrjnUk5RDNyhMxPMGN) | 3:08 |
+| 109 | [The True Meaning of Christmas Time](https://open.spotify.com/track/1ghb8yg6QDsCucqXz9GTqA) | [Alexander Joseph](https://open.spotify.com/artist/6mKG3qBCVYOgF6UcpWQnPw) | [The True Meaning of Christmas Time](https://open.spotify.com/album/0W8buLReXH9clpdJKMkpiD) | 3:10 |
+| 110 | [Baatein](https://open.spotify.com/track/4lPXRVrMl3FwyDwWGEGAS5) | [RAIVR](https://open.spotify.com/artist/0NYXqJSRJXudVThwDtdLgv), [Rajveer Sukul](https://open.spotify.com/artist/7rTSWQAAHTMQDJNPJjS4CA) | [Baatein](https://open.spotify.com/album/0xCeTYZ53zXCtJZ8LqksHC) | 2:29 |
+| 111 | [Boron](https://open.spotify.com/track/3WaUShJeiYQN30H0tgTUqm) | [Behruz Majidov](https://open.spotify.com/artist/1iOyFLwsYhq8Tnk6fVFgd4) | [Boron](https://open.spotify.com/album/2t38b5ULDCBXmCNI0gUOcx) | 3:45 |
 
-Snapshot ID: `AAAaRrF/ahrY54T4KbQd3G0I6lOhwVNp`
+Snapshot ID: `AAAaTAErvlNIKkSOpySP4bGSkSJnZDMv`

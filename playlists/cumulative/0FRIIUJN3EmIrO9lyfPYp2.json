@@ -18051,6 +18051,28 @@
     },
     {
       "album": {
+        "name": "tamriel (Slowed)",
+        "url": "https://open.spotify.com/album/0LkgCUg36H8doUxVjLxf3W"
+      },
+      "artists": [
+        {
+          "name": "hozuki",
+          "url": "https://open.spotify.com/artist/4ab2RakTQg0hekPR0m7UwN"
+        },
+        {
+          "name": "cornwave",
+          "url": "https://open.spotify.com/artist/6hfunlb5ANlOlC3CflqjrZ"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 257138,
+      "name": "tamriel (Slowed)",
+      "url": "https://open.spotify.com/track/5wXt77KFAYEEWHiBDMrfQA"
+    },
+    {
+      "album": {
         "name": "taswell (ambient)",
         "url": "https://open.spotify.com/album/2iDX0qEQmbU1qHO3au1yb5"
       },
@@ -18962,6 +18984,24 @@
       "duration_ms": 122557,
       "name": "tired",
       "url": "https://open.spotify.com/track/01CAW6RHkteqIGMKiVO9lb"
+    },
+    {
+      "album": {
+        "name": "tired",
+        "url": "https://open.spotify.com/album/0ULWbqj5r9Qo3USOzhMnSo"
+      },
+      "artists": [
+        {
+          "name": "c6d3",
+          "url": "https://open.spotify.com/artist/3X4E58GMS8hQJtBJOydFMe"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 99428,
+      "name": "tired",
+      "url": "https://open.spotify.com/track/4IjjKgpuqr3iWChgXSgeY9"
     },
     {
       "album": {

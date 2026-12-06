@@ -1,6 +1,6 @@
 {
   "description": "A collection of Industrial Metal - fresh and old tunes. Cover: Fear Factory",
-  "num_followers": 384218,
+  "num_followers": 384278,
   "original_name": "Industrial Metal",
   "owner": {
     "name": "Spotify",
@@ -523,8 +523,8 @@
     {
       "added_at": "2025-02-10 19:48:47",
       "album": {
-        "name": "The Crow Original Motion Picture Soundtrack",
-        "url": "https://open.spotify.com/album/3y7Mwv7UqhABQqsGlzSL6n"
+        "name": "Broken",
+        "url": "https://open.spotify.com/album/4jyWDa1yM9ul7zgUdR80hw"
       },
       "artists": [
         {
@@ -532,9 +532,9 @@
           "url": "https://open.spotify.com/artist/0X380XXQSNBYuleKzav5UO"
         }
       ],
-      "duration_ms": 293693,
-      "name": "Dead Souls",
-      "url": "https://open.spotify.com/track/12s8P9IFXjJWwVnX7u26ca"
+      "duration_ms": 284573,
+      "name": "Last",
+      "url": "https://open.spotify.com/track/0vyoxWYsDYduwnYuiEHOZg"
     },
     {
       "added_at": "2025-02-10 19:48:47",
@@ -1027,22 +1027,6 @@
     {
       "added_at": "2025-02-10 19:48:47",
       "album": {
-        "name": "Gravity Kills",
-        "url": "https://open.spotify.com/album/7pOydrQchgIb8t6G9td2pm"
-      },
-      "artists": [
-        {
-          "name": "Gravity Kills",
-          "url": "https://open.spotify.com/artist/3V3ChkwvlWDJtMFuOKfYiB"
-        }
-      ],
-      "duration_ms": 256506,
-      "name": "Enough",
-      "url": "https://open.spotify.com/track/4D4wh1GyvA4gSxBN7e7ysN"
-    },
-    {
-      "added_at": "2025-02-10 19:48:47",
-      "album": {
         "name": "Omen X",
         "url": "https://open.spotify.com/album/0rZ68Kxj4KqbhFABfIAQxv"
       },
@@ -1055,6 +1039,22 @@
       "duration_ms": 206147,
       "name": "Totuus",
       "url": "https://open.spotify.com/track/110q5eExcmrgf0fsE610ON"
+    },
+    {
+      "added_at": "2025-02-10 19:48:47",
+      "album": {
+        "name": "Gravity Kills",
+        "url": "https://open.spotify.com/album/7pOydrQchgIb8t6G9td2pm"
+      },
+      "artists": [
+        {
+          "name": "Gravity Kills",
+          "url": "https://open.spotify.com/artist/3V3ChkwvlWDJtMFuOKfYiB"
+        }
+      ],
+      "duration_ms": 256506,
+      "name": "Enough",
+      "url": "https://open.spotify.com/track/4D4wh1GyvA4gSxBN7e7ysN"
     },
     {
       "added_at": "2025-02-10 19:48:47",
@@ -1271,22 +1271,6 @@
     {
       "added_at": "2025-02-10 19:48:47",
       "album": {
-        "name": "Sieben",
-        "url": "https://open.spotify.com/album/3nnX9wWAHFLYun9ylDAhUJ"
-      },
-      "artists": [
-        {
-          "name": "Schwarzer Engel",
-          "url": "https://open.spotify.com/artist/15g7I4KWNHNSPdcCtm6dpk"
-        }
-      ],
-      "duration_ms": 250933,
-      "name": "Endzeit",
-      "url": "https://open.spotify.com/track/3YwmrqN6NMxPL5HyjojEOi"
-    },
-    {
-      "added_at": "2025-02-10 19:48:47",
-      "album": {
         "name": "Out For Blood",
         "url": "https://open.spotify.com/album/3x5nuvzBBCBsORW1Jrl0ZT"
       },
@@ -1299,6 +1283,22 @@
       "duration_ms": 220026,
       "name": "Out For Blood",
       "url": "https://open.spotify.com/track/3Lq6gNTGCu9SOChMq8ZZfY"
+    },
+    {
+      "added_at": "2025-02-10 19:48:47",
+      "album": {
+        "name": "Sieben",
+        "url": "https://open.spotify.com/album/3nnX9wWAHFLYun9ylDAhUJ"
+      },
+      "artists": [
+        {
+          "name": "Schwarzer Engel",
+          "url": "https://open.spotify.com/artist/15g7I4KWNHNSPdcCtm6dpk"
+        }
+      ],
+      "duration_ms": 250933,
+      "name": "Endzeit",
+      "url": "https://open.spotify.com/track/3YwmrqN6NMxPL5HyjojEOi"
     },
     {
       "added_at": "2025-02-10 19:48:47",
@@ -1371,6 +1371,22 @@
     {
       "added_at": "2025-02-10 19:48:47",
       "album": {
+        "name": "The Hunger",
+        "url": "https://open.spotify.com/album/6hJdzDHfOpML4CmTv86gOI"
+      },
+      "artists": [
+        {
+          "name": "The Hunger",
+          "url": "https://open.spotify.com/artist/1TzYfIDcBPrD2ICroUPv5H"
+        }
+      ],
+      "duration_ms": 272440,
+      "name": "Therapy",
+      "url": "https://open.spotify.com/track/59xf0j7TD8NOsY4gmS2UcZ"
+    },
+    {
+      "added_at": "2025-02-10 19:48:47",
+      "album": {
         "name": "Disobey (Disruptor Remix)",
         "url": "https://open.spotify.com/album/6qeYZ9eiG9uMyvlR3n5pK6"
       },
@@ -1435,22 +1451,6 @@
       "duration_ms": 296470,
       "name": "Small World",
       "url": "https://open.spotify.com/track/0cSd01K5jeFTDLSrD95dEb"
-    },
-    {
-      "added_at": "2025-02-10 19:48:47",
-      "album": {
-        "name": "The Hunger",
-        "url": "https://open.spotify.com/album/6hJdzDHfOpML4CmTv86gOI"
-      },
-      "artists": [
-        {
-          "name": "The Hunger",
-          "url": "https://open.spotify.com/artist/1TzYfIDcBPrD2ICroUPv5H"
-        }
-      ],
-      "duration_ms": 272440,
-      "name": "Therapy",
-      "url": "https://open.spotify.com/track/59xf0j7TD8NOsY4gmS2UcZ"
     },
     {
       "added_at": "2025-02-10 19:48:47",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVn8zvR5ROMB.md) - [plain]
 
 > Country music's latest offerings featuring Hudson Westbrook, The Jack Wharff Band, Priscilla Block and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 413,308 likes - 95 songs - 5 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 413,329 likes - 95 songs - 5 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVn8zvR5ROMB.md) - [plain]
 | 10 | [Speaking Terms](https://open.spotify.com/track/7Gt3J36kaU7ZgL0fo7hFhE) | [Callista Clark](https://open.spotify.com/artist/5aizOVB0aFinBgezLPkhnm) | [Speaking Terms](https://open.spotify.com/album/0faYwR13G5JtnjWdqHgtZW) | 3:52 |
 | 11 | [Lately](https://open.spotify.com/track/1x1l9qZ8e9Or1Rg25LvLEv) | [Sons of Habit](https://open.spotify.com/artist/6EsM0fBuu5p6VelTICKGcp) | [Lately](https://open.spotify.com/album/6exJR0csoFRScEqZh0MWnv) | 3:44 |
 | 12 | [This One's for You](https://open.spotify.com/track/5uVKeVgJ9EkxaXjrMls8OH) | [Georgia Ku](https://open.spotify.com/artist/5mYakBbBzPMQTfkVMIgiDM) | [This One's for You](https://open.spotify.com/album/6cnwNNPainkSTz3eaaxiNr) | 2:51 |
-| 13 | [Get It Over With](https://open.spotify.com/track/3QW8RIikPsBNLxQM6Ju3ta) | [Presley Barker](https://open.spotify.com/artist/4lRmDdzpJFR7owIlJIKFXi) | [Get It Over With](https://open.spotify.com/album/2M5466ILlU1nMf7gRp7hOk) | 3:02 |
+| 13 | [Get It Over With](https://open.spotify.com/track/3QW8RIikPsBNLxQM6Ju3ta) | [Presley Barker](https://open.spotify.com/artist/5KVAyzOTjUTVTmx5YwyTlV) | [Get It Over With](https://open.spotify.com/album/2M5466ILlU1nMf7gRp7hOk) | 3:02 |
 | 14 | [Red Solo Cup](https://open.spotify.com/track/5JxfR0xod1f41iPRU3gaFp) | [Emily Ann Roberts](https://open.spotify.com/artist/4ZuggB1YawAAZOBL4pI9J8) | [Red Solo Cup](https://open.spotify.com/album/2UUVbw4yGBJoaxhobTco0m) | 4:03 |
 | 15 | [Make You Miss Me](https://open.spotify.com/track/3lTGPXrN7ym12kYt0WWqPc) | [Robyn Ottolini](https://open.spotify.com/artist/2mAb9JDF63azaglqA7c9bb) | [Make You Miss Me](https://open.spotify.com/album/3H4UZSnopX90dbguqFXvn8) | 3:41 |
 | 16 | [Angel From Montgomery](https://open.spotify.com/track/0ApySSjkK9e1qtVaINDEDH) | [Drayton Farley](https://open.spotify.com/artist/05o2ENqv0CV8aD6BWKEaBD), [Muscadine Bloodline](https://open.spotify.com/artist/0EyZDKtc41e4A3a3v69MxD) | [Angel From Montgomery](https://open.spotify.com/album/4ijO45EDew0ebAIDt4Ojwu) | 4:30 |

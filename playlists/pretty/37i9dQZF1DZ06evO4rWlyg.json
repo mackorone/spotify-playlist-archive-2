@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 157974,
+  "num_followers": 157994,
   "original_name": "This Is Bj\u00f6rk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAAD7MUQ+uug9kfYJjnupkDU3",
+  "snapshot_id": "axICgAAAAAAgnWZYsWfnthfve2lnyZmO",
   "tracks": [
     {
       "added_at": null,
@@ -491,22 +491,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Surrender",
-        "url": "https://open.spotify.com/album/6hzx9KNhXkTTcJxnSTeqtY"
+        "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
+        "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
       },
       "artists": [
         {
-          "name": "\u00d3l\u00f6f Arnalds",
-          "url": "https://open.spotify.com/artist/4S3XJRZ2bToEYIH1slOdl5"
-        },
-        {
           "name": "Bj\u00f6rk",
           "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        },
+        {
+          "name": "The Hamrahl\u00ed\u00f0 Choir",
+          "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 321440,
-      "name": "Surrender",
-      "url": "https://open.spotify.com/track/6HvnX712Cvf3UMGgbQx5D4"
+      "duration_ms": 147169,
+      "name": "Sonnets Unrealities XI - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/0puyr1QOK8r4pwIKVnKLmM"
     },
     {
       "added_at": null,
@@ -543,6 +543,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Surrender",
+        "url": "https://open.spotify.com/album/6hzx9KNhXkTTcJxnSTeqtY"
+      },
+      "artists": [
+        {
+          "name": "\u00d3l\u00f6f Arnalds",
+          "url": "https://open.spotify.com/artist/4S3XJRZ2bToEYIH1slOdl5"
+        },
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 321440,
+      "name": "Surrender",
+      "url": "https://open.spotify.com/track/6HvnX712Cvf3UMGgbQx5D4"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
         "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
       },
@@ -556,25 +576,9 @@
           "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 147169,
-      "name": "Sonnets Unrealities XI - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/0puyr1QOK8r4pwIKVnKLmM"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Bachelorette",
-        "url": "https://open.spotify.com/album/39Fb88UfdYfcWayWsMgfmb"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 157426,
-      "name": "Scary",
-      "url": "https://open.spotify.com/track/2O5D1JQwfukgpqTmDmROER"
+      "duration_ms": 234876,
+      "name": "Pleasure Is All Mine - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/6clKjChhj6ig6Anq2rFXff"
     },
     {
       "added_at": null,
@@ -611,6 +615,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Bachelorette",
+        "url": "https://open.spotify.com/album/39Fb88UfdYfcWayWsMgfmb"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 157426,
+      "name": "Scary",
+      "url": "https://open.spotify.com/track/2O5D1JQwfukgpqTmDmROER"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
         "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
       },
@@ -624,9 +644,9 @@
           "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 234876,
-      "name": "Pleasure Is All Mine - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/6clKjChhj6ig6Anq2rFXff"
+      "duration_ms": 218129,
+      "name": "Who Is It - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/17SI7hS6Tm7hFdUBfN5HVI"
     },
     {
       "added_at": null,
@@ -692,9 +712,9 @@
           "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 218129,
-      "name": "Who Is It - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/17SI7hS6Tm7hFdUBfN5HVI"
+      "duration_ms": 286503,
+      "name": "Vertebr\u00e6 by Vertebr\u00e6 - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/3uYVJZvFfCRGxnYNFkfPN0"
     },
     {
       "added_at": null,
@@ -832,25 +852,9 @@
           "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 286503,
-      "name": "Vertebr\u00e6 by Vertebr\u00e6 - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/3uYVJZvFfCRGxnYNFkfPN0"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Biophilia (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/062TYNQMITUlaz9CiTfLxn"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 319600,
-      "name": "Virus",
-      "url": "https://open.spotify.com/track/6i0qr28saykn5EtvOAlotI"
+      "duration_ms": 205510,
+      "name": "Mouth's Cradle - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/0OR4cBZjLHZnBWg0S9NKZf"
     },
     {
       "added_at": null,

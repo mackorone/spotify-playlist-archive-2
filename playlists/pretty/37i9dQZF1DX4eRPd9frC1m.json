@@ -1,12 +1,12 @@
 {
   "description": "Aggressive trap and bass for the <a href=\"spotify:genre:edm_dance\">gym</a> ",
-  "num_followers": 2561360,
+  "num_followers": 2561207,
   "original_name": "Hype",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEWYFC4ibniG5Vtio0BSfeVgRq7o",
+  "snapshot_id": "AAAAAC+F+oUfKodzjBb65bE4ukUeg0WZ",
   "tracks": [
     {
       "added_at": "2026-11-27 05:01:44",
@@ -536,7 +536,7 @@
           "url": "https://open.spotify.com/artist/7dtX3ykcuyVmts2HQnWgSP"
         },
         {
-          "name": "SampliFire",
+          "name": "Samplifire",
           "url": "https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa"
         },
         {
@@ -723,6 +723,22 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
+        "name": "TYNAN TIME",
+        "url": "https://open.spotify.com/album/6vKHfrw3se3Hq12A0cNvS5"
+      },
+      "artists": [
+        {
+          "name": "TYNAN",
+          "url": "https://open.spotify.com/artist/5oiSxivTCIoOk5UlMSwzWM"
+        }
+      ],
+      "duration_ms": 158095,
+      "name": "his name is",
+      "url": "https://open.spotify.com/track/5AMTt4QNINkJs1Hq48xD3m"
+    },
+    {
+      "added_at": "2026-11-27 05:01:44",
+      "album": {
         "name": "HARD IN DA PAINT",
         "url": "https://open.spotify.com/album/3OFU7rvRXLRudveTssJIWI"
       },
@@ -739,22 +755,6 @@
       "duration_ms": 195362,
       "name": "HARD IN DA PAINT",
       "url": "https://open.spotify.com/track/3CL5yUXDzK8YXCdMC8HWhr"
-    },
-    {
-      "added_at": "2026-11-27 05:01:44",
-      "album": {
-        "name": "TYNAN TIME",
-        "url": "https://open.spotify.com/album/6vKHfrw3se3Hq12A0cNvS5"
-      },
-      "artists": [
-        {
-          "name": "TYNAN",
-          "url": "https://open.spotify.com/artist/5oiSxivTCIoOk5UlMSwzWM"
-        }
-      ],
-      "duration_ms": 158095,
-      "name": "his name is",
-      "url": "https://open.spotify.com/track/5AMTt4QNINkJs1Hq48xD3m"
     },
     {
       "added_at": "2026-11-27 05:01:44",
@@ -1211,26 +1211,6 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
-        "name": "FIGHT OR FLIGHT",
-        "url": "https://open.spotify.com/album/3uvqOnCn4H1zJ99zcGb4jI"
-      },
-      "artists": [
-        {
-          "name": "Zoey808",
-          "url": "https://open.spotify.com/artist/3R1SmbEFvkMlYBqFsPxhbJ"
-        },
-        {
-          "name": "bbno$",
-          "url": "https://open.spotify.com/artist/41X1TR6hrK8Q2ZCpp2EqCz"
-        }
-      ],
-      "duration_ms": 160714,
-      "name": "FIGHT OR FLIGHT",
-      "url": "https://open.spotify.com/track/4uJ7Y0ux0L4zJtJCnOCYKD"
-    },
-    {
-      "added_at": "2026-11-27 05:01:44",
-      "album": {
         "name": "Waves",
         "url": "https://open.spotify.com/album/0ue1ED9OzMUvfZoxtC2Lhd"
       },
@@ -1251,6 +1231,26 @@
       "duration_ms": 294857,
       "name": "Waves",
       "url": "https://open.spotify.com/track/1RKYSmVp2vSWumL9uI2sbd"
+    },
+    {
+      "added_at": "2026-11-27 05:01:44",
+      "album": {
+        "name": "FIGHT OR FLIGHT",
+        "url": "https://open.spotify.com/album/3uvqOnCn4H1zJ99zcGb4jI"
+      },
+      "artists": [
+        {
+          "name": "Zoey808",
+          "url": "https://open.spotify.com/artist/3R1SmbEFvkMlYBqFsPxhbJ"
+        },
+        {
+          "name": "bbno$",
+          "url": "https://open.spotify.com/artist/41X1TR6hrK8Q2ZCpp2EqCz"
+        }
+      ],
+      "duration_ms": 160714,
+      "name": "FIGHT OR FLIGHT",
+      "url": "https://open.spotify.com/track/4uJ7Y0ux0L4zJtJCnOCYKD"
     },
     {
       "added_at": "2026-11-27 05:01:44",
@@ -1307,6 +1307,26 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
+        "name": "ACID",
+        "url": "https://open.spotify.com/album/3hObmnjaub2zwiSM73tQu9"
+      },
+      "artists": [
+        {
+          "name": "Wooli",
+          "url": "https://open.spotify.com/artist/1Uyqa2sdHm1bL5JK4IC4zc"
+        },
+        {
+          "name": "Samplifire",
+          "url": "https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa"
+        }
+      ],
+      "duration_ms": 178285,
+      "name": "ACID",
+      "url": "https://open.spotify.com/track/24KFdeWtel3jLwZ399zwq2"
+    },
+    {
+      "added_at": "2026-11-27 05:01:44",
+      "album": {
         "name": "A MILLI (Zoey's Version)",
         "url": "https://open.spotify.com/album/0ink8dPThmkfuPT686bdUN"
       },
@@ -1335,26 +1355,6 @@
       "duration_ms": 162206,
       "name": "IN THE ALLEY",
       "url": "https://open.spotify.com/track/6rLZY5Jlr3PJVsMf9k6ixF"
-    },
-    {
-      "added_at": "2026-11-27 05:01:44",
-      "album": {
-        "name": "ACID",
-        "url": "https://open.spotify.com/album/3hObmnjaub2zwiSM73tQu9"
-      },
-      "artists": [
-        {
-          "name": "Wooli",
-          "url": "https://open.spotify.com/artist/1Uyqa2sdHm1bL5JK4IC4zc"
-        },
-        {
-          "name": "SampliFire",
-          "url": "https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa"
-        }
-      ],
-      "duration_ms": 178285,
-      "name": "ACID",
-      "url": "https://open.spotify.com/track/24KFdeWtel3jLwZ399zwq2"
     },
     {
       "added_at": "2026-11-27 05:01:44",
@@ -1500,7 +1500,7 @@
       },
       "artists": [
         {
-          "name": "SampliFire",
+          "name": "Samplifire",
           "url": "https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa"
         }
       ],

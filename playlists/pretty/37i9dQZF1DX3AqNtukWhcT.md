@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3AqNtukWhcT.md) - [plain]
 
 > Soft and soothing beats for all your yoga practices.
 
-[Spotify](https://open.spotify.com/user/spotify) - 234,296 likes - 61 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 234,315 likes - 61 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3AqNtukWhcT.md) - [plain]
 | 2 | [Marigold](https://open.spotify.com/track/3DroECJL6iVnxFvmZU1hMA) | [CradleBloom](https://open.spotify.com/artist/4LTEiw8OZvL8RBNghiBC7T) | [Marigold](https://open.spotify.com/album/0Ecwh7VA7A5MkqY8lt0QuZ) | 2:54 |
 | 3 | [Loft Room](https://open.spotify.com/track/6uDcf4yMECdvrTVUc06Gfn) | [Rainbows & Clouds](https://open.spotify.com/artist/4MItiv8qg42Ph7bWuCsOTg) | [Loft Room](https://open.spotify.com/album/1MueD7LqO77Oh55GwLXbAE) | 2:37 |
 | 4 | [soften the ache](https://open.spotify.com/track/4mTXdEcnaKVp5nIYBvmnIO) | [filmy](https://open.spotify.com/artist/0YysDEbyI5EtHplEjHsMI4) | [decoy love](https://open.spotify.com/album/7GHO2DjnnLMTnEow0MRFK0) | 2:06 |
-| 5 | [wishes](https://open.spotify.com/track/1Y4VKz2OUveTSTYmarutLB) | [Peridot](https://open.spotify.com/artist/2D1Lz75OzPK1EyEUVmCpmT) | [wishes](https://open.spotify.com/album/1MNQ4JbqRlzLcIJOcmrXUL) | 2:24 |
+| 5 | [wishes](https://open.spotify.com/track/1Y4VKz2OUveTSTYmarutLB) | [Peridot](https://open.spotify.com/artist/1iDOtwnupcbQmiKbcIMI3D) | [wishes](https://open.spotify.com/album/1MNQ4JbqRlzLcIJOcmrXUL) | 2:24 |
 | 6 | [cocoon](https://open.spotify.com/track/79nz6puC2rx26h5JHH2sju) | [sellar](https://open.spotify.com/artist/2eE2igevXc1oO8cBldYZDy) | [cocoon](https://open.spotify.com/album/2vsxrL5VXH4bi6FX2uHbVO) | 2:28 |
 | 7 | [Getting There](https://open.spotify.com/track/6WuRi1AJsdOcfWEddjaD1W) | [Plaxon](https://open.spotify.com/artist/5rRInZb0tVQj0SuiTC5tIM) | [Getting There](https://open.spotify.com/album/2qskPgr72MeWhSSwYh5lAu) | 2:22 |
 | 8 | [this](https://open.spotify.com/track/4MhvY2DUeJv5oWUCZh3I0V) | [Cmd q](https://open.spotify.com/artist/6XiXz5Vit02rmpr0M9SzMG) | [this](https://open.spotify.com/album/37LNKwSDzdzCdfCymrdFuE) | 2:12 |

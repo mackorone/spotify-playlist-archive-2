@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8leXASs2BZ.md) - [plain]
 
 > Spotifyが注目する、J\-Hip Hopの「その先」を担うフレッシュなアーティスト。Cover: Reichi
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,072 likes - 119 songs - 5 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,073 likes - 119 songs - 5 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -126,6 +126,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8leXASs2BZ.md) - [plain]
 | 116 | [Cypher E \-RAPSTAR 2026\-](https://open.spotify.com/track/4cyJvUGYKJiVdNynEK70za) | [$ILVA](https://open.spotify.com/artist/4dJ8pWwOZcbDELYSXowY5i), [Worldwide Skippa](https://open.spotify.com/artist/4jZVxu1P8ZnhEBdAAIyL2z), [SAFUJI](https://open.spotify.com/artist/58vNN6IQ13NzNenmjn6jGm), [Will Support](https://open.spotify.com/artist/2EM6vlLvBitmQnERk6cUNt), [Kee Rooz](https://open.spotify.com/artist/6aelVE9DrlIT69rDWD29lh) | [RAPSTAR 2026 SELECTION CYPHER](https://open.spotify.com/album/693lu2u6zL4kS0SlQkygcJ) | 5:21 |
 | 117 | [Cypher F \-RAPSTAR 2026\-](https://open.spotify.com/track/3FZmNbfbKkR1n2UNODrPVk) | [diegodiablo](https://open.spotify.com/artist/4EBF7NkckAgSddl10Rh8IJ), [wood pure luvheart](https://open.spotify.com/artist/30RL8eEQZ4jNfEkuBsElvx), [Slay4](https://open.spotify.com/artist/5nB5QcOVvlHCTvoAuMpivc), [Merry](https://open.spotify.com/artist/4DKfTzjYeuqPd68iQxESOs), [TellU\(TellHer\)TellU\-5/テルテラテルコ](https://open.spotify.com/artist/4SWvVcRpTAmXyuTF3qiVVs) | [RAPSTAR 2026 SELECTION CYPHER](https://open.spotify.com/album/693lu2u6zL4kS0SlQkygcJ) | 5:31 |
 | 118 | [Cypher G \-RAPSTAR 2026\-](https://open.spotify.com/track/0BgcDpVYem91lD8cgrAmNa) | [Jairo nark](https://open.spotify.com/artist/1lmUrNTjONM6jJsBpyBULM), [will away](https://open.spotify.com/artist/3Eb0QAEpwk7AcvcJH51E36), [Dumbperson](https://open.spotify.com/artist/1wE10VAKwnX23fLkN5AoqS), [Hameln](https://open.spotify.com/artist/6VRxyHxQe8Opi7El2dGcBE), [onyourmaxx](https://open.spotify.com/artist/4YBhkx8yAR56CLzso5fxkc) | [RAPSTAR 2026 SELECTION CYPHER](https://open.spotify.com/album/693lu2u6zL4kS0SlQkygcJ) | 5:05 |
-| 119 | [Cypher H \-RAPSTAR 2026\-](https://open.spotify.com/track/0eAsdHhy5bTHPwlrbWLeO7) | [Buz](https://open.spotify.com/artist/3HLwtkKPPvrbf7iCZnGKgO), [TAKEKO420](https://open.spotify.com/artist/2FtjPnppfeem0hu0wteHr0), [Yvv](https://open.spotify.com/artist/39UcCubzNCNx2O4zRROCS1), [ShowyRENZO](https://open.spotify.com/artist/1MLMBTcgBXus7IgbvLaoP4), [Pabi](https://open.spotify.com/artist/0hAWa983TF5sMnm4S8ZMU8) | [RAPSTAR 2026 SELECTION CYPHER](https://open.spotify.com/album/693lu2u6zL4kS0SlQkygcJ) | 6:00 |
+| 119 | [Cypher H \-RAPSTAR 2026\-](https://open.spotify.com/track/0eAsdHhy5bTHPwlrbWLeO7) | [Buz](https://open.spotify.com/artist/5Z5UpcQFMr8Z61EJ7EuY1i), [TAKEKO420](https://open.spotify.com/artist/2FtjPnppfeem0hu0wteHr0), [Yvv](https://open.spotify.com/artist/39UcCubzNCNx2O4zRROCS1), [ShowyRENZO](https://open.spotify.com/artist/1MLMBTcgBXus7IgbvLaoP4), [Pabi](https://open.spotify.com/artist/0hAWa983TF5sMnm4S8ZMU8) | [RAPSTAR 2026 SELECTION CYPHER](https://open.spotify.com/album/693lu2u6zL4kS0SlQkygcJ) | 6:00 |
 
 Snapshot ID: `AAAAAANxgUQb+DLxrpt4UCHl0PegoNHX`

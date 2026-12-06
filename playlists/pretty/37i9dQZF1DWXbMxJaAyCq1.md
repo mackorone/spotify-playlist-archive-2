@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXbMxJaAyCq1.md) - [plain]
 
 > This is the remix..\. escúchalos acá\. Foto: Kybba, Ryan Castro, Busy Signal
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,303 likes - 75 songs - 5 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,349 likes - 75 songs - 5 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -82,6 +82,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXbMxJaAyCq1.md) - [plain]
 | 72 | [Préstame \- Remix](https://open.spotify.com/track/6zltLA09hCYa1UI39WjE4b) | [Chris Lebron](https://open.spotify.com/artist/3GPTvhZ8XfH7WkHXidvELk), [Sech](https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht), [Jay Wheeler](https://open.spotify.com/artist/2cPqdH7XMvwaBJEVjheH8g) | [Préstame \(Remix\)](https://open.spotify.com/album/6pLgFmSrejC3SLJ9uojWkv) | 3:54 |
 | 73 | [Suave \- Remix](https://open.spotify.com/track/6K7V47wFpfam2aeE893rbL) | [Jey Blessing](https://open.spotify.com/artist/1MVP5iQH6wMKZuOn41UHOB), [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq), [Los Fantastikos](https://open.spotify.com/artist/0jaakjO6cMB5cJLeoa5aV2) | [Suave \(Remix\)](https://open.spotify.com/album/3L9hvsc3Ga0I1EQVHHPZgh) | 3:23 |
 | 74 | [Podemos Repetirlo \- Remix](https://open.spotify.com/track/6AkCPRgpyt2jMF3RGjzJsw) | [Don Omar](https://open.spotify.com/artist/33ScadVnbm2X8kkUqOkC6Z), [Chencho Corleone](https://open.spotify.com/artist/37230BxxYs9ksS7OkZw3IU), [Anuel AA](https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66) | [Podemos Repetirlo \(Remix\)](https://open.spotify.com/album/3UmFOFNVmfzGI6NKJkUImG) | 4:40 |
-| 75 | [Tranquilo \(Remix Oficial\) feat\. Kris R., iZaak](https://open.spotify.com/track/0J2sWV6wNwKvSoaadiZ5LK) | [Louis BPM](https://open.spotify.com/artist/54NBSkiOmMBEfacGfefPq0), [Farruko](https://open.spotify.com/artist/329e4yvIujISKGKz1BZZbO), [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5), [Kris R.](https://open.spotify.com/artist/3i6lAgVHplDXb6zrjIeBeK), [iZaak](https://open.spotify.com/artist/4s6Xg38sbqh4xpf4OqhVUK), [Hey López](https://open.spotify.com/artist/21qKgcoTxnz4EsqyHRrEKz) | [Tranquilo \(Remix Oficial\) feat\. Kris R., iZaak](https://open.spotify.com/album/3LeGGkBbGf7iSw9PmAaMsf) | 5:32 |
+| 75 | [Frente al Mar \- Ozuna Remix](https://open.spotify.com/track/1gFri8sTiJFOBK8tlLck43) | [Beéle](https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7), [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY) | [Frente al Mar \(Ozuna Remix\)](https://open.spotify.com/album/1ZDgXBIziCIo2RarcIeM7Y) | 3:16 |
 
 Snapshot ID: `AAAAAN64e+ssYe2d8oBMvckmrDFMIJ6J`

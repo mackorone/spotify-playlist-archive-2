@@ -1,6 +1,6 @@
 {
   "description": "Nousussa olevat hitit. \ud83c\udf2a\ufe0f ",
-  "num_followers": 59188,
+  "num_followers": 59176,
   "original_name": "Nousussa",
   "owner": {
     "name": "Spotify",
@@ -523,22 +523,6 @@
     {
       "added_at": "2026-12-03 22:00:21",
       "album": {
-        "name": "Herkkisten liiga",
-        "url": "https://open.spotify.com/album/5xKaloO6TrGWYP4x8fPeE8"
-      },
-      "artists": [
-        {
-          "name": "VIIVI",
-          "url": "https://open.spotify.com/artist/3OrwN1mr1zEbdm0OqnPphh"
-        }
-      ],
-      "duration_ms": 185086,
-      "name": "Herkkisten liiga",
-      "url": "https://open.spotify.com/track/7vVfrEznUhDS3o4CND3QNb"
-    },
-    {
-      "added_at": "2026-12-03 22:00:21",
-      "album": {
         "name": "BRATZIT",
         "url": "https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC"
       },
@@ -555,6 +539,38 @@
       "duration_ms": 141101,
       "name": "BRATZIT",
       "url": "https://open.spotify.com/track/5vDouridCzcpAacDJWOabI"
+    },
+    {
+      "added_at": "2026-12-03 22:00:21",
+      "album": {
+        "name": "Herkkisten liiga",
+        "url": "https://open.spotify.com/album/5xKaloO6TrGWYP4x8fPeE8"
+      },
+      "artists": [
+        {
+          "name": "VIIVI",
+          "url": "https://open.spotify.com/artist/3OrwN1mr1zEbdm0OqnPphh"
+        }
+      ],
+      "duration_ms": 185086,
+      "name": "Herkkisten liiga",
+      "url": "https://open.spotify.com/track/7vVfrEznUhDS3o4CND3QNb"
+    },
+    {
+      "added_at": "2026-12-03 22:00:21",
+      "album": {
+        "name": "en tunne",
+        "url": "https://open.spotify.com/album/6cDfwvDCGoGFCPRb5A4FHb"
+      },
+      "artists": [
+        {
+          "name": "Ella Herold",
+          "url": "https://open.spotify.com/artist/7sokmrbjchlLzeqcOrX9aM"
+        }
+      ],
+      "duration_ms": 181607,
+      "name": "en tunne",
+      "url": "https://open.spotify.com/track/6d3Wi6MvD5bxaPJajXBiZt"
     },
     {
       "added_at": "2026-12-03 22:00:21",
@@ -579,22 +595,6 @@
     {
       "added_at": "2026-12-03 22:00:21",
       "album": {
-        "name": "en tunne",
-        "url": "https://open.spotify.com/album/6cDfwvDCGoGFCPRb5A4FHb"
-      },
-      "artists": [
-        {
-          "name": "Ella Herold",
-          "url": "https://open.spotify.com/artist/7sokmrbjchlLzeqcOrX9aM"
-        }
-      ],
-      "duration_ms": 181607,
-      "name": "en tunne",
-      "url": "https://open.spotify.com/track/6d3Wi6MvD5bxaPJajXBiZt"
-    },
-    {
-      "added_at": "2026-12-03 22:00:21",
-      "album": {
         "name": "Isosisko",
         "url": "https://open.spotify.com/album/3zl7QoxDNRm3BAnqrWwhyO"
       },
@@ -607,22 +607,6 @@
       "duration_ms": 164642,
       "name": "Isosisko",
       "url": "https://open.spotify.com/track/1vRDoHBJzlpd9Vxviyb1Le"
-    },
-    {
-      "added_at": "2026-12-03 22:00:21",
-      "album": {
-        "name": "Edestakaisin",
-        "url": "https://open.spotify.com/album/2DVilstn40JgfJzJmHgXpK"
-      },
-      "artists": [
-        {
-          "name": "Diya",
-          "url": "https://open.spotify.com/artist/7aVx10WNIKLScTvZm7oNk5"
-        }
-      ],
-      "duration_ms": 153246,
-      "name": "Edestakaisin",
-      "url": "https://open.spotify.com/track/6fONXxK5VYRSv4cFETHyBy"
     },
     {
       "added_at": "2026-12-03 22:00:21",
@@ -647,6 +631,22 @@
       "duration_ms": 174000,
       "name": "Miss Helsinki (with meik & AB)",
       "url": "https://open.spotify.com/track/4zHJILWfqn5mukqZUUa4bi"
+    },
+    {
+      "added_at": "2026-12-03 22:00:21",
+      "album": {
+        "name": "Edestakaisin",
+        "url": "https://open.spotify.com/album/2DVilstn40JgfJzJmHgXpK"
+      },
+      "artists": [
+        {
+          "name": "Diya",
+          "url": "https://open.spotify.com/artist/7aVx10WNIKLScTvZm7oNk5"
+        }
+      ],
+      "duration_ms": 153246,
+      "name": "Edestakaisin",
+      "url": "https://open.spotify.com/track/6fONXxK5VYRSv4cFETHyBy"
     },
     {
       "added_at": "2026-12-03 22:00:21",

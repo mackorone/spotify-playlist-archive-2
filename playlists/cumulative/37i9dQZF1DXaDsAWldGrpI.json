@@ -1059,6 +1059,28 @@
     },
     {
       "album": {
+        "name": "The Last Show: One More for the Road - The Finale (Live From Nashville)",
+        "url": "https://open.spotify.com/album/6411Cf5ebrIlU1qrcbBNgm"
+      },
+      "artists": [
+        {
+          "name": "Alan Jackson",
+          "url": "https://open.spotify.com/artist/4mxWe1mtYIYfP040G38yvS"
+        },
+        {
+          "name": "George Strait",
+          "url": "https://open.spotify.com/artist/5vngPClqofybhPERIqQMYd"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 316761,
+      "name": "Designated Drinker (with George Strait) - Live",
+      "url": "https://open.spotify.com/track/2KTf97nRAIsvRkquxqrNqR"
+    },
+    {
+      "album": {
         "name": "Desperate Man (Live At The Pinnacle, Nashville, TN / May 24, 2025)",
         "url": "https://open.spotify.com/album/0DCzjqVvLeioGvAcl4vjVW"
       },
@@ -4308,7 +4330,7 @@
       ],
       "date_added": "2021-07-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 292579,
       "name": "Woman, Amen - Live",
       "url": "https://open.spotify.com/track/5BCuz73OvAxzOQp54vWo85"

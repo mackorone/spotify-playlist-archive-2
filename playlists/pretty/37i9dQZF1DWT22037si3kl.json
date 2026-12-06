@@ -1,12 +1,12 @@
 {
   "description": "pral\u00e9m de outfit. AURA. Foto: Bruno Kroz",
-  "num_followers": 151406,
+  "num_followers": 151403,
   "original_name": "O Drip",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAP8ZJoWZf2os5/JCbBY6w4QYWHL4",
+  "snapshot_id": "AAAAAKH5CxRYebY3KkqGK34vFbyHOXL5",
   "tracks": [
     {
       "added_at": "2026-11-27 15:17:05",
@@ -787,26 +787,6 @@
     {
       "added_at": "2026-11-27 15:17:05",
       "album": {
-        "name": "Mr. Lupa Freestyle",
-        "url": "https://open.spotify.com/album/69GPAtxzk4v0YXLfB8urkM"
-      },
-      "artists": [
-        {
-          "name": "Oklin",
-          "url": "https://open.spotify.com/artist/4Mi4PoP5thS6fGcdirgh0A"
-        },
-        {
-          "name": "Prod. 2t'",
-          "url": "https://open.spotify.com/artist/2odDxuVA7vqMK2Mrrf7uRN"
-        }
-      ],
-      "duration_ms": 147129,
-      "name": "Mr. Lupa Freestyle",
-      "url": "https://open.spotify.com/track/0QdnEAQtqSUgvc3yIvsxfg"
-    },
-    {
-      "added_at": "2026-11-27 15:17:05",
-      "album": {
         "name": "N\u00e3o importa o carro",
         "url": "https://open.spotify.com/album/1VhVMWlajqYNqwmZkV4Oln"
       },
@@ -827,6 +807,26 @@
       "duration_ms": 104025,
       "name": "N\u00e3o importa o carro",
       "url": "https://open.spotify.com/track/6xzlwM9Zc4aMqWOlcYeEbL"
+    },
+    {
+      "added_at": "2026-11-27 15:17:05",
+      "album": {
+        "name": "Mr. Lupa Freestyle",
+        "url": "https://open.spotify.com/album/69GPAtxzk4v0YXLfB8urkM"
+      },
+      "artists": [
+        {
+          "name": "Oklin",
+          "url": "https://open.spotify.com/artist/4Mi4PoP5thS6fGcdirgh0A"
+        },
+        {
+          "name": "Prod. 2t'",
+          "url": "https://open.spotify.com/artist/2odDxuVA7vqMK2Mrrf7uRN"
+        }
+      ],
+      "duration_ms": 147129,
+      "name": "Mr. Lupa Freestyle",
+      "url": "https://open.spotify.com/track/0QdnEAQtqSUgvc3yIvsxfg"
     },
     {
       "added_at": "2026-11-27 15:17:05",
@@ -967,30 +967,6 @@
     {
       "added_at": "2026-11-27 15:17:05",
       "album": {
-        "name": "IMP\u00c9RIO",
-        "url": "https://open.spotify.com/album/4HQ1aKcnPhlsHawRiBBs7S"
-      },
-      "artists": [
-        {
-          "name": "M'DEP",
-          "url": "https://open.spotify.com/artist/15kozB9dePAB5UgN0umJcS"
-        },
-        {
-          "name": "Zion",
-          "url": "https://open.spotify.com/artist/4mzvw0V6YE2OkbXZmIXnh6"
-        },
-        {
-          "name": "CASA 11",
-          "url": "https://open.spotify.com/artist/5dDz0iCihss5uzRjrDlLZy"
-        }
-      ],
-      "duration_ms": 150794,
-      "name": "IMP\u00c9RIO",
-      "url": "https://open.spotify.com/track/5DC5J4ki3mJHGjbaegsD3L"
-    },
-    {
-      "added_at": "2026-11-27 15:17:05",
-      "album": {
         "name": "Spliff",
         "url": "https://open.spotify.com/album/0sssgcz8dkkpIF54LCUf0C"
       },
@@ -1011,6 +987,30 @@
       "duration_ms": 137142,
       "name": "Spliff",
       "url": "https://open.spotify.com/track/3FlS1FD5u18ovrbxcAVkfs"
+    },
+    {
+      "added_at": "2026-11-27 15:17:05",
+      "album": {
+        "name": "IMP\u00c9RIO",
+        "url": "https://open.spotify.com/album/4HQ1aKcnPhlsHawRiBBs7S"
+      },
+      "artists": [
+        {
+          "name": "M'DEP",
+          "url": "https://open.spotify.com/artist/15kozB9dePAB5UgN0umJcS"
+        },
+        {
+          "name": "Zion",
+          "url": "https://open.spotify.com/artist/4mzvw0V6YE2OkbXZmIXnh6"
+        },
+        {
+          "name": "CASA 11",
+          "url": "https://open.spotify.com/artist/5dDz0iCihss5uzRjrDlLZy"
+        }
+      ],
+      "duration_ms": 150794,
+      "name": "IMP\u00c9RIO",
+      "url": "https://open.spotify.com/track/5DC5J4ki3mJHGjbaegsD3L"
     },
     {
       "added_at": "2026-11-27 15:17:05",

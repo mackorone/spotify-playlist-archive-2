@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 
 > Die heißesten neuen Dance Tracks in einer Playlist\. Cover: Ely Oaks x LAVINIA
 
-[Spotify](https://open.spotify.com/user/spotify) - 352,040 likes - 92 songs - 4 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 352,048 likes - 92 songs - 4 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 | 14 | [Still](https://open.spotify.com/track/1wxkQryou5TOheLJR9D0ps) | [YouNotUs](https://open.spotify.com/artist/67ghKnycRX6VM1xfqJSMlH), [Bekkaa](https://open.spotify.com/artist/7k37c7AypimVqHqmAUR1aZ) | [Still](https://open.spotify.com/album/0hoXkn68zxIdYkIGQthvte) | 2:36 |
 | 15 | [I'm Alright](https://open.spotify.com/track/4tBnMORoWilxIeKxA79ZXJ) | [LUM!X](https://open.spotify.com/artist/0TKFPt9w0AAEnhB9bd0pLy) | [I'm Alright](https://open.spotify.com/album/1FjBWZLs2aM1P5ljr1l0n1) | 2:43 |
 | 16 | [Now You Know Why](https://open.spotify.com/track/0EvqcOvlKYbr3eK6AgW45h) | [BOVSKI](https://open.spotify.com/artist/3MWeawb18cHiDxt4ip7GY9) | [Now You Know Why](https://open.spotify.com/album/48McQzVOzYUvHWZT7IIsHy) | 1:52 |
-| 17 | [arm um mich \- Niklas Dee Remix](https://open.spotify.com/track/0vCGMZ2h0AuKdIml6OaXIK) | [Niklas Dee](https://open.spotify.com/artist/1ZPGzmbFTn8GRjqTqnLiFE), [CEDDO](https://open.spotify.com/artist/42trS2y9sQiZ14tTr2ghvG) | [arm um mich \(Niklas Dee Remix\)](https://open.spotify.com/album/5PgqEIPpz1jJxavgeQ7NUg) | 2:19 |
+| 17 | [arm um mich \- Niklas Dee Remix](https://open.spotify.com/track/0vCGMZ2h0AuKdIml6OaXIK) | [Niklas Dee](https://open.spotify.com/artist/1ZPGzmbFTn8GRjqTqnLiFE) | [arm um mich \(Niklas Dee Remix\)](https://open.spotify.com/album/5PgqEIPpz1jJxavgeQ7NUg) | 2:19 |
 | 18 | [Acid Pogo \(ft\. Sofiloud\)](https://open.spotify.com/track/14Z3yHe2ZIpKrqWRpOHAoJ) | [Steve Aoki](https://open.spotify.com/artist/77AiFEVeAVj2ORpC85QVJs), [Reinier Zonneveld](https://open.spotify.com/artist/21A7bhIL1m6CNZn8y57PIZ), [Sofiloud](https://open.spotify.com/artist/6pGgP4CDlYMumihpD3CAwm) | [Acid Pogo \(ft\. Sofiloud\)](https://open.spotify.com/album/4Q29FT55SyoKOqbteaPYBc) | 2:02 |
 | 19 | [London \(feat\. Tinie Tempah\)](https://open.spotify.com/track/5PblcXpyjy3NDBYYZ5ynln) | [MORTEN](https://open.spotify.com/artist/19HFRWmRCl27kTk6LeqAO8), [David Guetta](https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai), [Tinie Tempah](https://open.spotify.com/artist/0Tob4H0FLtEONHU1MjpUEp) | [London \(feat\. Tinie Tempah\)](https://open.spotify.com/album/6u78LPL2r0CY2cIBPVE46c) | 2:38 |
 | 20 | [Missing \(Gabry Ponte Version\)](https://open.spotify.com/track/4yctG5tlsFczUfsRgzZDCS) | [Gabry Ponte](https://open.spotify.com/artist/5ENS85nZShljwNgg4wFD7D), [Frankyeffe](https://open.spotify.com/artist/1YeRLPqVEJIpa6jstdiD0O) | [Missing](https://open.spotify.com/album/0u767lahqzQC2K2ptgKqiW) | 3:12 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX490QbTioWDE.md) - [plain]
 
 > Fuego y Pasión\. Pasión Cordobesa, pasión Argentina\. <br/>Foto: Luck Ra & DesaKTa2
 
-[Spotify](https://open.spotify.com/user/spotify) - 872,025 likes - 100 songs - 5 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 871,945 likes - 100 songs - 5 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -105,8 +105,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX490QbTioWDE.md) - [plain]
 | 95 | [Yo, tu amor infiel / Camina y ven](https://open.spotify.com/track/559AodsFM1pHFFLazAUFYU) | [Tru La La](https://open.spotify.com/artist/1EsaxlwSz9CLqVRjZYnP3H), [Magui Olave](https://open.spotify.com/artist/1kfrmHoRbXekpUf2iM6zBE) | [Yo, tu amor infiel / Camina y ven](https://open.spotify.com/album/2tir3kWkttLk9urAjrTlUJ) | 4:10 |
 | 96 | [Un Millón de Rosas](https://open.spotify.com/track/20lAf42k0iA7Ij5y4gQzZE) | [La Barra](https://open.spotify.com/artist/0QIeOzcA4xi1RMwXWPdl14) | [En El Gran Rex](https://open.spotify.com/album/3DVFJUJGvxtgJ6GEP46npF) | 3:14 |
 | 97 | [Hoy Tengo Ganas De Ti \- En Vivo](https://open.spotify.com/track/4tQeo7f8JqtqEzJVBnHoC0) | [Eugenia Quevedo](https://open.spotify.com/artist/13t1RROs40VnX8PtMUnBqc), [Q' Lokura](https://open.spotify.com/artist/7dlkBH23ERFXxuNoMHq94Y), [La banda de Carlitos](https://open.spotify.com/artist/1pmmkE3BIdh9pxHecU09Oo) | [Hoy Tengo Ganas De Ti \(En Vivo\)](https://open.spotify.com/album/2IJ2N2neAcUv9zndezucuP) | 4:04 |
-| 98 | [Los Gatos No Ladran](https://open.spotify.com/track/2ECZISNOHLHKYEtl9oK8aF) | [Chipote](https://open.spotify.com/artist/6zuShqSKzYP7ZPGMkMFhbL) | [Atado a un Sentimiento](https://open.spotify.com/album/3hNqD2OaRuOpj9EWUw7pSS) | 3:58 |
-| 99 | [Mala Junta](https://open.spotify.com/track/2RSsPZhvRHDYE3EHdrG3gh) | [Los Caligaris](https://open.spotify.com/artist/13wFTN72PGSUxzEHJP5Ljs), [La K'onga](https://open.spotify.com/artist/3ghRXw2nUEH2THaL82hw8R), [Neto Peña](https://open.spotify.com/artist/0U5RYP2HMdGv2GhicLhkOI) | [Mala Junta](https://open.spotify.com/album/0knIJImXVNvqAxZaclozrP) | 2:54 |
-| 100 | [Ladrón](https://open.spotify.com/track/5gyT1xYFWyDWzEGDjicz5C) | [Carlos Baute](https://open.spotify.com/artist/3smfreCkyJt7bShaTYpG77), [La K'onga](https://open.spotify.com/artist/3ghRXw2nUEH2THaL82hw8R) | [Ladrón](https://open.spotify.com/album/77q0gHxilBoRNnlAAyllDW) | 2:39 |
+| 98 | [Mala Junta](https://open.spotify.com/track/2RSsPZhvRHDYE3EHdrG3gh) | [Los Caligaris](https://open.spotify.com/artist/13wFTN72PGSUxzEHJP5Ljs), [La K'onga](https://open.spotify.com/artist/3ghRXw2nUEH2THaL82hw8R), [Neto Peña](https://open.spotify.com/artist/0U5RYP2HMdGv2GhicLhkOI) | [Mala Junta](https://open.spotify.com/album/0knIJImXVNvqAxZaclozrP) | 2:54 |
+| 99 | [Ladrón](https://open.spotify.com/track/5gyT1xYFWyDWzEGDjicz5C) | [Carlos Baute](https://open.spotify.com/artist/3smfreCkyJt7bShaTYpG77), [La K'onga](https://open.spotify.com/artist/3ghRXw2nUEH2THaL82hw8R) | [Ladrón](https://open.spotify.com/album/77q0gHxilBoRNnlAAyllDW) | 2:39 |
+| 100 | [Los Gatos No Ladran](https://open.spotify.com/track/2ECZISNOHLHKYEtl9oK8aF) | [Chipote](https://open.spotify.com/artist/6zuShqSKzYP7ZPGMkMFhbL) | [Atado a un Sentimiento](https://open.spotify.com/album/3hNqD2OaRuOpj9EWUw7pSS) | 3:58 |
 
 Snapshot ID: `AAAAACAg65IvYHsnz1aMvY+23QHC9lD5`

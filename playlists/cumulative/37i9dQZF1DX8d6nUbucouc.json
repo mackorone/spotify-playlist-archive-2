@@ -285,20 +285,24 @@
     },
     {
       "album": {
-        "name": "Buiten Westen",
+        "name": "Buitenwesten",
         "url": "https://open.spotify.com/album/2hVxejRtyWEtdiAUbCtw57"
       },
       "artists": [
         {
           "name": "Kubus",
           "url": "https://open.spotify.com/artist/7cL6ZaJzLj5pFUF5iQbzDz"
+        },
+        {
+          "name": "Duvel",
+          "url": "https://open.spotify.com/artist/3XTRFcIvjX1GwAvQ3EvzLL"
         }
       ],
       "date_added": "2024-09-09",
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 246240,
-      "name": "Buiten West",
+      "name": "Buitenwesten",
       "url": "https://open.spotify.com/track/6AIp4pG2ngu3CV8K69B40E"
     },
     {
@@ -787,13 +791,17 @@
     },
     {
       "album": {
-        "name": "Buiten Westen",
+        "name": "Buitenwesten",
         "url": "https://open.spotify.com/album/2hVxejRtyWEtdiAUbCtw57"
       },
       "artists": [
         {
           "name": "Kubus",
           "url": "https://open.spotify.com/artist/7cL6ZaJzLj5pFUF5iQbzDz"
+        },
+        {
+          "name": "Sticks",
+          "url": "https://open.spotify.com/artist/0DnbOatBnP7UDkeiQACgxd"
         }
       ],
       "date_added": "2024-09-09",

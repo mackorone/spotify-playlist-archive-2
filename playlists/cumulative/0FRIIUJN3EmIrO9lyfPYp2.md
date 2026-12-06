@@ -4,7 +4,7 @@
 
 > updated with new <a href="https://youtube.com/c/dreamscapeyt">youtube uploads</a>...
 
-1,125 songs - 1 day 15 hr 5 min
+1,127 songs - 1 day 15 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -939,6 +939,7 @@
 | [take me home](https://open.spotify.com/track/5O6C92xJYmEoUdYWxY2TyB) | [One Aphelion](https://open.spotify.com/artist/7belGTuWSvvmxxQF6et8xO) | [take me home](https://open.spotify.com/album/4OLDDaNR17F85FfLuWdBMY) | 2:02 | 2026-08-22 |  |
 | [talaga bodas](https://open.spotify.com/track/0wC8da7pDsxt5hPAGDopYi) | [Bluegaze](https://open.spotify.com/artist/01pwFek4TL5JjzczP9lriM) | [talaga bodas](https://open.spotify.com/album/2VhtMAc7D1TrptRtOKz11C) | 1:45 | 2025-08-22 | 2026-01-03 |
 | [tales of us](https://open.spotify.com/track/1L9fZ7A14g6zIaLdHutNOS) | [Unnholy](https://open.spotify.com/artist/5um0tGaoeKhLVjLjPFG0UX) | [tales of us](https://open.spotify.com/album/69dFtfVEyDOV6B16IXubUT) | 2:10 | 2026-11-28 |  |
+| [tamriel \(Slowed\)](https://open.spotify.com/track/5wXt77KFAYEEWHiBDMrfQA) | [hozuki](https://open.spotify.com/artist/4ab2RakTQg0hekPR0m7UwN), [cornwave](https://open.spotify.com/artist/6hfunlb5ANlOlC3CflqjrZ) | [tamriel \(Slowed\)](https://open.spotify.com/album/0LkgCUg36H8doUxVjLxf3W) | 4:17 | 2026-12-06 |  |
 | [taswell \(ambient\)](https://open.spotify.com/track/2N0GY0fwHiEPus8tndBorb) | [ID10](https://open.spotify.com/artist/6AZ1XtXdaFlXxadYdUijtX) | [taswell \(ambient\)](https://open.spotify.com/album/2iDX0qEQmbU1qHO3au1yb5) | 2:08 | 2025-08-29 | 2026-01-03 |
 | [Teardrops Through Colour](https://open.spotify.com/track/7d2wO5oejGj6rE3Vjf1YSW) | [Mono thief](https://open.spotify.com/artist/63TSLm7MB54OwugVVCzmgM) | [Teardrops Through Colour](https://open.spotify.com/album/50gvEX5Shb6NkD111RSx5F) | 2:01 | 2025-09-20 |  |
 | [tempest](https://open.spotify.com/track/1QulR54UmuqEoRjGXwPvnC) | [ohhdeer](https://open.spotify.com/artist/422PA7Nujo7hN8HVbUUl2x) | [tempest](https://open.spotify.com/album/6FeUUxIkyDTS0GEXP2dwsv) | 1:31 | 2025-09-26 |  |
@@ -988,6 +989,7 @@
 | [time will pass anyways](https://open.spotify.com/track/0vq0O2RWrUjh3relKs1ySP) | [hiræth](https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf) | [time will pass anyways](https://open.spotify.com/album/6aMGfNkWtGicWiYiHxvflD) | 2:07 | 2025-04-18 |  |
 | [timestop](https://open.spotify.com/track/6ngs6x9QkETtVFj6OMtUds) | [Blut Own](https://open.spotify.com/artist/4NxHc6UYBR58ZBCM2vONQH) | [timestop](https://open.spotify.com/album/7hTHqPJXobx3VuIso72L3B) | 2:24 | 2025-02-28 |  |
 | [tired](https://open.spotify.com/track/01CAW6RHkteqIGMKiVO9lb) | [Bluegaze](https://open.spotify.com/artist/01pwFek4TL5JjzczP9lriM) | [tired](https://open.spotify.com/album/0gl1qkLG31kEw0U2GjnRrG) | 2:02 | 2025-11-21 | 2026-01-03 |
+| [tired](https://open.spotify.com/track/4IjjKgpuqr3iWChgXSgeY9) | [c6d3](https://open.spotify.com/artist/3X4E58GMS8hQJtBJOydFMe) | [tired](https://open.spotify.com/album/0ULWbqj5r9Qo3USOzhMnSo) | 1:39 | 2026-12-06 |  |
 | [Tjörn](https://open.spotify.com/track/0XHfT13gJCZRCbJhu2ArWm) | [v e n n](https://open.spotify.com/artist/7K80bdPzdWRFqAHBfk1cPi) | [Skärgården](https://open.spotify.com/album/56tBLDrz4iiL9pGXvehD3h) | 2:18 | 2026-05-23 |  |
 | [tofu](https://open.spotify.com/track/6jHw8ULabh464IPMvgZtrl) | [Dean Korso](https://open.spotify.com/artist/0X7zZBoY6ObInbi8IUVfpx) | [tofu](https://open.spotify.com/album/5zLYnSsnBLLH8IH7M9O6W7) | 2:17 | 2026-02-14 |  |
 | [together](https://open.spotify.com/track/50TCu1HoFvyloqmEN5cGQR) | [endless withdrawal](https://open.spotify.com/artist/38BaarFdCwCpVmw0rXB2tu) | [together](https://open.spotify.com/album/2EEsXc66yQUBwhdl1b1Sbv) | 2:07 | 2025-03-08 |  |

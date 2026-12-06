@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 
 > Endelig fredag, og endelig ny musik bl.a\. med Emil Kruse, ICEKIID & Cizzo og mange flere!!!
 
-[Spotify](https://open.spotify.com/user/spotify) - 130,901 likes - 62 songs - 3 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 130,898 likes - 62 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 | 21 | [WISE UP](https://open.spotify.com/track/4CDBCAOrXIGTiufkFxuOFK) | [BESA TAFARI](https://open.spotify.com/artist/3i2SQtdQYT81DySrh1MFUY) | [WISE UP](https://open.spotify.com/album/306NLXFBbQAAzWjxUZJpc0) | 2:32 |
 | 22 | [SOLITAIRE](https://open.spotify.com/track/6XZXo92Y3QWKjIESnOttel) | [Alan Walker](https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN), [Khalid](https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny), [ERA](https://open.spotify.com/artist/4D0CepDROoLM09ht1sM5cu) | [SOLITAIRE](https://open.spotify.com/album/09yrgJhGBvAVdkblU1GuzJ) | 3:29 |
 | 23 | [Crestfallen](https://open.spotify.com/track/3vMcTuNoWErMAaigXL5S1j) | [Bladee](https://open.spotify.com/artist/2xvtxDNInKDV4AvGmjw6d1) | [Sulfur Surfer 3Dlux](https://open.spotify.com/album/28HtcpuYr9fScRrchuy6tO) | 2:51 |
-| 24 | [Like A B\*tch](https://open.spotify.com/track/1GoYveYEIrVnXiJtRGqy59) | [NATHALIA](https://open.spotify.com/artist/5NTS78KR2R1X37eRqtuEDE) | [Miss 101 Mixtape](https://open.spotify.com/album/3nIIuDC7Zp6jMKT7Hps04N) | 3:20 |
+| 24 | [Like A B\*tch](https://open.spotify.com/track/1GoYveYEIrVnXiJtRGqy59) | [NATHALIA](https://open.spotify.com/artist/5NTS78KR2R1X37eRqtuEDE) | [Miss 101](https://open.spotify.com/album/3nIIuDC7Zp6jMKT7Hps04N) | 3:20 |
 | 25 | [Tea Bag](https://open.spotify.com/track/13HWaGRlo2BCt1gDmlAL2d) | [Green Tea Bitches](https://open.spotify.com/artist/76zFk3tpchC1ppCXtZYjbL) | [Bad Taste](https://open.spotify.com/album/0vrPTfHhMpN5ZGVp2x55sY) | 3:03 |
 | 26 | [nintendo](https://open.spotify.com/track/4J2Yd5lPh8znK5jwJ8fPLB) | [Junior Brown](https://open.spotify.com/artist/3hYWaBvDT6h6afu1uWW5vL) | [hejsa](https://open.spotify.com/album/4NnjgMV5kY9o89Qi8EFXI9) | 3:10 |
 | 27 | [WHAT I DO](https://open.spotify.com/track/3m6Jmlj2z9LUKaloDv8vrT) | [F3miii](https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s) | [WHAT I DO](https://open.spotify.com/album/7mdKikROwLh4DrZz0DAn6B) | 2:40 |
@@ -44,7 +44,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 | 34 | [Punish II](https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42) | [Ethel Cain](https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2) | [Punish II](https://open.spotify.com/album/1WgtwZ7ImVXSVa5F7fo8es) | 8:35 |
 | 35 | [time](https://open.spotify.com/track/1tvzkMNNlUSlhjhymg6ULG) | [Montell Fish](https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2), [dj gummy bear](https://open.spotify.com/artist/78ECvrY5jP8mbGU52iyNSw) | [time](https://open.spotify.com/album/0O7m0TuMLOa64bd4UyMMO1) | 2:27 |
 | 36 | [Become The Sky](https://open.spotify.com/track/6RW6EyiULgEgZFT5vXfbtd) | [Stine Grøn](https://open.spotify.com/artist/3csQxUAg0Rphx7uRZdsgLw) | [Become The Sky](https://open.spotify.com/album/64WFAVrh8xCHInuTVPWCqR) | 4:08 |
-| 37 | [It's An Easy Way To Find](https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx) | [Soccer Committee](https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX), [Fergus Jones](https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO) | [belongs](https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx) | 4:14 |
+| 37 | [It's An Easy Way To Find](https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx) | [soccer Committee](https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX), [Fergus Jones](https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO) | [belongs](https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx) | 4:14 |
 | 38 | [Siger Det Som Det Er](https://open.spotify.com/track/0lQLAVslWHI7kzxqrvPkCp) | [SPLIT:TED](https://open.spotify.com/artist/3xAGAEGUGmgOdoGK6CLOA3) | [Siger Det Som Det Er](https://open.spotify.com/album/6m7YHjlSYt7tUjrYkF4byO) | 2:36 |
 | 39 | [NOBODY'S SOBER](https://open.spotify.com/track/312u4evx4HIDaBQQSM2wok) | [NIQI](https://open.spotify.com/artist/18EiBs3KVXPFbgaNKN6GVR) | [NOBODY'S SOBER](https://open.spotify.com/album/2gBUzaTJURKdShXqsOcgKB) | 3:15 |
 | 40 | [Læren Om Væren](https://open.spotify.com/track/4oWi4XpuH6AyNbl4G9PGKC) | [Bisse](https://open.spotify.com/artist/5HcOnnm3gCyYWOWTv4Bh4a) | [Læren Om Væren](https://open.spotify.com/album/5UqY6s4aDNcKw6QaCsYHOZ) | 3:59 |

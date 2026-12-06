@@ -236,7 +236,7 @@
       ],
       "date_added": "2026-08-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 183413,
       "name": "Groves",
       "url": "https://open.spotify.com/track/1hAiPMWwuIqPDPu6UzFXMe"
@@ -342,7 +342,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 347533,
       "name": "Meeting Kitty",
       "url": "https://open.spotify.com/track/6iOuLRFr7G2bvUSOtYx4jw"
@@ -790,6 +790,24 @@
       "duration_ms": 147360,
       "name": "You Might Find Me (From \"Creed II\" Soundtrack)",
       "url": "https://open.spotify.com/track/0QTOw32h1G2LD8EFExxedV"
+    },
+    {
+      "album": {
+        "name": "Creed (Original Motion Picture Score)",
+        "url": "https://open.spotify.com/album/03vOJD9TKf7hjwrakeYb8n"
+      },
+      "artists": [
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266081,
+      "name": "You're a Creed",
+      "url": "https://open.spotify.com/track/4ZGv1NJogrgT4VWO3al1at"
     }
   ],
   "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1aGsqi"

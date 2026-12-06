@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaUDcU6KDCj4.md) - [plain]
 
 > Hear what's new in folk, roots & indie singer\-songwriter\. Cover: Kevin Morby & Waxahatchee <3
 
-[Spotify](https://open.spotify.com/user/spotify) - 886,899 likes - 199 songs - 12 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 886,894 likes - 199 songs - 12 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaUDcU6KDCj4.md) - [plain]
 | 12 | [Clay Pigeons](https://open.spotify.com/track/4903L3CuqkcjRFAsQmkJOg) | [Angie McMahon](https://open.spotify.com/artist/574ERIqzZ5yZU9JhIf3Ysf) | [Clay Pigeons](https://open.spotify.com/album/4R6rGUKYNXzDupWPUulxDK) | 4:37 |
 | 13 | [Under The Stars](https://open.spotify.com/track/27nWNqsvnbItv2jvlfCFDz) | [Lumï](https://open.spotify.com/artist/4YVmec1RYeLcalC4yvHv2T) | [Under The Stars](https://open.spotify.com/album/45qOszWoyXp2uB4eYAkf3h) | 4:00 |
 | 14 | [Lately](https://open.spotify.com/track/1x1l9qZ8e9Or1Rg25LvLEv) | [Sons of Habit](https://open.spotify.com/artist/6EsM0fBuu5p6VelTICKGcp) | [Lately](https://open.spotify.com/album/6exJR0csoFRScEqZh0MWnv) | 3:44 |
-| 15 | [Leaving Train \- The Hickory Show](https://open.spotify.com/track/5BM5gHzFEgA1D72AtXdM6S) | [Gillian Welch](https://open.spotify.com/artist/2H5elA2mJKrHmqkN9GSfkz), [David Rawlings](https://open.spotify.com/artist/01XgbvLicKQELx7NqHgi5G) | [Leaving Train \(The Hickory Show\)](https://open.spotify.com/album/3lcApXQSBK3n1SMb4mtNbg) | 3:48 |
+| 15 | [Leaving Train \(The Hickory Show\)](https://open.spotify.com/track/5BM5gHzFEgA1D72AtXdM6S) | [Gillian Welch](https://open.spotify.com/artist/2H5elA2mJKrHmqkN9GSfkz), [David Rawlings](https://open.spotify.com/artist/01XgbvLicKQELx7NqHgi5G) | [Leaving Train \(The Hickory Show\)](https://open.spotify.com/album/3lcApXQSBK3n1SMb4mtNbg) | 3:48 |
 | 16 | [Eye To Eye](https://open.spotify.com/track/24evwPKiMsjUP2YKluo2bW) | [Lewis Love](https://open.spotify.com/artist/3JcEn85fRAXUyBsIpSWCiC) | [Eye To Eye](https://open.spotify.com/album/5mFCrJXuAhRDgPuZyhrehm) | 3:49 |
 | 17 | [14](https://open.spotify.com/track/5oNkrOlKWX8Of9odqCVhrz) | [East of Indigo](https://open.spotify.com/artist/3FFF05AP4ymKxFgQCLlvIg) | [14](https://open.spotify.com/album/2rpzemfLJXK8i7aWCS0M0E) | 4:41 |
 | 18 | [paracord](https://open.spotify.com/track/2tJnp77fxt4garKA5XT1R6) | [isobel](https://open.spotify.com/artist/2qWWux0rPt1TL9UsygIpCA) | [scarlet](https://open.spotify.com/album/68XQx6YtfjOIJ0WAxxuEQV) | 3:29 |

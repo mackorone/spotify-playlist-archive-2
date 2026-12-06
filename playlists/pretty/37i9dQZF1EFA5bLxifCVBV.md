@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFA5bLxifCVBV.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/3zfnzDqNkjEZUNLWFpMiBs">E.Y\. "Yip" Harburg</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 187 likes - 159 songs - 8 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 186 likes - 159 songs - 8 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFA5bLxifCVBV.md) - [plain]
 | 31 | [What Can You Say In a Love Song](https://open.spotify.com/track/0dutXTt9OSbI5aG7XKWr77) | [Richard Himber and his Orchestra](https://open.spotify.com/artist/3Rj3lY5R1BIFD3527AlLSN), [Joey Nash](https://open.spotify.com/artist/66gBsg5HOi1aavC6IyT2ha) | [Big Bad Wolf](https://open.spotify.com/album/5VX0VwAsAT2hYV5tDexiBw) | 3:14 |
 | 32 | [I Could Go On Singing \(Till The Cows Come Home\)](https://open.spotify.com/track/4L6ESJK5pTUL8Apb84M3E3) | [Judy Garland](https://open.spotify.com/artist/0hItVPjwJLVZrFqOyIsxPf) | [I Could Go On Singing](https://open.spotify.com/album/4K3LwY94osMX4P5UrmXI7G) | 5:00 |
 | 33 | [That Great Come\-And\-Get\-It Day](https://open.spotify.com/track/1dhcOmCoVjGwMZ2CdbC2wN) | [Don Francks, Petula Clark, The Ken Darby Singers & Ensemble](https://open.spotify.com/artist/7qOGemAIDYygyheayfg88x) | [Finian's Rainbow O.S.T.](https://open.spotify.com/album/0375wsHcEPui3qIEdELcnz) | 3:48 |
-| 34 | [I Knew Him When](https://open.spotify.com/track/5CrHgAv547QmHY5MivcvKP) | [Liza Minnelli](https://open.spotify.com/artist/3lQpSzdPxoF1FYk7ilbe37) | [Maybe This Time](https://open.spotify.com/album/6LfZbMqPkcWm40eN9zz29Y) | 2:40 |
+| 34 | [I Knew Him When](https://open.spotify.com/track/2LK0oc64jXwI4gSSjCw9jg) | [Liza Minnelli](https://open.spotify.com/artist/3lQpSzdPxoF1FYk7ilbe37) | [Liza! Liza! \(Deluxe Edition\)](https://open.spotify.com/album/025PqLfRjCiI8ZkmsqTSm2) | 2:44 |
 | 35 | [What Good Does It Do](https://open.spotify.com/track/4WNQLcFZlZsrDx4oYAg9bC) | [Tony Bennett](https://open.spotify.com/artist/2lolQgalUvZDfp5vvVtTYV) | [Tony Bennett Sings A String Of Harold Arlen](https://open.spotify.com/album/6MYMgEXvAzClsDSFRaKDNr) | 4:08 |
 | 36 | [You Started Something](https://open.spotify.com/track/0wbtEPr28v4IddQRolT1nI) | [Mildred Bailey](https://open.spotify.com/artist/0LyTHMstvqKiSoqdnnjqix) | [Sings..\. Me And The Blues](https://open.spotify.com/album/5vc8CnGTsboRWY5ckBUt7u) | 3:04 |
 | 37 | [Evelina](https://open.spotify.com/track/2S3aLcCEL2YA4e7NJ75BXc) | [Johnny Mercer](https://open.spotify.com/artist/5cBHm2CXrbncYIDzrxF4Vi) | [The Capitol Vaults Collection](https://open.spotify.com/album/1pQORO53AVvYinNFHJV2nh) | 3:09 |
@@ -168,4 +168,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFA5bLxifCVBV.md) - [plain]
 | 158 | [Telephone Switchboard Scene](https://open.spotify.com/track/625wAMfDIHLLiqapY7xINt) | [Original Broadway Cast Of 'Flahooley](https://open.spotify.com/artist/3mqe3Rd5yH1IYCOvMh6oKZ) | [Flahooley \(Original Broadway Cast Recording\)](https://open.spotify.com/album/2aTYLuL1rhMHX6TBd0DXwH) | 0:24 |
 | 159 | [Inner\-Office Scene](https://open.spotify.com/track/1Gfn9iSf9bsNqUlAUbfeOT) | [Original Broadway Cast Of 'Flahooley](https://open.spotify.com/artist/3mqe3Rd5yH1IYCOvMh6oKZ) | [Flahooley \(Original Broadway Cast Recording\)](https://open.spotify.com/album/2aTYLuL1rhMHX6TBd0DXwH) | 0:26 |
 
-Snapshot ID: `AcjccgAAAAC9eas4EdfgSNm+KnGljxXO`
+Snapshot ID: `AcjiEgAAAAB/FZX750YjChKLrdZWjjVQ`

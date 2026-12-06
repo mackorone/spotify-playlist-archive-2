@@ -1,6 +1,6 @@
 {
   "description": "The home of Canadian country music. Cover: Thelma & James",
-  "num_followers": 84584,
+  "num_followers": 84588,
   "original_name": "North Country",
   "owner": {
     "name": "Spotify",
@@ -664,16 +664,16 @@
       },
       "artists": [
         {
+          "name": "Owen Riegling",
+          "url": "https://open.spotify.com/artist/0FDlMMfT3tLEKM0QdEIHYu"
+        },
+        {
           "name": "'It's A Good Life If You Don't Weaken' Original Cast",
           "url": "https://open.spotify.com/artist/44TNh3EziKQGhN9VJFvGiM"
         },
         {
           "name": "The Tragically Hip",
           "url": "https://open.spotify.com/artist/0YMeriqrS3zgsX24nfY0F0"
-        },
-        {
-          "name": "Owen Riegling",
-          "url": "https://open.spotify.com/artist/0FDlMMfT3tLEKM0QdEIHYu"
         }
       ],
       "duration_ms": 209525,

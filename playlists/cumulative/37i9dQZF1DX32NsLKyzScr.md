@@ -4,7 +4,7 @@
 
 > Tap it back or go for a spin with these uptempo tracks!
 
-1,510 songs - 3 day 10 hr 19 min
+1,511 songs - 3 day 10 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -970,9 +970,10 @@
 | [Pedro](https://open.spotify.com/track/48lxT5qJF0yYyf2z4wB4xW) | [Jaxomy](https://open.spotify.com/artist/1c3uso4iIeeX3P0bhKaQDq), [Agatino Romero](https://open.spotify.com/artist/124jbwgd8Hh6LW7jAqTa8r), [Raffaella Carrà](https://open.spotify.com/artist/6EVyI0S0b1Ld2nm37m5x85) | [Pedro](https://open.spotify.com/album/5y6RXjI5VPR0RyInghTbf1) | 2:24 | 2024-04-26 | 2025-11-04 |
 | [Pepas](https://open.spotify.com/track/5fwSHlTEWpluwOM0Sxnh5k) | [Farruko](https://open.spotify.com/artist/329e4yvIujISKGKz1BZZbO) | [Pepas](https://open.spotify.com/album/2A5ksnhz7YWbRLvFMjX1j1) | 4:47 | 2021-10-09 | 2022-04-19 |
 | [Percu Social Club](https://open.spotify.com/track/6j7ShkX2wTd7pXSmRQQtrK) | [Sandjake](https://open.spotify.com/artist/634n3stmOXuue7AsDg7FM4) | [Percu Social Club](https://open.spotify.com/album/62CCHSjxaNG976SLShRA0J) | 3:42 | 2020-09-21\* | 2021-01-23 |
+| [Phantom](https://open.spotify.com/track/2RzsQykrw1eZRJz87Zuyki) | [Funk Tribu](https://open.spotify.com/artist/1vK8NnrPlBlF34LaiFX1SK) | [Phantom](https://open.spotify.com/album/1GhQcP6hjEkHmssm3UuOgu) | 4:53 | 2026-12-04 |  |
 | [Physical](https://open.spotify.com/track/3AzjcOeAmA57TIOr9zF1ZW) | [Dua Lipa](https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we) | [Future Nostalgia](https://open.spotify.com/album/7fJJK56U9fHixgO0HQkhtI) | 3:13 | 2020-10-10 | 2021-02-06 |
 | [Physically Fit \(Move It\)](https://open.spotify.com/track/2DFMEY4PUNyQXRLBDYNeIC) | [Mike Bond](https://open.spotify.com/artist/4yroY1dUWxiROWLei7Mude), [Richie Loop](https://open.spotify.com/artist/0fwGtEcJ4v3H0btcbM0KWc), [DJ Yoyo](https://open.spotify.com/artist/3Gq6dAMNEtp5hHJMBBRf0M) | [Physically Fit \(Move It\)](https://open.spotify.com/album/34U31b5wxi9MMPfX3oMtXp) | 3:19 | 2021-09-25 | 2021-10-05 |
-| [Picasso](https://open.spotify.com/track/6TDPOUm5o55JHiS3hkfkcN) | [Kölsch](https://open.spotify.com/artist/2D9Oe8R9UhbMvFAsMJpXj0) | [Picasso](https://open.spotify.com/album/17sXTcdXX62DCZDuuQptIi) | 4:20 | 2026-07-10 |  |
+| [Picasso](https://open.spotify.com/track/6TDPOUm5o55JHiS3hkfkcN) | [Kölsch](https://open.spotify.com/artist/2D9Oe8R9UhbMvFAsMJpXj0) | [Picasso](https://open.spotify.com/album/17sXTcdXX62DCZDuuQptIi) | 4:20 | 2026-07-10 | 2026-12-06 |
 | [Pick Me Up](https://open.spotify.com/track/6VYIVgVqEIwzRwpJz5rMa4) | [Sam Feldt](https://open.spotify.com/artist/20gsENnposVs2I4rQ5kvrf), [Sam Fischer](https://open.spotify.com/artist/6L1XC7NrmgWRlwAeLJvVtA) | [Pick Me Up](https://open.spotify.com/album/3T9hIEz1oe5vAOy4nU8Vk0) | 2:54 | 2021-05-29 | 2021-09-18 |
 | [Pictures Of You](https://open.spotify.com/track/0QQBgAXdLm0hfk9aBJe97f) | [Anyma](https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN) | [Genesys II](https://open.spotify.com/album/4jkiarZE3b7c3a5D3L2LZy) | 2:55 | 2024-04-12 | 2024-04-19 |
 | [Pictures Of You](https://open.spotify.com/track/1D5ifTPFnQWDnSxSAfc1hc) | [Anyma](https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN) | [Pictures Of You](https://open.spotify.com/album/0D73jRe3U7onYOiX6jpYJO) | 2:55 | 2024-02-09 | 2024-08-03 |

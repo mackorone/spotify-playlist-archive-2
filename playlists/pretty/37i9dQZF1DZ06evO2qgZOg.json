@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 336567,
+  "num_followers": 336599,
   "original_name": "This Is Skillet",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axCxAAAAAAAthqpAJVfsP2p7YOlT/X+i",
+  "snapshot_id": "axICgAAAAAA6rlE6sB1RY11xjKdL/tlC",
   "tracks": [
     {
       "added_at": null,
@@ -528,9 +528,9 @@
           "url": "https://open.spotify.com/artist/49bzE5vRBRIota4qeHtQM8"
         }
       ],
-      "duration_ms": 245715,
-      "name": "Victorious",
-      "url": "https://open.spotify.com/track/4emQrNiz37OidY7SoXXQls"
+      "duration_ms": 238168,
+      "name": "Rise Up",
+      "url": "https://open.spotify.com/track/5sxSfajurxK1jzBUzTLou5"
     },
     {
       "added_at": null,
@@ -592,9 +592,9 @@
           "url": "https://open.spotify.com/artist/49bzE5vRBRIota4qeHtQM8"
         }
       ],
-      "duration_ms": 238168,
-      "name": "Rise Up",
-      "url": "https://open.spotify.com/track/5sxSfajurxK1jzBUzTLou5"
+      "duration_ms": 245715,
+      "name": "Victorious",
+      "url": "https://open.spotify.com/track/4emQrNiz37OidY7SoXXQls"
     },
     {
       "added_at": null,

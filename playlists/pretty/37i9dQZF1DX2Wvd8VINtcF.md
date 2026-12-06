@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2Wvd8VINtcF.md) - [plain]
 
 > pearl of the week ✨NATHALIA✨
 
-[Spotify](https://open.spotify.com/user/spotify) - 205,657 likes - 200 songs - 10 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 205,642 likes - 200 songs - 10 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Like A B\*tch](https://open.spotify.com/track/1GoYveYEIrVnXiJtRGqy59) | [NATHALIA](https://open.spotify.com/artist/5NTS78KR2R1X37eRqtuEDE) | [Miss 101 Mixtape](https://open.spotify.com/album/3nIIuDC7Zp6jMKT7Hps04N) | 3:20 |
+| 1 | [Like A B\*tch](https://open.spotify.com/track/1GoYveYEIrVnXiJtRGqy59) | [NATHALIA](https://open.spotify.com/artist/5NTS78KR2R1X37eRqtuEDE) | [Miss 101](https://open.spotify.com/album/3nIIuDC7Zp6jMKT7Hps04N) | 3:20 |
 | 2 | [Loveless Animal, Lawless Criminal](https://open.spotify.com/track/6yuSgXobqz8GkbUbS18XCp) | [Ecco2k](https://open.spotify.com/artist/6hG0VsXXlD10l60TqiIHIX) | [Echo](https://open.spotify.com/album/3u58jGUdXH3ofvTWzFewDp) | 4:02 |
 | 3 | [Proud Of Me](https://open.spotify.com/track/6yOCbu1kRjLxoABaN5N6Ov) | [Horse Vision](https://open.spotify.com/artist/28gAkTGnjn8QZllb4EU4OM) | [Proud Of Me](https://open.spotify.com/album/5zLM2ebQmRQURg85VHt4fx) | 3:02 |
 | 4 | [Whispers](https://open.spotify.com/track/4JQbBJYPjnQjqmTeuNb4VK) | [Erika de Casier](https://open.spotify.com/artist/1nIJEqPyIj5qutlgWNmQB0) | [Whispers](https://open.spotify.com/album/5Mo6eSAVWITxgvIjfAeLF7) | 3:44 |

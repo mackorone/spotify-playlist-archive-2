@@ -1346,7 +1346,7 @@
       ],
       "date_added": "2026-03-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 827826,
       "name": "Dark Queen",
       "url": "https://open.spotify.com/track/1sp7prQqsFEXabEjewLnYw"
@@ -1506,6 +1506,28 @@
       "duration_ms": 912746,
       "name": "Desert of Ice",
       "url": "https://open.spotify.com/track/2N1cxjxCFGJ7BQu6S5k7Cq"
+    },
+    {
+      "album": {
+        "name": "Diamond Fiddle Language",
+        "url": "https://open.spotify.com/album/69okq6KHBkUA48zbu4Qilz"
+      },
+      "artists": [
+        {
+          "name": "Terry Riley",
+          "url": "https://open.spotify.com/artist/7DnLQaXsqcYkgm0nyDrB3r"
+        },
+        {
+          "name": "Stefano Scodanibbio",
+          "url": "https://open.spotify.com/artist/6UDoms7Gb8Ej8prwwGBAl3"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 1621533,
+      "name": "Diamond Fiddle Language II (Live auf Lanzarote, 8 Oktober 1999)",
+      "url": "https://open.spotify.com/track/0oH9fSbwmJeTkyMkXEc2QY"
     },
     {
       "album": {
@@ -1918,7 +1940,7 @@
       ],
       "date_added": "2026-08-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 233893,
       "name": "FOREVER MORE",
       "url": "https://open.spotify.com/track/3UQNQ36DXe77h3CzrhS2Va"
@@ -2724,7 +2746,7 @@
       ],
       "date_added": "2022-12-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 258026,
       "name": "Land's End",
       "url": "https://open.spotify.com/track/1yYwD8sKQy9ZKz3lgZ0pDk"
@@ -3244,7 +3266,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 208573,
       "name": "Never Leave I",
       "url": "https://open.spotify.com/track/4ugg7r7tPt0TmuFSmYq7Yk"
@@ -4692,7 +4714,7 @@
       ],
       "date_added": "2022-10-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 566400,
       "name": "The Harp of New Albion: VIII. The Magic Knot Waltz",
       "url": "https://open.spotify.com/track/07Ug3dg1bkX12uUrmioMKj"
@@ -4912,7 +4934,7 @@
       ],
       "date_added": "2026-03-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 324680,
       "name": "The Lake",
       "url": "https://open.spotify.com/track/0Sfb6rEf6GSuYvt20kcmNM"
@@ -5412,7 +5434,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-23",
+      "date_removed": null,
       "duration_ms": 301813,
       "name": "Y Bolanzero (1)",
       "url": "https://open.spotify.com/track/1CnG0akMFSuw6wkzcstwYC"

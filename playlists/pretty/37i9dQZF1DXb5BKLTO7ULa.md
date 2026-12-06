@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 
 > Nieuw: Slayyyter, Rene Froger & Tino Martin, Zoë Tauran, SIENNA SPIRO, Pommelien Thijs en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 303,003 likes - 80 songs - 4 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 302,980 likes - 80 songs - 4 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 | 46 | [Most Highest](https://open.spotify.com/track/6gjEK2dfUFIEmq1rrQEmO8) | [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [FRESH \(Deluxe\)](https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP) | 3:30 |
 | 47 | [Red Light](https://open.spotify.com/track/3V0Mt2dqLbXRd5U1aK5gR0) | [LIKEMINDS](https://open.spotify.com/artist/13AuS8ywJssVN0tb0V2Y4n), [LYMA](https://open.spotify.com/artist/5RlTfdqlSGGASLxhDAHYtP), [Rebiere](https://open.spotify.com/artist/1ViB3xhPayBSAhOoXBlE7Y) | [Red Light](https://open.spotify.com/album/2eHkNMuObdapioSdORdGuF) | 3:46 |
 | 48 | [Tomorrow was nice](https://open.spotify.com/track/4dXI5R9kWAd0LRjJbjr6NT) | [Syot](https://open.spotify.com/artist/6V6o5XTZuofACOywfTHsim) | [Tomorrow was nice](https://open.spotify.com/album/2nj52gz406Xg1XEGc1DFfQ) | 3:12 |
-| 49 | [It's An Easy Way To Find](https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx) | [Soccer Committee](https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX), [Fergus Jones](https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO) | [belongs](https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx) | 4:14 |
+| 49 | [It's An Easy Way To Find](https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx) | [soccer Committee](https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX), [Fergus Jones](https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO) | [belongs](https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx) | 4:14 |
 | 50 | [Bleak](https://open.spotify.com/track/3gaCqvDRnyYEMyUaifxLrf) | [Esmeralda Road](https://open.spotify.com/artist/6S9cVNSaKsE2rdeVqban5w) | [Bleak](https://open.spotify.com/album/7EvnQ1VZvELcRg2SRlAxiS) | 4:27 |
 | 51 | [Punish II](https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42) | [Ethel Cain](https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2) | [Punish II](https://open.spotify.com/album/1WgtwZ7ImVXSVa5F7fo8es) | 8:35 |
 | 52 | [Used to Know](https://open.spotify.com/track/6elrlbqXwL8y98ERTkDHWM) | [Leonard Luka](https://open.spotify.com/artist/3SKNnTmxj8h3CqGcaTYlew), [.multibeat](https://open.spotify.com/artist/4QQM0xwh18KQeE0CrnSqyj) | [Used to Know](https://open.spotify.com/album/5gHllZYkHWDD2aCBAoMSBc) | 4:03 |

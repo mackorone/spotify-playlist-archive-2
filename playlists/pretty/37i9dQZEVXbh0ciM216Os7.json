@@ -67,26 +67,6 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "NITROUS",
-        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
-      },
-      "artists": [
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        },
-        {
-          "name": "USHER",
-          "url": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
-        }
-      ],
-      "duration_ms": 151384,
-      "name": "Company Pt. 4 (feat. USHER)",
-      "url": "https://open.spotify.com/track/65srnB2PPBmh0Svi3SrPbL"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
         "name": "At The Table Again",
         "url": "https://open.spotify.com/album/2SL4MlMkQWoBM4TEkUnteh"
       },
@@ -139,26 +119,6 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "Playaz Only Live Once",
-        "url": "https://open.spotify.com/album/686Ifxn58wAfaKiXz1VEtr"
-      },
-      "artists": [
-        {
-          "name": "2 Chainz",
-          "url": "https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp"
-        },
-        {
-          "name": "T.I.",
-          "url": "https://open.spotify.com/artist/4OBJLual30L7gRl5UkeRcT"
-        }
-      ],
-      "duration_ms": 163829,
-      "name": "Walk",
-      "url": "https://open.spotify.com/track/7HwEYAlMzSareLa2imIcIl"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
         "name": "LOCO",
         "url": "https://open.spotify.com/album/0BnP7Mzi0qM3Xdui5V2RgN"
       },
@@ -179,6 +139,26 @@
       "duration_ms": 227176,
       "name": "Pa Que Te Diviertas",
       "url": "https://open.spotify.com/track/6sq21QQqZokptDkGorHcXX"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
+        "name": "Playaz Only Live Once",
+        "url": "https://open.spotify.com/album/686Ifxn58wAfaKiXz1VEtr"
+      },
+      "artists": [
+        {
+          "name": "2 Chainz",
+          "url": "https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp"
+        },
+        {
+          "name": "T.I.",
+          "url": "https://open.spotify.com/artist/4OBJLual30L7gRl5UkeRcT"
+        }
+      ],
+      "duration_ms": 163829,
+      "name": "Walk",
+      "url": "https://open.spotify.com/track/7HwEYAlMzSareLa2imIcIl"
     },
     {
       "added_at": "2026-12-04 05:00:00",
@@ -315,6 +295,46 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
+        "name": "Every Conservative in America Right Now",
+        "url": "https://open.spotify.com/album/4LD6U50WiBejZUzlMQSFMU"
+      },
+      "artists": [
+        {
+          "name": "2Krispii",
+          "url": "https://open.spotify.com/artist/7nzqkJvUdxAqR4tRP6yLH5"
+        }
+      ],
+      "duration_ms": 105542,
+      "name": "Every Conservative in America Right Now",
+      "url": "https://open.spotify.com/track/3txTp1uY3dH484j0AATj19"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
+        "name": "Notorious Thugs (Solomun Remix)",
+        "url": "https://open.spotify.com/album/278H2vPwRurZocliiFluqy"
+      },
+      "artists": [
+        {
+          "name": "The Notorious B.I.G.",
+          "url": "https://open.spotify.com/artist/5me0Irg2ANcsgc93uaYrpb"
+        },
+        {
+          "name": "Bone Thugs-N-Harmony",
+          "url": "https://open.spotify.com/artist/5spEJXLwD1sKUdC2bnOHPg"
+        },
+        {
+          "name": "Solomun",
+          "url": "https://open.spotify.com/artist/5wJK4kQAkVGjqM9x46KQOC"
+        }
+      ],
+      "duration_ms": 236271,
+      "name": "Notorious Thugs (Solomun Remix)",
+      "url": "https://open.spotify.com/track/3MbTgMRqMf7vHMvegoyAjy"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
         "name": "Infinite EP",
         "url": "https://open.spotify.com/album/5N8jnN7moaKottlIO3xmLZ"
       },
@@ -331,50 +351,70 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "Take Me Back (Leave Me There) [Special Edition]",
-        "url": "https://open.spotify.com/album/3fgMUdelypSkAQgBhk988F"
+        "name": "Go Easy (from GTAVI: The Album)",
+        "url": "https://open.spotify.com/album/7o1zyOQAQwAcseaLOHRpHe"
       },
       "artists": [
         {
-          "name": "Cody Johnson",
-          "url": "https://open.spotify.com/artist/6zLBxLdl60ekBLpawtT63I"
+          "name": "Dua Lipa",
+          "url": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
         }
       ],
-      "duration_ms": 165200,
-      "name": "Take Me Back (Leave Me There) - Special Edition",
-      "url": "https://open.spotify.com/track/0aYAbSFPmLTyCwOk8dA5rv"
+      "duration_ms": 191500,
+      "name": "Go Easy (from GTAVI: The Album)",
+      "url": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4"
     },
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "Black Samson: The Saga Continues",
-        "url": "https://open.spotify.com/album/07yS4BsrVFX4fwmH5XeYwp"
+        "name": "Stoop So Low",
+        "url": "https://open.spotify.com/album/7eLNrMQsAAWFwke21krVPQ"
       },
       "artists": [
         {
-          "name": "Mathematics",
-          "url": "https://open.spotify.com/artist/6T7ap0aCwj4aJVj3bJ0EWh"
-        },
-        {
-          "name": "Wu-Tang Clan",
-          "url": "https://open.spotify.com/artist/34EP7KEpOjXcM2TCat1ISk"
-        },
-        {
-          "name": "Ransom",
-          "url": "https://open.spotify.com/artist/0wZbdAcNn6AjGlNUZek9j4"
-        },
-        {
-          "name": "Che Noir",
-          "url": "https://open.spotify.com/artist/6fXIxRAaELsPMPhSkuV54J"
-        },
-        {
-          "name": "Kyah Baby",
-          "url": "https://open.spotify.com/artist/7Fkz3rPi9NU6jw2f5yxzWY"
+          "name": "Hunter Hancock",
+          "url": "https://open.spotify.com/artist/0ca7UUYgCXKKOoYQA3swXU"
         }
       ],
-      "duration_ms": 167363,
-      "name": "Dominant Confidence",
-      "url": "https://open.spotify.com/track/1gLCXfNCSYOCHkfxxBMlpX"
+      "duration_ms": 156000,
+      "name": "Stoop So Low",
+      "url": "https://open.spotify.com/track/5FraLyUHBydXSxDb8uYnm9"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
+        "name": "O My Beloved",
+        "url": "https://open.spotify.com/album/02K3LVfeVC1rPBD6OsANBy"
+      },
+      "artists": [
+        {
+          "name": "Kings of Leon",
+          "url": "https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx"
+        }
+      ],
+      "duration_ms": 205741,
+      "name": "Rose",
+      "url": "https://open.spotify.com/track/0yQKZCTATuLTAeg89LccWn"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
+        "name": "inshallah",
+        "url": "https://open.spotify.com/album/1LY7ps20726mLfxYJV7utA"
+      },
+      "artists": [
+        {
+          "name": "bbno$",
+          "url": "https://open.spotify.com/artist/41X1TR6hrK8Q2ZCpp2EqCz"
+        }
+      ],
+      "duration_ms": 149360,
+      "name": "inshallah",
+      "url": "https://open.spotify.com/track/0TunvMyFJM6EzZvUR9Znch"
     },
     {
       "added_at": "2026-12-04 05:00:00",
@@ -411,6 +451,30 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
+        "name": "Castelos & Ru\u00ednas (Remix 10 Anos)",
+        "url": "https://open.spotify.com/album/21uTK3w6H6sFibWdRrefaY"
+      },
+      "artists": [
+        {
+          "name": "BK",
+          "url": "https://open.spotify.com/artist/1YOVBTvznjiDvtAj4ExHeo"
+        },
+        {
+          "name": "Rance 1500",
+          "url": "https://open.spotify.com/artist/7rvrbM6AfRyqCGHMaOqUux"
+        },
+        {
+          "name": "Kamasi Washington",
+          "url": "https://open.spotify.com/artist/6HQYnRM4OzToCYPpVBInuU"
+        }
+      ],
+      "duration_ms": 235000,
+      "name": "Caminhos - Rance 1500 Remix",
+      "url": "https://open.spotify.com/track/0uBVaxvl1jyOFRz6wkz7JK"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
         "name": "Sounds Made Up 3",
         "url": "https://open.spotify.com/album/1fpSF7QdmM8mCDIKeVEmdv"
       },
@@ -427,30 +491,6 @@
       "duration_ms": 170666,
       "name": "No Gas",
       "url": "https://open.spotify.com/track/5jSyNZTPSUul9KInCnyYlB"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
-        "name": "Trying To Get There (From \"Snoopy Presents: 12 Days of Snoopy\")",
-        "url": "https://open.spotify.com/album/1AeRGvMigVa43GsZmt09Du"
-      },
-      "artists": [
-        {
-          "name": "Kamasi Washington",
-          "url": "https://open.spotify.com/artist/6HQYnRM4OzToCYPpVBInuU"
-        },
-        {
-          "name": "Leon Bridges",
-          "url": "https://open.spotify.com/artist/3qnGvpP8Yth1AqSBMqON5x"
-        },
-        {
-          "name": "Peanuts",
-          "url": "https://open.spotify.com/artist/58JT424axIaKJNvUgVonOY"
-        }
-      ],
-      "duration_ms": 143744,
-      "name": "Trying To Get There (From \"Snoopy Presents: 12 Days of Snoopy\") (feat. Leon Bridges)",
-      "url": "https://open.spotify.com/track/3SgiN73hnVnb9KSs4Z4iL2"
     },
     {
       "added_at": "2026-12-04 05:00:00",
@@ -479,50 +519,6 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "Neverending Nightmare",
-        "url": "https://open.spotify.com/album/3G30HSCIaI6jUyQNPz9sjv"
-      },
-      "artists": [
-        {
-          "name": "DragonForce",
-          "url": "https://open.spotify.com/artist/2pH3wEn4eYlMMIIQyKPbVR"
-        }
-      ],
-      "duration_ms": 385256,
-      "name": "Neverending Nightmare",
-      "url": "https://open.spotify.com/track/4zQ65N7npjTLmpNvwbjWAQ"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
-        "name": "3ft From Gold",
-        "url": "https://open.spotify.com/album/6AZMA1PZzpOQzkgPepymIF"
-      },
-      "artists": [
-        {
-          "name": "The C!rcle",
-          "url": "https://open.spotify.com/artist/0O2a7rwD6h8c5atrT84A5F"
-        },
-        {
-          "name": "Oddisee",
-          "url": "https://open.spotify.com/artist/72tRiBHei5G9M8it4h4sfC"
-        },
-        {
-          "name": "Aidyproof",
-          "url": "https://open.spotify.com/artist/7uzLUplPMKoZZ8ZC5XoeIN"
-        },
-        {
-          "name": "G-SALIH",
-          "url": "https://open.spotify.com/artist/3scwYk1hqSSlet4g32bRw6"
-        }
-      ],
-      "duration_ms": 242531,
-      "name": "Bird eye view",
-      "url": "https://open.spotify.com/track/1FUxjlcbSjwTb8AAV2VINb"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
@@ -535,34 +531,6 @@
       "duration_ms": 184875,
       "name": "Sweet Like Candy",
       "url": "https://open.spotify.com/track/1QusS0DZ2KK8ukxsAoFZPK"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
-        "name": "Expensive Taste",
-        "url": "https://open.spotify.com/album/4jvsbpZLM4wzJ9dpeDZeSu"
-      },
-      "artists": [
-        {
-          "name": "Statik Selektah",
-          "url": "https://open.spotify.com/artist/5v0XTlB9FqNvfBfnw8n5b0"
-        },
-        {
-          "name": "Styles P",
-          "url": "https://open.spotify.com/artist/2x8KDZdSONA3872CnhaAlX"
-        },
-        {
-          "name": "Killer Mike",
-          "url": "https://open.spotify.com/artist/2N4EYkIlG1kv25g6Wv8LGI"
-        },
-        {
-          "name": "Termanology",
-          "url": "https://open.spotify.com/artist/7oF48iRjggIDjtfRcmmMvl"
-        }
-      ],
-      "duration_ms": 193170,
-      "name": "Generational",
-      "url": "https://open.spotify.com/track/4ar4rrNUCp7GaVCkRH6KhU"
     },
     {
       "added_at": "2026-12-04 05:00:00",

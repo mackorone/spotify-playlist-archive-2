@@ -4,7 +4,7 @@
 
 > Stay relaxed with these low\-key beats and instrumentals.
 
-600 songs - 1 day 1 hr 3 min
+601 songs - 1 day 1 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -298,7 +298,7 @@
 | [Light Breeze](https://open.spotify.com/track/3GQ8N7Rcem6Iu1HOl5jqHg) | [WAZGOGG](https://open.spotify.com/artist/7FsxjSM1Naj6x4BYp7cXm5), [Koshun Nakao](https://open.spotify.com/artist/6VpDrxopEFg1YOqmXOdPyz) | [Light Breeze EP](https://open.spotify.com/album/1n2VCQLZpPAQql7MyapC22) | 2:00 | 2026-07-18 |  |
 | [Lofi Just Colleagues](https://open.spotify.com/track/2kTCoVdNSA48FZH8lV3xAR) | [Single Friend](https://open.spotify.com/artist/5R18HPWho6b4BMhMlKHETL) | [Lofi Just Colleagues](https://open.spotify.com/album/4evSVnCgwLIdxp2DOXsoiI) | 3:20 | 2019-06-14 | 2019-08-13 |
 | [Lofi Keanu Level Lonely](https://open.spotify.com/track/2I5Gnq6Cbws0Sw2AFNWrGP) | [Single Friend](https://open.spotify.com/artist/5R18HPWho6b4BMhMlKHETL) | [Lofi Keanu Level Lonely](https://open.spotify.com/album/3gVRNPuo2EiUZiIcPT2IK4) | 2:53 | 2020-11-06 | 2022-07-08 |
-| [Lofi Loyal Café Customer](https://open.spotify.com/track/3Ogkpd8w9mr1zK10U1TjPX) | [Single Friend](https://open.spotify.com/artist/5R18HPWho6b4BMhMlKHETL) | [Lofi Loyal Café Customer](https://open.spotify.com/album/6LWEslIGErcBYOhQS6Hiwu) | 2:48 | 2020-03-27 |  |
+| [Lofi Loyal Café Customer](https://open.spotify.com/track/3Ogkpd8w9mr1zK10U1TjPX) | [Single Friend](https://open.spotify.com/artist/5R18HPWho6b4BMhMlKHETL) | [Lofi Loyal Café Customer](https://open.spotify.com/album/6LWEslIGErcBYOhQS6Hiwu) | 2:48 | 2020-03-27 | 2026-12-06 |
 | [Lokki](https://open.spotify.com/track/1sI1lOqe40lScdPpRd6Rp8) | [ORANCHA](https://open.spotify.com/artist/2qF0nxmV3bJDUBGwnJ0xSp) | [Lokki](https://open.spotify.com/album/1sy0P5fxTPTuNENrPb2sEv) | 3:20 | 2022-02-24 | 2022-07-29 |
 | [Loose 90](https://open.spotify.com/track/07AYryCqAxeiqUGVkt7TP3) | [David Cutter Music](https://open.spotify.com/artist/5yhFNHP0rMKAtz0fP7IArF) | [Loose 90](https://open.spotify.com/album/0g7gWPmZRYHLvN9sI4kEyC) | 2:12 | 2019-05-26\* | 2022-04-19 |
 | [Lotus Lake](https://open.spotify.com/track/7gMaYxpTpNIhJXjZYAGX9D) | [Shierro](https://open.spotify.com/artist/7EVtRX3E2y1wcAwd2YituJ), [Azido 88](https://open.spotify.com/artist/36Hfqd2C0x7oulFJTAuIt0) | [Lotus Lake](https://open.spotify.com/album/1xpUOi63PRKviztUFM7Jv2) | 1:57 | 2020-06-29 | 2021-10-24 |
@@ -558,6 +558,7 @@
 | [Umlati](https://open.spotify.com/track/5PWV0tcxhQFZjEsN1UBKCf) | [Glimlip](https://open.spotify.com/artist/5wEF5my54dE5vMMmSUz2q3), [ØDYSSEE](https://open.spotify.com/artist/6f2Y46Pw2IYGoURJREJDiA) | [Umlati](https://open.spotify.com/album/4JBsCt61aaOkSIykAb0idJ) | 2:12 | 2020-06-19 | 2021-10-29 |
 | [Undercurrent](https://open.spotify.com/track/2TC8zSdhsE7Rd5SmVTRFwd) | [LESKY](https://open.spotify.com/artist/7eMZ8gfgZq14cbSR52vBy6), [Waywell](https://open.spotify.com/artist/00AJqMNUixOtYt9itiUDZj) | [Undercurrent](https://open.spotify.com/album/4MJ3GzvCQ78ky7ghnhkjzv) | 2:07 | 2021-10-30 | 2022-10-21 |
 | [Undercurrent](https://open.spotify.com/track/7vg8AtIAyXzJK1fKKK8CZO) | [LESKY](https://open.spotify.com/artist/7eMZ8gfgZq14cbSR52vBy6), [Waywell](https://open.spotify.com/artist/00AJqMNUixOtYt9itiUDZj) | [Whitecaps](https://open.spotify.com/album/5wVxz4mhomoVmStrjnt4F0) | 2:07 | 2022-12-01 | 2024-04-19 |
+| [unstable](https://open.spotify.com/track/70IWLuFvDpuEkChta4PpjG) | [invisible design](https://open.spotify.com/artist/0PGLAS23Jf5WcA4xaCmxLM) | [unstable](https://open.spotify.com/album/5Bt7UlXSx1G75ieZIH3s10) | 2:20 | 2026-11-15 |  |
 | [Up Above](https://open.spotify.com/track/3BqFQOk4Q6v3jyPb9QHMnI) | [mädmäx](https://open.spotify.com/artist/6e1SIZMnXuUFsXt7xMbkg0), [Golden Ticket Tapes](https://open.spotify.com/artist/1XHE2jFO11NVGUBv25uDVZ) | [Up Above](https://open.spotify.com/album/5ZX23RGeCe2Flmss5Or3wG) | 2:34 | 2020-08-30 | 2021-10-29 |
 | [utatane](https://open.spotify.com/track/0tqoNuBVHZ0IG5B9rxeFi8) | [hario island](https://open.spotify.com/artist/4SSYmqlXA8awmX7PHheCJN) | [utatane](https://open.spotify.com/album/2OQ9WXPNJkksdtFqQhgqdl) | 3:12 | 2023-05-19 | 2023-11-03 |
 | [Utopia](https://open.spotify.com/track/5x7jyjtMoj6nbOlcDX1yzo) | [Sachiho](https://open.spotify.com/artist/5tf5EwCHOh2BP2zYdBvdqa) | [Utopia](https://open.spotify.com/album/56vHdvi4b7WEhDBbTY3eni) | 2:12 | 2024-09-06 | 2024-10-11 |

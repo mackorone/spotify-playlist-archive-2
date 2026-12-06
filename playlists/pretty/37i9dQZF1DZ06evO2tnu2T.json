@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAAAHG9aFVWOK3Tk/8Xh80XDx",
+  "snapshot_id": "axICgAAAAADGzaNhVm0LINwfD9BGeAtj",
   "tracks": [
     {
       "added_at": null,
@@ -159,6 +159,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "CEREBRUM",
+        "url": "https://open.spotify.com/album/3NY3LrCmVkMoUKrAc9wSPQ"
+      },
+      "artists": [
+        {
+          "name": "Absolutely",
+          "url": "https://open.spotify.com/artist/4ellgkPyhbJetngXmHX5Zh"
+        }
+      ],
+      "duration_ms": 207660,
+      "name": "24 Hours",
+      "url": "https://open.spotify.com/track/5nwSXC1tojEYcUPUfywdu3"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "PRINCESS OF POWER (DELUXE)",
         "url": "https://open.spotify.com/album/7KKQfFKPruJ3lHVVtwGuo7"
       },
@@ -175,22 +191,6 @@
       "duration_ms": 247846,
       "name": "EVERYBODY KNOWS I'M SAD - REMIX",
       "url": "https://open.spotify.com/track/15BYAhv1YFKwKaOIJz1r9s"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "CEREBRUM",
-        "url": "https://open.spotify.com/album/3NY3LrCmVkMoUKrAc9wSPQ"
-      },
-      "artists": [
-        {
-          "name": "Absolutely",
-          "url": "https://open.spotify.com/artist/4ellgkPyhbJetngXmHX5Zh"
-        }
-      ],
-      "duration_ms": 207660,
-      "name": "24 Hours",
-      "url": "https://open.spotify.com/track/5nwSXC1tojEYcUPUfywdu3"
     },
     {
       "added_at": null,

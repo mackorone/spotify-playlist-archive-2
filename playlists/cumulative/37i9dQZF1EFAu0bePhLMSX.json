@@ -471,6 +471,24 @@
     },
     {
       "album": {
+        "name": "Fever (XXV Edition)",
+        "url": "https://open.spotify.com/album/0xcml6Mids6wobZrAzYT5u"
+      },
+      "artists": [
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228106,
+      "name": "Boy",
+      "url": "https://open.spotify.com/track/3BP3odTn2hGFjhiprfOfsf"
+    },
+    {
+      "album": {
         "name": "Can't Get You out of My Head",
         "url": "https://open.spotify.com/album/4y4XxGQLG9O55HuhwkkvKM"
       },
@@ -482,7 +500,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 228106,
       "name": "Boy",
       "url": "https://open.spotify.com/track/6lnnkL5dIqOBFwtGJae762"
@@ -1672,10 +1690,28 @@
       ],
       "date_added": "2026-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 197826,
       "name": "In Your Eyes",
       "url": "https://open.spotify.com/track/1F5jI1Uh59GCnvalivgtjR"
+    },
+    {
+      "album": {
+        "name": "Fever (XXV Edition)",
+        "url": "https://open.spotify.com/album/0xcml6Mids6wobZrAzYT5u"
+      },
+      "artists": [
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197826,
+      "name": "In Your Eyes",
+      "url": "https://open.spotify.com/track/1lI72gIaadTKSa4nzLMNu0"
     },
     {
       "album": {
@@ -2112,10 +2148,28 @@
       ],
       "date_added": "2026-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 229400,
       "name": "Love Affair",
       "url": "https://open.spotify.com/track/52DoRdFsAawbvPTicbVkIw"
+    },
+    {
+      "album": {
+        "name": "Fever (XXV Edition)",
+        "url": "https://open.spotify.com/album/0xcml6Mids6wobZrAzYT5u"
+      },
+      "artists": [
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229400,
+      "name": "Love Affair",
+      "url": "https://open.spotify.com/track/6ftD7eSi0DGfFIrAJRMWrz"
     },
     {
       "album": {
@@ -2148,10 +2202,28 @@
       ],
       "date_added": "2026-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 238266,
       "name": "Love at First Sight",
       "url": "https://open.spotify.com/track/26muNwMlZGvB2kEq41ZlDX"
+    },
+    {
+      "album": {
+        "name": "Fever (XXV Edition)",
+        "url": "https://open.spotify.com/album/0xcml6Mids6wobZrAzYT5u"
+      },
+      "artists": [
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238266,
+      "name": "Love at First Sight",
+      "url": "https://open.spotify.com/track/4mzkAI0z20ZhWSOjvsbQ1u"
     },
     {
       "album": {
@@ -2848,6 +2920,24 @@
       "duration_ms": 199546,
       "name": "Reminiscing",
       "url": "https://open.spotify.com/track/4iiDIUA8MMGsU0vYe3lv24"
+    },
+    {
+      "album": {
+        "name": "Fever (XXV Edition)",
+        "url": "https://open.spotify.com/album/0xcml6Mids6wobZrAzYT5u"
+      },
+      "artists": [
+        {
+          "name": "Kylie Minogue",
+          "url": "https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205078,
+      "name": "Rendezvous at Sunset",
+      "url": "https://open.spotify.com/track/6aJFZBsw8deYVXySmYDK6O"
     },
     {
       "album": {
@@ -3996,7 +4086,7 @@
       ],
       "date_added": "2021-12-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 173026,
       "name": "Wannabe",
       "url": "https://open.spotify.com/track/1Je1IMUlBXcx1Fz0WE7oPT"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 
 > Uutta musaa tarjoilevat Averagekidluke & Vesala, NOTO, Lilja Lundén..\. ja moni muu  🎶
 
-[Spotify](https://open.spotify.com/user/spotify) - 109,328 likes - 52 songs - 2 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 109,336 likes - 52 songs - 2 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 | 29 | [Sibyl](https://open.spotify.com/track/7c29DDsvHXNpmjw3lms2l6) | [Awake Again](https://open.spotify.com/artist/2dwdtOjnNg7wIZoUpPjY5m) | [Sibyl](https://open.spotify.com/album/1c2mmqnhRpAegx1Cng98Om) | 3:01 |
 | 30 | [Crestfallen](https://open.spotify.com/track/3vMcTuNoWErMAaigXL5S1j) | [Bladee](https://open.spotify.com/artist/2xvtxDNInKDV4AvGmjw6d1) | [Sulfur Surfer 3Dlux](https://open.spotify.com/album/28HtcpuYr9fScRrchuy6tO) | 2:51 |
 | 31 | [Deceptacon](https://open.spotify.com/track/6xB8EagkK3LUFe9w18xb80) | [Girl Group](https://open.spotify.com/artist/4v9htNDv5ZTWn8JiMZx7S4) | [Deceptacon](https://open.spotify.com/album/4dWo5Gd3WQxp0UaBSEOOUu) | 3:05 |
-| 32 | [Like A B\*tch](https://open.spotify.com/track/1GoYveYEIrVnXiJtRGqy59) | [NATHALIA](https://open.spotify.com/artist/5NTS78KR2R1X37eRqtuEDE) | [Miss 101 Mixtape](https://open.spotify.com/album/3nIIuDC7Zp6jMKT7Hps04N) | 3:20 |
+| 32 | [Like A B\*tch](https://open.spotify.com/track/1GoYveYEIrVnXiJtRGqy59) | [NATHALIA](https://open.spotify.com/artist/5NTS78KR2R1X37eRqtuEDE) | [Miss 101](https://open.spotify.com/album/3nIIuDC7Zp6jMKT7Hps04N) | 3:20 |
 | 33 | [Can I Learn](https://open.spotify.com/track/2FN3wL34cNobx3DZjiyDUm) | [nikocorlin](https://open.spotify.com/artist/4eIb8b7I3OGJGnEacJgtXm) | [Can I Learn](https://open.spotify.com/album/4NXkfAiI0jh1Nx3FEuxar5) | 2:35 |
 | 34 | [Another Way](https://open.spotify.com/track/7rg2YE4upUVlAeEo49RLuE) | [Gone Future](https://open.spotify.com/artist/4qlD6ohmoQ4jbj8Bu27Ci5) | [Signs](https://open.spotify.com/album/6hX1vRNXPouIKxa2ZuA4cg) | 3:49 |
 | 35 | [Kauniimpaa](https://open.spotify.com/track/6juiPy57E7tV9HXKw0LGOq) | [Nikke Ankara](https://open.spotify.com/artist/2E5rkwWAKphgpurncaoAyn) | [Kauniimpaa](https://open.spotify.com/album/0KJooubhJ4f0K1FLNjqrrD) | 3:09 |

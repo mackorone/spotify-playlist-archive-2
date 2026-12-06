@@ -3334,7 +3334,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 191286,
       "name": "Blind",
       "url": "https://open.spotify.com/track/0HgCPFrL49BKiQv6WSJlMG"
@@ -28700,6 +28700,24 @@
       "duration_ms": 184414,
       "name": "Water",
       "url": "https://open.spotify.com/track/2rhmjUU57blXd38ket5gNE"
+    },
+    {
+      "album": {
+        "name": "Waves",
+        "url": "https://open.spotify.com/album/0m1M4aBpIbahjoPkLcxBtb"
+      },
+      "artists": [
+        {
+          "name": "Sander van Doorn",
+          "url": "https://open.spotify.com/artist/22bukBZvUppuwQwmDz75Gz"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180857,
+      "name": "Waves",
+      "url": "https://open.spotify.com/track/60mgr0uaG7gDfNKs08dg3j"
     },
     {
       "album": {

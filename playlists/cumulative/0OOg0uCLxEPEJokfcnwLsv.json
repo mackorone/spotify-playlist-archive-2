@@ -1311,6 +1311,24 @@
     },
     {
       "album": {
+        "name": "Be Right Here",
+        "url": "https://open.spotify.com/album/5jjjFyrWKTaATTx3P4UtHs"
+      },
+      "artists": [
+        {
+          "name": "Dave Christen",
+          "url": "https://open.spotify.com/artist/3pLpSZzfhqSloT7Cidly8l"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249376,
+      "name": "Be Right Here",
+      "url": "https://open.spotify.com/track/5bb4mLHW4JaJjLB7z9Pu38"
+    },
+    {
+      "album": {
         "name": "Been So Long",
         "url": "https://open.spotify.com/album/4KdRx4zeATizHzXA5T45TK"
       },

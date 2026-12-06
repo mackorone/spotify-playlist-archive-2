@@ -4,7 +4,7 @@
 
 > Softer kinda <a href="spotify:genre:edm\_dance">dance</a>.
 
-1,949 songs - 5 day 12 hr 12 min
+1,950 songs - 5 day 12 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -658,6 +658,7 @@
 | [Give Me Life](https://open.spotify.com/track/1VIFS9J23S0zWLbs5U0f2X) | [Nils Hoffmann](https://open.spotify.com/artist/6sOEMfvCfHQ9dhSWyamXVb) | [Give Me Life](https://open.spotify.com/album/2uQ78onkVkQm9JEfVK78tN) | 3:33 | 2025-06-27 | 2025-12-20 |
 | [Give Me Your Summer](https://open.spotify.com/track/1Q2ca16lCXmdJb2hMiCIiP) | [Color Codes](https://open.spotify.com/artist/0L4swFqe6aAXjmTN3TmO2L) | [Give Me Your Summer](https://open.spotify.com/album/6L3drsVQw2PE1ZPNvAO2MS) | 2:50 | 2020-07-18 | 2020-10-09 |
 | [Glad I Found You \(feat\. George FitzGerald\) \- Club Mix](https://open.spotify.com/track/1QFELwSMIxkz07RkZHq3Vl) | [Elderbrook](https://open.spotify.com/artist/2vf4pRsEY6LpL5tKmqWb64), [George FitzGerald](https://open.spotify.com/artist/3KOHpygRuo1ruQAbEneR3t) | [Glad I Found You \(feat\. George FitzGerald\) \[Club Mix\]](https://open.spotify.com/album/1HxflBDbLpn0KNKGehQZ6Y) | 5:24 | 2024-05-10 | 2025-06-21 |
+| [Gladiator](https://open.spotify.com/track/7a4csxPgrIegnWeoos9IAc) | [Sultan + Shepard](https://open.spotify.com/artist/14Tg9FvbNismPR1PJHxRau) | [Gladiator](https://open.spotify.com/album/4bp7U9aZLVb1ApKn0kzMdH) | 8:30 | 2026-12-04 |  |
 | [Glasshouse \(feat\. Julia Church\)](https://open.spotify.com/track/1fUyoGJs0QM15YnBFUwOVb) | [Tinlicker](https://open.spotify.com/artist/5EmEZjq8eHEC6qFnT63Lza), [Julia Church](https://open.spotify.com/artist/4dHGNdVhBxCJUyMk9dR727) | [Cold Enough For Snow](https://open.spotify.com/album/0Mc3GAbIwtgywCJadgGFgi) | 4:11 | 2024-02-16 | 2025-03-22 |
 | [Gleams](https://open.spotify.com/track/07SjDKarzZO519FaIfGxT1) | [George FitzGerald](https://open.spotify.com/artist/3KOHpygRuo1ruQAbEneR3t) | [Gleams](https://open.spotify.com/album/4YrxxFmElZO6FgUjc8R3Lo) | 4:53 | 2024-04-19 | 2024-09-27 |
 | [Gliding](https://open.spotify.com/track/6pQlrYdRh9ok8RH2KjERCR) | [Man with Roses](https://open.spotify.com/artist/0BBbzYKSv3a8JcZKmQ1sEK) | [Shadows](https://open.spotify.com/album/1HnPer7GKwHxaGYendApBx) | 3:37 | 2020-11-13 | 2021-03-06 |
@@ -1408,7 +1409,7 @@
 | [Rise Above](https://open.spotify.com/track/30qiELbAZ83xKkj23MhdhH) | [Jones Meadow](https://open.spotify.com/artist/3MK71khOrqZwGpyfYzwKXR), [Nina Carr](https://open.spotify.com/artist/776UugG4CdQlYfsEUVCRqb) | [Rise Above](https://open.spotify.com/album/19EPuUvxNIptO3sEJRhJAm) | 3:19 | 2024-07-12 | 2024-09-14 |
 | [Rise Up](https://open.spotify.com/track/2sTe3y5xjQvVb9tDTVaI35) | [Thomas Jack](https://open.spotify.com/artist/6JmzdIDSQdeHg0pocIascm), [Jasmine Thompson](https://open.spotify.com/artist/2TL8gYTNgD6nXkyuUdDrMg) | [Rise Up](https://open.spotify.com/album/71OvAYyGpaspUbSFoKw1Tn) | 3:01 | 2020-05-22 | 2020-07-03 |
 | [Riverwards Stream](https://open.spotify.com/track/4HunXDbm6cFDmsH3pFOg7h) | [Nora En Pure](https://open.spotify.com/artist/24DO0PijjITGIEWsO8XaPs) | [Polynesia EP](https://open.spotify.com/album/0sieH424WlEgU2u6Z7YyfS) | 3:07 | 2020-03-16 | 2022-01-14 |
-| [RnR \(UN Chamber Music Society arrangement\) \- Remix](https://open.spotify.com/track/0rkKla01DvtHeJSdSbqqjP) | [UN Chamber Music Society](https://open.spotify.com/artist/0XQ5BQl5Flub2d1xLAPj41), [Brenda Vongova](https://open.spotify.com/artist/4rLrQtQ3P20peYEv005X6r), [Sultan + Shepard](https://open.spotify.com/artist/14Tg9FvbNismPR1PJHxRau) | [HARMONY](https://open.spotify.com/album/1A9nBNZ1kAiRCLPJc9Vtb4) | 5:03 | 2026-01-16 |  |
+| [RnR \(UN Chamber Music Society arrangement\) \- Remix](https://open.spotify.com/track/0rkKla01DvtHeJSdSbqqjP) | [UN Chamber Music Society](https://open.spotify.com/artist/0XQ5BQl5Flub2d1xLAPj41), [Brenda Vongova](https://open.spotify.com/artist/4rLrQtQ3P20peYEv005X6r), [Sultan + Shepard](https://open.spotify.com/artist/14Tg9FvbNismPR1PJHxRau) | [HARMONY](https://open.spotify.com/album/1A9nBNZ1kAiRCLPJc9Vtb4) | 5:03 | 2026-01-16 | 2026-12-06 |
 | [Road](https://open.spotify.com/track/6kckNpuM5oXZrObLExRg6d) | [Lane 8](https://open.spotify.com/artist/27gtK7m9vYwCyJ04zz0kIb), [Arctic Lake](https://open.spotify.com/artist/0IEPb9ily3E5IAYMSkwtQ6) | [Brightest Lights](https://open.spotify.com/album/6EdbqQvOCialJuOjEEUlsL) | 3:58 | 2020-02-29\* | 2022-09-24 |
 | [Roadkill \- EDX Radio Mix](https://open.spotify.com/track/74DCZkyPij6E5MDF8oTMen) | [EDX](https://open.spotify.com/artist/7GMot9WvBYqhhJz92vhBp6) | [Roadkill \(EDX's Ibiza Sunrise Remix\)](https://open.spotify.com/album/13XCSbkgM0VwWINERGIYVA) | 3:25 | 2020-05-22 | 2020-07-03 |
 | [Rock Paper Scissors](https://open.spotify.com/track/4ODbtbeIRdD7GCoaAAHaO8) | [Prince Fox](https://open.spotify.com/artist/1nf5yEVCfMbqm1OCYpntBT) | [Rock Paper Scissors](https://open.spotify.com/album/6G0i9lrEKq51xClK0jbaJk) | 3:06 | 2020-03-17 | 2022-04-19 |

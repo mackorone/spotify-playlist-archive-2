@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdfOcg1fm0VG.md) - [plain]
 
 > Double\-jump into these legendary video game soundtracks, featuring old favorites and new classics.
 
-[Spotify](https://open.spotify.com/user/spotify) - 748,169 likes - 153 songs - 9 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 748,144 likes - 153 songs - 9 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdfOcg1fm0VG.md) - [plain]
 | 27 | [Doorways and Dreams](https://open.spotify.com/track/48PFl6NCfDGSmMF2RSOdfY) | [Trigg & Gusset](https://open.spotify.com/artist/7twUKMFPV2mFM5Z9w0nZJ4) | [Blue Prince \- The Original Soundtrack](https://open.spotify.com/album/4BFnDRHgKikc9HZbGNZPNn) | 3:33 |
 | 28 | [Welcome Home](https://open.spotify.com/track/7n4fCZqYvVyQXzufXBcdWZ) | [John Paesano](https://open.spotify.com/artist/3MhnTc9AODdRGMrtntEqIz) | [Avatar: Frontiers of Pandora \- From the Ashes \(Original Game Soundtrack\)](https://open.spotify.com/album/5saEnttaAShXEbcmsv4ONg) | 2:34 |
 | 29 | [Saint Barbara Theme](https://open.spotify.com/track/12MgTWB1HdVOibWBXj7NW8) | [Jan Valta](https://open.spotify.com/artist/3refNRo1fb7DLZi9rGUEo9), [Adam Sporka](https://open.spotify.com/artist/1tfJNGH0H6MudsgqCS7DS4) | [Kingdom Come: Deliverance II \(Original Soundtrack Essentials\)](https://open.spotify.com/album/5vKkv2K1xaCByhz04JaiQn) | 2:28 |
-| 30 | [J\-E\-N\-O\-V\-A \-誕生\- \- FF7 Rebirth OST Ver.](https://open.spotify.com/track/0gaTZvg2lb52sJMlQfygoP) | [植松 伸夫](https://open.spotify.com/artist/43KYXqrHZyJxmC2aJkyPLW), [中村佳紀](https://open.spotify.com/artist/6svYOzK49T9DkL9QEjuDfv) | [FINAL FANTASY VII REBIRTH Original Soundtrack](https://open.spotify.com/album/5xjdN0ta4RP1iH9zT2zwKU) | 6:33 |
+| 30 | [J\-E\-N\-O\-V\-A \-誕生\- \- FF7 Rebirth OST Ver.](https://open.spotify.com/track/0gaTZvg2lb52sJMlQfygoP) | [Nobuo Uematsu](https://open.spotify.com/artist/3V79CTgRnsDdJSTqKitROv), [中村佳紀](https://open.spotify.com/artist/6svYOzK49T9DkL9QEjuDfv) | [FINAL FANTASY VII REBIRTH Original Soundtrack](https://open.spotify.com/album/5xjdN0ta4RP1iH9zT2zwKU) | 6:33 |
 | 31 | [Shadows Main Theme](https://open.spotify.com/track/02NkRJE44Bsu22uGEmh72Q) | [The Flight](https://open.spotify.com/artist/633wBWQrbgm4Tugw7MmsgA), [Assassin's Creed](https://open.spotify.com/artist/5ct8AlcDgWMp4O25vbcjpC) | [Themes of Shadows \(From Assassin's Creed Shadows Soundtrack\)](https://open.spotify.com/album/36RuMmMYKZb2CK1APHnzL0) | 3:13 |
 | 32 | [Awakening](https://open.spotify.com/track/5rH5Z27SXGNkSZ0L5WZRBz) | [Knut Avenstroup Haugen](https://open.spotify.com/artist/5tGhfbvLZoyaM8GwORmL2k), [The Chamber Orchestra Of London](https://open.spotify.com/artist/2IS9rTtWwEfUEY4u3mecIT) | [Dune: Awakening \(Original Video Game Soundtrack\)](https://open.spotify.com/album/7ywGD6818xlYT3tawU95Hi) | 1:36 |
 | 33 | [Arkham City Main Theme](https://open.spotify.com/track/1m73S45l5u5Al1jQCNBVsf) | [Nick Arundel](https://open.spotify.com/artist/28nfdxDKC9hymmAjsfrdIP) | [Batman: Arkham City \(Original Video Game Score\)](https://open.spotify.com/album/1TXy0eNffZssA66lDpoAPL) | 2:47 |

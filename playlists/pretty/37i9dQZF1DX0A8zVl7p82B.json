@@ -1,12 +1,12 @@
 {
   "description": "All the best in new and classic Christmas Pop! Cover: Ariana Grande",
-  "num_followers": 2471980,
+  "num_followers": 2474822,
   "original_name": "Christmas Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEQeWcXoHmonv0Yl83YQZWZQtKC4",
+  "snapshot_id": "AAAAALsElvwBba1EUXQmMN/TT88bACJ2",
   "tracks": [
     {
       "added_at": "2026-12-03 05:06:33",
@@ -543,6 +543,62 @@
     {
       "added_at": "2026-12-03 05:06:33",
       "album": {
+        "name": "It's Officially Christmas: The Double Album",
+        "url": "https://open.spotify.com/album/4uE6bh9kacmGEWRgpd7GPf"
+      },
+      "artists": [
+        {
+          "name": "Dan + Shay",
+          "url": "https://open.spotify.com/artist/7z5WFjZAIYejWy0NI5lv4T"
+        }
+      ],
+      "duration_ms": 178146,
+      "name": "Officially Christmas",
+      "url": "https://open.spotify.com/track/7Kr4PZ2XFbaQ28sA1ZeIKa"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
+        "name": "Everyday Is Christmas (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
+      },
+      "artists": [
+        {
+          "name": "Sia",
+          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+        }
+      ],
+      "duration_ms": 212386,
+      "name": "Candy Cane Lane",
+      "url": "https://open.spotify.com/track/4KevTcBXEIYxXVyPE78XXm"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
+        "name": "Coming Home This Christmas (From \"A Very Jonas Christmas Movie\")",
+        "url": "https://open.spotify.com/album/77If4wJxFyWmlucy2j1gaY"
+      },
+      "artists": [
+        {
+          "name": "Jonas Brothers",
+          "url": "https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD"
+        },
+        {
+          "name": "Disney",
+          "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO"
+        },
+        {
+          "name": "Kenny G",
+          "url": "https://open.spotify.com/artist/6I3M904Y9IwgDjrQ9pANiB"
+        }
+      ],
+      "duration_ms": 204697,
+      "name": "Coming Home This Christmas - From \"A Very Jonas Christmas Movie\"",
+      "url": "https://open.spotify.com/track/5WinrM87TaUBLxOOCeACBi"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
         "name": "Have Yourself a Merry Little Christmas - Spotify Singles Holiday",
         "url": "https://open.spotify.com/album/7t09nW9EJhj2oaOH8QbHxV"
       },
@@ -591,30 +647,6 @@
     {
       "added_at": "2026-12-03 05:06:33",
       "album": {
-        "name": "Coming Home This Christmas (From \"A Very Jonas Christmas Movie\")",
-        "url": "https://open.spotify.com/album/77If4wJxFyWmlucy2j1gaY"
-      },
-      "artists": [
-        {
-          "name": "Jonas Brothers",
-          "url": "https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD"
-        },
-        {
-          "name": "Disney",
-          "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO"
-        },
-        {
-          "name": "Kenny G",
-          "url": "https://open.spotify.com/artist/6I3M904Y9IwgDjrQ9pANiB"
-        }
-      ],
-      "duration_ms": 204697,
-      "name": "Coming Home This Christmas - From \"A Very Jonas Christmas Movie\"",
-      "url": "https://open.spotify.com/track/5WinrM87TaUBLxOOCeACBi"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
         "name": "A Very Laufey Holiday",
         "url": "https://open.spotify.com/album/3yAHCdy8s77OpoBvVY9EJp"
       },
@@ -627,6 +659,54 @@
       "duration_ms": 182040,
       "name": "Santa Baby",
       "url": "https://open.spotify.com/track/4jHl6jgzZOnS4nGamPZ1Uk"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
+        "name": "A Legendary Christmas",
+        "url": "https://open.spotify.com/album/67vlDQxXPo2JKnZ5e6tHKY"
+      },
+      "artists": [
+        {
+          "name": "John Legend",
+          "url": "https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t"
+        }
+      ],
+      "duration_ms": 183173,
+      "name": "This Christmas",
+      "url": "https://open.spotify.com/track/2Gu7uiGb7ZDOQ1O9jZJQEH"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
+        "name": "winter wishes",
+        "url": "https://open.spotify.com/album/75CXdCIqKbAa4y8lfFc4qo"
+      },
+      "artists": [
+        {
+          "name": "Lyn Lapid",
+          "url": "https://open.spotify.com/artist/4pfy05cNNTacuOQ6SiSu4v"
+        }
+      ],
+      "duration_ms": 205240,
+      "name": "old fashioned christmas",
+      "url": "https://open.spotify.com/track/5rukTp7yZJgpIKO7eDuwZg"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
+        "name": "Under the Tree (from \u201cThat Christmas\u201d)",
+        "url": "https://open.spotify.com/album/3HcgqKuPvj9ZpqLCny0GWg"
+      },
+      "artists": [
+        {
+          "name": "Ed Sheeran",
+          "url": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+        }
+      ],
+      "duration_ms": 242826,
+      "name": "Under the Tree (from \u201cThat Christmas\u201d)",
+      "url": "https://open.spotify.com/track/3emyfamOMxgrus8oZQh6Mx"
     },
     {
       "added_at": "2026-12-03 05:06:33",
@@ -647,22 +727,6 @@
     {
       "added_at": "2026-12-03 05:06:33",
       "album": {
-        "name": "It's Officially Christmas: The Double Album",
-        "url": "https://open.spotify.com/album/4uE6bh9kacmGEWRgpd7GPf"
-      },
-      "artists": [
-        {
-          "name": "Dan + Shay",
-          "url": "https://open.spotify.com/artist/7z5WFjZAIYejWy0NI5lv4T"
-        }
-      ],
-      "duration_ms": 178146,
-      "name": "Officially Christmas",
-      "url": "https://open.spotify.com/track/7Kr4PZ2XFbaQ28sA1ZeIKa"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
         "name": "White Christmas",
         "url": "https://open.spotify.com/album/5fl4eCd8Z4eb4aIZiMRpER"
       },
@@ -675,38 +739,6 @@
       "duration_ms": 152375,
       "name": "White Christmas",
       "url": "https://open.spotify.com/track/7hzgg84aVpUctPPcZTIH0S"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
-        "name": "Everyday Is Christmas (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
-      },
-      "artists": [
-        {
-          "name": "Sia",
-          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
-        }
-      ],
-      "duration_ms": 212386,
-      "name": "Candy Cane Lane",
-      "url": "https://open.spotify.com/track/4KevTcBXEIYxXVyPE78XXm"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
-        "name": "You Deserve It All",
-        "url": "https://open.spotify.com/album/5Ak2W28qw9158kDPOwQJFd"
-      },
-      "artists": [
-        {
-          "name": "John Legend",
-          "url": "https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t"
-        }
-      ],
-      "duration_ms": 198626,
-      "name": "You Deserve It All",
-      "url": "https://open.spotify.com/track/2ZAEbbKPNf1Wv1fifB2nyd"
     },
     {
       "added_at": "2026-12-03 05:06:33",
@@ -759,22 +791,6 @@
       "duration_ms": 180711,
       "name": "O Holy Night - Spotify Singles Holiday",
       "url": "https://open.spotify.com/track/7L3OGWgJMQdXSbY3zgUt1Q"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
-        "name": "winter wishes",
-        "url": "https://open.spotify.com/album/75CXdCIqKbAa4y8lfFc4qo"
-      },
-      "artists": [
-        {
-          "name": "Lyn Lapid",
-          "url": "https://open.spotify.com/artist/4pfy05cNNTacuOQ6SiSu4v"
-        }
-      ],
-      "duration_ms": 205240,
-      "name": "old fashioned christmas",
-      "url": "https://open.spotify.com/track/5rukTp7yZJgpIKO7eDuwZg"
     },
     {
       "added_at": "2026-12-03 05:06:33",
@@ -843,8 +859,8 @@
     {
       "added_at": "2026-12-03 05:06:33",
       "album": {
-        "name": "A Legendary Christmas",
-        "url": "https://open.spotify.com/album/67vlDQxXPo2JKnZ5e6tHKY"
+        "name": "You Deserve It All",
+        "url": "https://open.spotify.com/album/5Ak2W28qw9158kDPOwQJFd"
       },
       "artists": [
         {
@@ -852,9 +868,9 @@
           "url": "https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t"
         }
       ],
-      "duration_ms": 183173,
-      "name": "This Christmas",
-      "url": "https://open.spotify.com/track/2Gu7uiGb7ZDOQ1O9jZJQEH"
+      "duration_ms": 198626,
+      "name": "You Deserve It All",
+      "url": "https://open.spotify.com/track/2ZAEbbKPNf1Wv1fifB2nyd"
     },
     {
       "added_at": "2026-12-03 05:06:33",
@@ -919,22 +935,6 @@
       "duration_ms": 166551,
       "name": "Driving Home for Christmas - Spotify Singles Holiday",
       "url": "https://open.spotify.com/track/2gciS7UJjv59l7608DFGNl"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
-        "name": "Under the Tree (from \u201cThat Christmas\u201d)",
-        "url": "https://open.spotify.com/album/3HcgqKuPvj9ZpqLCny0GWg"
-      },
-      "artists": [
-        {
-          "name": "Ed Sheeran",
-          "url": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
-        }
-      ],
-      "duration_ms": 242826,
-      "name": "Under the Tree (from \u201cThat Christmas\u201d)",
-      "url": "https://open.spotify.com/track/3emyfamOMxgrus8oZQh6Mx"
     },
     {
       "added_at": "2026-12-03 05:06:33",

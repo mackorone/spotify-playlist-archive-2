@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 
 > albums i plan to listen to eventually
 
-[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 819 songs - 2 day 5 hr 1 min
+[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 818 songs - 2 day 4 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -814,18 +814,17 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 | 804 | [Quay Cur](https://open.spotify.com/track/0nM1iKuNsAdT9DRDqDXcpA) | [The Fiery Furnaces](https://open.spotify.com/artist/03G0pJHLHj7FRuCV5OYzpv) | [Blueberry Boat](https://open.spotify.com/album/2WENPrYb3m58O5tTmy53lY) | 10:25 |
 | 805 | [kai and friends](https://open.spotify.com/track/4DWfkBw4twGWEz9keOVWVQ) | [PISS](https://open.spotify.com/artist/1nGBerMI4y0SI6fZk97uYf) | [you made me / skin on linen](https://open.spotify.com/album/4L3aQdOW11hKFGRbpkw3wN) | 0:53 |
 | 806 | [Deadbolts](https://open.spotify.com/track/4v5m30ktKtnCkW0CHc7qeW) | [Armand Hammer](https://open.spotify.com/artist/3SCI7sXHUZIeDKMWC5NT9C), [billy woods](https://open.spotify.com/artist/39vtb2iiz3079nqfL5nfFc), [E L U C I D](https://open.spotify.com/artist/6F5n3bvrBgoyicdFT6L8IB), [clipping.](https://open.spotify.com/artist/5HJ2kX5UTwN4Ns8fB5Rn1I) | [Snakes & Ladders](https://open.spotify.com/album/7mM5Tj5zFnL8ZSHbADTyjJ) | 3:21 |
-| 807 | [On My Dick](https://open.spotify.com/track/4Ljvl2bral0qJrJAxPmA75) | [Sophia Stel](https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex) | [the greatest album of all time](https://open.spotify.com/album/604KxCjle0KCw0VXdoMNgj) | 1:51 |
-| 808 | [Cahokia](https://open.spotify.com/track/781baBciZsHt75pVTbpqoC) | [Greg Freeman](https://open.spotify.com/artist/7naOvlP3zuvwVn7hiSeGwJ) | [All Set The Bone](https://open.spotify.com/album/2uTMERh6Ta40fBW2aKTjtQ) | 4:32 |
-| 809 | [Spring \(Love Me\)](https://open.spotify.com/track/1Oonp882rxC4JEkLCfhUFL) | [2hollis](https://open.spotify.com/artist/72NhFAGG5Pt91VbheJeEPG) | [Pirouette](https://open.spotify.com/album/6TnYUZpDRbl6GiREL8Md4F) | 3:40 |
-| 810 | [Six Shot Morning](https://open.spotify.com/track/3GOOBbC0uedCdUQZfSrwOp) | [Fontaines D.C.](https://open.spotify.com/artist/3SXwqSqAoBz9WCI9PDQzY6) | [Dopamine Chamber](https://open.spotify.com/album/0JICUfSKOdGqzE9FJSrNci) | 4:56 |
-| 811 | [Life by the Hand](https://open.spotify.com/track/5v4Y9AlO9b05ForyzAWOSI) | [Vanishing Twin](https://open.spotify.com/artist/4idG41ELGGRKuiHLc3VLc5) | [Archives](https://open.spotify.com/album/4Ljv5I3EQtAZtSw0wZxkob) | 0:44 |
-| 812 | [No Soldier](https://open.spotify.com/track/0os3966pX6VV2Plye1CqQE) | [Alex Cameron](https://open.spotify.com/artist/6kGMx9MqwnbKR2EYvZvvrG) | [Late to Set](https://open.spotify.com/album/0qbSHm1NgNqr441POZacaa) | 3:34 |
-| 813 | [This Old Town](https://open.spotify.com/track/2EV7fjhWx7DTq6R2wCAwNu) | [Uncles](https://open.spotify.com/artist/1iOGH7OvP71LuP5BCJfS41) | [M4W](https://open.spotify.com/album/2AIneXt3SXtNgAtCujtZsF) | 4:56 |
-| 814 | [Deaf Dumb Dog](https://open.spotify.com/track/0geRWl6xR5TK8BsGo06sam) | [Uncles](https://open.spotify.com/artist/1iOGH7OvP71LuP5BCJfS41) | [Replacing Words With Other Words](https://open.spotify.com/album/07WxGvOnmIqJqRtppJ5e8o) | 5:06 |
-| 815 | [Before](https://open.spotify.com/track/25Wtmfe2ynuMZRj78tOSkz) | [Charlotte Cornfield](https://open.spotify.com/artist/59aqTTQGnvttJ4BCThaABZ) | [Hurts Like Hell](https://open.spotify.com/album/21IyvAnogGM9zfJYOShEBj) | 2:46 |
-| 816 | [Wasted On You](https://open.spotify.com/track/15WJWyrI3c6aRuvbYgMcKv) | [Andy Shauf](https://open.spotify.com/artist/5mFKYdmiYwNJTDtSzgFyQx) | [Norm](https://open.spotify.com/album/0TaN6TZg6BpT0lQNJAhGrC) | 3:36 |
-| 817 | [Starblind](https://open.spotify.com/track/62LIwyPj6QglvdWsTfxGSG) | [Zach Phillips](https://open.spotify.com/artist/4IMrFd3S6UGSpX6BJEYgQ3), [Davin Givhan](https://open.spotify.com/artist/5M4uSQjMDa2j96jhgzc5rc) | [Feed a Pigeon, Breed a Rat](https://open.spotify.com/album/1TCCFtSBaFIPX4FIznCZpH) | 2:23 |
-| 818 | [The Moat \(feat\. Shoko Igarashi\)](https://open.spotify.com/track/4PuFAwHZLfIzlX0KiDGw7Q) | [Perfect Angels](https://open.spotify.com/artist/4MhKmr86h9cgtmRisd5SE4), [Shoko Igarashi](https://open.spotify.com/artist/0rhogygCtWJLauB3rYvQsK) | [Exit from the Ultra\-World](https://open.spotify.com/album/5dmzc4dkA74g3ei6w7MbDN) | 2:22 |
-| 819 | [More Than Cords](https://open.spotify.com/track/2mPso14prg8dCEAKrEjFvR) | [Martyr Group](https://open.spotify.com/artist/23dOS1od9s4MesAPrMHhj2) | [Non\-Bloody Martyrdom](https://open.spotify.com/album/5W0aQfkHx1RWh20lyeC82R) | 2:19 |
+| 807 | [Cahokia](https://open.spotify.com/track/781baBciZsHt75pVTbpqoC) | [Greg Freeman](https://open.spotify.com/artist/7naOvlP3zuvwVn7hiSeGwJ) | [All Set The Bone](https://open.spotify.com/album/2uTMERh6Ta40fBW2aKTjtQ) | 4:32 |
+| 808 | [Spring \(Love Me\)](https://open.spotify.com/track/1Oonp882rxC4JEkLCfhUFL) | [2hollis](https://open.spotify.com/artist/72NhFAGG5Pt91VbheJeEPG) | [Pirouette](https://open.spotify.com/album/6TnYUZpDRbl6GiREL8Md4F) | 3:40 |
+| 809 | [Six Shot Morning](https://open.spotify.com/track/3GOOBbC0uedCdUQZfSrwOp) | [Fontaines D.C.](https://open.spotify.com/artist/3SXwqSqAoBz9WCI9PDQzY6) | [Dopamine Chamber](https://open.spotify.com/album/0JICUfSKOdGqzE9FJSrNci) | 4:56 |
+| 810 | [Life by the Hand](https://open.spotify.com/track/5v4Y9AlO9b05ForyzAWOSI) | [Vanishing Twin](https://open.spotify.com/artist/4idG41ELGGRKuiHLc3VLc5) | [Archives](https://open.spotify.com/album/4Ljv5I3EQtAZtSw0wZxkob) | 0:44 |
+| 811 | [No Soldier](https://open.spotify.com/track/0os3966pX6VV2Plye1CqQE) | [Alex Cameron](https://open.spotify.com/artist/6kGMx9MqwnbKR2EYvZvvrG) | [Late to Set](https://open.spotify.com/album/0qbSHm1NgNqr441POZacaa) | 3:34 |
+| 812 | [This Old Town](https://open.spotify.com/track/2EV7fjhWx7DTq6R2wCAwNu) | [Uncles](https://open.spotify.com/artist/1iOGH7OvP71LuP5BCJfS41) | [M4W](https://open.spotify.com/album/2AIneXt3SXtNgAtCujtZsF) | 4:56 |
+| 813 | [Deaf Dumb Dog](https://open.spotify.com/track/0geRWl6xR5TK8BsGo06sam) | [Uncles](https://open.spotify.com/artist/1iOGH7OvP71LuP5BCJfS41) | [Replacing Words With Other Words](https://open.spotify.com/album/07WxGvOnmIqJqRtppJ5e8o) | 5:06 |
+| 814 | [Before](https://open.spotify.com/track/25Wtmfe2ynuMZRj78tOSkz) | [Charlotte Cornfield](https://open.spotify.com/artist/59aqTTQGnvttJ4BCThaABZ) | [Hurts Like Hell](https://open.spotify.com/album/21IyvAnogGM9zfJYOShEBj) | 2:46 |
+| 815 | [Wasted On You](https://open.spotify.com/track/15WJWyrI3c6aRuvbYgMcKv) | [Andy Shauf](https://open.spotify.com/artist/5mFKYdmiYwNJTDtSzgFyQx) | [Norm](https://open.spotify.com/album/0TaN6TZg6BpT0lQNJAhGrC) | 3:36 |
+| 816 | [Starblind](https://open.spotify.com/track/62LIwyPj6QglvdWsTfxGSG) | [Zach Phillips](https://open.spotify.com/artist/4IMrFd3S6UGSpX6BJEYgQ3), [Davin Givhan](https://open.spotify.com/artist/5M4uSQjMDa2j96jhgzc5rc) | [Feed a Pigeon, Breed a Rat](https://open.spotify.com/album/1TCCFtSBaFIPX4FIznCZpH) | 2:23 |
+| 817 | [The Moat \(feat\. Shoko Igarashi\)](https://open.spotify.com/track/4PuFAwHZLfIzlX0KiDGw7Q) | [Perfect Angels](https://open.spotify.com/artist/4MhKmr86h9cgtmRisd5SE4), [Shoko Igarashi](https://open.spotify.com/artist/0rhogygCtWJLauB3rYvQsK) | [Exit from the Ultra\-World](https://open.spotify.com/album/5dmzc4dkA74g3ei6w7MbDN) | 2:22 |
+| 818 | [More Than Cords](https://open.spotify.com/track/2mPso14prg8dCEAKrEjFvR) | [Martyr Group](https://open.spotify.com/artist/23dOS1od9s4MesAPrMHhj2) | [Non\-Bloody Martyrdom](https://open.spotify.com/album/5W0aQfkHx1RWh20lyeC82R) | 2:19 |
 
-Snapshot ID: `AAAKGrKdL2nc4HqAwnS2XZI2AU0wEW07`
+Snapshot ID: `AAAKG63G62cW/7Xsb7QVB8PYIYpVA7Xl`

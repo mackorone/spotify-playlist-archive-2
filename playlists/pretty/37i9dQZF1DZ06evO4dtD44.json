@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 64418,
+  "num_followers": 64425,
   "original_name": "This Is Jo\u00e3o Gilberto",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "aw9fgAAAAAAaZev01GCn5BsgDvPnO+v/",
+  "snapshot_id": "axICgAAAAADIltk5oj8bZVmCZpY1uimN",
   "tracks": [
     {
       "added_at": null,
@@ -55,6 +55,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Chega de saudade by Jo\u00e3o Gilberto",
+        "url": "https://open.spotify.com/album/0qiXOkJRFqDLFppLNobKPG"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "duration_ms": 123386,
+      "name": "Chega de Saudade",
+      "url": "https://open.spotify.com/track/2TTDfPtov15ivnqIFjA6KQ"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Mestres da Mpb",
         "url": "https://open.spotify.com/album/1BhPF9HsYN397PY48XIuRt"
       },
@@ -75,22 +91,6 @@
       "duration_ms": 391866,
       "name": "Aquarela do Brasil (Participa\u00e7\u00e3o especial de Gilberto Gil e Caetano Veloso)",
       "url": "https://open.spotify.com/track/6K9LWxm740uE2m94xspjm6"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Chega de saudade by Jo\u00e3o Gilberto",
-        "url": "https://open.spotify.com/album/0qiXOkJRFqDLFppLNobKPG"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 123386,
-      "name": "Chega de Saudade",
-      "url": "https://open.spotify.com/track/2TTDfPtov15ivnqIFjA6KQ"
     },
     {
       "added_at": null,
@@ -135,22 +135,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Joao",
-        "url": "https://open.spotify.com/album/64nNH3zUc8rmxLu7235fSK"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 185506,
-      "name": "Sorriu Para Mim",
-      "url": "https://open.spotify.com/track/4fTmfK5efjGjADhAUAjgKl"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Chega de saudade by Jo\u00e3o Gilberto",
         "url": "https://open.spotify.com/album/0qiXOkJRFqDLFppLNobKPG"
       },
@@ -163,6 +147,22 @@
       "duration_ms": 118120,
       "name": "Desafinado",
       "url": "https://open.spotify.com/track/0GfWvzWhRGaImbsTKPvRQ1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Joao",
+        "url": "https://open.spotify.com/album/64nNH3zUc8rmxLu7235fSK"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "duration_ms": 185506,
+      "name": "Sorriu Para Mim",
+      "url": "https://open.spotify.com/track/4fTmfK5efjGjADhAUAjgKl"
     },
     {
       "added_at": null,
@@ -207,22 +207,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "O Amor, O Sorriso e a Flor (Ultimate Mix)",
-        "url": "https://open.spotify.com/album/31wFbkHhgPP1c8S3wYx7it"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 118361,
-      "name": "O Pato - Ultimate Mix",
-      "url": "https://open.spotify.com/track/5nHimcXKoQiJtKytX9Gx21"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Chega de saudade by Jo\u00e3o Gilberto",
         "url": "https://open.spotify.com/album/0qiXOkJRFqDLFppLNobKPG"
       },
@@ -235,6 +219,22 @@
       "duration_ms": 77346,
       "name": "Bim Bom",
       "url": "https://open.spotify.com/track/1A6KDZo2l03lUbPLgnN0Ls"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "O Amor, O Sorriso e a Flor (Ultimate Mix)",
+        "url": "https://open.spotify.com/album/31wFbkHhgPP1c8S3wYx7it"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "duration_ms": 118361,
+      "name": "O Pato - Ultimate Mix",
+      "url": "https://open.spotify.com/track/5nHimcXKoQiJtKytX9Gx21"
     },
     {
       "added_at": null,
@@ -551,8 +551,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "O Amor, O Sorriso e a Flor (Ultimate Mix)",
-        "url": "https://open.spotify.com/album/31wFbkHhgPP1c8S3wYx7it"
+        "name": "Joao",
+        "url": "https://open.spotify.com/album/64nNH3zUc8rmxLu7235fSK"
       },
       "artists": [
         {
@@ -560,9 +560,9 @@
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
         }
       ],
-      "duration_ms": 97359,
-      "name": "Samba de uma Nota S\u00f3 - Ultimate Mix",
-      "url": "https://open.spotify.com/track/7joZ2HZJxMLeT5Gpz3YYsR"
+      "duration_ms": 248000,
+      "name": "Eu Sambo Mesmo",
+      "url": "https://open.spotify.com/track/5Fx820lVuAT6bI3Dj5kfpk"
     },
     {
       "added_at": null,
@@ -607,8 +607,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Joao",
-        "url": "https://open.spotify.com/album/64nNH3zUc8rmxLu7235fSK"
+        "name": "O Amor, O Sorriso e a Flor (Ultimate Mix)",
+        "url": "https://open.spotify.com/album/31wFbkHhgPP1c8S3wYx7it"
       },
       "artists": [
         {
@@ -616,15 +616,15 @@
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
         }
       ],
-      "duration_ms": 248000,
-      "name": "Eu Sambo Mesmo",
-      "url": "https://open.spotify.com/track/5Fx820lVuAT6bI3Dj5kfpk"
+      "duration_ms": 97359,
+      "name": "Samba de uma Nota S\u00f3 - Ultimate Mix",
+      "url": "https://open.spotify.com/track/7joZ2HZJxMLeT5Gpz3YYsR"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Jo\u00e3o Gilberto",
-        "url": "https://open.spotify.com/album/5rFhRJLR6CDPSxwSPTONA4"
+        "name": "O Mito (Digital Edition)",
+        "url": "https://open.spotify.com/album/3ndWeWYOu0nzSgREN9mScv"
       },
       "artists": [
         {
@@ -632,9 +632,9 @@
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
         }
       ],
-      "duration_ms": 225071,
-      "name": "Falsa Baiana",
-      "url": "https://open.spotify.com/track/7nis0pALSkz4Tai1hJilet"
+      "duration_ms": 151040,
+      "name": "Voc\u00ea e Eu",
+      "url": "https://open.spotify.com/track/0LBeJsEwfKyfAFCHe1dmSr"
     },
     {
       "added_at": null,
@@ -651,6 +651,22 @@
       "duration_ms": 387133,
       "name": "Estate",
       "url": "https://open.spotify.com/track/55mCj2LMr3csP88djkFpPN"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Jo\u00e3o Gilberto",
+        "url": "https://open.spotify.com/album/5rFhRJLR6CDPSxwSPTONA4"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "duration_ms": 225071,
+      "name": "Falsa Baiana",
+      "url": "https://open.spotify.com/track/7nis0pALSkz4Tai1hJilet"
     },
     {
       "added_at": null,
@@ -731,6 +747,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Chega de saudade by Jo\u00e3o Gilberto",
+        "url": "https://open.spotify.com/album/0qiXOkJRFqDLFppLNobKPG"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "duration_ms": 107560,
+      "name": "Saudade F\u00eaz Um Samba",
+      "url": "https://open.spotify.com/track/2HB65gfPOVg8Nh2xD4hpIV"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Do the Bossa Nova",
         "url": "https://open.spotify.com/album/5ixHJ7BYhydHcI6QyOkipX"
       },
@@ -764,25 +796,9 @@
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
         }
       ],
-      "duration_ms": 151040,
-      "name": "Voc\u00ea e Eu",
-      "url": "https://open.spotify.com/track/0LBeJsEwfKyfAFCHe1dmSr"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Chega de saudade by Jo\u00e3o Gilberto",
-        "url": "https://open.spotify.com/album/0qiXOkJRFqDLFppLNobKPG"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 107560,
-      "name": "Saudade F\u00eaz Um Samba",
-      "url": "https://open.spotify.com/track/2HB65gfPOVg8Nh2xD4hpIV"
+      "duration_ms": 171546,
+      "name": "Coisa Mais Linda",
+      "url": "https://open.spotify.com/track/2EQXKBGTaFU29HLIiL7FCj"
     },
     {
       "added_at": null,
@@ -819,38 +835,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "O Mito (Digital Edition)",
-        "url": "https://open.spotify.com/album/3ndWeWYOu0nzSgREN9mScv"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 171546,
-      "name": "Coisa Mais Linda",
-      "url": "https://open.spotify.com/track/2EQXKBGTaFU29HLIiL7FCj"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Corcovado",
-        "url": "https://open.spotify.com/album/3VaF3JOXtiv2nGFTMydLza"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 118661,
-      "name": "Corcovado",
-      "url": "https://open.spotify.com/track/3fYeqensiAoHgs645ttWnK"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "In Tokyo",
         "url": "https://open.spotify.com/album/3h9Gwb6SajuppTujI3Rxlf"
       },
@@ -879,6 +863,22 @@
       "duration_ms": 126573,
       "name": "Brigas Nunca Mais",
       "url": "https://open.spotify.com/track/2e7rOjqAJYTJ12BN4uk53L"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Corcovado",
+        "url": "https://open.spotify.com/album/3VaF3JOXtiv2nGFTMydLza"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "duration_ms": 118661,
+      "name": "Corcovado",
+      "url": "https://open.spotify.com/track/3fYeqensiAoHgs645ttWnK"
     },
     {
       "added_at": null,

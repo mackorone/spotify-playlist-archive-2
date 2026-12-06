@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYV2Gh2QglGo.md) - [plain]
 
 > The home of Canadian country music\. Cover: Thelma & James
 
-[Spotify](https://open.spotify.com/user/spotify) - 84,584 likes - 200 songs - 10 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 84,588 likes - 200 songs - 10 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYV2Gh2QglGo.md) - [plain]
 | 36 | [You Won't Leave Me Tonight](https://open.spotify.com/track/2TTLYepZq6Jcs6QLfM7bJy) | [Lucas Mason](https://open.spotify.com/artist/1zZNBtF7Cqq8imxRyfV9Ra), [Olivia Johnston](https://open.spotify.com/artist/7fBYzwdt2vq1htEJRibGVq) | [You Won't Leave Me Tonight](https://open.spotify.com/album/6niGMkAJssI44wvjXC2M0T) | 3:11 |
 | 37 | [Outcast](https://open.spotify.com/track/531JT5v5NMAXtfa8oazztG) | [Kyle McKearney](https://open.spotify.com/artist/7sAGzb8R5byxD1U13npShz) | [Outcast](https://open.spotify.com/album/0l7eb4aBYTCFNgzu2Wf7mq) | 3:49 |
 | 38 | [Drown You Out](https://open.spotify.com/track/36Pw8AfKvc8klPFTjwRsEY) | [Ben Chase](https://open.spotify.com/artist/2bMHWpoZglVsTnIvnQ1RI0) | [Drown You Out](https://open.spotify.com/album/58GFQS6s4QwgLOfPaiRxJF) | 3:33 |
-| 39 | [Boots Or Hearts \(feat\. Owen Riegling\) \- 'It's A Good Life If You Don't Weaken' Original Cast Recording](https://open.spotify.com/track/2bchpzpoxdSU1raVgQcMmE) | ['It's A Good Life If You Don't Weaken' Original Cast](https://open.spotify.com/artist/44TNh3EziKQGhN9VJFvGiM), [The Tragically Hip](https://open.spotify.com/artist/0YMeriqrS3zgsX24nfY0F0), [Owen Riegling](https://open.spotify.com/artist/0FDlMMfT3tLEKM0QdEIHYu) | [It's A Good Life If You Don't Weaken \(Original Cast Recording\)](https://open.spotify.com/album/6omGKUjclc3fRwolyQJly5) | 3:29 |
+| 39 | [Boots Or Hearts \(feat\. Owen Riegling\) \- 'It's A Good Life If You Don't Weaken' Original Cast Recording](https://open.spotify.com/track/2bchpzpoxdSU1raVgQcMmE) | [Owen Riegling](https://open.spotify.com/artist/0FDlMMfT3tLEKM0QdEIHYu), ['It's A Good Life If You Don't Weaken' Original Cast](https://open.spotify.com/artist/44TNh3EziKQGhN9VJFvGiM), [The Tragically Hip](https://open.spotify.com/artist/0YMeriqrS3zgsX24nfY0F0) | [It's A Good Life If You Don't Weaken \(Original Cast Recording\)](https://open.spotify.com/album/6omGKUjclc3fRwolyQJly5) | 3:29 |
 | 40 | [Butter My Lover](https://open.spotify.com/track/1qHOvXNVPJucw4dCBY2H0D) | [The Dead South](https://open.spotify.com/artist/3HR1xtIsUefdFnkI1XHgeA) | [Butter My Lover](https://open.spotify.com/album/4sallK6PvSMYzgy0yht9ie) | 3:05 |
 | 41 | [Hi Ho Silverado](https://open.spotify.com/track/4tWJ4HIu2F8vRFpQcnSqJ4) | [The Washboard Union](https://open.spotify.com/artist/2YftJBwNPaJJMK5ORcHq8k) | [Verse 1](https://open.spotify.com/album/2a5gsuBHGv8DSJ4n2W7vnb) | 3:05 |
 | 42 | [Good Without You](https://open.spotify.com/track/5wDNtMjJAX72kbsP8c4wOj) | [Taylor\-Rae](https://open.spotify.com/artist/0DlnbmX0kuF1v8xzxxtqN8) | [Good Without You](https://open.spotify.com/album/7r7HRDbM3yq7tQXgCFn9FT) | 3:33 |

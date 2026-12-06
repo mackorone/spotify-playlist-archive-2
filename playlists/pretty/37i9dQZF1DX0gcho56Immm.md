@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0gcho56Immm.md) - [plain]
 
 > explore the alt\-sounds of Copenhagen and beyond 🌀 Cover: Erika de Casier
 
-[Spotify](https://open.spotify.com/user/spotify) - 101,972 likes - 203 songs - 11 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 101,992 likes - 203 songs - 11 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Whispers](https://open.spotify.com/track/4JQbBJYPjnQjqmTeuNb4VK) | [Erika de Casier](https://open.spotify.com/artist/1nIJEqPyIj5qutlgWNmQB0) | [Whispers](https://open.spotify.com/album/5Mo6eSAVWITxgvIjfAeLF7) | 3:44 |
 | 2 | [Can I Learn](https://open.spotify.com/track/2FN3wL34cNobx3DZjiyDUm) | [nikocorlin](https://open.spotify.com/artist/4eIb8b7I3OGJGnEacJgtXm) | [Can I Learn](https://open.spotify.com/album/4NXkfAiI0jh1Nx3FEuxar5) | 2:35 |
 | 3 | [KILLING GOD WITH COMPUTERS](https://open.spotify.com/track/45wasIhGDIplDfMXXAaiEJ) | [Grimes](https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab) | [爱](https://open.spotify.com/album/2Y8q8UKpgrmPGV8mFchvIj) | 3:17 |
-| 4 | [It's An Easy Way To Find](https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx) | [Soccer Committee](https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX), [Fergus Jones](https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO) | [belongs](https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx) | 4:14 |
+| 4 | [It's An Easy Way To Find](https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx) | [soccer Committee](https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX), [Fergus Jones](https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO) | [belongs](https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx) | 4:14 |
 | 5 | [Dare to talk](https://open.spotify.com/track/0vSovpy2oSbWg9z6hhj02h) | [Zoumer](https://open.spotify.com/artist/2gvZEOoUMIzYFrXeqMaALB) | [Dare to talk](https://open.spotify.com/album/7oFKuh1onKn1DaHb99sC6B) | 2:23 |
 | 6 | [Get free](https://open.spotify.com/track/3ZeOzHm3yk8oK6T6PXOsOr) | [julip](https://open.spotify.com/artist/7093KDv5fe6sYv66nUo7kK) | [DS\-1](https://open.spotify.com/album/7mL8QsQAG202pHGQSyMUKn) | 2:06 |
 | 7 | [the swirl ahead](https://open.spotify.com/track/0eBskPYrLquDh9TlLVVBgN) | [Oklou](https://open.spotify.com/artist/6fFcUOFcbjeIuEomuUthkw), [Rob](https://open.spotify.com/artist/08MbVpIfR68DibfHcDYaUe) | [the swirl ahead](https://open.spotify.com/album/4i2fObVc3bdNkfXSRye4DY) | 3:16 |

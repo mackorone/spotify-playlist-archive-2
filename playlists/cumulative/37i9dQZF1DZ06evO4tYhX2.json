@@ -758,6 +758,24 @@
     {
       "album": {
         "name": "Dios Es M\u00e1s Grande",
+        "url": "https://open.spotify.com/album/571W977ySOKZTELBcdGOyO"
+      },
+      "artists": [
+        {
+          "name": "Miel San Marcos",
+          "url": "https://open.spotify.com/artist/7zpvy5B9gb5KprNUzNCOEE"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 505559,
+      "name": "Dios Es M\u00e1s Grande",
+      "url": "https://open.spotify.com/track/48XfiBOZdO4EHqP4BoVvCz"
+    },
+    {
+      "album": {
+        "name": "Dios Es M\u00e1s Grande",
         "url": "https://open.spotify.com/album/76T2IpejzH8cRehny18FeY"
       },
       "artists": [
@@ -3386,7 +3404,7 @@
       ],
       "date_added": "2024-03-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 220105,
       "name": "\u00bfQui\u00e9n Dijo Miedo?",
       "url": "https://open.spotify.com/track/4uUQGZIXZXd6MHDxTjVgNT"

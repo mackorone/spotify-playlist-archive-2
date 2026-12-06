@@ -4,7 +4,7 @@
 
 > Henrique & Juliano e os artistas mais ouvidos no Brasil em 2026.
 
-302 songs - 15 hr 34 min
+302 songs - 15 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -237,7 +237,7 @@
 | [Quatro Semanas de Amor / Não Me Julgue / Do Meu Jeito \- Ao Vivo](https://open.spotify.com/track/2epQhTaZrZOOvHEEXP0Hy2) | [Wesley Safadão](https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa), [Zé Vaqueiro](https://open.spotify.com/artist/5K8Rmjmf4RZFffz94EmBRt) | [Bem\-Vindo ao Meu Mundo \- Forró & Vaquejada \(Ao Vivo\)](https://open.spotify.com/album/2cgUy966sjetpYuW3HXRx5) | 4:54 | 2025-12-03 | 2026-12-02 |
 | [Quem tá Pegando](https://open.spotify.com/track/6L2ule7uWSdh1qjcMO3vUD) | [Murilo Huff](https://open.spotify.com/artist/3hq7WoPJsrRP0KMSLhUgRz), [Wesley Safadão](https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa) | [Quem tá Pegando](https://open.spotify.com/album/5khAraskzd7fw9TQbR39PR) | 2:42 | 2023-11-29 | 2024-06-13 |
 | [Rainha da Finesse](https://open.spotify.com/track/0w7vodPWFEcuEYvWpbNbOu) | [WIU](https://open.spotify.com/artist/3MrDVzg7ZXaYMyQmbDInr7) | [Vagabundo de Luxo](https://open.spotify.com/album/4xemDx7QFi5hUSETm5auUv) | 2:46 | 2024-12-04 | 2025-12-04 |
-| [Ritmo Era Uma Vez](https://open.spotify.com/track/3GZfGZMwHkXFGTvRjCSXNb) | [MC VN Cria](https://open.spotify.com/artist/40LeQEFO0XM6PI09sYowjn), [MC BF](https://open.spotify.com/artist/6D8B4iuwUVhFmYRcT1c6Tu), [DJ Oreia 074](https://open.spotify.com/artist/4FJcBY7bvXlzYambU6Ic80), [Fortuna Music Group](https://open.spotify.com/artist/3Vb4HjLqPjzIkbh3OCMHDJ) | [Ritmo Era Uma Vez](https://open.spotify.com/album/6M7i6VHiHGliZGCROBYyYn) | 2:35 | 2026-12-02 |  |
+| [Ritmo Era Uma Vez](https://open.spotify.com/track/3GZfGZMwHkXFGTvRjCSXNb) | [MC VN Cria](https://open.spotify.com/artist/40LeQEFO0XM6PI09sYowjn), [MC BF](https://open.spotify.com/artist/6D8B4iuwUVhFmYRcT1c6Tu), [DJ Oreia 074](https://open.spotify.com/artist/4FJcBY7bvXlzYambU6Ic80), [Fortuna Music Group](https://open.spotify.com/artist/3Vb4HjLqPjzIkbh3OCMHDJ) | [Ritmo Era Uma Vez](https://open.spotify.com/album/6M7i6VHiHGliZGCROBYyYn) | 2:39 | 2026-12-02 |  |
 | [Romance \- Ao Vivo](https://open.spotify.com/track/2bjUb6brYmvOXkMboRENLa) | [Humberto & Ronaldo](https://open.spotify.com/artist/1zEo6Fk1iaaOYFlFPBHCFn), [Jorge e Mateus](https://open.spotify.com/artist/1lzREd5d4Pmn5vDGsdCFY9) | [Romance \(Ao Vivo\)](https://open.spotify.com/album/0jemMwovqYNCf9jZWgmEhZ) | 3:02 | 2026-12-02 |  |
 | [Rua \- Ao Vivo em Bahamas](https://open.spotify.com/track/4aFZiSRqkxC5sIbSDMWBE5) | [Wesley Safadão](https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa) | [Rua \(Ao Vivo em Bahamas\)](https://open.spotify.com/album/4Hw3MhjC2hg8bPc9eNhvJ5) | 2:48 | 2023-11-29 | 2023-12-14 |
 | [Sagrado Profano](https://open.spotify.com/track/7ldcYtMOjtX1eFVEYzj2kJ) | [Luísa Sonza](https://open.spotify.com/artist/4PzYKhC14sTJNEr0dzoo0d), [KayBlack](https://open.spotify.com/artist/2h5Ha0ZiMFmOQD3iYcSXsy) | [Escândalo Íntimo](https://open.spotify.com/album/39nlfd4MoNcVGgvx64Opnt) | 3:16 | 2024-12-04 | 2025-12-04 |

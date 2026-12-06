@@ -1214,7 +1214,7 @@
       ],
       "date_added": "2021-12-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 207253,
       "name": "O Christmas Tree (feat. Count Basie Big Band)",
       "url": "https://open.spotify.com/track/2VsCE6ui7N4IRzGIGT7Di8"
@@ -1254,6 +1254,28 @@
       "duration_ms": 290640,
       "name": "O Holy Night",
       "url": "https://open.spotify.com/track/2aQkTUbJUHk3F6nMipZLbz"
+    },
+    {
+      "album": {
+        "name": "Merry Christmas (with Percy Faith & His Orchestra)",
+        "url": "https://open.spotify.com/album/3pHNZvjNOHJX8G9Y0OmIzG"
+      },
+      "artists": [
+        {
+          "name": "Johnny Mathis",
+          "url": "https://open.spotify.com/artist/21LGsW7bziR4Ledx7WZ1Wf"
+        },
+        {
+          "name": "Percy Faith & His Orchestra",
+          "url": "https://open.spotify.com/artist/24DQLSng7bKZD4GXLIaQbv"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 275821,
+      "name": "O Holy Night (with Percy Faith & His Orchestra)",
+      "url": "https://open.spotify.com/track/7D8XMM33yj5Gpgkcf1nYPL"
     },
     {
       "album": {

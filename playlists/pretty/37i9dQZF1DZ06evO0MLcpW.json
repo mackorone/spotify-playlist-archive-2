@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 678487,
+  "num_followers": 678514,
   "original_name": "This Is Aventura",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axCxAAAAAAAsQLIMGpCB3iZUKeYP/nOj",
+  "snapshot_id": "axICgAAAAADLbHoho+s4VGQD0kIbxyN8",
   "tracks": [
     {
       "added_at": null,
@@ -659,6 +659,26 @@
       "duration_ms": 245040,
       "name": "Alexandra",
       "url": "https://open.spotify.com/track/5KGRgP2TIoQy5JGi5MFm7Z"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Kings of Bachata: Sold Out at Madison Square Garden (Live)",
+        "url": "https://open.spotify.com/album/3dYWBu4JKmTQ4WgsRUchkL"
+      },
+      "artists": [
+        {
+          "name": "Miri Ben-Ari",
+          "url": "https://open.spotify.com/artist/7i0Z1tzWVamskO8eLnZ3Kx"
+        },
+        {
+          "name": "Aventura",
+          "url": "https://open.spotify.com/artist/1qto4hHid1P71emI6Fd8xi"
+        }
+      ],
+      "duration_ms": 273253,
+      "name": "Jos\u00e9 - Live",
+      "url": "https://open.spotify.com/track/5cz5ZtLb7AzAheMV2GZApP"
     },
     {
       "added_at": null,

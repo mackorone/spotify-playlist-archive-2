@@ -1232,7 +1232,7 @@
       ],
       "date_added": "2026-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-06",
       "duration_ms": 349187,
       "name": "Encuentro Glorioso",
       "url": "https://open.spotify.com/track/1J8nUS0I6OiW54SG4syUzO"
@@ -1980,6 +1980,24 @@
       "duration_ms": 190056,
       "name": "Mejores Tiempos",
       "url": "https://open.spotify.com/track/2mxkTXQqJWpuAo0oZPhcQh"
+    },
+    {
+      "album": {
+        "name": "Mejores Tiempos",
+        "url": "https://open.spotify.com/album/0t4uDmi3tjEIaZmrwIVu1j"
+      },
+      "artists": [
+        {
+          "name": "Generaci\u00f3n 12",
+          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190080,
+      "name": "Mejores Tiempos",
+      "url": "https://open.spotify.com/track/1YVSHw37EOurrIZ3zdqVY2"
     },
     {
       "album": {
