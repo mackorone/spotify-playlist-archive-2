@@ -1,6 +1,6 @@
 {
   "description": "All your favourite holiday jazz classics for your christmas dinner party.",
-  "num_followers": 143240,
+  "num_followers": 143340,
   "original_name": "Jazzy Christmas Dinner",
   "owner": {
     "name": "Spotify",
@@ -255,6 +255,22 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
+        "name": "A December Dream",
+        "url": "https://open.spotify.com/album/7vr14mFSBoe0JEuKiKQdZH"
+      },
+      "artists": [
+        {
+          "name": "Eternal Time Trio",
+          "url": "https://open.spotify.com/artist/7Db24rMZl5sv7EQL5CP988"
+        }
+      ],
+      "duration_ms": 152424,
+      "name": "A December Dream",
+      "url": "https://open.spotify.com/track/3wWurMX9uyG7SA8mXkYx33"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
         "name": "A Christmas Feeling",
         "url": "https://open.spotify.com/album/65h1sbXFjZCaVuTQMfkZeF"
       },
@@ -283,22 +299,6 @@
       "duration_ms": 186590,
       "name": "O come all ye faithful",
       "url": "https://open.spotify.com/track/4UgEfUpPFhMAQKbH9ewEog"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
-        "name": "A December Dream",
-        "url": "https://open.spotify.com/album/7vr14mFSBoe0JEuKiKQdZH"
-      },
-      "artists": [
-        {
-          "name": "Eternal Time Trio",
-          "url": "https://open.spotify.com/artist/7Db24rMZl5sv7EQL5CP988"
-        }
-      ],
-      "duration_ms": 152424,
-      "name": "A December Dream",
-      "url": "https://open.spotify.com/track/3wWurMX9uyG7SA8mXkYx33"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -527,22 +527,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Once in Royal David's City",
-        "url": "https://open.spotify.com/album/5dDT9Nh3MCITsacmvIv6lp"
-      },
-      "artists": [
-        {
-          "name": "Red Brick Lane",
-          "url": "https://open.spotify.com/artist/2zw8MpGMCASv0YfeAuUUzJ"
-        }
-      ],
-      "duration_ms": 165225,
-      "name": "Once in Royal David's City",
-      "url": "https://open.spotify.com/track/68ugUmH1wjIN0vCR98sC7G"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "What Are You Doing New Years Eve",
         "url": "https://open.spotify.com/album/4ZeUwxj3422C87PXMN8ajR"
       },
@@ -559,6 +543,22 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
+        "name": "Once in Royal David's City",
+        "url": "https://open.spotify.com/album/5dDT9Nh3MCITsacmvIv6lp"
+      },
+      "artists": [
+        {
+          "name": "Red Brick Lane",
+          "url": "https://open.spotify.com/artist/2zw8MpGMCASv0YfeAuUUzJ"
+        }
+      ],
+      "duration_ms": 165225,
+      "name": "Once in Royal David's City",
+      "url": "https://open.spotify.com/track/68ugUmH1wjIN0vCR98sC7G"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
         "name": "Jingle Bell Rock",
         "url": "https://open.spotify.com/album/7tgNFofwM5Vc81t3fF6m8r"
       },
@@ -571,6 +571,26 @@
       "duration_ms": 154242,
       "name": "Jingle Bell Rock",
       "url": "https://open.spotify.com/track/6Ii4dVFX3MyZiroqSHQjJf"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "A Swingin' Christmas (feat. Count Basie Big Band)",
+        "url": "https://open.spotify.com/album/5XwXBRHD4t7yKAHY5Smb8j"
+      },
+      "artists": [
+        {
+          "name": "Tony Bennett",
+          "url": "https://open.spotify.com/artist/2lolQgalUvZDfp5vvVtTYV"
+        },
+        {
+          "name": "Count Basie Big Band",
+          "url": "https://open.spotify.com/artist/5OBN8AfE5Rv0K9lbAg16cO"
+        }
+      ],
+      "duration_ms": 195106,
+      "name": "Silver Bells (feat. Count Basie Big Band)",
+      "url": "https://open.spotify.com/track/3IFdgovo2BeNChD2DWBh7H"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -607,22 +627,18 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "A Swingin' Christmas (feat. Count Basie Big Band)",
-        "url": "https://open.spotify.com/album/5XwXBRHD4t7yKAHY5Smb8j"
+        "name": "Bing Crosby - Christmas Classics",
+        "url": "https://open.spotify.com/album/3My4DXwRjAS5HXontsJx1A"
       },
       "artists": [
         {
-          "name": "Tony Bennett",
-          "url": "https://open.spotify.com/artist/2lolQgalUvZDfp5vvVtTYV"
-        },
-        {
-          "name": "Count Basie Big Band",
-          "url": "https://open.spotify.com/artist/5OBN8AfE5Rv0K9lbAg16cO"
+          "name": "Bing Crosby",
+          "url": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
         }
       ],
-      "duration_ms": 195106,
-      "name": "Silver Bells (feat. Count Basie Big Band)",
-      "url": "https://open.spotify.com/track/3IFdgovo2BeNChD2DWBh7H"
+      "duration_ms": 115266,
+      "name": "I Wish You A Merry Christmas - Remastered 2006",
+      "url": "https://open.spotify.com/track/26hUXfKoJYkAMK07nW2dzQ"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -659,22 +675,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Bing Crosby - Christmas Classics",
-        "url": "https://open.spotify.com/album/3My4DXwRjAS5HXontsJx1A"
-      },
-      "artists": [
-        {
-          "name": "Bing Crosby",
-          "url": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
-        }
-      ],
-      "duration_ms": 115266,
-      "name": "I Wish You A Merry Christmas - Remastered 2006",
-      "url": "https://open.spotify.com/track/26hUXfKoJYkAMK07nW2dzQ"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "The Christmas Tarte",
         "url": "https://open.spotify.com/album/0amWZX4oYh5a7oJ9d486U9"
       },
@@ -691,22 +691,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "The Boar's Head Carol",
-        "url": "https://open.spotify.com/album/6KMnu9pR2hmYwBP3kDClYb"
-      },
-      "artists": [
-        {
-          "name": "Trio Serena",
-          "url": "https://open.spotify.com/artist/0rdaxUS2UanmnFN66x4Y8Z"
-        }
-      ],
-      "duration_ms": 199315,
-      "name": "The Boar's Head Carol",
-      "url": "https://open.spotify.com/track/76MGFBv1q0lxsEE6p1Is7t"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "Ultimate Christmas",
         "url": "https://open.spotify.com/album/1gCLWt3kXk5kNTZdsx6P8a"
       },
@@ -719,6 +703,22 @@
       "duration_ms": 172000,
       "name": "It Came Upon A Midnight Clear",
       "url": "https://open.spotify.com/track/55YzKJipEDxzduTSrAWtMj"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "The Boar's Head Carol",
+        "url": "https://open.spotify.com/album/6KMnu9pR2hmYwBP3kDClYb"
+      },
+      "artists": [
+        {
+          "name": "Trio Serena",
+          "url": "https://open.spotify.com/artist/0rdaxUS2UanmnFN66x4Y8Z"
+        }
+      ],
+      "duration_ms": 199315,
+      "name": "The Boar's Head Carol",
+      "url": "https://open.spotify.com/track/76MGFBv1q0lxsEE6p1Is7t"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1015,22 +1015,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "God Rest Ye, Merry Gentlemen",
-        "url": "https://open.spotify.com/album/4YL35s4guMbT7Sfn696Rny"
-      },
-      "artists": [
-        {
-          "name": "Rossdale Junction",
-          "url": "https://open.spotify.com/artist/07lLIhOAtuwjGaZ0goh3iO"
-        }
-      ],
-      "duration_ms": 120061,
-      "name": "God Rest Ye, Merry Gentlemen",
-      "url": "https://open.spotify.com/track/4uTqFlXMoLOn8qbc50Ib5d"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "Ella Wishes You A Swinging Christmas (Expanded Edition)",
         "url": "https://open.spotify.com/album/2UhPCUgK2IGUrg7lIvMYfb"
       },
@@ -1059,6 +1043,22 @@
       "duration_ms": 264360,
       "name": "Santa Claus Is Coming To Town",
       "url": "https://open.spotify.com/track/5JfaOWtjZp3blXwvExWtjl"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "God Rest Ye, Merry Gentlemen",
+        "url": "https://open.spotify.com/album/4YL35s4guMbT7Sfn696Rny"
+      },
+      "artists": [
+        {
+          "name": "Rossdale Junction",
+          "url": "https://open.spotify.com/artist/07lLIhOAtuwjGaZ0goh3iO"
+        }
+      ],
+      "duration_ms": 120061,
+      "name": "God Rest Ye, Merry Gentlemen",
+      "url": "https://open.spotify.com/track/4uTqFlXMoLOn8qbc50Ib5d"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1143,38 +1143,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Do you hear what I hear",
-        "url": "https://open.spotify.com/album/0SXTCFp6pNWWHv3OgZl4w5"
-      },
-      "artists": [
-        {
-          "name": "Norberg",
-          "url": "https://open.spotify.com/artist/4clALHmaxBpsJ0aWHb3Rdy"
-        }
-      ],
-      "duration_ms": 128886,
-      "name": "Do you hear what I hear",
-      "url": "https://open.spotify.com/track/6vjR177b1q4PVztpoOssHM"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
-        "name": "Give love on christmas day",
-        "url": "https://open.spotify.com/album/5JcVL1T06yF9q8CoEsGBM4"
-      },
-      "artists": [
-        {
-          "name": "Holborns",
-          "url": "https://open.spotify.com/artist/2gC8FqAcOqWElBDNVIHbRm"
-        }
-      ],
-      "duration_ms": 201431,
-      "name": "Give love on christmas day",
-      "url": "https://open.spotify.com/track/0dSzcKjA1PWamU3iokaKBc"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "The Christmas Song",
         "url": "https://open.spotify.com/album/1nHulRk2NK7CFmJ4SZCH6I"
       },
@@ -1191,18 +1159,18 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Silver Bells",
-        "url": "https://open.spotify.com/album/5hTWeCX4XFKNB34Ch6W6oq"
+        "name": "Do you hear what I hear",
+        "url": "https://open.spotify.com/album/0SXTCFp6pNWWHv3OgZl4w5"
       },
       "artists": [
         {
-          "name": "Luke Marantz Trio",
-          "url": "https://open.spotify.com/artist/6skWyJ0S6yQ2bKBQb1klxo"
+          "name": "Norberg",
+          "url": "https://open.spotify.com/artist/4clALHmaxBpsJ0aWHb3Rdy"
         }
       ],
-      "duration_ms": 200124,
-      "name": "Grandma Got Run Over By A Reindeer",
-      "url": "https://open.spotify.com/track/6YlfwPv17X9gr6K22dR3QY"
+      "duration_ms": 128886,
+      "name": "Do you hear what I hear",
+      "url": "https://open.spotify.com/track/6vjR177b1q4PVztpoOssHM"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1223,6 +1191,22 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
+        "name": "Give love on christmas day",
+        "url": "https://open.spotify.com/album/5JcVL1T06yF9q8CoEsGBM4"
+      },
+      "artists": [
+        {
+          "name": "Holborns",
+          "url": "https://open.spotify.com/artist/2gC8FqAcOqWElBDNVIHbRm"
+        }
+      ],
+      "duration_ms": 201431,
+      "name": "Give love on christmas day",
+      "url": "https://open.spotify.com/track/0dSzcKjA1PWamU3iokaKBc"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
         "name": "Winter Serenade",
         "url": "https://open.spotify.com/album/6xvffKzCHUeklqySxTdK7V"
       },
@@ -1239,18 +1223,18 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Little Drummer Boy",
-        "url": "https://open.spotify.com/album/2LheEqGdlCtcbCTvPZOQtG"
+        "name": "Silver Bells",
+        "url": "https://open.spotify.com/album/5hTWeCX4XFKNB34Ch6W6oq"
       },
       "artists": [
         {
-          "name": "Bill Parker",
-          "url": "https://open.spotify.com/artist/58mMPpww20oJW8J0UZ3frj"
+          "name": "Luke Marantz Trio",
+          "url": "https://open.spotify.com/artist/6skWyJ0S6yQ2bKBQb1klxo"
         }
       ],
-      "duration_ms": 180517,
-      "name": "Little Drummer Boy",
-      "url": "https://open.spotify.com/track/4YKOgDDwKW2lrbwrvqFcVI"
+      "duration_ms": 200124,
+      "name": "Grandma Got Run Over By A Reindeer",
+      "url": "https://open.spotify.com/track/6YlfwPv17X9gr6K22dR3QY"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1271,6 +1255,22 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
+        "name": "Little Drummer Boy",
+        "url": "https://open.spotify.com/album/2LheEqGdlCtcbCTvPZOQtG"
+      },
+      "artists": [
+        {
+          "name": "Bill Parker",
+          "url": "https://open.spotify.com/artist/58mMPpww20oJW8J0UZ3frj"
+        }
+      ],
+      "duration_ms": 180517,
+      "name": "Little Drummer Boy",
+      "url": "https://open.spotify.com/track/4YKOgDDwKW2lrbwrvqFcVI"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
         "name": "Away In a Manger",
         "url": "https://open.spotify.com/album/0zMvwS3xk4yzILsWST0dZ5"
       },
@@ -1283,6 +1283,22 @@
       "duration_ms": 69541,
       "name": "Away In a Manger",
       "url": "https://open.spotify.com/track/2GRvpoXLoxOiu88ME6YX6y"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "a cozy christmas",
+        "url": "https://open.spotify.com/album/7rA2UGd6OBHpGkyNdMezhF"
+      },
+      "artists": [
+        {
+          "name": "aron!",
+          "url": "https://open.spotify.com/artist/5rCTkyHZUIUcPwKwIz8YOg"
+        }
+      ],
+      "duration_ms": 200222,
+      "name": "mistletoe and holly",
+      "url": "https://open.spotify.com/track/6SlBPzOtfq7MttLxLOM1EO"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1319,22 +1335,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "a cozy christmas",
-        "url": "https://open.spotify.com/album/7rA2UGd6OBHpGkyNdMezhF"
-      },
-      "artists": [
-        {
-          "name": "aron!",
-          "url": "https://open.spotify.com/artist/5rCTkyHZUIUcPwKwIz8YOg"
-        }
-      ],
-      "duration_ms": 200222,
-      "name": "mistletoe and holly",
-      "url": "https://open.spotify.com/track/6SlBPzOtfq7MttLxLOM1EO"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "That Christmas Feel",
         "url": "https://open.spotify.com/album/1eRIaiBeErayP8Cfve02kJ"
       },
@@ -1367,38 +1367,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Winter Romance",
-        "url": "https://open.spotify.com/album/1szFel7JNQRqtY3oFeTltQ"
-      },
-      "artists": [
-        {
-          "name": "Stella Cole",
-          "url": "https://open.spotify.com/artist/1JV6ZltofPUo3j5CTALYRR"
-        }
-      ],
-      "duration_ms": 150574,
-      "name": "Winter Romance",
-      "url": "https://open.spotify.com/track/2ZZ4sobk5gWWHJgAMIXt7A"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
-        "name": "The Night Before Christmas",
-        "url": "https://open.spotify.com/album/17h2pP4o8KoCOoFpS4IDy7"
-      },
-      "artists": [
-        {
-          "name": "Greenwich Quartet",
-          "url": "https://open.spotify.com/artist/0WfKXLxFT8BbognJ98vMlh"
-        }
-      ],
-      "duration_ms": 218110,
-      "name": "The Night Before Christmas",
-      "url": "https://open.spotify.com/track/4aFHfT8vtA7DCamwvh1Rad"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "Christmas Is\u2026",
         "url": "https://open.spotify.com/album/4lDNpF4lVOsq1hyrKJN59L"
       },
@@ -1415,6 +1383,22 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
+        "name": "Winter Romance",
+        "url": "https://open.spotify.com/album/1szFel7JNQRqtY3oFeTltQ"
+      },
+      "artists": [
+        {
+          "name": "Stella Cole",
+          "url": "https://open.spotify.com/artist/1JV6ZltofPUo3j5CTALYRR"
+        }
+      ],
+      "duration_ms": 150574,
+      "name": "Winter Romance",
+      "url": "https://open.spotify.com/track/2ZZ4sobk5gWWHJgAMIXt7A"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
         "name": "Jingle Bells",
         "url": "https://open.spotify.com/album/5QiRNuqANTMFeKdznWLy7o"
       },
@@ -1427,6 +1411,22 @@
       "duration_ms": 88172,
       "name": "Joy to the World",
       "url": "https://open.spotify.com/track/5xKtM3Y9NrT5VeoVxrAerk"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "The Night Before Christmas",
+        "url": "https://open.spotify.com/album/17h2pP4o8KoCOoFpS4IDy7"
+      },
+      "artists": [
+        {
+          "name": "Greenwich Quartet",
+          "url": "https://open.spotify.com/artist/0WfKXLxFT8BbognJ98vMlh"
+        }
+      ],
+      "duration_ms": 218110,
+      "name": "The Night Before Christmas",
+      "url": "https://open.spotify.com/track/4aFHfT8vtA7DCamwvh1Rad"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1519,22 +1519,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "Reflections III Christmas",
-        "url": "https://open.spotify.com/album/1fxObqAQsE5iz2lEWQwrL6"
-      },
-      "artists": [
-        {
-          "name": "Sissel",
-          "url": "https://open.spotify.com/artist/2jaOpr7Go1avixlg1lfJOb"
-        }
-      ],
-      "duration_ms": 213889,
-      "name": "Make Me a Present of You",
-      "url": "https://open.spotify.com/track/09MXanUedyI3MBy3KXHxrk"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "All That Glitters",
         "url": "https://open.spotify.com/album/5WEhtvqTyHk5GGTToRQYzm"
       },
@@ -1551,6 +1535,22 @@
       "duration_ms": 199006,
       "name": "All That Glitters",
       "url": "https://open.spotify.com/track/7K9H3ZyzAxl7cffJjyt4da"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "Reflections III Christmas",
+        "url": "https://open.spotify.com/album/1fxObqAQsE5iz2lEWQwrL6"
+      },
+      "artists": [
+        {
+          "name": "Sissel",
+          "url": "https://open.spotify.com/artist/2jaOpr7Go1avixlg1lfJOb"
+        }
+      ],
+      "duration_ms": 213889,
+      "name": "Make Me a Present of You",
+      "url": "https://open.spotify.com/track/09MXanUedyI3MBy3KXHxrk"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1639,22 +1639,6 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
-        "name": "When My Heart Finds Christmas",
-        "url": "https://open.spotify.com/album/1puRIKtM4c4aDpUNJNtyn4"
-      },
-      "artists": [
-        {
-          "name": "Harry Connick, Jr.",
-          "url": "https://open.spotify.com/artist/6u17YlWtW4oqFF5Hn9UU79"
-        }
-      ],
-      "duration_ms": 220760,
-      "name": "Sleigh Ride",
-      "url": "https://open.spotify.com/track/7Ez9zlZuyvEo2iiRvOSDnd"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
         "name": "A Very Swingin\u2019 Basie Christmas!",
         "url": "https://open.spotify.com/album/2YeKSxPeuQYiml0g6pzn7S"
       },
@@ -1667,6 +1651,22 @@
       "duration_ms": 204600,
       "name": "Silent Night",
       "url": "https://open.spotify.com/track/2NvbRCk08L3clDF9BqVtEo"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
+        "name": "When My Heart Finds Christmas",
+        "url": "https://open.spotify.com/album/1puRIKtM4c4aDpUNJNtyn4"
+      },
+      "artists": [
+        {
+          "name": "Harry Connick, Jr.",
+          "url": "https://open.spotify.com/artist/6u17YlWtW4oqFF5Hn9UU79"
+        }
+      ],
+      "duration_ms": 220760,
+      "name": "Sleigh Ride",
+      "url": "https://open.spotify.com/track/7Ez9zlZuyvEo2iiRvOSDnd"
     },
     {
       "added_at": "2026-12-04 09:12:28",
@@ -1743,6 +1743,22 @@
     {
       "added_at": "2026-12-04 09:12:28",
       "album": {
+        "name": "december",
+        "url": "https://open.spotify.com/album/2QWcwhCfH6igqaPlMwC20w"
+      },
+      "artists": [
+        {
+          "name": "Richard Cortez",
+          "url": "https://open.spotify.com/artist/1a2UhBSkoQW9aWceDP6RF4"
+        }
+      ],
+      "duration_ms": 145382,
+      "name": "december",
+      "url": "https://open.spotify.com/track/6NcaNK0G8vtXE9NM3TS3VI"
+    },
+    {
+      "added_at": "2026-12-04 09:12:28",
+      "album": {
         "name": "Hark! The Herald Angels Sing",
         "url": "https://open.spotify.com/album/3wP0qYEVSwTpxpFtuAyUko"
       },
@@ -1803,22 +1819,6 @@
       "duration_ms": 152101,
       "name": "Happy Xmas",
       "url": "https://open.spotify.com/track/4Be9ytN4YwdiRwZMldKqzo"
-    },
-    {
-      "added_at": "2026-12-04 09:12:28",
-      "album": {
-        "name": "december",
-        "url": "https://open.spotify.com/album/2QWcwhCfH6igqaPlMwC20w"
-      },
-      "artists": [
-        {
-          "name": "Richard Cortez",
-          "url": "https://open.spotify.com/artist/1a2UhBSkoQW9aWceDP6RF4"
-        }
-      ],
-      "duration_ms": 145382,
-      "name": "december",
-      "url": "https://open.spotify.com/track/6NcaNK0G8vtXE9NM3TS3VI"
     },
     {
       "added_at": "2026-12-04 09:12:28",

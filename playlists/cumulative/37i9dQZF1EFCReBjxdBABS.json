@@ -131,6 +131,24 @@
     },
     {
       "album": {
+        "name": "As Long As You're Happy",
+        "url": "https://open.spotify.com/album/2HdxLx9NRfJMp0aePJjG2w"
+      },
+      "artists": [
+        {
+          "name": "Priscilla Block",
+          "url": "https://open.spotify.com/artist/6BpvASijzSWj7gnZD4Dvf1"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179606,
+      "name": "As Long As You're Happy",
+      "url": "https://open.spotify.com/track/5koipmP016Xoeol7cWKAn8"
+    },
+    {
+      "album": {
         "name": "NATE SMITH (DELUXE)",
         "url": "https://open.spotify.com/album/2WSeZEFsZKPJQ09abZCIaz"
       },

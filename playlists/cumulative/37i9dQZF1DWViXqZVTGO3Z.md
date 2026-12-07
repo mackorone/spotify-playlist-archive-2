@@ -4,7 +4,7 @@
 
 > Get in the Christmas spirit while listening to some of your favorite Christian artists sing and celebrate the birth of Jesus\. Cover: Lauren Daigle
 
-566 songs - 1 day 12 hr 44 min
+567 songs - 1 day 12 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -510,7 +510,8 @@
 | [The Manger To The Cross](https://open.spotify.com/track/2DpJlLdB1erhcqBSePsNKh) | [Chris Tomlin](https://open.spotify.com/artist/6pRi6EIPXz4QJEOEsBaA0m) | [Good News Of Great Joy \(Christmas Songs Of Worship\)](https://open.spotify.com/album/5K7Q4HBRv7qvhMSiskJ2B6) | 3:46 | 2026-11-25 |  |
 | [The Night Before Christmas](https://open.spotify.com/track/5cHDEz4PT3UtZtWAqKd4JS) | [Brandon Heath](https://open.spotify.com/artist/0W7wIkmxoGQbnZYn2z2sLj) | [The Night Before Christmas](https://open.spotify.com/album/7Bav4cBa9NbIYLT3t7cKT8) | 3:40 | 2021-12-11 | 2024-08-01 |
 | [The One](https://open.spotify.com/track/4eTJECZAqZU9pfoB3JNwoF) | [Michael W\. Smith](https://open.spotify.com/artist/5aBxFPaaGk9204ssHUvXWN) | [Every Christmas](https://open.spotify.com/album/417JYo0idxISlugwKE4fsb) | 3:53 | 2023-11-03 |  |
-| [The One We’ve Waited For \(God Rest Ye Merry Gentlemen\)](https://open.spotify.com/track/6HKrAqwF5H6mGXeIsi891E) | [The Band JAREN](https://open.spotify.com/artist/41z8g885N9Yip6AGuV5TGX) | [The One We’ve Waited For \(God Rest Ye Merry Gentlemen\)](https://open.spotify.com/album/5mvz4NoOwk9XWe1ZCZV0d9) | 3:53 | 2024-10-27 |  |
+| [The One We've Waited For \(God Rest Ye Merry Gentlemen\)](https://open.spotify.com/track/7uDIvb4qWLGjEBOchFSKJY) | [The Band JAREN](https://open.spotify.com/artist/41z8g885N9Yip6AGuV5TGX) | [O Holy Night](https://open.spotify.com/album/0sJk7c7zlLy70EapmU2kxE) | 3:53 | 2026-11-27 |  |
+| [The One We’ve Waited For \(God Rest Ye Merry Gentlemen\)](https://open.spotify.com/track/6HKrAqwF5H6mGXeIsi891E) | [The Band JAREN](https://open.spotify.com/artist/41z8g885N9Yip6AGuV5TGX) | [The One We’ve Waited For \(God Rest Ye Merry Gentlemen\)](https://open.spotify.com/album/5mvz4NoOwk9XWe1ZCZV0d9) | 3:53 | 2024-10-27 | 2026-12-07 |
 | [The Prayer](https://open.spotify.com/track/4UcdqtJDDSYToxtsBZzkFX) | [Pentatonix](https://open.spotify.com/artist/26AHtbjWKiwYzsoGoUZq53) | [Evergreen](https://open.spotify.com/album/7HgVH7ChzqayHdf1eAi9c1) | 4:21 | 2021-12-11 | 2024-08-01 |
 | [The Savior Has Come](https://open.spotify.com/track/4iUibNFaI9UlpPwvKz7Owv) | [Bryan Andrew Wilson](https://open.spotify.com/artist/1QgAQ6qXAMN1Gkxk0AEy7i), [Rebirth Brass Band](https://open.spotify.com/artist/6p9Qy71KocWwjmpUcHUTda) | [The Savior Has Come](https://open.spotify.com/album/5eA6HtNJjujr5yJP79u8Jq) | 3:42 | 2024-12-13 | 2025-11-06 |
 | [The Saviour Is Here](https://open.spotify.com/track/2cqV7UbShPiNITl9UsKJzQ) | [ICF Worship](https://open.spotify.com/artist/0uw5aNQFG4WgdsqkElEHrW), [Dominik Laim](https://open.spotify.com/artist/0udPC7cUyylgH64F092xPd) | [The Saviour Is Here](https://open.spotify.com/album/7LJ2alYjOWnQhE3M9weeZQ) | 4:16 | 2022-12-11 | 2025-11-09 |

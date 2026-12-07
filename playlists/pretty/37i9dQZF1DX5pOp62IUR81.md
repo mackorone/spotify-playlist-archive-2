@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5pOp62IUR81.md) - [plain]
 
 > Doomsday is coming\. Listen to your favorite Marvel themes and get ready for Avengers: Doomsday in theaters soon.
 
-[Spotify](https://open.spotify.com/user/spotify) - 206,099 likes - 82 songs - 3 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 206,313 likes - 82 songs - 3 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

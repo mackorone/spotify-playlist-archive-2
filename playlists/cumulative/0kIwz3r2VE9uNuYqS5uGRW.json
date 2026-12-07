@@ -489,6 +489,24 @@
     },
     {
       "album": {
+        "name": "Bad Intentions",
+        "url": "https://open.spotify.com/album/0uELqnzYHqJBaypjELGfWm"
+      },
+      "artists": [
+        {
+          "name": "KEL\u00d2",
+          "url": "https://open.spotify.com/artist/0lQMin46bNMqrmwGMvi4r4"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190670,
+      "name": "Bad Intentions",
+      "url": "https://open.spotify.com/track/12e6c3R7iktuwDjbxwQuGQ"
+    },
+    {
+      "album": {
         "name": "Between Us",
         "url": "https://open.spotify.com/album/1FckvjpUd1bin7xkXQzyuF"
       },

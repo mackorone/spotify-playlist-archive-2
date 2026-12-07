@@ -1389,6 +1389,24 @@
     },
     {
       "album": {
+        "name": "De Ponta A Ponta Em Barretos (Ao Vivo / Vol.1)",
+        "url": "https://open.spotify.com/album/5V5bVukjOluIi9W5QePqxN"
+      },
+      "artists": [
+        {
+          "name": "Felipe Ara\u00fajo",
+          "url": "https://open.spotify.com/artist/47uyFQHOD02S0lj9ptRpoB"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176757,
+      "name": "Marrom De Sol - Ao Vivo",
+      "url": "https://open.spotify.com/track/5FrBzg762fqRk1A0VvjXu5"
+    },
+    {
+      "album": {
         "name": "Me Leva Pra Voc\u00ea (Ao Vivo)",
         "url": "https://open.spotify.com/album/4TZD2wHncHxrfovghumTIm"
       },
@@ -2598,7 +2616,7 @@
       ],
       "date_added": "2024-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 163402,
       "name": "Tchau Brigado - Ao Vivo",
       "url": "https://open.spotify.com/track/2TR917wkDeRvwTE5cSfZFf"

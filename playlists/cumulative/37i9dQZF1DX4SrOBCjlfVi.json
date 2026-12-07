@@ -213063,6 +213063,24 @@
     },
     {
       "album": {
+        "name": "Mount Marci II",
+        "url": "https://open.spotify.com/album/6dLmRm5KzyuMaFSUjEUWwE"
+      },
+      "artists": [
+        {
+          "name": "Roc Marciano",
+          "url": "https://open.spotify.com/artist/5X0V59ipZnbvnubW0rQVri"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197600,
+      "name": "TOM FOOLERY",
+      "url": "https://open.spotify.com/track/0WSub8JQPFrNcYdynDEQ5s"
+    },
+    {
+      "album": {
         "name": "Tombstone",
         "url": "https://open.spotify.com/album/23CjTiqWCFpYJXMJxtsgAj"
       },

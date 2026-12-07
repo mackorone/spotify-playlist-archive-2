@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9hThfji1Q6J.md) - [plain]
 
 > 2026年に海外で聴かれた日本の楽曲ランキング。Check out the top 50 tracks from Japanese artists, streamed globally in 2026! cover: King Gnu
 
-[Spotify](https://open.spotify.com/user/spotify) - 14,916 likes - 50 songs - 2 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 14,917 likes - 50 songs - 2 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

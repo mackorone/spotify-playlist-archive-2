@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW3zGGXBB1qW.md) - [plain]
 
 > The Vice City institution that delivers the best in pop music with DJ Robyn \(Robyn\) and Alex \(Alex Consani\) — guaranteed to make you dance no matter where you find yourself in the Goodtime State\. Expose yourself to hit music on Flash FM.
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,457 likes - 79 songs - 4 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 79,979 likes - 79 songs - 4 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

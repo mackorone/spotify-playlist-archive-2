@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2jS7NwYPVI.md) - [plain]
 
 > your cheat sheet for all that's on the rise in alt/rock\. Cover: Esmeralda Road
 
-[Spotify](https://open.spotify.com/user/spotify) - 475,917 likes - 199 songs - 11 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 475,919 likes - 199 songs - 11 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

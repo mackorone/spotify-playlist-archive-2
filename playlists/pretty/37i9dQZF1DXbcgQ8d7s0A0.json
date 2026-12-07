@@ -1,6 +1,6 @@
 {
   "description": "Chill out to the sweetest soul songs.",
-  "num_followers": 1424359,
+  "num_followers": 1424429,
   "original_name": "Sweet Soul Chillout",
   "owner": {
     "name": "Spotify",
@@ -775,22 +775,6 @@
     {
       "added_at": "2024-06-24 11:23:29",
       "album": {
-        "name": "Epiphany: The Best of Chaka Khan, Vol. 1",
-        "url": "https://open.spotify.com/album/3qeheeurjW0lNtf9d7hJLe"
-      },
-      "artists": [
-        {
-          "name": "Chaka Khan",
-          "url": "https://open.spotify.com/artist/6mQfAAqZGBzIfrmlZCeaYT"
-        }
-      ],
-      "duration_ms": 288653,
-      "name": "Through the Fire",
-      "url": "https://open.spotify.com/track/4fZDZMgyWBxTg2Rc4OHVtB"
-    },
-    {
-      "added_at": "2024-06-24 11:23:29",
-      "album": {
         "name": "Risqu\u00e9",
         "url": "https://open.spotify.com/album/1UFBJkKiBe3Lzjr307UhuU"
       },
@@ -803,6 +787,22 @@
       "duration_ms": 364853,
       "name": "A Warm Summer Night",
       "url": "https://open.spotify.com/track/55CJVnRVa2fHlwyKBVPJbZ"
+    },
+    {
+      "added_at": "2024-06-24 11:23:29",
+      "album": {
+        "name": "Epiphany: The Best of Chaka Khan, Vol. 1",
+        "url": "https://open.spotify.com/album/3qeheeurjW0lNtf9d7hJLe"
+      },
+      "artists": [
+        {
+          "name": "Chaka Khan",
+          "url": "https://open.spotify.com/artist/6mQfAAqZGBzIfrmlZCeaYT"
+        }
+      ],
+      "duration_ms": 288653,
+      "name": "Through the Fire",
+      "url": "https://open.spotify.com/track/4fZDZMgyWBxTg2Rc4OHVtB"
     },
     {
       "added_at": "2024-06-24 11:23:29",
@@ -1075,22 +1075,18 @@
     {
       "added_at": "2024-06-24 11:23:29",
       "album": {
-        "name": "The Essentials: Ambrosia",
-        "url": "https://open.spotify.com/album/1CB0IK8U51Tv4ynJYdKKXW"
+        "name": "The Best of Anita Baker",
+        "url": "https://open.spotify.com/album/2dfknhyrFffWkQMYAAQnww"
       },
       "artists": [
         {
-          "name": "Ambrosia",
-          "url": "https://open.spotify.com/artist/0J2Ej2rMQyqaUX3G6MUISw"
-        },
-        {
-          "name": "Soul Hooligan",
-          "url": "https://open.spotify.com/artist/4X9dxL0KqEpgay3AVU9sLW"
+          "name": "Anita Baker",
+          "url": "https://open.spotify.com/artist/46CH1Gp8l8QVly8bpG9JFG"
         }
       ],
-      "duration_ms": 326800,
-      "name": "Biggest Part of Me - Remastered Version",
-      "url": "https://open.spotify.com/track/5APylRvEGGAegrESwuG3A0"
+      "duration_ms": 248600,
+      "name": "Caught Up in the Rapture - Single Version",
+      "url": "https://open.spotify.com/track/5w1pRLoHDdbQXIptCCVeSq"
     }
   ],
   "unique_name": "Sweet Soul Chillout",

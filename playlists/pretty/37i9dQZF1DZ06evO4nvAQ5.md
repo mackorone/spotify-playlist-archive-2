@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4nvAQ5.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,689 likes - 50 songs - 3 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,690 likes - 50 songs - 3 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4nvAQ5.md) - [plain]
 | 46 | [Good Cry \(feat\. Chaka Demus\)](https://open.spotify.com/track/5dwNgWoqKuGiULtMKILzKz) | [J Boog](https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4), [Chaka Demus](https://open.spotify.com/artist/6QCdkfa2WZToHCUZs1ZiYN) | [Wash House Ting](https://open.spotify.com/album/1vvWNmE4sucY3u3xd25SbK) | 3:41 |
 | 47 | [Mama Roots](https://open.spotify.com/track/24FUGFUy6nMxwonEI3wtvj) | [The Green](https://open.spotify.com/artist/5RkXaPxdZ8L7ERNgDZXlKh), [J Boog](https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4) | [Marching Orders](https://open.spotify.com/album/1mTwtUHI9TLq3b0hk4DrFO) | 3:50 |
 | 48 | [Indigenous Life](https://open.spotify.com/track/5AVIMvDz4vEQGUG0PJZJpb) | [Fiji](https://open.spotify.com/artist/0DAaoRtoM8z0DHIhIzP4mJ), [J Boog](https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4) | [Indigenous Life](https://open.spotify.com/album/3UDKThTuWf6wbVCITpd8K2) | 3:57 |
-| 49 | [She Give Me Lovin' \(feat\. Tarrus Riley\)](https://open.spotify.com/track/2AJstU80Ozz83FIWBYlNSr) | [J Boog](https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4), [Tarrus Riley](https://open.spotify.com/artist/4frHO7KPcfMjhnVdIMJ98c) | [Backyard Boogie](https://open.spotify.com/album/3asYxal37yC5t4M41SdCoZ) | 4:08 |
-| 50 | [Natural Vibration \(Hawaiian Version\)](https://open.spotify.com/track/1irrn7c9q33lajtfvmN0eX) | [Irie Love](https://open.spotify.com/artist/74BpfOquem1y8pWMXcEaQn), [J Boog](https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4), [Bost & Bim](https://open.spotify.com/artist/43zfbzuXQncLzV9RyHy2EP), [Gappy Ranks](https://open.spotify.com/artist/4rkmaLySgI7sl9cKfJ3tT8) | [Natural Vibration \(Hawaiian Version\)](https://open.spotify.com/album/6oM449ilpSbesrHmOxWx0B) | 3:21 |
+| 49 | [Natural Vibration \(Hawaiian Version\)](https://open.spotify.com/track/1irrn7c9q33lajtfvmN0eX) | [Irie Love](https://open.spotify.com/artist/74BpfOquem1y8pWMXcEaQn), [J Boog](https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4), [Bost & Bim](https://open.spotify.com/artist/43zfbzuXQncLzV9RyHy2EP), [Gappy Ranks](https://open.spotify.com/artist/4rkmaLySgI7sl9cKfJ3tT8) | [Natural Vibration \(Hawaiian Version\)](https://open.spotify.com/album/6oM449ilpSbesrHmOxWx0B) | 3:21 |
+| 50 | [She Give Me Lovin' \(feat\. Tarrus Riley\)](https://open.spotify.com/track/2AJstU80Ozz83FIWBYlNSr) | [J Boog](https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4), [Tarrus Riley](https://open.spotify.com/artist/4frHO7KPcfMjhnVdIMJ98c) | [Backyard Boogie](https://open.spotify.com/album/3asYxal37yC5t4M41SdCoZ) | 4:08 |
 
-Snapshot ID: `axICgAAAAADnnwYEJ5D3fDpuRpRq1XMw`
+Snapshot ID: `axNUAAAAAAAXr22Eua2gtWbQu9DPMaMG`

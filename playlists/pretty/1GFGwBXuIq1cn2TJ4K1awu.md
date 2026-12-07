@@ -4,20 +4,20 @@ pretty - [cumulative](/playlists/cumulative/1GFGwBXuIq1cn2TJ4K1awu.md) - [plain]
 
 > Updated every Sunday\. Ten songs plus a bonus\. Enjoy.
 
-[royva06](https://open.spotify.com/user/royva06) - 39 likes - 11 songs - 37 min 36 sec
+[royva06](https://open.spotify.com/user/royva06) - 39 likes - 11 songs - 38 min 9 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [I'm Still in Love with You](https://open.spotify.com/track/2GEDd9qtGXU7IvGgqTF6Uj) | [Al Green](https://open.spotify.com/artist/3dkbV4qihUeMsqN4vBGg93) | [I'm Still in Love with You](https://open.spotify.com/album/7hI0QCwcx9GB8MZK24IfTT) | 3:11 |
-| 2 | [Don't Worry Baby \- Remastered 2001](https://open.spotify.com/track/1GLmaPfulP0BrfijohQpN5) | [The Beach Boys](https://open.spotify.com/artist/3oDbviiivRWhXwIE8hxkVV) | [Shut Down, Vol\. 2 \(Remastered\)](https://open.spotify.com/album/1G8AfOjrE0FO9w1gfemIy1) | 2:49 |
-| 3 | [It Feels So Good](https://open.spotify.com/track/4FyMujXLB9RY8hFgYpwWqN) | [Sonique](https://open.spotify.com/artist/5xtqw2B8z8JGfDYi2eAZHI) | [It Feels So Good](https://open.spotify.com/album/71y2i6fxHsKJefWYgbhxWN) | 3:49 |
-| 4 | [Psycho](https://open.spotify.com/track/24rQyJv5N1qFX2jefr9rbz) | [Linka Moja](https://open.spotify.com/artist/2jXGY2VIy0vyngtd04ZNki) | [Psycho](https://open.spotify.com/album/2rCf63EbrVqOKs7obBBYV3) | 2:50 |
-| 5 | [Drunk n Disorderly](https://open.spotify.com/track/4NyQwUbqvKp9RQAdhqAHX0) | [The Chats](https://open.spotify.com/artist/1aQ7P3HtKOQFW16ebjiks1) | [High Risk Behaviour](https://open.spotify.com/album/0MHGKVzf6jX0hJ1gfgDwF7) | 1:15 |
-| 6 | [Whoa!](https://open.spotify.com/track/71u5SjnkSQgzIt1UzHchbi) | [Black Rob](https://open.spotify.com/artist/1QPZhx0asYTBxD5RDqfU49) | [Life Story](https://open.spotify.com/album/1MSBtKtGF1VLBtSLgwcwKR) | 3:58 |
-| 7 | [High Tops](https://open.spotify.com/track/1VZQYv1EhvZAwKYYdgmcdf) | [Del Water Gap](https://open.spotify.com/artist/0xPoVNPnxIIUS1vrxAYV00) | [High Tops](https://open.spotify.com/album/4NMOX3QV2My3pNgg0hu8hX) | 3:58 |
-| 8 | [August Twelve](https://open.spotify.com/track/26qIVWus5hMZUcWeJUxeJx) | [Khruangbin](https://open.spotify.com/artist/2mVVjNmdjXZZDvhgQWiakk) | [The Universe Smiles Upon You](https://open.spotify.com/album/2OPcQNLP8DQVumD8kBRAH3) | 6:13 |
-| 9 | [Two Beads at the End](https://open.spotify.com/track/51MMeFinCcfpGEn8fUga0M) | [Minutemen](https://open.spotify.com/artist/0z6zRFzl5njXWLVAisXQBz) | [Double Nickels on the Dime](https://open.spotify.com/album/5viZ5HyYtV0wafK7DoXmgF) | 1:53 |
-| 10 | [Love Under Lights](https://open.spotify.com/track/3Givwah7YX0VZaYQSxATeo) | [Dawn Richard](https://open.spotify.com/artist/6pSsE5y0uJMwYj83KrPyf9) | [Redemption](https://open.spotify.com/album/5EWjm9YHk3X7gV5PzuAV4c) | 4:21 |
-| 11 | [Ladykillers](https://open.spotify.com/track/64RQTM5ih8kx5rl8fxbRVv) | [Lush](https://open.spotify.com/artist/3ysp8GwsheDcBxP9q65lBg) | [Lovelife](https://open.spotify.com/album/7GENDDN5PnnAF9e8NbuMIT) | 3:13 |
+| 1 | [AHHHH!](https://open.spotify.com/track/2LNShjW1CEGPpctTSiRzeY) | [Teen Jesus and the Jean Teasers](https://open.spotify.com/artist/3KrgUUwoRQ6OQp4IOmqnSF) | [I Love You](https://open.spotify.com/album/37UePdXVDugKlpc6nXIWe9) | 2:28 |
+| 2 | [Information Content](https://open.spotify.com/track/3sunB1mnTUu0ewjrZV4SZx) | [Horsegirl](https://open.spotify.com/artist/2FDvUb4YgyUPpmnm1ILPra) | [Phonetics On and On](https://open.spotify.com/album/7C51cbjlLSILLTMVnxbrOc) | 4:03 |
+| 3 | [Freakin’ Out](https://open.spotify.com/track/2SaWT781xr3hHLdbVt5DB7) | [Dexter and The Moonrocks](https://open.spotify.com/artist/72sOBVpZpUwHq7i0vb26lT) | [Freakin’ Out](https://open.spotify.com/album/3hToTQIS84qGNxEhrZHiWf) | 3:37 |
+| 4 | [Don't Look Back](https://open.spotify.com/track/0hL3Yg54S7C4lVjzQQeDGg) | [The Remains](https://open.spotify.com/artist/0q27BsP1o3MkfCQwZj8yPC) | [The Remains](https://open.spotify.com/album/4NngXhLNs7VUJ5mAr2nus7) | 2:38 |
+| 5 | [Sofa King](https://open.spotify.com/track/7HkDRGZ7Xa9jho4XmMa5PQ) | [DANGERDOOM](https://open.spotify.com/artist/0b3fYxnG6tlR0zLtBJd8DF), [MF DOOM](https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL) | [THE MOUSE & THE MASK](https://open.spotify.com/album/6vAKENvwUSLMUAWYruV9sw) | 2:57 |
+| 6 | [Men In Black \- From "Men In Black" Soundtrack](https://open.spotify.com/track/2FK7fxjzQEXD7Z32HSF0Hl) | [Will Smith](https://open.spotify.com/artist/41qil2VaGbD194gaEcmmyx) | [Big Willie Style](https://open.spotify.com/album/2esWeP8Ln1sXA0jbDmi3Zq) | 3:47 |
+| 7 | [She’s Making Friends, I’m Turning Stranger](https://open.spotify.com/track/0Ko31n2a4UjBz8X08kZtDr) | [Purple Mountains](https://open.spotify.com/artist/1ll45mCZIveI9KHNZx2DdS) | [Purple Mountains](https://open.spotify.com/album/6YM4MpYgz6BhIeqQkxp3u4) | 4:11 |
+| 8 | [Lies](https://open.spotify.com/track/2ZOFLmfTHYcEdjLFavi4Qr) | [Pennywise](https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks) | [The Fuse](https://open.spotify.com/album/0Cd9rjTDRiEieNwTfBuPLP) | 4:02 |
+| 9 | [Bring Me To Life](https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp) | [Evanescence](https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c) | [Fallen](https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm) | 3:55 |
+| 10 | [Girl, You'll Be a Woman Soon](https://open.spotify.com/track/1mSzuXVjjKC0bPh6iG6xjy) | [Urge Overkill](https://open.spotify.com/artist/5LEUigTSXpwrtERRcSW1N4) | [Stull](https://open.spotify.com/album/07gzuMURkIJ7Iatsz3Uqw0) | 3:09 |
+| 11 | [Hare Krishna](https://open.spotify.com/track/3eviVOJB4KVL0seoRfMo6n) | [Ruth Copeland](https://open.spotify.com/artist/1pVZMn2tA5mIpV3ZTbupo0) | [I Am What I Am \(Deluxe Edition\)](https://open.spotify.com/album/4uPaSB8fXp9KebcCCdi3LH) | 3:18 |
 
-Snapshot ID: `AAANJQO6iVfoKdBcHevIgP8VM0G71SoK`
+Snapshot ID: `AAANPDJn38FXGSaj8A6UM6yoNJX82C3T`

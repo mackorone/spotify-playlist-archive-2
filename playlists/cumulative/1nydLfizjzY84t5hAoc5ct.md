@@ -4,7 +4,7 @@
 
 > OffAxisTours.com \| Indie \| Folk \| Electro \| Rock \| Pop \| Metal \| Punk etc  NO autotune, AI or instrumental
 
-503 songs - 1 day 6 hr 16 min
+505 songs - 1 day 6 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -154,6 +154,7 @@
 | [Dressed in Daylight](https://open.spotify.com/track/0gScvAu09lkAZ0Qf7XAgeR) | [Ellyn Oliver](https://open.spotify.com/artist/5b5vgWOGZ4uQYYb5eWk9Tl) | [Dressed in Daylight](https://open.spotify.com/album/6k5rDbqms6WJh9r8x7g8xi) | 4:19 | 2025-11-16 | 2026-03-22 |
 | [Drifter](https://open.spotify.com/track/3JICKQlw5205xD5vja4zGP) | [Niamh Maclennan](https://open.spotify.com/artist/247iknhYrODyfkmJUmdQkv) | [Drifter](https://open.spotify.com/album/7y3zrURIBo1ErbNPvAIXPv) | 3:20 | 2026-08-01 | 2026-09-28 |
 | [Drove Me Wild](https://open.spotify.com/track/4fT30Ghhn5p7vDtUtn9bdK) | [Tegan and Sara](https://open.spotify.com/artist/5e1BZulIiYWPRm8yogwUYH) | [Heartthrob](https://open.spotify.com/album/5IUJ6v408Z7pECC3BXUJxX) | 3:49 | 2026-09-03 | 2026-11-16 |
+| [Duct Taped to a Flag Pole](https://open.spotify.com/track/2BifBYcHECHuBrEyCVFUiy) | [Party Cannon](https://open.spotify.com/artist/5Oz5WX5xkESHBH5I4Wp09C) | [Partied in Half](https://open.spotify.com/album/3wuQ7lNppeiwAfgyiv20x4) | 5:31 | 2026-12-06 |  |
 | [dust](https://open.spotify.com/track/0yuBkSHSjMi9CyA05JEGNX) | [low\-key](https://open.spotify.com/artist/3o3u93T1lwwuCWE4ib3yKF) | [cases](https://open.spotify.com/album/4XyxycEfY5tF8VissqvHd9) | 5:49 | 2026-06-09 | 2026-06-20 |
 | [Easy](https://open.spotify.com/track/4hifOPhb7I7Lqk1QxzTViF) | [Barranquismo](https://open.spotify.com/artist/3rcj4PO8vQ8pBdiqXuLvQF) | [Easy](https://open.spotify.com/album/2FlV7b52TOFYQvZQidpA5e) | 2:52 | 2025-11-16 | 2026-02-02 |
 | [Echoes](https://open.spotify.com/track/2GBTapbfetq4VCvZeNbiYi) | [DOVE\-i](https://open.spotify.com/artist/2GlVYgRfmRbGGP4ZwrDwlh), [Ben Botfield](https://open.spotify.com/artist/3sLeazIw2jhX90UbaDSYPy) | [It's Pop Fiction](https://open.spotify.com/album/3pe8tzK1miEjD73bqxDId1) | 3:52 | 2026-06-09 | 2026-06-20 |
@@ -465,6 +466,7 @@
 | [These Dire Days](https://open.spotify.com/track/3zDaDP3FAbUc3P9aupg6Q1) | [Calum Baird](https://open.spotify.com/artist/04J4L4jowMcqbzD05TnGGk) | [These Dire Days](https://open.spotify.com/album/63Ry66N5f57UIkuVbIUhGs) | 3:29 | 2026-03-13 | 2026-05-04 |
 | [They're Trying to Sell My Books](https://open.spotify.com/track/6cdW00UZucISBmrywqflox) | [KATERINA.](https://open.spotify.com/artist/43Yvnw65fjs8L8FIhV2T1c) | [Songs I Wrote When I Was 18](https://open.spotify.com/album/4u2iUgmXkwEnJ0ELTdAMWn) | 3:41 | 2026-07-04 | 2026-08-07 |
 | [Thinning Ice](https://open.spotify.com/track/1GU0dKrlfvVMmvteFSHBJ0) | [Aino Elina](https://open.spotify.com/artist/5iZV2BXeBTOeaKrBucAB45) | [Thinning Ice](https://open.spotify.com/album/3jQ21DRHmG2zkPYnc939tq) | 3:48 | 2026-11-27 |  |
+| [Thirst Trap](https://open.spotify.com/track/4pwWKDbJPcepEZfKyuJLmu) | [Party Cannon](https://open.spotify.com/artist/5Oz5WX5xkESHBH5I4Wp09C) | [Subjected To A Partying](https://open.spotify.com/album/5NWUez4WL4R0p2as5gu5nB) | 2:23 | 2026-12-06 |  |
 | [TIMEBOMB](https://open.spotify.com/track/36nJgTDveCp0YAbQs5BFNx) | [I'm Geist](https://open.spotify.com/artist/3RBbPmeuOZUZK0xtR32fHy), [Yokai Dreams](https://open.spotify.com/artist/56wkZ4KK49FvsUlzwCumWF) | [TIMEBOMB](https://open.spotify.com/album/2y6PDhIPXS15R1PlimkZCp) | 2:13 | 2026-09-03 | 2026-11-16 |
 | [Too Wild To Last, Too Rare To Die](https://open.spotify.com/track/1DoOr5SQmYMisdMcUy0MtE) | [FAEDA](https://open.spotify.com/artist/5fC6wqfNjhmkVh6cYB4Gru) | [Too Wild To Last, Too Rare To Die](https://open.spotify.com/album/0BCU1vqSSANQ0IDqBw0DR1) | 2:07 | 2025-11-16 | 2026-05-04 |
 | [Top \(I can see for miles\)](https://open.spotify.com/track/0kNruf2wYPoJHAzBiZIJT7) | [Delirium](https://open.spotify.com/artist/3OYzwHHHkiMSRo0bwhx8pO) | [Delirium \(home recordings\)](https://open.spotify.com/album/7KmenobD65pgvvV07IhcPl) | 4:48 | 2025-11-16 | 2025-11-24 |

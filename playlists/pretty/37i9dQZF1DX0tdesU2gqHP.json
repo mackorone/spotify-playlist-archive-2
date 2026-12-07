@@ -1,18 +1,34 @@
 {
-  "description": "The best videos from the world of pop! Cover: Slayyyter",
-  "num_followers": 12111,
+  "description": "The best videos from the world of pop! Cover: SIENNA SPIRO",
+  "num_followers": 12116,
   "original_name": "Pop Music Videos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACgB3/Yf1dD3nG/yY6tXs6WV+8wS",
+  "snapshot_id": "AAAAAGQvYgDgImgXXJLbiT1BIoYKhlhH",
   "tracks": [
     {
-      "added_at": "2026-11-20 17:33:17",
+      "added_at": "2026-12-06 20:49:02",
       "album": {
-        "name": "brand new chanel$",
-        "url": "https://open.spotify.com/album/75NIUjwFzYkzok7nRwNurg"
+        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
+      },
+      "artists": [
+        {
+          "name": "SIENNA SPIRO",
+          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "duration_ms": 170718,
+      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
+    },
+    {
+      "added_at": "2026-12-06 20:49:02",
+      "album": {
+        "name": "nekromantik!",
+        "url": "https://open.spotify.com/album/4ojakvbKDaeg3C7U0tIluM"
       },
       "artists": [
         {
@@ -20,9 +36,9 @@
           "url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
         }
       ],
-      "duration_ms": 238505,
-      "name": "brand new chanel$",
-      "url": "https://open.spotify.com/track/3FZoov0ORtnr8TznSNI1y2"
+      "duration_ms": 208682,
+      "name": "nekromantik!",
+      "url": "https://open.spotify.com/track/2qbFKnoMe5OcEc6D6G0bT5"
     },
     {
       "added_at": "2026-11-26 04:31:58",
@@ -39,6 +55,22 @@
       "duration_ms": 178822,
       "name": "Babydoll",
       "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard"
+    },
+    {
+      "added_at": "2026-12-06 20:49:02",
+      "album": {
+        "name": "Repeat",
+        "url": "https://open.spotify.com/album/1O0ZZD6GYCzm6EVDtCW7J7"
+      },
+      "artists": [
+        {
+          "name": "Soulidified",
+          "url": "https://open.spotify.com/artist/3nE9FhhwfDdyuObjky2v55"
+        }
+      ],
+      "duration_ms": 169343,
+      "name": "Repeat",
+      "url": "https://open.spotify.com/track/1C6QAbsL1cwwxqV20oD4w9"
     },
     {
       "added_at": "2026-11-20 17:33:17",
@@ -73,6 +105,38 @@
       "url": "https://open.spotify.com/track/5wA2qmCu9hcu6KAqNE4FOC"
     },
     {
+      "added_at": "2026-12-06 20:49:02",
+      "album": {
+        "name": "Supersonic!",
+        "url": "https://open.spotify.com/album/50YPysotorHYevSYJOMWMJ"
+      },
+      "artists": [
+        {
+          "name": "Avery Cochrane",
+          "url": "https://open.spotify.com/artist/2I0aPV0zqzG1LKhsMaKFDR"
+        }
+      ],
+      "duration_ms": 236076,
+      "name": "Supersonic!",
+      "url": "https://open.spotify.com/track/5xLTXkFTKgDsXfavgzYZ69"
+    },
+    {
+      "added_at": "2026-12-06 20:49:02",
+      "album": {
+        "name": "Girl of the moment",
+        "url": "https://open.spotify.com/album/17mobf3KXrGrm4Wrj4H1ME"
+      },
+      "artists": [
+        {
+          "name": "Say Now",
+          "url": "https://open.spotify.com/artist/1p6HheoJqfYMiMC62yQIWn"
+        }
+      ],
+      "duration_ms": 220991,
+      "name": "Girl of the moment",
+      "url": "https://open.spotify.com/track/3FRfyNnrIxCRPjcjTJVk07"
+    },
+    {
       "added_at": "2026-10-20 00:20:01",
       "album": {
         "name": "expectations (feat. Chappell Roan)",
@@ -95,6 +159,38 @@
     {
       "added_at": "2026-11-20 17:33:17",
       "album": {
+        "name": "brand new chanel$",
+        "url": "https://open.spotify.com/album/75NIUjwFzYkzok7nRwNurg"
+      },
+      "artists": [
+        {
+          "name": "Slayyyter",
+          "url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
+        }
+      ],
+      "duration_ms": 238505,
+      "name": "brand new chanel$",
+      "url": "https://open.spotify.com/track/3FZoov0ORtnr8TznSNI1y2"
+    },
+    {
+      "added_at": "2026-12-06 20:49:02",
+      "album": {
+        "name": "warning label",
+        "url": "https://open.spotify.com/album/5f6TZToQ8D8wBQMxabppQ9"
+      },
+      "artists": [
+        {
+          "name": "Ella Boh",
+          "url": "https://open.spotify.com/artist/3UWNE3idxa2v2TMzrBRX11"
+        }
+      ],
+      "duration_ms": 224219,
+      "name": "warning label",
+      "url": "https://open.spotify.com/track/05eDNzVwTqvy9sj0XqQvTb"
+    },
+    {
+      "added_at": "2026-11-20 17:33:17",
+      "album": {
         "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
         "url": "https://open.spotify.com/album/0Ird3BTe1tW5ru9cMLhpwK"
       },
@@ -107,6 +203,22 @@
       "duration_ms": 222976,
       "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
       "url": "https://open.spotify.com/track/2KSPGgMz3fdWRGSiinMSSh"
+    },
+    {
+      "added_at": "2026-12-06 20:49:02",
+      "album": {
+        "name": "FRONT LAWN",
+        "url": "https://open.spotify.com/album/2G68QWNrTFidg3hUXIYNfA"
+      },
+      "artists": [
+        {
+          "name": "Lambb",
+          "url": "https://open.spotify.com/artist/6mzQRecVBUMepkVGAhn6io"
+        }
+      ],
+      "duration_ms": 208960,
+      "name": "FRONT LAWN",
+      "url": "https://open.spotify.com/track/43jmnKugkyYjBXQj9sEXRi"
     },
     {
       "added_at": "2026-11-20 17:33:17",
@@ -189,6 +301,22 @@
       "url": "https://open.spotify.com/track/7KNFJbMvPdplvrolBUkK2N"
     },
     {
+      "added_at": "2026-12-06 20:49:02",
+      "album": {
+        "name": "Rendezvous",
+        "url": "https://open.spotify.com/album/3lKYICIwp170QvrQvzHBqC"
+      },
+      "artists": [
+        {
+          "name": "SUM SUN",
+          "url": "https://open.spotify.com/artist/3Rkl3UpmEVgW3vEoISzJUT"
+        }
+      ],
+      "duration_ms": 172095,
+      "name": "Shook",
+      "url": "https://open.spotify.com/track/1yUuCRozEiOHZzoObFMKRw"
+    },
+    {
       "added_at": "2026-11-20 17:33:17",
       "album": {
         "name": "Fantasize",
@@ -235,6 +363,22 @@
       "duration_ms": 196000,
       "name": "HERETIC",
       "url": "https://open.spotify.com/track/5u74bjEr8UeSVFcBAcYGtP"
+    },
+    {
+      "added_at": "2026-12-06 20:49:02",
+      "album": {
+        "name": "Life's So Boring",
+        "url": "https://open.spotify.com/album/2I2jRUGaVFhQ1u21Vqh80T"
+      },
+      "artists": [
+        {
+          "name": "Flower Face",
+          "url": "https://open.spotify.com/artist/0sYlth2PW1zWJMEU2vCukz"
+        }
+      ],
+      "duration_ms": 221512,
+      "name": "Life's So Boring",
+      "url": "https://open.spotify.com/track/7cNToesvrSA2i5D7rg9vAw"
     },
     {
       "added_at": "2026-11-20 17:33:17",
@@ -333,6 +477,22 @@
       "url": "https://open.spotify.com/track/4BuyW9oEVj7oliRL4P2kcs"
     },
     {
+      "added_at": "2026-12-06 20:49:02",
+      "album": {
+        "name": "What Happened to Love",
+        "url": "https://open.spotify.com/album/3q27YlRlD2usc43fmAwZCT"
+      },
+      "artists": [
+        {
+          "name": "Kaleb Cohen",
+          "url": "https://open.spotify.com/artist/0OBwcfakkopHjezAQGbgl8"
+        }
+      ],
+      "duration_ms": 187883,
+      "name": "What Happened to Love",
+      "url": "https://open.spotify.com/track/5DHe3wk4ojJTmQWP5V1rhX"
+    },
+    {
       "added_at": "2026-10-09 05:10:31",
       "album": {
         "name": "Starrgirl",
@@ -383,6 +543,22 @@
       "duration_ms": 237292,
       "name": "My Vice Is Misery",
       "url": "https://open.spotify.com/track/4JM95LjK8U9SAxkYnH6HXn"
+    },
+    {
+      "added_at": "2026-12-06 20:49:02",
+      "album": {
+        "name": "don't stop talking",
+        "url": "https://open.spotify.com/album/143xa892JWuyMKuKlVoQ4X"
+      },
+      "artists": [
+        {
+          "name": "Prestyn Smith",
+          "url": "https://open.spotify.com/artist/1J6uxKkYke0sUt5vcmy7Xi"
+        }
+      ],
+      "duration_ms": 192000,
+      "name": "don't stop talking",
+      "url": "https://open.spotify.com/track/11DGehdEl1xhW0V1RC9571"
     },
     {
       "added_at": "2026-11-20 17:33:17",
@@ -479,6 +655,22 @@
       "duration_ms": 196509,
       "name": "Too Cute To Be Lonely",
       "url": "https://open.spotify.com/track/5iZbOxJZ2Rmo2ECMXRHU9a"
+    },
+    {
+      "added_at": "2026-12-06 20:49:02",
+      "album": {
+        "name": "Like We Used To Dream",
+        "url": "https://open.spotify.com/album/7n3HT9d14OBPxMNntRsDWe"
+      },
+      "artists": [
+        {
+          "name": "PASH",
+          "url": "https://open.spotify.com/artist/3jEgbW70PXxv993symSK35"
+        }
+      ],
+      "duration_ms": 189886,
+      "name": "Like We Used To Dream",
+      "url": "https://open.spotify.com/track/0N0a6YcCtlRIwPkhbR7tzW"
     },
     {
       "added_at": "2026-11-02 19:47:19",
@@ -625,6 +817,22 @@
       "url": "https://open.spotify.com/track/3e3CdVMNH7gIvjKrzO63b7"
     },
     {
+      "added_at": "2026-12-06 20:49:02",
+      "album": {
+        "name": "Technicolor Kisses",
+        "url": "https://open.spotify.com/album/5CpEG8DBeLMFCwQBqqx7RE"
+      },
+      "artists": [
+        {
+          "name": "Meg Donnelly",
+          "url": "https://open.spotify.com/artist/0jcl46xRBm9LKIwrKGQPE6"
+        }
+      ],
+      "duration_ms": 177399,
+      "name": "Technicolor Kisses",
+      "url": "https://open.spotify.com/track/3GbO5UACDdoFtIxFv2g970"
+    },
+    {
       "added_at": "2026-10-20 00:25:26",
       "album": {
         "name": "Lucy, When You Wake Up",
@@ -639,22 +847,6 @@
       "duration_ms": 214806,
       "name": "Lucy, When You Wake Up",
       "url": "https://open.spotify.com/track/6zQxRQTscqIdvvi7C5JhX5"
-    },
-    {
-      "added_at": "2026-11-02 19:47:19",
-      "album": {
-        "name": "You're the Only One (I Never Performed For)",
-        "url": "https://open.spotify.com/album/6mUeTOMh838S1pNUEqdI7D"
-      },
-      "artists": [
-        {
-          "name": "Avery Cochrane",
-          "url": "https://open.spotify.com/artist/2I0aPV0zqzG1LKhsMaKFDR"
-        }
-      ],
-      "duration_ms": 212185,
-      "name": "You're the Only One (I Never Performed For)",
-      "url": "https://open.spotify.com/track/4LtOlJEraMqp3i9rK60K84"
     },
     {
       "added_at": "2026-10-23 04:55:57",
@@ -735,54 +927,6 @@
       "duration_ms": 182582,
       "name": "new trick",
       "url": "https://open.spotify.com/track/5GKBPdWbW4RQtx9VkQ6xKO"
-    },
-    {
-      "added_at": "2026-10-20 00:25:26",
-      "album": {
-        "name": "Blood On Our Hands",
-        "url": "https://open.spotify.com/album/60BNyDHsaazyoTe2MQ0WQA"
-      },
-      "artists": [
-        {
-          "name": "Devon Gabriella",
-          "url": "https://open.spotify.com/artist/1rfIKfqoygAsxTWBdzVO2i"
-        }
-      ],
-      "duration_ms": 198500,
-      "name": "Blood On Our Hands",
-      "url": "https://open.spotify.com/track/2gqatintbIk3Y7lz46zpDP"
-    },
-    {
-      "added_at": "2026-10-09 05:10:31",
-      "album": {
-        "name": "My Midwest Best",
-        "url": "https://open.spotify.com/album/7dk59UXUbGolU6WYsNz1N9"
-      },
-      "artists": [
-        {
-          "name": "Knox",
-          "url": "https://open.spotify.com/artist/61S5H9Lxn1PDUvu1TV0kCX"
-        }
-      ],
-      "duration_ms": 208421,
-      "name": "Sad Song",
-      "url": "https://open.spotify.com/track/5MrsWtJVzVfMQ5hWCt4BzZ"
-    },
-    {
-      "added_at": "2026-11-02 19:47:19",
-      "album": {
-        "name": "If Nobody Knows, Does It Count?",
-        "url": "https://open.spotify.com/album/4X9Xm9PG1p4VWtUSIOF33C"
-      },
-      "artists": [
-        {
-          "name": "Elise Elvira",
-          "url": "https://open.spotify.com/artist/4UgJMtggKFjXHMoTDS5KjU"
-        }
-      ],
-      "duration_ms": 186571,
-      "name": "If Nobody Knows, Does It Count?",
-      "url": "https://open.spotify.com/track/7l1ijteM7MuWzv9Be4PRpO"
     },
     {
       "added_at": "2026-09-04 04:27:50",
@@ -1221,22 +1365,6 @@
       "url": "https://open.spotify.com/track/18fRO6IsVaKNn5HIdVraSA"
     },
     {
-      "added_at": "2026-09-11 04:35:17",
-      "album": {
-        "name": "Toy Gun",
-        "url": "https://open.spotify.com/album/6FlDkhHiDKhNeInRIdPng1"
-      },
-      "artists": [
-        {
-          "name": "Avery Cochrane",
-          "url": "https://open.spotify.com/artist/2I0aPV0zqzG1LKhsMaKFDR"
-        }
-      ],
-      "duration_ms": 194647,
-      "name": "Toy Gun",
-      "url": "https://open.spotify.com/track/0OXVPuuyCU3Wih7xObJ4HO"
-    },
-    {
       "added_at": "2026-08-21 18:05:13",
       "album": {
         "name": "WILD",
@@ -1267,22 +1395,6 @@
       "duration_ms": 151654,
       "name": "SLEEP",
       "url": "https://open.spotify.com/track/0eXJqGwphplL1PYYVMIMGj"
-    },
-    {
-      "added_at": "2026-09-04 04:27:50",
-      "album": {
-        "name": "one good thing",
-        "url": "https://open.spotify.com/album/0izq3cdOEnJu9Y4CW0X5Gh"
-      },
-      "artists": [
-        {
-          "name": "Lyn Lapid",
-          "url": "https://open.spotify.com/artist/4pfy05cNNTacuOQ6SiSu4v"
-        }
-      ],
-      "duration_ms": 196069,
-      "name": "one good thing",
-      "url": "https://open.spotify.com/track/35YsfwRJ3rC5atc0RZE8HV"
     },
     {
       "added_at": "2026-08-21 18:05:13",
@@ -1331,118 +1443,6 @@
       "duration_ms": 158494,
       "name": "Animal",
       "url": "https://open.spotify.com/track/3ouNEk0tv5TTi8VWMe1xbX"
-    },
-    {
-      "added_at": "2026-09-11 04:35:17",
-      "album": {
-        "name": "DEATH OF ME",
-        "url": "https://open.spotify.com/album/5hYH4zxmh1ePXZaxFyj9wB"
-      },
-      "artists": [
-        {
-          "name": "EVAN",
-          "url": "https://open.spotify.com/artist/3olOSNzFWX5z21YMEFFVMw"
-        }
-      ],
-      "duration_ms": 186874,
-      "name": "Death of Me",
-      "url": "https://open.spotify.com/track/7fguLMcnTfPK8qSKGNMTPF"
-    },
-    {
-      "added_at": "2026-08-21 18:05:13",
-      "album": {
-        "name": "The Proof",
-        "url": "https://open.spotify.com/album/25dodJJx8oIRTUjbfFQegP"
-      },
-      "artists": [
-        {
-          "name": "Mark Ambor",
-          "url": "https://open.spotify.com/artist/11p2E654TTU8e0nZWBR4AL"
-        }
-      ],
-      "duration_ms": 126511,
-      "name": "The Proof",
-      "url": "https://open.spotify.com/track/5tvROhytDeoFs32EkgHBsA"
-    },
-    {
-      "added_at": "2026-09-04 04:27:50",
-      "album": {
-        "name": "Bottle",
-        "url": "https://open.spotify.com/album/0uZGs0m2awRRM75OD1iftN"
-      },
-      "artists": [
-        {
-          "name": "Remi Wolf",
-          "url": "https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d"
-        }
-      ],
-      "duration_ms": 258353,
-      "name": "Bottle",
-      "url": "https://open.spotify.com/track/6RE9jLqeJftjRXERFYOK9E"
-    },
-    {
-      "added_at": "2026-09-04 04:27:50",
-      "album": {
-        "name": "The Fatal Flaw",
-        "url": "https://open.spotify.com/album/4e7FifiO1GkpqGefuXS2JD"
-      },
-      "artists": [
-        {
-          "name": "Paris Paloma",
-          "url": "https://open.spotify.com/artist/2EXpthNgSeTDeX8nGwxppp"
-        }
-      ],
-      "duration_ms": 260709,
-      "name": "Silhouette on the Hill",
-      "url": "https://open.spotify.com/track/7buthCT0ygAmfSN8iAjmMU"
-    },
-    {
-      "added_at": "2026-09-04 04:27:50",
-      "album": {
-        "name": "Actress",
-        "url": "https://open.spotify.com/album/6pebMOxLbzcnOGhDSSi8HC"
-      },
-      "artists": [
-        {
-          "name": "Sofie Royer",
-          "url": "https://open.spotify.com/artist/2P2BXSc0Wxpf10Fpno38rl"
-        }
-      ],
-      "duration_ms": 154270,
-      "name": "Actress",
-      "url": "https://open.spotify.com/track/78PxTyDdkRujjm5nSUKxTC"
-    },
-    {
-      "added_at": "2026-08-21 18:05:13",
-      "album": {
-        "name": "Sunshine",
-        "url": "https://open.spotify.com/album/6xvFXJsIgOC70xQMwho7do"
-      },
-      "artists": [
-        {
-          "name": "Jungle",
-          "url": "https://open.spotify.com/artist/59oA5WbbQvomJz2BuRG071"
-        }
-      ],
-      "duration_ms": 191003,
-      "name": "Sunshine",
-      "url": "https://open.spotify.com/track/07lwMZLo0Nxc01nMXuiVL8"
-    },
-    {
-      "added_at": "2026-09-04 04:27:50",
-      "album": {
-        "name": "TUNE & PLAY",
-        "url": "https://open.spotify.com/album/6ctU4KzuUCZk9ZR8n0p6FN"
-      },
-      "artists": [
-        {
-          "name": "TUIDE",
-          "url": "https://open.spotify.com/artist/2uxeKIw5ancTu92x28Ctkf"
-        }
-      ],
-      "duration_ms": 181000,
-      "name": "SUN KISS",
-      "url": "https://open.spotify.com/track/7Jpb9OejYYIwsBIVQwceRy"
     },
     {
       "added_at": "2026-08-21 18:05:13",

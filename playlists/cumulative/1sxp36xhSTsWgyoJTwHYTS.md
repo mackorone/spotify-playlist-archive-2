@@ -4,7 +4,7 @@
 
 > Submit your song: https:&\#x2F;&\#x2F;dailyplaylists.com&\#x2F;playlists&\#x2F;1sxp36xhSTsWgyoJTwHYTS
 
-274 songs - 14 hr 40 min
+275 songs - 14 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -22,6 +22,7 @@
 | [Alcool Alcool](https://open.spotify.com/track/6wriPlx1qGGI7yOrtSGNvY) | [Gargäntua](https://open.spotify.com/artist/1ScFJG5ccOnTPPUin8cPFu) | [Immoral & Illégal](https://open.spotify.com/album/0KKgZIUwkhKV82olpr3QIU) | 3:53 | 2023-01-11 |  |
 | [Alicia](https://open.spotify.com/track/4l4IFb00wZmOvf0HvUvjs7) | [AstroBoiii](https://open.spotify.com/artist/42ekUIiypGNkYkkcDZLrLn) | [Alicia](https://open.spotify.com/album/6IOEYDlkQ3emD03b26bCPb) | 2:15 | 2023-05-03 |  |
 | [Amor L'amor](https://open.spotify.com/track/1Cj5VuHNdeVCjVX4zQkY5U) | [Matt Springfield](https://open.spotify.com/artist/4ufzrBgclKyM1dV0VuMWR2) | [Crossing the Border](https://open.spotify.com/album/71keOH2dkhAdFbh9sFscRG) | 3:38 | 2024-12-04 |  |
+| [Amor l'Amor \- Radio Edit](https://open.spotify.com/track/467vxRoCit3wWRa95Mv7Fp) | [Matt Springfield](https://open.spotify.com/artist/4ufzrBgclKyM1dV0VuMWR2) | [Amor l'Amor \(Radio Edit\)](https://open.spotify.com/album/6FSgdpuoYMnmDaAL59d9Sw) | 2:59 | 2026-12-06 |  |
 | [Anda Tudo Em Cima Dela](https://open.spotify.com/track/2gk6yd2SRFOBAOJ3XfOiVF) | [Nelo Ferreira](https://open.spotify.com/artist/1cc1iPHQfGtslkY2XW9MZ0) | [Anda Tudo Em Cima Dela](https://open.spotify.com/album/6amv3wYD5SkGR1dFWj2Svy) | 3:30 | 2023-10-13 |  |
 | [Anxiété](https://open.spotify.com/track/1QHUX5mgQV8Tyt43IJYWMR) | [Adanah](https://open.spotify.com/artist/6eG9vnRQdyCjQCfJnpC03N) | [Anxiété](https://open.spotify.com/album/0fcjwblXLIIjazHN3vRjZy) | 2:04 | 2024-05-28 |  |
 | [Au bout de la nuit](https://open.spotify.com/track/5SJ2JJEUkWQDbavEq7uIXx) | [Malamour](https://open.spotify.com/artist/7B86KFgaarFnAslIkwOkaj) | [Au bout de la nuit](https://open.spotify.com/album/5gBGeZDYvBfQmCjC6AY7yZ) | 4:33 | 2023-09-29 |  |

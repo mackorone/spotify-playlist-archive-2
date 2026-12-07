@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 
 > it's rockie rode's world\. <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack ft Heathers & Sammie Pearson here\~</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,184,433 likes - 138 songs - 7 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,184,364 likes - 138 songs - 7 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

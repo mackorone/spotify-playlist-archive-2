@@ -1663,6 +1663,24 @@
     },
     {
       "album": {
+        "name": "JACKBOYS 2",
+        "url": "https://open.spotify.com/album/5GBAHu7EH8HWX5tBCjL0SA"
+      },
+      "artists": [
+        {
+          "name": "Travis Scott",
+          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170498,
+      "name": "KICK OUT",
+      "url": "https://open.spotify.com/track/2LgrNOU8GQYASgz7lIDVt3"
+    },
+    {
+      "album": {
         "name": "Killing Roses",
         "url": "https://open.spotify.com/album/5rQVp2sUroz9V7mfSOfyMU"
       },

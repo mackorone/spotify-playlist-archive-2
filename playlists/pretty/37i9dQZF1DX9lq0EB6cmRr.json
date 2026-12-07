@@ -1,12 +1,12 @@
 {
   "description": "Discover the latest Korean classical & new age music! (Cover: Denis Sungho) \ucd5c\uc2e0 \ud55c\uad6d \ud074\ub798\uc2dd\uacfc \ub274\uc5d0\uc774\uc9c0 \ud2b8\ub799\ub4e4\uc744 \ub9cc\ub098\ubcf4\uc138\uc694!",
-  "num_followers": 5990,
+  "num_followers": 5992,
   "original_name": "Classics Korea",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMDwoOavyA87FnTVkUJX9fNMGJp1",
+  "snapshot_id": "AAAAACkLS9I95vd/oybHeYlWIilFOokG",
   "tracks": [
     {
       "added_at": "2026-11-27 05:52:19",
@@ -883,6 +883,26 @@
     {
       "added_at": "2026-11-27 05:52:19",
       "album": {
+        "name": "Summer Vacation",
+        "url": "https://open.spotify.com/album/3Qzc5rtvxsEOSFKgFCjUeZ"
+      },
+      "artists": [
+        {
+          "name": "Uaieo",
+          "url": "https://open.spotify.com/artist/1l7VfnSmASgvPvDKbDPXFf"
+        },
+        {
+          "name": "Joyful Island",
+          "url": "https://open.spotify.com/artist/0x4sEns7ouHfoJ3pRi2AqH"
+        }
+      ],
+      "duration_ms": 235906,
+      "name": "100% Summer",
+      "url": "https://open.spotify.com/track/2kNWYHygLX93gHmBvT0GJz"
+    },
+    {
+      "added_at": "2026-11-27 05:52:19",
+      "album": {
         "name": "On Chesil Beach (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/1IhkhMZO8R0X2tHuFGTOvK"
       },
@@ -903,26 +923,6 @@
       "duration_ms": 96986,
       "name": "Solemn Love",
       "url": "https://open.spotify.com/track/7qyC8gWlincOcob4wDOrZc"
-    },
-    {
-      "added_at": "2026-11-27 05:52:19",
-      "album": {
-        "name": "Summer Vacation",
-        "url": "https://open.spotify.com/album/3Qzc5rtvxsEOSFKgFCjUeZ"
-      },
-      "artists": [
-        {
-          "name": "Uaieo",
-          "url": "https://open.spotify.com/artist/1l7VfnSmASgvPvDKbDPXFf"
-        },
-        {
-          "name": "Joyful Island",
-          "url": "https://open.spotify.com/artist/0x4sEns7ouHfoJ3pRi2AqH"
-        }
-      ],
-      "duration_ms": 235906,
-      "name": "100% Summer",
-      "url": "https://open.spotify.com/track/2kNWYHygLX93gHmBvT0GJz"
     },
     {
       "added_at": "2026-11-27 05:52:19",
@@ -1595,26 +1595,6 @@
     {
       "added_at": "2026-11-27 05:52:19",
       "album": {
-        "name": "The Classic",
-        "url": "https://open.spotify.com/album/614ubt7Yl8JGHPLYqVfNcS"
-      },
-      "artists": [
-        {
-          "name": "Park Ki Young",
-          "url": "https://open.spotify.com/artist/2wAjuE3pVtauK8ZQ2p4SXN"
-        },
-        {
-          "name": "Chaehoon You",
-          "url": "https://open.spotify.com/artist/2Ll5QOsn99i5rbGcFjikwR"
-        }
-      ],
-      "duration_ms": 248440,
-      "name": "Caruso",
-      "url": "https://open.spotify.com/track/2veXChepxwodH88ev8wqxx"
-    },
-    {
-      "added_at": "2026-11-27 05:52:19",
-      "album": {
         "name": "Espero 1st, Romance on Classic",
         "url": "https://open.spotify.com/album/1mnrmCrepcylAUQOeHyO27"
       },
@@ -1631,6 +1611,26 @@
       "duration_ms": 236400,
       "name": "Endless",
       "url": "https://open.spotify.com/track/7nGfKdVLjNJ11H8aHfz0h1"
+    },
+    {
+      "added_at": "2026-11-27 05:52:19",
+      "album": {
+        "name": "The Classic",
+        "url": "https://open.spotify.com/album/614ubt7Yl8JGHPLYqVfNcS"
+      },
+      "artists": [
+        {
+          "name": "Park Ki Young",
+          "url": "https://open.spotify.com/artist/2wAjuE3pVtauK8ZQ2p4SXN"
+        },
+        {
+          "name": "Chaehoon You",
+          "url": "https://open.spotify.com/artist/2Ll5QOsn99i5rbGcFjikwR"
+        }
+      ],
+      "duration_ms": 248440,
+      "name": "Caruso",
+      "url": "https://open.spotify.com/track/2veXChepxwodH88ev8wqxx"
     },
     {
       "added_at": "2026-11-27 05:52:19",
@@ -1755,26 +1755,18 @@
     {
       "added_at": "2026-11-27 05:52:19",
       "album": {
-        "name": "Connected",
-        "url": "https://open.spotify.com/album/1omw0PdB8y3wQpPffwWDMw"
+        "name": "Dear Forest",
+        "url": "https://open.spotify.com/album/1UZRA9X3koYXeUFskB6we3"
       },
       "artists": [
         {
-          "name": "Danny Koo",
-          "url": "https://open.spotify.com/artist/4M76P0tK97Ia9zTOz8wWOn"
-        },
-        {
-          "name": "Cho Yoonseung",
-          "url": "https://open.spotify.com/artist/0B9Omv7ftLzVz20MwuLeUv"
-        },
-        {
-          "name": "YUN HYUN SANG",
-          "url": "https://open.spotify.com/artist/3LuLOMW2yPLjbclSIDAw0W"
+          "name": "Hong Jin Ho",
+          "url": "https://open.spotify.com/artist/7tcubelUDbviHoBqVGeEQ3"
         }
       ],
-      "duration_ms": 314573,
-      "name": "8 Humoresques, Op.101: No.7, Poco lento e grazioso (Arr. for Violin, Vibraphone and Piano by Cho Yoonseung)",
-      "url": "https://open.spotify.com/track/78BAlsZXq7OxquB7hsz4TM"
+      "duration_ms": 348446,
+      "name": "Cello Forest",
+      "url": "https://open.spotify.com/track/3p0fbbsb3DczN0LspSgO6r"
     },
     {
       "added_at": "2026-11-27 05:52:19",
@@ -1795,18 +1787,26 @@
     {
       "added_at": "2026-11-27 05:52:19",
       "album": {
-        "name": "Dear Forest",
-        "url": "https://open.spotify.com/album/1UZRA9X3koYXeUFskB6we3"
+        "name": "Connected",
+        "url": "https://open.spotify.com/album/1omw0PdB8y3wQpPffwWDMw"
       },
       "artists": [
         {
-          "name": "Hong Jin Ho",
-          "url": "https://open.spotify.com/artist/7tcubelUDbviHoBqVGeEQ3"
+          "name": "Danny Koo",
+          "url": "https://open.spotify.com/artist/4M76P0tK97Ia9zTOz8wWOn"
+        },
+        {
+          "name": "Cho Yoonseung",
+          "url": "https://open.spotify.com/artist/0B9Omv7ftLzVz20MwuLeUv"
+        },
+        {
+          "name": "YUN HYUN SANG",
+          "url": "https://open.spotify.com/artist/3LuLOMW2yPLjbclSIDAw0W"
         }
       ],
-      "duration_ms": 348446,
-      "name": "Cello Forest",
-      "url": "https://open.spotify.com/track/3p0fbbsb3DczN0LspSgO6r"
+      "duration_ms": 314573,
+      "name": "8 Humoresques, Op.101: No.7, Poco lento e grazioso (Arr. for Violin, Vibraphone and Piano by Cho Yoonseung)",
+      "url": "https://open.spotify.com/track/78BAlsZXq7OxquB7hsz4TM"
     },
     {
       "added_at": "2026-11-27 05:52:19",

@@ -2,7 +2,7 @@
 
 ### [Klangphonics Radio](https://open.spotify.com/playlist/37i9dQZF1E4EMdfaADzDUr)
 
-> With Douran, Traf, Mokado and more
+> With Douran, winterburn, Mokado and more
 
 416 songs - 1 day 7 hr 57 min
 

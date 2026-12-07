@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-76 songs - 3 hr 56 min
+77 songs - 4 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -31,7 +31,8 @@
 | [Dolly Suite, Op.56 \- for piano duet: 1\. Berceuse](https://open.spotify.com/track/6yWwjmf0tRbumPbV3dVLDV) | [Gabriel Fauré](https://open.spotify.com/artist/2gClsBep1tt1rv1CN210SO), [Katia & Marielle Labèque](https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2) | [Sisters](https://open.spotify.com/album/17lELLYOvxjy8CM6TjJxJb) | 2:53 | 2026-08-20 | 2026-10-30 |
 | [En blanc et noir, L.134: 1\. Avec emportement](https://open.spotify.com/track/3mdIw4kS2KUbEbiIjngd3v) | [Claude Debussy](https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP), [Katia & Marielle Labèque](https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2) | [Women play Debussy](https://open.spotify.com/album/4lyxKq3nXW9mSfLH5g6XxY) | 4:24 | 2026-06-13 |  |
 | [En blanc et noir, L.134: 2\. Lent\. Sombre](https://open.spotify.com/track/5QhIIZHq2sQ5myuFZg0IrG) | [Claude Debussy](https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP), [Katia & Marielle Labèque](https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2) | [Women play Debussy](https://open.spotify.com/album/4lyxKq3nXW9mSfLH5g6XxY) | 6:48 | 2026-06-13 |  |
-| [Experiences No\. 1](https://open.spotify.com/track/4X771AyxuaxohugcynNFkJ) | [John Cage](https://open.spotify.com/artist/1Z3fF5lZdCM0ZHugkGoH8s), [Katia & Marielle Labèque](https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2) | [Minimalism for Winter](https://open.spotify.com/album/3NxxzpbN4WNKCeY2Q1FGNn) | 2:19 | 2026-06-13 |  |
+| [Experiences No\. 1](https://open.spotify.com/track/4X771AyxuaxohugcynNFkJ) | [John Cage](https://open.spotify.com/artist/1Z3fF5lZdCM0ZHugkGoH8s), [Katia & Marielle Labèque](https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2) | [Minimalism for Winter](https://open.spotify.com/album/3NxxzpbN4WNKCeY2Q1FGNn) | 2:19 | 2026-06-13 | 2026-12-07 |
+| [Fantasy in F minor, D\. 940 \(Op.103\) for piano duet: 1\. Allegro molto moderato](https://open.spotify.com/track/1hr9L7FOEvbDNJMdsiWGRi) | [Franz Schubert](https://open.spotify.com/artist/2p0UyoPfYfI76PCStuXfOP), [Katia & Marielle Labèque](https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2) | [Sisters](https://open.spotify.com/album/17lELLYOvxjy8CM6TjJxJb) | 5:05 | 2026-12-07 |  |
 | [Fantasy in F minor, D\. 940 \(Op.103\) for piano duet: 3\. Allegro vivace](https://open.spotify.com/track/3T18PFp9FaLNkW3M2Mvg8l) | [Franz Schubert](https://open.spotify.com/artist/2p0UyoPfYfI76PCStuXfOP), [Katia & Marielle Labèque](https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2) | [Classique Feel Good](https://open.spotify.com/album/6HBzDcJBcwXh0GkzKo7mSU) | 6:25 | 2026-06-13 |  |
 | [Gameland](https://open.spotify.com/track/0hgks30iXkIyju4sGXtCh7) | [David Chalmin](https://open.spotify.com/artist/7JLeeI3o762IePxWjgs6MT), [Katia & Marielle Labèque](https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2), [Raphaël Seguinier](https://open.spotify.com/artist/3PWCvY1xg68UCLnviD8rFy), [Nicola Tescari](https://open.spotify.com/artist/0c3LvuiTNcaDYbkaVFwLSW) | [Classical Study: Minimalism](https://open.spotify.com/album/6TtbtF7TWYZH3H5Vedc6Yc) | 6:06 | 2026-06-13 |  |
 | [Gnossienne n° 1](https://open.spotify.com/track/1X4P2r2UKT5HvruA8NkYNz) | [Katia & Marielle Labèque](https://open.spotify.com/artist/7vWzw4VcdQq4njOSGByMR2) | [Erik Satie](https://open.spotify.com/album/7lY1G1ERfl1VBTYCSCoLT7) | 3:50 | 2026-09-30 |  |

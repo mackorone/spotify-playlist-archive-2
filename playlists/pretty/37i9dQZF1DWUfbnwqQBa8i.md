@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUfbnwqQBa8i.md) - [plain]
 
 > All the best music from New Classical in 2026\. Cover: Maria Dueñas
 
-[Spotify](https://open.spotify.com/user/spotify) - 30,847 likes - 93 songs - 6 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 30,963 likes - 93 songs - 6 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

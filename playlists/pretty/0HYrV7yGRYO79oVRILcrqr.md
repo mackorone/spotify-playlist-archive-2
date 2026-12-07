@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,054 likes - 108 songs - 6 hr 53 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,056 likes - 114 songs - 7 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -116,5 +116,11 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 106 | [Hurricane](https://open.spotify.com/track/6VNJ3lVUQe1fxE0Xj0KHGq) | [Groove Vultures](https://open.spotify.com/artist/4mxU5Dnd342CsqAS6viJuj) | [Hurricane](https://open.spotify.com/album/1PJK4bgT3KLWU3Knc1EiCz) | 5:13 |
 | 107 | [Vidas Pasadas](https://open.spotify.com/track/6Rvpe5Db2ZzZeIHOH5TciE) | [Deserts](https://open.spotify.com/artist/40ABL58vej8tTW6juCoWds) | [Vidas Pasadas](https://open.spotify.com/album/1zMRPVPf1vMEV6PRShCXNR) | 4:05 |
 | 108 | [Preguntas Encendidas](https://open.spotify.com/track/7mi9Iz5mgyhcDFieMt1y1V) | [The Tramp´s Dream](https://open.spotify.com/artist/4cfmG5lJlSVg4Powvjo45l) | [Preguntas Encendidas](https://open.spotify.com/album/4pbsJBZQMX65u2Cl3DwLrB) | 5:42 |
+| 109 | [We are failing](https://open.spotify.com/track/6h9spERjYjSqIBdlXqCBeB) | [Anthony Piovani](https://open.spotify.com/artist/4U5oTPksER3CTLowUepiNg) | [We are failing](https://open.spotify.com/album/3cD88wxbukQmQfrguQCRTI) | 3:33 |
+| 110 | [Bånn Gass Uten Sele \- 2024 Remastered Version](https://open.spotify.com/track/0vWQ7onpuODaJ00ho0RMOK) | [Broomwagon passengers](https://open.spotify.com/artist/1ZcwUetUaOaKNbCF4aJxgu) | [Ud På Hekkan](https://open.spotify.com/album/3XDe3UeW12YXaQWtIMNJ1b) | 3:49 |
+| 111 | [My light and salvation](https://open.spotify.com/track/060lKoXLKqXfnr1DSPpuS2) | [Faby Heavenly Rock](https://open.spotify.com/artist/6yYt5hgzgGJoHX0zzte2GW) | [My light and salvation](https://open.spotify.com/album/35KTBWOjg8EpbaUSBx8AAn) | 4:00 |
+| 112 | [Panika](https://open.spotify.com/track/4unJXLelytmJhZNLrqKHfT) | [ScRapMan](https://open.spotify.com/artist/3La6vxZM6rVWndbrfWP5rb) | [Panika](https://open.spotify.com/album/6ciHfrC6onOD6NUjtvyw64) | 3:38 |
+| 113 | [Yaşam Perdesi](https://open.spotify.com/track/2EJRxrjnKcZdsLZAOhLJjl) | [Ezgi Beyaz](https://open.spotify.com/artist/30u3kgfKIsog5Yeddrz8DB) | [Yaşam Perdesi](https://open.spotify.com/album/3jysc58Ynzd9kqBzc69DER) | 3:02 |
+| 114 | [クロスドライブ](https://open.spotify.com/track/6y5wWoR1Mip8sYYHafd1B5) | [Mothership](https://open.spotify.com/artist/5gUFa7DzvlfNwLHO3eFqtr) | [クロスドライブ](https://open.spotify.com/album/3UKTOGvCLLvUmSKPRjL6aa) | 3:52 |
 
-Snapshot ID: `AAANjftnVi1kpyMor9vzmZj+9HnNdV2Z`
+Snapshot ID: `AAANkxOjW8VF1ERF71WIwNAOBIDb4jhC`

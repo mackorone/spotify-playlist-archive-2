@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbApqiewDQsL.md) - [plain]
 
 > The 75 best Latin songs from new, independent artists in 2026, as chosen by our editors\. Cover: Ilusion Eterno
 
-[Spotify](https://open.spotify.com/user/spotify) - 18,620 likes - 75 songs - 3 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 18,652 likes - 75 songs - 3 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWvgjYSMUA0Z.md) - [plain]
 
 > Music to encourage emotional and physical healing through Reiki.
 
-[Spotify](https://open.spotify.com/user/spotify) - 277,940 likes - 174 songs - 8 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 277,975 likes - 174 songs - 8 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -183,4 +183,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWvgjYSMUA0Z.md) - [plain]
 | 173 | [Soft Rays](https://open.spotify.com/track/1YhSbspYxHcaEdbl3faWno) | [Kai Stellar](https://open.spotify.com/artist/5Ni9tbQ9r28mw5RS8AyGQr) | [Soft Rays](https://open.spotify.com/album/1FRbznRmaHORqPniW6aSqB) | 2:50 |
 | 174 | [Quiet Moments](https://open.spotify.com/track/5AcLksLgWKiVt6WfXciyMk) | [Natthiko](https://open.spotify.com/artist/2WhAGlrlrhnSrEtFnahLmh) | [Quiet Moments](https://open.spotify.com/album/6rBELPcFLQMlCdmJ5n7Q8t) | 2:32 |
 
-Snapshot ID: `AAAAAFnvPgSfcBf9MK6etI27Iz7bLtap`
+Snapshot ID: `AAAAAJxpS0F0ew41Sz9HoOT2jK08pRr3`

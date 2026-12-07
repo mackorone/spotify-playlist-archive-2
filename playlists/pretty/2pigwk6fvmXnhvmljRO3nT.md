@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 
 > 
 
-[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,501 songs - 21 day 14 hr 29 min
+[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,527 songs - 21 day 16 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -6781,7 +6781,7 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 | 6771 | [Can I See You Tonight?](https://open.spotify.com/track/1cpmW4m6NVcAI33ZDEGwjZ) | [Eyedress](https://open.spotify.com/artist/3XxNRirzbjfLdDli06zMaB) | [Let's Skip to the Wedding](https://open.spotify.com/album/04uOXDWUgZmTps35RqDBg4) | 2:37 |
 | 6772 | [Fighting Gold](https://open.spotify.com/track/7mjio4U2J4q19ArbF9jI58) | [Coda](https://open.spotify.com/artist/2xcKG6XtsW4NV5zMXWuL6n) | [Fighting Gold](https://open.spotify.com/album/6NN3fciOweTHrNdMBYtW1g) | 4:13 |
 | 6773 | [Gone](https://open.spotify.com/track/6Aslruh5oCnzDKWTALrHOZ) | [coldrain](https://open.spotify.com/artist/4pCVGaLWxDe4d8bsjsnmUM) | [VENA](https://open.spotify.com/album/0GC8hjVn9Jz5oEq9gFj9KV) | 4:12 |
-| 6774 | [MAYDAY \(feat\. Ryo from Crystal Lake\)](https://open.spotify.com/track/2wJJNgD6GrKoQ435VxTRv6) | [coldrain](https://open.spotify.com/artist/4pCVGaLWxDe4d8bsjsnmUM), [Ryo](https://open.spotify.com/artist/3krgsgh3jIRarpbhVP0nUY) | [THE SIDE EFFECTS](https://open.spotify.com/album/1BGWyz8x5J2qChX1X0r60e) | 3:47 |
+| 6774 | [MAYDAY \(feat\. Ryo Kinoshita\)](https://open.spotify.com/track/2wJJNgD6GrKoQ435VxTRv6) | [coldrain](https://open.spotify.com/artist/4pCVGaLWxDe4d8bsjsnmUM), [Ryo Kinoshita](https://open.spotify.com/artist/0hFOSb4sdsDLsAhwwSheWH) | [THE SIDE EFFECTS](https://open.spotify.com/album/1BGWyz8x5J2qChX1X0r60e) | 3:47 |
 | 6775 | [Gohotekitobikatanosusume](https://open.spotify.com/track/0cLUVjdaZAdouPRhXMTC1h) | [Creepy Nuts](https://open.spotify.com/artist/0pWR7TsFhvSCnbmHDjWgrE) | [INDIES COMPLETE](https://open.spotify.com/album/3SB17QmsAB1BquwIHOsaJA) | 4:00 |
 | 6776 | [のびしろ](https://open.spotify.com/track/3bbIIVIwBoLqVcLebiEJFo) | [Creepy Nuts](https://open.spotify.com/artist/0pWR7TsFhvSCnbmHDjWgrE) | [Case](https://open.spotify.com/album/0IvA5XFjp5QAxBPgfPaEYG) | 3:56 |
 | 6777 | [Joendanyusho](https://open.spotify.com/track/0xY7a4jEFVizkl6xvI8xaH) | [Creepy Nuts](https://open.spotify.com/artist/0pWR7TsFhvSCnbmHDjWgrE) | [INDIES COMPLETE](https://open.spotify.com/album/3SB17QmsAB1BquwIHOsaJA) | 3:59 |
@@ -8509,5 +8509,31 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 | 8499 | [Let It Pass](https://open.spotify.com/track/2HLtRAcBAWd4y7TfVVoIpm) | [Jakob](https://open.spotify.com/artist/4ub2v80S4RIceZRGnlhjTr) | [Bedroom Tapes](https://open.spotify.com/album/0sq2X96utAWNbhvRZU1oxe) | 2:06 |
 | 8500 | [Delayed](https://open.spotify.com/track/5TKrJSumMtmXTKVl2h7zmD) | [TEMPOREX](https://open.spotify.com/artist/3BBCgZVbXFRzcnT1ewVfRt) | [Bowling](https://open.spotify.com/album/4dM8zWbltC75lrKKQP7U3e) | 2:02 |
 | 8501 | [Lava Lamp](https://open.spotify.com/track/37wxO3HU6CRkcprew6z61c) | [Cuco](https://open.spotify.com/artist/2Tglaf8nvDzwSQnpSrjLHP) | [Songs4u](https://open.spotify.com/album/2bLdzrKZaJTEZvoeJPzMxx) | 5:08 |
+| 8502 | [i'd find you](https://open.spotify.com/track/1XrLgICxJEqkgDmiuANWC7) | [phendste](https://open.spotify.com/artist/2bZ9fMqMY3l3GGzjgJJRyH) | [under the rug](https://open.spotify.com/album/2dEqqZZV87Y0qFhUPQNmb3) | 2:45 |
+| 8503 | [unconditionally](https://open.spotify.com/track/54CwEH4WvwMvoPPoOstJy7) | [Takayoshi](https://open.spotify.com/artist/6LszZyd03prLB8lIPbZ9Uo) | [unconditionally](https://open.spotify.com/album/0NqvqX6A7CPHSO45chJZdA) | 1:17 |
+| 8504 | [Heaven](https://open.spotify.com/track/4XYo3W8U6IY42EbB01rnR4) | [Clairo](https://open.spotify.com/artist/3l0CmX0FuQjFxr8SK7Vqag) | [Heaven](https://open.spotify.com/album/26tFSM2HfVCB0a4OLVxU4f) | 3:53 |
+| 8505 | [Chandelier](https://open.spotify.com/track/4ENgK9ehJ9PxxrjY2iEH1j) | [Will Paquin](https://open.spotify.com/artist/0oouuXi8tdasgUgk520Jy6) | [Chandelier](https://open.spotify.com/album/6AwNJANbo1BQXGkykC25RN) | 2:07 |
+| 8506 | [Memories](https://open.spotify.com/track/1AoM7PoU3LfNBd337s1z1R) | [Letskey](https://open.spotify.com/artist/3Nx5BoKQp5CO0J8YJq5wSS) | [Memories](https://open.spotify.com/album/2qlIIfCHqlt0gTDWcvfr8v) | 1:51 |
+| 8507 | [Greek Tragedy](https://open.spotify.com/track/28C4nmrd7BTu0XbOmaTHZr) | [The Wombats](https://open.spotify.com/artist/0Ya43ZKWHTKkAbkoJJkwIB) | [Glitterbug \(Deluxe Edition\)](https://open.spotify.com/album/0n5sLhq91buJwIW4j3Ji0I) | 3:29 |
+| 8508 | [My Girl](https://open.spotify.com/track/5G1tZ7WSNHmvu5mzs3BpQe) | [Kan Sano](https://open.spotify.com/artist/5b3ZFm6P1lpZIASMDnBDs9) | [Ghost Notes](https://open.spotify.com/album/7rcd76R4bI3M4wiHvaz8n8) | 4:25 |
+| 8509 | [any noise](https://open.spotify.com/track/2tUFJkiyizs7IYUUcHkRKL) | [iVy](https://open.spotify.com/artist/70lDezP0StoGMa58IcLXCc) | [Confused Apatite](https://open.spotify.com/album/0Rnf4wKgekq0mjLRvvlUS2) | 3:58 |
+| 8510 | [Never](https://open.spotify.com/track/5lI3s96SQUYKSi622JHg7l) | [Mag.Lo](https://open.spotify.com/artist/4pRlsLqOBsPKbTr4aSAe2y), [O Super](https://open.spotify.com/artist/5pkyK1GpSOzRAYqs7XclPo) | [Never](https://open.spotify.com/album/7J5WvYPiHkg9b9S5cYzyzT) | 6:24 |
+| 8511 | [Watashi de Aritai](https://open.spotify.com/track/3LR769KBhvZzdP4D2oDXEe) | [Momoka Kisaki](https://open.spotify.com/artist/1CP2ElxvOk08sIZn9xXfl4) | [Watashi de Aritai](https://open.spotify.com/album/3FypCTaJ7tm4IW7b07S1XZ) | 2:36 |
+| 8512 | [Gift](https://open.spotify.com/track/19nxapLc7uFm0kII0uOp8M) | [Masayoshi Oishi](https://open.spotify.com/artist/2NmgIfLAFl1DD1FZOY4YqC) | [Gift](https://open.spotify.com/album/0ZoP5F7BK2l3qzFXbl1eyy) | 3:14 |
+| 8513 | [Think Twice](https://open.spotify.com/track/0DiovsXls6yfe3Jyc9EDH5) | [Higgo](https://open.spotify.com/artist/0f1qSxprIDtLaJfIaEJb64), [piri](https://open.spotify.com/artist/4DpmPt7gfAAq7WEx0E1X8s) | [Think Twice](https://open.spotify.com/album/1j9JM0DbhwWEcB9ZrZuz4a) | 2:58 |
+| 8514 | [1:05](https://open.spotify.com/track/4bjNOhOMvqFPflwHIaS7Fw) | [The Black Skirts](https://open.spotify.com/artist/6WeDO4GynFmK4OxwkBzMW8) | [TEAM BABY](https://open.spotify.com/album/4x4xyLYUjyyBqKlkFT4YdY) | 4:00 |
+| 8515 | [EVERYTHING](https://open.spotify.com/track/19Hg1UCZaCdpHB37L7x63X) | [The Black Skirts](https://open.spotify.com/artist/6WeDO4GynFmK4OxwkBzMW8) | [TEAM BABY](https://open.spotify.com/album/4x4xyLYUjyyBqKlkFT4YdY) | 4:53 |
+| 8516 | [R.I.P\. \(feat\. Trippie Redd\)](https://open.spotify.com/track/4HKWrGhNxub4PTLg5CM5fW) | [Joji](https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq), [Trippie Redd](https://open.spotify.com/artist/6Xgp2XMz1fhVYe7i6yNAax) | [BALLADS 1](https://open.spotify.com/album/5mIImcsuqpiSXg8XvFr81I) | 2:38 |
+| 8517 | [Highway Summer](https://open.spotify.com/track/3Y67thlnvXOmONSDOWfx3q) | [Nyarons](https://open.spotify.com/artist/4L5K9BR3qaZQw8QAoMBUta) | [Highway Summer](https://open.spotify.com/album/36GoH3YzJK91qr2gADkkIN) | 3:29 |
+| 8518 | [Loving And Letting Go](https://open.spotify.com/track/3Zv4HZiyM8TeAbYGdWysXw) | [Phum Viphurit](https://open.spotify.com/artist/5mqguTgtaoCMNMZD6txCh6) | [The Greng Jai Piece](https://open.spotify.com/album/1I9TAJhnJucoNfu2KX8Hcg) | 3:48 |
+| 8519 | [So Anxious](https://open.spotify.com/track/2zbjlcLi1VQWqDNYdhyx1l) | [Ginuwine](https://open.spotify.com/artist/7r8RF1tN2A4CiGEplkp1oP) | [100% Ginuwine](https://open.spotify.com/album/0yfC7hiO3iAaVvNCVcwjVY) | 4:36 |
+| 8520 | [Main Theme](https://open.spotify.com/track/010Aw9Ndss0NOeryzNKYOu) | [LouisF](https://open.spotify.com/artist/2Y80639gKkALTSJ0YHEoo1) | [Balatro \(Original Game Soundtrack\)](https://open.spotify.com/album/3tH2uMqhU1hP9BBOkDkXIZ) | 4:01 |
+| 8521 | [let's stay the same?](https://open.spotify.com/track/23EXsfh1TuK7MBN930N8Bc) | [planet girl](https://open.spotify.com/artist/40DgzqFfLrkIx2mas3Bpfv), [Ryce](https://open.spotify.com/artist/0gKR8NI5vgeG9kCyt8q06v) | [let's stay the same?](https://open.spotify.com/album/2UDpidKSNBRDS0MhH6cgSx) | 3:28 |
+| 8522 | [Lights, Camera, Action! \- Studiopolis Zone Act 1](https://open.spotify.com/track/4aKkhZmKHRqW1mYKI0VTtC) | [Tee Lopes](https://open.spotify.com/artist/5ZOKvzD4GQ7Yg2CS4CVbRb) | [Sonic Mania Original Sound Track \(Selected Edition\)](https://open.spotify.com/album/0WkLss7gRrFrdL7wuicps5) | 3:07 |
+| 8523 | [Smell of the Game](https://open.spotify.com/track/7vUKip3joY0OJLCEdJVxNu) | [NAOKI](https://open.spotify.com/artist/1kTNpTvrWVm1t2RugctBPc), [Arc System Works](https://open.spotify.com/artist/7vlM4bn4gPubcmntK8UBp0) | [GUILTY GEAR \-STRIVE\- ORIGINAL SOUNDTRACK Necessary Discrepancy \(1\)](https://open.spotify.com/album/7ifypUN50jKj7a6UfpqZY3) | 5:08 |
+| 8524 | [Love Was Really Gone \- 2018 Remaster](https://open.spotify.com/track/2aaOJJd2fBkd4es7vI2h2a) | [Makoto Matsushita](https://open.spotify.com/artist/5qm3bAgsYq5aBOymqkM4gG) | [FIRST LIGHT \(+1; 2018 Remaster\)](https://open.spotify.com/album/6iHAKqapZLwgw9yIrVgsUT) | 5:47 |
+| 8525 | [Jazzy Night](https://open.spotify.com/track/2iP6exQGD1fvkF4gdh0pb2) | [Miki Matsubara](https://open.spotify.com/artist/4hUmsYcvD8C5zuVSP93jb1) | [Who Are You? \(Remastered\)](https://open.spotify.com/album/0qr10azZdw1qbUkz0IKiV6) | 3:51 |
+| 8526 | [ヒトヒラノキミ](https://open.spotify.com/track/7e9MrUP5dyB23lxor5Gi3J) | [susumu.](https://open.spotify.com/artist/1MNhL3vOZZu1179Z031OF5) | [ヒトヒラノキミ](https://open.spotify.com/album/0ysBWjmmOtzUYLZQ8KJatC) | 3:02 |
+| 8527 | [Haru \(with meenoi\)](https://open.spotify.com/track/7BQfXOQiDBvDr1tamfYwwT) | [Bronze](https://open.spotify.com/artist/4YJiSEvipvRRttmmpvT3U7), [Meenoi](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH) | [Aquarium](https://open.spotify.com/album/22QfrmF0MIxc9In6DWqF1v) | 3:43 |
 
-Snapshot ID: `AAAOWuQLWe2pgFao+bcnwLP7T4IB3AFE`
+Snapshot ID: `AAAOdBCL6UR25rXHCUYG7xLCzB1OXe9/`

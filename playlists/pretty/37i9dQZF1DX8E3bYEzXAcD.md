@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8E3bYEzXAcD.md) - [plain]
 
 > "Omringd door muizen om motors en al die vieze ratten\. Voor die hele kleine prijs is hij niet meer je makker." \- Casperr
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,356 likes - 40 songs - 1 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 38,382 likes - 40 songs - 1 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

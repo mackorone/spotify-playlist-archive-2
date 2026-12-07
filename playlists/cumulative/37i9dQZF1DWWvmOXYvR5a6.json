@@ -7782,7 +7782,7 @@
       ],
       "date_added": "2026-05-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 150967,
       "name": "INSTAGRAM",
       "url": "https://open.spotify.com/track/7FLQ0h6DKO9s29WLzzHnVe"
@@ -10952,6 +10952,24 @@
       "duration_ms": 183428,
       "name": "NEW AMBITION SOUND!",
       "url": "https://open.spotify.com/track/0U9DUG6WjqUjRsvEMziUJC"
+    },
+    {
+      "album": {
+        "name": "H.",
+        "url": "https://open.spotify.com/album/2GD6ONtkOQI3yb2qdwR1I1"
+      },
+      "artists": [
+        {
+          "name": "HYOI",
+          "url": "https://open.spotify.com/artist/4sbejcT4ZvYQmTVfMGbGYG"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147735,
+      "name": "NEW GIRL",
+      "url": "https://open.spotify.com/track/4t9EjpqGnvACIsbLjnQRCl"
     },
     {
       "album": {
@@ -16258,7 +16276,7 @@
       ],
       "date_added": "2026-09-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 192000,
       "name": "TOOTHBRUSH (feat. Kid Milli)",
       "url": "https://open.spotify.com/track/6PKy6mq3vDFNHGjkQv5sUR"
@@ -17618,7 +17636,7 @@
       ],
       "date_added": "2026-04-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 202035,
       "name": "Who you?",
       "url": "https://open.spotify.com/track/3IVMl7rrOX8BbQ8LNyotb0"

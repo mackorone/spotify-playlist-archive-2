@@ -4,7 +4,7 @@
 
 > Deutschrap für die emotions\. Cover: Mucco
 
-440 songs - 19 hr 52 min
+441 songs - 19 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@
 | [365](https://open.spotify.com/track/2puYoLAcArVFbFUceFYlYX) | [Sampagne](https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS) | [365](https://open.spotify.com/album/3JCoyTgwaB67uFXXDZKiDD) | 2:05 | 2026-11-16 |  |
 | [4:30](https://open.spotify.com/track/2jzNTyPpenfoZ6qeQzhn9d) | [Eddin](https://open.spotify.com/artist/2Diqn1jFkehRd9MVDGKGdq) | [4:30](https://open.spotify.com/album/1LWzvRKoiXyUAzmbA9IUQy) | 2:50 | 2025-12-19 | 2026-01-31 |
 | [6 Kugeln](https://open.spotify.com/track/7bFQISsrghalrVI3BbPXs2) | [Kane](https://open.spotify.com/artist/7g8mQetiw4nzFyy0i9RTvf) | [6 Kugeln](https://open.spotify.com/album/1oUIROs1hGFj45271O2h0T) | 3:04 | 2025-08-28 |  |
-| [6 Minuten](https://open.spotify.com/track/2yCA2pTaO6RaU8r9o8CpnI) | [Samra](https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0), [Alice Stark](https://open.spotify.com/artist/6012kczHExxqLw3N9xnEZ4) | [6 Minuten](https://open.spotify.com/album/28KN9ZvJ3YMKhMKqht0wZ0) | 2:54 | 2024-06-28 |  |
+| [6 Minuten](https://open.spotify.com/track/2yCA2pTaO6RaU8r9o8CpnI) | [Samra](https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0), [Alice Stark](https://open.spotify.com/artist/6012kczHExxqLw3N9xnEZ4) | [6 Minuten](https://open.spotify.com/album/28KN9ZvJ3YMKhMKqht0wZ0) | 2:54 | 2024-06-28 | 2026-12-07 |
 | [7 LEERE ZIMMER \(feat\. Henning May\)](https://open.spotify.com/track/2t5zRm6bgu4TRvmELiEsDV) | [Ufo361](https://open.spotify.com/artist/5pVRwX5ZQR7hfJ18w8ZYkl), [Henning May](https://open.spotify.com/artist/1cH0i2n6YLrWFDDemqztay) | [7 LEERE ZIMMER \(feat\. Henning May\)](https://open.spotify.com/album/2qDDjSZ24ITB4ah9LCBCBc) | 2:30 | 2024-10-24 | 2025-05-22 |
 | [9 Leben \(Eins übrig\)](https://open.spotify.com/track/61qrYKersfFpefdPPwGYkH) | [Marteria](https://open.spotify.com/artist/3nDNDLcZuSto4k9u4AbcLB) | [9 Leben \(Eins übrig\)](https://open.spotify.com/album/7zkV4UJ6oToN21XonJTX5H) | 2:43 | 2026-04-09 | 2026-06-04 |
 | [Abendkleider und Nadelstreifen](https://open.spotify.com/track/5xMX2H3NpXB0Kv1nRTSB8O) | [Schmyt](https://open.spotify.com/artist/2DysK49GjODUdRupTMZrfb) | [Universum regelt](https://open.spotify.com/album/7fZRhnOouYC7iDsIP4XCWh) | 2:47 | 2024-11-18 | 2024-12-14 |
@@ -379,6 +379,7 @@
 | [tempo](https://open.spotify.com/track/2sTXJinZQxl58tFCTYtEqa) | [Sampagne](https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS), [badchieff](https://open.spotify.com/artist/6GoNVmYCl0yUm4pEp80vn6), [CRO](https://open.spotify.com/artist/3utZ2yeQk0Z3BCOBWP7Vlu) | [tempo](https://open.spotify.com/album/3T77zsspapRdhGH9FXf4A7) | 2:44 | 2024-06-28 |  |
 | [Therapie](https://open.spotify.com/track/4DmkCxj5WLnT3LQDG0MUY0) | [Aymen](https://open.spotify.com/artist/28TqrmNSPiKo5w3WVb3A3N), [Kauta](https://open.spotify.com/artist/706cem551IzKiczuAQIEDw) | [Therapie](https://open.spotify.com/album/33zy8DA1rCHiRbfF5VnmOW) | 3:15 | 2025-05-15 | 2026-09-01 |
 | [TIEFPUNKT](https://open.spotify.com/track/58O70zSrgckp8Kli3kSqXn) | [HoodBlaq](https://open.spotify.com/artist/1Wic7dyEeEpQXDBbDf6HKm), [Kontra K](https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK) | [TIEFPUNKT](https://open.spotify.com/album/5ePq52Y4bcPnNpe0P3j5RM) | 3:08 | 2026-06-11 | 2026-09-30 |
+| [Tilt !](https://open.spotify.com/track/2MG43BjnZcOxPGmMq2W58C) | [Peter Fox](https://open.spotify.com/artist/6rqlONGmPuP2wJVSfliLBI), [2nd Movement](https://open.spotify.com/artist/5DCgpyMu3ZltrfnFEvSqcL) | [Tilt !](https://open.spotify.com/album/23JX2gKkp8WFbAz3ZVtEoq) | 3:19 | 2026-12-03 |  |
 | [Tinnitus](https://open.spotify.com/track/4SamJ1uIL2OzAFgDGdnhx0) | [Nina Chuba](https://open.spotify.com/artist/2kS9NyuATpYwjeB93h24H5) | [Glas](https://open.spotify.com/album/1oMWwWSqcGxpn2YhsYkNt6) | 3:02 | 2024-06-28 | 2024-12-10 |
 | [Titan](https://open.spotify.com/track/4Z2oZGSnpQaPOTnKkg8A6h) | [Apsilon](https://open.spotify.com/artist/6JqtADDgBVPjLBRFwqjuFm) | [Titan](https://open.spotify.com/album/4HBMG7zg1DA95a7mj7Wyzl) | 3:06 | 2026-02-27 | 2026-07-27 |
 | [Tochter](https://open.spotify.com/track/4FQ4jb3BC5ZieMSeOJGwMc) | [Disarstar](https://open.spotify.com/artist/7BSNHln0lSqyDHdQ3sv0Q5), [Jassin](https://open.spotify.com/artist/2hRKaY76bYHW5uCvHqbeMh) | [Tochter](https://open.spotify.com/album/0pf0lpX0VnYbL1aBgxEz1o) | 2:50 | 2025-08-14 | 2025-09-24 |

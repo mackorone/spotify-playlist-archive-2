@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVh9guDyUECQ.md) - [plain]
 
 > Lo mejor del Trap, Rap, R&B, Afrobeats y Reggaeton Cristiano\. Foto: Jay Kalyl
 
-[Spotify](https://open.spotify.com/user/spotify) - 281,219 likes - 80 songs - 4 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 281,220 likes - 80 songs - 4 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVh9guDyUECQ.md) - [plain]
 | 79 | [Crop Tee](https://open.spotify.com/track/308bZ1L9oG2gW5ue9UiaQY) | [Tati](https://open.spotify.com/artist/6PeWKrXDceXYWr8RySGo1v) | [Crop Tee](https://open.spotify.com/album/5O7j5owdqHtNkPcBrtsA0N) | 2:39 |
 | 80 | [NO QUIERO MÁS NA'](https://open.spotify.com/track/2whIRS3t0wWh087udFoQqo) | [Alex Zurdo](https://open.spotify.com/artist/0WI8OfWCRvK4nGHmKfFQmd) | [ZONA ZERO](https://open.spotify.com/album/5uTJhKMzCg0JTM63hnUmAB) | 3:02 |
 
-Snapshot ID: `AAAAAPW1faoAAou7M7TdtjZ1LBKYMyQj`
+Snapshot ID: `AAAAANZ39iP1ErkEI51i8OwqtiwkRkhj`

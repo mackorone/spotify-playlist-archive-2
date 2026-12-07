@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8X9gjW0N3D7.md) - [plain]
 
 > De la musique québécoise pour tous les goûts\.  Photo: Avril Jensen
 
-[Spotify](https://open.spotify.com/user/spotify) - 70,815 likes - 75 songs - 4 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 70,816 likes - 75 songs - 4 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,8 +49,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8X9gjW0N3D7.md) - [plain]
 | 39 | [Natalie \(40 Seasons Later\)](https://open.spotify.com/track/1bsLzTJRbc3uUm8PNJV5vM) | [Milk & Bone](https://open.spotify.com/artist/4fmvA5uVlZUNsje29D1PaW) | [Natalie \(40 Seasons Later\)](https://open.spotify.com/album/1E2IiNX98czYyc2R5T0vk1) | 5:32 |
 | 40 | [Dans une autre vie](https://open.spotify.com/track/1VJdtTZWeTouSi3y6ik8zR) | [maudit vincent](https://open.spotify.com/artist/25mJaUC1juKOVjIfb0JUqJ) | [Dans une autre vie](https://open.spotify.com/album/7eBxs9932wKP0HmVMtpuE0) | 3:59 |
 | 41 | [Avant qu'il soit trop tard](https://open.spotify.com/track/2y5sRb7a6wTo2pw3QCEbv8) | [GreenWoodz](https://open.spotify.com/artist/4unjY2cWa4org4JmrS0GES) | [Malgré la tempête \(Deluxe\)](https://open.spotify.com/album/2AMcBo3OVy62xvx5mTzp1N) | 2:40 |
-| 42 | [Postcard](https://open.spotify.com/track/4WQ8w6jr2ZPZ021iUm2J1D) | [Sophia Bel](https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6) | [Postcard](https://open.spotify.com/album/2sd2am38eV9C5aKSnmZpAg) | 3:06 |
-| 43 | [Dessine\-moi](https://open.spotify.com/track/7tARDOYKtwaW8vm2Qv56j4) | [Vincent Vallières](https://open.spotify.com/artist/2iG6QPoQAVjR93cWyMKqen), [Lili\-Rose Vallières](https://open.spotify.com/artist/0sNTdnuGnyvDlufisk3Epj) | [Les saisons, les secondes](https://open.spotify.com/album/5DZUml3CivElTaNRYZJvvt) | 4:36 |
+| 42 | [Dessine\-moi](https://open.spotify.com/track/7tARDOYKtwaW8vm2Qv56j4) | [Vincent Vallières](https://open.spotify.com/artist/2iG6QPoQAVjR93cWyMKqen), [Lili\-Rose Vallières](https://open.spotify.com/artist/0sNTdnuGnyvDlufisk3Epj) | [Les saisons, les secondes](https://open.spotify.com/album/5DZUml3CivElTaNRYZJvvt) | 4:36 |
+| 43 | [Postcard](https://open.spotify.com/track/4WQ8w6jr2ZPZ021iUm2J1D) | [Sophia Bel](https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6) | [Postcard](https://open.spotify.com/album/2sd2am38eV9C5aKSnmZpAg) | 3:06 |
 | 44 | [ENCORE ENCORE](https://open.spotify.com/track/5BoKkmRZBVbpjrdoMe92TO) | [Gab Bouchard](https://open.spotify.com/artist/0J0nIuBa8qMlDnlS5QrkiP) | [ENCORE ENCORE](https://open.spotify.com/album/5PVXBvRLA9BOPnRU0CYLae) | 3:11 |
 | 45 | [Café froid](https://open.spotify.com/track/7eaVbCoIErDOGiUcBioNeY) | [King Melrose](https://open.spotify.com/artist/2AQF1jj79zuIK0HFMSPn91) | [CAFÉ FROID](https://open.spotify.com/album/2zx3dv1A7G1cnq4fwMdwR9) | 2:30 |
 | 46 | [Ce soir](https://open.spotify.com/track/6ERxoACVyeHr3Y5yhSpcM3) | [Justin Roy](https://open.spotify.com/artist/0fQlhpsdr8Qg3w1PDQ7xIc) | [Ce soir](https://open.spotify.com/album/1NV4AgVoAjgKfWpQwhYA7S) | 1:53 |

@@ -3024,7 +3024,7 @@
       ],
       "date_added": "2024-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 208747,
       "name": "Maybe This Christmas",
       "url": "https://open.spotify.com/track/3oef7EIlHHOXYIM1OMQAaH"
@@ -3132,7 +3132,7 @@
       ],
       "date_added": "2021-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 141972,
       "name": "Messed Up On Christmas",
       "url": "https://open.spotify.com/track/1hVFvOisGooNd8z9B2AMIp"
@@ -3395,6 +3395,24 @@
     },
     {
       "album": {
+        "name": "winter wishes",
+        "url": "https://open.spotify.com/album/75CXdCIqKbAa4y8lfFc4qo"
+      },
+      "artists": [
+        {
+          "name": "Lyn Lapid",
+          "url": "https://open.spotify.com/artist/4pfy05cNNTacuOQ6SiSu4v"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205240,
+      "name": "old fashioned christmas",
+      "url": "https://open.spotify.com/track/5rukTp7yZJgpIKO7eDuwZg"
+    },
+    {
+      "album": {
         "name": "Christmas is for Forgiveness",
         "url": "https://open.spotify.com/album/62BmSO3w36g8Z5BiOHWvSk"
       },
@@ -3580,6 +3598,24 @@
       "duration_ms": 206723,
       "name": "Red Dress",
       "url": "https://open.spotify.com/track/6Owqkp5aWfFy5wkkvw9ZTW"
+    },
+    {
+      "album": {
+        "name": "High School Musical: The Musical: The Holiday Special (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/389VFKfgX6qu3L25ctkEFj"
+      },
+      "artists": [
+        {
+          "name": "Olivia Rodrigo",
+          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202075,
+      "name": "River",
+      "url": "https://open.spotify.com/track/0Nzivfp90nH1WCPAMm7PV4"
     },
     {
       "album": {

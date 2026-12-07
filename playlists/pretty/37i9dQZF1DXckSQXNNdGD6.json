@@ -1,6 +1,6 @@
 {
   "description": "La banda sonora de tu orgullo. Foto: Hidrogenesse.",
-  "num_followers": 22993,
+  "num_followers": 22991,
   "original_name": "Glow Espa\u00f1a",
   "owner": {
     "name": "Spotify",
@@ -327,18 +327,22 @@
     {
       "added_at": "2026-11-10 09:36:55",
       "album": {
-        "name": "Pendiente De M\u00ed",
-        "url": "https://open.spotify.com/album/7FtFzQYSse2kL2b5cZ4hJK"
+        "name": "V\u00e1monos de aqu\u00ed",
+        "url": "https://open.spotify.com/album/7cB57OAYP688kLE9Hor4lt"
       },
       "artists": [
         {
-          "name": "LUSILLON",
-          "url": "https://open.spotify.com/artist/3boSqy30OQ3ES9e3UJb6Up"
+          "name": "Pablo Albor\u00e1n",
+          "url": "https://open.spotify.com/artist/5M9Bb4adKAgrOFOhc05Y50"
+        },
+        {
+          "name": "Indiara Sfair",
+          "url": "https://open.spotify.com/artist/5WfHQfrrbcQ3AYCcdUvPFh"
         }
       ],
-      "duration_ms": 242848,
-      "name": "Pendiente De M\u00ed",
-      "url": "https://open.spotify.com/track/1GiP9p80DQOgYs6CJre3Ok"
+      "duration_ms": 152163,
+      "name": "V\u00e1monos de aqu\u00ed",
+      "url": "https://open.spotify.com/track/7DcOJdgDYMRDKpRY4OHWiB"
     },
     {
       "added_at": "2026-11-10 09:36:55",
@@ -375,22 +379,18 @@
     {
       "added_at": "2026-11-10 09:36:55",
       "album": {
-        "name": "V\u00e1monos de aqu\u00ed",
-        "url": "https://open.spotify.com/album/7cB57OAYP688kLE9Hor4lt"
+        "name": "Pendiente De M\u00ed",
+        "url": "https://open.spotify.com/album/7FtFzQYSse2kL2b5cZ4hJK"
       },
       "artists": [
         {
-          "name": "Pablo Albor\u00e1n",
-          "url": "https://open.spotify.com/artist/5M9Bb4adKAgrOFOhc05Y50"
-        },
-        {
-          "name": "Indiara Sfair",
-          "url": "https://open.spotify.com/artist/5WfHQfrrbcQ3AYCcdUvPFh"
+          "name": "LUSILLON",
+          "url": "https://open.spotify.com/artist/3boSqy30OQ3ES9e3UJb6Up"
         }
       ],
-      "duration_ms": 152163,
-      "name": "V\u00e1monos de aqu\u00ed",
-      "url": "https://open.spotify.com/track/7DcOJdgDYMRDKpRY4OHWiB"
+      "duration_ms": 242848,
+      "name": "Pendiente De M\u00ed",
+      "url": "https://open.spotify.com/track/1GiP9p80DQOgYs6CJre3Ok"
     },
     {
       "added_at": "2026-11-10 09:36:55",

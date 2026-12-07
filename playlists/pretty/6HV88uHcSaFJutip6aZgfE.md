@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6HV88uHcSaFJutip6aZgfE.md) - [plain]
 
 > 
 
-[THE ILLUSIONIST GAMING](https://open.spotify.com/user/31dbdcr5kgqsc6cxztci4qbs66u4) - 0 likes - 56 songs - 3 hr 49 min
+[Nirmalll](https://open.spotify.com/user/31dbdcr5kgqsc6cxztci4qbs66u4) - 0 likes - 56 songs - 3 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

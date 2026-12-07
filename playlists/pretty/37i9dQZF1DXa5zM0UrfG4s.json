@@ -1,6 +1,6 @@
 {
   "description": "r\u00f8lp og s\u00e5nt",
-  "num_followers": 118431,
+  "num_followers": 118437,
   "original_name": "Livet p\u00e5 B\u00f8gda!",
   "owner": {
     "name": "Spotify",
@@ -515,6 +515,22 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
+        "name": "Staut",
+        "url": "https://open.spotify.com/album/7rdWNBNXVcwfko6Yj9BCpD"
+      },
+      "artists": [
+        {
+          "name": "Staut",
+          "url": "https://open.spotify.com/artist/3Gm11qlnZpq0J9ee9rUJ3P"
+        }
+      ],
+      "duration_ms": 206053,
+      "name": "Sj\u00e5 sole",
+      "url": "https://open.spotify.com/track/2JlwcKF4s6GGZpC37FBNbQ"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
         "name": "Cowboyhatten",
         "url": "https://open.spotify.com/album/73IJih4EONlwyZpKRHqGuS"
       },
@@ -531,22 +547,6 @@
       "duration_ms": 171667,
       "name": "Cowboyhatten",
       "url": "https://open.spotify.com/track/3t6vxZjhkjadUP9G1vfEl9"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
-        "name": "Staut",
-        "url": "https://open.spotify.com/album/7rdWNBNXVcwfko6Yj9BCpD"
-      },
-      "artists": [
-        {
-          "name": "Staut",
-          "url": "https://open.spotify.com/artist/3Gm11qlnZpq0J9ee9rUJ3P"
-        }
-      ],
-      "duration_ms": 206053,
-      "name": "Sj\u00e5 sole",
-      "url": "https://open.spotify.com/track/2JlwcKF4s6GGZpC37FBNbQ"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -667,22 +667,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "H\u00f8gt over landet",
-        "url": "https://open.spotify.com/album/368HJ9cQicPem36DDzM5Zn"
-      },
-      "artists": [
-        {
-          "name": "Rotlaus",
-          "url": "https://open.spotify.com/artist/4ivFOCSoFSwxPXQawDqylT"
-        }
-      ],
-      "duration_ms": 203722,
-      "name": "H\u00f8gt over landet",
-      "url": "https://open.spotify.com/track/235ShnKeeQKXAP7GBpSEjW"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "Pakk m\u00e6 opp",
         "url": "https://open.spotify.com/album/2HhpzupuKkeUbaLo5XhqGr"
       },
@@ -695,6 +679,22 @@
       "duration_ms": 164285,
       "name": "Pakk m\u00e6 opp",
       "url": "https://open.spotify.com/track/1ePTWidqjlndes66DLurmn"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "H\u00f8gt over landet",
+        "url": "https://open.spotify.com/album/368HJ9cQicPem36DDzM5Zn"
+      },
+      "artists": [
+        {
+          "name": "Rotlaus",
+          "url": "https://open.spotify.com/artist/4ivFOCSoFSwxPXQawDqylT"
+        }
+      ],
+      "duration_ms": 203722,
+      "name": "H\u00f8gt over landet",
+      "url": "https://open.spotify.com/track/235ShnKeeQKXAP7GBpSEjW"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -735,22 +735,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Korr ska du g\u00e5",
-        "url": "https://open.spotify.com/album/3y9LzxIyZNrsTmdUgR7l89"
-      },
-      "artists": [
-        {
-          "name": "Harlekin",
-          "url": "https://open.spotify.com/artist/0GGmZz0VoDEve3it63Rtw1"
-        }
-      ],
-      "duration_ms": 265121,
-      "name": "Korr ska du g\u00e5",
-      "url": "https://open.spotify.com/track/3HyN6W5BvRHxvs9DRAmo6C"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "Livet Slik Det Var (feat. Madel\u00e9ne)",
         "url": "https://open.spotify.com/album/3CtVuAavZZ0w3xcQgTaiKd"
       },
@@ -771,6 +755,22 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
+        "name": "Korr ska du g\u00e5",
+        "url": "https://open.spotify.com/album/3y9LzxIyZNrsTmdUgR7l89"
+      },
+      "artists": [
+        {
+          "name": "Harlekin",
+          "url": "https://open.spotify.com/artist/0GGmZz0VoDEve3it63Rtw1"
+        }
+      ],
+      "duration_ms": 265121,
+      "name": "Korr ska du g\u00e5",
+      "url": "https://open.spotify.com/track/3HyN6W5BvRHxvs9DRAmo6C"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
         "name": "La Dunken G\u00e5",
         "url": "https://open.spotify.com/album/07FbVZ878A4lQ1Ofg5Z2bb"
       },
@@ -787,18 +787,18 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Langt igjen \u00e5 g\u00e5",
-        "url": "https://open.spotify.com/album/0cHxs6tHUNshJrzAg4M867"
+        "name": "G\u00e5r det bra?",
+        "url": "https://open.spotify.com/album/77Dqvy9w0TCF3eT9RJGnYp"
       },
       "artists": [
         {
-          "name": "Rotlaus",
-          "url": "https://open.spotify.com/artist/4ivFOCSoFSwxPXQawDqylT"
+          "name": "Katastrofe",
+          "url": "https://open.spotify.com/artist/48XeauxB5rhLPXPtACuuUR"
         }
       ],
-      "duration_ms": 182824,
-      "name": "Langt igjen \u00e5 g\u00e5",
-      "url": "https://open.spotify.com/track/4sSG00XcjhgtSMbeCMIKsn"
+      "duration_ms": 143314,
+      "name": "G\u00e5r det bra?",
+      "url": "https://open.spotify.com/track/70wiewm1Q3ivY2dqTDTFzP"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -823,18 +823,18 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "G\u00e5r det bra?",
-        "url": "https://open.spotify.com/album/77Dqvy9w0TCF3eT9RJGnYp"
+        "name": "Langt igjen \u00e5 g\u00e5",
+        "url": "https://open.spotify.com/album/0cHxs6tHUNshJrzAg4M867"
       },
       "artists": [
         {
-          "name": "Katastrofe",
-          "url": "https://open.spotify.com/artist/48XeauxB5rhLPXPtACuuUR"
+          "name": "Rotlaus",
+          "url": "https://open.spotify.com/artist/4ivFOCSoFSwxPXQawDqylT"
         }
       ],
-      "duration_ms": 143314,
-      "name": "G\u00e5r det bra?",
-      "url": "https://open.spotify.com/track/70wiewm1Q3ivY2dqTDTFzP"
+      "duration_ms": 182824,
+      "name": "Langt igjen \u00e5 g\u00e5",
+      "url": "https://open.spotify.com/track/4sSG00XcjhgtSMbeCMIKsn"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -923,22 +923,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "F\u00f8r du g\u00e5r",
-        "url": "https://open.spotify.com/album/3ESeJbRLVfkCkQRCHo2Za2"
-      },
-      "artists": [
-        {
-          "name": "Odd Nordstoga",
-          "url": "https://open.spotify.com/artist/64zdCzD7lOFBTIpQBSH8Uv"
-        }
-      ],
-      "duration_ms": 276493,
-      "name": "N\u00e5r t\u00e5rer fell",
-      "url": "https://open.spotify.com/track/3INwh9Vs7vPkqs5UVQFgBE"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "Dans med meg",
         "url": "https://open.spotify.com/album/7muCKlH36eZGABYNxTy3vl"
       },
@@ -951,6 +935,22 @@
       "duration_ms": 140787,
       "name": "Dans med meg",
       "url": "https://open.spotify.com/track/2g7232WSHdTpsh3br3ueXt"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "F\u00f8r du g\u00e5r",
+        "url": "https://open.spotify.com/album/3ESeJbRLVfkCkQRCHo2Za2"
+      },
+      "artists": [
+        {
+          "name": "Odd Nordstoga",
+          "url": "https://open.spotify.com/artist/64zdCzD7lOFBTIpQBSH8Uv"
+        }
+      ],
+      "duration_ms": 276493,
+      "name": "N\u00e5r t\u00e5rer fell",
+      "url": "https://open.spotify.com/track/3INwh9Vs7vPkqs5UVQFgBE"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1199,22 +1199,6 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Rompa bar",
-        "url": "https://open.spotify.com/album/38qAOQVGCD6rHCP3cjm0WK"
-      },
-      "artists": [
-        {
-          "name": "Karen Moe",
-          "url": "https://open.spotify.com/artist/7HVTiq4sDE8CnO0jCHldZ0"
-        }
-      ],
-      "duration_ms": 177500,
-      "name": "Rompa bar",
-      "url": "https://open.spotify.com/track/3xzz52FlDLmHTY7bBwTEU5"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
         "name": "N\u00e5r sol\u00e5 g\u00e5r ned",
         "url": "https://open.spotify.com/album/6Fnzvn4reiS3UJVrYOaqQo"
       },
@@ -1227,6 +1211,22 @@
       "duration_ms": 199920,
       "name": "N\u00e5r sol\u00e5 g\u00e5r ned",
       "url": "https://open.spotify.com/track/4AqDTmKxJMMAOsNhhKVI5V"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
+        "name": "Rompa bar",
+        "url": "https://open.spotify.com/album/38qAOQVGCD6rHCP3cjm0WK"
+      },
+      "artists": [
+        {
+          "name": "Karen Moe",
+          "url": "https://open.spotify.com/artist/7HVTiq4sDE8CnO0jCHldZ0"
+        }
+      ],
+      "duration_ms": 177500,
+      "name": "Rompa bar",
+      "url": "https://open.spotify.com/track/3xzz52FlDLmHTY7bBwTEU5"
     },
     {
       "added_at": "2026-11-26 23:01:38",

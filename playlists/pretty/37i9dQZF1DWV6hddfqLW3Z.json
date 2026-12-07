@@ -1,6 +1,6 @@
 {
   "description": "Pegue seu caf\u00e9, ache um bom lugar para sentar, ajuste seu fone de ouvido e aproveite o momento.",
-  "num_followers": 810001,
+  "num_followers": 810000,
   "original_name": "Cafezinho",
   "owner": {
     "name": "Spotify",
@@ -1091,6 +1091,22 @@
     {
       "added_at": "2026-12-04 12:45:50",
       "album": {
+        "name": "Plays Great Songs",
+        "url": "https://open.spotify.com/album/4f5CVT1TStkzO3vT54ODoG"
+      },
+      "artists": [
+        {
+          "name": "Luiz Bonf\u00e1",
+          "url": "https://open.spotify.com/artist/174ThXFgQg2VCq9r3m8ceb"
+        }
+      ],
+      "duration_ms": 134739,
+      "name": "Seville",
+      "url": "https://open.spotify.com/track/6AnO2VhMq5G5bDPNMqCKJB"
+    },
+    {
+      "added_at": "2026-12-04 12:45:50",
+      "album": {
         "name": "Saudade Demais",
         "url": "https://open.spotify.com/album/48iKN8MJAJq3j5G8Zw1INt"
       },
@@ -1107,22 +1123,6 @@
       "duration_ms": 264000,
       "name": "Isabel Tchau",
       "url": "https://open.spotify.com/track/0cwA5Ho2uI1i1d6U9tVU58"
-    },
-    {
-      "added_at": "2026-12-04 12:45:50",
-      "album": {
-        "name": "Plays Great Songs",
-        "url": "https://open.spotify.com/album/4f5CVT1TStkzO3vT54ODoG"
-      },
-      "artists": [
-        {
-          "name": "Luiz Bonf\u00e1",
-          "url": "https://open.spotify.com/artist/174ThXFgQg2VCq9r3m8ceb"
-        }
-      ],
-      "duration_ms": 134739,
-      "name": "Seville",
-      "url": "https://open.spotify.com/track/6AnO2VhMq5G5bDPNMqCKJB"
     },
     {
       "added_at": "2026-12-04 12:45:50",

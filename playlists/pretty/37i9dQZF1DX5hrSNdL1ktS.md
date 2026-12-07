@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5hrSNdL1ktS.md) - [plain]
 
 > Mi gusto, mi estilo mi flow, puro perreo Mexa, bebé 🍑 Yeri Mua y Emi Blue bufando
 
-[Spotify](https://open.spotify.com/user/spotify) - 504,385 likes - 69 songs - 3 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 504,529 likes - 69 songs - 3 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

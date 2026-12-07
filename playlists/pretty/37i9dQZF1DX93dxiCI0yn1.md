@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX93dxiCI0yn1.md) - [plain]
 
 > 【ROOTSステージ楽曲を公開！】ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を毎週更新。 マイライブラリに保存して毎週チェックしよう。
 
-[Spotify](https://open.spotify.com/user/spotify) - 27,047 likes - 124 songs - 6 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 27,199 likes - 124 songs - 6 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

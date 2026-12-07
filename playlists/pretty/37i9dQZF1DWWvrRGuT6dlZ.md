@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWvrRGuT6dlZ.md) - [plain]
 
 > Editor's picks from Fresh Finds Singapore & Malaysia in 2026\. Cover: Glen Wee\. Artwork: Isu Kim.
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,477 likes - 55 songs - 3 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,475 likes - 55 songs - 3 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

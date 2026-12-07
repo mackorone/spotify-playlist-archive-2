@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcWL5K0oNHcG.md) - [plain]
 
 > The 50 best jazz songs from new, independent artists in 2026, as chosen by our editors\. Cover: Cover: Zohar & Adam Artwork: Joy Yamusangie.
 
-[Spotify](https://open.spotify.com/user/spotify) - 248,312 likes - 50 songs - 3 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 248,342 likes - 50 songs - 3 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

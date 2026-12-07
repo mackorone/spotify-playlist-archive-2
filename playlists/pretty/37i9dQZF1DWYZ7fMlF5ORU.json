@@ -1,6 +1,6 @@
 {
   "description": "A alegria do Senhor \u00e9 a vossa for\u00e7a! Entre no groove com o melhor do Soul, Funk e Disco Crist\u00e3o. Foto: Eli Soares",
-  "num_followers": 188961,
+  "num_followers": 188965,
   "original_name": "Grooveria Gospel",
   "owner": {
     "name": "Spotify",
@@ -535,26 +535,6 @@
     {
       "added_at": "2026-06-12 03:01:51",
       "album": {
-        "name": "Tua Vontade (Ao Vivo)",
-        "url": "https://open.spotify.com/album/4hqMaCZwijfjD4sWL6U2Fz"
-      },
-      "artists": [
-        {
-          "name": "PV Dantas",
-          "url": "https://open.spotify.com/artist/4lYB1E5Ad1KMZDLL2G8y5Z"
-        },
-        {
-          "name": "2metro",
-          "url": "https://open.spotify.com/artist/2X9dC91SeQxCJwWk2LyjEV"
-        }
-      ],
-      "duration_ms": 207698,
-      "name": "Tua Vontade - Ao Vivo",
-      "url": "https://open.spotify.com/track/6cHGFCtV4KxdqAon5BqTz7"
-    },
-    {
-      "added_at": "2026-06-12 03:01:51",
-      "album": {
         "name": "A Noiva (Ao Vivo)",
         "url": "https://open.spotify.com/album/5el6PFntbrTfCu6dVZID5o"
       },
@@ -571,22 +551,38 @@
     {
       "added_at": "2026-06-12 03:01:51",
       "album": {
-        "name": "Ele Vem (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5HWqHBnIpw1welskR8ym0r"
+        "name": "Eu Vou (Ao Vivo)",
+        "url": "https://open.spotify.com/album/7BwR0SwGwuCPoyO1fD0yX0"
       },
       "artists": [
         {
           "name": "ONE Service",
           "url": "https://open.spotify.com/artist/0kCOnrKSr2couo2O5uj2hP"
-        },
-        {
-          "name": "Julio Cesar",
-          "url": "https://open.spotify.com/artist/30KgyZbMwuRzznOnbkb8sr"
         }
       ],
-      "duration_ms": 351933,
-      "name": "Ele Vem - Ao Vivo",
-      "url": "https://open.spotify.com/track/7hQHwgb9BVVL6NYIUIUiLr"
+      "duration_ms": 220786,
+      "name": "Eu Vou - Ao Vivo",
+      "url": "https://open.spotify.com/track/7ENkZ79SYi2boALhzp4NFB"
+    },
+    {
+      "added_at": "2026-06-12 03:01:51",
+      "album": {
+        "name": "Tua Vontade (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4hqMaCZwijfjD4sWL6U2Fz"
+      },
+      "artists": [
+        {
+          "name": "PV Dantas",
+          "url": "https://open.spotify.com/artist/4lYB1E5Ad1KMZDLL2G8y5Z"
+        },
+        {
+          "name": "2metro",
+          "url": "https://open.spotify.com/artist/2X9dC91SeQxCJwWk2LyjEV"
+        }
+      ],
+      "duration_ms": 207698,
+      "name": "Tua Vontade - Ao Vivo",
+      "url": "https://open.spotify.com/track/6cHGFCtV4KxdqAon5BqTz7"
     },
     {
       "added_at": "2026-06-12 03:01:51",
@@ -639,6 +635,26 @@
     {
       "added_at": "2026-06-12 03:01:51",
       "album": {
+        "name": "Ele Vem (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5HWqHBnIpw1welskR8ym0r"
+      },
+      "artists": [
+        {
+          "name": "ONE Service",
+          "url": "https://open.spotify.com/artist/0kCOnrKSr2couo2O5uj2hP"
+        },
+        {
+          "name": "Julio Cesar",
+          "url": "https://open.spotify.com/artist/30KgyZbMwuRzznOnbkb8sr"
+        }
+      ],
+      "duration_ms": 351933,
+      "name": "Ele Vem - Ao Vivo",
+      "url": "https://open.spotify.com/track/7hQHwgb9BVVL6NYIUIUiLr"
+    },
+    {
+      "added_at": "2026-06-12 03:01:51",
+      "album": {
         "name": "Seu Nome \u00c9",
         "url": "https://open.spotify.com/album/1lC2LfCnXOzOCKRRtLSaQt"
       },
@@ -651,22 +667,6 @@
       "duration_ms": 340671,
       "name": "Seu Nome \u00c9",
       "url": "https://open.spotify.com/track/5y8UsdjJRuyojhnJhb7XFc"
-    },
-    {
-      "added_at": "2026-06-12 03:01:51",
-      "album": {
-        "name": "Eu Vou (Ao Vivo)",
-        "url": "https://open.spotify.com/album/7BwR0SwGwuCPoyO1fD0yX0"
-      },
-      "artists": [
-        {
-          "name": "ONE Service",
-          "url": "https://open.spotify.com/artist/0kCOnrKSr2couo2O5uj2hP"
-        }
-      ],
-      "duration_ms": 220786,
-      "name": "Eu Vou - Ao Vivo",
-      "url": "https://open.spotify.com/track/7ENkZ79SYi2boALhzp4NFB"
     },
     {
       "added_at": "2026-06-12 03:01:51",

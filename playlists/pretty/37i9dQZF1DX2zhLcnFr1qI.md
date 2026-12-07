@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2zhLcnFr1qI.md) - [plain]
 
 > Santa and the reindeers love these drops  🎁🌲 the best festive EDM straight from the North Pole
 
-[Spotify](https://open.spotify.com/user/spotify) - 91,789 likes - 110 songs - 5 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 92,062 likes - 110 songs - 5 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

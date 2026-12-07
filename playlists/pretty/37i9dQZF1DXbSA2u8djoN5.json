@@ -1,6 +1,6 @@
 {
   "description": "Las\u0103-te inspirat pe ritmuri de hip-hop & R'n'B. Cover: Mgk666, CERCEL",
-  "num_followers": 23793,
+  "num_followers": 23790,
   "original_name": "Suflet + Sunet",
   "owner": {
     "name": "Spotify",
@@ -847,26 +847,6 @@
     {
       "added_at": "2026-11-26 22:00:41",
       "album": {
-        "name": "THEY.",
-        "url": "https://open.spotify.com/album/2npKi9k5cbyLHcxJD74Kd7"
-      },
-      "artists": [
-        {
-          "name": "Yakki",
-          "url": "https://open.spotify.com/artist/10Gn7d0q1THIu8PM5ywP20"
-        },
-        {
-          "name": "NOUA UNSPE",
-          "url": "https://open.spotify.com/artist/1fYKCWegShlSGe4yATnpdp"
-        }
-      ],
-      "duration_ms": 144000,
-      "name": "THEY.",
-      "url": "https://open.spotify.com/track/2eBwDlgcvJPupBLCZNNSbE"
-    },
-    {
-      "added_at": "2026-11-26 22:00:41",
-      "album": {
         "name": "Interes",
         "url": "https://open.spotify.com/album/6k8yGq5Ra4fyhQ4egdooMO"
       },
@@ -883,6 +863,26 @@
       "duration_ms": 151011,
       "name": "Interes",
       "url": "https://open.spotify.com/track/3KZoTu5JGe5QtK97DrBLAi"
+    },
+    {
+      "added_at": "2026-11-26 22:00:41",
+      "album": {
+        "name": "THEY.",
+        "url": "https://open.spotify.com/album/2npKi9k5cbyLHcxJD74Kd7"
+      },
+      "artists": [
+        {
+          "name": "Yakki",
+          "url": "https://open.spotify.com/artist/10Gn7d0q1THIu8PM5ywP20"
+        },
+        {
+          "name": "NOUA UNSPE",
+          "url": "https://open.spotify.com/artist/1fYKCWegShlSGe4yATnpdp"
+        }
+      ],
+      "duration_ms": 144000,
+      "name": "THEY.",
+      "url": "https://open.spotify.com/track/2eBwDlgcvJPupBLCZNNSbE"
     },
     {
       "added_at": "2026-11-26 22:00:41",

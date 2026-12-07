@@ -1,6 +1,6 @@
 {
   "description": "Jelly, arcades and a man on the moon, this one's for you!",
-  "num_followers": 101276,
+  "num_followers": 101285,
   "original_name": "Born in the 60s",
   "owner": {
     "name": "Spotify",
@@ -251,22 +251,6 @@
     {
       "added_at": "2024-03-26 13:49:34",
       "album": {
-        "name": "L.A. Woman",
-        "url": "https://open.spotify.com/album/7IKUTIc9UWuVngyGPtqNHS"
-      },
-      "artists": [
-        {
-          "name": "The Doors",
-          "url": "https://open.spotify.com/artist/22WZ7M8sxp5THdruNY3gXt"
-        }
-      ],
-      "duration_ms": 434720,
-      "name": "Riders on the Storm",
-      "url": "https://open.spotify.com/track/14XWXWv5FoCbFzLksawpEe"
-    },
-    {
-      "added_at": "2024-03-26 13:49:34",
-      "album": {
         "name": "Still Crazy After All These Years",
         "url": "https://open.spotify.com/album/4A366gjTrYQwmRtkTezF2W"
       },
@@ -279,6 +263,22 @@
       "duration_ms": 217573,
       "name": "50 Ways to Leave Your Lover",
       "url": "https://open.spotify.com/track/6Qb7gtV6Q4MnUjSbkFcopl"
+    },
+    {
+      "added_at": "2024-03-26 13:49:34",
+      "album": {
+        "name": "L.A. Woman",
+        "url": "https://open.spotify.com/album/7IKUTIc9UWuVngyGPtqNHS"
+      },
+      "artists": [
+        {
+          "name": "The Doors",
+          "url": "https://open.spotify.com/artist/22WZ7M8sxp5THdruNY3gXt"
+        }
+      ],
+      "duration_ms": 434720,
+      "name": "Riders on the Storm",
+      "url": "https://open.spotify.com/track/14XWXWv5FoCbFzLksawpEe"
     },
     {
       "added_at": "2024-03-26 13:49:34",
@@ -679,22 +679,6 @@
     {
       "added_at": "2024-03-26 13:49:34",
       "album": {
-        "name": "Young Americans (2016 Remaster)",
-        "url": "https://open.spotify.com/album/0lITGovWgaQGi42EfqcE5P"
-      },
-      "artists": [
-        {
-          "name": "David Bowie",
-          "url": "https://open.spotify.com/artist/0oSGxfWSnnOXhD2fKuz2Gy"
-        }
-      ],
-      "duration_ms": 313706,
-      "name": "Young Americans - 2016 Remaster",
-      "url": "https://open.spotify.com/track/7uPmQttafLiJyju14JREY4"
-    },
-    {
-      "added_at": "2024-03-26 13:49:34",
-      "album": {
         "name": "The Fine Art Of Surfacing",
         "url": "https://open.spotify.com/album/5XRmSuESYUZSa7HauZ71ts"
       },
@@ -707,6 +691,22 @@
       "duration_ms": 259093,
       "name": "I Don't Like Mondays",
       "url": "https://open.spotify.com/track/7JFoeg0arawADjGcz9gBnq"
+    },
+    {
+      "added_at": "2024-03-26 13:49:34",
+      "album": {
+        "name": "Young Americans (2016 Remaster)",
+        "url": "https://open.spotify.com/album/0lITGovWgaQGi42EfqcE5P"
+      },
+      "artists": [
+        {
+          "name": "David Bowie",
+          "url": "https://open.spotify.com/artist/0oSGxfWSnnOXhD2fKuz2Gy"
+        }
+      ],
+      "duration_ms": 313706,
+      "name": "Young Americans - 2016 Remaster",
+      "url": "https://open.spotify.com/track/7uPmQttafLiJyju14JREY4"
     },
     {
       "added_at": "2024-03-26 13:49:34",
@@ -971,22 +971,6 @@
     {
       "added_at": "2024-03-26 13:49:34",
       "album": {
-        "name": "Best of The Doobies",
-        "url": "https://open.spotify.com/album/32xyhzHlGGsDvs1E7qihRA"
-      },
-      "artists": [
-        {
-          "name": "The Doobie Brothers",
-          "url": "https://open.spotify.com/artist/39T6qqI0jDtSWWioX8eGJz"
-        }
-      ],
-      "duration_ms": 227173,
-      "name": "Listen to the Music",
-      "url": "https://open.spotify.com/track/2fja4gHzPsIXiK4bMeU0hN"
-    },
-    {
-      "added_at": "2024-03-26 13:49:34",
-      "album": {
         "name": "King Of The World",
         "url": "https://open.spotify.com/album/5CtsuslrRP5CNsmuZQ8UIr"
       },
@@ -999,6 +983,22 @@
       "duration_ms": 354240,
       "name": "Spacer",
       "url": "https://open.spotify.com/track/2HnfVsBDEesQJPcXSyB7L2"
+    },
+    {
+      "added_at": "2024-03-26 13:49:34",
+      "album": {
+        "name": "Best of The Doobies",
+        "url": "https://open.spotify.com/album/32xyhzHlGGsDvs1E7qihRA"
+      },
+      "artists": [
+        {
+          "name": "The Doobie Brothers",
+          "url": "https://open.spotify.com/artist/39T6qqI0jDtSWWioX8eGJz"
+        }
+      ],
+      "duration_ms": 227173,
+      "name": "Listen to the Music",
+      "url": "https://open.spotify.com/track/2fja4gHzPsIXiK4bMeU0hN"
     },
     {
       "added_at": "2024-03-26 13:49:34",
@@ -1071,22 +1071,6 @@
     {
       "added_at": "2024-03-26 13:49:34",
       "album": {
-        "name": "We Don't Have To Take Our Clothes Off",
-        "url": "https://open.spotify.com/album/6NXNYQ0pjEeqwBEU3yaKSf"
-      },
-      "artists": [
-        {
-          "name": "Jermaine Stewart",
-          "url": "https://open.spotify.com/artist/7FAkzV0YOw0EIXFhmY4RE3"
-        }
-      ],
-      "duration_ms": 245026,
-      "name": "We Don't Have To Take Our Clothes Off",
-      "url": "https://open.spotify.com/track/6S7OQQ19MSi5Fo2PQ6LL1u"
-    },
-    {
-      "added_at": "2024-03-26 13:49:34",
-      "album": {
         "name": "The Best Of",
         "url": "https://open.spotify.com/album/3LsiyvsH7JH1EA4slItT8N"
       },
@@ -1099,6 +1083,22 @@
       "duration_ms": 209893,
       "name": "Sugar Baby Love",
       "url": "https://open.spotify.com/track/294ii3rwz6bTJ2XMn5BDu0"
+    },
+    {
+      "added_at": "2024-03-26 13:49:34",
+      "album": {
+        "name": "We Don't Have To Take Our Clothes Off",
+        "url": "https://open.spotify.com/album/6NXNYQ0pjEeqwBEU3yaKSf"
+      },
+      "artists": [
+        {
+          "name": "Jermaine Stewart",
+          "url": "https://open.spotify.com/artist/7FAkzV0YOw0EIXFhmY4RE3"
+        }
+      ],
+      "duration_ms": 245026,
+      "name": "We Don't Have To Take Our Clothes Off",
+      "url": "https://open.spotify.com/track/6S7OQQ19MSi5Fo2PQ6LL1u"
     },
     {
       "added_at": "2024-03-26 13:49:34",

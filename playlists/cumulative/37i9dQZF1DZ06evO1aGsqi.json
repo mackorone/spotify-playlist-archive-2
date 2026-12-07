@@ -236,7 +236,7 @@
       ],
       "date_added": "2026-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 183413,
       "name": "Groves",
       "url": "https://open.spotify.com/track/1hAiPMWwuIqPDPu6UzFXMe"
@@ -342,7 +342,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 347533,
       "name": "Meeting Kitty",
       "url": "https://open.spotify.com/track/6iOuLRFr7G2bvUSOtYx4jw"
@@ -724,6 +724,28 @@
       "duration_ms": 140125,
       "name": "Wakanda",
       "url": "https://open.spotify.com/track/2mjbf9ZvCoYqTi0RZ2FTUJ"
+    },
+    {
+      "album": {
+        "name": "Black Panther: Wakanda Forever (Original Score)",
+        "url": "https://open.spotify.com/album/2lPz7qiqG7TfvKr3S1Lv6p"
+      },
+      "artists": [
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        },
+        {
+          "name": "Busiswa",
+          "url": "https://open.spotify.com/artist/3RThWxnHbyN5Hvkr66eYj7"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155480,
+      "name": "We Know What You Whisper",
+      "url": "https://open.spotify.com/track/55SCtqrks5WVsUHC2TxnLC"
     },
     {
       "album": {

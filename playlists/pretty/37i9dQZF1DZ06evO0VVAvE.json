@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 13695,
+  "num_followers": 13718,
   "original_name": "This Is T.I BLAZE",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAABV7eW6Efm+z/9NXpPucvNg",
+  "snapshot_id": "axNUAAAAAAA/Y5nGvO0/MAEmMJpGY3EI",
   "tracks": [
     {
       "added_at": null,
@@ -347,6 +347,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Fresh Prince Of Lagos",
+        "url": "https://open.spotify.com/album/2TW9HhvTA2KZaPufW4XVoc"
+      },
+      "artists": [
+        {
+          "name": "T.I BLAZE",
+          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
+        }
+      ],
+      "duration_ms": 227239,
+      "name": "Gbedu",
+      "url": "https://open.spotify.com/track/2s8ccek0lQmwQOTB3aKh6V"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Good Life",
         "url": "https://open.spotify.com/album/0HxAGJYlpgABL4M0m8EqCK"
       },
@@ -363,22 +379,6 @@
       "duration_ms": 172105,
       "name": "Good Life",
       "url": "https://open.spotify.com/track/0U41OjwzjJEiyTUgAMqn9Y"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Fresh Prince Of Lagos",
-        "url": "https://open.spotify.com/album/2TW9HhvTA2KZaPufW4XVoc"
-      },
-      "artists": [
-        {
-          "name": "T.I BLAZE",
-          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
-        }
-      ],
-      "duration_ms": 227239,
-      "name": "Gbedu",
-      "url": "https://open.spotify.com/track/2s8ccek0lQmwQOTB3aKh6V"
     },
     {
       "added_at": null,
@@ -575,26 +575,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dangerous Wavy Baby",
-        "url": "https://open.spotify.com/album/4FJBxFUnQAO5w1s3oCbgyW"
-      },
-      "artists": [
-        {
-          "name": "T.I BLAZE",
-          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
-        },
-        {
-          "name": "Balloranking",
-          "url": "https://open.spotify.com/artist/0GCgnG9YEbz5i9ASbvZNTP"
-        }
-      ],
-      "duration_ms": 135070,
-      "name": "Popori",
-      "url": "https://open.spotify.com/track/4LN4wqCdEA9eiwMcsTTObG"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Shakur (Deluxe)",
         "url": "https://open.spotify.com/album/3ZgFmnpdR7O8sX6USTzWDE"
       },
@@ -623,6 +603,26 @@
       "duration_ms": 134736,
       "name": "Lock Up",
       "url": "https://open.spotify.com/track/4mMPMgxDded2eGZdwbRwET"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Dangerous Wavy Baby",
+        "url": "https://open.spotify.com/album/4FJBxFUnQAO5w1s3oCbgyW"
+      },
+      "artists": [
+        {
+          "name": "T.I BLAZE",
+          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
+        },
+        {
+          "name": "Balloranking",
+          "url": "https://open.spotify.com/artist/0GCgnG9YEbz5i9ASbvZNTP"
+        }
+      ],
+      "duration_ms": 135070,
+      "name": "Popori",
+      "url": "https://open.spotify.com/track/4LN4wqCdEA9eiwMcsTTObG"
     },
     {
       "added_at": null,
@@ -663,22 +663,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dangerous Wavy Baby",
-        "url": "https://open.spotify.com/album/4FJBxFUnQAO5w1s3oCbgyW"
-      },
-      "artists": [
-        {
-          "name": "T.I BLAZE",
-          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
-        }
-      ],
-      "duration_ms": 161062,
-      "name": "Motivate",
-      "url": "https://open.spotify.com/track/5IlYtBboFCW7mGDhT3vsgM"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "El Major",
         "url": "https://open.spotify.com/album/1bzj6N5AlG4yQwcGVltCxn"
       },
@@ -699,6 +683,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Dangerous Wavy Baby",
+        "url": "https://open.spotify.com/album/4FJBxFUnQAO5w1s3oCbgyW"
+      },
+      "artists": [
+        {
+          "name": "T.I BLAZE",
+          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
+        }
+      ],
+      "duration_ms": 161062,
+      "name": "Motivate",
+      "url": "https://open.spotify.com/track/5IlYtBboFCW7mGDhT3vsgM"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "El-Chapo",
         "url": "https://open.spotify.com/album/2JIEdKint6pQj4LWhfXegJ"
       },
@@ -711,26 +711,6 @@
       "duration_ms": 172035,
       "name": "Porsche",
       "url": "https://open.spotify.com/track/6sSKIXaucNYEKH3dmcixm8"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Akube",
-        "url": "https://open.spotify.com/album/7JYM4nzVM01kKolPIprB8s"
-      },
-      "artists": [
-        {
-          "name": "D\u00a3JAVU",
-          "url": "https://open.spotify.com/artist/1Ig25E3GH7TovSosx5Gf4F"
-        },
-        {
-          "name": "T.I BLAZE",
-          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
-        }
-      ],
-      "duration_ms": 136157,
-      "name": "Akube",
-      "url": "https://open.spotify.com/track/4OAtzMeRzHT7Ns6PEFJHKR"
     },
     {
       "added_at": null,
@@ -771,6 +751,26 @@
       "duration_ms": 164571,
       "name": "Play (feat. Fave)",
       "url": "https://open.spotify.com/track/4xPlMmtY9OD2wbvaK11FjO"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Akube",
+        "url": "https://open.spotify.com/album/7JYM4nzVM01kKolPIprB8s"
+      },
+      "artists": [
+        {
+          "name": "D\u00a3JAVU",
+          "url": "https://open.spotify.com/artist/1Ig25E3GH7TovSosx5Gf4F"
+        },
+        {
+          "name": "T.I BLAZE",
+          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
+        }
+      ],
+      "duration_ms": 136157,
+      "name": "Akube",
+      "url": "https://open.spotify.com/track/4OAtzMeRzHT7Ns6PEFJHKR"
     },
     {
       "added_at": null,
@@ -867,26 +867,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dangerous Wavy Baby",
-        "url": "https://open.spotify.com/album/4FJBxFUnQAO5w1s3oCbgyW"
-      },
-      "artists": [
-        {
-          "name": "T.I BLAZE",
-          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
-        },
-        {
-          "name": "Magixx",
-          "url": "https://open.spotify.com/artist/0rskhjcLm5BxjwZDRs4142"
-        }
-      ],
-      "duration_ms": 127560,
-      "name": "Looku Looku",
-      "url": "https://open.spotify.com/track/4A87TvnOZEL6GPapkVxQv5"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Fresh Prince Of Lagos",
         "url": "https://open.spotify.com/album/2TW9HhvTA2KZaPufW4XVoc"
       },
@@ -903,6 +883,26 @@
       "duration_ms": 188737,
       "name": "Oba (feat. Barry Jhay)",
       "url": "https://open.spotify.com/track/6lAkaaut9o97qgyWJXT2gZ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Dangerous Wavy Baby",
+        "url": "https://open.spotify.com/album/4FJBxFUnQAO5w1s3oCbgyW"
+      },
+      "artists": [
+        {
+          "name": "T.I BLAZE",
+          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
+        },
+        {
+          "name": "Magixx",
+          "url": "https://open.spotify.com/artist/0rskhjcLm5BxjwZDRs4142"
+        }
+      ],
+      "duration_ms": 127560,
+      "name": "Looku Looku",
+      "url": "https://open.spotify.com/track/4A87TvnOZEL6GPapkVxQv5"
     }
   ],
   "unique_name": "This Is T.I BLAZE",

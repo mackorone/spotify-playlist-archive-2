@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3ND264N08pv.md) - [plain]
 
 > Hardcore, Frenchcore and uptempo to get you pumped
 
-[Spotify](https://open.spotify.com/user/spotify) - 97,976 likes - 50 songs - 2 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 97,992 likes - 50 songs - 2 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,9 +25,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3ND264N08pv.md) - [plain]
 | 15 | [Drop The Bass](https://open.spotify.com/track/1UWdBhHWB0jVZ4hzr0HMYN) | [OTM](https://open.spotify.com/artist/2EWHR293obuXDvRZ2CY7oU), [House Of Madness](https://open.spotify.com/artist/1BOGIUMoDaCPOrGnu7sVtW) | [Drop The Bass](https://open.spotify.com/album/0caxwEN2a650sDwiPgI8rz) | 3:48 |
 | 16 | [Right Now](https://open.spotify.com/track/0sIhLsGX8xLNmegXBmkzEP) | [Outsiders](https://open.spotify.com/artist/0aKXalHKVzkLJ6aeUY3HMf), [Paul Elstak](https://open.spotify.com/artist/123hDJRbi4KtCdBaaKNHW6) | [Right Now](https://open.spotify.com/album/4bGCG6X43KPhbtjNrrSHOL) | 2:57 |
 | 17 | [Gathering Of Gods](https://open.spotify.com/track/1V3nY66kSpmOdNXjs7LNjA) | [Angerfist](https://open.spotify.com/artist/4sQNUQjOYj9rV2sdfJ8laS) | [Gathering Of Gods](https://open.spotify.com/album/0XhaJpk3HzfsI1Y7XzSou4) | 2:08 |
-| 18 | [Hardcore Bass](https://open.spotify.com/track/4EChaoF30M64Bb43eSyGFt) | [D\-Fence](https://open.spotify.com/artist/5WUnGF4pM7DerBF0GSivNv), [Chaos Project](https://open.spotify.com/artist/31yN9ocbPndhIWUxTIQArT) | [Hardcore Bass](https://open.spotify.com/album/1vTB6AtM6rfXboi0YylIhh) | 2:48 |
+| 18 | [Bass Go Boom](https://open.spotify.com/track/7Iy0uVPtplh8WsntcIXP0J) | [N\-Vitral](https://open.spotify.com/artist/5yirHkilaq4YSjO9BY6oy3), [Dither](https://open.spotify.com/artist/2CTPZndAY5BwdgHk8AX0B7) | [Bass Go Boom](https://open.spotify.com/album/7h3i3y44K4yQDUgCxt9CKk) | 2:40 |
 | 19 | [FA TI CO](https://open.spotify.com/track/6Rjx2o141BbWJGh3hj9bDP) | [Lekkerfaces](https://open.spotify.com/artist/45Meh6B3L1TNh03On3y349), [Mind Compressor](https://open.spotify.com/artist/04K4XkeDWVLIilcHHAAJ9n) | [FA TI CO](https://open.spotify.com/album/1iEjMRxdKdHXA5Xw1svSO9) | 1:49 |
-| 20 | [Bass Go Boom](https://open.spotify.com/track/7Iy0uVPtplh8WsntcIXP0J) | [N\-Vitral](https://open.spotify.com/artist/5yirHkilaq4YSjO9BY6oy3), [Dither](https://open.spotify.com/artist/2CTPZndAY5BwdgHk8AX0B7) | [Bass Go Boom](https://open.spotify.com/album/7h3i3y44K4yQDUgCxt9CKk) | 2:40 |
+| 20 | [Hardcore Bass](https://open.spotify.com/track/4EChaoF30M64Bb43eSyGFt) | [D\-Fence](https://open.spotify.com/artist/5WUnGF4pM7DerBF0GSivNv), [Chaos Project](https://open.spotify.com/artist/31yN9ocbPndhIWUxTIQArT) | [Hardcore Bass](https://open.spotify.com/album/1vTB6AtM6rfXboi0YylIhh) | 2:48 |
 | 21 | [L.P.A.](https://open.spotify.com/track/7MSOUwJDcG3IviJc9jqVNk) | [Akimbo](https://open.spotify.com/artist/3oBAqPTxVZexp9MrfwhD3e), [Missy](https://open.spotify.com/artist/5SeJLGdhPUcgMJ6pOiPQT9) | [L.P.A.](https://open.spotify.com/album/7apMNc1x0JwSdJyY6jTmeq) | 2:31 |
 | 22 | [Turbo \(Satirized & Aalst Turbo Saté Remix\)](https://open.spotify.com/track/5A3XI5pI1a6utykQVy7twn) | [New Kids](https://open.spotify.com/artist/2dYdfgSbtfu9Y9MkTPv3jX), [Paul Elstak](https://open.spotify.com/artist/123hDJRbi4KtCdBaaKNHW6), [Satirized](https://open.spotify.com/artist/6dVybI9eELKRKF3VilNGzh), [Aalst](https://open.spotify.com/artist/3Zu76XPlKrtaPOJx9AlwtZ) | [Turbo \(Satirized & Aalst Turbo Saté Remix\)](https://open.spotify.com/album/5dE0ilPDZfTdJ8eXk7tRpq) | 2:58 |
 | 23 | [Our Rebirth](https://open.spotify.com/track/7sQac0UpatNuJCPo15GnBm) | [Kili](https://open.spotify.com/artist/5MOwAeqyaDS3fFo5jEqvXV) | [Our Rebirth](https://open.spotify.com/album/5Q74UPvG65cYivPmCHHu3y) | 2:22 |

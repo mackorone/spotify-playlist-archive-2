@@ -4,7 +4,7 @@
 
 > Tinsel! Lights! Yelling! These family\-friendly Christmas songs will get the party started.
 
-210 songs - 10 hr 24 min
+211 songs - 10 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -218,5 +218,6 @@
 | [You For Christmas](https://open.spotify.com/track/0JnT4HGgwKZspTP55W7EaN) | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | [You For Christmas](https://open.spotify.com/album/30Kw3uH0UKxEllvLTZuE4q) | 2:54 | 2024-12-15 |  |
 | [You Make It Feel Like Christmas \(feat\. Blake Shelton\)](https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ) | [Gwen Stefani](https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP), [Blake Shelton](https://open.spotify.com/artist/1UTPBmNbXNTittyMJrNkvw) | [You Make It Feel Like Christmas](https://open.spotify.com/album/58qdMDlJaZBYleY7Bf0gNc) | 2:36 | 2021-12-07 |  |
 | [You're A Mean One Mr\. Grinch \- From "Dr\. Seuss' How The Grinch Stole Christmas" Soundtrack](https://open.spotify.com/track/2KNt0BWMJwB8uEqus75mRB) | [Jim Carrey](https://open.spotify.com/artist/30MCPVWV1iZrs2gxciRRk4) | [Dr\. Seuss' How The Grinch Stole Christmas](https://open.spotify.com/album/3eWFPHtloHTw9Ilod4Ivi6) | 2:31 | 2021-12-07 |  |
+| [You’re A Mean One, Mr\. Grinch](https://open.spotify.com/track/6TXAjof8V0Gr4zFoY00zHR) | [Lindsey Stirling](https://open.spotify.com/artist/378dH6EszOLFShpRzAQkVM), [Sabrina Carpenter](https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B) | [Warmer In The Winter \(Deluxe Edition\)](https://open.spotify.com/album/7wfjL0ZBEycLvXzJmHF45g) | 2:46 | 2026-12-06 |  |
 
 \*This playlist was first scraped on 2021-12-28. Prior content cannot be recovered.

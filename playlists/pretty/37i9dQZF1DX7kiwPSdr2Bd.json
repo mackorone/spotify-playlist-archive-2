@@ -1,6 +1,6 @@
 {
   "description": "Ou\u00e7a as principais vozes de adoradoras do gospel brasileiro. Foto: Fabiana Sinfr\u00f4nio",
-  "num_followers": 371334,
+  "num_followers": 371337,
   "original_name": "Mulheres do Gospel",
   "owner": {
     "name": "Spotify",
@@ -679,6 +679,22 @@
     {
       "added_at": "2026-08-07 14:18:25",
       "album": {
+        "name": "Tudo Que Eu Mais Quero (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6W8Ch6uLZ9ockPgmPJpBlu"
+      },
+      "artists": [
+        {
+          "name": "Rachel Novaes",
+          "url": "https://open.spotify.com/artist/6gU3EmyD7Jzv8QZtiMwGRn"
+        }
+      ],
+      "duration_ms": 255207,
+      "name": "Tudo Que Eu Mais Quero - Ao Vivo",
+      "url": "https://open.spotify.com/track/5VB7JfCSoz3RMa8GEEvHci"
+    },
+    {
+      "added_at": "2026-08-07 14:18:25",
+      "album": {
         "name": "Contando os Dias (Ao Vivo)",
         "url": "https://open.spotify.com/album/3rq11lZvriTpqaXq7deK4X"
       },
@@ -695,22 +711,6 @@
       "duration_ms": 403272,
       "name": "Contando os Dias - Ao Vivo",
       "url": "https://open.spotify.com/track/3nEw3prYLtFzNsnrsoxrTm"
-    },
-    {
-      "added_at": "2026-08-07 14:18:25",
-      "album": {
-        "name": "Tudo Que Eu Mais Quero (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6W8Ch6uLZ9ockPgmPJpBlu"
-      },
-      "artists": [
-        {
-          "name": "Rachel Novaes",
-          "url": "https://open.spotify.com/artist/6gU3EmyD7Jzv8QZtiMwGRn"
-        }
-      ],
-      "duration_ms": 255207,
-      "name": "Tudo Que Eu Mais Quero - Ao Vivo",
-      "url": "https://open.spotify.com/track/5VB7JfCSoz3RMa8GEEvHci"
     },
     {
       "added_at": "2026-08-07 14:18:25",

@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/1SGzvyXf1Ctz00Sw5n9AVI">Trannie Anderson</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-139 songs - 7 hr 33 min
+140 songs - 7 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [Anymore](https://open.spotify.com/track/7bRCQGyX5rjV8M6qDU0th1) | [Remy Garrison](https://open.spotify.com/artist/3sgAiri5AHS9UmXrfiUQjV) | [Anymore](https://open.spotify.com/album/3mkGhTANP45x6mzKKKw5DZ) | 2:59 | 2026-01-14 |  |
 | [Anything Like Me](https://open.spotify.com/track/01ga3Bp8ucQM8kM9fcU1es) | [Hailey Whitters](https://open.spotify.com/artist/4e9TBaTlI3LVQz3tkTYC0I) | [Corn Queen](https://open.spotify.com/album/5X4svYK600xTcLxv5mvrYb) | 3:30 | 2026-01-14 |  |
 | [As Far as Love Goes](https://open.spotify.com/track/5Kcq1DpTCfcce85latUZRp) | [Ian Flanigan](https://open.spotify.com/artist/5rPnSGtasjvQgEwK0Wmb1y) | [Strong](https://open.spotify.com/album/0C3XW8l5BNv8dUHuEuDDSf) | 3:10 | 2026-01-14 |  |
+| [As Long As You're Happy](https://open.spotify.com/track/5koipmP016Xoeol7cWKAn8) | [Priscilla Block](https://open.spotify.com/artist/6BpvASijzSWj7gnZD4Dvf1) | [As Long As You're Happy](https://open.spotify.com/album/2HdxLx9NRfJMp0aePJjG2w) | 2:59 | 2026-12-06 |  |
 | [Back At It Again](https://open.spotify.com/track/7L1UTbTKbYtQPTC7TCrTDH) | [Nate Smith](https://open.spotify.com/artist/4NYMUsIcUUsBHbV9DICa5x) | [NATE SMITH \(DELUXE\)](https://open.spotify.com/album/2WSeZEFsZKPJQ09abZCIaz) | 3:03 | 2026-01-14 |  |
 | [Bad Guy](https://open.spotify.com/track/2KYXVfufJyULq19lC4VyzR) | [Priscilla Block](https://open.spotify.com/artist/6BpvASijzSWj7gnZD4Dvf1) | [PB2](https://open.spotify.com/album/7EcpFtgJ2UT0O7FSaKg6R1) | 2:47 | 2026-01-14 |  |
 | [Bar In Baton Rouge](https://open.spotify.com/track/3a8kDfg6wJNGM6KDmLr78p) | [Lainey Wilson](https://open.spotify.com/artist/6tPHARSq45lQ8BSALCfkFC) | [Whirlwind](https://open.spotify.com/album/3YJeGDPwWmpqxm5xlIqjO8) | 5:07 | 2026-01-14 |  |

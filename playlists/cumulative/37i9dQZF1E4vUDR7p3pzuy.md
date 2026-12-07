@@ -2,7 +2,7 @@
 
 ### [DePitcha Radio](https://open.spotify.com/playlist/37i9dQZF1E4vUDR7p3pzuy)
 
-> With Desperate Journalist, Captain Margaret, JUST LIZZY and more
+> With Captain Margaret, JUST LIZZY, The Birch and more
 
 1,531 songs - 4 day 3 hr 3 min
 

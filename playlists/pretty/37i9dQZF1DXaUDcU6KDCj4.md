@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaUDcU6KDCj4.md) - [plain]
 
 > Hear what's new in folk, roots & indie singer\-songwriter\. Cover: Kevin Morby & Waxahatchee <3
 
-[Spotify](https://open.spotify.com/user/spotify) - 886,894 likes - 199 songs - 12 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 886,895 likes - 199 songs - 12 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

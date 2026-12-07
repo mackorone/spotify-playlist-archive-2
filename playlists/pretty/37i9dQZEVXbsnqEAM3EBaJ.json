@@ -91,6 +91,22 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
+        "name": "The Water Taste Of Blood",
+        "url": "https://open.spotify.com/album/5RV13lcX5MCqNrHdistSNU"
+      },
+      "artists": [
+        {
+          "name": "Eleine",
+          "url": "https://open.spotify.com/artist/2L2rV1gDa17HwFcFCWBIAx"
+        }
+      ],
+      "duration_ms": 298992,
+      "name": "The Water Taste Of Blood",
+      "url": "https://open.spotify.com/track/2mo0BRyqk89j1m6HUpvOqB"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
         "name": "Before We Drown (Chris Avantgarde Extended Remix)",
         "url": "https://open.spotify.com/album/5riTQwgTnsH29ffQnjJxAD"
       },
@@ -123,22 +139,6 @@
       "duration_ms": 168654,
       "name": "Outro - Live 2016",
       "url": "https://open.spotify.com/track/3WPzBBABNpfYdJ1kLgv9GA"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
-        "name": "The Water Taste Of Blood",
-        "url": "https://open.spotify.com/album/5RV13lcX5MCqNrHdistSNU"
-      },
-      "artists": [
-        {
-          "name": "Eleine",
-          "url": "https://open.spotify.com/artist/2L2rV1gDa17HwFcFCWBIAx"
-        }
-      ],
-      "duration_ms": 298992,
-      "name": "The Water Taste Of Blood",
-      "url": "https://open.spotify.com/track/2mo0BRyqk89j1m6HUpvOqB"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -207,26 +207,6 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "CAMPOS MAGN\u00c9TICOS (estrella simple)",
-        "url": "https://open.spotify.com/album/2ISCU7P811ZakZR7WhiKxc"
-      },
-      "artists": [
-        {
-          "name": "Gepe",
-          "url": "https://open.spotify.com/artist/1fHGzTSloWCtrlKfbLNVhM"
-        },
-        {
-          "name": "Javiera Mena",
-          "url": "https://open.spotify.com/artist/6c0qylj1D1gqcUUN2P8Ofp"
-        }
-      ],
-      "duration_ms": 203043,
-      "name": "CAMPOS MAGN\u00c9TICOS (estrella simple)",
-      "url": "https://open.spotify.com/track/7pyK6YwQgCEmYatW1f93GG"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
         "name": "Close To The Giants",
         "url": "https://open.spotify.com/album/3i7rqmhDCwX0JBMODXGcOX"
       },
@@ -243,6 +223,26 @@
       "duration_ms": 282504,
       "name": "Love Among the Sailors",
       "url": "https://open.spotify.com/track/5AR23Ji24dWYcKGDfxkyuy"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "CAMPOS MAGN\u00c9TICOS (estrella simple)",
+        "url": "https://open.spotify.com/album/2ISCU7P811ZakZR7WhiKxc"
+      },
+      "artists": [
+        {
+          "name": "Gepe",
+          "url": "https://open.spotify.com/artist/1fHGzTSloWCtrlKfbLNVhM"
+        },
+        {
+          "name": "Javiera Mena",
+          "url": "https://open.spotify.com/artist/6c0qylj1D1gqcUUN2P8Ofp"
+        }
+      ],
+      "duration_ms": 203043,
+      "name": "CAMPOS MAGN\u00c9TICOS (estrella simple)",
+      "url": "https://open.spotify.com/track/7pyK6YwQgCEmYatW1f93GG"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -315,6 +315,22 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
+        "name": "EVIL X-MAS EP",
+        "url": "https://open.spotify.com/album/5A7vevixsXmBnWt0bawvE7"
+      },
+      "artists": [
+        {
+          "name": "Gothminister",
+          "url": "https://open.spotify.com/artist/2S3xwpueZpPVUDTTv7Wefx"
+        }
+      ],
+      "duration_ms": 242602,
+      "name": "I (THIS IS HOW I TAKE CONTROL)",
+      "url": "https://open.spotify.com/track/57IKWdazqyp6hKKI0D0Eok"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
         "name": "Rock 'n' Roller Coaster Starring The Muppets: Obligatory Holiday Music",
         "url": "https://open.spotify.com/album/65qvNeJFbbLEgU6ccSX7tS"
       },
@@ -335,38 +351,6 @@
       "duration_ms": 135440,
       "name": "Silver Bells",
       "url": "https://open.spotify.com/track/5azER4YFKBsEntU8SjWmYV"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
-        "name": "EVIL X-MAS EP",
-        "url": "https://open.spotify.com/album/5A7vevixsXmBnWt0bawvE7"
-      },
-      "artists": [
-        {
-          "name": "Gothminister",
-          "url": "https://open.spotify.com/artist/2S3xwpueZpPVUDTTv7Wefx"
-        }
-      ],
-      "duration_ms": 242602,
-      "name": "I (THIS IS HOW I TAKE CONTROL)",
-      "url": "https://open.spotify.com/track/57IKWdazqyp6hKKI0D0Eok"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
-        "name": "Are \u2022 Sun? Light the Match & Burn the World",
-        "url": "https://open.spotify.com/album/1AREeyYWJPtQJKE9cRcOKl"
-      },
-      "artists": [
-        {
-          "name": "Ordo Rosarius Equilibrio",
-          "url": "https://open.spotify.com/artist/0bY1ikxE6bmq9neq4XotXy"
-        }
-      ],
-      "duration_ms": 257638,
-      "name": "Won't You be a Flower in the Forest of My Soul? [ The Lust 4 Life ]",
-      "url": "https://open.spotify.com/track/5rvub5frS3LcYRh6m8lOW5"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -411,6 +395,22 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
+        "name": "Are \u2022 Sun? Light the Match & Burn the World",
+        "url": "https://open.spotify.com/album/1AREeyYWJPtQJKE9cRcOKl"
+      },
+      "artists": [
+        {
+          "name": "Ordo Rosarius Equilibrio",
+          "url": "https://open.spotify.com/artist/0bY1ikxE6bmq9neq4XotXy"
+        }
+      ],
+      "duration_ms": 257638,
+      "name": "Won't You be a Flower in the Forest of My Soul? [ The Lust 4 Life ]",
+      "url": "https://open.spotify.com/track/5rvub5frS3LcYRh6m8lOW5"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
         "name": "Hunt and Prey",
         "url": "https://open.spotify.com/album/1gl8SBbi0dnh8RcKUa6fxm"
       },
@@ -427,6 +427,26 @@
       "duration_ms": 298946,
       "name": "Hunt and Prey",
       "url": "https://open.spotify.com/track/4k282BMHq0bWsHg7AttZTL"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Moster Inc.",
+        "url": "https://open.spotify.com/album/50xxB2pic5SGoIuz7ytPMW"
+      },
+      "artists": [
+        {
+          "name": "Carlos Vives",
+          "url": "https://open.spotify.com/artist/4vhNDa5ycK0ST968ek7kRr"
+        },
+        {
+          "name": "Juanes",
+          "url": "https://open.spotify.com/artist/0UWZUmn7sybxMCqrw9tGa7"
+        }
+      ],
+      "duration_ms": 217570,
+      "name": "Moster Inc.",
+      "url": "https://open.spotify.com/track/6m9s0UcNccuLB270vibYVF"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -455,50 +475,6 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Moster Inc.",
-        "url": "https://open.spotify.com/album/50xxB2pic5SGoIuz7ytPMW"
-      },
-      "artists": [
-        {
-          "name": "Carlos Vives",
-          "url": "https://open.spotify.com/artist/4vhNDa5ycK0ST968ek7kRr"
-        },
-        {
-          "name": "Juanes",
-          "url": "https://open.spotify.com/artist/0UWZUmn7sybxMCqrw9tGa7"
-        }
-      ],
-      "duration_ms": 217570,
-      "name": "Moster Inc.",
-      "url": "https://open.spotify.com/track/6m9s0UcNccuLB270vibYVF"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
-        "name": "Baroque",
-        "url": "https://open.spotify.com/album/7BTPUAtw6djrZDjW8Lv5gu"
-      },
-      "artists": [
-        {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
-        },
-        {
-          "name": "George Nefedov",
-          "url": "https://open.spotify.com/artist/0pWi6KZFH56Q6atjhabRQg"
-        },
-        {
-          "name": "Alexander Feldman",
-          "url": "https://open.spotify.com/artist/05lUMwbYUeNNBIle1KT1OM"
-        }
-      ],
-      "duration_ms": 105162,
-      "name": "Goldberg Variations, BWV 988: Variation 30 (Quodlibet)",
-      "url": "https://open.spotify.com/track/71IpTlikGnBY027vv0b2p5"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
         "name": "Chopin: 24 Preludes, Op. 28: No. 15 in D-Flat Major \"Raindrop Prelude\"",
         "url": "https://open.spotify.com/album/5Ynh3lRtXfqYQD8k8uB9OH"
       },
@@ -519,18 +495,22 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Sweet, Sad, Sugar (Deluxe)",
-        "url": "https://open.spotify.com/album/7uUJ4SuxGYptLGi4Sy9axD"
+        "name": "Orizuru",
+        "url": "https://open.spotify.com/album/5QxxKc908GTGZ5kcEDrOSY"
       },
       "artists": [
         {
-          "name": "Mayday Parade",
-          "url": "https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy"
+          "name": "Wet Carpet",
+          "url": "https://open.spotify.com/artist/3VlzdlxCp9FDB0Wi0tQENG"
+        },
+        {
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
         }
       ],
-      "duration_ms": 191960,
-      "name": "High & Paranoid",
-      "url": "https://open.spotify.com/track/2jN468YCiCwdG3fjCItMCb"
+      "duration_ms": 238270,
+      "name": "Voices: Waves",
+      "url": "https://open.spotify.com/track/5nZtMGqPQkrNUCjzwAqKJE"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -551,6 +531,22 @@
       "duration_ms": 225458,
       "name": "Not Giving Up On Us",
       "url": "https://open.spotify.com/track/0qGaIVgJ1dzxyu03EEHv2a"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Sweet, Sad, Sugar (Deluxe)",
+        "url": "https://open.spotify.com/album/7uUJ4SuxGYptLGi4Sy9axD"
+      },
+      "artists": [
+        {
+          "name": "Mayday Parade",
+          "url": "https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy"
+        }
+      ],
+      "duration_ms": 191960,
+      "name": "High & Paranoid",
+      "url": "https://open.spotify.com/track/2jN468YCiCwdG3fjCItMCb"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -655,6 +651,26 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
+        "name": "Sammumaton (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
+        "url": "https://open.spotify.com/album/6p8ZXL1kTGsX2pojH20fqq"
+      },
+      "artists": [
+        {
+          "name": "Stratovarius",
+          "url": "https://open.spotify.com/artist/1O8CSXsPwEqxcoBE360PPO"
+        },
+        {
+          "name": "Timo Kotipelto",
+          "url": "https://open.spotify.com/artist/6QUvv3P8ejJWoHqZNwnUQG"
+        }
+      ],
+      "duration_ms": 226823,
+      "name": "Sammumaton (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
+      "url": "https://open.spotify.com/track/0ofi3zyd16jt2aPx1sWmsL"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
         "name": "Through Fire & Ashes",
         "url": "https://open.spotify.com/album/7f1msXBK4lKC77wXUaLdg0"
       },
@@ -671,6 +687,22 @@
       "duration_ms": 268058,
       "name": "Through Fire & Ashes",
       "url": "https://open.spotify.com/track/6zXOb0twqoNTKfhckpzvjj"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Live in Mexico City",
+        "url": "https://open.spotify.com/album/00oYXaxuBAJQjkqhBN7lRj"
+      },
+      "artists": [
+        {
+          "name": "Rammstein",
+          "url": "https://open.spotify.com/artist/6wWVKhxIU2cEi0K81v7HvP"
+        }
+      ],
+      "duration_ms": 302840,
+      "name": "DJ Set Deutschland - Live in Mexico City",
+      "url": "https://open.spotify.com/track/12Tz6Qc9IT54TwXvSIqcQZ"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -707,42 +739,6 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Live in Mexico City",
-        "url": "https://open.spotify.com/album/00oYXaxuBAJQjkqhBN7lRj"
-      },
-      "artists": [
-        {
-          "name": "Rammstein",
-          "url": "https://open.spotify.com/artist/6wWVKhxIU2cEi0K81v7HvP"
-        }
-      ],
-      "duration_ms": 302840,
-      "name": "DJ Set Deutschland - Live in Mexico City",
-      "url": "https://open.spotify.com/track/12Tz6Qc9IT54TwXvSIqcQZ"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
-        "name": "Sammumaton (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
-        "url": "https://open.spotify.com/album/6p8ZXL1kTGsX2pojH20fqq"
-      },
-      "artists": [
-        {
-          "name": "Stratovarius",
-          "url": "https://open.spotify.com/artist/1O8CSXsPwEqxcoBE360PPO"
-        },
-        {
-          "name": "Timo Kotipelto",
-          "url": "https://open.spotify.com/artist/6QUvv3P8ejJWoHqZNwnUQG"
-        }
-      ],
-      "duration_ms": 226823,
-      "name": "Sammumaton (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
-      "url": "https://open.spotify.com/track/0ofi3zyd16jt2aPx1sWmsL"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
         "name": "I Believe in Love",
         "url": "https://open.spotify.com/album/3YQWbKpzL21KnM3Dg8XgYI"
       },
@@ -755,6 +751,22 @@
       "duration_ms": 210214,
       "name": "I Believe in Love",
       "url": "https://open.spotify.com/track/7gBRQF4eSyaWcfNE2A4FE7"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Speaking In Tongues",
+        "url": "https://open.spotify.com/album/5aqyYHkbjqJn4YxSlqT7Am"
+      },
+      "artists": [
+        {
+          "name": "Bruce Dickinson",
+          "url": "https://open.spotify.com/artist/7Iffw1nP3NjCWkRIx3Ily9"
+        }
+      ],
+      "duration_ms": 312264,
+      "name": "Speaking In Tongues",
+      "url": "https://open.spotify.com/track/6uj5FZMjF36UMrid8WoG6d"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -779,22 +791,6 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
-      },
-      "artists": [
-        {
-          "name": "Lana Del Rey",
-          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
-        }
-      ],
-      "duration_ms": 223683,
-      "name": "Crazy For You",
-      "url": "https://open.spotify.com/track/7atOpwxr1aIeRlyGEPNn0C"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
         "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
         "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
       },
@@ -811,6 +807,38 @@
       "duration_ms": 286503,
       "name": "Vertebr\u00e6 by Vertebr\u00e6 - Live at Harpa Hall, Reykjav\u00edk",
       "url": "https://open.spotify.com/track/3uYVJZvFfCRGxnYNFkfPN0"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+      },
+      "artists": [
+        {
+          "name": "Lana Del Rey",
+          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        }
+      ],
+      "duration_ms": 223683,
+      "name": "Crazy For You",
+      "url": "https://open.spotify.com/track/7atOpwxr1aIeRlyGEPNn0C"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Foreign Tongues, Loose Lips",
+        "url": "https://open.spotify.com/album/1OjG4rVJguph3dmrpLZ5M3"
+      },
+      "artists": [
+        {
+          "name": "The Rolling Stones",
+          "url": "https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe"
+        }
+      ],
+      "duration_ms": 288388,
+      "name": "Where There's A Will",
+      "url": "https://open.spotify.com/track/2wiqk6v8eR8P0bTNTprgvY"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -835,22 +863,6 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Speaking In Tongues",
-        "url": "https://open.spotify.com/album/5aqyYHkbjqJn4YxSlqT7Am"
-      },
-      "artists": [
-        {
-          "name": "Bruce Dickinson",
-          "url": "https://open.spotify.com/artist/7Iffw1nP3NjCWkRIx3Ily9"
-        }
-      ],
-      "duration_ms": 312264,
-      "name": "Speaking In Tongues",
-      "url": "https://open.spotify.com/track/6uj5FZMjF36UMrid8WoG6d"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
         "name": "Come Back Home",
         "url": "https://open.spotify.com/album/0AkkMJxxOA8xN02QfhIriD"
       },
@@ -867,22 +879,6 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Foreign Tongues, Loose Lips",
-        "url": "https://open.spotify.com/album/1OjG4rVJguph3dmrpLZ5M3"
-      },
-      "artists": [
-        {
-          "name": "The Rolling Stones",
-          "url": "https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe"
-        }
-      ],
-      "duration_ms": 288388,
-      "name": "Where There's A Will",
-      "url": "https://open.spotify.com/track/2wiqk6v8eR8P0bTNTprgvY"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
         "name": "Love, Light and Peace",
         "url": "https://open.spotify.com/album/3plvxppXvxeccZ00khqgEj"
       },
@@ -895,6 +891,22 @@
       "duration_ms": 207129,
       "name": "Love, Light and Peace",
       "url": "https://open.spotify.com/track/7I8alXHoJusAZgtlibuM7m"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Crown In The Grave",
+        "url": "https://open.spotify.com/album/0jOdCEw4os9y6W5ciRsyhQ"
+      },
+      "artists": [
+        {
+          "name": "Trivium",
+          "url": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP"
+        }
+      ],
+      "duration_ms": 282360,
+      "name": "The Terror",
+      "url": "https://open.spotify.com/track/2AhaxVHsIEJXXrAtHpLsty"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -931,38 +943,6 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Crown In The Grave",
-        "url": "https://open.spotify.com/album/0jOdCEw4os9y6W5ciRsyhQ"
-      },
-      "artists": [
-        {
-          "name": "Trivium",
-          "url": "https://open.spotify.com/artist/278ZYwGhdK6QTzE3MFePnP"
-        }
-      ],
-      "duration_ms": 282360,
-      "name": "The Terror",
-      "url": "https://open.spotify.com/track/2AhaxVHsIEJXXrAtHpLsty"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
-        "name": "Graceless",
-        "url": "https://open.spotify.com/album/1wuUydn2HW0pnmQnTFNJtL"
-      },
-      "artists": [
-        {
-          "name": "Suicide Silence",
-          "url": "https://open.spotify.com/artist/6HZr7Fs2VfV1PYHIwo8Ylc"
-        }
-      ],
-      "duration_ms": 167470,
-      "name": "Cursed Since Birth",
-      "url": "https://open.spotify.com/track/12ZqLRhJ73zanzXjf8ae6e"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
         "name": "Age of Quarrel: 40 Years of Quarrel",
         "url": "https://open.spotify.com/album/3QtZZFcMtyGpjHklw2DdVT"
       },
@@ -979,6 +959,22 @@
       "duration_ms": 79663,
       "name": "Don't Tread On Me",
       "url": "https://open.spotify.com/track/7EKzLAOqUn7Qi2xD3yUvqf"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Graceless",
+        "url": "https://open.spotify.com/album/1wuUydn2HW0pnmQnTFNJtL"
+      },
+      "artists": [
+        {
+          "name": "Suicide Silence",
+          "url": "https://open.spotify.com/artist/6HZr7Fs2VfV1PYHIwo8Ylc"
+        }
+      ],
+      "duration_ms": 167470,
+      "name": "Cursed Since Birth",
+      "url": "https://open.spotify.com/track/12ZqLRhJ73zanzXjf8ae6e"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -1011,26 +1007,6 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Doing The Best That I Can (Arena Mix)",
-        "url": "https://open.spotify.com/album/3z7SoW02lMQpBtDSY8q4n1"
-      },
-      "artists": [
-        {
-          "name": "Stevie Nicks",
-          "url": "https://open.spotify.com/artist/7crPfGd2k81ekOoSqQKWWz"
-        },
-        {
-          "name": "The Hunger Games",
-          "url": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
-        }
-      ],
-      "duration_ms": 321914,
-      "name": "Doing The Best That I Can (Arena Mix) - From The Hunger Games: Sunrise on the Reaping - The Album",
-      "url": "https://open.spotify.com/track/4OuzwmVeDMIqtrnyovu42j"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
         "name": "20th Century Paddy - The Songs of Shane MacGowan",
         "url": "https://open.spotify.com/album/4GKYuJJCj2MGPMSoGPqfIv"
       },
@@ -1051,22 +1027,6 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "The 25 Songs for You",
-        "url": "https://open.spotify.com/album/7MBxdFDpEhUBGTm7f3QHHY"
-      },
-      "artists": [
-        {
-          "name": "The Ronettes",
-          "url": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo"
-        }
-      ],
-      "duration_ms": 172120,
-      "name": "Breakin' Up",
-      "url": "https://open.spotify.com/track/3KDGxA6lixuBmwHWpirVch"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
         "name": "Weathered (Deluxe Edition / Remastered 2026)",
         "url": "https://open.spotify.com/album/5PYHFJLe1DDXRjCjVllCXi"
       },
@@ -1079,6 +1039,46 @@
       "duration_ms": 291254,
       "name": "Weathered - Edit / Remastered 2026",
       "url": "https://open.spotify.com/track/5xpnLSayRkCphS5pkFxpyH"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Doing The Best That I Can (Arena Mix)",
+        "url": "https://open.spotify.com/album/3z7SoW02lMQpBtDSY8q4n1"
+      },
+      "artists": [
+        {
+          "name": "Stevie Nicks",
+          "url": "https://open.spotify.com/artist/7crPfGd2k81ekOoSqQKWWz"
+        },
+        {
+          "name": "The Hunger Games",
+          "url": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
+        }
+      ],
+      "duration_ms": 321914,
+      "name": "Doing The Best That I Can (Arena Mix) - From The Hunger Games: Sunrise on the Reaping - The Album",
+      "url": "https://open.spotify.com/track/4OuzwmVeDMIqtrnyovu42j"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Naughty List",
+        "url": "https://open.spotify.com/album/5kWUnhvqu6CV5UNWj0uBuN"
+      },
+      "artists": [
+        {
+          "name": "Avatar",
+          "url": "https://open.spotify.com/artist/4jpaXieuls7LVzG1uma5Rs"
+        },
+        {
+          "name": "Zakk Wylde",
+          "url": "https://open.spotify.com/artist/1AeC9AuzqGc3IXMC2T5xny"
+        }
+      ],
+      "duration_ms": 246520,
+      "name": "Naughty List",
+      "url": "https://open.spotify.com/track/1ec96JoG3UT55CBAzwYVoi"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -1103,74 +1103,34 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Elysium",
-        "url": "https://open.spotify.com/album/4gb0ftHCGAlcWrknQ1jfKV"
+        "name": "The 25 Songs for You",
+        "url": "https://open.spotify.com/album/7MBxdFDpEhUBGTm7f3QHHY"
       },
       "artists": [
         {
-          "name": "Simple Minds",
-          "url": "https://open.spotify.com/artist/6hN9F0iuULZYWXppob22Aj"
+          "name": "The Ronettes",
+          "url": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo"
         }
       ],
-      "duration_ms": 277306,
-      "name": "Elysium",
-      "url": "https://open.spotify.com/track/6xLRubndwhUQ6sXGCQWqsn"
+      "duration_ms": 172120,
+      "name": "Breakin' Up",
+      "url": "https://open.spotify.com/track/3KDGxA6lixuBmwHWpirVch"
     },
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Merry Xmas Everybody",
-        "url": "https://open.spotify.com/album/3c4qtgoj71sdb6AYHCcnyS"
+        "name": "Lucro Sucio; Unfinished Business",
+        "url": "https://open.spotify.com/album/0ELF3EMBRnfpjJ5e05gbEW"
       },
       "artists": [
         {
-          "name": "Bryan Adams",
-          "url": "https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc"
-        },
-        {
-          "name": "Sarah McLachlan",
-          "url": "https://open.spotify.com/artist/4NgNsOXSwIzXlUIJcpnNUp"
-        },
-        {
-          "name": "Blue Rodeo",
-          "url": "https://open.spotify.com/artist/4M1fxLs3K8DkyCaTEpdfo0"
-        },
-        {
-          "name": "Lindsay Ell",
-          "url": "https://open.spotify.com/artist/4lpA7MWpQpY7hKkwfLxw2Q"
-        },
-        {
-          "name": "The Trews",
-          "url": "https://open.spotify.com/artist/2mCd5QO8EUB5rmbGUbCrTJ"
-        },
-        {
-          "name": "The East Pointers",
-          "url": "https://open.spotify.com/artist/0YAZ2nVxNnOeiGmNOxe8U3"
+          "name": "The Mars Volta",
+          "url": "https://open.spotify.com/artist/75U40yZLLPglFgXbDVnmVs"
         }
       ],
-      "duration_ms": 195516,
-      "name": "Merry Xmas Everybody",
-      "url": "https://open.spotify.com/track/44xM0v68ZF1vMYQq2qmuQd"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
-        "name": "Naughty List",
-        "url": "https://open.spotify.com/album/5kWUnhvqu6CV5UNWj0uBuN"
-      },
-      "artists": [
-        {
-          "name": "Avatar",
-          "url": "https://open.spotify.com/artist/4jpaXieuls7LVzG1uma5Rs"
-        },
-        {
-          "name": "Zakk Wylde",
-          "url": "https://open.spotify.com/artist/1AeC9AuzqGc3IXMC2T5xny"
-        }
-      ],
-      "duration_ms": 246520,
-      "name": "Naughty List",
-      "url": "https://open.spotify.com/track/1ec96JoG3UT55CBAzwYVoi"
+      "duration_ms": 306837,
+      "name": "Lucro Sucio",
+      "url": "https://open.spotify.com/track/05sjEFvV5Nz50mKxB5oun0"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -1215,18 +1175,54 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "o\\i",
-        "url": "https://open.spotify.com/album/47lBD3RMqUENfes7oqNFed"
+        "name": "Merry Xmas Everybody",
+        "url": "https://open.spotify.com/album/3c4qtgoj71sdb6AYHCcnyS"
       },
       "artists": [
         {
-          "name": "Peter Gabriel",
-          "url": "https://open.spotify.com/artist/7C4sUpWGlTy7IANjruj02I"
+          "name": "Bryan Adams",
+          "url": "https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc"
+        },
+        {
+          "name": "Sarah McLachlan",
+          "url": "https://open.spotify.com/artist/4NgNsOXSwIzXlUIJcpnNUp"
+        },
+        {
+          "name": "Blue Rodeo",
+          "url": "https://open.spotify.com/artist/4M1fxLs3K8DkyCaTEpdfo0"
+        },
+        {
+          "name": "Lindsay Ell",
+          "url": "https://open.spotify.com/artist/4lpA7MWpQpY7hKkwfLxw2Q"
+        },
+        {
+          "name": "The Trews",
+          "url": "https://open.spotify.com/artist/2mCd5QO8EUB5rmbGUbCrTJ"
+        },
+        {
+          "name": "The East Pointers",
+          "url": "https://open.spotify.com/artist/0YAZ2nVxNnOeiGmNOxe8U3"
         }
       ],
-      "duration_ms": 308110,
-      "name": "Yes, It Will Go - Dark-Side Mix",
-      "url": "https://open.spotify.com/track/4kCahyyKQohvnhcNL6OXiP"
+      "duration_ms": 195516,
+      "name": "Merry Xmas Everybody",
+      "url": "https://open.spotify.com/track/44xM0v68ZF1vMYQq2qmuQd"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Elysium",
+        "url": "https://open.spotify.com/album/4gb0ftHCGAlcWrknQ1jfKV"
+      },
+      "artists": [
+        {
+          "name": "Simple Minds",
+          "url": "https://open.spotify.com/artist/6hN9F0iuULZYWXppob22Aj"
+        }
+      ],
+      "duration_ms": 277306,
+      "name": "Elysium",
+      "url": "https://open.spotify.com/track/6xLRubndwhUQ6sXGCQWqsn"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -1259,18 +1255,34 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Lucro Sucio; Unfinished Business",
-        "url": "https://open.spotify.com/album/0ELF3EMBRnfpjJ5e05gbEW"
+        "name": "o\\i",
+        "url": "https://open.spotify.com/album/47lBD3RMqUENfes7oqNFed"
       },
       "artists": [
         {
-          "name": "The Mars Volta",
-          "url": "https://open.spotify.com/artist/75U40yZLLPglFgXbDVnmVs"
+          "name": "Peter Gabriel",
+          "url": "https://open.spotify.com/artist/7C4sUpWGlTy7IANjruj02I"
         }
       ],
-      "duration_ms": 306837,
-      "name": "Lucro Sucio",
-      "url": "https://open.spotify.com/track/05sjEFvV5Nz50mKxB5oun0"
+      "duration_ms": 308110,
+      "name": "Yes, It Will Go - Dark-Side Mix",
+      "url": "https://open.spotify.com/track/4kCahyyKQohvnhcNL6OXiP"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Entangled",
+        "url": "https://open.spotify.com/album/0rvsSLR5ZlXy91a3rHaz5C"
+      },
+      "artists": [
+        {
+          "name": "Love Spirals Downwards",
+          "url": "https://open.spotify.com/artist/2REmfbf3d1N9lOuULAYihA"
+        }
+      ],
+      "duration_ms": 228000,
+      "name": "Entangled",
+      "url": "https://open.spotify.com/track/3rCXzepVNVo4S7WsW01Qse"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -1295,22 +1307,18 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "\"A Master of the Keyboard: Bach, Mozart & more\"",
-        "url": "https://open.spotify.com/album/5C4IdZwxm6viIImCmrjobP"
+        "name": "The Lucifer Principle (Redux)",
+        "url": "https://open.spotify.com/album/6TH5V169k3reLlTxw1edfa"
       },
       "artists": [
         {
-          "name": "Ludwig van Beethoven",
-          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
-        },
-        {
-          "name": "Mikhail Pletnev",
-          "url": "https://open.spotify.com/artist/2YdRnOqBXCl9g8xCLcGh8C"
+          "name": "Panzerfaust",
+          "url": "https://open.spotify.com/artist/39THyu7mxjdqTKk4zHGjrb"
         }
       ],
-      "duration_ms": 202546,
-      "name": "7 Bagatelles, Op. 33: No. 4 in A Major. Andante",
-      "url": "https://open.spotify.com/track/69lITzZJSFTs87ZmbNwAPD"
+      "duration_ms": 375658,
+      "name": "All Grounds Zeroed",
+      "url": "https://open.spotify.com/track/5aUE7bVVg91VJgxWyFOxnp"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -1335,34 +1343,22 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "The Lucifer Principle (Redux)",
-        "url": "https://open.spotify.com/album/6TH5V169k3reLlTxw1edfa"
+        "name": "Wilhelm Kempff: The Art of Piano",
+        "url": "https://open.spotify.com/album/4TJ2g7juLdYGXrw5KMysL2"
       },
       "artists": [
         {
-          "name": "Panzerfaust",
-          "url": "https://open.spotify.com/artist/39THyu7mxjdqTKk4zHGjrb"
-        }
-      ],
-      "duration_ms": 375658,
-      "name": "All Grounds Zeroed",
-      "url": "https://open.spotify.com/track/5aUE7bVVg91VJgxWyFOxnp"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
-        "name": "VAMPIRES & PARASITES",
-        "url": "https://open.spotify.com/album/3ffX8OuSgBVmeWIGvXnB2H"
-      },
-      "artists": [
+          "name": "Ludwig van Beethoven",
+          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
+        },
         {
-          "name": "P.O.D.",
-          "url": "https://open.spotify.com/artist/6KO6G41BBLTDNYOLefWTMU"
+          "name": "Wilhelm Kempff",
+          "url": "https://open.spotify.com/artist/4F0h097DbL1XBqIbDw2xOj"
         }
       ],
-      "duration_ms": 170192,
-      "name": "VAMPIRES & PARASITES",
-      "url": "https://open.spotify.com/track/5hykZgF3bg4YtCSkGCf3OP"
+      "duration_ms": 593626,
+      "name": "Piano Sonata No. 23 in F Minor, Op. 57 \"Appassionata\": I. Allegro assai",
+      "url": "https://open.spotify.com/track/4opxDamnJak1nmiB1YkHdp"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -1383,18 +1379,18 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Entangled",
-        "url": "https://open.spotify.com/album/0rvsSLR5ZlXy91a3rHaz5C"
+        "name": "VAMPIRES & PARASITES",
+        "url": "https://open.spotify.com/album/3ffX8OuSgBVmeWIGvXnB2H"
       },
       "artists": [
         {
-          "name": "Love Spirals Downwards",
-          "url": "https://open.spotify.com/artist/2REmfbf3d1N9lOuULAYihA"
+          "name": "P.O.D.",
+          "url": "https://open.spotify.com/artist/6KO6G41BBLTDNYOLefWTMU"
         }
       ],
-      "duration_ms": 228000,
-      "name": "Entangled",
-      "url": "https://open.spotify.com/track/3rCXzepVNVo4S7WsW01Qse"
+      "duration_ms": 170192,
+      "name": "VAMPIRES & PARASITES",
+      "url": "https://open.spotify.com/track/5hykZgF3bg4YtCSkGCf3OP"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -1503,22 +1499,6 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Bird of Paradise",
-        "url": "https://open.spotify.com/album/42feZViXG3EryvKNGaYFsu"
-      },
-      "artists": [
-        {
-          "name": "Natalie Imbruglia",
-          "url": "https://open.spotify.com/artist/0dlOr0VIysztGWvU1dpjmP"
-        }
-      ],
-      "duration_ms": 232760,
-      "name": "Bird of Paradise",
-      "url": "https://open.spotify.com/track/1LCSnsUefCFhKiKedY3xxi"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
         "name": "Might As Well Be Here",
         "url": "https://open.spotify.com/album/3QdvK0o8BqewD2HNx6qbGI"
       },
@@ -1531,6 +1511,22 @@
       "duration_ms": 186488,
       "name": "Sadder Star",
       "url": "https://open.spotify.com/track/3rROpjztcZXKgHKYIQNGG8"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Bird of Paradise",
+        "url": "https://open.spotify.com/album/42feZViXG3EryvKNGaYFsu"
+      },
+      "artists": [
+        {
+          "name": "Natalie Imbruglia",
+          "url": "https://open.spotify.com/artist/0dlOr0VIysztGWvU1dpjmP"
+        }
+      ],
+      "duration_ms": 232760,
+      "name": "Bird of Paradise",
+      "url": "https://open.spotify.com/track/1LCSnsUefCFhKiKedY3xxi"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -1555,6 +1551,22 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
+        "name": "Transmit Failure (2026 Remaster)",
+        "url": "https://open.spotify.com/album/4ONpOXgmQd3ddZvKQiYzie"
+      },
+      "artists": [
+        {
+          "name": "Four Hundred Years",
+          "url": "https://open.spotify.com/artist/0bzI5AxtoJ4Rqam7Aio7hQ"
+        }
+      ],
+      "duration_ms": 290627,
+      "name": "Became Communication",
+      "url": "https://open.spotify.com/track/4rU1GAuD3g3uUiLdKBmrXq"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
         "name": "Eien to iu Basho / Un Lugar Llamado Eternidad",
         "url": "https://open.spotify.com/album/4YfyyGjZvgt2V7Fy75altL"
       },
@@ -1571,22 +1583,6 @@
       "duration_ms": 219333,
       "name": "Un Lugar Llamado Eternidad (from \"Corrector Yui\") - Spanish Version",
       "url": "https://open.spotify.com/track/1hQUjrxrcHXtG0Nq2ZGuAb"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
-        "name": "Transmit Failure (2026 Remaster)",
-        "url": "https://open.spotify.com/album/4ONpOXgmQd3ddZvKQiYzie"
-      },
-      "artists": [
-        {
-          "name": "Four Hundred Years",
-          "url": "https://open.spotify.com/artist/0bzI5AxtoJ4Rqam7Aio7hQ"
-        }
-      ],
-      "duration_ms": 290627,
-      "name": "Became Communication",
-      "url": "https://open.spotify.com/track/4rU1GAuD3g3uUiLdKBmrXq"
     },
     {
       "added_at": "2026-12-04 03:00:00",
@@ -1623,22 +1619,6 @@
     {
       "added_at": "2026-12-04 03:00:00",
       "album": {
-        "name": "Me Aburro",
-        "url": "https://open.spotify.com/album/1v6OnPQp6Wwq3uh71kygIA"
-      },
-      "artists": [
-        {
-          "name": "The Covers Duo",
-          "url": "https://open.spotify.com/artist/0vlbXMsO1PRqmfJv5tAJ8G"
-        }
-      ],
-      "duration_ms": 195128,
-      "name": "Me Aburro",
-      "url": "https://open.spotify.com/track/6zlbH7pUXcIIZcfNWecwUx"
-    },
-    {
-      "added_at": "2026-12-04 03:00:00",
-      "album": {
         "name": "Cheatcode Life In Another World",
         "url": "https://open.spotify.com/album/2XVFyRFd6B03xiT3Hmnv8Q"
       },
@@ -1651,6 +1631,22 @@
       "duration_ms": 117416,
       "name": "Cheatcode Life In Another World",
       "url": "https://open.spotify.com/track/41oB1iMsoynDMDbcZhY74F"
+    },
+    {
+      "added_at": "2026-12-04 03:00:00",
+      "album": {
+        "name": "Me Aburro",
+        "url": "https://open.spotify.com/album/1v6OnPQp6Wwq3uh71kygIA"
+      },
+      "artists": [
+        {
+          "name": "The Covers Duo",
+          "url": "https://open.spotify.com/artist/0vlbXMsO1PRqmfJv5tAJ8G"
+        }
+      ],
+      "duration_ms": 195128,
+      "name": "Me Aburro",
+      "url": "https://open.spotify.com/track/6zlbH7pUXcIIZcfNWecwUx"
     },
     {
       "added_at": "2026-12-04 03:00:00",

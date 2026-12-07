@@ -1,12 +1,12 @@
 {
   "description": "FREE SUBMISSIONS - Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music. Just submit via my linktree: https:&#x2F;&#x2F;linktr.ee&#x2F;Anythings.Possible.Music",
-  "num_followers": 6378,
+  "num_followers": 6377,
   "original_name": "All New Music",
   "owner": {
     "name": "Anything's Possible Music",
     "url": "https://open.spotify.com/user/ashdown1981"
   },
-  "snapshot_id": "AAA+nRRJbKP00zenDza74XWbcfPjXeOv",
+  "snapshot_id": "AAA+oFTNvQDbE/J4g7t/WQrjK6hqAKlx",
   "tracks": [
     {
       "added_at": "2026-10-10 05:54:07",
@@ -3631,6 +3631,54 @@
       "duration_ms": 152625,
       "name": "Everything Has Changed",
       "url": "https://open.spotify.com/track/7kmYfWOSVbclTUTTB5QumL"
+    },
+    {
+      "added_at": "2026-12-06 09:17:56",
+      "album": {
+        "name": "Oh, What a Pity",
+        "url": "https://open.spotify.com/album/3AQxBOmWAAAm3otg1aVrkE"
+      },
+      "artists": [
+        {
+          "name": "Zdravko Toholj",
+          "url": "https://open.spotify.com/artist/2F0KSHKsWUxKzGWMFDS5Uj"
+        }
+      ],
+      "duration_ms": 147701,
+      "name": "Oh, What a Pity",
+      "url": "https://open.spotify.com/track/6YWySEP9nQtnLpWjjrlwl9"
+    },
+    {
+      "added_at": "2026-12-06 09:18:15",
+      "album": {
+        "name": "brAIn",
+        "url": "https://open.spotify.com/album/4RU0xvaI9NtmIL7gIVtofP"
+      },
+      "artists": [
+        {
+          "name": "Mrithik M S",
+          "url": "https://open.spotify.com/artist/4dow4jkIQQzLVdlG2dAehj"
+        }
+      ],
+      "duration_ms": 89428,
+      "name": "brAIn",
+      "url": "https://open.spotify.com/track/6a4IeweGf4IIUuPgOeZvB8"
+    },
+    {
+      "added_at": "2026-12-06 14:10:13",
+      "album": {
+        "name": "Christmas Song",
+        "url": "https://open.spotify.com/album/62F2X3HIF4g4YhHot30kbu"
+      },
+      "artists": [
+        {
+          "name": "Tramp Sail",
+          "url": "https://open.spotify.com/artist/11QpwimYAQJPzcke9vtxgy"
+        }
+      ],
+      "duration_ms": 307613,
+      "name": "Christmas Song",
+      "url": "https://open.spotify.com/track/1bEsS0lEwvpfcuZmCMYlwx"
     }
   ],
   "unique_name": "All New Music",

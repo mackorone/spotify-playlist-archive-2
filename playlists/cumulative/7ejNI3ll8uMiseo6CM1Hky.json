@@ -2879,6 +2879,24 @@
     },
     {
       "album": {
+        "name": "INTRASONA",
+        "url": "https://open.spotify.com/album/0LmrLfMdlB3GMHDL0A2A61"
+      },
+      "artists": [
+        {
+          "name": "Pent Up Pup",
+          "url": "https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199805,
+      "name": "PACK TIME",
+      "url": "https://open.spotify.com/track/0fW2OY58gAFpQUIctz5XPX"
+    },
+    {
+      "album": {
         "name": "Paradise Plaza (feat. TOFUKU): The Remixes",
         "url": "https://open.spotify.com/album/1TXmMU7aszrjpr70BjJnmB"
       },
@@ -4068,6 +4086,24 @@
       "duration_ms": 197769,
       "name": "Worst In Me",
       "url": "https://open.spotify.com/track/6lYktNy0nhWLQjo6zvKizF"
+    },
+    {
+      "album": {
+        "name": "INTRASONA",
+        "url": "https://open.spotify.com/album/0LmrLfMdlB3GMHDL0A2A61"
+      },
+      "artists": [
+        {
+          "name": "Pent Up Pup",
+          "url": "https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 371931,
+      "name": "YIFF IN HELL",
+      "url": "https://open.spotify.com/track/7u8PCHI4RKK6WXChSti1ei"
     },
     {
       "album": {

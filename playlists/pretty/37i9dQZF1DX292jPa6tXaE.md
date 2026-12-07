@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX292jPa6tXaE.md) - [plain]
 
 > The 75 best Punjabi songs from new, independent artists in 2026, as chosen by our editors\. Cover: Aishmeen
 
-[Spotify](https://open.spotify.com/user/spotify) - 15,095 likes - 75 songs - 3 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 15,109 likes - 75 songs - 3 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

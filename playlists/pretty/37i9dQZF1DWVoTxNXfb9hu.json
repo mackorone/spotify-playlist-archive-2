@@ -1,6 +1,6 @@
 {
   "description": "Colourful songs to kickstart your Holi party! Cover - Yeh Jawaani Hai Deewani",
-  "num_followers": 186013,
+  "num_followers": 186043,
   "original_name": "Holi Party",
   "owner": {
     "name": "Spotify",
@@ -1295,22 +1295,18 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
-        "name": "Judwaa 2",
-        "url": "https://open.spotify.com/album/5s5nSyhQFpoXZeqqTXQ16J"
+        "name": "Bad Newz",
+        "url": "https://open.spotify.com/album/6bqZS60eLo3NhEQDtuUGaW"
       },
       "artists": [
         {
-          "name": "Dev Negi",
-          "url": "https://open.spotify.com/artist/04FsFHujpuqonrPXZrEJlK"
-        },
-        {
-          "name": "Neha Kakkar",
-          "url": "https://open.spotify.com/artist/5f4QpKfy7ptCHwTqspnSJI"
+          "name": "Karan Aujla",
+          "url": "https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ"
         }
       ],
-      "duration_ms": 261004,
-      "name": "Chalti Hai Kya 9 Se 12",
-      "url": "https://open.spotify.com/track/06wmFmUzR15wlWpjTYwVTr"
+      "duration_ms": 207157,
+      "name": "Tauba Tauba",
+      "url": "https://open.spotify.com/track/25Nxyrng0Z3jC5Q0hAibpw"
     },
     {
       "added_at": "2026-03-19 09:40:44",
@@ -1335,18 +1331,22 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
-        "name": "Bad Newz",
-        "url": "https://open.spotify.com/album/6bqZS60eLo3NhEQDtuUGaW"
+        "name": "Judwaa 2",
+        "url": "https://open.spotify.com/album/5s5nSyhQFpoXZeqqTXQ16J"
       },
       "artists": [
         {
-          "name": "Karan Aujla",
-          "url": "https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ"
+          "name": "Dev Negi",
+          "url": "https://open.spotify.com/artist/04FsFHujpuqonrPXZrEJlK"
+        },
+        {
+          "name": "Neha Kakkar",
+          "url": "https://open.spotify.com/artist/5f4QpKfy7ptCHwTqspnSJI"
         }
       ],
-      "duration_ms": 207157,
-      "name": "Tauba Tauba",
-      "url": "https://open.spotify.com/track/25Nxyrng0Z3jC5Q0hAibpw"
+      "duration_ms": 261004,
+      "name": "Chalti Hai Kya 9 Se 12",
+      "url": "https://open.spotify.com/track/06wmFmUzR15wlWpjTYwVTr"
     },
     {
       "added_at": "2026-03-19 09:40:44",
@@ -1659,6 +1659,30 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
+        "name": "Main Khiladi (From \"Selfiee\")",
+        "url": "https://open.spotify.com/album/7MFOyviMDG0SSRDOUbFnki"
+      },
+      "artists": [
+        {
+          "name": "Tanishk Bagchi",
+          "url": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt"
+        },
+        {
+          "name": "Anu Malik",
+          "url": "https://open.spotify.com/artist/71hjb5G92mGoKRSAW3Cj00"
+        },
+        {
+          "name": "Abhijeet",
+          "url": "https://open.spotify.com/artist/2ZRrPOjBIWoKK5rHedLijj"
+        }
+      ],
+      "duration_ms": 187099,
+      "name": "Main Khiladi - From \"Selfiee\"",
+      "url": "https://open.spotify.com/track/7E0A86Yhc0ZyOl6aAPE5wN"
+    },
+    {
+      "added_at": "2026-03-19 09:40:44",
+      "album": {
         "name": "Teri Baaton Mein Aisa Uljha Jiya",
         "url": "https://open.spotify.com/album/0KvWbswDD0ksvFayBl6gUz"
       },
@@ -1683,30 +1707,6 @@
       "duration_ms": 153083,
       "name": "Teri Baaton Mein Aisa Uljha Jiya Title Song",
       "url": "https://open.spotify.com/track/2qBBAuIg8FUBYiJ3QRrVsP"
-    },
-    {
-      "added_at": "2026-03-19 09:40:44",
-      "album": {
-        "name": "Main Khiladi (From \"Selfiee\")",
-        "url": "https://open.spotify.com/album/7MFOyviMDG0SSRDOUbFnki"
-      },
-      "artists": [
-        {
-          "name": "Tanishk Bagchi",
-          "url": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt"
-        },
-        {
-          "name": "Anu Malik",
-          "url": "https://open.spotify.com/artist/71hjb5G92mGoKRSAW3Cj00"
-        },
-        {
-          "name": "Abhijeet",
-          "url": "https://open.spotify.com/artist/2ZRrPOjBIWoKK5rHedLijj"
-        }
-      ],
-      "duration_ms": 187099,
-      "name": "Main Khiladi - From \"Selfiee\"",
-      "url": "https://open.spotify.com/track/7E0A86Yhc0ZyOl6aAPE5wN"
     },
     {
       "added_at": "2026-03-19 09:40:44",
@@ -1915,30 +1915,6 @@
     {
       "added_at": "2026-03-19 09:40:44",
       "album": {
-        "name": "Teri Baaton Mein Aisa Uljha Jiya",
-        "url": "https://open.spotify.com/album/0KvWbswDD0ksvFayBl6gUz"
-      },
-      "artists": [
-        {
-          "name": "Romy",
-          "url": "https://open.spotify.com/artist/0bRPtPZQkWHeG7MGk9eWlh"
-        },
-        {
-          "name": "Tanishk Bagchi",
-          "url": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt"
-        },
-        {
-          "name": "Neeraj Rajawat",
-          "url": "https://open.spotify.com/artist/3yjKvP7LiyIw2dzB5CCGxM"
-        }
-      ],
-      "duration_ms": 188101,
-      "name": "Laal Peeli Akhiyaan",
-      "url": "https://open.spotify.com/track/1vmxRAeefCwK82NsQOXPtV"
-    },
-    {
-      "added_at": "2026-03-19 09:40:44",
-      "album": {
         "name": "Khadke Glassy (From \"Jabariya Jodi\")",
         "url": "https://open.spotify.com/album/7vW69P07tJxYsk3KWqYez2"
       },
@@ -1971,6 +1947,30 @@
       "duration_ms": 200710,
       "name": "Khadke Glassy - From \"Jabariya Jodi\"",
       "url": "https://open.spotify.com/track/7ttE95JHwVFsYsGOTK6PEw"
+    },
+    {
+      "added_at": "2026-03-19 09:40:44",
+      "album": {
+        "name": "Teri Baaton Mein Aisa Uljha Jiya",
+        "url": "https://open.spotify.com/album/0KvWbswDD0ksvFayBl6gUz"
+      },
+      "artists": [
+        {
+          "name": "Romy",
+          "url": "https://open.spotify.com/artist/0bRPtPZQkWHeG7MGk9eWlh"
+        },
+        {
+          "name": "Tanishk Bagchi",
+          "url": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt"
+        },
+        {
+          "name": "Neeraj Rajawat",
+          "url": "https://open.spotify.com/artist/3yjKvP7LiyIw2dzB5CCGxM"
+        }
+      ],
+      "duration_ms": 188101,
+      "name": "Laal Peeli Akhiyaan",
+      "url": "https://open.spotify.com/track/1vmxRAeefCwK82NsQOXPtV"
     },
     {
       "added_at": "2026-03-19 09:40:44",

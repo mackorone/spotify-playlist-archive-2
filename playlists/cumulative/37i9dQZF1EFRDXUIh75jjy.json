@@ -1283,6 +1283,24 @@
     },
     {
       "album": {
+        "name": "B-Sides & Rarities",
+        "url": "https://open.spotify.com/album/42aoHA0WkOfyNovdpy3HMs"
+      },
+      "artists": [
+        {
+          "name": "5 Seconds of Summer",
+          "url": "https://open.spotify.com/artist/5Rl15oVamLq7FbSb0NNBNy"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 115933,
+      "name": "Cool Dad",
+      "url": "https://open.spotify.com/track/6NnY4y9YJaxQjr3Spx2OM7"
+    },
+    {
+      "album": {
         "name": "Cozy",
         "url": "https://open.spotify.com/album/4UMAPxQmkZDLjJYl3tyHu7"
       },

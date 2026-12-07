@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,925 songs - 7 day 1 hr 21 min
+2,926 songs - 7 day 1 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2697,6 +2697,7 @@
 | [VENEZUELA QUERIDA](https://open.spotify.com/track/0TFh5PqPUfRIfL6nKeHoCI) | [Fabrizio Urbani](https://open.spotify.com/artist/2pQiqp2nTCDI4JnPgxGbIN) | [VENEZUELA QUERIDA](https://open.spotify.com/album/4oEzaEQtaLnY7FcXUyxpWD) | 4:22 | 2025-07-08 |  |
 | [Verano, de amor](https://open.spotify.com/track/0TNEXtbNpnefhXoC8vfb6u) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Estaciones](https://open.spotify.com/album/6cPmSd73dLyqLlaEMXQrOD) | 3:37 | 2026-04-12 |  |
 | [Verano, en sus brazos](https://open.spotify.com/track/5jif0s1bKKO0ywH5EFuYJs) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Estaciones](https://open.spotify.com/album/6cPmSd73dLyqLlaEMXQrOD) | 2:27 | 2026-04-12 |  |
+| [VERDEBLU](https://open.spotify.com/track/0KgHOIRobU5tYfBWfTq5fd) | [Federico Secondulfo](https://open.spotify.com/artist/6QyvRBPAQzedBqKzVeXQzq) | [VERDEBLU](https://open.spotify.com/album/69CBYq4zeMd7fxTacXCYKB) | 3:07 | 2026-12-06 |  |
 | [Vershon](https://open.spotify.com/track/7bMIhgZ8h24RoRISroiyAj) | [Negritage](https://open.spotify.com/artist/3JcS5pm4XJZnSXwejIiqSn), [Sammy Gold](https://open.spotify.com/artist/7iLvlwOs7UWVWw1VNoFa7l) | [Guetto Roots Of Dub](https://open.spotify.com/album/03lGqOUTOHHID1tGCWRiVO) | 3:40 | 2024-05-01 |  |
 | [Version](https://open.spotify.com/track/5MmzWvm6Qw6TkTvPloOrXO) | [dub cmd](https://open.spotify.com/artist/0rmgh8IDlWiipBDcm51cPw), [SistaSara](https://open.spotify.com/artist/5FlVmD8yus10fruwtb3jFg) | [Follow The Bassline](https://open.spotify.com/album/090Dn5JbWzxVKvmeGGTtDi) | 3:26 | 2024-05-01 |  |
 | [Version 20](https://open.spotify.com/track/3d962VLzDaOA42O1sTOrvr) | [SUBSET](https://open.spotify.com/artist/7GmkyfxnMFA1ZSyb87dVNl) | [Version 20](https://open.spotify.com/album/2bUYIrZkGqup6nbbxTPqqS) | 4:40 | 2024-11-30 |  |

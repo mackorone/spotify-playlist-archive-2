@@ -6,7 +6,7 @@
     "name": "Nuvora",
     "url": "https://open.spotify.com/user/11141650175"
   },
-  "snapshot_id": "AAADA3HvfdRwGDk0MeVp23aZOIrX7dC0",
+  "snapshot_id": "AAADDmI/U3CFAcDNkt33ktsdyUQVxJK7",
   "tracks": [
     {
       "added_at": "2026-10-07 15:07:55",
@@ -887,26 +887,6 @@
       "duration_ms": 187301,
       "name": "2K",
       "url": "https://open.spotify.com/track/3rjhhaW7LJDm89QSVYllm9"
-    },
-    {
-      "added_at": "2026-11-15 19:13:08",
-      "album": {
-        "name": "By All Means",
-        "url": "https://open.spotify.com/album/19QJO68vLhLR2Jm0fl58Qj"
-      },
-      "artists": [
-        {
-          "name": "Birgitte And The Dusty Trails",
-          "url": "https://open.spotify.com/artist/6VfH4YCvgDclCiYLJhk8zc"
-        },
-        {
-          "name": "Emma Birgitte Ovlien",
-          "url": "https://open.spotify.com/artist/10ooU0BJqSyHNTaW49tCfE"
-        }
-      ],
-      "duration_ms": 201920,
-      "name": "By All Means",
-      "url": "https://open.spotify.com/track/6ZlwOKl1epw066iFNjilEh"
     },
     {
       "added_at": "2026-11-17 00:56:05",
@@ -2675,6 +2655,166 @@
       "duration_ms": 158188,
       "name": "For the Ghetto",
       "url": "https://open.spotify.com/track/3uzrJMF4xWaYnNrwLC6VIy"
+    },
+    {
+      "added_at": "2026-12-06 19:11:44",
+      "album": {
+        "name": "Don't You",
+        "url": "https://open.spotify.com/album/0E5AwGkbiVy5G1ZIUcNBd8"
+      },
+      "artists": [
+        {
+          "name": "Awdrisyaw",
+          "url": "https://open.spotify.com/artist/7xBO51kfFoRJLK5cfztjHf"
+        }
+      ],
+      "duration_ms": 180425,
+      "name": "Don't You",
+      "url": "https://open.spotify.com/track/1i1pJAd0bCp0orGt8Xouq1"
+    },
+    {
+      "added_at": "2026-12-06 19:20:47",
+      "album": {
+        "name": "Aire",
+        "url": "https://open.spotify.com/album/0VFvsGxKDXis1JmFek13Wx"
+      },
+      "artists": [
+        {
+          "name": "MalaFamaG.inc",
+          "url": "https://open.spotify.com/artist/6QHGWWhI9dt8kxsRtNBJKc"
+        }
+      ],
+      "duration_ms": 189669,
+      "name": "Air",
+      "url": "https://open.spotify.com/track/2aD3bVooI9J8MGZsjyU8Pu"
+    },
+    {
+      "added_at": "2026-12-06 19:26:24",
+      "album": {
+        "name": "Falling",
+        "url": "https://open.spotify.com/album/40SBzIQosbru6CKAEbGO4i"
+      },
+      "artists": [
+        {
+          "name": "Bamtunez",
+          "url": "https://open.spotify.com/artist/2zv0BGhqAmQbzYuQoiZdD5"
+        }
+      ],
+      "duration_ms": 204631,
+      "name": "Falling",
+      "url": "https://open.spotify.com/track/376j4ONLQlcCaxaE6xNqPC"
+    },
+    {
+      "added_at": "2026-12-06 19:28:37",
+      "album": {
+        "name": "Vutomi Byitika",
+        "url": "https://open.spotify.com/album/48EMRkhdd6Fr5Y45CJUPgO"
+      },
+      "artists": [
+        {
+          "name": "Ganda Ganda SA",
+          "url": "https://open.spotify.com/artist/6vPwAxAmdz0kkaf5vcTEx0"
+        }
+      ],
+      "duration_ms": 210400,
+      "name": "Vutomi Byitika",
+      "url": "https://open.spotify.com/track/3jtxm1yrfr0emQRhX3Syxo"
+    },
+    {
+      "added_at": "2026-12-06 19:29:23",
+      "album": {
+        "name": "I Go Crazy",
+        "url": "https://open.spotify.com/album/2L02hr1qFG9kjHjYYAhzg9"
+      },
+      "artists": [
+        {
+          "name": "Fioso",
+          "url": "https://open.spotify.com/artist/7CLAE3SzFwug1tClFnCiLC"
+        }
+      ],
+      "duration_ms": 210076,
+      "name": "I Go Crazy",
+      "url": "https://open.spotify.com/track/6Sovm3mHODHplcyeIngyJu"
+    },
+    {
+      "added_at": "2026-12-06 19:30:13",
+      "album": {
+        "name": "Dream",
+        "url": "https://open.spotify.com/album/101qq7KOAaH6YESUoPj7Cs"
+      },
+      "artists": [
+        {
+          "name": "Truthfulrapking",
+          "url": "https://open.spotify.com/artist/6RwVTy2Gczzwjn5gIgCXqi"
+        }
+      ],
+      "duration_ms": 127424,
+      "name": "Dream",
+      "url": "https://open.spotify.com/track/0mAZ3wmYaMCy1fASVKaTLn"
+    },
+    {
+      "added_at": "2026-12-06 19:50:09",
+      "album": {
+        "name": "No Permission",
+        "url": "https://open.spotify.com/album/1uNWnMOGyRAh0A5XvEWbbL"
+      },
+      "artists": [
+        {
+          "name": "Teesta",
+          "url": "https://open.spotify.com/artist/5qzfYiyERRdgR8m0dpn7od"
+        }
+      ],
+      "duration_ms": 125341,
+      "name": "No Permission",
+      "url": "https://open.spotify.com/track/5N8qxG4HFUiLmlNi4F5tOJ"
+    },
+    {
+      "added_at": "2026-12-06 19:52:26",
+      "album": {
+        "name": "R3HAB",
+        "url": "https://open.spotify.com/album/4vbCNKCAVtyY5Vfwk9NFo2"
+      },
+      "artists": [
+        {
+          "name": "HISHAM",
+          "url": "https://open.spotify.com/artist/1WFsbHRlOw3UkSMU1OqvRz"
+        }
+      ],
+      "duration_ms": 225882,
+      "name": "GHYAM",
+      "url": "https://open.spotify.com/track/5hs8FzHQoTO2SbiCX8FNyf"
+    },
+    {
+      "added_at": "2026-12-06 20:06:51",
+      "album": {
+        "name": "Mon B\u00e9b\u00e9 (Radio Edit)",
+        "url": "https://open.spotify.com/album/1fLwauHm2qjHnaippcjeXb"
+      },
+      "artists": [
+        {
+          "name": "Young Bliss",
+          "url": "https://open.spotify.com/artist/0U5WtHXvtoBsuRLRNoq79a"
+        }
+      ],
+      "duration_ms": 167549,
+      "name": "Mon B\u00e9b\u00e9 - Radio Edit",
+      "url": "https://open.spotify.com/track/45EShUfwDxufoBnXW3xFRb"
+    },
+    {
+      "added_at": "2026-12-06 20:07:35",
+      "album": {
+        "name": "Fuck Your Love",
+        "url": "https://open.spotify.com/album/6K4c9MiGqYsvzckVHE46Rp"
+      },
+      "artists": [
+        {
+          "name": "John J",
+          "url": "https://open.spotify.com/artist/2xk0HMSIRmLN1K6qddinjd"
+        }
+      ],
+      "duration_ms": 237975,
+      "name": "Fuck Your Love",
+      "url": "https://open.spotify.com/track/2NXOaxLcpHKn6WWPv0PUW7"
     }
   ],
   "unique_name": "Top Hits 2026 \ud83d\udd25 Best Songs Right Now, Chart Hits, Pop & R&B Hits",

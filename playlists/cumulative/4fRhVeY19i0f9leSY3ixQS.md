@@ -4,7 +4,7 @@
 
 > The NEW radio! Huge playlist to brighten long days, from all genres\. Shuffle it! New music added daily :\) www.avondalerecords.com
 
-2,972 songs - 6 day 21 hr 24 min
+2,974 songs - 6 day 21 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -531,6 +531,7 @@
 | [Consumed](https://open.spotify.com/track/0yQS4QlyC7bKD59yvMvAyT) | [Royal Hearts](https://open.spotify.com/artist/5KUxUfHcwed6mQR9y0epiH), [Saltwound](https://open.spotify.com/artist/5Fim4esoV1D1hRTcPW73IP) | [Consumed](https://open.spotify.com/album/1JUAPZrPuS3LVpp9dJ2Bb2) | 3:27 | 2026-07-06 | 2026-08-07 |
 | [Container 12](https://open.spotify.com/track/1VVyqgqXGXfiEvAOtyw2yU) | [Dolly Min](https://open.spotify.com/artist/75n6RbVNAgJqgcQmmY6E53) | [Container 12](https://open.spotify.com/album/2cxVVxe4zIPg3yEIDQUZXX) | 2:20 | 2026-05-08 | 2026-06-09 |
 | [Content](https://open.spotify.com/track/12Q4p5rIXKB896e1xxf9PR) | [KISSING CONCRETE](https://open.spotify.com/artist/3p8IvizUfUh1kPWLNeiec0) | [three singles](https://open.spotify.com/album/2q5ggBkB7GlKf6CzmsdrPO) | 3:00 | 2026-11-19 |  |
+| [Content](https://open.spotify.com/track/7CbT7se6iazni9aSaXkEU7) | [KISSING CONCRETE](https://open.spotify.com/artist/3p8IvizUfUh1kPWLNeiec0) | [Songs Nobody Asked For](https://open.spotify.com/album/0MZb2SZ4HK4x491Nc7WyY3) | 3:05 | 2026-12-06 |  |
 | [Control Z](https://open.spotify.com/track/2K819ghYZceYzCSKxACjCX) | [TREKHAAK.](https://open.spotify.com/artist/47EmVcbLry0jMkpqrirO2T) | [Burning The Horizon](https://open.spotify.com/album/2I1Eks5EGGvz6MRcQVWC6P) | 3:10 | 2025-12-04 | 2026-01-06 |
 | [CONVICTIONS](https://open.spotify.com/track/1Fac4WeG2JUGep3w3CgXgE) | [Alturna](https://open.spotify.com/artist/5m1eGS4olZ65nRSBxoJGt0) | [CONVICTIONS](https://open.spotify.com/album/6GKUorBDR9ocjyampZJJ31) | 2:28 | 2026-06-04 | 2026-07-04 |
 | [Copperhead Road](https://open.spotify.com/track/4NfsyrdSYaB3fqRtuwgchM) | [Jack Rumbolt](https://open.spotify.com/artist/2Kgps6ghbut0HP4IiVavVP) | [Steel Rebellion](https://open.spotify.com/album/4fulHPnGCeBufyxLArrYuX) | 5:33 | 2026-06-17 | 2026-07-04 |
@@ -1230,7 +1231,7 @@
 | [I Survived](https://open.spotify.com/track/6Kq40clNye38uRMB9FoAkF) | [Halfway Down](https://open.spotify.com/artist/79gQNePXa0U8Gj5aL3WNZm) | [I Survived](https://open.spotify.com/album/6S1H2QSexQC3uvQqvO9jkZ) | 2:53 | 2026-11-20 |  |
 | [I taste your crown](https://open.spotify.com/track/4HkLbym9SpUOzTMFd5OhGG) | [La Paille](https://open.spotify.com/artist/1QTk8okhIb8ISXBHGNYtOc) | [I taste your crown](https://open.spotify.com/album/47HagvguwrqXO7NcHj7L42) | 5:25 | 2026-08-15 | 2026-09-15 |
 | [I Walk Alone](https://open.spotify.com/track/0ddoVOljANnDyF7PkuYNVY) | [Tektula](https://open.spotify.com/artist/5xYYP8RoqR5BMVeKeBphRL), [Eric Castiglia](https://open.spotify.com/artist/6vGC6bQvCeRHHXp9JB4JRj) | [The Burnout](https://open.spotify.com/album/3H4J9Xww7YO7PAbduf5wsM) | 3:07 | 2026-01-14 | 2026-02-15 |
-| [I wanna be adored](https://open.spotify.com/track/5WdoZ8pOqUZWP1bMfo3XKC) | [Me & Melancholy](https://open.spotify.com/artist/6ZZZwGgM356RFi7YH7uSOs) | [Under Cover, Pt\. 3](https://open.spotify.com/album/4RhlmbXjpiqYw8bFwIJGTG) | 3:28 | 2026-11-06 |  |
+| [I wanna be adored](https://open.spotify.com/track/5WdoZ8pOqUZWP1bMfo3XKC) | [Me & Melancholy](https://open.spotify.com/artist/6ZZZwGgM356RFi7YH7uSOs) | [Under Cover, Pt\. 3](https://open.spotify.com/album/4RhlmbXjpiqYw8bFwIJGTG) | 3:28 | 2026-11-06 | 2026-12-07 |
 | [I Wanna Get High](https://open.spotify.com/track/1TZ2TX2rugTPhN1mYDqLSf) | [CADE](https://open.spotify.com/artist/0OmXq0se9DLi3mEgxcL70O), [Fox Fagan](https://open.spotify.com/artist/6kDeko7eYsULS2Tmt3Q0ym) | [I Wanna Get High](https://open.spotify.com/album/0HxgZQkueLCVW6SC48s8kI) | 3:05 | 2026-04-23 | 2026-05-25 |
 | [I Wanna Go Bang](https://open.spotify.com/track/7cpQ1J9ODJBZPCJJttgCLR) | [NIKOLINA](https://open.spotify.com/artist/3d0OOhNi5k69JBZ5BVV8bc) | [I Wanna Go Bang](https://open.spotify.com/album/4MBSs3JI4WMhx4lqqOOGg5) | 4:31 | 2026-11-14 |  |
 | [I Wanna Go Home](https://open.spotify.com/track/2mG7m9sKX5ztpWxQKClbF3) | [Lazy Days](https://open.spotify.com/artist/57reAFC8cgf95tlNr2WjIo) | [I Wanna Go Home](https://open.spotify.com/album/0nFkSX90OgO3rWXhZK2IYU) | 2:33 | 2026-06-30 | 2026-08-01 |
@@ -1688,6 +1689,7 @@
 | [My Withdrawal](https://open.spotify.com/track/6rugvPnbabpCL38KbHukBs) | [OG Suns](https://open.spotify.com/artist/0iNmK5daHI2zTxgBYWwTzH) | [My Withdrawal](https://open.spotify.com/album/57EPQVVcm05plm0TyAtYRk) | 3:12 | 2026-08-14 | 2026-09-14 |
 | [Myrtoula](https://open.spotify.com/track/7vXSHTxkNDp49ppFbapqxI) | [Yannis K\. Ioannou](https://open.spotify.com/artist/6k1TFJWflNzZIXqc1UtFmk) | [Sta Exotika Patisia](https://open.spotify.com/album/01fgTSn4esgGmODRx357MU) | 4:22 | 2026-04-15 | 2026-05-08 |
 | [Möbius](https://open.spotify.com/track/3AwZu74GCme1eo2gUpWiJD) | [Sinner Self](https://open.spotify.com/artist/7BCaddhy7NWB9M1PSK9UZy) | [MAELSTROM](https://open.spotify.com/album/4oPoXIqvXHyOUEUnCQbW46) | 3:20 | 2026-11-02 | 2026-12-03 |
+| [MÜD 2](https://open.spotify.com/track/6yTu0RPQ5SI2Zf7bqbyxU4) | [MÜD](https://open.spotify.com/artist/2HtMxJoRQG2UAyKaTs3R6n) | [MÜD 2](https://open.spotify.com/album/4ibxDa0EMmkwZQt0Da6EZz) | 4:10 | 2026-12-06 |  |
 | [N.I.B.](https://open.spotify.com/track/6RywuhW9ywOENImnKcXOpa) | [Regina](https://open.spotify.com/artist/4ed2jHmlm4FWzcKrYyzRKL) | [N.I.B.](https://open.spotify.com/album/2xW1vjfuqVEUghbqKu90nM) | 5:06 | 2026-01-12 | 2026-02-27 |
 | [Nada es como antes](https://open.spotify.com/track/0kkom5ehtU8JPUfJGzCqrN) | [Atar de Ser](https://open.spotify.com/artist/1yAwL1vf9TRIgFqoquKQX9) | [A pesar del tiempo](https://open.spotify.com/album/3AoMXiiwyC6sXjWqiStEdu) | 3:11 | 2026-04-22 | 2026-05-22 |
 | [Nadie sabe que aquí estoy](https://open.spotify.com/track/2ziJ922Y8Hk6kbt1oRpf4z) | [Roger Lecourt](https://open.spotify.com/artist/6VJ03rCG6633a1LQ2bT8jf) | [Lo que quedo de mí](https://open.spotify.com/album/0FJtsEwwEYX3Vf5aCv0pMN) | 3:11 | 2026-10-16 | 2026-11-16 |
@@ -2106,7 +2108,7 @@
 | [Romeo & Juliet Wasn’t Romance\. It Was a Three\-Day Teenage Crisis with a Body Count.](https://open.spotify.com/track/3foFiDQKK9LzbBNpWrIfDW) | [Hafz.](https://open.spotify.com/artist/2phHvkbTp0Gq4ert6PstjR) | [Uncontainment](https://open.spotify.com/album/5lDIpWHOwELlj3dpZjwWc9) | 4:04 | 2026-11-30 |  |
 | [Romper El Plan](https://open.spotify.com/track/5NLkOwbYEtEImzmKoZXtJ7) | [Abismo](https://open.spotify.com/artist/4BHfQZgTgag2M8R8vRHBDN), [Dikers](https://open.spotify.com/artist/2BKzoHM3OPLcwwMS7GKyg3), [Iker Piedrafita](https://open.spotify.com/artist/5rEj8lImgvqATqAtJVJbMH) | [Romper El Plan](https://open.spotify.com/album/4JZK2qlbgeUJ0UiCPORIqK) | 3:05 | 2026-02-10 | 2026-03-03 |
 | [Ronnie Pickering](https://open.spotify.com/track/5WK28dUiE4hVWONb3YZLjh) | [CAN'T STOP TALKING](https://open.spotify.com/artist/3rotuHQvOx7kpA7arxEPTe) | [Ronnie Pickering](https://open.spotify.com/album/0EpO1TMt41BWDG7f4kvSh4) | 3:00 | 2025-08-03 | 2026-01-15 |
-| [Rosa di Lego](https://open.spotify.com/track/0UBL4jMIekFAu96jPbB5zA) | [Asso di cuore](https://open.spotify.com/artist/0QIq1REkX6J78UA2yhhkqc) | [Rosa di Lego](https://open.spotify.com/album/7mpv2FZL0CAiSg4cBstYtj) | 3:12 | 2026-11-06 |  |
+| [Rosa di Lego](https://open.spotify.com/track/0UBL4jMIekFAu96jPbB5zA) | [Asso di cuore](https://open.spotify.com/artist/0QIq1REkX6J78UA2yhhkqc) | [Rosa di Lego](https://open.spotify.com/album/7mpv2FZL0CAiSg4cBstYtj) | 3:12 | 2026-11-06 | 2026-12-07 |
 | [Rose Gold Maserati](https://open.spotify.com/track/5Nqd88yaLetZxzoa0qhpo6) | [Drowser](https://open.spotify.com/artist/3gyPXjYydQIh5RpIeqDzGD) | [Rose Gold Maserati](https://open.spotify.com/album/1WDVncBwyHoAamE30xVVOj) | 3:12 | 2026-11-09 |  |
 | [ROSES WILT](https://open.spotify.com/track/4AkItVwjieKU6Tc5voRz9A) | [2SILENT](https://open.spotify.com/artist/3pT3euMjE4uLu0CKwfRApA) | [WHERE ROSES WEEP](https://open.spotify.com/album/577qKJuyxkhkayeUibt86D) | 3:11 | 2026-09-08 | 2026-10-09 |
 | [Round and Round](https://open.spotify.com/track/4efOj8t1493yAYtG38Zcfh) | [Jack Dahlqvist](https://open.spotify.com/artist/3J2oT5Sue8H2uhUVDvw1bI) | [Round and Round](https://open.spotify.com/album/7o46ngv8ldoGr7IJr73ZWk) | 3:13 | 2025-12-04 | 2026-09-13 |

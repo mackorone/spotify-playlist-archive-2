@@ -1,6 +1,6 @@
 {
   "description": "Cozy and jazzy interpretations of all your favourite Christmas songs.",
-  "num_followers": 112681,
+  "num_followers": 112758,
   "original_name": "Fireside Christmas Jazz",
   "owner": {
     "name": "Spotify",
@@ -95,22 +95,6 @@
     {
       "added_at": "2026-12-04 09:18:14",
       "album": {
-        "name": "Christmas Time Is Here",
-        "url": "https://open.spotify.com/album/5QKSi5WVcYdS7M7T49JBF5"
-      },
-      "artists": [
-        {
-          "name": "Jeremy Pelt",
-          "url": "https://open.spotify.com/artist/0ie9W9nN4iPymAkS9WW8nX"
-        }
-      ],
-      "duration_ms": 278626,
-      "name": "Christmas Time Is Here",
-      "url": "https://open.spotify.com/track/1LGpzgmVBF47TBDqOxTHRA"
-    },
-    {
-      "added_at": "2026-12-04 09:18:14",
-      "album": {
         "name": "The Classic Christmas Album",
         "url": "https://open.spotify.com/album/6Djk03kVAeEzGpFpLbA141"
       },
@@ -131,18 +115,18 @@
     {
       "added_at": "2026-12-04 09:18:14",
       "album": {
-        "name": "It's Always Christmas With You",
-        "url": "https://open.spotify.com/album/3HuYpJQ5F7eneK3CWGbXSB"
+        "name": "Christmas Time Is Here",
+        "url": "https://open.spotify.com/album/5QKSi5WVcYdS7M7T49JBF5"
       },
       "artists": [
         {
-          "name": "Elysia Biro",
-          "url": "https://open.spotify.com/artist/1Hf13BeholAGi7Ontz4P5L"
+          "name": "Jeremy Pelt",
+          "url": "https://open.spotify.com/artist/0ie9W9nN4iPymAkS9WW8nX"
         }
       ],
-      "duration_ms": 221568,
-      "name": "It\u2019s Always Christmas With You",
-      "url": "https://open.spotify.com/track/2SzCyHPryooDmTKM3l4MMq"
+      "duration_ms": 278626,
+      "name": "Christmas Time Is Here",
+      "url": "https://open.spotify.com/track/1LGpzgmVBF47TBDqOxTHRA"
     },
     {
       "added_at": "2026-12-04 09:18:14",
@@ -163,18 +147,18 @@
     {
       "added_at": "2026-12-04 09:18:14",
       "album": {
-        "name": "White Christmas",
-        "url": "https://open.spotify.com/album/3YsRLmD4nlPi6fJOEmsO30"
+        "name": "It's Always Christmas With You",
+        "url": "https://open.spotify.com/album/3HuYpJQ5F7eneK3CWGbXSB"
       },
       "artists": [
         {
-          "name": "Matt Belsante",
-          "url": "https://open.spotify.com/artist/4xJmGeK78D0iQa6rk4wlgz"
+          "name": "Elysia Biro",
+          "url": "https://open.spotify.com/artist/1Hf13BeholAGi7Ontz4P5L"
         }
       ],
-      "duration_ms": 214786,
-      "name": "Home For The Holidays",
-      "url": "https://open.spotify.com/track/0UzJq86HhxcMzisUcX2BcV"
+      "duration_ms": 221568,
+      "name": "It\u2019s Always Christmas With You",
+      "url": "https://open.spotify.com/track/2SzCyHPryooDmTKM3l4MMq"
     },
     {
       "added_at": "2026-12-04 09:18:14",
@@ -191,6 +175,22 @@
       "duration_ms": 249520,
       "name": "That's What I Want for Christmas",
       "url": "https://open.spotify.com/track/1FrlqxhKnDs0zj8IIdWqmx"
+    },
+    {
+      "added_at": "2026-12-04 09:18:14",
+      "album": {
+        "name": "White Christmas",
+        "url": "https://open.spotify.com/album/3YsRLmD4nlPi6fJOEmsO30"
+      },
+      "artists": [
+        {
+          "name": "Matt Belsante",
+          "url": "https://open.spotify.com/artist/4xJmGeK78D0iQa6rk4wlgz"
+        }
+      ],
+      "duration_ms": 214786,
+      "name": "Home For The Holidays",
+      "url": "https://open.spotify.com/track/0UzJq86HhxcMzisUcX2BcV"
     },
     {
       "added_at": "2026-12-04 09:18:14",

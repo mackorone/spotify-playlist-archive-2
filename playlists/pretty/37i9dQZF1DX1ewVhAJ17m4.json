@@ -1,6 +1,6 @@
 {
   "description": "All the best new songs from the pop punk scene. Cover: Like Roses",
-  "num_followers": 604625,
+  "num_followers": 604612,
   "original_name": "Pop Punk's Not Dead",
   "owner": {
     "name": "Spotify",
@@ -603,22 +603,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "I Only Let You Down Now",
-        "url": "https://open.spotify.com/album/54jVCGB1tNcY9LGIPLWKQD"
-      },
-      "artists": [
-        {
-          "name": "Ben Quad",
-          "url": "https://open.spotify.com/artist/2FdTMoKlQiI4m0158FbrQE"
-        }
-      ],
-      "duration_ms": 198200,
-      "name": "I Only Let You Down Now",
-      "url": "https://open.spotify.com/track/2paGtGSGmvg24yEf6z4rVX"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "Live Laugh Toaster Bath",
         "url": "https://open.spotify.com/album/3boNiIc5Mcyx9nl2WlbWKp"
       },
@@ -631,6 +615,22 @@
       "duration_ms": 142769,
       "name": "Live Laugh Toaster Bath",
       "url": "https://open.spotify.com/track/2zjP51ExLSOA9bP9fdw6nS"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "I Only Let You Down Now",
+        "url": "https://open.spotify.com/album/54jVCGB1tNcY9LGIPLWKQD"
+      },
+      "artists": [
+        {
+          "name": "Ben Quad",
+          "url": "https://open.spotify.com/artist/2FdTMoKlQiI4m0158FbrQE"
+        }
+      ],
+      "duration_ms": 198200,
+      "name": "I Only Let You Down Now",
+      "url": "https://open.spotify.com/track/2paGtGSGmvg24yEf6z4rVX"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -899,22 +899,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "Stare at the Sun",
-        "url": "https://open.spotify.com/album/1gnGoWFZChwOHLXYllPKEy"
-      },
-      "artists": [
-        {
-          "name": "Makari",
-          "url": "https://open.spotify.com/artist/4YW1GDcW9hobRPMDi8v6XH"
-        }
-      ],
-      "duration_ms": 172941,
-      "name": "Stare at the Sun",
-      "url": "https://open.spotify.com/track/3n9SUVGqDwNKaRPeOjeEcC"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "Burst & Decay (Volume III)",
         "url": "https://open.spotify.com/album/11W6aNHzzqbf5McbVF9eex"
       },
@@ -935,6 +919,22 @@
       "duration_ms": 233040,
       "name": "I Don't Like Who I Was Then (feat. Ryland Heagy of Origami Angel)",
       "url": "https://open.spotify.com/track/0htUcqJJfwYWFhb4W8T7M2"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "Stare at the Sun",
+        "url": "https://open.spotify.com/album/1gnGoWFZChwOHLXYllPKEy"
+      },
+      "artists": [
+        {
+          "name": "Makari",
+          "url": "https://open.spotify.com/artist/4YW1GDcW9hobRPMDi8v6XH"
+        }
+      ],
+      "duration_ms": 172941,
+      "name": "Stare at the Sun",
+      "url": "https://open.spotify.com/track/3n9SUVGqDwNKaRPeOjeEcC"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -971,6 +971,22 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
+        "name": "Highs and Lows",
+        "url": "https://open.spotify.com/album/4QmqM5vTpq5TTljgWKd4Ld"
+      },
+      "artists": [
+        {
+          "name": "Citizen",
+          "url": "https://open.spotify.com/artist/0znuUIjvP0LXEslfaq0Nor"
+        }
+      ],
+      "duration_ms": 223416,
+      "name": "Highs and Lows",
+      "url": "https://open.spotify.com/track/69jRxSLeXXM0jDq5EFMc5O"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
         "name": "Big Couch",
         "url": "https://open.spotify.com/album/63AHpXbfKdMuJlzZpCTujr"
       },
@@ -999,22 +1015,6 @@
       "duration_ms": 190000,
       "name": "Deadbeat",
       "url": "https://open.spotify.com/track/0HekjtwjtV06N95r56zLmA"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
-        "name": "Highs and Lows",
-        "url": "https://open.spotify.com/album/4QmqM5vTpq5TTljgWKd4Ld"
-      },
-      "artists": [
-        {
-          "name": "Citizen",
-          "url": "https://open.spotify.com/artist/0znuUIjvP0LXEslfaq0Nor"
-        }
-      ],
-      "duration_ms": 223416,
-      "name": "Highs and Lows",
-      "url": "https://open.spotify.com/track/69jRxSLeXXM0jDq5EFMc5O"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -1131,22 +1131,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "Hard Call",
-        "url": "https://open.spotify.com/album/0bEGP9Kl4yOrPQ2tQUF7Qy"
-      },
-      "artists": [
-        {
-          "name": "Good Terms",
-          "url": "https://open.spotify.com/artist/6L1oTvVHQOHmsmoVewQpuB"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "Hard Call",
-      "url": "https://open.spotify.com/track/1S84RaWPLv9RR89kKqCez1"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "Still There\u2019s a Glow",
         "url": "https://open.spotify.com/album/6Xx2GugbRprNzLpleBpepd"
       },
@@ -1159,6 +1143,22 @@
       "duration_ms": 168365,
       "name": "Sunblind",
       "url": "https://open.spotify.com/track/22dSB54PbIpU2mgGqYhCaT"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "Hard Call",
+        "url": "https://open.spotify.com/album/0bEGP9Kl4yOrPQ2tQUF7Qy"
+      },
+      "artists": [
+        {
+          "name": "Good Terms",
+          "url": "https://open.spotify.com/artist/6L1oTvVHQOHmsmoVewQpuB"
+        }
+      ],
+      "duration_ms": 190000,
+      "name": "Hard Call",
+      "url": "https://open.spotify.com/track/1S84RaWPLv9RR89kKqCez1"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -1395,22 +1395,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "A Place Like This",
-        "url": "https://open.spotify.com/album/7hlgWv92V8NLFNoY2K2x1z"
-      },
-      "artists": [
-        {
-          "name": "Grave Secrets",
-          "url": "https://open.spotify.com/artist/7kYAkWC1PaiB9QXwAh0MVo"
-        }
-      ],
-      "duration_ms": 159786,
-      "name": "Cherry Chapstick",
-      "url": "https://open.spotify.com/track/7k9z20CcZWLWMFJI72r3vm"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "Don't Let Me Get Too Low",
         "url": "https://open.spotify.com/album/2JT0MoB5ESOA30VZwlq4af"
       },
@@ -1423,6 +1407,22 @@
       "duration_ms": 158999,
       "name": "Don't Let Me Get Too Low",
       "url": "https://open.spotify.com/track/2HazFhqPwSFVyLL1piMoCh"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "A Place Like This",
+        "url": "https://open.spotify.com/album/7hlgWv92V8NLFNoY2K2x1z"
+      },
+      "artists": [
+        {
+          "name": "Grave Secrets",
+          "url": "https://open.spotify.com/artist/7kYAkWC1PaiB9QXwAh0MVo"
+        }
+      ],
+      "duration_ms": 159786,
+      "name": "Cherry Chapstick",
+      "url": "https://open.spotify.com/track/7k9z20CcZWLWMFJI72r3vm"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -1443,22 +1443,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "One Zero Zero",
-        "url": "https://open.spotify.com/album/3Axov8lonkei7AEE7Ww0rv"
-      },
-      "artists": [
-        {
-          "name": "MxPx",
-          "url": "https://open.spotify.com/artist/1cSpfa4Un4NCOzeOKgGtG9"
-        }
-      ],
-      "duration_ms": 166800,
-      "name": "One Zero Zero",
-      "url": "https://open.spotify.com/track/2NgTc6FOEMUyUvF07cVL7A"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "Someone You Need",
         "url": "https://open.spotify.com/album/7vwwoea4VauM5Jt2PRPbdy"
       },
@@ -1471,6 +1455,22 @@
       "duration_ms": 183375,
       "name": "Someone You Need",
       "url": "https://open.spotify.com/track/28aV10DPdhF068Utw7d4ZY"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "One Zero Zero",
+        "url": "https://open.spotify.com/album/3Axov8lonkei7AEE7Ww0rv"
+      },
+      "artists": [
+        {
+          "name": "MxPx",
+          "url": "https://open.spotify.com/artist/1cSpfa4Un4NCOzeOKgGtG9"
+        }
+      ],
+      "duration_ms": 166800,
+      "name": "One Zero Zero",
+      "url": "https://open.spotify.com/track/2NgTc6FOEMUyUvF07cVL7A"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -1539,22 +1539,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "Pain In My Chest",
-        "url": "https://open.spotify.com/album/4BgUVBqz07FTh0yMiCGBG4"
-      },
-      "artists": [
-        {
-          "name": "Meet Me @ The Altar",
-          "url": "https://open.spotify.com/artist/4bzfsZhaLW6VWHLh1sqcrK"
-        }
-      ],
-      "duration_ms": 222700,
-      "name": "Pain In My Chest",
-      "url": "https://open.spotify.com/track/0YobqklTgLRvmzE0P6Odly"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "Fields Behind The House",
         "url": "https://open.spotify.com/album/7v2BjRHb8j9D90khy7VPJF"
       },
@@ -1567,6 +1551,22 @@
       "duration_ms": 162666,
       "name": "Fields Behind the House",
       "url": "https://open.spotify.com/track/56S9xo3qIGOeLAhcYJzWxt"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "Pain In My Chest",
+        "url": "https://open.spotify.com/album/4BgUVBqz07FTh0yMiCGBG4"
+      },
+      "artists": [
+        {
+          "name": "Meet Me @ The Altar",
+          "url": "https://open.spotify.com/artist/4bzfsZhaLW6VWHLh1sqcrK"
+        }
+      ],
+      "duration_ms": 222700,
+      "name": "Pain In My Chest",
+      "url": "https://open.spotify.com/track/0YobqklTgLRvmzE0P6Odly"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -1667,22 +1667,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "I Feel Like Shit And It's All Your Fault",
-        "url": "https://open.spotify.com/album/0xRwUTIex3TLyNLzKkfYHn"
-      },
-      "artists": [
-        {
-          "name": "Lina-Mariah",
-          "url": "https://open.spotify.com/artist/3oCoTG5YGC6Z8cqH942oav"
-        }
-      ],
-      "duration_ms": 177236,
-      "name": "Hate My Mom",
-      "url": "https://open.spotify.com/track/1IeLyvjv9fwB8HalE2Fr4O"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "Not The Doctor ('Mile End Kicks' - Music Inspired by the Motion Picture)",
         "url": "https://open.spotify.com/album/4W622Tk0Epvc3bSZXtPN42"
       },
@@ -1699,6 +1683,22 @@
       "duration_ms": 222550,
       "name": "Not The Doctor - 'Mile End Kicks' - Music Inspired by the Motion Picture",
       "url": "https://open.spotify.com/track/49uuAUIKXWeG4e8xStGKEB"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "I Feel Like Shit And It's All Your Fault",
+        "url": "https://open.spotify.com/album/0xRwUTIex3TLyNLzKkfYHn"
+      },
+      "artists": [
+        {
+          "name": "Lina-Mariah",
+          "url": "https://open.spotify.com/artist/3oCoTG5YGC6Z8cqH942oav"
+        }
+      ],
+      "duration_ms": 177236,
+      "name": "Hate My Mom",
+      "url": "https://open.spotify.com/track/1IeLyvjv9fwB8HalE2Fr4O"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -1735,22 +1735,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "Die A Million Times",
-        "url": "https://open.spotify.com/album/0HEF2ivJVzvDrbJggVouGp"
-      },
-      "artists": [
-        {
-          "name": "FL\u00d8RE",
-          "url": "https://open.spotify.com/artist/5aUy7Z5Q1m6f9fNp8or3sD"
-        }
-      ],
-      "duration_ms": 206400,
-      "name": "Die A Million Times",
-      "url": "https://open.spotify.com/track/13vBvwz8OIu1gbgKWFCsir"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "Oxy Moron",
         "url": "https://open.spotify.com/album/3lVC4YhcGK3nmktbvCTts6"
       },
@@ -1767,18 +1751,18 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "All or Nothing",
-        "url": "https://open.spotify.com/album/24DUTjkvAU6WUd7vnxrPAk"
+        "name": "Die A Million Times",
+        "url": "https://open.spotify.com/album/0HEF2ivJVzvDrbJggVouGp"
       },
       "artists": [
         {
-          "name": "RODERIK",
-          "url": "https://open.spotify.com/artist/6ZWEU3cIwl4EdCVRaeLtZS"
+          "name": "FL\u00d8RE",
+          "url": "https://open.spotify.com/artist/5aUy7Z5Q1m6f9fNp8or3sD"
         }
       ],
-      "duration_ms": 185442,
-      "name": "All or Nothing",
-      "url": "https://open.spotify.com/track/10A8idGyFoxYjRHlL08UGP"
+      "duration_ms": 206400,
+      "name": "Die A Million Times",
+      "url": "https://open.spotify.com/track/13vBvwz8OIu1gbgKWFCsir"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -1795,6 +1779,22 @@
       "duration_ms": 280065,
       "name": "NORTHERN LIGHTS//",
       "url": "https://open.spotify.com/track/3sC1NBKIjCtkR7tIOzdFSj"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "All or Nothing",
+        "url": "https://open.spotify.com/album/24DUTjkvAU6WUd7vnxrPAk"
+      },
+      "artists": [
+        {
+          "name": "RODERIK",
+          "url": "https://open.spotify.com/artist/6ZWEU3cIwl4EdCVRaeLtZS"
+        }
+      ],
+      "duration_ms": 185442,
+      "name": "All or Nothing",
+      "url": "https://open.spotify.com/track/10A8idGyFoxYjRHlL08UGP"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -1991,22 +1991,6 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "Teeth",
-        "url": "https://open.spotify.com/album/7dTaPP2556CsZBPoYFGvFV"
-      },
-      "artists": [
-        {
-          "name": "As December Falls",
-          "url": "https://open.spotify.com/artist/7Atp614yT56v9XrlqZryzX"
-        }
-      ],
-      "duration_ms": 164800,
-      "name": "Teeth",
-      "url": "https://open.spotify.com/track/482PoaBHh3MI4w3MzozXOr"
-    },
-    {
-      "added_at": "2026-10-23 04:01:58",
-      "album": {
         "name": "And Still the Mick Foley of Pop Punk",
         "url": "https://open.spotify.com/album/4YSmANLNasWsKY1S50fBfS"
       },
@@ -2023,18 +2007,18 @@
     {
       "added_at": "2026-10-23 04:01:58",
       "album": {
-        "name": "True To You",
-        "url": "https://open.spotify.com/album/5tFMwFI5BahAUThihE20Sw"
+        "name": "Teeth",
+        "url": "https://open.spotify.com/album/7dTaPP2556CsZBPoYFGvFV"
       },
       "artists": [
         {
-          "name": "Teenage Bottlerocket",
-          "url": "https://open.spotify.com/artist/0mGyXXKzoR5KAAh4Mkef2W"
+          "name": "As December Falls",
+          "url": "https://open.spotify.com/artist/7Atp614yT56v9XrlqZryzX"
         }
       ],
-      "duration_ms": 193850,
-      "name": "True To You",
-      "url": "https://open.spotify.com/track/5N1PN1oh3sovpo3ZYsu3Vl"
+      "duration_ms": 164800,
+      "name": "Teeth",
+      "url": "https://open.spotify.com/track/482PoaBHh3MI4w3MzozXOr"
     },
     {
       "added_at": "2026-10-23 04:01:58",
@@ -2059,6 +2043,22 @@
       "duration_ms": 194719,
       "name": "Static",
       "url": "https://open.spotify.com/track/0fgezbOHSWFArdy2HEGEbu"
+    },
+    {
+      "added_at": "2026-10-23 04:01:58",
+      "album": {
+        "name": "True To You",
+        "url": "https://open.spotify.com/album/5tFMwFI5BahAUThihE20Sw"
+      },
+      "artists": [
+        {
+          "name": "Teenage Bottlerocket",
+          "url": "https://open.spotify.com/artist/0mGyXXKzoR5KAAh4Mkef2W"
+        }
+      ],
+      "duration_ms": 193850,
+      "name": "True To You",
+      "url": "https://open.spotify.com/track/5N1PN1oh3sovpo3ZYsu3Vl"
     },
     {
       "added_at": "2026-10-23 04:01:58",

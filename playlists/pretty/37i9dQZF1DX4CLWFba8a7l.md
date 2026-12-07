@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4CLWFba8a7l.md) - [plain]
 
 > The best local tracks added to Turn Up Aus in 2026, as chosen by our Editors\. Cover: Genesis Owusu
 
-[Spotify](https://open.spotify.com/user/spotify) - 139,532 likes - 50 songs - 2 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 139,522 likes - 50 songs - 2 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

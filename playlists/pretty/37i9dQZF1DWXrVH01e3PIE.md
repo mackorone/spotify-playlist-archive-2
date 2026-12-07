@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXrVH01e3PIE.md) - [plain]
 
 > Knak & YSY Aen la casa del Trap Argentino
 
-[Spotify](https://open.spotify.com/user/spotify) - 629,727 likes - 102 songs - 4 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 629,691 likes - 102 songs - 4 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

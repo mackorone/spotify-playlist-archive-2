@@ -1,6 +1,6 @@
 {
   "description": "Instrumental Smooth Jazz for relaxing.",
-  "num_followers": 480297,
+  "num_followers": 480559,
   "original_name": "Smooth Jazz Chill",
   "owner": {
     "name": "Spotify",
@@ -359,22 +359,6 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
-        "name": "Dressed To Chill",
-        "url": "https://open.spotify.com/album/19oObbehmZIBxRB0lxfxXg"
-      },
-      "artists": [
-        {
-          "name": "Marion Meadows",
-          "url": "https://open.spotify.com/artist/46PWlvjKg5zNakteW1CJkG"
-        }
-      ],
-      "duration_ms": 241386,
-      "name": "Dressed To Chill",
-      "url": "https://open.spotify.com/track/5yEoj9jfZcq2i31RfGIGUk"
-    },
-    {
-      "added_at": "2026-11-13 09:27:24",
-      "album": {
         "name": "Force Field",
         "url": "https://open.spotify.com/album/3jjkcG2HphY52n82XNUsTc"
       },
@@ -387,6 +371,22 @@
       "duration_ms": 309826,
       "name": "Revelation Of The Heart",
       "url": "https://open.spotify.com/track/6aYepV7d90JzmFI4sJLYfv"
+    },
+    {
+      "added_at": "2026-11-13 09:27:24",
+      "album": {
+        "name": "Dressed To Chill",
+        "url": "https://open.spotify.com/album/19oObbehmZIBxRB0lxfxXg"
+      },
+      "artists": [
+        {
+          "name": "Marion Meadows",
+          "url": "https://open.spotify.com/artist/46PWlvjKg5zNakteW1CJkG"
+        }
+      ],
+      "duration_ms": 241386,
+      "name": "Dressed To Chill",
+      "url": "https://open.spotify.com/track/5yEoj9jfZcq2i31RfGIGUk"
     },
     {
       "added_at": "2026-11-13 09:27:24",
@@ -679,22 +679,6 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
-        "name": "My One And Only One",
-        "url": "https://open.spotify.com/album/4aINB0LIcdX5jTzT55TB5J"
-      },
-      "artists": [
-        {
-          "name": "Jessy J",
-          "url": "https://open.spotify.com/artist/4WrtIP5PIekZwaAZo1tb0x"
-        }
-      ],
-      "duration_ms": 217843,
-      "name": "Una Mas",
-      "url": "https://open.spotify.com/track/6XtAWAob4B0USWBsX3teoT"
-    },
-    {
-      "added_at": "2026-11-13 09:27:24",
-      "album": {
         "name": "Howling At The Moon",
         "url": "https://open.spotify.com/album/6LofXWI8NGoRAyIiam9G9y"
       },
@@ -711,18 +695,18 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
-        "name": "Do not disturb",
-        "url": "https://open.spotify.com/album/4RG39enCANdnjbagkDndcp"
+        "name": "My One And Only One",
+        "url": "https://open.spotify.com/album/4aINB0LIcdX5jTzT55TB5J"
       },
       "artists": [
         {
-          "name": "Matty Mel Jr",
-          "url": "https://open.spotify.com/artist/0JtmM4D2ncms5yIaAvsTNW"
+          "name": "Jessy J",
+          "url": "https://open.spotify.com/artist/4WrtIP5PIekZwaAZo1tb0x"
         }
       ],
-      "duration_ms": 179250,
-      "name": "Do not disturb",
-      "url": "https://open.spotify.com/track/2R7A0xNBsAHLNY66uiCScE"
+      "duration_ms": 217843,
+      "name": "Una Mas",
+      "url": "https://open.spotify.com/track/6XtAWAob4B0USWBsX3teoT"
     },
     {
       "added_at": "2026-11-13 09:27:24",
@@ -743,6 +727,22 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
+        "name": "Do not disturb",
+        "url": "https://open.spotify.com/album/4RG39enCANdnjbagkDndcp"
+      },
+      "artists": [
+        {
+          "name": "Matty Mel Jr",
+          "url": "https://open.spotify.com/artist/0JtmM4D2ncms5yIaAvsTNW"
+        }
+      ],
+      "duration_ms": 179250,
+      "name": "Do not disturb",
+      "url": "https://open.spotify.com/track/2R7A0xNBsAHLNY66uiCScE"
+    },
+    {
+      "added_at": "2026-11-13 09:27:24",
+      "album": {
         "name": "Grinnell Street",
         "url": "https://open.spotify.com/album/70qBNTYFomQkHYnBZvvYcX"
       },
@@ -755,6 +755,22 @@
       "duration_ms": 235696,
       "name": "Grinnell Street",
       "url": "https://open.spotify.com/track/6DKXxUcWJqGIleYjogIoEQ"
+    },
+    {
+      "added_at": "2026-11-13 09:27:24",
+      "album": {
+        "name": "Secrets",
+        "url": "https://open.spotify.com/album/5PwNZ6tn2ygErc1rISjsNc"
+      },
+      "artists": [
+        {
+          "name": "Brian Culbertson",
+          "url": "https://open.spotify.com/artist/4WQ8grqJHB2Y0IDjpro1FE"
+        }
+      ],
+      "duration_ms": 233666,
+      "name": "Straight to the Heart",
+      "url": "https://open.spotify.com/track/1oUlwpvmUwgDWT5JzzRfov"
     },
     {
       "added_at": "2026-11-13 09:27:24",
@@ -775,22 +791,6 @@
       "duration_ms": 251013,
       "name": "Can You Feel It",
       "url": "https://open.spotify.com/track/1mYIkTdWul7A4NYS3cKR2g"
-    },
-    {
-      "added_at": "2026-11-13 09:27:24",
-      "album": {
-        "name": "Secrets",
-        "url": "https://open.spotify.com/album/5PwNZ6tn2ygErc1rISjsNc"
-      },
-      "artists": [
-        {
-          "name": "Brian Culbertson",
-          "url": "https://open.spotify.com/artist/4WQ8grqJHB2Y0IDjpro1FE"
-        }
-      ],
-      "duration_ms": 233666,
-      "name": "Straight to the Heart",
-      "url": "https://open.spotify.com/track/1oUlwpvmUwgDWT5JzzRfov"
     },
     {
       "added_at": "2026-11-13 09:27:24",
@@ -915,22 +915,6 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
-        "name": "Big Jon",
-        "url": "https://open.spotify.com/album/27sKUo532bzJ5pvOv32zGo"
-      },
-      "artists": [
-        {
-          "name": "Lou Lizza",
-          "url": "https://open.spotify.com/artist/64ExAUrTH26xYrVrCFEVH4"
-        }
-      ],
-      "duration_ms": 230886,
-      "name": "Big Jon",
-      "url": "https://open.spotify.com/track/7FS9mcAHdV6OZYlpRrdR7a"
-    },
-    {
-      "added_at": "2026-11-13 09:27:24",
-      "album": {
         "name": "Sunset Love",
         "url": "https://open.spotify.com/album/2JWMThtGv3GxgdUKaDeACQ"
       },
@@ -943,6 +927,22 @@
       "duration_ms": 257938,
       "name": "Sunset Love",
       "url": "https://open.spotify.com/track/1BgzBNaZlKiLK8mRr2mKXC"
+    },
+    {
+      "added_at": "2026-11-13 09:27:24",
+      "album": {
+        "name": "Big Jon",
+        "url": "https://open.spotify.com/album/27sKUo532bzJ5pvOv32zGo"
+      },
+      "artists": [
+        {
+          "name": "Lou Lizza",
+          "url": "https://open.spotify.com/artist/64ExAUrTH26xYrVrCFEVH4"
+        }
+      ],
+      "duration_ms": 230886,
+      "name": "Big Jon",
+      "url": "https://open.spotify.com/track/7FS9mcAHdV6OZYlpRrdR7a"
     },
     {
       "added_at": "2026-11-13 09:27:24",
@@ -1031,6 +1031,22 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
+        "name": "Down / Fade",
+        "url": "https://open.spotify.com/album/51NGl5luvcNeDYpJkt2ftG"
+      },
+      "artists": [
+        {
+          "name": "Taipei Tapes",
+          "url": "https://open.spotify.com/artist/0I7oMIMIEOjBvtVDiR4GXT"
+        }
+      ],
+      "duration_ms": 124848,
+      "name": "Down / Fade",
+      "url": "https://open.spotify.com/track/7Mwv58TkZw4Oh9aJF3bFrQ"
+    },
+    {
+      "added_at": "2026-11-13 09:27:24",
+      "album": {
         "name": "astro turf",
         "url": "https://open.spotify.com/album/0JhHKbPRXA27WAv0zdsiMC"
       },
@@ -1047,22 +1063,6 @@
       "duration_ms": 220374,
       "name": "astro turf",
       "url": "https://open.spotify.com/track/1dqdp3to5A8HVYU9yYxe1n"
-    },
-    {
-      "added_at": "2026-11-13 09:27:24",
-      "album": {
-        "name": "Down / Fade",
-        "url": "https://open.spotify.com/album/51NGl5luvcNeDYpJkt2ftG"
-      },
-      "artists": [
-        {
-          "name": "Taipei Tapes",
-          "url": "https://open.spotify.com/artist/0I7oMIMIEOjBvtVDiR4GXT"
-        }
-      ],
-      "duration_ms": 124848,
-      "name": "Down / Fade",
-      "url": "https://open.spotify.com/track/7Mwv58TkZw4Oh9aJF3bFrQ"
     },
     {
       "added_at": "2026-11-13 09:27:24",
@@ -1099,18 +1099,18 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
-        "name": "Stay Sharp",
-        "url": "https://open.spotify.com/album/02k936MVT6wGk4EHdNEkyC"
+        "name": "Picante",
+        "url": "https://open.spotify.com/album/0ZHhbsQQI6wFPYU4pClcaw"
       },
       "artists": [
         {
-          "name": "Elastic Union",
-          "url": "https://open.spotify.com/artist/3y5BwMggFMVWZkUDGXWAYr"
+          "name": "Charles Rudy",
+          "url": "https://open.spotify.com/artist/03WvbMNTjKoYCNPF72qCaE"
         }
       ],
-      "duration_ms": 129332,
-      "name": "Stay Sharp",
-      "url": "https://open.spotify.com/track/5sjRxBquao2bRqbUO5AWlf"
+      "duration_ms": 302459,
+      "name": "Picante",
+      "url": "https://open.spotify.com/track/3YSonOZutvi9PoFiNxLcrS"
     },
     {
       "added_at": "2026-11-13 09:27:24",
@@ -1131,18 +1131,18 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
-        "name": "BeatBack",
-        "url": "https://open.spotify.com/album/0eAzf1Udink2LqCREIPuhR"
+        "name": "Stay Sharp",
+        "url": "https://open.spotify.com/album/02k936MVT6wGk4EHdNEkyC"
       },
       "artists": [
         {
-          "name": "Charles Rudy",
-          "url": "https://open.spotify.com/artist/03WvbMNTjKoYCNPF72qCaE"
+          "name": "Elastic Union",
+          "url": "https://open.spotify.com/artist/3y5BwMggFMVWZkUDGXWAYr"
         }
       ],
-      "duration_ms": 232969,
-      "name": "BeatBack",
-      "url": "https://open.spotify.com/track/4G48A6PsZpnfEWlhjmqQGo"
+      "duration_ms": 129332,
+      "name": "Stay Sharp",
+      "url": "https://open.spotify.com/track/5sjRxBquao2bRqbUO5AWlf"
     },
     {
       "added_at": "2026-11-13 09:27:24",
@@ -1179,6 +1179,22 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
+        "name": "BeatBack",
+        "url": "https://open.spotify.com/album/0eAzf1Udink2LqCREIPuhR"
+      },
+      "artists": [
+        {
+          "name": "Charles Rudy",
+          "url": "https://open.spotify.com/artist/03WvbMNTjKoYCNPF72qCaE"
+        }
+      ],
+      "duration_ms": 232969,
+      "name": "BeatBack",
+      "url": "https://open.spotify.com/track/4G48A6PsZpnfEWlhjmqQGo"
+    },
+    {
+      "added_at": "2026-11-13 09:27:24",
+      "album": {
         "name": "Golden Hour",
         "url": "https://open.spotify.com/album/54RpcdBLgMwKUGp3gctg8A"
       },
@@ -1211,38 +1227,6 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
-        "name": "Picante",
-        "url": "https://open.spotify.com/album/0ZHhbsQQI6wFPYU4pClcaw"
-      },
-      "artists": [
-        {
-          "name": "Charles Rudy",
-          "url": "https://open.spotify.com/artist/03WvbMNTjKoYCNPF72qCaE"
-        }
-      ],
-      "duration_ms": 302459,
-      "name": "Picante",
-      "url": "https://open.spotify.com/track/3YSonOZutvi9PoFiNxLcrS"
-    },
-    {
-      "added_at": "2026-11-13 09:27:24",
-      "album": {
-        "name": "Let\u2019s Call It a Day",
-        "url": "https://open.spotify.com/album/5uENW3cnR0CJp5GvU8H1fy"
-      },
-      "artists": [
-        {
-          "name": "Boulevard Pacific",
-          "url": "https://open.spotify.com/artist/6JbSthWVq60iYLhfcOuQnE"
-        }
-      ],
-      "duration_ms": 296913,
-      "name": "Let\u2019s Call It a Day",
-      "url": "https://open.spotify.com/track/2keNZpTW568HvOK445GGQU"
-    },
-    {
-      "added_at": "2026-11-13 09:27:24",
-      "album": {
         "name": "Brazil Chill",
         "url": "https://open.spotify.com/album/4T8thECArdoVMqYZpWxfHn"
       },
@@ -1271,6 +1255,22 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
+        "name": "Let\u2019s Call It a Day",
+        "url": "https://open.spotify.com/album/5uENW3cnR0CJp5GvU8H1fy"
+      },
+      "artists": [
+        {
+          "name": "Boulevard Pacific",
+          "url": "https://open.spotify.com/artist/6JbSthWVq60iYLhfcOuQnE"
+        }
+      ],
+      "duration_ms": 296913,
+      "name": "Let\u2019s Call It a Day",
+      "url": "https://open.spotify.com/track/2keNZpTW568HvOK445GGQU"
+    },
+    {
+      "added_at": "2026-11-13 09:27:24",
+      "album": {
         "name": "Sea Mist",
         "url": "https://open.spotify.com/album/6fLdKesHkBK25UZ9aMGhf3"
       },
@@ -1283,22 +1283,6 @@
       "duration_ms": 231215,
       "name": "Sea Mist",
       "url": "https://open.spotify.com/track/20sWNc5wIeri6hAdEUJM6Z"
-    },
-    {
-      "added_at": "2026-11-13 09:27:24",
-      "album": {
-        "name": "Under The Influence",
-        "url": "https://open.spotify.com/album/0F9VmgpDS1p5JYnVhBWLJC"
-      },
-      "artists": [
-        {
-          "name": "Kim Pensyl",
-          "url": "https://open.spotify.com/artist/7sbq6t503omImbup1N0VSN"
-        }
-      ],
-      "duration_ms": 305026,
-      "name": "A Short Walk From Home",
-      "url": "https://open.spotify.com/track/6wkDtZvIvfhlcBWUxROxfF"
     },
     {
       "added_at": "2026-11-13 09:27:24",
@@ -1331,6 +1315,22 @@
       "duration_ms": 233076,
       "name": "Clover Club",
       "url": "https://open.spotify.com/track/4xWyp4noK69mf5RF8sAt47"
+    },
+    {
+      "added_at": "2026-11-13 09:27:24",
+      "album": {
+        "name": "Under The Influence",
+        "url": "https://open.spotify.com/album/0F9VmgpDS1p5JYnVhBWLJC"
+      },
+      "artists": [
+        {
+          "name": "Kim Pensyl",
+          "url": "https://open.spotify.com/artist/7sbq6t503omImbup1N0VSN"
+        }
+      ],
+      "duration_ms": 305026,
+      "name": "A Short Walk From Home",
+      "url": "https://open.spotify.com/track/6wkDtZvIvfhlcBWUxROxfF"
     },
     {
       "added_at": "2026-11-13 09:27:24",
@@ -1383,8 +1383,8 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
-        "name": "Golden Hour Groove",
-        "url": "https://open.spotify.com/album/68Xew9Io7x9Hpz8j2xi5RS"
+        "name": "Backseat Romance",
+        "url": "https://open.spotify.com/album/2rQHi14GepxBeBkB1l9jMp"
       },
       "artists": [
         {
@@ -1392,9 +1392,9 @@
           "url": "https://open.spotify.com/artist/6X6fVzP6gcGr47X9w895r8"
         }
       ],
-      "duration_ms": 196017,
-      "name": "Golden Hour Groove",
-      "url": "https://open.spotify.com/track/51vzBS76w1G5H10Y1T0hzt"
+      "duration_ms": 150155,
+      "name": "Backseat Romance",
+      "url": "https://open.spotify.com/track/7EqnDxQXOpCxTGyPvB0P3G"
     },
     {
       "added_at": "2026-11-13 09:27:24",
@@ -1467,8 +1467,8 @@
     {
       "added_at": "2026-11-13 09:27:24",
       "album": {
-        "name": "Backseat Romance",
-        "url": "https://open.spotify.com/album/2rQHi14GepxBeBkB1l9jMp"
+        "name": "Golden Hour Groove",
+        "url": "https://open.spotify.com/album/68Xew9Io7x9Hpz8j2xi5RS"
       },
       "artists": [
         {
@@ -1476,9 +1476,9 @@
           "url": "https://open.spotify.com/artist/6X6fVzP6gcGr47X9w895r8"
         }
       ],
-      "duration_ms": 150155,
-      "name": "Backseat Romance",
-      "url": "https://open.spotify.com/track/7EqnDxQXOpCxTGyPvB0P3G"
+      "duration_ms": 196017,
+      "name": "Golden Hour Groove",
+      "url": "https://open.spotify.com/track/51vzBS76w1G5H10Y1T0hzt"
     },
     {
       "added_at": "2026-11-13 09:27:24",

@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAAAmPT++bt86+RHCAnqThUAC",
+  "snapshot_id": "axNUAAAAAAATvQPjk4NZd69BUvXc8Z8x",
   "tracks": [
     {
       "added_at": null,
@@ -354,11 +354,15 @@
         {
           "name": "Sofie Birch",
           "url": "https://open.spotify.com/artist/6kEyGr2dFnzcKGxpHmnJnn"
+        },
+        {
+          "name": "Alfred Bundgaard",
+          "url": "https://open.spotify.com/artist/3HhLZ0jfYi0Og65mYA2tKs"
         }
       ],
-      "duration_ms": 59280,
-      "name": "Eleven d",
-      "url": "https://open.spotify.com/track/1oaf9vUGUqXsrVH9S6BmMT"
+      "duration_ms": 56473,
+      "name": "Kyakalia",
+      "url": "https://open.spotify.com/track/5jsSQZEUgzOmiMyI1JFnEx"
     },
     {
       "added_at": null,
@@ -430,15 +434,11 @@
         {
           "name": "Sofie Birch",
           "url": "https://open.spotify.com/artist/6kEyGr2dFnzcKGxpHmnJnn"
-        },
-        {
-          "name": "Alfred Bundgaard",
-          "url": "https://open.spotify.com/artist/3HhLZ0jfYi0Og65mYA2tKs"
         }
       ],
-      "duration_ms": 56473,
-      "name": "Kyakalia",
-      "url": "https://open.spotify.com/track/5jsSQZEUgzOmiMyI1JFnEx"
+      "duration_ms": 59280,
+      "name": "Eleven d",
+      "url": "https://open.spotify.com/track/1oaf9vUGUqXsrVH9S6BmMT"
     },
     {
       "added_at": null,

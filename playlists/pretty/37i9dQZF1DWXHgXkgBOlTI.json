@@ -1,6 +1,6 @@
 {
   "description": "\u30b8\u30e3\u30ba\u3092\u57fa\u8abf\u306b\u30ed\u30c3\u30af\u3084\u30e9\u30c6\u30f3\u97f3\u697d\u3001\u96fb\u5b50\u97f3\u697d\u3001\u6642\u306b\u306f\u30af\u30e9\u30b7\u30c3\u30af\u306a\u3069\u3092\u878d\u5408\u3055\u305b\u305f\u300c\u30b8\u30e3\u30ba\u30d5\u30e5\u30fc\u30b8\u30e7\u30f3\u300d\u3092\u727d\u5f15\u3059\u308b\u65e5\u672c\u306e\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u3092\u7279\u96c6\u3002cover: CASIOPEA",
-  "num_followers": 33754,
+  "num_followers": 33763,
   "original_name": "Jazz Fusion Japan",
   "owner": {
     "name": "Spotify",
@@ -583,22 +583,18 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "SNEAKPEAK feat. Shing02",
-        "url": "https://open.spotify.com/album/4T8yFAKBzi7HfUCpaph1sC"
+        "name": "Seeds",
+        "url": "https://open.spotify.com/album/45KqNCl8TiC2VukD2AufOz"
       },
       "artists": [
         {
           "name": "jizue",
           "url": "https://open.spotify.com/artist/6RuS4udHwx3C9ysk4KXtNw"
-        },
-        {
-          "name": "Shing02",
-          "url": "https://open.spotify.com/artist/0FB6beTn4vescDdnHeCUm9"
         }
       ],
-      "duration_ms": 219076,
-      "name": "SNEAKPEAK feat. Shing02",
-      "url": "https://open.spotify.com/track/38T3zfs1KtdNCbRPCRjC9H"
+      "duration_ms": 267720,
+      "name": "marten",
+      "url": "https://open.spotify.com/track/5qqzkyf0OCSvqoSEAhNyPe"
     },
     {
       "added_at": "2026-09-15 15:00:16",
@@ -667,18 +663,22 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "Seeds",
-        "url": "https://open.spotify.com/album/45KqNCl8TiC2VukD2AufOz"
+        "name": "SNEAKPEAK feat. Shing02",
+        "url": "https://open.spotify.com/album/4T8yFAKBzi7HfUCpaph1sC"
       },
       "artists": [
         {
           "name": "jizue",
           "url": "https://open.spotify.com/artist/6RuS4udHwx3C9ysk4KXtNw"
+        },
+        {
+          "name": "Shing02",
+          "url": "https://open.spotify.com/artist/0FB6beTn4vescDdnHeCUm9"
         }
       ],
-      "duration_ms": 267720,
-      "name": "marten",
-      "url": "https://open.spotify.com/track/5qqzkyf0OCSvqoSEAhNyPe"
+      "duration_ms": 219076,
+      "name": "SNEAKPEAK feat. Shing02",
+      "url": "https://open.spotify.com/track/38T3zfs1KtdNCbRPCRjC9H"
     },
     {
       "added_at": "2026-09-15 15:00:16",
@@ -767,22 +767,6 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "Tangerine Peel Jam",
-        "url": "https://open.spotify.com/album/6bcPexgm2Lg4ANfbkIq5bv"
-      },
-      "artists": [
-        {
-          "name": "Ear Candy Jazz Factory",
-          "url": "https://open.spotify.com/artist/6fJoQGB0VmdUHup8pB7ple"
-        }
-      ],
-      "duration_ms": 275000,
-      "name": "Tailwind",
-      "url": "https://open.spotify.com/track/3LRBVr8xp1ouOhbJ18n4NY"
-    },
-    {
-      "added_at": "2026-09-15 15:00:16",
-      "album": {
         "name": "ZIPANG \u5f10nd",
         "url": "https://open.spotify.com/album/39c02j5uv4sOAD1sx1yV8q"
       },
@@ -795,6 +779,22 @@
       "duration_ms": 265000,
       "name": "\u4eac\u90fd",
       "url": "https://open.spotify.com/track/6xePBiTAAtrAtH2a37fwGS"
+    },
+    {
+      "added_at": "2026-09-15 15:00:16",
+      "album": {
+        "name": "Tangerine Peel Jam",
+        "url": "https://open.spotify.com/album/6bcPexgm2Lg4ANfbkIq5bv"
+      },
+      "artists": [
+        {
+          "name": "Ear Candy Jazz Factory",
+          "url": "https://open.spotify.com/artist/6fJoQGB0VmdUHup8pB7ple"
+        }
+      ],
+      "duration_ms": 275000,
+      "name": "Tailwind",
+      "url": "https://open.spotify.com/track/3LRBVr8xp1ouOhbJ18n4NY"
     },
     {
       "added_at": "2026-09-15 15:00:16",

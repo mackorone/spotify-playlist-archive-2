@@ -51223,6 +51223,24 @@
     },
     {
       "album": {
+        "name": "VERDEBLU",
+        "url": "https://open.spotify.com/album/69CBYq4zeMd7fxTacXCYKB"
+      },
+      "artists": [
+        {
+          "name": "Federico Secondulfo",
+          "url": "https://open.spotify.com/artist/6QyvRBPAQzedBqKzVeXQzq"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187586,
+      "name": "VERDEBLU",
+      "url": "https://open.spotify.com/track/0KgHOIRobU5tYfBWfTq5fd"
+    },
+    {
+      "album": {
         "name": "Guetto Roots Of Dub",
         "url": "https://open.spotify.com/album/03lGqOUTOHHID1tGCWRiVO"
       },

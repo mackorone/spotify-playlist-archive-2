@@ -1,6 +1,6 @@
 {
   "description": "Conc\u00e9ntrate al m\u00e1ximo, sin distracciones.",
-  "num_followers": 442231,
+  "num_followers": 442241,
   "original_name": "Concentraci\u00f3n Perfecta",
   "owner": {
     "name": "Spotify",
@@ -603,22 +603,6 @@
     {
       "added_at": "2026-11-06 04:00:23",
       "album": {
-        "name": "Br\u00fblante",
-        "url": "https://open.spotify.com/album/61xylbaTzrl6BCKITSXEFN"
-      },
-      "artists": [
-        {
-          "name": "Lucien Valli\u00e8re",
-          "url": "https://open.spotify.com/artist/4JmBqZlqb5nwbJYRYe4l5G"
-        }
-      ],
-      "duration_ms": 144434,
-      "name": "Br\u00fblante",
-      "url": "https://open.spotify.com/track/1odAiMcVPK2ICByCZ47Uxk"
-    },
-    {
-      "added_at": "2026-11-06 04:00:23",
-      "album": {
         "name": "Home Beyond The Stars",
         "url": "https://open.spotify.com/album/1EkZf87J7ga4GSU5sT9eX1"
       },
@@ -631,6 +615,22 @@
       "duration_ms": 141298,
       "name": "Home Beyond The Stars",
       "url": "https://open.spotify.com/track/2pwAMyYNW1jLjgnGXRSpzR"
+    },
+    {
+      "added_at": "2026-11-06 04:00:23",
+      "album": {
+        "name": "Br\u00fblante",
+        "url": "https://open.spotify.com/album/61xylbaTzrl6BCKITSXEFN"
+      },
+      "artists": [
+        {
+          "name": "Lucien Valli\u00e8re",
+          "url": "https://open.spotify.com/artist/4JmBqZlqb5nwbJYRYe4l5G"
+        }
+      ],
+      "duration_ms": 144434,
+      "name": "Br\u00fblante",
+      "url": "https://open.spotify.com/track/1odAiMcVPK2ICByCZ47Uxk"
     },
     {
       "added_at": "2026-11-06 04:00:23",
@@ -811,22 +811,6 @@
     {
       "added_at": "2026-11-06 04:00:23",
       "album": {
-        "name": "Ing\u00e9nue",
-        "url": "https://open.spotify.com/album/4VSETamjgx6cwFsdba8N7b"
-      },
-      "artists": [
-        {
-          "name": "Nino Carl",
-          "url": "https://open.spotify.com/artist/3V1leSurIPtt6YdrfnJNo2"
-        }
-      ],
-      "duration_ms": 147639,
-      "name": "Ing\u00e9nue",
-      "url": "https://open.spotify.com/track/3eh0aTbpVViZatOcCnSTMW"
-    },
-    {
-      "added_at": "2026-11-06 04:00:23",
-      "album": {
         "name": "somewhere else, together",
         "url": "https://open.spotify.com/album/1qLrUd6oXUZoNGZAVY8mDX"
       },
@@ -839,6 +823,22 @@
       "duration_ms": 189108,
       "name": "somewhere else, together",
       "url": "https://open.spotify.com/track/4Pl37bufUvxJOhLJIfLCcl"
+    },
+    {
+      "added_at": "2026-11-06 04:00:23",
+      "album": {
+        "name": "Ing\u00e9nue",
+        "url": "https://open.spotify.com/album/4VSETamjgx6cwFsdba8N7b"
+      },
+      "artists": [
+        {
+          "name": "Nino Carl",
+          "url": "https://open.spotify.com/artist/3V1leSurIPtt6YdrfnJNo2"
+        }
+      ],
+      "duration_ms": 147639,
+      "name": "Ing\u00e9nue",
+      "url": "https://open.spotify.com/track/3eh0aTbpVViZatOcCnSTMW"
     },
     {
       "added_at": "2026-11-06 04:00:23",
@@ -1195,22 +1195,6 @@
     {
       "added_at": "2026-11-06 04:00:23",
       "album": {
-        "name": "Noct\u00e9",
-        "url": "https://open.spotify.com/album/6c93p8mX7rQtckEI2waoYK"
-      },
-      "artists": [
-        {
-          "name": "Van Kahloo",
-          "url": "https://open.spotify.com/artist/2We8E0eZ1LBJexjxeMFzCn"
-        }
-      ],
-      "duration_ms": 141818,
-      "name": "Noct\u00e9",
-      "url": "https://open.spotify.com/track/0o83HI5x861cqRsFcRT3U7"
-    },
-    {
-      "added_at": "2026-11-06 04:00:23",
-      "album": {
         "name": "Como Nights",
         "url": "https://open.spotify.com/album/3bZKW7ymUplTt1CDlyfg9F"
       },
@@ -1223,6 +1207,22 @@
       "duration_ms": 150854,
       "name": "Como Nights",
       "url": "https://open.spotify.com/track/38LK6J6rTadvqkZ2cdYlyc"
+    },
+    {
+      "added_at": "2026-11-06 04:00:23",
+      "album": {
+        "name": "Noct\u00e9",
+        "url": "https://open.spotify.com/album/6c93p8mX7rQtckEI2waoYK"
+      },
+      "artists": [
+        {
+          "name": "Van Kahloo",
+          "url": "https://open.spotify.com/artist/2We8E0eZ1LBJexjxeMFzCn"
+        }
+      ],
+      "duration_ms": 141818,
+      "name": "Noct\u00e9",
+      "url": "https://open.spotify.com/track/0o83HI5x861cqRsFcRT3U7"
     },
     {
       "added_at": "2026-11-06 04:00:23",
@@ -1307,22 +1307,6 @@
     {
       "added_at": "2026-11-06 04:00:23",
       "album": {
-        "name": "solitude",
-        "url": "https://open.spotify.com/album/5o9hDc5y1jfM2NH07QVoWl"
-      },
-      "artists": [
-        {
-          "name": "rein\u00eb",
-          "url": "https://open.spotify.com/artist/4KMRoxw1UPjNsfY53yIfYR"
-        }
-      ],
-      "duration_ms": 151124,
-      "name": "solitude",
-      "url": "https://open.spotify.com/track/6I5VqsFIZMoDtW4Fi3V7tH"
-    },
-    {
-      "added_at": "2026-11-06 04:00:23",
-      "album": {
         "name": "Azalea",
         "url": "https://open.spotify.com/album/7JrtcBMTT9RUSzxWGREtNU"
       },
@@ -1335,6 +1319,22 @@
       "duration_ms": 143750,
       "name": "Azalea",
       "url": "https://open.spotify.com/track/0Y8MBkgAK872pVX48wWpL5"
+    },
+    {
+      "added_at": "2026-11-06 04:00:23",
+      "album": {
+        "name": "solitude",
+        "url": "https://open.spotify.com/album/5o9hDc5y1jfM2NH07QVoWl"
+      },
+      "artists": [
+        {
+          "name": "rein\u00eb",
+          "url": "https://open.spotify.com/artist/4KMRoxw1UPjNsfY53yIfYR"
+        }
+      ],
+      "duration_ms": 151124,
+      "name": "solitude",
+      "url": "https://open.spotify.com/track/6I5VqsFIZMoDtW4Fi3V7tH"
     },
     {
       "added_at": "2026-11-06 04:00:23",
@@ -1387,22 +1387,6 @@
     {
       "added_at": "2026-11-06 04:00:23",
       "album": {
-        "name": "Fireside",
-        "url": "https://open.spotify.com/album/4w1VRr8VTbdwyp1VfQ7mwK"
-      },
-      "artists": [
-        {
-          "name": "Aisen Voight",
-          "url": "https://open.spotify.com/artist/6qP2qRYduH4bCfMcSMiglb"
-        }
-      ],
-      "duration_ms": 144291,
-      "name": "Fireside",
-      "url": "https://open.spotify.com/track/41A4bFgArMNz740zk0qOJD"
-    },
-    {
-      "added_at": "2026-11-06 04:00:23",
-      "album": {
         "name": "Making peace",
         "url": "https://open.spotify.com/album/2EDyH9iFr81wOcIpj0PJ3Q"
       },
@@ -1415,6 +1399,22 @@
       "duration_ms": 143034,
       "name": "Making peace",
       "url": "https://open.spotify.com/track/1F0zXMBvMOK2MgpLWD1knU"
+    },
+    {
+      "added_at": "2026-11-06 04:00:23",
+      "album": {
+        "name": "Fireside",
+        "url": "https://open.spotify.com/album/4w1VRr8VTbdwyp1VfQ7mwK"
+      },
+      "artists": [
+        {
+          "name": "Aisen Voight",
+          "url": "https://open.spotify.com/artist/6qP2qRYduH4bCfMcSMiglb"
+        }
+      ],
+      "duration_ms": 144291,
+      "name": "Fireside",
+      "url": "https://open.spotify.com/track/41A4bFgArMNz740zk0qOJD"
     },
     {
       "added_at": "2026-11-06 04:00:23",
@@ -1643,22 +1643,6 @@
     {
       "added_at": "2026-11-06 04:00:23",
       "album": {
-        "name": "Tranquil Landscape",
-        "url": "https://open.spotify.com/album/2Ki1eCrONyJr7GPJdoC9ta"
-      },
-      "artists": [
-        {
-          "name": "Ametrine Skies",
-          "url": "https://open.spotify.com/artist/40vrF4Xbk1GAxqnIRdyrKs"
-        }
-      ],
-      "duration_ms": 187200,
-      "name": "Tranquil Landscape",
-      "url": "https://open.spotify.com/track/6oODbMYfHjqWHTZp3wMheG"
-    },
-    {
-      "added_at": "2026-11-06 04:00:23",
-      "album": {
         "name": "D\u00e9lise",
         "url": "https://open.spotify.com/album/52Wm8XO82x6UKyAmIVQIDQ"
       },
@@ -1671,6 +1655,22 @@
       "duration_ms": 125968,
       "name": "D\u00e9lise",
       "url": "https://open.spotify.com/track/7sTIuY89Vgtb67PdM1awJK"
+    },
+    {
+      "added_at": "2026-11-06 04:00:23",
+      "album": {
+        "name": "Tranquil Landscape",
+        "url": "https://open.spotify.com/album/2Ki1eCrONyJr7GPJdoC9ta"
+      },
+      "artists": [
+        {
+          "name": "Ametrine Skies",
+          "url": "https://open.spotify.com/artist/40vrF4Xbk1GAxqnIRdyrKs"
+        }
+      ],
+      "duration_ms": 187200,
+      "name": "Tranquil Landscape",
+      "url": "https://open.spotify.com/track/6oODbMYfHjqWHTZp3wMheG"
     },
     {
       "added_at": "2026-11-06 04:00:23",
@@ -1723,22 +1723,6 @@
     {
       "added_at": "2026-11-06 04:00:23",
       "album": {
-        "name": "Each glorious entity",
-        "url": "https://open.spotify.com/album/5AsSot5Zm8jb8iSBLg966r"
-      },
-      "artists": [
-        {
-          "name": "Eberina",
-          "url": "https://open.spotify.com/artist/3VPVhQsx3V6CNIjMr0EQf4"
-        }
-      ],
-      "duration_ms": 133430,
-      "name": "Each glorious entity",
-      "url": "https://open.spotify.com/track/6wldb27dwn4uxIGPELz55b"
-    },
-    {
-      "added_at": "2026-11-06 04:00:23",
-      "album": {
         "name": "Sound Of Mind",
         "url": "https://open.spotify.com/album/2dqXzH1k1etLj9Bmx17Rjk"
       },
@@ -1751,6 +1735,22 @@
       "duration_ms": 122998,
       "name": "Sound Of Mind",
       "url": "https://open.spotify.com/track/4zLErnaWoRXh91YcWZ2LKy"
+    },
+    {
+      "added_at": "2026-11-06 04:00:23",
+      "album": {
+        "name": "Each glorious entity",
+        "url": "https://open.spotify.com/album/5AsSot5Zm8jb8iSBLg966r"
+      },
+      "artists": [
+        {
+          "name": "Eberina",
+          "url": "https://open.spotify.com/artist/3VPVhQsx3V6CNIjMr0EQf4"
+        }
+      ],
+      "duration_ms": 133430,
+      "name": "Each glorious entity",
+      "url": "https://open.spotify.com/track/6wldb27dwn4uxIGPELz55b"
     },
     {
       "added_at": "2026-11-06 04:00:23",
@@ -1931,22 +1931,6 @@
     {
       "added_at": "2026-11-06 04:00:23",
       "album": {
-        "name": "Villa Cortese",
-        "url": "https://open.spotify.com/album/0Q9SFuITF91V41glxx88Dn"
-      },
-      "artists": [
-        {
-          "name": "Livia Marcella",
-          "url": "https://open.spotify.com/artist/3KwM0iGMCIBr2BJbDB8RQq"
-        }
-      ],
-      "duration_ms": 159466,
-      "name": "Villa Cortese",
-      "url": "https://open.spotify.com/track/0XBYGS44lCaxUKtrjJEWtu"
-    },
-    {
-      "added_at": "2026-11-06 04:00:23",
-      "album": {
         "name": "Across the Currents",
         "url": "https://open.spotify.com/album/1UhCCqxjYG9UmeaQTFYQvz"
       },
@@ -1963,18 +1947,18 @@
     {
       "added_at": "2026-11-06 04:00:23",
       "album": {
-        "name": "Som Pam",
-        "url": "https://open.spotify.com/album/03ES28hUW0veZhTCIsSyC0"
+        "name": "Villa Cortese",
+        "url": "https://open.spotify.com/album/0Q9SFuITF91V41glxx88Dn"
       },
       "artists": [
         {
-          "name": "Malika North",
-          "url": "https://open.spotify.com/artist/33vhpKFGk0MKgcJgI2l5Xq"
+          "name": "Livia Marcella",
+          "url": "https://open.spotify.com/artist/3KwM0iGMCIBr2BJbDB8RQq"
         }
       ],
-      "duration_ms": 178285,
-      "name": "Som Pam",
-      "url": "https://open.spotify.com/track/4u9WkXJwh7OTat9tMAT3Qf"
+      "duration_ms": 159466,
+      "name": "Villa Cortese",
+      "url": "https://open.spotify.com/track/0XBYGS44lCaxUKtrjJEWtu"
     },
     {
       "added_at": "2026-11-06 04:00:23",
@@ -1991,6 +1975,22 @@
       "duration_ms": 175354,
       "name": "A passing season",
       "url": "https://open.spotify.com/track/0kcNgvxO5miMzPqkFYoeqK"
+    },
+    {
+      "added_at": "2026-11-06 04:00:23",
+      "album": {
+        "name": "Som Pam",
+        "url": "https://open.spotify.com/album/03ES28hUW0veZhTCIsSyC0"
+      },
+      "artists": [
+        {
+          "name": "Malika North",
+          "url": "https://open.spotify.com/artist/33vhpKFGk0MKgcJgI2l5Xq"
+        }
+      ],
+      "duration_ms": 178285,
+      "name": "Som Pam",
+      "url": "https://open.spotify.com/track/4u9WkXJwh7OTat9tMAT3Qf"
     },
     {
       "added_at": "2026-11-06 04:00:23",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 
 > Laylow x snuggle, Jul, Slayyyter, Alan Walker x Khalid x ERA & miki x Milky au top des nouveautés de la semaine !
 
-[Spotify](https://open.spotify.com/user/spotify) - 419,036 likes - 97 songs - 5 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 418,989 likes - 97 songs - 5 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

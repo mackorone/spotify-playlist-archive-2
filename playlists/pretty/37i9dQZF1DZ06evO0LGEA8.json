@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 335120,
+  "num_followers": 335168,
   "original_name": "This Is La Santa Grifa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAAANhLC0jWfPEEJODOMPa4zf",
+  "snapshot_id": "axNUAAAAAABp6A4y1iDgTfGMN5n8WO5Y",
   "tracks": [
     {
       "added_at": null,
@@ -303,26 +303,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "CRISTIAN",
-        "url": "https://open.spotify.com/album/1g5DtpsRYh0UzdkxHEZY4F"
-      },
-      "artists": [
-        {
-          "name": "Chino Pacas",
-          "url": "https://open.spotify.com/artist/2rmkQLzj0k4nZdQehOUByO"
-        },
-        {
-          "name": "La Santa Grifa",
-          "url": "https://open.spotify.com/artist/1oH2B8tcHn4Gpl2bmmyd4A"
-        }
-      ],
-      "duration_ms": 227911,
-      "name": "LLEVARTE",
-      "url": "https://open.spotify.com/track/7olLAAPSwNTbMes8uH8B5x"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Aun Te Pienso",
         "url": "https://open.spotify.com/album/6Zl4NEfxxgozOEAGFZ6BGg"
       },
@@ -351,6 +331,26 @@
       "duration_ms": 265300,
       "name": "Esto No Es Malo",
       "url": "https://open.spotify.com/track/41zxZRnp6wanJYfc2U8ZUA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "CRISTIAN",
+        "url": "https://open.spotify.com/album/1g5DtpsRYh0UzdkxHEZY4F"
+      },
+      "artists": [
+        {
+          "name": "Chino Pacas",
+          "url": "https://open.spotify.com/artist/2rmkQLzj0k4nZdQehOUByO"
+        },
+        {
+          "name": "La Santa Grifa",
+          "url": "https://open.spotify.com/artist/1oH2B8tcHn4Gpl2bmmyd4A"
+        }
+      ],
+      "duration_ms": 227911,
+      "name": "LLEVARTE",
+      "url": "https://open.spotify.com/track/7olLAAPSwNTbMes8uH8B5x"
     },
     {
       "added_at": null,
@@ -475,22 +475,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Danzando Con Demonios",
-        "url": "https://open.spotify.com/album/1lzcVgLEWrgsle0QwmGCRa"
-      },
-      "artists": [
-        {
-          "name": "La Santa Grifa",
-          "url": "https://open.spotify.com/artist/1oH2B8tcHn4Gpl2bmmyd4A"
-        }
-      ],
-      "duration_ms": 205007,
-      "name": "Cuchillo en la Yugular",
-      "url": "https://open.spotify.com/track/4jkQyc0JSFxdUo4f05v120"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Santos Grifos, Vol. 1",
         "url": "https://open.spotify.com/album/1vJm0PP19mjHS2BQfzZP3H"
       },
@@ -503,6 +487,22 @@
       "duration_ms": 380200,
       "name": "El Diablo Anda Suelto",
       "url": "https://open.spotify.com/track/1uSj6BBujIU1oaZFqIyZg7"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Danzando Con Demonios",
+        "url": "https://open.spotify.com/album/1lzcVgLEWrgsle0QwmGCRa"
+      },
+      "artists": [
+        {
+          "name": "La Santa Grifa",
+          "url": "https://open.spotify.com/artist/1oH2B8tcHn4Gpl2bmmyd4A"
+        }
+      ],
+      "duration_ms": 205007,
+      "name": "Cuchillo en la Yugular",
+      "url": "https://open.spotify.com/track/4jkQyc0JSFxdUo4f05v120"
     },
     {
       "added_at": null,

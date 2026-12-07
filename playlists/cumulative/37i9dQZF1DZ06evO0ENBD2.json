@@ -2982,10 +2982,28 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 260159,
       "name": "Too Much Love Will Kill You",
       "url": "https://open.spotify.com/track/3wFwjn2xygzaQfDlcui9w4"
+    },
+    {
+      "album": {
+        "name": "Made In Heaven",
+        "url": "https://open.spotify.com/album/6QvcoJ6nbY8ACDvogCliiw"
+      },
+      "artists": [
+        {
+          "name": "Queen",
+          "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260159,
+      "name": "Too Much Love Will Kill You",
+      "url": "https://open.spotify.com/track/68bRncm7kmYpP1CUbZGzB7"
     },
     {
       "album": {

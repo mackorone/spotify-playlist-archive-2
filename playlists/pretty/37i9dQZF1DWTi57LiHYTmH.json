@@ -1,6 +1,6 @@
 {
   "description": "A calm and cosy classical soundtrack to all activities. ",
-  "num_followers": 178783,
+  "num_followers": 178890,
   "original_name": "Classical in the Background",
   "owner": {
     "name": "Spotify",
@@ -223,22 +223,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Save Me Not",
-        "url": "https://open.spotify.com/album/2SO9W0vx2L123tksH0rlrB"
-      },
-      "artists": [
-        {
-          "name": "Sebastian Plano",
-          "url": "https://open.spotify.com/artist/7epYP6gVqTvHaKG7iSMAzr"
-        }
-      ],
-      "duration_ms": 166674,
-      "name": "Prelude to a Soul",
-      "url": "https://open.spotify.com/track/32BlfIiOChEnxe7JoiIkYy"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "Virtuoso Violin",
         "url": "https://open.spotify.com/album/1uTwzpFq5IXfOS3u9NdeLY"
       },
@@ -259,6 +243,22 @@
       "duration_ms": 194266,
       "name": "Shostakovich / Arr. Atovmyan: Suite from the Gadfly, Op. 97a: VIII. Romance",
       "url": "https://open.spotify.com/track/7c8EKQLv5ld1uWm1BdGqds"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Save Me Not",
+        "url": "https://open.spotify.com/album/2SO9W0vx2L123tksH0rlrB"
+      },
+      "artists": [
+        {
+          "name": "Sebastian Plano",
+          "url": "https://open.spotify.com/artist/7epYP6gVqTvHaKG7iSMAzr"
+        }
+      ],
+      "duration_ms": 166674,
+      "name": "Prelude to a Soul",
+      "url": "https://open.spotify.com/track/32BlfIiOChEnxe7JoiIkYy"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -415,26 +415,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Hamelin Plays Liszt: Hungarian Rhapsodies Nos. 2, 10 & 13; Un sospiro; Nuages gris etc.",
-        "url": "https://open.spotify.com/album/5FV5T6BMPTJvDoPKGtVnE1"
-      },
-      "artists": [
-        {
-          "name": "Franz Liszt",
-          "url": "https://open.spotify.com/artist/1385hLNbrnbCJGokfH2ac2"
-        },
-        {
-          "name": "Marc-Andr\u00e9 Hamelin",
-          "url": "https://open.spotify.com/artist/0pm0LWiklLtNXUP2GVwdqY"
-        }
-      ],
-      "duration_ms": 152333,
-      "name": "En r\u00eave, Nocturne, S. 207",
-      "url": "https://open.spotify.com/track/6PFVI2TGMfDEAzDsx9KKln"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "Schubert: Piano Sonata D.959 & Minuets D. 334, D. 335, D. 600",
         "url": "https://open.spotify.com/album/11ihQmE1Jr4ehePrkwabZx"
       },
@@ -455,6 +435,26 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Hamelin Plays Liszt: Hungarian Rhapsodies Nos. 2, 10 & 13; Un sospiro; Nuages gris etc.",
+        "url": "https://open.spotify.com/album/5FV5T6BMPTJvDoPKGtVnE1"
+      },
+      "artists": [
+        {
+          "name": "Franz Liszt",
+          "url": "https://open.spotify.com/artist/1385hLNbrnbCJGokfH2ac2"
+        },
+        {
+          "name": "Marc-Andr\u00e9 Hamelin",
+          "url": "https://open.spotify.com/artist/0pm0LWiklLtNXUP2GVwdqY"
+        }
+      ],
+      "duration_ms": 152333,
+      "name": "En r\u00eave, Nocturne, S. 207",
+      "url": "https://open.spotify.com/track/6PFVI2TGMfDEAzDsx9KKln"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Memory One",
         "url": "https://open.spotify.com/album/0avo6QxBGhdIPxc9PTn2sG"
       },
@@ -471,8 +471,8 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Chopin: Berceuse in D-Flat Major, Op. 57",
-        "url": "https://open.spotify.com/album/4DivI1dZOa7WfhdwNBYxmb"
+        "name": "Chopin: Nocturnes",
+        "url": "https://open.spotify.com/album/2aoSpTAjFaMvaZeruqnCVv"
       },
       "artists": [
         {
@@ -480,13 +480,13 @@
           "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
         },
         {
-          "name": "Benjamin Grosvenor",
-          "url": "https://open.spotify.com/artist/4imd50KIbHcyrStbIuZswj"
+          "name": "Maurizio Pollini",
+          "url": "https://open.spotify.com/artist/2VIdKQmRHnWofsR4odfFOh"
         }
       ],
-      "duration_ms": 268266,
-      "name": "Berceuse in D-Flat Major, Op. 57",
-      "url": "https://open.spotify.com/track/03rTshJnAuh5YxvXrHGw5V"
+      "duration_ms": 242586,
+      "name": "Nocturne No. 2 In E Flat, Op. 9 No. 2",
+      "url": "https://open.spotify.com/track/503fwzlbWHx5g0CqlU9Giu"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -571,8 +571,8 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Chopin: Nocturnes",
-        "url": "https://open.spotify.com/album/2aoSpTAjFaMvaZeruqnCVv"
+        "name": "Chopin: Berceuse in D-Flat Major, Op. 57",
+        "url": "https://open.spotify.com/album/4DivI1dZOa7WfhdwNBYxmb"
       },
       "artists": [
         {
@@ -580,13 +580,13 @@
           "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
         },
         {
-          "name": "Maurizio Pollini",
-          "url": "https://open.spotify.com/artist/2VIdKQmRHnWofsR4odfFOh"
+          "name": "Benjamin Grosvenor",
+          "url": "https://open.spotify.com/artist/4imd50KIbHcyrStbIuZswj"
         }
       ],
-      "duration_ms": 242586,
-      "name": "Nocturne No. 2 In E Flat, Op. 9 No. 2",
-      "url": "https://open.spotify.com/track/503fwzlbWHx5g0CqlU9Giu"
+      "duration_ms": 268266,
+      "name": "Berceuse in D-Flat Major, Op. 57",
+      "url": "https://open.spotify.com/track/03rTshJnAuh5YxvXrHGw5V"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -863,6 +863,22 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Letters from Paris",
+        "url": "https://open.spotify.com/album/1ze0PsI6mb4hDU7Hbbe5ob"
+      },
+      "artists": [
+        {
+          "name": "Alexandra Whittingham",
+          "url": "https://open.spotify.com/artist/54UqAWfr4SIdCc5xBapeMM"
+        }
+      ],
+      "duration_ms": 200893,
+      "name": "Hymne \u00e0 l'amour (Arr. Dyens for Guitar)",
+      "url": "https://open.spotify.com/track/4SndSEWWh1uaiU6HyvQHHH"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Bach and Beyond",
         "url": "https://open.spotify.com/album/5IOSn5wePFXjdss00TdTe7"
       },
@@ -879,22 +895,6 @@
       "duration_ms": 301400,
       "name": "Bach: Adagio (After Violin Concerto No. 2, BWV 1042)",
       "url": "https://open.spotify.com/track/1v3gGmcneK1QzYyBFiBXG0"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Letters from Paris",
-        "url": "https://open.spotify.com/album/1ze0PsI6mb4hDU7Hbbe5ob"
-      },
-      "artists": [
-        {
-          "name": "Alexandra Whittingham",
-          "url": "https://open.spotify.com/artist/54UqAWfr4SIdCc5xBapeMM"
-        }
-      ],
-      "duration_ms": 200893,
-      "name": "Hymne \u00e0 l'amour (Arr. Dyens for Guitar)",
-      "url": "https://open.spotify.com/track/4SndSEWWh1uaiU6HyvQHHH"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -1047,18 +1047,46 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Lavender Fields",
-        "url": "https://open.spotify.com/album/3DOzVCAU7Swvl0LLGpTgLc"
+        "name": "Mendelssohn",
+        "url": "https://open.spotify.com/album/4pMOwsoOofoDRzAUSkuQXr"
       },
       "artists": [
         {
-          "name": "Stephan Moccio",
-          "url": "https://open.spotify.com/artist/25s9H1JQmTu3iuFzpXWUIg"
+          "name": "Felix Mendelssohn",
+          "url": "https://open.spotify.com/artist/6MF58APd3YV72Ln2eVg710"
+        },
+        {
+          "name": "Jan Lisiecki",
+          "url": "https://open.spotify.com/artist/0iZW6hAah0wPk6gOZCGcmy"
         }
       ],
-      "duration_ms": 216920,
-      "name": "Lavender Fields",
-      "url": "https://open.spotify.com/track/3Xp9Yhba253xNhVHnyQrmN"
+      "duration_ms": 118160,
+      "name": "Lieder ohne Worte, Op. 19: No. 6 in G Minor (Andante sostenuto) \"Venetian Gondola Song\", MWV U78",
+      "url": "https://open.spotify.com/track/24lh2z8T2suwGctBInqDkk"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Reflections",
+        "url": "https://open.spotify.com/album/2y9DN1TNj4qMf1H5epuupR"
+      },
+      "artists": [
+        {
+          "name": "Sergei Rachmaninoff",
+          "url": "https://open.spotify.com/artist/0Kekt6CKSo0m5mivKcoH51"
+        },
+        {
+          "name": "Pablo Ferrandez",
+          "url": "https://open.spotify.com/artist/0W2xAxxZVRbIhzn5lLMowt"
+        },
+        {
+          "name": "Denis Kozhukhin",
+          "url": "https://open.spotify.com/artist/5iRBqpTEOgggnri1awdnNZ"
+        }
+      ],
+      "duration_ms": 119426,
+      "name": "Zdes' khorosho ('How Fair This Spot'), Op. 21, No. 7",
+      "url": "https://open.spotify.com/track/0wZMPhztIsuwSjCo6OalWe"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -1091,30 +1119,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Reflections",
-        "url": "https://open.spotify.com/album/2y9DN1TNj4qMf1H5epuupR"
-      },
-      "artists": [
-        {
-          "name": "Sergei Rachmaninoff",
-          "url": "https://open.spotify.com/artist/0Kekt6CKSo0m5mivKcoH51"
-        },
-        {
-          "name": "Pablo Ferrandez",
-          "url": "https://open.spotify.com/artist/0W2xAxxZVRbIhzn5lLMowt"
-        },
-        {
-          "name": "Denis Kozhukhin",
-          "url": "https://open.spotify.com/artist/5iRBqpTEOgggnri1awdnNZ"
-        }
-      ],
-      "duration_ms": 119426,
-      "name": "Zdes' khorosho ('How Fair This Spot'), Op. 21, No. 7",
-      "url": "https://open.spotify.com/track/0wZMPhztIsuwSjCo6OalWe"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "Sanctuary",
         "url": "https://open.spotify.com/album/1Q4Rd4GbBBsmF6BwLxuauI"
       },
@@ -1127,6 +1131,22 @@
       "duration_ms": 235179,
       "name": "Sanctuary",
       "url": "https://open.spotify.com/track/5NILhtaOQF1sny3pE5lriu"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Lavender Fields",
+        "url": "https://open.spotify.com/album/3DOzVCAU7Swvl0LLGpTgLc"
+      },
+      "artists": [
+        {
+          "name": "Stephan Moccio",
+          "url": "https://open.spotify.com/artist/25s9H1JQmTu3iuFzpXWUIg"
+        }
+      ],
+      "duration_ms": 216920,
+      "name": "Lavender Fields",
+      "url": "https://open.spotify.com/track/3Xp9Yhba253xNhVHnyQrmN"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -1183,26 +1203,6 @@
       "duration_ms": 169546,
       "name": "Butterfly Lovers Violin Concerto: III. Adagio assai doloroso",
       "url": "https://open.spotify.com/track/6Dc6V2K9nrwFfNcefx3XS3"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Mendelssohn",
-        "url": "https://open.spotify.com/album/4pMOwsoOofoDRzAUSkuQXr"
-      },
-      "artists": [
-        {
-          "name": "Felix Mendelssohn",
-          "url": "https://open.spotify.com/artist/6MF58APd3YV72Ln2eVg710"
-        },
-        {
-          "name": "Jan Lisiecki",
-          "url": "https://open.spotify.com/artist/0iZW6hAah0wPk6gOZCGcmy"
-        }
-      ],
-      "duration_ms": 118160,
-      "name": "Lieder ohne Worte, Op. 19: No. 6 in G Minor (Andante sostenuto) \"Venetian Gondola Song\", MWV U78",
-      "url": "https://open.spotify.com/track/24lh2z8T2suwGctBInqDkk"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -1859,6 +1859,26 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Labyrinth: Ephemera",
+        "url": "https://open.spotify.com/album/1M1tsv2nCOuUkztiGG3tBh"
+      },
+      "artists": [
+        {
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+        },
+        {
+          "name": "Khatia Buniatishvili",
+          "url": "https://open.spotify.com/artist/0bouHpX4JiuPnIfP2jFxRi"
+        }
+      ],
+      "duration_ms": 145653,
+      "name": "Bach: Prelude in C Major, BWV 846",
+      "url": "https://open.spotify.com/track/70sk23BoP9F6UeppZ2IiL5"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Make-believe",
         "url": "https://open.spotify.com/album/0Qju6M9CEHVwZ0Wc0kJkul"
       },
@@ -1891,26 +1911,6 @@
       "duration_ms": 233480,
       "name": "Liszt: 12 Lieder von Franz Schubert, S. 558: No. 7, Fr\u00fchlingsglaube",
       "url": "https://open.spotify.com/track/2R72B7gT4Xd43hMg6L2OrZ"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Labyrinth: Ephemera",
-        "url": "https://open.spotify.com/album/1M1tsv2nCOuUkztiGG3tBh"
-      },
-      "artists": [
-        {
-          "name": "Johann Sebastian Bach",
-          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
-        },
-        {
-          "name": "Khatia Buniatishvili",
-          "url": "https://open.spotify.com/artist/0bouHpX4JiuPnIfP2jFxRi"
-        }
-      ],
-      "duration_ms": 145653,
-      "name": "Bach: Prelude in C Major, BWV 846",
-      "url": "https://open.spotify.com/track/70sk23BoP9F6UeppZ2IiL5"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -1955,6 +1955,26 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Grieg: Peer Gynt Suite No. 1, Op. 46: I. Morning Mood (Arr. Lawson for Harp)",
+        "url": "https://open.spotify.com/album/3PPs6TCoAqwlJUJTUDJUaD"
+      },
+      "artists": [
+        {
+          "name": "Edvard Grieg",
+          "url": "https://open.spotify.com/artist/5ihY290YPGc3aY2xTyx7Gy"
+        },
+        {
+          "name": "Alis Huws",
+          "url": "https://open.spotify.com/artist/2j7K232K5qH6xEr8OsmK1S"
+        }
+      ],
+      "duration_ms": 264803,
+      "name": "Peer Gynt Suite No. 1, Op. 46: I. Morning Mood (Arr. Lawson for Harp)",
+      "url": "https://open.spotify.com/track/0MKDHO3zrN099YRcsG9JiG"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Lisa L\u00e2n (Arr. Huws for Harp)",
         "url": "https://open.spotify.com/album/1k8SsRwgXOxrH4W45eDpv9"
       },
@@ -1987,26 +2007,6 @@
       "duration_ms": 323858,
       "name": "Piano Sonata No. 14 in C-Sharp Minor, Op. 27 No. 2 \"Moonlight\": I. Adagio sostenuto",
       "url": "https://open.spotify.com/track/4eqguQ4cObNAYvlFlGcZkf"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Grieg: Peer Gynt Suite No. 1, Op. 46: I. Morning Mood (Arr. Lawson for Harp)",
-        "url": "https://open.spotify.com/album/3PPs6TCoAqwlJUJTUDJUaD"
-      },
-      "artists": [
-        {
-          "name": "Edvard Grieg",
-          "url": "https://open.spotify.com/artist/5ihY290YPGc3aY2xTyx7Gy"
-        },
-        {
-          "name": "Alis Huws",
-          "url": "https://open.spotify.com/artist/2j7K232K5qH6xEr8OsmK1S"
-        }
-      ],
-      "duration_ms": 264803,
-      "name": "Peer Gynt Suite No. 1, Op. 46: I. Morning Mood (Arr. Lawson for Harp)",
-      "url": "https://open.spotify.com/track/0MKDHO3zrN099YRcsG9JiG"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -2119,26 +2119,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Corea: Children's Song No. 1",
-        "url": "https://open.spotify.com/album/4v9sxGj2nTgRz1FQi2GoXE"
-      },
-      "artists": [
-        {
-          "name": "Chick Corea",
-          "url": "https://open.spotify.com/artist/5olDKSsFhhmwh8UCWwKtpq"
-        },
-        {
-          "name": "Sean Shibe",
-          "url": "https://open.spotify.com/artist/4EFuBkf11kth7fbFXIpre5"
-        }
-      ],
-      "duration_ms": 111178,
-      "name": "Children's Song No. 1 (Arr. for guitar by Forbes Henderson) - Classical Session",
-      "url": "https://open.spotify.com/track/6rpfMfLTgzfw7VzebK5Q9u"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "Intermundia",
         "url": "https://open.spotify.com/album/0nFHh7Rb9TcrhPIGAX7rr8"
       },
@@ -2167,6 +2147,26 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Corea: Children's Song No. 1",
+        "url": "https://open.spotify.com/album/4v9sxGj2nTgRz1FQi2GoXE"
+      },
+      "artists": [
+        {
+          "name": "Chick Corea",
+          "url": "https://open.spotify.com/artist/5olDKSsFhhmwh8UCWwKtpq"
+        },
+        {
+          "name": "Sean Shibe",
+          "url": "https://open.spotify.com/artist/4EFuBkf11kth7fbFXIpre5"
+        }
+      ],
+      "duration_ms": 111178,
+      "name": "Children's Song No. 1 (Arr. for guitar by Forbes Henderson) - Classical Session",
+      "url": "https://open.spotify.com/track/6rpfMfLTgzfw7VzebK5Q9u"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Debussy: Pr\u00e9ludes Books 1 & 2",
         "url": "https://open.spotify.com/album/4dp6Wc8yveqpMTi6EHxyCE"
       },
@@ -2183,38 +2183,6 @@
       "duration_ms": 150440,
       "name": "Pr\u00e9ludes / Book 1, L. 117: 8. La fille aux cheveux de lin",
       "url": "https://open.spotify.com/track/1S7KLOhkzdJ4ycKKZCZIWK"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Polar (Traveler\u2019s Log)",
-        "url": "https://open.spotify.com/album/1WoR3gL3aEAoIHgZmBQN6j"
-      },
-      "artists": [
-        {
-          "name": "Gabr\u00edel \u00d3lafs",
-          "url": "https://open.spotify.com/artist/1vYrIm6O7VtBGszIWe75mB"
-        }
-      ],
-      "duration_ms": 272501,
-      "name": "The Monolith",
-      "url": "https://open.spotify.com/track/2gIQ32GVBpFkDb6lsIQK39"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Classical Soul Vol. 1",
-        "url": "https://open.spotify.com/album/1o2N59k58i7YOG6qdR7Qv9"
-      },
-      "artists": [
-        {
-          "name": "Alexis Ffrench",
-          "url": "https://open.spotify.com/artist/58R31AvN8JMHM7xkNpVLjX"
-        }
-      ],
-      "duration_ms": 218325,
-      "name": "Chasing Yesterdays",
-      "url": "https://open.spotify.com/track/6WvRiJeHUddJnkQuZTMdDG"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -2247,6 +2215,38 @@
       "duration_ms": 149786,
       "name": "Carnival of the Animals, R. 125: VII. Aquarium",
       "url": "https://open.spotify.com/track/1BWEb4iDMM2cPhkbatJ6MX"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Polar (Traveler\u2019s Log)",
+        "url": "https://open.spotify.com/album/1WoR3gL3aEAoIHgZmBQN6j"
+      },
+      "artists": [
+        {
+          "name": "Gabr\u00edel \u00d3lafs",
+          "url": "https://open.spotify.com/artist/1vYrIm6O7VtBGszIWe75mB"
+        }
+      ],
+      "duration_ms": 272501,
+      "name": "The Monolith",
+      "url": "https://open.spotify.com/track/2gIQ32GVBpFkDb6lsIQK39"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Classical Soul Vol. 1",
+        "url": "https://open.spotify.com/album/1o2N59k58i7YOG6qdR7Qv9"
+      },
+      "artists": [
+        {
+          "name": "Alexis Ffrench",
+          "url": "https://open.spotify.com/artist/58R31AvN8JMHM7xkNpVLjX"
+        }
+      ],
+      "duration_ms": 218325,
+      "name": "Chasing Yesterdays",
+      "url": "https://open.spotify.com/track/6WvRiJeHUddJnkQuZTMdDG"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -2667,30 +2667,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Breaking Waves",
-        "url": "https://open.spotify.com/album/4JVz3Ez6MxgGzp8AVLkxQP"
-      },
-      "artists": [
-        {
-          "name": "Grace Williams",
-          "url": "https://open.spotify.com/artist/2qPI5LH38hsXigNfGf7NPS"
-        },
-        {
-          "name": "Ostrobothnian Chamber Orchestra",
-          "url": "https://open.spotify.com/artist/7A0u8NYeGO91iCE7xRs50j"
-        },
-        {
-          "name": "Malin Broman",
-          "url": "https://open.spotify.com/artist/1UWgqvj4Hzby5SvzEYzupV"
-        }
-      ],
-      "duration_ms": 134813,
-      "name": "Sea Sketches: II. Sailing Song",
-      "url": "https://open.spotify.com/track/5dSnXOCpFvhmkJlxplcuJR"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "My Way",
         "url": "https://open.spotify.com/album/4eZkYYbrLCdS5yjhIk8zxJ"
       },
@@ -2711,6 +2687,30 @@
       "duration_ms": 95313,
       "name": "Reflections",
       "url": "https://open.spotify.com/track/4yTRIGdzGVmmw1CcTiraKy"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Breaking Waves",
+        "url": "https://open.spotify.com/album/4JVz3Ez6MxgGzp8AVLkxQP"
+      },
+      "artists": [
+        {
+          "name": "Grace Williams",
+          "url": "https://open.spotify.com/artist/2qPI5LH38hsXigNfGf7NPS"
+        },
+        {
+          "name": "Ostrobothnian Chamber Orchestra",
+          "url": "https://open.spotify.com/artist/7A0u8NYeGO91iCE7xRs50j"
+        },
+        {
+          "name": "Malin Broman",
+          "url": "https://open.spotify.com/artist/1UWgqvj4Hzby5SvzEYzupV"
+        }
+      ],
+      "duration_ms": 134813,
+      "name": "Sea Sketches: II. Sailing Song",
+      "url": "https://open.spotify.com/track/5dSnXOCpFvhmkJlxplcuJR"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -2971,22 +2971,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Puccini: Vissi d'Arte (Olivia Belli Rework)",
-        "url": "https://open.spotify.com/album/0u78EJFU0XwHHC3YN8aL3x"
-      },
-      "artists": [
-        {
-          "name": "Olivia Belli",
-          "url": "https://open.spotify.com/artist/3JU9NLB27wyGhbwbApR9uy"
-        }
-      ],
-      "duration_ms": 189471,
-      "name": "Puccini: Vissi d'Arte - Olivia Belli Rework",
-      "url": "https://open.spotify.com/track/0WYhU3QuRMUCSIW0qQN6li"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "Mozart: Piano Concertos Nos. 23 & 14",
         "url": "https://open.spotify.com/album/0cELjDo3vmobZZ1GNexBOB"
       },
@@ -3011,6 +2995,22 @@
       "duration_ms": 391480,
       "name": "Piano Concerto No. 23 in A Major, K. 488: II. Adagio - Cadenza by Dejan Lazi\u0107",
       "url": "https://open.spotify.com/track/3RhdzDEdatnpY2hocjxrj5"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Puccini: Vissi d'Arte (Olivia Belli Rework)",
+        "url": "https://open.spotify.com/album/0u78EJFU0XwHHC3YN8aL3x"
+      },
+      "artists": [
+        {
+          "name": "Olivia Belli",
+          "url": "https://open.spotify.com/artist/3JU9NLB27wyGhbwbApR9uy"
+        }
+      ],
+      "duration_ms": 189471,
+      "name": "Puccini: Vissi d'Arte - Olivia Belli Rework",
+      "url": "https://open.spotify.com/track/0WYhU3QuRMUCSIW0qQN6li"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -3143,6 +3143,22 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Tra Bo Dau (Arr. Huws for Harp)",
+        "url": "https://open.spotify.com/album/62SAjTcSXYdVsQpG8cF5h1"
+      },
+      "artists": [
+        {
+          "name": "Alis Huws",
+          "url": "https://open.spotify.com/artist/2j7K232K5qH6xEr8OsmK1S"
+        }
+      ],
+      "duration_ms": 231853,
+      "name": "Tra Bo Dau (Arr. Huws for Harp)",
+      "url": "https://open.spotify.com/track/5ccmxu51xA4WPkaKtf5ZZz"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Orfeo ed Euridice, Wq. 30: Act II: Dance of the Blessed Spirits 'Melody' (Arr. Sgambati for Piano)",
         "url": "https://open.spotify.com/album/3sMjGGbW0E3hdtB8XJsFo6"
       },
@@ -3163,22 +3179,6 @@
       "duration_ms": 177446,
       "name": "Orfeo ed Euridice, Wq. 30: Act II: Dance of the Blessed Spirits 'Melody' (Arr. Sgambati for Piano)",
       "url": "https://open.spotify.com/track/1edBboafttPVDRNIzONKe2"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Tra Bo Dau (Arr. Huws for Harp)",
-        "url": "https://open.spotify.com/album/62SAjTcSXYdVsQpG8cF5h1"
-      },
-      "artists": [
-        {
-          "name": "Alis Huws",
-          "url": "https://open.spotify.com/artist/2j7K232K5qH6xEr8OsmK1S"
-        }
-      ],
-      "duration_ms": 231853,
-      "name": "Tra Bo Dau (Arr. Huws for Harp)",
-      "url": "https://open.spotify.com/track/5ccmxu51xA4WPkaKtf5ZZz"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -3595,22 +3595,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Yann Tiersen: Tempelhof",
-        "url": "https://open.spotify.com/album/2GNxlq0c0AHEsvOH7RyAvM"
-      },
-      "artists": [
-        {
-          "name": "Dalal",
-          "url": "https://open.spotify.com/artist/1ZNA8vzdCn3mKSUSPkCkRJ"
-        }
-      ],
-      "duration_ms": 236491,
-      "name": "Tiersen: Tempelhof",
-      "url": "https://open.spotify.com/track/4NqrAnZUh7iienqfrC4oaE"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "The Importance of Birds",
         "url": "https://open.spotify.com/album/5qvmvLyQNzfsnlUVmwq0j9"
       },
@@ -3623,6 +3607,22 @@
       "duration_ms": 219000,
       "name": "From a Convenient Grass",
       "url": "https://open.spotify.com/track/1qBeGOBEXjKni2QNFB0XSQ"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Yann Tiersen: Tempelhof",
+        "url": "https://open.spotify.com/album/2GNxlq0c0AHEsvOH7RyAvM"
+      },
+      "artists": [
+        {
+          "name": "Dalal",
+          "url": "https://open.spotify.com/artist/1ZNA8vzdCn3mKSUSPkCkRJ"
+        }
+      ],
+      "duration_ms": 236491,
+      "name": "Tiersen: Tempelhof",
+      "url": "https://open.spotify.com/track/4NqrAnZUh7iienqfrC4oaE"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -3647,6 +3647,30 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Emilie Mayer: Piano Concerto: II. Un poco adagio",
+        "url": "https://open.spotify.com/album/00wwoO32AsEdb9IONlUpMS"
+      },
+      "artists": [
+        {
+          "name": "Emilie Mayer",
+          "url": "https://open.spotify.com/artist/4zkusum5eZdIObW4RHOkIh"
+        },
+        {
+          "name": "Laurence Equilbey",
+          "url": "https://open.spotify.com/artist/3UzPUByZ2mlcfGjh24HtUS"
+        },
+        {
+          "name": "Insula orchestra",
+          "url": "https://open.spotify.com/artist/53SDbCQ26ICWOcZljJPfuh"
+        }
+      ],
+      "duration_ms": 410253,
+      "name": "Mayer: Piano Concerto in B-Flat Major: II. Un poco adagio",
+      "url": "https://open.spotify.com/track/0aN12e3L2i8GaT7FWZdAXI"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Polar: Abyss",
         "url": "https://open.spotify.com/album/2a4WPp12TfPTIhzqFcpRaa"
       },
@@ -3659,22 +3683,6 @@
       "duration_ms": 164199,
       "name": "Vestige",
       "url": "https://open.spotify.com/track/5LnDh3txdYyfnQ1PtDjLHd"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Conception",
-        "url": "https://open.spotify.com/album/5eZhUOAZBdpZAnVlX5OFrq"
-      },
-      "artists": [
-        {
-          "name": "Luke Howard",
-          "url": "https://open.spotify.com/artist/3duTXsC49HoPt4f4EySDKf"
-        }
-      ],
-      "duration_ms": 269393,
-      "name": "Conception",
-      "url": "https://open.spotify.com/track/3CEk3HUa5Mg8Ryz24qu5LC"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -3695,18 +3703,18 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Awadis: \u00c9tude No. 10: Void",
-        "url": "https://open.spotify.com/album/4yuzX8HUTQ7ZSD2aHSqiht"
+        "name": "Conception",
+        "url": "https://open.spotify.com/album/5eZhUOAZBdpZAnVlX5OFrq"
       },
       "artists": [
         {
-          "name": "Marie Awadis",
-          "url": "https://open.spotify.com/artist/7hmy8Td2c8HSzUAPayPKkN"
+          "name": "Luke Howard",
+          "url": "https://open.spotify.com/artist/3duTXsC49HoPt4f4EySDKf"
         }
       ],
-      "duration_ms": 237000,
-      "name": "\u00c9tude No. 10: Void",
-      "url": "https://open.spotify.com/track/6jReLZCPP7Vfg5dyKPg2Gy"
+      "duration_ms": 269393,
+      "name": "Conception",
+      "url": "https://open.spotify.com/track/3CEk3HUa5Mg8Ryz24qu5LC"
     }
   ],
   "unique_name": "Classical in the Background",

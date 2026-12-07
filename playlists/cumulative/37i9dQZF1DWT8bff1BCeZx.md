@@ -4,7 +4,7 @@
 
 > African Praise music taking you all the way up!
 
-1,196 songs - 3 day 8 hr 8 min
+1,197 songs - 3 day 8 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -338,7 +338,7 @@
 | [FUJI Rhapsody, Pt\. 1](https://open.spotify.com/track/1nsAGaM1XwLeBR2HSnEDWG) | [TESTIMONY JAGA](https://open.spotify.com/artist/0RuEx08C8sVTmomMsW9N3h) | [FUJI Rhapsody](https://open.spotify.com/album/6YM8ivonFiibbFnLsjbarR) | 28:59 | 2024-11-08 | 2025-02-28 |
 | [Fuji Rush](https://open.spotify.com/track/4OzILFRWUZbds3B1JAYQm0) | [Mike Abdul](https://open.spotify.com/artist/2xsK8uSdgTzy65SicS3LzK), [Hessking](https://open.spotify.com/artist/6MKmSHK4rcJGhdtQTvAsqh) | [Fuji Rush](https://open.spotify.com/album/3LqvJrHQDLZPUomgl4T9uw) | 5:36 | 2025-06-20 | 2025-08-29 |
 | [Fun Fact](https://open.spotify.com/track/69pjeuBkccRuTdqGdUwjnT) | [Paul Rarity](https://open.spotify.com/artist/1NIAd4wWEI2kYYBM0i9T48), [Aigbeh D'gong](https://open.spotify.com/artist/18WJX25TgcCtvjNJxgkBTX) | [Fun Fact](https://open.spotify.com/album/4UevpwtWxCpquZqziVacL0) | 2:31 | 2025-02-02 | 2025-02-28 |
-| [GAZE](https://open.spotify.com/track/0QgqVa3pOh6HGKHHUXK0Xk) | [TheTEMI](https://open.spotify.com/artist/2gSMFJJk80K1AXJJup6Ace), [Lois Onyamedea](https://open.spotify.com/artist/6ynxkvN4t3or4RtcuQRnsY) | [GAZE](https://open.spotify.com/album/33JN4Luwa29wqD4OFWXtzf) | 2:53 | 2026-10-23 |  |
+| [GAZE](https://open.spotify.com/track/0QgqVa3pOh6HGKHHUXK0Xk) | [TheTEMI](https://open.spotify.com/artist/2gSMFJJk80K1AXJJup6Ace), [Lois Onyamedea](https://open.spotify.com/artist/6ynxkvN4t3or4RtcuQRnsY) | [GAZE](https://open.spotify.com/album/33JN4Luwa29wqD4OFWXtzf) | 2:53 | 2026-10-23 | 2026-12-07 |
 | [Gba Jesu](https://open.spotify.com/track/7MDMV5Pnu6SVWzVJa2UxuX) | [Princewill Agbazue](https://open.spotify.com/artist/2dpzpGDabUYHCOhggruWZL), [nina shezz](https://open.spotify.com/artist/3Ikru0a7ptudLEI5kBRdw8) | [Gba Jesu](https://open.spotify.com/album/53AWo7Q3b3LRmk8Eob6Dgp) | 2:12 | 2025-01-10 | 2025-05-09 |
 | [Gbayin Gbope / Korin Iyin \(Medley\)](https://open.spotify.com/track/1ZTwvEivl97wmdyXnHa1GA) | [EmmaOMG](https://open.spotify.com/artist/7a03YaPRYV8Ym2LwMPvDJz), [The OhEmGee Band](https://open.spotify.com/artist/0IOcTumhI9iYAbFJEerdvx), [The OhEmGee Choir](https://open.spotify.com/artist/3anQm3u8qGQyPeAOh0bAzb) | [Gbayin Gbope / Korin Iyin \(Medley\)](https://open.spotify.com/album/4bMoUYGl6GRydOfKrDqZts) | 12:16 | 2026-11-06 |  |
 | [Gbope](https://open.spotify.com/track/18lugVv4mlCGA6n3O5dYPs) | [Olusegun Omobamibo](https://open.spotify.com/artist/4bj7iVQUXxrhsyY3CK8EQO), [SOD MUSIQ](https://open.spotify.com/artist/7mnFt3PI9H2cGgHDLROJHY) | [Gbope](https://open.spotify.com/album/2rywaYongdzg9D4gAUiQpj) | 5:22 | 2026-05-08 | 2026-07-03 |
@@ -1041,6 +1041,7 @@
 | [Then & Now African Praise Medley](https://open.spotify.com/track/4zFjkyU4ZI26KSfgaoJIG1) | [Henrisoul](https://open.spotify.com/artist/29nYQAtysT9en4qYsRuNTL) | [Then & Now African Praise Medley](https://open.spotify.com/album/5ghlKAGu3dOKOsPkubwUKv) | 13:22 | 2026-10-23 |  |
 | [These Are The Days \(feat\. Blessing Offor\)](https://open.spotify.com/track/52WA7y6ACfdHbzIii6M9iA) | [Lauren Daigle](https://open.spotify.com/artist/40LHVA5BTQp9RxHOQ9JPYj), [Blessing Offor](https://open.spotify.com/artist/55qfDfgj4Qi3JGe6KpqGtC) | [These Are The Days \(feat\. Blessing Offor\)](https://open.spotify.com/album/7HC504lxOG8uk59wMhlbGQ) | 3:50 | 2024-02-09 | 2024-07-27 |
 | [This Far by Grace](https://open.spotify.com/track/05xiEBsG74Ws6oBYgIkImD) | [Pastor Edwin Dadson](https://open.spotify.com/artist/1k6vJ1rdPoMT0L57JcmfRH) | [This Far by Grace](https://open.spotify.com/album/0sApgQ8rsNT5dtKSVhMKWR) | 4:53 | 2023-04-06 | 2025-02-28 |
+| [THIS GOD II](https://open.spotify.com/track/3WKmYm44dzkcXnba02MCBt) | [MIN.ADEOLUWA](https://open.spotify.com/artist/64uDlOscS1ksKOxDqjXcRz), [Purist Ogboi](https://open.spotify.com/artist/4XDbxHH7eeR8BTf0OnkMvE) | [THIS GOD II](https://open.spotify.com/album/5xxkvD0F4eYE0ioFCfCOUV) | 4:14 | 2026-12-04 |  |
 | [This Is the Day \(Halle\)](https://open.spotify.com/track/1FnbReDM3Ly7uxwarVJLp0) | [Julia McMillan](https://open.spotify.com/artist/5ektyaMN6ejyyiSdkDUArQ), [EJ Newton](https://open.spotify.com/artist/2y3CnYqAr0NYNrHD9ltAp4), [Great Grace Music](https://open.spotify.com/artist/22AZCb1o64DatHge9vhkTN) | [This Is the Day \(Halle\)](https://open.spotify.com/album/5zRg6TUFbAIpZrwHUNvZEU) | 6:51 | 2024-06-24 | 2025-02-28 |
 | [This Joy](https://open.spotify.com/track/072Sq0ueJbKXahJvg21OC8) | [God in This Music](https://open.spotify.com/artist/2QJS4VZUhGBNzYp3z24l7K), [Seun Makay](https://open.spotify.com/artist/6iTWmqUhTN5ig1UuD6lSQY) | [This Joy](https://open.spotify.com/album/4W6pK9Jwm5Rt8WGXuZaMij) | 4:03 | 2026-07-31 |  |
 | [This Kind God](https://open.spotify.com/track/0hVch12qYS9tcJIgspdcfE) | [A Tribe Apart](https://open.spotify.com/artist/340V5J1uTrpMO40hEHmN21), [Malcolm Rue](https://open.spotify.com/artist/22eqNziE8ta7JfDrEkUx8H) | [This Kind God](https://open.spotify.com/album/4O7cTvDPnP48JCBNbASzck) | 2:51 | 2025-08-01 | 2026-02-13 |

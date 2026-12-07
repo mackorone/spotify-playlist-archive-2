@@ -4,13 +4,13 @@
 
 > Music from "The Apothecary Diaries" ©日向夏・イマジカインフォス／「薬屋のひとりごと」製作委員会
 
-167 songs - 7 hr 8 min
+168 songs - 7 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [\#4【薬屋のひとりごと】  悠木碧×長沼範裕監督「台本のト書きはキャストさんへのメッセージ」](https://open.spotify.com/episode/5acv0jF7d9y2J3cD7FMydz) | [Spotify ANIZONE \- アニゾーン 【TVアニメ『東京リベンジャーズ』（12月特集）】](https://open.spotify.com/show/6K5xIlszMAmrbveCk035T9) | [Spotify ANIZONE \- アニゾーン 【TVアニメ『東京リベンジャーズ』（12月特集）】](https://open.spotify.com/album/6K5xIlszMAmrbveCk035T9) | 31:18 | 2024-03-26 |  |
 | [A Group of Foxes](https://open.spotify.com/track/12PYII1aZxkOAUeVaN9PoP) | [Kevin Penkin](https://open.spotify.com/artist/4S33gEeiCjwfD1FJKfMT3Y) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 2:54 | 2025-09-16 |  |
-| [AIYOU](https://open.spotify.com/track/0jjygW2mhgfVT8OOgEyp7U) | [Eve](https://open.spotify.com/artist/58oPVy7oihAEXE0Ott6JOf) | [AIYOU](https://open.spotify.com/album/2XhSVmF3l0I59LYAn9J6Ph) | 2:39 | 2026-10-01 |  |
+| [AIYOU](https://open.spotify.com/track/0jjygW2mhgfVT8OOgEyp7U) | [Eve](https://open.spotify.com/artist/58oPVy7oihAEXE0Ott6JOf) | [AIYOU](https://open.spotify.com/album/2XhSVmF3l0I59LYAn9J6Ph) | 2:39 | 2026-10-01 | 2026-12-07 |
 | [Apothecary](https://open.spotify.com/track/62kUz7a77fClCwKxoyFeP6) | [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [The Apothecary Diaries \(Original Anime Soundtrack\)](https://open.spotify.com/album/60GhreuWPvQvllHiuvptsJ) | 2:44 | 2024-03-25 | 2024-04-19 |
 | [Balsam](https://open.spotify.com/track/3xm9zfONJY8OHvlzFJGnvC) | [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [The Apothecary Diaries \(Original Anime Soundtrack\)](https://open.spotify.com/album/60GhreuWPvQvllHiuvptsJ) | 2:54 | 2024-03-25 | 2024-04-19 |
 | [Blaze of Clear Sky \(from "The Apothecary Diaries" Soundtrack\)](https://open.spotify.com/track/04xIuk7yE5S3ucvzd7VNi2) | [Daichi Takenaka](https://open.spotify.com/artist/40kOocaMWxJX2dIYzDAUmB), [Mashiro Uchida](https://open.spotify.com/artist/3kFbGXxreI0op7aD2SInoo), [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [Blaze of Clear Sky \(from "The Apothecary Diaries" Soundtrack\)](https://open.spotify.com/album/23GffvhwgaUE3p6K3ZCDFT) | 1:58 | 2024-03-24 | 2024-04-19 |
@@ -81,7 +81,7 @@
 | [やり手婆](https://open.spotify.com/track/1CVcvXiWw1hpwfMVgwSpQu) | [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [TV アニメ『薬屋のひとりごと』オリジナル・サウンドトラック](https://open.spotify.com/album/6utElTF1j52LIcoXCeISWZ) | 1:33 | 2024-03-24 |  |
 | [ろくでもないガキ](https://open.spotify.com/track/3otMzADB4C7zPET0WtipDR) | [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 2:11 | 2025-09-16 |  |
 | [アイコトバ](https://open.spotify.com/track/3OtR0cI6ngSveZ3sxOARa9) | [AiNA THE END](https://open.spotify.com/artist/5k7KS34gxQbzdQaXWSOVKC) | [アイコトバ](https://open.spotify.com/album/6HlF6mu7x9hT21LdjIhgG4) | 4:44 | 2024-03-24 |  |
-| [アニメ『薬屋のひとりごと』猫猫からのスペシャルメッセージ](https://open.spotify.com/track/3lK8E489nFS4RXiNOVZy0m) | [アニメ『薬屋のひとりごと』](https://open.spotify.com/artist/7xLir1K2HcRK1VuNRa2B8k) | [アニメ『薬屋のひとりごと』猫猫からのスペシャルメッセージ](https://open.spotify.com/album/6eOv7Uylkaazu0WU4UsNgB) | 1:04 | 2024-12-09 |  |
+| [アニメ『薬屋のひとりごと』猫猫からのスペシャルメッセージ](https://open.spotify.com/track/3lK8E489nFS4RXiNOVZy0m) | [アニメ『薬屋のひとりごと』](https://open.spotify.com/artist/7xLir1K2HcRK1VuNRa2B8k) | [アニメ『薬屋のひとりごと』猫猫からのスペシャルメッセージ](https://open.spotify.com/album/6eOv7Uylkaazu0WU4UsNgB) | 1:04 | 2024-12-09 | 2026-12-07 |
 | [アンビバレント](https://open.spotify.com/track/5uYnVpwOGOaiXTJmhNd62P) | [Uru](https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k) | [アンビバレント](https://open.spotify.com/album/4RGVp4RZ9QKQGZrbMEJUKs) | 4:02 | 2024-03-24 |  |
 | [オオミズアオ](https://open.spotify.com/track/2PXVtQpxDxHcfQi8jp3O8B) | [Kevin Penkin](https://open.spotify.com/artist/4S33gEeiCjwfD1FJKfMT3Y) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 1:15 | 2025-09-16 |  |
 | [クスシキ](https://open.spotify.com/track/3huSUfmhUr4entz2S0G31O) | [Mrs\. GREEN APPLE](https://open.spotify.com/artist/4QvgGvpgzgyUOo8Yp8LDm9) | [クスシキ](https://open.spotify.com/album/1VoARePwuGf1zb7iYKuOqd) | 3:08 | 2025-04-04 |  |
@@ -135,6 +135,7 @@
 | [湯殿](https://open.spotify.com/track/3mIIK1DBpvJoimwz1mbqkY) | [Alisa Okehazama](https://open.spotify.com/artist/6VMGyvtQPQ1uPvkaSm73aR) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 2:11 | 2025-09-16 |  |
 | [湯殿の幽霊](https://open.spotify.com/track/7tGPfJMKiCjHpNRXUn9kfd) | [Alisa Okehazama](https://open.spotify.com/artist/6VMGyvtQPQ1uPvkaSm73aR) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 2:23 | 2025-09-16 |  |
 | [状況把握](https://open.spotify.com/track/3OAc9CISqXIREn8NnAx4Q0) | [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [TV アニメ『薬屋のひとりごと』オリジナル・サウンドトラック](https://open.spotify.com/album/6utElTF1j52LIcoXCeISWZ) | 2:15 | 2024-03-24 |  |
+| [猫猫と壬氏からのスペシャルメッセージ](https://open.spotify.com/track/0bE2Q3CnLUKxjDHM5m32J0) | [アニメ『薬屋のひとりごと』](https://open.spotify.com/artist/7xLir1K2HcRK1VuNRa2B8k) | [猫猫と壬氏からのスペシャルメッセージ](https://open.spotify.com/album/3LHj1Zc1ddV8ZtKIiefJes) | 0:56 | 2026-12-07 |  |
 | [猫猫の日常](https://open.spotify.com/track/0DrKC2QQvK8x7EjSZWCKLQ) | [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [TV アニメ『薬屋のひとりごと』オリジナル・サウンドトラック](https://open.spotify.com/album/6utElTF1j52LIcoXCeISWZ) | 1:57 | 2024-03-24 |  |
 | [王母の血族](https://open.spotify.com/track/5Yhp3t2TXA3hp6hFRAtXEn) | [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 2:17 | 2025-09-16 |  |
 | [異母姉妹](https://open.spotify.com/track/3w5Ego39QZj8V0mNpxc7En) | [Alisa Okehazama](https://open.spotify.com/artist/6VMGyvtQPQ1uPvkaSm73aR) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 3:00 | 2025-09-16 |  |
@@ -168,7 +169,7 @@
 | [雄黄の衣](https://open.spotify.com/track/2yUWu2Cb6cLeZMtYnQnZNc) | [Kevin Penkin](https://open.spotify.com/artist/4S33gEeiCjwfD1FJKfMT3Y) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 2:03 | 2025-09-16 |  |
 | [雪中花（TVアニメ『薬屋のひとりごと』挿入歌）](https://open.spotify.com/track/2mhBLE7VdxgkMery54dNIk) | [きしかな子](https://open.spotify.com/artist/4EQx960hoDfnN2DLfXxS0u), [内田ましろ](https://open.spotify.com/artist/7arDNJAk4aH7PIG52EWblU), [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [雪中花（TVアニメ『薬屋のひとりごと』挿入歌）](https://open.spotify.com/album/34zfpmqy0jl18dxfTQcjHN) | 2:41 | 2024-03-26 |  |
 | [雪崩](https://open.spotify.com/track/1DIenu7QJPnWzg2oJkQQ9u) | [Alisa Okehazama](https://open.spotify.com/artist/6VMGyvtQPQ1uPvkaSm73aR) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 3:21 | 2025-09-16 |  |
-| [雲を抜け風下へ私だけ](https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx) | [ヨルシカ](https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik) | [雲を抜け風下へ私だけ](https://open.spotify.com/album/0FyaMUsOnxYdEEHXMWBlm0) | 3:58 | 2026-10-13 |  |
+| [雲を抜け風下へ私だけ](https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx) | [ヨルシカ](https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik) | [雲を抜け風下へ私だけ](https://open.spotify.com/album/0FyaMUsOnxYdEEHXMWBlm0) | 3:58 | 2026-10-13 | 2026-12-07 |
 | [面白そうだ](https://open.spotify.com/track/2L65VKRQtbzk3pka46wAiP) | [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 2:36 | 2025-09-16 |  |
 | [頭を抱える](https://open.spotify.com/track/1C8Iq3xyxNQMz85DeZit46) | [Kevin Penkin](https://open.spotify.com/artist/4S33gEeiCjwfD1FJKfMT3Y) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 2:00 | 2025-09-16 |  |
 | [飛発](https://open.spotify.com/track/3V4yzLJixPAiWGPxajLKWM) | [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 1:36 | 2025-09-16 |  |

@@ -1,6 +1,6 @@
 {
   "description": "Your favorite Punjabi Ghazals and Qawwalis. Cover: Satinder Sartaaj",
-  "num_followers": 48295,
+  "num_followers": 48348,
   "original_name": "Punjabi Ghazals & Qawwalis",
   "owner": {
     "name": "Spotify",
@@ -795,6 +795,22 @@
     {
       "added_at": "2026-10-01 13:03:08",
       "album": {
+        "name": "Meriyaan Udaasiyann",
+        "url": "https://open.spotify.com/album/1xWbPeWLVJeLZyFYRt4W9k"
+      },
+      "artists": [
+        {
+          "name": "Hans Raj Hans",
+          "url": "https://open.spotify.com/artist/7967TUOaS203OMlBrsHS8X"
+        }
+      ],
+      "duration_ms": 645097,
+      "name": "Meriyaan Udaasiyann",
+      "url": "https://open.spotify.com/track/7HE54gXIfogSglOKCPrnmD"
+    },
+    {
+      "added_at": "2026-10-01 13:03:08",
+      "album": {
         "name": "Ranjhe",
         "url": "https://open.spotify.com/album/621WK57f3crB5uwts4Xrnt"
       },
@@ -811,22 +827,6 @@
       "duration_ms": 206895,
       "name": "Ranjhe",
       "url": "https://open.spotify.com/track/6PR7WNRadxuysmBNcjxr4d"
-    },
-    {
-      "added_at": "2026-10-01 13:03:08",
-      "album": {
-        "name": "Meriyaan Udaasiyann",
-        "url": "https://open.spotify.com/album/1xWbPeWLVJeLZyFYRt4W9k"
-      },
-      "artists": [
-        {
-          "name": "Hans Raj Hans",
-          "url": "https://open.spotify.com/artist/7967TUOaS203OMlBrsHS8X"
-        }
-      ],
-      "duration_ms": 645097,
-      "name": "Meriyaan Udaasiyann",
-      "url": "https://open.spotify.com/track/7HE54gXIfogSglOKCPrnmD"
     },
     {
       "added_at": "2026-10-01 13:03:08",

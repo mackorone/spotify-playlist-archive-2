@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3g2x83PnE4udquzQctBOSF.md) - [plain]
 
 > 
 
-[angiū](https://open.spotify.com/user/due850omgu70ns7dyg7n7jf12) - 2,743 likes - 9 songs - 35 min 39 sec
+[angiū](https://open.spotify.com/user/due850omgu70ns7dyg7n7jf12) - 2,742 likes - 9 songs - 35 min 39 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

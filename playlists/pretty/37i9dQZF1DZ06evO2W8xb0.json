@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAADFcUhlUxTqWzF912IML3UJ",
+  "snapshot_id": "axNUAAAAAADPSMyhoTDdFJnGjJINh8rF",
   "tracks": [
     {
       "added_at": null,
@@ -127,8 +127,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pegan Pegan",
-        "url": "https://open.spotify.com/album/4bRoZI3vPHpmqO4Xx8dinH"
+        "name": "Awa Sope Odun",
+        "url": "https://open.spotify.com/album/0hnr30caSCaFgDBBDBPhCm"
       },
       "artists": [
         {
@@ -136,9 +136,9 @@
           "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
         }
       ],
-      "duration_ms": 371287,
-      "name": "Baba Lo Ran Mi Wa",
-      "url": "https://open.spotify.com/track/7lVYephysT9YMzCQEv9oH2"
+      "duration_ms": 177052,
+      "name": "Ore Mi E Se Pelepele",
+      "url": "https://open.spotify.com/track/0vbD60o3u4Me8edTuiowrK"
     },
     {
       "added_at": null,
@@ -159,8 +159,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Awa Sope Odun",
-        "url": "https://open.spotify.com/album/0hnr30caSCaFgDBBDBPhCm"
+        "name": "Pegan Pegan",
+        "url": "https://open.spotify.com/album/4bRoZI3vPHpmqO4Xx8dinH"
       },
       "artists": [
         {
@@ -168,9 +168,9 @@
           "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
         }
       ],
-      "duration_ms": 177052,
-      "name": "Ore Mi E Se Pelepele",
-      "url": "https://open.spotify.com/track/0vbD60o3u4Me8edTuiowrK"
+      "duration_ms": 371287,
+      "name": "Baba Lo Ran Mi Wa",
+      "url": "https://open.spotify.com/track/7lVYephysT9YMzCQEv9oH2"
     },
     {
       "added_at": null,
@@ -383,22 +383,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Evergreen Songs Original 6",
-        "url": "https://open.spotify.com/album/30jDRu2udWrunytzkcUjCO"
-      },
-      "artists": [
-        {
-          "name": "Chief Commander Ebenezer Obey",
-          "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
-        }
-      ],
-      "duration_ms": 1174600,
-      "name": "Board Members",
-      "url": "https://open.spotify.com/track/414geRl06sq9YvNaOozReX"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "51 Lex Presents Inter Reformers a Tunde",
         "url": "https://open.spotify.com/album/55KjlxkYpSkpQIZKGY3JiL"
       },
@@ -411,6 +395,22 @@
       "duration_ms": 1169320,
       "name": "Inter Reformers a Tunde Medley, Pt. 2",
       "url": "https://open.spotify.com/track/5k6PMMcpIdrTzR9VYQuGWO"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Evergreen Songs Original 6",
+        "url": "https://open.spotify.com/album/30jDRu2udWrunytzkcUjCO"
+      },
+      "artists": [
+        {
+          "name": "Chief Commander Ebenezer Obey",
+          "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
+        }
+      ],
+      "duration_ms": 1174600,
+      "name": "Board Members",
+      "url": "https://open.spotify.com/track/414geRl06sq9YvNaOozReX"
     },
     {
       "added_at": null,
@@ -479,6 +479,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Edumare Adupe",
+        "url": "https://open.spotify.com/album/7dmCVKjaV3ZEcRSKFpRzne"
+      },
+      "artists": [
+        {
+          "name": "Chief Commander Ebenezer Obey",
+          "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
+        }
+      ],
+      "duration_ms": 189010,
+      "name": "Ibadan",
+      "url": "https://open.spotify.com/track/3LqXydNbpqQPJlDdLm8FNi"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "51 Lex Presents: Ambition",
         "url": "https://open.spotify.com/album/1ibmj02QgF0gAtkgPWNEj3"
       },
@@ -491,6 +507,38 @@
       "duration_ms": 1214253,
       "name": "Igba Owuro",
       "url": "https://open.spotify.com/track/4iKFZWsXj8XWVx7kmE1St3"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Evergreen Songs Original 3",
+        "url": "https://open.spotify.com/album/5xH2leDDB8KDsMdzaTSKsR"
+      },
+      "artists": [
+        {
+          "name": "Chief Commander Ebenezer Obey",
+          "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
+        }
+      ],
+      "duration_ms": 1147480,
+      "name": "Mo Tun Gbede",
+      "url": "https://open.spotify.com/track/6O3jggcZey498goeEfHCjA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "51 Lex Presents: Ajo Yio",
+        "url": "https://open.spotify.com/album/7fUmMhVQ7z8KUZVfcKpBIR"
+      },
+      "artists": [
+        {
+          "name": "Chief Commander Ebenezer Obey",
+          "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
+        }
+      ],
+      "duration_ms": 1178733,
+      "name": "Motun Gboro Agba De",
+      "url": "https://open.spotify.com/track/1T6EbE0kopuOCppKElTrVW"
     },
     {
       "added_at": null,
@@ -527,22 +575,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "51 Lex Presents: Ajo Yio",
-        "url": "https://open.spotify.com/album/7fUmMhVQ7z8KUZVfcKpBIR"
-      },
-      "artists": [
-        {
-          "name": "Chief Commander Ebenezer Obey",
-          "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
-        }
-      ],
-      "duration_ms": 1178733,
-      "name": "Motun Gboro Agba De",
-      "url": "https://open.spotify.com/track/1T6EbE0kopuOCppKElTrVW"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "51 Lex Presents Mukulu Muke Maa Jo",
         "url": "https://open.spotify.com/album/0xX3HKPxKe7AvHgDwS3MYS"
       },
@@ -559,54 +591,6 @@
       "duration_ms": 1161666,
       "name": "Mukulu Muke Maa Jo Medley, Part. 2",
       "url": "https://open.spotify.com/track/28jPzP1GfuAmxXXHqEaRul"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Edumare Adupe",
-        "url": "https://open.spotify.com/album/7dmCVKjaV3ZEcRSKFpRzne"
-      },
-      "artists": [
-        {
-          "name": "Chief Commander Ebenezer Obey",
-          "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
-        }
-      ],
-      "duration_ms": 189010,
-      "name": "Ibadan",
-      "url": "https://open.spotify.com/track/3LqXydNbpqQPJlDdLm8FNi"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Evergreen Songs Original 3",
-        "url": "https://open.spotify.com/album/5xH2leDDB8KDsMdzaTSKsR"
-      },
-      "artists": [
-        {
-          "name": "Chief Commander Ebenezer Obey",
-          "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
-        }
-      ],
-      "duration_ms": 1147480,
-      "name": "Mo Tun Gbede",
-      "url": "https://open.spotify.com/track/6O3jggcZey498goeEfHCjA"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Ija Pari",
-        "url": "https://open.spotify.com/album/68veb0yCP2rLXzHEIRWMz6"
-      },
-      "artists": [
-        {
-          "name": "Chief Commander Ebenezer Obey",
-          "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
-        }
-      ],
-      "duration_ms": 366004,
-      "name": "Igba Laiye",
-      "url": "https://open.spotify.com/track/405SZSelz5Q62sbee4ptCV"
     },
     {
       "added_at": null,
@@ -639,6 +623,22 @@
       "duration_ms": 1061680,
       "name": "Kii Seru Akata",
       "url": "https://open.spotify.com/track/18ML5VJvdASIIKsJ8DOco2"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ija Pari",
+        "url": "https://open.spotify.com/album/68veb0yCP2rLXzHEIRWMz6"
+      },
+      "artists": [
+        {
+          "name": "Chief Commander Ebenezer Obey",
+          "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
+        }
+      ],
+      "duration_ms": 366004,
+      "name": "Igba Laiye",
+      "url": "https://open.spotify.com/track/405SZSelz5Q62sbee4ptCV"
     },
     {
       "added_at": null,
@@ -707,22 +707,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Evergreen Songs 32",
-        "url": "https://open.spotify.com/album/3SLsmP1ydaSxN39MLRXGYx"
-      },
-      "artists": [
-        {
-          "name": "Chief Commander Ebenezer Obey",
-          "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
-        }
-      ],
-      "duration_ms": 1052560,
-      "name": "Austerity Measure",
-      "url": "https://open.spotify.com/track/4xHAk3d35NjPe5zb9WJ9CD"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Ebenezer Obey in London",
         "url": "https://open.spotify.com/album/02N1jGGr6BjwUFO2KlCN9t"
       },
@@ -735,6 +719,22 @@
       "duration_ms": 204973,
       "name": "Egba (Juju Yoruba)",
       "url": "https://open.spotify.com/track/5E9hldNlMRT988fAuOOS9r"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Evergreen Songs 32",
+        "url": "https://open.spotify.com/album/3SLsmP1ydaSxN39MLRXGYx"
+      },
+      "artists": [
+        {
+          "name": "Chief Commander Ebenezer Obey",
+          "url": "https://open.spotify.com/artist/508KmjoFyijrHprjyRkrtv"
+        }
+      ],
+      "duration_ms": 1052560,
+      "name": "Austerity Measure",
+      "url": "https://open.spotify.com/track/4xHAk3d35NjPe5zb9WJ9CD"
     },
     {
       "added_at": null,

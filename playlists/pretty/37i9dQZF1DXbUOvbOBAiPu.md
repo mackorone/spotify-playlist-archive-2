@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 
 > New music from Pommelien Thijs, Axelle Red & Peet, Dressed Like Boys, Slayyyter, Bart Peeters, Jul & more  ...
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,191 likes - 96 songs - 5 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,190 likes - 96 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

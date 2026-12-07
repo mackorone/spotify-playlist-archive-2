@@ -1,6 +1,6 @@
 {
   "description": "Os hits e novidades de artistas LGBTQIAPN+ est\u00e3o aqui. Foto: Katy da Voz e As Abusadas",
-  "num_followers": 247230,
+  "num_followers": 247211,
   "original_name": "GLOW Brasil",
   "owner": {
     "name": "Spotify",
@@ -467,6 +467,34 @@
     {
       "added_at": "2026-12-04 03:00:26",
       "album": {
+        "name": "FRITA",
+        "url": "https://open.spotify.com/album/475viyFTeBgpITohrRcMh8"
+      },
+      "artists": [
+        {
+          "name": "Lexa",
+          "url": "https://open.spotify.com/artist/0jTDeBJQr3unrK29LklnAv"
+        },
+        {
+          "name": "Erika Hilton",
+          "url": "https://open.spotify.com/artist/7FkyoGkcQriZBnMezsT2W0"
+        },
+        {
+          "name": "Puterrier",
+          "url": "https://open.spotify.com/artist/0zbO4WWM2wJM3ulFmCbMwB"
+        },
+        {
+          "name": "Katy da Voz e as abusadas",
+          "url": "https://open.spotify.com/artist/18d98atAsxwOOhHGF9Mhxb"
+        }
+      ],
+      "duration_ms": 130000,
+      "name": "FRITA",
+      "url": "https://open.spotify.com/track/6Wo9UWpmJXwH1MjVAjIE7J"
+    },
+    {
+      "added_at": "2026-12-04 03:00:26",
+      "album": {
         "name": "MARIA BOA",
         "url": "https://open.spotify.com/album/0vhlv7mf7AhnRsnjzgj4Db"
       },
@@ -539,34 +567,6 @@
       "duration_ms": 160203,
       "name": "ALIBABA",
       "url": "https://open.spotify.com/track/2y2X7bFfybOrYCODFX6Ub6"
-    },
-    {
-      "added_at": "2026-12-04 03:00:26",
-      "album": {
-        "name": "FRITA",
-        "url": "https://open.spotify.com/album/475viyFTeBgpITohrRcMh8"
-      },
-      "artists": [
-        {
-          "name": "Lexa",
-          "url": "https://open.spotify.com/artist/0jTDeBJQr3unrK29LklnAv"
-        },
-        {
-          "name": "Erika Hilton",
-          "url": "https://open.spotify.com/artist/7FkyoGkcQriZBnMezsT2W0"
-        },
-        {
-          "name": "Puterrier",
-          "url": "https://open.spotify.com/artist/0zbO4WWM2wJM3ulFmCbMwB"
-        },
-        {
-          "name": "Katy da Voz e as abusadas",
-          "url": "https://open.spotify.com/artist/18d98atAsxwOOhHGF9Mhxb"
-        }
-      ],
-      "duration_ms": 130000,
-      "name": "FRITA",
-      "url": "https://open.spotify.com/track/6Wo9UWpmJXwH1MjVAjIE7J"
     },
     {
       "added_at": "2026-12-04 03:00:26",
@@ -1023,30 +1023,6 @@
     {
       "added_at": "2026-12-04 03:00:26",
       "album": {
-        "name": "LCD (feat. kouth)",
-        "url": "https://open.spotify.com/album/6kuLYNfd3FlBY5rTW9lfFq"
-      },
-      "artists": [
-        {
-          "name": "Mia Badgyal",
-          "url": "https://open.spotify.com/artist/4fEVOU30FExLu4AzdKtyqc"
-        },
-        {
-          "name": "kouth",
-          "url": "https://open.spotify.com/artist/2KMezb1S2TuirqGVavMXqY"
-        },
-        {
-          "name": "FUSO!",
-          "url": "https://open.spotify.com/artist/2nVbDbaNm0KhD8zfkTk6pq"
-        }
-      ],
-      "duration_ms": 192241,
-      "name": "LCD (feat. kouth)",
-      "url": "https://open.spotify.com/track/1pcSp1ZZxInmzkFRKSfosW"
-    },
-    {
-      "added_at": "2026-12-04 03:00:26",
-      "album": {
         "name": "ESTA\u00c7\u00c3O DO PRAZER",
         "url": "https://open.spotify.com/album/6AFXCGQQA2rwH76SjQnRQw"
       },
@@ -1067,6 +1043,30 @@
       "duration_ms": 171967,
       "name": "ESTA\u00c7\u00c3O DO PRAZER",
       "url": "https://open.spotify.com/track/63M7nKz9FoFp9xD1cBTIo5"
+    },
+    {
+      "added_at": "2026-12-04 03:00:26",
+      "album": {
+        "name": "LCD (feat. kouth)",
+        "url": "https://open.spotify.com/album/6kuLYNfd3FlBY5rTW9lfFq"
+      },
+      "artists": [
+        {
+          "name": "Mia Badgyal",
+          "url": "https://open.spotify.com/artist/4fEVOU30FExLu4AzdKtyqc"
+        },
+        {
+          "name": "kouth",
+          "url": "https://open.spotify.com/artist/2KMezb1S2TuirqGVavMXqY"
+        },
+        {
+          "name": "FUSO!",
+          "url": "https://open.spotify.com/artist/2nVbDbaNm0KhD8zfkTk6pq"
+        }
+      ],
+      "duration_ms": 192241,
+      "name": "LCD (feat. kouth)",
+      "url": "https://open.spotify.com/track/1pcSp1ZZxInmzkFRKSfosW"
     },
     {
       "added_at": "2026-12-04 03:00:26",

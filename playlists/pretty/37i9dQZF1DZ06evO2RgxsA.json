@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 94176,
+  "num_followers": 94172,
   "original_name": "This Is NOFX",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAADKkVv2rimKoHSz6wS6GzML",
+  "snapshot_id": "axNUAAAAAADGA5wjiGJk1P9d1F+5CDq7",
   "tracks": [
     {
       "added_at": null,
@@ -235,22 +235,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "40 Years Of Fuckin' Up: Soundtrack + Score",
-        "url": "https://open.spotify.com/album/5hM0luqn90CkruMS90At60"
-      },
-      "artists": [
-        {
-          "name": "NOFX",
-          "url": "https://open.spotify.com/artist/4S2yOnmsWW97dT87yVoaSZ"
-        }
-      ],
-      "duration_ms": 138980,
-      "name": "Drugs Are Good",
-      "url": "https://open.spotify.com/track/3J8aoFx1COnfJ9LpsKBPQu"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Pump Up The Valuum",
         "url": "https://open.spotify.com/album/37hvw6OVfRLktCmFcU9zHE"
       },
@@ -263,6 +247,22 @@
       "duration_ms": 178573,
       "name": "Dinosaurs Will Die",
       "url": "https://open.spotify.com/track/4kRDPODRnN9Cbyrcg9qTkE"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "40 Years Of Fuckin' Up: Soundtrack + Score",
+        "url": "https://open.spotify.com/album/5hM0luqn90CkruMS90At60"
+      },
+      "artists": [
+        {
+          "name": "NOFX",
+          "url": "https://open.spotify.com/artist/4S2yOnmsWW97dT87yVoaSZ"
+        }
+      ],
+      "duration_ms": 138980,
+      "name": "Drugs Are Good",
+      "url": "https://open.spotify.com/track/3J8aoFx1COnfJ9LpsKBPQu"
     },
     {
       "added_at": null,

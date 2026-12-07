@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-956 songs - 2 day 11 hr 28 min
+962 songs - 2 day 11 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -118,6 +118,7 @@
 | [Burn Me Down](https://open.spotify.com/track/1WiPosIib5cQZWwa2vFh5E) | [Freedom Junction](https://open.spotify.com/artist/1tGVFH6yCNB3swIorKj2vR) | [Burn](https://open.spotify.com/album/22HOkrHPhYuP8u795EOqPa) | 4:17 | 2026-11-07 |  |
 | [Burnt out at Both Ends](https://open.spotify.com/track/0gXhph7TmyXy5JZ7hx3dLn) | [Brandon Bing](https://open.spotify.com/artist/3iZ4FWTAjIRDhQI9El9dlR) | [Burnt out at Both Ends](https://open.spotify.com/album/2k7oR7hevllfXb8mA2f6q7) | 3:28 | 2026-08-09 | 2026-12-02 |
 | [By My Side](https://open.spotify.com/track/410EwZWjgOO7vk15oSTyRr) | [Flying Fox Has No Wheels](https://open.spotify.com/artist/0FWaMdWX9FH2aoFYSUN20q) | [Echoes of the Abyss](https://open.spotify.com/album/0FINLOEwedIO7rTZbHQBMR) | 3:41 | 2026-06-01 | 2026-06-18 |
+| [Bånn Gass Uten Sele \- 2024 Remastered Version](https://open.spotify.com/track/0vWQ7onpuODaJ00ho0RMOK) | [Broomwagon passengers](https://open.spotify.com/artist/1ZcwUetUaOaKNbCF4aJxgu) | [Ud På Hekkan](https://open.spotify.com/album/3XDe3UeW12YXaQWtIMNJ1b) | 3:49 | 2026-12-06 |  |
 | [Búsqueda](https://open.spotify.com/track/3omNsXHqJL3sg5Rj3Swwgw) | [Galaxia Ventura](https://open.spotify.com/artist/7CLTzydEhFbCSNaNPzGgu5) | [Un cambio](https://open.spotify.com/album/2JFhyiCmKYdr7R3vdQcr9e) | 3:05 | 2025-11-28 | 2025-12-17 |
 | [Call My Name](https://open.spotify.com/track/33xuhHhDgCVaEMHXHB9bd8) | [L'Orely & The Scarlett Band](https://open.spotify.com/artist/12aIeiS0nbNCcfRIJss29n) | [Ne doute pas](https://open.spotify.com/album/4rlD5iOOSof6wuxrihIsuW) | 3:40 | 2025-11-02 | 2025-12-17 |
 | [Call you back](https://open.spotify.com/track/3VXc89NGL6vON6uPmRkOcv) | [Musicismost](https://open.spotify.com/artist/1e9D47jZbnrgXSD9HlJSPK) | [Call you back](https://open.spotify.com/album/2MDW8YMzggu0z0mzr9vS09) | 3:07 | 2026-01-02 | 2026-03-18 |
@@ -539,6 +540,7 @@
 | [My Addiction](https://open.spotify.com/track/0wqjkhQYagTQOLqMippB3A) | [Skyl Panameraa](https://open.spotify.com/artist/0QW6dSzw0EqIIBQJrGq1Kd) | [My Addiction](https://open.spotify.com/album/0q1vkwrp4rCczBBWpVBI9E) | 2:38 | 2026-11-12 | 2026-12-02 |
 | [My Eyes](https://open.spotify.com/track/7LraNdEYQC2epPHZVczNNB) | [Immortal Foreigner](https://open.spotify.com/artist/7JgL2uyFVHWiE0bct43ytm) | [My Eyes](https://open.spotify.com/album/4UwUmhnznZq2b0aSbNONrj) | 3:46 | 2026-06-17 | 2026-06-25 |
 | [My Heart May Slumber](https://open.spotify.com/track/1w3RJfp1wHFN6pXur5QetN) | [Krumbukten](https://open.spotify.com/artist/5KOArh0yGsMaPLGiBgcNem) | [My Heart May Slumber](https://open.spotify.com/album/5KWLtqAuvkWI3DG8u90Zcp) | 5:50 | 2026-11-19 | 2026-12-02 |
+| [My light and salvation](https://open.spotify.com/track/060lKoXLKqXfnr1DSPpuS2) | [Faby Heavenly Rock](https://open.spotify.com/artist/6yYt5hgzgGJoHX0zzte2GW) | [My light and salvation](https://open.spotify.com/album/35KTBWOjg8EpbaUSBx8AAn) | 4:00 | 2026-12-06 |  |
 | [My Little House](https://open.spotify.com/track/6swSxpyjkBCXSHDIcKGwor) | [War Honey](https://open.spotify.com/artist/3SSgUv1E6o0261Z951v2Na) | [All You'll Ever Be Good For](https://open.spotify.com/album/3A7FpZAud1r50Gp5Z5Wcf4) | 4:58 | 2026-05-17 | 2026-05-26 |
 | [My Soul's on Fire](https://open.spotify.com/track/5MhRz3sZYA7I6qpWZEniLc) | [K W Hoffman](https://open.spotify.com/artist/11NQwwc952s3dgAPbR5VPD) | [My Soul's on Fire](https://open.spotify.com/album/3fWsuaMhkFulj7cdrACaae) | 2:32 | 2026-01-19 | 2026-03-18 |
 | [Mírame](https://open.spotify.com/track/7pXkPfL52nH0EFHQQR2uXL) | [Flores & Mcewen](https://open.spotify.com/artist/1qpP1qC1284dxZNqHwoGnp) | [Lucha](https://open.spotify.com/album/6YiYSdZZMLpnjlMwM4Ljm0) | 4:12 | 2026-03-14 | 2026-04-21 |
@@ -611,6 +613,7 @@
 | [Overcomplicated](https://open.spotify.com/track/3eLOJc6KBCDesldPeJdk7A) | [LUDIOSIS](https://open.spotify.com/artist/0clKpUY5LwTMTMRs9a3Gsp) | [Overcomplicated](https://open.spotify.com/album/5WRLyg0whosamP7wD8zX1E) | 4:30 | 2026-09-28 |  |
 | [Palmar Blues](https://open.spotify.com/track/29Erykx9p5c1XgmtsTZmFn) | [Alessandro Moleta](https://open.spotify.com/artist/2UgWckDms6glmwjJSs1Sa6), [Dionatan Martins](https://open.spotify.com/artist/5v8q3aC4tyLkW696GOb4Ze) | [Palmar Blues](https://open.spotify.com/album/6eSmOavkrhZwx4nVu4O0Qe) | 3:51 | 2026-09-07 | 2026-09-20 |
 | [Paneka](https://open.spotify.com/track/68A3DFapZmoaBpNGPlD34O) | [HAYZEDMOANA](https://open.spotify.com/artist/1kfhQKG9G8nk9n5d7SGCSp) | [Paneka](https://open.spotify.com/album/73YbZ2e7RkFicCdu0GASfF) | 2:16 | 2026-09-25 | 2026-12-02 |
+| [Panika](https://open.spotify.com/track/4unJXLelytmJhZNLrqKHfT) | [ScRapMan](https://open.spotify.com/artist/3La6vxZM6rVWndbrfWP5rb) | [Panika](https://open.spotify.com/album/6ciHfrC6onOD6NUjtvyw64) | 3:38 | 2026-12-06 |  |
 | [Paper Mache](https://open.spotify.com/track/49aASBTHzF8GhtqgOXSlfg) | [Katrina](https://open.spotify.com/artist/2hpCkArHzQ852NRLx6TG2o) | [Paper Mache](https://open.spotify.com/album/0sZw1vxa8YcDceWAnTqNS0) | 2:09 | 2025-11-30 | 2025-12-17 |
 | [Paralisia Do Sono](https://open.spotify.com/track/6IjUGACXqxZhz8ortWGDmU) | [The Jump Out Helicopters](https://open.spotify.com/artist/4XKjXT1OIFR3zVbEgZGmel) | [Entre O Sonho E O Acordado](https://open.spotify.com/album/0Twg6AtBwK1vS9lPVklpqI) | 2:39 | 2025-09-29 | 2025-12-17 |
 | [Parar respirar pensar y actuar](https://open.spotify.com/track/67E2Do4adYM1ynZRlLzbV5) | [Orlando Vitale](https://open.spotify.com/artist/2CQ4n8I7rMZiujKRFlQqZa) | [Parar respirar pensar y actuar](https://open.spotify.com/album/6WWPmTrcnyxbgAiLCstgsJ) | 5:00 | 2026-02-25 | 2026-03-18 |
@@ -900,6 +903,7 @@
 | [Warrior Chords"](https://open.spotify.com/track/4QfErx2XCCmGaONPiBxTLF) | [Armen Matevosyan](https://open.spotify.com/artist/65TwqYuEHIn9qyoI4DvSve) | [Warrior Chords"](https://open.spotify.com/album/6QZYjJl43YHX3sQjI0kxaO) | 5:12 | 2025-11-03 | 2025-12-17 |
 | [Wasting My Time](https://open.spotify.com/track/09b5kXOEsKtC42qD5AJNcA) | [Guest](https://open.spotify.com/artist/5F8rALP4C5MXmNeLgOtJ0t) | [Wasting My Time](https://open.spotify.com/album/0V4qWW8XqxvGrEFttE3Bus) | 2:52 | 2025-11-27 |  |
 | [We Always Lie](https://open.spotify.com/track/79fDWHvwxHnX64TWVuWqej) | [Tony Mecca](https://open.spotify.com/artist/3FEarLAYejR4vLifQcpiRb) | [Everyday Revolt](https://open.spotify.com/album/0rrZYzBjRlMdbTErbrkqdq) | 3:28 | 2025-12-24 | 2026-04-21 |
+| [We are failing](https://open.spotify.com/track/6h9spERjYjSqIBdlXqCBeB) | [Anthony Piovani](https://open.spotify.com/artist/4U5oTPksER3CTLowUepiNg) | [We are failing](https://open.spotify.com/album/3cD88wxbukQmQfrguQCRTI) | 3:33 | 2026-12-06 |  |
 | [We Won't Give Up](https://open.spotify.com/track/70vQpsO2KA4kqb0NjH5bTB) | [WakeUpCall](https://open.spotify.com/artist/3Gcd8bWz8E9Kwmk0DgESve) | [We Won't Give Up](https://open.spotify.com/album/4bXOvsrSBqb61C2WQuiCFt) | 3:51 | 2026-11-22 |  |
 | [We're OK](https://open.spotify.com/track/6Jhxaci8qh03EBM56A9lr4) | [The Vandal Elite](https://open.spotify.com/artist/4Pe0o6D1qEFWwtTP6vZN4a) | [...and here I slip.](https://open.spotify.com/album/22KyIH6kuAlLPUKfxuyrA0) | 3:42 | 2026-07-02 | 2026-12-02 |
 | [Weather Girl](https://open.spotify.com/track/34ZINOLIRBp9QHgaHzkeim) | [Jesse Matthew Long](https://open.spotify.com/artist/38vER1abYC7JkSKCvqsFRW) | [Weather Girl](https://open.spotify.com/album/2yFaAJl3gkiA7hTB6EHDGx) | 3:14 | 2026-05-31 | 2026-06-18 |
@@ -942,6 +946,7 @@
 | [Writings on the Wall](https://open.spotify.com/track/2VhzXO9b32pNU31Mdyp5PK) | [Coyote Crunch](https://open.spotify.com/artist/3eOqf23jG1UGhZb7oQSbm3) | [Writings on the Wall](https://open.spotify.com/album/57UsFyMrHu97seIZ3Z2q4z) | 4:59 | 2026-11-12 | 2026-12-02 |
 | [XOXO \(Ex oh, Ex ow!\)](https://open.spotify.com/track/4P1CmDbce9sBKsuEx2SBF4) | [Lord Sebastian](https://open.spotify.com/artist/06ADavaxngMDpbcRPXHBvm) | [XOXO \(Ex oh, Ex ow!\)](https://open.spotify.com/album/7KjY597wS0kTiC4TucLvop) | 3:08 | 2026-03-25 | 2026-04-21 |
 | [Ya sev Ya öldür](https://open.spotify.com/track/6OXW8XDKT53BLfcARq7U7F) | [Yürümeyen Merdiven](https://open.spotify.com/artist/5qxtKwjihWyBWuy7Tjs3ue) | [Ya sev Ya öldür](https://open.spotify.com/album/2eSYlzWMaj9KoZfDc2eqOx) | 3:00 | 2025-11-23 | 2025-12-17 |
+| [Yaşam Perdesi](https://open.spotify.com/track/2EJRxrjnKcZdsLZAOhLJjl) | [Ezgi Beyaz](https://open.spotify.com/artist/30u3kgfKIsog5Yeddrz8DB) | [Yaşam Perdesi](https://open.spotify.com/album/3jysc58Ynzd9kqBzc69DER) | 3:02 | 2026-12-06 |  |
 | [You Don't Believe Me](https://open.spotify.com/track/2b0rWXHdn6ooRui4dlFiBJ) | [Jibb Valley](https://open.spotify.com/artist/4QAMcP1l4n3nw5vuXXTNUe) | [Jukebox \(Deluxe Cut\)](https://open.spotify.com/album/0nSvLUSCx70FpkKq8ps9AW) | 3:01 | 2026-01-10 | 2026-03-18 |
 | [You don't know](https://open.spotify.com/track/0hyUxPdMK2EEgcB0zkykPX) | [Artaco](https://open.spotify.com/artist/04z5ZpKO2fzEgPaHZSK0yw) | [You don't know](https://open.spotify.com/album/3E9BfZrOVh8eTTU2TSUll8) | 5:13 | 2026-05-10 | 2026-05-26 |
 | [You I Love the Most](https://open.spotify.com/track/549UkDfx95rT3K290ftqjc) | [Ugochill](https://open.spotify.com/artist/1kOGUspiJr2BQ7HMDQdTRw) | [You I Love the Most](https://open.spotify.com/album/5PHKzoIa6kH5W9zsx7GfRq) | 5:51 | 2025-11-22 |  |
@@ -963,6 +968,7 @@
 | [Золотом](https://open.spotify.com/track/5WvI8UliUjXmDLudsTwxlN) | [Маша Яблокова](https://open.spotify.com/artist/4sB4FO6pJwDMBwRJC8ntrq) | [Золотом](https://open.spotify.com/album/0Yc22TF8FZ8r8IqtG98LRM) | 3:53 | 2026-04-06 | 2026-04-21 |
 | [Магеллани](https://open.spotify.com/track/0vzLHz2n2BNjmO8LYQqmdL) | [Ретровай](https://open.spotify.com/artist/1CtJwth1WytrNQOo5DItA1) | [Магеллани](https://open.spotify.com/album/7djdPXZ65EKCdl1r1idR3a) | 2:15 | 2025-09-28 | 2025-12-17 |
 | [Чёрный корвет](https://open.spotify.com/track/5o0IWfBaNiVpiA9NGdxkq7) | [Aleks Qt](https://open.spotify.com/artist/29OA00wnsr71wqUiL3dzD1) | [Чёрный корвет](https://open.spotify.com/album/1k4vR9gRobAO2Cofs6mvDQ) | 3:38 | 2026-03-03 | 2026-03-18 |
+| [クロスドライブ](https://open.spotify.com/track/6y5wWoR1Mip8sYYHafd1B5) | [Mothership](https://open.spotify.com/artist/5gUFa7DzvlfNwLHO3eFqtr) | [クロスドライブ](https://open.spotify.com/album/3UKTOGvCLLvUmSKPRjL6aa) | 3:52 | 2026-12-06 |  |
 | [黒い瞳](https://open.spotify.com/track/0kRBxEWCvP3ojqVpVj7OAw) | [HIROYA UEYAMA](https://open.spotify.com/artist/4BDqh1UDKOGQjmSmA4syBC) | [黒い瞳](https://open.spotify.com/album/7ghaV4RaYNMsvb5acwHy7c) | 3:33 | 2025-09-29 | 2025-12-17 |
 
 \*This playlist was first scraped on 2025-11-19. Prior content cannot be recovered.

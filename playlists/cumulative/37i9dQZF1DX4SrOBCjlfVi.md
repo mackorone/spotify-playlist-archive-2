@@ -4,7 +4,7 @@
 
 > All the New Joints featuring 2 Chainz, Don Toliver, Sexyy Red and more!
 
-11,633 songs - 22 day 5 hr 17 min
+11,634 songs - 22 day 5 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -10405,6 +10405,7 @@
 | [Together Forever \(Big Sean & The Alchemist\)](https://open.spotify.com/track/38W7Dc1FqHiYgqWpoxrBd1) | [Big Sean](https://open.spotify.com/artist/0c173mlxpT3dSFRgMO8XPh), [The Alchemist](https://open.spotify.com/artist/0eVyjRhzZKke2KFYTcDkeu) | [Together Forever](https://open.spotify.com/album/0DpxvSIe0g2ccOTo6Poiu0) | 3:01 | 2024-08-16 | 2024-08-24 |
 | [Told Ya](https://open.spotify.com/track/315z94HWFxprz0cqLv8oiD) | [Lil Tjay](https://open.spotify.com/artist/6jGMq4yGs7aQzuGsMgVgZR) | [Told Ya](https://open.spotify.com/album/6sPmFdZn1p92RnXJYamKtz) | 2:48 | 2024-01-12 | 2024-01-20 |
 | [Told You So](https://open.spotify.com/track/54bsVatH4Bmlu6H1RF7WJq) | [Benny The Butcher](https://open.spotify.com/artist/5Matrg5du62bXwer29cU5T), [Mike WiLL Made\-It](https://open.spotify.com/artist/0NWbwDZY1VkRqFafuQm6wk) | [Summertime Butch 2](https://open.spotify.com/album/15Coiav9QHvI7TRvfouPXn) | 2:37 | 2025-07-18 | 2025-07-26 |
+| [TOM FOOLERY](https://open.spotify.com/track/0WSub8JQPFrNcYdynDEQ5s) | [Roc Marciano](https://open.spotify.com/artist/5X0V59ipZnbvnubW0rQVri) | [Mount Marci II](https://open.spotify.com/album/6dLmRm5KzyuMaFSUjEUWwE) | 3:17 | 2026-12-04 |  |
 | [Tombstone](https://open.spotify.com/track/1QDwApTLs6ulqaCxzDrdTg) | [Cae Cartier](https://open.spotify.com/artist/1ynSbjcRtqlVYJwYwnE3KD) | [Tombstone](https://open.spotify.com/album/23CjTiqWCFpYJXMJxtsgAj) | 1:44 | 2023-11-17 | 2023-11-25 |
 | [Tomorrow](https://open.spotify.com/track/2RkyV0KXNLstEKn2qb1KZ6) | [GloRilla](https://open.spotify.com/artist/2qoQgPAilErOKCwE2Y8wOG), [CMG The Label](https://open.spotify.com/artist/3rO1KMi81CCLjSjkImNtrA) | [Gangsta Art](https://open.spotify.com/album/0mX7631qrFwwcnuRzuPpWU) | 1:53 | 2022-07-15 | 2022-07-30 |
 | [Tomorrow 2 \(with Cardi B\)](https://open.spotify.com/track/7KXVIAuw3m2hxZanrpSXS3) | [GloRilla](https://open.spotify.com/artist/2qoQgPAilErOKCwE2Y8wOG), [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [Tomorrow 2 \(with Cardi B\)](https://open.spotify.com/album/5o1xUBd8aM7qFhjlBXiIpb) | 3:29 | 2022-09-23 | 2022-10-01 |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 788,
+  "num_followers": 789,
   "original_name": "This Is Jae Stephens",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAADBXTFRngqNzyCXIZZzmIQU",
+  "snapshot_id": "axNUAAAAAAAeEwwDr/Zgtg48ec1EyQro",
   "tracks": [
     {
       "added_at": null,
@@ -36,9 +36,9 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 164373,
-      "name": "No One Knows My Name",
-      "url": "https://open.spotify.com/track/2ZE9yg4LKGXSh6NjbLQlCj"
+      "duration_ms": 169093,
+      "name": "Expensive & Difficult",
+      "url": "https://open.spotify.com/track/5M2AlK2QmQEgWbtGjj0epX"
     },
     {
       "added_at": null,
@@ -108,9 +108,9 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 169093,
-      "name": "Expensive & Difficult",
-      "url": "https://open.spotify.com/track/5M2AlK2QmQEgWbtGjj0epX"
+      "duration_ms": 164373,
+      "name": "No One Knows My Name",
+      "url": "https://open.spotify.com/track/2ZE9yg4LKGXSh6NjbLQlCj"
     },
     {
       "added_at": null,
@@ -499,8 +499,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Long Way to Go",
-        "url": "https://open.spotify.com/album/51X4XGeOfWa4B2oC84tXxw"
+        "name": "Every Time",
+        "url": "https://open.spotify.com/album/0kqpfZCDG8NhePJQMhbiFd"
       },
       "artists": [
         {
@@ -508,9 +508,9 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 198000,
-      "name": "Long Way to Go",
-      "url": "https://open.spotify.com/track/5QamNCps8nwxRYVM7WMFXz"
+      "duration_ms": 216750,
+      "name": "Every Time",
+      "url": "https://open.spotify.com/track/6NbQqHnfEcAHBPur9IckVL"
     },
     {
       "added_at": null,
@@ -531,8 +531,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Every Time",
-        "url": "https://open.spotify.com/album/0kqpfZCDG8NhePJQMhbiFd"
+        "name": "Long Way to Go",
+        "url": "https://open.spotify.com/album/51X4XGeOfWa4B2oC84tXxw"
       },
       "artists": [
         {
@@ -540,9 +540,9 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 216750,
-      "name": "Every Time",
-      "url": "https://open.spotify.com/track/6NbQqHnfEcAHBPur9IckVL"
+      "duration_ms": 198000,
+      "name": "Long Way to Go",
+      "url": "https://open.spotify.com/track/5QamNCps8nwxRYVM7WMFXz"
     },
     {
       "added_at": null,

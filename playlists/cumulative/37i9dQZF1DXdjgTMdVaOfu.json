@@ -52,7 +52,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 159895,
       "name": "AIYOU",
       "url": "https://open.spotify.com/track/0jjygW2mhgfVT8OOgEyp7U"
@@ -1382,7 +1382,7 @@
       ],
       "date_added": "2024-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 64440,
       "name": "\u30a2\u30cb\u30e1\u300e\u85ac\u5c4b\u306e\u3072\u3068\u308a\u3054\u3068\u300f\u732b\u732b\u304b\u3089\u306e\u30b9\u30da\u30b7\u30e3\u30eb\u30e1\u30c3\u30bb\u30fc\u30b8",
       "url": "https://open.spotify.com/track/3lK8E489nFS4RXiNOVZy0m"
@@ -2367,6 +2367,24 @@
     },
     {
       "album": {
+        "name": "\u732b\u732b\u3068\u58ec\u6c0f\u304b\u3089\u306e\u30b9\u30da\u30b7\u30e3\u30eb\u30e1\u30c3\u30bb\u30fc\u30b8",
+        "url": "https://open.spotify.com/album/3LHj1Zc1ddV8ZtKIiefJes"
+      },
+      "artists": [
+        {
+          "name": "\u30a2\u30cb\u30e1\u300e\u85ac\u5c4b\u306e\u3072\u3068\u308a\u3054\u3068\u300f",
+          "url": "https://open.spotify.com/artist/7xLir1K2HcRK1VuNRa2B8k"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 56576,
+      "name": "\u732b\u732b\u3068\u58ec\u6c0f\u304b\u3089\u306e\u30b9\u30da\u30b7\u30e3\u30eb\u30e1\u30c3\u30bb\u30fc\u30b8",
+      "url": "https://open.spotify.com/track/0bE2Q3CnLUKxjDHM5m32J0"
+    },
+    {
+      "album": {
         "name": "TV \u30a2\u30cb\u30e1\u300e\u85ac\u5c4b\u306e\u3072\u3068\u308a\u3054\u3068\u300f\u30aa\u30ea\u30b8\u30ca\u30eb\u30fb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af",
         "url": "https://open.spotify.com/album/6utElTF1j52LIcoXCeISWZ"
       },
@@ -2988,7 +3006,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 238398,
       "name": "\u96f2\u3092\u629c\u3051\u98a8\u4e0b\u3078\u79c1\u3060\u3051",
       "url": "https://open.spotify.com/track/19XtWJTyMKMfLYUec3FlHx"

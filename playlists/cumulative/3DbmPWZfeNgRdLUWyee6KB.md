@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,776 songs - 4 day 7 hr 51 min
+1,777 songs - 4 day 7 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -578,6 +578,7 @@
 | [Grace is Gone](https://open.spotify.com/track/5QyGhIs60QO3KOVMv7X54y) | [Austin\-Tucker](https://open.spotify.com/artist/2872bA5szcRoCBEQSlpWhq) | [Grace is Gone](https://open.spotify.com/album/6NJPxxjLZ1gD0zNOQbKcbN) | 4:13 | 2026-04-22 | 2026-06-05 |
 | [Grace Kept Me Alive](https://open.spotify.com/track/4vgBxU5BQN8P53ajW3sMUM) | [Samson Myles](https://open.spotify.com/artist/2yS5UiHfWV5fjXxOlmtfJ1) | [Grace Kept Me Alive](https://open.spotify.com/album/4toq5mb4vBjICafu4bc10T) | 4:36 | 2026-07-14 | 2026-08-10 |
 | [Grace Under Fire](https://open.spotify.com/track/6qDrIGQ2SEcdHx0H8DCrf9) | [001 BEST](https://open.spotify.com/artist/6TRNSImrwuzqY01nZHXiSn) | [I Keep Standing Above the Clouds](https://open.spotify.com/album/0qIKPUfjZ7EJ1d8G7URaZc) | 3:10 | 2026-04-17 | 2026-05-14 |
+| [Green Lizard](https://open.spotify.com/track/4O6QxUZLRkAeR00fJrV9eS) | [The Falls](https://open.spotify.com/artist/64VoUwM0Ui5gXHMrzOPOgA) | [Green Lizard](https://open.spotify.com/album/0SLMXFoKnuBVG47xaPNMw7) | 4:43 | 2026-12-06 |  |
 | [Grimace](https://open.spotify.com/track/3pFjbYvfUjlMUyJp0ZUujd) | [Chronic Dream](https://open.spotify.com/artist/5DrfeL7Xz1eERHtX009WIk), [April Afternoon](https://open.spotify.com/artist/6gZQ5pWQx9xVEAMVw2SgXk) | [Grimace](https://open.spotify.com/album/7tdnalF3opTyGCF1Uqp6UA) | 3:38 | 2026-10-03 | 2026-11-12 |
 | [Görmeseydim](https://open.spotify.com/track/3e0L8kr4FZusJbyTnufoly) | [Sefa Gümüştakım](https://open.spotify.com/artist/68pWu4Vj6PfXu7B2qYCavq) | [Görmeseydim](https://open.spotify.com/album/55pul9AWZslDTdcAduIu1u) | 2:37 | 2026-01-20 | 2026-02-20 |
 | [Gün Biter, Ben Kalırım](https://open.spotify.com/track/2vChW4N73yZKa0DFcWLasV) | [Smile Dawn](https://open.spotify.com/artist/6AyJiWjRpLlU9bqvkRJaHG) | [Gün Biter, Ben Kalırım](https://open.spotify.com/album/2bPkXV3EfkGm96bbgjnzXI) | 4:48 | 2026-09-29 | 2026-11-12 |

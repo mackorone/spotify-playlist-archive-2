@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 62693,
+  "num_followers": 62690,
   "original_name": "This Is Joan Jett & the Blackhearts",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAAD1GRXJXuKbWOCAScVhZnpF",
+  "snapshot_id": "axNUAAAAAADPFtudJW6QyxgBZZUF+/+F",
   "tracks": [
     {
       "added_at": null,
@@ -207,22 +207,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Love Is All Around",
-        "url": "https://open.spotify.com/album/4gupToLDb6Q3wV8QUsxeeM"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 143640,
-      "name": "Love Is All Around",
-      "url": "https://open.spotify.com/track/6XnxqKeKxH9yl5VnDfKnjV"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "I Love Rock 'N' Roll (Expanded Edition)",
         "url": "https://open.spotify.com/album/1MYPH5YMxk1auN13mcfLvh"
       },
@@ -235,6 +219,22 @@
       "duration_ms": 137733,
       "name": "Summertime Blues",
       "url": "https://open.spotify.com/track/1OIzOgLigIHNqWmVvIx6QB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Love Is All Around",
+        "url": "https://open.spotify.com/album/4gupToLDb6Q3wV8QUsxeeM"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 143640,
+      "name": "Love Is All Around",
+      "url": "https://open.spotify.com/track/6XnxqKeKxH9yl5VnDfKnjV"
     },
     {
       "added_at": null,
@@ -275,22 +275,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Season of the Witch (From the Netflix Series The Sons of Sam: A Descent Into Darkness)",
-        "url": "https://open.spotify.com/album/1p3KuU8VZEjN6t9jcl0ccl"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 302760,
-      "name": "Season of the Witch - From the Netflix Series The Sons of Sam: A Descent Into Darkness",
-      "url": "https://open.spotify.com/track/4hioZPeQC25oPzJvmP2mMY"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "I Love Rock 'N' Roll (Expanded Edition)",
         "url": "https://open.spotify.com/album/1MYPH5YMxk1auN13mcfLvh"
       },
@@ -303,6 +287,22 @@
       "duration_ms": 148520,
       "name": "(I'm Gonna) Run Away",
       "url": "https://open.spotify.com/track/5xa98AOYx4nY4yj0MF9AFX"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Season of the Witch (From the Netflix Series The Sons of Sam: A Descent Into Darkness)",
+        "url": "https://open.spotify.com/album/1p3KuU8VZEjN6t9jcl0ccl"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 302760,
+      "name": "Season of the Witch - From the Netflix Series The Sons of Sam: A Descent Into Darkness",
+      "url": "https://open.spotify.com/track/4hioZPeQC25oPzJvmP2mMY"
     },
     {
       "added_at": null,
@@ -339,22 +339,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "I Love Rock 'N Roll (The Shadow Album)",
-        "url": "https://open.spotify.com/album/0fA7sVTuXoORUQXeAPPNA7"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 159023,
-      "name": "Be Straight - Shadow Album Version",
-      "url": "https://open.spotify.com/track/2g2JRavaY9302oDa7TXaLa"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "I Love Rock 'N' Roll (Expanded Edition)",
         "url": "https://open.spotify.com/album/1MYPH5YMxk1auN13mcfLvh"
       },
@@ -367,6 +351,22 @@
       "duration_ms": 174146,
       "name": "Victim of Circumstance",
       "url": "https://open.spotify.com/track/1xLQkXYNUY4sequtLRmGYD"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "I Love Rock 'N Roll (The Shadow Album)",
+        "url": "https://open.spotify.com/album/0fA7sVTuXoORUQXeAPPNA7"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 159023,
+      "name": "Be Straight - Shadow Album Version",
+      "url": "https://open.spotify.com/track/2g2JRavaY9302oDa7TXaLa"
     },
     {
       "added_at": null,
@@ -407,22 +407,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "I Love Rock 'N Roll (The Shadow Album)",
-        "url": "https://open.spotify.com/album/0fA7sVTuXoORUQXeAPPNA7"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 219753,
-      "name": "You're Too Possessive - Shadow Album Version",
-      "url": "https://open.spotify.com/track/08IQvjiqabLSgYgsyDGVLJ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "I Love Rock 'N' Roll (Expanded Edition)",
         "url": "https://open.spotify.com/album/1MYPH5YMxk1auN13mcfLvh"
       },
@@ -435,6 +419,22 @@
       "duration_ms": 187560,
       "name": "Love Is Pain",
       "url": "https://open.spotify.com/track/7s8dkp8b8cKKRuq1Q4ENcp"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "I Love Rock 'N Roll (The Shadow Album)",
+        "url": "https://open.spotify.com/album/0fA7sVTuXoORUQXeAPPNA7"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 219753,
+      "name": "You're Too Possessive - Shadow Album Version",
+      "url": "https://open.spotify.com/track/08IQvjiqabLSgYgsyDGVLJ"
     },
     {
       "added_at": null,
@@ -471,22 +471,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "I Love Rock 'N Roll (The Shadow Album)",
-        "url": "https://open.spotify.com/album/0fA7sVTuXoORUQXeAPPNA7"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 261574,
-      "name": "Wait for Me - Shadow Album Version",
-      "url": "https://open.spotify.com/track/5KSXmK0e0jWp4LLaO6xYhk"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "First Sessions",
         "url": "https://open.spotify.com/album/7i1OFBJxdffF2n51eE8DWv"
       },
@@ -499,6 +483,22 @@
       "duration_ms": 161066,
       "name": "I Want You",
       "url": "https://open.spotify.com/track/3k3HYJsn50Gq3dEwD43tA1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "I Love Rock 'N Roll (The Shadow Album)",
+        "url": "https://open.spotify.com/album/0fA7sVTuXoORUQXeAPPNA7"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 261574,
+      "name": "Wait for Me - Shadow Album Version",
+      "url": "https://open.spotify.com/track/5KSXmK0e0jWp4LLaO6xYhk"
     },
     {
       "added_at": null,
@@ -631,22 +631,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dr. Demento Covered In Punk",
-        "url": "https://open.spotify.com/album/2uGft4b3hT4lbPEeg89wh3"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 234795,
-      "name": "Science Fiction/Double Feature",
-      "url": "https://open.spotify.com/track/4Ox0knu2d0pShadIkPIjeh"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Hit List",
         "url": "https://open.spotify.com/album/1RjBf95Z4ltd5TMMlZZeZV"
       },
@@ -663,22 +647,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Album (Expanded Edition)",
-        "url": "https://open.spotify.com/album/4LbWRk6NSbB7XvyXGKvgas"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 182800,
-      "name": "I Love Playin' With Fire",
-      "url": "https://open.spotify.com/track/3umY8W04g6IleknmXNEPVV"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Flashback",
         "url": "https://open.spotify.com/album/0VuwTQocDzfql2T14ARdHL"
       },
@@ -691,6 +659,38 @@
       "duration_ms": 250573,
       "name": "Rebel, Rebel",
       "url": "https://open.spotify.com/track/0aMC6R5oEtQuhbxJuUQtSq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Dr. Demento Covered In Punk",
+        "url": "https://open.spotify.com/album/2uGft4b3hT4lbPEeg89wh3"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 234795,
+      "name": "Science Fiction/Double Feature",
+      "url": "https://open.spotify.com/track/4Ox0knu2d0pShadIkPIjeh"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Album (Expanded Edition)",
+        "url": "https://open.spotify.com/album/4LbWRk6NSbB7XvyXGKvgas"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 182800,
+      "name": "I Love Playin' With Fire",
+      "url": "https://open.spotify.com/track/3umY8W04g6IleknmXNEPVV"
     },
     {
       "added_at": null,
@@ -743,42 +743,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Fake Friends",
-        "url": "https://open.spotify.com/album/6mEhhqIxasWb9MAc2thrPR"
-      },
-      "artists": [
-        {
-          "name": "L7",
-          "url": "https://open.spotify.com/artist/2zMQOJ4Cyl4BYbw6WqaO3h"
-        },
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 188880,
-      "name": "Fake Friends (feat. Joan Jett)",
-      "url": "https://open.spotify.com/track/7l24L0JxuMCU14BJk5rTPS"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Flashback",
-        "url": "https://open.spotify.com/album/0VuwTQocDzfql2T14ARdHL"
-      },
-      "artists": [
-        {
-          "name": "Joan Jett & the Blackhearts",
-          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
-        }
-      ],
-      "duration_ms": 215440,
-      "name": "Activity Grrrl",
-      "url": "https://open.spotify.com/track/2AcF2eTslhoR8ktNt03rlc"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Essentials",
         "url": "https://open.spotify.com/album/6OcJjMjfTSTQs7j5JpgNNf"
       },
@@ -807,6 +771,42 @@
       "duration_ms": 213666,
       "name": "Roadrunner",
       "url": "https://open.spotify.com/track/14422jQTovCSyqhd1Q7StC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Flashback",
+        "url": "https://open.spotify.com/album/0VuwTQocDzfql2T14ARdHL"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 215440,
+      "name": "Activity Grrrl",
+      "url": "https://open.spotify.com/track/2AcF2eTslhoR8ktNt03rlc"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Fake Friends",
+        "url": "https://open.spotify.com/album/6mEhhqIxasWb9MAc2thrPR"
+      },
+      "artists": [
+        {
+          "name": "L7",
+          "url": "https://open.spotify.com/artist/2zMQOJ4Cyl4BYbw6WqaO3h"
+        },
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "duration_ms": 188880,
+      "name": "Fake Friends (feat. Joan Jett)",
+      "url": "https://open.spotify.com/track/7l24L0JxuMCU14BJk5rTPS"
     },
     {
       "added_at": null,

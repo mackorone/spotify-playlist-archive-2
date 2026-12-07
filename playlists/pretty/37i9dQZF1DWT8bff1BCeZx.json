@@ -1,6 +1,6 @@
 {
   "description": "African Praise music taking you all the way up!",
-  "num_followers": 27550,
+  "num_followers": 27558,
   "original_name": "Higher",
   "owner": {
     "name": "Spotify",
@@ -587,8 +587,8 @@
     {
       "added_at": "2026-09-25 00:01:16",
       "album": {
-        "name": "Already Loved",
-        "url": "https://open.spotify.com/album/0s3raoXRQiFVnnUDZ7H9oP"
+        "name": "Ayaya",
+        "url": "https://open.spotify.com/album/5txYtOz5OSkeGelJHLffWs"
       },
       "artists": [
         {
@@ -596,13 +596,17 @@
           "url": "https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT"
         },
         {
-          "name": "Johnny Drille",
-          "url": "https://open.spotify.com/artist/4f8vvLN5Rt3WszqOqVR9e9"
+          "name": "Teninlanimi",
+          "url": "https://open.spotify.com/artist/3v1jjJ9WiMfU0BO3IcsWBJ"
+        },
+        {
+          "name": "Oneskript",
+          "url": "https://open.spotify.com/artist/5KDGw9OX1CI7VirkAANWlE"
         }
       ],
-      "duration_ms": 226605,
-      "name": "Already Loved",
-      "url": "https://open.spotify.com/track/1eQcRsCGoDTiRmTLPzPbae"
+      "duration_ms": 224897,
+      "name": "Ayaya",
+      "url": "https://open.spotify.com/track/1L1TEAUIblOiW7MSkjZQFO"
     },
     {
       "added_at": "2026-09-25 00:01:16",
@@ -683,8 +687,8 @@
     {
       "added_at": "2026-09-25 00:01:16",
       "album": {
-        "name": "Ayaya",
-        "url": "https://open.spotify.com/album/5txYtOz5OSkeGelJHLffWs"
+        "name": "Already Loved",
+        "url": "https://open.spotify.com/album/0s3raoXRQiFVnnUDZ7H9oP"
       },
       "artists": [
         {
@@ -692,17 +696,13 @@
           "url": "https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT"
         },
         {
-          "name": "Teninlanimi",
-          "url": "https://open.spotify.com/artist/3v1jjJ9WiMfU0BO3IcsWBJ"
-        },
-        {
-          "name": "Oneskript",
-          "url": "https://open.spotify.com/artist/5KDGw9OX1CI7VirkAANWlE"
+          "name": "Johnny Drille",
+          "url": "https://open.spotify.com/artist/4f8vvLN5Rt3WszqOqVR9e9"
         }
       ],
-      "duration_ms": 224897,
-      "name": "Ayaya",
-      "url": "https://open.spotify.com/track/1L1TEAUIblOiW7MSkjZQFO"
+      "duration_ms": 226605,
+      "name": "Already Loved",
+      "url": "https://open.spotify.com/track/1eQcRsCGoDTiRmTLPzPbae"
     },
     {
       "added_at": "2026-08-28 00:01:39",
@@ -833,22 +833,6 @@
       "url": "https://open.spotify.com/track/75z0PDyGgrN4VCkU2xiNvV"
     },
     {
-      "added_at": "2026-10-30 00:01:07",
-      "album": {
-        "name": "Sofri Sofri",
-        "url": "https://open.spotify.com/album/07hSwtYeFxIzQj8MshWTFa"
-      },
-      "artists": [
-        {
-          "name": "nina shezz",
-          "url": "https://open.spotify.com/artist/3Ikru0a7ptudLEI5kBRdw8"
-        }
-      ],
-      "duration_ms": 130485,
-      "name": "Sofri Sofri",
-      "url": "https://open.spotify.com/track/5NcrAC3Wf8XdSwRGwSFzrd"
-    },
-    {
       "added_at": "2026-11-20 00:01:48",
       "album": {
         "name": "TENKI (Remix)",
@@ -877,20 +861,36 @@
       "url": "https://open.spotify.com/track/1WMk0lkidxPEoKGTzUhFaM"
     },
     {
-      "added_at": "2026-10-23 00:01:22",
+      "added_at": "2026-10-30 00:01:07",
       "album": {
-        "name": "Obuliwo",
-        "url": "https://open.spotify.com/album/0YDd5KDb9XgMCkbWLbk6Wi"
+        "name": "Sofri Sofri",
+        "url": "https://open.spotify.com/album/07hSwtYeFxIzQj8MshWTFa"
       },
       "artists": [
         {
-          "name": "Emec King",
-          "url": "https://open.spotify.com/artist/22hhNlyJtjk82HXmlCBYRs"
+          "name": "nina shezz",
+          "url": "https://open.spotify.com/artist/3Ikru0a7ptudLEI5kBRdw8"
         }
       ],
-      "duration_ms": 200071,
-      "name": "Obuliwo",
-      "url": "https://open.spotify.com/track/5p77UmBB635OCmdIJsTzi0"
+      "duration_ms": 130485,
+      "name": "Sofri Sofri",
+      "url": "https://open.spotify.com/track/5NcrAC3Wf8XdSwRGwSFzrd"
+    },
+    {
+      "added_at": "2026-11-06 00:02:01",
+      "album": {
+        "name": "Awesome Odogwu",
+        "url": "https://open.spotify.com/album/3Q0g7cpzO4rvebRQISXvlj"
+      },
+      "artists": [
+        {
+          "name": "Frank Edwards",
+          "url": "https://open.spotify.com/artist/5gOBGZay8Nt5orlQI8UDDg"
+        }
+      ],
+      "duration_ms": 230637,
+      "name": "Awesome Odogwu",
+      "url": "https://open.spotify.com/track/2NEeaRmgR4mLNO3lKJNY1Y"
     },
     {
       "added_at": "2026-10-30 00:01:07",
@@ -911,22 +911,6 @@
     {
       "added_at": "2026-11-06 00:02:01",
       "album": {
-        "name": "Awesome Odogwu",
-        "url": "https://open.spotify.com/album/3Q0g7cpzO4rvebRQISXvlj"
-      },
-      "artists": [
-        {
-          "name": "Frank Edwards",
-          "url": "https://open.spotify.com/artist/5gOBGZay8Nt5orlQI8UDDg"
-        }
-      ],
-      "duration_ms": 230637,
-      "name": "Awesome Odogwu",
-      "url": "https://open.spotify.com/track/2NEeaRmgR4mLNO3lKJNY1Y"
-    },
-    {
-      "added_at": "2026-11-06 00:02:01",
-      "album": {
         "name": "The God I Serve",
         "url": "https://open.spotify.com/album/6lYK1Usmuz5UduUmEeAAT0"
       },
@@ -943,6 +927,22 @@
       "duration_ms": 219565,
       "name": "The God I Serve",
       "url": "https://open.spotify.com/track/2l5XjV9XFznKawVv6a85RD"
+    },
+    {
+      "added_at": "2026-10-23 00:01:22",
+      "album": {
+        "name": "Obuliwo",
+        "url": "https://open.spotify.com/album/0YDd5KDb9XgMCkbWLbk6Wi"
+      },
+      "artists": [
+        {
+          "name": "Emec King",
+          "url": "https://open.spotify.com/artist/22hhNlyJtjk82HXmlCBYRs"
+        }
+      ],
+      "duration_ms": 200071,
+      "name": "Obuliwo",
+      "url": "https://open.spotify.com/track/5p77UmBB635OCmdIJsTzi0"
     },
     {
       "added_at": "2026-11-27 00:01:31",
@@ -1129,6 +1129,26 @@
       "url": "https://open.spotify.com/track/0DVZEuscIw7Gqma9h5fXGt"
     },
     {
+      "added_at": "2026-11-20 00:01:48",
+      "album": {
+        "name": "Thank You (Psalm 7:17)",
+        "url": "https://open.spotify.com/album/2mecqM2S9BeBMbKdPLLSeP"
+      },
+      "artists": [
+        {
+          "name": "Moses Joshua",
+          "url": "https://open.spotify.com/artist/3yoj6wF76XFEYRLi3EDTA8"
+        },
+        {
+          "name": "Daniel Ojo",
+          "url": "https://open.spotify.com/artist/7C8rUwAKMYgQifAuQGNS7r"
+        }
+      ],
+      "duration_ms": 244137,
+      "name": "Thank You (Psalm 7:17)",
+      "url": "https://open.spotify.com/track/7zCdoLDBEmdgkrYc4rAkHY"
+    },
+    {
       "added_at": "2026-09-25 00:01:16",
       "album": {
         "name": "You Are Worthy (Live)",
@@ -1151,6 +1171,26 @@
     {
       "added_at": "2026-10-16 00:01:42",
       "album": {
+        "name": "Daddy Daddy",
+        "url": "https://open.spotify.com/album/0kS3UiWkW6JLRdsrm3FoAm"
+      },
+      "artists": [
+        {
+          "name": "Amichael Genre",
+          "url": "https://open.spotify.com/artist/7H7H3UJWKu4ZG4skm9R8MW"
+        },
+        {
+          "name": "Sound Of Salem",
+          "url": "https://open.spotify.com/artist/4wXOaCc4CN80m9xcjkmL6I"
+        }
+      ],
+      "duration_ms": 180036,
+      "name": "Daddy Daddy",
+      "url": "https://open.spotify.com/track/4DPK7ei1j8yglj2trKZKRt"
+    },
+    {
+      "added_at": "2026-10-16 00:01:42",
+      "album": {
         "name": "Thank You Lord",
         "url": "https://open.spotify.com/album/33x6g9QEHsv4fTQwlh3rFF"
       },
@@ -1169,26 +1209,6 @@
       "url": "https://open.spotify.com/track/1VmZVKjhyh8d1jAEMMcW33"
     },
     {
-      "added_at": "2026-11-20 00:01:48",
-      "album": {
-        "name": "Thank You (Psalm 7:17)",
-        "url": "https://open.spotify.com/album/2mecqM2S9BeBMbKdPLLSeP"
-      },
-      "artists": [
-        {
-          "name": "Moses Joshua",
-          "url": "https://open.spotify.com/artist/3yoj6wF76XFEYRLi3EDTA8"
-        },
-        {
-          "name": "Daniel Ojo",
-          "url": "https://open.spotify.com/artist/7C8rUwAKMYgQifAuQGNS7r"
-        }
-      ],
-      "duration_ms": 244137,
-      "name": "Thank You (Psalm 7:17)",
-      "url": "https://open.spotify.com/track/7zCdoLDBEmdgkrYc4rAkHY"
-    },
-    {
       "added_at": "2026-10-23 00:01:22",
       "album": {
         "name": "Then & Now African Praise Medley",
@@ -1203,26 +1223,6 @@
       "duration_ms": 802764,
       "name": "Then & Now African Praise Medley",
       "url": "https://open.spotify.com/track/4zFjkyU4ZI26KSfgaoJIG1"
-    },
-    {
-      "added_at": "2026-10-16 00:01:42",
-      "album": {
-        "name": "Daddy Daddy",
-        "url": "https://open.spotify.com/album/0kS3UiWkW6JLRdsrm3FoAm"
-      },
-      "artists": [
-        {
-          "name": "Amichael Genre",
-          "url": "https://open.spotify.com/artist/7H7H3UJWKu4ZG4skm9R8MW"
-        },
-        {
-          "name": "Sound Of Salem",
-          "url": "https://open.spotify.com/artist/4wXOaCc4CN80m9xcjkmL6I"
-        }
-      ],
-      "duration_ms": 180036,
-      "name": "Daddy Daddy",
-      "url": "https://open.spotify.com/track/4DPK7ei1j8yglj2trKZKRt"
     },
     {
       "added_at": "2026-11-20 00:01:48",
@@ -1279,26 +1279,6 @@
     {
       "added_at": "2026-11-27 00:01:31",
       "album": {
-        "name": "David Dance",
-        "url": "https://open.spotify.com/album/0yvyBUCA0h2NQarUkxzF4p"
-      },
-      "artists": [
-        {
-          "name": "Johay",
-          "url": "https://open.spotify.com/artist/5AMZQzbWtj39A4bRoObz9e"
-        },
-        {
-          "name": "LAMB CULTURE.",
-          "url": "https://open.spotify.com/artist/7ekDyLis0zh78DffR8wjW9"
-        }
-      ],
-      "duration_ms": 173686,
-      "name": "David Dance",
-      "url": "https://open.spotify.com/track/00Xx0vKdJ184xJtToE2hex"
-    },
-    {
-      "added_at": "2026-11-27 00:01:31",
-      "album": {
         "name": "No Weapon",
         "url": "https://open.spotify.com/album/6sQ5B1W2XnQt8NEqXQiC0e"
       },
@@ -1317,20 +1297,44 @@
       "url": "https://open.spotify.com/track/3UXlrXic53pVfbfsu8tgJ2"
     },
     {
-      "added_at": "2026-11-20 00:01:48",
+      "added_at": "2026-11-27 00:01:31",
       "album": {
-        "name": "ONYEKA",
-        "url": "https://open.spotify.com/album/45tqoY2wwgILxRlO24sdhq"
+        "name": "David Dance",
+        "url": "https://open.spotify.com/album/0yvyBUCA0h2NQarUkxzF4p"
       },
       "artists": [
         {
-          "name": "The Good Wine",
-          "url": "https://open.spotify.com/artist/2FBwrTpnf1ALMhLW1EMsUj"
+          "name": "Johay",
+          "url": "https://open.spotify.com/artist/5AMZQzbWtj39A4bRoObz9e"
+        },
+        {
+          "name": "LAMB CULTURE.",
+          "url": "https://open.spotify.com/artist/7ekDyLis0zh78DffR8wjW9"
         }
       ],
-      "duration_ms": 115865,
-      "name": "ONYEKA",
-      "url": "https://open.spotify.com/track/2PMxj5texqcLMi1fCEnTjS"
+      "duration_ms": 173686,
+      "name": "David Dance",
+      "url": "https://open.spotify.com/track/00Xx0vKdJ184xJtToE2hex"
+    },
+    {
+      "added_at": "2026-12-04 00:01:19",
+      "album": {
+        "name": "THIS GOD II",
+        "url": "https://open.spotify.com/album/5xxkvD0F4eYE0ioFCfCOUV"
+      },
+      "artists": [
+        {
+          "name": "MIN.ADEOLUWA",
+          "url": "https://open.spotify.com/artist/64uDlOscS1ksKOxDqjXcRz"
+        },
+        {
+          "name": "Purist Ogboi",
+          "url": "https://open.spotify.com/artist/4XDbxHH7eeR8BTf0OnkMvE"
+        }
+      ],
+      "duration_ms": 254377,
+      "name": "THIS GOD II",
+      "url": "https://open.spotify.com/track/3WKmYm44dzkcXnba02MCBt"
     },
     {
       "added_at": "2026-11-13 00:01:52",
@@ -1347,6 +1351,22 @@
       "duration_ms": 264133,
       "name": "Tso Wulu(Great Tree)",
       "url": "https://open.spotify.com/track/21XV4JoPj0hTafp9Uk6QOI"
+    },
+    {
+      "added_at": "2026-11-20 00:01:48",
+      "album": {
+        "name": "ONYEKA",
+        "url": "https://open.spotify.com/album/45tqoY2wwgILxRlO24sdhq"
+      },
+      "artists": [
+        {
+          "name": "The Good Wine",
+          "url": "https://open.spotify.com/artist/2FBwrTpnf1ALMhLW1EMsUj"
+        }
+      ],
+      "duration_ms": 115865,
+      "name": "ONYEKA",
+      "url": "https://open.spotify.com/track/2PMxj5texqcLMi1fCEnTjS"
     },
     {
       "added_at": "2026-10-23 00:01:22",
@@ -1523,26 +1543,6 @@
       "duration_ms": 155789,
       "name": "O\u2019ZA",
       "url": "https://open.spotify.com/track/1FBMdIausLGvaXp5munFks"
-    },
-    {
-      "added_at": "2026-10-23 00:01:22",
-      "album": {
-        "name": "GAZE",
-        "url": "https://open.spotify.com/album/33JN4Luwa29wqD4OFWXtzf"
-      },
-      "artists": [
-        {
-          "name": "TheTEMI",
-          "url": "https://open.spotify.com/artist/2gSMFJJk80K1AXJJup6Ace"
-        },
-        {
-          "name": "Lois Onyamedea",
-          "url": "https://open.spotify.com/artist/6ynxkvN4t3or4RtcuQRnsY"
-        }
-      ],
-      "duration_ms": 173700,
-      "name": "GAZE",
-      "url": "https://open.spotify.com/track/0QgqVa3pOh6HGKHHUXK0Xk"
     }
   ],
   "unique_name": "Higher",

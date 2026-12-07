@@ -331,8 +331,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQKqFbS6FbiY.md) - [plain]
 | 321 | [Eu Amo Esse Traste \- Ao Vivo](https://open.spotify.com/track/7LJSUnD2o6XT1zd2H5hSzW) | [Valéria Barros](https://open.spotify.com/artist/6chBeSeseWsOrJqfLq1EPv) | [Emendando Cachaça, Vol.01 \(Ao Vivo\)](https://open.spotify.com/album/0fZEVLX3kqf2fQKz5vO0I5) | 2:51 |
 | 322 | [Rei dos Poeirões](https://open.spotify.com/track/30uwDJwbBtMYhWXdvdS2N2) | [Pepê Figueiredo](https://open.spotify.com/artist/1mjXgySVuyBfkqyIjkVkZW) | [Rei dos Poeirões](https://open.spotify.com/album/5Cb6TPwJ4LBg4qxnLhopvd) | 3:17 |
 | 323 | [Bebaço](https://open.spotify.com/track/1VjmBtjCupo1OEjDVRF4L0) | [Léo Magalhães](https://open.spotify.com/artist/4B0rppbJilYfZOPPEgpPtz) | [Eu Tô a Fim de Alguém](https://open.spotify.com/album/26Gp00VBhLtY7VVJEp1q27) | 3:18 |
-| 324 | [Só por Desaforo \- Ao Vivo](https://open.spotify.com/track/6aiZvjBVZRedAj9Nc4paUJ) | [Rob Nunes](https://open.spotify.com/artist/3WhKStgXqBomTpLZr6Q07a) | [Rob Nunes Ao Vivo em Goiânia](https://open.spotify.com/album/1xCVGPEow1bOVKADYkN7D2) | 2:59 |
-| 325 | [Onde Está](https://open.spotify.com/track/04Qo4wZtjvx1AOYSA6sq7S) | [Calcinha Preta](https://open.spotify.com/artist/6Kps94g1Npexh3LrinIOvC) | [Filmes e Histórias, Vol\. 28](https://open.spotify.com/album/6fhNs80ovNuhyebRNTfj3W) | 2:49 |
+| 324 | [Onde Está](https://open.spotify.com/track/04Qo4wZtjvx1AOYSA6sq7S) | [Calcinha Preta](https://open.spotify.com/artist/6Kps94g1Npexh3LrinIOvC) | [Filmes e Histórias, Vol\. 28](https://open.spotify.com/album/6fhNs80ovNuhyebRNTfj3W) | 2:49 |
+| 325 | [Só por Desaforo \- Ao Vivo](https://open.spotify.com/track/6aiZvjBVZRedAj9Nc4paUJ) | [Rob Nunes](https://open.spotify.com/artist/3WhKStgXqBomTpLZr6Q07a) | [Rob Nunes Ao Vivo em Goiânia](https://open.spotify.com/album/1xCVGPEow1bOVKADYkN7D2) | 2:59 |
 | 326 | [Perdido e Apaixonado](https://open.spotify.com/track/0yuP8QS7J8gpjNXEUsZAAf) | [Léo Magalhães](https://open.spotify.com/artist/4B0rppbJilYfZOPPEgpPtz) | [Eu Tô a Fim de Alguém](https://open.spotify.com/album/26Gp00VBhLtY7VVJEp1q27) | 2:55 |
 | 327 | [Depois Da Sua Cama](https://open.spotify.com/track/49mZTOxSbyZOjNoxQmpHBk) | [Carol Villa](https://open.spotify.com/artist/1nr8Q8WNEAb3znVkAlZGOO) | [Depois Da Sua Cama](https://open.spotify.com/album/1U3kr6pxUwMw0LJgpsCQ1Y) | 3:05 |
 | 328 | [Gostou do Mel \- Ao Vivo](https://open.spotify.com/track/1mlMUQ5zxqDAuwxC2PSIYw) | [Thales Lessa](https://open.spotify.com/artist/3kz1MToxXOeJU18hzSRbRm) | [Thales Lessa in casa \(Ao Vivo\)](https://open.spotify.com/album/2ZgMygpxpBIcZ6aqfaZQcq) | 2:29 |
@@ -494,4 +494,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQKqFbS6FbiY.md) - [plain]
 | 484 | [Atriz](https://open.spotify.com/track/1MQpRk7UufrJcbGaZz0bAO) | [Raffaow](https://open.spotify.com/artist/0sKN6JacROezQegp6odXKB), [DJ mussa](https://open.spotify.com/artist/2pCvidAw5BIyIdpaYJose1) | [Atriz](https://open.spotify.com/album/2nhQW4WrGNgKN9XIhbLEY4) | 2:16 |
 | 485 | [Empatado](https://open.spotify.com/track/2R2VmRrz86KaWp8bfXFXVQ) | [João Barreto Oficial](https://open.spotify.com/artist/7bTjPVV03uXGSwNaumEmtY) | [Arrochando no São João](https://open.spotify.com/album/21yJnJ6IuFwiDLSD10CiAX) | 2:27 |
 
-Snapshot ID: `AcjiJgAAAACeFl0sWGPMVa8+x2t8N1Ht`
+Snapshot ID: `AcjnxgAAAAAxMWNMSOp7zxNvo1nqP58+`

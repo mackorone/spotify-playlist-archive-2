@@ -4,7 +4,7 @@
 
 > Hand\-picked songs by unsigned bands and independent artists\. Updated Daily.
 
-636 songs - 1 day 12 hr 7 min
+641 songs - 1 day 12 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -158,6 +158,7 @@
 | [Dear Life](https://open.spotify.com/track/1FyM52HTIUHv7sZ8uhkNPN) | [Mini Mac](https://open.spotify.com/artist/5Q6A3CQzarSJBqCGu2f74S), [E Black](https://open.spotify.com/artist/4vT1MJAeRMB22R9xYzRu0p) | [Dear Life](https://open.spotify.com/album/065aJhIr0xiOW47HX0cWDQ) | 2:49 | 2026-05-09 |  |
 | [December Fields \(Distribution\)](https://open.spotify.com/track/4bddpe4brO09lyHpE7lb9N) | [Kevin ISM](https://open.spotify.com/artist/0j9p7CyqOBHWKiIFFIqfO9) | [December Fields](https://open.spotify.com/album/2aRIUc4AfB3f7FKwqH7MZq) | 4:06 | 2025-12-26 | 2026-01-15 |
 | [Deep Resting](https://open.spotify.com/track/0Zij1R4P4KiAYudjcEQCbS) | [Granon](https://open.spotify.com/artist/3B1OyCfxHoOoWAgRPhDQH3) | [Deep Resting](https://open.spotify.com/album/1KCwSffzFHka4E7aF1yFve) | 3:21 | 2026-06-08 | 2026-08-08 |
+| [Depression](https://open.spotify.com/track/1FHWsaLGj8qKas3ls13fa3) | [Karina Litty](https://open.spotify.com/artist/2oXbwQ0NVGHzaId5BdgqT1) | [Depression](https://open.spotify.com/album/3bA2qBzcz7wO7NsEIMwXcl) | 2:52 | 2026-12-06 |  |
 | [Depura](https://open.spotify.com/track/6BdrfMdQctqRzDyLo1DuuZ) | [mattia salvadori](https://open.spotify.com/artist/0vZtIijmaCyiXHayb24OIK) | [Depura](https://open.spotify.com/album/5ga8Nd3RVhQjAV103LGmC2) | 3:06 | 2025-11-08 | 2025-12-01 |
 | [Der letzte Atemzug](https://open.spotify.com/track/6tlekuUGxDNQzFPYvKlhwU) | [binichwer](https://open.spotify.com/artist/66IcuW0n8YtbJnVM73ZQDK) | [Der letzte Atemzug](https://open.spotify.com/album/3uS9SEJqOrXjBjVQykpvRv) | 2:46 | 2025-11-10 | 2025-12-01 |
 | [Despierta](https://open.spotify.com/track/3DfMMtS8g3P3NvmaBKcCdB) | [Madame Babilonia](https://open.spotify.com/artist/1U1z22LC7vMv8sVmPImg1b) | [Despierta](https://open.spotify.com/album/7vtpUhuSrPg6OJW8PYgTQX) | 4:17 | 2025-12-09 | 2026-01-05 |
@@ -190,6 +191,7 @@
 | [Envidia](https://open.spotify.com/track/6Zk07DRGksbUobWOL0y1Uq) | [Cande Gosso](https://open.spotify.com/artist/3aT6vyDWCI0ke5cQvCiRPs) | [Envidia](https://open.spotify.com/album/0XqtI3ZoY1LFMn1mHrC48D) | 3:52 | 2025-11-16 | 2026-01-05 |
 | [Espaço Nave](https://open.spotify.com/track/2Ypv5BYy1j8sE2NZzQrnHn) | [ZTREEX™](https://open.spotify.com/artist/5SiZ0DVf11mAwQOcilRnce) | [Espaço Nave](https://open.spotify.com/album/25dbUSbSEBAeSINVVl1PdA) | 3:10 | 2025-11-17 | 2026-01-05 |
 | [Espressione d'algebra](https://open.spotify.com/track/0FGJZRLxvynpWFhhMzia7W) | [R.A.L.P.H.](https://open.spotify.com/artist/0LdP1ZUQhcxTZj5DeRT4cY), [Radice Cubica](https://open.spotify.com/artist/1EPX2ajmQSw5TIbAdp8GFl) | [Espressione d'algebra](https://open.spotify.com/album/5VdsafQTceOkatMfr6lm0G) | 2:18 | 2026-07-21 | 2026-09-04 |
+| [Este es un camino largo](https://open.spotify.com/track/7s5d62x6Oci6SOP4sBHJTe) | [Luis Mera Lucky](https://open.spotify.com/artist/629odbW6ae9N0hHdmtwbpP) | [Sereno y aislado \(El viaje del pirata\)](https://open.spotify.com/album/6UeRvfX3oTwQ5Z7i3b7Cw3) | 3:43 | 2026-12-06 |  |
 | [Eternal Rest](https://open.spotify.com/track/0CvstCW3erF8eWPYlNxg2i) | [Saint Petrus](https://open.spotify.com/artist/6JmOrTTiKwoznKQlZ8gNFh) | [Eternal Rest](https://open.spotify.com/album/0GrNoVykYtQeOBFI14FkJa) | 3:10 | 2025-11-10 | 2025-12-01 |
 | [Everyday Grind](https://open.spotify.com/track/5PvQKRMTzW4k0gEBzzuRdH) | [Mr Boswell Thomas](https://open.spotify.com/artist/2SQtBpZsYVYPybYXQQ1xQo), [Declaime](https://open.spotify.com/artist/0IWhrIU65vvKiggTlWKDZw), [Dudley Perkins](https://open.spotify.com/artist/08xLtQbGdIZfVfk6QTgYIW) | [Everyday Grind](https://open.spotify.com/album/4srqXN0EkNZEvnBkIDSlrK) | 2:46 | 2026-08-08 | 2026-10-14 |
 | [Exurbia](https://open.spotify.com/track/709623tJrfsBIS0EYzRf4a) | [Gianna Sanzen](https://open.spotify.com/artist/0dOmfZPNH7WYPXVtUGG58d) | [Exurbia](https://open.spotify.com/album/35nM4mGD7u3f89almFVhxv) | 3:45 | 2025-11-17 | 2026-01-05 |
@@ -220,6 +222,7 @@
 | [Fuck Off](https://open.spotify.com/track/1Q01zHMDA70SNdcrUZxwIT) | [Black Grouse](https://open.spotify.com/artist/5jzQOtU6ojkmCHcQhffLk4) | [Fuck Off](https://open.spotify.com/album/0r2zCLxvtQdFeO4lIQlS6u) | 2:54 | 2026-10-11 | 2026-11-23 |
 | [Fucked Up](https://open.spotify.com/track/68uVC0iivrNHCfEmRFhPR4) | [Crest](https://open.spotify.com/artist/7HkVIIis479rPDZsLmp0Z9) | [Fucked Up](https://open.spotify.com/album/3pzmkD8GmhRQsAXYHEFKA0) | 2:42 | 2025-11-02 | 2025-12-01 |
 | [Fuiste de Viaje](https://open.spotify.com/track/2CbJGe8IetHy4H4Qv1TIEq) | [Melany Cubero](https://open.spotify.com/artist/4OrIEJHh24oAbE1evJRR7c) | [Invisible](https://open.spotify.com/album/26CgmwfJA3HjUE9A8SBZ47) | 3:12 | 2026-04-13 | 2026-05-22 |
+| [Funny Pills](https://open.spotify.com/track/6ZwQXmc58Zhg4epKm6S1Dd) | [Nayla Salzmann](https://open.spotify.com/artist/41J6ppdYoUtSogli4x9Jxo) | [home ANYMORE](https://open.spotify.com/album/17LlS0edP2jyVRe1D73Hjs) | 3:35 | 2026-12-06 |  |
 | [Game Of Us](https://open.spotify.com/track/5nPiP0lCO9s1ae4o1p0GuW) | [michéle](https://open.spotify.com/artist/0Mgy1tMudfj17qQ9qTiye5) | [Game Of Us](https://open.spotify.com/album/46QTCDq3eHV44nQhk2i1L3) | 3:00 | 2025-11-01 | 2025-12-01 |
 | [Gamification](https://open.spotify.com/track/30U8vus9dlgxmGHWiW3BK2) | [Jason Waroff](https://open.spotify.com/artist/1tAoX2x3TC1kp4eIewKZ77) | [Gamification](https://open.spotify.com/album/6ZuRU3huqGcILmzAsqXT9K) | 1:53 | 2026-04-24 |  |
 | [Garden Again](https://open.spotify.com/track/5VSOcF7z8Kempq4yn16mpz) | [Evva Polak](https://open.spotify.com/artist/507ea9h4rltyLfB1fqpIfV) | [Garden Again](https://open.spotify.com/album/0NvOpi04hZyaswKLQGYOBT) | 4:19 | 2025-12-26 | 2026-01-15 |
@@ -337,6 +340,7 @@
 | [Loca Con Disfraces](https://open.spotify.com/track/0k9MPiVrhuIbbk4Cibg11N) | [Fzuay](https://open.spotify.com/artist/4UpgZJzWHD9Y2TO9nrET7J) | [747](https://open.spotify.com/album/1dFQYd1BNdhrQvEedM5mJ9) | 3:18 | 2026-03-09 | 2026-05-26 |
 | [LOCKIN IN](https://open.spotify.com/track/2I2Mthbr5PfrF0g0ZQ3rxq) | [Swízzy](https://open.spotify.com/artist/0UECTvB4F2xASEH91yftgO) | [LOCKIN IN](https://open.spotify.com/album/5XWtbQEVjfhNEmyUdMYe9W) | 2:40 | 2025-12-23 | 2026-01-15 |
 | [Lonely Riddim](https://open.spotify.com/track/0e0JyR0f1GsnDlF8sCjXjZ) | [Malik English](https://open.spotify.com/artist/3gpBRVLHl7p8aMQ0IWPbjV), [SoDan](https://open.spotify.com/artist/49kSi9dqS3FmkqjjRI0YEH) | [Lonely Riddim](https://open.spotify.com/album/79oMV6p3WYa348AtSooVEG) | 1:45 | 2026-01-24 | 2026-02-21 |
+| [Long Way Back](https://open.spotify.com/track/5KzTKN4TB4pPsMLQMuzUAr) | [Sweet Electric](https://open.spotify.com/artist/2I2JaAstxZhlU1fmnRZSEm) | [Long Way Back](https://open.spotify.com/album/69LFgCAV86GGkkVkBABtTG) | 3:52 | 2026-12-06 |  |
 | [Looks That Kill](https://open.spotify.com/track/4IBrDqsFWkvZqFhfOyKinM) | [Joshua Pascua](https://open.spotify.com/artist/1TVYzXm40r4fagLpaUuCny) | [Looks That Kill](https://open.spotify.com/album/0q3TJZqAgPdPEXcXuM2kC6) | 3:26 | 2025-11-17 | 2026-01-05 |
 | [Loretta](https://open.spotify.com/track/3ORI5Wvchp4znjeSerJiCx) | [Out of Order](https://open.spotify.com/artist/5cqrirtBO1epcv1XqdB3aH) | [Loretta](https://open.spotify.com/album/3roeIB4nfgpfabqAm1EXHJ) | 3:39 | 2025-11-08 | 2025-12-01 |
 | [Lose It Again](https://open.spotify.com/track/4tTkMm6q2Rwvdqop8Gvl0X) | [BrunoHTK](https://open.spotify.com/artist/2AQu9fSRmry2BR1QhjzzDo) | [Lose It Again](https://open.spotify.com/album/5XCKnDUFufvIY0Fney7U3H) | 2:10 | 2026-03-09 | 2026-05-26 |
@@ -380,6 +384,7 @@
 | [Mr\. Collision](https://open.spotify.com/track/3Myo59jcWevFL6EwcOSkdF) | [Starikova](https://open.spotify.com/artist/7lVjvuDLeUaqOqsTAiw2oA) | [Mr\. Collision / Awhile Longer](https://open.spotify.com/album/2fZawAuY6K7uSCv7Jwb5gw) | 5:01 | 2026-04-17 | 2026-05-26 |
 | [Mr.Sun](https://open.spotify.com/track/1E07RRFqexoSkhgHGxNnFE) | [John Da Lemon](https://open.spotify.com/artist/4mZMlXKDeS8tEuMLn2SHRE), [Skiii](https://open.spotify.com/artist/0ZEcn782e3S6O9XgaSFHnU) | [Mr.Sun](https://open.spotify.com/album/4rfPrJpXlulatmgpjygzwp) | 2:49 | 2026-09-06 | 2026-10-14 |
 | [Murder Parade](https://open.spotify.com/track/0SDqFtJAV9lWKZqPXHyft0) | [FYNN](https://open.spotify.com/artist/7eQMNHftIP2NlWsHkXOBSf) | [Murder Parade](https://open.spotify.com/album/7cm9XsZG13NeEUGDP0OOOw) | 2:19 | 2026-10-21 | 2026-11-23 |
+| [Music to Me](https://open.spotify.com/track/3Wvm5TDj6xx7am68wNPdej) | [Matthew Bruce](https://open.spotify.com/artist/0gOjczvkySl2dLCAzhp52M) | [Music to Me](https://open.spotify.com/album/0nk3C7wBQ2qlv6nt3ywHuG) | 3:08 | 2026-12-06 |  |
 | [My Body Says](https://open.spotify.com/track/6h0BrrBxPrdQzgwQGol7HZ) | [Pink Cliffs](https://open.spotify.com/artist/6jjWLyBEBtiNDuwBU9DUKR) | [My Body Says](https://open.spotify.com/album/2MhAQxt52HGrv0ExsdLFcE) | 3:55 | 2026-01-01 | 2026-01-25 |
 | [My Gs](https://open.spotify.com/track/50yx93SX2bty8HVLCeCqSS) | [AME LDN](https://open.spotify.com/artist/2vIktnk8ayfNgBq1dhU4ZD) | [My Gs](https://open.spotify.com/album/5zEXp03VqQXy0TCvwnCS6U) | 2:30 | 2025-11-10 | 2025-12-01 |
 | [My Own World](https://open.spotify.com/track/23hwOGWChFPALZdX4dYFlC) | [Impulse Bangs](https://open.spotify.com/artist/3QbpC7UT2TgsfZ9Qpyvcbp) | [My Own World](https://open.spotify.com/album/38prmH5z5AS3n7yKCXig8m) | 3:50 | 2025-12-28 | 2026-03-03 |

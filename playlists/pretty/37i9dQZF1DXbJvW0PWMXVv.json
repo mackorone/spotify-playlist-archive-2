@@ -1,6 +1,6 @@
 {
   "description": "Os indicados na maior celebra\u00e7\u00e3o da m\u00fasica latina em 2025.",
-  "num_followers": 76943,
+  "num_followers": 76937,
   "original_name": "Os Indicados",
   "owner": {
     "name": "Spotify",
@@ -671,6 +671,26 @@
     {
       "added_at": "2025-09-17 15:00:09",
       "album": {
+        "name": "Casa Cora\u00e7\u00e3o",
+        "url": "https://open.spotify.com/album/6vSNBpqihCHJcrCVTstJMv"
+      },
+      "artists": [
+        {
+          "name": "Joyce Alane",
+          "url": "https://open.spotify.com/artist/3oDfBqnWBkgMSag02YYXHG"
+        },
+        {
+          "name": "Zeca Baleiro",
+          "url": "https://open.spotify.com/artist/7LunbFWIm3RPQpywjOSSd8"
+        }
+      ],
+      "duration_ms": 241106,
+      "name": "A natureza das coisas",
+      "url": "https://open.spotify.com/track/4zvqkPu8ajJc0Qglca07ZG"
+    },
+    {
+      "added_at": "2025-09-17 15:00:09",
+      "album": {
         "name": "MPC (M\u00fasica Popular Carioca)",
         "url": "https://open.spotify.com/album/6eyTN2TvyY5vcbu7Di6E3R"
       },
@@ -691,26 +711,6 @@
       "duration_ms": 154350,
       "name": "CONJUNT\u00c3O DE TIME",
       "url": "https://open.spotify.com/track/3bvIkHpcpgw4vFXpAvrwZx"
-    },
-    {
-      "added_at": "2025-09-17 15:00:09",
-      "album": {
-        "name": "Casa Cora\u00e7\u00e3o",
-        "url": "https://open.spotify.com/album/6vSNBpqihCHJcrCVTstJMv"
-      },
-      "artists": [
-        {
-          "name": "Joyce Alane",
-          "url": "https://open.spotify.com/artist/3oDfBqnWBkgMSag02YYXHG"
-        },
-        {
-          "name": "Zeca Baleiro",
-          "url": "https://open.spotify.com/artist/7LunbFWIm3RPQpywjOSSd8"
-        }
-      ],
-      "duration_ms": 241106,
-      "name": "A natureza das coisas",
-      "url": "https://open.spotify.com/track/4zvqkPu8ajJc0Qglca07ZG"
     },
     {
       "added_at": "2025-09-17 15:00:09",
@@ -763,22 +763,6 @@
     {
       "added_at": "2025-09-17 15:00:09",
       "album": {
-        "name": "Cursi",
-        "url": "https://open.spotify.com/album/2gH7tHzC7dWnCggRlpwoBC"
-      },
-      "artists": [
-        {
-          "name": "Zoe Gotusso",
-          "url": "https://open.spotify.com/artist/3XBw8ImFEo86mEB2dYh0vS"
-        }
-      ],
-      "duration_ms": 198650,
-      "name": "Lara",
-      "url": "https://open.spotify.com/track/2kqoM7sKLLN5HDoCB1PNDs"
-    },
-    {
-      "added_at": "2025-09-17 15:00:09",
-      "album": {
         "name": "Zeca Pagodinho - 40 Anos (Ao Vivo)",
         "url": "https://open.spotify.com/album/54TvGrplEW3aKHJuYUuN3r"
       },
@@ -795,6 +779,22 @@
       "duration_ms": 194506,
       "name": "Minta Meu Sonho - Ao Vivo",
       "url": "https://open.spotify.com/track/5GSuFlMLylIOR9vGn13a7c"
+    },
+    {
+      "added_at": "2025-09-17 15:00:09",
+      "album": {
+        "name": "Cursi",
+        "url": "https://open.spotify.com/album/2gH7tHzC7dWnCggRlpwoBC"
+      },
+      "artists": [
+        {
+          "name": "Zoe Gotusso",
+          "url": "https://open.spotify.com/artist/3XBw8ImFEo86mEB2dYh0vS"
+        }
+      ],
+      "duration_ms": 198650,
+      "name": "Lara",
+      "url": "https://open.spotify.com/track/2kqoM7sKLLN5HDoCB1PNDs"
     },
     {
       "added_at": "2025-09-17 15:00:09",
@@ -1167,6 +1167,22 @@
     {
       "added_at": "2025-09-17 15:00:09",
       "album": {
+        "name": "CAJU",
+        "url": "https://open.spotify.com/album/1HRONdLhKvok05NgMKtKpj"
+      },
+      "artists": [
+        {
+          "name": "Liniker",
+          "url": "https://open.spotify.com/artist/2O6q06oNcmOIPg1qidSU3C"
+        }
+      ],
+      "duration_ms": 266737,
+      "name": "CAJU",
+      "url": "https://open.spotify.com/track/7tmvvRmUqzCRjRx9ub8K7i"
+    },
+    {
+      "added_at": "2025-09-17 15:00:09",
+      "album": {
         "name": "Diamantes, L\u00e1grimas e Rostos para Esquecer",
         "url": "https://open.spotify.com/album/5FVM8teszzq7kZyIjkI4Vu"
       },
@@ -1187,22 +1203,6 @@
       "duration_ms": 169546,
       "name": "S\u00f3 Quero Ver",
       "url": "https://open.spotify.com/track/18z8Px2zIsaQrtszgWdVZn"
-    },
-    {
-      "added_at": "2025-09-17 15:00:09",
-      "album": {
-        "name": "CAJU",
-        "url": "https://open.spotify.com/album/1HRONdLhKvok05NgMKtKpj"
-      },
-      "artists": [
-        {
-          "name": "Liniker",
-          "url": "https://open.spotify.com/artist/2O6q06oNcmOIPg1qidSU3C"
-        }
-      ],
-      "duration_ms": 266737,
-      "name": "CAJU",
-      "url": "https://open.spotify.com/track/7tmvvRmUqzCRjRx9ub8K7i"
     },
     {
       "added_at": "2025-09-17 15:00:09",
@@ -1271,22 +1271,6 @@
     {
       "added_at": "2025-09-17 15:00:09",
       "album": {
-        "name": "PIQUE",
-        "url": "https://open.spotify.com/album/60w2pJCJwfeHzIKYQxue37"
-      },
-      "artists": [
-        {
-          "name": "Dora Morelenbaum",
-          "url": "https://open.spotify.com/artist/6xt7x7TG8ExdvWM3R15cmE"
-        }
-      ],
-      "duration_ms": 243333,
-      "name": "A Melhor Sa\u00edda",
-      "url": "https://open.spotify.com/track/6nnQ6idUNylK6LBckW9hyO"
-    },
-    {
-      "added_at": "2025-09-17 15:00:09",
-      "album": {
         "name": "CAJU",
         "url": "https://open.spotify.com/album/1HRONdLhKvok05NgMKtKpj"
       },
@@ -1307,6 +1291,22 @@
       "duration_ms": 431494,
       "name": "AO TEU LADO",
       "url": "https://open.spotify.com/track/5veL5yeni75MC7zZ8ne1gS"
+    },
+    {
+      "added_at": "2025-09-17 15:00:09",
+      "album": {
+        "name": "PIQUE",
+        "url": "https://open.spotify.com/album/60w2pJCJwfeHzIKYQxue37"
+      },
+      "artists": [
+        {
+          "name": "Dora Morelenbaum",
+          "url": "https://open.spotify.com/artist/6xt7x7TG8ExdvWM3R15cmE"
+        }
+      ],
+      "duration_ms": 243333,
+      "name": "A Melhor Sa\u00edda",
+      "url": "https://open.spotify.com/track/6nnQ6idUNylK6LBckW9hyO"
     },
     {
       "added_at": "2025-09-17 15:00:09",

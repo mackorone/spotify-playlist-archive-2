@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVACbHMzNf0B.md) - [plain]
 
 > somos una fusión que no termina✨💚 Grupo Frontera, Yandel en portada
 
-[Spotify](https://open.spotify.com/user/spotify) - 836,409 likes - 75 songs - 4 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 836,373 likes - 75 songs - 4 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVACbHMzNf0B.md) - [plain]
 | 74 | [Mamona BB](https://open.spotify.com/track/4fdOR4qL8wbN3XNlc6TJWl) | [Valdo Rodriguez](https://open.spotify.com/artist/4h949lAuNvDdg5UKXPA6x4) | [MexiPop Vol\. 1](https://open.spotify.com/album/78pyrnVhfwuJ6im7PYGcBS) | 2:52 |
 | 75 | [SAHUARO](https://open.spotify.com/track/3Hsq2yl5dAAs8Rq1Y2JNM4) | [Ed Maverick](https://open.spotify.com/artist/3JSSjGYcIkgsrz7892CelT), [Little Jesus](https://open.spotify.com/artist/5p1ARDx76hnOXoeigLIKit) | [SAHUARO](https://open.spotify.com/album/29lpRI9e86cYqrBxiDRzlD) | 5:12 |
 
-Snapshot ID: `AAAAAPPye/K8qP7M0JTfJOgASS/M5I6u`
+Snapshot ID: `AAAAAFJM4pFPFaouRb9FFKghcbTjLelW`

@@ -2291,6 +2291,24 @@
     },
     {
       "album": {
+        "name": "Joy Lives Here",
+        "url": "https://open.spotify.com/album/1wYCeY7CWV8hZ0uhhrRGv3"
+      },
+      "artists": [
+        {
+          "name": "Camdon",
+          "url": "https://open.spotify.com/artist/7DbM5iqtYaTA93QjGhMRlF"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141533,
+      "name": "Joy Lives Here",
+      "url": "https://open.spotify.com/track/508VHLWSQBG11yzT9J0K4X"
+    },
+    {
+      "album": {
         "name": "KONNAKOL",
         "url": "https://open.spotify.com/album/1gNQgz2ZDk9XNEBdJcs9zG"
       },

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 957,
+  "num_followers": 958,
   "original_name": "This Is Chxrry",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAAAbVCvShuM2VqRybnqU/g4i",
+  "snapshot_id": "axNUAAAAAAC+YnNa0h/hkCcwJPMR9AjU",
   "tracks": [
     {
       "added_at": null,
@@ -320,9 +320,9 @@
           "url": "https://open.spotify.com/artist/6HhmgikznhjpcHnh14n9dJ"
         }
       ],
-      "duration_ms": 235014,
-      "name": "Alone",
-      "url": "https://open.spotify.com/track/7BF1cr6h98dIWhdXrBnRox"
+      "duration_ms": 169198,
+      "name": "The Other Side",
+      "url": "https://open.spotify.com/track/59VW8y8ag9vwNNGrztCsMd"
     },
     {
       "added_at": null,
@@ -368,9 +368,9 @@
           "url": "https://open.spotify.com/artist/6HhmgikznhjpcHnh14n9dJ"
         }
       ],
-      "duration_ms": 169198,
-      "name": "The Other Side",
-      "url": "https://open.spotify.com/track/59VW8y8ag9vwNNGrztCsMd"
+      "duration_ms": 235014,
+      "name": "Alone",
+      "url": "https://open.spotify.com/track/7BF1cr6h98dIWhdXrBnRox"
     },
     {
       "added_at": null,

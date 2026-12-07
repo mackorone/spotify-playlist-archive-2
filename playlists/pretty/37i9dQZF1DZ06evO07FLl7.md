@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO07FLl7.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,417 likes - 50 songs - 3 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,415 likes - 49 songs - 3 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,17 +46,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO07FLl7.md) - [plain]
 | 36 | [Ostentação da Cultura](https://open.spotify.com/track/0XHF4URXgDUtikw7I4xCsp) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Djonga](https://open.spotify.com/artist/204IwDdaHE4ymGk9Kya2pY) | [Ostentação da Cultura](https://open.spotify.com/album/3sweFWmSyoOxfNnqDXjOyf) | 2:45 |
 | 37 | [Try](https://open.spotify.com/track/6faBhtDV2mEkqlZ3MMqdOQ) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Próspera](https://open.spotify.com/album/5lPf3mZW1C3ftYCbTklzC3) | 3:33 |
 | 38 | [Yin & Yang](https://open.spotify.com/track/7rDEDwwR5vaGebQu6cuLQf) | [Slim Rimografia](https://open.spotify.com/artist/4nvBf0lV2z3i1dDtuZjOxp), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Yin & Yang](https://open.spotify.com/album/3I8JKSdYyuwOGLd24SVOvc) | 3:22 |
-| 39 | [Asas](https://open.spotify.com/track/0AplPtzxaA6j9itdfQQ6vV) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Tássia Reis](https://open.spotify.com/album/2fJu0321VqW7REAwvLZDHE) | 3:22 |
-| 40 | [Perigo](https://open.spotify.com/track/5btFYoiyAJeuyaXCppYmri) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Outra Esfera](https://open.spotify.com/album/1qoq2XVihlVN9H9x48A45k) | 3:37 |
+| 39 | [Perigo](https://open.spotify.com/track/5btFYoiyAJeuyaXCppYmri) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Outra Esfera](https://open.spotify.com/album/1qoq2XVihlVN9H9x48A45k) | 3:37 |
+| 40 | [Asas](https://open.spotify.com/track/0AplPtzxaA6j9itdfQQ6vV) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Tássia Reis](https://open.spotify.com/album/2fJu0321VqW7REAwvLZDHE) | 3:22 |
 | 41 | [Shonda \- Remix](https://open.spotify.com/track/2bVLOEyG9K8RuOSh6pM5hf) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Froid](https://open.spotify.com/artist/45Yz90pqjzEdJzpEQg1eII), [Preta Ary](https://open.spotify.com/artist/3ybz6l89ingwOWKDAZEoRh) | [Próspera](https://open.spotify.com/album/5lPf3mZW1C3ftYCbTklzC3) | 4:23 |
 | 42 | [Encontrar](https://open.spotify.com/track/3JhNkfCNxZGyAgywEtP6By) | [IVYO](https://open.spotify.com/artist/3HbuQbAHMPwBb4mQyNllCa), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Bia Trindade](https://open.spotify.com/artist/7l8w6DIaC0D9ioT6CvmVTT) | [Frequência Tropical](https://open.spotify.com/album/2Y4HnY79Rwq5TmFMYzCZMT) | 3:23 |
-| 43 | [Calma Preta](https://open.spotify.com/track/32D34IsYWHiw2bAtqRTaos) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Tássia Reis](https://open.spotify.com/album/2fJu0321VqW7REAwvLZDHE) | 3:09 |
-| 44 | [Ouça\-Me R M X](https://open.spotify.com/track/0YH8930FX7C87DUMZIIpii) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Outra Esfera](https://open.spotify.com/album/1qoq2XVihlVN9H9x48A45k) | 3:54 |
+| 43 | [Ouça\-Me R M X](https://open.spotify.com/track/0YH8930FX7C87DUMZIIpii) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Outra Esfera](https://open.spotify.com/album/1qoq2XVihlVN9H9x48A45k) | 3:54 |
+| 44 | [Calma Preta](https://open.spotify.com/track/32D34IsYWHiw2bAtqRTaos) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Tássia Reis](https://open.spotify.com/album/2fJu0321VqW7REAwvLZDHE) | 3:09 |
 | 45 | [Me Diga](https://open.spotify.com/track/70PYwbbOgWXjTCtzAUV53l) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Próspera](https://open.spotify.com/album/5lPf3mZW1C3ftYCbTklzC3) | 3:30 |
 | 46 | [Me Beije](https://open.spotify.com/track/1berLAehxGY70nYh1bPPfF) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Nelson D](https://open.spotify.com/artist/3hSRbxpRL7fJ64PepWjCof) | [Próspera D+](https://open.spotify.com/album/5exDobh8Uos33Hw27BPmhM) | 4:00 |
-| 47 | [Patrão](https://open.spotify.com/track/6qvJIyQ7VyA04jrIXEUarf) | [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Patrão](https://open.spotify.com/album/6NKfGwJVwcC6X0vcuzuIf7) | 3:38 |
-| 48 | [Da Lama / Afrontamento](https://open.spotify.com/track/6Zkb1V7bbL5hIR4SEdhmGm) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Stefanie](https://open.spotify.com/artist/2Pm1qbLKTFFJC5WTQWEtOe) | [Outra Esfera](https://open.spotify.com/album/1qoq2XVihlVN9H9x48A45k) | 6:24 |
+| 47 | [Da Lama / Afrontamento](https://open.spotify.com/track/6Zkb1V7bbL5hIR4SEdhmGm) | [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Stefanie](https://open.spotify.com/artist/2Pm1qbLKTFFJC5WTQWEtOe) | [Outra Esfera](https://open.spotify.com/album/1qoq2XVihlVN9H9x48A45k) | 6:24 |
+| 48 | [Patrão](https://open.spotify.com/track/6qvJIyQ7VyA04jrIXEUarf) | [Rashid](https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Patrão](https://open.spotify.com/album/6NKfGwJVwcC6X0vcuzuIf7) | 3:38 |
 | 49 | [Magenta](https://open.spotify.com/track/20jar3jBKUq0ojEgHDOD5A) | [Afroito](https://open.spotify.com/artist/1qw5CiJU0QdsGdCdjkC7ue), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl), [Theo Zagrae](https://open.spotify.com/artist/0pX9KfvxYdwXSh43fX4t8z), [MangoLab](https://open.spotify.com/artist/5Dy75ZScAdoNKi4vC8oCym) | [Mango02](https://open.spotify.com/album/7FJ2UdIC4mXIRlmoyERVxk) | 3:11 |
-| 50 | [Flor Laranja](https://open.spotify.com/track/4Oct09kM0spNmbowmgmjE4) | [A.X.L.](https://open.spotify.com/artist/0do07emvR7qjROBp1jl7Yt), [Skeeter](https://open.spotify.com/artist/7g7jKmP3nb2Ys5jdoZpdsw), [Tassia Reis](https://open.spotify.com/artist/0kc1BjcLHaXhZVzCp0HeAl) | [Quando É Preciso Voltar](https://open.spotify.com/album/0nLvIHbTPxE9aPmcP45T6D) | 3:55 |
 
-Snapshot ID: `axICgAAAAABjlBB/YQU7NOKEVqa3cC/Q`
+Snapshot ID: `axNUAAAAAAA6SRiByW26rMMXN0kNSlml`

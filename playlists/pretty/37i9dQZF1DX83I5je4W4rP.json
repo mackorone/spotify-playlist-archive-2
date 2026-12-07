@@ -1,6 +1,6 @@
 {
   "description": "Soak up these laid-back jams. ",
-  "num_followers": 1044377,
+  "num_followers": 1044298,
   "original_name": "Beach Vibes",
   "owner": {
     "name": "Spotify",
@@ -1403,26 +1403,6 @@
     {
       "added_at": "2026-07-17 15:52:29",
       "album": {
-        "name": "Don't Wanna Give Up",
-        "url": "https://open.spotify.com/album/0eXCt4ux0K90cSV6Grsowd"
-      },
-      "artists": [
-        {
-          "name": "Of Good Nature",
-          "url": "https://open.spotify.com/artist/76TaiIXCKLs7UeOOwghV7c"
-        },
-        {
-          "name": "Shwayze",
-          "url": "https://open.spotify.com/artist/6f0hUHWLOCxCSDQMtdVAS7"
-        }
-      ],
-      "duration_ms": 234249,
-      "name": "Don't Wanna Give Up",
-      "url": "https://open.spotify.com/track/1NB5al467xC2Hknnx4JMn6"
-    },
-    {
-      "added_at": "2026-07-17 15:52:29",
-      "album": {
         "name": "Round n Round",
         "url": "https://open.spotify.com/album/4A8MJ9St5BebDStA4brBXZ"
       },
@@ -1447,6 +1427,26 @@
     {
       "added_at": "2026-07-17 15:52:29",
       "album": {
+        "name": "Don't Wanna Give Up",
+        "url": "https://open.spotify.com/album/0eXCt4ux0K90cSV6Grsowd"
+      },
+      "artists": [
+        {
+          "name": "Of Good Nature",
+          "url": "https://open.spotify.com/artist/76TaiIXCKLs7UeOOwghV7c"
+        },
+        {
+          "name": "Shwayze",
+          "url": "https://open.spotify.com/artist/6f0hUHWLOCxCSDQMtdVAS7"
+        }
+      ],
+      "duration_ms": 234249,
+      "name": "Don't Wanna Give Up",
+      "url": "https://open.spotify.com/track/1NB5al467xC2Hknnx4JMn6"
+    },
+    {
+      "added_at": "2026-07-17 15:52:29",
+      "album": {
         "name": "Batshit Crazy",
         "url": "https://open.spotify.com/album/1CrDdAUE0rljeRWxPKXV7G"
       },
@@ -1467,22 +1467,18 @@
     {
       "added_at": "2026-07-17 15:52:29",
       "album": {
-        "name": "Too Late (with Jared Watson of Dirty Heads)",
-        "url": "https://open.spotify.com/album/66wLNcY6lSL4kuvrWr5CIn"
+        "name": "Mexico",
+        "url": "https://open.spotify.com/album/4kUcJe4ZMdK6zz4zovWHTB"
       },
       "artists": [
         {
-          "name": "Shwayze",
-          "url": "https://open.spotify.com/artist/6f0hUHWLOCxCSDQMtdVAS7"
-        },
-        {
-          "name": "Dirty Heads",
-          "url": "https://open.spotify.com/artist/6GkJh85o22LfD2vgL9DP6f"
+          "name": "Little Stranger",
+          "url": "https://open.spotify.com/artist/6nheJ1XoAkaKOLIgHzMbTq"
         }
       ],
-      "duration_ms": 157084,
-      "name": "Too Late (with Jared Watson of Dirty Heads)",
-      "url": "https://open.spotify.com/track/3jaaCjDmM9wMEr42mMqrPo"
+      "duration_ms": 211061,
+      "name": "Mexico",
+      "url": "https://open.spotify.com/track/7IlH1aO95KHenk0e8kZ6Vc"
     },
     {
       "added_at": "2026-07-17 15:52:29",
@@ -1507,34 +1503,22 @@
     {
       "added_at": "2026-07-17 15:52:29",
       "album": {
-        "name": "Mexico",
-        "url": "https://open.spotify.com/album/4kUcJe4ZMdK6zz4zovWHTB"
+        "name": "Too Late (with Jared Watson of Dirty Heads)",
+        "url": "https://open.spotify.com/album/66wLNcY6lSL4kuvrWr5CIn"
       },
       "artists": [
         {
-          "name": "Little Stranger",
-          "url": "https://open.spotify.com/artist/6nheJ1XoAkaKOLIgHzMbTq"
-        }
-      ],
-      "duration_ms": 211061,
-      "name": "Mexico",
-      "url": "https://open.spotify.com/track/7IlH1aO95KHenk0e8kZ6Vc"
-    },
-    {
-      "added_at": "2026-07-17 15:52:29",
-      "album": {
-        "name": "Inner Love Energy",
-        "url": "https://open.spotify.com/album/5oWvNTQdhL9lVri1H5RAkT"
-      },
-      "artists": [
+          "name": "Shwayze",
+          "url": "https://open.spotify.com/artist/6f0hUHWLOCxCSDQMtdVAS7"
+        },
         {
-          "name": "MAGIC!",
-          "url": "https://open.spotify.com/artist/0DxeaLnv6SyYk2DOqkLO8c"
+          "name": "Dirty Heads",
+          "url": "https://open.spotify.com/artist/6GkJh85o22LfD2vgL9DP6f"
         }
       ],
-      "duration_ms": 219598,
-      "name": "I'm Rich",
-      "url": "https://open.spotify.com/track/4qkRoNFCVMST5cj2f6BG8b"
+      "duration_ms": 157084,
+      "name": "Too Late (with Jared Watson of Dirty Heads)",
+      "url": "https://open.spotify.com/track/3jaaCjDmM9wMEr42mMqrPo"
     },
     {
       "added_at": "2026-07-17 15:52:29",
@@ -1555,6 +1539,22 @@
       "duration_ms": 282323,
       "name": "Kingdom (with The Movement)",
       "url": "https://open.spotify.com/track/5K1MRub64kaJOUyWe8marJ"
+    },
+    {
+      "added_at": "2026-07-17 15:52:29",
+      "album": {
+        "name": "Inner Love Energy",
+        "url": "https://open.spotify.com/album/5oWvNTQdhL9lVri1H5RAkT"
+      },
+      "artists": [
+        {
+          "name": "MAGIC!",
+          "url": "https://open.spotify.com/artist/0DxeaLnv6SyYk2DOqkLO8c"
+        }
+      ],
+      "duration_ms": 219598,
+      "name": "I'm Rich",
+      "url": "https://open.spotify.com/track/4qkRoNFCVMST5cj2f6BG8b"
     },
     {
       "added_at": "2026-07-17 15:52:29",
@@ -1631,22 +1631,6 @@
     {
       "added_at": "2026-07-17 15:52:29",
       "album": {
-        "name": "Greed",
-        "url": "https://open.spotify.com/album/6Ve1hXgzBAID5x42Ipfhpm"
-      },
-      "artists": [
-        {
-          "name": "Tash Sultana",
-          "url": "https://open.spotify.com/artist/6zVFRTB0Y1whWyH7ZNmywf"
-        }
-      ],
-      "duration_ms": 221871,
-      "name": "Greed",
-      "url": "https://open.spotify.com/track/08ieGNMFXGov5zk7VZ6box"
-    },
-    {
-      "added_at": "2026-07-17 15:52:29",
-      "album": {
         "name": "Endless Summer (Deluxe)",
         "url": "https://open.spotify.com/album/5fs7OWZ9tOVCiYk1rKf3fv"
       },
@@ -1659,6 +1643,22 @@
       "duration_ms": 248317,
       "name": "Wind On My Back - Endless Summer Edition",
       "url": "https://open.spotify.com/track/6HQblgVFjC3gIeRmsK1uiX"
+    },
+    {
+      "added_at": "2026-07-17 15:52:29",
+      "album": {
+        "name": "Greed",
+        "url": "https://open.spotify.com/album/6Ve1hXgzBAID5x42Ipfhpm"
+      },
+      "artists": [
+        {
+          "name": "Tash Sultana",
+          "url": "https://open.spotify.com/artist/6zVFRTB0Y1whWyH7ZNmywf"
+        }
+      ],
+      "duration_ms": 221871,
+      "name": "Greed",
+      "url": "https://open.spotify.com/track/08ieGNMFXGov5zk7VZ6box"
     },
     {
       "added_at": "2026-07-17 15:52:29",
@@ -1783,18 +1783,26 @@
     {
       "added_at": "2026-07-17 15:52:29",
       "album": {
-        "name": "Some Say the Ocean",
-        "url": "https://open.spotify.com/album/6AQGebTVJIyQocK20zK6Fd"
+        "name": "Yestermorrow",
+        "url": "https://open.spotify.com/album/3ZJPrfxfRXqP5UcF3e37pi"
       },
       "artists": [
         {
-          "name": "The Hip Abduction",
-          "url": "https://open.spotify.com/artist/5V46QXboFTCK5MP40SwVRK"
+          "name": "Mihali",
+          "url": "https://open.spotify.com/artist/1GJKMYNEIsLbRfS3AyS4YV"
+        },
+        {
+          "name": "Surfer Girl",
+          "url": "https://open.spotify.com/artist/4MAUMND3QtgDADiMyBvgbS"
+        },
+        {
+          "name": "Johnny Cosmic",
+          "url": "https://open.spotify.com/artist/2vtlgbA3ueA1OowfBPHyLL"
         }
       ],
-      "duration_ms": 246795,
-      "name": "Some Say the Ocean",
-      "url": "https://open.spotify.com/track/4HjlaIg0PufGB2nDlb8T4d"
+      "duration_ms": 223359,
+      "name": "Sunshine Daze (with Surfer Girl)",
+      "url": "https://open.spotify.com/track/3Z68c3cMReRQ4CZrj9liDA"
     },
     {
       "added_at": "2026-07-17 15:52:29",
@@ -1819,26 +1827,18 @@
     {
       "added_at": "2026-07-17 15:52:29",
       "album": {
-        "name": "Yestermorrow",
-        "url": "https://open.spotify.com/album/3ZJPrfxfRXqP5UcF3e37pi"
+        "name": "Some Say the Ocean",
+        "url": "https://open.spotify.com/album/6AQGebTVJIyQocK20zK6Fd"
       },
       "artists": [
         {
-          "name": "Mihali",
-          "url": "https://open.spotify.com/artist/1GJKMYNEIsLbRfS3AyS4YV"
-        },
-        {
-          "name": "Surfer Girl",
-          "url": "https://open.spotify.com/artist/4MAUMND3QtgDADiMyBvgbS"
-        },
-        {
-          "name": "Johnny Cosmic",
-          "url": "https://open.spotify.com/artist/2vtlgbA3ueA1OowfBPHyLL"
+          "name": "The Hip Abduction",
+          "url": "https://open.spotify.com/artist/5V46QXboFTCK5MP40SwVRK"
         }
       ],
-      "duration_ms": 223359,
-      "name": "Sunshine Daze (with Surfer Girl)",
-      "url": "https://open.spotify.com/track/3Z68c3cMReRQ4CZrj9liDA"
+      "duration_ms": 246795,
+      "name": "Some Say the Ocean",
+      "url": "https://open.spotify.com/track/4HjlaIg0PufGB2nDlb8T4d"
     },
     {
       "added_at": "2026-07-17 15:52:29",
@@ -1883,18 +1883,18 @@
     {
       "added_at": "2026-07-17 15:52:29",
       "album": {
-        "name": "Some Say the Ocean (Reggae Remix)",
-        "url": "https://open.spotify.com/album/6TotsVd1L88A9NYkWjfFju"
+        "name": "Shwaycation",
+        "url": "https://open.spotify.com/album/6UJlSwpYKNIOWwRWIHZopF"
       },
       "artists": [
         {
-          "name": "The Hip Abduction",
-          "url": "https://open.spotify.com/artist/5V46QXboFTCK5MP40SwVRK"
+          "name": "Shwayze",
+          "url": "https://open.spotify.com/artist/6f0hUHWLOCxCSDQMtdVAS7"
         }
       ],
-      "duration_ms": 235294,
-      "name": "Some Say the Ocean - Reggae Remix",
-      "url": "https://open.spotify.com/track/3oesGsJj1WksLRLhoLVZnh"
+      "duration_ms": 181445,
+      "name": "Tequila La La La La",
+      "url": "https://open.spotify.com/track/3fm7nlDQB74jy4NoPg3j57"
     },
     {
       "added_at": "2026-07-17 15:52:29",
@@ -1919,18 +1919,18 @@
     {
       "added_at": "2026-07-17 15:52:29",
       "album": {
-        "name": "Shwaycation",
-        "url": "https://open.spotify.com/album/6UJlSwpYKNIOWwRWIHZopF"
+        "name": "Some Say the Ocean (Reggae Remix)",
+        "url": "https://open.spotify.com/album/6TotsVd1L88A9NYkWjfFju"
       },
       "artists": [
         {
-          "name": "Shwayze",
-          "url": "https://open.spotify.com/artist/6f0hUHWLOCxCSDQMtdVAS7"
+          "name": "The Hip Abduction",
+          "url": "https://open.spotify.com/artist/5V46QXboFTCK5MP40SwVRK"
         }
       ],
-      "duration_ms": 181445,
-      "name": "Tequila La La La La",
-      "url": "https://open.spotify.com/track/3fm7nlDQB74jy4NoPg3j57"
+      "duration_ms": 235294,
+      "name": "Some Say the Ocean - Reggae Remix",
+      "url": "https://open.spotify.com/track/3oesGsJj1WksLRLhoLVZnh"
     },
     {
       "added_at": "2026-07-17 15:52:29",
@@ -2127,6 +2127,22 @@
     {
       "added_at": "2026-07-17 15:52:29",
       "album": {
+        "name": "Always Been You",
+        "url": "https://open.spotify.com/album/7KX733L0zdhiHZ7hcUfrUJ"
+      },
+      "artists": [
+        {
+          "name": "J Boog",
+          "url": "https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4"
+        }
+      ],
+      "duration_ms": 203664,
+      "name": "Always Been You",
+      "url": "https://open.spotify.com/track/5Yoj2Tr83tfpzTbwR643pa"
+    },
+    {
+      "added_at": "2026-07-17 15:52:29",
+      "album": {
         "name": "Respect",
         "url": "https://open.spotify.com/album/79OS6QQQShDXiSkOPXANos"
       },
@@ -2143,18 +2159,18 @@
     {
       "added_at": "2026-07-17 15:52:29",
       "album": {
-        "name": "Always Been You",
-        "url": "https://open.spotify.com/album/7KX733L0zdhiHZ7hcUfrUJ"
+        "name": "Heavy as Lead",
+        "url": "https://open.spotify.com/album/1uqKKrSpCBx15YzUY3f55m"
       },
       "artists": [
         {
-          "name": "J Boog",
-          "url": "https://open.spotify.com/artist/7oEWmZ9dKlAVxTgmjUbYr4"
+          "name": "Rebelution",
+          "url": "https://open.spotify.com/artist/2WjvvwAX0mdWwq3aFuUdtc"
         }
       ],
-      "duration_ms": 203664,
-      "name": "Always Been You",
-      "url": "https://open.spotify.com/track/5Yoj2Tr83tfpzTbwR643pa"
+      "duration_ms": 176761,
+      "name": "Heavy as Lead",
+      "url": "https://open.spotify.com/track/59HQVKZfaKycUzRTtp1zDO"
     },
     {
       "added_at": "2026-07-17 15:52:29",
@@ -2179,22 +2195,6 @@
       "duration_ms": 125880,
       "name": "Sunshine State of Mind (with Shwayze & sammy rash)",
       "url": "https://open.spotify.com/track/0aUAIqpOHwdUvf6jLvjCjl"
-    },
-    {
-      "added_at": "2026-07-17 15:52:29",
-      "album": {
-        "name": "Heavy as Lead",
-        "url": "https://open.spotify.com/album/1uqKKrSpCBx15YzUY3f55m"
-      },
-      "artists": [
-        {
-          "name": "Rebelution",
-          "url": "https://open.spotify.com/artist/2WjvvwAX0mdWwq3aFuUdtc"
-        }
-      ],
-      "duration_ms": 176761,
-      "name": "Heavy as Lead",
-      "url": "https://open.spotify.com/track/59HQVKZfaKycUzRTtp1zDO"
     },
     {
       "added_at": "2026-07-17 15:52:29",
@@ -2551,26 +2551,6 @@
     {
       "added_at": "2026-07-17 15:52:29",
       "album": {
-        "name": "Catch My Wave",
-        "url": "https://open.spotify.com/album/6QSZi8vL18DTDQvP3pXrgo"
-      },
-      "artists": [
-        {
-          "name": "Cisco Adler",
-          "url": "https://open.spotify.com/artist/23apFYuBTpFemqLDn8ViLW"
-        },
-        {
-          "name": "Iration",
-          "url": "https://open.spotify.com/artist/0q9lPhJHW5R9J7RXIJRbTk"
-        }
-      ],
-      "duration_ms": 194386,
-      "name": "Catch My Wave",
-      "url": "https://open.spotify.com/track/7k94tKY98gAeq1sTvPPRWW"
-    },
-    {
-      "added_at": "2026-07-17 15:52:29",
-      "album": {
         "name": "Forward I Will Go",
         "url": "https://open.spotify.com/album/56tMQe3320UxHWkAJdYcNt"
       },
@@ -2587,6 +2567,26 @@
       "duration_ms": 179732,
       "name": "Forward I Will Go",
       "url": "https://open.spotify.com/track/4KrOo78db1JDkVVdVSL0ou"
+    },
+    {
+      "added_at": "2026-07-17 15:52:29",
+      "album": {
+        "name": "Catch My Wave",
+        "url": "https://open.spotify.com/album/6QSZi8vL18DTDQvP3pXrgo"
+      },
+      "artists": [
+        {
+          "name": "Cisco Adler",
+          "url": "https://open.spotify.com/artist/23apFYuBTpFemqLDn8ViLW"
+        },
+        {
+          "name": "Iration",
+          "url": "https://open.spotify.com/artist/0q9lPhJHW5R9J7RXIJRbTk"
+        }
+      ],
+      "duration_ms": 194386,
+      "name": "Catch My Wave",
+      "url": "https://open.spotify.com/track/7k94tKY98gAeq1sTvPPRWW"
     },
     {
       "added_at": "2026-07-17 15:52:29",

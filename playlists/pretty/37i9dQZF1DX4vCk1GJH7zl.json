@@ -1,6 +1,6 @@
 {
   "description": "Sucessos e novidades do rock calminho pra relaxar o seu dia! Foto: Flerte Flamingo",
-  "num_followers": 157465,
+  "num_followers": 157460,
   "original_name": "Rock Leve",
   "owner": {
     "name": "Spotify",
@@ -39,6 +39,26 @@
       "duration_ms": 254062,
       "name": "Por Enquanto - Ao Vivo",
       "url": "https://open.spotify.com/track/3H2oROvmrOu4hnf3Xv7pjU"
+    },
+    {
+      "added_at": "2026-12-04 03:03:17",
+      "album": {
+        "name": "Calmo",
+        "url": "https://open.spotify.com/album/6qyS648OD8JhbdrLxcR1sF"
+      },
+      "artists": [
+        {
+          "name": "Humberto Gessinger",
+          "url": "https://open.spotify.com/artist/4A4HpNHrbu2nzPyIGFTaJ5"
+        },
+        {
+          "name": "Duca Leindecker",
+          "url": "https://open.spotify.com/artist/1265uXcvod5t28vgWMUH9U"
+        }
+      ],
+      "duration_ms": 167437,
+      "name": "Calmo",
+      "url": "https://open.spotify.com/track/1PQ2CNWw21L0v67Fap4YwJ"
     },
     {
       "added_at": "2026-12-04 03:03:17",
@@ -91,26 +111,6 @@
       "duration_ms": 228720,
       "name": "Guardei Voc\u00ea Aqui",
       "url": "https://open.spotify.com/track/0xL0pZRHQtqCQVZX7z8ASI"
-    },
-    {
-      "added_at": "2026-12-04 03:03:17",
-      "album": {
-        "name": "Calmo",
-        "url": "https://open.spotify.com/album/6qyS648OD8JhbdrLxcR1sF"
-      },
-      "artists": [
-        {
-          "name": "Humberto Gessinger",
-          "url": "https://open.spotify.com/artist/4A4HpNHrbu2nzPyIGFTaJ5"
-        },
-        {
-          "name": "Duca Leindecker",
-          "url": "https://open.spotify.com/artist/1265uXcvod5t28vgWMUH9U"
-        }
-      ],
-      "duration_ms": 167437,
-      "name": "Calmo",
-      "url": "https://open.spotify.com/track/1PQ2CNWw21L0v67Fap4YwJ"
     },
     {
       "added_at": "2026-12-04 03:03:17",
@@ -451,6 +451,22 @@
     {
       "added_at": "2026-12-04 03:03:17",
       "album": {
+        "name": "Tudo Fica Bem (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/3ELasphaer4uFY996px5iC"
+      },
+      "artists": [
+        {
+          "name": "Tianastacia",
+          "url": "https://open.spotify.com/artist/3ucYi2JRu3j12lHbfqms9u"
+        }
+      ],
+      "duration_ms": 165489,
+      "name": "Tudo Fica Bem - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/5IQiul9hH6sL4WNm8QS397"
+    },
+    {
+      "added_at": "2026-12-04 03:03:17",
+      "album": {
         "name": "Quanto Tempo Demora Um M\u00eas",
         "url": "https://open.spotify.com/album/6umXN07xdVY0zfabiVqrf8"
       },
@@ -467,18 +483,26 @@
     {
       "added_at": "2026-12-04 03:03:17",
       "album": {
-        "name": "Tudo Fica Bem (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/3ELasphaer4uFY996px5iC"
+        "name": "Olha (Ao Vivo)",
+        "url": "https://open.spotify.com/album/7rdkUMxJldLwK6FsfElzeH"
       },
       "artists": [
         {
-          "name": "Tianastacia",
-          "url": "https://open.spotify.com/artist/3ucYi2JRu3j12lHbfqms9u"
+          "name": "Far From Alaska",
+          "url": "https://open.spotify.com/artist/1ztNPX8z169arfAY0TWFLB"
+        },
+        {
+          "name": "Lenine",
+          "url": "https://open.spotify.com/artist/4YLBdrR3DVSMncm785NH6C"
+        },
+        {
+          "name": "Nova Orquestra",
+          "url": "https://open.spotify.com/artist/4uzwSJoGCB3DhCmFhhTS31"
         }
       ],
-      "duration_ms": 165489,
-      "name": "Tudo Fica Bem - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/5IQiul9hH6sL4WNm8QS397"
+      "duration_ms": 235294,
+      "name": "Olha - Ao Vivo",
+      "url": "https://open.spotify.com/track/5CvJrLIPIKMZOydisCcByM"
     },
     {
       "added_at": "2026-12-04 03:03:17",
@@ -515,30 +539,6 @@
       "duration_ms": 207500,
       "name": "Eu",
       "url": "https://open.spotify.com/track/6IZNBwp5vv2GlDuMxhmq5D"
-    },
-    {
-      "added_at": "2026-12-04 03:03:17",
-      "album": {
-        "name": "Olha (Ao Vivo)",
-        "url": "https://open.spotify.com/album/7rdkUMxJldLwK6FsfElzeH"
-      },
-      "artists": [
-        {
-          "name": "Far From Alaska",
-          "url": "https://open.spotify.com/artist/1ztNPX8z169arfAY0TWFLB"
-        },
-        {
-          "name": "Lenine",
-          "url": "https://open.spotify.com/artist/4YLBdrR3DVSMncm785NH6C"
-        },
-        {
-          "name": "Nova Orquestra",
-          "url": "https://open.spotify.com/artist/4uzwSJoGCB3DhCmFhhTS31"
-        }
-      ],
-      "duration_ms": 235294,
-      "name": "Olha - Ao Vivo",
-      "url": "https://open.spotify.com/track/5CvJrLIPIKMZOydisCcByM"
     },
     {
       "added_at": "2026-12-04 03:03:17",
@@ -623,22 +623,6 @@
     {
       "added_at": "2026-12-04 03:03:17",
       "album": {
-        "name": "Outro Mundo, Outro Lugar",
-        "url": "https://open.spotify.com/album/3AgoiJrNp2FvpBca5Vw0Hl"
-      },
-      "artists": [
-        {
-          "name": "Ls Jack",
-          "url": "https://open.spotify.com/artist/7xuzwG9aC7R0ftU6OSs6pX"
-        }
-      ],
-      "duration_ms": 226186,
-      "name": "Outro Mundo, Outro Lugar",
-      "url": "https://open.spotify.com/track/3GJLage5Or93NKfZAsqISf"
-    },
-    {
-      "added_at": "2026-12-04 03:03:17",
-      "album": {
         "name": "Vou Te Encontrar (Ao Vivo)",
         "url": "https://open.spotify.com/album/5ImqZSq0E0Q5GGs9V6vvLr"
       },
@@ -671,6 +655,22 @@
     {
       "added_at": "2026-12-04 03:03:17",
       "album": {
+        "name": "Outro Mundo, Outro Lugar",
+        "url": "https://open.spotify.com/album/3AgoiJrNp2FvpBca5Vw0Hl"
+      },
+      "artists": [
+        {
+          "name": "Ls Jack",
+          "url": "https://open.spotify.com/artist/7xuzwG9aC7R0ftU6OSs6pX"
+        }
+      ],
+      "duration_ms": 226186,
+      "name": "Outro Mundo, Outro Lugar",
+      "url": "https://open.spotify.com/track/3GJLage5Or93NKfZAsqISf"
+    },
+    {
+      "added_at": "2026-12-04 03:03:17",
+      "album": {
         "name": "Vida Real",
         "url": "https://open.spotify.com/album/7pfiQUMW4GxfeLDaIZPKcE"
       },
@@ -699,6 +699,22 @@
       "duration_ms": 268160,
       "name": "P\u00e1ssaro Livre",
       "url": "https://open.spotify.com/track/0x5cpU5Hup1Rtv8X7tyEx9"
+    },
+    {
+      "added_at": "2026-12-04 03:03:17",
+      "album": {
+        "name": "Jardins da Babil\u00f4nia",
+        "url": "https://open.spotify.com/album/4Kw69wsBFl5uk0ihSvT2Wj"
+      },
+      "artists": [
+        {
+          "name": "Ana Ca\u00f1as",
+          "url": "https://open.spotify.com/artist/4v1mao101nIWvxzotCSKyz"
+        }
+      ],
+      "duration_ms": 200175,
+      "name": "Jardins da Babil\u00f4nia",
+      "url": "https://open.spotify.com/track/6WrAU8YZweTk0aHC7a0A0x"
     },
     {
       "added_at": "2026-12-04 03:03:17",
@@ -759,22 +775,6 @@
       "duration_ms": 206489,
       "name": "No Fundo Todo Mundo Quer Amor",
       "url": "https://open.spotify.com/track/6BQhvkbSK4jVoZUB4Z60J2"
-    },
-    {
-      "added_at": "2026-12-04 03:03:17",
-      "album": {
-        "name": "Jardins da Babil\u00f4nia",
-        "url": "https://open.spotify.com/album/4Kw69wsBFl5uk0ihSvT2Wj"
-      },
-      "artists": [
-        {
-          "name": "Ana Ca\u00f1as",
-          "url": "https://open.spotify.com/artist/4v1mao101nIWvxzotCSKyz"
-        }
-      ],
-      "duration_ms": 200175,
-      "name": "Jardins da Babil\u00f4nia",
-      "url": "https://open.spotify.com/track/6WrAU8YZweTk0aHC7a0A0x"
     },
     {
       "added_at": "2026-12-04 03:03:17",

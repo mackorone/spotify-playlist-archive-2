@@ -4,7 +4,7 @@
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-3,393 songs - 7 day 10 hr 11 min
+3,396 songs - 7 day 10 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -374,6 +374,7 @@
 | [Boxes](https://open.spotify.com/track/0RoHkrOwFAO89ZaO9SiSGJ) | [Crawford Mack](https://open.spotify.com/artist/6CKMgHCNRQ5bQTV0Nx4LuM) | [Boxes](https://open.spotify.com/album/4Ki4QozXoDwZecEHX7CnZk) | 3:24 | 2026-11-02 | 2026-12-04 |
 | [Boy Next Door](https://open.spotify.com/track/5EHR4uVoXlshVyS5GpsiaD) | [Puri](https://open.spotify.com/artist/66Fil4hOah2YFjf7HRBRGz) | [Boy Next Door](https://open.spotify.com/album/5dqky6vKPGW81nAaSshzr3) | 2:03 | 2026-05-20 | 2026-06-23 |
 | [Braid My Hair](https://open.spotify.com/track/0oUyonTITFk5FMt8JNMbPV) | [N0blanket](https://open.spotify.com/artist/68S3MrSWyLSHzMwK9w6RhK) | [Braid My Hair](https://open.spotify.com/album/4tZer5eOBJChWWPokfoDvE) | 2:18 | 2026-12-01 |  |
+| [brAIn](https://open.spotify.com/track/6a4IeweGf4IIUuPgOeZvB8) | [Mrithik M S](https://open.spotify.com/artist/4dow4jkIQQzLVdlG2dAehj) | [brAIn](https://open.spotify.com/album/4RU0xvaI9NtmIL7gIVtofP) | 1:29 | 2026-12-06 |  |
 | [BRAINROT](https://open.spotify.com/track/0crSsxSRmxYpJyxiCG1TcE) | [Twmmy](https://open.spotify.com/artist/5THmuI6mHhk4dkJcLEJSBx) | [BRAINROT](https://open.spotify.com/album/3GmZ7TzBiquSsOlnAMaEkZ) | 2:57 | 2025-10-30 | 2025-12-01 |
 | [Break In Color](https://open.spotify.com/track/5JSCBEp4St2LW0K9SF5T47) | [Velour](https://open.spotify.com/artist/2gnFFtzPgBpwBepDNSPZO7) | [Break In Color](https://open.spotify.com/album/2ltP4ML5BGlHi6MdKXjal2) | 1:29 | 2025-11-14 | 2025-12-15 |
 | [Break Your Habits](https://open.spotify.com/track/3Qfex2WF00VyUVnZVrqEXQ) | [Tomigotti](https://open.spotify.com/artist/3YFm69NGpg7uQg3nmLYLy9) | [Break Your Habits](https://open.spotify.com/album/3DHUcRRookJkKs0tRUvXY7) | 2:58 | 2026-02-10 | 2026-03-14 |
@@ -499,6 +500,7 @@
 | [Christmas in Me](https://open.spotify.com/track/5mHkSXUJrBoIzPxuGLmjBI) | [Sacred Clown](https://open.spotify.com/artist/7pZXx2a9snGwvGHHzBp5Ez) | [Christmas in Me](https://open.spotify.com/album/3OwtV2MbOTyFi3ycXLj0fR) | 3:22 | 2025-12-02 | 2026-01-04 |
 | [Christmas Moon](https://open.spotify.com/track/3XCymiof4DDvUeZccr5X4v) | [Mare E Sheehan](https://open.spotify.com/artist/7AoXGlS8YP1Kf2HtjAJmAW) | [Christmas Moon](https://open.spotify.com/album/5dDTdCC5C3pRLUqe0oCSXy) | 3:17 | 2026-12-05 |  |
 | [Christmas Peace](https://open.spotify.com/track/29yRKDDMkY1KsfCmdOL6a7) | [Écho De Mars](https://open.spotify.com/artist/24j9NKdaYYDm8k2QpVgYpA) | [Christmas Peace](https://open.spotify.com/album/3v1OBCFwYCvLRmpj0EJTyo) | 3:50 | 2025-12-08 | 2026-01-15 |
+| [Christmas Song](https://open.spotify.com/track/1bEsS0lEwvpfcuZmCMYlwx) | [Tramp Sail](https://open.spotify.com/artist/11QpwimYAQJPzcke9vtxgy) | [Christmas Song](https://open.spotify.com/album/62F2X3HIF4g4YhHot30kbu) | 5:07 | 2026-12-06 |  |
 | [Christmas Through it All](https://open.spotify.com/track/6Yh7PPMuZSVZjPUhGIH4qc) | [CJ Penn](https://open.spotify.com/artist/0p0CNZoGU847Dom1HO4czD) | [Christmas Through it All](https://open.spotify.com/album/0ks3C431zoHoiMS4iNpUZT) | 3:09 | 2025-11-14 | 2025-12-15 |
 | [Christmas with You](https://open.spotify.com/track/31DAxBe8mCEzBjwiOZiAbv) | [Midnight Son](https://open.spotify.com/artist/5Ehjve6JJioXns7mYbrgbI) | [Christmas with You](https://open.spotify.com/album/0hUH16ibQjsLk9fH3xaPPW) | 3:01 | 2026-11-17 |  |
 | [Chrome Halo](https://open.spotify.com/track/7AmLh1XQuSe8Lp7paATSvD) | [Void Chrome](https://open.spotify.com/artist/4NACUo2GNrKsKUcyyL4p6Z), [Aeroglass](https://open.spotify.com/artist/58IwsZZek1RY0sPr3VZ1SM), [Funk Lazarus](https://open.spotify.com/artist/27Lj5gvLs9RK7jYpd3q5Cf), [Hologram Heartthrob](https://open.spotify.com/artist/0kCn95ksQeqzPeockcg5Ij), [Stasis Core](https://open.spotify.com/artist/7jGouNuqGNIPzU3TBguRPj), [Horizon 198XJX](https://open.spotify.com/artist/4fbS2NSYrUdPHo0iZKlL4Q) | [Neon Velocity](https://open.spotify.com/album/0IygatZ9HDyZ57eEtW4wf5) | 2:22 | 2026-08-31 | 2026-10-01 |
@@ -2087,6 +2089,7 @@
 | [Oh My Love](https://open.spotify.com/track/2SPwtq8CtpbWm0FQV2S1sO) | [Noah Grayson](https://open.spotify.com/artist/2HJMFKRf4xISAyPK3oSGlq), [Luné](https://open.spotify.com/artist/42URj5wwbtN07LSKYhdsLL) | [Oh My Love](https://open.spotify.com/album/5UkEk9cpinHEsXfaXPmWBM) | 3:49 | 2026-01-21 | 2026-02-05 |
 | [Oh To Be Loved](https://open.spotify.com/track/4NINnuttrQkm7rK8uB9sno) | [Bernard Yagee](https://open.spotify.com/artist/0Bjov8cf7WRRVnjDHhn6VE) | [Oh To Be Loved](https://open.spotify.com/album/5IDn2XwQQdJAvY5Ww1JQb2) | 3:15 | 2026-08-29 | 2026-10-01 |
 | [Oh, Well \- Remastered](https://open.spotify.com/track/2deTi8FaLsbB2tVUyHEFpI) | [Reggie Gray](https://open.spotify.com/artist/1n74ONSmpTNu4WYwMGxKHh) | [Up From Under \(Remastered\)](https://open.spotify.com/album/5blIQ6kimRobK0Vo7JtCyY) | 2:48 | 2026-01-23 | 2026-02-24 |
+| [Oh, What a Pity](https://open.spotify.com/track/6YWySEP9nQtnLpWjjrlwl9) | [Zdravko Toholj](https://open.spotify.com/artist/2F0KSHKsWUxKzGWMFDS5Uj) | [Oh, What a Pity](https://open.spotify.com/album/3AQxBOmWAAAm3otg1aVrkE) | 2:27 | 2026-12-06 |  |
 | [Ohne Sorgen](https://open.spotify.com/track/7476N8a2Nq5Ffzu0U9hdyO) | [Jamie Avenue](https://open.spotify.com/artist/3aD5TezjIV8dFvwxK57wuG), [Mike Tunes](https://open.spotify.com/artist/0E5f40fsAFy4ZmzANkX3t1) | [Ohne Sorgen](https://open.spotify.com/album/7EOJvO9kUTpF7DocUfyM1u) | 2:22 | 2026-02-25 | 2026-03-28 |
 | [Old Age](https://open.spotify.com/track/7mr020BsS8ucWUoyn1EqM3) | [1100](https://open.spotify.com/artist/0udbah3aryBR7bduL0pIr6), [AMIANGELIKA](https://open.spotify.com/artist/2slfgfuDpiNgvjhy0EImUu) | [Old Age](https://open.spotify.com/album/3ebtbu8s9W9a4AUP5T6feh) | 3:56 | 2025-10-28 | 2025-11-30 |
 | [Oly Walker](https://open.spotify.com/track/21QvbgwIx5nkDOW8VTD8bG) | [Calin Apostol](https://open.spotify.com/artist/1f3lPMCrMaZvqgIalwRdkE) | [Oly Walker](https://open.spotify.com/album/33hjgQV3R8XW6YuczsRMTd) | 2:55 | 2026-01-16 | 2026-02-17 |

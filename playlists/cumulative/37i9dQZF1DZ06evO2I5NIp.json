@@ -132,7 +132,7 @@
       ],
       "date_added": "2022-08-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-17",
+      "date_removed": null,
       "duration_ms": 171026,
       "name": "Baby Don't Do It",
       "url": "https://open.spotify.com/track/5kOI40ScJts057FfbPuPN7"
@@ -2082,7 +2082,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 303640,
       "name": "Steamy Windows",
       "url": "https://open.spotify.com/track/4oQZJf1VrkWnGVcLQ8rUxj"
@@ -2744,7 +2744,7 @@
       ],
       "date_added": "2026-05-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 252747,
       "name": "Walk Until I Ride",
       "url": "https://open.spotify.com/track/4oTb36MHmlBJHikriDUQhj"
@@ -2916,6 +2916,24 @@
       "duration_ms": 205089,
       "name": "Why Why Why",
       "url": "https://open.spotify.com/track/11GOb5ofI9OCWG3ekCKRmN"
+    },
+    {
+      "album": {
+        "name": "Wicked",
+        "url": "https://open.spotify.com/album/0DaEqzbN2sKZR0aOmYgLNp"
+      },
+      "artists": [
+        {
+          "name": "Shemekia Copeland",
+          "url": "https://open.spotify.com/artist/4CNjyWtO59j6Ih6S0n73ee"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200106,
+      "name": "Wild, Wild Woman",
+      "url": "https://open.spotify.com/track/1UbTCTb3wPlOEJvSHI6paP"
     },
     {
       "album": {

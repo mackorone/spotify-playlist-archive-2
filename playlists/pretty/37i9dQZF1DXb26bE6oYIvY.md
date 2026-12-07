@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb26bE6oYIvY.md) - [plain]
 
 > The videos we couldn't stop watching this year\. Music videos only on Premium.
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,631 likes - 40 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,973 likes - 40 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

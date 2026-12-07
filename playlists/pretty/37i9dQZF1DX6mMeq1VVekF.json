@@ -1,6 +1,6 @@
 {
   "description": "No tags, no labels - just free form. Cover: Alewya",
-  "num_followers": 180936,
+  "num_followers": 180930,
   "original_name": "Free Form",
   "owner": {
     "name": "Spotify",
@@ -219,26 +219,6 @@
     {
       "added_at": "2026-05-28 23:00:52",
       "album": {
-        "name": "LOVE ON DIGITAL",
-        "url": "https://open.spotify.com/album/7ChitlgU5oFgKmjLtViJ8K"
-      },
-      "artists": [
-        {
-          "name": "DESTIN CONRAD",
-          "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
-        },
-        {
-          "name": "Kehlani",
-          "url": "https://open.spotify.com/artist/0cGUm45nv7Z6M6qdXYQGTX"
-        }
-      ],
-      "duration_ms": 225444,
-      "name": "BAD BITCHES",
-      "url": "https://open.spotify.com/track/5ld2rB0d5nG8RTQRRmkxNa"
-    },
-    {
-      "added_at": "2026-05-28 23:00:52",
-      "album": {
         "name": "Miss You",
         "url": "https://open.spotify.com/album/1SdzUAaeUy54xHAgWo2Gcg"
       },
@@ -255,6 +235,26 @@
       "duration_ms": 224826,
       "name": "Miss You",
       "url": "https://open.spotify.com/track/6JSb9ZQroda8Lgd4rF8o60"
+    },
+    {
+      "added_at": "2026-05-28 23:00:52",
+      "album": {
+        "name": "LOVE ON DIGITAL",
+        "url": "https://open.spotify.com/album/7ChitlgU5oFgKmjLtViJ8K"
+      },
+      "artists": [
+        {
+          "name": "DESTIN CONRAD",
+          "url": "https://open.spotify.com/artist/4jwROPSUkTkohLCRiyjiZZ"
+        },
+        {
+          "name": "Kehlani",
+          "url": "https://open.spotify.com/artist/0cGUm45nv7Z6M6qdXYQGTX"
+        }
+      ],
+      "duration_ms": 225444,
+      "name": "BAD BITCHES",
+      "url": "https://open.spotify.com/track/5ld2rB0d5nG8RTQRRmkxNa"
     },
     {
       "added_at": "2026-05-28 23:00:52",
@@ -307,6 +307,22 @@
     {
       "added_at": "2026-05-28 23:00:52",
       "album": {
+        "name": "Wasteman",
+        "url": "https://open.spotify.com/album/2xJKS127RMqv3KpKeiW6Do"
+      },
+      "artists": [
+        {
+          "name": "V.I.C",
+          "url": "https://open.spotify.com/artist/5fCJ5gYcUcJeDkrsCevigg"
+        }
+      ],
+      "duration_ms": 145879,
+      "name": "Wasteman",
+      "url": "https://open.spotify.com/track/2KEjyn86eHFkWVVjaCUZk9"
+    },
+    {
+      "added_at": "2026-05-28 23:00:52",
+      "album": {
         "name": "wHIMSY",
         "url": "https://open.spotify.com/album/4JbxuyZJlpIyvXhVCRoq9E"
       },
@@ -323,22 +339,6 @@
       "duration_ms": 193714,
       "name": "wASH U AWAY",
       "url": "https://open.spotify.com/track/6rrv9Ye4cQSGAjSSZOYp1x"
-    },
-    {
-      "added_at": "2026-05-28 23:00:52",
-      "album": {
-        "name": "Wasteman",
-        "url": "https://open.spotify.com/album/2xJKS127RMqv3KpKeiW6Do"
-      },
-      "artists": [
-        {
-          "name": "V.I.C",
-          "url": "https://open.spotify.com/artist/5fCJ5gYcUcJeDkrsCevigg"
-        }
-      ],
-      "duration_ms": 145879,
-      "name": "Wasteman",
-      "url": "https://open.spotify.com/track/2KEjyn86eHFkWVVjaCUZk9"
     },
     {
       "added_at": "2026-05-28 23:00:52",
@@ -755,26 +755,6 @@
     {
       "added_at": "2026-05-28 23:00:52",
       "album": {
-        "name": "BLACKS LAW",
-        "url": "https://open.spotify.com/album/3JG5TTWwvr0IEtb5OyKxWe"
-      },
-      "artists": [
-        {
-          "name": "Bricknasty",
-          "url": "https://open.spotify.com/artist/3BcbwxzJm5f0yppgo2Vatd"
-        },
-        {
-          "name": "F3miii",
-          "url": "https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s"
-        }
-      ],
-      "duration_ms": 223846,
-      "name": "i hope you're ready",
-      "url": "https://open.spotify.com/track/5aG0VbqVEE7Egpdc2YLBzZ"
-    },
-    {
-      "added_at": "2026-05-28 23:00:52",
-      "album": {
         "name": "To Be Found",
         "url": "https://open.spotify.com/album/4BtnAuulML7FN3rALzq7sr"
       },
@@ -795,6 +775,26 @@
       "duration_ms": 220165,
       "name": "To Be Found",
       "url": "https://open.spotify.com/track/2vU95jI1hFEHcKgonUcrlF"
+    },
+    {
+      "added_at": "2026-05-28 23:00:52",
+      "album": {
+        "name": "BLACKS LAW",
+        "url": "https://open.spotify.com/album/3JG5TTWwvr0IEtb5OyKxWe"
+      },
+      "artists": [
+        {
+          "name": "Bricknasty",
+          "url": "https://open.spotify.com/artist/3BcbwxzJm5f0yppgo2Vatd"
+        },
+        {
+          "name": "F3miii",
+          "url": "https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s"
+        }
+      ],
+      "duration_ms": 223846,
+      "name": "i hope you're ready",
+      "url": "https://open.spotify.com/track/5aG0VbqVEE7Egpdc2YLBzZ"
     },
     {
       "added_at": "2026-05-28 23:00:52",
@@ -1067,18 +1067,18 @@
     {
       "added_at": "2026-05-28 23:00:52",
       "album": {
-        "name": "WHITE NOISE",
-        "url": "https://open.spotify.com/album/1Ed7eYD0Z6o1BZU5p5mjtd"
+        "name": "Know Yourself",
+        "url": "https://open.spotify.com/album/7nlEUHiivhC4V9mbmLcDdX"
       },
       "artists": [
         {
-          "name": "Monster Florence",
-          "url": "https://open.spotify.com/artist/2HSKYZUpx7rynGKcOI46e9"
+          "name": "Kae Tempest",
+          "url": "https://open.spotify.com/artist/1YcprGtF13BYCZQK9jYPEw"
         }
       ],
-      "duration_ms": 192982,
-      "name": "WHITE NOISE",
-      "url": "https://open.spotify.com/track/5HT8TOYAhw3sfvqZowrVMH"
+      "duration_ms": 160113,
+      "name": "Know Yourself",
+      "url": "https://open.spotify.com/track/3CZrKsC8qiP6byNgqKXEfV"
     }
   ],
   "unique_name": "Free Form",

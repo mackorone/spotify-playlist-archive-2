@@ -463,6 +463,24 @@
     },
     {
       "album": {
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134551,
+      "name": "Drums of War - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/69hjUTfuNXqXob9T8wsEmN"
+    },
+    {
+      "album": {
         "name": "Ire",
         "url": "https://open.spotify.com/album/7712cWOELt2oQyxrlFWY8D"
       },
@@ -582,7 +600,7 @@
       ],
       "date_added": "2022-06-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 211100,
       "name": "Gimme AD",
       "url": "https://open.spotify.com/track/6aiL3ftGl86lXUWkYuN05E"
@@ -1166,10 +1184,32 @@
       ],
       "date_added": "2022-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 230063,
       "name": "Shadow Boxing",
       "url": "https://open.spotify.com/track/0IjgnngXXRb1adm4kYVeB2"
+    },
+    {
+      "album": {
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        },
+        {
+          "name": "Nooky",
+          "url": "https://open.spotify.com/artist/5CCyr43Q4JJ85Cz6Ln28gs"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 353955,
+      "name": "Shadow Boxing - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/7ja0m6siDsNWkbWAy0zdZo"
     },
     {
       "album": {

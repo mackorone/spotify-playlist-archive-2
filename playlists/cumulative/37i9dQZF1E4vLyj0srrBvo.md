@@ -2,7 +2,7 @@
 
 ### [Grimes Radio](https://open.spotify.com/playlist/37i9dQZF1E4vLyj0srrBvo)
 
-> With Crystal Castles, Pastel Ghost, Phantogram and more
+> With Crystal Castles, Pastel Ghost, Magdalena Bay and more
 
 1,861 songs - 4 day 18 hr 33 min
 

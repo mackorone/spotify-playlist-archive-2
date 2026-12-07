@@ -1,6 +1,6 @@
 {
   "description": "Die Playlist zur Wasserpfeife. Cover: Shirin David, Summer Cem",
-  "num_followers": 904803,
+  "num_followers": 904727,
   "original_name": "Shisha Club",
   "owner": {
     "name": "Spotify",
@@ -347,26 +347,18 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
-        "name": "STRASSE",
-        "url": "https://open.spotify.com/album/6UlpE9Y7MeUoiAJrHh8g7W"
+        "name": "hotels & skylines",
+        "url": "https://open.spotify.com/album/45Y8d3ArBD3XPVrdYUfebt"
       },
       "artists": [
         {
-          "name": "Cave",
-          "url": "https://open.spotify.com/artist/2LAMcjEMXfL8mWohcAkCF9"
-        },
-        {
-          "name": "Amo",
-          "url": "https://open.spotify.com/artist/3F2BUPEkX9IDaRYAeJN0Gh"
-        },
-        {
-          "name": "Soufian",
-          "url": "https://open.spotify.com/artist/3Vnl7pKDxagUgRJ3NMtEcE"
+          "name": "Lyno Nine8",
+          "url": "https://open.spotify.com/artist/6tsVNQekIFCnHgY0xrcCuh"
         }
       ],
-      "duration_ms": 154434,
-      "name": "STRASSE",
-      "url": "https://open.spotify.com/track/7pRWIMEOT4YMZcsm4YMA3G"
+      "duration_ms": 138913,
+      "name": "hotels & skylines",
+      "url": "https://open.spotify.com/track/2aeC1sWpv4bTN61yadaHUk"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -391,18 +383,26 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
-        "name": "hotels & skylines",
-        "url": "https://open.spotify.com/album/45Y8d3ArBD3XPVrdYUfebt"
+        "name": "STRASSE",
+        "url": "https://open.spotify.com/album/6UlpE9Y7MeUoiAJrHh8g7W"
       },
       "artists": [
         {
-          "name": "Lyno Nine8",
-          "url": "https://open.spotify.com/artist/6tsVNQekIFCnHgY0xrcCuh"
+          "name": "Cave",
+          "url": "https://open.spotify.com/artist/2LAMcjEMXfL8mWohcAkCF9"
+        },
+        {
+          "name": "Amo",
+          "url": "https://open.spotify.com/artist/3F2BUPEkX9IDaRYAeJN0Gh"
+        },
+        {
+          "name": "Soufian",
+          "url": "https://open.spotify.com/artist/3Vnl7pKDxagUgRJ3NMtEcE"
         }
       ],
-      "duration_ms": 138913,
-      "name": "hotels & skylines",
-      "url": "https://open.spotify.com/track/2aeC1sWpv4bTN61yadaHUk"
+      "duration_ms": 154434,
+      "name": "STRASSE",
+      "url": "https://open.spotify.com/track/7pRWIMEOT4YMZcsm4YMA3G"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -523,26 +523,6 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
-        "name": "STARBOYZ",
-        "url": "https://open.spotify.com/album/1GRCiDDDgMNf3jWnM9efjJ"
-      },
-      "artists": [
-        {
-          "name": "Jazeek",
-          "url": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
-        },
-        {
-          "name": "Luciano",
-          "url": "https://open.spotify.com/artist/3CJKkU0XuElRT1z8rEtIYg"
-        }
-      ],
-      "duration_ms": 152186,
-      "name": "GYALDEM",
-      "url": "https://open.spotify.com/track/3L3gjaGUsqpvWxi17lFLL9"
-    },
-    {
-      "added_at": "2026-12-03 23:00:37",
-      "album": {
         "name": "Vermisse",
         "url": "https://open.spotify.com/album/0MyJNG4dGUzXMOKRHQ20OB"
       },
@@ -559,6 +539,26 @@
       "duration_ms": 154653,
       "name": "Vermisse",
       "url": "https://open.spotify.com/track/0DAe8XAFqCfdL2F649pgN0"
+    },
+    {
+      "added_at": "2026-12-03 23:00:37",
+      "album": {
+        "name": "STARBOYZ",
+        "url": "https://open.spotify.com/album/1GRCiDDDgMNf3jWnM9efjJ"
+      },
+      "artists": [
+        {
+          "name": "Jazeek",
+          "url": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
+        },
+        {
+          "name": "Luciano",
+          "url": "https://open.spotify.com/artist/3CJKkU0XuElRT1z8rEtIYg"
+        }
+      ],
+      "duration_ms": 152186,
+      "name": "GYALDEM",
+      "url": "https://open.spotify.com/track/3L3gjaGUsqpvWxi17lFLL9"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -611,22 +611,6 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
-        "name": "Augenblick",
-        "url": "https://open.spotify.com/album/0VrSTsqdT4I9BrDmqlA4lC"
-      },
-      "artists": [
-        {
-          "name": "Pashanim",
-          "url": "https://open.spotify.com/artist/34LetYSjEuG2fBb4Z8PwPg"
-        }
-      ],
-      "duration_ms": 127071,
-      "name": "Augenblick",
-      "url": "https://open.spotify.com/track/628h6njwRhD653gUi1Hxbb"
-    },
-    {
-      "added_at": "2026-12-03 23:00:37",
-      "album": {
         "name": "Erinnerung",
         "url": "https://open.spotify.com/album/6vsV5GUrK6qjQiLNQ3anfh"
       },
@@ -639,6 +623,22 @@
       "duration_ms": 184093,
       "name": "Erinnerung",
       "url": "https://open.spotify.com/track/3ZytSzc7WgFeXLuGQjwuwr"
+    },
+    {
+      "added_at": "2026-12-03 23:00:37",
+      "album": {
+        "name": "Augenblick",
+        "url": "https://open.spotify.com/album/0VrSTsqdT4I9BrDmqlA4lC"
+      },
+      "artists": [
+        {
+          "name": "Pashanim",
+          "url": "https://open.spotify.com/artist/34LetYSjEuG2fBb4Z8PwPg"
+        }
+      ],
+      "duration_ms": 127071,
+      "name": "Augenblick",
+      "url": "https://open.spotify.com/track/628h6njwRhD653gUi1Hxbb"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -663,22 +663,6 @@
       "duration_ms": 157377,
       "name": "Que pasa",
       "url": "https://open.spotify.com/track/4fH8BbJKlb5jnmmXDroWe1"
-    },
-    {
-      "added_at": "2026-12-03 23:00:37",
-      "album": {
-        "name": "GEH VON HIER",
-        "url": "https://open.spotify.com/album/5QFt31vASR3wn6XkgdB5lF"
-      },
-      "artists": [
-        {
-          "name": "Jamal",
-          "url": "https://open.spotify.com/artist/3DwUvt0kzO3j1fMQa6UfTU"
-        }
-      ],
-      "duration_ms": 136500,
-      "name": "GEH VON HIER",
-      "url": "https://open.spotify.com/track/5mRM1823WjdJzQ12Shibvw"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -711,6 +695,22 @@
       "duration_ms": 171537,
       "name": "Glastisch",
       "url": "https://open.spotify.com/track/0h6Rex3lPLTAGotD2I6ZcS"
+    },
+    {
+      "added_at": "2026-12-03 23:00:37",
+      "album": {
+        "name": "GEH VON HIER",
+        "url": "https://open.spotify.com/album/5QFt31vASR3wn6XkgdB5lF"
+      },
+      "artists": [
+        {
+          "name": "Jamal",
+          "url": "https://open.spotify.com/artist/3DwUvt0kzO3j1fMQa6UfTU"
+        }
+      ],
+      "duration_ms": 136500,
+      "name": "GEH VON HIER",
+      "url": "https://open.spotify.com/track/5mRM1823WjdJzQ12Shibvw"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -851,22 +851,6 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
-        "name": "Ballon d'Or",
-        "url": "https://open.spotify.com/album/6m5qtGdEimUmtcLiDNKPEe"
-      },
-      "artists": [
-        {
-          "name": "Sosa La M",
-          "url": "https://open.spotify.com/artist/6bM6rpwjhvxuKSQ2OJ2eQC"
-        }
-      ],
-      "duration_ms": 112400,
-      "name": "Ballon d'Or",
-      "url": "https://open.spotify.com/track/27ozli2KWtDzTt86BuaRBq"
-    },
-    {
-      "added_at": "2026-12-03 23:00:37",
-      "album": {
         "name": "FUXWAVE",
         "url": "https://open.spotify.com/album/1tGwD7tn5s8bcNbArXQumh"
       },
@@ -883,6 +867,22 @@
       "duration_ms": 141866,
       "name": "FUXWAVE",
       "url": "https://open.spotify.com/track/07sc3ly0DOs1ssCajr9kbp"
+    },
+    {
+      "added_at": "2026-12-03 23:00:37",
+      "album": {
+        "name": "Ballon d'Or",
+        "url": "https://open.spotify.com/album/6m5qtGdEimUmtcLiDNKPEe"
+      },
+      "artists": [
+        {
+          "name": "Sosa La M",
+          "url": "https://open.spotify.com/artist/6bM6rpwjhvxuKSQ2OJ2eQC"
+        }
+      ],
+      "duration_ms": 112400,
+      "name": "Ballon d'Or",
+      "url": "https://open.spotify.com/track/27ozli2KWtDzTt86BuaRBq"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -987,26 +987,6 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
-        "name": "KOMM N\u00c4HER",
-        "url": "https://open.spotify.com/album/0OJKAf3ZhqDrVx0aTgsEWx"
-      },
-      "artists": [
-        {
-          "name": "Juju",
-          "url": "https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF"
-        },
-        {
-          "name": "RAF Camora",
-          "url": "https://open.spotify.com/artist/0Dvx6p8JDyzeOPGmaCIH1L"
-        }
-      ],
-      "duration_ms": 138224,
-      "name": "KOMM N\u00c4HER",
-      "url": "https://open.spotify.com/track/5bw4N8amK7DNOshwCDMgIJ"
-    },
-    {
-      "added_at": "2026-12-03 23:00:37",
-      "album": {
         "name": "Sommernacht",
         "url": "https://open.spotify.com/album/4Oxf9aFjAzv40XBaeUyaxw"
       },
@@ -1027,18 +1007,22 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
-        "name": "Lounge Musik",
-        "url": "https://open.spotify.com/album/1pLdJggyPTWxxbmxTQBJi8"
+        "name": "KOMM N\u00c4HER",
+        "url": "https://open.spotify.com/album/0OJKAf3ZhqDrVx0aTgsEWx"
       },
       "artists": [
         {
-          "name": "Pashanim",
-          "url": "https://open.spotify.com/artist/34LetYSjEuG2fBb4Z8PwPg"
+          "name": "Juju",
+          "url": "https://open.spotify.com/artist/4sg4no0TXdsrM1s4SVUwNF"
+        },
+        {
+          "name": "RAF Camora",
+          "url": "https://open.spotify.com/artist/0Dvx6p8JDyzeOPGmaCIH1L"
         }
       ],
-      "duration_ms": 118211,
-      "name": "Lounge City",
-      "url": "https://open.spotify.com/track/77edDDeo7gh25s1YUEenxX"
+      "duration_ms": 138224,
+      "name": "KOMM N\u00c4HER",
+      "url": "https://open.spotify.com/track/5bw4N8amK7DNOshwCDMgIJ"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -1055,6 +1039,22 @@
       "duration_ms": 171866,
       "name": "MON FR\u00c8RE",
       "url": "https://open.spotify.com/track/6UjrBp0tyzBG2n0ZgQ72Jv"
+    },
+    {
+      "added_at": "2026-12-03 23:00:37",
+      "album": {
+        "name": "Lounge Musik",
+        "url": "https://open.spotify.com/album/1pLdJggyPTWxxbmxTQBJi8"
+      },
+      "artists": [
+        {
+          "name": "Pashanim",
+          "url": "https://open.spotify.com/artist/34LetYSjEuG2fBb4Z8PwPg"
+        }
+      ],
+      "duration_ms": 118211,
+      "name": "Lounge City",
+      "url": "https://open.spotify.com/track/77edDDeo7gh25s1YUEenxX"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -1219,6 +1219,22 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
+        "name": "Mein Cutie <3",
+        "url": "https://open.spotify.com/album/73MU9R7JX5phaaO5StfOA7"
+      },
+      "artists": [
+        {
+          "name": "YUNG SAINT PAUL",
+          "url": "https://open.spotify.com/artist/7KPX8F8F0fLE0sYMTU4p9R"
+        }
+      ],
+      "duration_ms": 130914,
+      "name": "Mein Cutie <3",
+      "url": "https://open.spotify.com/track/4amIje1MIz0NbIzmso07tZ"
+    },
+    {
+      "added_at": "2026-12-03 23:00:37",
+      "album": {
         "name": "RMB (Ring My Bell) [German Remix]",
         "url": "https://open.spotify.com/album/6OW1qct9cLmltONqn6eri6"
       },
@@ -1235,22 +1251,6 @@
       "duration_ms": 176000,
       "name": "RMB (Ring My Bell) - German Remix",
       "url": "https://open.spotify.com/track/3PKcdvPkg0AKBcWZXu7KdU"
-    },
-    {
-      "added_at": "2026-12-03 23:00:37",
-      "album": {
-        "name": "Mein Cutie <3",
-        "url": "https://open.spotify.com/album/73MU9R7JX5phaaO5StfOA7"
-      },
-      "artists": [
-        {
-          "name": "YUNG SAINT PAUL",
-          "url": "https://open.spotify.com/artist/7KPX8F8F0fLE0sYMTU4p9R"
-        }
-      ],
-      "duration_ms": 130914,
-      "name": "Mein Cutie <3",
-      "url": "https://open.spotify.com/track/4amIje1MIz0NbIzmso07tZ"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -1275,22 +1275,6 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
-        "name": "Kodex",
-        "url": "https://open.spotify.com/album/7o0nZVcmciQEMApCgzwRkE"
-      },
-      "artists": [
-        {
-          "name": "Cave",
-          "url": "https://open.spotify.com/artist/2LAMcjEMXfL8mWohcAkCF9"
-        }
-      ],
-      "duration_ms": 130909,
-      "name": "KODEX",
-      "url": "https://open.spotify.com/track/4UkBELRYYTMUwyNl5PXSOU"
-    },
-    {
-      "added_at": "2026-12-03 23:00:37",
-      "album": {
         "name": "Nur Mailbox",
         "url": "https://open.spotify.com/album/4ilDdqTIkZk1FjB4IDCghU"
       },
@@ -1307,6 +1291,22 @@
       "duration_ms": 156000,
       "name": "Nur Mailbox",
       "url": "https://open.spotify.com/track/5InwXfb7WnudjoHEdmRLVy"
+    },
+    {
+      "added_at": "2026-12-03 23:00:37",
+      "album": {
+        "name": "Kodex",
+        "url": "https://open.spotify.com/album/7o0nZVcmciQEMApCgzwRkE"
+      },
+      "artists": [
+        {
+          "name": "Cave",
+          "url": "https://open.spotify.com/artist/2LAMcjEMXfL8mWohcAkCF9"
+        }
+      ],
+      "duration_ms": 130909,
+      "name": "KODEX",
+      "url": "https://open.spotify.com/track/4UkBELRYYTMUwyNl5PXSOU"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -1407,22 +1407,6 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
-        "name": "EL FENOMENO",
-        "url": "https://open.spotify.com/album/6dHMK4DSSmI349lUPXUKkp"
-      },
-      "artists": [
-        {
-          "name": "Summer Cem",
-          "url": "https://open.spotify.com/artist/3drqpTL4sQOckmAfF9i1wg"
-        }
-      ],
-      "duration_ms": 113000,
-      "name": "EL FENOMENO",
-      "url": "https://open.spotify.com/track/3GT4AolmOnwDbK3LL57ZXM"
-    },
-    {
-      "added_at": "2026-12-03 23:00:37",
-      "album": {
         "name": "so einfach",
         "url": "https://open.spotify.com/album/79YJNmJTtvOclU8oCkTg7M"
       },
@@ -1435,6 +1419,22 @@
       "duration_ms": 127776,
       "name": "so einfach",
       "url": "https://open.spotify.com/track/251CNLucRbRn7EjAYuXCgd"
+    },
+    {
+      "added_at": "2026-12-03 23:00:37",
+      "album": {
+        "name": "EL FENOMENO",
+        "url": "https://open.spotify.com/album/6dHMK4DSSmI349lUPXUKkp"
+      },
+      "artists": [
+        {
+          "name": "Summer Cem",
+          "url": "https://open.spotify.com/artist/3drqpTL4sQOckmAfF9i1wg"
+        }
+      ],
+      "duration_ms": 113000,
+      "name": "EL FENOMENO",
+      "url": "https://open.spotify.com/track/3GT4AolmOnwDbK3LL57ZXM"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -1499,22 +1499,6 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
-        "name": "OMG",
-        "url": "https://open.spotify.com/album/0KDQpQwQ0pHjZIIj0emoOs"
-      },
-      "artists": [
-        {
-          "name": "badm\u00f3mzjay",
-          "url": "https://open.spotify.com/artist/7oWrEQO1d3klp0Qrfh7a5h"
-        }
-      ],
-      "duration_ms": 148952,
-      "name": "OMG",
-      "url": "https://open.spotify.com/track/6Mmk1gQiShUr1FH2RzSHrH"
-    },
-    {
-      "added_at": "2026-12-03 23:00:37",
-      "album": {
         "name": "Gasolina",
         "url": "https://open.spotify.com/album/1J1ZqguNMzfDpjw0t9uXT6"
       },
@@ -1527,6 +1511,22 @@
       "duration_ms": 151165,
       "name": "Gasolina",
       "url": "https://open.spotify.com/track/4X1IZUzZupFxE0HRVPVTQ8"
+    },
+    {
+      "added_at": "2026-12-03 23:00:37",
+      "album": {
+        "name": "OMG",
+        "url": "https://open.spotify.com/album/0KDQpQwQ0pHjZIIj0emoOs"
+      },
+      "artists": [
+        {
+          "name": "badm\u00f3mzjay",
+          "url": "https://open.spotify.com/artist/7oWrEQO1d3klp0Qrfh7a5h"
+        }
+      ],
+      "duration_ms": 148952,
+      "name": "OMG",
+      "url": "https://open.spotify.com/track/6Mmk1gQiShUr1FH2RzSHrH"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -1587,6 +1587,22 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
+        "name": "Flightmode",
+        "url": "https://open.spotify.com/album/5NRWsp4JhVijiEaT6c52j7"
+      },
+      "artists": [
+        {
+          "name": "Lyno Nine8",
+          "url": "https://open.spotify.com/artist/6tsVNQekIFCnHgY0xrcCuh"
+        }
+      ],
+      "duration_ms": 130909,
+      "name": "Deja Vu",
+      "url": "https://open.spotify.com/track/6GwOZTqKF9IphoTTvKIgpD"
+    },
+    {
+      "added_at": "2026-12-03 23:00:37",
+      "album": {
         "name": "ME GUSTA",
         "url": "https://open.spotify.com/album/6Ujq2Cz49wZYpgQ7CQy7cC"
       },
@@ -1603,22 +1619,6 @@
       "duration_ms": 158000,
       "name": "ME GUSTA",
       "url": "https://open.spotify.com/track/4zxKZC3ekRDXocz4ccdVj5"
-    },
-    {
-      "added_at": "2026-12-03 23:00:37",
-      "album": {
-        "name": "Flightmode",
-        "url": "https://open.spotify.com/album/5NRWsp4JhVijiEaT6c52j7"
-      },
-      "artists": [
-        {
-          "name": "Lyno Nine8",
-          "url": "https://open.spotify.com/artist/6tsVNQekIFCnHgY0xrcCuh"
-        }
-      ],
-      "duration_ms": 130909,
-      "name": "Deja Vu",
-      "url": "https://open.spotify.com/track/6GwOZTqKF9IphoTTvKIgpD"
     },
     {
       "added_at": "2026-12-03 23:00:37",
@@ -1843,22 +1843,6 @@
     {
       "added_at": "2026-12-03 23:00:37",
       "album": {
-        "name": "Red Bull Weiss",
-        "url": "https://open.spotify.com/album/7yAkRP95MnetxqZqDc6lme"
-      },
-      "artists": [
-        {
-          "name": "Amo",
-          "url": "https://open.spotify.com/artist/3F2BUPEkX9IDaRYAeJN0Gh"
-        }
-      ],
-      "duration_ms": 110363,
-      "name": "Red Bull Weiss",
-      "url": "https://open.spotify.com/track/7bxNBMYMOy0m2GRs4vfZIa"
-    },
-    {
-      "added_at": "2026-12-03 23:00:37",
-      "album": {
         "name": "Alles",
         "url": "https://open.spotify.com/album/01BTZn6JgVZ6c4DmFwJ4SQ"
       },
@@ -1875,6 +1859,22 @@
       "duration_ms": 187317,
       "name": "Alles",
       "url": "https://open.spotify.com/track/7DbBL1xhWnlSwQTNup2kwg"
+    },
+    {
+      "added_at": "2026-12-03 23:00:37",
+      "album": {
+        "name": "Red Bull Weiss",
+        "url": "https://open.spotify.com/album/7yAkRP95MnetxqZqDc6lme"
+      },
+      "artists": [
+        {
+          "name": "Amo",
+          "url": "https://open.spotify.com/artist/3F2BUPEkX9IDaRYAeJN0Gh"
+        }
+      ],
+      "duration_ms": 110363,
+      "name": "Red Bull Weiss",
+      "url": "https://open.spotify.com/track/7bxNBMYMOy0m2GRs4vfZIa"
     }
   ],
   "unique_name": "Shisha Club",

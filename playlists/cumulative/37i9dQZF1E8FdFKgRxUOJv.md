@@ -2,7 +2,7 @@
 
 ### [Carry Me Away Radio](https://open.spotify.com/playlist/37i9dQZF1E8FdFKgRxUOJv)
 
-> With John Mayer, Jack Johnson, Leon Bridges and more
+> With John Mayer, Wild Rivers, Jack Johnson and more
 
 1,611 songs - 4 day 4 hr 8 min
 

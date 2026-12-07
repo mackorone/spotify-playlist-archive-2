@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1sxp36xhSTsWgyoJTwHYTS.md) - [plain]
 
 > Submit your song: https:&\#x2F;&\#x2F;dailyplaylists.com&\#x2F;playlists&\#x2F;1sxp36xhSTsWgyoJTwHYTS
 
-[RADIO PLUG PRO](https://open.spotify.com/user/31j62y3lgk2wiycoov2nuie5hp3e) - 641 likes - 276 songs - 14 hr 47 min
+[RADIO PLUG PRO](https://open.spotify.com/user/31j62y3lgk2wiycoov2nuie5hp3e) - 641 likes - 277 songs - 14 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -284,5 +284,6 @@ pretty - [cumulative](/playlists/cumulative/1sxp36xhSTsWgyoJTwHYTS.md) - [plain]
 | 274 | [ROCHE](https://open.spotify.com/track/6sg2okNZyfwumYs3uJ5TYh) | [Bello](https://open.spotify.com/artist/4mWgQMhFbTAyRtjyOFmm50) | [ROCHE](https://open.spotify.com/album/0ND4XlFwgs0oSPQe76BaFg) | 2:33 |
 | 275 | [Le mur](https://open.spotify.com/track/5nilHQoyR8wQFoWdZDGNMl) | [Olive](https://open.spotify.com/artist/6vAVYxk3IayFetuFPhSuVw) | [OLIIVE](https://open.spotify.com/album/3fGq1NUKCuNW4sBcWJvceC) | 3:19 |
 | 276 | [La passion de nos coeurs](https://open.spotify.com/track/4Ng9ivKdFAe0xgHpDM1NOn) | [Kendra Fano](https://open.spotify.com/artist/0VU3m0uCtP0PXtCDvdezt3) | [La passion de nos coeurs](https://open.spotify.com/album/7bOaq91UihyfCedsD2bdCs) | 2:12 |
+| 277 | [Amor l'Amor \- Radio Edit](https://open.spotify.com/track/467vxRoCit3wWRa95Mv7Fp) | [Matt Springfield](https://open.spotify.com/artist/4ufzrBgclKyM1dV0VuMWR2) | [Amor l'Amor \(Radio Edit\)](https://open.spotify.com/album/6FSgdpuoYMnmDaAL59d9Sw) | 2:59 |
 
-Snapshot ID: `AAABPm9JyKFMm9zsNCscIBlHHuI8p9Z+`
+Snapshot ID: `AAABP6hEa8Jydkg1pmZn7JfjvQb5CxMX`

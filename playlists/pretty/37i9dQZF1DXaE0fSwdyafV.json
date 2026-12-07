@@ -1,6 +1,6 @@
 {
   "description": "So mote it be. Cover: Phoebe Bridgers",
-  "num_followers": 158061,
+  "num_followers": 158055,
   "original_name": "Witchy",
   "owner": {
     "name": "Spotify",
@@ -543,6 +543,22 @@
     {
       "added_at": "2026-09-11 04:01:16",
       "album": {
+        "name": "Heard It In A Past Life",
+        "url": "https://open.spotify.com/album/5AHWNPo3gllDmixgAoFru4"
+      },
+      "artists": [
+        {
+          "name": "Maggie Rogers",
+          "url": "https://open.spotify.com/artist/4NZvixzsSefsNiIqXn0NDe"
+        }
+      ],
+      "duration_ms": 271200,
+      "name": "Fallingwater",
+      "url": "https://open.spotify.com/track/2CPLGREl5ahzA2WPBMkpxh"
+    },
+    {
+      "added_at": "2026-09-11 04:01:16",
+      "album": {
         "name": "Songs from Agatha All Along (Episodes 1 & 2)",
         "url": "https://open.spotify.com/album/18NuXd2GdffzNAVM2xIeVG"
       },
@@ -575,22 +591,6 @@
       "duration_ms": 197692,
       "name": "The Ballad of the Witches' Road (Sacred Chant Version)",
       "url": "https://open.spotify.com/track/59h6Uw3m5ClwHnEcKXh8hg"
-    },
-    {
-      "added_at": "2026-09-11 04:01:16",
-      "album": {
-        "name": "Heard It In A Past Life",
-        "url": "https://open.spotify.com/album/5AHWNPo3gllDmixgAoFru4"
-      },
-      "artists": [
-        {
-          "name": "Maggie Rogers",
-          "url": "https://open.spotify.com/artist/4NZvixzsSefsNiIqXn0NDe"
-        }
-      ],
-      "duration_ms": 271200,
-      "name": "Fallingwater",
-      "url": "https://open.spotify.com/track/2CPLGREl5ahzA2WPBMkpxh"
     },
     {
       "added_at": "2026-09-11 04:01:16",
@@ -951,18 +951,18 @@
     {
       "added_at": "2026-09-11 04:01:16",
       "album": {
-        "name": "Dissociate",
-        "url": "https://open.spotify.com/album/66BVG7qVrETXlleUUcqEBK"
+        "name": "Blessings",
+        "url": "https://open.spotify.com/album/2DsCVzaFJ8N5VXZwkOsk5e"
       },
       "artists": [
         {
-          "name": "Luisa Marion",
-          "url": "https://open.spotify.com/artist/3m2JMbwYgxHsgGHo3Ifdie"
+          "name": "S. J. Tucker",
+          "url": "https://open.spotify.com/artist/2kfFvaclobAe56G43yOAbS"
         }
       ],
-      "duration_ms": 194018,
-      "name": "Dissociate",
-      "url": "https://open.spotify.com/track/5phzTzZYuWstrCTZI56Nzo"
+      "duration_ms": 263840,
+      "name": "Witch's Rune",
+      "url": "https://open.spotify.com/track/05SBYEaOoRBtrAAveD4Lph"
     },
     {
       "added_at": "2026-09-11 04:01:16",
@@ -983,18 +983,18 @@
     {
       "added_at": "2026-09-11 04:01:16",
       "album": {
-        "name": "Blessings",
-        "url": "https://open.spotify.com/album/2DsCVzaFJ8N5VXZwkOsk5e"
+        "name": "Dissociate",
+        "url": "https://open.spotify.com/album/66BVG7qVrETXlleUUcqEBK"
       },
       "artists": [
         {
-          "name": "S. J. Tucker",
-          "url": "https://open.spotify.com/artist/2kfFvaclobAe56G43yOAbS"
+          "name": "Luisa Marion",
+          "url": "https://open.spotify.com/artist/3m2JMbwYgxHsgGHo3Ifdie"
         }
       ],
-      "duration_ms": 263840,
-      "name": "Witch's Rune",
-      "url": "https://open.spotify.com/track/05SBYEaOoRBtrAAveD4Lph"
+      "duration_ms": 194018,
+      "name": "Dissociate",
+      "url": "https://open.spotify.com/track/5phzTzZYuWstrCTZI56Nzo"
     },
     {
       "added_at": "2026-09-11 04:01:16",
@@ -1031,22 +1031,6 @@
     {
       "added_at": "2026-09-11 04:01:16",
       "album": {
-        "name": "Ray Guns Are Not Just The Future",
-        "url": "https://open.spotify.com/album/4ETVvsILHTLUHGYe3SSpgu"
-      },
-      "artists": [
-        {
-          "name": "the bird and the bee",
-          "url": "https://open.spotify.com/artist/65XA3lk0aG9XejO8y37jjD"
-        }
-      ],
-      "duration_ms": 234826,
-      "name": "Witch",
-      "url": "https://open.spotify.com/track/65hzDZbjAZpJZZf3diITpP"
-    },
-    {
-      "added_at": "2026-09-11 04:01:16",
-      "album": {
         "name": "Matador",
         "url": "https://open.spotify.com/album/7375mSEJBe8UKKzwMDzbQd"
       },
@@ -1059,6 +1043,22 @@
       "duration_ms": 227560,
       "name": "Matador",
       "url": "https://open.spotify.com/track/6idR1ncIgw5X6Nj2DUR6tC"
+    },
+    {
+      "added_at": "2026-09-11 04:01:16",
+      "album": {
+        "name": "Ray Guns Are Not Just The Future",
+        "url": "https://open.spotify.com/album/4ETVvsILHTLUHGYe3SSpgu"
+      },
+      "artists": [
+        {
+          "name": "the bird and the bee",
+          "url": "https://open.spotify.com/artist/65XA3lk0aG9XejO8y37jjD"
+        }
+      ],
+      "duration_ms": 234826,
+      "name": "Witch",
+      "url": "https://open.spotify.com/track/65hzDZbjAZpJZZf3diITpP"
     },
     {
       "added_at": "2026-09-11 04:01:16",
@@ -1079,18 +1079,18 @@
     {
       "added_at": "2026-09-11 04:01:16",
       "album": {
-        "name": "Wuthering Drum",
-        "url": "https://open.spotify.com/album/035KrNkVSdgjUkIBIZkeT9"
+        "name": "Feeding Seahorses by Hand",
+        "url": "https://open.spotify.com/album/6hGu9RB3CDDdorBicf4dMo"
       },
       "artists": [
         {
-          "name": "Public Memory",
-          "url": "https://open.spotify.com/artist/1v9FPBHwuI4FjR7ewOifmJ"
+          "name": "Billie Marten",
+          "url": "https://open.spotify.com/artist/02YLJJnWC7YQVixkjEBRn7"
         }
       ],
-      "duration_ms": 194772,
-      "name": "Ringleader",
-      "url": "https://open.spotify.com/track/61KapusHaUgQ7Zhv3GxoZO"
+      "duration_ms": 283393,
+      "name": "She Dances",
+      "url": "https://open.spotify.com/track/72655YyFEnLXG54FC6tCtT"
     },
     {
       "added_at": "2026-09-11 04:01:16",
@@ -1111,18 +1111,18 @@
     {
       "added_at": "2026-09-11 04:01:16",
       "album": {
-        "name": "Feeding Seahorses by Hand",
-        "url": "https://open.spotify.com/album/6hGu9RB3CDDdorBicf4dMo"
+        "name": "Wuthering Drum",
+        "url": "https://open.spotify.com/album/035KrNkVSdgjUkIBIZkeT9"
       },
       "artists": [
         {
-          "name": "Billie Marten",
-          "url": "https://open.spotify.com/artist/02YLJJnWC7YQVixkjEBRn7"
+          "name": "Public Memory",
+          "url": "https://open.spotify.com/artist/1v9FPBHwuI4FjR7ewOifmJ"
         }
       ],
-      "duration_ms": 283393,
-      "name": "She Dances",
-      "url": "https://open.spotify.com/track/72655YyFEnLXG54FC6tCtT"
+      "duration_ms": 194772,
+      "name": "Ringleader",
+      "url": "https://open.spotify.com/track/61KapusHaUgQ7Zhv3GxoZO"
     },
     {
       "added_at": "2026-09-11 04:01:16",
@@ -1207,22 +1207,6 @@
     {
       "added_at": "2026-09-11 04:01:16",
       "album": {
-        "name": "Shore",
-        "url": "https://open.spotify.com/album/0lmjCPEcec2k6L7ysNIcd3"
-      },
-      "artists": [
-        {
-          "name": "Fleet Foxes",
-          "url": "https://open.spotify.com/artist/4EVpmkEwrLYEg6jIsiPMIb"
-        }
-      ],
-      "duration_ms": 135013,
-      "name": "Wading In Waist-High Water",
-      "url": "https://open.spotify.com/track/1u8PeiYinEIxqWGXcxSgrI"
-    },
-    {
-      "added_at": "2026-09-11 04:01:16",
-      "album": {
         "name": "Saint Cloud +3",
         "url": "https://open.spotify.com/album/6qceas5CuzjZXaeeZTsrr3"
       },
@@ -1235,6 +1219,22 @@
       "duration_ms": 305041,
       "name": "Fruits of My Labor",
       "url": "https://open.spotify.com/track/3kfw6KxgznaIuB9MwEWaQi"
+    },
+    {
+      "added_at": "2026-09-11 04:01:16",
+      "album": {
+        "name": "Shore",
+        "url": "https://open.spotify.com/album/0lmjCPEcec2k6L7ysNIcd3"
+      },
+      "artists": [
+        {
+          "name": "Fleet Foxes",
+          "url": "https://open.spotify.com/artist/4EVpmkEwrLYEg6jIsiPMIb"
+        }
+      ],
+      "duration_ms": 135013,
+      "name": "Wading In Waist-High Water",
+      "url": "https://open.spotify.com/track/1u8PeiYinEIxqWGXcxSgrI"
     }
   ],
   "unique_name": "Witchy",

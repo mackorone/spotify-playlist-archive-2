@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 205,463 likes - 50 songs - 3 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 205,501 likes - 50 songs - 3 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -33,12 +33,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 23 | [Is There Something I Should Know? \- 2010 Remaster](https://open.spotify.com/track/2rzPxJ8y7ekQwmAIVyStmf) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 4:11 |
 | 24 | [\(Reach Up For The\) Sunrise](https://open.spotify.com/track/2eia98Mfphqj2RqIJYaFUV) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Astronaut](https://open.spotify.com/album/5O47KmqEB2QQHBpoNUstCD) | 3:25 |
 | 25 | [Skin Trade \- 2010 Remaster](https://open.spotify.com/track/0sEP94eLdxXmK0XyuGeB8f) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Notorious \(Deluxe Edition\)](https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC) | 5:56 |
-| 26 | [Do You Believe in Shame? \- 2010 Remaster](https://open.spotify.com/track/4umuMi2giGbdbVbsVZ5ADf) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:24 |
-| 27 | [My Own Way \- 2009 Remaster](https://open.spotify.com/track/3rbIgWZMXLqOdqpY7XuzVz) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 4:50 |
+| 26 | [My Own Way \- 2009 Remaster](https://open.spotify.com/track/3rbIgWZMXLqOdqpY7XuzVz) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 4:50 |
+| 27 | [Do You Believe in Shame? \- 2010 Remaster](https://open.spotify.com/track/4umuMi2giGbdbVbsVZ5ADf) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:24 |
 | 28 | [What Happens Tomorrow](https://open.spotify.com/track/3qsVI5WHJNRvdS7XBXUEQj) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Astronaut](https://open.spotify.com/album/5O47KmqEB2QQHBpoNUstCD) | 4:04 |
 | 29 | [Anyone Out There \- 2010 Remaster](https://open.spotify.com/track/51WQtx6CKwDZOHvUnU7R17) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 4:02 |
-| 30 | [Rio](https://open.spotify.com/track/2SEM1OHX0POc27jbphZEpW) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Decade](https://open.spotify.com/album/4P6rgSkSEXFGrpTk9NZUAj) | 5:15 |
-| 31 | [Hold Back the Rain \- 2009 Remaster](https://open.spotify.com/track/25fQaP5GWQXhqHeLkcdPzO) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 4:00 |
+| 30 | [Hold Back the Rain \- 2009 Remaster](https://open.spotify.com/track/25fQaP5GWQXhqHeLkcdPzO) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 4:00 |
+| 31 | [Rio](https://open.spotify.com/track/2SEM1OHX0POc27jbphZEpW) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Decade](https://open.spotify.com/album/4P6rgSkSEXFGrpTk9NZUAj) | 5:15 |
 | 32 | [Friends of Mine \- 2010 Remaster](https://open.spotify.com/track/0Mqmt2ZTBRwcwKHDqFR6lw) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 5:43 |
 | 33 | [Out Of My Mind](https://open.spotify.com/track/3tqzVARAmDQHVFBWgAI4jN) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Medazzaland](https://open.spotify.com/album/45nhj07rdso2hymy6daiJW) | 4:20 |
 | 34 | [The Seventh Stranger \- 2010 Remaster](https://open.spotify.com/track/5GAs1mmMCZKrGXxLuxOVUL) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 5:24 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 49 | [EVIL WOMAN](https://open.spotify.com/track/0o4Ae6GviyhijtaJzRGCQa) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [DANSE MACABRE: DE LUXE](https://open.spotify.com/album/0rddUhlCa9avclUuCD3GPA) | 3:50 |
 | 50 | [Electric Barbarella](https://open.spotify.com/track/3dPI9OO8tlRanZEd9OUORv) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Medazzaland](https://open.spotify.com/album/45nhj07rdso2hymy6daiJW) | 5:19 |
 
-Snapshot ID: `axICgAAAAACQiKhEJztpqVcUDYNskAwR`
+Snapshot ID: `axNUAAAAAADL337gqC3jYlF4MeXDwkHg`

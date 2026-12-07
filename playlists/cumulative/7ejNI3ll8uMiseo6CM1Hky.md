@@ -4,7 +4,7 @@
 
 > OwO \*notices your bulge\* look like you need some songs\. \*play music \* X3
 
-204 songs - 11 hr 24 min
+206 songs - 11 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -151,6 +151,7 @@
 | [No Scrubs](https://open.spotify.com/track/5diufoHZPKvTBMut2NLzbf) | [Unlike Pluto](https://open.spotify.com/artist/4zjO8Jhi2pciJJzd8Q6rga), [Joanna Jones](https://open.spotify.com/artist/6mRK3kM9VcjgnwtUAE1vNx) | [No Scrubs](https://open.spotify.com/album/0QwNGfGTQ9SOTOgGQXbDM5) | 3:21 | 2025-01-25 |  |
 | [Nurture \(feat\. Brenna Myers\)](https://open.spotify.com/track/4BS3fZmMRf0F8SWalBVIrH) | [Glacier](https://open.spotify.com/artist/7DS9AJjKnseiE7nVofoULL), [Brenna Myers](https://open.spotify.com/artist/3e7DdPcZ2V4XKuImuZnraI) | [Nurture \(feat\. Brenna Myers\)](https://open.spotify.com/album/64UNqUqWunukFp9KuOvTEx) | 3:39 | 2019-01-17 |  |
 | [Ocean Man](https://open.spotify.com/track/6M14BiCN00nOsba4JaYsHW) | [Ween](https://open.spotify.com/artist/3u1ulLq00Y3bfmq9FfjsPu) | [The Mollusk](https://open.spotify.com/album/1yfJqxKKXG320vhqLfUEeC) | 2:06 | 2019-03-31 |  |
+| [PACK TIME](https://open.spotify.com/track/0fW2OY58gAFpQUIctz5XPX) | [Pent Up Pup](https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy) | [INTRASONA](https://open.spotify.com/album/0LmrLfMdlB3GMHDL0A2A61) | 3:19 | 2026-12-06 |  |
 | [Paradise Plaza \(feat\. TOFUKU\) \- TOFUKU Remix](https://open.spotify.com/track/759W36MHTZwVO8Fd1cu1Jm) | [BLOOD CODE](https://open.spotify.com/artist/3yNDCk0iRKefkfpiPhaVPv), [Cosmicosmo](https://open.spotify.com/artist/6JtJWLtwanDAmk4UMLFJ2v), [TOFUKU](https://open.spotify.com/artist/3hg9J1p0uyzhuLwMic8pvW) | [Paradise Plaza \(feat\. TOFUKU\): The Remixes](https://open.spotify.com/album/1TXmMU7aszrjpr70BjJnmB) | 2:38 | 2025-01-25 |  |
 | [PASS THAT POOLTOY](https://open.spotify.com/track/0EEm7WqTGLXQoFrDM3bYIx) | [Pent Up Pup](https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy) | [FURFAG](https://open.spotify.com/album/6LyPH9oyTnCrTQHwhedPF0) | 2:42 | 2025-03-02 |  |
 | [Paws to the Walls \(Album Version\)](https://open.spotify.com/track/3F6W10MmpGNvuaVHRgHoqm) | [Niic](https://open.spotify.com/artist/45VASQ5Pl3K8uSuUh9wooM) | [Unleashed](https://open.spotify.com/album/36ZrBEKFyHtbNumTv7pSuA) | 4:01 | 2018-12-12 |  |
@@ -211,6 +212,7 @@
 | [World's Smallest Violin](https://open.spotify.com/track/3jHBgKdLCf46aP3HRI0WYv) | [AJR](https://open.spotify.com/artist/6s22t5Y3prQHyaHWUN1R1C) | [OK ORCHESTRA](https://open.spotify.com/album/1y2AzG31F4CuCKQ1rpIzaI) | 3:00 | 2022-09-17 |  |
 | [Worst in Me](https://open.spotify.com/track/4j29JKO2fFyxWFC384vMup) | [Unlike Pluto](https://open.spotify.com/artist/4zjO8Jhi2pciJJzd8Q6rga) | [Worst in Me](https://open.spotify.com/album/7GxMNCxxT7tyTENYtID5ys) | 3:17 | 2025-01-25 |  |
 | [Worst In Me](https://open.spotify.com/track/6lYktNy0nhWLQjo6zvKizF) | [Unlike Pluto](https://open.spotify.com/artist/4zjO8Jhi2pciJJzd8Q6rga) | [Worst In Me](https://open.spotify.com/album/6Y3no6rvyB2wZ77C7yAgkL) | 3:17 | 2018-12-23 |  |
+| [YIFF IN HELL](https://open.spotify.com/track/7u8PCHI4RKK6WXChSti1ei) | [Pent Up Pup](https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy) | [INTRASONA](https://open.spotify.com/album/0LmrLfMdlB3GMHDL0A2A61) | 6:11 | 2026-12-07 |  |
 | [Your New Home 2](https://open.spotify.com/track/5bdZ9pbV0msuGiWVhn345s) | [Switchers Records](https://open.spotify.com/artist/3C9THwdBNJVZ9uic0MPHYc), [Gooseworx](https://open.spotify.com/artist/4I31Oaf4lpU501IMCuEHTt), [Evan Alderete](https://open.spotify.com/artist/2TrXT9J7vh2gaEp6Nb0g0K) | [Your New Home 2](https://open.spotify.com/album/3mOu6Ym88BJ9xN4wVm7eWa) | 3:17 | 2026-04-17 |  |
 
 \*This playlist was first scraped on 2024-12-14. Prior content cannot be recovered.

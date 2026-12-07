@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 37535,
+  "num_followers": 37537,
   "original_name": "This Is Pennywise",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAACTOVzqZZ18Nxsgf5ZUmjYd",
+  "snapshot_id": "axNUAAAAAACy6JSN1YSWqlONzIWDr9q9",
   "tracks": [
     {
       "added_at": null,
@@ -203,8 +203,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pennywise (2005 Remaster)",
-        "url": "https://open.spotify.com/album/5NHEi9LvFF2IEOct2BTUMt"
+        "name": "Land Of The Free?",
+        "url": "https://open.spotify.com/album/6oEh869vJQY1QdfZlVQ0ly"
       },
       "artists": [
         {
@@ -212,9 +212,9 @@
           "url": "https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks"
         }
       ],
-      "duration_ms": 126973,
-      "name": "Wouldn't It Be Nice - 2005 Remaster",
-      "url": "https://open.spotify.com/track/1Id8boomLmiBoq7hurug9B"
+      "duration_ms": 151600,
+      "name": "Land of the Free?",
+      "url": "https://open.spotify.com/track/2tfuiYUAllKUVusfEu9Lpi"
     },
     {
       "added_at": null,
@@ -235,8 +235,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Land Of The Free?",
-        "url": "https://open.spotify.com/album/6oEh869vJQY1QdfZlVQ0ly"
+        "name": "Pennywise (2005 Remaster)",
+        "url": "https://open.spotify.com/album/5NHEi9LvFF2IEOct2BTUMt"
       },
       "artists": [
         {
@@ -244,9 +244,9 @@
           "url": "https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks"
         }
       ],
-      "duration_ms": 151600,
-      "name": "Land of the Free?",
-      "url": "https://open.spotify.com/track/2tfuiYUAllKUVusfEu9Lpi"
+      "duration_ms": 126973,
+      "name": "Wouldn't It Be Nice - 2005 Remaster",
+      "url": "https://open.spotify.com/track/1Id8boomLmiBoq7hurug9B"
     },
     {
       "added_at": null,
@@ -263,22 +263,6 @@
       "duration_ms": 138480,
       "name": "Waste of Time - 2005 Remaster",
       "url": "https://open.spotify.com/track/7p1O4s2ROAJ8KMfbLLKE4S"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Pennywise (2005 Remaster)",
-        "url": "https://open.spotify.com/album/5NHEi9LvFF2IEOct2BTUMt"
-      },
-      "artists": [
-        {
-          "name": "Pennywise",
-          "url": "https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks"
-        }
-      ],
-      "duration_ms": 187786,
-      "name": "Living for Today - 2005 Remaster",
-      "url": "https://open.spotify.com/track/4FlT6zFCK2hIdfQld4lPU6"
     },
     {
       "added_at": null,
@@ -311,6 +295,22 @@
       "duration_ms": 159306,
       "name": "Something Wrong With Me",
       "url": "https://open.spotify.com/track/0WGKwo98neAoQ5RmQm49Ee"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Pennywise (2005 Remaster)",
+        "url": "https://open.spotify.com/album/5NHEi9LvFF2IEOct2BTUMt"
+      },
+      "artists": [
+        {
+          "name": "Pennywise",
+          "url": "https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks"
+        }
+      ],
+      "duration_ms": 187786,
+      "name": "Living for Today - 2005 Remaster",
+      "url": "https://open.spotify.com/track/4FlT6zFCK2hIdfQld4lPU6"
     },
     {
       "added_at": null,
@@ -363,22 +363,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Straight Ahead",
-        "url": "https://open.spotify.com/album/03ScC00zLbzJ5GrVp6Y5M1"
-      },
-      "artists": [
-        {
-          "name": "Pennywise",
-          "url": "https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks"
-        }
-      ],
-      "duration_ms": 172066,
-      "name": "My Own Way",
-      "url": "https://open.spotify.com/track/5ZIDmNOBYo1mnXrCjwrDjO"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "From The Ashes",
         "url": "https://open.spotify.com/album/5jChldYJR4f1K3gkSd9Isg"
       },
@@ -391,6 +375,22 @@
       "duration_ms": 161573,
       "name": "Something to Change",
       "url": "https://open.spotify.com/track/4570R2Jthx2P93Y1nIYA6w"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Straight Ahead",
+        "url": "https://open.spotify.com/album/03ScC00zLbzJ5GrVp6Y5M1"
+      },
+      "artists": [
+        {
+          "name": "Pennywise",
+          "url": "https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks"
+        }
+      ],
+      "duration_ms": 172066,
+      "name": "My Own Way",
+      "url": "https://open.spotify.com/track/5ZIDmNOBYo1mnXrCjwrDjO"
     },
     {
       "added_at": null,
@@ -427,22 +427,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Straight Ahead",
-        "url": "https://open.spotify.com/album/03ScC00zLbzJ5GrVp6Y5M1"
-      },
-      "artists": [
-        {
-          "name": "Pennywise",
-          "url": "https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks"
-        }
-      ],
-      "duration_ms": 148373,
-      "name": "Victim of Reality",
-      "url": "https://open.spotify.com/track/5O3Kccz6xJrec6zkduyhnU"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Land Of The Free?",
         "url": "https://open.spotify.com/album/6oEh869vJQY1QdfZlVQ0ly"
       },
@@ -455,6 +439,22 @@
       "duration_ms": 168000,
       "name": "My God",
       "url": "https://open.spotify.com/track/4dJfBTMmCIfHmzqaj8Or7L"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Straight Ahead",
+        "url": "https://open.spotify.com/album/03ScC00zLbzJ5GrVp6Y5M1"
+      },
+      "artists": [
+        {
+          "name": "Pennywise",
+          "url": "https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks"
+        }
+      ],
+      "duration_ms": 148373,
+      "name": "Victim of Reality",
+      "url": "https://open.spotify.com/track/5O3Kccz6xJrec6zkduyhnU"
     },
     {
       "added_at": null,
@@ -491,22 +491,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Straight Ahead",
-        "url": "https://open.spotify.com/album/03ScC00zLbzJ5GrVp6Y5M1"
-      },
-      "artists": [
-        {
-          "name": "Pennywise",
-          "url": "https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks"
-        }
-      ],
-      "duration_ms": 161666,
-      "name": "Straight Ahead",
-      "url": "https://open.spotify.com/track/2hnXPU065OUTJo3orgiOWh"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Land Of The Free?",
         "url": "https://open.spotify.com/album/6oEh869vJQY1QdfZlVQ0ly"
       },
@@ -519,6 +503,22 @@
       "duration_ms": 177093,
       "name": "Time Marches On",
       "url": "https://open.spotify.com/track/7I44d8wbsWdByMs5fxymfQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Straight Ahead",
+        "url": "https://open.spotify.com/album/03ScC00zLbzJ5GrVp6Y5M1"
+      },
+      "artists": [
+        {
+          "name": "Pennywise",
+          "url": "https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks"
+        }
+      ],
+      "duration_ms": 161666,
+      "name": "Straight Ahead",
+      "url": "https://open.spotify.com/track/2hnXPU065OUTJo3orgiOWh"
     },
     {
       "added_at": null,
@@ -687,22 +687,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Land Of The Free?",
-        "url": "https://open.spotify.com/album/6oEh869vJQY1QdfZlVQ0ly"
-      },
-      "artists": [
-        {
-          "name": "Pennywise",
-          "url": "https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks"
-        }
-      ],
-      "duration_ms": 146333,
-      "name": "The World",
-      "url": "https://open.spotify.com/track/2WD64H3EBdbIisfP34X0ea"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "All Or Nothing (Deluxe Edition)",
         "url": "https://open.spotify.com/album/3k0DvRgQzEtUXFCrCDB8qa"
       },
@@ -715,6 +699,22 @@
       "duration_ms": 195280,
       "name": "X Generation",
       "url": "https://open.spotify.com/track/5ANtwzlycAMmMoHxqiH9F1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Land Of The Free?",
+        "url": "https://open.spotify.com/album/6oEh869vJQY1QdfZlVQ0ly"
+      },
+      "artists": [
+        {
+          "name": "Pennywise",
+          "url": "https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks"
+        }
+      ],
+      "duration_ms": 146333,
+      "name": "The World",
+      "url": "https://open.spotify.com/track/2WD64H3EBdbIisfP34X0ea"
     },
     {
       "added_at": null,

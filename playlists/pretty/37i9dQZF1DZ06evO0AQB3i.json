@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 65798,
+  "num_followers": 65801,
   "original_name": "This Is Alabama Shakes",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAAA1N7oMbgGZYGzbCwNm9MOD",
+  "snapshot_id": "axNUAAAAAABraCS2T1Is7HfVTdNOnF8w",
   "tracks": [
     {
       "added_at": null,
@@ -244,9 +244,9 @@
           "url": "https://open.spotify.com/artist/16GcWuvvybAoaHr0NqT8Eh"
         }
       ],
-      "duration_ms": 226915,
-      "name": "Tea Time",
-      "url": "https://open.spotify.com/track/31GAlUeCLW7X2wabzWaCYM"
+      "duration_ms": 271968,
+      "name": "Waist Deep",
+      "url": "https://open.spotify.com/track/39nKUjHiC7XEnkQq7jc6ub"
     },
     {
       "added_at": null,
@@ -308,9 +308,9 @@
           "url": "https://open.spotify.com/artist/16GcWuvvybAoaHr0NqT8Eh"
         }
       ],
-      "duration_ms": 271968,
-      "name": "Waist Deep",
-      "url": "https://open.spotify.com/track/39nKUjHiC7XEnkQq7jc6ub"
+      "duration_ms": 226915,
+      "name": "Tea Time",
+      "url": "https://open.spotify.com/track/31GAlUeCLW7X2wabzWaCYM"
     },
     {
       "added_at": null,

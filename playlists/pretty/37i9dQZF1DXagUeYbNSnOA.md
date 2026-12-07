@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXagUeYbNSnOA.md) - [plain]
 
 > The 75 best Latin songs from new, independent artists in 2026, as chosen by our editors\. Cover: aLex vs aLex
 
-[Spotify](https://open.spotify.com/user/spotify) - 189,670 likes - 75 songs - 3 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 189,692 likes - 75 songs - 3 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

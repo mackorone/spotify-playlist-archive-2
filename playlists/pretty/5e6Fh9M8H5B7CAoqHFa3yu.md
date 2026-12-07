@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 2,986 songs - 7 day 4 hr 59 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 2,987 songs - 7 day 5 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -2994,5 +2994,6 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 2984 | [Losing My Mind \(Beyond the whole world\)](https://open.spotify.com/track/02eydsRL4YgohYQ0yXoaGN) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 3:03 |
 | 2985 | [Tasunka Spirit](https://open.spotify.com/track/658tr6USfZU71vtIaPY4rt) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 3:12 |
 | 2986 | [Country Christmas Line Dance \(Jingle Bells\)](https://open.spotify.com/track/2KbCxJVRijjRZcR6WKvsK8) | [The Mark & Freddy Band](https://open.spotify.com/artist/0rIAA5cJZz5kRQP1poSzno) | [FIRST ALBUM](https://open.spotify.com/album/6yIlTJLRUOUV9LOpCPgFlV) | 2:49 |
+| 2987 | [VERDEBLU](https://open.spotify.com/track/0KgHOIRobU5tYfBWfTq5fd) | [Federico Secondulfo](https://open.spotify.com/artist/6QyvRBPAQzedBqKzVeXQzq) | [VERDEBLU](https://open.spotify.com/album/69CBYq4zeMd7fxTacXCYKB) | 3:07 |
 
-Snapshot ID: `AAAMd/hgAJY+y1mxF8OMIztUCJ8/LsJt`
+Snapshot ID: `AAAMeNkYrDcdQTqhm1jwfYirWPM082YR`

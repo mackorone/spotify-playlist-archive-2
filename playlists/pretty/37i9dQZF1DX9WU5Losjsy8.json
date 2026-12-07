@@ -1,6 +1,6 @@
 {
   "description": "Mit dieser Playlist h\u00f6rt die Party nie auf!",
-  "num_followers": 499545,
+  "num_followers": 499539,
   "original_name": "Apr\u00e8s Ski Party 2026",
   "owner": {
     "name": "Spotify",
@@ -339,42 +339,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "Tag X (Geiles Leben Edition)",
-        "url": "https://open.spotify.com/album/1dK5iraBeq5qeMowd8Itsn"
-      },
-      "artists": [
-        {
-          "name": "Glasperlenspiel",
-          "url": "https://open.spotify.com/artist/2UFKXTZgKtOTHSqMSyAcLO"
-        },
-        {
-          "name": "Madizin",
-          "url": "https://open.spotify.com/artist/3KCO1VWpmHG0T2zYJjXVgj"
-        }
-      ],
-      "duration_ms": 211373,
-      "name": "Geiles Leben - Madizin Single Mix",
-      "url": "https://open.spotify.com/track/4GyG53nBdaEvSEn9o8roA2"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
-        "name": "Gute Laune",
-        "url": "https://open.spotify.com/album/2L23gI2D1leCUsyraaOmuj"
-      },
-      "artists": [
-        {
-          "name": "Gro\u00dfstadtEngel",
-          "url": "https://open.spotify.com/artist/5h2WkXswHLkZe60EEf3eiG"
-        }
-      ],
-      "duration_ms": 175790,
-      "name": "Gute Laune",
-      "url": "https://open.spotify.com/track/7fapAlfgJf6EzlviBqJb4f"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Sie ist 18",
         "url": "https://open.spotify.com/album/13TwPT83BSHLP4DuxeX1KP"
       },
@@ -411,6 +375,42 @@
       "duration_ms": 149154,
       "name": "Party an der Playa",
       "url": "https://open.spotify.com/track/1HGKb7j5qq1ybstSB2LZo0"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "Tag X (Geiles Leben Edition)",
+        "url": "https://open.spotify.com/album/1dK5iraBeq5qeMowd8Itsn"
+      },
+      "artists": [
+        {
+          "name": "Glasperlenspiel",
+          "url": "https://open.spotify.com/artist/2UFKXTZgKtOTHSqMSyAcLO"
+        },
+        {
+          "name": "Madizin",
+          "url": "https://open.spotify.com/artist/3KCO1VWpmHG0T2zYJjXVgj"
+        }
+      ],
+      "duration_ms": 211373,
+      "name": "Geiles Leben - Madizin Single Mix",
+      "url": "https://open.spotify.com/track/4GyG53nBdaEvSEn9o8roA2"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "Gute Laune",
+        "url": "https://open.spotify.com/album/2L23gI2D1leCUsyraaOmuj"
+      },
+      "artists": [
+        {
+          "name": "Gro\u00dfstadtEngel",
+          "url": "https://open.spotify.com/artist/5h2WkXswHLkZe60EEf3eiG"
+        }
+      ],
+      "duration_ms": 175790,
+      "name": "Gute Laune",
+      "url": "https://open.spotify.com/track/7fapAlfgJf6EzlviBqJb4f"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -527,6 +527,22 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
+        "name": "Zeig mir den Platz an der Sonne",
+        "url": "https://open.spotify.com/album/14kHOjiTWRL2gF9Li2jEGg"
+      },
+      "artists": [
+        {
+          "name": "Udo J\u00fcrgens",
+          "url": "https://open.spotify.com/artist/2G0htB8PxlO2onxnIismur"
+        }
+      ],
+      "duration_ms": 244640,
+      "name": "Griechischer Wein",
+      "url": "https://open.spotify.com/track/452WSSzuklpg0w4RKTlkvn"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
         "name": "WANNSEE",
         "url": "https://open.spotify.com/album/5Ha2UVoBSNGGXSD4826frF"
       },
@@ -543,22 +559,6 @@
       "duration_ms": 176470,
       "name": "WANNSEE",
       "url": "https://open.spotify.com/track/4SJf7Y079kqtWMoHYaZAyF"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
-        "name": "Zeig mir den Platz an der Sonne",
-        "url": "https://open.spotify.com/album/14kHOjiTWRL2gF9Li2jEGg"
-      },
-      "artists": [
-        {
-          "name": "Udo J\u00fcrgens",
-          "url": "https://open.spotify.com/artist/2G0htB8PxlO2onxnIismur"
-        }
-      ],
-      "duration_ms": 244640,
-      "name": "Griechischer Wein",
-      "url": "https://open.spotify.com/track/452WSSzuklpg0w4RKTlkvn"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1091,6 +1091,22 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
+        "name": "3er",
+        "url": "https://open.spotify.com/album/1PXEOT5riEAAlgm8L4QTtG"
+      },
+      "artists": [
+        {
+          "name": "Frenzy",
+          "url": "https://open.spotify.com/artist/4lRkNAQP2nJV4rj3CjkdXd"
+        }
+      ],
+      "duration_ms": 144021,
+      "name": "3er",
+      "url": "https://open.spotify.com/track/27djNuigXbNE4OJ5R5NEa5"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
         "name": "Wir sind zuhause",
         "url": "https://open.spotify.com/album/74dlaREzXTWf5mHExvriK3"
       },
@@ -1107,22 +1123,6 @@
       "duration_ms": 195750,
       "name": "Wir sind zuhause",
       "url": "https://open.spotify.com/track/2Cb4gy45Yh8dzKjq896vyw"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
-        "name": "3er",
-        "url": "https://open.spotify.com/album/1PXEOT5riEAAlgm8L4QTtG"
-      },
-      "artists": [
-        {
-          "name": "Frenzy",
-          "url": "https://open.spotify.com/artist/4lRkNAQP2nJV4rj3CjkdXd"
-        }
-      ],
-      "duration_ms": 144021,
-      "name": "3er",
-      "url": "https://open.spotify.com/track/27djNuigXbNE4OJ5R5NEa5"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1179,22 +1179,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "OKF (Ortskontrollfahrt)",
-        "url": "https://open.spotify.com/album/4dJ0Asc3tgmFqVRJN6MNbL"
-      },
-      "artists": [
-        {
-          "name": "Mia Julia",
-          "url": "https://open.spotify.com/artist/3tN4jv8IaO9UAKTWqpXaV4"
-        }
-      ],
-      "duration_ms": 141093,
-      "name": "OKF (Ortskontrollfahrt)",
-      "url": "https://open.spotify.com/track/2WE1LWkosjszxgHGQ3wbpg"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Grapefruit",
         "url": "https://open.spotify.com/album/2GPa0un8izzyTkgZWgocBo"
       },
@@ -1215,6 +1199,42 @@
       "duration_ms": 184160,
       "name": "Grapefruit",
       "url": "https://open.spotify.com/track/6tsfUUzJ5SFKP7n2H9V22F"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "OKF (Ortskontrollfahrt)",
+        "url": "https://open.spotify.com/album/4dJ0Asc3tgmFqVRJN6MNbL"
+      },
+      "artists": [
+        {
+          "name": "Mia Julia",
+          "url": "https://open.spotify.com/artist/3tN4jv8IaO9UAKTWqpXaV4"
+        }
+      ],
+      "duration_ms": 141093,
+      "name": "OKF (Ortskontrollfahrt)",
+      "url": "https://open.spotify.com/track/2WE1LWkosjszxgHGQ3wbpg"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
+        "name": "Ich liebe das Leben (Stereoact #Remix)",
+        "url": "https://open.spotify.com/album/3OQ1X9mkQHBmcWr6zNNtH4"
+      },
+      "artists": [
+        {
+          "name": "Vicky Leandros",
+          "url": "https://open.spotify.com/artist/68yjIBoc8l4GaliVFZDUcJ"
+        },
+        {
+          "name": "Stereoact",
+          "url": "https://open.spotify.com/artist/6dXL3SnQlCGX9LCUAyin6a"
+        }
+      ],
+      "duration_ms": 203900,
+      "name": "Ich liebe das Leben - Stereoact #Remix",
+      "url": "https://open.spotify.com/track/6JVxY1CIPVlFyKkCIRwS2L"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1259,26 +1279,6 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "Ich liebe das Leben (Stereoact #Remix)",
-        "url": "https://open.spotify.com/album/3OQ1X9mkQHBmcWr6zNNtH4"
-      },
-      "artists": [
-        {
-          "name": "Vicky Leandros",
-          "url": "https://open.spotify.com/artist/68yjIBoc8l4GaliVFZDUcJ"
-        },
-        {
-          "name": "Stereoact",
-          "url": "https://open.spotify.com/artist/6dXL3SnQlCGX9LCUAyin6a"
-        }
-      ],
-      "duration_ms": 203900,
-      "name": "Ich liebe das Leben - Stereoact #Remix",
-      "url": "https://open.spotify.com/track/6JVxY1CIPVlFyKkCIRwS2L"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
         "name": "Sternstunden",
         "url": "https://open.spotify.com/album/5k9mAJ5lR5sUAuMYzcCmu1"
       },
@@ -1299,6 +1299,22 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
+        "name": "10 von 10",
+        "url": "https://open.spotify.com/album/51rg3umrp0IXNtrI77zEd9"
+      },
+      "artists": [
+        {
+          "name": "Julian Benz",
+          "url": "https://open.spotify.com/artist/3GiXBISwnKsyO5B37DYiMp"
+        }
+      ],
+      "duration_ms": 134924,
+      "name": "10 von 10",
+      "url": "https://open.spotify.com/track/37xCUommA4coyrL4d8Vylf"
+    },
+    {
+      "added_at": "2026-12-03 23:01:25",
+      "album": {
         "name": "dersch\u00f6nstetaginmeinemleben (Harris & Ford Remix)",
         "url": "https://open.spotify.com/album/14J700HFzzx1qgEYbWOrAY"
       },
@@ -1315,22 +1331,6 @@
       "duration_ms": 180000,
       "name": "dersch\u00f6nstetaginmeinemleben - Harris & Ford Remix",
       "url": "https://open.spotify.com/track/6mu3Fxs9NNOcaHy9vCei1h"
-    },
-    {
-      "added_at": "2026-12-03 23:01:25",
-      "album": {
-        "name": "10 von 10",
-        "url": "https://open.spotify.com/album/51rg3umrp0IXNtrI77zEd9"
-      },
-      "artists": [
-        {
-          "name": "Julian Benz",
-          "url": "https://open.spotify.com/artist/3GiXBISwnKsyO5B37DYiMp"
-        }
-      ],
-      "duration_ms": 134924,
-      "name": "10 von 10",
-      "url": "https://open.spotify.com/track/37xCUommA4coyrL4d8Vylf"
     },
     {
       "added_at": "2026-12-03 23:01:25",
@@ -1427,18 +1427,26 @@
     {
       "added_at": "2026-12-03 23:01:25",
       "album": {
-        "name": "KALTE ZELLE POLIZEIREVIER",
-        "url": "https://open.spotify.com/album/4Sj6BLME1OVt7O0xVqUO2j"
+        "name": "WIR SIND DIE DEUTSCHEN",
+        "url": "https://open.spotify.com/album/602HAtnVA6Z3YC0UOXD8yO"
       },
       "artists": [
         {
           "name": "Luca-Dante Spadafora",
           "url": "https://open.spotify.com/artist/6k9e4mFFVtEAAhGdvJBtqB"
+        },
+        {
+          "name": "Julian Sommer",
+          "url": "https://open.spotify.com/artist/77puYb4Nubacm3PAzkY1UQ"
+        },
+        {
+          "name": "Andre Schnura",
+          "url": "https://open.spotify.com/artist/1kVBxbzTGmSjLrr3dPioHK"
         }
       ],
-      "duration_ms": 144562,
-      "name": "KALTE ZELLE POLIZEIREVIER",
-      "url": "https://open.spotify.com/track/2m3pZTOBR6NeDUJYpB3pEH"
+      "duration_ms": 147724,
+      "name": "WIR SIND DIE DEUTSCHEN",
+      "url": "https://open.spotify.com/track/4zFSajqGWIvzih1dfyfwjP"
     },
     {
       "added_at": "2026-12-03 23:01:25",

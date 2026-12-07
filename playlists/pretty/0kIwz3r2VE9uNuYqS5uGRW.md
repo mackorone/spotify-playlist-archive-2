@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 
 > 
 
-[CerVon Campbell](https://open.spotify.com/user/1275620579) - 522 likes - 325 songs - 17 hr 9 min
+[CerVon Campbell](https://open.spotify.com/user/1275620579) - 522 likes - 326 songs - 17 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -333,5 +333,6 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 | 323 | [Ghosts](https://open.spotify.com/track/3GS6UX0jdS8CvfI8lJ1Puq) | [This Broken Beat](https://open.spotify.com/artist/7z9BL0k0dDNBP86OLwXVUr) | [Ghosts](https://open.spotify.com/album/7DPBuhmGxIiKsMzuwAIxiS) | 4:32 |
 | 324 | [Noho](https://open.spotify.com/track/3OrVXipHOvpL9fAFLTzkLS) | [Viivë](https://open.spotify.com/artist/6lx4UCUtmw94Q94Orf6N7P) | [F.O.O.L.S \(Falling out of Love Songs\)](https://open.spotify.com/album/3TkJfi4EicscYu8CvkTfSE) | 3:33 |
 | 325 | [FOR YOUR LOVE](https://open.spotify.com/track/0DoHCd7lsNT4FTLjLmCPO4) | [Hotbwoy](https://open.spotify.com/artist/7GMz9gIuDQVXrUFPbC3W8P) | [FOR YOUR LOVE](https://open.spotify.com/album/1OWuoDnuHL57O621vP9GHb) | 3:25 |
+| 326 | [Bad Intentions](https://open.spotify.com/track/12e6c3R7iktuwDjbxwQuGQ) | [KELÒ](https://open.spotify.com/artist/0lQMin46bNMqrmwGMvi4r4) | [Bad Intentions](https://open.spotify.com/album/0uELqnzYHqJBaypjELGfWm) | 3:10 |
 
-Snapshot ID: `AAAWTMn80nEkcg8FcW5woVfmEA1aDhar`
+Snapshot ID: `AAAWTRce8g59sT9KqafjYJVjoZ5McQOJ`

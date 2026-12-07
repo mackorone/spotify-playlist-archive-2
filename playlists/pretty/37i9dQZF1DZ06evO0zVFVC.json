@@ -1,13 +1,33 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 116145,
+  "num_followers": 116165,
   "original_name": "This Is Parkway Drive",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAAADmDgrvwzAZ8rMklIW9tYE",
+  "snapshot_id": "axNUAAAAAAClHPN+dv8eJGDyqWU6ooWD",
   "tracks": [
+    {
+      "added_at": null,
+      "album": {
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        },
+        {
+          "name": "Nooky",
+          "url": "https://open.spotify.com/artist/5CCyr43Q4JJ85Cz6Ln28gs"
+        }
+      ],
+      "duration_ms": 353955,
+      "name": "Shadow Boxing - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/7ja0m6siDsNWkbWAy0zdZo"
+    },
     {
       "added_at": null,
       "album": {
@@ -167,22 +187,6 @@
       "duration_ms": 211996,
       "name": "Soul Bleach",
       "url": "https://open.spotify.com/track/3kRGiGpjCFS7CtEBSfHNH0"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Reverence",
-        "url": "https://open.spotify.com/album/46hNwndF4Tm6D1cGr0G5zL"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 230063,
-      "name": "Shadow Boxing",
-      "url": "https://open.spotify.com/track/0IjgnngXXRb1adm4kYVeB2"
     },
     {
       "added_at": null,
@@ -515,8 +519,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Atlas",
-        "url": "https://open.spotify.com/album/0bdtf7LHukCZbCyKMYdHXP"
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
       },
       "artists": [
         {
@@ -524,9 +528,9 @@
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
         }
       ],
-      "duration_ms": 327013,
-      "name": "The River",
-      "url": "https://open.spotify.com/track/4yVgz6jQy3rshd2OJoyLuY"
+      "duration_ms": 245713,
+      "name": "The Void - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/5cmd3fsSO25rjIOFtTxbpL"
     },
     {
       "added_at": null,
@@ -547,6 +551,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Atlas",
+        "url": "https://open.spotify.com/album/0bdtf7LHukCZbCyKMYdHXP"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "duration_ms": 327013,
+      "name": "The River",
+      "url": "https://open.spotify.com/track/4yVgz6jQy3rshd2OJoyLuY"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Deep Blue",
         "url": "https://open.spotify.com/album/3sj64vlMjeymCV05otr8FA"
       },
@@ -563,6 +583,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        },
+        {
+          "name": "Matthew Doyle",
+          "url": "https://open.spotify.com/artist/7oX1rgrnnSaX2aSRUiXyYG"
+        }
+      ],
+      "duration_ms": 128453,
+      "name": "Welcome to Country - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/5h6QlUD9JT6V6tTwQ4gRhs"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Ire (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2TecLVINEJwpDnWepQuMXr"
       },
@@ -575,22 +615,6 @@
       "duration_ms": 206374,
       "name": "Devil's Calling",
       "url": "https://open.spotify.com/track/3ysvcWkYJfyA51ieNhiKA8"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Killing With A Smile",
-        "url": "https://open.spotify.com/album/7J8yT8vOWAX5OxvSlcJVS1"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 211393,
-      "name": "Anasasis (Xenophontis)",
-      "url": "https://open.spotify.com/track/7h43QeYBcQIWb2OFcspoPb"
     },
     {
       "added_at": null,
@@ -627,8 +651,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ire",
-        "url": "https://open.spotify.com/album/7712cWOELt2oQyxrlFWY8D"
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
       },
       "artists": [
         {
@@ -636,9 +660,9 @@
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
         }
       ],
-      "duration_ms": 263962,
-      "name": "Writings on the Wall",
-      "url": "https://open.spotify.com/track/4gkl7JKIBa2aM18Vm6tfAp"
+      "duration_ms": 227012,
+      "name": "The Colour of Leaving - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/3kI2Zd9qLDmkuN9Gf9vNr0"
     },
     {
       "added_at": null,
@@ -652,9 +676,25 @@
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
         }
       ],
-      "duration_ms": 238440,
-      "name": "Pandora",
-      "url": "https://open.spotify.com/track/0DvT1fJmgN0pWA7R7AlGAf"
+      "duration_ms": 211393,
+      "name": "Anasasis (Xenophontis)",
+      "url": "https://open.spotify.com/track/7h43QeYBcQIWb2OFcspoPb"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ire",
+        "url": "https://open.spotify.com/album/7712cWOELt2oQyxrlFWY8D"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "duration_ms": 263962,
+      "name": "Writings on the Wall",
+      "url": "https://open.spotify.com/track/4gkl7JKIBa2aM18Vm6tfAp"
     },
     {
       "added_at": null,
@@ -691,6 +731,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Killing With A Smile",
+        "url": "https://open.spotify.com/album/7J8yT8vOWAX5OxvSlcJVS1"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "duration_ms": 238440,
+      "name": "Pandora",
+      "url": "https://open.spotify.com/track/0DvT1fJmgN0pWA7R7AlGAf"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "HOME (Live at the Sydney Opera House)",
         "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
       },
@@ -698,15 +754,27 @@
         {
           "name": "Parkway Drive",
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        },
-        {
-          "name": "Matthew Doyle",
-          "url": "https://open.spotify.com/artist/7oX1rgrnnSaX2aSRUiXyYG"
         }
       ],
-      "duration_ms": 128453,
-      "name": "Welcome to Country - Live at the Sydney Opera House",
-      "url": "https://open.spotify.com/track/5h6QlUD9JT6V6tTwQ4gRhs"
+      "duration_ms": 134551,
+      "name": "Drums of War - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/69hjUTfuNXqXob9T8wsEmN"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Atlas",
+        "url": "https://open.spotify.com/album/0bdtf7LHukCZbCyKMYdHXP"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "duration_ms": 248506,
+      "name": "Dream Run",
+      "url": "https://open.spotify.com/track/5TeolAk3EbSPxafusAbL3S"
     },
     {
       "added_at": null,
@@ -736,25 +804,9 @@
           "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
         }
       ],
-      "duration_ms": 248506,
-      "name": "Dream Run",
-      "url": "https://open.spotify.com/track/5TeolAk3EbSPxafusAbL3S"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "HOME (Live at the Sydney Opera House)",
-        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 245713,
-      "name": "The Void - Live at the Sydney Opera House",
-      "url": "https://open.spotify.com/track/5cmd3fsSO25rjIOFtTxbpL"
+      "duration_ms": 169960,
+      "name": "Old Ghost / New Regrets",
+      "url": "https://open.spotify.com/track/0sSweTCEPskCfVx1hmiGiw"
     },
     {
       "added_at": null,
@@ -771,54 +823,6 @@
       "duration_ms": 256829,
       "name": "It's So Hard To Speak Without A Tongue",
       "url": "https://open.spotify.com/track/5B1LaPTAASab9ObgycVmLl"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Atlas",
-        "url": "https://open.spotify.com/album/0bdtf7LHukCZbCyKMYdHXP"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 169960,
-      "name": "Old Ghost / New Regrets",
-      "url": "https://open.spotify.com/track/0sSweTCEPskCfVx1hmiGiw"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "HOME (Live at the Sydney Opera House)",
-        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 227012,
-      "name": "The Colour of Leaving - Live at the Sydney Opera House",
-      "url": "https://open.spotify.com/track/3kI2Zd9qLDmkuN9Gf9vNr0"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Killing With A Smile",
-        "url": "https://open.spotify.com/album/7J8yT8vOWAX5OxvSlcJVS1"
-      },
-      "artists": [
-        {
-          "name": "Parkway Drive",
-          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
-        }
-      ],
-      "duration_ms": 211100,
-      "name": "Gimme AD",
-      "url": "https://open.spotify.com/track/6aiL3ftGl86lXUWkYuN05E"
     }
   ],
   "unique_name": "This Is Parkway Drive",

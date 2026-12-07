@@ -2,7 +2,7 @@
 
 ### [Bipolar Superstar Radio](https://open.spotify.com/playlist/37i9dQZF1E4tfR7pI5SYMM)
 
-> With Sanguine, Autoimmune, Skambankt and more
+> With Sanguine, Devon DUXE, Bad Scullianz and more
 
 1,289 songs - 3 day 14 hr 19 min
 

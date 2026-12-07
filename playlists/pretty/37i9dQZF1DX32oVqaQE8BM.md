@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX32oVqaQE8BM.md) - [plain]
 
 > The ultimate chill out playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,017,249 likes - 220 songs - 8 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,017,289 likes - 220 songs - 8 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -229,4 +229,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX32oVqaQE8BM.md) - [plain]
 | 219 | [The Reef](https://open.spotify.com/track/6ej1YzS7qoH2n7vzIoe1lf) | [Terra Azul](https://open.spotify.com/artist/0S8F8YxgukXxO7lcLyPqMf) | [The Reef](https://open.spotify.com/album/0vkFGfPiwHWRZaPrt2lKwi) | 2:19 |
 | 220 | [Feeling Alive](https://open.spotify.com/track/3oY0S0T5t7B6S9QDsPuNIE) | [Aneto](https://open.spotify.com/artist/2NN1Bm3UcCgDZEjXPt3ACs) | [Feeling Alive](https://open.spotify.com/album/06pYdbowEPjVDMEqldmdzN) | 2:54 |
 
-Snapshot ID: `AAAAAJhbGvaWQMQu0cA9Ck4zyRLGngh/`
+Snapshot ID: `AAAAAIF7fn2BWs7fvf5dVO8c2J0pnCdJ`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,341 likes - 111 songs - 6 hr 41 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,341 likes - 112 songs - 6 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -119,5 +119,6 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 109 | [The True Meaning of Christmas Time](https://open.spotify.com/track/1ghb8yg6QDsCucqXz9GTqA) | [Alexander Joseph](https://open.spotify.com/artist/6mKG3qBCVYOgF6UcpWQnPw) | [The True Meaning of Christmas Time](https://open.spotify.com/album/0W8buLReXH9clpdJKMkpiD) | 3:10 |
 | 110 | [Baatein](https://open.spotify.com/track/4lPXRVrMl3FwyDwWGEGAS5) | [RAIVR](https://open.spotify.com/artist/0NYXqJSRJXudVThwDtdLgv), [Rajveer Sukul](https://open.spotify.com/artist/7rTSWQAAHTMQDJNPJjS4CA) | [Baatein](https://open.spotify.com/album/0xCeTYZ53zXCtJZ8LqksHC) | 2:29 |
 | 111 | [Boron](https://open.spotify.com/track/3WaUShJeiYQN30H0tgTUqm) | [Behruz Majidov](https://open.spotify.com/artist/1iOyFLwsYhq8Tnk6fVFgd4) | [Boron](https://open.spotify.com/album/2t38b5ULDCBXmCNI0gUOcx) | 3:45 |
+| 112 | [Green Lizard](https://open.spotify.com/track/4O6QxUZLRkAeR00fJrV9eS) | [The Falls](https://open.spotify.com/artist/64VoUwM0Ui5gXHMrzOPOgA) | [Green Lizard](https://open.spotify.com/album/0SLMXFoKnuBVG47xaPNMw7) | 4:43 |
 
-Snapshot ID: `AAAaTAErvlNIKkSOpySP4bGSkSJnZDMv`
+Snapshot ID: `AAAaTSmIycDVDilzd+X9qCWVZw12m6TH`

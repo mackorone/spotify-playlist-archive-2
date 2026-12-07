@@ -265,6 +265,24 @@
     },
     {
       "album": {
+        "name": "Amor l'Amor (Radio Edit)",
+        "url": "https://open.spotify.com/album/6FSgdpuoYMnmDaAL59d9Sw"
+      },
+      "artists": [
+        {
+          "name": "Matt Springfield",
+          "url": "https://open.spotify.com/artist/4ufzrBgclKyM1dV0VuMWR2"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179400,
+      "name": "Amor l'Amor - Radio Edit",
+      "url": "https://open.spotify.com/track/467vxRoCit3wWRa95Mv7Fp"
+    },
+    {
+      "album": {
         "name": "Anda Tudo Em Cima Dela",
         "url": "https://open.spotify.com/album/6amv3wYD5SkGR1dFWj2Svy"
       },

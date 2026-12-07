@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hNBsFKBtPu.md) - [plain]
 
 > We got you! Den bedste nye pop er samlet her\. Blaue Blume på cover ☀️
 
-[Spotify](https://open.spotify.com/user/spotify) - 107,521 likes - 212 songs - 10 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 107,519 likes - 212 songs - 10 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

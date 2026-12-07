@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSElo6PPUdZk.md) - [plain]
 
 > Catch the queens of Punjabi Pop\. Cover: Noor Chahal
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,651 likes - 50 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,657 likes - 50 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSElo6PPUdZk.md) - [plain]
 | 49 | [Do Hissey](https://open.spotify.com/track/0Sln5XlPBiMxKFQklKhx4I) | [Afsana Khan](https://open.spotify.com/artist/4z0z82pXirH1TrygipQlOo), [Nirmaan](https://open.spotify.com/artist/3yCmFr0jQ0hRoaEjpp7Clh) | [Do Hissey](https://open.spotify.com/album/26lBkvxDZX1zjFpY3i68sv) | 2:48 |
 | 50 | [Bhulekhe](https://open.spotify.com/track/5H9ry3GVPJ7sqyWl1Qth6F) | [Mikki Kalyan](https://open.spotify.com/artist/0ZNULUVcrieYhGci2qr134), [Pitterr](https://open.spotify.com/artist/4kFmVHFnKNFrkxQ2Pf42qt), [Youngstarr Pop Boy](https://open.spotify.com/artist/3qQfU4XvZCmz8Hwwu5pSr9) | [Bhulekhe](https://open.spotify.com/album/488S9BjZAsmSp52rDeLZqn) | 3:08 |
 
-Snapshot ID: `AAAAADM1KtBRTyxN2oVKOp8usys+LE2p`
+Snapshot ID: `AAAAACPJwBcMFg6H5dIyIKSF3eE0JpLq`

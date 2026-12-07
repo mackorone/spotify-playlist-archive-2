@@ -1,6 +1,6 @@
 {
   "description": "The very best in Scandifolk - from Icelandic blues rock to Norwegicana.",
-  "num_followers": 226333,
+  "num_followers": 226344,
   "original_name": "Nordic Folk",
   "owner": {
     "name": "Spotify",
@@ -339,22 +339,6 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
-        "name": "H\u00e5nd i h\u00e5nd",
-        "url": "https://open.spotify.com/album/6ecIxoN986DqqDyGR7TxjY"
-      },
-      "artists": [
-        {
-          "name": "Tobias Sten",
-          "url": "https://open.spotify.com/artist/2dy8l9ul5UQAvF3bL6Q3Mz"
-        }
-      ],
-      "duration_ms": 258270,
-      "name": "H\u00e5nd i h\u00e5nd",
-      "url": "https://open.spotify.com/track/66AfUjHnIjqXqyeI9IRjtZ"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
         "name": "Black Magic",
         "url": "https://open.spotify.com/album/6hi4PpWER2tBbTCzQJPkJM"
       },
@@ -375,6 +359,22 @@
       "duration_ms": 210026,
       "name": "Black Magic",
       "url": "https://open.spotify.com/track/6X5YclGknPL4zxirSAcxWQ"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
+        "name": "H\u00e5nd i h\u00e5nd",
+        "url": "https://open.spotify.com/album/6ecIxoN986DqqDyGR7TxjY"
+      },
+      "artists": [
+        {
+          "name": "Tobias Sten",
+          "url": "https://open.spotify.com/artist/2dy8l9ul5UQAvF3bL6Q3Mz"
+        }
+      ],
+      "duration_ms": 258270,
+      "name": "H\u00e5nd i h\u00e5nd",
+      "url": "https://open.spotify.com/track/66AfUjHnIjqXqyeI9IRjtZ"
     },
     {
       "added_at": "2026-12-03 23:00:53",
@@ -507,6 +507,22 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
+        "name": "I Miss You",
+        "url": "https://open.spotify.com/album/0lLQNchoJCqE6R1ThbopDO"
+      },
+      "artists": [
+        {
+          "name": "The Oldsfire Band",
+          "url": "https://open.spotify.com/artist/35boIHWcDqOzDkVWZIgdio"
+        }
+      ],
+      "duration_ms": 152874,
+      "name": "I Miss You",
+      "url": "https://open.spotify.com/track/729Rt2RbcFwecV0Jo5UmNu"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
         "name": "To Know A Girl",
         "url": "https://open.spotify.com/album/6KnpVvB8AeJmxnVSscHgOg"
       },
@@ -535,22 +551,6 @@
       "duration_ms": 304226,
       "name": "Emmylou - Spotify Sessions",
       "url": "https://open.spotify.com/track/7exdcu9SmgcrZ7hW9ZdcYo"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
-        "name": "I Miss You",
-        "url": "https://open.spotify.com/album/0lLQNchoJCqE6R1ThbopDO"
-      },
-      "artists": [
-        {
-          "name": "The Oldsfire Band",
-          "url": "https://open.spotify.com/artist/35boIHWcDqOzDkVWZIgdio"
-        }
-      ],
-      "duration_ms": 152874,
-      "name": "I Miss You",
-      "url": "https://open.spotify.com/track/729Rt2RbcFwecV0Jo5UmNu"
     },
     {
       "added_at": "2026-12-03 23:00:53",
@@ -803,22 +803,6 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
-        "name": "Colors",
-        "url": "https://open.spotify.com/album/5gYt9wiCn8FXxQhu58Rrbv"
-      },
-      "artists": [
-        {
-          "name": "The Tallest Man On Earth",
-          "url": "https://open.spotify.com/artist/2BpAc5eK7Rz5GAwSp9UYXa"
-        }
-      ],
-      "duration_ms": 315000,
-      "name": "Colors",
-      "url": "https://open.spotify.com/track/7eWLaTshSGOtQJ2KHoNEZZ"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
         "name": "A Dangerous Thing",
         "url": "https://open.spotify.com/album/0JyKCwmc6Ye0J88dwkm8uj"
       },
@@ -847,6 +831,22 @@
       "duration_ms": 263880,
       "name": "fare thee well",
       "url": "https://open.spotify.com/track/5HOtLyqKZJElSpZQ9WsXax"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
+        "name": "Colors",
+        "url": "https://open.spotify.com/album/5gYt9wiCn8FXxQhu58Rrbv"
+      },
+      "artists": [
+        {
+          "name": "The Tallest Man On Earth",
+          "url": "https://open.spotify.com/artist/2BpAc5eK7Rz5GAwSp9UYXa"
+        }
+      ],
+      "duration_ms": 315000,
+      "name": "Colors",
+      "url": "https://open.spotify.com/track/7eWLaTshSGOtQJ2KHoNEZZ"
     },
     {
       "added_at": "2026-12-03 23:00:53",
@@ -883,6 +883,22 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
+        "name": "Beekeeping",
+        "url": "https://open.spotify.com/album/2ieHUPZ6fxs7jJhnw7tQpu"
+      },
+      "artists": [
+        {
+          "name": "Free Carmen",
+          "url": "https://open.spotify.com/artist/6P4zkYj5jjhOHdlob4OUYx"
+        }
+      ],
+      "duration_ms": 241826,
+      "name": "Sliding Off",
+      "url": "https://open.spotify.com/track/1OVV0K78qGXa4jolTrIrRs"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
         "name": "Laminar Flow",
         "url": "https://open.spotify.com/album/5kPtNtdTsetojNrljTLF42"
       },
@@ -895,58 +911,6 @@
       "duration_ms": 133613,
       "name": "forever, for a while",
       "url": "https://open.spotify.com/track/3TXIqqudMSSS0kkQ3sQV0S"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
-        "name": "Overboda",
-        "url": "https://open.spotify.com/album/3T6sNT79Wwaiv8gLuAy3sd"
-      },
-      "artists": [
-        {
-          "name": "The Tallest Man On Earth",
-          "url": "https://open.spotify.com/artist/2BpAc5eK7Rz5GAwSp9UYXa"
-        },
-        {
-          "name": "Sofia HK",
-          "url": "https://open.spotify.com/artist/4UH2w0k8p6S7FeWcYApB8Y"
-        }
-      ],
-      "duration_ms": 191440,
-      "name": "Overboda",
-      "url": "https://open.spotify.com/track/3epOEYmGLCbfdniI7xTYvC"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
-        "name": "Til hverdagen tar oss igjen",
-        "url": "https://open.spotify.com/album/1QfiYSZcs3ezTBfv5KZn5U"
-      },
-      "artists": [
-        {
-          "name": "Daniela Reyes",
-          "url": "https://open.spotify.com/artist/68fwnXPTQaiMV7rKvSkTYQ"
-        }
-      ],
-      "duration_ms": 222053,
-      "name": "Til hverdagen tar oss igjen",
-      "url": "https://open.spotify.com/track/7sEtrKKZjXd3OgIeMi0e3w"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
-        "name": "Flocken",
-        "url": "https://open.spotify.com/album/4MyMfVZHF2k9Uh9UBmNmuK"
-      },
-      "artists": [
-        {
-          "name": "Sofia HK",
-          "url": "https://open.spotify.com/artist/4UH2w0k8p6S7FeWcYApB8Y"
-        }
-      ],
-      "duration_ms": 246573,
-      "name": "F\u00e5glarna",
-      "url": "https://open.spotify.com/track/718tXovEnKbCe9z4KymCMp"
     },
     {
       "added_at": "2026-12-03 23:00:53",
@@ -967,6 +931,54 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
+        "name": "Flocken",
+        "url": "https://open.spotify.com/album/4MyMfVZHF2k9Uh9UBmNmuK"
+      },
+      "artists": [
+        {
+          "name": "Sofia HK",
+          "url": "https://open.spotify.com/artist/4UH2w0k8p6S7FeWcYApB8Y"
+        }
+      ],
+      "duration_ms": 246573,
+      "name": "F\u00e5glarna",
+      "url": "https://open.spotify.com/track/718tXovEnKbCe9z4KymCMp"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
+        "name": "Til hverdagen tar oss igjen",
+        "url": "https://open.spotify.com/album/1QfiYSZcs3ezTBfv5KZn5U"
+      },
+      "artists": [
+        {
+          "name": "Daniela Reyes",
+          "url": "https://open.spotify.com/artist/68fwnXPTQaiMV7rKvSkTYQ"
+        }
+      ],
+      "duration_ms": 222053,
+      "name": "Til hverdagen tar oss igjen",
+      "url": "https://open.spotify.com/track/7sEtrKKZjXd3OgIeMi0e3w"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
+        "name": "v\u00e1r",
+        "url": "https://open.spotify.com/album/4Fy4CcZQ4WpfmRjfNmQMZF"
+      },
+      "artists": [
+        {
+          "name": "Fay Wildhagen",
+          "url": "https://open.spotify.com/artist/7lu3ibFfJWrm1X1eLLRz2P"
+        }
+      ],
+      "duration_ms": 231586,
+      "name": "v\u00e1r",
+      "url": "https://open.spotify.com/track/34iSLP2Qs7dH4BZqP0Bj9U"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
         "name": "Cult to A Saint",
         "url": "https://open.spotify.com/album/5J51HUdRQFacntDsIhRmbf"
       },
@@ -983,22 +995,6 @@
       "duration_ms": 218400,
       "name": "Cult to A Saint",
       "url": "https://open.spotify.com/track/6LiZv6hKaSY9DMMqVO3hgy"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
-        "name": "In The Silver Wire Up The Hill",
-        "url": "https://open.spotify.com/album/6zv6dXI5a3UU1hbsHAIbhx"
-      },
-      "artists": [
-        {
-          "name": "The Tallest Man On Earth",
-          "url": "https://open.spotify.com/artist/2BpAc5eK7Rz5GAwSp9UYXa"
-        }
-      ],
-      "duration_ms": 222066,
-      "name": "In The Silver Wire Up The Hill",
-      "url": "https://open.spotify.com/track/0F6mh0uFBlp9ZooThw0x8L"
     }
   ],
   "unique_name": "Nordic Folk",

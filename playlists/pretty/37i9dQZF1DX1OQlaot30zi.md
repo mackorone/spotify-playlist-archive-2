@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 
 > Sempre aggiornata 😈 Con nuovi brani di Latrelle, Shiva, Madame e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,431 likes - 119 songs - 5 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,426 likes - 119 songs - 5 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

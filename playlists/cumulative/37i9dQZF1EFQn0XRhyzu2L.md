@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/6pIqJXrWHth17iGoiK0mPz">Justin Tranter</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-713 songs - 1 day 15 hr 4 min
+716 songs - 1 day 15 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -44,6 +44,7 @@
 | [Bass Bumps](https://open.spotify.com/track/4l4jPVtaItPI4OkB0gwPnm) | [Jess Kent](https://open.spotify.com/artist/6UAI6cR7qAewlSTWkRc7wI) | [Bass Bumps](https://open.spotify.com/album/1lcaaSjyiCsPf0ZPzWXCY9) | 3:19 | 2024-02-27 |  |
 | [Believer](https://open.spotify.com/track/0pqnGHJpmpxLKifKRmU6WP) | [Imagine Dragons](https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q) | [Evolve](https://open.spotify.com/album/33pt9HBdGlAbRGBHQgsZsU) | 3:24 | 2024-02-27 |  |
 | [Believer \(feat\. Lil Wayne\)](https://open.spotify.com/track/2sU9EjevkrU9OkPZudvFNN) | [Imagine Dragons](https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q), [Lil Wayne](https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865) | [Believer \(feat\. Lil Wayne\)](https://open.spotify.com/album/6Q0aPCxLqK5EDSJdlPkNeT) | 3:39 | 2024-02-27 |  |
+| [Best Friend](https://open.spotify.com/track/4pRzRWfzSNPOetXOl4vHeJ) | [5 Seconds of Summer](https://open.spotify.com/artist/5Rl15oVamLq7FbSb0NNBNy) | [B\-Sides & Rarities](https://open.spotify.com/album/42aoHA0WkOfyNovdpy3HMs) | 3:14 | 2026-12-06 |  |
 | [Best Night](https://open.spotify.com/track/3FFJzA7HG9gHmxqeArOEAQ) | [Joe Jonas](https://open.spotify.com/artist/7gbmX8SsfjEjxDMzBi1ZOL), [Disney](https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO) | [A Very Jonas Christmas Movie \(Original Soundtrack\)](https://open.spotify.com/album/1IJDQOKfMGSDKy1St3nJVc) | 3:18 | 2025-11-16 |  |
 | [Better](https://open.spotify.com/track/26AyBuEQkAAaQYnDrzneF2) | [Britney Spears](https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4) | [Glory \(Japan Deluxe Version\)](https://open.spotify.com/album/6IM1rlrohJp2B4QtA6dLDy) | 3:09 | 2025-06-27 |  |
 | [Better Mistakes](https://open.spotify.com/track/2HKWYj37hvdZ9xQNPW3GrD) | [Bebe Rexha](https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb) | [Better Mistakes](https://open.spotify.com/album/1v0new1LT7TVddV7dBIAmo) | 2:15 | 2024-02-27 |  |
@@ -400,6 +401,7 @@
 | [Merely Players \- From the Paramount+ Series ‘Grease: Rise of the Pink Ladies'](https://open.spotify.com/track/3Vrn7I9q2Lz7VvQNIzmuQ2) | [Ari Notartomaso](https://open.spotify.com/artist/3kpcOPO2xmHh1ClcFXnd5o), [Niamh Wilson](https://open.spotify.com/artist/06B6LBieVFwAXZW6Tj7Lca), [The Cast of Grease: Rise of the Pink Ladies](https://open.spotify.com/artist/3bF30kGvclxPV6pFKdRdXQ) | [Grease: Rise of the Pink Ladies \(Music from the Paramount+ Original Series\)](https://open.spotify.com/album/3Dymqe2SV05fcXkxSZDVXz) | 2:43 | 2024-02-27 |  |
 | [MF Diamond](https://open.spotify.com/track/0IrKiuLgqn0OKgpc946yWG) | [CHINCHILLA](https://open.spotify.com/artist/7iNrvS80wnHDGVxw3qNRiI) | [MF Diamond](https://open.spotify.com/album/5ADnPZHWItRHANWoJRRcZl) | 2:47 | 2025-05-31 |  |
 | [Middle of Love](https://open.spotify.com/track/12f5yNRJaFUHWO25n3r9iG) | [Jake Wesley Rogers](https://open.spotify.com/artist/5lEF4Tt1uK7Kuk80ILMlE9) | [Middle of Love](https://open.spotify.com/album/2u66BiWE50bX5HDSwkjnjh) | 3:20 | 2024-02-27 |  |
+| [Midnight](https://open.spotify.com/track/0w5EKGkf55Yui4C4nmj5en) | [5 Seconds of Summer](https://open.spotify.com/artist/5Rl15oVamLq7FbSb0NNBNy) | [B\-Sides & Rarities](https://open.spotify.com/album/42aoHA0WkOfyNovdpy3HMs) | 3:11 | 2026-12-06 |  |
 | [Midnight](https://open.spotify.com/track/1ZMYjGUlxlziZCLYRjxVOw) | [A Piece of Orpheus](https://open.spotify.com/artist/1KIE90Q6hi08jcP6SEV7Be) | [Remains of a Masterpiece](https://open.spotify.com/album/4gVJKL48bz1N9golhnywIa) | 4:35 | 2025-06-27 | 2025-07-10 |
 | [Midnight](https://open.spotify.com/track/4vkBCYOliWKlvsg5WDD80w) | [Some Kind of Animal](https://open.spotify.com/artist/6fTp1viwKWXpwLncnwh6yl) | [Some Kind of Animal](https://open.spotify.com/album/3Fbr2hSuvuI8pAy2FwHsa4) | 3:54 | 2024-02-27 | 2025-06-28 |
 | [Midnight In Tokyo](https://open.spotify.com/track/2L7Lx8z4g57Kdz8oJ0A23k) | [Pentatonix](https://open.spotify.com/artist/26AHtbjWKiwYzsoGoUZq53) | [The Lucky Ones \(Deluxe\)](https://open.spotify.com/album/2ryebd6mWqm1tI2Wr4ZbMp) | 3:17 | 2024-02-27 |  |
@@ -695,6 +697,7 @@
 | [When I Die](https://open.spotify.com/track/25AEte8XqBCT7NaBvBum9n) | [ALMA](https://open.spotify.com/artist/6c0mTNAxJxlp9HpKTUZwA8) | [When I Die](https://open.spotify.com/album/6KF5zlT9iFtWPYNBdPTCzR) | 2:42 | 2024-02-27 |  |
 | [When I Was A Little Girl](https://open.spotify.com/track/1Cg4hAWU9Ox1HpaN2oWg4P) | [Gwen Stefani](https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP) | [You Make It Feel Like Christmas](https://open.spotify.com/album/58qdMDlJaZBYleY7Bf0gNc) | 3:28 | 2024-02-27 |  |
 | [When You Know](https://open.spotify.com/track/72WG3s5wgJRrgXz4Y8kw3r) | [Jonas Brothers](https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD) | [Greetings From Your Hometown](https://open.spotify.com/album/6iMMJ5UlCv9glyse2I2YgR) | 4:29 | 2025-08-16 |  |
+| [When You Walk Away](https://open.spotify.com/track/6LU8CRqKwm5G7tmChj77c2) | [5 Seconds of Summer](https://open.spotify.com/artist/5Rl15oVamLq7FbSb0NNBNy) | [B\-Sides & Rarities](https://open.spotify.com/album/42aoHA0WkOfyNovdpy3HMs) | 3:07 | 2026-12-06 |  |
 | [When You Walk Away \- Instrumental](https://open.spotify.com/track/6E52aNr2Axls9VVzHJX9Rz) | [Molotov Cocktail Piano](https://open.spotify.com/artist/72fQWyXObQBgUIUejMo6js) | [MCP Performs 5 Seconds of Summer \- Bonus & Deluxe, Vol\. 3 \(Instrumental\)](https://open.spotify.com/album/1HUrNkHB12rn7MDlZ5Jy6i) | 3:06 | 2024-02-27 | 2025-06-28 |
 | [Where Would I Be?](https://open.spotify.com/track/0gEMqVzeenTtGGC2jbFDVp) | [Gwen Stefani](https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP) | [This Is What The Truth Feels Like \(Deluxe\)](https://open.spotify.com/album/4axtAJxO6n73s5ZGBxWAio) | 3:18 | 2024-02-27 |  |
 | [Where’s the Fun in Truth](https://open.spotify.com/track/5kHJYUgfMivULkrxLXXlLG) | [YDE](https://open.spotify.com/artist/1evuFyLdwoIOIrYxMUfnWW) | [SEND HELP](https://open.spotify.com/album/7pcDzQ0QM54XXOqZf6BmSt) | 2:59 | 2024-02-27 |  |

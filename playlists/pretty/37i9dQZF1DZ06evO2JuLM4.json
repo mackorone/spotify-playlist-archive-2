@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 124512,
+  "num_followers": 124530,
   "original_name": "This Is The White Stripes",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAADtzTkBwr3yVrPFcp/4G2gL",
+  "snapshot_id": "axNUAAAAAABnA8EN48iTthJxSSkg5LwZ",
   "tracks": [
     {
       "added_at": null,
@@ -683,22 +683,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Under Great White Northern Lights (Live)",
-        "url": "https://open.spotify.com/album/5LUyvB9pUPm4Lrgt1Go53W"
-      },
-      "artists": [
-        {
-          "name": "The White Stripes",
-          "url": "https://open.spotify.com/artist/4F84IBURUo98rz4r61KF70"
-        }
-      ],
-      "duration_ms": 144120,
-      "name": "We Are Going to Be Friends - Live",
-      "url": "https://open.spotify.com/track/0txDgoD88eGv8zFrhYLJF2"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Elephant (Deluxe)",
         "url": "https://open.spotify.com/album/6CcC2RiYVSTsxI73d4lEeB"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 160826,
       "name": "Stones In My Passway - Live at The Aragon Ballroom, July 2, 2003",
       "url": "https://open.spotify.com/track/3eI7N693RsQLLHrwLre1tc"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Under Great White Northern Lights (Live)",
+        "url": "https://open.spotify.com/album/5LUyvB9pUPm4Lrgt1Go53W"
+      },
+      "artists": [
+        {
+          "name": "The White Stripes",
+          "url": "https://open.spotify.com/artist/4F84IBURUo98rz4r61KF70"
+        }
+      ],
+      "duration_ms": 144120,
+      "name": "We Are Going to Be Friends - Live",
+      "url": "https://open.spotify.com/track/0txDgoD88eGv8zFrhYLJF2"
     },
     {
       "added_at": null,

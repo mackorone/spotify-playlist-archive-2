@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0KpeLFwA3tO.md) - [plain]
 
 > The best new music from the wide world of punk\. Cover: The Distillers
 
-[Spotify](https://open.spotify.com/user/spotify) - 337,041 likes - 110 songs - 5 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 337,037 likes - 110 songs - 5 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

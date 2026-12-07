@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ7aAZ6BFHpN.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/6f8N8qe1L2qiB0f5U0sCp7">George Gershwin</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 677 likes - 218 songs - 15 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 678 likes - 218 songs - 15 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -72,8 +72,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ7aAZ6BFHpN.md) - [plain]
 | 62 | [\(I've Got\) Beginner's Luck \- Mono Mix](https://open.spotify.com/track/0bZJLx8yv4HorSZMiCKosC) | [Ella Fitzgerald](https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz) | [Ella Fitzgerald Sings The George And Ira Gershwin Song Book \(Expanded Edition\)](https://open.spotify.com/album/394eG1ta4z3HeneRoCCwaj) | 3:07 |
 | 63 | [\(I've Got\) Beginner's Luck](https://open.spotify.com/track/6aPqzx06H4yFkO4GnPv21e) | [Ella Fitzgerald](https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz) | [Ella Fitzgerald Sings The George And Ira Gershwin Song Book](https://open.spotify.com/album/0R4cTfOy202dHa2x1bMnsw) | 3:11 |
 | 64 | [Things Are Looking Up \(with Teddy Wilson & His Orchestra\)](https://open.spotify.com/track/2Cea9NVAO6TkS4TvvgnQ8C) | [Billie Holiday](https://open.spotify.com/artist/1YzCsTRb22dQkh9lghPIrp), [Teddy Wilson](https://open.spotify.com/artist/0tg5uVI4VjzZOFzBryJZii) | [The Billie Holiday Collection Volume 3](https://open.spotify.com/album/4GaAJzLvJW2ulKrQ4BZxuS) | 3:19 |
-| 65 | [That Certain Feeling](https://open.spotify.com/track/0LErVxjTqak8uoHS33WPZQ) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4) | [Gershwin Plays Gershwin: The Piano Rolls](https://open.spotify.com/album/4sX0syeh1dyi8s7Gx0m7H0) | 2:47 |
-| 66 | [NO HYPE \(con Tredici Pietro, Diss Gacha\)](https://open.spotify.com/track/2WaTC44IfgHh1ppGAzoOCD) | [Sala](https://open.spotify.com/artist/3JgYm8oVvcrFpJBUNIonqM), [Tredici Pietro](https://open.spotify.com/artist/0RENwV6Phsp2y8nnFJ54UC), [Diss Gacha](https://open.spotify.com/artist/4TKF8KSK6bgHgszFxu5xzu) | [OGNI MUSICA](https://open.spotify.com/album/0AoCmT68sVhw2VQlHWR7yQ) | 2:47 |
+| 65 | [NO HYPE \(con Tredici Pietro, Diss Gacha\)](https://open.spotify.com/track/2WaTC44IfgHh1ppGAzoOCD) | [Sala](https://open.spotify.com/artist/3JgYm8oVvcrFpJBUNIonqM), [Tredici Pietro](https://open.spotify.com/artist/0RENwV6Phsp2y8nnFJ54UC), [Diss Gacha](https://open.spotify.com/artist/4TKF8KSK6bgHgszFxu5xzu) | [OGNI MUSICA](https://open.spotify.com/album/0AoCmT68sVhw2VQlHWR7yQ) | 2:47 |
+| 66 | [That Certain Feeling](https://open.spotify.com/track/0LErVxjTqak8uoHS33WPZQ) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4) | [Gershwin Plays Gershwin: The Piano Rolls](https://open.spotify.com/album/4sX0syeh1dyi8s7Gx0m7H0) | 2:47 |
 | 67 | [Three\-Quarter Blues](https://open.spotify.com/track/0YOj32JKSgt2MQXz7yvpVS) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4), [Simon Tedeschi](https://open.spotify.com/artist/7oB8O1OribJYpFWTfRrbl6) | [Gershwin Take Two](https://open.spotify.com/album/1eUkvcNIuj8xjJb38Cp5vY) | 2:11 |
 | 68 | [How Long Has This Been Going On?](https://open.spotify.com/track/6MSPmlosmWdBLPxXxLfhTW) | [Chris Connor](https://open.spotify.com/artist/5Q6PVXflC7LKN42bYupRJQ) | [All About Chris](https://open.spotify.com/album/0C82GvQXd2ls4jnK7Rf0UA) | 2:33 |
 | 69 | [Singin' in the Rain](https://open.spotify.com/track/79yzCfKdgQT3MGDFMnQbB5) | [Doris Day](https://open.spotify.com/artist/3ESG6pj6a0LvUKklENalT6) | [Day, Doris: Seasonal Hits of the 1940S and '50S](https://open.spotify.com/album/5x6VLRIbOd3VI4F4nwYfUC) | 1:54 |
@@ -227,4 +227,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ7aAZ6BFHpN.md) - [plain]
 | 217 | [Oh Heav'nly Father \(Made Popular By "Porgy And Bess"\) \[Karaoke Version\]](https://open.spotify.com/track/3K3YY1Nv14j7rmOyLGyeoG) | [Party Tyme Karaoke](https://open.spotify.com/artist/3JoDcjZtpq0ccldFgYmeAB) | [Party Tyme Karaoke \- Show Tunes 9](https://open.spotify.com/album/4bq7fw1nhLQwJpvZzo0ayY) | 1:47 |
 | 218 | [Porgy and Bess Pt\. 1: Mornin', Lawyer, Looking for Somebody?...](https://open.spotify.com/track/7wF4JJbUQpMiWcoZBp8hGM) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [Milestones of Jazz Legends \- Duke Ellington and the His Vocalists, Vol\. 5](https://open.spotify.com/album/1602dgfqYNYgL15Sd2cd2h) | 4:23 |
 
-Snapshot ID: `AcjiJgAAAABDt+Jwdl252jzYF+Ywtk3+`
+Snapshot ID: `AcjnxgAAAAAdCzFw4s4IuR+tH7Kxix5J`

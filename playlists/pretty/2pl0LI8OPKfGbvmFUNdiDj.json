@@ -1,12 +1,12 @@
 {
   "description": "Hand-picked songs by unsigned bands and independent artists. Updated Daily.",
-  "num_followers": 1395,
+  "num_followers": 1418,
   "original_name": "Fresh Sounds From The Underground: Discover Unsigned and Independent Emerging Artists",
   "owner": {
     "name": "pma4real",
     "url": "https://open.spotify.com/user/jasonwaroff"
   },
-  "snapshot_id": "AAAEyhjVgUfmyvfoum6fps+py3L9B59q",
+  "snapshot_id": "AAAEz/FQL6Nc9PaBMBg8rigtW5zv+BfM",
   "tracks": [
     {
       "added_at": "2026-06-05 18:13:27",
@@ -807,6 +807,86 @@
       "duration_ms": 172235,
       "name": "Get up on Your Feet",
       "url": "https://open.spotify.com/track/4VLGjzt1wVmO9EUGzEODcC"
+    },
+    {
+      "added_at": "2026-12-06 21:12:50",
+      "album": {
+        "name": "Depression",
+        "url": "https://open.spotify.com/album/3bA2qBzcz7wO7NsEIMwXcl"
+      },
+      "artists": [
+        {
+          "name": "Karina Litty",
+          "url": "https://open.spotify.com/artist/2oXbwQ0NVGHzaId5BdgqT1"
+        }
+      ],
+      "duration_ms": 172800,
+      "name": "Depression",
+      "url": "https://open.spotify.com/track/1FHWsaLGj8qKas3ls13fa3"
+    },
+    {
+      "added_at": "2026-12-06 21:50:48",
+      "album": {
+        "name": "Sereno y aislado (El viaje del pirata)",
+        "url": "https://open.spotify.com/album/6UeRvfX3oTwQ5Z7i3b7Cw3"
+      },
+      "artists": [
+        {
+          "name": "Luis Mera Lucky",
+          "url": "https://open.spotify.com/artist/629odbW6ae9N0hHdmtwbpP"
+        }
+      ],
+      "duration_ms": 223993,
+      "name": "Este es un camino largo",
+      "url": "https://open.spotify.com/track/7s5d62x6Oci6SOP4sBHJTe"
+    },
+    {
+      "added_at": "2026-12-06 21:53:13",
+      "album": {
+        "name": "Music to Me",
+        "url": "https://open.spotify.com/album/0nk3C7wBQ2qlv6nt3ywHuG"
+      },
+      "artists": [
+        {
+          "name": "Matthew Bruce",
+          "url": "https://open.spotify.com/artist/0gOjczvkySl2dLCAzhp52M"
+        }
+      ],
+      "duration_ms": 188118,
+      "name": "Music to Me",
+      "url": "https://open.spotify.com/track/3Wvm5TDj6xx7am68wNPdej"
+    },
+    {
+      "added_at": "2026-12-06 22:00:01",
+      "album": {
+        "name": "Long Way Back",
+        "url": "https://open.spotify.com/album/69LFgCAV86GGkkVkBABtTG"
+      },
+      "artists": [
+        {
+          "name": "Sweet Electric",
+          "url": "https://open.spotify.com/artist/2I2JaAstxZhlU1fmnRZSEm"
+        }
+      ],
+      "duration_ms": 232920,
+      "name": "Long Way Back",
+      "url": "https://open.spotify.com/track/5KzTKN4TB4pPsMLQMuzUAr"
+    },
+    {
+      "added_at": "2026-12-06 22:01:34",
+      "album": {
+        "name": "home ANYMORE",
+        "url": "https://open.spotify.com/album/17LlS0edP2jyVRe1D73Hjs"
+      },
+      "artists": [
+        {
+          "name": "Nayla Salzmann",
+          "url": "https://open.spotify.com/artist/41J6ppdYoUtSogli4x9Jxo"
+        }
+      ],
+      "duration_ms": 215301,
+      "name": "Funny Pills",
+      "url": "https://open.spotify.com/track/6ZwQXmc58Zhg4epKm6S1Dd"
     }
   ],
   "unique_name": "Fresh Sounds From The Underground: Discover Unsigned and Independent Emerging Artists",

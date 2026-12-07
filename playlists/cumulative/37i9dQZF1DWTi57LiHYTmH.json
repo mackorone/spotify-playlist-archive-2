@@ -4227,6 +4227,32 @@
     },
     {
       "album": {
+        "name": "Emilie Mayer: Piano Concerto: II. Un poco adagio",
+        "url": "https://open.spotify.com/album/00wwoO32AsEdb9IONlUpMS"
+      },
+      "artists": [
+        {
+          "name": "Emilie Mayer",
+          "url": "https://open.spotify.com/artist/4zkusum5eZdIObW4RHOkIh"
+        },
+        {
+          "name": "Laurence Equilbey",
+          "url": "https://open.spotify.com/artist/3UzPUByZ2mlcfGjh24HtUS"
+        },
+        {
+          "name": "Insula orchestra",
+          "url": "https://open.spotify.com/artist/53SDbCQ26ICWOcZljJPfuh"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 410253,
+      "name": "Mayer: Piano Concerto in B-Flat Major: II. Un poco adagio",
+      "url": "https://open.spotify.com/track/0aN12e3L2i8GaT7FWZdAXI"
+    },
+    {
+      "album": {
         "name": "Melody",
         "url": "https://open.spotify.com/album/0CWT7zFSzfNHq6mkY9dZxq"
       },
@@ -7820,7 +7846,7 @@
       ],
       "date_added": "2025-06-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-07",
       "duration_ms": 237000,
       "name": "\u00c9tude No. 10: Void",
       "url": "https://open.spotify.com/track/6jReLZCPP7Vfg5dyKPg2Gy"

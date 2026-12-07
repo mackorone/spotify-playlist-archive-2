@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9is5CA8dSZd.md) - [plain]
 
 > Iconic themes and epic scores from the year’s biggest games\. Listen to the music behind The Game Awards 2026 top nominees.
 
-[Spotify](https://open.spotify.com/user/spotify) - 14 likes - 24 songs - 1 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 84 likes - 24 songs - 1 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

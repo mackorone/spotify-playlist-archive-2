@@ -4,7 +4,7 @@
 
 > Progressive <a href="spotify:genre:edm\_dance">house</a> music for the late night highway.
 
-721 songs - 2 day 1 hr 12 min
+722 songs - 2 day 1 hr 15 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -83,7 +83,7 @@
 | [Bloom At Night](https://open.spotify.com/track/1Hz5ZPQxC6esErNVN4cxr6) | [Miss Monique](https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR) | [Bloom At Night](https://open.spotify.com/album/2Z7t6PxnrVwUICV3qUBRtj) | 3:19 | 2024-03-22 | 2025-05-03 |
 | [Blue Symphony](https://open.spotify.com/track/6YztQYF4h3cqtF8rNcVWM5) | [KREAM](https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5), [Jem Cooke](https://open.spotify.com/artist/0AkL5tzM3UsDlWak9E0OwH) | [Blue Symphony](https://open.spotify.com/album/6n7gP0fXV4kDGAEGwJ0xpv) | 3:23 | 2025-01-17 | 2026-11-12 |
 | [Blur](https://open.spotify.com/track/73iwLiAtgpNMu5DeRD7Jph) | [KREAM](https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5), [Marlo Rex](https://open.spotify.com/artist/3honvvPh3jtS2fTJEYKexS) | [Blur](https://open.spotify.com/album/4t4GnmNhwlpHCDWshyg1Xr) | 2:58 | 2023-10-06 | 2025-05-03 |
-| [Bounce Music](https://open.spotify.com/track/0gOnBcr0GJtmduY7oijUuP) | [Innellea](https://open.spotify.com/artist/71rqI5HtraA3qXBwatyG6e) | [Bounce Music](https://open.spotify.com/album/1duGEpqKEjHGRQGvxc7n1G) | 3:50 | 2026-07-31 |  |
+| [Bounce Music](https://open.spotify.com/track/0gOnBcr0GJtmduY7oijUuP) | [Innellea](https://open.spotify.com/artist/71rqI5HtraA3qXBwatyG6e) | [Bounce Music](https://open.spotify.com/album/1duGEpqKEjHGRQGvxc7n1G) | 3:50 | 2026-07-31 | 2026-12-07 |
 | [Break The Loop](https://open.spotify.com/track/6okZichvWNkRXxxPYbtJl1) | [ARTBAT](https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1), [Giuseppe Ottaviani](https://open.spotify.com/artist/5B9q1NRokzWYB7nSgnlHyv), [Conor Ross](https://open.spotify.com/artist/508wtStPsMdIxMButKYnOS) | [Break The Loop](https://open.spotify.com/album/4vePum8kXeh1BFpsZuBzl7) | 3:46 | 2026-03-20 |  |
 | [Breakfast In Vegas](https://open.spotify.com/track/2o6RuGihlwJhA7vT41lz5A) | [Sander van Doorn](https://open.spotify.com/artist/22bukBZvUppuwQwmDz75Gz) | [Breakfast In Vegas](https://open.spotify.com/album/3vAAypb5bNznpu4gml1xCI) | 3:40 | 2022-02-25 | 2022-07-29 |
 | [Breathe Me In](https://open.spotify.com/track/0eiLudweyosA5c7EUJ6y0c) | [Harrison](https://open.spotify.com/artist/58O8UPrTdl4u2buM0skj94) | [Breathe Me In](https://open.spotify.com/album/0Ez7Txv5ziazJVEVZq41Rc) | 2:58 | 2021-12-10 | 2024-04-13 |
@@ -195,6 +195,7 @@
 | [Feel](https://open.spotify.com/track/7koLP2DMvE3rmvFfjweYTb) | [Gaullin](https://open.spotify.com/artist/1aQwKFn00nswXRDUDipm0K), [TRFN](https://open.spotify.com/artist/5Wj4v7ri4aDONkGEIuo0zp) | [Feel](https://open.spotify.com/album/6w6NUmlb68EbM1AyjEIoXS) | 2:15 | 2025-12-05 | 2026-02-28 |
 | [Feel Again](https://open.spotify.com/track/2oPwqbELgu5i1UtsjqkR3H) | [Armin van Buuren](https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5), [Wrabel](https://open.spotify.com/artist/7r2uG6BlFXKcwmh9ItqlII) | [Feel Again, Pt\. 1](https://open.spotify.com/album/25UHk7kHvvkRPvXmpkGaTd) | 2:58 | 2022-06-24 | 2023-04-16 |
 | [Feel Again](https://open.spotify.com/track/4I6JwM7pS6Uo705qqyM2su) | [Armin van Buuren](https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5), [Wrabel](https://open.spotify.com/artist/7r2uG6BlFXKcwmh9ItqlII) | [Feel Again](https://open.spotify.com/album/0TTJ1Qk8jND6NF4TlSAJNA) | 2:58 | 2022-05-27 | 2022-08-13 |
+| [Feel Feels](https://open.spotify.com/track/70HxjZ8NLsx6vOmd450Nhe) | [Mathame](https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS) | [Feel Feels](https://open.spotify.com/album/7vymujrhOuTsnRE7N3aMuL) | 2:58 | 2026-12-04 |  |
 | [Feeling Good](https://open.spotify.com/track/2rtkijCiF44Uy4EqBhOsQP) | [Hypaton](https://open.spotify.com/artist/5GYaRwCWwhU6SIQrQ5G3b7), [David Guetta](https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai) | [Feeling Good](https://open.spotify.com/album/5YnyS9JNsqhkaBPIWOYtXk) | 3:23 | 2024-04-12 | 2026-04-18 |
 | [Feels Like Us](https://open.spotify.com/track/23Hxd8ph2vJWlXngubtyuO) | [Devault](https://open.spotify.com/artist/1VBAKMui4zm5MnBWNn3NbL), [GiGi Grombacher](https://open.spotify.com/artist/4F18x5o9JJ3TbuXfyry04n) | [Feels Like Us](https://open.spotify.com/album/0ENB7j7e8xiRDSMowrclQk) | 3:54 | 2025-11-14 |  |
 | [Fibonacci](https://open.spotify.com/track/0Jb3Kq7oDqRznHPIcrQpiX) | [Nora En Pure](https://open.spotify.com/artist/24DO0PijjITGIEWsO8XaPs) | [Fibonacci](https://open.spotify.com/album/0HQyQc8KYSgmt5iVieQWNY) | 3:08 | 2021-05-07 | 2023-06-10 |

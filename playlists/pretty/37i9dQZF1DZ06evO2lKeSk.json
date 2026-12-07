@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 379201,
+  "num_followers": 379219,
   "original_name": "This Is Ana Gabriel",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAABKtJAH5fwZonEAzTR9ee9D",
+  "snapshot_id": "axNUAAAAAACUe66eR6hsOKni/KFMhVwD",
   "tracks": [
     {
       "added_at": null,
@@ -419,8 +419,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Tierra De Nadie",
-        "url": "https://open.spotify.com/album/1qgBllFM7eTrDU1NChzk1I"
+        "name": "Soy Como Soy",
+        "url": "https://open.spotify.com/album/32VCHqymjw33HvCc42QrTV"
       },
       "artists": [
         {
@@ -428,9 +428,9 @@
           "url": "https://open.spotify.com/artist/41ESHLayJ5sDKjAOv6cMhe"
         }
       ],
-      "duration_ms": 227666,
-      "name": "Es el Amor Quien Llega",
-      "url": "https://open.spotify.com/track/4GLtNEcq1Mg4SwyxRFhP2o"
+      "duration_ms": 205933,
+      "name": "Soy Como Quise Ser",
+      "url": "https://open.spotify.com/track/4fbkYivlblH2hmA4ezlscp"
     },
     {
       "added_at": null,
@@ -451,8 +451,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Soy Como Soy",
-        "url": "https://open.spotify.com/album/32VCHqymjw33HvCc42QrTV"
+        "name": "Tierra De Nadie",
+        "url": "https://open.spotify.com/album/1qgBllFM7eTrDU1NChzk1I"
       },
       "artists": [
         {
@@ -460,9 +460,9 @@
           "url": "https://open.spotify.com/artist/41ESHLayJ5sDKjAOv6cMhe"
         }
       ],
-      "duration_ms": 205933,
-      "name": "Soy Como Quise Ser",
-      "url": "https://open.spotify.com/track/4fbkYivlblH2hmA4ezlscp"
+      "duration_ms": 227666,
+      "name": "Es el Amor Quien Llega",
+      "url": "https://open.spotify.com/track/4GLtNEcq1Mg4SwyxRFhP2o"
     },
     {
       "added_at": null,

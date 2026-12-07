@@ -4,7 +4,7 @@
 
 > La playlist qui sent le sapin pis la joie!
 
-405 songs - 22 hr 0 min
+406 songs - 22 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -82,6 +82,7 @@
 | [Come and Get Your Love \- Single Version](https://open.spotify.com/track/7GVUmCP00eSsqc4tzj1sDD) | [Redbone](https://open.spotify.com/artist/0w7HLMvZOHatWVbAKee1zF) | [Come and Get Your Love](https://open.spotify.com/album/5Gf5m9M6RiK2lkjpbP0xRu) | 3:25 | 2021-12-17 | 2024-12-11 |
 | [Cozy Little Christmas](https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL) | [Katy Perry](https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X) | [Cozy Little Christmas](https://open.spotify.com/album/5IxObv8TvRsYE6DGKnbrXn) | 3:02 | 2021-12-17 | 2025-12-13 |
 | [C’est l’hiver](https://open.spotify.com/track/42GHVgnLWWNIh7eeZJsn4G) | [Mélissa Bédard](https://open.spotify.com/artist/3fmI1VNKHDRTVOJdd70ghk) | [Ma liste de Noël](https://open.spotify.com/album/6JPuGeaY5nZQ6bCvwtg7hT) | 2:11 | 2021-12-17 |  |
+| [C’est Noël chez moi](https://open.spotify.com/track/4rQp8IwLB9iqzy2R72Rsxx) | [Samme](https://open.spotify.com/artist/67G3vdHTwRE0s1k0vaSXXF) | [C’est Noël chez moi](https://open.spotify.com/album/4NKAD5JPU7y75YTBXcGAyU) | 3:18 | 2026-12-04 |  |
 | [Dance of the Sugar Plum Fairy](https://open.spotify.com/track/0P8cvxv29JhKScuB3mw8x0) | [Anomalie](https://open.spotify.com/artist/2ev6Cd0yJVCcpf2zezEQ8Z) | [Holidays](https://open.spotify.com/album/6VsWnIcWBZECia7pKtiuFK) | 1:44 | 2023-12-08 | 2025-05-09 |
 | [Dear Christmas \- V.F](https://open.spotify.com/track/4J2ZoKddzvOYvsFr3gZbia) | [Ryan Kennedy](https://open.spotify.com/artist/25jAO2QiZae4aSLA9LBXHS) | [Dear Christmas \- Single](https://open.spotify.com/album/6qmKVcB8zYGCSNQmXTXvSO) | 3:25 | 2021-12-17 | 2022-07-26 |
 | [Dehors](https://open.spotify.com/track/7mhZardfXbJ6vsEBiBxngd) | [Renee Wilkin](https://open.spotify.com/artist/5f3h6jc2qEOJbMaPKFh1ho) | [Dehors](https://open.spotify.com/album/1cTWrZpdwBVM7TjK0tYGrO) | 3:25 | 2025-12-12 | 2026-12-02 |
@@ -239,7 +240,7 @@
 | [Noël avec toi](https://open.spotify.com/track/4rpvLYbTYSCotrS9Qe4f7T) | [Jeunes rêveurs](https://open.spotify.com/artist/1tuBg1N91RQQ5boP7N9UYY) | [Noël avec toi](https://open.spotify.com/album/1IcUvmvEhMpLReBACWNufd) | 2:46 | 2026-11-27 |  |
 | [Noël blanc](https://open.spotify.com/track/0Ic4nb89C5IH81E6KecKpW) | [Brigitte](https://open.spotify.com/artist/3pwoLiEbkKB4c4Vj9Mzypk) | [Encore](https://open.spotify.com/album/5c5JnPyf5XJtCiyQeHJKGj) | 2:26 | 2021-12-17 |  |
 | [Noël blanc](https://open.spotify.com/track/7ykP6gzf7CJ8Lb4AEJWeqR) | [Cœur De Pirate](https://open.spotify.com/artist/2eRNMtoi82UZUuaL6naDjA), [Michel Legrand](https://open.spotify.com/artist/1EtE0iSY6iFlN9L9c53ETy) | [Noël ! Noël !! Noël !!!](https://open.spotify.com/album/2rbYdy6TGghrdNWbCkqAIK) | 3:50 | 2021-12-17 |  |
-| [Noël blanc](https://open.spotify.com/track/2191GKsu25oiQPbh30obr0) | [Fanny Bloom](https://open.spotify.com/artist/5WjAa6SM7JS2zr4HfSPsII), [Valaire](https://open.spotify.com/artist/3wW4s7QuPnmqVUhwkLSTkj) | [Noël en famille](https://open.spotify.com/album/1ErcaPRj2K89GSZNkPymj8) | 4:54 | 2025-12-12 |  |
+| [Noël blanc](https://open.spotify.com/track/2191GKsu25oiQPbh30obr0) | [Fanny Bloom](https://open.spotify.com/artist/5WjAa6SM7JS2zr4HfSPsII), [Valaire](https://open.spotify.com/artist/3wW4s7QuPnmqVUhwkLSTkj) | [Noël en famille](https://open.spotify.com/album/1ErcaPRj2K89GSZNkPymj8) | 4:54 | 2025-12-12 | 2026-12-07 |
 | [Noël blanc](https://open.spotify.com/track/6bgz0wcaqLcpBh99aZlF46) | [Gabriella](https://open.spotify.com/artist/1WA3tuuJI10x4j7SB1XXf7) | [Noël blanc](https://open.spotify.com/album/6K2IN7O6z7dfMcStV9PvMM) | 2:38 | 2025-12-12 | 2026-05-16 |
 | [Noël blanc](https://open.spotify.com/track/7K5akEyakiYVbijvPOxkQZ) | [Ginette Reno](https://open.spotify.com/artist/6ApzBusQnGyfdiQ63CBLon) | [Un grand noël d'amour](https://open.spotify.com/album/4Qa4kIMWoF5GTZLoAQV5sE) | 4:13 | 2021-12-17 | 2022-07-26 |
 | [Noël blanc](https://open.spotify.com/track/0TzdxTeaStfhDADxoTeRaE) | [Gregory Charles](https://open.spotify.com/artist/5oZRVKPoEK2rVLYDv3ohoi), [Marc Hervieux](https://open.spotify.com/artist/574kdGr9fdC7k7ZUOpbNb5) | [Noël En Noir & Blanc](https://open.spotify.com/album/1zO0MHz7l9N9kaFEBAvQWA) | 2:57 | 2021-12-17 | 2022-07-26 |

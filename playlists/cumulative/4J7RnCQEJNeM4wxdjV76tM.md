@@ -4,7 +4,7 @@
 
 > i started tis in 7th grade
 
-669 songs - 1 day 12 hr 55 min
+670 songs - 1 day 12 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -677,5 +677,6 @@
 | [Your face](https://open.spotify.com/track/5MRWG1owcChqkYFIzsYlMb) | [Wisp](https://open.spotify.com/artist/3TJZG17pjOKXwx1ELKJPfm) | [Your face](https://open.spotify.com/album/6Bg53e6IAblHuVzRpESFvj) | 3:47 | 2023-10-03 |  |
 | [your favorite dress](https://open.spotify.com/track/1i5VGJwl7gFw0hQP4dVDgK) | [Lil Peep](https://open.spotify.com/artist/2kCcBybjl3SAtIcwdWpUe3), [Lil Tracy](https://open.spotify.com/artist/5g63iWaMJ2UrkZMkCC8dMi) | [CASTLES II](https://open.spotify.com/album/4PBXjrqtjZmYtt37kB7px5) | 2:57 | 2022-02-17 |  |
 | [Zombie](https://open.spotify.com/track/7EZC6E7UjZe63f1jRmkWxt) | [The Cranberries](https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9) | [No Need To Argue \(The Complete Sessions 1994\-1995\)](https://open.spotify.com/album/1Bwo9JkbVwxGyvtQNMRK21) | 5:06 | 2024-04-03 |  |
+| [Не виновен](https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG) | [Icegergert](https://open.spotify.com/artist/4z3TiM4dsnvWDRcnqf3l0r), [A\-THIS 52](https://open.spotify.com/artist/0UHqSfz7HUzhSAi1aq1euQ) | [AMEN](https://open.spotify.com/album/5EHYgkvWi5bg8X78YMKtZj) | 2:44 | 2026-12-07 |  |
 
 \*This playlist was first scraped on 2025-03-20. Prior content cannot be recovered.

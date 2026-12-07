@@ -4,7 +4,7 @@
 
 > A calm and cosy classical soundtrack to all activities.
 
-346 songs - 19 hr 40 min
+347 songs - 19 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -193,6 +193,7 @@
 | [Mahler: Symphony No\. 5 in C\-Sharp Minor: IV\. Adagietto\. Sehr langsam](https://open.spotify.com/track/0cqcRqZgkNHanWQ8slYA0v) | [Gustav Mahler](https://open.spotify.com/artist/2ANtgfhQkKpsW6EYSDqldz), [Daniel Barenboim](https://open.spotify.com/artist/78sEozQOEJxzXegUuqRSgH), [Chicago Symphony Orchestra](https://open.spotify.com/artist/6TD08jYeuN128P2MZTbc8E) | [Mahler: Symphony No\. 5](https://open.spotify.com/album/2xhhbZySK489esUAtrs65j) | 9:43 | 2023-08-16 | 2025-08-14 |
 | [Main Theme/Love Theme \(Arr\. for Guitar by Sérgio Assad\) \- From “Cinema Paradiso”](https://open.spotify.com/track/5jIpCWjJIZ12IUWwqdgVKV) | [Plínio Fernandes](https://open.spotify.com/artist/0FK16dJDaoLTqNO9YhawG8) | [Cinema](https://open.spotify.com/album/4b4nboVDurZKBFzaL9lJdS) | 4:05 | 2025-06-06 |  |
 | [Make\-believe](https://open.spotify.com/track/5jyrGs0Cp3Nrue8Q9ZVf2t) | [Stephan Moccio](https://open.spotify.com/artist/25s9H1JQmTu3iuFzpXWUIg) | [Make\-believe](https://open.spotify.com/album/0Qju6M9CEHVwZ0Wc0kJkul) | 3:06 | 2024-04-12 |  |
+| [Mayer: Piano Concerto in B\-Flat Major: II\. Un poco adagio](https://open.spotify.com/track/0aN12e3L2i8GaT7FWZdAXI) | [Emilie Mayer](https://open.spotify.com/artist/4zkusum5eZdIObW4RHOkIh), [Laurence Equilbey](https://open.spotify.com/artist/3UzPUByZ2mlcfGjh24HtUS), [Insula orchestra](https://open.spotify.com/artist/53SDbCQ26ICWOcZljJPfuh) | [Emilie Mayer: Piano Concerto: II\. Un poco adagio](https://open.spotify.com/album/00wwoO32AsEdb9IONlUpMS) | 6:50 | 2026-12-04 |  |
 | [Memories of a Promenade II](https://open.spotify.com/track/4bFdyisLdkeS7tmbAWpl13) | [Modest Mussorgsky](https://open.spotify.com/artist/284mnx33IWcymQEpMxyfHl), [Olga Scheps](https://open.spotify.com/artist/07Nqz7k5QdR10iuTJkd6Mp), [Flying Steps](https://open.spotify.com/artist/1Oi59eHWhHIuwnVaFd3M60) | [Melody](https://open.spotify.com/album/0CWT7zFSzfNHq6mkY9dZxq) | 3:26 | 2023-08-16 |  |
 | [Memory One](https://open.spotify.com/track/0P50q9EN9dWgsevY832RR2) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Memory One](https://open.spotify.com/album/0avo6QxBGhdIPxc9PTn2sG) | 4:23 | 2026-02-06 |  |
 | [Menuets, RCT 6/3\-4](https://open.spotify.com/track/55MKF4WkMkVUcvJUr9SUP5) | [Jean\-Philippe Rameau](https://open.spotify.com/artist/4JSWO1Pf2zV991fq64uAce), [Bruce Liu](https://open.spotify.com/artist/3GMPZX0AZo90KkPjFpgPT9) | [Rameau: Menuets, RCT 6/3\-4](https://open.spotify.com/album/1pvXtnqy0WvrTFbfd2duVK) | 2:54 | 2025-05-02 | 2025-06-07 |
@@ -350,7 +351,7 @@
 | [Wild Renaissance](https://open.spotify.com/track/5bPtrbsD6DBdeb3JVTBAxT) | [Joep Beving](https://open.spotify.com/artist/2VKfXEWzhUi9siHBDTI02Y) | [Wild Renaissance](https://open.spotify.com/album/0a5lXzshxzofX26Qba2uh5) | 5:26 | 2026-02-06 |  |
 | [Winter](https://open.spotify.com/track/6k5iJy3uIEhaqZu9MCGCiq) | [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [Seasons](https://open.spotify.com/album/5wXv0fuobRh6ZzrJvuHveh) | 3:08 | 2023-08-16 |  |
 | [Zdes' khorosho \('How Fair This Spot'\), Op\. 21, No\. 7](https://open.spotify.com/track/0wZMPhztIsuwSjCo6OalWe) | [Sergei Rachmaninoff](https://open.spotify.com/artist/0Kekt6CKSo0m5mivKcoH51), [Pablo Ferrandez](https://open.spotify.com/artist/0W2xAxxZVRbIhzn5lLMowt), [Denis Kozhukhin](https://open.spotify.com/artist/5iRBqpTEOgggnri1awdnNZ) | [Reflections](https://open.spotify.com/album/2y9DN1TNj4qMf1H5epuupR) | 1:59 | 2023-08-16 |  |
-| [Étude No\. 10: Void](https://open.spotify.com/track/6jReLZCPP7Vfg5dyKPg2Gy) | [Marie Awadis](https://open.spotify.com/artist/7hmy8Td2c8HSzUAPayPKkN) | [Awadis: Étude No\. 10: Void](https://open.spotify.com/album/4yuzX8HUTQ7ZSD2aHSqiht) | 3:57 | 2025-06-06 |  |
+| [Étude No\. 10: Void](https://open.spotify.com/track/6jReLZCPP7Vfg5dyKPg2Gy) | [Marie Awadis](https://open.spotify.com/artist/7hmy8Td2c8HSzUAPayPKkN) | [Awadis: Étude No\. 10: Void](https://open.spotify.com/album/4yuzX8HUTQ7ZSD2aHSqiht) | 3:57 | 2025-06-06 | 2026-12-07 |
 | [Étude No\. 12: Unveiled](https://open.spotify.com/track/7hiOEDPwMUjMbvfuQF9dOY) | [Marie Awadis](https://open.spotify.com/artist/7hmy8Td2c8HSzUAPayPKkN) | [Études Mélodiques](https://open.spotify.com/album/4KKe8rGFDtCL8Jy4tA7Dl5) | 6:14 | 2024-12-23 | 2025-04-26 |
 | [Étude No\. 3: Ballade](https://open.spotify.com/track/7FxpoOW5H6wqbhoNUA2sKg) | [Marie Awadis](https://open.spotify.com/artist/7hmy8Td2c8HSzUAPayPKkN) | [Awadis: Étude No\. 3: Ballade](https://open.spotify.com/album/1gAJutFabj8D0Rf8aSHotb) | 3:23 | 2024-03-08 |  |
 | [Étude No\. 8: Through the Window](https://open.spotify.com/track/35ciMkUbqwKEDrsF6ttZzo) | [Marie Awadis](https://open.spotify.com/artist/7hmy8Td2c8HSzUAPayPKkN) | [Awadis: Étude No\. 8: Through the Window](https://open.spotify.com/album/1HEcDNLYMGhK0sXGbOFIOx) | 5:40 | 2024-07-26 |  |

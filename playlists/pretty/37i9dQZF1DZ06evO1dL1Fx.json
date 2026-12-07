@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 5632,
+  "num_followers": 5634,
   "original_name": "This Is Ola Gjeilo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axICgAAAAACtKDsskb8ylwLJlYpakX/j",
+  "snapshot_id": "axNUAAAAAABrHTwkCpMAMhvdk4bKYnh4",
   "tracks": [
     {
       "added_at": null,
@@ -243,38 +243,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sleepless",
-        "url": "https://open.spotify.com/album/2VPWAuIYIPe988tW6llpml"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 185600,
-      "name": "Sleepless",
-      "url": "https://open.spotify.com/track/3IIboL1W5mfWjzPZenvCVe"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Spring (Ambient Mix)",
-        "url": "https://open.spotify.com/album/4gkjKuW0ijEkJZhokQCTJs"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 163000,
-      "name": "Spring - Ambient Mix",
-      "url": "https://open.spotify.com/track/0dH7jBey84D2tcTtPfSq2b"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Winter Songs",
         "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
       },
@@ -295,6 +263,38 @@
       "duration_ms": 166000,
       "name": "Dawn",
       "url": "https://open.spotify.com/track/3IkF0kp8biS7hiURt6aqwL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Spring (Ambient Mix)",
+        "url": "https://open.spotify.com/album/4gkjKuW0ijEkJZhokQCTJs"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 163000,
+      "name": "Spring - Ambient Mix",
+      "url": "https://open.spotify.com/track/0dH7jBey84D2tcTtPfSq2b"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sleepless",
+        "url": "https://open.spotify.com/album/2VPWAuIYIPe988tW6llpml"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 185600,
+      "name": "Sleepless",
+      "url": "https://open.spotify.com/track/3IIboL1W5mfWjzPZenvCVe"
     },
     {
       "added_at": null,
@@ -547,22 +547,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "ordinary moments",
-        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 151440,
-      "name": "red letter days",
-      "url": "https://open.spotify.com/track/1bDUyv2JZTe9mgLfLEZ9nL"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "DAWN",
         "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
       },
@@ -575,6 +559,22 @@
       "duration_ms": 154040,
       "name": "Sun Prelude",
       "url": "https://open.spotify.com/track/5VJix7aMu82yXUNNXIu6Ov"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "ordinary moments",
+        "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 151440,
+      "name": "red letter days",
+      "url": "https://open.spotify.com/track/1bDUyv2JZTe9mgLfLEZ9nL"
     },
     {
       "added_at": null,

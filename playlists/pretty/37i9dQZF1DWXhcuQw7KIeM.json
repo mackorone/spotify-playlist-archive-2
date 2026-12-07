@@ -1,6 +1,6 @@
 {
   "description": "From the very deep spirit of the almighty North. ",
-  "num_followers": 603890,
+  "num_followers": 603938,
   "original_name": "Northern Spirits",
   "owner": {
     "name": "Spotify",
@@ -831,26 +831,18 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Shieldmaiden",
-        "url": "https://open.spotify.com/album/2pEGtKClaD7eYWnzQgyWo2"
+        "name": "Blot",
+        "url": "https://open.spotify.com/album/1ADhesMd0cTTjL8Vv44Idf"
       },
       "artists": [
         {
-          "name": "Auri",
-          "url": "https://open.spotify.com/artist/75lPfGiZ6x0pFKz5oYfBXx"
-        },
-        {
-          "name": "Tuomas Holopainen",
-          "url": "https://open.spotify.com/artist/4rpsPzapLwm5LJPZmmWhFI"
-        },
-        {
-          "name": "Johanna Kurkela",
-          "url": "https://open.spotify.com/artist/7fsO7iJz8gv776THRffk0A"
+          "name": "Faun",
+          "url": "https://open.spotify.com/artist/2wPOgnQ6eW3X73uIJZ4YFE"
         }
       ],
-      "duration_ms": 195514,
-      "name": "Shieldmaiden",
-      "url": "https://open.spotify.com/track/3GMwtVxonfUVbd9DnAUqFP"
+      "duration_ms": 313146,
+      "name": "Blot",
+      "url": "https://open.spotify.com/track/0YYZwCwlj4LVEsQxPPJJmf"
     },
     {
       "added_at": "2026-10-19 15:51:47",
@@ -871,18 +863,26 @@
     {
       "added_at": "2026-10-19 15:51:47",
       "album": {
-        "name": "Blot",
-        "url": "https://open.spotify.com/album/1ADhesMd0cTTjL8Vv44Idf"
+        "name": "Shieldmaiden",
+        "url": "https://open.spotify.com/album/2pEGtKClaD7eYWnzQgyWo2"
       },
       "artists": [
         {
-          "name": "Faun",
-          "url": "https://open.spotify.com/artist/2wPOgnQ6eW3X73uIJZ4YFE"
+          "name": "Auri",
+          "url": "https://open.spotify.com/artist/75lPfGiZ6x0pFKz5oYfBXx"
+        },
+        {
+          "name": "Tuomas Holopainen",
+          "url": "https://open.spotify.com/artist/4rpsPzapLwm5LJPZmmWhFI"
+        },
+        {
+          "name": "Johanna Kurkela",
+          "url": "https://open.spotify.com/artist/7fsO7iJz8gv776THRffk0A"
         }
       ],
-      "duration_ms": 313146,
-      "name": "Blot",
-      "url": "https://open.spotify.com/track/0YYZwCwlj4LVEsQxPPJJmf"
+      "duration_ms": 195514,
+      "name": "Shieldmaiden",
+      "url": "https://open.spotify.com/track/3GMwtVxonfUVbd9DnAUqFP"
     },
     {
       "added_at": "2026-10-19 15:51:47",
